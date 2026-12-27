@@ -632,13 +632,25 @@ Miguel Alcubierre, I guess he's French. What? Developed the concept of hyperspac
 So in other words, it goes faster and faster and faster.
 
 [00:36:26] Bruce Goldberg:  
-Basically, this takes care of the idea of having to exceed the speed of light to go backward and forward in time. You see, so basically the spaceship will be pushed away from the Earth and pulled towards a distant star by actual space-time itself, and the process reverses itself to come back to Earth, and therefore it takes a very small amount of time to complete. Now the only problem with Alcubierre's model is that it requires something called exotic matter. We're going to run into that again.
+Basically, this takes care of the idea of having to exceed the speed of light to go backward and forward in time. You see, so basically the spaceship will be pushed away from the Earth and pulled towards a distant star by actual space-time itself, and the process reverses itself to come back to Earth, and therefore it takes a very small amount of time to complete a trip. Now the only problem with Alcubierre's model is that it requires something called exotic matter. We're going to run into that again.
 
 [00:36:52] Art Bell:  
-Oh no, you're correct. I've had a number of theoretical physicists on the program that all said that we need exotic matter.
+Oh no, you're correct. I've had a number of theoretical physicists on the program. They've all said that-
+
+[00:36:57] Bruce Goldberg:  
+Right.
+
+[00:36:58] Art Bell:  
+We need exotic matter. When we-
 
 [00:36:59] Bruce Goldberg:  
-We're not going to get it for 1,000 years, but we do need it. They're working on it, by the way. I mentioned this last time, but it's worth repeating. University of Alabama at Huntsville, Dr. Li and Douglas Torr are working on a grant by the U.- Our tax dollars at work, trying to develop through a superconductor, if you will. They use a superconductor. They're trying to develop exotic matter, but it's still going to take 1,000 years. Exotic matter, by the way, to define it, so people don't know what that is. Exotic matter is not something you see on X-rated websites. Exotic matter has negative energy propagating forward in time, which is precisely the opposite of what ordinary antimatter is. You see?
+We're not going to get it for 1,000 years, but we do need it. They're working on it, by the way. I mentioned this last time, but it's worth repeating. University of Alabama at Huntsville, Dr. Li and Douglas Torr are working on a grant by the U.- Our tax dollars at work, trying to develop through a superconductor, if you will. They use a superconductor. They're trying to develop exotic matter, but it's still going to take 1,000 years. Exotic matter, by the way, to define it, so people don't know what that is. Exotic matter is not something you see on X-rated websites. Exotic matter has negative energy propagating forward in time-
+
+[00:37:31] Art Bell:  
+Right.
+
+[00:37:31] Bruce Goldberg:  
+Which is precisely the opposite of what ordinary antimatter is. You see?
 
 [00:37:36] Art Bell:  
 Yes.

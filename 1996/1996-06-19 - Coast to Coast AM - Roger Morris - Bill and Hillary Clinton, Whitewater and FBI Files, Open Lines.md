@@ -2257,165 +2257,189 @@ You ought to thank this radio station because it cares enough for you to have li
 [02:20:46] Art Bell:  
 What about it? Would you guys melt as tears course down the cheeks of one Hillary Clinton? East of the Rockies, you're on the air. Good morning.
 
-[02:20:57] Caller 33:  
-Well, good morning to you. This Sparta, Tennessee. How are you?
+[02:20:57] Caller 33 (Gladys):  
+Well, good morning to you. This is Gladys from Sparta, Tennessee. How are you?
 
 [02:21:03] Art Bell:  
 Sparta, Tennessee.
 
-[02:21:04] Caller 33:  
+[02:21:04] Caller 33 (Gladys):  
 Yes, in the hills of Tennessee. I wanted to ask one thing and then talk about something else. Would that be okay?
 
 [02:21:14] Art Bell:  
 Yes.
 
-[02:21:15] Caller 33:  
+[02:21:15] Caller 33 (Gladys):  
 The guy who was talking about marijuana.
 
 [02:21:17] Art Bell:  
 Oh yes, the one who was going to send it to me.
 
-[02:21:19] Caller 33:  
+[02:21:19] Caller 33 (Gladys):  
 You know, they don't-they're against smoking. But how do you smoke marijuana?
 
 [02:21:27] Art Bell:  
 What do you mean?
 
-[02:21:28] Caller 33:  
+[02:21:28] Caller 33 (Gladys):  
 Well, in other words, I don't even know how you. Do you have to smoke cigarette tobacco with marijuana, or do you just smoke?
 
 [02:21:36] Art Bell:  
 No, no, no, no. They. It's just like tobacco. I mean, tobacco and cigarette. They roll it up and they light it up and smoke it like cigarette.
 
-[02:21:44] Caller 33:  
+[02:21:44] Caller 33 (Gladys):  
 All right. Now about this Major Dames.
 
 [02:21:48] Art Bell:  
 Yes.
 
-[02:21:49] Caller 33:  
+[02:21:49] Caller 33 (Gladys):  
 I'm just fascinated. But have you ever heard of the treaty that United Nations had the United States and the Soviet Russia and other countries sign in 1977 about weather modification?
 
 [02:22:07] Art Bell:  
-I am aware of that. Yes.
+I am aware of that.
 
-[02:22:09] Caller 33:  
+[02:22:08] Caller 33 (Gladys):  
+Mm-hmm.
+
+[02:22:08] Art Bell:  
+Yes. Mm-hmm.
+
+[02:22:09] Caller 33 (Gladys):  
 Well, I think this has a lot to do with what Dames is talking about.
 
 [02:22:17] Art Bell:  
 Well, I do too, and I don't consider it impossible that there could be an environmental change that would produce the jet stream lowering with about the results he talked about. I mean, it's entirely plausible.
 
-[02:22:30] Caller 33:  
+[02:22:30] Caller 33 (Gladys):  
 Yeah, well, I took it seriously. However, I have heard of something that the Soviets were using back in the early nineteen seventy seventy seven, something like that.
 
 [02:22:41] Art Bell:  
 They had something called the Woodpecker.
 
-[02:22:42] Caller 33:  
+[02:22:42] Caller 33 (Gladys):  
 Well,
 
 [02:22:43] Art Bell:  
 Over-the-horizon radar, which also saturates, absolutely saturates the ionosphere with energy, but not to the degree that the HAARP project would do so.
 
-[02:22:55] Caller 33:  
+[02:22:55] Caller 33 (Gladys):  
 Okay, well, this thing was called something about the Tesla coil. Have you ever heard of it?
 
 [02:23:00] Art Bell:  
 Well, sure.
 
-[02:23:01] Caller 33:  
+[02:23:01] Caller 33 (Gladys):  
 And they were bombarding the United States, I understand, with extremely low frequency.
 
 [02:23:08] Art Bell:  
 My, it's obvious that it's driven some of my listeners nuts.
 
-[02:23:12] Caller 33:  
-Yes. So, are we looking at a man-made type of condition, or is you know that just keeps on culminating into such terrific changes in our weather, or is this just going to be an occurrence? This is where I'm kind of concerned. You know, the Soviets got electromagnetic-well, it was electromagnet from us in 1977, and they've been using this apparently to do something about weather modification. And I was just wondering if Dames knew anything about this.
+[02:23:12] Caller 33 (Gladys):  
+Yes. So, are we looking at a-
+
+[02:23:17] Art Bell:  
+Damn Russians.
+
+[02:23:17] Caller 33 (Gladys):  
+Man-made type of condition, or is you know that just keeps on culminating into such terrific changes in our weather, or is this just going to be an occurrence? This is where I'm kind of concerned.
+
+[02:23:36] Art Bell:  
+Mm-hmm.
+
+[02:23:37] Caller 33 (Gladys):  
+You know, the Soviets got electromagnetic-well, it was electromagnet from us in 1977, and they've been using this apparently to do something about weather modification. And I was just wondering if Dames knew anything about this.
 
 [02:23:54] Art Bell:  
-I don't know. If he was here, we could ask him. Can't feel it. Radiation every day. We're all being irradiated. The very voice that is modulated on the carriers that carry my voice to you, radiation, right through your body, like a hot knife through butter, every day, day in and day out, relentlessly.
+I don't know. If he was here, we could ask him. Can't you feel it? Radiation every day. We're all being irradiated. The very voice that is modulated on the carriers that carry my voice to you, radiation, right through your body, like a hot knife through butter, every day, day in and day out, relentlessly.
 
-It's driving you crazy. East of the Rockies, you're on the air. Pancake. Pancake. That's all he said. Wildcard line, you're on the air.
+It's driving you crazy. East of the Rockies, you're on the air.
 
-[02:24:29] Caller 34 (Mike):  
+[02:24:21] Caller 34:  
+Pancake.
+
+[02:24:23] Art Bell:  
+Pancake. That's all he said. Wildcard line, you're on the air.
+
+[02:24:29] Caller 35 (Mike):  
 Good morning.
 
 [02:24:30] Art Bell:  
 Good morning.
 
-[02:24:30] Caller 34 (Mike):  
+[02:24:30] Caller 35 (Mike):  
 Yeah, this is Mike from Glendale, California. KABC.
 
 [02:24:35] Art Bell:  
 KABC, the mighty. Yes.
 
-[02:24:37] Caller 34 (Mike):  
+[02:24:37] Caller 35 (Mike):  
 I liked your analysis of the presidential elections. Helpless, hopeless, inevitable.
 
 [02:24:42] Art Bell:  
 Yeah, I'm just you know, it's just it's. except for the scandal business going on right now, it's boring.
 
-[02:24:51] Caller 34 (Mike):  
+[02:24:51] Caller 35 (Mike):  
 There is one in the end game. There is one clear and distinct difference, and that is, in my view, okay, which is that a vote for Bob Dole is a vote for the Republican Party.
 
 [02:25:03] Art Bell:  
 Yep.
 
-[02:25:04] Caller 34 (Mike):  
+[02:25:04] Caller 35 (Mike):  
 A vote for President Clinton is a vote for President Clinton.
 
 [02:25:10] Art Bell:  
 That's a true statement. That's absolutely a true statement, and it's not necessarily a vote for the Democrat Party at all. It's for whatever Mr. Clinton is, and he is the monster from our id, as I told my guest.
 
-[02:25:23] Caller 34 (Mike):  
+[02:25:23] Caller 35 (Mike):  
 You know, the Republican Party has its problems, but I think at this stage, that as awful as they are, they're the lesser of two evils, and that's unfortunately all that can be done right now.
 
 [02:25:37] Art Bell:  
 Well, that tells you why nobody's really excited. I mean, I feel the same way, of course. And given a choice between Mr. Clinton, Mr. Dole, it's going to be Mr. Dole and a walkaway, no problem. But I'm not happy about it.
 
-[02:25:50] Caller 34 (Mike):  
+[02:25:50] Caller 35 (Mike):  
 Yeah. Well, look at I know I want to let some other callers on, but if you don't hear from me a while, you know what that means? Means that I haven't been able to get through.
 
 [02:25:57] Art Bell:  
 All right, sir. Thank you very much. I'm glad you'll keep trying anyway. Yeah, I mean that's it's an easy choice. There's nobody else out there right now. No serious third-party ripem taram candidates who have come along. And right now, if I had to vote today, I'd vote for Bob Dole, and I wouldn't be happy. Just wouldn't be happy. So I, you know, I'm not engaged in politics right now, except the bloodsport of the spectator aspect of watching what's going to happen to Bill Clinton here. Semi interesting. West of the Rockies, you're on the air. Hello.
 
-[02:26:41] Caller 35 (Blaze):  
+[02:26:41] Caller 36 (Blaze):  
 Hi, Art. This is Blaze from Portland, Oregon.
 
 [02:26:43] Art Bell:  
 I like that name, Blaze.
 
-[02:26:44] Caller 35 (Blaze):  
+[02:26:44] Caller 36 (Blaze):  
 Thank you.
 
 [02:26:45] Art Bell:  
 How'd you get that name?
 
-[02:26:46] Caller 35 (Blaze):  
+[02:26:46] Caller 36 (Blaze):  
 Well, it was actually my grandmother's middle name. It was a family name.
 
 [02:26:50] Art Bell:  
 Okay.
 
-[02:26:51] Caller 35 (Blaze):  
+[02:26:51] Caller 36 (Blaze):  
 And I'm not from Portland, so people up here think it has to do with a sports team up here, but.
 
 [02:26:55] Art Bell:  
 Oh, I bet they would.
 
-[02:26:56] Caller 35 (Blaze):  
+[02:26:56] Caller 36 (Blaze):  
 Yeah.
 
 [02:26:57] Art Bell:  
 In fact, that would make you very popular.
 
-[02:26:59] Caller 35 (Blaze):  
+[02:26:59] Caller 36 (Blaze):  
 I want to say as far as Clinton and Dole go, I think we got a win-win situation because the way I look at it, it's pretty pessimistic. But still, if Dole wins,
 
 [02:27:13] Art Bell:  
 Yeah,
 
-[02:27:14] Caller 35 (Blaze):  
+[02:27:14] Caller 36 (Blaze):  
 I'm glad. If Clinton wins, though, he's going to get what he deserves because, as far as we can see, the world is kind of quickening so fast that who really wants to be president in the middle of this mess? You know, we'll get to see Clinton with his hair all messed up. You know, you know what I'm saying?
 
 [02:27:35] Art Bell:  
@@ -2424,310 +2448,310 @@ Yes, there there is that, but it's kind of a sadistic pleasure in just watching 
 [02:27:40] Art Bell:  
 Well, that's what I just said. The spectacle,
 
-[02:27:42] Caller 35 (Blaze):  
+[02:27:42] Caller 36 (Blaze):  
 Exactly. The spectacle of watching, you know, Hillary shed her crocodile tears, and
 
 [02:27:48] Art Bell:  
 Oh, by the way, were she to do so, oh no, no,
 
-[02:27:53] Caller 35 (Blaze):  
+[02:27:53] Caller 36 (Blaze):  
 Huh? Oh, it would be it would be so stupid.
 
 [02:27:55] Art Bell:  
 Tears from Hillary wouldn't.
 
-[02:27:58] Caller 35 (Blaze):  
+[02:27:58] Caller 36 (Blaze):  
 It would it would make it worse. But I just I want to say one of the things that the that charming young fellow that called about their marijuana thing.
 
 [02:28:10] Art Bell:  
 Oh yes,
 
-[02:28:10] Caller 35 (Blaze):  
+[02:28:10] Caller 36 (Blaze):  
 Living up in Portland, Art, you know, I'm a musician. I look like a rock musician. I'm always getting offered all kinds of stuff. It's a very liberal state, and I'm really sick of it.
 
 [02:28:23] Art Bell:  
 What-
 
-[02:28:23] Caller 35 (Blaze):  
+[02:28:23] Caller 36 (Blaze):  
 They have hemp festivals up here and everything.
 
 [02:28:25] Art Bell:  
 Hemp festivals?
 
-[02:28:26] Caller 35 (Blaze):  
+[02:28:26] Caller 36 (Blaze):  
 Yeah, and there's so much hypocrisy associated with the whole legalized marijuana movement-you wouldn't believe it. I just stay away from it completely. I've seen so many, especially guys, really feminized by smoking it physically. They get real-they get a lot of female characteristics, physical female characteristics.
 
 [02:28:47] Art Bell:  
 Breasts.
 
-[02:28:48] Caller 35 (Blaze):  
+[02:28:48] Caller 36 (Blaze):  
 Yeah, they get breasts, and their sex drive goes down the tubes. And you know, they get real giggly and kind of-and they also get real mean-spirited, real kind of bitchy. And I would just say to those guys, if they're still awake, you know, if the government wants to legalize it, they're going to do it whether you want to or not. And no movement of a bunch of guys, a little bunch of space cadets, is going to make a difference. If they want to, if they want to, you know, de what's the nice word if they if they want to disable you know the the youth of America
 
 [02:29:22] Art Bell:  
 Yes.
 
-[02:29:22] Caller 35 (Blaze):  
+[02:29:22] Caller 36 (Blaze):  
 They'll legalize marijuana.
 
 [02:29:24] Art Bell:  
 Might as well drink straight shots of estrogen, huh?
 
-[02:29:27] Caller 35 (Blaze):  
+[02:29:27] Caller 36 (Blaze):  
 That's right, and these guys are stupid, you know? And let, I mean, let me tell you, you know I don't look like any church lady either they they think they know who's liberal who's conservative no they don't everyone's up here they're constantly offering me petitions for the Green Party for the no one ever offers me any oh you know I say I'm a Republican no way man how could you be you know you're too cool man really yeah people are I have to say the conservatives may be naive about something but I think for the most part they're a heck of a lot smarter than liberals liberals are naive
 
 [02:29:59] Art Bell:  
 Yeah I really thought those days had almost gone, but I guess maybe not in Portland.
 
-[02:30:03] Caller 35 (Blaze):  
+[02:30:03] Caller 36 (Blaze):  
 No, Portland is a mecca of stupidity as far as I'm concerned. But I mean, there's a lot of nice people here too. Don't get me wrong, but there's a lot of stupidity from what I feel is just the liberalism and the lack of sophistication up here. So,
 
 [02:30:17] Art Bell:  
 Well, I really appreciate your call. Thank you. Thanks. And guys, remember what it is she says you're doing to yourself. How do you know when you've smoked too much marijuana. Well, you go to your doctor's office and he urges you to do a frequent self-examination. West of the Rockies, you're on the air. Hello.
 
-[02:30:53] Caller 36 (Mitch, the Magic Christian):  
+[02:30:53] Caller 37 (Mitch, the Magic Christian):  
 King Arthur.
 
 [02:30:54] Art Bell:  
 Yes.
 
-[02:30:55] Caller 36 (Mitch, the Magic Christian):  
+[02:30:55] Caller 37 (Mitch, the Magic Christian):  
 Mitch, the magic Christian.
 
 [02:30:56] Art Bell:  
 Yes, yes, yes.
 
-[02:30:57] Caller 36 (Mitch, the Magic Christian):  
+[02:30:57] Caller 37 (Mitch, the Magic Christian):  
 Calling you from beautiful Ventura by the sea.
 
 [02:30:59] Art Bell:  
 You know, magic and Christian should not go together. Christians regard magic in a very negative way.
 
-[02:31:07] Caller 36 (Mitch, the Magic Christian):  
+[02:31:07] Caller 37 (Mitch, the Magic Christian):  
 Ah, not this one.
 
 [02:31:09] Art Bell:  
 Well, well, most do.
 
-[02:31:10] Caller 36 (Mitch, the Magic Christian):  
+[02:31:10] Caller 37 (Mitch, the Magic Christian):  
 Well, I'm not aware of that.
 
 [02:31:12] Art Bell:  
 Any, any extra, extra power of that sort comes from you know where.
 
-[02:31:17] Caller 36 (Mitch, the Magic Christian):  
+[02:31:17] Caller 37 (Mitch, the Magic Christian):  
 Well, there are mystical things that take place on both sides of the fence, and that was one of the things that I was going to ask you about tonight. A couple of calls that you had both in this show, I'd meant to talk to you about this before, but I always seem to get you know sidetracked by Mister Hoagland or Ed Dames or one of your other fantastic guests.
 
-[02:31:39] Caller 36 (Mitch, the Magic Christian):  
+[02:31:39] Caller 37 (Mitch, the Magic Christian):  
 Yes. On one call you had somebody asked you if you'd read the Bible, and you've been asked that I know many times, and your response is usually generally the same, and that is yes, several times.
 
 [02:31:48] Art Bell:  
 Yes, several times is correct.
 
-[02:31:50] Caller 36 (Mitch, the Magic Christian):  
+[02:31:50] Caller 37 (Mitch, the Magic Christian):  
 And then yet on the other hand, when someone asks you a question about something that's like you know a theme, it isn't even just here or there; it's a theme throughout the whole Old Testament, and much more concentrated in the New. And that's the resurrection of the body. You seem to be kind of nonplussed by that, or like it's coming out of left field, and you're not.
 
 [02:32:12] Art Bell:  
 No, I know what the Bible says.
 
-[02:32:14] Caller 36 (Mitch, the Magic Christian):  
+[02:32:14] Caller 37 (Mitch, the Magic Christian):  
 Yeah, Jesus was.
 
 [02:32:16] Art Bell:  
 I know the dead sh- I know...
 
-[02:32:18] Caller 36 (Mitch, the Magic Christian):  
+[02:32:18] Caller 37 (Mitch, the Magic Christian):  
 He called himself the firstborn among many brethren, and he showed his glorified body. It was an unusual body, in that he could walk through walls, and yet he still could say to doubting Thomas, "Here, feel the the the hole in my hand and the hole in my side from the wounds." So you've got, or he also it also said that he wasn't recognized by some people, so he had the power to you know, either cloud men's minds or-
 
 [02:32:50] Art Bell:  
 Well, I don't want to be around when they come up. That's all I've got to say. East of the Rockies, you're on the air. Hello.
 
-[02:32:56] Caller 37 (Rob):  
+[02:32:56] Caller 38 (Rob):  
 Yeah, this is Rob in Utah.
 
 [02:32:58] Art Bell:  
 Hello, Rob.
 
-[02:32:59] Caller 37 (Rob):  
+[02:32:59] Caller 38 (Rob):  
 I can levitate.
 
 [02:33:01] Art Bell:  
 How far?
 
-[02:33:02] Caller 37 (Rob):  
+[02:33:02] Caller 38 (Rob):  
 Well, only a few feet, and it's only for a couple seconds.
 
 [02:33:05] Art Bell:  
 Do you mean you plunge down, or you come down easily?
 
-[02:33:09] Caller 37 (Rob):  
+[02:33:09] Caller 38 (Rob):  
 Well, you know it depends, because the way my power works is I kind of bend at the knee and forcefully exert myself up.
 
 [02:33:15] Art Bell:  
 And you push up.
 
-[02:33:17] Caller 37 (Rob):  
+[02:33:17] Caller 38 (Rob):  
 Yeah, and then you know I levitate for a few seconds.
 
 [02:33:19] Art Bell:  
 Are your knees still bent as you're levitating, or do they?
 
-[02:33:22] Caller 37 (Rob):  
+[02:33:22] Caller 38 (Rob):  
 Well, I can straighten them out.
 
 [02:33:23] Art Bell:  
 You can straighten them out.
 
-[02:33:24] Caller 37 (Rob):  
+[02:33:24] Caller 38 (Rob):  
 Yeah.
 
 [02:33:24] Art Bell:  
 And you can hang above the floor or the ground by several feet.
 
-[02:33:29] Caller 37 (Rob):  
+[02:33:29] Caller 38 (Rob):  
 Well, no, I do. You know it depends on how far. You know how much force I exert with my legs.
 
 [02:33:33] Art Bell:  
 I'd love to see that.
 
-[02:33:35] Caller 37 (Rob):  
+[02:33:35] Caller 38 (Rob):  
 You can try it. Just stand up, bend at the knees, and push up on the balls of your feet.
 
 [02:33:42] Art Bell:  
 Well, my knee cracked. That's about the only thing that happened. My knee cracked.
 
-[02:33:48] Caller 37 (Rob):  
+[02:33:48] Caller 38 (Rob):  
 That's the only way I know people levitate.
 
 [02:33:50] Art Bell:  
 That's it, huh?
 
-[02:33:51] Caller 37 (Rob):  
+[02:33:51] Caller 38 (Rob):  
 Yeah.
 
 [02:33:52] Art Bell:  
 Well, then maybe there's one part of it that I must be not doing right or something. Now, on the other hand, if I crouch down and bend my knees and spring up very quickly,
 
-[02:34:05] Caller 37 (Rob):  
+[02:34:05] Caller 38 (Rob):  
 You levitate.
 
 [02:34:06] Art Bell:  
 Well, no, I go up a little bit. I jump. White men can jump, and then I come back down.
 
-[02:34:14] Caller 37 (Rob):  
+[02:34:14] Caller 38 (Rob):  
 Well, you're still levitating for a few seconds.
 
 [02:34:16] Art Bell:  
 That's not levitating.
 
-[02:34:18] Caller 37 (Rob):  
+[02:34:18] Caller 38 (Rob):  
 I was just kidding. Oh. I told you that's the only way I know of people levitating.
 
 [02:34:23] Art Bell:  
 In your ear. Goodbye. We're talking floating now. Floating levitation is floating, not jumping. First-time caller line, you're on the air. Intestinal problems, obviously. Where's the number for Natren's? Natren's Healthy Trinity, sir. You could use it. It's 1-800-992-3323, and soon those problems will go away. West of the Rockies, you're on the air. Hello there. Wildcard line, you're on the air. Good morning.
 
-[02:35:02] Caller 38:  
+[02:35:02] Caller 39:  
 Good morning, Art.
 
 [02:35:03] Art Bell:  
 Hi.
 
-[02:35:03] Caller 38:  
+[02:35:03] Caller 39:  
 First of all, that young lady, or I don't know if she was young, but she called from Portland.
 
 [02:35:07] Art Bell:  
 Sounded young.
 
-[02:35:08] Caller 38:  
+[02:35:08] Caller 39:  
 Yeah, I must say that. Just the way she was talking, it kind of turned me on. There, I wouldn't mind getting her phone number. Second of all,
 
 [02:35:15] Art Bell:  
 What is this? A dating service? No, we don't do that.
 
-[02:35:18] Caller 38:  
+[02:35:18] Caller 39:  
 No.
 
 [02:35:18] Art Bell:  
 Anybody gets phone numbers here? It's me, not you.
 
-[02:35:21] Caller 38:  
+[02:35:21] Caller 39:  
 Okay. Second of all, the other night I called you before the show, and I was kind of acting like a jerk.
 
 [02:35:27] Art Bell:  
 Yeah.
 
-[02:35:27] Caller 38:  
+[02:35:27] Caller 39:  
 See, asking for your address.
 
 [02:35:29] Art Bell:  
 Yeah.
 
-[02:35:29] Caller 38:  
+[02:35:29] Caller 39:  
 I need to apologize that for that because I was quite drunk at the time.
 
 [02:35:33] Art Bell:  
 You were.
 
-[02:35:34] Caller 38:  
+[02:35:34] Caller 39:  
 Yeah.
 
 [02:35:34] Art Bell:  
 I have a feeling that actually I knew that.
 
-[02:35:37] Caller 38:  
+[02:35:37] Caller 39:  
 You did.
 
 [02:35:38] Art Bell:  
 Yeah. I have what I call a talkaholic meter here. Don't laugh. I do.
 
-[02:35:46] Caller 38:  
+[02:35:46] Caller 39:  
 You do.
 
 [02:35:46] Art Bell:  
 Yeah.
 
-[02:35:48] Caller 38:  
+[02:35:48] Caller 39:  
 Anyways, I'd like to say that that older lady that was calling, wondering about the marijuana.
 
 [02:35:53] Art Bell:  
 Yes.
 
-[02:35:54] Caller 38:  
+[02:35:54] Caller 39:  
 First of all, unlike tobacco, you don't smoke the leaf. The leaf tastes really bad. You want the bud of the plant.
 
 [02:36:02] Art Bell:  
 The buds.
 
-[02:36:03] Caller 38:  
+[02:36:03] Caller 39:  
 Yeah, the buds. That's where all the THC is. And hydroponic bud-that's grown in water-that has even more THC. So you-you smoke, do you? I want to get away from it. And you drink too. Well, yeah.
 
 [02:36:16] Art Bell:  
 How's your breast size?
 
-[02:36:19] Caller 38:  
+[02:36:19] Caller 39:  
 Actually, my pecs are doing pretty good.
 
 [02:36:21] Art Bell:  
 Are they?
 
-[02:36:22] Caller 38:  
+[02:36:22] Caller 39:  
 Yeah.
 
 [02:36:23] Art Bell:  
 Are you approaching the need for a training bra?
 
-[02:36:28] Caller 38:  
+[02:36:28] Caller 39:  
 Not quite.
 
 [02:36:28] Art Bell:  
 Not quite. All right. Well, let me know. Keep me informed. West of the Rockies, you're on the air.
 
-[02:36:33] Caller 39 (Cameron):  
+[02:36:33] Caller 40 (Cameron):  
 Oh, hello there, Art. Cameron, KSFO.
 
 [02:36:35] Art Bell:  
 Hi. How you doing?
 
-[02:36:37] Caller 39 (Cameron):  
+[02:36:37] Caller 40 (Cameron):  
 I'm doing pretty good. I got to tell you, this has got to be the best show I've ever heard you have. These callers are just nuts.
 
 [02:36:42] Art Bell:  
@@ -2736,79 +2760,79 @@ Yeah, it's like the doors opened up and they came marching in. That's the way it
 [02:36:51] Art Bell:  
 It's well, it's it's
 
-[02:36:53] Caller 39 (Cameron):  
+[02:36:53] Caller 40 (Cameron):  
 Well. It wouldn't be the same if you had screened your calls like so many of the others do. They might take a quick hint of watching tonight.
 
 [02:37:00] Art Bell:  
 Well, I think that any good my theory is, and I eventually I'll be proven right. Any good talk host can take any call, good, bad, indifferent, and either make it entertaining or informative or something. There really aren't bad calls.
 
-[02:37:14] Caller 39 (Cameron):  
+[02:37:14] Caller 40 (Cameron):  
 Well, you know, now that you say that, it kind of I kind of think of it as kind of pro wrestling. If you're not if you're screening your calls, you might as well be a pro wrestler. It's just as fake, anyhow. You know,
 
 [02:37:22] Art Bell:  
 It's kind of like that, isn't it?
 
-[02:37:24] Caller 39 (Cameron):  
+[02:37:24] Caller 40 (Cameron):  
 Yeah. Now that I think about it, from listening, I've been laughing all night. I listened to the first three callers and I thought, well, I'm going to have to crack a beer for the first time in a while and just laugh my butt off.
 
 [02:37:35] Art Bell:  
 Look, entertainment comes in many forms. Sometimes from a very serious program with a guest talking about the end of the world. Sometimes it comes from the callers themselves. Sometimes it comes from the news. Entertainment comes in many forms.
 
-[02:37:49] Caller 39 (Cameron):  
+[02:37:49] Caller 40 (Cameron):  
 Well, that's why your show's so dang good. You see, you actually got me to make up a couple of resumes from listening to you for the past year. I made up a couple of resumes to send them out to the radio stations around California. I sent one into KSFO. KSFO haven't heard from them yet.
 
 [02:38:06] Art Bell:  
 Well, you wouldn't necessarily start with a KSFO size.
 
-[02:38:10] Caller 39 (Cameron):  
+[02:38:10] Caller 40 (Cameron):  
 No, yeah, I know it was huge, but I had to try.
 
 [02:38:13] Art Bell:  
 You've got to go to Bloomberg Arkansas, you know, yeah, or
 
-[02:38:17] Caller 39 (Cameron):  
+[02:38:17] Caller 40 (Cameron):  
 Or nowhere, California. There's a town down here called that.
 
 [02:38:21] Art Bell:  
 Would you really want to be a talk host?
 
-[02:38:24] Caller 39 (Cameron):  
+[02:38:24] Caller 40 (Cameron):  
 Actually, yeah, I've been in radio and television all my life. I wouldn't mind doing it live on the air, though, because I think that's really where you're getting to the communication, not marketing. You're doing communication. Yet, you know, you have the marketing with your advertisement.
 
 [02:38:36] Art Bell:  
 Would you do unscreened calls?
 
-[02:38:38] Caller 39 (Cameron):  
+[02:38:38] Caller 40 (Cameron):  
 Oh, definitely.
 
 [02:38:39] Art Bell:  
 You-
 
-[02:38:39] Caller 39 (Cameron):  
+[02:38:39] Caller 40 (Cameron):  
 I wouldn't have it any other way. To have that kook call in and tell me she's a pro psychic.
 
 [02:38:46] Art Bell:  
 Yeah, and then then I ask for a psychically sent message, and she speaks out loud.
 
-[02:38:51] Caller 39 (Cameron):  
+[02:38:51] Caller 40 (Cameron):  
 Yeah,
 
 [02:38:51] Art Bell:  
 I thought that was blew my mind.
 
-[02:38:53] Caller 39 (Cameron):  
+[02:38:53] Caller 40 (Cameron):  
 I went to court the other day, and some guy tried that with interpretation. Judge asked him, "Could you be the interpreter?" And he says, "Sure." And he didn't speak a word of Spanish. She just kept sitting there, saying real carefully,
 
 [02:39:02] Art Bell:  
 Ha!
 
-[02:39:03] Caller 39 (Cameron):  
+[02:39:03] Caller 40 (Cameron):  
 "It's a bad ticket."
 
 [02:39:07] Art Bell:  
 All right, listen. I guess you're going to get the honors tonight. So, you know, this way from San Francisco, you know what they are.
 
-[02:39:15] Caller 39 (Cameron):  
+[02:39:15] Caller 40 (Cameron):  
 Oh yeah, from KSFO country. Keep the powder keg dry and dig deep, America. Good night.
 
 [02:39:21] Art Bell:  

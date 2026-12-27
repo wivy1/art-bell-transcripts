@@ -255,10 +255,10 @@ Right.
 Point two: the solution to the Iraqi war dilemma. Listen closely. The problem is the continual influx of new insurgents and their weapons coming into Iraq from other nations. Effectively plug those holes, and you'll win the war. Here's how you do it. There's about 2,500 miles of Iraqi border. A designated border crossing every 20 miles would equal about 125 border crossings. Fill those billets with about a thousand U.S. trained Iraqi soldiers. Break them up into squad-sized units and deploy them every 20 miles along the common borders between Iraq and her neighbors. 20 miles is line of sight. Couple that with binoculars equipped with starlight and infrared for night vision. Each squad can see all the way to the next border crossing on each side.
 
 [00:25:15] Art Bell:  
-And by the time you got done, sir, you'd have better border protection than we have here in the U.S. Now, let me offer a rebuttal to what you just said. Assuming that we could do what you said, why not, on the other hand, let them come in because they're hell bent on killing us, and kill them, which is what's going on right now. Kill
+And by the time you got done, sir, you'd have better border protection than we have here in the U.S. Now, let me offer a rebuttal to what you just said. Assuming that we could do what you said, why not, on the other hand, let them come in because they're hell bent on killing us, and kill them, which is what's going on right now.
 
 [00:25:35] Caller 6 (Gary):  
-Them when they try to come in.
+Why not kill them when they try to come in?
 
 [00:25:37] Art Bell:  
 That'd be good too, I suppose.
