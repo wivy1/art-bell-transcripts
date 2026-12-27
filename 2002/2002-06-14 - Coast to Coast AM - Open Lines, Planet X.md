@@ -2340,22 +2340,22 @@ You know your kingdom well, Arthur.
 I know Patpong, and I know Of course, I know Bangkok, and I know the whole country, really.
 
 [02:10:35] Caller 30 (Paul):  
-And the world, and that's why, in this lifetime, your roundtable is more like a spherical, a global table with hundreds of thousands of nights of the global table.
+And the world, and that's why, in this lifetime, your roundtable is more like a spherical, a global table with hundreds of thousands of knights of the global table.
 
 [02:10:48] Art Bell:  
 How hard is it to get through from Bangkok?
 
 [02:10:54] Caller 30 (Paul):  
-There's a expense. like this international phone here. You just push a button and it gets AT&T direct.
+There's a- it depends. Like this international phone here. You just push a button and it gets AT&T direct.
 
 [02:11:02] Art Bell:  
 Ah, all right. Well, have you? Are you aware of what we're discussing tonight?
 
 [02:11:08] Caller 30 (Paul):  
-You know, I just signed up for that that through video.
+You know, I just signed up for that streaming video.
 
 [02:11:12] Art Bell:  
-Yeah, we're talking about okay. We're talking about Planet X. That's this sun or planet or whatever it is that a lot of people are now starting to say is going to sweep by in the year 2003, tilt the Earth on its axis, and more or less kill 9 out of 10 people.
+Service. Yeah, we're talking about- okay. We're talking about Planet X. That's this sun or planet or whatever it is that a lot of people are now starting to say is going to sweep by in the year 2003, tilt the Earth on its axis, and more or less kill 9 out of 10 people.
 
 [02:11:27] Caller 30 (Paul):  
 Well, I follow some of the predictions that a lot of your guests have been making. Yeah, you know, I signed up for that streaming video, so I heard like the very beginning, but then I couldn't call for a couple hours, and but I knew that you're talking about Planet. I heard the interview with Mr. Hazlewood.

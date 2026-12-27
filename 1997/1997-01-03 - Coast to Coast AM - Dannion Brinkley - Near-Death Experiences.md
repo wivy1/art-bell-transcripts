@@ -2520,7 +2520,7 @@ Because I'm like, I have- out of the last fifty... five or six thousand letters,
 That's all. Well, incredible.
 
 [03:27:56] Dannion Brinkley:  
-So that's about then getting in the bookstore.
+'Cause after that they can get it in the bookstore.
 
 [03:27:58] Art Bell:  
 Yeah, exactly. All right.

@@ -664,6 +664,12 @@ Wow!
 Yeah. And so that kind of thing is going on all the time.
 
 [00:37:19] Art Bell:  
+I'm sure it is.
+
+[00:37:20] Caller 7:  
+Now-
+
+[00:37:20] Art Bell:  
 I'm sure it is, and you can only wonder why that kind of money would be headed down into Mexico in a minivan, and there could be a lot of reasons.
 
 [00:37:27] Caller 7:  
