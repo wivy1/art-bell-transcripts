@@ -502,10 +502,10 @@ Yes.
 And are they capable of aiming and directing laser beams, like in a laser warfare? I had this weird dream a while back and was wondering about that.
 
 [00:48:48] Art Bell:  
-Well, generally satellite dishes are exactly that. Satellite dishes. Now, I'm not familiar exactly with what a laser would look like, but I think it would not look like a satellite dish. So it would obviously have to have some reflective properties. So I really can't answer your question. It's for talking to Martians or something.
+Well, generally satellite dishes are exactly that. Satellite dishes. Now, I'm not familiar exactly with what a laser would look like, but I think it would not look like a satellite dish. So it would obviously have to have some reflective properties. So I really can't answer your question. It's for talking to Martians or something. I don't know.
 
-[00:49:07] Caller 9 (Wayne):  
-I don't know. Uh huh. All right. Well, thank you.
+[00:49:08] Caller 9 (Wayne):  
+Uh huh. All right. Well, thank you.
 
 [00:49:10] Art Bell:  
 All right. I have no idea, sir. Thank you. West of the Rockies, you're on the air. Hi.

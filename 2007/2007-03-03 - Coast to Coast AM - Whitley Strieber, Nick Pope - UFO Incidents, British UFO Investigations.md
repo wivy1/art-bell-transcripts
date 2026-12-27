@@ -880,22 +880,46 @@ No, no, I can answer that. I have never seen or touched anything that I believe 
 All right, good enough. Let's go to Phoenix, Arizona. Matt, you're on with Nick Pope.
 
 [02:11:00] Caller 3 (Matt):  
-Hi, this is Matt from Phoenix. Yes. Good evening, gentlemen. I have a question that I've had for some 23 years now. I was standing in the middle of the desert with my dad in early early morning, and I saw a meteorite falling. And I tapped my dad and said, "Hey, look at that!" And he turned and looked and saw it. And it continued to fall until about 10 degrees off of the horizon, where it made a right angle turn and continued all the way across the horizon, out of sight. And it kept its tail.
+Hi, this is Matt from Phoenix.
+
+[02:11:02] Art Bell:  
+Yes.
+
+[02:11:02] Caller 3 (Matt):  
+And good evening, gentlemen. I have a question that I've had for some 23 years now. I was standing in the middle of the desert with my dad in early early morning, and I saw a meteorite falling. And I tapped my dad and said, "Hey, look at that!" And he turned and looked and saw it. And it continued to fall until about 10 degrees off of the horizon, where it made a right angle turn and continued all the way across the horizon, out of sight.
+
+[02:11:39] Art Bell:  
+Uh-huh.
+
+[02:11:39] Caller 3 (Matt):  
+And it kept its tail.
 
 [02:11:41] Art Bell:  
-Well, that was no meteor. Meteors do not make right angle turns, right, Nick?
+Well, that was no meteor. Meteors do not make right angle turns,
+
+[02:11:45] Caller 3 (Matt):  
+Right.
+
+[02:11:45] Art Bell:  
+right, Nick?
 
 [02:11:47] Nick Pope:  
-Absolutely. Yep. Correct. It's not a meteor. Whatever you saw, something rather more interesting. I-
+Yeah, absolutely. Yep. Correct. It's not a meteor. Whatever you saw, something rather more interesting, I should think.
 
-[02:11:54] Caller 3 (Matt):  
-Describe a UFO like that before?
+[02:11:52] Caller 3 (Matt):  
+Okay, because I've never heard anybody describe a UFO like that before.
 
 [02:11:57] Art Bell:  
-Oh yes! Oh my yes! Yes.
+Oh yes!
+
+[02:11:59] Nick Pope:  
+Yes.
+
+[02:11:59] Art Bell:  
+Oh my yes! My goodness. Yes, that's-
 
 [02:12:01] Nick Pope:  
-My goodness. Yes. I've had many reports of things which have seen been seen from some quite some distance away. So people were not close enough to make out details of the shape itself. But yes, I've come across a number of similar reports to that sort of thing. And indeed, I've come across people describe things in very similar terms to yourself. In other words, saying things like I thought it was a meteor, or I thought it was a satellite until suddenly it just did this crazy turn, or it suddenly stopped and then moved off in another direction. So yeah, yeah, you're in good company.
+Yes, many. I've had many reports of things which have seen been seen from some quite some distance away. So people were not close enough to make out details of the shape itself. But yes, I've come across a number of similar reports to that sort of thing. And indeed, I've come across people describe things in very similar terms to yourself. In other words, saying things like I thought it was a meteor, or I thought it was a satellite until suddenly it just did this crazy turn, or it suddenly stopped and then moved off in another direction. So yeah, yeah, you're in good company.
 
 [02:12:45] Art Bell:  
 He sure is. Tim in Wisconsin, you are on with Nick Pope. Hi.

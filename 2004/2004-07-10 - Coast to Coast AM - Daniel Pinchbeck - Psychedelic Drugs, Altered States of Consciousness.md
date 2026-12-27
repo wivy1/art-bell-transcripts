@@ -1118,10 +1118,34 @@ So clearly, those are those would be you know if it was possible, good places to
 Do you think that a native shaman would speak sufficiently to a person that he's about to introduce to a trip of this sort, and that a traditional shaman would look for those signs, those negative signs that would indicate a potential bad or disastrous trip, and stop it and not proceed?
 
 [01:54:58] Daniel Pinchbeck:  
-You know, it's possible, but I feel like this whole area of inquiry, for me, there's an element here which is like all we can do in this area, and I think it's positive in a strange way, is because we don't really know that much. The science has been rigged, and you know, there's so much hysteria about it. I know. It's an area where the individual has to decide for themselves and completely take responsibility for their own activity. You know, I don't counsel people to take psychedelics. You know, I don't think that's correct. Yep. Yep. You know, it's completely up to the individual, and you know, we have a society where people really want to have experts. They don't want to take responsibility. They want to have somebody to blame. You know, well, this is an area where it's you all you can do is get the best material you can. You can read books like mine, Andrew Weil's. You know, you can study the Erowid website and see what the reports say.
+You know, it's possible, but I feel like this whole area of inquiry, for me, there's an element here which is like all we can do in this area, and I think it's positive in a strange way, is because we don't really know that much. The science has been rigged, and you know, there's so much hysteria about it.
+
+[01:55:14] Art Bell:  
+I know.
+
+[01:55:15] Daniel Pinchbeck:  
+You know, it's an area where the individual has to decide for themselves and completely take responsibility for their own activity. You know, I don't counsel people to take psychedelics. You know, I don't think that's-
+
+[01:55:28] Art Bell:  
+Yep.
+
+[01:55:28] Daniel Pinchbeck:  
+correct.
+
+[01:55:29] Art Bell:  
+Yep. Yep.
+
+[01:55:29] Daniel Pinchbeck:  
+You know, it's completely up to the individual, and you know, we have a society where people really want to have experts. They don't want to take responsibility. They want to have somebody to blame. You know, well, this is an area where it's you all you can do is get the best material you can. You can read books like mine, Andrew Weil's. You know, you can study the Erowid website and see what the reports say.
 
 [01:55:50] Art Bell:  
-Well, maybe I can request a stat from you during the '60s. Do we have any records at all, Daniel, that would show how many people ended up in psych wards? It's such an old thing to hear. I mean, you confirm it did happen, but how many? I mean, does anybody have any studies showing?
+Well, maybe I can request a-
+
+[01:55:51] Daniel Pinchbeck:  
+Mm-hmm.
+
+[01:55:51] Art Bell:  
+stat from you during the '60s. Do we have any records at all, Daniel, that would show how many people ended up in psych wards? It's such an old thing to hear. I mean, you confirm it did happen, but how many? I mean, does anybody have any studies showing?
 
 [01:56:12] Daniel Pinchbeck:  
 I have no clue. I think that the number has been wildly-

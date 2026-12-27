@@ -2446,8 +2446,11 @@ Now, now, doesn't that-
 [01:48:23] Art Bell:  
 You do?
 
+[01:48:23] Caller 7:  
+You know-
+
 [01:48:23] Dallas Thompson:  
-No, I do. Yes.
+I do. Yes.
 
 [01:48:24] Art Bell:  
 That very tape?
@@ -2459,7 +2462,7 @@ That very tape.
 And where might-
 
 [01:48:27] Dallas Thompson:  
-It was with you, Art Bell.
+That recording, it was with you, Art Bell.
 
 [01:48:28] Art Bell:  
 So, in other words, you took my recording.

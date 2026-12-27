@@ -2084,10 +2084,10 @@ Ah. So I. But
 What's the what is the question now?
 
 [01:53:50] Art Bell:  
-Well, the question was, what of these people? What do you say about them? I mean, they're happy in their ignorance of psychic things. There, hello.
+Well, the question was, what of these people? What do you say about them? I mean, they're happy in their ignorance of psychic things. They're thick as a brick.
 
 [01:53:59] James Van Praagh:  
-There you go, perfect. They don't have expansive consciousnesses. They're at the level, and that's nothing wrong with that. It's just that they're at that certain level of their belief systems, and it works for them, I guess.
+Hello. There you go, perfect. They don't have expansion of consciousness. They're at the level, and that's nothing wrong with that. It's just that they're at that certain level of their belief systems, and it works for them, I guess.
 
 [01:54:11] Art Bell:  
 So in another few lifetimes, they'll wise up.
@@ -2096,10 +2096,22 @@ So in another few lifetimes, they'll wise up.
 I guess they will. I mean, we're all here to learn certain things, and we're all in different levels down here.
 
 [01:54:19] Art Bell:  
-Well, you remember we were talking about reincarnation. Is the continuing process of reincarnation a spiritual progression? Progression. So if it is that, then one would become more spiritual as the incarnations increase.
+Well, you remember we were talking about reincarnation.
+
+[01:54:22] James Van Praagh:  
+Mm-hmm.
+
+[01:54:23] Art Bell:  
+Is the continuing process of reincarnation a spiritual-
+
+[01:54:29] James Van Praagh:  
+Progression.
+
+[01:54:30] Art Bell:  
+Progression. So if it is that, then one would become more spiritual as the incarnations increase.
 
 [01:54:37] James Van Praagh:  
-More enlightened,
+Mm-hmm. More enlightened,
 
 [01:54:38] Art Bell:  
 And one who is thick as a brick spiritually now might simply be in an early stage.
@@ -2303,16 +2315,52 @@ Oh. Oh yeah, here, here, but I mean in the grand scale of everything, the love t
 Oh, of course it does. I'm sure it teaches you more about loving yourself.
 
 [02:04:01] Caller 14 (Dave):  
-Yes, about yourself and about your experiences, but not necessarily with that soul, not necessarily with that person.
+Yes, about yourself and about your experiences,
+
+[02:04:04] James Van Praagh:  
+Right.
+
+[02:04:04] Caller 14 (Dave):  
+but not necessarily with that soul, not necessarily with that person.
 
 [02:04:07] James Van Praagh:  
-Well, it'll help you grow within yourself, exactly, and also can help that other person grow. Maybe you're teaching that person something that they have to know.
+Well, it'll help you grow within yourself,
+
+[02:04:09] Caller 14 (Dave):  
+Right. Exactly.
+
+[02:04:10] James Van Praagh:  
+and also can help that other person grow. Maybe you're teaching-
+
+[02:04:13] Caller 14 (Dave):  
+Mm-hmm.
+
+[02:04:13] James Van Praagh:  
+that person something that they have to know.
 
 [02:04:16] Caller 14 (Dave):  
 Right, but you're not necessarily meant to go with that person on the same path.
 
 [02:04:20] James Van Praagh:  
-Right, exactly. You might come together for a brief period to learn things with each other, and you've agreed upon that before you came back into the incarnation. And we're going to teach you know, we're going to learn each other this. We're going through a few experiences here, we'll both grow from this, and then we'll move on. That happens quite frequently.
+Right, exactly.
+
+[02:04:21] Caller 14 (Dave):  
+Right.
+
+[02:04:21] James Van Praagh:  
+You might come together for a brief period to learn things with each other, and you've agreed upon that before you came back into the incarnation.
+
+[02:04:27] Caller 14 (Dave):  
+Mm-hmm.
+
+[02:04:27] James Van Praagh:  
+And we're going to teach you know, we're going to learn each other this. We're going through a few experiences here, we'll both grow from this, and then we'll move on.
+
+[02:04:33] Caller 14 (Dave):  
+Right.
+
+[02:04:33] James Van Praagh:  
+That happens quite frequently.
 
 [02:04:35] Caller 14 (Dave):  
 Interesting. Thank you.

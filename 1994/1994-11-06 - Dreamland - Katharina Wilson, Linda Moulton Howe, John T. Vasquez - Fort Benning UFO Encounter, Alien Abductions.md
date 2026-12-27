@@ -1294,13 +1294,19 @@ They let them die so they could study syphilis. We gave, you know, radiation tab
 And I ask myself, did these experiments stop? Is this part of a continuation of what Marchetti and Marks talk about the Manchurian Candidate or the cult of the CIA, you know, cult of intelligence. The book about the CIA, the CIA and the Cult of Intelligence. I mean, we experiment on humans just like everybody else.
 
 [01:38:28] Art Bell:  
-All right. The caller also asked about a couple of my recent guests, Karla Turner and Leah Haley. Do you know them?
+All right. The caller also asked about a couple of my recent guests, Karla Turner and Leah Haley.
 
 [01:38:35] Katharina Wilson:  
-Oh yeah. Mm hmm. What was the- let's see, relating to the military government aspect? Well,
+Mm-hmm.
+
+[01:38:35] Art Bell:  
+Do you know them?
+
+[01:38:35] Katharina Wilson:  
+Oh yeah. Mm hmm. What was the- let's see, relating to the military government aspect?
 
 [01:38:44] Art Bell:  
-They both told stories.
+Well, they both told stories about that.
 
 [01:38:45] Katharina Wilson:  
 Right, and I know Karla's husband Casey had described in detail about an experience that occurred in an underground base with the military. I think.

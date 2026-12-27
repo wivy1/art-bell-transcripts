@@ -561,16 +561,34 @@ Me and my mother flew out to Vegas in March for the first time, and we really ha
 Really?
 
 [00:55:22] Caller 15 (Donnie):  
-You live in a beautiful city. Have you ever at the casino, Saddle West?
+You live in a beautiful city. Have you ever ate at the casino, Saddle West?
 
 [00:55:28] Art Bell:  
-Saddle West, yes, of course.
+Saddle West, yes.
 
 [00:55:29] Caller 15 (Donnie):  
-Of course. They have course.
+Yes.
+
+[00:55:29] Art Bell:  
+Of course. Of course.
+
+[00:55:29] Caller 15 (Donnie):  
+Boy, they have amazing steaks. Mm.
 
 [00:55:31] Art Bell:  
-Oh, they do. Listen, the food in this town is just unbelievably good. I've got to get to a break very quickly. I'm being bad about that. So lay it on me. Number fifteen.
+Oh, they do.
+
+[00:55:33] Caller 15 (Donnie):  
+Uh-huh.
+
+[00:55:33] Art Bell:  
+Listen, the food in this town is just unbelievably good. I've got to get to a break very quickly.
+
+[00:55:40] Caller 15 (Donnie):  
+Okay.
+
+[00:55:40] Art Bell:  
+I'm being bad about that. So lay it on me. Number fifteen.
 
 [00:55:44] Caller 15 (Donnie):  
 All right. My prediction is Syria, Iran, and Russia will attack Israel in the summer.

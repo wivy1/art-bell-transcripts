@@ -804,13 +804,25 @@ Right.
 And he wasn't even close.
 
 [00:58:55] Art Bell:  
-Well, now, yeah, but he's gone. He's gone through a lot of changes since.
+Well, now, yeah, but he's gone. He's gone through a lot of changes since then.
 
 [00:58:58] Ky Michaelson:  
-Oh yes, yes. In the right direction too, by the way. But I wish him luck. I'm just telling you, it's you know, without being a stunt man, without really laying your life on the line, you really, really don't know about it. I mean, you look at Evel Knievel. I mean, he is a stunt man. Yep. I mean, he's been around for a long time. But when he climbed into that rocket, I want to tell you something. And he was scared, and he had every reason to be scared because you don't know if you're going to be alive in the next couple of seconds.
+Oh yes, he has. In the right direction too, by the way. But I wish him luck. I'm just telling you, it's you know, without being a stunt man, without really laying your life on the line, you really, really don't know about it. I mean, you look at Evel Knievel. I mean, he is a stunt man.
+
+[00:59:16] Art Bell:  
+Yep.
+
+[00:59:17] Ky Michaelson:  
+I mean, he's been around for a long time. But when he climbed into that rocket, I want to tell you something. And he was scared, and he had every reason to be scared because you don't know if you're going to be alive in the next couple of seconds.
 
 [00:59:29] Art Bell:  
-Are you referring to the one where he made the jump that didn't go? Yeah, the Snake Canyon. Snake Canyon. Yeah, he came down about midway, right?
+Are you referring to the one where he made the jump that didn't go?
+
+[00:59:33] Ky Michaelson:  
+Yeah, the Snake Canyon one, yes.
+
+[00:59:34] Art Bell:  
+Snake Canyon. Yeah, he came down about midway, right?
 
 [00:59:37] Ky Michaelson:  
 Yeah, but you know, if that was done, that would probably been the easiest and most safe. If done right, it would been the easiest and the safest jump he ever made.

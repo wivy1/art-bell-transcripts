@@ -2315,25 +2315,64 @@ I'm sorry.
 Yeah. All right. No, that's quite all right. That happens. First-time caller line. You can make a stab at James Gardner here.
 
 [02:45:46] Caller 28 (William):  
-Hi, Art, Mr. Gardner. Hi, my name is William. I'm listening on KEX Portland.
+Hi, Art, Mr. Gardner.
+
+[02:45:49] James Gardner:  
+Hi.
+
+[02:45:49] Caller 28 (William):  
+My name is William. I'm listening on KEX Portland.
 
 [02:45:52] Art Bell:  
 Yes, sir.
 
+[02:45:52] James Gardner:  
+Yep.
+
 [02:45:53] Caller 28 (William):  
-Yep. It's with a little trepidation that I offer this information to you. I want to know if I fit into your scheme of things. Uh-huh. All my life, I seem to have had the ability to manipulate time, space, matter, including people.
+It's with a little trepidation that I offer this information to you. I want to know if I fit into your scheme of things.
+
+[02:46:03] James Gardner:  
+Uh-huh.
+
+[02:46:05] Caller 28 (William):  
+All my life, I seem to have had the ability to manipulate time, space, matter, including people.
 
 [02:46:15] Art Bell:  
 Uh-huh. So here is one of these people that you're going to have to study, James.
 
 [02:46:19] Caller 28 (William):  
-Yeah. Well, I've done this in dreams too all my life, but there's about oh maybe 15, 16 occurrences that happened in real life.
+Yeah.
+
+[02:46:19] James Gardner:  
+Wow.
+
+[02:46:20] Caller 28 (William):  
+Well, I've done this in dreams too all my life, but there's about oh maybe 15, 16 occurrences that happened in real life.
 
 [02:46:28] Art Bell:  
 Okay. How does this relate to my guest, caller? Hello.
 
 [02:46:36] Caller 28 (William):  
-Oh well, he was talking about people coming on with higher intelligence and all that stuff. At age seven, my IQ was 214. Wow. And I'm currently ranked up there with Plato and the Socrates. I have a PhD in metaphysical philosophy.
+Oh well, he was talking about people coming on with higher intelligence
+
+[02:46:42] Art Bell:  
+Mm-hmm.
+
+[02:46:42] Caller 28 (William):  
+and all that stuff.
+
+[02:46:43] Art Bell:  
+Mm-hmm.
+
+[02:46:44] Caller 28 (William):  
+At age seven, my IQ was 214.
+
+[02:46:48] James Gardner:  
+Wow.
+
+[02:46:48] Caller 28 (William):  
+And I'm currently ranked up there with Plato and the Socrates. I have a PhD in metaphysical philosophy.
 
 [02:46:58] Art Bell:  
 Then well, okay, then maybe he's making the case, James, that this change that you're expecting, maybe will is there a possibility that we'll be surprised that it will not come from manipulation of our genetic structure? It will not come from anything we do by digging inside our own psyches, but rather the change will just be some natural evolutionary surprise.

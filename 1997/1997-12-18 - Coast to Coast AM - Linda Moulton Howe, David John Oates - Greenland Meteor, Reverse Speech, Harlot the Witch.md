@@ -899,16 +899,37 @@ Fire away.
 They certainly have me. Okay, here we go.
 
 [00:59:31] Harlot (recording):  
-But what we do practice the art of witchcraft. What I am on is a satanic third or fourth generation earth witch.
+But what we do, we do practice the art of witchcraft. What I am, Art, is a satanic third or fourth generation earth witch.
 
 [00:59:43] David John Oates:  
-And reversal on this one is, darling, this is nightmare. No, I'm against the nightmare. No, I'm against the nightmare. Hear that one, okay?
+And reversal on this one is, "Darling, this is nightmare."
+
+[00:59:49] Harlot (reversed recording):  
+Darling, this is nightmare.
+
+[00:59:51] Art Bell:  
+Hm.
+
+[00:59:51] Harlot (reversed recording):  
+Darling, this is nightmare.
+
+[00:59:53] David John Oates:  
+You hear that one okay?
 
 [00:59:54] Art Bell:  
 Darling, this is nightmare.
 
+[00:59:56] Harlot (reversed recording):  
+Darling, this is nightmare.
+
 [00:59:56] David John Oates:  
-Nightmare. Yep. Yep. You know, a very nice congruent statement to begin. She certainly appears to mean what she's saying.
+Yep.
+
+[00:59:57] Art Bell:  
+Yep.
+
+[00:59:58] David John Oates:  
+Yep. You know, a very nice congruent statement to begin. She certainly appears to mean what she's saying.
 
 [01:00:07] Art Bell:  
 Yeah, everybody's got to bear in mind the congruence here. In other words, these in reverse talk about the same sort of things that are being said forward. It may contradict or it may confirm, but it is congruent. It's undeniable. Go ahead, David.
@@ -1709,7 +1730,7 @@ Yes.
 From Greg in Seattle, Art, flogging, in quotes, is advertising slash business vernacular. It means roughly to aggressively sell or support or to push a particular product, ad concept, or position.
 
 [01:48:07] David John Oates:  
-Huh? We flubbed the wing.
+Huh? We flogged the wing.
 
 [01:48:10] Art Bell:  
 Yeah.
@@ -1721,7 +1742,13 @@ Okay, I'm a little bit lost on how that connects.
 Well, in other words, they're spinning it.
 
 [01:48:18] David John Oates:  
-Oh, right. Okay. Yep. Well, I think that's his alley. What's happening? You know. Yeah. And I've received several emails since I've been on the air. Let me read just one of them, David. That was an outstanding reversal on the TWA 800 on our show just now. I think you may be right. Something is terribly wrong. It appears our government was part of something very evil. That is sad. And that was just one comment from the TWA reversal.
+Oh, right. Okay. Yep. Well, I think that's exactly what's happening, you know.
+
+[01:48:24] Art Bell:  
+Yeah.
+
+[01:48:25] David John Oates:  
+And I've received several emails since I've been on the air. Let me read just one of them. "David, that was an outstanding reversal on the TWA 800 on our show just now. I think you may be right. Something is terribly wrong. It appears our government was part of something very evil. That is sad." And that was just one comment from the TWA reversal.
 
 [01:48:48] Art Bell:  
 Yes, sir.
