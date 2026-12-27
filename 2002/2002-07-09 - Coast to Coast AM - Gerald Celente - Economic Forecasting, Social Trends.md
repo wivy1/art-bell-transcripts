@@ -574,10 +574,10 @@ But eventually, we'll be able to modify those radioactive material and get rid o
 And what year do you predict that will occur?
 
 [00:38:15] Caller 10 (Doctor Daniel):  
-That one within ten years.
+That one within 10 years.
 
 [00:38:17] Art Bell:  
-Ten years,
+10 years,
 
 [00:38:19] Caller 10 (Doctor Daniel):  
 And that's not very far away. All we need is the energy, and we'll have the energy. We'll have new breakthroughs. We're going to have.

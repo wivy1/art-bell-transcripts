@@ -3830,10 +3830,10 @@ Oh yes, it is. Oh yes, it is. Revenge is indeed creative and satisfying. Believe
 Green, I got a couple suggestions for you. Get Kevin Trudeau's new speed reading course. It's not too highly priced, and it increases your reading speed five times in about a three and a half hour video cassette workbook setup.
 
 [03:16:11] Art Bell:  
-Well, Wayne says he can read what is it, a million words a minute or something?
+Well, Wayne says he can read what is it, 1 million words a minute or something?
 
 [03:16:15] Wayne Green:  
-Well, I've got a fellow that I talked to yesterday who's got a course that kind of guarantees twenty-five thousand words a minute. There you are, and has people reading up to two million words a minute with his course.
+Well, I've got a fellow that I talked to yesterday who's got a course that kind of guarantees 25,000 words a minute. There you are, and has people reading up to 2 million words a minute with his course.
 
 [03:16:30] Art Bell:  
 Give me a break! Oh yeah, that's what I said too.

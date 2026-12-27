@@ -3297,7 +3297,7 @@ Okay, here's what we'll do. If they do send me a self-addressed stamped envelope
 You have a fidget catalog.
 
 [02:50:09] Mr. Fidget:  
-I've yeah, I've got thirty different kinds of them to make. I mean, those five kinds that I sent you, Art, is pretty much what I'm going to start with.
+I've yeah, I've got 30 different kinds of them to make. I mean, those 5 kinds that I sent you, Art, is pretty much what I'm going to start with.
 
 [02:50:15] Art Bell:  
 But you know, I need to ask you by the way about another type of fidget.

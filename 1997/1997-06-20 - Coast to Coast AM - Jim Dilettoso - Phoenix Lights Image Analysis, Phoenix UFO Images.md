@@ -266,13 +266,13 @@ Closer to things described in the Fatima and Lourdes and Medjugorje incidents.
 How many witnesses, Jim, call it a solid object or saw a substance to it beyond lights?
 
 [00:32:39] Jim Dilettoso:  
-About one-quarter of the two hundred or so reports that we have.
+About one-quarter of the 200 or so reports that we have.
 
 [00:32:43] Art Bell:  
 That's a bunch.
 
 [00:32:44] Jim Dilettoso:  
-That's a bunch. So if 200 people of a population of two million have reported, what ratio of the population, if we use Nielsen numbers,
+That's a bunch. So if 200 people of a population of 2 million have reported, what ratio of the population, if we use Nielsen numbers,
 
 [00:32:55] Art Bell:  
 Sure
@@ -281,7 +281,7 @@ Sure
 That 4,000 people represents the entire viewing population of America for television. If 200 people have reported to us, what percentage of the population actually saw it? So we believe that 10,000 people saw this.
 
 [00:33:13] Art Bell:  
-All right. Well, the Phoenix area is about two million, or plus or minus around two million people. It's a big city, seventh largest in America.
+All right. Well, the Phoenix area is about 2 million, or plus or minus around 2 million people. It's a big city, seventh largest in America.
 
 [00:33:23] Jim Dilettoso:  
 Yeah, big city. You bet.

@@ -238,7 +238,7 @@ Do you know offhand the first time I've heard any reference? And I've heard this
 Yeah, the FCC used a direction finder and narrowed it down that way.
 
 [00:30:57] Art Bell:  
-All right. The signal, for your information, apparently has late word disappeared as strangely as it appeared on or about seventy-two thirty-eight kilohertz, seven point two three eight megahertz. There was this weird signal, and I've got a spectrum analyzer photograph of it here, Whitley, and it's far more complex than you would initially think when you hear it. You tune across and you listen, you say, "Oh, garbage."
+All right. The signal, for your information, apparently has late word disappeared as strangely as it appeared on or about 7238 kilohertz, 7.238 megahertz. There was this weird signal, and I've got a spectrum analyzer photograph of it here, Whitley, and it's far more complex than you would initially think when you hear it. You tune across and you listen, you say, "Oh, garbage."
 
 [00:31:27] Whitley Strieber:  
 Yes.

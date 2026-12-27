@@ -860,10 +860,10 @@ Yes, that's true. You're dealing with probably somewhere between $50,000 to $100
 Okay, so we're already up around $700,000, $750,000 or more.
 
 [01:01:47] Gabriel:  
-One point- one point three million.
+One point- 1.3 million.
 
 [01:01:49] Art Bell:  
-One point three million for the men. For starters.
+1.3 million for the men. For starters.
 
 [01:01:51] Gabriel:  
 Yes.

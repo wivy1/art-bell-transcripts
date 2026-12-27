@@ -89,13 +89,13 @@ Yeah, and to be ready when it does. You know, and just as one example, there wer
 Yeah. Did anything? You know, I understand that things you can't talk about. When I get to them, be sure and tell me. Did anything ever go wrong?
 
 [00:14:28] Andrew Karam:  
-Yeah, but never seriously. So, yeah. And just as one example, we had probably thirty or forty fires during the time I was on board.
+Yeah, but never seriously. So, yeah. And just as one example, we had probably 30 or 40 fires during the time I was on board.
 
 [00:14:36] Art Bell:  
 Fires?
 
 [00:14:37] Andrew Karam:  
-Yeah. But most of them were just really minor electrical fires where you hit it with a little shot of CO2 and trip the circuit breaker to cut off the power, and it's over. Out of those thirty or forty, we had maybe three that had the potential to become serious. Well, actually four, but those were things that we were basically trained so that when something happens, you deal with it, and then you worry about feeling scared or worried or nervous or whatever after everything calms down.
+Yeah. But most of them were just really minor electrical fires where you hit it with a little shot of CO2 and trip the circuit breaker to cut off the power, and it's over. Out of those 30 or 40, we had maybe 3 that had the potential to become serious. Well, actually 4, but those were things that we were basically trained so that when something happens, you deal with it, and then you worry about feeling scared or worried or nervous or whatever after everything calms down.
 
 [00:15:04] Art Bell:  
 I want to ask this: What's it like inside something like a nuclear one of our nukes that has the power to destroy a very large part of the world, all contained within one one ship?

@@ -1579,13 +1579,13 @@ I worked for them for six years.
 Right, but why?
 
 [02:01:26] Jim Berkland:  
-And I really enjoyed it. A fantastic experience. And really had thought I would be able to work, you know, closely with them for my entire career, and that was true until I started predicting earthquakes. And even my best friend, I went to high school and Berkeley with back in the late seventies, said, "Jim, come on, what are you doing? Why don't you predict some big quakes?" And I said, "Well, we're not having big quakes, you know. Why don't I predict quakes for around the world?" Well, I actually tried that in my newsletter for fifty tries. I took what I called a monthly outright seismic speculation. I just looked at a map or just looked for a hunch.
+And I really enjoyed it. A fantastic experience. And really had thought I would be able to work, you know, closely with them for my entire career, and that was true until I started predicting earthquakes. And even my best friend, I went to high school and Berkeley with back in the late seventies, said, "Jim, come on, what are you doing? Why don't you predict some big quakes?" And I said, "Well, we're not having big quakes, you know. Why don't I predict quakes for around the world?" Well, I actually tried that in my newsletter for 50 tries. I took what I called a monthly outright seismic speculation. I just looked at a map or just looked for a hunch.
 
 [02:02:10] Art Bell:  
 Yes.
 
 [02:02:10] Jim Berkland:  
-I hit four out of fifty, but the one that I hit was really almost spectacular. We took a trip to Egypt, toured up the Nile, and the day we arrived, I was in the shadow of the pyramids and saw a fellow reading Al Ahram. And I had predicted in my newsletter we would have a 4.5 quake or better in Egypt while I was there. The 10 days I was there.
+I hit 4 out of 50, but the one that I hit was really almost spectacular. We took a trip to Egypt, toured up the Nile, and the day we arrived, I was in the shadow of the pyramids and saw a fellow reading Al Ahram. And I had predicted in my newsletter we would have a 4.5 quake or better in Egypt while I was there. The 10 days I was there.
 
 [02:02:33] Art Bell:  
 Yes.

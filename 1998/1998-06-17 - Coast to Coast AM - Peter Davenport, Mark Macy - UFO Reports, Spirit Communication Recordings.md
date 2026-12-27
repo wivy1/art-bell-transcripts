@@ -1019,13 +1019,13 @@ Yeah. Yeah, I've gotten on a personal rapport, a daily rapport with these folks 
 Listen, I'm a ham operator, so I've got I can listen to any frequency you can name. What frequencies are you finding these contacts on?
 
 [01:28:28] Mark Macy:  
-Okay, they. Like I said, I've got two, two of the radios set right around channel three, which is I'm not sure what that's probably eighty, somewhere around eighty
+Okay, they. Like I said, I've got two, two of the radios set right around channel three, which is I'm not sure what that's probably 80, somewhere around 80
 
 [01:28:44] Art Bell:  
 Something megs.
 
 [01:28:45] Mark Macy:  
-Yeah, sixty to eighty megahertz. I'm not sure.
+Yeah, 60 to 80 megahertz. I'm not sure.
 
 [01:28:47] Art Bell:  
 Right around channel three.

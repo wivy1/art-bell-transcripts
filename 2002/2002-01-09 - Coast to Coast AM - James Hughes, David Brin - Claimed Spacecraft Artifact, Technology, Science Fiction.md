@@ -1482,7 +1482,7 @@ Oh no, no, I'm not. I believe that there are a lot of reasons to think that life
 Just very rare, not common.
 
 [01:28:52] David Brin:  
-Well, it pretty much has to be. For one thing, take a look at time. There is about 2 billion years, a window of about 2 billion years, during which the Earth had an oxygen atmosphere and life in the oceans, and yet, and and nobody on the planet who would object to a colony. I mean, we've only been around for half a million years. That's 2 billion years during which anybody who came along would have found a beautiful, virgin world and could have put an industrial civilization here. We would see signs of that in the rocks. There's absolutely no trace of anything like that. And during those two billion years, or during the first one and a half billion of those,
+Well, it pretty much has to be. For one thing, take a look at time. There is about 2 billion years, a window of about 2 billion years, during which the Earth had an oxygen atmosphere and life in the oceans, and yet, and and nobody on the planet who would object to a colony. I mean, we've only been around for half a million years. That's 2 billion years during which anybody who came along would have found a beautiful, virgin world and could have put an industrial civilization here. We would see signs of that in the rocks. There's absolutely no trace of anything like that. And during those 2 billion years, or during the first 1.5 billion of those,
 
 [01:29:37] Art Bell:  
 But how do you know we are considered an idyllic atmosphere by somebody who may live on a planet that has life based on an entirely different, you know, not not like ours at all?

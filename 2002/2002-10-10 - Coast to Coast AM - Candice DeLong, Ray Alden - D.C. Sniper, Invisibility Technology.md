@@ -1360,7 +1360,7 @@ Have you really thought a lot about whether the world socially is ready for the 
 Well, I am getting some feedback from the world at this time because somebody keeps sending me a bunch of viruses in my email. But
 
 [01:37:25] Art Bell:  
-Oh no, you're not alone. That is, listen, there is an epidemic of viruses going around right now, but you know what? I don't even run a virus program. I have them, but I don't run a virus program because these viruses, to anybody who's semi computer literate, are so obviously viruses that when you open them, you go, "Jeez, another stupid virus." I get about thirty or forty of them a day.
+Oh no, you're not alone. That is, listen, there is an epidemic of viruses going around right now, but you know what? I don't even run a virus program. I have them, but I don't run a virus program because these viruses, to anybody who's semi computer literate, are so obviously viruses that when you open them, you go, "Jeez, another stupid virus." I get about 30 or 40 of them a day.
 
 [01:37:54] Ray Alden:  
 Wow. A day.
@@ -1372,7 +1372,7 @@ Well, I get a lot of email.
 I'm not in your league.
 
 [01:37:57] Art Bell:  
-Good thirty or forty viruses a day, and I'm used to them. And to me, they're absolutely obvious, and they're also stupid. Usually, things like a Japanese girl versus Playboy, and you go inside, and it says, fun.exe or eyeball.bat or leg.pif. I mean, these are stupid, stupid, obvious viruses, but they're absolutely rampant out there right now.
+Good 30 or 40 viruses a day, and I'm used to them. And to me, they're absolutely obvious, and they're also stupid. Usually, things like a Japanese girl versus Playboy, and you go inside, and it says, fun.exe or eyeball.bat or leg.pif. I mean, these are stupid, stupid, obvious viruses, but they're absolutely rampant out there right now.
 
 [01:38:33] Ray Alden:  
 Well, you've just done a service to your listeners because if you see the extension of the file, you just throw it away.

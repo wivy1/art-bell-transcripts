@@ -506,7 +506,7 @@ Okay, so you've got the close-ups.
 Ah, yeah. The arrows. Oh, yeah.
 
 [00:18:41] Richard C. Hoagland:  
-All right. We now know we put a major piece up on the web tonight. Mike and I wrote this over the weekend, and we've been kind of sitting on it to wait for the right time. Tonight was the right time because of this NASA announcement. This was released of a region of Mars at about two degrees north and twenty nine degrees west, near the equator. Okay, and it's a region called a chaos region. Mars has several of these. They're areas where, on the visible images, it looks like something had just shattered the ground, like it was a drinking glass, and it had cracked. And you have all these fractures.
+All right. We now know we put a major piece up on the web tonight. Mike and I wrote this over the weekend, and we've been kind of sitting on it to wait for the right time. Tonight was the right time because of this NASA announcement. This was released of a region of Mars at about 2 degrees north and 29 degrees west, near the equator. Okay, and it's a region called a chaos region. Mars has several of these. They're areas where, on the visible images, it looks like something had just shattered the ground, like it was a drinking glass, and it had cracked. And you have all these fractures.
 
 [00:19:13] Art Bell:  
 It does look that way. Yes.

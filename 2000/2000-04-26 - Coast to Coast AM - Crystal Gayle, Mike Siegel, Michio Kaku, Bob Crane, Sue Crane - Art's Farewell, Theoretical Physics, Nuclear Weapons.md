@@ -1713,7 +1713,7 @@ Well, most of the radiation would damp out in a few weeks, most of it. However, 
 The living envying the dead.
 
 [02:51:39] Michio Kaku:  
-That's right, and so that's why I believe that we should not allow the bomb to proliferate. You know, and the bomb has now proliferated to Asia, to between you know Pakistan and India, and that's a frightening prospect because between them they probably have on the order of a hundred atomic bombs between them between each other. India with roughly maybe sixty to eighty atomic bombs, and Pakistan with probably about 20 atomic bombs.
+That's right, and so that's why I believe that we should not allow the bomb to proliferate. You know, and the bomb has now proliferated to Asia, to between you know Pakistan and India, and that's a frightening prospect because between them they probably have on the order of 100 atomic bombs between them between each other. India with roughly maybe 60 to 80 atomic bombs, and Pakistan with probably about 20 atomic bombs.
 
 [02:52:07] Art Bell:  
 Yikes!

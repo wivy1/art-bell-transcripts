@@ -3111,7 +3111,7 @@ Yeah.
 Yeah, yeah. I take it out in the yard and wind it up, and it just does a good job of playing.
 
 [02:42:28] Art Bell:  
-One minute of wind gets you thirty, forty minutes of play. It's ridiculous. I it's technology that should have been around for a long time.
+1 minute of wind gets you 30, 40 minutes of play. It's ridiculous. I it's technology that should have been around for a long time.
 
 [02:42:36] Caller 43 (Ed):  
 I might just see what my Levitron will do, so I can show it to my brother up in St. George.

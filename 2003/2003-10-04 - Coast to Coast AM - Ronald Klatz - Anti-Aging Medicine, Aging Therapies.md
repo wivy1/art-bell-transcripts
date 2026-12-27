@@ -1732,13 +1732,13 @@ No. You may have to give up cigarettes. Cigarettes are pretty tough to get to wo
 A handful.
 
 [02:19:02] Ronald Klatz:  
-A handful. I take sixty pills a day. Most.
+A handful. I take 60 pills a day. Most.
 
 [02:19:05] Art Bell:  
-You take sixty pills a day?
+You take 60 pills a day?
 
 [02:19:07] Ronald Klatz:  
-Sixty. Now that includes vitamins and everything else. I take twenty with each meal.
+60. Now that includes vitamins and everything else. I take 20 with each meal.
 
 [02:19:11] Art Bell:  
 Holy smoke!

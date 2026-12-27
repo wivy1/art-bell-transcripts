@@ -679,7 +679,7 @@ And it's projected to go to 118 to 100. So the government is trying to think of 
 How much of a factor in the current price of oil would be the Chinese?
 
 [01:16:56] Ralph Sawyer:  
-I'm an advisor to one oil company, actually two oil companies, and we're very much concerned about that. But it's probably only you know 5 to 10% fluctuation. I mean that's the estimates that I hear. I have no expert knowledge in this area. I'm basically a business strategy advisor, but one hears 5 to 10% at this time. The Chinese are going out of their way to secure resources that won't come to fruition for 5, 10, 15, even 20 years, on the expectation that there won't be any resources then, and that's why they're going to build these forty or fifty nuclear power plants and do a number of other things. And by the way, forty or fifty nuclear power plants will make an awful lot of nuclear weapons.
+I'm an advisor to one oil company, actually two oil companies, and we're very much concerned about that. But it's probably only you know 5 to 10% fluctuation. I mean that's the estimates that I hear. I have no expert knowledge in this area. I'm basically a business strategy advisor, but one hears 5 to 10% at this time. The Chinese are going out of their way to secure resources that won't come to fruition for 5, 10, 15, even 20 years, on the expectation that there won't be any resources then, and that's why they're going to build these 40 or 50 nuclear power plants and do a number of other things. And by the way, 40 or 50 nuclear power plants will make an awful lot of nuclear weapons.
 
 [01:17:41] Art Bell:  
 That's true. That's absolutely true. Do you think their expectations are realistic?

@@ -2350,7 +2350,7 @@ And one other quick question then is, how come you never hear of like an 8 or a 
 Well, you know what? I'll tell you what I think about that, and Joseph, we can talk about that a little bit. I think that children are naturally psychic, and that we are the ones who literally psychologically beat it out of them.
 
 [02:26:40] Joseph DeLouise:  
-That's true. That's true. They lose it by the time they're eight, nine, ten years old. But when they're little, you know, seven, eight, nine, they see things, they feel things. In fact, when I was a child, my mother always used to take me on the side and ask me, "What do you see about this? How do you feel about this lady?" That she dragged me to church,
+That's true. That's true. They lose it by the time they're 8, 9, 10 years old. But when they're little, you know, 7, 8, 9, they see things, they feel things. In fact, when I was a child, my mother always used to take me on the side and ask me, "What do you see about this? How do you feel about this lady?" That she dragged me to church,
 
 [02:27:01] Art Bell:  
 Really,
