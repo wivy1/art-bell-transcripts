@@ -1869,10 +1869,16 @@ I know. Doctor Hawass is going to be there. There's, uh, Zahi Hawass.
 Zahi'll be there. Graham Hancock will be there.
 
 [02:15:49] Art Bell:  
-The wild Hawass. Graham Hancock. Okay, then Robert
+The wild Hawass. Graham Hancock.
+
+[02:15:52] Dannion Brinkley:  
+Okay, then...
+
+[02:15:53] Art Bell:  
+Robert Bauval.
 
 [02:15:54] Dannion Brinkley:  
-Bauval. Robert Bauval. Robert Schoch, who is the geologist of John Anthony West, that the wind, whether it's water or wind.
+Robert Bauval. Robert Schoch, who is the geologist of John Anthony West, that the wind, whether it's water or wind.
 
 [02:16:03] Art Bell:  
 There's another wild man, John Anthony West. He'll be there.

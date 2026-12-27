@@ -827,7 +827,13 @@ Okay. This is a very hard question, and I'm not sure whether I should ask it or 
 You know, I don't think really that she's killed at all, or she was intended to be killed by anyone. I think this is just an accident happened, it's a tragedy, of course, because the lady was so wonderful, and the Egyptian gentleman also was a very nice guy. I think they were in love. Then, because of the attack from the reporters to them, the accident happened. But I don't think that there is any killing involved in that at all.
 
 [01:09:20] Art Bell:  
-All right, Doctor. Wildcard Line, you're on the air with Doctor Zahi Hawass. Where are you, please? Oh, Honolulu, Hawaii, KHVH. Yes, sir.
+All right, Doctor. Wildcard Line, you're on the air with Doctor Zahi Hawass. Where are you, please?
+
+[01:09:25] Caller 3 (Howard):  
+Oh, Honolulu, Hawaii, KHVH.
+
+[01:09:27] Art Bell:  
+Yes, sir.
 
 [01:09:28] Caller 3 (Howard):  
 Yeah, this is Howard. Doctor Hawass, are you aware that I have three general points? Are you aware that George Bush and Barbara Bush will be at the pyramids of Egypt, December 31st, 1999? And then this was reported in 1989 in the Arizona Daily Star. Do you know if she's going to be there?

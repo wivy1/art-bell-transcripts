@@ -668,10 +668,10 @@ No, sir, and I use my real name.
 That's a very brave thing to do under the circumstances.
 
 [01:13:23] Budd Hopkins:  
-It's a very brave thing, and of course, one of the issues is that many, many people who would have given, of course, tremendous evidence based on the fact that they would be highly credentialed, such as a psychiatrist or a police officer, are of course the people who would not come forward on the program because the producer insisted that everyone had to show their face in camera, otherwise they would not be considered for the program. Well,
+It's a very brave thing, and of course, one of the issues is that many, many people who would have given, of course, tremendous evidence based on the fact that they would be highly credentialed, such as a psychiatrist or a police officer, are of course the people who would not come forward on the program because the producer insisted that everyone had to show their face in camera, otherwise they would not be considered for the program.
 
 [01:13:53] Art Bell:  
-Back to back to close encounters. Do you want to report a UFO? No, I don't want to report one of those.
+Well, back to back to close encounters. Do you want to report a UFO? No, I don't want to report one of those.
 
 [01:13:57] Budd Hopkins:  
 Yes, exactly. So after this program, I think there's going to be more people of all kinds of cuts saying I don't want to report one of those.
@@ -1533,19 +1533,22 @@ Yeah, well, there isn't a difference. A tectonic movement is an earthquake. That
 So then, what do you think he meant?
 
 [02:12:24] Charles Watson:  
-Because that was I think I think he left off the adjective, which would be a significant tectonic movement. Professor Gordon tries to let people know about or profess to know, so that he probably was relating, you know, that a significant tectonic event would occur. But I don't want to put any words in good.
+Because that was I think I think he left off the adjective, which would be a significant tectonic movement. Professor Gordon tries to let people know about or profess to know, so that he probably was relating, you know, that a significant tectonic event would occur. But I don't want to put any words in Gordon's mouth.
 
 [02:12:45] Art Bell:  
-All right,
-
-[02:12:46] Art Bell:  
-Very good. Well, those were his words, so I would also agree with you. That's probably what he meant. East of the Rockies, you're on the air with Charles Watson in Reno. Hello.
+All right, very good. Well, those were his words, so I would also agree with you. That's probably what he meant. East of the Rockies, you're on the air with Charles Watson in Reno. Hello.
 
 [02:12:55] Caller 4:  
 Hello.
 
 [02:12:56] Art Bell:  
-Where are you, sir? I'm sorry. Where are you?
+Where are you, sir?
+
+[02:12:57] Caller 4:  
+I'm sorry?
+
+[02:12:58] Art Bell:  
+Where are you?
 
 [02:12:59] Caller 4:  
 Oh, I'm in Montgomery, Alabama.

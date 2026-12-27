@@ -1607,7 +1607,25 @@ Okay, but did you retrieve it?
 Yeah, it's on the website.
 
 [02:17:03] Art Bell:  
-Okay, so you don't actually haven't. All right. Okay. All right, very good. On the first-time caller line, you're on the air with Dale Graff. Good morning. Where are you? Hello. Hello. Where are you?
+Okay, so you don't actually haven't. All right.
+
+[02:17:06] Dale Graff:  
+Okay.
+
+[02:17:07] Art Bell:  
+All right, very good.
+
+[02:17:08] Dale Graff:  
+Yes.
+
+[02:17:08] Art Bell:  
+On the first-time caller line, you're on the air with Dale Graff. Good morning. Where are you?
+
+[02:17:12] Caller 8:  
+Hello?
+
+[02:17:13] Art Bell:  
+Hello. Where are you?
 
 [02:17:14] Caller 8:  
 I'm in BC, Canada.

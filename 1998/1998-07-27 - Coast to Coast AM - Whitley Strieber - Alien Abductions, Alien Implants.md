@@ -2708,7 +2708,19 @@ Wildcard line, you're on the air with Whitley Strieber. Hi.
 Hi. My name is Queen, and I'm calling you from Fort Smith, Arkansas. KWHN 1320 on your radio dial.
 
 [02:59:02] Art Bell:  
-Welcome. Hi, Queen. Hi, how are you? I would like to add, you're in Fort Smith.
+Welcome.
+
+[02:59:04] Caller 19 (Queen):  
+Hi, Whitley.
+
+[02:59:05] Art Bell:  
+By the way, I-
+
+[02:59:05] Whitley Strieber:  
+Hi, how are you?
+
+[02:59:06] Art Bell:  
+I would like to add, you're in Fort Smith?
 
 [02:59:08] Caller 19 (Queen):  
 Yes.
