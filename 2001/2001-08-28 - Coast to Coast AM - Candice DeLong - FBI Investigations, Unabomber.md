@@ -398,7 +398,7 @@ Well, you have to be intuitive. I don't know when I, you know, I don't want to. 
 This fellow we've got him on TV down here now, John Edwards.
 
 [00:28:30] Art Bell:  
-Oh yes, of course. John started off on the science fiction channel, and now he's in syndication, and apparently has reached all the way to Australia. John Edwards says he talks to the other side. You know, I don't know. I think there is another side. I think I'm pretty well convinced of that. I doubt that our energy ceases, so I really tend to believe, you know, there is a place where we go, or a time, or maybe it's no time and no place, but a place where our consciousness resides after physical death. I'm more cautious about those who claim to speak to that side. But maybe. Wildcard line, you're on the air. Hello.
+Oh yes, of course. John started off on the Science Fiction Channel, and now he's in syndication, and apparently has reached all the way to Australia. John Edwards says he talks to the other side. You know, I don't know. I think there is another side. I think I'm pretty well convinced of that. I doubt that our energy ceases, so I really tend to believe, you know, there is a place where we go, or a time, or maybe it's no time and no place, but a place where our consciousness resides after physical death. I'm more cautious about those who claim to speak to that side. But maybe. Wildcard line, you're on the air. Hello.
 
 [00:29:24] Caller 6 (John):  
 Yes. Good evening, Art. It's John in Scottsdale.

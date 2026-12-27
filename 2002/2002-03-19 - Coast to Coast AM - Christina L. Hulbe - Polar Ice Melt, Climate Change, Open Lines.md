@@ -17,7 +17,7 @@ Yeah, hi, Art. You know, it's kind of funny and sad all at the same time because
 I know.
 
 [00:23:29] Caller 1:  
-And then when you were on with Whitley on the Today show with the Global Superstorm.
+And then when you were on with Whitley on the Today Show with the Global Superstorm.
 
 [00:23:34] Art Bell:  
 I know.

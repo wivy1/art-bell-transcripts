@@ -1571,7 +1571,7 @@ Okay, this is David calling from Logan, Utah.
 Yes, David.
 
 [02:07:30] Caller 5 (David):  
-And I've enjoyed your show quite a lot. I find it much more entertaining than the Rush Limbaugh show.
+And I've enjoyed your show quite a lot. I find it much more entertaining than the Rush Limbaugh Show.
 
 [02:07:38] Art Bell:  
 Well, it's different.

@@ -128,7 +128,7 @@ Good. All right. Good. Good. Good. All right. And now we launched the space shut
 Last night. I was up.
 
 [00:36:12] Art Bell:  
-Yeah, I was watching headline news as I said in my opening. You know, they said it's launching at 22 after, and here they show the ignition. You know, and the girl says, "We'll be right back to cover it," and they cut to commercial as the thing is igniting, and when they get back, they have to go to tape.
+Yeah, I was watching Headline News as I said in my opening. You know, they said it's launching at 22 after, and here they show the ignition. You know, and the girl says, "We'll be right back to cover it," and they cut to commercial as the thing is igniting, and when they get back, they have to go to tape.
 
 [00:36:28] Richard C. Hoagland:  
 I can see you're not on Dish.
@@ -146,7 +146,7 @@ Actually, yes, I am.
 Oh, because you can get NASA Select Direct.
 
 [00:36:37] Art Bell:  
-Well, I know that, but I was happened to be watching. It caught me by surprise. I was watching headline news. I just thought, God, it's igniting, and they're going to commercial.
+Well, I know that, but I was happened to be watching. It caught me by surprise. I was watching Headline News. I just thought, God, it's igniting, and they're going to commercial.
 
 [00:36:45] Richard C. Hoagland:  
 Yes, great new sense. Anyway, no, it was absolutely spectacular. And what was so incredible? It climbed out just at dawn out of the Cape.

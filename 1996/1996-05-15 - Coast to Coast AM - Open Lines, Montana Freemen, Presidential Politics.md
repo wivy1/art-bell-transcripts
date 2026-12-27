@@ -1447,7 +1447,7 @@ Yeah, I thought it was pretty interesting when I seen it. And have you got any m
 Well, I just got a report from somebody who sent a fax and said CNN is reporting that two chupacabras were fighting. A mix of claws and red eyes. That sounds pretty interesting. It does. Yes, thank you very much. Sure. Be better than a Habu mongoose fight, huh, guys? Imagine two Chupacabras. Talk about an ultimate fighting championship. East of the Rockies, you're on the air. Hello.
 
 [01:35:38] Caller 25:  
-Yeah. Last night on CNN, headline news at one thirty, they had a story about the Chupacabra down in Mexico.
+Yeah. Last night on CNN, Headline News at one thirty, they had a story about the Chupacabra down in Mexico.
 
 [01:35:46] Art Bell:  
 Right.

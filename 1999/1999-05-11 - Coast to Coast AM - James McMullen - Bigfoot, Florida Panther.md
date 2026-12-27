@@ -559,7 +559,7 @@ Yeah, this is Paul from Planet Earth. How are you tonight?
 Well, I'm okay, Paul. Good to have an Earthling.
 
 [00:26:15] Caller 10 (Paul):  
-Yeah, hey, I was wondering if anybody else heard what Bill Cosby said on the Today show to Al Roker.
+Yeah, hey, I was wondering if anybody else heard what Bill Cosby said on the Today Show to Al Roker.
 
 [00:26:22] Art Bell:  
 What did he say?

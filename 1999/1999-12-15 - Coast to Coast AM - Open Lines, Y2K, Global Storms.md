@@ -3009,7 +3009,7 @@ Yes, he will. And I'm hoping to send you some information. And I will mark it in
 Okay.
 
 [03:02:44] Caller 40 (Cherry):  
-And I did watch The Stand again tonight on TV. Did you know, by the way, that Mars is being shown, or some planet, as having things rising from the crust, grabbing upward, on the science fiction channel for their logo now?
+And I did watch The Stand again tonight on TV. Did you know, by the way, that Mars is being shown, or some planet, as having things rising from the crust, grabbing upward, on the Science Fiction Channel for their logo now?
 
 [03:03:01] Art Bell:  
 Really.

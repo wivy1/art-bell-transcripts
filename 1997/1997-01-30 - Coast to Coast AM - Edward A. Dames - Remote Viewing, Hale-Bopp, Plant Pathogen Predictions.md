@@ -1063,7 +1063,7 @@ Don't you give really stern warnings about this, about adhering to the protocols
 But when you run against the student, when you run up against, now we screen our students for balance. When you run up against the student who is not balanced and who loses their perspective, there's nothing one can do. Nothing a teacher can do.
 
 [01:40:57] Art Bell:  
-All right, Ed. Hold it right there. We'll be back from the high desert. This is the American CBC network.
+All right, Ed. Hold it right there. We'll be back from the high desert. This is the American CBC Network.
 
 [01:41:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
