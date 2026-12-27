@@ -650,13 +650,37 @@ There we go.
 Mummies, our mummy's sweet. There's no question about that.
 
 [00:50:56] David John Oates:  
-None whatsoever. And let me do another one. This is getting on a little bit. This is actually at six years of age, but it's such an astoundingly clear reversal. I want to play it, and I want to see if you can pick this one out without me telling you. All right,
+None whatsoever. And let me do another one. This is getting on a little bit. This is actually at six years of age, but it's such an astoundingly clear reversal. I want to play it, and I want to see if you can pick this one out without me telling you. Okay?
 
 [00:51:09] Art Bell:  
-All right, all right.
+All right, all right, all right.
 
 [00:51:09] David John Oates:  
-And this is my daughter when she was six, and she had run away from home supposedly, but I'd followed her the whole time, so she was quite safe. I was following you and watching you. I was hiding behind the car, watching what you were doing. Were you? I never knew that. No, because I was being very sneaky. Okay, so you can tell by her tone of voice forward, she's up to something. I never knew that, and I'm going to run that section backwards twice and see if you can pick up, you know, at least one or two words. And do it again. What do you hear there?
+And this is my daughter when she was six, and she had run away from home supposedly, but I'd followed her the whole time, so she was quite safe.
+
+[00:51:19] David John Oates (recording):  
+I was following you and watching you. I was hiding behind the car, watching what you were doing.
+
+[00:51:24] Unknown Speaker 1 (recording):  
+Were you?
+
+[00:51:25] David John Oates (recording):  
+Yeah.
+
+[00:51:27] Unknown Speaker 1 (recording):  
+I never knew that.
+
+[00:51:30] David John Oates (recording):  
+No, because I was being very sneaky.
+
+[00:51:32] David John Oates:  
+Okay, so, you know, you can tell by her tone of voice forward, she's up to something. "I never knew that."
+
+[00:51:40] Art Bell:  
+Yeah.
+
+[00:51:40] David John Oates:  
+And I'm going to run that section backwards twice and see if you can pick up, you know, at least one or two words. And do it again. What do you hear there?
 
 [00:51:56] Art Bell:  
 I'm not sure.
@@ -1108,19 +1132,25 @@ Okay, well, the reversals I generally found the clarity to be down just a touch.
 He was getting tired.
 
 [01:21:57] David John Oates:  
-He was getting tired, and you also had a couple of them come out of left field. It was like, huh, what does that mean? It seemed to have no relationship or context to the forward dialogue. Just, just, just you know, just maybe a half a dozen of them, and you can track it. His mind's drifting. He's going off into some other place. So that's what I noticed. Not at the beginning of the interviews, but towards the end, they would drop off, particularly in clarity, and seem to lose their contextual relationships. So that's what I let's look at another one here. This he's just talking about the general again. I think
+He was getting tired, and you also had a couple of them come out of left field. It was like, huh, what does that mean? It seemed to have no relationship or context to the forward dialogue. Just, just, just you know, just maybe a half a dozen of them, and you can track it. His mind's drifting. He's going off into some other place. So that's what I noticed. Not at the beginning of the interviews, but towards the end, they would drop off, particularly in clarity, and seem to lose their contextual relationships. So that's what I let's look at another one here. This he's just talking about the general again, I think.
 
 [01:22:37] Philip J. Corso (recording):  
-Projects that went out were normal research and development contracts. Makes sense. Yes, they weren't sub rosa or anything like that.
+The projects that went out were normal research and development contracts.
 
-[01:22:45] David John Oates:  
+[01:22:41] Art Bell (recording):  
+Makes sense. Yes.
+
+[01:22:42] Philip J. Corso (recording):  
+They weren't sub rosa or anything like that.
+
+[01:22:45] Art Bell (recording):  
 Right.
 
 [01:22:45] Philip J. Corso (recording):  
-Or any so we can't tell you enough. We put them out in essence.
+Or any, say, we can't tell you enough. We put them out in essence.
 
 [01:22:50] David John Oates:  
-And reversal says you know Roswell boss, and I think he's talking about Trudeau, probably in charge of all the artifacts collected from Roswell. I would imagine.
+And reversal says, "You feel a Roswell boss," and I think he's talking about Trudeau, probably in charge of all the artifacts collected from Roswell. I would imagine.
 
 [01:23:01] Philip J. Corso (recording):  
 You know Roswell boss.
@@ -1165,43 +1195,97 @@ Oh yeah, absolutely. This man is telling the truth. I would say he's probably on
 We've got about a minute.
 
 [01:24:55] David John Oates:  
-Okay, we'll do one very quickly. He's talking about Project Rainbow and a man named John von Neumann. Oh, I just lost it. Let me. All right. Okay, here, here, here it is.
+Okay, we'll do one very quickly. He's talking about Project Rainbow and a man named John von Neumann. Oh, I just lost it. Let me-
+
+[01:25:06] Art Bell:  
+All right.
+
+[01:25:06] David John Oates:  
+Okay, here, here, here it is.
 
 [01:25:08] Philip J. Corso (recording):  
 A file I had in there. It was labeled Project Rainbow.
 
-[01:25:13] Art Bell:  
+[01:25:13] Art Bell (recording):  
 Rainbow.
 
 [01:25:14] Philip J. Corso (recording):  
 Project Rainbow was von Neumann's, John von Neumann's project,
 
 [01:25:18] David John Oates:  
-And the back was. He says Neumann knows it all. Neumann knows it all. Neumann knows it all. Very clear.
+And the backwards, he says, "Neumann knows it all."
+
+[01:25:22] Philip J. Corso (reversed recording):  
+Neumann knows it all.
+
+[01:25:23] Art Bell:  
+Oh!
+
+[01:25:23] David John Oates:  
+Neumann-
+
+[01:25:23] Philip J. Corso (reversed recording):  
+Neumann knows it all.
+
+[01:25:25] David John Oates:  
+Very clear.
 
 [01:25:26] Art Bell:  
-You know, I David, I'm sorry. I get so astounded that I sometimes walk on the second version because I'm sitting here going, "Oh my God, I can't stop myself." Please give it, give us that again, forward and reverse.
+You know, I-
+
+[01:25:27] Philip J. Corso (reversed recording):  
+Neumann knows it all.
+
+[01:25:28] Art Bell:  
+David, I'm sorry. I get so astounded that I sometimes walk on the second version because I'm sitting here going, "Oh my God, I can't stop myself." Please give it, give us that again, forward and reverse.
 
 [01:25:40] David John Oates:  
-And these things are so clear.
+And these things are so clear. I'm amazed myself.
 
-[01:25:41] Art Bell:  
-I'm amazed. I know. I know. Forward and reverse.
+[01:25:42] Art Bell:  
+I know. I know. Forward and reverse.
+
+[01:25:44] Philip J. Corso (reversed recording):  
+Neumann knows it all.
 
 [01:25:45] David John Oates:  
-Oh, that. Okay, let's do it forward. Yeah. Okay, quick heel. We go.
+Oh, that. Okay, let's do it forward.
+
+[01:25:48] Art Bell:  
+Yeah.
+
+[01:25:48] David John Oates:  
+Okay, quick. Here we go.
 
 [01:25:50] Philip J. Corso (recording):  
-It was Rainbow Project Rainbow. Rainbow. Project Rainbow was von Neumann's, John von Neumann's project,
+There. It was labeled Project Rainbow.
+
+[01:25:53] Art Bell (recording):  
+Rainbow.
+
+[01:25:54] Philip J. Corso (recording):  
+Project Rainbow was von Neumann's, John von Neumann's project.
 
 [01:25:58] David John Oates:  
-And Neumann knows it all. Neumann knows it all. Neumann knows it all. I mean, you tell me that's not there.
+And "Neumann knows it all."
+
+[01:25:59] Philip J. Corso (reversed recording):  
+Neumann knows it all. Neumann knows it all.
+
+[01:26:03] David John Oates:  
+I mean, you tell me that's not there. I mean-
 
 [01:26:04] Art Bell:  
-No, that is there. Yeah, there's no doubt. And once more, play that in reverse at regular speed and lie to me.
+No, that is there.
+
+[01:26:06] David John Oates:  
+Yeah, there's no doubt.
+
+[01:26:07] Art Bell:  
+And once more, play that in reverse at regular speed and lie to me.
 
 [01:26:11] David John Oates:  
-Okay. Yeah. True. A cup of coffee. I can't do it. I'm sorry. Okay, let me get for something simple. Newman killed it all. I mean, you can't hear it.
+Okay. Yeah. Trudeau had a cup of coffee. I can't do it. I'm sorry. Okay, let me get for something simple. Neumann, Neumann killed it all. I mean, you can't hear it.
 
 [01:26:29] Art Bell:  
 Ah, there you go, folks. All right, thank you very much, David. Relax. You've done a wonderful job. We will continue with Colonel Corso. Oh my! Ah, that was quite congruous. And when he tries to lie to you don't hear what he tells you to hear, do you? But when he tells you what's really there, you hear it, don't you? Any comments?
@@ -1812,7 +1896,7 @@ All right. Boy, you did some fast work, didn't you?
 [02:14:28] David John Oates:  
 Oh yes, I did. And we're going to start with this conference now. Is he's talking about there? As we know, they haven't had any problems so far. There be no computer resets, etc.
 
-[02:14:42] Unknown Speaker 1 (recording):  
+[02:14:42] Unknown Speaker 2 (recording):  
 There have been no computer resets that plagued us earlier in the mission, and there have been no significant communication problems that also we had some difficulties with earlier.
 
 [02:14:53] David John Oates:  
@@ -1828,10 +1912,10 @@ Oh, they really were. Made their fingers sore. Made your fingers sore. Yeah, the
 Then set even greater land distance rover records on Mars by going a full six meters in autonomous fashion, as will be described later, over to this region behind these two rocks named Calvin and Hobbs.
 
 [02:15:39] David John Oates:  
-Okay, the rover is out hunting around. Two reversals. The first one says, "Reveal the dark city. Reveal the dark city. Absolutely, once again. Now this next one is freaky. This occurred immediately after. I think it. Well, I hope it's metaphoric. That it says, and the white man's skull. We see it now. Sorry, and the white man's skull. Period. We see it now hidden. And the white man's skull. We see it now hidden. I'll talk it. I'll play it, and I'll talk about what I think it means. And
+Okay, the rover is out hunting around. Two reversals. The first one says, "Reveal the dark city. Reveal the dark city. Absolutely, once again. Now this next one is freaky. This occurred immediately after. I think it. Well, I hope it's metaphoric. That it says, and the white man's skull. We see it now. Sorry, and the white man's skull. Period. We see it now hidden. And the white man's skull. We see it now hidden. I'll talk it. I'll play it, and I'll talk about what I think it means.
 
-[02:16:18] Unknown Speaker 1 (recording):  
-The white man's skull. We see it now hidden.
+[02:16:18] Matthew Golombek (reversed recording):  
+And the white man's skull. We see it now hidden.
 
 [02:16:21] Art Bell:  
 David, what were they? Would you please give me the forward portion of that again?
@@ -1845,14 +1929,14 @@ That even greater land distance rover records on Mars by going a full 6 meters i
 [02:16:43] David John Oates:  
 And they just talk about they're traveling behind these two rocks. It's just operations the rovers being put through. And I think we are seeing one of the other things that rover is doing, looking for a city and the remains of something. We'll play those two reversals again.
 
-[02:17:05] Unknown Speaker 1 (recording):  
+[02:17:05] Matthew Golombek (reversed recording):  
 Hurry over barracks, hurry over barracks.
 
 [02:17:08] David John Oates:  
-I mean, you know, a little bit of a tonal glitch on that one. But and the white man's skull, we see it now hidden, and the
+I mean, you know, a little bit of a tonal glitch on that one. But and the white man's skull, we see it now hidden.
 
-[02:17:16] Unknown Speaker 1 (recording):  
-White man's skull we see it now hidden. And the white man's skull we see it now hidden.
+[02:17:16] Matthew Golombek (reversed recording):  
+And the white man's skull we see it now hidden. And the white man's skull we see it now hidden.
 
 [02:17:21] Art Bell:  
 Even I can grasp the metaphoric significance of that.
@@ -2076,7 +2160,7 @@ Sure.
 [02:27:11] David John Oates:  
 This was on a reporter who was actually asked the questions, and it was such a clear reversal. I normally, you know, I just didn't. I quite. I heard it quite by accident when I was rewinding the tape.
 
-[02:27:25] Unknown Speaker 2 (recording):  
+[02:27:25] Unknown Speaker 3 (recording):  
 These very dramatic differences in temperature and wind between five feet up and right down on the surface it suggests that in the immediate neighbourhood of the surface there is in fact a distinct micro environment.
 
 [02:27:39] David John Oates:  
@@ -2136,7 +2220,7 @@ Oh, we've had people in this country do that.
 [02:29:46] David John Oates:  
 Oh, I absolutely know. So he ran on the platform that he'd given up all his illicit life lifestyle. So a reporter comes to him and says, "Well, how do you plan to celebrate now, Mister Hawke?"
 
-[02:29:58] Unknown Speaker 3 (recording):  
+[02:29:58] Unknown Speaker 4 (recording):  
 What do you celebrate? What do you celebrate? What is celebration like now?
 
 [02:30:01] Bob Hawke (recording):  
@@ -2163,7 +2247,7 @@ Well, you know, you really need to play that for the Australian version of 60 Mi
 [02:30:38] David John Oates:  
 I will definitely do that. It's hilarious. Let me run it again.
 
-[02:30:45] Unknown Speaker 3 (recording):  
+[02:30:45] Bob Hawke (reversed recording):  
 Mr. Speaker. No.
 
 [02:30:48] David John Oates:  
@@ -2336,19 +2420,19 @@ And if I can, I'll hunt you down.
 [02:41:52] David John Oates:  
 Oh boy, I better, you better get that investor's house now. Okay. Here's a, here's a fascinating reversal. It's not from a politician or anything. It just shows some of the just some of the interesting aspects of reverse speech. And the reversal is actually on me, and I'm with a client, and she's just telling me a couple of things about herself. And you'll hear me say two things. I say, oh really? And then I say, doing what?
 
-[02:42:24] Unknown Speaker 4 (recording):  
+[02:42:24] Unknown Speaker 5 (recording):  
 Don't laugh, but when you said that word, reminds me of my first business.
 
 [02:42:27] David John Oates (recording):  
 Oh really?
 
-[02:42:29] Unknown Speaker 4 (recording):  
+[02:42:29] Unknown Speaker 5 (recording):  
 I was about nine years old.
 
 [02:42:31] David John Oates (recording):  
 Doing what?
 
-[02:42:32] Unknown Speaker 4 (recording):  
+[02:42:32] Unknown Speaker 5 (recording):  
 Well, back east they used coal in the winter time.
 
 [02:42:37] David John Oates:  
@@ -2429,19 +2513,19 @@ I'm in the office, and my secretary suddenly rushes in.
 [02:44:19] David John Oates (recording):  
 I know it is. Accepting the challenges, accepting what?
 
-[02:44:24] Unknown Speaker 5 (recording):  
+[02:44:24] Unknown Speaker 6 (recording):  
 David!
 
 [02:44:25] David John Oates (recording):  
 Yes?
 
-[02:44:25] Unknown Speaker 5 (recording):  
+[02:44:25] Unknown Speaker 6 (recording):  
 The house is on fire!
 
 [02:44:26] David John Oates (recording):  
 What?
 
-[02:44:27] Unknown Speaker 5 (recording):  
+[02:44:27] Unknown Speaker 6 (recording):  
 The house is on fire!
 
 [02:44:30] David John Oates:  

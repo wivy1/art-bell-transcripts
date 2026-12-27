@@ -2915,13 +2915,31 @@ Now, on the outside, the sheep looked just fine. You know that the hair, you kno
 Minus a bump on the head, yeah.
 
 [02:15:47] Mel Waters:  
-Well, yeah. Well, and he stirred from that, but he started cutting into the sheep, and it looked like the sheep had been cooked. It was the flesh was hot underneath. You know when he started cutting through the sheep here, looked like the sheep had been cooked. Oh my! Now, now these Basque guys-they're pretty good at butchering a sheep there, and they know their way around a sheep, and so they pretty much can butcher a. And they know what to expect when you open up a sheep.
+Well, yeah. Well, and he stirred from that, but he started cutting into the sheep-
+
+[02:15:52] Art Bell:  
+Mm.
+
+[02:15:52] Mel Waters:  
+And it looked like the sheep had been cooked. It was-
+
+[02:15:58] Art Bell:  
+Cooked.
+
+[02:15:58] Mel Waters:  
+The flesh was hot underneath. You know when he started cutting through this sheep here, looked like the sheep had been cooked.
+
+[02:16:05] Art Bell:  
+Oh my!
+
+[02:16:06] Mel Waters:  
+Now, now these Basque guys-they're pretty good at butchering a sheep there, and they know their way around a sheep, and so they pretty much can butcher a. And they know what to expect when you open up a sheep.
 
 [02:16:17] Art Bell:  
 Right.
 
 [02:16:17] Mel Waters:  
-You know, so you know we got the sheep on this table that we you know eat that, and you know this guy is cutting the sheep open here, and he gets it so he can look inside and see the internal organs like he's going to eviscerate the sheep.
+You know, so you know we got the sheep on this table that we, you know, eat at, and you know this guy is cutting the sheep open here, and he gets it so he can look inside and see the internal organs like he's going to eviscerate the sheep.
 
 [02:16:36] Art Bell:  
 Right.

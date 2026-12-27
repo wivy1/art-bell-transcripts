@@ -34,7 +34,13 @@ Ah, yes, sir. Where are you?
 Well, I'm up here from Fort Worth in my little airplane. It's a Long-EZ I built myself. It's a Burt Rutan design, with a forward canard. I'm not sure if you know the kind. An experimental aircraft.
 
 [00:00:46] Art Bell:  
-No, I'm not. No, tell me about it. What kind of airplane is it?
+No, I'm not.
+
+[00:00:47] Caller 1 (Jimmy Joe):  
+Classified that, but not anymore.
+
+[00:00:49] Art Bell:  
+No, tell me about it. What kind of airplane is it?
 
 [00:00:51] Caller 1 (Jimmy Joe):  
 Well, it's a Long-EZ. It's got 120 horsepower, Lycoming in it. But we had it bored, stroked, and fixed it up a little bit. It usually flies around 140, 160 indicated airspeed. I'm right now at 7,000 feet. You know where this place called Indian Springs is?
