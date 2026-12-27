@@ -656,13 +656,19 @@ There is a long history, yes.
 There is a long history, and somehow it's connected to the military base that's out there. There's a lot of really creepy, weirdo things that have to do with that base, and we can talk about that later.
 
 [01:04:03] Ronnie Rennae Foster:  
-Yes. So going back to our demon that's in the egg. So
+Yes.
+
+[01:04:04] Art Bell:  
+All right.
+
+[01:04:04] Ronnie Rennae Foster:  
+So going back to our demon that's in the egg. So
 
 [01:04:09] Laura Lee Mistycah:  
-So we're in this circle, and then one of the girls says, "I've got to go in and get the ghosts out." And so she goes back to the hotel, and then Ronnie said, "I'm going to go with her." Okay,
+So we're in this circle, and then one of the girls says, "I've got to go in and get the ghosts out." And so she goes back to the hotel, and then Ronnie said, "I'm going to go with her."
 
 [01:04:22] Art Bell:  
-I've got to stop you and ask you a question. You know, for a lot of people out there, their BS meter is going really high.
+Okay, I've got to stop you and ask you a question. You know, for a lot of people out there, their BS meter is going really high.
 
 [01:04:28] Ronnie Rennae Foster:  
 Yep, yep.
@@ -674,25 +680,25 @@ And they're saying, "Oh come on, a ghost nobody can see except you gals. An egg 
 It could,
 
 [01:04:46] Laura Lee Mistycah:  
-It could be. But all the people that were there were seeing the same thing, except for the guy that was watching from the hotel.
+It could be. But all the people that were there were not- were seeing the same thing, except for the guy that was watching from the hotel.
 
 [01:04:55] Ronnie Rennae Foster:  
 And it gets better.
 
 [01:04:55] Laura Lee Mistycah:  
-And it gets better. Yeah. If you think this is BS, meters are going off now.
+And it gets better. Yeah.
 
-[01:05:00] Ronnie Rennae Foster:  
-Wait till you hear the rest.
+[01:04:57] Art Bell:  
+Okay.
 
-[01:05:02] Art Bell:  
-Yeah,
+[01:04:57] Laura Lee Mistycah:  
+If you think this is BS, meters are going off now, wait till you hear the rest.
 
-[01:05:02] Laura Lee Mistycah:  
-Because when
+[01:05:02] Ronnie Rennae Foster:  
+Yeah, because when we're used to-
 
 [01:05:03] Art Bell:  
-We're you're going to drive them right over to the peg, huh?
+You're going to drive them right over to the peg, huh?
 
 [01:05:05] Ronnie Rennae Foster:  
 Oh yeah, and we're and we don't, you know, we're used to that because we do a lot of things within our mind and our thinking because we know how important thoughts really are, and creativity and imagination. If you imagine it, so.

@@ -371,10 +371,10 @@ The psychomanteum.
 Yes. So there are lots of people who are doing interesting work along this line, and that's another indication that the soul continues on. Some people think that they go on to other lifetimes. Some people think they go on to another level, plane of existence. And George Meek's book, *Enjoy Your Own Funeral*, has.
 
 [00:44:39] Art Bell:  
-Enjoy your own
+Enjoy your own funeral?
 
 [00:44:40] R. Leo Sprinkle:  
-Funeral. Yeah, Enjoy Your Own Funeral. He wrote an earlier book called After Life, After Death, What Happens, or something like that. He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
+Yeah, Enjoy Your Own Funeral. He wrote an earlier book called After Life, After Death, What Happens, or something like that. He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
 
 [00:45:31] Art Bell:  
 God, I love the title of that book. Enjoy Your Own Funeral.
@@ -383,10 +383,16 @@ God, I love the title of that book. Enjoy Your Own Funeral.
 Enjoy Your Own Funeral.
 
 [00:45:35] Art Bell:  
-Obviously, it's suggesting you can, in effect, attend attend and actually be there, and really find out what people were thinking. Like those who are truly mourning, and those are really secretly going. I always hated
+Obviously, it's suggesting you can, in effect-
 
-[00:45:48] R. Leo Sprinkle:  
-That a little bit. Yeah, it's a good book, both from an evidential standpoint as well as personal information that he gathered from other people who were in communication with him about their experiences. It's a Galde Press out of Minnesota, and shows some photographs that indicate the personality, or the ghost, or whatever you want to call the spirit of a dead person, could be seen. His wife, for example, could be seen at her funeral.
+[00:45:39] R. Leo Sprinkle:  
+Attend.
+
+[00:45:39] Art Bell:  
+Attend, that's right, be there, and really find out what people were thinking. Like those who are truly mourning, and those are really secretly going, "I always hated that son of a bitch."
+
+[00:45:50] R. Leo Sprinkle:  
+Yeah, it's a good book, both from an evidential standpoint as well as personal information that he gathered from other people who were in communication with him about their experiences. It's a Galde Press out of Minnesota, and shows some photographs that indicate the personality, or the ghost, or whatever you want to call the spirit of a dead person, could be seen. His wife, for example, could be seen at her funeral.
 
 [00:46:20] Art Bell:  
 I frequently do shows in which I simply invite the audience to call and tell real ghost stories.
@@ -589,10 +595,10 @@ Yes, I read the newsletter. I don't stay up to listen, but if I had the ability 
 First of all, it's not what I've done. I was wrong. It's not what I've done. I have. I've just been the facilitator, and I decided to try some experiments and they all worked. And I tried quite a number of experiments with regard to producing rain where there was none, nor forecast any to be any, and it worked every time. We tried a couple of healings; they worked absolutely. Both people said they absolutely felt strong energy. I know all this sounds like woo-woo stuff, but I'm telling you,
 
 [01:10:13] R. Leo Sprinkle:  
-Oh, it's
+Oh, it's powerful.
 
 [01:10:14] Art Bell:  
-It's powerful. It absolutely worked, and so then, would you think it would be true that many minds, concentrating on some result or influence, are more powerful than a single mind at that attempt?
+It absolutely worked, and so then, would you think it would be true that many minds, concentrating on some result or influence, are more powerful than a single mind at that attempt?
 
 [01:10:29] R. Leo Sprinkle:  
 Yes, Aron and Aron's book, *The Maharishi Effect*, shows the results of studies that were done in terms of crime prevention and in terms of other social effects. So, the caller who saying that things are getting worse. Well, Socrates said that society was going to the dogs, and so we hear that in the Bible too.
@@ -984,7 +990,19 @@ Have you met Colm Kelleher?
 No, I haven't.
 
 [01:34:28] Art Bell:  
-Okay, well, he works. Actually, Colm now heads up NIDS, and he came on the program, this program, and talked about the ranch, a ranch they had purchased where some odd things were going on, and we don't disclose where that ranch is. Anyway, one of the things he said is that one of their observers, scientists, on that ranch, using night vision equipment, saw-I know this is going to sound weird-but a misty light-filled hole begin to form while looking across a field. A kind of a swirling hole. Saw a being of some sort come through it, and saw it close up again.
+Okay, well, he works-
+
+[01:34:29] R. Leo Sprinkle:  
+Not that I know.
+
+[01:34:30] Art Bell:  
+Actually, Colm now heads up NIDS.
+
+[01:34:33] R. Leo Sprinkle:  
+Mm.
+
+[01:34:33] Art Bell:  
+And he came on the program, this program, and talked about the ranch, a ranch they had purchased where some odd things were going on, and we don't disclose where that ranch is. Anyway, one of the things he said is that one of their observers, scientists, on that ranch, using night vision equipment, saw-I know this is going to sound weird-but a misty light-filled hole begin to form while looking across a field. A kind of a swirling hole. Saw a being of some sort come through it, and saw it close up again.
 
 [01:35:11] R. Leo Sprinkle:  
 Interesting.

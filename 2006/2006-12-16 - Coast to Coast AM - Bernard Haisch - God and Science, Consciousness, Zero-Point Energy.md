@@ -29,7 +29,7 @@ Yes, sir.
 My grandfather, back in 1960s, late '60s, early '70s, got me into listening to ham radio, and then I bought one of those multi-band radios. Moved up to police scanners and all that, and now I live in Kauai, Hawaii, on the very, very north point, and I tune in on AM radios, and I can go literally click by click and pick up a station from everywhere. I can pick you up on KFI from Los Angeles.
 
 [00:23:13] Art Bell:  
-Oh,
+Oh, no kidding.
 
 [00:23:13] Caller 1 (Ken):  
 KOGO from San Diego.
