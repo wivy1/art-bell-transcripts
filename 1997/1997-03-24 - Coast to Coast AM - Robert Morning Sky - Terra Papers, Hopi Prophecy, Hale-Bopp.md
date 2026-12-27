@@ -1777,7 +1777,7 @@ See,
 Then should the alarm be sounded or not?
 
 [02:45:58] Art Bell:  
-Okay, look, I appreciate your call. I don't argue with what you believe, but it's obvious that if the little green guys came down and began to come down the ramp, you definitely go postal on them, and you know it. So, you know, I wasn't putting you down. I was just observing. East of the Rockies, you're on the air.
+Okay, look, I appreciate your call. I don't argue with what you believe, but it's obvious that if the little green guys came down and began to come down the ramp, you'd definitely go postal on them, and you know it. So, you know, I wasn't putting you down. I was just observing. East of the Rockies, you're on the air.
 
 [02:46:16] Caller 22:  
 Yes. Is this Mister Bell?
@@ -1786,13 +1786,19 @@ Yes. Is this Mister Bell?
 No, it's Howard Stern.
 
 [02:46:21] Caller 22:  
-Ah, no, your art.
+Ah, no, you're Art.
 
 [02:46:24] Art Bell:  
 Thank you.
 
 [02:46:25] Caller 22:  
-Yes, I wanted to ask you, if regarding these prophecies and things, There was something that kind of struck me a few nights ago. They were talking about the planet Jupiter, and they one of the moons was called Europa.
+Yes, I wanted to ask you, um, it- regarding these prophecies and things, there was something that kind of struck me a few nights ago. They were talking about the planet Jupiter?
+
+[02:46:36] Art Bell:  
+Mm-hmm.
+
+[02:46:37] Caller 22:  
+And they s- uh, one of the moons was called Europa?
 
 [02:46:40] Art Bell:  
 Europa, that's correct.

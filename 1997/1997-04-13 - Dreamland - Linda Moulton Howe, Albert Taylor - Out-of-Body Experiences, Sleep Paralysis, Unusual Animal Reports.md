@@ -2077,25 +2077,25 @@ Well, yes, definitely. The physical things I've been right 100% of the time. Now
 Ah.
 
 [02:33:20] Albert Taylor:  
-Now regarding Area 51, I got a secret clearance for the last 20 years, so there's a lot of stuff that I know that I can't share with you, even if I knew about that stuff.
+Now regarding Area 51, I got a secret clearance for the last 20 years, so there's a lot of stuff that I know that I can't share with you, even if I knew about that stuff. So-
 
 [02:33:30] Art Bell:  
-So
+Well-
 
 [02:33:30] Albert Taylor:  
 There's a lot more than that going on that I haven't told.
 
 [02:33:33] Art Bell:  
-And I suspect if you did talk about that stuff, you would be in violation of your security. I have yes,
+And I suspect if you did talk about that stuff, you would be in violation of your security oath.
 
 [02:33:38] Albert Taylor:  
-I
+I ha- Yes, I-
 
 [02:33:38] Art Bell:  
-And I can just
+And I can just-
 
 [02:33:39] Albert Taylor:  
-Briefing.
+Definitely had the briefing.
 
 [02:33:39] Art Bell:  
 And I can just see you sitting there saying, "Well, look, I didn't get the information from my clearance. I got it while I was soul traveling."
@@ -2104,10 +2104,10 @@ And I can just see you sitting there saying, "Well, look, I didn't get the infor
 Oh, that would go over real well.
 
 [02:33:48] Art Bell:  
-Tell it to the judge. Yep. Let's see. West of the. East of the Rockies.
+Tell it to the judge. Yep. Let's see. West of the, uh- East of the Rockies.
 
-[02:33:54] Albert Taylor:  
-I don't want any black helicopters showing up at my house.
+[02:33:53] Albert Taylor:  
+Plus, I don't want any black helicopters showing up at my house.
 
 [02:33:57] Art Bell:  
 East of the Rockies. You're on the air with Albert Taylor.

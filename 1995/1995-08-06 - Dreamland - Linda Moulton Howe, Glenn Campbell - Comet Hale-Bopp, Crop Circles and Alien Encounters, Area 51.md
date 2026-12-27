@@ -308,13 +308,13 @@ This is a very serious accountability issue and one of the major issues that I a
 All right. Well, let's consider something and its probability, Glenn. The F-117 was developed at least in part or or the majority of it up in that area, correct?
 
 [00:30:24] Glenn Campbell:  
-It was test from
+It was test fl- from here
 
 [00:30:26] Art Bell:  
-Here and
+Test- Yeah.
 
 [00:30:26] Glenn Campbell:  
-Assembled here. Yes.
+And assembled here, yes.
 
 [00:30:27] Art Bell:  
 Right. It's now been the F-117 wing is gone. I think to New Mexico or someplace or another. And is it not fair to imagine or project that if the F-117 is now an operational aircraft, a very black project, but it's now operation. I mean, it's out there. It's like on the product off the production line and flying. Then, with the annexation of additional lands around there, that means the base is definitely still active. So they must be a generation or maybe two or more ahead of the F-117. We can only imagine what that might be.

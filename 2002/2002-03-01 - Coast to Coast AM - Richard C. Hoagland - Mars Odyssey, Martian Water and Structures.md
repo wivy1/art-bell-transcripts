@@ -1385,7 +1385,7 @@ I know.
 Look at the intense.
 
 [01:41:19] Art Bell:  
-It looks like a honeycomb.
+It looks like a honeycomb, Richard.
 
 [01:41:20] Richard C. Hoagland:  
 Exactly.
@@ -1397,19 +1397,28 @@ Yeah, a honeycomb.
 It looks like an ancient Anasazi ruin, actually, boys and girls.
 
 [01:41:27] Art Bell:  
-Actually, it does. How big is what we're seeing? Can you give me a scale?
+Actually, it does. How- how big is what we're seeing?
+
+[01:41:30] Richard C. Hoagland:  
+Okay.
+
+[01:41:30] Art Bell:  
+Can you give me a scale?
 
 [01:41:31] Richard C. Hoagland:  
-Each of these-
+Each of- each of these, uh-
 
 [01:41:33] Art Bell:  
-Oh, I'm sorry. Image is sixty-five miles by-
+Oh, I'm sorry. Image is 65 miles by-
 
-[01:41:35] Art Bell:  
-Sixty-five by twenty. Okay.
+[01:41:35] Richard C. Hoagland:  
+Is 65 by 20.
+
+[01:41:36] Art Bell:  
+20. Okay.
 
 [01:41:37] Richard C. Hoagland:  
-So each of these regions is about 3 miles across. These honeycombs.
+So each of these regions is about, uh, fi- 3 miles across. These honeycombs.
 
 [01:41:43] Art Bell:  
 Wow.
