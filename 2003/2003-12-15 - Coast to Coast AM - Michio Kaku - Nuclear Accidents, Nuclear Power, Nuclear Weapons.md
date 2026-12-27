@@ -1697,7 +1697,7 @@ And we have over 30 million hits on that website.
 I bet you.
 
 [02:10:12] Michio Kaku:  
-And you know, thanks to you, of course. And I have two books coming out next year. In April, I have a modern biography of Albert Einstein in time for the centennial. The centennial of relativity is 2005. 200 hundred years of E equals MC squared.
+And you know, thanks to you, of course. And I have two books coming out next year. In April, I have a modern biography of Albert Einstein in time for the centennial. The centennial of relativity is 2005. Two- hundred years of E equals MC squared.
 
 [02:10:31] Art Bell:  
 You've really been busy.
