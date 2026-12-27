@@ -1068,7 +1068,19 @@ And when are they? And when are
 Future humans?
 
 [01:57:41] Art Bell:  
-And when are they? I was going to say. Well, the point is, Doctor, I've got to ask you about something. If I don't, my fax machine will burn up. Everybody asks you. It's got to be the question, and you have to have targeted it. I hope. High art. Can you ask the doctor, please, if Oswald was the lone gunman?
+And when are they? I was going to say. Well, the point is, Doctor, I've got to ask you about something. If I don't, my fax machine will burn up. Everybody asks you. It's got to be the question.
+
+[01:57:52] Courtney Brown:  
+Right.
+
+[01:57:52] Art Bell:  
+And you have to have targeted it. I hope.
+
+[01:57:55] Courtney Brown:  
+Okay.
+
+[01:57:56] Art Bell:  
+"Hi, Art, can you ask the doctor, please, if Oswald was the lone gunman?"
 
 [01:58:03] Courtney Brown:  
 Oh, well, let me say, you know, I'm going to give you an answer that you're not going to be satisfied with, but I'm going to give it to you anyway. We have targeted the assassination of JFK for sure, but we have not made a project out of it which would answer that question. We send trainees there regularly, and we do in fact get. In fact, one of the sessions of a trainee doing the JFK assassination is up on our web page.
@@ -1640,7 +1652,13 @@ Back now to Doctor Brown. Doctor, they want you to talk more about the Greys. I'
 They're from another planet. They're clearly not future humans. They're from another star system in our galaxy. We're not dealing with galaxies that are far away. By the way, we must understand something that's very exciting. One of the remote viewing sessions that was introducing this concept, we've later gotten it much more thoroughly. But the remote viewing that I've written about in the book, Cosmic Voyage, one of the remote viewing sessions indicated that we, when we got to the Galactic Federation headquarters, we actually had an interview. The military remote viewing was never interactive. It was always just they disregarded any interaction, basically what happened. But we have gotten it to the point where we actually, with telepathically capable beings, you actually can get information backward and forward when you're doing the remote viewing. Professionals can, and what we found out was that the Galactic Federation actually needs us. We're not just kids coming out of the daycare camp. There's actually a role for us to play. The Galactic Federation is not spread throughout the entire galaxy, and there's, you know, there's. It's literally like the Star Trek series. The Federation is expanding, and there's literally worlds to explore, and so on, like that.
 
 [03:07:16] Art Bell:  
-Somehow, I'm not surprised. What you seem to suggest, though, is that genetically, without tampering, without changing genetically, a race, any race, really, is ultimately doomed.
+Somehow, I'm not surprised. What you seem to suggest, though, is that genetically, without tampering, without changing genetically-
+
+[03:07:27] Courtney Brown:  
+Mm-hmm.
+
+[03:07:28] Art Bell:  
+A race, any race, really, is ultimately doomed.
 
 [03:07:33] Courtney Brown:  
 No, no, no. Listen, listen, listen, listen.

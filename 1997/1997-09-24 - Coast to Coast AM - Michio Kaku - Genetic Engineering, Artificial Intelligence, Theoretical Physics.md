@@ -1436,7 +1436,13 @@ So personally, I think it's not the way to go because we are the most vulnerable
 Is it feasible? Last question. We're at the bottom of the hour, and I ignore the audience. And we're going to go to the phones. I promise. When we come back, is it feasible to collect power from the sun in space and bring it to Earth via microwave?
 
 [02:10:54] Michio Kaku:  
-Yes, that's being looked at. Now we're talking maybe 50 years into the future. There are some drawbacks. You know, satellites move, and therefore, you know, if you have like a magnifying glass magnifying all that solar energy to a point, that point moves.
+Yes, that's being looked at. Now we're talking maybe 50 years into the future. There are some drawbacks. You know, satellites move, and therefore, you know, if you have like a magnifying glass magnifying all that solar energy to a point-
+
+[02:11:07] Art Bell:  
+That's right.
+
+[02:11:07] Michio Kaku:  
+That point moves.
 
 [02:11:09] Art Bell:  
 Oh, we're in trouble.
@@ -1448,10 +1454,34 @@ Then we're in trouble. We could knock out a city.
 There was a movie, actually a book written called Sunstroke about that.
 
 [02:11:16] Michio Kaku:  
-You got to be careful. And if the satellite is very far away, so they're stationary. That's 20,000 miles away. Then you can't get much of a magnification effect. So either they're close up, dangerous, and they move, or they're far away, stationary, and you don't get much energy coming in.
+Uh-huh. So you got to be careful. And if the satellites are very far away, so they're stationary. That's 20,000 miles away.
+
+[02:11:23] Art Bell:  
+Mm-hmm.
+
+[02:11:23] Michio Kaku:  
+And then you can't get much of a magnification effect. So either they're close up, dangerous, and they move, or they're far away, stationary, and you don't get much energy coming out.
 
 [02:11:32] Art Bell:  
-Hopefully stationary. The satellite I'm using, GE One. Interestingly, a couple of weeks ago, Doctor, suddenly lost Earth lock. Is what GE Americom said, and we went off the air. It was quite an incident. That's right. Oh, that is right. Yes, Doctor, stay right where you are, and we'll be right back. This is Coast to Coast AM.
+Hopefully stationary. The satellite I'm using, GE-1.
+
+[02:11:36] Michio Kaku:  
+Mm-hmm.
+
+[02:11:37] Art Bell:  
+Interestingly, a couple of weeks ago, Doctor, suddenly lost Earth lock,
+
+[02:11:44] Michio Kaku:  
+Mm-hmm.
+
+[02:11:44] Art Bell:  
+is what GE Americom said, and we went off the air. It was quite an incident.
+
+[02:11:49] Michio Kaku:  
+That's right.
+
+[02:11:49] Art Bell:  
+Doc- Yeah, oh, that is right. Yes, Doctor, stay right where you are, and we'll be right back. This is Coast to Coast AM.
 
 [02:12:05] Ross Mitchell (recording):  
 Now here again is Art.

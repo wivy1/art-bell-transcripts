@@ -1514,10 +1514,10 @@ I think you know it would increase the power.
 It's worth a try.
 
 [02:17:19] Caller 18 (Carol):  
-Ask them to do it.
+Ask them to do it. I bet they will.
 
 [02:17:21] Art Bell:  
-I bet they will. Well, we'll be monitoring over 48 hours now, so we'll see.
+All right. Well, we'll be monitoring over 48 hours now, so we'll see.
 
 [02:17:25] Caller 18 (Carol):  
 Okay.

@@ -53,10 +53,16 @@ It was terrific.
 We had advertising. We did here. I saw it everywhere. There was a big buildup, and I would bet that the ratings were quite good in the beginning.
 
 [00:05:53] Bryce Zabel:  
-They were. They were very good. Or at the very least, I'd say they were more than acceptable. They were strong. And then, of course, the thing is, Dark Skies is a challenging kind of series. A lot of series. Let's take an example-not to trash the series, but just as an example. You take a look at either a Doctor Quinn, which was our competition, or any number of shows like that. Every week, you know, it'll be a different kind of story, and if you miss one week, it won't matter because it's all very much, you know, modular-one one episode or another. Sure. And you take a look at Dark Skies, and what we're telling is kind of an epic story, gone with the wind, with aliens. And I think some of the people may have thought, if they missed an episode or two, that maybe they couldn't catch up. I don't happen to think that was true, but I think people might have thought that. And then, of course, when you're preempted for three weeks, people think they missed something, even though they didn't, and then they feel like they shouldn't. Well, they actually think after
+They were. They were very good. Or at the very least, I'd say they were more than acceptable. They were strong. And then, of course, the thing is, Dark Skies is a challenging kind of series. A lot of series. Let's take an example-not to trash the series, but just as an example. You take a look at either a Doctor Quinn, which was our competition, or any number of shows like that. Every week, you know, it'll be a different kind of story, and if you miss one week, it won't matter because it's all very much, you know, modular-one one episode or another.
+
+[00:06:27] Art Bell:  
+Sure.
+
+[00:06:28] Bryce Zabel:  
+And you take a look at Dark Skies, and what we're telling is kind of an epic story, Gone with the Wind, with aliens. And I think some of the people may have thought, if they missed an episode or two, that maybe they couldn't catch up. I don't happen to think that was true, but I think people might have thought that. And then, of course, when you're preempted for three weeks, people think they missed something, even though they didn't, and then they feel like they shouldn't.
 
 [00:06:49] Art Bell:  
-Three weeks they think you're canceled.
+Well, they actually think after three weeks, they think you're canceled.
 
 [00:06:51] Bryce Zabel:  
 Well, in this environment, because let's face it, what have the networks done historically? But had a very hair trigger on these things and pulled shows off. I mean, there's one legendary show I don't remember what it was, but it got canceled between… Well, somebody was flying in an airplane from the east coast to the west coast. So you know they take you off pretty quickly these days.
@@ -437,13 +443,34 @@ It's same concept.
 Yeah, I have to confess, I didn't see Invasion. I, you know, I didn't think it would be nearly as good as Dark Skies.
 
 [00:31:22] Bryce Zabel:  
-You know, so you you just you try to make your thing as distinctive as you can. I mean, to be honest with you, I laughed when you said I heard from his estate. The only person I've heard from is a, I guess a convicted murderer who's suing us from his cell in a California state prison. Really? Oh, charming. What is the who claims to have created dark skies? Holy! Oh,
+You know, so you you just you try to make your thing as distinctive as you can. I mean, to be honest with you, I laughed when you said I heard from his estate. The only person I've heard from is a, I guess a convicted murderer who's suing us from his cell in a California state prison,
 
-[00:31:45] Caller 3 (David):  
-No kidding. I have to confess, I'm the thing I'm going to miss is what how you're going to deal with the Star Trek fan phenomenon.
+[00:31:41] Art Bell:  
+Really?
+
+[00:31:42] Caller 3 (David):  
+Oh, charming.
+
+[00:31:42] Art Bell:  
+What is the-
+
+[00:31:43] Bryce Zabel:  
+who claims to have created Dark Skies.
+
+[00:31:45] Art Bell:  
+Oh, no kidding.
+
+[00:31:47] Caller 3 (David):  
+I have to confess, I'm- the thing I'm going to miss is what- how you're going to deal with the Star Trek fan phenomenon.
 
 [00:31:54] Art Bell:  
-Ah, good point, Bryce. Very good point. Star Trek. You may recall, sure. It debuted. It was incredible. People loved it the way they loved Dark Skies, and then it got in trouble.
+Ah, good point, Bryce. Very good point. Star Trek. You may recall,
+
+[00:32:00] Bryce Zabel:  
+Sure.
+
+[00:32:01] Art Bell:  
+it debuted. It was incredible. People loved it the way they loved Dark Skies, and then it got in trouble.
 
 [00:32:11] Bryce Zabel:  
 Well, you know why? It's because when you play at the number one network level, they're looking for home runs. That's the game they play. So Star Trek wasn't a home run in its run on NBC, and it took time to build to the phenomenon it is now. And we weren't a home run on our first season either.

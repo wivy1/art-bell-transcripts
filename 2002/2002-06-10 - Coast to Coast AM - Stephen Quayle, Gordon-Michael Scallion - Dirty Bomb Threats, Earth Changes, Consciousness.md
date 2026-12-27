@@ -23,22 +23,34 @@ Ah, they're talking pretty much initial radiation deaths.
 Really, really,
 
 [00:06:57] Stephen Quayle:  
-Secondary radiation deaths would be in the couple hundred thousand. But our
+Secondary radiation deaths would be in the couple hundred thousand. But Art-
 
 [00:07:01] Art Bell:  
-Oh my God, no, wait a minute. There are, you know, I watch CNN, and there are varying degrees of radiation you could have, up to probably the worst of it all, and that would be, say, the spent fuel rods of a nuclear reactor, which they went out of their way on the networks to suggest are very safe, that nobody could really get there. You know, that's really rotten, dirty, bad, bad, bad, pluton- bad plutonium, very bad.
+Oh my God, no, wait a minute. There are, you know, I watch CNN, and-
+
+[00:07:07] Stephen Quayle:  
+Right.
+
+[00:07:08] Art Bell:  
+there are varying degrees of radiation you could have, up to probably the worst of it all, and that would be, say, the spent fuel rods of a nuclear reactor, which they went out of their way on the networks to suggest are very safe, that nobody could really get there. You know, that's really rotten, dirty, bad, bad, bad, pluton- bad plutonium, very bad.
 
 [00:07:31] Stephen Quayle:  
-Plutonium is one of the most poisonous substances in the world, and you're talking about the former Soviet Union not having very good controls. So I think that people need to understand that you know spent reactor rods are one thing, but when you've got absolute you know plutonium 39, you have a poisonous substance that has a half-life of twenty-some thousand years. And the point that most people don't recognize is again, giving the prevailing winds, the time of day, and the amount of underlying explosives. I think that people have got to understand that the economic ramifications you would pretty much poison DC. Obviously, everyone's going to have to move out of there, and the same thing with New York. You know, I think Osama bin Laden has gone more than on.
+Plutonium is one of the most poisonous substances in the world, and you're talking about the former Soviet Union not having very good controls. So I think that people need to understand that you know spent reactor rods are one thing, but when you've got absolute you know plutonium 39, you have a poisonous substance that has a half-life of twenty-some thousand years. And the point that most people don't recognize is again, giving the prevailing winds, the time of day, and the amount of underlying explosives. I think that people have got to understand that the economic ramifications you would pretty much poison DC. Obviously, everyone's going to have to move out of there, and the same thing with New York. You know, I think Osama bin Laden has gone more than on record-
 
 [00:08:12] Art Bell:  
-You could poison, you could poison an entire city and make it unlivable.
+You could poison, you could poison an entire city and make it unlivable?
 
 [00:08:16] Stephen Quayle:  
-Yes, I think that.
+Yes. I think that's the-
 
 [00:08:17] Art Bell:  
-See now they're not really saying these kinds of things. They don't want to tell it like it is on the networks. They're just not saying that. They're saying that it would kill relatively few people.
+See now they're not really saying these kinds of things-
+
+[00:08:21] Stephen Quayle:  
+They don't want to tell it like it is, Art.
+
+[00:08:23] Art Bell:  
+on the networks. They're just not saying that. They're saying that it would kill relatively few people.
 
 [00:08:27] Stephen Quayle:  
 Right.
