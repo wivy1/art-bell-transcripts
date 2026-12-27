@@ -1338,7 +1338,7 @@ All right, can you give us the conditions of what does and does not represent a 
 For what?
 
 [01:27:02] Art Bell:  
-Well, for example, what you're telling us right now brushes up against the edge of a paradox because it may be that what you're saying will give somebody in this time line an idea to go ahead and start doing what you just said.
+Well, for example, what you're telling us right now brushes up against the edge of a paradox because it may be that what you're saying will give somebody in this timeline an idea to go ahead and start doing what you just said.
 
 [01:27:17] Caller 14 (Mike):  
 That's actually hoped to be the idea to prevent because it's already started right now. The work on that. What I'm trying to do is raise the awareness to keep that work from going forward.

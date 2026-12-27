@@ -893,7 +893,7 @@ You had a guy on there a couple weeks ago, about a week and a half, two weeks ag
 That's correct.
 
 [01:04:35] Caller 12:  
-Well, you had a guest on there. He said that he had been involved in remote viewing back aways in the '70s, and they had come up with- they'd come across some cases where the- they were all getting the exact same thing, very accurate, but it was accurately wrong. Ah. He never could explain that.
+Well, you had a guest on there. He said that he had been involved in remote viewing back a ways in the '70s, and they had come up with- they'd come across some cases where the- they were all getting the exact same thing, very accurate, but it was accurately wrong. Ah. He never could explain that.
 
 [01:04:53] Art Bell:  
 That's correct. Yes.

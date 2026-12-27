@@ -398,7 +398,7 @@ Yes.
 Well, I heard that it might be possible, for example, to have as many as hundreds of people up there in such a space station that could be built from these things, and moreover that it could be boosted up out of orbit, and you could take a tour of the moon and back.
 
 [00:56:50] Richard C. Hoagland:  
-Absolutely. Again, a time line. Once you're in Earth orbit, you're halfway to anywhere, and with the coming online of more advanced conventional propulsion like ion and plasma and whatever, or coming online of the most extraordinary exotic physics that Gene and I are going to discuss later this evening, which is not really science fiction anymore. You know, the solar system has been waiting, as I said earlier today in another context, and that is the kind of surprise that I was telling you off the air that I want to talk about tonight briefly.
+Absolutely. Again, a timeline. Once you're in Earth orbit, you're halfway to anywhere, and with the coming online of more advanced conventional propulsion like ion and plasma and whatever, or coming online of the most extraordinary exotic physics that Gene and I are going to discuss later this evening, which is not really science fiction anymore. You know, the solar system has been waiting, as I said earlier today in another context, and that is the kind of surprise that I was telling you off the air that I want to talk about tonight briefly.
 
 [00:57:20] Art Bell:  
 Oh, you would tell me it was a surprise. You wouldn't tell me what it was.

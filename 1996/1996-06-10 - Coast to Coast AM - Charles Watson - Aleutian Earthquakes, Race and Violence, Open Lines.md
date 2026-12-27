@@ -1636,7 +1636,7 @@ Who'd you talk to? Must not been the people that were there, huh? We were-
 Well, obviously, the people who were fighting fire at the time were fighting fire and couldn't call. But we talked to people all over that area who were within, you know, just a few miles of it, or even closer. Well,
 
 [01:31:30] Caller 14 (Bear Paw):  
-You know, this is going to be something that's going to be hard to come out of my mouth, being an anti-government kind of person. I'm not a Freemen. I'm definitely a poorman now, though. We got burnt to the ground, but that's-
+You know, this is going to be something that's going to be hard to come out of my mouth, being an anti-government kind of person. I'm not a Freemen. I'm definitely a poor man now, though. We got burnt to the ground, but that's-
 
 [01:31:41] Art Bell:  
 I'm sorry.

@@ -158,7 +158,7 @@ Oh, Dateline, Dateline, Dateline. And they said, "You know, there's not one shre
 Well, now wait a minute, wait a minute, wait a minute. It is true that Roswell has a couple of museums, but so what? The museums did not predate the crash.
 
 [00:22:46] Caller 2:  
-Well, and they never talked to one of the bonafide people who had anything really to do with it. Just a couple of farmers that said, "Well, you know, I think I know what happened." And they said, "There's no witnesses. There's no evidence that anything actually happened." And we did talk to the government, and the government's last word was that it wasn't a weather balloon, but it was some sort of other testing device. It was called
+Well, and they never talked to one of the bona fide people who had anything really to do with it. Just a couple of farmers that said, "Well, you know, I think I know what happened." And they said, "There's no witnesses. There's no evidence that anything actually happened." And we did talk to the government, and the government's last word was that it wasn't a weather balloon, but it was some sort of other testing device. It was called
 
 [00:23:09] Art Bell:  
 A balloon train. Yeah. It wasn't a balloon. It was a different kind of balloon. That's what they're saying. All right, sir, I've got to wander along here. Thank you.

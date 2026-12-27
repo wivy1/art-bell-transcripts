@@ -734,7 +734,7 @@ Well, you've got that right.
 Physicians, rightfully so, are scared to death over losing their license for treating people who are in pain with adequate. And I say that again, with adequate amounts of analgesic medication. There are the there is such an onerous weight on physicians with triplicate prescription forms and special licenses and oversight by the state and by the federal government and by their own medical societies on virtually every pain medication or certainly every narcotic based pain medication that they write for. That many doctors, in fact, most doctors are won't even write for narcotic-based pain medications any longer, and the ones who will write for it are so timid in their prescribing practices that many people suffer horrible pain, needlessly and without any good reason whatsoever. Under the guise that somehow they will become addicted or they will have some, you know, they'll enjoy the experience of pain relief too much.
 
 [01:16:14] Art Bell:  
-So basically, you agree with many, many other physicians that with regard to pain, we are vastly under medicated, and the reason is fear.
+So basically, you agree with many, many other physicians that with regard to pain, we are vastly undermedicated, and the reason is fear.
 
 [01:16:24] Ronald Klatz:  
 Oh, absolutely, it is a ridiculous fear on the part of the government that is transmitted through the media to the public, and that physicians are responding to, and good doctors have lost their licenses for nothing more than the appropriate use of pain medications.

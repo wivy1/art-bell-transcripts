@@ -2417,7 +2417,7 @@ Rittmeister Gerhard, conservative in California. I think that one of the most cr
 Yes,
 
 [02:20:46] Caller 31:  
-Has been the offing of Ron Brown. I really do believe that since this man was in some kind of deep doo doo to the point of which a special prosecutor had been appointed to look into his misdeeds. He was a bonafide embarrassment to the Clintonistas, and another very mysterious fact, which has also been underreported, is that his law partner.
+Has been the offing of Ron Brown. I really do believe that since this man was in some kind of deep doo doo to the point of which a special prosecutor had been appointed to look into his misdeeds. He was a bona fide embarrassment to the Clintonistas, and another very mysterious fact, which has also been underreported, is that his law partner.
 
 [02:21:12] Art Bell:  
 So, what what are you leading to? That you think that the Clintons had him knocked off? Is that it?

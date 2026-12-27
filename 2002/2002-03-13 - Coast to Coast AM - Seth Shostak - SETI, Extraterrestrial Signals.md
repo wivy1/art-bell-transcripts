@@ -217,7 +217,7 @@ And that's that was the problem with doing that in the first place because we pa
 Well, what bothers me about listening to the president is that his words, it's not such a subtle shift in policy, you know. It's kind of blatant. It's like saying, "Well, we're not going to get him, but here's how we're going to declare a victory, even though we don't have him."
 
 [00:32:25] Caller 3:  
-Well, yeah. I mean, he's showing us the recipe to the double speak, but you know, the very fact that we've got to hear it is what bothers me. Yeah,
+Well, yeah. I mean, he's showing us the recipe to the doublespeak, but you know, the very fact that we've got to hear it is what bothers me. Yeah,
 
 [00:32:32] Art Bell:  
 I'm with you.

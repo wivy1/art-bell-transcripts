@@ -1232,7 +1232,7 @@ So am I! All right, so the last time. This is something the police would ask. Wh
 Nine days from the date I encountered it to the date I no longer had it.
 
 [01:43:31] Art Bell:  
-All right then, I'm wrong or I'm not understanding the time line. Tell me how many days it was when you opened the freezer and this alien was alive.
+All right then, I'm wrong or I'm not understanding the timeline. Tell me how many days it was when you opened the freezer and this alien was alive.
 
 [01:43:55] Jonathan Reed:  
 Three and a half days.
