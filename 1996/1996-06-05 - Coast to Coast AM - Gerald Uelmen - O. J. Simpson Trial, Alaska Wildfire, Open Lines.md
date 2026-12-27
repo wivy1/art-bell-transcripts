@@ -85,7 +85,7 @@ Professor, you-if you had to do all over again from the day you got the call fro
 [00:11:26] Gerald Uelmen:  
 You bet. I wouldn't hesitate for a moment. As a defense lawyer, you know going in that people will regard you as some sort of sleaze, and you'll have to put up with a lot of the dislike of your client. It always rubs off on the lawyer. But as a law professor, I realized going in that this is a case we're going to talk about for the next 20 years,
 
-[00:12:00] Unknown Speaker 1:  
+[00:12:00] Art Bell:  
 True.
 
 [00:12:01] Gerald Uelmen:  
@@ -244,7 +244,19 @@ Vehicle for selling books.
 Yeah, and I hope they're not, you know, using it to promote book sales. I mean, that that's just beneath contempt.
 
 [00:33:55] Art Bell:  
-Beneath contempt. All right, I would like to allow the audience to ask a couple of questions in the time we have remaining. So, if we might to the telephones and East of the Rockies, you're on the air with Professor Uelmen. Hello. Hello there. Hi. Hi. Where are you?
+Beneath contempt. All right, I would like to allow the audience to ask a couple of questions in the time we have remaining.
+
+[00:34:03] Gerald Uelmen:  
+Sure.
+
+[00:34:03] Art Bell:  
+So, if we might to the telephones and East of the Rockies, you're on the air with Professor Uelmen. Hello. Hello there.
+
+[00:34:10] Gerald Uelmen:  
+Hi.
+
+[00:34:11] Art Bell:  
+Hi. Where are you?
 
 [00:34:12] Caller 1:  
 I'm in San Antonio.
@@ -271,10 +283,16 @@ Okay, I had a question for Dr. for Mr. Uelmen.
 Yes, Professor.
 
 [00:34:43] Caller 1:  
-Professor Uelmen. Yes, I thought he was a lawyer. You're both. Okay. Ah,
+Professor Uelmen?
+
+[00:34:45] Gerald Uelmen:  
+Yes.
+
+[00:34:45] Caller 1:  
+I thought he was a lawyer. You're both? Okay.
 
 [00:34:48] Gerald Uelmen:  
-Yes. Yeah, I teach at a law school and I practice law as well.
+Ah, yes. Yeah, I teach at a law school and I practice law as well.
 
 [00:34:51] Caller 1:  
 Okay, regarding the blood spots they found on the gate, you know where they say that OJ, whenever he was walking off from the from the from the murder.
@@ -297,17 +315,8 @@ EDTA.
 [00:35:16] Caller 1:  
 EDTA.
 
-[00:35:16] Unknown Speaker 2:  
-Yes,
-
-[00:35:17] Gerald Uelmen:  
-That
-
-[00:35:17] Caller 1:  
-That
-
-[00:35:17] Gerald Uelmen:  
-Blood was removed from the gate three weeks after the murder, after the crime scene had been washed down, and it's what's most interesting is that the concentration of DNA in that blood spot was higher than any other blood sample that that they found, and there was traces of EDTA in that blood spot. So that was a very very suspicious.
+[00:35:16] Gerald Uelmen:  
+Yes. That, that blood was removed from the gate three weeks after the murder, after the crime scene had been washed down, and it's what's most interesting is that the concentration of DNA in that blood spot was higher than any other blood sample that that they found, and there was traces of EDTA in that blood spot. So that was a very very suspicious.
 
 [00:35:49] Art Bell:  
 You think it was planted?
@@ -401,13 +410,7 @@ Ah! I guess it's just my lot in life, whether it's Roswell parts alleged or demo
 Let me take a quick break here while I can still keep a straight face. I presume these seeds are on the way now, winging their way. The Arthur Bell Demon Seed. One last note, and then we'll go to the phones. From Baton Rouge, Louisiana, another quickening story. A 16-year-old boy arrested Wednesday, charged with raping a one-year-old girl. One-year-old girl. The teenager, whose name, of course, will not be released until he is charged as an adult later this week, had been hiding in neighboring Livingston Parish since the infant was attacked eight days ago, according to Kelly, the victim's mother left the baby with her two young sisters and two neighborhood children, including this 16-year-old, while running errands. When she returned, the infant was bleeding heavily, had bruises on her face and back. Child was taken to a hospital, then transferred to Our Lady of the Lake Regional Medical Center for surgery. Pediatric surgeon Dr. Faith Hansborough said the baby suffered a very serious degree of physical trauma from the sexual abuse. "This is the worst case I've ever seen since I've been practicing." If convicted as an adult, by the way, the teenager could be sentenced to death. Now you know. I don't even. I don't. I don't like these stories, and I. I don't know what to do with them except to add them up and sort of just lump them in with everything else that seems to be going on. Our society is in serious, moral, ethical decline. It is what I choose to call the quickening. I'll let you speculate about where it's going. Why it is. I don't know. I truly don't know. I just know that it is occurring, and that if we don't do something about it, it is going to get us in one of many ways. And I can't tell you what you know. I am not a prophet. I can't tell you that the jet stream is going to come down and visit us with 300-mile-per-hour winds, or California is going to fall off into the ocean. And I just I'm not a prophet, even though I interview people who say that kind of thing. I don't know that kind of stuff to be true. It may be. What I do know is that I observe by the day that things are worsening. Our social interactions, our racism, our hatreds-they're all on the increase, and I'm telling you, this is headed towards something. You know me in religion, a believer, but still a little skeptical and unsure of a path there. So I don't predict that it's the final days and Christ is going to be coming back shortly. I don't know. I just know there is something going on. It's headed somewhere, and we better do something because it won't be long.
 
 [01:06:40] Art Bell:  
-Good morning, everybody. I'm Art Bell. Well, well, well. Look at this, Art. I'm working late, but must, out of frustration, fax this message. your guest, meaning Professor Uelmen, is the best example I've heard of a detached, cold, heartless, lost soul. He's found not only the nerve to be part of a defense of a very sick killer, but has seen his way clear to profit from the death of Simpson's wife. To him, I say, spend the blood money from your book, knowing you will be ultimately judged for defending this monster. P.S. Art, you have reached a new low in having this creep as a guest. That's from somebody named Dexter, not of the flowers. Well, you know, I'll have anybody as a guest, and besides that, I don't feel that way about Professor Uelmen at all. As a matter of fact, I was kind of a fan. I thought that his motions were filed articulately, academically, well argued, and I respect the man greatly. And that has nothing to do with what I think with about the guilt or innocence of O.J. Simpson. I very much respect the man. I think he's a scholar, and I'm very proud to have had him on the show. So reaching a new low, I don't think so. As you must have learned by now from listening to this program, I do all kinds of interviews on all kinds of subjects, and I don't limit myself or this program to any particular road. As a matter of fact, more than ever lately, I've been disgusted, absolutely disgusted with politics and this whole Medicare thing. Right at the top of the list, as far as I'm concerned, both sides are lying to the American people, flat out lying. And I can't get into a debate about the minutia of political meaningless crap. And as far as I'm concerned, this discussion is with regard to political issues for the campaign right now is minutia and crap. I'm sorry, but if you look down the line a little bit, there is no solution to the Medicare problem, none at all. And they're both sides are not going to talk about it. So as far as I'm concerned, pots on both their houses, you know, and that's just the way I feel about politics right now. I go back and forth and back and forth. When I see a real issue, I'll sit here and fight it out like anybody else. But I don't see any real issue right now. I see rhetoric. I see the re-election of Bill Clinton. I don't think Bob Dole is going to beat him. And now that will bring facts and saying, Oh, stop saying that, Art. It's what I think. If that changes, I'll let you know. Right now, the way I see it, Bob Dole is a wonderful guy. He's a patriot. He was a hero in the war. But he's not going to beat Bill Clinton. He's not going to beat Bill Clinton. He can barely get a paragraph out. He's not a campaigner. He's an example of the Peter Principle. You know what that is? It's when people who are very good in a job and as a minority and then majority leader, he was very good, rise to a position for which they are not qualified. And that is not that he would not be qualified to be president, but he's not qualified to campaign against Bill Clinton. Clinton's going to beat him, and we're going to have, and it may be a terrible whooping, in my opinion, one that would bring a majority of Democrats back to the Senate, maybe even the House. And you try and figure another four years with Bill Clinton. So that's my opinion. And as far as the political campaign goes, so far. totally uninterested, and I'm not going to sit here and sponsor an argument, a meaningless argument. You know, I'm sure there's big discussions going on elsewhere about Medicare and who our plan is better and our plan is better. They both stink, and both of them are lying to us by omission. Medicare is going to go broke. We're going to go broke, period, and they're not even talking about that. At least when we had the Texan in the race, we had a little bit of honesty injected about what was coming. Now that's all forgotten, and they're going to argue meaningless minutia. So, Arctic Blue-that was the name of the movie I saw earlier today. Arctic Blue-is anybody seen that? God, that was a good movie. It was about Alaska, and it was about it was a sort of a murder mystery, but it was about the people who live in the bush, outside Fairbanks. And I would like to hear from some of you up in Fairbanks. Was that a fair representation of what it's like once you get away from the big city, Fairbanks, which really isn't a very big city in the sense that it's still kind of a frontier location itself? But what about once you get out in the bush? And I've received this with respect to Alaska as well. Art, need help on the fire thing. Live between Wasilla and Big Lake, Alaska fires out of control. It's from Jim. He said my home and my friends are in trouble right now. So I would like to hear from you, any of you up in that particular area, or any of you up in the Fairbanks area, and kind of get a try to get an idea of whether what was depicted in Arctic Blue. That was a good movie. I forget it may have been on Cinemax too or something like that. Check your TV guide, see if you can catch it. So if you're up in Alaska in one of the two locations, give me a call on our West of the Rockies line right now at 1-800-618-8255. Would everybody else on that line for just a little bit, hold off. I really would like to hear from Alaska. I don't know why I'm suddenly obsessing on Alaska. The fire, I guess, in the movie earlier today. So I'd like to hear from Alaska. Everybody else, just hold off a little bit. Let Alaska get through, if you would please. Let let us get a few reports from the fire area. It's horrible. It's horrible, and I get somebody else wrote and said there just wasn't enough snow, and this is June, early June. What's it going to be like in August, early September?
-
-[01:13:25] Unknown Speaker 3:  
-Shh.
-
-[01:13:27] Art Bell:  
-Awful, really awful. So Alaska, please, 1-800-618-8255, and it was again. It was kind of heartening to hear in the movie Arctic Blue the only station heard way outside of Fairbanks was KFAR, and my ears perked up at that one. East of the Rockies, you're on the air. Good morning. Hello there. No, you're not. West of the Rockies, you're on the air. Hello.
+Good morning, everybody. I'm Art Bell. Well, well, well. Look at this, Art. I'm working late, but must, out of frustration, fax this message. your guest, meaning Professor Uelmen, is the best example I've heard of a detached, cold, heartless, lost soul. He's found not only the nerve to be part of a defense of a very sick killer, but has seen his way clear to profit from the death of Simpson's wife. To him, I say, spend the blood money from your book, knowing you will be ultimately judged for defending this monster. P.S. Art, you have reached a new low in having this creep as a guest. That's from somebody named Dexter, not of the flowers. Well, you know, I'll have anybody as a guest, and besides that, I don't feel that way about Professor Uelmen at all. As a matter of fact, I was kind of a fan. I thought that his motions were filed articulately, academically, well argued, and I respect the man greatly. And that has nothing to do with what I think with about the guilt or innocence of O.J. Simpson. I very much respect the man. I think he's a scholar, and I'm very proud to have had him on the show. So reaching a new low, I don't think so. As you must have learned by now from listening to this program, I do all kinds of interviews on all kinds of subjects, and I don't limit myself or this program to any particular road. As a matter of fact, more than ever lately, I've been disgusted, absolutely disgusted with politics and this whole Medicare thing. Right at the top of the list, as far as I'm concerned, both sides are lying to the American people, flat out lying. And I can't get into a debate about the minutia of political meaningless crap. And as far as I'm concerned, this discussion is with regard to political issues for the campaign right now is minutia and crap. I'm sorry, but if you look down the line a little bit, there is no solution to the Medicare problem, none at all. And they're both sides are not going to talk about it. So as far as I'm concerned, pots on both their houses, you know, and that's just the way I feel about politics right now. I go back and forth and back and forth. When I see a real issue, I'll sit here and fight it out like anybody else. But I don't see any real issue right now. I see rhetoric. I see the re-election of Bill Clinton. I don't think Bob Dole is going to beat him. And now that will bring facts and saying, Oh, stop saying that, Art. It's what I think. If that changes, I'll let you know. Right now, the way I see it, Bob Dole is a wonderful guy. He's a patriot. He was a hero in the war. But he's not going to beat Bill Clinton. He's not going to beat Bill Clinton. He can barely get a paragraph out. He's not a campaigner. He's an example of the Peter Principle. You know what that is? It's when people who are very good in a job and as a minority and then majority leader, he was very good, rise to a position for which they are not qualified. And that is not that he would not be qualified to be president, but he's not qualified to campaign against Bill Clinton. Clinton's going to beat him, and we're going to have, and it may be a terrible whooping, in my opinion, one that would bring a majority of Democrats back to the Senate, maybe even the House. And you try and figure another four years with Bill Clinton. So that's my opinion. And as far as the political campaign goes, so far. totally uninterested, and I'm not going to sit here and sponsor an argument, a meaningless argument. You know, I'm sure there's big discussions going on elsewhere about Medicare and who our plan is better and our plan is better. They both stink, and both of them are lying to us by omission. Medicare is going to go broke. We're going to go broke, period, and they're not even talking about that. At least when we had the Texan in the race, we had a little bit of honesty injected about what was coming. Now that's all forgotten, and they're going to argue meaningless minutia. So, Arctic Blue-that was the name of the movie I saw earlier today. Arctic Blue-is anybody seen that? God, that was a good movie. It was about Alaska, and it was about it was a sort of a murder mystery, but it was about the people who live in the bush, outside Fairbanks. And I would like to hear from some of you up in Fairbanks. Was that a fair representation of what it's like once you get away from the big city, Fairbanks, which really isn't a very big city in the sense that it's still kind of a frontier location itself? But what about once you get out in the bush? And I've received this with respect to Alaska as well. Art, need help on the fire thing. Live between Wasilla and Big Lake, Alaska fires out of control. It's from Jim. He said my home and my friends are in trouble right now. So I would like to hear from you, any of you up in that particular area, or any of you up in the Fairbanks area, and kind of get a try to get an idea of whether what was depicted in Arctic Blue. That was a good movie. I forget it may have been on Cinemax too or something like that. Check your TV guide, see if you can catch it. So if you're up in Alaska in one of the two locations, give me a call on our West of the Rockies line right now at 1-800-618-8255. Would everybody else on that line for just a little bit, hold off. I really would like to hear from Alaska. I don't know why I'm suddenly obsessing on Alaska. The fire, I guess, in the movie earlier today. So I'd like to hear from Alaska. Everybody else, just hold off a little bit. Let Alaska get through, if you would please. Let let us get a few reports from the fire area. It's horrible. It's horrible, and I get somebody else wrote and said there just wasn't enough snow, and this is June, early June. What's it going to be like in August, early September? Whew. Awful, really awful. So Alaska, please, 1-800-618-8255, and it was again. It was kind of heartening to hear in the movie Arctic Blue the only station heard way outside of Fairbanks was KFAR, and my ears perked up at that one. East of the Rockies, you're on the air. Good morning. Hello there. No, you're not. West of the Rockies, you're on the air. Hello.
 
 [01:13:55] Caller 3:  
 I am calling from Alaska.
@@ -479,10 +482,10 @@ Well, we'll send them your way.
 Because we do not have the people nor the equipment up here.
 
 [01:15:54] Art Bell:  
-Well, they're bringing in firefighters now from other states. That's how serious.
+Well, they're bringing in firefighters now from other states. That's how serious it is.
 
 [01:15:59] Caller 3:  
-But see that? No, that you know how serious it was. They waited too long.
+But see that- No, that- you know how serious it was? They waited too long.
 
 [01:16:02] Art Bell:  
 Yeah.
@@ -676,12 +679,6 @@ And as far as politics goes, I say it again: this fight over the Medicare busine
 
 [01:26:59] Art Bell:  
 Four more years, I said. Four more years coming your way. We'll be right back.
-
-[01:27:20] Unknown Speaker 4:  
-Why are you asking? What's going
-
-[01:27:44] Unknown Speaker 5:  
-On?
 
 [01:28:13] Art Bell:  
 This fire is absolutely horrible. This fire in Alaska. Here's the facts on the subject. In your opening remarks this evening, you said you couldn't understand why Alaska was having this horrible wildfire. Didn't the snowpack make things wet enough during the past winter? Anchorage, the Anchorage area, did not receive any snow until January, not enough to make the area wet. Plus, we've not had any measurable rain this spring. There are two highs, one over Fairbanks, one over the southwest area of the state, creating high winds, which are fanning the fire. Open fires have been banned. This fire is totally out of control and burning on more than one front. The Parks Highway, one of two main north-south highways in the state, has been closed. This is on the north side of the fire. More than 150 homes have been lost. 2,000 people evacuated. Wasilla is threatened now on the southeast side of the fire. One of the biggest problems are the dog mushers having to evacuate with their dogs. Where do you put hundreds of dogs? The people of the state are tremendous. The Red Cross is feeding and clothing people that have been evacuated, and the Salvation Army is feeding the firefighters. So much food and clothing has been donated; they've stopped asking for it, and now need donations of money to help victims. So that's where it's at. That's from Chugach, Alaska. Patricia in Chugach, Alaska, and I feel very fortunate to have a pipeline to all of Alaska. And so we will continue to restrict our West of the Rockies line for a period to Alaska. All of Alaska at 1-800-618-8255. Everybody else, please hold off. West of the Rockies, you're on the air. Hello.
@@ -1115,7 +1112,7 @@ That's true. I agree. Well, that's all I had to say.
 [01:48:04] Art Bell:  
 All right. Well, thank thank you for saying it, and good morning. That's just me, and I'm not sure of the efficacy of one person going to court and preventing an entire community or a whole group of people from having what they want. In other words, if you have 99.999% people who want prayer in school in their area, and you have one person, one person who says no and goes to court, and then a court rules against virtually all of those people, I'm not not in favor of that. I'm also not in favor of forcing anybody's Religion down your throat. So somewhere in the middle, I've always thought there should be some common ground. What do you think? Common ground, freedom, liberty in America. Is that a workable concept for you? We'll be right back.
 
-[01:49:35] Unknown Speaker 5:  
+[01:49:35] Unknown Speaker 1:  
 We.
 
 [01:50:26] Art Bell:  
@@ -1507,14 +1504,18 @@ Hello, this is Eagle River.
 Eagle River, Alaska. Oh man, it's been a while since I heard your voice.
 
 [02:06:10] Caller 22:  
-Yeah, I figured I'd take the opportunity, since you were keeping this line open for Alaska. Yeah,
+Yeah, I figured I'd take the opportunity, since you were keeping this line open for Alaska.
 
 [02:06:14] Art Bell:  
-That's right.
+Yeah, that's right.
 
 [02:06:15] Caller 22:  
 Hey, listen. Did you know that this forest fire is in the Bible?
 
+[02:06:20] Art Bell:  
+Mm.
+
+[02:06:20] Caller 22:  
 I bet you didn't know this forest fire was in the Bible.
 
 [02:06:23] Art Bell:  
@@ -1530,10 +1531,16 @@ You think this is part of the end? Do you?
 It's called the Big Lake of Fire.
 
 [02:06:32] Art Bell:  
-Well, we have
+Well, it's a-
 
 [02:06:33] Caller 22:  
-Fire Lake and we have Big Lake, and we have a Big Lake of Fire.
+We have Fire Lake and we have Big Lake,
+
+[02:06:35] Art Bell:  
+That's true.
+
+[02:06:35] Caller 22:  
+And we have a Big Lake of Fire.
 
 [02:06:36] Art Bell:  
 Yeah, you do.
@@ -1548,10 +1555,10 @@ How close? How close is it to Eagle River?
 Oh, maybe I don't know about the way that the eagle flies, not the way the crow flies, but the way the eagle flies, maybe about, oh, 15 or 20 miles, maybe.
 
 [02:06:56] Art Bell:  
-Oh my! I would imagine then that your skies, depending on the wind, have been pretty dark. It
+Oh my! I would imagine then that your skies, depending on the wind, have been pretty dark.
 
 [02:07:02] Caller 22:  
-Hasn't been too bad around Eagle River. It was actually worse in Anchorage. They tell me.
+It hasn't been too bad around Eagle River. It was actually worse in Anchorage. They tell me.
 
 [02:07:08] Art Bell:  
 Well, what I'd be worried about is you know, since the wind is so horrible and apparently keeps changing direction, you guys have got to keep a very close eye on it.
@@ -1692,10 +1699,10 @@ Yes, you do every night, every night, and I wish we got you till 5 o'clock, but 
 Where are you actually?
 
 [02:13:55] Caller 25:  
-Okay, I'm actually in Oklahoma, but listening to KFH out of Wichita. All
+Okay, I'm actually in Oklahoma, but listening to KFH out of Wichita.
 
 [02:14:02] Art Bell:  
-Right.
+All right.
 
 [02:14:04] Caller 25:  
 And last night I was very interested in your program, where the fellow was wanting to tax the churches.
@@ -1872,10 +1879,10 @@ KID land.
 You bet.
 
 [02:20:56] Caller 28:  
-Hey, I lived through the Yellowstone fires back in '
+Hey, I lived through the Yellowstone fires back in '88.
 
 [02:20:59] Art Bell:  
-88\. Right.
+Right.
 
 [02:21:00] Caller 28:  
 I worked up in Grand Teton, and all I can say for those folks up in Alaska is be prepared for lots of sore eyes and headaches and coughs.
@@ -1893,19 +1900,25 @@ They said the sun was orange.
 Yeah. Yes. Sometimes you can't even see it. I mean, in the Yellowstone fires.
 
 [02:21:29] Art Bell:  
-It must be really weird up there because in Alaska at this time of year, this is what June 6th. Right. We're approaching the longest day of the year, where the sun will virtually stay in the sky until midnight.
+It must be really weird up there because in Alaska at this time of year, this is what June 6th.
+
+[02:21:36] Caller 28:  
+Right.
+
+[02:21:36] Art Bell:  
+We're approaching the longest day of the year, where the sun will virtually stay in the sky until midnight.
 
 [02:21:43] Caller 28:  
-Yeah, it's got to be very strange. What are they saying now? Somewhere around 45,000 acres, or yeah,
+Yeah, it's got to be very strange. What are they saying now? Somewhere around 45,000 acres, or-
 
 [02:21:50] Art Bell:  
-Something like
+Yeah, something like that.
 
 [02:21:50] Caller 28:  
-That. Something like that. Horrible,
+Something like that, yeah.
 
 [02:21:52] Art Bell:  
-And it's moving very fast.
+Horrible, and it's moving very fast.
 
 [02:21:53] Caller 28:  
 Yeah, I remember and up in the Grand Teton one night they had what was called it was it was like Black Thursday or something. The wind shifted on us, and the fires moved within just a few miles of us. And of course, it was you know the same talk of the evacuation of you know workers and things there. And it just it it became very surreal. It became almost so strange that we started almost having a party about the whole thing. Hey, if it happens, we'll just run down to the lake and and ash was falling out of the sky, and you have to shake it out of your hair. So it's be prepared for lots of headaches and sore eyes up there. It'll happen.
@@ -2220,7 +2233,13 @@ Oh, hi, Art. This is Ed in Simlan, California.
 Yes.
 
 [02:37:05] Caller 33 (Ed):  
-Three quick things. First, about the Alaska fires. I wonder if the HAARP project might have gotten to the weather and. No way to know. Don't know about that, and also about the demon seed. I've studied plants and so forth, and I sort of believe it. But then, when he says that the fruit is like meat or meat itself, that kind of puts me off because.
+Three quick things. First, about the Alaska fires. I wonder if the HAARP project might have gotten to the weather and-
+
+[02:37:14] Art Bell:  
+No way to know.
+
+[02:37:15] Caller 33 (Ed):  
+Don't know about that, and also about the demon seed. I've studied plants and so forth, and I sort of believe it. But then, when he says that the fruit is like meat or meat itself, that kind of puts me off because.
 
 [02:37:30] Art Bell:  
 Well, it's true.
@@ -2253,13 +2272,13 @@ Yes, I did.
 Yeah. Well, he's not like William Pearson exactly, but I just read a column-a national columnist. His last name is Cohen, but I can't remember his first name-in today's paper, saying that David Irving wrote a book that claimed that Joseph Goebbels
 
 [02:38:19] Art Bell:  
-Was
+Yes.
 
 [02:38:20] Caller 33 (Ed):  
-Actually the instigator of the anti-Semitic acts in Nazi Germany and so forth. And there's been a lot of suppression of his book. He was going to have it published. This is in England, and supposedly the pressure was so much that the book has been banned in effect. So, well, my
+Was actually the instigator of the anti-Semitic acts in Nazi Germany and so forth. And there's been a lot of suppression of his book. He was going to have it published. This is in England, and supposedly the pressure was so much that the book has been banned in effect. So-
 
 [02:38:44] Art Bell:  
-Experience is the only the only effect that banning books has is to make people want to read them. The underground supplies them. Banning books is never work. Never is going to work. Can't ban books. It has the precise opposite effect. It's just like when people get angry at films, and they go and they protest films, and they march up and down in front of a theater. People are then dying, even if it's a lousy film. You know, it doubles the box office. It's not a good tactic. East of the Rockies, you're on the air. Hello.
+Well, my experience is the only the only effect that banning books has is to make people want to read them. The underground supplies them. Banning books is never work. Never is going to work. Can't ban books. It has the precise opposite effect. It's just like when people get angry at films, and they go and they protest films, and they march up and down in front of a theater. People are then dying, even if it's a lousy film. You know, it doubles the box office. It's not a good tactic. East of the Rockies, you're on the air. Hello.
 
 [02:39:21] Caller 34 (Mark):  
 Hey, Art, how's it going? Hold on, let me get my radio.
