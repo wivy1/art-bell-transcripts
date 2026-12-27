@@ -646,7 +646,7 @@ Any minute now?
 Actually, we're thinking more late, like mid to late next year.
 
 [01:00:27] Art Bell:  
-That's pretty soon. That's nothing to look forward to. I saw a night of the Living Dead, and you know the living were bashing the dead in with shovels and picks and blasting them to smithereens with shotguns. Is it going to come down to that?
+That's pretty soon. That's nothing to look forward to. I saw a Night of the Living Dead, and you know the living were bashing the dead in with shovels and picks and blasting them to smithereens with shotguns. Is it going to come down to that?
 
 [01:00:44] Caller 2:  
 From all, we don't know if they can be stopped or what, because obviously nothing like this has happened before. But

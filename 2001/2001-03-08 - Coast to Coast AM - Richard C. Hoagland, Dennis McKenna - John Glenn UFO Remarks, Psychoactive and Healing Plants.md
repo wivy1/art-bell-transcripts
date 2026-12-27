@@ -2252,10 +2252,10 @@ Yes. Yes, I'm not aware of it. I don't know what book that would be.
 Oh well, I'll tell you what the name of the book is. It's called Don't Swallow the Camel.
 
 [03:26:58] Art Bell:  
-Don't swallow a camel.
+Don't Swallow a Camel.
 
 [03:27:00] Caller 18 (Stormy Weather):  
-Don't swallow the camel.
+Don't Swallow the Camel.
 
 [03:27:01] Art Bell:  
 The camel? Yeah, I've never heard of it.

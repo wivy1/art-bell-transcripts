@@ -371,7 +371,7 @@ The psychomanteum.
 Yes. So there are lots of people who are doing interesting work along this line, and that's another indication that the soul continues on. Some people think that they go on to other lifetimes. Some people think they go on to another level, plane of existence. And George Meek's book, *Enjoy Your Own Funeral*, has.
 
 [00:44:39] Art Bell:  
-Enjoy your own funeral?
+Enjoy Your Own Funeral?
 
 [00:44:40] R. Leo Sprinkle:  
 Yeah, Enjoy Your Own Funeral. He wrote an earlier book called After Life, After Death, What Happens, or something like that. He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.

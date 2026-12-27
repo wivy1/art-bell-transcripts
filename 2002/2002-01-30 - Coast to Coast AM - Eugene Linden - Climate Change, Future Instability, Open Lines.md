@@ -685,7 +685,7 @@ That's right. And so we and we thought it was the norm. Baby boomers like myself
 Well, it's the way it is. It's the way it is. It's the way it is. Sometimes.
 
 [00:47:49] Eugene Linden:  
-That's right. But it's dangerous to think it's the norm because you make decisions about the future based on that. And if you go back to the '90s, everybody you'll remember was talking about a new era, a new paradigm of economic growth without recessions, no more wars, and we predicated the future based on that. And I think we were missing these gathering forces just beneath the surface. Just that's why I call it the future in plain sight.
+That's right. But it's dangerous to think it's the norm because you make decisions about the future based on that. And if you go back to the '90s, everybody you'll remember was talking about a new era, a new paradigm of economic growth without recessions, no more wars, and we predicated the future based on that. And I think we were missing these gathering forces just beneath the surface. Just that's why I call it The Future in Plain Sight.
 
 [00:48:19] Art Bell:  
 Yeah,

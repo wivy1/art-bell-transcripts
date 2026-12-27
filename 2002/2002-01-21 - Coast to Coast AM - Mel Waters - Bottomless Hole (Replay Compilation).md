@@ -2973,10 +2973,10 @@ Ninety-seven. Well, it was one of the greatest stories, no doubt, ever told. In 
 I know it. I know it. I heard many things, and
 
 [01:56:31] Art Bell:  
-So I must begin by asking you before I go forward any further with you tonight at all, Mel. Is this is Mel's Hole, the story of Mel's Hole, another Blair Witch project?
+So I must begin by asking you before I go forward any further with you tonight at all, Mel. Is this is Mel's Hole, the story of Mel's Hole, another Blair Witch Project?
 
 [01:56:44] Mel Waters:  
-I will not drop any bombshells on you in regards to this being the Blair Witch project. This is not the Blair Witch project.
+I will not drop any bombshells on you in regards to this being the Blair Witch Project. This is not the Blair Witch Project.
 
 [01:56:54] Art Bell:  
 Real as a hard…
