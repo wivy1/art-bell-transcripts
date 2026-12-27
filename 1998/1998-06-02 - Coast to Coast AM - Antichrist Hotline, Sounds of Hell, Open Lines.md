@@ -1678,13 +1678,13 @@ That's quite an undertaking.
 It's his life's work. I appreciate your call, and now his family is going to carry it on. Well, dare I once again pick it up? It's ringing like crazy. Never stop. It's ringing, ringing, ringing. Try it. The Antichrist line. You're on the air. Hello.
 
 [01:28:33] Caller 24:  
-Yeah.
+Yeah, hi.
 
 [01:28:34] Art Bell:  
 Hi.
 
 [01:28:34] Caller 24:  
-Hi. Yeah, I was calling about the art.
+Yeah, I was calling, talk to Art.
 
 [01:28:36] Art Bell:  
 You've got me.
