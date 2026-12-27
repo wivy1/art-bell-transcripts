@@ -1748,13 +1748,13 @@ What will the temperature be, by the way?
 I don't know exactly what it is at the altitude I'm going, but you know it gets down to what I don't know 200 degrees below zero in space or something.
 
 [01:58:28] Art Bell:  
-Two hundred below zero.
+200 below zero.
 
 [01:58:29] Brian Walker:  
 Yeah, it's very cold.
 
 [01:58:31] Art Bell:  
-Two hundred below zero.
+200 below zero.
 
 [01:58:32] Brian Walker:  
 Well, do you know astronauts' spacesuits are so well insulated that they don't have heating; they just have cooling.

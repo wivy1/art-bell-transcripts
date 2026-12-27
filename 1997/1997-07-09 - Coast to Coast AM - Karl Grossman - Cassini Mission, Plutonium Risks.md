@@ -980,7 +980,7 @@ Yep. Yep.
 You know, and I wonder why in British Columbia, of all places, where you don't have a lot of heavy industry, we don't have you know most our industry is natural resource based, not using a lot of chemicals like you know forestry, for example. Why do we have such an elevated incidence of cancer of the environmental type? And that's what's bothered me. And you know, plutonium carries on the wind quite far, especially if it's vaporized. It goes around the world in a matter of you know a few hours on the upper elevation winds that are going several hundred miles an hour.
 
 [01:19:19] Art Bell:  
-Can you imagine seventy plus pounds of plutonium scorching back into the atmosphere? That's unimaginable.
+Can you imagine 70 plus pounds of plutonium scorching back into the atmosphere? That's unimaginable.
 
 [01:19:28] Caller 6 (Scott):  
 Well, I'll have my fingers crossed along with you on that date, the launch,
@@ -1802,7 +1802,7 @@ Yep. Yep.
 You know, and I wonder why in British Columbia, of all places, where you don't have a lot of heavy industry, we don't have you know most our industry is natural resource based, not using a lot of chemicals like you know forestry for example. Why do we have such elevated incidence of cancer of the environmental type? And that's what's bothered me, and you know, plutonium carries on the wind quite far, especially if it's vaporized, it goes around the world in a matter of you know a few hours on the upper elevation winds that are going several hundred miles an hour.
 
 [02:01:29] Art Bell:  
-Can you imagine seventy plus pounds of plutonium scorching back into the atmosphere? That's unimaginable.
+Can you imagine 70 plus pounds of plutonium scorching back into the atmosphere? That's unimaginable.
 
 [02:01:38] Caller 16 (Scott):  
 Well, I'll have my fingers crossed, along with you, on that date of the launch.
