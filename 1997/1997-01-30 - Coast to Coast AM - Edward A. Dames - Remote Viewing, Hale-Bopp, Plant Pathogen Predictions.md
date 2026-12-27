@@ -1261,7 +1261,7 @@ Oh, okay. I was wondering what you see as far as the New Madrid Fault and recent
 Oh, okay. And future earth changes. That's a good question.
 
 [01:53:48] Ed Dames:  
-We haven't turned our attention to that. Remote viewing is a lot of work, as you might know, and projects take some time. For instance, just finding this Mr. Kramer will take us a week to get to guarantee his location, and we can't look at everything. We haven't we we've and we haven't looked at the New Madrid fault area specifically. So I don't have any information on that, nor do I have any information on volcanism in general. Just predominantly other areas of geophysics, weather in particular, and the ozone layer. We haven't looked at volcanism. But when people are trained, they can do that themselves.
+We haven't turned our attention to that. Remote viewing is a lot of work, as you might know, and projects take some time. For instance, just finding this Mr. Kramer will take us a week to get to guarantee his location, and we can't look at everything. We haven't we we've and we haven't looked at the New Madrid Fault area specifically. So I don't have any information on that, nor do I have any information on volcanism in general. Just predominantly other areas of geophysics, weather in particular, and the ozone layer. We haven't looked at volcanism. But when people are trained, they can do that themselves.
 
 [01:54:23] Art Bell:  
 May I ask how you stumbled into this? And was it a slowly growing conviction that you you know were correct about this?

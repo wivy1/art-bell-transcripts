@@ -1100,7 +1100,7 @@ Of course.
 And you know what I described in your show 10 years ago was watching the headlights at night, just like fireflies going over the mountains, going into where you now live.
 
 [02:03:15] Art Bell:  
-And so you still maintain that is ahead of us, but the New York situation and the New Madrid fault are now before it.
+And so you still maintain that is ahead of us, but the New York situation and the New Madrid Fault are now before it.
 
 [02:03:26] Gordon-Michael Scallion:  
 Yeah, those things are going to occur. They're going to be you know geological events that are you know that are devastating, but they're not. It's nothing that would you know shut down the economy or the country, but they'll be devastating in themselves. It's like Hurricane Andrew times ten would be the kind of energy level and the damage and the thing that I would assign to that. And in New York as well, you know, you would just think, how can New York go through some more stuff? Unfortunately, more stuff is coming. It's not only isolated to them, but they're the first places that it goes to.

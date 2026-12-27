@@ -3068,7 +3068,7 @@ Tullahoma, Tennessee.
 All right.
 
 [02:49:20] Caller 19:  
-Well, number one, I won't ask about the names of those authors, but first of all, he spoke about the New Madrid fault. I have a daughter that lives about 25 miles from Reelfoot Lake.
+Well, number one, I won't ask about the names of those authors, but first of all, he spoke about the New Madrid Fault. I have a daughter that lives about 25 miles from Reelfoot Lake.
 
 [02:49:30] Jim Berkland:  
 Oh, yes.

@@ -784,7 +784,7 @@ This is Ainie in Mississippi.
 Yeah,
 
 [01:18:57] Caller 8 (Ainie):  
-In Mississippi, yes. Yes. Oh, you mentioned earthquake on the New Madrid fault. Can you tell me how far south that goes?
+In Mississippi, yes. Yes. Oh, you mentioned earthquake on the New Madrid Fault. Can you tell me how far south that goes?
 
 [01:19:07] Stan Deyo:  
 I don't have the map in front of me, but I would say in Mississippi it would be from what I've seen on the USGS charts. You certainly can get it. It would be north of you, but the damage from the change of the course of the Mississippi may be the problem in the south. I again, I'm not a prophet. I'm just kind of estimating from where I see fault lines appearing up north of you, there, there's intense activity north of you, probably one state away, as I recall. I hesitate to tell people to start packing their bags and moving.

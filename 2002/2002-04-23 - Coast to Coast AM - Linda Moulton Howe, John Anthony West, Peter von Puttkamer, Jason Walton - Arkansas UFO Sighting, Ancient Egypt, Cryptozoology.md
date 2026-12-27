@@ -473,7 +473,7 @@ Sorry. Okay.
 Yeah, that's why.
 
 [00:35:14] John Anthony West:  
-Yeah, that's why. Yeah, anyway, yeah. Zahi, I mean, Zahi has now been made the director of antiquities, so he's now the big boss there. But he's kept his office on the Giza plateau. He goes there every you know a couple of days every week. So he's the man in charge now, which from my point of view is actually good, believe it or not. I mean, a couple of years ago, you know, this was war, all-out war. It was like Israel and Palestine.
+Yeah, that's why. Yeah, anyway, yeah. Zahi, I mean, Zahi has now been made the director of antiquities, so he's now the big boss there. But he's kept his office on the Giza Plateau. He goes there every you know a couple of days every week. So he's the man in charge now, which from my point of view is actually good, believe it or not. I mean, a couple of years ago, you know, this was war, all-out war. It was like Israel and Palestine.
 
 [00:35:39] Art Bell:  
 I recall very well. Yes.
