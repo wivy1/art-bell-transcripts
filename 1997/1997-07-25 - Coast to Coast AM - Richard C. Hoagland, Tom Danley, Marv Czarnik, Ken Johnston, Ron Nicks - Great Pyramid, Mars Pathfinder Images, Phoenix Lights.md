@@ -1625,25 +1625,61 @@ Richard, stop. We better do this fast because it's going on the air, and if it's
 Okay. `http://www.sun.com/mars/ops/81977_full.jpg`. There it is.
 
 [02:09:32] Art Bell:  
-So we are referring here to the high-resolution photograph that we have yet to discuss that was at one point on the main side. Yep. And is no longer there, but is interestingly on this mirror site.
+So we are referring here to the high-resolution photograph that we have yet to discuss that was at one point on the main site.
+
+[02:09:43] Richard C. Hoagland:  
+Yep.
+
+[02:09:43] Art Bell:  
+And is no longer there, but is interestingly on this mirror site.
 
 [02:09:48] Richard C. Hoagland:  
 Now you're looking. You're supposed to go in that website and look for the archived images for Sol 18 to 19, which is the Martian day, are called sols. I have just been handed another fact, dear Richard. Picture number 81977_full.jpg is available still at NASA mirror site run by AT&T.
 
 [02:10:11] Art Bell:  
-Why, Richard, would such a high-resolution, interesting photograph be taken off the main site and placed, but still be on mirror sites? Thank God for the web. So why would they take it off the main site, Richard?
+Why, Richard, would such a high-resolution, interesting photograph be taken off the main site and placed, but still be on mirror sites? Thank God for the web.
+
+[02:10:21] Richard C. Hoagland:  
+So-
+
+[02:10:21] Art Bell:  
+Why would they take it off the main site, Richard?
 
 [02:10:24] Richard C. Hoagland:  
-This is very important. Now follow me carefully. There are three groups. We think now politically inside NASA at war with each other. There is a small group which I call the Enlighteners with a Masonic background. Yes. There is the middle group which is by far the larger group which is basically honest but doesn't know what's going on. Then there is a tiny group on the right-hand side which we'll call the Suppressors, who are trying to keep us from figuring out what's going on. These two groups, the Enlighteners and the Suppressors, are at war with each other, and the honest guys are caught in the middle. And some of them I think are just waking up that there is something weird going on with this mission, if not a lot of stuff at NASA.
+Okay. This is very important. Now follow me carefully. There are three groups. We think now politically inside NASA at war with each other. There is a small group which I call the Enlighteners with a Masonic background.
+
+[02:10:40] Art Bell:  
+Yes.
+
+[02:10:41] Richard C. Hoagland:  
+There's the middle group which is by far the larger group which is basically honest but doesn't know what's going on. Then there is a tiny group on the right-hand side which we'll call the Suppressors, who are trying to keep us from figuring out what's going on. These two groups, the Enlighteners and the Suppressors, are at war with each other, and the honest guys are caught in the middle. And some of them I think are just waking up that there is something weird going on with this mission, if not a lot of stuff at NASA.
 
 [02:11:08] Art Bell:  
 All right, look, that means that we have confirmed the validity of the high-resolution image.
 
 [02:11:14] Richard C. Hoagland:  
-Yep. All right. Second site at AT&T. Let me give you that one. `http://nasa.att.net/ops/sol18-19.html`.
+Yep. Now the-
+
+[02:11:14] Art Bell:  
+All right.
+
+[02:11:15] Richard C. Hoagland:  
+Second site at AT&T. Let me give you that one. `http://nasa.att.net/ops/sol18-19.html`.
 
 [02:11:35] Art Bell:  
-All right. Let's now turn to Ron. Ron, if we have confirmed the validity of these high resolution photographs, then I think we can now begin talking about them as though they are the real thing, right? And not somebody's fud photos. That's right. It seems to me we've got enough evidence. So, Ron, what do you see in these high res photos?
+All right. Let's now turn to Ron. Ron, if we have confirmed the validity of these high resolution photographs, then I think we can now begin talking about them as though they are the real thing.
+
+[02:11:47] Ron Nicks:  
+Right.
+
+[02:11:47] Art Bell:  
+And not somebody's fudged-
+
+[02:11:49] Ron Nicks:  
+That's right.
+
+[02:11:50] Art Bell:  
+Photos. It seems to me we've got enough evidence. So, Ron, what do you see in these high res photos?
 
 [02:11:56] Ron Nicks:  
 Well, in a nutshell, what we just finished in the last segment was the fact that, yes, there is clearly evidence of the catastrophic flooding that took place, and in those two, well, in the high-resolution photos, I concentrated on the large color photo. To me, the most interesting thing about the high-resolution photo was it didn't take a picture of the area that I'd like to look at. What they did was they took the very top of the right-hand peak.
@@ -2396,7 +2432,13 @@ Question for you, quick one and one and a half for Richard. Art, did you get a l
 I'm sorry I don't recall.
 
 [02:57:46] Caller 6 (Bill):  
-Okay, I'll rewrite it and send it to you. Richard, is there any way of calculating from the what's sticking out of the ground the relationship in distance of the bases of the pyramids? Yep. And there thereby being able to calculate what other structures might be buried.
+Okay, I'll rewrite it and send it to you. Richard, is there any way of calculating from the what's sticking out of the ground the relationship in distance of the bases of the pyramids?
+
+[02:57:59] Richard C. Hoagland:  
+Yep.
+
+[02:57:59] Caller 6 (Bill):  
+And there thereby being able to calculate what other structures might be buried?
 
 [02:58:05] Richard C. Hoagland:  
 Excellent question. They're if I'm right, they're the same size as what we're seeing at Cydonia, except the Cydonia pyramids are not buried, and they're also made of pretty stern stuff. If you think of the volume of water and you do the hydrological calculations based on Earth examples like the scablands of Eastern Washington come to mind. The plucking force, this vacuum flow behind water flow in the downstream position, right, is tons per square feet, and it's ripped off that downstream side on the exposed flank of the northern pyramid, which protected because of the inhibition of the vortex formation. The same kind of force being applied to the side we see of the left-hand pyramid, which still retains its covering, and all of this is calculable. All of this is within current physics, and when you strip away in your imagination, the treatise level, it looks as if the size of these things is very comparable, about a mile square to the things we're seeing at Cydonia.

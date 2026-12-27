@@ -638,10 +638,22 @@ Pretty straightforward, I think. If gravity is caused by radiation pressure from
 It must relate to density.
 
 [01:10:11] John Kierein:  
-Yeah, basically it relates to density. All I've done really is derive Newton's laws, and what this would say is that on a neutron star, the reason the gravity is greater there, even though there's the same amount of total amount of matter, it's that the radius is smaller, and you're closer to the center. So the closer to the center of the mass you are, the greater the force, the bigger sort of the bigger shadow it casts to you. It's an inverse R squared situation, and that just follows from that kind of a result, basically. Okay. Does that make sense to you?
+Yeah, basically it relates to density. All I've done really is derive Newton's laws, and what this would say is that on a neutron star, the reason the gravity is greater there, even though there's the same amount of total amount of matter, it's that the radius is smaller, and you're closer to the center. So the closer to the center of the mass you are, the greater the force, the bigger sort of the bigger shadow it casts to you. It's an inverse R squared situation, and that just follows from that kind of a result, basically.
+
+[01:10:51] Caller 8 (Matt):  
+I see. Okay.
+
+[01:10:52] John Kierein:  
+Does that make sense to you?
 
 [01:10:52] Caller 8 (Matt):  
-Ah, that well, that sounds a lot like what I learned in physics class. Yeah. As I understood from you, however, gravity was caused, according to your theory, from by radiation pressure from the outside rather than the amount of mass under your feet.
+Ah, that well, that sounds a lot like what I learned in physics class.
+
+[01:10:57] John Kierein:  
+Yeah.
+
+[01:10:58] Caller 8 (Matt):  
+As I understood from you, however, gravity was caused, according to your theory, from by radiation pressure from the outside rather than the amount of mass under your feet.
 
 [01:11:11] John Kierein:  
 Well, no, it's
@@ -650,10 +662,10 @@ Well, no, it's
 It's
 
 [01:11:13] John Kierein:  
-The radiation pressure from the outside that pushes you towards the mass because the mass shields the radiation from the other directions, so that it becomes an unbalanced situation. And the more mass there is there, the more shielding it is, and the and the and the the more you're pushed towards that mass, this idea that gravity comes from the outside, it turns out, goes all the way back to the time of Newton, when there was a Swiss physicist by the name of Le Sage, who came up with the idea that, gee, what's causing gravity would be ultramundane particles. He called them that were coming from outside. Ultra mundane meaning outside the Earth. Mundane is a Latin word for coming from mundo or from the Earth or whatever. And so this is sort of an old idea, and it was even presented to Newton, and Newton was just sort of he agreed that indeed that could look like it could be a cause of it, but he didn't commit himself one way or the other as saying as whether he agreed or disagreed with Le Sage, and then some later on there were some people who basically have this very same idea. There was a fellow by the name of Brush, who was the inventor of the electric dynamo and the carbon arc lamp, and I think he his Brush Electric Company was the first one to introduce street lighting to the world and all that sort of stuff. I think he when he merged with Edison, they became General Electric. He back in 1910, about the same time Einstein was propounding the theory of relativity, came up with the idea that long wavelength radiation pushing from the outside must cause gravity. I mean, he did this basically by worrying about the problem of potential energy, as you began to lift objects higher and higher from the Earth, and then pretty soon you got halfway to the Moon and it lost all its potential energy. Somehow, from those kinds of arguments, he came up with this very same idea that long wavelength electromagnetic radiation was pushing everything together. He did a whole bunch of experiments trying to prove this, and eventually he changed these ideas and decided that maybe it was short wavelength. When he saw that X-rays could penetrate matter as
+The radiation pressure from the outside that pushes you towards the mass because the mass shields the radiation from the other directions, so that it becomes an unbalanced situation. And the more mass there is there, the more shielding it is, and the and the and the the more you're pushed towards that mass, this idea that gravity comes from the outside, it turns out, goes all the way back to the time of Newton, when there was a Swiss physicist by the name of Le Sage, who came up with the idea that, gee, what's causing gravity would be ultramundane particles. He called them that were coming from outside. Ultra mundane meaning outside the Earth. Mundane is a Latin word for coming from mundo or from the Earth or whatever. And so this is sort of an old idea, and it was even presented to Newton, and Newton was just sort of he agreed that indeed that could look like it could be a cause of it, but he didn't commit himself one way or the other as saying as whether he agreed or disagreed with Le Sage, and then some later on there were some people who basically have this very same idea. There was a fellow by the name of Brush, who was the inventor of the electric dynamo and the carbon arc lamp, and I think he his Brush Electric Company was the first one to introduce street lighting to the world and all that sort of stuff. I think he when he merged with Edison, they became General Electric. He back in 1910, about the same time Einstein was propounding the theory of relativity, came up with the idea that long wavelength radiation pushing from the outside must cause gravity. I mean, he did this basically by worrying about the problem of potential energy, as you began to lift objects higher and higher from the Earth, and then pretty soon you got halfway to the Moon and it lost all its potential energy. Somehow, from those kinds of arguments, he came up with this very same idea that long wavelength electromagnetic radiation was pushing everything together. He did a whole bunch of experiments trying to prove this, and eventually he changed these ideas and decided that maybe it was short wavelength when he saw that X-rays could penetrate matter as well as long wavelength.
 
 [01:13:26] Art Bell:  
-Well, very interesting. I find I can accept that concept as well as I can traditional explanations of gravity. Interesting wildcard line. You're on the air with John Kierein. Hi.
+Very interesting. I find I can accept that concept as well as I can traditional explanations of gravity. Interesting. Wildcard line. You're on the air with John Kierein. Hi.
 
 [01:13:37] Caller 9 (Mike):  
 Hi. This is Mike from Tucson.
@@ -1471,28 +1483,28 @@ That's the difference.
 Well, okay. Even given that, a lot of the people that attended that function were white supremacists. I don't make that big a distinction with it. But in any event, I'm wondering now with the Fourth of July coming up, if we couldn't have some sort of take an American to lunch or something. I mean, I really, you know, you know, we've lost this community spirit, and how do we promote love? How do we promote community? How do we promote acceptance and respect of each other? I mean, there is, you know, you hear on your program, you know, it's a delight to know that the majority of Americans, I believe, aren't bigoted and they want to do the right thing and everything. But like I just said, I just came home, and you know, when you're traveling on the streets, you look at somebody, you don't know whether you know they're going to think you're looking at them cross-eyed.
 
 [02:11:25] Art Bell:  
-Well, from somebody or vice
+Well, from somebody-
 
 [02:11:27] Caller 23 (Sam):  
-Versa.
+Or vice versa.
 
 [02:11:27] Art Bell:  
 Yeah, I see. For you know, the casual listener in Reno listening to you would not exactly get the feeling that you're promoting community.
 
 [02:11:36] Caller 23 (Sam):  
-Why is that? Well,
+Why is that?
 
 [02:11:37] Art Bell:  
-I don't know. Your first statement when you began the call was, " what a boring town.
+Well, I don't know. Your first statement when you began the call was, "What a boring town."
 
 [02:11:41] Caller 23 (Sam):  
 Well, it is. I do find it boring.
 
 [02:11:43] Art Bell:  
-I, I
+I, I understand.
 
 [02:11:44] Caller 23 (Sam):  
-Understand. If you're not into casinos and the casino life, it is a little boring. There aren't the.
+If you're not into casinos and the casino life, it is a little boring. There aren't the.
 
 [02:11:51] Art Bell:  
 Well, you're making my point.
@@ -2631,10 +2643,10 @@ No, no, that's not what I wanted to ask you. But he said before that that the pl
 Well, it may be that he knows where to go and doesn't want to be crowded.
 
 [03:07:24] Caller 40:  
-Could
+Could very well be.
 
 [03:07:25] Art Bell:  
-Wear. I have no idea. It's an interesting question. I'll ask him.
+I have no idea. It's an interesting question. I'll ask him.
 
 [03:07:28] Caller 40:  
 Okay, I appreciate it, and I appreciate the show.

@@ -432,7 +432,13 @@ As long as you have water, yes.
 Huh. You also mentioned, of course, over the years, Ed, seeing many people underground. You've gone back to that again and again and again. That applies to this situation, right?
 
 [00:35:45] Edward A. Dames:  
-When the atmosphere really begins to heat up, and when protons start coming down to the deck in X rays in the out years, you have to be underground for periods of time, not forever, but you have to sit out storms. Oh. So you're going to have vicious winds too, because the atmosphere is going to change.
+When the atmosphere really begins to heat up, and when protons start coming down to the deck and X-rays in the out years, you have to be underground for periods of time, not forever, but you have to sit out storms.
+
+[00:36:00] Art Bell:  
+Oh.
+
+[00:36:00] Edward A. Dames:  
+So you're going to have vicious winds too, because the atmosphere is going to change.
 
 [00:36:03] Art Bell:  
 Well, our weather clearly has been in terrible flux. I mean, just terrible flux. Any anybody can see. You don't have to be a weather guy to see that things are very much in flux.
