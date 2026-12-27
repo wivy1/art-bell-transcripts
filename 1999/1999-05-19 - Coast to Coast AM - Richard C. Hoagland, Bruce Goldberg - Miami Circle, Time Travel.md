@@ -86,7 +86,7 @@ That's 202-224-2237.
 Right.
 
 [00:04:58] Richard C. Hoagland:  
-And Senator Connie Mack's fax number is 202-224-8022. 2 0 2 2 2 4 8 0 2 2.
+And Senator Connie Mack's fax number is 202-224-8022. 202-224-8022.
 
 [00:05:11] Art Bell:  
 And that's for Senator Mack.

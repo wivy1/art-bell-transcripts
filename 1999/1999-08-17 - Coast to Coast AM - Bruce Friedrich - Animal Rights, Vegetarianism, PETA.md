@@ -2218,7 +2218,7 @@ Well, all right. The only- caller, stay on the line. I'll bring you back. What i
 It's toll-free. We'll send a free vegetarian starter pack. It's 888-VEG-FOOD. 888-V-E-G-F-O-O-D, our expense. Free information.
 
 [02:14:15] Art Bell:  
-Free information. That's 888 VEG FOOD. What a cutesy number! I hate those things. During the break, figure out what the real number is for me. All right?
+Free information. That's 888-VEG-FOOD. What a cutesy number! I hate those things. During the break, figure out what the real number is for me. All right?
 
 [02:14:26] Bruce Friedrich:  
 I sure will.

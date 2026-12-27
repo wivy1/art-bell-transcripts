@@ -3080,7 +3080,7 @@ Again, because I need to have more insight, I would appreciate if she would give
 Right.
 
 [03:19:54] Art Bell:  
-All right. Okay. All right. We'll give out the contact information. We're just out of time. There's nothing I can do about it. The phone number for Evelyn is area code 818, 783-2995. That's 818-783-2995. The address is Paglini, P A G L I N I. P.O. Box 57932. That's 57932, Sherman Oaks, California, and the zip code is 91413, 91413. And then finally, If you want to do it by email, she does have an email address. That is QEP, as in Question Evelyn Paglini. `qep@msn.com`. One more time, `qep@msn.com`. And I would like to say it has been a great pleasure. But actually, a lot of it's been scary as hell, Evelyn.
+All right. Okay. All right. We'll give out the contact information. We're just out of time. There's nothing I can do about it. The phone number for Evelyn is area code 818-783-2995. That's 818-783-2995. The address is Paglini, P A G L I N I. P.O. Box 57932. That's 57932, Sherman Oaks, California, and the zip code is 91413, 91413. And then finally, If you want to do it by email, she does have an email address. That is QEP, as in Question Evelyn Paglini. `qep@msn.com`. One more time, `qep@msn.com`. And I would like to say it has been a great pleasure. But actually, a lot of it's been scary as hell, Evelyn.
 
 [03:20:50] Evelyn Paglini:  
 Well, thank you so much for having me.

@@ -621,7 +621,7 @@ Well, in a lot of cases, you're right. The government waits 50 years and then th
 Okay, you can get it a couple of different ways. You can get it by calling 907-249-9111. You can also look at it on our website, and it's `www.earthpulse.com`. Earthpulse. Or you can get it via mail, and that's at PO Box 201393, Anchorage, Alaska, 99520, and the book is $17.95 with air shipping paid.
 
 [01:22:35] Art Bell:  
-Right, you're going to have to do it again. First of all, the phone number, and if I remember from a previous show, be very careful about how you dial this number, please. It's area code 907, 249-9111. Now, correct, do not dial 911. That gets you emergency services, and we don't want to tie up their line. So be very careful what you're doing. Again, it's area code 907. That's Alaska. Then 249-9111. Now, since you're in Alaska, and a lot of people might not want to call Alaska. $17.95. And the address again, please.
+Right, you're going to have to do it again. First of all, the phone number, and if I remember from a previous show, be very careful about how you dial this number, please. It's area code 907-249-9111. Now, correct, do not dial 911. That gets you emergency services, and we don't want to tie up their line. So be very careful what you're doing. Again, it's area code 907. That's Alaska. Then 249-9111. Now, since you're in Alaska, and a lot of people might not want to call Alaska. $17.95. And the address again, please.
 
 [01:23:20] Nicholas J. Begich:  
 It's P.O. Box 201393, Anchorage, Alaska 99520.

@@ -1253,7 +1253,7 @@ Yeah. Okay. I'm picking up once again. This is as far as I got when I was workin
 Ah, we've got time.
 
 [01:51:38] Sean David Morton:  
-Anybody wants to subscribe to the newsletter again? Let me just give out the number if I may. It's 310-217-7579. That's 310, 217, 75, 79.
+Anybody wants to subscribe to the newsletter again? Let me just give out the number if I may. It's 310-217-7579. That's 310-217-7579.
 
 [01:51:51] Art Bell:  
 When are operators there?

@@ -869,7 +869,7 @@ Probably, I would agree.
 Probably, all right. Hold it right there. Here's a pretty good sized break. Relax. Grab a cup of coffee, whatever. My guest is an ex CIA officer, Charles Faddis. Written a new book, and I'm going to go order that book as soon as I get off the air. That's how good I think it's going to be. This is Dark Matter. Mississippi
 
 [02:31:13] Ross Mitchell (recording):  
-From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1855 Real UFO. That's 1855 732 5836.
+From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:31:25] Art Bell:  
 All right, I'm going to open the lines now. That'll take a while. We're going to open all the lines and allow you an opportunity to call and ask a question. And it's not frequently that you get somebody recently retired from the CIA willing to answer questions. My guest is obviously a brilliant guy, Charles Faddis. He's written a book called Kaffa, which I intend to get immediately because it's my kind of book. So, Charles, welcome back. We're on the subject of Pakistan. Aside from a nuke making it out into hands we don't want, what are the odds of? I know we've come close in the past. India and Pakistan could be tossing nukes back and forth. And it could happen quickly. What do you think?

@@ -965,7 +965,7 @@ Okay. Well, it's available in all your favorite bookstores, but also we have a t
 I'm convinced they actually sit there for the most part. But okay.
 
 [01:14:04] Sue Kovach:  
-That's right. And that number is 800 905 8367.
+That's right. And that number is 800-905-8367.
 
 [01:14:12] Art Bell:  
 I would think, aside from the normal person interested in this sort of thing, that actually law officers and other people who have experienced this kind of thing would want to get the book themselves, just as sort of a catharsis. You know, to know that others have shared this same sort of thing.

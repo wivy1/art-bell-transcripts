@@ -4058,7 +4058,7 @@ All right. Well, I really appreciate your calling and getting through.
 Yep, good on you, Art Bell. Lovely show. Thanks a lot.
 
 [03:17:05] Art Bell:  
-Okay, thank thank you, my friend. Take care. All right. So there you are. New Zealand, Germany, Hong Kong, England, now New Zealand. We can put those down. We'll see if we can dredge any others up from around the world. Maybe the answer is that you've got to find out what your country code is, and dial that, and then dial the 800 number, 800, 8930903. So people are somehow figuring this out. We'll get the straight information, but this sounded pretty good. On the international line, you're on the air. Hello, where are you, please?
+Okay, thank thank you, my friend. Take care. All right. So there you are. New Zealand, Germany, Hong Kong, England, now New Zealand. We can put those down. We'll see if we can dredge any others up from around the world. Maybe the answer is that you've got to find out what your country code is, and dial that, and then dial the 800 number, 800-893-0903. So people are somehow figuring this out. We'll get the straight information, but this sounded pretty good. On the international line, you're on the air. Hello, where are you, please?
 
 [03:17:43] Caller 39:  
 I'm in England.
