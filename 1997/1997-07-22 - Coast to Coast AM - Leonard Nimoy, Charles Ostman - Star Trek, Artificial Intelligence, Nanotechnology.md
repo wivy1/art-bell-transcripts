@@ -2033,22 +2033,40 @@ Hi Art, well the thing that just awakened already has the potential of sight. I 
 Somebody writes here. Who is this, Chris? I have to highly recommend the Family Radio Service radios that you've been touting. We just advertise those tonight from C. Crane. He said one correction. They don't operate the 450 megahertz band, but rather 462 to 468. Well, my reference to 450 was a general one. When I say 450, I mean that range, but you are technically correct. It is in there. The properties of handheld radios at that frequency are rather unique, in that they penetrate where other VHF radios just don't penetrate, and because it is a shorter bandwidth frequency, it will penetrate, for example, inside an automobile very readily, and in places where normal VHF radios and CB, of course, gets left far in the dust. Don't go; these family radios do go. They're quite remarkable, actually. All right, east of the Rockies, you are on the air. Hi.
 
 [02:29:18] Caller 17:  
-Yeah, good morning. They're reporting at a Syracuse University that a professor came up with a, what you call a purple goo, and it's actually a gelatin protein cube made out of swamp living bacteria, and they're using it to possibly replace a computer chip and hold ten ten thousand times more information. That's of course coming out of Syracuse University right now.
+Yeah, good morning, Art. They're reporting out of Syracuse University that a professor came up with a, what you call a purple goo, and it's actually a gelatin protein cube made out of swamp living bacteria.
+
+[02:29:30] Art Bell:  
+Yeah.
+
+[02:29:30] Caller 17:  
+And they're using it to possibly replace a computer chip and hold ten- ten thousand times more information. That's of course coming out of Syracuse University right now.
 
 [02:29:38] Art Bell:  
-Well, I'm not surprised. That was the way they had to move eventually-a sort of a combination of or a interface between a machine and a biological entity. You're a goo.
+Well, I'm not surprised. That was the way they had to move eventually-a sort of a combination of or a interface between a machine and a biological entity.
+
+[02:29:50] Caller 17:  
+Exactly.
+
+[02:29:50] Art Bell:  
+You're a goo.
 
 [02:29:51] Caller 17:  
-Right. That's what they're speaking of right now on local New York radio stations.
+Right.
+
+[02:29:51] Art Bell:  
+Sure.
+
+[02:29:52] Caller 17:  
+That's what they're speaking of right now on local New York radio stations.
 
 [02:29:55] Art Bell:  
 I'm not surprised. I'm simply not surprised.
 
 [02:29:58] Caller 17:  
-Just want to give you that update. Thanks for the program.
+I just want to give you that update. Thanks for the program, Art.
 
 [02:30:00] Art Bell:  
-I appreciate the call. Thank you. Sure, that figures to be breaking news tonight, huh? Gu. Wonder how they'll contain it in a personal home computer. You'll have a little goo module. Really, will be that a little organic module that will establish neural connections and do storage at rates that will stagger you. And I believe this is the beginning. We are on the threshold of a sentient being, an entity. I don't know if you'd say being an entity, something that is, and I think that defines it. Self-awareness, the ability to learn, to adapt. No, getting close to it, folks. East of the Rockies, you're on the air. Hi.
+I appreciate the call. Thank you. Sure, that figures to be breaking news tonight, huh? Goo. Wonder how they'll contain it in a personal home computer. You'll have a little goo module. Really, will be that a little organic module that will establish neural connections and do storage at rates that will stagger you. And I believe this is the beginning. We are on the threshold of a sentient being, an entity. I don't know if you'd say being an entity, something that is, and I think that defines it. Self-awareness, the ability to learn, to adapt. No, getting close to it, folks. East of the Rockies, you're on the air. Hi.
 
 [02:30:59] Caller 18 (Carl):  
 Good morning, sir. It's an honor to speak to you again.

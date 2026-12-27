@@ -1041,6 +1041,9 @@ Well, stability, instability. When you say instability, is that another way of s
 [01:21:02] Eugene Linden:  
 Certain parts of it would certainly look like that. You're going to have all types of responses. I think you would see anarchy in some places. Look what happened in Albania when they had the collapse of the giant Ponzi scheme, and it really, in some respects, did resemble a Mad Max world. Other places will be more orderly. I think, as I mentioned before, people react to instability by taking out insurance. One form of insurance is religion. I and yet, you know, Mark Twain had this remark, which was that history doesn't repeat itself, but it rhymes. And so, while I said the future might be- it's back to the future to understand the future. It would be a little different, and I would expect if we do have a period of great instability, people are going to search for explanations. Some people will search for rational explanations, and others will search for religious explanations. So you'll see more messianic religions than we already see today.
 
+[01:22:03] Art Bell:  
+Oh, we're already seeing that.
+
 [01:22:03] Eugene Linden:  
 You'll see new forms of religion as well.
 
@@ -1048,7 +1051,19 @@ You'll see new forms of religion as well.
 We're already seeing drastic increases in church attendance.
 
 [01:22:10] Eugene Linden:  
-Right, and what happens also is the more passionate religions tend to drive out the more moderate religions. One of my clues to the future instability is the rise of the true believers, and Islamic fundamentalism obviously is one example of that. Which is you can see the instability that it has caused, not just in 9/11, but in countries like Algeria and Pakistan and in Egypt where and in Iran where it fundamentally reworked the politics of the area, and you see the power of it as well. I mean, I like to look at Iran because the economy has been contracting by one one and a half percent or so for much of the last couple of decades since the Iranian Revolution. In any I won't say normal, but in any country Western country that would have led to political upheaval and revolution. It hasn't happened there.
+Right, and what happens also is the more passionate religions tend to drive out the more moderate religions. One of my clues to the future instability is the rise of the true believers, and Islamic fundamentalism obviously is one example of that.
+
+[01:22:29] Art Bell:  
+Mm-hmm.
+
+[01:22:29] Eugene Linden:  
+Which is- you can see the instability that it has caused,
+
+[01:22:32] Art Bell:  
+Mm-hmm.
+
+[01:22:33] Eugene Linden:  
+Not just in 9/11, but in countries like Algeria and Pakistan and in Egypt where it- and in Iran where it fundamentally reworked the politics of the area, and you see the power of it as well. I mean, I like to look at Iran because the economy has been contracting by one, one and a half percent or so for much of the last couple of decades since the Iranian Revolution. In any- I won't say normal, but in any country- Western country, that would have led to political upheaval and revolution. It hasn't happened there.
 
 [01:23:09] Art Bell:  
 Well, if you listened carefully to the president the other night, and I assume you did, he named certain countries like Iraq and Iran, for example, and one or two more, that in a way that made me read between the lines, and you know, you don't have to read too far to see these are going to be the next targets in our terrorist war here.

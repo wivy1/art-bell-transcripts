@@ -2111,7 +2111,7 @@ Yes.
 Do you think their cause is for a good cause, like what they're doing, or like, is their cause for like is all in vain?
 
 [02:42:16] Art Bell:  
-Yes, all of this. This is a wonderful question. All through this Sci Fi, wonder how many other people noticed through this Sci Fi program, they dropped in after each commercial and going back into the program, they would drop in this printed thing that would say something like seventy seven out of ten Americans say their religious convictions would not be disturbed were they to find out suddenly that there are E.T.s and on and on and on. Every single break, they did that, as if to say, "We're ready, we're ready, we're ready." Here's what the Roper survey says: We're ready. And so, are we really? Do you think, Bill, ready? And is disclosure then going down the right path, or would it be a disaster?
+Yes, all of this. This is a wonderful question. All through this Sci Fi, wonder how many other people noticed through this Sci Fi program, they dropped in after each commercial and going back into the program, they would drop in this printed thing that would say something like seventy- seven out of ten Americans say their religious convictions would not be disturbed were they to find out suddenly that there are E.T.s and on and on and on. Every single break, they did that, as if to say, "We're ready, we're ready, we're ready." Here's what the Roper survey says: We're ready. And so, are we really, do you think, Bill, ready? And is disclosure then going down the right path, or would it be a disaster?
 
 [02:43:04] William McDonald:  
 Well, Art, it depends on which population and which community.
