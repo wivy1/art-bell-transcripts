@@ -775,16 +775,16 @@ You said you're interested in astrology.
 Yes.
 
 [01:21:01] Caller 6 (Mark):  
-And that that one previous caller mentioned Sitchin. Now you're right on one thing about his. He's a little scattered on the Egyptian stuff, but he mentions the placement of the planets and stars and that. And Art mentioned earlier about Hale-Bopp. And word has it from people that work on the Hubble that this thing is a planet. And where did
+And that that one previous caller mentioned Sitchin. Now you're right on one thing about his. He's a little scattered on the Egyptian stuff, but he mentions the placement of the planets and stars and that. And Art mentioned earlier about Hale-Bopp. And word has it from some people that work on the Hubble that this thing is a planet. And-
 
 [01:21:26] Art Bell:  
-Where did you get that, please?
+Where did you get- where did you get that, please?
 
 [01:21:27] John Anthony West:  
-Comet? You mean?
+What, the comet, you mean?
 
 [01:21:28] Art Bell:  
-No, no, no, no, no. This caller said that somebody working with the Hubble has indicated this is a planet. Where did you get
+No, no, no, no, no. This caller said that somebody working with the Hubble has indicated this is a planet. Where did you get that?
 
 [01:21:35] John Anthony West:  
 What you're calling a comet?

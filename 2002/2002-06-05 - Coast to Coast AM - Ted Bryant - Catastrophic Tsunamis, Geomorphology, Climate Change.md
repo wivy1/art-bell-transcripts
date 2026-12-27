@@ -193,16 +193,22 @@ I think even if there wasn't, I think Bush would be you know he would simply be 
 Then there's the Verdants.
 
 [00:31:06] Caller 3 (Gary):  
-That's exactly right, and that's what I wanted to talk to you about.
+That's exactly right, and that's what I wanted to talk to you about. I can-
 
 [00:31:08] Art Bell:  
 Oh, really? Yeah, they're threatening to pick up sticks and leave.
 
 [00:31:13] Caller 3 (Gary):  
-Yeah, and I can only beg you to have this gentleman, Philip, forget his last name. Yes, back on your show because to me this is the most amazing, shocking news that you've had for us so far, and I think you know if these people are actually communicating this to us, we need to hear about this.
+Yeah, and I can only beg you to have this gentleman, Phillip, forget his last name.
+
+[00:31:18] Art Bell:  
+Krapf.
+
+[00:31:19] Caller 3 (Gary):  
+Yes, back on your show because to me this is the most amazing, shocking news that you've had for us so far, and I think you know if these people are actually communicating this to us, we need to hear about this.
 
 [00:31:30] Art Bell:  
-This guy was a major media reporter. You know, he is a very interesting guy, a very interesting guy, and yeah, I'm gonna, you know, words out, network, please go get Philip so we can talk to him.
+This guy was a major media reporter. You know, he is a very interesting guy, a very interesting guy, and yeah, I'm gonna, you know, word's out, network, please go get Phillip so we can talk to him.
 
 [00:31:42] Caller 3 (Gary):  
 I heard your full interview with him, and it was one of your best shows ever. I thought it was quite amazing.

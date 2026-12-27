@@ -1131,13 +1131,13 @@ That's true. Also, well, there's a little town. It's a mountain town up in the c
 Yeah.
 
 [01:59:07] Caller 11 (Tony):  
-Yeah, they will kill them on site if you're.
+Yeah, they will kill them on sight if you're.
 
 [01:59:09] Art Bell:  
 What? What?
 
 [01:59:10] Caller 11 (Tony):  
-They will shoot them on site if a police officer were to pull you over and you have a pit bull.
+They will shoot them on sight if a police officer were to pull you over and you have a pit bull.
 
 [01:59:15] Art Bell:  
 They shoot it.

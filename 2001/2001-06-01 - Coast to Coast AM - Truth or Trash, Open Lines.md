@@ -2833,13 +2833,19 @@ Trash.
 All right. Big time. All right. He has been trashed, Jim. You have been trashed.
 
 [01:55:41] Caller 59 (Jim):  
-Yes, I hear. I've been trashed, but it is the absolute truth. In fact, I didn't. My mother and dad never knew until I'm 33 now, and oh, it was probably only about four or five years ago before my brother and I ever admitted to that story or told them about that incident for fear of my father.
+Yes, I hear. I've been trashed, but it is the absolute truth. In fact, I didn't. My mother and dad never knew until I'm 33 now, and oh, it was probably only about four or five years ago before my brother and I ever admitted to that story or told them about that incident-
 
 [01:55:58] Art Bell:  
-My God, you really,
+My-
+
+[01:55:59] Caller 59 (Jim):  
+For fear of-
+
+[01:55:59] Art Bell:  
+God, you really-
 
 [01:56:00] Caller 59 (Jim):  
-Oh yes, we really, really did do that.
+For fear of my father. Oh yes, we really, really did do that.
 
 [01:56:03] Art Bell:  
 And how? Well, when you pulled her out of the mud, I mean, how was she? Was she?

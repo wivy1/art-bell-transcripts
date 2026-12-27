@@ -1602,10 +1602,10 @@ But these - wait a minute now. These were not live grenades.
 Oh, I know. They were just metal casings.
 
 [02:13:35] Art Bell:  
-Well, so
+Well, so why-
 
 [02:13:36] Caller 13 (Doug):  
-Anything against the law having metal casings? I don't think.
+Is there anything against the law having metal casings? I don't think so.
 
 [02:13:38] Art Bell:  
 I've got one of them myself.

@@ -703,16 +703,16 @@ Good Lord, and we're injecting this into our children.
 Yes, indeed. And what's worse than that is that the FDA and the authorities have known this, and they've known since the '60s that this was a potential cancer risk.
 
 [00:49:51] Art Bell:  
-So then, what do you do with your children? What do you tell the authorities? I mean, you're supposed to have your children vaccinated by law,
+So then, what do you do with your children? What do you tell the authorities? I mean, you're supposed to have your children vaccinated by law, aren't you?
 
 [00:49:58] Leonard G. Horowitz:  
-Aren't you? Right now, as a public health professional, I can no longer, in good conscience, recommend people get vaccinated with any live viral vaccine until there is a thorough, independent congressional investigation into all of the documented, published facts.
+Right. Now, as a public health professional, I can no longer, in good conscience, recommend people get vaccinated with any live viral vaccine until there is a thorough, independent congressional investigation into all of the documented, published facts.
 
 [00:50:16] Art Bell:  
 All right, those are the children. Let me ask you about when you become an adult and you get older, or they're very young. Both of those are generally recommended every year to get flu shots,
 
 [00:50:30] Leonard G. Horowitz:  
-Right?
+Right.
 
 [00:50:30] Art Bell:  
 To avoid this latest strain or that latest strain of the flu. What about those shots?

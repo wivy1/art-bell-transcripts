@@ -1907,13 +1907,13 @@ No, it doesn't.
 They interpret that, but their interpretation really is wrong.
 
 [02:15:16] Richard C. Hoagland:  
-And the interpretation is where it all comes down to the road, doesn't
+And the interpretation is where it all comes down to the road, doesn't it?
 
 [02:15:19] Caller 8 (Dusty):  
-It? Right, right. But see, the Bible speaks really literally, and a lot of preachers.
+Right, right. But see, the Bible speaks really literally, and a lot of preachers-
 
 [02:15:25] Richard C. Hoagland:  
-But in other cases, it's extraordinarily poetical and metaphorical.
+In some cases, but in other cases, it's extraordinarily poetical and metaphorical.
 
 [02:15:29] Caller 8 (Dusty):  
 Oh yeah, it is. You're correct there. But a lot of preachers use it to their own context and their own benefit to people who haven't exactly studied the Bible with great. I don't know how to describe with a lot of enthusiasm

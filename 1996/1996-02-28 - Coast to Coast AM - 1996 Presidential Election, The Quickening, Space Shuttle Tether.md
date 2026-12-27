@@ -1207,13 +1207,25 @@ And
 Therefore yes, but it's very minute. Even in relatively low orbit, you've got to actually use a fuel to get back down to re-enter to go back down to where you will re-enter. I mean, it's a very minute influence,
 
 [01:25:59] Caller 17 (Dennis):  
-Right? It just seems to me that there would be, you know, a satellite's pretty big thing, and there would be some sort of momentum there that they would have to, you know, the shuttle's moving, the satellite's not. Even if there is no friction, you've got to it's got to have some sort of a pull to get it to the point where
+Right? It just seems to me that there would be, you know, a satellite's pretty big thing, and there would be some sort of momentum there that they would have to, you know, the shuttle's moving, the satellite's not. Even if there is no friction, you've got to it's got to have some sort of a pull to get it to the point where it-
 
 [01:26:17] Art Bell:  
-All right, well, I yeah, the two faxes just explained that very well. The part that the part is that is not explained is why there was not more of a reaction on the shuttle. On the
+All right, well, I-
+
+[01:26:18] Caller 17 (Dennis):  
+Start moving, and-
+
+[01:26:18] Art Bell:  
+Yeah, the two faxes just explained that very well. The part that-
+
+[01:26:21] Caller 17 (Dennis):  
+Yeah.
+
+[01:26:21] Art Bell:  
+The part is- that is not explained is why there was not more of a reaction on the shuttle when that-
 
 [01:26:26] Caller 17 (Dennis):  
-Shuttle itself, why it didn't move up? Yeah, I guess that's unknown. I'm noticing you had a lot of calls from Washington.
+On the shuttle itself, why it didn't move up. Yeah, I guess that's unknown. I've noticed you had a lot of calls from Washington.
 
 [01:26:35] Art Bell:  
 Yes,
