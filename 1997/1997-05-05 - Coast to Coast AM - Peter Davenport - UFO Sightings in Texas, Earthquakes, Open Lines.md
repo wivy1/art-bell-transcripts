@@ -439,7 +439,7 @@ Yeah, yeah. This is Max up in Rochester, New York.
 Hi there.
 
 [00:36:37] Caller 8 (Max):  
-How's it going? Hey, I'm just several things. The first of which is thought that was real interesting about that A10. What really brought it down? Okay. The second thing is, have you ever heard about something?
+How's it going? Hey, I'm just several things. The first of which is thought that was real interesting about that A-10. What really brought it down? Okay. The second thing is, have you ever heard about something?
 
 [00:36:49] Art Bell:  
 Wait, wait a minute. What about the A ten? What do you mean? What really brought it down?

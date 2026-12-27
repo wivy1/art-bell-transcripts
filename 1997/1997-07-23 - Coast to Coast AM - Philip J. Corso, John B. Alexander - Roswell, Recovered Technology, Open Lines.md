@@ -2638,7 +2638,7 @@ A little bit nervous here. I didn't hear all of the program tonight, but I have 
 All right.
 
 [03:11:23] Caller 18 (Rob):  
-Off the subject a little bit. The A10 incident, the missing A10.
+Off the subject a little bit. The A-10 incident, the missing A-10.
 
 [03:11:29] Art Bell:  
 Yes.
@@ -2653,7 +2653,7 @@ About two days ago.
 Well, I missed that one too. I guess-
 
 [03:11:46] Art Bell:  
-You sure did. He said two things about the A10. He said the pilot was dead, and he said that he believed that it crashed in Arizona.
+You sure did. He said two things about the A-10. He said the pilot was dead, and he said that he believed that it crashed in Arizona.
 
 [03:11:54] Caller 18 (Rob):  
 Yeah.

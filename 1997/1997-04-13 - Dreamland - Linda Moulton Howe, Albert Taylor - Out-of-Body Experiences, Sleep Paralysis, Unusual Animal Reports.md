@@ -1445,7 +1445,7 @@ You somewhat get tied up and feeling depressed, like maybe you're less than a pe
 First place was worth $486,000. The FAA's grounded a charter airline, Great American Airways, which operates nine DC nine jets out of Reno, Nevada. The federal agency accused Great American of a number of record-keeping violations, including falsification of training records and load manifest documents. A two-year-old girl is the latest victim of gang warfare in Los Angeles. Little Priscilla Gutiérrez was sitting in a car with her parents in South Los Angeles Saturday night when a gun battle erupted between rival gangs around her. The car was caught in the crossfire and a bullet went through the little girl's torso. Her father was wounded in the hand. You're listening to ABC News.
 
 [01:54:54] Joe Vaughn:  
-The Air Force concentrated search efforts in three spots in the Rockies Sunday, where they had reason to suspect that a missing A ten Thunderbolt jet might have gone down when it disappeared nearly two weeks ago. Air Force Lieutenant General Frank Campbell says the search teams found nothing, but he's not discouraged.
+The Air Force concentrated search efforts in three spots in the Rockies Sunday, where they had reason to suspect that a missing A-10 Thunderbolt jet might have gone down when it disappeared nearly two weeks ago. Air Force Lieutenant General Frank Campbell says the search teams found nothing, but he's not discouraged.
 
 [01:55:11] Frank Campbell (recording):  
 To look at the search as a process. Obviously, we want to find the pilot and the plane. That's our primary goal. But as we do this and we methodically rule out areas, we are also proceeding along in our process.
@@ -1972,7 +1972,7 @@ Hi. Where are you?
 I'm in Colorado.
 
 [02:30:29] Art Bell:  
-Colorado. Ramona. All right. That's where everybody thinks that A10 airplane might be.
+Colorado. Ramona. All right. That's where everybody thinks that A-10 airplane might be.
 
 [02:30:33] Caller 11:  
 Yeah. Yeah. Well, they haven't found it yet.
