@@ -1235,11 +1235,14 @@ And after that, you're going to hear a man. That it doesn't sound English. It so
 [01:37:22] Art Bell:  
 Can you tell what's being said?
 
-[01:37:23] Brendan Cook:  
+[01:37:23] Barbara McBeath:  
+No.
+
+[01:37:24] Brendan Cook:  
 I cannot speak Gaelic whatsoever.
 
-[01:37:26] Unknown Speaker 10:  
-Oh,
+[01:37:26] Art Bell:  
+Oh.
 
 [01:37:27] Barbara McBeath:  
 I don't know if it is Gaelic, but I can't understand what's going on.
@@ -1322,13 +1325,13 @@ Let me go? Okay, here we go.
 [01:42:10] Barbara McBeath (recording):  
 We were out for a long time.
 
-[01:42:13] Unknown Speaker 11 (recording):  
+[01:42:13] Unknown Speaker 10 (recording):  
 Let me go.
 
 [01:42:14] Art Bell:  
 Oh yeah.
 
-[01:42:16] Unknown Speaker 11 (recording):  
+[01:42:16] Unknown Speaker 10 (recording):  
 Let me go. Let me go.
 
 [01:42:21] Art Bell:  
@@ -1337,7 +1340,7 @@ That's very clear. Let me go is very clear, and the implications of it are a lit
 [01:42:31] Barbara McBeath (recording):  
 We were out for a long time.
 
-[01:42:34] Unknown Speaker 11 (recording):  
+[01:42:34] Unknown Speaker 10 (recording):  
 Let me go. Let me go. Let me go.
 
 [01:42:41] Art Bell:  
@@ -1691,14 +1694,14 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:13:36] Art Bell:  
 Good morning, everybody. Some songs just have so much power in them, don't they? Brendan Cook, Barbara McBeath, members of the GIS, the Ghost Investigation Society or Investigators Society, are my guests. They have a website. You can follow what you're hearing tonight on that website. We've got a link up. You can also investigate a great deal of what they've done in the past. In the past, we've had some pretty chilling stuff. Although I must admit, this last cut that we had to deal with maybe topped it all. I don't know. That that was quite some cut. Once again, Brendan and Barbara from Utah. All right, you two, we're back, and what I'd like to do is cover the remaining clips we have between now and the bottom of the hour, and then be able to take some calls for about a half hour at least. Can we do that?
 
-[02:14:41] Unknown Speaker 12:  
-Yeah,
+[02:14:41] Barbara McBeath:  
+Yeah.
 
-[02:14:42] Unknown Speaker 13:  
-Yeah,
+[02:14:42] Brendan Cook:  
+Yeah. Yeah, no problem.
 
 [02:14:42] Art Bell:  
-No problem. Good, it should work out. Number nine is coming up. I still can't quite shake number seven. I probably. I should tell you all. Brendan called me before the program and said, "Art, you better listen to number seven before we air it," and I said no. Uh huh. I'm not afraid to run anything, as long as it doesn't have you know language I can't run. The disturbing aspect of it wouldn't stop me. So I had not heard it until you all heard it, and I can see why it'll stick with me for a while. All right, number nine.
+All right. Good, it should work out. Number nine is coming up. I still can't quite shake number seven. I probably. I should tell you all. Brendan called me before the program and said, "Art, you better listen to number seven before we air it," and I said no. Uh huh. I'm not afraid to run anything, as long as it doesn't have you know language I can't run. The disturbing aspect of it wouldn't stop me. So I had not heard it until you all heard it, and I can see why it'll stick with me for a while. All right, number nine.
 
 [02:15:18] Brendan Cook:  
 All right. Well, this one was also obviously recorded in the mental hospital, and you're going to hear me in this clip say, "Okay, what we're going to do is just feed it straight into the sound card." Yeah, I mean, in essence, what you're doing is just cutting out the middleman, so it's going straight in, and we can take it straight back out. And I'm just referring to the microphone that's being hooked up to the laptop, and basically how we're going to extract voices for that night.
@@ -1751,16 +1754,16 @@ Then this voice was recorded. It says, "He's been cut open."
 [02:18:40] Art Bell:  
 He's been cut open. All right.
 
-[02:18:44] Unknown Speaker 14 (recording):  
+[02:18:44] Unknown Speaker 11 (recording):  
 You're in the bank right now. You're in customer service.
 
-[02:18:49] Unknown Speaker 15 (recording):  
+[02:18:49] Unknown Speaker 12 (recording):  
 You didn't grab anything.
 
-[02:18:53] Unknown Speaker 15 (recording):  
+[02:18:53] Unknown Speaker 12 (recording):  
 You didn't grab anything.
 
-[02:18:56] Unknown Speaker 15 (recording):  
+[02:18:56] Unknown Speaker 12 (recording):  
 You didn't grab anything.
 
 [02:18:57] Art Bell:  
@@ -1778,16 +1781,16 @@ No, it's a woman's voice. "He's been cut open."
 [02:19:08] Art Bell:  
 Let's—one more time.
 
-[02:19:09] Unknown Speaker 14 (recording):  
+[02:19:09] Unknown Speaker 11 (recording):  
 You're in the bank right now. You're in customer service.
 
-[02:19:15] Unknown Speaker 15 (recording):  
+[02:19:15] Unknown Speaker 12 (recording):  
 You didn't grab anything.
 
-[02:19:19] Unknown Speaker 15 (recording):  
+[02:19:19] Unknown Speaker 12 (recording):  
 You didn't grab anything.
 
-[02:19:22] Unknown Speaker 15 (recording):  
+[02:19:22] Unknown Speaker 12 (recording):  
 You didn't grab anything.
 
 [02:19:24] Art Bell:  
@@ -1895,25 +1898,25 @@ Oh, again! All right.
 [02:24:04] Barbara McBeath (recording):  
 Please come and talk with us.
 
-[02:24:08] Unknown Speaker 16 (recording):  
+[02:24:08] Unknown Speaker 13 (recording):  
 Be careful.
 
-[02:24:11] Unknown Speaker 16 (recording):  
+[02:24:11] Unknown Speaker 13 (recording):  
 Be careful.
 
-[02:24:15] Unknown Speaker 16 (recording):  
+[02:24:15] Unknown Speaker 13 (recording):  
 Be careful.
 
-[02:24:19] Unknown Speaker 17:  
+[02:24:19] Unknown Speaker 14:  
 Again.
 
 [02:24:21] Barbara McBeath (recording):  
 Please come and talk with us.
 
-[02:24:23] Unknown Speaker 16 (recording):  
+[02:24:23] Unknown Speaker 13 (recording):  
 Be careful.
 
-[02:24:27] Unknown Speaker 16 (recording):  
+[02:24:27] Unknown Speaker 13 (recording):  
 Be careful.
 
 [02:24:34] Art Bell:  
@@ -1973,7 +1976,7 @@ All right. Oh, really? Okay. Here we go.
 [02:26:28] Brendan Cook (recording):  
 Hey, Lee? Lee?
 
-[02:26:36] Unknown Speaker 18 (recording):  
+[02:26:36] Unknown Speaker 15 (recording):  
 Wait.
 
 [02:26:44] Art Bell:  
@@ -2024,7 +2027,7 @@ You think that'll be all right?
 [02:28:34] Brendan Cook (recording):  
 Yep.
 
-[02:28:34] Unknown Speaker 19 (recording):  
+[02:28:34] Unknown Speaker 16 (recording):  
 Walls.
 
 [02:28:46] Art Bell:  
@@ -2090,21 +2093,21 @@ Hello.
 [02:30:21] Brendan Cook (recording):  
 Okay.
 
-[02:30:21] Unknown Speaker 20 (recording):  
+[02:30:21] Unknown Speaker 17 (recording):  
 I was working.
 
-[02:30:22] Unknown Speaker 20 (recording):  
+[02:30:22] Unknown Speaker 17 (recording):  
 Uh huh.
 
 [02:30:22] Brendan Cook (recording):  
 Thank you.
 
-[02:30:23] Unknown Speaker 20 (recording):  
+[02:30:23] Unknown Speaker 17 (recording):  
 Huh.
 
 I was working.
 
-[02:30:25] Unknown Speaker 20 (recording):  
+[02:30:25] Unknown Speaker 17 (recording):  
 I was working.
 
 [02:30:29] Art Bell:  
@@ -2131,13 +2134,13 @@ Hello.
 [02:30:42] Brendan Cook (recording):  
 Okay.
 
-[02:30:43] Unknown Speaker 20 (recording):  
+[02:30:43] Unknown Speaker 17 (recording):  
 I was working.
 
 [02:30:46] Brendan Cook (recording):  
 Thank you.
 
-[02:30:48] Unknown Speaker 20 (recording):  
+[02:30:48] Unknown Speaker 17 (recording):  
 I was working. I was working.
 
 [02:30:54] Art Bell:  
@@ -2179,8 +2182,11 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:35:35] Art Bell:  
 It is. Good morning, everybody. Brendan Cook and Barbara McBeath are my guests, two of the five GIS members. They record voices from the other side. I think I'm convinced there really is something to this. More questions about it all than answers, to be sure. But there's something to it. All right, folks. Brendan Cook, Barbara McBeath, GIS-they're all yours now. Are you two ready to take some calls?
 
-[02:36:19] Unknown Speaker 21:  
+[02:36:19] Brendan Cook:  
 Oh, yeah.
+
+[02:36:20] Barbara McBeath:  
+Sure.
 
 [02:36:20] Art Bell:  
 Obviously, people are going to have a lot of questions about this. Not that you can answer them all, but let's see what we've got out there. First-time caller line-you're on the air with the GIS. Hi.
@@ -2192,7 +2198,16 @@ Hello.
 Hi.
 
 [02:36:32] Caller 7:  
-Hi. I wanted to say hi to Art and Brendan and Barbara. Hi. Hello. Hi. I was just going to say it's so weird that you were talking about EVP tonight because I've always believed in that stuff. Every house I've ever lived in has had a ghost, and it's followed me from place to place. And I was talking with a friend last night who told me that a coworker has a disruptive ghost in her house, and she was freaked out, doesn't really understand it. So me and some friends went to her place tonight with a recorder and a digital camera as well as a regular camera, and we went around, took pictures, asked questions. We came home and we got a voice of a child that is saying, "Please, please help." And it's just creepy to hear this. And in some of these pictures, we took pictures in reflective surfaces like mirrors and windows because we heard that you can actually get faces and images in reflective images like that. And we've actually got faces that are looking back out at us, and it's just incredible. And when I heard this tonight, I said, "Well, I have to call and tell this." Because I heard someone call and said they didn't think this was real, that it was a hoax. But it's not.
+Hi. I wanted to say hi to Art and Brendan and Barbara.
+
+[02:36:35] Barbara McBeath:  
+Hi.
+
+[02:36:35] Brendan Cook:  
+Hello.
+
+[02:36:36] Caller 7:  
+Hi. I was just going to say it's so weird that you were talking about EVP tonight because I've always believed in that stuff. Every house I've ever lived in has had a ghost, and it's followed me from place to place. And I was talking with a friend last night who told me that a coworker has a disruptive ghost in her house, and she was freaked out, doesn't really understand it. So me and some friends went to her place tonight with a recorder and a digital camera as well as a regular camera, and we went around, took pictures, asked questions. We came home and we got a voice of a child that is saying, "Please, please help." And it's just creepy to hear this. And in some of these pictures, we took pictures in reflective surfaces like mirrors and windows because we heard that you can actually get faces and images in reflective images like that. And we've actually got faces that are looking back out at us, and it's just incredible. And when I heard this tonight, I said, "Well, I have to call and tell this." Because I heard someone call and said they didn't think this was real, that it was a hoax. But it's not.
 
 [02:37:38] Art Bell:  
 No, I know it's not. And the best way for people to assure themselves of that is to go try it yourself. There's nothing. There's nothing like that in the whole world. I mean, if you're intrigued enough, try it yourself. Now we should warn you: you may not get anything. Is there any place? I mean, you guys are always coming to us with prisons, mental hospitals, graveyards. I mean, all the places that most of us wouldn't go. Would you recommend they visit these kinds of places, or not at all?
@@ -2201,13 +2216,13 @@ No, I know it's not. And the best way for people to assure themselves of that is
 Well, no, they can go, and they don't have to do it at nighttime. They can go during the day and take a little walk through a cemetery with their recorder on and see if they can.
 
 [02:38:26] Art Bell:  
-Also, so you do recommend cemeteries and those kinds of places.
+Oh, so, so you do recommend cemeteries and those kinds of places?
 
-[02:38:30] Unknown Speaker 12:  
+[02:38:30] Barbara McBeath:  
 Yes.
 
-[02:38:32] Art Bell:  
-Okay, Wildcard line. You're on the air with the GIS.
+[02:38:30] Art Bell:  
+Uh-huh. Okay, Wildcard line. You're on the air with the GIS.
 
 [02:38:34] Caller 8 (Clayton):  
 Hi.
@@ -2515,7 +2530,7 @@ Okay.
 [02:48:09] Brendan Cook (recording):  
 Thank you.
 
-[02:48:09] Unknown Speaker 20 (recording):  
+[02:48:09] Unknown Speaker 17 (recording):  
 Okay. Okay.
 
 [02:48:18] Caller 12 (Laurie):  
