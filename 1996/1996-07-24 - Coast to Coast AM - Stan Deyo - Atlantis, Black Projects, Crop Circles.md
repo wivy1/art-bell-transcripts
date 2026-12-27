@@ -1506,7 +1506,7 @@ Yes, I guess we have. Do you? Do you have any? You're in a very interesting area
 Well, I don't have any questions, but I have some information from some native people that live in New Zealand, and from native people that live in the Iroquois nations. They had warned me several years ago that there was going to be problems in these areas. Apparently, I don't know how they would know something like that, but they did warn me about it.
 
 [01:41:42] Art Bell:  
-Well, Stan,
+Well, Stan-
 
 [01:41:42] Stan Deyo:  
 Which areas were those?
@@ -1514,14 +1514,17 @@ Which areas were those?
 [01:41:44] Caller 21:  
 In the Caribbean and in the areas around New Zealand.
 
-[01:41:51] Unknown Speaker 1:  
+[01:41:51] Stan Deyo:  
 Right.
 
 [01:41:51] Art Bell:  
 As a matter of fact, Stan, as you know, his island damn near got flattened by a hurricane last year.
 
-[01:41:59] Caller 21:  
-Yeah. And apparently, what Chief Leon Shenandoah from the Iroquois Confederacy had warned us that we would have problems here. I think it's very strange that these people would know of these things, you know, so many years before. I just find it very weird.
+[01:41:59] Stan Deyo:  
+Yeah.
+
+[01:42:01] Caller 21:  
+And apparently, what Chief Leon Shenandoah from the Iroquois Confederacy had warned us that we would have problems here. I think it's very strange that these people would know of these things, you know, so many years before. I just find it very weird.
 
 [01:42:23] Stan Deyo:  
 It's weird, but you you must you must remember that many cultures of the Aboriginal Indians and natives and in Africa and here in Australia have this ability to look forward in time. You just can't deny the fact that they see these things.

@@ -2013,25 +2013,43 @@ No smoking film canisters yet.
 That's right.
 
 [03:06:06] Art Bell:  
-All right. All right. West of the Rockies, you're on the air with Stanton Friedman. Hi.
+All right.
+
+[03:06:06] Stanton Friedman:  
+That's right.
+
+[03:06:07] Art Bell:  
+All right. West of the Rockies, you're on the air with Stanton Friedman. Hi.
 
 [03:06:10] Caller 8 (Carol):  
-Hi, Art. Hi, Stanton. Hi. Hi. This is Carol from Los Angeles. I spoke to you about 26 years ago when I saw a flying.
+Hi, Art. Hi, Stanton.
 
-[03:06:20] Unknown Speaker 1:  
-Yeah.
+[03:06:12] Stanton Friedman:  
+Hi.
 
-[03:06:21] Caller 8 (Carol):  
-When I saw a flying saucer here on, off of Melrose on La Brea.
+[03:06:13] Caller 8 (Carol):  
+Hi. This is Carol from Los Angeles. I spoke to you about 26 years ago when I saw a flying- Yeah, when I saw a flying saucer here on, off of Melrose on La Brea.
 
 [03:06:27] Stanton Friedman:  
 My goodness.
 
 [03:06:28] Caller 8 (Carol):  
-And you sent me papers and I had to fill them out. The whole thing. You asked how big it was, and the color and the speed it when it went off. You know when it flew off.
+And you made- you sent me papers and I had to fill them out.
+
+[03:06:33] Stanton Friedman:  
+Yeah.
+
+[03:06:33] Caller 8 (Carol):  
+The whole thing. You asked how big it was, and the color and the speed it- when it went off. You know, when it flew off.
 
 [03:06:41] Stanton Friedman:  
-Yes, and I did live in the area at that time.
+Yes.
+
+[03:06:41] Caller 8 (Carol):  
+The whole thing.
+
+[03:06:41] Stanton Friedman:  
+And I did live in the area at that time.
 
 [03:06:43] Caller 8 (Carol):  
 You did.
@@ -2042,28 +2060,50 @@ Yes.
 [03:06:45] Caller 8 (Carol):  
 Yes, I know you were either in Hermosa Beach or Manhattan Beach.
 
-[03:06:49] Stanton Friedman:  
+[03:06:48] Stanton Friedman:  
+Redondo.
+
+[03:06:49] Caller 8 (Carol):  
+What?
+
+[03:06:49] Art Bell:  
 Redondo.
 
 [03:06:51] Caller 8 (Carol):  
-Redondo.
+Redondo Beach.
 
 [03:06:51] Stanton Friedman:  
-Redondo Beach. Yes,
+Redondo Beach.
+
+[03:06:52] Art Bell:  
+Yes, uh-huh.
 
 [03:06:52] Caller 8 (Carol):  
 I remember because I had your home phone number. You had mine. We used to correspond. Now it's such a pleasure because the only time I get to see you was when you're on sightings. You know, it's such a pleasure to see you again, to talk to you again. Listen, I want to ask you a question. You answered my question about the autopsy because I wanted to know if you thought it was real or not. You know what they've been showing on TV.
 
-But the question I have for you, Art, also is what color when when you Stanton asked me what it looked like that I saw how big it was and so forth because it was going around but it was standing still and it was as high as a two-story building. It was high up. I mean, not big that way.
+[03:07:16] Stanton Friedman:  
+Yeah, what's the other question?
 
-[03:07:39] Unknown Speaker 1:  
-Yes. Yes.
+[03:07:18] Caller 8 (Carol):  
+But the question I have for you, Art, also is what color- When, when you, Stanton, asked me what it looked like that I saw, how big it was and so forth, because it was going around but it was standing still and it was as high as a two-story building. It was high up. I mean, not big that way.
+
+[03:07:39] Stanton Friedman:  
+Yes.
+
+[03:07:39] Art Bell:  
+Yes.
 
 [03:07:40] Caller 8 (Carol):  
-Okay. It you asked me about that and I told you it was the color of tinfoil but the dull side of tinfoil, not the shiny side.
+Okay. It- you asked me about that and I told you it was the color of tinfoil but the dull side of tinfoil,
+
+[03:07:50] Stanton Friedman:  
+Yes.
+
+[03:07:50] Caller 8 (Carol):  
+not the shiny side.
 
 [03:07:52] Art Bell:  
-And
+And?
 
 [03:07:53] Caller 8 (Carol):  
 And I wanted to know, Art, the pieces that you received in the mail.
@@ -2075,7 +2115,7 @@ Yes.
 Was it dull or shiny?
 
 [03:08:03] Art Bell:  
-All right. Well, the aluminum portions were fairly shiny, and the bismuth and magnesium is burned on one side. And if exposed, or if you look at a cross section of it, it is shiny. Is the answer? It took a long time to get there, though. First-time caller line, you're on the air with Stanton Friedman. Hi.
+All right. Well, the aluminum portions were fairly shiny, and the bismuth and magnesium is burned on one side. And if exposed, or if you look at a cross section of it, it is shiny, is the answer. It took a long time to get there, though. First-time caller line, you're on the air with Stanton Friedman. Hi.
 
 [03:08:28] Caller 9:  
 Good morning, Art, longtime listener, and I must tell you that today's show has been one of the best that I've heard so far. I would like to, if possible, get some information from Stan in regards to this story out of Brazil. I myself am Portuguese, speak Portuguese, and read Portuguese, and am interested in trying to obtain this story that he's referring to from there, he mentioned a magazine that featured, I believe, a six-page story on this.
