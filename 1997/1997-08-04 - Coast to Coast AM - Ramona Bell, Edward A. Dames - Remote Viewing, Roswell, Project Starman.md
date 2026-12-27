@@ -1277,7 +1277,13 @@ Yeah.
 And so you're going to have many more visitors, so to speak, in this era than before because it's very interesting times. So things moving from the future back and from the past to the future, needing to know where they are, so they don't overshoot these this particular era.
 
 [02:04:39] Art Bell:  
-I think I've got it. Here's the facts, dear art. CIA announces that one half of the UFOs reported in the '50s and '60s were really U-2s or Blackbirds, spy planes. Their report stated these planes operated heights of 10 to 15 miles. Apparently, CIA agents are aliens that can see better than any human. No human can detect aircraft the size of these types or spy planes at 10 miles altitude, let alone 15. The fingers they're pointing, rather they're putting in the collapsing dam of secrecy, are a special sign language for them. With comments such as these, they are pulling the secrecy dam down themselves, and perhaps this is the real story. Do you believe they're doing that, Ed? In other words, how much do you think they know?
+I think I've got it.
+
+[02:04:40] Ed Dames:  
+Okay.
+
+[02:04:41] Art Bell:  
+Here's a fax. Dear Art, CIA announces that one half of the UFOs reported in the '50s and '60s were really U-2s or Blackbirds, spy planes. Their report stated these planes operated heights of 10 to 15 miles. Apparently, CIA agents are aliens that can see better than any human. No human can detect aircraft the size of these types or spy planes at 10 miles altitude, let alone 15. The fingers they're pointing, rather they're putting in the collapsing dam of secrecy, are a special sign language for them. With comments such as these, they are pulling the secrecy dam down themselves, and perhaps this is the real story. Do you believe they're doing that, Ed? In other words, how much do you think they know?
 
 [02:05:34] Ed Dames:  
 Well, just on the factual note, we know that you can see, obviously, an aircraft at 10 or 15 miles high. The sun's shining off of it, and or it's cold up there and it's producing a contrail. So, what they're doing now, I think they're just under a lot of pressure from a lot of political types to come up, you know, with some answers. But you're not going to be able to get contemporary intelligence because the intelligence that's gleaned that might register a real UFO, not from around here, is gleaned from devices that are very secret. I've said this before, so it's just not going to happen.
@@ -1460,18 +1466,24 @@ It's very real, and I did Hale-Bopp companion or the tube coming off of Hale-Bop
 Ed, you're on the line with them now. These are two of your graduates.
 
 [02:20:04] Ed Dames:  
-Richard, it's good to hear your voice. This is a father-son team, by the way.
+Richard, it's good to hear your voice.
+
+[02:20:07] Caller 5 (Richard and Charles):  
+It's been too long, Ed.
+
+[02:20:07] Ed Dames:  
+Art, this is a father-son team, by the way.
 
 [02:20:10] Art Bell:  
 A father-son team.
 
 [02:20:12] Ed Dames:  
-Our first father-son team.
+Mm-hmm. Our first father-son team.
 
 [02:20:13] Art Bell:  
 Really? How old is the son?
 
-[02:20:18] Ed Dames:  
+[02:20:18] Caller 5 (Richard and Charles):  
 32.
 
 [02:20:18] Art Bell:  
@@ -1799,7 +1811,13 @@ Good morning.
 Hi, where are you?
 
 [02:38:42] Caller 6 (Marion):  
-Ah, this is Marion from Fair Oaks. Hi, Ed. Hi. Remember number forty-eight? Your mother-son team.
+Ah, this is Marion from Fair Oaks. Hi, Ed.
+
+[02:38:47] Ed Dames:  
+Hi.
+
+[02:38:48] Caller 6 (Marion):  
+Remember number forty-eight? Your mother-son team.
 
 [02:38:50] Ed Dames:  
 Oh, I certainly do. How could I forget? This is a mother-son team now.
@@ -1883,19 +1901,31 @@ Yes. Yes, I have. I, you know, I've looked at some things coming up in my life t
 Ed, do you ever wonder, Ed, what your students do after they've gone, or do they pretty much stay in touch, or do they venture out on their own like this?
 
 [02:42:39] Ed Dames:  
-I don't even want to ask. Well, anyway, actually, we hire some of our graduates.
+I don't even want to ask.
+
+[02:42:44] Art Bell:  
+Well, anyway.
+
+[02:42:45] Ed Dames:  
+Actually, we hire some of our graduates.
 
 [02:42:47] Art Bell:  
 Oh, you do.
 
 [02:42:48] Ed Dames:  
-Please say hi to Alex for me, Mary.
+By the way, please say hi to Alex for me, Marion.
 
 [02:42:50] Caller 6 (Marion):  
-We'll do and say hi to Joni for me.
+Will do and say hi to Joni for me.
 
 [02:42:52] Art Bell:  
-All right, thank you so much. I miss you guys. Thank you, ma'am, so much.
+All right, thank you so much for the call.
+
+[02:42:53] Caller 6 (Marion):  
+I miss you guys.
+
+[02:42:55] Art Bell:  
+Thank you, ma'am, so much.
 
 [02:42:57] Caller 6 (Marion):  
 Thank you.
@@ -1904,19 +1934,37 @@ Thank you.
 Take care. Well, that's really interesting. What are the odds of getting a couple of students? Of course, I call one, but this one came in, boom, just like that. Fascinating. East of the Rockies, you're on the air with Ed Dames. Good morning.
 
 [02:43:11] Caller 7 (Chad):  
-Hi, Art. Hi. This is Chad from Austin.
+Hi, Art.
+
+[02:43:12] Art Bell:  
+Hi.
+
+[02:43:13] Caller 7 (Chad):  
+This is Chad from Austin.
 
 [02:43:14] Art Bell:  
 Austin, Texas.
 
 [02:43:15] Caller 7 (Chad):  
-Yeah, I'm thinking. I'm thinking a few shows back, we had Father Martin on.
+Yeah.
+
+[02:43:16] Art Bell:  
+Yes, sir.
+
+[02:43:16] Caller 7 (Chad):  
+I'm thinking. I'm thinking a few shows back, we had Father Martin on.
 
 [02:43:19] Art Bell:  
 Yes.
 
 [02:43:19] Caller 7 (Chad):  
-And someone called in and asked if God could have populated this planet, is it possible for Satan to have populated other planets? And he said yes. And then eventually he said that it was safe to say aliens and UFOs and that kind of thing from other planets was demonic in origin. Now, having said that, I kind of feel like maybe some of what Ed is doing, especially most recently the laser and contacting, I'm afraid that some of that may be influenced by evil.
+And someone called in and asked if God could have populated this planet, is it possible for Satan to have populated other planets? And he said yes. And then eventually he said that it was safe to say aliens and UFOs and that kind of thing from other planets was demonic in origin. Now, having said that, I kind of feel like maybe some of what Ed is doing, especially most recently
+
+[02:43:50] Art Bell:  
+Mm-hmm.
+
+[02:43:51] Caller 7 (Chad):  
+The laser and contacting, I'm afraid that some of that may be influenced by evil.
 
 [02:43:56] Art Bell:  
 Well, I'm sure.
@@ -1931,19 +1979,43 @@ So, Ed, do you think a lot about that? When I mean, here you're going forth with
 Yes, sure. I'm as I bet my life on it, Art.
 
 [02:44:48] Art Bell:  
-Maybe you're doing that. Well, caller, thank you very much. Take care, Austin, Texas, east of the Rockies. You're on the air. Hi.
+Maybe you're doing that.
+
+[02:44:50] Ed Dames:  
+Hmm?
+
+[02:44:50] Art Bell:  
+Caller, thank you very much.
+
+[02:44:52] Caller 7 (Chad):  
+Uh-huh.
+
+[02:44:52] Art Bell:  
+Take care, Austin, Texas, east of the Rockies. You're on the air. Hi.
 
 [02:44:56] Caller 8:  
-Most of what you are describing as remote viewing, I apparently have been doing all my life, and not having as much control, obviously, but having the ability to cross into certain boundaries, both between what we call extraterrestrial and spiritual beings, spiritual related beings, and time, both forward and backwards. I guess my interest here is seeing whether or not I can make contact with Ed in particular, and what he thinks of the possibility that beings coming into physical form with inherent abilities signatures that they don't necessarily understand, but learn as they use it.
+Most of what you are describing as remote viewing,
+
+[02:45:01] Art Bell:  
+Mm-hmm.
+
+[02:45:02] Caller 8:  
+I apparently have been doing all my life, and not having as much control, obviously, but having the ability to cross into certain boundaries, both between what we call extraterrestrial and spiritual beings, spiritual related beings, and time, both forward and backwards. I guess my interest here is seeing whether or not I can make contact with Ed in particular, and what he thinks of the possibility that beings coming into physical form with inherent abilities and code signatures that they don't necessarily understand, but learn as they use it.
 
 [02:46:03] Art Bell:  
-Well, maybe Ed understands what you're saying right now.
+Well, maybe Ed understands what you're saying right now. I don't.
 
 [02:46:06] Caller 8:  
 Do you understand what I'm saying, Ed?
 
 [02:46:07] Ed Dames:  
-No, I'm a simple man, and I honestly don't.
+No, I'm a simple man,
+
+[02:46:08] Caller 8:  
+Okay.
+
+[02:46:09] Ed Dames:  
+And I honestly don't.
 
 [02:46:10] Caller 8:  
 I have been used since I was a little kid. Anyone could ask me a question, and I could pull out information and answer questions at will about subjects.
@@ -2225,10 +2297,10 @@ Major Dames, I was wondering concerning the Americas, both North and South Ameri
 Actually, there is a spot in Canada, right over the U.S. line in it's called Lake Valley, in western or mid British Columbia.
 
 [02:58:49] Caller 14 (Jesse):  
-That's kind of ironic. I was thinking like maybe around Edmonton, Alberta, about that latitude. It's
+That's kind of ironic. I was thinking like maybe around Edmonton, Alberta, about that latitude.
 
 [02:58:55] Ed Dames:  
-A little bit too far north, but survivability is pretty high in that region.
+It's a little bit too far north, but survivability is pretty high in that region.
 
 [02:59:01] Art Bell:  
 You know, it's interesting, Ed. If we go back a year to when we did the very first program, you and I did, the alarm bells are going off because I remember you're saying exactly that same thing that long ago, a year ago. I remember the question about safe zones, and you identified one just exactly where you said it was just now. So

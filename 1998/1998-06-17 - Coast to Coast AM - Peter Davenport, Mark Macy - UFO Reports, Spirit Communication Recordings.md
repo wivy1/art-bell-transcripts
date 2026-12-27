@@ -661,8 +661,11 @@ Have a nice night, Art. Love you so.
 [00:45:34] Art Bell:  
 Give. Viagra at work. Viagra at- My God, you people do have a sense of humor, don't you? We'll be right back, probably. So
 
-[00:48:16] Joe Born:  
-The top stories now from KOMO, News Talk 1000. KOMO, Seattle News. I'm Joe Born. Tobacco control legislation appears to be dead for this session of Congress. Senate Republicans scuttled the tough measure proposed by Arizona's John McCain Wednesday, and Democrats lost no time in lashing out at the Republicans for killing the measure.
+[00:48:16] Unknown Speaker 3 (recording):  
+The top stories now from KOMO, News Talk 1000. KOMO, Seattle's news, traffic and weather station.
+
+[00:48:26] Joe Born:  
+I'm Joe Born. Tobacco control legislation appears to be dead for this session of Congress. Senate Republicans scuttled the tough measure proposed by Arizona's John McCain Wednesday, and Democrats lost no time in lashing out at the Republicans for killing the measure.
 
 [00:48:40] Vic Ratner:  
 Joe Camel wins. That's the way an angry Democrat, Tom Harkin, put it. Just as annoyed, Republican leader Trent Lott told his colleagues the original noble cause, in his words, of reducing teen smoking, had gotten lost as all sorts of other provisions were tacked on to the bill.
@@ -679,7 +682,7 @@ Firefighters have been able to keep the fire from reaching any homes in Waldo. T
 [00:49:43] Jim Sciutto:  
 The floods of 1993 are still etched in the memories of many Iowans. But for one resident of Hamburg, Iowa, the nearby Nishnabotna River has never been so threatening.
 
-[00:49:53] Unknown Speaker 3:  
+[00:49:53] Unknown Speaker 4:  
 This is very awesome. Scares me, and I'm not afraid anything.
 
 [00:49:57] Jim Sciutto:  
@@ -688,7 +691,7 @@ Flooding in Hamburg engulfed roads and forced hundreds of people to flee their h
 [00:50:18] Joe Born:  
 You're listening to ABC News.
 
-[00:50:20] Unknown Speaker 4:  
+[00:50:20] Unknown Speaker 3 (recording):  
 The top stories now from KOMO News Talk 1000. KOMO, Seattle's news, traffic and weather station.
 
 [00:50:34] Jeff French:  
@@ -973,8 +976,8 @@ In the TV frequencies.
 [01:16:11] Art Bell:  
 VHF. Oh, that would make sense. All right. Mark, hold on. Fascinating. That one will be with me for a while. Time just passes here. Here too. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:16:30] Unknown Speaker 4:  
-Now from KOMO News Talk 1000 KOMO Seattle's news, traffic, and weather station.
+[01:16:30] Unknown Speaker 3 (recording):  
+The news now from KOMO News Talk 1000. KOMO Seattle's news, traffic, and weather station.
 
 [01:16:39] Jeff French:  
 Good evening, KOMO News. Time 11:29. I'm Jeff French with this hour's top local stories. We have developing news out of West Seattle tonight. Seattle Police SWAT team at the scene of a standoff on Thirty Fourth Avenue West in West Seattle. Apparently, an arrest warrant was served at a residence, and the man inside decided he did not want to go along with police, so he barricaded himself inside the house. We do understand that heavy equipment has been brought in along with FBI negotiators to try to talk this man out of the standoff. Again, it's on Thirty Fourth Avenue West in West Seattle will continue to follow this story throughout the evening. Assault charges could be filed against a 15-year-old Tacoma boy after he accidentally shot his three-year-old cousin in the chest today. The girl has been upgraded to serious condition at Mary Bridge Children's Hospital in Tacoma. The Immigration and Naturalization Service is also investigating because some of the family members could be illegal aliens. A 29-year-old Sultan man accused of abducting and repeatedly raping a woman over a week's time has been slapped with drug charges. Russell Sturm is accused of possessing methamphetamine and growing marijuana in his home after he surrendered to police following a 21-hour standoff last week. Rape and kidnapping charges are also pending against Sturm, and a state audit of a controversial parking garage invested by the city of Seattle clears the city of any wrongdoing. The audit says Seattle did not give away any public money or violate other laws when it invested in the Pacific Place project. Mayor Paul Schell says the garage is an important component of the revitalization of downtown. The KOMO 24-hour traffic network reports a blocking accident northbound 405 just south of the Maple Valley Highway, State Route 169, two lanes blocked. The exclusive KOMO Weather Center forecast: clouds overnight into tomorrow, with some light rain or drizzle Thursday, into the low 60s for a high tomorrow. News on the hour, the half, or when it breaks. Good evening. I'm Jeff French on KOMO News Talk 1000.
@@ -1534,11 +1537,11 @@ I suppose it was hearing George Meek give his presentation back in 1992, in whic
 [02:10:12] Art Bell:  
 All right, thanks. Stay right there, Mark. We will be right back.
 
-[02:10:21] Unknown Speaker 4:  
-The top story now from KOMO News Talk 1000 KOMO, Seattle's news, traffic, and weather station. KOMO News 12:29.
+[02:10:21] Unknown Speaker 3 (recording):  
+The top stories now from KOMO News Talk 1000. KOMO, Seattle's news, traffic, and weather station.
 
-[02:10:30] Eric Kirschner:  
-Good morning. I'm Eric Kirschner. British au pair Louise Woodward has arrived in England. The woman convicted of killing eight-month-old Matthew Eappen in Massachusetts returned to her home country a short time ago. She's currently on her way to her hometown. She'll hold a news conference later on today. President Clinton expected to nominate United Nations Ambassador Bill Richardson to the post of Secretary of Energy Thursday. Clinton is also expected to name Bosnian peace broker Richard Holbrooke to take over as UN ambassador. The Wenatchee child sex ring lawsuit heard testimony from the plaintiffs Wednesday, asking the jury to award them up to $60 million in compensatory damages, plus an undetermined amount in punitive damages. Pastor Roby Roberson is one of the plaintiffs. He says the award would be put to good use.
+[02:10:29] Eric Kirschner:  
+KOMO News Time 12:29. Good morning. I'm Eric Kirschner. British au pair Louise Woodward has arrived in England. The woman convicted of killing eight-month-old Matthew Eappen in Massachusetts returned to her home country a short time ago. She's currently on her way to her hometown. She'll hold a news conference later on today. President Clinton expected to nominate United Nations Ambassador Bill Richardson to the post of Secretary of Energy Thursday. Clinton is also expected to name Bosnian peace broker Richard Holbrooke to take over as UN ambassador. The Wenatchee child sex ring lawsuit heard testimony from the plaintiffs Wednesday, asking the jury to award them up to $60 million in compensatory damages, plus an undetermined amount in punitive damages. Pastor Roby Roberson is one of the plaintiffs. He says the award would be put to good use.
 
 [02:11:12] Roby Roberson (recording):  
 And I think that the Lord's going to put us in a position to work with other people, like the Innocence Project, and whatever we can come up with financially, we will be able to reinvest that into literally freeing people that are behind prison bars.
@@ -1780,8 +1783,11 @@ I'm excited. I love it. The subject is very dear to my heart.
 [02:38:11] Art Bell:  
 I can hear that. All right, Mark. Mark Macy is my guest from INIT International Network for Instrumental Transcommunication. This is getting more interesting all the time, isn't it? From the high desert, where the winds have finally lessened a little bit, this is Coast to Coast AM. Never the same thing from any night to any night. We'll be right back.
 
-[02:41:02] Joe Vaughn:  
-KOMO, Seattle's news, traffic, and weather station. From ABC News. I'm Joe Vaughn. Former British au pair Louise Woodward set foot on British soil for the first time in nearly two years. A couple of hours ago, when her plane touched down at Heathrow Airport in London at the end of a flight from Boston, where judges had confirmed her reduced sentence in the death of an eight-month-old boy in her care, and told her she could go home. She's been answering questions for the last few minutes at a news conference set up for her in Manchester.
+[02:40:41] Unknown Speaker 3 (recording):  
+The news now from KOMO News Talk 1000. KOMO, Seattle's news, traffic, and weather station.
+
+[02:40:57] Joe Vaughn:  
+From ABC News. I'm Joe Vaughn. Former British au pair Louise Woodward set foot on British soil for the first time in nearly two years. A couple of hours ago, when her plane touched down at Heathrow Airport in London at the end of a flight from Boston, where judges had confirmed her reduced sentence in the death of an eight-month-old boy in her care, and told her she could go home. She's been answering questions for the last few minutes at a news conference set up for her in Manchester.
 
 [02:41:23] Louise Woodward (recording):  
 Very pleased to be home and back on English soil.
@@ -2089,8 +2095,11 @@ Yep, exactly.
 [03:08:27] Art Bell:  
 And said there ought to be some kind of crucifixion or something. Mark, hold on. We're at the bottom of the hour. Well, this is new, isn't it? What do you think? Do you have an open mind, or is your mind just beginning to open? Or do you think we're hearing devils? There are plenty of people who think that. I'm Art Bell. This is Coast to Coast AM.
 
-[03:09:09] Eric Kirschner:  
-News Talk 1000, KOMO, Seattle's news, traffic, and weather station. KOMO News Time 1:29. Good morning. I'm Eric Kirschner. A 29-year-old Sultan man accused of abducting and repeatedly raping a woman over a week's time has been slapped with drug charges. Russell Sturman is accused of possessing methamphetamine and growing marijuana in his home after he surrendered to police following a 21-hour standoff last week. The Seattle Supersonics have named Paul Westphal as their new head coach. Westphal, who signed a 4-year deal, replaces George Karl, who was fired after the Sonics were ousted by the Los Angeles Lakers in the Western Conference semifinals.
+[03:09:06] Unknown Speaker 3 (recording):  
+KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
+
+[03:09:13] Eric Kirschner:  
+KOMO News Time 1:29. Good morning. I'm Eric Kirschner. A 29-year-old Sultan man accused of abducting and repeatedly raping a woman over a week's time has been slapped with drug charges. Russell Sturman is accused of possessing methamphetamine and growing marijuana in his home after he surrendered to police following a 21-hour standoff last week. The Seattle Supersonics have named Paul Westphal as their new head coach. Westphal, who signed a 4-year deal, replaces George Karl, who was fired after the Sonics were ousted by the Los Angeles Lakers in the Western Conference semifinals.
 
 [03:09:42] Paul Westphal (recording):  
 I hope that that my time as the coach is not going to be spent talking about how George did, because it's like I wasn't here.
@@ -2435,10 +2444,10 @@ Entertaining, stimulating, provocative. It's Coast to Coast with Art Bell on KOM
 Call Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [03:46:40] Art Bell:  
-Maybe the chain never is broken. Good morning, everybody. It's true about Edison. How about that? Somebody faxes, "Dumb name, but it was called the Nekrophone. It used telephone, not TV." And then I've got this story, Mr. Edison, in Life and Death. Right? "Mr. Edison," the reporter for Scientific American wrote (this is Scientific American, folks), "does not believe in the present theories of life and death. Long ago, he turned his back on the various old and accepted theories because he felt that they were fundamentally wrong. And just as he experimented with one substance after another, without ever becoming discouraged in his search for the filament of the first successful incandescent electric lamp, so he has searched and reasoned and built up a structure which represents his theories of what is life." Quote, "I believe that life, like matter, is indestructible." End quote. The Scientific American quoted Edison as saying (excuse me), quote, "There has always been a certain amount of life on this world, and there will always be the same amount. You cannot create life. You cannot destroy life. You cannot multiply life." End quote. Absolutely incredible. So indeed, Edison did plunge into this exact field of attempting to contact the dead. We'll get to open phones here in a moment. All right, back to the phones now. Open lines for the balance of the hour. East of the Rockies, you're on the air. Hi. Going once. Going twice. Go on. West of the Rockies, you're on the air.
+Maybe the chain never is broken. Good morning, everybody. It's true about Edison. How about that? Somebody faxes, "Dumb name, but it was called the Nekrophone. It used telephone, not TV." And then I've got this story, Mr. Edison, in Life and Death. Right? "Mr. Edison," the reporter for Scientific American wrote (this is Scientific American, folks), "does not believe in the present theories of life and death. Long ago, he turned his back on the various old and accepted theories because he felt that they were fundamentally wrong. And just as he experimented with one substance after another, without ever becoming discouraged in his search for the filament of the first successful incandescent electric lamp, so he has searched and reasoned and built up a structure which represents his theories of what is life." Quote, "I believe that life, like matter, is indestructible." End quote. The Scientific American quoted Edison as saying (excuse me), quote, "There has always been a certain amount of life on this world, and there will always be the same amount. You cannot create life. You cannot destroy life. You cannot multiply life." End quote. Absolutely incredible. So indeed, Edison did plunge into this exact field of attempting to contact the dead. We'll get to open phones here in a moment. All right, back to the phones now. Open lines for the balance of the hour. East of the Rockies, you're on the air. Hi. Going once. Going twice. Gone. West of the Rockies, you're on the air. Hi.
 
 [03:52:01] Caller 19 (Debbie):  
-Hi. Hi, Art. This is Debbie from Puyallup, listening to you on KOMO as always.
+Hi, Art. This is Debbie from Puyallup, listening to you on KOMO as always.
 
 [03:52:06] Art Bell:  
 Yes, ma'am.
@@ -2762,7 +2771,13 @@ My name is Samantha.
 Is again, please.
 
 [04:02:46] Caller 24 (Samantha):  
-Samantha. Samantha. Yes.
+Samantha.
+
+[04:02:47] Art Bell:  
+Samantha.
+
+[04:02:47] Caller 24 (Samantha):  
+Yes.
 
 [04:02:48] Art Bell:  
 All right.
@@ -2935,11 +2950,11 @@ Yeah, all right, Art.
 [04:07:30] Art Bell:  
 All right, stay right there. I'm Art Bell from the High Desert. This is Coast to Coast AM. Good morning.
 
-[04:07:40] Unknown Speaker 4:  
-The news now from KOMO News Talk 1000, Seattle's news, traffic, and weather station. KOMO News Time 2:29.
+[04:07:40] Unknown Speaker 3 (recording):  
+The news now from KOMO News Talk 1000. KOMO, Seattle's news, traffic, and weather station.
 
-[04:07:51] Eric Kirschner:  
-Good morning. I'm Eric Kirschner. British au pair Louise Woodward has arrived in England. The woman convicted of killing an eight-month-old boy returned home to her home country a short time ago. She's currently on her way to her hometown. She says she'll hold a news conference later today. President Clinton is expected to nominate United Nations Ambassador Bill Richardson to the post of Secretary of Energy Thursday. Clinton is also expected to name Bosnian peacekeeper Richard Holbrooke to take over as UN ambassador. Strikes continue at two General Motors plants in Flint, Michigan. Negotiators for GM and the United Auto Workers have been meeting over the past few days, but have apparently made no progress. The Wenatchee child sex ring lawsuit heard testimony from the plaintiffs Wednesday, asking the jury to award them up to $60 million in compensatory damages, plus an undetermined amount in punitive damages. Pastor Roby Roberson is one of the plaintiffs. He says the award will be put to good use.
+[04:07:50] Eric Kirschner:  
+KOMO News Time 2:29. Good morning. I'm Eric Kirschner. British au pair Louise Woodward has arrived in England. The woman convicted of killing an eight-month-old boy returned home to her home country a short time ago. She's currently on her way to her hometown. She says she'll hold a news conference later today. President Clinton is expected to nominate United Nations Ambassador Bill Richardson to the post of Secretary of Energy Thursday. Clinton is also expected to name Bosnian peacekeeper Richard Holbrooke to take over as UN ambassador. Strikes continue at two General Motors plants in Flint, Michigan. Negotiators for GM and the United Auto Workers have been meeting over the past few days, but have apparently made no progress. The Wenatchee child sex ring lawsuit heard testimony from the plaintiffs Wednesday, asking the jury to award them up to $60 million in compensatory damages, plus an undetermined amount in punitive damages. Pastor Roby Roberson is one of the plaintiffs. He says the award will be put to good use.
 
 [04:08:41] Roby Roberson (recording):  
 And I think that the Lord's going to put us in a position to work with other people, like the Innocence Project, and whatever we can come up with financially, we will be able to reinvest that into literally freeing people that are behind prison bars.
