@@ -2623,7 +2623,7 @@ It really that's how I knew about it. Picked it up out of a paper out of the Tim
 Amazing.
 
 [02:39:31] Burt Kearns:  
-And the headline is Shakespeare was a pothead.
+And the headline is "Shakespeare was a pothead."
 
 [02:39:34] Art Bell:  
 Figures. West of the Rockies, you're on the air with Burt Kearns. Hi. Hello.

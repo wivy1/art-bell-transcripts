@@ -162,7 +162,7 @@ Except that it doesn't. Banks and insurance companies are regulated. The credit 
 Gerald, my wife is from the Philippines, a fairly recent immigrant, actually, and I, you know, I'm every day from the moment I wake up. I hit the shower. I'm listening to Fox Financial in the shower, and I get out and I sit on the couch and I watch Fox Financial right on through the very volatile last hour of trading. And so, she's exposed to a very great deal of this because I'm fascinated by it all. And the other day she asked me, "Well, the United States is a very rich country. Where's all the money going to go?" In other words, are you going to just we going to wake up one day and we're all going to be poor? Everybody's going to be suddenly poor. Where will all the money go? And I actually struggled with answering that, Gerald. Where will all the money go?
 
 [00:22:35] Gerald Celente:  
-Well, the money is still around. It's just becoming cheaper. It's the value of it. It's worth less. Here's a story that just moved over the AP wire 13 minutes ago, the headline reads: Asian markets mixed after Japan rate cut.
+Well, the money is still around. It's just becoming cheaper. It's the value of it. It's worth less. Here's a story that just moved over the AP wire 13 minutes ago, the headline reads: "Asian markets mixed after Japan rate cut."
 
 And this really says it all. Hong Kong: Asian stocks were mixed Friday after Japan slashed interest rates to almost zero, as central banks around the world flood the markets with cheap money to support a troubled global economy. Cheap money.
 

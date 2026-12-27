@@ -2388,7 +2388,7 @@ Yeah.
 I hope somebody keeps up on that, and I hope your guest from that time when you were away was correct, and that someday it will be opened and it'll be shown to the public.
 
 [02:42:59] Art Bell:  
-We shall see. I know there is. I can tell you this: there is a Fox special coming up that really, really, really surprises me, in which they are going to open something or another at Giza. In fact, the headline is: Let me see. From the New York Times News Service, Fox to venture into atypical territory with Egyptian special. So somehow, some tomb is going to be opened, and Fox is going to cover it. So I don't know. We're getting mixed messages. West of the Rockies, you're on the air with Peter Gersten. Hi.
+We shall see. I know there is. I can tell you this: there is a Fox special coming up that really, really, really surprises me, in which they are going to open something or another at Giza. In fact, the headline is: Let me see. From the New York Times News Service, "Fox to venture into atypical territory with Egyptian special." So somehow, some tomb is going to be opened, and Fox is going to cover it. So I don't know. We're getting mixed messages. West of the Rockies, you're on the air with Peter Gersten. Hi.
 
 [02:43:37] Caller 14:  
 Yeah. Good morning, Art. Good morning, Peter.

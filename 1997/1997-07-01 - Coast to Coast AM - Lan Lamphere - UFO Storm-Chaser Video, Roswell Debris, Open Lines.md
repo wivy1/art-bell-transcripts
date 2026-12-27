@@ -308,7 +308,7 @@ Yes.
 And one of the things that I'm interested in telling him about is to look at the works of an author H. S. Bellamy and P. Allan.
 
 [00:20:07] Art Bell:  
-All right. That would be something to tell him directly, sir. Thank you very much for the call. And again, the headline is dust storm menaces Mars probe landing site, and I had this news on the other day, and people sent me very derisive faxes, an email, and said, "What a bunch of baloney." We haven't heard that on the news. It can't be true. It's not on the news. Trust me, it's true. It doesn't mean they're not going to land, but the headline is, I read again, dust storm menaces Mars probe landing site.   Wild Card Line, you're on the air, huh?
+All right. That would be something to tell him directly, sir. Thank you very much for the call. And again, the headline is "Dust storm menaces Mars probe landing site," and I had this news on the other day, and people sent me very derisive faxes, an email, and said, "What a bunch of baloney." We haven't heard that on the news. It can't be true. It's not on the news. Trust me, it's true. It doesn't mean they're not going to land, but the headline is, I read again, "Dust storm menaces Mars probe landing site."   Wild Card Line, you're on the air, huh?
 
 [00:21:07] Caller 4 (Mary):  
 Hi, Art. This is Mary in Rochester, New York. They just announced over the radio that starting next week, you're going to be on for the full five hours.
