@@ -20,10 +20,10 @@ That's fact. Howdy, everybody! All right, bringing now Charles S. Faddis. Charle
 Thank you for having me.
 
 [00:18:10] Art Bell:  
-It's great to have you. I have never. Well, let's get it straight. Have you been an agent, or were you a CIA officer,
+It's great to have you. I have never. Well, let's get it straight. Have you been an agent, or were you a CIA officer, or both?
 
 [00:18:21] Charles Faddis:  
-Or both? Well, I was what the average person calls a CIA agent, but CIA doesn't use that term. They refer to them as officers.
+So, I... Well, I was what the average person calls a CIA agent, but CIA doesn't use that term. They refer to them as officers.
 
 [00:18:33] Art Bell:  
 Okay. All right. So, but either vision probably works pretty well, right?

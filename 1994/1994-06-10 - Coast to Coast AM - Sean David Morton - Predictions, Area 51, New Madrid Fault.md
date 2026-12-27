@@ -2093,11 +2093,14 @@ Holy smokes!
 [02:43:32] Caller 16 (Hound Dog):  
 And he told me that they're going to come to the planet. They mean us no harm, but we must all die because they must sterilize the planet. They're going to heat our the surface of Earth to 2,000 degrees for 100 of our solar years. I don't know. I was curious if you had heard anything about that.
 
-[02:43:47] Sean David Morton:  
-Well, that will bake us well, won't it? No, I haven't heard anything about that. I haven't heard anything about anybody coming to make baked potatoes out of us.
+[02:43:47] Art Bell:  
+Well, that will bake us well, won't it?
+
+[02:43:51] Sean David Morton:  
+No, I haven't heard anything about that. I haven't heard anything about anybody coming to make baked potatoes out of us, no.
 
 [02:43:56] Art Bell:  
-No. All right, on the toll-free line, you're on the air with Sean Morton. Hi. Hello there, toll-free line. Are you there? No, I guess they gave up early. On the wild card line, you're on the air with Sean Morton.
+All right, on the toll-free line, you're on the air with Sean Morton. Hi. Hello there, toll-free line. Are you there? No, I guess they gave up early. On the wild card line, you're on the air with Sean Morton.
 
 [02:44:07] Caller 17 (Carson):  
 Carson, California. Art.

@@ -595,10 +595,22 @@ Okay, having said that, Graham, at the same time you called for media coverage.
 Yes, we're calling for media coverage, but the research must be done openly and honestly. It can't be done. There must be no commercialisation. There must be no hidden agenda. There must be no secrecy. Do you think a network is going to put $10 million into the opening of a door that they have no idea what is behind it? Wouldn't that be the ultimate anticlimax, the anticlimax of the century, if that door were opened and there was nothing behind it? They want to look behind there first. The secrecy that surrounds the research that is going on at the Great Pyramid and the Great Sphinx at the moment is so intense that nobody knows what's going on. These teams have exclusive access to these two matters. They are doing what they like with these monuments. The entry fee is large sums of money, and the public are not being told what is happening there. And this is what we're outraged about, and this is why we're campaigning for this work to be stopped dead in its tracks. The Egyptian government needs to be embarrassed into stopping this work. There needs to be a pause, and then new research needs to be started. A project has been proposed through Boston University and Princeton, and this project would be done in a scientific manner with full public scrutiny. And so far, this project has been entirely ignored by the Egyptian authorities, and we wonder why.
 
 [01:28:28] Art Bell:  
-All right, Graham. If there is this great staged commercial opening, do you think it will be the first opening, or will there be a bit of a private pre-opening and extraction
+All right, Graham. If there is this great staged commercial opening, do you think it will be the first opening, or will there be a bit of a private pre-opening and extraction, extraction?
 
 [01:28:41] Graham Hancock:  
-Extraction? I think it's certain that there'll be a private pre-opening. Yes. Yes. And I think it's possible that the mine will be salted. This is a situation. This is perfectly possible under the present circumstances, and nobody will ever know the truth if these projects are allowed to continue in the present manner. This is what is so disturbing about this.
+I think it's certain that there'll be a private pre-opening.
+
+[01:28:42] Art Bell:  
+Yes. Yes.
+
+[01:28:43] Graham Hancock:  
+And I think it's possible that the mine will be salted. This is a...
+
+[01:28:47] Art Bell:  
+Oh my.
+
+[01:28:48] Graham Hancock:  
+This is perfectly possible under the present circumstances, and nobody will ever know the truth if these projects are allowed to continue in the present manner. This is what is so disturbing about this.
 
 [01:28:58] Art Bell:  
 That's a very serious charge. The mine would be salted.
