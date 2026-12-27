@@ -1138,7 +1138,7 @@ RAF Cosford and RAF Shawbury, and it was seen by a patrol of Air Force police of
 Oh God!
 
 [00:59:44] Nick Pope:  
-I asked him to estimate the size, and with typical military precision, he picked two aircraft. He said midway in size between a C-130 Hercules transport aircraft and a Boeing seven four seven jumbo jet. I think in my initial notes I just wrote big.
+I asked him to estimate the size, and with typical military precision, he picked two aircraft. He said midway in size between a C-130 Hercules transport aircraft and a Boeing 747 jumbo jet. I think in my initial notes I just wrote big.
 
 [01:00:02] Art Bell:  
 Here's the reason I'm laughing, Nick, because I saw one of them.

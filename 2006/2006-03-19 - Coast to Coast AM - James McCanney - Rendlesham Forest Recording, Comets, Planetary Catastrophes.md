@@ -1107,7 +1107,7 @@ Right? The only thing we know is that the people there are a lot of people prepa
 My guest is James McCanney, and he's just causing all kinds of trouble. So, you know, I didn't, I wasn't ready for that answer, James. You know, you say it as though with some conviction, like they know something's coming, or They're just being prudent, or what?
 
 [01:16:33] James McCanney:  
-Well, the we saw this machine. It was actually the bit of the drilling, the tunnel drilling device. It came into Duluth, Minnesota, on an airport on an aircraft that was the only one in the world that could carry it. Was a Russian built. It had six engines. It looked like a pregnant seven forty seven. And then this was trucked down to Texas, and they wanted to keep it rather quiet, but it's hard to keep something like that quiet.
+Well, the we saw this machine. It was actually the bit of the drilling, the tunnel drilling device. It came into Duluth, Minnesota, on an airport on an aircraft that was the only one in the world that could carry it. Was a Russian built. It had six engines. It looked like a pregnant 747. And then this was trucked down to Texas, and they wanted to keep it rather quiet, but it's hard to keep something like that quiet.
 
 [01:17:04] Art Bell:  
 Well, you're confusing me. What? What? What is this? So they're going to build a giant tunnel where they plan to run from Houston and Florida and everywhere, and go down into the tunnel when this happens.
