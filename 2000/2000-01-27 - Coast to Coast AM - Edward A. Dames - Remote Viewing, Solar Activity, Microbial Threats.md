@@ -1972,13 +1972,22 @@ And I entered into like three different pyramids within itself, and it kind of s
 Okay, well, people have many, many, many different types of out-of-body experiences, but that's a good question by itself. Ed, these out-of-body experiences is is this something that you've looked into? Does it have a relationship to the realm in which one remote views?
 
 [02:32:38] Edward A. Dames:  
-No, remote viewing is strictly relegated to the area of the mind, the unconscious part of mind. Out-of-body experiences are something else. That's the esoteric and the occult arenas. There are things called the esoteric bodies, the etheric bodies, that kind of parts of our existence, and that's and and that's the arena in which out of bodies, out-of-body experiences fall, out of the bailiwick of remote viewing.
+No, remote viewing is strictly relegated to the area of the mind, the unconscious part of mind. Out-of-body experiences are something else. That's the esoteric and the occult arenas. There are things called the esoteric bodies, the etheric bodies, that kind of parts of our existence.
+
+[02:33:00] Art Bell:  
+Right.
+
+[02:33:00] Edward A. Dames:  
+And that's and and that's the arena in which out of bodies, out-of-body experiences fall, out of the bailiwick of remote viewing.
 
 [02:33:09] Art Bell:  
-So
+So they're completely-
 
 [02:33:09] Edward A. Dames:  
-They're completely, completely different arena.
+Remote viewing's strictly mind.
+
+[02:33:10] Art Bell:  
+Completely different arena.
 
 [02:33:12] Edward A. Dames:  
 Absolutely, yeah.
@@ -1987,13 +1996,19 @@ Absolutely, yeah.
 All right.
 
 [02:33:13] Edward A. Dames:  
-Now that's not to say that in the military we didn't try to experiment with that kind of thing, and employ it. We wanted to, but we could not induce it. It was spontaneous and not on demand, and you know that doesn't we
+Now that's not to say that in the military we didn't try to experiment with that kind of thing, and employ it. We wanted to, but we could not induce it. It was spontaneous and not on demand, and you know that doesn't- we need it when we need it.
 
 [02:33:26] Art Bell:  
-Need it when you. Actually, I do know. All right, Wildcard Line, you're on the air with Major Ed Dames. Hi.
+Actually, I do know. All right, Wildcard Line, you're on the air with Major Ed Dames. Hi.
 
 [02:33:32] Caller 16:  
-Good morning, Art Ed. Good morning. A couple programs ago, Ed, you had Art. Art, you got a fax from Holly Dae, Stan's wife.
+Good morning, Art, Ed.
+
+[02:33:33] Edward A. Dames:  
+Good morning.
+
+[02:33:34] Caller 16:  
+A couple programs ago with Ed, you had Art. Art, you got a fax from Holly Dae, Stan's wife.
 
 [02:33:41] Art Bell:  
 Yes.
@@ -2005,7 +2020,7 @@ And it was quoting scientists at the Rutherford Appleton Lab in the United Kingd
 Yes,
 
 [02:34:08] Caller 16:  
-Energy output directly affects the weather on the Earth. That's the only time I've ever heard that information. I mean, is this valid, or why? Why isn't the news media reporting this, and why are we being fed this human caused greenhouse global warming? You know, news. If this is true, mean this. If this is true that we can measure this output over this period of time,
+Energy output directly affects the weather on the Earth. That's the only time I've ever heard that information. I mean, is this valid, or why? Why isn't the news media reporting this, and why are we being fed this human caused greenhouse global warming? You know, news. If this is true, I mean, this- if this is true that we can measure this output over this period of time,
 
 [02:34:35] Art Bell:  
 Then why aren't we being told about?
@@ -2017,19 +2032,31 @@ Why aren't we being told about this?
 The answer is that geophysicists and meteorologists have not constructed a model for how the sun, how the linkage between the sun's behavior and weather, that model is not extant. And so, if
 
 [02:34:54] Art Bell:  
-In other words, if they don't know, they obviously can't tell us. That's
+In other words, if they don't know, they obviously can't tell us.
 
 [02:34:57] Edward A. Dames:  
-Right. Same thing with UFOs. You know, the UFOs may be real, but a government is not going to talk about it because a government can't. The last thing in the world a responsible government is going to tell its citizens is we don't know.
+That's right. Same thing with UFOs. You know, the UFOs may be real, but a government is not going to talk about it because a government can't.
+
+[02:35:06] Art Bell:  
+Can't answer it.
+
+[02:35:06] Edward A. Dames:  
+The last thing in the world a responsible government is going to tell its citizens is we don't know.
 
 [02:35:11] Art Bell:  
-Yeah. Well, no, that's absolutely true. true. It's too bad, but it's absolutely true. Listen, Ed, we're coming toward the end of this hour. Are you good to go for the last?
+Yeah. Well, no, that's absolutely true. It's too bad, but it's absolutely true. Listen, Ed, we're coming toward the end of this hour. Are you good to go for the last?
 
 [02:35:22] Edward A. Dames:  
 Oh yeah.
 
 [02:35:22] Art Bell:  
-Okay. I want to [unclear: tell. Throw the] hook. I want. I want to do this again. The full set of technical remote viewing tapes is available now at $70 off. You can get the first one if you just want to know what's going on for like $49.95 or something or another. The rest of them, the six full tapes that contain 10 hours of instruction in technical remote viewing, are how much, Ed?
+Okay. I want to tell every-
+
+[02:35:24] Edward A. Dames:  
+[unclear: Throw the] hook.
+
+[02:35:25] Art Bell:  
+Oh, I want- I want to do this again. The full set of technical remote viewing tapes is available now at $70 off. You can get the first one if you just want to know what's going on for like $49.95 or something or another. The rest of them, the six full tapes that contain 10 hours of instruction in technical remote viewing, are how much, Ed?
 
 [02:35:51] Edward A. Dames:  
 $249.95.
