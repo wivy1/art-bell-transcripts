@@ -1134,7 +1134,7 @@ Well, I pulled back from like no, I was thinking to myself like, gee, should I e
 Right.
 
 [01:36:13] Matthew Alper:  
-Just should I embrace some religion? And and because that sensation felt warm, it felt warmer than the anxiety I was feeling at the time. And I thought, gee, you know, just any religion, I'll just pull something out of a hat. Let it be Zeus. But this feels good. This is like a drug, and it probably was endorphins flooding into me by giving into that that particular escape mechanism that exists in all of our brains, and it's the foundation for what for the phenomena we call religious conversions. When under.
+Just should I embrace some religion? And and because that sensation felt warm, it felt warmer than the anxiety I was feeling at the time. And I thought, gee, you know, just any religion, I'll just pull something out of a hat. Let it be Zeus. But this feels good. This is like a drug, and it probably was endorphins flooding into me by giving in to that that particular escape mechanism that exists in all of our brains, and it's the foundation for what for the phenomena we call religious conversions. When under.
 
 [01:36:44] Art Bell:  
 So then, person were to really get crude, those people who are deeply religious and get a lot out of it are like junkies.

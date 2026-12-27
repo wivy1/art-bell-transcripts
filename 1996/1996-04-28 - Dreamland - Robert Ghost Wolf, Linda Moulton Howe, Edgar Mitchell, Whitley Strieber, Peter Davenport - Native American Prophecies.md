@@ -290,7 +290,7 @@ Yes, I do.
 You know what? What he did, of course, was awful in killing people. But a lot of people read his so-called manifesto and frankly agreed with it regarding the technology and the way we're going right now. Did you have an opportunity to review that at all? And from your perspective, actually,
 
 [00:28:53] Robert Ghost Wolf:  
-I only reviewed it from reading headlines because I've been on the road teaching. But my feeling is that people are looking for a justification for their dissatisfaction, and the way that he went about it, if he did do this, we don't ever know. But if he did do this, that's not the way to do it. The way to do it is not to give into anger and violence. That's been the history of this world, especially over the last 2,000 years.
+I only reviewed it from reading headlines because I've been on the road teaching. But my feeling is that people are looking for a justification for their dissatisfaction, and the way that he went about it, if he did do this, we don't ever know. But if he did do this, that's not the way to do it. The way to do it is not to give in to anger and violence. That's been the history of this world, especially over the last 2,000 years.
 
 [00:29:29] Art Bell:  
 I know that you deal with prophecy a great deal, and so I guess I should ask you as directly as possible. Without change, without some change, great change in the paradigm-overused word, I know. Where are we headed? What is ahead for us? Can you tell me?

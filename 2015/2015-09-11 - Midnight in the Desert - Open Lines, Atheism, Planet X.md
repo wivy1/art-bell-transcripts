@@ -1645,7 +1645,7 @@ Me too.
 Yeah, but I mean, I think that I think yeah, the physical evidence around us that is verifiable is pretty scary enough.
 
 [01:19:10] Art Bell:  
-It is, and all these camps they're talking about and everything. I have decided already, by the way, that I'm going to turn myself into Jade Helm. I'm going to be a trustee, and I'm going to be bossing the rest of you around. Remember, I've got my poor atheist in Denver, just languishing on the phone, waiting for one godlike person to come forward and challenge him. We'll see. Let's go here on the phone. Say hi. You're on the air.
+It is, and all these camps they're talking about and everything. I have decided already, by the way, that I'm going to turn myself in to Jade Helm. I'm going to be a trustee, and I'm going to be bossing the rest of you around. Remember, I've got my poor atheist in Denver, just languishing on the phone, waiting for one godlike person to come forward and challenge him. We'll see. Let's go here on the phone. Say hi. You're on the air.
 
 [01:19:42] Caller 20:  
 Hi, Art. How you doing?

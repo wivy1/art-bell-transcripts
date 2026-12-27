@@ -1402,7 +1402,7 @@ And they count it by hand by three people,
 Uh-huh.
 
 [01:16:01] Caller 8:  
-Three different times, then it's turned into the county registrar who also counts it
+Three different times, then it's turned in to the county registrar who also counts it
 
 [01:16:07] James Collier:  
 And do you record it in the precinct on canvass sheets?

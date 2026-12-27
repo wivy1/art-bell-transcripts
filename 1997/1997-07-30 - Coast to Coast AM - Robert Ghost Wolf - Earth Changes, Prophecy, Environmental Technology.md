@@ -927,7 +927,7 @@ And I told you about the lawsuit that our conservation organization had against 
 Yes, I recall.
 
 [02:39:34] Caller 3 (Leona):  
-Right. Well, there's a couple of things here I want to share, and one is in regards to that lawsuit. There's a scientific report that was turned into the government just a few days ago on July 26. That was signed by over 170 scientists throughout the United States and the world, Zurich, Australia, everywhere, commenting that if the federal government goes ahead with these changes to the endangered species act, that it would cause mass species extinction. And it is on a website out of the University of Davis. I can give you that. And the media has not been covering this at all.
+Right. Well, there's a couple of things here I want to share, and one is in regards to that lawsuit. There's a scientific report that was turned in to the government just a few days ago on July 26. That was signed by over 170 scientists throughout the United States and the world, Zurich, Australia, everywhere, commenting that if the federal government goes ahead with these changes to the endangered species act, that it would cause mass species extinction. And it is on a website out of the University of Davis. I can give you that. And the media has not been covering this at all.
 
 [02:40:16] Art Bell:  
 Okay, I can't allow you to give that web address on the air only because I've had a bad experience. You know, occasionally people will slip them in. But if you'll get it to me by fax or some other way, we'll get a link on our website up to it. How's And not in the same online.

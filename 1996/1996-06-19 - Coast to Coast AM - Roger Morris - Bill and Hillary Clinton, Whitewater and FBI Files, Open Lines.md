@@ -2779,7 +2779,7 @@ Yeah. Now that I think about it, from listening, I've been laughing all night. I
 Look, entertainment comes in many forms. Sometimes from a very serious program with a guest talking about the end of the world. Sometimes it comes from the callers themselves. Sometimes it comes from the news. Entertainment comes in many forms.
 
 [02:37:49] Caller 40 (Cameron):  
-Well, that's why your show's so dang good. You see, you actually got me to make up a couple of resumes from listening to you for the past year. I made up a couple of resumes to send them out to the radio stations around California. I sent one into KSFO. KSFO haven't heard from them yet.
+Well, that's why your show's so dang good. You see, you actually got me to make up a couple of resumes from listening to you for the past year. I made up a couple of resumes to send them out to the radio stations around California. I sent one in to KSFO. KSFO haven't heard from them yet.
 
 [02:38:06] Art Bell:  
 Well, you wouldn't necessarily start with a KSFO size.

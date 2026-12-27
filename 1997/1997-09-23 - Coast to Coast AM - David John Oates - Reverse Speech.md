@@ -2967,7 +2967,7 @@ Yeah, you know, it's obviously his hope for mankind as he moves towards into spa
 All right, I have a quick question for you, Arthur. Please ask David if he has ever reversed someone talking in their sleep. That's Mary in Longmont, Colorado.
 
 [02:25:55] David John Oates:  
-No, I haven't. I've wanted to many times. I've some people try to catch me talking in my sleep, but you know you can't leave a tape recorder running all night. I would love to do that. If someone's got a tape of that, send it into me, and I will do that.
+No, I haven't. I've wanted to many times. I've some people try to catch me talking in my sleep, but you know you can't leave a tape recorder running all night. I would love to do that. If someone's got a tape of that, send it in to me, and I will do that.
 
 [02:26:09] Art Bell:  
 All right. If anybody out there has a tape of themselves or their mate, better yet, talking in their sleep. Send it to David, and we'll destroy your marriage for you right here on the air.

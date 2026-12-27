@@ -2975,7 +2975,7 @@ First of all, I'm the one that a short while ago back, I drew the drawing of Geo
 Ah, okay.
 
 [02:48:54] Caller 41 (Brennan):  
-And I'm looking at the one I just drew of you that finished a short while ago, and I'm going to send it into you guys.
+And I'm looking at the one I just drew of you that finished a short while ago, and I'm going to send it in to you guys.
 
 [02:49:00] Art Bell:  
 Why? Thank you. I think.

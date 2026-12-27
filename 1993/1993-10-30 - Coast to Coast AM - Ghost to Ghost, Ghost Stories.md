@@ -225,7 +225,7 @@ It was a good one. Thank you. That was a good one.
 
 Why is it, do you think, that people always compulsively, almost, do what they've been instructed not to do? Why I joked about, you know, in the horror stories where they always go directly to the basement. It kills me. No, I screamed. No, not the basement. They open the door and down they go, where they're eaten alive by something inevitably. But even in real life, listen to that lady. Listen to the story we just got. Something told her not to do that, and what's the first thing she did? She forced herself to do it.
 
-Maybe the answer is that we want return to a rational thought pattern. If something disturbs us, we want to deny it. We want a rational explanation for it. So instead of caving into the natural fear of the moment over what just happened, you proceed to get a try to get a rational. Oh, it was the cat, or something like that. You search automatically, or you feel a compulsion to go and search for a rational explanation that might make sense.
+Maybe the answer is that we want return to a rational thought pattern. If something disturbs us, we want to deny it. We want a rational explanation for it. So instead of caving in to the natural fear of the moment over what just happened, you proceed to get a try to get a rational. Oh, it was the cat, or something like that. You search automatically, or you feel a compulsion to go and search for a rational explanation that might make sense.
 
 Top of the morning on our first-time caller line. You're on the air.
 

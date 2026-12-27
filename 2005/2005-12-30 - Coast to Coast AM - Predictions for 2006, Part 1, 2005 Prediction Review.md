@@ -1342,7 +1342,7 @@ I'm in Montreal, Canada.
 Montreal, yes, sir.
 
 [01:06:47] Caller 26:  
-Yes, I believe Iran eventually will give into the international pressure and move its refining and enrichment facilities to Russia.
+Yes, I believe Iran eventually will give in to the international pressure and move its refining and enrichment facilities to Russia.
 
 [01:06:58] Art Bell:  
 So you believe they stop enrichment?
