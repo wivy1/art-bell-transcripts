@@ -2059,13 +2059,31 @@ Eastern. So anyway, cats purr for a lot of different reasons, and one of the rea
 Could have been.
 
 [02:25:57] Caller 31 (Amy):  
-Yeah, what I'm saying, little comet is probably telling you is I'm scared. Yep. I just got out of the hospital.
+Yeah, what I'm saying, little comet is probably telling you is I'm scared.
+
+[02:26:02] Art Bell:  
+Yep.
+
+[02:26:03] Caller 31 (Amy):  
+I just got out of the hospital.
 
 [02:26:04] Art Bell:  
 Yep.
 
 [02:26:04] Caller 31 (Amy):  
-I'm hurt. Yep. I'm frightened. But you're a lot bigger than me, and I don't want to fight you.
+I'm hurt.
+
+[02:26:05] Art Bell:  
+Yep.
+
+[02:26:05] Caller 31 (Amy):  
+I'm frightened.
+
+[02:26:06] Art Bell:  
+Yep.
+
+[02:26:06] Caller 31 (Amy):  
+But you're a lot bigger than me, and I don't want to fight you.
 
 [02:26:09] Art Bell:  
 Well, that's good sense.

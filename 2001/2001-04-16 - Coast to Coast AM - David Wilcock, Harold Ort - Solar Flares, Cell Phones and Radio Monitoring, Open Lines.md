@@ -3425,10 +3425,16 @@ All right. How long do you think we've got to go?
 Oh, maybe three years. Five.
 
 [03:10:51] Art Bell:  
-Three, three to five years.
+Three, three to five years?
 
 [03:10:53] Caller 16 (Jim):  
-Yep. That's it. Yep. I think we're gonna wipe ourselves out.
+Yep.
+
+[03:10:54] Art Bell:  
+That's it?
+
+[03:10:54] Caller 16 (Jim):  
+Yep. I think we're gonna wipe ourselves out.
 
 [03:10:57] Art Bell:  
 All right. Well, cheerio. Thank you for that cheery little three to five years. Hey, we've got a lot of life to live. We better get started. Three to five years. That's not much.

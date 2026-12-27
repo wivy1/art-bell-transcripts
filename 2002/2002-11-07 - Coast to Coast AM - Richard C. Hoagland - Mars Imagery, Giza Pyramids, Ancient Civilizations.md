@@ -2185,7 +2185,13 @@ Nobody's looking.
 Yeah, somebody's looking.
 
 [01:59:13] Richard C. Hoagland:  
-Well, what you're going to see when it comes up, and for people who actually have been able to get it, you know, downloaded, it's a composite of three images. The two top images are a black and white on the left, and a color version on the right of a nighttime infrared that was taken on March 21st of this year, released in October in the PDS data dump that we were all anticipating, and it was the closest nighttime image to Cydonia until Gorelick BAMF, whatever his real name is, released the image on the 31st, claiming that was the nighttime IR he had taken on the 24th of October. Mm-hmm. You got it up there?
+Well, what you're going to see when it comes up, and for people who actually have been able to get it, you know, downloaded, it's a composite of three images. The two top images are a black and white on the left, and a color version on the right of a nighttime infrared that was taken on March 21st of this year, released in October in the PDS data dump that we were all anticipating, and it was the closest nighttime image to Cydonia until Gorelick BAMF, whatever his real name is, released the image on the 31st, claiming that was the nighttime IR he had taken on the 24th of October.
+
+[01:59:51] Art Bell:  
+Mm-hmm.
+
+[01:59:52] Richard C. Hoagland:  
+You got it up there?
 
 [01:59:53] Art Bell:  
 I'm sorry. Which number?

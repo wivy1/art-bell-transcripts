@@ -2221,10 +2221,22 @@ It absolutely does. It does, and in interview after interview, particularly in t
 Many of my students are leading scientists, so they have no problem with it. It's just coming up with the theory that it's going to take a little while longer if we have that much time at all.
 
 [02:51:26] Art Bell:  
-I know, but the whole quantum thing is the, I don't know, the glue that binds perhaps both sides together. It makes what you say possible, explains what you're able to do, and for the scientists, it neatly answers a lot of questions for them too. And then there's on top of that there's some real science that's been done to begin to prove the whole quantum thing. It's freaky stuff. Well, at the bottom of all that is consciousness. I think our consciousness. Two places at one time, Ed. Transmission at the speed of thought. And I say thought because there's apparently no speed limit to thought. It occurs across whatever distance you need instantaneously. Correct.
+I know, but the whole quantum thing is the, I don't know, the glue that binds perhaps both sides together. It makes what you say possible, explains what you're able to do, and for the scientists, it neatly answers a lot of questions for them too. And then there's on top of that there's some real science that's been done to begin to prove the whole quantum thing. It's freaky stuff.
+
+[02:51:51] Ed Dames:  
+Well,
+
+[02:51:51] Art Bell:  
+Something being in-
+
+[02:51:51] Ed Dames:  
+at the bottom of all that is consciousness. I think our consciousness-
+
+[02:51:54] Art Bell:  
+Two places at one time, Ed. Transmission at the speed of thought. And I say thought because there's apparently no speed limit to thought. It occurs across whatever distance you need instantaneously. Correct?
 
 [02:52:10] Ed Dames:  
-I agree at parsec distances. Uh huh. It's instantaneous and it's transluminal.
+Yes, I agree at parsec distances. Uh huh. It's instantaneous and it's transluminal.
 
 [02:52:16] Art Bell:  
 And according to science, all you need to have that occur is for the items in question to have been coexistent at some point. And then there's a connection that is always- will always hold true. It's you know. So in other words, this is one of the first times, isn't it, Ed, that the people on the metaphysical side and the people on the science side are beginning to sit-

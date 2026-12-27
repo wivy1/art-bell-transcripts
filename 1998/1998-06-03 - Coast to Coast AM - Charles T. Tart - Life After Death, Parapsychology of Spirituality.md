@@ -41,7 +41,13 @@ Okay, I'm going to hope that Keith is listening right now because I don't think 
 Yes, you do.
 
 [00:03:35] Art Bell:  
-Oh, we do. Yep. Oh, all right. In that case, great, folks. You can go up, click on Dr. Tart's name, and go directly to his website and read about what you're about to hear about. So, Doctor, it's hard to know where to start with you. You have done so many, been in so many interesting areas. Altered states of consciousness. I think that might be a really good place to start. Just before the interview tonight, I do very little pre-interview of anybody ever. We were talking about something I did on the island of Okinawa as a stunt. The radio station there decided they would have a marathon, a disc jockey marathon, and I was on the air for 115, about 115 hours and 15 minutes consecutively.
+Oh, we do?
+
+[00:03:36] Charles T. Tart:  
+Yep.
+
+[00:03:36] Art Bell:  
+Oh, all right. In that case, great, folks. You can go up, click on Dr. Tart's name, and go directly to his website and read about what you're about to hear about. So, Doctor, it's hard to know where to start with you. You have done so many, been in so many interesting areas. Altered states of consciousness. I think that might be a really good place to start. Just before the interview tonight, I do very little pre-interview of anybody ever. We were talking about something I did on the island of Okinawa as a stunt. The radio station there decided they would have a marathon, a disc jockey marathon, and I was on the air for 115, about 115 hours and 15 minutes consecutively.
 
 [00:04:29] Charles T. Tart:  
 That's a long time.
