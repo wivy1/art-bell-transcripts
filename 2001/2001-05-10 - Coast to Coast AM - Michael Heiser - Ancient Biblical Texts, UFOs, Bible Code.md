@@ -1685,7 +1685,7 @@ Ah, getting back to Elohim. When God inspired the Bible, He meant for it to be u
 Right.
 
 [02:41:55] Caller 14:  
-And then Jesus said, "You've seen me. You've seen the Father. That makes the Trinity, three persons, three personalities, but one God who always move in unison. They, it's so we do have one God. They are one Godhead, and
+And then Jesus said, "You've seen me. You've seen the Father." That makes the Trinity, three persons, three personalities, but one God who always move in unison. They, it's so we do have one God. They are one Godhead, and
 
 [02:42:20] Michael Heiser:  
 So far I haven't heard anything I disagree with.

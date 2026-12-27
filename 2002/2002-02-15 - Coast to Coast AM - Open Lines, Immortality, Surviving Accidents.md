@@ -2803,7 +2803,7 @@ I just wanted to ask you a question.
 Sure.
 
 [02:41:32] Caller 37:  
-My mom's from the south and has told me this story as I've been growing up, and for years I didn't believe it, but since then I've started to wonder if it is true. She said that my aunt and uncle were sleeping one night. My other uncle was in the same bed with them. They're poor, and somebody started pulling the covers down off the bed, and my aunt and uncle thought it was my other uncle fooling around and said, "Knock it off," and he said, "I don't know what you're talking about. They sat up, all three of them saw a naked man crawling across the floor, and as he got a few feet away from the bed, he disappeared.
+My mom's from the south and has told me this story as I've been growing up, and for years I didn't believe it, but since then I've started to wonder if it is true. She said that my aunt and uncle were sleeping one night. My other uncle was in the same bed with them. They're poor, and somebody started pulling the covers down off the bed, and my aunt and uncle thought it was my other uncle fooling around and said, "Knock it off," and he said, "I don't know what you're talking about." They sat up, all three of them saw a naked man crawling across the floor, and as he got a few feet away from the bed, he disappeared.
 
 [02:42:09] Art Bell:  
 Oh,

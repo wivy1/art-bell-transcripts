@@ -777,7 +777,7 @@ He must have had an argument of some type. I know that he was very much against 
 Oh.
 
 [00:35:12] John Hutchison:  
-And Alex just simply said, "Will you guys please tone it down? Trying to drive, but Bob had this thing about security, and was very. I felt he just knew something and wanted the thing shut down. Just write a bad report. He also accused us actually of having a multi-million-dollar laboratory producing these effects with lightning bolts.
+And Alex just simply said, "Will you guys please tone it down? Trying to drive," but Bob had this thing about security, and was very. I felt he just knew something and wanted the thing shut down. Just write a bad report. He also accused us actually of having a multi-million-dollar laboratory producing these effects with lightning bolts.
 
 [00:35:34] Art Bell:  
 With lightning bolts?

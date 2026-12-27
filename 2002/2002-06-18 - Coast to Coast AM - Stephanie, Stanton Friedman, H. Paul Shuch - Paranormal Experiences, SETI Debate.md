@@ -2294,7 +2294,7 @@ Exactly.
 If you're looking for something and you don't see very well, what you'll see is the big things first. If you look at our solar system from 40 light years out, you'll see the sun and Jupiter. And as Arthur Clarke likes to say, our solar system is the sun and Jupiter and assorted debris.
 
 [02:37:38] Art Bell:  
-But all right, but you know, if all these planets are out there, even Earth-like ones, and we have not yet heard a thing, SETI Institute or SETI League, not so much as one confirmation, not one confirmation of any stray signal that was obviously intelligent life, even sending their version of I Love Lucy or whatever. We have nothing, zero. Is it possible that the people who say, "Look, we've been here 6,000 years. God created us literally, just the way it says in the Bible, and there is no other life out there. And the guest I had on last week said, if there is, it's fairly nearby, and it was seeded from Earth because that's the only place where life exists. Lefty
+But all right, but you know, if all these planets are out there, even Earth-like ones, and we have not yet heard a thing, SETI Institute or SETI League, not so much as one confirmation, not one confirmation of any stray signal that was obviously intelligent life, even sending their version of I Love Lucy or whatever. We have nothing, zero. Is it possible that the people who say, "Look, we've been here 6,000 years. God created us literally, just the way it says in the Bible, and there is no other life out there." And the guest I had on last week said, if there is, it's fairly nearby, and it was seeded from Earth because that's the only place where life exists. Lefty
 
 [02:38:30] Stanton Friedman:  
 Robertson or Jerry Falwell.

@@ -968,7 +968,7 @@ Yes, well, these pineys, I agree totally. I think there's lots of places for cre
 Yeah.
 
 [01:22:47] Peter von Puttkamer:  
-I mean, this lady told this story. You know, without any great embellishment. I mean, it was like matter of fact. Yeah, this is what I saw, and it wasn't a vulture. She said, "I know what vultures look like. This thing had a horse-like head and had this fur on it, and it was very, very strange. And she could only describe it looking like the Mobil horse, like a flying horse, like a Pegasus.
+I mean, this lady told this story. You know, without any great embellishment. I mean, it was like matter of fact. Yeah, this is what I saw, and it wasn't a vulture. She said, "I know what vultures look like. This thing had a horse-like head and had this fur on it, and it was very, very strange." And she could only describe it looking like the Mobil horse, like a flying horse, like a Pegasus.
 
 [01:23:12] Art Bell:  
 Right here on Earth, right now. All right, hold on, I'm Art Bell, and we have with us a monster hunter camera person. Maybe that would be better. We've got a whole lot of cuts for you on these things that science says aren't there, but I think most of us know they certainly are there in one form or another, one dimension or another. We'll be right back.

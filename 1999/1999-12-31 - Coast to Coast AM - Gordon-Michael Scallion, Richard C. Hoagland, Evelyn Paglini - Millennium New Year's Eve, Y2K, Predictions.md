@@ -6298,7 +6298,7 @@ This is really something. What's going on with population in Alaska? Is it conti
 Well, I guess Anchorage is increasing pretty much, but up here in Fairbanks, it fluctuates. One year it's larger, one year it's lower. Depends on how many people are at the military, how many are up at the college, that type of thing.
 
 [05:49:21] Art Bell:  
-Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, "Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go. And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
+Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, "Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go." And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
 
 [05:49:37] Caller 49 (Chris):  
 Oh, you ought to, especially around actually later this month or early in February.

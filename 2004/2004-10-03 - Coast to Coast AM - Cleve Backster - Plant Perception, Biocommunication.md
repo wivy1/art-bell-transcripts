@@ -1280,7 +1280,7 @@ I see.
 And the only person that has the luxury to focus on that because these involve character evaluation type questions that they would like to look good on. If that is, they're not lying to the big one. If they're telling the truth to the serious question, like did you fire that shot causing his death, and so-and-so, and then we ask the question about during the first 18 years of your life, did you ever hurt somebody who truly loved and trusted you? They will focus on if they're lying to that big question. They'll focus on that and float right through the small lie. On the other hand, if they're telling the truth to the serious question, they will float through that and hit on this minor lie because they want to look good character-wise. And so this is the whole basis of the numerical evaluation of polygraph charts. If they have the luxury to focus on these small, innocuous attempts at deception, that gives them plus points. On the other hand, if they show a strong reaction to the relevant question, that gives them minus points. And then we have numerical cut-offs, etc., that allow us to know when we have conclusive deception or truth or inconclusive in between. If it doesn't make either one of the cut-offs.
 
 [01:31:56] Art Bell:  
-All right, Rick in Gainesville, Florida asks, "Hey, Art, ask what he thinks of Kirlian photography. In forestry school, his book was considered bogus by the faculty. Any formal concurrence in respected journals at all? Sentience in plants? He's kind of stretching the definition.
+All right, Rick in Gainesville, Florida asks, "Hey, Art, ask what he thinks of Kirlian photography. In forestry school, his book was considered bogus by the faculty. Any formal concurrence in respected journals at all? Sentience in plants? He's kind of stretching the definition."
 
 [01:32:16] Cleve Backster:  
 Well, now, did was the second item you mentioned about Kirlian photography or about my stuff?
@@ -2258,7 +2258,7 @@ That's right.
 As they approach each other, they can see where the roots will steer clear, you know, by using something like they use for ants, you know, where they have to place plates of glass.
 
 [02:35:06] Art Bell:  
-That's quite remarkable. All right, all right. Betty in Calgary, Canada, says, "Hey, Art, I had a Christmas cactus. You talked about this, Cleve. One that never bloomed for about six years. One day, I actually said to it, "Bloom, damn it, or you're going into the garbage." Well, I had a bloom that year, and every year since.
+That's quite remarkable. All right, all right. Betty in Calgary, Canada, says, "Hey, Art, I had a Christmas cactus." You talked about this, Cleve. "One that never bloomed for about six years. One day, I actually said to it, 'Bloom, damn it, or you're going into the garbage.' Well, I had a bloom that year, and every year since."
 
 [02:35:26] Cleve Backster:  
 That's right. You got to lay the law down.

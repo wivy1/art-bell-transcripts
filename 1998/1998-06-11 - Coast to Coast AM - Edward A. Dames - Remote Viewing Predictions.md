@@ -722,7 +722,7 @@ So, I think that that's the reason that I want to hang in there, personally. I m
 What comes next.
 
 [02:44:57] Edward A. Dames:  
-Yes, and to rebuild. I friend of mine sent me a postcard with a quote from Albert Einstein and I did not know he said this. The quote is "How I wish that somewhere there existed an island for those who are wise and of good will'. Albert Einstein said that. That island does exist, it's island Earth but it's in the future. Not the too distant future but it's there.
+Yes, and to rebuild. I friend of mine sent me a postcard with a quote from Albert Einstein and I did not know he said this. The quote is "How I wish that somewhere there existed an island for those who are wise and of good will". Albert Einstein said that. That island does exist, it's island Earth but it's in the future. Not the too distant future but it's there.
 
 [02:45:41] Art Bell:  
 This is rather macabre to ask but I would imagine that it's something that you would have seen. Are you able to tell how many deaths or what percentage of the world or any given continent may survive this event? Or, asked another way, how many are going to die?
