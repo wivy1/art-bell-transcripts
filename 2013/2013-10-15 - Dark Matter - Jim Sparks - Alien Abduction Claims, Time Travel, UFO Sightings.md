@@ -1097,7 +1097,7 @@ Many, many, many, many hours at times, and no, I never got to use the bathroom b
 Do you? Could you give us an idea of the kind of time that these pulls involved?
 
 [03:10:49] Jim Sparks:  
-Some of them, over the years, particularly in the early years, I would say, had gone well over six hours, seven hours, well over six hours, and those are not the normal. And that was in the early stages when they were working on me hard and you know to learn what they were. And so, yeah, I was gone a pretty long time. I mean, if you can imagine six hours to most people, to me and you, would seem like probably twenty-five. You know,
+Some of them, over the years, particularly in the early years, I would say, had gone well over six hours, seven hours, well over six hours, and those are not the normal. And that was in the early stages when they were working on me hard and you know to learn what they were. And so, yeah, I was gone a pretty long time. I mean, if you can imagine six hours to most people, to me and you, would seem like probably 25. You know,
 
 [03:11:16] Art Bell:  
 It sure would.

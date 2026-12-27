@@ -567,10 +567,10 @@ Well, I think we'll usher in the designer gene era, which simply means we will b
 So, in other words, by the time we get to be say 60 or 70 years old, we could just more or less do a reboot.
 
 [00:45:58] Harry Braun:  
-Well, exactly. You could regenerate all of the tissue in your body and be biologically eighteen.
+Well, exactly. You could regenerate all of the tissue in your body and be biologically 18.
 
 [00:46:07] Art Bell:  
-Be biologically eighteen at seventy?
+Be biologically 18 at 70?
 
 [00:46:10] Harry Braun:  
 Yeah. Oh, that's correct. You would regenerate your organs, your heart, your skin, your eyes would all be regenerated within your body. This isn't some something that comes in foreign. It's a matter of just switching on your own DNA, your own enzymes and hormones, which regenerate tissue, and all that happens on a molecular scale, and that's what's so exciting about molecular biology today.

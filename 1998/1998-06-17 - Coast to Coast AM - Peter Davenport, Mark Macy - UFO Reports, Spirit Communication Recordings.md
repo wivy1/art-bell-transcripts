@@ -1409,7 +1409,7 @@ Oh, absolutely! I had to go over to Europe and meet with these people, talk to s
 Yeah, this research apparently has been going on big time in Europe for a long time, and not so much here. So what you're giving us is to a lot of ears out there, brand new. They never heard anything like this.
 
 [02:01:23] Mark Macy:  
-Yeah. The next one is from Germany. Another friend of mine named Fritz Malkhoff. He's about my right around fifty.
+Yeah. The next one is from Germany. Another friend of mine named Fritz Malkhoff. He's about my right around 50.
 
 [02:01:31] Art Bell:  
 Right.

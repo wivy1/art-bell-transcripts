@@ -553,10 +553,10 @@ About two years. It's kind-it's kind of growing into me, sort of. It's.
 That's the way it happens. It slowly comes on you. How about your? Are you married?
 
 [00:32:24] Caller 5:  
-No, I'm only nineteen.
+No, I'm only 19.
 
 [00:32:26] Art Bell:  
-Nineteen.
+19.
 
 [00:32:26] Caller 5:  
 Yes.

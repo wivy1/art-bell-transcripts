@@ -1179,7 +1179,7 @@ I'm in Oklahoma, listening to a Kansas station.
 All right.
 
 [01:28:21] Caller 5:  
-What I'm wondering about, I'm I've called before. I have lupus, and I'm very interested in what the doctor's been saying, I started having symptoms after I had a baby at forty. I had taken. They came in and asked me if I'd had three-day measles, and they gave me a shot of mild rubella. I can't remember the name. I'm nervous too. Anyway, but since then I came down this horrible disease, the worst, one of the worst kinds. And it's very interesting to me that the things that he's saying are so true because I have literature literature here that I can quote about lupus.
+What I'm wondering about, I'm I've called before. I have lupus, and I'm very interested in what the doctor's been saying, I started having symptoms after I had a baby at 40. I had taken. They came in and asked me if I'd had three-day measles, and they gave me a shot of mild rubella. I can't remember the name. I'm nervous too. Anyway, but since then I came down this horrible disease, the worst, one of the worst kinds. And it's very interesting to me that the things that he's saying are so true because I have literature literature here that I can quote about lupus.
 
 [01:29:07] Art Bell:  
 All right. Well, let's ask the doctor, Doctor. What is lupus?

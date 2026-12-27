@@ -1505,7 +1505,7 @@ And so we were there one day, and a bunch of little old ladies. And when I tell 
 Right.
 
 [01:29:11] Tish Owen:  
-So you know, we spent about an hour making stuff and doing stuff, and so they left and I stepped outside and I was sitting on the front porch, indulging in a bad habit. And so, this girl's about sixteen, seventeen. She came out. She said, "Can I ask you a question?" I said, "Sure." And she says, "All those ladies that just came in and bought stuff-they're not pagan, are they?" I said, "No, sweetheart. They're Baptist." And she said, "I don't understand." And I said, "In the South, there's a lot of people who really see no difference in the world or no difficulty in doing a spell on Saturday night and going and singing in a choir on Sunday."
+So you know, we spent about an hour making stuff and doing stuff, and so they left and I stepped outside and I was sitting on the front porch, indulging in a bad habit. And so, this girl's about 16, 17. She came out. She said, "Can I ask you a question?" I said, "Sure." And she says, "All those ladies that just came in and bought stuff-they're not pagan, are they?" I said, "No, sweetheart. They're Baptist." And she said, "I don't understand." And I said, "In the South, there's a lot of people who really see no difference in the world or no difficulty in doing a spell on Saturday night and going and singing in a choir on Sunday."
 
 [01:29:49] Art Bell:  
 Well, they're Baptists.

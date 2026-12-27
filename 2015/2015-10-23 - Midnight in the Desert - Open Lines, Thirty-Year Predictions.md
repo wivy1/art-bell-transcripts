@@ -2585,7 +2585,7 @@ Deal with food. Possibly. I mean, we might be able to survive.
 That's a pretty ominous future you're painting there, buddy.
 
 [02:23:00] Caller 36:  
-Yeah, I mean, I guess it won't all happen within thirty, but I've heard estimates of fifty.
+Yeah, I mean, I guess it won't all happen within 30, but I've heard estimates of 50.
 
 [02:23:05] Art Bell:  
 50 years. And we'll just dream of the days when you could pop the top on a can of whatever it is you love and enjoy it.

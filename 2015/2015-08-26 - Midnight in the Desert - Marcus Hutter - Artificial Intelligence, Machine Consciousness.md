@@ -1250,7 +1250,7 @@ So, I would say, if you want to do a PhD, only do it if you're very eager to do 
 Professor, it has been said that people like yourself make their biggest breakthroughs, their biggest the very best minds, do it at a very young and tender age, usually in their early or late twenties at the most. I mean, the young people are the ones who make these incredible discoveries. Is that true in your field?
 
 [02:16:06] Marcus Hutter:  
-The really brightest researchers often have their great breakthroughs early on in many disciplines. Also in my field, especially if it's a little bit more applied, it seems the more theoretical the research, the I mean, you need in all kinds of fields. You need a lot of knowledge, yeah. But then, look at mathematics. Often, you know, the Fields Medal winners, you know, are close to forty.
+The really brightest researchers often have their great breakthroughs early on in many disciplines. Also in my field, especially if it's a little bit more applied, it seems the more theoretical the research, the I mean, you need in all kinds of fields. You need a lot of knowledge, yeah. But then, look at mathematics. Often, you know, the Fields Medal winners, you know, are close to 40.
 
 [02:16:41] Art Bell:  
 Sure.

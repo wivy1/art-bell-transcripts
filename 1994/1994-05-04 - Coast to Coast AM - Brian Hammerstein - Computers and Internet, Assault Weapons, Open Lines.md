@@ -2024,7 +2024,7 @@ You know what I carried when I was in the military.
 I know it's outrageous.
 
 [01:54:00] Caller 22 (Lazy Mountain Jim):  
-Yeah, and the other thing now is if, which I don't believe for a microsecond, but I never hear this argument. If this Second Amendment only did apply to the militia, well, the militia was able-bodied white men, or but not able-bodied, but every white man between seventeen and forty-five. Well, then by definition, that would mean no women and no minorities have any rights whatsoever to have a firearm.
+Yeah, and the other thing now is if, which I don't believe for a microsecond, but I never hear this argument. If this Second Amendment only did apply to the militia, well, the militia was able-bodied white men, or but not able-bodied, but every white man between 17 and 45. Well, then by definition, that would mean no women and no minorities have any rights whatsoever to have a firearm.
 
 [01:54:30] Art Bell:  
 Yeah, I haven't heard that interpretation in a while.

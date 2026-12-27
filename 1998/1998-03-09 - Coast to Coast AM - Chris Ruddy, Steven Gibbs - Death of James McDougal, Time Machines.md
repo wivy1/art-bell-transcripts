@@ -1919,10 +1919,10 @@ Hold it, slow it up. Take them one at a time. What age would he be?
 He'd still be the same age because you see, you wouldn't be jumping into your own, you know, into your own past timeline in this universe. You'd be jumping into a parallel universe, so you'd still be.
 
 [01:55:06] Art Bell:  
-Forty-three.
+43.
 
 [01:55:07] Steven Gibbs:  
-Yeah, you'd still be forty-three, but with some rejuvenated qualities added to it.
+Yeah, you'd still be 43, but with some rejuvenated qualities added to it.
 
 [01:55:14] Art Bell:  
 All right, next question. Would you be in Germany or would you be here?
@@ -1931,7 +1931,7 @@ All right, next question. Would you be in Germany or would you be here?
 Yeah, would I be in Germany or where would I be?
 
 [01:55:19] Art Bell:  
-Okay, the answer is you would be wherever you had deemed to go. In other words, you would not be suddenly yourself when you were seventeen. So that means you wouldn't be in Germany unless that is where you wanted to go.
+Okay, the answer is you would be wherever you had deemed to go. In other words, you would not be suddenly yourself when you were 17. So that means you wouldn't be in Germany unless that is where you wanted to go.
 
 [01:55:30] Steven Gibbs:  
 Yeah, yeah, it would. Yeah, you'd pop out wherever the. Well, like if you went to a grid point in one location, then you'd pop out of that same grid point in the other time period. So, unless you program it for by location.

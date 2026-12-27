@@ -112,10 +112,10 @@ Yeah, send me my
 Heart. What I really want to know is why women are so sensitive about their age.
 
 [00:06:28] Beverly Jaegers:  
-I don't know. Absolutely no idea. I'm on the shady side of sixty. How's that?
+I don't know. Absolutely no idea. I'm on the shady side of 60. How's that?
 
 [00:06:37] Art Bell:  
-Does that mean almost sixty or just a little over sixty or hovering around sixty? Hovering
+Does that mean almost 60 or just a little over 60 or hovering around 60? Hovering
 
 [00:06:43] Beverly Jaegers:  
 Around, yeah.

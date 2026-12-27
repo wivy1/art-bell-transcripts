@@ -268,7 +268,7 @@ In the U.S.-
 It is amazing. In fact, for a third world poor country, the literacy rate here is through the roof. It's unbelievable.
 
 [00:52:37] Peter Ward:  
-Well, it is, and I challenge we Americans to be as good as the Philippine people in understanding the relationship between humanity and nature, and for reading. And so, what I have been trying to do is just get to the kids. I mean, really get to the kids. And my kid's thirteen. What he loves are video games. Where I learned a lot of science for some science fiction novels. I think we need to go to the video game industry and challenge them: make science literate video games, not shooters, but games so exciting that still teach you principles. And I believe that is that's how you get to the American kids. But we've got to get to them. We've just got to get to them.
+Well, it is, and I challenge we Americans to be as good as the Philippine people in understanding the relationship between humanity and nature, and for reading. And so, what I have been trying to do is just get to the kids. I mean, really get to the kids. And my kid's 13. What he loves are video games. Where I learned a lot of science for some science fiction novels. I think we need to go to the video game industry and challenge them: make science literate video games, not shooters, but games so exciting that still teach you principles. And I believe that is that's how you get to the American kids. But we've got to get to them. We've just got to get to them.
 
 [00:53:18] Art Bell:  
 Well, if that's the only way we can get to them, that's a sad fact indeed.
