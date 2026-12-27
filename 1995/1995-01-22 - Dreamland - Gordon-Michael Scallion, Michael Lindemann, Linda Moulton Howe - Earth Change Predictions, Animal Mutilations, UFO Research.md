@@ -766,7 +766,7 @@ Well, to start up, indeed you can look at you can join America Online for free f
 
 But if anyone would like more information, there are two easy ways to reach us. If you are already online on the internet or on America Online, you can contact us at ISCNI. This is our this is our our internet address ISCNI at AOL dot com. If you are on America Online already, simply punch in ISC and ISCNI. That is our email address. If you're on the internet, ISCNI at AOL dot com.
 
-And I would recommend when you send us email, say you heard about it on the Art Bell show. We'd like to know that.
+And I would recommend when you send us email, say you heard about it on the Art Bell Show. We'd like to know that.
 
 [01:17:42] Art Bell:  
 Good.

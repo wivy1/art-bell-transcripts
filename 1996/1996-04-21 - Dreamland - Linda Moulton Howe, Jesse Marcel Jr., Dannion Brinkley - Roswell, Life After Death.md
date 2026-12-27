@@ -930,7 +930,7 @@ Telling it straight up, as straightforward as you'll ever hear it on Paranormal 
 Boy, Dannion, I'm telling you, if Neil Armstrong says what you say, he's going to say it's going to blow everything wide open.
 
 [01:28:47] Dannion Brinkley:  
-Tell me about it. And that's why I wanted to get it out, and I wanted to be it on. And I don't know if they know I'm telling everybody, but I wanted it to be on the Art Bell show. I wanted it to be that I saw this, I was there, I have a part of what's going to be on the show is about me. But when I saw him and what he does, I'm really proud to be a part. I'm really proud to tell your listeners that if you want to see the most ultra-conservative guy,
+Tell me about it. And that's why I wanted to get it out, and I wanted to be it on. And I don't know if they know I'm telling everybody, but I wanted it to be on the Art Bell Show. I wanted it to be that I saw this, I was there, I have a part of what's going to be on the show is about me. But when I saw him and what he does, I'm really proud to be a part. I'm really proud to tell your listeners that if you want to see the most ultra-conservative guy,
 
 [01:29:12] Art Bell:  
 Oh hell yes, Dannion,

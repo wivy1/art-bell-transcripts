@@ -1058,7 +1058,7 @@ Aloha. This is Jonathan on the Big Island.
 The Big Island of Hawaii.
 
 [02:02:10] Caller 8 (Jonathan):  
-Yes, sir. Yeah. Well, I'm kind of like really in a little bit of shock here. This is my first time calling the Art Bell show.
+Yes, sir. Yeah. Well, I'm kind of like really in a little bit of shock here. This is my first time calling the Art Bell Show.
 
 [02:02:17] Art Bell:  
 Whoa!

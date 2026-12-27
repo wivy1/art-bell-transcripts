@@ -2580,19 +2580,19 @@ Not happening. Not happening. It's Dead Air.
 Mid Fright.
 
 [02:18:13] Art Bell:  
-Dead air.
+Dead Air.
 
 [02:18:15] Caller 15:  
 Mid Fright in the Desert.
 
 [02:18:17] Art Bell:  
-Dead air.
+Dead Air.
 
 [02:18:17] Caller 15:  
 On your words.
 
 [02:18:18] Art Bell:  
-Dead air. Dead air.
+Dead Air. Dead Air.
 
 [02:18:23] Tish Owen:  
 I feel like I'm a duck. I feel like I'm having words thrown over my head.

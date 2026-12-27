@@ -1643,7 +1643,7 @@ Great, and also to add to your list of the quickening.
 Yes.
 
 [02:07:37] Caller 24 (Mike):  
-Jot down the Art Bell show.
+Jot down the Art Bell Show.
 
 [02:07:39] Art Bell:  
 Yeah, I'm probably part of it.
