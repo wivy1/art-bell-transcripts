@@ -47,31 +47,67 @@ Why in the world? Why in the world have you stayed?
 My parents opted to stay. My dad did anyway. My mom was actually on her way out with one of the people that lived down the street from them, and they got as far as Kenner, as about maybe 4 o'clock, and curfew was going to end up being 5 or 6 p.m. So they actually had to turn around and come back home. Their neighbor, which actually live a mile away from me, exactly from my driveway to their driveway, their neighbor is a guy who's a contractor, and he had to come back too. So at least there's somebody there to look after them. There's only one other family on the street here, and me and my buddy, and that's it.
 
 [00:12:30] Art Bell:  
-What are your expectations as you see this monster headed toward you? I'm wondering what your.
+What are your expectations as you see this monster headed toward you? I'm wondering what your-
 
-[00:12:36] Caller 1 (Scott):  
-I'll listen to. Well, I think I'm live right now, right?
+[00:12:36] Unknown Speaker 1:  
+I'll listen to-
+
+[00:12:39] Caller 1 (Scott):  
+Well, I think I'm live right now, right?
 
 [00:12:41] Art Bell:  
-You're live, yes. You're absolutely. Yeah. Just turn your radio off, please.
+You're live, yes. You're absolutely live.
+
+[00:12:42] Caller 1 (Scott):  
+Yeah, yeah, well-
+
+[00:12:43] Art Bell:  
+Just turn your radio off, please.
+
+[00:12:45] Unknown Speaker 1:  
+Oh, yeah.
 
 [00:12:45] Caller 1 (Scott):  
-Okay.
+Okay, yeah.
 
 [00:12:45] Art Bell:  
-Yeah.
+All right, turn it off.
 
 [00:12:45] Caller 1 (Scott):  
 Radio off, dude.
 
 [00:12:47] Art Bell:  
-Yeah. Yeah, it's got to be off.
+Yeah.
 
 [00:12:48] Caller 1 (Scott):  
-Actually, the friend I'm with is actually the guy who turned me on to you, and you know said you played on 1350 down here. Yes. What is that? WSMB. Yeah, and I think 870. And 870. Okay. Well, anyway, yeah, you know, it's one of those interesting things. And we were discussing, you know, conservatives versus liberals. Yeah. Just about everything, but.
+Yeah, actually-
+
+[00:12:48] Art Bell:  
+It's got to be off.
+
+[00:12:50] Caller 1 (Scott):  
+Right, the friend I'm with is actually the guy who turned me on to you, and you know said you played on 1350 down here.
+
+[00:12:56] Art Bell:  
+Yes.
+
+[00:12:56] Caller 1 (Scott):  
+On, what is that, WSMB?
+
+[00:12:57] Unknown Speaker 1:  
+Yeah, and I think 870 also.
+
+[00:12:59] Caller 1 (Scott):  
+And 870. Okay. Well, anyway, yeah, you know, it's one of those interesting things. And we were discussing, you know, conservatives versus liberals.
+
+[00:13:07] Art Bell:  
+Yeah.
+
+[00:13:08] Caller 1 (Scott):  
+Just about everything, but-
 
 [00:13:09] Art Bell:  
-All right.
+All right, well-
 
 [00:13:10] Caller 1 (Scott):  
 We decided to stay because, of course, my parents decided to stay. I want to make sure that if anything is in need after the storm, we'd at least be here. A good friend of mine from way, way back used to live right across the highway from us.
@@ -89,10 +125,28 @@ Yeah, again, what are your expectations? They're talking about New Orleans being
 Exactly. Well, that's just one of those things, you know, that you have to deal with when you live down here. And when you can't get out because we weren't going to get stuck in gridlock, like God.
 
 [00:13:47] Art Bell:  
-Yeah, I know. I know. There's a lot of gridlock out there, but there's a reason to do it.
+Yeah, I know. I know. There's a lot of gridlock out there, but-
+
+[00:13:51] Caller 1 (Scott):  
+Yes, there is.
+
+[00:13:51] Art Bell:  
+There's a reason to do it.
 
 [00:13:52] Caller 1 (Scott):  
-I'm thinking maybe safer in the house than in the car. Well, we got the boat in the front yard. Right, and we got a boat moored. So just in case, we, you know, we got a boat.
+And I'm thinking maybe safer in the house than in the car.
+
+[00:13:54] Unknown Speaker 1:  
+Well, we got the boat in the front yard, tied to the-
+
+[00:13:57] Caller 1 (Scott):  
+Right.
+
+[00:13:57] Art Bell:  
+... got a boat.
+
+[00:13:58] Caller 1 (Scott):  
+And we have a boat moored. So just in case, we, you know, we got a boat.
 
 [00:14:00] Art Bell:  
 A good idea.
@@ -1159,7 +1213,7 @@ This is—
 [01:47:09] Art Bell:  
 Hold on, Whitley. We're at a break. Whitley Strieber is my guest, and he's telling you what's going on in the larger world right now. But I think he's suggesting that it's manifesting itself in the Gulf of Mexico with this horrible scenario and this horrible hurricane that's apparently about to hit New Orleans. From the High Desert, I'm Art Bell.
 
-[01:49:31] Unknown Speaker 1 (recording):  
+[01:49:31] Ross Mitchell (recording):  
 ... to Coast AM with Art Bell.
 
 [01:49:34] Art Bell:  
@@ -1711,7 +1765,7 @@ Thanks, man.
 [02:30:39] Art Bell:  
 Take care. I'm Art Bell, and this is Coast to Coast AM, watching Katrina.
 
-[02:32:47] Unknown Speaker 1 (recording):  
+[02:32:47] Ross Mitchell (recording):  
 ... with Art Bell.
 
 [02:32:50] Art Bell:  

@@ -1576,7 +1576,13 @@ Yeah, lighthouses on the Oregon coast. I'm living here on the Oregon coast.
 Oh, you're saying lighthouses?
 
 [02:14:09] Caller 14:  
-Lighthouses, yeah. Okay. KTBR. I'm out here in Roseburg.
+Lighthouses, yeah. I'm listening-
+
+[02:14:10] Art Bell:  
+Okay.
+
+[02:14:11] Caller 14:  
+KTBR. I'm out here in Roseburg.
 
 [02:14:14] Art Bell:  
 Right.

@@ -2775,16 +2775,22 @@ Yeah, I think it's going to come from a comet.
 That would be logical. By the way, where do you? What station do you listen to in Farmington?
 
 [02:37:07] Caller 41 (Jim):  
-KENN AM. KENN. Yes, Ken Radio.
+KENN AM.
+
+[02:37:10] Art Bell:  
+KENN?
+
+[02:37:11] Caller 41 (Jim):  
+Yes, Ken Radio.
 
 [02:37:13] Art Bell:  
 Okay.
 
 [02:37:13] Caller 41 (Jim):  
-1390 on the radio.
+1390 on the radio dial.
 
 [02:37:15] Art Bell:  
-1390 in Farmington.
+1390 in Farmington?
 
 [02:37:17] Caller 41 (Jim):  
 Yes.
