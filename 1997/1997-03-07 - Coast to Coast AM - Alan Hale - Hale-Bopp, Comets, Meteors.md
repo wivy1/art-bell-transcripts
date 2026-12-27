@@ -2095,10 +2095,7 @@ Well, how about that? Just turn your radio off.
 I did indeed.
 
 [02:19:15] Art Bell:  
-Good.
-
-[02:19:16] Art Bell:  
-All right.
+Good. All right.
 
 [02:19:16] Caller 11:  
 Okay. Listen, I really enjoyed the discussion with Dr. Hale earlier.
@@ -2107,10 +2104,22 @@ Okay. Listen, I really enjoyed the discussion with Dr. Hale earlier.
 Thank you.
 
 [02:19:22] Caller 11:  
-And found it quite educational, actually. But the other day, what struck me about it most was the other day I was going through some of my folks's old books and I came across this that book by Wing Anderson called Wars End. It's just a little pamphlet. It was probably more than nothing more than.
+And found it quite educational, actually. But the other day, what struck me about it most was the other day I was going through some of my folks's old books and I came across this-that book by Wing Anderson called Wars End. It's just a little pamphlet. It was probably more than-nothing more than-
 
 [02:19:44] Art Bell:  
-I'll tell you what we've got obviously more to do than we have time to do it. So hold on through the break and I'll bring you back. All right. Okay. Thanks. All right. We will be right back.
+I'll tell you what, we've got-
+
+[02:19:46] Caller 11:  
+Well-
+
+[02:19:46] Art Bell:  
+Obviously more to do than we have time to do it. So hold on through the break and I'll bring you back. All right?
+
+[02:19:51] Caller 11:  
+Okay, thanks.
+
+[02:19:52] Art Bell:  
+All right. We will be right back.
 
 [02:21:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.

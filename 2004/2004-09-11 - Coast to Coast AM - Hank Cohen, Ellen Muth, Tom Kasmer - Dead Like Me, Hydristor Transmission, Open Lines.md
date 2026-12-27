@@ -1951,7 +1951,13 @@ Hi, Art. Thanks for taking my call.
 Sure.
 
 [01:52:55] Caller 11:  
-I've called three or four times before. Talked to George and relayed some UFO stories and time warp stories. What I want to relay now is something I find more important, especially being that it's September 12th. These are my political views. I have three little things I want to mention here. I'll try to go as quickly as I can. I think, thank you, sir. The I think it is extremely important first and foremost to complete a viable fence that stretches along the Mexican U.S. border.
+I've called three or four times before. Talked to George and relayed some UFO stories and time warp stories. What I want to relay now is something I find more important, especially being that it's September 12th. These are my political views. I have three little things I want to mention here. I'll try to go as quickly as I can. I think-
+
+[01:53:17] Art Bell:  
+Please.
+
+[01:53:18] Caller 11:  
+Thank you, sir. The-I think it is extremely important first and foremost to complete a viable fence that stretches along the Mexican U.S. border.
 
 [01:53:32] Art Bell:  
 What kind of defense would that be?
@@ -1963,13 +1969,13 @@ Fence, fence.
 A fence.
 
 [01:53:35] Caller 11:  
-Fence.
+Fence. A fence.
 
 [01:53:36] Art Bell:  
 A real fence!
 
 [01:53:36] Caller 11:  
-A real fence. Let's get some big concrete slabs, barbed wire, thrower down, put the money in it. Let let stop wasting money on a drug war. I find is not in complete best interest of the American public, and be pork-barrel politics. Money put into finding out what type of peanuts Americans prefer? You know, and stop not only illegal aliens from crossing over, but it seems now the Middle Eastern people are taking the notion of it's easy to hey let's just cross over, do it in mass numbers. Some of us will slip through.
+A real fence. Let's get some big concrete slabs, barbed wire, throw her down, put the money in it. Let let stop wasting money on A, a drug war I find is not in complete best interest of the American public, and B, pork-barrel politics. Money put into finding out what type of peanuts Americans prefer? You know, and stop not only illegal aliens from crossing over, but it seems now the Middle Eastern people are taking the notion of it's easy to hey let's just cross over, do it in mass numbers. Some of us will slip through.
 
 [01:54:20] Art Bell:  
 All right, I appreciate your call. I wonder what everybody else thinks about the concept of a fence all the way along our southern border. Do you really think such an idea would fly? I don't think so. I think probably parallels would be made to the Berlin Wall and that sort of thing. And I'm not sure that even with a fence, while it might certainly stop some drug traffic, make it tougher on the drug traffickers. It would mostly stop the average, for example, Mexican or South American trying to make it across our border to better their lives. It would stop them, but would it stop somebody intent on doing us real harm? I don't think so. I think they would still find a way to do it. So a fence might be seen by the rest of the world in a pretty ugly way, but that's a small point. If we needed it, then so be it. I just think it would stop mostly the poor illegal aliens who want to make it over here to earn a better living, and would not stop those who wish us dead. East of the Rockies, you're on the air. Hi.
