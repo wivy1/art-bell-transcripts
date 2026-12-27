@@ -1632,13 +1632,25 @@ I'm curious.
 I'm kind of curious myself. Understand, understand, understand. I'm, you know, this is the way they view you, and that is, you're a sideshow. Ah, you know, that's you're not regarded as hard news. You're not a responsible journalist.
 
 [02:31:04] Art Bell:  
-No, don't give me that label.
+No-
+
+[02:31:04] Caller 7 (Eric):  
+Like Dan Rather.
+
+[02:31:06] Art Bell:  
+Don't give me that label.
 
 [02:31:08] Caller 7 (Eric):  
 And such.
 
 [02:31:09] Art Bell:  
-No, you're right, and you're absolutely right. I really don't intend to be. I intend to be a forum for the strange. And if you want to say, if you want to put it that way, that's fine. Sideshow.
+No, you're right, and you're absolutely right. I really don't intend to be.
+
+[02:31:13] Caller 7 (Eric):  
+Yeah.
+
+[02:31:13] Art Bell:  
+I intend to be a forum for the strange. And if you want to say, if you want to put it that way, that's fine. Sideshow.
 
 [02:31:19] Caller 7 (Eric):  
 I mean, it's not how I put it. It's the way I think that is what kind of inoculates you.

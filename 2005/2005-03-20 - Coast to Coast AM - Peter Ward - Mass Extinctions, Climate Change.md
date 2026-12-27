@@ -2594,13 +2594,40 @@ Yes.
 Okay, and the second question is for Peter Ward. If based upon yesterday talking to John Lash, or that you know after he spoke, what is he? Is he have any comment or aware of what John Lash talked about in terms of the archons versus you know what he might discover?
 
 [02:51:21] Art Bell:  
-This isn't a good question for Peter Ward.
+Oh, this isn't a good question for-
+
+[02:51:23] Caller 20:  
+No?
+
+[02:51:23] Art Bell:  
+Peter Ward.
 
 [02:51:24] Peter Ward:  
-I didn't listen to the show. I don't quite know what you're referring to.
+I didn't listen to the show.
+
+[02:51:26] Caller 20:  
+Yeah.
+
+[02:51:26] Art Bell:  
+Yeah, there you are.
+
+[02:51:27] Peter Ward:  
+I don't quite know what you're referring to.
 
 [02:51:29] Art Bell:  
-It was about Gnostic knowledge, ancient knowledge, and totally unfair to voice that off. That's not me. Sorry. Yeah, I understand. West of the Rockies, you're on the air with Peter Ward. Good morning.
+It was about Gnostic knowledge, ancient-
+
+[02:51:32] Peter Ward:  
+Ah, that's-
+
+[02:51:32] Art Bell:  
+Knowledge, and totally unfair to foist that off on-
+
+[02:51:35] Peter Ward:  
+That's not me. Sorry.
+
+[02:51:36] Art Bell:  
+Yeah, I understand. West of the Rockies, you're on the air with Peter Ward. Good morning.
 
 [02:51:39] Caller 21 (Jason):  
 Good morning, Art. This is Jason in Portland, listening on 1190 KEX.
@@ -2609,7 +2636,7 @@ Good morning, Art. This is Jason in Portland, listening on 1190 KEX.
 That's way to promo. Yes, sir.
 
 [02:51:45] Caller 21 (Jason):  
-I was just wondering. I heard the, like, you know, the reason that we have the moon is to sustain life, and like, the reason Jupiter is there is to keep out the rocks from hitting us.
+All right. I was just wondering. I heard the, like, you know, the reason that we have the moon is to sustain life, and like, the reason Jupiter is there is to keep out the rocks from hitting us.
 
 [02:51:58] Art Bell:  
 Mm-hmm.

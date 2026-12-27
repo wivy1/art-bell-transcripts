@@ -1957,10 +1957,16 @@ Yes, did it last?
 And it's- it- no, it didn't last. My mind clamped down on it and said, "You can't have that."
 
 [02:50:31] Art Bell:  
-Right. No, I'm with you all the way.
+Right. No, I'm with you all the way. Professor?
 
 [02:50:33] Caller 19:  
-And I was you know I was right back here, but what it's left me with was this certain knowledge that we are more than we think we are.
+And I was you know I was right back here, but what it's left me with was this certain knowledge-
+
+[02:50:37] Art Bell:  
+Right.
+
+[02:50:38] Caller 19:  
+That we are more than we think we are.
 
 [02:50:40] Art Bell:  
 Gotcha. No, gotcha all the way, sir. Hold on, Professor.
