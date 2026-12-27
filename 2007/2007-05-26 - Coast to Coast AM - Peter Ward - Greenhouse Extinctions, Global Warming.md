@@ -401,7 +401,7 @@ Oh, hey, Art. Hey, this is John in Colorado.
 Yes, John.
 
 [00:32:46] Caller 9 (John):  
-I was wondering if there was anybody out there that could talk about Time Wave Zero. I mean, as you probably know, Terence McKenna took the King Wen arrangement of the 64 hexagrams in the I Ching and graphed it on a fractal graph and, you know, of course, the graph coincides with rise and fall of civilizations here on Earth, and then it takes a nosedive in December 21st, 2012. I know Terence McKenna has passed on, but is there anyone out there that can talk about his work?
+I was wondering if there was anybody out there that could talk about Timewave Zero. I mean, as you probably know, Terence McKenna took the King Wen arrangement of the 64 hexagrams in the I Ching and graphed it on a fractal graph and, you know, of course, the graph coincides with rise and fall of civilizations here on Earth, and then it takes a nosedive in December 21st, 2012. I know Terence McKenna has passed on, but is there anyone out there that can talk about his work?
 
 [00:33:17] Art Bell:  
 I don't know. It's a good question. Somebody certainly should be carrying on what Terence Terence was such a great man, wasn't he? An amazing, an amazing individual who was just absolutely brilliant. Despite all of the experimentation that he did, he was nothing short of brilliant. What a loss! So somebody out there must be continuing his work. Wildcard line, you're on the air. Hi.

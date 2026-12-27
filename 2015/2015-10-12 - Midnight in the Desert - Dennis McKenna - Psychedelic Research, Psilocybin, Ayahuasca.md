@@ -36,7 +36,7 @@ I had it muted. Good to be here, Art. Thank you for having me back.
 Well, I'm glad to have you back. Very thankful to have you back. And let us begin with your book. I absolutely love the title *Brotherhood of the Screaming Abyss: My Life with Terence McKenna*. Tell me about your book and why you decided to write it.
 
 [00:11:27] Dennis McKenna:  
-Well, it's a complex question. I felt that the time had come in my life to write this book. I had a side of the story, our story, that I wanted to tell, and I just thought the time was right. Especially since it was written in 2012, toward the end of 2012 is when it appeared, and as you know, that was a very important date for my brother and his time wave theory. So it was just it was partly a personal thing. It was a desire to tell my story. I mean that's what it boiled down to, and I was able to do a successful Kickstarter campaign, so I could create the time and the resources to write the book, and so it appeared. Okay, 18 months later.
+Well, it's a complex question. I felt that the time had come in my life to write this book. I had a side of the story, our story, that I wanted to tell, and I just thought the time was right. Especially since it was written in 2012, toward the end of 2012 is when it appeared, and as you know, that was a very important date for my brother and his timewave theory. So it was just it was partly a personal thing. It was a desire to tell my story. I mean that's what it boiled down to, and I was able to do a successful Kickstarter campaign, so I could create the time and the resources to write the book, and so it appeared. Okay, 18 months later.
 
 [00:12:22] Art Bell:  
 Okay, and I did not do the break that I had promised I was going to do, which probably accounts for your not coming back in a timely way.
@@ -1004,7 +1004,7 @@ The singularity?
 Yes, yes.
 
 [01:44:57] Dennis McKenna:  
-As Terence discussed it around the time wave theory or the idea of singularity as such?
+As Terence discussed it around the timewave theory or the idea of singularity as such?
 
 [01:45:07] Caller 4 (Benny):  
 I guess the idea of the singularity as such. I guess yeah would be.

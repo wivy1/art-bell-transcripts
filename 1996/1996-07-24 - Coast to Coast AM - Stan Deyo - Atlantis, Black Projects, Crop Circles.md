@@ -3006,7 +3006,7 @@ Okay. First of all, everyone says as you grow older, time seems to speed up. Tha
 That that is true, but I am very cognizant of that fact, and I am not making my observations based on that.
 
 [02:43:12] Caller 43:  
-Right. And I'm just throwing that in as an option. However, Mr. McKenna talks about something like that. He's got something called see what he called time wave zero, whatever I think.
+Right. And I'm just throwing that in as an option. However, Mr. McKenna talks about something like that. He's got something called see what he called Timewave Zero, whatever I think.
 
 [02:43:28] Art Bell:  
 Look, you supply me, thank you, with information on Mister McKenna, and I will pursue him. I'll have anybody on in case you haven't figured that out yet. That's me. I will have anybody on. I'm just that way. Anybody who's interesting, I will have on. Period. A first-time caller line. You're on the air. Hi. Hello. Hello.
