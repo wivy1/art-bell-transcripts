@@ -749,7 +749,19 @@ And then two weeks after I said that, the highest-ranking officer, a general off
 Yes, sir.
 
 [01:00:33] Edward A. Dames:  
-The project itself is much more serious. In fact, it is the key element in attempting to a very serious thing, very serious indeed. It's also very elegant and brilliant. This is a project of Satan. It is a project that it appears to be. It appears to be just a product of the evil that's in men's minds and hearts. But in fact, there are supernatural forces behind it, and what in biblical terms has been called Armageddon could be was foreseen thousands of years ago. It's coming rapidly upon us in the form of this project.
+The project itself is much more serious. In fact, it is the key element in attempting to engineer Armageddon. It's a very serious thing, very serious indeed.
+
+[01:00:49] Art Bell:  
+It is-
+
+[01:00:49] Edward A. Dames:  
+It's also very elegant and brilliant.
+
+[01:00:51] Art Bell:  
+This is a project of Satan?
+
+[01:00:55] Edward A. Dames:  
+It is a project that it appears to be- it appears to be just a product of the evil that's in men's minds and hearts. But in fact, there are supernatural forces behind it, and what in biblical terms has been called Armageddon could be was foreseen thousands of years ago. It's coming rapidly upon us in the form of this project.
 
 [01:01:28] Art Bell:  
 Okay, let me see if I'm straight. We've got, I know, mankind has plenty of good and plenty of evil in his own heart and mind with this free will thing. But you're saying there is a real and specific entity, the devil, Satan, who is engaging right now in a project to bring on Armageddon.

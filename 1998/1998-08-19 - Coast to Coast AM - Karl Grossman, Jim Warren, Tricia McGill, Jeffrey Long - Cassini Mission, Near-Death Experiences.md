@@ -1274,13 +1274,19 @@ You're going to have to stay good and close to that phone, Doctor.
 I sure will.
 
 [01:43:46] Art Bell:  
-There you go. That's better. So you both seen it.
+There you go. That's better. So you've both seen it?
 
 [01:43:49] Tricia McGill:  
-Yes.
+Yeah.
 
 [01:43:49] Art Bell:  
-A really nice fictional story. Right. A fascinating story. And before we move on to what we're about to talk about, before it got into the ghosts and people coming back to haunt you and all the rest of it that was in Flatliners, would what they did in Flatliners, Doctor Long, I'll ask you, be- In other words, could you extinguish somebody's life signs by some means, their breathing, their heart, all the rest of it, in a clinical setting, and then, as they did in Flatliners, wait an amount of time, two minutes, say, and revive them. Could you? Could that be done?
+A really nice fictional story.
+
+[01:43:53] Tricia McGill:  
+Right.
+
+[01:43:53] Art Bell:  
+A fascinating story. And before we move on to what we're about to talk about, before it got into the ghosts and people coming back to haunt you and all the rest of it that was in Flatliners, would what they did in Flatliners, Doctor Long, I'll ask you, be technically feasible? In other words, could you extinguish somebody's life signs by some means, their breathing, their heart, all the rest of it, in a clinical setting, and then, as they did in Flatliners, wait an amount of time, two minutes, say, and revive them. Could you? Could that be done?
 
 [01:44:45] Jeffrey Long:  
 Art, I think theoretically you could do that, but I think that would be an incredibly unethical form of research, and I think it would be almost an insane form of research.
