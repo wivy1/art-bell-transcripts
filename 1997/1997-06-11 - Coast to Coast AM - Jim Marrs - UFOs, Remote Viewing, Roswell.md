@@ -392,7 +392,7 @@ What he means is is that we tend to think that the moon's there, everybody sees 
 No.
 
 [00:53:14] Jim Marrs:  
-There have been sightings of lights, clouds, moving things, moving on the moon that go all the way back into the 1500s and 1600s and come right on forward. There are some aspects of our moon that are decidedly alien. Not to mention the pyramids that appear to be on the moon that are in the same configuration as the pyramids on Earth and the ones in the Sodonia region of Mars.
+There have been sightings of lights, clouds, moving things, moving on the moon that go all the way back into the 1500s and 1600s and come right on forward. There are some aspects of our moon that are decidedly alien. Not to mention the pyramids that appear to be on the moon that are in the same configuration as the pyramids on Earth and the ones in the Cydonia region of Mars.
 
 [00:53:42] Art Bell:  
 That's right. What do you make of that, Jim?

@@ -1903,7 +1903,7 @@ Well, that is only at present. The viewing time is going to increase. The degree
 Well, I hope some amateur astronomers will do that because I'd sure love to watch it.
 
 [02:33:21] Art Bell:  
-So do I. It's a hell of an idea. Thank you. Very, very, very good idea. We have this quick cam set up now. God, computers are wonderful, aren't they? And yes, yes, indeed, some amateur astronomer out there who's also computer-wise could put together something on the web that would be a real knockout, and you know, we'll get a link to it like that. So you could sit out there and watch Hale-Bopp. First-time caller line, you're on the air. Hello.
+So do I. It's a hell of an idea. Thank you. Very, very, very good idea. We have this QuickCam set up now. God, computers are wonderful, aren't they? And yes, yes, indeed, some amateur astronomer out there who's also computer-wise could put together something on the web that would be a real knockout, and you know, we'll get a link to it like that. So you could sit out there and watch Hale-Bopp. First-time caller line, you're on the air. Hello.
 
 [02:33:55] Caller 23 (Judy):  
 I'm going to turn the radio down.

@@ -293,7 +293,7 @@ Right.
 What do you actually think will occur?
 
 [00:35:17] Terence McKenna:  
-Well, I've thought about this a good deal, and there are hard and soft scenarios. But I've noticed that what the time wave seems most coherently able to track is technology. Somehow, technology is very important. It's the transformation of the human relationship to the world through tools. And so, what I'm thinking would fulfill this entire scenario without requiring God Almighty to put in an appearance is time travel. I think that we are moving toward, you know, if you look at biology over huge scales of time, hundreds of millions of years, it is a kind of conquest of dimensionality.
+Well, I've thought about this a good deal, and there are hard and soft scenarios. But I've noticed that what the timewave seems most coherently able to track is technology. Somehow, technology is very important. It's the transformation of the human relationship to the world through tools. And so, what I'm thinking would fulfill this entire scenario without requiring God Almighty to put in an appearance is time travel. I think that we are moving toward, you know, if you look at biology over huge scales of time, hundreds of millions of years, it is a kind of conquest of dimensionality.
 
 [00:36:10] Art Bell:  
 All right, let's consider that. Somebody recently said, and I have been considering since I heard it, a very simple question: If time travel is possible, then where are the time travelers?
@@ -407,13 +407,13 @@ So we have to be right all the time.
 So you're telling me you are?
 
 [00:49:10] Terence McKenna:  
-I submit to you and to the world for your examination and critiquing the fact that yes, the time wave, with its end point in December 21st, 2012, describes with as great an accuracy as I am able to discern the actual vicissitudes of novelty and habit in history and natural history. That's the claim. That's right.
+I submit to you and to the world for your examination and critiquing the fact that yes, the timewave, with its end point in December 21st, 2012, describes with as great an accuracy as I am able to discern the actual vicissitudes of novelty and habit in history and natural history. That's the claim. That's right.
 
 [00:49:36] Art Bell:  
 Terence, have you submitted this? I mean, this is serious science that you're discussing. Have you submitted this because of its repeatability? That's science. Now, have you submitted this to peer review?
 
 [00:49:48] Terence McKenna:  
-Well, among mathematicians, yes, and there's a lively debate raging on the internet about that. Let me say something though here about science and why the acceptance of the time wave can't really occur under the tent of ordinary science. You have mentioned repeatability. Repeatability is the idea at the very basis of the scientific method, at the very basis of experiment.
+Well, among mathematicians, yes, and there's a lively debate raging on the internet about that. Let me say something though here about science and why the acceptance of the timewave can't really occur under the tent of ordinary science. You have mentioned repeatability. Repeatability is the idea at the very basis of the scientific method, at the very basis of experiment.
 
 [00:50:20] Art Bell:  
 That's right.
@@ -425,7 +425,7 @@ It's what's called restoration of initial conditions. But now notice that what t
 Is unique and not and will not a specific. Excuse me, specifically repeat. But what you are suggesting is that you can plot the highs of novelty throughout history.
 
 [00:50:47] Terence McKenna:  
-Yes, you can, but you cannot. You cannot assume that you're doing it probabilistically. In other words, essentially, when you really understand philosophically what the time wave is saying, it's an enormous attack on probability theory. You know the way science works now is if you want to know how much energy is flowing through a wire, you take 1,000 measurements, you add them together, and you divide by 1,000, and then you have the current flowing through the wire. But notice that that assumes that it doesn't matter what time you make the measurement, and so much of science is like this to the point where I am redefining science and saying science is the study of those phenomena so coarse grained that the time in which they occurred does not affect them, and that leaves out then history, love affairs, corporate takeovers, empire building, everything interesting in the human world is too fragile, too finely embedded in the context of its time to be open to that kind of scientific modeling.
+Yes, you can, but you cannot. You cannot assume that you're doing it probabilistically. In other words, essentially, when you really understand philosophically what the timewave is saying, it's an enormous attack on probability theory. You know the way science works now is if you want to know how much energy is flowing through a wire, you take 1,000 measurements, you add them together, and you divide by 1,000, and then you have the current flowing through the wire. But notice that that assumes that it doesn't matter what time you make the measurement, and so much of science is like this to the point where I am redefining science and saying science is the study of those phenomena so coarse grained that the time in which they occurred does not affect them, and that leaves out then history, love affairs, corporate takeovers, empire building, everything interesting in the human world is too fragile, too finely embedded in the context of its time to be open to that kind of scientific modeling.
 
 [00:52:09] Art Bell:  
 So in other words, they're really relatively small, insignificant events that don't enter into the larger measurements you're making of this ebb and flow.
@@ -790,7 +790,7 @@ Yes, this is what we're saying. That in a sense, it withdraws into what I call h
 Mm-hmm. And on the other point, I wanted to touch on, as far as your uniqueness curve, how do you account for the chaos theory that there are random particles in the universe affecting the interaction of particles that they come by? I will agree with you that nature as a large system is circular. It recirculates. I mean, there are cycles, but...
 
 [01:30:45] Art Bell:  
-I'm not sure that's what the Time Wave Zero theory suggests at all.
+I'm not sure that's what the Timewave Zero theory suggests at all.
 
 [01:30:49] Terence McKenna:  
 No, I think this word you introduced into the question, random. This word is a word out of probability theory and statistics. I mean, there may be random processes in the universe, but so far the only ones we've ever found were inside random number generators produced by mathematicians. In other words, it's a nice, simple supposition to suppose there are processes that can be described as random. But the more we look at nature, the more we find order. Chaos theory is misunderstood by a lot of people, to as using the old notion of chaos as disorder. But what chaos for modern mathematicians is almost a super kind of order, a super second medium out of which perturbations to higher states of order can spontaneously emerge. This is what Ilya Prigogine and Ralph Abraham and all these people are talking about.
@@ -1243,7 +1243,7 @@ I have read The Holographic Universe. He was a friend of mine. He unfortunately 
 Oh.
 
 [02:04:11] Terence McKenna:  
-Resonance is the principle, almost magical, of action at a distance. You know, you can play a certain open note on the cello and the piano 50 feet across the room will sound in the same octave. So resonance, we know it exists. It's a musical phenomenon. But what we need to realize, I think, is that resonance is built into time. Time, in a sense, you could say, a given moment in time is a kind of hologramatic interference pattern of past times, and I consider those past times to be in resonance. So one of the things Art and I haven't discussed tonight about my time wave is that it does allow you to look at a certain period of time and decide what it was in resonance with in the past, and those past epochs that are influencing it, then can their influence can be seen in popular fads, furniture styles, what movies are up, that sort of thing.
+Resonance is the principle, almost magical, of action at a distance. You know, you can play a certain open note on the cello and the piano 50 feet across the room will sound in the same octave. So resonance, we know it exists. It's a musical phenomenon. But what we need to realize, I think, is that resonance is built into time. Time, in a sense, you could say, a given moment in time is a kind of hologramatic interference pattern of past times, and I consider those past times to be in resonance. So one of the things Art and I haven't discussed tonight about my timewave is that it does allow you to look at a certain period of time and decide what it was in resonance with in the past, and those past epochs that are influencing it, then can their influence can be seen in popular fads, furniture styles, what movies are up, that sort of thing.
 
 [02:05:25] Caller 8:  
 Now with the DMT, you say it's produced in our bodies, and can the DMT molecule in the brain change our electron spin resonance in the molecules in our brain, and can that possibly make our brain act as an antenna that allows us to see all those other things that you're talking about?
