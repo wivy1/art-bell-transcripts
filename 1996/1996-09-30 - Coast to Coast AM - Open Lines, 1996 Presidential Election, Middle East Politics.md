@@ -1075,28 +1075,46 @@ It was funny, just the way he said it.
 Well, he eats them up, all right.
 
 [01:15:09] Caller 16 (Max):  
-That's an odd juxtaposition, but thanks a lot. I've been trying, you know, as I always say, for a long time. And this is great. I was the guy that called you a long time ago, a few months ago, and I called before the show, and you said, "What can I do for you, sir?" And I said, "I want to talk to Dick Holman." Remember that? Well, a lot of people do that, but a lot of
+That's an odd juxtaposition, but thanks a lot. I've been trying, you know, as I always say, for a long time. And this is great. I was the guy that called you a long time ago, a few months ago, and I called before the show, and you said, "What can I do for you, sir?" And I said, "I want to talk to Dick Hoagland." Remember that? Well, a lot of people did that, but I was that guy.
 
 [01:15:25] Art Bell:  
-People do that. All right. Well, listen. Remember, beginning this coming Sunday, Dreamland on KABC.
+A lot of people do that. All right. Well, listen. Remember, beginning this coming Sunday, Dreamland on KABC.
 
 [01:15:31] Caller 16 (Max):  
-Oh, but also people from Norms were saying they get it on their stations. I've had no problem here in Santa Monica getting on KVEG from Las Vegas. KVEG. I've been transist already. I have to kind of like you know turn around a bit, but you get it no problem.
+Oh, but also people from Norms were saying they get it on their stations. I've had no problem here in Santa Monica getting on KVEG from Las Vegas.
+
+[01:15:40] Art Bell:  
+KVEG.
+
+[01:15:41] Caller 16 (Max):  
+I have a transistor radio. I have to kind of like you know turn around a bit, but you get it no problem.
 
 [01:15:45] Art Bell:  
-Well, I'm glad it filled the bill. Hey, thanks,
+Right. Well, I'm glad it filled the bill.
 
 [01:15:47] Caller 16 (Max):  
-Art.
+Hey, thanks a lot, Art.
 
 [01:15:48] Art Bell:  
 All right, sir. Take care. Finally coming to KABC, though. Thanks to all of you in KABC. East of the Rockies, you're on the air. Good morning.
 
 [01:15:57] Caller 17 (Matt):  
-Yeah. Good morning, Art. Yes, sir. Hey, how you doing? This is Matt from Grand Rapids. Hi, Matt. Hey, listen, I wanted to talk to you about something that I don't know if anybody in the air has ever talked to you about, which would be some of the actually there's a problem happening in between the Michigan and Ohio and Indiana area with these parties called rave parties. I don't know if you've ever heard. No, I've never
+Yeah. Good morning, Art.
+
+[01:15:58] Art Bell:  
+Yes, sir.
+
+[01:15:59] Caller 17 (Matt):  
+Hey, how you doing? This is Matt from Grand Rapids.
+
+[01:16:01] Art Bell:  
+Hi, Matt.
+
+[01:16:02] Caller 17 (Matt):  
+Hey, listen, I wanted to talk to you about something that I don't know if anybody in the air has ever talked to you about, which would be some of the actually there's a problem happening in between the Michigan and Ohio and Indiana area with these parties called rave parties. I don't know if you've ever heard of those.
 
 [01:16:20] Art Bell:  
-Heard of rave parties.
+No, I've never heard of 'em. Rave parties?
 
 [01:16:21] Caller 17 (Matt):  
 Rave. R A V E.
@@ -1123,16 +1141,13 @@ Well, I'm 23 years old.
 23. Have you been invited to these parties? I mean, you're really aware of them, that kind of thing.
 
 [01:17:17] Caller 17 (Matt):  
-It's at one time I had went last year, and what I saw there was something that it was just incredible because when I went there, I went there with a group of friends that had asked me to go, and we received an underground flyer. And when I went in, it seemed like you know everybody was decked out in the punk rock type of look, and the whole party was just completely dark. It had just this one tempo going throughout the party, and everybody was pretty much mesmerized by the beat of the music. I know it sounds sounds off the wall, but And everybody was was popping, you know, their drugs and whatnot, and they seem to be ranging from the ages of fifteen to, at least to even thirty, forty year old people, and it's just like a real big drug mecca.
+It's at one time I had went last year, and what I saw there was something that it was just incredible because when I went there, I went there with a group of friends that had asked me to go, and we received an underground flyer. And when I went in, it seemed like you know everybody was decked out in the punk rock type of look, and the whole party was just completely dark. It had just this one tempo going throughout the party, and everybody was pretty much mesmerized by the beat of the music. I know it sounds off the wall, but- And everybody was was popping, you know, their drugs and whatnot, and they seem to be ranging from the ages of fifteen to, at least to even thirty, forty year old people, and it's just like a real big drug mecca.
 
 [01:18:13] Art Bell:  
-Well, nothing has changed. I mean, there may be a new name, but doing drugs is doing drugs. But it sounds to me like you're doing more ranton than raven.
+Well, nothing has changed. I mean, there may be a new name, but doing drugs is doing drugs. But it sounds to me like you're doing more rantin' than ravin'.
 
-[01:18:22] Unknown Speaker 1:  
-Yeah,
-
-[01:18:23] Caller 17 (Matt):  
-Yeah, I'm not doing any raven. I'll put it to you that way.
+[01:18:22] Caller 17 (Matt):  
+Yeah, yeah, I'm not doing any ravin'. I'll put it to you that way.
 
 [01:18:26] Art Bell:  
 All right, my friend.
@@ -1510,13 +1525,7 @@ Well, what would have happened had you become a biosphere area? What would that 
 Okay, it would have meant about let's see, 3,000,000 acres of private, public land would have been part of the reserve. And what happens is they take basically three areas. One area is a core area that does not allow human habitation; it's strictly wilding, you know, the rewilding of America. Then they an area around that that has limited access, and then a third area around that where they allow humans.
 
 [01:41:24] Art Bell:  
-Well, that's interesting. I've never been exactly sure about all that, but no humans, huh? Biosphere.
-
-[01:41:33] Unknown Speaker 2:  
-I
-
-[01:41:34] Art Bell:  
-I love Buttress. Buttress is. Did you anybody hear that the other day? Buttress. Buttress Gali said that, and he was making fun of everybody. Said I like sitting here, stalling reform, and I'm. This is not an exact quote, but blocking reform. I think he said flying my black helicopters, and there was something else. Anyway, it was a riot. Buttress has a sense of humor, at least. Well, good morning. On my international line, you're on the air. Where are you calling from, please?
+Well, that's interesting. I've never been exactly sure about all that, but no humans, huh? Sheesh. Biosphere. I, I love Boutros. Boutros is- Did you- anybody hear that the other day? Boutros Boutros-Ghali said that, and he was making fun of everybody. Said I like sitting here, stalling reform, and I'm. This is not an exact quote, but blocking reform. I think he said flying my black helicopters, and there was something else. Anyway, it was a riot. Boutros has a sense of humor, at least. Well, good morning. On my international line, you're on the air. Where are you calling from, please?
 
 [01:42:05] Caller 24 (Foon Yen):  
 I'm calling from Malaysia. My name is Foon Yen, and I wrote to you, and you sent me a newsletter of After Dark by Art Bell, and a letter and a picture of you.

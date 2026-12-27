@@ -499,7 +499,7 @@ Computer giant AltaVista has unveiled new software designed to make it easier fo
 [00:57:52] Nick Young:  
 AltaVista's program is designed to do for business what its highly successful search engine does for the internet.
 
-[00:57:57] Unknown Speaker 1:  
+[00:57:57] Unknown Speaker 1 (recording):  
 A lot of times people are frustrated now, knowing that there's information either on their own system or perhaps on a company network that no one can find.
 
 [00:58:05] Nick Young:  

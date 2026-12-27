@@ -1216,23 +1216,23 @@ I would have to see more specifically what you're talking about before I would k
 
 In fact, one of the most extraordinary things I think I remember hearing, not in a case I investigated, but that someone else had, involving three women abducted in the New Mexico area, taken to what they all three recalled as an underground facility of some sort where both non-human and human personnel were employed, and one of them saying that she put on a certain type of outfit and went to a machine, I guess an equivalent of a computer console-type setup. Said she punched in her code and then began working.
 
-[01:23:27] Unknown Speaker 1:  
+[01:23:27] Caller 6 (Dee):  
 Mm-hmm.
 
 [01:23:29] Karla Turner:  
-One of the other women, however, went through the typical on-the-table examination. So it's, you know, we don't know.
+One of the other women, however, went through the typical on-the-table examination.
+
+[01:23:34] Caller 6 (Dee):  
+Hmm.
+
+[01:23:35] Karla Turner:  
+So it's, you know, we don't know.
 
 [01:23:37] Caller 6 (Dee):  
-Perhaps the examination would possibly lead to an employment of some type.
+Oh, perhaps the examination would possibly lead to an employment of some type.
 
 [01:23:42] Karla Turner:  
-Well,
-
-[01:23:42] Caller 6 (Dee):  
-That
-
-[01:23:42] Karla Turner:  
-It was just an extraordinarily strange situation of three women abducted: two were examined, and one went to work.
+Well, that- It was just an extraordinarily strange situation of three women abducted: two were examined, and one went to work.
 
 [01:23:48] Art Bell:  
 All right, thank you, ma'am. Doctor Turner, stay good and close to your telephone for us.
@@ -1320,7 +1320,7 @@ Hi, Jody.
 [01:27:27] Caller 9 (Jody):  
 Hi, Doctor. Why is it- The last caller hit on it a little. Why is it that it's only the people reporting about the hybrids that you seem to doubt? And also, I'd like to know who is it that you think the Bible is referring to when it speaks of demons and angels? Thank you.
 
-[01:27:44] Unknown Speaker 2:  
+[01:27:44] Art Bell:  
 All right.
 
 [01:27:44] Karla Turner:  
