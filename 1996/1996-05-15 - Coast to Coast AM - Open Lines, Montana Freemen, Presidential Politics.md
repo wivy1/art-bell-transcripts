@@ -913,13 +913,13 @@ Well, if they think they're-
 It's not going to be able to come to court because they've got papers and documents in that house that are going to turn this nation up on its end.
 
 [01:10:18] Art Bell:  
-All right.
+All right. Well-
 
 [01:10:18] Caller 16:  
-Well. What
+And the only way that-
 
 [01:10:19] Art Bell:  
-Kind of papers? What kind of papers and documents are you talking about?
+What kind of paper- What kind of papers and documents are you talking about?
 
 [01:10:22] Caller 16:  
 They've got documents and papers on the Federal Reserve system primarily.
