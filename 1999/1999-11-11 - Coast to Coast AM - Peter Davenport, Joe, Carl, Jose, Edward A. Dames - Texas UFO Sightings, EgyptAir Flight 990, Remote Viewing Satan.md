@@ -50,7 +50,7 @@ Okay, this is the gentleman that we are going to call Joe, who works for is an F
 He prefers the covert name Joe tonight. Air traffic controller, let me play the radio reports that came in from two airliners on the morning of the 26th of October. Not a particularly good cut. It's typical radio communication with airliners, but I think it's...
 
 [00:09:37] Art Bell:  
-I think everybody will understand that. But understand, this is folks over the Dallas-Fort Worth area, and so I would take it that Dallas Fort Worth has a control area, a specific control area like most major airports have.
+I think everybody will understand that. But understand, this is folks over the Dallas-Fort Worth area, and so I would take it that Dallas-Fort Worth has a control area, a specific control area like most major airports have.
 
 [00:09:55] Peter Davenport:  
 They have a center, and this is what was reported to them on the morning of the 26th of October. Here we go.
@@ -1139,7 +1139,7 @@ That does that does seem unlikely in the case of two separate crews, 100 miles a
 It does. I agree with you, but I take nothing for granted. We go into a problem clean. So I call this only an anomaly, an anomalous event. That's it. That's enough. We don't want to inject noise into the search term.
 
 [01:26:25] Art Bell:  
-Gotcha. So you just go to look for an anomalous event on that date above the Texas skies near Dallas Fort Worth.
+Gotcha. So you just go to look for an anomalous event on that date above the Texas skies near Dallas-Fort Worth.
 
 [01:26:32] Edward A. Dames:  
 Using Peter Davenport's report because that's important. That way, the chain of custody, his mind, his consciousness is focused on the pilot's report.

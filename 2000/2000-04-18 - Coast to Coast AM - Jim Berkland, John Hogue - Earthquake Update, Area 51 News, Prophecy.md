@@ -563,7 +563,7 @@ I know. We're in her window-a month-long window-that she has been concerned abou
 What about your window?
 
 [00:47:57] Jim Berkland:  
-Well, we just passed the April window, and I got all three of my predictions for the Seattle area, Los Angeles area, and the San Francisco Bay area. I did not get a major quake anywhere in the world because there weren't any, and there weren't even there was only one sixth. The largest quake of the month was in my window; was only a 6.3.
+Well, we just passed the April window, and I got all three of my predictions for the Seattle area, Los Angeles area, and the San Francisco Bay Area. I did not get a major quake anywhere in the world because there weren't any, and there weren't even there was only one sixth. The largest quake of the month was in my window; was only a 6.3.
 
 [00:48:17] Art Bell:  
 Well, normally people would say that's great, no earthquakes. Look at that, nobody dead. But it is not exactly great.

@@ -3373,7 +3373,7 @@ Okay.
 Thank you. Take care. That's the only book signing I'm ever going to do. It is. I can confirm for you now in Portland at the convention center. You notice not a bookstore. Not going to do a bookstore. So Portland is going to be the city of choice. Wildcard line, you're on the air. Hello.
 
 [02:50:53] Caller 31:  
-How do you do, Mr. Bell? I've got a question. Have you read the new? Excuse me, the new Astronomy Magazine regarding Hale Bopp?
+How do you do, Mr. Bell? I've got a question. Have you read the new? Excuse me, the new Astronomy Magazine regarding Hale-Bopp?
 
 [02:51:00] Art Bell:  
 No, I've not yet got a copy, but I've heard it's got a picture of Hale-Bopp right on the front.

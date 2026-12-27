@@ -920,13 +920,13 @@ It tells them to please send a letter with where they were stationed and their s
 All right, that's fine. Caller, you ready to copy? Yes, I am. Thank you. All right, go ahead, Joyce.
 
 [01:22:38] Joyce Riley:  
-Gulf War, thirty-five oh six, Highway Six South, number one seventeen, Sugar Sugarland, S U G A R L A N D, Sugarland, Texas, seven seven four seven eight dash four four zero one.
+Gulf War, thirty-five oh six, Highway Six South, number one seventeen, Sugar Sugar Land, S U G A R L A N D, Sugar Land, Texas, seven seven four seven eight dash four four zero one.
 
 [01:23:01] Art Bell:  
 All right, you're gonna have to do that again slowly.
 
 [01:23:03] Joyce Riley:  
-Okay, it's Gulf War thirty-five oh six, Highway Six South, number one one seven, Sugarland, Texas, seven seven four seven eight dash four four zero one.
+Okay, it's Gulf War thirty-five oh six, Highway Six South, number one one seven, Sugar Land, Texas, seven seven four seven eight dash four four zero one.
 
 [01:23:22] Art Bell:  
 All right, and what you want from them? Might as well say it right now. Is when they were there. You want their symptoms? You want to know what unit they were in? Anything else?

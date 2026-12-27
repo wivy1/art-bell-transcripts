@@ -2080,7 +2080,7 @@ Well, when you study history and where the Indian peoples lived, they would not 
 Well,
 
 [01:37:34] Caller 28 (Joe):  
-What? But I'm paranoid about the secret canyon base, underground base.
+What? But I'm paranoid about the Secret Canyon base, underground base.
 
 [01:37:39] Art Bell:  
 I can imagine. Nobody likes to think of nefarious things going on under their feet.

@@ -753,7 +753,7 @@ Hello, Art. How are you this evening?
 I'm just fine. Do you tell us what region you're in? Where you are?
 
 [01:06:54] S. T. Brendt:  
-Oh, yes, that's not a problem. I actually work at a radio station in New Hampshire. Two radio stations-one in the Lakes region and one in the North Country.
+Oh, yes, that's not a problem. I actually work at a radio station in New Hampshire. Two radio stations-one in the Lakes Region and one in the North Country.
 
 [01:07:04] Art Bell:  
 Okay.

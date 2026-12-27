@@ -449,7 +449,7 @@ You used a key word there. That's what happened. You know, there was a great ext
 All right. Other than the divots in the Carol South Carolina, I think you said. Yeah. I mean, after all, scientists say what? 65 million years ago, the dinosaurs got whacked. They got whacked. By a big, big rock, and so what evidence other than South Carolina is there for this? I mean, sort of rattle off how you know this occurred. It's very important because it's central to everywhere we're going from here.
 
 [00:51:40] John Cogan:  
-Well, an easy thing to remember, a little memory key is that there's a great chain of evidence. First of all, you have the Carolina Bays, and now we're just talking physical proof. And the Carolina Bays, there's a picture of them in my book of a few of them. They all point right toward the crater, which is in Mid Atlantic. And I give you the latitude and longitude of the crater; it's there.
+Well, an easy thing to remember, a little memory key is that there's a great chain of evidence. First of all, you have the Carolina Bays, and now we're just talking physical proof. And the Carolina Bays, there's a picture of them in my book of a few of them. They all point right toward the crater, which is in Mid-Atlantic. And I give you the latitude and longitude of the crater; it's there.
 
 [00:52:08] Art Bell:  
 Why don't you go ahead and give that to me if you really have it?
@@ -1201,7 +1201,7 @@ There's something coming. You can feel it, right? I think we all can.
 I'm going to ask John a little bit about the new world order. He's got a question here that he wants to be asked, which says, "Why is the new world or the new order correct?" Maybe he doesn't mean new world order, new order, or is that a synonym for new world order? Maybe not.
 
 [01:50:18] Art Bell:  
-My guest is John Cogan, who says that 10,500 years ago, a big rock 6 miles or better crashed into Earth, sort of hitting a reset button, changing everything. Mid Atlantic, 24 degrees north latitude, 61 degrees west longitude. It's an interesting theory. I think he thinks it's a lot more than that. We're going to ask him a couple questions about old order thinking and new order thinking, whatever that means. We're about to find out. And then we're going to open phone lines, and I'm going to let you ask questions as you will. If you see a hole in his theory, well, you'd want to be dialing about now, I imagine.
+My guest is John Cogan, who says that 10,500 years ago, a big rock 6 miles or better crashed into Earth, sort of hitting a reset button, changing everything. Mid-Atlantic, 24 degrees north latitude, 61 degrees west longitude. It's an interesting theory. I think he thinks it's a lot more than that. We're going to ask him a couple questions about old order thinking and new order thinking, whatever that means. We're about to find out. And then we're going to open phone lines, and I'm going to let you ask questions as you will. If you see a hole in his theory, well, you'd want to be dialing about now, I imagine.
 
 [01:51:52] Art Bell:  
 Right. Well, I was having fun with him. I guess you refer to old order thinking, John, as the traditional scientific view of how man has progressed here on Earth and geologic history and all the rest of that. That's old order.
