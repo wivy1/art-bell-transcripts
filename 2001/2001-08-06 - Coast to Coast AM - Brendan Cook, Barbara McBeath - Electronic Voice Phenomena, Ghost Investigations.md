@@ -944,7 +944,7 @@ At my neck, you know, on my on the edge of my shirt, behind my neck. So it's not
 All right. How are you all able to be sure that it's not one of you four who uttered that, Brendan?
 
 [01:07:15] Brendan Cook:  
-Well, you know, first of all, what we'll do is, well, I mean, obviously, we know. No one else would know this, but us that know each other would know that's no one else's voice. I mean, that does not sound like anybody, you know, that was there. And on top of that, me and Roger were the only two guys there, and you hear both our voices in that clip. And it's an obvious man's voice. The other thing is that once we get this voice and extract it and put it onto the computer, we'll you know render it to a wave file and then search through the ELF range, which is you know extremely low frequency, and that's actually how we determine if it is a ghost voice or not.
+Well, you know, first of all, what we'll do is, well, I mean, obviously, we know. No one else would know this, but us that know each other would know that's no one else's voice. I mean, that does not sound like anybody, you know, that was there. And on top of that, me and Roger were the only two guys there, and you hear both our voices in that clip. And it's an obvious man's voice. The other thing is that once we get this voice and extract it and put it onto the computer, we'll you know render it to a WAV file and then search through the ELF range, which is you know extremely low frequency, and that's actually how we determine if it is a ghost voice or not.
 
 [01:07:55] Art Bell:  
 Does a ghost voice on tape have any different characteristics than the normal human voice?
@@ -1823,7 +1823,7 @@ All right. Well, this one was also recorded in a cemetery, and this was interest
 Horrific. Okay, let's see if we've got that. Horrific indeed. I just don't know if I like this. I'm going to be honest with you. I don't know if I like this. All right, a number of people want to know what kind of processing you use after you pick this from tape. In other words, you no doubt have to sit and listen to hours of tape, and you find something you know is anomalous, a word not said by any of you, then how is that processed?
 
 [01:54:51] Brendan Cook:  
-Well, I mean it's actually fairly simple. What we'll do is once we find something we question as an EVP, we upload it, extract it from the tape onto the computer, transfer it to a wave file, and we use Cool Edit. It's just it's the easiest thing to use, and that'll basically give you everything that you need to know about the voice. It'll give you statistics, frequency, everything. And from there, if we go to post it on the site, we'll downsample it so it's a small file size and everyone can download it. Or if we're say using it for a radio show, we re-sample it and transfer it to a CD.
+Well, I mean it's actually fairly simple. What we'll do is once we find something we question as an EVP, we upload it, extract it from the tape onto the computer, transfer it to a WAV file, and we use Cool Edit. It's just it's the easiest thing to use, and that'll basically give you everything that you need to know about the voice. It'll give you statistics, frequency, everything. And from there, if we go to post it on the site, we'll downsample it so it's a small file size and everyone can download it. Or if we're say using it for a radio show, we re-sample it and transfer it to a CD.
 
 [01:55:25] Art Bell:  
 That's it then.
@@ -2519,7 +2519,7 @@ Right, right.
 And then we start hearing some little screams anytime we tried to approach a certain part of the cemetery. So he pretty much just left every time. But yeah, we got really good results. We had one say, "Yes, we have visitors," and then we got another one that says, "I can hear you," and then another one. Well, then some of the others we couldn't really make out as easily, but I'll try and send some of those your way.
 
 [02:29:16] Brendan Cook:  
-You have the capability to transfer those to wave files. We'd love to hear them.
+You have the capability to transfer those to WAV files. We'd love to hear them.
 
 [02:29:19] Caller 14:  
 Yeah.

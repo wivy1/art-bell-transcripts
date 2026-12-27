@@ -810,7 +810,7 @@ I.
 You know what? I'd rather not deal in names. Okay. If you don't mind, let's not do that. Okay. But the accusations. I would like to deal with those. I mean, they say your hit rate is nowhere near as good as I've touted it to be. That sort of thing. I mean, they're just really rough on you.
 
 [00:50:58] Sean David Morton:  
-Well, over and over and over again. It's mostly people that number one don't pay attention. Number two, haven't read my newsletter. Number three, make general sweeping accusations about this sort of thing. You know, when you're a standup guy in sort of a put-down world, you make a lot of enemies, as I'm sure you know.
+Well, over and over and over again. It's mostly people that, number one, don't pay attention. Number two, haven't read my newsletter. Number three, make general sweeping accusations about this sort of thing. You know, when you're a standup guy in sort of a put-down world, you make a lot of enemies, as I'm sure you know.
 
 [00:51:17] Art Bell:  
 Yeah.

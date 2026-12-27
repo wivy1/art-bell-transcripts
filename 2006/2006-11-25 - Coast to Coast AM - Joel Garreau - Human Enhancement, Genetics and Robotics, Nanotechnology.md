@@ -108,7 +108,7 @@ Covert actions.
 Covert actions.
 
 [00:24:15] Caller 2 (Jeff):  
-You remember that explosion on the North Korean Chinese border a few years back?
+You remember that explosion on the North Korean-Chinese border a few years back?
 
 [00:24:20] Art Bell:  
 I do.

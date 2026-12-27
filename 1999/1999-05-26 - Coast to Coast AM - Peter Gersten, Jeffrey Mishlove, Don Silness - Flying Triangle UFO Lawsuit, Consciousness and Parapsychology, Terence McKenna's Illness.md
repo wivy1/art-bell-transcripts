@@ -2520,7 +2520,7 @@ Yes. Good morning, Art. How are you today?
 Just fine.
 
 [03:17:34] Caller 15:  
-Okay. I'm calling on a car phone from the Virginia North Carolina border, and I'm listening to you on WPHT out of Philadelphia.
+Okay. I'm calling on a car phone from the Virginia-North Carolina border, and I'm listening to you on WPHT out of Philadelphia.
 
 [03:17:40] Art Bell:  
 Boy, what a laser beam that thing is,

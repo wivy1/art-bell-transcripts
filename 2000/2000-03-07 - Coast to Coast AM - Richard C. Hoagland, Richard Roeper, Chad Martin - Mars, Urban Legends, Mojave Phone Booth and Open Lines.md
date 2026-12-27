@@ -3066,7 +3066,7 @@ There's there's.
 Oh,
 
 [02:51:52] Art Bell:  
-Here it is. Okay, it says the fall winter, 1999 double issue of the Native American Journal can be viewed on the. A k w e.
+Here it is. Okay, it says the fall-winter, 1999 double issue of the Native American Journal can be viewed on the. A k w e.
 
 [02:52:02] Caller 14 (Dave):  
 Yeah.

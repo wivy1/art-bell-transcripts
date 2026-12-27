@@ -146,7 +146,7 @@ Talk with Art Bell. First-time callers to Dreamland dial 702-727-1222. This is D
 [00:17:43] Art Bell:  
 It is, and I've got some information just in from USGS, the Alaska Information Center. Brace yourselves. There was a 6.2 earthquake today, felt over a large area of Alaska. I've got a second fax on it as well. It was 6.2 in. Let me see. Well, here's another fax. We listen to you on KFAR, Fairbanks, Alaska. There was a 6.2 earthquake in South Central Alaska today, and that's from Dan and Susan.
 
-And then combined with the USGS report that I have, also calling that and a 6.2 earthquake in New Zealand, probably an aftershock. Northern Peru today 5.7, and the California Nevada border 3.7. In Las Vegas they had a mild one, 3.3 and 2.2. Make that two very mild ones.
+And then combined with the USGS report that I have, also calling that and a 6.2 earthquake in New Zealand, probably an aftershock. Northern Peru today 5.7, and the California-Nevada border 3.7. In Las Vegas they had a mild one, 3.3 and 2.2. Make that two very mild ones.
 
 Then this fax. Good evening, Art. Please take a moment to welcome KYOS Merced, California, back to carrying Dreamland live, and thanks for listening to their listeners. Yes, indeed. Thanks for listening to your listeners. KYOS back live with us on Sunday evenings.
 

@@ -2271,7 +2271,7 @@ Oh, that's true. That's true. Now for our second point, Mr. Dames mentioned an A
 Ed Dames, yes. A
 
 [02:15:14] Caller 20 (Cat):  
-Cell. Yes. The first week of last month, somebody in a very organized manner broke into a bunker on the California Oregon border and absconded with nine hundred pounds
+Cell. Yes. The first week of last month, somebody in a very organized manner broke into a bunker on the California-Oregon border and absconded with nine hundred pounds
 
 [02:15:32] Art Bell:  
 Of dynamite. I know. I know.

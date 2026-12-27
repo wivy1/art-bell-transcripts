@@ -657,7 +657,7 @@ Oh yes,
 Very large towers with hundreds and thousands of reflectors pointed at the tower, and they're getting to be fairly efficient.
 
 [02:05:57] Steven Greer:  
-Yes, but you know, you still you're talking about that one facility there on the near the California Nevada border, costing in the $2 billion range. Well, my God, I mean, the money they put into that, you could have developed these other technologies and begin to have them coming out like sausages off the conveyor belt.
+Yes, but you know, you still you're talking about that one facility there on the near the California-Nevada border, costing in the $2 billion range. Well, my God, I mean, the money they put into that, you could have developed these other technologies and begin to have them coming out like sausages off the conveyor belt.
 
 [02:06:19] Art Bell:  
 Well, you can throw billions of dollars around, but you know, check out the price of the last war we were in.

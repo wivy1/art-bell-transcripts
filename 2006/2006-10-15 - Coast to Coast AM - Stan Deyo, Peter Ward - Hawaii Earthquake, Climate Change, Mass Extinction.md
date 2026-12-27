@@ -1226,7 +1226,7 @@ Well, there's certainly an awful lot of motor vehicles putting a tremendous amou
 Well, Professor, I remember a couple of decades ago when we would talk about oil, we would say right away. But you know, it won't matter because in the U.S. and Canada we have so much coal that when the oil is gone or getting too expensive to be economically feasible, no problem because we will turn to coal. Now that was before everybody began getting so concerned about the climate. So I guess turning to coal is not the idea it once was, right?
 
 [02:19:16] Peter Ward:  
-No, it isn't, and it's kind of a sad deal. Washington State, you know, we are the wind patterns are from south to north, and I've just noticed that we're building one of the biggest coal-fired plants in the entire state right on the Washington British Columbia border. So every south wind, of course, every bit of the pollutants end up in Canada.
+No, it isn't, and it's kind of a sad deal. Washington State, you know, we are the wind patterns are from south to north, and I've just noticed that we're building one of the biggest coal-fired plants in the entire state right on the Washington-British Columbia border. So every south wind, of course, every bit of the pollutants end up in Canada.
 
 [02:19:39] Art Bell:  
 Professor, hold tight. We're at the bottom of the hour. We'll be right back.

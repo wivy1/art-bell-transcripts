@@ -1604,7 +1604,7 @@ With earthquake technology.
 God, that's what they're doing. I'm surprised. I'm surprised.
 
 [02:20:54] Sean David Morton:  
-Here's a prediction for you. Okay. I think they'll be. You watch if there's not an earthquake near Khost like really soon, within maybe the next four weeks. That if they can actually induce a whole series of quakes along the Pak along the Pakistan Afghanistan border, near Khost, which is where I think that they think that Bin Laden's hiding.
+Here's a prediction for you. Okay. I think they'll be. You watch if there's not an earthquake near Khost like really soon, within maybe the next four weeks. That if they can actually induce a whole series of quakes along the Pak along the Pakistan-Afghanistan border, near Khost, which is where I think that they think that Bin Laden's hiding.
 
 [02:21:13] Art Bell:  
 Right.

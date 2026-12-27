@@ -1354,7 +1354,7 @@ And your family. I pray for y'all all the time. And -
 All the time, you've got to be from the South.
 
 [01:24:53] Caller 6 (Katie):  
-Yes, sir. I live on the Arkansas Louisiana line.
+Yes, sir. I live on the Arkansas-Louisiana line.
 
 [01:24:57] Art Bell:  
 All right, that explains it.

@@ -1331,7 +1331,7 @@ Hey, you know what? It happens. Now get up off the floor before you hurt your ba
 Oh, you're right, actually.
 
 [01:13:23] Caller 5 (Jack W.):  
-All right. So now that we got that out of the way, let me start this fresh with a Roswells and Kecksburgs from the New York Pennsylvania border.
+All right. So now that we got that out of the way, let me start this fresh with a Roswells and Kecksburgs from the New York-Pennsylvania border.
 
 [01:13:35] Art Bell:  
 Okay.
@@ -1355,7 +1355,7 @@ Well, see, the thing is though, because of tonight's theme, I can give you one o
 All right, lay it on me.
 
 [01:14:01] Caller 5 (Jack W.):  
-The town I grew up in here, and you know, on the New York Pennsylvania border, is a very, very active town, and I have no idea why. All I can guess is that we have a mound.
+The town I grew up in here, and you know, on the New York-Pennsylvania border, is a very, very active town, and I have no idea why. All I can guess is that we have a mound.
 
 [01:14:14] Art Bell:  
 A mound.

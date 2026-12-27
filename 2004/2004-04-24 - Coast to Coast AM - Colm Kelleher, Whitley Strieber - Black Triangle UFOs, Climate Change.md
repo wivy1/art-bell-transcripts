@@ -409,7 +409,7 @@ And I can certainly say that this the data that we have right now, if you plot i
 Yes.
 
 [00:59:20] Colm Kelleher:  
-And you begin in Vancouver, Canada, you go all the way through Seattle and you move down to Portland and then through Eugene. These triangular objects follow that main highway all the way down to L.A. and you know south of L.A. they go down to San Diego. It there is an unmistakable association with number one the high the interstate highways and number two the main population centers. So we're looking at objects that are adhering to main population. I mean, most of the population travels on the interstate highways, as opposed to the smaller highways. So, we are revising our hypothesis.
+And you begin in Vancouver, Canada, you go all the way through Seattle and you move down to Portland and then through Eugene. These triangular objects follow that main highway all the way down to L.A. and you know south of L.A. they go down to San Diego. It there is an unmistakable association with, number one, the high, the interstate highways, and number two, the main population centers. So we're looking at objects that are adhering to main population. I mean, most of the population travels on the interstate highways, as opposed to the smaller highways. So, we are revising our hypothesis.
 
 [01:00:08] Art Bell:  
 Okay, that's very interesting. Is there any reason that any motivation that you can even dream about that would cause the military to want to have their top-secret aircraft seen by a lot of people?
