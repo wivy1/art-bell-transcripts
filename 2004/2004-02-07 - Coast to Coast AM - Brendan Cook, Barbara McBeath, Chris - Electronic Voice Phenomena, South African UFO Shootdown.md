@@ -605,10 +605,16 @@ Makes sense.
 And I said, "You open the damn thing. I don't want to, you know." And there was two gray people with very long fingers, and the eyes were, you know, were bigger than horse eyes. You know what I'm saying? And I had to close the damn thing. I don't want to see this. I only wanted to see there's no explosions and that thing had happened. They put these two grays on board, and
 
 [00:33:23] Art Bell:  
-But there was no mistaking what you saw.
+But there was no mistaking what you saw, General.
 
 [00:33:26] Chris:  
-I there was no mistake what I saw, and I turned around and I said to my gunnery sergeant, I said to the adjutant, I said, are you playing games with me again? You know, he had a bad habit of playing games on me, and he said, no, no big idea. This is the real thing. I said, well, what the hell is this? And he said, I don't know. None of us knew, you know.
+I saw- There was no mistake what I saw, and I turned around and I said to my gunnery sergeant, I said to the adjutant, I said, "Are you playing games with me again?" You know, he had a bad habit of playing-
+
+[00:33:41] Art Bell:  
+Yeah, yeah.
+
+[00:33:42] Chris:  
+Games on me, and he said, "No, no, Brigadier. This is the real thing." I said, "Well, what the hell is this?" And he said, "I don't know." None of us knew, you know.
 
 [00:33:52] Art Bell:  
 But they were claiming that this was going back where it belonged to America. Can you tell us where in America you were going?

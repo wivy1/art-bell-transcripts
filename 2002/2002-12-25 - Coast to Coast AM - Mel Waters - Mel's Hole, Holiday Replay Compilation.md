@@ -53,7 +53,7 @@ And well, how do you get them to believe you? I once was out in my - I've got an
 Yeah.
 
 [00:03:02] Art Bell:  
-And we talked to truckers on CB. You know, that's real handy when you're on the road. And I encountered some truckers. My wife and I did, and we were running with them. You know, you do that. You kind of run in a pack, and they wouldn't believe it was me. I said, they said, your name is Art. You're from probably. Are you Art Bell? I said, yes, I'm Art Bell. They said, no, you're not.
+And we talked to truckers on CB. You know, that's real handy when you're on the road. And I encountered some truckers. My wife and I did, and we were running with them. You know, you do that. You kind of run in a pack, and they wouldn't believe it was me. I said - they said, "Your name is Art. You're from Pahrump. Are you Art Bell?" I said, "Yes, I'm Art Bell." They said, "No, you're not."
 
 [00:03:21] Mel Waters:  
 I haven't had any problem with it. I you know it's interesting. I guess a lot of the truckers that are listening to you aren't seeing you on your website, or I guess they have no mental picture of you at all. So I think
