@@ -680,7 +680,7 @@ And the source is the 2007 almanac, military balance.
 So this is going to be military action.
 
 [00:45:44] Caller 14:  
-Yes. Yes, and I think it's read Job forty-one, a Leviathan, right? And just read submarine.
+Yes. Yes, and I think it's read Job 41, a Leviathan, right? And just read submarine.
 
 [00:45:52] Art Bell:  
 All right, got it.

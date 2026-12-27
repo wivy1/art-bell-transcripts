@@ -1472,7 +1472,7 @@ Good morning to both of you.
 Thank you.
 
 [01:29:56] Caller 7 (Bud):  
-This is Bud from Bandon-by-the-Sea, the wind-swept coast of Oregon. Yes, sir. I have sort of the middle of the road view on almost everything in life, and what I can agree with is that God had a hand in the creation. What I really have trouble with, and this is right out of Genesis one, is the timeline.
+This is Bud from Bandon-by-the-Sea, the wind-swept coast of Oregon. Yes, sir. I have sort of the middle of the road view on almost everything in life, and what I can agree with is that God had a hand in the creation. What I really have trouble with, and this is right out of Genesis 1, is the timeline.
 
 [01:30:18] Art Bell:  
 Yeah, the timeline. Right.

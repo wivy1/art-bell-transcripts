@@ -743,7 +743,7 @@ Yeah,
 And so modern science, for the most part, says, "Look, the odds are way out in favor of there being life elsewhere. You know, else elsewhere, other than Earth, other planets that harbor intelligent life. That the numbers dictate it almost has to be true." Now, would these be God's creatures, or would there be other creators?
 
 [01:07:25] John Milor:  
-Okay, well, when you read in Genesis six, the Elohim that said, "Let there be light," is the Elohim that created all life. He's God, and I will not ever confuse him with any created being.
+Okay, well, when you read in Genesis 6, the Elohim that said, "Let there be light," is the Elohim that created all life. He's God, and I will not ever confuse him with any created being.
 
 [01:07:40] Art Bell:  
 All life on Earth.
@@ -1010,7 +1010,7 @@ Message number two is they're going to return soon, and when they do, they're go
 Come back for the harvest.
 
 [01:25:14] John Milor:  
-Yeah. Now, see, what does the Bible say about that? First of all, Genesis one clearly indicates that the same God who said "Let there be light" is the same one that planted humanity on the earth. Elohim is a plural word, and I've heard from, like, say, Zecharia Sitchin and others that they try to take that word and they turn it into angels, and that there are angelic beings that put life here on Earth, but that word is plural because it's denoting Father, Son, and Holy Ghost. So there should be no confusion about that.
+Yeah. Now, see, what does the Bible say about that? First of all, Genesis 1 clearly indicates that the same God who said "Let there be light" is the same one that planted humanity on the earth. Elohim is a plural word, and I've heard from, like, say, Zecharia Sitchin and others that they try to take that word and they turn it into angels, and that there are angelic beings that put life here on Earth, but that word is plural because it's denoting Father, Son, and Holy Ghost. So there should be no confusion about that.
 
 [01:25:44] Art Bell:  
 But wouldn't to us, to whatever we were, if you toy with the concept in 2001, for example, that there was intervention by an alien species of some sort, that there had in fact, can it go together? In other words, could there have been creation and then intervention at some point? Have you considered that?
@@ -1262,7 +1262,7 @@ Okay.
 This is.
 
 [01:41:47] John Milor:  
-Let's drop back to Genesis six. There were giants in the earth in those days, and also after that, when the sons of God came into the daughters of men and bare children to them, they became mighty men, which were of old men of renown. Now these were giants. And when we look in the fossil record, what do we see in common with all of these different fossils and stuff? We see huge things. We see giant lizards, giant bears, giant tigers, giant gorillas.
+Let's drop back to Genesis 6. There were giants in the earth in those days, and also after that, when the sons of God came into the daughters of men and bare children to them, they became mighty men, which were of old men of renown. Now these were giants. And when we look in the fossil record, what do we see in common with all of these different fossils and stuff? We see huge things. We see giant lizards, giant bears, giant tigers, giant gorillas.
 
 [01:42:13] Art Bell:  
 Right.
