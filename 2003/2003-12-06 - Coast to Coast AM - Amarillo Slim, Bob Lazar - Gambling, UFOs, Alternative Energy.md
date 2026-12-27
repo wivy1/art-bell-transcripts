@@ -2201,7 +2201,7 @@ Well, yeah, there's something unique about that element, just like there's somet
 Bob, I heard some rumors about some kind of speculating about, or perhaps lab work going on something surrounding element 115. It's just between when you told your story and now, sometime or another, I remember hearing about some legit science dabbling with the concept of 115 or something. I can't remember.
 
 [02:27:59] Bob Lazar:  
-Yeah, I believe it was the lab for heavy ion research in Darmstadt, Germany, and at the time they were on the cutting edge of coming up with new elements, and they were shooting for producing element 115 at one point, and they were using a new technique. Instead of bombarding something with neutrons, they were just slamming nuclei together, and somehow it was fusing into heavier elements. But I don't think they reached it, and in fact, I don't know if it was the same lab. But somebody found out that there was false data. I mean, the last heavy element that was claimed it might have been one thirteen.
+Yeah, I believe it was the lab for heavy ion research in Darmstadt, Germany, and at the time they were on the cutting edge of coming up with new elements, and they were shooting for producing element 115 at one point, and they were using a new technique. Instead of bombarding something with neutrons, they were just slamming nuclei together, and somehow it was fusing into heavier elements. But I don't think they reached it, and in fact, I don't know if it was the same lab. But somebody found out that there was false data. I mean, the last heavy element that was claimed it might have been 113 or-
 
 [02:28:42] Art Bell:  
 What do we think? What do we think the properties of this element would be generally?
@@ -2414,40 +2414,70 @@ I have an observation and a question. The observation is in Encarta in Microsoft
 Oh.
 
 [02:43:11] Caller 6 (Ken):  
-And also the heavier elements.
+And also the heavier elements, one-
 
 [02:43:13] Art Bell:  
-Wait a minute, sir. Wait, wait, wait. Where was this again?
+Wait a minute, sir.
+
+[02:43:14] Bob Lazar:  
+Wait, wait, wait, wait.
+
+[02:43:14] Art Bell:  
+Hold on, hold on, hold on, hold. Where was this again? I'm-
 
 [02:43:17] Caller 6 (Ken):  
-I'm in Encarta, which is the I guess that's the what is it? The Encyclopedia that you get for your computer from Microsoft.
+In Encarta, which is the I guess that's the what is it? The Encyclopedia that you get for your computer from Microsoft.
 
-[02:43:26] Bob Lazar:  
-Really.
+[02:43:26] Art Bell:  
+Really?
 
 [02:43:26] Caller 6 (Ken):  
-In Microsoft Encarta, and you go to 1976, under-
+In Microsoft Encarta, and you go to 1976, where under physics-
 
 [02:43:30] Bob Lazar:  
-Are they talking about a meteor that had element one fifteen?
+Are they talking about a meteor that had element 115 in it?
 
 [02:43:34] Caller 6 (Ken):  
-One fifteen, and they were able to measure it and deduce that it had element one fifteen in it. And also the other reference is for one sixteen through about one twenty-four. At the end of the article, it says they were measured in mica schist that was in Africa. Wow! So in mica schist, which is I guess a rock formation, there is there's trace when they bombard it with a Van de Graaff generator at high energy, gives off a pattern of atomic some signature that shows that those elements were there. The logic is there. They talk about it.
+115, and they were able to measure it and deduce that it had element 115 in it. And also the other reference is for 116 through about 124. At the end of the article, it says they were measured in mica schist that was in Africa.
+
+[02:43:51] Art Bell:  
+Wow!
+
+[02:43:52] Caller 6 (Ken):  
+So in mica schist, which is I guess a rock formation, there is there's trace when they bombard it with a Van de Graaff generator at high energy, gives off a pattern of atomic some signature that shows that those elements were there. The logic is there. They talk about it.
 
 [02:44:10] Art Bell:  
-Well, wow, that's really interesting. I now this isn't Encarta. We're not talking about something that's on the internet.
+Well-
+
+[02:44:10] Bob Lazar:  
+Wow, that's really interesting.
+
+[02:44:11] Art Bell:  
+Yes.
+
+[02:44:12] Bob Lazar:  
+I- Now, this isn't Encarta. We're not talking about something that's on the internet.
 
 [02:44:17] Caller 6 (Ken):  
-Yeah, we're talking about Encarta that you'd buy for your computer, which is a encyclopedia from Microsoft. Right on a.
+Yeah, we're talking about Encarta that you'd buy for your computer, which is a encyclopedia from Microsoft.
+
+[02:44:22] Bob Lazar:  
+Right, on a-
 
 [02:44:23] Art Bell:  
 It comes from Microsoft, right?
 
 [02:44:25] Caller 6 (Ken):  
-Okay, well, Microsoft software program.
+Yeah.
 
-[02:44:26] Bob Lazar:  
-You just and what did you look up to find this?
+[02:44:25] Art Bell:  
+Okay, well-
+
+[02:44:25] Caller 6 (Ken):  
+Microsoft software program. You just put in your-
+
+[02:44:27] Bob Lazar:  
+And what did you look up to find this?
 
 [02:44:29] Caller 6 (Ken):  
 Under physics, 1976.
