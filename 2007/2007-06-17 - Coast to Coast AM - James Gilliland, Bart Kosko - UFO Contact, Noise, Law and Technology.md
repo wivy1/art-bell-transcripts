@@ -1321,10 +1321,10 @@ Ross in Toronto, Canada, you're on with Dr. Kosko. Hi.
 Hi. Good morning, gentlemen. Well, to digress for a moment, based on the last caller's comments, check out the CompuWest September 1982 and Harold Weinberg, W-E-I-N-B-E-R-G, of Simon Fraser's Neurobiomagnetism Lab, who developed the first ever contract for a psychoactivated interface, and that based on some work that I sent him at the turn of the '80s from Dr. Donald York at the University of Missouri Medical Center, who was at that time and in my communications with him developing a technology to actually depict dream states. But I won't get into that at this particular point. I wanted to ask your guest, guest Art, what kind of patent are we talking about if we're developing, let's say, a new health occupations nomenclature that would revamp medicine and wanting to place new names for whatever reason someone would want to do that and however it might be challenged and why do it? But let's say we're going to do that. What kind of patent are we talking about in connection with that kind of development?
 
 [02:23:14] Bart Kosko:  
-You know, I have to answer that. I didn't hear all the call. I think there was a fade out on that. All righty.
+You know, I have to answer that. I didn't hear all the call. I think there was a fade-out on that.
 
 [02:23:18] Caller 6 (Ross):  
-The concern is what kind of patent classification would exist for a patent that would develop a new health occupations classification for, let's say, the whole of medicine. So retooling all the current existing terminology for the occupations.
+All righty. The concern is what kind of patent classification would exist for a patent that would develop a new health occupations classification for, let's say, the whole of medicine. So retooling all the current existing terminology for the occupations.
 
 [02:23:37] Bart Kosko:  
 You know, I think they would call that vague and indefinite in the patent office. But if you did have a new health system, you could get what's called a method patent, which is the same legal reasoning that led to software patents. That is, you're telling the world how to achieve something by through taking a sequence of steps. In the case of software, by telling the computer to take a sequence of steps, and there are many method patents. You could patent your own way of doing CPR, for example. It may well be such a patent. I don't know.

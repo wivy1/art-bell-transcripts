@@ -501,28 +501,46 @@ Yeah, where are you?
 This is Adam from Decatur, Illinois.
 
 [00:23:56] Art Bell:  
-And why in God's name are you calling, J.C.?
+And why in God's name are you calling J.C.?
 
 [00:23:58] Caller 1 (Adam):  
 Well, I wanted to tell him I really appreciate him coming on the air, and I enjoy a good laugh every once in a while. And I was wanting to ask him.
 
 [00:24:08] J.C. Webster III:  
-A good laugh. What are you? Are you laughing at the new revelation? You laugh at God? Listen to me, you degenerate!
+A good laugh? What are you-
 
-[00:24:14] Caller 1 (Adam):  
-I was laughing. I was laughing at the whole thing, and I wanted to know if you came on the air for an interview or a comedy.
+[00:24:10] Caller 1 (Adam):  
+I was-
+
+[00:24:10] J.C. Webster III:  
+Are you laughing at the new revelation? You laugh at God? Listen to me, you degenerate! You have no right to laugh at God!
+
+[00:24:16] Caller 1 (Adam):  
+I was laughing at- I was laughing at the whole thing, and I wanted to know if you came on the air for an interview or a comedy.
 
 [00:24:22] Art Bell:  
-Yeah, has it occurred to you, J.C., that some people just think this is funny? They think you're a total put on. Maybe are.
+Yeah, has it occurred to you,
+
+[00:24:23] J.C. Webster III:  
+You-
+
+[00:24:23] Art Bell:  
+J.C., that some people just think this is funny? They think you're a total put-on. Maybe you are.
 
 [00:24:28] J.C. Webster III:  
-No, no, because they don't want to believe in the truth and the light and the love of the Lord. I'm bringing love. I'm bringing salvation.
+No, no, because they don't want to believe in the truth and the light and the love of the Lord. I'm bringing love. I'm bringing salvation forward!
 
 [00:24:35] Art Bell:  
 Then why do you scream? Then why scream?
 
 [00:24:37] J.C. Webster III:  
-Why scream? Because you have to scream in order to get people to listen. Sometimes you got to break a few eggs to make an omelet. And that's another thing I want to talk about is the food porn.
+Why scream?
+
+[00:24:38] Art Bell:  
+Yes.
+
+[00:24:38] J.C. Webster III:  
+Because you have to scream in order to get people to listen. Sometimes you got to break a few eggs to make an omelet. And that's another thing I want to talk about is the food porn.
 
 [00:24:47] Art Bell:  
 Food porn.
