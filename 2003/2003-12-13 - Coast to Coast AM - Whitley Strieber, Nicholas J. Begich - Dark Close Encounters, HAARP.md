@@ -1730,16 +1730,34 @@ Okay, west of the Rockies. You're on the air with Dr. Begich.
 Hi, Art, and to your guest too. This is Colin Green from Visalia, California.
 
 [02:47:43] Art Bell:  
-Okay, well I can't let you use your last name on the air. So what's your first name? Colin. Colin is calling. Yes. Okay, Colin. Rock and roll.
+Okay, well I can't let you use your last name on the air.
+
+[02:47:46] Caller 10 (Colin):  
+Sorry.
+
+[02:47:46] Art Bell:  
+So what's your first name?
+
+[02:47:48] Caller 10 (Colin):  
+Colin.
+
+[02:47:48] Art Bell:  
+Colin is calling.
+
+[02:47:49] Caller 10 (Colin):  
+Yeah.
+
+[02:47:49] Art Bell:  
+Yes. Okay, Colin. Rock and roll.
 
 [02:47:51] Caller 10 (Colin):  
-Say hi to my mom too. She'd appreciate it.
+And I'd like to say hi to my mom too. She'd appreciate it.
 
 [02:47:52] Art Bell:  
 Hey, mom. All right, Colin. To the question.
 
 [02:47:54] Caller 10 (Colin):  
-There's a okay out here in Visalia area. My wife and I have always packed a couple months until other people have seen something like a shooting star going either northerly or westerly, and it's like a yellow or green colored, yellow and green colored light.
+Okay. There's a- okay, out here in Visalia area, my wife and I have over this past couple months and several other people have seen something like a shooting star going either northerly or westerly, and it's like a yellow or green colored, yellow and green colored light.
 
 [02:48:09] Art Bell:  
 Oh yes,

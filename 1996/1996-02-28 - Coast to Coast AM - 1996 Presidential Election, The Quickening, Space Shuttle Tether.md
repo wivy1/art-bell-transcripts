@@ -2937,16 +2937,22 @@ All right, there you are. Nor can I explain my CIA involvement. Nor can I explai
 Yes, Mister Bell, calling from South Dakota. How are you this morning?
 
 [02:46:14] Art Bell:  
-I'm very well. Welcome. Where in South Dakota, Pratel, would you be?
+I'm very well. Welcome. Where in South Dakota, pray tell, would you be?
 
 [02:46:18] Caller 42:  
-Beautiful downtown Black Hills. Black Hills. Yeah, you know Mount Rushmore and all the national shrine and all that.
+Beautiful downtown Black Hills.
+
+[02:46:21] Art Bell:  
+Black Hills, South Dakota?
+
+[02:46:22] Caller 42:  
+Yeah, you know Mount Rushmore and all the national shrine and all that.
 
 [02:46:23] Art Bell:  
-Oh yes, indeed, and place of recent voting for Bob Dole. Unfortunately.
+Oh yes, indeed, and place of recent voting for Bob Dole.
 
-[02:46:29] Caller 42:  
-At any rate, did you get a good answer on the boys that flew down in the Cuban got shot down and the legalities of their flight plan?
+[02:46:28] Caller 42:  
+Unfortunately. At any rate, did you get a good answer on the boys that flew down in the Cuban got shot down and the legalities of their flight plan?
 
 [02:46:37] Art Bell:  
 Well, I think I know. They filed a flight plan for elsewhere, and then flew down to below the twenty-fourth parallel, but still apparently outside of the 12-mile claimed limit of Cuba, right?

@@ -1382,22 +1382,28 @@ That's so when Bill speaks, you can't see her Adam's apple move. Anyway, I'll le
 [01:22:53] Art Bell:  
 All right. Thank you. Goodbye. Ha ha ha ha ha ha. Why she wears a high-neck something? So when Bill speaks, you can't- you can't see her Adam's apple move. Ha ha ha ha. Ah, that actually wasn't bad.
 
-West of the Rockies, you're on the air. Ah,
+West of the Rockies, you're on the air.
 
 [01:23:13] Caller 20 (Rob):  
-Hi, Art.
+Ah, hi, Art.
 
 [01:23:14] Art Bell:  
-Hello. Rob. Rob.
+Hello.
 
 [01:23:15] Caller 20 (Rob):  
-I'm on Highway 80 out of Sacramento.
+This is Rob. I'm on Highway 80 out of Sacramento.
 
 [01:23:18] Art Bell:  
 Hi, Rob.
 
 [01:23:19] Caller 20 (Rob):  
-Hey, this cigarette, tobacco stuff. Yeah. What are they going to do next? How about saturated fat? Isn't that pretty bad for you?
+Hey, this cigarette, tobacco stuff?
+
+[01:23:22] Art Bell:  
+Yeah.
+
+[01:23:24] Caller 20 (Rob):  
+What are they going to do next? How about saturated fat? Isn't that pretty bad for you?
 
 [01:23:28] Art Bell:  
 Terrible.
