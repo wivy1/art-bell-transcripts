@@ -1962,25 +1962,31 @@ Hi. Good morning. This is Dave. I'm calling from San Jose.
 Yes.
 
 [02:41:36] Caller 8 (Dave):  
-I found you an article from the U.S. What the heck, USA Today, about Cohen established a new military command Thursday. Did you get a chance to read that?
+I faxed you an article from the U.S. What the heck, USA Today, about Cohen established a new military command Thursday. Did you get a chance to read that?
 
 [02:41:46] Art Bell:  
 No, not yet.
 
 [02:41:47] Caller 8 (Dave):  
-Okay. Well, what happened? And the other callers were talking about martial. Secretary William Cohen established a new military command in Norfolk, Virginia.
+Okay. Well, what happened? And the other callers were talking about martial law. Defense Secretary William Cohen, he established a new military command in Norfolk, Virginia. Now this-
 
 [02:41:57] Art Bell:  
-Now, wait a minute. I'm sorry, I did see that.
+Wait a minute. I'm sorry, I did see that.
 
 [02:41:59] Caller 8 (Dave):  
-Yeah, it's really interesting because one of the quotes here, as it reads, brushing aside concerns about federal troops operating at home, he says, and I quote, "The American people should not be concerned about it. They should welcome it." Well, I don't know, you know, and I don't know what's coming down the road. But when you start seeing these types of movements, does it kind of make your eyebrow raise, or is it just me?
+Yeah, it's really interesting because one of the quotes here, as it reads, brushing aside concerns about federal troops operating at home, he says, and I quote, "The American people should not be concerned about it. They should welcome it." Well, I don't know, you know, and I don't know what's coming down the road. But when you start seeing these types of movements,
+
+[02:42:18] Art Bell:  
+I know.
+
+[02:42:19] Caller 8 (Dave):  
+Does it kind of make your eyebrow raise, or is it just me?
 
 [02:42:23] Art Bell:  
 No, it's not just you.
 
 [02:42:25] Caller 8 (Dave):  
-Huh.
+Uh-huh.
 
 [02:42:26] Art Bell:  
 We all feel that way, and I am concerned about it. We all should be concerned about it. Our troops are to protect our country, not so much from its own citizens as other nations that would do us harm. And so when you start to see them in our own streets, I think your eyebrow ought to raise. East of the Rockies, you're on the air with Stan and Holly. Hi.

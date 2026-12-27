@@ -2807,10 +2807,16 @@ Okay, Wildcard Line, you're on the air. Good morning. Where are you, please?
 Oh, I'm in Tucson, Arizona.
 
 [03:05:42] Art Bell:  
-Tucson. All right. Yes. Stay close to your phone and ask whatever you would like.
+Tucson. All right.
+
+[03:05:44] Caller 6:  
+Yes.
+
+[03:05:44] Art Bell:  
+Stay close to your phone and ask whatever you would like.
 
 [03:05:46] Caller 6:  
-Yes, I don't want to discount any of the OBE or religious aspects of the NDEs, but I'm still very dubious to the idea that they relate to a consciousness that exists several days or more person dies, I mean, because isn't it very possible that some cognitive activity still exists in the brain? You know, even hours after death, that couldn't be detected.
+Yes, I don't want to discount any of the OBE or religious aspects of the NDEs, but I'm still very dubious to the idea that they relate to a consciousness that exists several days or more after a person dies. I mean, because isn't it very possible that some cognitive activity still exists in the brain? You know, even hours after death, that couldn't be detected.
 
 [03:06:10] Art Bell:  
 I think so. I think so. But that's me. I've had my OBE, so I'm a believer. I haven't had an NDE, so I don't know what happens after you die. I have hopes and wishes, but I sure as hell don't know.

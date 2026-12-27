@@ -432,13 +432,31 @@ They tried to anyway.
 Mm-hmm.
 
 [00:59:38] Art Bell:  
-And I have great compassion for those with AIDS. But I would have liked, you know, it's kind of like they gave us the story and they said, "Well, here's what we've done. Yes, there may be repercussions for mankind should a disease be transferred, but we think the risk is minimal." Well, I wish somebody had asked me before they did it.
+And I have great compassion for those with AIDS. But I would have liked, you know, it's kind of like they gave us the story and they said, "Well, here's what we've done. Yes, there may be repercussions for mankind should a disease-"
 
-[00:59:57] Bob Luca:  
-Exactly. In the long run, we all pay for it one way or another.
+[00:59:50] Bob Luca:  
+Right.
+
+[00:59:51] Art Bell:  
+"be transferred,"
+
+[00:59:52] Betty Andreasson Luca:  
+Mm.
+
+[00:59:52] Art Bell:  
+"but we think the risk is minimal." Well, I wish somebody had asked me before they did it.
+
+[00:59:57] Betty Andreasson Luca:  
+Right. Exactly.
+
+[00:59:58] Bob Luca:  
+In the long run, we all pay for it one way or another.
 
 [01:00:02] Art Bell:  
 Well, that's right. And there's another concern I've got. There's something going on in this world now. Summing it briefly, that I call the quickening. And you heard the earthquake report I just read.
+
+[01:00:13] Bob Luca:  
+Right.
 
 [01:00:13] Betty Andreasson Luca:  
 Yes.

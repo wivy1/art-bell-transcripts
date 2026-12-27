@@ -994,7 +994,13 @@ I, I, even though it wasn't interactive communication, I felt the same way about
 Oh, I see.
 
 [01:36:34] Edward A. Dames:  
-Even though it wasn't the Spiricom, where you have interactive communication and a dialogue going on, which wasn't the case with the child's voice, which was totally spontaneous and apparently random. I felt, you know, I felt subjectively that that sounded like a living voice, a living entity.
+Even though it wasn't the Spiricom, where you have interactive communication
+
+[01:36:38] Art Bell:  
+Right.
+
+[01:36:39] Edward A. Dames:  
+And a dialogue going on, which wasn't the case with the child's voice, which was totally spontaneous and apparently random. I felt, you know, I felt subjectively that that sounded like a living voice, a living entity.
 
 [01:36:54] Art Bell:  
 It sure did.
