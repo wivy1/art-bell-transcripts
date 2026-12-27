@@ -846,7 +846,7 @@ Oh yeah, I know.
 It's very-
 
 [00:45:07] Caller 7 (Bert):  
-Twenty million.
+20 million.
 
 [00:45:07] Art Bell:  
 Very tempting. All right, sir, thank you very, very much for the call. And here's another one that I really like. I should have used that as one of my tunes. Maybe some night we'll do that. That'd be a lot of fun, wouldn't it? All right, we'll be right back.

@@ -1535,7 +1535,7 @@ You're reading the wrong part of the environmental impact statement. Go to the e
 Doctor, on that-
 
 [02:01:03] Michio Kaku:  
-Up to a million.
+Up to 1 million.
 
 [02:01:04] Art Bell:  
 On that cheery note, that's it. We're out of time. Show's over. We've done it. You've done it again. Another wonderful show. Doctor, thank you.

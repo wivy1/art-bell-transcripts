@@ -896,7 +896,7 @@ Yeah, which one?
 The Fed.
 
 [00:56:57] Andrew Gause:  
-There are twelve.
+There are 12.
 
 [00:56:59] Caller 5:  
 Okay, let's talk about the Federal Reserve of New York.

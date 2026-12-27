@@ -326,13 +326,13 @@ Or was it something that was on somebody's foot and fell off? I know I discussed
 Well, you've had probably more experience with physical evidence than almost any other investigator, save perhaps Crop Circle Investigate. So of those items that you have removed from people, how many? What percentage of those? Only ten. But what percentage are anomalous today?
 
 [00:28:41] Roger Leir:  
-Well, the total number of the surgeries was ten to date, and the number of objects was eleven.
+Well, the total number of the surgeries was 10 to date, and the number of objects was 11.
 
 [00:28:48] Art Bell:  
-Eleven.
+11.
 
 [00:28:48] Roger Leir:  
-One of these objects turned out to be a very expensive piece of glass, not expensive from the manufacturing standpoint, from the standpoint of the research to find out exactly what it was. What it was, you know. So, but the other ten have all had anomalous things, both metallurgically and biologically. The two most outstanding things are three. One is when you examine the individual prior to the time that they're removed, you found that these objects are emitting electromagnetic field of about six milligauss. Now that, as you know, Art, that's a pretty strong field.
+One of these objects turned out to be a very expensive piece of glass, not expensive from the manufacturing standpoint, from the standpoint of the research to find out exactly what it was. What it was, you know. So, but the other 10 have all had anomalous things, both metallurgically and biologically. The two most outstanding things are three. One is when you examine the individual prior to the time that they're removed, you found that these objects are emitting electromagnetic field of about six milligauss. Now that, as you know, Art, that's a pretty strong field.
 
 [00:29:25] Art Bell:  
 It certainly is.

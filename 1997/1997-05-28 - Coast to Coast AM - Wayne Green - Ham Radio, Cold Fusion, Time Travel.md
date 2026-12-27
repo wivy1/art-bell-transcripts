@@ -14,10 +14,10 @@ Well, good morning, Art.
 Good morning.
 
 [00:02:59] Wayne Green:  
-That's a thousand editorials.
+That's 1,000 editorials.
 
 [00:03:01] Art Bell:  
-A thousand editorials. Yeah. Thousand editorials. Having just done even the third of the things that I read on this list, you should be at least as rich as Bill Gates.
+1,000 editorials. Yeah. 1,000 editorials. Having just done even the third of the things that I read on this list, you should be at least as rich as Bill Gates.
 
 [00:03:17] Wayne Green:  
 Well, I have never had any interest in money. It's always kind of come by accident and surprised me. And I've never done any of these things with the purpose of making money. I've done things because I look around, somebody ought to do that, and I give up and I say, "Okay, I'll do it."

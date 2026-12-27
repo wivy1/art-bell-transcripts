@@ -1286,7 +1286,7 @@ Well, well. Also, during their transport, they would have made. Had they been tr
 All right. Well, I remember, as most of you must, the Ten Commandments, where gazillions of slaves were being whipped and these giant stones were being moved with rollers and all the rest of it. You don't think that's the way it happened, Boris?
 
 [02:08:25] Boris Said:  
-I have an apartment in Egypt with a view of the pyramid, and I had nine wonderful, industrious Egyptian workers in that five-room apartment one day working. And I tell you categorically that if there'd been ten, it would have been a catastrophe. The thought of thousands of people hooked to one block, all pulling at the same time, it just didn't happen.
+I have an apartment in Egypt with a view of the pyramid, and I had nine wonderful, industrious Egyptian workers in that five-room apartment one day working. And I tell you categorically that if there'd been 10, it would have been a catastrophe. The thought of thousands of people hooked to one block, all pulling at the same time, it just didn't happen.
 
 [02:08:48] Art Bell:  
 And then even if you could imagine that occurring, and I remember in the Ten Commandments, slaves getting rolled under the stones and all the rest of it. But then once they got it there, they never did bother to quite show us how they got it up there.

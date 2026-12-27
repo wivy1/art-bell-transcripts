@@ -815,7 +815,7 @@ Now I recall also that you said that you expected a strong possibility you would
 That's right. That's right. The moment in the operation when the there's an array of 100 pins essentially which make a hardwire connection to the nerve fibres, and the moment before that was fired in, the surgeon checked with me, "Okay, you ready for this?" And it's one of those moments in your life that you know I was there. Okay, I'd built up for this for several years, but he's about to fire it in, and you think, "Well, this is it."
 
 [00:56:13] Art Bell:  
-When you say fire it in, what do you mean? A hundred connections? How do you fire a hundred connections at once?
+When you say fire it in, what do you mean? 100 connections? How do you fire 100 connections at once?
 
 [00:56:19] Kevin Warwick:  
 Well, it's on a little array. It's on a like a hairbrush, but much, much smaller, obviously. And the whole array is fired in one go with a very a sort of miniature pneumatic drill.

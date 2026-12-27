@@ -1598,7 +1598,7 @@ Well, absolutely. Were the cars on the opposite side coming towards you? Stop to
 There were no cars on the other side at all.
 
 [01:48:38] Budd Hopkins:  
-But thirty on your side, which is.
+But 30 on your side, which is.
 
 [01:48:40] Caller 15:  
 Yeah, it was like a city block backed up behind me. But nothing coming towards you. Pardon? And

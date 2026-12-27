@@ -86,7 +86,7 @@ You know, you was talking about the foals. I mean, that's in my neck of the wood
 Good Lord, good Lord, 300.
 
 [00:29:15] Caller 1 (Wade):  
-Yeah, three hundred twenty-four. The farmers-it's this-is the prized thoroughbred horses that are being lost. These are not your regular run-of-the-mill horses. These are thoroughbred racing horses, and you know we had the horse that won the Kentucky Derby, and the only horse from Kentucky that was in the race, Monarchos, is the one that won. So go Kentucky. But yeah, they've lost over three hundred twenty-four. Everybody's getting spooked. Some people have actually started leaving. They're actually really scared because these are, you know, prized, you know, highly insured, highly valued horses that are people.
+Yeah, 324. The farmers-it's this-is the prized thoroughbred horses that are being lost. These are not your regular run-of-the-mill horses. These are thoroughbred racing horses, and you know we had the horse that won the Kentucky Derby, and the only horse from Kentucky that was in the race, Monarchos, is the one that won. So go Kentucky. But yeah, they've lost over 324. Everybody's getting spooked. Some people have actually started leaving. They're actually really scared because these are, you know, prized, you know, highly insured, highly valued horses that are people.
 
 [00:29:46] Art Bell:  
 You bet.

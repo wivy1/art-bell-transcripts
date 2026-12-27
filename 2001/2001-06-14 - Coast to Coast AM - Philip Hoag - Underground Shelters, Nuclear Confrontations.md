@@ -611,7 +611,7 @@ Yeah, I saw the there were
 Talk about-
 
 [00:46:57] Philip Hoag:  
-Over seventeen drownings.
+Over 17 drownings.
 
 [00:46:59] Art Bell:  
 Talk about an underreported national story. They weren't ready for this at all. Usually, when we have a hurricane, Philip, you know, CNN will dispatch people to go stand in the eye and hang on a pole so we can watch them trying to get blown away, and they'll talk about it approaching and showing. They'll show pictures of people boarding up, you know, nailing boards on, and all the rest of it, and or sandbagging, getting ready for flooding. You know the usual that you see, right? But not with this storm. This storm began to happen as it was forecast.

@@ -1688,7 +1688,7 @@ And who would decide who went? Who should go?
 I think that you pose that question. I think it would generate some interesting discussion.
 
 [02:38:09] Art Bell:  
-Ah, it would indeed. A hundred members of humanity.
+Ah, it would indeed. 100 members of humanity.
 
 [02:38:14] Caller 13:  
 And what you know? What kind of materials? What kind of technologies should they bring? I mean, what represents humanity?
