@@ -249,7 +249,7 @@ George Noory did an interview with David Anderson, the director of SETI@home, an
 BOINC.
 
 [00:32:58] Caller 5 (TABwebmaster):  
-That's like the second generation. It's going to be the backbone for SETI at home and other distributed computing projects.
+That's like the second generation. It's going to be the backbone for SETI@home and other distributed computing projects.
 
 [00:33:03] Art Bell:  
 Another SETI project.
