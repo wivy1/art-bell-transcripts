@@ -11,7 +11,13 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Good morning, Art. [unclear] guess it's not morning out there yet. Good to be with you.
 
 [00:07:14] Art Bell:  
-Not quite. That's right. It certainly is there though. At about two fifteen or something. Right. When we last had you on, and I guess I should state at the beginning of the program, that you were examining the materials of Richard Hoagland, and I think you mentioned you were about halfway through them or something.
+Not quite. That's right. It certainly is there though. At about two fifteen or something, huh?
+
+[00:07:20] Edgar Mitchell:  
+Right.
+
+[00:07:22] Art Bell:  
+When we last had you on, and I guess I should state at the beginning of the program, that you were examining the materials of Richard Hoagland, and I think you mentioned you were about halfway through them or something.
 
 [00:07:34] Edgar Mitchell:  
 Mm-hmm.
@@ -689,7 +695,7 @@ Well, there's some of those, but
 Yeah, there's some of those. That's right, but not a 10-mile crop circle, for example, in Stonehenge, made up of 191 circles that formed in 15 minutes.
 
 [00:59:23] Edgar Mitchell:  
-Yeah, there's been some interesting stuff taking place there, and I don't really have some good answers, but I get I get become amused and tickled at it. There's something going on here that needs a little more investigation. I agree.
+Yeah, there's been some interesting stuff taking place there, and I don't really have some good answers, but I become amused and tickled at it. There's something going on here that needs a little more investigation. I agree.
 
 [00:59:36] Art Bell:  
 Do you think the United States is covertly experimenting with microwave technology from space?
@@ -1070,22 +1076,46 @@ Don't tell me about what's been analyzed, friend. We've been there, we've done i
 Been there, done that.
 
 [01:27:54] Caller 1:  
-One of the photos, AS sixteen one hundred seven seventeen four four six, which of course is referenced differently now in the archives. If one individually was to go find them, it's a bit more of a task. I guess I usually start here with people something visual. One of the rocks in the photo has a capital C stamped on it. Essentially, it's a slap rock, which is a rock used in stage propping. Having an idea what you're talking about, but that's not
+One of the photos, AS sixteen one hundred seven seventeen four four six, which of course is referenced differently now in the archives. If one individually was to go find them, it's a bit more of a task. I guess I usually start here with people something visual. One of the rocks in the photo has a capital C stamped on it. Essentially, it's a slap rock, which is a rock used in stage propping.
 
-[01:28:21] Edgar Mitchell:  
-True. Go ahead. I'm sorry, friend. You're just getting bad information, and you need to go look at some decent information.
+[01:28:18] Edgar Mitchell:  
+Haven't any idea what you're talking about, but that's not true. Go ahead. I'm sorry, friend. You're just getting bad information, and you need to go look at some decent information.
 
 [01:28:28] Art Bell:  
-Have you encountered Doctor? A lot of people like that call me. Yeah, people say you were never there. Part of it, you were actors. You were all on a sound stage. Yeah,
+Have you encountered, Doctor, a lot of people like that call me?
+
+[01:28:32] Edgar Mitchell:  
+Yeah. And-
+
+[01:28:32] Art Bell:  
+People say you were never there. Part of it, you-
+
+[01:28:34] Edgar Mitchell:  
+Right.
+
+[01:28:34] Art Bell:  
+You were actors. You were all on a sound stage.
 
 [01:28:37] Edgar Mitchell:  
-I get. I'm sorry, I get a little bit irritated after.
+Yeah. I get- I'm sorry, I get a little bit irritated after 25 years.
 
 [01:28:39] Art Bell:  
-Oh, I can understand. I can understand. Gee, after all those missions. Of course, there are. You know, there's a flatterist society out there too.
+Oh, I can understand. I can understand. Gee, after all those missions. Of course, there are, you know-
+
+[01:28:46] Edgar Mitchell:  
+You know, if-
+
+[01:28:47] Art Bell:  
+There's a Flat Earth Society out there too.
 
 [01:28:49] Edgar Mitchell:  
-I know they've been strangely quiet for the last few years. They were pretty vocal here 25 years ago, but we've finally either died off or quit talking. You have to assume that all the scientists, all the government, everybody had a giant conspiracy to buy into that, and that the conspiracy theorists are all around this. But that doesn't happen to be a valid.
+I know they've been strangely quiet for the last few years. They were pretty vocal here 25 years ago, but we've- they finally either died off or quit talking.
+
+[01:28:57] Art Bell:  
+Mm-hmm.
+
+[01:28:58] Edgar Mitchell:  
+You have to assume that all the scientists, all the government, everybody had a giant conspiracy to buy into that, and that the conspiracy theorists are all around us. But that doesn't happen to be a valid.
 
 [01:29:10] Art Bell:  
 There was that movie too.
@@ -1421,7 +1451,19 @@ Calling from Idaho Falls, Idaho.
 All right.
 
 [01:50:32] Caller 6 (Matt):  
-And I talked to you last time, Doctor Mitchell, when you were on our show. Oh, no kidding. I'm the one that had the aha experience on the shore of Jackson Lake, where you were talking about the synchronicity of the whole thought processes in the universe type thing. And would it be fair to say that you could consider just the universe as a whole as one sentient being?
+And I talked to you last time, Doctor Mitchell, when you were on Art's show.
+
+[01:50:35] Edgar Mitchell:  
+Oh.
+
+[01:50:35] Art Bell:  
+Oh, no kidding.
+
+[01:50:36] Edgar Mitchell:  
+Okay.
+
+[01:50:36] Caller 6 (Matt):  
+I'm the one that had the aha experience on the shore of Jackson Lake, where you were talking about the synchronicity of the whole thought processes in the universe type thing. And would it be fair to say that you could consider just the universe as a whole as one sentient being?
 
 [01:50:58] Edgar Mitchell:  
 Well, one can think of it that way in a metaphysical or metaphorical sense. I like to try to be more specific because that's what our science is about-is specificity. And but we sometimes we have to use generalizations and metaphors to express the idea.
@@ -1478,13 +1520,13 @@ Out of my files.
 Well, you've got good files, Doctor. First-time caller line. You're on the air with Doctor Edgar Mitchell.
 
 [01:53:59] Caller 8 (Greg):  
-Yeah, Dr. Dr. Mitchell, Greg from Kansas City, Missouri.
+Yeah, Dr. Mitchell, Greg from Kansas City, Missouri.
 
 [01:54:02] Edgar Mitchell:  
 Yep.
 
 [01:54:02] Caller 8 (Greg):  
-Earlier, when you were on an art show several months ago, you made a comment that you didn't think we were ready to try to go back to the moon again or to go to Mars. And my concern with your response was that even though we have problems now here on Earth, we can't stop exploring because that's the nature of humanity. And the artist can't stop painting, and the musician can't stop composing music because there's problems here on Earth. Your comments, please.
+Earlier, when you were on an Art show several months ago, you made a comment that you didn't think we were ready to try to go back to the moon again or to go to Mars. And my concern with your response was that even though we have problems now here on Earth, we can't stop exploring because that's the nature of humanity. And the artist can't stop painting, and the musician can't stop composing music because there's problems here on Earth. Your comments, please.
 
 [01:54:38] Edgar Mitchell:  
 Yeah, I think we're probably talking about scale size. When I said that, I was talking about the next 5, 10, 15 years-certainly in the next, in this coming century, which I consider peanuts as far as scale size is concerned-I'm sure we will. It's just a matter of the issues confronting us right at this very moment that are seem to be demanding the political and economic will of civilization just to stay alive.
@@ -1868,22 +1910,22 @@ It may not be true. All right, doctor, hold on. We're at the bottom of the hour.
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:18:02] Art Bell:  
-It is, and my guest is Apollo 14 astronaut Dr. Edgar Mitchell. You can see him later tonight on Sightings. All right, back now to Dr. Edgar Mitchell, and one more time, the good doctor is willing to personally autograph and dedicate a book to you. His book, Way of the Explorer, is $35, and actually, I think it is, Doctor. It is available in stores, isn't it? Yeah,
+It is, and my guest is Apollo 14 astronaut Dr. Edgar Mitchell. You can see him later tonight on Sightings. All right, back now to Dr. Edgar Mitchell, and one more time, the good doctor is willing to personally autograph and dedicate a book to you. His book, Way of the Explorer, is $35, and actually, I think it is, Doctor. It is available in stores, isn't it?
 
 [02:18:33] Edgar Mitchell:  
-It's available in stores, Doctor.
+Yeah, it's available in stores, Art.
 
 [02:18:34] Art Bell:  
-But not with your
+But not with your-
 
 [02:18:36] Edgar Mitchell:  
 Not with a signature, unless I just happen to be there.
 
 [02:18:39] Art Bell:  
-Unless you happen to be there. Well, an unlikely event at best. Unlikely
+Unless you happen to be there. Well, an unlikely event at best.
 
 [02:18:42] Edgar Mitchell:  
-Event, right?
+Unlikely event is right.
 
 [02:18:43] Art Bell:  
 So here's how they do it. They all of you send $35 to Dr. Edgar Mitchell, post office box five four zero zero three seven. That's five four zero zero three seven Lake Worth, two words, Lake Worth, Florida. A zip code three three four five four dash zero zero three seven. And I would imagine, doctor, some people probably supply you with entire paragraphs to write, don't they?
@@ -2753,34 +2795,52 @@ All right, thanks.
 Thank you. I don't know. I'm looking at the election in much the same way. You know what? I don't even want to talk about that right now. I'll tell give you a little secret here. You know when I was 12, 13 years old, and I was just beginning to get into ham radio. I used to go down to the local radio station. It was a rock and roll station then, and I would hang around. That's how I got into radio. I had the private love of ham radio, which I was just exploring extensively, and with what spare time and during the summer, I would go down and hang around a radio station. It was my life's dream to work in a radio station, and I had befriended a disc jockey who would take me in, and I would split my time between sitting and watching him on the air, and he'd let me do that, and spending time with the engineer, the chief engineer of that radio station. And it was a relatively small station, but to me, it was as big as they come. And then it was my life's dream, and frankly, always has been, to be on the radio. And I say this at a time when this program, my program, is about to hit 300 affiliates. We're getting close, very close. We're about to hit 300 affiliates. That means 300 radio stations out there, and it's beyond. It's even a little beyond my wildest dream to have done such a thing. Can you imagine that? 300 radio stations. I can barely imagine it myself, and so it's a big thank you to all of you. And that's coming up pretty soon now. 300 radio stations. I'm better off not thinking about it, and when we hit it, I'm going to be very nervous for a while. So bear with me. It still keeps coming after all of these years. After all of these years, I still get nervous when I begin begin considering the size of what this is, most times I don't. But when we hit these milestones, in the hundreds, I think about it suddenly for a while. And so it's kind of nice occasionally to have your dreams come true for whatever period of time. East of the Rockies, you're on the air. Hi.
 
 [03:09:20] Caller 27 (Andrew):  
-Yeah, hi. I'm listening to KSD in St. Louis. Name is Andrew.
+Yeah, hi, Art. I listen to KSD in St. Louis. Name is Andrew.
 
 [03:09:24] Art Bell:  
-Yes, sir. And
+Yes, sir.
 
 [03:09:24] Caller 27 (Andrew):  
-I enjoy your show, and I got two quick comments to make. And me, me when I go to India to McDonald's, I have to order a Big Mac.
+And I enjoy your show, and I got two quick comments to make. And me, me when I go to India to McDonald's, I have to order a Big Mac.
 
 [03:09:32] Art Bell:  
-McSheep. Okay.
+McSheep.
+
+[03:09:33] Caller 27 (Andrew):  
+Okay.
+
+[03:09:34] Art Bell:  
+That's right.
 
 [03:09:34] Caller 27 (Andrew):  
-That's right. And also during the president vice presidential debate, what's the name? Gore let something slip about the gold standard.
+And also during the president- vice presidential debates, what's his name? Gore let something slip about the gold standard.
 
 [03:09:44] Art Bell:  
 Ah, yes.
 
 [03:09:44] Caller 27 (Andrew):  
-And back in '62, if Dole was senator, they claimed that we temporarily were on the gold standard. Then Kennedy was assassinated; we quietly went off the gold standard again. There
+And back in '62, if Dole was senator, they claimed that we temporarily were on the gold standard. Then Kennedy was assassinated; we quietly went off the gold standard again.
+
+[03:09:54] Art Bell:  
+Mm-hmm.
+
+[03:09:55] Caller 27 (Andrew):  
+Well, I think you-
 
 [03:09:55] Art Bell:  
-Are there are a lot of people who thought that that was the reason for the assassination that he was preparing to take us back to it.
+There are, there are a lot of people who thought that that was the reason for the assassination that he was preparing to take us back to it.
 
 [03:10:03] Caller 27 (Andrew):  
-And according to, we did go back to it temporarily, and then went right back off it after his death. Now Dole was senator at that time. Now Gore is complimenting him for taking us off the gold standard. He was going, you know, we have to. So I think that the cat slipped out of the bag. He's on the inner circle and he's been privy to information, and he let slip out what he knew.
+And according to, we did go back to it temporarily, and then went right back off it after his death. Now Dole was senator at that time. Now Gore is complimenting him for taking us off the gold standard. He was going, you know, we have to.
+
+[03:10:14] Art Bell:  
+Mm-hmm.
+
+[03:10:15] Caller 27 (Andrew):  
+So I think he let the cat slip out of the bag. He's on the inner circle and he's been privy to information, and he let slip out what he knew.
 
 [03:10:21] Art Bell:  
-I think that was all in all an extremely sad debate. Very sad. In fact, I'm unwilling to be drawn into talking about it and depressing myself in the last few minutes. Not going to do it. Don't miss tomorrow night's program, Ed Dames, and I. I'm particularly interested. I did not get the details, but he absolutely lit my fire. He said he had targeted the quickening, and so I. I don't have information that you don't have regarding that right now, and I'm not altogether comfortable with what he's going to say. But tomorrow night, Ed Dames here, first-time caller line. You're on the air. Hi.
+Mm-hmm. I think that was all in all an extremely sad debate. Very sad. In fact, I'm unwilling to be drawn into talking about it and depressing myself in the last few minutes. Not going to do it. Don't miss tomorrow night's program, Ed Dames, and I. I'm particularly interested. I did not get the details, but he absolutely lit my fire. He said he had targeted the quickening, and so I. I don't have information that you don't have regarding that right now, and I'm not altogether comfortable with what he's going to say. But tomorrow night, Ed Dames here, first-time caller line. You're on the air. Hi.
 
 [03:11:07] Caller 28 (George):  
 Hi. Good morning, Art. This is George in San Francisco.
