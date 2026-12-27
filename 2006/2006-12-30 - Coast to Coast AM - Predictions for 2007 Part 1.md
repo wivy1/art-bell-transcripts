@@ -187,13 +187,19 @@ I don't know. I just heard on the radio. I mean, on TV. When millions of Mexican
 Oh, that is true. That that certainly is true. But they immigrate not legally. Now that's something else altogether. My wife is a legal immigrant. There's a big difference. Now to become a citizen, that's about a 5-year project.
 
 [00:27:29] Caller 6 (David):  
-Yeah, that's unfortunate. Actually, the way it's going right now, we're really making a big big mistake because we have a country by the millions coming into our country, and they don't even know what this country is about. Just as a joke, with me and my friend, we went out with a picture, color photograph of President George W. Bush, and we found some Mexicans that actually spoke English, and we showed a picture, and out of fifty, we couldn't find one Mexican who knew who that person was. It was a picture of the President of the United States, and we said next time we're going to videotape it and we're going to send it into a TV show. It's hilarious, but
+Yeah, that's unfortunate. Actually, the way it's going right now, we're really making a big big mistake because we have a country by the millions coming into our country, and they don't even know what this country is about. Just as a joke, with me and my friend, we went out with a picture, color photograph of President George W. Bush, and we found some Mexicans that actually spoke English, and we showed a picture, and out of fifty, we couldn't find one Mexican who knew who that person was. It was a picture of the President of the United States, and we said next time we're going to videotape it and we're going to send it into a TV show. It's hilarious. But the children -
 
 [00:27:58] Art Bell:  
-You could not find one person who recognized George Bush.
+You could not find one person who recognized -
+
+[00:28:02] Caller 6 (David):  
+No.
+
+[00:28:02] Art Bell:  
+George Bush?
 
 [00:28:03] Caller 6 (David):  
-You couldn't find one out. We counted, I think, fifty fifty-two Mexicans in California. We couldn't find one that knew, but their children knew who it was. We found his cousin knew at the school, and their parents didn't even know who George W. Bush was by showing the photograph.
+You couldn't find one out of - we counted, I think, 50, 52 Mexicans in California. We couldn't find one that knew, but their children knew who it was. We found his cousin knew at the school, and their parents didn't even know who George W. Bush was by showing the photograph.
 
 [00:28:15] Art Bell:  
 Oh my goodness! All right, my friend, thank you very much. Officially recorded as prediction number five.
