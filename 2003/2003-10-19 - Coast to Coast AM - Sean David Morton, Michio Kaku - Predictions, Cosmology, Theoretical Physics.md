@@ -605,7 +605,7 @@ You-
 That is-
 
 [01:08:40] Art Bell:  
-You physicists talk 10 or 11 dimensions. Why ten or eleven? Why not five or a hundred?
+You physicists talk 10 or 11 dimensions. Why 10 or 11? Why not 5 or 100?
 
 [01:08:46] Michio Kaku:  
 Well, because in five hundred or thirty dimensions, you have all sorts of mathematical anomalies, divergences, and things which kill you. It turns out that there are magic numbers in mathematics, and these are the magic numbers of string theory, in which all these divergences, all these anomalies, all these things that screw you up, cancel miraculously, and so in these dimensions you have a self-consistent mathematical universe. Now the man who figured out these magic numbers did that about 100 years ago. He was an Indian mystic called Ramanujan, perhaps one of the greatest mathematicians of the last century.

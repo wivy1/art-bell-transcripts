@@ -325,7 +325,7 @@ It's no joke. It actually-
 No joke?
 
 [00:42:06] Robert Bigelow:  
-It's no joke. There are eleven hundred that are hot, and there are one hundred and sixty five available to the private sector.
+It's no joke. There are 1,100 that are hot, and there are 165 available to the private sector.
 
 [00:42:15] Art Bell:  
 My God. Well, thanks for considering Las Vegas first, because in every movie I've ever seen, Las Vegas is the first to go. Okay.

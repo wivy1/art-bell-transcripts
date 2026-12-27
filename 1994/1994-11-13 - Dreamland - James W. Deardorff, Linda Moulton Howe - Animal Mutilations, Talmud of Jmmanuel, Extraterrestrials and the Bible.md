@@ -1110,7 +1110,7 @@ Right, and no photographs of it either. And so you know, this is nothing a schol
 All right, and then finally, "I've read much of Jesus's travels to India during the missing years, but have never heard about his travels after the crucifixion. Has Professor Deardorff seen any other documentation on this period?"
 
 [01:22:48] James W. Deardorff:  
-Yes, actually, that's what I've been looking into most the last three or four years. There's oh, some fifteen or so independent little bits of evidence indicating he had been traveling around that area from Iran, Iraq, eastward Afghanistan, Pakistan, and Kashmir. Most of it's in Kashmir, where his tomb is claimed to be. 
+Yes, actually, that's what I've been looking into most the last three or four years. There's oh, some 15 or so independent little bits of evidence indicating he had been traveling around that area from Iran, Iraq, eastward Afghanistan, Pakistan, and Kashmir. Most of it's in Kashmir, where his tomb is claimed to be. 
 
 It's called the Tomb of Yusef Asaf, and that's another name given to him. He would have had to travel under different identities, or he'd become known by different names. And the legend is very strong that this man was the same as Jmmanuel or Jesus, partly because of the imprints of scars on his hands and feet.
 

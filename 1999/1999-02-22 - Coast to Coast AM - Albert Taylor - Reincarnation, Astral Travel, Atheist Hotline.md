@@ -1081,7 +1081,7 @@ Well, let's say this, because this is what there's a lot of things besides leavi
 Correct. Yes.
 
 [00:55:36] Albert Taylor:  
-What can you imagine if you've had maybe a hundred of those? And out of those hundred experiences that you had, you maybe ten times or even fifteen times you ran into a deceased relative that you know and you know is dead. And after fifteen encounters with this deceased relative, you've well, if you did have an encounter with him, you would begin to accept that this person is still existing in some kind of shape or form. With that type of experience,
+What can you imagine if you've had maybe 100 of those? And out of those 100 experiences that you had, you maybe ten times or even fifteen times you ran into a deceased relative that you know and you know is dead. And after fifteen encounters with this deceased relative, you've well, if you did have an encounter with him, you would begin to accept that this person is still existing in some kind of shape or form. With that type of experience,
 
 [00:56:05] Art Bell:  
 Why would- Wait a minute. Why would I make that presumption? Why would I not also conclude possibly that my own mind was presenting me with this person for my own comfort?

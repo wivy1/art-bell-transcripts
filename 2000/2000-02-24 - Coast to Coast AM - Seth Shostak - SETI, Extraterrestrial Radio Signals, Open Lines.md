@@ -1055,7 +1055,7 @@ And when you begin to talk about surveying 1 million nearby stars, then I think 
 It really does get interesting because the other numbers that have been bandied about by scientists would indicate that at that rate, you really are going to run into something, or you should run into something, right?
 
 [01:15:40] Seth Shostak:  
-Absolutely. It depends on how many civilizations you think are out there, and of course we don't know. But if you think there are ten thousand in our galaxy, then examining 1 million good stars nearby should turn up one or two of them.
+Absolutely. It depends on how many civilizations you think are out there, and of course we don't know. But if you think there are 10,000 in our galaxy, then examining 1 million good stars nearby should turn up one or two of them.
 
 [01:15:55] Art Bell:  
 It would only take one, Seth.

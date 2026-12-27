@@ -2479,7 +2479,7 @@ We were lynching human beings.
 Oh yes,
 
 [02:24:01] Richard C. Hoagland:  
-People were running around in sheets. We just defeated a guy over on the other side of the world that slaughtered six million of a particular race.
+People were running around in sheets. We just defeated a guy over on the other side of the world that slaughtered 6 million of a particular race.
 
 [02:24:09] Art Bell:  
 That's right.

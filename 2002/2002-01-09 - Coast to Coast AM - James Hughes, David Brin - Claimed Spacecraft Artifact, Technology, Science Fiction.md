@@ -2063,7 +2063,7 @@ So he set up an internet site saying, "Hello, aliens. This is for you. This is a
 Right.
 
 [02:03:36] David Brin:  
-And I put on a web my contribution to this site that lists eleven reasons why aliens might be lurking and reading our websites, but not talking to us, and discussing those eleven reasons.
+And I put on a web my contribution to this site that lists 11 reasons why aliens might be lurking and reading our websites, but not talking to us, and discussing those 11 reasons.
 
 [02:03:50] Art Bell:  
 And what are some of the reasons?

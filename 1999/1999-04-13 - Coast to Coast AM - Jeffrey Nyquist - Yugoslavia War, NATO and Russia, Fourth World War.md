@@ -399,7 +399,7 @@ Wait a minute! Wait a minute! Back up.
 Yeah.
 
 [00:33:48] Art Bell:  
-You said two hundred thousand is how many divisions?
+You said 200,000 is how many divisions?
 
 [00:33:51] Jeffrey Nyquist:  
 It's about 18 divisions.

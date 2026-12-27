@@ -1255,7 +1255,7 @@ Yeah. Yeah. And so they were in some. So I guess some of the Marines went up, re
 I do.
 
 [01:11:49] Caller 13 (Larry):  
-They were looking for him into this one cave, and I think all of them. There was what maybe twelve or something. I think the caller said that went in, and they all passed. They all died.
+They were looking for him into this one cave, and I think all of them. There was what maybe 12 or something. I think the caller said that went in, and they all passed. They all died.
 
 [01:11:57] Art Bell:  
 Actually, they heard radio traffic. If you recall. Listen, Larry, Larry, Larry. I'm sorry. I'm going to have to go. I should not have taken that call, but because you've been trying so long, I slaughtered the rule. And so, once again, with Skype, here's the way it works, ladies and gentlemen. If you're in North America, that means Canada and the U.S. It's MITD51. If you're outside of North America, in the rest of the world, it's MITD55. Now there can be no exceptions, and you just heard me sort of make one. My light bulb coming up shortly, ladies and gentlemen. Stand by. If Mr. Robbins can do it, I know I can do it. This thing actually looks delicious. Says hungry right on it. 700 lumens of hunger.

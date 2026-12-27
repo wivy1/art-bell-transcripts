@@ -250,7 +250,7 @@ Right. Some. But like I said, I'm worried about you know we could provoke an ent
 Isn't it?
 
 [00:37:03] Caller 3 (Gary):  
-Maybe the Pakistani dictator will hire Bin Laden's men who he's trained ten thousand of to sneak a nuclear weapon into one of our ports.
+Maybe the Pakistani dictator will hire Bin Laden's men who he's trained 10,000 of to sneak a nuclear weapon into one of our ports.
 
 [00:37:12] Art Bell:  
 I know. I listen. I appreciate your call. I know what you're saying, but last night I said to you, and I say again tonight, we have been shocked, we have been saddened, but we sure as hell have not been defeated. They're gonna about to find out how undefeated we are, as a nation. Sure, it knocked us down, but not out, not by long shot. However, if as a result of what happened in New York, we have to virtually remove so many freedoms in our quest for safety, that we become something other than what we are, you know, a constitutional republic. If so many freedoms are removed that the Constitution, Bill of Rights, doesn't mean what it once did, then in a way they win. So it's a real dilemma. First-time caller line. You're on the air. Hello. Hello.

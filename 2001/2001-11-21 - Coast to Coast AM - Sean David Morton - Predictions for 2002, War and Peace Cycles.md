@@ -1690,7 +1690,7 @@ It's really nasty.
 Let me you know. I thought, Sean, that they were going to come up with the source of this stuff, and I haven't really heard anything about that yet.
 
 [02:06:04] Sean David Morton:  
-I, you know, it's coming up out of you know, people don't. Jeez, after the Gulf War, we allowed something like two thousand of Saddam's supposedly defecting Republican Guard into the United States, where we then settled them in Tulsa, Oklahoma, which is of course right near Oklahoma City. One of the things that is not really reported about the Oklahoma City bombing and Timothy McVeigh, remember John Doe number two that everybody said looked like a Middle Eastern man. A lot of people thought it was an Iraqi.
+I, you know, it's coming up out of you know, people don't. Jeez, after the Gulf War, we allowed something like 2,000 of Saddam's supposedly defecting Republican Guard into the United States, where we then settled them in Tulsa, Oklahoma, which is of course right near Oklahoma City. One of the things that is not really reported about the Oklahoma City bombing and Timothy McVeigh, remember John Doe number two that everybody said looked like a Middle Eastern man. A lot of people thought it was an Iraqi.
 
 [02:06:35] Art Bell:  
 Sure,

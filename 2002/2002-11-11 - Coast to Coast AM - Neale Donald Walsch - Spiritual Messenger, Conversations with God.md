@@ -159,7 +159,7 @@ Good morning, George. This is Tom out of Oklahoma.
 Tough weather in Oklahoma all the time, isn't it?
 
 [00:21:02] Caller 2 (Tom):  
-Yes, yes. This year has been pretty, pretty slow, though. I think in our area around Tulsa, we only had five tornadoes, and usually it's over fifty or sixty. And this happened in '99 when we had a couple of bad ones. I was in my truck, and I was in northern Oklahoma. It's 3 in the morning, and it's severe lightning, raining everything. And I know the storm's coming because it's starting to rain real hard and heavy.
+Yes, yes. This year has been pretty, pretty slow, though. I think in our area around Tulsa, we only had five tornadoes, and usually it's over 50 or 60. And this happened in '99 when we had a couple of bad ones. I was in my truck, and I was in northern Oklahoma. It's 3 in the morning, and it's severe lightning, raining everything. And I know the storm's coming because it's starting to rain real hard and heavy.
 
 And I'm trying to find a spot to pull over, which up there in the South Plains is flatter than flat. You know, nowhere to hide from. And I got the scanner on, and it says, "If you're in the town of Cherokee or Highway 11 and 8, take cover now. There's a tornado on the ground," and it's pitch dark, and the rain is just coming at you, one direction, then it switches into another direction. And I'm talking about the most fearful thing is not knowing where it's coming from.
 
@@ -695,7 +695,7 @@ And you know, ordinarily, if I was writing a letter to someone, my hand would ge
 Yeah.
 
 [01:19:54] Neale Donald Walsch:  
-But for some reason or another, I was able to write and write and write and write on yellow legal pads, page after page after page for four hours. I was neither mentally, intellectually, nor physically tired. And somewhere in the middle of that writing, which turned out to be in the just in that first night alone, probably thirty or forty, maybe more. I didn't stop the count. Handwritten pages of stuff. Somewhere in there, it said, "This will one day become a book." And I thought to myself, "Now that's crazy." Fifty million people a year send the great American book to their to their to their friendly publisher.
+But for some reason or another, I was able to write and write and write and write on yellow legal pads, page after page after page for four hours. I was neither mentally, intellectually, nor physically tired. And somewhere in the middle of that writing, which turned out to be in the just in that first night alone, probably 30 or 40, maybe more. I didn't stop the count. Handwritten pages of stuff. Somewhere in there, it said, "This will one day become a book." And I thought to myself, "Now that's crazy." Fifty million people a year send the great American book to their to their to their friendly publisher.
 
 Yeah, exactly. And you know, I can just imagine me sending this to a publisher and having him say, "Oh, terrific! We got a book here from a guy who says he talked to God." That stands a real high chance of getting on the A list.
 

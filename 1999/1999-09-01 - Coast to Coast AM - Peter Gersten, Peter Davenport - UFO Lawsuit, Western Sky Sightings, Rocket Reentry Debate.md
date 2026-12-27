@@ -263,7 +263,7 @@ Yeah.
 People are telling me they saw this for as long as one to two minutes, going from horizon to horizon. They described it as floating across the horizon, not coming in any way as a meteor would come in.
 
 [00:22:13] Peter Davenport:  
-That's consistent with everything we have received too. I've taken about fifteen, approximately 15 reports in the last hour, Art, and they're still coming in.
+That's consistent with everything we have received too. I've taken about 15, approximately 15 reports in the last hour, Art, and they're still coming in.
 
 [00:22:24] Art Bell:  
 And to verify that, I mean, people, you know, they're almost in shock. But here's a man in California, who had time to go out and actually invite his family to come out and see it occurring. Now, no matter what you think of eyewitness testimony, if he had that much time, I mean that's just not possible.

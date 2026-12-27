@@ -871,7 +871,7 @@ So and she would be a great person to have on your program because she's a reall
 Good good idea.
 
 [01:00:43] Sean David Morton:  
-The idea was is that we went up with Dr. James Spottiswoode, whose brother is Roger Spottiswoode, who directs most of the James Bond movies now. And James was doing his he was doing a thesis on the mathematical probabilities of remote viewing, specifically using remote viewing to predict the outcome of a random number generator. In this case, a roulette wheel. So we had a group of about seven people, and we went up to my folks' condo up in Lake Tahoe, and we were we did ten throws on the wheel, and we were actually of the ten, we had seven hits, one push, and then the ninth and the tenth throws on the wheel were completely whacked out because by that time people had won so much money that
+The idea was is that we went up with Dr. James Spottiswoode, whose brother is Roger Spottiswoode, who directs most of the James Bond movies now. And James was doing his he was doing a thesis on the mathematical probabilities of remote viewing, specifically using remote viewing to predict the outcome of a random number generator. In this case, a roulette wheel. So we had a group of about seven people, and we went up to my folks' condo up in Lake Tahoe, and we were we did 10 throws on the wheel, and we were actually of the 10, we had seven hits, one push, and then the ninth and the tenth throws on the wheel were completely whacked out because by that time people had won so much money that
 
 [01:01:25] Art Bell:  
 How much money are you talking about at that time?

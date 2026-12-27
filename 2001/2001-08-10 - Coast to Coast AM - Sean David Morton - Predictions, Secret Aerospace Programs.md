@@ -152,7 +152,7 @@ And of course, then we went to the moon and found out that the moon is made of a
 Percentage wise, he didn't actually that many, did he? Most of it was healing and other things.
 
 [00:30:49] Sean David Morton:  
-Right, there were a grand total of fifty. He did a grand total of fifty readings that strayed off the. Oh my, you know, I've got a bad hip. What do I do?
+Right, there were a grand total of 50. He did a grand total of 50 readings that strayed off the. Oh my, you know, I've got a bad hip. What do I do?
 
 [00:30:58] Art Bell:  
 Sure.

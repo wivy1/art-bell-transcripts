@@ -905,13 +905,13 @@ Well, the crimes at that point were pretty serious. You know, stealing cars, you
 Arson.
 
 [01:15:08] Kent Walker:  
-Oh yeah, and we try to count the amount of arsons that we were able to attribute to her, and we lost count at twelve.
+Oh yeah, and we try to count the amount of arsons that we were able to attribute to her, and we lost count at 12.
 
 [01:15:17] Art Bell:  
-Twelve.
+12.
 
 [01:15:17] Kent Walker:  
-At twelve.
+At 12.
 
 [01:15:18] Art Bell:  
 The arsons for what? Insurance purpose, or anger, or what?

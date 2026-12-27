@@ -1334,7 +1334,7 @@ That is the easiest question for a lawyer to answer, Art.
 Answer it.
 
 [02:21:05] Caller 2 (Stephen):  
-It's simple. The answer is that you have a system, whether it's in the federal government or in the state. You used to live here, so you know it's a small state, but it's still a million strong. It's one million versus one. It's the resources of one million. That's our state of Hawaii. That is versus one person. And we, as criminal defense lawyers, whether we're retained and paid by the defendant or retained as court-appointed by the state, you know, we're given very little resources. So the fact of the matter is, our function is not so much to get the guilty off; it's to make damn certain that the system works, that the proof of the guilt is done beyond a reasonable doubt.
+It's simple. The answer is that you have a system, whether it's in the federal government or in the state. You used to live here, so you know it's a small state, but it's still 1 million strong. It's 1 million versus one. It's the resources of 1 million. That's our state of Hawaii. That is versus one person. And we, as criminal defense lawyers, whether we're retained and paid by the defendant or retained as court-appointed by the state, you know, we're given very little resources. So the fact of the matter is, our function is not so much to get the guilty off; it's to make damn certain that the system works, that the proof of the guilt is done beyond a reasonable doubt.
 
 [02:21:42] Art Bell:  
 But

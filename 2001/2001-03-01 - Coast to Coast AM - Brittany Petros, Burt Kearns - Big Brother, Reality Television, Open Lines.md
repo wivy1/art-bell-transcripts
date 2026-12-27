@@ -1501,10 +1501,10 @@ So after the first day, the couple were covered in welts from mosquito bites.
 Not exactly good camera fodder.
 
 [01:35:54] Burt Kearns:  
-Then after several days, they began to warm to each other, and they had a very romantic evening, which was followed by the morning when they began to confess to each other their sins. Whereupon the wife confessed on camera to her husband that in the three years of their marriage she had more than fifty affairs, including one with his brother.
+Then after several days, they began to warm to each other, and they had a very romantic evening, which was followed by the morning when they began to confess to each other their sins. Whereupon the wife confessed on camera to her husband that in the three years of their marriage she had more than 50 affairs, including one with his brother.
 
 [01:36:15] Art Bell:  
-Fifty and one with his brother.
+50 and one with his brother.
 
 [01:36:17] Burt Kearns:  
 And we were lucky to get everyone off the island alive. But it.

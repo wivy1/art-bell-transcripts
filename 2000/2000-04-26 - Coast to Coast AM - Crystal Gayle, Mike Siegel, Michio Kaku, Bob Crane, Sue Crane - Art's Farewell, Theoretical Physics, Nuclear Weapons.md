@@ -315,7 +315,7 @@ Yes, we think it's probably that short. For example, if you take a look at light
 Wow. That was eight. When you were eight years old?
 
 [00:46:53] Michio Kaku:  
-That's right. And everyone was talking about this unfinished work. And I wanted to know what was it that Einstein tried to do. He wanted to find an equation that would unite gravity with light. And now we want to also include matter as well. So we want to include the nuclear forces, light, gravity into a cosmic framework, and today we think that string theory is the best bet to give us this theory. The theory is defined in ten-dimensional hyperspace, and recently the front page of the New York Times science section last month, front page article about string theory and the eleventh dimension. We're up to eleven dimensions.
+That's right. And everyone was talking about this unfinished work. And I wanted to know what was it that Einstein tried to do. He wanted to find an equation that would unite gravity with light. And now we want to also include matter as well. So we want to include the nuclear forces, light, gravity into a cosmic framework, and today we think that string theory is the best bet to give us this theory. The theory is defined in ten-dimensional hyperspace, and recently the front page of the New York Times science section last month, front page article about string theory and the eleventh dimension. We're up to 11 dimensions.
 
 [00:47:38] Art Bell:  
 The 11th dimension, really?

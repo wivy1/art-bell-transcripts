@@ -318,7 +318,7 @@ Oh, wonderful! Very glad to hear that. You have mentioned creation of human bein
 I know, but now it's possible.
 
 [00:29:19] Caller 5:  
-I shudder to think that we'd ever go that road, but I hope that instead we would use this to cleanse the human gene pool of the some four thousand plus inherited genetic defects, some of which you know you and I both suffer from, and I think our great great grandchildren would thank us, brave, poor, beetle browed souls, you know, who dared to invent fire and to cleanse the world of bad things. Like any technology, its potential for good and evil is roughly equal.
+I shudder to think that we'd ever go that road, but I hope that instead we would use this to cleanse the human gene pool of the some 4,000 plus inherited genetic defects, some of which you know you and I both suffer from, and I think our great great grandchildren would thank us, brave, poor, beetle browed souls, you know, who dared to invent fire and to cleanse the world of bad things. Like any technology, its potential for good and evil is roughly equal.
 
 [00:29:47] Art Bell:  
 Yes, of course.

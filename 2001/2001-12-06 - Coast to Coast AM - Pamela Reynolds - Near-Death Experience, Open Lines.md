@@ -3212,7 +3212,7 @@ Okay.
 The ongoing research, which has to do with all kinds of things, Parkinson's disease, epilepsy. It has to do with the brain. They're researching it, and they are on the cutting edge. You can look at my case and cases like mine to know that.
 
 [02:30:18] Art Bell:  
-As a matter of fact, your case was one of the earliest ones ever. But I understand there've been about a hundred, which really isn't that many since. I mean, yours was 10 years ago, so about a hundred since yours, huh?
+As a matter of fact, your case was one of the earliest ones ever. But I understand there've been about 100, which really isn't that many since. I mean, yours was 10 years ago, so about 100 since yours, huh?
 
 [02:30:28] Pamela Reynolds:  
 Right. Very successful surgeries, I might add. People have been returned to relatively normal lives.

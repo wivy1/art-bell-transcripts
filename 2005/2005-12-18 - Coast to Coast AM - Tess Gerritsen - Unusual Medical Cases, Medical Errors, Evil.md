@@ -1810,7 +1810,7 @@ This is Steve in Detroit.
 All right.
 
 [02:13:18] Caller 9 (Steve):  
-Okay, here's my situation. Some time ago, I was about 20 years ago. You know, I was a kid back then. I was watching a show on serial killers. They profiled them and said these are the likelihoods of being a serial killer, and they had ten or twelve or fifteen. I fit most of them to a T.
+Okay, here's my situation. Some time ago, I was about 20 years ago. You know, I was a kid back then. I was watching a show on serial killers. They profiled them and said these are the likelihoods of being a serial killer, and they had 10 or 12 or 15. I fit most of them to a T.
 
 [02:13:38] Art Bell:  
 Oh.

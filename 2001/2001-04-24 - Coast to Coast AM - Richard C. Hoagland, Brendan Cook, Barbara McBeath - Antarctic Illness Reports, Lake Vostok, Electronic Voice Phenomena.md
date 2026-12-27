@@ -1731,10 +1731,10 @@ Yes, that's true.
 I mean, they are what they are. I be whatever they are. All right, all right. Let's- by the way, all of these and how many more are available on your website?
 
 [02:37:23] Brendan Cook:  
-You know, we actually went through our website and counted about a week ago, and I think we're about nine or ten short of a hundred.
+You know, we actually went through our website and counted about a week ago, and I think we're about 9 or 10 short of 100.
 
 [02:37:33] Art Bell:  
-Really? So if you just can't get enough of the other side, folks, you can go to the website where, I mean, we're covering twenty-five tonight, but there are a total of a hundred up there for you to hear. And there's also this videotape of a shadow person.
+Really? So if you just can't get enough of the other side, folks, you can go to the website where, I mean, we're covering 25 tonight, but there are a total of 100 up there for you to hear. And there's also this videotape of a shadow person.
 
 [02:37:49] Brendan Cook:  
 You know, and actually, half of these I don't even think are posted on the website yet.

@@ -251,10 +251,10 @@ Okay.
 I mean, this is like right out of science fiction. It's like out of, you know, the most remarkable fantasy you can imagine, except it's all for real. So here's what we're proposing. Here's one of the ideas.
 
 [00:15:41] Art Bell:  
-No, no, no! Wait a minute. We left off at four people who were sick back at McMurdo, which is really- it's crazy. They wouldn't tell us what's wrong because they have with the two doctors now. They're citing privacy, and there's four that are sick. Late news, Richard, as you well know, has it now that eleven or twelve are coming out.
+No, no, no! Wait a minute. We left off at four people who were sick back at McMurdo, which is really- it's crazy. They wouldn't tell us what's wrong because they have with the two doctors now. They're citing privacy, and there's four that are sick. Late news, Richard, as you well know, has it now that 11 or 12 are coming out.
 
 [00:16:04] Richard C. Hoagland:  
-As of yesterday, they suddenly upped the total number of extractees to twelve.
+As of yesterday, they suddenly upped the total number of extractees to 12.
 
 [00:16:08] Art Bell:  
 Why? What? Of course, we don't know.
@@ -323,7 +323,7 @@ And why won't we say what's wrong with these people that are coming back?
 Exactly.
 
 [00:20:10] Art Bell:  
-All right, everybody, hold on. So you see what I mean when I say something is really wrong at the bottom of the world. I think if you follow the trail, and you're welcome to, we'll give you some websites. You'll find out yourself. I'm Art Bell. Once again, here's Richard C. Hoagland. Richard, the stories that have been coming out of the Antarctic have been incredibly inconsistent. Doctor sick. Then there was a story saying doctor passed a gallstone. He's okay. Yep. But now we have to go down for another reason. The mission changes, and then the number of people that are supposedly ill goes from one to four to five, and now we find out a total of eleven or twelve are coming out. I mean, it's unheard of. Something absolutely is happening now. Dan in Dallas, Texas, obviously thinks the way you do. He Fast Blasts me the following: "It's a cover story. They found proof of ETs."
+All right, everybody, hold on. So you see what I mean when I say something is really wrong at the bottom of the world. I think if you follow the trail, and you're welcome to, we'll give you some websites. You'll find out yourself. I'm Art Bell. Once again, here's Richard C. Hoagland. Richard, the stories that have been coming out of the Antarctic have been incredibly inconsistent. Doctor sick. Then there was a story saying doctor passed a gallstone. He's okay. Yep. But now we have to go down for another reason. The mission changes, and then the number of people that are supposedly ill goes from one to four to five, and now we find out a total of 11 or 12 are coming out. I mean, it's unheard of. Something absolutely is happening now. Dan in Dallas, Texas, obviously thinks the way you do. He Fast Blasts me the following: "It's a cover story. They found proof of ETs."
 
 [00:21:12] Richard C. Hoagland:  
 Well, I don't know whether I'd say ETs, but I think they found proof of a former epoch of human high-tech civilization.
