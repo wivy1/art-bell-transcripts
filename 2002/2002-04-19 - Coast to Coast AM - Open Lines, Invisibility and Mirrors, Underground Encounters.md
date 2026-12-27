@@ -785,10 +785,10 @@ The bill cleared the Senate by a 97 to zero margin, and President Bush has indic
 Los Angeles police Friday searched the home of actor Robert Blake, who was arrested Thursday on charges of murdering his wife. Officers also searched the home of Blake's bodyguard Earl Caldwell. He has as well been implicated in the murder. This is USA Radio News.
 
 [00:57:59] Pete Combs:  
-Police in Northern Ireland have found what they think is a list of targets drawn up by the IRA. USA's Vicki Ford tells us the documents contain the names of British lawmakers and several military bases.
+Police in Northern Ireland have found what they think is a list of targets drawn up by the IRA. USA's Vicky Ford tells us the documents contain the names of British lawmakers and several military bases.
 
 [00:58:13] Vicky Ford:  
-The documents were found before Easter in raids on the Belfast homes of IRA suspects. Police have issued warnings to named politicians from the province's Protestant parties and the opposition Conservative Party, which took a tougher stance against the IRA than the Labour Party government of Tony Blair. UK government's Northern Ireland secretary insists the IRA is not preparing to break its ceasefire, but there are fears of a negative effect on the fragile peace process amid calls for the IRA-linked Sinn Fein party to be ejected from the government. Vicky Ford reporting.
+The documents were found before Easter in raids on the Belfast homes of IRA suspects. Police have issued warnings to named politicians from the province's Protestant parties and the opposition Conservative Party, which took a tougher stance against the IRA than the Labour Party government of Tony Blair. The UK government's Northern Ireland secretary insists the IRA is not preparing to break its ceasefire, but there are fears of a negative effect on the fragile peace process amid calls for the IRA-linked Sinn Fein party to be ejected from the government. Vicky Ford reporting.
 
 [00:58:47] Pete Combs:  
 It was a picture-perfect landing for the space shuttle Atlantis on Friday after an 11-day mission to install a steel girder and a railway of sorts at the International Space Station. Pete Combs, USA Radio News.

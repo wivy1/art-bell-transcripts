@@ -2428,16 +2428,16 @@ Hello, Art.
 Yes.
 
 [03:26:54] Caller 16:  
-Yeah. You know, I have a very good reason for asking Lyn this question. The woman who called Beverly Jagger.
+Yeah. You know, I have a very good reason for asking Lyn this question. The woman who called, Beverly Jaegers?
 
-[03:27:03] Lyn Buchanan:  
-Yes. Huh.
+[03:27:03] Art Bell:  
+Yes. Uh-huh.
 
 [03:27:05] Caller 16:  
 Lyn, do you know her?
 
 [03:27:07] Lyn Buchanan:  
-No, I don't. Uh huh.
+No, I don't. Uh-uh.
 
 [03:27:09] Caller 16:  
 Many years ago, I have a son missing and assumed dead. And many years ago, I read about her in, I think it was the Enquirer, and I called the lieutenant. I think his name was Kirkwood, and he put he got me in touch with her, and she was trying with her group at that particular time to try to find out what happened to my son.
@@ -2458,7 +2458,13 @@ And before I die, I have to find out what happened to him.
 Well, do you help people like this, Lyn?
 
 [03:27:52] Lyn Buchanan:  
-Yes. Now, one of the problems that I have is this security clearance, and for many other reasons as well. If there is an investigation going on, especially on an American citizen, I will only work it through authorized channels. And so, if someone comes me and says, you know, my son is missing, or, or I don't know what happened to so and so. Yes. I will tell them, partially because I want the cushion there, partially also because it's a necessity. That if they will get the investigating officer to contact me, I will be glad to work the problem for free.
+Yes. Now, one of the problems that I have is this security clearance, and for many other reasons as well. If there is an investigation going on, especially on an American citizen, I will only work it through authorized channels. And so, if someone comes to me and says, you know, my son is missing, or, or I don't know what happened to so and so.
+
+[03:28:22] Art Bell:  
+Yes.
+
+[03:28:24] Lyn Buchanan:  
+I will tell them, partially because I want the cushion there, partially also because it's a necessity. That if they will get the investigating officer to contact me, I will be glad to work the problem for free.
 
 [03:28:41] Art Bell:  
 All right, ma'am, ma'am, ma'am, ma'am, listen to me, listen to me. He just said have the investigating officer in your case, the case of your son, contact him.
@@ -2476,13 +2482,13 @@ We
 Well, he's probably retired by now.
 
 [03:29:03] Lyn Buchanan:  
-We worked a case not too long ago, last year sometime that had been closed for nine years, and and on the results of our session, Mel, Dave, and I worked on this. The results of our session, the case was reopened, and they've been
+We worked a case not too long ago, last year sometime that had been closed for nine years, and and on the results of our session, Mel, Dave, and I worked on this. The results of our session, the case was reopened, and they've been finding, I hear, some some new evidence.
 
 [03:29:28] Art Bell:  
-Finding I hear some some new evidence. So do that, ma'am. Well,
+So do that, ma'am.
 
 [03:29:29] Caller 16:  
-How can I get a hold of Lyn?
+Well, how can I get a hold of Lyn?
 
 [03:29:31] Art Bell:  
 Okay, that's a good question, Lyn. What is the best way to get hold of you?

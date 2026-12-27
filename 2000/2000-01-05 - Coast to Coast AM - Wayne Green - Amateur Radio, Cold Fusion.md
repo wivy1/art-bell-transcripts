@@ -179,13 +179,31 @@ I think I'm going to bong that one.
 All right. Number two.
 
 [00:28:00] Caller 2:  
-Number two. Not a single member of the Bush family will spend any time in a penitentiary this year. Ding, ding, ding, ding, ding. Unfortunately. And this leads me to my closing. Have you heard the news related to George W. and Larry Flint?
+Number two. Not a single member of the Bush family will spend any time in a penitentiary this year. Ding, ding, ding, ding, ding. Unfortunately. And this leads me to my closing. Have you heard the news related to George W. and Larry Flynt?
 
 [00:28:18] Art Bell:  
-No. Well, this is not going to be a joke, is it?
+No.
+
+[00:28:19] Caller 2:  
+Well, two nights ago-
+
+[00:28:20] Art Bell:  
+This better- this is not going to be a joke, is it?
 
 [00:28:22] Caller 2:  
-No, it's not. Two nights ago on KOGO here in San Diego on the Rick Roberts show, Rick Roberts had Larry Flynt on his show, and Larry claims to have spent $1 million in an investigation on George W. And he said that he's not really concerned about people's private lives unless they're running for public office and their public statements conflict directly with their private behavior. Then he says he thinks they're fair game. He claims that after $1 million spent on this investigation, he has damning evidence, photographs of George W. In let us say compromising positions, and that this is sexual in nature, and that he's going to release this somewhere around August during the Republican National Convention. And I'll close now with again maybe a prophetic words from the late Frank Zappa. Maybe it will actually someday in the near future be good night, Austin, Texas, wherever you are.
+No, it's not. Two nights ago on KOGO here in San Diego on the Rick Roberts show-
+
+[00:28:27] Art Bell:  
+Yes.
+
+[00:28:27] Caller 2:  
+Rick Roberts had Larry Flynt on his show-
+
+[00:28:30] Art Bell:  
+Yeah.
+
+[00:28:30] Caller 2:  
+and Larry claims to have spent $1 million in an investigation on George W. And he said that he's not really concerned about people's private lives unless they're running for public office and their public statements conflict directly with their private behavior. Then he says he thinks they're fair game. He claims that after $1 million spent on this investigation, he has damning evidence, photographs of George W. in, let us say, compromising positions, and that this is sexual in nature, and that he's going to release this somewhere around August during the Republican National Convention. And I'll close now with again maybe a prophetic words from the late Frank Zappa. Maybe it will actually someday in the near future be good night, Austin, Texas, wherever you are.
 
 [00:29:23] Art Bell:  
 Well, I don't know until you see the photographs. I don't know, and then the other question is, really, I mean, really, is somebody's private sexual life anybody's damn business? As long as they do their job, and I make this a general reference now to George Bush with those allegations unspecified, and of course President Clinton and many, many others. People aren't perfect. People are not perfect, and as long as they're doing the job that they've been elected to do, then I really do wonder if it is an issue, even for an elected official. I really don't think so. I mean, if it affects the job they're doing, then it's one thing. If it doesn't, then I really think we've gone too far. I really think we've gone too far. I mean, think of yourself. What have you ever done, huh? What have you done behind the bleachers in the back seat of some kind of car, you know. Hell, I did a lot of that. Drive-in theaters. Huh? Remember drive-in theaters? So we've all done a lot of stuff, and so I don't know about that. Austin, Texas, huh? On the international line, you are on the air. Hello.
