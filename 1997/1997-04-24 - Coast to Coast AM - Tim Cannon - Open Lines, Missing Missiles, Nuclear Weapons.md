@@ -2089,19 +2089,25 @@ Okay. Well, I'll tell you what. Do you have an address? And give me about five m
 All right. I'll try and remember to give it out. All right.
 
 [01:28:22] Caller 28:  
-I'll send you a self-addressed stamped envelope.
+And I'll send you a self-addressed stamped envelope.
+
+[01:28:24] Art Bell:  
+Um... Um...
+
+[01:28:26] Caller 28:  
+Fair enough?
 
 [01:28:27] Art Bell:  
-Anna.
+Um...
 
 [01:28:28] Caller 28:  
-Oh! I put him on the spot.
+Uh-oh, I put him on the spot.
 
 [01:28:30] Art Bell:  
 Yeah, you see, what happens is if I say oh sure, then I'll get 10,000 requests and I'll never be able to fulfill them. So
 
 [01:28:39] Caller 28:  
-Well, that makes that okay.
+Well, that makes- that's- that- okay.
 
 [01:28:41] Art Bell:  
 I mean, I just know it. Thank you. I know it to be true. You know, I'm not sure how I can help you out here. Maybe we'll figure something out at the network. But I have learned, believe me, through the school of hard knocks, that to say yes one time, many years ago, long before I was on a big network, or this, or we became a big network, I guess, somebody called an innocent request and said, "Hey Art, can I send you a self-stamped envelope? And if so, will you send me a picture?" Said sure. Innocent me, I said sure.

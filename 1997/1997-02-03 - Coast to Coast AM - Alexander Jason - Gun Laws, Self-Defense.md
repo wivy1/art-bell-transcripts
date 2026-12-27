@@ -773,13 +773,22 @@ And and your home is posted no trespassing.
 Absolutely,
 
 [01:12:00] Caller 2:  
-I'm there. I'm knocking on your door. You refuse to answer the door. You don't want to open the door to me. You tell me to go away, and I refuse. And then you pull your gun on me. And I want to know what Mr. Jason thinks my right sort of self defense. If you're pulling your gun on me,
+I'm there. I'm knocking on your door. You refuse to answer the door. You don't want to open the door to me. You tell me to go away, and I refuse. And then you pull your gun on me. And I want to know what Mr. Jason thinks my rights are to self-defense if you're pulling your gun on me, and-
 
 [01:12:17] Art Bell:  
 All right, that's a good question. There he is at my door.
 
+[01:12:21] Alexander Jason:  
+He's-
+
 [01:12:21] Caller 2:  
-He's outside. He's outside the house.
+And there's a sec-
+
+[01:12:22] Alexander Jason:  
+He's out- he's outside the house.
+
+[01:12:23] Art Bell:  
+Yeah.
 
 [01:12:23] Caller 2:  
 Yes, outside the house, not attempting to enter. And there is a second part to this question, and I just want you to bring this point up because I do carry a gun. I carry a 357 Magnum revolver with Black Talon, and I go to people's houses uninvited, unasked, and unwelcome for a living.
@@ -790,6 +799,9 @@ Are you a burglar? Are are you a burglar? or a salesman?
 [01:12:46] Caller 2:  
 Oh no, I'm a process server.
 
+[01:12:48] Art Bell:  
+Oh.
+
 [01:12:48] Alexander Jason:  
 Okay, well you probably know the law pretty well. If someone inside, now you're an odd category because you have this special authority which I never quite understand. I mean I'm all for it, but-
 
@@ -797,7 +809,13 @@ Okay, well you probably know the law pretty well. If someone inside, now you're 
 I don't understand you. What authority does he have?
 
 [01:13:01] Caller 2:  
-I'm an agent of the court. That's right. I'm a law enforcement officer. I cannot arrest you, but I am there serving a subpoena, a rule to show cause, a summons, or some other document of the court.
+I'm an agent of the court.
+
+[01:13:03] Alexander Jason:  
+That's right.
+
+[01:13:03] Caller 2:  
+I am not a law enforcement officer. I cannot arrest you, but I am there serving a subpoena, a rule to show cause, a summons, or some other document of the court.
 
 [01:13:12] Art Bell:  
 Okay.
@@ -926,10 +944,13 @@ All right, west of the Rockies, you're on the air with Alex Jason. Hi.
 Hi. This is Renee from Spokane, Washington.
 
 [01:19:43] Art Bell:  
-Hello, Renee. Hi,
+Hello, Renee.
+
+[01:19:44] Alexander Jason:  
+Hi, Renee.
 
 [01:19:45] Caller 4 (Renee):  
-Renee. Hi. I am. I have a concealed weapons permit, and I carry a Glock nine millimeter. If I'm driving through town at night and I come up to a red light and someone gets in my car and threatens rape, what kind of rights do I have there as far as protecting myself with my gun?
+Hi. I am. I have a concealed weapons permit, and I carry a Glock nine millimeter. If I'm driving through town at night and I come up to a red light and someone gets in my car and threatens rape, what kind of rights do I have there as far as protecting myself with my gun?
 
 [01:20:03] Art Bell:  
 Good question.
@@ -938,7 +959,13 @@ Good question.
 Good question. Now, generally, as I mentioned, the police. Let's say you shoot this fellow. The police in a situation like this are generally very sympathetic to you. They see that you're out of this and you're coming home from work and this is a guy who had no business getting in your car you don't know him and now let's say you shot and killed him so it's your story versus the physical evidence if the physical evidence is consistent with what you said then there's no witnesses or witnesses who agree with what you say then that's pretty much it you you can generally use deadly force to protect yourself in that situation where you're in a car alone and a guy gets in and then depending on what he says generally but well I'd say generally you're you can use a gun but you might first if if this was possible that you had the gun out and you said get out of the car and then he didn't and he moved towards you then you shot him. That would be generally justifiable. I mean, I can't talk about the laws in your state and so on, what will happen in your particular aspect. But if a woman driving alone and someone gets into the car and threatens rape, you can generally use self a gun of self defense.
 
 [01:21:18] Caller 4 (Renee):  
-Yeah, and another thing I would be worried about there is if I didn't pull the gun and he found it later. Yeah. You know, if I let him move me from one area to another.
+Yeah, and another thing I would be worried about there is if I didn't pull the gun and he found it later.
+
+[01:21:25] Alexander Jason:  
+Yes.
+
+[01:21:26] Caller 4 (Renee):  
+You know, if I let him move me from one area to another.
 
 [01:21:30] Alexander Jason:  
 Well, that's that's yes, you should not let him do that. And I would counsel people. I told my child, if you're walking down the street and someone pulls up in a car and pulls a gun on you and says, "Get in the car," don't get in the car. run. He probably will not shoot you because he doesn't want to attract attention, and you're gone now. He might, but if you get in the car, you can figure your chances of dying are very high. So just run, scream, and like Buddy Bird, and run and zigzag as you're running away, and that probably will will will be much better than get than getting in the car. So you're right about that.

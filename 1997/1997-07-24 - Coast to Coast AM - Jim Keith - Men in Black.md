@@ -1421,7 +1421,31 @@ I'm calling from Omaha, Nebraska.
 Okay.
 
 [01:54:21] Caller 16 (Linda):  
-And this event happened in early the first week of June of 1975. I was at my mother's house, and our first child was about five months old. My dad, my brother, and my husband were all watching something on TV, and it was getting towards her bedtime, and she was getting fussy, and I wanted to go, so my who my future sister-in-law and I decided to walk out in the front yard with her for a while, try to keep her quiet and you know stuff. And as we were standing out in the front yard, my sister in law was the first one that noticed the light, and she said, "Look, now where this was is in North Omaha. The way airplanes come into North Omaha, they like they come in from the north and around to what's called the airport airfield. And she says, 'Look at that airplane, Linda.' She says, 'Doesn't that have odd colored landing lights?' And I looked at it, and they were it was an orange. They weren't white. They were orange. And I said, 'Well, I don't think planes have orange landing lights, and it got over an area of a cemetery that was about a half a mile to a mile from my parents' house. And we stood there, and it stopped dead. It was round, it was circular. It stopped dead over the cemetery. I mean, straight over the cemetery, where the cemetery was. It turned several different colors. It turned from the orange to the blue, green, and then it turned an absolute blood red. And it looked like it settled into the cemetery.
+And this event happened in early the first week of June of 1975. I was at my mother's house, and our first child was about five months old. My dad, my brother, and my husband were all watching something on TV, and it was getting towards her bedtime, and she was getting fussy, and I wanted to go, so my- who- my future sister-in-law and I decided to walk out in the front yard with her for a while, try to keep her quiet and-
+
+[01:54:55] Art Bell:  
+Right.
+
+[01:54:55] Caller 16 (Linda):  
+You know, stuff. And as we were standing out in the front yard, my sister-in-law was the first one that noticed the light, and she said, "Look." Now where this was is in North Omaha, and the way airplanes come into North Omaha, they like they come in from the north and around to what's called Eppley Airfield. And she says, "Look at that airplane, Linda." She says, "Doesn't that have odd colored landing lights?" And I looked at it, and they were- it was an orange. They weren't white. They were orange. And I said, "Well, I don't think planes have orange landing lights."
+
+[01:55:31] Art Bell:  
+Mm-hmm.
+
+[01:55:32] Caller 16 (Linda):  
+And it got over an area of a cemetery that was about a half a mile to a mile from my parents' house. And we stood there, and it stopped dead. It was round, it was circular. It stopped dead over the cemetery. I mean, straight over the cemetery, where the cemetery was.
+
+[01:55:55] Art Bell:  
+Mm.
+
+[01:55:56] Caller 16 (Linda):  
+It turned several different colors. It turned from the orange to the blue, green,
+
+[01:56:03] Art Bell:  
+Yes.
+
+[01:56:03] Caller 16 (Linda):  
+And then it turned an absolute blood red. And it looked like it settled into the cemetery.
 
 [01:56:10] Art Bell:  
 Oh man!
@@ -1436,7 +1460,7 @@ Yes,
 Horrified, and we run back into the house and told everybody what we had seen, and my dad said, "Well, he said let's go up and drive along the backside of the cemetery. The name of the street is State Street, and he said, 'See if we can see anything up there.' We drove up there, drove up and down, couldn't see anything. Went home. The next morning was it like a Saturday morning, and my husband and I used to go over and have coffee and rolls with my parents on Saturday morning. We were over there, and my dad said, 'Where does it look? Thing came down now, did you say?' And I said, 'It looked like it was the highest point in the cemetery.' And he says, 'Well, he says why don't we just drive up there in case and look around?' So my mother, my dad, I, my 21-year-old brother, and my husband, and my baby, and I went up there.
 
 [01:57:08] Art Bell:  
-Perfect.
+So- carful.
 
 [01:57:10] Caller 16 (Linda):  
 And we got up to where we thought was the highest point in the cen-you know what was the highest point in the cemetery-and for where we were, the place we were, we could see a straight shot to my parents' house.
