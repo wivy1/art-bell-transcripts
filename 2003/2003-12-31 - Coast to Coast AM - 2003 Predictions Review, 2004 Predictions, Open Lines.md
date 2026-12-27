@@ -1651,7 +1651,7 @@ No. Well, basically, what's happened is that there is a bookkeeping situation th
 Okay. All right.
 
 [01:10:52] Caller 25:  
-Roger Lear. Roger Lear talks.
+Roger Lear. Roger Lear talked about-
 
 [01:10:54] Art Bell:  
 All right. All right. Hold on. Thank you. Thank you very much. Now, I'm not willing to go any further with that, but I will. I will accept that much. This man feels that there is a criminal conspiracy underway right now, that's lying to us about the amount of money in the bank and that a major bank, one of the top five, he says, will lose $3 billion. Now that's not going to be a hard one to track, along with several other banks who will lose in excess of one point something or another billion, whatever it was. Bookkeeping. International line, you're on the air. Hello.
