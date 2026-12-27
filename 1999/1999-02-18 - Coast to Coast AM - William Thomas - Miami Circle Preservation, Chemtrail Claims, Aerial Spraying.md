@@ -83,7 +83,7 @@ I saw those photographs yes.
 To go in. And it was people power from all over this planet expressed through people who physically showed up in Miami, you know, from tribes, from ordinary professions, from the streets of Miami. Everyone from professional people to the homeless showing up and demonstrating. I mean this has been the most extraordinary grass roots campaign and tonight we won. Everybody won. This is really an experience that I would never have missed if I'd known what I was getting into. And I had no idea what I was getting into three weeks ago when Robert and I first appeared and we put out a call for some help if somebody out there gave a damn. Well they did and we have all won tonight.
 
 [00:06:50] Art Bell:  
-Congratulations and thank you all so much and we also have with us tonight, Harvey Ghostwolf.
+Congratulations and thank you all so much and we also have with us tonight, Harvey Ghost Wolf.
 
 [00:06:56] Richard C. Hoagland:  
 You know what you ought to do is call Harvey right now while we have Robert on the phone.
@@ -170,10 +170,10 @@ So striking. So I'm going to leave it really hanging 'till we go past the bottom
 So striking, hold it right there. All right Richard C. Hoagland and Robert Ghost Wolf are my guests. And guess what folks? WE WON. Thank you all so very much. WE WON, we saved, you saved, YOU SAVED the Miami Circle. I'm Art Bell. This is Coast to Coast AM.
 
 [00:14:50] Art Bell:  
-We have WON! The Miami Circle is safe and you did it. Thank you all. What a pleasure to be able to announce the Miami Circle is saved. Richard calls it appropriately, "The Miami Miracle." All right, we'll get back to Richard C. Hoagland and Robert Ghostwolf, Harvey Ghostwolf, that things gonna taste, that's gonna taste horrible. Absolutely horrible, I do know there is really a Harvey Ruben and I'm not going to get over that for years and years and years. Listen! Tomorrow night Gary North is going to be here and he's going to scare the hell out of you. And I'm telling you right, and I'm going to scare the hell out of you. I'm coming to some serious frightening realizations about Y2K. Both Y2K the REALITY and Y2K the SOCIAL PROBLEM and we'll talk about that tomorrow night.
+We have WON! The Miami Circle is safe and you did it. Thank you all. What a pleasure to be able to announce the Miami Circle is saved. Richard calls it appropriately, "The Miami Miracle." All right, we'll get back to Richard C. Hoagland and Robert Ghost Wolf, Harvey Ghost Wolf, that things gonna taste, that's gonna taste horrible. Absolutely horrible, I do know there is really a Harvey Ruben and I'm not going to get over that for years and years and years. Listen! Tomorrow night Gary North is going to be here and he's going to scare the hell out of you. And I'm telling you right, and I'm going to scare the hell out of you. I'm coming to some serious frightening realizations about Y2K. Both Y2K the REALITY and Y2K the SOCIAL PROBLEM and we'll talk about that tomorrow night.
 
 [00:15:47] Art Bell:  
-Richard C. Hoagland and once again Harvey Ghostwolf. Robert Ghostwolf really.
+Richard C. Hoagland and once again Harvey Ghost Wolf. Robert Ghost Wolf really.
 
 [00:15:52] Richard C. Hoagland:  
 Well you know it's really funny because when I got to Miami, three weeks ago - four weeks ago and learned that this thing had a one-week life-span before the bulldozers were going to roll and I talked to a few people in Miami, what I learned very quickly is development here is King. And this afternoon after the vote we went back to the site and a lot of Robert's friend's indigenous peoples from all over the country and even, you know Central America, were gathering. You know all kinds of people. It was like we all had to go back there because it was like we had to close the circle. It was where it started; it's where it is now.
