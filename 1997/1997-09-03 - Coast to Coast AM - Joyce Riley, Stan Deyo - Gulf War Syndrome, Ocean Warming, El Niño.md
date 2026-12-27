@@ -1442,13 +1442,13 @@ Do you think it is biblical?
 Yeah, I do. You know I do.
 
 [02:20:16] Art Bell:  
-I know you do. I just I'm
+I know you do. I just wanted to-
 
 [02:20:17] Stan Deyo:  
-Not trying to beat my drum with you, Art. If you want me to stop that,
+I'm not trying to beat my drum with you, Art. If you want me to stop that-
 
-[02:20:20] Art Bell:  
-No, no. I just I wanted to hear you say it. West of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Hello.
+[02:20:19] Art Bell:  
+Ah, no, I- No, no. I just- I wanted to hear you say it. West of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Hello.
 
 [02:20:27] Caller 9 (John):  
 Hello, my name's John. I'm calling you from Kona on the slopes of Mauna Loa, our active volcano over here.

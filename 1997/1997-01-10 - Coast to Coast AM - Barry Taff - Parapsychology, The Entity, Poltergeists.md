@@ -1735,7 +1735,19 @@ And his conclusion was he could find no explanation to account for those images.
 All right. Well, I can take a photograph and I can scan it, and I could probably, with work, fake as that caller pointed out, but certainly not on the negative. And if that was examined, then not a fake. West of the Rockies, you're on the air with Dr. Taff. Hi.
 
 [02:18:24] Caller 9:  
-Hi. I had a question about you were talking about the barometric pressure with the eardrum thing. Right. Right. That's happened to me a couple of times, and I was just wondering if that's just something that like I'm just going cuckoo, or that is something that.
+Hi. I had a question about you were talking about the barometric pressure with the eardrum thing?
+
+[02:18:32] Barry Taff:  
+Right.
+
+[02:18:33] Caller 9:  
+Right. That's happened to me a couple of times.
+
+[02:18:36] Barry Taff:  
+Mm-hmm.
+
+[02:18:37] Caller 9:  
+And I was just wondering if that's just something that like I'm just going cuckoo, or that is something that.
 
 [02:18:41] Barry Taff:  
 Well, unless you're in an environment where there's other phenomena present, there's a number of reasons that can cause, you know, the eardrums or the Eustachian tube pressure changes, and it may have nothing to do with anything paranormal.

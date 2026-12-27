@@ -557,7 +557,7 @@ Well, sure.
 Don't want to take a look at it really. I've had some X-rays.
 
 [00:38:41] Art Bell:  
-Another? Oh, you have had
+So, another- Oh, you have had-
 
 [00:38:42] Caller 6:  
 A couple years ago.

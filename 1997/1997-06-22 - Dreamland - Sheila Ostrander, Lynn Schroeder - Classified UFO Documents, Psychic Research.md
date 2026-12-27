@@ -761,10 +761,16 @@ Yeah.
 Vestiges of that remain.
 
 [00:57:55] Lynn Schroeder:  
-Yeah, but you also what they were getting. A lot of this is written up, particularly in England and here in the United States. People were saying, "Oh, it's wandering broadcast," which is viable because that could happen. But broadcasts don't talk to you. They don't say, "Hey, Art, you're sitting there in a green sweater or something." In other words, some of the tapes are really quite interesting. And again,
+Yeah, but you also what they were getting. A lot of this is written up, particularly in England and here in the United States. People were saying, "Oh, it's wandering broadcast," which is viable because that could happen. But broadcasts don't talk to you. They don't say, "Hey, Art, you're sitting there in a green sweater or something." In other words, some of the tapes are really quite interesting. And again-
 
 [00:58:14] Art Bell:  
-Yeah, but imagine if you ran a recorder, and a portion of this three-hour program were to appear, you'd probably be totally freaked out because you'd hear obscure little phrases like afterlife or psychic or remote viewing or dead grandfather or who knows what you'd hear, but it would freak you out.
+Yeah, but imagine if-
+
+[00:58:15] Lynn Schroeder:  
+You can do it yourself.
+
+[00:58:17] Art Bell:  
+Imagine if you ran a recorder, and a portion of this three-hour program were to appear, you'd probably be totally freaked out because you'd hear obscure little phrases like afterlife or psychic or remote viewing or dead grandfather or who knows what you'd hear, but it would freak you out.
 
 [00:58:36] Lynn Schroeder:  
 Well, it probably wouldn't talk to you, and they also do it for a very specific length of time. In other words, so I don't know. I'm not arguing. I'm just saying,

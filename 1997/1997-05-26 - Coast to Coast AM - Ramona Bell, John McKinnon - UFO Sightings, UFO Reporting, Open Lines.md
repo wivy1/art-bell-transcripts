@@ -2144,7 +2144,7 @@ Yes, sir. I just wanted to make the statement that the Word of God is not for Su
 That's right, but it's also not for my talk show.
 
 [01:58:41] Caller 29 (John):  
-Okay, but it's a guideline for every day for man,
+Okay, but it's a guideline for every day for man, you know-
 
 [01:58:44] Art Bell:  
 And so you should live your life by it every day, sir.
@@ -2153,10 +2153,10 @@ And so you should live your life by it every day, sir.
 And you know what?
 
 [01:58:48] Art Bell:  
-What
+What?
 
 [01:58:48] Caller 29 (John):  
-if the people of the world were living their lives more closely to it? Not anybody's perfect, then the world wouldn't be in the mess it's in, and God wouldn't be sending the judgment upon the world that He's going to send upon it, and it even now is upon it.
+If the people of the world were living their lives more closely to it, not anybody's perfect, then the world wouldn't be in the mess it's in, and God wouldn't be sending the judgment upon the world that He's going to send upon it, and it even now is upon it.
 
 [01:59:01] Art Bell:  
 Uh huh. Well, you know, if the same thought were applied to almost any major worldwide religion, the result would be the same. But the problem is, people continue to kill each other over difference in beliefs with regard to religion. Kill each other, sir.
