@@ -234,7 +234,7 @@ Art, one million, one million British people were hit by those sprays from the a
 God, you know, I think a lot of people think you're cracked, and you. But you read something like this, and if they are openly admitting they're spraying things from the air that are making people sick in England, you said 1 million people,
 
 [00:31:25] William Thomas:  
-One million.
+1 million.
 
 [00:31:27] Art Bell:  
 Then you know damn well they're doing it here too, and it really bolsters your argument. Anyway, look, we've got something that we want to do right now. We've got another guest with us. In fact, let let me punch the button here. His name is Dave Peterson. Set it up for me, William. Who's Dave Peterson, and why are we bringing him on the air right now?

@@ -563,7 +563,7 @@ If you don't have to, if you can refuel at your filling station at the other end
 Yes.
 
 [00:28:31] Richard C. Hoagland:  
-Land on Mars, you slash the simple propellant tonnage by a factor of a hundred. That's where that number comes from. So since you're paying so much per pound, if you have 100 times less poundage,
+Land on Mars, you slash the simple propellant tonnage by a factor of 100. That's where that number comes from. So since you're paying so much per pound, if you have 100 times less poundage,
 
 [00:28:47] Art Bell:  
 Yes, obviously

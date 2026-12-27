@@ -119,7 +119,7 @@ And he said, you know, the girls were saying, "Well, what do you think's going o
 Yeah. Well, how many people do you think were out there?
 
 [00:23:04] Caller 2 (Joel):  
-I would say probably about a thousand.
+I would say probably about 1,000.
 
 [00:23:06] Art Bell:  
 1,000 people. Yeah. And how many people do you think started screaming? They saw something.

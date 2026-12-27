@@ -812,7 +812,7 @@ Well, I like to look at the big picture, and there's no point piddling with equi
 I mean, like Arecibo.
 
 [01:24:15] Michio Kaku:  
-The equipment that we have today is old; it's out of date, and we only use it part time. Now, last month, and this hit the newspapers. Last month, the Allen Telescope Array went online. Paul Allen is the co-founder of Microsoft. He's a billionaire, and he has funded to the tune of $25 million the Allen Telescope Array to jumpstart the SETI project to create the Manhattan Project of SETI. We're talking about up to 350. Count them, 350 radio telescope dishes, exclusively designed to look for extraterrestrial intelligence in outer space. 42 went online just last month, and eventually 350 will go online, and that should increase the sensitivity and search scans by about a factor of a thousand. So we're talking about 1,000 times more than all the accumulated SETI searches of the past.
+The equipment that we have today is old; it's out of date, and we only use it part time. Now, last month, and this hit the newspapers. Last month, the Allen Telescope Array went online. Paul Allen is the co-founder of Microsoft. He's a billionaire, and he has funded to the tune of $25 million the Allen Telescope Array to jumpstart the SETI project to create the Manhattan Project of SETI. We're talking about up to 350. Count them, 350 radio telescope dishes, exclusively designed to look for extraterrestrial intelligence in outer space. 42 went online just last month, and eventually 350 will go online, and that should increase the sensitivity and search scans by about a factor of 1,000. So we're talking about 1,000 times more than all the accumulated SETI searches of the past.
 
 [01:25:16] Art Bell:  
 So that's enough to get you excited.

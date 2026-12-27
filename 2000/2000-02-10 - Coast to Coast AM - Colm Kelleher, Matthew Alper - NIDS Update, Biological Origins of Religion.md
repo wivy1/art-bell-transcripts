@@ -384,7 +384,7 @@ Okay. Thank you.
 See you later. We're on the track, folks, and it's people like Colm who are getting us there.
 
 [00:42:02] Art Bell:  
-I tell you, it's going to get in your soul. I want to thank everybody who sent it to me. I got about 1,000 emails on this. One thousand, maybe more. You got to be careful what you ask for. But I did get it. Thank you all very much, all of you who helped me out with this one. It was a tough one to find.
+I tell you, it's going to get in your soul. I want to thank everybody who sent it to me. I got about 1,000 emails on this. 1,000, maybe more. You got to be careful what you ask for. But I did get it. Thank you all very much, all of you who helped me out with this one. It was a tough one to find.
 
 [00:42:39] Unknown Speaker 2:  
 Black
