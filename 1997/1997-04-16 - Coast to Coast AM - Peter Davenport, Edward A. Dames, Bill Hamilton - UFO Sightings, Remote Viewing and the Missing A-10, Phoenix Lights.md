@@ -983,10 +983,34 @@ Oh, okay.
 Yeah, that's where it came from. Thank you very much. First-time caller line, you're on the air with Peter Davenport and Art Bell.
 
 [01:14:52] Caller 14:  
-Yeah, Mr. Bell. Yes. And Mr. Davenport, I'd like to ask you a question. With all your expertise, why isn't it that any of these alien supposives show up in the metropolitan areas and whatnot? It always seems to be in these remote areas.
+Yeah, Mr. Bell.
+
+[01:14:54] Art Bell:  
+Yes.
+
+[01:14:54] Caller 14:  
+And Mr. Davenport.
+
+[01:14:56] Peter Davenport:  
+Yeah.
+
+[01:14:56] Caller 14:  
+I'd like to ask you a question. With all your expertise, why isn't it that any of these alien supposives show up in the metropolitan areas and whatnot? It always seems to be in these remote areas.
 
 [01:15:07] Art Bell:  
-Well, Phoenix, sir, is that metropolitan enough for you? Well, that's 2 million people, nearly or over now, I guess. 2 million people. That's pretty urban.
+Well, Phoenix, sir, is that metropolitan enough for you?
+
+[01:15:11] Caller 14:  
+Well, uh-
+
+[01:15:11] Art Bell:  
+That's two mil-
+
+[01:15:12] Caller 14:  
+That's true too.
+
+[01:15:12] Art Bell:  
+What is- 2 million people, nearly or over now, I guess. 2 million people. That's pretty urban.
 
 [01:15:18] Caller 14:  
 Yeah, that is quite urban. What do you think is going on, Art? Do you think we're going to be under invasion, or will we stir it up here?
@@ -1013,13 +1037,31 @@ That's right. There are a lot of variables there.
 All right, wild card line. You're on the air with Peter Davenport and Art Bell. Hi.
 
 [01:16:12] Caller 15 (Frank):  
-Yes, I. It's Frank in Seattle.
+Yes, uh, this is Frank in Seattle.
 
 [01:16:13] Art Bell:  
 Hi, Frank.
 
 [01:16:14] Caller 15 (Frank):  
-Hi, to Peter too. I met him on Saturday, so I think he may know who I am. Oh yes. I did enhancements of the picture of the these objects. Yes. On the satellite. Okay. One of them. There's actually two, as you somebody else called in about. Yes, there. That's correct. Okay. The other one is at approximately, latitude 51 degrees. I would say it is longitude approximately 140.
+Hi to Peter too. I met him on Saturday, so I think he may know who I am.
+
+[01:16:20] Peter Davenport:  
+Oh yes.
+
+[01:16:20] Caller 15 (Frank):  
+I did enhancements of the picture of the- these objects.
+
+[01:16:25] Art Bell:  
+Yes.
+
+[01:16:25] Caller 15 (Frank):  
+On the satellite. Okay. One of them. There's actually two, as you pr- uh, somebody else called in about.
+
+[01:16:31] Art Bell:  
+Yes, there- that's correct.
+
+[01:16:32] Caller 15 (Frank):  
+Okay. The other one is at approximately, oh, latitude 51 degrees, I would say it is, longitude approximately 140.
 
 [01:16:41] Art Bell:  
 Right.
@@ -1028,7 +1070,10 @@ Right.
 Okay. I enhanced it, and it's a rectangular type shape, on the other object.
 
 [01:16:49] Art Bell:  
-Really, really.
+Really?
+
+[01:16:49] Peter Davenport:  
+Really?
 
 [01:16:50] Caller 15 (Frank):  
 And it's pretty like square type, but rectangular. Okay, I mean each side is you know is pretty much about the same. The sides are just a little bit smaller on the sides, right and left, and it's a little bit longer on the top and the bottom. But it's perfectly you know like square. It's not like different types of are perfectly rectangular. I guess should say. Wow. Okay, that's one of them. Now the other one, okay, it is it has got a little bit of a chunk taken out. It's not perfectly rectangular.

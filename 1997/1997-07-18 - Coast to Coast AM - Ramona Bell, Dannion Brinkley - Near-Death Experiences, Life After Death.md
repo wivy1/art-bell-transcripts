@@ -386,10 +386,22 @@ Yeah, yeah, I'm still in the room. I'm in a place that I did not recognize becau
 Can you put words to it? I mean, how are you in a blue gray place but still in the same room? Can you make words that will help us visualize that?
 
 [00:40:21] Dannion Brinkley:  
-Yeah, I mean, I didn't know that I was in still in the room. My mindset was still wherever I was. It was more comfortable than the place that I had been because I wasn't burning. I could have some movement, and it was a kind of peaceful place around me.
+Yeah, I mean, I didn't know that I was in- still in the room. My mindset was still wherever I was. It was more comfortable than the place that I had been because I wasn't burning. I could have some movement-
+
+[00:40:35] Art Bell:  
+Okay.
+
+[00:40:35] Dannion Brinkley:  
+And there was a kind of peaceful place-
+
+[00:40:37] Art Bell:  
+Okay.
+
+[00:40:37] Dannion Brinkley:  
+Around me.
 
 [00:40:38] Art Bell:  
-It was like you were detached.
+So it was like you were detached.
 
 [00:40:39] Dannion Brinkley:  
 Oh, absolutely, I was detached, but I wasn't aware of that until I would appear to be have rolled over. You know, like I was floating on my back, and I roll over and I see myself lying across the bed, and I still I'm still amazed at what's happening. I have no way to grip it. I feel pretty good about it. I never thought I was dead. My mind was just studying, like one step removed from everything that was going on. I'm analyzing and looking at it. I'm watching them work on me, and yet never taken into consideration. I'll show you how dumb I am, Art. As I was watching Tommy and Sandy work on me, what was amazing to me was I could see that they had like energy fields around them. I'd never heard of auras or anything like that, and I would have never believed it if anybody had told me. I wouldn't have believed it. You couldn't have got me to believe it. But as I was watching them, they had fields of colors around them, and every word and every emotion appeared as a reflection of these colors that moved about eight or nine inches from their bodies. And I looked at myself and couldn't. And I thought to myself, Why didn't I have one of these color fields around me of energy? Color fields around me.

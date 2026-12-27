@@ -331,19 +331,37 @@ That's right. And what they visualize here is there's three patents. One is for 
 All right, all right. At that point, we have got to stop our energy and turn it over to the news. So, relax. You've got about seven minutes. We'll be back to you. My guest is Dr. Nick Begich, all the way from Alaska. He co-authored a book called Angels Don't Play This HAARP. Good morning, everybody. I'm Art Bell. My guest is Dr. Nick Begich. He co-authored a book called Angels Don't Play This HAARP. It's about a project in Alaska that you need to strain a little bit and listen to. For years, people have talked about mind control. This may be the real thing. We'll update you on what HAARP is and what it might be doing in just a moment. All right, I think that this is a wise thing to do. I know a lot of you are joining us, San Francisco and others, at this hour. So let us retrench. If you would like to send in a fax with a question for Dr. Begich, who is in Alaska, which, by the way, is where the HAARP project is located. My fax number is area code 702-727-8499, 702-727-8499. And it makes sense to begin this way. Hi, Art. I missed the first half hour or so of your show. Could you please tell us again, please, Doctor, what HAARP stands for?
 
 [00:41:17] Nicholas J. Begich:  
-Okay, it stands for the High Frequency Active Auroral Research Project. And what it really amounts to is HAARP is a very large radio frequency transmitter that sends an effective radiated power to the ionosphere, which is that upper portion between 50 and 650 miles, say above the Earth's surface, it sends up to 1 billion watts of effective radiated power. Wow! Wow! A gigawatt,
+Okay, it stands for the High Frequency Active Auroral Research Project. And what it really amounts to is HAARP is a very large radio frequency transmitter that sends an effective radiated power to the ionosphere, which is that upper portion between 50 and 650 miles, say above the Earth's surface, it sends up to 1 billion watts of effective radiated power.
 
 [00:41:46] Art Bell:  
-Billion watts.
+Wow!
+
+[00:41:46] Nicholas J. Begich:  
+That's one gigawatt.
+
+[00:41:46] Art Bell:  
+Wow! A billion watts?
 
 [00:41:48] Nicholas J. Begich:  
-That's correct. That's the effective radiated power. The input power is less than that, but there's a factor of what they call antenna gain. Gain.
+That's correct. That's the effective radiated power.
+
+[00:41:51] Art Bell:  
+Billion watts.
+
+[00:41:51] Nicholas J. Begich:  
+Now, the input power is less than that, but there's a factor of what they call antenna gain.
 
 [00:41:57] Art Bell:  
-Sure.
+Gain, sure.
 
 [00:41:58] Nicholas J. Begich:  
-So what you get, according to the government record, is 1,000 times antenna gain. So a megawatt in is a gigawatt out. That's a phase one. That's where this first phase is headed. Right now, it's running at about a third of that power, headed for a gigawatt within the next 12 months or so.
+So what you get, according to the government record-
+
+[00:42:01] Art Bell:  
+God.
+
+[00:42:01] Nicholas J. Begich:  
+Is 1,000 times antenna gain. So a megawatt in is a gigawatt out. That's a phase one. That's where this first phase is headed. Right now, it's running at about a third of that power, headed for a gigawatt within the next 12 months or so.
 
 [00:42:15] Art Bell:  
 All right. Question: We had all these reports of magnetic anomalies, tons of it went on for the whole night. Could the HAARP project cause such an anomaly?

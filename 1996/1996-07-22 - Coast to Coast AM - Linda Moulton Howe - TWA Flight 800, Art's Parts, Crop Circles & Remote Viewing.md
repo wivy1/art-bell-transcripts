@@ -874,7 +874,7 @@ Okay. Well, play it soon enough.
 Well, on the other hand, I can be talked into almost anything, Jason.
 
 [00:58:34] Caller 9 (Jason):  
-Bye.
+All right.
 
 [00:58:34] Art Bell:  
 Thanks.

@@ -1984,16 +1984,22 @@ And really ask your guides to help you stay centered. This is a young soul count
 Very few old souls actually reside on our planet.
 
 [01:58:09] Art Bell:  
-Yes, so I've heard. All right. Okay.
+Yes, so I've heard. All right.
 
 [01:58:12] Caller 21 (Marty):  
-Thanks so much.
+Okay, thanks so much.
 
 [01:58:12] Art Bell:  
 All right, thank you. West of the Rockies, you're on the air with the Jamison twins.
 
 [01:58:17] Caller 22 (Nadine):  
-Hi, this is Nadine calling from Newport Beach. Nadine, can you pick up for me?
+Hi, this is Nadine calling from Newport Beach.
+
+[01:58:20] Unknown Speaker 46:  
+Nadine, can you speak up?
+
+[01:58:20] Caller 22 (Nadine):  
+I listen to KABC 790.
 
 [01:58:21] Art Bell:  
 Of course.
@@ -2011,16 +2017,25 @@ Oh, I'm sorry. Can you hear me okay now?
 Much better.
 
 [01:58:30] Caller 22 (Nadine):  
-Okay, well I practice Buddhism too. I'm an SGI member as well. Yay! Up here, yeah.
+Okay, well I practice Buddhism too. I'm an SGI member as well.
+
+[01:58:34] Unknown Speaker 46:  
+Yay!
+
+[01:58:34] Unknown Speaker 47:  
+Oh!
+
+[01:58:34] Caller 22 (Nadine):  
+Up here, yeah.
 
 [01:58:35] Unknown Speaker 46:  
 Great.
 
 [01:58:35] Caller 22 (Nadine):  
-And I wanted to ask you. About 10 years ago, I used to go to a psychic in Colorado Springs, and she kept talking about world teachers, and one in particular that she would mention was Maitreya, saying that he would return. And she didn't really delve into it that much, but I just heard something on the radio today. I've been hearing things a little bit now, coming out talking about this Maitreya returning, being one, just one of the world teachers, one of many teachers. Oh,
+And I wanted to ask you. About 10 years ago, I used to go to a psychic in Colorado Springs, and she kept talking about world teachers, and one in particular that she would mention was Maitreya, saying that he would return. And she didn't really delve into it that much, but I just heard something on the radio today. I've been hearing things a little bit now, coming out talking about this Maitreya returning, being one, just one of the world teachers, one of many teachers.
 
 [01:59:01] Unknown Speaker 47:  
-Huh.
+Oh, uh-huh.
 
 [01:59:02] Caller 22 (Nadine):  
 Do you know anything on that?
@@ -3244,13 +3259,13 @@ Yes, sir.
 A week and a half ago, Linda Moulton Howe was talking about all the animals dying back on the East Coast. There were flocks of pelicans dying, and there were flocks of crows dying.
 
 [02:47:47] Art Bell:  
-That's
+That's right.
 
 [02:47:48] Caller 42 (Olin):  
-Right. And even the lobster beds in Maine
+And even the lobster beds in Maine-
 
 [02:47:51] Art Bell:  
-By the millions, sir. Actually,
+By the millions, sir, actually.
 
 [02:47:54] Caller 42 (Olin):  
 Yeah. Well, the rivers empty out, and the warm currents from the Gulf of Mexico go up the East Coast and carry the river effluence up to Maine, and I made the connection between the chemtrails being sprayed by the White United Nations cargo planes, and I was I'm beginning to think that that mixture of germs and viruses that they're spraying all over the country is beginning to kill off all of the wildlife in the air, on the land, and in the sea.
@@ -3265,19 +3280,19 @@ Well, they're getting ready to kill us all off in this, what's that, New Year's 
 You think so?
 
 [02:48:59] Caller 42 (Olin):  
-Well, yeah. United Nations peacekeeping soldiers from Germany and Russia are already in place in some of the closed military bases. Yeah,
+Well, yeah. United Nations peacekeeping soldiers from Germany and Russia are already in place in some of the closed military bases.
 
 [02:49:12] Art Bell:  
-But here's the problem. We're not going to really have a Y2K problem compared to, for example, Russia, which is going to be a complete disaster. So, if UN troops are going to be anywhere, they have to be in Russia, not here.
+Yeah, but here's the problem. We're not going to really have a Y2K problem compared to, for example, Russia, which is going to be a complete disaster. So, if UN troops are going to be anywhere, they have to be in Russia, not here.
 
 [02:49:27] Caller 42 (Olin):  
-Well, they should be, but the new world order is going to get started, this crisis for the Y2K might be the perfect opportunity to get people to give in with the idea that it's a computer failure instead of a deliberate takeover by turning off the power plants and blocking the highways in and out of main cities. So you
+Well, they should be, but the new world order is going to get started, this crisis for the Y2K might be the perfect opportunity to get people to give in with the idea that it's a computer failure instead of a deliberate takeover by turning off the power plants and blocking the highways in and out of main cities.
 
 [02:49:52] Art Bell:  
-Really believe
+So you really believe that will occur?
 
 [02:49:53] Caller 42 (Olin):  
-That, Bullocker? Well, I've heard that all of the police forces and military forces are all on active duty two weeks before New Year's Eve and two weeks after New Year's Eve, and on the
+Well, I've heard that all of the police forces and military forces are all on active duty two weeks before New Year's Eve and two weeks after New Year's Eve, and on the news-
 
 [02:50:08] Art Bell:  
 Well, yeah, but don't you think that that's appropriate for them to do? I mean, really, think about it. They have a job to serve and protect, and how can they protect us if they are not prepared for some kind of disaster?

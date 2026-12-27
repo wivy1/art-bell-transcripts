@@ -1910,13 +1910,31 @@ It doesn't seem that far-fetched to me at all. It seems actually quite likely be
 Of course.
 
 [02:16:07] Neil Slade:  
-Now, our brains work the same way. Actually, the computer is a simplified model of the way our brain works.
+Now, our brains work the same way. Actually, the computer is a simplified model
+
+[02:16:16] Art Bell:  
+Of course.
+
+[02:16:17] Neil Slade:  
+of the way our brain works.
 
 [02:16:19] Art Bell:  
 Neural pathways, yes.
 
 [02:16:20] Neil Slade:  
-That's right. Now, we're our brains are constantly radiating electrical magnetic energy. In fact, I believe this is how an MRI, or MRI, pardon me. Yes. It picks up. It sends a magnetic electromagnetic field particles. I'm not exactly sure how it works, but what it's doing is reflecting the amount of electrical activity that occurs in the brain. Any type of electrical device radiates energy, which can be picked up by magnets and measured. And it would seem to me that a computer can be manipulated by another object that is generating a stronger type of electromagnetic field, they're probably working on that same type of frequency.
+That's right. Now, our brains are constantly radiating electrical magnetic energy.
+
+[02:16:28] Art Bell:  
+Absolutely.
+
+[02:16:28] Neil Slade:  
+In fact, I believe this is how an RMI, or MRI, pardon me.
+
+[02:16:34] Art Bell:  
+Yes.
+
+[02:16:35] Neil Slade:  
+It picks up. It sends a magnetic, electromagnetical field particles. I'm not exactly sure how it works, but what it's doing is reflecting the amount of electrical activity that occurs in the brain. Any type of electrical device radiates energy, which can be picked up by magnets and measured. And it would seem to me that a computer can be manipulated by another object that is generating a stronger type of electromagnetic field, they're probably working on that same type of frequency.
 
 [02:17:25] Art Bell:  
 All right, well, right, I've got you. All right, let's go back to the phones. West of the Rockies, You're on the air with Neil Slade. Good morning.

@@ -2354,6 +2354,9 @@ That's really interesting.
 [02:28:29] Hank Wesselman:  
 Here it comes. All of them claim that they could not go into these very high frequency brainwave states until they had connection with these extraterrestrial beings, and all of them could step into it and out of it at will. All of them claim to see and connect with spirits. Some of them claim to have direct conscious connection with God. Now, having laid this out for me, Norman Don then asked the question: Could I achieve these expanded awareness states through my own volition? Now, these started for me back in the early 1980s, and this now is the middle 1990s. And in some way, which I don't fully understand consciously, my subconscious mind has learned how to do this. Has learned how to achieve these very powerful brainwave states in which my body is filled with power and I vision, I vision like traditional shamans. So the question was, could I do it? So I picked up the phone. He gave me his pager number, and I called him. This was the beginning of a most unusual relationship because, in talking to Norman Don, he was very excited. He wanted me to come to Chicago to run some tests on my brainwaves.
 
+[02:29:40] Art Bell:  
+Uh-huh.
+
 [02:29:40] Hank Wesselman:  
 And to make a long story short, with my teaching schedule and my workshop and seminar schedule, I couldn't go. So he came to California.
 
@@ -2367,10 +2370,10 @@ He brought his portable field unit with him, set up a lab in his hotel room here
 I got you.
 
 [02:30:40] Hank Wesselman:  
-And he's watching the screen, and the first words out of his mouth were, "Wow! You can really do it, can't you?" And I thought to myself, why would I say I could do it if and waste his time and mine? You know what I mean. I was peaked. He
+And he's watching the screen, and the first words out of his mouth were, "Wow! You can really do it, can't you?" And I thought to myself, why would I say I could do it if- and waste his time and mine? You know what I mean? I was piqued.
 
 [02:30:53] Art Bell:  
-Couldn't, and and so what was he registering?
+If you couldn't. And so what was he registering?
 
 [02:30:57] Hank Wesselman:  
 He said, "Can you do it again?" The guru could only do it twice. So over the next hour, I voluntarily induced this altered state of consciousness in which I vision, and in all dozen trials, my brainwaves were going out to 40 hertz.
@@ -2379,7 +2382,13 @@ He said, "Can you do it again?" The guru could only do it twice. So over the nex
 Wow!
 
 [02:31:12] Hank Wesselman:  
-Generating between 50 and 60 microvolts of amplitude. Wow! And interestingly, it was focused mostly in the frontal and prefrontal lobes of the brain, not in the temporal lobes.
+Generating between 50 and 60 microvolts of amplitude.
+
+[02:31:16] Art Bell:  
+Wow!
+
+[02:31:16] Hank Wesselman:  
+And interestingly, it was focused mostly in the frontal and prefrontal lobes of the brain, not in the temporal lobes.
 
 [02:31:24] Art Bell:  
 But the frontal lobes.

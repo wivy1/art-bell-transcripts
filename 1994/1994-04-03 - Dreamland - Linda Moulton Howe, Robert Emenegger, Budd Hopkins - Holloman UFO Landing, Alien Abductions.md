@@ -1247,16 +1247,37 @@ Okay.
 Budd Hopkins is my guest. Fascinating night. We'll be back with more in about five.
 
 [01:29:17] Caller 11:  
-A lot of the abduction accounts talk about implants, and it's like in the nose, nasal area. My question is, why don't we see these devices? And it would seem to me that if someone felt they had an implant in their nasal area, that they'd go and get some type of scan, like an MRI or a PET scan. Right. It seemed like it'd be really easy to detect something like that with the technology that we have today.
+A lot of the abduction accounts talk about implants, and
+
+[01:29:21] Art Bell:  
+Mm-hmm.
+
+[01:29:21] Caller 11:  
+it's like in the nose,
+
+[01:29:23] Budd Hopkins:  
+Right.
+
+[01:29:23] Caller 11:  
+nasal area. My question is, why don't we see these devices? And it would seem to me that if someone felt they had an implant in their nasal area, that they'd go and get some type of scan, like an MRI or a PET scan.
+
+[01:29:41] Budd Hopkins:  
+Right.
+
+[01:29:42] Caller 11:  
+It seemed like it'd be really easy to detect something like that with the technology that we have today.
 
 [01:29:48] Art Bell:  
 All right. Well, that is a good question.
 
+[01:29:50] Budd Hopkins:  
+Very good question.
+
 [01:29:50] Art Bell:  
-Very good question. And have we detected any, Budd?
+And have we detected any, Budd?
 
 [01:29:52] Budd Hopkins:  
-Yeah. Now, this is a complicated subject. I'm getting much more interested in as time goes on. There have I know now personally, of two cases where an X-ray indicated the presence of a strange object, and before the X-ray, before anybody could do anything about the situation, in one case the X-ray was not in the possession of the person with the implant until a week after it was taken. That person was re-abducted, found herself bleeding from the nostril when she woke up in the morning, and evidently our little friends in the sky had come back and removed it, as if when the X-ray was taken, some alarm bell goes off, so to speak, and they come and take it.
+Yeah. Now, this is a complicated subject I'm getting much more interested in as time goes on. There have been- I know now personally of two cases where an X-ray indicated the presence of a strange object, and before the X-ray, before anybody could do anything about the situation, in one case the X-ray was not in the possession of the person with the implant until a week after it was taken. That person was re-abducted, found herself bleeding from the nostril when she woke up in the morning, and evidently our little friends in the sky had come back and removed it, as if when the X-ray was taken, some alarm bell goes off, so to speak, and they come and take it.
 
 The second case happened to be a woman in whose child it was actually the child involved was about a five-year-old girl who had been having abduction experiences and she had an accident completely unconnected with UFOs. She fell off her bicycle or something such thing, and they thought she had fractured her skull and she was taken to the hospital. Whereupon the doctors, this again in Italy, discovered a strange object. By the time she was taken back to the army base where her father was stationed in Germany, and she was re-X-rayed again, the object was no longer there. Now I have those X-rays in my possession, and they, beyond any doubt, show foreign objects of metallic origin. These have been looked at by Dr. Paul Cooper, who is a neurosurgeon, who is a friend of mine who looks at such things for me.
 
