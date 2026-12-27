@@ -604,30 +604,42 @@ The how it finds you.
 Oh.
 
 [00:40:50] Caller 3:  
-Because I was following the Dead in 2003, and I was a part of that scene going coast to coast, and some guy offered me something looked like sesame seeds, but they were like dark and amber amberish color. It was quite experience, but the
+Because I was following the Dead in 2003, and I was a part of that scene going coast to coast, and some guy offered me something looked like sesame seeds, but they were like dark and amber amberish color. It was quite experience, but the real main thing-
 
 [00:41:12] Art Bell:  
-Well, that's one thing you never do is give somebody a drug that they're uninformed about. That's about the worst thing I can't even imagine receiving.
+Yeah, well, that's one thing you never do is give somebody a drug that they're uninformed about. That's about the worst thing I can't even imagine receiving.
 
 [00:41:22] Caller 3:  
-Well, see, there was Art the whole tour. There was talk about DMT going around that somebody was giving it out allegedly. But well, this isn't thing that.
+Well, see, there was- Art, the whole tour there was talk about DMT going around that somebody was divvying it out allegedly. But-
+
+[00:41:31] Joe Rogan:  
+Well, this isn't-
+
+[00:41:31] Caller 3:  
+Real thing that I was-
 
 [00:41:32] Art Bell:  
-Yeah, but
+Yeah, but-
 
 [00:41:33] Joe Rogan:  
 I'm sorry. Isn't this after Jerry Garcia was dead? Didn't he die in like the '90s?
 
 [00:41:37] Caller 3:  
-Yeah, yeah. But so
+Yeah, yeah. But-
 
 [00:41:38] Joe Rogan:  
-They kept touring.
+So they kept touring?
 
 [00:41:40] Caller 3:  
-Yeah, because if you think about, Joe, if you go back to the discography, there's they there's the other two guys sung a lot too, just as much as Jerry.
+Yeah, because if you think about, Joe, if you go back to the discography, there's the other two guys sung a lot too, just as much as Jerry.
 
-But the real point that I wanted to make tonight to really open your mind up a little bit more, you know, talking about the UFO community and stuff like that is, you know, I believe that mind altering substances is a gateway, you know, for us not to only be able to see interdimensional beings and extraterrestrials, but to communicate. But those substances are strong tools used in mind control and ritual abuse. And I'll take my comments off the air. Thank you guys. It's an honor to be talking out together.
+But the real point that I wanted to make tonight to really open your mind up a little bit more, you know, talking about the UFO community and stuff like that is, you know, I believe that mind altering substances is a gateway, you know, for us not to only be able to see interdimensional beings and extraterrestrials, but to communicate. But those substances are strong tools used in mind control and ritual abuse. And I'll take my comments off the air. Thank you guys.
+
+[00:42:16] Art Bell:  
+All right.
+
+[00:42:16] Caller 3:  
+And I'm humbled to be talking... both together.
 
 [00:42:17] Art Bell:  
 All right. Thank you very much. So, Joe, what do you think?

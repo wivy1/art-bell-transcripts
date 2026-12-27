@@ -1345,22 +1345,40 @@ Well, you see, it's a whole specialized field.
 But that's also true when Richard and I are discussing mythical and metaphoric things, even in forward speech. So, I'm not surprised. Nevertheless, I do follow what you two are saying.
 
 [01:28:36] Richard C. Hoagland:  
-Well, see, I mean, what, David, what's very impressive to me is before you and I ever met, before we had our first conversation, before I, you know, before Art ever sent you that first nasty interview, I was looking in the computer at the landing and liftoff times of various planetary missions, and what we found, and I've had aerospace experts and celestial mechanics totally verify, is that the quote coincidences of key religious alignments of these constellations, which were central to the ancient religious Egyptian calendar thousands of years ago, Art in Egypt, were showing up with incredible repetition and incredible coincidence over and over and over again.
+Well, look-
+
+[01:28:36] David John Oates:  
+See, I mean-
+
+[01:28:38] Richard C. Hoagland:  
+What, David, what's very impressive to me is before you and I ever met, before we had our first conversation, before I, you know, before Art ever sent you that first nasty interview, I was looking in the computer at the landing and liftoff times of various planetary missions, and what we found, and I've had aerospace experts and celestial mechanics totally verify, is that the quote coincidences of key religious alignments of these constellations, which were central to the ancient religious Egyptian calendar thousands of years ago, Art, in Egypt, were showing up with incredible repetition and incredible coincidence over and over and over again.
 
 [01:29:20] Art Bell:  
 All right, Richard, answer.
 
 [01:29:21] Richard C. Hoagland:  
-In the most non-religious activity of the 20th century, going into space.
+In the most non-religious activity of the 20th century,
+
+[01:29:23] Art Bell:  
+I've got you, an-
+
+[01:29:24] Richard C. Hoagland:  
+Going into space.
 
 [01:29:24] Art Bell:  
-I've got your answer time now. Is it the goddess? Is that her?
+I've got you. Answer time now. Is it the goddess? Is that her?
 
 [01:29:28] David John Oates:  
 I believe so. Yes.
 
 [01:29:30] Art Bell:  
-Thank you, David. Richard,
+Thank you, David.
+
+[01:29:30] David John Oates:  
+I believe so.
+
+[01:29:31] Art Bell:  
+Richard?
 
 [01:29:32] Richard C. Hoagland:  
 I didn't understand the question.
