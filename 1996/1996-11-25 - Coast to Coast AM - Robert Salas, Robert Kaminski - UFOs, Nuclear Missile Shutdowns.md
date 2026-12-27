@@ -802,13 +802,25 @@ He was the one that sent the projects up and told us what to do.
 Right.
 
 [00:44:01] Robert Kaminski:  
-He called me and says, Bob, stop everything you're doing. I says, Stop everything. What do you mean? He says, Just stop it. I said, Just don't do any more. I says, Well, do we have to submit a final report? He says no, no final report. Now this is very strange because every time you spend government money on an engineering port, you have to send in a report of what you did.
+He called me and says, Bob, stop everything you're doing. I says, Stop everything. What do you mean? He says, Just stop it. I said, Just don't do any more. I says, Well, do we have to submit a final report? He says no, no final report. Now this is very strange because every time you spend government money
 
-[00:44:25] Art Bell:  
+[00:44:21] Art Bell:  
 You bet.
 
+[00:44:21] Robert Kaminski:  
+on an engineering port, you have to send in a report of what you did.
+
+[00:44:25] Art Bell:  
+You bet. And they-
+
 [00:44:26] Robert Kaminski:  
-In this case, they said stop. No report. They said stop. Do not submit a final report. And then he told me this is under the table. It's been rumored that there was a UFO over the launch control facility that knocked out those 10 birds.
+In this case-
+
+[00:44:27] Art Bell:  
+They said stop. No report.
+
+[00:44:28] Robert Kaminski:  
+They said stop. Do not submit a final report. And then he told me this is under the table. It's been rumored that there was a UFO over the launch control facility that knocked out those 10 birds.
 
 [00:44:42] Art Bell:  
 Holy smokes!

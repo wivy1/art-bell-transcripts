@@ -986,13 +986,13 @@ Yes, I think that's correct.
 Are you optimistic or pessimistic with regard to our destroying ourselves? You know, we've got good old element 92, and even though the Cold War is, you know, not so cold anymore. These weapons still exist. In fact, today it seems like we're worried more about mass death than we ever have been before, and the threat seems bigger than it ever has been before. Perhaps not for total extinction, although you can't rule that one out either. So, are you optimistic or pessimistic with the way things are going right now? Nuclear proliferation in mind, and mass weapons of mass destruction being built at light speed, all this sort of stuff going on. Are you generally optimistic or pessimistic?
 
 [01:24:31] Paul J. Steinhardt:  
-Well, I'm generally an optimist, and since it's an attitude, it's a little hard to justify in any detailed way. But I generally feel that we have figured out more how to do good things than how to do bad things, and when we've created these weapons of mass destruction, we have also figured out how to use them thus far in any massively destructive way.
+Well, I'm generally an optimist, and since it's an attitude, it's a little hard to justify in any detailed way. But I generally feel that we have figured out more how to do good things than how to do bad things, and when we've created these weapons of mass destruction, we have also figured out how to avoid using them thus far in any massively destructive way.
 
 [01:25:04] Art Bell:  
-Have you?
+Have you been-
 
 [01:25:04] Paul J. Steinhardt:  
-I imagine though the incidents of usage over time, but-
+I imagine there'll be incidents of usage over time, but-
 
 [01:25:08] Art Bell:  
 Yes.
