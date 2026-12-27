@@ -563,7 +563,7 @@ I mean, so many exorcisms seem to involve the removal of a spirit that is, to ou
 [00:36:03] James R. Lewis:  
 Yeah. Well, I think that even if we say that in all those cases it's a case of a soul who was human trying to get back, that if that soul is willing to dominate another person to override their will to take over possession of their body, yes, we're talking about a soul that that's not very ethical.
 
-So that whether whether one whether one wants to believe in a devil doing that or not, interesting question.
+So that whether one wants to believe in a devil doing that or not, interesting question.
 
 [00:36:43] Art Bell:  
 The ethics of somebody else, one would think that everybody would strive for life, and that holding, grabbing, and holding life, even if it happened to be in somebody else's body, might be argued as ethical. I don't know.

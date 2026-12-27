@@ -320,7 +320,7 @@ The tunnels. If we had stereo of the tunnels, we'd be able to instantly dismiss 
 Yes.
 
 [00:25:42] Richard C. Hoagland:  
-Jim went the next mile and he said some very critical things for everybody who's listening tonight, particularly all the folks over at the Enterprise Mission Conference. The first thing I asked was, well, where the heck is the IR and color from Odyssey?
+Jim went the next mile and he said some very critical things for everybody who's listening tonight, particularly all the folks over at the Enterprise Mission Conference. The first thing I asked was, "well, where the heck is the IR and color from Odyssey?"
 
 [00:25:54] Art Bell:  
 Right.
