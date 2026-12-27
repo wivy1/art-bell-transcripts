@@ -38,7 +38,13 @@ Well, he has said that we could at least describe him as a professor in a major 
 So. so in other words, I guess what I was getting at is he is well qualified to be doing what he's doing.
 
 [00:07:36] Linda Moulton Howe:  
-Well, in terms of a professor in a university with major lab facilities who is able to help us and doing so really on his own time, this is as good as we could possibly have at this point because in so much of these investigations, the kind of analysis that we need on a lot of things is so expensive. If you go to outside labs, oh yes, several of us, ranging from Budd Hopkins in abductions to a variety of other people, Stanton Friedman. We need colleagues that are in universities or labs who are willing to help with these difficult subjects, and this man is one of those who has helped us for the last half dozen years, and his work has always been very, very good.
+Well, in terms of a professor in a university with major lab facilities who is able to help us and doing so really on his own time, this is as good as we could possibly have at this point because in so much of these investigations, the kind of analysis that we need on a lot of things is so expensive. If you go to outside labs,
+
+[00:08:03] Art Bell:  
+Oh yes.
+
+[00:08:04] Linda Moulton Howe:  
+That several of us, ranging from Budd Hopkins in abductions to a variety of other people, Stanton Friedman. We need colleagues that are in universities or labs who are willing to help with these difficult subjects, and this man is one of those who has helped us for the last half dozen years, and his work has always been very, very good.
 
 [00:08:28] Art Bell:  
 Okay.

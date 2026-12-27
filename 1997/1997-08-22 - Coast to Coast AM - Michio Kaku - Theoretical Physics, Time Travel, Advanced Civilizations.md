@@ -1320,10 +1320,10 @@ Yucca Mountains.
 A Yucca Mountain, indeed. And it looks as though it's going through. What's called the Screw Nevada bill is plowing through now. And should I be concerned?
 
 [02:28:42] Michio Kaku:  
-I think you should be concerned because geologists have looked at the stability of that site, and many geologists say that over 10,000 years there have been flooding. There's been tremendous rainfalls, and what looks like a desert today, a few thousand years ago wasn't a desert. And as
+I think you should be concerned because geologists have looked at the stability of that site, and many geologists say that over 10,000 years there have been flooding. There's been tremendous rainfalls, and what looks like a desert today, a few thousand years ago wasn't a desert. And-
 
 [02:28:59] Art Bell:  
-A matter of fact, here comes El Nino.
+As a matter of fact, here comes El Nino.
 
 [02:29:01] Michio Kaku:  
 Yeah, and you know things are water soluble. Cesium-137, strontium-90, iodine-131. They're all water soluble, and that's what could make them so dangerous. If there is flooding, if there's an earthquake, these are, of course, on geological time frames. We're not talking about tomorrow.

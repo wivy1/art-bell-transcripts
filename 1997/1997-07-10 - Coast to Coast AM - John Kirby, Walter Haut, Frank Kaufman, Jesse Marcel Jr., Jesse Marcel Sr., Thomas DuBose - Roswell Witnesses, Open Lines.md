@@ -176,16 +176,16 @@ Well, that's quite a lineup. That's quite a lineup, and I remember vaguely the c
 Yeah, you were kind enough when I did get a hold of the tape. You were kind enough to put me on the air, and we played that one night. So that was about two years ago.
 
 [00:14:47] Art Bell:  
-All right. Well, if we have time, I don't know how long each one of these is. About
+All right. Well, if we have time, I don't know how long each one of these is.
 
 [00:14:54] John Kirby:  
-Two minutes each, maybe less.
+They're about two minutes each, maybe less.
 
 [00:14:55] Art Bell:  
 About all right. Why don't we go ahead and do one? Why don't we begin one now?
 
 [00:14:59] John Kirby:  
-Okay, Art. Would you mind if I give a brief history of the incidents of people?
+Okay, Art. Would you mind if I give a brief history of the incident so people can get it in context?
 
 [00:15:02] Art Bell:  
 No, of course not. Of course not. Go right ahead.

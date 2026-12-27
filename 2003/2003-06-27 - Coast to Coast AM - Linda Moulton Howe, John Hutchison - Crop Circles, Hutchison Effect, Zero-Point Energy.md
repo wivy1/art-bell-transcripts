@@ -416,10 +416,16 @@ Oh, it's about only hundred, about 100 watts RF.
 100 watts of RF. All right, and
 
 [00:51:34] John Hutchison:  
-Because you get detected down by the Department of Transport up here in Canada, if you were like, oh, what's going on? You're
+Because you get detected down by the Department of Transport up here in Canada, if you're like, uh-oh, what's going on here?
 
 [00:51:41] Art Bell:  
-Probably safe going into a dummy load, but I mean, still, yeah, Is the dummy load the thing you're trying to levitate?
+You're probably safe going into a dummy load, but I mean, still,
+
+[00:51:44] John Hutchison:  
+Yeah.
+
+[00:51:45] Art Bell:  
+Is the dummy load the thing you're trying to levitate?
 
 [00:51:48] John Hutchison:  
 No, no. What is forming art? Is there's been some interesting scientific papers? I guess I should have sent you there. But

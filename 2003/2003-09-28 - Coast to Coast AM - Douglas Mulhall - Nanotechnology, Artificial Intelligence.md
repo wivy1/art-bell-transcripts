@@ -608,7 +608,13 @@ I would put in the word yet.
 Yet.
 
 [00:57:43] Douglas Mulhall:  
-I would say when people have tried to predict technologies in the past, and I'll just give an example that I give in the book *Our Molecular Future*, sometimes they can be very right, and sometimes they can just be off by a generation. For example, 100 years ago, if you went to a guy on a farm somewhere in Tennessee and told him that his grandchildren would be working in skyscrapers and flying around the world and landing on the moon,
+I would say when people have tried to predict technologies in the past, and I'll just give an example that I give in the book *Our Molecular Future*, sometimes they can be very right, and sometimes they can just be off by a generation. For example, 100 years ago, if you went to a guy on a farm somewhere in Tennessee and told him that his grandchildren would be working in skyscrapers and flying around the world
+
+[00:58:14] Art Bell:  
+Uh-huh.
+
+[00:58:14] Douglas Mulhall:  
+And landing on the moon,
 
 [00:58:15] Art Bell:  
 Yes,
@@ -617,10 +623,10 @@ Yes,
 He would have kicked you off his land.
 
 [00:58:18] Art Bell:  
-Absolutely. As
+Absolutely.
 
 [00:58:19] Douglas Mulhall:  
-Crazy. So the point is that certain forecasts actually have come true, and other forecasts have been way off the mark. But I think it's more a question of time rather than whether or not they will occur.
+As crazy. So the point is that certain forecasts actually have come true, and other forecasts have been way off the mark. But I think it's more a question of time rather than whether or not they will occur.
 
 [00:58:33] Art Bell:  
 Well, with regard to nanotechnology, we can look at what was promised. I can recall talking to people like yourself a few years ago, and at that point, nanotechnology was the gleam in the eye of a person like yourself. And now we have practical application already, so it does look like this is taking off quick.

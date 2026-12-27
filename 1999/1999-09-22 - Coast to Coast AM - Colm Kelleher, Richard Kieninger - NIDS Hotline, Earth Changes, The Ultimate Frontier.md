@@ -438,10 +438,16 @@ No. That's not. That's not what I've been told. The principal thing is that the 
 Well, that'd be a well, okay, a pole tilt. In other words,
 
 [00:50:49] Richard Kieninger:  
-That's not the major thing. It's just that that the Earth itself will stay pretty stable, but the surface of the very thin crust that everybody is riding on. Yeah, yeah. Very important. Does yeah that will slip. The whole thing is just resting on liquid magma, which is kind of like tar, and that's consistency. But if it starts to move, it doesn't have too much difficulty. I've my studies from just what geologists talk about, even though they don't publish it in high school books, is that there have been three separate areas that have been the site of heavy polar ice in the past. That the I think that the principal ones, and I'm not exactly certain in which order that occurs, but the Caspian Sea is still rebounding from heavy weight of ice on it. As the magma gradually fills in underneath of the site where the a mile or two mile thick layer of ice has been, you know, it slowly rebounds to its former altitude again. The Sudan Basin, which is in Africa, and of course Hudson Bay, which is to the north of us, all have been polar sites within the past 30,000 years, and that's an average of 10,000 years between a shift. So this apparently is something that's built into our planet, perhaps for renewal. You know, one of the things that happens is the rain leaches out minerals from the ground. We lose the micro minerals that are so essential to proper plant growth and to all the animals, including us, who eat those plants. And a way of renewing it is by submerging the land under the ocean or killing it with volcanic ash. That's
+That's not the major thing. It's just that that the Earth itself will stay pretty stable, but the surface of the very thin crust that everybody is riding on. Yeah, yeah. Very important. Does yeah that will slip. The whole thing is just resting on liquid magma, which is kind of like tar, and that's consistency. But if it starts to move, it doesn't have too much difficulty. I've my studies from just what geologists talk about, even though they don't publish it in high school books, is that there have been three separate areas that have been the site of heavy polar ice in the past. That the I think that the principal ones, and I'm not exactly certain in which order that occurs, but the Caspian Sea is still rebounding from heavy weight of ice on it. As the magma gradually fills in underneath of the site where the a mile or two mile thick layer of ice has been, you know, it slowly rebounds to its former altitude again. The Sudan Basin, which is in Africa, and of course Hudson Bay, which is to the north of us, all have been polar sites within the past 30,000 years, and that's an average of 10,000 years between a shift. So this apparently is something that's built into our planet, perhaps for renewal. You know, one of the things that happens is the rain leaches out minerals from the ground. We lose the micro minerals that are so essential to proper plant growth and to all the animals, including us, who eat those plants. And a way of renewing it is by submerging the land under the ocean.
+
+[00:52:57] Art Bell:  
+It's like tilling-
+
+[00:52:57] Richard Kieninger:  
+Or dusting it with volcanic ash.
 
 [00:52:58] Art Bell:  
-Like a farmer who tills his land. In other words, you plow it all up and turn it under.
+That's like a farmer who tills his land. In other words, you plow it all up and turn it under.
 
 [00:53:06] Richard Kieninger:  
 Well, it's a renewal system that apparently has been essential for our survival.
