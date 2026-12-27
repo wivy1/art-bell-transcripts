@@ -395,10 +395,10 @@ Yeah, I've got that. I have a question, Richard. The constant of gravity. Then a
 No, we're saying the former. It has never been a constant.
 
 [00:27:52] Art Bell:  
-It has never been a constant.
+It has never been a constant. All right.
 
 [00:27:53] Richard C. Hoagland:  
-It is only in the current models of physics that it's constant.
+It is only in the current models of physics that it's been assumed to be a constant.
 
 [00:27:59] Art Bell:  
 So their constant is wrong.
@@ -2144,10 +2144,10 @@ Yes,
 That part of the world. It's now ironic at the close of this cycle, if that's what we're dealing with, as we approach the end of the century and are approaching some penultimate climax in this long hyperdimensional trend curve we've talked about. These two nations, where the Vedas were written, where the idea of destroyer of worlds originated, mouthed by the father of the American atomic bomb, we are looking at the specter of those two nations now, which really is one nation just divided. Armed with that technology, and maybe that can bring a standoff peace, like it did in the Cold War between us and the Soviet Union.
 
 [02:30:07] Art Bell:  
-Maybe, maybe.
+Maybe.
 
 [02:30:08] Richard C. Hoagland:  
-But the interesting wrinkle in this is that if we develop believe the Black Projects have given us and kept secret?
+Maybe. But the interesting wrinkle in this is that if we develop the hyperdimensional tools that I believe the Black Projects have given us and kept secret?
 
 [02:30:18] Art Bell:  
 Yes.

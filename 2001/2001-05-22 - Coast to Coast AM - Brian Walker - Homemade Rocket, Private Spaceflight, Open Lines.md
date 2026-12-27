@@ -881,28 +881,46 @@ Well, there again, the weightless thing only is going to occur when I'm reaching
 There'll be a short, at least, moment of ah.
 
 [01:13:19] Brian Walker:  
-Oh, there'll be that one point, and
+Oh, there'll be that one point, and actually-
 
 [01:13:21] Art Bell:  
-Kind of like when Roadrunner gets out at the end of as far as you can go into clear space, and he's got a moment of ah, and then he looks down.
+Kind of like when Roadrunner gets out at the end of as far as he can go into clear space.
+
+[01:13:26] Brian Walker:  
+And then he looks down.
+
+[01:13:26] Art Bell:  
+And he's got a moment of ah.
+
+[01:13:28] Brian Walker:  
+Yeah.
+
+[01:13:28] Art Bell:  
+And then he looks down.
 
 [01:13:29] Brian Walker:  
-No, that's the coyote. The Roadrunner always looks at the bottom.
+No, that's the coyote. The Roadrunner always survives.
 
 [01:13:31] Art Bell:  
-Coyote. All right. Well, whichever you know what I mean, right?
+Coyote. Yeah, all right. Well, whichever.
+
+[01:13:32] Brian Walker:  
+The coyote.
+
+[01:13:33] Art Bell:  
+You know what I mean, right?
 
 [01:13:34] Brian Walker:  
-Next stretches, he holds up a little sign that says the end.
+His neck stretches and he holds up a little sign that says the end.
 
 [01:13:36] Art Bell:  
 That's right.
 
 [01:13:39] Brian Walker:  
-I don't plan on bringing a little sign with me though that says the end.
+I don't plan on bringing a little sign with me though that says the end, so-
 
 [01:13:42] Art Bell:  
-So at 35 miles, nobody would even hear you scream.
+At 35 miles, nobody would even hear you scream.
 
 [01:13:45] Brian Walker:  
 No.
