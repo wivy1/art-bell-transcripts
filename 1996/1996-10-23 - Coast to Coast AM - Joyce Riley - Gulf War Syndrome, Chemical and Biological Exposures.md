@@ -413,13 +413,25 @@ That's correct.
 Fifteen thousand. That's a lot of deaths. And just as we were coming to the top, they are. I said, "Well, what does it say on all of these fifteen thousand death certificates?
 
 [00:46:17] Joyce Riley:  
-Some of them cite cardiomyopathy or enlarged heart. The title idiopathic cardiomyopathy, meaning the heart enlarged. We don't know why. And the lay term for that is now being called the exploding heart syndrome. We believe and have seen that when the Mycoplasma incognitus attacks the heart, it causes the heart to enlarge. They have a very fast pulse rate, and they end up getting a heart essentially the size of their chest cavity. Upon death, an autopsy is done, and a very large heart is found. Well, obviously, that is not a "quote unquote" Gulf War illness. That is simply cardiomyopathy. However, it really is a byproduct of the Gulf War because we're seeing these 27-year-old men that are dying of this, and also 27-year-old men that are on transplant lists to receive heart transplants. And I have received phone calls from many of them. The other thing that we are seeing is severe staph and strep infections. I have in front of me pictures of a young man who went to the Persian Gulf as a very healthy, robust paratrooper, and when he returned, he had an incredible staph infection. The family was told by the VA, "We will have to remove his entire skin." It was done. I literally have those pictures in front of me. Excuse me.
+Some of them cite cardiomyopathy or enlarged heart. The title idiopathic cardiomyopathy, meaning the heart enlarged. We don't know why. And the lay term for that is now being called the exploding heart syndrome. We believe and have seen that when the Mycoplasma incognitus attacks the heart, it causes the heart to enlarge. They have a very fast pulse rate, and they end up getting a heart essentially the size of their chest cavity. Upon death, an autopsy is done, and a very large heart is found. Well, obviously, that is not a "quote unquote" Gulf War illness. That is simply cardiomyopathy. However, it really is a byproduct of the Gulf War because we're seeing these 27-year-old men that are dying of this, and also 27-year-old men that are on transplant lists to receive heart transplants. And I have received phone calls from many of them. The other thing that we are seeing is severe staph and strep infections. I have in front of me pictures of a young man who went to the Persian Gulf as a very healthy, robust paratrooper, and when he returned, he had an incredible staph infection. The family was told by the VA, "We will have to remove his entire skin." It was done. I literally have those pictures in front of me of this young man.
 
 [00:47:37] Art Bell:  
-Excuse me. His entire skin.
+Excuse me. Excuse me. His entire skin?
 
 [00:47:39] Joyce Riley:  
-That is correct. Anyone who wants to see the story about this can see the American Legion magazine of August 6th, in which they removed every inch of this man's skin and said that they would transplant him with pig skin. What? They did, yes, sir. They did. It did not work, and he died about three weeks later. Two weeks later, his child was born. Now, here is the insult of all insults: the family applied for compensation for this young child that was born, who is now three years of age. And I don't mind telling you, it's the Riley and Arlie Siepkin family of Plainfield, Iowa. They have given me permission to use his name. Their young son Scott was 27 at the time of the war. Yes, he died a horrible, incredibly torturous death. But this is the insult of all insults. When he returned, the VA told the family that he was a healthy young 27-year-old man. When he went to the Persian Gulf, he must have wanted to think himself into an illness.
+That is correct. Anyone who wants to see the story about this can see the American Legion magazine of August 6th, in which they removed every inch of this man's skin
+
+[00:47:49] Art Bell:  
+God!
+
+[00:47:49] Joyce Riley:  
+And said that they would transplant him with pig skin.
+
+[00:47:52] Art Bell:  
+What?
+
+[00:47:53] Joyce Riley:  
+They did, yes, sir. They did. It did not work, and he died about three weeks later. Two weeks later, his child was born. Now, here is the insult of all insults: the family applied for compensation for this young child that was born, who is now three years of age. And I don't mind telling you, it's the Riley and Arlie Siepkin family of Plainfield, Iowa. They have given me permission to use his name. Their young son Scott was 27 at the time of the war. Yes, he died a horrible, incredibly torturous death. But this is the insult of all insults. When he returned, the VA told the family that he was a healthy young 27-year-old man. When he went to the Persian Gulf, he must have wanted to think himself into an illness.
 
 [00:48:43] Art Bell:  
 Oh my God!

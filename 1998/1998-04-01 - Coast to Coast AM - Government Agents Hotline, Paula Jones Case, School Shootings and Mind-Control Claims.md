@@ -643,22 +643,52 @@ Well, earlier you were talking to the gentleman I believe was the first caller f
 Oh, yes. I've got. I've got a customs letterhead here. Believe me, here this guy was real.
 
 [00:36:42] Caller 7:  
-Right now, he mentioned. I have actually two comments here. He mentioned that occasionally there are outbound inspections. That's right. Of vehicles leaving our country.
+Right now, he mentioned. I have actually two comments here. He mentioned that occasionally there are outbound inspections.
+
+[00:36:51] Art Bell:  
+That's right.
+
+[00:36:52] Caller 7:  
+Of vehicles leaving our country.
 
 [00:36:53] Art Bell:  
 Yes, and I'm sure that's correct.
 
 [00:36:54] Caller 7:  
-Right. I just wanted to mention, and I'm not sure why he didn't bring it up. Just in the last couple weeks here in San Diego, they had one of those outbounds by our agents, and they seized a late model minivan containing $1.3 million in large, fresh U.S. currency. Wow. Yeah. And so that kind of thing is going on all the time.
+Right. I just wanted to mention, and I'm not sure why he didn't bring it up. Just in the last couple weeks here in San Diego, they had one of those outbounds by our agents, and they seized a late model minivan containing $1.3 million in large, fresh U.S. currency.
+
+[00:37:15] Art Bell:  
+Wow!
+
+[00:37:16] Caller 7:  
+Yeah. And so that kind of thing is going on all the time.
 
 [00:37:19] Art Bell:  
 I'm sure it is, and you can only wonder why that kind of money would be headed down into Mexico in a minivan, and there could be a lot of reasons.
 
 [00:37:27] Caller 7:  
-Well, their immediately stated reason, and most common one, of course, drug laundered drug money, right? Going back to the source. But there's a lot easier ways to launder money. I mean, you can send it offshore, you send it to the Caymans, or you know wherever the latest easy to send to place is. Right. Under
+Well, their immediately stated reason, and most common one, of course.
+
+[00:37:31] Art Bell:  
+Drugs.
+
+[00:37:32] Caller 7:  
+Laundered drug money, right.
+
+[00:37:33] Art Bell:  
+Yeah.
+
+[00:37:33] Caller 7:  
+Going back to the source.
+
+[00:37:34] Art Bell:  
+Yeah. But there's a lot easier ways to launder money. I mean, you can send it offshore, you send it to the Caymans, or you know wherever the latest easy to send to place is.
+
+[00:37:45] Caller 7:  
+Right.
 
 [00:37:45] Art Bell:  
-It through there. So,
+Launder it through there. So,
 
 [00:37:47] Caller 7:  
 Oh yeah, there's a lot offshore. You know, there are ways that it can very rarely be traced, even. But apparently, there was something of a little different nature, possibly a large buy or something going on.

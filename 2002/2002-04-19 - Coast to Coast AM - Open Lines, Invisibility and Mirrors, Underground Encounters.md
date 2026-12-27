@@ -2861,10 +2861,16 @@ And we were brought out from Virginia, steamed out, and not to give you specific
 Yes, sir.
 
 [02:49:03] Caller 31 (Mark):  
-But upon diving, we went down, like I say, just under a mile and a half, and we contacted the vessel, which we immediately recognized not as a submarine, but more of an aircraft. Of communications back to the top, we were told to go observe, photograph, determine what we have. We thought at that point we had possibly a Russian or Korean aircraft with some type of contained weapon source. So as we went
+But upon diving, we went down, like I say, just under a mile and a half, and we contacted the vessel, which we immediately recognized not as a submarine, but more of an aircraft. Of communications back to the top, we were told to go observe, photograph, determine what we have. We thought at that point we had possibly a Russian or Korean aircraft with some type of contained weapon source. So
 
 [02:49:39] Art Bell:  
-In, yeah, that would be logical.
+Okay.
+
+[02:49:39] Caller 31 (Mark):  
+As we went in
+
+[02:49:40] Art Bell:  
+Yeah, that would be logical.
 
 [02:49:41] Caller 31 (Mark):  
 We went in, and this particular vessel was partially in the mud, submerged or buried under some mud, had been there for some period of time.
@@ -2879,7 +2885,7 @@ What we saw was the, I would say the the rear two thirds. It was a triangular sh
 Triangular.
 
 [02:50:04] Caller 31 (Mark):  
-Triangle. In best way to describe it, it would be nosed in with about two thirds exposed to the back.
+Triangle shape. And best way I could describe it, it would be nosed in with about two thirds exposed to the back.
 
 [02:50:10] Art Bell:  
 Yes, sir.

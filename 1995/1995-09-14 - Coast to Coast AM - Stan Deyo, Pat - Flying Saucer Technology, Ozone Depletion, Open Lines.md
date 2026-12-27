@@ -25,13 +25,25 @@ Well, first of all, I went to the Air Force Academy as a cadet, and while I was 
 All right, all right. Already, Stan, you're going to get ahead of me. Now we've got to reduce this down to what the average person can understand. I'm a little technically minded, but when you begin talking about new propulsion systems, explain to a layman how that might work.
 
 [00:12:32] Stan Deyo:  
-Well, all right. Most aircraft have to race down a runway until they can get the relative airspeed up to the point that it lifts the craft off the ground, reducing the pressure over the top of the wing. of craft that I was designing did not have to have a runway. They were like a vertical takeoff device that would whirl the air around them in a vortex out the center and around and underneath. And like a bumblebee, they would then lift into the air and fly by pulling a vacuum in front of them. They never pushed their way through the air. They could go very fast, somewhat like a smoke ring at 20,000 miles an hour.
+Well, all right. Most aircraft have to race down a runway until they can get the relative airspeed up to the point that it lifts the craft off the ground, reducing the pressure over the top of the wing.
+
+[00:12:45] Art Bell:  
+Right.
+
+[00:12:46] Stan Deyo:  
+These kind of craft that I was designing did not have to have a runway. They were like a vertical takeoff device that would whirl the air around them in a vortex out the center and around and underneath. And like a bumblebee, they would then lift into the air and fly by pulling a vacuum in front of them. They never pushed their way through the air. They could go very fast, somewhat like a smoke ring at 20,000 miles an hour.
 
 [00:13:12] Art Bell:  
 Oh my God! Can you tell us where this research took place?
 
 [00:13:20] Stan Deyo:  
-Well, what I was doing was in my own private lab at home. A lot of mathematics and some electronics tests. I never really figured out how they knew exactly what I was doing, but Teller and Maxwell's people from Lawrence Livermore approached me privately and knew everything I was doing. They had been there and done that in the mid '50s, a long time before me. So,
+Well, what I was doing was in my own private lab at home. A lot of mathematics and some electronics tests. I never really figured out how they knew exactly what I was doing, but Teller and Maxfield's people from Lawrence Livermore approached me privately
+
+[00:13:36] Art Bell:  
+Uh-huh.
+
+[00:13:36] Stan Deyo:  
+And knew everything I was doing. They had been there and done that in the mid '50s, a long time before me. So,
 
 [00:13:44] Art Bell:  
 All right. How did that? As they approached you, on what basis did they take you way down to Australia?

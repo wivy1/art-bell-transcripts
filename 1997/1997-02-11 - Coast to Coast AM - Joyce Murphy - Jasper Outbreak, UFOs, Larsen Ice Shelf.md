@@ -811,7 +811,7 @@ You are welcome, sir, and welcome back, Art.
 Thank you. It's good to be back. So there you have it, Jasper, Arkansas. Something very strange going on. And if you would, Joyce, for the people who just joined us, again, beginning some days ago, the children came in from playground, collapsed literally on the gym floor, complaining of symptoms of what?
 
 [00:49:41] Joyce Murphy:  
-A really bad headache that led to a rash. I'm not sure what order, but I think the headache was first, and they were feeling very tired. Of leaves was one of the symptoms, and lethargic, I think, and then had breathing difficulties later, and broke out in a rash, a really bad rash.
+A really bad headache that led to a rash. I'm not sure what order, but I think the headache was first, and they were feeling very tired, I believe, was one of the symptoms, and lethargic, I think, and then had breathing difficulties later, and broke out in a rash, a really bad rash.
 
 [00:50:04] Art Bell:  
 A really bad rash, and some were taken to the hospital. The emergency workers who came in contact with them also got sick, and then those who came in contact with only their clothing got sick.

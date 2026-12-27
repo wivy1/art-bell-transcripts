@@ -1484,10 +1484,22 @@ Yes. Yes.
 It was everything was flat up there. That it was like there was an intersection, like a crossroads, like place there.
 
 [01:57:32] Art Bell:  
-Okay, we're running short on time. Okay.
+Okay, we're running short on time.
 
 [01:57:34] Caller 16 (Linda):  
-Anyway, we my we all got out of my father's car, and we had been there for maybe 30 seconds, looking around, there was a fresh grave over to the side, and you know how they lay the flowers down on a grave, which okay, all these flowers were blown all over the place. All of a sudden, from nowhere, we had no idea from where appears this car, and it's a old black car. My dad, my dad's dead now, but he said it was like an maybe an old Packard or something like that, or Dodge or something. Yes, but it looked like was absolutely brand new. This one guy, the guy that was the driver, just got out and stood by the car, and the other guy started coming around and came over and said, and I was trying. It seemed so surreal because I was trying to figure out where you got to get it out, man. Where did we start? Thirty seconds. Anyway, the guy asked us where. He said, "What business do you have here?" And my dad said, "Well, we were just looking around." And he said, "If you have no further business here, leave immediately."
+Okay. Anyway, we my we all got out of my father's car, and we had been there for maybe 30 seconds, looking around, there was a fresh grave over to the side, and you know how they lay the flowers down on a grave, which okay, all these flowers were blown all over the place. All of a sudden, from nowhere, we had no idea from where appears this car, and it's a old black car. My dad, my dad's dead now, but he said it was like an maybe an old Packard or something like that, or Dodge or something.
+
+[01:58:15] Art Bell:  
+Yes.
+
+[01:58:15] Caller 16 (Linda):  
+But it looked like was absolutely brand new. This one guy, the guy that was the driver, just got out and stood by the car, and the other guy started coming around and came over and said, and I was trying. It seemed so surreal because I was trying to figure out where...
+
+[01:58:35] Art Bell:  
+You got to get it out, man. We've only got about thirty seconds.
+
+[01:58:36] Caller 16 (Linda):  
+Where'd this car... Anyway, the guy asked us where. He said, "What business do you have here?" And my dad said, "Well, we were just looking around." And he said, "If you have no further business here, leave immediately."
 
 [01:58:53] Art Bell:  
 Were these men in black?
@@ -1505,7 +1517,19 @@ No, they were not in black. They had World War II clothes on. Is what my dad was
 Right. Well, then what you saw was probably a ghost.
 
 [01:59:12] Caller 16 (Linda):  
-A ghost. Yep. Two of them, sunglasses.
+A ghost?
+
+[01:59:14] Art Bell:  
+Yep.
+
+[01:59:15] Caller 16 (Linda):  
+Two of them?
+
+[01:59:16] Art Bell:  
+Great.
+
+[01:59:17] Caller 16 (Linda):  
+Sunglasses?
 
 [01:59:18] Art Bell:  
 Well, okay. It sounds like Men in Black, but you say they weren't dressed in black, right?
