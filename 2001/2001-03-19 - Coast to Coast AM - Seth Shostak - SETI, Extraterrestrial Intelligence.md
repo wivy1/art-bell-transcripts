@@ -1959,10 +1959,28 @@ Thank you.
 Seth, my question was, you know, since basically it would probably take thousands of years for these signals to reach us from wherever they're calling from, I was just curious about, you know, if we decided to send them back a signal, and you know, who knows whose decision that would be to send the signal back. What kind of impact do you see that that would have on people here in the United States today? When you consider that they're not really going to know anything for several generations to come.
 
 [01:59:27] Seth Shostak:  
-I think that's- I think you raise really the important point here because it's much more likely that they're going to be 1,000 light years away than that they're going to be you know just a couple of light years away like Alpha Centauri. I mean it'd be a big surprise if the next star over happened to be occupied. I mean if that were the case, then you could probably assume that just about every star is occupied. That's right. And I think we would know that if that were the case. But I think what you're saying is okay. We get the signal, but they're 1,000 light years away. So you send a reply, and now you got to wait 2,000 years before you're going to hear anything back from your reply, that's pretty slow-speed communication.
+I think that's- I think you raise really the important point here because it's much more likely that they're going to be 1,000 light years away than that they're going to be you know just a couple of light years away like Alpha Centauri. I mean it'd be a big surprise if the next star over happened to be occupied. I mean if that were the case, then you could probably assume that-
+
+[01:59:45] Art Bell:  
+Mm-hmm.
+
+[01:59:45] Seth Shostak:  
+Just about every star is occupied.
+
+[01:59:47] Art Bell:  
+That's right.
+
+[01:59:47] Seth Shostak:  
+And I think we would know that if that were the case. But I think what you're saying is okay. We get the signal, but they're 1,000 light years away. So you send a reply, and now you got to wait 2,000 years before you're going to hear anything back from your reply, that's pretty slow-speed communication.
 
 [02:00:05] Art Bell:  
-Yeah, but I've got an answer for that. No, no problem. The signal that we would be receiving, Seth, would contain the technical information necessary to bridge the distance with a new piece of equipment very quickly indeed.
+Yeah, but I've got an answer for that.
+
+[02:00:07] Seth Shostak:  
+Oh.
+
+[02:00:08] Art Bell:  
+No problem. The signal that we would be receiving, Seth, would contain the technical information necessary to bridge the distance with a new piece of equipment very quickly indeed.
 
 [02:00:22] Seth Shostak:  
 Ah, good idea. They're going to tell you how to build this faster-than-light communication device.

@@ -116,7 +116,13 @@ Mm-hmm.
 Uh-huh.
 
 [00:06:33] Art Bell:  
-Which is more like the country you were referring to, the other kind of country of parts? That's correct. Yeah.
+Which is more like the country you were referring to, the other kind of country of part of Texas.
+
+[00:06:38] Rob Riggs:  
+That's correct.
+
+[00:06:38] Art Bell:  
+Yeah.
 
 [00:06:38] Rob Riggs:  
 Mm-hmm. Now I won't say that there have never been any sightings of Bigfoot in Texas outside of East Texas. Occasionally, you know, there have been some. In matter of fact, I know of two organizations in Texas that chart recent sightings, both of which have websites, and one of them actually reported a sighting in Lago Vista, which is on Lake Travis, right outside of Austin, in the hill country. There is some land out there that's fairly undeveloped, owned by the local river authority.
@@ -1040,25 +1046,61 @@ Yeah, this is seriously weird stuff.
 Now, well, listen, let me tell you a little story. Are you a listener to the show?
 
 [01:07:08] Rob Riggs:  
-I am when I'm up that late.
+I am when I'm up that late, Art.
 
 [01:07:10] Art Bell:  
-Dark. There's a fella over the hill from me in Las Vegas who's a friend of mine. Yeah. And he is, he's a billionaire, you know, he's big time rich. His name is Bob Bigelow, and he runs NIDS, which is really a very serious scientific investigatory group that's funded, you know, with his money, and oh, they do some incredible, incredible work. He had this has this farm where they set up some infrared observation, you know, through night vision.
+When you get a chance. All right. There's a fella over the hill from me in Las Vegas who's a friend of mine.
+
+[01:07:17] Rob Riggs:  
+Yeah.
+
+[01:07:18] Art Bell:  
+And he is, he's a billionaire, you know, he's big time rich. His name is Bob Bigelow, and he runs NIDS, which is really a very serious scientific investigatory-
+
+[01:07:33] Rob Riggs:  
+Mm-hmm.
+
+[01:07:34] Art Bell:  
+Group that's funded, you know, with his money, and oh, they do some incredible, incredible work. He had this has this farm where they set up some infrared observation, you know, through night vision.
 
 [01:07:53] Rob Riggs:  
 Right.
 
 [01:07:53] Art Bell:  
-And a couple or several of his top scientists observed a light forming, a kind of a fog, as
+And a couple or several of his top scientists-
+
+[01:07:59] Rob Riggs:  
+Mm-hmm.
+
+[01:07:59] Art Bell:  
+Observed a light forming, a kind of a fog, as
 
 [01:08:04] Rob Riggs:  
 Right.
 
 [01:08:05] Art Bell:  
-Same thing you're talking about. Mm-hmm. And they saw a creature come out of it, literally come out of it, and my God, it sounds like what you're talking about. Yes.
+Same thing you're talking about.
 
-[01:08:19] Rob Riggs:  
-Now these straight lines, we were talking about how in ancient cultures that they would actually build these lines to connect these power points, and they would conduct the serpent power energy and the dragon power. They had different names for it. And many of these cultures, their whole technology was, and their whole culture was centered around a technology that utilized this energy. I think what happened in the case of the Bragg Road is that inadvertently, a straight line connected some major power points in East Texas. Now there have been there are some really strange effects other than the light itself that occur there. One of these is sometimes you can go there, and the energy can be such that there is this feeling like say like you're sitting in your car and I've had this happen to me, and all of a sudden you feel like you're moving backwards.
+[01:08:07] Rob Riggs:  
+Mm-hmm.
+
+[01:08:08] Art Bell:  
+And they saw a creature come out of it.
+
+[01:08:12] Rob Riggs:  
+Exactly.
+
+[01:08:13] Art Bell:  
+Literally come out of it, and-
+
+[01:08:15] Rob Riggs:  
+Right.
+
+[01:08:15] Art Bell:  
+My God, it sounds like what you're talking about.
+
+[01:08:18] Rob Riggs:  
+Yes. Now these straight lines, we were talking about how in ancient cultures that they would actually build these lines to connect these power points, and they would conduct the serpent power energy and the dragon power. They had different names for it. And many of these cultures, their whole technology was, and their whole culture was centered around a technology that utilized this energy. I think what happened in the case of the Bragg Road is that inadvertently, a straight line connected some major power points in East Texas. Now there have been there are some really strange effects other than the light itself that occur there. One of these is sometimes you can go there, and the energy can be such that there is this feeling like say like you're sitting in your car and I've had this happen to me, and all of a sudden you feel like you're moving backwards.
 
 [01:09:23] Art Bell:  
 Yeah, sure. Uh-huh. I felt that. Sure.
@@ -1978,13 +2020,31 @@ And the there's a website, and you know anything you see on the internet to me i
 Yep.
 
 [01:55:44] Rob Riggs:  
-But there are some sites that have photographs of supposed roadkill. Some of it looks fairly interesting. There's one on a website called CryptoKeeper that was forwarded to me by Lou Farish, who has a UFO organization in Arkansas. Mm-hmm. And there is a body of a roadkill alleged in DeRidder, Louisiana. DeRidder, Louisiana is right across the Sabine River from the Big Thicket.
+But there are some sites that have photographs of supposed roadkill. Some of it looks fairly interesting. There's one on a website called CryptoKeeper that was forwarded to me by Lou Farish, who has a UFO organization in Arkansas.
+
+[01:56:06] Art Bell:  
+Mm-hmm.
+
+[01:56:06] Rob Riggs:  
+And there is a body of a roadkill alleged in DeRidder, Louisiana. DeRidder, Louisiana is right across the Sabine River from the Big Thicket.
 
 [01:56:20] Art Bell:  
-Oh, now you see, the internet is a two-edged sword. While everything is suspect, it's also the venue where things will be seen that otherwise you would never have seen. It would be suppressed, right? You never would see it. That's right. Exactly.
+Oh, now you see, the internet is a two-edged sword.
+
+[01:56:24] Rob Riggs:  
+Right.
+
+[01:56:24] Art Bell:  
+While everything is suspect, it's also the venue where things will be seen that otherwise you would never have a chance-
+
+[01:56:31] Rob Riggs:  
+Would be suppressed, right.
+
+[01:56:32] Art Bell:  
+You never would see it. That's right.
 
 [01:56:34] Rob Riggs:  
-Now you know there is an there is a story that you know frequently there are stories that come up about people finding bodies of what are assumed to be chimpanzees or baboons or apes. There was a story that came up in the 1950s. There was an old Big Thicket guide named Lance Rosier, and supposedly somebody took him the body of what they thought was a gorilla that they found alongside the road in Hardin County.
+Exactly. Now you know there is an there is a story that you know frequently there are stories that come up about people finding bodies of what are assumed to be chimpanzees or baboons or apes. There was a story that came up in the 1950s. There was an old Big Thicket guide named Lance Rosier, and supposedly somebody took him the body of what they thought was a gorilla that they found alongside the road in Hardin County.
 
 [01:57:14] Art Bell:  
 Right.
