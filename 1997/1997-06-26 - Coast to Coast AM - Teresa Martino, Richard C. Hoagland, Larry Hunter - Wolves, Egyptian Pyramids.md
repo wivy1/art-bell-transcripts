@@ -860,7 +860,13 @@ Oh, pretty good. My name is Spike. I'm on the road here. I'm driving a truck, an
 Oh, how funny!
 
 [01:01:15] Caller 1 (Spike):  
-I got her. I got her when I was trucking up out of Canada. Her mother was hit by a truck, and she was probably five, six weeks old. I've had her since. Uh huh. And so she trucks along with me. I do have to say that she's fairly domesticated and acts like a normal canine but I wanted to ask you have you heard that quote that Chief Dan George said about the wolves?
+I got her. I got her when I was trucking up out of Canada. Her mother was hit by a truck, and she was probably five, six weeks old. I've had her since.
+
+[01:01:25] Teresa Martino:  
+Uh huh.
+
+[01:01:25] Caller 1 (Spike):  
+And so she trucks along with me. I do have to say that she's fairly domesticated and acts like a normal canine but I wanted to ask you have you heard that quote that Chief Dan George said about the wolves?
 
 [01:01:40] Teresa Martino:  
 I don't know.

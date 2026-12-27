@@ -1165,7 +1165,19 @@ Good morning, Mr. Bell. How are you? It's Anne in Ontario calling.
 Hi, Anne.
 
 [02:03:45] Caller 10 (Anne):  
-I wanted to mention something about this little boy that is in Florida right now. Yes. It was his mother and his stepfather who drowned en route. Mm-hmm. And I don't know about you, but I think if the mother was willing to risk all of their lives to take him to the United States, she must have really wanted that for her son.
+I wanted to mention something about this little boy that is in Florida right now.
+
+[02:03:50] Art Bell:  
+Yes.
+
+[02:03:51] Caller 10 (Anne):  
+It was his mother and his stepfather who drowned en route.
+
+[02:03:55] Art Bell:  
+Mm-hmm.
+
+[02:03:56] Caller 10 (Anne):  
+And I don't know about you, but I think if the mother was willing to risk all of their lives to take him to the United States, she must have really wanted that for her son.
 
 [02:04:06] Art Bell:  
 There's absolutely no question about it. But but
@@ -1182,14 +1194,17 @@ He is, but did he have custody? I mean, there's so many.
 [02:04:20] Art Bell:  
 Whether or not whether or not he had custody, since the mother and the stepfather are dead, he would be the natural one to get custody, wouldn't he?
 
-[02:04:30] Art Bell:  
-Not necessarily. Isn't that the way it works in this country? I mean, unless there's something horrendously wrong with him, like
+[02:04:30] Caller 10 (Anne):  
+Not necessarily.
+
+[02:04:31] Art Bell:  
+Isn't that the way it works in this country? I mean, unless there's something horrendously wrong with him, like he's-
 
 [02:04:36] Caller 10 (Anne):  
-He's. You could ask yourself other questions, like maybe was he a child abuser, and that's why the mother left him. I mean, we just don't. Well, yeah,
+I mean, you could ask yourself other questions, like maybe was he a child abuser, and that's why the mother left him. I mean, we just don't know.
 
 [02:04:44] Art Bell:  
-You could ask those questions, and if they were answered yes, then obviously you would not want to return him.
+Well, yeah, you could ask those questions, and if they were answered yes, then obviously you would not want to return him.
 
 [02:04:49] Caller 10 (Anne):  
 One of the things I don't understand is that Cuba wants to constantly have nice, cozy relationships with Canada, and our government allows them to advertise on our television shows.

@@ -1715,10 +1715,22 @@ You know, they said it. If someone's going to destroy my family, I'm going to tr
 Yeah, they proved it.
 
 [02:18:07] Richard Picciotto:  
-Yeah, and they proved they'll do it. So now, you know, this, you know, Bush declared a war on terrorism, and that's exactly what it is. It's not a war against any race of people, any type, any color, any religion. It's a war on terrorists, and we have to see that war to the end, which means eliminate them, eliminate the terrorists. And I don't care what your race, color, creed, sex, nationality, borders, nothing matters. I don't care what country you live in. You know, we should go after the terrorists wherever they are, and eliminate them.
+Yeah, and they proved they'll do it. So now, you know, this, you know, Bush declared a war on terrorism, and that's exactly what it is. It's not a war against any race of people, any type, any color, any religion. It's a war on terrorists, and we have to see that war to the end, which means eliminate them, eliminate the terrorists. And I don't care what your race, color, creed, sex, nationality, borders, nothing matters. I don't care what country you live in. You know, we should go after the terrorists whoever they are, and eliminate them.
 
 [02:18:41] Art Bell:  
-Well, yep. Or I guess in the process of trying to do that. Trying to do that, right? Yeah, it's a pretty tough job. I, you know, I had some comments the last couple days. You know, as far as I'm concerned, there are certain areas of the world. If we're attacked again, the Bekaa Valley, you know, in Lebanon, where a lot of rats are holding up, and the India-Afghan border area where a lot of rats are hold up, and then of course there's Iraq that's manufacturing stuff to kill millions of Americans. Right. I think that we should use every power at our disposal, and that if that means using tactical nuclear weapons and sending a message that'll be remembered to some of those areas, then. I see that as something as an option.
+Well, yep. We're, I guess, in the process of trying to do that.
+
+[02:18:47] Richard Picciotto:  
+Trying to do that, right?
+
+[02:18:49] Art Bell:  
+Yeah, it's a pretty tough job. I, you know, I had some comments the last couple days. You know, as far as I'm concerned, there are certain areas of the world. If we're attacked again, the Bekaa Valley, you know, in Lebanon, where a lot of rats are holding up, and the India-Afghan border area where a lot of rats are hold up, and then of course there's Iraq that's manufacturing stuff to kill millions of Americans.
+
+[02:19:14] Richard Picciotto:  
+Right.
+
+[02:19:16] Art Bell:  
+I think that we should use every power at our disposal, and that if that means using tactical nuclear weapons and sending a message that'll be remembered to some of those areas, then. I see that as something as an option.
 
 [02:19:36] Richard Picciotto:  
 Yeah, you know we have to defend, you know we have to defend our people and we have to defend our country and we have to defend all innocent people. I mean that's what this country does. Some people say that you know we're aggressors, we're capitalists. You know we could take over any country we wanted to. I mean you know when Saddam Hussein invaded Kuwait, we took it over and keep it. We gave it back to the people. You know maybe we should have kept it. Maybe we should have kept that oil. You know Saddam Hussein was trying to keep it. If he got it, what would he have done? He would have tried to strangle us.

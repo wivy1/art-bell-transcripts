@@ -1322,13 +1322,19 @@ But but I can start you off. Yeah, definitely. I've been following the mountain 
 All right, he wants you to jump then to ghosts and EVPs as proof.
 
 [02:06:45] Linda S. Godfrey:  
-I have seen ghosts, and shockingly enough, it was when I was looking for them. I wrote, I co-authored Weird Wisconsin and authored Weird Michigan with the Barnes and Noble Weird U.S. series. So one of the things that I had to do was go to many of the very known, very haunted sites in both states. And in each state, I saw one ghost in place where it was supposed to be. And they were both just surprise visits. The host had no chance to set anything up. It was both both times it was in daytime, and they were very. Both times I was so shocked that I had a camera in my hands with a strap around my neck, and I never got the camera up in time to actually take the picture of a ghost. It would take me quite a bit of time to tell you both stories, but they are in the Weird Wisconsin and Weird Michigan books. And okay,
+I have seen ghosts, and shockingly enough, it was when I was looking for them. I wrote, I co-authored Weird Wisconsin and authored Weird Michigan with the Barnes and Noble Weird U.S. series. So one of the things that I had to do was go to many of the very known, very haunted sites in both states. And in each state, I saw one ghost in place where it was supposed to be. And they were both just surprise visits. The host had no chance to set anything up. It was both both times it was in daytime, and they were very. Both times I was so shocked that I had a camera in my hands with a strap around my neck, and I never got the camera up in time to actually take the picture of a ghost. It would take me quite a bit of time to tell you both stories, but they are in the Weird Wisconsin and Weird Michigan books. And-
 
 [02:07:43] Art Bell:  
-You know anything about EVPs?
+Okay, you know anything about EVPs?
 
 [02:07:45] Linda S. Godfrey:  
-EVPs scare me even more than mountain lions. And I've heard some really good ones. I, you know, I don't know for sure what they are, but I think there's some credence to the idea that there are things floating in some other reality. I'm not sure if they're from actual dead people or if they are other entities. I don't know that either. That are pretending that are pretending to be dead people. But what I've heard, and I've heard some really creepy ones from, people at different conferences, they're usually really, really frightening and scary the things that these things are saying. And if anything ever seemed demonic to me, it's EVP.
+EVPs scare me even more than mountain lions. And I've heard some really good ones. I, you know, I don't know for sure what they are, but I think there's some credence to the idea that there are things floating in some other reality. I'm not sure if they're from actual dead people or if they are other entities-
+
+[02:08:08] Art Bell:  
+I don't know that either.
+
+[02:08:08] Linda S. Godfrey:  
+That are pretending that are pretending to be dead people. But what I've heard, and I've heard some really creepy ones from, people at different conferences, they're usually really, really frightening and scary the things that these things are saying. And if anything ever seemed demonic to me, it's EVP.
 
 [02:08:26] Art Bell:  
 Okay, James on Skype. Hello there, you're on the air with Linda Godfrey.

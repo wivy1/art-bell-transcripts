@@ -461,13 +461,37 @@ Okay, let's go on to something else because we're.
 All right, let me let me raise a talk. Let me raise a third point. All right. Back in the 1960s, beginning in 66, when the lunar orbiters were put into orbit. Mueller and who was the other guy at JPL? The other, other, the Mascon guy. You remember him?
 
 [00:48:54] Edgar Mitchell:  
-I don't remember the name.
+I don't remember the name, no.
 
 [00:48:55] Richard C. Hoagland:  
-Okay, there were two, there were two scientists who were looking at the tracking data from the unmanned lunar orbiters before Apollo. Yep. And they noted that there were these funny residuals in the Doppler tracking data, meaning the spacecraft was speeding up and slowing down. Wobbling. Wobbling, and in a funny fashion. And the consensus was that there were mass concentrations, Mascons, right, under the Maria, yep, that were affecting the gravity field and thereby affecting the motion of spacecraft orbiting close to the moon. What's really interesting, Ed, is that if we replace the mascon model with a shattered lunar dome model over the Maria, we get the same effect. And what's really striking, and I'm going to bring in another mission, Apollo 10, and I'm going to send you the video, all right? Which we showed to a group of engineers in Houston just a few days ago, and blew their minds. We have a piece of film shot by Apollo 10 of Earthrise over Mare Smythe, which is on the far-
+Okay, there were two, there were two scientists who were looking at the tracking data from the unmanned lunar orbiters before Apollo.
+
+[00:49:03] Edgar Mitchell:  
+Yep.
+
+[00:49:04] Richard C. Hoagland:  
+And they noted that there were these funny residuals in the Doppler tracking data, meaning the spacecraft was speeding up and slowing down.
+
+[00:49:11] Edgar Mitchell:  
+And wobbling.
+
+[00:49:12] Richard C. Hoagland:  
+And wobbling, and in a funny fashion. And the consensus was that there were mass concentrations, Mascons.
+
+[00:49:21] Edgar Mitchell:  
+Right.
+
+[00:49:21] Richard C. Hoagland:  
+Under the Maria,
+
+[00:49:23] Edgar Mitchell:  
+Yep.
+
+[00:49:23] Richard C. Hoagland:  
+That were affecting the gravity field and thereby affecting the motion of spacecraft orbiting close to the moon. What's really interesting, Ed, is that if we replace the mascon model with a shattered lunar dome model over the Maria, we get the same effect. And what's really striking, and I'm going to bring in another mission, Apollo 10, and I'm going to send you the video, all right? Which we showed to a group of engineers in Houston just a few days ago, and blew their minds. We have a piece of film shot by Apollo 10 of Earthrise over Mare Smythe, which is on the far-
 
 [00:50:03] Edgar Mitchell:  
-[unclear: Very famous] photograph.
+Very famous photograph.
 
 [00:50:04] Richard C. Hoagland:  
 Edge of the moon. All right, this is actual 16-millimeter DAC motion picture film showing Earthrise tangentially seen from the command from the lunar module, as it was doing that that precursor test for Apollo 11, looking at the Earth over Mare Smyth, and as it rises, the Earth is so incredibly distorted that the only conclusion is there's some optical medium extending above Mare Smyth, like the remains of a shattered dome. And I will send you this, and I want you to go through it frame by frame by frame, because what happens with the DAC cameras is they would turn them off. You would turn them off in the windows, and the film would run down through inertia for several more frames, in effect increasing the exposure length. At the end of the rundown, when the film is going through the gate very slowly and the effective exposure is 10 times longer than for the normal framing rate, you can actually physically see the remains of the dome structure in on these frames. And this has been shown now to a number of engineers on Apollo, a number of people in Houston, people like Johnson and others. And universally, everyone is dumbfounded by what is visible on this motion picture film. And we're now looking for more motion picture film shot on other missions of similar Earthrise anomalies.

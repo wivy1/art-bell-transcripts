@@ -2942,13 +2942,19 @@ That's right. Anyway, those viruses don't live once temperatures get above, say,
 Well, you're all set out there in the desert.
 
 [02:31:33] Art Bell:  
-Well, it's too arid. I've heard various schemes as you pointed out earlier, Wayne, they have taken the blood from people, subjected it to ultraviolet. They've heated the blood and then cooled it and removed it, and there has been some degree of success. I've read in a number of books, varying degrees. Doctor
+Well, it's too arid. I've heard various schemes as you pointed out earlier, Wayne, they have taken the blood from people, subjected it to ultraviolet. They've heated the blood and then cooled it and removed it, and there has been some degree of success. I've read in a number of books, varying degrees.
 
 [02:31:57] Wayne Green:  
-Douglas has a wonderful book on that.
+Doctor Douglas has a wonderful book on that.
 
 [02:31:58] Art Bell:  
-Varying degrees of success with it. Yeah. And it does it does make some sense. But it seems.
+Varying degrees of success with it.
+
+[02:32:01] Wayne Green:  
+Yeah.
+
+[02:32:02] Art Bell:  
+And it does it does make some sense. But it seems.
 
 [02:32:07] Wayne Green:  
 Had some success with hydrogen peroxide too. Not a lot.

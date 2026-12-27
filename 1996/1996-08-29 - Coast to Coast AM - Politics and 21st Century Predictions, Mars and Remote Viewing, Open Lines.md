@@ -1536,10 +1536,16 @@ There certainly is evidence that he's the fact that he kicked his wife and kid o
 Well, what do you mean we, Tonto? I speak for your speak for yourself, Charles. Now I don't know what you do in your spare time.
 
 [01:44:01] Caller 31 (Charlie):  
-Well, I mean, for all I know, men. I don't particularly like men, elderly men. I definitely don't like. Let me just let me just say. Do you like young
+Well, it's-
 
-[01:44:09] Art Bell:  
-Men, Charles?
+[01:44:02] Art Bell:  
+I mean, for all I know-
+
+[01:44:03] Caller 31 (Charlie):  
+Men, I don't particularly like men. Elderly men I definitely don't like. Let me just let me just say-
+
+[01:44:08] Art Bell:  
+Do you like young men, Charles?
 
 [01:44:09] Caller 31 (Charlie):  
 Yeah, you little. Let me just say that the bottom line is this: the only thing that really counts is policy, and people realize that we support the average American, the working class, and you guys don't, and that's what it's going to come down to-not this morality crap.

@@ -1966,16 +1966,46 @@ Dark Matter Network News. This is Amy Martin. What are the odds? A Massachusetts
 I'm going to do something called Fast Blast. Maybe the last 10 minutes of the show, something like that. And what I'm going to do is it will involve all the phone numbers that I've got. Only I'm not going to do it on Skype. We're going to do it only on the phone lines, and I'm going to allow people to say like 10 or 15 seconds of something really cool or whatever they feel like saying, and I'm just going to go boom, boom, boom, boom, boom, boom through the line. So this would be your chance to get through and get something on. So here are the numbers I'm going to be using: public line area code 952-225-5278, you will get through if I do it this way. Area code 952-225-5278. The Prepper line can be used as well. That's area code 575-208-7787. Write one of these down. Area code 575-208-7787. And finally, the first-time caller line. You can even use that when we're in fast blast. That's area code 775-285-5800. 775-285-5800. So what I'll do is I'll just take as many calls as I can possibly take in, say, it-I don't know, 5 or 10-minute period. We'll just blast away and let you get at least a thought out on the air. Now, back to Jerry. Jerry has told us he is going to scare us. So, Jerry, live up to the brag.
 
 [02:08:32] Caller 25 (Jerry):  
-Yes, sir. It was a dark night, just like this. It was the same time of year. I lived in-I lived in a small town called Childress, Texas. At I worked at a gas station called CITGO, and it was-it was about. It was about midnight, and I was stocking the cigarettes. I heard the ding, ding, and I looked up, and I saw the door opening. And it was-I don't know-about late forties looking Italian man. He had really dark hair, but it was starting to salt on the sides. Okay, and he had a really nice suit on, and I just barely saw him. You know, I saw that he walked in. I saw he was walking over there towards the coffee. I was putting up more cigarettes, and I looked up, and he had the coffee pot, and it was scalding hot. I just made fresh coffee, Art, and he had it turned up to his lips, and he was drinking it like it was ice cold water. Wow! And I was frozen when I saw that, and he looked at me dead in the eyes, and his eyes were completely black, And I was froze as soon as I could. Looked away.
+Yes, sir. It was a dark night, just like this. It was the same time of year. I lived in-I lived in a small town called Childress, Texas. At I worked at a gas station called CITGO.
+
+[02:08:46] Art Bell:  
+Mm.
+
+[02:08:46] Caller 25 (Jerry):  
+And it was-it was about. It was about midnight, and I was stocking the cigarettes. I heard the ding, ding, and I looked up, and I saw the door opening. And it was-I don't know-about late forties looking Italian man.
+
+[02:09:03] Art Bell:  
+Mm.
+
+[02:09:04] Caller 25 (Jerry):  
+He had really dark hair, but it was starting to salt on the sides.
+
+[02:09:09] Art Bell:  
+Okay.
+
+[02:09:09] Caller 25 (Jerry):  
+And he had a really nice suit on, and I just barely saw him. You know, I saw that he walked in. I saw he was walking over there towards the coffee. I was putting up more cigarettes, and I looked up, and he had the coffee pot, and it was scalding hot. I just made fresh coffee, Art, and he had it turned up to his lips, and he was drinking it like it was ice cold water.
+
+[02:09:34] Art Bell:  
+Wow!
+
+[02:09:35] Caller 25 (Jerry):  
+And I was frozen when I saw that, and he looked at me dead in the eyes, and his eyes were completely black. And I was froze. As soon as I could, I looked away.
 
 [02:09:48] Art Bell:  
-Yeah, I'm. I'm giving it to you already. This is scary stuff. So you're sure it was scalding hot coffee
+Yeah, I'm. I'm giving it to you already. This is scary stuff. So you're sure it was scalding hot coffee just made?
 
-[02:09:54] Caller 25 (Jerry):  
-Just made? I had just made it before I walked right over to the counter and put the cigarette on. Oh man! Just made it. All right.
+[02:09:55] Caller 25 (Jerry):  
+I had just made it before I walked right over to the counter and put the cigarettes up.
 
-[02:10:02] Art Bell:  
-So what did he do? Just turn around, walk out, or did he come over and say, "Listen, I really needed that coffee hot," and then paid you, or how did this resolve?
+[02:10:00] Art Bell:  
+Oh man!
+
+[02:10:00] Caller 25 (Jerry):  
+Just made it.
+
+[02:10:01] Art Bell:  
+All right. So what did he do? Just turn around, walk out, or did he come over and say, "Listen, I really needed that coffee hot," and then paid you, or how did this resolve?
 
 [02:10:16] Caller 25 (Jerry):  
 I was froze. I looked at him. He looked me right in the eyes, and he had nothing but blackness-just black eyes, no whites. Then he walked right out that door, got in his car, and drove away. You know,
