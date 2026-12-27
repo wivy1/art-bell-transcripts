@@ -949,7 +949,7 @@ Oh, you better believe it. Well, first of all, the only way to find a bioweapons
 You know what I'm sorry I blew it myself, and it was a good one too. We'll get it, I'm sure. Okay. There are people, Richard, who have accused you of being part of the sort of dissemination of information that's got this whole ball rolling. I'm used to it. People have been calling me for years, and they ask me if I'm CIA, and I just I finally got fed up. I said, Yep, I'm CIA, CFR too, and whatever else you might imagine. So how do you handle those kinds of accusations?
 
 [01:51:47] Richard Preston:  
-I'm a normal guy. You know, I'm just a writer, and in fact, I don't, you know, I don't know much about the CIA. What I know is that, you know, occasionally I would be told by somebody, you know, you're getting into classified material here for the Cobra event.
+I'm a normal guy. You know, I'm just a writer, and in fact, I don't, you know, I don't know much about the CIA. What I know is that, you know, occasionally I would be told by somebody, you know, you're getting into classified material here for The Cobra Event.
 
 [01:52:02] Art Bell:  
 Oh, they did tell you that.

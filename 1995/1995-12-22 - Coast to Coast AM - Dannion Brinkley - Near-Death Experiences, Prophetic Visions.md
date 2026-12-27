@@ -710,7 +710,7 @@ Ah, thank you very, very much.
 I have read the book *Embraced by the Light*, by Betty, Betty, Betty Eadie or Edie. I'm sorry.
 
 [01:23:46] Dannion Brinkley:  
-We're different, Mike. I don't have a lot of religion as I attach to it. Mine are clear-cut ways that a person that's just an everyday guy who had this happen to him, who looks at it, who searched it out. You know, the everyday way I look at it, mine's not filled with religion. It's just straight out looking at what happened to me, then looking which is saved by the light, and all the prophecies and all that cosmic stuff. That you know, I can't help it. I just happen to make mistake of telling everybody, okay. And then, what I figured out how you do with it, how to take this stuff and incorporate it into your lives, so every day you understand the spiritual side of yourself as we deal with what the future holds.
+We're different, Mike. I don't have a lot of religion as I attach to it. Mine are clear-cut ways that a person that's just an everyday guy who had this happen to him, who looks at it, who searched it out. You know, the everyday way I look at it, mine's not filled with religion. It's just straight out looking at what happened to me, then looking which is Saved by the Light, and all the prophecies and all that cosmic stuff. That you know, I can't help it. I just happen to make mistake of telling everybody, okay. And then, what I figured out how you do with it, how to take this stuff and incorporate it into your lives, so every day you understand the spiritual side of yourself as we deal with what the future holds.
 
 [01:24:29] Caller 1 (Mike):  
 Okay, I was just curious on what you did think of the Bible. Are we living revelations?

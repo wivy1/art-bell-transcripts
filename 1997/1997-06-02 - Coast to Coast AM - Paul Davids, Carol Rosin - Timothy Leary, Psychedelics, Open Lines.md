@@ -1280,7 +1280,7 @@ All right. Well, that's the way life ought to be. Paul Davids, thank you very mu
 Art, thank you very much, and thanks to Carol Rosin too.
 
 [01:58:34] Art Bell:  
-Okay, good night. That's Paul Davids. Timothy Leary is dead. It premieres in the big cities this week, Friday. I'm Art Bell, and this, of course, is
+Okay, good night. That's Paul Davids. Timothy Leary is Dead. It premieres in the big cities this week, Friday. I'm Art Bell, and this, of course, is
 
 [01:59:17] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

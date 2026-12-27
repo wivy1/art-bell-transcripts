@@ -1537,7 +1537,7 @@ Well, if you believe what they're telling you, if you believe what they're telli
 It isn't real. Meaning our physical lives here on Earth aren't really part of reality, and we're sort of like a node in a physical existence that was created to be worked for for reality to work some sort of problem out, so like a clockwork Earth type of thing. And it gets actually really complicated from there.
 
 [01:32:41] Art Bell:  
-Gee, that was complicated enough for me. Hold on one second, Michelle. We'll be right back to you. My guest is Michelle LaVigne, and all mannequins should now listen carefully. Betty Andreasson Luca said the alien abduction survival guide may be an aid to help one through the journey and psychological maze created by a UFO experience. I heartily recommend reading this book. That's pretty good, pretty good testimonial, I should say. And it's from Wild Flower Press. And I'm going to let you give the number one more time. What is the number, Michelle?
+Gee, that was complicated enough for me. Hold on one second, Michelle. We'll be right back to you. My guest is Michelle LaVigne, and all mannequins should now listen carefully. Betty Andreasson Luca said The Alien Abduction Survival Guide may be an aid to help one through the journey and psychological maze created by a UFO experience. I heartily recommend reading this book. That's pretty good, pretty good testimonial, I should say. And it's from Wild Flower Press. And I'm going to let you give the number one more time. What is the number, Michelle?
 
 [01:33:20] Michelle LaVigne:  
 It's 1-800-366-0264.

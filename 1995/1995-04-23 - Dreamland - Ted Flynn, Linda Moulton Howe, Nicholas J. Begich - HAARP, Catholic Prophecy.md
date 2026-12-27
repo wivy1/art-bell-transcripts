@@ -141,7 +141,7 @@ All right, go right ahead.
 And the number for information about this new book is area code 907 in Anchorage, Alaska, and the number is 249-9111. Again, 907-249-9111. And the title is "Angels Don't Play the HAARP: A New Look at Tesla Technologies."
 
 [00:13:08] Art Bell:  
-Angels don't play the HAARP.
+Angels Don't Play the HAARP.
 
 [00:13:09] Linda Moulton Howe:  
 Yeah.

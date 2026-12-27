@@ -1384,7 +1384,7 @@ Yeah, it's a really good story. Was put up by the United States government. It's
 Huh. It was right after marijuana had became illegal, and then all of a sudden, whoops, we needed it for production for the war effort.
 
 [01:13:54] Art Bell:  
-Hemp for victory, huh?
+Hemp for Victory, huh?
 
 [01:13:56] Caller 20:  
 Yeah, for ropes and for a lot of-
