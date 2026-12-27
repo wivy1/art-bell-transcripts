@@ -1701,7 +1701,7 @@ Oh yeah. But it's `www.jmccanneyscience.com`. That's the website, and I always h
 Oh, you really love them,
 
 [01:54:37] James McCanney:  
-And so the address is J M C C, P.O. Box 58, Navar n a N-A-V-A-R-R-E, Minnesota, 55392. That's $25 to J.M.C.C. P.O. Box 58, Navarre, N-A-V-A-R-R-E, Minnesota, 55392, and just ask for the weather book, and we'll know what you're talking about there.
+And so the address is J M C C, P.O. Box 58, Navarre n a N-A-V-A-R-R-E, Minnesota, 55392. That's $25 to J.M.C.C. P.O. Box 58, Navarre, N-A-V-A-R-R-E, Minnesota, 55392, and just ask for the weather book, and we'll know what you're talking about there.
 
 [01:55:04] Art Bell:  
 You ever sign them?

@@ -26,7 +26,7 @@ No, no, it wasn't. It looked like the area around Gulf Breeze, Florida. And I've
 That's right.
 
 [00:03:40] Leah Haley:  
-Just east of Gulf Breeze. And I and Donald Ware and Bob Reed, who are retired military people, we walked on that Air Force base, on the southern end of it, 13 miles from Navar Beach to Ft. Walton Beach. And that area did look consistent with the crash site. As we walked on that stretch of beach, we saw a strange piece of equipment that I have taken a photograph of, and I do have that photograph. And we since found out that that device is an electromagnetic pulse beam weapon.
+Just east of Gulf Breeze. And I and Donald Ware and Bob Reed, who are retired military people, we walked on that Air Force base, on the southern end of it, 13 miles from Navarre Beach to Ft. Walton Beach. And that area did look consistent with the crash site. As we walked on that stretch of beach, we saw a strange piece of equipment that I have taken a photograph of, and I do have that photograph. And we since found out that that device is an electromagnetic pulse beam weapon.
 
 [00:04:17] Art Bell:  
 Uh. Leah, is there any chance that I could get a copy of that photograph?

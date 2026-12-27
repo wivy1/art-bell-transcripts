@@ -509,7 +509,7 @@ Well, somewhat fictional.
 Okay, Ed, give me the real bottom line. What would be possible?
 
 [00:30:31] Edward A. Dames:  
-Actually, what I know is from my experience the KGB, when they had- it's now the FSB, but when it was the KGB, the Soviet KGB had an extrasenser team and they actually did en masse intrude upon Bob Monroe's dreams.
+Actually, what I know is from my experience the KGB, when they had- it's now the FSB, but when it was the KGB, the Soviet KGB had an extrasensor team and they actually did en masse intrude upon Bob Monroe's dreams.
 
 [00:30:48] Art Bell:  
 Bob Monroe, Robert Monroe?
