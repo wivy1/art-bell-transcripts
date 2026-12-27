@@ -1102,13 +1102,19 @@ That's correct.
 Okay, Ed, I would like to begin to take questions from the audience because I bet they've got a million.
 
 [01:47:04] Ed Dames:  
-Can I just? Can you give me two minutes? Yep. I just want to just in a generic sense just go back on this Hale-Bopp thing again too. All
+Can I just- Can you give me two minutes?
+
+[01:47:07] Art Bell:  
+Yep.
+
+[01:47:08] Ed Dames:  
+I just want to just in a generic sense just go back on this Hale-Bopp thing again too.
 
 [01:47:13] Art Bell:  
-Right.
+All right.
 
 [01:47:13] Ed Dames:  
-I want to comment that they're not connected historically, and in the collective human psyche with ETs or UFOs, but with the heavens or heaven. Large comets have always been historically harbingers of things to come and great change, especially in China. This one is coming with succor or relief for the Earth. We're very anthropocentric. We're not taking care of our own mother. The molecules that make up our bodies are coming are coming from that soil that we're standing on. So we're like cells that became cancerous. It's not that we're not supposed to be here. We're destroying our parent body. Essentially, we have abnormally proliferated, and we've outrun Earth's inability to cope with it with its problems. And the doctor has to be called in for assistance. And help is on its way. So, as a pat statement, I you know I wanted to remind you of that.
+I want to- Comets, they're not connected historically, and in the collective human psyche with ETs or UFOs, but with the heavens or heaven. Large comets have always been historically harbingers of things to come and great change, especially in China. This one is coming with succor or relief for the Earth. We're very anthropocentric. We're not taking care of our own mother. The molecules that make up our bodies are coming are coming from that soil that we're standing on. So we're like cells that became cancerous. It's not that we're not supposed to be here. We're destroying our parent body. Essentially, we have abnormally proliferated, and we've outrun Earth's inability to cope with it with its problems. And the doctor has to be called in for assistance. And help is on its way. So, as a pat statement, I you know I wanted to remind you of that.
 
 [01:48:06] Art Bell:  
 When did you find this?

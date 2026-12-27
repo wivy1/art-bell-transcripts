@@ -925,13 +925,25 @@ Well, this tool that our tax dollars went to developing this remote viewing tool
 That's really interesting. You and I have been doing interviews over the years now, long enough that I've seen you morph yourself in terms of your own interests have become very spiritual compared to our very early interviews. The message has not wavered. You've always said the same thing about what will occur, what's coming, but your approach to it has become far more spiritual in the last oh, I don't know, couple of years. I think Ed.
 
 [02:06:42] Ed Dames:  
-I would agree.
+I would agree. Yeah, I'd agree.
 
 [02:06:45] Art Bell:  
-Agree. Maybe since the encounter with Father Malachi Martin, I think that's when it began to occur to you. You remember we recently, as a matter of fact, replayed that show in which you interacted with Father Martin. And someone mentioned that.
+Maybe since the encounter with Father Malachi Martin, I think that's when it began to occur to you. You remember we recently, as a matter of fact, replayed that show in which you interacted with Father Martin. And-
 
-[02:07:03] Ed Dames:  
-Yes, did they? Yes, I wanted to go toe to toe with Father Malachi Martin on the on this idea of remote viewing and whether or not it was good or evil or those kinds of things. And what I mentioned was that you don't take your idea of you don't take your ethics don't drop away when remote view. What needs to drop away is your ego. Now, ego may pop back after the session's over, but it better not be in that remote viewing session, or otherwise it's going to destroy your data tremendously.
+[02:07:01] Ed Dames:  
+Someone mentioned that, yes, to me. Mm-hmm.
+
+[02:07:04] Art Bell:  
+Did they?
+
+[02:07:05] Ed Dames:  
+Yes, I wanted to go toe to toe with Father Malachi Martin on this idea of remote viewing and whether or not it was good or evil or those kinds of things. And what I mentioned was that you don't take your idea of- You don't take- Your ethics don't drop away when remote view. What needs to drop away is your ego.
+
+[02:07:27] Art Bell:  
+Yes.
+
+[02:07:27] Ed Dames:  
+Now, ego may pop back after the session's over, but it better not be in that remote viewing session, or otherwise it's going to destroy your data tremendously.
 
 [02:07:36] Art Bell:  
 Well, I have no problem admitting that I've had a pretty big ego.

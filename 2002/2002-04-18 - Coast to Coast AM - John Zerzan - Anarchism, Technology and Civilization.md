@@ -1331,7 +1331,25 @@ Oh sure, yeah, definitely. Yeah, I have comforts. I have, yeah, I. What else? Li
 So, in your mind, what would progress from where we are right now, where we are technologically and socially and so forth? How would we make progress toward the goal? I realize you couldn't have an instant anarchy, or shouldn't have. So, so if you wanted to begin making progress toward where you think the world should go, what would you do?
 
 [02:12:26] John Zerzan:  
-Well, the anti-globalization is probably the most obvious place where, if there is a new movement to contend with all this, it is taking that form at this time. And you mentioned Seattle back at the end of '99. Yep. These big, these mass demonstrations have gotten bigger and more militant around the world. You know they can't even hold these World Trade Organization or World Bank summit meetings without the wrath of thousands of people in the streets. Although September 11 has caused a certain setback in this country, definitely because of well for obvious reasons that has put a chill on things temporarily. I think that's very temporary. So in terms of that militancy, I think it's informed by more and more understanding or more and more questioning of what is civilization, what is technology, what is this trajectory of modern society, and how deep would we have to go to get to a healthier place, and so I think. And again, I'm not by any stretch saying I speak for all anarchists. That wouldn't be an anarchist thing to do. And there are definitely some anarchists who believe that we need people with technology, like you do. There are anarchists who think it's just like you said. Just it all depends on how you use it. There's a growing number who don't feel it.
+Well, the anti-globalization is probably the most obvious place where, if there is a new movement to contend with all this, it is taking that form at this time. And you mentioned Seattle back at the end of '99.
+
+[02:12:41] Art Bell:  
+Yep.
+
+[02:12:42] John Zerzan:  
+These big, these mass demonstrations have gotten bigger and more militant around the world. You know they can't even hold these World Trade Organization or World Bank summit meetings without the wrath of thousands of people in the streets. Although September 11 has caused a certain setback in this country, definitely because of well for obvious reasons that has put a chill on things temporarily. I think that's very temporary. So in terms of that militancy, I think it's informed by more and more understanding or more and more questioning of what is civilization, what is technology, what is this trajectory of modern society, and how deep would we have to go to get to a healthier place, and so I think. And again, I'm not by any stretch saying I speak for all anarchists. That wouldn't be an anarchist thing to do. And there are definitely some anarchists
+
+[02:13:38] Art Bell:  
+No, just speak- You just speak for yourself, John.
+
+[02:13:38] John Zerzan:  
+Who believe that we need people with technology, like you do.
+
+[02:13:41] Art Bell:  
+Yeah.
+
+[02:13:41] John Zerzan:  
+There are anarchists who think it's just like you said. Just it all depends on how you use it. There's a growing number who don't feel that way.
 
 [02:13:49] Art Bell:  
 But it's you I'm talking to, and you obviously feel that a movement away from all this would be appropriate. So how would you reasonably do that? Have you thought about it?
