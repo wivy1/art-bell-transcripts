@@ -763,13 +763,13 @@ Not on the halogen infrared,
 Right. The bluer is a little bit more pleasing to the eye, actually, to me. But obviously, it doesn't capture this, and so this is really important information. There's a lot of people out there in this field who are saying to themselves, "Well, then I need one of those." Where do they find them?
 
 [01:03:11] Michael Lynch:  
-Go to eBay. You get them for about ten bucks. They're older technology.
+Go to eBay. You get them for about 10 bucks. They're older technology.
 
 [01:03:16] Art Bell:  
-Ten bucks?
+10 bucks?
 
 [01:03:17] Michael Lynch:  
-Yeah, ten bucks. I bought one off eBay the other day for ten bucks and some shipping cost. People are just like throwing this stuff away.
+Yeah, 10 bucks. I bought one off eBay the other day for 10 bucks and some shipping cost. People are just like throwing this stuff away.
 
 [01:03:25] Art Bell:  
 Okay, and the model again, please.

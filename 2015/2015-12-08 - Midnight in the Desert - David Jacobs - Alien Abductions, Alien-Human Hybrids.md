@@ -968,7 +968,7 @@ Mean anything, it could mean just suddenly a superiority in numbers. That that t
 Professor, is there any indication they can control large numbers of people, or is it one at a time?
 
 [01:51:22] David Jacobs:  
-It's well, it depends on what you mean by large numbers. In other words, on board a UFO, there might be maybe as many as 50 abductees. Well, in a room, there might be a hundred tables, might be a hundred abductees. All of them are under control. Now, are they all under control by smaller groups of gray aliens or whatever? That's hard to tell. But they can control at least abductees en masse. Can they control humans en masse? Don't know. Once again, we don't know.
+It's well, it depends on what you mean by large numbers. In other words, on board a UFO, there might be maybe as many as 50 abductees. Well, in a room, there might be 100 tables, might be 100 abductees. All of them are under control. Now, are they all under control by smaller groups of gray aliens or whatever? That's hard to tell. But they can control at least abductees en masse. Can they control humans en masse? Don't know. Once again, we don't know.
 
 [01:51:56] Art Bell:  
 Okay.

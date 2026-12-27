@@ -340,7 +340,7 @@ Yes. Yes.
 [00:31:40] Gordon-Michael Scallion:  
 I published and predicted that there was going to be a quake that was going to occur, and I gave the magnitude range because I in the vision I actually saw the needle swinging back and forth, and so I knew that it was going to be somewhere in the mid-seven range. And then I saw the islands of Japan, and I saw the big big sign. I saw like a map. I saw Honshu, so I knew it was somewhere in the region of Honshu. But I didn't know the timing of it. I just knew that it was there, and I looked and to see the terrain. Was there snow on the ground? Was it warm? Was it cold?
 
-And that's where the difficulty comes because with Japan, for example, I've had before December 7 when I did my predictions for '95, I probably had ten predictions for different pieces of Japan, different quakes entirely. And three of those have already occurred since December 7. I've had over twenty visions of Japan, and so there are multiple ones, and so it becomes very difficult.
+And that's where the difficulty comes because with Japan, for example, I've had before December 7 when I did my predictions for '95, I probably had 10 predictions for different pieces of Japan, different quakes entirely. And 3 of those have already occurred since December 7. I've had over 20 visions of Japan, and so there are multiple ones, and so it becomes very difficult.
 
 Occasionally, what will happen is that I'll if it's something very, very important, I've noticed if I think about it, you know, like if I'm searching, wondering, you know, is this going to be in the winter time?
 

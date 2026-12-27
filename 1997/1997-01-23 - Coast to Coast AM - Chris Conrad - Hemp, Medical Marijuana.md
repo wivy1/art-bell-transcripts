@@ -168,7 +168,7 @@ Exactly what it is, Chris Conrad is my guest. He knows about hemp and marijuana,
 All right, back now to Chris Conrad in San Francisco, East Bay, San Francisco. And Chris, aside from paper, clothing, you mentioned fuel, and I know you've got a book called Hemp: Lifeline to the Future. Right? How can we use hemp for fuel?
 
 [00:20:57] Chris Conrad:  
-Well, there's a lot of new processes. Let me speak in my book. I just double checked on that figure you asked about saving trees, and I misspoke myself. One ton of hemp saves about twelve mature trees. So you get about five tons of stalk per acre. That's about sixty trees, and then over four years, that means you're saving the equivalent of about two hundred and forty trees per acre of hemp that you dedicate to cultivation like that.
+Well, there's a lot of new processes. Let me speak in my book. I just double checked on that figure you asked about saving trees, and I misspoke myself. 1 ton of hemp saves about 12 mature trees. So you get about 5 tons of stalk per acre. That's about 60 trees, and then over 4 years, that means you're saving the equivalent of about 240 trees per acre of hemp that you dedicate to cultivation like that.
 
 [00:21:22] Art Bell:  
 Based on our current production, what does that mean really per year, tree wise? Any idea?

@@ -157,7 +157,7 @@ Oh, there's something out there, definitely something out there. Yeah. And I, on
 How many times did you meet up with Wackenhut?
 
 [00:16:37] Sean David Morton:  
-Well, virtually every time we went out there. The only, you know, I used to lead tours out to the area where I've probably led maybe fifty tours or so of people just in Los Angeles that wanted to go see something, and we probably saw something on maybe forty or so of those tours.
+Well, virtually every time we went out there. The only, you know, I used to lead tours out to the area where I've probably led maybe 50 tours or so of people just in Los Angeles that wanted to go see something, and we probably saw something on maybe 40 or so of those tours.
 
 [00:16:51] Art Bell:  
 Did you come back with any good video?

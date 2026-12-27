@@ -2075,7 +2075,7 @@ And in that newsletter, I take it you document everything we've talked about ton
 Right, the whole subject of anti-gravity, which gets to all the other inventors. There's almost 100 other researchers who've looked at different areas of anti-gravity, and what I've done is build up a database. It's we're talking about 750, 800 pages over the last four years of documentation of the history of experimental anti-gravity.
 
 [01:45:36] Art Bell:  
-And this is ten bucks a copy. So in other words, if somebody sends you ten bucks, they're going to get at least one issue and ten bucks each.
+And this is 10 bucks a copy. So in other words, if somebody sends you 10 bucks, they're going to get at least one issue and 10 bucks each.
 
 [01:45:43] James Cox:  
 Right, they can go to the website and pick the issue they want, or they can get the whole thing. Is a to get the complete set would be $150.

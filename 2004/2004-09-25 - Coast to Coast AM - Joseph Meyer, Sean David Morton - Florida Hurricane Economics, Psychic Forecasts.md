@@ -1087,7 +1087,7 @@ And there's a lip on the edge of that. It's obscured now because there's a sort 
 And that would be at roughly what year?
 
 [01:17:05] Sean David Morton:  
-Approximately two thousand four to two thousand five, according to the time coding. That there would be this one year where you actually have a slope, if you will. That if you're walking it in the dark during an initiation ceremony, you would be able to feel it with your toe, and that one-year period would be the warning time for those who choose a higher spiritual path to be able to move around the pit.
+Approximately 2004 to 2005, according to the time coding. That there would be this one year where you actually have a slope, if you will. That if you're walking it in the dark during an initiation ceremony, you would be able to feel it with your toe, and that one-year period would be the warning time for those who choose a higher spiritual path to be able to move around the pit.
 
 [01:17:27] Art Bell:  
 Okay, let's say that this is it-that we're in the warning right now. Let's just, for the sake of this discussion, say, okay, this is it-warning time. We've got a year or so, and that's about it. So, from your point of view as a psychic, everybody wants to know. I get a million messages. Please, where is it safe? You've told us where it's dangerous. Where would you- Well, maybe I should ask, where will you go?

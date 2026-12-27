@@ -1617,7 +1617,7 @@ What we're seeing is that there are many people who are now receiving informatio
 And
 
 [02:29:55] Gordon-Michael Scallion:  
-There's correlations. I've had people send me. I currently have about ten different maps from ten different people who don't know each other, and I didn't know these people. But they're from around the world - Russia, New Zealand - and they've sent me copies of their work. And unbeknownst to me or each other, there's similarities. And what we see is that the cookie cutter is very similar. If we look at is it a cookie cutter, we're seeing similar events. We may vary where we see the exact lines go. And what I what I see is that it's the pattern that we're all seeing. We're all kind of talking from the same script now.
+There's correlations. I've had people send me. I currently have about 10 different maps from 10 different people who don't know each other, and I didn't know these people. But they're from around the world - Russia, New Zealand - and they've sent me copies of their work. And unbeknownst to me or each other, there's similarities. And what we see is that the cookie cutter is very similar. If we look at is it a cookie cutter, we're seeing similar events. We may vary where we see the exact lines go. And what I what I see is that it's the pattern that we're all seeing. We're all kind of talking from the same script now.
 
 [02:30:35] Art Bell:  
 We really are. It's true. Yeah,

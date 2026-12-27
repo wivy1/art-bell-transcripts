@@ -2280,7 +2280,7 @@ We have archives, and you can go back and listen to old shows. Pretty cool.
 Cool. I'd love to hear this again because I really didn't think I'd get through.
 
 [02:20:39] Art Bell:  
-Okay, if you go to `artbell.com`, that's my name. A R T B E L L dot com. You can sign up there, and right now it's five bucks, and then you get grandfathered in at five bucks. It's really cool.
+Okay, if you go to `artbell.com`, that's my name. A R T B E L L dot com. You can sign up there, and right now it's 5 bucks, and then you get grandfathered in at 5 bucks. It's really cool.
 
 [02:20:53] Caller 28 (Carlin):  
 Cool. That no, that sounds good to me because no, I want to support your show. It's awesome that you're back.
