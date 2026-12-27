@@ -2596,19 +2596,31 @@ No, I meant flown.
 Well, you know, aircraft. Well, you know, I've been up in a Lear. You know, up the up above 40,000 feet, you know.
 
 [02:44:16] Art Bell:  
-Forty. Yeah.
+Forty?
 
 [02:44:17] Ky Michaelson:  
-Yeah.
+Yeah. Above, yeah.
 
 [02:44:18] Art Bell:  
-I had an unusual opportunity to go between Las Vegas. Yes. And Paris. In a supersonic plane. Oh,
+I had an unusual opportunity to go between Las Vegas.
+
+[02:44:24] Ky Michaelson:  
+Yes.
+
+[02:44:24] Art Bell:  
+And Paris in a supersonic plane.
 
 [02:44:27] Ky Michaelson:  
-I've always wanted to do that.
+Oh, I've always wanted to do that.
 
 [02:44:29] Art Bell:  
-I did that, and oh, we got up to 65,000 feet and at a little better than Mach two, and it was unblinking, believable. I mean, you know, as you just pointed out, you could see the curvature of the Earth below you.
+I did that, and-
+
+[02:44:30] Ky Michaelson:  
+Oh.
+
+[02:44:31] Art Bell:  
+We got up to 65,000 feet and at a little better than Mach two, and it was unblinking, believable. I mean, you know, as you just pointed out, you could see the curvature of the Earth below you.
 
 [02:44:45] Ky Michaelson:  
 Yep.
@@ -2623,13 +2635,19 @@ Yep.
 And that was cool beyond belief. What wasn't cool was the airplane. It was real hot. In fact, you couldn't put your hand on the windows. You know, a lot of times in a flight where you kind of you get sleepy and you put your head down, you burn your head on the window.
 
 [02:45:09] Ky Michaelson:  
-Yeah, the thing stretches and shrinks, you know,
+Yeah, the thing stretches and shrinks, you know, just from the heat, you know.
 
 [02:45:12] Art Bell:  
-Just from the heat. You know, that that's right. Actually, they built the floor of the plane, the Concorde, so that it would expand. It would expand several inches, and in flight, it was really odd. I got a lot of video and a lot. I got actually up in the cockpit.
+That's right. Actually, they built the floor of the plane, the Concorde, so that it would expand. It would expand several inches.
+
+[02:45:25] Ky Michaelson:  
+Yep.
+
+[02:45:25] Art Bell:  
+And in flight, it was really odd. I got a lot of video and a lot- I got actually up in the cockpit of-
 
 [02:45:31] Ky Michaelson:  
-Boy, you were lucky. I'll tell you,
+Boy, you were lucky. I'll tell you, that's a-
 
 [02:45:32] Art Bell:  
 You can't do that kind of stuff anymore. I got into the cockpit doing Mach two.
@@ -2638,25 +2656,31 @@ You can't do that kind of stuff anymore. I got into the cockpit doing Mach two.
 What a thrill!
 
 [02:45:38] Art Bell:  
-Yeah, it was pretty cool. What
+Yeah, it was pretty cool.
 
 [02:45:39] Ky Michaelson:  
-A
+What a thrill!
 
 [02:45:40] Art Bell:  
-Thrill! Wildcard line, you're on the air with Ky Michaelson. Hello.
+Wildcard line, you're on the air with Ky Michaelson. Hello.
 
 [02:45:44] Caller 17:  
 Hi, Mr. Michaelson.
 
 [02:45:45] Ky Michaelson:  
-Yes,
+Yes.
 
 [02:45:46] Caller 17:  
-I actually have a stuntman question for you. Yeah. It's not along the line of rockets. And how many injuries have you sustained over the years?
+I actually have a stuntman question for you.
 
-[02:45:54] Art Bell:  
-To the Rockies, call toll free 1-800-825-5033.
+[02:45:49] Ky Michaelson:  
+Yeah.
+
+[02:45:49] Caller 17:  
+It's not along the line of rockets. And how many injuries have you sustained over the years?
+
+[02:45:54] Unknown Speaker 1 (recording):  
+East of the Rockies, call toll free 1-800-825-5033.
 
 [02:46:01] Ky Michaelson:  
 I've had a lot of broken bones, but those are my younger days.

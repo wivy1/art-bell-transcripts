@@ -2752,7 +2752,7 @@ I appreciate your concerns, sir, but I'm doing what I need to do.
 [02:39:31] Caller 18:  
 Yeah, I understand.
 
-[02:39:32] Art Bell:  
+[02:39:32] Unknown Speaker 1 (recording):  
 West of the Rockies, call toll free 1-800-618-8255.
 
 [02:39:38] Caller 18:  
