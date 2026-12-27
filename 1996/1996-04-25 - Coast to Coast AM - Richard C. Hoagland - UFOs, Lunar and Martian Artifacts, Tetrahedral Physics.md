@@ -162,7 +162,7 @@ That's right.
 In which a certain individual was being interviewed.
 
 [00:12:35] Richard C. Hoagland:  
-Well, Carl Sagan, who in a former life was a friend of mine. I mean, we did a lot of interesting things together. I invited him on some of my cruises. You know, the Statendam, the QE2. He helped us go through the South Atlantic during the last Apollo mission to the Moon. He and many other interesting people: Katherine Anne Porter, Hugh Downs, Norman Mailer, Robert and Ginny Heinlein. Quite a sterling cast were assembled, and Carl and at that time his wife Linda Sagan came as my guest, and we had an extraordinary adventure, both in spirit and in mind and in body, cruising for two weeks through the South Atlantic during the Apollo seventeen, December 1972, final journey to and from the Moon. And I've known Carl a long time, and when I really got fastened on the Mars problem on Cydonia, it pained me no small end that Carl chose to be on the other side of the fence. That he deliberately chose, for reasons that are still quite inexplicable, to tell everybody that there was nothing there, that he could see nothing. He even went so far as to take a look intensively one afternoon on Capitol Hill, in the mid 1980s, at a set of enlargements that we had produced as part of the first SRI investigation of the Cydonia material from Viking, in the presence of Tom Rautenberg, who was then director of our study at the University of California, Berkeley, and Dr. David Webb, who had just been appointed to President Reagan's Space Commission. And at the end of this extremely intensive investigation, which also was accompanied by Dr. Louis Friedman, who is then and is currently the executive director of Dr. Sagan's Planetary Society, who refused, absolutely refused, to even look at the Cydonia pictures. It was a little bit like the Cardinals who refused to look through the telescope.
+Well, Carl Sagan, who in a former life was a friend of mine. I mean, we did a lot of interesting things together. I invited him on some of my cruises. You know, the Statendam, the QE2. He helped us go through the South Atlantic during the last Apollo mission to the Moon. He and many other interesting people: Katherine Anne Porter, Hugh Downs, Norman Mailer, Robert and Ginny Heinlein. Quite a sterling cast were assembled, and Carl and at that time his wife Linda Sagan came as my guest, and we had an extraordinary adventure, both in spirit and in mind and in body, cruising for two weeks through the South Atlantic during the Apollo 17, December 1972, final journey to and from the Moon. And I've known Carl a long time, and when I really got fastened on the Mars problem on Cydonia, it pained me no small end that Carl chose to be on the other side of the fence. That he deliberately chose, for reasons that are still quite inexplicable, to tell everybody that there was nothing there, that he could see nothing. He even went so far as to take a look intensively one afternoon on Capitol Hill, in the mid 1980s, at a set of enlargements that we had produced as part of the first SRI investigation of the Cydonia material from Viking, in the presence of Tom Rautenberg, who was then director of our study at the University of California, Berkeley, and Dr. David Webb, who had just been appointed to President Reagan's Space Commission. And at the end of this extremely intensive investigation, which also was accompanied by Dr. Louis Friedman, who is then and is currently the executive director of Dr. Sagan's Planetary Society, who refused, absolutely refused, to even look at the Cydonia pictures. It was a little bit like the Cardinals who refused to look through the telescope.
 
 [00:14:31] Art Bell:  
 I can't see that.
@@ -352,7 +352,7 @@ All right, hold it right there, Richard. Relax for a few minutes. We'll get back
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:39:06] Art Bell:  
-Once again, here I am. My guest, as promised, is Richard C. Hoagland, Angstrom Science Award winner, science advisor to Walter Cronkite, advisor to NASA, and because of recent events, so many of them, we decided to have him back, and he is here this morning. Tomorrow night, Apollo fourteen astronaut, the man who walked on the moon, Doctor Edgar Mitchell, is going to be here. So it should be an interesting double shot. Now going back to Richard C. Hoagland, but first this little bit of email. Richard will like this.
+Once again, here I am. My guest, as promised, is Richard C. Hoagland, Angstrom Science Award winner, science advisor to Walter Cronkite, advisor to NASA, and because of recent events, so many of them, we decided to have him back, and he is here this morning. Tomorrow night, Apollo 14 astronaut, the man who walked on the moon, Doctor Edgar Mitchell, is going to be here. So it should be an interesting double shot. Now going back to Richard C. Hoagland, but first this little bit of email. Richard will like this.
 
 “Hi, Art. After hearing Richard C. Hoagland explain that because of hyperdimensional physics, 19.5 degrees latitude on a planet, any planet, has special qualities, an article in the current issue of Aviation Week and Space Technology caught my eye. The article concerns Project Pathfinder, which is going to land on Mars and send out a rover to explore the surface. Guess where they're sending it? That's right. It'll land at 19.5 degrees north latitude on Mars. Quote: The landing site is an oval area located in an outflow channel near the mouth of the is it Ares Vallis, 19.5 degrees north, 32.8 degrees west. The site was selected for its position near the equator, which provides a higher level of solar energy, and for its relatively low elevation. The elevation requirement necessary to provide sufficient time for the 24 foot diameter parachute to slow the entry vehicle to terminal velocity, and to give the radar altimeter time to acquire the surface and begin making readings.” Would you please ask Richard C. Hoagland about this, Richard?
 
@@ -1669,13 +1669,13 @@ And they get it back on course, and then the guys down on the ground are watchin
 Where did that energy come from?
 
 [01:46:52] Richard C. Hoagland:  
-Ah, you are go to the head of the class, Mister Bell. More appropriately, why was gravity for Apollo thirteen different than for any mission prior or after the Apollo thirteen flight?
+Ah, you are go to the head of the class, Mister Bell. More appropriately, why was gravity for Apollo 13 different than for any mission prior or after the Apollo 13 flight?
 
 [01:47:07] Art Bell:  
 And the answer is
 
 [01:47:08] Richard C. Hoagland:  
-The answer is, and this is the first time I've discussed this anywhere. Apollo thirteen. All right, let me give you what the conventional answer is, and why the conventional answer cannot be right. Remember that the problem with thirteen was that there was an explosion.
+The answer is, and this is the first time I've discussed this anywhere. Apollo 13. All right, let me give you what the conventional answer is, and why the conventional answer cannot be right. Remember that the problem with 13 was that there was an explosion.
 
 [01:47:24] Art Bell:  
 Yes.
@@ -1797,7 +1797,7 @@ If you go back and look at the UN tape, where I show the De Palma experiment bet
 Right.
 
 [01:51:25] Richard C. Hoagland:  
-Apollo thirteen was a projectile flying back to Earth without anything spinning in it, and it acted as if the equations for gravity were different than for any other spacecraft, which had active spinning inertial platforms, gyroscopes in them. That's the solution to the mystery of Apollo 13, and that's by the way how I know Apollo 13 had a problem, because nobody in the right mind could create such an elegant hoax or fake with such a subtle detail that can only be explained now by application of this physics.
+Apollo 13 was a projectile flying back to Earth without anything spinning in it, and it acted as if the equations for gravity were different than for any other spacecraft, which had active spinning inertial platforms, gyroscopes in them. That's the solution to the mystery of Apollo 13, and that's by the way how I know Apollo 13 had a problem, because nobody in the right mind could create such an elegant hoax or fake with such a subtle detail that can only be explained now by application of this physics.
 
 [01:52:05] Art Bell:  
 Fascinating.
@@ -2932,7 +2932,7 @@ Right after his paper was published, he was killed in a head-on collision on the
 Coincidence, of course. All right, Richard, hold on. We'll be right back to you. A half hour to go. You're listening to the American CBC Radio Network. I'm Art Bell. Stay right where you are.
 
 [02:54:45] Art Bell:  
-Birthday boy here in a moment, Richard C. Hoagland. Spry indeed for the early seventies, wouldn't you say? Tomorrow night, I want to remind you that Edgar Mitchell, Apollo fourteen astronaut, Edgar Mitchell will be here at 1 a.m. Pacific time. You don't want to miss that. We'll be asking him a lot about, well, a lot about what you've heard this morning, and I guess what it's like to walk on the moon too. I bet he's answered that five trillion times. Maybe we'll fish about for a different answer tomorrow night. Now, back to Richard C. Hoagland. Richard, you're back on the air again.
+Birthday boy here in a moment, Richard C. Hoagland. Spry indeed for the early seventies, wouldn't you say? Tomorrow night, I want to remind you that Edgar Mitchell, Apollo 14 astronaut, Edgar Mitchell will be here at 1 a.m. Pacific time. You don't want to miss that. We'll be asking him a lot about, well, a lot about what you've heard this morning, and I guess what it's like to walk on the moon too. I bet he's answered that five trillion times. Maybe we'll fish about for a different answer tomorrow night. Now, back to Richard C. Hoagland. Richard, you're back on the air again.
 
 [02:55:20] Richard C. Hoagland:  
 Yeah, I'm getting kind of spry here.
@@ -3118,7 +3118,7 @@ That's right. You got to have it on the. In other words, the sphere has to rotat
 Right.
 
 [03:04:04] Richard C. Hoagland:  
-And you could put the tetrahedron anywhere inside, and there would be no magic nineteen point five. It's all in relation to the spinning rotational axis. The physics is all keyed to rotation. That's why the non-rotating gyros in Apollo thirteen are a major clue.
+And you could put the tetrahedron anywhere inside, and there would be no magic nineteen point five. It's all in relation to the spinning rotational axis. The physics is all keyed to rotation. That's why the non-rotating gyros in Apollo 13 are a major clue.
 
 [03:04:19] Art Bell:  
 Ah ah ah ah ah! All of a sudden, that makes sense.
