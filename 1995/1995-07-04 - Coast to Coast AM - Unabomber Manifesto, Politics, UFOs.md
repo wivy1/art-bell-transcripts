@@ -662,7 +662,7 @@ They connect to a server. The way that I do it is, you know, I just type in serv
 I mean, what do you type to get to my group? Is what I'm asking.
 
 [01:14:33] Caller 9 (Paul):  
-What do I type? I think it was art a r t dash bell, and you always have to put a little number before it, so it's like number sign art dash bell.
+What do I type? I think it was art, a r t, dash bell, and you always have to put a little number before it, so it's like number sign art dash bell.
 
 [01:14:42] Art Bell:  
 I see. And

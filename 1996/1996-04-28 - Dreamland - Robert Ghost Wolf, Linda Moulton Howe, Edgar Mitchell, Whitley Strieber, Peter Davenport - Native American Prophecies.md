@@ -666,7 +666,7 @@ That do refer to this time in the quickening.
 How do people get hold of you, by the way? And I'd like to give you an opportunity to plug anything you've got-a book or whatever.
 
 [01:11:36] Robert Ghost Wolf:  
-Well, we just went up on the net, so they can get us at RyanNet r y a n n e t dot com slash Wolf Lodge. Huh?
+Well, we just went up on the net, so they can get us at RyanNet, r y a n n e t, dot com slash Wolf Lodge. Huh?
 
 [01:11:49] Robert Ghost Wolf:  
 Or they can call us at 360-376-6081.

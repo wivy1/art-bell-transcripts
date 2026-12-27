@@ -2709,7 +2709,7 @@ Right.
 Is there any other? Do you have anything like email or any other way?
 
 [02:49:56] Dannion Brinkley:  
-Dannion at mail m a i l excel, E-X-C-E-L.
+Dannion at mail, m a i l, excel, E-X-C-E-L.
 
 [02:50:00] Art Bell:  
 Wait a minute, Dannion at-

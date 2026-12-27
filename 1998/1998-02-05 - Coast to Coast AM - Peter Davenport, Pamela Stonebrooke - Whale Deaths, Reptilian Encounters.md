@@ -2603,10 +2603,10 @@ Galactic, G A L A C T I C underscore.
 Yeah,
 
 [02:22:53] Pamela Stonebrooke:  
-It's the little underscore diva, D I V A, D I V A at telis t e l i s dot org, and I believe that the email address is also on your web page.
+It's the little underscore diva, D I V A, D I V A at telis, t e l i s, dot org, and I believe that the email address is also on your web page.
 
 [02:23:05] Art Bell:  
-Okay, that's galactic underscore diva d i v a at telis t e l i s dot org.
+Okay, that's galactic underscore diva, d i v a, at telis, t e l i s, dot org.
 
 [02:23:10] Pamela Stonebrooke:  
 Right.

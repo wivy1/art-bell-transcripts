@@ -200,7 +200,7 @@ Right.
 Another forward slash and crunch. C R U N C H. And my email address is crunch at well dot com.
 
 [00:27:33] Art Bell:  
-All right, that's www dot well w e l l dot com forward slash user forward slash crunch.
+All right, that's www dot well, w e l l, dot com forward slash user forward slash crunch.
 
 [00:27:42] John Draper:  
 Correct. I've got my whole story up there.

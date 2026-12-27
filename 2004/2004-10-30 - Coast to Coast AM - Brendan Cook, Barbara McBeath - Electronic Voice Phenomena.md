@@ -2596,7 +2596,7 @@ I just
 They haven't had anything aggressive or anything happen against them. Just the experiences that are taking place in the home just unrattles them, you know.
 
 [02:43:22] Art Bell:  
-It certainly would unravel me. You got this website Ghostpix g h o s t p I x dot com, which is probably right now overloaded, and there's more than just audio on there. I'm getting messages from, you know, fast blast messages saying there's some extremely disturbing video up there as well.
+It certainly would unravel me. You got this website Ghostpix, g h o s t p I x, dot com, which is probably right now overloaded, and there's more than just audio on there. I'm getting messages from, you know, fast blast messages saying there's some extremely disturbing video up there as well.
 
 [02:43:41] Barbara McBeath:  
 Disturbing?
