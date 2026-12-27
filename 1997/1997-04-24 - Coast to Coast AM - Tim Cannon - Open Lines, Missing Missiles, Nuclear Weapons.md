@@ -1540,7 +1540,13 @@ And when we get the results of the poll, we act.
 A poll of your
 
 [01:11:37] Art Bell:  
-The American people. We ask the American people. Yeah, sure. We ask them, what do you think we should do?
+The American people. We ask them-
+
+[01:11:39] Caller 23 (Dana):  
+The American people?
+
+[01:11:40] Art Bell:  
+Yeah, sure. We ask them, what do you think we should do?
 
 [01:11:44] Caller 23 (Dana):  
 Don't you think the only problem here is that you might cause a lot of panic?
@@ -1555,13 +1561,19 @@ That's the only danger involved. I think with
 But you see the way I think if I'm the current president is I'm going to get in a whole lot more trouble if one of them goes off, and I haven't said anything, and since I have a very hard time making any sort of real decision on my own, I take a poll.
 
 [01:12:11] Caller 23 (Dana):  
-And by taking this poll, you're saying, well, unfortunately, if you
+And by taking this poll, are you saying, well, supposedly if four nuclear missiles-
 
 [01:12:15] Art Bell:  
-Apparently sir are unfamiliar with our president.
+You apparently, sir, are unfamiliar with our president.
 
 [01:12:19] Caller 23 (Dana):  
-Ah, no, I'm kind of I'm getting more familiar all the time. Unfortunately, work midnight hours, and I the most of the news I hear is on yours. I don't get a lot of news.
+Ah, no, I'm kind of I'm getting more familiar all the time.
+
+[01:12:23] Art Bell:  
+I see. Well-
+
+[01:12:23] Caller 23 (Dana):  
+Unfortunately, work midnight hours, and I- the most of the news I hear is on yours. I don't get a lot of news.
 
 [01:12:29] Art Bell:  
 I see.

@@ -247,19 +247,67 @@ The only difference is it had to be coherent or rhythmic.
 Pulsed. Uh-huh. Modulated. Pulsed.
 
 [00:32:03] Nicholas J. Begich:  
-That's right. And so here's what we have: we have HAARP that's able to be directed over a very large area, create conditions 50 times more powerful than what's necessary, and yet they're not talking about this. There's no biological scientists on the front end of this project, at least that that are attached to this project. I mean, we don't know what's behind the scenes, but we certainly have a pretty good idea. The way the research unfolded and what we were able to find in the government records were, I mean, they're scary. But at the same time, What we tried to do with this text is deliver the information so people would know and could react to it in a logical and sequenced pace. And we use a lot of metaphor. I mean, we take a complex idea and we keep breaking it down so that no matter who reads this text, you'll understand it. And that was the key because it's not like an oil spill that you can go wrap your hands around and feel badly about. It's radio frequency energy. You Can't see it. All right, Doctor, you said there were other ionospheric heaters about the world. Again, I'm a ham radio operator, and for years we suffered with something that we called the woodpecker, right,
+That's right. And so here's what we have: we have HAARP that's able to be directed over a very large area, create conditions 50 times more powerful than what's necessary, and yet they're not talking about this. There's no biological scientists on the front end of this project, at least that that are attached to this project. I mean, we don't know what's behind the scenes, but we certainly have a pretty good idea. The way the research unfolded and what we were able to find in the government records were, I mean, they're scary. But at the same time, What we tried to do with this text is deliver the information so people would know and could react to it in a logical and sequenced pace. And we use a lot of metaphor. I mean, we take a complex idea and we keep breaking it down so that no matter who reads this text, you'll understand it. And that was the key because it's not like an oil spill that you can go wrap your hands around and feel badly about. It's radio frequency energy.
+
+[00:32:59] Art Bell:  
+Yes.
+
+[00:32:59] Nicholas J. Begich:  
+You can't see it.
+
+[00:33:00] Art Bell:  
+All right, Doctor, you said there were other ionospheric heaters about the world. Again, I'm a ham radio operator, and for years we suffered with something that we called the woodpecker.
+
+[00:33:10] Nicholas J. Begich:  
+Right.
 
 [00:33:10] Art Bell:  
-Which which was ostensibly an over the horizon radar attempt by the Russians. Let's
+Which which was ostensibly an over the horizon radar attempt by the Russians.
 
 [00:33:17] Nicholas J. Begich:  
-Let's talk about that because that's one of the additional applications that HAARP has. In fact, the site that it's sitting on is the old site for the backscatter over the horizon radar that the military was putting together, and they abandoned it theoretically after the Cold War, and then built you know built this. And in fact, one of the patents is for that very specific application. The only difference is this technology is even better because the backscatter, the way it worked, is once things got close in, you lost them on the screen. That's right. This this from the ionosphere, from the area in which you know satellites are just about operating in, all the way down to ground level, including cruise missiles coming in, it can detect them without distortion from distance over the horizon all the way in to right on the transmitter site, if need be. The difference is one of the other applications of this is it creates an energy field around each of those incoming objects that produces a real unique signature or identifying characteristic, and those characteristics can be they can then determine which objects might be carrying, for instance, nuclear payloads or which objects are dummies. But again, they're doing it in a way where the energy is coming back and in fact impacting the entire population. So it's one of those applications that is within the documents. One of the other applications within the patents is a power beaming technology, which is which goes right back to some of the ideas of Nikola Tesla in the early 1900s.
+Let's- let's talk about that
+
+[00:33:19] Art Bell:  
+All right.
+
+[00:33:19] Nicholas J. Begich:  
+Because that's one of the additional applications that HAARP has. In fact, the site that it's sitting on is the old site for the backscatter over the horizon radar-
+
+[00:33:28] Art Bell:  
+Ah.
+
+[00:33:28] Nicholas J. Begich:  
+That the military was putting together.
+
+[00:33:30] Art Bell:  
+Uh-huh.
+
+[00:33:30] Nicholas J. Begich:  
+And they abandoned it theoretically after the Cold War, and then built you know built this. And in fact, one of the patents is for that very specific application. The only difference is this technology is even better because the backscatter, the way it worked, is once things got close in, you lost them on the screen.
+
+[00:33:49] Art Bell:  
+That's right.
+
+[00:33:49] Nicholas J. Begich:  
+This this from the ionosphere, from the area in which you know satellites are just about operating in, all the way down to ground level, including cruise missiles coming in, it can detect them without distortion from distance over the horizon all the way in to right on the transmitter site, if need be. The difference is one of the other applications of this is it creates an energy field around each of those incoming objects that produces a real unique signature or identifying characteristic, and those characteristics can be they can then determine which objects might be carrying, for instance, nuclear payloads or which objects are dummies. But again, they're doing it in a way where the energy is coming back and in fact impacting the entire population. So it's one of those applications that is within the documents. One of the other applications within the patents is a power beaming technology, which is which goes right back to some of the ideas of Nikola Tesla in the early 1900s.
 
 [00:34:48] Art Bell:  
 Is this technology from Tesla?
 
 [00:34:52] Nicholas J. Begich:  
-It's you know it it is and here's how it chases back when we when I first researched this subject again it wasn't my area but it kind of dropped in my lap and sure it was an important enough area for me to drop my work for a year and my other research and just follow this project and what we found first was these original patents by Bernard Eastlund who was hired by ARCO, Atlantic Richfield Company which is one of the biggest oil companies in the world. Oh yes. He was hired to find a way to burn natural gas on the North Slope and when he developed this series of patents for this focused ionospheric heater and that's how he got the patent was that that very little bitty distinguishing characteristic but what was so profound was being able to focus that energy. On that basis, he was granted the patent, and which was assigned immediately to ARCO.
+It's you know it it is and here's how it chases back when we when I first researched this subject again it wasn't my area but it kind of dropped in my lap and-
+
+[00:35:03] Art Bell:  
+Sure.
+
+[00:35:04] Nicholas J. Begich:  
+It was an important enough area for me to drop my work for a year and my other research and just follow this project and what we found first was these original patents by Bernard Eastlund who was hired by ARCO, Atlantic Richfield Company which is one of the biggest oil companies in the world.
+
+[00:35:20] Art Bell:  
+Oh yes.
+
+[00:35:20] Nicholas J. Begich:  
+And he was hired to find a way to burn natural gas on the North Slope and when he developed this series of patents for this focused ionospheric heater and that's how he got the patent was that that very little bitty distinguishing characteristic but what was so profound was being able to focus that energy. On that basis, he was granted the patent, and which was assigned immediately to ARCO.
 
 [00:35:43] Art Bell:  
 Can you tell us how that occurs? In other words, normally, from a dipole radiator, as you pointed out earlier, the radiation starts with a narrow beam, and as it goes out, further it goes out, it spreads out. How do you technically reverse that process?

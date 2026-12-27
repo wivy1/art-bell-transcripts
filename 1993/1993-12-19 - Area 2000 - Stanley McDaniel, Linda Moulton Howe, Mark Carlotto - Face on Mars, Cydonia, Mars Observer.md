@@ -625,7 +625,7 @@ Dr. Carlotto has suggested that the entire surface of Mars should be subjected t
 So there's even the possibility that with the Viking material and the right science applied, you could give NASA effectively a scientific kick in the rear end.
 
 [01:10:08] Stanley McDaniel:  
-That's what I think has to be done, Doctor. It was mentioned when Linda spoke of Doctor Carlotto's qualifications, she mentioned that he had had scientific articles peer reviewed published in prestigious journals such as the Journal of the British Interplanetary Society.
+That's what I think has to be done. Doctor- it was mentioned when Linda spoke of Doctor Carlotto's qualifications, she mentioned that he had had scientific articles peer reviewed published in prestigious journals such as the Journal of the British Interplanetary Society.
 
 What she did not mention was that the major scientific journal of planetary science in the United States, the journal Icarus, turned down Dr. Carlotto's articles, and not for the reason that they were not scientifically sound, but for the reason that the subject was considered unsuitable.
 

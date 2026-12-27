@@ -1022,16 +1022,28 @@ I fully agree. Arthur, I call him Arthur because we have a lot of correspondence
 Gentlemen, some of what's on the horizon in free energy, zero point, whatever you want to call it, does any of this, in your opinions collectively, stem from the work of Tesla?
 
 [01:50:53] Eugene Mallove:  
-Yes, yes, some cases, absolutely. Tesla and many other people. The literature is very rich with inventors. Tesla was a brilliant mind. Okay, and he made speculations about thermodynamics, incompleteness of thermodynamics, for example, that ran completely counter to what the self satisfied, smug people today who say the second law is a barrier, blah blah blah blah blah blah. Textbook chapter A, B, and C says it can't be done. Tesla was far ahead of them. In 1900, he wrote an essay for Century Magazine in which he showed his contempt for the so-called fixed science of thermodynamics. He also had contempt for the so-called fixed science of electromagnetism. Doctor, all subjects are incomplete.
+Yes, yes, some cases, absolutely. Tesla and many other people. The literature is very rich with inventors. Tesla was a brilliant mind. Okay, and he made speculations about thermodynamics, incompleteness of thermodynamics, for example, that ran completely counter to what the self satisfied, smug people today who say the second law is a barrier, blah blah blah blah blah blah. Textbook chapter A, B, and C says it can't be done. Tesla was far ahead of them. In 1900, he wrote an essay for Century Magazine in which he showed his contempt for the so-called fixed science of thermodynamics. He also had contempt for the so-called fixed science of electromagnetism.
+
+[01:51:50] Art Bell:  
+Doctor-
+
+[01:51:50] Eugene Mallove:  
+Both subjects are incomplete.
 
 [01:51:51] Art Bell:  
-Doctor, we talked. Let's not go back to cold fusion. We've covered that. Yeah, we've done that. Let's instead have you name, if you would, what you think will be the first emerging device that will practically demonstrate any sort of what we laughingly, I guess, call or not so laughingly, free energy.
+Doctor, we talked. Let's not go back to cold fusion. We've covered that.
+
+[01:51:56] Eugene Mallove:  
+Yeah, we've done that.
+
+[01:51:56] Art Bell:  
+Let's instead have you name, if you would, what you think will be the first emerging device that will practically demonstrate any sort of what we laughingly, I guess, call or not so laughingly, free energy.
 
 [01:52:13] Eugene Mallove:  
-All right. What?
+All right.
 
 [01:52:13] Art Bell:  
-What?
+What, what, what-
 
 [01:52:13] Eugene Mallove:  
 Well, first of all, I don't think it will be a device. I think it'll be something more profound than that.
@@ -1040,13 +1052,25 @@ Well, first of all, I don't think it will be a device. I think it'll be somethin
 Okay.
 
 [01:52:19] Eugene Mallove:  
-Okay. Frankly, I can't spell out the details right at this minute, and you'll forgive me if you don't mind. You'll see it's coming real soon. I'm clearly not interested in just selling magazines. That's not my intent here. But I am going to inform your audience that in the next issue of our magazine, which should be coming out in May, there will be some very concrete experiments revealed. Okay, that are indicative, very indicative, very simple to do experiments. By the way, very indicative of. I have to go beyond indicative. I don't want to. I shouldn't mince words this way. Will essentially prove that there is an energetic ether.
+Okay. Frankly, I can't spell out the details right at this minute, and you'll forgive me if you don't mind. You'll see it's coming real soon. I'm clearly not interested in just selling magazines. That's not my intent here. But I am going to inform your audience that in the next issue of our magazine, which should be coming out in May, there will be some very concrete experiments revealed. Okay, that are indicative, very indicative, very simple to do experiments. By the way, very indicative of. I have to go beyond indicative. I don't want to. I shouldn't mince words this way. Will essentially prove that there is an energetic ether. All right?
 
 [01:53:05] Art Bell:  
-All right. An energetic ether. In other words, there's power available.
+An energetic ether. In other words, that-
+
+[01:53:07] Eugene Mallove:  
+In other words-
+
+[01:53:08] Art Bell:  
+In other words, there's power available-
 
 [01:53:10] Eugene Mallove:  
-Right. We will have proof of that.
+Right.
+
+[01:53:10] Art Bell:  
+From-
+
+[01:53:10] Eugene Mallove:  
+We will have proof of that.
 
 [01:53:13] Art Bell:  
 There's power available from the air,

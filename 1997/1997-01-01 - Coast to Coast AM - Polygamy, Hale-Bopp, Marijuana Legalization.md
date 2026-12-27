@@ -1279,13 +1279,31 @@ Is this Mr. Bell?
 Yeah, I'm the only one here, sir. At the risk of being nauseatingly repetitive, turn your radio off, please.
 
 [01:13:11] Caller 20 (Brian):  
-All right. Yeah, I was just listening to a show, but it must not be tonight's show.
+All right. Yeah, I was just listening to a show, but-
+
+[01:13:13] Art Bell:  
+Yeah.
+
+[01:13:13] Caller 20 (Brian):  
+It must not be tonight's show.
 
 [01:13:15] Art Bell:  
-Yes, it is. There's a delay.
+Yes, it is. There's a-
+
+[01:13:16] Caller 20 (Brian):  
+It is?
+
+[01:13:16] Art Bell:  
+There's a delay.
 
 [01:13:18] Caller 20 (Brian):  
-Oh, it is? Oh, Mom, I'm Brian. I'm just calling from Lincoln, Nebraska. I was just calling to say you got a great show, and it's delivered nothing but unturned stones and undiscovered doors. And just want to say props for 315.
+Oh, it is?
+
+[01:13:18] Art Bell:  
+Amazing.
+
+[01:13:18] Caller 20 (Brian):  
+Oh, um, I'm Brian. I'm just calling from Lincoln, Nebraska. I was just calling to say you got a great show, and it's delivered nothing but unturned stones and undiscovered doors. And just want to say props for 315.
 
 [01:13:32] Art Bell:  
 All right. Well, thank you very much. 315 affiliates now. Yeah, a lot of unturned stones and unopened doors and questions. We probably generate more questions than we do answers. But that's kind of the way life is. There are ready answers for very few things, including, by the way, why we can only have one wife. East of the Rockies, you're on the air. Good morning.

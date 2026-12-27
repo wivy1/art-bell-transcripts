@@ -629,10 +629,10 @@ I hear you. Okay, who verified all of this?
 The relatives involved and an impartial doctor. I think her name was Kim Clark Sharp.
 
 [00:52:25] Art Bell:  
-Oh, I know. I know her
+Oh, I know. I know her.
 
 [00:52:26] Tricia McGill:  
-Doctor. Yeah. So Dr. Sharp was actually the one that was in of this woman, and I think her name was-I'm not sure.
+Doctor. Yeah. So Dr. Sharp was actually the one that was in charge of this woman, and I think her name was-I'm not sure.
 
 [00:52:35] Art Bell:  
 It's not-it's not important that you.

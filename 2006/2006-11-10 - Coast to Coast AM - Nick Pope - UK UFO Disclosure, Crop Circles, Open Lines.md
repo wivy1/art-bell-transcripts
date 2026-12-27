@@ -861,10 +861,34 @@ That's been very clearly stated.
 How many people say that? Are you talking about all the Iraqis in Iraq?
 
 [01:52:48] Art Bell:  
-The kind of people that crashed those sir. The kind of people that crashed those jets into
+The kind of people that crashed those-
+
+[01:52:49] Caller 7:  
+All the Iranians in Iran?
+
+[01:52:50] Art Bell:  
+Sir?
+
+[01:52:51] Caller 7:  
+Yeah.
+
+[01:52:51] Art Bell:  
+The kind of people that crashed those jets into-
 
 [01:52:53] Caller 7:  
-You mean those Arabs, those Saudis that did that?
+You mean those Arabs?
+
+[01:52:54] Art Bell:  
+Into our buildings.
+
+[01:52:55] Caller 7:  
+Those Saudis-
+
+[01:52:55] Art Bell:  
+No.
+
+[01:52:56] Caller 7:  
+That did that?
 
 [01:52:57] Art Bell:  
 Well, the Saudis certainly had a part in it.
@@ -873,7 +897,13 @@ Well, the Saudis certainly had a part in it.
 No, no, those were almost 100% Saudis on those that did that attack.
 
 [01:53:06] Art Bell:  
-All right, but you're not answering my question directly. They do want us either converted or dead.
+All right, all right.
+
+[01:53:06] Caller 7:  
+Bin Laden is a Saudi.
+
+[01:53:06] Art Bell:  
+But you're not answering my question directly. They do want us either converted or dead.
 
 [01:53:11] Caller 7:  
 Who is that? Who wants us dead?
@@ -882,10 +912,16 @@ Who is that? Who wants us dead?
 The leadership of Al Qaeda has said it again and again.
 
 [01:53:19] Caller 7:  
-And how many are that compared to the number of Iraqis that we have killed? I mean, there may be. Let's say that there is 1,000 of those terrorists who say that they want Americans dead. Why do you think they want us dead? And it doesn't mean they want our buildings or anything.
+And how many are that compared to the number of Iraqis that we have killed? I mean, there may be. Let's say that there is 1,000 of those terrorists who say that they want Americans dead. Why do you think they want us dead? And it doesn't-
+
+[01:53:35] Art Bell:  
+They've told us.
+
+[01:53:36] Caller 7:  
+Mean they want Art Bell dead or me dead.
 
 [01:53:37] Art Bell:  
-They've told us. What I'm trying to point out to you is, sir, they have told us. They have not said it's because of American policy in the Middle East. They have not said it's because of America's support of Israel. They have not said any of that. They've said, "Convert or die."
+What I'm trying to point out to you is, sir, they have told us. They have not said it's because of American policy in the Middle East. They have not said it's because of America's support of Israel. They have not said any of that. They've said, "Convert or die."
 
 [01:53:52] Caller 7:  
 Yeah, but who are we killing? We're not killing those people that are. While we're espousing that, no, we're killing. How many have died collaterally?
