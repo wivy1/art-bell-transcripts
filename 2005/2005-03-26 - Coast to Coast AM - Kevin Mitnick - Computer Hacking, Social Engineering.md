@@ -1661,7 +1661,7 @@ The first thing, and these are some no-brainer things, but I'm going to tell you
 Please.
 
 [01:59:02] Kevin Mitnick:  
-The first thing is to run a personal firewall. Absolutely. And I wouldn't rely on like with the release of Microsoft with a service pack two for Windows XP Pro.
+The first thing is to run a personal firewall. Absolutely. And I wouldn't rely on like with the release of Microsoft with a service pack 2 for Windows XP Pro.
 
 [01:59:13] Art Bell:  
 Yes.
@@ -1757,7 +1757,7 @@ With AVG. If you're under Windows,
 Yes.
 
 [02:01:56] Kevin Mitnick:  
-Don't use Internet Explorer. I mean, I heard Bill Gates recently was at some conference. I think the CES show in Vegas, and he mentioned that they're working on a new release of Internet Explorer seven. You know, but I would use Firefox. I would absolutely never use Internet Explorer. I was on. I went to `aerosmith.com` like six months ago, and I got a piece of spyware dropped on my computer that exploited a security hole with Internet Explorer. So I'd stay away from that. Next thing is keeping your operating system to the latest release level. So if you're running, you know, if you're running Windows, you know, XP Pro Service Pack Two with the latest, you know, updates, I wouldn't be running Windows 98. Same thing if you're running like on the Mac, Mac OS. I wouldn't be running Mac OS nine. I'd be running the latest release of Panther. You know, ten point you know three five. I think it's at or ten point four. Installing the security patches. You know, if you're in the consumer environment, it shouldn't be a problem to immediately upgrade any security patches as soon as possible. With Windows, you can turn this on automatically to do it in the middle of the night if you keep your computer on to automatically update your system. And then running utilities under at least the Windows environment to try to identify spyware that's already been installed on your computer.
+Don't use Internet Explorer. I mean, I heard Bill Gates recently was at some conference. I think the CES show in Vegas, and he mentioned that they're working on a new release of Internet Explorer seven. You know, but I would use Firefox. I would absolutely never use Internet Explorer. I was on. I went to `aerosmith.com` like six months ago, and I got a piece of spyware dropped on my computer that exploited a security hole with Internet Explorer. So I'd stay away from that. Next thing is keeping your operating system to the latest release level. So if you're running, you know, if you're running Windows, you know, XP Pro Service Pack 2 with the latest, you know, updates, I wouldn't be running Windows 98. Same thing if you're running like on the Mac, Mac OS. I wouldn't be running Mac OS 9. I'd be running the latest release of Panther. You know, ten point you know three five. I think it's at or 10.4. Installing the security patches. You know, if you're in the consumer environment, it shouldn't be a problem to immediately upgrade any security patches as soon as possible. With Windows, you can turn this on automatically to do it in the middle of the night if you keep your computer on to automatically update your system. And then running utilities under at least the Windows environment to try to identify spyware that's already been installed on your computer.
 
 [02:03:20] Art Bell:  
 And
@@ -2561,10 +2561,10 @@ And hello, Kevin.
 Hey. Good. Good morning.
 
 [02:40:38] Caller 15:  
-Yeah, I recently had a problem with my computer because the AOL security firewall disabled my Windows firewall, and when I tried to install Service Pack Two, it crashed my operating system. Now I got to do a remote clean install.
+Yeah, I recently had a problem with my computer because the AOL security firewall disabled my Windows firewall, and when I tried to install Service Pack 2, it crashed my operating system. Now I got to do a remote clean install.
 
 [02:40:57] Art Bell:  
-All right. That that in itself, sir, is a wonderful question. Service Pack Two. There are rumors out there, Kevin, that Service Pack Two caused problems for people. But then, most of the people I talked to didn't have a problem at all.
+All right. That that in itself, sir, is a wonderful question. Service Pack 2. There are rumors out there, Kevin, that Service Pack 2 caused problems for people. But then, most of the people I talked to didn't have a problem at all.
 
 [02:41:11] Kevin Mitnick:  
 Right.
@@ -2576,7 +2576,7 @@ It went in just fine.
 The issues were compatibility issues with other software that the consumer used, and the compatibility issues. But a lot a lot of those issues have been largely worked out.
 
 [02:41:26] Art Bell:  
-Ah, so was it wise to wait a while before putting in Service Pack two?
+Ah, so was it wise to wait a while before putting in Service Pack 2?
 
 [02:41:30] Kevin Mitnick:  
 Yeah, I did. I actually personally waited on one of my Windows machines to wait till the bugs got worked out, and I was sufficiently protected through other means, you know, running you know firewall and stuff like that, and I didn't have any issues. But I don't know the issue in this gentleman's case. That it sounds like a compatibility issue.
