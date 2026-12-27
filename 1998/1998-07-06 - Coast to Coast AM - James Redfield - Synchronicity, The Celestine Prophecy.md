@@ -2930,7 +2930,13 @@ Yeah.
 No question about it. I appreciate the call, sir. Thank you. Of course. Watch the insurance companies, and also watch the insurance companies with respect to earthquakes. Now we all know that nobody can predict earthquakes, right? But when insurance companies begin massively canceling insurance in a certain area, pay attention. West of the Rockies, you're on the air. Hello. That must have been hard to do, especially on short notice like that. East of the Rockies, you're on the air. Hi.
 
 [03:16:33] Caller 40:  
-Hello. Hello. Yes, Art. How was the weather in Paris, France?
+Hello.
+
+[03:16:34] Art Bell:  
+Hello.
+
+[03:16:35] Caller 40:  
+Yes, Art. How was the weather in Paris, France?
 
 [03:16:39] Art Bell:  
 Beautiful. We had a couple of cloudy days and a couple of rainy nights, but otherwise it was partly cloudy, mostly sunny, with occasional full sunny days. So it was beautiful.

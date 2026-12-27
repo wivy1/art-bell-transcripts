@@ -623,10 +623,10 @@ Oh, look, the coverage would be astounding.
 Yeah. So we've gone to them and we say, look, you may or you may not make money off the stations over the long run, you know, five or six years from now when the first ring is in operation, but you could have a bonanza PR right here at the beginning of the cycle by becoming one of the early official sponsors of this at a much lower level, maybe you know somewhere in the say five to ten million dollar range, which would be enough to get the video done. It would be enough to get study contracts out to not just the aerospace companies, but to these six big shipyards in the United States that are really starving for work now that the because of the defense cutbacks.
 
 [01:13:24] Art Bell:  
-Oh yeah, that's another thing. What would this do in the private sector
+Oh yeah, that's another thing. What would this do in the private sector for jobs?
 
 [01:13:31] Gene Meyers:  
-It'd be enormous. We lost about 500,000 jobs in aerospace jobs in California since 1989, when you know the defense cutback started. This single handedly could bring back a quarter to a half of those in California. But then it turns out that the shipyards around the six big shipyards around the country, which have the expertise to design these things much more than the aerospace companies have, because the you know if you look at the station, it has a lot more in common with a submarine than it does with a with an airliner.
+Oh, it'd be enormous. We lost about 500,000 jobs in aerospace jobs in California since 1989, when you know the defense cutback started. This single handedly could bring back a quarter to a half of those in California. But then it turns out that the shipyards around the six big shipyards around the country, which have the expertise to design these things much more than the aerospace companies have, because the you know if you look at the station, it has a lot more in common with a submarine than it does with a with an airliner.
 
 [01:14:08] Art Bell:  
 Sure.
@@ -950,10 +950,16 @@ The first habitable external tank could go up in about 18 months.
 Wow,
 
 [01:50:00] Gene Meyers:  
-That would be the first one that would have these modifications on it, you know, so that it would be completely self-sufficient. And by the way, it would have about ten times the about eight times the interior volume of the Freedom Space or the Alpha or the International Space Station that NASA is trying to build now, and
+That would be the first one that would have these modifications on it, you know, so that it would be completely self-sufficient.
+
+[01:50:06] Art Bell:  
+Right.
+
+[01:50:06] Gene Meyers:  
+And by the way, it would have about 10 times the inte- about 8 times the interior volume of the Freedom Space or the Alpha or the International Space Station that NASA is trying to build now.
 
 [01:50:18] Art Bell:  
-And as everybody listens to the figures here, remember the International Space Station is now said to cost about $80 billion. $80 billion, and we're talking about fractions. I mean fractions of that amount of money to get 300 people up there at a time,
+And- and as everybody listens to the figures here, remember the International Space Station is now said to cost about $80 billion. $80 billion, and we're talking about fractions. I mean fractions of that amount of money to get 300 people up there at a time,
 
 [01:50:35] Gene Meyers:  
 And it's private money. It's you know I think the taxpayers should support NASA as far as the deep space probes that they're doing and developing initial vehicles like the space shuttles, but then private industry should step in and take it over and run with it, and that's what's been lacking. There's no space line company the way there are airline companies. You know the aerospace companies build the airlines for Delta, and Delta is the one that figures out what the passengers want or the cargo people want, and you know takes the craft from the airline from the aerospace companies and markets it to the public. There's nothing like that in the space industry, right?
@@ -2024,7 +2030,13 @@ Yeah, it really is, and it's going to take just regular folks.
 Yeah.
 
 [03:16:54] Gene Meyers:  
-You know, like you and me and Art, and right, and the rest of making a few calls to the TV stations or the newspapers, telling them about the idea and saying that you think it'd make a terrific story, and you know, getting the thing rolling that way.
+You know, like you and me and Art, and-
+
+[03:16:57] Caller 17 (Diane):  
+Right.
+
+[03:16:57] Gene Meyers:  
+And the rest of making a few calls to the TV stations or the newspapers, telling them about the idea and saying that you think it'd make a terrific story, and you know, getting the thing rolling that way.
 
 [03:17:09] Caller 17 (Diane):  
 Right. Well, I've worked in advertising. I have PR as my middle name, and
@@ -2036,7 +2048,13 @@ You got my number. Give me a call.
 I am going to do that because I would love to get involved and I would love to help do anything I possibly can because it makes perfect sense to me.
 
 [03:17:25] Gene Meyers:  
-Oh, that's wonderful. Perfect sense. This is not something that you know that I could come close to accomplishing on my own. I've I mean I put together the financial potential of it and I recognize the marketing thing and I'm reasonably good at talking on the radio and doing interviews, but it's really going to take people like you and the listeners here, you know, picking up the phone and making a couple of calls and getting the ball rolling that way because it's the public excitement that's going to trigger the financing, which is the critical element from these marketing departments of the big companies.
+Oh, that's wonderful.
+
+[03:17:26] Caller 17 (Diane):  
+Makes perfect sense.
+
+[03:17:27] Gene Meyers:  
+This is not something that you know that I could come close to accomplishing on my own. I've I mean I put together the financial potential of it and I recognize the marketing thing and I'm reasonably good at talking on the radio and doing interviews, but it's really going to take people like you and the listeners here, you know, picking up the phone and making a couple of calls and getting the ball rolling that way because it's the public excitement that's going to trigger the financing, which is the critical element from these marketing departments of the big companies.
 
 [03:17:58] Art Bell:  
 Well, that's how things get done. I mean, supply and demand, folks. Supply and demand. And if there is demand, believe me, there will be supply. First-time caller line. Good morning to you. You're on the air with Gene Meyers and Art Bell.
@@ -2054,7 +2072,7 @@ I was wondering about liability insurance for the passengers and flight insuranc
 Probably just like with airliners, maybe a bit more once they calculated the risk. What do you say, Gene?
 
 [03:18:28] Gene Meyers:  
-Cal, I think it'd be right, right, right in that ballpark. It would be higher than the airlines, just for the reason I mentioned. They don't have a long history of shuttle launches, but if the insurance industry was brought into the design of these second-generation shuttles, they could you know with maybe 5% modification of the design, they could feel comfortable cutting the insurance rates, perhaps in half of what the current shuttles have to pay. Another thing is that the aerospace companies that are developing this X-33, this other commercial space plane that's supposed to be ready in five or six years, they're asking Congress for special liability insurance to cover these type of manned space launches. Right now, the government covers the insurance for the space shuttles themselves, but once you turn the shuttles over to private operators, insurance liability is one of the big issues. So they're asking the government to and sort of put a cap on individual liability, you know, of maybe $1 million a passenger or something, so that the operators of these commercial shuttles and the stations would, you know, would be able to arrange the financing.
+Yeah, I think it'd be right, right, right in that ballpark. It would be higher than the airlines, just for the reason I mentioned. They don't have a long history of shuttle launches, but if the insurance industry was brought into the design of these second-generation shuttles, they could you know with maybe 5% modification of the design, they could feel comfortable cutting the insurance rates, perhaps in half of what the current shuttles have to pay. Another thing is that the aerospace companies that are developing this X-33, this other commercial space plane that's supposed to be ready in five or six years, they're asking Congress for special liability insurance to cover these type of manned space launches. Right now, the government covers the insurance for the space shuttles themselves, but once you turn the shuttles over to private operators, insurance liability is one of the big issues. So they're asking the government to come in and sort of put a cap on individual liability, you know, of maybe $1 million a passenger or something, so that the operators of these commercial shuttles and the stations would, you know, would be able to arrange the financing.
 
 [03:19:43] Art Bell:  
 Makes sense to me. West of the Rockies, you're on the air with Gene Meyers. Good morning.

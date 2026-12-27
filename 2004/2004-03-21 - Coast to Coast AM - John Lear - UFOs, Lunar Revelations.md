@@ -1976,13 +1976,22 @@ They seem to
 They attach to that. That's a good. I'm glad you came up with that because I've always thought that. I thought the instantaneous gravity was directly tied into the remote viewing.
 
 [02:40:27] Art Bell:  
-Well, because remote viewers always say that there's no barrier at all between the present, past, and the future.
+Well, because remote viewers always say that there's no barrier at all
+
+[02:40:32] John Lear:  
+Right.
+
+[02:40:32] Art Bell:  
+Between the present, past, and the future.
 
 [02:40:33] John Lear:  
-Forward in time, backward in time, any place you want to go,
+Forward in time, backward in time,
 
-[02:40:36] John Lear:  
-Except the moon.
+[02:40:35] Art Bell:  
+Yes.
+
+[02:40:35] John Lear:  
+Any place you want to go except the moon.
 
 [02:40:37] Art Bell:  
 Except the moon. East of the Rockies, you're on the air with John Lear. Hi.
@@ -1991,7 +2000,13 @@ Except the moon. East of the Rockies, you're on the air with John Lear. Hi.
 Hi, Art. Hi, Mr. Lear. How are you? Hello.
 
 [02:40:46] Art Bell:  
-All right. I think he's fine. Go ahead.
+Ah, yeah.
+
+[02:40:46] John Lear:  
+Great.
+
+[02:40:47] Art Bell:  
+I think he's fine. Go ahead.
 
 [02:40:48] Caller 13 (Lee):  
 Okay. I couldn't hear him. This is Lee. I'm calling from Pennsylvania. I'm listening on WDEL.

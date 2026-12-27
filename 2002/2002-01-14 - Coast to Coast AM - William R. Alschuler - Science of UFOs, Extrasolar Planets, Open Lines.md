@@ -1827,13 +1827,22 @@ Gee, you might even put something into the atmosphere that would do that. Becaus
 You could put, you could, for example, put balloons up, which you know distribute large sheets, or perhaps one of these newfangled solar-powered airplanes, which could drag behind it a big reflector, or a set of reflectors. But you could also, in orbit, you could, I suppose, disintegrate one of the asteroids and create a cloud of particles, which would reflect a lot of the incoming light. And if they did that, that would be a whole lot less difficult, I think, than trying to move the Earth, which sounds really out of the question, even if NASA examined it.
 
 [02:07:29] Art Bell:  
-I have no idea how you would move a planet. I don't even have a clue, but they actually thought about that. Wildcard line, you're on the air with Doctor Alschuler. Hi. Hello. Hello. Yes, sir. Hello. Going once. Speak, or I'm going on. Okay, going on. Hello there, east of the Rockies. You're on the air with Doctor Alschuler.
+I have no idea how you would move a planet. I don't even have a clue, but they actually thought about that.
+
+[02:07:37] William R. Alschuler:  
+Mm-hmm.
+
+[02:07:37] Art Bell:  
+Wildcard line, you're on the air with Doctor Alschuler. Hi. Hello. Hello. Yes, sir. Hello. Going once. Speak, or I'm going on. Okay, going on. Hello there, east of the Rockies. You're on the air with Doctor Alschuler.
+
+[02:07:58] Caller 13 (Chris):  
+Hello.
 
 [02:07:58] Art Bell:  
 Hello.
 
-[02:07:58] Caller 13 (Chris):  
-Hello. Hi. This is Chris in Chicago.
+[02:08:00] Caller 13 (Chris):  
+Hi. This is Chris in Chicago.
 
 [02:08:02] Art Bell:  
 Hello, Chris.

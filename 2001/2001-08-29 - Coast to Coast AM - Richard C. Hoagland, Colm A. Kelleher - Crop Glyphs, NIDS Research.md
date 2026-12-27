@@ -1223,11 +1223,17 @@ Yeah.
 [01:51:34] Art Bell:  
 All right. East of the Rockies, you're on the air with Colm Kelleher. Good morning.
 
-[01:51:39] Colm Kelleher:  
+[01:51:39] Caller 11 (Chris):  
 Good morning.
 
 [01:51:39] Art Bell:  
-Yes, sir. Where are you? Where are you? Hello. Going once. Hello. Yes, speak. Speak.
+Yes, sir. Where are you? Where are you? Hello. Going once.
+
+[01:51:47] Caller 11 (Chris):  
+Hello.
+
+[01:51:47] Art Bell:  
+Yes, speak. Speak.
 
 [01:51:48] Caller 11 (Chris):  
 Hi, this is Chris in Chicago.

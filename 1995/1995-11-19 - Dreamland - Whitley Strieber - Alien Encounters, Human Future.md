@@ -993,7 +993,13 @@ Breakthrough. They can find anywhere.
 Anywhere. Yeah, it's in hardcover and it'll be in paperback probably next summer.
 
 [01:23:56] Art Bell:  
-All right. Good. West of the Rockies. You're on the air with Whitley Strieber. Hello. Yes, sir. Where are you?
+All right. Good. West of the Rockies. You're on the air with Whitley Strieber. Hello.
+
+[01:24:00] Caller 6:  
+Hello.
+
+[01:24:01] Art Bell:  
+Yes, sir. Where are you?
 
 [01:24:02] Caller 6:  
 I'm calling from Marin in California.
@@ -1002,13 +1008,16 @@ I'm calling from Marin in California.
 All right.
 
 [01:24:05] Caller 6:  
-Yeah. And I've been a big fan for quite a long time. I've read most of his books. And one thing I wanted to ask, you were talking about other races, and I was wondering what races are you talking about, other racers besides the grays?
+Yeah. And I've been a big fan for quite a long time. I've read most of his books. And one thing I wanted to ask, you were talking about other races, and I was wondering what races are you talking about, other races
+
+[01:24:24] Whitley Strieber:  
+Races?
+
+[01:24:25] Caller 6:  
+Besides the grays?
 
 [01:24:26] Whitley Strieber:  
-Oh, okay. I can tell you what I've seen.
-
-[01:24:29] Whitley Strieber:  
-I've seen the grays in two forms. One is. I've also seen other blonde beings that were that had very strange kind of empty faces and were shorter. I have seen and been close to human-like beings who were about three and a half feet tall, whom I at first took to be children, but weren't obviously children. When I got more clear about what they were, the one time I saw one of them up close, I thought it was a child sitting under a tree in the woods behind my old house in New York. And I walked up to him, thinking he was smoking a cigarette. He had something between his fingers. When I leaned over, I saw obviously that I was dealing with something very, very strange. And he opened his mouth and growled and scared the hell out of me and ran away.
+Oh, okay. I can tell you what I've seen. I've seen the grays in two forms. One is. I've also seen other blonde beings that were that had very strange kind of empty faces and were shorter. I have seen and been close to human-like beings who were about three and a half feet tall, whom I at first took to be children, but weren't obviously children. When I got more clear about what they were, the one time I saw one of them up close, I thought it was a child sitting under a tree in the woods behind my old house in New York. And I walked up to him, thinking he was smoking a cigarette. He had something between his fingers. When I leaned over, I saw obviously that I was dealing with something very, very strange. And he opened his mouth and growled and scared the hell out of me and ran away.
 
 [01:25:25] Art Bell:  
 I didn't do it, Whitley. I ask all the researchers I talk to, what's most likely that they're visitors from our future, or visitors from elsewhere, and the most frequent answer I get is probably both.

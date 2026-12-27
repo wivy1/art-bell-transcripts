@@ -74,19 +74,31 @@ Well, I don't know that that's happening. I do think that there's some very unfo
 All right, take a deep breath for a second. The administration right now, according to Richard Siegelman and others, appears interested, and I think there's a lot of stories a lot of stories, not at all in pursuing this kind of technology, but instead, Doctor, traveling down the let's use chemicals to get nuclear engines for spacecraft into space. That's road they're going down.
 
 [00:19:00] Steven M. Greer:  
-Yes, it's interesting because I just had a meeting with the AIAA people, the Association of International Aerospace Engineers, and my science advisor, Doctor Loder, and I and others are working with some people in that group, and they're interested in the fact that this is the sort of perspective that keeps getting pushed. But I think that's sort of a decoy. That's sort of to distract people from the main action that's going on with disclosure, quite frankly. And I have to point out the next level of disclosure is to put on the table, literally, an energy system and also an anti-gravity system. You know, we're working with people like Mark McCandlish. We're working with one of Townsend Brown's proteges. We're working with a whole group of people, and in fact, just this weekend, we are gathering for the first time this brain trust of physicists and fabricators and engineers to build a small version of one of these alien reproduction vehicles or anti-gravity vehicles. And
+Yes, it's interesting because I just had a meeting with the AIAA people, the Association of International Aerospace Engineers, and my science advisor, Doctor Loder, and I and others are working with some people in that group, and they're interested in the fact that this is the sort of perspective that keeps getting pushed. But I think that's sort of a decoy. That's sort of to distract people from the main action that's going on with disclosure, quite frankly. And I have to point out the next level of disclosure is to put on the table, literally, an energy system and also an anti-gravity system. You know, we're working with people like Mark McCandlish. We're working with one of Townsend Brown's proteges. We're working with a whole group of people, and in fact, just this weekend, we are gathering for the first time this brain trust of physicists and fabricators and engineers to build a small version of one of these alien reproduction vehicles or anti-gravity vehicles. And-
 
 [00:20:00] Art Bell:  
+Which you-
+
+[00:20:01] Steven M. Greer:  
+We have-
+
+[00:20:01] Art Bell:  
 Which you expect to be able to do what?
 
 [00:20:04] Steven M. Greer:  
 To actually build a small mockup version of one of these things that people see flying around. It looks like a UFO, basically a disc-shaped anti-gravity vehicle.
 
 [00:20:15] Art Bell:  
-Mock-up version, not one.
+Okay, a mock-up version, not one that-
 
 [00:20:16] Steven M. Greer:  
-And also an energy system of basically the core of these things is the best we can tell. A very high output, a zero point based energy generator, and that system is something we're beginning to put a team together to fabricate. They should be working on that within the next three or four days.
+And also an energy system of basically the core of these things is-
+
+[00:20:20] Art Bell:  
+Oh.
+
+[00:20:21] Steven M. Greer:  
+Is, the best we can tell, a very high output, a zero point based energy generator, and that system is something we're beginning to put a team together to fabricate. They should be working on that within the next three or four days.
 
 [00:20:35] Art Bell:  
 And do you think you have a theory with regard to the operation of that that will allow you to make that device?

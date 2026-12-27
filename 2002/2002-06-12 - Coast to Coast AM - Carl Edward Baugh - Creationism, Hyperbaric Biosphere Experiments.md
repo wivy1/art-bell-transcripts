@@ -1707,7 +1707,13 @@ I don't. I don't have to leave home to have dust storms like that. Believe me.
 Yes. Well, the potential of natural elements over just two or three thousand years cannot be ignored. So, in my opinion, while I respect John Anthony West's opinion, in my personal opinion, I think natural factors can explain what we find there.
 
 [02:34:09] Art Bell:  
-Okay. West of the Rockies, you're on the air with Doctor Carl Baugh. Hi. Oh, no, I'm sorry, I didn't push button. Now, now you're on the air. Hello. Hello. Yes. Hello.
+Okay. West of the Rockies, you're on the air with Doctor Carl Baugh. Hi. Oh, no, I'm sorry, I didn't push button. Now, now you're on the air. Hello.
+
+[02:34:19] Caller 12:  
+Hello.
+
+[02:34:19] Art Bell:  
+Yes. Hello.
 
 [02:34:20] Caller 12:  
 Oh yes. I just have a question for the good doctor, and that's a question about the Hubble telescope and the origins of the universe, which according to the Hubble, that the universe started from the mass of less than one atom.
