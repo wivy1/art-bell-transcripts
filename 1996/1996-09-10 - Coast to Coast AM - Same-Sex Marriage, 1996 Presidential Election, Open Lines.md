@@ -715,7 +715,7 @@ Well, here's another part to it. Afterwards,
 That is not to dismiss the entire missile theory by any means. I just don't. You know, I wouldn't think it would be a tow.
 
 [00:58:46] Caller 11 (John):  
-Yes, I understand that. But here's the thing: he also does contract work for the the defense work and stuff, and he was down at Quantico Marine Base. And going in, he had no problems. But when they were coming out, they were checking every car with missile with explosive sniffing dogs, seeing what was being taking off the base.
+Yes, I understand that. But here's the thing: he also does contract work for the defense work and stuff, and he was down at Quantico Marine Base. And going in, he had no problems. But when they were coming out, they were checking every car with missile with explosive sniffing dogs, seeing what was being taking off the base.
 
 [00:59:12] Art Bell:  
 Well, I think that's prudent.
@@ -892,7 +892,7 @@ Well, some some are, some are.
 Some are, but you know, sex like chocolate. If you do too much, you're going to hurt yourself. Yeah. You know, it's like anything else. It's like anything else. It's not you know, it's excess is bad in many arenas, not just in this. And to be defiant, think of how that kid in Nebraska feels, sitting there going, "Not only is it hard enough to find someone who you're going to feel like you want to marry, of either sex, right? Not necessarily, I'm not going to be illegal. It's going to be impossible. On top of that, as hard as it is even to find someone on this wretched world that's so full of, you know, this this transition that we're going through is so full of hatred and of confusion and of the recalibrations that we're being forced to make, the the quantum redefinition of consciousness in this century. And think of how that feels to be caught up in that vortex. And then society is telling you you are a second class citizen.
 
 [01:11:42] Art Bell:  
-Yeah, I think the best argument is the argument with regard to freedom. And you know, we let the Nazis march. We've let the Ku Klux Klan march. We do a lot of things in the name of freedom that we don't all agree on. And if you want to know the truth, despite the the the Senate vote and the presidential signature. I would expect when this gets to the U.S. Supreme Court, which it will, it'll be reversed.
+Yeah, I think the best argument is the argument with regard to freedom. And you know, we let the Nazis march. We've let the Ku Klux Klan march. We do a lot of things in the name of freedom that we don't all agree on. And if you want to know the truth, despite the Senate vote and the presidential signature. I would expect when this gets to the U.S. Supreme Court, which it will, it'll be reversed.
 
 [01:12:09] Caller 13:  
 I hope so. You know, I mean,

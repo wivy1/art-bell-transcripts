@@ -1060,7 +1060,7 @@ Have you ever heard of this, William?
 I certainly haven't. I'm listening with rapt attention, and again reminding myself that some of these animal diseases are transferable to humans.
 
 [01:44:50] Caller 4 (Diane):  
-Yes. Now, when I first heard about the encephalitis outbreak, I think the the first the first people who became ill were in New York City, which is about 35, 40 miles away from where I'm living now. When it began to spread further, and then they were spraying. The first thought that came into my mind was this was something that escaped from Plum Island, and I began telling people about it. And of course, their reactions were, huh? But knowing the things that I know, my dad back in the '70s, you were talking about the outbreak a little while before you were talking about the outbreak. I remember that. My father said that everybody who worked there, they sent the workers home, and they all had to wear paper clothes when they left the island. And the animals that they had over there were all destroyed; they were incinerated.
+Yes. Now, when I first heard about the encephalitis outbreak, I think the first the first people who became ill were in New York City, which is about 35, 40 miles away from where I'm living now. When it began to spread further, and then they were spraying. The first thought that came into my mind was this was something that escaped from Plum Island, and I began telling people about it. And of course, their reactions were, huh? But knowing the things that I know, my dad back in the '70s, you were talking about the outbreak a little while before you were talking about the outbreak. I remember that. My father said that everybody who worked there, they sent the workers home, and they all had to wear paper clothes when they left the island. And the animals that they had over there were all destroyed; they were incinerated.
 
 [01:45:55] Art Bell:  
 God, I've never heard any of this.
@@ -1345,7 +1345,7 @@ I'm from Toronto.
 Toronto. All right.
 
 [02:03:32] Caller 10 (Gord):  
-Yes. Name's Gord. I'm from Toronto. I'm a scientist. I'm retired now. I work in metallurgy, geology, and mineralogy. From my career, but I the the thing I really wanted to mention was I've been on top of this West Nile thing since September 3rd. I saw it as a something really fishy, and I started investigating it. And I thought I was the only one was on it until I heard Will tonight.
+Yes. Name's Gord. I'm from Toronto. I'm a scientist. I'm retired now. I work in metallurgy, geology, and mineralogy. From my career, but I the thing I really wanted to mention was I've been on top of this West Nile thing since September 3rd. I saw it as a something really fishy, and I started investigating it. And I thought I was the only one was on it until I heard Will tonight.
 
 [02:04:00] Art Bell:  
 Right.

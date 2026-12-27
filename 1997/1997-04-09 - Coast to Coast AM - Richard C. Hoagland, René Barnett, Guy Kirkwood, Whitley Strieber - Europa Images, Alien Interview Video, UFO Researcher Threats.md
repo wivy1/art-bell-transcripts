@@ -1126,7 +1126,7 @@ Well, there were a couple of things. The first one was the way the creature move
 Was that supposed to be a military person interrogating this? This
 
 [01:14:45] Whitley Strieber:  
-Well, he's not interrogating the the the creature
+Well, he's not interrogating the creature
 
 [01:14:48] Art Bell:  
 Or present. I'm sorry, present. I guess
@@ -1192,7 +1192,7 @@ That is really the strangest thing in the whole video, and I didn't want to talk
 Oh, watch for it.
 
 [01:19:42] Whitley Strieber:  
-Yeah, watch for it, because this light has been described by occasional readers who have been very close in contact with the visitors in situations where there appeared to be some kind of thought transference going on, which is what it was said was attempting to happen here. And I was rather surprised to see that little light, because if it's a hoax, it's a hoax perpetrated by someone who knows this. This the the the the descriptions descriptions of the close encounter experience so intimately that that they that that it must be a hoax perpetrated by people who are very well aware of the of the of a lot of the hidden details of that experience.
+Yeah, watch for it, because this light has been described by occasional readers who have been very close in contact with the visitors in situations where there appeared to be some kind of thought transference going on, which is what it was said was attempting to happen here. And I was rather surprised to see that little light, because if it's a hoax, it's a hoax perpetrated by someone who knows this. This the descriptions descriptions of the close encounter experience so intimately that that they that that it must be a hoax perpetrated by people who are very well aware of the of the of a lot of the hidden details of that experience.
 
 [01:20:31] Art Bell:  
 So in other words, boy, you see a lot of things on both sides confirming and denying. Yeah,

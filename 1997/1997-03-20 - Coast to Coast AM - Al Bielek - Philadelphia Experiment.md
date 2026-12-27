@@ -1617,7 +1617,7 @@ And the other thing, Al, that will stand hair up on the back of necks is that th
 Mm-hmm. Yes, of course. There's been a lot of back engineering. That's a totally different story. Back engineering of captured craft. Absolutely,
 
 [01:49:58] Art Bell:  
-But the the technology involved seems
+But the technology involved seems
 
 [01:50:01] Al Bielek:  
 The basic technology is identical.

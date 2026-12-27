@@ -3136,7 +3136,7 @@ Well,
 That is right, isn't it?
 
 [02:03:29] John Draper:  
-Well, the the thing, I mean, I get a lot of people asking asking these questions on the email, and if he wants to email me the question, I can probably answer him to some extent.
+Well, the thing, I mean, I get a lot of people asking asking these questions on the email, and if he wants to email me the question, I can probably answer him to some extent.
 
 [02:03:42] Art Bell:  
 Lordy, all right, but

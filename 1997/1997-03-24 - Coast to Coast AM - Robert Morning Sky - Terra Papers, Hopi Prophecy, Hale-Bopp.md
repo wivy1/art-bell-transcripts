@@ -542,7 +542,7 @@ Exactly, and see, I mean, this is the marvel of Art Bell. You're exactly correct
 Right.
 
 [01:27:40] Robert Morning Sky:  
-That, if one looks at it, is female in its essence. In other words, the bringing forth of a complete life is female in its essence. It is not a sexual act. It is a the the void is essentially behaving in a female way. The birth. The birth exactly.
+That, if one looks at it, is female in its essence. In other words, the bringing forth of a complete life is female in its essence. It is not a sexual act. It is a the void is essentially behaving in a female way. The birth. The birth exactly.
 
 [01:28:02] Art Bell:  
 All right. Listen, we're wandering away a little though from the question, and the question was quite specific, and that is

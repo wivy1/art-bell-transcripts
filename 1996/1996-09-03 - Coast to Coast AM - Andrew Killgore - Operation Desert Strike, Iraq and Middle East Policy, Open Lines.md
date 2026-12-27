@@ -494,7 +494,7 @@ I I I think I would. I think I I couldn't support myself.
 In other words, you couldn't live with yourself after you signed that paper. You couldn't
 
 [00:52:29] Andrew Killgore:  
-Support. I just think the the the consequences of that that policy ought. I'm thinking about the consequences. The consequences wouldn't just be that you had got that we had got rid of Saddam Hussein.
+Support. I just think the consequences of that that policy ought. I'm thinking about the consequences. The consequences wouldn't just be that you had got that we had got rid of Saddam Hussein.
 
 [00:52:45] Art Bell:  
 Okay, well, we were talking about that, and you said you thought the army would take up the power vacuum.

@@ -686,7 +686,7 @@ That's my opinion.
 What did he say? What did he say?
 
 [01:09:04] Lindsey Tackett:  
-Well, he the the bottom line with him it seems was I'm trying to get-
+Well, he the bottom line with him it seems was I'm trying to get-
 
 [01:09:10] Richard C. Hoagland:  
 But what- what I want you to be is a dispassionate reporter,
@@ -908,7 +908,7 @@ Exactly,
 Which as masquerading as news, as news, as reporting, you're damn right.
 
 [01:23:05] Lindsey Tackett:  
-And that's not and that's not that's not what a reporter's supposed to do for the Associated Press or for the the international what is the what is the international press?
+And that's not and that's not that's not what a reporter's supposed to do for the Associated Press or for the international what is the what is the international press?
 
 [01:23:15] Art Bell:  
 Well, there's Reuters, UPI, there's a lot. Right, UPI,

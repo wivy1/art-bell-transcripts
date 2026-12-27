@@ -1126,7 +1126,7 @@ Yeah, it's just like it.
 Well, do you think it is reasonable that people ask questions about what's above your city?
 
 [01:15:16] Caller 7 (John):  
-Yeah. Well, I mean, the the thing the thing about it is, is I just can't believe that the media and the Air Force and everybody is in total denial about it.
+Yeah. Well, I mean, the thing the thing about it is, is I just can't believe that the media and the Air Force and everybody is in total denial about it.
 
 [01:15:26] Art Bell:  
 Exactly.

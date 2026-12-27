@@ -749,7 +749,7 @@ The Black Talon is a hollow is a particularly good design of a hollow point bull
 Yeah, but I just don't understand the psychology here. In other words, if you have a gun and you have bullets in it, and you have to use it to defend yourself with deadly force, then you want it to be as deadly as possible. And I don't see how you get kinder, gentler, more gentle bullets. Yeah,
 
 [01:11:14] Alexander Jason:  
-Well, you're absolutely right, isn't it silly? I said, well, these bullets are are very damaging, or they're very hurtful. Well, yes, that's what they're supposed to do. Yes, that's kind of a general idea. We had Clinton who said something like, "Wow, we shouldn't have bullets like this around." Well, okay, what kind of bullets do we have? Blanks. Well, what's the alternative? Oh, it's just silliness that the press jumps on, and the average the the public don't understand these issues. They'll read the headlines and agree with it. It's very silly, as you pointed out.
+Well, you're absolutely right, isn't it silly? I said, well, these bullets are are very damaging, or they're very hurtful. Well, yes, that's what they're supposed to do. Yes, that's kind of a general idea. We had Clinton who said something like, "Wow, we shouldn't have bullets like this around." Well, okay, what kind of bullets do we have? Blanks. Well, what's the alternative? Oh, it's just silliness that the press jumps on, and the average the public don't understand these issues. They'll read the headlines and agree with it. It's very silly, as you pointed out.
 
 [01:11:39] Art Bell:  
 Yes, all right, good. Wildcard line, you're on the air with Alex Jason. Hi.
@@ -938,7 +938,7 @@ If you have a protection trained German Shepherd, I know not everybody does, but
 Oh yes, if you had another alternative method, that's what I mean. The central point of what I'm trying to convey to all your listeners is that you can only use deadly force if there's no other alternative. That's the way to keep safe. If you can say, look, I tried to get away, I tried to move over here, I tried to block him from coming in, whatever, and this is my last resort. If you can convey that effect that I didn't want to shoot him, and my dog wouldn't attack him when I told him to, or whatever, you try everything else, then you're going to be generally in very safe ground.
 
 [01:18:46] Art Bell:  
-Well, yeah, you get down to the point where, you know, that that fellow was seemed to be saying, if somebody's coming at you with a knife, use a knife. You can't use a gun. That's silly. In a knife fight, I'd much rather have a gun. And I, you know, I think that's reasonable. I mean, the the old thing about
+Well, yeah, you get down to the point where, you know, that that fellow was seemed to be saying, if somebody's coming at you with a knife, use a knife. You can't use a gun. That's silly. In a knife fight, I'd much rather have a gun. And I, you know, I think that's reasonable. I mean, the old thing about
 
 [01:19:04] Alexander Jason:  
 No one requires you to go on yourself with a knife to be equal first, and then then defeat him there, and then then he picks up something else, and you have to match him with that. That's

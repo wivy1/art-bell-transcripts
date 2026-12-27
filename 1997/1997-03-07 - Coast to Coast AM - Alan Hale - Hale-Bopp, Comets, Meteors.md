@@ -526,7 +526,7 @@ The planet would go on its merry way.
 I beg your pardon.
 
 [00:39:43] Alan Hale:  
-The the the Moon or Earth or whatever object got hit would just go on its merry way. I mean, yeah, Hale-Bopp is a large object for a comet, say, but compared to the mass of say the Earth, it's nothing. It's trivial. It's not even worth.
+The Moon or Earth or whatever object got hit would just go on its merry way. I mean, yeah, Hale-Bopp is a large object for a comet, say, but compared to the mass of say the Earth, it's nothing. It's trivial. It's not even worth.
 
 [00:39:56] Art Bell:  
 Okay, the Earth we're going on its merry. Would we go on our merry way?

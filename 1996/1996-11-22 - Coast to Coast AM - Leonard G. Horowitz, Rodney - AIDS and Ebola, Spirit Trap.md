@@ -1023,7 +1023,7 @@ and if the two had guns or knives, they would have killed each other. Again, you
 Is it controlled or is it just a sort of a herd instinct type thing? In other words, I think a lot of the media has become lazy, and they just rip and read these days, and they are reading what is being given to them.
 
 [01:21:40] Leonard G. Horowitz:  
-That's exactly right. See the the government. I. wrote an article about this a couple of years ago. The government has ten thousand five hundred and some odd people every day inundating the mass media with press releases, taxpayer-funded press releases that literally tell the herd, the sheep, which way to go. Now, it's incredible the level of denial and indifference you can create by mass public persuasion programs, mass media.
+That's exactly right. See the government. I. wrote an article about this a couple of years ago. The government has ten thousand five hundred and some odd people every day inundating the mass media with press releases, taxpayer-funded press releases that literally tell the herd, the sheep, which way to go. Now, it's incredible the level of denial and indifference you can create by mass public persuasion programs, mass media.
 
 [01:22:13] Art Bell:  
 It's true,

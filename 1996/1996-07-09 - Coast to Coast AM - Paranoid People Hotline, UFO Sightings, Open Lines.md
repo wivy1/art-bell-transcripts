@@ -2835,7 +2835,7 @@ Oh, hi. Hi. Mike in Milwaukee, listening to you on WTMJ.
 Yes, Mike, you're gonna have to speak up, good and loud.
 
 [02:06:39] Caller 36 (Mike):  
-Good and loud. Okay. I wanted to thank you first of all for replaying the the Dan and Linda Moulton Howe.
+Good and loud. Okay. I wanted to thank you first of all for replaying the Dan and Linda Moulton Howe.
 
 [02:06:46] Art Bell:  
 Yes.

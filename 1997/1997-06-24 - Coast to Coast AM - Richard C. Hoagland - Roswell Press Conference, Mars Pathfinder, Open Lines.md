@@ -2877,7 +2877,7 @@ Well, yeah, but if you went back in time, you'd go back to a time when the Earth
 Would you? I mean-
 
 [02:59:50] Art Bell:  
-Yeah. Yeah. In other words, I see what you're saying. In other words, the Earth is constantly moving. So if you went back in time, you'd end up in outer space. No, not really, because you went back in time totally. You'd go back to the time when the Earth was in that particular spot. You see. Ah, by the way, somebody sent me a fax. Where is it? It was the the Eloi and the. Oh, gun it! I lose these faxes. I get them and I lose them. And it was a preacher who sent it to me too. Well, it's a mess in here. You know, by the time this show is down to its last hour, I literally have hundreds and hundreds of faxes in here, and I begin to get them lost, so I'll find that one. West of the Rockies, you're on the air. Hello.
+Yeah. Yeah. In other words, I see what you're saying. In other words, the Earth is constantly moving. So if you went back in time, you'd end up in outer space. No, not really, because you went back in time totally. You'd go back to the time when the Earth was in that particular spot. You see. Ah, by the way, somebody sent me a fax. Where is it? It was the Eloi and the. Oh, gun it! I lose these faxes. I get them and I lose them. And it was a preacher who sent it to me too. Well, it's a mess in here. You know, by the time this show is down to its last hour, I literally have hundreds and hundreds of faxes in here, and I begin to get them lost, so I'll find that one. West of the Rockies, you're on the air. Hello.
 
 [03:00:38] Caller 44:  
 Hello, Art.

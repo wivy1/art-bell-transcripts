@@ -1991,7 +1991,7 @@ Really?
 Yeah.
 
 [03:03:37] Art Bell:  
-The the letter the threat I got from Wichita.
+The letter the threat I got from Wichita.
 
 [03:03:40] Caller 15 (Brian):  
 Well, what the dream was was actually me listening to you read it.

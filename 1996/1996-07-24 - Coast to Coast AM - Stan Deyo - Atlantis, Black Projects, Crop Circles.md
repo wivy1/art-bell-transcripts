@@ -2085,7 +2085,7 @@ Okay? Your listeners are you sitting down or standing up?
 I'm sitting. Thank you.
 
 [02:07:41] Caller 30 (Rick):  
-Okay, you were right about the the flight 800. It was a missile that knocked it down. A man called the George Putnam show today and put an exclusive on the air because him and George are very close friends.
+Okay, you were right about the flight 800. It was a missile that knocked it down. A man called the George Putnam show today and put an exclusive on the air because him and George are very close friends.
 
 [02:07:53] Art Bell:  
 And what is it that he knows?

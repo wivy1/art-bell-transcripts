@@ -65,7 +65,7 @@ And I, I, I, my fax to you. What I said was that that if on a worst case scenari
 Well, now let me stop you before you go on. It's not just Chuck Shramek and Art Bell. It's about 10 separate photographs, maybe more than that. Now, from other sources, including the Hubble telescope, there have got to be at least 10 photographs up there, aside from Chuck Shramek's.
 
 [00:09:57] Robert Morning Sky:  
-And you're correct. My the the starting point, I believe, for the companion phenomena had to have been Chuck Shramek and Mr. Bell. Absolutely. And that's why I extend you the thanks because you started the ball rolling. As I was going to say, having intellectually said you might have made a mistake, I also now have to say to you that having seen not only your photographs but other photographic evidence from other websites and from other sources,
+And you're correct. My the starting point, I believe, for the companion phenomena had to have been Chuck Shramek and Mr. Bell. Absolutely. And that's why I extend you the thanks because you started the ball rolling. As I was going to say, having intellectually said you might have made a mistake, I also now have to say to you that having seen not only your photographs but other photographic evidence from other websites and from other sources,
 
 [00:10:27] Art Bell:  
 Right?

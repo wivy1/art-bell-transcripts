@@ -812,7 +812,7 @@ It's not as much a profile as a as an art, not as much a science as a feeling.
 And and it's art. What would be a red flag to you for somebody that you wouldn't want to deal with?
 
 [01:07:59] Edward A. Dames:  
-Frenetic behavior is one. That is one red flag. The the individual. Another thing that we see if an individual just cannot get away from, for instance, conspiracy theories. They just conspiracy, conspiracy, conspiracy. We we sometimes that is an indication that someone is perhaps a paranoid schizophrenic, and that's the worst case. We would absolutely never want to touch a paranoid schizophrenic.
+Frenetic behavior is one. That is one red flag. The individual. Another thing that we see if an individual just cannot get away from, for instance, conspiracy theories. They just conspiracy, conspiracy, conspiracy. We we sometimes that is an indication that someone is perhaps a paranoid schizophrenic, and that's the worst case. We would absolutely never want to touch a paranoid schizophrenic.
 
 [01:08:29] Art Bell:  
 Father, with what you've heard about remote viewing, those types of personalities aside, would there be a relatively safe way to do what Ed does?
@@ -2160,7 +2160,7 @@ Well, I'll tell you. Here's the point that what Lucy did say and has said more t
 Sure.
 
 [02:25:20] Malachi Martin:  
-That that hasn't even started. True enough, since the disappearance of the USSR and the rise of Russia as a separate nation with the other former nations in what they call the the the CIS, the the Confederation of Independent States, the the the the 4,000 churches have been opened, reopened. They were closed by the Bolsheviks.
+That that hasn't even started. True enough, since the disappearance of the USSR and the rise of Russia as a separate nation with the other former nations in what they call the CIS, the Confederation of Independent States, the 4,000 churches have been opened, reopened. They were closed by the Bolsheviks.
 
 [02:25:44] Caller 5:  
 Yeah.

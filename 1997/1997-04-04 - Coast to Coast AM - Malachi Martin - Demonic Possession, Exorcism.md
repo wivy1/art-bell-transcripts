@@ -1649,7 +1649,7 @@ During the flood and before the flood.
 That's right, and the church has adopted all that doctrine, you know.
 
 [02:27:25] Caller 3:  
-And and the the angel Azazel, and how
+And and the angel Azazel, and how
 
 [02:27:29] Malachi Martin:  
 Azazel.
@@ -2429,7 +2429,7 @@ Number two.
 Hold- no, no, no. Hold up for number one. One at a time here.
 
 [03:00:24] Malachi Martin:  
-Well, number the the answer to number one is this. My comment on it is this: that we say that not because we're interpreting, but because this is the doctrine of Jesus. This is what he taught, and we follow his revelation. You can choose not to, and that's fine and dandy. I'll defend your right to not follow him and not be persecuted for it, but we followed. We give that interpretation because that was the interpretation Jesus gave.
+Well, number the answer to number one is this. My comment on it is this: that we say that not because we're interpreting, but because this is the doctrine of Jesus. This is what he taught, and we follow his revelation. You can choose not to, and that's fine and dandy. I'll defend your right to not follow him and not be persecuted for it, but we followed. We give that interpretation because that was the interpretation Jesus gave.
 
 [03:00:52] Caller 10 (Bill):  
 Okay, I would say I'll give you question number two in one second. I would just say that that theology that what what Jesus said came from human beings. So my...
