@@ -575,10 +575,16 @@ Be prepared. Well, that could relate to A or B. Be careful what you ask for.
 But my source said, in return, in response, look, if you guys are going to pull a cat box, that will last about 30 seconds.
 
 [00:35:53] Art Bell:  
-Yeah.
+Yep.
 
 [00:35:53] Richard C. Hoagland:  
-Even the Skeptical Inquirer, yes, are not fans of us. This month, have a retracted piece written by Gary Posner, basically taking apart and ripping to shreds the 1998 cat box image JPL put out there.
+Even the Skeptical Inquirer,
+
+[00:35:55] Art Bell:  
+Yes.
+
+[00:35:56] Richard C. Hoagland:  
+are not fans of us, this month have a retracted piece written by Gary Posner, basically taking apart and ripping to shreds the 1998 cat box image JPL put out there.
 
 [00:36:05] Art Bell:  
 What? The Skeptical Inquirer?
