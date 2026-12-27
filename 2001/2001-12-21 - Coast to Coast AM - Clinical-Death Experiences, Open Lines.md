@@ -1732,7 +1732,7 @@ The gist of it was they got me started back up, and they proceeded to put me in 
 That's right.
 
 [02:41:23] Caller 17:  
-And I, he said, the doctor told my mother there just before he started. He says, "Oh, he says I don't know if I told you." He said, "But we had a small mishap in there." He said, "She got a little, she was nicked by an instrument, and we just gave her one little suture, and it's fine." Well, he, they took the body cast off, and I still have that scar on my arm, Art.
+And I, he said, the doctor told my mother there just before he started. He says, "Oh," he says, "I don't know if I told you." He said, "But we had a small mishap in there." He said, "She got a little, she was nicked by an instrument, and we just gave her one little suture, and it's fine." Well, he, they took the body cast off, and I still have that scar on my arm, Art.
 
 [02:41:46] Art Bell:  
 My God, what a story! What a story! And wow, what a story! All right, well, listen, thank you.

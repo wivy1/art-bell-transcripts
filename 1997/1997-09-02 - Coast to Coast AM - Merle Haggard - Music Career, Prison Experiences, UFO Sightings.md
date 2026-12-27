@@ -965,7 +965,7 @@ Long time ago.
 Yeah, and same as Eric Clapton has on rock and roll stations, and in some places they play Johnny Cash and myself and Willie and people like a rock and roll artist. In fact, they play us more, or they're more likely to play us on a rock and roll station nowadays than they are to play us on what they call this new country.
 
 [01:39:02] Art Bell:  
-New country, yeah. I was going to ask you about new country, but before I get to that, the reason I asked you about money was because Ted Turner said something that's always haunted me, and he's got an awful lot of money, and he said, "You know, it's a funny thing. Now that I've got all this money, and he has got baseball teams and CNN and all this stuff, he said, actually being rich is kind of an empty bag."
+New country, yeah. I was going to ask you about new country, but before I get to that, the reason I asked you about money was because Ted Turner said something that's always haunted me, and he's got an awful lot of money, and he said, "You know, it's a funny thing. Now that I've got all this money," and he has got baseball teams and CNN and all this stuff, he said, "actually being rich is kind of an empty bag."
 
 [01:39:27] Merle Haggard:  
 I've been there. I've been. I've never. I'm never fear. I was never afraid of being without money. I knew that I had. I guess it's called having confidence in yourself. I knew I was going to come up with some way of earning a lot of money.

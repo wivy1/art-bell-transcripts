@@ -2115,7 +2115,7 @@ So I called to my neighbor across the street. I said, "Look at the UFO! You look
 Yes.
 
 [02:22:54] Caller 18:  
-And I said, "Can you see it?" And she said, "No." I said, "Girl, if you can't see that UFO, I said you're blind." I said-
+And I said, "Can you see it?" And she said, "No." I said, "Girl, if you can't see that UFO," I said, "you're blind." I said-
 
 [02:23:02] Art Bell:  
 Did she say- she didn't say, "Hey, it just looks like an air conditioner to me," did she?

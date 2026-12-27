@@ -652,7 +652,7 @@ And she says, "Doctor, what do you think this means?" And you know, I'm real wel
 A good answer.
 
 [01:06:30] Janis Amatuzio:  
-That is the most important thing. Is what this means to you? And she said, "Well, to tell you the truth, doctor, at first I didn't know, but now I am very peaceful. It's given me hope." She said, "I know that we will meet again soon." And she said, "As a matter of fact, she says my husband and I put on his gravestone the words, 'We will meet again one fine day.'"
+That is the most important thing. Is what this means to you? And she said, "Well, to tell you the truth, doctor, at first I didn't know, but now I am very peaceful. It's given me hope." She said, "I know that we will meet again soon." And she said, "As a matter of fact," she says, "my husband and I put on his gravestone the words, 'We will meet again one fine day.'"
 
 [01:06:57] Art Bell:  
 Oh, that's great. Oh, my.

@@ -1532,7 +1532,7 @@ Yeah, it was a broken leg with a bone sticking out through the skin.
 So we know already that the metabolism is fairly similar to that of human beings in some ways, right? The construction.
 
 [02:02:19] Roger Leir:  
-Yeah, we went through a lot of detail, which I don't have time to go into at all. But I'll mention a few things. I asked them about the blood and the bone. I said, "Right, you know, what's the blood like? You know, is it blue and you know jumps around on the floor or what?" Yes. And he said, "No, the blood is very similar to human blood, even with the cellular constituents. With one large exception, was that there is a set of little, small white cell called platelets. And the platelet reading, he said, was about ten thousand times higher than in human blood."
+Yeah, we went through a lot of detail, which I don't have time to go into at all. But I'll mention a few things. I asked them about the blood and the bone. I said, "Right, you know, what's the blood like? You know, is it blue and you know jumps around on the floor or what?" Yes. And he said, "No, the blood is very similar to human blood, even with the cellular constituents. With one large exception, was that there is a set of little, small white cell called platelets. And the platelet reading," he said, "was about ten thousand times higher than in human blood."
 
 [02:02:55] Art Bell:  
 Wow!

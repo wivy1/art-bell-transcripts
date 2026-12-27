@@ -449,7 +449,7 @@ No, no, and there were so many people that actually caught sight of a shape. Tha
 Right.
 
 [00:36:39] Frances Emma Barwood:  
-And as it got closer, they realized that these lights were on one object. They didn't move separate from each other. They were fixed. And as it got closer, yet, I mean, this one guy said, "I was a pilot for 27 years, and he said, I have never in my entire life seen anything as huge as this." So I said, "How big would you say it was?" And he said, "I would say close to a mile."
+And as it got closer, they realized that these lights were on one object. They didn't move separate from each other. They were fixed. And as it got closer, yet, I mean, this one guy said, "I was a pilot for 27 years," and he said, "I have never in my entire life seen anything as huge as this." So I said, "How big would you say it was?" And he said, "I would say close to a mile."
 
 [00:37:06] Art Bell:  
 A mile. That's that sounds like something from Independence Day almost, doesn't it?

@@ -2226,7 +2226,7 @@ Yeah.
 Well, you understand that in most of the world we know about, four minutes would I think mean that you would be without much of a functioning brain left.
 
 [02:24:24] Caller 13:  
-Yeah, and you know what? I felt like I was floating. And then when I told my doctor about it, he looked at my medication. He goes, "Oh, he says you're allergic to codeine."
+Yeah, and you know what? I felt like I was floating. And then when I told my doctor about it, he looked at my medication. He goes, "Oh," he says, "you're allergic to codeine."
 
 [02:24:33] Art Bell:  
 Well, that makes two of us, my friend. I am too.

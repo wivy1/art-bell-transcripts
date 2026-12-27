@@ -794,7 +794,7 @@ They wake up.
 Yes, exactly. It did happen.
 
 [01:00:14] Tess Gerritsen:  
-It has happened. I mean, I can just recite case after cases. There was first of all, nursing homes are notorious for not being sure their patients are dead. I have a literary agent. When I told her that this was sort of the plot of my next story, she said, "Oh, she says in my town this happens all the time."
+It has happened. I mean, I can just recite case after cases. There was first of all, nursing homes are notorious for not being sure their patients are dead. I have a literary agent. When I told her that this was sort of the plot of my next story, she said, "Oh," she says, "in my town this happens all the time."
 
 [01:00:34] Art Bell:  
 Oh, you're kidding!
