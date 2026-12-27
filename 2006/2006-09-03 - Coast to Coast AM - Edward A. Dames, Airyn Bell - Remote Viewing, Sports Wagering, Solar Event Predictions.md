@@ -1328,7 +1328,7 @@ I wanted to know about the kill shot. What particular events might occur immedia
 All right. Well, let me help you out. Well, at least the first part of the question. I do know something about the cycle of the sun. I watch it very carefully because I'm a ham radio operator. So I can tell you that what you want to watch for are increasingly violent sun flares. Now there are a number of web. You can go to the web and you can start looking at some of the pages that monitor the storms that are going on in the sun, how strong they are, all that kind of thing. Let's see, about two or three years ago, there was a storm, sir, that was so many times larger than the scientists thought the sun could ever. You know, it was it flattened the satellite instruments that they had up there to monitor this sort of thing. It was that big. So start monitoring the sun yourself. You can do that easily on the web. That's number one. So watch for the storms to get really out of control. Big. Without Ed being here, I think I can safely say that to you. So that would be my advice. And the what was the other question?
 
 [02:29:10] Caller 20:  
-Where in the world will would be the worst place to be when these solar flares begin.
+Where in the world will would be the worst place to be when these solar flares begin?
 
 [02:29:16] Art Bell:  
 Ah, that one I cannot answer. But the obvious answer to that would be on the sun side of the Earth.

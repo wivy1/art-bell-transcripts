@@ -965,7 +965,7 @@ So you could have an arms race in a new field. So you could have a war where our
 And that's a distinct possibility at this point.
 
 [01:05:54] Art Bell:  
-Oh God, what a future! What a future! It reminds me of a Star Trek episode where virtually, do you recall that they had a planet where wars were in fact fought by machines solely, and you know, after it was over, the losers had to report to an extinction chamber of some sort.
+Oh God, what a future! What a future! It reminds me of a Star Trek episode where virtually, do you recall that they had a planet where wars were in fact fought by machines solely, and you know, after it was over, the losers had to report to an extinction chamber of some sort?
 
 [01:06:16] Charles Shults III:  
 Yes, in fact, you mentioned that, and I do remember that. It might not be that far away from the reality.

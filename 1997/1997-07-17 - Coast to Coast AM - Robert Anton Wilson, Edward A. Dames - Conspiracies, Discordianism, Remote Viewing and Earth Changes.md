@@ -1154,7 +1154,7 @@ Hello. Hello.
 Well, he apparently has gone off the signal. All right. Let's try it again.
 
 [01:18:25] Caller 15:  
-Okay. I thought I was far enough away from it. Is it possible that by design, that if to conquer something is to divide it, that this democracy that we take as such a blessing is actually a means of keeping us divided at each other's throats rather than united and power empowered.
+Okay. I thought I was far enough away from it. Is it possible that by design, that if to conquer something is to divide it, that this democracy that we take as such a blessing is actually a means of keeping us divided at each other's throats rather than united and power empowered?
 
 [01:18:44] Robert Anton Wilson:  
 Well,

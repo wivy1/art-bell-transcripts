@@ -1115,7 +1115,7 @@ Yes, but it's not on a collision course. It's on a circular orbit, more or less.
 Yes.
 
 [01:37:40] Richard C. Hoagland:  
-And announced. Don't you find it rather curious that? And again, we know we have a space agency that's dealing in rituals and symbolism and you know hidden messages, but don't you find it interesting that this thing has an orbital period of 11,500 years, which happens to be the Bauval age when Graham Hancock and Robert Bauval think that the civilization you know last peaked on Earth and built the pyramids and had high technology and then was wiped out by some massive terrestrial cataclysm.
+And announced. Don't you find it rather curious that? And again, we know we have a space agency that's dealing in rituals and symbolism and you know hidden messages, but don't you find it interesting that this thing has an orbital period of 11,500 years, which happens to be the Bauval age when Graham Hancock and Robert Bauval think that the civilization you know last peaked on Earth and built the pyramids and had high technology and then was wiped out by some massive terrestrial cataclysm?
 
 [01:38:15] David Wilcock:  
 Quite intriguing.

@@ -3006,7 +3006,7 @@ All right, all right, I've got it. But suppose, Ron, that you were in a situatio
 Not actually, it would probably have already anticipated that necessity.
 
 [02:21:39] Art Bell:  
-Uh-huh. So would it judge you in your performance of evasion, or would it at that point take over, knowing a human couldn't react quick enough to properly evade and make all the fast decisions for least loss of human life first.
+Uh-huh. So would it judge you in your performance of evasion, or would it at that point take over, knowing a human couldn't react quick enough to properly evade and make all the fast decisions for least loss of human life first?
 
 [02:21:57] Ron Fink:  
 If the human wasn't reacting fast enough, it would take over. So the only thing that I can draw on is that when I was 16 and 17, I had a situation. I had to leave home early, and consequently, my parent was not amenable to allowing me to have a driver's license. And so, in order to get a driver's license, I had to take a driving course, which annoyed me because I believed that I knew how to drive. So instead of just taking a standard driving course, I took a acrobatic driving course, and I learned how to put the car into various kinds of spins and drive on two wheels.

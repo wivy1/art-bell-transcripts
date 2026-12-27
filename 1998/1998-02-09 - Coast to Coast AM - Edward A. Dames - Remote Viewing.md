@@ -1142,7 +1142,7 @@ First one is, have you ever remote viewed on the subject of reverse speech?
 Oh, we'll ask about that here in a second. Okay.
 
 [01:47:45] Caller 8 (Aaron):  
-And second one is, what kind of role, if any, in your opinion, does prayer take in this issue? Like, does prayer or personal spiritual betterment or whatever have any influence on remote viewing of the future.
+And second one is, what kind of role, if any, in your opinion, does prayer take in this issue? Like, does prayer or personal spiritual betterment or whatever have any influence on remote viewing of the future?
 
 [01:48:01] Art Bell:  
 All right, the last, first, really good question: prayer. I remember one time we had you on the air with Father Malachi Martin, and we talked a lot about spiritual things and remote viewing. Ed, how does prayer enter into it?

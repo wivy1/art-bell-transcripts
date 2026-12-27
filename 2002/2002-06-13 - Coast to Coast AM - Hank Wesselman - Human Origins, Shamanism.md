@@ -2056,7 +2056,7 @@ Right.
 And thirdly, all effects have a cause. Now we accept these assumptions as real, and we perceive through them like lenses, and that's why we experience the physical world the way in which we do. But now, if we raise our vibrational level and we go into the second, what the kahunas might call Ikepapalua, the second level of reality, awareness, and experience, we're going into that level that you're talking about, the energetic level, the level in which Reiki works, the level of thoughts, emotions, and feelings, and psychic awareness. In fact, Ikepapalua is the word for psychic awareness in Hawaiian. Now, the first assumption on this level, this is a subjective plane, not an objective one. Thoughts, emotions, and feelings are subjective, not objective.
 
 [02:08:10] Art Bell:  
-When you are at that level, are you able to look back at this level and subjectively judge it compared to where you are.
+When you are at that level, are you able to look back at this level and subjectively judge it compared to where you are?
 
 [02:08:19] Hank Wesselman:  
 You sure can. I mean, if you're thinking, you're in that level right now. But this is the level in which the first assumption is that everything is connected to everything else. On the physical plane, everything's separate from everything else. On the second level, everything's connected to everything else, and it's connected to everything else through the grid, through the matrix. The matrix is essentially it functions as the carrier of the energy. It's not energetic itself, but it carries the energy, and that's why people who are doing energy work or Reiki work perceive the grid. It's also the level of non-locality, because time is all at once. You're outside of the time-space continuum.

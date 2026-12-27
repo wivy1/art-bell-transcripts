@@ -1519,7 +1519,7 @@ People you worked with, that sort of thing.
 Yeah, but mostly I was I basically kept myself. I did my job. I kept my mouth shut, just like I was told to do.
 
 [02:03:06] Art Bell:  
-And where I was going with that was, is there anybody you can think of, Kent, that you might prevail upon to back your story up, to themselves tell what they know.
+And where I was going with that was, is there anybody you can think of, Kent, that you might prevail upon to back your story up, to themselves tell what they know?
 
 [02:03:22] Kent:  
 The maintenance tech, but I don't think it'd be nice for me to give his name out over.

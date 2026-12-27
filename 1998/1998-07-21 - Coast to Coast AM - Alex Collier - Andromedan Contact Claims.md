@@ -118,7 +118,7 @@ I've got a comment about the Russians taking away the nighttime.
 Yeah.
 
 [00:16:35] Caller 2 (Corey):  
-Have the guys ever thought that maybe God created night because we you might you know might need it to keep the natural nature balanced, and they could possibly screw it up completely.
+Have the guys ever thought that maybe God created night because we you might you know might need it to keep the natural nature balanced, and they could possibly screw it up completely?
 
 [00:16:47] Art Bell:  
 Oh yeah, I've thought about that.

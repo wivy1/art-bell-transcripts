@@ -1546,7 +1546,7 @@ Well, we're going to get a picture of it next next month from Mount Wilson. from
 Mount Wilson. Well, that that should be something.
 
 [01:57:07] Caller 21:  
-Well, see, we can lock on it, we can acquire it, and then track it, and then take a picture of it, and bring it back here to our local high school. Well, what I was going to ask is, why don't you get a real comet expert on one of your shows, like Shoemaker, Doctor Shoemaker, or David Levy, who are the who's worked a lot with comets.
+Well, see, we can lock on it, we can acquire it, and then track it, and then take a picture of it, and bring it back here to our local high school. Well, what I was going to ask is, why don't you get a real comet expert on one of your shows, like Shoemaker, Doctor Shoemaker, or David Levy, who are the who's worked a lot with comets?
 
 [01:57:26] Art Bell:  
 Well, I've had them on Dreamland.

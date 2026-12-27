@@ -1326,7 +1326,7 @@ Hey, how you doing tonight?
 Okay.
 
 [02:45:33] Caller 11 (Doug):  
-Hey, hey, James, how you doing? The question I had was, how come all well mostly, I'm not sure, but Caucasians all have two chromosomes less than the Aboriginals over in Australia.
+Hey, hey, James, how you doing? The question I had was, how come all well mostly, I'm not sure, but Caucasians all have two chromosomes less than the Aboriginals over in Australia?
 
 [02:45:49] Jason Martell:  
 Boy, I unfortunately have to bow out on that question, and would just be giving you, you know, information that I couldn't exactly relate to that exact question. So,

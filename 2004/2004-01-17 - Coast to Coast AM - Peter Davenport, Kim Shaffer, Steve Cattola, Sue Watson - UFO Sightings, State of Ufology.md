@@ -639,7 +639,7 @@ What were you seeing?
 We saw this incredible lit up vehicle, you know, an aircraft coming over Camelback Mountain. My home is approximately a mile and a half south of this mountain, so we could see it coming slowly over the mountain, and it had bright lights in front. I think it was maybe five huge bright lights in front.
 
 [00:51:37] Art Bell:  
-When you say vehicle, Sue, do you mean you could make out the shape of the craft, whatever it was.
+When you say vehicle, Sue, do you mean you could make out the shape of the craft, whatever it was?
 
 [00:51:47] Sue Watson:  
 Absolutely, it was a shape.

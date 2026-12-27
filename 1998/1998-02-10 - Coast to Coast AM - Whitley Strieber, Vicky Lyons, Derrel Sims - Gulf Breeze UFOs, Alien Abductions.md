@@ -1940,7 +1940,7 @@ Yes. Outstanding show tonight.
 Thank you.
 
 [02:42:52] Caller 6 (Rick):  
-I was my one question to Mr. Sims is not discounting the creation theory with God and not you know not discounting that, but what was what is his opinion that maybe the we were seeded here you know brought from other another place right, seeded and now the results of the abductions and everything are just basically results of them checking up on us and following up on their research to see how we're progressing as a whole.
+I was my one question to Mr. Sims is not discounting the creation theory with God and not you know not discounting that, but what was what is his opinion that maybe the we were seeded here you know brought from other another place right, seeded and now the results of the abductions and everything are just basically results of them checking up on us and following up on their research to see how we're progressing as a whole?
 
 [02:43:32] Derrel Sims:  
 Well, I think it's an interesting thought, and I think that's these are type things that we need to ask. Obviously, my response to that is simply that there are a number of things that we need to be looking at. One is exactly what exactly is happening. In other words, things are too simple. I mean, we're finding them doing thousands of the same basic procedures on people over and over. I mean, either you're so slow you can't get it, or that's not what you're really doing. But that's what we're supposed to think you're doing.

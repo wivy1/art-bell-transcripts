@@ -62,7 +62,7 @@ Yeah, you are saying ostensibly the motivation then, at least on paper, would ha
 Right. Well, also, I mean, you have to understand. I am sure you do that. George H. W. Bush Sr. was supplying Saddam Hussein with military armaments until two weeks before he invaded Kuwait, along with biologicals and chemicals, and that when the Gulf War troops went to the Gulf, they were not only fighting toxic vaccinations that our own government was supplying, but also exposures to biologicals and chemicals that we supplied to Saddam, and that was covered up. There's no question about that. The major cover-up in regard to Gulf War syndrome.
 
 [00:10:57] Art Bell:  
-Right now, our president is busily trying his very best to make a case to go to war with Iraq, and I note that as of yet, he has not given us any real specifics with regard to what he believes Saddam Hussein to have in his arsenal, and would one of the reasons why he hasn't spelled it out yet for the American public could possibly be that the reason he hasn't done that is because he knows damn well what Saddam has because we gave it to him.
+Right now, our president is busily trying his very best to make a case to go to war with Iraq, and I note that as of yet, he has not given us any real specifics with regard to what he believes Saddam Hussein to have in his arsenal, and would one of the reasons why he hasn't spelled it out yet for the American public could possibly be that the reason he hasn't done that is because he knows damn well what Saddam has because we gave it to him?
 
 [00:11:30] Leonard Horowitz:  
 I believe that. I mean, that's the fact. That's not even debatable.

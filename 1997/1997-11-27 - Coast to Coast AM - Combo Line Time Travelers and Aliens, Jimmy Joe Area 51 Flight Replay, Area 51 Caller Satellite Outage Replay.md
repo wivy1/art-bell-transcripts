@@ -466,7 +466,7 @@ Now, how long have you known you're a werewolf?
 Let's see. I guess a little over a year.
 
 [00:29:00] Art Bell:  
-When you listen to that young lady who lives out in the BC bush, the one who dreams about being a werewolf, is there any reason to suspect that, in fact, she might be a werewolf.
+When you listen to that young lady who lives out in the BC bush, the one who dreams about being a werewolf, is there any reason to suspect that, in fact, she might be a werewolf?
 
 [00:29:18] Caller 5:  
 No, if you are, you know it.

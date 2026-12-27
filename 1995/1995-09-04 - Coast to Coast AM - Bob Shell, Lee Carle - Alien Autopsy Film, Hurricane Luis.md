@@ -3260,7 +3260,7 @@ I don't know if anyone had ever mentioned it in quite this way, but you know, su
 Yes.
 
 [03:06:41] Caller 27:  
-And doesn't seem rather odd that they would just leave some tapes, you know, for this cameraman to just walk off with.
+And doesn't seem rather odd that they would just leave some tapes, you know, for this cameraman to just walk off with?
 
 [03:06:51] Art Bell:  
 Yes. To answer your question, it does seem odd, but, ma'am, I was in the military, and I've got to tell you, the military is in one sense very efficient. They do their job of killing and breaking things when they must very well, but it is also a gigantic bureaucracy where snafu is more normal than not. I'll put it that way. So it doesn't surprise me.

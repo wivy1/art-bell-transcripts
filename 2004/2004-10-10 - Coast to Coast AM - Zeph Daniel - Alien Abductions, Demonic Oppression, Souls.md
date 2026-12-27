@@ -1882,7 +1882,7 @@ There it is. It's off.
 All right.
 
 [02:26:50] Caller 14:  
-Good. Okay. The question I wanted to ask him is because he was talking about dreams and stuff, and I just wanted to ask him, have you had the dream with the fire raining down out of the sky.
+Good. Okay. The question I wanted to ask him is because he was talking about dreams and stuff, and I just wanted to ask him, have you had the dream with the fire raining down out of the sky?
 
 [02:27:05] Zeph Daniel:  
 I have had that dream before, but not recently.

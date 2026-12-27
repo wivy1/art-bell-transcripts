@@ -1372,7 +1372,7 @@ Thank you.
 And I want to ask a question. Do you think that the DNA, the double helix, has got patterns as well as spiritual and all life itself?
 
 [01:41:08] Art Bell:  
-In other words, is our spiritual self also going to be discovered to be contained within the structure of our DNA.
+In other words, is our spiritual self also going to be discovered to be contained within the structure of our DNA?
 
 [01:41:21] Gregg Braden:  
 Okay, and that's a question for me.

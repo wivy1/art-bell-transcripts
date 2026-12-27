@@ -2063,7 +2063,7 @@ As far as the navigation, I don't know how that works. I just know how the propu
 Okay, well best of luck.
 
 [02:07:24] Art Bell:  
-All right, thank you, John. You remember? Did first of all, did you happen to catch the movie Roswell on Showtime.
+All right, thank you, John. You remember? Did first of all, did you happen to catch the movie Roswell on Showtime?
 
 [02:07:30] John Lear:  
 Sure, it was the producer was a friend of mine.

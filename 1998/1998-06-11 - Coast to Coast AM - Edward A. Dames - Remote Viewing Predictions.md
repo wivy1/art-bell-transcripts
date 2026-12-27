@@ -1583,7 +1583,7 @@ That's not bad.
 No, you've got tapes out there for 8 or 9 hundred dollars that are to teach you how to.
 
 [04:46:27] Art Bell:  
-Well, when you consider that remote viewing courses, until these tapes came along, probably averaged, how much would you say they averaged, Ed.
+Well, when you consider that remote viewing courses, until these tapes came along, probably averaged, how much would you say they averaged, Ed?
 
 [04:46:40] Edward A. Dames:  
 There weren't any courses, really, and they weren't anything that were affective. These cost us over $300,000.00 to produce.

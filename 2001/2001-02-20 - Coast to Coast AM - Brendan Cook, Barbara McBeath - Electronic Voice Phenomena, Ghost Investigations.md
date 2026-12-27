@@ -56,7 +56,7 @@ For a while.
 Yes, I think the longer that they stay, I think that they forget almost how their personality was in life.
 
 [00:08:50] Art Bell:  
-Isn't that interesting? Barbara, is a ghost an entity which is conscious as we understand consciousness, or is a ghost sort of a an echo of what was a kind of a repeating loop echo of what was alive.
+Isn't that interesting? Barbara, is a ghost an entity which is conscious as we understand consciousness, or is a ghost sort of a an echo of what was a kind of a repeating loop echo of what was alive?
 
 [00:09:10] Barbara McBeath:  
 Well, I believe that they are kind of a fragment of their personality. I don't think it is a whole personality, and I believe that they are not aware of their predicament.

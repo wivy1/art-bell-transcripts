@@ -600,7 +600,7 @@ You're sure of what you saw.
 Absolutely.
 
 [01:16:54] Art Bell:  
-When you saw the CIA's description of what occurred, and you heard the conclusion of mechanical failure on Flight 800, how did that hit you.
+When you saw the CIA's description of what occurred, and you heard the conclusion of mechanical failure on Flight 800, how did that hit you?
 
 [01:17:06] Richard Goss:  
 You know, best describe. Looked down at the ground and shook my head. You know, I couldn't believe it. And the, you know, the cartoon of the

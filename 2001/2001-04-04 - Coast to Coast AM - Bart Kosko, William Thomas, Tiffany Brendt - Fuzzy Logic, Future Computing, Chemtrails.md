@@ -2168,7 +2168,7 @@ But professor, maybe we can't draw the analogy because the times will be differe
 Correct.
 
 [02:15:40] Art Bell:  
-So wouldn't traditional human beings fear, loathe, ultimately kill anything that different.
+So wouldn't traditional human beings fear, loathe, ultimately kill anything that different?
 
 [02:15:48] Bart Kosko:  
 That's a good question. I think the first order they would demand that the governments regulate it, as we're seeing now with the case of simple cloning and for fertility. At the first blush, Art, I think there'll be great fear and reaction to any of these kinds of technology. But on the other hand, it moves in step by fuzzy step, and so when we see the technology giving sight back to the blinded, boosting grandmother's IQ after she was suffering from Alzheimer's-

@@ -1619,7 +1619,7 @@ Upstate New York.
 Okay, it is indeed morning. You could have been in Hawaii, and I suppose it could have still been evening there. But Upstate New York, it's definitely morning. You say you understand why he wants to take a break, right?
 
 [02:45:05] Caller 6:  
-But at the same time, from the public's point of view, I think it's vital that information like the fungus over Africa and Korea keep getting out, either through the outlets of PSI TECH or through your show. And with the tapes he's sending out, I think it's also vital that reliable, reputable, as accurate as he is, people be confirmed, perhaps as an alternate source. When if he does indeed understand that we want to take a break, and is he doing anything in that regard so that this reliable information, this continuous flow, like through your show and his outlets can keep going on.
+But at the same time, from the public's point of view, I think it's vital that information like the fungus over Africa and Korea keep getting out, either through the outlets of PSI TECH or through your show. And with the tapes he's sending out, I think it's also vital that reliable, reputable, as accurate as he is, people be confirmed, perhaps as an alternate source. When if he does indeed understand that we want to take a break, and is he doing anything in that regard so that this reliable information, this continuous flow, like through your show and his outlets can keep going on?
 
 [02:45:47] Art Bell:  
 Well, it's a good, fair question,

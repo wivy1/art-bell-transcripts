@@ -89,7 +89,7 @@ Yeah, but you know, like the number one rule of skin diving is you never skin di
 You always buddy up, yeah.
 
 [00:17:50] Caller 2:  
-Yeah, that was like rule number one, and like if he had like a sister or something like that, don't you think that that person would have been like coming out and just like really, you know, like getting very upset about this issue.
+Yeah, that was like rule number one, and like if he had like a sister or something like that, don't you think that that person would have been like coming out and just like really, you know, like getting very upset about this issue?
 
 [00:18:02] Art Bell:  
 Yes. You mean if their buddy got sucked up and dropped on a fire?

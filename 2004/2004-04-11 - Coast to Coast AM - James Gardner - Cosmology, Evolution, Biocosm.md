@@ -1595,7 +1595,7 @@ That's right,
 And I think that's absolutely true.
 
 [02:02:48] Art Bell:  
-So, what I mean, in the scheme of things, wouldn't the odds be pretty good that the force that created the environment that allowed us would check back on the environment from time to time.
+So, what I mean, in the scheme of things, wouldn't the odds be pretty good that the force that created the environment that allowed us would check back on the environment from time to time?
 
 [02:03:01] James Gardner:  
 Maybe and maybe not. That's an open question. I think it's certainly a possibility. And as I said earlier, I think we have to be open minded with regard to things that we're not used to being open minded about.

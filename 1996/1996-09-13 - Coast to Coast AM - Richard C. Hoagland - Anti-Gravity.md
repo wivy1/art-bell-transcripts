@@ -755,7 +755,7 @@ All right, so you're suggesting that this is an extra-dimensional force, or hype
 Exactly, because as a mass is spinning, the complex geometries in hyperspace, in higher dimensions will pulsate, if you will, at a frequency which is resonant with the frequency of the spin, and if you get into a certain phase relationship with the prophesies that cause gravity, then you should, in fact, dramatically increase the effect, and that's exactly what this little experiment was demonstrating, even in its primitive state back in 1992, published in Physica C.
 
 [01:46:23] Art Bell:  
-All right, but if you begin to experiment with many of these layered on top of each other, to the point where you're getting a great gravitational effect, and then you start playing with things like possibly rotating RF or whatever, then aren't you beginning to tamper, possibly, with forces that will produce an effect that might totally undesirable, if not controlled properly.
+All right, but if you begin to experiment with many of these layered on top of each other, to the point where you're getting a great gravitational effect, and then you start playing with things like possibly rotating RF or whatever, then aren't you beginning to tamper, possibly, with forces that will produce an effect that might totally undesirable, if not controlled properly?
 
 [01:46:48] Richard C. Hoagland:  
 Well, this is why you should not do this without supervision. This should not be done on a kitchen table, and it should be done. The simple thing we've been talking about tonight is not going to hurt anybody unless you drop the nitrogen on you foot. So, don't do that, all right?

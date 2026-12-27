@@ -1010,7 +1010,7 @@ Kathleen, what do you know of the contents of the real third secret?
 I never asked Father Martin directly because I didn't want to put him into a bad position. I asked him to tell me in generality. I've had it confirmed with other people as far as what's contained, and it refers to very specific chastisements, both spiritual and physical, just horrible things. You know, not only the rise of the Antichrist, the destruction of the Catholic Church, save a remnant part, terrible UFO problems that are coming, horrible earthquakes, just tumultuous earth changes that nobody can even fathom, one right after another, and some simultaneously.
 
 [00:56:50] Art Bell:  
-And is all this leading to something, to some crescendo, or is it just a long period of time, and we will experience some little piece of that unfolding.
+And is all this leading to something, to some crescendo, or is it just a long period of time, and we will experience some little piece of that unfolding?
 
 [00:57:02] Kathleen A. Keating:  
 Well, we are every day, aren't we? I mean, we're seeing the shootings occurring in schools, and some psychologists are even calling it Manchurian Candidate kids, that they seem to just go off at opportune moments. We've got the earthquake in Seattle. I was fascinated to find that in the Bible code. It even had 6.8 on there, and I think we're just going to see. One prophecy is that we're going to see mountains split to the ground and just disappear. If you think of the United States, we're going to be split in half. We're going to be invaded by the Chinese and Russians. They're working together. Just horrible things. Are the heads of Americans will be on the light pole.

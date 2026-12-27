@@ -792,7 +792,7 @@ All right, that's the name of the book, caller.
 Thank you, sir. Appreciate your show. Thanks a lot, Tom. Keep up the good work.
 
 [00:59:05] Art Bell:  
-All right. Take care. When you were writing this, what kind of emotions went through you, David, as you were writing this book.
+All right. Take care. When you were writing this, what kind of emotions went through you, David, as you were writing this book?
 
 [00:59:17] David Aikman:  
 Well, that's a good question, Art. I mean, there were parts of the book where, unfortunately, it was just too easy to describe what a dictatorship is like, and how badly, by and large, people behave under conditions of political duress. They betray each other. They act out of the meanest motives, to a very large degree.

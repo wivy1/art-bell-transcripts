@@ -1802,7 +1802,7 @@ How do you know you brought an entity back? I mean, how do you know that?
 Well, I had a lot of physical symptoms, which of course you could be anything from.
 
 [01:50:13] Art Bell:  
-Worse yet, how do I know I didn't bring one back.
+Worse yet, how do I know I didn't bring one back?
 
 [01:50:16] Diana Burney:  
 Well, I had some of the same feelings. I felt like I lost consciousness, and you know, you described that feeling as well, didn't you?

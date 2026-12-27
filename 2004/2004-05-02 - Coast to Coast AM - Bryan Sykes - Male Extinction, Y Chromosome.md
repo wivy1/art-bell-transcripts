@@ -1120,7 +1120,7 @@ What you were saying is very apt as well.
 Well, we're actually talking about cloning here.
 
 [02:03:36] Bryan Sykes:  
-Well, well, we're not talking about cloning. We've come back to that. But do would the world be more likely to survive if there were only women and no longer men.
+Well, well, we're not talking about cloning. We've come back to that. But do would the world be more likely to survive if there were only women and no longer men?
 
 [02:03:49] Art Bell:  
 Clearly, most people would answer yes.
