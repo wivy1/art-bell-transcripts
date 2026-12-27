@@ -56,10 +56,16 @@ Okay. I'm sorry. Let me see if I can fix this. I'm on the good phone actually. S
 That's the good phone?
 
 [00:37:06] Sean David Morton:  
-Yeah, that's the good phone. I'll try the other one. Is this better? Yeah, I can hear the hum too. I'm sorry. Maybe we can fix it at the break.
+Yeah, that's the good phone. I'll try the other one. Is this better? Yeah, I can hear the hum too. I'm sorry. Maybe we can fix it at the break, but-
 
 [00:37:14] Art Bell:  
-No problem. There is no break. I already did the break.
+No problem.
+
+[00:37:15] Sean David Morton:  
+Okay.
+
+[00:37:15] Art Bell:  
+There is no break. I already did the break.
 
 [00:37:16] Sean David Morton:  
 Oh, okay. Anyway, the whole point of this is that I had two scenarios of this. The second scenario, which was less depressing and more optimistic and more likely, and I'll just continue the quote here because once again, this is from the February 21st newsletter. "The Nasdaq hits the barrier line of 1,789 in April. First quarter warning: earnings are announced, which will not be as bad as expected, and it begins a gradual zigzagging sideways motion back upwards. Also, new advances in genetics and bio stocks, including new configurations for computers and revelations about new super broadband transmission speeds, will be announced. As this year will be future shock, whiplash all the way. These truly incredible new techniques will fuel the Nasdaq recovery, and it should hit the projected high for this year of 4,117.19 in late September of October." The only problem is, that the first scenario seems to be taking effect.

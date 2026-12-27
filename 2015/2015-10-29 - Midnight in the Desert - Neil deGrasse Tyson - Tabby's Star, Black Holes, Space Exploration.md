@@ -655,7 +655,13 @@ Well, so that's a common argument. That in fact Stephen Hawking, you're in good 
 That's true.
 
 [01:12:00] Neil deGrasse Tyson:  
-So I don't see, I don't agree with the practicality of making humans a double planet species, because whatever that effort is, it's got to be less to permanently inoculate ourselves from any bad virus. Whatever effort that takes, that's got to be easier than shipping 1 billion people to Mars. That's all I'm saying.
+So I don't see, I don't agree with the practicality of making humans a double planet species, because whatever that effort is, it's got to be less to permanently inoculate ourselves from any bad virus. Whatever effort that takes, that's got to be easier than shipping 1 billion people to Mars.
+
+[01:12:20] Art Bell:  
+Mm.
+
+[01:12:20] Neil deGrasse Tyson:  
+That's all I'm saying.
 
 [01:12:23] Art Bell:  
 Do you worry at all about the possible ramifications of nanotechnology? I've thought a lot about that.

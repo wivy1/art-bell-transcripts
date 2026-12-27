@@ -268,7 +268,19 @@ Happy to have you. And we've got a lot to talk to you about, Mr. Donaldson. I sk
 Oh yeah, I've. In fact, I'm a- I'm an Air Force brat. My father. I mean, I grew up with Air Force fighter pilots before I ever even joined the Navy. So, probably 50 years of my life has been pretty totally immersed in tactical aviation.
 
 [00:47:23] Art Bell:  
-Okay, we're going to have a lot of detail from you about the Flight 800 business, but I think we should lead the show with two people who actually saw what happened, and I've got them on the line, and I'm going to see if we can bring them up right now. They are Richard Goss and Major Fred Meyer. Major Meyer, are you there? Hello, Major Myers. Okay, I can barely hear you for some reason. Richard Goss, are you there?
+Okay, we're going to have a lot of detail from you about the Flight 800 business, but I think we should lead the show with two people who actually saw what happened, and I've got them on the line, and I'm going to see if we can bring them up right now. They are Richard Goss and Major Fred Meyer. Major Meyer, are you there?
+
+[00:47:48] Fred Meyer:  
+I'm listening.
+
+[00:47:50] Art Bell:  
+Hello, Major Myers.
+
+[00:47:51] Fred Meyer:  
+I'm listening. I hear you.
+
+[00:47:53] Art Bell:  
+Okay, I can barely hear you for some reason. Richard Goss, are you there?
 
 [00:47:57] Richard Goss:  
 Yes, I am. I'm here.

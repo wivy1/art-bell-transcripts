@@ -420,10 +420,10 @@ Okay, well then, if that explains movement toward us, and you admit there is mov
 Well, certainly there can be some movement away from us as well. There's probably some local motion of galaxies. You know, there are gravitational forces between galaxies, and some are orbiting each other, and so there is this kind of motion. But that's not what we're talking about here when we talk about the cosmological redshift or the general, overwhelmingly, what I want to say is the proportionality of the redshift at distance that we see, and where you get these really huge redshifts. In the case of quasars, for example, there are some quasars that have redshifts that shift the light by as much as a factor of three and four. There's an interesting quasar case where there are two quasars. I think it's 3C345 and NRAO 112 or something like that. These two quasars have strikingly different redshift. One has a redshift of about 0.6, and another one has a redshift of about 1.8. So these are among the most distant objects ever detected, if you believe that they follow Hubble's law. Yet one of them is seen to be moving with respect to the other. They've been making measurements over periods of 10 years or so, and it's a very small movement, but it's well within the amount of the measurement, and it you simply cannot explain how these objects that are that far away could possibly be can be seen to be moving in the sky with respect to each other. They're both in the same field of view of the same antenna, so you know it can't be an instrumental effect.
 
 [00:54:47] Art Bell:  
-All right, so they've
+All right.
 
 [00:54:49] John Kierein:  
-Got to be nearby.
+So they've got to be nearby.
 
 [00:54:50] Art Bell:  
 All right, I've got you. Wildcard line, you're on the air with John Kierein. Hi.
@@ -716,25 +716,22 @@ Like a spontaneous generation of hydrogen.
 Yeah, that's basically what he came up with. You know that I don't think I don't need those ideas when I use that the redshift is due to the Compton effect instead of the Doppler effect, and the universe is not stretching apart anymore, and so I don't have to introduce this concept, and I can still retain Fred's ideas of a perfect cosmological principle. The other part having to do with whether a heavier mass would produce a bigger shift, it turns out that the Compton effect is inversely proportional to the mass, and so it's a bigger effect for electrons than it is for more massive objects like protons and so forth, which is seventeen hundred and fifty times as big as an electron, or seventeen forty-seven, or whatever it is. And so the smaller particles, when they hit, when the photons hit them, actually pick up more energy than the heavier particles, and so therefore they produce the bigger red shift.
 
 [01:15:49] Art Bell:  
-All right, caller.
-
-[01:15:49] John Kierein:  
-Yeah, yeah.
+All right, caller?
 
 [01:15:50] Caller 9 (Mike):  
-Fascinating show tonight, Eric.
+Yeah, yeah. Fascinating show tonight, Art.
 
 [01:15:51] Art Bell:  
 All right, thank you. West of the Rockies, you're on the air with John Kierein. Hi.
 
 [01:15:56] Caller 10:  
-Hi. Good morning.
+Hi. Good morning to you.
 
 [01:15:57] Art Bell:  
-Where are you? Hi.
+Where are you?
 
 [01:15:59] Caller 10:  
-Not far from Portland, Oregon.
+I'm not far from Portland, Oregon.
 
 [01:16:01] Art Bell:  
 All right.

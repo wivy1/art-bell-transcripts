@@ -11,10 +11,10 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Hi.
 
 [00:05:03] Art Bell:  
-How are you, old friend? Okay.
+How are you, old friend?
 
 [00:05:04] Al Bielek:  
-The someplace happens to be Atlanta, Georgia.
+Okay. The someplace happens to be Atlanta, Georgia.
 
 [00:05:07] Art Bell:  
 Atlanta, Georgia. Okay. Are you enjoying yourself there?

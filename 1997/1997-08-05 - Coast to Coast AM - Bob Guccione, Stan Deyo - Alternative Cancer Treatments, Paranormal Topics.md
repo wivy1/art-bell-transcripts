@@ -331,11 +331,17 @@ Per capita. I know. It was one out of seven. It became two out of five. It's thr
 [00:32:02] Art Bell:  
 Do you have any thoughts?
 
+[00:32:03] Bob Guccione:  
+We're saying spend five million, use-
+
+[00:32:05] Art Bell:  
+Right.
+
 [00:32:05] Bob Guccione:  
-Five million use hydrazine sulfate and get a result.
+Hydrazine sulfate and get a result.
 
 [00:32:07] Art Bell:  
-Bob, do you have any idea why cancers are increasing? I heard a stat War Two, men have had non-smoking related cancer increases of 300%.
+Bob, do you have any idea why cancers are increasing? I heard a stat that says that men, since World War Two, men have had non-smoking related cancer increases of 300%.
 
 [00:32:24] Bob Guccione:  
 Yes, I believe it.

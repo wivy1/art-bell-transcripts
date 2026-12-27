@@ -4146,6 +4146,9 @@ I yeah, that's exactly the way I feel. But
 [03:10:40] Caller 53 (Sky):  
 I mean, for him to really want to poke at mother-son relations, he ought to look at his hero, Clinton, and you know, the past of his mother. But aside from that, I just wanted to say, you know, hello to your mom. It was a pleasure, and just you know, chime in on that note, and much happiness and peace to you.
 
+[03:10:58] Art Bell:  
+Thank you.
+
 [03:10:58] Jane Bell:  
 Thank you.
 
@@ -4156,10 +4159,16 @@ Thank you, Sky, and we'll make it down there for Mardi Gras someday. First-time 
 Well, good morning, Miss Bell, and you, Art.
 
 [03:11:07] Art Bell:  
-Where are-where are you, sir? Well,
+Where are-
+
+[03:11:07] Jane Bell:  
+Good morning.
+
+[03:11:08] Art Bell:  
+Where are you, sir?
 
 [03:11:10] Caller 54:  
-If you're having trouble hearing me, I'm on a car phone, and I'm in my big rig between St. Louis and Kansas City.
+Well, if you're having trouble hearing me, I'm on a car phone, and I'm in my big rig between St. Louis and Kansas City.
 
 [03:11:18] Art Bell:  
 All right. No, I hear you just fine. Go ahead.

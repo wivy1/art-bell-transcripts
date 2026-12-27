@@ -389,7 +389,7 @@ All right. I would like to now play some of these that we have.
 Great.
 
 [00:25:22] Art Bell:  
-All right. Prepare thyself out there. These are real 911 calls you're going to hear. This first one, I don't even think I'll bring up the name. I'll just play it, and we'll let- Do you have any introduction you wish to do for these, Leland? I have no idea.
+All right. Prepare thyselves out there. These are real 911 calls you're going to hear. This first one, I don't even think I'll bring up the name. I'll just play it, and we'll let- Do you have any introduction you wish to do for these, Leland? I have no idea.
 
 [00:25:38] Leland Gregory:  
 Well, mostly they're self-explanatory.
