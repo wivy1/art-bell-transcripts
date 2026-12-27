@@ -1983,19 +1983,19 @@ I've been listening to you since 1994.
 Yes. Thank you all for giving these dates and making me feel so old. I appreciate that.
 
 [02:28:41] Caller 20:  
-Well, listen. Since I've been such a longtime listener, I have had the pleasure of listening to Major Ed Dames at least seven times. Oh
+Well, listen. Since I've been such a longtime listener, I have had the pleasure of listening to Major Ed Dames at least seven times.
 
 [02:28:48] Art Bell:  
-Yes.
+Oh yes.
 
 [02:28:49] Caller 20:  
 And I've gone to his website and actually listened to older broadcasts. And I got to tell you, he's still one of my favorite guests. However, with each broadcast lately, it seems like he reveals less and less, and it's a little bit of a disappointment. I think back to the last show, for example. I mean, and he's always he's great because he's always on your show for four or five hours. But I think back and what I learned on his last appearance, and it's like the big announcement was that he's going into teaching. It's just a little bit of a disappointment. And
 
 [02:29:23] Art Bell:  
-Well, there was a lot more than that in that show. Now, come on, be fair. He talked about. Well, it
+Well, there was a lot more than that in that show. Now, come on, be fair. He talked about-
 
 [02:29:28] Caller 20:  
-Seems like a lot of it's just rehash.
+Well, it just seems like a lot of it's just rehash.
 
 [02:29:30] Art Bell:  
 Well, a lot of it is rehash, which would have to be. In other words, if you've got a man here talking about the future, what he believes is coming shortly, and every time he came on the show with something different, then you'd begin to say, "What the hell?" I mean, a certain amount of consistency has to be from show to show. If he's been saying for a long time that the weather is going to very much worsen, that it's going to be a product of the sun, that there's going to be a lot of disease as a result of that, and why would you expect that to change from show to show?

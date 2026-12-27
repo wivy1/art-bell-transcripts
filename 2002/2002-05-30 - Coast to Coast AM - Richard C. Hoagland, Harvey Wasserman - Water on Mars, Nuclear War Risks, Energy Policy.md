@@ -269,13 +269,19 @@ Yeah. This is-
 But if you did that as a cute excuse to not have to face the press to get the story out, but not have to face any questioning because it's not time for the questions yet, everybody.
 
 [00:16:16] Art Bell:  
-Well, maybe they don't have the answers. They know what they didn't
+Well, maybe they don't have the answers. They know what they-
 
 [00:16:22] Richard C. Hoagland:  
-Have the answers. Why they schedule a press conference?
+Well, if they didn't have the answers,
 
 [00:16:23] Art Bell:  
-Well, because they didn't think they would be facing.
+They-
+
+[00:16:23] Richard C. Hoagland:  
+Why they schedule a press conference?
+
+[00:16:23] Art Bell:  
+Well, because they didn't think they would be facing-
 
 [00:16:27] Richard C. Hoagland:  
 Oh come on! Oh come on! You know these aren't idiots. These are Washington insiders.
@@ -734,10 +740,16 @@ Well, that is a lot of money.
 Mainly, America was first to land on the moon.
 
 [00:36:27] Art Bell:  
-That's a lot of money. What are they saying? They're telling
+That's a lot of money.
+
+[00:36:28] Richard C. Hoagland:  
+So what are they saying?
+
+[00:36:29] Art Bell:  
+That's half a-
 
 [00:36:30] Richard C. Hoagland:  
-Us what George is going to do.
+They're telling us what George is going to do.
 
 [00:36:31] Art Bell:  
 Over $500 billion. That's a lot of money. That's a lot of money. So, still, I think that you know NASA could do a cheaper, faster, better-
@@ -1864,19 +1876,25 @@ Oh, absolutely. There's no doubt about it. It's going to be bigger than oil was 
 But people look at a lot of these, as I said, smaller wind energy turbine producer companies that are going broke here, and they shy away.
 
 [01:54:04] Harvey Wasserman:  
-Well, the you know there's always going to be a shakeout. There were a lot of oil companies that went broke, a lot of gas companies that went broke, a lot of big gas companies, as we see, that are going broke. That's just the nature of the economic beast. But are
+Well, the you know there's always going to be a shakeout. There were a lot of oil companies that went broke, a lot of gas companies that went broke, a lot of big gas companies, as we see, that are going broke. That's just the nature of the economic beast. But-
 
 [01:54:17] Art Bell:  
-You sure you're not underestimating the economic beast?
+Are you sure you're not underestimating the economic beast?
 
 [01:54:20] Harvey Wasserman:  
 In what way?
 
 [01:54:22] Art Bell:  
-The power of oil, the power of oil money. I mean, it's enormous, Harvey. It
+The power of oil, the power of oil money.
+
+[01:54:26] Harvey Wasserman:  
+It is.
+
+[01:54:26] Art Bell:  
+I mean, it's enormous, Harvey. It's just-
 
 [01:54:27] Harvey Wasserman:  
-Is, but it's you know there was once a horse and buggy lobby too. I mean, these guys are obsolete. They their days are numbered. They you know coal production actually is going down. Oil is not a sustainable fuel. It's not something that we the planetary ecology can sustain, and it's not something that is economically feasible in the long term. You are going to see fuel cell. Even actually, the guy who said it most succinctly was Ford, whatever number Henry Ford is-you know, three, four-I don't know-but the guy who's running the Ford Motor Company says that he expects fully to be in charge of the demise of the internal combustion gasoline-powered engine, and this is going to be happening very quickly. I mean, these guys aren't stupid. Look at BP, British Petroleum, is now putting photovoltaic cells on the canopies on all their gas stations.
+It is, but it's you know there was once a horse and buggy lobby too. I mean, these guys are obsolete. They their days are numbered. They you know coal production actually is going down. Oil is not a sustainable fuel. It's not something that we the planetary ecology can sustain, and it's not something that is economically feasible in the long term. You are going to see fuel cell. Even actually, the guy who said it most succinctly was Ford, whatever number Henry Ford is-you know, three, four-I don't know-but the guy who's running the Ford Motor Company says that he expects fully to be in charge of the demise of the internal combustion gasoline-powered engine, and this is going to be happening very quickly. I mean, these guys aren't stupid. Look at BP, British Petroleum, is now putting photovoltaic cells on the canopies on all their gas stations.
 
 [01:55:22] Art Bell:  
 I own a lot of BP cells; they're excellent.

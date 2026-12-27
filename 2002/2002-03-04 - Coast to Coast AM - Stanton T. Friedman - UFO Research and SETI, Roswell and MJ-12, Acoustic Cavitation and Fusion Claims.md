@@ -272,19 +272,25 @@ Something is slowing them down out there, and they
 Yeah. There's a change in velocity that we don't understand. Why am I not surprised?
 
 [00:32:24] Art Bell:  
-I don't know why. Why are you not surprised? What do you imagine that might be? It sounds like
+I don't know why. Why are you not surprised? What do you imagine that might be? It sounds like-
 
 [00:32:27] Stanton T. Friedman:  
-Have no idea. I should we know? You think we know everything, are?
+Have no idea. Why should we know? You think we know everything, Art? I mean, maybe the astronomers do.
 
 [00:32:32] Art Bell:  
-I mean, maybe obviously not. Obviously not. There's something we don't know. Why would it suddenly start slowing down? I mean, it's
+Well, obviously not. Obviously not. There's something we don't know. Why would it suddenly start slowing down? I mean-
 
 [00:32:39] Stanton T. Friedman:  
-A very small amount. You know, they were talking about miles per hour per century, and that's pretty small where I come from.
+It's a very small amount. You know, they were talking about miles per hour per century, and that's pretty small where I come from.
 
 [00:32:46] Art Bell:  
-Dark matter, maybe, or something. Who knows? Okay,
+Uh-huh. Dark matter, maybe, or something.
+
+[00:32:48] Stanton T. Friedman:  
+Who knows?
+
+[00:32:49] Art Bell:  
+Okay.
 
 [00:32:50] Stanton T. Friedman:  
 It's a mystery to pursue. But there's another area where the SETI specialists go astray. They act as if they know how aliens would behave and their motivation. Now, frankly, if you were looking for information about the motivation and behavior of earthlings, where would astronomers be on your list of specialties to go to? I mean, you've got psychiatrists, psychologists, social workers, nurses, doctors, lawyers.
@@ -392,10 +398,10 @@ Uh-huh.
 So this is two-thirds of that, and you know, it depends on what altitude you set it off and things like that.
 
 [00:36:28] Art Bell:  
-Yeah, Stan. Whether it's
+Yeah, Stan-
 
 [00:36:29] Stanton T. Friedman:  
-A Sunday.
+Whether it's a Sunday or-
 
 [00:36:30] Art Bell:  
 Yeah, that's right. Stan, a suitcase. What they call these suitcase nukes?
