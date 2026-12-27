@@ -2890,7 +2890,7 @@ Do you grocery shop for a family? My tax bill isn't anything compared to what I 
 Oh, no kidding. Neither is mine. But if I had 32% more of my money, if we didn't have any taxes, that's 32% of my money.
 
 [02:36:59] Caller 32 (Socialist from Kansas City):  
-How much that money that that I'm paying out for food is going to the big boys, you know, so they can live on the big house on the hill.
+How much that money that that I'm paying out for food is going to the big boys, you know, so they can live on the big house on the hill?
 
 [02:37:06] Caller 33 (Ben):  
 I don't know, but I'll tell you how much is going out in mine.

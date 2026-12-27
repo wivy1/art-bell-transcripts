@@ -1231,7 +1231,7 @@ It's possible. It's possible, and if it is that, will we ever know? You remember
 Well, that's right. That's I kind of think that that may be one of the reasons that they're so slow in going about getting to the bottom of it.
 
 [01:15:32] Art Bell:  
-I just you know if you if you want to think conspiracy, think the reason they're not pinging anymore is because they're not down there anymore.
+I just you know if you want to think conspiracy, think the reason they're not pinging anymore is because they're not down there anymore.
 
 [01:15:41] Caller 16:  
 Yeah. Well, I'm not trying to think of a conspiracy. I think it just seems almost the more obvious.

@@ -2274,7 +2274,7 @@ Oh, that's a big tip right there.
 Yeah.
 
 [01:51:43] Art Bell:  
-And what was she shape shifting into, if I can ask.
+And what was she shape shifting into, if I can ask?
 
 [01:51:47] Caller 29 (Mark):  
 Well, she'd be in a regular form and like a reptilian type skin. And it's happened like three times now.

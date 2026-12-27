@@ -808,7 +808,7 @@ Hi, Art. How? Hi, Elaine. How are you?
 Hi, Scott.
 
 [01:08:47] Caller 1 (Scott):  
-I just have a question. Has your guest heard of the Sierra sounds, the sounds that Bigfoot has made in the Sierra Mountains that sound like Native Americans or kind of a Chinese samurai type of thing.
+I just have a question. Has your guest heard of the Sierra sounds, the sounds that Bigfoot has made in the Sierra Mountains that sound like Native Americans or kind of a Chinese samurai type of thing?
 
 [01:09:09] Elaine:  
 I'm sorry, you lost me. You're saying that you heard some sounds in the Sierras.

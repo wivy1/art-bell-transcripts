@@ -1134,7 +1134,7 @@ I'm calling from Chicago, listening to WLS AM in Chicago.
 The monster in Chicago, yes, sir.
 
 [01:37:21] Caller 9:  
-Well, I wanted to run by, run by you this experience that I've had since actually I was a child, and I've had some, I don't want to say psychics, but some people that are familiar with this, and I cannot for the life of me remember what they call it. But
+Well, I wanted to run by you this experience that I've had since actually I was a child, and I've had some, I don't want to say psychics, but some people that are familiar with this, and I cannot for the life of me remember what they call it. But
 
 [01:37:38] Art Bell:  
 Well, what is it?

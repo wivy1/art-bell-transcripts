@@ -1445,7 +1445,7 @@ Yes.
 And then, lo and behold, they become embryos again. Okay. Now we don't know how that happens. It's magic. You simply shake a black box, and out comes out a clone. It's almost magic. We don't know how it works, but there's a price you pay, and the price you pay is because you're scrambling all these genes. It's no wonder you're going to get monsters, deformed animals. For every one animal that comes out right, there's scores of deformed, horrible-looking monster-like animals that didn't come out right, with arms and legs coming out in the wrong places and stuff. You never see that.
 
 [02:04:19] Art Bell:  
-Okay. I know. Well, they don't. They don't show us the monsters. But should this research be halted until we understand at least enough of the basics to not make as many monsters.
+Okay. I know. Well, they don't. They don't show us the monsters. But should this research be halted until we understand at least enough of the basics to not make as many monsters?
 
 [02:04:31] Michio Kaku:  
 Well, I think for humans.

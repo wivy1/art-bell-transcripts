@@ -632,7 +632,7 @@ Hear, hear. All right. How is such a theory greeted by the majority of people wh
 Well, yes. There are some very large egos at stake in this game. I mentioned science and the need to revive probability theory. There's a lot of vested interests in certain versions of what the UFO phenomenon is, but you see what I bring to all of this, and speaking for the psychedelic community, what we bring to all of this is not simply another rap or another tall tale, but a method.
 
 [01:13:03] Art Bell:  
-Oh no, I hear that. So then, would you suggest that sightings of UFOs, abduction encounters, are, if you could be there measuring a burst of DMT, you'd certainly find it at that moment.
+Oh no, I hear that. So then, would you suggest that sightings of UFOs, abduction encounters, are, if you could be there measuring a burst of DMT, you'd certainly find it at that moment?
 
 [01:13:20] Terence McKenna:  
 I think you would find it, and I think you would also another place where you would find it is at human death. I think this is very important, and at

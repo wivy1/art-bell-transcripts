@@ -2427,7 +2427,7 @@ Right.
 Alaska and L.A. You're both on the air.
 
 [02:16:17] Caller 35 (Leonard):  
-Yes. Yeah, Rick. What is it that you believe that makes white people so much that you know you should run everything and that no other people should be involved in the workings of this world.
+Yes. Yeah, Rick. What is it that you believe that makes white people so much that you know you should run everything and that no other people should be involved in the workings of this world?
 
 [02:16:36] Caller 36 (Rick):  
 I believe that everybody is different. We have our different ethical backgrounds, and I don't believe that you're supposed to hate somebody because they're white. And you know that's how it is in this country.

@@ -2164,7 +2164,7 @@ Okay.
 310-479-2722, and I'll be giving one long workshop, and I guess we're having some kind of breakfast where a whole bunch of us are discussing some of these things. Obviously, I'm going to be talking about, you know, this new Encke material and Albright and whatever data we accumulate between now and then, and hopefully we'll get some videos and some images in, and we'll be able to confirm with a variety of different imaging techniques that these objects really existed right next to the sun during the eclipse on the Encke path, and what that can mean.
 
 [02:04:26] Art Bell:  
-Are you going to between now and that time some communicating with Charlie Plyler.
+Are you going to between now and that time some communicating with Charlie Plyler?
 
 [02:04:32] Richard C. Hoagland:  
 Yes, absolutely.
