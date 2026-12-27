@@ -752,7 +752,7 @@ Yeah.
 I agree also.
 
 [01:03:33] Art Bell:  
-All right. Two questions that I know you're not going to be able to answer, but I've got to read them because I'm getting droves of faxes and email. Art, please ask Ed to go into some detail about the contrails, please. They're now a daily occurrence here in Boise, Idaho. I saw them on the NFL Sunday while watching the St. Louis Rams, Carolina Panthers. A ground level shot caught the top of the stadium and the sky, and the contrails were streaked all across the stadium sky. This is now so obvious it's being put in our face. Please, what is it?
+All right. Two questions that I know you're not going to be able to answer, but I've got to read them because I'm getting droves of faxes and email. "Art, please ask Ed to go into some detail about the contrails, please. They're now a daily occurrence here in Boise, Idaho. I saw them on the NFL Sunday while watching the St. Louis Rams, Carolina Panthers. A ground level shot caught the top of the stadium and the sky, and the contrails were streaked all across the stadium sky. This is now so obvious it's being put in our face. Please, what is it?"
 
 [01:04:10] Edward A. Dames:  
 Art, this is one of the few times in the more than three years that I have done your show, where, again, that I cannot comment on what some of those contrails are. And I'll reiterate what I've said in two of your past programs was on the air. That is because one of the some of the contrails are part of a defense program to protect this country. If I were to tell your listeners and yourself what what this program was,

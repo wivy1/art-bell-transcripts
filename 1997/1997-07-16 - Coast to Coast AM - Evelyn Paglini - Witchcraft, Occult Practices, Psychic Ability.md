@@ -776,7 +776,7 @@ We're going now back to Evelyn Paglini. For those of you who are requesting cont
 I'm here.
 
 [01:23:14] Art Bell:  
-All right, Evelyn. Here's the a fax I just received, Art. You're doing a wonderful job of spreading Lucifer's word. You have a blasphemer on your show and support the message that she spews forth. You, as well as your guest, will burn in the fiery pit of hell. From Dan in Quincy, Illinois. What do you think? You're gonna feel the flames, Evelyn?
+All right, Evelyn. Here's the a fax I just received, "Art. You're doing a wonderful job of spreading Lucifer's word. You have a blasphemer on your show and support the message that she spews forth. You, as well as your guest, will burn in the fiery pit of hell." From Dan in Quincy, Illinois. What do you think? You're gonna feel the flames, Evelyn?
 
 [01:23:39] Evelyn Paglini:  
 No, I'm not gonna feel the flames. The only thing I'm going to do is again say that the person has not reached a level of awareness. He has not crossed the threshold of enlightenment. His soul has not reached spirituality. Otherwise, he would not condemn a person for their belief.

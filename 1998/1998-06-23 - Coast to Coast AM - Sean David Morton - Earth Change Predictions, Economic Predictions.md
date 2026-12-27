@@ -635,7 +635,7 @@ So here's something you know. Again, those absolutely incredible photographs tha
 Very cool.
 
 [01:01:31] Art Bell:  
-I just, you know, very cool. I just got the following email, short and simple, and I think that it's deeper than it sounds. Art, I think those photos are a bunch of bunk. Don't you know that Eve was the mother of all? Now, what this person is saying to me is, these photos are trash, not because I can explain them away, but because I'm deeply religious and there can't be any such thing, so I deny them. I mean, isn't that what that says?
+I just, you know, very cool. I just got the following email, short and simple, and I think that it's deeper than it sounds. "Art, I think those photos are a bunch of bunk. Don't you know that Eve was the mother of all?" Now, what this person is saying to me is, these photos are trash, not because I can explain them away, but because I'm deeply religious and there can't be any such thing, so I deny them. I mean, isn't that what that says?
 
 [01:02:05] Sean David Morton:  
 Well, can he actually see them on your website, or does just a blank space come up in his mind when he looks at?

@@ -1883,7 +1883,7 @@ You think you're ready to ask or respond to some questions from the audience?
 We'd be very happy to.
 
 [02:18:32] Art Bell:  
-Mm-hmm. Just one question by fax before we proceed to that, and it is, Art, would you please ask the two doctors why there have been no high-profile studies done on NDEs by major medical associations or universities. Good question.
+Mm-hmm. Just one question by fax before we proceed to that, and it is, "Art, would you please ask the two doctors why there have been no high-profile studies done on NDEs by major medical associations or universities?" Good question.
 
 [02:18:49] Jeffrey Long:  
 Oh, I like that question a lot. You know, I think that's a very good question. I don't know. I think something a phenomenon that is so significant that involves hundreds of thousands, if not millions, of Americans, and you know, even greater number of people around the world. Art, I think this is worthy of further study. That's why we've set up the Near Death Experience Research Foundation. We believe in this. We want to learn more about this.

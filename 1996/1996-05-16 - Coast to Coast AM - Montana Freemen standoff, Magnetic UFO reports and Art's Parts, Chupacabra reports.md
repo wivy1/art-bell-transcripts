@@ -1053,7 +1053,7 @@ Mm-hmm.
 And those two lines are representative of the number six, and it has something to do with the way that the scanner reads it, and I'd like to know more about it. If you know, if somebody out there wants to call and has more information about it, computer wise, but it's just something to think about.
 
 [01:25:47] Art Bell:  
-All right, thank you very much for the call. Well, people have been talking about that for years. That is not new. Mark of the Beast. Somebody somebody sent me a fax and said, Art, if you had a choice of eating or having a chip implanted in your hand and losing your soul, what would you do? I don't know. What would you do? Would you take the chip? My guess is that before it ever came to that, we'd be at war or something. That's a real answer. What you think? Chip, implant a chip in your hand.
+All right, thank you very much for the call. Well, people have been talking about that for years. That is not new. Mark of the Beast. Somebody somebody sent me a fax and said, "Art, if you had a choice of eating or having a chip implanted in your hand and losing your soul, what would you do?" I don't know. What would you do? Would you take the chip? My guess is that before it ever came to that, we'd be at war or something. That's a real answer. What you think? Chip, implant a chip in your hand.
 
 [01:26:35] Art Bell:  
 First-time caller line, you're on the air.

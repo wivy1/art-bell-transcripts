@@ -238,7 +238,7 @@ It's already on the New York Times bestseller list. Partners in Power by Roger M
 [00:42:13] Art Bell:  
 It's about the Clintons, and we'll be back to Roger Morris, and we'll begin taking questions from all of you in a moment. 
 
-Back now to Roger Morris. Roger, I want to read you this fax I just got. Art, when you say you don't see Dole being able to beat Clinton, oh man, Clinton is so easy to beat, so so so so easy. I hope Dole uses what I'm thinking of, but Clinton, he says, is a piece of cake to beat. Not really true, is it?
+Back now to Roger Morris. Roger, I want to read you this fax I just got. "Art, when you say you don't see Dole being able to beat Clinton, oh man, Clinton is so easy to beat, so so so so easy. I hope Dole uses what I'm thinking of, but Clinton," he says, "is a piece of cake to beat." Not really true, is it?
 
 [00:43:03] Roger Morris:  
 Not true. That the landscape in Arkansas is littered with politicians who thought he was easy to beat. I think George Bush underestimated him in 1992. I think that this is going to be a close election, as I said. But I don't know any any serious observer in Washington or anywhere else in the country now who wouldn't be betting on Bill Clinton.

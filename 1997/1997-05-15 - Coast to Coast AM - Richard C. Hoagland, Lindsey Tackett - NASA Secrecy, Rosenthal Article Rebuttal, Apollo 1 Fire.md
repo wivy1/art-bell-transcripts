@@ -1549,7 +1549,7 @@ All right, caller. My fax number is area code 702-727-8499. You get me informati
 All right. Do you get that? I I can barely hear you. Okay. One quick thing. At the when when Dennis went down there, they they he couldn't. They wouldn't let him inside. They had the hearse come to the gate with his son. I'd forget if it was in a casket and body bag. Okay, look. Got it that far. Gave it to him, and that was it.
 
 [02:08:53] Art Bell:  
-All right, all right. We don't have time for any more. I'll follow up. You get me the information. We'll go from there. Here's the fax for you, Richard, from Mike in Indiana. Art, please ask Richard if he thinks the Challenger accident was sabotage as well.
+All right, all right. We don't have time for any more. I'll follow up. You get me the information. We'll go from there. Here's the fax for you, Richard, from Mike in Indiana. "Art, please ask Richard if he thinks the Challenger accident was sabotage as well."
 
 [02:09:11] Richard C. Hoagland:  
 Well, I have not investigated Challenger, and you know, I mean, if I were to even voice an opinion, it would simply be an opinion. There was an exhaustive study. Again, Richard Feynman, the Nobel laureate for physics, had this extremely elegant demonstration with the caulking compound, the so-called O-rings, in the ice water in the glass.

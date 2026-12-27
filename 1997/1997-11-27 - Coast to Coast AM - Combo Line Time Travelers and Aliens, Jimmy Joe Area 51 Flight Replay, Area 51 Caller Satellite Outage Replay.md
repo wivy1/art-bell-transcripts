@@ -3229,7 +3229,7 @@ Can I stop you one sec?
 Yes, sir.
 
 [02:27:24] Art Bell:  
-I've got half a fax from Ed Dames right now. It says, Art, we did technical remote view the communications loss per your request. Here is your culprit. See attached. And I didn't get any attached.
+I've got half a fax from Ed Dames right now. It says, "Art, we did technical remote view the communications loss per your request. Here is your culprit. See attached." And I didn't get any attached.
 
 [02:27:38] Caller 26 (Nick):  
 Oh.

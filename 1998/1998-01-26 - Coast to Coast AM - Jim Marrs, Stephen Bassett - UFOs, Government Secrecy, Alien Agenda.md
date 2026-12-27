@@ -185,7 +185,7 @@ Sorry, sorry, got a break. All right, hold on, Jim. We'll be right back to you. 
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:21:00] Art Bell:  
-Here again I am. Jim Marrs is my guest. He'll be right back. We're discussing well, what's going on with the president. We're discussing the secret government, and we're discussing we're about to be discussing UFOs, secrecy, and agendas. Once again, here is Jim Marrs. Jim, I've got a fax here asking Art, please ask Jim Marrs to clarify what his remote viewer friend David Morehouse saw concerning ETs. I talked to David Morehouse, and he referred to Jim Marrs as a knowledgeable person on remote viewing. What exactly did David Morehouse see in his visions?
+Here again I am. Jim Marrs is my guest. He'll be right back. We're discussing well, what's going on with the president. We're discussing the secret government, and we're discussing we're about to be discussing UFOs, secrecy, and agendas. Once again, here is Jim Marrs. Jim, I've got a fax here asking, "Art, please ask Jim Marrs to clarify what his remote viewer friend David Morehouse saw concerning ETs. I talked to David Morehouse, and he referred to Jim Marrs as a knowledgeable person on remote viewing. What exactly did David Morehouse see in his visions?"
 
 [00:21:39] Jim Marrs:  
 Well, that's a great question. In fact, I'm going to tell you that it was my investigation and study of remote viewing that led to me writing the book on Alien Agenda. My book, Alien Agenda.

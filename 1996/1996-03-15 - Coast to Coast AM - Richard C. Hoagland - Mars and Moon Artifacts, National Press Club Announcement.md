@@ -1618,7 +1618,7 @@ All right. Now,
 On that basis, Arthur Sulzberger's attitude this afternoon-that this is funny and not serious-is in consonance with the fact that when they published that headline, they never followed up. They were not consistent. You know, Mr. Prosecutor, they did not ask the next question, which is: Okay, if this document exists, which warns that if we find this stuff out there, somebody's going to try to keep it from us. Is somebody keeping it from us?
 
 [02:03:33] Art Bell:  
-All right. Well, here is the fax that follows on that. Art, yes, it only makes sense that our civilization would collapse due to encountering a superior intelligence, because man will come to the rude conclusion that he is inferior and stupid. In other words, the human bubble will burst. Now, that is a simplified version of the conclusion printed in the New York Times article, and I'm not certain, Richard. I know you are, or you seem to feel that way. I'm not certain that all that much has changed.
+All right. Well, here is the fax that follows on that. "Art, yes, it only makes sense that our civilization would collapse due to encountering a superior intelligence, because man will come to the rude conclusion that he is inferior and stupid. In other words, the human bubble will burst." Now, that is a simplified version of the conclusion printed in the New York Times article, and I'm not certain, Richard. I know you are, or you seem to feel that way. I'm not certain that all that much has changed.
 
 [02:04:12] Richard C. Hoagland:  
 Well, what would really happen is the bubble for the arrogant, egocentric elitists would burst.

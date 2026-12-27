@@ -2540,7 +2540,7 @@ Okay. All right.
 And I have to say up front that I've answered now over 4,000 emails since last July, and I try my best to answer everyone. But right now I'm just getting flooded with them, so I don't know if I'm going to be able to make-
 
 [02:33:14] Art Bell:  
-You know, it's funny that you know people will write things that they wouldn't dare say directly to you, a Pamela in Rochester, New York, fast blast me on the computer. Art, be real. This bonehead will be blown to smithereens. That's what Paula, a Pamela, says.
+You know, it's funny that you know people will write things that they wouldn't dare say directly to you, a Pamela in Rochester, New York, fast blast me on the computer. "Art, be real. This bonehead will be blown to smithereens." That's what Paula, a Pamela, says.
 
 [02:33:31] Brian Walker:  
 Well, and you know she's got her right, her opinion. But and I, you know what? I'll be honest. I don't blame people, or I can understand people thinking that way, just because this is something that hasn't been done yet. But my theory is that if you look at consider, for instance, the four-minute mile. Before someone ran faster than a four-minute mile, it was considered impossible for human being to do that. But once someone did it, then lots of other people started doing it because it was believed that there was a barrier that could be broken.
