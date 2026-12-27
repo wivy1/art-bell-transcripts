@@ -1424,7 +1424,7 @@ Well, I have not considered that because I know, and science knows, that the sun
 Yeah. Well, there. I was saying a couple hours ago, there have been some interesting correlations between 90-degree positioning of Earth with the sun and with Uranus, but also with Mars. And we are seeing a grand T-square setting up for May. And there are times where planets collect together in clusters, and there are do seem to be some big earthquakes around that time. They don't actually have to happen exactly at the time it happens. It's just like when you put stress on something, you may have put enough stress that in another hour it gives on its own. So you may not see a lot of things going. But what Jim Berkland was saying about the this quiet period we've had since well several months now it is it could be building up to some give somewhere, but it isn't going to be an axis shift. I just hope it's another. If it's going to be like the Alaska earthquake, it's off somewhere in the boonies like that one was indeed, and not in the New Madrid fault or Los Angeles, which I'm more inclined to think it might be if it were going to be somewhere.
 
 [03:17:26] Art Bell:  
-John, we're woefully out of time. Your book, Messiahs, would you recommend it as a current one, the visions and prophecies for the second coming? Is that available now in bookstores?
+John, we're woefully out of time. Your book, Messiahs, would you recommend it as a current one, The Visions and Prophecies for the Second Coming? Is that available now in bookstores?
 
 [03:17:37] John Hogue:  
 It's been available in bookstores on the internet.

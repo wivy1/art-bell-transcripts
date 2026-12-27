@@ -1034,7 +1034,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [01:51:13] Art Bell:  
 You've got to admit this is a intriguing story. I mean, here are two men, the Klingbeils, father and son, deeply involved in very controversial work. Work showing that prayer and intent on an object can cause an outcome, a physical, actual outcome. This whole consciousness thing we're talking about-they were deeply involved in that and ended up putting shotguns in their mouths and blowing their brains out. And so, I don't mean to dwell on that aspect of it, but you certainly have to wonder what it is that could cause men of such devotion to experimental science to either become so unstable or run into something that would cause them to do an action of that sort. It's just not. I just cannot fathom it. Perhaps you can, or perhaps easily. Perhaps there's something we do not know.
 
-All right, the book is A Journey into Prayer, and then it shows that wave and that foam that Bill was telling us about. The picture on the front of the book, and then its sort of subtitle here is "Pioneers of Prayer in the Laboratory: Agents of Science or Satan?" And I found that interesting, Bill, with a question mark there. Agents of science or Satan? Now,
+All right, the book is A Journey into Prayer, and then it shows that wave and that foam that Bill was telling us about. The picture on the front of the book, and then its sort of subtitle here is "Pioneers of Prayer in the Laboratory: Agents of Science or Satan?" And I found that interesting, Bill, with a question mark there. Agents of Science or Satan? Now,
 
 [01:52:58] Bill Sweet:  
 That's how people perceive us: either one way or the other, or there's people who ignore the whole thing. But you know, either we're doing research that's important, trying to bring ideas of healing, research, and science and religion together, or we're tampering with things that should never be tampered with.
@@ -1626,7 +1626,7 @@ Yeah.
 So forth in here, right?
 
 [02:36:09] Bill Sweet:  
-It tells the whole Spindrift story, and they have explain experiments. And you mentioned agents of science or Satan earlier. Well, I have a whole chapter that is actually titled that, and it's the documented incidents where people came after Spindrift. I mean, I could have said more that I couldn't have documented, but those are all documented ones that would help show what actually happened, how people reacted to us.
+It tells the whole Spindrift story, and they have explain experiments. And you mentioned Agents of Science or Satan earlier. Well, I have a whole chapter that is actually titled that, and it's the documented incidents where people came after Spindrift. I mean, I could have said more that I couldn't have documented, but those are all documented ones that would help show what actually happened, how people reacted to us.
 
 [02:36:29] Art Bell:  
 How incredibly upset they were by what you were doing.

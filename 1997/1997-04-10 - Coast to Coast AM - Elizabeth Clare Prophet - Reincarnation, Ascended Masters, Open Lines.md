@@ -848,7 +848,7 @@ On earth. It seems like we're in a spiritual warfare where people are attacked i
 All right, that's a good question. You have written many books. Which would you recommend as a beginner?
 
 [01:20:57] Elizabeth Clare Prophet:  
-I would recommend the book that I have just recently finished, reincarnation: the missing link in Christianity, because Christians are truly missing the link that they could have with God if they really understood what Christ's message was and is.
+I would recommend the book that I have just recently finished, Reincarnation: The Missing Link in Christianity, because Christians are truly missing the link that they could have with God if they really understood what Christ's message was and is.
 
 [01:21:15] Art Bell:  
 Exactly. How did that message get removed?

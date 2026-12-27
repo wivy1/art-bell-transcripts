@@ -710,7 +710,7 @@ And here's a guy who embraces these what they call non-lethal weapon systems, St
 [01:32:22] Art Bell:  
 All right, doctor. Look, we've laid it out pretty well. I promise phone lines. We didn't get to them this half hour. We're going to get to them next half hour. Stay right where you are. My guest is Dr. Nick Begich. You've had it laid out for you. If you have questions, I'm really going to get to them in this coming half hour. I promise. Fascinating stuff. Angels Don't Play This HAARP is the name of the book. And it's really appropriate. We'll be right back.
 
-Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. Angels Don't Play This HAARP. Subtitle: You'll like the subtitle. Advances in Tesla technology. My guest is Dr. Nick Begich. He's in Anchorage, Alaska. He's actually near the HAARP Project, as I am near the area called Dreamland. Doctor, are you there?
+Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. Angels Don't Play This HAARP. Subtitle: You'll like the subtitle. Advances in Tesla Technology. My guest is Dr. Nick Begich. He's in Anchorage, Alaska. He's actually near the HAARP Project, as I am near the area called Dreamland. Doctor, are you there?
 
 [01:33:36] Nicholas J. Begich:  
 Yes, I am.
@@ -1160,7 +1160,7 @@ I would doubt that they could focus specifically an idea into somebody's head, b
 With HAARP as it stands, yes. But let's talk about a technology that was developed as far back as 1958.
 
 [02:09:07] Art Bell:  
-All right, let's do that right after the break. We've got 30 more minutes with Dr. Begich from Alaska. Angels Don't Play This HAARP is the book he co-authored. Pretty strange stuff, I'm glad, but that's what we do. We'll be right. Angels Don't Play This HAARP. Advances in Tesla technology, co-authored by Dr. Nick Begich, who is my guest. And we've got just blazing phone lines here, so we're going to try to concentrate this last half hour on those. Now, Doctor, we've got a lot of people on the line, so let's try in the last bit here to run through a bunch of calls. How about it?
+All right, let's do that right after the break. We've got 30 more minutes with Dr. Begich from Alaska. Angels Don't Play This HAARP is the book he co-authored. Pretty strange stuff, I'm glad, but that's what we do. We'll be right. Angels Don't Play This HAARP. Advances in Tesla Technology, co-authored by Dr. Nick Begich, who is my guest. And we've got just blazing phone lines here, so we're going to try to concentrate this last half hour on those. Now, Doctor, we've got a lot of people on the line, so let's try in the last bit here to run through a bunch of calls. How about it?
 
 [02:09:44] Nicholas J. Begich:  
 That sounds great.

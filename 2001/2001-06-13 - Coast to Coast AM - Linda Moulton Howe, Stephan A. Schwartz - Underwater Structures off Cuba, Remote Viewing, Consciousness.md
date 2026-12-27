@@ -726,7 +726,7 @@ Absolutely fascinating.
 Is this something you could possibly take a look at?
 
 [01:18:34] Stephan A. Schwartz:  
-Well, you could organize a team of remote viewers and remote view it. Yes, I mean, we know that remote viewing will provide information. I mean, I've published papers on this, and in fact, the Mind Rover book and the Alexandria project, I mean, basically, are comparisons between electronic remote sensing and remote viewing, and remote viewing delivers the goods within its limitations.
+Well, you could organize a team of remote viewers and remote view it. Yes, I mean, we know that remote viewing will provide information. I mean, I've published papers on this, and in fact, the Mind Rover book and The Alexandria Project, I mean, basically, are comparisons between electronic remote sensing and remote viewing, and remote viewing delivers the goods within its limitations.
 
 [01:19:01] Art Bell:  
 Well, these would be just the kind of goods that remote viewing loves, and these are allegedly just off the coast of Cuba, and they'll be videotaped by deep sea submersibles in either July or August, sometime during the summer. So it sure would be an interesting project to engage in sometime prior to that occurrence, wouldn't it?

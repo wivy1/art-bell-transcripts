@@ -661,7 +661,7 @@ Yes, sure. He was L. Fletcher Prouty was one of the four people that made up the
 Correct, and I really got an enlightenment about Vietnam and why Vietnam happened.
 
 [01:08:30] John Lear:  
-Yeah, L. Fletcher Prouty wrote a book about 20 years ago called The Secret Team, and he's just recently written another one that elaborates on that. There's also a book out that you'd be interested in called The Man Who knew too much. It's about 850 pages, and it really goes detailed into the Kennedy assassination.
+Yeah, L. Fletcher Prouty wrote a book about 20 years ago called The Secret Team, and he's just recently written another one that elaborates on that. There's also a book out that you'd be interested in called The Man Who Knew Too Much. It's about 850 pages, and it really goes detailed into the Kennedy assassination.
 
 [01:08:51] Caller 3 (Linda):  
 I see. Is this does this also deal with the CIA and the master planners of the world?
@@ -670,7 +670,7 @@ I see. Is this does this also deal with the CIA and the master planners of the w
 Yes, it does. Not so much the master planners, but the part that the CIA, the FBI, and everybody else had in the assassination of President Kennedy.
 
 [01:09:08] Caller 3 (Linda):  
-And it's called the man who knew too much by Prouty.
+And it's called The Man Who Knew Too Much by Prouty.
 
 [01:09:11] John Lear:  
 Yeah. No, Fletcher Prouty's book is different. The Man Who Knew Too Much is a separate book.
