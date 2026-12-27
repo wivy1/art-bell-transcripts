@@ -830,16 +830,22 @@ Uh huh. And I want to say something on the death of Princess Di.
 Yes.
 
 [01:11:58] Caller 12:  
-Also, she didn't die in a car crash. She died in the hospital.
+Also, she didn't die in a car crash.
 
 [01:12:01] Art Bell:  
-Right.
+She died in the hospital.
 
 [01:12:03] Caller 12:  
-She she
+Right. She, she, well-
 
-[01:12:04] Art Bell:  
-Well as a result of the car crash.
+[01:12:05] Art Bell:  
+As a result-
+
+[01:12:05] Caller 12:  
+Related-
+
+[01:12:06] Art Bell:  
+As a result of a car crash.
 
 [01:12:07] Caller 12:  
 Right, but she didn't die that way. You know why?
@@ -848,25 +854,37 @@ Right, but she didn't die that way. You know why?
 Why?
 
 [01:12:11] Caller 12:  
-The media killed her. The media killed her. The media killed her.
+The media killed her.
+
+[01:12:13] Art Bell:  
+The media killed her?
+
+[01:12:14] Caller 12:  
+The media killed her.
 
 [01:12:15] Art Bell:  
 How did they do that?
 
 [01:12:18] Caller 12:  
-Well, we have we the media has a thirst for stories, no matter how, no, no, matter what way they get it.
+Well, we have, we- the media has a thirst for stories, no matter how- no, no matter what way they get it, they get it.
 
 [01:12:25] Art Bell:  
-You know what? I think that's BS. The media didn't kill her. I'm sorry, I don't go along with them. That guy did not have to be driving 121 miles an hour or whatever it was.
+You know what? I think that's BS. The media didn't kill her. I'm sorry, I don't go along with them.
 
-[01:12:34] Caller 12:  
-He didn't have to do that.
+[01:12:30] Caller 12:  
+Yeah.
 
-[01:12:36] Art Bell:  
+[01:12:30] Art Bell:  
+That guy did not have to be driving 121 miles an hour or whatever it was. He didn't have to do that.
+
+[01:12:36] Caller 12:  
 No, he didn't.
 
-[01:12:37] Caller 12:  
-Okay, but then you also have to that these people on motorcycles were taking pictures kind of taking advantage of the situation, so it seems.
+[01:12:37] Art Bell:  
+Okay?
+
+[01:12:38] Caller 12:  
+But then you also have to- that these people on motorcycles were taking pictures, were kind of taking advantage of the situation, so it seems.
 
 [01:12:49] Art Bell:  
 Well, they follow her around always.
@@ -875,7 +893,13 @@ Well, they follow her around always.
 Yeah, they always follow her around.
 
 [01:12:53] Art Bell:  
-Uh huh. So you know, if you're drunk times three, legal limit, and you're doing 121 miles an hour, it's a good bet some bad is going to happen.
+Uh huh. So you know, if you're drunk times three-
+
+[01:12:57] Caller 12:  
+Mm-hmm.
+
+[01:12:57] Art Bell:  
+Legal limit, and you're doing 121 miles an hour, it's a good bet something bad is going to happen.
 
 [01:13:02] Caller 12:  
 Yeah.

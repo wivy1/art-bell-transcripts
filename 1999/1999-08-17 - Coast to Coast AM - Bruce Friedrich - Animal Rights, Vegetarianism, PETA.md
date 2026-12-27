@@ -3370,7 +3370,7 @@ I'll tell you what would happen. All right. Do you remember what happened to the
 Yes, I do.
 
 [03:12:01] Art Bell:  
-Well, you'd see PETA people up burning. That's what had happened.
+Well, you'd see PETA people up burning. That's what'd happen.
 
 [03:12:06] Caller 18:  
 But would there be like herds of chickens and pigs and cows and an abundance of shellfish and fish in the oceans? And I mean, would there just be this huge abundance of all these creatures all of a sudden because nobody's eating them?
@@ -3379,10 +3379,16 @@ But would there be like herds of chickens and pigs and cows and an abundance of 
 Yes.
 
 [03:12:21] Caller 18:  
-I mean, would they just be running in herds across streets,
+I mean, would they just be running in herds across streets and-
 
 [03:12:23] Art Bell:  
-running through towns, trampling little children down? Yes, sir. There'd be all of that. You bet. Thank you very much. Wildcard line, you're on the air. Hello.
+Running amok-
+
+[03:12:24] Caller 18:  
+Through towns and-
+
+[03:12:25] Art Bell:  
+Trampling little children down? Yes, sir. There'd be all of that. You bet. Thank you very much. Wildcard line, you're on the air. Hello.
 
 [03:12:31] Caller 19:  
 KQMS, Redding, California.
