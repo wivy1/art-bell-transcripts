@@ -242,13 +242,22 @@ No, but in Time Magazine, before we even talked about it, before I raised the qu
 Yes,
 
 [00:32:54] Richard C. Hoagland:  
-I was linked directly.
+I was linked-
 
-[00:32:56] Richard C. Hoagland:  
-I know. And then AP is linking me directly. Now what I said about the whole Heaven's Gate incident was, if one in fact was trying to create a scenario where this comet and the questions around it would be submerged under noise, under distraction, you could not have done a better job. And that model is affirmed by what Mr. Rosenthal has done this week. We're not talking about the substance of Van Flandern or the observations, or is NASA taking data, or why don't we have other data on the web. We're talking about the political response to a set of accusations which are specious and creating nothing but noise. Let's
+[00:32:55] Art Bell:  
+I know.
+
+[00:32:55] Richard C. Hoagland:  
+Directly.
+
+[00:32:56] Art Bell:  
+I know.
+
+[00:32:57] Richard C. Hoagland:  
+And then AP is linking me directly. Now what I said about the whole Heaven's Gate incident was, if one in fact was trying to create a scenario where this comet and the questions around it would be submerged under noise, under distraction, you could not have done a better job. And that model is affirmed by what Mr. Rosenthal has done this week. We're not talking about the substance of Van Flandern or the observations, or is NASA taking data, or why don't we have other data on the web. We're talking about the political response to a set of accusations which are specious and creating nothing but noise.
 
 [00:33:39] Art Bell:  
-Talk for a second about facts. You did speak with Harry Rosenthal.
+Let's talk for a second about facts. You did speak with Harry Rosenthal.
 
 [00:33:45] Richard C. Hoagland:  
 Yes.
@@ -941,19 +950,31 @@ What is it?
 His fax number is 202-776-9570, and I'll say it again. His fax number is 202-776-9570.
 
 [01:23:58] Art Bell:  
-Really? This should be interesting. I think it would
+Really? Well, this should be interesting.
 
 [01:24:01] Richard C. Hoagland:  
-Be a good idea for the audience to let Mr. Rosenthal know what their feelings are regarding the matter. And what I'd like to do is to read you a letter which came to me, which we're posting on our website tonight, from a Mr. Mark James in Bellmore, New York.
+I think it would be a good idea for the audience to let Mr. Rosenthal know what their feelings are regarding the matter. And what I'd like to do is to read you a letter which came to me, which we're posting on our website tonight, from a Mr. Mark James in Bellmore, New York.
 
 [01:24:18] Art Bell:  
-All right. We will do that when we come back, Lindsey. Thank you, my friend. Lindsey Tackett, thank you, Cleveland. You take care, and thanks for giving us all that info.
+All right. We will do that when we come back, Lindsey. Thank you, my friend. Lindsey Tackett in Cleveland.
+
+[01:24:23] Lindsey Tackett:  
+Thank you, Art.
+
+[01:24:24] Art Bell:  
+You take care, and thanks for giving us all that info.
 
 [01:24:26] Lindsey Tackett:  
-Well, thank you, the American public, and get out there and do something about this. All right.
+Well, thank you, the American public, and get out there and do something about this.
 
-[01:24:31] Art Bell:  
-There you are, Richard. We'll be back to you shortly. Once again, Mr. Rosenthal's fax number: area code two o two seven seven six nine five zero, and we'll get that on the air. I've also got something from the Los Angeles Times about Betty Grissom. We'll talk about that when we come back.
+[01:24:30] Art Bell:  
+All right. There you are.
+
+[01:24:31] Richard C. Hoagland:  
+Thanks, Lindsey.
+
+[01:24:32] Art Bell:  
+Richard, we'll be back to you shortly. Once again, Mr. Rosenthal's fax number: area code two o two seven seven six nine five zero, and we'll get that on the air. I've also got something from the Los Angeles Times about Betty Grissom. We'll talk about that when we come back.
 
 [01:25:04] Ross Mitchell (recording):  
 Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -1426,28 +1447,58 @@ What?
 You were talking murder, not her.
 
 [02:03:51] Richard C. Hoagland:  
-She's- well, what is? What are they covering up? Everything else was exactly.
+She's- well, what is? What are they covering up? Everything else was exhaustively-
 
 [02:03:55] Caller 5:  
-Well, I'm sure they may be covering up something, but I'm sure it was not. They were covering up a lot of things, possibly. But it was like what they weren't covering up. What would they
+Well, I'm sure they may be covering up something, but I'm sure it was not. They were covering up a lot of things, possibly. But it was-
+
+[02:04:01] Richard C. Hoagland:  
+Like what?
+
+[02:04:02] Caller 5:  
+They weren't covering up murder.
 
 [02:04:03] Richard C. Hoagland:  
-Be covering up if it wasn't the ultimate problem?
+What would they be covering up if it wasn't the ultimate problem?
 
 [02:04:06] Caller 5:  
-I don't know what they were covering up, but let me just. We're not. You're not
+I don't know what they were covering up-
+
+[02:04:08] Richard C. Hoagland:  
+Well, but-
+
+[02:04:08] Caller 5:  
+But let me put it this way.
 
 [02:04:09] Richard C. Hoagland:  
-Looking. You're not looking at the magnitude of what Betty Grissom is saying. She has resigned.
+We're not- You're not-
 
-[02:04:16] Caller 5:  
-What are they? You're saying that you felt that this was somebody caused the fire purposely, and it was murder. You said that. I listened to it over there.
+[02:04:09] Caller 5:  
+It's not a murder.
+
+[02:04:09] Richard C. Hoagland:  
+You're not looking. You're not looking at the magnitude of what Betty Grissom is saying. She has resigned.
+
+[02:04:15] Caller 5:  
+You said they're covering up- What are they- You're saying that you felt that this was somebody caused the fire purposely, and it was murder. You said that. I listened to it over the-
 
 [02:04:25] Richard C. Hoagland:  
-Yes, I stand by that statement.
+Yes.
+
+[02:04:26] Caller 5:  
+Been listening to it, right?
+
+[02:04:26] Richard C. Hoagland:  
+I stand by that statement.
 
 [02:04:27] Caller 5:  
-Okay, well, that's the ultimate possibility. possibility here.
+Okay, well-
+
+[02:04:28] Richard C. Hoagland:  
+That is the- That's the ultimate possibility here.
+
+[02:04:29] Caller 5:  
+Somebody certainly didn't murder this young man.
 
 [02:04:30] Art Bell:  
 Hold it, folks, one at a time. Caller,

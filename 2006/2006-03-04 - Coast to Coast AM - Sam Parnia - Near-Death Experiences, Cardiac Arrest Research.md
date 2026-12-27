@@ -71,31 +71,43 @@ You know, my brother, my brother saw. I'm guessing 30 years ago. He told me abou
 Yes.
 
 [00:17:02] Caller 1 (Mike):  
-And it's my brother.
+And it's my brother, so-
 
 [00:17:04] Art Bell:  
-Wait, excuse me. Wait a minute. How long ago?
+Wait, wait, wait, excuse me. Wait a minute. How long ago?
 
 [00:17:07] Caller 1 (Mike):  
 Oh God! I mean, it had to be 30 years ago.
 
 [00:17:09] Art Bell:  
-30 years ago. Twenty-five,
+30 years ago.
 
 [00:17:11] Caller 1 (Mike):  
-Thirty
+Twenty-five, thirty years ago.
 
 [00:17:12] Art Bell:  
-Years. Well, well, yes. I don't think that 30 years ago he saw any U.S. government stealth triangular object, my friend. That no way, no way. I don't know. Well, I think I do. If we have such a craft, it's only in very recent years. Now, there's no absolutely no way that I can deny the possibility that it is a secret U.S. aircraft of some sort. Of course, it could be. But it silently flew above my head. It certainly didn't look like any lighter-than-aircraft to me, not at all. And when I say silent, and I've repeated this several times, my wife and I could hear the crickets. You know, a quarter of a mile away. We're out here in the middle of the desert, not all that far from Area 51, and this thing just silently traversed directly above us. And then we stood and watched it disappear toward a west-northwesterly direction, which would be indeed Area 51. Wildcard line, you're on the air. Hi.
+Well, well, yes. I don't think that 30 years ago he saw any U.S. government stealth triangular object, my friend. That no way, no way. I don't know. Well, I think I do. If we have such a craft, it's only in very recent years. Now, there's no absolutely no way that I can deny the possibility that it is a secret U.S. aircraft of some sort. Of course, it could be. But it silently flew above my head. It certainly didn't look like any lighter-than-aircraft to me, not at all. And when I say silent, and I've repeated this several times, my wife and I could hear the crickets. You know, a quarter of a mile away. We're out here in the middle of the desert, not all that far from Area 51, and this thing just silently traversed directly above us. And then we stood and watched it disappear toward a west-northwesterly direction, which would be indeed Area 51. Wildcard line, you're on the air. Hi.
 
 [00:18:27] Caller 2:  
-Good evening, Art. Good evening. From LV.
+Good evening, Art.
+
+[00:18:28] Art Bell:  
+Good evening.
+
+[00:18:29] Caller 2:  
+From LV.
 
 [00:18:31] Art Bell:  
 Yes, sir.
 
 [00:18:31] Caller 2:  
-So, on subject with tonight's guest, the way I see it, there's like there's four ways that the NDE has been like documented. You know, a few of which are self-induced, which would be like you know the meditative state, the drug induced state. Yes. Then then you get down to like the Mayo Mayo Clinic where they've like drained the blood out of everybody to do like the brain surgery and whatnot.
+So, on subject with tonight's guest, the way I see it, there's like there's four ways that the NDE has been like documented. You know, a few of which are self-induced, which would be like you know the meditative state, the drug induced state.
+
+[00:18:48] Art Bell:  
+Yes.
+
+[00:18:49] Caller 2:  
+Then you get down to like the Mayo Mayo Clinic where they've like drained the blood out of everybody to do like the brain surgery and whatnot.
 
 [00:18:57] Art Bell:  
 Right. Right.
