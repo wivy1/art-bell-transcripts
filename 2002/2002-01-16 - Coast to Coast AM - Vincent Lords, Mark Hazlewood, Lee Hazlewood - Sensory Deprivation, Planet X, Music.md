@@ -1829,16 +1829,28 @@ Well, even with reincarnation, if two-thirds of us are suddenly gone, it's going
 Well, I don't know anything about that. I mean, there may be other planets, other existences, other types of you know entities to reincarnate, and I don't know. I mean, this is all speculation.
 
 [02:06:59] Art Bell:  
-That's right. I mean, if you think it's bad, fine. Now, all right, east of the Rockies, you're on the air with Mark Hazlewood. Hello.
+That's right. I mean, if you think it's bad flying now.
+
+[02:07:00] Mark Hazlewood:  
+And this is philosophy.
+
+[02:07:02] Art Bell:  
+All right, east of the Rockies, you're on the air with Mark Hazlewood. Hello.
 
 [02:07:06] Caller 8 (Mark):  
-Hey, Art. Hey, Mark. Hey. This is Mark in Olathe, Kansas. I'm listening on 710 Talk AM in Kansas City.
+Hey, Art. Hey, Mark.
+
+[02:07:07] Mark Hazlewood:  
+Hey.
+
+[02:07:08] Caller 8 (Mark):  
+This is Mark in Olathe, Kansas. I'm listening on 710 Talk AM in Kansas City.
 
 [02:07:13] Art Bell:  
 Yes, sir.
 
 [02:07:15] Caller 8 (Mark):  
-I it was interesting that that other guy mentioned Velikovsky because that's why I called too. I was reading Earth in Upheaval several years ago, and he talked about the Earth and what would provide the energy for the Earth to actually flip over on its axis? And he conceded that the Earth in itself doesn't have enough energy to just flip, you know.
+I- it was interesting that that other guy mentioned Velikovsky because that's why I called too. I was reading Earth in Upheaval several years ago, and he talked about the Earth and what would provide the energy for the Earth to actually flip over on its axis? And he conceded that the Earth in itself doesn't have enough energy to just flip, you know.
 
 [02:07:41] Art Bell:  
 Right. Right.

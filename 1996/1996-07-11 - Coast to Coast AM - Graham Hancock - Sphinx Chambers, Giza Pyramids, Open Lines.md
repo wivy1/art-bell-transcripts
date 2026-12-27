@@ -131,10 +131,10 @@ Yes.
 And they have the resources to go there and do as you have suggested.
 
 [00:17:19] Graham Hancock:  
-That's right, Graham.
+That's right.
 
 [00:17:21] Art Bell:  
-What do you think's inside the chamber of the Sphinx?
+Graham, what do you think's inside the chamber of the Sphinx?
 
 [00:17:25] Graham Hancock:  
 Well, curiously enough, and I can only report this anecdotally without being able to tell you that it is definitely fact. We've had a leak of information from one of the people involved in the team working at the Sphinx, and that leak of information. And I repeat, I cannot confirm that this is definitely the case, but it is interesting because it's from one of the people who has been working at the Sphinx with this team in the last couple of months, using ground-penetrating radar and seismic equipment. And that leak of information says that they have found nine underground chambers, and that metallic objects have been identified in all of those nine chambers.

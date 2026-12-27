@@ -368,7 +368,7 @@ Well, it may be. Now, are are you know fingerprints can be wiped off. Ah, so it 
 St. Paul, Minneapolis.
 
 [00:44:01] Ross Mitchell (recording):  
-Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:44:27] Art Bell:  
 That is who we are. My guest is Richard C. Hoagland. Coming up shortly, Lindsey Tackett. Lindsey is in Cleveland, and he's one of the only people we know of who actually got to speak to Mr. Rosenthal today.
@@ -377,7 +377,7 @@ That is who we are. My guest is Richard C. Hoagland. Coming up shortly, Lindsey 
 So it should be quite revealing. In a moment, I'm going to let Richard actually read the Rosenthal article for you, because I know that a lot of you have not yet read it. It's on my website and in just about every newspaper across America. And so we'll get to all of that here in a moment, and I think you'll understand why I'm considering this to be important, and again, not because a shot has been taken at me. Really, it wasn't even in that article, or because some shots were taken at Richard C. Hoagland, but because we've got freedom of the press, and apparently we've got a lot more. We've got a press with an agenda, and if that is true, then that's big, important news. Somebody mentioned mind control last hour, and usually that conjures up visions of helmets and machines sucking out information from your mind and putting information in. Well, that's not the kind of mind control we're talking about. If your information sources are not accurate, or if they have an agenda, then they are, in effect, controlling your mind, aren't they? So it's a very, very serious topic that goes far beyond my hide, Richards' hide, anybody's hide. It's accuracy. It's whether or not we're getting real information, and if we're not, that's very serious.
 
 [00:46:14] Art Bell:  
-All right, now Angstrom Science Award winner, advisor to NASA, and of course Walter Cronkite at one time. Here is the main subject of the article by Mr. Rosenthal that virtually appeared in every paper in the country. Richard Richard, would you do me a grand favor, Richard? I read the AP article to the audience early on in the show yesterday, so a lot of people would not have heard it. I presume you have it handy.
+All right, now Angstrom Science Award winner, advisor to NASA, and of course Walter Cronkite at one time. Here is the main subject of the article by Mr. Rosenthal that virtually appeared in every paper in the country. Richard C. Hoagland. Richard, would you do me a grand favor, Richard? I read the AP article to the audience early on in the show yesterday, so a lot of people would not have heard it. I presume you have it handy.
 
 [00:46:44] Richard C. Hoagland:  
 I have it in front of me. Yes.
@@ -1845,10 +1845,22 @@ I actually, while we've been in break, I've had a chance to look at the CNN stor
 Correct.
 
 [02:28:18] Richard C. Hoagland:  
-They claim that he used a key, took it out of the ignition, had it with him as he ran down the alley to get into his getaway car, and then threw the key away. that on none of these pieces of evidence, none, not just one out of three or one out of five, but on none of them, have the independent FBI investigators, of which there were a legion, an army of independent, you know, guys looking at this evidence, have they come up with these fingerprints? Now this again boggles the statistics and raises in my mind a pretty important question, and I'm going to put I'm going to hit it right on the head: is McVeigh the designated fall guy to hide a much deeper problem that people did not want us to explore? It's always bothered me that a guy who has just committed the most heinous crime in American history has away men, women, children in a daycare center. Drive 75 miles up a road in a car without a license plate. Which, by the way, when they walk foot by foot back to Oklahoma City, they have never found that license plate. It literally doesn't exist. And he's found in a car by a state trooper, all by his lonesome on a freeway. They don't call them freeways; they call them toll roads or something up there. He has a gun, a loaded gun. He's just committed a heinous crime of mass murder. There's no one around. If he shoots the trooper, he gets away. He meekly goes to the police station over a license
+They claim that he used a key, took it out of the ignition, had it with him as he ran down the alley to get into his getaway car, and then threw the key away. that on none of these pieces of evidence, none, not just one out of three or one out of five, but on none of them, have the independent FBI investigators, of which there were a legion, an army of independent, you know, guys looking at this evidence, have they come up with these fingerprints? Now this again boggles the statistics and raises in my mind a pretty important question, and I'm going to put I'm going to hit it right on the head: is McVeigh the designated fall guy to hide a much deeper problem that people did not want us to explore? It's always bothered me that a guy who has just committed the most heinous crime in American history has away men, women, children in a daycare center. Drive 75 miles up a road in a car without a license plate. Which, by the way, when they walk foot by foot back to Oklahoma City, they have never found that license plate. It literally doesn't exist. And he's found in a car by a state trooper, all by his lonesome on a freeway. They don't call them freeways; they call them toll roads or something up there. He has a gun, a loaded gun. He's just committed a heinous crime of mass murder. There's no one around. If he shoots the trooper, he gets away. He meekly goes to the police station over a license problem.
 
 [02:30:01] Art Bell:  
-That's a point well made. I it's point. You know, it's I I know. Like with Heaven's Gate,
+That's a point well made. I- it's point-
+
+[02:30:03] Richard C. Hoagland:  
+In other words-
+
+[02:30:03] Art Bell:  
+I, I know.
+
+[02:30:04] Richard C. Hoagland:  
+Like with Heaven's Gate,
+
+[02:30:04] Art Bell:  
+I know.
 
 [02:30:05] Richard C. Hoagland:  
 I'm asking questions.

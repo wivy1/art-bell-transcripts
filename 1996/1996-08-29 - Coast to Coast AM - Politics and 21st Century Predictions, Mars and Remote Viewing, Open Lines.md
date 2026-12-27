@@ -1596,19 +1596,49 @@ I'm going to tell you why because people nowadays love scandal. They love to rea
 In other words, they're afraid that if Bob Dole gets in there, there will be no scandal. It'll be a quiet, boring four years. But if we reelect Clinton, there will be constant sex scandals and who knows what all over the next four years. And the press loves it. Well, you know, you're really right. And yesterday's press coverage proves it because it's like even the press was bored with the convention until yesterday. And man, when this scandal broke, they all lit their faces lit up. It's like we've got something finally. Man, this is going to be fun. And they got every Democrat operative they could in there and beat them over the head with it and watched what happened just for the fun of it. It's like blood sport.
 
 [01:46:34] Caller 32 (Scott):  
-That's it exactly. And Clinton, you know, another thing about him too. He's like a used car salesman. You put a Herb Tarlie suit on him, he'll sell you the Hugo, but the Hugo won't make it over the bridge.
+That's it exactly. And Clinton, you know, another thing about him too. He's like a used car salesman. You put a Herb Tarlie suit on him, he'll sell you the Yugo, but the Yugo won't make it over the bridge.
 
 [01:46:46] Art Bell:  
-I yeah, a bridge too far for a Hugo. All right, thank you very much for the call. Have a good morning. Maybe he's got something there. Maybe Americans, even more than the Brits, love their scandals. Yes, sir. If you want another scandal-ridden four years, vote for Bill Clinton. First-time caller line, you're on the air. Hi.
+I-
+
+[01:46:46] Caller 32 (Scott):  
+Will tell you that.
+
+[01:46:47] Art Bell:  
+Yeah, a bridge too far for a Yugo.
+
+[01:46:49] Caller 32 (Scott):  
+Yeah.
+
+[01:46:49] Art Bell:  
+All right, thank you very much for the call. Have a good morning. Maybe he's got something there. Maybe Americans, even more than the Brits, love their scandals. Yes, sir. If you want another scandal-ridden four years, vote for Bill Clinton. First-time caller line, you're on the air. Hi.
 
 [01:47:11] Caller 33 (Mark):  
-Hi, Art Bell.
+Hi, Art Bell?
 
 [01:47:12] Art Bell:  
 Yes, sir.
 
 [01:47:12] Caller 33 (Mark):  
-This Mark from San Antonio. Hi, Mark. I just wanted to paint a little picture for you here. Okay. Okay, you're talking about President Clinton eminently getting elected, and we're actually surviving that.
+This Mark from San Antonio.
+
+[01:47:15] Art Bell:  
+Hi, Mark.
+
+[01:47:16] Caller 33 (Mark):  
+I just wanted to paint a little picture for you here.
+
+[01:47:18] Art Bell:  
+Okay.
+
+[01:47:18] Caller 33 (Mark):  
+Okay, you're talking about President Clinton eminently getting elected, and-
+
+[01:47:24] Art Bell:  
+Yeah.
+
+[01:47:24] Caller 33 (Mark):  
+And we're actually surviving that.
 
 [01:47:26] Art Bell:  
 Yeah, we will.
@@ -3027,7 +3057,7 @@ There you go.
 I love you, Art. Great show.
 
 [02:57:53] Art Bell:  
-Thanks for the call. While he's gone, y'all, I forgot to mention that to you. So, Doug, on this thing, both in St. Petersburg and Moscow, when we land, it's like there's no assigned landing. The control tower doesn't say you will go to spot so and so. They just keep going around, wandering aimlessly around through what seemed like endless rows of Aeroflot aircraft until they can find a place to park. It's like we spent a good 20 minutes just circling up and down these rows of aircraft, looking for a blank spot. It's crazy. Wildcard line, you're on the air. Hi.
+Thanks for the call. Well, he's gone. Yeah, I forgot to mention that to you. It's the doggonest thing. Both in St. Petersburg and Moscow, when we land, it's like there's no assigned landing. The control tower doesn't say you will go to spot so and so. They just keep going around, wandering aimlessly around through what seemed like endless rows of Aeroflot aircraft until they can find a place to park. It's like we spent a good 20 minutes just circling up and down these rows of aircraft, looking for a blank spot. It's crazy. Wildcard line, you're on the air. Hi.
 
 [02:58:35] Caller 54 (Mark):  
 Hi, Art.
@@ -3036,10 +3066,16 @@ Hi, Art.
 Yes, sir.
 
 [02:58:37] Caller 54 (Mark):  
-Yeah, Mark in San Diego. Yes, Mark.
+Yeah, Mark in San Diego.
 
 [02:58:40] Art Bell:  
-KFMB. KFMB. San Diego.
+Yes, Mark. KFMB.
+
+[02:58:41] Caller 54 (Mark):  
+And-
+
+[02:58:41] Art Bell:  
+KFMB, San Diego.
 
 [02:58:43] Caller 54 (Mark):  
 Absolutely. Listen to it a lot. And Richard Hoagland was on Stacy Taylor this afternoon for about a half an hour.
