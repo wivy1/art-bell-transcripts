@@ -335,7 +335,7 @@ Velcro.
 All right.
 
 [00:48:58] Gene Meyers:  
-Actually, though, there has been quite a bit of thought given to what you would do up there. There's a an architectural design firm based in Newport Beach in California and also over in Hawaii that specializes in designing hotels or exotic locations and cruise ship interiors. And they learned about this about a year ago, and they've sort of become part of the Space Islands project. They've started putting together sample brochures of what exactly the people would do aboard a station like this for entertainment.
+Actually, though, there has been quite a bit of thought given to what you would do up there. There's a an architectural design firm based in Newport Beach in California and also over in Hawaii that specializes in designing hotels or exotic locations and cruise ship interiors. And they learned about this about a year ago, and they've sort of become part of the Space Islands Project. They've started putting together sample brochures of what exactly the people would do aboard a station like this for entertainment.
 
 [00:49:32] Art Bell:  
 All right, that's what I was getting to. So, what would it come to? I mean, how would you advertise it?

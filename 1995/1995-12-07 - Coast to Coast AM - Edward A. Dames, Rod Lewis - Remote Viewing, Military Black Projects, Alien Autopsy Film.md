@@ -429,7 +429,7 @@ That was not my job to crunch numbers.
 No.
 
 [00:49:26] Edward A. Dames:  
-There were two aspects of this program; it's important to distinguish that two parallel programs. One was a research side of the house that was out in the open. That's the kind of thing that was being discussed by the by Keith Harary, and Dale Graf, and, uh,
+There were two aspects of this program; it's important to distinguish that two parallel programs. One was a research side of the house that was out in the open. That's the kind of thing that was being discussed by the by Keith Harary, and Dale Graff, and, uh,
 
 [00:49:43] Art Bell:  
 Yes.

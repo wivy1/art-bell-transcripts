@@ -341,7 +341,7 @@ Yes. Basically we've had three UFO sightings in the daytime, and I wanted to qua
 Right.
 
 [00:28:17] Vicki Lyons:  
-But it started on the last Wednesday when I was driving to my partner's house to do some project awareness business, and I was not supposed to leave my house until 4:15, and I don't know why I changed my plans. Circumstances were very unusual, but I suddenly decided I just had to leave earlier. So I left my house at 3:30, and I was driving down I-10 heading west. And the sky was completely clear and brilliantly blue, not a cloud anywhere. And all of a sudden, I noticed through my windshield to the southwest a perfectly round silver ball. It was so silver that it looked like a sterling silver marble hanging in the sky.
+But it started on the last Wednesday when I was driving to my partner's house to do some Project Awareness business, and I was not supposed to leave my house until 4:15, and I don't know why I changed my plans. Circumstances were very unusual, but I suddenly decided I just had to leave earlier. So I left my house at 3:30, and I was driving down I-10 heading west. And the sky was completely clear and brilliantly blue, not a cloud anywhere. And all of a sudden, I noticed through my windshield to the southwest a perfectly round silver ball. It was so silver that it looked like a sterling silver marble hanging in the sky.
 
 [00:28:55] Art Bell:  
 And

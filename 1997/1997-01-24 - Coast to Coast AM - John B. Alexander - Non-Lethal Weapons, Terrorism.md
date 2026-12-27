@@ -2142,7 +2142,7 @@ The order section, when I have it, I do. You ready?
 Yeah.
 
 [03:15:44] Art Bell:  
-It's Stephen L. Gibbs, G-I-B-B-S, R-R-1, which probably stands for Rural Route 1, Box 79, Clearwater, Nebraska. ZIP code looks like 68726.
+It's Steven L. Gibbs, G-I-B-B-S, R-R-1, which probably stands for Rural Route 1, Box 79, Clearwater, Nebraska. ZIP code looks like 68726.
 
 [03:16:05] Caller 23 (Sandy):  
 Cool.

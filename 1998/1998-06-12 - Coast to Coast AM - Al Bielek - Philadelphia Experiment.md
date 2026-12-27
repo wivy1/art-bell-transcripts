@@ -2357,7 +2357,7 @@ Yep. And that object was then reported from Vancouver, Washington, by a couple w
 Yo, wow!
 
 [02:27:43] Peter Davenport:  
-And overtake his aircraft. He, I talked to him. He was quick to admit that neither he nor his first officer saw anything-not a thing. All of this was from radar. All of this was a radar sighting. This is one of two radar sighting cases that were reported to the UFO reporting center during the month of April. We got another case. This was on the 7th of April, I believe.
+And overtake his aircraft. He, I talked to him. He was quick to admit that neither he nor his first officer saw anything-not a thing. All of this was from radar. All of this was a radar sighting. This is one of two radar sighting cases that were reported to the UFO Reporting Center during the month of April. We got another case. This was on the 7th of April, I believe.
 
 [02:28:11] Art Bell:  
 It's very hard, isn't it, to get these guys to talk on publicly? The radar people.

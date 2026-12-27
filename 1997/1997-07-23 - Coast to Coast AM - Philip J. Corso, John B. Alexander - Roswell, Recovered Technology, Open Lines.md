@@ -107,7 +107,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Good morning. Well, that was a bit of phone shuffling we went through. The hotel where the Colonel is sent a maintenance man up, and we finally, I think, have everything straightened away. My guests are Doctor John Alexander and Colonel Philip J. Corso. And the story that is about to unfold, if you listen carefully, will for many of you remove all doubt of what has happened with regard to our technology, whether we've been visited by alien life, all of that wrapped up into what you're about to hear. So hang in there. Back now to, respectively, Doctor John Alexander in Las Vegas and Colonel Philip Corso. Gentlemen, you're both back on the air again. And Colonel, the comment was made that you got your boss fired.
 
 [00:19:06] Philip J. Corso:  
-Well, possibly I caused it. I was a trained intelligence officer by the British, and we had at the White House what we called national intelligence estimates. All were top secret. They were basis for U.S. policy. CIA made them up, and they were supposed to be compiled from hard intelligence.
+Well, possibly I caused it. I was a trained intelligence officer by the British, and we had at the White House what we called National Intelligence Estimates. All were top secret. They were basis for U.S. policy. CIA made them up, and they were supposed to be compiled from hard intelligence.
 
 [00:19:28] Art Bell:  
 This Colonel is the kind of thing that today you would see somebody walk in and put on the president's desk in the morning. That sort of report.
