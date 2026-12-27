@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Thing is actually pretty cool.
 
 [00:15:15] Art Bell:  
-That's it. You listen very closely. Some of the words are pretty cool. It shouldn't be snowing in the middle of summer. You got to listen very close. Anyway, that's Sean Hogan in Conspiracy Radio, all about this program, and I thought not bad at all. Congratulations, Sean. And everybody's going to say, "Oh, where can I get it?" Well, on his album, I guess. Now we're going to have after the break at the top of the hour. Ed Dames is going to be here, the much hated, much loved, but always listened to. Major Ed Dames, Doctor Doom, otherwise known as Doctor Doom. Clearly, one of his predictions has now come true. Well, more than one. The article is entitled "The Day the Sun Nearly Shut Down Earth." Comes from London, the News and Cities section. A wave of massive explosions, which erupted from the sun's surface. You may recall it. Actually, came close to shutting our butts down. The solar flare last November. Remember that one? I was jumping up and down about it. The monster that they couldn't even measure. Well, now turns out you may know it was actually twice as big as the previous recorded biggest. So violent that satellite detectors couldn't figure out how big it was because it all went off scale, totally, totally off scale. Now turns out it might have been as big as an X-48, with the actually with the equivalent of 5,000 suns all at once. We had an aurora, but it was aimed away from Earth. A shot, you might call it over the bow. I mean, clearly this is one of Ed's predictions, and clearly this is a shot across the bow. A shot across bow, of course, doesn't actually hit the ship. It's intended as a warning. Ed Dames said there would be a shot across the bow by the sun. Clearly, this qualifies. In fact, let's see. What does it say? An accompanying aura was, in fact, seen. Aurora seen in the skies over southern England at the time. One scientist described the power of the flare as being greater than quote every nuclear warhead being detonated at once end quote. So if that's not a shot across the bow, then I don't know what it is. And the answer is it is a shot across the bow. And then on to another one of Ed's predictions with regard, I believe, to the first nuclear weapon that's going to be used in anger. Well, guess what? Was in all the headlines. I got it from Matt Drudge. The headline is: North Korea says standoff with U.S. at brink of nuclear war. End quote. North Korea said Friday the standoff over its atomic ambitions was on the brink of nuclear war as U.S. Vice President Dick Cheney headed to the region for talks with key Asian allies. The Stalinist state's official news agency accused Washington of driving the military situation on the Korean Peninsula to the brink of nuclear war with plans for a preemptive strike on North Korea. Whew! Now the North Koreans are famous, of course, for blustering around hither and yon. Very, very famous for that. And they, you know, they frequently say things like this. But I'll tell you something. When you consider what we did to and are doing to Iraq, and our major motive for doing so, of course, was their possible weapons of mass destruction. So if that really was the motivation, then we obviously had much more motivation to attack Korea, didn't we? Because Korea has nuclear weapons. Korea has lots and lots of nuclear weapons. Well, I guess I should qualify that. Not like Russia, but how many do you need? And were one to go off, they also, by the way, have the means to deliver it possibly to as far as the U.S. West Coast. And would they do something like that? Yes, they're crazy. The North Korean regime is clearly crazy, and I mean crazy in the truest sense of crazy. They are whacked out. They're whack jobs, and they may be fully capable of suicidal moves. Of course, if we were to be, you know, if a nuclear weapon went off on the West Coast somewhere, we would obliterate the, you know, the nation of North Korea would cease to exist, and I can't imagine they would doubt for one second, but that we would literally obliterate their country. Anyway, my point is that with regard to two predictions Ed has made, one has already happened. That X-48, no question about what it was. It was a shot across the bow. And with respect to North Korea, well, there's not very much question about that one either, because when you look at a headline like this, you know that something awful can't be far away. This bumper music was done by Jim Watkins to celebrate the Great Dean Scream. Listen carefully.
+That's it. You listen very closely. Some of the words are pretty cool. It shouldn't be snowing in the middle of summer. You got to listen very close. Anyway, that's Sean Hogan in Conspiracy Radio, all about this program, and I thought not bad at all. Congratulations, Sean. And everybody's going to say, "Oh, where can I get it?" Well, on his album, I guess. Now we're going to have after the break at the top of the hour. Ed Dames is going to be here, the much hated, much loved, but always listened to. Major Ed Dames, Doctor Doom, otherwise known as Doctor Doom. Clearly, one of his predictions has now come true. Well, more than one. The article is entitled "The Day the Sun Nearly Shut Down Earth." Comes from London, the News and Cities section. A wave of massive explosions, which erupted from the sun's surface. You may recall it. Actually, came close to shutting our butts down. The solar flare last November. Remember that one? I was jumping up and down about it. The monster that they couldn't even measure. Well, now turns out you may know it was actually twice as big as the previous recorded biggest. So violent that satellite detectors couldn't figure out how big it was because it all went off scale, totally, totally off scale. Now turns out it might have been as big as an X-48, with the actually with the equivalent of 5,000 suns all at once. We had an aurora, but it was aimed away from Earth. A shot, you might call it over the bow. I mean, clearly this is one of Ed's predictions, and clearly this is a shot across the bow. A shot across bow, of course, doesn't actually hit the ship. It's intended as a warning. Ed Dames said there would be a shot across the bow by the sun. Clearly, this qualifies. In fact, let's see. What does it say? An accompanying aura was, in fact, seen. Aurora seen in the skies over southern England at the time. One scientist described the power of the flare as being greater than, quote, "every nuclear warhead being detonated at once," end quote. So if that's not a shot across the bow, then I don't know what it is. And the answer is it is a shot across the bow. And then on to another one of Ed's predictions with regard, I believe, to the first nuclear weapon that's going to be used in anger. Well, guess what? Was in all the headlines. I got it from Matt Drudge. The headline is: "North Korea says standoff with U.S. at, quote, 'brink of nuclear war.'" End quote. North Korea said Friday the standoff over its atomic ambitions was on the brink of nuclear war as U.S. Vice President Dick Cheney headed to the region for talks with key Asian allies. The Stalinist state's official news agency accused Washington of driving the military situation on the Korean Peninsula to the brink of nuclear war with plans for a preemptive strike on North Korea. Whew! Now the North Koreans are famous, of course, for blustering around hither and yon. Very, very famous for that. And they, you know, they frequently say things like this. But I'll tell you something. When you consider what we did to and are doing to Iraq, and our major motive for doing so, of course, was their possible weapons of mass destruction. So if that really was the motivation, then we obviously had much more motivation to attack Korea, didn't we? Because Korea has nuclear weapons. Korea has lots and lots of nuclear weapons. Well, I guess I should qualify that. Not like Russia, but how many do you need? And were one to go off, they also, by the way, have the means to deliver it possibly to as far as the U.S. West Coast. And would they do something like that? Yes, they're crazy. The North Korean regime is clearly crazy, and I mean crazy in the truest sense of crazy. They are whacked out. They're whack jobs, and they may be fully capable of suicidal moves. Of course, if we were to be, you know, if a nuclear weapon went off on the West Coast somewhere, we would obliterate the, you know, the nation of North Korea would cease to exist, and I can't imagine they would doubt for one second, but that we would literally obliterate their country. Anyway, my point is that with regard to two predictions Ed has made, one has already happened. That X-48, no question about what it was. It was a shot across the bow. And with respect to North Korea, well, there's not very much question about that one either, because when you look at a headline like this, you know that something awful can't be far away. This bumper music was done by Jim Watkins to celebrate the Great Dean Scream. Listen carefully.
 
 [00:21:03] Art Bell:  
 That's right, friend of mine. Jim Watkins put this together. Listen carefully. Celebrates it pretty well, huh? Can you hear my I like this bumper music? Yeah, you probably can. I want you to listen to the phone numbers coming up very carefully because we're about to do open lines, and the numbers are a little different here on the weekend. So, listen carefully.
@@ -2036,16 +2036,34 @@ Yes, perhaps so. Do you find the level of interest in remote viewing among Canad
 In Western Canada only.
 
 [02:44:07] Art Bell:  
-Interesting. That is interesting. International line, you're on the air with Ed Dames. Hello.
+Interesting. That is interesting. International line, you're on the air with Major Ed Dames. Hello.
 
 [02:44:12] Caller 19:  
-Hi. Hi. I'm calling from Spain.
+Hi.
+
+[02:44:13] Art Bell:  
+Hi.
+
+[02:44:13] Caller 19:  
+I'm calling from Spain.
 
 [02:44:14] Art Bell:  
-From where? Spain. Spain. Spain.
+From where?
+
+[02:44:15] Caller 19:  
+Spain.
+
+[02:44:16] Art Bell:  
+Spain. Spain.
 
 [02:44:18] Caller 19:  
-Yeah, from Rota, Spain.
+Yeah, from-
+
+[02:44:19] Art Bell:  
+Spain, you're-
+
+[02:44:19] Caller 19:  
+Rota, Spain.
 
 [02:44:20] Art Bell:  
 Rota, Spain.
@@ -2078,13 +2096,25 @@ Well, that's a pretty good question, actually.
 Mhm.
 
 [02:44:42] Art Bell:  
-I asked him about the government. No answer there. I don't think he's looked at individual organizations' reactions. Or have you, Ed? I mean, the military. No, no. That's pretty interesting.
+I asked him about the government. No answer there. I don't think he's looked at individual organizations' reactions. Or have you, Ed? I mean, the-
+
+[02:44:50] Edward A. Dames:  
+No, no, I have not.
+
+[02:44:50] Art Bell:  
+The military. That's pretty interesting.
 
 [02:44:52] Edward A. Dames:  
 No, no, I have not.
 
 [02:44:54] Art Bell:  
-Well, that might be worth looking at because when something occurs on a planetary scale of that magnitude, surely.
+Well-
+
+[02:44:54] Caller 19:  
+Okay.
+
+[02:44:55] Art Bell:  
+That might be worth looking at because when something occurs on a planetary scale of that magnitude, surely.
 
 [02:45:01] Edward A. Dames:  
 Actually, I'll tell you what. One thing I am looking at is the PLA. I'm concerned about the People's Liberation Army because that's one military that I see as a real potential threat to the United States, and before and specifically after a catastrophe.

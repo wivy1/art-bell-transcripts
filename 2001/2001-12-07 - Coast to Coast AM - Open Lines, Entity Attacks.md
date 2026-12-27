@@ -274,7 +274,7 @@ I went out off the footboard of my bed, and I went at least my body length and a
 Holy mackerel! And landed on the floor.
 
 [00:25:04] Caller 2:  
-Oh yeah, I mean, you know, even when I was a kid, I try to rationalize. You know, maybe it was some muscle contraction or something like that. But I mean, I don't know how I could possibly have done something like that at 11 years old. You know, curled myself horizontally over the footboard of my bed and across the room. I just, I mean, I can still feel something. You know, I can still you know think back and remember something grabbing my ankles.
+Oh yeah, I mean, you know, even when I was a kid, I try to rationalize. You know, maybe it was some muscle contraction or something like that. But I mean, I don't know how I could possibly have done something like that at 11 years old. You know, hurled myself horizontally over the footboard of my bed and across the room. I just, I mean, I can still feel something. You know, I can still you know think back and remember something grabbing my ankles.
 
 [00:25:32] Art Bell:  
 Yeah, that's not a sensation that you would mistake for anything else. If something grabs your ankles and throws you across the room, you know what happened to you.
@@ -283,10 +283,13 @@ Yeah, that's not a sensation that you would mistake for anything else. If someth
 And even you know the physical action of just you know flying horizontally that distance.
 
 [00:25:50] Art Bell:  
-That's
+That's- that's-
 
 [00:25:51] Caller 2:  
 Seven or eight feet.
+
+[00:25:52] Art Bell:  
+Disconcerting.
 
 [00:25:52] Caller 2:  
 I don't know how I could have done that myself without something doing it to me.

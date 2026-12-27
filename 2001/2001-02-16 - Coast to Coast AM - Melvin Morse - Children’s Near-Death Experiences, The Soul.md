@@ -248,22 +248,31 @@ All right, all right. Hold on to that story. We're at the bottom of the hour her
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:57] Art Bell:  
-It is, and I just turned on my live webcam. Doesn't happen that frequently, but Keith got me a good one tonight. I was I held up this electromagnet from the time machine that I have to demonstrate it, previous night I was going to leave that image up there for a while at the beginning of the program, and I went and checked my own website, and I said I better check before I do this. I was actually on the air when I did. I went to my webcam, and here is Art Bell sitting there with an alien head. He didn't tell me about that. Anyway, we've got the live webcam back up now. Dr. Melvin Morse will continue the story of the first one, 19 minutes in the water, in a moment. Ah, once again, here is Dr. Melvin Morse. Dr. Morse, welcome back.
+It is, and I just turned on my live webcam. Doesn't happen that frequently, but Keith got me a good one tonight. I was I held up this electromagnet from the time machine that I have to demonstrate it, previous night I was going to leave that image up there for a while at the beginning of the program, and I went and checked my own website, and I said I better check before I do this. I was actually on the air when I did. I went to my webcam, and here is Art Bell sitting there with an alien head. He didn't tell me about that. Anyway, we've got the live webcam back up now. Dr. Melvin Morse will continue the story of the first one, 19 minutes in the water, in a moment.
+
+[00:23:51] Art Bell:  
+Ah, once again, here is Dr. Melvin Morse. Dr. Morse, welcome back.
 
 [00:23:55] Melvin Morse:  
 Well, thank you very much, Art.
 
 [00:23:56] Art Bell:  
-All right, fine. Let's finish up with this first young lady ever. I wanted to hear about that first case, and so she anyway came back to you. You had a nervous little.
+All right, fine. Let's finish up with this first young lady ever. I wanted to hear about that first case, and so she anyway came back to you. You had a nervous little giggle.
 
 [00:24:04] Melvin Morse:  
-Yeah, and the tears and follow up, and she, I got her back in and sort of gently sat with her and just asked some open-ended questions, like, you know, what do you remember about, you know the time that you saw me stick a tube in my nose, and she told me basically blow for blow every detail of her resuscitation.
+Yeah, I happened to see her just in follow-up, and she- I got her back in and sort of gently sat with her and just asked some open-ended questions, like, you know, "What do you remember about, you know, the time that you saw me stick a tube in my nose?"
+
+[00:24:20] Art Bell:  
+Mm.
+
+[00:24:20] Melvin Morse:  
+And she told me basically blow for blow every detail of her resuscitation.
 
 [00:24:27] Art Bell:  
 Every detail.
 
 [00:24:28] Melvin Morse:  
-Oh sure, she little comments that the nurses said, the tall thin doctor said to you, "Thank God you're here." I saw you put a tube in my nose. I saw you take me into a machine that looked like a donut, which was her description of a CAT scanner. Then I saw you on the phone calling some other doctors, saying, "You know, what am I supposed to do now?" You know, she remembered everything, in trivial little things. You know, the you know little comments that nurses made, stuff like that, and that's actually what most intrigued me about her story because at the time, of course, she was profoundly comatose. At a time, you know, the gods that I worshipped at the time were Plum and Posner, who wrote a book called The Diagnosis of Stupor and Coma, and they taught me that coma wipes clean the slate of consciousness, and yet here's a child who clearly was conscious and awake throughout her whole time.
+Oh sure, she little comments that the nurses said, "The tall thin doctor said to you, 'Thank God you're here.' I saw you put a tube in my nose. I saw you take me into a machine that looked like a donut," which was her description of a CAT scanner. "Then I saw you on the phone calling some other doctors, saying, 'You know, what am I supposed to do now?'" You know, she remembered everything, in trivial little things. You know, the you know little comments that nurses made, stuff like that, and that's actually what most intrigued me about her story because at the time, of course, she was profoundly comatose. At a time, you know, the gods that I worshipped at the time were Plum and Posner, who wrote a book called The Diagnosis of Stupor and Coma, and they taught me that coma wipes clean the slate of consciousness, and yet here's a child who clearly was conscious and awake throughout her whole time.
 
 [00:25:24] Art Bell:  
 You keep using the word coma, and I suppose that's appropriate, or else she wouldn't be alive at all. But to me, after 19 minutes underwater, you're profoundly dead.
