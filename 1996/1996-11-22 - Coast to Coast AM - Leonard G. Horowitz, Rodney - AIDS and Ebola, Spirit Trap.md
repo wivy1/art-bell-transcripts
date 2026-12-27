@@ -858,7 +858,7 @@ You got it.
 How can that be?
 
 [01:05:40] Leonard G. Horowitz:  
-Well, most of that increase has been since the 1970s. In 1970s, it started to rise. 1980s, it started to go way up, and then in 90s, it's skyrocketing. Do you know why that's happening? Most plausibly,
+Well, most of that increase has been since the 1970s. In 1970s, it started to rise. 1980s, it started to go way up, and then in '90s, it's skyrocketing. Do you know why that's happening? Most plausibly,
 
 [01:05:53] Art Bell:  
 No, I don't.

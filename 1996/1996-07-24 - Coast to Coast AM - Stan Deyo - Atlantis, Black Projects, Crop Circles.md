@@ -739,7 +739,7 @@ The Townsend Brown effect, the Biefeld-Brown effect.
 That's right. And so I thought I would read you that part of the report, fairly striking from Carnegie, and see if you agreed with that assessment.
 
 [01:03:48] Stan Deyo:  
-Well, the assessment I can't argue with because I haven't had anything to like any testing to do myself. But I will go later after we get off the air. I've got Townsend Brown's lab notes from the time when he was in the Bonson Corporation in Salem, just after the French experiments. And I do remember they were playing with a number of metals in their devices there. And I have the film, the 51-minute 16-millimeter color film from the lab day by day during that period of 1958 to 59, late 59. So I will try to see what I can dig up off the blackboards there and off of the notebooks.
+Well, the assessment I can't argue with because I haven't had anything to like any testing to do myself. But I will go later after we get off the air. I've got Townsend Brown's lab notes from the time when he was in the Bonson Corporation in Salem, just after the French experiments. And I do remember they were playing with a number of metals in their devices there. And I have the film, the 51-minute 16-millimeter color film from the lab day by day during that period of 1958 to '59, late '59. So I will try to see what I can dig up off the blackboards there and off of the notebooks.
 
 [01:04:27] Art Bell:  
 Okay, well this coincides, Stan, with everything we've been hearing from people who know about such things and have been writing to us, they all say what you've got is a diamagnetic material.

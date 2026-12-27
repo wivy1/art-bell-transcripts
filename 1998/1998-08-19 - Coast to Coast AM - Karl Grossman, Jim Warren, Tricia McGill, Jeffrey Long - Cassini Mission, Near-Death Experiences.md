@@ -1379,7 +1379,7 @@ If I think it's safe enough.
 Yes.
 
 [01:47:53] Tricia McGill:  
-And it has been used, by the way, extensively since seventies on. By the way, it's not that new a drug. If I feel that it's safe enough, I will, under controlled situations, do it. And for example, if Dr. Long would be willing to help me in that department and stay there and monitor me, I would do it. Yes,
+And it has been used, by the way, extensively since '70s on. By the way, it's not that new a drug. If I feel that it's safe enough, I will, under controlled situations, do it. And for example, if Dr. Long would be willing to help me in that department and stay there and monitor me, I would do it. Yes,
 
 [01:48:16] Art Bell:  
 You mean to be your control?

@@ -3110,7 +3110,7 @@ About 40 miles north of Pittsburgh.
 All right.
 
 [02:45:05] Caller 33:  
-When I was about six or seven years old, this was like 1962 or 63.
+When I was about six or seven years old, this was like 1962 or '63.
 
 [02:45:11] Art Bell:  
 Right.

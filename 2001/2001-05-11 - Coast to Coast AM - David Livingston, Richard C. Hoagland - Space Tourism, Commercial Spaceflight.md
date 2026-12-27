@@ -518,7 +518,7 @@ I mean, he laughed at it and thought it was totally foolish.
 He could have crushed you right there.
 
 [00:51:12] David Livingston:  
-Right on the spot. And every time I see him, I thank him for that, being that open-minded. And I started going through the list, and most of the professors that were on the list, I did not know because I had completed my studies work probably in the early eighties, eighty two, eighty three.
+Right on the spot. And every time I see him, I thank him for that, being that open-minded. And I started going through the list, and most of the professors that were on the list, I did not know because I had completed my studies work probably in the early '80s, '82, '83.
 
 [00:51:30] Art Bell:  
 So you called these professors. What was the typical response?

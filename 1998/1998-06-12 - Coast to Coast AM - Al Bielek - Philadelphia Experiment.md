@@ -1406,7 +1406,7 @@ Yeah. The only thing I was, and I wanted to ask Mr. Bielek, and maybe someone at
 Okay.
 
 [01:37:59] Caller 9 (Eric):  
-Carl Allen, also known as Carlos Allende, was a curious figure. This story is detailed in Jacques Vallee's Revelations. Morris K. Jessup was an astronomer who wrote a book on flying saucers back in the early 50s, and 50s, and about a couple years later, this strange marked-up copy of his book was sent to him.
+Carl Allen, also known as Carlos Allende, was a curious figure. This story is detailed in Jacques Vallee's Revelations. Morris K. Jessup was an astronomer who wrote a book on flying saucers back in the early '50s, and '50s, and about a couple years later, this strange marked-up copy of his book was sent to him.
 
 [01:38:22] Art Bell:  
 A marked-up copy?

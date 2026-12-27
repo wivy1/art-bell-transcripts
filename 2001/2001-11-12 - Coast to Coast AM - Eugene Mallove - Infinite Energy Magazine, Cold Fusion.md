@@ -2150,7 +2150,7 @@ Pardon?
 When did this happen, and what was his name?
 
 [03:25:08] Caller 26 (Rick):  
-The late thirties, early forties, as I recall.
+The late '30s, early '40s, as I recall.
 
 [03:25:12] Eugene Mallove:  
 It'd be an interesting thing to get a story on that.

@@ -175,7 +175,7 @@ Oh, I didn't know that.
 Oh yes, you can hear it right there. At any rate, so you were an astronaut, eh?
 
 [00:14:39] Dr. Brian O'Leary:  
-Yeah, that's not really. That's certainly an impressive credential. I was in the astronaut program in 1967 and 68, and that was just of course that was during the Apollo program, and I was appointed to go to Mars. I had just completed my PhD work at Berkeley about Mars, and I was selected as an astronaut to go to Mars, and then cut it out from the program, and when that happened, I
+Yeah, that's not really. That's certainly an impressive credential. I was in the astronaut program in 1967 and '68, and that was just of course that was during the Apollo program, and I was appointed to go to Mars. I had just completed my PhD work at Berkeley about Mars, and I was selected as an astronaut to go to Mars, and then cut it out from the program, and when that happened, I
 
 [00:15:02] Art Bell:  
 Yeah. Before you sort of disavow that, though. Well, you know what I'm interested.

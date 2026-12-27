@@ -2046,7 +2046,7 @@ Art.
 Yes.
 
 [01:57:30] Caller 7:  
-Mr. Steiger, you I think back in the 60s you wrote a book called *Flying Saucers Are Hostile*.
+Mr. Steiger, you I think back in the '60s you wrote a book called *Flying Saucers Are Hostile*.
 
 [01:57:37] Brad Steiger:  
 Yeah. Yeah. That's way back.

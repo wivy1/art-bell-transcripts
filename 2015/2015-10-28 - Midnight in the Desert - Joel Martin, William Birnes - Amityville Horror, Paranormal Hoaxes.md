@@ -458,7 +458,7 @@ Yes, you do. Yes, you do. Okay. That's exactly right. And what he needed to do w
 Oh,
 
 [00:37:39] Joel Martin:  
-You know to do that to go on to NBC, CBS, ABC, whatever they were in the mid seventies. But what happens mid and late seventies? They didn't want to touch it. They thought legally it was too hot to touch.
+You know to do that to go on to NBC, CBS, ABC, whatever they were in the mid '70s. But what happens mid and late '70s? They didn't want to touch it. They thought legally it was too hot to touch.
 
 [00:37:53] Art Bell:  
 It probably was. I probably wouldn't have touched it at that point either. Somebody's going to sue somebody for sure.

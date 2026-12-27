@@ -1205,7 +1205,7 @@ Oh, Manson, okay. What happened? I was doing, I was flown to Chappaquiddick by p
 Oh, really?
 
 [01:22:57] Joseph DeLouise:  
-Because number one, my prediction about the tragedy around drowning around Ted Kennedy appeared in the National Enquirer. I think it was 1968 or 69.
+Because number one, my prediction about the tragedy around drowning around Ted Kennedy appeared in the National Enquirer. I think it was 1968 or '69.
 
 [01:23:12] Art Bell:  
 Right.

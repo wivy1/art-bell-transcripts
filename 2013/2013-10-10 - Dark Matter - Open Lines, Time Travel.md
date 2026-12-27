@@ -2167,7 +2167,7 @@ Hey. Mega Roswells.
 Thank you.
 
 [02:32:31] Caller 45:  
-Yeah, I've been listening to you since 1996, 97, I guess.
+Yeah, I've been listening to you since 1996, '97, I guess.
 
 [02:32:37] Art Bell:  
 Yes, sir. Are you a time traveler?

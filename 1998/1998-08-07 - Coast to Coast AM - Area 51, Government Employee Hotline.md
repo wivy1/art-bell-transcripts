@@ -583,7 +583,7 @@ And I've been in and out of Edwards and Palmdale since 1967. Mm-hmm. With many o
 Oh, there's a lot that goes on at Edwards.
 
 [00:26:15] Caller 5:  
-Oh yeah, and Palmdale. Well, in 1989 and 90, I worked on that airplane that came out of Palmdale, which they only built 22 of.
+Oh yeah, and Palmdale. Well, in 1989 and '90, I worked on that airplane that came out of Palmdale, which they only built 22 of.
 
 [00:26:24] Art Bell:  
 Really?

@@ -1119,7 +1119,7 @@ Well, frankly, since I wasn't there, I'd have to make an educated guess to say p
 Probably, probably,
 
 [01:13:06] Krsanna Duran:  
-Because you know that the UFOs. You know, Carl Jung, The psychologist did a paper in the fifties called *Flying Saucers: Myth of Things Seen in the Sky*.
+Because you know that the UFOs. You know, Carl Jung, The psychologist did a paper in the '50s called *Flying Saucers: Myth of Things Seen in the Sky*.
 
 [01:13:21] Art Bell:  
 Right,

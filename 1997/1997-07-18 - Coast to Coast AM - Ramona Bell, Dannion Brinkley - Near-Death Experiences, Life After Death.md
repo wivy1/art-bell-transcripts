@@ -905,7 +905,7 @@ Yeah, millions of books. Twenty about. I'm not really sure of exactly, but it's 
 What year did you write that?
 
 [01:48:26] Dannion Brinkley:  
-In 1992 and 93.
+In 1992 and '93.
 
 [01:48:30] Art Bell:  
 Okay.

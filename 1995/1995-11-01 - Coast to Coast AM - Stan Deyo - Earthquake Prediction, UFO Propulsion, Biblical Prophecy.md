@@ -1175,7 +1175,7 @@ Well, what helped the economy get out of the depression?
 What depression? Who's- who's the-
 
 [01:10:33] Caller 13 (Pam):  
-Thirties, 1930s. Was World War II, right?
+'30s, 1930s. Was World War II, right?
 
 [01:10:38] Art Bell:  
 What does that have to do with Bosnia now?

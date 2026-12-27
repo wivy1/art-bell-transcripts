@@ -969,7 +969,7 @@ Today.
 Today, that's right.
 
 [01:10:49] Al Bielek:  
-Back in 1942, 43.
+Back in 1942, '43.
 
 [01:10:52] Art Bell:  
 That was a high frequency.
@@ -1598,7 +1598,7 @@ I'm sorry.
 This was in 1951.
 
 [02:02:05] Al Bielek:  
-No, this was in 1940, late 43, early 44.
+No, this was in 1940, late '43, early '44.
 
 [02:02:08] Art Bell:  
 And at that point, he was going to build a time machine.
@@ -1760,7 +1760,7 @@ Wow, odd.
 [02:14:38] Al Bielek:  
 So in May of '86, I went back out there with a crew from Phoenix, who I talked about this project to, to make a major investigation of the possibility of money's being subverted by private industry into a special government project, and they wanted proof of it, and they went through Montauk. Well, they didn't find what they wanted, but nevertheless, in the process of that visit, my memory started to come back. One afternoon, that I had been involved in this project. Detailed memories, and they kept expanding from that point on. But this was prior to the recall of the Philadelphia Experiment involvement.
 
-As Al Bielek, I was involved in this project very heavily for many years. I don't know how many, but there was leakage of information from a retired, or shall I say, resigned CIA agent to Preston that I was involved from 1953 to 83 because they kept me undercover for 30 years.
+As Al Bielek, I was involved in this project very heavily for many years. I don't know how many, but there was leakage of information from a retired, or shall I say, resigned CIA agent to Preston that I was involved from 1953 to '83 because they kept me undercover for 30 years.
 
 [02:15:30] Art Bell:  
 We'll be back with Al Bielek and your telephone calls about the Philadelphia Experiment.
@@ -2407,7 +2407,7 @@ That's quite true.
 How can the same person exist as two people at the same time?
 
 [02:48:45] Al Bielek:  
-Because I was separated in space as well as in the time period. I actually did live parallel for 20 years from 1927 to 47. One is Ed Cameron and the other is Al Bielek, and I'm sure there was somebody in the government who made sure that the two didn't cross. As I, as Al Bielek, knew nothing about Edward Cameron until 1988, and even though I was in the Navy during the same period, part of the same period as Al Bielek, only 45 and 46, and was in electronics, I knew nothing of the other project that was ongoing until the late 43.
+Because I was separated in space as well as in the time period. I actually did live parallel for 20 years from 1927 to '47. One is Ed Cameron and the other is Al Bielek, and I'm sure there was somebody in the government who made sure that the two didn't cross. As I, as Al Bielek, knew nothing about Edward Cameron until 1988, and even though I was in the Navy during the same period, part of the same period as Al Bielek, only '45 and '46, and was in electronics, I knew nothing of the other project that was ongoing until the late '43.
 
 [02:49:22] Art Bell:  
 So the answer is there was some consecutive time trotting around on Earth, caller.
@@ -2431,7 +2431,7 @@ Mr. Bill,
 Right now, get in.
 
 [02:50:00] Caller 18:  
-Yes. Yeah, I am. To be honest and respectful, I am a skeptic. I'm a reasonable skeptic. I would like to know how. And I did miss the first two hours, so forgive me, but I would like to know how it was possible, in your view, that 40s technology using electromagnetics could cause invisibility, given the structure of matter, where such a thing. How did electromagnetism?
+Yes. Yeah, I am. To be honest and respectful, I am a skeptic. I'm a reasonable skeptic. I would like to know how. And I did miss the first two hours, so forgive me, but I would like to know how it was possible, in your view, that '40s technology using electromagnetics could cause invisibility, given the structure of matter, where such a thing. How did electromagnetism?
 
 [02:50:32] Art Bell:  
 You're absolutely right. You should not have missed the first two hours. We went through the technical explanation, but maybe we can get Al to give you a sort, a short, quick version. All right.
@@ -2638,7 +2638,7 @@ Okay. So far as the Bielek family was concerned, I don't know fully just how it 
 
 Since I was the only child, this means there was a memory in my legal mother's mind of another child who had died, which says I was an adopted replacement, and then everybody concerned was brainwashed and forgetting about it, except before she died, she started to remember. That is probably the way it was done, is all I can say on that.
 
-As Ed Cameron, I was 30, almost 31. I was born in 27, according to the birth certificate, which means I would be 67 at the end of this month. But had I lived as Ed Cameron on through in a linear fashion, today I would be, as Ed Cameron, I would be 77, going into 78, and the two lifetimes in series says I would be someways around 97, if you put them on end to end.
+As Ed Cameron, I was 30, almost 31. I was born in '27, according to the birth certificate, which means I would be 67 at the end of this month. But had I lived as Ed Cameron on through in a linear fashion, today I would be, as Ed Cameron, I would be 77, going into 78, and the two lifetimes in series says I would be someways around 97, if you put them on end to end.
 
 [03:02:16] Art Bell:  
 A matter of fact, how old are you?

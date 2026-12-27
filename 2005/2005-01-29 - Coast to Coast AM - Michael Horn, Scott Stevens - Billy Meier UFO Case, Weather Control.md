@@ -224,7 +224,7 @@ No. What I will have to defer on the exact technology of it. There will be a new
 Okay. Well, I think they said that the strings and things, as you put it, were airbrushed out, is what they said.
 
 [00:33:47] Michael Horn:  
-Meier doesn't have airbrush equipment. This is 1975 to 78. I in Santa Clara, California, in August of last year, I met a man who did work for Kal Korff, this debunker that they are relying on.
+Meier doesn't have airbrush equipment. This is 1975 to '78. I in Santa Clara, California, in August of last year, I met a man who did work for Kal Korff, this debunker that they are relying on.
 
 [00:33:59] Art Bell:  
 Oh, I know Kal well.

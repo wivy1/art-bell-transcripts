@@ -284,7 +284,7 @@ Well, they've twisted around the findings to fit into their beliefs.
 In what manner?
 
 [00:17:21] Gregory Little:  
-Well, I'll tell you. Here in America, for example, current Native American tribes and ancient remains started being examined when mitochondrial DNA analysis emerged in around 1991 and 92. And up to 1996, what they found were four major types here, and they're called ABCD. Mitochondria is labeled by letters A, B, C, D, E, all the way through the alphabet, and then they have different kinds of variations like A sub one and so on.
+Well, I'll tell you. Here in America, for example, current Native American tribes and ancient remains started being examined when mitochondrial DNA analysis emerged in around 1991 and '92. And up to 1996, what they found were four major types here, and they're called ABCD. Mitochondria is labeled by letters A, B, C, D, E, all the way through the alphabet, and then they have different kinds of variations like A sub one and so on.
 
 [00:17:54] Art Bell:  
 All right.

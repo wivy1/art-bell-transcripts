@@ -793,7 +793,7 @@ One of my biggest fears that I have regarding St. Petersburg, the city of Roches
 Well, the same thing other people have done, sir. I was in Las Vegas when the riots occurred there in Los Angeles over Rodney King, and then they occurred very much so in Las Vegas as well. And what you do is try to put the community back together again, and look for calmer, calmer heads.
 
 [00:46:47] Caller 11 (Jeff):  
-Well, I have never seen race relations so low in my life since the mid and latter sixties than there are going on right now, and I see neither candidate addressing that issue.
+Well, I have never seen race relations so low in my life since the mid and latter '60s than there are going on right now, and I see neither candidate addressing that issue.
 
 [00:47:02] Art Bell:  
 Well, that's an absolutely fair comment. You're right about that. Neither candidate is addressing this issue. Thank you. And I, you know, he is correct, And I don't know why race relations are at such a low ab low point right now. I don't know. I really don't know. Why? You tell me. Why? I know that I don't feel it, and maybe that's why I don't understand it. Why should race relations be deteriorating now? Shouldn't they be better? Arguably, after all these years, shouldn't we have sort of reached some new stage of consciousness regarding the way we feel about each other? But apparently not. And race relations are ragged. Why? Wildcard line. You're on the air. Hello.

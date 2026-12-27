@@ -44,7 +44,7 @@ The pictures that we tested by taking them to many different in the late '70s an
 Now, what do you mean by penetrated?
 
 [00:10:08] Jim Dilettoso:  
-Well, you know, we're talking about 1978, 79, 80, and the state of the art of image processing at that time was such that the tools that are commonly available in everyone from Art Bell to facilities today was generally out of reach. We had of ways, as I think back on it, generally I can't believe sometimes that we actually got in some of the places that we did.
+Well, you know, we're talking about 1978, '79, '80, and the state of the art of image processing at that time was such that the tools that are commonly available in everyone from Art Bell to facilities today was generally out of reach. We had of ways, as I think back on it, generally I can't believe sometimes that we actually got in some of the places that we did.
 
 [00:10:41] Art Bell:  
 But all right. Anyway, again, cutting to the chase, you then found them, and the experts found them to be legit. Now you have no evidence of a hoax.

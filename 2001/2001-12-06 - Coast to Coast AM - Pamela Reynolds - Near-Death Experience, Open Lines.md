@@ -3002,7 +3002,7 @@ Good morning, Pam.
 Good morning.
 
 [02:18:37] Caller 14 (Kathy):  
-This is Kathy in Phoenix, Arizona, and I worked in a lowly position at the Barrow Neurological Institute between 1964 and 74.
+This is Kathy in Phoenix, Arizona, and I worked in a lowly position at the Barrow Neurological Institute between 1964 and '74.
 
 [02:18:47] Pamela Reynolds:  
 Hi, Kathy, you're family.

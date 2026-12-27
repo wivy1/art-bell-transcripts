@@ -1022,7 +1022,7 @@ No, the way you win is to take responsibility.
 Huh?
 
 [02:37:57] Peter Gersten:  
-The way you win is to take responsibility and not rely on the government. You know, it's an excuse. You know, we take responsibility. We organize the people. We have strike forces. We have a public relations department. We have whatever it takes, a speaker's bureau, and you go out and you educate the people with the best evidence. We don't have to go back to 1940, 50, 60, 70. What's going on in the UFO phenomena field is going on right now.
+The way you win is to take responsibility and not rely on the government. You know, it's an excuse. You know, we take responsibility. We organize the people. We have strike forces. We have a public relations department. We have whatever it takes, a speaker's bureau, and you go out and you educate the people with the best evidence. We don't have to go back to 1940, '50, '60, '70. What's going on in the UFO phenomena field is going on right now.
 
 [02:38:28] Stephen Bassett:  
 All right.

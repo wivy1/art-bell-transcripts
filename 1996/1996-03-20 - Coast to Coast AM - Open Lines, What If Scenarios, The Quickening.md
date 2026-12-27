@@ -1318,7 +1318,7 @@ I called C-SPAN myself, and you know, they hemmed and hawed a little bit, and th
 Yes.
 
 [01:48:49] Caller 20 (Jeff):  
-The thing is, is that it's it's. I called and talked to you about this some time ago about a video or a movie that was made back in the seventies, it was called "Out of Balance." Maybe one of your listeners might recall that that movie called "Out of Balance." But what I have to contribute the quickening to today is our speeding technology-the technology that has just gone by leaps and bounds. I mean, in one word, technology. Look at what it's done. I mean, my goodness, we would never have, as Richard Hoagland said, we would never have imagined somebody half a world away talking on a cellular phone.
+The thing is, is that it's it's. I called and talked to you about this some time ago about a video or a movie that was made back in the '70s, it was called "Out of Balance." Maybe one of your listeners might recall that that movie called "Out of Balance." But what I have to contribute the quickening to today is our speeding technology-the technology that has just gone by leaps and bounds. I mean, in one word, technology. Look at what it's done. I mean, my goodness, we would never have, as Richard Hoagland said, we would never have imagined somebody half a world away talking on a cellular phone.
 
 [01:49:29] Art Bell:  
 It just blows me away. No, it's true.

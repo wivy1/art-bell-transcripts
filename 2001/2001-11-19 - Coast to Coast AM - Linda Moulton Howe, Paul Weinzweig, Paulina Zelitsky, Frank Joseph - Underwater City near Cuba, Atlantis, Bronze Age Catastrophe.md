@@ -893,7 +893,7 @@ Yes. And in this absolutely important 1997 gathering at Cambridge in England, on
 Because people feel this, Linda. Have you ever listened to Native Americans? They talk about comets. Comets having deep meaning for all of humanity, and a lot of what the Native Americans say would fit right in, piece for piece for piece, with what you're telling me right now.
 
 [01:30:52] Linda Moulton Howe:  
-Yeah, and when our government back in, gosh, I think it was like around 1990, 89, 90, somewhere in there, for the very first time, you started seeing those very first headlines about we need some kind of defense against asteroids.
+Yeah, and when our government back in, gosh, I think it was like around 1990, '89, '90, somewhere in there, for the very first time, you started seeing those very first headlines about we need some kind of defense against asteroids.
 
 [01:31:11] Art Bell:  
 That's right. That's right. That's right. Even the Catholic Church, Linda, has had all sorts of interest in what's going on in deep space and what might be approaching Earth to the degree that they have pushed aside environmental concerns, to get observatories built in places where nobody else could get them built. I mean, pressure-serious pressure-from the Vatican to get this done because they're watching for something.

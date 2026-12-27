@@ -437,7 +437,7 @@ Not threatened. I don't think Walter Haut is the kind of person you threaten. I 
 Understood. Well, when the Air Force had their now infamous-it was dummies that were dropped and tried to, you know, the Mogul and then the whole Mogul business. If that had been the real cover story, certainly at that point he would have felt free to discuss any aspect of Roswell because the Air Force themselves were supposedly going public, saying, "Okay, finally, here is the real. We can finally now tell you the real truth about what happened at Roswell. It was a secret project."
 
 [00:52:00] Tom Carey:  
-That makes perfect sense. It reminds me of one of the pilots from Roswell in 1947, Pappy Henderson, when he was in the you know he was sworn to secrecy. He was in a supermarket in 1980 or 81, somewhere in there, and he saw on one of the tabloids a story about the Roswell incident, and he told his wife Sappho, "Well, I guess I can tell you the story now. I see that the that it's out." Yes. So if Mogul had been the explanation, like you say, I would have thought that you know he would feel that okay, it's okay to talk now.
+That makes perfect sense. It reminds me of one of the pilots from Roswell in 1947, Pappy Henderson, when he was in the you know he was sworn to secrecy. He was in a supermarket in 1980 or '81, somewhere in there, and he saw on one of the tabloids a story about the Roswell incident, and he told his wife Sappho, "Well, I guess I can tell you the story now. I see that the that it's out." Yes. So if Mogul had been the explanation, like you say, I would have thought that you know he would feel that okay, it's okay to talk now.
 
 [00:52:46] Art Bell:  
 Sure,

@@ -1885,7 +1885,7 @@ You know, that's that's are the senators aware of this?
 All right, all right. Hold on a second. That's a good question. All I can tell you is this: I don't know about what Preston's saying, but I can tell you darn well, Area 51 does exist. Billions do go into it, and that's a fact. And so, Preston, what about the money angle in Montauk?
 
 [01:21:13] Preston Nichols:  
-Well, we had an interest from the office of Senator Barry Goldwater, quite a few in the middle 80s, and I was told that they could not trace any congressional appropriations for the Montauk Project. Now, I was handed a list of companies here on Long Island that all either reorganized or out of business today.
+Well, we had an interest from the office of Senator Barry Goldwater, quite a few in the middle '80s, and I was told that they could not trace any congressional appropriations for the Montauk Project. Now, I was handed a list of companies here on Long Island that all either reorganized or out of business today.
 
 [01:21:36] Preston Nichols:  
 The interesting thing to note is right after this happened, about six months to a year later, they started what they call core audits. They said they were looking for the $250 toilet seat. Why would they go ask the worker on the floor what are you working on? The only reason they ask the worker on the floor what are you working on is they're looking for hidden projects. Montauk was a hidden project.

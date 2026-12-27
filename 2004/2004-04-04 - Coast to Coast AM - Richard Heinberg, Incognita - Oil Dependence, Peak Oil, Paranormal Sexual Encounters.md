@@ -590,7 +590,7 @@ Yeah, basically that's true.
 Oh,
 
 [00:59:17] Richard Heinberg:  
-And this happened in the U.S. oil peak happened in 1970, 71, and U.S. production now is about the same level as it was in the 1940s. And since then, country after country has followed suit. So, out of about 44 principal oil producing countries in the world, about 24 of them have experienced similar oil production peaks, and their oil production is headed downward. And there's virtually nothing that can bring it back up to former levels.
+And this happened in the U.S. oil peak happened in 1970, '71, and U.S. production now is about the same level as it was in the 1940s. And since then, country after country has followed suit. So, out of about 44 principal oil producing countries in the world, about 24 of them have experienced similar oil production peaks, and their oil production is headed downward. And there's virtually nothing that can bring it back up to former levels.
 
 [00:59:48] Art Bell:  
 That's something to consider, isn't it? That's sort of sad. We could go back and we could get some oil, but it would, I take it, be nowhere near our needs.

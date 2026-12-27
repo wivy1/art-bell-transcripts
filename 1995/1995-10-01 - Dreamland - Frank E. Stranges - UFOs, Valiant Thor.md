@@ -2402,7 +2402,7 @@ Um Hm.
 Alright.
 
 [02:24:12] Caller 20:  
-Uh, years ago back in the, probably, 60's I was what you call in the dark in my mind and I started reading the Bible and I carried it to such an extent that I, uh, kind of got the true meaning of the Bible. And since that time God has shown me a lot of things.
+Uh, years ago back in the, probably, '60s I was what you call in the dark in my mind and I started reading the Bible and I carried it to such an extent that I, uh, kind of got the true meaning of the Bible. And since that time God has shown me a lot of things.
 
 [02:24:44] Frank E. Stranges:  
 Um hmm.

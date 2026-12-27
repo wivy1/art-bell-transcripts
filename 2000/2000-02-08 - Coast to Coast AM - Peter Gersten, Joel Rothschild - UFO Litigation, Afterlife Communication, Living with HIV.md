@@ -1048,7 +1048,7 @@ And he wrote a book that sort of gives. He's an MD, and he wrote a book about re
 My wife years ago, and I know my audience may have heard this several times from me. She told me something. I always thought, you know, if I had a fatal disease of any kind that was going to be a very painful, prolonged death, then I would seek that out. You know, read Final Exit, go to Mexico, get whatever you need, and check out rather than going through a long, painful death. And my wife told me that. No, no, no. She said, "You're supposed to play out the hand you're dealt." and I don't know if that's true or not. I've given it a lot of thought, and I think now more than not, it's probably true. You're supposed to play out the hand you're dealt because your friend took his own life before he was even ill. You were ill at the time. You're playing out your hand. I don't know. On the other hand, maybe it was his hand to take his life, but it seems an unsatisfactory conclusion.
 
 [01:32:50] Joel Rothschild:  
-Well, I think you all have to you have to go with what you know at the time. I mean, I got the drugs. I had decided that I would do it. You know, up until 1994, 95, I was ready to take my own life to not have to suffer. My feeling now is, after going through these experiences, that those moments of suffering serve some sort of purpose that I can't understand.
+Well, I think you all have to you have to go with what you know at the time. I mean, I got the drugs. I had decided that I would do it. You know, up until 1994, '95, I was ready to take my own life to not have to suffer. My feeling now is, after going through these experiences, that those moments of suffering serve some sort of purpose that I can't understand.
 
 [01:33:16] Art Bell:  
 Yeah,

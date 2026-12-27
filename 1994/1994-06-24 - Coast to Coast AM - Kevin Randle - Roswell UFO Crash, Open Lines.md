@@ -772,7 +772,7 @@ Well, I hope so. I remember seeing the issue, and it fascinated me. And the issu
 I went - as a matter of fact, a few years ago when I was back home, I looked for it, but it had gone, probably been thrown out. But I know when I was a young lad, somewhere between, oh, let's say, 10, 12 years of age, which would have, I guess, put it, what, forty, fifty-six, maybe fifty-six, fifty-eight?
 
 [01:00:35] Kevin Randle:  
-Later fifties. And, yeah, that magazine exists. I know they have it at the University of Iowa Libraries.
+Later '50s. And, yeah, that magazine exists. I know they have it at the University of Iowa Libraries.
 
 I think one of the first things I'm going to do next week is, is go down there and take a look at the issues and see if I can find that. I haven't heard that, and I would think that if something like that had happened prior to this point, somebody would have mentioned it and would have come forward.
 

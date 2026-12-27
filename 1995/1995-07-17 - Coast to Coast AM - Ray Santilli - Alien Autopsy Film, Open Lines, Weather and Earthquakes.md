@@ -2655,10 +2655,10 @@ That's right. So there are many things about the creature that are strange. You 
 Yes,
 
 [02:32:15] Ray Santilli:  
-And it doesn't help, you know, because what's been happening in each instance, every time, you know, we bring in these professionals to look at it, and they'll give their best opinion. They're generally driven mad by some of the UFO community afterwards, and they find themselves having to step backwards from you know what the position they would probably like to take. But you know, I understand that you know it's a heated subject. It is highly controversial, but you know, Kodak have come back to us and they've said that as far as they're concerned, the film is manufactured in 1927, 47, or 67. Unfortunately, they repeated the code cycles every 20 years, but you know that's as close as they can get. And you know we're doing a chemical analysis on one frame to you know to pinpoint the year. But
+And it doesn't help, you know, because what's been happening in each instance, every time, you know, we bring in these professionals to look at it, and they'll give their best opinion. They're generally driven mad by some of the UFO community afterwards, and they find themselves having to step backwards from you know what the position they would probably like to take. But you know, I understand that you know it's a heated subject. It is highly controversial, but you know, Kodak have come back to us and they've said that as far as they're concerned, the film is manufactured in 1927, '47, or '67. Unfortunately, they repeated the code cycles every 20 years, but you know that's as close as they can get. And you know we're doing a chemical analysis on one frame to you know to pinpoint the year. But
 
 [02:32:58] Art Bell:  
-Okay, okay, that's very important. Now I had not heard that before. Kodak has now come back and said the film was manufactured in 27, 47, or 67.
+Okay, okay, that's very important. Now I had not heard that before. Kodak has now come back and said the film was manufactured in '27, '47, or '67.
 
 [02:33:07] Ray Santilli:  
 Yeah. Kodak released an official press statement three days ago because, or four days ago because they've analysed the film both in Hollywood, in London, and in Europe,
@@ -2667,7 +2667,7 @@ Yeah. Kodak released an official press statement three days ago because, or four
 Uh-huh.
 
 [02:33:17] Ray Santilli:  
-And they've, they've come up with the film was manufactured in 1927, 47, or 67. Unfortunately, they used the same code sequence every 20 years, which meant that even they were unable using you know the regular technology to hand to date the film exactly.
+And they've, they've come up with the film was manufactured in 1927, '47, or '67. Unfortunately, they used the same code sequence every 20 years, which meant that even they were unable using you know the regular technology to hand to date the film exactly.
 
 So what they've, what we've now done is that there's apparently another test, which is a chemical test, which involves the destruction of one frame. So that's going, that that will be attempted next, and hopefully we'll be able to pinpoint the year exactly.
 

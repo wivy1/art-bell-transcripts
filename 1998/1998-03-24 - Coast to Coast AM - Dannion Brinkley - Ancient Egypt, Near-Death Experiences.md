@@ -799,7 +799,7 @@ Yes, Dannion, I loved your book Saved by the Light.
 Thank you.
 
 [01:05:43] Caller 6:  
-You did such a wonderful job, and we really appreciate that. I have a question on your prophecies that you saw. What did you see that was going to happen in 1998 and 99?
+You did such a wonderful job, and we really appreciate that. I have a question on your prophecies that you saw. What did you see that was going to happen in 1998 and '99?
 
 [01:05:54] Dannion Brinkley:  
 Well, the exact moments, you know, they tend to move two or three months in any direction, but I know that what's going to happen in '98 and '99, this peace accord, the what was worrying me so much about the Middle East was once that women dressed in black began to march in European cities, a whole timeline had begun that there would be a Middle East peace pact that this would come about. The way that the way Europe comes under a single euro dollar will become more influential as opposed to America being influential in the Middle East and setting up this peace accord. The European market, where are the European under one euro dollar, would become more influencing as America declines in their influence. This would become. This would come to pass, and that as Jerusalem begins to celebrate its three thousandth year, the move to make it an international city would come into play.

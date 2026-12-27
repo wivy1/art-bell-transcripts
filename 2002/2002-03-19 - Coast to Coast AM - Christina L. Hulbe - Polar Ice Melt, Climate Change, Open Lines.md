@@ -1149,7 +1149,7 @@ He's world renowned in parapsychology.
 I should know him then, and for some reason I don't. Anyway, your point is,
 
 [01:59:33] Caller 14:  
-He worked between Portland, Boston, and New York, and back in the 70s, let's see, 60s and 70s. Towards the late ’70s, I met him as I was his personal security, as he was staying in the hotel and going back and forth from the auditorium. And he said something to me as to beyond the year 2000, you're going to see amazing things happening, he says. As 2000 capping off the 20th century, as year 2001 beginning the 21st century, he says. In that summertime between summer, between spring and summer, he says, you're going to see some amazing events. And I didn't put it all together until
+He worked between Portland, Boston, and New York, and back in the '70s, let's see, '60s and '70s. Towards the late ’70s, I met him as I was his personal security, as he was staying in the hotel and going back and forth from the auditorium. And he said something to me as to beyond the year 2000, you're going to see amazing things happening, he says. As 2000 capping off the 20th century, as year 2001 beginning the 21st century, he says. In that summertime between summer, between spring and summer, he says, you're going to see some amazing events. And I didn't put it all together until
 
 [02:00:22] Art Bell:  
 Until the amazing events began to occur.

@@ -382,7 +382,7 @@ I too have a military background, and so I'll ask you this: How likely or how un
 [00:28:21] Steven Schiff:  
 Well, the I I can't really say. This goes back before my military career. The GAO estimated after talking with the Air Force archivists that the records were in fact destroyed over 40 years ago. The records were probably destroyed, you know, before they said about 1956. So we don't know exactly when. So I don't know how common it was to be destroying records that perhaps shouldn't have been destroyed more than 40 years ago. A major problem, of course, is since the GAO has estimated that they were destroyed decades ago, they have really suggested no way of going further into this. I mean, it's not as if I can just call somebody into a congressional hearing and say, "Why did you destroy these day before yesterday?" It appears that they were destroyed decades ago, and we don't have an answer.
 
-The Air Force implies that the destruction of records during this era was common. The only example they cite was Roswell for the year 1950, but they they and in fact the batches were in the records were destroyed from late 46 to early 49, and then the Air Force says 1950 was destroyed, and that's their explanation. And I simply am unable to take it any further.
+The Air Force implies that the destruction of records during this era was common. The only example they cite was Roswell for the year 1950, but they they and in fact the batches were in the records were destroyed from late '46 to early '49, and then the Air Force says 1950 was destroyed, and that's their explanation. And I simply am unable to take it any further.
 
 [00:29:34] Art Bell:  
 So you're stuck at this point.

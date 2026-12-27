@@ -461,7 +461,7 @@ Yeah, not my skin. Only my palms, because I was handling the carrots. But the po
 They're flat out lying.
 
 [00:35:28] Lorraine Day:  
-They're flat out lying, and that's what they did with the AIDS epidemic for years. In 1983 and 84, I was operating on lots of AIDS patients, and I said this has got to be dangerous. And because now you've told us you can get it from blood, and so then they said, oh no, but you, even though you get stuck in the operating room, there's not enough blood that you're going to get exposed to. And so then when they said drug addicts can get it from needle sticks, I went to them and I said, you say drug addicts could get it from needle sticks. We get stuck in the operating room, and they say, "Oh well, healthcare workers can't get it from needle sticks." I said, "Oh really? You know, someone has lost their mind here."
+They're flat out lying, and that's what they did with the AIDS epidemic for years. In 1983 and '84, I was operating on lots of AIDS patients, and I said this has got to be dangerous. And because now you've told us you can get it from blood, and so then they said, oh no, but you, even though you get stuck in the operating room, there's not enough blood that you're going to get exposed to. And so then when they said drug addicts can get it from needle sticks, I went to them and I said, you say drug addicts could get it from needle sticks. We get stuck in the operating room, and they say, "Oh well, healthcare workers can't get it from needle sticks." I said, "Oh really? You know, someone has lost their mind here."
 
 [00:36:10] Art Bell:  
 Yes,

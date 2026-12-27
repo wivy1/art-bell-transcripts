@@ -1066,7 +1066,7 @@ Okay, you should hear me real good now.
 I do.
 
 [02:07:16] Caller 9 (John):  
-Okay, like I said, they're replacing SR-71 with another craft back in the eighties, and they asked me. They said, "Look, we have incredible G forces on the pilot," and I said, "Why don't you take this up? There's this new child's toy out, this slime stuff." I said if you were to fill an area with this slime, this goo. You remember that toy that kids used to play with-that slime, that gooey stuff.
+Okay, like I said, they're replacing SR-71 with another craft back in the '80s, and they asked me. They said, "Look, we have incredible G forces on the pilot," and I said, "Why don't you take this up? There's this new child's toy out, this slime stuff." I said if you were to fill an area with this slime, this goo. You remember that toy that kids used to play with-that slime, that gooey stuff.
 
 [02:07:36] Art Bell:  
 Yes, yes.

@@ -1449,7 +1449,7 @@ If blasts are really high energy and they don't carry a lot of a lot of oomph wi
 Unless you put it in exactly the wrong place.
 
 [02:11:06] Charles Watson:  
-Yeah, for example, back in the the '60s, the '50s and 50s when they were doing nuclear detonations down in the test site in southern Nevada. Nevada. They were exploding underground, and there are there were some faults within the test site that did rupture and cause significant displacement.
+Yeah, for example, back in the the '60s, the '50s and '50s when they were doing nuclear detonations down in the test site in southern Nevada. Nevada. They were exploding underground, and there are there were some faults within the test site that did rupture and cause significant displacement.
 
 [02:11:27] Art Bell:  
 Really?
