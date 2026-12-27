@@ -2175,16 +2175,28 @@ Great.
 Head up that way.
 
 [02:03:57] Caller 12:  
-Heard me?
+Pardon me?
 
 [02:03:58] Jim Berkland:  
-Head up that way next week to Montreal.
+Heading up that way next week to-
 
 [02:03:59] Caller 12:  
-Yes. Well, what I was doing, I was listening to you talk about the Yucca Mountain area where the you put a nuclear repository. Yeah.
+Oh, you are?
+
+[02:03:59] Jim Berkland:  
+Montreal. Mm-hmm.
+
+[02:03:59] Caller 12:  
+Yes. Well, what I was doing, I was listening to you talk about the Yucca, the hills area where the, you-
+
+[02:04:07] Jim Berkland:  
+Yucca Mountain.
+
+[02:04:07] Caller 12:  
+They're gonna put a nuclear depository in there?
 
 [02:04:09] Jim Berkland:  
-Yes.
+Yes. Yes.
 
 [02:04:10] Caller 12:  
 Well, they're doing the same thing here in Canada.
@@ -2193,7 +2205,13 @@ Well, they're doing the same thing here in Canada.
 Are they?
 
 [02:04:13] Caller 12:  
-And they've got an environment. Like I was just looking at a when you mentioned that, I pull out this environmental impact statement, and it shows a seismic map of Canada and part of the United States, and in the area that they show that they want to put this thing in, it's on the Canadian Shield near you know in the Hudson Bay area. Mm-hmm. And on this map, there's absolutely no seismic activity except for a few little things, but everywhere else, you know,
+And they've got an environment. Like I was just looking at a when you mentioned that, I pull out this environmental impact statement, and it shows a seismic map of Canada and part of the United States, and in the area that they show that they want to put this thing in, it's on the Canadian Shield near you know in the Hudson's Bay area.
+
+[02:04:32] Jim Berkland:  
+Mm-hmm.
+
+[02:04:33] Caller 12:  
+And on this map, there's absolutely no seismic activity except for a few little things, but everywhere else it's, you know, all the way around.
 
 [02:04:40] Jim Berkland:  
 That matches everything I know about the area. Yeah. If you had to have that that site, that nuclear waste site, the Canadian Shield, is the best probably in the world.
@@ -2208,7 +2226,13 @@ Maybe central Australia would match it.
 So this map would be correct then.
 
 [02:04:54] Jim Berkland:  
-As far as I know, as long as you get away from the St. Lawrence Seaway. Yeah. And up in Northwest Territories, they've had some very large earthquakes, but around the Hudson Bay, it's been pretty cool.
+As far as I know, as long as you get away from the St. Lawrence Seaway.
+
+[02:04:59] Caller 12:  
+Yeah.
+
+[02:05:01] Jim Berkland:  
+And up in Northwest Territories, they've had some very large earthquakes, but around the Hudson Bay, it's been pretty cool.
 
 [02:05:07] Art Bell:  
 There you are, sir. All right.

@@ -145,7 +145,19 @@ Can I interrupt you for a sec?
 Oh, certainly.
 
 [00:22:03] Richard C. Hoagland:  
-This spacecraft, the untethered satellite now, has a limited lifetime. It is going to slowly circle the Earth and spiral in and ultimately burn up in the atmosphere because of atmospheric drag as well as the electromagnetic drag on this huge antenna. It's coming down a few feet every day. So it has a limited life. One of the things I was looking at is the coincidence between these new high-powered tests of HAARP in Alaska and the projected half-life of the satellite up there before it reenters and is no longer of use. And this idea of a date between the 16th and the 22nd, which is a date that I've been given, where apparently the FAA is warning pilots not to depend on satellite locator beacons during this period of time. Really? Yep, yep. And this is the test sequence. This is the test sequence, and this, of course, is when, if my information on the orbit is correct. Our little friendly 13-mile-long glowing satellite up there will be passing directly over the Giza Plateau.
+This spacecraft, the untethered satellite now, has a limited lifetime. It is going to slowly circle the Earth and spiral in and ultimately burn up in the atmosphere because of atmospheric drag as well as the electromagnetic drag on this huge antenna. It's coming down a few feet every day. So it has a limited life. One of the things I was looking at is the coincidence between these new high-powered tests of HAARP in Alaska and the projected half-life of the satellite up there before it reenters and is no longer of use. And this idea of a date between the 16th and the 22nd, which is a date that I've been given, where apparently the FAA is warning pilots not to depend on satellite locator beacons during this period of time.
+
+[00:23:07] Art Bell:  
+Really?
+
+[00:23:08] Richard C. Hoagland:  
+Yep, yep.
+
+[00:23:09] Nicholas J. Begich:  
+And this is the test sequence.
+
+[00:23:11] Richard C. Hoagland:  
+This is the test sequence, and this, of course, is when, if my information on the orbit is correct. Our little friendly 13-mile-long glowing satellite up there will be passing directly over the Giza Plateau.
 
 [00:23:23] Art Bell:  
 Interesting.
@@ -154,7 +166,19 @@ Interesting.
 I thought you'd find it so.
 
 [00:23:27] Nicholas J. Begich:  
-You know what we have gotten recently that while I was out of town this last couple of weeks, I've gotten a one of our people that has heard us on the air before, Senator Bachman, has called up HAARP Research and Applications, Senator, an executive summary from June of '95. Yeah, I just got it myself. Yeah, very interesting in terms of laying out the celestial potential and the locations affected by HAARP. And there's another. This is produced by the Technical Information Division of the Naval Research Laboratory in Washington, D.C. Right. That's exactly right. And this document really starts to tie... If you look at it carefully, you can see in fact on page 11 of this document, it shows sort of the area that might be affected by this. It's much larger than I originally thought possible at this power level, but it certainly crosses the path of this orbiting tether. And so I don't disagree with anything that you said, Richard. I think it does hook it together. And looking at you know the scientific mix, the fact that I believe you sent to me just a little while ago.
+You know what we have gotten recently that while I was out of town this last couple of weeks, I've gotten a- One of our people that have heard us on the air before sent us a document called HAARP Research and Applications, and it's an executive summary from June of '95.
+
+[00:23:46] Richard C. Hoagland:  
+Yeah, I just got it myself.
+
+[00:23:48] Nicholas J. Begich:  
+Yeah, very interesting in terms of laying out the electrical potential in the locations affected by HAARP. And there's a number of-
+
+[00:23:58] Richard C. Hoagland:  
+Yep. This is produced by the Technical Information Division of the Naval Research Laboratory in Washington, D.C.
+
+[00:24:05] Nicholas J. Begich:  
+Right. That's exactly right. And this document really starts to tie... If you look at it carefully, you can see in fact on page 11 of this document, it shows sort of the area that might be affected by this. It's much larger than I originally thought possible at this power level, but it certainly crosses the path of this orbiting tether. And so I don't disagree with anything that you said, Richard. I think it does hook it together. And looking at you know the scientific mix, the fact that I believe you sent to me just a little while ago.
 
 [00:24:44] Art Bell:  
 Well, I related. I did that.
@@ -772,16 +796,40 @@ What would both of you say? The American, you know, the average guy sitting out 
 It's so simple. It goes back to the Constitution. Remember, this nation was founded on the rather rather radical idea that ordinary people are smart enough and bright enough to have control of their own destiny. Right. That a handful of people hiding in a room somewhere, either wanting knowledge for their own use, their own survival, their own power, their own monetary gain, is not the way a society should be run. That we tried that for thousands of years and it did not work. The way this society got rich and made people realize their dreams beyond their wildest expectations is by vesting power in ordinary folks who turn out to be extraordinary when you give them the opportunity. That opportunity has been taken away and taken away and taken away piece by piece by piece by piece under the guise of this thing called national security, and it's incredibly ironic to me that when all the enemies are gone, when the Cold War is over, when the evil empire has been defeated, that some of the most clandestine and monstrous and strange experiments harnessing the most gargantuan of energies, with folks playing God, you know,
 
 [01:46:23] Art Bell:  
-Richard. Let me cut to the quick here. What is happening under our noses? Yeah, who should we bitch to? That's the question.
+Richard. Let me cut to the quick here. Who should we-
+
+[01:46:25] Richard C. Hoagland:  
+It's happening-
+
+[01:46:26] Art Bell:  
+Who should we-
+
+[01:46:26] Richard C. Hoagland:  
+Under our noses.
+
+[01:46:27] Art Bell:  
+Yeah, who should we bitch to? That's the question.
 
 [01:46:29] Richard C. Hoagland:  
-We have an election coming up. I wish Pat Buchanan would be addressing the real issues of this, or one of the other candidates who claims to be a populist. This is where the populism thing should really start. Yeah. All those billions and billions and billions, $50 billion a year, that's being picked from your pocket and mine, and no one has any accountability.
+We have an election coming up. I wish Pat Buchanan would be addressing the real issues of this, or one of the other candidates who claims to be a populist. This is where the populism thing should really start.
+
+[01:46:43] Art Bell:  
+Yeah.
+
+[01:46:43] Richard C. Hoagland:  
+All those billions and billions and billions, $50 billion a year, that's being picked from your pocket and mine, and no one has any accountability.
 
 [01:46:52] Art Bell:  
 All right, Dr. Begich.
 
 [01:46:54] Nicholas J. Begich:  
-You know, I think that that it is. You know, I don't disagree. You know, we believe the same basic principles of individuals are where the power rests and should rest. And what we see in this project and the whole chain of events that we lay out, you know, in our work is that the military, the government has run away with the farm and has to have left us with a fragment, a crumb of sense of control that most people have disintegrated into apathy, feeling like you're overwhelmed. That's right. And on this project, you know, we've seen the activation of a lot of people coming together from very, very different backgrounds, which is a good sign. People are getting involved. We've asked people to contact their congressional delegations and ask for public hearings on this issue as well as the whole issue of non-lethal weapons. We've asked people to contact our governor here in Alaska, Juneau, Tony Knowles, ask for open hearings on a state basis because we do have a Tenth Amendment that transfers and gives states certain rights. We think that monitoring this project independent of the federal government is an important part of taking a little bit more control of our own destiny here, it is election year. It is time to engage, make this an election issue in every part of the country. National security is the wall behind which too much is hidden, and the American people are becoming the victims. Maybe that evil empire is extended to our own government in many respects.
+You know, I think that that it is. You know, I don't disagree. You know, we believe the same basic principles of individuals are where the power rests and should rest. And what we see in this project and the whole chain of events that we lay out, you know, in our work is that the military, the government has run away with the farm and has to have left us with a fragment, a crumb of sense of control that most people have disintegrated into apathy, feeling like you're overwhelmed.
+
+[01:47:23] Art Bell:  
+That's right.
+
+[01:47:24] Nicholas J. Begich:  
+And on this project, you know, we've seen the activation of a lot of people coming together from very, very different backgrounds, which is a good sign. People are getting involved. We've asked people to contact their congressional delegations and ask for public hearings on this issue as well as the whole issue of non-lethal weapons. We've asked people to contact our governor here in Alaska, Juneau, Tony Knowles, ask for open hearings on a state basis because we do have a Tenth Amendment that transfers and gives states certain rights. We think that monitoring this project independent of the federal government is an important part of taking a little bit more control of our own destiny here, it is election year. It is time to engage, make this an election issue in every part of the country. National security is the wall behind which too much is hidden, and the American people are becoming the victims. Maybe that evil empire is extended to our own government in many respects.
 
 [01:48:19] Art Bell:  
 Well, you do. The two of you do have a big area of agreement, and we're out of time. I want to thank you both. I'm going to give both your numbers out on the air again after the top of the hour. I know it's late in New York. Richard, go to sleep. We'll talk to you on the 15th. And Dr. Begich, I want to thank you for on short notice coming on the air with us.

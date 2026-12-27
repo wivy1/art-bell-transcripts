@@ -1289,7 +1289,13 @@ Hi. This is Debbie from St. Louis.
 Hi, Debbie.
 
 [01:25:31] Caller 8 (Debbie):  
-I had a question about if we are inter- if they are interloping farmers. Mm-hmm. Then how do you explain the purpose for aliens showing women their hybrid babies and telling them to hold the child?
+I had a question about if we are inter- if they are interloping farmers-
+
+[01:25:38] Karla Turner:  
+Mm-hmm.
+
+[01:25:39] Caller 8 (Debbie):  
+Then how do you explain the purpose for aliens showing women their hybrid babies and telling them to hold the child?
 
 [01:25:48] Karla Turner:  
 Right. There's a number of possibilities that could explain it. One female who had gone through this process was very clear when it was over about her assessment of why they were doing it. She felt it had very little at all to do with the actual well-being of the child, that it was more of an experiment or test-type situation to elicit certain emotional responses from her for whatever purpose that they needed them or wanted to study them. She felt that it had very little to do with the baby.

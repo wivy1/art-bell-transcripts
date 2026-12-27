@@ -950,7 +950,7 @@ Yeah.
 I really wanted to come out there myself. And I've got to be honest with you, Mike. I thought you were dead for a long time. I.
 
 [00:52:57] Michael Marcum:  
-You know what? I bet, I bet, I bet the people that donated to once I ended up disappearing. But we're getting ahead of ourselves, I think.
+You know what? I bet, I bet, I bet the people that donated, too, once I ended up disappearing. But we're getting ahead of ourselves, I think.
 
 [00:53:04] Art Bell:  
 We are a little bit. But honestly, I thought you were dead. I thought you were gone. I was pretty sure you'd fried yourself, or that you had been. And I thought about this too, Mike. That you might have been successful, and you might be in a different time. And anyway, let's continue. So the big test comes. All these people are watching. You fire the generators up. You've got the incoming power. And what was your test going to be?
