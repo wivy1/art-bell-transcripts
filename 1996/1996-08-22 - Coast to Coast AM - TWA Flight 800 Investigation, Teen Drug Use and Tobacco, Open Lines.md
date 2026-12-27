@@ -2173,10 +2173,10 @@ And
 How about mushrooms?
 
 [02:37:15] Caller 30 (Chief Full of Reality and Humor):  
-Probably a thousand.
+Probably 1,000.
 
 [02:37:17] Art Bell:  
-You've done a thousand mushrooms.
+You've done 1,000 mushrooms.
 
 [02:37:19] Caller 30 (Chief Full of Reality and Humor):  
 Right. Well, I've read books written by people who have taken them and used them for psychotherapy tools. Plus, I've developed skills of dancing and playing music while under the influence,

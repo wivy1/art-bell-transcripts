@@ -110,7 +110,7 @@ Hey, boy, that last caller, that's too bad.
 No, well, yeah, but she's got to find out what really happened.
 
 [00:23:41] Caller 2:  
-Yeah, question for you, griping, a gripe tonight. So, thanks in advance for hearing me complain. The U.S. our school systems aren't set up for gifted kids. Our school systems are set up for the average or low end. If you look at special ed, gifted as being gifted, which it our school systems are set up and receive money for the kids who are low functioning. I've got a son at just six, who's at about a seventh to eighth grade level. One of the kids you see, unfortunately, that goes to college at twelve or thirteen.
+Yeah, question for you, griping, a gripe tonight. So, thanks in advance for hearing me complain. The U.S. our school systems aren't set up for gifted kids. Our school systems are set up for the average or low end. If you look at special ed, gifted as being gifted, which it our school systems are set up and receive money for the kids who are low functioning. I've got a son at just six, who's at about a seventh to eighth grade level. One of the kids you see, unfortunately, that goes to college at 12 or 13.
 
 [00:24:14] Art Bell:  
 And you're going to have to get this child into a special school. That's all.

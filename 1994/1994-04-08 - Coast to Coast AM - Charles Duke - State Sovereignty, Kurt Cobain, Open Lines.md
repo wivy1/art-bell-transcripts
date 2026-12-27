@@ -2343,7 +2343,7 @@ That's correct.
 Okay, so it's been through one house now. The House of Representatives now goes through the Senate.
 
 [02:36:09] Art Bell:  
-Yeah, and the vote in the House was fifty-one to thirteen.
+Yeah, and the vote in the House was 51 to 13.
 
 [02:36:14] Caller 31 (Bill):  
 Okay, then after it's ratified, then will go on a ballot in front of the people, or does it need to?

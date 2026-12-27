@@ -437,7 +437,7 @@ And I mean, in principle, you take small things that happened. Like there was an
 What, what, what in the world would lead them to that change? I mean, what internally went on? What sequence of events unfolded? That that
 
 [00:39:42] Malachi Martin:  
-They brought in psychologists who analysed and pointed out to them that they were very unhappy women. They were unfulfilled. They were they weren't married. They'd taken vows of poverty and celibacy and obedience, and they were not living like normal human beings, enjoying themselves and tasting life to the full. And so they all abandoned it. Six hundred.
+They brought in psychologists who analysed and pointed out to them that they were very unhappy women. They were unfulfilled. They were they weren't married. They'd taken vows of poverty and celibacy and obedience, and they were not living like normal human beings, enjoying themselves and tasting life to the full. And so they all abandoned it. 600.
 
 [00:40:08] Art Bell:  
 That's absolutely incredible.

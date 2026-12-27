@@ -130,7 +130,7 @@ Feedback. Okay, there it is.
 Another subject.
 
 [00:27:17] Caller 1 (Steve):  
-Yes, there we go. Now I got. Okay, thank you. Yeah, well, the reason why I know this was time travel was because as I progressed through this dream over the last 52 years, because like I said, I'm pushing sixty.
+Yes, there we go. Now I got. Okay, thank you. Yeah, well, the reason why I know this was time travel was because as I progressed through this dream over the last 52 years, because like I said, I'm pushing 60.
 
 [00:27:32] Art Bell:  
 Yeah, we don't have a lot of time. And I'm taking up, so we got to get to it here.

@@ -1994,7 +1994,7 @@ Yeah, but if I were to run a stoplight and call myself the president, it wouldn'
 That's right. Well, what makes a militia a militia then?
 
 [02:07:31] Caller 35 (Mike):  
-Well, according to United States Code, I believe Section Ten, anyone between the ages of I believe seventeen and forty-seven.
+Well, according to United States Code, I believe Section Ten, anyone between the ages of I believe 17 and 47.
 
 [02:07:37] Art Bell:  
 Would they not be included?

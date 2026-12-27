@@ -932,7 +932,7 @@ So maybe in 30 years the Rose Garden will be outside Apple.
 Well, you know, that's another thing. Tech companies-they think they're going to solve all our problems, and they're not. We're going to solve all our problems, and that's how I think the rest of us need to view it: is if we want to change the outcome in 30 years from what it is now, we need to pull together and start to unify, and not fractionalize like we are. So, you know, we have a chance to change the future right now, and make 30 years from now a lot better than it is right now.
 
 [00:58:41] Art Bell:  
-That's good, clear thinking. Any idea of the tech changes you can imagine in thirty?
+That's good, clear thinking. Any idea of the tech changes you can imagine in 30?
 
 [00:58:48] Caller 10 (Vidiot):  
 Well, I'm actually a computer programmer. I'm actually I code at night. Listen to you, so I'm writing a video game right now.

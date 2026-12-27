@@ -1564,7 +1564,7 @@ I don't know about the last time because I'm getting pretty old for that.
 But at some point, I guess, huh?
 
 [01:22:22] Caller 21 (Rose):  
-Yeah, you know, forty-seven. But I'll tell you, the stuff that's going on down there is just unbelievable. They had a white room, you know, and a lot of the stuff. I don't know if you've read any of the material out of the Matrix books.
+Yeah, you know, 47. But I'll tell you, the stuff that's going on down there is just unbelievable. They had a white room, you know, and a lot of the stuff. I don't know if you've read any of the material out of the Matrix books.
 
 [01:22:39] Art Bell:  
 No.

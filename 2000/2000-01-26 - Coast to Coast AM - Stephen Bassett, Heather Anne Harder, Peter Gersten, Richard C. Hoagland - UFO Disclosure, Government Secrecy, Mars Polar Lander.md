@@ -123,7 +123,7 @@ Right been on the show before, but just about to enter really into the last part
 [00:18:04] Art Bell:  
 Although she's got a lot open about it, yeah, she's in New Hampshire right now. She's a Democrat. She's going to-I guess she's staying up awfully late to be on the air with us right now. She's an educator. She was an elementary school teacher, a reading specialist, and owner-operator of four daycare centers. As a university professor, she taught both graduate and undergraduate classes. Dr. Harder currently travels the world lecturing on a variety of topics ranging all the way from business, education, political activism, personal and spiritual growth.
 
-She has a bachelor's and master's degree from Indiana University and a PhD in education from Indiana State University. She's a businesswoman, an author. She is a mother as well. She has two daughters, Carrie Anne, twenty-four, and Stacy Elizabeth, twenty. And here she is from New Hampshire, Dr. Harder. Welcome to welcome back to the program.
+She has a bachelor's and master's degree from Indiana University and a PhD in education from Indiana State University. She's a businesswoman, an author. She is a mother as well. She has two daughters, Carrie Anne, 24, and Stacy Elizabeth, 20. And here she is from New Hampshire, Dr. Harder. Welcome to welcome back to the program.
 
 [00:19:02] Heather Anne Harder:  
 Thank you. It's a joy to be with you again.

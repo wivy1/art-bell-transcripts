@@ -1075,7 +1075,7 @@ Right.
 He just said, "I don't know."
 
 [02:16:48] Raymond Moody:  
-Right. Right. And I heard one a couple of years ago that's really quite fascinating, like this too. And I heard this from a well-known psychotherapist, a very fine woman who's about my age. I'm 60 now, and it happened to her son, who was 30 years old at the time, and it happened to him about four years before she told it to me. I also heard this from a cardiologist in Washington, who had also looked into the case through this same woman psychotherapist. And what happened was that her son, who was thirty and who was a very macho individual, specifically he was a firefighter. And you know that generally my experience, anyway, is that those are very sensitive, sweet people. But also there's a macho culture to it.
+Right. Right. And I heard one a couple of years ago that's really quite fascinating, like this too. And I heard this from a well-known psychotherapist, a very fine woman who's about my age. I'm 60 now, and it happened to her son, who was 30 years old at the time, and it happened to him about four years before she told it to me. I also heard this from a cardiologist in Washington, who had also looked into the case through this same woman psychotherapist. And what happened was that her son, who was 30 and who was a very macho individual, specifically he was a firefighter. And you know that generally my experience, anyway, is that those are very sensitive, sweet people. But also there's a macho culture to it.
 
 [02:17:51] Art Bell:  
 Oh, absolutely.
