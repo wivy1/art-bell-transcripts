@@ -1409,19 +1409,43 @@ Good morning, Art, and good morning, Mark.
 Good morning.
 
 [01:40:52] Caller 2:  
-I want to thank you for I don't know confirming why I want to move to Canada all these years. Okay. I learned about Planet X actually from a tabloid magazine as a child. All right. And I don't know how old are you. Retained that memory? I was probably I don't know eight or nine.
+I want to thank you for I don't know confirming why I want to move to Canada all these years. Okay. I learned about Planet X actually from a tabloid magazine as a child.
 
-[01:41:12] Art Bell:  
+[01:41:06] Mark Hazlewood:  
+All right.
+
+[01:41:06] Caller 2:  
+And I don't know-
+
+[01:41:08] Mark Hazlewood:  
+How old are you?
+
+[01:41:09] Caller 2:  
+Retained that memory. I was probably, I don't know, eight or nine.
+
+[01:41:12] Mark Hazlewood:  
 How old are you now?
 
 [01:41:13] Caller 2:  
-Thirty-two. Okay. So Planet X has been in my memory for quite some time, and you know, I don't want to say it's so much frightening as it is compelling right now.
+Thirty-two.
+
+[01:41:14] Mark Hazlewood:  
+Okay.
+
+[01:41:15] Caller 2:  
+So Planet X has been in my memory for quite some time, and you know, I don't want to say it's so much frightening as it is compelling right now.
 
 [01:41:27] Art Bell:  
 I too have seen it in tabloids, and it wasn't that many years ago. I've seen it. I never picked it up, but I've seen the headlines. By God, I have.
 
 [01:41:38] Mark Hazlewood:  
-Well, I like to say something about the Planet X stories in tabloids. That is actually in some way it's a combination of things. Part of that is part of the disinformation, and part of that is getting the information out. In other words, if you see something in a tabloid, you're really not going to take it seriously. Whereas at the same time, if the powers that be are not in complete agreement, which I don't think they are, in disclosing this, then part of the time they're giving hints all over the place, and this may be one of their ways of getting the information out. I mean, they can't come clean; they have to break the catch twenty-two of holding onto this information for so long. So they give hints here and there in several different ways, without actually coming out and saying this is it.
+Well-
+
+[01:41:39] Art Bell:  
+Now, Ma-
+
+[01:41:40] Mark Hazlewood:  
+I like to say something about the Planet X stories in tabloids. That is actually in some way it's a combination of things. Part of that is part of the disinformation, and part of that is getting the information out. In other words, if you see something in a tabloid, you're really not going to take it seriously. Whereas at the same time, if the powers that be are not in complete agreement, which I don't think they are, in disclosing this, then part of the time they're giving hints all over the place, and this may be one of their ways of getting the information out. I mean, they can't come clean; they have to break the catch twenty-two of holding onto this information for so long. So they give hints here and there in several different ways, without actually coming out and saying this is it.
 
 [01:42:31] Art Bell:  
 Do you suppose, Mark, that they have concluded that to say something would simply drive the world literally mad? We'd have some sort of Mad Max scenario on our hands between now and Planet X time,
@@ -1790,10 +1814,10 @@ And start again. It would just be too hard on them. So they experience, you know
 I see. So their level of acceptance, you feel, would be much higher. Their que sera, sera kind of attitude.
 
 [02:06:09] Mark Hazlewood:  
-Right. I feel, in fact, that they should discount this completely and ignore it.
+Right. I feel, in fact, that they should discount this completely and ignore it. The majority of the elder population.
 
-[02:06:15] Art Bell:  
-The majority of the elder population? Well, I mean that might be cruel advice too.
+[02:06:17] Art Bell:  
+Well, I mean that might be cruel advice too.
 
 [02:06:19] Mark Hazlewood:  
 Well, from my standpoint, you know, I happen to you know have a belief in reincarnation. I don't think it's cruel. I mean, why would anyone you know in the latter part of their life want to pull up their roots and try to start anew? I mean, it has to be very difficult.

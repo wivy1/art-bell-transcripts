@@ -269,19 +269,25 @@ Through astral projection.
 Through astral projection, yes. I haven't been there in person, but I expect to go there in person.
 
 [00:19:37] Art Bell:  
-You would try. You would actually try to go to some sort of opening.
+You would try? You would actually try to go-
+
+[00:19:39] Wendy Lockwood:  
+I'm-
+
+[00:19:39] Art Bell:  
+To some sort of opening?
 
 [00:19:41] Wendy Lockwood:  
 I'm working on being invited there.
 
 [00:19:43] Art Bell:  
-On being invited? Well, one has to be invited, huh?
+On being inv- well, one has to be invited, huh?
 
 [00:19:45] Wendy Lockwood:  
-You have to.
+You have to-
 
 [00:19:45] Art Bell:  
-I guess one doesn't.
+I guess one doesn't-
 
 [00:19:46] Wendy Lockwood:  
 You have to qualify.

@@ -418,22 +418,28 @@ That actually, now that I think about it, be horrible. Or do you think Verizon w
 I, you know, due to the fact that AT&T basically owns everything that Verizon uses,
 
 [00:24:45] Art Bell:  
-So
+Mm.
 
 [00:24:45] Caller 3:  
-Yeah.
+So, yeah.
 
 [00:24:46] Art Bell:  
-Well, yeah, they now own DirecTV too.
+Well, yeah-
+
+[00:24:47] Caller 3:  
+Yeah.
+
+[00:24:47] Art Bell:  
+They now own DirecTV too.
 
 [00:24:50] Caller 3:  
 Oh wow!
 
 [00:24:50] Art Bell:  
-You didn't know that.
+You didn't know that?
 
 [00:24:52] Caller 3:  
-TV? No, I didn't know that.
+TV? No, uh-uh, I didn't know that.
 
 [00:24:53] Art Bell:  
 AT&T ate, gobbled up DirecTV.
