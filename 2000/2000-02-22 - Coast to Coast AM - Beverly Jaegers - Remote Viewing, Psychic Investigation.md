@@ -742,10 +742,19 @@ Yes.
 The emotions begin to sort of fade from wherever they're held.
 
 [00:39:20] Beverly Jaegers:  
-It doesn't mean you can't do it. I hear you. It's hot at the time. It's like yesterday's pancakes. If it goes too long, that we can do it, but it just is better if we get in when right after something happens.
+It doesn't mean you can't do it.
+
+[00:39:22] Art Bell:  
+I hear you.
+
+[00:39:23] Beverly Jaegers:  
+It's hot at the time. It's like yesterday's pancakes. If it goes too long, that we can do it, but it just is better if we get in when right after something happens.
 
 [00:39:39] Art Bell:  
 I want to talk to you because you objected to the word psychic, and I kind of don't blame you. I mean, most Americans' exposure to psychics is late-night TV, where they got three or four girls sitting around, you know,
+
+[00:39:53] Beverly Jaegers:  
+Yeah.
 
 [00:39:53] Art Bell:  
 And the screen says "certified psychics."
@@ -757,25 +766,25 @@ Yeah,
 I always wondered what that was-how you get certified as a psychic-and they would always proclaim things to people on the phone, like "You were with another, another woman last night, weren't you?" And you hear a click, you know, and that's supposed to be the proof. And so I suppose that's the image that you're fighting all the time when people use that word, huh?
 
 [00:40:17] Beverly Jaegers:  
-Absolutely. There's one. Well, excuse me. Anytime you turn on the television, there's a gang of them sitting there. I will say that there are a lot of women who are more sensitive to personalities. or that we've seen a distinct difference between male and female in this particular profession, and they
+Absolutely. There's one. Well, excuse me. Anytime you turn on the television, there's a gang of them sitting there. I will say that there are a lot of women who are more sensitive to personalities. or that we've seen a distinct difference between male and female in this particular profession, and they-
 
 [00:40:39] Art Bell:  
-Is there
+Is there?
 
 [00:40:40] Beverly Jaegers:  
 Now.
 
-[00:40:40] Unknown Speaker 1:  
-Yeah,
+[00:40:40] Art Bell:  
+Is there now?
+
+[00:40:40] Beverly Jaegers:  
+Yeah, they-
 
 [00:40:40] Art Bell:  
-In other words, females are more naturally intuitive. Is yeah,
+In other words, females are more naturally intuitive. Is-
 
 [00:40:44] Beverly Jaegers:  
-Yeah,
-
-[00:40:45] Beverly Jaegers:  
-They are, and we do a lot of profiling, and sometimes the women in the squad are maybe better at that than the men are. The women are more likely to say this guy likes cats, and the men are more likely to say he drives a broken down red four by four.
+Yeah. Yeah, they, they are, and we do a lot of profiling, and sometimes the women in the squad are maybe better at that than the men are. The women are more likely to say this guy likes cats, and the men are more likely to say he drives a broken down red four by four.
 
 [00:41:09] Art Bell:  
 So the difference between the sexes extends itself even to what you're likely to read, which means that you're reading from your, to some degree, from your own perspective. Something I thought that everybody tried to eliminate in doing this kind of sensitive receiving.
@@ -861,8 +870,8 @@ Did they bring you in and have a little talk with you?
 [00:48:22] Beverly Jaegers:  
 Ah, they briefly. They didn't understand what we were doing back then.
 
-[00:48:27] Unknown Speaker 2:  
-Sorry.
+[00:48:27] Art Bell:  
+Course not.
 
 [00:48:27] Beverly Jaegers:  
 Ah, this whole psychic field was kind of new, and they were not used to the fact that people could do this kind of thing. And it's not just us. I mean, I've trained the whole squad. I've trained all kinds of people. I would be more than happy to train you.
@@ -1305,11 +1314,11 @@ Huh.
 [01:16:11] Beverly Jaegers:  
 Which is what we're doing, but you see, first time they didn't know where I was coming from, and because what I learned was older, it came from the original Soviet source.
 
-[01:16:24] Unknown Speaker 2:  
-Mm
+[01:16:24] Art Bell:  
+Mm-hmm.
 
 [01:16:27] Beverly Jaegers:  
-And we kind of worked for the same clients a time, they weren't really sure who I was or where I was getting on the train, so to speak.
+And we kind of worked for the same clients at a time, they weren't really sure who I was or where I was getting on the train, so to speak.
 
 [01:16:39] Art Bell:  
 I understand fully. They'd be suspicious, even. Yes. Beverly, hold on. We're at the top of the hour. When we come back, we will open the lines and allow you to ask questions, if you wish. I'm Art Bell.
@@ -1647,8 +1656,8 @@ Pretty serious thing. Is that something that, if somebody commissioned you to lo
 [01:31:58] Beverly Jaegers:  
 Well, we've done a little looking at that anyway, because of the stock market stuff that we like to mess around with.
 
-[01:32:04] Unknown Speaker 2:  
-Huh.
+[01:32:04] Art Bell:  
+Uh-huh.
 
 [01:32:04] Beverly Jaegers:  
 I think this gentleman will find that by June there'll be, let's say, sunshine coming through the clouds.
@@ -2430,25 +2439,34 @@ I'm sorry. Hey, I've been trying to get a hold of you for a long time.
 Well, here you are.
 
 [02:09:49] Caller 12:  
-Hey, anybody but Gore. I'd like to have my tax lowered. I think you should have Harry Browne back on, and I mean, he's got the best ideas. I know he doesn't have a chance to win, but he could sure use. Well,
+Hey, anybody but Gore. I'd like to have my tax lowered. I think you should have Harry Browne back on, and I mean, he's got the best ideas. I know he doesn't have a chance to win, but he could sure use, um-
 
 [02:10:02] Art Bell:  
-Have you listened to what McCain's been saying about the IRS and taxes?
+Well, have you listened to what McCain's been saying about the IRS and taxes?
 
 [02:10:06] Caller 12:  
 Oh yeah, and I know in a few years he probably would cut our taxes, but
 
 [02:10:11] Art Bell:  
-No, he means it. I mean he's talking about restructuring the whole damn tax thing, and that's exactly what
-
-[02:10:17] Unknown Speaker 3:  
-He.
+No, he means it. I mean he's talking about restructuring the whole damn tax thing, and that's exactly what it needs.
 
 [02:10:17] Caller 12:  
-And so is Harry. I just would like to see Harry get you know, a little bit.
+And that's al- and so is Harry. I just would like to see Harry get, you know, a little bit of-
 
 [02:10:22] Art Bell:  
-I'd love to have Harry on anytime. Yeah. You know, I really, really, really like Harry. Hey, you're right, but listen, I think you're right. What are the honest prospects for the possibilities that we have in front of us right now? You and I both know it's going to be Gore or Bradley, all right. And it's going to be Bush or McCain.
+I'd love to have Harry on anytime.
+
+[02:10:24] Caller 12:  
+Yeah.
+
+[02:10:24] Art Bell:  
+You know, I really, really, really like Harry.
+
+[02:10:27] Caller 12:  
+Hey, have you ever tried-
+
+[02:10:27] Art Bell:  
+But listen, I think you're right. What are the honest prospects for the possibilities that we have in front of us right now? You and I both know it's going to be Gore or Bradley, all right. And it's going to be Bush or McCain.
 
 [02:10:45] Caller 12:  
 Oh, I realize that. Like I said, anybody but Gore. Have you ever tried to get Mary Summer Rain on your show?
@@ -2460,10 +2478,10 @@ Yeah, that's an interesting question. It seems like I had her scheduled or talke
 Oh, she talks. She her books talk about just about every subject that you love.
 
 [02:11:10] Art Bell:  
-All right. Well, if she's out there, she'll contact me, and I'd be glad to proceed. That's what I would say. It seemed
+All right. Well, if she's out there, she'll contact me, and I'd be glad to proceed. That's what I would say.
 
 [02:11:17] Art Bell:  
-To me like I talked to her once. I, I can't recall. It may have been a scheduling problem or some reason why we couldn't get her on, or she couldn't come on. I can't remember. First-time caller line, you're on the air. Hi. Hello. Hello. Turn your radio off, please.
+It seemed to me like I talked to her once. I, I can't recall. It may have been a scheduling problem or some reason why we couldn't get her on, or she couldn't come on. I can't remember. First-time caller line, you're on the air. Hi. Hello. Hello. Turn your radio off, please.
 
 [02:11:33] Caller 13 (John):  
 Yes, sir.

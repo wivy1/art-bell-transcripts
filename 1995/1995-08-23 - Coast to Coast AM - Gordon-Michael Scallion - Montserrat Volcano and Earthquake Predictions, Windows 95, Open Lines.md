@@ -1234,19 +1234,22 @@ I guess they do.
 Actually, I just wanted to tell you that I'm in Grand Rapids, number one. And between the time you come on and the time the other program before you, well, the program I listen to goes off. I have an hour where I listen to somebody else, and I called that guy tonight, and they had a screener, and it instantly turned me off. That's why I like your show.
 
 [02:04:30] Art Bell:  
-Well, that's why I like it too. I just, you know, screening is all right, and I guess for some programs they have to do it because of the format, or because they only want to talk about one subject, or because they don't want challenges, or I don't know why, you know, a million different reasons. But it wouldn't be as much fun for me. Yeah. And and I got to be honest with you, that's why I keep doing this, because it's fun.
+Well, that's why I like it too. I just, you know, screening is all right, and I guess for some programs they have to do it because of the format, or because they only want to talk about one subject, or because they don't want challenges, or I don't know why, you know, a million different reasons. But it wouldn't be as much fun for me.
+
+[02:04:52] Caller 22:  
+Yeah, well-
+
+[02:04:53] Art Bell:  
+And, and I got to be honest with you, that's why I keep doing this, because it's fun.
 
 [02:04:58] Caller 22:  
-Yeah, exciting.
+Yeah, exciting. So anyway-
 
 [02:04:59] Art Bell:  
 That's right. You never know what you're going to get.
 
-[02:05:02] Unknown Speaker 1:  
-Yeah.
-
 [02:05:02] Caller 22:  
-Well, I really like your show.
+Yeah. Well, I really like your show.
 
 [02:05:04] Art Bell:  
 Thank you.
@@ -2447,16 +2450,13 @@ That's cool.
 Yeah.
 
 [02:58:31] Art Bell:  
-All right. Well, I appreciate it. Thank you. Yeah.
+All right. Well, I appreciate it. Thank you.
 
 [02:58:33] Caller 40:  
-Thanks for talking there.
+Yeah, thanks for talking there.
 
 [02:58:35] Art Bell:  
 You bet. I feel we feel exactly the same way, sir. We're both chicken. I'll be right back.
-
-[02:59:09] Unknown Speaker 2:  
-So you think you-
 
 [03:00:26] Art Bell:  
 Ah, good morning. From the high desert, I'm Art Bell, and it's good to be here. I'm tempted. I'm so tempted. I've got a Windows 95 line open. Windows 95 only. On my Windows 95 line, you're on the air. 702-727-1222. Here are the top ten recipes for Charlie: ten poodle with noodle, nine terrier tacos, eight German Shepherd pudding, seven Pomeranian porridge, six Dachshund dumplings, five Chihuahua and chips, four Lassie lasagna, three Beagle on a bagel, two Akita in a pita, and one Pitbull pot pie. From Steve O in Santa Barbara.
@@ -2848,7 +2848,7 @@ Ah, I just wanted to make a note on your. You had talked about the brain, people
 [03:15:37] Art Bell:  
 Yes.
 
-[03:15:38] Unknown Speaker 3:  
+[03:15:38] Unknown Speaker 1:  
 Yes.
 
 [03:15:38] Caller 46 (Chris):  

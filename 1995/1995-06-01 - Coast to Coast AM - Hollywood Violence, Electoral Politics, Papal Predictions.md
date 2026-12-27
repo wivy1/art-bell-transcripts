@@ -1127,9 +1127,6 @@ There it is, ladies and gentlemen. That is the Pope's predictions to the year 20
 
 Oh, incidentally, these are in a text form, and you can get a copy of these by calling our bulletin board service, which is open 24 hours a day with many photographs and these predictions.
 
-[01:42:22] Unknown Speaker 1:  
-Ah.
-
 [01:43:18] Art Bell:  
 Good morning, everybody. I'm Art Bell, and let me finish up by again saying the Pope's predictions for the year 2000, along with about over well now over 30 or 35 photographs, are in our bulletin board. And I would like to urge any of you who would like to get any of those photographs to do it this morning, because I have now received the balance of the photographs from the trip to the Orient, which for me included Hong Kong, Canton, China, up into Communist China, Bangkok in Thailand, and Tokyo in Japan, and I took photographs everywhere. And of course, I took your standard basic temple photographs and river photographs and all the beautiful stuff you normally. But to me, and I might add, with my wife's blessing, I there are some very beautiful women in all of those locations, even up in Communist China. And so I sought out several beautiful women from each country, and I took their photograph. And I've got some of those photographs. I think they are as much of a. You see, I love women, and they're as much a part of anybody's culture as temples and all the rest of it. Women are serious animals, and I've got some I've got some real beauties, and I do have some beautiful photographs of well all kinds of things that I had to do with the trip. And we're going to be I think I'm going to be posting those probably no guarantee but probably tomorrow. So if you're going to get into the bulletin board, you ought to do it now because once I post those, it's going to go nuts and nobody's going to be able to get in.
 
@@ -1185,7 +1182,7 @@ All right. I just want to say that Patty Duke needs to beat up Sylvia Slagel Mye
 I don't. I don't have the slightest idea, Poindexter, but I appreciate the attempt. Wildcard line, you're on the air. Hi.
 
 [01:47:27] Caller 21:  
-Yeah. Ah, this is Pavlo. Long time no zig hindle. Damn this kid, nerd.
+Yeah, Art, this is Pavlo. Long time no Sieg Heil. Nah, I'm just kidding, Art.
 
 [01:47:32] Art Bell:  
 I can tell it's not Pavlo's. I'd know Pavlo's voice instantly.
