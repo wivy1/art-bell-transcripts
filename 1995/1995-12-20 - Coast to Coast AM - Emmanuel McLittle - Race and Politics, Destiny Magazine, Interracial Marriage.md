@@ -33,16 +33,16 @@ Why? Why did you make that move?
 Well, I don't know why. I, I, sat as a young boy in what I didn't know at the time was a confusing, sometimes angry, frequently unnourishing environment, like millions of young black boys at seven or eight years of age, and I found comfort watching Hoss and Little Joe ride off into the sunset, and sit around a huge fireplace with a living room that looked like all outdoors, and speak about principles that I didn't hear spoken about in my home, and a love for that outdoors, that distance, that freedom, that sense of family touched me as a child and never left me.
 
 [00:05:52] Art Bell:  
-What was your home like? Life
+What was your home like, life?
 
 [00:05:54] Emmanuel McLittle:  
 Very large family, twelve, fourteen brothers and sisters.
 
 [00:05:57] Art Bell:  
-Oh my! A
+Oh my!
 
 [00:05:58] Emmanuel McLittle:  
-Confusion. typical problems between black male and black female. In terms of my mother and father, my mother was dominant in our household. My father was less dominant and almost like one of the older brothers, in a sense. And I'm being just descriptive because later on, I will be equally as descriptive in terms of talking about some of the dynamics that exist in black homes today, and the connection and links between that kind of environment and what we see as a continuing lagging with blacks being on the bottom rung of the ladder.
+A confusion, typical problems between black male and black female. In terms of my mother and father, my mother was dominant in our household. My father was less dominant and almost like one of the older brothers, in a sense. And I'm being just descriptive because later on, I will be equally as descriptive in terms of talking about some of the dynamics that exist in black homes today, and the connection and links between that kind of environment and what we see as a continuing lagging with blacks being on the bottom rung of the ladder.
 
 [00:06:49] Art Bell:  
 14 children, Emanuel.

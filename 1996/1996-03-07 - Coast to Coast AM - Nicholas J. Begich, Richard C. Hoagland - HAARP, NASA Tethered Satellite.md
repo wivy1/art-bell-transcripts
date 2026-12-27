@@ -51,7 +51,7 @@ It's the same way they've characterized this program: purely research, scientifi
 [00:07:39] Richard C. Hoagland:  
 Well, I want to give proper credit to Bruce DePalma, who, when I sent him some of the NASA paperwork and he started doing the calculations, he realized that you know, if you want to generate power with a 13-mile-long piece of wire, this is a very inefficient way to do it. But that it would make one bang good low frequency antenna. In fact, it would be a very low frequency ELF, extreme low frequency antenna, dangling, you know, 200 miles up, more or less, aimed straight down as a dipole, always toward the center of the Earth. And the more I look into the HAARP literature and what Bruce had come up with in terms of his speculations, the more I realized that this thing really seems to have a double duty. And in fact, the power generation aspect almost was window dresseded PR. And I will give you an example of how kind of silly the so-called power generation excuse that has been presented to us seems to be. We have an 1,100-pound satellite. The satellite itself, built by the Italian space agency, it's crammed with all kinds of things. Which you know, I don't know how four experiments can weigh 1,100 pounds? You know we sent probes to Jupiter and Saturn, where the instrumentation weighs 10 pounds, 15 pounds, 5 pounds. What kind of scientific gear would they have crammed into this thing to weigh 1,100 pounds, gentlemen? That's the first question. The next question is: If you're going to be using a satellite deployed from the shuttle to generate electric power, then why have we been hearing for the last week that the batteries were dead? Wouldn't it make sense if you were going to perform an experiment to generate power that you would put a circuit on board the satellite so the power you generated could be used to recharge the batteries?
 
-[00:09:40] Unknown Speaker 1:  
+[00:09:40] Art Bell:  
 Of course.
 
 [00:09:41] Richard C. Hoagland:  
@@ -655,18 +655,42 @@ We are. See, I have been avoiding the web until we were ready for putting our ow
 Look, Richard, my website's taken 10,000 hits a day. The best place you can be right now.
 
 [01:36:22] Richard C. Hoagland:  
-I understand. I understand. We're in total agreement. But what we found though is that someone has not written codes to translate from a fax or even a document file into the language that the web uses. Okay. Well, we need a good typist. That's all. Someone has to physically type all this by hand.
+I understand. I understand. We're in total agreement. But what we found though is that someone has not written codes to translate from a fax or even a document file into the language that the web uses.
+
+[01:36:35] Art Bell:  
+Okay. Well, we need a good typist. That's all we need.
+
+[01:36:37] Richard C. Hoagland:  
+Someone has to physically type all this stuff we've been generating.
 
 [01:36:40] Art Bell:  
-I understand. All right. So we're looking for a volunteer. Whoever it is, 201-271-1703. Box Richard will get you the stuff. Now let's let's.
+I understand. All right. So we're looking for a volunteer. Whoever it is, 201-271-1703. Fax Richard, he'll get you the stuff. Now let's, let's-
 
 [01:36:48] Richard C. Hoagland:  
-So let me let me let me continue on the kind of listing here. five five five. Getting into this through the tether business and understanding that HAARP, Nick, is probably because we both could imagine even a few years ago. Sure. For one thing, let me let me let me you know put the stake in the heart of the military thing. If this is a military weapon, if the security agencies, the CIA and the DoD and all that are using this as some kind of cover for a military weapon, for God's sake, why we included Russians in on it? Go back to your document and read the list of Russians participating in the steering committee. Absolutely. This is a shared project between us and the other superpower on the planet for stakes that are bigger than the Cold War, which never really was real in the first place. All right. So what big stakes are there? There are only two. One is alien contact, and the other is survival. And I think that it is looking for the evidence, the hard evidence that in fact we are not the first. And the way you hide information these days is you do it under multiple levels of military security. You talk about national security, and everybody's eyes graze over, and senators don't ask questions, and you can do anything you damn well please. Now there's another data point because remember in Graham's scenario and in Rand Flem-Ath, the Canadian researchers who've been looking into this, and from which Graham, you know, borrowed much material, and even Charles Hapgood, who was probably one of the first. By the way, did you know that Charles Hapgood was CIA? No.
+So let me let me let me continue on the kind of listing here. If by, by, by getting into this through the tether business and understanding that HAARP, Nick, is probably bigger than we both would have imagined even a few years ago.
 
-[01:38:22] Unknown Speaker 1:  
-Really?
+[01:37:01] Nicholas J. Begich:  
+Sure.
+
+[01:37:02] Richard C. Hoagland:  
+For one thing, let me let me let me you know put the stake in the heart of the military thing. If this is a military weapon, if the security agencies, the CIA and the DoD and all that are using this as some kind of cover for a military weapon, for God's sake, why have we included Russians in on it? Go back to your document and read the list of Russians participating in the steering committee.
+
+[01:37:22] Nicholas J. Begich:  
+Absolutely.
+
+[01:37:23] Richard C. Hoagland:  
+This is a shared project between us and the other superpower on the planet for stakes that are bigger than the Cold War, which never really was real in the first place. All right. So what big stakes are there? There are only two. One is alien contact, and the other is survival. And I think that it is looking for the evidence, the hard evidence that in fact we are not the first. And the way you hide information these days is you do it under multiple levels of military security. You talk about national security, and everybody's eyes glaze over, and senators don't ask questions, and you can do anything you damn well please. Now there's another data point because remember in Graham's scenario and in Rand Flem-Ath, the Canadian researchers who've been looking into this, and from which Graham, you know, borrowed much material, and even Charles Hapgood, who was probably one of the first. By the way, did you know that Charles Hapgood was CIA, Art?
+
+[01:38:21] Art Bell:  
+No.
 
 [01:38:22] Richard C. Hoagland:  
+He was OSS.
+
+[01:38:23] Art Bell:  
+No idea. Really?
+
+[01:38:25] Richard C. Hoagland:  
 He got his insight into the world tipping over from German files in Germany, and the Germans were stirring around the planet looking for stuff. All right. A very good friend of mine has been talking with German officers from World War II about what the Germans were really up to, particularly at the end of the world at the South Pole. Who sent a whole bunch of expeditions down to the South Pole right after the war ended? Yeah, they did. Now, Graham and I believe, along with some other people, like the Flem-Aths, that the most probable place for the surviving remnants of the last epoch, the last high civilization on this planet, not with integrated. Well, there are two investigations cross here: is that between Graham and me looking at ancient civilizations and remnants, either on planet or off planet, and you wondering why HAARP is cited where it is and why it appears to be much more powerful than it needs to be, and why there are layers of deception and confusion and cover. What I have found is in looking for these underground cavities, lead bases, tunnels, stores of something. The sighting of HAARP is very specifically situated to probe the Giza plateau, and if you begin now to look at the orbit of the un tethered satellite in the next week, a week and a half, it will drift repeatedly over the plateau, and with a combination of radio waves it will radiate in sympathetic resonance down from the sky, coupled with the ground wave that will be generated from the HAARP transmitters located in Alaska on the opposite side of the world arc. It's within four degrees of being exactly 180 from Giza, and Giza's at 30 north. HAARP is at 60 north. When you do the conversion between geographic and geodetic coordinates, these are all hyper-dimensional numbers. If you're using a physics that most people don't even know exists to look for important things underground, here's another data point you need to consider. Remember the French series of nuclear tests the last few weeks that no one could figure out why the French were testing nuclear triggers when all the enemies have gone away? Of course. You know who are they going to bomb? You know use them against the Albanians? You know the invading Turkish residents, whatever? No. In fact, if you look at the atoll in the South Pacific where the French were detonating the nuclear weapons, it is precisely 180 degrees on the opposite side of the world from the Giza Plateau. If the Giza plateau in the Robert Bauval and Graham Hancock scenario represents the marker of the last high epoch of civilization, circa 12,000 years ago, then it stands to reason that somewhere under that plateau, there's an awful lot of neat stuff. And the current folks that are sitting on that neat stuff are the Egyptians. Well, maybe our guys want access to what their guys already suspect or have brought up, and suspect that it's much deeper than the Egyptians with their own technology could get to. You Bet.
 
 So you have a concerted effort to probe with the most sophisticated technology, multinationally, and then I have to bring in the work of Bruce Cathie, and

@@ -433,10 +433,22 @@ All right.
 Not sure what it is. Just a little food for thought for you.
 
 [00:55:37] Art Bell:  
-Appreciate your call, sir. Thank you. East of the Rockies, you're on the air. Hello. Hey, R. What's happening? You. At the moment. Okay. I
+Appreciate your call, sir. Thank you. East of the Rockies, you're on the air. Hello.
 
-[00:55:46] Caller 8:  
-Just I want to ask a question real quick. Sure. about 10 years ago, I'm 29. My brother's 33.
+[00:55:42] Caller 8:  
+Hey, Art. What's happening?
+
+[00:55:43] Art Bell:  
+You, at the moment.
+
+[00:55:45] Caller 8:  
+Okay. I just, I want to ask a question real quick.
+
+[00:55:48] Art Bell:  
+Sure.
+
+[00:55:48] Caller 8:  
+About 10 years ago, I'm 29. My brother's 33.
 
 [00:55:52] Art Bell:  
 Yes.
@@ -1237,16 +1249,16 @@ Well, I know it is one of those things that I and I don't know how I've overlook
 Yes, I am.
 
 [01:33:09] Art Bell:  
-Okay, let's hear your story, Van.
+Okay, let's hear your story, Vamp.
 
 [01:33:13] Caller 16:  
 Well, I became a vampire on June 8th, 1966. I was approximately 25 years old at the time.
 
 [01:33:19] Art Bell:  
-June
+June eighth.
 
 [01:33:21] Caller 16:  
-Eighth. I was seduced by a female, and ever since then, I have had to survive off of feeding off of other people.
+I was seduced by a female, and ever since then, I have had to survive off of feeding off of other people.
 
 [01:33:29] Art Bell:  
 All right. Without giving me the the no doubt titillating details of the seduction, would it be fair to say that she traded herself to you for your soul?
@@ -1288,10 +1300,10 @@ I suppose that all depends on which part of it you take. If you actually take a 
 The and if you feed on their emotions, if you feed on their being, that is not evil.
 
 [01:35:40] Caller 16:  
-I suppose it could be considered evil, but you leave them whole,
+I suppose it could be considered evil, but you leave them whole also.
 
 [01:35:46] Art Bell:  
-Also. All right. Back on June 8th, 1966, did this woman tell you what she was doing?
+All right. Back on June 8th, 1966, did this woman tell you what she was doing?
 
 [01:35:53] Caller 16:  
 In a roundabout way, yes. She did not come right out and say it.
@@ -1309,7 +1321,7 @@ Are you then compelled?
 Yes, you are. You, like I said, you have no choice. You become addicted, and you have to feed it.
 
 [01:36:20] Art Bell:  
-That's odd. I appreciate your call. Thank you. All right, there is another one. You know, I've been there. Have been novels written, and Rice writes them. We will do this subject on Dreamland coming up this Sunday. I am I am never disappointed in this audience, I mean, if you stick with it long enough, you're going to get the real thing. I mean, if there is really such a thing as vampires, and whether there is or not, it seems like an awful lot of people believe there that there is, and that they are such a thing. Isn't that something? East of the Rockies, you're on the air. Hello.
+That's odd. I appreciate your call. Thank you. All right, there is another one. You know, I've been- There have been novels written. Anne Rice writes them. We will do this subject on Dreamland coming up this Sunday. I am I am never disappointed in this audience, I mean, if you stick with it long enough, you're going to get the real thing. I mean, if there is really such a thing as vampires, and whether there is or not, it seems like an awful lot of people believe there that there is, and that they are such a thing. Isn't that something? East of the Rockies, you're on the air. Hello.
 
 [01:37:08] Caller 17 (Steve):  
 Hello, Art Bell.
