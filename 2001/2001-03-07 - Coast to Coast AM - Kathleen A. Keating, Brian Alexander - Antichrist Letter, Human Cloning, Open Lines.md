@@ -3851,7 +3851,7 @@ Can you imitate it? I mean, can you sort of right now imitate it, or even play a
 Oh, not right this second. No, I'll make a copy and send it to you if you want. Well, give me no strange words.
 
 [03:04:15] Art Bell:  
-Well, so so in other words, not English.
+Well, so in other words, not English.
 
 [03:04:18] Caller 36 (Tony):  
 Oh no, definitely not English. I went to see some psychics, and I think mostly they just take your money, nice chunks of it too.

@@ -332,7 +332,7 @@ It's in the film. Actually, it's very clearly described how far we got. We got t
 Can you give me a sense of the actual hardware that you did put together?
 
 [00:42:48] Charles Maxwell:  
-Yeah, so so what we did was we had we used I think twenty between twelve and twenty four neodymium magnets that we had to get actually cut to order.
+Yeah, so what we did was we had we used I think twenty between twelve and twenty four neodymium magnets that we had to get actually cut to order.
 
 [00:43:00] Art Bell:  
 Right.

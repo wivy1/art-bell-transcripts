@@ -38,7 +38,7 @@ It the light hit the belly, okay, but it didn't like reflect back, so we couldn'
 Well, yeah, I mean, it's going to zap the light, right?
 
 [00:18:54] Caller 1 (Dave):  
-Well, probably. Here's what I figure happened. It turned around to see what we're and figured, okay, they can't be intelligent because you know here we are with a utterly silent craft, probably running on you know magnetic, you know, a magnetic field, and these guys are going to paint us with a light and they're unarmed. Okay, let's just keep going, you know. Anyway, so so they left. But now here's the odd thing about it. Another odd thing was that partially trained aircraft control. So I know that most of every continental United States craft has to have a port and starboard light, green and red light, so another pilot can tell which way that craft is going.
+Well, probably. Here's what I figure happened. It turned around to see what we're and figured, okay, they can't be intelligent because you know here we are with a utterly silent craft, probably running on you know magnetic, you know, a magnetic field, and these guys are going to paint us with a light and they're unarmed. Okay, let's just keep going, you know. Anyway, so they left. But now here's the odd thing about it. Another odd thing was that partially trained aircraft control. So I know that most of every continental United States craft has to have a port and starboard light, green and red light, so another pilot can tell which way that craft is going.
 
 [00:19:24] Art Bell:  
 Correct.

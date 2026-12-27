@@ -1455,7 +1455,7 @@ Obviously, and from America, you've got to dial, I believe, zero one one. Prior 
 That's right.
 
 [01:38:10] Art Bell:  
-To get out of the country, so so there you are. All right. What I would like to have you do, Stan, is stand by. We're at the bottom of the hour, and we'll do one more half hour. How'd that be?
+To get out of the country, so there you are. All right. What I would like to have you do, Stan, is stand by. We're at the bottom of the hour, and we'll do one more half hour. How'd that be?
 
 [01:38:21] Stan Deyo:  
 Well, okay.

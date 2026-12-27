@@ -3850,7 +3850,7 @@ And and wait a minute, it goes beyond that. So it is a conscious distribution of
 That's right.
 
 [02:59:24] Art Bell:  
-Okay, so so short of that, you're not going to be prosecuted. And I think that man who just had on we had on, who's a internet provider, is overreacting.
+Okay, so short of that, you're not going to be prosecuted. And I think that man who just had on we had on, who's a internet provider, is overreacting.
 
 [02:59:34] Caller 37 (Mark):  
 Possibly so, but there are the thing about it is I've read a lot about this particular bill that's been going through, and there's a lot of discussion about it on the net, and the actual bill itself is up on the net, you know, and the full thing. But one of the things is is that there are other aspects to that particular bill that do cause problems with ISP, the service providers, and also they've set it up now so that they can survey in any locality a thousand telephone or data links at any given time from a remote area.

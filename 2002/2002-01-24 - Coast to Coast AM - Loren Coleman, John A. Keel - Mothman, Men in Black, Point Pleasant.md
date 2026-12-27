@@ -1175,7 +1175,7 @@ They're doing lots of that now.
 They're doing lots of that.
 
 [01:49:36] Art Bell:  
-Yeah, so so maybe a lot of what you saw then. I mean, what were you thinking then? Then the scientists weren't saying things like they are now. Other dimensions were pure science fiction, you know. Then so.
+Yeah, so maybe a lot of what you saw then. I mean, what were you thinking then? Then the scientists weren't saying things like they are now. Other dimensions were pure science fiction, you know. Then so.
 
 [01:49:52] John A. Keel:  
 Well, I was thinking a lot of things because I was totally baffled by all this, and it was very unsettling, because I couldn't talk about it much with other people. Certainly not with the people in West Virginia. Probably not.

@@ -353,7 +353,7 @@ So I encourage my audience to constantly, in the middle of a conversation, just 
 Art, actually, we say "assassination," "president," things like that.
 
 [00:39:35] Art Bell:  
-Oh jeez. All right. Well, anyway, so so onward to Area S-4. S-4, I guess is is it a paved road or a bumpy little ride?
+Oh jeez. All right. Well, anyway, so onward to Area S-4. S-4, I guess is is it a paved road or a bumpy little ride?
 
 [00:39:48] Bob Lazar:  
 It's a quite a bumpy little ride. It's a dirt road down there, follows along the base of the mountain, and coming up to the facility, it's right off of Papoose Dry Lake Bed. And there's a small mountain range on the side, and built right into the side of the mountain is the installation itself, the S-4 installation, and it's composed of hangar doors around one side, and then, I guess I believe on the east, no, on the south facing side, there's a is the main entrance into the facility.

@@ -1288,7 +1288,7 @@ Yeah.
 That's. Now, what do you do with that information? Other than perhaps come on a show like mine, where obviously your prediction is registered, or register it with somebody. Well, with this, you know, do you go to the authorities? I mean, to know something like this, to have knowledge of this, with your track record, you have responsibility, don't you, to do something? I mean, go to the authorities or what?
 
 [01:43:17] Alan Vaughan:  
-Well, no, the authorities will say, well, nobody can predict earthquakes, and they've said that many times, and including themselves, they can't predict earthquakes, so so they assume that nobody can.
+Well, no, the authorities will say, well, nobody can predict earthquakes, and they've said that many times, and including themselves, they can't predict earthquakes, so they assume that nobody can.
 
 [01:43:29] Art Bell:  
 You know who Jim Berk-

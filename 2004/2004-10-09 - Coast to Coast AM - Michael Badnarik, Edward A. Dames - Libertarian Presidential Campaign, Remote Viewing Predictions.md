@@ -1999,7 +1999,7 @@ It's come and gone off of American screens, but it airs in Germany. I think begi
 Really?
 
 [02:38:56] Ed Dames:  
-Yeah, yeah. I have a project there, and so so I guess I'll see it again with some friends in Germany.
+Yeah, yeah. I have a project there, and so I guess I'll see it again with some friends in Germany.
 
 [02:39:05] Art Bell:  
 Do you ever do foreign interviews? Do you do interviews for, for example, the German press?

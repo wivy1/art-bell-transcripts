@@ -722,7 +722,7 @@ Okay.
 Sure.
 
 [01:34:08] Edward A. Dames:  
-But so so these are the kinds of things that I was looking at, and it's really business as usual for me in some regards because, for instance, I was one of the first to penetrate a very high-level foreign decision-making body, a military body that was considered a threat to our country, and I use remote viewing to do it. This is similar, but this time the target knows you're looking at them, and the- and in the case of men, it didn't. And this target is different because their minds are brilliant. For instance, when I and my colleagues would attempt to overthrow a foreign regime,
+But so these are the kinds of things that I was looking at, and it's really business as usual for me in some regards because, for instance, I was one of the first to penetrate a very high-level foreign decision-making body, a military body that was considered a threat to our country, and I use remote viewing to do it. This is similar, but this time the target knows you're looking at them, and the- and in the case of men, it didn't. And this target is different because their minds are brilliant. For instance, when I and my colleagues would attempt to overthrow a foreign regime,
 
 [01:34:54] Art Bell:  
 Mm.

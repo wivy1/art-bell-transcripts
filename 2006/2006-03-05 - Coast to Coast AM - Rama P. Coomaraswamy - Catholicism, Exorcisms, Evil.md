@@ -2123,7 +2123,7 @@ Well, after I read the book review that was in the Minneapolis paper about Fathe
 Yes.
 
 [02:08:05] Caller 22:  
-Yes. He. It was listed in there. You know, someone that you know could be possessed by evil spirits, and you might not be aware of it. And then it went on to tell. you know, and I'm going. Oh my God, you know, because all these years it was 24 years I'd been married to him, and I mean, I thought I was pretty intelligent. I knew there's something wrong with my marriage, but I didn't know what. And anyways, so so what happened is that I asked him when he came home, you know, and he just looked at me. I said, "Are you?" I said, "I think I found out what's the matter with our marriage." I said, "I think," and I said it very calmly. I think you're possessed by evil spirits.
+Yes. He. It was listed in there. You know, someone that you know could be possessed by evil spirits, and you might not be aware of it. And then it went on to tell. you know, and I'm going. Oh my God, you know, because all these years it was 24 years I'd been married to him, and I mean, I thought I was pretty intelligent. I knew there's something wrong with my marriage, but I didn't know what. And anyways, so what happened is that I asked him when he came home, you know, and he just looked at me. I said, "Are you?" I said, "I think I found out what's the matter with our marriage." I said, "I think," and I said it very calmly. I think you're possessed by evil spirits.
 
 [02:08:46] Caller 22:  
 And he just looked at me and he went back to reading his paper. Well, that I thought I was going to get some. You know, when you do that to a man that's not even religious, you know, I figured I was going to really get it, and I didn't. And

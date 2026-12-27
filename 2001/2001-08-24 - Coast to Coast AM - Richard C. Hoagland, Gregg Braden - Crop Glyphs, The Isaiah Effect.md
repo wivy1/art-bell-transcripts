@@ -1475,7 +1475,7 @@ That's right. I remember. I remember that very well. Well, the information that 
 I think we've got a link to your website up there also.
 
 [01:50:26] Gregg Braden:  
-Okay, so so what we did just before the break, as amazing as it sounds, it falls well within the bounds of what we would expect to find the kinds of effects we would see if there is this all pervading field of energy, this holographic field or the quantum hologram, as many researchers are now calling it, that links us in ways and in realms and a non physical level that we're only beginning to understand.
+Okay, so what we did just before the break, as amazing as it sounds, it falls well within the bounds of what we would expect to find the kinds of effects we would see if there is this all pervading field of energy, this holographic field or the quantum hologram, as many researchers are now calling it, that links us in ways and in realms and a non physical level that we're only beginning to understand.
 
 [01:50:57] Art Bell:  
 I.e., everything is a collective.

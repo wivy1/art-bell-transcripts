@@ -1076,7 +1076,7 @@ Yeah.
 Yeah. Essentially, and well, that is that. There's really there's no legal difference in shooting to wound or shooting to kill. Using deadly force is using deadly force, whether you shot him the kneecap or you shot him in the head or you shot him in the hand. difference legally as far as whether you're allowed to use the gun. So it's not a situation to say, well, I know I wasn't allowed to use deadly force because my life wasn't threatened, so I just shot him in the knee. That that won't work.
 
 [01:30:12] Caller 5 (Ethan):  
-Okay, so so but you, if you are threatened, you can't shoot them in the kneecap. And I know in some cases if you shoot them in the kneecap, they'll lose their leg from the knee down.
+Okay, so but you, if you are threatened, you can't shoot them in the kneecap. And I know in some cases if you shoot them in the kneecap, they'll lose their leg from the knee down.
 
 [01:30:24] Alexander Jason:  
 Well, here's the problem with what you're saying. There's a lot of talk like that at the gun range, and people are always coming up with strategies like that. But the problem is, first of all, if you do that and you the police arrive, you say, well, you know, I I I shot him in the kneecap because I knew I would stop him and I wouldn't kill him or. If you have that presence of mind to think about what you're doing and to carefully aim and hit a narrow little thing like a kneecap, then they're going to question whether or not you really need to shoot this guy. Was this such an extreme, sudden event that with your life in imminent danger, and you said, "I think I'll shoot him in the kneecap"? It's not going to look good.

@@ -2447,7 +2447,7 @@ You know, it's funny that you just talked about that because I was going to ask 
 Oh no, I agree with that completely.
 
 [03:17:02] Caller 17:  
-Okay, so so I was wondering too if Neil, if the if that clicking and turning off, if that would help with any know, abilities a person has, that has to have to do with the brain.
+Okay, so I was wondering too if Neil, if the if that clicking and turning off, if that would help with any know, abilities a person has, that has to have to do with the brain.
 
 [03:17:19] Neil Slade:  
 Well, there's a-

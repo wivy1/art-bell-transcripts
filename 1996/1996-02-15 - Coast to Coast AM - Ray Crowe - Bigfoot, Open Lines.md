@@ -622,7 +622,7 @@ That's a beautiful song.
 Certainly is.
 
 [01:19:07] Caller 3:  
-Yeah. The thing you were saying earlier about AIDS, I think, as far as your compassionate heart to people that are sick, I think it's, I think it's, you're really on the right track. But I wonder if you're aware that in the scientific community, there's really no consensus about even what causes AIDS. This whole thing about the HIV virus being the cause of AIDS, and so so therefore we're worried about every little variation. Well, it is certainly.
+Yeah. The thing you were saying earlier about AIDS, I think, as far as your compassionate heart to people that are sick, I think it's, I think it's, you're really on the right track. But I wonder if you're aware that in the scientific community, there's really no consensus about even what causes AIDS. This whole thing about the HIV virus being the cause of AIDS, and so therefore we're worried about every little variation. Well, it is certainly.
 
 [01:19:37] Art Bell:  
 Sir, pause for a second. It is very. It is in question. There is controversy. I've had guests on the air here say HIV could no more cause AIDS than man and moon. There's not enough of it, and all the rest of it. Doctor Duesberg, I had on, but the fact of the matter is that when all is said and done, the people who die and contract the opportunistic diseases that finally do them in have the HIV virus present.

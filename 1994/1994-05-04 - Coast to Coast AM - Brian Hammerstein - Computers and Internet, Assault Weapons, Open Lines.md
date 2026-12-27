@@ -601,7 +601,7 @@ Uh-huh.
 Concentrate in your local area, and then when you gather strength there, you could branch out into other regions. Sounds like a great idea.
 
 [00:42:30] Caller 7:  
-It is. People are very excited about the idea, and as as but I don't know. And it's I've been charging just $3 a month, you know, to list your number. You know, so so it's certainly affordable.
+It is. People are very excited about the idea, and as as but I don't know. And it's I've been charging just $3 a month, you know, to list your number. You know, so it's certainly affordable.
 
 [00:42:44] Art Bell:  
 Then you might make money on both ends

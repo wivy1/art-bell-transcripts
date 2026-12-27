@@ -1028,7 +1028,7 @@ Yeah, let me explain so Art can and listeners can visualize it a little bit. Wha
 Sixty.
 
 [00:54:18] George Ure:  
-Sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the slice of bread, and over time you can see shifts of language this way.
+Sixty. Okay, so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the slice of bread, and over time you can see shifts of language this way.
 
 [00:54:55] Art Bell:  
 Shifts of language.
@@ -1262,7 +1262,7 @@ Yeah, and, Art, if I could, in the original web bot work, we did get some direct
 In Las Vegas.
 
 [01:15:20] George Ure:  
-In Las Vegas, so so so we you know, needless to say, it was it was mind-boggling to me when I woke up on my sailboat in San Francisco, where I was at the time, my wife and I were there. I woke up the morning of 9/11, watched it in the aft cabin of the boat, and called my friends and called Clif and said, "Did you see what happened? Yeah, and we're both sitting back going, "Wow, cool."
+In Las Vegas, so we you know, needless to say, it was it was mind-boggling to me when I woke up on my sailboat in San Francisco, where I was at the time, my wife and I were there. I woke up the morning of 9/11, watched it in the aft cabin of the boat, and called my friends and called Clif and said, "Did you see what happened? Yeah, and we're both sitting back going, "Wow, cool."
 
 [01:15:49] Clif High:  
 Well, I was particularly crushed because I lost my entire legal and patent team in the incident. They worked at Sidley Austin, which was pretty well.
@@ -2216,7 +2216,7 @@ But it could be something that that was picked up by Carnivore or any of the oth
 Yeah, could have been.
 
 [02:22:20] George Ure:  
-You know, so so we don't know, and they could just talk about going from England to America in an email, and that would be very specific. And I not want to be on that airplane myself.
+You know, so we don't know, and they could just talk about going from England to America in an email, and that would be very specific. And I not want to be on that airplane myself.
 
 [02:22:31] Clif High:  
 On the other hand, if we look at things from our bot perspective, if we had had the ability to do them in a native Arabic fashion, even if, in this case, the ones who have declared themselves to be the enemies of the Western world, the Al Qaeda, were using a cell structure, they still rely on familial relationships. So somebody, some Al Qaeda member's grandmother knows something and might make some slip in her language on the internet that the bot kind of stuff could pick up, even though she doesn't actually reference what her grandson is doing. We know something is up just because of the nature of the emotional values of her language has changed.

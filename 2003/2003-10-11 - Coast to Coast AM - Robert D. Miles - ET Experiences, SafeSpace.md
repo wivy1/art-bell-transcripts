@@ -648,7 +648,7 @@ That's right, and I think that everything we'll talk about tonight is not going 
 Okay. Well, so she's a friend. Then what?
 
 [00:59:22] Robert D. Miles:  
-She, so so she said to me that. She wanted me to go to a briefing.
+She, so she said to me that. She wanted me to go to a briefing.
 
 [00:59:30] Art Bell:  
 A briefing.

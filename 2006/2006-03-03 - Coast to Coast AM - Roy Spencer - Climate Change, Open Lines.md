@@ -719,7 +719,7 @@ Yeah, it is. But I could understand their position that I'm only speaking on wha
 Oh, that would be bad.
 
 [01:05:52] Roy Spencer:  
-Oh yeah, so so he's you know he's safe. It could be that they mishandled how the whole thing was handled afterwards, I don't know.
+Oh yeah, so he's you know he's safe. It could be that they mishandled how the whole thing was handled afterwards, I don't know.
 
 [01:06:03] Art Bell:  
 I had a guest on. I had a guest on who said, "Look, it was nothing more than some NASA admin person with a bit of irrational exuberance in protection of I don't know whatever that resulted in the whole dust up with Dr. Hansen."

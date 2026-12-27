@@ -227,7 +227,7 @@ Typhoons, actually
 Cyclones typhoons. The typhoons. That's right. Cyclones are big lows coming up the west coast about to land, called Isis. All right, so we're in the wind between Isis and Earl.
 
 [00:12:09] Art Bell:  
-Yeah, so so the weather guys are messing with you too, huh?
+Yeah, so the weather guys are messing with you too, huh?
 
 [00:12:11] Richard C. Hoagland:  
 I guess. Anyway, so we come out here, and the way we got the house is through another friend of mine who is former NSA, and he happens to know, and in fact is entertaining the afternoon we look at this house, Vance Davis, who at that point sits down and proceeds to tell me the extraordinary story of his military service, his transfer from the army to the NSA, his posting in Europe, and all the events that wound up with them being headline news for several weeks on CNN, and it turned out today when I talked to him that our mutual, you know, associate at Dames plays an interesting and pivotal role in this story, which I did not know about until this afternoon.

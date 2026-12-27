@@ -1903,7 +1903,7 @@ Animals come from a group soul situation. When you're talking, like about the bu
 Oh, it's true.
 
 [03:50:05] Robert Ghost Wolf:  
-Okay, so so telepathy is a very common thing, and it's not just in animals; it's in plants.
+Okay, so telepathy is a very common thing, and it's not just in animals; it's in plants.
 
 [03:50:10] Art Bell:  
 I know that everybody will laugh at me when I say this, and I don't care. But I have cats. I happen to enjoy cats. I have three of them. I have one that is a wild cat. This cat and I have become very close now, and I can literally communicate. I can project thoughts to this little guy, whose name is Comet. And when I do, his name is Comet. When I do, he calms. He begins to purr. He knows, so he's receiving that. I know people are going to think I'm totally whacked out, but I know better than that because I've done it again and again and again and again.

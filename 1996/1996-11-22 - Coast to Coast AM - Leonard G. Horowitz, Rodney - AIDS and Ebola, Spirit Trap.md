@@ -1699,7 +1699,7 @@ It gets in there, and you flip the switch and turn it on, and that's it.
 That's absolutely right.
 
 [02:01:07] Art Bell:  
-Oh man! All right, so so you didn't have the whole thing covered. How'd you end up finally covering it all?
+Oh man! All right, so you didn't have the whole thing covered. How'd you end up finally covering it all?
 
 [02:01:14] Rodney:  
 Well, my friend, he's an electrical engineer, and he's just taking the unit out of its housing and putting it in a housing that would broadcast the sound waves in a larger pattern, so cover the whole thing. Either that, or buying more units.

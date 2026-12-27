@@ -3167,7 +3167,7 @@ I'm not so sure about that. I wonder about that whether they're really good or n
 Well, I mean, there's always, you know, everything is of God. You know, it's all one. But essentially, you know, there are beings that are here to help us, and even what we may conceive as being bad, you know, there are teachers too, and that's the most important lesson that we have to learn.
 
 [02:44:33] Art Bell:  
-Well, so so no matter whether what happens to you as a result of them or God or anybody else is good or bad, it's a lesson. Schoolhouse Earth, that kind of thing, right?
+Well, so no matter whether what happens to you as a result of them or God or anybody else is good or bad, it's a lesson. Schoolhouse Earth, that kind of thing, right?
 
 [02:44:41] Caller 17:  
 Yeah, of course.

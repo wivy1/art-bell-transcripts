@@ -2197,7 +2197,7 @@ Yeah, he contained himself really well.
 I did. I was surprised when I listened to this how well I composed myself.
 
 [02:20:13] Art Bell:  
-Anyway, so so then a woman comes in?
+Anyway, so then a woman comes in?
 
 [02:20:15] Brendan Cook:  
 Yeah, it sounds like a younger woman, and you know you're going to hear her concern in this.

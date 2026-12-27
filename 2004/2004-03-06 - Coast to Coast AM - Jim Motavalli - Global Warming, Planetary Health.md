@@ -568,7 +568,7 @@ Sure.
 Through through gas bubbles that are held in this ice, and we've been able to do that, so we have a pretty good idea of what the climate was over 400,000 years. And there has never been an upward spike like we're seeing now.
 
 [00:54:39] Art Bell:  
-Okay, so so you're saying you believe that firmly, man's hand does or is playing a big part in what's beginning to happen now.
+Okay, so you're saying you believe that firmly, man's hand does or is playing a big part in what's beginning to happen now.
 
 [00:54:47] Jim Motavalli:  
 I think it's beyond scientific debate.

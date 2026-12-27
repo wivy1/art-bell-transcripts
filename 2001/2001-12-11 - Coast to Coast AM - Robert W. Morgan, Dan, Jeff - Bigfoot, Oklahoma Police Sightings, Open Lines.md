@@ -1931,7 +1931,7 @@ You know, the Vietnamese when they were hunting us, they could tell we were in t
 Yeah, I know.
 
 [02:51:41] Robert W. Morgan:  
-Okay, so so why not? So if I were shot down behind their lines, I just might, you know. If I just might. I'm going to live.
+Okay, so why not? So if I were shot down behind their lines, I just might, you know. If I just might. I'm going to live.
 
 [02:51:48] Art Bell:  
 Robert, bless you, my friend, and good night.

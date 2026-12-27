@@ -1895,7 +1895,7 @@ Well, that was a conventional way media used to react to this kind of thing, Dan
 As far as I can tell, they still do that way.
 
 [01:23:13] Art Bell:  
-Well, some do. The smirks are becoming fewer? Anyway, so so you had this encounter, this nighttime encounter, and now how in the world, how in heaven's name, did you get close enough to get a photograph like the one we've got up here?
+Well, some do. The smirks are becoming fewer? Anyway, so you had this encounter, this nighttime encounter, and now how in the world, how in heaven's name, did you get close enough to get a photograph like the one we've got up here?
 
 [01:23:30] Caller 13 (Dan Doty):  
 Ace was able to do it. We both took our turns trying to get close enough to this thing to get a picture of it. Or these creatures. We knew there was more than one.

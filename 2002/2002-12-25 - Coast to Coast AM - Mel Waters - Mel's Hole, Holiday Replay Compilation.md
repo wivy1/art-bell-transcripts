@@ -620,7 +620,7 @@ Well, well, the point is, is that I why I kept on thinking why would they take m
 Makes no sense.
 
 [00:27:44] Mel Waters:  
-Yeah, so so anyway, I run into this guy and I says, "Hey, you bought one of my belt buckles." He says, "Oh yeah, I love this thing." Anyway, so we take a look at it and we look at it, and basically the motif on there is I had three coins, you know, that I had affixed to it in bezels.
+Yeah, so anyway, I run into this guy and I says, "Hey, you bought one of my belt buckles." He says, "Oh yeah, I love this thing." Anyway, so we take a look at it and we look at it, and basically the motif on there is I had three coins, you know, that I had affixed to it in bezels.
 
 [00:27:59] Art Bell:  
 Right.
@@ -3401,7 +3401,7 @@ Initially, yeah,
 Wouldn't have dug the hole though. Oh, isn't that fascinating?
 
 [02:18:49] Mel Waters:  
-Yeah, and so so they finally get this thing out of the ground using multiple cranes, the biggest ones they can get. These guys, these things were like monster cranes. They get it up and they load it onto the biggest truck this guy had ever seen in his life. I mean, this was bigger than big, and they haul that thing away. It is like gone. You know, it's over there. You know, and so they just took the stove away. I don't know if he got a good look to see what the stove looked like, but they loaded whatever was in there, detached the chains from the hooks and stuff, and trucked this thing off.
+Yeah, and so they finally get this thing out of the ground using multiple cranes, the biggest ones they can get. These guys, these things were like monster cranes. They get it up and they load it onto the biggest truck this guy had ever seen in his life. I mean, this was bigger than big, and they haul that thing away. It is like gone. You know, it's over there. You know, and so they just took the stove away. I don't know if he got a good look to see what the stove looked like, but they loaded whatever was in there, detached the chains from the hooks and stuff, and trucked this thing off.
 
 [02:19:29] Art Bell:  
 All of this, in essence, just to get this burning ice.

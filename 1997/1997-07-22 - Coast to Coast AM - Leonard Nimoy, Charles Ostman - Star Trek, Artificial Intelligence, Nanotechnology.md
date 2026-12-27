@@ -1313,7 +1313,7 @@ Well, once again, this will take a bit of background, and forgive me for those t
 You're going to get ahead of people.
 
 [01:29:18] Charles Ostman:  
-I know. I'm trying my best. I'm forgive me, but I just have to set up the background so so we can evolve, quote unquote, to the current state of affairs. The impetus or the inspiration to and desire to spend money on this kind of technology really stem from the financial forecasting world, where the thought was, and I believe this is quite valid by today's standards, that the way to see something that could not ordinarily be seen or detected would be to use an evolvable entity whose response to the characteristics or dynamics embedded in a synthetic ecosystem would serve as a kind of a vicarious viewing tool.
+I know. I'm trying my best. I'm forgive me, but I just have to set up the background so we can evolve, quote unquote, to the current state of affairs. The impetus or the inspiration to and desire to spend money on this kind of technology really stem from the financial forecasting world, where the thought was, and I believe this is quite valid by today's standards, that the way to see something that could not ordinarily be seen or detected would be to use an evolvable entity whose response to the characteristics or dynamics embedded in a synthetic ecosystem would serve as a kind of a vicarious viewing tool.
 
 [01:29:55] Art Bell:  
 Let me, if I may, let me try and break that down. You're suggesting a developed intellect that would be able to forecast economic trends, so you could make money and predict the stock market. Is that about right?

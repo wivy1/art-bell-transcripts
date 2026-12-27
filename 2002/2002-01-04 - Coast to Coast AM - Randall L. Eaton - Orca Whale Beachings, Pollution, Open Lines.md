@@ -67,7 +67,7 @@ Yeah. Or there's no doubt about it. And so I looked for a long time, basically, 
 Of course, a couple of questions. One, when a whale hits the beach, surfaces on land. How long can it live?
 
 [00:07:50] Randall L. Eaton:  
-Well, it depends on the species. The really larger species are going to live less time because the weight of their body is going to smash their internal organs. The longer they're out of water, so so it's a matter of the animal. The orcas are fairly well built to withstand being out of water for a fairly long period of time.
+Well, it depends on the species. The really larger species are going to live less time because the weight of their body is going to smash their internal organs. The longer they're out of water, so it's a matter of the animal. The orcas are fairly well built to withstand being out of water for a fairly long period of time.
 
 [00:08:09] Art Bell:  
 So, how long then does it take an orca to die?

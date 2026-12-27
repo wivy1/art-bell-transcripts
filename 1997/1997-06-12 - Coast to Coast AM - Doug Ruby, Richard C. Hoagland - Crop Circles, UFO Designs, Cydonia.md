@@ -34,7 +34,7 @@ Even though, in other words, even though you have definitive opinions about extr
 And relating and mentioning the company. And they don't really mind. You can, you're absolutely entitled to your opinions, but please do not relate this to your business. And that's all they asked. It was a goof outside of his arena, but it happened after a warning, and they let him go.
 
 [00:10:31] Art Bell:  
-Yeah, so so there's nobody wants that to happen to you. What kind of planes do you generally fly? Can you say that?
+Yeah, so there's nobody wants that to happen to you. What kind of planes do you generally fly? Can you say that?
 
 [00:10:39] Doug Ruby:  
 The bigger airplanes, 727s on up.

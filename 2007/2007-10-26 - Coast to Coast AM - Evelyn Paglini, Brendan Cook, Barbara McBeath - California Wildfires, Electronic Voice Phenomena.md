@@ -1930,7 +1930,7 @@ What I hear is some somebody saying, "Help me." I hear, "Help me." I think a cou
 Oh yeah, yeah, and definitely we're definitely going to do that.
 
 [01:50:11] Art Bell:  
-Okay, so so you feel it's a drowning. It's a victim drowning in water.
+Okay, so you feel it's a drowning. It's a victim drowning in water.
 
 [01:50:19] Brendan Cook:  
 Yeah. Again, this goes back to it was just so hard to figure it out because you don't want to think that's what it is. And we ended up after we heard it, all of us came to the conclusion that's what we thought was happening.

@@ -411,7 +411,7 @@ Well, now wait a minute. So you didn't really have anything to expose to us abou
 Oh, you want me to expose something?
 
 [00:27:09] Art Bell:  
-Well, you just said you know one. I mean, so so what do you know?
+Well, you just said you know one. I mean, so what do you know?
 
 [00:27:16] Caller 3 (Charles):  
 It's pretty much you know even in the 33rd degree, Masonry is an old boy society more than anything else. And if you want to-
