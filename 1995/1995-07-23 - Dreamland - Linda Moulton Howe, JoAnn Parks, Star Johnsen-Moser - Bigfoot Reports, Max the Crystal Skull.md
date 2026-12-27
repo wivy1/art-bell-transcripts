@@ -187,7 +187,7 @@ We well understand most of you don't have a computer, so in the next issue of ou
 Max, the Crystal Skull, is next.
 
 [00:19:54] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222 or the wild card line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222 or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:20:25] Art Bell:  
 Now again, here I am, and into the land of crystal skulls in just a moment. Should be an interesting one. JoAnn, you are gonna tell us. We got a couple of minutes here. The scientists, what have they found out?
@@ -1045,6 +1045,6 @@ It's been a pleasure.
 [01:03:06] Art Bell:  
 All right, good night. And you'll be hearing from people. Believe me, you're going to be hearing from people. All right.
 
-Again, the Roswell photographs are due to appear in our newsletter, and I'm not exactly sure when the deadline is. So I'm telling you, get in now, get the newsletter now. It's just $29.95 a year. Max, we will try to get a GIF picture whisked together of Max. He is very odd, and we'll get that on the bulletin board and maybe in the newsletter. If you'd like to order the newsletter, the magic number to call right now or 24 hours a day. You've got to get it done. If it's busy, please keep trying. It's 1-800-917-4278 1-800-917-4278 or the bulletin board at area code 702-727-1709.
+Again, the Roswell photographs are due to appear in our newsletter, and I'm not exactly sure when the deadline is. So I'm telling you, get in now, get the newsletter now. It's just $29.95 a year. Max, we will try to get a GIF picture whisked together of Max. He is very odd, and we'll get that on the bulletin board and maybe in the newsletter. If you'd like to order the newsletter, the magic number to call right now or 24 hours a day. You've got to get it done. If it's busy, please keep trying. It's 1-800-917-4278, 1-800-917-4278 or the bulletin board at area code 702-727-1709.
 
 Behalf of all at the network who make Dreamland possible, thank you. And from the high desert, night, all.

@@ -2228,7 +2228,7 @@ That's 1-800-362-1670 or 1-888-682-7717.
 That's correct, and of course you can just send $12.95 to me in the mail. That's P.O. Box 6799, Denver, Colorado 80206, and the prices include all postage.
 
 [02:33:24] Art Bell:  
-Denver Colorado, the zip code again, please.
+Denver, Colorado. The zip code again, please.
 
 [02:33:26] Neil Slade:  
 80206\.

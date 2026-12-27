@@ -5,7 +5,7 @@
 **Topics:** Area 51, UFOs, Alien Propulsion
 
 [00:00:10] Unknown Speaker 1 (recording):  
-You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show locally, dial 383-8255. 383-8255. To call toll-free all across the West, dial 1-800-338-8255. The wildcard direct lines are area code 702-385-7214 385-7214. And finally, if you've never called the show before, try the first-time caller line at 702-385-7213. We invite you to participate on the Talk of the West, KDWN, and the CBC network. When your call is entered, please turn your radio down. Each caller will be allowed up to three minutes, giving more listeners a chance to join in.
+You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show locally, dial 383-8255. 383-8255. To call toll-free all across the West, dial 1-800-338-8255. The wildcard direct lines are area code 702-385-7214, 385-7214. And finally, if you've never called the show before, try the first-time caller line at 702-385-7213. We invite you to participate on the Talk of the West, KDWN, and the CBC network. When your call is entered, please turn your radio down. Each caller will be allowed up to three minutes, giving more listeners a chance to join in.
 
 [00:01:50] Art Bell:  
 From the flagship station of the CBC and BRN radio networks, KDWN, the 50,000-watt clear-channel voice of Las Vegas on 720. Good morning. We're just up past a full moon. We're here for all night talk radio, and we have on the telephone our guest for the evening, John Lear. Good morning, everybody. I'm Art Bell. This is Coast to Coast AM, and we're going to be here from now until 6 o'clock in the morning with some of the very strangest information that you've ever heard.
@@ -248,7 +248,7 @@ Come along with us, won't you please? We have oh probably 1,000 pieces of litera
 
 Here is the number.
 
-It's 1-800-638-1066. You can call it right now. 1-800-638-1066. Or here in Las Vegas, Good Times Travel that represents the incredibly efficient Princess Cruise Lines. That's how I thought of them on the trip. 878-8900 878-8900. And back now to John Lear. John, for the first time, as I was saying, they apparently have confirmed, or as much as they're able, the existence of a black hole.
+It's 1-800-638-1066. You can call it right now. 1-800-638-1066. Or here in Las Vegas, Good Times Travel that represents the incredibly efficient Princess Cruise Lines. That's how I thought of them on the trip. 878-8900, 878-8900. And back now to John Lear. John, for the first time, as I was saying, they apparently have confirmed, or as much as they're able, the existence of a black hole.
 
 [00:31:33] John Lear:  
 Now that the black hole is that hole into which at least $100 billion worth of defense budget is dumped, and the opening for this hole is in the center of the Nevada Test Site. It's called Area 51. I know all about that.
@@ -1050,7 +1050,7 @@ There's a lot of questions. People aren't sure whether they're going to turn up 
 The wedding itself is taking place in Scotland because the Church of England forbids divorced people remarrying in the church. This is 42-year-old Princess Anne's second marriage. The groom is 37-year-old Navy Commander Timothy Laurence. Also, rumor has it the recently separated Princess of Wales has decided to skip her sister.
 
 [01:39:45] Art Bell:  
-1-800-638-1066. Or Good Times Travel. The agent here for Princess Cruise Lines. Love boat, it is. You know, can be reached at 878-8900 878-8900. And back we go to John Lear. John, good morning again. All right, how you doing? Yup, for a few phone calls.
+1-800-638-1066. Or Good Times Travel. The agent here for Princess Cruise Lines. Love boat, it is. You know, can be reached at 878-8900, 878-8900. And back we go to John Lear. John, good morning again. All right, how you doing? Yup, for a few phone calls.
 
 [01:40:11] John Lear:  
 Ah, you bet.
@@ -1208,7 +1208,7 @@ Billy Meier and the Pleiades and something else. I forgot.
 [01:50:15] Art Bell:  
 Well, okay. Now I have too. I know Billy Meier was the third question. I tried to hold on to that figure and you tackle them in order.
 
-All right. I want to ask my audience something, John. I'd like to give some of the people you talked about at the beginning of the program who have seen these craft, including Bob Lazar, an opportunity to call in. So I'm asking everybody on the first-time caller line to please hold your calls, please hold your calls, and if Bob Lazar or any of the other people that John spoke about are out there, please try to call us at area codes 702-385-7213 7213. How does that sound, John?
+All right. I want to ask my audience something, John. I'd like to give some of the people you talked about at the beginning of the program who have seen these craft, including Bob Lazar, an opportunity to call in. So I'm asking everybody on the first-time caller line to please hold your calls, please hold your calls, and if Bob Lazar or any of the other people that John spoke about are out there, please try to call us at area codes 702-385-7213, 7213. How does that sound, John?
 
 [01:51:03] John Lear:  
 That sounds great. You know, Bob has taken so much flack from the public that you know he's just he's real gun shy. So I'm not sure whether he'll call in, but it would sure be nice.
@@ -2886,7 +2886,7 @@ Let me ask you, the business owner, would you like to advertise to over 750,000 
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [03:41:27] Art Bell:  
-Good morning, and welcome back to the show-the one you waited for and have certainly received this morning. If you want a copy of this show, you want a copy of this show. I really know already that I'm about to save myself a whole lot of trouble because everybody will be calling up saying my tape recorder wouldn't work. If you want a copy of this show or any other show that we do here, are you ready to write? You have your pencil. Oh, I hope so. Please write this number down. Please don't call all over the place asking for this number, because this is the only place you can get it. If you want a copy of this show, you can get it by calling right now or anytime. Area code 702-873-3821 3821. Let me give that again. For a copy of this show or any other that we've done, you can call right now. Area code 702-873-3821. Having done that carefully, I know a lot of you still missed it, and we'll want that number. Oh well. Good morning again, John.
+Good morning, and welcome back to the show-the one you waited for and have certainly received this morning. If you want a copy of this show, you want a copy of this show. I really know already that I'm about to save myself a whole lot of trouble because everybody will be calling up saying my tape recorder wouldn't work. If you want a copy of this show or any other show that we do here, are you ready to write? You have your pencil. Oh, I hope so. Please write this number down. Please don't call all over the place asking for this number, because this is the only place you can get it. If you want a copy of this show, you can get it by calling right now or anytime. Area code 702-873-3821, 3821. Let me give that again. For a copy of this show or any other that we've done, you can call right now. Area code 702-873-3821. Having done that carefully, I know a lot of you still missed it, and we'll want that number. Oh well. Good morning again, John.
 
 [03:42:41] John Lear:  
 All right, how you doing?

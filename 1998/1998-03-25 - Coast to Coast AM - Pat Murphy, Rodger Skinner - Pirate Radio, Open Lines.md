@@ -14,7 +14,7 @@ So you can start up your own little very short range broadcast station, and perh
 
 It is, I'll tell you this, a remarkably stable transmitter. I mean, remarkably stable and absolutely legal in its present configuration. And it will transmit just absolutely a remarkably clean. It's actually the FX-200 sounds as good as any FM station that you will hear. So your imagination is all that limits you with the FX-200? It's a one-night-only sale in honor of this broadcast.
 
-$39.95 includes shipping to all 50 states. If you want one, you better note down because I will not be advertising this tomorrow. The number to call at 7:30 in the morning is 1-800-522-8863 1-800-522-8863. The C. Crane Company.
+$39.95 includes shipping to all 50 states. If you want one, you better note down because I will not be advertising this tomorrow. The number to call at 7:30 in the morning is 1-800-522-8863, 1-800-522-8863. The C. Crane Company.
 
 Well, in honor of Pat Murphy, who asked about my T-shirt, I took a good close-up shot of the back of my T-shirt for Pat, and I've left it up there, and all of you can see it if you wish. I love wearing creative T-shirts, so it's up there on the studio cam right now. That's in honor of Pat Murphy coming on the radio and sticking his neck out a hundred miles. Thank you, Pat.
 

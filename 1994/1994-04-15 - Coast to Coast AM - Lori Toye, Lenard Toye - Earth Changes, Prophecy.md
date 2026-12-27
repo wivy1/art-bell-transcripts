@@ -1320,7 +1320,7 @@ Okay. Do you want to give out your number again for the map?
 [01:25:55] Lori Toye:  
 Yes, I would. For those listening, you can call this evening. Our secretary has graciously donated some time to come in. 602-474-1341.
 
-And for folks who don't want to do the long-distance phone calling, you can always write us. Post Office Box 2511 Payson Arizona 85547.
+And for folks who don't want to do the long-distance phone calling, you can always write us. Post Office Box 2511, Payson, Arizona 85547.
 
 [01:26:19] Art Bell:  
 All right, to the phone lines again, and on our toll-free line, you're on the air with Lori Toye. Good morning.

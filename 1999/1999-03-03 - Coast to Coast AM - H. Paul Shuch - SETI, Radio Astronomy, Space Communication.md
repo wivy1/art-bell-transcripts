@@ -1249,7 +1249,7 @@ And that may be a little bit intimidating. I know a lot of people out there are 
 Really?
 
 [01:55:11] H. Paul Shuch:  
-In fact, several of our coordinators are listening tonight. One of our more active ones, who's got a great station on the air, Steve Carver in Little Rock. Hi, Steve. I know you're listening. And our coordinators build stations and demonstrate them to other interested members. You do have to be a member because we are a membership-supported organization, and if you want a membership brochure, just drop us a note to an email to `radio@setileague.org`, or you can mail us P.O. Box 555, P.O. Box 555, Department R, in Little Ferry, as in small boat Little Ferry New Jersey, USA. The zip is 07643.
+In fact, several of our coordinators are listening tonight. One of our more active ones, who's got a great station on the air, Steve Carver in Little Rock. Hi, Steve. I know you're listening. And our coordinators build stations and demonstrate them to other interested members. You do have to be a member because we are a membership-supported organization, and if you want a membership brochure, just drop us a note to an email to `radio@setileague.org`, or you can mail us P.O. Box 555, P.O. Box 555, Department R, in Little Ferry, as in small boat, Little Ferry, New Jersey, USA. The zip is 07643.
 
 [01:55:53] Art Bell:  
 And we will repeat that, folks.

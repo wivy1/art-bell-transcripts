@@ -215,7 +215,7 @@ All right, hang tight. We'll be right back. From the high desert, an area near D
 The Talk Station, AM 1500 KSTP.
 
 [00:20:12] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here is Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here is Art Bell.
 
 [00:20:45] Art Bell:  
 Once again, here I am. That's got to be a classic, absolute classic. A Bigfoot, a photograph, and by the way, Keith is looking now through the Naples News website, and we're going to see if we can get a link to it asap. Bigfoot, all kinds of witnesses, men in black, helicopters-a real classic, Linda.
@@ -350,7 +350,7 @@ I want to take one second out and tell everybody that in a few moments there's a
 AM 1500 KSTP.
 
 [00:43:54] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:44:18] Art Bell:  
 That's what it is. I'm Art Bell. My guest is Budd Hopkins, and he'll be back in a moment. Well, we've searched the Naples News website with no luck. If anybody out there has that particular photograph of Bigfoot, I would really appreciate it if you would send it to me at `ArtBell@aol.com` or my diligent webmaster Keith Rowland at Keith R. That's K E I T H R, all lowercase at `primenet.com`. We're trying to get hold of that photograph, Martin. Well, I guess you know when you're getting close because they begin coming after you, as they have come after me, as they have come after Budd Hopkins, and as I guess the whole thing is going to escalate. But Budd, let's turn away from this stupid war that's going on, and let's talk about what's really going on and what's really important. And you, last time you were on the program, I'm trying to remember when it was.

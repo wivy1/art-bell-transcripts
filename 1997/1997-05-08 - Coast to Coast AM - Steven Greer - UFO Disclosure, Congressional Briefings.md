@@ -496,13 +496,13 @@ Well, it's a suggested letter, although we tell people they usually work best if
 All right, I want to urge people then- I've got millions of people who have my website marked, you know, as a favorite or whatever, and they're used to going to it on a daily basis. So folks, go down to the scheduled guests area and simply click on where it says Steven Greer CSETI, and you'll go directly over to his website. My website is `www.artbell.com`. That's `www.artbell.com`, and that will get you directly to the CSETI website, and I think you ought to do it. Now, what about for all of those people out there who don't have computers?
 
 [01:03:55] Steven Greer:  
-Well, I would say that they should write us at PO Box one five four zero one Asheville North Carolina two eight eight one three.
+Well, I would say that they should write us at PO Box one five four zero one, Asheville, North Carolina, two eight eight one three.
 
 [01:04:06] Art Bell:  
 You better do that again. Should they address it to you or just CSETI?
 
 [01:04:09] Steven Greer:  
-The CSETI. CSETI PO Box one five four zero one one five four zero one and that's Asheville North Carolina Asheville two eight eight one three. And I would ask that people who have information regarding military and intelligence or aerospace contractor witnesses to this subject who would like to join with the dozens of others that we have found that they call me, but that they use this number only for that purpose because we just don't have the staff to answer everyone's questions.
+The CSETI. CSETI PO Box one five four zero one, one five four zero one, and that's Asheville, North Carolina. Asheville, two eight eight one three. And I would ask that people who have information regarding military and intelligence or aerospace contractor witnesses to this subject who would like to join with the dozens of others that we have found that they call me, but that they use this number only for that purpose because we just don't have the staff to answer everyone's questions.
 
 [01:04:44] Art Bell:  
 In other words, you are talking now about people of the type you've been describing that you've already got this morning that might be holding information that they might otherwise take to their graves.

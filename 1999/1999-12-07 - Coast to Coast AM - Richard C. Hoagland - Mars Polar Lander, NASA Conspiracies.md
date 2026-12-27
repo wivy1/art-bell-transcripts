@@ -1175,7 +1175,7 @@ Now, if Pat were to add to his arsenal of weapons, taking back the Constitution 
 Right.
 
 [01:37:54] Richard C. Hoagland:  
-He would resonate with an awful lot of people, and you don't have to believe again. The art of politics is you don't believe everything somebody says, but you ally yourselves with those that have a chance of striking a blow for your freedom. So here's Pat Buchanan's number: 703-734-2705. Area code 703 there in Arlington Virginia 734-2705 now somewhere around here I have the number for the Libertarian Party. Are you still a Libertarian? Art?
+He would resonate with an awful lot of people, and you don't have to believe again. The art of politics is you don't believe everything somebody says, but you ally yourselves with those that have a chance of striking a blow for your freedom. So here's Pat Buchanan's number: 703-734-2705. Area code 703 there in Arlington, Virginia, 734-2705. Now somewhere around here I have the number for the Libertarian Party. Are you still a Libertarian? Art?
 
 [01:38:28] Art Bell:  
 I sure am.

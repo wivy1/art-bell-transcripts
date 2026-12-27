@@ -758,7 +758,7 @@ Yep.
 Yes, I was certainly in that the fairly in fact at the beginning I think if I recall correctly so so that's really something to see I guess if you get to go to a conference and Peter is there you've got a chance of seeing it I'm sorry we can't see it on the web and I wish that those people at that TV station could be talked into releasing it eventually I suppose it'll become public domain someday
 
 [01:28:59] Peter Davenport:  
-I presume I don't know what the laws dictate on that but it is really dramatic sighting material and the interesting thing about the video is that as that object passes over Ontario Canada You can see a very subtle object that streaks from ground level up and appears to merge with the object.
+I presume I don't know what the laws dictate on that but it is really dramatic sighting material and the interesting thing about the video is that as that object passes over Ontario, Canada, you can see a very subtle object that streaks from ground level up and appears to merge with the object.
 
 [01:29:26] Art Bell:  
 Merge. Merge. Merge. All right. In these 21 years that you've been doing all this, have you ever been contacted by the U.S. government in any form? And if so, what did they say?

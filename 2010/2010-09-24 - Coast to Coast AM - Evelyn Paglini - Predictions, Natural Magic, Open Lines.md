@@ -686,7 +686,7 @@ Good,
 And that's at Mystical Blend, PO Box 57932, Sherman Oaks, California 91413.
 
 [01:20:54] Art Bell:  
-Okay, let's see if I've got that. Mystical Blend, PO Box 57932, Sherman Oaks California, 91413.
+Okay, let's see if I've got that. Mystical Blend, PO Box 57932, Sherman Oaks, California, 91413.
 
 [01:21:06] Evelyn Paglini:  
 Yes.
