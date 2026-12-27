@@ -454,10 +454,16 @@ I mean that's quite a boast, Steve.
 It is, but everything that I will say can I will always turn out to be true within a not too distant future.
 
 [00:49:34] Art Bell:  
-All right. Give me a couple real good, hard, close-in items that are going to happen so we can test you. All
+All right. Give me a couple...
+
+[00:49:35] Caller 4 (Steve):  
+Mm-hmm.
+
+[00:49:35] Art Bell:  
+Real good, hard, close-in items that are going to happen so we can test you.
 
 [00:49:39] Caller 4 (Steve):  
-Right. Well, first of all, Al Gore will probably be assassinated if he is elected president. But then again, so so either will he or will George Bush, because there is a assassination cycle that is about to commence, and that may, if it is not controlled properly, result in the dissolution of the United States by 2007 at the latest, and it will be replaced by
+All right. Well, first of all, Al Gore will probably be assassinated if he is elected president. But then again, so so either will he or will George Bush, because there is a assassination cycle that is about to commence, and that may, if it is not controlled properly, result in the dissolution of the United States by 2007 at the latest, and it will be replaced by
 
 [00:50:09] Art Bell:  
 The new world order

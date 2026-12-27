@@ -1616,28 +1616,55 @@ My point is that given that this solar system has had obviously intelligent acti
 Yes, sir.
 
 [02:25:44] Richard C. Hoagland:  
-Where on the one side of the line things were going along, and then suddenly there's a whole missing planet. Yep. Everything goes downhill from that point, and that's why it's critical to verify if Tom Van Flandern's right.
+Where on the one side of the line things were going along, and then suddenly there's a whole missing planet.
+
+[02:25:49] Art Bell:  
+Yep.
+
+[02:25:50] Richard C. Hoagland:  
+Everything goes downhill from that point, and that's why it's critical to verify if Tom Van Flandern's right.
 
 [02:25:58] Art Bell:  
-All right, Richard. If Van Flandern is correct, and there was a planet that blew up, blew to smithereens, blown up, blown up. All
+All right, Richard. If Van Flandern is correct, and there was a planet that blew up, blew to smithereens.
 
-[02:26:07] Unknown Speaker 8:  
-Right, blown
+[02:26:04] Richard C. Hoagland:  
+Was blown up.
+
+[02:26:05] Art Bell:  
+Blown up. All right, blown up.
 
 [02:26:07] Richard C. Hoagland:  
-Up. Was
+Was detonated deliberately.
 
 [02:26:07] Art Bell:  
-Definitely blown up, detonated.
+All right, fine, blown up, detonated.
 
 [02:26:10] Richard C. Hoagland:  
 As a possibility.
 
 [02:26:11] Art Bell:  
-All right. Let's say, for the sake of conversation, that that is an accurate model. Is this thing I describe now, loosely called the quickening? Is that a direct result? In other words, are we in the process of repeating that ancient history again, and is the quickening that process?
+All right. Let's say, for the sake of conversation, that that is an accurate model. Is this thing I describe now, loosely called the quickening? Is that...
+
+[02:26:23] Richard C. Hoagland:  
+It's a direct result.
+
+[02:26:24] Art Bell:  
+In other words, are we in the process of repeating that ancient history again, and is the quickening that process?
 
 [02:26:32] Richard C. Hoagland:  
-It's on a much smaller scale, and again, I'm now talking about this physics we've been working on. And what happens, you see, is that when, and this is hard to describe without diagrams, but if you look at the solar system as a system, which at one point, prior to this catastrophe, which is of unimaginable consequences and magnitude, was in tune, was in tune, harmonious system. Remember Kepler's phrase, "the harmony of the spheres, the music of the spheres." Yes, sir. This was a poetic metaphor for a physics that related all the solar system objects to each other at a level where each interacted like a piece of well oiled machinery in its place, in its orbit, with its frequency, doing what it was designed to do. Now, you take one of those components out, you blow it up. The rest of the system notices that something's missing. It's like any well well crafted piece of machinery. You take a gear out, you take you know sprockets out, you take the you you you detune your carburetor or whatever, and what used to run smoothly runs badly if at all, or runs downhill, or grinds to a shuddering halt. In other words, if you gum up the machinery, things don't work. And removing a major planet in the planetary system, in terms of what we've now reconstructed for this physics, had shattering and overwhelming long-term consequences. Not only physical terms of the geology of other worlds, in terms of axes, planetary axes flipping back and forth, searching for an equilibrium that can't be found, but also a profound effect on psychology, on extinctions, on appearance of strange organisms, on the disappearance of other organisms, on aberrations of weather and vagaries of geology, all of which rises and falls in a series of short and long term cycles, as the system as a whole is desperately trying to reach a new equilibrium, which it can never find.
+It's on a much smaller scale, and again, I'm now talking about this physics we've been working on. And what happens, you see, is that when, and this is hard to describe without diagrams, but if you look at the solar system as a system, which at one point, prior to this catastrophe, which is of unimaginable consequences and magnitude, was in tune, was in tune, harmonious system. Remember Kepler's phrase, "the harmony of the spheres, the music of the spheres."
+
+[02:27:07] Art Bell:  
+Yes, sir.
+
+[02:27:07] Richard C. Hoagland:  
+This was a poetic metaphor for a physics that related all the solar system objects to each other at a level where each interacted like a piece of well oiled machinery in its place, in its orbit, with its frequency, doing what it was designed to do. Now, you take one of those components out, you blow it up. The rest of the system notices that something's missing. It's like any well well crafted piece of machinery. You take a gear out, you take you know sprockets out, you take the you you you detune your carburetor or whatever, and what used to run smoothly runs badly if at all,
+
+[02:27:51] Art Bell:  
+Mm-hmm.
+
+[02:27:51] Richard C. Hoagland:  
+Or runs downhill, or grinds to a shuddering halt. In other words, if you gum up the machinery, things don't work. And removing a major planet in the planetary system, in terms of what we've now reconstructed for this physics, had shattering and overwhelming long-term consequences. Not only physical terms of the geology of other worlds, in terms of axes, planetary axes flipping back and forth, searching for an equilibrium that can't be found, but also a profound effect on psychology, on extinctions, on appearance of strange organisms, on the disappearance of other organisms, on aberrations of weather and vagaries of geology, all of which rises and falls in a series of short and long term cycles, as the system as a whole is desperately trying to reach a new equilibrium, which it can never find.
 
 [02:28:55] Art Bell:  
 Richard, where do you think we are in that cycle now?
@@ -1750,7 +1777,7 @@ If that's true, what else might also be a blind alley?
 [02:34:40] Art Bell:  
 All right. We will consider that. Stay right where you are. To get my book, The Quickening, or Richard's materials, including the Monuments of Mars, call 1-800-864-7991. I'm Art Bell, and this is CBC.
 
-[02:34:59] Unknown Speaker 9:  
+[02:34:59] Unknown Speaker 8:  
 Five
 
 [02:35:11] Art Bell:  
@@ -1793,13 +1820,13 @@ Should I tell you?
 Well, yes.
 
 [02:38:09] Richard C. Hoagland:  
-This reminds me of that old joke about from my grandmother during the Depression when there wasn't a lot of food, and they were having guests over, and one of the young guys, one of the young kids, was trying to help with setting up the table, and my grandmother said to him, "Now look, there really isn't enough. I want our guests to have seconds. So if I pass you the potatoes, and I say, 'Will you have some more?' Then you can have some more. If I pass them and I say, 'Won't you have some more?' That means there's not enough to go around. You're supposed to, you know, pass them."
+This reminds me of that old joke about from my grandmother during the Depression when there wasn't a lot of food, and they were having guests over, and one of the young guys, one of the young kids, was trying to help with setting up the table, and my grandmother said to him, "Now look, there really isn't enough. I want our guests to have seconds. So if I pass you the potatoes, and I say, 'Will you have some more?' Then you can have some more. If I pass them and I say, 'Won't you have some more?' That means there's not enough to go around. You're supposed to, you know, pass them on."
 
-[02:38:43] Unknown Speaker 10:  
-Decline,
+[02:38:43] Art Bell:  
+Decline, yes.
 
 [02:38:43] Richard C. Hoagland:  
-Yes. So dinner comes and dinner is served, and eventually my grandmother, you know, passes the potatoes around and says, you know, "Won't you have some more?" And he sits there and he looks at the ceiling and he says, "Let's see now. Will I or won't I?" Will I or won't I tell you how we got information to Ted Koppel?
+So dinner comes and dinner is served, and eventually my grandmother, you know, passes the potatoes around and says, you know, "Won't you have some more?" And he sits there and he looks at the ceiling and he says, "Let's see now. Will I or won't I?" Will I or won't I tell you how we got information to Ted Koppel?
 
 [02:39:07] Art Bell:  
 Well, I'll have some more.
@@ -1945,7 +1972,7 @@ Well, actually, I have new data. There's another data point.
 [02:51:06] Art Bell:  
 All right, another data point we shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be The Monuments of Mars, or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day 1-800-864-7991. That's 1-800-864-7991. From the High Desert, this is CBC.
 
-[02:52:05] Unknown Speaker 11 (recording):  
+[02:52:05] Unknown Speaker 9 (recording):  
 The talk station, AM 1500 KSTP.
 
 [02:52:46] Ross Mitchell (recording):  

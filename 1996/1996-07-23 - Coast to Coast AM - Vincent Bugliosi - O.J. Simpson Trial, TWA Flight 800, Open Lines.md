@@ -2771,22 +2771,28 @@ It's Steve in Phoenix. How you doing?
 Okay, Steve.
 
 [03:03:37] Caller 32 (Steve):  
-Listen, I moved. I've got an air conditioner. I can think. You know, I've got my own private entrance. I'm
+Listen, I moved. I've got an air conditioner. I can think. You know, I've got my own private entrance.
 
 [03:03:44] Art Bell:  
-Sure the audience in America's interested.
+It was too hot, you...
 
-[03:03:46] Caller 32 (Steve):  
-You mean that?
+[03:03:44] Caller 32 (Steve):  
+I'm sure the audience in America's interested in that.
 
-[03:03:47] Art Bell:  
-Yeah, I'm sure they are. It was actually too hot for you to think before.
+[03:03:46] Art Bell:  
+You mean... Yeah, I'm sure they are, Steve.
+
+[03:03:47] Caller 32 (Steve):  
+Listen, I want to tell you something.
+
+[03:03:48] Art Bell:  
+You mean it was... It was actually too hot for you to think before?
 
 [03:03:53] Caller 32 (Steve):  
 No, I really-it was a terrible setup. I had a lot of noisy drug addict neighbors always doing their business when you were on.
 
 [03:04:00] Art Bell:  
-I see. Anyway, what's on your mind?
+I see. Anyway, what's on your mind, Steve?
 
 [03:04:02] Caller 32 (Steve):  
 Okay, what's on my mind? I'll tell you what's on my mind. That-that lady that just called before the first one, she was a tad irritating. I've gone out with women like that, and they do put words in your mouth. You're not warlike. We have to. Let me get to the airplane. That's what I'm thinking of. That was blowing up. Okay.

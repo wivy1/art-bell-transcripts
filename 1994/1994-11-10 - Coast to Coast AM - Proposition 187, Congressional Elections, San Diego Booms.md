@@ -475,10 +475,10 @@ Oh yeah, that'd be great. Yeah, bring over a little briefcase full of test tubes
 Oh yeah, and that would make a good show.
 
 [00:41:51] Art Bell:  
-Great, great, John. All
+Great, great, John.
 
 [00:41:52] Caller 7 (John):  
-Right, and just one thing, you know, it's like this 187 business.
+All right, and just one thing, you know, it's like this 187 business.
 
 [00:41:57] Art Bell:  
 Yes.

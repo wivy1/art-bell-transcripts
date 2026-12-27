@@ -1875,7 +1875,13 @@ Oh,
 And we are negotiating for you know the right road blockages and the police and so forth like that.
 
 [01:22:34] Art Bell:  
-Don't you think the authorities would be concerned? Well, sure. You know, just send this robot troop down high Interstate 15. We have. Isn't that going to be hard to get permission for?
+Don't you think the authorities would be concerned? Well, sure. You know, just send this robot troop down high Interstate 15.
+
+[01:22:45] Ron Fink:  
+We have...
+
+[01:22:46] Art Bell:  
+Isn't that going to be hard to get permission for?
 
 [01:22:48] Ron Fink:  
 There's a device that's known in the industry as an e-stop box. It's basically a black box that you have to hook into your vehicle.
@@ -1884,7 +1890,13 @@ There's a device that's known in the industry as an e-stop box. It's basically a
 Yes.
 
 [01:22:56] Ron Fink:  
-And you don't have control over the black box. The people who are hosting the event have control over the black box. Right. And if you go out of range or out of line of sight,
+And you don't have control over the black box. The people who are hosting the event have control over the black box.
+
+[01:23:05] Art Bell:  
+Right.
+
+[01:23:06] Ron Fink:  
+And if you go out of range or out of line of sight,
 
 [01:23:10] Art Bell:  
 Yes.
