@@ -241,13 +241,7 @@ Well, it stated that I was ready to be disconnected.
 What?
 
 [00:21:41] Caller 3 (Dave):  
-Yeah. But the ironic thing about it was, it said I had to have my bill paid in full by January 1, '00.
-
-[00:21:49] Art Bell:  
-And?
-
-[00:21:50] Caller 3 (Dave):  
-I called them, and they said, "Well, their computer screwed up."
+Yeah. But the ironic thing about it was, it said I had to have my bill paid in full by January 1, '00. And I called them, and they said, "Well, their computer screwed up."
 
 [00:21:53] Art Bell:  
 Well, were they threatening to disconnect you because you weren't paying them? Was that it?
@@ -255,8 +249,8 @@ Well, were they threatening to disconnect you because you weren't paying them? W
 [00:21:58] Caller 3 (Dave):  
 No, actually, I was current. The computer just screwed up, but that was what the bill stated there. The paper stated.
 
-[00:22:05] Art Bell:  
-Really?
+[00:22:04] Art Bell:  
+Wow! Really?
 
 [00:22:06] Caller 3 (Dave):  
 Yeah. The other thing I wanted to call you about was when you played the 911 tapes from Youngstown.
@@ -313,10 +307,16 @@ Oh.
 I meant the craft. In other words, at the treatment center there.
 
 [00:23:21] Caller 3 (Dave):  
-No, I, like I said, I don't know what it was. It's the only time I ever saw it. This was probably six years ago, something like that.
+No, I, like I said, I don't know what it was. It's the only time I ever saw it. This was probably six years ago, something like that. So-
 
 [00:23:32] Art Bell:  
-Had it been human waste, I would have understood completely. E.T., you know, would have some sort of interest in human waste products. All right. Well, thank you very much for the call, and take care. They would want to understand us from A to Z, and that would include the P for poop, right? Poop check. Hovering saucer. Wildcard line, you're on the air.
+Had it been human waste, I would have understood completely. E.T., you know, would have some sort of interest in
+
+[00:23:38] Caller 3 (Dave):  
+Yeah.
+
+[00:23:38] Art Bell:  
+human waste products. All right. Well, thank you very much for the call, and take care. They would want to understand us from A to Z, and that would include the P for poop, right? Poop check. Hovering saucer. Wildcard line, you're on the air.
 
 [00:23:53] Caller 4 (Jeff):  
 Yeah, Art.
@@ -514,10 +514,10 @@ Yes.
 And they had actually admitted that we have a new type of weapon that they had already used.
 
 [00:28:49] Art Bell:  
-Oh, apparently so. Yes.
+Oh, apparently so. Yes. Yes. Yes.
 
 [00:28:52] Caller 7:  
-Yes. Yes. Well, now that just proves the theory that we have all kinds of things that we really don't know about.
+Well, now that just proves the theory that we have all kinds of things that we really don't know about.
 
 [00:28:58] Art Bell:  
 Of course we do. Did you ever doubt that for a second?
@@ -628,25 +628,49 @@ Yes.
 You know, the night the bombing started, the first thing we did was we flew an Aurora over Belgrade and just zapped them with an EMP. We have a pulse generator. There's no question about that.
 
 [00:33:36] Art Bell:  
-Oh, I believe it's true, but how do you imagine that could be done? What kind of technology, short of nuclear, would produce an EMP of that strength?
+Oh, I believe it's true, but how do you imagine that could be done? What kind of technology,
+
+[00:33:42] Caller 9 (Sasquatch):  
+Easily done.
+
+[00:33:42] Art Bell:  
+short of nuclear, would produce an EMP of that strength?
 
 [00:33:46] Caller 9 (Sasquatch):  
-Of that- Exactly, of that strength.
+Of that- Exactly, of that strength. You just hit the right word.
 
 [00:33:49] Art Bell:  
-That's the key phrase. I know. I know. I mean-
+That's the key phrase. I know. I know. I know. I mean-
 
 [00:33:52] Caller 9 (Sasquatch):  
-Pulse generator, and-
+We have a pulse generator, and, well-
 
-[00:33:53] Art Bell:  
-Well, the police right now.
+[00:33:54] Art Bell:  
+The police right now-
 
 [00:33:55] Caller 9 (Sasquatch):  
 You saw the STS-80, right?
 
 [00:33:56] Art Bell:  
-The police- Yes, I did. The police right now are working- Actually have something that almost works will stop your car in its tracks with an EMP. I know about that, but we're talking about such a scale here that it's hard to believe that they- What kind of power source could drive something that big?
+The police- Yes, I did. The police right now are working- Actually have something that almost works will stop your car in its tracks
+
+[00:34:04] Caller 9 (Sasquatch):  
+Yes.
+
+[00:34:04] Art Bell:  
+with an EMP.
+
+[00:34:05] Caller 9 (Sasquatch):  
+Well, the-
+
+[00:34:05] Art Bell:  
+I know about that, but we're talking about such a scale here
+
+[00:34:09] Caller 9 (Sasquatch):  
+Mm-hmm.
+
+[00:34:10] Art Bell:  
+that it's hard to believe that they- What kind of power source could drive something that big?
 
 [00:34:16] Caller 9 (Sasquatch):  
 A satellite, and this is a directed satellite through the- Not AWACS, but through the Aurora, and Aurora is hovering around, you know, just loitering, being silent and of course unobserved, and Aurora gets the pickups from the satellite and downloads it into Belgrade or whatever the target is, and zap! Your lights go out. They can do that to them. They can do it to us.
@@ -655,25 +679,31 @@ A satellite, and this is a directed satellite through the- Not AWACS, but throug
 So, are you saying that the EMP pulse was generated from the satellite, not the Aurora?
 
 [00:34:49] Caller 9 (Sasquatch):  
-Yes. No, the Aurora is just the carrier, just like the phone company.
-
-[00:34:54] Art Bell:  
-Isn't that scary?
-
-[00:34:58] Caller 9 (Sasquatch):  
-Dude, they can do it to them.
+Yes. No, the Aurora is just the carrier, just like the phone company. Isn't that scary? Dude, if they can do it to them-
 
 [00:35:00] Art Bell:  
-How do you know? How do you know this to be true? Just out of curiosity.
+Now, how do you know? How do you know this to be true? Just out of curiosity.
 
 [00:35:03] Caller 9 (Sasquatch):  
 I'm a military analyst.
 
 [00:35:05] Art Bell:  
-By the way, Mr. Analyst, turn your radio off, please.
+Would you- By the way, Mr. Analyst, turn your radio off, please.
 
 [00:35:09] Caller 9 (Sasquatch):  
-Well, yes, I'm working my way over there, but when you subscribe to the range of magazines that I subscribe to, including Soldier of Fortune. In fact, I'd love to hear you with Robert K. Brown. If you could interview the editor of Soldier of Fortune magazine-
+Oh, well, yes, I'm working my way over there, Art. But
+
+[00:35:13] Art Bell:  
+Okay.
+
+[00:35:13] Caller 9 (Sasquatch):  
+when you subscribe to the range of magazines that I subscribe to,
+
+[00:35:18] Art Bell:  
+Yes.
+
+[00:35:18] Caller 9 (Sasquatch):  
+including Soldier of Fortune. In fact, I'd love to hear you with Robert K. Brown. If you could interview the editor of Soldier of Fortune magazine-
 
 [00:35:28] Art Bell:  
 Really?
@@ -682,7 +712,7 @@ Really?
 Yeah, he's way, way out in front of most American media. In fact, all of American media and the print media.
 
 [00:35:35] Art Bell:  
-I would do that.
+Well, I would do that.
 
 [00:35:36] Caller 9 (Sasquatch):  
 Yeah, Robert K. Brown would be a fabulous guest for you if you can get him to stay up that late into the night. You know, soldiers rise early and bed down pretty early. And Robert K. Brown, former colonel, he- You know, colonel, retired. He would be a good interview for you because he can tell you things that are happening before they happen.
