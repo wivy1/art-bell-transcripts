@@ -1776,28 +1776,88 @@ So he's talking about some of the inner workings of the case.
 That's right.
 
 [01:15:13] David John Oates:  
-First reversal, surprisingly enough, I think to many people will be, "I sensed the bigots." I sensed the bigots. Wow. I sensed the bigots. And again. I sensed the bigots. Right. Now he was the one who was accused of being the bigot, but yet here we have him projecting that on to the others. And there's two more reversals. First one is I make. The next one is I make enough, and it's referring to money. As you'll tell by the reversal coming after. I'm just gonna. I'm enough. Okay.
+First reversal, surprisingly enough, I think to many people will be, "I sensed the bigots."
+
+[01:15:21] Mark Fuhrman (recording):  
+I sensed the bigots.
+
+[01:15:22] Art Bell:  
+Wow.
+
+[01:15:23] Mark Fuhrman (recording):  
+I sensed the bigots.
+
+[01:15:24] David John Oates:  
+And again.
+
+[01:15:25] Mark Fuhrman (recording):  
+I sensed the bigots.
+
+[01:15:26] Art Bell:  
+Right.
+
+[01:15:26] David John Oates:  
+Now he was the one who was accused of being the bigot.
+
+[01:15:30] Art Bell:  
+Bigot. And-
+
+[01:15:31] David John Oates:  
+But yet here we have him projecting that on to the others. And there's two more reversals. First one is I make. The next one is I make enough, and it's referring to money. As you'll tell by the reversal coming after.
+
+[01:15:43] Mark Fuhrman (recording):  
+I make enough. I make enough.
+
+[01:15:45] David John Oates:  
+Okay?
 
 [01:15:46] Art Bell:  
 I make enough.
 
-[01:15:47] David John Oates:  
-Yes. Make enough. But then he says, "Those snobs around money." Once again, not directed at him, but to the other people involved in the case. Those snobs around money. Those snobs around money. Those snobs around money. You hear that?
+[01:15:46] Mark Fuhrman (recording):  
+I make enough.
+
+[01:15:47] Art Bell:  
+Yes. Yes.
+
+[01:15:48] David John Oates:  
+Make enough. But then he says, "Those snobs around money." Once again, not directed at him, but to the other people involved in the case.
+
+[01:15:57] Mark Fuhrman (recording):  
+Those snobs around money. Those snobs around money. Those snobs around money.
+
+[01:16:03] David John Oates:  
+You hear that?
 
 [01:16:03] Art Bell:  
 Yes.
 
 [01:16:04] David John Oates:  
-Okay. And let's just run the whole track backwards again. And I sense the bigots. I make enough. Those snobs around money. You'll hear that all embedded in the backwards gibberish. Why? Because those snobs around money. I usually do the whole. I make enough. There it is. Yep. There's the gumby. I sense the bigots over the top here.
+Okay. And let's just run the whole track backwards again. And I sense the bigots. I make enough. Those snobs around money. You'll hear that all embedded in the backwards gibberish.
 
-[01:16:26] Art Bell:  
-Okay. Yes. And that was that all actually together.
+[01:16:15] Mark Fuhrman (recording):  
+Why? Because those snobs around money. I usually do the whole. I make enough.
+
+[01:16:22] David John Oates:  
+There it is.
+
+[01:16:23] Art Bell:  
+Yep.
+
+[01:16:23] Mark Fuhrman (recording):  
+There's the gumby. I sense the bigots over the top here.
+
+[01:16:26] David John Oates:  
+Okay?
+
+[01:16:27] Art Bell:  
+Yes. And that- was that all actually together?
 
 [01:16:31] David John Oates:  
-Well, there was a little bits of gibberish in between,
+Well, there was a little bits of gibberish.
 
-[01:16:34] Art Bell:  
-But I mean, generally that was all together. You didn't patch that.
+[01:16:33] Art Bell:  
+Of gibberish in between, but I mean, generally that was all together. You didn't patch that together?
 
 [01:16:37] David John Oates:  
 No, oh no, this is no, this is exactly straight backwards. That's not patched together. That's what I call a cluster. When I say reversals occur once every 10 seconds or so, that's an average. And but generally the way you'll find them is three or four will be together in a batch or what I call clusters. It's part of the theory I teach of how to interpret clusters. And then you'll get a gap of 15 or 20 seconds, and then you'll get another cluster. And you can actually track them when you draw it out. You can they go in and out, very similar to sound waves going in and out, and I think it's the unconscious influence rises to the surface. You'll get a batch of information, then it goes down, and like the tides of and of the ocean is a very good good good analogy.

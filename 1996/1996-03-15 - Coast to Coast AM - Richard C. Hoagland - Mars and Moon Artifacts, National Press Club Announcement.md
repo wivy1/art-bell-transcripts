@@ -1651,10 +1651,16 @@ Well, Faint heart never won fair maiden.
 All right, look, I want to take a couple calls. A lot of people want to talk to you. It's only fair. East of the Rockies, you're on the air with Richard Hoagland. Hello.
 
 [02:06:46] Caller 1:  
-How you doing, sir?
+How you doing, Art?
 
 [02:06:47] Art Bell:  
-Richard Hoagland. Where are you?
+Doing-
+
+[02:06:48] Caller 1:  
+Mister Hoagland.
+
+[02:06:49] Art Bell:  
+Where are you?
 
 Where are you, sir?
 
@@ -1665,7 +1671,13 @@ I'm from Mohawk Valley.
 All right.
 
 [02:06:52] Caller 1:  
-Mister Hoagland. Mm-hmm. Are any high-ranking members of the scientific community going to be invited to this press conference? Like Dr. Carl Sagan?
+Mister Hoagland.
+
+[02:06:53] Richard C. Hoagland:  
+Mm-hmm.
+
+[02:06:55] Caller 1:  
+Are any high-ranking members of the scientific community going to be invited to this press conference? Like Dr. Carl Sagan?
 
 [02:07:02] Richard C. Hoagland:  
 Well, he could come. Of course, he can come. He won't show up, but he's you know, of course, he's welcome.

@@ -1493,13 +1493,19 @@ Well, you know, that's a question. I actually, you know, really studied that ver
 Yes.
 
 [01:47:06] Charles Cagle:  
-As a very non-local God is, you know, and that's almost that's a physical term, non-localism. And so, in fact, so we have a very large structure that's setting around the that's just like this a ball lightning type structure that's on the burning bush. Is there intelligence in there? You bet. As you approach that, then you approach eternity. You come right in basically into the presence of God. Now, is you know this particular structure also corresponds to a general structure of any intellectual being? I would suspect. You know, if this archetype form conforms to the structure of let's say the general structure of the universe, then you would see that at any different level. So, you know, could it be certainly? And, but it gets off into such a weird area, but you know, I would say yes, that that it could.
+As a very non-local God is, you know, and that's almost that's a physical term, non-localism. And so, in fact, so we have a very large structure that's setting around the that's just like this a ball lightning type structure that's on the burning bush. Is there intelligence in there? You bet. As you approach that, then you approach eternity. You come right in basically into the presence of God. Now, is you know this particular structure also corresponds to a general structure of any intellectual being? I would suspect.
+
+[01:47:42] Art Bell:  
+Hmm.
+
+[01:47:44] Charles Cagle:  
+You know, if this archetype form conforms to the structure of let's say the general structure of the universe, then you would see that at any different level. So, you know, could it be certainly? And, but it gets off into such a weird area, but you know, I would say yes, that that it could.
 
 [01:48:09] Art Bell:  
-All right, I'll just take a yes. East of the Rockies, you're on the air with Charles Cagle. The board.
+All right, I'll just take a yes. East of the Rockies, you're on the air with Charles Cagle. Good morning.
 
 [01:48:13] Caller 7 (Vince):  
-This is Vince in Chicago.
+Yeah. This is Vince in Chicago.
 
 [01:48:14] Art Bell:  
 Hi, Vince.
