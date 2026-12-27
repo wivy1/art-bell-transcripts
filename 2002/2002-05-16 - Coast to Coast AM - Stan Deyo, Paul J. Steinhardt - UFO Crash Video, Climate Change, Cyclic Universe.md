@@ -23,13 +23,19 @@ Well, I guess I won't be tripping over you every time I open my mouth now.
 Yeah.
 
 [00:07:08] Stan Deyo:  
-I couldn't hear it on the other side, and didn't mean to.
+I couldn't hear it on the other side, and didn't mean to, but-
 
 [00:07:10] Art Bell:  
-But listen, Stan, I sent you to my website. What about 30 minutes before the show, and said we just put this thing up there. We don't have any attribution. We don't have any history, but it's pretty obviously A, not a fake, and B, the crash of something really serious, a hell of a crash. How did this thing strike you?
+Listen, Stan, I sent you to my website, what, about 30 minutes before the show, and said we just put this thing up there. We don't have any attribution. We don't have any history, but it's pretty obviously A, not a fake, and B, the crash of something really serious, a hell of a crash. How did this thing strike you?
 
 [00:07:34] Stan Deyo:  
-Well, the first thing, of course, that got me, as you noticed yourself, was that the resolution was down. It was a very low res movie. Yep. But even at that, you and I were both able to see a couple of things that indicate it wasn't a normal craft, like an aircraft. It was coming in fast, and it was leaving a contrail behind it at ground level over a desert area.
+Well, the first thing, of course, that got me, as you noticed yourself, was that the resolution was down. It was a very low res movie.
+
+[00:07:42] Art Bell:  
+Yep.
+
+[00:07:43] Stan Deyo:  
+But even at that, you and I were both able to see a couple of things that indicate it wasn't a normal craft, like an aircraft. It was coming in fast, and it was leaving a contrail behind it at ground level over a desert area.
 
 [00:07:57] Art Bell:  
 Correct.

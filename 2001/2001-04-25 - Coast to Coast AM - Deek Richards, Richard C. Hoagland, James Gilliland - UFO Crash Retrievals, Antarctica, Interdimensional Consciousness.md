@@ -1058,10 +1058,28 @@ I've seen a lot of-
 I mean, they bought it in on a truck.
 
 [00:41:02] Art Bell:  
-Yeah, I've seen a lot of weird stuff on the interstates. It's always covered with tarp, and you always go, "Oh man, I wonder what that is."
+Yeah, I've seen a lot of weird stuff on the interstates. It's always covered with tarp, and you always go,
+
+[00:41:07] Deek Richards:  
+But, Art-
+
+[00:41:07] Art Bell:  
+"Oh man, I wonder what that is."
 
 [00:41:08] Deek Richards:  
-No, they had to build with 2x4s something to take away the silhouette of this thing. I mean, the tarp was on- was not on the craft. It was on 2x4s. They were constructing something to take away the silhouette, so they could transport it down the highway. Mm-hmm. And we're there during this whole thing because now we're in the third day. By the time this is all going on and everything else, and they were waiting for darkness to take that thing out of there. I mean, they took it out into the field, and they had an MP perimeter around this whole area, and they didn't want to work at night because they didn't want to draw attention.
+They had to build with 2x4s-
+
+[00:41:11] Art Bell:  
+Yeah.
+
+[00:41:11] Deek Richards:  
+Something to take away the silhouette of this thing. I mean, the tarp was on- was not on the craft. It was on 2x4s. They were constructing something to take away the silhouette, so they could transport it down the highway.
+
+[00:41:28] Art Bell:  
+Mm-hmm.
+
+[00:41:28] Deek Richards:  
+And we're there during this whole thing because now we're in the third day. By the time this is all going on and everything else, and they were waiting for darkness to take that thing out of there. I mean, they took it out into the field, and they had an MP perimeter around this whole area, and they didn't want to work at night because they didn't want to draw attention.
 
 [00:41:48] Art Bell:  
 Right.
@@ -3377,7 +3395,19 @@ Hello, James. I apologize if this has already been discussed because I worked du
 That's a fact, yes.
 
 [02:50:29] Caller 9 (Kanan):  
-And I was- when I came in and heard that sound, the first thing that came to my mind is it reminded me of that rolling purr of a cat. Yep. And I just wondered if that could be a sound that they, you know, put in their environment to keep themselves healthy.
+And I was- when I came in and heard that sound, the first thing that came to my mind is it reminded me of that rolling purr of a cat.
+
+[02:50:38] Art Bell:  
+Yep.
+
+[02:50:38] Caller 9 (Kanan):  
+And-
+
+[02:50:39] James Gilliland:  
+Yeah.
+
+[02:50:39] Caller 9 (Kanan):  
+I just wondered if that could be a sound that they, you know, put in their environment to keep themselves healthy.
 
 [02:50:46] James Gilliland:  
 Yeah, there's a cosmic pulse or like a heartbeat that goes throughout the universe that connects everything. And again, this is what's interesting, is I asked them about that sound. The first thing I asked them, I go, "What were you doing over at Portland State University?" And what they told me was it was called Higher Learning, and so they're working with all the students over there in their dream state and in their sleep state. They're actually preparing them on different levels and teaching them, and it's also- yeah, it does have a real healing, calming effect when you hear that.

@@ -1918,7 +1918,19 @@ More concrete means more heat reflected back into the atmosphere. Blah blah blah
 Oh well well sure. In other words, man has a hand in this. Well, I yes of course he does. But I I you know what I think it's the smaller. In other words, I think there are cyclical climate changes that occur, and ice cores show us that we may be contributing to it, but I think we're only a small part of it.
 
 [02:33:53] Caller 19 (Ron):  
-True, true. There's like they did a computer model here a while back where, when you have a global warming trend, the rain patterns move farther and farther north away from the equator and farther and farther south away from the equator. Right. And it seems to me that's what's happening now.
+True, true. There's like they did a computer model here a while back where, when you have a global warming trend, the rain patterns move farther and farther north away from the equator and farther and farther-
+
+[02:34:06] Art Bell:  
+Right.
+
+[02:34:06] Caller 19 (Ron):  
+South away from the equator.
+
+[02:34:07] Art Bell:  
+Right.
+
+[02:34:08] Caller 19 (Ron):  
+And it seems to me that's what's happening now.
 
 [02:34:10] Art Bell:  
 It is, and so you get droughts in some areas and drenched in others.
@@ -1932,6 +1944,9 @@ Right.
 [02:34:32] Caller 19 (Ron):  
 It's just about sundown, and I'm looking out of the car window to the west, right, watching this beautiful sunset.
 
+[02:34:37] Art Bell:  
+Mm-hmm.
+
 [02:34:37] Caller 19 (Ron):  
 And I started looking, and I noticed that some of the clouds were picking up sunlight and reflecting it, and giving a prismatic effect more so than others.
 
@@ -1939,7 +1954,19 @@ And I started looking, and I noticed that some of the clouds were picking up sun
 That's right.
 
 [02:34:47] Caller 19 (Ron):  
-I looked, and I swear, Art, as I live and breathe, there was a crisscross pattern of trails. That's right. And I was like, with my own eyes.
+I looked, and I swear, Art, as I live and breathe, there was a crisscross pattern-
+
+[02:34:54] Art Bell:  
+Mm-hmm.
+
+[02:34:55] Caller 19 (Ron):  
+Of trails.
+
+[02:34:56] Art Bell:  
+Mm-hmm. That's right.
+
+[02:34:57] Caller 19 (Ron):  
+And I was like, with my own eyes.
 
 [02:34:58] Art Bell:  
 Well, oh no, the chemtrails are there. The only question, sir, is what are they? There's no doubt about the fact they're there. Contrails are not what they used to be. Otherwise said, we have some chemtrails now. Some of them are obviously chemicals being induced into the atmosphere for, well, you fill in the blank. We've got lots of theories, and I think the only thing, as we said last week, that is going to settle this is be is to go to altitude and get a sample and bring it down and analyze it and see what the hell's in that stuff. West of the Rockies. You're on the air. Hi.

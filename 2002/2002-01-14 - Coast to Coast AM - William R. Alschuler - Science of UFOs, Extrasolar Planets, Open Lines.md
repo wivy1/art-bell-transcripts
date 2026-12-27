@@ -1958,10 +1958,28 @@ That's a big project, all right, Professor. Hold on, we'll be right back from th
 It is, and we are honored to have Professor William R. Alschuler, Alschuler or Alschuler, I guess either one works. He suggests, and I've probably been slaughtering it all night long. He is an astronomer, and we're talking about, believe it or not, UFOs, propulsion systems, what's likely, and what might happen in all kinds of circumstances, ranging from extraterrestrial life to big rocks that might come visit us. We'll get more of it in a moment.
 
 [02:17:13] Art Bell:  
-All right. Sounded like a monster to me. Back now to our guest, Professor. I was just reminded by a nice caller that the NASA plan that I explained to you-I left out the energy part. They actually had a plan for how to obtain the energy to move the Earth easily. Yes, and it involved getting a large rock, like the five or ten miler that you were talking about. Yep. And having it make a close pass, just grazing Earth, and they were suggesting that would move us.
+All right. Sounded like a monster to me. Back now to our guest, Professor. I was just reminded by a nice caller that the NASA plan that I explained to you-
+
+[02:17:26] William R. Alschuler:  
+Right.
+
+[02:17:27] Art Bell:  
+I left out the energy part. They actually had a plan for how to obtain the energy to move the Earth.
+
+[02:17:33] William R. Alschuler:  
+Really?
+
+[02:17:33] Art Bell:  
+Easily. Yes, and it involved getting a large rock, like the five or ten miler that you were talking about.
+
+[02:17:42] William R. Alschuler:  
+Yep.
+
+[02:17:42] Art Bell:  
+And having it make a close pass, just grazing Earth, and they were suggesting that would move us.
 
 [02:17:51] William R. Alschuler:  
-It would, but the amount-it strikes me-would be unlikely to be anywhere near the amount that you'd like to do the trick that you're talking about. A sort of gravity assist slingshot effect type idea, which we've used very successfully to send some of our space probes out to the outer planets, principally using Jupiter as the slingshot. So it's not that outrageous. I mean, it could be. The general principle is certainly not outrageous, but it strikes me unlikely that a 10-mile-diameter item would do the trick for the Earth. You'd want to have something more the size of the Moon. It seems to me.
+It would, but the amount-it strikes me-would be unlikely to be anywhere near the amount that you'd like to do the trick that you're talking about. That's a sort of gravity assist slingshot effect type idea, which we've used very successfully to send some of our space probes out to the outer planets, principally using Jupiter as the slingshot. So it's not that outrageous. I mean, it could be. The general principle is certainly not outrageous, but it strikes me unlikely that a 10-mile-diameter item would do the trick for the Earth. You'd want to have something more the size of the Moon. It seems to me.
 
 [02:18:27] Art Bell:  
 The Moon.

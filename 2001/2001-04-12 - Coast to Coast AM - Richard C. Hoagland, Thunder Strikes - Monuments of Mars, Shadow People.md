@@ -2030,7 +2030,31 @@ Oh, yes, and unfortunately, you know, our babies are killing babies.
 Yep.
 
 [02:11:00] Caller 5:  
-There's a great deal of evil, and I keep- I have a lot of young people that come to me and just talk to me. They just all of a sudden open up, and they're unhappy. They have low self-esteem. They are frightened for the world in general. They're frightened for themselves. Yep. And when Art had the Hopi elders on, one of the grandmothers said, "The role of the mothers in any society is to nurture and pray for the children." But in today's society, the mothers are working. They're not at home. They are not taking care of this. Everybody-
+There's a great deal of evil, and I keep- I have a lot of young people that come to me and just talk to me. They just all of a sudden open up, and they're unhappy. They have low self-esteem.
+
+[02:11:16] Thunder Strikes:  
+Right.
+
+[02:11:16] Caller 5:  
+They are frightened for the world in general.
+
+[02:11:17] Thunder Strikes:  
+They're despondent.
+
+[02:11:18] Caller 5:  
+They're frightened for themselves.
+
+[02:11:20] Thunder Strikes:  
+Yep.
+
+[02:11:20] Caller 5:  
+And when Art had the Hopi elders on, one of the grandmothers said, "The role of the mothers in any society is to nurture and pray for the children." But in today's society, the mothers are working. They're not at home. They are not taking care of this.
+
+[02:11:39] Art Bell:  
+Everybody, everybody-
+
+[02:11:39] Thunder Strikes:  
+Well, not only that, but some of them are-
 
 [02:11:40] Art Bell:  
 Hold it, hold it. Everybody, hold on. We're at the bottom of the hour. I must abide by the clock. This is Coast to Coast AM. I'm Art Bell. My guest is Thunder Strikes.
@@ -2489,19 +2513,43 @@ Doesn't sound that way. Thank you. Thank you very much. All right, two things, T
 Yes, but that's- that is the entity that we call Tawalannani. And by the way, I will not say that word again due to stalking death. And it literally tries to rob your spirit personality or steal it as it goes back to the great round. There have been thousands of documented instances all over the world of different names of this entity, and it is the personification of evil. The Christians call it Satan, the devil, which is "lived" spelled backwards. And by the way, Satan is nothing but notus, which is nature, or in the Gaelic language spelled backwards. It's the opposite of life. It's a predatory, you know, malevolent death. It's not a death of one's choosing. It's a total shock or an accidental death.
 
 [02:23:48] Art Bell:  
-Gotcha. All right. If that makes sense. Yes, it does too well, I'm afraid. All right. The other thing is rods. Now, if you've never heard my program, which I guess you probably haven't. Rods are going to be very difficult to explain to you. A man named Jose Escamilla has been taking extremely high-speed photography and capturing in this photography these long rod-like shapes, which appear to be alive, appear to be darting around almost. He calls them skyfish, and they almost like-
+Gotcha. All right.
+
+[02:23:50] Thunder Strikes:  
+If that makes sense.
+
+[02:23:51] Art Bell:  
+Yes, it does too, too well, I'm afraid. All right. The other thing is rods. Now, if you've never heard my program, which I guess you probably haven't. Rods are going to be very difficult to explain to you. A man named Jose Escamilla-
+
+[02:24:07] Thunder Strikes:  
+Mm.
+
+[02:24:07] Art Bell:  
+Has been taking extremely high-speed photography and capturing in this photography these long rod-like shapes, which appear to be alive, appear to be darting around almost. He calls them skyfish, and they-
 
 [02:24:27] Thunder Strikes:  
-Shooting arrows.
+Almost like shooting arrows?
 
 [02:24:28] Art Bell:  
-Yes, and they move at extreme speeds. And we've got countless photographs of them. Yep. But you can't again. You can just barely see them, kind of in the corner of your eye and peripheral vision occasionally.
+Yes, and they move at extreme speeds. And we've got countless photographs of them.
+
+[02:24:36] Thunder Strikes:  
+Yep.
+
+[02:24:36] Art Bell:  
+But you can't- again, you can just barely see them, kind of in the corner of your eye in peripheral vision occasionally.
 
 [02:24:43] Thunder Strikes:  
-And it's definitely not a misdiagnosis.
+And it's definitely not an astigmatism.
 
 [02:24:45] Art Bell:  
-That's right. Oh no no no no. These are really captured photographically. Just fine.
+That's right. Oh no no no no. These are really captured photographically-
+
+[02:24:51] Thunder Strikes:  
+Yep.
+
+[02:24:51] Art Bell:  
+Just fine.
 
 [02:24:53] Thunder Strikes:  
 Yes.

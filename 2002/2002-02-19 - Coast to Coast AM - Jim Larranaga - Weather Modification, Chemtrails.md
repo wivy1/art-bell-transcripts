@@ -126,25 +126,55 @@ Whoever was in there, this spirit of unforgiveness. I-
 I've got you. I've got you. I think I've got it. Thank you. I am very, very interested in this, as you all know. I interviewed Father Malachi Martin, the exorcist, many times during his incredible life. And this story that I read to you tonight about the Vatican exorcisms, I know a lot of it just sounds outrageous. Again, it's a Reuters story. I am not at all what you would call a religious person. Not even in certainly in no formal way. And yet, I do really buy into this. I mean, I really do buy into this that there is a negative force. You call it the devil or Lucifer, if you wish, and there are minions which inhabit from time to time the bodies of people and cause them to do unbelievable things. Even if it's like this lady. In other words, she didn't care for anything. She didn't care for her family. She didn't care for about anything around her, all she did was lay around all the time. That it could be just such a sharp and an incredible degree that it really could be evil within, and in her case, she claims it was. I don't know, but I do know that this whole thing appears to be real. There really does appear to be a negative force in the world. It really can inhabit people. Really seems true. Wildcard line, you're on the air. Hello.
 
 [00:31:14] Caller 2:  
-Good evening, sir. How are you this evening? All right. A quick note about you'd mentioned the Noble, Georgia crematorium story, and you're asking the question. You know, basically, sir, what it comes down to is that often we- motive
+Good evening, sir. How are you this evening?
+
+[00:31:16] Art Bell:  
+All right.
+
+[00:31:17] Caller 2:  
+A quick note about you'd mentioned the Noble, Georgia crematorium story.
+
+[00:31:21] Art Bell:  
+Yes.
+
+[00:31:21] Caller 2:  
+And you were asking the question. You know, basically, sir, what it comes down to is that often we-
 
 [00:31:26] Art Bell:  
-People haven't called me sir since I was in the service and attained a little bit of rank. So I'm just Art, all right.
+Motive. People haven't called me sir since I was in the service and attained a little bit of rank. So I'm just Art, all right.
 
 [00:31:31] Caller 2:  
-Yes, sir. I'm sorry, Art. Art. What it comes down to, sir, is I'm sorry. Just you tell my parents.
+Yes, sir.
+
+[00:31:32] Art Bell:  
+All right.
+
+[00:31:32] Caller 2:  
+I'm sorry, Art. Art. What it comes down to, sir, is I'm sorry. Just you tell my parents.
 
 [00:31:37] Art Bell:  
 Were you in the military?
 
 [00:31:38] Caller 2:  
-No, sir. No.
+No, sir.
+
+[00:31:39] Art Bell:  
+No.
+
+[00:31:40] Caller 2:  
+Yeah.
 
 [00:31:40] Art Bell:  
 You just can't stop it, can you?
 
 [00:31:41] Caller 2:  
-Exactly. It's a habit. All right. No problem. Yes, sir. I think I need to go.
+Exactly. It's a habit.
+
+[00:31:44] Art Bell:  
+All right. No problem.
+
+[00:31:45] Caller 2:  
+Yes, sir. I think I need to go.
 
 [00:31:49] Art Bell:  
 Anyway, proceed. Draw the sad story from draw. It's motive. Can you? Do you have any idea?
