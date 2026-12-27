@@ -1185,7 +1185,7 @@ Matthew Alper is here with hard logic, and you know I would think that anybody w
 Teach me the word.
 
 [01:43:26] Art Bell:  
-Jeremiah 31:33. Quote, I will put my law in their minds, and write it on their hearts. No longer will a man teach his neighbor, because they will all know me. End quote. Now, why is it not possible to imagine, in the scheme of things, at play here in the fields of the Lord, that God put the God part of the brain in the brain?
+Jeremiah 31:33. Quote, "I will put my law in their minds, and write it on their hearts. No longer will a man teach his neighbor, because they will all know me." End quote. Now, why is it not possible to imagine, in the scheme of things, at play here in the fields of the Lord, that God put the God part of the brain in the brain?
 
 [01:44:00] Matthew Alper:  
 Well, I mean, that would bring one back to the point I brought up. You know, we discussed earlier, which is what kind of God would implant a, you know, a concept in the heads of his creatures, programming them to believe in many different translations of what he is, so much so that they go to killing one another to prove that their version is the right one.

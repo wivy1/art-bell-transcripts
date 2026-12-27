@@ -1831,7 +1831,7 @@ Take care.
 Have a nice day. All right. That is my advice. That's what I've done. Follow your own. You know, it sounds like something out of the Wizard of Oz or something, but follow your original founding principles. Television, radio, really with any endeavor, it doesn't have to be in the broadcast field. With any endeavor, if you form a company dedicated to quality, then no matter how you grow, you've got to find a way to continue that dedication to quality. And if you do, you will succeed. It is as simple as that. And generally, when people tell you that you can't do what you're doing, if you know they're wrong, then don't listen to them. One of the biggest mistakes you can make is begin to listen to people who think they, now that you've achieved some level of success, they are sure they know what you should do. Well, they don't. You know what you should do. You've always known. So keep doing it. That is my advice. And we'll be right back.
 
 [01:42:59] Art Bell:  
-Associated Press article headline: Huge quake rattles Aleutians, no damage. It was a huge earthquake, and there have been many, many aftershocks. The Aleutians are really shaken. Whew!
+Associated Press article headline: "Huge quake rattles Aleutians, no damage." It was a huge earthquake, and there have been many, many aftershocks. The Aleutians are really shaken. Whew!
 
 [01:43:15] Art Bell:  
 And in the first hour, we had a geologist, Charles Watson, on, talked about it. Interesting. Wonder where it goes from here. He can't tell us. Maybe one of these days, huh? West of the Rockies, you're on the air. Good morning, Ralph. We're not allowed. We're gonna have to start all over again. The only rule we have here is you're not allowed to put your last name on the air.

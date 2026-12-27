@@ -1385,7 +1385,7 @@ Yes.
 And he kept- he said, "I'm telling you, blokes, that's a bloody dangerous rabbit." Yeah. Remember that. Yep. That's what I think I sound like sometimes. That guy. "I'm telling you, blokes, that's a bloody dangerous rabbit out there." But in terms of science, I want to point something out to you. Microbes, whether it's the human immunodeficiency virus or whether it's a prion that causes bovine spongiform encephalopathy and its human equivalent, Creutzfeldt-Jakob, microbes collectively are. Think about this. Are exhibiting a higher collective intelligence, a higher IQ than mankind. They're beating us. They're smarter than us.
 
 [01:42:43] Art Bell:  
-You know, earlier before you came on tonight, I read a Reuters news story. Headline is: I could go into the details, two pages long. Canada finds first case of mad deer disease in the wild.
+You know, earlier before you came on tonight, I read a Reuters news story. Headline is: I could go into the details, two pages long. "Canada finds first case of mad deer disease in the wild."
 
 [01:42:56] Edward A. Dames:  
 Mhm.

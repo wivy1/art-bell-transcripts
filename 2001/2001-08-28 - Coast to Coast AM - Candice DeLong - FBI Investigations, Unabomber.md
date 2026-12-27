@@ -1577,7 +1577,7 @@ And then one of the one of my girls and I went to meet him at a place of his cho
 I don't suppose you have any tapes that they let you keep of that radio time. No, that'd make great radio. That I'm telling you, make great radio.
 
 [01:32:07] Candice DeLong:  
-I tell you, the next day in one of the papers in Chicago, I went in the office and somebody held it up and they said, "Hey, DeLong, check this out." And they held up this newspaper and front page headline: FBI uses hooker scams to bust Asian burglary ring. It was a lot of fun.
+I tell you, the next day in one of the papers in Chicago, I went in the office and somebody held it up and they said, "Hey, DeLong, check this out." And they held up this newspaper and front page headline: "FBI uses hooker scams to bust Asian burglary ring." It was a lot of fun.
 
 [01:32:25] Art Bell:  
 Yeah, was your picture there?

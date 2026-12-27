@@ -774,7 +774,7 @@ Well, that's right. I'm not going to rest on that one.
 To earthquakes.
 
 [01:11:36] Michael Horn:  
-What I'm going to give you here is this one instead. This is in the Good Life Independent Journal newspaper, which was the week of June 21st to 27th, 1990. Here's the headline: Earthquakes, oil interact. For four decades, the beach area has been plagued by unsuccessful threats of onshore and offshore oil drilling, and by the knowledge that there are hundreds of substandard buildings which could crumble in a major earthquake. Now, Stanford's geophysics professor Paul Segall has scientifically related both fears. He's published a mathematical model which suggests oil and gas extraction may lead potentially to serious earthquake tremors. Simply stated, Segall says, when gas or oil that has been sitting in the pores of the rock is taken out, the gas reservoir shrinks.
+What I'm going to give you here is this one instead. This is in the Good Life Independent Journal newspaper, which was the week of June 21st to 27th, 1990. Here's the headline: "Earthquakes, oil interact." For four decades, the beach area has been plagued by unsuccessful threats of onshore and offshore oil drilling, and by the knowledge that there are hundreds of substandard buildings which could crumble in a major earthquake. Now, Stanford's geophysics professor Paul Segall has scientifically related both fears. He's published a mathematical model which suggests oil and gas extraction may lead potentially to serious earthquake tremors. Simply stated, Segall says, when gas or oil that has been sitting in the pores of the rock is taken out, the gas reservoir shrinks.
 
 [01:12:27] Art Bell:  
 But there it is.

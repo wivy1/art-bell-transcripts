@@ -1115,7 +1115,7 @@ And that he made.
 And he may. And he's a footnote in that project too, which is sort of dramatic in that his role was gradually distanced, and at the time of his murder, almost completely written out of that project's history.
 
 [01:59:29] Linda Moulton Howe:  
-Well, he's almost a huge story unto himself. And before we get off on that sidebar, what I would like to follow because I have been very curious, and I've been reading a lot, trying to understand this issue of history and where science may have left off and extraterrestrial technology began. In your article, you created a color picture of what you call, quote, the real transistor test rig, unquote, without a ground plate housing.
+Well, he's almost a huge story unto himself. And before we get off on that sidebar, what I would like to follow because I have been very curious, and I've been reading a lot, trying to understand this issue of history and where science may have left off and extraterrestrial technology began. In your article, you created a color picture of what you call, quote, "the real transistor test rig," unquote, without a ground plate housing.
 
 [01:59:58] Jack Shulman:  
 Correct.

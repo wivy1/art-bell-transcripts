@@ -510,7 +510,7 @@ Oh, I'm sorry, Chris from Seminole, Florida.
 Okay.
 
 [00:49:26] Caller 7 (Chris):  
-And this is from 1966, and this is on the very second page. This is a quote. Quote: The assessment is made when the unpaid tax liability is entered on the appropriate records of the Internal Revenue Service, which occurs in the case of a taxpayer who voluntarily shows the tax liability on his return shortly after the time the return is filed. Period. End quote.
+And this is from 1966, and this is on the very second page. This is a quote. Quote: "The assessment is made when the unpaid tax liability is entered on the appropriate records of the Internal Revenue Service, which occurs in the case of a taxpayer who voluntarily shows the tax liability on his return shortly after the time the return is filed." Period. End quote.
 
 [00:49:51] Art Bell:  
 Yes.

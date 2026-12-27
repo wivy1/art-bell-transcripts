@@ -91,7 +91,7 @@ Well, that's anybody's guess. I mean, that's a loaded question. The you know, a 
 The sort of junction we're at right now is trying to collect some better imagery to decide whether this is in fact artificial or natural. If it's artificial, then it's going to open up a whole range of investigations.
 
 [00:12:00] Linda Moulton Howe:  
-And the impact of artificial structures on Mars might, in fact, overwhelm the scientific community. Professor McDaniel pointed out in his analysis that in 1960, 33 years ago, the Brookings Institute was contracted by NASA to prepare a report called, quote: The Implications of a Discovery of Extraterrestrial Life, unquote.
+And the impact of artificial structures on Mars might, in fact, overwhelm the scientific community. Professor McDaniel pointed out in his analysis that in 1960, 33 years ago, the Brookings Institute was contracted by NASA to prepare a report called, quote: "The Implications of a Discovery of Extraterrestrial Life," unquote.
 
 And in that report, it said most significantly that the greatest area of concern might be that of the impact upon scientists themselves. Quoting further, it has been speculated that of all groups, scientists and engineers might be the most devastated by the discovery of relatively superior creatures, since these professions are most clearly associated with the mastery of nature rather than with the understanding and expression of mankind.
 

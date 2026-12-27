@@ -275,7 +275,7 @@ But I can give you the file name. In fact, ABC News contacted me, and I said, "W
 Is this stamped classified, Joyce?
 
 [00:41:00] Joyce Riley:  
-Yes, it is. And it states the subject heading: Soldiers killed with biological warfare. Okay. This is an info report, not finally evaluated, intelligent report, classified, Department of Defense, July 1991. this report is a this gives a summary of 50 casualties of Iraqi soldiers that were killed with biological weapons. Now, let me tell you why this is extremely important.
+Yes, it is. And it states the subject heading: "Soldiers killed with biological warfare." Okay. This is an info report, not finally evaluated, intelligent report, classified, Department of Defense, July 1991. this report is a this gives a summary of 50 casualties of Iraqi soldiers that were killed with biological weapons. Now, let me tell you why this is extremely important.
 
 [00:41:30] Art Bell:  
 Iraqi soldiers.
