@@ -829,16 +829,22 @@ Yes, probably zillions of emails. But anyway, yes, I'll try to answer them.
 All right. What time is it there now in Australia?
 
 [01:22:11] Stan Deyo:  
-It is now fifteen three fifty six in the afternoon on Friday. We have sampled your day, and it's going to be a nice day, from what we see.
+It is now fifteen- 3:56 in the afternoon on Friday. We have sampled your day, and it's going to be a nice day, from what we see.
 
 [01:22:20] Art Bell:  
-Stan, I cannot thank you enough. It has been fascinating. I don't. I don't know what to believe. I don't. But but I'm a good listener, and you certainly are a good teller of stories, and
+Stan, I cannot thank you enough. It has been fascinating. I don't. I don't know what to believe. I don't. But but I'm a good listener, and you certainly are a good teller of stories, and so-
 
 [01:22:33] Stan Deyo:  
-So I'm going to send you some photographic data for you to use on your web page. It's the only way I know that we can share it with the folks, and I'll certainly do that.
+Art, I'm going to send you some photographic data for you to use on your web page. It's the only way I know that we can share it with the folks, and I'll certainly do that.
 
 [01:22:42] Art Bell:  
-And I certainly will share it, Stan. Thank you. Thank you from Perth, Australia. That was Stan Deyo. Wow. That's going to cause you to swallow hard a couple of times. When we come back, we'll switch gears. I've got a big announcement coming up. Don't go away.
+And I certainly will share it, Stan.
+
+[01:22:44] Stan Deyo:  
+Thank you, Art.
+
+[01:22:45] Art Bell:  
+Thank you. From Perth, Australia, that was Stan Deyo. Wow. That's going to cause you to swallow hard a couple of times. When we come back, we'll switch gears. I've got a big announcement coming up. Don't go away.
 
 [01:24:31] Art Bell:  
 You may begin to learn that I'm not like other talk show hosts. I do things that are different. I concentrate not only on current events, world news, politics, but a lot of other and I have a lot of curiosities, and I follow them. And this is yet another case of that. This involves a man who sent me a, actually, again, it was email yesterday, and here's what he sent me. I own an air conditioning business, and I've been trained in the effects of CFC venting. I tried desperately to get hold of you this morning, but was unsuccessful due to the 800 lines crashing. Yeah, that's another subject we'll cover. Please call me tonight at blah blah blah between 11 and 3 Central Time, and I'd be elated to fill in my fellow listeners on the facts concerning the hole in the ozone layer. very serious problem, and it needs to be addressed. With high regards, Pat. Well, a lot of conservatives, I am not one of them, incidentally, think that the whole ozone layer thing is a bunch of absolute horse elimination, and that there is no, well, there is a hole in the ozone, but it's no big deal. Now, the other day, the UN through U.S. satellite imagery detected the hole over the Antarctic to be the size they said of Europe. We then got a report saying that the ozone depletion over the U.S. since the mid-1950s is 10%. That, if true, is really serious. Now, I know that a lot of you out there think it's a bunch of bunk. Let's talk to somebody in the business and see what he thinks. So here he comes. His name is Pat. Pat, do you want to give your last name on the air?

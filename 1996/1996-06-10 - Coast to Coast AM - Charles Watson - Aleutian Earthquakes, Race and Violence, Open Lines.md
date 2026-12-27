@@ -45,19 +45,19 @@ The Aleutians are a string of islands that stretch between Alaska and the Kamcha
 Well. Now and again is now.
 
 [00:06:03] Charles Watson:  
-Yeah,
+Yeah, yeah.
 
 [00:06:03] Art Bell:  
-Yeah. She's going, and it's
+She's going, and-
 
 [00:06:05] Charles Watson:  
-Now.
+It's now.
 
 [00:06:05] Art Bell:  
 What, what has happened, and over what period of time?
 
 [00:06:10] Charles Watson:  
-Well, the quake happened last night, Alaska Standard Time or Aleutian Standard Time, about eight hundred eight hundred four eight hundred three p.m. And it initially began at the eastern portion, excuse me, the western portion of the Andreanof Islands. There's a the way they've kind of grouped these islands, little clusters of them occur.
+Well, the quake happened last night, Alaska Standard Time or Aleutian Standard Time, about eight oh- 8:04, 8:03 p.m. And it initially began at the eastern portion, excuse me, the western portion of the Andreanof Islands. There's a the way they've kind of grouped these islands, little clusters of them occur.
 
 [00:06:35] Art Bell:  
 Right.

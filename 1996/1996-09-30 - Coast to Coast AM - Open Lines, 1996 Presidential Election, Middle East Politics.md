@@ -847,13 +847,19 @@ Well, listen, that's not so bad. You get what? Four hours of the show?
 Ah, no, we're only going to get three hours of the show.
 
 [01:03:14] Art Bell:  
-Three hours of the show? Let's see, what time is there? 2:30 now?
+Three hours of the show?
+
+[01:03:15] Caller 13:  
+Yeah.
+
+[01:03:15] Art Bell:  
+Let's see, what time is there? 2:30 now?
 
 [01:03:18] Caller 13:  
 That's correct.
 
 [01:03:19] Art Bell:  
-Three thirty-four. Well, so then you get. Well, that's not too bad. That's from. Let's see, one one four. You're getting it.
+Three thirty-four. Well, so then you get. Well, that's not too bad. That's from, let's see, one, 1-4, you're getting it.
 
 [01:03:28] Caller 13:  
 Yeah, you know it's better than nothing. But you know what we got to do is get everybody that's listening to start calling WSMB and get you to on for the whole duration.

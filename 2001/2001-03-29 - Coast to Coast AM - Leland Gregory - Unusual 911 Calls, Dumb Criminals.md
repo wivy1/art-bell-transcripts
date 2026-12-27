@@ -5426,7 +5426,7 @@ That's him, Art.
 I know. I believe it too.
 
 [02:33:11] Caller 3 (Dale):  
-My other problem was I have dialed 411. I lived in Austin several times, and I know clearly, of course, two thirty three o'clock morning, half asleep. It went into 911. Why it did, I don't know, but I apologize. I thought that caller there near the end of that 411 might have been me, but it's not.
+My other problem was I have dialed 411. I lived in Austin several times, and I know clearly, of course, 2:30, 3 o'clock morning, half asleep. It went into 911. Why it did, I don't know, but I apologize. I thought that caller there near the end of that 411 might have been me, but it's not.
 
 [02:33:30] Art Bell:  
 All right. Well, there's somebody who's done it. Yeah, but you know, people do take things too seriously, Leland. As I said, I have prophets. You know, and they come on the show, and they prophesy. This is all mentally received, and I learned after a few times that you don't let prophets come on and prophesize that some president that we've currently got is going to get bumped off.
