@@ -35,16 +35,16 @@ Sounds like a lot of folks want to keep their feet firmly on the ground this hol
 We believe the hostage takers are two females, possibly in their 20s, and right now at least one of them is armed, that we know of.
 
 [00:02:42] Sam Litzinger:  
-The FBI's Jeff Longza says the suspects aren't going to get away, but they're both young and maybe they don't know that. No reports anyone's been hurt. Russia's acting president says democracy is still alive and well in his country despite the surprise resignation of President Boris Yeltsin. Vladimir Putin says he'll protect freedom of speech, religion, and the press. On Wall Street, the Dow Jones Industrials closed up just over forty-four points in a short trading day. This is CBS News.
+The FBI's Jeff Lanza says the suspects aren't going to get away, but they're both young and maybe they don't know that. No reports anyone's been hurt. Russia's acting president says democracy is still alive and well in his country despite the surprise resignation of President Boris Yeltsin. Vladimir Putin says he'll protect freedom of speech, religion, and the press. On Wall Street, the Dow Jones Industrials closed up just over forty-four points in a short trading day. This is CBS News.
 
 [00:03:23] Sam Litzinger:  
-In Buenos Aires, they've just begun celebrating. Reporter Don MacInnis is in the center of things there.
+In Buenos Aires, they've just begun celebrating. Reporter Dawn Makinson is in the center of things there.
 
 [00:03:28] Dawn Makinson:  
-I'm hello. I'm standing on top of a sixteen-story high-rise in the geographic center of Buenos Aires. Very difficult to hear because fireworks are going off all around me. This is a city that gave up on one central party, and instead dispersed parties all over the city for fear of rioting. 3,000 police are all over the city in case of any difficulties. But in the meantime, parties have started up everywhere, and instead of one central fireworks display, there are hundreds of fireworks displays going off all around me. This afternoon in Buenos Aires, the big fear was that a power shortage would take place shortly after midnight. So there are we are told that there are no candles left in the city.
+I'm- Hello. I'm standing on top of a sixteen-story high-rise in the geographic center of Buenos Aires. Very difficult to hear because fireworks are going off all around me. This is a city that gave up on one central party, and instead dispersed parties all over the city for fear of rioting. 3,000 police are all over the city in case of any difficulties. But in the meantime, parties have started up everywhere, and instead of one central fireworks display, there are hundreds of fireworks displays going off all around me. This afternoon in Buenos Aires, the big fear was that a power shortage would take place shortly after midnight. So there are- We are told that there are no candles left in the city.
 
 [00:04:17] Sam Litzinger:  
-Reporter Don Mackinson. I'm Sam Litzinger, CBS News.
+Reporter Dawn Makinson. I'm Sam Litzinger, CBS News.
 
 [00:04:23] Dean DeVore:  
 I'm Dean DeVore with the exclusive AccuWeather forecast. Partly to mostly cloudy overnight with a low 37. For New Year's Day, it won't be as mild, with times of clouds and sunshine. The high 59. Patchy clouds Saturday night, the low 35. Sunday breezy with clouds and some sunshine. The high 55. With AccuWeather, I'm Dean DeVore on the Talk Station, AM 840 KXNT.
@@ -796,10 +796,10 @@ Right now you're listening to 840 KXNT. The best in talk radio. But when you're 
 ...only bring you the best local news. We bring you the world.
 
 [01:41:17] Dan Raviv:  
-Year, Happy New Century, and most would say Happy New Millennium. Fireworks go off over Times Square, New York. Hacked in behind metal barriers, the crowd goes wild, unaware that police just reported arresting one man nearby with a loaded, unlicensed rifle. But no other trouble reported. Our live coverage continues with CBS News correspondent Lou Miliano, barely able to hear. I'll bet with all their shouting, hugging, and kissing, what
+Happy New Year, Happy New Century, and most would say Happy New Millennium. Fireworks go off over Times Square, New York. Packed in behind metal barriers, the crowd goes wild, unaware that police just reported arresting one man nearby with a loaded, unlicensed rifle. But no other trouble reported. Our live coverage continues with CBS News correspondent Lou Miliano, barely able to hear, I'll bet, with all their shouting, hugging, and kissing.
 
 [01:41:43] Lou Miliano:  
-An absolutely incredible display! A thrilling outpouring of emotion, every imaginable response to the climax of the party of the century. An explosion of tears as that huge descending sparkling crystal ball emblazoned the brilliant 2000. Confetti cannons are creating a blizzard of color, showering the hugs and the kisses and the tears down here in the street, and over all of this a spectacular fireworks display, turning night into day. With all of the hourly time zone dancers and huge puppets and pageantry returning now, with this crowd going absolutely wild. With more now, back to Dan Raviv.
+What an absolutely incredible display! A thrilling outpouring of emotion, every imaginable response to the climax of the party of the century. An explosion of tears as that huge descending sparkling crystal ball emblazoned the brilliant 2000. Confetti cannons are creating a blizzard of color, showering the hugs and the kisses and the tears down here in the street, and over all of this a spectacular fireworks display, turning night into day. With all of the hourly time zone dancers and huge puppets and pageantry returning now, with this crowd going absolutely wild. With more now, back to Dan Raviv.
 
 [01:42:22] Dan Raviv:  
 That's Lou Miliano live here in Times Square. And where did President Clinton speak at the giant Washington D.C. celebration on the Mall? Where CBS News White House correspondent Peter Maer is standing by. Peter,
@@ -1071,10 +1071,22 @@ Yes. Let me go back to the map for a second. In my book, I do describe the kind 
 Okay.
 
 [02:12:36] Gordon-Michael Scallion:  
-The changes I've seen in people in 1988, I did a paper and distributed it, and actually published it about these children that I saw that were coming into the world that were different. I described them as children of the Blu-ray. And these children somehow had these very special, unique gifts. They were a lot of them wouldn't eat meat, for example. Just at birth, they just they wouldn't idiot. They couldn't handle meat. They were very bright, highly intuitive. They they tended to almost you know and now of course it's been you know several several decades later where I meet parents now and they remind me that that back in the '80s. So you're
+The changes I've seen in people in 1988, I did a paper and distributed it, and actually published it about these children that I saw that were coming into the world that were different. I described them as children of the Blue Ray. And these children somehow had these very special, unique gifts. They were- A lot of them wouldn't eat meat, for example.
+
+[02:13:09] Art Bell:  
+Mm.
+
+[02:13:09] Gordon-Michael Scallion:  
+Just at birth, they just- they wouldn't eat it. They couldn't handle meat.
+
+[02:13:12] Art Bell:  
+Mm-hmm.
+
+[02:13:13] Gordon-Michael Scallion:  
+They were very bright, highly intuitive. They they tended to almost you know and now of course it's been you know several several decades later where I meet parents now and they remind me that they had heard that back in the '80s.
 
 [02:13:31] Art Bell:  
-You're talking about an evolutionary change.
+So you're- you're talking about an evolutionary change.
 
 [02:13:33] Gordon-Michael Scallion:  
 It is. It's another sub race of a people, and the changes of the race are due to the changes in our solar activity, position of our Earth relative to the Sun, the axis angle is going to change, and all that is going to create, bring about changes, just like a tree will go through changes, or an animal, for example, in the winter will get thicker fur as part of its natural cycle. If it's warm all the time, then the animal will change. It'll adapt, just as we will. And so these children, these Blu-ray children, are what I saw occurring in the '90s, and then as we get into the year 2012, 2015, we see these the people who were born, not the people who are born now, but the people who are born at those years. If you looked at them, they would look different. That the the almost the pigmentation is different in their skin. Whether you were you know black or white or red makes no difference. The pigmentation of the skin would give it almost a cast of a very very you know very ever so faint blue. But that but this is like the new generations, if you will, the new millennium children.
@@ -1116,7 +1128,7 @@ I hear this over and over again of how parents are learning from their children.
 Yes.
 
 [02:17:01] Gordon-Michael Scallion:  
-And not only you know computers that they can do you know young people can master computers at young ages five six seven you know it's more than that they have an understanding. There's a lot of prophecies if we look at biblical, Native American, almost any culture talks about this millennium of peace that's coming, which we have just entered, and you will in another hour or two. This period of time is-it's like the Earth gets bathed, if you will, in this spiritual matrix. And what it does is it floods you with this incredible energy, and then you have a choice: you can take the energy, take it in, and work with it, or you can deny it. And of course, this is true with anything in life. But the vibration of this Earth and the Sun and everything that's going on now is happening so fast. I mean, the changes that I've seen in the speed in the past two years is is is unbelievable, and if I look back 10 years, you know, or 20 years, I can just see we're like this freight train that's pulled out of the Clown, Saturday Night Deloitte, RNT. It's in the middle part of the country station, and now we're starting to really roll. What we have to do as once you become aware of something, there's various phases we go through. We can go through denial, we can go through anger, you know. Eventually, depending on our path, we come to acceptance. And there's only one thing that I have found that that we can really do as a society, and that is that we have to be constantly taking some time every day to kind of go inside and ask those questions that are important to us, and trust that there is a greater universe of intelligence. There is a God, and regardless of your race, your belief system, it's this universal force. And the window for communications with this force is opening up wide. And for 1,000 years, we're going to have this wide open window, where it is going to be easy for everybody to be a visionary, if we choose to take the time to listen. And that means that we can't one day say, "I'm too busy. I've got to do this." You have to make the time. It doesn't have to be much. I suggest in my courses, I tell my students take seven minutes a day, and in that seven minutes, get a notebook. Write down whatever questions. If your question, Karen, was that, you know, how can I be of service during these times to my family, to friends, to neighbors, and and you do the seven-minute exercise, and you do it every day faithfully at the same time, it sets up a window of communications with spiritual forces. Those forces are within you and without you. It's a uniform energy system, and when you start hearing things at first, you'll be amazed, and you write them in your journal. And I find that if people do it for twenty one consecutive days without missing a day or a time, That their intuition levels are off the charts. It's almost scary. I get letters from students saying, you know, I did this and now I'm really nervous, and and that's when you really have to trust. You have to keep it going. If you miss a day in the 21 days, then you need to start all over again from day one.
+And not only you know computers that they can do you know young people can master computers at young ages five six seven you know it's more than that they have an understanding. There's a lot of prophecies if we look at biblical, Native American, almost any culture talks about this millennium of peace that's coming, which we have just entered, and you will in another hour or two. This period of time is-it's like the Earth gets bathed, if you will, in this spiritual matrix. And what it does is it floods you with this incredible energy, and then you have a choice: you can take the energy, take it in, and work with it, or you can deny it. And of course, this is true with anything in life. But the vibration of this Earth and the Sun and everything that's going on now is happening so fast. I mean, the changes that I've seen in the speed in the past two years is is is unbelievable, and if I look back 10 years, you know, or 20 years, I can just see we're like this freight train that's pulled out of the station, and now we're starting to really roll. What we have to do as once you become aware of something, there's various phases we go through. We can go through denial, we can go through anger, you know. Eventually, depending on our path, we come to acceptance. And there's only one thing that I have found that that we can really do as a society, and that is that we have to be constantly taking some time every day to kind of go inside and ask those questions that are important to us, and trust that there is a greater universe of intelligence. There is a God, and regardless of your race, your belief system, it's this universal force. And the window for communications with this force is opening up wide. And for 1,000 years, we're going to have this wide open window, where it is going to be easy for everybody to be a visionary, if we choose to take the time to listen. And that means that we can't one day say, "I'm too busy. I've got to do this." You have to make the time. It doesn't have to be much. I suggest in my courses, I tell my students take seven minutes a day, and in that seven minutes, get a notebook. Write down whatever questions. If your question, Karen, was that, you know, how can I be of service during these times to my family, to friends, to neighbors, and and you do the seven-minute exercise, and you do it every day faithfully at the same time, it sets up a window of communications with spiritual forces. Those forces are within you and without you. It's a uniform energy system, and when you start hearing things at first, you'll be amazed, and you write them in your journal. And I find that if people do it for twenty one consecutive days without missing a day or a time, That their intuition levels are off the charts. It's almost scary. I get letters from students saying, you know, I did this and now I'm really nervous, and and that's when you really have to trust. You have to keep it going. If you miss a day in the 21 days, then you need to start all over again from day one.
 
 [02:20:34] Caller 2 (Karen):  
 Well, I understand what you mean by trust because I do trust that a grand creator does not make mistakes. So everything must be in place, and so I feel like if we can really draw on that, then we will be following the right lead.
@@ -1158,13 +1170,10 @@ I'd just like you to know that you have a lot of fans, especially in Monmouth Co
 Thank you.
 
 [02:21:44] Caller 3 (John):  
-I'd like to ask Gordon something, specifically referring to the continent of Australia. And a happy New Year, Gordon. Happy New Year to
+I'd like to ask Gordon something, specifically referring to the continent of Australia. And a happy New Year, Gordon.
 
-[02:21:52] Gordon-Michael Scallion:  
-You too.
-
-[02:21:52] Art Bell:  
-What is your name?
+[02:21:51] Gordon-Michael Scallion:  
+Happy New Year to you too. What is your name?
 
 [02:21:53] Caller 3 (John):  
 Something has tweaked my interest in Queensland near Cooktown. I wondered if you have any impressions concerning that part of the continent.
@@ -2036,14 +2045,20 @@ It may be the eve of a new millennium here, but it has the feel of a Hollywood p
 [03:18:20] Dan Raviv:  
 David Dow, live in Los Angeles. Here's an ironic Y2K computer glitch. The nation's official timekeeper, the U.S. Naval Observatory, on its website reported the date, the year 19100. They fixed it now. From Times Square, New York. This is CBS News.
 
-[03:18:37] Sam Litzinger:  
-Excuse me. This ain't Buenos Aires. To the new century in Puerto Rico. Reporter Gary Tuominen of CBS affiliate WOSO in San Juan says some people are celebrating the new year by living dangerously.
+[03:18:40] Unknown Speaker 12:  
+Excuse me.
+
+[03:18:42] Sam Litzinger:  
+They're saying buenos días to the new century in Puerto Rico. Reporter Gary Tuominen of CBS affiliate WOSO in San Juan says some people are celebrating the new year by living dangerously.
 
 [03:18:50] Gary Tuominen:  
 What goes up must come down. That's been the real fear here in several neighborhoods as people fired off hundreds of rounds of bullets into the air to welcome in the new year. So far, no reports of injuries. That could come later. In the capital, San Juan, the celebration of thousands of revelers not at all dampened as the rain began to pour just at midnight. And what many are surprised at, there have been no Y2K rollover problems.
 
 [03:19:13] Sam Litzinger:  
-Don't bother wishing San Francisco artist and writer Dwayne Newtron a happy new millennium. He and about a dozen other folks took to the streets of San Francisco to protest what he says is millennium hype. Newtron says the millennium doesn't really begin until next year. Besides, the whole calendar thing is entirely arbitrary. He says this Y2K hoopla just makes people spend and drink too much. I'm Sam Litzinger, CBS News. To make this commercial.
+Don't bother wishing San Francisco artist and writer Dwayne Newtron a happy new millennium. He and about a dozen other folks took to the streets of San Francisco to protest what he says is millennium hype. Newtron says the millennium doesn't really begin until next year. Besides, the whole calendar thing is entirely arbitrary. He says this Y2K hoopla just makes people spend and drink too much. I'm Sam Litzinger, CBS News.
+
+[03:19:38] Unknown Speaker 13 (recording):  
+To make this commercial-
 
 [03:20:34] Art Bell:  
 Good morning, everybody. Less than one hour now, and the millennium passes right over my head. There is a feeling out there, isn't there? Worldwide, across this country and across the whole world. It's going to be a wild one. And we're going to be here all night long.
@@ -2534,7 +2549,7 @@ Possibly fifteen thousand is what it'll go up to.
 [03:35:37] Art Bell:  
 Well, that would really be something, wouldn't it? Fifteen thousand. All right. Thank you very much for the call, and we'll be right back.
 
-[03:35:50] Unknown Speaker 12:  
+[03:35:50] Unknown Speaker 14:  
 We get a lot of letters from customers about prems and PMS. Here's one from Debbie of California.
 
 [03:35:59] Art Bell:  
@@ -2605,7 +2620,7 @@ From the high desert, this is Coast to Coast AM. Happy New Year in about 31 minu
 [03:40:17] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
-[03:40:19] Unknown Speaker 13:  
+[03:40:19] Unknown Speaker 15:  
 Look back on your childhood.
 
 [03:40:44] Art Bell:  
@@ -3181,25 +3196,25 @@ Live now from New York's New Year's hotspot, Times Square. Here's CBS News corre
 [04:04:46] Dan Raviv:  
 All went well three hours ago when the multicolored ball made of almost 700 halogen lights plus mirrors came down the pole high above Times Square. New Yorkers and out of towners, totaling around one and a half million people, filled the square.
 
-[04:05:00] Unknown Speaker 14 (recording):  
+[04:05:00] Unknown Speaker 16 (recording):  
 We drove down from Canada, 10-hour drive to get here, so we're, we're in here for long haul.
 
-[04:05:05] Unknown Speaker 15 (recording):  
+[04:05:05] Unknown Speaker 17 (recording):  
 What's it been like?
 
-[04:05:06] Unknown Speaker 14 (recording):  
+[04:05:06] Unknown Speaker 16 (recording):  
 What's it been like? Well, it's kind of crushing in from the back here. It's a little tight squeeze. That's all, but-
 
-[04:05:11] Unknown Speaker 16 (recording):  
+[04:05:11] Unknown Speaker 18 (recording):  
 Caged animal.
 
-[04:05:11] Unknown Speaker 14 (recording):  
+[04:05:11] Unknown Speaker 16 (recording):  
 It's a lot of fun. Yeah, caged animal.
 
-[04:05:13] Unknown Speaker 17 (recording):  
+[04:05:13] Unknown Speaker 19 (recording):  
 It's worth it. Definitely worth it because it's the millennium.
 
-[04:05:16] Unknown Speaker 18 (recording):  
+[04:05:16] Unknown Speaker 20 (recording):  
 Once in a lifetime.
 
 [04:05:17] Dan Raviv:  
@@ -3226,7 +3241,7 @@ We just believe it's a bank robbery gone bad.
 [04:06:22] Sam Litzinger:  
 Authorities plan to charge the woman in a few hours. Speaking to a huge crowd of young people in St. Peter's Square in Rome, Pope John Paul the Second has summed up the century that's now coming to an end. What suffering, what dramatic events, but also what incredible achievements. They've been pretty busy at a help hotline in Pittsburgh, taking calls from kids who were worried about Y2K. Officials say many children don't quite know what all the fuss is about. One seven-year-old boy called to say he was afraid to go outside because he was worried terrorists were coming. The counselor reassured him. I'm Sam Litzinger, CBS News.
 
-[04:07:02] Unknown Speaker 19 (recording):  
+[04:07:02] Unknown Speaker 21 (recording):  
 Nonsense.
 
 [04:07:03] Unknown Speaker 3 (recording):  
@@ -3244,7 +3259,7 @@ It certainly is, and it is here. The year 2000. Well, we made it here on the Wes
 [04:09:12] Art Bell:  
 Check out the photo on my webcam right now. It's kind of cute. I think that I'm going to leave it up there. Other than that, the streaming video continues, and I might add, I've got this little guy, this little fuzzy animal, and when you squeeze his right hand, I don't know if you're going to be able to hear this or not. I'm going to try it. You squeeze this little, this little. I don't exactly know what he is. He's a millennium creature watch this. Listen to this. It's not gonna do it. Not gonna do it.
 
-[04:09:55] Unknown Speaker 20 (recording):  
+[04:09:55] Unknown Speaker 22 (recording):  
 Ten, nine, eight, seven, six, five, four, three, two, one. Welcome to the year two thousand.
 
 [04:10:15] Art Bell:  
@@ -3314,7 +3329,13 @@ But you got out of there before that occurred.
 Yeah, I moved out of town, and I just have a bad feeling now about the Bay Area.
 
 [04:12:57] Art Bell:  
-Well, everybody's always nervous about the Bay Area. Everybody's always nervous, and they have reason to be because there's a big fault line there, and every now and then it hiccups. To make this commercial. Okay, very good. We have got to get our little sound on there, and and then we'll be back underway. Little sound, where are you? That's more like it. All right, west of the Rockies, you are on the air. Hi.
+Well, everybody's always nervous about the Bay Area. Everybody's always nervous, and they have reason to be because there's a big fault line there, and every now and then it hiccups.
+
+[04:13:14] Unknown Speaker 13 (recording):  
+To make this commercial-
+
+[04:13:19] Art Bell:  
+Okay, very good. We have got to get our little sound on there, and and then we'll be back underway. Little sound, where are you? That's more like it. All right, west of the Rockies, you are on the air. Hi.
 
 [04:13:39] Caller 25 (Doug):  
 Hi, Art.
@@ -3577,7 +3598,7 @@ Ah, but in the Bible it says nobody will know. So it could as easily be 2000 as 
 [04:19:57] Caller 27:  
 Yeah, but at the same time it says if you see clouds coming out of the west, you know there's a storm coming. When the wind blows from the south, you know it's going to be warm. It gives you several things to look at as a sign before the Messiah comes. These signs are not in place yet.
 
-[04:20:13] Unknown Speaker 21:  
+[04:20:13] Unknown Speaker 23:  
 Okay.
 
 [04:20:13] Art Bell:  
@@ -3946,7 +3967,7 @@ Goodbye
 [04:27:43] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
-[04:27:46] Unknown Speaker 22:  
+[04:27:46] Unknown Speaker 24:  
 Look back on your-
 
 [04:28:31] Art Bell:  
@@ -3956,13 +3977,13 @@ It's here, everybody. Year 2000 has arrived. How do you feel? Do you feel any di
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [04:29:19] Art Bell:  
-You know, it occurs to me that I've got all these oldies, and I think I've got $100 for anybody who can name every single oldie on any one of my CDs. For example, the CD I've got right here, and this gives you a lead because it's on right now. But anybody who wants to call and thinks they want to take the hundred dollar challenge, I can afford 100 bucks for just naming every song when I play a few bars of it. Now, you miss one, that's it. I'll let a couple of people try that. I'll put a $100 bill at risk. If you think you're really good, and I mean you'd have to be really good, you let me know, and I'll let you take the Art Bell Year Two Thousand Hundred Dollar Challenge. To make this commercial more believable.
+You know, it occurs to me that I've got all these oldies, and I think I've got $100 for anybody who can name every single oldie on any one of my CDs. For example, the CD I've got right here, and this gives you a lead because it's on right now. But anybody who wants to call and thinks they want to take the hundred dollar challenge, I can afford 100 bucks for just naming every song when I play a few bars of it. Now, you miss one, that's it. I'll let a couple of people try that. I'll put a $100 bill at risk. If you think you're really good, and I mean you'd have to be really good, you let me know, and I'll let you take the Art Bell Year Two Thousand Hundred Dollar Challenge.
 
-[04:30:22] Art Bell:  
-Well, I'm
+[04:30:22] Unknown Speaker 13 (recording):  
+To make this commercial more believable-
 
 [04:30:27] Art Bell:  
-Very sorry to be reporting a fatality in Las Vegas. It seems a young man fell off a light pole and died instantly. I'm told in Las Vegas just over the hill. And I guess there's going to be some of that sort of thing going on. There have been some arrested and so forth and so But that's kind of a yearly event in Las Vegas. Usually people don't die who fall off light poles. But it depends, I suppose, on how you land. So that's very sad. Yeah, that's it. Anybody can do this. And name every every song on any given CD, and I have selected one here. You've already got one of the songs on it. If you can name the others, I will send you a personal check, an Art Bell, a Motabelle personal checking account check for $100. Do I feel safe? I hear my wife laughing in the other room. It was either a laugh or a scream. I can't tell which. What? You think anybody could do that? I don't. That's what I think too. Money's safe. First-time caller line, you're on the air. Hi.
+Well, I'm very sorry to be reporting a fatality in Las Vegas. It seems a young man fell off a light pole and died instantly. I'm told in Las Vegas just over the hill. And I guess there's going to be some of that sort of thing going on. There have been some arrested and so forth and so But that's kind of a yearly event in Las Vegas. Usually people don't die who fall off light poles. But it depends, I suppose, on how you land. So that's very sad. Yeah, that's it. Anybody can do this. And name every every song on any given CD, and I have selected one here. You've already got one of the songs on it. If you can name the others, I will send you a personal check, an Art Bell, a Motabelle personal checking account check for $100. Do I feel safe? I hear my wife laughing in the other room. It was either a laugh or a scream. I can't tell which. What? You think anybody could do that? I don't. That's what I think too. Money's safe. First-time caller line, you're on the air. Hi.
 
 [04:31:31] Caller 31 (Jessica):  
 Hello.
@@ -4156,7 +4177,7 @@ You are.
 [04:34:05] Art Bell:  
 Now listen.
 
-[04:34:07] Unknown Speaker 23 (recording):  
+[04:34:07] Unknown Speaker 25 (recording):  
 American woman.
 
 [04:34:09] Caller 32:  
@@ -4870,7 +4891,7 @@ Anchorage, Fairbanks? Are you sure? I thought they were two hours. They're just 
 [04:49:24] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
-[04:49:25] Unknown Speaker 24:  
+[04:49:25] Unknown Speaker 26:  
 How much longer are you going to wait?
 
 [04:49:29] David Dow:  
@@ -4888,14 +4909,17 @@ This is Dan Raviv in Times Square, where right now on both sides of an outdoor s
 [04:51:55] Sam Litzinger:  
 Big welcome to the new year in a big way in Washington D.C. Fireworks, music, huge crowds on the Washington Mall. No major Y2K problems to report either. The man in charge of checking for them says he actually expected some, but they just didn't show up. Officials say Y2K problems were not a factor in the controlled shutdowns of three nuclear power plants in South Carolina, Georgia, and Pennsylvania. They say the troubles range from a transformer problem to distribution troubles. This is CBS News.
 
+[04:52:28] Larry King (recording):  
+Friends, this is Larry King. Most of you-
+
 [04:52:29] Sam Litzinger:  
-Some the rich and famous, and some of the not so rich and famous, are welcoming in the new year in Acapulco, Mexico. CBS News reporter Adrienne Bard.
+Some of the rich and famous, and some of the not so rich and famous, are welcoming in the new year in Acapulco, Mexico. CBS News reporter Adrienne Bard.
 
 [04:52:37] Adrienne Bard:  
 The fireworks are exploding over Acapulco's bay, and tens of thousands of people are lining the beaches watching the show. There are dozens of boats with their mastheads lit up floating along in the bay, and on the hillside at private parties like this one in the posh Las Brisas neighborhood, people are dancing, hugging, and wishing each other a feliz año nuevo, happy new year.
 
 [04:53:00] Sam Litzinger:  
-Dozens of women hoping to have Australia's first baby of the new millennium were beaten to it by a woman who wasn't expected to give birth until January eight. Bodie J. Ella didn't want to waste and was born just 30 seconds into the new year. 1999 is officially dead and buried. Thousands of people took part in a traditional jazz funeral in New Orleans. They played tunes and marched through the city's French Quarter. I'm Sam Litzinger, CBS News.
+Dozens of women hoping to have Australia's first baby of the new millennium were beaten to it by a woman who wasn't expected to give birth until January eight. Bodie J. Ella didn't want to wait and was born just 30 seconds into the new year. 1999 is officially dead and buried. Thousands of people took part in a traditional jazz funeral in New Orleans. They played tunes and marched through the city's French Quarter. I'm Sam Litzinger, CBS News.
 
 [04:53:30] Art Bell:  
 All right, here we go again. Let me read some more of the predictions made in 1998 about 1999 and see how people did. There's my pen, so we can judge. Not that I'm going to get them all right, but I'll do the best I can. Now, see, I've lost my pen. Don't go near. Pens go to the land of the lost. I mean, they just occasionally do that. Maybe I took it out of the room, but I don't recall doing that. So it is-it's gone. My pen is gone. Now, when going gets tough, the tough get a pencil, and I've got a pencil. So here we go. Number forty-six that the United States would go to war with Russia. Fonk. Number forty-seven that I would not be on the air this time next year. Fonk. I'm on the air. Number forty-eight that I would write another book in 1999. Ding, ding, ding, ding. I sure did. And by the way, it's The Coming Global Superstorm, plug time, and we're going to be in New York, in Manhattan, at Barnes and Noble, at about 12:30 in the afternoon on the twelfth. Whitley Strieber and myself signing this book and talk about a prophetic book. It's scaring the hell out of me. With what's going on with the weather right now, this book will scare you. It is fiction. It's drama. It's entertaining, and I'm afraid it may be true. It's called the coming global superstorm. You can find it at `Amazon.com` where they give you 35% off, or your local bookstore. forty nine, a huge turmoil, World War Three. Bonk, have not had World War Three. Fifty, a major shift in power. I'm going to give that a ding ding ding ding because just prior to the millennium, Boris Yeltsin quit, and that's a major shift in power in Russia. I give that a ding. Number fifty one, insurrections in the United States. I'm giving that a bonk. It's been pretty quiet. Number fifty two, that we would go under martial law. Bonk, no martial law yet. Number fifty three, Hillary punches Bill on camera. Bonk. If they had said in private, I might have dinged that one. Number fifty-four. Jonathan Reed, alien in the freezer. Doctor Reed exposed as a hoax. Bonk. He certainly has not been. A number fifty-five that I would get a new cat. Bonk. I have three and want no more. Number fifty-six that a Bigfoot would be caught either dead or alive. Bonk. So there you have it. Let's see what else do we have. A number fifty-seven that Art and David Oates would reconcile. Ding ding ding ding. Number fifty-eight that Europe, the Euro dollar surpasses the dollar. I don't think the euro's done that well, has it? It's almost even with the American dollar. I'm going to put a question mark by that one because I'm not really sure of the answer. Number fifty-nine that I would be blamed for Y2K suicides. Well, bonk. I don't think we've had any. And let's see, number sixty, Curtis smokes art. Now that refers to Curtis Leiva. Curtis smokes art. Well, he has not smoked me. In fact, I smoked him. Bonk. Number sixty-one that the NBA would go on strike, and that the whole thing would destroy the National Basketball Association. Bonk! It did not do that. And number sixty-two, that the common cold will be cured. Bonk! So I would have to say, so far we're running at about a 20% success rate, 18 to 20%. Not too good. We've had better years. West of the Rockies, you're on the air.
@@ -5620,7 +5644,7 @@ How many songs do I have to get here?
 [05:22:35] Art Bell:  
 That worries me. All right.
 
-[05:22:40] Unknown Speaker 25 (recording):  
+[05:22:40] Unknown Speaker 27 (recording):  
 Sways with a…
 
 [05:22:40] Caller 46 (Tom):  
@@ -5639,25 +5663,79 @@ Oh, you're on.
 I tell you what, instead of a check, I'll take a signed book.
 
 [05:23:03] Art Bell:  
-Well, we're not done yet. You haven't won.
+Well, we're not done yet.
+
+[05:23:05] Caller 46 (Tom):  
+All right.
 
 [05:23:05] Art Bell:  
-You've got to get all the way through the CD to make it. Go ahead. All right, here we go. Oh, guys, it could be a billion things. Let me see.
+You haven't won. You've got to get all the way through the CD-
 
-[05:23:26] Art Bell:  
-Let me give it to you again. Let me give it to you. All right, that's a pretty big piece there. Okay, I want to say it's a little too fast, but is it like Bobby's girl? I want to be Bobby's girl. No, you know what it is. No. Do you? It was sung by. I'll give you a hint. It was sung by twins.
+[05:23:07] Caller 46 (Tom):  
+Uh-huh.
+
+[05:23:07] Art Bell:  
+To make it.
+
+[05:23:08] Caller 46 (Tom):  
+Go ahead.
+
+[05:23:09] Art Bell:  
+All right, here we go.
+
+[05:23:14] Caller 46 (Tom):  
+Oh, guys, it could be a billion things. Let me see.
+
+[05:23:19] Art Bell:  
+Let me give it to you again.
+
+[05:23:20] Caller 46 (Tom):  
+...Bobby's Girl?
+
+[05:23:20] Art Bell:  
+Let me give it to you-
+
+[05:23:29] Art Bell:  
+All right, that's a pretty big piece there.
+
+[05:23:31] Caller 46 (Tom):  
+Okay, I want to say it's a little too fast, but is it like Bobby's Girl? I want to be Bobby's girl.
+
+[05:23:36] Art Bell:  
+No. You know what it is?
+
+[05:23:38] Caller 46 (Tom):  
+No.
+
+[05:23:39] Art Bell:  
+Do you- It was sung by- I'll give you a hint. It was sung by twins.
+
+[05:23:44] Caller 46 (Tom):  
+Twins?
 
 [05:23:46] Caller 46 (Tom):  
 Oh.
 
-[05:23:50] Caller 46 (Tom):  
-What is it?
+[05:23:54] Caller 46 (Tom):  
+What is this-
 
 [05:23:54] Art Bell:  
-It's a group called the Kalin Twins, and the name of the song is "When." And you lose. What year was that? Long time ago. I was like in the fifties. Well, I'm fifty. I didn't. I didn't mean to make it easy.
+It's a group called the Kalin Twins, and the name of the song is "When." And you lose.
+
+[05:24:00] Caller 46 (Tom):  
+What year was that?
+
+[05:24:02] Art Bell:  
+Long time ago. I was like in the fifties.
+
+[05:24:06] Caller 46 (Tom):  
+Well, I'm fifty, but-
+
+[05:24:07] Art Bell:  
+Well, I didn't. I didn't mean to make it easy.
 
 [05:24:09] Caller 46 (Tom):  
-You know what? I want to ask you one last thing. Was did you ever heard that one last kiss version by Pearl Jam?
+You know what I want to ask you one last thing was, did you ever heard that One Last Kiss version by Pearl Jam?
 
 [05:24:14] Art Bell:  
 Oh yes.
@@ -5770,7 +5848,7 @@ You're a dangerous person.
 [05:26:07] Caller 47 (Bob):  
 Thank you.
 
-[05:26:10] Unknown Speaker 26 (recording):  
+[05:26:10] Unknown Speaker 28 (recording):  
 There ain't no...
 
 [05:26:11] Caller 47 (Bob):  
@@ -5940,7 +6018,7 @@ In the nation's capital, trumpets and fireworks along the Washington Mall. Presi
 [05:33:13] Steve Kathan:  
 All around the globe, the power's on, the phones are working, computers are churning out information, and ATMs are dishing out money. No major problems. Y2K related. This is CBS News. You already know the a familiar sound at midnight in London. Big Ben's thunderous chimes rang in the new millennium, along with fireworks high above the River Thames. In Paris, there was a big light show at the Eiffel Tower, but power problems blamed on recent storms, not Y2K glitches, blacked out the big countdown clock. A Y2K terror scare at the Alexandria Bay, New York border crossing with Canada. Border post was shut down for about three hours last night after a possible chemical residue was found in a car. Experts were called in, but there were no explosives in the vehicle. A lot of planning went into marking the millennium, and there was plenty of planning for cesarean births at Methodist Hospital in Indianapolis. Jacob Wallman was born just after midnight. His sister Jordan was delivered a minute after the stroke of twelve. Similar events with twins taking place at hospitals in Seattle, Fairfax, Virginia, Enid, Oklahoma, and Berlin, Germany. Steve Kathan, CBS News.
 
-[05:34:30] Unknown Speaker 19 (recording):  
+[05:34:30] Unknown Speaker 21 (recording):  
 Nonsense.
 
 [05:34:31] Unknown Speaker 3 (recording):  
@@ -6764,10 +6842,10 @@ I think that Boris Yeltsin stepped down to let a younger, more energetic leader 
 Well, I'd say you're probably right about that. This is a guy pursuing a victory in Chechnya, and I'm sure now he will really have his way, and there's going to be who knows what's going to occur over there.
 
 [06:11:52] Caller 57 (Olan):  
-Well, that's right. I understand that he's a military leader, so that could be bad. Do
+Well, that's right. I understand that he's a military leader, so that could be bad.
 
 [06:11:59] Art Bell:  
-You find it? As a matter of fact, he's a former KGB spy. Do you do you find it strange that there has been no U.S. reaction yet to the fact that Yeltsin just? I don't even think they knew in Washington that it was going to happen.
+Do you find it- As a matter of fact, he's a former KGB spy. Do you do you find it strange that there has been no U.S. reaction yet to the fact that Yeltsin just? I don't even think they knew in Washington that it was going to happen.
 
 [06:12:18] Caller 57 (Olan):  
 Well, a lot of these things are done when there's something else taking up all the news headlines, like Y2K and New Year's Eve. So whatever did happen got buried in the Y2K New Year's Eve celebration.
