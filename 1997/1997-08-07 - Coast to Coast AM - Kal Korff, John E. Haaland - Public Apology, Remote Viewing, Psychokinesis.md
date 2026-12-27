@@ -1361,10 +1361,10 @@ And of course the real if you look at a human is a very complex creature. And in
 So not a physical action.
 
 [01:57:20] John E. Haaland:  
-No, it is they are simply it won't open. They're
+No, it is they are simply it won't open.
 
 [01:57:25] Art Bell:  
-Willing it to open.
+They're willing it to open.
 
 [01:57:26] John E. Haaland:  
 They're willing. They want food, right? And so we're looking at the property that there may be some type of activated cell complex. Something, if every cell, and you know, we're made up of cells, and our brain is made up of billions of neurons. It's maybe you know, 10 billion neurons just to see one visual field, and they're all acting in a certain coherent way. And at the cellular level, the interplay right at that cellular level is in a sort of seamless or continuous relationship with quantum mechanical events. All right, there's nothing to presume that a cellular system could not behave in a quantum mechanical way, and that means consciousness could too.

@@ -2652,16 +2652,22 @@ Oh, I'm doing all right.
 I heard you were going to Russia fairly fairly recently.
 
 [02:09:22] Art Bell:  
-Ah, fairly soon. Fairly soon. How about that? Yeah.
+Ah,
+
+[02:09:22] Caller 34 (Joe):  
+Fairly soon.
+
+[02:09:23] Art Bell:  
+Fairly soon. How about that? Yeah.
 
 [02:09:25] Caller 34 (Joe):  
 That sounds better. Ah, I was just there my senior year of high school, second semester.
 
 [02:09:31] Art Bell:  
-Really? There
+Really?
 
 [02:09:31] Caller 34 (Joe):  
-For four months in a scholastic exchange program.
+There for four months in a scholastic exchange program.
 
 [02:09:34] Art Bell:  
 Yes, sir.
@@ -3543,10 +3549,10 @@ But yeah, whatever you do comes back to you, and if you misuse something, if you
 It's going to get you.
 
 [02:45:12] Caller 46:  
-Everything has its equal and opposite reaction. It's
+Everything has its equal and opposite reaction.
 
 [02:45:16] Art Bell:  
-True,
+Mm, it's true.
 
 [02:45:16] Caller 46:  
 And the illusion is time. The illusion is we don't see the equal, you know, like people think that somebody who gets away with literally gets away with murder got away with it. Well, they don't. It's because the illusion of time is we don't see the reaction immediately, and therefore we assume that you can do things and not have to pay for them. But somewhere down the road, always something happens to somebody out of the blue, so to speak, and there it is. You know.

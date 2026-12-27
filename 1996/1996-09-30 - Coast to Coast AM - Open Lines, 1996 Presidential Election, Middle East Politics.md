@@ -1843,24 +1843,22 @@ Yes.
 Because I absolutely agree with you. It's a terrible name. I mean, it just sounds like.
 
 [02:00:03] Art Bell:  
-Well, it wasn't a terrible name in the beginning. I mean, well, probably
+Well, it wasn't a terrible name in the beginning. I mean, it was okay then.
 
 [02:00:06] Caller 27 (Mark):  
-Not.
-
-But with with this,
+Well, probably not. But with with this,
 
 [02:00:07] Art Bell:  
 Yeah,
 
 [02:00:08] Caller 27 (Mark):  
-With the crash,
+With the crash, yes.
 
 [02:00:09] Art Bell:  
-Yeah, yes,
+Yeah, yeah.
 
 [02:00:09] Caller 27 (Mark):  
-Unfortunately.
+Yes, unfortunately.
 
 [02:00:10] Art Bell:  
 So, what would you change the name to?
@@ -2760,22 +2758,34 @@ Hi, Peter.
 Hi. Have you read yet Gary Aldrich's book, Unlimited Access?
 
 [02:32:48] Art Bell:  
-No, but you know, I think I want to interview him. I heard him do an interview the other night. You
+No, but you know, I think I want to interview him.
+
+[02:32:51] Caller 37 (Peter):  
+You...
+
+[02:32:51] Art Bell:  
+I heard him do an interview the other night, and...
 
 [02:32:53] Caller 37 (Peter):  
-Really ought to.
+You really ought to. It's num...
 
 [02:32:54] Art Bell:  
 The guy is quite bright.
 
 [02:32:56] Caller 37 (Peter):  
-It's number one. The media doesn't want to talk about it. Any book that's been tried to be pushed off the television and other media is a book that we ought to listen to. Yeah,
+It's number one. The media doesn't want to talk about it. Any book that's been tried to be pushed off the television and other media is a book that we ought to listen to, because...
 
 [02:33:06] Art Bell:  
-I'll talk about it. You know me. I'll talk about anything.
+Yeah, I'll talk about it. You know me. I'll talk about anything.
 
 [02:33:08] Caller 37 (Peter):  
-Yes, that's an FBI agent. One thing about it, it's not hearsay like they say. It's largely first person narrative. I've read that thing twice now, and I think the American voters really ought to know what we're getting with Bill and Hillary before we vote in November 5th. So I think it'd be a tremendous service to the country to hear this FBI agent say what he has seen first person.
+Yes, that's an FBI agent. One thing about it,
+
+[02:33:10] Art Bell:  
+I know.
+
+[02:33:11] Caller 37 (Peter):  
+It's not hearsay like they say. It's largely first person narrative. I've read that thing twice now, and I think the American voters really ought to know what we're getting with Bill and Hillary before we vote in November 5th. So I think it'd be a tremendous service to the country to hear this FBI agent say what he has seen first person.
 
 [02:33:32] Art Bell:  
 Well, I absolutely agree with you in the case of Aldrich. He's very bright, very reliable. So if anybody out there wants to tell Aldrich to get hold of me, we'll rock and roll with that.

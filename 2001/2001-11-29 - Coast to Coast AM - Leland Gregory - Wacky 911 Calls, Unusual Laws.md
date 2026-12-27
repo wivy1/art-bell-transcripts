@@ -1892,7 +1892,13 @@ Yeah, I was replacing a light bulb. No, when we were kids, we played those kinds
 Oh, by the way, I forgot to ask. How's your back?
 
 [01:18:53] Art Bell:  
-Oh, it's just actually, it's fine now. Good. I'm going through a period where I'm having absolutely no trouble. I'm taking all these wonderful drugs. You know these.
+Oh, it's just actually, it's fine now.
+
+[01:18:55] Leland Gregory:  
+Good.
+
+[01:18:56] Art Bell:  
+I'm going through a period where I'm having absolutely no trouble. I'm taking all these wonderful drugs. You know these.
 
 [01:19:02] Leland Gregory:  
 Don't forget your friends, Art.
@@ -1907,13 +1913,19 @@ I'll send you my FedEx.
 They're not those kinds of drugs.
 
 [01:19:07] Leland Gregory:  
-Oh well, that's
+Oh well, that's no fun.
 
 [01:19:07] Art Bell:  
-Not. They are drugs that help take away the swelling and that sort of thing, and that seems to be the magic that's doing this. All right.
+They are drugs that help take away the swelling and that sort of thing,
+
+[01:19:13] Leland Gregory:  
+Oh, okay.
+
+[01:19:13] Art Bell:  
+And that seems to be the magic that's doing this. All right.
 
 [01:19:16] Leland Gregory:  
-Well, I was worried about it.
+Well, I was worried about you.
 
 [01:19:16] Art Bell:  
 Well, I'm not taking a break. I'm getting rid of you for five minutes over here. All right. Leland, stay right where you are. Leland Gregory is my guest. "What's the Number for 911 Again" is his latest book, and you're gonna hear a little bit of the audio. Hey, he's got a new uncensored one out. You're gonna love this. Joe and the Deer, you've got to hear uncensored. It does assault the sensibilities a little bit, but it is the funniest thing you ever have heard. I'm Art Bell, and this is Coast to Coast AM.
