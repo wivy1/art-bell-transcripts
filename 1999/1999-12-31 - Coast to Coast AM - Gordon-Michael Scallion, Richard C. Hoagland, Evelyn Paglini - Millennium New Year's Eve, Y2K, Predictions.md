@@ -1938,10 +1938,10 @@ The prices?
 Yes, the prices of, you know, when you buy things.
 
 [03:12:59] Caller 8 (David):  
-I inquired about gasoline, about dollar twenty a gallon.
+I inquired about gasoline, about $1.20 a gallon.
 
 [03:13:04] Art Bell:  
-About a dollar twenty a gallon?
+About $1.20 a gallon?
 
 [03:13:06] Caller 8 (David):  
 Yes.

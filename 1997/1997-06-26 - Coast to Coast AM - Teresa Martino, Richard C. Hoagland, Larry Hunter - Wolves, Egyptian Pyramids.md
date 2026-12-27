@@ -1199,10 +1199,10 @@ Well, it's been a pleasure talking to you.
 And again, your book, The Wolf, The Woman, The Wilderness, is- I didn't even ask you how much it is. How much is-
 
 [01:18:34] Teresa Martino:  
-It is fourteen ninety five.
+It is 14.95.
 
 [01:18:37] Art Bell:  
-Fourteen ninety five. Really reasonable, folks. Area code 503-695-2211. Correct?
+14.95. Really reasonable, folks. Area code 503-695-2211. Correct?
 
 [01:18:48] Teresa Martino:  
 Yeah.

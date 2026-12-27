@@ -2678,7 +2678,7 @@ Yeah. I mean, it is such a good book. I've bought about a dozen copies and given
 Is it expensive?
 
 [02:26:37] Caller 28:  
-No, it's only twelve ninety five.
+No, it's only 12.95.
 
 [02:26:39] Art Bell:  
 Do they deliver it in a black helicopter?

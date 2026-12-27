@@ -2616,10 +2616,10 @@ Wonderful. I have information for you about the machine that the alien used few 
 Oh yes?
 
 [02:18:56] Caller 36:  
-I found it yesterday on the internet. They are selling telephone that can disguise your voice in sixteen different ways for fifty nine ninety five.
+I found it yesterday on the internet. They are selling telephone that can disguise your voice in sixteen different ways for 59.95.
 
 [02:19:04] Art Bell:  
-Fifty-nine ninety-five. That seems like a...
+59.95. That seems like a...
 
 [02:19:06] Caller 36:  
 That's on a regular telephone. I just found it by accident. It's called Electronic Gift Shop, and I was just cruising the Internet and I found it.

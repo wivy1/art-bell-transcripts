@@ -486,7 +486,7 @@ And so you can go that way, or you can call a toll-free number, which is
 1277.
 
 [00:53:45] William Thomas:  
-It's twenty two ninety five post paid to your door. Very important information.
+It's 22.95 post paid to your door. Very important information.
 
 [00:53:50] Art Bell:  
 All right, we'll give that out again.

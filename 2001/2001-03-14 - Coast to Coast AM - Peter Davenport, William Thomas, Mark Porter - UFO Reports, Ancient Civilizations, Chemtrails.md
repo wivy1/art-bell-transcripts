@@ -996,7 +996,7 @@ With 13 color photographs, real denial-breaking photographs, probing the chemtra
 How much is the video?
 
 [02:13:13] William Thomas:  
-The video is twenty four ninety five and five bucks for air mail shipping.
+The video is 24.95 and 5 bucks for air mail shipping.
 
 [02:13:17] Art Bell:  
 Okay, and the, uh, the book?

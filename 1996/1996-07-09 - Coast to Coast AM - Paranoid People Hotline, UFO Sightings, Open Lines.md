@@ -1090,7 +1090,7 @@ Okay, a couple things. First off, in case you haven't heard, ID Four has brought
 Right.
 
 [01:02:49] Caller 15 (Jim):  
-I really enjoyed your guest last night. I thought it was very good. I call. I couldn't believe how cheap that book was, five ninety-nine.
+I really enjoyed your guest last night. I thought it was very good. I call. I couldn't believe how cheap that book was, 5.99.
 
 [01:02:54] Art Bell:  
 Yeah, pretty good deal, huh?
