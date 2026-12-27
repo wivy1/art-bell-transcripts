@@ -155,7 +155,13 @@ That's right. This is using nanotechnology. That's the movie 2001. Everyone aske
 Do you think that is where the alarm clock would be set, or would it be when we leave our solar system?
 
 [00:27:23] Michio Kaku:  
-It would be set on a moon because the moon has very low gravity. It would be very easy to land and take off for a von Neumann probe, which is again a self-replicating robot. Okay. Yes. So there's been a lot of debate within the scientific community as to whether or not there are von Neumann probes in our solar system. If a Type II or a Type III civilization exists in our galaxy, which I believe do exist. They would be immortal. Asteroids, comets could be deflected. Earthquakes could be controlled. Ice ages are a cup of tea to them. Even a supernova would be no problem at all because they could build a space ark, or even dampen the nuclear fires of a supernova. So they're immortal. They would last forever.
+It would be set on a moon because the moon has very low gravity. It would be very easy to land and take off for a von Neumann probe, which is again a self-replicating robot. Okay?
+
+[00:27:32] Art Bell:  
+Mm-hmm. Yes.
+
+[00:27:33] Michio Kaku:  
+So there's been a lot of debate within the scientific community as to whether or not there are von Neumann probes in our solar system. If a Type II or a Type III civilization exists in our galaxy, which I believe do exist. They would be immortal. Asteroids, comets could be deflected. Earthquakes could be controlled. Ice ages are a cup of tea to them. Even a supernova would be no problem at all because they could build a space ark, or even dampen the nuclear fires of a supernova. So they're immortal. They would last forever.
 
 [00:28:04] Art Bell:  
 Okay, there are many people, doctor, who believe that there have been on this Earth civilizations that have come and gone through Earth changes.
@@ -593,7 +599,13 @@ An owner's manual for you. Okay. With all your genetic flaws and defects. Each o
 All right. Well, that brings on this question then from San Diego by fax. I think at the proper point, Art, please ask the good doctor if societies that go from one to two, or from two to three, face crises every bit as serious as that which you encounter as you come from a zero-state society. Does he think that these transitions would be perhaps more spiritual than material in nature, which leads to the question of whose comedy is this anyway?
 
 [01:12:45] Michio Kaku:  
-I think that's an extremely perceptive question. On a very basic level, the transition from Type Zero to Type One is the most excruciating because all the animalistic, barbarian instincts given to us from evolution, caveman instincts, are still with us. And whether or not we can harness uranium and harness chemicals without polluting ourselves to death or blowing ourselves up is very important. However, once you attain Type One status, you're planetary. You can communicate with any other being on the Earth. Racial differences, sectarian differences, melt away, and then the problems become spiritual in the sense that no comet can destroy a Type Two. They have starships that will simply, you know, deflect comments that come their way.
+I think that's an extremely perceptive question. On a very basic level, the transition from Type Zero to Type One is the most excruciating because all the animalistic, barbarian instincts given to us from evolution, caveman instincts, are still with us. And whether or not we can harness uranium and harness chemicals without polluting ourselves to death or blowing ourselves up is very important. However, once you attain Type One status, you're planetary. You can communicate with any other being on the Earth. Racial differences, sectarian differences, melt away, and then the problems become spiritual in the sense that no comet can destroy a Type Two. They have starships that will simply, you know...
+
+[01:13:30] Art Bell:  
+Yes.
+
+[01:13:30] Michio Kaku:  
+Deflect comets that come their way.
 
 [01:13:32] Art Bell:  
 Yes, but we face the possibility of extinction in the exploration of element 92. Don't we face the same possibility with the exploration of some exotic material?
@@ -870,10 +882,10 @@ From the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art
 What right do they have to take that chance without our input?
 
 [01:43:06] Michio Kaku:  
-I think you hit the nail on the head. We live in a democratic society, and a democratic society can only flourish if everybody knows what the real risks are. We're not children. If the American people want to send plutonium into outer space, that's their decision. But at least they should be told that it's potentially dangerous. That they themselves admit that thousands could be killed. I suspect hundreds of thousands could be killed. Okay, and they're not being honest. They're not telling the American people it's dangerous. All the press releases simply ignore mention of the fact that it's plutonium energized space.
+I think you hit the nail on the head. We live in a democratic society, and a democratic society can only flourish if everybody knows what the real risks are. We're not children. If the American people want to send plutonium into outer space, that's their decision. But at least they should be told that it's potentially dangerous. That they themselves admit that thousands could be killed. I suspect hundreds of thousands could be killed. Okay, and they're not being honest. They're not telling the American people it's dangerous. All the press releases simply ignore mention of the fact that it's plutonium energized in outer space.
 
 [01:43:41] Art Bell:  
-Well, I have this question also about other science that is going on. For example, it was a year or two years ago, I can't recall, in the San Francisco area, in an effort to do an AIDS experiment, they destroyed with radiation the immune system or what was left of it of an AIDS patient, and replaced it with a baboon's immune system.
+Yes, indeed. Well, I have this question also about other science that is going on. For example, it was a year or two years ago, I can't recall, in the San Francisco area, in an effort to do an AIDS experiment, they destroyed with radiation the immune system or what was left of it of an AIDS patient, and replaced it with a baboon's immune system.
 
 [01:44:04] Michio Kaku:  
 Oh, I heard about that experiment, right?

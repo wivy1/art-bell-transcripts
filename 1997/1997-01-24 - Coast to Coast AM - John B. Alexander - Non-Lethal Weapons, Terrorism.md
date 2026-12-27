@@ -55,7 +55,7 @@ Do you think that's a politically accurate statement or just a politically corre
 Well, I think that the whole concept of national defense is in the process of changing, and that what we are going to go through is a change from national defense, where we were talking about the actual survival of our country and others, to a period of national security, which I think is something that's drastically different. But I think it's the political realities of the future.
 
 [00:08:17] Art Bell:  
-Portion of the technology that you helped create be known as SDI?
+Would a portion of the technology that you helped create be known as SDI?
 
 [00:08:25] John B. Alexander:  
 I'm sorry, I missed the last.
@@ -1650,16 +1650,22 @@ And it was 3 trillion, 2 billion. And now it is 5 trillion, 300 billion.
 Do you understand the difference between the deficit and the debt?
 
 [02:54:53] Caller 17:  
-Yeah, I'm talking about the accrued debt, and well, I'm talking about.
+Yeah, I'm talking about the accrued debt, and well, I'm talking about both.
 
 [02:54:56] Art Bell:  
 Well, yeah, but but.
 
 [02:54:58] Caller 17:  
-Yeah, but
+Yeah, the...
 
 [02:54:58] Art Bell:  
-Yeah, but sir, wait, sir. President Clinton's remarks are accurate. He has reduced the deficit. What the American people do not understand is that's a reduction, not an elimination. So the debt, the debt has continued to accrue.
+Yeah, but sir, wait, sir. President Clinton's remarks are accurate. He has reduced the deficit. What the American people do not understand is that's a reduction, not an elimination. So...
+
+[02:55:13] Caller 17:  
+Well, you didn't hear...
+
+[02:55:14] Art Bell:  
+The debt, the debt has continued to accrue.
 
 [02:55:17] Caller 17:  
 You didn't hear what I said.
@@ -1680,16 +1686,16 @@ All right, then.
 He has, however, reduced the deficit.
 
 [02:55:32] Caller 17:  
-The deficit was a the prior two trillion.
+The deficit was the prior 2 trillion.
 
-[02:55:34] Art Bell:  
-The deficit is the yearly amount.
+[02:55:36] Art Bell:  
+Sir, the deficit is the yearly amount.
 
 [02:55:39] Caller 17:  
-I know exactly what it is.
+I know exactly what it is, Art. You're just not listening.
 
 [02:55:40] Art Bell:  
-Well, then why, why, why are you taking issue with me? Then I'm simply trying to point out that he is accurate when he says he has reduced the deficit, the yearly amount of money that we go into further debt.
+Well, then why, why, why are you taking issue with me then? I'm simply trying to point out that he is accurate when he says he has reduced the deficit, the yearly amount of money that we go into further debt.
 
 [02:55:52] Caller 17:  
 Can I put it another way?
