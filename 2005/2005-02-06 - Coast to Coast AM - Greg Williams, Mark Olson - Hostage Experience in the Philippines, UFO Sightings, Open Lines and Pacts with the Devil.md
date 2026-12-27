@@ -1218,7 +1218,7 @@ Yeah, I was confused, and I just figured I was seeing the normal. "Okay, they're
 Sir, from seeing all of this so many times, what do you conclude about the nature of life and death?
 
 [01:32:28] Caller 4 (Gene):  
-Oh, I, you know, I think all the people that mostly I dealt with, I think they actually passed over. I don't know if there's people that are roaming around. You know, listening to your show has really been an eye opener for me, and I just started listening on XM, so I don't feel like I'm so isolated and I'm a freak or -
+Oh, I, you know, I think all the people that mostly I dealt with, I think they actually passed over. I don't know if there's people that are roaming around. You know, listening to your show has really been an eye-opener for me, and I just started listening on XM, so I don't feel like I'm so isolated and I'm a freak or -
 
 [01:32:45] Art Bell:  
 Well, you're not.

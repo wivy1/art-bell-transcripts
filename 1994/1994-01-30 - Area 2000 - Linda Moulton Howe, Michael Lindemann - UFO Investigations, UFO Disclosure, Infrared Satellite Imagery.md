@@ -534,7 +534,7 @@ Oh boy! It's a perfectly fair question, and I'm thinking here. Holy Moses, this 
 
 Well, I think we would have to first of all ask people to sit tight for some very important information, and then walk them through some historical background. I think that that's very important. I think what happens right away is there's a breakdown in confidence, and what the people want is confidence that whoever is talking to them actually has the quote unquote answer.
 
-Now that's going to be very tough, and that has been a tough problem from the get go, which is why I think the government has not done exactly what you say, and why? Frankly, I am not confident that they're going to anytime soon.
+Now that's going to be very tough, and that has been a tough problem from the get-go, which is why I think the government has not done exactly what you say, and why? Frankly, I am not confident that they're going to anytime soon.
 
 [00:46:34] Art Bell:  
 Well, we do have the example, though, Michael, of the plutonium admissions. I mean, we gave shots to American citizens of plutonium. That's pretty incredible.

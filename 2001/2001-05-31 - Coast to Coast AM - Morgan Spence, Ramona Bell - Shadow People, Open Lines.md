@@ -2636,7 +2636,7 @@ Yes.
 And that was, I don't know. I have. I'm not necessarily probably looking for answers. Maybe more direction as far as I'm really thankful for your homepage because in my cross referencing and what I've been following through with has really helped me out a lot. And as far as the UFO activity up here and a lot of other things that been going on.
 
 [03:22:08] Art Bell:  
-Well, isn't it a little odd to listen to people. Oh, I don't know, in Spain, listen to people in South Africa talking about exactly the same things that we're talking about here. It's really an eye opener for me.
+Well, isn't it a little odd to listen to people. Oh, I don't know, in Spain, listen to people in South Africa talking about exactly the same things that we're talking about here. It's really an eye-opener for me.
 
 [03:22:21] Caller 17 (Lisa):  
 And especially with the gentleman from South Africa, I was really interested in that when he was talking about these little people and weird creatures.

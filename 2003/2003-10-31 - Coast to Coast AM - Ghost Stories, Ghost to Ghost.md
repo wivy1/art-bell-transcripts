@@ -1369,7 +1369,7 @@ And reluctantly, she, you know, got on the plane with her husband, and they took
 Sure.
 
 [01:18:41] Caller 12 (Brad):  
-And my brother in law had he'd worked on Wall Street for a while, so needless to say, he was commodities trader. He had a lot of money, and he bought a Concord watch before he left. It was a brand new watch, and they're quite expensive.
+And my brother-in-law had he'd worked on Wall Street for a while, so needless to say, he was commodities trader. He had a lot of money, and he bought a Concord watch before he left. It was a brand new watch, and they're quite expensive.
 
 [01:18:54] Art Bell:  
 And

@@ -2628,7 +2628,7 @@ And well, wait a minute. It gets better.
 Okay.
 
 [02:24:25] Caller 27 (Scott):  
-The mother was so distraught. My former mother in law's mother was so distraught at the death of her child who played the piano that she ordered the piano be put on the back porch, facing so that no one could get access to the keyboard because it would only remind her of her dead child. Now, my wife and I. There were several other things. Long story.
+The mother was so distraught. My former mother-in-law's mother was so distraught at the death of her child who played the piano that she ordered the piano be put on the back porch, facing so that no one could get access to the keyboard because it would only remind her of her dead child. Now, my wife and I. There were several other things. Long story.
 
 [02:24:47] Art Bell:  
 Okay, I don't have several other things. Time for several other things. So,

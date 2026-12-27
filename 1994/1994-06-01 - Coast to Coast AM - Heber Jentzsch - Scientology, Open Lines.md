@@ -1693,7 +1693,7 @@ Who is that true with?
 That's true throughout South America. That's true in much of Europe. That's true in Asia. That's true all over the world, Charlie. A lot of countries that we give foreign aid to are the ones that, frankly, vote against us in the UN.
 
 [02:14:47] Caller 24 (Charlie Liberal):  
-Well, there's a difference between hate and lack of respect. The United States has no respect because it's two faced. It says one thing and does another, and people see that as being obvious. So I think what I don't have a problem with foreign aid. I think foreign aid should be mandatory, but I think
+Well, there's a difference between hate and lack of respect. The United States has no respect because it's two-faced. It says one thing and does another, and people see that as being obvious. So I think what I don't have a problem with foreign aid. I think foreign aid should be mandatory, but I think
 
 [02:15:02] Art Bell:  
 Mandatory foreign aid.

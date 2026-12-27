@@ -1247,7 +1247,7 @@ Yeah, in Las Vegas every year they have a big hacker conference called DEF CON. 
 Yeah, really.
 
 [01:35:20] Kevin Mitnick:  
-Yeah, be an eye opener for you. Not only do hackers go, but a lot of law enforcement agencies go go as well. And they had a contest. I believe it was last year.
+Yeah, be an eye-opener for you. Not only do hackers go, but a lot of law enforcement agencies go go as well. And they had a contest. I believe it was last year.
 
 [01:35:30] Art Bell:  
 Contest.

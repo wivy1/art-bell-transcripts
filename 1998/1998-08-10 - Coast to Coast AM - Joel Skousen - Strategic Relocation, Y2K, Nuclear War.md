@@ -710,7 +710,7 @@ I'm a hobby ufologist. I don't read about the stuff that your guests talk about 
 So do I.
 
 [01:01:54] Caller 1:  
-It's an eye opener.
+It's an eye-opener.
 
 [01:01:56] Art Bell:  
 Idaho, I would take it for the most part. Well, I mean, what do I know? Would Idaho be a fairly safe place to be, Joel?
@@ -719,7 +719,7 @@ Idaho, I would take it for the most part. Well, I mean, what do I know? Would Id
 It is. It's in one of the it's the highest security region that I rate, which is the Intermountain West. That is the states that generally compose Southern Idaho, Western Wyoming, Western Colorado, Utah, northern Arizona, most Nevada, and parts of eastern Oregon and Washington.
 
 [01:02:22] Caller 1:  
-Well, that's good to know. I live pretty close to a military facility, but they're back and forth whether or not they're even going to keep it open. Right. Yeah. Yeah, it's an eye opener. I've been preparing for Y2K, but this is a new one.
+Well, that's good to know. I live pretty close to a military facility, but they're back and forth whether or not they're even going to keep it open. Right. Yeah. Yeah, it's an eye-opener. I've been preparing for Y2K, but this is a new one.
 
 [01:02:37] Joel Skousen:  
 Well, interestingly, Y2K is really kind of a hidden blessing, I think, because there's a lot of people who cannot see the very hidden deception involved in this Russian cover-up, and so Y2K is causing a lot of people to get prepared. And even though a lot of that preparation may not be as necessary as people think, it's all going to come down and be necessary later on, in my opinion.

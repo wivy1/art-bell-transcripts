@@ -634,7 +634,7 @@ This is part of their belief system. Now everybody has to think like an FBI prof
 Yeah, I know.
 
 [00:55:17] Richard C. Hoagland:  
-And the fact is, you've got to. At the moment, I realized that we were being snookered, and that came from Stan McDaniel's exquisite, eloquent, and painstaking report put to go put together over a couple of years with input from us and a lot of other people, and the fact that NASA documented the lead did not play honest or fair with Cydonia from the get go, and up until he had a change of heart or change of life or whatever, he felt strongly that there was malfeasance in high office and told the Mars Observer program scientist Bevan French this less than 24 hours before they lost that spacecraft back in '93, and felt this was a telling blow for freedom and democracy and openness. Up until that point, I thought like everybody else that we could probably explain the missing opportunity of seizing the Cydonia card, of playing the NASA goal card, as the standard problem of the science is so new that most people can't bring themselves to really admit that the data is real.
+And the fact is, you've got to. At the moment, I realized that we were being snookered, and that came from Stan McDaniel's exquisite, eloquent, and painstaking report put to go put together over a couple of years with input from us and a lot of other people, and the fact that NASA documented the lead did not play honest or fair with Cydonia from the get-go, and up until he had a change of heart or change of life or whatever, he felt strongly that there was malfeasance in high office and told the Mars Observer program scientist Bevan French this less than 24 hours before they lost that spacecraft back in '93, and felt this was a telling blow for freedom and democracy and openness. Up until that point, I thought like everybody else that we could probably explain the missing opportunity of seizing the Cydonia card, of playing the NASA goal card, as the standard problem of the science is so new that most people can't bring themselves to really admit that the data is real.
 
 [00:56:28] Art Bell:  
 Well, obviously, if what you believe and you're telling us this morning is true, then the way they handled Cydonia makes all the sense in the world.
@@ -758,7 +758,7 @@ That's right.
 [01:04:16] Richard C. Hoagland:  
 So tonight, after we go through some evidence, we're going to lay out some things that we might do. Mainly, we need to create a big, big discussion around this in the mainstream media. Miles O'Brien and colleagues have to realize that they too have been snookered. That this does not make sense. You do not tell people to go home after five years before you find out whether your baby has arrived.
 
-I mean, that's like telling you know. Can you imagine a guy and a gal arrive at the hospital and she's about to have a baby, and they come out in the waiting room and they say, Well, Mr. So and So, you know, she's doing fine, and we don't know anything yet, but you can go home. Would he go?
+I mean, that's like telling you know. Can you imagine a guy and a gal arrive at the hospital and she's about to have a baby, and they come out in the waiting room and they say, Well, Mr. So-and-So, you know, she's doing fine, and we don't know anything yet, but you can go home. Would he go?
 
 [01:04:56] Art Bell:  
 No,

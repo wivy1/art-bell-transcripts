@@ -4296,7 +4296,7 @@ And I'm just wondering if, if it were that the case, that maybe the-
 No, I thought we'd already been paid back for that.
 
 [03:11:02] Caller 53 (Russ):  
-Yeah, but I just think it maybe because of that frigate situation, knocking down that Iranian airliner, they're crazy enough to do that, you know. So I just thought I'd bring that up to you.
+Yeah, but I just think it may be because of that frigate situation, knocking down that Iranian airliner, they're crazy enough to do that, you know. So I just thought I'd bring that up to you.
 
 [03:11:14] Art Bell:  
 Well, if it turns out to be state-sponsored terrorism, and they actually pin it, for example, on Iran, there will be military action. Bill Clinton, Bob Dole, whoever is in the White House, will have no choice. There will be military action.

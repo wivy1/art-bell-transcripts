@@ -1825,7 +1825,7 @@ And so I just thought nothing of it, and I went in to finish shaving and everyth
 Sure.
 
 [02:44:03] Caller 17 (Gerald):  
-And so I thought, you know, somebody's going out. So I'm sitting there, and all of a sudden, my wife come into the living room, white as could be, and she couldn't speak. And I got up and I shook her and I said, "Honey, what's wrong? What's wrong?" She says, "Did you hear that noise?" I says, "What?" Now my mother in law's bed was one of these antique steel, like they're it's rounded at the headboard and it's all steel and steel frame and big heavy mattress.
+And so I thought, you know, somebody's going out. So I'm sitting there, and all of a sudden, my wife come into the living room, white as could be, and she couldn't speak. And I got up and I shook her and I said, "Honey, what's wrong? What's wrong?" She says, "Did you hear that noise?" I says, "What?" Now my mother-in-law's bed was one of these antique steel, like they're it's rounded at the headboard and it's all steel and steel frame and big heavy mattress.
 
 [02:44:30] Art Bell:  
 Sure, I remember those.

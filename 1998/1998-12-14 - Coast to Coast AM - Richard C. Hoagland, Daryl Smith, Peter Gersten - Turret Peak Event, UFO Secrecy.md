@@ -1411,7 +1411,7 @@ You're dealing with the masters of electronic deception, who have built a satell
 I'm not sure it's exactly a debate. In other words, I'm not even sure what to really expect when the two of you get together. I'm not sure. I mean, what is there to debate?
 
 [01:32:35] Richard C. Hoagland:  
-I don't know. Other than I think the real Paul Dore is a hero. I think the real Paul Dore someday deserves to have statues built all over the planet if we take his information and we act on it and we maybe avert some horrendous, awful things that some people have planned for us tonight. Because it was a heads up. It was a wake up call. It was a "Oh, my God!"
+I don't know. Other than I think the real Paul Dore is a hero. I think the real Paul Dore someday deserves to have statues built all over the planet if we take his information and we act on it and we maybe avert some horrendous, awful things that some people have planned for us tonight. Because it was a heads-up. It was a wake-up call. It was a "Oh, my God!"
 
 [01:32:55] Art Bell:  
 Okay, well that's the negative side. But you haven't really decided exactly what's occurring? Or if you have, you haven't told me.
