@@ -346,9 +346,13 @@ Hi. Hi, Art. How are you doing tonight? This is Blair in Sedona.
 Blair, hi.
 
 [00:29:06] Caller 3 (Blair):  
-Hey, do you think our consciousness could be the controlling factor regarding the alien presence conundrum? You know, i.e. Creators and or abductors. You want?
+Hey, do you think our consciousness could be the controlling factor regarding the alien presence conundrum? You know, i.e. Creators and or abductors? You want-
 
-I got something.
+[00:29:16] Art Bell:  
+Um-
+
+[00:29:17] Caller 3 (Blair):  
+I got something I wanted to say about-
 
 [00:29:17] Art Bell:  
 It's not. It's not beyond. It's not beyond reason for it to be so, and I certainly have considered it. Consciousness is obviously an incredible force. Could it be, you know, the monster of the id, you know, coming from inside of us? Yes, it could be.

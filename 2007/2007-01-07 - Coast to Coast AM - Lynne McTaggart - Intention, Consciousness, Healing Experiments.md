@@ -736,27 +736,43 @@ This was the most mind-boggling part of the research, Art. I was amazed by this 
 Oh no, kidding!
 
 [01:26:54] Lynne McTaggart:  
-No, this was supposed to show this stuff doesn't work. And I think he was mine. I think he meant to say you can't use the scientific model to look at this, but he published it in the Lancet, and it got pounced on by skeptics and believers alike to show that you know you can that a prayer studies work and b you can go back and change the past. So this became a real argument, but you know I started looking at this because this is where I have a big bunch trouble. You know how can you go back and change the past? And there have been enormous numbers of studies trying to do just this thing, where they've tried to change the activity in a shopping mall, you know the way people walk in a shopping mall. Whether or not you could influence that retroactively, this is called retroactive intention. There have been some really interesting studies. We talked about REG machines. There were some great studies done by a guy called Helmut Schmidt, where he instead of putting the REGs on a computer screen, he had them as a series of left and right clicks. So they were an audio kind of equipment, and he would tape it already, so he would have the output already. Then he'd have somebody listen to it four to six days later, an attempt to change it, and now remember the thing had already been run. But when he went and he put a master in a vault, so he'd have that master. He'd go back and listen to it and hear that there. If he had asked the person to do more left ear clicks than right ear clicks, he'd find that it had been changed in that direction.
+No, this was supposed to show this stuff doesn't work. And I think he was mine. I think he meant to say you can't use the scientific model to look at this, but he published it in the Lancet, and it got pounced on by skeptics and believers alike to show that you know you can that a prayer studies work and b you can go back and change the past. So this became a real argument, but you know I started looking at this because this is where I have a big bunch trouble. You know how can you go back and change the past? And there have been enormous numbers of studies trying to do just this thing, where they've tried to change the activity in a shopping mall, you know the way people walk in a shopping mall. Whether or not you could influence that retroactively, this is called retroactive intention. There have been some really interesting studies. We talked about REG machines. There were some great studies done by a guy called Helmut Schmidt, where he instead of putting the REGs on a computer screen, he had them as a series of left and right clicks. So they were-
 
-[01:28:55] Art Bell:  
-Oh, that's incredible!
+[01:28:18] Art Bell:  
+Mm-hmm.
+
+[01:28:18] Lynne McTaggart:  
+An audio kind of equipment, and he would tape it already, so he would have the output already. Then he'd have somebody listen to it four to six days later, an attempt to change it, and now remember the thing had already been run.
+
+[01:28:35] Art Bell:  
+Mm-hmm.
+
+[01:28:35] Lynne McTaggart:  
+But when he went and he put a master in a vault, so he'd have that master. He'd go back and listen to it and hear that there. If he had asked the person to do more left ear clicks than right ear clicks, he'd find that it had been changed in that direction.
+
+[01:28:53] Art Bell:  
+Oh my God. Oh, that's incredible!
 
 [01:28:57] Lynne McTaggart:  
 So you think, well, what was going on here? And what was going on was not that he changed the past. What was going on was that the mind reached back, in a sense, down the timeline and affected it at the point when it was generated.
 
 [01:29:14] Art Bell:  
-So So
+Aha.
 
-[01:29:15] Lynne McTaggart:  
-In other words, we don't affect. We
+[01:29:14] Lynne McTaggart:  
+So in other words, we don't affect-
 
-[01:29:16] Art Bell:  
-Don't change the past.
+[01:29:15] Art Bell:  
+Well, that is- but that is affecting the past.
 
-Well,
+[01:29:16] Lynne McTaggart:  
+We don't change the past.
+
+[01:29:18] Art Bell:  
+Well, but that is affecting the past, though.
 
 [01:29:18] Lynne McTaggart:  
-But that is affecting the past. The future goes back and fixes the present, changes the present.
+Our future goes back and fixes the present, changes the present.
 
 [01:29:22] Art Bell:  
 Changes the present.
