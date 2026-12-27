@@ -515,7 +515,31 @@ Remember the mystical magical alignments and all this?
 Yes.
 
 [00:35:03] Richard C. Hoagland:  
-That launch had to take place on Saturday morning. Remember how they were keeping Endeavour attached, and they said, "You might have to wait. Why don't you delay your launch, Russians?" And the Russians said, "Uh-uh, we're going to launch absolutely at 1:37 Mountain Time." Right, it actually was 7:37 Greenwich. I ran the numbers tonight just for you and a friend of mine, David Livingston, in California, and when they launched from Baikonur, which is really Tyuratam, it- Sirius, which of course is what the station is named after, Isis was at nineteen three point three three three three three three degrees. And I have a feeling that's involved. I have a feeling the political reaction by Goldin is because Tito is an unwanted guest in whatever is going on upstairs this week. Now I had another communication from a Deep Throat source that's been very reliable in the last couple of years.
+That launch had to take place on Saturday morning. Remember how they were keeping Endeavour attached, and they said, "You might have to wait. Why don't you delay your launch, Russians?" And the Russians said, "Uh-uh, we're going to launch absolutely at 1:37 Mountain Time."
+
+[00:35:16] Art Bell:  
+Right.
+
+[00:35:16] Richard C. Hoagland:  
+It actually was 7:37 Greenwich. I ran the numbers tonight just for you and a friend of mine, David Livingston, in California, and when they launched from Baikonur, which is really Tyuratam, it- Sirius, which of course is what the station is named after-
+
+[00:35:32] Art Bell:  
+Yes.
+
+[00:35:32] Richard C. Hoagland:  
+Isis.
+
+[00:35:33] Art Bell:  
+Was at- was at nineteen point-
+
+[00:35:35] Richard C. Hoagland:  
+Three point three three three three three three degrees.
+
+[00:35:41] Art Bell:  
+Hmm.
+
+[00:35:43] Richard C. Hoagland:  
+And I have a feeling that's involved. I have a feeling the political reaction by Goldin is because Tito is an unwanted guest in whatever is going on upstairs this week. Now I had another communication from a Deep Throat source that's been very reliable in the last couple of years.
 
 [00:36:02] Art Bell:  
 Yes.

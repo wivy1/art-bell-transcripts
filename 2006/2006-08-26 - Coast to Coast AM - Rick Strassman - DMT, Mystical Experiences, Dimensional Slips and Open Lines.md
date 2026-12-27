@@ -266,7 +266,13 @@ Hey, Art. How are you this evening?
 I'm all right.
 
 [00:38:24] Caller 7 (Joe):  
-All right. Good talk to you. Hope you're well over there. I just got an order to shoot a HAARP signal at seventy-three point five degrees, one eighty point zero, two eighty-six point three degrees.
+All right. Good talk to you. Hope you're well over there.
+
+[00:38:27] Art Bell:  
+Thank-
+
+[00:38:27] Caller 7 (Joe):  
+I just got an order to shoot a HAARP signal at 73.5 degrees, 180.0, 286.3 degrees.
 
 [00:38:38] Art Bell:  
 Oh, wait a minute, Joe. Who are you, Joe? Exactly, and to be given such an order.
@@ -281,22 +287,28 @@ Uh huh. And you work for the HAARP Project.
 Well, I'm part of the affiliate of one of the agencies for HAARP.
 
 [00:39:07] Art Bell:  
-Okay, and give me those longitude and latitude.
+Okay, and give me those longitude and latitude again.
 
 [00:39:10] Caller 7 (Joe):  
 No, you can't remember this because we talked a couple times, and -
 
 [00:39:14] Art Bell:  
-That's all right. Give me the longitude and latitude again, please.
+Yeah, that's all right. Give me the longitude and latitude again, please.
 
 [00:39:18] Caller 7 (Joe):  
-Latitude and longitude: seventy-three point five, one eighty point zero, two eighty-six point three. Shoot at seventy-three forty. Eye of angle one hundred point five degrees, one hundred point four, minus one hundred point four degrees.
+Latitude and longitude:
+
+[00:39:20] Art Bell:  
+Uh.
+
+[00:39:20] Caller 7 (Joe):  
+73.5, 180.0, 286.3. Shoot at seventy-three forty. Hour of angle 100.5 degrees, 100.4, minus 100.4 degrees.
 
 [00:39:33] Art Bell:  
 All right, that's a lot of numbers. We don't have a lot of time. Where is that basically?
 
 [00:39:36] Caller 7 (Joe):  
-Twenty-seven forty. They're trying to- What we're gonna- What they're trying to do is calm those people down over there.
+Shoot twenty-seven forty. They're trying to- What we're gonna- What they're trying to do is calm those people down over there.
 
 [00:39:47] Art Bell:  
 Oh, where is this specifically? I don't have a map in front of me. So where -

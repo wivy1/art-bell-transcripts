@@ -1495,8 +1495,11 @@ Okay, you're breaking up on us a little bit, but what about it?
 [02:06:37] Caller 6 (George):  
 Two, sorry. One, I assume that cargo would be going up the space elevator, and how long would it take?
 
+[02:06:49] Art Bell:  
+Oh.
+
 [02:06:50] William R. Forstchen:  
-A nice leisurely ride, 150 200 miles an hour as we're going through the Earth's atmosphere, and then three four hundred miles an hour the rest of the way up. And let me throw in one of the early inspirations for it was I thought up a sport, space diving. You got a platform at 500 miles up. The question is, what happens if you step off the platform? 99% of people say, "Oh, you go into orbit." No, you fall. It would be one heck of a ride, the ultimate sport, the ultimate skydiving experience.
+A nice leisurely ride, 150, 200 miles an hour as we're going through the Earth's atmosphere, and then three, four hundred miles an hour the rest of the way up. And let me throw in one of the early inspirations for it was I thought up a sport, space diving. You got a platform at 500 miles up. The question is, what happens if you step off the platform? 99% of people say, "Oh, you go into orbit." No, you fall. It would be one heck of a ride, the ultimate sport, the ultimate skydiving experience.
 
 [02:07:24] Caller 6 (George):  
 Well, and that's kind of my other question. I assume that you'd be able to stop it at any point and got off maybe at the level that the ISS is at. I mean, not that it would necessarily be right there, but you'd be able to go up to the 500-mile mark or the-
