@@ -1293,7 +1293,7 @@ Well, you may be one of the safe units, so go ahead and get the video anyway. At
 All right. So back to the phones. Not a lot of time.
 
 [02:06:19] Art Bell:  
-The numbers here. There are two numbers. One is if you are a Gulf War vet, and that number is, and you will receive a copy of this video for free if you're a Gulf War vet. The number is 281-587-5437 281-587-5437. The other is for everybody or anybody else who would like to receive the video. There is a charge. What is that charge, by the way?
+The numbers here. There are two numbers. One is if you are a Gulf War vet, and that number is, and you will receive a copy of this video for free if you're a Gulf War vet. The number is 281-587-5437, 281-587-5437. The other is for everybody or anybody else who would like to receive the video. There is a charge. What is that charge, by the way?
 
 [02:06:48] Joyce Riley:  
 It's $20 plus shipping and handling, and then $10 for the document package. The documents I've been telling you about. Not all of them are in there, but the majority of them are.

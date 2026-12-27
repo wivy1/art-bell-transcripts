@@ -2024,7 +2024,7 @@ Yes, I do.
 Or some way, a PO box, or some way to get in touch with you.
 
 [04:07:49] Robert Ghost Wolf:  
-All right, email. Yeah, email is Ghost Wolf at Wolf Lodge dot org. It's Ghost Wolf at Wolf Lodge dot org. And the post office address would be PO Box one zero nine six one zero nine six Spokane Washington nine nine two zero eight Spokane Washington nine nine two zero eight.
+All right, email. Yeah, email is Ghost Wolf at Wolf Lodge dot org. It's Ghost Wolf at Wolf Lodge dot org. And the post office address would be PO Box one zero nine six, one zero nine six, Spokane, Washington, nine nine two zero eight. Spokane, Washington, nine nine two zero eight.
 
 [04:08:12] Caller 13 (Daniel):  
 All right. Well, for about the last few years I've been working with Inner Technology. So over about the last eight months, I've been receiving really clear visions about what I've perceived going on underneath this quickening. Like I've seen, ultimately, the creation of a sort of like neo civilization. So basically, I've been seeing like the formation of like some kind of like nonprofit organization, like whose goal would ultimately be like the creation of a sort of like global education, research, and design center for planetary management development.

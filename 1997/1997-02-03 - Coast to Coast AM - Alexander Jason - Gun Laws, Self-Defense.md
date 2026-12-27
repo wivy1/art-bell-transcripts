@@ -1899,7 +1899,7 @@ So
 Right.
 
 [02:22:58] Alexander Jason:  
-Just if you want to buy a tape, it's the 800-762-7233 800-762-7233. And you can call. They'll give you the address if you want to send in for a check, or if you want more information or something, they'll help you there.
+Just if you want to buy a tape, it's the 800-762-7233, 800-762-7233. And you can call. They'll give you the address if you want to send in for a check, or if you want more information or something, they'll help you there.
 
 [02:23:13] Art Bell:  
 Yeah, they're probably asking the poor operators about specific situations, and they're probably going, "I'm sorry, I couldn't begin to advise you." That's right.
