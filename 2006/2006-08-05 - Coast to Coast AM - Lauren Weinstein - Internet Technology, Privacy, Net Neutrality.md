@@ -188,7 +188,7 @@ Congratulations on meeting the second prettiest girl in the Philippines.
 Thank you.
 
 [00:32:21] Caller 4 (Rick):  
-A question that I have, and this will probably get Hoagland's dander up a little bit, was: In the past, we have launched approximately eight to ten probes to Mars. Correct?
+A question that I have, and this will probably get Hoagland's dander up a little bit, was: In the past, we have launched approximately 8 to 10 probes to Mars. Correct?
 
 [00:32:35] Art Bell:  
 Oh, that's probably about right.

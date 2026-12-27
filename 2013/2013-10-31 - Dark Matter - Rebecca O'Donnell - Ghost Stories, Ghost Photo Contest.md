@@ -1287,7 +1287,7 @@ So ground that hadn't been dug up basically since the house was built. I was wal
 Right.
 
 [01:39:01] Caller 15 (Stella):  
-And it was a human tooth. So I did a little more digging, and I found probably at least fifty, sixty human bones in the yard.
+And it was a human tooth. So I did a little more digging, and I found probably at least 50, 60 human bones in the yard.
 
 [01:39:15] Art Bell:  
 Bones? Oh my god! Now what?

@@ -1417,7 +1417,7 @@ How large can we describe HAARP's influence? In is there a way to put a size to 
 It depends on the use. If it's to increase the global ion ratios, then it's a global influence. If it's to target a certain area, it probably has a limited target area.
 
 [01:41:18] Joseph A. Resnick:  
-I can speak from the bureaucratic end. There's about sixteen or seventeen different agencies with their hands in HAARP and authorized by Congress. So it's pretty big. Everybody's got their hand.
+I can speak from the bureaucratic end. There's about 16 or 17 different agencies with their hands in HAARP and authorized by Congress. So it's pretty big. Everybody's got their hand.
 
 [01:41:31] Art Bell:  
 That's politically big. Yeah.

@@ -542,7 +542,7 @@ Yeah, I mean, I definitely felt that it was at least as real as this reality. If
 Oh, of course it does.
 
 [01:00:05] Daniel Pinchbeck:  
-Ten or eleven dimensions of spacetime.
+10 or 11 dimensions of spacetime.
 
 [01:00:07] Art Bell:  
 That's right. Yes.

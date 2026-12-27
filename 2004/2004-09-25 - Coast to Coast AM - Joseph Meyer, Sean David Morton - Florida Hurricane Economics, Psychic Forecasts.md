@@ -1174,7 +1174,7 @@ Bringing them back to the United States to either reassign them. You will see, a
 Yep, and
 
 [01:24:42] Sean David Morton:  
-It looks like that. I was saying this when Bush was behind in the polls by five or ten points, and you know, and George was saying, "Oh, you know, I don't know."
+It looks like that. I was saying this when Bush was behind in the polls by 5 or 10 points, and you know, and George was saying, "Oh, you know, I don't know."
 
 [01:24:48] Art Bell:  
 No, now it looks like an electoral landslide if it, you know, were to occur as surveyed today.

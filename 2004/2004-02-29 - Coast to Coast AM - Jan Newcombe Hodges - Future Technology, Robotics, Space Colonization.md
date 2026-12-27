@@ -695,7 +695,7 @@ Each one was like a one-trick pony. It had a special feature. They all had the f
 Uh huh.
 
 [00:51:42] Jan Newcombe Hodges:  
-So what we have now are the basic five, ten major companies. Well, the same thing happened in robotics during the late '80s. The Japanese got involved. Futaba, General Motors.
+So what we have now are the basic 5, 10 major companies. Well, the same thing happened in robotics during the late '80s. The Japanese got involved. Futaba, General Motors.
 
 [00:51:54] Art Bell:  
 Yeah, but even they, even they haven't done that much. I mean, they've got these wonderful dancing robots now. So that was pretty cool. But I mean, the promise, Jan, of robots doing all our work, kaput. Right, it hasn't happened.

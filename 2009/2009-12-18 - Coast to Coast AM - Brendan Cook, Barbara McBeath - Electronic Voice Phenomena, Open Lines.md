@@ -238,7 +238,7 @@ So it's not going to hurt you to just start recording and ask questions.
 Look, I've had hundreds of emails, thousands of people that after hearing one of these programs have gone out with a recorder, you know, and great doubts, but interested, and they come back and they get something, and they write me and say, "Wow, Art, you were right." So there's something to all this, no question about it. All right, tell me where you go. And here's one more thing. This first one comes from a cemetery, right?
 
 [00:36:21] Brendan Cook:  
-Right, and actually, that's why I brought up my previous point. The first nine or ten voices are actually voices that have been sent into us over the years from people who have heard us on your show mostly and went out and did it themselves.
+Right, and actually, that's why I brought up my previous point. The first 9 or 10 voices are actually voices that have been sent into us over the years from people who have heard us on your show mostly and went out and did it themselves.
 
 [00:36:36] Art Bell:  
 Oh, that's.

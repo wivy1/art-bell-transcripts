@@ -1430,7 +1430,7 @@ Utah.
 Utah.
 
 [01:56:13] Joseph Meyer:  
-One in 47 households file for bankruptcy.
+1 in 47 households file for bankruptcy.
 
 [01:56:18] Art Bell:  
 What? Why Utah? What? What's?

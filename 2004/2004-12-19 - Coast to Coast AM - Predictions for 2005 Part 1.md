@@ -470,7 +470,7 @@ What I see is simultaneous and coordinated attack on five or more major cities.
 Oh my!
 
 [00:30:17] Caller 9:  
-Using fully automatic weapons. Think there will be five to ten terrorists per city, and it'll be during early morning rush hour.
+Using fully automatic weapons. Think there will be 5 to 10 terrorists per city, and it'll be during early morning rush hour.
 
 [00:30:26] Art Bell:  
 And it'll be simultaneous, both in Canada and the U.S.?

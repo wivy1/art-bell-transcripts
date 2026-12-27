@@ -599,7 +599,7 @@ Ah, yes.
 And these are bubble universes. And Alan Guth, the physicist at MIT who proposed this idea, may eventually get the Nobel Prize if it continues to hold up with all the satellite data coming in. And the foundation of inflation is parallel universes.
 
 [01:08:40] Art Bell:  
-You physicists talk ten or eleven dimensions. Why ten or eleven? Why not five or a hundred?
+You physicists talk 10 or 11 dimensions. Why ten or eleven? Why not five or a hundred?
 
 [01:08:46] Michio Kaku:  
 Well, because in five hundred or thirty dimensions, you have all sorts of mathematical anomalies, divergences, and things which kill you. It turns out that there are magic numbers in mathematics, and these are the magic numbers of string theory, in which all these divergences, all these anomalies, all these things that screw you up, cancel miraculously, and so in these dimensions you have a self-consistent mathematical universe. Now the man who figured out these magic numbers did that about 100 years ago. He was an Indian mystic called Ramanujan, perhaps one of the greatest mathematicians of the last century, and his life was so fantastic they made a Hollywood movie about it, Good Will Hunting. Good Will Hunting with Matt Damon.
@@ -611,10 +611,10 @@ Of course, yes.
 Is the movie that tries to relive the life of Ramanujan, but what was Matt Damon really doing with all these equations? He was working out the dimensions of space-time, where we don't have these divergences and anomalies, and mathematical things which kill you.
 
 [01:09:53] Art Bell:  
-So he's got a mathematical basis to the existence of ten or eleven universes, but beyond that, the mathematics suggests it would kill us.
+So he's got a mathematical basis to the existence of 10 or 11 universes, but beyond that, the mathematics suggests it would kill us.
 
 [01:10:01] Michio Kaku:  
-Yeah, that we think that there are perhaps ten or eleven dimensions. In each of these dimensions, you can have bubbles. You can have infinite number of bubbles floating in different dimensions. Our universe happens to be a universe in four dimensions that's floating, but it's floating in a much larger space. Think of a soap bubble floating in a much larger space.
+Yeah, that we think that there are perhaps 10 or 11 dimensions. In each of these dimensions, you can have bubbles. You can have infinite number of bubbles floating in different dimensions. Our universe happens to be a universe in four dimensions that's floating, but it's floating in a much larger space. Think of a soap bubble floating in a much larger space.
 
 [01:10:20] Art Bell:  
 Yes.

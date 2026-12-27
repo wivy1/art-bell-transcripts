@@ -977,7 +977,7 @@ Okay, so I'm just going to play a little bit of music, and I'm gonna take a look
 You okay?
 
 [01:28:37] Art Bell:  
-I'm all right. I'm very well armed here. I just wanted to take a look around real quick. Yeah, yeah, yeah. I assume by now, I'm sure the cops are all over the place out there. So, I'm sure all will be well. Anyway, Professor, when you say it would fry everything, that a an EMP of this sort with something, what you said, sixty to eighty megatons, I think, didn't you? Or was it kilotons?
+I'm all right. I'm very well armed here. I just wanted to take a look around real quick. Yeah, yeah, yeah. I assume by now, I'm sure the cops are all over the place out there. So, I'm sure all will be well. Anyway, Professor, when you say it would fry everything, that a an EMP of this sort with something, what you said, 60 to 80 megatons, I think, didn't you? Or was it kilotons?
 
 [01:29:14] William R. Forstchen:  
 Kilo. It's a fission weapon. God, that's very on by modern standards, a very unsophisticated fission versus a hydrogen bomb, a fusion weapon, which neither North Korea or Iran, or even remotely near creating yet.

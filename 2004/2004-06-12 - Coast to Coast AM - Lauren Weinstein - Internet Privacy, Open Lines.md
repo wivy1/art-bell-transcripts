@@ -510,7 +510,7 @@ I'm curious about something, and maybe you could answer this for me.
 Sure.
 
 [00:50:31] Art Bell:  
-After looking at a million of those, and I've had a resident email address, for example, Art Bell at `mindspring.com`. I've had that for I don't know 10 or 12 years or something. So, being a very old and very public email address, I get spam. Well, for example, I get at the very minimum six to twelve opportunities to make millions of dollars from a dead relative in I don't know Nigeria.
+After looking at a million of those, and I've had a resident email address, for example, Art Bell at `mindspring.com`. I've had that for I don't know 10 or 12 years or something. So, being a very old and very public email address, I get spam. Well, for example, I get at the very minimum 6 to 12 opportunities to make millions of dollars from a dead relative in I don't know Nigeria.
 
 [00:50:56] Lauren Weinstein:  
 Nigeria.

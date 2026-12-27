@@ -466,7 +466,7 @@ No, it's just something that the body does naturally. It's just pretty remarkabl
 Okay, I've got this question. Have you ever seriously hurt yourself while doing this?
 
 [00:49:04] Todd Robbins:  
-Not doing the light bulb, and I should just say that I know what I'm doing. We were talking before the break. There, this doctor, this gastroenterologist, came and saw me and interviewed me and asked exactly what I was doing, and I told him all the precautions I took. And he went, you know, I should recommend this to my patients. So he understood it was completely feasible what I was doing, and doing one light bulb in a show is not a problem, but out in Coney Island, when I was working in the sideshow there, I would eat ten to twelve light bulbs a day.
+Not doing the light bulb, and I should just say that I know what I'm doing. We were talking before the break. There, this doctor, this gastroenterologist, came and saw me and interviewed me and asked exactly what I was doing, and I told him all the precautions I took. And he went, you know, I should recommend this to my patients. So he understood it was completely feasible what I was doing, and doing one light bulb in a show is not a problem, but out in Coney Island, when I was working in the sideshow there, I would eat 10 to 12 light bulbs a day.
 
 [00:49:39] Art Bell:  
 What?

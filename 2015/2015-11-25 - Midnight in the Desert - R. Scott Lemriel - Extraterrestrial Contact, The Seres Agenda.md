@@ -656,7 +656,7 @@ Exactly. And you're telepathic, and you have a photographic memory, and you reme
 It is.
 
 [01:03:57] R. Scott Lemriel:  
-Those things that will be of benevolence to your planet and all life everywhere. That's how they grow up. A person on another world that is human, that is not part of any tyrant group, has the equivalency of seven to ten PhDs by the time they're ten, compared to a person on Earth. But that's normal to them, and it once was normal for us. That has been taken from people here intentionally.
+Those things that will be of benevolence to your planet and all life everywhere. That's how they grow up. A person on another world that is human, that is not part of any tyrant group, has the equivalency of 7 to 10 PhDs by the time they're ten, compared to a person on Earth. But that's normal to them, and it once was normal for us. That has been taken from people here intentionally.
 
 [01:04:27] Art Bell:  
 Because,

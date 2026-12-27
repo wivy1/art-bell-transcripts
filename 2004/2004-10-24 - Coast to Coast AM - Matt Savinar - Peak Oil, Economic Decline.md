@@ -1943,7 +1943,7 @@ Caller,
 Yeah, few Americans realize just how much fossil fuel we use just in producing our food.
 
 [02:29:06] Matt Savinar:  
-Yeah, nine out of ten calories that you eat come from hydrocarbon energy. Oil comes-
+Yeah, 9 out of 10 calories that you eat come from hydrocarbon energy. Oil comes-
 
 [02:29:10] Art Bell:  
 Wow.

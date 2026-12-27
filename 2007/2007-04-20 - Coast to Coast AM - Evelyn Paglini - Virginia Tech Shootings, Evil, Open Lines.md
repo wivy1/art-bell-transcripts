@@ -1085,7 +1085,7 @@ And I'd like to pick up the conversation where a few people have left off, and I
 That's right.
 
 [01:54:15] Caller 22 (Jim):  
-And I'd like to consider myself a good man. And you probably have five to ten million others who consider themselves to be good men and women.
+And I'd like to consider myself a good man. And you probably have 5 to 10 million others who consider themselves to be good men and women.
 
 [01:54:24] Art Bell:  
 Mm-hmm.
