@@ -44,16 +44,25 @@ Oh, that's what I love.
 This is just one symptom of the, the [unclear: Satan] in our society.
 
 [00:00:57] Art Bell:  
-I just wait for you. I wait for you.
+I just wait for you.
 
 [00:00:58] Caller 1 (J. C.):  
 The fact is-
 
-[00:00:59] Caller 1 (J. C.):  
-The courts in Hawaii have made homosexual marriage, they ruled that that could be recognized and acceptable. It is unacceptable. We must stand together as Christians.
+[00:00:59] Art Bell:  
+I wait for you.
 
-[00:01:10] Art Bell:  
-I wait for you. You wait for me. You wait for me every night, don't you? You listen every night.
+[00:00:59] Caller 1 (J. C.):  
+The courts in Hawaii have made homosexual marriage, they ruled that that could be recognized and acceptable. It is unacceptable.
+
+[00:01:08] Art Bell:  
+I wait for you.
+
+[00:01:08] Caller 1 (J. C.):  
+And we must stand together as Christians.
+
+[00:01:09] Art Bell:  
+You wait for me. You wait for me every night, don't you? You listen every night.
 
 [00:01:12] Caller 1 (J. C.):  
 [unclear] I'm trying to have a serious conversation here.

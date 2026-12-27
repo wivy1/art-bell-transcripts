@@ -29,7 +29,13 @@ Maybe we can handle that.
 Maybe we can handle that. We start off the book signing, and I'm sitting with Art for about an hour at the table, and here comes our publisher Warner. Warner sits down next to me and whispers in my ear, "Outside, the line goes down the sidewalk and around the corner." And I said, "Well, I have to see this." We were taking pictures of the crowd as well, and I wanted to go outside and take some pictures of the people who were waiting in line. I figured we could handle it if that's all there were were people who just went around the corner. And unfortunately, as I was walking out of the convention center and watching this line snake back and forth and back and forth, it reminded me of the days in 1975 when I waited in line to get tickets to see a Who concert at the California at a California Jam, and the line went on forever. And to be honest with you, I wouldn't wait in line to see us for $60.
 
 [00:03:07] Art Bell:  
-And that is how long people waited: six hours. Really,
+And that is how long people waited.
+
+[00:03:09] Ramona Bell:  
+Really.
+
+[00:03:09] Art Bell:  
+Six hours, a lot of people.
 
 [00:03:10] Ramona Bell:  
 Really.
@@ -74,16 +80,34 @@ And we tried to get, we tried to give everyone as much time as we could. We took
 
 And Art's hand is raw from shaking many, many hands.
 
-He had his thumb to almost twisted off by a gentleman who was trying to show him a fancy little handshake.
+He had his thumb to almost twisted off by a gentleman who was trying to show him a fancy little-
+
+[00:06:56] Art Bell:  
+Oh! Oh, my God!
+
+[00:06:57] Ramona Bell:  
+Fancy little-
+
+[00:06:58] Art Bell:  
+True.
+
+[00:06:58] Ramona Bell:  
+handshake.
 
 [00:06:59] Art Bell:  
-He was showing me how to do a handshake, which includes a thumb bend at the end. I went.
+He was showing me how to do a handshake, which includes a thumb bend at the end. I went, "Ah!"
 
 [00:07:04] Ramona Bell:  
-I thought signing a bald head, a baseball, a bowl. There were many different items that people wanted us to sign.
+I thought signing a bald head, a baseball,
+
+[00:07:07] Art Bell:  
+Yeah.
+
+[00:07:08] Ramona Bell:  
+a bowl. There were many different items that people wanted us to sign. Newsletters.
 
 [00:07:12] Art Bell:  
-Newsletters, signed an arm,
+Signed an arm.
 
 [00:07:13] Ramona Bell:  
 Signed an arm, a Sangean cat- or a C. Crane catalog. It was amazing the different pieces of memorabilia that people brought in for us to sign. And I just want to say that I've never encountered a large group of people like that that were so so considerate of each other as well.
@@ -92,22 +116,40 @@ Signed an arm, a Sangean cat- or a C. Crane catalog. It was amazing the differen
 It's true.
 
 [00:07:32] Ramona Bell:  
-A lot of folks brought in books that they mentioned to us, "Well, this person couldn't wait, but they gave me their business card and trusted me with their book. So, could you please sign it for them too?" So we ended up, yes, signing more than two items per person. You know we can't say no. That's that's
+A lot of folks brought in books that they mentioned to us, "Well, this person couldn't wait, but they gave me their business card and trusted me with their book. So, could you please sign it for them too?" So we ended up, yes, signing more than two items per person.
+
+[00:07:46] Art Bell:  
+Mm-hmm.
+
+[00:07:48] Ramona Bell:  
+You know we can't say no. That's, that's just us.
 
 [00:07:50] Art Bell:  
-Actually that's true. Now, if there were over 2,100 that I actually signed, that probably means I signed four or five thousand. I yeah, that's right.
+Actually that's true. Now, if there were over 2,100 that I actually signed, that probably means I signed-
+
+[00:07:57] Ramona Bell:  
+Four or five thousand pieces...
+
+[00:07:58] Art Bell:  
+Four or five thousand. I, yeah, that's right.
 
 [00:08:00] Ramona Bell:  
 And we were signing T-shirts too, and there were things that were kind of difficult. The T-shirts were difficult to sign.
 
 [00:08:06] Art Bell:  
-Yeah, try and sign a T-shirt sometimes.
+Yeah, try and sign a T-shirt sometime.
 
 [00:08:08] Ramona Bell:  
 Yeah, it's a real real mind bender, and people wanted to give him things too, and everything that was brought in was searched.
 
 [00:08:16] Art Bell:  
-They had a the basket of guns,
+They had a, the ba-
+
+[00:08:18] Ramona Bell:  
+That was-
+
+[00:08:18] Art Bell:  
+basket of guns,
 
 [00:08:19] Ramona Bell:  
 Basket of guns and basket of knives and fingernail files, and which tells you a lot about our society because I really had no feeling of

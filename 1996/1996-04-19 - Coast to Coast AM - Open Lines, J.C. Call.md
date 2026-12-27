@@ -67,37 +67,55 @@ Oh, you know what? Bigfoot is of the devil. If he is anything.
 Ah, here we go.
 
 [00:01:37] Caller 1:  
-It is demonic doings.
+It is demonic doings
 
 [00:01:38] Art Bell:  
+Demonic.
+
+[00:01:38] Caller 1:  
+that are trying to confuse-
+
+[00:01:39] Art Bell:  
 Demonic doings.
 
 [00:01:40] Caller 1:  
-What that?
+What's that?
 
 [00:01:41] Art Bell:  
 From the devil, right?
 
 [00:01:42] Caller 1:  
-As you are, as far as it's called the other night, you are Satan's mouthpiece.
+As you are. As that caller that called the other night, you are Satan's mouthpiece. You just talk for the devil.
 
 [00:01:47] Art Bell:  
-No, I'm virtually
+No, I'm virtually-
 
 [00:01:49] Caller 1:  
-Deceived Christian, but a Christian American.
+You're just trying to deceive Christian, good Christian Americans.
 
 [00:01:51] Art Bell:  
 Virtually the Antichrist.
 
 [00:01:53] Caller 1:  
-I would say, me or not, you're not after the beast, but you're working for him.
+I would say, you're not, you're not actually the beast, but you're working for him.
 
 [00:01:57] Art Bell:  
 I'm trying to help you here, sir.
 
 [00:01:59] Caller 1:  
-You're trying to help me. Well, why don't you don't help me, and why don't you just get off the air and make way for good people like G. Gordon Liddy, Ollie North, and Rush Limbaugh? You're not even in the league. They're all on the air. Well, we can be here repeatedly. You are nowhere near the league, or the caliber of a man we need on the air.
+You're trying to help me. Well, why don't you don't help me, and why don't you just get off the air and make way for good people like G. Gordon Liddy, Ollie North, and Rush Limbaugh? You're not even in their league.
+
+[00:02:09] Art Bell:  
+They're all on the air.
+
+[00:02:11] Caller 1:  
+Well, we could hear repeats. You are nowhere near the league,
+
+[00:02:15] Art Bell:  
+Well-
+
+[00:02:15] Caller 1:  
+or the caliber of a man we need on the air.
 
 [00:02:17] Art Bell:  
 You're absolutely right. You're absolutely right about that.

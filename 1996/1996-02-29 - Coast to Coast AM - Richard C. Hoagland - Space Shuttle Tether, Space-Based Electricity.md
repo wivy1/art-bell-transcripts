@@ -147,10 +147,40 @@ It also had depleted fuel.
 Yes, the whole thing is a carbon copy, and the reason is that that night Voyager 2, in our model, flew through the major, extraordinary, massive, hyper-dimensional environment of the second-largest planet in the solar system. And what NASA unwittingly did by creating a 12-mile satellite, you know, shuttle and tethered satellite connected by a wire, 12 miles long, they created a much bigger collector in Earth orbit for the same kind of physics and processes and forces that affected Voyager 2 all by itself at Saturn 15 years ago.
 
 [00:11:05] Art Bell:  
-So, but Voyager 2, of course, didn't have anything tethered; it was all by itself. But you're saying it entered a far greater, if you look at numbers,
+So, but Voyager 2, of course, didn't have anything tethered; it was all by itself. But you're saying it entered a far greater-
+
+[00:11:14] Richard C. Hoagland:  
+If you look at the numbers-
+
+[00:11:15] Art Bell:  
+hyper-dimensional force.
 
 [00:11:15] Richard C. Hoagland:  
-Exactly. If you look at the numbers, the physical effects on an object in space are proportional to a quantity we call angular momentum. If I'm a little spacecraft flying by a massive, rapidly spinning planet like Saturn, or I'm a big spacecraft, 12 miles wide, you know, because that's really the size spacecraft that NASA created the other night. Yes. Yes. And I'm moving at 17,000 miles an hour around a relatively tiny planet like the Earth, spinning much slower than Saturn. If you look at the numbers, the effects can be almost the same. And NASA, nobody has a clue as to what's going on.
+Exactly. If you look at the numbers, the physical effects on an object in space are proportional to a quantity we call angular momentum.
+
+[00:11:24] Art Bell:  
+Uh-huh.
+
+[00:11:24] Richard C. Hoagland:  
+If I'm a little spacecraft flying by a massive, rapidly spinning planet like Saturn, or I'm a big spacecraft, 12 miles wide, you know, because that's really the size spacecraft that NASA created
+
+[00:11:37] Art Bell:  
+Yes.
+
+[00:11:38] Richard C. Hoagland:  
+the other night.
+
+[00:11:38] Art Bell:  
+Yes.
+
+[00:11:39] Richard C. Hoagland:  
+And I'm moving at 17,000 miles an hour around a relatively tiny planet like the Earth, spinning much slower than Saturn. If you look at the numbers, the effects can be almost the same.
+
+[00:11:50] Art Bell:  
+Huh.
+
+[00:11:51] Richard C. Hoagland:  
+And NASA, nobody has a clue as to what's going on.
 
 Now, there's all kinds of other little wonderful data points that I will get through later in our discussion. The bottom line is that you know if you don't learn the lessons of history, you are doomed to repeat them.
 
@@ -158,7 +188,7 @@ Now, there's all kinds of other little wonderful data points that I will get thr
 Well, how close did they come up there to a disaster?
 
 [00:12:08] Richard C. Hoagland:  
-Incredibly close. If that cord had not severed, if that if the if the massive electrical charge that leaped across and fried that tether had not broken it like a lightning rod,
+Incredibly close. If that cord had not severed, if the massive electrical charge that leaped across and fried that tether had not broken it like a lightning rod,
 
 [00:12:19] Art Bell:  
 Right?
@@ -170,19 +200,28 @@ You know, the shuttle itself could have been toast.
 Or a fuse.
 
 [00:12:23] Richard C. Hoagland:  
-Or at the very least. Well, see, they don't even seem to have had surge protectors on this thing. That's one of the weirdnesses. I mean, we're talking about abysmal ignorance can, you know, inadvertently kill astronauts. When have you have you taped the air-to-ground?
+Or at the very least. Well, see, they don't even seem to have had surge protectors on this thing. That's one of the weirdnesses. I mean, we're talking about abysmal ignorance can, you know, inadvertently kill astronauts. When- have you taped the air-to-ground?
 
 [00:12:38] Art Bell:  
-Ah, yeah. Well, I have the actual CNN recording of the astronauts, Jeff Hoffman in particular, reporting to Houston live the moment the tether snapped.
+Ah, yeah. Well-
+
+[00:12:39] Richard C. Hoagland:  
+I have the actual CNN recording of the astronauts, Jeff Hoffman in particular, reporting to Houston live the moment the tether snapped.
 
 [00:12:48] Art Bell:  
-I know he made a big. And
+I know he made a big-
 
 [00:12:50] Richard C. Hoagland:  
-Those astronauts were terrified.
+And those astronauts were terrified.
 
 [00:12:52] Art Bell:  
-Terrified, and they made they went out of their way to say we're not afraid.
+Terrified, and they made it-
+
+[00:12:53] Richard C. Hoagland:  
+Now, think about this.
+
+[00:12:53] Art Bell:  
+they went out of their way to say we're not afraid.
 
 [00:12:56] Richard C. Hoagland:  
 Think about this, all right. How much time do we have before the next break?
@@ -236,28 +275,52 @@ I know it.
 That's, it's quite amazing. It's really amazing. Anyway, so Bruce worked out these numbers. It turns out that the actual force between the satellite, 12 miles over the shuttle, because it deployed it up, so the shuttle was closer to the Earth, and the satellite was farther away, right?
 
 [00:14:51] Art Bell:  
-Uh huh.
+Uh huh. Okay.
 
 [00:14:51] Richard C. Hoagland:  
-Now, basic celestial mechanics: the closer you are to the Earth, the faster you're going to go around the Earth, right? Mm hmm. Now, how do we know this? Because a spacecraft that orbits 100 miles up goes around every 90 minutes. A spacecraft that's 250,000 miles up goes around once a month.
+Now, basic celestial mechanics: the closer you are to the Earth, the faster you're going to go around the Earth, right?
+
+[00:14:57] Art Bell:  
+Mm hmm.
+
+[00:14:57] Richard C. Hoagland:  
+Now, how do we know this? Because a spacecraft that orbits 100 miles up goes around every 90 minutes. A spacecraft that's 250,000 miles up goes around once a month.
 
 [00:15:08] Art Bell:  
 Yeah, a spacecraft that's 22,300 just stays stationary with respect to the Earth.
 
 [00:15:13] Richard C. Hoagland:  
-That's right. Now, what are those three examples we've just named? One is Sputnik, 1957, or the shuttle, which is just above the atmosphere,
+That's right. Now, what are those three examples we've just named? One is Sputnik, 1957, or the shuttle,
+
+[00:15:19] Art Bell:  
+Mm.
+
+[00:15:19] Richard C. Hoagland:  
+which is just above the atmosphere,
 
 [00:15:20] Art Bell:  
 Or the NOAA satellite.
 
 [00:15:22] Richard C. Hoagland:  
-Or the NOAA satellite. All right. The second example, which is the far out one, is the moon. The moon is 250,000 miles away. It takes one month to go around the Earth. It moves only 2,000 miles per hour. The other satellites, the so-called geosynchronous satellites, they are at about 22,300. They move at about 6,000 miles per hour, and their motion around the Earth takes 24 hours, which of course is the rate at which the Earth rotates, which means they appear to hang motionless. But in fact, they are moving around the Earth in orbit at 6,000 miles per hour, and it takes them one day to go around once in one complete circle.
+Or the NOAA satellite. All right. The second example, which is the far out one, is the moon. The moon is 250,000 miles away. It takes one month to go around the Earth.
+
+[00:15:31] Art Bell:  
+Mm-hmm.
+
+[00:15:32] Richard C. Hoagland:  
+It moves only 2,000 miles per hour. The other satellites, the so-called geosynchronous satellites, they are at about 22,300.
+
+[00:15:41] Art Bell:  
+Mm-hmm.
+
+[00:15:41] Richard C. Hoagland:  
+They move at about 6,000 miles per hour, and their motion around the Earth takes 24 hours, which of course is the rate at which the Earth rotates, which means they appear to hang motionless. But in fact, they are moving around the Earth in orbit at 6,000 miles per hour, and it takes them one day to go around once in one complete circle.
 
 [00:15:59] Art Bell:  
 Right.
 
 [00:16:00] Richard C. Hoagland:  
-All right. So the basic rule of thumb here is, the farther up you are, the slower you're going to move in orbit around the Earth. Now, the 12 miles connecting, you know, separating the shuttle and the tethers, tethered satellites, meant that the satellite would want to move slower, right?
+All right. So the basic rule of thumb here is, the farther up you are, the slower you're going to move in orbit around the Earth. Now, the 12 miles connecting, you know, separating the shuttle and the tethered satellite, meant that the satellite would want to move slower, right?
 
 [00:16:16] Art Bell:  
 Correct.
@@ -265,8 +328,11 @@ Correct.
 [00:16:17] Richard C. Hoagland:  
 Think of it as a separate object. It would want to move slower, and the shuttle wants to move faster.
 
+[00:16:22] Art Bell:  
+So the satellite-
+
 [00:16:23] Richard C. Hoagland:  
-So these satellites, but they're connected by this wire, right?
+But they're connected by this wire, right?
 
 [00:16:25] Art Bell:  
 So the satellite would trail.
@@ -308,7 +374,13 @@ Well, this tether was more than 10 times stronger, terms of tensile strength, be
 No sharks.
 
 [00:17:48] Richard C. Hoagland:  
-[unclear: Ten]. No sharks. No. No bluefin tuna. So when you look at the close-ups, now I have freeze-framed and grabbed frames from the video and put them into Photoshop and other programs, and I've zoomed in and enlarged and enhanced, this tether looks like it has fried and pulled apart like taffy. All right, meaning it melted and under the twenty-four pounds, you know. Tell you what, everybody does an experiment now. You get a candle out and you get a plastic soda straw, and you put the soda straw so that the candle is in the middle of it. And when it's beginning to melt, you pull the soda straw apart.
+[unclear: Ten]. No sharks. No. No bluefin tuna in orbit. So when you look at the close-ups, now I have freeze-framed and grabbed frames from the video and put them into Photoshop and other programs, and I've zoomed in and enlarged and enhanced, this tether looks like it had fried and pulled apart like taffy. All right?
+
+[00:18:10] Art Bell:  
+Hm.
+
+[00:18:10] Richard C. Hoagland:  
+Meaning it melted and under the twenty-four pounds, you know. Tell you what, everybody does an experiment now. You get a candle out and you get a plastic soda straw, and you put the soda straw so that the candle is in the middle of it. And when it's beginning to melt, you pull the soda straw apart.
 
 [00:18:27] Art Bell:  
 Right.
@@ -344,7 +416,7 @@ You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rocki
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:21:19] Art Bell:  
-It absolutely is. I'm Art Bell. Good evening, everybody. A lot going on. A lot going on. We are now on RealAudio, thanks to our newest affiliate, WPSL in Port St. Lucie, Florida. And if you want to, they've got an internet address, but it's kind of long. And I'm going to tell you a nice, quick, simple way to get to the RealAudio that now carries this program on the internet. Simply go to my web page. That's `www.artbell.com`. It will give you a link to WPSL. When you get there, you can download the software for free, and then you can listen to the show anywhere in the world on the internet. So thank you, Greg Wyatt, Mark Gibbs, all the people at WPSL making all of this possible, and welcome, by the way, to the network. They're in Port St. Lucie, Florida, 1590 on the dial, and worldwide on the internet, along with this program. My guest is Richard C. Hoagland, Angstrom Science Award winner, was science advisor Walter Cronkite, did some work for NASA. He's a guy who knows about the satellite now lost in space, sort of a victim, he believes, of hyperdimensional physics. In other words, he's telling us what really happened. All right. As a way of continuing now: “Art, something nobody has yet mentioned is, as of 11:25 Hawaii time That's where this is coming from, February 28. The speed of the satellite increased 81 feet per second right before the satellite broke free. Why would it suddenly do that if it were being fed out or reeled in to keep tension? Normally, at the NASA page for current shuttle flights, they have detailed photos and video feeds of operations, but only three stills are shown regarding the tether project, and only one has a view of the satellite after it broke free.” Richard?
+It absolutely is. I'm Art Bell. Good evening, everybody. A lot going on. A lot going on. We are now on RealAudio, thanks to our newest affiliate, WPSL in Port St. Lucie, Florida. And if you want to, they've got an internet address, but it's kind of long. And I'm going to tell you a nice, quick, simple way to get to the RealAudio that now carries this program on the internet. Simply go to my web page. That's `www.artbell.com`. It will give you a link to WPSL. When you get there, you can download the software for free, and then you can listen to the show anywhere in the world on the internet. So thank you, Greg Wyatt, Mark Gibbs, all the people at WPSL making all of this possible, and welcome, by the way, to the network. They're in Port St. Lucie, Florida, 1590 on the dial, and worldwide on the internet, along with this program. My guest is Richard C. Hoagland, Angstrom Science Award winner, was science advisor Walter Cronkite, did some work for NASA. He's a guy who knows about the satellite now lost in space, sort of a victim, he believes, of hyperdimensional physics. In other words, he's telling us what really happened. All right. As a way of continuing now: “Art, something nobody has yet mentioned is, as of 11:25 Hawaii time” - that's where this is coming from - “February 28, the speed of the satellite increased 81 feet per second right before the satellite broke free. Why would it suddenly do that if it were being fed out or reeled in to keep tension? Normally, at the NASA page for current shuttle flights, they have detailed photos and video feeds of operations, but only three stills are shown regarding the tether project, and only one has a view of the satellite after it broke free.” Richard?
 
 [00:23:26] Richard C. Hoagland:  
 Mm-hmm. Well, let me leap to the kind of interesting thing that Bruce DePalma sent me tonight. I had Bruce working for the last two or three days on some alternative-how should I say-explanations for what the experiment was really designed to do. Not even, you know, in terms of what happened to it, but what it really was designed to do. You know, once the space agency or any government agency lies to you, and you can prove they've lied to you over and over again, as we now know, through the Mars data, the Moon data, and all that, you get so you begin to wonder about everything.
@@ -411,8 +483,30 @@ No, no, no. They're worried that if they got close to it, this wire would wrap i
 Well, I heard they didn't have enough fuel to get to it.
 
 [00:29:16] Richard C. Hoagland:  
-Well, that's not true. Not true. The reason is that well, it depends on what it did after it cut loose, and that has to do back to the thrusters and the depleted fuel, you know, the nitrogen and all that. Apparently, it accelerated by its lonesome after it left the shuttle. You know, normally you'd think that it would be like a slingshot, where if I'm, you know, twirling a stone around and I let go of the rope, the stone will fly off at a tangent at a given velocity. Sure.
+Well, that's not true.
 
+[00:29:18] Art Bell:  
+Not true?
+
+[00:29:19] Richard C. Hoagland:  
+The reason is that, well-
+
+[00:29:21] Art Bell:  
+Boy.
+
+[00:29:21] Richard C. Hoagland:  
+it depends on what it did after it cut loose, and that has to do back to the thrusters and the depleted fuel, you know, the nitrogen and all that.
+
+[00:29:29] Art Bell:  
+Mm-hmm.
+
+[00:29:29] Richard C. Hoagland:  
+Apparently, it accelerated by its lonesome after it left the shuttle. You know, normally you'd think that it would be like a slingshot, where if I'm, you know, twirling a stone around and I let go of the rope, the stone will fly off at a tangent at a given velocity.
+
+[00:29:44] Art Bell:  
+Sure.
+
+[00:29:44] Richard C. Hoagland:  
 Well, the normal separation rate of the satellite and the tether from the shuttle was supposed to be a few feet per second. Instead, we wound up with a situation where the separation rate of the shuttle and the tether and the satellite was 250 miles per hour.
 
 [00:30:03] Art Bell:  
