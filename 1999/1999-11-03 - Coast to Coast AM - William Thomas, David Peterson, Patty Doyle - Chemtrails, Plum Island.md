@@ -630,7 +630,7 @@ The lab is operating actually as a level three facility. That is with negative a
 All right, hold it right there. We'll be right back. Boy, that's our government. They've blown it sky high, haven't they? I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
 
 [01:05:10] Art Bell:  
-All right, we have online William Thomas, an investigator, and Patty Doyle, and we're just going to get back to them. Just a few quick things that have come in. Art from Oregon. We've had spraying here in Southern Oregon. There's a pattern of heavy spraying for about three days, then nothing for two weeks. Or this high art. I'm in shock thinking about Plum Island. It's very close to New London, Connecticut. I guess that's where he is. It's bad enough that Gary North said that New London was a failure city for Y2K. Now a one-of-a-kind number five lab just offshore. Some ocean storms drive in from the south, right toward the New London area. Got a lot of friends and relatives in that area. Are they in harm's way? What the hell is next? This is scary. Fill in the blank, Art. Then there's this, Art. Please verify my integrity with Will. We've been communicating on the chemtrails for 10 months. I'm the one who had the sample with the parasites Joyce Riley talked about. We got rid of the samples three days before I heard Joyce on your show. You called me, but I wasn't home. The last sample we took, the ball was dropped. Even though they found an unidentified bacteria, because the doctor receiving the sample would not pay for further testing, as he wanted only the parasites. Please ask Will if he thinks it's a good idea to ask listeners to take samples of any goo they find, place it in a petri dish for the growing culture, see if we can get these horrific parasites again. And by the way, he's correct about the anxiety, depression, and dumbing down of the mind. I live in Fair Oaks, and it's a major spraying area. Also, we've seen white unmarked planes with black underbodies, black planes, and silver planes. My friend and I have a new group of samples, and we'll begin growing them tomorrow. We'll let you know. Sincerely, Dan. And then finally, this is an interesting thing to consider. It's from a police officer, and I won't give his name for his own protection. But he says, "Art, there's a problem with the thinking that the group that would be spraying the chemicals would be trying to make people depressed and docile." I am a police officer, and you know I work with a deputy who's in the department. So we're out in the weather all the time. We would be some of the very first people affected. We would also be the persons to keep the peace if things go bad on one one of two thousand. Just thought I'd pass this along. Interesting, huh, Will?
+All right, we have online William Thomas, an investigator, and Patty Doyle, and we're just going to get back to them. Just a few quick things that have come in. Art from Oregon. We've had spraying here in Southern Oregon. There's a pattern of heavy spraying for about three days, then nothing for two weeks. Or this: Hi, Art. I'm in shock thinking about Plum Island. It's very close to New London, Connecticut. (I guess that's where he is.) It's bad enough that Gary North said that New London was a failure city for Y2K. Now a one-of-a-kind number five lab just offshore. Some ocean storms drive in from the south, right toward the New London area. Got a lot of friends and relatives in that area. Are they in harm's way? What the hell is next? This is scary. Fill in the blank, Art. Then there's this, Art. Please verify my integrity with Will. We've been communicating on the chemtrails for 10 months. I'm the one who had the sample with the parasites Joyce Riley talked about. We got rid of the samples three days before I heard Joyce on your show. You called me, but I wasn't home. The last sample we took, the ball was dropped. Even though they found an unidentified bacteria, because the doctor receiving the sample would not pay for further testing, as he wanted only the parasites. Please ask Will if he thinks it's a good idea to ask listeners to take samples of any goo they find, place it in a petri dish for the growing culture, see if we can get these horrific parasites again. And by the way, he's correct about the anxiety, depression, and dumbing down of the mind. I live in Fair Oaks, and it's a major spraying area. Also, we've seen white unmarked planes with black underbodies, black planes, and silver planes. My friend and I have a new group of samples, and we'll begin growing them tomorrow. We'll let you know. Sincerely, Dan. And then finally, this is an interesting thing to consider. It's from a police officer, and I won't give his name for his own protection. But he says, "Art, there's a problem with the thinking that the group that would be spraying the chemicals would be trying to make people depressed and docile." I am a police officer, and you know I work with a deputy who's in the department. So we're out in the weather all the time. We would be some of the very first people affected. We would also be the persons to keep the peace if things go bad on one one of two thousand. Just thought I'd pass this along. Interesting, huh, Will?
 
 [01:08:14] William Thomas:  
 Very interesting. He mentioned being out in the weather, and we associate most of the spraying with clear skies, not with by weather. I take it to mean heavy rain and wind.
@@ -1318,22 +1318,49 @@ I don't think the AIDS outbreak could be called hypothetical.
 No, actually, there was testimony with regard to AIDS in front of a Senate committee, I think it was, or a congressional committee, in which a scientist was asked if such a thing could be created that would destroy the human immune system. This was before AIDS ever occurred. This is all on the record, and he said yes.
 
 [02:01:53] William Thomas:  
-Yes, Dr. MacArthur said yes in 1970. Asked for $10 million, and it was given over for this research, which was successful in developing an HIV type weapon. We know it was delivered by vaccine. We do not know whether that was inadvertently contaminated or deliberate. I'm looking at a book by Don Scott who points out that fatalities among those infected by mycoplasma and brucellosis-derived bioweapons, and these are now in the general population, are about 4 to 5%. Well, I know it's a trite phrase, but if you play with fire, eventually you get burned. That's right. Well, instead of a lot of dead bodies in the streets, we're finding a subtle increase in deaths, again mostly among the elderly. According to nurses that are in touch with me on these hospital wards, and I am wondering if we are not seeing a inadvertent or deliberate targeting of the elderly.
+Yes, Dr. MacArthur said yes in 1970. Asked for $10 million, and it was given over for this research, which was successful in developing an HIV type weapon. We know it was delivered by vaccine. We do not know whether that was inadvertently contaminated or deliberate. I'm looking at a book by Don Scott who points out that fatalities among those infected by mycoplasma and brucellosis-derived bioweapons, and these are now in the general population, are about 4 to 5%.
+
+[02:02:27] Art Bell:  
+Yeah, well, I know it's a trite phrase, but if you play with fire, eventually you get burned.
+
+[02:02:31] William Thomas:  
+That's right. Well-
+
+[02:02:33] Art Bell:  
+Right.
+
+[02:02:33] William Thomas:  
+Instead of a lot of dead bodies in the streets, we're finding a subtle increase in deaths, again mostly among the elderly. According to nurses that are in touch with me on these hospital wards, and I am wondering if we are not seeing a inadvertent or deliberate targeting of the elderly through-
 
 [02:02:54] Art Bell:  
-Well, it's always true. It's always true with flu or whatever comes along. It hits the young and the old the hardest. That's right. Always, right? That's right.
+Well, it's always true. It's always true with flu or whatever comes along.
+
+[02:02:59] William Thomas:  
+Mm.
+
+[02:02:59] Art Bell:  
+It hits the young and the old the hardest.
+
+[02:03:03] William Thomas:  
+That's right.
+
+[02:03:03] Art Bell:  
+Always, right?
+
+[02:03:04] William Thomas:  
+That's right.
 
 [02:03:04] Art Bell:  
 All right. Back to the lines. First-time caller line. You're on the air with Will Thomas. Hi.
 
 [02:03:09] Caller 10 (Gord):  
-Good day. Good day.
+Good day.
 
 [02:03:11] Art Bell:  
-Are you in Australia? The art.
+Good day. Are you in Australia?
 
-[02:03:14] Caller 10 (Gord):  
-First of all, I just like to confirm the Espanola activity this summer. My family is from up Espanola way, and I was up there, and my family observed it. I didn't observe it. I was not there at the exact time.
+[02:03:12] Caller 10 (Gord):  
+Will and Art, first of all, I'd just like to confirm the Espanola activity this summer. My family is from up Espanola way, and I was up there, and my family observed it. I didn't observe it. I was not there at the exact time.
 
 [02:03:28] Art Bell:  
 Excuse me, sir. Where are you?

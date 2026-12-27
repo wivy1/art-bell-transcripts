@@ -2735,7 +2735,7 @@ Jack Daniels.
 Colds? Yeah, that's right. I tried some of that straight. I took some sherry straight yesterday.
 
 [02:48:22] Caller 35:  
-Art, whatever happened on your art's part?
+Art, whatever happened on your Art's Parts?
 
 [02:48:26] Art Bell:  
 They are at Redstone Arsenal right now, being tested for weight and mass loss, and these are very complicated experiments that apparently take time. So that's where they are right now.

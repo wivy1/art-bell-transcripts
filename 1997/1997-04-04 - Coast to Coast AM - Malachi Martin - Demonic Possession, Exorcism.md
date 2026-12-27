@@ -692,13 +692,19 @@ And when you do converse with somebody like that, then you are really talking. Y
 So it's apparent very quickly then what you're up against, and I suppose it must be very sobering even for somebody who has done what you have done to realize you are up against something very strong, very serious,
 
 [00:59:06] Malachi Martin:  
-And very evil. I mean, even the sense that he wants you dead. You have this. You see, I don't know if you've ever had to deal with people who hated your art in the world, the normal world, and who really disliked you.
+And very evil. I mean, even the sense that he wants you dead. You have this. You see, I don't know if you've ever had to deal with people who hated you, Art, in the world, the normal world, and who really disliked you.
 
 [00:59:19] Art Bell:  
-Unfortunately, nearly on a daily basis. All right.
+Unfortunately, nearly on a daily basis, Father.
 
 [00:59:23] Malachi Martin:  
-Well, and so have I in the last 76 years. That and you finally got to get away and talk to your friends and clean your mind out and get back peace and quiet because they've invaded you. You see, anybody you talk to, anybody you talk to or touch in this life, they modify you morally. Yes. What does that mean? It means they have some influence on your will and your mind. And people often say, "Give me a drink. I want to get rid of all this garbage collected from talking to that man or that woman." You know, it's a common human experience that we modify each other by our language. That's why you say about certain people. No, I don't want to meet him. I don't want to meet her. You know, I don't know why. I just don't like him.
+All right. Well, and so have I in the last 76 years. That and you finally got to get away and talk to your friends and clean your mind out and get back peace and quiet because they've invaded you. You see, anybody you talk to, anybody you talk to or touch in this life, they modify you morally.
+
+[00:59:42] Art Bell:  
+Yes.
+
+[00:59:42] Malachi Martin:  
+What does that mean? It means they have some influence on your will and your mind. And people often say, "Give me a drink. I want to get rid of all this garbage collected from talking to that man or that woman." You know, it's a common human experience that we modify each other by our language. That's why you say about certain people. No, I don't want to meet him. I don't want to meet her. You know, I don't know why. I just don't like him.
 
 [01:00:05] Art Bell:  
 During the course of an exorcism of the kind you talked about, is it directly encountering this evil demon, or is it half that and half psychology and half sort of a brainwashing of the victim of this evil entity? Or how do you approach it?

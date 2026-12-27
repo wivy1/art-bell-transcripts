@@ -729,7 +729,7 @@ Begich. Could you tell us what HAARP stands for again? I didn't get all that. It
 It's a mouthful. It's a High Frequency Active Auroral Research Project. It's the acronym the military has has chosen his HAARP for that lengthy title.
 
 [02:05:35] Caller 4:  
-Yeah. Okay. And is the last time he was on art show. I believe I heard that there's another one of these transmitters in Puerto Rico.
+Yeah. Okay. And is- the last time you was on Art's show, I believe I heard that there's another one of these transmitters in Puerto Rico.
 
 [02:05:51] Nicholas J. Begich:  
 Yes, it's configured differently. As we understand it, it may be under some condition of retrofitting to more closely parallel the capability of HAARP, but it's been there for a good number of years. It's at Arecibo, Puerto Rico. It is referenced in the HAARP documents as a similar transmitter, although in the documents they also reference it as less capable. Although we do know it's going through some retrofitting, and we have heard that it is being retrofitted to have this focusing capacity as well.

@@ -420,7 +420,19 @@ Yeah. What about that train wreck?
 That train wreck was actually caused by two electrical malfunctions that occurred, one was a switch and the other one was a signal, both of which malfunctioned prior to that. Now, in addition to the fact that there were people who had smoked marijuana and there was someone who was alcohol intoxicated and so forth, there were a lot of other problems on there. But one of the interesting things about this whole issue is that the once the fact that two people had smoked marijuana was uncovered, it's like they stopped the investigation at all these other problems that had occurred. And so I think that we someone needs to be held accountable for that too. That instead of following through and you know whether those guys had been high on marijuana or not, the light would have still been out on the signal, the switch still would have been jammed. And so you know that been more like a cover-up on part of the government in order to be an anti-marijuana campaign. They ignored the real problems.
 
 [00:50:21] Art Bell:  
-How many people died in that train wreck? Sixty. Sixty. So sixteen. Sixteen. I'm sorry. So even if we were to attribute all of those deaths to marijuana, it would still be 150,000 for alcohol, 400,000 for cigarettes, and 16 for marijuana.
+How many people died in that train wreck?
+
+[00:50:24] Chris Conrad:  
+Sixteen.
+
+[00:50:25] Art Bell:  
+Sixty. So-
+
+[00:50:26] Chris Conrad:  
+Sixteen, one-six.
+
+[00:50:27] Art Bell:  
+Sixteen. I'm sorry. So even if we were to attribute all of those deaths to marijuana, it would still be 150,000 for alcohol, 400,000 for cigarettes, and 16 for marijuana.
 
 [00:50:40] Chris Conrad:  
 Right.

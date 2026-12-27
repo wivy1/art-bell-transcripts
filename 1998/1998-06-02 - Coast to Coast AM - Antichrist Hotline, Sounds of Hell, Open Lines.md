@@ -1279,7 +1279,13 @@ There is a scar of six six six on the occipital bone.
 Oh my God! Well.
 
 [01:11:54] Caller 16 (Nicholas):  
-And well, what is what's becoming odd about this is how old are you? I said, as I said, thirty-one.
+And, well, what is- what's becoming odd about this is-
+
+[01:11:57] Art Bell:  
+How old are you?
+
+[01:11:58] Caller 16 (Nicholas):  
+I said, as I said, thirty-one.
 
 [01:12:00] Art Bell:  
 Thirty-one. Boy, that'd be just about the right age, too.
@@ -1696,13 +1702,13 @@ Yeah, this is, well, I'm not going to say my name, Art.
 No.
 
 [01:28:42] Caller 24:  
-I've been listening to off and on. My dad is an old fan of yours.
+But I've been listening to you off and on. My dad is an old fan of yours.
 
 [01:28:46] Art Bell:  
-Listen, this line.
+Listen, this line-
 
 [01:28:47] Caller 24:  
-Listening to you.
+And he got me listening to you.
 
 [01:28:48] Art Bell:  
 You know what this line is for, right?

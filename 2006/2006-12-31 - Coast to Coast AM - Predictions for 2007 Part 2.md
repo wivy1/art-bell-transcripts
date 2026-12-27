@@ -1992,13 +1992,19 @@ Yes, Airyn seems rather lovely.
 She is.
 
 [02:13:11] Caller 50 (Neil):  
-How Old is she?
+How old is she?
+
+[02:13:12] Art Bell:  
+Thank you.
 
 [02:13:13] Art Bell:  
-Twenty-two, almost twenty. March first, twenty-three.
+Twenty-two, almost twenty- March first, twenty-three.
 
 [02:13:19] Caller 50 (Neil):  
-How old a gentleman are you?
+Hmm. How old a gentleman are you?
+
+[02:13:20] Art Bell:  
+Hmm?
 
 [02:13:21] Art Bell:  
 What do you think?
@@ -2010,19 +2016,37 @@ You said you were retired three times.
 Yeah, that's right. I'm sixty-one.
 
 [02:13:28] Caller 50 (Neil):  
-My twenty-two and you're sixty-one. A thirty-nine-year difference. Thirty-eight years
+My!
+
+[02:13:29] Art Bell:  
+Goodness.
+
+[02:13:29] Caller 50 (Neil):  
+She's twenty-two and you're sixty-one. A thirty-nine-year difference.
+
+[02:13:32] Art Bell:  
+That's it.
 
 [02:13:33] Caller 50 (Neil):  
-As
+Thirty-eight years' difference.
 
-[02:13:33] Art Bell:  
-Well. Yeah,
+[02:13:33] Caller 50 (Neil):  
+Well, there's hope-
+
+[02:13:35] Art Bell:  
+Yeah, I know.
 
 [02:13:35] Caller 50 (Neil):  
-I know. For me, I'm looking for somebody. I'm fifty-seven.
+Still hope left for me. I'm looking for somebody. I'm fifty-seven.
 
 [02:13:38] Art Bell:  
-Uh huh. Well, good luck. This happened in a strange, unusual way, and it you know it just happened, and it's real, and that's all I can tell you. And it is a it's certainly a May December thirty-first marriage, but we're in love.
+Uh huh. Well, good luck. This happened in a strange, unusual way, and it you know it just happened, and it's real, and that's all I can tell you. And it is a-
+
+[02:13:49] Caller 50 (Neil):  
+Oh, sounds great.
+
+[02:13:50] Art Bell:  
+It's certainly a May December thirty-first marriage, but we're in love.
 
 [02:13:56] Caller 50 (Neil):  
 Yeah.

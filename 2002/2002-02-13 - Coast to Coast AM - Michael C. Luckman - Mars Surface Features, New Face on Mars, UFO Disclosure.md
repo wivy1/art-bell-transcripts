@@ -853,7 +853,7 @@ Absolutely.
 Okay, so what about that theory then?
 
 [00:54:28] Michael C. Luckman:  
-No, no question about it. We look to put things on art in terms that we can understand. On the other hand, unless there's something very strange about the wind, let's say on Mars that creates, you know, not only faces repeatedly but perfectly formed pyramids. For example, one of the areas that hardly ever gets mentioned is an area called Elysium, which Carl Sagan has spoken about. Elysium has there are some photographs that were taken by NASA that shows huge pyramids, pyramids twice as tall as what the size of the height of the World Trade Center.
+No, no question about it. We look to put things on our- in terms that we can understand. On the other hand, unless there's something very strange about the wind, let's say on Mars that creates, you know, not only faces repeatedly but perfectly formed pyramids. For example, one of the areas that hardly ever gets mentioned is an area called Elysium, which Carl Sagan has spoken about. Elysium has there are some photographs that were taken by NASA that shows huge pyramids, pyramids twice as tall as what the size of the height of the World Trade Center.
 
 [00:55:13] Art Bell:  
 Pyramids?

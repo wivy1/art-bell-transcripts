@@ -2138,7 +2138,7 @@ I guess not.
 None whatsoever.
 
 [02:49:59] Caller 21:  
-You know, or you could be really funny and just put that one in. Everybody, who is this art pill guy?
+You know, or you could be really funny and just put that one in. Then everybody, "Who is this Art Bell guy?"
 
 [02:50:05] Art Bell:  
 Or what about that lawyer I had on not long ago? She caused a lot of trouble too.
@@ -2240,19 +2240,25 @@ Yeah. I was like, oh my god, everybody's going to think this guy's a real nutcas
 You want to know the truth? I actually enjoy doing things that upset people.
 
 [02:52:04] Caller 21:  
-I know. That's why I call my morning show here, and I like vent. And I said, you know, if everybody hates me, then just according to the bell, I'm good.
+I know. That's why I call my morning show here.
+
+[02:52:07] Art Bell:  
+Yeah.
+
+[02:52:07] Caller 21:  
+And I, like, vent. And I said, you know, if everybody hates me, then just according to Art Bell, I'm doing good.
 
 [02:52:12] Art Bell:  
 I mean, I'll tell you the proof of it. I upset a lot of morning shows. I'm not kidding.
 
 [02:52:19] Caller 21:  
-Well, yeah, it's just like you say. So if you if everybody hates you, well, you know what? If that theory is true, though, then
+Well, yeah, it's just like you say. So if you- if everybody hates you, well, you know what? If that theory is true, though, then-
 
 [02:52:25] Art Bell:  
 Listen, listen.
 
 [02:52:25] Caller 21:  
-Must be doing.
+President Clinton must be doing real good.
 
 [02:52:26] Art Bell:  
 That's it. Yeah, well, that's true. That's it. We're out of time. Say good night.
