@@ -1292,7 +1292,7 @@ Hello.
 Hello.
 
 [01:22:29] Caller 15:  
-Calling from. Tacoma, Washington.
+Calling from Tacoma, Washington.
 
 [01:22:31] Art Bell:  
 Tacoma, Washington, and I'll bet that would be KVI.

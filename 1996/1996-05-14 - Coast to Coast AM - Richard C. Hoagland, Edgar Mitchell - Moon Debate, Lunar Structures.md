@@ -611,7 +611,7 @@ Richard,
 You make the case for the phenomena of ESP and telepathy and a whole series of avant-garde experiences. Richard, most people are unnatural.
 
 [00:55:15] Art Bell:  
-Richard, you're headed off into a good direction, but I don't want you to unwind it with a break. We're at a break, so gentlemen, relax, get a cup of coffee, whatever. We'll be right back to you, Richard C. Hoagland, and Doctor Edgar. Mitchell, the Apollo 14 astronaut, are my guests. We'll be back.
+Richard, you're headed off into a good direction, but I don't want you to unwind it with a break. We're at a break, so gentlemen, relax, get a cup of coffee, whatever. We'll be right back to you, Richard C. Hoagland, and Doctor Edgar Mitchell, the Apollo 14 astronaut, are my guests. We'll be back.
 
 [00:55:43] Art Bell:  
 To our debate. Gentlemen, can either one or both of you explain any way that these structures, as you have described, Richard, could possibly be a natural phenomenon? They would have to be unnatural by definition, wouldn't they?
