@@ -1205,7 +1205,7 @@ Hi. I just wanted to go back to what gentleman called in a minute ago about why 
 Sure.
 
 [01:34:55] Caller 5 (Tom):  
-And I heard a gentleman about a year ago, and I cannot recall his name. You would know him? He's been he claims still worked for different companies in the area of physics and whatnot. Anyway, he claimed that the reason a big cover up would be was that nationality is the only game in town, and as soon as anyone reveals with any certainty that UFOs exist, then we would be considered Earthlings rather than Americans, Russians, et cetera, et cetera.
+And I heard a gentleman about a year ago, and I cannot recall his name. You would know him? He's been he claims still worked for different companies in the area of physics and whatnot. Anyway, he claimed that the reason a big cover-up would be was that nationality is the only game in town, and as soon as anyone reveals with any certainty that UFOs exist, then we would be considered Earthlings rather than Americans, Russians, et cetera, et cetera.
 
 [01:35:28] Art Bell:  
 The one world thing,

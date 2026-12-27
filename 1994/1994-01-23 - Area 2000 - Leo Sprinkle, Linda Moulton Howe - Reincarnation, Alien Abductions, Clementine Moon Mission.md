@@ -71,7 +71,7 @@ No, I did not know. I'm getting this information from the Dallas News. I'm glad 
 Well, it did, and I've got a copy which I'd be happy to share with you.
 
 [00:07:56] Linda Moulton Howe:  
-Great. Well, now Representative Schiff says he wants to know why there appears now to be even stonewalling on his inquiries as a representative. He wants to know why there is a cover up, and he says now the Government Accounting Office itself is curious about why the Pentagon is quote unquote stonewalling and has not responded.
+Great. Well, now Representative Schiff says he wants to know why there appears now to be even stonewalling on his inquiries as a representative. He wants to know why there is a cover-up, and he says now the Government Accounting Office itself is curious about why the Pentagon is quote unquote stonewalling and has not responded.
 
 I would say stay tuned for more developments on this story about congressional efforts to learn information not only about the 1947 Roswell crash, but other aspects that the military and other people have been trying to report over the last few decades about their own involvement with other kinds of alleged craft crashes.
 

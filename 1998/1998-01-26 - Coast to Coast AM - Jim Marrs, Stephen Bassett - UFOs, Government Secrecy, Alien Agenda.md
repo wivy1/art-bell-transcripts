@@ -1022,7 +1022,7 @@ Hi. Thank you very much for taking my call.
 You bet.
 
 [02:00:28] Caller 13:  
-Mr. Marrs. I got a question for you, and just bear with me so I can get my view across, and then I'll take your answer off the air. Now, the one caller kind of took my thunder a little bit there, but it led to another question: stating the government's doing a big cover up with these aliens. Now, correct, not correct me if I'm wrong, but it's just a thought. Could it possibly be with all these preachings in the past and all that? I mean, a wheel within a wheel, et cetera, et cetera. That maybe the reason the government's covering up because these crashes. Let's say, hypothetically speaking, they could be of a god, what we call God, and yet the government don't want us to know that we're greater than God. And I'll take your answer off the air.
+Mr. Marrs. I got a question for you, and just bear with me so I can get my view across, and then I'll take your answer off the air. Now, the one caller kind of took my thunder a little bit there, but it led to another question: stating the government's doing a big cover-up with these aliens. Now, correct, not correct me if I'm wrong, but it's just a thought. Could it possibly be with all these preachings in the past and all that? I mean, a wheel within a wheel, et cetera, et cetera. That maybe the reason the government's covering up because these crashes. Let's say, hypothetically speaking, they could be of a god, what we call God, and yet the government don't want us to know that we're greater than God. And I'll take your answer off the air.
 
 [02:01:22] Art Bell:  
 All right. Good luck with that one, Jim.

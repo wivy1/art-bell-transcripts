@@ -1784,7 +1784,7 @@ But this-
 That kind of laser pulsed off the little reflectors through an amateur telescope could easily be picked up by amateurs.
 
 [01:55:57] Art Bell:  
-James, let's go back to something that was quite contentious. You said that if what you believe is true, and we did not go to the moon, right? Richard C. Hoagland would have had to have been part of the cover up with Walter Cronkite.
+James, let's go back to something that was quite contentious. You said that if what you believe is true, and we did not go to the moon, right? Richard C. Hoagland would have had to have been part of the cover-up with Walter Cronkite.
 
 [01:56:10] James Collier:  
 Correct.
@@ -2216,7 +2216,7 @@ Well, what do you think? Did we go to the moon? James Collier says, uh-uh. Astro
 That's exactly right. The reason the Russians didn't go and didn't try is they understood the Van Allen radiation belt would kill them. That's exactly correct. And even if they did print it in what the communist paper, do you think that the American press was going to copy it and translate it from Russian and tell us? Give me a break.
 
 [02:27:25] Art Bell:  
-All right, you said Richard was part of the cover up. Here's Rob down in Phoenix who says, "Hey Art, if Richard was part of the cover up, then why would he put the photos under a microscope and tell everybody about inconsistencies to prove his claims about the artifacts that are there? This proves he's on the, quote, outside, end quote. Anyone involved in hoaxing landings would not be asking the world to look so closely at the pictures and videos for mistakes, in quotes, proving a cover up of what they saw when they were there."
+All right, you said Richard was part of the cover-up. Here's Rob down in Phoenix who says, "Hey Art, if Richard was part of the cover up, then why would he put the photos under a microscope and tell everybody about inconsistencies to prove his claims about the artifacts that are there? This proves he's on the, quote, outside, end quote. Anyone involved in hoaxing landings would not be asking the world to look so closely at the pictures and videos for mistakes, in quotes, proving a cover up of what they saw when they were there."
 
 [02:27:56] James Collier:  
 I agree. What Richard is, I haven't really been able to determine, except he's damn smart. I know that, and he knows his stuff. But there's a lot of holes in what he's trying to say.

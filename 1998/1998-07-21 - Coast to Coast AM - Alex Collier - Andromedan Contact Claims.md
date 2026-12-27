@@ -637,7 +637,7 @@ That is true, huh?
 Oh yes, sir. It sure is. And you know, we're about to come out of the age of denial, I should say. You know, there's a lot going on, and there's going to be a lot going on. The bubble is about to burst. The conspiracy to keep all of us in the dark to hide our genetic past, our ancient past, is about to come to an end, and you know I have tried for 10 years to educate people on a grassroots level about what's really been going on. At least what I've been taught.
 
 [00:51:18] Art Bell:  
-All right, that's a great tease. See, I chewed up the half hour, so hold on. We'll get into the meat of all this when we come back in a moment. Alex Collier is my guest, and did you hear what he said? That all of this secrecy, all of this cover up, is about to come to an end. Hmm. I wonder if we can take it. I'm Art Bell, and this is Coast to Coast AM.
+All right, that's a great tease. See, I chewed up the half hour, so hold on. We'll get into the meat of all this when we come back in a moment. Alex Collier is my guest, and did you hear what he said? That all of this secrecy, all of this cover-up, is about to come to an end. Hmm. I wonder if we can take it. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:53:43] Art Bell:  
 From Michael in Forest Park, Georgia, Art, I'm surprised that you have not come to the conclusion I have about this regarding the night thing with the Russians, because you mentioned night vision. Remember, why did we win Desert Storm? Because we had night vision and the Iraqis did not. Need I say more? No, you need not. It's a good point.

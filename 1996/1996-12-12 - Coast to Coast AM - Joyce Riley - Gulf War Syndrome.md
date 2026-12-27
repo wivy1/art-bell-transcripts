@@ -149,7 +149,7 @@ We go through and meet each one of the new groups that come down there. In fact,
 When you go to them and you ask about this insane policy, how do they explain it?
 
 [00:19:05] Joyce Riley:  
-Well, I'll tell you what I was told by the VA administrator in Houston. I said I took it. I was handing out my Gulf War information as I always do when I go through the VA, and they don't like it, but I do it anyway. And I want the troops to know the truth. And as I went up to the administrator, I handed him my package of documents. It's about 100 pages of the information that proves the cover up of the Gulf War illness. And I said to him, Sir, I want you to have a package of this information so you'll know what I'm saying. He said, "I know what you're saying," and he said, "And I know this is the worst cover up of all." And he said, "Nobody seems to be catching on to what's going on."
+Well, I'll tell you what I was told by the VA administrator in Houston. I said I took it. I was handing out my Gulf War information as I always do when I go through the VA, and they don't like it, but I do it anyway. And I want the troops to know the truth. And as I went up to the administrator, I handed him my package of documents. It's about 100 pages of the information that proves the cover-up of the Gulf War illness. And I said to him, Sir, I want you to have a package of this information so you'll know what I'm saying. He said, "I know what you're saying," and he said, "And I know this is the worst cover up of all." And he said, "Nobody seems to be catching on to what's going on."
 
 [00:19:44] Art Bell:  
 The administrator said this. Yes,

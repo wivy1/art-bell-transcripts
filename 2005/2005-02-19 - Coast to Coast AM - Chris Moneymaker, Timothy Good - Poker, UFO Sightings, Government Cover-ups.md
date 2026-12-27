@@ -942,7 +942,7 @@ Roswell happened.
 Straight out. It really happened.
 
 [01:21:35] Timothy Good:  
-I mean, all the testimony, sworn affidavits from all those high-ranking people. You know, we have DuBose, who's often overlooked, General DuBose, who said that the cover up was ordered by General Clements McMullen at the time, and there were very very good reasons. They said, look, you know, we've just been through a world war with atomic bombs on Japan, firebombing of great cities, destruction on an unprecedented worldwide scale. Then came this flying saucer business, and it was simply too much for the public to have to deal with.
+I mean, all the testimony, sworn affidavits from all those high-ranking people. You know, we have DuBose, who's often overlooked, General DuBose, who said that the cover-up was ordered by General Clements McMullen at the time, and there were very very good reasons. They said, look, you know, we've just been through a world war with atomic bombs on Japan, firebombing of great cities, destruction on an unprecedented worldwide scale. Then came this flying saucer business, and it was simply too much for the public to have to deal with.
 
 [01:22:13] Art Bell:  
 Was Roswell the beginning, or and sometime between Roswell and now, when did our governments, respectively, recognize, meet, even make deals with some of these creatures? And did that in fact happen? I'm sure you believe it.
