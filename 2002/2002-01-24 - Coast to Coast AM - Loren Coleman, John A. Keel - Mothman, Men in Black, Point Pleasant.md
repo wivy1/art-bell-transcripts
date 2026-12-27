@@ -110,7 +110,7 @@ I was really interested when you mentioned the clip about Antarctica. The possib
 Well, you know, there. Well, listen, your freeze. You're in Norway, right, Oslo? So your freeze would just be intolerably deeper. That's the way I think of it. Now, now people in England and France and some of those countries, they're going to have a rude shock. I mean, you all in Oslo, you're fairly used to a good cold winter. You know how to live it. In London, now imagine that in London.
 
 [00:32:42] Caller 2 (George):  
-Well, yeah, I think everything would pretty well go to complete stop with in London if it got any colder than what we have now.
+Well, yeah, I think everything would pretty well go to complete stop within London if it got any colder than what we have now.
 
 [00:32:53] Art Bell:  
 A rapid climate change could make cold places warm and warm places cold. It could do kinds of really strange, violent things. Sea levels could suddenly rise. We could get a slippage of a continent of ice into the water, which would be truly bad news. A lot of interesting things can occur.

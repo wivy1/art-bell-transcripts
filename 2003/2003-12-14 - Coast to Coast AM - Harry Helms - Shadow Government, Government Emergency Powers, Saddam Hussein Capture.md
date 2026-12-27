@@ -2132,7 +2132,7 @@ So not that much to start into ham radio, right?
 Very cheap for what you get.
 
 [02:29:18] Art Bell:  
-Oh boy, is it ever for what you get! Ham radio is one fun hobby, and I'd like to encourage as many of you as I can toward it. My guest is Harry Helms. We're talking, yes, about the shadow government, but also about radio and any other topic you'd like to bring up. Cause you're the ones in the spotlight now on the phones.
+Oh boy, is it ever for what you get! Ham radio is one fun hobby, and I'd like to encourage as many of you as I can toward it. My guest is Harry Helms. We're talking, yes, about the shadow government, but also about radio and any other topic you'd like to bring up. 'Cause you're the ones in the spotlight now on the phones.
 
 [02:31:01] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

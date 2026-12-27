@@ -1892,7 +1892,7 @@ You know, it was a- it was the reason I went was that Dr. Greer said there's pos
 Now, when you left Area 51, before you left, they must have said something like, "Son, you keep your lips buttoned."
 
 [02:03:41] David Adair:  
-Oh well, there was a- there was more in the story when we went upstairs, there was a real problem we had. We ran into multiple problems. First is they now know I'm not cooperative, cause they're more ticked about this. Next thing is that I realize what they're trying to do and what it is. They're trying to get reverse technology on this thing.
+Oh well, there was a- there was more in the story when we went upstairs, there was a real problem we had. We ran into multiple problems. First is they now know I'm not cooperative, 'cause they're more ticked about this. Next thing is that I realize what they're trying to do and what it is. They're trying to get reverse technology on this thing.
 
 [02:04:04] Art Bell:  
 Of course, back engineer it.

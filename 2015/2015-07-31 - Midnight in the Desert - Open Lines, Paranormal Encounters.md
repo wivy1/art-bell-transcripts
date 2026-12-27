@@ -2278,7 +2278,7 @@ All I could see was the light at that point.
 Okay.
 
 [01:57:45] Caller 21 (Joy):  
-Because we were far enough up into the Soquel Hills that we couldn't really see. I couldn't really see what it actually was. I could just see the light, cause the light was blurring out everything else.
+Because we were far enough up into the Soquel Hills that we couldn't really see. I couldn't really see what it actually was. I could just see the light, 'cause the light was blurring out everything else.
 
 [01:57:58] Art Bell:  
 Okay, so then the kelp was sort of hanging off the light or something, right? To be able to see it. Okay.

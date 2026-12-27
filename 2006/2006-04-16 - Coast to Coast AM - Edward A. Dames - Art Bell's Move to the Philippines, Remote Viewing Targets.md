@@ -71,7 +71,7 @@ How you doing?
 Fine. I'm in L.A. God, I saw your pictures last night. You look like a happy guy.
 
 [00:15:41] Art Bell:  
-Well, that's cause I am.
+Well, that's 'cause I am.
 
 [00:15:44] Caller 2:  
 Yeah. Well, you really made a big transition there. You went from hell to fantasy to you're living in paradise right now. At least you will be soon.

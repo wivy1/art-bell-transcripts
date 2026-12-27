@@ -237,7 +237,7 @@ There wouldn't be one.
 There wouldn't be one. No.
 
 [00:19:28] Whitley Strieber:  
-How could there be? There would be nothing to respond with. We would, there would, we wouldn't have. First of all, we wouldn't. It wouldn't be a dropped weapon. It would be something that had been reassembled on site. Absolutely, there would be no warning. There would be no way of telling where it had come from, and there would be absolutely nobody in tact to investigate it.
+How could there be? There would be nothing to respond with. We would, there would, we wouldn't have. First of all, we wouldn't. It wouldn't be a dropped weapon. It would be something that had been reassembled on site. Absolutely, there would be no warning. There would be no way of telling where it had come from, and there would be absolutely nobody intact to investigate it.
 
 [00:19:51] Art Bell:  
 You know,

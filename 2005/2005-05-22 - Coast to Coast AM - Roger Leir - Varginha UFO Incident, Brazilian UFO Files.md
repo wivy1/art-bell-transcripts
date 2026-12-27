@@ -109,7 +109,7 @@ Methinks hogwash.
 Yeah, and another thing, if you don't mind me saying, I don't know what you or George the other night was saying something about dreams of dreaming something.
 
 [00:16:42] Art Bell:  
-Twas not me.
+'Twas not me.
 
 [00:16:44] Caller 2:  
 Okay, well, can I say something about it? Last night I had a dream that an apartment, our apartment complex, got hit by an airplane, and I went outside and looked, and the whole front of the apartments was gone. I mean, it just blowed off of it like the Oklahoma place was done that time.

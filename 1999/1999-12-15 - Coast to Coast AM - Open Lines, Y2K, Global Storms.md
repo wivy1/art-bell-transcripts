@@ -2667,7 +2667,7 @@ Or a big rock falls in the earthquake, you know, they get all stuck. I don't wan
 You mean you made up the name Nectar?
 
 [02:48:09] Caller 33 (Nectar):  
-Cause I don't want to be smart. And what if I have the right idea? That happens.
+'Cause I don't want to be smart. And what if I have the right idea? That happens.
 
 [02:48:13] Art Bell:  
 I didn't think anybody was really named Nectar, but it's a good name.

@@ -146,7 +146,7 @@ And I've asked other people who went. The only cameras where these objects showe
 All right. But at this point there's no reason for anybody in this audience who's listening to believe that anything is going on at all, other than a lot of heavy rumors on the internet. And.
 
 [03:11:46] Richard C. Hoagland:  
-Well, lets, let me do a couple of the numbers here. The asteroid searches that are being conducted by people that feed their data into Marsden are limited by the brightness and distance of the objects they can detect. In other words, the farther away and the smaller the object, the less likely it is you're going to find it in these open, above-board searches.
+Well, let's, let me do a couple of the numbers here. The asteroid searches that are being conducted by people that feed their data into Marsden are limited by the brightness and distance of the objects they can detect. In other words, the farther away and the smaller the object, the less likely it is you're going to find it in these open, above-board searches.
 
 [03:12:12] Art Bell:  
 That, you would agree with that, Tom?

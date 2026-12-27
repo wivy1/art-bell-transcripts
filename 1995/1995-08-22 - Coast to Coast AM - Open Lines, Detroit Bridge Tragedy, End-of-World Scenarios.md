@@ -1935,7 +1935,7 @@ Oh, they'll be back. The Gold Rose Company. As a matter of fact, I think they're
 Good because I wanted to get one and didn't have a chance to ever write the number down. And
 
 [02:16:10] Art Bell:  
-Well, tis the season soon. You know, we'll head toward Christmas, and you'll hear them back on.
+Well, 'tis the season soon. You know, we'll head toward Christmas, and you'll hear them back on.
 
 [02:16:15] Caller 26 (Dusty):  
 Okay, great.

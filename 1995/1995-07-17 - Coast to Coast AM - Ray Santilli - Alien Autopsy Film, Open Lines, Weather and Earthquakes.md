@@ -826,7 +826,7 @@ Oh,
 I'm not saying that's it. I have no idea.
 
 [01:04:37] Caller 12 (Nomad):  
-Yeah, I have no idea either. Cause yeah, we did take him to a couple of a few doctors and they said we don't know. He might grow out of it. So
+Yeah, I have no idea either. 'Cause yeah, we did take him to a couple of a few doctors and they said we don't know. He might grow out of it. So
 
 [01:04:44] Art Bell:  
 Yeah, right. That's what they say when they have no idea what it is.
@@ -1337,7 +1337,7 @@ Well, maybe Jesse did fake his death, and maybe he went away and lived a nice li
 But anyway, I know it's been on you. I hadn't heard you comment on. I didn't know if you ever said anything about it not. But anyway, you have a good night.
 
 [01:18:14] Art Bell:  
-All right, sir. Thank you. I don't know what to say about Jesse. would have been a good move, cause they would have hounded him to death, right? And he never would have had a life worth talking about. It's kind of like if you ever wonder if OJ Simpson gets off hung jury twice, they decide not to retry him or he's exonerated. One way or the other, what kind of life is he going to have from here on out? He's going to have to find a hole in it somewhere and hide in it, and maybe Jesse James concluded the same thing: there would be no life. So maybe they buried somebody else there, or maybe they buried nobody at all. Maybe it was just a hole and a tombstone.
+All right, sir. Thank you. I don't know what to say about Jesse. would have been a good move, 'cause they would have hounded him to death, right? And he never would have had a life worth talking about. It's kind of like if you ever wonder if OJ Simpson gets off hung jury twice, they decide not to retry him or he's exonerated. One way or the other, what kind of life is he going to have from here on out? He's going to have to find a hole in it somewhere and hide in it, and maybe Jesse James concluded the same thing: there would be no life. So maybe they buried somebody else there, or maybe they buried nobody at all. Maybe it was just a hole and a tombstone.
 
 [01:19:06] Caller 19 (Roy):  
 Yeah. Hi, Art. This is Roy calling from Eugene.

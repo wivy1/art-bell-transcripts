@@ -2745,7 +2745,7 @@ Like the Eastland Institute, things like that.
 Mm-hmm.
 
 [02:24:33] Caller 33 (Joe):  
-Anyways, and it just these things. Cause these groups kind of disguise themselves as just self-help seminar kind of things.
+Anyways, and it just these things. 'Cause these groups kind of disguise themselves as just self-help seminar kind of things.
 
 [02:24:38] Art Bell:  
 Mm-hmm.

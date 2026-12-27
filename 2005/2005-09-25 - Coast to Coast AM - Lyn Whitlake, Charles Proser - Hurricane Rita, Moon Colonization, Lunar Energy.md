@@ -1274,7 +1274,7 @@ So you're just taking the fact, and probably, hopefully, my kid will be one of t
 So you think all of this can occur without necessarily the presence of human beings?
 
 [01:43:27] Charles Proser:  
-Well, human beings will be there, but they don't need to run. You know, we don't need everybody up there running robotics when we can run them right from Earth. It's two and a quarter seconds delay, so it's much cheaper to send up robotics, have a small force there to fix them, and so forth, until we get enough of an infrastructure there.
+Well, human beings will be there, but they don't need to run. You know, we don't need everybody up there running robotics when we can run them right from Earth. It's two and a quarter seconds' delay, so it's much cheaper to send up robotics, have a small force there to fix them, and so forth, until we get enough of an infrastructure there.
 
 [01:43:52] Art Bell:  
 Okay. Again, let me be clear, Chip. You're saying that the kind of technology you're talking about, putting on the moon right now, we could do right now, even with the clumsy, expensive rockets we have.

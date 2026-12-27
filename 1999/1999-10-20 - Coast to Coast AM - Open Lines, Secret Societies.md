@@ -3305,7 +3305,7 @@ Oh, finally. Okay. That was a really, really hard call to follow, but.
 Well.
 
 [02:28:05] Caller 23:  
-Oh, I was. Cause you know, did you hear about today about the student on Columbine?
+Oh, I was. 'Cause you know, did you hear about today about the student on Columbine?
 
 [02:28:11] Art Bell:  
 About what, hon?

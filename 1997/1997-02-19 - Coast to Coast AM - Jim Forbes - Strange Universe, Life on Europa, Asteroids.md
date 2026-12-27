@@ -137,7 +137,7 @@ But one of the most exciting stories that is going on right now, and I was as a 
 Okay, what do you know about Europa now? Many years ago, Richard C. Hoagland speculated that there might be life on Europa. That it would be below the ice on Europa in an ocean. And it looks like that's what they're suggesting might be the case. So, what do you know?
 
 [00:13:04] Jim Forbes:  
-You know what's interesting about that, as you know, many very people who would consider themselves serious scientists would want to keep arms length from Richard C. Hoagland.
+You know what's interesting about that, as you know, many very people who would consider themselves serious scientists would want to keep arm's length from Richard C. Hoagland.
 
 [00:13:15] Art Bell:  
 I know.
@@ -2042,7 +2042,7 @@ You thought UFOs only came at night?
 Yeah. Well, I mean, I didn't think they were just here at night, but everybody was seeing them at night. I didn't realize they actually had an.
 
 [02:13:25] Art Bell:  
-Oh, there's plenty. Oh no, thank you. There's plenty of daytime shots of UFOs. It's just that at night I think they're more readily seen because you know when you walk around every day, you don't spend a lot of time looking up into the sky, you just don't. But at night, ah, because it is dark, if something is behaving in an erratic, unusual manner, and there is a light associated with it, it's so easy to notice. During the day, though, you're going about your business, and there could be all kinds of UFOs passing overhead, and you wouldn't see them, cause you're concentrating on the road, whatever it is you're doing during the day. I think it's that simple. East of the Rockies, you're on the air. Hi.
+Oh, there's plenty. Oh no, thank you. There's plenty of daytime shots of UFOs. It's just that at night I think they're more readily seen because you know when you walk around every day, you don't spend a lot of time looking up into the sky, you just don't. But at night, ah, because it is dark, if something is behaving in an erratic, unusual manner, and there is a light associated with it, it's so easy to notice. During the day, though, you're going about your business, and there could be all kinds of UFOs passing overhead, and you wouldn't see them, 'cause you're concentrating on the road, whatever it is you're doing during the day. I think it's that simple. East of the Rockies, you're on the air. Hi.
 
 [02:14:10] Caller 22:  
 How you doing, Art? Is Mr. Forbes still there?

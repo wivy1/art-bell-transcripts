@@ -74,7 +74,7 @@ Actually, it was about 3 o'clock in the afternoon.
 I was about, I'd say an hour and a half to 2 hours from where I had parked my Jeep.
 
 [00:10:55] Art Bell:  
-Starting point. So you were out, really, in the middle of no where.
+Starting point. So you were out, really, in the middle of nowhere.
 
 [00:11:07] Jonathan Reed:  
 Exactly!
@@ -521,7 +521,7 @@ You are.
 Did you take any pictures of the creature and your dog?
 
 [00:45:05] Jonathan Reed:  
-Well, my dog was no where to be found. My dog was gone.
+Well, my dog was nowhere to be found. My dog was gone.
 
 [00:45:14] Art Bell:  
 The dog literally, if I heard his description correctly, sort of. How did you put it, Robert?

@@ -2756,7 +2756,7 @@ Mhm.
 Beats the hell out of me.
 
 [03:00:16] Caller 26 (Nathan):  
-Cause like it was the 700 Club.
+'Cause like it was the 700 Club.
 
 [03:00:19] Art Bell:  
 Huh.

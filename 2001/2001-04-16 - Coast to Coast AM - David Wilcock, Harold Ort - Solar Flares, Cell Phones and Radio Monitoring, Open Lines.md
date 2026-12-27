@@ -2975,7 +2975,7 @@ No, they're not secrets. They're places where there's supposed to be a clear spa
 But you're so close to discovering a secret surveillance communication system, and they operate in these- they operate on these FM subcarriers. You- in order to receive these subcarriers, you have to stagger tune your IF transformers to get those 8 kilocycle up to 10 kilocycle.
 
 [02:49:32] Art Bell:  
-I know, I know. All right, sir. Thank you very much. Trust me, you are in the process of discovery, and I hope you enjoy tuning in between. But trust me when I tell you, tis nothing new, and any good communications receiver will cover those so-called secret frequencies. No problem. So make what of it you will, and have fun listening to the secrets. We'll be right back.
+I know, I know. All right, sir. Thank you very much. Trust me, you are in the process of discovery, and I hope you enjoy tuning in between. But trust me when I tell you, 'tis nothing new, and any good communications receiver will cover those so-called secret frequencies. No problem. So make what of it you will, and have fun listening to the secrets. We'll be right back.
 
 [02:51:19] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

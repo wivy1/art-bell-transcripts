@@ -1899,7 +1899,7 @@ Okay, Mister Art, I've got interest in this stuff you've been talking about, out
 Well, how can you be interested if you're not sure what we're talking about?
 
 [01:51:56] Caller 24 (Tom):  
-Well, cause I'm a dumb old boy from Kentucky.
+Well, 'cause I'm a dumb old boy from Kentucky.
 
 [01:52:00] Art Bell:  
 Well, people in Kentucky can still think, can't they?

@@ -865,7 +865,7 @@ There's a famous picture of Alan Bean taken by Conrad or Conrad taken by Bean. T
 Well, because one astronaut was standing on an elevation, the other no, it was standing in a hole.
 
 [01:11:55] James Collier:  
-See in the reflecting plate of the mask that the guy's wearing, in the gold plate that he's in front of the LM on a flat surface. No, he's not about the LM. No more than 12 feet away, cause you can see the shadow.
+See in the reflecting plate of the mask that the guy's wearing, in the gold plate that he's in front of the LM on a flat surface. No, he's not about the LM. No more than 12 feet away, 'cause you can see the shadow.
 
 [01:12:05] Richard C. Hoagland:  
 That's taken a good mile away from the LM over the horizon.

@@ -350,7 +350,7 @@ Yeah, but what? What I'm yes, of course. But what I'm recalling, ma'am, is that 
 Well, the only thing is, unless someone had had her there before, when they found out that they were searching, they took her body out and brought her back in again after they figured they weren't going to look in there anymore.
 
 [00:37:13] Art Bell:  
-Well, anything in the world is possible. Thank you very much. Yeah, who knows? Maybe the body was. Maybe the remains were moved. Maybe because I just I find it so hard to believe that they could have missed it. I mean, I remember watching every single day on the news, just bands and bands of people, you know, arms length from each other, searching these parks with dogs that you know are trained to find human remains. They really are, and they're very, very good at it. And there's just something wrong with this story. First-time caller line, you're on the air. Good, good morning.
+Well, anything in the world is possible. Thank you very much. Yeah, who knows? Maybe the body was. Maybe the remains were moved. Maybe because I just I find it so hard to believe that they could have missed it. I mean, I remember watching every single day on the news, just bands and bands of people, you know, arm's length from each other, searching these parks with dogs that you know are trained to find human remains. They really are, and they're very, very good at it. And there's just something wrong with this story. First-time caller line, you're on the air. Good, good morning.
 
 [00:37:53] Caller 7:  
 Well, good morning, Art. I'm glad to get you here.

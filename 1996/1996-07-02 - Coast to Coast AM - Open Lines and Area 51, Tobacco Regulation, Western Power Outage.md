@@ -807,7 +807,7 @@ And I'd like to see if you could get an opportunity to interview that doctor tha
 Oh yes.
 
 [01:07:48] Caller 15:  
-And it'd be a pretty amazing bunch of information because I also reference back to when you were having a few days discussion about the lowering of the sperm count and whatnot.
+And it'd be a pretty amazing bunch of information because I also reference back to when you were having a few days' discussion about the lowering of the sperm count and whatnot.
 
 [01:07:59] Art Bell:  
 Yes, sir.

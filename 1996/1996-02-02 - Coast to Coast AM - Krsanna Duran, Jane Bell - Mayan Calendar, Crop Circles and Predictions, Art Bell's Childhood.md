@@ -1647,7 +1647,7 @@ I've been that way all my life, and they put me in a hospital.
 Really?
 
 [01:58:23] Caller 11:  
-Yeah, I've been in a hospital for like seven years. Cause, cause I feel the same way he did, and they gave me medication.
+Yeah, I've been in a hospital for like seven years. 'Cause, 'cause I feel the same way he did, and they gave me medication.
 
 [01:58:28] Art Bell:  
 Are you still there?

@@ -113,7 +113,7 @@ Yeah, I was worried about you. And my name is Ross. I'm in Monmouth, Oregon.
 Yes, sir.
 
 [00:28:30] Caller 2 (Ross):  
-Your credibility was really stressed out the other night with Courtney. I was bummed. Cause you know, I was decorating my Christmas tree with Hale-Mary and all the new names and suggestions, and all of a sudden it's all who knows. What are we gonna do?
+Your credibility was really stressed out the other night with Courtney. I was bummed. 'Cause you know, I was decorating my Christmas tree with Hale-Mary and all the new names and suggestions, and all of a sudden it's all who knows. What are we gonna do?
 
 [00:28:49] Art Bell:  
 I beg your pardon?
@@ -4261,7 +4261,7 @@ His name is Brunvoll. Are you gonna be having him on soon? You think?
 I don't know.
 
 [03:18:57] Caller 59:  
-Cause I read in a newsletter that he might be appearing on your show.
+'Cause I read in a newsletter that he might be appearing on your show.
 
 [03:19:00] Art Bell:  
 Yeah. I did a sort of a pre-interview with him, and I'm thinking about it.

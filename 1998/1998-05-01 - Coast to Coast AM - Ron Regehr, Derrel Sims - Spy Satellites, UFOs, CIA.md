@@ -1210,7 +1210,7 @@ Good,
 That's a mainstream scientist. Say we don't know it all. We'll never know it all, but we can always know more. Now, listen, I'm not trying to criticize you. I hope you're not.
 
 [00:55:59] Art Bell:  
-I'm not. I'm telling you that, you know, first of all, I welcome your suggestions. But the fact of the matter is, this program is going to continue to do what it has done, and that is to do all kinds of different things, including the people that you like, the hardcore scientists, and the fringy people. Cause I like them.
+I'm not. I'm telling you that, you know, first of all, I welcome your suggestions. But the fact of the matter is, this program is going to continue to do what it has done, and that is to do all kinds of different things, including the people that you like, the hardcore scientists, and the fringy people. 'Cause I like them.
 
 [00:56:21] Caller 14:  
 You've made a success, so obviously you're doing something right. I'm just saying that. Yeah,

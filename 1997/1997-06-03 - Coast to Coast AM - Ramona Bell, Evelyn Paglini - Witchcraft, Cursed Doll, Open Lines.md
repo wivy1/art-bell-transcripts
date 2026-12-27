@@ -3548,7 +3548,7 @@ The incident, the thing that I'm referring to, is not specifically the case that
 Absolutely, first layer of defense.
 
 [03:10:30] Art Bell:  
-Cause I looked at her and I went, huh?
+'Cause I looked at her and I went, huh?
 
 [03:10:35] Evelyn Paglini:  
 No, that is the first layer of defense. It's fortunately if an individual that designed the doll was not a very heavily practitioner, then that would have taken care of it. If this person was of great power, then that first layer of defense would have been dissolved immediately, and the curse would not have been taken off of that doll. You need more.

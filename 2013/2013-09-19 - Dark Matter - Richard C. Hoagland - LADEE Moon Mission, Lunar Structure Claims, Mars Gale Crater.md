@@ -693,7 +693,7 @@ Sure, I can see how that would work. Yeah. All right, all right, Richard, hold o
 Okay.
 
 [00:41:09] Art Bell:  
-Dome on the moon. Maybe that's what I'm saying here. Maybe, and if it is a dome on the moon, then as Richard pointed out, there's only one of three possibilities, and all of them are pretty cool, right? Twas us. Twas aliens. I kind of like. I kind of like the. It was us. We'll be right back.
+Dome on the moon. Maybe that's what I'm saying here. Maybe, and if it is a dome on the moon, then as Richard pointed out, there's only one of three possibilities, and all of them are pretty cool, right? 'Twas us. 'Twas aliens. I kind of like. I kind of like the. It was us. We'll be right back.
 
 [00:42:53] Art Bell:  
 Oh, you caught me!

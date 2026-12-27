@@ -834,7 +834,7 @@ Oh, for the chupacabra?
 Yeah, looking for the chupacabra.
 
 [00:59:31] Caller 15:  
-Cause you had a caller a couple weeks ago, and she suggested, why don't they take DNA testing on it?
+'Cause you had a caller a couple weeks ago, and she suggested, why don't they take DNA testing on it?
 
 [00:59:37] Art Bell:  
 Yes, indeed.

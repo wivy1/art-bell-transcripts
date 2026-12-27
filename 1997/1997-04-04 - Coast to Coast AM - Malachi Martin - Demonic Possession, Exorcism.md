@@ -2684,7 +2684,7 @@ All right, Father, stay right there. We'll be right back to you from the high de
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [03:08:10] Art Bell:  
-Ah, tis indeed. Good morning, everybody. Listen, the VTEC 900 NDL telephone is. I will ask this, Father. Are you there?
+Ah, 'tis indeed. Good morning, everybody. Listen, the VTEC 900 NDL telephone is. I will ask this, Father. Are you there?
 
 [03:08:20] Malachi Martin:  
 Yes, of course, I am.
