@@ -3949,10 +3949,16 @@ Right.
 And then we got very good, and we had stunning data, and we got late data live. Even the Russians were able to give data. And now suddenly nobody can do anything straight.
 
 [03:04:33] Art Bell:  
-It is. It is
+It is. It is -
 
 [03:04:34] Richard C. Hoagland:  
-Obviously. I think that's not what's going on. I think that there's major political tampering and there is desperation, because it's almost like we're in quarantine. It almost as if the fix is in at so many levels, and no matter what nation. Remember, I said earlier this evening that as I began to inquire about the Japanese car company, Honda, that sent a mission to the moon,
+Now, obviously, I think that's not -
+
+[03:04:36] Art Bell:  
+Yeah.
+
+[03:04:36] Richard C. Hoagland:  
+what's going on. I think that there's major political tampering and there is desperation, because it's almost like we're in quarantine. It almost as if the fix is in at so many levels, and no matter what nation. Remember, I said earlier this evening that as I began to inquire about the Japanese car company, Honda, that sent a mission to the moon,
 
 [03:04:55] Art Bell:  
 Right?

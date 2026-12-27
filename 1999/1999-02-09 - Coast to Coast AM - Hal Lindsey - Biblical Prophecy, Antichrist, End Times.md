@@ -92,7 +92,13 @@ All right. Thank you.
 Thank you.
 
 [00:25:07] Art Bell:  
-All right. See you later. Yes. Very interesting. First-time caller line. You are upon the air. Good morning. Hi, all. Hello.
+All right. See you later. Yes. Very interesting. First-time caller line. You are upon the air. Good morning.
+
+[00:25:13] Caller 2:  
+Hi, Art.
+
+[00:25:14] Art Bell:  
+Hello.
 
 [00:25:14] Caller 2:  
 I can't believe I got through.
@@ -101,7 +107,7 @@ I can't believe I got through.
 A lot of people say that.
 
 [00:25:18] Caller 2:  
-You were talking about a lot of your friends these days.
+You were talking about a lot of your friends being sick.
 
 [00:25:20] Art Bell:  
 No, no, almost all of them, actually.
@@ -125,10 +131,16 @@ Yes, I have been trying to get through to you to get his last name.
 Are you referring, perchance, to the gentleman who talks about contrails?
 
 [00:25:41] Caller 2:  
-No, this doctor was doing research on. He spoke about all the illnesses out in California and around the nation last year. The viruses
+No, this -
+
+[00:25:42] Art Bell:  
+Mm-hmm.
+
+[00:25:42] Caller 2:  
+This doctor was doing research on - He spoke about all the illnesses out in California and around the nation last year. The viruses and the -
 
 [00:25:52] Art Bell:  
-and the. Yeah, I'm sorry. I'm not. I'm not immediately aware who you're talking about. I thought it was. I thought it was William Thomas.
+Yeah, I'm sorry. I'm not. I'm not immediately aware who you're talking about. I thought it was. I thought it was William Thomas.
 
 [00:25:58] Caller 2:  
 No, this was Robert A. Something.
