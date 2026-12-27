@@ -670,7 +670,7 @@ Absolutely.
 Did you promise your soul in return for this seduction?
 
 [01:02:55] Caller 11 (Wade):  
-No, no. It was just one thing that just one thing led to another, and and I have witnesses, and it's just.
+No, no. It was just one thing that just one thing led to another, and I have witnesses, and it's just.
 
 [01:03:07] Art Bell:  
 Well, you're saying a lot of things without saying anything. I want you to tell me what happened.

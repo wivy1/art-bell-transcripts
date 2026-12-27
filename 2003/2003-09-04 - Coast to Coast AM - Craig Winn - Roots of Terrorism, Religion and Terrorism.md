@@ -767,7 +767,7 @@ Not necessarily. If they knew them and applied them,
 Yes.
 
 [01:18:56] Craig Winn:  
-One hundred. It would be. It is impossible by Allah's definition in the Quran to be a good Muslim and and not be a terrorist. It is impossible by Allah's definition in the Quran to be a good Muslim and not be a terrorist.
+One hundred. It would be. It is impossible by Allah's definition in the Quran to be a good Muslim and not be a terrorist. It is impossible by Allah's definition in the Quran to be a good Muslim and not be a terrorist.
 
 [01:19:10] Art Bell:  
 Perhaps you should give me a couple of quotes that you feel justify that position.

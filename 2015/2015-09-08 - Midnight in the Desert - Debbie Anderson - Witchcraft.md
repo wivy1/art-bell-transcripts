@@ -1582,7 +1582,7 @@ I think actually the ethics in lawyering are very strict, also because we are ul
 It does
 
 [01:40:25] Debbie Anderson:  
-Wiccan ethics and and legal ethics.
+Wiccan ethics and legal ethics.
 
 [01:40:28] Art Bell:  
 Yes, but, but, but, as an attorney, you might still go ahead and represent somebody that you're pretty well aware is guilty as sin.

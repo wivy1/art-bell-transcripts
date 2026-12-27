@@ -1333,7 +1333,7 @@ I bet.
 And I'm about 25 miles from the blue room at the Air Force Base there.
 
 [01:11:49] Art Bell:  
-Well, why not grasp the moment, sir, and and go take a look?
+Well, why not grasp the moment, sir, and go take a look?
 
 [01:11:54] Caller 19 (Roger):  
 I think they're holding some of my relatives hostage in there.

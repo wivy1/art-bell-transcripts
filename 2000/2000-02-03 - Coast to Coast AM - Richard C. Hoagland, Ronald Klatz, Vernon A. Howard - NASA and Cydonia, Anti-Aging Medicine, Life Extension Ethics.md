@@ -1168,7 +1168,7 @@ We're charging nothing.
 You're charging nothing.
 
 [01:43:54] Ronald Klatz:  
-No, it's you, Art, and and for your people, the price is right. The price is zero.
+No, it's you, Art, and for your people, the price is right. The price is zero.
 
 [01:43:59] Art Bell:  
 Yeah, the price is right.
