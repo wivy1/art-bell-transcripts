@@ -2403,10 +2403,34 @@ Now I measured the inside of the LM, the crew compartment, which Kluger said was
 Well, if all you're saying is correct, then we're dealing with a bunch of idiots.
 
 [02:43:55] James Collier:  
-We're dealing with a bunch of idiots who have gotten away with this, and that's why I want people to get this tape, and I want them to go to the newspaper editors.
+We're dealing with a bunch of idiots who have-
 
-[02:44:03] Richard C. Hoagland:  
-What? The question I want to ask is as follows: If this is all true, if what you said is all true, right? Then obviously somebody really screwed up big time,
+[02:43:57] Richard C. Hoagland:  
+Okay.
+
+[02:43:58] James Collier:  
+Gotten away with this,
+
+[02:43:59] Richard C. Hoagland:  
+Okay.
+
+[02:43:59] James Collier:  
+And that's why I want people to get this tape, and I want them to go to the newspaper editors.
+
+[02:44:02] Richard C. Hoagland:  
+The question I want to ask you is-
+
+[02:44:04] James Collier:  
+What?
+
+[02:44:04] Richard C. Hoagland:  
+The question I want to ask is as follows: If this is all true, if what you said is all true,
+
+[02:44:10] James Collier:  
+Right.
+
+[02:44:10] Richard C. Hoagland:  
+Then obviously somebody really screwed up big time,
 
 [02:44:13] James Collier:  
 Big time.
@@ -2415,13 +2439,13 @@ Big time.
 Because why didn't they make it big enough so it would all be plausible?
 
 [02:44:17] James Collier:  
-That's exactly what Jerry Kluger said. He said, "In quote, he says, and I have it on video.
+That's exactly what Jerry Kluger said. He said, in quote, he says, and I have it on video.
 
 [02:44:21] Richard C. Hoagland:  
-Maybe it's because
+Maybe it's because you're-
 
 [02:44:22] James Collier:  
-I video take Kluger's words, Richard. It says a little oversight at Grumman. He called it.
+I videotape Kluger's words, Richard. It says, "A little oversight at Grumman," he called it.
 
 [02:44:30] Richard C. Hoagland:  
 Well, I happen to know a gentleman who has 3,000 hours as a test lunar module pilot at Grumman. His name is Ken Johnston.
@@ -2430,13 +2454,25 @@ Well, I happen to know a gentleman who has 3,000 hours as a test lunar module pi
 He never flew it on Earth. The LM never flew on Earth.
 
 [02:44:39] Richard C. Hoagland:  
-And I have photographs of him in the simulations, in a spacesuit, in a pressure suit.
+And I have photographs of him in the simulations,
+
+[02:44:42] James Collier:  
+Simulations, yeah.
+
+[02:44:42] Richard C. Hoagland:  
+In a spacesuit, in a pressure suit.
 
 [02:44:45] James Collier:  
-All right. The LM never flew on Earth. Never. What they have to tell the astronauts, Richard, is look, two things. They had to go to their wives and say, look, we're going to be guinea pigs. One, we're going to go through the Van Allen radiation belt, and if we don't die, all right.
+All right. The LM never flew on Earth. Never. What they have to tell the astronauts, Richard, is look, two things. They had to go to their wives and say, look, we're going to be guinea pigs. One, we're going to go through the Van Allen radiation belt, and if we don't die,
+
+[02:44:59] Richard C. Hoagland:  
+Wait, you're changing subjects.
+
+[02:45:00] James Collier:  
+Or get fried-
 
 [02:45:00] Art Bell:  
-Yeah, you are. Hold it, gentlemen, gentlemen, gentlemen. Hold it a second. We're at the top of the hour again, Richard. I just want to ask you one more time, seriously now. A straight out on answer to the question: Could we? You're the one who would know. Could we have faked it, Richard?
+All right. Yeah, you are. Hold it, hold it, gentlemen, gentlemen, gentlemen. Hold it a second. We're at the top of the hour again, Richard. I just want to ask you one more time, seriously now. A straight out on answer to the question: Could we? You're the one who would know. Could we have faked it, Richard?
 
 [02:45:19] Richard C. Hoagland:  
 And the answer is no, because the zero gravity would get you every time. There's too much footage of zero gravity in ways that optically, not even Hollywood. I mean, I've you and I've seen Marooned. Remember Marooned?
@@ -2982,28 +3018,64 @@ I have no idea whether it was Hasselblad pictures.
 Who took the metric camera photos? Who took the pan photos?
 
 [03:20:01] James Collier:  
-I'm telling you that. Well, I don't know. Maybe it was taken just robotically.
+I'm telling you that-
+
+[03:20:04] Richard C. Hoagland:  
+The lunar orbiter sequence?
+
+[03:20:04] James Collier:  
+Well, I don't know. Maybe it was taken just robotically.
 
 [03:20:09] Richard C. Hoagland:  
-No, you know, by technology, stand out there without mention. As you have investigated thoroughly, the problem the blivet, the rover in the lunar module. Right. I have investigated very thoroughly with lots of experts, many of whom have appeared on this show. The problem of the photography of the moon, how it was transmitted back, the lunar orbiter unmanned robotic television camera, facsimile kind of technology versus the Apollo, literally brought back by astronauts, taken in situ. All of that. So I know the sequence of how these photos were taken, as well as anyone can.
+No, because technology-
+
+[03:20:09] James Collier:  
+You know, by things that were sent out there without men in them.
+
+[03:20:11] Richard C. Hoagland:  
+As you have investigated thoroughly, the problem the blivet, the rover in the lunar module.
+
+[03:20:18] James Collier:  
+Right.
+
+[03:20:19] Richard C. Hoagland:  
+I have investigated very thoroughly with lots of experts, many of whom have appeared on this show. The problem of the photography of the moon, how it was transmitted back, the lunar orbiter unmanned robotic television camera, facsimile kind of technology versus the Apollo, literally brought back by astronauts, taken in situ. All of that. So I know the sequence of how these photos were taken, as well as anyone can.
 
 [03:20:47] James Collier:  
-I know,
+I know, but-
 
 [03:20:47] Richard C. Hoagland:  
-But and I know there had to be a man behind the damn camera taking the pictures we've been looking at.
+And I know there had to be a man behind the damn camera taking the pictures we've been looking at.
 
 [03:20:52] James Collier:  
-Richard, the one thing we got to do.
+Richard, the one thing we got to do is-
 
 [03:20:53] Richard C. Hoagland:  
 So how does man get there?
 
 [03:20:55] James Collier:  
-None of us have seen. I mean, some people have seen your stuff, and whatever the stuff is, it isn't out into public consumption. What I'm saying about what I've got, and Was It Only a Paper Moon video? Is demonstrable stuff. The LM doesn't fit. The rover, the LM doesn't fly. The rover doesn't fit. They can't go beyond the Van Allen belt. They never threw anything up in the air to show anti-gravity. That gravity was one sixth. They never videotaped the moon, the Earth from the moon. James, all of those things are easily, you know, you got to give those answers. And if I can get those answers,
+None of us have seen. I mean, some people have seen your stuff, and whatever the stuff is, it isn't out into public consumption. What I'm saying about what I've got on Was It Only a Paper Moon? video is demonstrable stuff. The LM doesn't fit. The rover, the LM doesn't fly. The rover doesn't fit. They can't go beyond the Van Allen belt. They never threw anything up in the air to show anti-gravity. That gravity was one sixth. They never videotaped the moon, the Earth from the moon.
+
+[03:21:23] Art Bell:  
+James.
+
+[03:21:23] James Collier:  
+All of those things are easily, you know, you got to give those answers. And if I can get those answers-
+
+[03:21:28] Art Bell:  
+James. James.
+
+[03:21:29] James Collier:  
+Yes.
 
 [03:21:30] Art Bell:  
-James, yes, here's what I think we ought to do since we're coming toward the end of the time. Right. You have presented certain very interesting questions, and maybe one of them is a stopper. What I would suggest to you is to send what evidence you have to Richard C. Hoagland.
+Here's what I think we ought to do since we're coming toward the end of the time.
+
+[03:21:34] James Collier:  
+Right.
+
+[03:21:35] Art Bell:  
+You have presented certain very interesting questions, and maybe one of them is a stopper. What I would suggest to you is to send what evidence you have to Richard C. Hoagland.
 
 [03:21:46] James Collier:  
 Yes.
@@ -3011,17 +3083,23 @@ Yes.
 [03:21:47] Art Bell:  
 In the form of your tape, let him examine it.
 
-[03:21:49] Richard C. Hoagland:  
+[03:21:49] James Collier:  
 Right.
 
 [03:21:49] Art Bell:  
 To you, I suggest that you go up onto the web and look at the photographs he's got up there.
 
-[03:21:54] Richard C. Hoagland:  
+[03:21:54] James Collier:  
 Right.
 
 [03:21:55] Art Bell:  
-And then, when you both have reconciled and are prepared to argue what you've both seen, right? Then we get back together again.
+And then, when you both have reconciled and are prepared to argue what you've both seen,
+
+[03:22:00] James Collier:  
+Right.
+
+[03:22:01] Art Bell:  
+Then we get back together again.
 
 [03:22:02] James Collier:  
 Right. And what I'd like is Richard and I both to force this into Congress. Either way, both of our material.
@@ -3033,19 +3111,31 @@ Well, until you come to some sort of consensus, you can't force squat because yo
 No, I don't want to tear Richard any more apart because the possibility that what he's got is valid.
 
 [03:22:20] Art Bell:  
-Well,
+Well, that's my point.
 
 [03:22:21] James Collier:  
-That's my point. I'm not saying that.
+I'm not saying that it's not valid.
 
 [03:22:22] Art Bell:  
-In other words, you have presented some things that are probably deserving of examination. Richard can that.
+In other words, in other words, you have presented some things that are probably deserving of examination. Richard-
+
+[03:22:29] James Collier:  
+Correct.
+
+[03:22:29] Art Bell:  
+Richard can do that.
 
 [03:22:30] James Collier:  
 Yes.
 
 [03:22:31] Art Bell:  
-I ask you to examine what Richard has given, and then the two of you get together and find you either have a consensus or you don't, and we can get back together and settle it.
+I ask you to examine what Richard has given,
+
+[03:22:34] James Collier:  
+Yeah.
+
+[03:22:34] Art Bell:  
+And then the two of you get together and find you either have a consensus or you don't, and we can get back together and settle it.
 
 [03:22:42] James Collier:  
 Well, real good. We're going to talk. I'll call him tomorrow. You going to be home tomorrow, Richard?
@@ -3054,7 +3144,13 @@ Well, real good. We're going to talk. I'll call him tomorrow. You going to be ho
 Yes, I'm working on the September 11th event.
 
 [03:22:49] James Collier:  
-All right, I'll find your event. Then we'll talk because we've got to find a consensus because the common enemy is NASA.
+All right.
+
+[03:22:49] Richard C. Hoagland:  
+Pathfinder event.
+
+[03:22:50] James Collier:  
+Then we'll talk because we've got to find a consensus because the common enemy is NASA.
 
 [03:22:55] Richard C. Hoagland:  
 Let me. Well, I don't even want to say NASA is the enemy. NASA is not the enemy. There are a handful of people who have been directing this vast agency using American taxpayer money who have not been forthcoming with the American people. There's a lot of other people in NASA who went to bed and got up every morning and went to work without overtime, without overtime pay, because they had a dream, and those people, if they have been snookered in either way, deserve to know the truth as well as the people who paid for it, which is all the rest of us.
