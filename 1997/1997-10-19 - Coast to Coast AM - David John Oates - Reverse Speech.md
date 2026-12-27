@@ -563,10 +563,10 @@ So and we'll look at that after, unless you want to play them right now.
 Oh no, I thought that's what you were setting up to do.
 
 [00:19:20] David John Oates:  
-Oh okay, yeah, I can set that up. Let's. I was. I had a thing. I had a trend. I was going to go to here, but no, we can set that one up right now, and so I will do that while I'm.
+Oh okay, yeah, I can set that up. Let's- I was- I had a thing. I had a trend I was going to go to here, but no, we can set that one up right now, and so I will do that while I'm talking.
 
 [00:19:33] Art Bell:  
-Let's do that one. You've got me interested. You did the whole setup, so I might as well go and hear it.
+Let's do that one. You've got me interested. You did the whole setup, so I might as well go ahead and hear it.
 
 [00:19:37] David John Oates:  
 We will go and do exactly that. And while I'm setting this up, I mentioned my house fire recently that we had six months ago. Strange Universe has just finished doing an intensive investigation into the whole house fire, and they will be airing a special on that tomorrow night on Strange Universe.
@@ -575,7 +575,7 @@ We will go and do exactly that. And while I'm setting this up, I mentioned my ho
 Oh, no kidding!
 
 [00:19:57] David John Oates:  
-Yeah, it's a seven-minute story. It's one of the longest stories they have ever done, and they interviewed private and private investigators and fire officials. And
+Yeah, it's a seven-minute story. It's one of the longest stories they have ever done, and they interviewed private investigators and fire officials, and-
 
 [00:20:10] Art Bell:  
 So, in other words, we'll get to see the whole story tomorrow night.
@@ -641,10 +641,16 @@ You hear that?
 We all, yeah, we all use Nazi love.
 
 [00:21:36] David John Oates:  
-Nazi love. And he's talking forwards about the protection and the force that supposedly takes place in this Area 51. So I think he's getting into that whole thought pattern, and is there's a conspiratorial type tone to his voice and the whole way he's speaking. And I can certainly see how he would have gotten your back up. That there's this man an enemy, and we all use Nazi love are two very direct attacking reversals. And then your whole tone, then the interview shifted fairly dramatically. And let me play you the next reversal on you. With this is right at the very end, and I've got several reversals on you this time. You asked me last time too.
+Nazi love. And he's talking forwards about the protection and the force that supposedly takes place in this Area 51. So I think he's getting into that whole thought pattern, and there's a conspiratorial type tone to his voice and the whole way he's speaking. And I can certainly see how he would have gotten your back up. That "Is this man an enemy?" and "We all use Nazi love" are two very direct attacking reversals. And then your whole tone in the interview shifted fairly, fairly dramatically. And let me play you the next reversal on you. With- this is right at the very end, and I've got several reversals on you this time.
+
+[00:22:26] Art Bell:  
+Good!
+
+[00:22:26] David John Oates:  
+You asked me last time to-
 
 [00:22:27] Art Bell:  
-I did. I said, yeah. Go ahead and reverse me.
+I did. I said, "Yeah, go ahead and reverse me."
 
 [00:22:29] David John Oates:  
 Okay.
@@ -695,7 +701,7 @@ There we go.
 Ha ha ha ha. At least I'm congruent.
 
 [00:23:01] David John Oates:  
-You were very congruent in this particular case, and in point of fact, most of your reversals were quite congruent. A couple of I have a couple of questions over some of them, which when we play them, perhaps you can help me solve some of my-
+You were very congruent in this particular case, and in point of fact, most of your reversals were quite congruent. A couple of I have a couple of questions over some of them, which when we play them, perhaps you can help me solve some of my mystery around these.
 
 [00:23:16] Art Bell:  
 I'd just love to if it's me.
@@ -794,7 +800,7 @@ Yes, sir.
 How do you discern between a literal reversal and a metaphoric reversal?
 
 [00:25:49] David John Oates:  
-It's by the terminology that the reversal uses, and also by the tonality of the reversals. A metaphoric reversals will have an extremely sing, well, reversals have a sing-song, ethereal tone to it anyway, but the metaphors have this very distinct ethereal tone, and it uses archetypal symbols and mythology, a wolf goddess, Lancelot, Garden of Eden, but ultimately there is still the whole research around what is literal and what is metaphoric is still being researched. Also, they tend to occur in clusters. By clusters, I mean metaphors will run in three or four metaphoric statements all in a row, or literal verses will also run in a cluster. You'll get three or four of them bunched together.
+It's by the terminology that the reversal uses, and also by the tonality of the reversals. Metaphoric reversals will have an extremely sing- well, reversals have a sing-song, etheric tone to it anyway, but the metaphors have this very distinct etheric tone, and it uses archetypal symbols and mythology: wolf, goddess, Lancelot, Garden of Eden, but ultimately there is still the whole research around what is literal and what is metaphoric is still being researched. Also, they tend to occur in clusters. By clusters, I mean metaphors will run in three or four metaphoric statements all in a row, or literal reversals will also run in a cluster. You'll get three or four of them bunched together.
 
 [00:26:45] Art Bell:  
 Typically, I suppose there is no absolute, but typically, how much of or how many of the reversals, percentage wise, turn out to be metaphoric versus literal?
@@ -1012,7 +1018,7 @@ Sorry?
 I've got to stop doing that.
 
 [00:34:51] David John Oates:  
-Exceptionally clear of that.
+Exceptionally clear reversal.
 
 [00:34:52] Art Bell:  
 Yeah, exceptionally.
@@ -1030,7 +1036,7 @@ Denied faith deserves denied.
 Very clear.
 
 [00:34:59] David John Oates:  
-Yeah, and this is generally his entire trend. The reversals. A lot of his reversals were not clear enough for public air play. They're very low veracity, but his all his reversals were generally full of death and anger, wanting to kill. I want to play that one once more. Then I'm going to play your reversal that occurred pretty well not long after this one.
+Yeah, and this is generally his entire trend. A lot of his reversals were not clear enough for public airplay. They're very low validity, but all his reversals were generally full of death and anger, wanting to kill. I want to play that one once more. Then I'm going to play your reversal that occurred pretty well not long after this one.
 
 [00:35:22] Art Bell:  
 All right.
@@ -1258,7 +1264,7 @@ Very clear.
 Oh, very clear. It broke, mommy.
 
 [00:44:45] David John Oates:  
-Yeah, and let's whip through a couple of other ones. And well, here's one I don't think I played on your program. One of the things I'm finding is that children are speaking in reverse from as early as four months of age, and this is one such example. It's a single word, which is usually you know they're pronouncing single words first and then gradually expand out to two or three words. And we run as reverse, and right at the end you hear this very clear "hello, hello."
+Yeah, and let's whip through a couple of other ones. And well, here's one I don't think I played on your program. One of the things I'm finding is that children are speaking in reverse from as early as four months of age, and this is one such example. It's a single word, which is usually you know they're pronouncing single words first and then gradually expand out to two or three words. And we'll run that in reverse, and right at the end you hear this very clear "hello, hello."
 
 [00:45:23] Unknown Speaker 5 (recording):  
 Hello.
@@ -1542,10 +1548,22 @@ Oh, sure. Yeah, absolutely right. And you know, the fact that he mentions money 
 All right.
 
 [00:55:11] David John Oates:  
-And you are next up on the left, and you're talking about how Las Vegas has changed, and now it's run by gangs.
+And you are next up on the list, and you're talking about how Las Vegas has changed, and now it's run by gangs.
 
-[00:55:20] Art Bell (recording):  
-Well, not, but things changed. You know, we Las Vegas became a sort of a combination gambling, gaming town, Disneyland. Politics changed, sheriffs changed, things changed. Now there's gangs.
+[00:55:20] Art Bell:  
+That's- well, not now-
+
+[00:55:21] Art Bell (recording):  
+But things changed.
+
+[00:55:22] Art Bell:  
+Oh. Oh.
+
+[00:55:22] David John Oates:  
+Sorry?
+
+[00:55:23] Art Bell (recording):  
+You know, we- Las Vegas became a sort of a combination gambling, gaming town, Disneyland, and politics changed, sheriffs changed, things changed. Now there's gangs.
 
 [00:55:36] David John Oates:  
 Now there's gangs.
@@ -1602,19 +1620,37 @@ You're making ill maidens share the muck.
 What's it like hearing your own reversals, Art?
 
 [00:56:51] Art Bell:  
-Bizarre, bizarre, and I'm interested in your catch. Have you caught me in what would seem to be an incongruity?
+Bizarre.
+
+[00:56:52] David John Oates:  
+Bizarre.
+
+[00:56:53] Art Bell:  
+Bizarre, and I'm interested in your catch. Have you caught me in what would seem to be an incongruity?
 
 [00:57:03] David John Oates:  
-No, I really haven't, and I was looking for it, but no, pretty much what you see from you is what you get. I'm just going through the transcript of the verse once I have to play, and I no, I really didn't. A lot of sometimes you're just commenting on off on just the controls and what you're thinking and getting the program going, and I really didn't. At least not this time, but maybe next show I will.
+No, I really haven't, and I was looking for it, but no, pretty much what you see from you is what you get. I'm just going through the transcript of reversals I have to play, and I- no, I really didn't. A lot of- sometimes you're just commenting on, off, on just the controls,
+
+[00:57:23] Art Bell:  
+Mm-hmm.
+
+[00:57:23] David John Oates:  
+and what you're thinking and getting the program going, and I really didn't. At least not this time, but maybe next show I will.
 
 [00:57:31] Art Bell:  
-I know the audience sitting out there probably going, "Oh come on, there's got to be." He's just being nice to Art. There's got to be. I want you to go and look for incongruities next time. All right.
+I know the audience sitting out there probably going, "Oh, come on, there's got to be. He's just being nice to Art. There's got to be." I want you to go and look for incongruities next time, all right?
 
 [00:57:43] David John Oates:  
-You want me to specifically look for?
+You want me to specifically look for them?
 
 [00:57:45] Art Bell:  
-That's right. That's right.
+That's right.
+
+[00:57:45] David John Oates:  
+Okay.
+
+[00:57:45] Art Bell:  
+That's right.
 
 [00:57:46] David John Oates:  
 Well, you know, you've got to lead people into this slowly. I don't want a repeat of my lawsuit I had with my client who stormed out of my office.
