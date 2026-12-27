@@ -2044,22 +2044,22 @@ Well, I can assure you that after we're hit by something large, the survivors wo
 Yeah, but don't we have foresight? Have we lost that? You know, we're supposedly intelligent beings, and we know this now.
 
 [02:36:43] Art Bell:  
-Controversial in itself.
+Well, controversial in itself.
 
 [02:36:44] James McCanney:  
-Yeah,
+Yeah, but-
 
 [02:36:45] Art Bell:  
-But yes. After the hit, then we'd appropriate quite a bit of money for it. Realized that it was an important thing.
+Yes. After the hit, then we'd appropriate quite a bit of money for it. Realized that it was an important thing.
 
 [02:36:52] James McCanney:  
-Everybody'd we'd have a 100% vote in Congress on that.
+Everybody'd we'd have a 100% vote in Congress on that day.
 
 [02:36:55] Art Bell:  
-Oh, absolutely. What was left of them? Yes. First-time caller line. You're on the air with Professor McCanney. Hi.
+Oh, well, abso- what was left of them, yes. First-time caller line. You're on the air with Professor McCanney. Hi.
 
 [02:37:01] Caller 5 (Derek):  
-Good morning, gentlemen. How are you?
+Hi, good morning, gentlemen. How are you?
 
 [02:37:03] Art Bell:  
 Okay, where are you?

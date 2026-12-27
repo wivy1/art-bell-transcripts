@@ -1512,7 +1512,13 @@ In other words, Holly's saying that the chlorinated water will has a better shel
 Right. I'm glad. I'm glad I found that out.
 
 [02:17:25] Holly Deyo:  
-It doesn't cost you anything. Right. Take a two-liter pop bottle.
+It doesn't cost you anything.
+
+[02:17:28] Caller 2 (Jessica):  
+Right.
+
+[02:17:28] Holly Deyo:  
+Take a two-liter pop bottle.
 
 [02:17:29] Caller 2 (Jessica):  
 I've already done all that.
@@ -1539,10 +1545,19 @@ Okay.
 Those milk jugs are not going to last beyond six months. They will degrade.
 
 [02:17:59] Caller 2 (Jessica):  
-Oh, I see. Water everywhere. I see. Just use the two-liter bottle with the tap water.
+Oh, I see.
+
+[02:18:00] Holly Deyo:  
+Water everywhere.
+
+[02:18:01] Caller 2 (Jessica):  
+I see. Just use the two-liter bottle with the tap water.
 
 [02:18:05] Holly Deyo:  
-Yeah. Okay. All right.
+Yeah.
+
+[02:18:06] Caller 2 (Jessica):  
+Okay. All right.
 
 [02:18:08] Stan Deyo:  
 Is it a glass jug? Is it a glass jug?
@@ -1550,11 +1565,14 @@ Is it a glass jug? Is it a glass jug?
 [02:18:10] Caller 2 (Jessica):  
 No, no, no. Plastic.
 
+[02:18:12] Stan Deyo:  
+Oh, plastic.
+
 [02:18:12] Holly Deyo:  
 Yeah. Those don't last.
 
-[02:18:15] Caller 2 (Jessica):  
-That, that. Then he was right. He was absolutely right. Okay. One last question. I think, Art, you might have to clarify this for me. I think it was last night. The minister Stan, somebody came on.
+[02:18:14] Caller 2 (Jessica):  
+Yeah. That, that. Then he was right. He was absolutely right. Okay. One last question. I think, Art, you might have to clarify this for me. I think it was last night. The minister Stan, somebody came on.
 
 [02:18:27] Art Bell:  
 Yes.

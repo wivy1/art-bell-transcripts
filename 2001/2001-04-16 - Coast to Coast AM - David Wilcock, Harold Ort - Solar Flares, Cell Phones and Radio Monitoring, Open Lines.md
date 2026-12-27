@@ -3566,7 +3566,19 @@ Well, I appreciate it. You have a good day.
 Yeah, take care. That's cool. What would you do if you were going down the road, you know, a deserted road, a right-hand turn that you hadn't meant to take, and as you passed other automobiles, things and scenery began to change a little bit. The cars began to get older and older. I'm sure you would notice the occupants would be staring back at you because they would have never seen a car like you were driving, right? Older and older, and finally, you pass somebody in a horse and buggy. What would you have done? Wildcard line, you're on the air. Hello.
 
 [03:19:39] Caller 19:  
-Hello what? Hello. I owe you a phone call. I called you in February 1996, and I gave you what I called a possible psychic prediction that Bush would become president of the United States.
+Hello, Art?
+
+[03:19:41] Art Bell:  
+Hello.
+
+[03:19:42] Caller 19:  
+I owe you a phone call.
+
+[03:19:44] Art Bell:  
+You-
+
+[03:19:44] Caller 19:  
+I called you in February 1996, and I gave you what I called a possible psychic prediction that Bush would become president of the United States.
 
 [03:19:53] Art Bell:  
 Oh, so you're not you don't owe me a call. You're calling to collect on a prediction.

@@ -1228,7 +1228,7 @@ I understand. Do you think something would have occurred to you? Do you physical
 Yeah, I do because it was so real and it was emanating energy. I could almost feel that. Excuse me, but I didn't really feel real threatened. I knew it was interdimensional.
 
 [01:20:49] Art Bell:  
-Well, that's because you were frozen with fear. That really happens, and I'm sure that aids a lot of abductions and all the rest of it. You are flat, frozen with fear, you can't.
+Well, that's because you were frozen with fear. That really happens, and I'm sure that aids a lot of abductions and all the rest of it. You are flat, frozen with fear. You can't move.
 
 [01:21:00] Caller 12:  
 I was, uh huh. I really was, but it's absolutely true, and I've never heard a baboon story before.
@@ -1240,7 +1240,13 @@ Nor have I.
 I don't understand it at all,
 
 [01:21:10] Art Bell:  
-Excepting those strange creatures that they appear to be seeing near the Florida Everglades and in parts of Florida, even some outside the Everglades. Okay. They're sort of a kind of an almost Bigfoot type creature, but not silvery the way you just talked about.
+Excepting those strange creatures that they appear to be seeing near the Florida Everglades and in parts of Florida, even some outside the Everglades.
+
+[01:21:22] Caller 12:  
+Okay.
+
+[01:21:22] Art Bell:  
+They're sort of a kind of an almost Bigfoot type creature, but not, not silvery the way you just talked about.
 
 [01:21:30] Caller 12:  
 Yeah, this was exactly when I thought back, I realized it looked exactly like a silver baboon. Now this is interesting. I started researching baboons then because I thought it must have been symbolic or something.
