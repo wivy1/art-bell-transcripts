@@ -407,7 +407,19 @@ Well, you need to fine tune that a little.
 Okay. Well, I love your program.
 
 [00:33:40] Art Bell:  
-So do I. I love doing it. Thank you very much. Okay. Bye bye. Take care. Yeah, it's fun to do. Wildcard line, you're on the air. Hello. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hello.
+So do I.
+
+[00:33:42] Caller 7:  
+You know-
+
+[00:33:42] Art Bell:  
+I love doing it. Thank you very much.
+
+[00:33:44] Caller 7:  
+Okay. Bye-bye.
+
+[00:33:44] Art Bell:  
+Take care. Yeah, it's fun to do. Wildcard line, you're on the air. Hello. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hello.
 
 [00:33:56] Caller 8:  
 Hey there, Art.
@@ -416,16 +428,22 @@ Hey there, Art.
 Hey.
 
 [00:33:58] Caller 8:  
-When you're doing your telekinesis, do you believe in the back of your mind that you can move that object, or do you think that?
+When you're doing your telekinesis, do you believe in the back of your mind that you can move that object, or do you think that you're doubting?
 
 [00:34:03] Art Bell:  
-Oh, listen, sir. I'm telling you with every atom of my being, I have sat and concentrated on just creating the tiniest bit of force that would knock it over. And I, no.
+Oh, listen, sir. I'm telling you with every, every atom of my being, I have sat and concentrated on just creating the tiniest bit of force that would knock it over. And I, no.
 
 [00:34:16] Caller 8:  
-I'm not questioning whether you've tried. I'm questioning whether in the back of your mind you believe that. Oh, I'm trying really hard, but I don't believe that I can do it.
+I'm not questioning whether you've tried. I'm questioning whether in the back of your mind you believe that, "Oh, I'm trying really hard, but I don't believe that I can do it," or-
 
 [00:34:23] Art Bell:  
-Or you want the honest answer? Yeah. Probably in the back of my mind, I don't think I can do it.
+You want the honest answer?
+
+[00:34:24] Caller 8:  
+Yeah.
+
+[00:34:25] Art Bell:  
+Probably. Probably in the back of my mind, I don't think I can do it. And-
 
 [00:34:30] Caller 8:  
 See, that's what I'm thinking is a problem. I think it's a difference between you and your caller.

@@ -742,25 +742,37 @@ Exactly. Yes. Exactly that. Yeah. Yeah. And simple examples that put point in th
 But with the using machines of this sort in applications regarding arsenals, nuclear weapons, all the rest of it, if a machine began to show a great deal of self-interest, it would very quickly become an antagonistic situation, a worrisome situation for humans. And gosh, there was a movie I'm remembering where a machine finally decided that humans had become too big a threat to it.
 
 [01:01:15] Kevin Warwick:  
-Oh yeah,
+Oh yeah. Yeah, yeah.
 
 [01:01:16] Art Bell:  
 And it began to act truly in its own self-interest, using our own weapons against us.
 
 [01:01:22] Kevin Warwick:  
-Well, part of I mean there are now a lot of military machines that are at least semi-autonomous, are actually being built, the X-36, McDonnell Douglas, the X-45, Boeing, are human pilotless fighter planes, for example. And there were various things tried out in the recent Afghanistan situation.
+Well, part of- I mean, there are now a lot of military machines that are at least semi-autonomous. Fighter planes that are actually being built, the X-36, McDonnell Douglas, the X-45, Boeing, are human pilotless fighter planes, for example. And there were various things tried out in the recent Afghanistan situation.
 
 [01:01:48] Art Bell:  
 So I've heard.
 
 [01:01:49] Kevin Warwick:  
-So, but there it's just looking at flying and attacking without a human pilot on board. Yes. It's a simple, well, a very small step to say, all right, well, we'll get the human out of pressing the button in the first place because the machine can make the decision better. It's a very small step in that case. And then the decision is completely taken by the autonomous fighting machine, whatever it happens to be. Who do I actually take out? Who not?
+So, but there it's just looking at flying and attacking without a human pilot on board.
+
+[01:01:57] Art Bell:  
+Yes.
+
+[01:01:57] Kevin Warwick:  
+It's a simple, well, a very small step to say, all right, well, we'll get the human out of pressing the button in the first place because the machine can make the decision better. It's a very small step in that case. And then the decision is completely taken by the autonomous fighting machine, whatever it happens to be. Who do I actually take out? Who not?
 
 [01:02:20] Art Bell:  
-And who's the enemy? And who's not? I mean, yeah, I just see unintended consequences.
+And who's the enemy? And who's not? I mean-
+
+[01:02:23] Kevin Warwick:  
+Yeah.
+
+[01:02:24] Art Bell:  
+I just see unintended consequences.
 
 [01:02:26] Kevin Warwick:  
-Well, yes, exactly. It may take some mistake, some problem, some situation where somebody is killed or a whole group of people are killed, where that was not the human intention, but it's clearly the machine's intention based on its own experience and so on that would raise people's awareness to it. But whether it would, because most likely there would be something of a cover-up as to what has gone on. I doubt if we'd ever get to hear fully what the situation was.
+Oh, well, yes, exactly. It may take some mistake, some problem, some situation where somebody is killed or a whole group of people are killed, where that was not the human intention, but it's clearly the machine's intention based on its own experience and so on that would raise people's awareness to it. But whether it would, because most likely there would be something of a cover-up as to what has gone on. I doubt if we'd ever get to hear fully what the situation was.
 
 [01:02:56] Art Bell:  
 Speaking of unintended consequences, there was a robot that I'm reading about in here, Roger the half marathon robot.

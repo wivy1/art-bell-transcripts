@@ -50,7 +50,13 @@ Right? And there is a kind of civil war between more or less equally balanced in
 May I stop you for a moment, Ambassador? I understand that one is close to Iran, the other then felt forced to go to Saddam to get some heavy assistance. But what I want to know is why is it, Mr. Ambassador, that these two factions, which probably ought to be making common cause if they ever want to see Kurdistan ever the Kurdistan of their dreams, they ought to be making common cause. Instead, they are fighting with each other. Why?
 
 [00:11:09] Andrew Killgore:  
-Well, these are ancient rivalries inside the Kurdish movement. One account I read said that the thing came to a head now because of a kind of tax that's been levied against Iraqi and other trucks taking Iraqi fuel, gasoline and benzene into Turkey. Somehow one side is getting all the money now, and the other side is not getting any. In other words, there's a big traffic up there, back and forth across the border in trucks, and that's what brought it to a head. Another thing that helped bring it to a head is apparently, and I'm not positive of this, is a rather increased aid for the Talabani faction coming from the Iranians, and there is a this deep ancient ancient rivalry and hatred between the Iranians on the one side and the Arabs on the other, and so don't forget the Iraqis and the Iranians fought an 8-year war, very bloody between 1980 1988, in which six seven hundred thousand men were killed. So I think it's the Iranian factor that's come into it, and a division of the tax effectively tax on the Iraqi fuel that's moving into Turkey, that's brought it to a head now. Also, I think a third factor here is Saddam Hussein. I think he's, despite the fact his timing is just terrible as far as Iraq is concerned, he's always wrong. Is a thought on his part that it would be difficult for the coalition to move against him at this time. First place to get in physically on the ground with forces is just about impossible. Also, the Kurdish enclave is unpopular with the Turks. They don't like it. They see it as a possible nucleus of some hoped for or feared Kurdish state. And don't forget the Turks have million Kurds themselves, and are fighting a low-level war with them, and have been for years. So all the factors combined, I think, have brought it to a head now.
+Well, these are ancient rivalries inside the Kurdish movement. One account I read said that the thing came to a head now because of a kind of tax that's been levied against Iraqi and other trucks taking Iraqi fuel, gasoline and benzene into Turkey. Somehow one side is getting all the money now, and the other side is not getting any. In other words, there's a big traffic up there, back and forth across the border in trucks, and that's what brought it to a head. Another thing that helped bring it to a head is apparently, and I'm not positive of this, is a rather increased aid for the Talabani faction coming from the Iranians, and there is a this deep ancient ancient rivalry and hatred between the Iranians on the one side and the Arabs on the other, and so don't forget the Iraqis and the Iranians fought an 8-year war, very bloody between 1980 1988, in which six seven hundred thousand men were killed. So I think it's the Iranian factor that's come into it, and a division of the tax effectively tax on the Iraqi fuel that's moving into Turkey, that's brought it to a head now. Also, I think a third factor here is Saddam Hussein. I think he's, despite the fact his timing is just terrible as far as Iraq is concerned, he's always wrong. Is a thought on his part that it would be difficult for the coalition to move against him at this time. First place to get in physically on the ground with forces is just about impossible. Also, the Kurdish enclave is unpopular with the Turks. They don't like it. They see it as a possible nucleus of some hoped for or feared Kurdish state. And don't forget the Turks have probably 12 million Kurds themselves, and are fighting a low-level war with them, and have been for years.
+
+[00:13:37] Art Bell:  
+Mm-hmm.
+
+[00:13:37] Andrew Killgore:  
+So all the factors combined, I think, have brought it to a head now.
 
 [00:13:41] Art Bell:  
 All right. In our justification of the action, we talk about a clear and present danger posed by Baghdad to other Gulf states and the flow of oil. Somehow, there we missed any mention of the Kurds.
@@ -2495,16 +2501,16 @@ Yes, this is Charlie out in Mesa, Arizona.
 Yes, sir.
 
 [02:53:06] Caller 30 (Charlie):  
-I wanted to take issue with you with regard. You said that a fellow before called, and you said that it was political paranoia. He said that it seems that you know he was watching the ET or one of those current affair, whatever, and they cut the thing off. And
+I wanted to take issue with you with regard. You said that a fellow before called, and you said that it was political paranoia. He said that it seems that you know he was watching the ET or one of those current affair, whatever, and they cut the thing off and-
 
 [02:53:23] Art Bell:  
-Did the bulletin on the second time? Right, did
+Did the bulletin on the second time?
 
 [02:53:25] Caller 30 (Charlie):  
-The bulletin on the on the the bombing over there, the
+Right, did the bulletin on the bombing over there, the missile strike.
 
 [02:53:28] Art Bell:  
-Missile strike? Yep, yep, yep, yep.
+Yep, yep, yep, yep.
 
 [02:53:30] Caller 30 (Charlie):  
 I see that a lot out here in Arizona. I don't know. Perhaps I'm politically paranoid.

@@ -2119,7 +2119,19 @@ Okay, enough of that. Anyway, I was listening about Gary and talking about the p
 Yes.
 
 [02:25:40] Caller 9 (Travis):  
-I think the best thing to do if you're really worried about it is go to the Southern Hemisphere. Like, why not go to like Brazil? You know, where there is water. And they do know how to work around not having electricity and power and not going to be a lot of people and not a lot of panic.
+What I could- I think the best thing to do if you're really worried about it is go to the Southern Hemisphere. Like, why not go to like Brazil? You know, where there is water.
+
+[02:25:53] Art Bell:  
+Um-
+
+[02:25:53] Caller 9 (Travis):  
+And they do know how to work around not having electricity and power, and-
+
+[02:25:57] Art Bell:  
+Well, all right-
+
+[02:25:58] Caller 9 (Travis):  
+not going to be a lot of people and not a lot of panic.
 
 [02:26:00] Art Bell:  
 All right, there is an interesting point, Gary.
@@ -2128,7 +2140,7 @@ All right, there is an interesting point, Gary.
 There's an interesting point from a guy I bet who is single.
 
 [02:26:07] Art Bell:  
-That's a good point. In other words, you don't take your family and just suddenly go to Rio.
+Well, that's a good point. In other words, you don't take your family and just suddenly go to Rio.
 
 [02:26:11] Gary North:  
 I can see myself going to my wife saying, "Dear, we're going to the Amazon." Boy, I really would have had some kind of newsletter requirement for that kind of request.
