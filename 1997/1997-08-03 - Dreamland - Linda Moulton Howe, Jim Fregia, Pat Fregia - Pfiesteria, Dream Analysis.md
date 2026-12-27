@@ -172,8 +172,14 @@ Absolutely, and this is extremely common. It's recorded many, many times of peop
 [00:36:41] Art Bell:  
 Really?
 
+[00:36:42] Jim Fregia:  
+Oh yes.
+
 [00:36:42] Pat Fregia:  
-Oh yes. By God, how? Or
+By God, how?
+
+[00:36:43] Jim Fregia:  
+Or Howe, I'm sorry.
 
 [00:36:45] Art Bell:  
 Oh, I'll be darned.
@@ -188,7 +194,13 @@ I had no idea.
 Yes, he did. And.
 
 [00:36:51] Art Bell:  
-All right. Well, can I do this? Can I give you my classic dream? It's the audience I know has heard this before, but I want to give you one to interpret. All right. And I wrote this down because it was so startling. And remembered it and have told it to other dream interpreters. It drives my wife crazy. But the dream was as follows. I was having a hearing problem, some kind of hearing problem. I was not hearing very well. So I went to the doctor in my dream. And this is going to sound a little rough. The doctor had me put my head down on his little clinical table, and took a pair of scissors, closed, and began to slowly rotate the scissors into my ear, twisting as he went. And he would give it a twist or two and say, "How's that?" And I would say, "You know what? That's better. That's better." He'd say, "It's not hurting now, is it?" No. And he'd give it another couple of twists, and I'd say, "Gee, that's even better. My hearing's improving." And that was the dream. What have you got to say about that?
+All right. Well, can I do this? Can I give you my classic dream? It's the audience I know has heard this before, but I want to give you one to interpret. All right?
+
+[00:37:00] Jim Fregia:  
+All right.
+
+[00:37:01] Art Bell:  
+All right. And I wrote this down because it was so startling. And remembered it and have told it to other dream interpreters. It drives my wife crazy. But the dream was as follows. I was having a hearing problem, some kind of hearing problem. I was not hearing very well. So I went to the doctor in my dream. And this is going to sound a little rough. The doctor had me put my head down on his little clinical table, and took a pair of scissors, closed, and began to slowly rotate the scissors into my ear, twisting as he went. And he would give it a twist or two and say, "How's that?" And I would say, "You know what? That's better. That's better." He'd say, "It's not hurting now, is it?" No. And he'd give it another couple of twists, and I'd say, "Gee, that's even better. My hearing's improving." And that was the dream. What have you got to say about that?
 
 [00:38:05] Pat Fregia:  
 Well, all dreams should be interpreted on more than one level.

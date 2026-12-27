@@ -1673,10 +1673,16 @@ You might have. Now, do you remember there was a very interesting sort of story 
 Yeah.
 
 [01:59:51] Art Bell:  
-Got on a plane and went hop, skipping, and jumping all over the place in the strangest way during all of this. And there were reports of credible threats against Air Force One. Do you remember all that?
+Got on a plane and went hop, skipping, and jumping all over the place in the strangest way during all of this. And there were reports of credible threats against Air Force One.
+
+[02:00:04] Bonnie Ramthun:  
+Mm-hmm.
+
+[02:00:05] Art Bell:  
+Do you remember all that?
 
 [02:00:06] Bonnie Ramthun:  
-I do, I do, and there was reason to believe. Certainly, I would have believed that if they were doing an attack like that, that the secondary wave might have been a suitcase nuclear bomb.
+I do, I do, and there was no - there was reason to believe. Certainly, I would have believed that if they were doing an attack like that, that the secondary wave might have been a suitcase nuclear bomb.
 
 [02:00:22] Art Bell:  
 Yeah.
@@ -1685,7 +1691,13 @@ Yeah.
 So you know, don't go back to Washington D.C., Mr. President, because there may not be one if we go back there. So he forced them to go back to Washington D.C. in the evening, basically to say, you know, to show that he was not a coward. You know, that he wasn't being hidden in some bunker somewhere.
 
 [02:00:39] Art Bell:  
-Yes, but for a while, some strange things went on, and later, sort of denials and confirmations of it, then denials and something weird happened there.
+Yes, yes, but for a while, some strange things went on, and later, sort of denials and confirmations of it, then denials and-
+
+[02:00:45] Bonnie Ramthun:  
+Yeah. And-
+
+[02:00:45] Art Bell:  
+And something weird happened there.
 
 [02:00:47] Bonnie Ramthun:  
 Right, and I've played war games where I've seen it's so interesting to watch what happens when you apply pressure in unexpected ways to people who are used to dealing with A, B, C, and D, and you throw them W.

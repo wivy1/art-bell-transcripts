@@ -1221,10 +1221,10 @@ Hi, Tom, I want to refer you back to that experience I guess your sister had wit
 Okay, did the encounters recur, Tom?
 
 [02:15:22] Tom Horn:  
-Yes, they did.
+Yes.
 
 [02:15:23] Art Bell:  
-And what did she eventually think that this was all about? And they wanted
+They did. And what did she eventually think that this was all about? And they wanted
 
 [02:15:29] Tom Horn:  
 What does she think?
@@ -1239,7 +1239,13 @@ I don't think she's ever drawn a conclusion. I think she wishes it wouldn't happ
 Is it still going on?
 
 [02:15:42] Tom Horn:  
-Three months ago was the last time. Now let me tell you about this experience very quickly. Three months ago, I get a phone call. They think she's had a stroke. She's lost all the feeling in her legs. They take her in the hospital. They're doing both neurological and other kinds of tests. They determine she hasn't had a stroke. They don't. They don't even know what's happened to her. But they put her through a series of, they help her learn to rewalk again because she had lost all the feeling in her legs. Now I did not know until early this week when I talked with her that what the whole story was was that three months ago she's laying there in bed. It's like two o'clock in the morning or something, late at night, and her bed started shaking. And immediately, in her mind, she says, "They're here." She knows that they're there. And at what she said, what was like an instant passed, and it's six o'clock in the morning. And she's on the edge of the bed now. Her legs are off the edge of the bed, as if she had been sitting up on the bed, you know, and then leaned back.
+Three months ago was the last time.
+
+[02:15:44] Art Bell:  
+Oh, my God.
+
+[02:15:45] Tom Horn:  
+Now let me tell you about this experience very quickly. Three months ago, I get a phone call. They think she's had a stroke. She's lost all the feeling in her legs. They take her in the hospital. They're doing both neurological and other kinds of tests. They determine she hasn't had a stroke. They don't. They don't even know what's happened to her. But they put her through a series of, they help her learn to rewalk again because she had lost all the feeling in her legs. Now I did not know until early this week when I talked with her that what the whole story was was that three months ago she's laying there in bed. It's like two o'clock in the morning or something, late at night, and her bed started shaking. And immediately, in her mind, she says, "They're here." She knows that they're there. And at what she said, what was like an instant passed, and it's six o'clock in the morning. And she's on the edge of the bed now. Her legs are off the edge of the bed, as if she had been sitting up on the bed, you know, and then leaned back.
 
 [02:17:01] Art Bell:  
 Right.
