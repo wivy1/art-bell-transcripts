@@ -1160,13 +1160,13 @@ Yes, and he is in a major midwestern university. He has been helping me and seve
 All right.
 
 [01:27:33] Linda Moulton Howe (recording):  
-Can
+And-
 
 [01:27:33] Art Bell (recording):  
-You? Can you? Before we get to that, tell us what kind of tests were done on the material.
+Can you, can you, before we get to that, tell us what kind of tests were done on the material?
 
 [01:27:39] Linda Moulton Howe (recording):  
-Yes, they. You gave him ten pieces, And the ten pieces broke down into five small, what turn out to be. This is very interesting. They are perfect squares. They have been measured, and they are exactly 6 millimeters by 6 millimeters square, and less than 1 millimeter thick. And every one of those five little squares weighs exactly 160 milligrams each.
+Yes. They- You gave him ten pieces, and the ten pieces broke down into five small, what turn out to be. This is very interesting. They are perfect squares. They have been measured, and they are exactly 6 millimeters by 6 millimeters square, and less than 1 millimeter thick. And every one of those five little squares weighs exactly 160 milligrams each.
 
 [01:28:16] Art Bell (recording):  
 How likely is that? Because the pieces I gave you, Linda, were not all shaped the same. I gave you some circles, I think, some oblongs, and some squares.

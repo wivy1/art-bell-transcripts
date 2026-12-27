@@ -38,13 +38,19 @@ Yes, he is.
 Who examined this wreckage? Possible wreckage.
 
 [00:02:06] Linda Moulton Howe (recording):  
-Yes, and he is in a major Midwestern university. He has been helping me and several other investigators in several aspects of the phenomena for about seven years. His work is extremely good, well done, and he has been looking at the alleged Roswell UFO crash artifacts that you received last month.
+Yes, and he is in a major Midwestern university. He has been helping me and several other investigators in several aspects of the phenomena for about seven years. His work is extremely good, well done, and he has been looking at the alleged Roswell UFO crash artifact that you received last month.
 
 [00:02:30] Art Bell (recording):  
-All right, can you can you before we get to that, tell us what kind of tests were done on the material?
+All right.
+
+[00:02:30] Linda Moulton Howe (recording):  
+And-
+
+[00:02:30] Art Bell (recording):  
+Can you, can you, before we get to that, tell us what kind of tests were done on the material?
 
 [00:02:36] Linda Moulton Howe (recording):  
-Yes, you gave him ten pieces, and the ten pieces broke down into five small, turn out to be—this is very interesting. They are perfect squares. They've been measured, and they are exactly 6 millimeters by 6 millimeters square and less than 1 millimeter thick, and every one of those five little squares weighs exactly 160 milligrams each.
+Yes. They- You gave him ten pieces, and the ten pieces broke down into five small, turn out to be—this is very interesting. They are perfect squares. They've been measured, and they are exactly 6 millimeters by 6 millimeters square and less than 1 millimeter thick, and every one of those five little squares weighs exactly 160 milligrams each.
 
 [00:03:14] Art Bell (recording):  
 How likely is that? Because the pieces I gave you, Linda, were not all shaped the same. I gave you some circles, I think, some oblongs, and some squares.

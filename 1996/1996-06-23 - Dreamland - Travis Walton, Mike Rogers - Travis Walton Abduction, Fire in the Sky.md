@@ -22,6 +22,9 @@ Excellent. We've got good connections with you both. I think the best way to do 
 [00:00:49] Mike Rogers:  
 Well, it came about in November of 1975. I had a crew of men working up there on the high rim, the Mogollon Rim, running directly through Arizona. And what we were doing was TSI contracting from the Forest Service timber stand improvement work that followed up the logging contracts. And I had six guys working for me that day. Travis Walton was one of them. We worked almost until dark. We actually worked until after sunset.
 
+[00:01:20] Art Bell:  
+Mm-hmm.
+
 [00:01:20] Mike Rogers:  
 And I had a crew cab truck, which we all rode to work in. And four of the guys who smoked, of course, jumped in the back and lit up, and because they couldn't smoke during the day. And Travis was in the front seat on the passenger side. Kid named Ken Peterson was in the middle, and I was driving the truck. And we headed out of there, and we hadn't gone too very far.
 

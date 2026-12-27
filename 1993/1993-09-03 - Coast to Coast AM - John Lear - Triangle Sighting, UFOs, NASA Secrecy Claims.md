@@ -54,7 +54,7 @@ Not a sound. I mean, what? What kind of A-12 Avenger? What is that?
 [00:09:44] John Lear:  
 You have some very, very quiet airplanes, and like I say, I'm not saying what it was, just what I think it was. The A-12 Avenger is the airplane that was canceled. It was the Navy fighter-bomber that was canceled all about a year ago by the Pentagon because of cost overruns. It was being built by General Dynamics and McDonnell Douglas, and what happened is when the funds were withdrawn for this thing, unbeknownst to the public and everybody else, there was about ten to thirteen of this craft already in various stages of construction. Most of them already built. So when they withdrew the funds to this craft, they asked Lockheed to get it in the air, and they took these. It was about 10 to 13 airplanes, and worked on them. What they had to do is these were Navy airplanes, ostensibly for a carrier, and they had to. One of the overweight mechanisms was the wing folding mechanism, and some other things in it, and put engines in them and started flying it. And they're extremely, extremely quiet, and they're the ones that are flying around now.
 
-One of the reasons why I say this is is because if it had been anything strange like something extraterrestrial, it's possible that it would have canceled your or put out your headlights or your engine or something like that, which usually the way. Also, there wouldn't have been the white light on it, possibly the red light, but I don't know if anybody has seen a saucer with a flashing red light. No matter what.
+One of the reasons why I say this is is because if it had been anything strange like something extraterrestrial, it's possible that it would have canceled your or put out your headlights or your engine or something like that, which is usually the way. Also, there wouldn't have been the white lights on it, possibly the red light, but I don't know if anybody has seen a saucer with a flashing red light. No matter what.
 
 [00:11:25] Art Bell:  
 Okay, one other aspect it had, John, was it was flying too slow to be sustained in flight aerodynamically, as I understand it. I mean, it was, John, it was floating.
@@ -178,13 +178,13 @@ What leads to that shutdown is it's so overwhelming, the truth of it all, the hu
 And yet you've come back.
 
 [00:26:16] John Lear:  
-Yeah, I come back because I get phone. You know, you're out of it for two or three months, or three or four months, and then you kind of wonder what's going on. You make a call, and you hear about some neat new thing that's going on,
+Yeah, I come back because I get phone. You know, you're out of it for two or three months, or three or four months, and then you kind of wonder what's going on. You make a call, and you hear about some neat new thing that's going on, and-
 
 [00:26:28] Art Bell:  
-And it pulls you right back into it.
+And it pulls you right back into it. Yeah.
 
-[00:26:29] John Lear:  
-Yeah, back into the deal. You know.
+[00:26:30] John Lear:  
+Back into the deal. You know.
 
 [00:26:31] Art Bell:  
 All right, I want to deal briefly with the cover-up aspect of it. Everybody thinks there is a cover-up. If indeed all this is going on, there has to be a cover-up. Timothy Good wrote Above Top Secret the implication of it, and they covered it on the UFO report on Fox last night.
