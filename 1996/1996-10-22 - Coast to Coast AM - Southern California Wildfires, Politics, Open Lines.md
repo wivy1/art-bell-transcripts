@@ -48,17 +48,26 @@ Yes.
 [00:15:05] Art Bell:  
 Yes.
 
-[00:15:06] Unknown Speaker 1:  
-Huh.
+[00:15:05] Caller 1:  
+Yeah.
+
+[00:15:06] Art Bell:  
+Uh-huh.
 
 [00:15:06] Caller 1:  
-Which kind of throws that theory out of the out of the right.
+Which kind of throws that theory out of the- right? Throws it out.
 
 [00:15:11] Art Bell:  
 Well, I don't know. I don't think they've decided on anything absolutely yet. Have you heard they have?
 
 [00:15:17] Caller 1:  
-No, I have not. Huh. I'm just saying that the last time I I heard, I listen to the show as often as I can. I work days, so it comes on in my area very late at night. But the last thing I heard was that it was a mechanical failure, which blows Doctor Holcomb's theory out of the water. Correct.
+No, I have not.
+
+[00:15:20] Art Bell:  
+Uh-huh.
+
+[00:15:20] Caller 1:  
+I'm just saying that the last time I heard- I listen to the show as often as I can. I work days, so it comes on in my area very late at night. But the last thing I heard was that it was a mechanical failure, which blows Doctor Holcomb's theory out of the water. Correct.
 
 [00:15:39] Art Bell:  
 No.
@@ -73,7 +82,13 @@ No.
 Why not?
 
 [00:15:42] Art Bell:  
-Well, they did not announce the absolute cause. They just announced they are now thinking. Yeah. So how does it blow anybody's theory out of the water?
+Well, they did not announce the absolute cause. They just announced they are now thinking.
+
+[00:15:50] Caller 1:  
+Yeah.
+
+[00:15:50] Art Bell:  
+So how does it blow anybody's theory out of the water?
 
 [00:15:54] Caller 1:  
 Well, it was the.
@@ -1910,9 +1925,6 @@ I will.
 [01:20:47] Art Bell:  
 All right. Take care. Thank you. Pacifier. All right. We'll be right back.
 
-[01:21:09] Unknown Speaker 2:  
-You're
-
 [01:21:57] Art Bell:  
 Good morning, everybody. I'm Art Bell. Good to be here. Well, the news just had it: the clocks turned back this Sunday. I'm telling you, I'm growing to hate this. I don't know about you, but it's going to cost me a good hour of changing clocks in my home. Clocks in radios, clocks in microwaves, clocks on televisions and VCRs, and little gadgets. Clocks everywhere. Clocks. I have a good hour to an hour and a half of setting clocks. Gosh, I wish they'd get this straightened out. “Hi, Art. With regard to why the public says they don't really trust Clinton, but will vote for him anyway. The answer comes from the ’92 campaign. ‘It’s the economy, stupid.’ The economy is doing remarkably well, and even if you disagree with that statement, most voters perceive that it is. That is why Clinton will win in a landslide. As far as the media is concerned, did the media elect Nixon, Reagan, Bush? The fact is, the GOP has a lousy, inarticulate candidate with a backward-looking vision. He'll be lucky to win ten states. None of his desperate scandal mongering has worked because no one cares about any of it. This is a statement that the voting public has become more educated as to real issues than the gossip of dirty politics, I hope all your listeners will enjoy watching Dole go down as much as I.” Bill in Seattle. Yikes! Well, I will not enjoy watching Dole go down. In fact, there is very little about this election that I am going to and presently am enjoying. Very, very little. I. The only place that we really agree is that this is a lousy campaign, a completely lousy campaign with lousy choices for the presidency, and that's the way I feel about it. And my, at this point, I am pretty clear about what is going to occur. I know there are those out there looking for miracles. I'm not one of them. I think I do generally believe the polling. It is generally correct. Bill Clinton is going to win. I think now, and I think frankly, it really, even though it's not being said, it already is going on. The candidate Dole is out in states where he would otherwise not be, trying to support congressional candidates, and so they certainly are not saying it. I believe they have concluded the presidential race is lost, and they're beginning to turn energies and money of the Republican Party toward maintaining the congressional majorities. East of the Rockies, you're on the air. Hi.
 
@@ -2204,7 +2216,7 @@ You bet.
 [01:32:31] Art Bell:  
 Take care. First-time caller line, you're on the air.
 
-[01:32:35] Unknown Speaker 3 (recording):  
+[01:32:35] Unknown Speaker 1 (recording):  
 First-time callers, call area 702-727-1222.
 
 [01:32:40] Caller 32 (Jim):  
@@ -3537,13 +3549,10 @@ Next spring. All right. Well, let's see. That would be just about the right time
 Charlie, liberal in California.
 
 [02:26:11] Art Bell:  
-Well,
-
-[02:26:12] Unknown Speaker 4:  
-Well, well. Well,
+Well, well, well.
 
 [02:26:13] Caller 49 (Charlie Liberal):  
-Well, well. Now the Republicans have put their foot in it this time.
+Well, well, well. Now the Republicans have put their foot in it this time.
 
 [02:26:17] Art Bell:  
 Oh, not again.
@@ -3791,14 +3800,20 @@ All right, look, I got to run. We're at the news here. All righty, you take care
 [02:39:08] Art Bell:  
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. All right. Since I tell you folks everything, and I try to, I'm going to tell you something now because there's about to be a change on the air. Since before I went on the air this evening, my wife has been having a severe asthma attack, and it is particularly severe right now. So I'm sorry, but at this point, I'm going to bail out, folks, and I'm going to go help her. She's having a difficult time breathing. So, if you're listening up there at the network, on my mark, please roll the tape. That's it, folks. Mark. See you tomorrow.
 
-[02:40:25] Unknown Speaker 5 (recording):  
-No, Richard Nixon.
+[02:40:25] Art Bell (recording):  
+No Richard Nixon.
 
 [02:40:26] Charlie (recording):  
-No, no. What I'm saying is that on a morality level, the American people have decided that Bill Clinton is no angel, but he's no Richard Nixon. He's probably someplace in between, which is correct. Which is absolutely correct.
+No, no, no. What I'm saying is that on a morality level, the American people have decided that Bill Clinton is no angel, but he's no Richard Nixon. He's probably-
+
+[02:40:36] Art Bell (recording):  
+Oh, I see, I see.
+
+[02:40:37] Charlie (recording):  
+Someplace in between, which is correct. Which is absolutely correct.
 
 [02:40:38] Art Bell (recording):  
-That's about right.
+Well, I think that's about right.
 
 [02:40:39] Charlie (recording):  
 And they've decided that that, although it's not maybe perfect on the morality scale,
@@ -3813,16 +3828,16 @@ Exactly, and Bill Clinton is acceptable on a morality scale. And then has he don
 Let's examine this. If Richard Nixon was a zero, okay, and an angel is a ten, where would you say Bill Clinton would be?
 
 [02:41:04] Charlie (recording):  
-I would put I would put Bill Clinton more toward the the you know toward the lack of morality scale. But let me let me say this real fast.
+I would put Bill Clinton more toward the, you know, toward the lack of morality scale. But let me say this real fast.
 
 [02:41:13] Art Bell (recording):  
-I mean,
+I mean, like a two or a three?
 
 [02:41:14] Charlie (recording):  
-Like a two or a three. Let me say this real fast. The best executives and a psychologist. Wait, wait a minute! I really
+Let me say this real fast. The best executives, and a psychologist-
 
 [02:41:20] Art Bell (recording):  
-Want to be clear, Charlie, Charlie, Charlie. I want to be clear on this. Is he closer to Richard Nixon or an angelic form?
+Wait, wait a minute! I really want to be clear. Charlie, Charlie, Charlie. I want to be clear on this. Is he closer to Richard Nixon or an angelic form?
 
 [02:41:28] Charlie (recording):  
 He's probably closer to Richard Nixon. But let me say this real fast. The best executives tend to be sociopaths, people with sociopathic personalities, who actually are actually tend to be great mass murderers. But they, but the thing about is that people who are executives have to, to some extent, be ruthless and be heartless. And so, if you look at some of our best presidents, morality speaking, they haven't been very good people, but they've been very good executives, and that's what I think that actually helps Bill Clinton. Doesn't hurt him; it helps

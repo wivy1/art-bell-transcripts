@@ -2083,13 +2083,25 @@ Well, what are you experiencing?
 Well, I see the same numbers like 12:12 come up, and 7:13, and 4:20. These times always come up at the- I mean, I never fail to look at the clock when it's at that particular time, and it always surprises me when I see that. And I'm, I was just curious, what does that mean?
 
 [02:20:10] Art Bell:  
-What were those numbers again?
+What were those numbers again? 12:12.
 
-[02:20:12] Caller 32 (Stephen):  
-12:12, 12:12. Yes. 7:13. 7:13. At 4:20.
+[02:20:13] Caller 32 (Stephen):  
+12:12.
+
+[02:20:14] Art Bell:  
+Yes.
+
+[02:20:15] Caller 32 (Stephen):  
+7:13.
+
+[02:20:16] Art Bell:  
+7:13.
+
+[02:20:16] Caller 32 (Stephen):  
+And 4:20.
 
 [02:20:18] Art Bell:  
-4:20. Well, that's an that's well that's an important one. 4:20. Well, it probably means you're going to meet a very beautiful, buxom blonde. I have no idea what it means, sir. You know, we've talked about synchronicity, to be honest with you, and I understand the term. I understand what it means, but I don't even have a clue how it fits into you know the scheme of life. I really don't. I so the answer is I don't know.
+4:20. Oh, that's an important one. 4:20. Well, it probably means you're going to meet a very beautiful, buxom blonde. I have no idea what it means, sir. You know, we've talked about synchronicity, to be honest with you, and I understand the term. I understand what it means, but I don't even have a clue how it fits into you know the scheme of life. I really don't. I so the answer is I don't know.
 
 [02:20:53] Caller 32 (Stephen):  
 Would you is there a book or anything on this that you know of?
