@@ -305,7 +305,7 @@ I think this old boy's gonna head up here for me.
 I wouldn't be surprised.
 
 [00:31:39] Caller 3 (Jimmy Joe) (recording):  
-Oh, he's gonna be up here right directly because he's in F sixteen. Sure as hell, he's coming to hold on here.
+Oh, he's gonna be up here right directly because he's in F-16. Sure as hell, he's coming to hold on here.
 
 [00:31:46] Art Bell (recording):  
 I would advise you to turn your.

@@ -670,7 +670,7 @@ Oh, excuse me. Yeah, it'd be the Ross Ice Shelf mainly. But anyway, with all of 
 Right. Well, anyway, so what is your prediction, sir?
 
 [00:55:28] Caller 7 (Jim):  
-That there's going with this ice breaking off. That there's going to be an earthquake. That's going to be about as close to a ten as possible.
+That there's going with this ice breaking off. That there's going to be an earthquake. That's going to be about as close to a 10 as possible.
 
 [00:55:41] Art Bell:  
 Where?
@@ -691,7 +691,7 @@ Oh boy!
 Going up from 17 to 19 thousand feet to pushing up towards as high as the Himalayas.
 
 [00:55:56] Art Bell:  
-All right, I think I've got it. That there'll be that's a very interesting prediction. Now you know what? I don't know a whole lot about the geology of the Antarctic. Do you? Other than as he pointed out, there's a lot of ice there. But if they had something that approached a ten magnitude at the Antarctic, everything could potentially break apart down there. Boy, talk about an instantly catastrophic event. Now there, there's one to look at for six weeks. Oh, that would be catastrophic, all right. Most of the ice, probably of the continent, with the ten would slide into the water. World water levels, like you know, a big fat guy jumping into the bathtub. Well, that's the effect. You get the idea.
+All right, I think I've got it. That there'll be that's a very interesting prediction. Now you know what? I don't know a whole lot about the geology of the Antarctic. Do you? Other than as he pointed out, there's a lot of ice there. But if they had something that approached a 10 magnitude at the Antarctic, everything could potentially break apart down there. Boy, talk about an instantly catastrophic event. Now there, there's one to look at for six weeks. Oh, that would be catastrophic, all right. Most of the ice, probably of the continent, with the 10 would slide into the water. World water levels, like you know, a big fat guy jumping into the bathtub. Well, that's the effect. You get the idea.
 
 [00:56:44] Art Bell:  
 West of the Rockies, you're on the air. Hello.

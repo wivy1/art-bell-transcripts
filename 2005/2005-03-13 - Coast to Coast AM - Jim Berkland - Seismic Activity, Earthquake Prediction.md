@@ -1975,10 +1975,10 @@ Oh gosh, that wouldn't have been from the USGS.
 Okay, well -
 
 [02:21:52] Jim Berkland:  
-There was a magnitude eight, three of them in 1811, 1812 that caused the Mississippi to reverse. But Louisiana is not below sea level.
+There was a magnitude 8, three of them in 1811, 1812 that caused the Mississippi to reverse. But Louisiana is not below sea level.
 
 [02:22:01] Art Bell:  
-Let's you know, let's get something straight right here. I you read in a lot of science fiction about magnitude 11, 12, 13, 14. Are these things possible or not? Is ten the biggest earthquake that could happen?
+Let's you know, let's get something straight right here. I you read in a lot of science fiction about magnitude 11, 12, 13, 14. Are these things possible or not? Is 10 the biggest earthquake that could happen?
 
 [02:22:18] Jim Berkland:  
 There's no theoretical limit except the strength of the rocks. The rocks have to store up strain.
@@ -1987,7 +1987,7 @@ There's no theoretical limit except the strength of the rocks. The rocks have to
 Oh.
 
 [02:22:23] Jim Berkland:  
-And the rocks are going to yield before they reach eleven or twelve. But when the big meteor at Chicxulub hit down in Guatemala, Honduras. It was equivalent to about a 15, magnitude 15.
+And the rocks are going to yield before they reach 11 or 12. But when the big meteor at Chicxulub hit down in Guatemala, Honduras. It was equivalent to about a 15, magnitude 15.
 
 [02:22:36] Art Bell:  
 Wow!
@@ -1996,10 +1996,10 @@ Wow!
 But that was extraterrestrial, and the Earth can't store up that much strain to yield that kind of a magnitude.
 
 [02:22:43] Art Bell:  
-All right, so then it's generally thought that anything that would be produced on the Earth or within the Earth would be within that ten limit.
+All right, so then it's generally thought that anything that would be produced on the Earth or within the Earth would be within that 10 limit.
 
 [02:22:51] Jim Berkland:  
-Yeah, less than ten. In fact, Richter scale they never had a nine Richter, which the 8.9 were a couple of them. Now they've upgraded them to 9.2 to 9.5.
+Yeah, less than 10. In fact, Richter scale they never had a 9 Richter, which the 8.9 were a couple of them. Now they've upgraded them to 9.2 to 9.5.
 
 [02:23:03] Art Bell:  
 Right. Okay, west of the Rockies, you're on the air with Jim Berkland. Hi.

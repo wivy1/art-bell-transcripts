@@ -768,7 +768,7 @@ Hog.
 Right. I got you. And so you've never seen anything like this. You've seen typical refueling formations before. In what way did this differ?
 
 [00:52:12] Jose:  
-Oh, it differed quite a bit. Refueling lights on the bottom coming in on DC tens, KC ten, should I say, or one thirty five s are totally different from this. From the respect of how far it was, you have your wing light, which you have on your airliners, and you have them as well on tankers and whatnot. But you never see them this bright. The lights we use for refueling are underneath.
+Oh, it differed quite a bit. Refueling lights on the bottom coming in on DC-10s, KC-10, should I say, or 135s are totally different from this. From the respect of how far it was, you have your wing light, which you have on your airliners, and you have them as well on tankers and whatnot. But you never see them this bright. The lights we use for refueling are underneath.
 
 [00:52:43] Art Bell:  
 So you're both saying they were 30, 40% brighter or more.
