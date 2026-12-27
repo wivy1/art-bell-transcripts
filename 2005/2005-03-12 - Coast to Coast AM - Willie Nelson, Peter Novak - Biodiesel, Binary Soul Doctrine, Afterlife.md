@@ -1081,22 +1081,34 @@ This-
 Very simple.
 
 [01:31:57] Art Bell:  
-And by that you mean the splitting of the souls.
+And by that you mean the splitting of the souls, of the soul, right?
 
 [01:31:59] Peter Novak:  
-The splitting of the soul, right? There's two splits. The first split happens at the first fork in the road, and that's where the mind separates from the body. The body continues down into the underground passageway, symbolically representing the fact that you know that the body dies and there's no hope for it at all,
+The splitting of the soul, right? There's two splits. The first split happens at the first fork in the road, and that's where the mind separates from the body. The body continues down into the underground passageway, symbolically representing the fact that you know that the body dies and there's no hope for it at all.
 
 [01:32:21] Art Bell:  
-Right?
+Right.
 
 [01:32:22] Peter Novak:  
 And the upper passageway you see is blocked by the granite plug, and that shows that nothing physical can go on the upper passageway.
 
 [01:32:32] Art Bell:  
-Oh, I see. In other words, to pass that granite, you would have to be not in the physical.
+Oh, I see. In other words,
+
+[01:32:33] Peter Novak:  
+See?
+
+[01:32:33] Art Bell:  
+to pass that granite, you would have to be not in the physical.
 
 [01:32:37] Peter Novak:  
-You have to be nonphysical. It's only your non physical elements that can go through the upper passageway.
+You have to be nonphysical. It's only
+
+[01:32:38] Art Bell:  
+Uh-huh.
+
+[01:32:38] Peter Novak:  
+your non physical elements that can go through the upper passageway, right?
 
 [01:32:42] Art Bell:  
 I see. Okay, that makes sense.

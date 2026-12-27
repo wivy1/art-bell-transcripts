@@ -748,7 +748,7 @@ Hi, Art.
 Hi.
 
 [01:10:48] Caller 4:  
-Linda Moulton Howe's interview on NDEs tonight was exceptionally interesting.
+Hi. Linda Moulton Howe's interview on NDEs tonight was exceptionally interesting.
 
 [01:10:53] Art Bell:  
 Yes, it was.
@@ -760,16 +760,28 @@ And you know, I noticed that she was kind of befuddled as to how many religious 
 Oh, I am too.
 
 [01:11:04] Caller 4:  
-Well, I can tell you why. There's a lot of groups. You know, there are Jehovah Witnesses and the Seventh Day Adventists among them who believe that, you know, that according to that one scripture they point to, that the dead know nothing.
+Well, I can tell you why. There's a lot of groups. You know, there are Jehovah Witnesses and the Seventh Day Adventists
+
+[01:11:09] Art Bell:  
+Yes.
+
+[01:11:09] Caller 4:  
+among them who
+
+[01:11:10] Art Bell:  
+Yes.
+
+[01:11:11] Caller 4:  
+believe that, you know, that according to that one scripture they point to, that the dead know nothing, and so-
 
 [01:11:15] Art Bell:  
 Yeah, that's right. The dead are dead until the day comes when we're all-
 
 [01:11:18] Caller 4:  
-Right.
+Right. So what, what, what-
 
 [01:11:19] Art Bell:  
-So what? So I understand that, but listen, that's it doesn't answer the question. The question then would be, okay, what about all the Catholics and the Protestants? After all, they've got more money than some governments have. For God's sake, why wouldn't they be interested enough? Because it would bolster their case and fill the pews worldwide.
+So I understand that, but listen, that's it doesn't answer the question. The question then would be, okay, what about all the Catholics and the Protestants? After all, they've got more money than some governments have. For God's sake, why wouldn't they be interested enough? Because it would bolster their case and fill the pews worldwide.
 
 [01:11:41] Caller 4:  
 You would think so, and I always wondered what would be resurrected in the future. I mean, if you're that gone in some future resurrection, what are they resurrecting? Well, anyway, as in a prediction, I say that something is going to happen in Texas. I've been having this for about a month, and it's probably going to be very explosive-fire, oil, that kind of thing.

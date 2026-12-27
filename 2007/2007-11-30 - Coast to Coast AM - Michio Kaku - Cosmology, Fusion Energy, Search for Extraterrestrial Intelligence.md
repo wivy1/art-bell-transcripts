@@ -1436,25 +1436,55 @@ Okay, well, take a look at Europe. People complain about $3 a gallon in the Unit
 Yes. Yeah. Well, most of that's taxation in Europe, of course.
 
 [02:22:47] Michio Kaku:  
-And also, yeah, a lot of it is taxation, and well, there are other reasons. You know, they don't have the supply lines, blah blah blah. But the point is that the crossing of these curves could take place within, let's say, 15 years, 10, 15, 20 years. We don't know for sure. It depends on how efficient solar cells come. Solar cells right now are several times more expensive than oil-fired or coal-fired plants. Several times more expensive. Yeah. But with the two curves gradually converging, every year solar cells become more efficient. Every year, this hydrogen technology gets more advanced. I see a crossing taking place.
+And also, yeah, a lot of it is taxation, and well, there are other reasons. You know, they don't have the supply lines, blah blah blah. But the point is that the crossing of these curves could take place within, let's say, 15 years, 10, 15, 20 years. We don't know for sure. It depends on how efficient solar cells come. Solar cells right now are several times more expensive than oil-fired or coal-fired plants.
+
+[02:23:13] Art Bell:  
+Sure.
+
+[02:23:13] Michio Kaku:  
+Several times more expensive.
+
+[02:23:14] Art Bell:  
+Sure.
+
+[02:23:15] Michio Kaku:  
+But with the two curves gradually converging, every year solar cells become more efficient. Every year, this hydrogen technology gets more advanced. I see a crossing taking place.
 
 [02:23:26] Art Bell:  
 Right. Again, though, let me try and rephrase it. At that crossing point, what would you imagine the cost per barrel of oil to be?
 
 [02:23:36] Michio Kaku:  
-Okay, in U.S. dollars, right now. Okay, I would imagine it would have to hit, let's say, maybe $7 or $8 a gallon, right now. Okay.
+Okay, in U.S. dollars, right now. Okay.
+
+[02:23:38] Art Bell:  
+Yes. Mm-hmm.
+
+[02:23:38] Michio Kaku:  
+I would imagine it would have to hit, let's say, maybe $7 or $8 a gallon, right now. Okay.
 
 [02:23:45] Art Bell:  
-Oh, we're back to the gallon. Okay.
+Oh, we're back to the gallon. Okay. 7 or 8 bucks a gallon in the U.S.
 
 [02:23:49] Michio Kaku:  
-7 or 8 bucks a gallon in the U.S. In the U.S. before it becomes economical to go to solar hydrogen. In other words, it's not economical at all.
+In the U.S. before it becomes economical to go to solar hydrogen. In other words, it's not economical at all.
 
 [02:23:56] Art Bell:  
-Right. But between here and there, there's a lot of pain.
+Right.
+
+[02:23:57] Michio Kaku:  
+But I-
+
+[02:23:57] Art Bell:  
+But between here and there, there's a lot of pain.
 
 [02:23:59] Michio Kaku:  
-There's going to be a lot of pain, right? But again, every year solar hydrogen becomes more efficient, more advanced, and with mass production tax credits, you could jumpstart this technology, just the way nuclear was jumpstarted by the Pentagon.
+There's going to be a lot of pain, right?
+
+[02:24:01] Art Bell:  
+Yeah.
+
+[02:24:01] Michio Kaku:  
+But again, every year solar hydrogen becomes more efficient, more advanced, and with mass production tax credits, you could jumpstart this technology, just the way nuclear was jumpstarted by the Pentagon.
 
 [02:24:13] Art Bell:  
 Sure,
