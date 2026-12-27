@@ -1333,7 +1333,7 @@ It's a practical one.
 I know, and you have more experience in this realm than I do. But I've heard.
 
 [01:52:45] Art Bell:  
-Well, I'm told that the guy who invented the carburetor that gets a thousand miles or whatever it is, he's dead. You know, he's a lump in the desert somewhere.
+Well, I'm told that the guy who invented the carburetor that gets 1,000 miles or whatever it is, he's dead. You know, he's a lump in the desert somewhere.
 
 [01:52:53] Ronald Klatz:  
 Yeah, it it is kind of scary that the you know the implications. So far, I haven't had to knock on the door by anyone in black suits, but I expect that'll be coming sooner than later.

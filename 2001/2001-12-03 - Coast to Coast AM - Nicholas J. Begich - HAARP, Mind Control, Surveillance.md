@@ -756,10 +756,10 @@ Well, you know, the thing about HAARP is you've got to be able to reflect the si
 Okay, even understanding that, let's just talk about HAARP for a second. That facility. Let's say it went looking for underground bunkers. What, in other words, I understand the signal is very narrow as it hits the ionosphere with the effects we've talked about. But as it comes back down to do its mapping, how big would that area be?
 
 [01:03:37] Nicholas J. Begich:  
-What they're saying in the literature is that the ionosphere for about 1,000 miles would convert to an antenna. So you've got you know, you've got a broadcast antenna thousand miles long starting in Alaska. So, you know, over the horizon, going down towards the equator, could it reach Afghanistan? I'm not sure of the, you know, how those angles actually work out. But you've got a very high elevation. You've got plenty of distance.
+What they're saying in the literature is that the ionosphere for about 1,000 miles would convert to an antenna. So you've got you know, you've got a broadcast antenna 1,000 miles long starting in Alaska. So, you know, over the horizon, going down towards the equator, could it reach Afghanistan? I'm not sure of the, you know, how those angles actually work out. But you've got a very high elevation. You've got plenty of distance.
 
 [01:04:03] Art Bell:  
-But what I'm asking on it, I can't. Maybe I'm not making myself clear. What area? How much of an area on the ground at any given moment would you be looking at? Would it be a mile, ten miles, hundred miles?
+But what I'm asking on it, I can't. Maybe I'm not making myself clear. What area? How much of an area on the ground at any given moment would you be looking at? Would it be a mile, 10 miles, 100 miles?
 
 [01:04:15] Nicholas J. Begich:  
 On scale, we're talking about a hemispheric view with the right technologies used with it.

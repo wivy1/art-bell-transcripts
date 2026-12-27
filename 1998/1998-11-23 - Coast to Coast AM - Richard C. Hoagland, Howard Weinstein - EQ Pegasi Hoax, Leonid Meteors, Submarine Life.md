@@ -1430,7 +1430,7 @@ Wait, that's right. It's hell on your social life, Art.
 What is it really like, day to day, to day to day, being submerged for that period of time?
 
 [01:20:00] Howard Weinstein:  
-Well, you get into a routine. Okay, now of course I was not on a ballistic missile submarine as this fellow was. I was on a attack boat, so our schedule was much different than theirs. We were given a mission, we went out and did it, and we got home. We even got to see liberty in various ports, but actually, we got underway from New London, and got to our dive point past the hundred fathom curve, and we take the boat down. We shift our clocks. We start getting into a watch rotation as quickly as possible, and get used to life submerged because, you know, a nuclear submarine can stay submerged indefinitely.
+Well, you get into a routine. Okay, now of course I was not on a ballistic missile submarine as this fellow was. I was on a attack boat, so our schedule was much different than theirs. We were given a mission, we went out and did it, and we got home. We even got to see liberty in various ports, but actually, we got underway from New London, and got to our dive point past the 100 fathom curve, and we take the boat down. We shift our clocks. We start getting into a watch rotation as quickly as possible, and get used to life submerged because, you know, a nuclear submarine can stay submerged indefinitely.
 
 [01:20:41] Art Bell:  
 Indefinitely.

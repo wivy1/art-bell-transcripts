@@ -1997,7 +1997,7 @@ The goal is to come back and land in the same area where I took off. I mean, yea
 Camera.
 
 [02:17:22] Brian Walker:  
-Yeah, this has got to be done. You know, I'm not going to splash down somewhere, you know, hundred miles away and then show up.
+Yeah, this has got to be done. You know, I'm not going to splash down somewhere, you know, 100 miles away and then show up.
 
 [02:17:29] Art Bell:  
 Yeah, I understand. Caller?

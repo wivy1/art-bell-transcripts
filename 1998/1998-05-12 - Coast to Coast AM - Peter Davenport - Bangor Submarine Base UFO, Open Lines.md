@@ -1304,7 +1304,7 @@ He had wanted me to send him a report, but it was something else that I that hap
 And what was that?
 
 [01:35:45] Caller 11 (Dr. Singh):  
-That was the light who whoed in front of me about a hundred, hundred and twenty, hundred fifty feet. I started writing down words that didn't mean anything to me until I spoke to my girlfriend, and she told me that these are stars. And then I spoke to Standing Elk, who is a close friend of Robert Ghost Wolf.
+That was the light who whoed in front of me about 100, 120, 150 feet. I started writing down words that didn't mean anything to me until I spoke to my girlfriend, and she told me that these are stars. And then I spoke to Standing Elk, who is a close friend of Robert Ghost Wolf.
 
 [01:36:16] Art Bell:  
 Yes.

@@ -129,7 +129,7 @@ Okay, they were aiming for a little tiny slot in the sky above Mars, about 93 mi
 So in other words, there was radio silence. Radio silence. Whenever this happened.
 
 [00:14:40] Richard C. Hoagland:  
-And then they were supposed to. Well, they had five minutes of ground link where they saw, obviously delayed because the speed of light is bringing the signal to you after it's already happened. They saw the engine light up. They saw the attitudes. They saw they had a good burn. They were cheering at JPL according to my sources. And then they kind of realized that they were going to be deeper by something like twelve and a half to fifteen miles.
+And then they were supposed to. Well, they had five minutes of ground link where they saw, obviously delayed because the speed of light is bringing the signal to you after it's already happened. They saw the engine light up. They saw the attitudes. They saw they had a good burn. They were cheering at JPL according to my sources. And then they kind of realized that they were going to be deeper by something like 12.5 to 15 miles.
 
 [00:15:07] Art Bell:  
 Right, so I've got that here.
@@ -153,7 +153,7 @@ Yep.
 I think it was you and I, Richard. If not, then with another guest, but somebody was saying that a sun flare or a CME, you know, coronal mass ejection, could actually cause the expansion of the atmosphere of a planet.
 
 [00:15:57] Richard C. Hoagland:  
-Whoever said that is right, but that's not the problem tonight because what we're told is not that the Mars atmosphere was fluffier and denser and caused the unexpected drag. We're saying that they dove in twelve and a half to fifteen miles deeper than they should have. So it's not the sun. It's not the atmosphere of Mars. It's whoever programmed the damn computer.
+Whoever said that is right, but that's not the problem tonight because what we're told is not that the Mars atmosphere was fluffier and denser and caused the unexpected drag. We're saying that they dove in 12.5 to 15 miles deeper than they should have. So it's not the sun. It's not the atmosphere of Mars. It's whoever programmed the damn computer.
 
 [00:16:21] Art Bell:  
 Which would mean there was too much or too little burn.

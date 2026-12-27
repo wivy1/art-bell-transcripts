@@ -2906,7 +2906,7 @@ Got it.
 Is that the best radio in the world, or what?
 
 [02:44:15] Caller 28:  
-That is, especially with my hundred and ten foot antenna on the roof.
+That is, especially with my 110 foot antenna on the roof.
 
 [02:44:18] Art Bell:  
 Oh my gosh! You must hear everything.

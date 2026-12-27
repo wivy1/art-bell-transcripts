@@ -1913,7 +1913,7 @@ No, that's
 That's another Monroe.
 
 [02:33:07] Caller 5:  
-Hundred miles away in Illinois.
+100 miles away in Illinois.
 
 [02:33:10] John A. Keel:  
 Yeah. Yeah. Well, this is you know there are other sightings of men with wings.

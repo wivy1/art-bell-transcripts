@@ -494,7 +494,7 @@ With Mars as a moon of the parent planet, it would have been built so as to be v
 How far would you estimate that Mars would have been? We are 250,000 miles, roughly, from our moon. How far would Mars have been from its parent?
 
 [01:17:05] Tom Van Flandern:  
-Probably of the order of fifty to one hundred thousand kilometers.
+Probably of the order of 50 to 100 thousand kilometers.
 
 [01:17:11] Art Bell:  
 And from that distance, under those conditions, from the equator, it would have been completely visible.

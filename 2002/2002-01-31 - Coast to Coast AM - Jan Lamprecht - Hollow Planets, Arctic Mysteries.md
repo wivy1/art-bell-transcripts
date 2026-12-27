@@ -320,7 +320,7 @@ What I wanted to say was also this relationship between temperature and pressure
 Right.
 
 [00:30:39] Jan Lamprecht:  
-And if you look at these graphs, you will see that the only conclusion you can draw as to why earthquakes are taking place at that depth is that the rock must be cool. It must be a lot cooler, and we're talking hundreds of degrees cooler than they think it is. Now this could open up a whole new, you know. Now this could go back to your pressure theories of gravity or other theories, because what I basically am wondering is whether a lot of what we know about gravity dies out in the first few miles of the Earth's surface. You know, the first hundred or two hundred miles, things change a lot. We don't. We don't know exactly how it behaves deeper.
+And if you look at these graphs, you will see that the only conclusion you can draw as to why earthquakes are taking place at that depth is that the rock must be cool. It must be a lot cooler, and we're talking hundreds of degrees cooler than they think it is. Now this could open up a whole new, you know. Now this could go back to your pressure theories of gravity or other theories, because what I basically am wondering is whether a lot of what we know about gravity dies out in the first few miles of the Earth's surface. You know, the first 100 or 200 miles, things change a lot. We don't. We don't know exactly how it behaves deeper.
 
 [00:31:25] Art Bell:  
 Okay, may I interrupt you and ask you how you imagine? That's really, really interesting. That as you would descend into the earth, gravity as we know it would really be completely a different thing. How do you imagine it might be different if you were down two or three hundred miles? What then?

@@ -1636,7 +1636,7 @@ Absolutely, and you know what? Even before we started this research, patients wh
 Really?
 
 [02:06:40] Paul Pearsall:  
-Absolutely. So we're saying that's why we want to study this. But our answer to this is, please understand what we're saying. We're talking about transplant, but we're also saying that the heart is a miraculous organ. We are already exchanging our consciousness with one another all the time. That heart consciousness. You can't tell me, Art, that even over the phone, thousand miles away, when you're talking to a guest, that you don't have some kind of sense of the energy. If I can use that word.
+Absolutely. So we're saying that's why we want to study this. But our answer to this is, please understand what we're saying. We're talking about transplant, but we're also saying that the heart is a miraculous organ. We are already exchanging our consciousness with one another all the time. That heart consciousness. You can't tell me, Art, that even over the phone, 1,000 miles away, when you're talking to a guest, that you don't have some kind of sense of the energy. If I can use that word.
 
 [02:07:08] Art Bell:  
 Oh no, I do. I do. I'll hold it right there. We'll be right back. Doctor Paul Pearsall is my guest. Ah, this is remarkable. I'm Art Bell. Good morning.

@@ -1546,7 +1546,7 @@ Good. Did you hear the NDE of Sarah?
 No, I didn't.
 
 [02:00:16] Art Bell:  
-You didn't. She was a young lady on her way home from church volunteer work who got hit and thrown. I don't know, a hundred yards or some tremendous amount of- She was on a bicycle and she got hit hard and she died. You know, all cessation of- In fact, she's still not fully recovered years later now. But she went to a hellish place. Albert, she went to a place where there was more than hell. There was a combination of things. There were many places, sort of rooms. She would describe them as rooms where there would be thousands of tortured souls. She encountered a white light. She spent time with that, and then she returned. It took about two hours to unwind the story, but it was extremely convincing. And if you look at What Dreams May Come, it says basically that you judge yourself.
+You didn't. She was a young lady on her way home from church volunteer work who got hit and thrown. I don't know, 100 yards or some tremendous amount of- She was on a bicycle and she got hit hard and she died. You know, all cessation of- In fact, she's still not fully recovered years later now. But she went to a hellish place. Albert, she went to a place where there was more than hell. There was a combination of things. There were many places, sort of rooms. She would describe them as rooms where there would be thousands of tortured souls. She encountered a white light. She spent time with that, and then she returned. It took about two hours to unwind the story, but it was extremely convincing. And if you look at What Dreams May Come, it says basically that you judge yourself.
 
 [02:01:23] Albert Taylor:  
 Right. That I do definitely agree with.

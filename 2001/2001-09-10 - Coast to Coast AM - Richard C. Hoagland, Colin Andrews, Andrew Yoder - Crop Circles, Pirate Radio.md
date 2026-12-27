@@ -138,7 +138,7 @@ Well, SETI didn't sit down. SETI didn't exist at that time. This was Frank Drake
 Yeah, the predecessors to
 
 [00:11:09] Richard C. Hoagland:  
-Yeah, it was the predecessor of what we now know as SETI, the search for extraterrestrial intelligence. But this was just an ad hoc effort, coming off, by the way, the interesting idea that Eric Burgess and I gave to Carl back in '71, which was put a message on Pioneer 10. So we kind of created this growth industry. And when the ceremonies to resurface the Arecibo thousand-foot telescope came to the fore in November of '74, Frank Drake and Carl got their heads together, a meeting in Hawaii, it turns out, and said, "Wouldn't it be a neat idea if we sent something somewhere that basically kicked off the idea that we could talk to ET by telephone?"
+Yeah, it was the predecessor of what we now know as SETI, the search for extraterrestrial intelligence. But this was just an ad hoc effort, coming off, by the way, the interesting idea that Eric Burgess and I gave to Carl back in '71, which was put a message on Pioneer 10. So we kind of created this growth industry. And when the ceremonies to resurface the Arecibo 1,000-foot telescope came to the fore in November of '74, Frank Drake and Carl got their heads together, a meeting in Hawaii, it turns out, and said, "Wouldn't it be a neat idea if we sent something somewhere that basically kicked off the idea that we could talk to ET by telephone?"
 
 [00:11:45] Art Bell:  
 And so we did. And so, if you would describe what we have pictured here,

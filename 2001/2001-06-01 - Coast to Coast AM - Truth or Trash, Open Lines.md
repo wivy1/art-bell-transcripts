@@ -1309,7 +1309,7 @@ Well, mama said, "Well, mom's makes some. Me and my two little man, my brother, 
 Hold on, just hold on, please. Without submitting that to a jury, I'm just going to guess, and I'm going to say, I'm going to say, truth.
 
 [01:04:33] Caller 23 (Clifford):  
-Definitely the truth. It is the truth. Definitely the truth, and a little more too. My dad, my mom and daddy walked through those woods the rest of the way through the woods about another thousand yards. My mom and daddy were just laughing. You could hear them all the way through the woods laughing at that thing. Laughing. The next day, my next day, my daddy went going back down in that where that tree trunk was, and he believe me, he cut it down.
+Definitely the truth. It is the truth. Definitely the truth, and a little more too. My dad, my mom and daddy walked through those woods the rest of the way through the woods about another 1,000 yards. My mom and daddy were just laughing. You could hear them all the way through the woods laughing at that thing. Laughing. The next day, my next day, my daddy went going back down in that where that tree trunk was, and he believe me, he cut it down.
 
 [01:04:55] Art Bell:  
 Knocked him out. Well, he certainly would never live it down. Knocked out. Did we get it? All right, sir. Thank you.

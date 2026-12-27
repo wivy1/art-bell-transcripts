@@ -296,7 +296,7 @@ Big mess, but I think it's going to sneak in, and only a handful of people, not 
 Well, if wormwood got here, everybody would know. It would affect the whole planet.
 
 [00:26:40] Caller 4:  
-Oh, it would affect it, but I think it's not as like these people that see these movies and hundred thousand foot tidal waves and
+Oh, it would affect it, but I think it's not as like these people that see these movies and 100,000 foot tidal waves and
 
 [00:26:52] Art Bell:  
 Forget the movies. Forget the movies. Just talking about wormwood in the Bible. I mean, you know that what was it? Two thirds of the world's oceans, or something, or more will be

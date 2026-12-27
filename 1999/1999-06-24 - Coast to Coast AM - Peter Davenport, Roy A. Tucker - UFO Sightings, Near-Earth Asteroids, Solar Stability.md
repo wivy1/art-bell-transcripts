@@ -1962,7 +1962,7 @@ Mm-hmm.
 And you can expect that tsunamis up to several meters in height could be raised at a distance of 1,000 kilometers or more. So, yeah, I think they did their homework right, and that that was a moderately realistic depiction of what could happen.
 
 [02:15:24] Art Bell:  
-Even that monster, thousand-foot thing coming toward shore?
+Even that monster, 1,000-foot thing coming toward shore?
 
 [02:15:29] Roy A. Tucker:  
 Yeah, that was kind of scary, wasn't it? Yeah, that's-

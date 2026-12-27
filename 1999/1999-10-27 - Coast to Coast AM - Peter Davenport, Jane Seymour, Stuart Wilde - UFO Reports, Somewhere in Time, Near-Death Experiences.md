@@ -80,7 +80,7 @@ So that object was between two aircraft that were an estimated 100 miles apart, 
 Okay, and again, these are commercial heavy aircraft we're talking about. Without identifying what they were,
 
 [00:12:05] Peter Davenport:  
-Yeah, both headed eastbound towards the east coast, different destinations, hundred miles apart. They're talking to one another on the radio. They see this object with three lights on it, and the lights were extraordinarily bright. This gentleman reported to us, streaking from their ten o'clock position. The aircraft on the southernmost aircraft saw it coming, and apparently, according to one gentleman, it made a turn, and then it streaked by this aircraft going from this aircraft's ten o'clock position to eleven thirty position in about a minute, and then the lights just faded out like turning the lights down with a rheostat.
+Yeah, both headed eastbound towards the east coast, different destinations, 100 miles apart. They're talking to one another on the radio. They see this object with three lights on it, and the lights were extraordinarily bright. This gentleman reported to us, streaking from their ten o'clock position. The aircraft on the southernmost aircraft saw it coming, and apparently, according to one gentleman, it made a turn, and then it streaked by this aircraft going from this aircraft's ten o'clock position to eleven thirty position in about a minute, and then the lights just faded out like turning the lights down with a rheostat.
 
 [00:12:48] Art Bell:  
 So that thing was really moving.

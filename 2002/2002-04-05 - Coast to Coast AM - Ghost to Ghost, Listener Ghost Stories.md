@@ -916,7 +916,7 @@ And we both went through the gate, and we closed the gate behind us, and we look
 No, it's not.
 
 [01:34:44] Caller 7:  
-Whatever it was, the shadow ran in front of us. It was right early, early in the morning, before sunrise. It ran in front of us for probably about maybe oh, I'd say a good four or five hundred yards. It was about oh, about a thousand yards in front of us. We went through the gate,
+Whatever it was, the shadow ran in front of us. It was right early, early in the morning, before sunrise. It ran in front of us for probably about maybe oh, I'd say a good four or five hundred yards. It was about oh, about 1,000 yards in front of us. We went through the gate,
 
 [01:35:00] Art Bell:  
 And you're trying to tell me this thing had to be moving at 70 miles an hour?
