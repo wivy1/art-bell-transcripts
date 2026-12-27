@@ -1325,31 +1325,67 @@ Okay. Okay. The Ortega wanted to know if it was possible to interview Ken Dinwid
 Right, because people know that Chuck Masters, the founder of that company, is now involved with the company that I work with.
 
 [01:45:56] Kal Korff:  
-Well, okay, let me finish my statement, please. So much to my surprise, when the story comes out, and I end up getting a copy of it, it turns out that Dinwiddie did talk, and you'd have to ask Tony Ortega for the full stuff he said. What Ortega did is he lifted verbatim quotes from my book and simply noted that Dinwiddie said that I quoted him accurately, but
+Well, okay, let me finish my statement, please. So much to my surprise, when the story comes out, and I end up getting a copy of it, it turns out that Dinwiddie did talk, and you'd have to ask Tony Ortega for the full stuff he said. What Ortega did is he lifted verbatim quotes from my book and simply noted that Dinwiddie said that I quoted him accurately.
 
 [01:46:19] Jim Dilettoso:  
-Lifted verbatim from your book, which was a lie because we never stated that De Anza did testing. It is clearly stated in a standalone caption that De Anza Systems provided the images that better illustrate our testing procedures. Jim, we never claimed in writing anywhere, as you have alleged, that De Anza did testing, and that is a lie that you have perpetrated for your own purposes upon the general public.
+But lifted verbatim from your book, which was a lie-
+
+[01:46:22] Kal Korff:  
+Well, Jim-
+
+[01:46:22] Jim Dilettoso:  
+Because we never stated that De Anza did testing. It is clearly stated in a standalone caption that De Anza Systems provided the images that better illustrate, better illustrate our testing procedures.
+
+[01:46:41] Kal Korff:  
+Jim-
+
+[01:46:41] Jim Dilettoso:  
+We never claimed in writing anywhere, as you have alleged, that De Anza did testing, and that is a lie that you have perpetrated for your own purposes upon the general public.
 
 [01:46:54] Kal Korff:  
-No, it's not, Jim. Ken Dinwiddie said that I got coiled. Right, and he would not have said that if I lied, Jim.
+No, it's not, Jim. Ken Dinwiddie-
+
+[01:46:56] Jim Dilettoso:  
+Kal-
+
+[01:46:56] Kal Korff:  
+Said that I got the quotes right.
+
+[01:46:57] Jim Dilettoso:  
+Kal Korff, stop.
+
+[01:46:58] Kal Korff:  
+And he would not have said that-
+
+[01:46:59] Jim Dilettoso:  
+Kal Korff, stop.
+
+[01:46:59] Kal Korff:  
+If I lied, Jim.
 
 [01:47:01] Jim Dilettoso:  
-Kal, stop. Kal, stop.
+Kal Korff, stop.
 
-[01:47:03] Kal Korff:  
+[01:47:01] Kal Korff:  
+Quote from Dinwiddie-
+
+[01:47:03] Jim Dilettoso:  
 It is clearly in the book.
+
+[01:47:04] Art Bell:  
+Kal, Kal, Kal.
 
 [01:47:04] Jim Dilettoso:  
 It is in print.
 
 [01:47:05] Art Bell:  
-Kal, you had a pretty good run at it. Let him just respond.
+Kal, Kal, you had a pretty good run at it. Let him just respond.
 
 [01:47:10] Kal Korff:  
 Okay, sure.
 
 [01:47:10] Jim Dilettoso:  
-It is clearly stated in the book. It is a standalone Thanks are given to De Anza Systems for whatever it says. I have it in front of me. For their computer systems that better illustrate our test procedures. Nowhere in any documentation anywhere do we ever claim that De Anza Systems did testing. You alone, you alone, extracted that quote, disguised it, and claimed that we claimed that we did testing at De Anza, and you know that that is not true. Okay. In subsequent books of the entire investigation procedure, all of the labs that did the testing were annotated, talked about, and qualified. And you knew that we never claimed that. And you found a confederate, one lone confederate.
+It is clearly stated in the book. It is a standalone caption. Thanks are given to De Anza Systems for whatever it says. I have it in front of me. For their computer systems that better illustrate our test procedures. Nowhere in any documentation anywhere do we ever claim that De Anza Systems did testing. You alone, you alone, extracted that quote, disguised it, and claimed that we claimed that we did testing at De Anza, and you know that that is not true. Okay. In subsequent books of the entire investigation procedure, all of the labs that did the testing were annotated, talked about, and qualified. And you knew that we never claimed that. And you found a confederate, one lone confederate.
 
 [01:48:12] Kal Korff:  
 Are you saying that Ken Dinwiddie is lying when he says that you made up the stuff and that the captions that you included in the book have nothing to do with the photos that were included? Are you saying that Ken Dinwiddie is lying, Jim?

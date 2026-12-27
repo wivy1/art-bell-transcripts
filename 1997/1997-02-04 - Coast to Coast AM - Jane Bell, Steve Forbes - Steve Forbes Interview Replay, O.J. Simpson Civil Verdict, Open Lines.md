@@ -2389,6 +2389,9 @@ Huh. That may be kind of what he does sometimes now.
 [01:45:43] Art Bell:  
 That's right.
 
+[01:45:44] Caller 36 (John):  
+Yeah.
+
 [01:45:44] Art Bell:  
 Run like a deer.
 
@@ -2399,7 +2402,13 @@ And this is John in Las Vegas.
 Yes, John.
 
 [01:45:48] Caller 36 (John):  
-Hi, John. Is Mrs. Bell coming out to Pahrump?
+And-
+
+[01:45:49] Jane Bell:  
+Hi, John.
+
+[01:45:49] Caller 36 (John):  
+Is Mrs. Bell coming out to Pahrump?
 
 [01:45:52] Art Bell:  
 She is in Pahrump.

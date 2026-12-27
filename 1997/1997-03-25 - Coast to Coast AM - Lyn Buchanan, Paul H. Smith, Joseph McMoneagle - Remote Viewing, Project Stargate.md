@@ -278,10 +278,10 @@ And nobody that has a political career wants to be caught dead standing next to 
 All right, I'm not surprised. All three of you have now turned to civilian application for remote viewing. Are there ethical and moral limits, or if I walk into one of your organizations with a whole bundle of money, and I say, look, I want to know what Mitsubishi is going to produce in the following area, what they're doing, will you do that for me?
 
 [00:37:19] Lyn Buchanan:  
-This is Lyn. I have very definite moral and ethical limitations. There are certain things I will not teach, and basically, during the span of the course, just learning the basics, there is so much to learn that you don't really have time to learn all of those esoteric things anyway. Now, excuse me,
+This is Lyn. I have very definite moral and ethical limitations. There are certain things I will not teach, and basically, during the span of the course, just learning the basics, there is so much to learn that you don't really have time to learn all of those esoteric things anyway. Now, after-
 
 [00:37:45] Art Bell:  
-Lyn. Wait, wait. There are certain things you won't teach.
+Excuse me, Lyn. Wait, wait. There are certain things you won't teach.
 
 [00:37:51] Lyn Buchanan:  
 Oh, I do not even address the subject of remote influencing and won't.
@@ -290,7 +290,19 @@ Oh, I do not even address the subject of remote influencing and won't.
 Oh, all three of you, I take it, agree. Remote influencing, which means, by the way, folks, the ability at a distance to influence what somebody else actually does-in other words, not just read their mind, but influence their mind. That it is possible.
 
 [00:38:19] Lyn Buchanan:  
-Remember, it's not remote control; it's remote influence. I understand. Right. The go ahead, Lyn. I want to make one thing very clear. By the way, keeping the database, I kept all of the information on all of the projects, and at no time was there ever an official tasking to our unit or done by our unit involving remote influencing. Anything that was done was done by individuals on their own time, and there was some experimentation and so forth. But at no time were we ever tasked to do that.
+Remember, it's not remote control; it's remote influence.
+
+[00:38:24] Art Bell:  
+I understand.
+
+[00:38:25] Lyn Buchanan:  
+Right. The, um-
+
+[00:38:27] Joseph McMoneagle:  
+I've got- Go ahead, Lyn.
+
+[00:38:30] Lyn Buchanan:  
+I want to make one thing very clear. By the way, keeping the database, I kept all of the information on all of the projects, and at no time was there ever an official tasking to our unit or done by our unit involving remote influencing. Anything that was done was done by individuals on their own time, and there was some experimentation and so forth. But at no time were we ever tasked to do that.
 
 [00:39:04] Art Bell:  
 Well, would it be your view, Lyn, unofficially, that remote influencing is possible?
@@ -311,19 +323,43 @@ Uh huh, not me.
 I don't think any politician does. And of course, anytime you do something in government, there's always the chance of a leak and somebody finding out.
 
 [00:39:58] Art Bell:  
-But then again, they political death. Sure, but they don't want to get caught selling missiles to Iran either.
+But then again, they-
+
+[00:39:59] Lyn Buchanan:  
+It would be political death.
+
+[00:40:00] Art Bell:  
+Sure, but they don't want to get caught selling missiles to Iran either.
 
 [00:40:03] Joseph McMoneagle:  
 Well, yeah, and
 
 [00:40:04] Art Bell:  
-They did. That's right. Our government does lots of things that it might not otherwise want to get caught at. And the idea of being able to remotely influence Boris Yeltsin, or Saddam Hussein, or any of the other
+They did. That's right. Our government does lots of things that it might not otherwise want to get caught at. And the idea of being able to remotely influence Boris Yeltsin, or Saddam Hussein, or any of the other-
 
 [00:40:17] Joseph McMoneagle:  
-Big guys. This is Joe. I'd like to comment on that from a science standpoint. Sure. I, as I said before, I've been over 13 years with the Cognitive Sciences Lab, and there are a number of labs across America that involved in remote viewing research, and many of those labs have tried some experimentation in the remote influencing arena. There has been some very interesting and provocative results, which are still very much up in the air. So, if you were to say absolutely we can prove remote influencing, you would have to say no, we can't. But if you said that there probably that there is a high probability that it's possible, you would have to say yes, but all the research isn't in yet. That's right. So, based on that, I don't know how you would actually apply it and be expectant of a of an ability to validate the outcome.
+Well-
+
+[00:40:17] Art Bell:  
+Big guys.
+
+[00:40:19] Joseph McMoneagle:  
+This is Joe. I'd like to comment on that from a science standpoint.
+
+[00:40:22] Art Bell:  
+Sure.
+
+[00:40:23] Joseph McMoneagle:  
+I, as I said before, I've been over 13 years with the Cognitive Sciences Lab, and there are a number of labs across America that involved in remote viewing research, and many of those labs have tried some experimentation in the remote influencing arena. There has been some very interesting and provocative results, which are still very much up in the air. So, if you were to say absolutely we can prove remote influencing, you would have to say no, we can't. But if you said that there probably that there is a high probability that it's possible, you would have to say yes, but all the research isn't in yet.
+
+[00:41:03] Lyn Buchanan:  
+That's right.
+
+[00:41:04] Joseph McMoneagle:  
+So, based on that, I don't know how you would actually apply it and be expectant of a of an ability to validate the outcome.
 
 [00:41:16] Lyn Buchanan:  
-That's right, the experimentation I've done, the experimentation I know, is completely full of holes and could be shot down by, you know, junior woodchuck scientists. But I have done the experiments to my satisfaction. I now believe that it can be done and quite easily. But as far as proof, I'm still waiting for proof myself.
+That's right. And the experimentation I've done, the experimentation I know, is completely full of holes and could be shot down by, you know, junior woodchuck scientists. But I have done the experiments to my satisfaction. I now believe that it can be done and quite easily. But as far as proof, I'm still waiting for proof myself.
 
 [00:41:50] Art Bell:  
 Our president has done, from time to time, over the last several years, things that seem utterly uncharacteristic. Have any of you had anything to do with that?

@@ -224,13 +224,10 @@ It's an extreme of Christianity.
 Of course, and it transforms what I believe to be the most ethical and the most morally perfect document that has ever come to lie in the hands of man, which is the four Gospels.
 
 [00:25:47] Art Bell:  
-But there are those Whitley who would say, "In the
+But there are those, Whitley, who would say, "In the-"
 
 [00:25:49] Whitley Strieber:  
-Creed
-
-[00:25:49] Whitley Strieber:  
-Of hate," and I'm sorry, I just don't buy it.
+Into a creed of hate, and I'm sorry, I just don't buy it.
 
 [00:25:52] Art Bell:  
 I know, but they would say, "But in the service of God, you cannot be too extreme."

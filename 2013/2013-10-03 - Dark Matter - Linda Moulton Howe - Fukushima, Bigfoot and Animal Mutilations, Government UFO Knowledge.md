@@ -622,7 +622,10 @@ That's a big one. All right, here we go again.
 You're on the air with Linda Moulton Howe. Good evening.
 
 [03:01:31] Caller 4:  
-Hello, Linda Art. How are you doing?
+Hello, Linda, Art. How are you two doing?
+
+[03:01:34] Linda Moulton Howe:  
+Hello.
 
 [03:01:34] Art Bell:  
 Fine, thank you.

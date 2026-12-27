@@ -1526,7 +1526,7 @@ I'm sure that makes sense. I'll be looking forward to hearing it. I'm going to t
 All right, my friend. Thank you. I'm looking forward to it as well. Wildcard line, you're on the air. Hi.
 
 [01:43:06] Caller 13 (Stephen):  
-Yes, Stephen. How do you go? Well, tried to reach you before about the Antichrist.
+Yes, Stephen, San Diego. Well, tried to reach you before about the Antichrist.
 
 [01:43:12] Art Bell:  
 Oh yeah,
@@ -1538,7 +1538,7 @@ The Antichrist line.
 When I had the Antichrist line, yes.
 
 [01:43:15] Caller 13 (Stephen):  
-I mentioned a few things about that. Actually, in the Bible, it mentions that there's not just one Antichrist. In fact, it mentions.
+I was gonna mention a few things about that. Actually, in the Bible, it mentions that there's not just one Antichrist. In fact, it mentions.
 
 [01:43:26] Art Bell:  
 My show proved that without any problem at all, we had antichrist calling all night long.
@@ -1547,19 +1547,25 @@ My show proved that without any problem at all, we had antichrist calling all ni
 In fact, I mentioned in John or First John four, verse three or chapter four, verse.
 
 [01:43:38] Art Bell:  
-Yeah, please, please don't quote it to me.
+Yeah, please, please don't quote it to me. That there are-
 
 [01:43:40] Caller 13 (Stephen):  
-That there are says that there's many among them, or there will be, or they will be there, and.
+It says that there's many among them, or there will be, or they will be there, and.
 
 [01:43:46] Art Bell:  
 What do you figure? About 10% of them called me.
 
 [01:43:49] Caller 13 (Stephen):  
-No, well, it does mention also then that there's some were there. That then at that time, and basically it says that if you say that there is no Christ or Christ not God, come to her. That you join the ranks, right?
+No, well, it does mention also then that there's some were there. That then at that time, and basically it says that if you say that there is no Christ or Christ not God come to Earth-
+
+[01:44:03] Art Bell:  
+That you join the ranks.
+
+[01:44:03] Caller 13 (Stephen):  
+You're the Antichrist.
 
 [01:44:04] Art Bell:  
-I gotcha. Well, yeah, we had a full night of antichrist callers, and I mulled over that program for a long time after we did it, and when you think about it was a very meaningful program. Whether or not we heard from any real Antichrist is academic. What we did here, I think, would support years of study at one of our better academic institutions in the country. Period. Maybe even a whole new Brookings report. West of the Rockies, you're on the air. Hi. Going once, twice, three times. Gone. East of the Rockies, you're on the air.
+I gotcha. Well, yeah, we had a full night of antichrist callers, and I mulled over that program for a long time after we did it, and when you think about it was a very meaningful program. Whether or not we heard from any real Antichrist is academic. What we did hear, I think, would support years of study at one of our better academic institutions in the country. Period. Maybe even a whole new Brookings report. West of the Rockies, you're on the air. Hi. Going once, twice, three times. Gone. East of the Rockies, you're on the air.
 
 [01:44:56] Caller 14:  
 Good morning, Art.

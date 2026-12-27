@@ -515,7 +515,13 @@ I totally agree. Again, like I said, I don't know what his health and human serv
 Yeah.
 
 [00:34:10] Caller 10 (Stephen):  
-But Thompson doesn't really seem to be. He just seems to be sugarcoating it. Well, he's or more or less his opinions, I guess, or what information he has. Yeah, I totally. I can't sit and listen to him with any credibility on his part. I don't see it, and I don't. He's just contrary to everything that we've been hearing so far in regards to anthrax or any potential, any other potential threats.
+But Thompson doesn't really seem to be. He just seems to be sugarcoating it.
+
+[00:34:15] Art Bell:  
+Well, he's-
+
+[00:34:16] Caller 10 (Stephen):  
+Or more or less his opinions, I guess, or what information he has. Yeah, I totally. I can't sit and listen to him with any credibility on his part. I don't see it, and I don't. He's just contrary to everything that we've been hearing so far in regards to anthrax or any potential, any other potential threats.
 
 [00:34:37] Art Bell:  
 I think your observation really should be listened to by somebody in our government because his credibility, in my opinion as well, is less, not more, because of the way he over does it. He just over does it. I mean, every everybody, just about everybody knows we are facing a real threat. I mean, something really may or probably may happen.
@@ -524,16 +530,22 @@ I think your observation really should be listened to by somebody in our governm
 And just from similar to John Engler, he went just kind of changing welfare around in mental health services and put a lot of mentally ill people, maybe not totally on the streets, but living out of transient hotels, paying by the week. Maybe because certain institutions were closed down, lack of funding. But I guess my point on Tommy Thompson is I don't understand his qualifications, and he's not being honest and sugarcoating. And because maybe his lack of qualifications, he doesn't understand the threat, such as me, you, listeners, troubled Americans.
 
 [00:35:40] Art Bell:  
-Either that or he is actually delivering the message he's being asked to deliver. Although it just seems overdone to me, overdone to the point where you go, oh come on, you know. And if you're going, oh come on, then you're not buying it. And if you're not buying it, then it's not good propaganda, is it? Whole idea of propaganda is to have those in receipt in brief, Wildcard line, you're on the air. Hello,
+Either that or he is actually delivering the message he's being asked to deliver. Although it just seems overdone to me, overdone to the point where you go, oh come on, you know. And if you're going, oh come on, then you're not buying it. And if you're not buying it, then it's not good propaganda, is it? Whole idea of propaganda is to have those in receipt in belief. Wildcard line, you're on the air. Hello. Hi.
 
 [00:36:04] Caller 11 (Larry):  
-Hi, Larry. This is Larry from San Antonio, California.
+Hi, Art. This is Larry from San Anselmo, California.
 
 [00:36:07] Art Bell:  
 Hi, Larry.
 
 [00:36:08] Caller 11 (Larry):  
-And I have a couple of things. Number one, when you look at the Daschle letter that they've put on the newscast, right? The first thing that you realize is that the printing on that letter is not someone who first learned to write in Arabic.
+And I have a couple of things. Number one, when you look at the Daschle letter that they've put on the newscast-
+
+[00:36:16] Art Bell:  
+Right.
+
+[00:36:16] Caller 11 (Larry):  
+The first thing that you realize is that the printing on that letter is not someone who first learned to write in Arabic.
 
 [00:36:24] Art Bell:  
 It's block printing.
@@ -551,7 +563,13 @@ Pardon me?
 Anecdotal at best.
 
 [00:36:48] Caller 11 (Larry):  
-Yes, and also apparently 65% of these people's income come from opium fields, which they show on the news. They have them outlined in red. Yep. And then they say they're running out of military targets.
+Yes, and also apparently 65% of these people's income come from opium fields, which they show on the news. They have them outlined in red.
+
+[00:36:59] Art Bell:  
+Yep.
+
+[00:37:00] Caller 11 (Larry):  
+And then they say they're running out of military targets.
 
 [00:37:03] Art Bell:  
 Right.
