@@ -1513,10 +1513,10 @@ I'm south of Boston, going out towards the Cape. I live right, well, actually, o
 Oh, okay. I heard about you, Claire, and it provoked hours of conversation on this talk program, and I assume many others as well. If you can give us a little history, you received a transplant, but there must have been a lot that went before that for you. You began to get ill. How old are you now?
 
 [01:20:06] Claire Sylvia:  
-I'm—in a few days, I'll be fifty-seven.
+I'm—in a few days, I'll be 57.
 
 [01:20:09] Art Bell:  
-Fifty-seven, right. When did you begin to get ill?
+57, right. When did you begin to get ill?
 
 [01:20:16] Claire Sylvia:  
 I was diagnosed. Well, my first symptoms were in 1982. I'm a dancer, and I found it difficult suddenly to be dancing as much as I had been. Walking up small inclines, I get short of breath, and this went on and progressed for about a year until I finally went to the doctors and was diagnosed with something called PPH, primary pulmonary hypertension. Which turns out it is that is a rare lung disease, which eventually causes the heart, the right side of the heart, to go into failure.

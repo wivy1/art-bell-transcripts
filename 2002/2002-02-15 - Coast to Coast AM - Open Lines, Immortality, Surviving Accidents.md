@@ -1336,7 +1336,7 @@ What would I do? I think that I would probably try and learn as much as I possib
 That, my dear, is exactly the choice that last night's microbiologist told me we'll have in the next 10 or 20 years. So, how old are you now?
 
 [01:24:16] Caller 16:  
-Thirty-one.
+31.
 
 [01:24:16] Art Bell:  
 You'll make it.

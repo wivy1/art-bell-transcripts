@@ -116,7 +116,7 @@ Well, you've done a lot of what are called DXpeditions, right?
 That's one of the fun things that we have. I've had a life of adventure, mostly as a result of my interest in amateur radio, and getting on a ship and going to a desert island with five other guys for a few days to set up ham equipment on this island and make as many thousands of contacts as you can in that short period to give everybody a card saying I contacted that country. That's fun.
 
 [00:18:28] Art Bell:  
-You know, I think we talked about this before, Wayne. It seems like we did, but I've been a ham since I was twelve or just almost thirteen, and it there is a serious good old boys club in ham radio, and it's a kind of a networking deal. And frankly, Wayne, a lot of jobs that I've had in my life have been as a direct result of ham radio. You know, you run run into somebody who interviews you; he's a ham, and you've got the job.
+You know, I think we talked about this before, Wayne. It seems like we did, but I've been a ham since I was 12 or just almost 13, and it there is a serious good old boys club in ham radio, and it's a kind of a networking deal. And frankly, Wayne, a lot of jobs that I've had in my life have been as a direct result of ham radio. You know, you run run into somebody who interviews you; he's a ham, and you've got the job.
 
 [00:18:56] Wayne Green:  
 Oh, me too! My golly! For instance, I got interested in amateur radio teletype early on, and one of the teletype other teletype pioneers got me a job with the Guggenheim Museum on a Guggenheim grant, building a color organ. And if you're familiar with the Guggenheim Museum in New York and that strange mushroom shape, the reason that building was designed that way was to have that color organ as the center feature of the museum, and that's the project I was working on.
@@ -3619,7 +3619,7 @@ Well, I've got so much more to talk about. We need another 10 hours.
 Yeah, well, we'll do it again. We'll do it again. No problem.
 
 [02:39:55] Wayne Green:  
-Right. Okay. Because we haven't even gotten into education and what can be done about that. We haven't gotten into longevity, how people can live to be a hundred to 150 easily by making some small changes in their life, and on and on and on.
+Right. Okay. Because we haven't even gotten into education and what can be done about that. We haven't gotten into longevity, how people can live to be 100 to 150 easily by making some small changes in their life, and on and on and on.
 
 [02:40:09] Art Bell:  
 The only question I've got about that longevity thing, and we'll end it there, is does it require that you don't have fun? In other words, it seems like everything you do that is healthy for you supposedly is not fun or does not taste good.

@@ -2192,7 +2192,7 @@ Sure.
 Well, first of all, how old are you?
 
 [02:42:29] Kevin Warwick:  
-Forty-eight.
+48.
 
 [02:42:30] Caller 16:  
 Oh, okay. At least you're honest. The question I had for you was regarding the brain as a computer. How, like a piece of software, how fault tolerant is the brain when something sudden and unexpected happens?

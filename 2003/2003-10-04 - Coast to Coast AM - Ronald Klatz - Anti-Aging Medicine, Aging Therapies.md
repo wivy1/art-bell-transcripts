@@ -469,7 +469,7 @@ You get shots. You get shots of what?
 Well, it depends on what you're missing. Right now, the best we can do is we can look at an individual at any age. How old are you now, Art?
 
 [00:57:00] Art Bell:  
-Fifty-seven.
+57.
 
 [00:57:01] Ronald Klatz:  
 Ah, you're still a kid. You got plenty of time left. Okay, we're gonna let's say you were to come to one of the doctors from the American Academy of Anti-Aging Medicine.

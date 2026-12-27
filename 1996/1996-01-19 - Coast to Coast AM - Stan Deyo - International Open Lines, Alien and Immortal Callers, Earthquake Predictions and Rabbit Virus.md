@@ -2156,10 +2156,10 @@ Oh, that's correct. Yes. You're wasting your time with the animals. I mean, the 
 In Earth years, how old are you?
 
 [02:13:15] Caller 16:  
-I would say that I'm about your age, about fifty.
+I would say that I'm about your age, about 50.
 
 [02:13:19] Art Bell:  
-Fifty.
+50.
 
 [02:13:20] Caller 16:  
 That's correct.

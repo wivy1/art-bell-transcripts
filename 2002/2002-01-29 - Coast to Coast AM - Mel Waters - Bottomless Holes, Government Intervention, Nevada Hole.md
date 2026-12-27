@@ -551,7 +551,7 @@ Well, I'd leave a rich widow. You know, it's not really that concerns- You know,
 And how old are you?
 
 [00:39:09] Caller 6 (Leo):  
-Forty-three.
+43.
 
 [00:39:10] Art Bell:  
 It's a little early, like the last guy.

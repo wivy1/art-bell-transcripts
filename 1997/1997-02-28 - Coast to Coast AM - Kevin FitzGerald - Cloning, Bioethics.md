@@ -2442,10 +2442,10 @@ I would make all men slaves to women, and any men who we don't like will be thro
 How old are you?
 
 [03:21:55] Caller 30 (Mary):  
-Nineteen.
+19.
 
 [03:21:56] Art Bell:  
-You're nineteen.
+You're 19.
 
 [03:21:57] Caller 30 (Mary):  
 Yep.

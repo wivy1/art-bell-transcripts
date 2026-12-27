@@ -915,10 +915,10 @@ I think that so many social problems would just go away on their own, and so man
 How old are you?
 
 [01:31:30] Eric Brende:  
-Forty-three now.
+43 now.
 
 [01:31:31] Art Bell:  
-Forty-three. Well, as you get older, Eric, life seems to speed up.
+43. Well, as you get older, Eric, life seems to speed up.
 
 [01:31:38] Eric Brende:  
 Oh, I've noticed.

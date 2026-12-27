@@ -1537,7 +1537,7 @@ Jeff?
 Well, I was going to say to you - you said how old were you when you were there?
 
 [02:23:34] Caller 18:  
-Fifteen.
+15.
 
 [02:23:35] Jeffrey Wands:  
 So, I always find to be that when you're dealing with younger people and you're dealing with the so-called psychic world, there are these - you know - what we say, there's less guards up from that point, and it's quite possible that your consciousness or your psychic side was picking up on the fact that that could happen and it was going to happen. So, I would have to agree with you from the point of throwing the rock in the pond that that would be part of that ability to pick up things.

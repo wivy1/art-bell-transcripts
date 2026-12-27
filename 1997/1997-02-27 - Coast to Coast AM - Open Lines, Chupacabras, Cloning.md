@@ -1254,7 +1254,7 @@ Ah, yes.
 She's ugly. Well, she's has an ugly personality. Otherwise, she would be very good looking.
 
 [01:29:59] Art Bell:  
-Well, yeah, that's the way I look at it. I've got a photograph of her here. It never talks. It never gives me lip. It never says anything to me. It just sits there, looking really nice. And you know, this was, I think, when she was like about nineteen or twenty. Boy, did she have a baby, beautiful face. Oh, very beautiful, man or man. But yeah, I, you know, I know. I talk to a lot of industry inside people, and they say that she's got, she's really foul-tempered. you know, a brat. That's what they say. I don't. I don't know. Maybe. I mean, maybe she's all right.
+Well, yeah, that's the way I look at it. I've got a photograph of her here. It never talks. It never gives me lip. It never says anything to me. It just sits there, looking really nice. And you know, this was, I think, when she was like about 19 or 20. Boy, did she have a baby, beautiful face. Oh, very beautiful, man or man. But yeah, I, you know, I know. I talk to a lot of industry inside people, and they say that she's got, she's really foul-tempered. you know, a brat. That's what they say. I don't. I don't know. Maybe. I mean, maybe she's all right.
 
 [01:30:31] Caller 15:  
 Well, I can't imagine living with her. But again, Whitney Houston, I'm in love with you.

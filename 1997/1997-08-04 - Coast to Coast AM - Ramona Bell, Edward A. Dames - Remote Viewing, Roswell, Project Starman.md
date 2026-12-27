@@ -1472,10 +1472,10 @@ Our first father-son team.
 Really? How old is the son?
 
 [02:20:18] Ed Dames:  
-Thirty-two.
+32.
 
 [02:20:18] Art Bell:  
-Thirty-two? Huh?
+32? Huh?
 
 [02:20:20] Caller 5 (Richard and Charles):  
 Yes.

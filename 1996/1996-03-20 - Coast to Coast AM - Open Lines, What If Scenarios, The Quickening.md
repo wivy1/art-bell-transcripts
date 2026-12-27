@@ -1586,13 +1586,13 @@ Well, it's not impossible, Mike, because here you are.
 Wow. Well, how old do I sound to you?
 
 [02:06:39] Art Bell:  
-Twenty four.
+24.
 
 [02:06:40] Caller 24 (Mike):  
-I'm fifteen.
+I'm 15.
 
 [02:06:43] Art Bell:  
-You're fifteen.
+You're 15.
 
 [02:06:44] Caller 24 (Mike):  
 Yeah.

@@ -743,13 +743,13 @@ I knew the first time. I believe I was seven or eight that there was something a
 And this was at what age?
 
 [01:13:24] Harlot the Witch:  
-Thirteen at this time.
+13 at this time.
 
 [01:13:26] Art Bell:  
-Thirteen.
+13.
 
 [01:13:26] Harlot the Witch:  
-Right, I was thirteen at this time. Right.
+Right, I was 13 at this time. Right.
 
 [01:13:29] Art Bell:  
 And this was only because you had predicted your dad would be home late.

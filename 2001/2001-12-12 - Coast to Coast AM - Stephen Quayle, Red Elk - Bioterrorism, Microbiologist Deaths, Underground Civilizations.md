@@ -734,16 +734,16 @@ But this is not held by the American, North American Indians alone. This is also
 Might I ask you? You say you trained for 40 years.
 
 [00:57:04] Red Elk:  
-Forty-one.
+41.
 
 [00:57:05] Art Bell:  
-Forty. Excuse me, forty-one. How old are you now? Might I ask?
+40. Excuse me, 41. How old are you now? Might I ask?
 
 [00:57:09] Red Elk:  
-In June I will be sixty.
+In June I will be 60.
 
 [00:57:11] Art Bell:  
-Sixty. So would you be considered an elder?
+60. So would you be considered an elder?
 
 [00:57:17] Red Elk:  
 I am told, my friend, that I am an elder to the elders, a grandfather to the grandfathers. I don't know. It. Do I consider myself an elder? I consider myself, in truth, a dingbat.

@@ -4286,7 +4286,7 @@ Yeah. What did you think?
 I thought it was it's still there. I mean, I haven't cleared it out yet. your young it said your youngest listener.
 
 [04:36:41] Caller 34:  
-Yeah, I started listening when I was ten.
+Yeah, I started listening when I was 10.
 
 [04:36:43] Art Bell:  
 Yes.
@@ -4298,7 +4298,7 @@ Yeah, I got hooked on your program.
 And now you are how old?
 
 [04:36:48] Caller 34:  
-Thirteen.
+13.
 
 [04:36:49] Art Bell:  
 Do you want to make a prediction? It's your one opportunity.

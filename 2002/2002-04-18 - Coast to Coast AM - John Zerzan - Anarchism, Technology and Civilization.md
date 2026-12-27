@@ -1523,7 +1523,7 @@ No, that's- no, it's a specifically German product. But I mean, the wars rage al
 But brass tacks here, John. If you had been alive- I don't know, how old were you?
 
 [02:34:18] John Zerzan:  
-Fifty-eight.
+58.
 
 [02:34:18] Art Bell:  
 Oh, you're 58, older than I am. Wow.

@@ -1009,10 +1009,10 @@ Humor me.
 Yes, this or these so-called people of-I don't even like using that term, believe it or not-but these people of which we speak are not superhuman; they are mortal human beings. They only have superior intuitive capabilities, and I'll prove that to you now. I'm going to ask you a question, Arthur, and you're going to be able to answer it for me. How old am I, Arthur?
 
 [01:23:21] Art Bell:  
-Thirty-seven.
+37.
 
 [01:23:23] Caller 5:  
-Close, very close. I'm thirty-six. What made you say thirty-seven? I'm very taken back by that.
+Close, very close. I'm 36. What made you say 37? I'm very taken back by that.
 
 [01:23:32] Art Bell:  
 Are you really? Well, what do you mean? You said the Antichrist will be someone with special intuitive powers.

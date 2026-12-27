@@ -292,10 +292,10 @@ Oh, okay. It was.
 We do have a tower. There's a tower as you come into town from the California side. That would be KNYE's tower, and then there's one here at my house as well. So towers all over the place. Anyway, David. Apparently, let me read this. It says David Sereda will present a fraction of the total video-taped disclosure of a 72-year-old Bushman, Lockheed Martin senior researcher scientist of 20 years, program manager, top secret clearance, former employee of Howard Hughes, Texas Instruments, General Dynamics, and more. He designed the Redeye missile, now the Stinger missile, infrared FLIR systems, and most importantly, he claims he reversed-he didn't-it's nothing but a claim-he reverse engineered anti-gravity and UFO technology. Now, this man is 72 years old presently. Is that correct?
 
 [00:43:16] David B. Sereda:  
-Seventy-three.
+73.
 
 [00:43:18] Art Bell:  
-Seventy-three now.
+73 now.
 
 [00:43:19] David B. Sereda:  
 Yes.

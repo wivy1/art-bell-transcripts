@@ -3320,10 +3320,10 @@ Okay, man. Well, there you are. He did peyote and stuff like that. Okay, there h
 How old are you?
 
 [02:14:12] Dallas Thompson:  
-Thirty-one.
+31.
 
 [02:14:13] Art Bell:  
-He's thirty-one and he's done everything.
+He's 31 and he's done everything.
 
 [02:14:14] Caller 11 (Madeline):  
 I'm 31 and I've done everything too.

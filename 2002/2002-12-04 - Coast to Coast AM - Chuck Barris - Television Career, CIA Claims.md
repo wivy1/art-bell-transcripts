@@ -644,10 +644,10 @@ Well, you know, I again I don't think this is a great attitude. I mean, you go u
 No, that's fine.
 
 [00:34:57] Chuck Barris:  
-I go out on television, and you're out there. These people feel that they have a kind of familiarity with you, and you should accept that, and there shouldn't be anything wrong with that, and you actually should embrace it. I mean, this is what you're doing, and these people, everybody's got a right to feel that way. Why you should feel angry about it and something like that? I again, I don't think it's right. Yet that's what I did. That was the reaction I had. Like leave me alone. You know, I just want to eat my little sandwich and have a cup of coffee here. Which is again, I think wrong. I don't know if I'll ever. You were talking about my age. I'm seventy three.
+I go out on television, and you're out there. These people feel that they have a kind of familiarity with you, and you should accept that, and there shouldn't be anything wrong with that, and you actually should embrace it. I mean, this is what you're doing, and these people, everybody's got a right to feel that way. Why you should feel angry about it and something like that? I again, I don't think it's right. Yet that's what I did. That was the reaction I had. Like leave me alone. You know, I just want to eat my little sandwich and have a cup of coffee here. Which is again, I think wrong. I don't know if I'll ever. You were talking about my age. I'm 73.
 
 [00:35:38] Art Bell:  
-Seventy three.
+73.
 
 [00:35:39] Chuck Barris:  
 Yeah. If I had it to do over again, if I would be real friendly with everybody on the street.

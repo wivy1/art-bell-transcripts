@@ -3213,7 +3213,7 @@ Oh, pretty good. But that one did scare me.
 Oh boy. Oh boy.
 
 [03:06:44] Caller 35 (Mary):  
-I can just imagine that. If mine scared me, that one scared me more. Now this happened when I was about eighteen, nineteen. It was about 3:30 in the morning, I guess, and it was wintertime.
+I can just imagine that. If mine scared me, that one scared me more. Now this happened when I was about 18, 19. It was about 3:30 in the morning, I guess, and it was wintertime.
 
 [03:06:58] Art Bell:  
 Kind of like about now.

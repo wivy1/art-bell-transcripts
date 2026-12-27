@@ -3276,7 +3276,7 @@ Right.
 Could I go up to that car? Could I open that door? I don't. I think tough luck, girls. I'm out of there.
 
 [03:15:26] Caller 27 (Craig):  
-I think I would agree with you. I mean, it's he wasn't aware of the folklore until you know after you know he had talked to his grandfather. He, I guess, you know, I went to Hawaii when I was about ten or eleven, and we, my family and I, had toured some cemeteries, and I remember specifically the guide saying, "Stay on the path, never touch the food." And it was funny thing I've ever seen. You know, they people put McDonald's bags with you know Quarter Pounder with cheese next to the gravesites because they believe that the deceased still eat and need food and water and drink and they need company and conversation.
+I think I would agree with you. I mean, it's he wasn't aware of the folklore until you know after you know he had talked to his grandfather. He, I guess, you know, I went to Hawaii when I was about 10 or 11, and we, my family and I, had toured some cemeteries, and I remember specifically the guide saying, "Stay on the path, never touch the food." And it was funny thing I've ever seen. You know, they people put McDonald's bags with you know Quarter Pounder with cheese next to the gravesites because they believe that the deceased still eat and need food and water and drink and they need company and conversation.
 
 [03:16:02] Art Bell:  
 Well, I can understand that a good Quarter Pounder every now and then here or there would certainly make sense. You have any idea, just out of curiosity, why so many stories like this come from the islands? Why there are so many Hawaiian stories?

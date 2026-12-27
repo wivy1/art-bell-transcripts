@@ -1303,10 +1303,10 @@ Hi, Art. This is Kayla from Harrisburg, Oregon.
 Kayla. Yeah. Welcome to the program. How old are you, Kayla? You sound very young. How old?
 
 [01:32:29] Caller 12 (Kayla):  
-Thirteen.
+13.
 
 [01:32:30] Art Bell:  
-You're thirteen.
+You're 13.
 
 [01:32:31] Caller 12 (Kayla):  
 Yeah.

@@ -26,10 +26,10 @@ Well, better than some other places. Put it that way.
 That's right. All right, Al. How? Tell me something. How old are you now, Al?
 
 [00:05:26] Al Bielek:  
-Well, according to my birth certificate, as Al Bielek, I will be seventy the end of this month.
+Well, according to my birth certificate, as Al Bielek, I will be 70 the end of this month.
 
 [00:05:30] Art Bell:  
-Seventy, huh?
+70, huh?
 
 [00:05:31] Al Bielek:  
 Yeah.

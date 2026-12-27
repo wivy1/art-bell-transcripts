@@ -2212,7 +2212,7 @@ Yes, not a.
 Well, that's a big missing piece of your butt.
 
 [02:53:38] Caller 21:  
-Yeah. Well, well, good stranger. When I was about eighteen or nineteen.
+Yeah. Well, well, good stranger. When I was about 18 or 19.
 
 [02:53:44] Art Bell:  
 Yes.

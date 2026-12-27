@@ -1921,10 +1921,10 @@ Yeah, it's possible, and if we could just do it and get it on film and everythin
 Well, you start changing, you know, as you get older, and you start. How old are you now?
 
 [01:59:37] Robert W. Morgan:  
-Sixty-six.
+66.
 
 [01:59:39] Art Bell:  
-Oh, you are sixty-six. Then you know better than we do.
+Oh, you are 66. Then you know better than we do.
 
 [01:59:41] Robert W. Morgan:  
 Hell, I am meaner than Kent. I bicycle. I run. I fight. You name it. I do it all. Age, a lot of ways, I think, is a mindset. I've been blessed, or whatever you want to call it, with absolute perfect health, and I'm as strong as I am now as I was when I was 30, 35.

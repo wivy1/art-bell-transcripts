@@ -1334,7 +1334,7 @@ Yeah, in the country here.
 All right.
 
 [01:31:26] Caller 11:  
-My dad is very unemotional, and he's not into any anything really except for teeth, you know. He's a dentist. But I asked him the other day, "Do you believe in UFOs?" And he said, "Well, I've seen one." And I said, "What?" And he said, "Well, when I was nine years old," when he lived in South Africa, he was laying under a tree and he saw a thing in the sky and it was going too fast. So he knew, you know, it was. They didn't have that back then. He's sixty. He just turned sixty. And he, I said, "Well, what did it look like?" You know? He said, "A cigar." And it was going real fast.
+My dad is very unemotional, and he's not into any anything really except for teeth, you know. He's a dentist. But I asked him the other day, "Do you believe in UFOs?" And he said, "Well, I've seen one." And I said, "What?" And he said, "Well, when I was nine years old," when he lived in South Africa, he was laying under a tree and he saw a thing in the sky and it was going too fast. So he knew, you know, it was. They didn't have that back then. He's 60. He just turned 60. And he, I said, "Well, what did it look like?" You know? He said, "A cigar." And it was going real fast.
 
 And so, anyways, the other day, about June or so, I saw this like round thing. It was like, well, since I've started listening to your program, I've heard other people say these, you know, green fireballs, and that's what I saw. And so, what are the, you know?
 

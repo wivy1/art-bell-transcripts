@@ -402,7 +402,7 @@ Hey, how old are you?
 How old do you think I am?
 
 [00:35:13] Caller 6 (Gale):  
-Forty two.
+42.
 
 [00:35:15] Art Bell:  
 Yep, that's it.
@@ -411,7 +411,7 @@ Yep, that's it.
 No.
 
 [00:35:17] Art Bell:  
-Forty-two.
+42.
 
 [00:35:18] Caller 6 (Gale):  
 No, you're not.

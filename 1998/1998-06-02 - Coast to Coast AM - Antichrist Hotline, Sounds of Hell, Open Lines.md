@@ -2740,7 +2740,7 @@ Since the age of 12.
 And your age now?
 
 [02:03:57] Caller 34 (Nick):  
-Thirty-five.
+35.
 
 [02:03:59] Art Bell:  
 That's about the right age. And you're certain of this? There is no.

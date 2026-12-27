@@ -376,7 +376,7 @@ Flames were shooting out of it. It had like a huge, not like a halo, but more li
 How old were you when this occurred?
 
 [00:29:09] Sarah:  
-Twenty-seven.
+27.
 
 [00:29:12] Art Bell:  
 Phew. All right. So here comes a creature that looks what like a dragon, or is there any way to describe?

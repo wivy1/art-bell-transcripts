@@ -1195,10 +1195,10 @@ Which is fairly close to us, and I think that when the discipline authority was 
 Something more has changed. How old are you?
 
 [01:31:30] Caller 13 (Joanne):  
-Fifty-five.
+55.
 
 [01:31:32] Art Bell:  
-All right, good. We're about same age. Do you remember when you were eleven?
+All right, good. We're about same age. Do you remember when you were 11?
 
 [01:31:36] Caller 13 (Joanne):  
 Yes.
