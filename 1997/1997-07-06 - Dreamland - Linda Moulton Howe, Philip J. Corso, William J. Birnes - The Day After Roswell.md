@@ -245,13 +245,13 @@ What I'm suggesting is that the Germans themselves told us that they had alien t
 Yes, and that's right. That would have been their own. That would have been prior to our acquisition of any of that.
 
 [00:48:17] William J. Birnes:  
-Correct. Herman Oberth, who was on Colonel Corso's basically his ad hoc brain trust inside R and D, told the Colonel directly that the Germans had that technology.
+Correct. Hermann Oberth, who was on Colonel Corso's basically his ad hoc brain trust inside R and D, told the Colonel directly that the Germans had that technology.
 
 [00:48:30] Art Bell:  
 Do we know how they acquired it?
 
 [00:48:31] Linda Moulton Howe:  
-All right. I just want to put one thing in here. It was Hermann Oberth who was referenced in the very important Keyhoe books as having knowledge of researching where the source of this non-human intelligence might be was Herman Oberth, who was talking to Keyhoe, right from that whole period of time that Keyhoe wrote about. And if everybody would go back and read Keyhoe books, they would begin to see that the pattern of what Colonel Corso and William Birnes are describing right now is laid out in another direction.
+All right. I just want to put one thing in here. It was Hermann Oberth who was referenced in the very important Keyhoe books as having knowledge of researching where the source of this non-human intelligence might be was Hermann Oberth, who was talking to Keyhoe, right from that whole period of time that Keyhoe wrote about. And if everybody would go back and read Keyhoe books, they would begin to see that the pattern of what Colonel Corso and William Birnes are describing right now is laid out in another direction.
 
 [00:49:05] Art Bell:  
 All right, Linda. But my question is this: Maybe we can get a simple answer. It is suggested or said that the Germans had alien technology before we did, and my question is simply: Can anybody describe to me how the Germans acquired that, or do we simply know they have it and we don't know how they got it?

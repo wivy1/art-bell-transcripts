@@ -683,7 +683,7 @@ Well, yeah. As soon as it turned bright red and started coming up our way, we we
 Yeah.
 
 [01:20:46] Tim:  
-So we maneuvered that car around and we turned around and we made our way back to Signet Road as fast as we possibly could. And I'm not even kidding. I was hoping that I would get pulled over by a you know by a police officer. I was hoping. I was begging for it.
+So we maneuvered that car around and we turned around and we made our way back to Cygnet Road as fast as we possibly could. And I'm not even kidding. I was hoping that I would get pulled over by a you know by a police officer. I was hoping. I was begging for it.
 
 [01:21:00] Denise:  
 All right, this is a very rural area.

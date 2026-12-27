@@ -185,7 +185,7 @@ Very good. Hold tight. We're at the bottom of the hour. We'll be right back. Thi
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:52] Art Bell:  
-It certainly is. Good morning, everybody. I'm Art Bell. My guest is Robert Anton Wilson, a true Discordian, and if I got my Flynts and Guccione's mixed up, of course it was Flint for Hustler and Guccione for Penthouse, and Mr. Guccione's magazine would like to interview me, and I said, "Fine, let me interview him. We'll trade interviews. Be interesting. People out on the edge-they're always interesting. Robert Anton Wilson is definitely one of those. We'll get back to him in a moment. Back now to Robert Anton Wilson. Robert, hi there.
+It certainly is. Good morning, everybody. I'm Art Bell. My guest is Robert Anton Wilson, a true Discordian, and if I got my Flynts and Guccione's mixed up, of course it was Flynt for Hustler and Guccione for Penthouse, and Mr. Guccione's magazine would like to interview me, and I said, "Fine, let me interview him. We'll trade interviews. Be interesting. People out on the edge-they're always interesting. Robert Anton Wilson is definitely one of those. We'll get back to him in a moment. Back now to Robert Anton Wilson. Robert, hi there.
 
 [00:21:32] Robert Anton Wilson:  
 Hi.

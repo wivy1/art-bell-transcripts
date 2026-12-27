@@ -349,22 +349,22 @@ Uh huh.
 Where do you say you're calling from?
 
 [00:39:03] Caller 5:  
-I'm calling from Reading, California.
+I'm calling from Redding, California.
 
 [00:39:05] Art Bell:  
-Reading, yes.
+Redding, yes.
 
 [00:39:06] Caller 5:  
 Mm
 
 [00:39:06] Art Bell:  
-The area near the Reading Ripple, we call it. Have you heard of that?
+The area near the Redding Ripple, we call it. Have you heard of that?
 
 [00:39:10] Caller 5:  
 No, I haven't.
 
 [00:39:11] Art Bell:  
-You haven't heard of the Reading Ripple?
+You haven't heard of the Redding Ripple?
 
 [00:39:13] Caller 5:  
 No.
@@ -382,7 +382,7 @@ You're only 30. Well, that might account for it.
 Yeah.
 
 [00:39:19] Art Bell:  
-But things come through the Reading Ripple.
+But things come through the Redding Ripple.
 
 [00:39:24] Caller 5:  
 Ooh.

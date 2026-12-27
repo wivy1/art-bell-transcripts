@@ -1255,7 +1255,7 @@ That's right, and we're seeing that because we live here in it, and I've lived h
 Well, I can tell you something.
 
 [01:52:47] Dannion Brinkley:  
-That is just another part about what is happening to everybody. James Redfield, I've been, because see, I get involved in it. I don't hide from these things. There is a group that is in Washington D.C. I'm working with James Redfield and Stephen Seagal of the Action Heroes.
+That is just another part about what is happening to everybody. James Redfield, I've been, because see, I get involved in it. I don't hide from these things. There is a group that is in Washington D.C. I'm working with James Redfield and Steven Seagal of the Action Heroes.
 
 [01:53:05] Art Bell:  
 Oh yes,

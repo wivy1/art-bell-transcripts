@@ -1774,7 +1774,7 @@ She said that in a planet that is dense, that they need a they would take an ele
 I've got you. All right. Thank you. We'll be back.
 
 [01:50:32] Art Bell:  
-Well, good morning. What shall we call this? Interviews with vampires. Nobody else does this kind of thing, far as I know, except Ann Rice, and she only writes about it. Oh man, weird, weird stuff. So we've got a vampire line open at area code 702-727-1222, 702-727-1222, and we go back to that line now. You're on the air.
+Well, good morning. What shall we call this? Interviews with vampires. Nobody else does this kind of thing, far as I know, except Anne Rice, and she only writes about it. Oh man, weird, weird stuff. So we've got a vampire line open at area code 702-727-1222, 702-727-1222, and we go back to that line now. You're on the air.
 
 [01:51:07] Caller 21:  
 Hello,
