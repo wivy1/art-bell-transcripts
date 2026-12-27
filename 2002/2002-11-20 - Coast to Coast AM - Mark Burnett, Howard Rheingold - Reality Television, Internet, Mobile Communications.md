@@ -1104,16 +1104,34 @@ Well, so do you either participate in this technology, sort of saying, "All righ
 Well, you know, actually, the real terrorists they use encryption. They're not going to be so easy to trace. They use codes that make it difficult to identify them. Ordinary citizens, it's perfectly legal, could use encryption to protect our privacy. What we're seeing is a division not between those who can afford to have technology and those who can't afford to have it. We're seeing a division between those who know how to use technology to their benefit and those who don't. And increasingly, I think that division is based on age. Those 15-year-olds in Japan, in Korea, in Finland, in Brazil, in Turkey, they're the ones who know how to use the advanced features on their phones.
 
 [01:40:53] Art Bell:  
-Yeah, fine. Well, suppose I made a case to you that if you, Howard Rheingold, use PGP to send somebody a letter or an email across the country, maybe your publisher. What do I know? And that's a very anti-American thing to do because that'll make it hard on our Defense Department to decode the damn thing. Our computers will get taken up, and they're going to be looking for people doing bad stuff. But you're sending PGP over, and they're having a headache with it, and they're thinking, "Oh, what's this?" You know.
+Yeah, fine. Well, suppose I made a case to you that if you, Howard Rheingold, use PGP to send somebody a letter or an email across the country, maybe your publisher. What do I know? And that's a very anti-American thing to do because that'll make it hard on our Defense Department to decode the damn thing. Our computers will get taken up, and they're going to be looking for people who are doing bad stuff. But you're sending PGP over, and they're having a headache with it, and they're thinking, "Oh, what's this?" You know.
 
 [01:41:28] Howard Rheingold:  
-Well, you mentioned the Fourth Amendment, and that's the one that the founding fathers put into the Constitution. It said law enforcement should have the right to search and seize evidence if they have reasonable cause to believe that a crime is being committed. And I think that's there's the problem. Do we assume that all citizens are criminals in order to catch a few dangerous ones? And if we do that, we will protect ourselves perhaps against dangerous acts.
+Well, you mentioned the Fourth Amendment, and that's the one that the founding fathers put into the Constitution. It said law enforcement should have the right to search and seize evidence if they have reasonable cause to believe that a crime is being committed.
+
+[01:41:45] Art Bell:  
+Uh-huh.
+
+[01:41:45] Howard Rheingold:  
+And I think that that's- There's the problem. Do we assume that all citizens are criminals in order to catch a few dangerous ones? And if we do that, we will protect ourselves perhaps against dangerous acts, but-
 
 [01:41:59] Art Bell:  
 We're already starting to do that, Howard.
 
 [01:42:01] Howard Rheingold:  
-Exactly. What kind of world are we going to be living in then? If I use encryption, that makes me a target. If a million people use encryption, again, collective action, then that, that is, I think, a way of securing some liberties. Believe me, the terrorists, they are already using encryption, not the kind of encryption that you can detect, but codes that they have agreed upon. So I'm, you know, get me a dozen eggs and some milk from the corner store.
+Exactly. What kind of world are we going to be living in then?
+
+[01:42:06] Art Bell:  
+Yeah.
+
+[01:42:06] Howard Rheingold:  
+If I use encryption, that makes me a target. If a million people use encryption, again, collective action, then that, that is, I think, a way of securing some liberties. Believe me, the terrorists, they are already using-
+
+[01:42:25] Art Bell:  
+Using encryption.
+
+[01:42:25] Howard Rheingold:  
+Not the kind of encryption that you can detect, but codes that they have agreed upon. So I'm, you know, get me a dozen eggs and some milk from the corner store.
 
 [01:42:35] Art Bell:  
 So then, should we have been screaming bloody murder? Stop this before it's passed. Don't let this happen. It's the end of our personal rights, eventually our Fourth Amendment privileges, it's gone. It's gone. It's the end of it. Should we have been shouting?
@@ -1146,19 +1164,67 @@ Yes, indeed.
 They are being replaced. In fact, the Gillette manufacturing company announced today that they are buying 500 million, half a billion of these little chips. They're called radio frequency ID tags to install on objects. They're smarter than barcodes because they can sense the environment.
 
 [01:46:20] Art Bell:  
-They can sense the environment. They're implanting people now. Oh yes. What is it with VeriChip or some company like that? They're implanting people now with discounts to the first 50,000 people who get implants.
+Well, hell, hell, Howard.
+
+[01:46:20] Howard Rheingold:  
+They can sense the environment. They can communicate.
+
+[01:46:22] Art Bell:  
+They're implanting people now.
+
+[01:46:25] Howard Rheingold:  
+Oh yes.
+
+[01:46:25] Art Bell:  
+What is it with VeriChip or some company like that? They're implanting people now with discounts
+
+[01:46:29] Howard Rheingold:  
+Oh yes.
+
+[01:46:29] Art Bell:  
+To the first 50,000 people who get implants.
 
 [01:46:31] Howard Rheingold:  
-Yes, that's right. So the generic name for this kind of environment is pervasive computing. The objects around us, the places we go, are going to have information embedded in them, and they're going to sense information about the environment. Again, I think as well as dangers, there are opportunities here. You could take your telephone and say, I just got to town. How do I get to Fifth and Main from where I am now, wherever that is, and get a little map. And by the way, what's the crime rate at Fifth and Main? What kind of businesses do they have at Fifth and Main? Yep. Or point your telephone down the street and say, Is there a good Chinese restaurant in this direction, or is there one that's recommended by Zagat's, or one that's recommended by my friends, or point it at a book in a bookstore and say, well, what does the New York Times say about this? What does Art Bell say about this? And what does my bookstore in Iowa have to say about this? Those are all possible today. In fact, I had a remarkable experience about two weeks ago. A friend of mine had taken a. You can buy a barcode reader for about $150.
+Yes, that's right. So the generic name for this kind of environment is pervasive computing.
+
+[01:46:40] Art Bell:  
+Ah.
+
+[01:46:41] Howard Rheingold:  
+The objects around us, the places we go, are going to have information embedded in them, and they're going to sense information about the environment. Again, I think as well as dangers, there are opportunities here. You could take your telephone and say, I just got to town. How do I get to Fifth and Main from where I am now, wherever that is?
+
+[01:47:02] Art Bell:  
+Uh-huh.
+
+[01:47:03] Howard Rheingold:  
+And get a little map. And by the way, what's the crime rate at Fifth and Main? What kind of businesses do they have at Fifth and Main?
+
+[01:47:10] Art Bell:  
+Yep.
+
+[01:47:10] Howard Rheingold:  
+Or point your telephone down the street and say, Is there a good Chinese restaurant in this direction, or is there one that's recommended by Zagat's, or one that's recommended by my friends?
+
+[01:47:21] Art Bell:  
+Uh-huh.
+
+[01:47:22] Howard Rheingold:  
+Or point it at a book in a bookstore and say, well, what does the New York Times say about this? What does Art Bell say about this? And what does my bookstore in Iowa have to say about this? Those are all possible today. In fact, I had a remarkable experience about two weeks ago. A friend of mine had taken a. You can buy a barcode reader for about $150.
 
 [01:47:47] Art Bell:  
-Yeah,
+Yes.
 
 [01:47:47] Howard Rheingold:  
-And he connected it to a handheld PC that had a wireless connection on it, internet connection on it.
+And he connected it to a handheld PC
+
+[01:47:50] Art Bell:  
+Uh-huh.
+
+[01:47:51] Howard Rheingold:  
+That had a wireless connection on it, internet connection on it.
 
 [01:47:54] Art Bell:  
-Yeah,
+Yes.
 
 [01:47:54] Howard Rheingold:  
 And wrote a little code that connects the information you get from the barcode. There's something called the Universal Product Code database.
@@ -1167,7 +1233,13 @@ And wrote a little code that connects the information you get from the barcode. 
 Right.
 
 [01:48:02] Howard Rheingold:  
-Tells you who manufactured it, what it weighs, and what its ingredients are. To Google, the search engine.
+Tells you who manufactured it and what it weighs, and what its ingredients are.
+
+[01:48:06] Art Bell:  
+Uh-huh.
+
+[01:48:09] Howard Rheingold:  
+To Google, the search engine.
 
 [01:48:10] Art Bell:  
 Tickling the tummy of the beast, huh, Howard?
