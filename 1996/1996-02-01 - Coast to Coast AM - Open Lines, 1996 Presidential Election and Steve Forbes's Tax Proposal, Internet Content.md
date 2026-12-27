@@ -1137,13 +1137,19 @@ Well, because of them, they've got four. We've got four plans, and no one can be
 Well, yeah, but suppose let's say you can't afford it, so you drop it. Okay, you're uninsured now. You get the big C. You come down with cancer. Well, according to the way I'm reading this, you can go back and get your insurance after you've got the cancer, and they can't turn you down.
 
 [01:02:34] Caller 10 (Forrest):  
-Yeah, that's well, that's the way it works.
+Yeah, that's-
 
 [01:02:36] Art Bell:  
-Oh, yeah. Well, that's a good deal. That's
+Well, that's a-
+
+[01:02:36] Caller 10 (Forrest):  
+That's the way it works.
+
+[01:02:37] Art Bell:  
+Oh, yeah. Well, that's a good deal.
 
 [01:02:38] Caller 10 (Forrest):  
-Not the way we were raised.
+That's not the way we were raised.
 
 [01:02:39] Art Bell:  
 That's a good deal for you. That isn't. Yeah, it voids the whole concept of insurance. It's not insurance. It's a national, socialized healthcare plan.
@@ -2006,9 +2012,15 @@ Right.
 I could get the figures, but it's a crooked deal.
 
 [01:38:41] Art Bell:  
-Well, unless you have the figures, I think it's unfair of you to say that. You said you're an accountant, so give me the go ahead.
+Well, unless you have the figures, I think it's unfair of you to say that. You said you're an accountant, so give me the-
 
 [01:38:48] Caller 20 (Jim):  
+We-
+
+[01:38:49] Art Bell:  
+Go ahead.
+
+[01:38:49] Caller 20 (Jim):  
 I'll go get them. They're they're. I would. I'll go get them right now. Can you put me on hold?
 
 [01:38:53] Art Bell:  
@@ -2459,16 +2471,16 @@ One quick question, though, I do have for you, and I'll hang up and get your ans
 Well, I'm against it for Nevada.
 
 [01:49:26] Caller 23 (Matt):  
-I'm sure.
+I'm sure. That's interesting.
 
 [01:49:27] Art Bell:  
-We we don't have a lot. You
+We we don't have a lot of-
 
 [01:49:29] Caller 23 (Matt):  
-Don't need it,
+You don't need it, do you?
 
 [01:49:29] Art Bell:  
-Do you? No, we don't need it here. But as for your area, well, well, he's gone. As for other areas, I'm against it. You know, it's not moral. I think you people really ought to think about this before you indulge it, before you allow it to occur in your area. Who knows what kind of stuff it might bring with it. Think of how it might erode your morals to have gambling in your area. There's only one place where gambling ought to be, and that's in Nevada. They ought to even outlaw New Jersey, as far as I'm concerned. You see, here in Nevada, we have no income tax, state income tax. You know why? Because of gambling. Because of all the Californians and all the rest of you that come into Nevada. And leave with us sufficient revenue, so the state does not have to reach into our pockets.
+No, we don't need it here. But as for your area, well, well, he's gone. As for other areas, I'm against it. You know, it's not moral. I think you people really ought to think about this before you indulge it, before you allow it to occur in your area. Who knows what kind of stuff it might bring with it. Think of how it might erode your morals to have gambling in your area. There's only one place where gambling ought to be, and that's in Nevada. They ought to even outlaw New Jersey, as far as I'm concerned. You see, here in Nevada, we have no income tax, state income tax. You know why? Because of gambling. Because of all the Californians and all the rest of you that come into Nevada. And leave with us sufficient revenue, so the state does not have to reach into our pockets.
 
 And so, as far as I'm concerned, in every other place but here, it's immoral, and wrong, and should be outlawed. Shouldn't be on the rivers. Shouldn't have it on the Native American reservations. I am against gambling anywhere in America, but right here, where it works very well. Thank you. You asked. We'll be back.
 
@@ -2702,10 +2714,10 @@ Charlie, if I were a political prognostologist, I would pronounce you terminal.
 Well, I would say I would say if you honestly if you honestly sit there and you honestly believe that Forbes would stand any kind of a chance a of getting the nomination, which he won't, and b of beating Bill Clinton, you got you got a very, very serious problem.
 
 [02:03:33] Art Bell:  
-Well, that's what of course that's what you really mean, and you're you're and I can always tell when I'm hitting the mark because you come in here sort of with a higher tone of voice, all concerned, laughing it off, three octaves higher than you. No,
+Well, that's what of course that's what you really mean, and you're you're and I can always tell when I'm hitting the mark because you come in here sort of with a higher tone of voice, all concerned, laughing it off, three octaves higher than you ought to be.
 
 [02:03:45] Caller 26 (Charlie):  
-You want to know you want to know the candidate that the Clinton people fear most. This is what every political expert in the country is saying is Lamar Alexander.
+No, you want to know you want to know the candidate that the Clinton people fear most. This is what every political expert in the country is saying is Lamar Alexander.
 
 [02:03:54] Art Bell:  
 Well, that may be so.
@@ -2717,16 +2729,16 @@ Common sense should tell you that Lamar Alexander would be the strongest candida
 In a lot of ways, he might be, but
 
 [02:04:02] Caller 26 (Charlie):  
-What happened?
+But what hap- But-
 
 [02:04:03] Art Bell:  
 But he has not caught fire.
 
 [02:04:04] Caller 26 (Charlie):  
-But I think why hasn't he caught fire? Because I think it shows you how extremist the Republican Party's got. You know, you look at you look at that's
+But I think why hasn't he caught fire? Because I think it shows you how extremist the Republican Party's got. You know, you look at it, you look at the three-
 
 [02:04:12] Art Bell:  
-Not altogether untrue, but the extreme of your party is just as far out there, Charlie.
+That's not altogether untrue, but the extreme of your party is just as far out there, Charlie.
 
 [02:04:18] Caller 26 (Charlie):  
 Well, all I can say is that if you run a guy who's a who the first the first thing he's going to do is get get rid of one of the major tax deductions as far as as far as the homes,
@@ -2741,7 +2753,7 @@ You can't run on that.
 Yes, you can.
 
 [02:04:36] Caller 26 (Charlie):  
-And then part of this.
+And then part of this plan calls for-
 
 [02:04:37] Art Bell:  
 Yes, you can. Look, and I'm a homeowner, and I take advantage of that every year like clockwork, Charlie. But I do believe Forbes when he says that the extra money that would go in pockets like mine would more than make up for any deduction, a home mortgage deduction that I get.
@@ -3291,10 +3303,10 @@ Good morning.
 Ah, on the Forbes a couple of nights ago, I was listening to one of the talk shows on television, and they were talking with him, and he said that there's a $10,000 deduction for each parent, and then a $5,000 deduction for each child. So a husband and wife with two children would have a $30,000 deduction before there was any tax, and then above the $30,000, it would be 17%.
 
 [02:32:44] Art Bell:  
-See
+See, that, that-
 
 [02:32:44] Caller 32:  
-That? So that would depend. You know, a guy making forty thousand would come out fairly well.
+So that would depend. You know, a guy making forty thousand would come out fairly well.
 
 [02:32:48] Art Bell:  
 That sure seems that way, doesn't it?
@@ -3895,16 +3907,28 @@ And- and there's- there's just got to be a better way. And I, you know, I don't 
 Look, sir, in every area of society, laws that apply to pornography and children are vague. Of necessity, they are vague. A supreme, wait a minute. A Supreme Court justice even said, "I'm not exactly sure how to define pornography, but I know it when I see it."
 
 [03:01:28] Caller 37 (Mark):  
-Yeah, yeah, agree, and I don't disagree with your premise on pornography specifically, or and specifically to children. I just think it shouldn't be allowed. It's not allowed through the mails. It's not allowed to be openly sold over a counter, even if it's a specialty shop or anything like that. But it's some of the other writing that's actually in this law
+Yeah, yeah, agree, and I don't disagree with your premise on pornography specifically, or and specifically to children. I just think it shouldn't be allowed. It's not allowed through the mails. It's not allowed to be openly sold over a counter, even if it's a specialty shop or anything like that. But it's some of the other writing that's actually-
+
+[03:01:52] Art Bell:  
+Like wh- All right, all right.
+
+[03:01:52] Caller 37 (Mark):  
+In this law that covers it.
 
 [03:01:53] Art Bell:  
-That covers it. Give me give me a specific objection.
+Give me give me a specific objection.
 
 [03:01:56] Caller 37 (Mark):  
-Well, one of the things is is that they're has made in this deal has made a deal with the telecommunications companies to give them $1 billion of taxpayers' money to be able to go back through their systems because all telephony now is really computerized.
+Well, one of the things is is that they're- the U.S. government has made in this deal has made a deal with the telecommunications companies-
+
+[03:02:05] Art Bell:  
+Uh-huh.
+
+[03:02:06] Caller 37 (Mark):  
+To give them $1 billion of taxpayers' money to be able to go back through their systems because all telephony now is really computerized.
 
 [03:02:18] Art Bell:  
-Yes.
+Yes. Mm-hmm.
 
 [03:02:18] Caller 37 (Mark):  
 So they've given them that money. They're going to give them that money. They haven't done it yet because it hasn't been appropriated yet. The money hasn't. But they are setting it up so that they would have to go back at the average citizen's expense to be able to put the programming into their computerized telephony systems to be able to have all of these wiretap systems, which includes the whole of the internet, because it is connections of computers and servers.
