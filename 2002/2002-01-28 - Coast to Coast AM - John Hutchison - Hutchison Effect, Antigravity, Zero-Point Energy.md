@@ -957,7 +957,7 @@ She came in and told us that we should be outside digging the ditch around the h
 Yeah.
 
 [00:45:55] Art Bell:  
-So, you know, you're maybe the third or fourth person who's been playing with this exact stuff that I've interviewed over the years. Another man I interviewed, who I nicknamed my nickname, Madman Markham, created a time machine or what he thought was a time machine, using very similar technology. And he's now nowhere to be found. He's history. He's gone.
+So, you know, you're maybe the third or fourth person who's been playing with this exact stuff that I've interviewed over the years. Another man I interviewed, who I nicknamed my nickname, Madman Marcum, created a time machine or what he thought was a time machine, using very similar technology. And he's now nowhere to be found. He's history. He's gone.
 
 [00:46:24] John Hutchison:  
 He died, or-
