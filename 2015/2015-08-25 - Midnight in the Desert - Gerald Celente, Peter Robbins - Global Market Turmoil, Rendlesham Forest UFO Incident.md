@@ -226,7 +226,7 @@ And then when they take you to jail, by the way, now under Obama they passed tha
 It is actually yes. Well, how's the VIX, by the way?
 
 [00:21:38] Gerald Celente:  
-Well, it's been you know the last couple of days it was you know off the charts again. So the what we're looking at is this is very abnormal to go through a summer like this. These things usually don't happen until later in September. And people they start reviewing things. You know, what are Christmas sales going to look like? How much products been being bought? You know, what are the shipping? You know, you start looking closer, and then you can see things shaking out around October. For this to be happening in the heat of the summer is very, very strange.
+Well, it's been you know the last couple of days it was you know off the charts again. So the what we're looking at is this is very abnormal to go through a summer like this. These things usually don't happen until later in September. And people they start reviewing things. You know, what are Christmas sales going to look like? How much product's been being bought? You know, what are the shipping? You know, you start looking closer, and then you can see things shaking out around October. For this to be happening in the heat of the summer is very, very strange.
 
 [00:22:18] Art Bell:  
 Some of it is a fault of China.

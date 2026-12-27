@@ -2863,7 +2863,7 @@ Nevertheless, short of any other reason for this knocking noise,
 We researched it, could never identify what it was. The aircraft came in a little bit a little bit hard. He required to sit there until the brakes cooled down. Went ahead, taxied out, took off, and flew on to Phoenix. Never did know what the noise was.
 
 [01:59:46] Art Bell:  
-Interesting story, but again, I'm not submitting it to the panel because it is so subjective. How could we know? You don't want to think, of course, that some poor souls in a casket. I mean, they should have opened the casket if there was. What I don't understand is why didn't they open the casket? I mean, what if? Can you imagine that? On my truth or trash line, you're on the air. Hello.
+Interesting story, but again, I'm not submitting it to the panel because it is so subjective. How could we know? You don't want to think, of course, that some poor soul's in a casket. I mean, they should have opened the casket if there was. What I don't understand is why didn't they open the casket? I mean, what if? Can you imagine that? On my truth or trash line, you're on the air. Hello.
 
 [02:00:12] Caller 78 (Raven):  
 Art, this is the Raven Don from KPNW, Eugene, Oregon.

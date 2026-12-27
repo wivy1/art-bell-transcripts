@@ -689,7 +689,7 @@ Here's somebody who sent me email saying, "If the end is coming, of what possibl
 That's hilarious.
 
 [01:02:51] Art Bell:  
-Well, I mean it really is true when you think about it. Except that for whatever times left, why you never know. It may become valuable, or maybe it'll be worth nothing.
+Well, I mean it really is true when you think about it. Except that for whatever time's left, why you never know. It may become valuable, or maybe it'll be worth nothing.
 
 [01:03:00] David John Oates:  
 Yeah, well, just to hold it in your hand, it'd be worth it, I would think. Yeah, so-
@@ -806,7 +806,7 @@ Okay, here we go.
 God, that's clear. Yeah, exceptionally clear. Oh my goodness, that's clear. And again, again, ladies and gentlemen, this points out. If you are in doubt or sitting out there going, what a bunch of BS, you better keep listening to the congruence between forward and reverse speech. In other words, you would expect if it was a you know a hundred monkey theory that you might get legible things in reverse, but they would not relate to what's being said forward. And again, here we have a tremendous example of congruence in both directions, if not consistency.
 
 [01:09:56] David John Oates:  
-Correct. And I want to point out there that the guys asking a question and a lot of these reversals in here are questions. They know a whole bunch of stuff and they are wanting answers to these. Now let's move right along.
+Correct. And I want to point out there that the guy's asking a question and a lot of these reversals in here are questions. They know a whole bunch of stuff and they are wanting answers to these. Now let's move right along.
 
 [01:10:09] Ray Villard (recording):  
 That's millions of miles away. If you do a little geometry, you figure out that's way below even Hubble's resolution limits, and Hubble never truly resolved the nucleus.

@@ -4251,7 +4251,7 @@ Are you down in Australia? You know we got a problem here because I can't. This 
 Yeah, I'm here.
 
 [02:36:20] Art Bell:  
-You're there. All right. Now let me see if the other guys here. Hello there. Are you there?
+You're there. All right. Now let me see if the other guy's here. Hello there. Are you there?
 
 [02:36:25] Caller 54 (Rick):  
 I'm here, and I was here.

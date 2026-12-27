@@ -3019,7 +3019,7 @@ Art. This is Jamie. I'm calling from Lake Tahoe.
 Yes, sir.
 
 [03:13:44] Caller 27 (Jamie):  
-My hats off to you. I've listened to your show for years and made a difference in my life. My compliments to the guests tonight, Charles. You've attracted quite a few interesting callers. Some very interesting people.
+My hat's off to you. I've listened to your show for years and made a difference in my life. My compliments to the guests tonight, Charles. You've attracted quite a few interesting callers. Some very interesting people.
 
 [03:13:58] Charles Ostman:  
 Yes, it has been a very diverse collection of folks. I must say,

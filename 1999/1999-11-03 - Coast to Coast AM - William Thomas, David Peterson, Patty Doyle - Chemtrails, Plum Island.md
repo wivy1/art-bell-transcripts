@@ -1465,7 +1465,7 @@ Yes, sir.
 And a statement I made to you earlier. The possible reasoning behind the contrails is that we haven't had a good war in a long time, and it could be the United States or the government, not the United States, but the government's way of controlling population.
 
 [02:10:09] Art Bell:  
-Well, I think that's what Williams been saying.
+Well, I think that's what William's been saying.
 
 [02:10:12] Caller 12 (Blair):  
 And I also witnessed a contrail last spring. The plane did a U turn over Little Rock.

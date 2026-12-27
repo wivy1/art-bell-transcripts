@@ -2823,7 +2823,7 @@ Yes, indeed.
 So I appreciate you being on the air, and I'll call you again some other time.
 
 [03:14:39] Art Bell:  
-Please, thank you very much. I appreciate it. Purity of God's garden. Ooh, where do these people come from? In his name, too, huh? Strike down those colors in his name. Yes, sir, Aesir. Protect the purity of God's garden. Shh. Yep, the jet streams probably coming to the deck. Wildcard line, you're on the air. Hi.
+Please, thank you very much. I appreciate it. Purity of God's garden. Ooh, where do these people come from? In his name, too, huh? Strike down those colors in his name. Yes, sir, Aesir. Protect the purity of God's garden. Shh. Yep, the jet stream's probably coming to the deck. Wildcard line, you're on the air. Hi.
 
 [03:15:05] Caller 44:  
 Good morning. The other morning, you were posing the question: Why some days seem to be better than others, and why things fall into place so perfectly at times?

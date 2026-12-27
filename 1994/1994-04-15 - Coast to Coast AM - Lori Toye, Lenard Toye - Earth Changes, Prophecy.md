@@ -476,7 +476,7 @@ All right, you might suggest, and I will suggest, because I live and talk about 
 Yeah.
 
 [00:35:25] Art Bell:  
-And I have never seen this country in such a disastrous, torn two and two equals three condition in my life. I mean, we are just an absolute social mess at the moment. And if I had to guess, based on present behavior and circumstances in America, the meteors coming on.
+And I have never seen this country in such a disastrous, torn two and two equals three condition in my life. I mean, we are just an absolute social mess at the moment. And if I had to guess, based on present behavior and circumstances in America, the meteor's coming on.
 
 [00:35:47] Lori Toye:  
 Well, it's that old saying from the Hawaiian Kahuna: "Energy goes where attention flows." And we've been putting a lot of energy into

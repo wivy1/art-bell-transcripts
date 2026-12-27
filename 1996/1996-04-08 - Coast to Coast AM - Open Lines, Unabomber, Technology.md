@@ -1976,7 +1976,7 @@ Well, you know we ought to start referring to Earth as the planet.
 Well, it is the planet.
 
 [02:04:47] Caller 25 (Derek):  
-Well, I know, but I mean, instead of just you know the shuttles coming back to Earth, the shuttle is coming back to the planet.
+Well, I know, but I mean, instead of just you know the shuttle's coming back to Earth, the shuttle is coming back to the planet.
 
 [02:04:52] Art Bell:  
 Oh, I see.

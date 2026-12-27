@@ -192,7 +192,7 @@ Okay, first I'd like to say that every new person listening to the Art Bell Show
 He covers a broad range of subjects, and he's very conservative, very straightforward, but he's not afraid to face any issues. Dannion Brinkley
 
 [00:24:53] Art Bell:  
-Checks in the mail.
+Check's in the mail.
 
 [00:24:54] Dannion Brinkley:  
 Well, it's still true, Art. Thank you. You're one of the best. But I'm just a typical everyday guy from South Carolina who, in 1975, spent the early part of his life as a basically as a complete jerk who had no interest in metaphysics or spiritual things, religion, or any of that kind of business. And then I never would have thought about it. To one afternoon in September, I was talking on the telephone, and just like anyone would talk on the telephone, I heard a little thunder, and I decided to get off of the phone. And all of a sudden, lightning struck the phone line. It came down the phone line. It hit me in the neck. It went down my spine. It welded nails to the heels of my shoes to the nails in the floor. Throws me in the air, suspends me in the air, and slams me back down.
@@ -769,7 +769,7 @@ Well, I think that's a thrilling idea, Art. I'm sick of tired of the lying dogs 
 Yes, I do.
 
 [01:16:09] Dannion Brinkley:  
-But you would go next door to see what your friends doing and what your neighbors doing, and then you would create a true economy instead of a piece of green paper with a dead man's picture on it, and we'd help each other again, and we would begin to build a true way. I mean, when you hear economic collapse, okay, so what? Big deal. We are collapsed. We are at bankruptcy. It's just a big lie. I mean, and that's what it is. I
+But you would go next door to see what your friend's doing and what your neighbor's doing, and then you would create a true economy instead of a piece of green paper with a dead man's picture on it, and we'd help each other again, and we would begin to build a true way. I mean, when you hear economic collapse, okay, so what? Big deal. We are collapsed. We are at bankruptcy. It's just a big lie. I mean, and that's what it is. I
 
 [01:16:34] Art Bell:  
 Just don't think the neighbor helping neighbor part would come until after the neighbor killing neighbor part.

@@ -1376,7 +1376,7 @@ What we need is a piece of software that will run on Art's Windows 95 machine th
 Boom.
 
 [01:28:47] Keith Rowland:  
-Right. So we have to think up a practical way of doing it that doesn't consume a lot of bandwidth and is still you know kind of nice to see. All right. We're looking for some software to reside there at your end to upload it to the site because you're in Pahrump, the web servers in Phoenix. I'm in Mesa, so it all has to work over the internet and not tie up too much bandwidth.
+Right. So we have to think up a practical way of doing it that doesn't consume a lot of bandwidth and is still you know kind of nice to see. All right. We're looking for some software to reside there at your end to upload it to the site because you're in Pahrump, the web server's in Phoenix. I'm in Mesa, so it all has to work over the internet and not tie up too much bandwidth.
 
 [01:29:05] Art Bell:  
 All right. So what you need is a piece of software that will accomplish that. If somebody out there has it, they could email you.
