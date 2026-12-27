@@ -1999,13 +1999,25 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Good morning, everybody. Well, we'll be in open lines from now through the end of the program, and you heard from Colonel Corso tonight, and I'm seeking reaction, and I'm sure I'm going to get it. I've got a very interesting fact here, and we will explore it in a moment. All right, listen to this, "Dear Art. You once said that no one has shown any evidence yet to prove the alien autopsy film to be a fake. Tonight, your guest said that the recovered bodies from the Roswell crash had no sex organs. The autopsy film clearly showed female genitalia. So, which is true? One has to be a hoax." Barry in Arizona. Well, Barry, I would observe the following: if you listen to the colonel carefully, he suggested number one, not only was there no sex organ, but there were no there was no eyes, there was no mouth. There was very little relationship in what he described to what was shown in the alien autopsy. However, to take your point, in what I saw in the alien autopsy, there was no sex. I think that what you did see in the alien autopsy did not clearly show a female sex organ. It showed a lack of anything, or at least that's my recollection. It showed a lack of really anything. So again, that's my recollection. But beyond question, what the colonel described and what was in the alien autopsy are clearly entirely different things. West of the Rockies, you're on the air. Hello.
 
 [02:24:46] Caller 6 (Donna):  
-Hi, Art. This is Donna from Anchorage. I just want to make one quick comment about tonight's show. Sure. Sure. I found it very interesting and not sure how to react to the whole situation of what we heard tonight on the radio. But I think it's a good idea to that if you could get a tape of the show to your friend who does the reverse speech stuff, that might be interesting to listen to also.
+Hi, Art. This is Donna from Anchorage. I just want to make one quick comment about-
+
+[02:24:51] Art Bell:  
+Sure.
+
+[02:24:51] Caller 6 (Donna):  
+tonight's show.
+
+[02:24:52] Art Bell:  
+Sure.
+
+[02:24:54] Caller 6 (Donna):  
+I found it very interesting and not sure how to react to the whole situation of what we heard tonight on the radio. But I think it's a good idea to that if you could get a tape of the show to your friend who does the reverse speech stuff, that might be interesting to listen to also.
 
 [02:25:11] Art Bell:  
 I would imagine that could be arranged.
 
 [02:25:14] Caller 6 (Donna):  
-Yeah, I think.
+Yeah, I think that-
 
 [02:25:14] Art Bell:  
 And I would bet you, I would be willing to bet you a substantial amount of money that you would find the Colonel was congruent.

@@ -776,7 +776,19 @@ I mean, I could go through intricate detail on how the devil actually does that,
 Okay, let's go somewhere outside the country and Tiger Lily, hello.
 
 [01:27:04] Caller 3 (Tiger Lily):  
-Hi, Art. Yes. Dab. I have a question for Ralph. Yes. Could you tell us, like from beginning to end, how someone contacts you, what you look for to see if there actually is a demon, and then how you go about dealing with that?
+Hi, Art.
+
+[01:27:05] Art Bell:  
+Yes.
+
+[01:27:06] Caller 3 (Tiger Lily):  
+Hi, BellGab. I have a question for Ralph.
+
+[01:27:10] Art Bell:  
+Yes.
+
+[01:27:10] Caller 3 (Tiger Lily):  
+Could you tell us, like from beginning to end, how someone contacts you, what you look for to see if there actually is a demon, and then how you go about dealing with that?
 
 [01:27:20] Art Bell:  
 Okay. First of all, the contact. Good question. How would somebody contact you?
