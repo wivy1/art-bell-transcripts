@@ -1195,10 +1195,34 @@ And wait, that sounds like God's work, you know, not the devil.
 No, no, no, no, no. I want you to be concerned about what the fellow next door is doing. I want that to consume you.
 
 [01:39:44] Art Bell:  
-Oh, oh! I see. You mean like you mean spy him and want to know everything he does and all that? I see. Be jealous. Create nosy neighbors. That's right.
+Oh, oh! I see. You mean like you mean spy him and want to know everything-
 
-[01:39:54] Caller 15 (Dave):  
-Jealous, envious, and consumed with things of self. My Sunday school teacher, I think, put it well. He said, "The devil has come to steal your joy," and I believe that's the truth. If he can steal your serenity, steal your peace of mind, then he's corrupted you.
+[01:39:48] Caller 15 (Dave):  
+Right, exactly.
+
+[01:39:49] Art Bell:  
+He does and all that? I see.
+
+[01:39:50] Caller 15 (Dave):  
+Be jealous. And-
+
+[01:39:52] Art Bell:  
+Create nosy neighbors.
+
+[01:39:53] Caller 15 (Dave):  
+That's right.
+
+[01:39:54] Art Bell:  
+Jealous, envious.
+
+[01:39:55] Caller 15 (Dave):  
+And consumed with things of self.
+
+[01:39:59] Art Bell:  
+Mm.
+
+[01:40:00] Caller 15 (Dave):  
+My Sunday school teacher, I think, put it well. He said, "The devil has come to steal your joy," and I believe that's the truth. If he can steal your serenity, steal your peace of mind, then he's corrupted you.
 
 [01:40:13] Art Bell:  
 He ruins your whole day, for lack of a better phrase. Have you become green over a neighbor?

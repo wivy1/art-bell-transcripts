@@ -1716,19 +1716,37 @@ Tom Hanks and Steven Spielberg are doing a lot to make that awareness. I've been
 Now that was Dan. When you look at the opening scenes of the hitting of the beach, I can't imagine anything in hell that could be worse.
 
 [02:05:50] Dannion Brinkley:  
-Yeah, well, I mean, nine thousand. You know, we lost what nine thousand people, seventy five hundred in the first day, and nine thousand literally after the count, and it was horrible. And I want us to be aware and appreciative of these people, and I love to be around them, and I'll be there tomorrow. I'm I'll be there all day tomorrow working because there's a lot of guys who are close to there, and I want to be on this salute on this day in Los Angeles, which is where I am now. I want to be there for them, and I beg everybody because there's a lot of us veterans out there, and we've kind of lost sight of that. And there's a whole new merging paradigm in the medical community, like we all see HMOs and managed care. And I believe that if we take the time to be there, the I think that the VA and you hear all these stories and all these horror stories and bureaucracies and stuff. But I know a lot of these people. I talk to them. I see, and there is an opportunity to change a whole merging paradigm in healthcare and medicine. And I think that the VA is right now one of the most open to alternative and complementary integrative therapies, they are looking everywhere they can to find the best treatment, no matter what it is. If it was, you know, from chiropractic to using prayer to aromatherapies or Ayurvedic medicines, homeopathy, they are open. They don't listen to the NIH and they don't listen to all the other agencies that control and manipulate it. They are willing to give it a try.
+Yeah, well, I mean, nine thousand. You know, we lost what nine thousand people, seventy five hundred in the first day, and nine thousand literally after the count, and it was horrible. And I want us to be aware and appreciative of these people, and I love to be around them, and I'll be there tomorrow. I'm I'll be there all day tomorrow working because there's a lot of guys who are close to there, and I want to be on this salute on this day in Los Angeles, which is where I am now. I want to be there for them, and I beg everybody because there's a lot of us veterans out there, and we've kind of lost sight of that. And there's a whole new merging paradigm in the medical community, like we all see HMOs and managed care. And I believe that if we take the time to be there, the I think that the VA and you hear all these stories and all these horror stories and bureaucracies and stuff.
+
+[02:06:43] Art Bell:  
+Mm-hmm.
+
+[02:06:43] Dannion Brinkley:  
+But I know a lot of these people. I talk to them. I see, and there is an opportunity to change a whole merging paradigm in healthcare and medicine. And I think that the VA is right now one of the most open to alternative and complementary integrative therapies, they are looking everywhere they can to find the best treatment, no matter what it is. If it was, you know, from chiropractic to using prayer to aromatherapies or Ayurvedic medicines, homeopathy, they are open. They don't listen to the NIH and they don't listen to all the other agencies that control and manipulate it. They are willing to give it a try, and-
 
 [02:07:26] Art Bell:  
-All right. All you're asking people to do is right now something simple, and then maybe if they're up to it, something hard. Something simple would be to send a Valentine to a vet. Absolutely, that's pretty simple. And I'm willing to put out that plea for you.
+All right. All you're asking people to do is right now something simple, and then maybe if they're up to it, something hard. Something simple would be to send a Valentine to a vet.
+
+[02:07:36] Dannion Brinkley:  
+Absolutely.
+
+[02:07:36] Art Bell:  
+That's pretty simple. And I'm willing to put out that plea for you.
 
 [02:07:38] Dannion Brinkley:  
 Thank you, sir.
 
 [02:07:39] Art Bell:  
-They do that by simply finding the local VA facility in their area, and there's a toll-free number to do that, or there's a website to do that, and send a valentine. They'll they'll they'll
+They do that by simply finding the local VA facility in their area, and there's a toll-free number to do that, or there's a website to do that, and send a valentine. They'll they'll they'll-
 
 [02:07:51] Dannion Brinkley:  
-they'll tell you what. That's all. And put a hospice stamp on it.
+That's all.
+
+[02:07:52] Art Bell:  
+They'll tell you what-
+
+[02:07:52] Dannion Brinkley:  
+And put a hospice stamp on it.
 
 [02:07:53] Art Bell:  
 Yeah, 1-800-827-1000, or www.va.gov. Not real hard for anybody. A simple thing everybody can do, if you believe what you just heard is right. So please do it. And then the other thing, of course, is to become a hospice volunteer yourself. I that's unimaginable for me, Dan, but there are people that could do it. I know there are. How do they? How do they proceed?

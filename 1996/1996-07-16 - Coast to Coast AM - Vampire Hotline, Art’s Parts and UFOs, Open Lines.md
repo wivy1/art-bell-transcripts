@@ -3610,10 +3610,16 @@ That's Maria Muldaur.
 Or Maria, but Geoff Muldaur. That's her. I don't know if she's still with him, but he packed my club when he came down here in Portland.
 
 [03:05:07] Art Bell:  
-Oh,
+Oh, yes. Mm-hmm.
 
 [03:05:08] Caller 46 (Italian Stallion):  
-He's really talented himself, too. I see. A lot of Portlanders really enjoyed him when he was here. Anyway, I wanted to mention another thing. I've never heard you talk about much about winter circles. I don't know much about that. I know you had a crop circle.
+He's really talented himself, too.
+
+[03:05:11] Art Bell:  
+I see.
+
+[03:05:12] Caller 46 (Italian Stallion):  
+A lot of Portlanders really enjoyed him when he was here. Anyway, I wanted to mention another thing. I've never heard you talk about much about winter circles. I don't know much about that. I know you had a crop circle.
 
 [03:05:25] Art Bell:  
 No, I definitely have asked about that. Winter circles, whether you want to talk about the snow, or excuse me, or you want to talk about just in the dirt, both have occurred.
