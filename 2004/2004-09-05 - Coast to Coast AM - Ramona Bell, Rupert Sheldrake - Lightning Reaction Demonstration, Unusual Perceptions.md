@@ -1336,7 +1336,7 @@ Some of them have shown very significant effects. Well, I think it's very import
 Mm-hmm.
 
 [02:37:18] Rupert Sheldrake:  
-I think prayer is more than just telepathy. I think it involves an extra healing power that I don't pretend to understand. But I mean, in so far as people are invoking God, the Holy Spirit, the power of the saints, or whatever, in their prayers, they are adding something in to this mere telepathic connection. But I think that provides a channel through which the prayer can work.
+I think prayer is more than just telepathy. I think it involves an extra healing power that I don't pretend to understand. But I mean, insofar as people are invoking God, the Holy Spirit, the power of the saints, or whatever, in their prayers, they are adding something in to this mere telepathic connection. But I think that provides a channel through which the prayer can work.
 
 [02:37:43] Art Bell:  
 Would you be disturbed, Professor, if you found out that one prayer group and its results were equal to another group which did not pray to the name of God that something happened, but nevertheless concentrated on an event occurring, a healing specifically, and they had the same results as the people who invoke the name of God? How would you treat that information?

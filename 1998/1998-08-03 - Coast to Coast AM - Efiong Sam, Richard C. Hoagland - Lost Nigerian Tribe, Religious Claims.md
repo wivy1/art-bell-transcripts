@@ -2615,7 +2615,7 @@ Because I have I've been able to I've been given some of the keys. I've been abl
 Why do you assume most people miss them? Why do you assume that others?
 
 [02:51:43] Caller 22 (Steve):  
-Because I listen to what they say, and I read what they've written, and I know that what I have to say is going to be new to as many people, although it as I say it was written long ago. What's going to happen is God's going to reveal some of the things that He has deliberately withheld from man. He's going to show them what He's just shown me, and I can show you how to do it. I can show you the keys to read the scriptures. The blessings of Israel are the model. It has within it every thing you need to unlock several mysteries that you will and you will know.
+Because I listen to what they say, and I read what they've written, and I know that what I have to say is going to be new to as many people, although it as I say it was written long ago. What's going to happen is God's going to reveal some of the things that He has deliberately withheld from man. He's going to show them what He's just shown me, and I can show you how to do it. I can show you the keys to read the scriptures. The blessings of Israel are the model. It has within it everything you need to unlock several mysteries that you will and you will know.
 
 [02:52:35] Art Bell:  
 Well, since you know all these things, why don't you save me the trouble and tell me what's going to happen?
