@@ -1732,7 +1732,7 @@ Yes, exactly. And I guess my question for George too would be, how many reports 
 All right, let's ask George. George, my wife and I both saw a triangular object. It came about 150 feet over our heads. It was gigantic. About 11 o'clock at night, totally silent, maybe 30 miles an hour. As I say, triangular, solid, not like a balloon which some people have suggested at all, but very solid, and just totally black. But there was almost a full moon and stars were bright and it was quiet out here and it just floated above our heads and floated on out toward Area 51, and this caller is relating something just like that. A lot of triangle reports, right?
 
 [02:29:23] George Zeiler:  
-I was just looking through the stack of reports that I had laid out, which over the last couple three weeks, and there's probably ten or twelve from around the world, not just in the United States. I mean this phenomenon is not just in the United States. I mean it's all over the world. That were just triangles. Now, just as an aside to that, Art, if you take a disc and turn it sideways to you like a dime, if you turn the dime on its side, it's flat, and you only see the side of it.
+I was just looking through the stack of reports that I had laid out, which over the last couple three weeks, and there's probably 10 or 12 from around the world, not just in the United States. I mean this phenomenon is not just in the United States. I mean it's all over the world. That were just triangles. Now, just as an aside to that, Art, if you take a disc and turn it sideways to you like a dime, if you turn the dime on its side, it's flat, and you only see the side of it.
 
 [02:30:00] Art Bell:  
 Correct.

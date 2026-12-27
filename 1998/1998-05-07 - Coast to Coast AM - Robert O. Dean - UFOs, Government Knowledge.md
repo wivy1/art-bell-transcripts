@@ -1037,7 +1037,7 @@ See, that's been the whole point of this group we put together called Coalition 
 Right?
 
 [01:06:00] Robert O. Dean:  
-And the petitions we've got now are numbering well over ten thousand, and we're really just beginning to collect them. And I keep believing eventually that somebody in Congress will stand up, have the guts and courage to speak out, do what he was elected to do, and help bring this out. But then I look back and see what happened to Steven Schiff.
+And the petitions we've got now are numbering well over 10,000, and we're really just beginning to collect them. And I keep believing eventually that somebody in Congress will stand up, have the guts and courage to speak out, do what he was elected to do, and help bring this out. But then I look back and see what happened to Steven Schiff.
 
 [01:06:21] Art Bell:  
 Well, Schiff is

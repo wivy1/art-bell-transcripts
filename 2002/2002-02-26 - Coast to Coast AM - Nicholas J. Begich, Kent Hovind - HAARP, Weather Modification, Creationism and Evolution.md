@@ -740,7 +740,7 @@ And totally wiped out the world except for Noah and his family. If you look at t
 Right?
 
 [00:56:09] Kent Hovind:  
-And yet in 1985 there were five billion. In 1800 there was only one billion on the whole planet.
+And yet in 1985 there were 5 billion. In 1800 there was only 1 billion on the whole planet.
 
 [00:56:15] Art Bell:  
 Yeah, that's true.

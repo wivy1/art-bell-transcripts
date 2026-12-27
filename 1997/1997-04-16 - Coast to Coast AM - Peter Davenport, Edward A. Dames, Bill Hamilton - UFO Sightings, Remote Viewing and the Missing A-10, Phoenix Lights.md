@@ -1070,7 +1070,7 @@ Lot of fueler, you know the DC3s. Yes. Yeah, a lot of fueler planes have been go
 Is that unusual activity? Would you say? Are you familiar with the post there?
 
 [01:20:13] Caller 16 (William):  
-Yeah, a few times there's DC3 DC10s that come in and you know do rounds and things like that. But I mean, at least ten took off this morning.
+Yeah, a few times there's DC3 DC10s that come in and you know do rounds and things like that. But I mean, at least 10 took off this morning.
 
 [01:20:23] Peter Davenport:  
 Oh, really?

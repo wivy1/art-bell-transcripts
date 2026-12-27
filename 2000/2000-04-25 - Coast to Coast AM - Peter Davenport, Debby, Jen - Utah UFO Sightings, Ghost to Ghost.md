@@ -251,7 +251,7 @@ It was more irregular than the others. But when we talked about it a couple of d
 Well, then here's a critical question: Did you ever see any of the lights, particularly in the irregular one, change position relative to the other one?
 
 [00:11:12] Debby:  
-The set of fourteen is a possibility, but to be really honest, with all the excitement of everything going on,
+The set of 14 is a possibility, but to be really honest, with all the excitement of everything going on,
 
 [00:11:21] Art Bell:  
 It's hard to remember.

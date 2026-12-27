@@ -137,7 +137,7 @@ And you could have been. You probably could have been in another timeline. You c
 That's right. And I did make a decision to come out and do everything I could. I never was afraid of work. I came out and went to work as an electrician for my brother. I was 22 years old, and I started playing four nights a week in a little bar in Bakersfield. And for $10 a night, and that was 1960. And then one thing led to another. By 1962, I was in Las Vegas working the best country band on the West Coast, Wynn Stewart. I worked there on East Fremont back in Las Vegas, which is a little town.
 
 [00:17:23] Art Bell:  
-Yeah, that's when I lived there. It was about one hundred and fifty thousand. It's a million people.
+Yeah, that's when I lived there. It was about 150,000. It's 1 million people.
 
 [00:17:27] Merle Haggard:  
 Benny Binion's one of my, was one of my closest friends. I was very close to Benny.

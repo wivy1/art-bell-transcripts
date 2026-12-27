@@ -1029,7 +1029,7 @@ If they'll just call, be patient with us. We expect a lot of people to be contac
 All right. Is that during business hours or 24 hours?
 
 [01:17:42] J.W. McGinnis:  
-Well, it's 24 hours. We do have a an answering system that will pick up all the calls, but it'll only hold about fifty. So if you don't get information back right away, just keep on trying. We'll get a hold of you. We don't let anybody slip.
+Well, it's 24 hours. We do have a an answering system that will pick up all the calls, but it'll only hold about 50. So if you don't get information back right away, just keep on trying. We'll get a hold of you. We don't let anybody slip.
 
 [01:17:55] Art Bell:  
 All right. All right. So, so that's one aspect of HAARP. Okay, so-

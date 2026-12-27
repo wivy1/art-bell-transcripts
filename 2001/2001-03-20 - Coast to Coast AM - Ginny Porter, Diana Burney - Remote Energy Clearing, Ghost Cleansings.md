@@ -2909,7 +2909,7 @@ You know I would be letting down.
 Well, it wasn't that there was no more fuel in the world. They were ticked off at us and they cut us off.
 
 [02:43:20] Caller 21 (Dave):  
-Yeah, Art, I'll tell you, you could be letting down and going into LaGuardia, and you would actually see ships out on the horizon. Oh, I know. You know, maybe up to fifty or sixty, with all their lights on, waiting off in the distance. There were no one could see them until the price went up, and then they would come in, dump the fuel, go back home crying. No more fuel, but give us all the money it can get us.
+Yeah, Art, I'll tell you, you could be letting down and going into LaGuardia, and you would actually see ships out on the horizon. Oh, I know. You know, maybe up to 50 or 60, with all their lights on, waiting off in the distance. There were no one could see them until the price went up, and then they would come in, dump the fuel, go back home crying. No more fuel, but give us all the money it can get us.
 
 [02:43:52] Art Bell:  
 No, I know you're exactly right, sir. I wouldn't for one second dispute that with you. And there's still all kinds of price manipulation going on, and there's still oil out there. And yes, we can go to ANWR and perhaps should and drill. They've done it safely on the North Slope. I don't see why they cannot at ANWR as well. But what I'm angry about is the fact that at the same time we're doing these short-term things, we're not even talking about the long term, even talking about the future. And if our leaders have any responsibility at all, it's to be concerned about our future. That's what leadership is: look ahead, and if you see a problem, deal with it now. Be a leader. West of the Rockies, you're on the air. Hello.

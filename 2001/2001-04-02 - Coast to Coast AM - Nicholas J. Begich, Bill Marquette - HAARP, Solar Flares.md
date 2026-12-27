@@ -401,7 +401,7 @@ Well, you know that's not surprising, and the fact is, I mean, I think we would 
 Oh, that's right. That's right.
 
 [01:09:08] Nick Begich:  
-So the money really goes a lot further. And when you're talking about scientists as a group of people, certainly China, out of their over a billion population, has produced some of the finest minds on the planet. Those are being applied to the Chinese version of the revolution in military affairs, which has been the subject as far back as November of '97. It was in the United States Senate Select Committee on Intelligence. There was some really interesting testimony by Michael Pillsbury, which really was sort of looking at what was China's approach to new technologies and the leapfrog in technologies that was taking place. And essentially, the Chinese, by their own admission, essentially have pointed to not just weapons against hardware, but weapons designed specifically to disrupt information systems, including human mental processes.
+So the money really goes a lot further. And when you're talking about scientists as a group of people, certainly China, out of their over 1 billion population, has produced some of the finest minds on the planet. Those are being applied to the Chinese version of the revolution in military affairs, which has been the subject as far back as November of '97. It was in the United States Senate Select Committee on Intelligence. There was some really interesting testimony by Michael Pillsbury, which really was sort of looking at what was China's approach to new technologies and the leapfrog in technologies that was taking place. And essentially, the Chinese, by their own admission, essentially have pointed to not just weapons against hardware, but weapons designed specifically to disrupt information systems, including human mental processes.
 
 [01:09:57] Art Bell:  
 And I really want to talk about that a little bit. Human mental processes. Would it, if it, would it be possible, Doctor, with HAARP or any of the other potential weapon systems? They hate it when we say that. To, let's say, a battlefield situation, could you aim a weapon to the ionosphere and then down to a battlefield where the enemy was en masse and cause them to either be so confused that they could not function, or even worse yet, cause them to essentially go mad and begin slaughtering each other. Would a weapon like that be conceivable?
@@ -1460,7 +1460,7 @@ Yeah, there was a demonstration here in Hong Kong at the U.S. consulate about th
 Really?
 
 [02:26:58] Caller 11 (Ben):  
-Yeah, yeah. Hong Kong people don't normally demonstrate against the United States, but there were about seventy or eighty, I think, that were demonstrating at the consulate against the United States.
+Yeah, yeah. Hong Kong people don't normally demonstrate against the United States, but there were about 70 or 80, I think, that were demonstrating at the consulate against the United States.
 
 [02:27:08] Art Bell:  
 Is it generally thought there that the U.S. plane was in fact violating Chinese airspace?

@@ -91,7 +91,7 @@ You know, cats are very territorial, and you are part of their territory.
 Yep.
 
 [00:16:27] Caller 2 (Dana):  
-And so the thing, you know, the cats are young. The new cat has invaded the territory. You just need to spend a little extra time showing the cat you already had in the household that you really care about. You know, if there's across the room, just sitting there, get up and walk over to the cat and pick it up and give it a hug, and you just something like that. You know, it makes a difference. I've got twelve.
+And so the thing, you know, the cats are young. The new cat has invaded the territory. You just need to spend a little extra time showing the cat you already had in the household that you really care about. You know, if there's across the room, just sitting there, get up and walk over to the cat and pick it up and give it a hug, and you just something like that. You know, it makes a difference. I've got 12.
 
 [00:16:53] Art Bell:  
 Now, I like the tough love approach. In other words, when the other cats begin to gang up on the new cat, which they inevitably do, one by one, you walk to the old cats and you step on their tails, and they get right in line. You know?

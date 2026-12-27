@@ -212,7 +212,7 @@ When I was young, my family left our front door unlocked always. We never even t
 Yeah, it's and doesn't mean that racism and violence aren't still an issue. They're both still gigantic issues. The forms they take, different forms. You look at the populations of our prisons and the arrests, and you see big differences.
 
 [00:19:01] Art Bell:  
-Over two million, I think, now in prison.
+Over 2 million, I think, now in prison.
 
 [00:19:03] Patch Adams:  
 You know the kinds of drugs young people are exposed to is colossally different than when we grew up. And all of them in some way affect what's going on. I'm one of these people. When I grew up, I was concerned about the nuclear war.

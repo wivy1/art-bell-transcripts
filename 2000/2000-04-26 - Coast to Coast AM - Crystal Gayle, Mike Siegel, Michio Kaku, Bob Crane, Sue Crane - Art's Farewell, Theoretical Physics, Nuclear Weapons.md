@@ -1019,7 +1019,7 @@ Well, I think these calculations are too primitive. You cannot make any judgment
 Right.
 
 [01:48:42] Michio Kaku:  
-Frank Drake estimated that there should be 10,000 planets in our galaxy that have intelligent life. Carl Sagan estimated a million.
+Frank Drake estimated that there should be 10,000 planets in our galaxy that have intelligent life. Carl Sagan estimated 1 million.
 
 [01:48:51] Art Bell:  
 Wow!

@@ -125,7 +125,7 @@ Yes.
 Huh. Ever talking to it to anybody about it or just always?
 
 [00:11:08] James Hughes:  
-Well, yes, I told people about it. A few people, maybe ten over those period of time.
+Well, yes, I told people about it. A few people, maybe 10 over those period of time.
 
 [00:11:15] Art Bell:  
 But

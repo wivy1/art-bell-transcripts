@@ -958,7 +958,7 @@ Huh.
 And certainly, the thing is that we have to become subjective scientists,
 
 [01:22:47] Art Bell:  
-There are John, and you can figure out how to comment on this or not comment at all. But there are plenty of people out there who believe that there are certain organizations or groups that understand that fully well and have plans to reduce the population to the area of about two billion at the appropriate time? Comments?
+There are John, and you can figure out how to comment on this or not comment at all. But there are plenty of people out there who believe that there are certain organizations or groups that understand that fully well and have plans to reduce the population to the area of about 2 billion at the appropriate time? Comments?
 
 [01:23:12] John Hogue:  
 Well, whether there are people out there planning it or whether our own kind of collective sleepwalking towards that future will do it, I think I doubt that we can get through the first half of this next century without billions of people passing on because we just can't sustain what we're doing. And you know, humanity can either choose to either control our numbers and change the way we behave to kind of soften that blow, or we'll just have to go through that blow, and then the survivors will be wiser, and maybe we'll create a better society from the pain rather than from understanding. And that's always been the cycle, and that's shown in prophecy.

@@ -512,7 +512,7 @@ Hillary
 Clinton. Hillary. Oh, that Hillary. The first lady of the United States is in Phoenix tonight. What's she doing in Phoenix? This is a good question. A lot of attention is being paid to Phoenix, and as you know, I think Phoenix is very centrally involved in the NASA Sedonia et cetera story. We are in the process of deep negotiations. There is a possibility rising to the level of a well, we'll just say a possibility that we're going to bring an enterprise seminar to downtown Phoenix sometime in early or mid July to lay out research that we're conducting into the genesis, the origin of Phoenix, the founding of the city of Phoenix, and some potential reasons for why there is this apparent intense interest by a lot of very high-level people in this little town in the American Southwest.
 
 [00:57:50] Art Bell:  
-Well, I don't know about little. It's two million in the area. At least. Well, it's
+Well, I don't know about little. It's 2 million in the area. At least. Well, it's
 
 [00:57:53] Richard C. Hoagland:  
 The seventh largest, by the way, in the United States.

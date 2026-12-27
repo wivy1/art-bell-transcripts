@@ -374,7 +374,7 @@ Yes.
 Now another thing they said is that these
 
 [00:28:38] Art Bell:  
-We have to almost reduce everything to science to begin to even get a grasp on it. People are just now understanding there may well be more dimensions up to eleven. They're just beginning to I think grasp that. So then the possibility that a creature like this would live in an adjacent right a dimension is a fairly probable.
+We have to almost reduce everything to science to begin to even get a grasp on it. People are just now understanding there may well be more dimensions up to 11. They're just beginning to I think grasp that. So then the possibility that a creature like this would live in an adjacent right a dimension is a fairly probable.
 
 [00:28:59] Rob Riggs:  
 I think so, and we're getting I'm getting to why I think it's highly likely. But the Indians also said that they believe that these creatures had the power to make themselves invisible to a human observer, and John Green, and you can go back and check the some of the original Bigfoot research that came out in the '60s, and some of the classic Bigfoot books, and a number of the different research teams reported being in Bigfoot country, actually hearing them, and in some cases, actually hearing them walking around in their vicinity and not able not being able to see them.

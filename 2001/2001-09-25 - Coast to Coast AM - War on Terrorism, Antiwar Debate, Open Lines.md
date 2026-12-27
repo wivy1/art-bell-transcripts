@@ -3161,7 +3161,7 @@ Can I take a few more minutes and tell you something?
 Sure.
 
 [02:27:58] Caller 29:  
-I had gotten an illness last month that kept me home and kept me in my chair and kept me from moving practically. And I happened to pick up a book from the used bookstore, which was fiction under the religious section where I never go look. But it turned out to be a series of books dealing with those left behind, the drama of those left behind. There are eight volumes out so far, out of twelve to be completed.
+I had gotten an illness last month that kept me home and kept me in my chair and kept me from moving practically. And I happened to pick up a book from the used bookstore, which was fiction under the religious section where I never go look. But it turned out to be a series of books dealing with those left behind, the drama of those left behind. There are eight volumes out so far, out of 12 to be completed.
 
 [02:28:31] Art Bell:  
 Those left behind.
