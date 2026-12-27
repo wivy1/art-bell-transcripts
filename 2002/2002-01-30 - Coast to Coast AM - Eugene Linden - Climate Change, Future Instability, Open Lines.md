@@ -1639,10 +1639,19 @@ Well, I think The Future in Plain Sight integrates everything I've been thinking
 Okay, wildcard line. You're on the air with Eugene Linden. Hi.
 
 [02:22:50] Caller 10 (Nick):  
-Yeah, Nick of L.A. Thanks for taking my call. I've called in before about this, but you're just the man to ask about it. I'm concerned about the globalized workplace and its intersection with the entertainment industry, especially Mad Max scenario where infatuation with gladiators, sports, other forms of entertainment, or exploitation that could impose risk or even great physical harm just for the purpose of entertainment, especially with the ease of making movies and how cheap it is to make DVDs and how they're proliferating. And if that's something you've seen in this future in plain sight, all right. Well, I just caught my call.
+Yeah, Nick of L.A. Thanks for taking my call. I've called in before about this, but you're just the man to ask about it. I'm concerned about the globalized workplace and its intersection with the entertainment industry, especially Mad Max scenario where infatuation with gladiators, sports, other forms of entertainment, or exploitation that could impose risk or even great physical harm just for the purpose of entertainment, especially with the ease of making movies and how cheap it is to make DVDs and how they're proliferating. And if that's something you've seen in this Future in Plain Sight. I'll hang up- Well, I just caught my call.
+
+[02:23:25] Art Bell:  
+All right.
 
 [02:23:25] Eugene Linden:  
-I think it's a very interesting question. I noted that Fox, didn't they yank The Chamber off the air just because it was a little too much like a Roman circus?
+I think it's a very interesting question. I noted that Fox, didn't they yank The Chamber off the air?
+
+[02:23:33] Art Bell:  
+Uh, have they?
+
+[02:23:34] Eugene Linden:  
+Just because it was a little too much like a Roman circus?
 
 [02:23:37] Art Bell:  
 Have they taken it off?
