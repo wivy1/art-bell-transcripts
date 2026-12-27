@@ -50,7 +50,7 @@ There is a body of evidence to support that opinion. Yes. That in fact the North
 All right. Then the next obvious question is if that would be true, and if they knew where the quake would be in the magnitude of the quake. Why wouldn't they have at least gone out on a public limb and warned the people of Northridge?
 
 [00:09:07] Sean David Morton:  
-The only way I can view it is that I had several friends of mine who were paramedics who called me ten to eight days before the quake actually happened.
+The only way I can view it is that I had several friends of mine who were paramedics who called me 10 to 8 days before the quake actually happened.
 
 [00:09:18] Art Bell:  
 Yes.

@@ -266,7 +266,7 @@ Mm-hmm.
 I thought, what a good answer. What's yours?
 
 [00:15:36] Wayne Green:  
-My answer is that I think if you take a look at the sweep of development of technology, as you say, it is going up asymptotically. It's ever increasing in its rapid growth. And we take a look at what we've developed in the last fifty, hundred, five hundred, thousand years, and you see how fast things are going. That eventually we're going to figure out how to travel in time. That it just has to happen. And I don't believe that we're going to be limited. And there's some pretty good indications that we're not going to be limited on where we can go in time.
+My answer is that I think if you take a look at the sweep of development of technology, as you say, it is going up asymptotically. It's ever increasing in its rapid growth. And we take a look at what we've developed in the last 50, 100, 500, 1,000 years, and you see how fast things are going. That eventually we're going to figure out how to travel in time. That it just has to happen. And I don't believe that we're going to be limited. And there's some pretty good indications that we're not going to be limited on where we can go in time.
 
 [00:16:20] Art Bell:  
 Okay, then where are they?

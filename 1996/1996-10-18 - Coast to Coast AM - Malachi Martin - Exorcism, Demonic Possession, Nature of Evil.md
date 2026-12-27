@@ -92,7 +92,7 @@ I've done thousands of minor exorcisms, And about a couple of hundred major ones
 Egypt.
 
 [00:15:46] Malachi Martin:  
-Cairo, Egypt. I was there. I originally started off as an archaeologist, and I was an expert in handwriting, ancient handwriting, about the time of Abraham. That's about 1700 BC. That's about what three thousand something years ago. Yes, sir. And I was, but I was roped in one evening because an exorcism, which was taking place in the poorer quarter of Cairo, the assistant to the exorcist. There's always an exorcist and an assistant. The assistant had fallen ill, and I was asked to substitute, and that was my first experience.
+Cairo, Egypt. I was there. I originally started off as an archaeologist, and I was an expert in handwriting, ancient handwriting, about the time of Abraham. That's about 1700 BC. That's about what 3,000 something years ago. Yes, sir. And I was, but I was roped in one evening because an exorcism, which was taking place in the poorer quarter of Cairo, the assistant to the exorcist. There's always an exorcist and an assistant. The assistant had fallen ill, and I was asked to substitute, and that was my first experience.
 
 [00:16:18] Art Bell:  
 Well, it was my. It is my understanding. Again, I'm operating from total ignorance here, other than the movies that I've seen. Yes, yes. It may be all wrong, but my understanding is the Catholic Church does not lightly undertake to do an exorcism. No. No. How does it decide?

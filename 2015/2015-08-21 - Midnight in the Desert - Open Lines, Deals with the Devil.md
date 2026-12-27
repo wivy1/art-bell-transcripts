@@ -256,7 +256,7 @@ So when you get down to the big fire, well, how old are you now?
 I'm 40, 41 now. I was probably around 17 at that time.
 
 [00:17:03] Art Bell:  
-I see. So let's see, another thirty or forty years, easily as yours, maybe even fifty, and then, well,
+I see. So let's see, another 30 or 40 years, easily as yours, maybe even 50, and then, well,
 
 [00:17:13] Caller 3:  
 Well, no, actually, I have kidney disease now. About 19% kidney function. So,

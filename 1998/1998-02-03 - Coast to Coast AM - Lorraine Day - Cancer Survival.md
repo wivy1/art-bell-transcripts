@@ -361,10 +361,10 @@ Oh yeah,
 Cancer is a multi-billion-dollar business, and I can tell you that all of the research, almost all of the research in medical schools and in the National Institutes of Health, is controlled and funded by the pharmaceutical companies. They want doctors to use drugs. That's all we learn in medical school. Is drugs, drugs, drugs. Nothing else. That's all we learn, and so we are taught to diagnose a disease and to give drugs. We treat symptoms. We don't treat diseases. Doctors don't know what causes disease. They just treat symptoms. That's just like cutting the wires to the dash light. It doesn't solve the problem.
 
 [00:37:12] Art Bell:  
-You are now sixty.
+You are now 60.
 
 [00:37:14] Lorraine Day:  
-I'll be sixty one in three weeks.
+I'll be 61 in three weeks.
 
 [00:37:17] Art Bell:  
 You look exceptionally healthy. I mean-
@@ -382,7 +382,7 @@ I am.
 Rosy cheek, the whole thing.
 
 [00:37:24] Lorraine Day:  
-That's right. And if anybody gets my videos, they will see that it's me on the video. The video, the last video was done after I turned sixty. You will see that I look just like the picture.
+That's right. And if anybody gets my videos, they will see that it's me on the video. The video, the last video was done after I turned 60. You will see that I look just like the picture.
 
 [00:37:38] Art Bell:  
 Remarkable. All right. What I would like to do is hold you for another hour and open the phone lines and see what people have to say.

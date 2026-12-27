@@ -1250,7 +1250,7 @@ To finish the thought,
 All right, go ahead, answer that question, why don't you, Peter? How could it be bigger than Roswell?
 
 [01:47:40] Peter Robbins:  
-Well, it's not bigger than the crash that set everything off. What it is is it's thirty-four and a half years old, rather than sixty-eight years old. Almost all of the principals are alive, are there to be questioned, to give testimony. The evidence is multiple. It's not. I think we're comparing apples and oranges here. One is the seminal case in UFO history. The other one is the most active, important one we have to work with today. That has parts of everything that we look for in a UFO investigation. In one case, with credible witnesses, lots of actual scientific and documentary evidence. But you know, I it's not a contest who's bigger.
+Well, it's not bigger than the crash that set everything off. What it is is it's 34.5 years old, rather than 68 years old. Almost all of the principals are alive, are there to be questioned, to give testimony. The evidence is multiple. It's not. I think we're comparing apples and oranges here. One is the seminal case in UFO history. The other one is the most active, important one we have to work with today. That has parts of everything that we look for in a UFO investigation. In one case, with credible witnesses, lots of actual scientific and documentary evidence. But you know, I it's not a contest who's bigger.
 
 [01:48:31] Art Bell:  
 Okay, all right, all right. That answers it.

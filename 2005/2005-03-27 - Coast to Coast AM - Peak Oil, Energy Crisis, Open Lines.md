@@ -2445,7 +2445,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is indeed, and we're talking about actually about an article that launched all of this. What a night it launched, huh? Oil. But basically, we're running out of it. What's that going to mean? Oh, it's going to mean pretty serious things. If you've been listening carefully to what people have been saying to me this morning, if you'd like to join us, those are the numbers. Stay right there.
 
 [02:34:17] Art Bell:  
-Well, all right, back to it. If you are fortunate enough to have a radio station that replays the first hour, many of them do. Just in case you missed what launched this program, that produced all of these comments. You know, it'll go into repeat in about twenty something minutes. So hang in there. If not, sorry you missed it. International line, you're on the air. Where are you calling from, please?
+Well, all right, back to it. If you are fortunate enough to have a radio station that replays the first hour, many of them do. Just in case you missed what launched this program, that produced all of these comments. You know, it'll go into repeat in about 20 something minutes. So hang in there. If not, sorry you missed it. International line, you're on the air. Where are you calling from, please?
 
 [02:34:40] Caller 30:  
 Yes, I'm calling from Paris, France.

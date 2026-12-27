@@ -2023,7 +2023,7 @@ This is the God's truth. I have nightmares about this even when I think about it
 All right.
 
 [01:57:22] Caller 23 (Pat):  
-I mean, my lifetime this probably happened twenty something years ago, and I've had all kinds of freaky things happen to me since. I've seen.
+I mean, my lifetime this probably happened 20 something years ago, and I've had all kinds of freaky things happen to me since. I've seen.
 
 [01:57:29] Art Bell:  
 I know, but getting yanked up in the air.

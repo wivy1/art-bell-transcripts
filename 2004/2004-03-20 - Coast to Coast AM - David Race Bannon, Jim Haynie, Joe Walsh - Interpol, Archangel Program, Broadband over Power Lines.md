@@ -1447,7 +1447,7 @@ And even though I wrote that to be asked every time,
 I see you wrote because it's really a good question. I mean, it really is a good question.
 
 [02:34:11] David Race Bannon:  
-At age eighteen and a half, then nineteen years old, when I first joined Archangel, I was so sure I was doing the right thing, and I had very strong emotional reasons for pursuing that action. When I think of the young children we were able to save.
+At age 18.5, then 19 years old, when I first joined Archangel, I was so sure I was doing the right thing, and I had very strong emotional reasons for pursuing that action. When I think of the young children we were able to save.
 
 [02:34:32] Art Bell:  
 Yes.

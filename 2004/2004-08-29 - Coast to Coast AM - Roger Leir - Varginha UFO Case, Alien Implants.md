@@ -446,7 +446,7 @@ Oh, it's simple. All you do is stick your head out about a mile and wait for the
 I'm sure. I mean, people for one thing, they get a lot of things in their feet. I mean, they step on all kinds of things.
 
 [00:46:52] Roger Leir:  
-That's it exactly. And of course, at that time, I'd been in practice about thirty-something odd years, and have removed almost everything from metal to glass to hair to whatever, coral, all sorts of things. Even once a super-secret piece of metal in which I had a couple of fellows with suits in the operating room who took it and ran.
+That's it exactly. And of course, at that time, I'd been in practice about 30-something odd years, and have removed almost everything from metal to glass to hair to whatever, coral, all sorts of things. Even once a super-secret piece of metal in which I had a couple of fellows with suits in the operating room who took it and ran.
 
 [00:47:14] Art Bell:  
 Oh, oh, really? No kidding.

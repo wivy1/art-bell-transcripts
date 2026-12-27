@@ -1448,7 +1448,7 @@ And it seems to be rotting away, and I can only go by my own calculations. Perha
 Rotting away?
 
 [02:02:48] John Hutchison:  
-Yeah. Yeah. It's flaking apart, breaking down, and actually rusting. And it seems to me that it could be every year that I've had the sample, that perhaps it's fifty years unto one year.
+Yeah. Yeah. It's flaking apart, breaking down, and actually rusting. And it seems to me that it could be every year that I've had the sample, that perhaps it's 50 years unto one year.
 
 [02:03:05] Art Bell:  
 All right. This may, this is again jumping off the cliff a little bit, but John, you've been producing this effect and experimenting now for a number of years. Have you ever considered the fact that you're also experimenting on yourself? In other words, you're within these fields many times. Have you considered the effect on your own biology?

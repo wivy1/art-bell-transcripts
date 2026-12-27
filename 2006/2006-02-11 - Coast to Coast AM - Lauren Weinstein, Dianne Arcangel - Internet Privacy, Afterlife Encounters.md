@@ -1617,7 +1617,7 @@ That's it. Yep, I just don't know. I never studied with him. I never went out on
 What drove you? What drove you to go as far as you've gone in this field?
 
 [02:04:05] Dianne Arcangel:  
-Oh my goodness! Are you talking about from the very, very get go for fifty something years ago?
+Oh my goodness! Are you talking about from the very, very get go for 50 something years ago?
 
 [02:04:11] Art Bell:  
 Well, yeah, I guess I am.

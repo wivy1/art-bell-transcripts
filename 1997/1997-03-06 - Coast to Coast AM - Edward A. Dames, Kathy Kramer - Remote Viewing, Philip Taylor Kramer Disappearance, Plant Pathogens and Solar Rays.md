@@ -1546,7 +1546,7 @@ That's all I can Say about it right now because we don't understand it.
 Beyond that, well, no, that'll do just fine. Ed Dames, sit tight. We'll be right back.
 
 [02:22:05] Art Bell:  
-Once again, here I am. Good morning, everybody. Ed Dames back answering questions for about the next fifteen. Then I promised him ten uninterrupted minutes to talk about food, and we will indeed do that. All right, back now to Major Ed Dames. Major Dames, ready?
+Once again, here I am. Good morning, everybody. Ed Dames back answering questions for about the next 15. Then I promised him 10 uninterrupted minutes to talk about food, and we will indeed do that. All right, back now to Major Ed Dames. Major Dames, ready?
 
 [02:22:33] Edward A. Dames:  
 Still ready. Still here.

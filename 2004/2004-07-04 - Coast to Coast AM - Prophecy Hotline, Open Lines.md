@@ -460,7 +460,7 @@ Maybe you won't. Maybe the American people can. Maybe you can't, Art. You know, 
 Well, I wouldn't endeavor to say it's impossible. I just said unlikely
 
 [00:41:00] Caller 7 (Professor):  
-About technology that is like sixty something years old here.
+About technology that is like 60 something years old here.
 
 [00:41:02] Art Bell:  
 Sure, you know, I'm not. I would never, sir, say it's impossible. I'm just saying it's unlikely. Of course, nearly everything is possible, but of those that have gone on rampages in the past, there has never been a report. Of course, there might not be. It would be held secret that that person had been spirited away to some underground facility where guys clad in what appeared to be U.S. military uniforms gave him orange juice spiked with who knows what, and then programmed his mind so that when a key word was said to him on the telephone or by any other means of communication, he would go wild and begin to kill people. We've never had any reports or any proof of anything like that actually happening. On the other hand, though, you can never ever rule anything out entirely. It's a call to the talented tonight. The prophets among you are the really talented. I want to know what you think is about to come true. About to come true. I want a prediction of something in the very near term. And what I've had so far has been awfully apocalyptic. You'll have to agree. But maybe those, yeah, maybe those are the times we're in-the apocalyptic times. What do you think? I'm Art Bell.

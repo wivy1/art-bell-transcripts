@@ -3023,7 +3023,7 @@ Six hours, huh?
 Yep.
 
 [02:41:18] Art Bell:  
-Well, that's not like seventy something days. And what they're liable to do if you did that is they'd call in the SWAT team. And yeah, maybe you'd get six hours out of a standoff, but not much more.
+Well, that's not like 70 something days. And what they're liable to do if you did that is they'd call in the SWAT team. And yeah, maybe you'd get six hours out of a standoff, but not much more.
 
 [02:41:30] Caller 35 (Kevin):  
 Well, I'm this about the second time that they've you know had something like this, and you know the you know people in the situation basically, I guess, think well. Hey, if the Freemen can do it, so can I.

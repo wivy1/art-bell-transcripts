@@ -2371,7 +2371,7 @@ Well, why would China want to upset such a large market as the USA for their eco
 Oh, very good question, Ed. They're, on the one hand, tied up with us. I mean, they have our bonds. If we got in trouble, if they did something awful to us, they'd be in trouble too, right?
 
 [02:17:43] Edward A. Dames:  
-We, China has 50-year plans. The Russians had fifteen, and East Germans had fifteen-year plans. America has one to five-year plans. China is in it for the long run. We're going to go to war with China. China is going to come out on top, no matter how you cut it, and the war may be economic and probably will be, but they're going to win. So they have to be also prepared to win a real battle, a real war as well.
+We, China has 50-year plans. The Russians had 15, and East Germans had 15-year plans. America has one to five-year plans. China is in it for the long run. We're going to go to war with China. China is going to come out on top, no matter how you cut it, and the war may be economic and probably will be, but they're going to win. So they have to be also prepared to win a real battle, a real war as well.
 
 [02:18:11] Art Bell:  
 You're answering a question I asked you earlier in the program, and that was about the Chinese mind. Here's one really major difference. You're telling me they think and plan in 50-year cycles, something we don't even come close to doing.

@@ -2694,7 +2694,7 @@ You know what? I wish I did. Basically, it was like one of those deals where it 
 I believe it totally.
 
 [02:49:46] Michael Marcum:  
-So, and as far as the utilities go, usually once you get twenty, once you get thirty or sixty days behind, they shut it off. So I'm assuming that's what what's what happened.
+So, and as far as the utilities go, usually once you get 20, once you get 30 or 60 days behind, they shut it off. So I'm assuming that's what what's what happened.
 
 [02:49:56] Art Bell:  
 They certainly do.

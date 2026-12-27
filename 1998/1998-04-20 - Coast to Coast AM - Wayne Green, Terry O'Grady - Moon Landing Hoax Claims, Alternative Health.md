@@ -3146,7 +3146,7 @@ Caller, we're running out of time.
 Okay, we were so close to space at that time, you know.
 
 [02:33:06] Art Bell:  
-I think the best evidence there may be that we never went to the moon is that we haven't been back in thirty-something years, right?
+I think the best evidence there may be that we never went to the moon is that we haven't been back in 30-something years, right?
 
 [02:33:13] Wayne Green:  
 I think so.

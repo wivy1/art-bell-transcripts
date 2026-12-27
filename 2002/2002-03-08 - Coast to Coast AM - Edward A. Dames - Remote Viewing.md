@@ -964,7 +964,7 @@ The way we did it this time was not to. Timeline is difficult. Mind is outside o
 So you're saying that everybody's trajectory began looking at the same thing, which was being underground,
 
 [01:18:31] Edward A. Dames:  
-Except for one man. One man. One man. His trajectory was put him in terms of a very fulfilling optimum life. Put him on essentially a cruise ship, which is something he always wanted to do, and that was his trajectory. And he died six months after the course; he was eighty something years old. So his trajectory, he wasn't going to make it to see this event, and that was his optimum life projection, right there.
+Except for one man. One man. One man. His trajectory was put him in terms of a very fulfilling optimum life. Put him on essentially a cruise ship, which is something he always wanted to do, and that was his trajectory. And he died six months after the course; he was 80 something years old. So his trajectory, he wasn't going to make it to see this event, and that was his optimum life projection, right there.
 
 [01:18:59] Art Bell:  
 Well, how old or what age range are the people that you look at whose trajectory was common?

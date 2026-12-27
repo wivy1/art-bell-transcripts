@@ -161,7 +161,7 @@ Human. I knew it. I just knew it. There wasn't any question about it, and it was
 All right, let's go back to the holographic presentation, so you could actually see and understand what was being presented to you.
 
 [00:29:42] R. Scott Lemriel:  
-I could, on a certain level of my being. Remember, I'm a twelve-year-old, eleven and a half-year-old boy.
+I could, on a certain level of my being. Remember, I'm a 12-year-old, 11.5-year-old boy.
 
 [00:29:47] Art Bell:  
 Right.

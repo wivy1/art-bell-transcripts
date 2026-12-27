@@ -266,7 +266,7 @@ I thoroughly agree. It's a feeling that's shared all over the world. They're tal
 Yes. Yes. Yes. A lot of us have kind of lost that, you know, through the modern buzz that's going on every day, working all the rest of it. But a lot of people have a deep sense that something is really profoundly wrong.
 
 [00:26:33] Merle Haggard:  
-There's a theory that they're calling the zero point that we've some time over the last 250 million years, some 40 times, we've wound to a complete stop and had the poles reverse polarity and stand still, as it's spoken in the Bible, as sun stood still, and some people believe it actually occurred about eleven thousand something years ago, and then we started in the other direction.
+There's a theory that they're calling the zero point that we've some time over the last 250 million years, some 40 times, we've wound to a complete stop and had the poles reverse polarity and stand still, as it's spoken in the Bible, as sun stood still, and some people believe it actually occurred about 11,000 something years ago, and then we started in the other direction.
 
 [00:27:07] Art Bell:  
 That's right. Like a reset button gets pushed.

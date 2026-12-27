@@ -1844,7 +1844,7 @@ Consciousness Project, actually.
 No, I haven't followed that.
 
 [02:19:03] Art Bell:  
-It's fascinating stuff. They have all these computers, physically, actually, scattered around the world, and they call them-I believe they call them-eggs. And these eggs are random number generators, and they're all reporting back to Princeton. And incredibly, thirty minutes-thirty minutes, mind you-before the 9/11 event, the eggs went berserk. Now, the measurements and the work goes far earlier than 9/11.
+It's fascinating stuff. They have all these computers, physically, actually, scattered around the world, and they call them-I believe they call them-eggs. And these eggs are random number generators, and they're all reporting back to Princeton. And incredibly, 30 minutes-30 minutes, mind you-before the 9/11 event, the eggs went berserk. Now, the measurements and the work goes far earlier than 9/11.
 
 [02:19:38] Lisa Randall:  
 How often do those eggs go berserk? Is what I'd like to know.

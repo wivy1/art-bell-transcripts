@@ -580,7 +580,7 @@ Well, there are some who would pick that. I personally think that we're going to
 I do believe I detect some New York in your accent.
 
 [00:53:49] John Zajac:  
-Yes, there's some there that's been trying to be tucked away for about twenty-something years.
+Yes, there's some there that's been trying to be tucked away for about 20-something years.
 
 [00:53:54] Art Bell:  
 Why did you leave New York, John?

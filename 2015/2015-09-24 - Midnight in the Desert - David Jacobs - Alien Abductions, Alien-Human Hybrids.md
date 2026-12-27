@@ -591,7 +591,7 @@ Yeah, don't know that. Don't know that. But my guess is yes. They got to get a c
 Okay, but that would have to occur within a certain lifetime. Or have you determined that hubrids, when they breed either with other hubrids or humans, end up producing more hubrids? What happens there?
 
 [01:12:03] David Jacobs:  
-They end up producing more hubrids, probably, and that depends on what happens. I do know that when hubrids have had intercourse with abductees, they then get pregnant, and the fetus is removed about ten or between nine and eleven weeks, just as if they had an embryo inserted in them. But it bypasses some of the procedures on tables. However, this is different, and so we don't know yet whether or not hubrids can in fact have children with abductees. We don't know that. We do know that they are not to have sexual relations with female hubrids.
+They end up producing more hubrids, probably, and that depends on what happens. I do know that when hubrids have had intercourse with abductees, they then get pregnant, and the fetus is removed about 10 or between 9 and 11 weeks, just as if they had an embryo inserted in them. But it bypasses some of the procedures on tables. However, this is different, and so we don't know yet whether or not hubrids can in fact have children with abductees. We don't know that. We do know that they are not to have sexual relations with female hubrids.
 
 [01:12:57] Art Bell:  
 Oh, how do we know? How do we know that?

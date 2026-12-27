@@ -752,7 +752,7 @@ But but it is kind of a mixed bag, and we have to take a balanced approach. Let 
 You mind?
 
 [01:01:37] Charles Ostman:  
-You remember when Craig Venter launched the company Celera? And for those that are not familiar, perhaps there was a when the Human Genome Project was ongoing. There was a huge battle between the NSF, headed by Francis Collins, and then the private version called Celera. And Francis Collins and Craig Venter were kind of like blood enemies at one point because Francis Collins said it was going to take billions of dollars and twelve years or whatever it was to get the human genome cracked, and Craig Venter said, "I'll do it in three years for half a billion." You know, so I mean, clearly this was kind of a direct challenge to the traditional sort of government way of doing things.
+You remember when Craig Venter launched the company Celera? And for those that are not familiar, perhaps there was a when the Human Genome Project was ongoing. There was a huge battle between the NSF, headed by Francis Collins, and then the private version called Celera. And Francis Collins and Craig Venter were kind of like blood enemies at one point because Francis Collins said it was going to take billions of dollars and 12 years or whatever it was to get the human genome cracked, and Craig Venter said, "I'll do it in three years for half a billion." You know, so I mean, clearly this was kind of a direct challenge to the traditional sort of government way of doing things.
 
 [01:02:09] Art Bell:  
 So does he have a patent on the human genome?
