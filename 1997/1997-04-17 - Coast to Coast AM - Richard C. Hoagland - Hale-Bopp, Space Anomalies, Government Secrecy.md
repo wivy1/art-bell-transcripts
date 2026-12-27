@@ -1022,7 +1022,19 @@ Well, my point is that objects in space, not under intelligent or self-control, 
 Of course, yes.
 
 [01:41:04] Richard C. Hoagland:  
-Three times farther away, I'm one ninth as bright. Five times, one twenty-fifth is bright, and so on. When these objects move away, they maintain constant brightness, even though it's demonstrable, because they're moving with the ground speed of the clouds below the shuttle, that they're getting five miles further away each second. So we're seeing several laws of physics just casually, rather frivolously violated by what these things are doing. And the most interesting and the most hilarious, and that's why I'm really smiling about this, is when the camera operator on the ground, through the Teeter satellite remote control, sends up the signals to frantically zoom in on one set of objects, kind of cavorting at the edge of the atmosphere above the airglow. You can see before he starts the zoom that this object is blinking at a certain rate. You can time it: blink, blink, blink, blink. zooms in, the blink rate suddenly goes blink, blink, blink, blink, blink, blink, blink, blink.
+Three times farther away, I'm one ninth as bright. Five times, one twenty-fifth is bright, and so on. When these objects move away, they maintain constant brightness, even though it's demonstrable, because they're moving with the ground speed of the clouds below the shuttle, that they're getting five miles further away each second. So we're seeing several laws of physics just casually, rather frivolously violated by what these things are doing. And the most interesting and the most hilarious, and that's why I'm really smiling about this, is when the camera operator on the ground, through the Teeter satellite remote control, sends up the signals to frantically zoom in on one set of objects, kind of cavorting at the edge of the atmosphere above the airglow. You can see before he starts the zoom that this object is blinking at a certain rate. You can time it: blink, blink, blink,
+
+[01:41:59] Art Bell:  
+Right.
+
+[01:41:59] Richard C. Hoagland:  
+Blink.
+
+[01:42:00] Art Bell:  
+Right.
+
+[01:42:00] Richard C. Hoagland:  
+As he zooms in, the blink rate suddenly goes blink, blink, blink, blink, blink, blink, blink, blink.
 
 [01:42:07] Unknown Speaker 4:  
 Right.
@@ -1307,7 +1319,13 @@ If you want to go historically and chronologically, I would order the temperatur
 Okay.
 
 [01:58:04] Richard C. Hoagland:  
-It's available through 1-800-864-7991. That is a very familiar number. Doesn't that have a familiar ring to it? 1-800-864-7991. Hundreds
+It's available through 1-800-864-7991.
+
+[01:58:10] Art Bell:  
+That is a very familiar number.
+
+[01:58:12] Richard C. Hoagland:  
+Doesn't that have a familiar ring to it? 1-800-864-7991. Hundreds
 
 [01:58:18] Art Bell:  
 Materials. Probably not. Well, it's a nice idea.
