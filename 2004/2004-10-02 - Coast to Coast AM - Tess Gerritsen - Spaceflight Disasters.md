@@ -1210,7 +1210,7 @@ Oh,
 I don't think anybody would voluntarily go for a you know a hypoxia test.
 
 [01:35:50] Art Bell:  
-Well, those people that experience it accidentally, do they come up with a even a numerically significant number of these experiences,
+Well, those people that experience it accidentally, do they come up with a even a numerically significant number of these experiences?
 
 [01:36:01] Tess Gerritsen:  
 I don't know what the percentage of near-death experiences are in overall in people. But I mean, that is one of the theories: is that they are just experiencing, you know, the sense of light, of seeing a tunnel, of coming out into light, of hearing voices of loved ones. Those very well could be just neurons firing off, or

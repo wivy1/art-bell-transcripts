@@ -2140,7 +2140,7 @@ Well, if you're worried about our officialdom with regard to nuclear weapons, yo
 With the suitcase nukes and everything.
 
 [01:54:44] Art Bell:  
-Oh man, 100 of them. Yeah. What would you if you had a suitcase nuke? What would you do with it,
+Oh man, 100 of them. Yeah. What would you if you had a suitcase nuke? What would you do with it?
 
 [01:54:52] Caller 18 (Ray):  
 Boy, that's hard question. Personally, I wouldn't want one.

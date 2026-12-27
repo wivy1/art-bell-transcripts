@@ -711,7 +711,7 @@ Usually, the police want to talk to people like you. Well, you were the last. Yo
 Well, that's for sure. And nobody-they didn't know what happened at first. My family and some friends thought we should. They thought it was. We thought it was murder at first, and so they. I think we family were discussing that the police should protect me as a spokesman for Spindrift and stuff like that. But
 
 [01:33:39] Art Bell:  
-All right, well, let's delve into that a little bit. Police thought it was murder at first. Why would they think that? What was the manner of death,
+All right, well, let's delve into that a little bit. Police thought it was murder at first. Why would they think that? What was the manner of death?
 
 [01:33:46] Bill Sweet:  
 Shotgun.

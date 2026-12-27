@@ -2727,7 +2727,7 @@ Liquefies them?
 Right.
 
 [02:36:34] Art Bell:  
-Yeah. In other words, what what happens? Do you have much control? Have you been able to actually narrow it down to a specific application of energy for a specific effect,
+Yeah. In other words, what what happens? Do you have much control? Have you been able to actually narrow it down to a specific application of energy for a specific effect?
 
 [02:36:47] John Hutchison:  
 Pretty well in the late '80s. I was very getting very very good at that area because I was replacing some of the Tesla technology with vacuum tube technology, where you hold a more stable frequency.

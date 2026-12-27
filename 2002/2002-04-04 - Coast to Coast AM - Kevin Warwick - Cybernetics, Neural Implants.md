@@ -529,7 +529,7 @@ And they would be.
 And fortunately, both men are dead. Dead, Gummitch.
 
 [00:36:43] Art Bell:  
-They're dead. Well, that doesn't. That doesn't mean on this program that we can't interact in some way with them. So, what do you have in mind,
+They're dead. Well, that doesn't. That doesn't mean on this program that we can't interact in some way with them. So, what do you have in mind?
 
 [00:36:51] Caller 7:  
 Louis L'Amour?

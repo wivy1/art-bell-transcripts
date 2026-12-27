@@ -583,7 +583,7 @@ All right. Well, you're in Australia now.
 Yep.
 
 [01:07:27] Art Bell:  
-How will Australia fare in these large earth changes,
+How will Australia fare in these large earth changes?
 
 [01:07:33] Stan Deyo:  
 Our west coast is probably going to suffer a bit of water damage. Possibly a fracture line almost down the middle of the country. Certainly, I can see evidence of it on the stress chart. The northeastern Australian area, up near the Indonesian islands and New Zealand and Solomon, will suffer tidal wave or tsunami damage and possibly some quakes as this progresses, because that whole area is just terribly active.

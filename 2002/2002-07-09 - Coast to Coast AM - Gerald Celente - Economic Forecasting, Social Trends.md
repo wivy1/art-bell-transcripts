@@ -1581,7 +1581,7 @@ Inconclusive.
 Yeah. All right. Listen. Hold on. When we get back, we're going to open the phone lines, and this should be extremely, extremely interesting with Gerald Celente. You've heard now what he's had to say and where he thinks we're going. You may wish to agree or perhaps disagree with vigor. Either way, it should be interesting because we will open the phone lines. Mr. Cheer, Gerald Celente is my guest. I'm Art Bell, and from the High Desert, this, of course, is Coast to Coast AM.
 
 [02:08:33] Art Bell:  
-Well, no question about it. This has been pretty heavy stuff from Gerald Celente, and if you have a question for him or a comment, then we're going to open up the lines right now. Those are the numbers. You know how to reach us, and in a moment, we'll turn it all over to you and Gerald. Here once again, Gerald Celente, and Gerald, is there anything you really want to get out to the audience before I begin to take calls here,
+Well, no question about it. This has been pretty heavy stuff from Gerald Celente, and if you have a question for him or a comment, then we're going to open up the lines right now. Those are the numbers. You know how to reach us, and in a moment, we'll turn it all over to you and Gerald. Here once again, Gerald Celente, and Gerald, is there anything you really want to get out to the audience before I begin to take calls here?
 
 [02:09:00] Gerald Celente:  
 I think we could take calls now. But I agree with the gold. By the way, that was one of our recommendations in Trends Journal.

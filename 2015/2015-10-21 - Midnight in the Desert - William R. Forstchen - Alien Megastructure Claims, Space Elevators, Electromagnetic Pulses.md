@@ -239,7 +239,7 @@ Yes.
 In the same way we used to build suspension bridges, you got that first wire across, and then you would attach spinners to it that would just start adding more and more threads and layering it out bigger and bigger. One of the things I came up with, actually building off other people's work, would be not necessarily would you then be adding more threads, but you would be stitching on something that looked like 35-millimeter film, perforated on either side that you can stitch them together, and then you can be running material up and down the side of that, going up and going down. And the fascinating part of it is, it's almost energy free once you get it in place.
 
 [00:38:47] Art Bell:  
-How strong are these carbon fibers, nanotech things? How strong potentially is? Is there a way you can tell me compared to I don't know steel compared to something we know,
+How strong are these carbon fibers, nanotech things? How strong potentially is? Is there a way you can tell me compared to I don't know steel compared to something we know?
 
 [00:39:01] William R. Forstchen:  
 Thousands of times stronger than steel, both in compression and extension, and steel simply would not work for this. We need to think of a whole new construction material. Let's look back. The historian in me looks back to the development of mass production of steel via the Bessemer process in the 1860s.

@@ -2294,7 +2294,7 @@ And if people want to look to see what good is in her, she is such a beloved chi
 She does represent the good.
 
 [02:55:17] Caller 9 (Robert):  
-She sure does. And the third one, sir, for all to know, I'm aware. But just for them to hear, can you please expand and tell them why Lucifer could never win over God,
+She sure does. And the third one, sir, for all to know, I'm aware. But just for them to hear, can you please expand and tell them why Lucifer could never win over God?
 
 [02:55:31] Malachi Martin:  
 Because first of all, he is now a prisoner of God. Secondly, he only knows what God allows him know, and thirdly, he only does what God allows him do.

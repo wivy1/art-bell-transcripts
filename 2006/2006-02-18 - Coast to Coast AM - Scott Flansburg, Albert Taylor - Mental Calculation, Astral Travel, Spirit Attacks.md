@@ -2506,7 +2506,7 @@ Well, if it turns out to be the number nine, I want to know. All right. Well, li
 Initially, yes. Yes, I have. There's a host of beings there, like I mentioned earlier. So periodically, you're going to encounter souls.
 
 [02:19:26] Art Bell:  
-I mean, is it like walking into the Star Wars bar,
+I mean, is it like walking into the Star Wars bar?
 
 [02:19:31] Albert Taylor:  
 You know, just about.

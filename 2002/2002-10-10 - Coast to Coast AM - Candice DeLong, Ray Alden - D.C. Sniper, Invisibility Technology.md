@@ -1543,7 +1543,7 @@ Right.
 That's one problem. That problem is solved by stealth structures. There's the problem of the visible light that comes off of an object, and the visible light that comes off of an object is a result of either direct sunlight or indirect sunlight that's diffused throughout the atmosphere and off other objects and hitting a structure. Now, if I find a way to deflect all that light off of that structure, so that there's no image there in effect, I now have a black hole in the environment. So that can't work. What is needed is, again, to paint the object the color of the background from multiple perspectives. So that's another kind of problem. And then the third kind of problem is the electromagnetic radiation that the object itself is radiating, which is what the IR sensing capabilities do. So the stealth technology falls into those three areas the way that I see it.
 
 [01:56:51] Art Bell:  
-How much electromagnetic radiation do you need to radiate above and beyond background to achieve this to the human eye at some given distance,
+How much electromagnetic radiation do you need to radiate above and beyond background to achieve this to the human eye at some given distance?
 
 [01:57:03] Ray Alden:  
 You shouldn't have to above. You don't really want to radiate above and beyond the background. You want to radiate at the background,

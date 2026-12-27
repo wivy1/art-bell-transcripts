@@ -1733,7 +1733,7 @@ Uh huh.
 Mario Molina, Mexican American, by the way. Oh,
 
 [02:20:43] Art Bell:  
-Oh, very good. How long, as a matter of curiosity, do the scientists, do you fellows feel that we have to wait before the turnaround begins to occur? And if it's all true, how big is that hole going to get before it starts getting smaller,
+Oh, very good. How long, as a matter of curiosity, do the scientists, do you fellows feel that we have to wait before the turnaround begins to occur? And if it's all true, how big is that hole going to get before it starts getting smaller?
 
 [02:21:01] Ramon E. Lopez:  
 I don't know, not my area of expertise. I have read some things about it saying that they're that the freon and those things will cycle out of the atmosphere, but I don't remember the timescales by which that would happen. But that is independent of any solar cycle effect. And again, as the sunspot number increases, it seems that there's some kind of effect on.

@@ -1229,7 +1229,7 @@ Okay.
 Okay. That's a good question. So in theory, if you're just concerned with the limits of artificial intelligence and what can the most intelligent system achieve, and you ignore these computational issues, you know, then this compression approach is completely fine, and you just ignore this aspect. If you go to practical systems which you really want to implement, then of course computation time is always limited, even with Moore's law. I mean, even if it is a million billion fold more, it is always limited. So we need to take that into account. And there's a trade-off between compressing better and better, and being able to use this compressed information. And yes, indeed, we have to get this trade-off right. The better we compress, the better will be decisions of this agent, but the slower it will run. And depending on the systems we have, we have to find the right compromise.
 
 [02:12:41] Art Bell:  
-Do you consider yourself more of a physicist, mathematician, computer scientist, or philosopher, or all of the above,
+Do you consider yourself more of a physicist, mathematician, computer scientist, or philosopher, or all of the above?
 
 [02:12:52] Marcus Hutter:  
 Or nothing of the above?

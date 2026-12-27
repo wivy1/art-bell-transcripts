@@ -266,7 +266,7 @@ Okay.
 It was just learning to sing in a choir. That's all. Because I wanted to do it.
 
 [00:33:38] Art Bell:  
-All right. Again, today. So, what would you consider the totality of the message that you got from them,
+All right. Again, today. So, what would you consider the totality of the message that you got from them?
 
 [00:33:48] R. Scott Lemriel:  
 For me, it really had to do with what I would be doing later on in life, much later on in life, and some assurance about that, and not to talk about it.

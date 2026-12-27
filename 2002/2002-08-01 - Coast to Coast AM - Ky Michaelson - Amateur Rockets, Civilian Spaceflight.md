@@ -1609,7 +1609,7 @@ Two rings.
 Sure, that's no problem. We're doing this business card thing here to bring some money in. We got some coins we're putting up. But if you go on the website, you'll see. You go on to the csxtrocket dot com. You go in there, you'll see our old program we're done and what we've done in the past. I mean, you know, we're not talkers, we're doers, and you know, we do have a history of what we have done. We just come back from out there, and we're planning on going back out again, and we're we've got a rocket that will go in the space.
 
 [01:54:44] Art Bell:  
-Can you say if it's coming up in the next year,
+Can you say if it's coming up in the next year?
 
 [01:54:48] Ky Michaelson:  
 Within the next 60 days?

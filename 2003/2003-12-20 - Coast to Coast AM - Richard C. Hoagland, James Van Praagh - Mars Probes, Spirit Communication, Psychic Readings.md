@@ -1685,7 +1685,7 @@ That makes sense. Yeah, that would make sense.
 And they'll have an opportunity again to relive it again and try to get better next time.
 
 [01:45:42] Art Bell:  
-Are they aware of the fact that they're going to reincarnate,
+Are they aware of the fact that they're going to reincarnate?
 
 [01:45:47] James Van Praagh:  
 Very much so. If they would choose to, and this is really interesting, it seems that the people that I've worked with in reincarnation, the ones who come back the soonest, the quickest, are those who were who died young, or suicides.

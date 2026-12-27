@@ -302,7 +302,7 @@ Has repaired itself. So we did a little bit of good there, anyway.
 Well, I hope so. I truly hope so. In other areas of perpetuated wars and unnecessary wars, and economic deprivation and starvation and famines, all of this, there's just been plenty down here as far as resources and technology goes that we shouldn't have these ills as a race.
 
 [00:32:57] Art Bell:  
-Tell me something. How are these evil men controlling the world, controlling you,
+Tell me something. How are these evil men controlling the world, controlling you?
 
 [00:33:03] Caller 7 (Mark):  
 Controlling me individually.

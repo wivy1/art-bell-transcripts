@@ -2538,7 +2538,7 @@ But what about
 And make them aware that it doesn't.
 
 [02:47:10] Art Bell:  
-All right. Well, let's see. Let's see if we can answer a question. What are the likely or typical karmic repercussions from this,
+All right. Well, let's see. Let's see if we can answer a question. What are the likely or typical karmic repercussions from this?
 
 [02:47:17] Evelyn Paglini:  
 Depending on the person, how long they've done it, how many incarnations they've done it, they will pay. Remember, it is the absence of good.
