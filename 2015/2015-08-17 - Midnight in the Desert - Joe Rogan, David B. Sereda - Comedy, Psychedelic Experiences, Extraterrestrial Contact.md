@@ -1013,7 +1013,7 @@ I didn't say human DNA. I said DNA.
 Okay, DNA.
 
 [01:20:01] David B. Sereda:  
-DNA is in the middle of every cell. You have the middle of the cell. You have the mitochondria, the power plant of the cell, driving the DNA and the RNA, which builds the protein. So your DNA. Now this was the study done by the found the discoverer of the AIDS virus, Luc Montagnier, won the Nobel Prize for discovering the AIDS virus, and he does tests on DNA by inducting it with the frequency of Earth inadvertently seven hertz. He was lower than the frequency of Earth, so long wave radio, and the DNA responded to an ultra low frequency like that.
+DNA is in the middle of every cell. You have the middle of the cell. You have the mitochondria, the power plant of the cell, driving the DNA and the RNA, which builds the protein. So your DNA. Now this was the study done by the found the discoverer of the AIDS virus, Luc Montagnier, won the Nobel Prize for discovering the AIDS virus, and he does tests on DNA by inducting it with the frequency of Earth inadvertently 7 hertz. He was lower than the frequency of Earth, so long wave radio, and the DNA responded to an ultra low frequency like that.
 
 [01:20:36] Art Bell:  
 Really?
@@ -1288,7 +1288,7 @@ Well, see, that's how radio works. Whenever you have two distant frequencies tha
 Okay.
 
 [01:40:11] David B. Sereda:  
-The rest of the frequencies are on the file. And believe me, if you can try this, you can take a signal generator and put two hertz into your speakers and take the cover off your speakers and you'll see the speaker cone moving around.
+The rest of the frequencies are on the file. And believe me, if you can try this, you can take a signal generator and put 2 hertz into your speakers and take the cover off your speakers and you'll see the speaker cone moving around.
 
 [01:40:26] Art Bell:  
 Yeah.
@@ -1344,7 +1344,7 @@ If I call you on the phone and I say, you know, I tell my buddy, you know, mow t
 
 And that's where it gets interesting, is because most of what the Pleiadians have told me, and I've had many many experiences, including my little 4-year-old daughter. Don't even tell her what I'm doing, and she wakes up in the middle of the night and saying, "Daddy, I saw a bright light coming," and I jumped up, and that's why I got scared in the middle of the night. I've seen so much proof that this works, and this is how communications works.
 
-The next step to prove it to the world is you need that DNA transistor to amplify this ultra weak signal that the brain is picking up. You see, the brain is able to perceive in delta less than one hertz, less than one wave a second, right? But my point is, the brain is sensitive enough to electrically pick up ultra low frequencies, which are the wavelengths of big planets and stars, actually. But you can't tell me what the brain is picking up. You only know that the brain can measure a frequency that low, but what if you have a DNA transistor connected to that, and then I can actually determine what consciousness?
+The next step to prove it to the world is you need that DNA transistor to amplify this ultra weak signal that the brain is picking up. You see, the brain is able to perceive in delta less than 1 hertz, less than 1 wave a second, right? But my point is, the brain is sensitive enough to electrically pick up ultra low frequencies, which are the wavelengths of big planets and stars, actually. But you can't tell me what the brain is picking up. You only know that the brain can measure a frequency that low, but what if you have a DNA transistor connected to that, and then I can actually determine what consciousness?
 
 [01:46:41] Art Bell:  
 A DNA transistor?

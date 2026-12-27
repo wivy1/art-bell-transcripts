@@ -989,7 +989,7 @@ So you had a laptop. I mean, I'm
 Yeah, it was a laptop. It had Windows 95 on it.
 
 [01:39:42] Art Bell:  
-95\. All right. Well, now here we are. We've got two gigahertz plus machines, incredible computers, and you can't get near them.
+95\. All right. Well, now here we are. We've got 2 gigahertz plus machines, incredible computers, and you can't get near them.
 
 [01:39:50] Kevin Mitnick:  
 Exactly.
@@ -2027,7 +2027,7 @@ Yeah, well, you know, Kevin, there are others who would say, but a lot of things
 That sounds like something that would come from the prosecutor.
 
 [02:35:14] Art Bell:  
-I know. That's what I say, though. A lot of people do say that sort of thing, and imagine, yeah, but imagine their fear of turning you loose on a, you know, by then probably a three gigahertz machine, a million times more powerful than what you did before. I mean, they're that's how they're going to think, right?
+I know. That's what I say, though. A lot of people do say that sort of thing, and imagine, yeah, but imagine their fear of turning you loose on a, you know, by then probably a 3 gigahertz machine, a million times more powerful than what you did before. I mean, they're that's how they're going to think, right?
 
 [02:35:37] Kevin Mitnick:  
 Of course, they'll think, you know, that they'll think recidivism, and I, oh, that's great, and I understand that, and they can go ahead and think like that, or anyone could think like that, but I know in my heart that I've grown out of this. It's it was fun. I did it. I did it for the thrill. I did it for the challenge. I did it for the intellectual curiosity. I mean, curiosity was a huge factor, of course. And now, I can take these same skills that I have and use it to help people protect themselves against, you know, security problems. Because in today's world, which is a lot different, as you know, Art, from, you know, back in the mid-'80s or even early '80s, the world has changed with computer security. It's a business enabler. There was no internet back then. Was the ARPANET. I don't know if you've used the ARPANET back then, but it was totally different.

@@ -977,7 +977,7 @@ So one of the things that she did was she was interested in seeing whether or no
 Right.
 
 [01:13:46] Gary E. Schwartz:  
-So she purchased microphones that went down to five hertz. You know, the ear only hears about twenty.
+So she purchased microphones that went down to 5 hertz. You know, the ear only hears about 20.
 
 [01:13:53] Art Bell:  
 That's right.

@@ -870,7 +870,7 @@ Charity?
 Mm-hmm.
 
 [01:15:59] Art Bell:  
-No hundred megahertz Pentium laptop,
+No 100 megahertz Pentium laptop,
 
 [01:16:02] Patrick Combs:  
 No, I'll tell you why.
