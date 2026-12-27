@@ -2516,7 +2516,7 @@ Well, we see. I was more or less skeptical, and I met a friend, and we went to a
 Right, right.
 
 [02:28:51] Caller 14:  
-And then we start hearing some little screams anytime we tried to approach a certain part of the cemetery. So he pretty much just left every time. But yeah, we got really good results. We had one say yes, we have visitors, and then we got another one that says I can hear you, and then another one. Well, then some of the others we couldn't really make out as easily, but I'll try and send some of those your way.
+And then we start hearing some little screams anytime we tried to approach a certain part of the cemetery. So he pretty much just left every time. But yeah, we got really good results. We had one say, "Yes, we have visitors," and then we got another one that says, "I can hear you," and then another one. Well, then some of the others we couldn't really make out as easily, but I'll try and send some of those your way.
 
 [02:29:16] Brendan Cook:  
 You have the capability to transfer those to wave files. We'd love to hear them.

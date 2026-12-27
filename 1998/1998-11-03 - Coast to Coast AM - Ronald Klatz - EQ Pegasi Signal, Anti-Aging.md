@@ -562,7 +562,7 @@ Okay. Now, now, I wondered, and I've been wondering for years, why was this? Why
 I could give you a two-word answer. It might be wrong. Social Security.
 
 [00:44:21] Ronald Klatz:  
-Well, that may be one of the answers. Well, in 1997, they said, well, you know, we need to re-examine the statistics because we're not really sure. So we're going to put off this study being released until July of 1998. July of 1998 came along and went. Study was not released. When they were asked why, they said, well, we have to re-examine the statistics and we have to expand the study. We're not really sure. But at the same time, they're saying growth hormone doesn't work. So why are they continuing to fund the study and why are they not releasing the results if the growth hormone doesn't have a beneficial effect or hormone therapy doesn't have the beneficial effect on anti-aging medicine? It makes me wonder.
+Well, that may be one of the answers. Well, in 1997, they said, "Well, you know, we need to re-examine the statistics because we're not really sure. So we're going to put off this study being released until July of 1998." July of 1998 came along and went. Study was not released. When they were asked why, they said, "Well, we have to re-examine the statistics and we have to expand the study. We're not really sure." But at the same time, they're saying growth hormone doesn't work. So why are they continuing to fund the study and why are they not releasing the results if the growth hormone doesn't have a beneficial effect or hormone therapy doesn't have the beneficial effect on anti-aging medicine? It makes me wonder.
 
 [00:45:02] Art Bell:  
 Social Security.
