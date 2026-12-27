@@ -797,7 +797,7 @@ And I'm stuck there, and next thing I know is I just kind of drift off, and the 
 You bet.
 
 [01:13:16] Gordon-Michael Scallion:  
-She says, "Look, at the doctor will be in, and he'll talk to me." Anyways, you know, an hour, two hours, wherever it was later, he comes in, looks at me, and he says, "Look at, we're going to run some more tests with you on here, and I said, "Well, you know," I said, "What was in those bottles?" I said, "The nurse said she couldn't tell me." And he says, "Well, we were really concerned because you were you have a deep tan, and so we know you're outside a lot. We were concerned you were dehydrated, and maybe that was the problem. So we're giving you know, things to keep you from being dehydrated. But there's nothing else in it.
+She says, "Look, at the doctor will be in, and he'll talk to me." Anyways, you know, an hour, two hours, wherever it was later, he comes in, looks at me, and he says, "Look at, we're going to run some more tests with you on here," and I said, "Well, you know," I said, "What was in those bottles?" I said, "The nurse said she couldn't tell me." And he says, "Well, we were really concerned because you were you have a deep tan, and so we know you're outside a lot. We were concerned you were dehydrated, and maybe that was the problem. So we're giving you know, things to keep you from being dehydrated. But there's nothing else in it."
 
 [01:13:50] Art Bell:  
 They were just rehydrating you. That's all.

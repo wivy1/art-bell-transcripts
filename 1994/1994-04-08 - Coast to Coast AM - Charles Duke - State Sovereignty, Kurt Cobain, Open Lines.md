@@ -1408,7 +1408,7 @@ I am indeed.
 Good. Again, some very strong support. It's coming from all over the place.
 
 [01:48:13] Charles Duke:  
-I tell you, I hear it almost every day, Art. And we might just we had a caller last hour that was saying, "What can people do in their states? They could certainly contact their local representatives and encourage them to adopt this resolution in your state. It's available from the 10th Amendment Committee, which we may want to give the address for that.
+I tell you, I hear it almost every day, Art. And we might just we had a caller last hour that was saying, "What can people do in their states?" They could certainly contact their local representatives and encourage them to adopt this resolution in your state. It's available from the 10th Amendment Committee, which we may want to give the address for that.
 
 But the other thing you can do, this is a litmus test. You can hold every candidate running for office, and the answer to the question is: Do you support this resolution? Can only be yes or no. Any other answer, in fact, yes is really the only answer. Any other answer must be considered a no, and that means that they do not support the Constitution of the United States, and those are enemies of patriots. I hate to say that, but that is a plain fact.
 

@@ -1740,7 +1740,7 @@ Yes.
 How does killing it affect the life of the mother? Once the baby's actually partially born.
 
 [01:53:17] Art Bell:  
-Well, look, I'm not a doctor, and I don't pretend to know. But I guess even anti-abortion forces will admit that rarely, occasionally, there is in the process of birth, in other words, partial birth, a critical situation that develops that cannot be handled by C-section. Again, I'm not a doctor, sir, but all I know is this: if it was my wife, and if a doctor came to me and said, "Look, the baby is well down the birth canal, or even nearly out, and we can't continue. There's hemorrhaging going on. It's either the baby or it's your wife. "
+Well, look, I'm not a doctor, and I don't pretend to know. But I guess even anti-abortion forces will admit that rarely, occasionally, there is in the process of birth, in other words, partial birth, a critical situation that develops that cannot be handled by C-section. Again, I'm not a doctor, sir, but all I know is this: if it was my wife, and if a doctor came to me and said, "Look, the baby is well down the birth canal, or even nearly out, and we can't continue. There's hemorrhaging going on. It's either the baby or it's your wife."
 
 [01:53:54] Caller 15:  
 Yes.

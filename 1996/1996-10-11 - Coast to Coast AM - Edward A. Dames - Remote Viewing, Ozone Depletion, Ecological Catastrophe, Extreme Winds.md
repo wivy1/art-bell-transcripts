@@ -380,7 +380,7 @@ You don't have a timeline yet?
 Not yet, but we've just dropped everything that we're doing to look at this next 3 1/2 years, in terms of mankind.
 
 [03:20:23] Art Bell:  
-One of the other things you said was that there would be large winds, that the jet stream would "come down on deck." I just got a fax that says: "Lakota legend claims that they came from underground. The name of the cave, from which they emerged, was or is, in English, 'Wind Cave.' " 300 mph winds, perhaps. Does that sound right?
+One of the other things you said was that there would be large winds, that the jet stream would "come down on deck." I just got a fax that says: "Lakota legend claims that they came from underground. The name of the cave, from which they emerged, was or is, in English, 'Wind Cave.'" 300 mph winds, perhaps. Does that sound right?
 
 [03:21:08] Edward A. Dames:  
 Well, it's just one of the milestones, one of the mile markers, on this timeline that we're looking at & that is the jet stream becoming erratic & actually dropping down in altitude to the point where it causes really chaotic weather patterns & lots of micro-climates. Essentially, the bottom line here is that we're not going to be able to produce food crops, as I've mentioned a number of times before on your show. The same way that we've done in the past! We're going to have to start growing food & hermetically seal the greenhouses, or underground, if we're to feed large amounts of people. That's why experiments like "Biosphere" & "Biosphere 2" are important. Let's allow the technology, that supports that kind of food growth, to mature. Let's work out the "bugs," NOW, so we'll have the technology down when we really NEED it. Third-world countries will not be so lucky.

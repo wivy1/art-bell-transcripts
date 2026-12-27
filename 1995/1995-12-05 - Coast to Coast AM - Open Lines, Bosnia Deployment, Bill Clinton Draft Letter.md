@@ -1129,7 +1129,7 @@ Well, I don't want to put words in his mouth exactly, but he has adopted a more 
 I see.
 
 [01:21:18] Caller 17 (Ken):  
-But if I could quote just one sentence here from the Army Field Manual, which I understand Michael New is going to use to defend himself, it says, "Moral courage is as important as physical courage. You show moral courage when you do something based on one of your values or moral principles, knowing that the action may not be in your best interest. It takes special courage to support unpopular decisions, stand up for your beliefs, and what you know is right. If you believe you are right, after sober and considered judgment, hold your position. That's right out of the Army Field Manual under military leadership.
+But if I could quote just one sentence here from the Army Field Manual, which I understand Michael New is going to use to defend himself, it says, "Moral courage is as important as physical courage. You show moral courage when you do something based on one of your values or moral principles, knowing that the action may not be in your best interest. It takes special courage to support unpopular decisions, stand up for your beliefs, and what you know is right. If you believe you are right, after sober and considered judgment, hold your position." That's right out of the Army Field Manual under military leadership.
 
 [01:21:54] Art Bell:  
 You know what? It sounded just exactly like what Bill Clinton wrote to in that letter that I read in the first hour.

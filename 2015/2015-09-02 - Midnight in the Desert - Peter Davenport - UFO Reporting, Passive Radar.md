@@ -788,7 +788,7 @@ Yeah, that's an interesting story, and the direct answer is because I had been i
 Good for them.
 
 [01:34:02] Peter Davenport:  
-Yep, they do some very, very good work, in my opinion. Before that day was over, I had received a call from a senior officer at the CIA. He said, "Peter, my name is such and such."He said, "I'm a PhD in physics."He said, "A retired colleague of mine from the CIA just sent me a synopsis, the abstract of your paper-a one-paragraph summary of my proposal for building a passive radar system." He said, "I am calling you for two reasons. Number one, to congratulate you on your proposal." He said, "Number two, to tell you that if you build the system that you describe in your paper, you will be successful in answering the question of whether UFOs are real or not."
+Yep, they do some very, very good work, in my opinion. Before that day was over, I had received a call from a senior officer at the CIA. He said, "Peter, my name is such and such." He said, "I'm a PhD in physics." He said, "A retired colleague of mine from the CIA just sent me a synopsis, the abstract of your paper-a one-paragraph summary of my proposal for building a passive radar system." He said, "I am calling you for two reasons. Number one, to congratulate you on your proposal." He said, "Number two, to tell you that if you build the system that you describe in your paper, you will be successful in answering the question of whether UFOs are real or not."
 
 [01:34:56] Art Bell:  
 Holy mackerel!

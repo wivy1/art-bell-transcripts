@@ -743,7 +743,7 @@ Oh, definitely. And a lot of those people are more libertarian than they are ref
 Indeed,
 
 [01:32:54] Harry Browne:  
-Ross Perot is a reformer. He's saying, "You let me have my hands on Washington, and I'll make it run right. And I'm saying the engine doesn't run. We've got to get rid of it. And a lot of the people who who followed him felt that he, even though he was not libertarian, was a lot better than Bill Clinton or George Bush were in 1992. And I really have to hand it to him, getting 19% of the vote when he had absolutely no chance of winning in the voters' eyes was a Herculean achievement. And I take my hat off to him. And he broke the game wide open, and this has made it a lot more possible for me to be elected in 1996.
+Ross Perot is a reformer. He's saying, "You let me have my hands on Washington, and I'll make it run right." And I'm saying the engine doesn't run. We've got to get rid of it. And a lot of the people who who followed him felt that he, even though he was not libertarian, was a lot better than Bill Clinton or George Bush were in 1992. And I really have to hand it to him, getting 19% of the vote when he had absolutely no chance of winning in the voters' eyes was a Herculean achievement. And I take my hat off to him. And he broke the game wide open, and this has made it a lot more possible for me to be elected in 1996.
 
 [01:33:32] Art Bell:  
 Well, Harry, he wanted to get under the hood and tinker, and you want to rip the hood off,

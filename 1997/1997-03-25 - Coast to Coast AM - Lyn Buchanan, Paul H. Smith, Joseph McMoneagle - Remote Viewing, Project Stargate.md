@@ -1532,7 +1532,7 @@ That's astounding. You teach a school, correct? In other words, you take on stud
 That's right.
 
 [02:23:38] Art Bell:  
-If I were to come to you, Lyn, and I was going to be blatantly honest with you, and I said, "Look, I want to learn to remote view. I want to use my skill when I acquire it to play the stock market, to make myself a whole bunch of money, to to use my remote viewing skills in any way I can to enrich myself financially."And I laid my plunked my money down on the table. Would I be one of your students?
+If I were to come to you, Lyn, and I was going to be blatantly honest with you, and I said, "Look, I want to learn to remote view. I want to use my skill when I acquire it to play the stock market, to make myself a whole bunch of money, to to use my remote viewing skills in any way I can to enrich myself financially." And I laid my plunked my money down on the table. Would I be one of your students?
 
 [02:24:12] Lyn Buchanan:  
 Oh, yes. I see nothing wrong with that. You're not hurting someone. Now I draw the line where people get hurt. In fact, if you were successful at really doing well in the stock market, I might be, you know, become one of your students.

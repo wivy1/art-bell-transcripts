@@ -1377,7 +1377,7 @@ There might be.
 I'd love to hear that. I mean, that's that's again the quote is the most significant development of the 21st century is going to be the discovery of extraterrestrial life. That's quote from Maggie Thatcher.
 
 [01:31:20] Richard C. Hoagland:  
-She even goes further. She says of present researchers. And then she says, "But we'll have to wait for that. " Not like it may never happen, but we'll just have to wait for that. Like she's somehow determining the curve.
+She even goes further. She says of present researchers. And then she says, "But we'll have to wait for that." Not like it may never happen, but we'll just have to wait for that. Like she's somehow determining the curve.
 
 [01:31:37] Art Bell:  
 Yes, or knows the curve.

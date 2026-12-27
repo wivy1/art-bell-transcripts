@@ -308,7 +308,7 @@ I've never done anything like that. When we look at our own personal futures, or
 Well, look, in anybody's life a tax audit is, in a way, a pretty significant event I'll tell you why I'm going down this road. Would it be possible, if you targeted that, to make that determination?
 
 [01:35:14] Edward A. Dames:  
-No. The idea of 'tax' and the idea of 'audit' are abstract terms and we can't grab that in the collective unconscious. That's not something that TRV can grab. If we grab an emotional event in a person's life and we say, "hey, there is something happening up here', you know, upstream in a person's life there's an event that's emotionally charged, then we have a lock on it and we can break it out and go from there and say, "Ah, we're dealing with a tax audit'. We can't do it the other way around.
+No. The idea of 'tax' and the idea of 'audit' are abstract terms and we can't grab that in the collective unconscious. That's not something that TRV can grab. If we grab an emotional event in a person's life and we say, "hey, there is something happening up here", you know, upstream in a person's life there's an event that's emotionally charged, then we have a lock on it and we can break it out and go from there and say, "Ah, we're dealing with a tax audit". We can't do it the other way around.
 
 [01:36:17] Art Bell:  
 Alright then, cool. I can ask it this way. Could you view a looming financial crisis in your future?
