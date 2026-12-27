@@ -98,7 +98,13 @@ Yeah, basically, that's in the order of 9 to 15 billion years is the time from t
 Right.
 
 [00:14:38] John Kierein:  
-And the data didn't agree with it. And so he says, I think there's some unknown cause, which he called a new principle of nature, that was causing the light to lose energy as it came toward us, and the greater the distance it traveled, the more energy that it lost. Nobody listened to him then because everybody became enamored with the idea of a big bang, and it was a very dynamic idea, and people began to get PhDs for the you know for studying what happened in the first couple of seconds and so even though he wrote the book and and paid the discovery and his credit with discovering the Big Bang he didn't believe in it himself.
+And the data didn't agree with it. And so he says, I think there's some unknown cause, which he called a new principle of nature, that was causing the light to lose energy as it came toward us, and the greater the distance it traveled, the more energy that it lost. Nobody listened to him then because everybody became enamored with the idea of a big bang, and it was a very dynamic idea, and people began to get PhDs for the you know for studying what happened in the first couple of seconds. And so-
+
+[00:15:11] Art Bell:  
+Did-
+
+[00:15:11] John Kierein:  
+Even though he wrote the book and and paid the discovery and his credit with discovering the Big Bang he didn't believe in it himself.
 
 [00:15:18] Art Bell:  
 All right, this is going to be a dumb question, but does the Big Bang theory embrace the concept that there was this dense ball of something or another and nothing then other than total empty space prior to the Big Bang, just space?
@@ -456,16 +462,22 @@ Have you been able to come up with a definitive experimental test so that this w
 Yes, I think it's there. And in fact, if you go back and read Compton's paper, he wrote way back in 1923, where he described what the Compton effect is all about. He talks about the fact that the there's a red shift on the sun. And if you look at the center of the sun, you see a smaller red shift than you do at the limb. And if you make a calculation of the number of electrons along the line of sight that you see to the center of the sun, and then you see the a thicker part of the atmosphere when you're looking out at the edge because you're sort of looking like you were looking at the horizon on the earth here, you can see more more electrons there, and there is an exact correlation between the number of electrons along the line of sight and the red shift. So this I think is the definitive proof that you've got a red shift that corresponds to the number of electrons that there are.
 
 [00:57:58] Caller 4 (Rick):  
-Well, you've got a big problem. I think some people have adopted the present theory as a religion without realizing it. That's
+Well, you've got a big problem. I think some people have adopted the present theory as a religion without realizing it.
 
 [00:58:07] John Kierein:  
-The big problem.
+Hey, that's the big problem.
 
 [00:58:08] Caller 4 (Rick):  
 It's going to be tough.
 
 [00:58:09] Art Bell:  
-All right, I appreciate your call, sir. Just another layman question for you, John.
+All right.
+
+[00:58:09] John Kierein:  
+Yeah.
+
+[00:58:10] Art Bell:  
+I appreciate your call, sir. Just another layman question for you, John.
 
 [00:58:15] John Kierein:  
 Sure.
@@ -1717,25 +1729,37 @@ Yeah, I think they would dovetail rather nicely because they both seem to concep
 Yes.
 
 [02:22:47] Caller 27 (Rusty):  
-Based on some of their beliefs and some of their conceptualizations of how the universe is and how things interact in the universe. And
+Based on some of their beliefs and some of their conceptualizations of how the universe is and how things interact in the universe.
 
 [02:22:53] Art Bell:  
-I think they might well add to and enhance each other's theories. Yeah,
+And I think they might well add to and enhance each other's theories.
 
 [02:22:57] Caller 27 (Rusty):  
-Very much so. Very much so. I wanted to comment that you received a fax from somebody that was decrying your guest, and his comment was that he was possibly a creationist and a couple of other things, and that he fundamentalist Christian. There might be an engine that runs on water.
+Yeah, very much so. Very much so. I wanted to comment that you received a fax from somebody that was decrying your guest, and his comment was that he was possibly a creationist and a couple of other things, and that he-
+
+[02:23:13] Art Bell:  
+Fundamentalist Christian.
+
+[02:23:13] Caller 27 (Rusty):  
+That there might be an engine that runs on water.
 
 [02:23:16] Art Bell:  
-Yeah,
+Yeah, I know.
 
 [02:23:16] Caller 27 (Rusty):  
-I know. And I saw something this last week on Beyond 2000 on the Discovery Channel, and they were showing an engine that they're testing in a vehicle in Europe that's a that uses a combination of or combines two elements, hydrogen and oxygen.
+And I saw something this last week on Beyond 2000 on the Discovery Channel, and they were showing an engine that they're testing in a vehicle in Europe that's a that uses a combination of or combines two elements, hydrogen and oxygen.
 
 [02:23:33] Art Bell:  
 Right.
 
 [02:23:34] Caller 27 (Rusty):  
-And it runs on this, and basically its byproduct is water.
+And it runs on this.
+
+[02:23:35] Art Bell:  
+That's right.
+
+[02:23:35] Caller 27 (Rusty):  
+And basically its byproduct is water.
 
 [02:23:38] Art Bell:  
 Yes.
@@ -1750,45 +1774,45 @@ Yes.
 I just thought it was interesting that that guy was so far out there that he hadn't even heard of this. I mean, I just watched this on TV and caught it by chance.
 
 [02:23:47] Art Bell:  
-Yeah, I know. I know exactly what you're talking about, and of course, that separates the hydrogen and runs on that. Yes, I know about that, and I thought that it was appropriate to ask the question, make the allegation, and his answer was, I think, complete and should have satisfied the factsor, and probably has the factsor scratching his head. Well, if he's not a creationist, then where is he coming from? I hope he listened to the rest of the program and tried to absorb some of what was being said. I did not detect a an agenda. All I heard was pure science. How about you, West of the Rockies? You're on the air.
+Yeah, I know. I know exactly what you're talking about, and of course, that separates the hydrogen and runs on that. Yes, I know about that, and I thought that it was appropriate to ask the question, make the allegation, and his answer was, I think, complete and should have satisfied the faxer, and probably has the faxer scratching his head. Well, if he's not a creationist, then where is he coming from? I hope he listened to the rest of the program and tried to absorb some of what was being said. I did not detect a an agenda. All I heard was pure science. How about you, West of the Rockies? You're on the air.
 
-[02:24:40] Caller 28:  
-Yeah, Tom Bellinger, Marston.
+[02:24:40] Caller 28 (Tom):  
+Yeah, Tom, Bellingham, Washington.
 
 [02:24:41] Art Bell:  
 Yes, sir.
 
-[02:24:42] Caller 28:  
+[02:24:42] Caller 28 (Tom):  
 Yeah, I just want to know about basically your opinion on what you'd do if you know you caught a chupacabra near your front door or something.
 
 [02:24:51] Art Bell:  
 If I caught one?
 
-[02:24:52] Caller 28:  
-Yeah, you know, one came to your front door and you just
+[02:24:52] Caller 28 (Tom):  
+Yeah, you know, one came to your front door and you just- What would you do?
 
 [02:24:56] Art Bell:  
-What would you do? Would it knock or chew through?
+Would it knock or chew through?
 
-[02:24:59] Caller 28:  
-I don't know. What if it chewed
+[02:24:59] Caller 28 (Tom):  
+I don't know. What if it chewed through?
 
 [02:25:03] Art Bell:  
-Through? If it chewed through my door?
+If it chewed through my door?
 
-[02:25:05] Caller 28:  
+[02:25:05] Caller 28 (Tom):  
 Right.
 
 [02:25:07] Art Bell:  
 Well, then I would call on my alter ego and meet it head on.
 
-[02:25:13] Caller 28:  
-Okay. How do you go to
+[02:25:13] Caller 28 (Tom):  
+Okay, well- Would you-
 
 [02:25:16] Art Bell:  
-Like? How would you sir? How would you like to meet up with somebody who Sounds like me?
+How'd you like- How would you- Sir, how would you like to meet up with somebody who sounds like me?
 
-[02:25:25] Caller 28:  
+[02:25:25] Caller 28 (Tom):  
 You'll let it live, right?
 
 [02:25:26] Art Bell:  
@@ -2823,7 +2847,7 @@ Yes, indeed.
 So I appreciate you being on the air, and I'll call you again some other time.
 
 [03:14:39] Art Bell:  
-Please, thank you very much. I appreciate it. Purity of God's garden. Ooh, where do these people come from? In his name, too, huh? Strike down those colors in his name. Yes, sir, Aesir. Protect the purity of God's garden. Shh. Yep, the jet stream's probably coming to the deck. Wildcard line, you're on the air. Hi.
+Please, thank you very much. I appreciate it. Purity of God's garden. Ooh, where do these people come from? In his name, too, huh? Strike down those colors in his name. Yes siree, sir. Protect the purity of God's garden. Shh. Yep, the jet stream's probably coming to the deck. Wildcard line, you're on the air. Hi.
 
 [03:15:05] Caller 44:  
 Good morning. The other morning, you were posing the question: Why some days seem to be better than others, and why things fall into place so perfectly at times?

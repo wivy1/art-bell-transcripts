@@ -376,7 +376,7 @@ Mm-hmm. Exactly what it sounded I'm former military myself, and I pretty well be
 You don't think he's up to it?
 
 [00:36:29] Caller 5:  
-No, not brother. Loves traveling fruit show. Also tied in was the fact that when he moved into the White House, he took a bunch of people in that have been known to be on drugs, and they're still using them. He got rid of the people in the White House that would control that problem, but his own people in that would cover up that type of a problem. And then he promptly turned around and reduced the funding for the drug enforcement agencies by 80%.
+No, not Brother Love's traveling freak show. Also tied in was the fact that when he moved into the White House, he took a bunch of people in that have been known to be on drugs, and they're still using them. He got rid of the people in the White House that would control that problem, but his own people in that would cover up that type of a problem. And then he promptly turned around and reduced the funding for the drug enforcement agencies by 80%.
 
 [00:37:01] Art Bell:  
 That is correct.
@@ -1645,16 +1645,22 @@ I'm sorry, sir?
 No, we've got a little delay here. Go ahead.
 
 [02:06:34] Caller 23 (Dave):  
-Yeah, I'm sorry. You know, I noticed reading Bill Gates's book, The Road Ahead. You know, he's mentioning or indicating in there that we're going to have cameras pretty soon under every streetlight, and here on some of our streets, Copalani Boulevard, Kalanihanioli. Some of these big streets, the Nemus Highway. We already have cameras, and a lot of the big businesses and new buildings that have gone up, big high rises. They have charge-coupled device cameras, very tiny cameras, the size of your fingernail that you can't see. Sure. And we are getting into a society where we don't trust each other, where drugs are rampant, where gangs are rampant, and we're watching each other. And pretty soon, all of our.
+Yeah, I'm sorry. You know, I noticed reading Bill Gates's book, The Road Ahead. You know, he's mentioning or indicating in there that we're going to have cameras pretty soon under every streetlight, and here on some of our streets, Copalani Boulevard, Kalanihanioli. Some of these big streets, the Nemus Highway. We already have cameras, and a lot of the big businesses and new buildings that have gone up, big high rises. They have charge-coupled device cameras, very tiny cameras, the size of your fingernail that you can't see.
+
+[02:07:02] Art Bell:  
+Sure.
+
+[02:07:03] Caller 23 (Dave):  
+And we are getting into a society where we don't trust each other, where drugs are rampant, where gangs are rampant, and we're watching each other. And pretty soon, all of our-
 
 [02:07:11] Art Bell:  
-But we're not paranoid. We have good reason to be doing
+But we're not paranoid. We have good reason to be doing that.
 
 [02:07:15] Caller 23 (Dave):  
-That. But we are going to be paranoid because pretty soon, just like the animals out on the savanna that have to keep their head on a swivel all the time looking for the other beasts, the lions or whatever that's going to eat you, we're doing the same thing with the criminals, and then pretty soon we're doing the same thing with the government agencies watching us-the federal, the state, local-you know-all types of agencies-and it's either some drive-by shooting. We're starting to have drive-by shootings here that we've never had before. Hostage situations that we've never had
+But we are going to be paranoid because pretty soon, just like the animals out on the savanna that have to keep their head on a swivel all the time looking for the other beasts, the lions or whatever that's going to eat you, we're doing the same thing with the criminals, and then pretty soon we're doing the same thing with the government agencies watching us-the federal, the state, local-you know-all types of agencies-and it's either some drive-by shooting. We're starting to have drive-by shootings here that we've never had before. Hostage situations that we've never had before.
 
 [02:07:42] Art Bell:  
-Before. Yes, it's something. Thank you. It's something I call the quickening, and it's real. I will say this to you: in a lot of European cities, they do have cameras on the street. It's an accepted thing. I mean, they're all over the place. Do we want that here? Do I want that? No. Might it help? It might. Don't know. It's kind of sad to have to be considering such a thing, isn't it? I don't think there's any going back. I don't want to be a doomsayer, though. I guess I am in this regard. I have been of the opinion for some time that we have passed the point of no return socially and degeneration socially, economically, politically. That we are past the point of no return, like the old movie. It's really one of my favorite analogies. High and Mighty. We have passed the point of no return, like that airplane going across the Pacific, there comes a point where you only have enough fuel to go on to whatever destination you've got. So if something goes wrong, you're not going back. There is no going back. That doesn't mean the airplane's going to go into the ocean, but it means it's either going it's going across the Pacific or it is going into the ocean. And I think that's where this nation is. Again, I don't want to be a doomsayer, and it doesn't mean it's the end of the world, but it does mean there's going to be a change. And I think we've passed that point of no return. What do you think? All right, back to the unknown first-time caller line. You're on the air.
+Yes, it's something. Thank you. It's something I call the quickening, and it's real. I will say this to you: in a lot of European cities, they do have cameras on the street. It's an accepted thing. I mean, they're all over the place. Do we want that here? Do I want that? No. Might it help? It might. Don't know. It's kind of sad to have to be considering such a thing, isn't it? I don't think there's any going back. I don't want to be a doomsayer, though. I guess I am in this regard. I have been of the opinion for some time that we have passed the point of no return socially and degeneration socially, economically, politically. That we are past the point of no return, like the old movie. It's really one of my favorite analogies. High and Mighty. We have passed the point of no return, like that airplane going across the Pacific, there comes a point where you only have enough fuel to go on to whatever destination you've got. So if something goes wrong, you're not going back. There is no going back. That doesn't mean the airplane's going to go into the ocean, but it means it's either going it's going across the Pacific or it is going into the ocean. And I think that's where this nation is. Again, I don't want to be a doomsayer, and it doesn't mean it's the end of the world, but it does mean there's going to be a change. And I think we've passed that point of no return. What do you think? All right, back to the unknown first-time caller line. You're on the air.
 
 [02:09:59] Caller 24 (BJ):  
 Hi, Art. This is BJ in Las Vegas, listening on the Hot One.

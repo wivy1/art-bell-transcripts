@@ -2120,16 +2120,22 @@ Yeah, I wanted to make a comment on that. That's why.
 Yes.
 
 [01:31:52] Caller 20 (Mike):  
-I'm a- I'm in a law enforcement position, and I talked to a officer up in the Hood River area. This is about a year, maybe a year ago, and he went out on a call and investigated a handprint on the glass of a cabin, was 17 inches long. Right. Now this is secondhand, you know. I just heard it talking in a phone conversation on some other business,
+I'm a- I'm in a law enforcement position, and I talked to a officer up in the Hood River area. This is about a year, maybe a year ago, and he went out on a call and investigated a handprint on the glass of a cabin, was 17 inches long.
+
+[01:32:10] Art Bell:  
+Right.
+
+[01:32:11] Caller 20 (Mike):  
+Now this is secondhand, you know. I just heard it talking in a phone conversation on some other business,
 
 [01:32:16] Art Bell:  
 Right?
 
 [01:32:16] Caller 20 (Mike):  
-But you know, I get in the woods a lot, and how many people have been out there hunting and have found the carcass of a bear or even seen a live bear? You know, hunters. I know a lot of hunters. Like I said myself, I hunt, and I've never seen a mountain lion. I've seen track. You know, it's just one of those things. I think there's something
+But you know, I get in the woods a lot, and how many people have been out there hunting and have found the carcass of a bear or even seen a live bear? You know, hunters. I know a lot of hunters. Like I said myself, I hunt, and I've never seen a mountain lion. I've seen track. You know, it's just one of those things. I think there's something to it. And-
 
 [01:32:39] Art Bell:  
-To it. Yeah. Well, I think there's something to it too. There's something going on. I can't put my finger on it. Those some kind of creature is out there. The other night, Dan Rather, at the beginning and end of his newscast, said that Sasquatch is now put on the endangered species list. So there's obviously people out there that very firmly believe there is such a creature, and I'm going to keep plugging away, and we will eventually find somebody to speak to us on the subject in depth.
+Well, I think there's something to it too. There's something going on. I can't put my finger on it. Those some kind of creature is out there. The other night, Dan Rather, at the beginning and end of his newscast, said that Sasquatch is now put on the endangered species list. So there's obviously people out there that very firmly believe there is such a creature, and I'm going to keep plugging away, and we will eventually find somebody to speak to us on the subject in depth.
 
 [01:33:14] Caller 20 (Mike):  
 Okay. All right. One more comment, and I'll get off. My wife said she heard on the radio about that. That I'm not trying to throw a monkey wrench into this, but that that stuff they were analyzing that was supposed to be Sasquatch hair,

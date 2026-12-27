@@ -298,19 +298,19 @@ Interesting. That's why. That's why I have cats.
 But it wasn't a good sign.
 
 [00:50:20] Art Bell:  
-Yeah, not a good sign at all. So, but still, not anything that would have drawn Andrew Jackson to come and visit to try and see
+Yeah, not a good sign at all. So, but still, not anything that would have drawn Andrew Jackson to come and visit to try and see that.
 
 [00:50:27] Neal Sibley:  
-That. Yeah. Now, what happened then was, at about the same time, the children began to see strange animals that they could not identify. And then sometime afterwards, they began to hear scratching sounds on the windows and the door and knocking sounds.
+Yeah. Now, what happened then was, at about the same time, the children began to see strange animals that they could not identify. And then sometime afterwards, they began to hear scratching sounds on the windows and the door and knocking sounds.
 
 [00:50:42] Art Bell:  
-Of course,
+Oh.
 
 [00:50:42] Neal Sibley:  
-When they would go to investigate, there would be nobody there. And very brief, over a, you know, in a short time, these sounds had moved inside of the house. And what you heard were basically wings flapping, dogs growling, as if they were chained together and fighting. Oh,
+Of course, when they would go to investigate, there would be nobody there. And very brief, over a, you know, in a short time, these sounds had moved inside of the house. And what you heard were basically wings flapping, dogs growling, as if they were chained together and fighting.
 
 [00:50:59] Art Bell:  
-Rather.
+Oh, brother.
 
 [00:51:00] Neal Sibley:  
 Yeah, it began to escalate, and eventually it got to the point to where the children were being attacked. Their hair would be pulled. Their bed sheets would be pulled off the, you know, off of them during the night.

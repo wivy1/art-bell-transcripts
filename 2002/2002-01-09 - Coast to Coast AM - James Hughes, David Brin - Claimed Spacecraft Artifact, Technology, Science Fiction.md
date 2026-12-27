@@ -1917,13 +1917,25 @@ Oh, it's awful. It's dreck. Lard. Lard is a euphemism for what I really mean. Lo
 Now, now, now, are you saying that based on your own reaction should there be contact, or based on what you really believe a society as a whole would do?
 
 [01:53:12] David Brin:  
-Of course. I grew up in California, and I know what Californians would do if an alien spaceship landed in a parking mall. The closest alien, the closest science fiction story to depict what we would really do was a movie called Alien Nation, which portrayed a ship taken over by 250,000 escaped alien slaves. They land in the Mojave Desert. They're put in camps. The ACLU gets them sprung, and they become the latest ethnic group in L.A.
+Of course. I grew up in California, and I know what Californians would do if an alien spaceship landed in a parking mall. The closest alien, the closest science fiction story to depict what we would really do was a movie called Alien Nation, which portrayed a ship taken over by 250,000 escaped alien slaves. They land in the Mojave Desert. They're put in camps. The ACLU gets them sprung, and they become the latest ethnic group in L.A. That's what we would do. That's what Americans would do. You see what you're talking. What the Brookings Institute did was the same old idiot plot. We get off on thinking that our fellow citizens are jerks.
 
-[01:53:43] Art Bell:  
-That's
+[01:53:58] Art Bell:  
+No.
 
-[01:53:44] David Brin:  
-What we would do. That's what Americans would do. You see what you're talking. What the Brookings Institute did was the same old idiot plot. We get off on thinking that our fellow citizens are jerks. If you're a Republican, you think all Democrats are idiots. If you're a Democrat, Art, you think all Republicans are idiots.
+[01:53:58] David Brin:  
+If you're a Republican,
+
+[01:53:59] Art Bell:  
+No.
+
+[01:53:59] David Brin:  
+You think all Democrats are idiots.
+
+[01:54:00] Art Bell:  
+No.
+
+[01:54:00] David Brin:  
+If you're a Democrat, Art, you think all Republicans are idiots.
 
 [01:54:03] Art Bell:  
 No, not jerks, but people do, after all, have belief systems. That doesn't cause them to be jerks, in my mind. That would be threatened, depending on the nature of what landed.
