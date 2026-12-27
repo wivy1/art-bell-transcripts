@@ -26,22 +26,40 @@ Hey, how's it going?
 Ah, it's going well. How's Hilo?
 
 [00:14:52] Caller 1:  
-Hilo, actually, it's ah, we're on the Hamakua Coast,
+Hilo, actually, it's ah, we're on the Hamakua Coast, but-
 
 [00:14:55] Art Bell:  
-But just boring old paradise, right?
+Mm-hmm. Just boring old-
+
+[00:14:56] Caller 1:  
+Yeah.
+
+[00:14:56] Art Bell:  
+Paradise, right?
 
 [00:14:58] Caller 1:  
 Yeah, we got a storm coming our way.
 
 [00:15:00] Art Bell:  
-Oh. You mean like a hurricane?
+Oh. You mean like a-
+
+[00:15:02] Caller 1:  
+Yeah, it was a-
+
+[00:15:02] Art Bell:  
+Like a hurricane?
 
 [00:15:04] Caller 1:  
-It was a hurricane. It went up to a Category 4 at one point. Right. Oh.
+It was a hurricane. It went up to a Category 4 at one point, right?
 
-[00:15:09] Art Bell:  
-Oh, oh, not good. Not good.
+[00:15:08] Art Bell:  
+Oh. Oh, oh, not good.
+
+[00:15:10] Caller 1:  
+Yeah.
+
+[00:15:11] Art Bell:  
+Not good.
 
 [00:15:12] Caller 1:  
 Yeah, it's breaking up though. It's going a little south, but we're going to see some effects tonight and tomorrow. I'm sure.
@@ -56,7 +74,13 @@ Absolutely.
 So what's up?
 
 [00:15:23] Caller 1:  
-Well, you know what? You know this HAARP stuff is going on quite a bit. I want to ask Art about what he thinks about that. We've been getting chatter. We've been hearing chatter about this.
+Well, you know what?
+
+[00:15:24] Art Bell:  
+What?
+
+[00:15:25] Caller 1:  
+You know this HAARP stuff is going on quite a bit. I want to ask Art about what he thinks about that. We've been getting chatter. We've been hearing chatter about this.
 
 [00:15:34] Art Bell:  
 Wait, wait a minute. Wait, wait a minute. What is it you want to ask Art about?
@@ -65,7 +89,13 @@ Wait, wait a minute. Wait, wait a minute. What is it you want to ask Art about?
 HAARP and CERN.
 
 [00:15:39] Art Bell:  
-Whoa. Okay. Well, I can start with HAARP. All right. Yeah. I can help you out. You don't need Art for that. The deal with HAARP is it's being turned over to a university. If you can believe that, the military is saying, "Okay, we're done. Here you go, university. You take it." That's what's going on. So you don't need to talk to Art for that one. What's the other one?
+HAARP. Whoa. Okay. Well, I can start with HAARP. All right.
+
+[00:15:43] Caller 1:  
+Yeah, absolutely.
+
+[00:15:43] Art Bell:  
+I can help you out. You don't need Art for that. The deal with HAARP is it's being turned over to a university. If you can believe that, the military is saying, "Okay, we're done. Here you go, university. You take it." That's what's going on. So you don't need to talk to Art for that one. What's the other one?
 
 [00:16:02] Caller 1:  
 Well, you know, we got some new videos that have been coming in to us in regard to the HAARP issue, and yeah, obviously, is it still going on as we speak? I don't know, you know. There's a lot of, you know, crazy videos and photographs that we could share with Art.
