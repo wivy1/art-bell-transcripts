@@ -895,7 +895,7 @@ No.
 What model or type of camcorder did you use?
 
 [00:52:40] Jonathan Reed:  
-The camcorder was a eight-millimeter camcorder, a Nikon.
+The camcorder was a 8-millimeter camcorder, a Nikon.
 
 [00:52:46] Art Bell:  
 A straight eight and a Nikon. All right, Doctor, hold on. We'll be right back. And yes, we are now opening phone lines. I've got a couple of other fax questions, and then we're going to the phone lines for Doctor Reed and Robert Raith. I'm Art Bell. This is Coast to Coast AM. Let me continue once again, Doctor Reed and Robert Raith, gentlemen. Welcome back. Just a few more fax questions, and off to the phones. This one says, "Art, you have seen Dr. Reed's video? Could you give the listening audience an honest, straight-out opinion of it and a little more verbal description of it?" Well, my opinion would be that it was a verbal description. Let's see, it was a lot of running, a lot of very hard breathing. Somebody in the middle of a well, I guess, a panic attack would be what I would describe. And some of it was steady. Most of it was running or moving. And you got to see the obelisk in the video, the alien. All of it appears roughly as in the still photographs, and backs those up. So I don't know what else I can say. You've got to see the video, and I assume at some point the audience will get an opportunity to do that. Did Dr. Reed meet any hikers coming back down the trail while carrying the alien bundle?
@@ -2164,7 +2164,7 @@ Yes.
 A Nikon camcorder, and you didn't say that. You said you had an 8-millimeter camcorder.
 
 [01:49:30] Jonathan Reed:  
-It's an eight millimeter straight eight, but it is made by Nikon.
+It's an 8 millimeter straight eight, but it is made by Nikon.
 
 [01:49:35] Art Bell:  
 It is.
@@ -2188,7 +2188,7 @@ Yes.
 Not the-
 
 [01:49:43] Jonathan Reed:  
-Not the high eight.
+Not the Hi8.
 
 [01:49:45] Art Bell:  
 Hi8, right.
