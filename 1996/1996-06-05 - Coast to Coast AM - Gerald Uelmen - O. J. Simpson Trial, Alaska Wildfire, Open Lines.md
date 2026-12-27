@@ -1068,22 +1068,22 @@ Very well, thank you.
 I was calling in reference to your gentleman that called earlier. They were trying to ban school prayer in his area.
 
 [01:46:49] Art Bell:  
-That's right. Well, actually, it's been done. A federal judge ruled. Well,
+That's right. Well, actually, it's been done. A federal judge ruled.
 
 [01:46:54] Caller 15:  
-I think I personally think it should be, but people that want prayer in their schools should really think about what they want, because what's going to happen when they get some little voodoo child, you know, in a classroom somewhere, you know, that wants to dance around and, you know,
+Well, I think I personally think it should be, but people that want prayer in their schools should really think about what they want, because what's going to happen when they get some little voodoo child, you know, in a classroom somewhere, you know, that wants to dance around and, you know,
 
 [01:47:15] Art Bell:  
 Cut cut up chickens and stuff.
 
 [01:47:16] Caller 15:  
-Yeah,
+Yeah.
 
 [01:47:17] Art Bell:  
-That
+Mm-hmm.
 
 [01:47:17] Caller 15:  
-Sort of thing.
+That sort of thing.
 
 [01:47:18] Art Bell:  
 Well,
@@ -1101,7 +1101,13 @@ That's true.
 So what's what? Why not let people have what they want?
 
 [01:47:41] Caller 15:  
-That's true, but they better make really sure that they know what they want. Because
+That's true, but they better make really sure that they know what they want.
+
+[01:47:45] Art Bell:  
+Mm-hmm.
+
+[01:47:45] Caller 15:  
+Because-
 
 [01:47:46] Art Bell:  
 I just think I just think one uniform law that says no, you can't have this, is as wrong as the opposite. So in the end, if it were up to me, I would leave it up to localities and states.

@@ -49,31 +49,73 @@ Really?
 Yes, that's what I hear. You know what? Whether O.J. is guilty or not, and I prefer to take the agnostic point of view on that.
 
 [00:25:39] Art Bell:  
-Yeah, well, I kind of think he's guilty, but you know, only the big guy upstairs,
+Yeah, well, I kind of think he's guilty, but you know-
+
+[00:25:44] Caller 1 (American Observer):  
+Well-
+
+[00:25:44] Art Bell:  
+only the big guy upstairs-
 
 [00:25:46] Caller 1 (American Observer):  
-Right?
+Right.
 
 [00:25:47] Art Bell:  
-Really knows, right?
+really knows.
 
 [00:25:47] Caller 1 (American Observer):  
-I prefer two or three witnesses myself. Whether he's guilty or not, guilty people don't usually admit guilt. And whether he's guilty or not, I would think that if you had a lawyer, you would want him to do anything and everything to get you off. It's just
+Right. I prefer two or three witnesses myself. Whether he's guilty or not, guilty people don't usually admit guilt. And whether he's guilty or not, I would think that if you had a lawyer, you would want him to do anything and everything to get you off. It's just that simple.
 
 [00:26:06] Art Bell:  
-That simple. That's reasonable. Yep.
+That's reasonable. Yeah, that's reasonable. Yep.
 
 [00:26:08] Caller 1 (American Observer):  
 And Johnnie Cochran and his and the other defense team, they put on a brilliant defense, plain and simple.
 
 [00:26:16] Art Bell:  
-Well, that yes, they did. I you know I really can't deny that they did. They played. They did some things that I didn't think were ethical and right. But that doesn't mean that it's wrong. And an attorney, as you pointed out, is supposed to do everything in their power to get their client off. I mean, that is their job. Period. Their job. End of story.
+Well, that yes, they did. I you know I really can't deny that they did. They played. They did some things that I didn't think were ethical and right. But that doesn't mean that it's wrong. And an attorney, as you pointed out, is supposed to do everything in their power to get their client off. I mean, that is their job. Period.
+
+[00:26:38] Caller 1 (American Observer):  
+That's their job.
+
+[00:26:38] Art Bell:  
+End of story.
 
 [00:26:39] Caller 1 (American Observer):  
-That's right. And for people to criticize Johnnie Cochran, I remember soon after the trial, people were referring to him as a low down rascal and so forth and so on. Yeah, well, it's ridiculous.
+That's right. And-
+
+[00:26:40] Art Bell:  
+So-
+
+[00:26:41] Caller 1 (American Observer):  
+for people to criticize Johnnie Cochran, I remember soon after the trial, people were referring to him as a low down-
+
+[00:26:48] Art Bell:  
+I know. Well-
+
+[00:26:48] Caller 1 (American Observer):  
+rascal and-
+
+[00:26:49] Art Bell:  
+Yeah, well-
+
+[00:26:49] Caller 1 (American Observer):  
+so forth and so on.
+
+[00:26:50] Art Bell:  
+Yeah, well-
+
+[00:26:50] Caller 1 (American Observer):  
+It's ridiculous.
 
 [00:26:51] Art Bell:  
-Well, most lawyers are thought of that way. Yeah. And there are many days I think of them myself that way.
+Well, most lawyers are thought of that way.
+
+[00:26:53] Caller 1 (American Observer):  
+Yeah.
+
+[00:26:54] Art Bell:  
+And there are many days I think of them myself that way.
 
 [00:26:56] Caller 1 (American Observer):  
 Yeah.

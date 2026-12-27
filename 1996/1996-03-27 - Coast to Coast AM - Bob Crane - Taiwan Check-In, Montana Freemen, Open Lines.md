@@ -3245,13 +3245,19 @@ I don't know.
 Wait a minute. Wait a minute. The people of Montana that I've had on the phone this morning saying thank God the FBI is here-they're all lying.
 
 [03:17:55] Caller 32:  
-No, sir. I'm saying they're all subject to the same.
+No, sir. I'm-
+
+[03:17:56] Art Bell:  
+Oh.
+
+[03:17:56] Caller 32:  
+saying they're all subject to the same-
 
 [03:17:57] Art Bell:  
-Are they now
+Are they now?
 
 [03:17:58] Caller 32:  
-to the same information that we all are?
+to the same information that we all are.
 
 [03:18:01] Art Bell:  
 I think you're subject to a misinformation that somebody has been feeding you like Wheaties in the morning. West of the Rockies, you're on the air.

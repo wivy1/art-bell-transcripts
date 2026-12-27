@@ -101,7 +101,7 @@ hallucination, you know, produced-
 Sure.
 
 [00:18:19] Jim Marrs:  
-by who God knows what, you know. But the thing that raises that to risk is the advent of the camcorder. Today, everybody and the dog has a camcorder, and there's not a week goes by that somebody doesn't get some pretty decent tape-
+by who God knows what, you know. But the thing that lays that to risk is the advent of the camcorder. Today, everybody and the dog has a camcorder, and there's not a week goes by that somebody doesn't get some pretty decent tape-
 
 [00:18:32] Art Bell:  
 It's a fact.
@@ -752,13 +752,19 @@ No, I am thinking seriously about getting into all that, but my big problem is I
 Well, you can get somebody who's good, and they can put together a good website for you. Believe me, it can be done. All right, underground. Now, I've interviewed a number of people about underground bases and tunnels and all sorts of things. What do you believe exists underground? What investigation have you done in that area?
 
 [01:22:47] Jim Marrs:  
-I don't know. That's intriguing. There is absolutely no question that beginning in the '50s and through the '60s and seventies that the government participated in an extraordinary amount of underground construction. They have things that you know that facilities that some people aren't even aware of. Plus, there are large corporations that have built huge underground facilities. And really, yeah, and it's really interesting. I really think that what happened here was back in the '50s, they their big fear was a nuclear war and nuclear fallout. You know, you probably were you're about my age. You remember in school when you go out and put the newspaper over your head, right?
+I don't know. That's intriguing. There is absolutely no question that beginning in the '50s and through the '60s and seventies that the government participated in an extraordinary amount of underground construction. They have things that you know that facilities that some people aren't even aware of. Plus, there are large corporations that have built huge underground facilities. And-
+
+[01:23:13] Art Bell:  
+Really?
+
+[01:23:14] Jim Marrs:  
+Yeah, and it's really interesting. I really think that what happened here was back in the '50s, they their big fear was a nuclear war and nuclear fallout. You know, you probably were you're about my age. You remember in school when you go out and put the newspaper over your head, right?
 
 [01:23:29] Art Bell:  
-Duck and cover
+Duck and cover under the desk.
 
 [01:23:29] Jim Marrs:  
-Under the desk. Duck and cover.
+Yeah, duck and cover.
 
 [01:23:30] Art Bell:  
 Yep.

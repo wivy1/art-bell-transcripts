@@ -1779,18 +1779,24 @@ Yeah. Cheap, cheap, cheap, cheap. And you know what else? It's got a solid five-
 Yeah, I know. It's I'm very pleased. Everybody who writes in, I'm shooting a perfect five.
 
 [02:17:36] Art Bell:  
-Yeah. Not
+Yeah, it's-
 
 [02:17:37] Matthew Alper:  
-Even a four and a half.
+Not even a four and a half in there.
 
 [02:17:38] Art Bell:  
 I know it's amazing. West of the Rockies, you're on the air with Matthew Alper. Hello.
 
 [02:17:43] Caller 4 (Rob):  
-Hello. Hello. Hello, Art. Hello, Matthew.
+Hello.
 
-[02:17:46] Art Bell:  
+[02:17:44] Art Bell:  
+Hello.
+
+[02:17:44] Caller 4 (Rob):  
+Hello, Art. Hello, Matthew.
+
+[02:17:46] Matthew Alper:  
 Hello.
 
 [02:17:47] Caller 4 (Rob):  
