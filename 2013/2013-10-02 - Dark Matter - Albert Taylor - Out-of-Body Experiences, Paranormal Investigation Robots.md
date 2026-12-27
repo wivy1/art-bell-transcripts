@@ -1349,7 +1349,7 @@ Art?
 Yes.
 
 [03:08:41] Caller 14:  
-Ah, coffee, vegetable, fried. Yeah, the question I had, I had, I think it's at least three or four out-of-body experiences when I was 18. That's 28 years ago. And your guest just mentioned stress could bring it on.
+Ah, caught me by surprise. Yeah, the question I had, I had, I think it's at least three or four out-of-body experiences when I was 18. That's 28 years ago. And your guest just mentioned stress could bring it on.
 
 [03:08:57] Art Bell:  
 Well, actually, I think the opposite. Stress could, well, would probably prevent it.
