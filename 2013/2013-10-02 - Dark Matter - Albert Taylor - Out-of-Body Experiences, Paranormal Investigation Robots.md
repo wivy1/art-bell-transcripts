@@ -1499,7 +1499,7 @@ Okay, I wanted to also comment about your robotic search for Bigfoot. I don't kn
 Well, I don't know that for sure. If that is something that is a fact, then I will discover that. But so far, I don't think anybody has been able to develop or document any kind of pattern that's reliable thus far. Otherwise, I think they probably would have found them by now. So that's something I'll take into consideration. But unless it manifests, I probably won't deal with it.
 
 [03:23:08] Art Bell:  
-Well, the robot though is a superb idea. You're not going to know until you know. But anything that can stand watch without moving, and then take pictures 360 degrees instantly. Has got a pretty good shot of finding something better than a person out in the middle of the woods with a camera.
+Well, the robot though is a superb idea. You're not going to know until you know. But anything that can stand watch without moving, and then take pictures 360 degrees instantly has got a pretty good shot of finding something better than a person out in the middle of the woods with a camera.
 
 [03:23:26] Albert Taylor:  
 Well, we use it to explore the universe. I don't see why, and we use it to explore the ocean. It just makes perfectly good sense that we'll use it to explore the forest and also even possibly look for Nessie. So it just makes sense to me.

@@ -1343,7 +1343,7 @@ Unfortunately, that's what Linda asked me, and I am disabled.
 Oh, total bummer! I mean, there it was on your thumb. If
 
 [01:42:00] Caller 14 (Fred):  
-You can, I know it. I did have an individual from the Veterans Administration verify it, as I showed it to him, that it was an actual burn mark, and the line that was underneath the triangle. Was an actual burn, and a scratch. Well, they removed tissue.
+You can, I know it. I did have an individual from the Veterans Administration verify it, as I showed it to him, that it was an actual burn mark, and the line that was underneath the triangle was an actual burn, and a scratch. Well, they removed tissue.
 
 [01:42:19] Art Bell:  
 What's your best guess? You were abducted.

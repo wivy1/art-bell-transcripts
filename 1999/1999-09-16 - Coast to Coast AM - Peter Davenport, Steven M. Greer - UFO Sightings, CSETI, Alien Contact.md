@@ -1280,7 +1280,7 @@ Yeah, Dr. Tracy on there.
 But you know what? I don't buy that. I just I'm sorry I don't buy it. There are a disproportionate number of people on these drugs that commit these crimes, but remember, these are the people who have been diagnosed with some sort of illness requiring that kind of drug. So I think suggesting that gee whiz that drug is actually causing the people to do this is way out of line.
 
 [03:10:16] Caller 3 (Nicole):  
-I know. I'm not saying that they're compelled. They still have. The brain capacity to choose. These people are not compelled by any means to do these acts.
+I know. I'm not saying that they're compelled. They still have the brain capacity to choose. These people are not compelled by any means to do these acts.
 
 [03:10:26] Art Bell:  
 Yeah, but I don't like the suggestion that the drug itself is what
