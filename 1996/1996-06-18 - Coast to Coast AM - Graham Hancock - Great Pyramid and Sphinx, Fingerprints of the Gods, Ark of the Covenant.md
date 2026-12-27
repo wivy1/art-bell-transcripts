@@ -247,7 +247,7 @@ I don't think so. My co-author Robert Bauval is a construction engineer. This wa
 Yes.
 
 [00:35:14] Graham Hancock:  
-But- And that's the view that is presented in all the popular texts as though it were a fact. Again, there is no evidence for that view whatsoever. It's a simple fact of construction that human labor cannot haul blocks of stone weighing tens of tons each, and some of the blocks in the pyramid weigh more than 70 tons. And there are blocks in neighboring temples that weigh more than 200 tons. That human labor simply cannot haul blocks of stone up a ramp that has an incline steeper than one in ten. And to take a one in ten ramp to the top of a 450-foot-tall structure requires a ramp almost one mile in length, involving about five times as much material as is used in the Great Pyramid itself.
+But- And that's the view that is presented in all the popular texts as though it were a fact. Again, there is no evidence for that view whatsoever. It's a simple fact of construction that human labor cannot haul blocks of stone weighing tens of tons each, and some of the blocks in the pyramid weigh more than 70 tons. And there are blocks in neighboring temples that weigh more than 200 tons. That human labor simply cannot haul blocks of stone up a ramp that has an incline steeper than 1 in 10. And to take a 1 in 10 ramp to the top of a 450-foot-tall structure requires a ramp almost one mile in length, involving about five times as much material as is used in the Great Pyramid itself.
 
 [00:35:59] Art Bell:  
 Wow.

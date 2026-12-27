@@ -2096,7 +2096,7 @@ Huh.
 And I just was wondering if that is true. I mean, I just got part of the broadcast there.
 
 [02:07:04] Art Bell:  
-All right. Well, we'll see if anybody else heard it. One in fifteen. Those are, depending on how you feel about gambling, not really good odds, huh? East of the Rockies, you're on the air. Hi.
+All right. Well, we'll see if anybody else heard it. 1 in 15. Those are, depending on how you feel about gambling, not really good odds, huh? East of the Rockies, you're on the air. Hi.
 
 [02:07:19] Caller 42 (Brian):  
 Yes. Good morning, Art.

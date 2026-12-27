@@ -971,7 +971,7 @@ All right. He asked a couple of other questions about the numbers and whether it
 [01:09:35] Karla Turner:  
 Well, Dave Jacobs, I know, probably reported if you've heard him on interviews or at presentations he's given on the Roper poll a couple of years ago that based on their statistics, estimated that perhaps 1 in 40 Americans had reported details that would match up with this scenario. Jacobs has said in public and in private both that those numbers were actually much higher than that on the original poll statistics, and that frankly they watered them down because they didn't think people would believe them.
 
-So we're talking about higher potential numbers than one in forty, perhaps one in twenty or one in ten. We don't really know, because as we find out when people do wake up and become aware of it, it's been going on throughout their lives without them being aware. How many other people are not aware yet?
+So we're talking about higher potential numbers than 1 in 40, perhaps 1 in 20 or 1 in 10. We don't really know, because as we find out when people do wake up and become aware of it, it's been going on throughout their lives without them being aware. How many other people are not aware yet?
 
 [01:10:22] Art Bell:  
 There are a lot of people not aware, Doctor. And one phenomenon I've noticed from doing this kind of program is, of many of those who are not aware, when they're confronted with the kind of information you've been giving tonight, they respond with outright anger.
