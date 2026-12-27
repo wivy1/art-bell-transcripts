@@ -1243,10 +1243,16 @@ Yeah. Well, sir, before I ask my one question, I feel is important question. Hop
 They found what, please?
 
 [01:27:17] Caller 2 (Robert):  
-They said that below the sea off of Okinawa.
+They said that below the sea off of Okinawa, they-
 
 [01:27:20] Art Bell:  
-I've been. Oh yes, I've been hearing rumors of this for some time, and I think there was a guest on the Laura Lee show at some was talking about this. And I spent a decade of my life on the island of Okinawa, so I know. I'll be looking into it. Anyway, your question?
+I've been- oh yes, I've been hearing rumors of this for some time, and I think there was a guest on the Laura Lee show at some- was talking about this. And I spent a decade of my life on the island of Okinawa, so I-
+
+[01:27:34] Caller 2 (Robert):  
+Yes, sir, I know.
+
+[01:27:36] Art Bell:  
+I'll be looking into it. Anyway, your question?
 
 [01:27:38] Caller 2 (Robert):  
 Yes, Doctor. With the recent addition to Hubble, they I heard on news releases that they are viewing Hale-Bopp. Do you have any information as to what actually is going on through Hubble?

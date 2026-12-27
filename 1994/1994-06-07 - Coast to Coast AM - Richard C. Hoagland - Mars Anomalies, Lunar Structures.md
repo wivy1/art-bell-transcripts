@@ -3670,10 +3670,16 @@ Which is about an hour, I believe, after you started.
 Yeah, you missed my discussion. The Brookings report. What we have found is a NASA study that was commissioned very early in NASA's history, a few months after it was formed in '58, which basically told the agency that if they discovered artifacts or evidence of ETs, they should hush them up because if they didn't, they might destroy civilization. Exactly. So we've had this ticking logical time bomb at the heart of the edifice. So we have a whole bunch of honest, visionary, dedicated people, and deep inside, they're serving a structure which basically can't fulfill their dreams because if it does, they've been told they will destroy that which they hold most dear.
 
 [02:57:50] Art Bell:  
-All right, caller,
+All right, caller, one comment.
 
 [02:57:51] Richard C. Hoagland:  
-One comment. It's like HAL in 2001. The metaphor. Remember, HAL went crazy because he had two conflicting programs.
+It's like HAL in 2001. The metaphor. Remember, HAL went
+
+[02:57:55] Art Bell:  
+Yes.
+
+[02:57:55] Richard C. Hoagland:  
+crazy because he had two conflicting programs?
 
 [02:57:58] Art Bell:  
 Yes. Oh, yes. Caller, listen, we've got to go. Any final comment?

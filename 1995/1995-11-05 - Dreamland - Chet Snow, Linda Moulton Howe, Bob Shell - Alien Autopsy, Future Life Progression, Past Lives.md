@@ -14,7 +14,7 @@ Indeed,
 It is indeed. And I wasn't sure where my mic was there for a second. Hi everybody, welcome in. Good to have you. It is Sunday evening once again Dreamland underway. A couple of heads-up items for you. I'm Art Bell. One heads-up: we were going to have Zecharia Sitchin on a regular syndicated program, Coast to Coast AM, but Zecharia Sitchin, because of events in Israel, will not be with us this coming week, but rather the following week. So look for Zecharia Sitchin. A lot of people waiting for him. 1 a.m. on Thursday morning, the 15th. That'll be on Coast, and I'm looking forward to it.
 
 [00:01:23] Art Bell:  
-Coming up shortly, Linda Moulton Howe, and then Dr. Chet Snow back from France. We kind of get him once a year as he comes back from France, on past and future life progression and possibility of multiple lives.
+Coming up shortly, Linda Howe, and then Dr. Chet Snow back from France. We kind of get him once a year as he comes back from France, on past and future life progression and possibility of multiple lives.
 
 A couple of other items. I would like to give out my World Wide Web address. It is a simple one, unlike many others. It is `www.artbell.com` forward slash art forward slash. That's it. Lot simpler than most of them. That's www standing for World Wide Web. `artbell.com` forward slash art forward slash. And I also want to thank the gentlemen who have that page up. It is one of the best pages on the web, and it gets constant attention.
 
@@ -22,12 +22,18 @@ Also, the absolutely astounding pictures from Hubble. We have got what we think 
 
 I've got an Associated Press story, and a lot of people, a lot of people, thousands are seeing a face in the clouds. Of course, it's kind of a cosmic Rorschach test, but a lot of people claim they're seeing the face of Jesus Christ. I haven't seen it yet. I've been looking. Maybe I just haven't seen it the right way.
 
-At any rate, tonight show in a moment. Of course, Emmy award-winning investigative journalist Linda Moulton Howe, who is at home in Philadelphia, with what I understand is a fascinating report regarding some new alien footage, Roswell footage, I believe, and then Doctor Chet Snow on past lives and future lives, and you know I love that topic. So we'll be into all of that here in a moment. 
+At any rate, tonight's show in a moment. Of course, Emmy award-winning investigative journalist Linda Howe, who is at home in Philadelphia, with what I understand is a fascinating report regarding some new alien footage, Roswell footage, I believe, and then Doctor Chet Snow on past lives and future lives, and you know I love that topic. So we'll be into all of that here in a moment. 
 
-Philadelphia and Linda Moulton Howe. Hi, Linda.
+Philadelphia and Linda Howe. Hi, Linda.
 
 [00:04:12] Linda Moulton Howe:  
-Hi, Art. It's Socorro, not Roswell, according to the cameraman. And a couple of brief updates before I get into the humanoid autopsy footage story.
+Hi, Art. It's Socorro, not Roswell,
+
+[00:04:16] Art Bell:  
+Socorro. That's right.
+
+[00:04:17] Linda Moulton Howe:  
+according to the cameraman. And a couple of brief updates before I get into the humanoid autopsy footage story.
 
 [00:04:26] Art Bell:  
 All right.
