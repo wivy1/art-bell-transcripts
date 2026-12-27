@@ -1430,7 +1430,7 @@ Right,
 Is the wildest thing I've ever heard. It's
 
 [01:55:59] David Adair:  
-It was the calculated risk on my part because they had me hanging in the wind because they could easily say we can't prove any of this, or if they didn't want to, or didn't check it out thorough enough, you know, they'd come up with a dozen reasons why, and I would be. Indicted now.
+It was the calculated risk on my part because they had me hanging in the wind because they could easily say we can't prove any of this, or if they didn't want to, or didn't check it out thorough enough, you know, they'd come up with a dozen reasons why, and I would be indicted now.
 
 [01:56:17] Art Bell:  
 Yeah, indicted indeed. Has anybody now? Now that you're public, since you went in front of Congress, now that you're telling the story, has anybody come to you? Have there been threats?

@@ -525,7 +525,7 @@ Well, I don't have that information.
 They came out on CNN about an hour ago.
 
 [00:39:21] Art Bell:  
-Okay. Well, of course they did. Disobey a lawful order, so I expected that they
+Okay. Well, of course they did disobey a lawful order, so I expected that they
 
 [00:39:25] Caller 9:  
 Were sentenced to one week restriction on base and a letter reprimand.

@@ -701,7 +701,7 @@ Hello, you two. You're up in Utah, aren't you?
 That's correct.
 
 [00:47:24] Art Bell:  
-Mm-hmm. All right. Well, I meant what I said and what I have said. I've really looked, you know, very carefully. I know quite some bit about electronics and audio, into what you do. And let's briefly explain to these folks what you do. Your non-profit organization does. You take tape recorders, and now more recently, moving into the digital world, you've begun to use different types of recorders. I would assume many mini disc or what, whatever, right?
+Mm-hmm. All right. Well, I meant what I said and what I have said. I've really looked, you know, very carefully. I know quite some bit about electronics and audio, into what you do. And let's briefly explain to these folks what you do. Your non-profit organization does. You take tape recorders, and now more recently, moving into the digital world, you've begun to use different types of recorders. I would assume many MiniDisc or what, whatever, right?
 
 [00:48:01] Brendan Cook:  
 Oh yeah, yeah, that's definitely correct.
@@ -839,7 +839,7 @@ Yeah, he has.
 I have tried everything and
 
 [00:54:01] Art Bell:  
-A tape machine, Barbara, has a normal amount of hiss because of the tape passing over the heads. It's just a sort of a part of that older technology that you know the newer stuff, the digital stuff, is not burdened with, and so you don't have to pick the signal so far out of the noise to try and understand what it's saying. When Brendan gets something, on say a mini disc player, the noise factor is almost not even worth considering. So obviously it's going to be a much clearer, more understandable, recording.
+A tape machine, Barbara, has a normal amount of hiss because of the tape passing over the heads. It's just a sort of a part of that older technology that you know the newer stuff, the digital stuff, is not burdened with, and so you don't have to pick the signal so far out of the noise to try and understand what it's saying. When Brendan gets something, on say a MiniDisc player, the noise factor is almost not even worth considering. So obviously it's going to be a much clearer, more understandable, recording.
 
 [00:54:37] Barbara McBeath:  
 Oh, and I know that. I mean, I can hear the difference in the quality of the voices.

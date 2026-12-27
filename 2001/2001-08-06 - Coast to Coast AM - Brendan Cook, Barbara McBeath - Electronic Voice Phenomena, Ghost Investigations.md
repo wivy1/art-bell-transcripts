@@ -2450,16 +2450,16 @@ All right. Why don't you scratch that out for the next program? I'd like to see 
 Yes, I'll definitely do that.
 
 [02:25:52] Art Bell:  
-All right. Thank you, caller. That's a good one, because really, white noise on television is really in a lot of ways very similar to the white background tape noise that you would get. Somebody sent me an interesting Fast Blast and wanted to know why you don't use electronic mini discs, for example. The mini disc recorder is a wondrous device like a CD recorder, and it virtually has no detectable white noise in the background. Had you considered that?
+All right. Thank you, caller. That's a good one, because really, white noise on television is really in a lot of ways very similar to the white background tape noise that you would get. Somebody sent me an interesting Fast Blast and wanted to know why you don't use electronic MiniDiscs, for example. The MiniDisc recorder is a wondrous device like a CD recorder, and it virtually has no detectable white noise in the background. Had you considered that?
 
 [02:26:23] Brendan Cook:  
-One of our one of the people who used to be affiliated with us did get a mini disc recorder, and as far as I know, he didn't get any results with it.
+One of our one of the people who used to be affiliated with us did get a MiniDisc recorder, and as far as I know, he didn't get any results with it.
 
 [02:26:33] Barbara McBeath:  
 Although we've heard of people that have, so maybe it would record. I would think.
 
 [02:26:40] Art Bell:  
-Well, no, there is a difference. I think that the mini discs and CDs are imprinted with a laser, which would be something of a different technology than the magnetic tape heads.
+Well, no, there is a difference. I think that the MiniDiscs and CDs are imprinted with a laser, which would be something of a different technology than the magnetic tape heads.
 
 [02:26:51] Brendan Cook:  
 Well, and you know, on top of that, a lot of people do this with digital recorders, and the problem I've seen with that is they pick up what's called digital static, which is just a loud burst that can be mistaken as an EVP, and a lot of people will think that's an EVP.
