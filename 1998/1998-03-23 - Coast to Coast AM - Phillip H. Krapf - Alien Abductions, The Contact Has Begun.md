@@ -125,7 +125,7 @@ Southern California. Excuse me, even closer. So, do you think that the that cond
 Yeah, I would hope. I would hope that things are gradually getting better. If we not if we're not evolving towards something better, then maybe we're regressing. But yes, I would hope that things are getting better. That's best I can do on that.
 
 [00:16:59] Art Bell:  
-Okay, that's fine. With today's electronic age, the internet, the drudge report that flashes across the internet before newspapers can even get hold of it. How do you see the whole industry changing? Is the internet going to affect adversely newspapers and broadcast media?
+Okay, that's fine. With today's electronic age, the internet, the Drudge Report that flashes across the internet before newspapers can even get hold of it. How do you see the whole industry changing? Is the internet going to affect adversely newspapers and broadcast media?
 
 [00:17:26] Phillip H. Krapf:  
 I can't see how I can't see how it wouldn't. It's a new medium, and I think newspapers are going to have to are going to have to adjust to accommodate that new medium. I think probably fewer and fewer people are reading newspapers. They're getting their information from other areas. So newspapers, I think, are you are I think they probably are changing. They're going to have to change in order to compete

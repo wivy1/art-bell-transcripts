@@ -1514,7 +1514,7 @@ So within two days on network television, on satellite and cable all over the wo
 Oh, they've got that.
 
 [02:26:59] Richard C. Hoagland:  
-They've got that, and they've also tracked down the BBC footage from Arthur's documentary a few days ago, where he not only was talking about the you know life on Mars, but calling up graphics from the Enterprise mission website.
+They've got that, and they've also tracked down the BBC footage from Arthur's documentary a few days ago, where he not only was talking about the you know life on Mars, but calling up graphics from the Enterprise Mission website.
 
 [02:27:11] Art Bell:  
 All right, Richard, I want to be clear on where we can see this. Is it going to actually be on NBC or no?

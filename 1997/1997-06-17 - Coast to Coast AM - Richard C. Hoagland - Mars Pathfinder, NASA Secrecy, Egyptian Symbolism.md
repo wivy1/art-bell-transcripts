@@ -837,7 +837,7 @@ I don't think so, and we're going to find out. And I'm that confident in the dat
 Really
 
 [01:07:45] Richard C. Hoagland:  
-Come to us, provide us with invaluable counsel and specific information and analyses that is been parallel to our own analyses. I've also reached out and I've you know called in some favors for some other analysts that use techniques that that are very different than those that we use. Namely, they're not using numbers. They're not using the methodic methods of science and prediction that we you know try to bring to this evidence, and what you're going to hear tonight is the distillation of the best thinking of this whole group. When I talk about the Enterprise mission, I really want to emphasize, Art, it's not just me sitting here on the radio. I am a vocal person. I can put words one after the other when I have enough coffee in me.
+Come to us, provide us with invaluable counsel and specific information and analyses that is been parallel to our own analyses. I've also reached out and I've you know called in some favors for some other analysts that use techniques that that are very different than those that we use. Namely, they're not using numbers. They're not using the methodic methods of science and prediction that we you know try to bring to this evidence, and what you're going to hear tonight is the distillation of the best thinking of this whole group. When I talk about the Enterprise Mission, I really want to emphasize, Art, it's not just me sitting here on the radio. I am a vocal person. I can put words one after the other when I have enough coffee in me.
 
 [01:08:35] Art Bell:  
 We've noticed.

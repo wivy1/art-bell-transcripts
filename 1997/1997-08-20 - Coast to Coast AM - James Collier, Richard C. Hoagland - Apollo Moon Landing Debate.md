@@ -1318,7 +1318,7 @@ That's right. A few weeks ago on your show, we did a rather remarkable historica
 Yes.
 
 [01:30:14] Richard C. Hoagland:  
-What we have planned, what the Enterprise mission has planned, is a double whammy for that day. We are going to do a demonstration outside JPL in the morning, beginning between 9 and 11 a.m. When there is a major briefing on the upcoming insertion burn, and all of the press and other NASA employees and scientists, whatever, will be gathered in the von Karman Auditorium. So, if you would like to participate in this rally, which is basically to hold their feet to the fire and make sure that Cydonia is rephotographed now from the Surveyor mission.
+What we have planned, what the Enterprise Mission has planned, is a double whammy for that day. We are going to do a demonstration outside JPL in the morning, beginning between 9 and 11 a.m. When there is a major briefing on the upcoming insertion burn, and all of the press and other NASA employees and scientists, whatever, will be gathered in the von Karman Auditorium. So, if you would like to participate in this rally, which is basically to hold their feet to the fire and make sure that Cydonia is rephotographed now from the Surveyor mission.
 
 [01:30:50] Art Bell:  
 Right.
@@ -2252,7 +2252,7 @@ Well. Look, this is your opinion.
 No, but you can't miss it. You cannot miss it.
 
 [02:35:08] Richard C. Hoagland:  
-Look, we have a team. The Enterprise mission has a team of experts in a wide variety of disciplines. We have NASA people. We have geology people, we have imaging people, computer people. There's a there's an imaging guy in Los Angeles named John Stevens. He's a very good friend of mine, who I have had dub off from the original Apollo 10 film, the Apollo 14 film, to video in a very complex telecine, which he has literally reinvented, and drove 3,000 miles by himself in a van to sit at Goddard and look at original film and transfer it for this project. And I have looked at hours and hours of this footage, and I do not see the same things in the same way that you do.
+Look, we have a team. The Enterprise Mission has a team of experts in a wide variety of disciplines. We have NASA people. We have geology people, we have imaging people, computer people. There's a there's an imaging guy in Los Angeles named John Stevens. He's a very good friend of mine, who I have had dub off from the original Apollo 10 film, the Apollo 14 film, to video in a very complex telecine, which he has literally reinvented, and drove 3,000 miles by himself in a van to sit at Goddard and look at original film and transfer it for this project. And I have looked at hours and hours of this footage, and I do not see the same things in the same way that you do.
 
 [02:35:51] Art Bell:  
 All right, hold it, both of you. Richard, one quick question for you. You worked in network TV. You were with Walter Cronkite. You were actually at the network when all of this occurred. Hypothetically, Richard. Richard, could we have faked it?

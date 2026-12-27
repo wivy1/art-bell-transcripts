@@ -253,7 +253,7 @@ Well, I'm happy to have you. Where are you?
 Salt Lake City, Utah. All right. K C
 
 [00:31:16] Art Bell:  
-K C N R.
+KCNR.
 
 [00:31:17] Caller 4:  
 Yeah, and I'm kind of nervous.

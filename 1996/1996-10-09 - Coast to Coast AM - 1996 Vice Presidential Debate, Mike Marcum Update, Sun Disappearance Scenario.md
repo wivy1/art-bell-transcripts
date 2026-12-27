@@ -138,7 +138,7 @@ WFTL.
 All right, Jake.
 
 [00:25:12] Caller 2 (Jake):  
-And it's been a pleasure for three months. I'll say this: not since, oh God, he used to. Who used to? He used to have Alexander King on all the time as a guest. Not since the man who really took pleasure in peddling water, and I can't remember who the great opened the man who originally opened the door to the occult. I mean, I heard Edgar Cayce. I think it was on W O R. But what
+And it's been a pleasure for three months. I'll say this: not since, oh God, he used to. Who used to? He used to have Alexander King on all the time as a guest. Not since the man who really took pleasure in peddling water, and I can't remember who the great opened the man who originally opened the door to the occult. I mean, I heard Edgar Cayce. I think it was on WOR. But what
 
 [00:25:40] Art Bell:  
 Is you're trying to say?

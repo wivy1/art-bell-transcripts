@@ -1222,7 +1222,7 @@ Just fine. Where are you?
 I'm calling from above the hills in Jacksonville.
 
 [01:51:47] Art Bell:  
-All right, on the mighty K O P E. Yes, sir.
+All right, on the mighty KOPE. Yes, sir.
 
 [01:51:50] Caller 4:  
 Thank you for taking my call, and thank you for bringing this to the air.

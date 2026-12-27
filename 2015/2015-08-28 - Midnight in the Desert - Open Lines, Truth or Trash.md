@@ -3570,7 +3570,7 @@ That'd be great.
 All right. All right, jury. Thank you. Hold on, jury. And we will get back to you. In the meantime, I think we will go to Amy. Are you there?
 
 [02:02:34] Caller 47 (Amy):  
-Hi, Art. It's Amy. It's the haunted skeptic. How are you?
+Hi, Art. It's Amy. It's the Haunted Skeptic. How are you?
 
 [02:02:38] Art Bell:  
 I'm fine. Fine, Amy. Do you have a story for us?

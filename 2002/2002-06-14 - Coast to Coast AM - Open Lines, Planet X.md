@@ -1412,7 +1412,7 @@ That's true.
 They order evacuations, but inevitably there are stubborn people who say, "Go to hell." I've been through a lot of them. I don't care if it kills me; it kills me. I'm sitting right here and not moving. Get off my property.
 
 [01:29:22] Caller 20 (Trevor):  
-Yep. But the way I'm looking at it, though, is I'm up here in Saskatchewan. I'm two, three, wait, two provinces to the one ocean, so four or five to the other. I got the northwest, northwest territories, and everything else above me, and I got the states below me. Yeah. If there's a big tidal wave that comes in, I'll be fine. I'll have the beachfront property. I'm up on a hill.
+Yep. But the way I'm looking at it, though, is I'm up here in Saskatchewan. I'm two, three, wait, two provinces to the one ocean, so four or five to the other. I got the northwest, Northwest Territories, and everything else above me, and I got the states below me. Yeah. If there's a big tidal wave that comes in, I'll be fine. I'll have the beachfront property. I'm up on a hill.
 
 [01:29:45] Art Bell:  
 Oh, that's one way to look at it. So-
