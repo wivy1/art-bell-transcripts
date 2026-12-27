@@ -1823,10 +1823,28 @@ And also they can write to me at Paglini.
 Oh, let me get this down. Paglini. That's P-A-G-L-I-N-I.
 
 [02:06:18] Evelyn Paglini:  
-Correct. Uh huh. P.O. Box 57932. Sherman Oaks, California 91413. Also, I have a-
+Correct.
+
+[02:06:20] Art Bell:  
+Uh huh.
+
+[02:06:20] Evelyn Paglini:  
+At P.O. Box.
+
+[02:06:23] Art Bell:  
+P.O. Box.
+
+[02:06:24] Evelyn Paglini:  
+57932\.
+
+[02:06:29] Art Bell:  
+Uh huh.
+
+[02:06:30] Evelyn Paglini:  
+Sherman Oaks, California 91413. Also, I have a catalog.
 
 [02:06:39] Art Bell:  
-Wait a minute! Wait a minute! I'm not going to pass. Give me the zip code again. Nine.
+Wait, wait, wait a minute! Wait a minute! I'm not that fast. Give me the zip code again. Nine.
 
 [02:06:44] Evelyn Paglini:  
 91413\.

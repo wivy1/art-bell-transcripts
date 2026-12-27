@@ -130,13 +130,25 @@ Okay, I'm sorry, Art.
 So go ahead.
 
 [00:28:42] Caller 2:  
-I have a friend that lives out in the woods, out here in Smithfield. You know, it's just way out there in the woods, and a power line comes through his property, that comes from a nuclear power plant. This thing is a monster. Right. It cuts all the way through the woods.
+I have a friend that lives out in the woods, out here in Smithfield. You know, it's just way out there in the woods, and a power line comes through his property, that comes from a nuclear power plant. This thing is a monster.
+
+[00:28:54] Art Bell:  
+Right.
+
+[00:28:54] Caller 2:  
+It cuts all the way through the woods.
 
 [00:28:56] Art Bell:  
 Right.
 
 [00:28:56] Caller 2:  
-And he built the garage fairly close to it, a two-story garage, and even during the construction, one of the workmen's level got stuck to the side of the building on some nails, and when he touched it, he got a shock from it. Yep. So, but what I wanted to tell you though is this garage It's always had after it was done up in the attic part of it, which he uses for storage, has all kinds of strange happenings up there, lights and all kinds of things. In fact, one of his sons said that he's seen a woman up there one time.
+And he built the garage fairly close to it, a two-story garage, and even during the construction, one of the workmen's level got stuck to the side of the building on some nails, and when he touched it, he got a shock from it.
+
+[00:29:11] Art Bell:  
+Yep.
+
+[00:29:12] Caller 2:  
+So, but what I wanted to tell you though is this garage It's always had after it was done up in the attic part of it, which he uses for storage, has all kinds of strange happenings up there, lights and all kinds of things. In fact, one of his sons said that he's seen a woman up there one time.
 
 [00:29:29] Art Bell:  
 Really?

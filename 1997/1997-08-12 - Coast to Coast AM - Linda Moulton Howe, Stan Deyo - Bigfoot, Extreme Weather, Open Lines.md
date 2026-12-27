@@ -608,16 +608,22 @@ Well, right, but you see, I haven't seen them at that time. I've never seen a sa
 Okay, then what is it that I see speeding by?
 
 [00:59:14] Art Bell:  
-Spaceships. Spaceships.
+Spaceships.
 
-[00:59:15] Caller 6 (Nick):  
-Mm-hmm. Mm-hmm. Okay, and my comment. I sent a fax a while back about the Hanford here and the.
+[00:59:16] Caller 6 (Nick):  
+Spaceships?
+
+[00:59:16] Art Bell:  
+Mm-hmm.
+
+[00:59:17] Caller 6 (Nick):  
+Mm-hmm. Okay, and my comment. I sent a fax a while back about the Hanford here and the-
 
 [00:59:24] Art Bell:  
 Oh yes.
 
 [00:59:25] Caller 6 (Nick):  
-In the water.
+The- in the water.
 
 [00:59:27] Art Bell:  
 Yes.
