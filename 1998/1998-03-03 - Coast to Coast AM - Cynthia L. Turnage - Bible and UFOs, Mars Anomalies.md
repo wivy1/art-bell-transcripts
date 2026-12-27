@@ -1847,22 +1847,28 @@ Well, please remember that it's very late. I don't stay up this late.
 Well, then maybe then let me make my point. Maybe you should, because at the beginning of the interview, I was having a problem with a lot of what you were saying intellectually, even though I was enjoying the way you were saying. But as the interview has worn on, and people have begun asking you questions, specific questions, either I've been listening to you too long, or you're starting to make sense to me.
 
 [01:35:00] Cynthia L. Turnage:  
-Well, you know what the problem is, Art. It's because well,
+Well, you know what the problem is, Art? It's because I sound like-
 
 [01:35:05] Art Bell:  
-It's because you're saying a lot of wild stuff. That's what's wrong.
+Well, it's because you're saying a lot of wild stuff. That's what the problem is.
 
 [01:35:07] Cynthia L. Turnage:  
-It's not just that. I know that I sound very young, but I'm 40 years old. I had a person I was on an interview the other night, and this poor old man called up and he said, "You sound like you're only about twenty-five. How can you know all this?" And I said, "Well, but I'm forty, you know.
+Well, it's not just that. I know that I sound very young, but I'm 40 years old. I had a person I was on an interview the other night, and this poor old man called up and he said, "You sound like you're only about twenty-five. How can you know all this?" And I said, "Well, but I'm forty," you know.
 
 [01:35:22] Art Bell:  
-Yeah, 15 years. You know, he's right. You don't sound 40, Cynthia.
+You're actually- you're 40?
+
+[01:35:22] Cynthia L. Turnage:  
+Give me that 15 years!
+
+[01:35:24] Art Bell:  
+You know, he's right. You don't sound 40, Cynthia.
 
 [01:35:26] Cynthia L. Turnage:  
-I'm sorry, I don't look 40 either. I look like I'm only about 25, and people don't want to take me seriously.
+I'm sorry, I don't look 40 either. I look like I'm only about 25, and people don't want to take me seriously, but I can't help it.
 
 [01:35:31] Art Bell:  
-That I can't help it. It's probably the water.
+It's probably the water.
 
 [01:35:33] Cynthia L. Turnage:  
 I can't help it, you know. I can't age myself.

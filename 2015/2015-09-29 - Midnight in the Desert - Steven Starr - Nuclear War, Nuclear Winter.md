@@ -584,13 +584,19 @@ Yeah. Well, I hope he's wrong.
 I do too.
 
 [01:10:52] Steven Starr:  
-You know, I think if we keep going the way we are, then you know, I might have to, you know, say he's right. But I, my belief. Well, that's it.
+You know, I think if we keep going the way we are, then you know, I might have to, you know, say he's right. But I, my belief-
 
 [01:11:02] Art Bell:  
-See, things are not getting better. They're getting worse. They're getting more dangerous. That's what I see.
+Well, that's it. See, things are not getting better. They're getting worse. They're getting-
+
+[01:11:06] Steven Starr:  
+Right.
+
+[01:11:06] Art Bell:  
+more dangerous. That's what I see.
 
 [01:11:08] Steven Starr:  
-Well, you know what? What's amazed me, my biggest frustration, and that you know, your listeners want Something I'd suggest that they try to accomplish. We can't get the leaders of the nuclear weapon states. We can't get Obama to meet with these scientists. They can't get his advisors to meet with the scientists to discuss their studies. That you know, they just want to say, hey, look, we've done this remarkable research with state of the art computers, and it's been evaluated all around the world by the world's best scientists. And this is what's going to happen if you have a nuclear war. There has to be somebody has to have enough guts to get out on the world stage. I think it has to be one of the leaders of the nuclear weapon states and say, look, you know, we're having all these problems getting along and everything, but what we have to talk about, we have to understand, is that if we have a nuclear war, we're going to kill not only everybody in our nations, but everybody else on the planet. And you know, the other nations around the world are actually coming to grips with this, and that's why you can have an Austrian pledge with 113 nations calling for banning nuclear weapons. But you know, the nuclear weapon states are resisting this. You know, and so there's it's you know you're like that's what really troubles me is that here in my own country we can't even get a hearing. You know, and these are these guys are the best scientists in the world. They're not doing this on the back of an envelope. You know, they're doing it in their National Center for Atmospheric Research and University of Colorado Boulder, Rutgers. You know, that this not they aren't amateurs.
+Well, you know what? What's amazed me, my biggest frustration, and that- you know, if your listeners want to- something I'd suggest that they try to accomplish. We can't get the leaders of the nuclear weapon states. We can't get Obama to meet with these scientists. They can't get his advisors to meet with the scientists to discuss their studies. That you know, they just want to say, hey, look, we've done this remarkable research with state of the art computers, and it's been evaluated all around the world by the world's best scientists. And this is what's going to happen if you have a nuclear war. There has to be somebody has to have enough guts to get out on the world stage. I think it has to be one of the leaders of the nuclear weapon states and say, look, you know, we're having all these problems getting along and everything, but what we have to talk about and what we have to understand is that if we have a nuclear war, we're going to kill not only everybody in our nations, but everybody else on the planet. And you know, the other nations around the world are actually coming to grips with this, and that's why you can have an Austrian pledge with 113 nations calling for banning nuclear weapons. But you know, the nuclear weapon states are resisting this. You know, and so there's it's you know you're like that's what really troubles me is that here in my own country we can't even get a hearing. You know, and these are these guys are the best scientists in the world. They're not doing this on the back of an envelope. You know, they're doing it in their National Center for Atmospheric Research and University of Colorado Boulder, Rutgers. You know, that this not they aren't amateurs.
 
 [01:12:47] Art Bell:  
 Professor Kaku was invited to work on nuclear weapons and declined. And I wonder how. I mean, surely some of the people you know have worked on nuclear weapons, and I wonder how they can rationalize that in their minds, knowing what they're doing.

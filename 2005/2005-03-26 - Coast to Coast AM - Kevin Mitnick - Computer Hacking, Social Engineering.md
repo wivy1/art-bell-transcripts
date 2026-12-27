@@ -665,10 +665,10 @@ No, let's stop it. Keystroke logger means that every key you hit, whether you're
 Absolutely. It's like a wiretap. So every every keystroke you do, if you're an AOL instant messenger, if you're sending an email, signing on to your online bank, every keystroke you type is simply captured and it's emailed to a drop email address, a dead drop as they call it, and you know it could be a free Yahoo or Hotmail account or a Gmail account.
 
 [01:00:01] Art Bell:  
-All right. Would you differentiate for me, please? Somebody Harold sends an email that says, "Hey Art, I've noticed just about everything on the web nowadays installs what's called a data miner to slow down our computers by running in the background, even logging offline. Some are even breaking my AdAware remover that is hardened against such attacks. I wonder, is there ever going to be a cure? Now, is a data miner like a key? Well,
+All right. Would you differentiate for me, please? Somebody Harold sends an email that says, "Hey Art, I've noticed just about everything on the web nowadays installs what's called a data miner to slow down our computers by running in the background, even logging offline. Some are even breaking my AdAware remover that is hardened against such attacks. I wonder, is there ever going to be a cure?" Now, is a data miner like a key-
 
 [01:00:28] Kevin Mitnick:  
-What I think he's speaking to is software that that is considered a type of spyware, but it basically monitors you know what websites you're going to, you know, so they could like send you marketing materials. I assume that's what he's talking about.
+Well, what I think he's speaking to is software that is considered a type of spyware, but it basically monitors you know what websites you're going to, you know, so they could like send you marketing materials. I assume that's what he's talking about.
 
 [01:00:45] Art Bell:  
 Is that what most of these data miners are, Kevin?

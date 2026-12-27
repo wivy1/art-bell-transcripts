@@ -1839,7 +1839,19 @@ Well, I had a fellow on from SETI. He was wonderful, great guy.
 Oh, sure.
 
 [01:28:43] Art Bell:  
-And he even really admitted an awful lot of this. For example, Michio Kaku said, "Look, it's insane to imagine we're going to get any sort of analog signal. Why wouldn't they send it by some sort of spread spectrum if they were going to send it? Why wouldn't they send it by mind? By mind would be a notch further down the line. You're absolutely right. East of the Rockies, you're on the air with Wayne Green. Good morning. Where are you?
+And he even really admitted an awful lot of this.
+
+[01:28:46] Wayne Green:  
+Mm-hmm.
+
+[01:28:47] Art Bell:  
+For example, Michio Kaku said, "Look, it's insane to imagine we're going to get any sort of analog signal. Why wouldn't they send it by some sort of spread spectrum if they were going to send it?"
+
+[01:28:58] Wayne Green:  
+Why wouldn't they send it by mind?
+
+[01:29:00] Art Bell:  
+By mind would be a notch further down the line. You're absolutely right. East of the Rockies, you're on the air with Wayne Green. Good morning. Where are you?
 
 [01:29:07] Caller 3 (Jay):  
 Good morning, Art. This is Jay from Oklahoma City.
