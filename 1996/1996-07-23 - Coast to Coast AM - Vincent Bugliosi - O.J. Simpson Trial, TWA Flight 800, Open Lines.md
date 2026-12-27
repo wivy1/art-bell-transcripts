@@ -1207,7 +1207,7 @@ Thank you.
 Sure.
 
 [01:53:47] Art Bell:  
-See you later. Yikes! This is from Paul in Odessa, Texas. Listening to KRIL there, dear art. Not only did they get the wrong airliner, but they know in their hearts that we will indeed blow the hell out of whomever is responsible, despite the Clinton administration. You know, I hit the button by accident, sir. Sorry, blew it off the map. Won't do it again, sir. So, a lot of people think they got the wrong airplane. They meant to get an Israeli plane. On my Florida line, you're on the air. Hello. Hi. Hi. Where are you?
+See you later. Yikes! This is from Paul in Odessa, Texas. Listening to KRIL there, dear Art. Not only did they get the wrong airliner, but they know in their hearts that we will indeed blow the hell out of whomever is responsible, despite the Clinton administration. You know, I hit the button by accident, sir. Sorry, blew it off the map. Won't do it again, sir. So, a lot of people think they got the wrong airplane. They meant to get an Israeli plane. On my Florida line, you're on the air. Hello. Hi. Hi. Where are you?
 
 [01:54:39] Caller 14:  
 Fort Lauderdale.

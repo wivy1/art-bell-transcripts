@@ -1106,7 +1106,7 @@ Ann in Gig Harbor, Washington, says, following: "Dear Art, with this and so many
 Very appropriate.
 
 [01:28:52] Art Bell:  
-Yeah, I thought so too. dear art, please ask David what would happen if the microwave happened to hit either a civilian nuclear power plant. if the beam would hit a power plant, probably that would not be good, huh?
+Yeah, I thought so too. Dear Art, please ask David what would happen if the microwave happened to hit either a civilian nuclear power plant. if the beam would hit a power plant, probably that would not be good, huh?
 
 [01:29:09] David Kagan:  
 No, no, sir. That would not be good because primarily we're talking about microwaves interfering at a nuclear power plant with all electrical systems within the plant itself. Now that takes into account their water cooling system for the reactor core itself. Now, as you well know, and you've talked about it on your show numerous times regarding to

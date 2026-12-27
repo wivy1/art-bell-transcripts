@@ -3962,7 +3962,7 @@ Yeah, right. Several of them, of course. And but when they came back and we had 
 Zero.
 
 [03:28:22] Bob Kaminski:  
-We had no explanation. Then Art mysteriously, I got a call from our representative, the Boeing representative, who I worked with through the Ogden Air Material area down in Ogden, and that's where he was stationed.
+We had no explanation. Then, Art, mysteriously, I got a call from our representative, the Boeing representative, who I worked with through the Ogden Air Material area down in Ogden, and that's where he was stationed.
 
 [03:28:37] Art Bell:  
 Right.
@@ -3989,10 +3989,10 @@ Holy smokes!
 And with that, we were just put on hold and put on stop. Now I cover this, Art, in a book I just released two months ago. This particular incident, and then it's a whole bunch of things. I sent you a copy. It's called Lying Wonders.
 
 [03:29:37] Art Bell:  
-Lying wonders.
+Lying Wonders.
 
 [03:29:38] Bob Kaminski:  
-Lying wonders. Yeah. It has a Christian flavor to it, but I went through a lot of things, and I mentioned this report because I actually was involved in it.
+Lying Wonders. Yeah. It has a Christian flavor to it, but I went through a lot of things, and I mentioned this report because I actually was involved in it.
 
 [03:29:50] Art Bell:  
 Well, you know, it sounds, Bob, as though you ought to talk to Robert Salas.
