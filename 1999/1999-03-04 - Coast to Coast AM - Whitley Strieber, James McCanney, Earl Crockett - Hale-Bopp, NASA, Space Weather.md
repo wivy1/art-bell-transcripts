@@ -653,7 +653,13 @@ It's not different from what the church was doing in the 15th century when they 
 But the mission of science has got to be the truth. And if they are collecting truth that they're not and they're lying to us, then there's got to be a motive that goes beyond. Well, it just would ruin somebody's some astronomers' pet theory.
 
 [00:35:58] Earl Crockett:  
-Here's an input that I got today from one of our reliable sources. The quote reliable sources and I'll read it to you. It says, and this person who's writing this, now is someone who likes our page, someone who's retired from the military intelligence service, still very connected in the international scene, and still very much interested in what's going on. That wants to change the system.
+Here's an input that I got today from one of our reliable sources. The quote reliable sources and I'll read it to you. It says, and this person who's writing this, now is someone who likes our page, someone who's retired from the military intelligence service,
+
+[00:36:18] Art Bell:  
+All right.
+
+[00:36:18] Earl Crockett:  
+still very connected in the international scene, and still very much interested in what's going on. That wants to change the system.
 
 [00:36:27] Art Bell:  
 All right. What does it say?

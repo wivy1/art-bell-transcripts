@@ -1043,16 +1043,40 @@ The general answer is no, except the people that that do the best in training ar
 All right, and the last, not not really so. It's not so frivolous, really. In other words, everybody yearns for, and few have a soulmate, and she's envisioning hers, and he doesn't even know her yet. And is he out there? Is there some way she can use remote viewing?
 
 [01:19:33] Edward A. Dames:  
-What we do in my business is we can look at a person's what we call a personal trajectory. I've mentioned this before. You can remote view those key events that are to the right on the timeline. By convention, the right is the future, left is the past, from a point that we call now. And so, if I were to look at your personal trajectory, Art, I would pop up with things like, for let's say, if you move, if you take a new job, anything that's emotionally powerful in your life, right? I can describe. However, it appears to be another type of trajectory, and that's one that is one's personal destiny trajectory is what we call it. What a person could be doing to maximize their potential in terms of fulfillment and happiness. Yes. So if we were to look at this caller from Grauss Creek, Utah's personal trajectory, there may be a man in her future who she's going to meet and let's say marry. Okay. Yes. And that would be a fait accompli. It's going to happen. And she did nothing. Did not lift a finger.
+What we do in my business is we can look at a person's what we call a personal trajectory. I've mentioned this before. You can remote view those key events that are to the right on the timeline. By convention, the right is the future, left is the past, from a point that we call now. And so, if I were to look at your personal trajectory, Art, I would pop up with things like, for let's say, if you move, if you take a new job, anything that's emotionally powerful in your life,
+
+[01:20:04] Art Bell:  
+All right.
+
+[01:20:04] Edward A. Dames:  
+I can describe. However, it appears to be another type of trajectory, and that's one that is one's personal destiny or an optimum trajectory is what we call it. What a person could be doing to maximize their potential in terms of fulfillment and happiness.
+
+[01:20:22] Art Bell:  
+Yes.
+
+[01:20:22] Edward A. Dames:  
+So if we were to look at this caller from Grouse Creek, Utah's personal trajectory, there may be a man in her future who she's going to meet and let's say marry. Okay?
+
+[01:20:37] Art Bell:  
+Yes.
+
+[01:20:37] Edward A. Dames:  
+And that would be a fait accompli. It's going to happen. And she did nothing. Did not lift a finger.
 
 [01:20:43] Art Bell:  
-Oh, I've got you. But try it. I guess the real question is, could she use remote viewing to find that special person? Yes.
+Oh, I've got you, but look-
 
-[01:20:52] Edward A. Dames:  
-Yes, you can do that. But you have to be. And when you do this, you have to spend a lot of time on that person and sketch them, sketch the workplace, the environment, the personality of the person, so that you don't walk right by them. Because remember, on a personal trajectory, the path that you're going down, it's a given you are going to meet up with these people on your personal trajectory because that's it's a it's a done deal. On an optimum trajectory, that's a path that you are not on in most cases. Some people are on it. There you have to really be watchful because if you're describing this person that is your optimal soulmate or the person that is optimally you should be with next in terms of fulfillment, right? You may walk right by that person and never know. Exactly. That's have to be on your toes, and you need a good description. So, in other
+[01:20:45] Edward A. Dames:  
+Go ahead.
 
-[01:21:49] Art Bell:  
-Words, Ed, you could turn a crapshoot into a sure thing.
+[01:20:45] Art Bell:  
+I guess the real question is, could she use remote viewing to find that special person?
+
+[01:20:51] Edward A. Dames:  
+Yes. Yes, you can do that. But you have to be. And when you do this, you have to spend a lot of time on that person and sketch them, sketch the workplace, the environment, the personality of the person, so that you don't walk right by them. Because remember, on a personal trajectory, the path that you're going down, it's a given you are going to meet up with these people on your personal trajectory because that's it's a it's a done deal. On an optimum trajectory, that's a path that you are not on in most cases. Some people are on it. There you have to really be watchful because if you're describing this person that is your optimal soulmate or the person that is optimally you should be with next in terms of fulfillment, right? You may walk right by that person and never know. Exactly. That's have to be on your toes, and you need a good description.
+
+[01:21:48] Art Bell:  
+So, in other words, Ed, you could turn a crapshoot into a sure thing.
 
 [01:21:52] Edward A. Dames:  
 Yeah, that's correct. Yes, yes, you can. So we call that an optimum trajectory. We use this to determine people's the best vocations, avocations, where they should live, and those kinds of things. And in many cases, it is not near what they are doing now.
