@@ -116,7 +116,7 @@ All right. I'm going to keep you on the line, and we'll be right back. The abili
 KOMO News 1000, get connected early with America in the Morning, weekday mornings at four, right before First Edition America in the Morning on KOMO News 1000.
 
 [00:12:29] Unknown Speaker 1:  
-KOMO News 1000 with Paul Harvey, The Rest of the Story at eight, noon and on your way home. Paul Harvey on KOMO News 1000. News One Thousand for a taste of something unique. Dreamland with Art Bell Sunday nights from seven till ten.
+KOMO News 1000 with Paul Harvey, The Rest of the Story at eight, noon and on your way home. Paul Harvey on KOMO News 1000. News 1000 for a taste of something unique. Dreamland with Art Bell Sunday nights from seven till ten.
 
 [00:13:07] Ross Mitchell:  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.

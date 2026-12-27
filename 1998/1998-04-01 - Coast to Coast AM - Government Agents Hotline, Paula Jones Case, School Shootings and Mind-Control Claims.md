@@ -1348,7 +1348,7 @@ Thank you.
 See you later. Too weird.
 
 [01:14:15] Unknown Speaker 2 (recording):  
-Now from KOMO News Talk One Thousand KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
+Now from KOMO News Talk 1000 KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [01:14:41] Eric Kirschner:  
 KOMO News Time 1:29. Good morning. I'm Eric Kirschner. An early opinion poll says Americans agree with the judge's decision to drop a sexual harassment suit against the president. A CNN/USA Today/Gallup poll shows the president's approval rating up 1% to 67%. Independent Counsel Kenneth Starr is still conducting his investigation into the president, Starr says, the judge's decision to throw out Paula Jones's sexual harassment suit has no effect on his authority. Tourist Richard Long of Scotland got a scare yesterday after a tire from a downtown Seattle monorail flew off the train and struck his rental car as he was driving on a street below the elevated track.
@@ -1825,7 +1825,7 @@ Yeah. Well, nuclear war stories aren't funny either. Glowing stories are not fun
 So, you're absolutely right. So, I thank you very much. I take these stories, and there have been a lot of nuclear war stories. As a matter of fact, I collect them. One of the best ones ever made was The Bedford Incident with Sidney Poitier. Anybody else see that one out there? Oh boy, was that a good movie! You ever get a chance to see it? You know, on one of the channels that shows older movies, you don't want to miss that. It's in black and white, and boy, is it worth seeing. It's called The Bedford Incident, the Sidney Poitier. Well, all right. Listen, I'm not sure if it's true, but you want to monitor UPN and Fox tomorrow night, eight nine o'clock in that area. It looks like there's some heavy stuff that's going to happen. If they show that Mexican footage, it'll be heavy, all right. This is Coast to Coast AM. I'm Art Bell.
 
 [01:44:33] Unknown Speaker 2 (recording):  
-Top stories now from KOMO, News Talk One Thousand KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
+Top stories now from KOMO, News Talk 1000 KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [01:44:55] Joe Vaughn:  
 From ABC News, I'm Joe Vaughn. He got the good news on the road. President Clinton has reason to smile as he wraps up his 12 days in Africa today in Senegal. He learned there yesterday that a federal judge in Little Rock has thrown out Paula Jones' sexual harassment lawsuit, ruling she had no case. ABC's Ann Compton let us in on some of the reaction in Dakar.

@@ -1717,7 +1717,7 @@ That's right, and that's apparently what happened. Poor choice to begin with. Th
 All right,
 
 [01:34:20] Art Bell:  
-Take care. Yeah, sure. Let's let's do Lucifer first. Great idea. I'm Art Bell, and this is Ghost to Ghost A. M. emanating from the high desert where it's cold and dark out there. Very, very dark out there.
+Take care. Yeah, sure. Let's let's do Lucifer first. Great idea. I'm Art Bell, and this is Ghost to Ghost AM emanating from the high desert where it's cold and dark out there. Very, very dark out there.
 
 [01:35:14] Unknown Speaker 5:  
 I

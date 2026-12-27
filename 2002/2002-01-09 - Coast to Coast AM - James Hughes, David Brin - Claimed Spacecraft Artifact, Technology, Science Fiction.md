@@ -2210,7 +2210,7 @@ News Talk Radio 630 WPRO Providence. Southern New England depends on
 WPRO's exclusive AccuWeather forecast. Partly cloudy overnight, low 34. Thursday, breezy and mild with clouds and sunshine, high 52. Thursday night, mostly cloudy, low 34. Friday, cloudy to partly sunny and cooler, high high forty four. With WPRO's exclusive AccuWeather, I'm Reggie Luff.
 
 [02:14:20] Unknown Speaker 1 (recording):  
-You can depend on AccuWeather and News Talk Radio six thirty WPRO.
+You can depend on AccuWeather and News Talk Radio 630 WPRO.
 
 [02:14:27] Cheri Preston:  
 Search and rescue teams were hampered in their effort to get to a downed refueling plane in southwest Pakistan because of rough, mountainous terrain. Seven U.S. Marines were killed in the crash, including the first service woman killed in the Afghanistan operation. ABC's Vic Ratner has more on the plane itself.
@@ -2240,13 +2240,13 @@ And at noon, it's Megaland of the Free Dittos with Rush Limbaugh.
 What's the Senate doing? Well, turns out the work of the American people has ground to a near standstill.
 
 [02:15:52] Unknown Speaker 2 (recording):  
-Steve Kass and Rush Limbaugh, back to back on AM six thirty WPRO.
+Steve Kass and Rush Limbaugh, back to back on AM 630 WPRO.
 
 [02:17:58] Unknown Speaker 3 (recording):  
 This is Coast to Coast with Art Bell
 
 [02:18:01] Unknown Speaker 4 (recording):  
-Afternoons at three. It's the Dan Yorke Show on WPRO. Give him a week and you'll be hooked on AM six thirty WPRO.
+Afternoons at three. It's the Dan Yorke Show on WPRO. Give him a week and you'll be hooked on AM 630 WPRO.
 
 [02:18:09] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

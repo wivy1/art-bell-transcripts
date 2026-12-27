@@ -1489,7 +1489,7 @@ Well, you know, that always bothered me because Einstein said, "Oh, everything's
 Wow! Hold it right there. We'll be right back.
 
 [03:23:22] Unknown Speaker 1 (recording):  
-Newsradio 1110 KFAB.
+News Radio 1110 KFAB.
 
 [03:28:48] Art Bell:  
 Jeanne Cavelos is here, and we're talking about science, and we're talking about astronomy, the science of the X-Files, the science of actually a lot of what you see in the movies and television. So we'll do more of that in a moment. Stay right where you are.

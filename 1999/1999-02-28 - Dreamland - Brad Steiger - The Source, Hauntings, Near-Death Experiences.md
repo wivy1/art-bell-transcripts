@@ -405,7 +405,7 @@ This is KOMO, KOMO, KOMO. News Talk 1000.
 This is Scoot on KOMO News Talk 1000. All things that fly, even the birds, are heading to the Puyallup Fairgrounds for the Northwest Aviation Conference and Trade Show. It's February 27 to 28. Doors will open at 9 a.m. on Saturday and 10 a.m. on Sunday. This annual event is free to the public. And join me for Seattle's hottest talk about Seattle's biggest issues weekday mornings, 9 to 11, here on KOMO News Talk 1000.
 
 [00:51:43] Unknown Speaker 7 (recording):  
-Newstalk 1000. KOMO, Seattle. Fisher Broadcasting. The best news. Plus traffic every 6 minutes in the morning. On KOMO, Newstalk 1000. Seattle's news, traffic and weather station.
+News Talk 1000. KOMO, Seattle. Fisher Broadcasting. The best news. Plus traffic every 6 minutes in the morning. On KOMO, News Talk 1000. Seattle's news, traffic and weather station.
 
 [00:52:09] Catherine Smith:  
 From ABC News. I'm Catherine Smith, marking the end of the Persian Gulf War 8 years ago today, under a light rain and an overcast sky, about 300 people gathered at Arlington National Cemetery to pay tribute to the 400 Americans who did not come home. Gulf War Commander, retired General Norman Schwarzkopf told them,

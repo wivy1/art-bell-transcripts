@@ -469,10 +469,10 @@ Wow. All right. Thank you very much for the call.
 
 Now, what was that? What would do that? Well, there are those who would suggest this woman was dreaming. She was asleep, and she had such a vivid dream that the power of her mind actually caused those that physical evidence that he just talked about footprints actually on her arm. But sometimes it's a little difficult to separate the real occurrence from the one in our mind. Maybe there is not a difference. Maybe that which does occur in our mind is in fact real. Does that occur to you? The distinction between that which we dream and that which we experience while awake - it's really, when you examine it, a very, very small distinction.
 
-This is the Halloween weekend show from Ghost to Ghost A.M.
+This is the Halloween weekend show from Ghost to Ghost AM.
 
 [00:41:31] Art Bell:  
-Good morning. Welcome to Ghost to Ghost A.M. It is the annual Halloween show, and we are telling ghost stories. It is Halloween weekend. Indeed, it is the weekend, so settle in, light a candle, dim the lights, if you dare.
+Good morning. Welcome to Ghost to Ghost AM. It is the annual Halloween show, and we are telling ghost stories. It is Halloween weekend. Indeed, it is the weekend, so settle in, light a candle, dim the lights, if you dare.
 
 Art, this story is supposed to be a true one. Dick and Clyde had been friends since August of 1918, nearly 15 years. During their friendship, they had done some pretty remarkable things. However, none can compare with the prank they pulled on their girlfriends, Betty Lou and Mildred, on October 31, 1933.
 

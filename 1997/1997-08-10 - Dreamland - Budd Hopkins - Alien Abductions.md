@@ -968,7 +968,7 @@ Well, I tell you, one of the interestingly, this having been written by Carl Sag
 Well, it was tender, actually, with respect to his real position. I think. All right, hold on, Budd. We're at the top of the hour once again, bottom of the hour actually, and boy, it's flown by. All right, I'm Art Bell. You're listening to Dreamland, and Budd Hopkins at that, on Dreamland, and we're discussing mainly abductions, and they too, but things are on the increase. Abductions, crop circles, animal mutilations, sightings. Think it might be leading to something. We'll be right back.
 
 [01:42:21] Ross Mitchell (recording):  
-AM fifteen hundred KSTP
+AM 1500 KSTP
 
 [01:42:28] Art Bell:  
 Back now to Budd Hopkins. Budd, somebody asking you to comment on the Travis Walton abduction.  I interviewed Travis Walton and his boss, and it was one of the more interesting interviews that I've ever done. And for some odd reason, we appear to have lost Budd. So I can't ask him that until I get him back on the line. So let's see. We'll do something here and do exactly that and get him back on the line again. Such things occur, particularly and unusually occur, I might add, during programs like this because we have a special thing that locks callers in. It literally locks them in and will not allow the line to disengage. But something happened.

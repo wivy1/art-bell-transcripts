@@ -167,7 +167,7 @@ All right. All right.
 So striking. So I'm going to leave it really hanging 'till we go past the bottom of the hour.
 
 [00:14:31] Art Bell:  
-So striking, hold it right there. All right Richard C. Hoagland and Robert Ghost Wolf are my guests. And guess what folks? WE WON. Thank you all so very much. WE WON, we saved, you saved, YOU SAVED the Miami Circle. I'm Art Bell. This is Coast-to-Coast A.M.
+So striking, hold it right there. All right Richard C. Hoagland and Robert Ghost Wolf are my guests. And guess what folks? WE WON. Thank you all so very much. WE WON, we saved, you saved, YOU SAVED the Miami Circle. I'm Art Bell. This is Coast to Coast AM.
 
 [00:14:50] Art Bell:  
 We have WON! The Miami Circle is safe and you did it. Thank you all. What a pleasure to be able to announce the Miami Circle is saved. Richard calls it appropriately, "The Miami Miracle." All right, we'll get back to Richard C. Hoagland and Robert Ghostwolf, Harvey Ghostwolf, that things gonna taste, that's gonna taste horrible. Absolutely horrible, I do know there is really a Harvey Ruben and I'm not going to get over that for years and years and years. Listen! Tomorrow night Gary North is going to be here and he's going to scare the hell out of you. And I'm telling you right, and I'm going to scare the hell out of you. I'm coming to some serious frightening realizations about Y2K. Both Y2K the REALITY and Y2K the SOCIAL PROBLEM and we'll talk about that tomorrow night.
@@ -455,7 +455,7 @@ Stay tuned.
 Thank you everybody.
 
 [00:34:04] Art Bell:  
-That's it folks. We've done it. It's over. We WON. The Miami Circle is saved. Today Dade County exercised Eminent Domain. Michael Baumann in a sense loses, but in another sense Michael Baumann also wins. I'm Art Bell. This is Coast-to-Coast A.M.
+That's it folks. We've done it. It's over. We WON. The Miami Circle is saved. Today Dade County exercised Eminent Domain. Michael Baumann in a sense loses, but in another sense Michael Baumann also wins. I'm Art Bell. This is Coast to Coast AM.
 
 [00:35:21] Art Bell:  
 You're about to take a ride, all right. I want to warn you. What you're about to hear may scare you, and it may make you very angry. If you don't want to hear it, it involves the allegation that Americans are being sprayed from the air. I repeat, sprayed from the air. My guest is William Thomas. He's an author and an investigative journalist, and he's really on to a hot one. So I warn you again. This is going to be scary, and it's going to make you angry. And if you don't want to get scared, you don't want to get angry, and you have children in the room, get them out. And if that's you, turn the radio off now, because you're about to take a ride.
