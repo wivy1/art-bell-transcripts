@@ -1618,22 +1618,22 @@ Well, because
 I don't think you'd make a lot of money off it, but just something to do. You don't sound like a very busy guy.
 
 [01:13:32] Art Bell:  
-I don't. I don't. I don't. All right, thank you. I'm doing an interview tomorrow morning for the San Jose. Let's see, about noon time for the San Jose Mercury News. And then Monday, I am doing an interview for the St. Louis Post-Dispatch, which is flying in. No, me busy. Ah, first-time caller line. You're on the air. Hi.
+I don't. I don't. I don't. All right, thank you. I'm doing an interview tomorrow morning for the San Jose. Let's see, about noon time for the San Jose Mercury News. And then Monday, I am doing an interview for the St. Louis Post-Dispatch, which is flying in. No? Me? Busy? Ah, first-time caller line. You're on the air. Hi.
 
 [01:14:02] Caller 24 (Ann):  
-Hi, Art. This is Ann. Me? I'm calling from Port Orchard, Washington.
+Hi, Art. This is Ann. I'm calling from Port Orchard, Washington.
 
 [01:14:07] Art Bell:  
 Okay, Ann.
 
 [01:14:08] Caller 24 (Ann):  
-Ann, could you please, please have on your show as a guest one of the military men that was from Gulf Breeze?
+And could you please, please have on your show as a guest one of the military men that was from Gulf Breeze?
 
 [01:14:16] Art Bell:  
 I have.
 
 [01:14:17] Caller 24 (Ann):  
-I recently.
+I- Recently?
 
 [01:14:19] Art Bell:  
 Well, not too recently, no.

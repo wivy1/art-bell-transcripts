@@ -1819,6 +1819,9 @@ You seem to want to defend him.
 [01:15:18] Richard C. Hoagland:  
 Because I think whoever did this is a national, if not an international, hero.
 
+[01:15:22] Art Bell:  
+Well, it-
+
 [01:15:23] Paul Dore:  
 Have they not? Have they not?
 
@@ -1832,16 +1835,22 @@ No, they used my name. They could have done it in your name. It would've been a 
 They gave us a heads-up on a major set of anomalies going on right now in terms of these radar signatures.
 
 [01:15:34] Art Bell:  
-Okay, but gentlemen, this story it is another story, and this goes to some to your disagreement. And again, Paul thinks this is a simple hoax. Richard this is a complicated hoax, meaning much more. Live with that disagreement. Let's have the exchange and find out if we can make some progress. Paul has information you don't have. You have information Paul doesn't have.
+Okay, but gentlemen, this-
 
-[01:15:59] Paul Dore:  
+[01:15:35] Paul Dore:  
+Oh, that's another story, that.
+
+[01:15:37] Art Bell:  
+It is another story, and this goes to some- to your disagreement. And again, Paul thinks this is a simple hoax. Richard thinks this is a complicated hoax, meaning much more. Live with that disagreement. Let's have the exchange and find out if we can make some progress. Paul has information you don't have. You have information Paul doesn't have.
+
+[01:15:58] Richard C. Hoagland:  
 Provided he will look at it.
 
 [01:15:59] Art Bell:  
-He'll look at it.
+He-
 
-[01:16:02] Paul Dore:  
-I've looked at everything I've had since the first day. I've looked at every single email. I've responded to every single email I've received.
+[01:16:00] Paul Dore:  
+'Course I'll look at it. I've looked at everything I've had since the first day. I've looked at every single email. I've responded to every single email I've received.
 
 [01:16:08] Art Bell:  
 All right. So we have now established direct communication between the two of you. Let's leave it at that for now, and we'll come back on the air when we get somewhere. How's that?

@@ -1072,7 +1072,13 @@ Thank you.
 Take care. What an amazing night in so many ways. What an amazing night to listen to all of this. And I'm just taking random calls here. I'm just picking up calls as they come in. I really intended at the beginning of the night. I'm going to do it if I get an anti-war call, if I get the right anti-war call here, I am going to start a debate. If I can find the right person on the other side and let the two of you go at it, I'm just astounded at what I'm hearing. Absolutely astounded. I just I knew it was there because I had read my email during the day and sort of was shaking my head. You know, there were so many what you would call, I guess, anti-war emails that I knew the sentiment was out there. It couldn't just be a few, and it obviously is not. West of the Rockies, you're on the air. Hello.
 
 [00:54:41] Caller 10 (Brian):  
-Hi, Art. Hi, Brian. Calling from Santa Fe, New Mexico. Listening to you on KOB 770.
+Hi, Art.
+
+[00:54:41] Art Bell:  
+Hi.
+
+[00:54:42] Caller 10 (Brian):  
+Brian, calling from Santa Fe, New Mexico. Listening to you on KOB 770.
 
 [00:54:45] Art Bell:  
 Yes, Brian.

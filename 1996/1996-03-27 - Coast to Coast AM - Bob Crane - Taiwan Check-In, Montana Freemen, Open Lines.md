@@ -2073,22 +2073,40 @@ Are you telling me that if I threaten the president of the United States, I say,
 Have you read the Second Amendment? What is that amendment there for?
 
 [02:29:58] Caller 18 (Charlie Liberal):  
-The men that
+The amend- that amendment is there.
 
 [02:29:59] Caller 19 (David):  
-Amendment is there. Do you know why the shot that was heard around the world was fired?
+Do you know when-
+
+[02:30:00] Caller 18 (Charlie Liberal):  
+That amend- hold it, hold it.
+
+[02:30:01] Caller 19 (David):  
+Do you know why the shot that was heard around the world was fired?
 
 [02:30:04] Caller 18 (Charlie Liberal):  
-That
+That amendment-
 
 [02:30:04] Caller 19 (David):  
-Amendment wasn't fired because of unfair taxation. It wasn't fired because England was running around passing all these laws. It was fired when the English troops went down there to take those people's guns.
+Wasn't fired because of unfair taxation. It wasn't fired because England was running around passing all these laws. It was fired when the English troops went down there to take those people's guns.
 
 [02:30:16] Caller 18 (Charlie Liberal):  
-Let me tell you something. You can mumble jumble about it all you want. All right, hold it, Charlie. Charlie. Color, color, color. The matter is.
+Let me tell you something. You can mumble jumble about it all you want.
+
+[02:30:20] Art Bell:  
+All right, listen, hold it.
+
+[02:30:21] Caller 19 (David):  
+We can mumble jumble with this left-wing theory-
+
+[02:30:21] Art Bell:  
+Charlie. Charlie. Caller, caller, caller.
+
+[02:30:24] Caller 19 (David):  
+The fact of the matter is-
 
 [02:30:25] Art Bell:  
-Hold it.
+Hold it. Hold it.
 
 [02:30:26] Caller 19 (David):  
 The Constitution.
@@ -2099,17 +2117,20 @@ Hold it. Hold it. This is Art.
 [02:30:29] Art Bell:  
 This is Art.
 
+[02:30:29] Caller 19 (David):  
+Yes, Art.
+
 [02:30:29] Art Bell:  
 All right. The two of you hold on during the break. All right. Can you both hold?
 
-[02:30:35] Caller 18 (Charlie Liberal):  
+[02:30:35] Caller 19 (David):  
 Sure.
 
-[02:30:35] Caller 19 (David):  
-Yes. Yeah.
+[02:30:35] Caller 18 (Charlie Liberal):  
+Yes.
 
 [02:30:35] Art Bell:  
-All right. Good.
+Yeah, all right. Good.
 
 [02:32:01] Art Bell:  
 Can I pick the times for my apocalyptic bumper music, or what? All right, coming up, a resumption of the debate. We're talking about what's going on in Montana and elsewhere. Back to it, you two are back on the air. It's all yours. Go ahead.
@@ -2121,13 +2142,37 @@ Well, I was simply saying that as a federal employee, I believe that I'm persona
 Did you swear an oath to that, or did you swear an oath to support the Constitution?
 
 [02:32:58] Caller 18 (Charlie Liberal):  
-I swore an oath to both.
+I swore an oath to both. And both go-
 
 [02:33:00] Caller 19 (David):  
-You swore an oath to support the Constitution of the United States. That's correct. Tell me where in the Constitution does it allow Congress, the President, or anybody else, to send federal police into Montana? Where in the Constitution does it allow them to do that?
+You swore an oath to support the Constitution of the United States.
+
+[02:33:03] Caller 18 (Charlie Liberal):  
+That's correct.
+
+[02:33:04] Caller 19 (David):  
+Now tell me where in the Constitution does it allow Congress, the President, or anybody else, to send federal police into Montana? Where in the Constitution does it allow them to do that?
 
 [02:33:19] Caller 18 (Charlie Liberal):  
-First of all, when there is this, when there is insurrection in any state in this union, oh, it's an insurrection. Let me give you an example. I will give you a clear example. Do you remember in 1954 Eisenhower was president of the United States?
+First of all, when there is this, when there is insurrection in any state in this union-
+
+[02:33:24] Caller 19 (David):  
+Oh, it's an insurrection now?
+
+[02:33:24] Caller 18 (Charlie Liberal):  
+The federal-
+
+[02:33:25] Caller 19 (David):  
+Who have they shot at?
+
+[02:33:25] Caller 18 (Charlie Liberal):  
+Let me give you an example.
+
+[02:33:26] Caller 19 (David):  
+Who have they shot at?
+
+[02:33:27] Caller 18 (Charlie Liberal):  
+I will give you a clear example. Do you remember in 1954 Eisenhower was president of the United States?
 
 [02:33:34] Caller 19 (David):  
 We're not talking about Eisenhower.

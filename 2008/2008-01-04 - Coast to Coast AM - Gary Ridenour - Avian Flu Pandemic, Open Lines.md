@@ -725,10 +725,10 @@ No, that's a plan for dealing with it. I'm saying there are people who think tha
 I sincerely hope that whoever's saying that that they absolutely are correct on this. Unfortunately, the fact of the matter is that with all the research, all of the work being done, this is not a hoax. This is the real deal.
 
 [00:59:08] Art Bell:  
-All right, doctor, hold tight. We'll be right back from the High Desert. I'm Art Bell. This is Coast to Coast AM. Okay, let's clear something up right away. I'm told I may be mispronouncing the doctor's name, Doctor Gary C. Ridenour. Ridenour,
+All right, doctor, hold tight. We'll be right back from the High Desert. I'm Art Bell. This is Coast to Coast AM. Okay, let's clear something up right away. I'm told I may be mispronouncing the doctor's name, Doctor Gary C. Ridenour?
 
-[00:59:27] Gary C. Ridenour:  
-Yeah, that's it.
+[00:59:26] Gary C. Ridenour:  
+Ridenour, yeah, that's it.
 
 [00:59:28] Art Bell:  
 Ridenour.
@@ -740,10 +740,10 @@ I'm easy though.
 No, let me try it again. Ridenour, is that correct?
 
 [00:59:32] Gary C. Ridenour:  
-Yep, that's it. Okay, Ridenour,
+That's it. Yep, that's it.
 
-[00:59:34] Art Bell:  
-Very good. Doctor, stand by. Back to the bird flu pandemic that's coming in a moment. Doctor Ridenour, we hear about millions of poultry being slaughtered in different parts of the world. I think they just slaughtered many, many in Europe. Is that correct?
+[00:59:33] Art Bell:  
+Okay, Ridenour. Very good. Doctor, stand by. Back to the bird flu pandemic that's coming in a moment. Doctor Ridenour, we hear about millions of poultry being slaughtered in different parts of the world. I think they just slaughtered many, many in Europe. Is that correct?
 
 [00:59:52] Gary C. Ridenour:  
 Yes, it is. In fact, in Europe last year, or actually this year, they killed so much poultry that the grocery stores reported that they had about a 20% drop in income last year because of loss of revenue because there was no poultry to sell.
