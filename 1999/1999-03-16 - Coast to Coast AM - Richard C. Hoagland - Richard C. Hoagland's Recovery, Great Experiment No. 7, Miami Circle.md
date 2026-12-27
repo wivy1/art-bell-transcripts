@@ -293,7 +293,13 @@ They cut you loose about when?
 I escaped at about 2:00.
 
 [00:10:54] Art Bell:  
-2:00 in the afternoon. All right. And I want my audience to understand, Art Bell did not drag Richard Hoagland on the air tonight. You called me earlier today, and you said you would-
+2:00 in the afternoon. All right.
+
+[00:10:56] Richard C. Hoagland:  
+And-
+
+[00:10:57] Art Bell:  
+And I want my audience to understand, Art Bell did not drag Richard Hoagland on the air tonight. You called me earlier today, and you said you would-
 
 [00:11:04] Richard C. Hoagland:  
 I called you because I really feel that somewhere in this kind of delirium of, you know, IVs and drips and incisions and catheters and this progression of things you go through, I heard rumors that you had started doing a series of shows on my situation.
@@ -428,7 +434,13 @@ And that's all she would say, and that you were in very- that you were in critic
 So this was like last Monday night.
 
 [00:18:23] Art Bell:  
-Yeah, that's right. That's right. And you know, I read a portion of a letter on the air from a renowned, well-known scientist that you and I both personally know, who had warned you. First of all, said that to proceed- Now let's back up. I guess you came to Miami in the first place not for the Miami Circle.
+Yeah, that's right. That's right. And you know, I read a portion of a letter on the air from a renowned, well-known scientist that you and I both personally know,
+
+[00:18:37] Richard C. Hoagland:  
+Mm-hmm.
+
+[00:18:38] Art Bell:  
+Who had warned you. First of all, said that to proceed- Now let's back up. I guess you came to Miami in the first place not for the Miami Circle.
 
 [00:18:52] Richard C. Hoagland:  
 No.

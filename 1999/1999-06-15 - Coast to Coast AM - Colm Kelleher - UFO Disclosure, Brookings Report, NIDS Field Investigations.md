@@ -143,7 +143,7 @@ Okay, yes, the link is there.
 Is it? Good. Okay.
 
 [00:07:45] Art Bell:  
-Yes.
+Okay, yes.
 
 [00:07:46] Colm Kelleher:  
 Well, the original 13 questions were put up on our website several months ago, and then from those 13 questions, six questions were sent to the Roper Organization.
@@ -272,7 +272,7 @@ That's- yeah. Things would be smoother that way. Yeah.
 You'll have to excuse me every now and then. It's very serious stuff, but I can't resist. It says that, and this one really, really tossed me. It says that 80%. Now, in polls, even in politics, rarely do you get any result that 80% of the American people agree on. 80% of influential Americans, and I need to ask you about that, think the U.S. government would classify or suppress evidence of extraterrestrial life. Now, did Roper consider all of those surveyed to be influential Americans, or how? Why did you use this line?
 
 [00:17:42] Colm Kelleher:  
-Well, Roper, for the last 30 or 40 years, have been doing, as you know, a lot of polling, and they've constructed a description of the political, social activist, which comes from a lot of their questions on how involved these people are in political organizations? Have they held political office? Have they written letters to the editors of newspapers? So they define a subset of the American population as influentials or political social activists. And we were very, very surprised by this. The percentage overall, the percentage of Americans who thought that the U.S. government would classify or suppress information was in the low seventies. I believe it was 72%. But the influentials were actually higher. So these are the trendsetters, the people who determine trends, and that really surprised us that it was higher than the normal, you know, the rest of the population.
+Well, Roper, for the last 30 or 40 years, have been doing, as you know, a lot of polling, and they've constructed a description of the political, social activist, which comes from a lot of their questions on how involved these people are in political organizations? Have they held political office? Have they written letters to the editors of newspapers? So they define a subset of the American population as influentials or political social activists. And we were very, very surprised by this. The percentage overall, the percentage of Americans who thought that the U.S. government would classify or suppress information was in the low seventies. I believe it was 72%. But the influentials were actually higher. So these are the trendsetters, the people who determine trends, and that really surprised us that it was higher than the normal, you know, the rest of the American population.
 
 [00:18:46] Art Bell:  
 Well, again, let me do what I probably shouldn't do and turn the question on you. You are an influential American. You have a doctorate. You're immersed in studies of this very thing, and so you're the perfect person to ask. Really, have you considered yourself, Doctor, whether our government, in your opinion, would suppress evidence if they had it of extraterrestrial life?
@@ -533,7 +533,7 @@ Yeah, we think that's a fair assumption, and a lot of people appear to think tha
 And may be the reason that we have not yet had absolute contact. Would you agree with that? In other words,
 
 [00:42:30] Colm Kelleher:  
-I personally don't think that's an unreasonable assumption. I, if I put myself in ET's shoes, so to speak, looking at this planet, there's 35 or somewhere between 35 and 40 conflicts, armed conflicts that are going on right now, which are very easily easy to monitor.
+I personally don't think that's an unreasonable assumption. I, if I put myself in ET's shoes, so to speak, looking at this planet, there's 35 or somewhere between 35 and 40 conflicts, armed conflicts that are going on right now, which are very easy to monitor.
 
 [00:42:50] Art Bell:  
 That's right.
@@ -891,10 +891,16 @@ I need to look that up again. But we actually designed some eyepieces based on t
 Oh, that's fascinating. In other words, so you could put something on and virtually simulate or see things as, say, a cow would.
 
 [01:28:17] Colm Kelleher:  
-That's a rough approximation of what we were trying to do. Yeah, we were trying to enhance the part of the spectrum that the rods and cone ratio that the cows' eyes had, and limit the part of the spectrum that we normally see.
+That's a rough approximation of what we were trying to do. Yeah, we were trying to enhance the part of the spectrum that the rods and cone ratio that the cows' eyes had,
+
+[01:28:28] Art Bell:  
+Hmm!
+
+[01:28:28] Colm Kelleher:  
+And limit the part of the spectrum that we normally see, and-
 
 [01:28:35] Art Bell:  
-And since my favorite are cats, I have cats, and they always appear to be chasing things that seemingly, to human beings, are not there.
+Since my favorite are cats, I have cats, and they always appear to be chasing things that seemingly, to human beings, are not there.
 
 [01:28:43] Colm Kelleher:  
 Right.
@@ -921,7 +927,7 @@ I'm not sure if they're triangular. We had a case actually in the same region wh
 Oh.
 
 [01:30:48] Colm Kelleher:  
-So we view them as pretty credible. But they, we interviewed several of the different occupants in different cars. But basically, to cut a long story short, what they saw was something very, very huge in the distance as they entered this canyon that looked like a gigantic, well-lit oil platform or natural gas platform. As they drove into the canyon, they discovered that something huge was directly over them. Something had moved from quite a distance away to be moving directly over them. Two of the cars pulled over to the side of the road and got out. And the description was of a craft that it covered the entire canyon, and the canyon, wall to wall, which we've measured pretty accurately. We've videotaped it. We've been to the spot several times, is about a mile long, and so the craft was at least a mile long. They describe it as being oval in shape, but the interesting thing was when they got out of the car, it was absolute silence. There was no sound as it moved over. It was approximately 200 feet above them, so you could picture this mile-long craft moving 200 feet above these eyewitnesses, they could pick out obviously because it was a moonlit night. They could pick out the details of the underneath of the craft. It was a series of interwoven metal, metallic-looking plates and some lights that were rotating. But the remarkable thing was that they didn't feel any displacement of air as this thing moved through the air, and it was not too much above the canyon walls. The walls of the canyon. It eventually disappeared over the wall of the canyon, and they lost sight of it until they saw it several miles down. It had moved almost instantly. Several miles down, that they saw the lights on the side of a- It never made a sound.
+So we view them as pretty credible. But they, we interviewed several of the different occupants in different cars. But basically, to cut a long story short, what they saw was something very, very huge in the distance as they entered this canyon that looked like a gigantic, well-lit oil platform or natural gas platform. As they drove into the canyon, they discovered that something huge was directly over them. Something had moved from quite a distance away to be moving directly over them. Two of the cars pulled over to the side of the road and got out. And the description was of a craft that it covered the entire canyon, and the canyon, wall to wall, which we've measured pretty accurately. We've videotaped it. We've been to the spot several times, is about a mile long, and so the craft was at least a mile long. They describe it as being oval in shape, but the interesting thing was when they got out of the car, it was absolute silence. There was no sound as it moved over. It was approximately 200 feet above them, so you could picture this mile-long craft moving silently about 200 feet above these eyewitnesses. They could pick out obviously because it was a moonlit night. They could pick out the details of the underneath of the craft. It was a series of interwoven metal, metallic-looking plates and some lights that were rotating. But the remarkable thing was that they didn't feel any displacement of air as this thing moved through the air, and it was not too much above the canyon walls. The walls of the canyon. It eventually disappeared over the wall of the canyon, and they lost sight of it until they saw it several miles down. It had moved almost instantly. Several miles down, that they saw the lights on the side of a- It never made a sound.
 
 [01:33:11] Art Bell:  
 Now, doctor, you know, as a scientist, as a very objective person, which you obviously are, thrust into all of this investigation that's been going on, really without the public's knowledge for a long time, and knowing what you know, and having witnessed what you have witnessed, and/or heard from reliable witnesses, what has this done to you in terms of your normal scientific skeptical mind?
