@@ -1505,7 +1505,25 @@ The other thing I found was reversals that appeared to be half and half, using h
 That may make it difficult then. It may make it tough for us.
 
 [01:24:28] David John Oates:  
-I'm prefacing my presentation of Zahi Hawass with that. But nonetheless, there's some interesting information here. All right. Let us begin. The first reversal I will play actually talks about you being sick, and you'll notice you start off as saying, "Well, I'm okay," but no, I'm not. Your voice, you were changed halfway through. Yep. I am fine. Well, if you don't count, no, I'm not fine. I'm sick. I'm very sorry to hear that. Listen. And he says backwards this dilemma, the dilemma. I'm fine. No, I'm not fine. Listen, man. Listen, man. Listen, man. Okay.
+I'm prefacing my presentation of Zahi Hawass with that. But nonetheless, there's some interesting information here. All right. Let us begin. The first reversal I will play actually talks about you being sick, and you'll notice you start off as saying, "Well, I'm okay," but no, I'm not. Your voice, you were changed halfway through.
+
+[01:24:53] Art Bell:  
+Yep.
+
+[01:24:53] Art Bell (recording):  
+I am fine. Well, if you don't count, no, I'm not fine. I'm sick.
+
+[01:24:58] Zahi Hawass (recording):  
+I'm very sorry to hear that. Listen.
+
+[01:25:00] David John Oates:  
+And he says backwards this dilemma, the dilemma. "I'm fine. No, I'm not fine."
+
+[01:25:06] Zahi Hawass (recording):  
+Listen, man. Listen, man. Listen, man.
+
+[01:25:10] David John Oates:  
+Okay?
 
 [01:25:11] Art Bell:  
 Yes.
@@ -1517,16 +1535,25 @@ Yeah. So he's hearing that and commenting on that. Okay. Now he's talking about.
 Of course, you know, I am a person really who have an open mind. I always try to investigate anything.
 
 [01:25:34] David John Oates:  
-And backwards he says, "Bigots seem to doubt." Bigots seem to doubt.
+And backwards he says, "Bigots seem to doubt."
 
 [01:25:41] Art Bell:  
-Yeah, I heard that.
+Bigots-
+
+[01:25:43] David John Oates:  
+Right?
+
+[01:25:43] Art Bell:  
+Bigots seem to doubt. Yeah, I heard that.
 
 [01:25:46] David John Oates:  
-Yeah, he uses the word bigot as three or four times. He seems to both referring to himself and other people. He seems to have an issue with that. He has an open mind, but other people who are not as open minded have doubts. And now in this section here, and you'll notice you can hear his accent backwards as well as forwards. Some of these reversals with his accent backwards are really quite stunning. In this next, okay, let's just run the next track.
+Yeah, he uses the word bigot three or four times. He seems to both referring to himself and other people. He seems to have an issue with that. He has an open mind, but other people who are not as open minded have doubts. And now in this section here, and you'll notice you can hear his accent backwards as well as forwards. Some of these reversals with his accent backwards are really quite stunning. In this next, okay, let's just run the next track.
 
 [01:26:18] Zahi Hawass (recording):  
-You know, the only objection that you know, maybe this fight that happened for the last two years that I never really respond at all. It's because I thought that try to respond, maybe it's wasting of a time. I don't know what fight he's talking about. Maybe you know that one.
+You know, the only objection that you know, maybe this fight that happened for the last two years that I never really respond at all. It's because I thought that try to respond, maybe it's wasting of a time.
+
+[01:26:34] David John Oates:  
+I don't know what fight he's talking about. Maybe you know that one.
 
 [01:26:38] Art Bell:  
 No.

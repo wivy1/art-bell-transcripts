@@ -2503,7 +2503,7 @@ That's right.
 The Empire State Building's been there for like 60 years or whatever. And today I heard that they put metal detectors in the Empire State Building.
 
 [02:27:56] Art Bell:  
-Any figures?
+It figures.
 
 [02:27:57] Mel Waters:  
 Now, for 60 years, people believed that the Empire State Building was a safe place to be. That was belief. And in one day, people no longer believe. So beliefs change.
