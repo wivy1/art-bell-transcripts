@@ -546,7 +546,13 @@ Hi, this is Quentin in San Diego.
 Yes, sir.
 
 [00:59:18] Caller 8 (Quentin):  
-Yeah, I guess I could continue where the last file left off. I think that this is a test of the hatred within everybody to you know to test our own seniority over our emotions and. That's right. I mean, the people who are who perpetrated this atrocity, that's how much they hate themselves already, and they're just wanting somebody else to take the blame for it. And I think I like your term, the quickening, because I think this is all part of the quickening. With you know, as the vibration on the planet increases,
+Yeah, I guess I could continue where the last fella left off. I think that this is a test of the hatred within everybody to you know to test our own seniority over our emotions and-
+
+[00:59:30] Art Bell:  
+That's right.
+
+[00:59:31] Caller 8 (Quentin):  
+I mean, the people who are- who perpetrated this atrocity, that's how much they hate themselves already, and they're just wanting somebody else to take the blame for it. And I think I like your term, the quickening, because I think this is all part of the quickening. With you know, as the vibration on the planet increases,
 
 [00:59:52] Art Bell:  
 It surely is.

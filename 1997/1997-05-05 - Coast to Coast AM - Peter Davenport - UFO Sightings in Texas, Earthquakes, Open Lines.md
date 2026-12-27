@@ -1330,22 +1330,28 @@ Yeah, I. You know, at 8:46 p.m. California time, I seen like something that came
 Well, you are one of Gazillions who saw it. Apparently, it was over the Las Vegas area, is what we're getting, and was seen to the west in California. So it had to be a pretty, pretty doggone good altitude, I would say, to be seen that far away. So you're not the only one.
 
 [01:17:59] Caller 26 (Ron):  
-Well, and it fell to the ground. It was is like a. I beg your pardon. It was like something. It was like a bright star that actually like floated to the ground. I live at approximately 4,000 elevation.
+Well, and it fell to the ground. It was- is like a-
+
+[01:18:03] Art Bell:  
+I beg your pardon?
+
+[01:18:04] Caller 26 (Ron):  
+It was like something. It was like a bright star that actually like floated to the ground. I live at approximately 4,000 elevation.
 
 [01:18:12] Art Bell:  
-Yes. And
+Yes.
 
 [01:18:13] Caller 26 (Ron):  
-The mountains are surrounding me, so that's why I got the satellite. But fell
+And the mountains are surrounding me, so that's why I got the satellite. But-
 
 [01:18:18] Art Bell:  
-To the ground. About where?
+Fell to the ground about where?
 
 [01:18:20] Caller 26 (Ron):  
-It was an easterly direction. I'd say maybe approximately four thousand in the direction of Barstow area. Barstow.
+It was an easterly direction. I'd say maybe approximately four thousand in the direction of Barstow area.
 
-[01:18:33] Art Bell:  
-All right.
+[01:18:32] Art Bell:  
+Barstow. All right.
 
 [01:18:33] Caller 26 (Ron):  
 I would guess.

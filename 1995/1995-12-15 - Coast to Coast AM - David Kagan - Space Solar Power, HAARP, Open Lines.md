@@ -2192,10 +2192,16 @@ Well, we're there. We're going.
 No, I know that they're held up because of the weather in Germany.
 
 [02:38:10] Art Bell:  
-Yeah, so it's too late. I mean, we're going. It's a. No, I
+Yeah, so it's too late. I mean, we're going. It's a done deal.
 
 [02:38:12] Caller 15 (Mike):  
-Understand that in a way we do need to be there, but in a way we really don't. I mean, that really has no concern of the United States. I mean, the United States, they go a lot into places they don't belong. In a way, it's good to be there because they got trying. You know, this world should be all democratic. What? Shouldn't be? I mean, they eliminated communism.
+No, I understand that. In a way we do need to be there, but in a way we really don't. I mean, that really has no concern of the United States. I mean, the United States, they go a lot into places they don't belong. In a way, it's good to be there because they got trying. You know, this world should be all democratic.
+
+[02:38:29] Art Bell:  
+What?
+
+[02:38:29] Caller 15 (Mike):  
+It shouldn't be. I mean, they eliminated communism in-
 
 [02:38:33] Art Bell:  
 No, no, they haven't.
@@ -2204,22 +2210,28 @@ No, no, they haven't.
 Oh, in Soviet Union, so much.
 
 [02:38:36] Art Bell:  
-Oh yeah. Now they've
+Oh yeah. I mean-
 
 [02:38:36] Caller 15 (Mike):  
-Got communism in China.
+Now they've got communism in China. I understand that.
 
 [02:38:38] Art Bell:  
 Oh, they certainly do. I was there. I saw it. I know. It's definitely communist. Still Cuba. Still North Korea.
 
 [02:38:45] Caller 15 (Mike):  
-Well, that'll be until
+Well, that'll be till Fidel dies.
 
 [02:38:46] Art Bell:  
-Fidel dies. I mean, there's still communism.
+Vietnam. I mean, there's still communism.
 
 [02:38:49] Caller 15 (Mike):  
-You know, I understand that. But I really don't feel that we should have our troops over there. I mean, I was in the army for a long time. I was a staff sergeant, and I saw a lot. I mean, I did a lot of tours all over. I've been to a lot of different countries. I was in the Ranger Battalion for two years and about seven days. That was enough for me. But I really don't feel we need to be there.
+You know, I understand that.
+
+[02:38:51] Art Bell:  
+Mm-hmm.
+
+[02:38:52] Caller 15 (Mike):  
+But I really don't feel that we should have our troops over there. I mean, I was in the army for a long time. I was a staff sergeant, and I saw a lot. I mean, I did a lot of tours all over. I've been to a lot of different countries. I was in the Ranger Battalion for two years and about seven days. That was enough for me. But I really don't feel we need to be there.
 
 [02:39:18] Art Bell:  
 All right, sir. I've got that. Thank you very much for the call. I don't either. But it is now past that stage, and matter of fact, our forces are bottlenecking now in Germany, Hungary, just waiting for the weather to clear. If it doesn't, then they're really going to go through hell, and hell means landing in Sarajevo, and then trying to make it to Tuzla and that area by ground, about 1,000 miles through snow, and slush, and freezing cold, and bad, bad idea. I vote for waiting for the weather to clear. I mean, the peace, after all, if it is a real peace, should hold, shouldn't it? East of the Rockies, you are on the air, huh? West of the Rockies, you're on the air.

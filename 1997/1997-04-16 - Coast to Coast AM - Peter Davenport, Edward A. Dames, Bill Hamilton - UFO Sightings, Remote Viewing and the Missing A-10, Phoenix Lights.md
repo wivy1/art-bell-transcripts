@@ -2269,16 +2269,22 @@ And if the outer one's open, the inner one is never open. You can't open the inn
 So when you hear them going into a higher security status, very publicly, by the way, what do you conclude?
 
 [02:36:19] Caller 28 (Carol):  
-I don't know what to conclude from the higher status in terms of shutting down NORAD. I would see it as being cautious of an internal threat, such as someone being able to breach security. Certainly, any large assault on NORAD would be fairly futile because I. One would
+I don't know what to conclude from the higher status in terms of shutting down NORAD. I would see it as being cautious of an internal threat, such as someone being able to breach security. Certainly, any large assault on NORAD would be fairly futile because I-
 
 [02:36:41] Art Bell:  
-Think so.
+One would think so.
 
 [02:36:42] Caller 28 (Carol):  
-Because of, I mean, it's a mile into the mountain. It's reinforced with a mesh of steel webbing, plating, and the buildings in there. There's no glass. Nothing. There's no glass in NORAD. The buildings actually sit on huge. They're springs. They're literally springs. And I was 10 years old, but those springs looked about as tall as I was at the time, three-ton springs. So any assault on NORAD is not going to hurt that. Maybe a truck bomb pulling up to the front of NORAD might be able to dislodge rock around and rock around the entrance and wreak havoc in you know traffic in and out of the. Well,
+Because of, I mean, it's a mile into the mountain. It's reinforced with a mesh of steel webbing, plating, and the buildings in there. There's no glass. Nothing. There's no glass in NORAD. The buildings actually sit on huge. They're springs. They're literally springs. And I was 10 years old, but those springs looked about as tall as I was at the time, three-ton springs. So any assault on NORAD is not going to hurt that. Maybe a truck bomb pulling up to the front of NORAD might be able to dislodge rock around and rock around the entrance and wreak havoc in, you know, traffic in and out of the-
 
-[02:37:27] Art Bell:  
-I suppose in a sense, even an attack, futile though it might be in terms of actually causing damage, would be symbolically important.
+[02:37:28] Art Bell:  
+Well, I suppose in a sense, even an attack, futile though it might be in terms of actually causing damage,
+
+[02:37:36] Caller 28 (Carol):  
+Mm-hmm.
+
+[02:37:37] Art Bell:  
+Would be symbolically important.
 
 [02:37:41] Caller 28 (Carol):  
 Very true.

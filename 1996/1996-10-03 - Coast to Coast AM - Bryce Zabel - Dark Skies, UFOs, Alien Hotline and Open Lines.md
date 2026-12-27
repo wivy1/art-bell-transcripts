@@ -911,10 +911,19 @@ That's true. Although I have been influenced by meteorological events, obviously
 All right, Jim. Thanks.
 
 [01:05:58] Caller 6 (Jim):  
-All right, I have a question. Oh, all right. How many? Oh, Bryce has quite a bit of experience in this type of thing, including experience on the. He was one of the originators of the very successful Lois and Clark Superman series. That's true. Really,
+Bryce, I- or Art, I have a question.
 
-[01:06:13] Art Bell:  
-It is. Why didn't you tell us that?
+[01:06:00] Art Bell:  
+Oh, all right.
+
+[01:06:01] Caller 6 (Jim):  
+How many- oh, Bryce has quite a bit of experience in this type of thing, including experience on the. He was one of the originators of the very successful Lois and Clark Superman series.
+
+[01:06:12] Bryce Zabel:  
+That's true.
+
+[01:06:12] Art Bell:  
+Really? It is? Why didn't you tell us that?
 
 [01:06:15] Bryce Zabel:  
 I guess we just hadn't gotten around to it. I don't claim to have invented Superman, or even I didn't write the pilot for Lois and Clark. Deborah Joy LeVine did, but I came aboard as one of the first people when the show was in the first season. I was there before they even shot the pilot, and I it was a terrific fun because I got a chance to do such things as reinvent the Superman coming to Earth storyline. I got to come up with my own take on what kryptonite was and how it worked and in fact it's kind of interesting the I tied the entire Superman mythology in with UFOs. I made his crash in Smallville a UFO event that was being tracked by the ultra mysterious Bureau Thirty Nine, which was kind of my knockoff for Majestic Twelve.

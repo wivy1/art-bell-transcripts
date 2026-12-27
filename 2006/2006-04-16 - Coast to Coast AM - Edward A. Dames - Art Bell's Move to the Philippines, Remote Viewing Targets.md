@@ -1724,19 +1724,49 @@ And the last thing we really need right now is another hurricane.
 So I mean, you know, I appreciate you, you know, letting me get through. And it's my first time calling. I really enjoy your show, but it's something that's really important.
 
 [01:56:20] Art Bell:  
-I understand. I appreciate your call, sir, from New Orleans. And yeah, I had.
+I understand. I appreciate your call, sir, from New Orleans. And yeah, Ed-
 
 [01:56:26] Edward A. Dames:  
-That's not going to happen. It's well.
+That's not going to happen.
 
-[01:56:29] Art Bell:  
-How do you know?
+[01:56:28] Art Bell:  
+It's- well, how do you know?
 
 [01:56:31] Edward A. Dames:  
-Because once, once the FAA came to me and their security chief and asked me for help in determining where Abu Nidal would strike next, what kind of device he would make to put on an aircraft, and what they should look for in those kinds of things. Yes. But the problem with working directly for a responsible government agency, responsible to the citizens of the United States, is it. The directors would be fired if they work for me because we're still mixed up with a lot of. They're
+Because once, once the FAA came to me and their security chief and asked me
+
+[01:56:37] Art Bell:  
+Oh?
+
+[01:56:37] Edward A. Dames:  
+For help in determining where Abu Nidal would strike next, what kind of device
+
+[01:56:44] Art Bell:  
+Yes.
+
+[01:56:44] Edward A. Dames:  
+He would make to put on an aircraft, and what they should look for in those kinds of things.
+
+[01:56:47] Art Bell:  
+Yes.
+
+[01:56:48] Edward A. Dames:  
+But the problem with working directly for a responsible government agency, responsible to the citizens of the United States, is it. The directors would be fired if they work for me because we're still mixed up with a lot of the parano-
 
 [01:57:02] Art Bell:  
-Not ready. They're not ready for you anyway. Until you hit a few of the ones you've talked about tonight.
+They're not ready. They're not ready for you anyway.
+
+[01:57:03] Edward A. Dames:  
+Nega-
+
+[01:57:04] Art Bell:  
+Until you hit a few of the ones
+
+[01:57:05] Edward A. Dames:  
+That's right.
+
+[01:57:05] Art Bell:  
+You've talked about tonight.
 
 [01:57:07] Edward A. Dames:  
 Absolutely. Even then, we won't be used directly.
@@ -1745,13 +1775,25 @@ Absolutely. Even then, we won't be used directly.
 Oh, I don't know. If you began hitting them one after another, the big ones, calling a hurricane landfalls that kind of thing, two or three days out, you'd get their attention real quick.
 
 [01:57:21] Edward A. Dames:  
-Yeah, we've already we.
+Yeah, we've already- we- the CIA-
 
 [01:57:22] Art Bell:  
-And if you didn't, you'd get everybody else's. Right. All right, east of the Rockies, you're on the air with Major Ed Dames.
+And if you didn't, you'd get everybody else's.
+
+[01:57:24] Edward A. Dames:  
+Right.
+
+[01:57:25] Art Bell:  
+All right, east of the Rockies, you're on the air with Major Ed Dames.
 
 [01:57:28] Caller 17:  
-Yeah. Good morning, Ed. Good morning, Art. Hi. My question is: the last time that Ed was on the show, he had talked about a paradox, and I don't remember exactly how it went, but it had something to do with he couldn't tell you where you were going to dinner the next night, because if he had told you, then that would not come true. Now, you also on that show had talked about he had a terrorist attack that was coming up, and he couldn't tell you anything about it. Now, my question is, if you have that paradox, and you tell us where the terrorist attack is, can't you prevent the terrorist attack from occurring?
+Yeah. Good morning, Ed. Good morning, Art.
+
+[01:57:30] Art Bell:  
+Hi.
+
+[01:57:31] Caller 17:  
+My question is: the last time that Ed was on the show, he had talked about a paradox, and I don't remember exactly how it went, but it had something to do with he couldn't tell you where you were going to dinner the next night, because if he had told you, then that would not come true. Now, you also on that show had talked about he had a terrorist attack that was coming up, and he couldn't tell you anything about it. Now, my question is, if you have that paradox, and you tell us where the terrorist attack is, can't you prevent the terrorist attack from occurring?
 
 [01:58:02] Art Bell:  
 Good question, Ed.

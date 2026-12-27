@@ -2089,25 +2089,40 @@ It's great.
 Well,
 
 [02:10:08] Hank Wesselman:  
-On this particular day, I was very tired, and it was late in the day. And I remember looking across this sort of willow flat, if I could call it that. In fact, that's what the name of this place is, Willow Flat. And I remember thinking to myself, Where did the prehistoric people? Where did the Native Americans live? And of course, my inner archaeologist clicks on. I start scanning the valley, and I saw it. I saw this wonderful mound that was close to the stream, perfect place for camp, you know. And as I'm,
+On this particular day, I was very tired, and it was late in the day. And I remember looking across this sort of willow flat, if I could call it that. In fact, that's what the name of this place is, Willow Flat. And I remember thinking to myself, Where did the prehistoric people? Where did the Native Americans live? And of course, my inner archaeologist clicks on. I start scanning the valley, and I saw it. I saw this wonderful mound that was close to the stream.
 
-[02:10:35] Art Bell:  
-first-time callers, area code 775-727-1222,
+[02:10:32] Art Bell:  
+Huh.
+
+[02:10:32] Hank Wesselman:  
+Perfect place for camp, you know. And as I'm-
+
+[02:10:35] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
 
 [02:10:41] Hank Wesselman:  
-Have my eyes kind of like Brigadoon appearing out of the mist. I can see the lodges. I can see the Indians. I can see the children playing in the. Let's
+Have my eyes kind of like Brigadoon appearing out of the mist. I can see the lodges. I can see the Indians. I can see the children playing in the stream.
 
 [02:10:48] Art Bell:  
-Let's go back and rephrase that. I just zap that out for the ultra sensitive out there, you know. So, the whole damn thing.
+Let's, let's go back and rephrase that. I just zapped that out for the ultra sensitive out there, you know. So, the whole damn thing.
 
 [02:10:58] Hank Wesselman:  
 Right.
 
+[02:10:59] Art Bell:  
+Uh...
+
 [02:11:00] Hank Wesselman:  
-Well, I'm getting worked up here.
+Well, I'm getting worked up here, yeah.
 
 [02:11:01] Art Bell:  
-I understand. Very enthusiastic. Just rephrase it so everybody hears it properly. Just say damn.
+I understand.
+
+[02:11:02] Hank Wesselman:  
+Very enthusiastic.
+
+[02:11:02] Art Bell:  
+So just rephrase it so everybody hears it properly. Just say damn.
 
 [02:11:05] Hank Wesselman:  
 The whole camp just sort of appeared in front of my eyes, and I blink. I can see it absolutely clearly. The smoke rising from the fireplaces. The women working on hides staked out on the ground, the men sitting and doing chores, making bowstrings and so forth, and suddenly it's gone. Now that's a non-local experience.
