@@ -791,7 +791,7 @@ Oh no, absolutely not. They love. In fact, they always want us to set them loose
 Oh wait a minute. Let's do these very carefully. A bearded dragon.
 
 [00:55:53] Steve Grohman:  
-Right, a bearded dragon. Which, if you take a look at a bearded dragon, and by the way, we have a number of videotapes that we have eleven videotapes through different series and different issues and whatnot.
+Right, a bearded dragon. Which, if you take a look at a bearded dragon, and by the way, we have a number of videotapes that we have 11 videotapes through different series and different issues and whatnot.
 
 [00:56:05] Art Bell:  
 Do you have a website up with these photographs?

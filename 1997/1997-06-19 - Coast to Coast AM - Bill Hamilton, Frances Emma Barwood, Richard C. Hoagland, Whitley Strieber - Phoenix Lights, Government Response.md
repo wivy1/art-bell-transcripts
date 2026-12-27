@@ -1388,7 +1388,7 @@ And we're being given a lot of warnings. A lot of canaries are falling over dead
 Good morning, everybody. We're about to go to phones here in a moment. If you have a question for Whitley Strieber, I think he's ready. We'll try and answer just about anything that we can. There is so much to discuss, so much to talk about. Anyway, he's a man who's dealt with these sorts of issues all his adult life, and so he's the right guy to ask.
 
 [02:35:26] Art Bell:  
-Back now to Whitley Strieber in San Antonio. Yes, indeed, an area where there's been some rough, rough, rough weather that we have reported on. Whitley, just one thing before we go to the phones: your new book, which will contain a hundred representative letters.
+Back now to Whitley Strieber in San Antonio. Yes, indeed, an area where there's been some rough, rough, rough weather that we have reported on. Whitley, just one thing before we go to the phones: your new book, which will contain 100 representative letters.
 
 [02:35:45] Whitley Strieber:  
 Yes.

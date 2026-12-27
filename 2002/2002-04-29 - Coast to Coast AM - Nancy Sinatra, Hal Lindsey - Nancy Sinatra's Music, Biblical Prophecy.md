@@ -263,7 +263,7 @@ Well, actually, in my case, it was my friend who actually I didn't know him at t
 And how long did you sit around and think about that before you called?
 
 [00:18:32] Nancy Sinatra:  
-I sat around a little bit about it because it was a little bit crazy. He said he'd have everybody there at Rhino wearing white go-go boots. You know, he scared me, so I didn't know what to think, but he's a good friend of mine now. This is eight years later. His name is Hal Lifson, and Hal actually helped bring this California album about. Plus, he got all of my old albums released on CD, which had never happened before. But I have enough material, or you wouldn't believe it. I have enough songs for another eight or ten CDs that people don't even know about these songs. They're you know.
+I sat around a little bit about it because it was a little bit crazy. He said he'd have everybody there at Rhino wearing white go-go boots. You know, he scared me, so I didn't know what to think, but he's a good friend of mine now. This is eight years later. His name is Hal Lifson, and Hal actually helped bring this California album about. Plus, he got all of my old albums released on CD, which had never happened before. But I have enough material, or you wouldn't believe it. I have enough songs for another 8 or 10 CDs that people don't even know about these songs. They're you know.
 
 [00:19:15] Art Bell:  
 Oh my! Recorded at what?

@@ -1114,7 +1114,7 @@ And that snapshot, when unfolded, as it unfolds in real time, would be what we h
 I'm trying to assimilate that. In other words, but it would be just a snapshot, or could you take all that a person is, transfer it to a computer? Would you then have two separately unfolding consciousness tracks?
 
 [01:55:09] Bart Kosko:  
-Well, you might, and that's a real problem here. That you can get the existence of the new thing, but you wouldn't have the uniqueness because you could make 100 copies, a million copies. They could run in parallel.
+Well, you might, and that's a real problem here. That you can get the existence of the new thing, but you wouldn't have the uniqueness because you could make 100 copies, 1 million copies. They could run in parallel.
 
 [01:55:18] Art Bell:  
 Yes.

@@ -3264,13 +3264,13 @@ Okay. Now, in order to establish executive privilege on documents that are subpo
 That would certainly be my understanding. Yes.
 
 [02:33:27] Caller 58:  
-Okay. And if the president invoked executive privilege on those thousand documents, he had to have read those documents in order to have made that decision of establishing executive privilege.
+Okay. And if the president invoked executive privilege on those 1,000 documents, he had to have read those documents in order to have made that decision of establishing executive privilege.
 
 [02:33:39] Art Bell:  
 That certainly is one conclusion. Yes. Executive privilege was never intended to hide political crime.
 
 [02:33:45] Caller 58:  
-Okay, but the thing is, he declared executive privilege on those first thousand documents, and he didn't give them up until Clinger threatened to take him.
+Okay, but the thing is, he declared executive privilege on those first 1,000 documents, and he didn't give them up until Clinger threatened to take him.
 
 [02:33:54] Art Bell:  
 That's right.
@@ -3279,10 +3279,10 @@ That's right.
 To you know, to throw every the book at him.
 
 [02:33:57] Art Bell:  
-Which is what they're threatening to do over the remaining 2,000 documents. And imagine this: if they gave up those thousand documents, and that was in them, imagine what's in the next two thousand.
+Which is what they're threatening to do over the remaining 2,000 documents. And imagine this: if they gave up those 1,000 documents, and that was in them, imagine what's in the next 2,000.
 
 [02:34:08] Caller 58:  
-But my thing is, I think they have enough on him now, because the simple fact is, the thousand documents that he has given up.
+But my thing is, I think they have enough on him now, because the simple fact is, the 1,000 documents that he has given up.
 
 [02:34:16] Art Bell:  
 Yes.

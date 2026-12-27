@@ -272,16 +272,16 @@ Well, hello there, Art. How are you?
 I'm just fine.
 
 [00:33:50] Caller 3:  
-Well, I think Barnes & Noble loves me. I just we just bought seventeen of your books today.
+Well, I think Barnes & Noble loves me. I just we just bought 17 of your books today.
 
 [00:33:58] Art Bell:  
 You did what?
 
 [00:33:58] Caller 3:  
-We bought seventeen of your books today.
+We bought 17 of your books today.
 
 [00:34:01] Art Bell:  
-Why would you buy seventeen?
+Why would you buy 17?
 
 [00:34:05] Caller 3:  
 Well, I'm in the military, and sometimes we go away for quite a bit on the on carriers, and I bought 17 books for some of the guys in the squadron.

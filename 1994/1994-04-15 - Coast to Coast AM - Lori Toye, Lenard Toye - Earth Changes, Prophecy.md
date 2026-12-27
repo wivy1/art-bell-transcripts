@@ -166,7 +166,7 @@ Yeah, you know, when I first worked with this map, I thought literally this was 
 Right.
 
 [00:13:45] Lori Toye:  
-Who would not think that? So, after I got the first thousand copies of this map printed, I loaded them up in the back of my little four-door car, drove down to California, and I started selling these to bookstores all up and down the coastline. It was like I had a burn in me that I had to get out there and warn these people. And I stayed probably in that flow for about a year and a half to two years, and then I started noticing a shift happening with me, a consciousness shift, almost a transformational thing was happening with me myself, and it's like information would come to me effortlessly, what I would call synchronicities, you know how things just sort of happen.
+Who would not think that? So, after I got the first 1,000 copies of this map printed, I loaded them up in the back of my little four-door car, drove down to California, and I started selling these to bookstores all up and down the coastline. It was like I had a burn in me that I had to get out there and warn these people. And I stayed probably in that flow for about a year and a half to two years, and then I started noticing a shift happening with me, a consciousness shift, almost a transformational thing was happening with me myself, and it's like information would come to me effortlessly, what I would call synchronicities, you know how things just sort of happen.
 
 [00:14:37] Art Bell:  
 Lori, are you sure that that wasn't just a protective action of your own brain? In other words,

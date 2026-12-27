@@ -2362,7 +2362,7 @@ Oh, the cassette. This is a first. The first half of it on the audio cassette is
 Which has come face to face with a Bigfoot.
 
 [02:33:04] Robert W. Morgan:  
-That's right. If you handle it correctly, now we've had 16 people so far, and good God, we've sold over five thousand of these cassettes. But it's very difficult. It's not an easy thing. You don't just walk and stroll for five seconds.
+That's right. If you handle it correctly, now we've had 16 people so far, and good God, we've sold over 5,000 of these cassettes. But it's very difficult. It's not an easy thing. You don't just walk and stroll for five seconds.
 
 [02:33:17] Art Bell:  
 But you're saying you had 16 people that have done it.

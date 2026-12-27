@@ -2624,13 +2624,13 @@ They claimed that the original was no longer available. Now, why is that? You me
 Very odd.
 
 [02:12:42] Richard C. Hoagland:  
-So when we went to the original, that's when I found these registration marks cannot be moved, and the whole mechanism of the phototransport and embossing and all that. So it said in that little documentation that came with this huge, huge catalog of photographs, which are 400 dots per inch, you know, half-tone screening. It said that the photo, the spacecraft could be commanded to take photos in a sequence of four, eight, or sixteen images in rapid-fire sequence.
+So when we went to the original, that's when I found these registration marks cannot be moved, and the whole mechanism of the phototransport and embossing and all that. So it said in that little documentation that came with this huge, huge catalog of photographs, which are 400 dots per inch, you know, half-tone screening. It said that the photo, the spacecraft could be commanded to take photos in a sequence of 4, 8, or 16 images in rapid-fire sequence.
 
 [02:13:10] Art Bell:  
 So you would never have one of one.
 
 [02:13:13] Richard C. Hoagland:  
-Well, you could have one of one, but if you have more than one of one, you've got four or eight or sixteen. So somewhere out there, my bet is there are fifteen, no, fourteen other images we've got to find. You see how NASA has lied to us, and we've got absolute proof that this is not one of one.
+Well, you could have one of one, but if you have more than one of one, you've got 4 or 8 or 16. So somewhere out there, my bet is there are 15, no, 14 other images we've got to find. You see how NASA has lied to us, and we've got absolute proof that this is not one of one.
 
 [02:13:34] Art Bell:  
 Very good, Richard. Back to the phones. Wildcard line, you're on the air with Richard C. Hoagland. Hello, where are you calling from, please? Hello there. No, you're not. First-time caller line, you're on the air with Richard C. Hoagland. Hello.

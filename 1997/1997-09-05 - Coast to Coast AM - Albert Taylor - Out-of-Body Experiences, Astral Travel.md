@@ -1613,7 +1613,7 @@ The best way would be to, if you call the 1-800 number, the 1-800-220-2289, they
 All right. 1-800, slower, please.
 
 [02:26:30] Albert Taylor:  
-1-800-220-2289. And I want to remind people that when you order the book, in ten of those books, there's $20 in there that I stuck in there to help you pay for the book, and you may end up with a free book.
+1-800-220-2289. And I want to remind people that when you order the book, in 10 of those books, there's $20 in there that I stuck in there to help you pay for the book, and you may end up with a free book.
 
 [02:26:48] Art Bell:  
 That's such a cool idea.
@@ -2045,7 +2045,7 @@ Great, Art. Could you give that number again for the this book?
 Oh, you asked at just the right time. Sure, go ahead, Albert. Give it again.
 
 [03:01:26] Albert Taylor:  
-Okay, it's 1-800-220-2289. And I'd like to remind anybody again, in ten of the books, there's a hidden $20 bill, $20, and in ten of the books, so you may end up getting the book free if you order right away.
+Okay, it's 1-800-220-2289. And I'd like to remind anybody again, in 10 of the books, there's a hidden $20 bill, $20, and in 10 of the books, so you may end up getting the book free if you order right away.
 
 [03:01:42] Art Bell:  
 So there's no condition to this; it's just sitting in there, huh?
