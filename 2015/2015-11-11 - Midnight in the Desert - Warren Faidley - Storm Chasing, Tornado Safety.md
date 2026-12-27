@@ -1082,7 +1082,7 @@ I found it online, just a random place. I think it was an old auctioneer's gavel
 Yeah, I was going to say, did you go to like a judge store or where you buy a gavel?
 
 [01:55:35] Caller 10 (Tim):  
-EBay, eBay or Amazon, one of the two.
+eBay, eBay or Amazon, one of the two.
 
 [01:55:37] Art Bell:  
 Yeah, these days I guess you can find anything online, right?

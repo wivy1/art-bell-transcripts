@@ -2980,7 +2980,7 @@ Do you have a computer, or are you able to get on the internet from that economi
 I will have this friend that I told you who lives here in Shenzhen. That's a very good friend. Is making arrangements today, in fact, to get on to internet. The internet has taken over in China like you cannot believe. Even though it's extremely expensive, because you have to pay for calls and on the telephone and everything that you use through a modem. But even the expense is something that they're all going in for, and the proliferation of computers here is just beyond comprehension.
 
 [02:57:50] Art Bell:  
-I can believe it because I have something here called iPhone, which allows you not only to talk to somebody, for example in China, but to see them as well. It's a remarkable new technology, and you might want to look into it. I'd be glad to help you out with it if I can. But I'm talking to people in China all the time that way, and I would recommend you look into it. It's called iPhone. IPhone.
+I can believe it because I have something here called iPhone, which allows you not only to talk to somebody, for example in China, but to see them as well. It's a remarkable new technology, and you might want to look into it. I'd be glad to help you out with it if I can. But I'm talking to people in China all the time that way, and I would recommend you look into it. It's called iPhone. iPhone.
 
 [02:58:16] Caller 36 (Betty Story):  
 I certainly will.

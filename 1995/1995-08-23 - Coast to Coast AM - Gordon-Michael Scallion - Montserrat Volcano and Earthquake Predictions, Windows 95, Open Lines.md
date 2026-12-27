@@ -2480,7 +2480,7 @@ Yeah, for multitasking, it would make sense from a user's point. But you know, i
 Yeah, but you know, that's also a little like saying, "It sure is fun driving my 25-year-old Lincoln car," when you could be driving a brand new, you know, whiz bang something or another. And so, you know, you say-
 
 [02:58:19] Caller 40:  
-You got yours backed up on tape. I got my Windows 3.1 and DOS 3.1 backed up on CD ROM.
+You got yours backed up on tape. I got my Windows 3.1 and DOS 3.1 backed up on CD-ROM.
 
 [02:58:25] Art Bell:  
 Oh, that's-

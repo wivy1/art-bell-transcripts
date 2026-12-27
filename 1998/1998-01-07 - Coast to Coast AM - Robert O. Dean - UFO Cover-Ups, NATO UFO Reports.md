@@ -826,7 +826,7 @@ Listen, I know her well. She's a beautiful woman. But Dreamland Interactive can 
 Okay,
 
 [00:39:05] Robert O. Dean:  
-And Ernie Green will provide people access to this CD ROM. So the information is there, Art. I'm not the only one who's trying to put it out. I feel this is the most important issue in human history, and I think that people not only have a right to know, they have a need to know. And if we can get them halfway educated and get them halfway prepared, this shock is not going to be that serious.
+And Ernie Green will provide people access to this CD-ROM. So the information is there, Art. I'm not the only one who's trying to put it out. I feel this is the most important issue in human history, and I think that people not only have a right to know, they have a need to know. And if we can get them halfway educated and get them halfway prepared, this shock is not going to be that serious.
 
 [00:39:29] Art Bell:  
 Oh yes, it is.

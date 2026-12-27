@@ -497,7 +497,7 @@ Well, as you know, I was given a piece of material said to be from the Roswell c
 Well, the easiest way is to go through my website, which is `alienscalpel.com` with one S.
 
 [00:41:07] Art Bell:  
-Right, and by the way, your book they might want to read, *The Aliens and the Scalpel*, still out there. Still, I take it available on Ebay or whatever.
+Right, and by the way, your book they might want to read, *The Aliens and the Scalpel*, still out there. Still, I take it available on eBay or whatever.
 
 [00:41:16] Roger Leir:  
 Yeah, should be able to get it, and if they can't, again, go through the website, and we'd be happy to get them a copy.
