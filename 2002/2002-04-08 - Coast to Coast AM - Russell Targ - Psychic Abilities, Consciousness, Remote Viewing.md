@@ -485,7 +485,7 @@ Yeah. Oh, that does seem to be an improvement. Yes.
 I mean, you're a long way away, so I'm sort of shouting at you.
 
 [00:50:21] Art Bell:  
-Yeah, we may have to dial and get another line here at the bottom of the hour. No problem. But working for the CIA, you say there, what you would call some crazy. People there. Let's talk about that a little bit. I mean, you know, there is a large body of, belief out there, doctor, that, the information where the information comes from, the information, that remote viewers gather, that there could be trickery involved. That in fact it could be coming from, some negative entity. Can you entirely rule that out?
+Yeah, we may have to dial and get another line here at the bottom of the hour. No problem. But working for the CIA, you say there, what you would call some crazy people there. Let's talk about that a little bit. I mean, you know, there is a large body of, belief out there, doctor, that, the information where the information comes from, the information, that remote viewers gather, that there could be trickery involved. That in fact it could be coming from, some negative entity. Can you entirely rule that out?
 
 [00:51:01] Russell Targ:  
 See, I sort of don't know how to respond to negative entities. I'm basically a unreconstructed physicist. I believe in data. I've now seen thousands of remote viewing trials with people all over the world, and just an ordinary ability. We've traveled Italy and France and Holland and all over America, showing thousands and thousands of people how to do remote viewing.

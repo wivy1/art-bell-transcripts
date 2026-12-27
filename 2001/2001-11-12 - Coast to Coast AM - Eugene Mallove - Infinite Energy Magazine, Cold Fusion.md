@@ -2604,7 +2604,7 @@ The search for Free Energy: The Race to Zero Point.
 Yes,
 
 [03:53:44] Eugene Mallove:  
-Right. It's not a bad video. It describes a lot of different inventors, some of them who really do have something, and some who don't have something probably. And it's kind of a it's a nice video to kind of give you a variety of. Understanding of some of these things, we happen to sell that video too, by the way. But yeah, you know, Tesla was far ahead of his time, as time will show. Future will show. He was not given the credit that he should have been given. Many people fall into that category. Unfortunately, they brilliant inventors ahead of their time, abused by various
+Right. It's not a bad video. It describes a lot of different inventors, some of them who really do have something, and some who don't have something probably. And it's kind of a it's a nice video to kind of give you a variety of understanding of some of these things, we happen to sell that video too, by the way. But yeah, you know, Tesla was far ahead of his time, as time will show. Future will show. He was not given the credit that he should have been given. Many people fall into that category. Unfortunately, they brilliant inventors ahead of their time, abused by various
 
 [03:54:30] George Noory:  
 Ideas stolen.
