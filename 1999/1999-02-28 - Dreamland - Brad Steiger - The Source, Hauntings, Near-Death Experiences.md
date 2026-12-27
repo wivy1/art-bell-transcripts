@@ -243,7 +243,7 @@ Oh yeah.
 Oh, Brad.
 
 [00:41:59] Brad Steiger:  
-Okay, so I told him. He says, and someone's coming up the stairs. And Dad, I've got my 12 gauge. And I said, No, no, no, don't, don't, don't. I said I'll be home just as quickly. Don't do anything. There was ice on the highway. It was winter, but I made it in record time out to the farmhouse. I got in there, and he told the story that he'd been sitting watching television, and he heard what he thought was. Now this is very common in hauntings. He heard the sound of what he assumed was the family car. He heard the sounds of what he assumed was the family getting out of the car.
+Okay, so I told him. He says, and someone's coming up the stairs. And Dad, I've got my 12 gauge. And I said, "No, no, no, don't, don't, don't." I said I'll be home just as quickly. Don't do anything. There was ice on the highway. It was winter, but I made it in record time out to the farmhouse. I got in there, and he told the story that he'd been sitting watching television, and he heard what he thought was. Now this is very common in hauntings. He heard the sound of what he assumed was the family car. He heard the sounds of what he assumed was the family getting out of the car.
 
 [00:42:37] Art Bell:  
 Right.

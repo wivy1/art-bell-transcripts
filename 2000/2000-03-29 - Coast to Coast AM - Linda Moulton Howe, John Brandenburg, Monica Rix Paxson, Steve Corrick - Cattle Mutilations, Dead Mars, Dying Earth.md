@@ -1421,7 +1421,7 @@ Well, not only that, I think they mean it too. At least the guys at NASA headqua
 But you don't think they mean it at JPL though?
 
 [01:49:59] John Brandenburg:  
-Well, I think JPL is a different. They have a different agenda, apparently. But I'll tell you, I talked to a senior astronaut. I showed him. In fact, I presented him with a copy of The Case for the Face, an earlier book. Yeah. I showed him the whole Cydonia site. He said, "Well-" I said, well, do you think we'd get any volunteers to go land there? And he said, why, sure. He said, I'll go. And he said, we'll sight in on the face and land right beside. There's a nice flat spot beside it. He said, into the moon.
+Well, I think JPL is a different. They have a different agenda, apparently. But I'll tell you, I talked to a senior astronaut. I showed him. In fact, I presented him with a copy of The Case for the Face, an earlier book. Yeah. I showed him the whole Cydonia site. He said, "Well-" I said, "well, do you think we'd get any volunteers to go land there?" And he said, "why, sure." He said, "I'll go." And he said, we'll sight in on the face and land right beside. There's a nice flat spot beside it. He said, into the moon.
 
 [01:50:27] Art Bell:  
 Would there be any more interesting place on Mars to land than Cydonia?

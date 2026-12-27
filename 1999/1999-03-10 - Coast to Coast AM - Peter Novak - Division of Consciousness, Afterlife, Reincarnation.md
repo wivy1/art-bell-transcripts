@@ -2601,7 +2601,7 @@ No. Yes.
 If they were sure compliant, yeah. The answer is yes. Yeah.
 
 [02:53:29] Caller 27 (Jean):  
-And so then she said, well, I'll give you this Y2K pamphlet. So she gave me a pamphlet on how to prepare your business for Y2K, and it had nothing at all to do with this bank's preparedness, and it's a major, major bank. She didn't have anything to give me.
+And so then she said, "well, I'll give you this Y2K pamphlet." So she gave me a pamphlet on how to prepare your business for Y2K, and it had nothing at all to do with this bank's preparedness, and it's a major, major bank. She didn't have anything to give me.
 
 [02:53:43] Art Bell:  
 Store food, store water?

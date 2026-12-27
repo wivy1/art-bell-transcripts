@@ -1489,7 +1489,7 @@ And these guys decided that we should put out.
 What?
 
 [01:10:18] Caller 17:  
-My girlfriend. And we said no. You know that's not happening. And so they decided they'd get out of the car and go and party, get drunk, and hit on all the other women. And we said, well, all right. That's the way you want to be. We sat there and we watched them get drunk. And then said, okay, we're getting ready to leave. And they said, okay. We went and they followed us to the car. We got in the car, locked the doors, and promptly left them.
+My girlfriend. And we said no. You know that's not happening. And so they decided they'd get out of the car and go and party, get drunk, and hit on all the other women. And we said, well, all right. That's the way you want to be. We sat there and we watched them get drunk. And then said, "okay, we're getting ready to leave." And they said, "okay." We went and they followed us to the car. We got in the car, locked the doors, and promptly left them.
 
 [01:10:43] Art Bell:  
 And left them?
@@ -3697,7 +3697,7 @@ I was too embarrassed and occupied with this woman behind me, you know. So anywa
 Sure.
 
 [02:43:30] Caller 38 (Ray):  
-And Pat said, all right, I'll get one of the guys. So he got one of the guys one of the maintenance men, and they took me up to the third floor I think it was and there was a staircase that emptied out into the street from there so I didn't have to go back in the lobby. So he held her in the lobby. I got back to the office and somehow, don't ask me how because I looked all around. I didn't see her. She had a mink coat on down to the floor. I mean, she was beautiful woman and she must have saw me in the street and followed me anyway, because not two hours later was a call in about a bomb scare in the building. We had to evacuate my building.
+And Pat said, "all right, I'll get one of the guys." So he got one of the guys one of the maintenance men, and they took me up to the third floor I think it was and there was a staircase that emptied out into the street from there so I didn't have to go back in the lobby. So he held her in the lobby. I got back to the office and somehow, don't ask me how because I looked all around. I didn't see her. She had a mink coat on down to the floor. I mean, she was beautiful woman and she must have saw me in the street and followed me anyway, because not two hours later was a call in about a bomb scare in the building. We had to evacuate my building.
 
 [02:44:06] Art Bell:  
 What even a bomb scare?

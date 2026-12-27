@@ -157,7 +157,7 @@ Let me tell you a little bit about a guest I've got coming up next week from suc
 My God,
 
 [00:23:34] Art Bell:  
-Malachi! Malachi, yeah. I'm gonna have Malachi on, and you know why his secretary called me earlier today? What? She said Malachi wants to comment on what's coming in the skies this spring. I said, Oh, okay, no problem.
+Malachi! Malachi, yeah. I'm gonna have Malachi on, and you know why his secretary called me earlier today? What? She said Malachi wants to comment on what's coming in the skies this spring. I said, "Oh, okay, no problem."
 
 [00:23:53] Sean David Morton:  
 Malachi. Malachi used to be a professor at the University of Santa Clara, and years ago, I actually helped edit some chapters of a book that Malachi wrote called Hostage to the Devil, which was a fascinating book on demonic possession and exorcism. And as a matter of fact, Malachi has a new book out which is brilliant that I recommend to all your listeners. It's called Windswept House.

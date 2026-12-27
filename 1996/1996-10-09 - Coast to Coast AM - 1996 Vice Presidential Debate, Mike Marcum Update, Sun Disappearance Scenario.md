@@ -291,7 +291,7 @@ from a person.
 Yes.
 
 [00:38:39] Caller 5:  
-We were sitting around talking about the other night, saying, well, they didn't kill him. Why? Why don't they just take both and the heart and some other things? I said, well, because then you'd have a murder charge.
+We were sitting around talking about the other night, saying, well, they didn't kill him. Why? Why don't they just take both and the heart and some other things? I said, "well, because then you'd have a murder charge."
 
 [00:38:47] Art Bell:  
 That's true.

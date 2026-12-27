@@ -1155,7 +1155,7 @@ Half a mile down,
 Yes.
 
 [01:56:24] Richard C. Hoagland:  
-Is absolutely real. And there is a tremendous confluence of experts now being quietly brought in. They are trying to do dating. They've got photographs. They have corings. It's- I asked obviously when the hell are we all going to hear about this, and he says, well, give us a couple of weeks and maybe I can give you a date.
+Is absolutely real. And there is a tremendous confluence of experts now being quietly brought in. They are trying to do dating. They've got photographs. They have corings. It's- I asked obviously when the hell are we all going to hear about this, and he says, "well, give us a couple of weeks and maybe I can give you a date."
 
 [01:56:44] Art Bell:  
 Good luck. I've got feelers out everywhere, Richard, and all I get back from all of them is, yes, hey brother, this one's really real.

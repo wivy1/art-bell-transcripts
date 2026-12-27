@@ -704,7 +704,7 @@ No, I don't think so. I mean, although today was really fun because when I woke 
 Huh huh huh.
 
 [00:37:52] Caller 11:  
-And when it came back on, I said, oh, it's back.
+And when it came back on, I said, "oh, it's back."
 
 [00:37:55] Art Bell:  
 Well then you're a great one to ask. When your power goes off in your home, luckily for you, I guess it was daytime. But I mean, virtually your home becomes a tomb, doesn't it?

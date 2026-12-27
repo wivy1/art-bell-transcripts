@@ -650,7 +650,7 @@ Yeah, yeah, yeah. So I was going to do my investigation. So when I went to the h
 Like what?
 
 [01:26:48] Michael Maginot:  
-The first thing was the light in the bathroom started flickering and buzzing, and I said, oh, that's strange. So I went and walked over there to take a look at it, and the moment I walked in the bathroom, it stopped. And so I went and sat down again and got my pen and everything. And okay, tell me about the boyfriend. And again, immediately the light in the bathroom started flickering and buzzing. So second time I went and the moment I got to the entrance of the bathroom, it stopped. And so I walked back and I mentioned to them. I guess it's scared of me. And immediately it started buzzing and flickering. And so I went and this time it would let me look at it. It was buzzing and flickering. And then I went and got my crucifix, which I brought with me.
+The first thing was the light in the bathroom started flickering and buzzing, and I said, "oh, that's strange." So I went and walked over there to take a look at it, and the moment I walked in the bathroom, it stopped. And so I went and sat down again and got my pen and everything. And okay, tell me about the boyfriend. And again, immediately the light in the bathroom started flickering and buzzing. So second time I went and the moment I got to the entrance of the bathroom, it stopped. And so I walked back and I mentioned to them. I guess it's scared of me. And immediately it started buzzing and flickering. And so I went and this time it would let me look at it. It was buzzing and flickering. And then I went and got my crucifix, which I brought with me.
 
 [01:27:39] Art Bell:  
 Right.

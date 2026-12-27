@@ -3439,7 +3439,7 @@ And he got to move into this house, and I was with him, and we're setting up an 
 Ah.
 
 [03:15:28] Caller 33 (Michael):  
-We're like, oh, what was that? You know, and I jumped on the couch. I was like, and he said, well, I heard it too. You know, we took it as a coyote or something. So the next day, we were talking to his brother about it, and his brother started going on about when they first moved there, he saw a ghost outside of the house walking with a limp, or not a ghost, a person actually. It wasn't transparent or anything. So he grabbed his father's .22 and went out front, and he had a dog named King, and always barked at anything. And it was just sitting there, you know, nothing going on at all. So he went back in while he was telling us this. He got up and he described the limp. And about at that same time, we heard a an intense like. Well, it started out small from the back rooms of the house.
+We're like, oh, what was that? You know, and I jumped on the couch. I was like, and he said, "well, I heard it too." You know, we took it as a coyote or something. So the next day, we were talking to his brother about it, and his brother started going on about when they first moved there, he saw a ghost outside of the house walking with a limp, or not a ghost, a person actually. It wasn't transparent or anything. So he grabbed his father's .22 and went out front, and he had a dog named King, and always barked at anything. And it was just sitting there, you know, nothing going on at all. So he went back in while he was telling us this. He got up and he described the limp. And about at that same time, we heard a an intense like. Well, it started out small from the back rooms of the house.
 
 [03:16:16] Art Bell:  
 Yes.
