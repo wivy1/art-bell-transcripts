@@ -3034,13 +3034,19 @@ Yeah.
 See, so he was pretty wise fellow, and then you know when I got my six call in Salt Lake City.
 
 [02:23:11] Art Bell:  
-McCall, now I'm a six too. You know.
+Be careful, now I'm a six too. You know.
 
 [02:23:14] Caller 25:  
 Yeah. Now, but. You did. You never moved to Morro Bay and got a six six six.
 
 [02:23:18] Art Bell:  
-No, you know, no,
+No.
+
+[02:23:19] Caller 25:  
+You know.
+
+[02:23:20] Art Bell:  
+No.
 
 [02:23:21] Caller 25:  
 You know.

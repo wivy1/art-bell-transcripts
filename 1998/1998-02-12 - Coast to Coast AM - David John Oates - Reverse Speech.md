@@ -2240,7 +2240,16 @@ Okay. Now you notice I say oh really, followed by doing what? They're the only t
 Oh, really?
 
 [02:00:02] David John Oates:  
-And backwards, oh really is doing what? Doing what? Okay. Doing what?
+And backwards, oh really is doing what?
+
+[02:00:05] David John Oates (recording):  
+Doing what?
+
+[02:00:06] David John Oates:  
+Okay?
+
+[02:00:07] David John Oates (recording):  
+Doing what?
 
 [02:00:08] Art Bell:  
 Yes, that's remarkable. So in other words, you're actually saying something in reverse
@@ -2255,7 +2264,7 @@ Just remarkable.
 Yeah, here we go.
 
 [02:00:21] Unknown Speaker 6 (recording):  
-Don't laugh, but when you said that word, it might be my first business.
+Don't laugh, but when you said that word, it reminds me of my first business.
 
 [02:00:24] David John Oates (recording):  
 Oh, really?

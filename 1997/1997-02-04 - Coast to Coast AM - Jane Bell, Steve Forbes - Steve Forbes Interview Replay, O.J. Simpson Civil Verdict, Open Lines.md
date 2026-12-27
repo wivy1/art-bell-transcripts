@@ -3315,13 +3315,13 @@ UFO hangars. Now I believe that because I could see a road and there's a plateau
 Yeah.
 
 [02:20:11] Caller 51:  
-And yeah, and then further to the north, on the it'd be your left side looking at it from wherever you happen to be. You can see that road going up into there, and yeah, there's a big.
+And yeah, and then further to the north, on the it'd be your left side looking at it from wherever you happen to be. You can see that road going up into there, and yeah, there's a big, kind of like-
 
 [02:20:25] Art Bell:  
 It's where the Greys have their barracks.
 
 [02:20:27] Caller 51:  
-Is that what's the- okay. That I believe it. I really do.
+Is that what the- Okay. That I believe it. I really do.
 
 [02:20:30] Art Bell:  
 Sure.
