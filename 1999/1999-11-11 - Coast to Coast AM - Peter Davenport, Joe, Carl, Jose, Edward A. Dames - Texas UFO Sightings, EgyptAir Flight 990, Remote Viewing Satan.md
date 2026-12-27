@@ -273,20 +273,32 @@ Thank you.
 [00:21:40] Art Bell:  
 And remember to yell at us, Joe.
 
-[00:21:42] Art Bell:  
-All right. That's very important. And Peter, are you there?
+[00:21:42] Joe:  
+All right.
+
+[00:21:43] Art Bell:  
+That's very important. And Peter, are you there?
 
 [00:21:46] Peter Davenport:  
-Still here, Art?
+Still here, Art.
 
 [00:21:47] Art Bell:  
 Okay, good. Now, I guess I have a few more questions. Joe, what motivated you to report this one? I mean, this one could have slipped through the cracks just as easily as any other, and sort of gone nowhere. Certainly not to a UFO reporting center. So that must mean that that you want this information out.
 
 [00:22:17] Joe:  
-Well, first of all, the pilots indicated they were going to report it. They were pretty. I've never adamant. Adamant, yes. I've never heard them that adamant about wanting. Well, I've heard them that before when there's an incident of some kind, and that's about how they sounded. They wanted to turn it in, and I all I initially called for was, I believe you played that tape a couple of weeks ago. I heard was just to set the scene a little bit for Peter when he got the call from the pilot, so he'd have a little better idea of the scenario that he was going to hear.
+Well, first of all, the pilots indicated they were going to report it. They were pretty- I've never-
 
-[00:23:01] Peter Davenport:  
-Peter, you want that's right. Actually, as I think back to it, the first call we took on this was from the pilot, actually the co-pilot from Southern Airlines. We're calling them tonight. After he landed, he gave us a call from the Florida area, and he was the first one to check in. And he left no doubt in my mind, but what he wanted to report that incident. It was very unusual, and it leads me to a question, Joe. You know, there there are a lot of hard a lot of hardware that flies in our skies, covert, military, and so on. Can you share with our listeners? Is there any possibility that a military aircraft or some kind of intelligence platform would have been flying in that airspace on that morning, without strobes, without radio, without a transponder, and would not show up on radar? What's your read on that one, please?
+[00:22:28] Art Bell:  
+Adamant?
+
+[00:22:29] Joe:  
+Adamant, yes. I've never heard them that adamant about wanting. Well, I've heard them that before when there's an incident of some kind, and that's about how they sounded. They wanted to turn it in, and I all I initially called for was, I believe you played that tape a couple of weeks ago. I heard was just to set the scene a little bit for Peter when he got the call from the pilot, so he'd have a little better idea of the scenario that he was going to hear.
+
+[00:23:01] Art Bell:  
+Peter, you want to-
+
+[00:23:02] Peter Davenport:  
+Yeah, that's right. Actually, as I think back to it, the first call we took on this was from the pilot, actually the co-pilot from Southern Airlines. We're calling them tonight. After he landed, he gave us a call from the Florida area, and he was the first one to check in. And he left no doubt in my mind, but what he wanted to report that incident. It was very unusual, and it leads me to a question, Joe. You know, there there are a lot of hard a lot of hardware that flies in our skies, covert, military, and so on. Can you share with our listeners? Is there any possibility that a military aircraft or some kind of intelligence platform would have been flying in that airspace on that morning, without strobes, without radio, without a transponder, and would not show up on radar? What's your read on that one, please?
 
 [00:23:59] Joe:  
 Well, there's. you never say never. They're not supposed to be up there. We all have secret clearances, and you know we're supposed to be able to keep that kind of stuff secret. They're supposed to. I mean, if they're up there, we're supposed to know about it, especially at those altitudes where the airliners are at.
@@ -2358,34 +2370,46 @@ The holy fungus. It's one of the 32 species of ergot. Ergot is a LSD is a deriva
 I think I even heard that. All right, a wild card line. You're on the air with Major Ed Dames. Hi.
 
 [03:06:18] Caller 2 (Tim):  
-Hi. Hi, Art. Hi, Ed. How you doing? Talked to you before on Art Bell.
+Hi. Hi, Art. Hi, Ed. How you doing?
+
+[03:06:21] Edward A. Dames:  
+Fine, thank you.
+
+[03:06:21] Caller 2 (Tim):  
+Talked to you before on Art Bell.
 
 [03:06:23] Art Bell:  
-Yeah, you're going to have to speak up, sir. You're not too loud.
+Okay, you're going to have to speak up, sir. You're not too loud.
 
 [03:06:25] Caller 2 (Tim):  
-Oh, sorry. Yeah, I've been on before talking to Ed and Art. I think it might have been the last time you're on talking about timelines and all the bets are off in 1999.
+Oh, sorry. Yeah.
+
+[03:06:26] Art Bell:  
+Better.
+
+[03:06:26] Caller 2 (Tim):  
+I've been on before talking to Ed and Art. I think it might have been the last time you're on,
+
+[03:06:31] Art Bell:  
+Okay.
+
+[03:06:31] Caller 2 (Tim):  
+Talking about timelines and all the bets are off in 1999.
 
 [03:06:34] Art Bell:  
 Yes.
 
 [03:06:35] Caller 2 (Tim):  
-It's Tim from Cold Lake, Alberta. Nostradamus on your website, but
-
-[03:06:38] Caller 2 (Tim):  
-I
-
-[03:06:41] Caller 2 (Tim):  
-Ed, I remember Ed saying when we're talking about you know the Nostradamus thing that didn't appear in September or July for that matter, that basically we got into Y2K and the Y2K thing was a non-event. Ed said because these other things are going to take place and we're just kind of getting close to now. Could you comment on that? And just one other quick thing, there has been a lot of air crisis lately. You know we've all done in the papers and whatnot. Yes. I did a search on the internet when the Learjet remember the golf troll when they were affixed or whatever happened on the internet went to a rental guy. Still don't remember. Anyway, yeah, it I was under a missing aircraft and lo and behold, there's one site of just a search engine missing aircraft and it came up missing Learjet. There was a missing Learjet in New England that went missing on Christmas Eve of 1986 in the New England area, and they've looked and looked for that thing and just can't find it. So, you know, I started having dreams just just shortly after that about this plane wasn't actually missing. It was stolen, and it's being modified by a group of terrorists. Sounds like a James Bond movie, doesn't it? But I wondered if I could challenge it, maybe see if you can find it where this Learjet is.
+It's Tim from Cold Lake, Alberta. Nostradamus on your website, but I- Ed, I remember Ed saying when we're talking about you know the Nostradamus thing that didn't appear in September or July for that matter, that basically we got into Y2K and the Y2K thing was a non-event. Ed said because these other things are going to take place and we're just kind of getting close to now. Could you comment on that? And just one other quick thing, there has been a lot of air crisis lately. You know we've all done in the papers and whatnot. Yes. I did a search on the internet when the Learjet- remember the golf pro, when they were asphyxiated or whatever happened on the internet went to a rental guy. Still don't remember. Anyway, yeah, it I was under a missing aircraft and lo and behold, there's one site of just a search engine missing aircraft and it came up missing Learjet. There was a missing Learjet in New England that went missing on Christmas Eve of 1986 in the New England area, and they've looked and looked for that thing and just can't find it. So, you know, I started having dreams just just shortly after that about this plane wasn't actually missing. It was stolen, and it's being modified by a group of terrorists. Sounds like a James Bond movie, doesn't it? But I wondered if I could challenge you to maybe see if you can find out where this Learjet is.
 
 [03:07:58] Art Bell:  
 All right, Ed. You know anything about a missing Learjet?
 
 [03:08:01] Edward A. Dames:  
-I don't, and I would need a target reference material on this one. All I need is the report. That's
+I don't, and I would need a target reference material on this one. All I need is the report. That's all.
 
 [03:08:07] Art Bell:  
-All. All right. So if you will somehow get that to Ed on his website or an email or something or another, why then he can proceed. East of the Rockies, you're on the air with Major Ed Dames. Hi.
+All right. So if you will somehow get that to Ed on his website or an email or something or another, why then he can proceed. East of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [03:08:19] Caller 3 (Alessandra):  
 Hi, Art. This is Alessandra in Chicago, listening to WLS 89 AM, which I wish would start picking up your first hour.

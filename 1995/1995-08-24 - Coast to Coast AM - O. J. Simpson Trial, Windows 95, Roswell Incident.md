@@ -1549,10 +1549,10 @@ Well, we've got that comet into our computer now, and it plots it really nicely 
 Oh, is it something else or what?
 
 [01:57:01] Caller 21:  
-Well, we're going to get a picture of it next next month from Mount Wilson. from
+Well, we're going to get a picture of it next month from Mount Wilson.
 
 [01:57:05] Art Bell:  
-Mount Wilson. Well, that that should be something.
+Uh, that, that should be something.
 
 [01:57:07] Caller 21:  
 Well, see, we can lock on it, we can acquire it, and then track it, and then take a picture of it, and bring it back here to our local high school. Well, what I was going to ask is, why don't you get a real comet expert on one of your shows, like Shoemaker, Doctor Shoemaker, or David Levy, who are the who's worked a lot with comets?
@@ -1909,10 +1909,16 @@ Yes, Art. I was wanting to maybe speak to you about the O.J. Simpson trial.
 No, all right.
 
 [02:12:43] Caller 26:  
-Yeah. Well, I believe if everything goes the way the Los Angeles County prosecution has in the past. I believe they're going to have a maybe a loss on their hands this time. You've got the. They might have to restructure their the prosecution's the whole department at least because they're going. They might have to do something about that. The police department also, of course, Willie Williams with the his tape message to all the police officers. But you guys think the Menendez brothers? What happened? They have to retry them. Nope. They have
+Yeah. Well, I believe if everything goes the way the Los Angeles County prosecution has in the past. I believe they're going to have a maybe a loss on their hands this time. You've got the. They might have to restructure their the prosecution's the whole department at least because they're going. They might have to do something about that. The police department also, of course, Willie Williams with the his tape message to all the police officers. But you gotta think, the Menendez brothers, what happened? They have to retry them.
+
+[02:13:20] Art Bell:  
+Yep.
+
+[02:13:21] Caller 26:  
+They have to-
 
 [02:13:22] Art Bell:  
-To. I don't think they're going to get an opportunity to retry OJ because I think he's. It's going to be in. It's he's going to come back not guilty.
+I don't think they're going to get an opportunity to retry OJ because I think he's. It's going to be in. It's he's going to come back not guilty.
 
 [02:13:30] Caller 26:  
 Right.
