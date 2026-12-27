@@ -487,7 +487,10 @@ Well, there are plenty of foreigners, sir, who have served in the U.S. armed ser
 And I've just seen the pictures from the MUFON magazine, and they are alarming.
 
 [00:36:52] Art Bell:  
-They are alarming. And how do you think the media is going to react?
+They are alarming. That's right.
+
+[00:36:54] Caller 6 (Mark):  
+How do you think the media is going to react?
 
 [00:36:56] Art Bell:  
 I don't care how the media- Well, the media, I hope, will give it an even presentation. The reaction, I'm concerned about the American people and how they will react. Now, maybe it's been that we've had enough, you know, encounters, type shows, and all the rest of it, that people will just go- or they may get very disturbed. We will see.
@@ -498,8 +501,11 @@ Okay. Thanks, Art.
 [00:37:21] Art Bell:  
 Right. Thank you very much for the call. Call us toll free at 1-800-618-8255.
 
-[00:37:28] Unknown Speaker 1:  
-No, no, sorry.
+[00:37:28] Art Bell:  
+No, no.
+
+[00:37:29] Caller 7 (Tim):  
+Oh, sorry.
 
 [00:37:29] Art Bell:  
 Don't give your last name on the air, please.
@@ -1746,16 +1752,16 @@ Two million.
 Well, that's still a substantial number of people. Are, are- did you all come here, or are you on various planets?
 
 [01:27:19] Caller 22:  
-We're- since our- it just- I don't know, it just- we're spread out throughout the galaxy in different ships. Mm-hmm.
+We're- since our- it just- I don't know, it just- we're spread out throughout the galaxy in different ships.
 
-[01:27:29] Art Bell:  
-Like an infestation, sort of.
+[01:27:27] Art Bell:  
+Mm-hmm. Like an infestation, sort of.
 
 [01:27:31] Caller 22:  
-Yes. Mm-hmm.
+Yes.
 
 [01:27:32] Art Bell:  
-What, what are your plans here on Earth?
+Mm-hmm. What, what are your plans here on Earth?
 
 [01:27:35] Caller 22:  
 Well, actually, I came to- will- we actually came to absorb water.
@@ -1814,11 +1820,17 @@ The, the liberals.
 [01:29:05] Caller 22:  
 Yeah.
 
-[01:29:05] Unknown Speaker 2:  
-Huh.
+[01:29:05] Art Bell:  
+Uh-huh.
 
 [01:29:06] Caller 22:  
-And we were more economic producers.
+And we were more economic-
+
+[01:29:09] Art Bell:  
+Producers.
+
+[01:29:09] Caller 22:  
+Right wingers.
 
 [01:29:10] Art Bell:  
 Right wingers.
@@ -2623,10 +2635,10 @@ Yes, sir.
 Tell us about Vega Six.
 
 [01:55:39] Caller 28:  
-Well, it's nice little planet. It's mostly dry. Kind of
+Well, it's nice little planet. It's mostly dry.
 
 [01:55:44] Art Bell:  
-Like where I live, maybe.
+Kind of like where I live, maybe.
 
 [01:55:46] Caller 28:  
 Yeah, kind of like where you live. But there's some big old lakes. We can go boating. You got boats here. You know what that's all about.
@@ -2634,17 +2646,20 @@ Yeah, kind of like where you live. But there's some big old lakes. We can go boa
 [01:55:52] Art Bell:  
 Mm-hmm.
 
-[01:55:53] Unknown Speaker 3:  
-Yeah.
-
 [01:55:53] Caller 28:  
-So we enjoy that too. Yeah.
+Yeah. So we-
+
+[01:55:54] Art Bell:  
+So-
+
+[01:55:54] Caller 28:  
+Enjoy that too. Yeah.
 
 [01:55:55] Art Bell:  
-Boating on Vega Six. Yeah.
+Boating on Vega Six.
 
-[01:55:57] Caller 28:  
-Pretty windy, so that helps.
+[01:55:56] Caller 28:  
+Yeah. Pretty windy, so that helps.
 
 [01:56:00] Art Bell:  
 Oh, you sail then?
@@ -2652,7 +2667,7 @@ Oh, you sail then?
 [01:56:01] Caller 28:  
 Well, yeah, sail. We put a big old sock like up. Yeah.
 
-[01:56:05] Unknown Speaker 4:  
+[01:56:05] Unknown Speaker 1:  
 Mm-hmm.
 
 [01:56:06] Art Bell:  
@@ -3023,9 +3038,15 @@ Well, Mike, my craft wasn't a skin, but it had no seam. It had just the entrance
 All right, is this a part of the nano?
 
 [02:10:23] Caller 34:  
-You couldn't have a seam because if you were to travel through time and space with a seam, it would cause an eruption. So it had to be a solid vessel.
+You couldn't have a seam because if you were to travel through time and space with a seam, it would cause an eruption.
 
-[02:10:30] Unknown Speaker 5:  
+[02:10:27] Art Bell:  
+Mm-hmm.
+
+[02:10:27] Caller 34:  
+So it had to be a solid vessel.
+
+[02:10:30] Art Bell:  
 Okay.
 
 [02:10:31] Caller 32 (Karen):  
@@ -3933,12 +3954,9 @@ A conga line of storms.
 Okay. Yeah. Well, it's not very amusing, and, you know, they've had about 15 inches of rain from just this tropical storm, and they're lined up like a freight train headed toward Florida. It's awful.
 
 [02:59:27] Caller 48 (Tim):  
-There's another good one too, though, like a freight train headed for
+There's another good one too, though, like a freight train headed for 'em. Yeah.
 
-[02:59:30] Art Bell:  
-Yeah.
-
-[02:59:31] Unknown Speaker 6:  
+[02:59:31] Art Bell:  
 Yeah.
 
 [02:59:31] Caller 48 (Tim):  

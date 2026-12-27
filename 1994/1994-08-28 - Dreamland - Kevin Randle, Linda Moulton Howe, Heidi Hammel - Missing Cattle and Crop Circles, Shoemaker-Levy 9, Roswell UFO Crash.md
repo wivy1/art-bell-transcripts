@@ -712,9 +712,9 @@ Can you tell it- can you tell us what that was? What that project was? Moon Dust
 [00:55:44] Kevin Randle:  
 Moon Dust was designed according to the documentation in 1953 to debrief of captured flight crews. It evolved into a project that was whose one mission was to recover space debris of foreign foreign origin or unknown origin, which clearly could mean extraterrestrial. It's UFOs are are mentioned in some of the Moon Dust documents. So we have a and Moon Dust was run by the, get this, 4602nd Air Intelligence Service Squadron. Later, the 1127th Activity- Air Activities Group. I mean, it's the same unit, but Moon Dust is involved in that. Moon Dust, that that organization is also involved in UFO investigations. So Moon Dust clearly had a mission that revolved around UFOs. 
 
-Now we know that when Senator Jeff Bingaman from New Mexico queried the Air Force about Moon Dust, the Air Force wrote back and said, "No, there was never such a project. Never existed." When we presented the documentation, actually Clifford Stone from Roswell gave the documentation to Bingaman, who sent it to the Air Force. The Air Force wrote back and said, "We'd like to amend our last statement. There was a Project Moon Dust, but we never used it." We can now prove that dust went out a number of times.
+Now we know that when Senator Jeff Bingaman from New Mexico queried the Air Force about Moon Dust, the Air Force wrote back and said, "No, there was never such a project. Never existed." When we presented the documentation, actually Clifford Stone from Roswell gave the documentation to Bingaman, who sent it to the Air Force. The Air Force wrote back and said, "We'd like to amend our last statement. There was a Project Moon Dust, but we never used it." We can now prove that Moon Dust went out a number of times.
 
-[00:57:01] Unknown Speaker 3:  
+[00:57:01] Art Bell:  
 Oh boy!
 
 [00:57:02] Kevin Randle:  
@@ -728,7 +728,7 @@ Well, what we're hoping is is the movie, because they followed as closely as the
 
 Our book, because we were very careful in listing the sources, footnoting everything, giving a bibliography that has more than 200 items in it, the list of organizations that participated in the investigation, provided us with information. All that information is detailed in the book, so that when someone comes into this new, they realize the level of investigation is not Don Schmitt and Kevin Randle, sensationalists, decided that they were going to blow Roswell up into something.
 
-[00:58:15] Unknown Speaker 4:  
+[00:58:15] Unknown Speaker 3:  
 You are listening to North America
 
 [00:58:16] Kevin Randle:  
@@ -747,7 +747,7 @@ We have the New York Times for crying out loud mentioned the Roswell case on the
 [00:59:40] Art Bell:  
 Oh, that it would be so. I hope so, Kevin. Hold on, we're at the bottom of the hour. We'll be right back. You're listening to Dreamland on a Sunday evening. This is Kevin Randle. He's talking about The Truth About the UFO Crash at Roswell.
 
-[01:00:01] Unknown Speaker 5 (recording):  
+[01:00:01] Unknown Speaker 4 (recording):  
 The unknown. This is Dreamland on Talk Radio 102 FM.
 
 [01:00:20] Ross Mitchell (recording):  
@@ -825,11 +825,11 @@ He was asking you about the possibility of another craft or a small-
 [01:03:11] Kevin Randle:  
 Yes, yes, I know, and the thing is, we just don't have enough information. We've got a field of metallic debris. We've got a an area, an impact site where craft and bodies were found. We don't know what else we picked up there. We're basing it on the eyewitness testimony of the people who were involved, and until we can get better better data, it's very hard to guess exactly why we had such a large field of metallic debris.
 
-[01:03:34] Unknown Speaker 6:  
+[01:03:34] Art Bell:  
 Mm-hmm.
 
 [01:03:34] Kevin Randle:  
-We know it was there because it was described by a number of people, including General Lyndon, who flew over it some time later. But we just don't have all the particulars at the moment.
+We know it was there because it was described by a number of people, including General Exon, who flew over it some time later. But we just don't have all the particulars at the moment.
 
 [01:03:43] Art Bell:  
 Is any of that debris available today?
@@ -1387,7 +1387,7 @@ There was a case out of Cannon Air Force Base in New Mexico where two F-4s tried
 [01:40:50] Art Bell:  
 All right, hold it there, hold it there, Kevin. We'll be back. This is Dreamland.
 
-[01:41:02] Unknown Speaker 7 (recording):  
+[01:41:02] Unknown Speaker 5 (recording):  
 Station for Central Illinois. This is Talk Radio 102 FM.
 
 [01:41:18] Ross Mitchell (recording):  
@@ -1638,15 +1638,12 @@ Good evening, Kevin. Good evening. I'd like to use this opportunity. I know you'
 Well, I think one of the things we need to point out is Don Ecker from UFO Magazine found another first-hand witness, and that tends to corroborate a lot of the material in the book, and that's an a an amazing a major find.
 
 [01:55:58] Caller 24 (Dennis):  
-I agree.
-
-[01:55:59] Art Bell:  
-Well, what have you found, or Don?
+I agree. Well, what have you found, or Don?
 
 [01:56:00] Kevin Randle:  
 I found another witness named Leo Spear, who was an MP at Roswell in July of 1947, and he's in the yearbook. We can document him there.
 
-[01:56:08] Unknown Speaker 8:  
+[01:56:08] Unknown Speaker 6:  
 Wow.
 
 [01:56:09] Kevin Randle:  
