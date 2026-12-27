@@ -1306,7 +1306,7 @@ Oh man! Oh man! I know. I know. There's been talk about we. We geezers need to g
 Question is, where are they?
 
 [02:03:22] Kevin D. Randle:  
-And the people I think of are in their forties, which, if you're twenty, is really old, you know.
+And the people I think of are in their forties, which, if you're 20, is really old, you know.
 
 [02:03:30] Art Bell:  
 Yeah,

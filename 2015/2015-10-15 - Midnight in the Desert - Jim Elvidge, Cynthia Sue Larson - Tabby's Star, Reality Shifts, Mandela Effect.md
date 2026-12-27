@@ -280,7 +280,7 @@ Well, now that brings up another topic. I don't think so either, Jim. However, i
 Oh yeah, and I actually I'm with you there, Art. Definitely. I you know I've read a lot of things about you know bending of space and then having your rocket you know follow the bend of space so that you kind of cheat relativity and actually get from point A to point B faster than the speed of light would otherwise allow you to do. Other things, you know, remote entanglement, where you could actually, you know, communicate with something remotely, you know, if those particles were originally entangled. I mean, who knows what technologies are out there 50 years ahead of us? We can barely understand that, let alone thousands of years ahead, which a you know a level two civilization obviously would be at least.
 
 [00:31:12] Art Bell:  
-Well, I'm old. I'm seventy, so I can remember the very, very early days of radio. I remember the first television in the house, and I'm still alive. So a hell of a lot has happened. I am now holding in my hand an iPhone 6, and it has technology that was probably I don't know maybe a hundred times a thousand times, or even greater than that, greater than what the astronauts had when we went to the moon.
+Well, I'm old. I'm 70, so I can remember the very, very early days of radio. I remember the first television in the house, and I'm still alive. So a hell of a lot has happened. I am now holding in my hand an iPhone 6, and it has technology that was probably I don't know maybe a hundred times a thousand times, or even greater than that, greater than what the astronauts had when we went to the moon.
 
 [00:31:45] Jim Elvidge:  
 Yep, absolutely.

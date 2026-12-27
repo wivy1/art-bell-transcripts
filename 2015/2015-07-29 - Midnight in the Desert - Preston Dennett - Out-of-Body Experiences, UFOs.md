@@ -1702,7 +1702,7 @@ Trust me on this. It's worth joining, becoming a Time Traveler, and downloading 
 No worries. Thank you so much, Art.
 
 [01:44:39] Art Bell:  
-All right. Take care. That's really neat. I mean, can you remember what you felt like at ten?
+All right. Take care. That's really neat. I mean, can you remember what you felt like at 10?
 
 [01:44:47] Preston Dennett:  
 Well, not as well as I would like, but you can connect with it through the out-of-body thing for sure.
@@ -1846,7 +1846,7 @@ Oh, we definitely are what's next. Hi, everybody. I'm Art Bell. This is Midnight
 Yes.
 
 [01:56:52] Art Bell:  
-I mean that's what the one caller said, right? He was ten,
+I mean that's what the one caller said, right? He was 10,
 
 [01:56:56] Preston Dennett:  
 Right? It's really startling when it first happens. You're like, what's going on? But yeah, you can travel to the past or the future. I think the future is a little bit harder because you get probable realities, and you're not sure if these things are going to happen or not. But you can try to travel to the past. I tried to see the Titanic, but I was not successful.

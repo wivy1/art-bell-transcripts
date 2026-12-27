@@ -983,7 +983,7 @@ Good to see you. Thanks for taking my call.
 Thanks for making it.
 
 [02:35:42] Caller 1 (Bev):  
-Back in 1975, we're talking about UFO sightings, and I was just wondering if anybody had reported a UFO that kind of looked like, if you remember the kids' game of ball and jack. I experienced seeing one that looked like that, and it spun around in the middle, and on each end had little different-colored lights flashing. And it was just above the treetop, and it was in September because I just went back to school. I was thirteen.
+Back in 1975, we're talking about UFO sightings, and I was just wondering if anybody had reported a UFO that kind of looked like, if you remember the kids' game of ball and jack. I experienced seeing one that looked like that, and it spun around in the middle, and on each end had little different-colored lights flashing. And it was just above the treetop, and it was in September because I just went back to school. I was 13.
 
 [02:36:11] Art Bell:  
 Where are you? Where are you in Georgia?

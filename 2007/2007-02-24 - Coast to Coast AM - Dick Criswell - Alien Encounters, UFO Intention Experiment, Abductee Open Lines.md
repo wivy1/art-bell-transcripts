@@ -422,7 +422,7 @@ Actually, it started when I was age 6, but at 17, I started investigating and re
 How old are you now?
 
 [00:42:46] Dick Criswell:  
-I am almost sixty.
+I am almost 60.
 
 [00:42:49] Art Bell:  
 Okay, so we're about the same age. You've been doing this all your life, then?

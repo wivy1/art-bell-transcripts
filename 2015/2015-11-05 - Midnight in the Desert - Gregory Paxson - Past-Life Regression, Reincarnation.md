@@ -142,7 +142,7 @@ Wow!
 At any rate, when I look at the requirements and the hoops I'm supposed to jump through, I don't know whether to feel embarrassed or offended. They don't make a lot of sense.
 
 [00:17:17] Art Bell:  
-Yeah, you're actually about my age. You're seventy, right?
+Yeah, you're actually about my age. You're 70, right?
 
 [00:17:21] Gregory Paxson:  
 Yeah.
@@ -1699,7 +1699,7 @@ Okay. I use the name of the person of the client.
 I get it right.
 
 [01:43:16] Gregory Paxson:  
-And then they'll describe looking, usually looking down, and I'll ask them, you know, where are you looking at them from? A person. Very often, a child. Very often, very young, one or two or three years old, but it could be an adult. And then I'll ask them if there's a time when they get closer, and they will say yes. And then I'll also ask, is there something about them that attracted your attention? Yes or no. And there's usually a yes, and some reason is given. In one case, I remember vividly, the answer was as he looked down at this little one and a half or two year old girl, he said, "Happy." He was attracted to her happiness and got into her body and had been riding around with her for you know all those years until she was forty when I did the session with her. But when that shows up, then the past life the person has described belongs to the entity that's been riding around with them, and not to the person I'm working with.
+And then they'll describe looking, usually looking down, and I'll ask them, you know, where are you looking at them from? A person. Very often, a child. Very often, very young, one or two or three years old, but it could be an adult. And then I'll ask them if there's a time when they get closer, and they will say yes. And then I'll also ask, is there something about them that attracted your attention? Yes or no. And there's usually a yes, and some reason is given. In one case, I remember vividly, the answer was as he looked down at this little one and a half or two year old girl, he said, "Happy." He was attracted to her happiness and got into her body and had been riding around with her for you know all those years until she was 40 when I did the session with her. But when that shows up, then the past life the person has described belongs to the entity that's been riding around with them, and not to the person I'm working with.
 
 [01:44:23] Art Bell:  
 All right, leads me to another question, and that is: Have you encountered entities during regression? And by entity, I mean a spirit that is other than something that was at any time a human being.

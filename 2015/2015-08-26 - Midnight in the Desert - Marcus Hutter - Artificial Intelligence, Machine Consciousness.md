@@ -1256,7 +1256,7 @@ The really brightest researchers often have their great breakthroughs early on i
 Sure.
 
 [02:16:42] Marcus Hutter:  
-So you can push it, but it is true. The intellectual capacity seems to drop down quickly. So, in a sense, I was twenty-nine when I had my great breakthrough, and since then, it's going down. If you want to.
+So you can push it, but it is true. The intellectual capacity seems to drop down quickly. So, in a sense, I was 29 when I had my great breakthrough, and since then, it's going down. If you want to.
 
 [02:16:56] Art Bell:  
 Okay, I was wondering how you would answer that. On the phone in Winter Haven, wherever that is. You're on the air. Hi.

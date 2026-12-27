@@ -866,7 +866,7 @@ Exactly. I got in the car. I left the last specialist, and my husband and I got 
 Oh my.
 
 [00:48:40] Pamela Reynolds:  
-And the dispensation of our three children, who were, of course, my eldest was twelve, and my baby was seven, not quite eight.
+And the dispensation of our three children, who were, of course, my eldest was 12, and my baby was seven, not quite eight.
 
 [00:48:47] Art Bell:  
 How did you face? How did you handle the news and the prospect that you were going to die?
@@ -884,7 +884,7 @@ My baby was seven.
 Oh, okay.
 
 [00:49:17] Pamela Reynolds:  
-And my oldest child had just turned twelve.
+And my oldest child had just turned 12.
 
 [00:49:20] Art Bell:  
 Oh my!

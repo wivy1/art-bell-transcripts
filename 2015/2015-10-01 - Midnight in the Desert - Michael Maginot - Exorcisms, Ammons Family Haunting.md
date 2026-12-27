@@ -370,10 +370,10 @@ There's three children.
 Three.
 
 [00:51:59] Michael Maginot:  
-The two boys are. They were right in the time of their birthdays, so it was like one was like seven, turning to eight. The other one was nine, turning to ten, and then one was the girl, was the oldest, was eleven, turning to twelve. Their birthdays were right around that time.
+The two boys are. They were right in the time of their birthdays, so it was like one was like 7, turning to 8. The other one was 9, turning to 10, and then one was the girl, was the oldest, was 11, turning to 12. Their birthdays were right around that time.
 
 [00:52:19] Art Bell:  
-Seven, nine, and eleven. Okay, and you're saying that this demon jumped between all of these children back and forth?
+7, 9, and 11. Okay, and you're saying that this demon jumped between all of these children back and forth?
 
 [00:52:27] Michael Maginot:  
 Yeah, it would kind of jump from one to the other when it was active, and it also we originally found it stemmed from the mother, but no one kind of knew it at that time, but and so when like when one boy got thrown against the wall, he would kind of fall asleep, and they couldn't wake him up.

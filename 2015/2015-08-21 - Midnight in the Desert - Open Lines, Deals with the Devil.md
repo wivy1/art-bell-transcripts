@@ -1609,7 +1609,7 @@ I just wanted to know if you had seen a movie called. It's a time travel movie c
 Why doesn't that sound familiar? The premise?
 
 [01:06:25] Caller 17 (Jason):  
-Basically, a family has the ability to time travel, and I guess like when the male turns eighteen, his dad tells him that he can go back in time.
+Basically, a family has the ability to time travel, and I guess like when the male turns 18, his dad tells him that he can go back in time.
 
 [01:06:39] Art Bell:  
 Huh.
@@ -2693,7 +2693,7 @@ So, when I was a kid, my dad used to go and he'd have to make deliveries real la
 Right,
 
 [01:48:01] Caller 30 (Michelle):  
-He'd have to go deliver them real late at night. So he'd put me in his truck, and off we'd go at you know, one, two in the morning. And I would sit there in the truck and wait while he was talking over the plans and everything. And he'd be listening to you, and I mean, I'm maybe you know eleven, twelve, that kind of range, listening to you talking about aliens, and you used to scare the crap out of me. But I loved it, and now you know, listening to you again, and then going back and listening to those old shows.
+He'd have to go deliver them real late at night. So he'd put me in his truck, and off we'd go at you know, one, two in the morning. And I would sit there in the truck and wait while he was talking over the plans and everything. And he'd be listening to you, and I mean, I'm maybe you know 11, 12, that kind of range, listening to you talking about aliens, and you used to scare the crap out of me. But I loved it, and now you know, listening to you again, and then going back and listening to those old shows.
 
 [01:48:36] Art Bell:  
 Not much has changed.

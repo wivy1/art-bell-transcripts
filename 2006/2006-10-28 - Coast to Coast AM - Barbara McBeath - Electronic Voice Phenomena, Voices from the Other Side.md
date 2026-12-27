@@ -813,7 +813,7 @@ Congratulations.
 Thank you. I'm quite excited about it. I know a lot of people in my lifetime that didn't make it to this age, so.
 
 [01:19:09] Art Bell:  
-There you go. I'm sixty-one. I know the feeling when you begin seeing your friends go.
+There you go. I'm 61. I know the feeling when you begin seeing your friends go.
 
 [01:19:13] Barbara McBeath:  
 Huh.

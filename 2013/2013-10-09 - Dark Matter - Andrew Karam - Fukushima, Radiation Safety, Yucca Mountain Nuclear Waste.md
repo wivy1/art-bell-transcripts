@@ -71,7 +71,7 @@ Okay, Andy, Andy, it is.
 so I keep getting this cascading amount of bad news about Fukushima, Andy, and so my first question, no, you know what? What's it like to work in a nuclear sub?
 
 [00:12:33] Andrew Karam:  
-Well, I've got to tell you, there were times that we would be out there, and I would just-and this was even after I'd been doing it for a couple years-and I'd be thinking, like, boy, how cool is Yeah, yeah. There were parts of it. To be honest with you, the military life. There are parts of it that just aren't that much fun. But even with those parts of it, I was sitting there thinking, how many? At the time, I was twenty-five or twenty-six. I hadn't finished college. I was just thinking, how many people are there out there my age who are supervising the operation of a nuclear reactor plant while spying on the Soviets?
+Well, I've got to tell you, there were times that we would be out there, and I would just-and this was even after I'd been doing it for a couple years-and I'd be thinking, like, boy, how cool is Yeah, yeah. There were parts of it. To be honest with you, the military life. There are parts of it that just aren't that much fun. But even with those parts of it, I was sitting there thinking, how many? At the time, I was 25 or 26. I hadn't finished college. I was just thinking, how many people are there out there my age who are supervising the operation of a nuclear reactor plant while spying on the Soviets?
 
 [00:13:04] Art Bell:  
 Oh, that's what you were doing. You were actually the plant supervisor.

@@ -1369,7 +1369,7 @@ So it's been pretty bad the past few weeks. But everybody's telling me at the sc
 Well, you are totally my first call from mainland China, so very cool.
 
 [01:31:56] Caller 17 (Tom):  
-Yeah, it is. I mean, I'm you know I'm a little long in the tooth. Most people taking these jobs are in their you know late twenties, thirties. I'm close to fifty two. So
+Yeah, it is. I mean, I'm you know I'm a little long in the tooth. Most people taking these jobs are in their you know late twenties, thirties. I'm close to 52. So
 
 [01:32:08] Art Bell:  
 That's okay.

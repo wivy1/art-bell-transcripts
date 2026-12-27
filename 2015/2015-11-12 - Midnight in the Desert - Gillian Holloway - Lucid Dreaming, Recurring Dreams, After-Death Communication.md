@@ -720,7 +720,7 @@ Yeah, and the things that happen are not typical for what one would expect. A lo
 I like that.
 
 [00:52:22] Gillian Holloway:  
-Yeah, and nobody expects that. See, they expect grandma to be ninety, and she's now thirty, and she's very beautiful and has quite a sparkle in her eye. And so, this is something that I've heard from thousands of people, and none of them expected it.
+Yeah, and nobody expects that. See, they expect grandma to be 90, and she's now 30, and she's very beautiful and has quite a sparkle in her eye. And so, this is something that I've heard from thousands of people, and none of them expected it.
 
 [00:52:41] Art Bell:  
 Well, when I talk to people who speak of the afterlife, they do say that you regain your youth when you were at your best, whatever that was, and you regain that in the next life. So, I guess that would make sense. But, and really, what you have said adds to the validity of your story because why would you dream of Grandma being young and actually have trouble, probably even recognizing her until you realize, "Oh my God, that's Grandma, and you look great, young"? So that sort of adds to the validity of the whole thing about the afterlife.
