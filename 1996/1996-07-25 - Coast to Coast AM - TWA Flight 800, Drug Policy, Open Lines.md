@@ -3978,7 +3978,7 @@ Yeah, yeah, then it's man. It's called manslaughter.
 Huh.
 
 [02:59:05] Art Bell:  
-And and we don't levy the death penalty for manslaughter. Only for first degree murder, premeditated. planned murder. Uh huh. Okay.
+And and we don't levy the death penalty for manslaughter. Only for first degree murder, premeditated, planned murder. Uh huh. Okay.
 
 [02:59:17] Caller 47:  
 Okay.

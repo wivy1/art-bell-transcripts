@@ -1199,7 +1199,7 @@ And he's got about 160 or so, as far as the ones we didn't get back, about 160 o
 No question about it. Listen, do you see it? If we kill Osama or otherwise incapacitate him, hopefully permanently, is it going to be an end to terrorism, or has all this really just begun?
 
 [01:17:44] Sean David Morton:  
-It's all just begun. The situation in Afghanistan and Bin Laden, I predict, will be over in approximately from the September 11th date, will be over in approximately eight months. So we're looking at that phase going down in. March, April, but already, as I as we talked about on the September program, I said that this was going to be Afghanistan first, then we were going to go after Saddam. And already, Fox, CNN, MSNBC, everybody's talking about what a threat Saddam is.
+It's all just begun. The situation in Afghanistan and Bin Laden, I predict, will be over in approximately from the September 11th date, will be over in approximately eight months. So we're looking at that phase going down in March, April, but already, as I as we talked about on the September program, I said that this was going to be Afghanistan first, then we were going to go after Saddam. And already, Fox, CNN, MSNBC, everybody's talking about what a threat Saddam is.
 
 [01:18:15] Art Bell:  
 I know,

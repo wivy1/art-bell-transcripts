@@ -908,7 +908,7 @@ We've dropped almost all of our initiative projects. In fact, we've dropped ever
 Oh, listen, I was in Israel while Netanyahu was going through public relations hell because of what happened. So yes, I'm familiar.
 
 [01:15:39] Edward A. Dames:  
-What we did was identify the actual agent, the actual. Agent, the actual item that he was attacked with, what the Israelis used in that attack, and we remote viewed that, and we're going to post a very good session.
+What we did was identify the actual agent, the actual agent, the actual item that he was attacked with, what the Israelis used in that attack, and we remote viewed that, and we're going to post a very good session.
 
 [01:15:56] Art Bell:  
 Can you tell us a little bit of what I remember is that the victim claimed that somebody walked by him or up to him and sprayed him with something, and then the symptoms began. Found himself in a hospital, life-threatening situation, but apparently they didn't get the spray, you know, in the right place or enough of it or whatever.

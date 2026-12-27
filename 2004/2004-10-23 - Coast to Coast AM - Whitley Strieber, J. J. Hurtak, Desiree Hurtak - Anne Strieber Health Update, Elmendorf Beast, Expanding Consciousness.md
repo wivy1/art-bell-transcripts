@@ -888,7 +888,7 @@ Well, in 1973, I wrote this book, The Book of Knowledge: The Keys of Enoch, and 
 Okay. All right, and I'm sure we have a link on that on our website tonight. But once again, for those who may miss it or whatever, give them the website again.
 
 [01:56:47] J. J. Hurtak:  
-Keys, like what you carry to open a lock on the door. Keys of Enoch, E-N-O-C-H. Dot org, O-R-G. And if they use that, they'll see a menu of various. Selections, both dealing with visual research documents as well as scientific papers, as well as music that's very very important.
+Keys, like what you carry to open a lock on the door. Keys of Enoch, E-N-O-C-H. Dot org, O-R-G. And if they use that, they'll see a menu of various selections, both dealing with visual research documents as well as scientific papers, as well as music that's very very important.
 
 [01:57:12] Art Bell:  
 All right, doctor. People are always asking for timetables, and I'm no different. I look at the world around me right now, and I see the north and the south part of our world melting. I see changes in sea currents and weather patterns, and all of this appears to be accelerating very quickly. And so maybe you would be the person to ask: Is there a way to put a timetable to how rough all of this is going to get, and how soon it's going to get past the tolerable level?
