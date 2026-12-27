@@ -1178,7 +1178,13 @@ It doesn't scare me at all. I'm excited by it, and I want to know everything I c
 I know, but you're a woman of science. East of the Rockies, you're on the air with our woman of science. Listen now.
 
 [02:00:36] Caller 9:  
-Yes, I'm listening to 1200 WOAI. Okay. And my question for Linda is in the discoveries. It talks about the shape of the cross, the symbol of the cross. Have you ever heard of anybody talked about the possibility of a connection with the Great Pyramid of Giza? And how the shape of the cross, and I don't know if you've heard of super logic before, but excuse me, where the shape of the cross represents where you have the multiple string dimensions, and so like from one dimension it would cross over into another dimension, and I'll get off the air. Thanks.
+Yes, I'm listening to 1200 WOAI.
+
+[02:00:40] Art Bell:  
+Okay.
+
+[02:00:41] Caller 9:  
+And my question for Linda is in the discoveries. It talks about the shape of the cross, the symbol of the cross. Have you ever heard of anybody talked about the possibility of a connection with the Great Pyramid of Giza? And how the shape of the cross, and I don't know if you've heard of super logic before, but excuse me, where the shape of the cross represents where you have the multiple string dimensions, and so like from one dimension it would cross over into another dimension, and I'll get off the air. Thanks.
 
 [02:01:27] Art Bell:  
 All right, Linda.

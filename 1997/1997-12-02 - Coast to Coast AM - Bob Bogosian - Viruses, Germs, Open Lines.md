@@ -282,13 +282,25 @@ Oh hi.
 Oh hi.
 
 [00:27:55] Caller 5 (Shama):  
-I had to turn the radio down. That's true. I just wanted to call to say I'm calling from Nashville, Tennessee. This is Shama. I sent you a fax while ago because I just wanted to see if it would work. WTN. Okay, yeah. I wanted to say thank you very much for having that lady Carol Dennis on.
+I had to turn the radio down.
+
+[00:27:57] Art Bell:  
+That's true.
+
+[00:27:58] Caller 5 (Shama):  
+I just wanted to call to say I'm calling from Nashville, Tennessee. This is Shama. I sent you a fax while ago because I just wanted to see if it would work.
+
+[00:28:05] Art Bell:  
+WTN.
+
+[00:28:06] Caller 5 (Shama):  
+Okay, yeah. I wanted to say thank you very much for having that lady Carol Dennis on.
 
 [00:28:13] Art Bell:  
 You're welcome.
 
 [00:28:13] Caller 5 (Shama):  
-I have I talked to her and contacted her, and she is a very fantastic person. And that's basically all I wanted to say.
+I talked to her and contacted her, and she is a very fantastic person. And that's basically all I wanted to say.
 
 [00:28:23] Art Bell:  
 All right. So in a way, your phone call was like your fax.
