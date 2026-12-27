@@ -1933,10 +1933,10 @@ You bet.
 And for us to receive that, some other species would have to be in that kind of a span, right at the exact same time we are.
 
 [02:00:24] Art Bell:  
-And of course, we may well pass the need for that kind of communication radiation within another 100 years or so,
+And of course, we may well pass the need for that kind of communication radiation within another 100 years or so, Doctor.
 
 [02:00:32] Alan Hale:  
-Doctor. Yeah, and there's no way to know that. And how typical are we? We don't know that either.
+Yeah, and there's no way to know that. And how typical are we? We don't know that either.
 
 [02:00:36] Art Bell:  
 Great, Doctor. It has been a pleasure, and I would like to have you back again and again as the comet does its thing over the next couple of months. So if you would agree to that, we'd love to have you back.
@@ -2365,10 +2365,16 @@ Really? Well, none of us, none of us, want to think of you that way. So,
 Oh, and you know, if I stare in the mirror while listening to your show, I can see you.
 
 [02:31:24] Art Bell:  
-Ha! Right. Mirror Mirror gazing is a kind of a weird thing. On our HAARP report line, you're on the air. Hello.
+Ha! Right. Mirror gazing is a kind of a weird thing. On our HAARP report line, you're on the air. Hello.
 
 [02:31:35] Caller 15 (Larry):  
-Hi. Hi. Good morning, Harp.
+Hi.
+
+[02:31:36] Art Bell:  
+Hi.
+
+[02:31:36] Caller 15 (Larry):  
+Good morning, Art.
 
 [02:31:37] Art Bell:  
 Good morning.
@@ -2383,45 +2389,63 @@ Yes, sir.
 I don't have a recording, but I got a stethoscope in my hand. I think you probably hear it over the phone. You want to listen to it? My heart.
 
 [02:31:46] Art Bell:  
-Well, you want to know? Well, well, the HAARP is not transmitting now, sir. So, how would you do that unless you had it on tape?
+Well-
+
+[02:31:47] Caller 15 (Larry):  
+You want to know?
+
+[02:31:48] Art Bell:  
+Well, well, the HAARP is not transmitting now, sir. So, how would you do that unless you had it on tape?
 
 [02:31:56] Caller 15 (Larry):  
 You can hear it over the phone. I'll just put it up to my heart and put it on the telephone.
 
 [02:32:00] Art Bell:  
-Oh, no, not heart, sir. HAARP, HAARP, HAARP, HAARP. Okay, that's the Ionospheric Research Facility. Not what beats in your chest. We assume that since you are talking to us, that that continues to be reasonably faithfully, and we don't need to hear it. This is the HAARP test in Alaska. So, there we have another case of somebody not listening adequately to what I've been saying on my HAARP line. You're on the air. Hello. There we have another case of somebody. Hello there. Going on. Hello. Hello. Turn your radio off, please. I had it going, and I can't. I cannot deal with people who have their radios on on my HAARP line. You're on the air. Hello.
+Oh, no, not heart, sir. HAARP, HAARP, HAARP, HAARP. Okay, that's the Ionospheric Research Facility. Not what beats in your chest. We assume that since you are talking to us, that that continues to beat reasonably faithfully, and we don't need to hear it. This is the HAARP test in Alaska. So, there we have another case of somebody not listening adequately to what I've been saying on my HAARP line. You're on the air. Hello. Hello there. Going once.
 
-[02:32:52] Caller 16:  
+[02:32:38] Caller 16:  
+Hello?
+
+[02:32:39] Art Bell:  
+Hello?
+
+[02:32:40] Caller 16:  
+Hello?
+
+[02:32:40] Art Bell:  
+Turn your radio off, please. I had it going, and I can't. I cannot deal with people who have their radios on on my HAARP line. You're on the air. Hello.
+
+[02:32:52] Caller 17:  
 Art Bell?
 
 [02:32:52] Art Bell:  
 Yes.
 
-[02:32:53] Caller 16:  
+[02:32:53] Caller 17:  
 Wow, man! I can't believe I got through.
 
 [02:32:55] Art Bell:  
 Wow, man! You're here.
 
-[02:32:56] Caller 16:  
+[02:32:56] Caller 17:  
 I'm on the air right now, really. Okay, I'm sorry. I'm like being an idiot.
 
 [02:33:00] Art Bell:  
 What can I do to convince you?
 
-[02:33:02] Caller 16:  
+[02:33:02] Caller 17:  
 Oh, I believe you.
 
 [02:33:03] Art Bell:  
 Okay.
 
-[02:33:03] Caller 16:  
+[02:33:03] Caller 17:  
 I believe you. Wow. I just it just rang once. I couldn't believe it.
 
 [02:33:06] Art Bell:  
 I know it's because I've got this line open for.
 
-[02:33:09] Caller 16:  
+[02:33:09] Caller 17:  
 Oh yeah. Okay. Well, I'd like to say hi to my wife. She's working right now. Probably lis-
 
 [02:33:12] Unknown Speaker 1 (recording):  
@@ -2430,25 +2454,25 @@ First-time callers call area 702-727-1222.
 [02:33:18] Art Bell:  
 Oh, you're not allowed...
 
-[02:33:18] Caller 16:  
+[02:33:18] Caller 17:  
 Oh, I’m sorry, I said my last name.
 
 [02:33:19] Art Bell:  
 Hold it. Now see, you gave your last name. You're, you're really having a problem here.
 
-[02:33:22] Caller 16:  
+[02:33:22] Caller 17:  
 You bleep that out?
 
 [02:33:23] Art Bell:  
 Slow down. I bleeped it out. Take a nice deep breath. Turn your radio off.
 
-[02:33:28] Caller 16:  
+[02:33:28] Caller 17:  
 Oh, it's off.
 
 [02:33:29] Art Bell:  
 Good. Now, did you hear HAARP? Do you have a HAARP report for us?
 
-[02:33:33] Caller 16:  
+[02:33:33] Caller 17:  
 No, I did not hear HAARP.
 
 [02:33:35] Art Bell:  
@@ -2457,157 +2481,157 @@ Okay. Goodbye. Thanks for the call. He said hello to his wife. He gave his last 
 [02:33:48] Art Bell:  
 I'm holding this line open for people who have a HAARP report. Please, please. First-time caller li- no, HAARP line. You're on the air. Hello.
 
-[02:33:59] Caller 17:  
+[02:33:59] Caller 18:  
 Hello, Art.
 
 [02:34:00] Art Bell:  
 Do you have a HAARP report?
 
-[02:34:02] Caller 17:  
+[02:34:02] Caller 18:  
 No, I just want-
 
 [02:34:02] Art Bell:  
 Ah, goodbye. East of the Rockies. You're on the air. Hello.
 
-[02:34:06] Caller 18:  
+[02:34:06] Caller 19:  
 Hi, Art.
 
 [02:34:06] Art Bell:  
 Yes, sir.
 
-[02:34:07] Caller 18:  
+[02:34:07] Caller 19:  
 Oh, just a couple of weeks ago, you had a gentleman on named David John Oates.
 
 [02:34:12] Art Bell:  
 Ah, yes.
 
-[02:34:13] Caller 18:  
+[02:34:13] Caller 19:  
 About reverse speech.
 
 [02:34:14] Art Bell:  
 Yes. Uh huh.
 
-[02:34:16] Caller 18:  
+[02:34:16] Caller 19:  
 And when I thought, like my first thought last night listening to Major Ed Dames was that, I think I'd really like to hear that what he had to say reversed.
 
 [02:34:27] Art Bell:  
 Ah, so you want to hear reversals on Major Dames? Well, I am sure that David got that show, but
 
-[02:34:35] Caller 18:  
+[02:34:35] Caller 19:  
 Mm-hmm.
 
 [02:34:35] Art Bell:  
 to do the reversals and to go through, you know, like a four-hour show, for example, is going to take him some time. So we will, I'm sure, given time, get the reversals on Major Dames.
 
-[02:34:47] Caller 18:  
+[02:34:47] Caller 19:  
 Yeah, I think that that that very very well may prove to be interesting, to say the least.
 
 [02:34:55] Art Bell:  
 Well, maybe you'd be surprised. I mean, maybe you're expecting reversals to show deception, right?
 
-[02:35:03] Caller 18:  
+[02:35:03] Caller 19:  
 Well, there's not not at all. No, not at all. It's just that there seem to be a few things that he
 
-[02:35:10] Caller 18:  
+[02:35:10] Caller 19:  
 Seemed kind of reluctant reluctant to totally give information on, which I'm not saying he's trying to be deceptive, but
 
-[02:35:16] Caller 18:  
+[02:35:16] Caller 19:  
 Such as like the South Pacific location,
 
 [02:35:19] Art Bell:  
 Yes,
 
-[02:35:20] Caller 18:  
+[02:35:20] Caller 19:  
 Things like that that he was trying not to say.
 
 [02:35:23] Art Bell:  
 Yeah, so that maybe in reversal he'll be saying, "See you on Tahiti."
 
-[02:35:30] Caller 18:  
+[02:35:30] Caller 19:  
 Who knows?
 
 [02:35:31] Art Bell:  
 Yeah, all right.
 
-[02:35:32] Caller 18:  
+[02:35:32] Caller 19:  
 Well, I'm kind of thinking if I go to Vancouver, I might be kind of cold most of the time.
 
 [02:35:37] Art Bell:  
-That's right. You might. All right. On my HAARP line, you're on the air, Top Ody Morning.
+That's right. You might. All right. On my HAARP line, you're on the air, Top o' the morning.
 
-[02:35:42] Caller 19:  
+[02:35:42] Caller 20:  
 Hi. How you doing?
 
 [02:35:43] Art Bell:  
 I'm doing all right. Where are you?
 
-[02:35:45] Caller 19:  
+[02:35:45] Caller 20:  
 Spokane, Washington.
 
 [02:35:45] Art Bell:  
 Spokane, Washington.
 
-[02:35:47] Caller 19:  
+[02:35:47] Caller 20:  
 Yeah. Great show, Art.
 
 [02:35:48] Art Bell:  
 Thank you.
 
-[02:35:49] Caller 19:  
+[02:35:49] Caller 20:  
 Yeah, I don't have anything solid about HAARP, but I have some information from a natural point of view.
 
 [02:35:57] Art Bell:  
 You didn't hear HAARP?
 
-[02:35:58] Caller 19:  
+[02:35:58] Caller 20:  
 No, I didn't.
 
 [02:35:59] Art Bell:  
 Oh, sir! Now this line is just open for people who have Harper, who actually heard HAARP, or better yet, have a tape recording of it.
 
-[02:36:06] Caller 19:  
+[02:36:06] Caller 20:  
 But I live on a farm, and I saw the results of some of what I think was happening in a natural state.
 
 [02:36:13] Art Bell:  
 You mean when HAARP was transmitting?
 
-[02:36:14] Caller 19:  
+[02:36:14] Caller 20:  
 Exactly.
 
 [02:36:15] Art Bell:  
 Well, what?
 
-[02:36:17] Caller 19:  
+[02:36:17] Caller 20:  
 Well, I live on a farm, and we have animals. We have horses and goats, and so on and so forth. Now, when this was supposedly happening, and I had forgotten that the testing was going to be happening.
 
 [02:36:27] Art Bell:  
 Yes.
 
-[02:36:27] Caller 19:  
+[02:36:27] Caller 20:  
 Yesterday, there was some very bizarre behavior on the farm. The goats and the horses, even though it was a very nice day, except for a little wind. I mean, it was sunny and everything.
 
 [02:36:36] Art Bell:  
 Yes.
 
-[02:36:37] Caller 19:  
+[02:36:37] Caller 20:  
 They wouldn't come out of the barn.
 
 [02:36:39] Art Bell:  
 So during the time that HAARP was testing, your horses wouldn't come out of the barn.
 
-[02:36:43] Caller 19:  
+[02:36:43] Caller 20:  
 Exactly.
 
 [02:36:44] Art Bell:  
 Did you? Do you? Do you know, sir? Do you know, sir? Do you know, sir? What happens when you cross a chicken with a quail?
 
-[02:36:52] Caller 19:  
+[02:36:52] Caller 20:  
 What?
 
 [02:36:53] Art Bell:  
 Or a quail with a chicken?
 
-[02:36:54] Caller 19:  
+[02:36:54] Caller 20:  
 No.
 
 [02:36:55] Art Bell:  
@@ -2621,445 +2645,445 @@ Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1
 [02:37:55] Art Bell:  
 Once again, here I am. Finally, I've connected with somebody who recorded the HAARP signal. Now he's in Oregon. I think he's in Oregon anyway. Let's find out. Are you there, sir?
 
-[02:38:09] Caller 20:  
+[02:38:09] Caller 21:  
 Yes, I am. Hi, Art.
 
 [02:38:10] Art Bell:  
 Hi. Where are you?
 
-[02:38:12] Caller 20:  
+[02:38:12] Caller 21:  
 Art, in Eugene, Oregon, listening to- on the mighty blowtorch KEX 1190, 50,000 watts.
 
 [02:38:19] Art Bell:  
 Oh boy, that's a way to do a station ID. All right. So you heard HAARP, albeit somewhat weakly there, I take it.
 
-[02:38:25] Caller 20:  
+[02:38:25] Caller 21:  
 Well, it came in about six pounds here in Eugene on sixty nine ninety, but I couldn't get it at all on thirty four hundred.
 
 [02:38:35] Art Bell:  
 All right. Well, let's hear what you got.
 
-[02:38:37] Caller 20:  
+[02:38:37] Caller 21:  
 Yeah. Okay. Here we go.
 
 [02:39:06] Art Bell:  
 That's it. You're listening to HAARP. All right, all right, all right. I'm going to hold it there because I don't want to. I don't want to give the entire message. We gave a portion of it there, and he's still going. But I very, very much appreciate that. That, ladies and gentlemen, was HAARP. Obviously heard with some background noise. Some sort of it sounded like electrical noise in the background, but it was quite clear, and quite obviously was indeed the transmission. Congratulations, sir. You got it.
 
-[02:40:02] Caller 20:  
+[02:40:02] Caller 21:  
 Oh, okay.
 
 [02:40:03] Art Bell:  
 All right.
 
-[02:40:04] Caller 20:  
+[02:40:04] Caller 21:  
 Thank you, sir.
 
 [02:40:04] Art Bell:  
 Thank you very much. Many of you have no idea. That was cool. Anybody from Hawaii? Let me try that. What the hell? I'm into punishment. My West of the Rockies line. If you recorded HAARP in Hawaii, and my understanding is that it's slammed in Hawaii, and that's or even out in the Pacific. Try me on the West of the Rockies line, or even the international line. Let me give both: 1-800-618-8255, 1-800-618-8255, or internationally. Ah, if you heard it way out in the Pacific, if it was that strong in Hawaii, then it may have been propagating toward the south and west instead of the east. Very interesting. The international line here is 800-893-0903, 800-893-0903. West of the Rockies, you're on the air. Hi. Hello there. Well, you know what? I think that's somebody's idea of what HAARP probably should sound like. That is not HAARP. That is an idiot. And that is not HAARP. What you heard previously was indeed HAARP, but it shows you that there are many minds out there with obviously too much time upon their hands. Wildcard line, you're on the air. Hi.
 
-[02:41:44] Caller 21:  
+[02:41:44] Caller 22:  
 Yes, I'd like to talk to you about the Hale-Bopp comet.
 
 [02:41:47] Art Bell:  
 Yes, sir.
 
-[02:41:49] Caller 21:  
+[02:41:49] Caller 22:  
 I think it's incredible. I'm calling from the Midwest, and I've seen it just briefly The first few times that it was out, and yesterday it was awesome, very clear.
 
 [02:42:06] Art Bell:  
 Well, you're absolutely right about that, sir, and thank you. Maybe that encouraged somebody else to walk outside. He's right. It's awesome. It's incredible. It's all of those things. The Hale-Bopp comet is something you had better get out and see, or you're going to be kicking yourself for a long time. And about an hour from now, or even beginning pretty pretty soon, I should walk out. Maybe I will in my next break and see if I can see it. I'll do that at the bottom of the hour. I'll walk out and see if I can see it. It's an amazing thing to behold. Absolutely amazing. Wildcard line, you're on the air. Hi.
 
-[02:42:45] Caller 22:  
+[02:42:45] Caller 23:  
 All right, let me get my radio.
 
 [02:42:46] Art Bell:  
 Get that radio. Turn that sucker off.
 
-[02:42:48] Caller 22:  
+[02:42:48] Caller 23:  
 And it's dead.
 
 [02:42:49] Art Bell:  
 Good. All right, where are you?
 
-[02:42:51] Caller 22:  
+[02:42:51] Caller 23:  
 I'm in Ashland.
 
 [02:42:53] Art Bell:  
 Ashland, Oregon. All right.
 
-[02:42:55] Caller 22:  
+[02:42:55] Caller 23:  
 So, hey, how you doing?
 
 [02:42:56] Art Bell:  
 Hey, I'm all right.
 
-[02:42:57] Caller 22:  
+[02:42:57] Caller 23:  
 I got a few things to ask you about. Number one is I'm a mutual fan of the great movie Twelve Monkeys.
 
 [02:43:03] Art Bell:  
 Oh, I love that
 
-[02:43:04] Caller 22:  
+[02:43:04] Caller 23:  
 Movie. The greatest movie I've ever seen. I love that movie. Just everything about it is just so wonderful. The music just goes perfect all the time. It's like, wow, man, you know.
 
 [02:43:10] Art Bell:  
 Yep.
 
-[02:43:11] Caller 22:  
+[02:43:11] Caller 23:  
 Really like it. And another thing, I don't know if I'm the only one who's noticed it, or maybe no one's mentioning it because it's too obvious. But am I the only person who realizes that JC is Charlie Liberal? Or is that a secret that I need to, like, not let out?
 
 [02:43:24] Art Bell:  
 No, no. I had several people who thought the same thing, and there were similarities in the tonal qualities of the voice,
 
-[02:43:33] Caller 22:  
+[02:43:33] Caller 23:  
 Uh-huh.
 
 [02:43:34] Art Bell:  
 and the sort of whiny aspect of the voice,
 
-[02:43:36] Caller 22:  
+[02:43:36] Caller 23:  
 Uh-huh.
 
 [02:43:37] Art Bell:  
 but it was not the same guy.
 
-[02:43:38] Caller 22:  
+[02:43:38] Caller 23:  
 No, I don't believe it. I'm sorry.
 
 [02:43:40] Art Bell:  
 Yeah,
 
-[02:43:40] Caller 22:  
+[02:43:40] Caller 23:  
 But I but I know you can't say that on the air because you need to keep your secrets, man. But that was Charlie Liberal.
 
 [02:43:44] Art Bell:  
 No, it
 
-[02:43:45] Caller 22:  
+[02:43:45] Caller 23:  
 Wasn't. Okay, well, okay.
 
 [02:43:46] Art Bell:  
 No, it wasn't. It really wasn't.
 
-[02:43:48] Caller 22:  
+[02:43:48] Caller 23:  
 Okay, but I got.
 
 [02:43:50] Art Bell:  
 Well, you obviously don't believe that. That's fine. That's cool. Believe whatever you want.
 
-[02:43:54] Caller 22:  
+[02:43:54] Caller 23:  
 We can agree to disagree, my friend.
 
 [02:43:55] Art Bell:  
 That's fine.
 
-[02:43:56] Caller 22:  
+[02:43:56] Caller 23:  
 Okay, I got another thing for you.
 
 [02:43:57] Art Bell:  
 What?
 
-[02:43:58] Caller 22:  
+[02:43:58] Caller 23:  
 Ah, one thing you don't say enough on the air. Have you ever considered how cool the word poop sounds?
 
 [02:44:02] Art Bell:  
 Poop, poop, poop, poop. Poop. I can say poop.
 
-[02:44:05] Caller 22:  
+[02:44:05] Caller 23:  
 Yeah, just sounds just fun to say. Every once in a while, you know, just
 
 [02:44:07] Art Bell:  
 Possible. Horse poop, cat poop, dog poop.
 
-[02:44:10] Caller 22:  
+[02:44:10] Caller 23:  
 Yeah.
 
 [02:44:11] Art Bell:  
 Poop.
 
-[02:44:11] Caller 22:  
+[02:44:11] Caller 23:  
 Dog poop, cat poop.
 
 [02:44:12] Art Bell:  
 Right. If you say any word enough times, it begins sound really poopy.
 
-[02:44:16] Caller 22:  
+[02:44:16] Caller 23:  
 Yeah, it does.
 
 [02:44:17] Art Bell:  
 All right, thank you. That was sort of fun. East of the Rockies, you're on the air.
 
-[02:44:23] Caller 23:  
+[02:44:23] Caller 24:  
 Whoa! I can't believe I get on.
 
 [02:44:24] Art Bell:  
 That's what everybody keeps saying.
 
-[02:44:26] Caller 23:  
+[02:44:26] Caller 24:  
 Art.
 
 [02:44:27] Art Bell:  
 Yes.
 
-[02:44:27] Caller 23:  
+[02:44:27] Caller 24:  
 It's like trying to talk to God. You're just never going to do it.
 
 [02:44:30] Art Bell:  
 No, it isn't.
 
-[02:44:32] Caller 23:  
+[02:44:32] Caller 24:  
 I got some big news for you, Art.
 
 [02:44:34] Art Bell:  
 Okay.
 
-[02:44:36] Caller 23:  
+[02:44:36] Caller 24:  
 I have, after my little weird adventures, a Bigfoot photo. Oh.
 
 [02:44:42] Art Bell:  
 That is big news. You have a Bigfoot
 
-[02:44:44] Caller 23:  
+[02:44:44] Caller 24:  
 Photo. Several of them. I've got one. My friend Ace has several more.
 
 [02:44:49] Art Bell:  
 Where are you?
 
-[02:44:51] Caller 23:  
+[02:44:51] Caller 24:  
 Arnold, Missouri.
 
 [02:44:52] Art Bell:  
 Arnold, Missouri.
 
-[02:44:53] Caller 23:  
+[02:44:53] Caller 24:  
 Missouri, but we didn't. We didn't get the photographs from around this town. We got them by a nearby town.
 
 [02:45:01] Art Bell:  
 A town near. Who can you can you tell me who took him?
 
-[02:45:05] Caller 23:  
+[02:45:05] Caller 24:  
 My friend Ace. After we had a little encounter, well, a couple encounters with the creature.
 
 [02:45:13] Art Bell:  
 How good is the photo?
 
-[02:45:17] Caller 23:  
+[02:45:17] Caller 24:  
 Let's see. Let me drag it out and let's see. Part of the face, the chest, the hand, the elbow, the rear end. It's trying to hide behind a tree.
 
 [02:45:31] Art Bell:  
 But you can see it.
 
-[02:45:32] Caller 23:  
+[02:45:32] Caller 24:  
 Right.
 
 [02:45:34] Art Bell:  
 I want it.
 
-[02:45:37] Caller 23:  
+[02:45:37] Caller 24:  
 I hope you got your address right. Actually, I sent you copy of my story.
 
 [02:45:42] Art Bell:  
 Well, I know, but a story is one thing, and a photo. I know
 
-[02:45:45] Caller 23:  
+[02:45:45] Caller 24:  
 Proof is something different.
 
 [02:45:46] Art Bell:  
 It certainly is. So, you want my address?
 
-[02:45:50] Caller 23:  
+[02:45:50] Caller 24:  
 Just a second. Getting pinned.
 
 [02:45:52] Art Bell:  
 Okay.
 
-[02:45:55] Caller 23:  
+[02:45:55] Caller 24:  
 Oh, by the way, Whitley Strieber has copied the story to and a couple dozen organizations.
 
 [02:46:01] Art Bell:  
 Does he have the photo?
 
-[02:46:03] Caller 23:  
+[02:46:03] Caller 24:  
 No, he doesn't.
 
 [02:46:03] Art Bell:  
 So nobody has a photo yet.
 
-[02:46:05] Caller 23:  
+[02:46:05] Caller 24:  
 No.
 
 [02:46:06] Art Bell:  
 I want it.
 
-[02:46:07] Caller 23:  
+[02:46:07] Caller 24:  
 Oh, Art, I want to give it to you so bad.
 
 [02:46:11] Art Bell:  
 Okay. You ready to copy my address?
 
-[02:46:13] Caller 23:  
+[02:46:13] Caller 24:  
 Just a second. I have part of it down already. Second, we're finding stupid things. Ah. I know this is frustrating. Ah, okay. Go ahead.
 
 [02:46:28] Art Bell:  
 Art Bell, you got that part right.
 
-[02:46:31] Caller 23:  
+[02:46:31] Caller 24:  
 Pretty much, yeah.
 
 [02:46:32] Art Bell:  
 Okay. Post Office Box. That's easy.
 
-[02:46:35] Caller 23:  
+[02:46:35] Caller 24:  
 Oh.
 
 [02:46:36] Art Bell:  
 P.O. Box.
 
-[02:46:39] Caller 23:  
+[02:46:39] Caller 24:  
 Yep.
 
 [02:46:40] Art Bell:  
 Four seven five five.
 
-[02:46:41] Caller 23:  
+[02:46:41] Caller 24:  
 Four seven five five.
 
 [02:46:43] Art Bell:  
 In. Are you ready?
 
-[02:46:45] Caller 23:  
+[02:46:45] Caller 24:  
 Yeah.
 
 [02:46:45] Art Bell:  
 Pahrump. Do you know how to spell Pahrump?
 
-[02:46:48] Caller 23:  
+[02:46:48] Caller 24:  
 I looked it up before in the road atlas.
 
 [02:46:52] Art Bell:  
 Really?
 
-[02:46:53] Caller 23:  
+[02:46:53] Caller 24:  
 Oh yeah, sure.
 
 [02:46:53] Art Bell:  
 All right. It's P A H, R U M P.
 
-[02:46:57] Caller 23:  
+[02:46:57] Caller 24:  
 Oh okay.
 
 [02:46:58] Art Bell:  
 Pahrump. Nevada.
 
-[02:47:01] Caller 23:  
+[02:47:01] Caller 24:  
 Okay.
 
 [02:47:01] Art Bell:  
 That's easier.
 
-[02:47:01] Caller 23:  
+[02:47:01] Caller 24:  
 My mom goes there. She works up to Las Vegas like a [unclear: smoker].
 
 [02:47:04] Art Bell:  
 That's fine. All right. Zip code eight nine zero four one.
 
-[02:47:08] Caller 23:  
+[02:47:08] Caller 24:  
 Eight nine
 
 [02:47:09] Art Bell:  
 Zero four one
 
-[02:47:11] Caller 23:  
+[02:47:11] Caller 24:  
 Dash. Dash. Got that.
 
 [02:47:13] Art Bell:  
 Four seven five five.
 
-[02:47:14] Caller 23:  
+[02:47:14] Caller 24:  
 Four seven, five, five. All right.
 
 [02:47:18] Art Bell:  
 All right.
 
-[02:47:18] Caller 23:  
+[02:47:18] Caller 24:  
 All right.
 
 [02:47:19] Art Bell:  
 All right. Send that sucker off. We'll put it up there for the world to see.
 
-[02:47:23] Caller 23:  
+[02:47:23] Caller 24:  
 You've ever lit.
 
 [02:47:24] Art Bell:  
 Include a copy of the story with it. All right.
 
-[02:47:27] Caller 23:  
+[02:47:27] Caller 24:  
 I think you probably got a copy of my entire book.
 
 [02:47:29] Art Bell:  
 Nevertheless.
 
-[02:47:31] Caller 23:  
+[02:47:31] Caller 24:  
 Do it anyway. Right.
 
 [02:47:31] Art Bell:  
 Okay.
 
-[02:47:33] Caller 23:  
+[02:47:33] Caller 24:  
 Okay. All
 
 [02:47:33] Art Bell:  
 Right. I'll look for that. The top sixteen signs that your cat may be planning to kill you. Sixteen seems mighty chummy with the dog. All of a sudden. Unexplained calls to Effie Bailey's nine hundred number on your bill. He actually does have your tongue. You find a stash of feline of Fortune magazines behind the couch. Cyanide paw prints all over the house. You wake up to find to find a bird's head in your bed. As the wind blows over the grassy knoll in downtown Dallas, you get a faint whiff of catnip. Droppings in litter box spell out R E D R U M. Redrum. You catch him with a new mohawk, looking in the mirror, saying, "Mew, looking at me. Mew, looking at me. Takes attentive notes every time itchy and scratchy are on. You find blueprints for a Rube Goldberg device, that begins with a mouse chased into a hole and ends with flaming oil dumped on your bed. Has taken a sudden interest in the wood chipper. Instead of dead birds, leaves cartons of Marlboros on your doorstep. Ball of yarn playfully tied into a hangman's noose. Cats love yarn, of course. Hangman's noose. You find a paper labeled "My Will," which says leave all to cat, and number one now sharpens claws on your car's brake lines. First time caller line, you're on the air. Hi.
 
-[02:49:42] Caller 24:  
+[02:49:42] Caller 25:  
 Hey, Art. Hey, I just want to say I love what you're doing on the show. And number two, hey, in the Midwest, in Illinois, is is can we see hail pop, in the east and north? It's same as you can see it.
 
 [02:50:00] Art Bell:  
 Yeah.
 
-[02:50:01] Caller 24:  
+[02:50:01] Caller 25:  
 Okay. And the main reason I called though was I don't know if I've only been listening since about November, and I was wondering, pet wise, and their psychic ability. I had an experience where I have a cocker spaniel, and one time he was a bad, and so we put him into the cage, which is in the basement of our house.
 
 [02:50:29] Art Bell:  
 Ooh, that sounds cruel.
 
-[02:50:32] Caller 24:  
+[02:50:32] Caller 25:  
 Yeah. Well, that's what we learned when you know when he would be bad in the house. But me and my mom were sitting upstairs, and well, we saw him come out of the kitchen, and normally we you know we have hardwood floors and tile floors, and normally you know we can hear his nails on the floor.
 
 [02:50:57] Art Bell:  
 Yeah.
 
-[02:50:57] Caller 24:  
+[02:50:57] Caller 25:  
 And this time, you know, we looked. We were sitting there watching TV, and we looked, and you know, we didn't hear any noise, but we saw him there in the door, and he looked at me, and he looked at my mom.
 
 [02:51:10] Art Bell:  
 And this was while he was actually locked in the cage.
 
-[02:51:13] Caller 24:  
+[02:51:13] Caller 25:  
 Well, well, we didn't realize it at the time, you know. You know, we kind of forget that he was in the cage.
 
 [02:51:19] Art Bell:  
 That's really cruel, sir.
 
-[02:51:20] Caller 24:  
+[02:51:20] Caller 25:  
 Yeah, yeah. I mean, well, he was only in there for about maybe 15 minutes, but he looked at us and turned around and walked back into the kitchen. Well, well, through the kitchen.
 
 [02:51:30] Art Bell:  
 Well, did did you did you just hear the top sixteen signs that your cat may be planning to kill you?
 
-[02:51:36] Caller 24:  
+[02:51:36] Caller 25:  
 Yeah, I like the red rum. The
 
 [02:51:39] Art Bell:  
 Right. Well, there. All right. So apply that to your cocker spaniel and don't lock him in a cage. What's the matter with you? Here's an application for the word "poop." Wildcard line, you're on the air. Hello.
 
-[02:51:55] Caller 25 (Sam):  
+[02:51:55] Caller 26 (Sam):  
 Yes. Hi. How are you?
 
 [02:51:56] Art Bell:  
 Hi. Uh, well, um...
 
-[02:51:58] Caller 25 (Sam):  
+[02:51:58] Caller 26 (Sam):  
 Hey...
 
 [02:51:58] Unknown Speaker 1 (recording):  
@@ -3068,235 +3092,241 @@ Do the wild thing. It's 702-727-1295.
 [02:52:04] Art Bell:  
 You're not allowed to use your last name here.
 
-[02:52:06] Caller 25 (Sam):  
+[02:52:06] Caller 26 (Sam):  
 No. This is a made up name.
 
 [02:52:08] Art Bell:  
 Well, it doesn't matter. I mean, if you make up a first and last name, then I've got to bleep it because I don't know that it's made up. See. Okay. So just give me a first. Give me a first name.
 
-[02:52:17] Caller 25 (Sam):  
+[02:52:17] Caller 26 (Sam):  
 I'll go by Sam.
 
 [02:52:18] Art Bell:  
 Sam. All right.
 
-[02:52:19] Caller 25 (Sam):  
+[02:52:19] Caller 26 (Sam):  
 Uh huh. I just called to say that Hale-Bopp is up there. It's quite beautiful.
 
 [02:52:24] Art Bell:  
 You can see it now?
 
-[02:52:25] Caller 25 (Sam):  
+[02:52:25] Caller 26 (Sam):  
 Oh no, not right now. But about 4:30 in the morning.
 
 [02:52:29] Art Bell:  
 Yep.
 
-[02:52:29] Caller 25 (Sam):  
+[02:52:29] Caller 26 (Sam):  
 I'm in the West, and I also called to ask you what is HAARP?
 
 [02:52:36] Art Bell:  
 HAARP.
 
-[02:52:36] Caller 25 (Sam):  
+[02:52:36] Caller 26 (Sam):  
 I haven't been listening. I just got on your show, you know.
 
 [02:52:39] Art Bell:  
 HAARP is a project in Alaska.
 
-[02:52:41] Caller 25 (Sam):  
+[02:52:41] Caller 26 (Sam):  
 Mm-hmm.
 
 [02:52:42] Art Bell:  
 Ah, to actually heat the ionosphere, our ionospheric layer, and actually burn a hole in it. There are a lot of people who don't much like the idea and worry about the implications of HAARP. We've done programs on it before, and I'll do yet another.
 
-[02:53:01] Caller 25 (Sam):  
+[02:53:01] Caller 26 (Sam):  
 Mm-hmm.
 
 [02:53:02] Art Bell:  
 So there are a lot of people worry about it. Other people say, "No, it's no big deal."
 
-[02:53:06] Caller 25 (Sam):  
+[02:53:06] Caller 26 (Sam):  
 Uh-huh.
 
 [02:53:07] Art Bell:  
 We have -
 
-[02:53:07] Caller 25 (Sam):  
+[02:53:07] Caller 26 (Sam):  
 It is a big deal.
 
 [02:53:08] Art Bell:  
 Yeah, yeah, it probably is. It -
 
-[02:53:10] Caller 25 (Sam):  
+[02:53:10] Caller 26 (Sam):  
 Very big.
 
 [02:53:10] Art Bell:  
 Yeah.
 
-[02:53:11] Caller 25 (Sam):  
+[02:53:11] Caller 26 (Sam):  
 Let me ask you another question that has nothing to do with HAARP.
 
 [02:53:14] Art Bell:  
 Sure.
 
-[02:53:15] Caller 25 (Sam):  
+[02:53:15] Caller 26 (Sam):  
 Do you know what goes on at Hangar twen- uh, fifty-one?
 
 [02:53:18] Art Bell:  
 Hangar Fifty-One.
 
-[02:53:20] Caller 25 (Sam):  
+[02:53:20] Caller 26 (Sam):  
 Mm-hmm.
 
 [02:53:20] Art Bell:  
 No, actually, it was Hangar Eighteen, and it's Area 51.
 
-[02:53:24] Caller 25 (Sam):  
+[02:53:24] Caller 26 (Sam):  
 Okay.
 
 [02:53:25] Art Bell:  
 Do I know what goes on at Area 51?
 
-[02:53:26] Caller 25 (Sam):  
+[02:53:26] Caller 26 (Sam):  
 Yeah, do you know what goes on there?
 
 [02:53:28] Art Bell:  
 Yes.
 
-[02:53:29] Caller 25 (Sam):  
+[02:53:29] Caller 26 (Sam):  
 You do.
 
 [02:53:29] Art Bell:  
 Mm-hmm.
 
-[02:53:30] Caller 25 (Sam):  
+[02:53:30] Caller 26 (Sam):  
 I have an idea what goes on there, too.
 
 [02:53:32] Art Bell:  
 What do you think?
 
-[02:53:32] Caller 25 (Sam):  
+[02:53:32] Caller 26 (Sam):  
 Oh well, I think that what I've seen flying around that makes no sound comes from there, and I think it's man-made.
 
 [02:53:40] Art Bell:  
 You bet it does.
 
-[02:53:42] Caller 25 (Sam):  
+[02:53:42] Caller 26 (Sam):  
 Yeah.
 
 [02:53:42] Art Bell:  
 You know what else they do up there?
 
-[02:53:44] Caller 25 (Sam):  
+[02:53:44] Caller 26 (Sam):  
 What else?
 
 [02:53:44] Art Bell:  
 They cut people up into little parts.
 
-[02:53:47] Caller 25 (Sam):  
+[02:53:47] Caller 26 (Sam):  
 Right, and they're midgets after that, right?
 
 [02:53:51] Art Bell:  
 Goodbye, ma'am. Thank you. Bye, bye. No, I really don't know what goes on at Area 51. If I did, they'd have to kill me. Of course, there have been recent reports of my death. East of the Rockies, you're on the air. Hello,
 
-[02:54:05] Caller 26 (Will):  
+[02:54:05] Caller 27 (Will):  
 Will WTDY Madison, Wisconsin.
 
 [02:54:08] Art Bell:  
-Yes, Will. What cogent presentation do you have for
+Yes, Will. What cogent presentation do you have for us?
 
-[02:54:11] Caller 26 (Will):  
-Us, Mister Randy? A great man I have met, and is someone correct when he, they, raise the question, allegation, does dames have interesting secret past games, and for dames?
+[02:54:11] Caller 27 (Will):  
+Mister Randi,
+
+[02:54:13] Art Bell:  
+Yep.
+
+[02:54:13] Caller 27 (Will):  
+A great man I have met, and is someone correct when he, they, raise the question, allegation, does Dames have interesting secret past games, and for Dames to imply-
 
 [02:54:33] Art Bell:  
 You're not making any sense, Will, and you're talking in a very stilted way.
 
-[02:54:42] Caller 26 (Will):  
-It is. Is it wrong for Ames to imply that a disappeared drum player had a secret life on your show?
+[02:54:42] Caller 27 (Will):  
+It is. Is it wrong for Dames to imply that a disappeared drum player had a secret life on your show?
 
 [02:54:52] Art Bell:  
 Why would it be wrong when his sister agreed, Will?
 
-[02:54:57] Caller 26 (Will):  
+[02:54:57] Caller 27 (Will):  
 Yes, but will that expose you so that you will be afraid to be on CNN?
 
 [02:55:04] Art Bell:  
 I'm not afraid of anything, Will. I only am concerned with the amount of time left in my life, Will. West of the Rockies, you're on the air.
 
-[02:55:16] Caller 27 (Dan):  
+[02:55:16] Caller 28 (Dan):  
 Yes, let me turn off my radio.
 
 [02:55:18] Art Bell:  
 Oh, thank you. My kind of caller.
 
-[02:55:20] Caller 27 (Dan):  
+[02:55:20] Caller 28 (Dan):  
 I love your show.
 
 [02:55:21] Art Bell:  
 Thank you. I love it too.
 
-[02:55:23] Caller 27 (Dan):  
+[02:55:23] Caller 28 (Dan):  
 I'm listening for quite a while. I have a story to tell you. It's pretty old, and actually, about six years old. I live in Sacramento. My name is Dan, by the way.
 
 [02:55:35] Art Bell:  
 Okay.
 
-[02:55:36] Caller 27 (Dan):  
+[02:55:36] Caller 28 (Dan):  
 I was doing a research project for a science class of mine.
 
 [02:55:41] Art Bell:  
 Yes.
 
-[02:55:41] Caller 27 (Dan):  
+[02:55:41] Caller 28 (Dan):  
 And I wanted to be different, so I was doing it on UFOs. And I've done a lot of research and research and research. I came to the conclusion that they had been empathic or telepathic. Which one? I don't know.
 
 [02:55:58] Art Bell:  
 Who? Wait a minute. Who's telepathic?
 
-[02:56:01] Caller 27 (Dan):  
+[02:56:01] Caller 28 (Dan):  
 Aliens. Aliens? You know, I was I was you know doing stories. I was reading.
 
 [02:56:06] Art Bell:  
 How did you How did you come to that conclusion?
 
-[02:56:09] Caller 27 (Dan):  
+[02:56:09] Caller 28 (Dan):  
 Well, I had read from about accounts that people Have been abducted that they never spoke linguistically, but more like telepathy.
 
 [02:56:19] Art Bell:  
 The message just came to their mind. Yeah, okay,
 
-[02:56:21] Caller 27 (Dan):  
+[02:56:21] Caller 28 (Dan):  
 Right. And so I thought, well, if humans can hear them talk to them, and they could hear humans talk back, have you,
 
 [02:56:29] Art Bell:  
 Have you, have you personally ever heard one?
 
-[02:56:32] Caller 27 (Dan):  
+[02:56:32] Caller 28 (Dan):  
 No,
 
 [02:56:33] Art Bell:  
 No.
 
-[02:56:33] Caller 27 (Dan):  
+[02:56:33] Caller 28 (Dan):  
 Okay, this was theoretical.
 
 [02:56:35] Art Bell:  
 I understand.
 
-[02:56:35] Caller 27 (Dan):  
+[02:56:35] Caller 28 (Dan):  
 This was research.
 
 [02:56:36] Art Bell:  
 Okay.
 
-[02:56:37] Caller 27 (Dan):  
+[02:56:37] Caller 28 (Dan):  
 And so I figured, if they could, if we could communicate back and forth with them, perhaps I could too.
 
 [02:56:43] Art Bell:  
 Ah, perhaps you could. I'm sending you a mental communication right now, real hard. Can you get it?
 
-[02:56:48] Caller 27 (Dan):  
+[02:56:48] Caller 28 (Dan):  
 No.
 
 [02:56:48] Art Bell:  
@@ -3311,313 +3341,313 @@ Hale-Bopp's out there right now. Northeast sky from where I am, about 20 degrees
 [02:59:05] Art Bell:  
 That's Maria. She's going to be out in Boulder City here soon too. All right, back to the phone lines, open lines west of the Rockies. You're on the air. Hello.
 
-[02:59:19] Caller 28 (Eddie):  
+[02:59:19] Caller 29 (Eddie):  
 Hi. How you doing? This is Eddie in Terrell, California.
 
-[02:59:22] Caller 28 (Eddie):  
+[02:59:22] Caller 29 (Eddie):  
 Hi,
 
 [02:59:22] Art Bell:  
 Eddie.
 
-[02:59:23] Caller 28 (Eddie):  
+[02:59:23] Caller 29 (Eddie):  
 Yeah, I was just saying that I'm going to stay up and see if I can see a Hale-Bopp.
 
 [02:59:28] Art Bell:  
 It's out there now.
 
-[02:59:30] Caller 28 (Eddie):  
+[02:59:30] Caller 29 (Eddie):  
 Oh, it is.
 
 [02:59:31] Art Bell:  
 Oh yeah, I went out during the break and saw it. The northeast sky. Look in the northeast sky. Are your skies clear?
 
-[02:59:36] Caller 28 (Eddie):  
+[02:59:36] Caller 29 (Eddie):  
 Yeah, they're pretty clear.
 
 [02:59:38] Art Bell:  
 All right, northeast sky. You can't miss it.
 
-[02:59:40] Caller 28 (Eddie):  
+[02:59:40] Caller 29 (Eddie):  
 All right. Well, thanks a lot.
 
 [02:59:42] Art Bell:  
 All right, and if you have anything, in other words, find it with your naked eye first. No problem. And then apply some magnification to it. The monocular that Bob Crane sells is ideal. It really is ideal for this. You don't need a big telescope. I've got the big mead in the other room. You don't need it. You need something smaller, as Dr. Hale described earlier, that will take in the entire thing. Otherwise, a telescope will let you look at the comet very close up. But at that point, it looks more like a star. You know, a pinpoint of light, and you really want to catch the entire effect of the tail and the whole business. And for that, you need less magnification. And we've tested a lot of things. That monocular is perfect. Bob Crane has one, and I would, you know, he's going to be sold out of them real soon. So, word to the wise, call him. Okay, east of the Rockies, you're on the air. Hi.
 
-[03:00:46] Caller 29 (JJ):  
+[03:00:46] Caller 30 (JJ):  
 Hi, Art. This is JJ from Austin.
 
 [03:00:48] Art Bell:  
 How you doing, JJ?
 
-[03:00:49] Caller 29 (JJ):  
+[03:00:49] Caller 30 (JJ):  
 Not bad. I was curious. I sent you a fax yesterday, I think, and I sent it in pencil, and I was wondering if that would fax or not.
 
 [03:01:02] Art Bell:  
 What did it say?
 
-[03:01:04] Caller 29 (JJ):  
+[03:01:04] Caller 30 (JJ):  
 It was in regards to my personal following of the chupacabra story in San Antonio.
 
 [03:01:13] Art Bell:  
 You know what? I don't remember it, JJ, and I should have remembered it. It, yeah, you know, something in pencil should fax, but it's not the greatest way to do it.
 
-[03:01:22] Caller 29 (JJ):  
+[03:01:22] Caller 30 (JJ):  
 Really? Okay. Well, I might refax it to you.
 
 [03:01:24] Art Bell:  
 Get a thin, you know, like magic marker type thing.
 
-[03:01:29] Caller 29 (JJ):  
+[03:01:29] Caller 30 (JJ):  
 Uh huh.
 
 [03:01:30] Art Bell:  
 That'll stand out much better if you've got to do it that way.
 
-[03:01:32] Caller 29 (JJ):  
+[03:01:32] Caller 30 (JJ):  
 Okay. I have. I've got what I basically faxed right here, but I. I would much rather send it to you, and if you find it interesting enough, go to go ahead and read on the air. But I've got one other. One other thing.
 
 [03:01:44] Art Bell:  
 All right.
 
-[03:01:49] Caller 29 (JJ):  
+[03:01:49] Caller 30 (JJ):  
 Have you heard anything about Soul Hybrid? Have you ever dealt with anything like that on your show? Soul Hybrid. Yeah, or Hybrid Souls.
 
 [03:01:57] Art Bell:  
 Hybrid Souls.
 
-[03:01:58] Caller 29 (JJ):  
+[03:01:58] Caller 30 (JJ):  
 Yeah. No.
 
 [03:02:05] Art Bell:  
 I don't think so.
 
-[03:02:06] Caller 29 (JJ):  
+[03:02:06] Caller 30 (JJ):  
 Well, I've got a- I've just created a new Art Bell fan that was wanting me to ask you something about it, and apparently he knows something about this, but it sounds sounds kind of interesting.
 
 [03:02:19] Art Bell:  
 Well, have him call me.
 
-[03:02:22] Caller 29 (JJ):  
+[03:02:22] Caller 30 (JJ):  
 He's right here if you would like him to explain what he knows about it.
 
 [03:02:25] Art Bell:  
 All right.
 
-[03:02:28] Caller 30:  
+[03:02:28] Caller 31:  
 Hello, Art.
 
 [03:02:28] Art Bell:  
 You're the hybrid soul dude.
 
-[03:02:30] Caller 30:  
+[03:02:30] Caller 31:  
 Yes.
 
 [03:02:30] Art Bell:  
 All right. What? What's a hybrid soul?
 
-[03:02:33] Caller 30:  
+[03:02:33] Caller 31:  
 Well, recently, less than a month ago, I was talking with someone, and they mentioned to me that ever since man started roaming the earth and started taking sentience, the souls would come into the beings of the people, but there were certain oversoul types that would choose specific people to come down to Earth to act as mediators and teachers for everyone else. Basically, people with a higher purpose, and they would actually join where you would have a normal human soul and one of these other-
 
 [03:03:20] Art Bell:  
 Ascended master types?
 
-[03:03:23] Caller 30:  
+[03:03:23] Caller 31:  
 Hmm?
 
 [03:03:24] Art Bell:  
 Ascended master types?
 
-[03:03:25] Caller 30:  
+[03:03:25] Caller 31:  
 Yes.
 
 [03:03:25] Art Bell:  
 Uh huh. And they would merge some of their soul or a soul with yours, hence a hybrid soul.
 
-[03:03:33] Caller 30:  
+[03:03:33] Caller 31:  
 Yes.
 
 [03:03:33] Art Bell:  
 I got it. All right. Well, I thank you for the call. I don't exactly know where we'd go with that, but it sounds like something that somebody who is a medium or does channeling would claim. I'm a hybrid soul. First-time caller line, you're on the air. Hello.
 
-[03:04:01] Caller 31 (John):  
+[03:04:01] Caller 32 (John):  
 Hi, this is John calling from Racine, Wisconsin.
 
 [03:04:03] Art Bell:  
 Okay, you're not very strong. You're going to have to get real close to your phone and yell at us.
 
-[03:04:07] Caller 31 (John):  
+[03:04:07] Caller 32 (John):  
 Okay, hi, this is John from Racine, Wisconsin.
 
 [03:04:09] Art Bell:  
 That's a better. Go ahead.
 
-[03:04:11] Caller 31 (John):  
+[03:04:11] Caller 32 (John):  
 Yeah, I'm wondering when will Hale-Bopp? I know you're out west. When will Hale-Bopp be best to see here in Wisconsin?
 
 [03:04:20] Art Bell:  
 What time is it there now? Right now.
 
-[03:04:22] Caller 31 (John):  
+[03:04:22] Caller 32 (John):  
 Right now, it's quarter to six.
 
 [03:04:26] Art Bell:  
 So that's a little late. If you run outside right now, you might still see it. Is the sun up yet?
 
-[03:04:34] Caller 31 (John):  
+[03:04:34] Caller 32 (John):  
 No, come won't be up for probably about a half hour.
 
 [03:04:36] Art Bell:  
 All right, this is your big shot. Go outside, look northeast. You can't miss it.
 
-[03:04:41] Caller 31 (John):  
+[03:04:41] Caller 32 (John):  
 All right, you can see it with the naked eye.
 
 [03:04:42] Art Bell:  
 Oh, absolutely.
 
-[03:04:44] Caller 31 (John):  
+[03:04:44] Caller 32 (John):  
 Okay, great.
 
 [03:04:45] Art Bell:  
 All right.
 
-[03:04:45] Caller 31 (John):  
+[03:04:45] Caller 32 (John):  
 Hi, thank you.
 
 [03:04:46] Art Bell:  
 You bet. East of the Rockies, you're on the air. Good morning.
 
-[03:04:50] Caller 32:  
+[03:04:50] Caller 33:  
 Roger Minneapolis. I would recommend the Minneapolis Special Needs Inventor's Club, and I see the comet pretty good, kinda, but both get better.
 
 [03:04:59] Art Bell:  
 Pretty good, kinda.
 
-[03:05:01] Caller 32:  
+[03:05:01] Caller 33:  
 Yeah, and I'm from Minneapolis, and I recommend the Special Needs Inventors Club.
 
 [03:05:06] Art Bell:  
 Well, what I would recommend is a little bit of magnification. In other words, once you find it with your naked eye, then a simple monocular, a pair of binoculars, something like that. A Bob Crane has the ideal thing, but any kind of magnification will give you an astounding view west of the Rockies. You're on the air.
 
-[03:05:25] Caller 33 (Chris):  
+[03:05:25] Caller 34 (Chris):  
 Hey, Art.
 
 [03:05:26] Art Bell:  
 Hey, sir.
 
-[03:05:27] Caller 33 (Chris):  
+[03:05:27] Caller 34 (Chris):  
 This is Chris in Bellingham.
 
 [03:05:28] Art Bell:  
 Yes, sir.
 
-[03:05:29] Caller 33 (Chris):  
+[03:05:29] Caller 34 (Chris):  
 I was just wondering, have you ever given credit to the thought that possibly Dr. Nick Begich is part of a government disinformation program?
 
 [03:05:38] Art Bell:  
 Maybe I am.
 
-[03:05:40] Caller 33 (Chris):  
+[03:05:40] Caller 34 (Chris):  
 Maybe you are.
 
 [03:05:40] Art Bell:  
 Yep.
 
-[03:05:41] Caller 33 (Chris):  
+[03:05:41] Caller 34 (Chris):  
 Well, I'm not saying he is, but I mean.
 
 [03:05:43] Art Bell:  
 I'm not. I'm not saying I am either. That's true. So I've given about as much thought to that as I have to my own situation.
 
-[03:05:50] Caller 33 (Chris):  
+[03:05:50] Caller 34 (Chris):  
 Just that you know, we only all we know about the her program is really what he's told us and what the government tells us. It's not really a lot. How do we know that's really what it's for. I mean, they really wouldn't tell you what the true purpose of HAARP is for.
 
 [03:06:04] Art Bell:  
 Well, but that's what Nick Begich has been saying. So, if HAARP has some very, very innocent explanation, then then why has the government been hesitant to come on shows like mine and say that?
 
-[03:06:22] Caller 33 (Chris):  
+[03:06:22] Caller 34 (Chris):  
 Oh, I know that, but just maybe there's more to it than just burning holes in the ionosphere, though.
 
 [03:06:28] Art Bell:  
 Like what?
 
-[03:06:29] Caller 33 (Chris):  
+[03:06:29] Caller 34 (Chris):  
 Oh, well, I have a friend that was in the military, and it's possible it could be a electromagnetic, no, electronic pulse weapon.
 
 [03:06:40] Art Bell:  
 A weapon?
 
-[03:06:41] Caller 33 (Chris):  
+[03:06:41] Caller 34 (Chris):  
 A weapon? Oh, heck, no! But he told me that they used it during the Gulf War.
 
 [03:06:47] Art Bell:  
 See, you know what?
 
-[03:06:48] Caller 33 (Chris):  
+[03:06:48] Caller 34 (Chris):  
 What's that?
 
 [03:06:48] Art Bell:  
 You're sounding just like Nick Begich, Doctor Nick Begich. I appreciate your call, sir, but see, why would you think he's giving out disinformation? Then proceed to mimic virtually what he's saying, and I don't discount what he's saying. I'm simply suggesting that you sound very much like him, with some good cause. Wildcard line, you're on the air. Hello.
 
-[03:07:14] Caller 34 (Ed):  
+[03:07:14] Caller 35 (Ed):  
 Good morning, Art. This is Ed in San Diego. Your board up.
 
 [03:07:16] Art Bell:  
 Hello, Ed. Oh, my board up there. Hi.
 
-[03:07:19] Caller 34 (Ed):  
+[03:07:19] Caller 35 (Ed):  
 Hey, how's things going out there?
 
 [03:07:20] Art Bell:  
 Quite well.
 
-[03:07:21] Caller 34 (Ed):  
+[03:07:21] Caller 35 (Ed):  
 Well, we're foggy up here, so we really can't see Hillbub, unfortunately. But hey, that was a great, great interview with Alan. And I highly suggest anybody who didn't get it to get the tape.
 
 [03:07:31] Art Bell:  
 Oh, that's right. I guess I should tell people they can get the tape, huh?
 
-[03:07:34] Caller 34 (Ed):  
+[03:07:34] Caller 35 (Ed):  
 Yeah, that's a good idea. Also, I sent you a fact a couple days ago concerning. Well, you mentioned it-the quail and the chicken story.
 
 [03:07:41] Art Bell:  
 Uh huh. That's right. A quail. I thought that was awesome. That's incredible. Well, it's also it is true. Of course, as you mentioned, they took apparently a quail and combined it with a chicken. Yep. And the chicken makes quail sounds. Is
 
-[03:07:59] Caller 34 (Ed):  
+[03:07:59] Caller 35 (Ed):  
 He can he can make the sound of a quail and he bobs his head like a quail. So he mimics animals. It's the first time animals' habitual actions have been able to be transplanted via this kind of surgery. It's amazing. It
 
 [03:08:17] Art Bell:  
 Is, and I think a quicken is a great name for it.
 
-[03:08:21] Caller 34 (Ed):  
+[03:08:21] Caller 35 (Ed):  
 Yeah, and you know, I mean, my cat never sent me a thing about murdering, but he almost like wanted to like murder the computer. I guess he thinks I spend too much time on it because he almost like deleted my Netscape one time by deciding to I don't know how they did this, but walked across the keyboard enough and hit the mouse, and it was almost ready to send it off into La La Land.
 
 [03:08:42] Art Bell:  
 Well, maybe the cat knows more than you do.
 
-[03:08:45] Caller 34 (Ed):  
+[03:08:45] Caller 35 (Ed):  
 Yeah.
 
-[03:08:46] Caller 34 (Ed):  
+[03:08:46] Caller 35 (Ed):  
 One last thing, real quick. Did you happen to find our CD yet that Cindy and I sent you?
 
 [03:08:51] Art Bell:  
 Ah, no, I'm sorry, not yet.
 
-[03:08:53] Caller 34 (Ed):  
+[03:08:53] Caller 35 (Ed):  
 Okay.
 
 [03:08:54] Art Bell:  
 But I've got look look. I tell you what, I've got a pile of mail waiting for me.
 
-[03:08:59] Caller 34 (Ed):  
+[03:08:59] Caller 35 (Ed):  
 I imagine. I don't mean to be a pest.
 
 [03:09:00] Art Bell:  
 No, I've got a giant bins of mail in there waiting for me for weekend duty. So maybe we'll get to it this weekend.
 
-[03:09:09] Caller 34 (Ed):  
+[03:09:09] Caller 35 (Ed):  
 Okay, well, take care, Art.
 
 [03:09:10] Art Bell:  
@@ -3626,253 +3656,253 @@ Take care and thank you very much.
 [03:09:15] Art Bell:  
 Oh, the mail. East of the Rockies, you're on the air. Hi.
 
-[03:09:21] Caller 35:  
+[03:09:21] Caller 36:  
 Hi, Art.
 
 [03:09:23] Art Bell:  
 Hello there.
 
-[03:09:24] Caller 35:  
+[03:09:24] Caller 36:  
 Hello,
 
 [03:09:25] Art Bell:  
 Art.
 
-[03:09:25] Caller 35:  
+[03:09:25] Caller 36:  
 You hear me?
 
 [03:09:26] Art Bell:  
 Well, I hear you, but it sounds like you're in a hurricane.
 
-[03:09:29] Caller 35:  
+[03:09:29] Caller 36:  
 That's because I'm in a big truck. But I gotta make this short. I was listening to Mr. Hale today.
 
 [03:09:37] Art Bell:  
 I had to say this, sir, but we had better reception of HAARP than we're getting from you.
 
-[03:09:42] Caller 35:  
+[03:09:42] Caller 36:  
 Well, anyway, I could see Hale-Bopp at 7:30 yesterday evening.
 
 [03:09:48] Art Bell:  
 Wow!
 
-[03:09:50] Caller 35:  
+[03:09:50] Caller 36:  
 So I heard him say it was, you know, that you could see it on the 22nd. You know, should be able to see it on the 22nd in the evening.
 
 [03:09:58] Art Bell:  
 Right.
 
-[03:09:59] Caller 35:  
+[03:09:59] Caller 36:  
 Right. I saw it this yesterday evening.
 
 [03:10:01] Art Bell:  
 All right. I appreciate that information. He did acknowledge that though low on the horizon, you may be able to see it with a good unobstructed view to the west. Oh, when it gets to be evening, then we won't have such a hard time convincing people to go see it. But right now, now, here in the west, and I suspect mountain and Midwest, you can go outside and see Hale-Bopp. Throw on a jacket, go take a look. Northeast, You can't miss it. First-time caller line. You're on the air. Hi,
 
-[03:10:33] Caller 36 (Eric):  
+[03:10:33] Caller 37 (Eric):  
 Art.
 
 [03:10:34] Art Bell:  
 Yes.
 
-[03:10:35] Caller 36 (Eric):  
+[03:10:35] Caller 37 (Eric):  
 How you doing? This is Eric calling from North Lake Tahoe.
 
 [03:10:37] Art Bell:  
 Hello, Eric.
 
-[03:10:38] Caller 36 (Eric):  
+[03:10:38] Caller 37 (Eric):  
 I am sitting at 8,600 feet in a snow grooming machine, staring directly at Hale-Bopp.
 
 [03:10:45] Art Bell:  
 I bet it's quite a sight.
 
-[03:10:46] Caller 36 (Eric):  
+[03:10:46] Caller 37 (Eric):  
 I'm telling you, it's something else. I just called to tell you I really enjoyed your show tonight.
 
 [03:10:50] Art Bell:  
 Thank you.
 
-[03:10:50] Caller 36 (Eric):  
+[03:10:50] Caller 37 (Eric):  
 And you've got a great group of people here listening to you every night.
 
 [03:10:54] Art Bell:  
 Well, I continually try to prove that we will do anything.
 
-[03:10:58] Caller 36 (Eric):  
+[03:10:58] Caller 37 (Eric):  
 Yeah. Well, you've satisfied a great number of people here, and we really enjoy your program. I'll let you go, and looking forward to talking to you a little later.
 
 [03:11:08] Art Bell:  
 Okay, my friend. Thank you. Coming up Monday night, Tuesday morning. By the way, to begin the week next week is a man who just got on. Ah, the Who's Who, in America, list, and that's a non-trivial thing. His name is Jim Berkland. Do you know who he is? He is a geologist, who has predicted significant earthquakes. Californians know who Jim Berkland is. Who's Who in America now? Congratulations, Jim. And so Monday night, Tuesday morning, he'll be our guest. East of the Rockies, you're on the air. Hello.
 
-[03:11:46] Caller 37 (Mike):  
+[03:11:46] Caller 38 (Mike):  
 Hello, Art.
 
 [03:11:47] Art Bell:  
 Yes.
 
-[03:11:48] Caller 37 (Mike):  
+[03:11:48] Caller 38 (Mike):  
 Mike in St. Louis.
 
 [03:11:49] Art Bell:  
 Hello, Mike.
 
-[03:11:50] Caller 37 (Mike):  
+[03:11:50] Caller 38 (Mike):  
 Hale-Bopp, big, bright, and beautiful out here.
 
 [03:11:53] Art Bell:  
 Yes, sir.
 
-[03:11:54] Caller 37 (Mike):  
+[03:11:54] Caller 38 (Mike):  
 I live a little bit southwest of St. Louis, and the guy that called from Arnold about the Bigfoot.
 
 [03:12:00] Art Bell:  
 Yes.
 
-[03:12:01] Caller 37 (Mike):  
+[03:12:01] Caller 38 (Mike):  
 A friend of mine had a personal encounter with one of those down by a little town called Valley Mines, and it seemed to have tried to break into his neighbor's house.
 
 [03:12:11] Art Bell:  
 So then you kind of buy the idea that he could have had a photograph.
 
-[03:12:15] Caller 37 (Mike):  
+[03:12:15] Caller 38 (Mike):  
 Yeah, there's a lot of wilderness type area down in there, and lots of old mine shafts and other places where things like that could possibly hang out.
 
 [03:12:27] Art Bell:  
 Well, I hope he sends it along, and if he does, we'll put it up there for the world.
 
-[03:12:32] Caller 37 (Mike):  
+[03:12:32] Caller 38 (Mike):  
 That'll be great. I'll be waiting to see it.
 
 [03:12:34] Art Bell:  
 All right, done deal. Thank you. And by the way, that goes for anybody else. If you have any really anomalous photograph, you can either send me the photograph, and I'll scan it and get it up on the web, or if you can get it scanned and send it to me in an electronic form, I'll get it up that way. We have a website that is well; it's shortly since the first of the year, going to take a million hits on the main page. So we have become a kind of collection point, obviously, for this kind of thing, and I'm very pleased about that. Very pleased, and so obviously we're a sort of a magnet for it. And if you want to send us anything, you can be very sure that we will get it up there, regardless of consequences, for people, everybody else, to see. If you wish to go visit the site, I think you will find it already contains volumes and volumes of very intriguing information and photographs of very anomalous things. It is www, standing for World Wide Web. Dot. Art Bell. That's A R T B E L L dot com. Not hard to remember. W W W dot artbell dot com. First-time caller line. You're on the air. Hi.
 
-[03:14:05] Caller 38 (Jim):  
+[03:14:05] Caller 39 (Jim):  
 Good evening, Art.
 
 [03:14:06] Art Bell:  
 Good evening.
 
-[03:14:06] Caller 38 (Jim):  
+[03:14:06] Caller 39 (Jim):  
 My name is Jim. I'm in southeastern Arizona. I'm a ham.
 
 [03:14:09] Art Bell:  
 Hi, Jim.
 
-[03:14:09] Caller 38 (Jim):  
+[03:14:09] Caller 39 (Jim):  
 How are you, Art? It's first time a first-time caller too, by the way.
 
 [03:14:13] Art Bell:  
 Great to have you.
 
-[03:14:14] Caller 38 (Jim):  
+[03:14:14] Caller 39 (Jim):  
 I made a recording of the HAARP tonight down here in southeastern Arizona. I had a 10 dB over nine signal on them.
 
 [03:14:21] Art Bell:  
 Oh.
 
-[03:14:22] Caller 38 (Jim):  
+[03:14:22] Caller 39 (Jim):  
 And do you want to hear it or?
 
 [03:14:23] Art Bell:  
 I want to hear it indeed. If you've got HAARP stuff, lay it on us.
 
-[03:14:27] Caller 38 (Jim):  
+[03:14:27] Caller 39 (Jim):  
 Okay, I stand by. I lay the phone down on the recorder. There's a little bit of QRM in there, but it's
 
 [03:14:31] Art Bell:  
 Quite all right. It's quite all right. Go ahead.
 
-[03:14:32] Caller 38 (Jim):  
+[03:14:32] Caller 39 (Jim):  
 Okay. Hang on there a second.
 
 [03:14:34] Art Bell:  
 All right. Another reception of
 
-[03:14:40] Caller 38 (Jim):  
+[03:14:40] Caller 39 (Jim):  
 After the tone, you'll hear the CW.
 
 [03:14:42] Art Bell:  
 Okay, that's the CW tone. There it is.
 
-[03:15:06] Caller 38 (Jim):  
+[03:15:06] Caller 39 (Jim):  
 Did you want to hear the whole message?
 
 [03:15:07] Art Bell:  
 No, that's that'll that'll that'll definitely do. I could copy from the HAARP.
 
-[03:15:13] Caller 38 (Jim):  
+[03:15:13] Caller 39 (Jim):  
 Yeah.
 
 [03:15:14] Art Bell:  
 And then you were getting some QRM.
 
-[03:15:16] Caller 38 (Jim):  
+[03:15:16] Caller 39 (Jim):  
 Yeah, from the HAARP, ionospheric, and it goes on.
 
 [03:15:19] Art Bell:  
 Well, how dare somebody clobber HAARP like that?
 
-[03:15:23] Caller 38 (Jim):  
+[03:15:23] Caller 39 (Jim):  
 I don't. Hey, we're watching the comet down here too.
 
 [03:15:25] Art Bell:  
 Or better said, how did somebody manage to clobber HAARP like that?
 
-[03:15:31] Caller 38 (Jim):  
+[03:15:31] Caller 39 (Jim):  
 I couldn't. I could not pick up the signal on the 3.4 megahertz frequency down here.
 
 [03:15:37] Art Bell:  
 Well, look, if it's going to fry our brains, it's got to do a hell of a lot better than that.
 
-[03:15:41] Caller 38 (Jim):  
+[03:15:41] Caller 39 (Jim):  
 That's right.
 
 [03:15:42] Art Bell:  
 I mean, I think I can do better up to Alaska. On anyway, I better not brag. All right, sir. What else were you going to say?
 
-[03:15:50] Caller 38 (Jim):  
+[03:15:50] Caller 39 (Jim):  
 I just mentioned that we're watching the comet for the first time.
 
 [03:15:54] Art Bell:  
 Oh, what? What do you think?
 
-[03:15:56] Caller 38 (Jim):  
+[03:15:56] Caller 39 (Jim):  
 Oh, it's amazing! It's amazing. You know, you got me out of bed. I had to go over to the shack. It's about 200 feet from the house to get this recorder.
 
 [03:16:04] Art Bell:  
 Well, I appreciate it, and the whole audience who didn't get to hear HAARP, I'm sure appreciates.
 
-[03:16:09] Caller 38 (Jim):  
+[03:16:09] Caller 39 (Jim):  
 Oh, it's my pleasure.
 
 [03:16:10] Art Bell:  
 Thank you, my friend. Okay. Take care.
 
-[03:16:13] Caller 38 (Jim):  
+[03:16:13] Caller 39 (Jim):  
 That was it.
 
 [03:16:14] Art Bell:  
 It's HAARP now. I believe, and I don't have the schedule in front of me, but I think tonight there's going to be. Is it tonight? There'll be another HAARP test. It's either tonight or tomorrow. Let's see. Got it here. I what I don't have is very much time left in the program. Ah, let me see. Blah blah blah blah blah blah blah, and I can't find it. What a bummer! The CW is coming at 10 words per minute. Ah, let's see. March 8th. Okay, March 8th. So according to this, March 8th. That'll be today. So there should be another one today. We'll see. Okay, we'll see. Well, just look what's happened to my time. Darn it! East of the Rockies, you're on the air. Hello.
 
-[03:17:15] Caller 39:  
+[03:17:15] Caller 40:  
 Hello, Art.
 
 [03:17:16] Art Bell:  
 Yes.
 
-[03:17:16] Caller 39:  
+[03:17:16] Caller 40:  
 Yeah, I'm just turning down the old radio. I missed the show with Major Ed Dames.
 
 [03:17:23] Art Bell:  
 Okay.
 
-[03:17:24] Caller 39:  
+[03:17:24] Caller 40:  
 Can you kind of give me a little bit of a highlight?
 
 [03:17:28] Art Bell:  
 No way with this much time. What I can do is tell you to get a copy of the program with Ed Dames, or the program with Joyce Riley, or the program with Dr. Alan Hale. Any of those. Call 1-800-917-4278. Now you can do that 24 hours a day, including right now. That's 1-800-917-4278. West of the Rockies, you're on the air, but the show's over, and so you've only got time to do the honors.
 
-[03:18:04] Caller 40 (Magic Christian):  
+[03:18:04] Caller 41 (Magic Christian):  
 This is the Magic Christian, Art. Good night, America, and good night, Mrs. Calabash.
 
 [03:18:09] Art Bell:  
