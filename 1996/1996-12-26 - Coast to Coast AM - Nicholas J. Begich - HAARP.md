@@ -1013,7 +1013,7 @@ All right.
 Yeah, I was wondering. Fifty gigawatts, right?
 
 [02:31:12] Art Bell:  
-A hundred, a hundred billion watts.
+100, 100 billion watts.
 
 [02:31:16] Caller 9:  
 Okay, I know what it takes to power 1 million watts. I've seen the six-foot tubes. What is it going to take to power something that big?

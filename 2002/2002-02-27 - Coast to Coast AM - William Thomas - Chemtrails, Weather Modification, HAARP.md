@@ -1782,10 +1782,10 @@ Not only that, as you said at the top of the show, NBC News has recently reporte
 That's right.
 
 [01:53:52] William Thomas:  
-Well, full power is a billion kilowatt is a billion watt.
+Well, full power is 1 billion kilowatt is 1 billion watt.
 
 [01:53:55] Art Bell:  
-Billion watts, yeah. I know, I know.
+1 billion watts, yeah. I know, I know.
 
 [01:53:58] William Thomas:  
 And now you're telling me it's out of control.

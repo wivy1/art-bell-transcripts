@@ -380,19 +380,19 @@ Exactly, as I say, it took me about 15 minutes to memorize the code, so I give t
 So
 
 [00:22:20] Wayne Green:  
-When you sit down for the test, all you have to do is just write down the dots and dashes, sure, and then remember what they were. As a matter of fact, that's better than being able to actually sit there and copy the code at five words a minute, because as you want to learn it for a thirteen words a minute for the next class of license, which is the general class.
+When you sit down for the test, all you have to do is just write down the dots and dashes, sure, and then remember what they were. As a matter of fact, that's better than being able to actually sit there and copy the code at five words a minute, because as you want to learn it for a 13 words a minute for the next class of license, which is the general class.
 
 [00:22:40] Art Bell:  
 General class.
 
 [00:22:42] Wayne Green:  
-You want to that is just above a plateau of ten words a minute. And what happens is this: if you go through the process that many, many hams do, which can be extraordinarily frustrating, is they learn. Okay, let's see. Da did a dit. That's B.
+You want to that is just above a plateau of 10 words a minute. And what happens is this: if you go through the process that many, many hams do, which can be extraordinarily frustrating, is they learn. Okay, let's see. Da did a dit. That's B.
 
 [00:23:02] Art Bell:  
 Yeah.
 
 [00:23:02] Wayne Green:  
-And they set up a lookup table in their mind of the different letters of the code. And then when they hear dot a dot it, they say, Oh yes, that's C, and they write it down. Well, unfortunately, what you're doing is setting up the lookup table in one side of the brain, and writing it down with the other, and that means that the information has to shuttle back and forth between the left- and right-hand side of the brain. Well, you approach the clock speed of the brain, which is about ten words per minute, and the fact is that you cannot copy any faster, and they call that a plateau because when you get up there, you just can't go faster.
+And they set up a lookup table in their mind of the different letters of the code. And then when they hear dot a dot it, they say, Oh yes, that's C, and they write it down. Well, unfortunately, what you're doing is setting up the lookup table in one side of the brain, and writing it down with the other, and that means that the information has to shuttle back and forth between the left- and right-hand side of the brain. Well, you approach the clock speed of the brain, which is about 10 words per minute, and the fact is that you cannot copy any faster, and they call that a plateau because when you get up there, you just can't go faster.
 
 [00:23:41] Art Bell:  
 And that stops a lot of people trying to get it.

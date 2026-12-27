@@ -806,7 +806,7 @@ More than sophisticated hackers, because the more sophisticated people that are 
 And people like yourself look down their nose at script kiddie people. Yes.
 
 [01:03:03] Kevin Mitnick:  
-Well, I don't really look down at them because I figure that you know they're novices and they have to you know they it's like I guess an amateur radio operator they you know it's a novice they know a little bit of like electric electronic theory and they can do five words a minute of Morse code and they got to start somewhere and then eventually they might become an extra class and then they know a lot more about electronic theory and they could do twenty words a minute. Well, I know everything has changed by now, but I'm thinking back in the day.
+Well, I don't really look down at them because I figure that you know they're novices and they have to you know they it's like I guess an amateur radio operator they you know it's a novice they know a little bit of like electric electronic theory and they can do five words a minute of Morse code and they got to start somewhere and then eventually they might become an extra class and then they know a lot more about electronic theory and they could do 20 words a minute. Well, I know everything has changed by now, but I'm thinking back in the day.
 
 [01:03:31] Art Bell:  
 Yeah, it's five words a minute now for the whole group.

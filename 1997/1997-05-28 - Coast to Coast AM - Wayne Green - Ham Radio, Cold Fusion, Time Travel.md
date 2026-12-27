@@ -170,7 +170,7 @@ Right, and I'm all for having the riffraff in there.
 In other words, you want company.
 
 [00:11:28] Wayne Green:  
-I well, I feel that the security of our bands and amateurs are allocated billions and billions of dollars of frequencies, and the security lies in our using them, not having a few fellows down there sending messages by Morse code at you know ten or fifteen words a minute. That we should be communicating at five thousand words a minute with computers and modems that connect in by radio.
+I well, I feel that the security of our bands and amateurs are allocated billions and billions of dollars of frequencies, and the security lies in our using them, not having a few fellows down there sending messages by Morse code at you know 10 or 15 words a minute. That we should be communicating at 5,000 words a minute with computers and modems that connect in by radio.
 
 [00:12:03] Art Bell:  
 Yeah. By the way, why don't we have a geostationary satellite for hams yet?
@@ -1932,7 +1932,7 @@ And one of the things that I ask in there: look, if you run into a book that I'm
 So in other words, they come to you and submit books for your list, huh?
 
 [01:52:10] Wayne Green:  
-And you can bet I'm going to take this course on photographic reading, which guarantees that I'll be able to read at least twenty-five thousand words a minute.
+And you can bet I'm going to take this course on photographic reading, which guarantees that I'll be able to read at least 25,000 words a minute.
 
 [01:52:20] Art Bell:  
 We shall see. We shall see, and the list is free. Just send them your name and address and stuff. Yep, that's a lot of work.

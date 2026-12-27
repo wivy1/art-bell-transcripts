@@ -439,7 +439,7 @@ Nashville.
 WLAC, fif-
 
 [00:40:35] Art Bell:  
-Yes, sir. Fifty, fifty thousand watts, all over, everywhere.
+Yes, sir. 50, 50,000 watts, all over, everywhere.
 
 [00:40:40] Caller 8 (Mike):  
 Right. Hey, Art, I wanted to ask you something on this channel sometimes, and I don't know if it's coming from your end or our end, but and maybe some of the other people that are listening can call in and see if they do it. But there's an awful hum that comes in over the broadcast. It's not doing it right at this time. But last night I was listening. I've been listening to you for 10 years.

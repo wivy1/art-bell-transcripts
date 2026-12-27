@@ -537,7 +537,7 @@ There is a similarity. I was in that work. I used to work in those different gov
 Right.
 
 [00:30:53] Fred Bell:  
-And I'm going to be applying that million volts, you know, at not at random, but would appear to be at random by what's called a proximity switch, which then switches these high voltages to these different capacitors. So you could imagine a capacitor in the top fires, and one on the bottom goes, and one on the side goes, and all around at different levels, creating a field. I'm going to mock up a field.
+And I'm going to be applying that 1 million volts, you know, at not at random, but would appear to be at random by what's called a proximity switch, which then switches these high voltages to these different capacitors. So you could imagine a capacitor in the top fires, and one on the bottom goes, and one on the side goes, and all around at different levels, creating a field. I'm going to mock up a field.
 
 [00:31:16] Art Bell:  
 Okay.
