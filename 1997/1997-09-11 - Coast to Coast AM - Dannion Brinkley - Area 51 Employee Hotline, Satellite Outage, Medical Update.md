@@ -3518,7 +3518,7 @@ It's `www.artbell.com`.
 Okay. All right.
 
 [02:36:41] Art Bell:  
-All right. Thank you, sir. Take care. That's it. That is my website. And just during the outage, incredibly, what are the odds of that? It clicked over to five million, and I verified that too. Ooh, this is a very strange night on Coast to Coast AM.
+All right. Thank you, sir. Take care. That's it. That is my website. And just during the outage, incredibly, what are the odds of that? It clicked over to 5 million, and I verified that too. Ooh, this is a very strange night on Coast to Coast AM.
 
 [02:37:45] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell.
@@ -4262,7 +4262,7 @@ Well, I was sitting across Cook Inlet when I was thinking about you when you was
 Millions.
 
 [03:09:24] Caller 37 (Lady of Knik):  
-A million.
+1 million.
 
 [03:09:24] Art Bell:  
 No, no, no! I said millions, plural.
@@ -4271,7 +4271,7 @@ No, no, no! I said millions, plural.
 Millions.
 
 [03:09:27] Art Bell:  
-Yeah, they estimate ten to twelve million.
+Yeah, they estimate 10 to 12 million.
 
 [03:09:30] Caller 37 (Lady of Knik):  
 Well, you know what, Art? I think you're more prophetic than what you realize.

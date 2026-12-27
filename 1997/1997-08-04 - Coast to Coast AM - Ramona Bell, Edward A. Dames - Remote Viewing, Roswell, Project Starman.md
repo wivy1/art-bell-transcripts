@@ -2306,7 +2306,7 @@ Think of them as a resettlement colony, coming back to an ancestral homeland. Ei
 Okay, and they are upset with the way we are treating their home. That's correct. If they are that advanced, why don't they step in and help us?
 
 [03:04:14] Ed Dames:  
-Because we share a common destiny, and we're participating. We have to participate on our own in a destiny, and also there's some other operational factors. One is there are not that many of them, perhaps twenty thousand.
+Because we share a common destiny, and we're participating. We have to participate on our own in a destiny, and also there's some other operational factors. One is there are not that many of them, perhaps 20,000.
 
 [03:04:30] Caller 16 (Kathy):  
 Oh. So in other words, this is more like a non-intervention type thing.

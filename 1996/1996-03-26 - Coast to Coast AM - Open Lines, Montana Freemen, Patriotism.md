@@ -2789,7 +2789,7 @@ Well, that's something.
 Yeah. Got a question. What was the attendance there?
 
 [02:39:34] Art Bell:  
-About- Well, it was probably over three thousand, but not everybody got in. I, I was actually-
+About- Well, it was probably over 3,000, but not everybody got in. I, I was actually-
 
 [02:39:40] Caller 28:  
 Yeah, I know. There was a lot of people up there.

@@ -247,7 +247,7 @@ I remember.
 And as I snuck a photograph of it, and it was where the people, Dr. Hawass said, who built the pyramids are buried, and I wonder if these are the mummies that are being removed from that area where I stood, where we stood, and looked at this. Oh, it was incredible. Somewhere on my website, we've got a photograph of the burial site itself. They told me don't take pictures, and I just happened to accidentally crunch my finger on the button, and I took a picture. And it was it was this.
 
 [00:27:43] Caller 3 (Karen):  
-Yeah. Well, and as you had earlier mentioned, this article did indeed say that they expected there were perhaps as many as ten thousand.
+Yeah. Well, and as you had earlier mentioned, this article did indeed say that they expected there were perhaps as many as 10,000.
 
 [00:27:54] Art Bell:  
 Maybe maybe the ones that are in gold are like the pyramid builders of the month.

@@ -1701,7 +1701,7 @@ And and then and then I really loved the New York ball going down and hitting th
 Oh, don't get me started on the New York ball.
 
 [03:02:03] Richard C. Hoagland:  
-If you go to our website, Enterprise Mission, or you go through Arts, you know, to me tonight as a guest, you will see a close-up set of images of the Waterford Crystal New York Times Square, two thousand gala ball, all 6 feet of it. It was composed of nothing but redundant tetrahedrons, and there were five hundred and four of those little rotating suckers on the surface.
+If you go to our website, Enterprise Mission, or you go through Arts, you know, to me tonight as a guest, you will see a close-up set of images of the Waterford Crystal New York Times Square, two thousand gala ball, all 6 feet of it. It was composed of nothing but redundant tetrahedrons, and there were 504 of those little rotating suckers on the surface.
 
 [03:02:32] Art Bell:  
 It was really awesome.

@@ -1627,7 +1627,7 @@ Hi, how you doing, Art?
 All right, sir. Extinguish your radio for us, please.
 
 [02:50:59] Caller 4:  
-First-time caller. Yeah, I had to kill the computer there. Got the real player playing. Okay. Ah, just a comment. I just looked at the latest update today, tonight at the SETI at Home, and you're over ten thousand officially.
+First-time caller. Yeah, I had to kill the computer there. Got the real player playing. Okay. Ah, just a comment. I just looked at the latest update today, tonight at the SETI at Home, and you're over 10,000 officially.
 
 [02:51:13] Art Bell:  
 Oh, you're kidding?
@@ -1651,16 +1651,16 @@ Join Team Art.
 Okay, let me go down to that myself. Let me see.
 
 [02:51:34] Caller 4:  
-Link from your page, and it shows ten thousand and twenty-two.
+Link from your page, and it shows 10,022.
 
 [02:51:37] Art Bell:  
-Oh my gosh, you're right. Now it's ten, ten thousand twenty-five.
+Oh my gosh, you're right. Now it's 10, 10,025.
 
 [02:51:41] Caller 4:  
 So congratulations.
 
 [02:51:42] Art Bell:  
-Hey, we made it. We're over ten thousand.
+Hey, we made it. We're over 10,000.
 
 [02:51:44] Caller 4:  
 Congratulations today. You're right. Just a fellow broadcaster in LA, wishing you congratulations on that.

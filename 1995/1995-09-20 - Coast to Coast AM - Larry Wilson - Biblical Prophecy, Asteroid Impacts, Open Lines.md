@@ -1111,7 +1111,7 @@ Hi. I'm a Christian. Been a Christian about eight years, and I've studied prophe
 Yeah, go ahead, Larry. How do you answer that? I mean, he wants to know how you have concluded all of this based on what you've studied in the Bible. There is no real time. How do you know it has begun or is about to begin? I'm sorry.
 
 [01:15:51] Larry Wilson:  
-Well, in Bible prophecy, there are, as I find them, about twelve to fifteen specific time periods. For example, in Revelation 13:5, there's a time period of 42 months. In Daniel, there's a time period of 70 weeks. In Revelation 20, there's a time period of 1,000 years. But my point is, is that when you add all of the prophetic time periods together, they produce and reveal a large pattern, the same kind of pattern that scientists use. Not the same pattern, but the same type of pattern.
+Well, in Bible prophecy, there are, as I find them, about 12 to 15 specific time periods. For example, in Revelation 13:5, there's a time period of 42 months. In Daniel, there's a time period of 70 weeks. In Revelation 20, there's a time period of 1,000 years. But my point is, is that when you add all of the prophetic time periods together, they produce and reveal a large pattern, the same kind of pattern that scientists use. Not the same pattern, but the same type of pattern.
 
 [01:16:31] Art Bell:  
 Caller, that is what's unnerved me. I, you know the way I feel about this quickening thing.

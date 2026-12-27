@@ -1845,7 +1845,7 @@ So the mainstream press there is playing it straight now. If that story were to 
 [02:51:18] Stanton Friedman:  
 I'm afraid of what it would turn out to be like. There'd be a brief story that doesn't explain things that would immediately be jumped on by the powerful American press. I'm thinking of how they've treated the Air Force and the GAO with regard to the Roswell story over the last couple of years, where the Washington Post and the New York Times, two outstanding newspapers, have gotten all the data wrong basically because they presume there was nothing to it and they just soak up the Air Force comment. So what I'm hoping will happen is that a major effort will be mounted to go down there. I'm ready to go back. Incidentally, about press, we had this UFO conference down there. You know, right?
 
-Front page story on the local paper. Curitiba is a city of well over a million now. We're not talking a village.
+Front page story on the local paper. Curitiba is a city of well over 1 million now. We're not talking a village.
 
 [02:52:12] Art Bell:  
 Big city, yeah.

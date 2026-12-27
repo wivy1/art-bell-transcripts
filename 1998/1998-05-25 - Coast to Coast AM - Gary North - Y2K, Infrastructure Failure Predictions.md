@@ -41,7 +41,7 @@ Well, in all honesty, all I need is available on the internet. But I do writing 
 What will happen to the internet? By the way, I make extensive use of it. I'm online all the time, like you are. I'm just lucky enough to have a second phone line. What's going to happen to the internet in 2000?
 
 [00:06:20] Gary North:  
-That's going to depend very heavily on how well and if the telecommunications industry gets itself compliant. And at the present time, it does not look good. You can't have the net if you do not have functional phone lines. And AT&T has about 500 million lines of code to correct. Sprint has about a hundred million. MCI is not saying, but since it's about halfway between the two, it's probably 250 to 300 million lines of code to correct.
+That's going to depend very heavily on how well and if the telecommunications industry gets itself compliant. And at the present time, it does not look good. You can't have the net if you do not have functional phone lines. And AT&T has about 500 million lines of code to correct. Sprint has about 100 million. MCI is not saying, but since it's about halfway between the two, it's probably 250 to 300 million lines of code to correct.
 
 [00:06:56] Art Bell:  
 Wow,

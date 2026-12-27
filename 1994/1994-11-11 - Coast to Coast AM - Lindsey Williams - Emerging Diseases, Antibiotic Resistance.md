@@ -192,7 +192,7 @@ According to let's see, Richard Preston, who wrote the book, there was no rhyme 
 God, that's frightening. And I've always wondered what a terrible end for the human race. Instead of some man generated catastrophe like a nuclear war, to in 10 or 20 hours, and with international air travel, it would be entirely possible the human race basically expires.
 
 [00:17:00] Lindsey Williams:  
-Well, in Richard Preston's book, he says five hundred and fifty thousand were killed by the influenza pandemic of 1918-19. He says that was before modern day air travel.
+Well, in Richard Preston's book, he says 550,000 were killed by the influenza pandemic of 1918-19. He says that was before modern day air travel.
 
 [00:17:13] Art Bell:  
 All right, Lindsey Williams, hold on just a moment. We'll come right back to you. He is my guest. We are discussing new diseases, Lindsey. About four minutes until the bottom of the hour here.

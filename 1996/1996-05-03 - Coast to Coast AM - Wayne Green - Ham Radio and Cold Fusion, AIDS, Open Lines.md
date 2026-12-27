@@ -3676,7 +3676,7 @@ I got them all answered.
 I can't make that same claim. I get an immense amount of mail, and I try to answer what I can, but it's just it's off into the realm of nearly impossible now.
 
 [02:39:18] Wayne Green:  
-Well, you probably got a lot more than twenty five hundred-
+Well, you probably got a lot more than 2,500-
 
 [02:39:20] Art Bell:  
 I do.

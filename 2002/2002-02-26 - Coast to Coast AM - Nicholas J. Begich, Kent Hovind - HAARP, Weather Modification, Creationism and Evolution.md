@@ -2141,7 +2141,7 @@ Well, no, I'm saying creatures that move along the ground, birds in the air. The
 There you go with your species again. Here's your whole problem.
 
 [02:09:16] Caller 12:  
-Birds are mentioned specifically. There's nine thousand.
+Birds are mentioned specifically. There's 9,000.
 
 [02:09:20] Art Bell:  
 Even if we confined it to what the doctor is talking about, 8,000 species. We could do a quick calculation on the ark size and it's 450 feet. Yeah, I just... long boat. Yeah, I just...

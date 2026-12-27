@@ -3606,7 +3606,7 @@ No, sir, the satellite crashed.
 I thought both crashed.
 
 [02:46:41] Art Bell:  
-Well, no, the website clicked over to five million during that occurrence. Website did not crash.
+Well, no, the website clicked over to 5 million during that occurrence. Website did not crash.
 
 [02:46:45] Caller 20:  
 Was that a power surge that did that?
