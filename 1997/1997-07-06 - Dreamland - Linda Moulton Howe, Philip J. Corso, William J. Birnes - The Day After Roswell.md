@@ -788,13 +788,13 @@ And I gave it to Senator Glenn. In fact, that particular meeting with the Senato
 A military colony on the moon.
 
 [01:45:54] Philip J. Corso:  
-Its appendix, 50 pages of it is the appendix in my book. In fact, the first moonlander has a photograph of it in there. We did that. We had some of the best brains in the country, I think, Colonel, the one brown scientist and all. And when defense found out that, and they took the civilian top, took everything away from us and organized NASA, they killed it on us. We never will do anything on it. I declassified for General Trudeau to lay there in the files for years.
+It's the appendix, 50 pages of it is the appendix in my book. In fact, the first moonlander has a photograph of it in there. We did that. We had some of the best brains in the country, I think, working on it, the von Braun scientists and all. And when defense found out that, and they took the civilian top, took everything away from us and organized NASA, they killed it on us. We were never able to do anything on it. I declassified for General Trudeau and it lay there in the files for years.
 
 [01:46:23] Art Bell:  
 But what you're suggesting, Colonel, is that we had spacecraft and the ability to colonize the moon, which you're saying we did, and at the same time we were developing a space program that, as compared to it, was like a model A to a modern build one of the
 
 [01:46:41] Philip J. Corso:  
-Germany and the other family. And one day a friend of mine, a scientist, met with Atlanta, with the NASA's top people, and he threw Project Horizon 310 pages on the table, and they were flabbergasted. And for all these years, it was dead in the files until I pulled. In fact, if you look in the appendix of the book, in the front page of Horizon, you'll see right on top where it's secret and it's crossed off. And the secret is crossed off because I declassified it for the general. And this is the first appearance it makes in public.
+Germany and the other family. And lately a friend of mine, a scientist, met with Atlanta, with the NASA's top people, and he threw Project Horizon 310 pages on the table, and they were flabbergasted. And for all these years, it was dead in the files until I pulled. In fact, if you look in the appendix of the book, in the front page of Horizon, you'll see right on top where it's secret and it's crossed off. And the secret is crossed off because I declassified it for the general. And this is the first appearance it makes in public.
 
 [01:47:16] Art Bell:  
 Project Horizon, and that went on for how many years?

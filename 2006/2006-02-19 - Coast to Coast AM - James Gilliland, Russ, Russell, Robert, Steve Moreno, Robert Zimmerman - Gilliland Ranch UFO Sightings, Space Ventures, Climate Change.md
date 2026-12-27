@@ -791,7 +791,19 @@ Well, I'll tell you, that was to me that was a very entertaining thing. There ar
 Right?
 
 [00:58:24] Robert Zimmerman:  
-And they work with the scientists, and their job is to report to release press releases when a discovery is made, and they're complaining about how, from on top, NASA headquarters press office has ordered them that in any press release they make, the first quote in the press release has to come from someone at NASA headquarters, which is absurd. It has nothing to do with the scientists who are doing the work, and they're complaining about it, and they have a valid complaint. So there were problems in that office, and it comes about. This stuff happens all the time. Every time you get a new president comes in, the first set of people who work for him, often you have a lot of these kind of problems. So then, doctor, that's the first thing about.
+And they work with the scientists, and their job is to report to release press releases when a discovery is made, and they're complaining about how, from on top, NASA headquarters press office has ordered them that in any press release they make, the first quote in the press release has to come from someone at NASA headquarters, which is absurd. It has nothing to do with the scientists who are doing the work, and they're complaining about it, and they have a valid complaint. So there were problems in that office, and it comes about. This stuff happens all the time. Every time you get a new president comes in, the first set of people who work for him, often you have a lot of these kind of problems-
+
+[00:58:56] Art Bell:  
+So then-
+
+[00:58:56] Robert Zimmerman:  
+Because they're inexperienced.
+
+[00:58:57] Art Bell:  
+Doctor-
+
+[00:58:57] Robert Zimmerman:  
+So that's the first thing about-
 
 [00:58:59] Art Bell:  
 Doctor Hansen is complaining for no reason other than what you just stated.

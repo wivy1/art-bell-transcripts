@@ -1007,19 +1007,37 @@ Just be intense, because this is a human soul talking to me now.
 No, this is very, very important, because so many people out there
 
 [01:28:00] Malachi Martin:  
-I know
+I know.
 
 [01:28:00] Art Bell:  
-Have done the same thing at some point in their life.
+Have-
+
+[01:28:00] Malachi Martin:  
+I know.
+
+[01:28:01] Art Bell:  
+Have done the same thing-
+
+[01:28:02] Malachi Martin:  
+Yes.
+
+[01:28:02] Art Bell:  
+At some point in their life.
 
 [01:28:03] Malachi Martin:  
-Yeah, let me finish, Father, about this particular person.
+Yeah, let me finish, though, about this particular person.
 
 [01:28:05] Art Bell:  
 Yes.
 
 [01:28:06] Malachi Martin:  
-Whoever he or she is, please let them listen to this very carefully. The only reason you repel that idea, the only reason that you choose not to follow that, and you were offended by the mere suggestion of it in your mind, that means that the Lord Jesus is in possession of your soul. Otherwise, you couldn't reject it. Now, are you in trouble? No. Are you liable to be attacked? Yes. You are liable to be tempted, but apparently, hitherto, to this very moment we're talking, Art Bell and I and you, and we are talking together. There's always that upper-level conversation, Art, I spoke about. You are safe because apparently the grace of our Lord Jesus is with you, whoever you are, wherever you are. But watch and pray. And by the way, I don't think it will violate your beliefs. Your great protection against anything nefarious, anything any nether temptation, will be just to pronounce the name of Jesus, it's a shield.
+Whoever he or she is-
+
+[01:28:07] Art Bell:  
+Please.
+
+[01:28:07] Malachi Martin:  
+Let them listen to this very carefully. The only reason you repel that idea, the only reason that you choose not to follow that, and you were offended by the mere suggestion of it in your mind, that means that the Lord Jesus is in possession of your soul. Otherwise, you couldn't reject it. Now, are you in trouble? No. Are you liable to be attacked? Yes. You are liable to be tempted, but apparently, hitherto, to this very moment we're talking, Art Bell and I and you, and we are talking together. There's always that upper-level conversation, Art, I spoke about. You are safe because apparently the grace of our Lord Jesus is with you, whoever you are, wherever you are. But watch and pray. And by the way, I don't think it will violate your beliefs. Your great protection against anything nefarious, anything any nether temptation, will be just to pronounce the name of Jesus, it's a shield.
 
 [01:29:19] Art Bell:  
 And I suppose if this person's life were to change around and they were to suddenly begin doing quite well,
@@ -1766,7 +1784,10 @@ Oh, Milingo.
 Milingo
 
 [02:33:30] Malachi Martin:  
-Emmanuel Milingo. He's an African bishop, and he's been he's engaged at the present moment in a verbal dispute with people in the Vatican because Milingo is a very honest man. And he calls a spade a spade. Sometimes he calls it a bloody shovel, but that's just his manner. He's almost Irish in that sense, although he's a native African. And he objects to something Art referred to a short while ago, and one of our speakers, one of our people, call one of our callers referred to, namely the practice of Satanism or Luciferianism amongst Vatican people. And there's no doubt about it. Does Malingo has emphasised this because he's run up against it.
+Emmanuel Milingo. He's an African bishop, and he's been he's engaged at the present moment in a verbal dispute with people in the Vatican because Milingo is a very honest man. And he calls a spade a spade. Sometimes he calls it a bloody shovel, but that's just his manner. He's almost Irish in that sense, although he's a native African. And he objects to something Art referred to a short while ago, and one of our speakers, one of our people, call one of our callers referred to, namely the practice of Satanism or Luciferianism amongst Vatican people. And there's no doubt about it. It does. And Milingo has emphasised this because he's run up against it.
+
+[02:34:21] Caller 5:  
+Mm-hmm.
 
 [02:34:21] Malachi Martin:  
 Because the behaviour of Vatican Church men in Africa and in Rwanda has not been exemplary, Milingo was attacking that. He's a very honest man, man.

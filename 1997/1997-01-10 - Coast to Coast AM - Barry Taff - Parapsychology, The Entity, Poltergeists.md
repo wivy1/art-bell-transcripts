@@ -1146,7 +1146,13 @@ Do you think there may be a connection between what are known as abductions and 
 I think there is, in the sense that it seems that whatever forces are producing these abductions, and I'm talking about the ones that we assume to be true, not anyone who makes these claims, because a lot of people are off the wall.
 
 [01:41:14] Art Bell:  
-All right, all Doctor. Hold that answer. Hold that answer. We'll be right back. This is CBC.
+All right.
+
+[01:41:15] Barry Taff:  
+But-
+
+[01:41:15] Art Bell:  
+All right, Doctor. Hold that answer. Hold that answer. We'll be right back. This is CBC.
 
 [01:41:19] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.

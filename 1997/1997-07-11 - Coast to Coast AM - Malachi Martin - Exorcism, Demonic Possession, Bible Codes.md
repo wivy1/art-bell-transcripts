@@ -563,7 +563,37 @@ Is such a thing possible?
 Oh yes, and is an everyday occurrence in our experience. Now it's not that everybody does it, or a lot of people do it, but as far as happening, Art, it's an everyday occurrence.
 
 [00:58:26] Art Bell:  
-All right, Father, I want to talk more about this. We're at the bottom of the hour. Relax, we'll be right back to you. This will put a shiver down your spine, believe me. I'm Art Bell from the High Desert, where there's cactus. This is CBC. Back now to Father Malachi Martin. By the way, Father. Yes. WABC Radio in New York, the big one there in New York, is having discussions with us presently about possibly getting on the air there, the Big Apple, and for two Saturdays recently, we sent them programs that we had done in the past, which they ran from I think midnight to five o'clock in the morning. And one of those programs was one of the ones I had done with you.
+All right, Father, I want to talk more about this. We're at the bottom of the hour. Relax, we'll be right back to you. This will put a shiver down your spine, believe me. I'm Art Bell from the High Desert, where there's cactus. This is CBC. Back now to Father Malachi Martin. By the way, Father?
+
+[00:58:53] Malachi Martin:  
+Yes.
+
+[00:58:54] Art Bell:  
+WABC Radio in New York,
+
+[00:58:58] Malachi Martin:  
+Mm-hmm.
+
+[00:58:58] Art Bell:  
+the big one there in New York, is having discussions with us presently about possibly getting on the air there.
+
+[00:59:06] Malachi Martin:  
+Hmm.
+
+[00:59:06] Art Bell:  
+The Big Apple, and for two Saturdays
+
+[00:59:10] Malachi Martin:  
+Yes.
+
+[00:59:10] Art Bell:  
+recently, we sent them programs that we had done in the past, which they ran from I think midnight to five o'clock in the morning. And one of those programs
+
+[00:59:17] Malachi Martin:  
+Mm-hmm.
+
+[00:59:18] Art Bell:  
+was one of the ones I had done with you.
 
 [00:59:20] Malachi Martin:  
 Oh, thank you very much.

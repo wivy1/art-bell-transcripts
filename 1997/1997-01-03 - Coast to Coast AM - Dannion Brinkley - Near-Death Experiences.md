@@ -1617,7 +1617,7 @@ That is absolutely true.
 I know.
 
 [02:24:17] Dannion Brinkley:  
-It will happen in the next six months from now. We will move into an economic situation. This is in saved by the light, reinforced in it, peace in the light, and this is the kind of stuff that I'm not always often do because I deal with death and dying. But if anyone that can pay, that can dial 1-800 and order that copy of that bill, and they don't do it, they're dumb. This will all start happening now in a couple of weeks from now, the Dow will drop. What's going to happen is we lose our Treasury bond position because of the upswing or the downswing in the economy. The stock market will begin to change.
+It will happen in the next six months from now. We will move into an economic situation. This is in *Saved by the Light*, reinforced in *At Peace in the Light*, and this is the kind of stuff that I'm not always off into because I deal with death and dying. But if anyone that can pay, that can dial 1-800 and order that copy of that bill, and they don't do it, they're dumb. This will all start happening now in a couple of weeks from now, the Dow will drop. What's going to happen is we lose our Treasury bond position because of the upswing or the downswing in the economy. The stock market will begin to change.
 
 [02:24:57] Art Bell:  
 I know.
