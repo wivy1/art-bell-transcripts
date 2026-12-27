@@ -2118,7 +2118,7 @@ Ah, well, the technology I've slowly and gradually developed it over the last 13
 You know, most great discoveries have been accidental.
 
 [01:44:00] David John Oates:  
-Right, it's true. It is true. And actually, listen. On that note, let me tell you let let me let let me let the cat out of the bag and tell you a very story that I only tell him tell in my training class. All right. I talk about. I went home that night to rewire a tape player to play it backwards to check the record. But what I don't tell anyone is that the tape player that played backwards was already in existence. It was. I had a walkman strapped to my belt a few months earlier, and I was in the bathroom being silly, and it fell and it fell out of my belt right into the toilet bowl, and I pulled the thing out of the toilet bowl and it didn't work, and I pulled it apart and tried to fix it up, and somehow I rewired it backwards, and I thought I had this useless walkman, and I threw it in the junk drawer, and when the evangelist came around preaching, I said, Oh, I've got my my backwards playing Walkman that bell in the toilet bowl, and that actually Walkman is I have that original Walkman now framed in my office.
+Right, it's true. It is true. And actually, listen. On that note, let me tell you let let me let let me let the cat out of the bag and tell you a very story that I only tell him tell in my training class. All right. I talk about. I went home that night to rewire a tape player to play it backwards to check the record. But what I don't tell anyone is that the tape player that played backwards was already in existence. It was. I had a walkman strapped to my belt a few months earlier, and I was in the bathroom being silly, and it fell and it fell out of my belt right into the toilet bowl, and I pulled the thing out of the toilet bowl and it didn't work, and I pulled it apart and tried to fix it up, and somehow I rewired it backwards, and I thought I had this useless walkman, and I threw it in the junk drawer, and when the evangelist came around preaching, I said, Oh, I've got my my backwards playing Walkman that fell in the toilet bowl, and that actually Walkman is I have that original Walkman now framed in my office. So-
 
 [01:45:10] Art Bell:  
 I would think reversing the wires to the motor.
@@ -2130,16 +2130,22 @@ Well, I what I actually know was that actually causes mechanical problems.
 Does it? Okay.
 
 [01:45:19] David John Oates:  
-The Way you normally do it is with it was actually an auto reverse player, and when you reverse the motor, it changes the heads. Oh. The motor's reverse, and it switches the heads from the top to the bottom. And when I tried to fix this thing up, I accidentally pushed the switch in the other direction, so it worked backwards. And
+The way you normally do it is with- it was actually an auto reverse player, and when you reverse the motor, it changes the heads.
 
-[01:45:39] Art Bell:  
-So
+[01:45:27] Art Bell:  
+Oh.
 
-[01:45:39] David John Oates:  
-It really was an accident how it how it did happen? I don't tell that story publicly very often, but I will. But both I just have.
+[01:45:28] David John Oates:  
+The motor's reverse, and it switches the heads from the top to the bottom. And when I tried to fix this thing up, I accidentally pushed the switch in the other direction, so it worked backwards. And so it really was an accident how it how it did happen. I don't tell that story publicly very often, but I will. But both I just have.
 
 [01:45:50] Art Bell:  
-Well, you sure did. All right. Back to the phones, east of the Rockies. You're on the air with David John Oates. Hi.
+Well, you sure did. All right.
+
+[01:45:51] David John Oates:  
+Yeah.
+
+[01:45:51] Art Bell:  
+Back to the phones, east of the Rockies. You're on the air with David John Oates. Hi.
 
 [01:45:55] Caller 2 (Tim):  
 Hi, this is Tim in Minneapolis.

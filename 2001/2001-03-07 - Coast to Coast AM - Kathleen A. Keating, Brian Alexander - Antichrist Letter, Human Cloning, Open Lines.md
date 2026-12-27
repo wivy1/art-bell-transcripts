@@ -1943,13 +1943,13 @@ Anyway.
 I've seen the outside of a chupacabra. Give me a break. They're all scales. They're ugly. They have giant teeth. They have a bite that would take your thigh off right at the top. Come on, pets. East of the Rockies, you're on the air, and you're humming. Now turn your radio off, please.
 
 [01:44:32] Caller 19 (Al):  
-Yeah, it's art.
+Yes, Art.
 
 [01:44:32] Art Bell:  
-God, why am I destined to say this all the time?
+God, why am I destined to say this all the time? Yes!
 
 [01:44:35] Caller 19 (Al):  
-Yes. Ah, this is Al from Susquehanna, PA.
+Ah, this is Al from Susquehanna, PA.
 
 [01:44:37] Art Bell:  
 Yes.

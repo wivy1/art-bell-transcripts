@@ -356,10 +356,16 @@ And on her show, for a month now, every time I've called her, in the phone call 
 Really?
 
 [00:29:20] Caller 5 (Daphne):  
-Really, it is so weird. And she has said this. She goes, I don't understand this. This is not the art delso, or the edge of reality. And I thought, okay, well, I got to call Art Bell.
+Really, it is so weird. And she has said this. She goes, "I don't understand this. This is not the Art Bell Show or the Edge of Reality." And I thought, okay, well, I got to call Art Bell.
 
 [00:29:34] Art Bell:  
-Well, Art Bell has lots of dream analysts on the program. Huh. So.
+Well, Art Bell has lots of dream analysts on the program.
+
+[00:29:38] Caller 5 (Daphne):  
+Uh-huh.
+
+[00:29:39] Art Bell:  
+So-
 
 [00:29:40] Caller 5 (Daphne):  
 Have you ever heard of picking up a heartbeat over the? I don't. I don't know if it's her heartbeat or mine.
