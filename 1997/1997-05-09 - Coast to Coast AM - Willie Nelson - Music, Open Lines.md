@@ -1719,7 +1719,7 @@ Don was a great producer who did the Border Borderline album that I did on Colum
 Yeah.
 
 [01:23:38] Willie Nelson:  
-He said, "Why don't we do a reggae album?" And I said, well, you know, I like reggae, but I don't know anything about it, and I'm afraid I don't know what, you know, what kind of reggae. And he said, "Why don't we take some of your songs and put reggae beats to them?" And so we went to the studio and did one, a song called "Undo the Right," and it turned out so good that we flew down to Jamaica and talked to Chris Blackwell at Island Records, and he liked the idea. So now we have a reggae album. Wow!
+He said, "Why don't we do a reggae album?" And I said, "well, you know, I like reggae, but I don't know anything about it, and I'm afraid I don't know what, you know, what kind of reggae." And he said, "Why don't we take some of your songs and put reggae beats to them?" And so we went to the studio and did one, a song called "Undo the Right," and it turned out so good that we flew down to Jamaica and talked to Chris Blackwell at Island Records, and he liked the idea. So now we have a reggae album. Wow!
 
 [01:24:06] Art Bell:  
 How do you like it?

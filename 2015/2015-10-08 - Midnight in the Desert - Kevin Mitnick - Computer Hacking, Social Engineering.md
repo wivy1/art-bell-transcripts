@@ -554,7 +554,7 @@ And as I was walking, I acted like I was in conversation, and because you know, 
 Right.
 
 [00:41:40] Kevin Mitnick:  
-So they brought me into this room, and they sat me down, and then the captain, he's the head of security, goes, "Mitnick, how are you doing it?" And I go, "Excuse me, how am I doing what?" He says, "Well, we're monitoring your phone calls downstairs. We're actually recording all of them. You know, you do have notice about this, and somehow our officer is watching you every second, and you're somehow redialing the phone. How are you doing it? And then I remarked to him, I said, I don't know what you're talking about. Do you think you know? What do you think I am, David Copperfield?
+So they brought me into this room, and they sat me down, and then the captain, he's the head of security, goes, "Mitnick, how are you doing it?" And I go, "Excuse me, how am I doing what?" He says, "Well, we're monitoring your phone calls downstairs. We're actually recording all of them. You know, you do have notice about this, and somehow our officer is watching you every second, and you're somehow redialing the phone. How are you doing it?" And then I remarked to him, I said, "I don't know what you're talking about. Do you think you know? What do you think I am, David Copperfield?"
 
 [00:42:13] Art Bell:  
 Right,
