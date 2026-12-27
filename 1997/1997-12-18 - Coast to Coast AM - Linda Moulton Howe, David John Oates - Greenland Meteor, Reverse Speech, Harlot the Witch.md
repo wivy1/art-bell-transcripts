@@ -356,7 +356,19 @@ And the old tires, the old tires, the old tires. I just think that's terribly am
 You got to give me the kiss, David.
 
 [00:24:51] David John Oates:  
-Oh, oh, yeah, the kiss. Okay, we'll do that and do a couple of other naughty ones on Bill Clinton. All right. Here's Bill Clinton being talked about how he avoids being unduly influenced.
+Oh, oh, yeah, the kiss.
+
+[00:24:53] Art Bell:  
+The kiss.
+
+[00:24:53] David John Oates:  
+Okay, we'll do that and do a couple of other naughty ones on Bill Clinton.
+
+[00:24:58] Art Bell:  
+All right.
+
+[00:24:58] David John Oates:  
+Here's Bill Clinton being talked about how he avoids being unduly influenced.
 
 [00:25:05] Jim Lehrer (recording):  
 President, the senator mentioned trial lawyers and campaign. That means campaign financing. How do you personally avoid being unduly influenced by people who give you money or give you services in your campaigns?
@@ -365,19 +377,64 @@ President, the senator mentioned trial lawyers and campaign. That means campaign
 Well, I try to articulate my positions as clearly as possible. Tell people what I stand for and let them decide whether they're going to support me or not.
 
 [00:25:29] David John Oates:  
-I like the listen to the precise forward dialogue again where the reversal occurs. Well, I try to articulate my positions as clearly as possible. And what positions is he talking about? In the verse, he says she's a fun girl to kiss. She's a fun girl to kiss. She's a fun girl to kiss. And once more, she's a fun girl to kiss. She's a fun girl to kiss. It makes you wonder how he does avoid.
+I like the- Listen to the precise forward dialogue again where the reversal occurs.
+
+[00:25:33] Bill Clinton (recording):  
+Well, I try to articulate my positions as clearly as possible.
+
+[00:25:37] David John Oates:  
+And what positions is he talking about? In reverse, he says, "She's a fun girl to kiss."
+
+[00:25:43] Bill Clinton (reversed recording):  
+She's a fun girl to kiss. She's a fun girl to kiss.
+
+[00:25:47] David John Oates:  
+And once more.
+
+[00:25:47] Bill Clinton (reversed recording):  
+She's a fun girl to kiss.
+
+[00:25:49] Art Bell:  
+She's a fun girl to kiss.
+
+[00:25:50] David John Oates:  
+It makes you wonder how he does avoid being-
 
 [00:25:52] Art Bell:  
 And what positions he's articulating?
 
 [00:25:55] David John Oates:  
-And on the same token, here's one. I don't even think I played this one on your program either. This is actually a classic video clip. Bill Clinton's giving a speech, and just momentarily his eyes glance down to this very attractive woman in the front row, battling discrimination against mental illness, caring for children of veterans who suffer from a terrible disease, and backwards he says, "Seize little breasts." Seize little breasts.
+And on the same token, here's one. I don't even think I played this one on your program either.
+
+[00:26:01] Art Bell:  
+All right.
+
+[00:26:01] David John Oates:  
+This is actually a classic video clip. Bill Clinton's giving a speech, and just momentarily his eyes glance down to this very attractive woman in the front row.
+
+[00:26:13] Bill Clinton (recording):  
+Battling discrimination against mental illness, caring for children of veterans who suffer from a terrible disease.
+
+[00:26:21] David John Oates:  
+And backwards he says, "Seize little breast."
+
+[00:26:24] Bill Clinton (reversed recording):  
+Seize little breast.
 
 [00:26:25] Art Bell:  
 Ooh.
 
-[00:26:26] David John Oates:  
-Seize little breasts. I don't think I played that one on you very well. I don't think you have either.
+[00:26:26] Bill Clinton (reversed recording):  
+Seize little breast.
+
+[00:26:29] David John Oates:  
+I don't think I played that one on your program.
+
+[00:26:30] Art Bell:  
+I don't think you have either.
+
+[00:26:32] David John Oates:  
+Right.
 
 [00:26:32] Art Bell:  
 Seize little breasts.
@@ -386,7 +443,25 @@ Seize little breasts.
 I mean, you know, you'd tell me a red-blooded male probably wouldn't think something like that.
 
 [00:26:39] Art Bell:  
-I was about to say that. I don't hold it against him. I mean, it's got to be boring sitting up there doing a speech, and we all know Mr. Clinton loves his women.
+I was about to say that.
+
+[00:26:41] David John Oates:  
+Yeah.
+
+[00:26:41] Art Bell:  
+I don't hold it against him.
+
+[00:26:43] David John Oates:  
+No, I don't.
+
+[00:26:43] Art Bell:  
+I mean, it's got to be boring sitting up there doing a speech, and we-
+
+[00:26:46] David John Oates:  
+Right.
+
+[00:26:46] Art Bell:  
+All know Mr. Clinton loves his women.
 
 [00:26:48] David John Oates:  
 Right.
@@ -395,7 +470,13 @@ Right.
 And so you know.
 
 [00:26:51] David John Oates:  
-And here it is again. Seize little breasts. Okay. Now let's get a little bit more complicated. Now, still on the same theme, here's Clinton talking about charges of moral dishonesty. And this is probably one of my favourite reversals of all time. On this one, this is just a classic reversal. And here we go.
+And here it is again.
+
+[00:26:53] Bill Clinton (reversed recording):  
+Seize little breast.
+
+[00:26:55] David John Oates:  
+Okay. Now let's get a little bit more complicated. Now, still on the same theme, here's Clinton talking about charges of moral dishonesty. And this is probably one of my favourite reversals of all time. On this one, this is just a classic reversal. And here we go.
 
 [00:27:15] Bill Clinton (recording):  
 There still has not been a single solitary shred of evidence of anything dishonest that I have done in my public life, not only as governor, or not as governor and as president.
@@ -1235,7 +1316,28 @@ The black room.
 That's where we practice unholy arts.
 
 [01:21:29] David John Oates:  
-Okay, that's where we practice unholy arts and backwards. She says we wore satin. I guess this is some ritual they're performing. We wore satin. We wore satin. Okay. Strikingly clear. Yeah. We wore satin. No question about it. When they were in their unholy womb. Now the next reversal is on you, and I think about this time you're really wondering how serious this woman is, and it's one of the reasons why you sent me this tape and was really quite anxious to get the reversal on this.
+Okay, "That's where we practice unholy arts," and backwards she says, "We wore satin." I guess this is some ritual they're performing.
+
+[01:21:37] Harlot (reversed recording):  
+We wore satin. We wore satin.
+
+[01:21:41] David John Oates:  
+Okay?
+
+[01:21:41] Art Bell:  
+Strikingly clear.
+
+[01:21:42] Harlot (reversed recording):  
+We wore sat-
+
+[01:21:43] David John Oates:  
+Yeah, and-
+
+[01:21:44] Art Bell:  
+We wore satin. No question about it.
+
+[01:21:45] David John Oates:  
+We wore satin when they were in their unholy room. Now the next reversal is on you, and I think about this time you're really wondering how serious this woman is, and it's one of the reasons why you sent me this tape and was really quite anxious to get the reversal on this.
 
 [01:22:03] Art Bell:  
 That's right.
@@ -1526,13 +1628,37 @@ And the reversal. Where involved with Cydonia? Very modest Cydonia. Very modest 
 Impossible.
 
 [01:46:14] David John Oates:  
-Right. Exactly correct. Exactly correct. And you know, there's the Mars missions too is not exactly according to reversals what it appears to be. And I need to point out too that a lot of the stuff I found on NASA has been independently corroborated by Richard C. Hoagland's research. Right, just adds even more credibility to this whole field. And here they are still talking about the face on Mars.
+Right. Exactly correct. Exactly correct. And you know, there's the Mars missions too is not exactly according to reversals what it appears to be. And I need to point out too that a lot of the stuff I found on NASA has been independently corroborated by Richard C. Hoagland's research.
+
+[01:46:38] Art Bell:  
+Correct.
+
+[01:46:38] David John Oates:  
+Just adds even more credibility to this whole field. And here they are still talking about the face on Mars.
 
 [01:46:46] Ray Villard (recording):  
-This feature that looks like a face, I believe, is about a mile across. Okay, and it's way below Hubble's resolution. Where the resolution we have is good for sort of global monitoring of Mars and sort of looking at Mars as a weather satellite would look at Earth.
+This feature that looks like a face, I believe, is about a mile across.
+
+[01:46:52] Art Bell (recording):  
+Okay.
+
+[01:46:52] Ray Villard (recording):  
+And it's way below Hubble's resolution. We're- The resolution we have is good for sort of global monitoring of Mars and sort of looking at Mars as a weather satellite would look at Earth.
 
 [01:47:03] David John Oates:  
-And the reversal is here, we're riding a shielded vessel, talking about the mission to Mars that at this stage hadn't yet landed. We're on a shielded vessel. We're on a shielded vessel. We're one shielded vessel. Now I had no idea what that reversal meant, but if you go to Richard Hoagland's site at `enterprisemission.com`, he's got some stunning photographs there that really probably answer.
+And the reversal is here, we're riding a shielded vessel, talking about the mission to Mars that at this stage hadn't yet landed.
+
+[01:47:11] Ray Villard (reversed recording):  
+We're on a shielded vessel. We're on a shielded vessel.
+
+[01:47:15] Art Bell:  
+Huh.
+
+[01:47:17] Ray Villard (reversed recording):  
+We're one shielded vessel.
+
+[01:47:19] David John Oates:  
+Now I had no idea what that reversal meant, but if you go to Richard Hoagland's site at `enterprisemission.com`, he's got some stunning photographs there that really probably answer.
 
 [01:47:32] Art Bell:  
 We're riding a shielded vessel, David. I just received something that I need to pass on to you.
