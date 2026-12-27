@@ -327,16 +327,22 @@ So in other words, for fear for fear of losing some funding, you might not utter
 That's right. That's right. In other words, when it comes to belief system, and boy, there's been some really good research done on this, and we're really right up against it. I just, of course, finished my tour and my new book, Miracle in the Void, and I went all over the country, figure eights, and doing whole life expos here and there, and doing radio and television, and I really got a sense that what we're dealing with here is that some, many, many people have such strong beliefs that they don't want to hear about this stuff.
 
 [00:32:01] Art Bell:  
-That's
+That's right.
 
 [00:32:01] Dr. Brian O'Leary:  
-Right. And it's fascinating that people who call themselves scientists are among the worst offenders. Science, science, to me, is the quest for the truth through whatever means-exploratory means, definitive, repeatable experiments and so forth. So, what I've taken upon myself is to be like an Indiana Jones of science, if you will, and spend the last 10 years, as I have, in this just just inexhaustible quest for the truth.
+And it's fascinating that people who call themselves scientists are among the worst offenders. Science, science, to me, is the quest for the truth through whatever means-exploratory means, definitive, repeatable experiments and so forth. So, what I've taken upon myself is to be like an Indiana Jones of science, if you will, and spend the last 10 years, as I have, in this just just inexhaustible quest for the truth.
 
 [00:32:29] Art Bell:  
-How much heat? How much heat have you taken over it? This
+How much heat?
+
+[00:32:29] Dr. Brian O'Leary:  
+And-
+
+[00:32:30] Art Bell:  
+How much heat have you taken over it?
 
 [00:32:33] Dr. Brian O'Leary:  
-Last tour, I took a lot of heat, and we'll get to it later in the show, of course. But free energy is a concept that's coming along a lot more rapidly than many people will acknowledge, and this is really, in a sense, independent but somewhat overlapping with the UFO phenomenon. The people are producing energy devices now that produce virtually unlimited electricity, and this is popping up all over the world. Well, the UFO credibility rating, according to Gallup polls, as we know, is in about the 60% range publicly in America. The free energy credibility rating is much lower, even. And so, what we're doing here is actually we're creating a new paradigm. We're really in a, I think, in the middle of a scientific revolution.
+This last tour, I took a lot of heat, and we'll get to it later in the show, of course. But free energy is a concept that's coming along a lot more rapidly than many people will acknowledge, and this is really, in a sense, independent but somewhat overlapping with the UFO phenomenon. The people are producing energy devices now that produce virtually unlimited electricity, and this is popping up all over the world. Well, the UFO credibility rating, according to Gallup polls, as we know, is in about the 60% range publicly in America. The free energy credibility rating is much lower, even. And so, what we're doing here is actually we're creating a new paradigm. We're really in a, I think, in the middle of a scientific revolution.
 
 [00:33:15] Art Bell:  
 All right, doctor, I'm going to have to ask you to hold it right there. We've got news coming at the top of the hour. I want to ask you about zero point energy. I also want to ask you when we come back, since you're have a since you've got a PhD in astronomy, about Hale-Bopp, and we'll do that when we come back in a moment.

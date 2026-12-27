@@ -2438,10 +2438,22 @@ That's yeah, in massive attacks, that's one target. Seattle's always a target be
 They'll have Boeing, yeah.
 
 [02:32:41] Bonnie Ramthun:  
-But this was a complete accident that was happening. They were intending to launch at Washington D.C. and ended up aiming the thing at Seattle. And here's a missile that's targeted or not targeted by all of our systems because it's a friendly. And that's right. You know, we had to. The first time we played that, Seattle was toast. And then we figured out a way
+But this was-
+
+[02:32:42] Art Bell:  
+Microsoft.
+
+[02:32:43] Bonnie Ramthun:  
+This was a complete accident that was happening. They were intending to launch at Washington D.C. and ended up aiming the thing at Seattle. And here's a missile that's targeted or not targeted by all of our systems because it's a friendly. And-
+
+[02:32:59] Art Bell:  
+Oh, that's right.
+
+[02:33:00] Bonnie Ramthun:  
+It was- You know, we had to. The first time we played that, Seattle was toast. And then we figured out a way to-
 
 [02:33:06] Art Bell:  
-To save Seattle.
+To save Seattle?
 
 [02:33:07] Bonnie Ramthun:  
 Well, we figured out a way to say our missiles now are bad guys. Let's shoot them down with our own missile defense system. And in fact, we had a situation where the incoming attack was coming. We had started to, you know, the blue guys had jumped the gun again and were launching back. We shot down all the missiles coming in, and then we turned right around and shot down all the missiles going out.

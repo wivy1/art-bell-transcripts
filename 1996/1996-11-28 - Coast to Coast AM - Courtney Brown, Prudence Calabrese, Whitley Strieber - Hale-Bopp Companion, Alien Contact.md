@@ -245,16 +245,16 @@ Alone, they have huge, they have big teams that they do things. And this person,
 Do you know yet? Are there any recent? I'm sure that Prudence will update us on this. But are there any recent calculations based on these new photographs with regard to the size or the nature of this vehicle?
 
 [00:31:53] Courtney Brown:  
-I was told Prudence is the one who has the closest access to all this information, and I was told that the object truly is large. And based on the evidence of how much gravity it's emitting, how much gravity it has relative to its size, it apparently is hollow. Hollow. Yeah, hollow, and that it is very, very large as spaceships go. You have to remember that our planet is a spaceship, spaceship Earth, and this one's bigger than us.
+I was told Prudence is the one who has the closest access to all this information, and I was told that the object truly is large. And based on the evidence of how much gravity it's emitting, how much gravity it has relative to its size, it apparently is hollow.
+
+[00:32:12] Art Bell:  
+Hollow.
+
+[00:32:13] Courtney Brown:  
+Yeah, hollow, and that it is very, very large as spaceships go. You have to remember that our planet is a spaceship, spaceship Earth, and this one's bigger than us.
 
 [00:32:26] Art Bell:  
-In other words, this is larger than
-
-[00:32:28] Courtney Brown:  
-The planet
-
-[00:32:30] Art Bell:  
-Earth.
+In other words, this is larger than the planet Earth.
 
 [00:32:30] Courtney Brown:  
 Yeah, that's apparently what it is. We're dealing with a level of technology, level of sophistication, a level of construction abilities that swamps anything that we have. And we must say also that if anyone is ever worried about the E.T.s, this is not the time to be. If they wanted to do anything bad to us, if they wanted to conquer us, they could have smushed us like a mosquito. This has nothing to do with hostility. They are being so gentle with us. They are trying to wake us up so that we can join, what we now know is a complete galactic community of life out there.

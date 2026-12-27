@@ -1118,13 +1118,13 @@ Yes, that is a good possibility, and that the, in reference to the solar power s
 All right, let us take, David, a couple of calls. Let's see what we've got waiting out there for us. West of the Rockies, you're on the air with David Kagan. Hi.
 
 [01:30:55] Caller 1:  
-All right, I think you just almost answered my question.
+Art, I think you just almost answered my question.
 
 [01:30:59] Art Bell:  
-Oh, where
+Uh-oh. Where are you?
 
 [01:31:00] Caller 1:  
-Are you, David?
+For David.
 
 [01:31:01] Art Bell:  
 Where are you, sir?
