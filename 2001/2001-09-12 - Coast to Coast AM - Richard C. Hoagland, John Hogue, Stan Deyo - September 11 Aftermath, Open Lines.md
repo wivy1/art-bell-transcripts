@@ -115,10 +115,16 @@ Yeah. Well, they may have had a message from New York. Get out now.
 Yep. So I'd like to see it. I can't wait to watch us go in. I'm going to be glued to CNN, and I'm going to love every minute of it.
 
 [00:26:27] Art Bell:  
-I appreciate your call, sir. Thank you. I you know I'm not. I yeah I don't think that's the word I would have used. I'm not going to love every minute of it. Because you know there's going to be a lot more people killed. That people get killed in war. But I'm just not going to love it. But I'm going to support it. You know I mean there is no question about the fact that this is an act of war against the United States, and it's going to be answered. But I'm not suppose some feelings, normal human feelings of justified retribution, can't be avoided, right? So I suppose I'll have them. But I don't know about love. East of the Rockies, you're on the air.
+I appreciate your call, sir. Thank you. I- you know, I'm not... I- you know, I don't think that's the word I would have used. I'm not going to love every minute of it. Because you know there's going to be a lot more people killed. But people get killed in war. But I'm just not going to love it. But I'm going to support it. You know I mean there is no question about the fact that this is an act of war against the United States, and it's going to be answered. But I'm not going to love it. I suppose some feelings, normal human feelings of justified retribution, can't be avoided, right? So I suppose I'll have them. But I don't know about love. East of the Rockies, you're on the air. Hello.
 
-[00:27:13] Caller 2 (Brit):  
-Hello. Hello, sir. Hi. Okay, I'm sorry. I'm really nervous. I've always wanted to talk to you, but I have never actually gotten to get through.
+[00:27:14] Caller 2 (Brit):  
+Hello, sir.
+
+[00:27:15] Art Bell:  
+Hi.
+
+[00:27:17] Caller 2 (Brit):  
+Okay, I'm sorry. I'm really nervous. I've always wanted to talk to you, but I have never actually gotten to get through.
 
 [00:27:21] Art Bell:  
 Where are you?
@@ -136,7 +142,19 @@ Brit.
 Brit. Okay. Welcome, Brit.
 
 [00:27:30] Caller 2 (Brit):  
-Oh, it's great to talk to you. I'm actually in the circling pattern for Dallas Fort Worth International Airport. Right. I get a ton of air traffic over me every day for it and several municipal airports around this area too. And about midnight last night, I'd been watching all this coverage on the television all day long, and was just astounded. I'm a young, fairly young, 23. Right. I had no clue what it was like back in the '60s, living under the threat of nuclear war or anything like that. And this is, I mean, the kind of mentality that that had taken over everybody, especially in the early part of the events that happened yesterday.
+Oh, it's great to talk to you. I'm actually in the circling pattern for Dallas Fort Worth International Airport.
+
+[00:27:37] Art Bell:  
+Right.
+
+[00:27:38] Caller 2 (Brit):  
+I get a ton of air traffic over me every day for it and several municipal airports around this area too. And about midnight last night, I'd been watching all this coverage on the television all day long, and was just astounded. I'm a young, fairly young, 23.
+
+[00:27:56] Art Bell:  
+Right.
+
+[00:27:56] Caller 2 (Brit):  
+I had no clue what it was like back in the '60s, living under the threat of nuclear war or anything like that. And this is, I mean, the kind of mentality that that had taken over everybody, especially in the early part of the events that happened yesterday.
 
 [00:28:11] Art Bell:  
 Tell you something, Brit. In a way, back when we did live under that threat, and you know, I got when I was a kid, I was under my desk, duck and cover. You know, here it comes. So I went through that, and in a way, certainly, you know, retrovision is 20/20, we were safer then than we are now.
@@ -1033,13 +1051,25 @@ In what way?
 In the way that all of these so-called experts you talk about are proven psychological warfare liars. These people in the CIA and the different alphabet shadow government organizations.
 
 [01:34:37] Art Bell:  
-All of them, sir? East of the Rockies, call toll-free 1-800-825-5033.
+All of them, sir?
+
+[01:34:38] Caller 14:  
+According- I'm-
+
+[01:34:40] Unknown Speaker 1 (recording):  
+East of the Rockies, call toll-free 1-800-825-5033.
 
 [01:34:46] Caller 14:  
 Top officers.
 
 [01:34:46] Art Bell:  
-Okay, well, all right, hold on. They have. You need not give me a litany of names. I'd rather you don't, actually.
+Okay, well, all right, hold on.
+
+[01:34:49] Caller 14:  
+They have-
+
+[01:34:49] Art Bell:  
+You need not give me a litany of names. I'd rather you don't, actually.
 
 [01:34:52] Caller 14:  
 No, I'm talking about former officers who've come out of the cold and have said that their own agencies have lied, have peddled propaganda to justify bellicose operations against countries around the world, have fabricated propaganda, and I think people who know better are pretending not to know better throughout the media.
@@ -1432,14 +1462,14 @@ Sure.
 Thank you.
 
 [02:07:22] Caller 18:  
-Okay.
+Okay, thank you.
 
 [02:07:23] Art Bell:  
-Take care from Great Britain. Again, that international line is 800-893-0903. Wherever you are, get to us. Use the. Oh, by the way, the website's back up. I wanted to tell all of you there is an incredible photograph. We've got the website back up and cooking along now. So if you're still awake with us at this hour, feel free to jump in and you'll get right in right now. That's `artbell.com`. Go to What's New and then Photos from 9/11 Terrorist Attack, which is right up there under What's New. Go to the second photo down and see if it just doesn't hit you right smack between the eyes. And as the person who sent in the photograph, which is an unretouched photograph, you'll be chilled to know Matt Massey, as he says, "What do you think? You tell me. What do you think?" This was at the moment of impact, and you can check it out as an unretouched photo. Go to the CNN website yourself and take a look. See, it just hits you right between the eyes. This is a face of evil directly below the fireball. I don't know what else to say about it. Check it out yourself. `artbell.com` right now. Okay, a couple of things to take care of, and we'll be right back.
+Take care. From Great Britain. Again, that international line is 800-893-0903. Wherever you are, get to us. Use the. Oh, by the way, the website's back up. I wanted to tell all of you there is an incredible photograph. We've got the website back up and cooking along now. So if you're still awake with us at this hour, feel free to jump in and you'll get right in right now. That's `artbell.com`. Go to What's New and then Photos from 9/11 Terrorist Attack, which is right up there under What's New. Go to the second photo down and see if it just doesn't hit you right smack between the eyes. And as the person who sent in the photograph, which is an unretouched photograph, you'll be chilled to know Matt Massey, as he says, "What do you think? You tell me. What do you think?" This was at the moment of impact, and you can check it out as an unretouched photo. Go to the CNN website yourself and take a look. See, it just hits you right between the eyes. This is a face of evil directly below the fireball. I don't know what else to say about it. Check it out yourself. `artbell.com` right now. Okay, a couple of things to take care of, and we'll be right back.
 
 You know, to me, if anything is liable to bring a tear to my eye, and somehow through all of this, I haven't cried yet. It's like with the news. You watch it, but you don't want to watch it, but you have to watch it, and that's the way it's been with me. And I've been glued, you know, to CNN. I don't mind giving them a plug, and Fox. I've watched a lot of that. Some Canadian broadcasting-they've been very good. The BBC has been good. I think I've been primarily on CNN and Fox. Fox may have discontinued continuous coverage. I'm not sure. It seemed like they were about to earlier today.
 
-But this Flight 93 thing-it probably got me closer so far than anything else. To imagine a group of men on that flight, men with families, both on the ground and with them in the air. One man rush these terrorists, knowing that it would probably be the end of their lives, and then doing so-I think that act is a medal of honor kind of act. I don't see how you could not wish to give a medal of honor to the people who did that. They stopped that airplane from getting to the White House or to the Capitol Building, and at the direct and immediate expense of their own lives and that of their family. God, what a decision to have made! Can you imagine that? I've been-that's been something that's been with me all day long since I heard about it. Just absolutely astounding. First-time caller line, you're on the air. Hello.
+But this Flight 93 thing-it probably got me closer so far than anything else. To imagine a group of men on that flight, men with families, both on the ground and with them in the air. One man voting to rush these terrorists, knowing that it would probably be the end of their lives, and then doing so-I think that act is a medal of honor kind of act. I don't see how you could not wish to give a medal of honor to the people who did that. They stopped that airplane from getting to the White House or to the Capitol Building, and at the direct and immediate expense of their own lives and that of their family. God, what a decision to have made! Can you imagine that? I've been-that's been something that's been with me all day long since I heard about it. Just absolutely astounding. First-time caller line, you're on the air. Hello.
 
 [02:10:29] Caller 19:  
 Hello.
@@ -1601,7 +1631,7 @@ All right, stay right where you are, please. I understand your dilemma. Believe 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:23:14] Art Bell:  
-It is hard to watch the news, isn't it? Hard not to watch the news. I've been glued to it like everybody else. Back to the young lady, I think down in Texas. In just a moment, stay right there. All right, back to the very patient young lady in Texas. You're back on the air again. Thank you for holding.
+It is hard to watch the news, isn't it? Hard not to watch the news. I've been glued to it like everybody else. We'll get back to the young lady, I think down in Texas, in just a moment. Stay right there. All right, back to the very patient young lady in Texas. You're back on the air again. Thank you for holding.
 
 [02:23:36] Caller 22 (Sarah):  
 Actually, what I was thinking about is like I have class in about five hours, and going out to school, and I'm actually supposed to go pick up one of my friends before going to school because she's Saudi, and she does wear the head covering.
@@ -1775,7 +1805,7 @@ Yeah, there is, and it should be awarded.
 I agree.
 
 [02:32:09] Art Bell:  
-It's just hard to imagine a group of passengers voting, sitting back there, voting to end their own lives to stop something from hitting the White House.
+It's just hard to imagine a group of passengers voting, sitting back there, voting to- knowing they're going to end their own lives to stop something from hitting the White House.
 
 [02:32:18] Caller 24 (Mark):  
 Absolutely.

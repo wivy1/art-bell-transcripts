@@ -912,28 +912,40 @@ Well, it's a big problem. You know, there's a large population of chimpanzees up
 I don't know. What are we doing?
 
 [00:54:19] Hank Wesselman:  
-Well, it's an ethical dilemma. It's an ethical dilemma.
+Well, it's an ethical dilemma. It's an ethical dilemma. I don't really know that-
 
 [00:54:22] Art Bell:  
-I don't really know. How many? Out of curiosity, do you know how many we have infected with AIDS?
+How many? Out of curiosity, do you know how many we have infected with AIDS?
 
 [00:54:26] Hank Wesselman:  
-Oh gosh, you know, I don't really know.
+Oh gosh, you know, I don't really know, Art.
 
 [00:54:28] Art Bell:  
-Even a guess?
+Even a guess? I mean-
 
 [00:54:29] Hank Wesselman:  
-I mean, one of those sad stories where you don't like to go.
+One of those sad stories where you don't like to go.
 
 [00:54:32] Art Bell:  
-Ten, a hundred, a thousand,
+10, 100, 1,000? Thousands?
 
 [00:54:34] Hank Wesselman:  
-Thousand? I wouldn't say a thousand, but I would say it's probably you know somewhere less than a hundred. You know, chimpanzees are not all that available for scientific research because they're very, very expensive.
+I wouldn't say 1,000, but I would say it's probably, you know, somewhere less than 100. You know, chimpanzees are not all that available for scientific research-
+
+[00:54:44] Art Bell:  
+No.
+
+[00:54:44] Hank Wesselman:  
+Because they're very, very expensive.
 
 [00:54:45] Art Bell:  
-Yeah, sure. Less than a hundred, but that's still a lot that we've done, isn't it?
+Yeah, sure.
+
+[00:54:47] Hank Wesselman:  
+But-
+
+[00:54:47] Art Bell:  
+Less than 100, but that's still a lot that we've done, isn't it?
 
 [00:54:50] Hank Wesselman:  
 Yeah. One of the interesting things about this early kind of human see that we're finding in this range of time, around four and a half to six million years ago,
@@ -2379,7 +2391,13 @@ The frontal lobes.
 I'm not surprised. That's incredible.
 
 [02:31:28] Hank Wesselman:  
-This is incredible because it validates scientifically the stuff we talked about last January. He came over to my house for lunch afterwards, and he looked at my wife and said, "You've got a very unusual husband." My wife, of course, looked at him and said, "What else is new? You've been through all this with me, you see."
+This is incredible because it validates scientifically the stuff we talked about last January. He came over to my house for lunch afterwards, and he looked at my wife and said, "You've got a very unusual husband." My wife, of course, looked at him and said, "What else is new?"
+
+[02:31:43] Art Bell:  
+Oh, yeah.
+
+[02:31:44] Hank Wesselman:  
+Because you've been through all this with me, you see.
 
 [02:31:45] Art Bell:  
 Yeah, she'd know.
