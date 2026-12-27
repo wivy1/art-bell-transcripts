@@ -665,22 +665,34 @@ Okay.
 And according to Einstein's theory, all the both the mass, the kinetic energy of motion, and the pressure all contribute to the degree to which it gravitates. So fill the universe with that gas, and that and all those things, not just the mass, but all those things contribute to the strength of gravity.
 
 [00:54:39] Art Bell:  
-All right.
+All right. What-
 
 [00:54:39] Paul J. Steinhardt:  
-What an example I gave. That kind of gas will cause the universe to slow down its expansion.
+An example I gave. That kind of gas will cause the universe to slow down its expansion.
 
 [00:54:45] Art Bell:  
-Shouldn't then we be or shouldn't we be able to extrapolate then? For example, take our moon. For example, we know what the mass of the moon is, or I think we know, don't we? Yeah. So we should be able to extrapolate based, but it doesn't have any atmosphere. It's missing many components that we have here on Earth. Does its simple mass conversion account for the amount of gravity on the moon? If it does,
+Shouldn't then we be or shouldn't we be able to extrapolate then? For example, take our moon. For example, we know what the mass of the moon is, or I think we know, don't we?
+
+[00:54:56] Paul J. Steinhardt:  
+Yeah.
+
+[00:54:56] Art Bell:  
+So we should be able to extrapolate based- but it doesn't have any atmosphere. It's missing many components that we have here on Earth. Does its simple mass conversion account for the amount of gravity on the moon? If it does,
 
 [00:55:12] Paul J. Steinhardt:  
 So for the moon we'd have to do the same calculation, and we would discover that the mass alone accounts for by far and away most of the gravity. So using just the mass alone, you'd do a pretty good job at ignoring all the other contributions that Einstein would have you contribute included there, you would do an excellent job of predicting the motion of the moon. But try that same experiment for Mercury, which runs rather close to the sun, which has a strong, you're closer to a stronger gravitational field, and you would find that you would make a slight error in predicting the orbit of Mercury. This is what was discovered in the 19th century.
 
 [00:55:53] Art Bell:  
-So then the mass for the mass is not linear.
+So then the math for the mass is not linear.
 
 [00:55:56] Paul J. Steinhardt:  
-So there's something more subtle going on, and it has to do with the fact that the mass alone is not the only thing that determines the orbit of Mercury. It's a more subtle calculation using Einstein's general full general theory of relativity that's required. Using Newton's theory, which just depended upon the mass and the distance, just doesn't do the trick.
+So there's something more subtle going on, and it has to do with the fact that the mass alone is not the only thing that determines the orbit of Mercury. It's a more subtle-
+
+[00:56:04] Art Bell:  
+Hmm. Hmm.
+
+[00:56:05] Paul J. Steinhardt:  
+Calculation using Einstein's general full general theory of relativity that's required. Using Newton's theory, which just depended upon the mass and the distance, just doesn't do the trick.
 
 [00:56:15] Art Bell:  
 Wow.
@@ -1304,10 +1316,10 @@ There are many people who believe that of the life we have, we are an energy tha
 It's beyond what I know, but certainly. But I guess it's imaginable. It's nothing inconsistent with that in anything that we've been talking, and any of the scientific issues.
 
 [02:06:43] Art Bell:  
-Yeah, there really isn't, is there? Is it? No, it's no.
+Yeah, there really isn't, is there? Is it? There's-
 
-[02:06:46] Paul J. Steinhardt:  
-It's really you're talking about two separate things.
+[02:06:45] Paul J. Steinhardt:  
+No. No, it's two- It's really, you're talking about two separate things.
 
 [02:06:48] Art Bell:  
 But you could sort of lump it in with string theory, couldn't you? The stream of coherent consciousness.

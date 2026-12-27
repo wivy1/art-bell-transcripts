@@ -3065,7 +3065,13 @@ Right.
 What? What? Oh, did you hear that?
 
 [03:14:13] Art Bell:  
-Yeah, I heard that. I heard that. Yeah. Actually, there's absolutely nothing you can do.
+Yeah, I heard that. I heard that. Yeah.
+
+[03:14:17] Caller 30:  
+For helping her get along with the new-
+
+[03:14:17] Art Bell:  
+Actually, there's absolutely nothing you can do.
 
 [03:14:22] Caller 30:  
 Oh, come on.
@@ -3077,10 +3083,16 @@ No. What do you mean? Oh, come on. There's nothing you can do.
 Any tips at all?
 
 [03:14:27] Art Bell:  
-You're. There are no tips. You're.
+You're- There are no tips. You're-
 
 [03:14:29] Caller 30:  
-Yes, I. I hope they'll eventually get along.
+Yes, I- 'cause I love them both.
+
+[03:14:30] Art Bell:  
+They- they're-
+
+[03:14:31] Caller 30:  
+And I hope they'll eventually get along.
 
 [03:14:32] Art Bell:  
 They will have to work it out, which may mean a fight. In other words, eventually one will establish the fact that it's the boss, and then things will calm down. Until that happens, you're out of luck.

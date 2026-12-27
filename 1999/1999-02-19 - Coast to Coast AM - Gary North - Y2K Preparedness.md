@@ -858,7 +858,19 @@ They will not say so in print because of legal documents, contracts for supplyin
 So they can't say it.
 
 [01:32:12] Gary North:  
-That companies are going to write that or put it into any kind of printed document. Are they going to do? I do. I think they're thinking of it. Sure, I think they're thinking of it. They're going to take flak in 2000 from their own customers. And besides, they live in their own districts, so people are going to take care of their own first. They're going to butter their own toast first before that they're serving everybody else. And so I think there. That's why I think another reason why I think the grid is at risk because I think companies will say, "Nuts! We'll catch too much flak if we turn off the power in our district. We're not going to supply power at the expense of our own district." But they can't put that in print now.
+That companies are going to write that or put it into any kind of printed document. But-
+
+[01:32:16] Art Bell:  
+Are they going to do it?
+
+[01:32:16] Gary North:  
+Do I- do I think they're thinking of it?
+
+[01:32:18] Art Bell:  
+Yeah.
+
+[01:32:18] Gary North:  
+Sure, I think they're thinking of it. They're going to take flak in 2000 from their own customers. And besides, they live in their own districts, so people are going to take care of their own first. They're going to butter their own toast first before that they're serving everybody else. And so I think there. That's why I think another reason why I think the grid is at risk because I think companies will say, "Nuts! We'll catch too much flak if we turn off the power in our district. We're not going to supply power at the expense of our own district." But they can't put that in print now.
 
 [01:33:00] Art Bell:  
 What about an exodus from the cities? If even the minimum occurs, isn't it likely that when you turn on a faucet and no water comes out, it should that occur, or you turn on the switch and no power comes on after I don't know some amount of time, and I don't know how much time, people are going to abandon their locations and look for something better
