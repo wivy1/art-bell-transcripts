@@ -182,7 +182,13 @@ We're there. We're in the middle of all of this, right? So it's like I've got to
 Right. Well, you know, that's what's so strange, and I talk to so many people because somehow, when you're talking about it, excuse me, you still feel you're back in 1970. You know, when you first started really out there, you know, shaking the bushes with this message, and now all of a sudden it dawns on even those of us who have been out there chanting about it that we're there. We're there now.
 
 [00:16:26] Art Bell:  
-Well, you have you've written a lot about mysterious powers of the mind, ESP, that sort of thing, precognition, and what I think is happening is that yeah, we're in the middle of it, but all of a sudden, a lot of people are knowing it inside of themselves to be true. They're having a sense about it.
+Well, you've written a lot about mysterious powers of the mind, ESP, that sort of thing, precognition, and what I think is happening is that yeah, we're in the middle of it, but all of a sudden, a lot of people are knowing it inside of themselves-
+
+[00:16:43] Brad Steiger:  
+Oh, yeah.
+
+[00:16:43] Art Bell:  
+To be true. They're having a sense about it.
 
 [00:16:46] Brad Steiger:  
 But that's what the great books of prophecy have always said that at this time, you know, your young men shall have visions, your old men shall have dreams, and so forth. So we know that in this time of transition, the seeds of awakening are sprouting forth, you know, so abundantly and so strongly, and so many people. I mean, people are just awakening. It's a marvelous time. It's an exciting time.

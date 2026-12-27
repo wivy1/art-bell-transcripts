@@ -510,7 +510,7 @@ Well, Captain, I have a kind of a theory about these things, and I don't know wh
 I think you're right on target, Art.
 
 [00:36:37] Art Bell:  
-Well, I don't know that I want to be on target. I just think that it is it is going on, and it's particularly going on in the Tampa area. Would you spend time in that dead zone?
+Well, I don't know that I want to be on target. I just think that it is going on, and it's particularly going on in the Tampa area. Would you spend time in that dead zone?
 
 [00:36:50] Bill Miller:  
 Well, I sail through it quite frequently as part of my job, but as with most captains, I'm always real glad to get through it and get under the bridge. Captain Robert Trice, a good friend of mine, runs tugboats through there all the time, and he said when he passes through that bridge, he says the wheelhouse gets cold and clammy. He said he can almost feel the souls of the dead reaching up from the waters. He said it's a really eerie feeling.
