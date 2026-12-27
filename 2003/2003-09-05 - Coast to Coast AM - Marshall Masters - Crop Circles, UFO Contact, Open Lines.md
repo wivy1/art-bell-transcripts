@@ -1627,7 +1627,7 @@ Hi, Art.
 Hello.
 
 [01:38:51] Caller 17 (Mary):  
-Yes, this is Mary, KVI Seattle, and I just wanted to respond to one of the comments that Mr. Green made last night regarding He said that in the suicide note of the terrorist, they indicated they had a hangup about the way Western women dressed.
+Yes, this is Mary, KVI Seattle, and I just wanted to respond to one of the comments that Mr. Green made last night regarding 9/11. He said that in the suicide note of the terrorist, they indicated they had a hangup about the way Western women dressed.
 
 [01:39:09] Art Bell:  
 Oh yes, that's correct. Yes.

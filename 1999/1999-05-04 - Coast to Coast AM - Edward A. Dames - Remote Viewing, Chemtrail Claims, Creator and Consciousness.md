@@ -825,19 +825,61 @@ There is a giant mind, and but the idea of collective consciousness is one step 
 Sure.
 
 [01:17:15] Edward A. Dames:  
-Suppose that tonight, while you were sleeping - and this is not too far-fetched now - I had a machine that I could bring into your room, and make a complete copy of your brain, absolutely right down to the molecular level.
+Suppose that tonight, while you were sleeping -
+
+[01:17:19] Art Bell:  
+Mm.
+
+[01:17:19] Edward A. Dames:  
+and this is not too far-fetched now -
+
+[01:17:21] Art Bell:  
+Mm-hmm.
+
+[01:17:21] Edward A. Dames:  
+I had a machine that I could bring into your room,
+
+[01:17:26] Art Bell:  
+Yeah.
+
+[01:17:27] Edward A. Dames:  
+and make a complete copy of your brain,
+
+[01:17:29] Art Bell:  
+Yeah.
+
+[01:17:29] Edward A. Dames:  
+absolutely right down to the molecular level.
 
 [01:17:30] Art Bell:  
-You don't have a machine like that.
+You don't have a machine like that, do you?
 
 [01:17:31] Edward A. Dames:  
-No, no, I do not. But it's conceivable at this juncture in our technological evolution that it could be done. We're getting close.
+No, no, I do not.
+
+[01:17:33] Art Bell:  
+Good.
+
+[01:17:34] Edward A. Dames:  
+But it's conceivable at this juncture in our technological evolution -
+
+[01:17:39] Art Bell:  
+That it could be done.
+
+[01:17:39] Edward A. Dames:  
+I use that term loosely - that it could be done.
 
 [01:17:40] Art Bell:  
-I know.
+We're getting close. I know.
 
 [01:17:41] Edward A. Dames:  
-Yeah, I get back with my three-dimensional model of Art Bell's brain, and I pour in a lot of proteins and enzymes and amino acids and all the right biochemistry.
+Yeah, I get back with my three-dimensional model of Art Bell's brain,
+
+[01:17:46] Art Bell:  
+Mm-hmm.
+
+[01:17:46] Edward A. Dames:  
+and I pour in a lot of proteins and enzymes and amino acids and all the right biochemistry.
 
 [01:17:53] Art Bell:  
 Feed me.

@@ -1901,19 +1901,31 @@ Yeah, right. I've been on a number of low priority military bases, and I don't k
 I am aware, and I have made a concerted attempt to check out as many of those reports as I can, and I frankly find that about half of them do not have any more; that they were temporarily there. There are some other assignments. I know there has been a concerted rumor mill that there is an attempt in a social unrest situation for the UN to come in and take over. It is my consensus that, in fact, that isn't any of their intent. They do not intend to occupy the U.S. Even the Russians, who are going to throw nuclear weapons here, don't intend to occupy. They simply want to remove us from the scenario as a credible force and to use that blackmail on the rest. So once again, in answer to that, I have not found that most of those sightings are, in fact, credible. Some of them are, but most of them can be explained for training exercises and for use of how should I say, enemy vehicles and their maneuvers that they use.
 
 [02:21:15] Art Bell:  
-All right. First-time caller line. Good morning. You're on the air with Joel Skousen and Art Bell. Hello there. Going once.
+All right. First-time caller line. Good morning. You're on the air with Joel Skousen and Art Bell. Hello there. Going-
+
+[02:21:22] Caller 19:  
+Hi.
+
+[02:21:23] Art Bell:  
+Going once.
 
 [02:21:23] Caller 19:  
 Turn off my radio.
 
 [02:21:24] Art Bell:  
-Yes, do that please. Okay.
+Yes, do that please.
 
 [02:21:26] Caller 19:  
-I'm here in Minneapolis, and I wondered what that is like in terms of a safe area. And also, I have a basement, but it's got a chimney going into it, and I'm wondering about that, and if there, what types of precautions I could take in the house that I do have now.
+Okay. I'm here in Minneapolis, and-
+
+[02:21:29] Art Bell:  
+Yes.
+
+[02:21:29] Caller 19:  
+I wondered what that is like in terms of a safe area. And also, I have a basement, but it's got a chimney going into it, and I'm wondering about that, and if there, what types of precautions I could take in the house that I do have now.
 
 [02:21:45] Art Bell:  
-Well, that's a pretty good question. First of all, the general situation in Minneapolis.
+All right. Well, that's a pretty good question. First of all, the general situation in Minneapolis.
 
 [02:21:50] Joel Skousen:  
 Actually, the northern plain states of Minnesota and Wisconsin have some of the nicest retreat areas that I found. Minneapolis itself has a potential social unrest problem because of the high population density, and I don't know exactly if you're near the edge of the suburbs or right downtown, which would be a problem. But if you can survive the social unrest problems that will occur, the basement will serve you well. For people, for example, who have a basement and they have very light fallout, as would be expected in the Minneapolis area, there would be no heavy military targets nearby that would directly threaten it. You can get down low in the corner of a basement and void and cut your fallout by about 60 or 70%, which is significant.

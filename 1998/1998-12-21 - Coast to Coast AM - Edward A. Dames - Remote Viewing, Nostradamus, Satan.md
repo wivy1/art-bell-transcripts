@@ -491,7 +491,7 @@ Well, this is modern shades of Black Sunday. You remember that movie?
 No.
 
 [00:35:56] Art Bell:  
-Black Sunday was about a terrorist plan to commandeer the blimp that always hovers above games and explode this giant explosion full of nails and shrapnel and so forth over an assembled group watching a baseball or football game, actually.
+Black Sunday was about a terrorist plan to- In fact, they did commandeer the blimp that always hovers above games and explode this giant explosion full of nails and shrapnel and so forth over an assembled group watching a baseball or football game, actually.
 
 [00:36:17] Edward A. Dames:  
 Well, this is a biological weapon. It's a powdery biological weapon. You know, a knee-jerk assumption would be that it's anthrax, but we have to go in and study it. Now, what do we gain by continuing to study this, continuing to promulgate the information and stand by it? We're certainly not going to stop a game in Shea Stadium in the month of July, but there will be people who, in spite of wanting to, avid baseball fans will not go to that stadium in the month of July. And if this happens, if Ed Dames happens to be right, and PSI TECH and our students who have also come to the same conclusion, independent of us as professionals, are right, then we've saved some lives.
