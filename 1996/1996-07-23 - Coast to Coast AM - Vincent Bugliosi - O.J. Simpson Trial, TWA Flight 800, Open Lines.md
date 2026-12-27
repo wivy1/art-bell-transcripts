@@ -3227,7 +3227,7 @@ Yes.
 That's true. I heard it.
 
 [03:25:17] Art Bell:  
-Same.
+Say what?
 
 [03:25:17] Caller 40:  
 I heard it on national news. They found a plane that went down during World War II,
@@ -3248,7 +3248,13 @@ It was a B-52.
 Maybe I'm wrong, but I don't think a B-52 existed then.
 
 [03:25:35] Caller 40:  
-Really? Well, it could be they were wrong, but that's what we heard.
+Really? Well, it could be-
+
+[03:25:36] Art Bell:  
+So-
+
+[03:25:36] Caller 40:  
+They were wrong, but that's what we heard.
 
 [03:25:37] Art Bell:  
 Are you sure about the plane type?
@@ -3257,10 +3263,10 @@ Are you sure about the plane type?
 No, I really can't be sure because, like I said, they're not sure what it was. But it was a plane with the crew and their dog tags, just as the lady stated.
 
 [03:25:50] Art Bell:  
-Well, a plane, yes, that I could understand, but I can't imagine a B-52. Maybe I'm all. Maybe it was a B-51.
+Well, a plane, yes, that I could understand, but I can't imagine a B-52. Maybe I'm all wet.
 
 [03:25:56] Caller 40:  
-Who knows? I mean, I'm not familiar with planes.
+Maybe it was a B-51? Who knows? I mean, I'm not familiar with planes.
 
 [03:25:59] Art Bell:  
 All right, sir. Thank you. I know a B-52 is old, and I know that they. It seems to me that B-52 came after, shortly after World War II, and besides, the B-52 is so damn big that I don't see how it could be hidden anywhere. It must have been another aircraft. The B-52 has been our standby bomber for a very, very long time, and they're really quite ancient. But I don't think they're that ancient. World War Two, because we no, they certainly weren't. We delivered the atomic bombs to Japan at the end of World War Two, not in a B-52. And had we had a B-52, then that would have been the aircraft of choice without question. West of the Rockies, you're on the air. Hello.
