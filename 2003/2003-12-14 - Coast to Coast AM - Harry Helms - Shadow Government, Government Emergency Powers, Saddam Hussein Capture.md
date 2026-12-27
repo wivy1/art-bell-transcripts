@@ -1685,16 +1685,34 @@ Yeah. Good morning, Art.
 Good morning.
 
 [01:58:57] Caller 23:  
-And good morning to you, Harry. Good morning, Harry. I'd prefer not to give my call letters or my-
+And good morning to you, Harry.
+
+[01:58:59] Harry Helms:  
+Good morning.
+
+[01:59:00] Caller 23:  
+Harry, I'd prefer not to give my call letters or my-
 
 [01:59:05] Art Bell:  
 Well, please don't. That's all right. Don't give us anything. Just go ahead.
 
 [01:59:10] Caller 23:  
-I'm in Army MARS. Yeah. And my license on the wall is signed by the Secretary of Defense or DOD and the Secretary of the Army, but I'm not military. I'm not paid, and I have to use my own equipment. What you guys are talking about this morning kind of puts me in a rather difficult position. I have to serve MARS the best I can, but if the government turns against me, I have to revert back to my oath that I took when I joined the Marine Corps to defend its country against all.
+I'm in Army MARS.
+
+[01:59:13] Harry Helms:  
+Yes.
+
+[01:59:13] Caller 23:  
+And my license on the wall is signed by the Secretary of Defense or DOD and the Secretary of the Army, but I'm not military. I'm not paid, and I have to use my own equipment. What you guys are talking about this morning kind of puts me in a rather difficult position. I have to serve MARS the best I can, but if the government turns against me, I have to revert back to my oath that I took when I joined the Marine Corps to defend this country against all-
 
 [01:59:50] Art Bell:  
-All right, all right, caller. I've got a question for you. Operating your MARS station, if you became aware of a situation an emergency that had been declared in the United States by, say, the President of the United States, and you heard or were even part of handling traffic that indicated to you that the U.S. government was, in fact, moving en masse against its own citizens in an obviously unconstitutional way. Would you follow orders? Would you pass that traffic, or would you throw up your hands and say, "Uh-uh, it's time for a change"?
+All right, all right, caller. I've got a question for you.
+
+[01:59:54] Caller 23:  
+Yeah.
+
+[01:59:54] Art Bell:  
+Operating your MARS station, if you became aware of a situation an emergency that had been declared in the United States by, say, the President of the United States, and you heard or were even part of handling traffic that indicated to you that the U.S. government was, in fact, moving en masse against its own citizens in an obviously unconstitutional way. Would you follow orders? Would you pass that traffic, or would you throw up your hands and say, "Uh-uh, it's time for a change"?
 
 [02:00:30] Caller 23:  
 Well, that's rather interesting.

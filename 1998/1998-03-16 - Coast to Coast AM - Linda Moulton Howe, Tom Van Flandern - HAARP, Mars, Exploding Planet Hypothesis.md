@@ -2013,7 +2013,13 @@ Goodbye.
 Who knows what began it all? East of the Rockies, you're on the air. Hello.
 
 [03:07:06] Caller 13 (Sandy):  
-Hi. Hi, Sandy. In Wisconsin.
+Hi.
+
+[03:07:07] Art Bell:  
+Hi.
+
+[03:07:07] Caller 13 (Sandy):  
+This is Sandy in Wisconsin.
 
 [03:07:08] Art Bell:  
 Hello, Sandy.
@@ -2025,7 +2031,7 @@ Hi. I talked to you some time ago about the rockets that NASA is launching.
 Yes.
 
 [03:07:15] Caller 13 (Sandy):  
-I've got the paperwork. My contacts in Puerto Rico sent me some paper clippings today, and also quite an extensive letter. And apparently, they've already sent up 2 of the 11 rockets. Also, in conjunction with this, and in the same town from which the rockets were fired, there was another chupacabra attack. On
+I've got the paperwork. My contacts in Puerto Rico sent me some paper clippings today, and also quite an extensive letter. And apparently, they've already sent up 2 of the 11 rockets. Also, in conjunction with this, and in the same town from which the rockets were fired, there was another chupacabras attack. On-
 
 [03:07:38] Art Bell:  
 Yeah, I'm hearing chupacabras are back.
@@ -2043,7 +2049,13 @@ Oh,
 I've been sort of trying to get enough of them to be sure that I've got something going here. But I am hearing that the chupacabra stories are coming out again.
 
 [03:07:54] Caller 13 (Sandy):  
-Well, in this case, in this particular case, the man was in the front part of his yard, and he heard something screaming, and he knew it was a sheep. So he ran to the backyard and saw one of his sheep on the ground. Chupacabra had the other sheep in his hand; he was drilling them, boring a hole in it. And the man went after him with a saber.
+Well, in this case, in this particular case, the man was in the front part of his yard, and he heard something screaming, and he knew it was a sheep. So he ran to the backyard and saw one of his sheep on the ground. Chupacabras had the other sheep in his hand; he was drilling them, boring a hole in him.
+
+[03:08:13] Art Bell:  
+Oh, my.
+
+[03:08:13] Caller 13 (Sandy):  
+And the man went after him with a saber.
 
 [03:08:15] Art Bell:  
 Really?
@@ -2055,7 +2067,7 @@ Yeah.
 I wouldn't have done that.
 
 [03:08:17] Caller 13 (Sandy):  
-And Chupacabra threw the sheep at the farmer.
+And the Chupacabras threw the sheep at the farmer.
 
 [03:08:20] Art Bell:  
 Threw the sheep at the farmer?
@@ -2064,7 +2076,13 @@ Threw the sheep at the farmer?
 Effortlessly.
 
 [03:08:22] Art Bell:  
-Effortlessly. I, you know, not me. That farmer has, of course. I guess he was protecting, you know, trying to protect his property, but I wouldn't have done that.
+Effortlessly. I, you know-
+
+[03:08:25] Caller 13 (Sandy):  
+Yeah.
+
+[03:08:26] Art Bell:  
+Not me. That farmer has, of course. I guess he was protecting, you know, trying to protect his property, but I wouldn't have done that.
 
 [03:08:33] Caller 13 (Sandy):  
 Oh, I don't know.
