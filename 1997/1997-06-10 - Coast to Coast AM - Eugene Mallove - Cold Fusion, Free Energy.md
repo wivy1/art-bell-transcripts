@@ -2090,16 +2090,28 @@ Yes.
 You know, that'd be like shooting a spitball at a missile.
 
 [02:58:47] Art Bell:  
-Well, that's always yeah, that's always been my view too. Stupid, stupid thing to if you see an anomalous object, a saucer, or something that appears to be defying gravity, or something that appears to be not fully visible in our dimension, shooting at it is not your best first choice, or should not be, because assuming they have the technology to be doing what they appear to be doing, you don't want to get them angry. Basic stuff. First-time caller line, you're on the air.
+Well, that's always yeah, that's always been my view too. Stupid, stupid thing to if you see an anomalous object, a saucer, or something that appears to be defying gravity, or something that appears to be not fully visible in our dimension, shooting at it is not your best first choice, or should not be, because assuming they have the technology to be doing what they appear to be doing, you don't want to get them angry. Basic stuff. First-time caller line, you're on the air. Hi.
 
 [02:59:26] Caller 23:  
-Hi. Right. Hello, Art. Hello. Been listening to your show about six months. I'm in Denver, Colorado.
+Right. Hello, Art.
+
+[02:59:28] Art Bell:  
+Hello.
+
+[02:59:29] Caller 23:  
+Been listening to your show about six months. I'm in Denver, Colorado.
 
 [02:59:32] Art Bell:  
 Yes, sir.
 
 [02:59:33] Caller 23:  
-Outside their Aurora, home of Star Trek convention, this fuel thing, this cold fusion that you had on tonight. Yes. There was another gentleman I heard. I hear about a year ago. He had a fuel called A-21, and I heard him on the Chuck Harder show, Freedom Network. What he had was a fuel emulsifier, which mixed water and fuel together. Which you know, physically, they say it's impossible, but this guy does it with a emulsifier, and he was working with Caterpillar.
+Outside there, Aurora, home of Star Trek convention. But this fuel thing, this cold fusion that you had on tonight.
+
+[02:59:42] Art Bell:  
+Yes.
+
+[02:59:43] Caller 23:  
+There was another gentleman I heard here about a year ago. He had a fuel called A-21, and I heard him on the Chuck Harder show, Freedom Network. What he had was a fuel emulsifier, which mixed water and fuel together. Which you know, physically, they say it's impossible, but this guy does it with a emulsifier, and he was working with Caterpillar.
 
 [03:00:05] Art Bell:  
 But it's not impossible at all. Water injection has been long shown to increase fuel efficiency.

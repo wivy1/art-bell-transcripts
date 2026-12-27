@@ -1411,7 +1411,13 @@ Hi. Yes.
 Okay. Good.
 
 [02:13:56] Caller 10:  
-Hi. Hi, Dennis. I'm glad I had a chance to speak with you. I have a question concerning nitrous oxide, and it has been making a big comeback lately, and also some people consider it to be very similar to a psychedelic, and it can be used to enhance the effect of a psychedelic in many cases. And I'm wondering why does it do that, and why is it so addictive? As far as people just liking to do it so much, and why does it? What do you think about the current government regulations and controls over it? Should they be the way that they are, or loosen?
+Hi. Hi, Dennis.
+
+[02:13:57] Dennis McKenna:  
+Yes.
+
+[02:13:58] Caller 10:  
+I'm glad I had a chance to speak with you. I have a question concerning nitrous oxide, and it has been making a big comeback lately, and also some people consider it to be very similar to a psychedelic, and it can be used to enhance the effect of a psychedelic in many cases. And I'm wondering why does it do that, and why is it so addictive? As far as people just liking to do it so much, and why does it? What do you think about the current government regulations and controls over it? Should they be the way that they are, or loosen?
 
 [02:14:34] Dennis McKenna:  
 I remember the question now, and I don't know what I'm going to do about this echo. But anyway, it's not really addictive. People like to do it, right? That's different. So people like to do it. It's not really addictive, and it's not really a psychedelic either. It works by a completely different mechanism, but it does seem to enhance the effects of psychedelic. Some people say it does. Probably part of it is it causes hypoxia. It causes a you know a lack of oxygen in the brain, and if you hold your breath, you know that will induce an altered state. So that's part of it. It's the psychedelic plus the hypoxia, and you know people say it enhances it. I've never found that it made much difference, but I haven't experimented with it a lot. It's a medically used gas. It's important. I mean, it's used in dentistry, right? It's used as a kind of anesthetic. So it's a medically regulated product, and in that sense, it's government regulated. But you know, it's freely available. I think it's fairly harmless.
@@ -1432,7 +1438,7 @@ To obtain - hello? Yes, yes,
 Yes.
 
 [02:16:14] Dennis McKenna:  
-It is, in some places.
+It is, in some places, I guess.
 
 [02:16:15] Caller 10:  
 Yes, it's more difficult to obtain than heroin in some places.
@@ -1456,13 +1462,25 @@ Well, it didn't happen overnight. I mean, it happened really sort of from the st
 Then -
 
 [02:18:28] Dennis McKenna:  
-You know, we tried to prohibit alcohol, which probably is one of the worst drugs. It's very, very dangerous. Very bad for you. Didn't work, right? So they repealed prohibition. They didn't repeal the prohibition on some of these other substances, but that's obviously not working either. So I don't know. We, as a culture, we have a very you know sort of uncomfortable relationship with you know with these drugs. And in our culture, there's too much effort. I mean, I tell my students sometimes you know to shock them. I say you know there's no such thing as a bad drug, right? And that's true because it's not the drugs that are bad; it's the way they're used, right? So that's when it where that comes down to human behavior. That comes bad. There's lots of bad ways to use drugs, right? But there's no such thing as a bad drug. The badness in here is in the way people use.
+You know, we tried to prohibit alcohol, which probably is one of the worst drugs. It's very, very dangerous. Very bad for you. Didn't work, right? So they repealed prohibition. They didn't repeal the prohibition on some of these other substances, but that's obviously not working either. So I don't know. We, as a culture, we have a very you know sort of uncomfortable relationship with you know with these drugs. And in our culture, there's too much effort. I mean, I tell my students sometimes you know to shock them. I say you know there's no such thing as a bad drug, right? And that's true because it's not the drugs that are bad; it's the way they're used, right? So that's when it where that comes down to human behavior. That comes bad. There's lots of bad ways to use drugs, right?
+
+[02:19:24] Art Bell:  
+Yes.
+
+[02:19:24] Dennis McKenna:  
+But there's no such thing as a bad drug. The badness in here is in the way people use them.
 
 [02:19:29] Art Bell:  
 You know, you could take that exact argument, transfer it to guns.
 
 [02:19:33] Dennis McKenna:  
-Well, yeah. There's no such thing. I mean, guns in themselves are not inherently bad.
+Well, yeah. There's no such thing. I mean, guns in themselves are not inherently
+
+[02:19:39] Art Bell:  
+Bad.
+
+[02:19:39] Dennis McKenna:  
+Bad, but-
 
 [02:19:40] Art Bell:  
 It's how they're used.

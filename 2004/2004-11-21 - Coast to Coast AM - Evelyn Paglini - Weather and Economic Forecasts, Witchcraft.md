@@ -2097,7 +2097,13 @@ It is the ultimate fight of good and evil, and evil is running rampant. And it i
 Okay, got it. East of the Rockies, you're on the air with Dr. Paglini. Good morning.
 
 [02:21:54] Caller 17:  
-Good morning. How are you, Art? Good morning, Evelyn. How are you?
+Good morning. How are you, Art?
+
+[02:21:56] Art Bell:  
+Well-
+
+[02:21:56] Caller 17:  
+Good morning, Evelyn. How are you?
 
 [02:21:57] Evelyn Paglini:  
 I'm fine, thank you.

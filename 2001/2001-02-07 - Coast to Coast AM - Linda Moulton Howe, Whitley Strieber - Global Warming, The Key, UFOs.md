@@ -1043,13 +1043,22 @@ Well, I sure hope it's a big deal. I think I know some people who are going to f
 Watch it be some big movie production company with a remake of the movie It. Yeah. Yeah. East of the Rockies, you're on the air with Whitley Strieber. Good morning.
 
 [01:53:15] Caller 7 (Becky):  
-Good morning, Art. Good morning, Whitley. How are you? Good morning.
+Good morning, Art. Good morning, Whitley. How are you this morning?
+
+[01:53:18] Whitley Strieber:  
+Hi.
 
 [01:53:19] Art Bell:  
 We're fine.
 
 [01:53:20] Caller 7 (Becky):  
-Well, I hope you have the best morning ever. I'm calling. I have a few questions, and I know I don't have time for all of them, but I did. Oh, I'm sorry. This is Becky from Zionsville, Indiana. Okay. And I just wanted to ask. First of all, Whitley, have you ever read any Og Mandino?
+Well, I hope you have the best morning ever. I'm calling. I have a few questions, and I know I don't have time for all of them, but I did. Oh, I'm sorry. This is Becky from Zionsville, Indiana.
+
+[01:53:31] Art Bell:  
+Okay.
+
+[01:53:32] Caller 7 (Becky):  
+And I just wanted to ask. First of all, Whitley, have you ever read any Og Mandino?
 
 [01:53:37] Whitley Strieber:  
 Any Og Mandino?

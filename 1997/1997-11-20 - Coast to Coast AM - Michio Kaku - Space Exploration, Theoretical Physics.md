@@ -1775,13 +1775,19 @@ Yeah, and but according to the current laws of physics, it does take an enormous
 Got you.
 
 [03:15:17] Michio Kaku:  
-And these are the present-day knowledge, anyway.
+At least with the present-day knowledge, anyway.
 
 [03:15:19] Art Bell:  
-All right. Wildcard line, you're on the air with Dr. Kaku.
+All right. Wildcard line, you're on the air with Dr. Kaku. Hi.
 
 [03:15:22] Caller 9:  
-Hi. Good morning, hi, Art, hi Dr. Kaku. Yeah. All right, I got. I want to ask you a question, real quick. How many affiliates now since you got KABC?
+Good morning, hi, Art, hi Dr. Kaku.
+
+[03:15:24] Michio Kaku:  
+Yes.
+
+[03:15:25] Caller 9:  
+Art, I got- I want to ask you a question, real quick. How many affiliates now since you got KABC?
 
 [03:15:30] Art Bell:  
 You mean WABC?

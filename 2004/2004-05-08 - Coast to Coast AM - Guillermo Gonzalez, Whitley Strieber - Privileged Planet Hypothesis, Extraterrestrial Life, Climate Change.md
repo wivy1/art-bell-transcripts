@@ -1635,7 +1635,13 @@ I remain skeptical of those. I mean, I've heard of. I mean, I've certainly read 
 All right. West of the Rockies, you're on the air with Professor Gonzalez. Hello.
 
 [02:18:01] Caller 5:  
-Hello. Hi. Oh hi. Yes, hello, Mr. Bell and Professor Gonzalez.
+Hello?
+
+[02:18:02] Art Bell:  
+Hi.
+
+[02:18:02] Caller 5:  
+Oh hi. Yes, hello, Mr. Bell and Professor Gonzalez.
 
 [02:18:06] Art Bell:  
 Hello.
@@ -1656,13 +1662,25 @@ You want to take that one on?
 Okay. The question of whether other civilizations
 
 [02:19:25] Caller 5:  
-And there is no empirical evidence that God exists, and there is no empirical evidence.
+And there is no empirical evidence that God exists.
+
+[02:19:27] Art Bell:  
+Mm-hmm.
+
+[02:19:28] Caller 5:  
+And there is no empirical evidence-
 
 [02:19:29] Guillermo Gonzalez:  
-Well, an atheist, I would expect you to say that.
+Well, as an atheist, I would expect you to say that.
 
 [02:19:32] Caller 5:  
-No, no, no, no. But see, I'm really open-minded. I love having these discussions with people.
+No, no, no, no. But see, I'm really open-minded. I love having these discussions
+
+[02:19:35] Guillermo Gonzalez:  
+Yes.
+
+[02:19:35] Caller 5:  
+With people. I don't want-
 
 [02:19:36] Art Bell:  
 Well, perhaps as a man who believes in God, you'd like to answer?
@@ -1674,16 +1692,22 @@ Yeah. Well, first of all, let me say with regard to whether we should be more af
 They talk a lot about non-locality.
 
 [02:20:19] Caller 5:  
-Right. Well, I
+Right. Well, I have a-
 
 [02:20:20] Guillermo Gonzalez:  
-Have non-locality, but just the Copenhagen interpretation. They're convinced that the observer must have a non-material explanation for the mind, and then of course there is explanations from the cosmological argument, argument from the beginning of the universe, and so I would explore that area too.
+Not non-locality, but just the Copenhagen interpretation. They're convinced that the observer must have a non-material explanation for the mind, and then of course there is explanations from the cosmological argument, argument from the beginning of the universe, and so I would explore that area too.
 
 [02:20:37] Caller 5:  
 Okay.
 
 [02:20:38] Guillermo Gonzalez:  
-And the Kalam cosmological argument, which is a philosophical argument for the impossibility of an eternal past, namely, there had to be a beginning. There had to be a non-contingent entity that made the first cause. Right. That made the first cause. I think the arguments there are very strong today in the cosmological argument.
+And the Kalam cosmological argument, which is a philosophical argument for the impossibility of an eternal past, namely, there had to be a beginning. There had to be a non-contingent entity
+
+[02:20:49] Caller 5:  
+Right.
+
+[02:20:50] Guillermo Gonzalez:  
+That made the first cause. I think the arguments there are very strong today in the cosmological argument.
 
 [02:20:57] Caller 5:  
 Well, again, there are arguments, and I guess what frustrates me, and I do. I do have a doctorate from the University of Chicago in psychology, and I was at the Divinity School there as well, so it's psychology and religious studies.

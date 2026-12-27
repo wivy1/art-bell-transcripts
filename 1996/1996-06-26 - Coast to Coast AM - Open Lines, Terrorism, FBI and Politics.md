@@ -1958,10 +1958,10 @@ All right, sir. I of course agree with you. It could happen. Yeah, it's differen
 
 At this point, the clerk said, "Ma'am, if you're not going to buy something, I'm going to have to ask you to leave this store," and that's when she blew her cookies and just took off at this guy, and as she did, the owner of the store came in, and she told him what happened, and of course he was very apologetic and so forth and so on. But that is the kind of thing that goes on here, and to a greater or lesser degree in many places. Here, it's generally not bad because there is a mixture here, but it goes on all over the country, and it's still there. Don't doubt it. 
 
-Well, when she got home, she told me about it, and I got so damn angry. I was, of course, going to go down there and raise holy hell. I assure you. And she stopped me. And actually, she knew I was going to go, so she wouldn't even tell me the name of the store. And I would have. I'd have gone down there, and I'd have really raised hell. And that is an example of what's still there, and that's very mild example. But unless you're in touch with it and know about it, you don't know what goes on. It's subtle or not so subtle, but it's there. And today in America, it's even worse. There is this great hatred that is built between the different races, and if unchecked, unstopped, and it continues to grow, yes, you bet there's going to be a war. East of the Rockies, you're on the air.
+Well, when she got home, she told me about it, and I got so damn angry. I was, of course, going to go down there and raise holy hell. I assure you. And she stopped me. And actually, she knew I was going to go, so she wouldn't even tell me the name of the store. And I would have. I'd have gone down there, and I'd have really raised hell. And that is an example of what's still there, and that's very mild example. But unless you're in touch with it and know about it, you don't know what goes on. It's subtle or not so subtle, but it's there. And today in America, it's even worse. There is this great hatred that is built between the different races, and if unchecked, unstopped, and it continues to grow, yes, you bet there's going to be a war. East of the Rockies, you're on the air. Hi.
 
 [02:17:10] Caller 30:  
-Hi. Good morning, Mr. Bell. How are you?
+Good morning, Mr. Bell. How are you?
 
 [02:17:12] Art Bell:  
 Fine.
@@ -1988,7 +1988,13 @@ Brother. That's getting away with it. Believe me.
 I wanted to know what is your fear of the religious right, and I bring this up because I have a I'm
 
 [02:18:01] Art Bell:  
-Well, all right. I'll answer it very clearly. All right, I hope. Okay. I, I respect anybody's right to have and believe anything they want.
+Well, all right. I'll answer it very clearly. All right, I hope.
+
+[02:18:05] Caller 30:  
+Okay.
+
+[02:18:05] Art Bell:  
+I, I respect anybody's right to have and believe anything they want.
 
 [02:18:08] Caller 30:  
 Right.
@@ -2003,7 +2009,13 @@ Right.
 However, I too join that faxer in that I don't want anybody else's religion jammed down my throat.
 
 [02:18:19] Caller 30:  
-But how- And how has the religious right ever attempted to jam- The religious right is made up of a conglomeration of evangelical Christians, Roman Catholics, yep, you know, Baptist, Methodist. How in the world would a conglomeration itself try to force a single religion down somebody's throat?
+But how- And how has the religious right ever attempted to jam- The religious right is made up of a conglomeration of evangelical Christians, Roman Catholics,
+
+[02:18:29] Art Bell:  
+Yep.
+
+[02:18:30] Caller 30:  
+You know, Baptist, Methodist. How in the world would a conglomeration itself try to force a single religion down somebody's throat?
 
 [02:18:39] Art Bell:  
 Well, I'll give you an example.
@@ -2027,16 +2039,16 @@ Yes.
 That you have a right, an absolute, God-given right, to be in control of your own life. And if you're suffering terribly at the end, and you make an informed, intelligent decision to end your life, it's none of the government's business. It's not the church's business. It's nobody's business but yours.
 
 [02:19:08] Caller 30:  
-But I mean, we can't we can't we bring that argument and draw that out. I mean, what about the man-love boy association? The you know, what if those people people who believe in bestiality? I mean, if we try to, and I'm not a religious.
+But I mean, we can't we can't we bring that argument and draw that out. I mean, what about the man-love boy association? The you know, what if those people people who believe in bestiality? I mean, if we try to, and I'm not a religious zealot.
 
 [02:19:22] Art Bell:  
 They ought to be watched and put in jail.
 
 [02:19:24] Caller 30:  
-Well,
+Well, I agree, but-
 
 [02:19:24] Art Bell:  
-I agree. But man-love boy association, give me a break. We're talking about children here. The right to assault children-that's idiotic.
+Man-love boy association, give me a break. We're talking about children here. The right to assault children-that's idiotic.
 
 [02:19:33] Caller 30:  
 But if you're going to castigate doctor-assisted suicide, one issue like that-
@@ -2155,10 +2167,16 @@ I do, and they say it's an uphill battle. I've paid this lady over there, this a
 Yeah, it's a bitch. Look, you try to do this kind of thing interstate; it's really rough.
 
 [02:25:12] Caller 32 (Clyde):  
-Yeah. No question
+Yeah.
 
 [02:25:12] Art Bell:  
-About it. You've got to get a lawyer where she is, and you've got to try and recover this money that they've made you pay that you didn't have to pay and get it deducted from the total amount of.
+No question about it. You've got to get a lawyer where she is,
+
+[02:25:16] Caller 32 (Clyde):  
+Uh-huh.
+
+[02:25:17] Art Bell:  
+And you've got to try and recover this money that they've made you pay that you didn't have to pay and get it deducted from the total amount of.
 
 [02:25:24] Caller 32 (Clyde):  
 Well, I didn't pay it.
@@ -2167,7 +2185,7 @@ Well, I didn't pay it.
 You didn't. Well, then get it deducted from whatever she claims you owe.
 
 [02:25:31] Caller 32 (Clyde):  
-Sounds easy, Art, but
+It sounds easy, Art, but
 
 [02:25:36] Art Bell:  
 Well, look-it's the best I can do for you, sir. I appreciate the call, but you're going to have to get in there and fight for yourself. That's all there is to it. I don't know what you expect. Nobody's going to give you anything. The courts are rough. Divorces and custody is rough, and all I can say is, if you in fact had custody, then you don't owe that child support, and it ought to be deducted from whatever she claims you owe. Simple as that. 
