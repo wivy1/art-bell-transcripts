@@ -2833,13 +2833,25 @@ No, I'm talking about the colors on the side of the plane. Delta and American ha
 Yeah, but forget the colors. It said Delta, D E L T A, Delta.
 
 [02:05:48] Caller 35:  
+I know.
+
+[02:05:48] Art Bell:  
+It said Delta right there.
+
+[02:05:48] Caller 35:  
 Right. I know that.
 
 [02:05:49] Art Bell:  
-So,
+So-
 
 [02:05:50] Caller 35:  
-But but the thing that I saw, the engine that I saw, was a Pratt and Whitney engine that that blew up. But it didn't. You see, it shot this streak. It didn't go towards the cab section. It shot out over a residential area.
+But the thing that I saw, the engine that I saw, was a Pratt and Whitney engine-
+
+[02:05:55] Art Bell:  
+Uh-huh.
+
+[02:05:55] Caller 35:  
+That blew up. But it didn't. You see, it shot this streak. It didn't go towards the cab section. It shot out over a residential area.
 
 [02:06:04] Art Bell:  
 All right, we're giving you an A plus then on your prediction. So the next time you have one, you need to call us immediately.
@@ -3570,10 +3582,10 @@ Well, they're telling me I'd better get out of Pahrump, you know.
 Who?
 
 [02:27:13] Art Bell:  
-Well, them. The people on my paranoid line. People who fax me. All right. Thank you very much for the call. As a matter of fact, here's another one, Art. I know that you are out to get me. Leave me alone. Signed, Shane. Okay, no sweat, Shane. Dear Art, I've got a friend who's trying to get the gas station to take out the microphone from his car radiator, and the TV repair shop to remove the government camera from his TV. I believe him when he says he is not paranoid. After all, it was his radio that told him about the problem that he is having. Fine, Desert Dan. Well, let's go back to the paranoid line. You're on the air.
+Well, them. The people on my paranoid line. People who fax me. All right. Thank you very much for the call. As a matter of fact, here's another one, Art. I know that you are out to get me. Leave me alone. Signed, Shane. Okay, no sweat, Shane. Dear Art, I've got a friend who's trying to get the gas station to take out the microphone from his car radiator, and the TV repair shop to remove the government camera from his TV. I believe him when he says he is not paranoid. After all, it was his radio that told him about the problem that he is having. Signed, Desert Dan. Well, let's go back to the paranoid line. You're on the air. Hello.
 
 [02:27:55] Caller 45:  
-Hello. Hi, Art.
+Hi, Art.
 
 [02:27:56] Art Bell:  
 Hi.
