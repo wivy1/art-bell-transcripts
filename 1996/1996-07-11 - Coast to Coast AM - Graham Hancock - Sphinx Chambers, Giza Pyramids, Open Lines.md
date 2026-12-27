@@ -2569,31 +2569,40 @@ Well, hang in there. It is not an easy project because there are a number of dom
 Right. We're. I understand the logic, but you want to encircle the world better.
 
 [03:14:54] Art Bell:  
-That's right. So we are presently in contact with and talking to shortwave stations in Eastern Europe, and it's not an easy process because we've got to get a satellite hop across the Atlantic. That's all got to be. You know, we've got to write up contracts for all of that. Write up contracts with a shortwave station. Do all
+That's right. So we are presently in contact with and talking to shortwave stations in Eastern Europe, and it's not an easy process because we've got to get a satellite hop across the Atlantic. That's all got to be. You know, we've got to write up contracts for all of that. Write up contracts with a shortwave station. Do all-
 
 [03:15:15] Caller 36 (Joe):  
-Perhaps by Christmas?
+You think perhaps by Christmas?
 
 [03:15:17] Art Bell:  
 Maybe.
 
 [03:15:18] Caller 36 (Joe):  
-The definite maybe.
+The definite maybe is all-
 
 [03:15:19] Art Bell:  
 A definite maybe.
 
 [03:15:20] Caller 36 (Joe):  
-A definite maybe.
+A definite maybe. Well, okay.
 
-[03:15:21] Caller 36 (Joe):  
-Well, okay. All right. Is there? Do you have a satellite dish station I can pick up after 5 a.m.
+[03:15:23] Art Bell:  
+All right?
+
+[03:15:23] Caller 36 (Joe):  
+Is there-
+
+[03:15:25] Art Bell:  
+Do you have a satellite dish?
+
+[03:15:26] Caller 36 (Joe):  
+A station I can pick up after 5 a.m.?
 
 [03:15:29] Art Bell:  
 Yeah, do you have a satellite dish?
 
 [03:15:31] Caller 36 (Joe):  
-I wish I don't even have one of those mini dishes.
+I wish. I don't even have one of those mini dishes.
 
 [03:15:34] Art Bell:  
 All right, no, there isn't right now. If you're in Detroit,
@@ -2605,8 +2614,18 @@ Yeah, that's the problem. I'm in Detroit, Dearborn, basically Detroit.
 Well, give WJR a call. They could carry a bit more of the show.
 
 [03:15:45] Caller 36 (Joe):  
-Well, that'll only-I got that covered from Cleveland and New York. Three, three WES and New York. WHAM.
+Well, that'll only-I got that covered from Cleveland and New York.
 
+[03:15:50] Art Bell:  
+Three, three WES and-
+
+[03:15:52] Caller 36 (Joe):  
+And New York.
+
+[03:15:53] Art Bell:  
+Uh-huh, WHAM.
+
+[03:15:54] Caller 36 (Joe):  
 And sometimes New York comes in better than Cleveland. It's kind of surprising.
 
 [03:15:57] Art Bell:  

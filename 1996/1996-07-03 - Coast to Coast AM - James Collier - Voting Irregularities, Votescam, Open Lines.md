@@ -2492,37 +2492,79 @@ Yeah, but people lie terribly.
 People lie,
 
 [01:53:22] James Collier:  
-Terribly. There's a whole report in there and done by scientific a university how people lie, and then we point out the exit polls in New Hampshire where Bush against Dole, Bush was losing in in '88, 9% according to Roper and everybody else Gallup in in that election he wins it by nine points an eighteen point turnaround in six hours. Okay, what
+Terribly. There's a whole report in there and done by scientific a university how people lie, and then we point out the exit polls in New Hampshire where Bush against Dole, Bush was losing in in '88, 9% according to Roper and everybody else Gallup in in that election he wins it by 9 points, an 18-point turnaround in 6 hours.
 
 [01:53:51] Art Bell:  
-Do you think about the current polling showing Clinton somewhere between 15 and 17 points ahead?
+Okay, what do you think about the current polling showing Clinton somewhere between 15 and 17 points ahead?
 
 [01:53:59] James Collier:  
-I don't know because I tell you Dole is such a wuss that it's probably true. I mean, I don't think they have to rig that election, but I don't know. I have no idea. East of the one who would have won would have been Buchanan, and they know it.
+I don't know because I tell you Dole is such a wuss that it's probably true. I mean, I don't think they have to rig that election, but I don't know. I have-
+
+[01:54:09] Art Bell:  
+East-
+
+[01:54:09] James Collier:  
+No idea.
+
+[01:54:10] Art Bell:  
+East of the-
+
+[01:54:10] James Collier:  
+I mean, the one who would have won would have been Buchanan, and they know it.
 
 [01:54:13] Art Bell:  
 All right, east of the Rockies, you're on the air with James Collier. Hello.
 
 [01:54:17] Caller 22:  
-Yeah. Hi, Art. This is really interesting. Sounds like something I want to do. What do you know about Western Michigan? Well,
+Yeah. Hi, Art. This is really interesting. Sounds like something I want to do. What do you know about Western Michigan?
 
 [01:54:25] James Collier:  
-I'm from Detroit. Pardon me. I'm from Detroit.
+Well, I'm from Detroit.
+
+[01:54:27] Caller 22:  
+Pardon me?
+
+[01:54:28] James Collier:  
+I'm from Detroit.
 
 [01:54:29] Caller 22:  
-Yeah. I
+Yeah, I-
 
 [01:54:29] James Collier:  
-I don't know the situation in Michigan at all. We use paper ballots. Real paper counted in the precinct or counted by computer? I don't know. Okay, well, check it out and use a video camera.
+Well, I don't know the situation in Michigan at all.
+
+[01:54:34] Caller 22:  
+We use paper ballots.
+
+[01:54:35] James Collier:  
+Real paper counted in the precinct or counted by computer?
+
+[01:54:40] Caller 22:  
+I don't know.
+
+[01:54:41] James Collier:  
+Okay, well, check it out and use a video camera.
 
 [01:54:43] Art Bell:  
-Yeah, that's the answer. Go find out. I if nothing else comes of this, but that, then we're on to something. Well,
+Yeah.
+
+[01:54:43] James Collier:  
+And then-
+
+[01:54:43] Art Bell:  
+That's the answer. Go find out. I-
+
+[01:54:45] James Collier:  
+Right.
+
+[01:54:45] Art Bell:  
+If nothing else comes of this but that, then we're on to something.
 
 [01:54:48] James Collier:  
-You are. You and I have a rendezvous with destiny after these elections because I want everybody to call me at Victoria House Press in New York City with their video. I want millions. I want them to say, "We got it. We got." You're liable to
+Well, you- Art, you and I have a rendezvous with destiny after these elections because I want everybody to call me at Victoria House Press in New York City with their video. I want millions. I want them to say, "We got it. We got proof around America."
 
-[01:55:03] Art Bell:  
-Get it. You're liable to get exactly that. East of the Rockies, you're on the air with James Collier. Hi.
+[01:55:02] Art Bell:  
+You're liable to get it. You're liable to get exactly that. East of the Rockies, you're on the air with James Collier. Hi.
 
 [01:55:08] Caller 23 (Josie):  
 Hi, Art. This is Josie from Richmond, Virginia.
