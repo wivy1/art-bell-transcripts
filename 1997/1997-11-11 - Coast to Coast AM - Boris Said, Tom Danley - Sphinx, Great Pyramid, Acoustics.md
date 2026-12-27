@@ -1247,7 +1247,7 @@ I agree. I mean that's Robert Schoch's thesis, and I think he's. I mean it's sel
 It is self-evident. I mean the tape, your videotape, I think is incredibly clear on that point. Now, if we accept that as fact, what does that mean?
 
 [02:19:28] Boris Said:  
-Well, it means that the Sphinx damaged by a downflow of water, not a rising of the river, which would have eroded the bottom of the cliff first, but a downpouring water coming off the plateau. And when we consulted Professor John Kutzbach out at University Wisconsin, who's a expert in the study of ancient weather patterns, he says they have lots of data and fossils and God knows what else to prove that there were lakes on the on in North Africa and on the Giza plateau nine, ten, twelve thousand years ago.
+Well, it means that the Sphinx damaged by a downflow of water, not a rising of the river, which would have eroded the bottom of the cliff first, but a downpouring water coming off the plateau. And when we consulted Professor John Kutzbach out at University Wisconsin, who's a expert in the study of ancient weather patterns, he says they have lots of data and fossils and God knows what else to prove that there were lakes on the on in North Africa and on the Giza plateau 9, 10, 12 thousand years ago.
 
 [02:20:02] Art Bell:  
 But the kind of erosion they show there would have had to have occurred over a very long period of time. It wouldn't have been one instant flood that would have worn rocks away that way. That's right. It would have been a very extensive period of rain or water.

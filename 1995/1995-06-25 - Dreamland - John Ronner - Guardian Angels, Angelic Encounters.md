@@ -1287,7 +1287,7 @@ Yes. There's been healings.
 Actually, yes, I've heard of that. I really have heard the rumors. How long has it been going on?
 
 [01:56:19] Caller 13:  
-Oh, it's been going on at least ten, ten or twelve years.
+Oh, it's been going on at least 10, 10 or 12 years.
 
 [01:56:22] Art Bell:  
 All right. Well, that begs a question, John. Do angelic things tend to happen around churches, or is the incidence of angelic assistance simply widespread?

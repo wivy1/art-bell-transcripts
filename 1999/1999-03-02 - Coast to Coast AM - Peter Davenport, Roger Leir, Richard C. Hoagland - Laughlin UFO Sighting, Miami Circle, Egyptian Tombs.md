@@ -189,7 +189,7 @@ And I wish I could tell you in all honesty that when this UFO report came throug
 Earlier, you know what, Peter? I don't think these things are that tough to see. I think it simply requires looking, and most of the American public doesn't look. They're driving. They're walking, they're doing a lot of things, but they're not looking up in the sky. And if you go outside every night, spend a half hour, forty-five minutes, you'll see something you cannot explain. Soon.
 
 [00:25:41] Peter Davenport:  
-That's my impression too. And as Roger and I have both pointed out here, we had some forty, maybe even more than forty people standing there, awed by these things, and the quality of motion was very, very unusual. I think it's the strangest thing that I've seen, oh, in the last seven, maybe nine or ten years even. And it left no doubt in my mind that what we were looking at was extraordinarily bizarre, just because of the quality of the movement of these things.
+That's my impression too. And as Roger and I have both pointed out here, we had some forty, maybe even more than forty people standing there, awed by these things, and the quality of motion was very, very unusual. I think it's the strangest thing that I've seen, oh, in the last 7, maybe 9 or 10 years even. And it left no doubt in my mind that what we were looking at was extraordinarily bizarre, just because of the quality of the movement of these things.
 
 [00:26:12] Art Bell:  
 Doesn't the synchronicity of it being at UFO conference, kind of whack you between the eyes a little bit?

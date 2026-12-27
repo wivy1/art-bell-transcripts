@@ -362,7 +362,7 @@ Okay, I had a TSC, you know, which is a top secret clearance code word to work t
 Yeah, lay it all. Yeah, lay it all out. You have nothing to hide.
 
 [00:19:47] Vance Davis:  
-And they said, "Is anything else?" I said, "No." Well, wait. They said, "Candy bars? You're our kind of guy." That's right. In fact, it was a Milky Way. The fear of dad got to me at the time, so I never stole anything after that. What's interesting? They brought out after I said no, I don't have anything else, dad. A pile of papers, probably a good quarter inch thick, and said, "Well, what's this?" And I'm looking, I flip it open, and it's my class work and the information on me when I was sixteen, fifteen through sixteen years old, taking Silva Mind Control.
+And they said, "Is anything else?" I said, "No." Well, wait. They said, "Candy bars? You're our kind of guy." That's right. In fact, it was a Milky Way. The fear of dad got to me at the time, so I never stole anything after that. What's interesting? They brought out after I said no, I don't have anything else, dad. A pile of papers, probably a good quarter inch thick, and said, "Well, what's this?" And I'm looking, I flip it open, and it's my class work and the information on me when I was 16, 15 through 16 years old, taking Silva Mind Control.
 
 [00:20:26] Art Bell:  
 Taking Silva Mind Control.

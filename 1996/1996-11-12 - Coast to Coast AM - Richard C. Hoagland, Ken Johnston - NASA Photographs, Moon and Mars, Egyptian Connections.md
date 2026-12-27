@@ -197,7 +197,7 @@ Zarrella was handed a copy of the poster, as were many others, primarily due to 
 All right, what does it say to the person who looks at it? We can't look at it right now.
 
 [00:25:17] Richard C. Hoagland:  
-It says that there are three dimensional structures that are so eerily familiar, a la Egypt, that have sphinx and pyramids and complex and intelligence and artificiality so written across them that if we get better pictures, ten, twenty, fifty times better from Mars Surveyor, it's going to be darn hard to ignore that this is there.
+It says that there are three dimensional structures that are so eerily familiar, a la Egypt, that have sphinx and pyramids and complex and intelligence and artificiality so written across them that if we get better pictures, 10, 20, 50 times better from Mars Surveyor, it's going to be darn hard to ignore that this is there.
 
 [00:25:45] Art Bell:  
 All right, Ken, how much better are the photographs we expect to get from Surveyor?
@@ -479,7 +479,7 @@ Let me interrupt for a second.
 Yeah.
 
 [00:51:28] Richard C. Hoagland:  
-Before I went with Cronkite, before I became a NASA consultant, long before, you know, I met Ken Johnston or was interested in any of this stuff. This is the ten, twenty, thirty years ago. I was in the museum field, Art. I was curator of astronomy and space science at the Museum of Science in Springfield, Massachusetts, I kind of cut my eye teeth on science at the museum level. Later, I was the assistant director of the Gengras Science Center, which was a big natural history museum in West Hartford, Connecticut. And then I went on to be head of special projects at Hayden Planetarium in New York City. And in each of those three capacities, if NASA people had come to us and said, "We've got some film we want to get rid of. Would you take it off our hands?" 
+Before I went with Cronkite, before I became a NASA consultant, long before, you know, I met Ken Johnston or was interested in any of this stuff. This is the 10, 20, 30 years ago. I was in the museum field, Art. I was curator of astronomy and space science at the Museum of Science in Springfield, Massachusetts, I kind of cut my eye teeth on science at the museum level. Later, I was the assistant director of the Gengras Science Center, which was a big natural history museum in West Hartford, Connecticut. And then I went on to be head of special projects at Hayden Planetarium in New York City. And in each of those three capacities, if NASA people had come to us and said, "We've got some film we want to get rid of. Would you take it off our hands?" 
 
 [00:52:11] Art Bell:  
 Yeah, we're going to have to throw this away if you don't take it.

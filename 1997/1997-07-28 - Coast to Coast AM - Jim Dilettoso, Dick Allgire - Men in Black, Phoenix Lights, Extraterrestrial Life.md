@@ -1805,7 +1805,7 @@ There was nothing there. And Peter Gersten filed Freedom of Information Act. We 
 But not what you've got on tape.
 
 [01:44:21] Jim Dilettoso:  
-Not what we have on tape. That was a different incident. A V formation of nine planes, each with three lights on it. You know, it's very difficult to focus a telescope at ten, fifteen, twenty, thirty thousand feet.
+Not what we have on tape. That was a different incident. A V formation of nine planes, each with three lights on it. You know, it's very difficult to focus a telescope at 10, 15, 20, 30 thousand feet.
 
 [01:44:35] Art Bell:  
 You betcha.
