@@ -146,7 +146,7 @@ It's just crazy. It makes no sense.
 But Richard, let me ask a question. Is it not technically easier to get a robot on the surface of the Moon than it is to get one on the surface of Mars?
 
 [00:11:49] Richard C. Hoagland:  
-No, no, not really.
+No, no, not really. I mean-
 
 [00:11:51] Art Bell:  
 Well, now you don't have so much atmosphere there at the Moon.
@@ -155,10 +155,16 @@ Well, now you don't have so much atmosphere there at the Moon.
 But you had none at the Moon.
 
 [00:11:55] Art Bell:  
-That's what I mean. But whereas in Mars, you have to deal with it.
+That's what I mean. And-
 
-[00:11:58] Richard C. Hoagland:  
-Helps you? No, no, no, no. Remember, it's a lot tougher landing on an airless place where you got to use total rockets. When we send these probes, they aerobrake into the atmosphere. They use parachutes and they use rockets basically to cushion the last few hundred feet on the moon.
+[00:11:56] Richard C. Hoagland:  
+Yeah.
+
+[00:11:56] Art Bell:  
+But whereas in Mars, you have to deal with it.
+
+[00:11:57] Richard C. Hoagland:  
+But atmosphere helps you. No, no, no, no. Remember, it's a lot tougher landing on an airless place where you got to use total rockets. When we send these probes, they aerobrake into the atmosphere. They use parachutes and they use rockets basically to cushion the last few hundred feet. On the Moon-
 
 [00:12:14] Art Bell:  
 Yes, but aerobraking requires precise calculation.

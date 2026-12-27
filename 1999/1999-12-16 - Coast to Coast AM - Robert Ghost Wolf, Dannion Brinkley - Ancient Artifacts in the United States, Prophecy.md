@@ -962,16 +962,28 @@ We have this wonderful thing today called technology.
 Yes.
 
 [00:59:48] Robert Ghost Wolf:  
-Like what we were trying to get going in Miami to find out where the rest of the locations were. Right. And with the various technology that we have,
+Like what we were trying to get going in Miami
 
-[01:00:06] Dannion Brinkley:  
-About the chamber in Egypt, Art?
+[00:59:52] Art Bell:  
+Yep.
+
+[00:59:52] Robert Ghost Wolf:  
+To find out where the rest of the locations were.
+
+[00:59:54] Art Bell:  
+Right.
+
+[00:59:55] Robert Ghost Wolf:  
+And with the various technology that we have, thanks to NASA.
+
+[01:00:01] Dannion Brinkley:  
+We found some stuff like Zahi said, anomalies. Remember when we were talking about the chamber in Egypt, Art?
 
 [01:00:07] Art Bell:  
 Yes.
 
 [01:00:07] Dannion Brinkley:  
-And he says this kind of equipment that used either infrared or sonar sound, looking for oil deposit.
+And he says this kind of equipment that used either infrared or a sonar sound, looking for oil deposits.
 
 [01:00:15] Art Bell:  
 Yes.

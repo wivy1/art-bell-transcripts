@@ -1324,7 +1324,13 @@ One night, this was within about a week. I saw some sort of a weird probe, it lo
 And there was this, unlike the buzzing I had heard the buzzing noises before, but this was making a sound like a loose fan belt.
 
 [02:10:19] Caller 2 (Peter):  
-It was kind of a noise. It was a strange noise, and I was. It felt like I was fighting for my life, and under those conditions, I have to say, like Art feels, if I was going to let go, I felt I was never coming back. Yep.
+It was kind of a noise. It was a strange noise, and I was. It felt like I was fighting for my life, and under those conditions, I have to say, like Art feels, if I was going to let go, I felt I was never coming back.
+
+[02:10:34] Art Bell:  
+Yep.
+
+[02:10:34] Albert Taylor:  
+Mm-hmm.
 
 [02:10:35] Art Bell:  
 Yep.
@@ -1333,31 +1339,88 @@ Yep.
 I'll take my call. I'll answer off the air.
 
 [02:10:37] Art Bell:  
-All right. Well,
+All right.
 
 [02:10:38] Albert Taylor:  
-Let me ask you one quick question before you leave. When you felt something pulling on you, was it like a force, or did you feel like hands?
+Oh, well, let me ask you one quick
+
+[02:10:39] Art Bell:  
+Oh.
+
+[02:10:39] Albert Taylor:  
+Question before you leave.
+
+[02:10:40] Caller 2 (Peter):  
+Uh-huh.
+
+[02:10:40] Albert Taylor:  
+When you felt something pulling on you, was it like a force, or did you feel like hands?
+
+[02:10:48] Caller 2 (Peter):  
+Um... I-
 
 [02:10:51] Albert Taylor:  
-Did you feel like a force pulling you, like gravity type of thing, reverse gravity or something, or did you feel like a person was pulling on
+Did you feel like a force pulling you, like gravity type of thing, reverse gravity or something, or did you feel like a person was pulling on you?
 
 [02:10:58] Art Bell:  
-You? Yeah.
+Yeah.
 
 [02:10:58] Caller 2 (Peter):  
-I, you know, it's very hard to say. Now it's been a long time. I got the feeling that I could almost see something dark behind me, like it was a dark entity. It was tremendous force. I have, I have, I have definitely over the years. I've always fought it since a child. I always fought it, and I always knew that I could feel that floating sensation, and you jump almost back into the body. I could tell the difference between floating and being somehow pulled-a force, an arm, a hand, claws, all right, all right, thing with black wings. I don't know.
+I, you know, it's very hard to say. Now it's been a long time. I got the feeling that I could almost see something dark behind me.
+
+[02:11:06] Albert Taylor:  
+Mm-hmm.
+
+[02:11:06] Caller 2 (Peter):  
+Like it was a dark entity.
+
+[02:11:08] Albert Taylor:  
+Mm-hmm.
+
+[02:11:10] Caller 2 (Peter):  
+It was tremendous force. I have, I have, I have definitely over the years. I've always fought it since a child. I always fought it, and I always knew that I could feel that floating sensation.
+
+[02:11:20] Albert Taylor:  
+Mm-hmm.
+
+[02:11:20] Caller 2 (Peter):  
+Like, and you jump almost back into the body. I could tell the difference between floating and being somehow pulled.
+
+[02:11:26] Art Bell:  
+Pulled.
+
+[02:11:26] Albert Taylor:  
+Mm-hmm.
+
+[02:11:27] Art Bell:  
+All right.
+
+[02:11:27] Caller 2 (Peter):  
+A force, an arm, a hand, claws,
+
+[02:11:31] Art Bell:  
+All right, all right.
+
+[02:11:31] Caller 2 (Peter):  
+A winged thing with black wings. I don't know.
 
 [02:11:33] Art Bell:  
-All right, good enough. All right. So, in other words, whatever it was, he can't define it, obviously. Right, right. But he was being pulled by something, some force. It was not just sort of a drifting out of body type deal. Something was trying to yank him out. Now, what about that?
+All right, good enough. All right. So, in other words, whatever it was, he can't define it, obviously.
 
-[02:11:48] Albert Taylor:  
-Well, listening to him, you know, and see, I hear a lot of people describe their experiences, and a lot of times they will say something like the caller just said, a dark force. And see, see, I'm a researcher, and I'm a middle of the road person. And from what I heard from him, there's really no indication that it's a negative thing. He may have perceived it that way.
+[02:11:38] Albert Taylor:  
+Right, right.
+
+[02:11:38] Art Bell:  
+But he was being pulled by something, some force. It was not just sort of a drifting out of body type deal. Something was trying to yank him out. Now, what about that?
+
+[02:11:47] Albert Taylor:  
+Right. Well, listening to him, you know, and see, I hear a lot of people describe their experiences, and a lot of times they will say something like the caller just said, a dark force. And see, see, I'm a researcher, and I'm a middle of the road person. And from what I heard from him, there's really no indication that it's a negative thing. He may have perceived it that way.
 
 [02:12:13] Art Bell:  
-I
+I would.
 
 [02:12:14] Albert Taylor:  
-Would, and that and that's okay if that's where you want to perceive it. But because we're talking about perception, you could also perceive it as a positive thing. Just because you don't know what it is doesn't necessarily mean that it's something dark or negative.
+I mean, and that and that's okay if that's where you want to perceive it. But because we're talking about perception, you could also perceive it as a positive thing. Just because you don't know what it is doesn't necessarily mean that it's something dark or negative.
 
 [02:12:27] Art Bell:  
 Just fear of the un-
