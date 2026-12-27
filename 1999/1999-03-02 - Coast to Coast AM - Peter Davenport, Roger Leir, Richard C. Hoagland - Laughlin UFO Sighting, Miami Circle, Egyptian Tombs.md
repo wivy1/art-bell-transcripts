@@ -327,10 +327,10 @@ Excuse me, was that fif- was that fifteen or fifty?
 Fifty. Five-zero.
 
 [00:37:58] Art Bell:  
-Fifty million.
+50 million.
 
 [00:38:00] Richard C. Hoagland:  
-Fifty million.
+50 million.
 
 [00:38:02] Art Bell:  
 Mm-hmm.
