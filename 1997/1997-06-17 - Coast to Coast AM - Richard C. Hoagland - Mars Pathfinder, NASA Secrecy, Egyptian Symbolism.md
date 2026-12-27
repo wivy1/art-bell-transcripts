@@ -1453,7 +1453,7 @@ So now we have an extraordinary because that means you know you got to back time
 Right
 
 [01:50:48] Richard C. Hoagland:  
-To coincide 30 years ago with this Pathfinder landing on Mars. I also ran the numbers for the city of Phoenix. And the city of Phoenix figures in crucially, because at the moment that Pathfinder lands, if you're looking at the sky over Phoenix, which is broad daylight, all right, in the sky, Sirius and Orion will mimic the Sirius Orion configuration over the Viking One landing site on Mars at that landing. And just for good measure, because that meant that somehow Phoenix, the rebirth of the new from the old, in the symbology, the connection to Leo, this American city sitting out there in the Southwest tonight, had be part of this equation, this grand, extraordinary plan from the beginning.
+To coincide 30 years ago with this Pathfinder landing on Mars. I also ran the numbers for the city of Phoenix. And the city of Phoenix figures in crucially, because at the moment that Pathfinder lands, if you're looking at the sky over Phoenix, which is broad daylight, all right, in the sky, Sirius and Orion will mimic the Sirius Orion configuration over the Viking 1 landing site on Mars at that landing. And just for good measure, because that meant that somehow Phoenix, the rebirth of the new from the old, in the symbology, the connection to Leo, this American city sitting out there in the Southwest tonight, had be part of this equation, this grand, extraordinary plan from the beginning.
 
 So, I went back to the computer and plugged in the numbers for when Neil and Buzz landed 30 years ago on the moon. And at that moment, remember, I said Phoenix is at 33.30 degrees.
 

@@ -1850,7 +1850,7 @@ Right.
 First photographs will be available Monday.
 
 [03:08:31] Caller 8:  
-Right, but the first one is Viking One site, Viking Two site, and Pathfinder.
+Right, but the first one is Viking 1 site, Viking 2 site, and Pathfinder.
 
 [03:08:36] Art Bell:  
 Yeah, I was wondering. These were previous spacecrafts, sir.

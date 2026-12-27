@@ -104,10 +104,10 @@ But in the early days of the space effort, when we were not good at this stuff, 
 I recall.
 
 [00:08:53] Richard C. Hoagland:  
-We would send unmanned spacecraft in the Mariner series to Mars, and I remember vividly one experience late afternoon in La Cañada, which is a little town next to JPL, next to Pasadena. We were-I had just come off the Apollo Eleven beat down at Rockwell, where a whole bunch of us had spent an extraordinary experience covering Neil Armstrong and Buzz Aldrin's first landing on the moon.
+We would send unmanned spacecraft in the Mariner series to Mars, and I remember vividly one experience late afternoon in La Cañada, which is a little town next to JPL, next to Pasadena. We were-I had just come off the Apollo 11 beat down at Rockwell, where a whole bunch of us had spent an extraordinary experience covering Neil Armstrong and Buzz Aldrin's first landing on the moon.
 
 [00:09:18] Richard C. Hoagland:  
-And then we packed up our stuff and we moved north to the foot of the San Gabriel Mountains to hang out, waiting for the flybys of two little unmanned spacecraft, Mariner Six and Mariner Seven, that were going to fly by Mars about a week later. We're having lunch, you know, hanging out with you know the in crowd, you know, because we all talked to each other and we went to parties and we you know drank too much booze and we basically had a lot of fun and we also got the job done. So we're hanging out at this little place, this little bar down the street from JPL. And one of the public affairs guys that we were, you know, there with, his beeper went off.
+And then we packed up our stuff and we moved north to the foot of the San Gabriel Mountains to hang out, waiting for the flybys of two little unmanned spacecraft, Mariner 6 and Mariner 7, that were going to fly by Mars about a week later. We're having lunch, you know, hanging out with you know the in crowd, you know, because we all talked to each other and we went to parties and we you know drank too much booze and we basically had a lot of fun and we also got the job done. So we're hanging out at this little place, this little bar down the street from JPL. And one of the public affairs guys that we were, you know, there with, his beeper went off.
 
 [00:09:55] Richard C. Hoagland:  
 So in those days, you know, you had to literally-it wasn't alphanumeric. It just went beep beep, and you had to go to find a phone.
@@ -116,7 +116,7 @@ So in those days, you know, you had to literally-it wasn't alphanumeric. It just
 I remember.
 
 [00:10:02] Richard C. Hoagland:  
-So he went, yeah, the good old days. So he went to find a phone, and he came back, and his ash, his face was like ash, and he says, "They've lost it. We got to get the hell out of here. We got to get back." So we all piled in the car, raced back around to JPL, up, you know, that that little road that goes past the horse farm, screeched to a halt in front of the Von Karman Auditorium, and dashed inside. And sure enough, Mariner Six, which was trundling in toward Mars, following by about several million miles, Mariner Seven had gone off the air; had just disappeared.
+So he went, yeah, the good old days. So he went to find a phone, and he came back, and his ash, his face was like ash, and he says, "They've lost it. We got to get the hell out of here. We got to get back." So we all piled in the car, raced back around to JPL, up, you know, that that little road that goes past the horse farm, screeched to a halt in front of the Von Karman Auditorium, and dashed inside. And sure enough, Mariner 6, which was trundling in toward Mars, following by about several million miles, Mariner 7 had gone off the air; had just disappeared.
 
 [00:10:34] Art Bell:  
 Poof!
@@ -128,7 +128,7 @@ And what we saw was the professional NASA operation up close and personal, becau
 Sure.
 
 [00:10:49] Richard C. Hoagland:  
-And Mariner Seven was doing fine; it was due to fly by, I think, the following day. What they did is they sent a command to the spacecraft to switch antennas. The first thing they did. Now, why did they do that? Because spacecraft operate normally-at least they used to-with two kinds of antennas: one a what was called a high gain, where you have basically a satellite dish,
+And Mariner 7 was doing fine; it was due to fly by, I think, the following day. What they did is they sent a command to the spacecraft to switch antennas. The first thing they did. Now, why did they do that? Because spacecraft operate normally-at least they used to-with two kinds of antennas: one a what was called a high gain, where you have basically a satellite dish,
 
 [00:11:10] Art Bell:  
 Right,

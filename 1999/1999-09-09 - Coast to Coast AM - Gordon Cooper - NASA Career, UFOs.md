@@ -615,7 +615,7 @@ Right.
 Interesting balloon.
 
 [00:44:21] Gordon Cooper:  
-Yeah, the only balloon I've ever seen with a landing gear. Although, you know, it's funny. One time I was- two T-38s, four of us, Pete Conrad and I, and Neil Armstrong, Elliot See were heading up to St. Louis to do some work on Gemini Five spacecraft, and we were cruising along around 40-some thousand feet in two T-38s, this loose formation. And I looked out about ten o'clock high and said, "What do you see out there about ten o'clock high?" Neil came back with, "I don't know that I really want to say what it looks like."
+Yeah, the only balloon I've ever seen with a landing gear. Although, you know, it's funny. One time I was- two T-38s, four of us, Pete Conrad and I, and Neil Armstrong, Elliot See were heading up to St. Louis to do some work on Gemini 5 spacecraft, and we were cruising along around 40-some thousand feet in two T-38s, this loose formation. And I looked out about ten o'clock high and said, "What do you see out there about ten o'clock high?" Neil came back with, "I don't know that I really want to say what it looks like."
 
 [00:45:02] Art Bell:  
 Really?
