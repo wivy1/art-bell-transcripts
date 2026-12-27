@@ -1101,7 +1101,7 @@ No, I certainly don't. I think, for instance, what I see is an individual respon
 
 I see people waking up to some of the illusions while they're still in the experience, but they're not doing it through technology. This is a one-at-a-time thing that I'm seeing happen, and yet it has an effect, a ripple effect through society's thinking and perceptions and acceptances. I don't think it's because our technology has perceived new things, but it has shown us at least that we're able through other ways than the primitive five senses we know to make perceptions.
 
-Now, if we suddenly develop the the for instance, the visual ability to see the ultraviolet and the infrared spectrum with our own eyes,
+Now, if we suddenly develop the the, for instance, the visual ability to see the ultraviolet and the infrared spectrum with our own eyes,
 
 [01:17:44] Art Bell:  
 Yeah,

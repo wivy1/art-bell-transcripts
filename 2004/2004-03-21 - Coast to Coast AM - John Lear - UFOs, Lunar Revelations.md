@@ -395,7 +395,7 @@ They know all.
 Do you think that it was explained to them when they got back as part of the debriefing, John? What they saw.
 
 [00:39:30] John Lear:  
-No, I think that what they did was, you saw that, really. Now, I mean, did the other guys see it? I think they treated them as you know, little kids, or maybe a little bit crazy.
+No, I think that what they did was, you saw that, really. Now, I mean, did the other guys see it? I think they treated them as, you know, little kids, or maybe a little bit crazy.
 
 [00:39:43] Art Bell:  
 Huh.

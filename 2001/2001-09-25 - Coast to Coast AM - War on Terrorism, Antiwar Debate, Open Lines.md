@@ -470,7 +470,7 @@ No, no, no. Oh no, I wish I had that problem. But in any case, this set up a red
 Why? Why would George Bush Senior want to crash your jet?
 
 [00:26:35] Caller 3 (Al):  
-This I don't know, but in any case, it was in this context that I learned she was a she was of course a very high level IBM professional. Orlandina anymore. IBM. Well, yeah, she taught speed reading for IBM, and she dated the you might say the father of the computer chip, Ron Dean. Well, I shouldn't.
+This I don't know, but in any case, it was in this context that I learned she was a she was of course a very high level IBM professional. Orlandina anymore. IBM. Well, yeah, she taught speed reading for IBM, and she dated the, you might say, the father of the computer chip, Ron Dean. Well, I shouldn't.
 
 [00:26:56] Art Bell:  
 Yeah, you better not give out.

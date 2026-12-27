@@ -1138,7 +1138,7 @@ Could you give me a couple of examples of where you think they may have interfer
 Oh, if you look at the whole history of the human race, you'll see many accounts of divine interventions. Practically, the origin of every religion on this planet is attributed to some kind of intervention from some extraterrestrial source.
 
 [01:27:28] Art Bell:  
-All right. Well, then here's a hell of a question for you, Michael. Okay. If everything went to hell in a handbasket in Russia, which frankly is very unstable right now, with as you know, at least 30,000 deliverable nuclear weapons, and somebody over there went out of their mind and did the unthinkable and launched their weapons against us. If there would ever be a moment for intervention, that would be it. Would you think the launch and the war would be successful, in other words, in ending the human race, or would there be intervention?
+All right. Well, then here's a hell of a question for you, Michael. Okay. If everything went to hell in a handbasket in Russia, which frankly is very unstable right now, with, as you know, at least 30,000 deliverable nuclear weapons, and somebody over there went out of their mind and did the unthinkable and launched their weapons against us. If there would ever be a moment for intervention, that would be it. Would you think the launch and the war would be successful, in other words, in ending the human race, or would there be intervention?
 
 [01:28:08] Michael Cremo:  
 It's a very good question, Art. Yes, and I think this is something that comes up all of the time. I think there's something pretty much of a cosmic paranoia when we're confronted either with the type of event that you've described or the fears of what different kinds of alien beings might do,

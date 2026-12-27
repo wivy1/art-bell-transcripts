@@ -1116,7 +1116,7 @@ Absolutely.
 On your honor, as a tenth of a millionaire, nearly, you would tell us this began as a prank.
 
 [01:25:12] Patrick Combs:  
-Yeah, on my honor. Yeah, on every bit of my honor, I tell you, it just began as you know a prank based on my confidence that it would hurt no one, that in no way would it take, you know, would would it ever go through or clear. I I just I walked home, saying to my laughing to myself over and over, going, you know, in this age of uncertainty, I have certainty in my life. I know that tomorrow my bank will call me and go, "Silly Mr. Combs, you put a silly, you know, not real check into the account."
+Yeah, on my honor. Yeah, on every bit of my honor, I tell you, it just began as, you know, a prank based on my confidence that it would hurt no one, that in no way would it take, you know, would would it ever go through or clear. I I just I walked home, saying to my laughing to myself over and over, going, you know, in this age of uncertainty, I have certainty in my life. I know that tomorrow my bank will call me and go, "Silly Mr. Combs, you put a silly, you know, not real check into the account."
 
 [01:25:40] Art Bell:  
 Yeah, very, very cute, Mr. Combs.
@@ -1315,7 +1315,7 @@ All right, all right. The only thing I would say, see, see if you can deal with 
 All right, I'm going to try hard.
 
 [01:36:37] Art Bell:  
-All right, I'm tired of getting the kind of check that he got. I get, I'll betcha I get four or maybe five of them a week, you know. With as I said, a little clear section where you think you've gotten a check and you're kind of excited and you rip it open. I would like to see that stop.
+All right, I'm tired of getting the kind of check that he got. I get, I'll betcha I get four or maybe five of them a week, you know. With, as I said, a little clear section where you think you've gotten a check and you're kind of excited and you rip it open. I would like to see that stop.
 
 [01:36:55] Caller 11 (Troy):  
 Well, but what does that have to do with the bank? He's punishing the bank because somebody mailed him junk mail.

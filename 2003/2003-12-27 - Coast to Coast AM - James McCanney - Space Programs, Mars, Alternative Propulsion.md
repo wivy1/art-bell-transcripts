@@ -2105,7 +2105,7 @@ That, okay, go back to Atlantis. Given that they did have mirrors, they did have
 Yes, but the question is, where is there any evidence that such a civilization ever existed?
 
 [02:39:19] James McCanney:  
-Well, the for example, the Egyptian pyramids, which are said to have been a colony of Atlantis, the pyramids themselves were alleged to be electrical, related to electrical generation. So to answer your question, there is a series of deductions here that once you understand the principles of electromagnetic propulsion.
+Well, the, for example, the Egyptian pyramids, which are said to have been a colony of Atlantis, the pyramids themselves were alleged to be electrical, related to electrical generation. So to answer your question, there is a series of deductions here that once you understand the principles of electromagnetic propulsion.
 
 [02:39:44] Art Bell:  
 Okay, but be specific about my question, I was asking about physical evidence, archaeological physical evidence, and not deductions. And so, there is no archaeological physical evidence to back this up.

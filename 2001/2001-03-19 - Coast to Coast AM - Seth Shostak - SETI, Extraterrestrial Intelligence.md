@@ -2456,7 +2456,7 @@ Yeah, so we're not really. I think we need a prime directive, but we certainly h
 Well, yeah, but one might imagine a civilization that did make it to Type One or Two, thousands of years ahead of us, would have socially progressed as well, and a prime directive in that case might actually make some sense, and they might actually follow it.
 
 [02:28:57] Seth Shostak:  
-Yeah, well, they might regard us as you know sort of like a nature preserve. That's certainly possible that they come across this planet you know Earth and say, "Oh, biological intelligence, you know, that's kind of messy and, you know, squishy and, you know, mostly disgusting," but it's kind of an interesting place for people to perhaps for aliens, as it were, to study. So you know, we'll just put it off limits. Don't touch it, but you can take pictures or something like that. You know, maybe the way we treat some selected areas of our own planet that's possible.
+Yeah, well, they might regard us as, you know, sort of like a nature preserve. That's certainly possible that they come across this planet you know Earth and say, "Oh, biological intelligence, you know, that's kind of messy and, you know, squishy and, you know, mostly disgusting," but it's kind of an interesting place for people to perhaps for aliens, as it were, to study. So you know, we'll just put it off limits. Don't touch it, but you can take pictures or something like that. You know, maybe the way we treat some selected areas of our own planet that's possible.
 
 [02:29:28] Art Bell:  
 Okay, that would allow then for visitation, occasional sighting, but no contact.

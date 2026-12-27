@@ -491,7 +491,7 @@ I don't know. I think we may have broken the chain. We'll find out more about th
 It's Sally.
 
 [00:39:34] Art Bell:  
-Sally. All right. Well, for as I said, for two or three years, people have been telling me to get you on the program.
+Sally. All right. Well, for, as I said, for two or three years, people have been telling me to get you on the program.
 
 [00:39:41] James Redfield:  
 Well, I'm glad I'm here. I've been a big fan, Art. I think you do a great job.
@@ -833,7 +833,7 @@ Well, you know, let me tell you a little bit about what we tried to do. That we 
 Right?
 
 [01:20:58] James Redfield:  
-Would lessen, you know, that we could beam love in all seriousness into that situation and into everybody involved to the point where they would go, well, you know, maybe I'm not so angry or maybe I'm not so set in this path because of pride or whatever, or alliances or hidden agendas or whatever was operating, and just uplift them in that sense, not characterize them as evil or see them as you know negative forces, but see them as fearful, sensitive kinds of forces that were poised to go into conflict and try to lessen that with our vision, and I think that you know again that's I believe what the science is showing that rather than to pray against someone or against any one position, pray that the best outcome happen, that the you know the most truthful movement occur, and that all people be raised into sort of a higher awareness in which they're more capable of seeking real solution.
+Would lessen, you know, that we could beam love in all seriousness into that situation and into everybody involved to the point where they would go, well, you know, maybe I'm not so angry or maybe I'm not so set in this path because of pride or whatever, or alliances or hidden agendas or whatever was operating, and just uplift them in that sense, not characterize them as evil or see them as, you know, negative forces, but see them as fearful, sensitive kinds of forces that were poised to go into conflict and try to lessen that with our vision, and I think that you know again that's I believe what the science is showing that rather than to pray against someone or against any one position, pray that the best outcome happen, that the you know the most truthful movement occur, and that all people be raised into sort of a higher awareness in which they're more capable of seeking real solution.
 
 [01:22:21] Art Bell:  
 All right, let me ask you a tough question. And it did happen. What do you think is the power that allowed that to occur? In other words, I'm asking you the big G question.

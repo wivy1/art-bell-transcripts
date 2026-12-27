@@ -1682,7 +1682,7 @@ It's very difficult to say because bear in mind, of course, all we've really see
 Well, but any clues in the gathering section of the code that would make you would have you make a judgment about the sophistication of the program's entirety.
 
 [01:39:31] Clif High:  
-The judgment I was making was based on having been in software for 20 plus years, being a C master, and then seeing how they approached it. They were not concerned with bandwidth. They were not concerned with volume data, so they had all kinds of potential processing power. And correct, there were some clues as to what they were interested in, and they were very much interested in the same kind of emotional aspects, the if you will, the confidence factors relating to both economic and military. But and in our case, specifically of the United States, but I don't think it's limited to that.
+The judgment I was making was based on having been in software for 20 plus years, being a C master, and then seeing how they approached it. They were not concerned with bandwidth. They were not concerned with volume data, so they had all kinds of potential processing power. And correct, there were some clues as to what they were interested in, and they were very much interested in the same kind of emotional aspects, the, if you will, the confidence factors relating to both economic and military. But and in our case, specifically of the United States, but I don't think it's limited to that.
 
 [01:40:09] Art Bell:  
 Huh. That's been your one instance of running into another entity, if you will.

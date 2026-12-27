@@ -1622,7 +1622,7 @@ Intuitive is the only word I can think of to describe it.
 And my best guess is the vision is the same way. It's sort of you see things, but in addition to just simply seeing objects, you're not just dispassionately seeing an object, and you recognize it's there. You have an understanding or sort of a more in-depth awareness or sense of the you know meaning of that whatever you're seeing.
 
 [02:02:00] Vicki Noratuk:  
-And it's like the foreignness of the physicalness or the foreignness of the physicality of it remained to some degree, but yet I knew what things were, and I briefly had the knowledge of as I said, physics, astronomy, color, but I can't tell you what it was because it was something that was taken when I returned. I remember having the knowledge, but I don't remember it.
+And it's like the foreignness of the physicalness or the foreignness of the physicality of it remained to some degree, but yet I knew what things were, and I briefly had the knowledge of, as I said, physics, astronomy, color, but I can't tell you what it was because it was something that was taken when I returned. I remember having the knowledge, but I don't remember it.
 
 [02:02:27] Jeffrey Long:  
 And that's not unusual, Vicki. The great, great majority of near-death experiencers that encounter overwhelming knowledge or understanding are basically told that they can't have it when they come back. In fact, one near-death experiencer put it this way: they said it's like an ocean of knowledge, and your brain is like a teacup.

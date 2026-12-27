@@ -2093,7 +2093,7 @@ Right. Sometimes from eating certain things, I shouldn't eat too soon before bed
 You think it's just a little undigested bit of bologna or something?
 
 [02:42:38] Caller 16 (Ray):  
-All right. And I do. The dreams are mostly pleasant. It's kind of half dream and half my surroundings. Kind of like I look into the window, I'll see part of my dreams through the window, but I don't see it as you know anything other than dream life.
+All right. And I do. The dreams are mostly pleasant. It's kind of half dream and half my surroundings. Kind of like I look into the window, I'll see part of my dreams through the window, but I don't see it as, you know, anything other than dream life.
 
 [02:42:52] Art Bell:  
 When you eat Mexican food, do you see Mexican ghosts?

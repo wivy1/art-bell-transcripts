@@ -1844,7 +1844,7 @@ Your time
 As to how unusual that is. Is there like a percentage of people that you have worked with that that have experienced that?
 
 [01:57:04] Elaine Stevens:  
-It's very unusual, Bonnie, because what happens is we connect to the past life generally at an emotional level, as opposed to as I said, a historical data level.
+It's very unusual, Bonnie, because what happens is we connect to the past life generally at an emotional level, as opposed to, as I said, a historical data level.
 
 But I have had a number of people who've been able to do that after I, as I said earlier in the show, after I got through going to the library, I had enough cases authenticated to my to to resolve the problem for me. Are they making this stuff up? And the answer was no. I did enough research to prove that, and I no longer go to the library because it's no longer that's not the issue. That's not why people explore past lives. But it's kind of wonderful for you.
 

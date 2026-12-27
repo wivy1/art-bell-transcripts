@@ -765,7 +765,7 @@ And you mentioned just a couple minutes ago some sort of a primal feeling when t
 Well, we have cause to feel that way, and I'm really happy that it's helping you as it has helped us.
 
 [01:12:04] Caller 7:  
-A couple questions, though, and this is a fear that, and I've been doing some research over the past year, and we started a little nonprofit group called the Tenth Amendment Foundation, as a matter of fact. But in our research, it seems to me that that you may be, and I'm afraid you might be, underestimating the Supreme Court, and the roadblock it'll be to this because they, since as you know, since about '37, 1937, have been the leader in infiltration of federal powers into states and individuals.
+A couple questions, though, and this is a fear that, and I've been doing some research over the past year, and we started a little nonprofit group called the Tenth Amendment Foundation, as a matter of fact. But in our research, it seems to me that that you may be, and I'm afraid you might be, underestimating the Supreme Court, and the roadblock it'll be to this because they, since, as you know, since about '37, 1937, have been the leader in infiltration of federal powers into states and individuals.
 
 [01:12:34] Charles Duke:  
 Right.

@@ -1156,7 +1156,7 @@ Yeah, you know, having not seen that footage, I'm not sure if I saw that exact f
 How much? How much more of the manner of propulsion do you understand about these craft?
 
 [02:20:40] James Gilliland:  
-I know a lot of it. They're using counter gravity, and it's not anti gravity. It's actually counter gravity, and that propels the ship about 7,000 plus miles an hour versus just floating a craft, and it's fuelless. And that's the main reason why they are a threat to our society because they have the fuelless technology, and you know they're a threat to you might say the oil industry and people of that nature.
+I know a lot of it. They're using counter gravity, and it's not anti gravity. It's actually counter gravity, and that propels the ship about 7,000 plus miles an hour versus just floating a craft, and it's fuelless. And that's the main reason why they are a threat to our society because they have the fuelless technology, and you know they're a threat to, you might say, the oil industry and people of that nature.
 
 [02:21:05] Art Bell:  
 Well, it certainly would be. Although we could certainly use that technology right

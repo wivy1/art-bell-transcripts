@@ -607,7 +607,7 @@ Is that a fair comment with reference to Great Britain as well?
 It is, but I'm afraid I'm going This is an area where again, as I say, I may be portrayed sometimes as a maverick, but I'm not a whistleblower, and I take my oath of secrecy seriously. Firstly, for reasons of loyalty and honor, but secondly, for understandable legal reasons, I'm not going to go into any detailed discussion of nuclear issues. I hope that you'll understand that.
 
 [01:34:13] Art Bell:  
-I do understand, Nick. It's very frustrating as you know an interviewer, but I do understand. Now, let me ask you this, Nick.
+I do understand, Nick. It's very frustrating as, you know, an interviewer, but I do understand. Now, let me ask you this, Nick.
 
 [01:34:22] Nick Pope:  
 Okay,

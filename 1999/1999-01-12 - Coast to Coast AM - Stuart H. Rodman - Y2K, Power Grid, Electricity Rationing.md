@@ -722,7 +722,7 @@ There's certainly plenty of reason to be concerned. As you pointed out, I heard 
 Well, I think they might. Was this private report or a public report that you got?
 
 [00:40:36] Stuart H. Rodman:  
-Okay, the report was commissioned. Actually, it's a public issue. Maybe I can just start near the beginning to this, and some of these matters will become clear. Under special authority granted by the President of the United States on February 4, 1998, the United States Department of Energy selected a private group of industry elites, the cream, we hope, of you might say, of the electric power industry in this country.
+Okay, the report was commissioned. Actually, it's a public issue. Maybe I can just start near the beginning to this, and some of these matters will become clear. Under special authority granted by the President of the United States on February 4, 1998, the United States Department of Energy selected a private group of industry elites, the cream, we hope, of, you might say, of the electric power industry in this country.
 
 [00:41:10] Art Bell:  
 Would these be the technical people, or would these be CEOs and stuff like that?

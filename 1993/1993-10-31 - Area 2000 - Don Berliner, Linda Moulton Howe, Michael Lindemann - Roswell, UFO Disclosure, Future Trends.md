@@ -41,7 +41,7 @@ Okay, what do you base that on?
 [00:03:25] Michael Lindemann:  
 Well, I base that on a great many things, Art. But if we go back to the question that Linda posed, I think that what we see in the ongoing policy of government secrecy is a premonition that the reality of an alien presence on planet Earth would have profound and largely unpredictable social consequences. I think it's the recognition of that likelihood, which is probably something they've thought about since at least the early '50s, if not earlier than that, that probably provokes the secrecy to this day.
 
-And what they're seeing today is that they can no longer contain the secret in the way they used to. The so-called UFO cover-up has actually evolved through several stages, and today we see basically that the containment policy of secrecy is completely breached. It's not working at all anymore. So instead, we have a kind of a nuanced quasi-disclosure policy, which is actually very far from telling the truth. But it's a holding action. It's a you might say it's a damage control operation today.
+And what they're seeing today is that they can no longer contain the secret in the way they used to. The so-called UFO cover-up has actually evolved through several stages, and today we see basically that the containment policy of secrecy is completely breached. It's not working at all anymore. So instead, we have a kind of a nuanced quasi-disclosure policy, which is actually very far from telling the truth. But it's a holding action. It's a, you might say, it's a damage control operation today.
 
 [00:04:35] Art Bell:  
 Where do you see quasi disclosure? That was the term you used. Where is there that in programs like mine? I'm speaking now of the government.

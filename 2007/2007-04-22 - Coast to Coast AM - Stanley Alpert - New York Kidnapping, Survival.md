@@ -17,7 +17,7 @@ Engineers at the University of Glasgow in Scotland are designing a new breed of 
 Yeah, Art. Yeah. Great to be on. If I was alien civilization, I would probably look at the planet and assume that the dolphins are the intelligent life because they just play in the water all day, and I would wonder who in the heck these humans are.
 
 [00:13:17] Art Bell:  
-Well, and look, I don't really think that's the case. I mean, you know, an alien species would look at our cities. Why because our machines, cars, rockets, they would see we have things in orbit. No, they would look at us. They would look at humans as you know the rulers of the planet. But they might not like what they see.
+Well, and look, I don't really think that's the case. I mean, you know, an alien species would look at our cities. Why because our machines, cars, rockets, they would see we have things in orbit. No, they would look at us. They would look at humans as, you know, the rulers of the planet. But they might not like what they see.
 
 [00:13:39] Caller 1:  
 Yeah, I am being a little facetious. I would probably just sit back and wait. It looks like between the energy issues and climate issues and the space debris catastrophe that we seem to be rapidly heading towards, you know, we're on a real path to hurting ourselves. And I would probably just sit back and watch the fireworks.

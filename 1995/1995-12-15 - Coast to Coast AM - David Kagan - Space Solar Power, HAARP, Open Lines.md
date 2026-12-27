@@ -632,7 +632,7 @@ Right, but that's just one aspect of the solar power satellite as a-
 Would it cook buildings?
 
 [00:50:52] David Kagan:  
-Well, no, sir. The solar power satellite as a weapon would be far more effective than the so so-called neutron bomb, which is the cleanest of all the bombs, and it was touted as you know a terrific, efficient atomic bomb because it did not destroy buildings; it killed people. However, it rendered the buildings uninhabitable for decades because of the radiation levels involved.
+Well, no, sir. The solar power satellite as a weapon would be far more effective than the so so-called neutron bomb, which is the cleanest of all the bombs, and it was touted as, you know, a terrific, efficient atomic bomb because it did not destroy buildings; it killed people. However, it rendered the buildings uninhabitable for decades because of the radiation levels involved.
 
 [00:51:21] Art Bell:  
 So this wouldn't do that. This would cook all biological matter, and anything with moisture in it would cook right out. But

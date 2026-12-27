@@ -1106,7 +1106,7 @@ No. As a matter of fact, on my website I have a graph that compares the last thr
 You mean so far? But you know, they really never-they predict when a cycle is going to peak, and they predict when it's going to be at the null point, and they never. Sometimes they're right, and sometimes they're really wrong.
 
 [01:22:43] Michael Theroux:  
-Yes, this is true. But if you look at the consistency of the pattern that Cycle 23 is showing us now, generally they've got data that goes back quite far, as far as solar cycles are concerned. And looking at that pattern, it does not appear that it's going to be as big as you know the previous two for certain.
+Yes, this is true. But if you look at the consistency of the pattern that Cycle 23 is showing us now, generally they've got data that goes back quite far, as far as solar cycles are concerned. And looking at that pattern, it does not appear that it's going to be as big as, you know, the previous two for certain.
 
 [01:23:07] Art Bell:  
 Well, when you say data that goes back quite far, it can't go back that far from a mortal human perspective. I guess it can go back quite far, but we were unable to monitor reasonably sun cycles. I think, well, maybe one generation prior to ours, and that'd be about it, wouldn't it?

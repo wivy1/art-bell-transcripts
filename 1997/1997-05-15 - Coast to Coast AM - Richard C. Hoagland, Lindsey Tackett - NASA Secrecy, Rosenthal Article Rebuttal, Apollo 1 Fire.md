@@ -383,7 +383,7 @@ All right, now Angstrom Science Award winner, advisor to NASA, and of course Wal
 I have it in front of me. Yes.
 
 [00:46:45] Art Bell:  
-All right. Would you please read what virtually has appeared all across the country, with I might add some modification along the way.
+All right. Would you please read what virtually has appeared all across the country, with, I might add, some modification along the way.
 
 [00:46:54] Richard C. Hoagland:  
 This is actually his revised version as of 6:57 Tuesday evening.

@@ -615,7 +615,7 @@ The one who did not believe. He told me that. Well, I did at my last meeting wit
 Right.
 
 [00:57:22] Katharina Wilson:  
-He diagnosed me as you know a normal person without- I mean, he said, you're you're okay. There's nothing psychologically wrong with you. You have some problems with self-esteem. Let's see. We did-
+He diagnosed me as, you know, a normal person without- I mean, he said, you're you're okay. There's nothing psychologically wrong with you. You have some problems with self-esteem. Let's see. We did-
 
 [00:57:39] Art Bell:  
 But not a paranoid schizophrenic.

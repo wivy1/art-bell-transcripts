@@ -736,7 +736,7 @@ I'm sorry.
 Go ahead.
 
 [00:59:04] Art Bell:  
-No, no, I was just going to say the Patterson film is pretty much regarded as you know Bigfoot gold, as the best. Would you say that's true?
+No, no, I was just going to say the Patterson film is pretty much regarded as, you know, Bigfoot gold, as the best. Would you say that's true?
 
 [00:59:16] Michael Rugg:  
 100%.

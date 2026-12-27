@@ -722,7 +722,7 @@ No, I don't.
 Okay.
 
 [01:04:21] Art Bell:  
-All right. I'll add something, Doctor. My younger sister did exactly that when she was young. It was absolutely frightening. She would get up in the middle of the night, and she would walk. In by the way, whatever she was dressed in,
+All right. I'll add something, Doctor. My younger sister did exactly that when she was young. It was absolutely frightening. She would get up in the middle of the night, and she would walk. In, by the way, whatever she was dressed in,
 
 [01:04:36] Bruce Goldberg:  
 Right?

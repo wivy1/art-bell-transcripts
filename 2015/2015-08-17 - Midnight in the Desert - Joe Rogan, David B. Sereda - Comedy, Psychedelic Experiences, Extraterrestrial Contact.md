@@ -737,7 +737,7 @@ Yeah.
 All right. This is going to be an interesting evening. You have sent me some audio files, which I am prepared, by the way, to play when we get to that point. You're claiming, David, that you have made ET contact, right?
 
 [00:48:46] David B. Sereda:  
-I am claiming that, yeah. I mean, after an entire life of trying to figure this out, you know, going back to my UFO sighting in Berkeley in 1968, which was followed by contact with Pleiadian beings in my sleep, at a time when there was no such thing as ufology and there was no such thing as you know the Art Bell show, so I didn't know where to go with it at the time. But it's taken me my whole life. I'm 54 this week to figure it out.
+I am claiming that, yeah. I mean, after an entire life of trying to figure this out, you know, going back to my UFO sighting in Berkeley in 1968, which was followed by contact with Pleiadian beings in my sleep, at a time when there was no such thing as ufology and there was no such thing as, you know, the Art Bell show, so I didn't know where to go with it at the time. But it's taken me my whole life. I'm 54 this week to figure it out.
 
 [00:49:16] Art Bell:  
 Yeah, that's true. Before this kind of thing really began, there was nowhere to go except maybe a psychiatrist by recommendation or something like that.

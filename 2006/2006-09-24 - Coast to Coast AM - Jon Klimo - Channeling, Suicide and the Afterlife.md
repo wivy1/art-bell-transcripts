@@ -281,7 +281,7 @@ It is currently about ten of two in the afternoon, buddy.
 Oh, okay.
 
 [00:30:16] Art Bell:  
-On I might add on Monday.
+On, I might add, on Monday.
 
 [00:30:19] Caller 7:  
 Oh, okay. Well, I'm a listener of yours. I got turned on to you. Went back to when I was stationed at Nellis Air Force Base in Nevada, and we all used to work the night shift there, and we would listen to you every night. And there was a couple of shows, or it was one show. I don't recall that stuck in my head, and I deployed to Saudi Arabia, I believe, shortly after it, and I never got to hear how it turned out, and so it's been killing me all these years. There was a gentleman who was supposedly flying his private aircraft over Area 51, and he called your show to say, "Hey, you know, I'm tired of this secrecy. We're, I'm going in, and we're going to find out what's here."
