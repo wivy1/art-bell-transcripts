@@ -1990,21 +1990,57 @@ And I'm right smack dab in the middle of a book called Abduction by Dr. John Mac
 Yes, John. These are two of my closest colleagues and friends.
 
 [02:03:26] Caller 23:  
-Well, it's interesting what they both say. My question is this: these hybrid fetuses, children. There seems to be two scenarios to what they're doing with them, and I was wondering which one do you believe? What are they doing with these children?
+Well, it's interesting what they both say. My question is this:
+
+[02:03:31] Budd Hopkins:  
+Mm-hmm.
+
+[02:03:32] Caller 23:  
+These hybrid fetuses, children.
+
+[02:03:37] Budd Hopkins:  
+Mm-hmm.
+
+[02:03:38] Caller 23:  
+There seems to be two scenarios to what they're doing with them, and I was wondering which one do you believe? What are they doing with these children?
 
 [02:03:47] Budd Hopkins:  
 Well, I mean, I'm not sure that we have a scenario as to what they're doing with them. We really don't know what they're doing with them. That's the central question, actually, as David Jacobs has said about our point of knowledge right now. What are the hybrids for? Where are they going? We don't really know. And now I haven't read all of John Mack's book fully. It just came out, and I don't know that he makes any presents any scenario for the use of the future of the hybrids. Nor does Dave Jacobs. What were you thinking, sir?
 
 [02:04:20] Art Bell:  
-Well, he's gone. These are both people that I have interviewed and will interview again. Right. All right. Very good. We've got to move on. One more, perhaps, on the wild card line. You're on the air with Budd Hopkins. Good evening. Hello. Hello there. Where are you, sir? Hello. Are you there, caller? No, I guess not. Well, in that case, we'll make it this one. First-time caller line. You're on the air with Budd Hopkins. Hello.
+Well, he's gone. These are both people that I have interviewed
 
-[02:04:45] Caller 24:  
+[02:04:23] Budd Hopkins:  
+Yeah.
+
+[02:04:23] Art Bell:  
+And will interview again.
+
+[02:04:24] Budd Hopkins:  
+Right.
+
+[02:04:25] Art Bell:  
+All right. Very good. We've got to move on. One more,
+
+[02:04:27] Budd Hopkins:  
+Okay.
+
+[02:04:28] Art Bell:  
+Perhaps, on the wild card line. You're on the air with Budd Hopkins. Good evening. Hello.
+
+[02:04:32] Caller 24:  
+Hello there.
+
+[02:04:33] Art Bell:  
+Where are you, sir? Hello. Are you there, caller? No, I guess not. Well, in that case, we'll make it this one. First-time caller line. You're on the air with Budd Hopkins. Hello.
+
+[02:04:45] Caller 25:  
 Hi, I'm calling from Albuquerque.
 
 [02:04:47] Art Bell:  
 Albuquerque. Yes.
 
-[02:04:48] Caller 24:  
+[02:04:48] Caller 25:  
 I'd like to ask him if he thinks UFOs have anything to do with the lost squadron, like when those five planes disappeared.
 
 [02:04:56] Art Bell:  

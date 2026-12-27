@@ -967,10 +967,10 @@ Professor, going back to the mind for a moment, if we proceed as you have sugges
 Well, yes and no. There is an upside to it. There is a dark side, as you mentioned, right? But there's an upside too, and that is the people staring at their screens, or people suffering under a dictatorship, and they see that people outside the dictatorship don't have to live like that. That there could be prosperous, free societies if they could only get rid of their dictator. And that's why dictators are being thrown out the window. The term "dictator for life" is an anachronism. You're a dictator for a few months before your people demonstrate against you and kick you out. I think it's a good thing because that spreads democracies, and democracies do not war with other democracies. Write down every single war you had to memorize since you were in grade school. They've always been between kings, dictators, emperors, never between two major democracies, and so as the internet spreads knowledge, as knowledge creates democracies, as people overthrow their dictators, then people will say, "We don't need wars. Why should we have wars to glorify the dictator when we just kick them out?" And so I think people will then concentrate on having a better life, raising children, getting educated, rather than trying to engage in warfare all the time. And so I think that the spread of democracy, even though we are glued to our screens a lot, the spread of democracy is a good thing because the people who are most affected are dictators who are now an endangered species, and that means we'll have less wars in the future.
 
 [02:15:41] Art Bell:  
-Okay, let's go to the phone, you're on the air with the Professor.
+Okay, let's go to the phone, you're on the air with the Professor. Hello?
 
 [02:15:47] Caller 9:  
-Hi, thank you for calling my- Hi, Art. Thank you for taking my call.
+Hi, thank you for calling my- Hi, Art. Thanks for taking my call.
 
 [02:15:50] Art Bell:  
 Sure.

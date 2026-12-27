@@ -1403,10 +1403,16 @@ That's right,
 And I also I didn't get.
 
 [01:52:33] Art Bell:  
-But all of this means nothing after the fact.
+But all of this means nothing after the fact. I've-
 
 [01:52:35] Caller 20:  
-Yeah, but I saw something else. Did you? Did you have like a basket or and a kettle?
+Yeah, but I saw something else. Do you-
+
+[01:52:37] Art Bell:  
+Wha-
+
+[01:52:38] Caller 20:  
+Did you have like a basket or and a kettle?
 
 [01:52:42] Art Bell:  
 Well, the base is kind of like that. Yes.

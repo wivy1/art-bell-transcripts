@@ -1649,7 +1649,13 @@ Yes, New Orleans.
 Yes, sir.
 
 [02:45:19] Caller 9:  
-Yeah, I'm an ex-Air Force intelligence officer. Are you? And you really need to talk to me, Art, because I was stationed at Bentwaters, and I know a lot about that Rendlesham deal.
+Yeah, I'm an ex-Air Force intelligence officer.
+
+[02:45:23] Art Bell:  
+Are you?
+
+[02:45:24] Caller 9:  
+And you really need to talk to me, Art, because I was stationed at Bentwaters, and I know a lot about that Rendlesham deal.
 
 [02:45:29] Art Bell:  
 Okay.

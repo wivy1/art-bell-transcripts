@@ -2327,13 +2327,19 @@ Definitely. Oh, definitely. Mm-hmm. You bet. You bet.
 I think that's what he was asking.
 
 [02:04:49] James Van Praagh:  
-Yeah, you could have shared many lifetimes together, and you really are complement each other, and you. Yes, that does happen quite. That happens as well.
+Yeah, you could have shared many lifetimes together, and you really are complement each other, and you. Yes, that does happen quite. That happens as well. Sure.
 
 [02:04:58] Art Bell:  
 All right. West of the Rockies. You're on the air with James Van Praagh, and not a lot of time. Hello.
 
 [02:05:03] Caller 15 (Bob):  
-Hi, Art. How are you, and James? Hi. I'm Bob from Denver, and a couple of times when my cousin died when I was quite young, my cousin essentially came back to me and said that things were wonderful, and I wasn't really sure whether I, you know, whether I was really going nuts or whether that, you know, really was happening.
+Hi, Art. How are you, and James?
+
+[02:05:04] James Van Praagh:  
+Hi.
+
+[02:05:05] Caller 15 (Bob):  
+I'm Bob from Denver, and a couple of times when my cousin died when I was quite young, my cousin essentially came back to me and said that things were wonderful, and I wasn't really sure whether I, you know, whether I was really going nuts or whether that, you know, really was happening.
 
 [02:05:23] Art Bell:  
 I'm sure that's the case many times, James, that people receive a message or hear something from somebody who has passed, and they think they're losing their mind.

@@ -842,7 +842,7 @@ Yes?
 Okay.
 
 [01:22:21] Art Bell:  
-All right. Thank you very much. You see, we were about to be read a large script, and I don't do that. I don't allow people to read. I don't allow a scripture, as a general rule, to be read on the air, and I don't allow poems to be read on the air, and I don't allow people to sing on the air either. There have been some notable exceptions to all of those, but as a general rule, that's that is rule. On the international line, without a lot of time, you're on the air. Hello, where are you, please? Hello? No, not there. West of the Rockies, you're on the air. It's got to be quick. Number 13.
+All right. Thank you very much. You see, we were about to be read a large script, and I don't do that. I don't allow people to read. I don't allow a scripture, as a general rule, to be read on the air, and I don't allow poems to be read on the air, and I don't allow people to sing on the air either. There have been some notable exceptions to all of those, but as a general rule, that's that is rule. On the international line, without a lot of time, you're on the air. Hello, where are you, please? Hello? Nope, not there. West of the Rockies, you're on the air. It's got to be quick. Number 13.
 
 [01:23:00] Caller 13 (Malia):  
 Well, I'm from Fairbanks, Alaska. My name is Malia, and my family and I predict that gold prices will go up to $400.

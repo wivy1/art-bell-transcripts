@@ -320,7 +320,13 @@ This is Robert in San Joaquin Valley, California, sir.
 Hello there.
 
 [00:36:20] Caller 4 (Robert):  
-How are you, sir? Hi. Well, I got four things for you tonight, if I may.
+How are you, sir?
+
+[00:36:21] Art Bell:  
+Fine.
+
+[00:36:22] Caller 4 (Robert):  
+Well, I got four things for you tonight, if I may.
 
 [00:36:24] Art Bell:  
 If you can do it quickly.

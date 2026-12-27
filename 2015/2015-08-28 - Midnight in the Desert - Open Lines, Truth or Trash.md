@@ -160,15 +160,18 @@ And be a juror?
 Yes.
 
 [00:07:38] Art Bell:  
-Okay. Let me see if I can add now to this. Okay. And here we go. Now we should have somebody else on here. Kaal and I think it's. Is it Matthew? Hello.
+Okay. Let me see if I can add now to this. Okay. And here we go. Now we should have somebody else on here. Kaal and I think it's. Is it Matthew?
+
+[00:07:48] Caller 5 (Matthew):  
+Hello?
+
+[00:07:49] Art Bell:  
+Yes, hello.
 
 [00:07:49] Caller 5 (Matthew):  
 Yes.
 
-[00:07:49] Art Bell:  
-Hello.
-
-[00:07:49] Caller 5 (Matthew):  
+[00:07:49] Caller 4 (Kaal):  
 Yes.
 
 [00:07:50] Art Bell:  
@@ -223,7 +226,7 @@ Yes.
 Okay. Are you a good, upstanding citizen, Lewis?
 
 [00:09:10] Caller 7 (Lewis):  
-I am a great, upstanding citizen.
+I am a great, upstanding citizen, Art.
 
 [00:09:12] Art Bell:  
 Okay. Can you stay on for an hour at least?
@@ -232,7 +235,13 @@ Okay. Can you stay on for an hour at least?
 I can stay on for an hour.
 
 [00:09:17] Art Bell:  
-Okay. All right. Excellent. All jurors have to be quiet, by the way. We have Kaal, Matthew. We had to eject Jason, and we have Lewis, so we need one more. Let's make it Brian, maybe. Hello, Brian. No, I guess not. You keep trying here. Let's see. We've got an Adam. Hello, Adam. Are you there? No, I haven't done it yet. Come on, Skype. Do your thing. I'm trying to add to group call here, and it's not letting me. So I've only got three jurors. That's really strange. Now this Skype is going nuts on me. All right, well, it's too bad because I this was okay. Now I'm ah no. You know what? Hello. We've got three jurors. We've got Kaal, I believe Kurt, and Matthew. Is that right?
+Okay. All right. Excellent. All jurors have to be quiet, by the way. We have Kaal, Matthew. We had to eject Jason, and we have Lewis, so we need one more. Let's make it Brian, maybe. Hello, Brian. No, I guess not. You keep trying here. Let's see. We've got an Adam. Hello, Adam. Are you there? No, I haven't done it yet. Come on, Skype. Do your thing. I'm trying to add to group call here, and it's not letting me. So I've only got three jurors. That's really strange. Now this Skype is going nuts on me. All right, well, it's too bad because I this was okay. Now I'm ah no. You know what?
+
+[00:10:16] Caller 4 (Kaal):  
+Hello?
+
+[00:10:17] Art Bell:  
+We've got three jurors. We've got Kaal, I believe Kurt, and Matthew. Is that right?
 
 [00:10:26] Caller 5 (Matthew):  
 I'm here.
