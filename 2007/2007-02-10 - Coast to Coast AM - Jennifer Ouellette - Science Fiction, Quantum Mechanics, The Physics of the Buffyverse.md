@@ -523,10 +523,28 @@ I think so. I've kind of been poking around the physics blogs, trying to find ou
 One has to wonder when we get fully into the quantum computer world, if we are able to, and I guess we're going to, what it's going to mean. If you had a very, very, very powerful quantum computer, there are all kinds of things to wonder about. For example, might it be possible for a quantum computer to retrieve answers and information from, for example, another dimension?
 
 [00:44:08] Jennifer Ouellette:  
-That I couldn't answer. That is intriguing. I don't think that's anywhere near the focus of what they're doing. They're just trying to basically solve very difficult math problems, what's known as NP problems. That's interesting in of itself because, from what I understand, those sorts of problems are used in security, computer security systems. So, if it became suddenly very, very easy to hack those problems, I mean, we might have a whole new issue of computer security ahead of us.
+That I couldn't answer.
+
+[00:44:10] Art Bell:  
+Hmm.
+
+[00:44:11] Jennifer Ouellette:  
+That is intriguing. I don't think that's anywhere near the focus of what they're doing. They're just trying to basically solve very difficult math problems, what's known as NP problems.
+
+[00:44:23] Art Bell:  
+Right.
+
+[00:44:24] Jennifer Ouellette:  
+That's interesting in of itself because, from what I understand, those sorts of problems are used in security, computer security systems. So, if it became suddenly very, very easy to hack those problems, I mean, we might have a whole new issue of computer security ahead of us.
 
 [00:44:38] Art Bell:  
-In other words, what we consider to be unbreakable security right now, right, would just completely break down.
+In other words, what we consider to be unbreakable security right now-
+
+[00:44:42] Jennifer Ouellette:  
+Right.
+
+[00:44:43] Art Bell:  
+Would just completely break down.
 
 [00:44:45] Jennifer Ouellette:  
 I would think so. Yes.

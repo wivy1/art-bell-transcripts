@@ -337,16 +337,22 @@ What is interesting, though, and I actually sat on the International Policy Impe
 He said it was too conservative?
 
 [00:47:09] Charles Ostman:  
-Correct. And so here's what, and I won't get too complex, but here's what the majority of the talks run, and my talk as well. Not so much technology itself, precisely, because that's kind of a known thing. What is unknown are the economic and sort of what I call the social cohesion indices, which could go any number of different ways depending upon which particular set of nodes in an option matrix you want to say are going to be amplified. Well,
+Correct. And so here's what, and I won't get too complex, but here's what the majority of the talks run, and my talk as well. Not so much technology itself, precisely, because that's kind of a known thing. What is unknown are the economic and sort of what I call the social cohesion indices, which could go any number of different ways depending upon which particular set of nodes in an option matrix you want to say are going to be amplified.
 
 [00:47:33] Art Bell:  
-How did a man from the World Bank think that it was going to come down?
+Well, how did a man from the World Bank think that it was going to come down?
 
 [00:47:37] Charles Ostman:  
-Well, he and I agreed on the following things: that first of all, U.S., Japan, much of Europe, etc., are very highly symbiotically attached, you might say, to what's commonly called a JIT or just-in-time technology-based economy. That is, most of our infrastructure, certainly all of our manufacturing, the vast majority of it, are reliant upon highly automated, highly distribution-dependent systems, where you have these large value chains scattered throughout the world. The whole idea is to minimize the amount of material you have in the pipeline at a given point in time, and deliver just those point just those things that are required to manufacture or distribute precisely as needed. For every 1% of JIT capacity you can approach, you get something like 8 or 9% profit margin increase. But you also increase your risk exposure, and risk analysis in of itself is a very complex science. I won't even bother to go into right now.
+Well, he and I agreed on the following things: that first of all, U.S., Japan, much of Europe, etc., are very highly symbiotically attached, you might say, to what's commonly called a JIT or just-in-time technology-based economy. That is, most of our infrastructure, certainly all of our manufacturing, the vast majority of it, are reliant upon highly automated, highly distribution-dependent systems, where you have these large value chains scattered throughout the world. The whole idea is to minimize the amount of material you have in the pipeline at a given point in time, and deliver just those point- just those things that are required to manufacture or distribute precisely as needed. For every 1% of JIT capacity you can approach, you get something like 8 or 9% profit margin increase. But you also increase your risk exposure, and risk analysis in of itself is a very complex science. I won't even bother to go into right now.
 
 [00:48:31] Art Bell:  
-No, please don't. Just give me an overview of what you think will happen. What you agreed on.
+No, please don't.
+
+[00:48:32] Charles Ostman:  
+So, so-
+
+[00:48:32] Art Bell:  
+Just give me an overview of what you think will happen. What you agreed on.
 
 [00:48:34] Charles Ostman:  
 What I think will happen is in some parts of the world, certainly parts of South America and Mexico, without question, a lot of the former Soviet bloc, parts of the Pacific Rim, surprisingly, will have very, very severe failures. That will mean a lot of shutdown of factories, transportation systems, and so on, which means that our value chain systems, which are highly granularized and depend upon those parts of the world for materials or what are called secondary components, will have substantial delays, three, four, or five months out from that. That means that our workers here in this country, our retail chains and so on, will start to have lack of material to keep their workers employed or their businesses operating.

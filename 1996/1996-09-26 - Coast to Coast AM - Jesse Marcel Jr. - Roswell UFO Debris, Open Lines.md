@@ -941,31 +941,37 @@ Yes.
 I have a book written in 1935 that diary of a man who went in with a group and they found somewhere between Brazil and Venezuela pyramids with perhaps survivors they thought might have been the slaves of the people who built the pyramids, surrounded by such high mountains, nobody could ever figure out where they were after, and they found gold objects and they found all sorts of things about the pyramids related to the kind of thing he wrote in his book.
 
 [01:08:32] Art Bell:  
-Well,
+Well, as a matter of fact-
 
 [01:08:33] Caller 4 (Mallory Cross):  
-As Matter of fact, I want to communicate with him.
+And I want to communicate with him.
 
 [01:08:35] Art Bell:  
-All right. Well, he'll be here tomorrow night, so call in. Yeah, but
+All right. Well, he'll be here tomorrow night, so call in.
 
 [01:08:37] Caller 4 (Mallory Cross):  
-I've been calling you for one hour and one half every few seconds to get through, and that's why I called you. That's why I want you at least or somebody to have a way that Hancock can can can contact me because I have another book about the. Okay. Well, you heard about the stones in Ica, Peru, that have engravings on them from the time of the dinosaurs?
+Yeah, but I've been calling you for one hour and one half every few seconds to get through, and that's why I called you. That's why I want you at least or somebody to have a way that Hancock can can can contact me because I have another book about the-
+
+[01:08:54] Art Bell:  
+Okay, well, the-
+
+[01:08:54] Caller 4 (Mallory Cross):  
+You heard about the stones in Ica, Peru, that have engravings on them from the time of the dinosaurs?
 
 [01:08:59] Art Bell:  
-Yes. Yes, I have.
+Yes. Yes, I have. Uh-
 
 [01:09:00] Caller 4 (Mallory Cross):  
-Have.
+Well-
 
 [01:09:00] Art Bell:  
-Rabbit
+Would-
 
 [01:09:00] Caller 4 (Mallory Cross):  
-Book in Spanish.
+Well, I have that book in Spanish.
 
 [01:09:01] Art Bell:  
-Hey, ma'am. Ma'am.
+Okay, ma'am. Ma'am.
 
 [01:09:03] Caller 4 (Mallory Cross):  
 Yeah.

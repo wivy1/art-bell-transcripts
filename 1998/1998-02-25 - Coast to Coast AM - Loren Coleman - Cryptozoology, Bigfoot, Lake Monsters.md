@@ -607,13 +607,13 @@ Do you love Bigfoot? Don't you, Art?
 I certainly do. Is Bigfoot probably a missing link or the link between ape and man, which seems a logical conclusion to jump to?
 
 [00:44:38] Loren Coleman:  
-No, there is no missing link that exists now because we're all evolved from things way back when fossil forms show us that we all have to be end results of these. So there's no missing link that exists now. These animals, the Bigfoot in the West, probably are a cousin, a relative, you know, somebody you would of
+No, there is no missing link that exists now because we're all evolved from things way back when. Fossil forms show us that we all have to be end results of these. So there's no missing link that exists now. These animals, the Bigfoot in the West, probably are a cousin, a relative, you know, somebody you would-
 
 [00:45:03] Art Bell:  
-Ours.
+Of ours.
 
 [00:45:04] Loren Coleman:  
-Yeah, of ours.
+Yeah, of ours. 'Cause-
 
 [00:45:05] Art Bell:  
 Well, that makes him in the way, though. That makes him a missing link. I mean, they-
@@ -634,10 +634,10 @@ Is there any- Loren? Is there any reason why a new species could not suddenly ju
 Well, new species do evolve all the time because of environmental constraints, but sure they do show up all the time. So I'm not disagreeing with that. But the more complex the organism, the higher the primate, the less evolution, the less new species would happen very rapidly.
 
 [00:46:04] Art Bell:  
-What are the odds of another in other words, if evolution is an ongoing process, it's a
+What are the odds of another- In other words, if evolution is an ongoing process-
 
 [00:46:11] Loren Coleman:  
-Dynamic process, right?
+It's a dynamic process, right?
 
 [00:46:12] Art Bell:  
 Dynamic. Then at some point, if not now, then later, another intelligent species of some sort should evolve, shouldn't it?

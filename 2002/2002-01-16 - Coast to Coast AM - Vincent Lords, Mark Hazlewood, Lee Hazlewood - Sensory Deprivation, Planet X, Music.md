@@ -494,25 +494,49 @@ A hypnotist.
 Yeah.
 
 [00:28:42] Art Bell:  
-So you do stage. Yeah. Okay. Hypno-
+So you do stage hyp-
+
+[00:28:43] Vincent Lords:  
+Yeah.
+
+[00:28:44] Art Bell:  
+Okay.
 
 [00:28:44] Vincent Lords:  
-Therapy.
+And hypnotherapy.
 
 [00:28:46] Art Bell:  
 All right. Well, there are plenty of people who will say this was, and I mean, in a way, it was a stunt, right?
 
 [00:28:52] Vincent Lords:  
-The buried alive, absolutely. Yeah. It wasn't a magic trick. It was a publicity stunt to prove the power of the mind and to beat David Blaine's record. He said it couldn't be done. Doctor said no, you'll die. This will happen. You go crazy. Maybe I did go crazy. To be honest, I don't know if I'm alive. Maybe these things are happening because I died during the stunt, and now all these weird things are happening because maybe I'm where I thought I was before. However, in a different level, sort of speak.
+The buried alive, absolutely.
+
+[00:28:54] Art Bell:  
+Yeah.
+
+[00:28:54] Vincent Lords:  
+I mean, it wasn't a magic trick. It was a publicity stunt to prove the power of the mind and to beat David Blaine's record. He said it couldn't be done. Doctor said no, you'll die. This will happen. You go crazy. Maybe I did go crazy. To be honest, I don't know if I'm alive. Maybe these things are happening because I died during the stunt, and now all these weird things are happening because maybe I'm where I thought I was before. However, in a different level, sort of speak.
 
 [00:29:23] Art Bell:  
-Well, if you're dead, your voice is traversing the veil without interruption for the most part.
+Well, if you're dead-
+
+[00:29:23] Vincent Lords:  
+Make sense?
+
+[00:29:24] Art Bell:  
+If you're dead, your voice is traversing the veil without interruption for the most part.
 
 [00:29:28] Vincent Lords:  
 Well,
 
 [00:29:29] Art Bell:  
-I don't think you're dead. No, it seems like you're alive as we understand alive, but it does seem as though something really profound
+I don't think you're dead.
+
+[00:29:30] Vincent Lords:  
+That's good.
+
+[00:29:32] Art Bell:  
+No, it seems like you're alive as we understand alive, but it does seem as though something really profound has-
 
 [00:29:39] Vincent Lords:  
 Something's happened here. Family, friends, see, you know, Vince, you're not the same. You're like a robot. There's just there's something missing, and now all these really weird supernatural things start happening. I have to question either my sanity or the fact that I'm maybe I moved on. I don't know.
@@ -524,16 +548,34 @@ Well, sensory deprivation-that's serious. I suppose could cause your mind to sna
 Absolutely.
 
 [00:30:06] Art Bell:  
-About your own mind, right?
+About your own mind.
 
 [00:30:08] Vincent Lords:  
-I mean, these things never happened to me before, and now all of a sudden, some really strange things start happening. Before I jump to conclusions and say, "Wow, I have the power," I mean, how has this? Am I crazy?
+Right. I mean, these things never happened to me before, and now all of a sudden, some really strange things start happening. Before I jump to conclusions and say, "Wow, I have the power," I mean-
+
+[00:30:20] Art Bell:  
+How has this-
+
+[00:30:20] Vincent Lords:  
+I start to think, am I crazy?
 
 [00:30:22] Art Bell:  
 Yeah, how has this affected your work?
 
 [00:30:26] Vincent Lords:  
-A ton. It's helped me in some aspects because people that are on stage come up and they ask me, you know, when you hypnotized me and you pushed my head back, what was that bright light that flashed and things like that? And I'm like, huh? Or they'll say, "How do you get that light around here?" I'm just questioning certain things that I'm not doing on purpose, I can't see. However, people are coming up and saying, "Whoa, you know." So, it's scared me. It's hurt me in a lot of ways because you know I deal with the mind, and here I am saying I can levitate. You know, I'm trying to help people, assist them, whatever you may call it, overcome mental challenges. Yes, here I am saying that. Right, right. See things and stuff.
+A ton. It's helped me in some aspects because people that are on stage come up and they ask me, you know, when you hypnotized me and you pushed my head back, what was that bright light that flashed and things like that? And I'm like, huh? Or they'll say, "How do you get that light around here?" I'm just questioning certain things that I'm not doing on purpose, I can't see. However, people are coming up and saying, "Whoa, you know." So, it's scared me. It's hurt me in a lot of ways because you know I deal with the mind, and here I am saying I can levitate. You know, I'm trying to help people, assist them, whatever you may call it, overcome mental challenges.
+
+[00:31:08] Art Bell:  
+Do y-
+
+[00:31:08] Vincent Lords:  
+Yet here I am saying that-
+
+[00:31:09] Art Bell:  
+Right, right.
+
+[00:31:09] Vincent Lords:  
+I see things and stuff.
 
 [00:31:11] Art Bell:  
 Do you have a sense of where this is going?
@@ -548,7 +590,13 @@ Well, I just wonder if it's something that will fade or will deepen. I suppose e
 Getting deeper. My dreams are more intense. I feel like I can look through people, look into their souls. When I'm meeting with a client, I can almost see into their future, in a way, to warn them about certain things. And this is, I won't go into 100% detail. However, I have warned some people just out of nowhere, wear your seatbelt. A week later, they come to my show and say, "Oh my gosh, you know, we were in this horrible accident." Things like that. So I mean, I some call this a gift. Oh, beautiful. I say this is a curse.
 
 [00:32:18] Art Bell:  
-Yeah, yeah, I can see how you would feel it would be a curse.
+Yeah.
+
+[00:32:19] Vincent Lords:  
+And-
+
+[00:32:19] Art Bell:  
+Yeah, I can see how you would feel it would be a curse.
 
 [00:32:21] Vincent Lords:  
 To further prove this, I want to make a prediction right now on your program.

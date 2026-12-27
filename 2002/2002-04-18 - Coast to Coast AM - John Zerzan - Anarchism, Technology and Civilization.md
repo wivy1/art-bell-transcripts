@@ -2000,28 +2000,46 @@ Well, I think about them, but I didn't choose, you know, the time and place of m
 Yeah, it is. Yes. So you've sort of got a, you've got to make your deal with the devil, so to speak, right?
 
 [03:22:18] John Zerzan:  
-Well, I guess so. Yeah. Yeah.
+Well, I guess so. Yeah. Yeah, and-
 
 [03:22:21] Art Bell:  
-And doesn't this lead to?
+Doesn't this lead to-
 
 [03:22:22] John Zerzan:  
-That's the right decision.
+Who knows? Maybe it's not the right decision.
 
 [03:22:23] Art Bell:  
-Doesn't this lead to frustration for you, and even ultimately, if you can't handle it, antisocial behavior. Well, what am I talking about? You've already exhibited a lot of antisocial behavior, haven't you?
+Doesn't this lead to frustration for you, and even ultimately, if you can't handle it, antisocial behavior. Well, what am I talking about? You've already exhibited a lot of antisocial behavior, haven't you? It may be the contradiction.
 
-[03:22:41] John Zerzan:  
-It may be the cover.
+[03:22:40] John Zerzan:  
+Well, I don't know if that's exactly the term. It may be so.
 
 [03:22:44] Art Bell:  
-That's exactly the term. It maybe so. Well, from civilization's point of view.
+Well, from civilization's point of view.
 
 [03:22:47] John Zerzan:  
-Yeah, but I'll tell you, I don't feel frustrated or oh, I feel somewhat frustrated when you look at what's going on. But I also feel very hopeful about things. I think people are starting to see. They already feel it, and I think people are starting to really.
+Yeah, but I'll tell you, I don't feel frustrated or- Oh, I feel somewhat frustrated. Who doesn't-
+
+[03:22:53] Art Bell:  
+There you are.
+
+[03:22:53] John Zerzan:  
+When you look at the-
+
+[03:22:54] Art Bell:  
+There you are.
+
+[03:22:55] John Zerzan:  
+What's going on? But I-
+
+[03:22:56] Art Bell:  
+Yeah.
+
+[03:22:56] John Zerzan:  
+But I also feel very hopeful about things. I think people are starting to see. They already feel it, and I think people are starting to really-
 
 [03:23:03] Art Bell:  
-John, hold on. We're at the bottom of the elevator. We've got a break here, and we'll be right back. We will lay heavily into tone the last half hour. I'm Art Bell. Stay right where you are, John.
+John, hold on. We're at the bottom of the hour. We've got a break here, and we'll be right back. And we will lay heavily into phones the last half hour. I'm Art Bell. Stay right where you are, John.
 
 [03:26:56] Art Bell (recording):  
 Military weather control. The Indiana Hum, Planet X, Earth Changes, Underground Cities, Human Experiments by the Grays at New Mexico Military Bases, Lizard People under the Denver Airport, Green Children, Robot Cats. What on earth am I talking about? Of course, it's the one and only After Dark Newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. You can believe that in the April issue of After Dark. Subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505
