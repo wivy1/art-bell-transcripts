@@ -50,7 +50,7 @@ And I'm not going to get radio.
 Been a couple of 3.5-point earthquakes in the Mammoth area.
 
 [00:27:08] Caller 1 (Brenda):  
-Yes, this I heard, and they said some of 4.5 one on Monday. I wonder if you heard anything on that.
+Yes, that's what I heard, and they said something about a 4.5 one on Monday. I was wondering if you heard anything on that.
 
 [00:27:14] Art Bell:  
 Yeah, yeah, absolutely. It just keeps cooking along. One of these days, kaboom.

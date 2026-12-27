@@ -1168,7 +1168,7 @@ All right, let me take you off track for a moment. This is from Aviation Week an
 Yep, I've been trying to get the LunaCorp people interested in our stuff for a couple, three years. And what I find interesting is-is there any dollar value mentioned from Mitsubishi's grant to them in the article?
 
 [01:23:37] Art Bell:  
-Well, let's see. They're trying to raise a total of $81 million toward $200 million $200 million mission. No, I don't know the specific amount of money being donated by.
+Well, let's see. They're trying to raise a total of $81 million toward $200 million - a $200 million mission. No, I don't know the specific amount of money being donated by Mitsubishi.
 
 [01:23:52] Richard C. Hoagland:  
 Okay, no, they are holding that very close to the vest. What's interesting, of course, is that the Japanese have funded their own unmanned missions to the moon a couple three years ago, even before Clementine, the first return to the moon after the U.S. manned missions, the Apollo missions in 1972 in December of Apollo 17, was an unmanned mission that was sent in 1990, I believe, by among others one of the Japanese car companies.

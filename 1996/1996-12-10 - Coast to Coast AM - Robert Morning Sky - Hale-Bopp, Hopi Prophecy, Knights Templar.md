@@ -854,7 +854,16 @@ Exactly, exactly. But again, it's a matter of perspective. I know that there are
 Indeed, the number twenty-three. I can't let you get away tonight without covering the significance of twenty-three.
 
 [01:58:14] Robert Morning Sky:  
-Well, thank you. I really because this this is a piece that we have recently uncovered and that has continued to astound me. Earlier, I began to talk about some of the Roman gods and goddesses who were tied in with times of change. For example, in Rome, they tend to have more holidays that they have, excuse me, festival days that they have contributed to our calendar. In Rome, the god Terminus, who was the god of boundaries, the celebration of the day or the feast of Terminus was on the 23rd of February. They also, the Romans also celebrated the sacred day of Laurentina. Laurentina was an earth goddess, and she was the one that celebrated the old year and the new year, the potential of the new year. So she was a goddess directly tied into change, changeover, a change of eras. Medusa, the crone of spiritual release. Her day was celebrated on the twenty third. Also, I'm sorry, Laurentina. Her festival day was the 23rd of December. And fascinating that the I Ching or the I Ching, depending on the individual, an old method of divining the future in the Orient. The I Ching uses tiles that are, depending on the progression, they tell your future. But we found that the twenty third hexagram, the twenty third tile, literally means to break the line or a time of change. Now we can come up again with numerous instances in which the number twenty three indicates, at least to the ancients, a time of change. Well, I stumbled on this by accident. Allow me to very quickly go through the data on the comet Hale-Bopp. Please. Hale-Bopp was discovered on July 23, 1995. 666 billion miles from Earth.
+Well, thank you. I really because this this is a piece that we have recently uncovered and that has continued to astound me. Earlier, I began to talk about some of the Roman gods and goddesses who were tied in with times of change. For example, in Rome, they tend to have more holidays that they have, excuse me, festival days that they have contributed to our calendar. In Rome, the god Terminus, who was the god of boundaries, the celebration of the day or the feast of Terminus was on the 23rd of February. They also, the Romans also celebrated the sacred day of Laurentina. Laurentina was an earth goddess, and she was the one that celebrated the old year and the new year, the potential of the new year. So she was a goddess directly tied into change, changeover, a change of eras. Medusa, the crone of spiritual release. Her day was celebrated on the twenty third. Also, I'm sorry, Laurentina. Her festival day was the 23rd of December. And fascinating that the I Ching or the I Ching, depending on the individual, an old method of divining the future in the Orient. The I Ching uses tiles that are, depending on the progression, they tell your future. But we found that the twenty third hexagram, the twenty third tile, literally means to break the line or a time of change. Now we can come up again with numerous instances in which the number twenty three indicates, at least to the ancients, a time of change. Well, I stumbled on this by accident. Allow me to very quickly go through the data on the comet Hale-Bopp.
+
+[02:00:06] Art Bell:  
+Please.
+
+[02:00:07] Robert Morning Sky:  
+Hale-Bopp was discovered on July 23, 1995.
+
+[02:00:13] Art Bell:  
+666 billion miles from Earth.
 
 [02:00:16] Robert Morning Sky:  
 Right. On July 23, 1996, the comet Hale-Bopp split into its two separate bodies, the mysterious eyes.
@@ -863,7 +872,19 @@ Right. On July 23, 1996, the comet Hale-Bopp split into its two separate bodies,
 That's right. And we've got that photograph if you want to see it, folks.
 
 [02:00:29] Robert Morning Sky:  
-Exactly. On March the 23rd of 1997, the comet Hale-Bopp will be at its closest point to Earth. It's going to be 1 million, excuse me, 123 million miles from Earth. Now this is data, folks. This is not. No, it is true. It is true. The projected orbital return, originally projected at 3,600 years, the new projected orbital return of the comet Hale-Bopp is 2,364 years. Now, we again said, oh, what's going on here? We I'm sure that all your listeners know that there are 23 chromosomes in the male sperm. 23 chromosomes in the human, excuse me, in the female egg. It takes 23 pairs of chromosomes combining together to create a change in the womb of a woman. This is called birth or an infant. Wow. We have found that the the DNA filaments that every 23 23 angstrom, there is an irregularity. For some reason, there is an irregularity, a defect, a change in the 23 angstrom of the DNA. We then began to look. Could the ancients have been trying to signal us, or were human beings the ancient ones of Earth trying to signal the gods? We found, for example, that the west side of the Great Pyramid is 230 meters in length. The east side, the north side, the south side are all 230 meters in length. Coincidence, I'm sure. The estimate that we have of the number of blocks in the Great Pyramid: 2.3 million blocks in the Great Pyramid. Now, the the we could go on and on. There is a physical cycle, for example, in bio rhythms. There is a rhythm that says that every 23 days you peak physically. Okay, take a look at the sun. We found that there is a cycle in the sun. Every eleven and one half years, the poles flip. The north pole of the sun becomes the south pole.
+Exactly. On March the 23rd of 1997, the comet Hale-Bopp will be at its closest point to Earth. It's going to be 1 million, excuse me, 123 million miles from Earth. Now this is data, folks. This is not -
+
+[02:00:45] Art Bell:  
+No, it is true. It is true.
+
+[02:00:47] Robert Morning Sky:  
+The projected orbital return, originally projected at 3,600 years, the new projected orbital return of the comet Hale-Bopp is 2,364 years. Now, we again said, oh, what's going on here? We I'm sure that all your listeners know that there are 23 chromosomes in the male sperm. 23 chromosomes in the human, excuse me, in the female egg. It takes 23 pairs of chromosomes combining together to create a change in the womb of a woman. This is called birth or an infant.
+
+[02:01:23] Art Bell:  
+Wow.
+
+[02:01:24] Robert Morning Sky:  
+We have found that the the DNA filaments that every 23rd angstrom, there is an irregularity. For some reason, there is an irregularity, a defect, a change in the 23rd angstrom of the DNA. We then began to look. Could the ancients have been trying to signal us, or were human beings the ancient ones of Earth trying to signal the gods? We found, for example, that the west side of the Great Pyramid is 230 meters in length. The east side, the north side, the south side are all 230 meters in length. Coincidence, I'm sure. The estimate that we have of the number of blocks in the Great Pyramid: 2.3 million blocks in the Great Pyramid. Now, the the we could go on and on. There is a physical cycle, for example, in bio rhythms. There is a rhythm that says that every 23 days you peak physically. Okay, take a look at the sun. We found that there is a cycle in the sun. Every eleven and one half years, the poles flip. The north pole of the sun becomes the south pole.
 
 [02:02:42] Art Bell:  
 Well, they begin to detect sunspots with the opposite polarity.

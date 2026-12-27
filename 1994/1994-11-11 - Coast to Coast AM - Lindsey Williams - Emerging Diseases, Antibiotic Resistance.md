@@ -290,16 +290,22 @@ And he said an asymptomatic person can be traveling from China or from India to 
 How quickly does it spread, Lindsey?
 
 [00:23:50] Lindsey Williams:  
-Oh, it's airborne. Now, the old bubonic - let's see, bubonic plague had to be spread by contact. This new type of plague, which is not called - is called pneumonic plague, is airborne, and the New York Times on September 27, nineteen and ninety-eight, says pneumonic plague, which affects the respiratory system, is generally regarded as a public health emergency. And then it goes on down to say the startling one: health officials around the world, including those in the United States, have long been known to lie about confirmed outbreaks of communicable diseases. And that's in that tabloid of New York Times.
+Oh, it's airborne. Now, the old bubonic - let's see, bubonic plague had to be spread by contact. This new type of plague, which is not called - is called pneumonic plague, is airborne, and the New York Times on September the 27th, nineteen and ninety-eight, says pneumonic plague, which affects the respiratory system, is generally regarded as a public health emergency. And then it goes on down to say the startling one: health officials around the world, including those in the United States, have long been known to lie about confirmed outbreaks of communicable diseases. And that's in that tabloid of New York Times.
 
 [00:24:30] Art Bell:  
-I'm sorry, but I believe that, Lindsey. I do believe it. Did you see the Stand movie called The Stand? No, you're not. You're not a television watcher, are you, Lindsey?
+I'm sorry, but I believe that, Lindsey. I do believe it. Did you see The Stand? Movie called The Stand?
+
+[00:24:36] Lindsey Williams:  
+No.
+
+[00:24:37] Art Bell:  
+You're not. You're not a television watcher, are you, Lindsey?
 
 [00:24:40] Lindsey Williams:  
 I guess I stay on the road so much lecturing week after week till I don't get to see.
 
 [00:24:44] Art Bell:  
-All right. Well, Stand, Lindsey, began with the most horrific kind of biological accident you could imagine. You know, it managed to get out. That's how The Stand began, and this plague - they called it the plague - spread quickly around the world and began and just killed about everybody. Now, help me to understand. You say this new plague is not the same as the old plague, and if not, what are the differences?
+All right. Well, The Stand, Lindsey, began with the most horrific kind of biological accident you could imagine. You know, it managed to get out. That's how The Stand began, and this plague - they called it the plague - spread quickly around the world and began and just killed about everybody. Now, help me to understand. You say this new plague is not the same as the old plague, and if not, what are the differences?
 
 [00:25:13] Lindsey Williams:  
 In the New York Times, it says the difference is that this new pneumonic plague - they're calling it - is airborne, which the bubonic plague was not airborne. That means that a person can cough in the cabin of an airplane. The air, 80% of it, is recirculated. I'm a pilot pilot myself, so I know. And every person in that plane, within a flight from India to America, could be contaminated with the new pneumonic plague after it gets into the air system and is airborne.

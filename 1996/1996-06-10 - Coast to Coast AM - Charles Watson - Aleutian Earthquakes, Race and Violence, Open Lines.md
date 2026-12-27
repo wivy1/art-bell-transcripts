@@ -216,13 +216,13 @@ Sure.
 I mean a centimeter surge really isn't a whole lot, but what happened was is there was something like 17 centimeters that surged during a brief two to three week period down near South Fremont someplace. I forget exactly where, but it was oh something like 2,000% over normal, and people got kind of concerned. There, one one report said that a utility line a a water water line was fractured during this surge.
 
 [00:15:47] Art Bell:  
-That, that's nothing. People feel though, because
+That, that's nothing people feel, though, because
 
 [00:15:50] Charles Watson:  
 No, no, it's a real slow, perceptible process. But you talk to geologists, and they'll look at these gauges and monitors, and just like it's happening in almost real time, just jump up and down. But it takes a couple days to actually occur.
 
 [00:16:04] Art Bell:  
-Huh? Would you say that that leads you to believe there might be seismic activity, or just the opposite-that there is movement, so it won't launch?
+Huh? Would you say that that leads you to believe there might be seismic activity, or just the opposite-that there is movement, so it won't lunge?
 
 [00:16:16] Charles Watson:  
 Well, personally, I-I look at that and I-I go, well, that's different than what happened before. It's something's changed. And the top USGS seismologists are saying that the seismic shadow, which was which is kind of a an a strain when a strain shadow was placed from the Loma Prieta earthquake in eighty 1989.
@@ -233,8 +233,17 @@ Yes,
 [00:16:44] Charles Watson:  
 It kind of relieved the strain and along the the Hayward Fault, and and so that it just didn't all the creep stopped all the all the micro earthquakes slowed down, but they're saying now that perhaps that shadow has kind of gone away, and you know we can expect to start seeing increased seismicity in that direction again.
 
-[00:17:06] Charles Watson:  
-Yeah. Yeah. All right. And the Calaveras Fault, which is you know another offshoot of the Hayward, just a little bit to the east, is a another one of equally high importance, it's got just as long a rupture, possible rupture zone, and it's cut through towns like Danville, Pleasanton, San Jose. I mean, some areas which are heavily populated.
+[00:17:06] Art Bell:  
+Mm-hmm.
+
+[00:17:07] Charles Watson:  
+Yeah. Yeah.
+
+[00:17:08] Art Bell:  
+All right.
+
+[00:17:09] Charles Watson:  
+And the Calaveras Fault, which is you know another offshoot of the Hayward, just a little bit to the east, is a another one of equally high importance, it's got just as long a rupture, possible rupture zone, and it cuts through towns like Danville, Pleasanton, San Jose. I mean, some areas which are heavily populated.
 
 [00:17:29] Art Bell:  
 All right, I want to test your craziness quotient here. If you knew, this will be a several part question. If you knew where there was going to be a 6.0 earthquake, and you knew for sure where it was going to be, and you knew where the exact epicenter was going to be, and you were certain of this, would you go stand on the epicenter?
@@ -417,7 +426,13 @@ Well, you know something, Art. It's been really kind of interesting what's happe
 Right.
 
 [00:28:15] Charles Watson:  
-There was nothing going on, but at the same time, microseismicity in North America increased substantially. And this is when we got the 4.7 San Jose earthquake. This is when we got the 5.4, 5.2 Duvall earthquake in Washington. There's been some. There was a 4.0 in Challis, Idaho. A 4.3 three, and the Wyoming Idaho border. Yellowstone started picking up. Oh, and even interesting for all your listeners on the east coast, the we have a map of the Saint Lawrence Seaway, the seismicity in the upper New England, southeastern Canada, and the activity nearly tripled in that area during this time, and it's still active there. So, I mean, they've been getting little quakes over there in Maine and New Hampshire, and the Western Quebec seismic zone has been quiet, but the upper Saint Lawrence has been.
+There was nothing going on, but at the same time, microseismicity in North America increased substantially. And this is when we got the 4.7 San Jose earthquake. This is when we got the 5.4, 5.2 Duvall earthquake in Washington. There's been some. There was a 4.0 in Challis, Idaho. A 4.3 in the Wyoming-Idaho border.
+
+[00:28:41] Art Bell:  
+Hmm.
+
+[00:28:43] Charles Watson:  
+Yellowstone started picking up. Oh, and even interesting for all your listeners on the east coast, the we have a map of the Saint Lawrence Seaway, the seismicity in the upper New England, southeastern Canada, and the activity nearly tripled in that area during this time, and it's still active there. So, I mean, they've been getting little quakes over there in Maine and New Hampshire, and the Western Quebec seismic zone has been quiet, but the upper Saint Lawrence has been.
 
 [00:29:14] Art Bell:  
 Oops! Oops! Oops! Oops! Oops! It looks like we lost Charles. So, what I'm going to do here is take a very quick break, and I'm going to get Charles back online. I don't know how that happened, but it happens every now and then. The phone company just goes. That's it. Line finished. Click. So we'll be right back.
