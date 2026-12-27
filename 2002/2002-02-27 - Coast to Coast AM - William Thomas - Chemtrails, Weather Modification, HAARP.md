@@ -151,13 +151,19 @@ All right. Well, we'll do it again, and you can be doggone sure. I will ask that
 I wonder if that really was the ground basis for the species jumping of that of the AIDS virus.
 
 [00:26:14] Art Bell:  
-Really good point, sir. Thank you very much. Very, very, very good thinking. Could be, could easily be, and would we be told? Probably not. Sure, that's in the realm of possibility, isn't it? Yeah, that's one of the things that concerns me. I am not against medical advances. God knows it'd be great to get a heart that would keep you alive. And my only concern is that it would be a pig's heart, I suppose, or whatever. But are we taking the proper precaution as we jump and experiment, try and figure out how we can do this? And we're getting close. You know, I'm sure we'll do it. I just hope we don't have a major oops in the process of doing it. East of the Rockies, you are on the air. Good morning. Hello.
+Really good point, sir. Thank you very much. Very, very, very good thinking. Could be, could easily be, and would we be told? Probably not. Sure, that's in the realm of possibility, isn't it? Yeah, that's one of the things that concerns me. I am not against medical advances. God knows it'd be great to get a heart that would keep you alive. And my only concern is that it would be a pig's heart, I suppose, or whatever. But are we taking the proper precaution as we jump and experiment, try and figure out how we can do this? And we're getting close. You know, I'm sure we'll do it. I just hope we don't have a major oops in the process of doing it. East of the Rockies, you are on the air. Good morning. Hello? Hello?
 
 [00:27:00] Caller 2 (Richard):  
-Yes, good morning. Hi, Art.
+Morning.
+
+[00:27:01] Art Bell:  
+Yes, good morning.
+
+[00:27:02] Caller 2 (Richard):  
+Hi, Art.
 
 [00:27:02] Art Bell:  
-Hi,
+Hi.
 
 [00:27:03] Caller 2 (Richard):  
 Richard from London, Ontario, CJBK.
@@ -1413,7 +1419,7 @@ In a corridor, really weird little corridor. Buffalo got really slammed.
 Really.
 
 [01:23:00] Art Bell:  
-9 feet of snow, and there was this very fine, weird snow falling. This man looked up, his eye began to burn terribly, just burn like crazy. He got a sample of this stuff, William, and took it in and got it analyzed after he'd been to his optometrist or whatever, and it came back as having a great deal of. Are you ready? Carbon black.
+9 feet of snow, and there was this very fine, weird snow falling. This man looked up, his eye began to burn terribly, just burn like crazy. He got a sample of this stuff, William, and took it in and got it analyzed after he'd been to his optometrist or whatever, and it came back as having a great deal of - are you ready? - carbon black in it.
 
 [01:23:27] William Thomas:  
 Oh boy. Whoa.

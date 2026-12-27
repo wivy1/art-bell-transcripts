@@ -341,7 +341,13 @@ And we never caught anything on the camera except the kinds of weird stuff that 
 Well, that's the reason why you reach out toward the paranormal to try and explain this, because you're left almost with nothing else when you look at motive, except perhaps the ritual aspect that you point to.
 
 [00:37:09] Colm Kelleher:  
-Yeah, there's the ritual aspect, and then there's the there's a small number of mutilated animals who have obvious puncture marks in their jugular. You know, there's the law enforcement officers up in Montana who had worked a lot of the Great Falls, Montana cases were telling us small numbers of animals with these really obvious punctures in the jugular veins of the animal. At the same time, we had reported on a case from Montana where the animal was rolled over during an examination of a mutilated animal in Montana, and underneath the animal there was a six-inch hypodermic needle. You know that was a an obvious piece of hardware. There was nothing paranormal about that needle.
+Yeah, there's the ritual aspect, and then there's a small number of mutilated animals who have obvious puncture marks in their jugular.
+
+[00:37:22] Art Bell:  
+Mm-hmm.
+
+[00:37:23] Colm Kelleher:  
+You know, there's the law enforcement officers up in Montana who had worked a lot of the Great Falls, Montana cases were telling us small numbers of animals with these really obvious punctures in the jugular veins of the animal. At the same time, we had reported on a case from Montana where the animal was rolled over during an examination of a mutilated animal in Montana, and underneath the animal there was a six-inch hypodermic needle. You know that was a an obvious piece of hardware. There was nothing paranormal about that needle.
 
 [00:38:04] Art Bell:  
 Ah, indeed not. I take it that nobody got any residue or tested the needle.

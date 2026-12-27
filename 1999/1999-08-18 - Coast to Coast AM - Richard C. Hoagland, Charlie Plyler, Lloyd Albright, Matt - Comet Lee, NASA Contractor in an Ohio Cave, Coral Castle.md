@@ -277,13 +277,25 @@ And you saw that huge tidal wave.
 Oh yes.
 
 [00:26:35] Richard C. Hoagland:  
-A couple years ago, when I published the piece on the bizarreness around the holes in the middle of New York that appeared in Fifth Avenue, a couple days afterwards, the Los Alamos Laboratory, just up the street from me here, published a major study showing what would happen if a medium-sized rock were to fall in the Atlantic Ocean, and it would be devastating because even a small chunk, something the size of a you know a hundred feet or so, if it fell in the Atlantic Ocean, would create a tidal wave, a tsunami, that when it crested on the continental shelf, as it raced ashore at between 600 and 1,000 miles per hour, would build a wave between 200 and 1,000 feet high, and would rush inland only to be stopped by two mountains. So this guy is smart. He figures he's got to get beyond the mountains, and he goes to Ohio. Now the real puzzle here, from Michael talking to the sheriff, is how did he find this cave? You know, it says in the story that he found it on the internet. Well, wrong, because this cave is unknown, even the sheriff of the county who had grown up there, lived there,
+A couple years ago, when I published the piece on the bizarreness around the holes in the middle of New York that appeared in Fifth Avenue, a couple days afterwards, the Los Alamos Laboratory, just up the street from me here, published a major study showing what would happen if a medium-sized rock were to fall in the Atlantic Ocean, and it would be devastating because even a small chunk, something the size of a you know a hundred feet or so, if it fell in the Atlantic Ocean, would create a tidal wave, a tsunami, that when it crested on the continental shelf, as it raced ashore at between 600 and 1,000 miles per hour, would build a wave between 200 and 1,000 feet high, and would rush inland only to be stopped by two mountains. So this guy is smart. He figures he's got to get beyond the mountains, and he goes to Ohio. Now the real puzzle here, from Michael talking to the sheriff, is how did he find this cave? You know, it says in the story that he found it on the internet.
+
+[00:27:42] Art Bell:  
+Mm-hmm.
+
+[00:27:43] Richard C. Hoagland:  
+Well, wrong, because this cave is unknown, even the sheriff of the county who had grown up there, lived there,
 
 [00:27:50] Art Bell:  
 Didn't know about it. Didn't know about it.
 
 [00:27:51] Richard C. Hoagland:  
-Had been sheriff for 23 years. He said to Michael, "I don't know how he found the damn cave." The only reason that they got him was because, and I use that term loosely, he parked his Saturn down at the bottom of the hill, and was up in a ravine where this cave is, and the car was visible there with Florida license plates. And this area of the country is a little provincial, and people kind of look out for strangers and people who don't belong. And I guess a sparkling new Saturn with Florida tags kind of caught somebody's attention, and they called. They called the cops.
+Had been sheriff for 23 years. He said to Michael, "I don't know how he found the damn cave."
+
+[00:27:56] Art Bell:  
+Yeah.
+
+[00:27:56] Richard C. Hoagland:  
+The only reason that they got him was because, and I use that term loosely, he parked his Saturn down at the bottom of the hill, and was up in a ravine where this cave is, and the car was visible there with Florida license plates. And this area of the country is a little provincial, and people kind of look out for strangers and people who don't belong. And I guess a sparkling new Saturn with Florida tags kind of caught somebody's attention, and they called. They called the cops.
 
 [00:28:25] Art Bell:  
 Right.
