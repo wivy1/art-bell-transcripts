@@ -746,16 +746,16 @@ I do.
 And they were in his inner circle, who really, basically, had really helped him out at various times in his life, and there is a certain camaraderie within these units, within because these guys go through a lot. You know, one can have enough compassion for all concerned, and I think that you know they appealed to his loyalty and friendship with them to at least delay. And I'll tell you the most extraordinary thing that he wrote, and we have this note that he wrote, was that they told him that they needed a little more time to reorganize things, that everything was in freefall, and that in because of all these people we were briefing and all this stuff that was going on, that they were wanting to try to have a little more time to better organize and reorganize their operation and get some of this stuff fixed. So they basically appealed to him to delay coming forward with this information publicly, but not only publicly. In this setting, it was a closed briefing with members of Congress. Even in that setting, they did not want it brought forward. So I think it's very interesting that there are changes going on. I think behind the scenes, I think that there is momentum in the direction of disclosure. What I worry about, and what keeps me up late at night sometimes worrying about, is that that disclosure could have a spin put on it that would be decidedly xenophobic and militaristic, because that would be very self-serving to the very military and industrial sectors that are now on life support with all the budget cuts. So I think that we have to be very careful not to jingoistically stampede into sort of, gee, the sky is falling and there's alien invasion. Much as Hollywood and the media and I think the military would like for us to have that kind of very predictable human reaction, I think we have to be very careful to guard against that. And I think that was the big message that this guy was going to bring to this meeting was a warning against that kind of reactivity.
 
 [01:19:12] Art Bell:  
-Doctor, anybody who would get in the way of something that would keep the military-industrial complex going would be, in my opinion, physical danger.
+Doctor, anybody who would get in the way of something that would keep the military-industrial complex going would be in, in my opinion, physical danger.
 
 [01:19:21] Stephen Bassett:  
-Can I put a punctuation on this arc?
+Can I put a punctuation on this, Art?
 
 [01:19:23] Art Bell:  
-Punctuate quickly. We're here. I know you didn't get to ask your question, Stephen. I'll tell you what. We're it's
+Punctuate quickly. We're here. I know you didn't get to ask your question, Stephen. I'll tell you what. We're at the-
 
 [01:19:29] Stephen Bassett:  
-It's a long punctuation. So let's wait after the break.
+Yeah, it's a long punctuation, so let's wait till after the break.
 
 [01:19:32] Art Bell:  
 All right, done. The break is coming now. My guest is CSETI's Doctor Steven Greer. Now that was quite some story. I'm Art Bell, and this is Coast to Coast AM.
@@ -818,19 +818,19 @@ It was a contract vessel to retrieve the Titan II missiles that were fired downs
 And he retrieved something entirely unexpected.
 
 [01:30:22] Steven M. Greer:  
-Yeah. And there's a lot of details with it, a lot of very important information with this, and it's of course many years more recent than Roswell. But my point is, is that these people really want to come forward, but they want to come forward in a way that's effective. What we don't want to do is have it be another cheesy UFO genre documentary that airs on a minor tabloid sort of setting.
+Yeah. And there's a lot of details with it, a lot of very important information with this, and it's of course many years more recent than Roswell. But my point is, is that these people really want to come forward, but they want to come forward in a way that's effective. What we don't want to do is have it be another cheesy UFO genre documentary that airs on a minor tabloid sort of setting,
 
 [01:30:45] Art Bell:  
 I'm with you.
 
 [01:30:45] Steven M. Greer:  
-Where these? Okay, I mean, and I don't mean to sound, you know, difficult.
+where these- Okay, I mean, and I don't mean to sound, you know, difficult.
 
 [01:30:49] Art Bell:  
 I understand.
 
 [01:30:50] Steven M. Greer:  
-But one has to have certain, you know, I've we've had. I'm not going to name who, but we've had four deaths in my team dealing with this.
+But one has to have certain, you know, I've- we've had- I'm not going to name who, but we've had four deaths in my team dealing with this.
 
 [01:31:00] Art Bell:  
 I know.

@@ -190,11 +190,11 @@ Anyway, the bottom line here is you don't think it was some crazy individual or 
 [00:33:16] Leonard Horowitz:  
 You know, I was pleased on December the 11th. I got in touch with William Broad for the New York Times.
 
-[00:33:22] Art Bell:  
+[00:33:22] Unknown Speaker 1 (recording):  
 First-time callers, area code 775-727-1222.
 
 [00:33:29] Leonard Horowitz:  
-Now he's the anthrax mailing investigator for the New York Times. He said, "Len," he says, "Yeah, it seems all roads seem to lead to Battelle." Two days later, in his article that followed my pleading with him, he came out with the truth, and that truth is this: that strain of hyperweaponized silica cut electromagnetized hyperconcentrated anthrax was produced under the Central Intelligence Agency's Project Clear Vision quote Clear Vision and that Dugway Proving Grounds was administered by Battelle supplied by Battelle and that's precisely the only two places in the world that that extraordinarily unique type of anthrax was found.
+Now he's the anthrax mailings investigator for the New York Times. He said, "Len," he says, "Yeah, it seems all roads seem to lead to Battelle." Two days later, in his article that followed my pleading with him, he came out with the truth, and that truth is this: that strain of hyperweaponized silica cut electromagnetized hyperconcentrated anthrax was produced under the Central Intelligence Agency's Project Clear Vision quote Clear Vision and that Dugway Proving Grounds was administered by Battelle supplied by Battelle and that's precisely the only two places in the world that that extraordinarily unique type of anthrax was found.
 
 [00:34:12] Art Bell:  
 Even assuming everything you said to be fact, Doctor, you still haven't made the case or are able to prove the case that this was intentionally by those who did the research set loose as part of a larger conspiracy that has yet to be locked down, certainly, or we'd be putting people in jail, right?
@@ -310,14 +310,23 @@ No, that's not true, Doctor. I can't imagine those people. That's why we have po
 [00:46:31] Leonard Horowitz:  
 Okay, now let me give you some additional fuel for consideration. This comes from John Loftus. It is part of the release that we have on the `healingcelebrations.com` website on the smallpox and anthrax story that where predates this whole agenda predated 9/11 by years. That's the smallpox, anthrax vaccines, all and West Nile, as we detail in the book Death in the Air. All is an agenda that's been evolving for years. Now this is from John Loftus. He's an attorney. He's a former U.S. Department of Justice Nazi crime war crimes prosecutor for the United States government. He's also the president of the Florida Holocaust Museum. Here is his quote regarding the Bush family. Quote-
 
-[00:47:23] Art Bell:  
+[00:47:23] Unknown Speaker 1 (recording):  
 775-727-1295.
 
 [00:47:26] Leonard Horowitz:  
-Germany-
+Germany and-
 
-[00:47:27] Art Bell:  
-And west of the Rockies, call toll-free 1-800-618-8255. Not to mention specific names. Now you and I, oh okay, you and I talked about this before the show, and there are ways to say things without saying them, and I don't want you to mention specific corporation names, that sort of thing.
+[00:47:27] Unknown Speaker 1 (recording):  
+West of the Rockies, call toll-free 1-800-618-8255.
+
+[00:47:33] Art Bell:  
+Not to mention specific names. Now you and I-
+
+[00:47:36] Leonard Horowitz:  
+Oh, okay.
+
+[00:47:37] Art Bell:  
+You and I talked about this before the show, and there are ways to say things without saying them, and I don't want you to mention specific corporation names, that sort of thing.
 
 [00:47:48] Leonard Horowitz:  
 Well, I don't believe these banks are still today. This is back in World War II days.
@@ -634,14 +643,26 @@ Yes,
 [01:16:45] Leonard Horowitz:  
 I was a U.S. autism ambassador. I sat with six other, five other ambassadors and one other individual selected by Christopher Shays, and we cross-examined CDC and NIH and FDA officials who were lying through their teeth. Art, I hold in my possession a classified Centers for Disease Control Commission report that states that the mercury alone in the childhood vaccinations would accumulate far beyond the Environmental Protection Agency's toxicity limit and cause neurological and behavioral disorders in our nation's youth, and they classified that. They never released it, and the congressman did not want to talk about it. When I wanted to talk about it,
 
-[01:17:29] Art Bell:  
+[01:17:29] Unknown Speaker 1 (recording):  
 East of the Rockies, call toll-free 1-800-825-5033.
 
 [01:17:36] Leonard Horowitz:  
-He said, "Dr. Horowitz, this is no time and place to have this discussion."
+He said, "Dr. Horowitz,"
 
-[01:17:40] Art Bell:  
-Again, Doctor, that is an allegation that's unsubstantiated behind beyond. No, no, with reference to the allegation you made, I eliminated that. I want you to know because I, you said "must be." You didn't document "was," and so we've got to be very careful here.
+[01:17:37] Art Bell:  
+Yeah.
+
+[01:17:37] Leonard Horowitz:  
+"This is no time and place to have this discussion."
+
+[01:17:39] Art Bell:  
+All right. Again, Doctor, that is an allegation that's unsubstantiated-
+
+[01:17:46] Leonard Horowitz:  
+No, it's on the Congressional Record.
+
+[01:17:46] Art Bell:  
+Beyond, beyond. No, no, with reference to the allegation you made, I eliminated that. I want you to know because I, you said "must be." You didn't document "was," and so we've got to be very careful here.
 
 [01:17:59] Leonard Horowitz:  
 What is that, Art?
@@ -772,7 +793,7 @@ All right, you know I want to go back for a second. I mean, the FBI coming to yo
 [01:29:25] Leonard Horowitz:  
 Well, first of all, yes, indeed, I walked into the office, and so basically, and I kept hounding them. You know what? I even went to the extent that I hired a computer whiz to send a little what they call a spider into the FBI's government offices, collecting the email addresses of FBI agents, and I sent every single one of them, about 1,500 to 1,800 of them, a 25-page documented report citing the Battelle Memorial Institute.
 
-[01:29:54] Art Bell:  
+[01:29:54] Unknown Speaker 1 (recording):  
 First-time callers, area code 775-727-1222.
 
 [01:29:59] Leonard Horowitz:  
@@ -821,16 +842,28 @@ All right, but in actually coming to you as a suspect in the mailings, I mean, i
 No, they didn't go there.
 
 [01:32:00] Art Bell:  
-They did? Well, then
+They did- Well, then-
 
 [01:32:01] Leonard Horowitz:  
-They didn't go there.
+No, they didn't go there.
 
 [01:32:01] Art Bell:  
 Then what do you mean?
 
-[01:32:03] Leonard Horowitz:  
-Here's where they went. Here's where they held me as potential suspect because I have routinely gone out and spoken before audiences across this great nation. I have had people in my seminars who are less than trustworthy. Some of whom have, like people in your audience, are gotten arrested, and some of those people were held as suspects. Particularly since the FBI wanted to pin the anthrax mailings on the fundamentalist Christian right-wing patriots, I've had many of those people in my audiences, and so there was one fellow who was arrested who said that, "Well, Doctor Horowitz provides a lot of information that you guys need to attend to." And so then they came to me and said, "Did you speak in such and such? Did you know this person such and such?" And that's where they wanted to pin me.
+[01:32:02] Leonard Horowitz:  
+They actually- Here's where they went. Here's where they held me as-
+
+[01:32:07] Art Bell:  
+Okay.
+
+[01:32:07] Leonard Horowitz:  
+potential suspect.
+
+[01:32:08] Art Bell:  
+Okay.
+
+[01:32:08] Leonard Horowitz:  
+Because I have routinely gone out and spoken before audiences across this great nation. I have had people in my seminars who are less than trustworthy, some of whom have, like people in your audience, Art, gotten arrested, and some of those people were held as suspects. Particularly since the FBI wanted to pin the anthrax mailings on the fundamentalist Christian right-wing patriots, I've had many of those people in my audiences, and so there was one fellow who was arrested who said that, "Well, Doctor Horowitz provides a lot of information that you guys need to attend to." And so then they came to me and said, "Did you speak in such and such? Did you know this person such and such?" And that's where they wanted to pin me.
 
 [01:32:54] Art Bell:  
 Well, as a matter of curiosity, Doctor, usually FBI policy, at least since Hoover, has followed the general political dictates, beliefs of the administration in office at the time. Now, why would the Bush administration wish to pin this on right wing Christian patriots? I mean, that doesn't jive.
