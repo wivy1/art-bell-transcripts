@@ -204,7 +204,13 @@ Correct.
 So the providers have been given near immunity, then?
 
 [00:35:32] Gerard Fox:  
-Correct. You know the idea being that this is, if you read the cases, what the courts have said is that the internet, in many ways, is a great champion of free speech because with television or commercial radio or newspaper, not anybody and everybody can actually have access to those mediums of communication. So the idea, the positive attribute of the internet, is that John Doe sitting maybe an outdated computer, but a computer nonetheless, can communicate with millions of people from the safety and privacy of his own home. And his communication requires minimal investment, minimal time. And once it's written, once he writes whatever he wants to write, or she does, that message is disseminated to a mass audience, literally with the touch of a button, and potentially throughout the world. And for many people, in fact, maybe possibly everyone, this wraps itself around free speech because now we have the average person being able to weigh in and make a statement. And I think that is a positive aspect of the internet.
+Correct. You know the idea being that this is, if you read the cases, what the courts have said is that the internet, in many ways, is a great champion of free speech because with television or commercial radio or newspaper, not anybody and everybody can actually have access to those mediums of communication.
+
+[00:35:54] Art Bell:  
+Mm-hmm.
+
+[00:35:55] Gerard Fox:  
+So the idea, the positive attribute of the internet, is that John Doe sitting at home behind maybe an outdated computer, but a computer nonetheless, can communicate with millions of people from the safety and privacy of his own home. And his communication requires minimal investment, minimal time. And once it's written, once he writes whatever he wants to write, or she does, that message is disseminated to a mass audience, literally with the touch of a button, and potentially throughout the world. And for many people, in fact, maybe possibly everyone, this wraps itself around free speech because now we have the average person being able to weigh in and make a statement. And I think that is a positive aspect of the internet.
 
 [00:36:41] Art Bell:  
 Oh yes.

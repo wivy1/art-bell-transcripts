@@ -1315,6 +1315,9 @@ That's true. They definitely might be just because of the nature of their busine
 [01:21:48] Art Bell:  
 It's not something that you would want your past and potential customers to be aware of, is it?
 
+[01:21:56] Barbara McBeath:  
+No.
+
 [01:21:56] Brendan Cook:  
 That's definitely correct, and that's why we won't use this man's name.
 

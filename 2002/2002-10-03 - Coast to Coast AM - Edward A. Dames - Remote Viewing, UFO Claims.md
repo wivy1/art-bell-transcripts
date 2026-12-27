@@ -2203,10 +2203,28 @@ We come up with the same thing every time: devil's claw, the extract of the seed
 Yes,
 
 [02:41:24] Edward A. Dames:  
-The matrix is the font, the place from which all form arises. That's a good. That's a good definition. We get the same thing each time. Devil's claw seed pod and the extract's cheap. It's like you know 14 bucks or something else like that, and it's very effective for rheumatoid arthritis, ovarian, let's say ovarian tumors, fennel, and dandelion mixture. Very effective because it mediates a woman's estrogen levels, which really helps shrink the non-surgically shrink the tumor. Yes, yes. We do a lot of health stuff.
+The matrix is the font, the place from which all form arises. That's a good. That's a good definition. We get the same thing each time. Devil's claw seed pod and the extract's cheap. It's like you know 14 bucks or something else like that, and it's very effective for rheumatoid arthritis, ovarian, let's say ovarian tumors, fennel, and dandelion mixture. Very effective because it mediates a woman's estrogen levels, which really helps shrink the non-surgically shrink the tumor.
+
+[02:41:58] Art Bell:  
+Yes, yes.
+
+[02:41:59] Edward A. Dames:  
+We do a lot of health stuff in the workshops.
 
 [02:42:00] Art Bell:  
-I know you do. All right, I've got another fun project, fun project. Okay, you don't mind. I would like you to take a look at the concept of Planet X. Had a number of guests on my program. There is lore. There is a, there are people who believe firmly that there is a planet out beyond the planets we see presently. That every number of years, 3,600 years or whatever, will take a swing by our vicinity. Sometimes closer, sometimes farther away from Earth. But when she comes round the bend, Ed, it does like a big old reset here on the planet, and there's even been some intriguing mainstream news stories about an object spotted out there.
+I know you do. All right, I've got another fun project, fun project. Okay?
+
+[02:42:07] Edward A. Dames:  
+Mm-hmm.
+
+[02:42:08] Art Bell:  
+You don't mind?
+
+[02:42:08] Edward A. Dames:  
+Mm-mm.
+
+[02:42:09] Art Bell:  
+I would like you to take a look at the concept of Planet X. Had a number of guests on my program. There is lore. There is a, there are people who believe firmly that there is a planet out beyond the planets we see presently. That every number of years, 3,600 years or whatever, will take a swing by our vicinity. Sometimes closer, sometimes farther away from Earth. But when she comes round the bend, Ed, it does like a big old reset here on the planet, and there's even been some intriguing mainstream news stories about an object spotted out there.
 
 [02:42:53] Edward A. Dames:  
 2001 KX76.
