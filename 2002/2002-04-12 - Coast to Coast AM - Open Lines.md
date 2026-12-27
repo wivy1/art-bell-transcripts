@@ -1829,7 +1829,7 @@ All right. So what happened was we had to patrol a water reservoir, and why we h
 Okay,
 
 [01:27:57] Caller 15 (Jim):  
-Okay, going up around this. I'm on the far end of it, furthest away from the gate, naturally. Naturally, naturally, Murphy's Law, and I am going up through there, and I have my lights up in high beam, and I have my side spot light on, and I'm going up through there, and all of a sudden I see this quite unusual glow coming back at me. It should have been yellow, but it wasn't. It was red, pretty beautiful red, but it nevertheless red.
+Okay, going up around this. I'm on the far end of it, furthest away from the gate, naturally. Naturally, naturally, Murphy's Law, and I am going up through there, and I have my lights up in high beam, and I have my side spotlight on, and I'm going up through there, and all of a sudden I see this quite unusual glow coming back at me. It should have been yellow, but it wasn't. It was red, pretty beautiful red, but it nevertheless red.
 
 [01:28:32] Art Bell:  
 Well, what should have been yellow?

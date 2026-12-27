@@ -35,7 +35,7 @@ Alright, so the target was assigned random numbers and I think that was four set
 We standardized the procedure and it's two sets of four-digit numbers. It's a set of two, four digit numbers picked at random.
 
 [01:05:25] Art Bell:  
-Oh, I see, alright. In this case, they were picked by the camera man, is that so?
+Oh, I see, alright. In this case, they were picked by the cameraman, is that so?
 
 [01:05:38] Edward A. Dames:  
 That's correct.
@@ -53,7 +53,7 @@ You knew what the target was?
 I did.
 
 [01:06:32] Art Bell:  
-Yes, and the camera man and the reporter knew what the target was.
+Yes, and the cameraman and the reporter knew what the target was.
 
 [01:06:41] Edward A. Dames:  
 That's correct. They knew what the problem was.
@@ -1112,7 +1112,7 @@ It's been horrible.
 We're the last domino, Art.
 
 [03:50:03] Art Bell:  
-Well, ya, an awful lot of economists, main stream economists, are now beginning to ring the alarm bells about a full collapse, or recession worldwide, from what's going on in Asia. You're now hearing that talk on the Financial channels on TV so it could be. I know you've been predicting it a long time.
+Well, ya, an awful lot of economists, mainstream economists, are now beginning to ring the alarm bells about a full collapse, or recession worldwide, from what's going on in Asia. You're now hearing that talk on the Financial channels on TV so it could be. I know you've been predicting it a long time.
 
 [03:50:37] Caller 7 (Scott):  
 My name is Scott and I'm calling from Georgia. I noticed on CNN, I believe it was last Sunday, the two asteroids or comets that struck the Sun. I was just wondering why you didn't mention anything about that at the beginning of your broadcast when you were talking about all the Solar events.

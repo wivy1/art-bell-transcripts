@@ -702,7 +702,7 @@ So rather than worrying about storing food up and having a big cache of food, as
 Yes, as communities and as governments, responsible governments. Yes, that's what I'm suggesting. But that's based upon a technology that taxpayers paid for, which is still very, very unknown, and in some circles construed construed to be the occult. So this is a hard sell on my part. It's much easier for us to find Unabombers and things like that and convince people that it's real than it is to try to sell doom and gloom.
 
 [01:19:08] Art Bell:  
-Well, I would think the people that know your track record, the people that you worked with, listening to this, their eyes must be getting wide and their heart beat must be quickening.
+Well, I would think the people that know your track record, the people that you worked with, listening to this, their eyes must be getting wide and their heartbeat must be quickening.
 
 [01:19:21] Edward A. Dames:  
 That was an old boy network consisting of captains of industry that did contract the military-industrial complex. Yes, many government officials are or there are too many congressmen, and so there is there is some there is an audience for that kind of thing. Yes.

@@ -323,7 +323,7 @@ Absolutely incredible.
 More recently, Hubble reacquired this very mysterious gamma ray burst. It found the optical counterpart. That data were taken and shared and given out to the worldwide astronomy community.
 
 [00:38:30] Art Bell:  
-Yes, sir. Are you referring to the what what some are calling an anti matter cloud?
+Yes, sir. Are you referring to the what what some are calling an antimatter cloud?
 
 [00:38:35] Ray Villard:  
 No, that's a different thing. Now this was a burst. We think from very far away, very powerful explosion of energy, gamma rays. But Hubble found the optical fireball from that explosion. But again, that was considered so important that was given to the community and shared with the public immediately. The astronomers we work with, the problem is, you know, they get their data, and that, you know, it takes it takes time. They have to sit down with it. They have to figure out what they have. They have to work on the pictures. I guess one could somehow put all the raw data into public domain. I'm not sure what how that would serve the public. There would be no interpretation. There would be no data processing. It's all very raw stuff. These observations need time to gel. And again, historically, if we have something that is truly remarkable, there's a lot of pressure to want to get that out to the public.

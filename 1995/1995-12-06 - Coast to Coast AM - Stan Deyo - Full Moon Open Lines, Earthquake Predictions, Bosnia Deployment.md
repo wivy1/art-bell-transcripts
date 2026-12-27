@@ -2204,7 +2204,7 @@ Well, Supreme Commander Compton, I think, still plans to go down. I don't know h
 Oh, okay. Well, I haven't heard no more. And the thing about the quickening, pretty amazing. I think a lot of people have a lot of feeling about, you know, what's going to happen and stuff.
 
 [02:22:03] Art Bell:  
-Well, I think that's because we are instinctual. We're animals, Steve. Some of us more than others, and we feel things. Thank you. Just like a dog or a cat, and they're domesticated. Probably have fewer instincts than animals live outside. We're animals. We're biological, electro magnetic beings, and we're made up mostly of water. And so if we pay attention, there are signals all around us. All we have to do is listen. Wildcard line, you're on the air.
+Well, I think that's because we are instinctual. We're animals, Steve. Some of us more than others, and we feel things. Thank you. Just like a dog or a cat, and they're domesticated. Probably have fewer instincts than animals live outside. We're animals. We're biological, electromagnetic beings, and we're made up mostly of water. And so if we pay attention, there are signals all around us. All we have to do is listen. Wildcard line, you're on the air.
 
 [02:22:39] Caller 32:  
 Hello, Art. This is 790

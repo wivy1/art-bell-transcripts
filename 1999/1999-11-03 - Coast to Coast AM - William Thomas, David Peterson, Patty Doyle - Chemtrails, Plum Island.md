@@ -324,7 +324,7 @@ Airspace was cleared for us. In other words, they simply moved other aircraft aw
 I believe so. I take it to mean that, and possibly Will could address that better than I.
 
 [00:37:05] William Thomas:  
-Art, I think this clears up one of the biggest conundrums we've had with this story. Why hasn't air traffic control announced these air planes, and why are they insisting there have been no flight plans? And how in the world have there been avoidance of collisions between these spray planes and commercial planes? And here is the answer, very clearly: airspace was cleared for us. This would indicate also complicity, at least at the top of the air traffic control chain.
+Art, I think this clears up one of the biggest conundrums we've had with this story. Why hasn't air traffic control announced these airplanes, and why are they insisting there have been no flight plans? And how in the world have there been avoidance of collisions between these spray planes and commercial planes? And here is the answer, very clearly: airspace was cleared for us. This would indicate also complicity, at least at the top of the air traffic control chain.
 
 [00:37:40] Art Bell:  
 Yeah, there would have to be, wouldn't there?

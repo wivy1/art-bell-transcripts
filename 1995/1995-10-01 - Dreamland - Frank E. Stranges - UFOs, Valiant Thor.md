@@ -482,7 +482,7 @@ George Burns.
 Yes.
 
 [00:37:59] Art Bell:  
-Uh, George Burns, when God came to see George Burns, I think initially in a super market, I can't recall, um, after the shock wore off, first question was why me?
+Uh, George Burns, when God came to see George Burns, I think initially in a supermarket, I can't recall, um, after the shock wore off, first question was why me?
 
 [00:38:21] Frank E. Stranges:  
 Yes.

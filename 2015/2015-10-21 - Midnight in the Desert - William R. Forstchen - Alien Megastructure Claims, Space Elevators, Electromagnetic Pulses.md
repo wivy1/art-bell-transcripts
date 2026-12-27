@@ -1061,7 +1061,7 @@ So you believe that the first 24 hours after an EMP event would be a cascading o
 Yes, absolutely.
 
 [01:34:37] Art Bell:  
-And you talk about casualty rates, and this is just now an EMP event. This is not thermo global thermo nuclear warfare. This is just the event you're talking about now. You would expect casualty rates of 90%. Is that right?
+And you talk about casualty rates, and this is just now an EMP event. This is not thermo global thermonuclear warfare. This is just the event you're talking about now. You would expect casualty rates of 90%. Is that right?
 
 [01:34:56] William R. Forstchen:  
 Yes, I base that on the congressional report of 2004 that anybody can pull up. Just do a search, congressional report EMP 2004, and the projection by that committee was a fatality rate in the United States that could approach 90% within a year after the event.

@@ -1208,7 +1208,7 @@ No, this-
 That might could account for it. A referee is getting hit by rods.
 
 [01:20:24] Jose Escamilla:  
-Broadcast camera, you know, broadcast camera, and the thing appears to hit the referee. He reacts, man, and it looks like a something just exploded and water hit the ground. But it was definitely a rod, and it might have been the first rod human collision. And the camera man that shot it, you know, the network does not want to give me the footage yet.
+Broadcast camera, you know, broadcast camera, and the thing appears to hit the referee. He reacts, man, and it looks like a something just exploded and water hit the ground. But it was definitely a rod, and it might have been the first rod human collision. And the cameraman that shot it, you know, the network does not want to give me the footage yet.
 
 [01:20:42] Art Bell:  
 Now listen, here we are, here we are, yet again. We're talking about rapid movement relative to usual human activity. A pass is being made. The ref is running to see if it's going to be a completion or not, and the rod hits the referee.

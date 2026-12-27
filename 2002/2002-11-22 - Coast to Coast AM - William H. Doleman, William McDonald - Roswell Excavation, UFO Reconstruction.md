@@ -2150,7 +2150,7 @@ So it depends on the community. But also look at Peter Gersten's cause and Dr. G
 Look here, we're almost out of time. I want to squeeze one in east of the Rockies real quick with Bill McDonald. Hello.
 
 [02:44:22] Caller 5 (Tom):  
-Hello, Art. This is Tom calling WRKO 680. It's the call station. The question is: the magnetic electro magnetic propulsion unit would that make a low humming noise? I had a encounter that I kind of heard that.
+Hello, Art. This is Tom calling WRKO 680. It's the call station. The question is: the magnetic electromagnetic propulsion unit would that make a low humming noise? I had a encounter that I kind of heard that.
 
 [02:44:38] Art Bell:  
 All right. Would there be associated? Hold on. Associated, Bill. We have so little time with the drive system. Would there be a low humming noise or a noise associated with the drive?
