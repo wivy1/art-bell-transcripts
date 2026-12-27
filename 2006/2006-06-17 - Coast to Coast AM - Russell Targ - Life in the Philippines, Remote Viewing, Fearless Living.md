@@ -514,7 +514,7 @@ One that I write about that I'm very familiar with from his book Human Personali
 What about electronic voice phenomena? I've done an awful lot of work and I've looked at some people's work in this area, Russell, and it's incredible. It really is incredible. I wonder if you've looked at it at all and what your impression is.
 
 [01:19:46] Russell Targ:  
-I've looked at it just a bit, and I'm not an expert in that, so I really don't want to. I know there are a lot of people passionate about it. The data that I have seen has not been good, and in writing to the people who are doing it, they say, "Oh, yes, you haven't seen the good data. You should see our data." But the survival experiment that I'm really excited over is one that two German psychologists have just published in the British Society for Psychical Research. So as get this, these two psychologists are chess players. So they wanted to find, they wanted their medium to find a deceased strong chess player to play chess against a living strong chess player.
+I've looked at it just a bit, and I'm not an expert in that, so I really don't want to. I know there are a lot of people passionate about it. The data that I have seen has not been good, and in writing to the people who are doing it, they say, "Oh, yes, you haven't seen the good data. You should see our data." But the survival experiment that I'm really excited over is one that two German psychologists have just published in the British Society for Psychical Research. So as- uh, get this. These two psychologists are chess players. So they wanted to find, they wanted their medium to find a deceased strong chess player to play chess against a living strong chess player.
 
 [01:20:36] Art Bell:  
 Wow!
@@ -763,10 +763,10 @@ Because my father was a quality assurance officer and worked in that clean inspe
 All right, all right. I've got it. In other words, Russell, he's saying that his father, he thinks, survived not for any other reason other than he was not exposed to the kind of stuff that others were exposed to. You have a very different take on it.
 
 [01:59:47] Russell Targ:  
-I would say that he found some other meaning in his life, in addition to the work he was doing at Lockheed, because we I often saw people. I had an admirable friend who was a meditation teacher, and she would just float up and down the aisles, just little island of peacefulness by herself. That was really one of my inspirations. Then didn't partit, and it sounds like this fellow's father didn't participate in the ongoing craziness of the plant.
+I would say that he found some other meaning in his life, in addition to the work he was doing at Lockheed, because we I often saw people. I had an admirable friend who was a meditation teacher, and she would just float up and down the aisles, just little island of peacefulness by herself. That was really one of my inspirations. Then didn't partic- and it sounds like this fellow's father didn't participate in the ongoing craziness of the plant.
 
 [02:00:18] Art Bell:  
-That could well be. All right, wildcard line, you're on the air with Russell Targ. Hello there.
+Hmm. That could well be. All right, wildcard line, you're on the air with Russell Targ. Hello there.
 
 [02:00:24] Caller 9:  
 Hello, it's an honor to be on the show. How are you guys doing tonight?

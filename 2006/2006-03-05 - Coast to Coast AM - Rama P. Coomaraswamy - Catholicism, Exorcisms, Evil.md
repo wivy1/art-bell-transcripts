@@ -2201,10 +2201,22 @@ Yes, sir.
 Good morning.
 
 [02:11:58] Caller 24 (Kevin):  
-Father, I was just wondering, since you were a surgeon for quite many years, if you'd ever heard of any of the MRI studies on the schizophrenics, where they actually, when they hear the voices, it's actually active in the part of their brain where, like you and I are talking right now. Whereas, you know, if I think in my brain of like my mother's voice or Art's voice or anyone else's voice, it's in the frontal part of the brain which accesses memories. And since I'm a police officer, I see this sort of thing all the time. And well, I can also vouch for the fact that there's evil out there. I've stared it in the face. But I was mainly curious if you'd heard about that MRIs.
+Father, I was just wondering, since you were a surgeon for quite many years, if you'd ever heard of any of the MRI studies on the schizophrenics, where they actually, when they hear the voices, it's actually active in the part of their brain where, like you and I are talking right now. Whereas, you know, if I think in my brain of like my mother's voice or Art's voice or anyone else's voice, it's in the frontal part of the brain which accesses memories. And since I'm a police officer, I see this sort of thing all the time. And well, I can also vouch for the fact that there's evil out there. I've stared it in the face.
+
+[02:12:37] Art Bell:  
+Mm.
+
+[02:12:38] Caller 24 (Kevin):  
+But I was mainly curious if you'd heard about that MRIs.
 
 [02:12:41] Rama P. Coomaraswamy:  
-Oh yes, in fact, the psychiatric literature is full of reports about MRI studies on schizophrenics, and it might interest you to know that the Cappadocian Fathers had a theory about schizophrenia, and they thought it was in the linings of the ventricles, and that's where the very name comes from, because those are called the the frenia, and schizophrenia. They thought the illness lay in that location, so they didn't have MRIs, but they knew something was wrong.
+Oh yes, in fact, the psychiatric literature is full of reports about MRI studies on schizophrenics, and it might interest you to know that the Cappadocian Fathers had a theory about schizophrenia, and they thought it was in the linings of the ventricles, and that's where the very name comes from, because those are called the the phrenia.
+
+[02:13:11] Art Bell:  
+No kidding.
+
+[02:13:12] Rama P. Coomaraswamy:  
+And schizophrenia, they thought the illness lay in that location, so they didn't have MRIs, but they knew something was wrong.
 
 [02:13:21] Art Bell:  
 Well, that's amazing. Caller,

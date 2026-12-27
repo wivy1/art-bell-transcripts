@@ -1191,10 +1191,16 @@ Jeremiah 31:33. Quote, I will put my law in their minds, and write it on their h
 Well, I mean, that would bring one back to the point I brought up. You know, we discussed earlier, which is what kind of God would implant a, you know, a concept in the heads of his creatures, programming them to believe in many different translations of what he is, so much so that they go to killing one another to prove that their version is the right one.
 
 [01:44:28] Art Bell:  
-I hate that answer.
+I hate that answer. All right.
 
-[01:44:30] Matthew Alper:  
-All right, and and also to to quote, you know, the the theus. Here's a quote by Thomas Aquinas. It seems that the existence of God is self-evident. Those things are said to be self-evident to us, the knowledge of which is naturally implanted in us. Men have been intuiting the God part of the brain as far back as recorded time. We just didn't know neurophysiology. I mean, this is new stuff.
+[01:44:32] Matthew Alper:  
+And-
+
+[01:44:32] Art Bell:  
+All right.
+
+[01:44:32] Matthew Alper:  
+And also to, to quote, you know, the rel- the theists. There's a- here's a quote by Thomas Aquinas. It seems that the existence of God is self-evident. Those things are said to be self-evident to us, the knowledge of which is naturally implanted in us. Men have been intuiting the God part of the brain as far back as recorded time. We just didn't know neurophysiology. I mean, this is new stuff.
 
 [01:44:59] Art Bell:  
 Here's one to support you, and I asked, so I received. It says, "You were asked if there was any documentation of individuals who hit their head or whatever, and then perhaps became less religious." Well, I've got a friend in Ohio who was very religious. He went to church all the time, church events, prayed a lot, read religious books, wore religious T-shirts, went out evangelizing, you know, the whole works. He was a stagehand, and he was in Tennessee doing a gig, where he was 30 feet up on a scaffold. He fell that 30 feet down, and basically hit his head. He has not been the same since. He now does not go to church, does not pray, does not act the same, does not do the same religious things he did before. He now cusses, which is something he would never have done before. He's always telling everyone he is not the same person now as before. He even emailed the other day telling me he has doubts. He's even a Christian now. So, as your guest said, that's you. Perhaps there are cases out there, but they're just not reported. I know my friend Mark is not at all willing to come out and tell individuals about his new self, as he's somewhat, I think, ashamed of how he's acting now.
@@ -1254,16 +1260,22 @@ You mean the thing I signed last month?
 Huh? Oh,
 
 [01:49:29] Matthew Alper:  
-Oh, that document! I didn't think anyone knew.
+Oh, that document! I didn't think anyone knew. I'm still waiting. I've been gipped.
 
-[01:49:32] Art Bell:  
-I'm
+[01:49:39] Art Bell:  
+Cheap, cheap answer, Matthew.
 
-[01:49:34] Matthew Alper:  
-Still waiting. I've been gipped. Cheap
+[01:49:39] Matthew Alper:  
+'Cause I definitely don't feel like I've got a soul here.
 
-[01:49:37] Art Bell:  
-Answer, Matthew. Come on. I know you didn't sign it a month ago. If that were to occur...
+[01:49:41] Art Bell:  
+Cheap answer, Matthew. Come on. I know you didn't sign it a month ago.
+
+[01:49:45] Matthew Alper:  
+Um...
+
+[01:49:46] Art Bell:  
+If that, if that were to occur...
 
 [01:49:47] Matthew Alper:  
 Okay. Well, first of all, if the apparition did appear, and I had, you know, tested it and questioned my sanity, and it all seemed to be real,
@@ -1449,10 +1461,31 @@ Why not? Why not? If if our perception of space and time is not accurate.
 Because it's just our perception. That doesn't mean that we can actually take our molecular makeup and somehow place it in a different time. Is it a possibility? Maybe in some absolute form that other times are existing, you know, in correspondence with this present time as we perceive it. Can our present selves be transported into those other times? That I doubt.
 
 [02:05:42] Art Bell:  
-Well, so very, very reputable theoretical physicists think that it can be done eventually with enough power.
+Mm-hmm. Well, some-
+
+[02:05:44] Matthew Alper:  
+I'm a skeptic. It's like, show me.
+
+[02:05:44] Art Bell:  
+Very, very reputable theoretical physicists think that it can be done eventually with enough power.
 
 [02:05:52] Matthew Alper:  
-Okay, I mean, I would say that's something that if if one asked me, I would speculate that it will
+Mm-hmm. Okay, I mean, I would say that's something that if if one asked me, I would speculate that it will never happen. And if, if, if, if, if our s- if humankind is even around for another hundred thousand years, with technology advancing at the rate that it is, I don't believe that we will ever achieve time travel. But they, you know, I'm the skeptic. Show me.
+
+[02:06:16] Art Bell:  
+Uh-huh.
+
+[02:06:17] Matthew Alper:  
+So, and I- and I've yet to see formulas or acknowledged scientists who've produced formulas and/or machines that are indicative of it as a possibility. So...
+
+[02:06:26] Art Bell:  
+But even, even the skeptic, the nonbeliever, uh, when he, when he encounters the big-breasted, red-eyed, uh, woman, wouldn't sign.
+
+[02:06:36] Matthew Alper:  
+Um, well, again, then I wouldn't sign 'cause I'd be a believer.
+
+[02:06:40] Art Bell:  
+Yeah, that's it, all right. Uh, first-time caller line, you are on the air with Matthew Alper.
 
 [02:06:45] Caller 1:  
 Hi, Art.
