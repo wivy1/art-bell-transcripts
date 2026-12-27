@@ -686,28 +686,64 @@ Sure.
 [01:17:55] Art Bell:  
 Hold it right there. That's a good place to hang everybody up. You've got this quantum revolver. And one chamber has bullet, the next chamber doesn't, and you pull the trigger. When we get back from break, we'll find out what happens and how you prove there might be another universe, or maybe you don't. I'm Art Bell. It's kind of, I guess, the quantum equivalent of Flatliners. Remember the movie Flatliners, the people, the college students who decided that they would induce a flatline to essentially prove that there was another, you know, life beyond life. So many people have come back with stories about going to the light and meeting their relatives and all the rest of it, that they took the ultimate step in the movie, not recommended at home, but they actually medically induced death, and then brought themselves back, or had had their colleagues bring them back, in order to prove there was something after life. Well, Charles Seife is talking about some sort of quantum suicide. More about all that as we pull the trigger in a moment.
 
-By the way, just very quickly before we pull the trigger, I've had a million emails from other Americans who have married Filipino gals, and well, there is something you can do, and I thought I would pass this along. You can go direct, for example, DIRECTV, a satellite provider, and they have what they call international service, which is absolutely amazing. We are able to receive the main Manila television networks, Philippine television networks, here in here on the desert. We get them just fine. In fact, reception may be a little better than it was in Manila. In addition to that, 101.9, our favorite FM station in Manila, also comes along with the deal. So we took a little C. Crane FM transmitter, hooked it up to the TV audio, and even or the satellite receiver audio. So even when the TV is off, you can turn on radios around the house, and there's my wife's favorite radio station from Manila. What a world! And in this world, we're now going to pull the trigger, Charles. We've got this gun, one with a real one chamber with a real bullet, and the other with a quantum bullet or nothing.
+By the way, just very quickly before we pull the trigger, I've had a million emails from other Americans who have married Filipino gals, and well, there is something you can do, and I thought I would pass this along. You can go direct, for example, DIRECTV, a satellite provider, and they have what they call international service, which is absolutely amazing. We are able to receive the main Manila television networks, Philippine television networks, here in here on the desert. We get them just fine. In fact, reception may be a little better than it was in Manila. In addition to that, 101.9, our favorite FM station in Manila, also comes along with the deal. So we took a little C. Crane FM transmitter, hooked it up to the TV audio, and even or the satellite receiver audio. So even when the TV is off, you can turn on radios around the house, and there's my wife's favorite radio station from Manila. What a world! And in this world, we're now going to pull the trigger, Charles. We've got this gun, one with a real bul- one chamber with a real bullet, and the other with a quantum bullet or nothing.
 
 [01:20:29] Charles Seife:  
-It's nothing, and there's a fifty fifty chance every time you pull the trigger. There's a fifty fifty chance that it goes off, and there's a fifty fifty chance that it doesn't.
+It's nothing.
+
+[01:20:30] Art Bell:  
+Nothing.
+
+[01:20:30] Charles Seife:  
+And there's a 50-50 chance every time you pull the trigger. There's a 50-50 chance that it goes off.
+
+[01:20:36] Art Bell:  
+Right.
+
+[01:20:36] Charles Seife:  
+And there's a 50-50 chance that it doesn't.
 
 [01:20:38] Art Bell:  
 Right.
 
 [01:20:38] Charles Seife:  
-So, imagine a brave soul sits and puts the trigger of a gun to his head and pulls the trigger. This is a quantum gun, so it is like making a measurement on a Schrödinger cat. That the Schrödinger cat either lives or dies depending on the measurement. Similarly, the gun either goes off or doesn't depending on the measurement. In the multiverse idea, in one universe the gun goes off, and in the other universe it doesn't.
+So, imagine a brave soul sits and puts the trigger of a gun to his head and pulls the trigger.
+
+[01:20:45] Art Bell:  
+Mm-hmm.
+
+[01:20:46] Charles Seife:  
+This is a quantum gun, so it is like making a measurement on a Schrödinger cat. That the Schrödinger cat either lives or dies depending on the measurement. Similarly, the gun either goes off or doesn't depending on the measurement.
+
+[01:21:01] Art Bell:  
+Mm-hmm.
+
+[01:21:01] Charles Seife:  
+In the multiverse idea, in one universe the gun goes off, and in the other universe it doesn't.
 
 [01:21:11] Art Bell:  
-Doesn't. So, from the perspective of the guy pulling the trigger, maybe the gun never goes off.
+Doesn't.
+
+[01:21:12] Charles Seife:  
+So-
+
+[01:21:12] Art Bell:  
+But from the perspective of the guy pulling the trigger, maybe the gun never goes off.
 
 [01:21:18] Charles Seife:  
-That's right. Every time he keeps pulling the trigger, and every time the universe splits, and in one universe the one guy dies, and in the other universe he survives.
+That's right. Every time he keeps pulling the trigger, and every time the universe splits, and in one universe the one guy dies, and in the other universe he survives. So, in the one-
 
 [01:21:28] Art Bell:  
-So, do not try this, folks. Do not try it.
+Do not try this, folks. Do not try it.
 
 [01:21:31] Charles Seife:  
-Yeah, he keeps pulling and keeps pulling and keeps pulling, and after ten tries, there's only a one in a thousand chance that it goes click click click click click click click. But that person in that one universe, which is safe, is sitting there and saying, "Hey, I'm still alive. I shouldn't."
+Yeah, he keeps pulling and keeps pulling and keeps pulling, and after ten tries, there's only a one in a thousand chance that it goes click click click click click click click. But that person in that one universe, which is-
+
+[01:21:45] Art Bell:  
+Huh.
+
+[01:21:46] Charles Seife:  
+Safe, is sitting there and saying, "Hey, I'm still alive. I shouldn't."
 
 [01:21:49] Art Bell:  
 Right, right.

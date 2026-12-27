@@ -624,12 +624,34 @@ That's true, isn't it? Right,
 And so the point is that we crave human companionship, and we'll have toys just like we've always had toys. But we're social animals. We'll be able to meet other social animals much better on the internet.
 
 [00:48:25] Art Bell:  
-Well, that was really a good answer because Hugh Hefner could have gone on forever having heaven knows 21-year-olds all he wanted, and yet he chose to have a human companion. So you have a good point there. All right, let's turn from this for a second because there have been some really, really, really interesting stories breaking in the news lately, and that's the first thing that caused me to think I wanted to bring you back on. They're talking now about the discovery of lone drifter black holes. That's right. And the concept is incredible. Black holes that don't stay in the same place, but they sort of waltz around. They move around. And how can that be? How can that be?
+Well, that was really a good answer because Hugh Hefner could have gone on forever having heaven knows 21-year-olds all he wanted, and yet he chose to have a human companion. So you have a good point there. All right, let's turn from this for a second because there have been some really, really, really interesting stories breaking in the news lately, and that's the first thing that caused me to think I wanted to bring you back on. They're talking now about the discovery of lone drifter black holes.
+
+[00:48:57] Michio Kaku:  
+That's right.
+
+[00:48:58] Art Bell:  
+And the concept is incredible. Black holes that don't stay in the same place, but they sort of waltz around.
+
+[00:49:05] Michio Kaku:  
+Mm-hmm.
+
+[00:49:05] Art Bell:  
+They move around. And how can that be? How can that be?
 
 [00:49:09] Michio Kaku:  
-That's right. This sent shock waves in Atlanta last week at the 195th meeting of the American Astronomical Society. There were several blockbuster announcements made at that conference. 
+That's right. This sent shock waves in Atlanta last week at the 195th meeting of the American Astronomical Society. There were several blockbuster announcements made at that conference.
 
-First is they discovered a black hole adrift, a lone wandering black hole, not that far from the planet Earth, that was detected by the Hubble Space Telescope. They've also detected 20 galactic black holes that are way the hell large, gigantic, monstrous black holes. 20 of them now have been now authenticated. 28 planets have now been seen outside our solar system. 28 of them, for God's sake, right?
+[00:49:22] Art Bell:  
+Right.
+
+[00:49:22] Michio Kaku:  
+First is they discovered a black hole adrift, a lone wandering black hole, not that far from the planet Earth, that was detected by the Hubble Space Telescope. They've also detected 20 galactic black holes that are way the hell large, gigantic, monstrous black holes. 20 of them now have been now authenticated. 28 planets have now been seen outside our solar system.
+
+[00:49:47] Art Bell:  
+Right.
+
+[00:49:47] Michio Kaku:  
+28 of them, for God's sake, right?
 
 [00:49:49] Art Bell:  
 Right.
