@@ -835,10 +835,10 @@ No, no. You know, unless you were doing your income taxes.
 Ha ha ha! Yeah, good luck on that claim. Listen, what did Professor John Mack? Because he is so well respected, and people are probably sitting out there right now saying, "Ooh, what a crackpot!" But Professor Mack is anything but at Harvard, and he extensively regressed you and interviewed you. What did he conclude?
 
 [00:58:21] Michelle LaVigne:  
-I honestly don't know if John has made any definite conclusions. I know that he is still looking into the you know into the subject. He's doing some very fascinating work in South Africa right
+I honestly don't know if John has made any definite conclusions. I know that he is still looking into the you know into the subject. He's doing some very fascinating work in South Africa right now.
 
 [00:58:34] Art Bell:  
-Now. No, I mean about your regressions, your stories. Did you get the impression he believed you or thought you a crackpot? I mean you got through all his screeners.
+No, I mean about your regressions, your stories. Did you get the impression he believed you or thought you a crackpot? I mean you got through all his screeners.
 
 [00:58:42] Michelle LaVigne:  
 Oh yeah, and through the regression and I keep in touch with John to this day. I attend his support group meetings. I work with Pierre. I send them an awful lot of referrals. I speak to them on the phone often. I went to their Christmas party. He really doesn't treat me like I'm a crackpot. He treats me with respect. He asked me he when he has different things. As a matter of fact, the film of some interviews he did in South Africa, he asked me to view them. I have to qualify that by saying not just me. There were several people there,
@@ -1012,10 +1012,22 @@ Right.
 To find out that they're lactating after an experience. Theory is that they could have been carrying a fetus for the ETs, and after the fetus was taken, just like in a normal pregnancy, after the baby is born, or just before the mother stops lactating to provide sustenance to the baby, it could also be that the hormones after a fetus is delivered are such that the woman stops to lactate for several days after. It actually happens to many women, and many women are sort of embarrassed to talk about it.
 
 [01:08:01] Art Bell:  
-Sure. Well, I can imagine. Sure. East of the Rockies, you're on the air with Michelle LaVigne. Where are you calling from, please? Nashville. Nashville. All right. Good.
+Sure. Well, I can imagine. Sure. East of the Rockies, you're on the air with Michelle LaVigne. Where are you calling from, please?
+
+[01:08:07] Caller 4:  
+Nashville.
+
+[01:08:08] Art Bell:  
+Nashville. All right. Good.
 
 [01:08:09] Caller 4:  
-Yes, I'd like to ask Michelle. Michelle, how long were you gone? Pretty much the same amount of time. I've got two Art. All right. Were you gone pretty much the same amount of time every time, or was it different amount of time?
+Yes, I'd like to ask Michelle. Michelle, how long were you gone? Pretty much the same amount of time. I've got two questions, Art.
+
+[01:08:16] Art Bell:  
+All right.
+
+[01:08:16] Caller 4:  
+Were you gone pretty much the same amount of time every time, or was it different amount of time?
 
 [01:08:20] Michelle LaVigne:  
 Well, it really varies from time to time. It's hard to say when you're sleeping, you know. I mean, if I go to bed at ten o'clock or whatever, and I get up at six the next morning, and I had an event during the night, I really probably would wouldn't be aware of how long I was gone, whether it was one hour, two hours, three hours, whatever.
@@ -1255,7 +1267,7 @@ Both of us went in our separate directions. Her to Michigan, me to New Hampshire
 That is amazing. All right, look, we're at the bottom of the hour again, so we'll do your book plug.
 
 [01:21:54] Michelle LaVigne:  
-Email address is mick k k e e two k's two e at aol dot com.
+The email address is Mickey, M-I-C-K-K-E-E, two K's, two E's, at AOL dot com.
 
 [01:22:04] Art Bell:  
 All right, you better do that again slowly.
@@ -1624,7 +1636,13 @@ This is Mark from Dwight, Illinois on Tech Talk.
 Yes, sir.
 
 [01:35:29] Caller 12 (Mark):  
-Yes, Michelle. I have two quick questions. Sure. you mentioned that that you asked these aliens some big questions. Could you elaborate on that? I believe was about our past, our religion, or whatever.
+Yes, Michelle. I have two quick questions.
+
+[01:35:32] Michelle LaVigne:  
+Sure.
+
+[01:35:35] Caller 12 (Mark):  
+You mentioned that you asked these aliens some big questions. Could you elaborate on that? I believe was about our past, our religion, or whatever. And the other one had-
 
 [01:35:44] Michelle LaVigne:  
 Excuse me. I didn't hear the question.

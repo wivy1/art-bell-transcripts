@@ -361,10 +361,10 @@ Did you ever during this whole process, doubt your own sanity?
 Yes, yes, very often, Art, because it was so fantastic what I was going through, and in the very beginning I was very fearful of it. And one of the investigators came to me and said I I wanted to stop because it seemed like science fiction, and he pleaded with me not to stop because he wasn't supposed to say anything, but much of what I was experiencing was happening to people worldwide, and I had no knowledge of the UFO phenomena at the time.
 
 [00:50:11] Art Bell:  
-Well, being a devout Christian, I would have guessed that you would have run to your church. Did you do that? Well,
+Well, being a devout Christian, I would have guessed that you would have run to your church. Did you do that?
 
 [00:50:16] Betty Andreasson Luca:  
-I ran to the Bible, and of course I had been reading and studying the Bible for many years. And then when I realized that I was having these encounters, I asked Jesus, "Why? What is this? Why am I going through this? What is happening?" And I began to look into a lot of the prophetic books and could see that the Ezekiel's wheel was quite possibly the dealing with the UFO phenomena. And many other parts in the Bible show that it is UFO connected.
+Well, I ran to the Bible, and of course I had been reading and studying the Bible for many years. And then when I realized that I was having these encounters, I asked Jesus, "Why? What is this? Why am I going through this? What is happening?" And I began to look into a lot of the prophetic books and could see that the Ezekiel's wheel was quite possibly the dealing with the UFO phenomena. And many other parts in the Bible show that it is UFO connected.
 
 [00:50:59] Art Bell:  
 Well, again, I take it you're, you were, and probably are now church going.

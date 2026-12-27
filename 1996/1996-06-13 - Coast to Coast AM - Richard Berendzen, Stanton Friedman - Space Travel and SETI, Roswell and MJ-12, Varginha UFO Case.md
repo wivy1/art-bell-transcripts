@@ -556,10 +556,10 @@ Unbelievable, extraordinary, and talking about what happens if you were to hit o
 That would be very bad. How fast does a neutron star spin? And as it spins, it generates, does it not, radio waves?
 
 [01:03:12] Richard Berendzen:  
-Yeah, and its rate of spin depends upon the object, its mass and so on, but they spin exceedingly fast. They might be of the order of turning around its axis once a second, or maybe even 100 times a second. So you have to imagine an object which is initially 10 times perhaps the mass of the sun, now collapsing down to such a small, compact, rapidly rotating object that it can spin around 100 times a second. Quite
+Yeah, and its rate of spin depends upon the object, its mass and so on, but they spin exceedingly fast. They might be of the order of turning around its axis once a second, or maybe even 100 times a second. So you have to imagine an object which is initially 10 times perhaps the mass of the sun, now collapsing down to such a small, compact, rapidly rotating object that it can spin around 100 times a second. Quite amazing.
 
 [01:03:38] Art Bell:  
-Amazing. Aren't they kind of like radio beacons in space?
+Aren't- Aren't they kind of like radio beacons in space?
 
 [01:03:42] Richard Berendzen:  
 Well, our theory is that as it compresses down, it squeezes its magnetic field so that it spurts out, as it were, at both the north and south pole, and it's what we call the lighthouse effect. As this thing wobbles around in the same way that you see a lighthouse beam, only when it sweeps by you, and you don't see it all the rest of the time. You would see this pulsar only when its beam sweeps by you, and then a second later, by it goes again.
@@ -2274,27 +2274,34 @@ Yes, sir.
 Doctor Friedman.
 
 [03:15:08] Stanton Friedman:  
-Mister, please.
-
-[03:15:09] Art Bell:  
-Yes.
-
-This is all right, Mister.
+Mister, please. Yes.
 
 [03:15:10] Caller 12 (Mitch):  
-This is Mitch, the Magic Christian, calling you from Ventura, in Southern California.
+This is- All right, Mister. This is Mitch, the Magic Christian, calling you from Ventura, in Southern California.
 
 [03:15:15] Stanton Friedman:  
-Okay, yeah,
+Okay, yeah, I know where it is.
 
-[03:15:15] Caller 12 (Mitch):  
-I know where it is. Another guest that Art's had on a couple of times, Stan Deyo. He lives in Australia now. Yep. Has talked about rotating electromagnetic fields as a propulsion system for aircraft, and he has said that in a donut configuration, that's the aircraft's configuration, that in near space we have achieved hypersonic speeds of between 35 and 40,000 miles an hour. Do you know anything about this? And would you say that this is feasible?
+[03:15:17] Caller 12 (Mitch):  
+Another guest that Art's had on a couple of times, Stan Deyo. He lives in Australia now.
+
+[03:15:22] Stanton Friedman:  
+Australia. Yep.
+
+[03:15:24] Caller 12 (Mitch):  
+Has talked about rotating electromagnetic fields as a propulsion system for aircraft, and he has said that in a donut configuration, that's the aircraft's configuration, that in near space we have achieved hypersonic speeds of between 35 and 40,000 miles an hour. Do you know anything about this? And would you say that this is feasible?
 
 [03:15:45] Stanton Friedman:  
-Not, not the latter part. I mean, orbital velocity is 25,000 or 18,000. So 35,000 seems sort of out of, literally off the world, out of the world. I have been writing about magneto aerodynamic propulsion systems since the late '60s. There's an enormous amount of published in classified literature data, and of course there was an electromagnetic submarine that basically worked on the same principles. That was not magneto aerodynamic, obviously. But if you replace one electrically conducting fluid, seawater, with ionized air. It turns out you get around all the problems of high-speed flight. Naturally, the work was classified. I had over 900 references in a bibliography that I threw up had done for me back in oh 1969, believe it or not. So there's been a lot of work going on, and there's some very exciting work that may be related to this being done at Rensselaer Polytechnic Institute in Troy, New York, by Professor Leek L e i k Mirabo M y r a b o, who's got facilities sort of wind tunnel and laser and stuff, and has demonstrated some of this. And there's been quite a bit of publicity over the last year. So it's a new direction for propulsion. It doesn't work by carrying along something you throw away. It works by interacting with your surroundings, and so it's a good area for future research. Certainly, we've kept the lid on whatever success we've had, for obvious reasons. And the world of the future may see a lot of MAD, magneto aerodynamic, MAD systems running around up there.
+Not, not the latter part. I mean, orbital velocity is 25,000 or 18,000. So 35,000 seems sort of out of, literally off the world, out of the world. I have been writing about magneto aerodynamic propulsion systems since the late '60s. There's an enormous amount of published in classified literature data, and of course there was an electromagnetic submarine that basically worked on the same principles. That was not magneto aerodynamic, obviously. But if you replace one electrically conducting fluid, seawater, with ionized air. It turns out you get around all the problems of high-speed flight. Naturally, the work was classified. I had over 900 references in a bibliography that I threw up had done for me back in oh 1969, believe it or not. So there's been a lot of work going on, and there's some very exciting work that may be related to this being done at Rensselaer Polytechnic Institute in Troy, New York, by Professor Leik, L E I K, Myrabo, M Y R A B O, who's got facilities sort of wind tunnel and laser and stuff, and has demonstrated some of this. And there's been quite a bit of publicity over the last year. So it's a new direction for propulsion. It doesn't work by carrying along something you throw away. It works by interacting with your surroundings, and so it's a good area for future research. Certainly, we've kept the lid on whatever success we've had, for obvious reasons. And the world of the future may see a lot of MAD, magneto aerodynamic, MAD systems running around up there.
 
 [03:17:30] Art Bell:  
-All right, Stan, we are out of time. Show is over and all that sort of thing, my friend. Thank you. You know we're going to stay in touch regarding these pieces and parts. Yeah. And stay in touch. Period. And then you're coming back for a Dreamland on the 14th of July.
+All right, Stan, we are out of time. Show is over and all that sort of thing, my friend. Thank you. You know we're going to stay in touch regarding these pieces and parts.
+
+[03:17:39] Stanton Friedman:  
+Yes.
+
+[03:17:40] Art Bell:  
+And stay in touch. Period. And then you're coming back for a Dreamland on the 14th of July.
 
 [03:17:44] Stanton Friedman:  
 Looking forward to it.

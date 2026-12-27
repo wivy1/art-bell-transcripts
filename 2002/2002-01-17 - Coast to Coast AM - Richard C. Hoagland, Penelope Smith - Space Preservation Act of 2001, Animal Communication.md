@@ -1476,10 +1476,16 @@ And jumping and waiting and knowing the person's about to walk through that door
 Yes, it is. And let me tell you, your cats right now know that you're talking to me, and that you've mentioned them, and they're tracking this, and they're going to expect more from you when you get home. Even though you're a great cat person and you love them and you're very respectful, they're now going to expect you to be even more intelligent.
 
 [01:55:06] Art Bell:  
-Penelope, I do my program from home, and you know, if they want my attention, they come to the door and start making noise on it. All right, listen. Tim in Toronto, Canada says, "You know, I'm petting my cat. My cat is purring. It's happy. All is right in the world. And then all of a sudden my cat totally goes berserk and bites me. What's going on here?"
+Penelope, I do my program from home, and you know, if they want my attention, they come to the door and start making noise on it. All right, listen. Tim in Toronto, Canada says, "You know, I'm petting my cat. My cat is purring. It's happy. All is right in the world. And then all of a sudden my cat totally goes berserk and bites me."
+
+[01:55:36] Penelope Smith:  
+Mm-hmm.
+
+[01:55:36] Art Bell:  
+"What's going on here?"
 
 [01:55:37] Penelope Smith:  
-What's happening? First of all, this is cats being very sensitive to energy and people not being. Very often this happens with cats, and cats really complain about it. Where people just keep stroking and stroking, it actually irritates their nervous system. And people aren't listening. The cat's going, "Don't do it anymore," and the person is going, "Is stroking absent-mindedly," and the cats hate that when you do it unconsciously.
+What's happening? First of all, this is cats being very sensitive to energy and people not being. Very often this happens with cats, and cats really complain about it. Where people just keep stroking and stroking, it actually irritates their nervous system. And people aren't listening. The cat's going, "Don't do it anymore," and the person is going- is stroking absent-mindedly, and the cats hate that when you do it unconsciously.
 
 [01:56:02] Art Bell:  
 I see.

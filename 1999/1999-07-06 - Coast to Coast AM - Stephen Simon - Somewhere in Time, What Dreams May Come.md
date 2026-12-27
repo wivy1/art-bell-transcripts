@@ -1549,7 +1549,13 @@ Yeah. Good morning. My name's Michael. I'm in Phoenix.
 Yes, Michael.
 
 [02:07:14] Caller 10 (Michael):  
-And I have a- actually, I'd like to hear a comment on- hello, Stephen. I'd like to hear a comment from you on something I have here. I'd like to share. It's a few years ago, the fantasy artist and poet Patrick Woodroffe compiled a book of his works called Hallelujah Anyway. And there's a line in there I'd like to share and hear your comment on, if I may. It's very fitting, I think. The line is, "Time is an illusion, death is a meaningless fiction, and life is neither more nor less real than any other dream. So if you can choose your own dream."
+And I have a- actually, I'd like to hear a comment on- hello, Stephen. I'd like to hear a comment from you on something I have here. I'd like to share. It's a few years ago, the fantasy artist and poet Patrick Woodroffe compiled a book of his works called Hallelujah Anyway. And there's a line in there I'd like to share and hear your comment on, if I may. It's very fitting, I think. The line is, "Time is an illusion, death is a meaningless fiction, and life is neither more nor less real than any other dream."
+
+[02:07:59] Art Bell:  
+Hmm.
+
+[02:07:59] Caller 10 (Michael):  
+"So if you can, choose your own dream."
 
 [02:08:03] Stephen Simon:  
 I think that's beautiful. That's a mantra that I would love to see my children live by. I mean, I we talk about this a lot, and my comment about that is that that completely is consistent with my entire feeling about life - that this life that we live is a grand, fascinating illusion that we project together into and about in this enormous human experiment that we're involved with on this planet - and when you come to realize, as, by the way, science has come to realize that the expectation of the experimenter has an effect upon the outcome of the experiment. When the entire conversation that is going on in the world of quantum physics is about God, because they've finally gotten to the point where they recognize that there is this piece that they'll never quite be able to get, and when you look at a table in front of you, and again, if you listen to science, and science tells you that that table is not real, your consciousness determines it is real because it puts all those atoms together, but it isn't really real. And then you step back from it and say, well, that's if you believe science, because you know during the Renaissance, science kind of took over as the arbiter of everything. And I think we're kind of going back to a period of time now where there is more balance, and people are beginning to look at issues of faith. You know, skeptics always say to me, well, you know, you can't prove that, and I say, yeah, you're right, you can't disprove it either. You know, it's just a matter of faith.

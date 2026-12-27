@@ -704,7 +704,31 @@ However, in the movie Surrogates, they laid out a different scenario. What happe
 All right, I've promised phones, and so here they come. Here is Perry in Lompoc, California. Perry, you're on the air.
 
 [02:06:10] Caller 1 (Perry):  
-Hi, Art. God bless to you and your family. I'm so happy for you. I haven't talked to you since 1992. Wow. So I know it's been too long, but a constant listener, Dr. Kaku. I really appreciate the alternate universe. Elvis is alive in one universe, and he's dead in the other. You know that that really right. You know, and that is so fascinating. But what I wanted to ask you though is if the universes, the multiverses, are little bubbles, and what is beyond the bubble?
+Hi, Art. God bless to you and your family. I'm so happy for you.
+
+[02:06:15] Art Bell:  
+Thank you.
+
+[02:06:15] Caller 1 (Perry):  
+I haven't talked to you since 1992.
+
+[02:06:17] Art Bell:  
+Wow.
+
+[02:06:19] Caller 1 (Perry):  
+So I know it's been too long, but a constant listener. Dr. Kaku, I really appreciate the alternate universe. Elvis is alive in one universe, and he's dead in the other. You know, that, that really-
+
+[02:06:32] Michio Kaku:  
+Mm. Right.
+
+[02:06:33] Caller 1 (Perry):  
+You know, and that is so fascinating. But what I wanted to ask you though is if the universes, the multiverses, are little bubbles-
+
+[02:06:45] Michio Kaku:  
+Mm-hmm.
+
+[02:06:46] Caller 1 (Perry):  
+And what is beyond the bubble?
 
 [02:06:49] Michio Kaku:  
 Well, if the Big Bang has an expanding universe, then what is the universe expanding into? And the answer would be hyperspace-that is, another dimension beyond the dimensions that we're familiar with. Now, you mentioned being dead and alive simultaneously in different universes. In principle, that is mathematically possible. People ask the question: "Is Elvis Presley still alive in another universe?" And the answer is: Well, you can't rule it out. The quantum theory is very bizarre. Electrons can exist in multiple states, so why not universes? So, if you have what is called quantum cosmology, then you can actually have a universe where Elvis Presley is still alive. Which means, in some sense, that even your loved ones who have passed away will still be alive in another universe. There are other universes, of course, where you may be dead, but there could be universes where your loved ones, your parents that passed away, could still be alive. This is well within the quantum theory.
