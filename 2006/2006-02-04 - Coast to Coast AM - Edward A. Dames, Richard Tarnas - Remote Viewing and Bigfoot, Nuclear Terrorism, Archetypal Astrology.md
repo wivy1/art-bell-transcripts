@@ -200,7 +200,7 @@ I agree. I agree. In fact, I have to pull the plug on this project, and because 
 Oh, oh, wait, wait, wait, wait, wait. You're being pressed to the wall by who?
 
 [00:15:15] Edward A. Dames:  
-Several countries actually. The problem that we had in intelligence, and I worked at Celestia levels of intelligence, Office of Secretary Defense, and you know I had all the clearances and the tickets, worked in all the really sexy black projects.
+Several countries actually. The problem that we had in intelligence, and I worked at celestial levels of intelligence, Office of Secretary Defense, and you know I had all the clearances and the tickets, worked in all the really sexy black projects.
 
 [00:15:29] Art Bell:  
 I know.
@@ -368,10 +368,10 @@ It's my personal view, Ed, and I don't remote view, as you well know, that consc
 I totally agree with you. You're preaching to the choir.
 
 [00:23:56] Art Bell:  
-You do?
+You do, huh?
 
 [00:23:57] Edward A. Dames:  
-It has to be- yes. It has to be focused and coherent, though it has to be focused and coherent. You have to know how to use it, and that's the direction we, on our world at least in the in this age, did not take. We took the material route.
+It has to be- yes. It has to be focused and coherent, though. It has to be focused and coherent. You have to know how to use it, and that's the direction we, on our world at least in the in this age, did not take. We took the material route.
 
 [00:24:13] Art Bell:  
 Yes, we did.
@@ -458,13 +458,19 @@ Yeah, that's right, you don't. But you did agree to appear in your movie.
 I actually, I'm making another movie, sort of an esoteric love story. I'm helping out on that, so I did the Hollywood stuff.
 
 [00:29:00] Art Bell:  
-Make a love story?
+Going to make a love story?
 
 [00:29:02] Edward A. Dames:  
-Believe it or not, yes. It's I'm a technical consultant on-
+Believe it or not, yes. It's- I'm a technical consultant on it.
 
 [00:29:06] Art Bell:  
-A love story. Now, well, it's a little out of character, there, buddy.
+A love story. Now-
+
+[00:29:08] Edward A. Dames:  
+Well, it-
+
+[00:29:08] Art Bell:  
+It's a little out of character, there, buddy.
 
 [00:29:10] Edward A. Dames:  
 No, it has to do with former government psi spies trying to seduce females when they sleep, that kind of thing.
@@ -1112,13 +1118,19 @@ Couldn't agree more. It's kind of a you know a different subject to be off on, b
 That's right. Yeah, there's a it's a huge blind spot, and I think I mean there's thousands of people like us who are aware of it, but unfortunately those thousands of people are not editors of the major media.
 
 [01:25:51] Art Bell:  
-That's right. That's right. There are some stories that get out. I mean, the you know the top guy at NASA is getting clobbered right now. I'm sure you've probably read about that, haven't you?
+That's right. That's right. There are some stories that get out. I mean, the you know the top guy at NASA is getting clobbered right now. I'm sure you've probably-
+
+[01:26:01] Richard Tarnas:  
+Yes.
+
+[01:26:01] Art Bell:  
+Read about that, haven't you?
 
 [01:26:02] Richard Tarnas:  
-Yeah, yeah.
+Yeah, yeah, and, well-
 
-[01:26:02] Art Bell:  
-And I want to interview him. I'd love to get him on here for about three or four hours and just get him to open up because you know there's a lot there, and you know it'd scare the hell out of you.
+[01:26:04] Art Bell:  
+I want to interview him. I'd love to get him on here for about three or four hours and just get him to open up because you know there's a lot there, and you know it'd scare the hell out of you.
 
 [01:26:14] Richard Tarnas:  
 Yeah. Fortunately, I just read today in the New York Times that the head of NASA has basically said we need to be transparent in NASA and that the kind of suppression that has happened in the past he's calling for a different culture. We'll see how much that is enacted, but at least it was the complaint that the scientist made has been has registered in a certain way, at least.
@@ -1799,13 +1811,22 @@ Oh, I see what you're saying.
 You get the default.
 
 [02:19:00] Richard Tarnas:  
-Yeah, that's good. I mean, then basically you're the unconscious puppet of the structure as you're.
+Yeah, that's good. I mean, then basically you're the unconscious puppet of the structure as you're-
 
 [02:19:06] Caller 8 (Sandra):  
 Yes.
 
+[02:19:06] Art Bell:  
+Yes.
+
 [02:19:06] Richard Tarnas:  
-Yes. Yes. That's a good. You're very good at putting these things in clear, simple to understand terms.
+Yes. That's a good-
+
+[02:19:07] Caller 8 (Sandra):  
+Yes.
+
+[02:19:08] Richard Tarnas:  
+You're very good at putting these things in clear, simple to understand terms.
 
 [02:19:14] Caller 8 (Sandra):  
 Oh, thank you. Now the other what I guess the what I was leading into is the whole idea of free will versus fate with what's coming up in the next few years. You mentioned the aspects about the T-square and the Pluto involvement with all of this. I won't get really astrological here, but Pluto seems to be very much involved in mass consciousness shifts.
