@@ -289,7 +289,7 @@ I see. So he may yet get to view it.
 Absolutely.
 
 [00:18:15] Art Bell:  
-All right. He called me earlier, and he was somewhat upset. He said I was the only one with a solid scientific background, and he thought that the reasons given by Rocket were not sufficient. That you know, first apparently he said there was not a release signed, and and everybody said, well, here we'll fix that. Just take one of these and erase that, and put the name down there, and we'll have a release. And then the fellow from Rocket, he says, according to Dr. Leir, said, "Well, my boss, I can't do this without my boss's permission, and I don't think my boss would be there if I called him, and so he never called him. Is that is that correct to the best of both your recollections?
+All right. He called me earlier, and he was somewhat upset. He said I was the only one with a solid scientific background, and he thought that the reasons given by Rocket were not sufficient. That you know, first apparently he said there was not a release signed, and and everybody said, well, here we'll fix that. Just take one of these and erase that, and put the name down there, and we'll have a release. And then the fellow from Rocket, he says, according to Dr. Leir, said, "Well, my boss, I can't do this without my boss's permission, and I don't think my boss would be there if I called him," and so he never called him. Is that is that correct to the best of both your recollections?
 
 [00:18:59] René Barnett:  
 Well, some to an extent, what had happened was there was a prior agreement as to who would be there, and the releases that were signed were releases for Strange Universe.

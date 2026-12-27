@@ -224,7 +224,7 @@ Okay, so that's a for sure thing. That's easy to remember. Yeah,
 That's the thing that really brings home that boy, they're trying to do something here.
 
 [00:12:45] Art Bell:  
-Okay. Well, you know, I think about a year ago. It was a year ago. The Air Force finally came out and said, "Well, we did lie. It wasn't a balloon. It was a balloon, but a different kind of balloon-a very special balloon to try and detect Soviet nuclear testing. And can you imagine that being a possibility?
+Okay. Well, you know, I think about a year ago. It was a year ago. The Air Force finally came out and said, "Well, we did lie. It wasn't a balloon. It was a balloon, but a different kind of balloon-a very special balloon to try and detect Soviet nuclear testing." And can you imagine that being a possibility?
 
 [00:13:09] Jesse Marcel Jr.:  
 Well, you know, balloon is a balloon is a balloon. You know, there's not that much difference between what the Mogul device would have been, or what the weather balloon would have been, or you know, whatever they want to say about it. There will be no confusion there.

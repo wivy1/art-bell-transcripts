@@ -418,7 +418,7 @@ Hi there. Good. It's great to have you. I have been wanting to interview you for
 Absolutely, it's nonfiction reporting.
 
 [00:48:13] Art Bell:  
-All right. I remember seeing a 60 Minutes program in which, toward the very end, reporting on what occurred at that monkey house at Reston, a geneticist, I guess, came on and said, "You know, just one little tiny change at the end of some sort of chromosome or something, and this would have been airborne, and would have torn its way through Washington. So, why don't you tell the audience, if you can, what the hell did really happen back then?
+All right. I remember seeing a 60 Minutes program in which, toward the very end, reporting on what occurred at that monkey house at Reston, a geneticist, I guess, came on and said, "You know, just one little tiny change at the end of some sort of chromosome or something, and this would have been airborne, and would have torn its way through Washington." So, why don't you tell the audience, if you can, what the hell did really happen back then?
 
 [00:48:49] Richard Preston:  
 Well, I found out about it when I was poking around for a good story because, after all, I am a writer. And what happened was that there was a building outside Washington that contained about 600 monkeys. It was a research facility, and it was in the town of Reston, Virginia, just outside the Beltway.

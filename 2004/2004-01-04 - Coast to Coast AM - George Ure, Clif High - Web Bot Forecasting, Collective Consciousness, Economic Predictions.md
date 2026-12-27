@@ -2423,7 +2423,7 @@ And yeah, but but you know, and that's what good collegial exchange is about. I 
 Yeah, that's kind of like Contact after Jody got the signal. There wasn't that close. Yeah,
 
 [02:40:27] George Ure:  
-Exactly. And we're looking at it, going, "Well, what's what would be the right thing to do? And and you know, frankly, I think our what we have agreed to.
+Exactly. And we're looking at it, going, "Well, what's what would be the right thing to do?" And and you know, frankly, I think our what we have agreed to.
 
 [02:40:36] Art Bell:  
 Well, sounds to me like actually like one of you has one idea of what to do, and the other has another idea of what to do. And how are you going to work that out?
