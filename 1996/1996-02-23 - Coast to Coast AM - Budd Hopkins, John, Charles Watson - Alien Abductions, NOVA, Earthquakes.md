@@ -5,7 +5,7 @@
 **Topics:** Alien Abductions, NOVA, Earthquakes  
 
 [00:00:00] Art Bell:  
-Good morning, across all these many happy time zones, from the Hawaiian Islands and Tahiti all the way across this great land into the Caribbean and U.S. Virgin Islands, south into South America, north well to the pole, right up the pole we've been heard. Hi everybody, welcome to another edition of Friday night, Saturday morning. This I might add, of Coast to Coast AM live, onscreen rock radio throughout the nighttime. Now, I bet you're curious about what's going to happen right now. As promised, in a moment, Budd Hopkins and more. As a matter of fact, I'll tell you a little story. We're going to Leave the raucous world of politics for a little while here and talk about something else. Can you handle that? Is that a cheer I heard? It was about a week and a half ago. Let's put this all into chronological order for you. I got a call from Budd Hopkins, normally a very serene individual, investigator, investigator, best-selling author of Intruders, and Missing Time, I think probably both million sellers, toppled the list, that kind of thing, so, you know, Budd is out front, investigates and looks into things like Missing Time and people who have been abducted. And Budd was really upset, and that's putting it mildly, and said that there was a hit piece coming up on, of all things, NOVA, which most people regard as a science-oriented program devoting itself to educating the masses in the sciences. And Budd sent me a ten-page sort of brief on what is coming up on NOVA. And I'll just read from the first first page, which ought to be sort of a teaser to get going on what's about to happen. On February 27th, 1996, 27th, WGBH television will present a NOVA program entitled Kidnapped by Aliens? With an apparent question mark at the end of that, which outrageously distorts the nature of the UFO abduction phenomenon. It's fair to say that as a result of this show, NOVA has abandoned its right to be thought of as either objective, balanced, or scientific. What NOVA presented in its program on the abduction phenomenon was a, quote, deliberate mangling of the truth, a polemic having absolutely nothing to do with the scientific investigation of the available data. Typically, on a show filled with hostile authority figures with little or no acquaintance with the case material, Astronomer Carl Sagan, essentially stated he believed all abduction accounts could be explained as delusions or hallucinations. Nova was obviously unconcerned that Dr. Sagan, whose uninformed opinion on the subject is well known, has yet to mount a serious investigation into even one abduction report. This Nova UFO program was designed to air during sweeps week, the period when the ratings war is at its hottest. That's quite lazy. Producers chose to begin the show in the most sensational tabloid style imaginable with eerie music, foggy reenactments and spooky lights suggesting that Nova now sees itself as going head to head with Hard Copy and Entertainment Tonight. That's from the man you're about to hear about, from Budd Hopkins. And so that gives you some idea of The degree of, well, I'll let Budd put the word to it. I don't know what he would say. Anger, disappointment, we'll get the lead out on that in just a moment. That's what's coming up, and with Budd, the apparent subject of a part of the NOVA examination, and somebody in close contact with Budd Hopkins, and we will call him by his first name only, John. My presumption is you'll hear or hear about John on the program. So all of that coming up in just a moment. And by the way, I've also got something from Gordon-Michael Scallion, which we'll get on afterward. For fairly serious message for you all. Yes, in office and what they're off. Please and the person we are going to call John. So first of all, Budd, are you there?
+Good morning, across all these many happy time zones, from the Hawaiian Islands and Tahiti all the way across this great land into the Caribbean and U.S. Virgin Islands, south into South America, north well to the pole, right up the pole we've been heard. Hi everybody, welcome to another edition, a Friday night, Saturday morning edition, I might add, of Coast to Coast AM, live, unscreened talk radio throughout the nighttime. Now, I bet you're curious about what's going to happen right now. As promised, in a moment, Budd Hopkins and more. As a matter of fact, I'll tell you a little story. We're going to Leave the raucous world of politics for a little while here and talk about something else. Can you handle that? Is that a cheer I heard? It was about a week and a half ago. Let's put this all into chronological order for you. I got a call from Budd Hopkins, normally a very serene individual, investigator, investigator, best-selling author of Intruders, and Missing Time, I think probably both million sellers, toppled the list, that kind of thing, so, you know, Budd is out front, investigates and looks into things like Missing Time and people who have been abducted. And Budd was really upset, and that's putting it mildly, and said that there was a hit piece coming up on, of all things, NOVA, which most people regard as a science-oriented program devoting itself to educating the masses in the sciences. And Budd sent me a ten-page sort of brief on what is coming up on NOVA. And I'll just read from the first first page, which ought to be sort of a teaser to get going on what's about to happen. On February 27th, 1996, 27th, WGBH television will present a NOVA program entitled Kidnapped by Aliens? With an apparent question mark at the end of that, which outrageously distorts the nature of the UFO abduction phenomenon. It's fair to say that as a result of this show, NOVA has abandoned its right to be thought of as either objective, balanced, or scientific. What NOVA presented in its program on the abduction phenomenon was a, quote, deliberate mangling of the truth, a polemic having absolutely nothing to do with the scientific investigation of the available data. Typically, on a show filled with hostile authority figures with little or no acquaintance with the case material, Astronomer Carl Sagan, essentially stated he believed all abduction accounts could be explained as delusions or hallucinations. Nova was obviously unconcerned that Dr. Sagan, whose uninformed opinion on the subject is well known, has yet to mount a serious investigation into even one abduction report. This Nova UFO program was designed to air during sweeps week, the period when the ratings war is at its hottest. That's quite lazy. Producers chose to begin the show in the most sensational tabloid style imaginable with eerie music, foggy reenactments and spooky lights suggesting that Nova now sees itself as going head to head with Hard Copy and Entertainment Tonight. That's from the man you're about to hear about, from Budd Hopkins. And so that gives you some idea of The degree of, well, I'll let Budd put the word to it. I don't know what he would say. Anger, disappointment, we'll get the lead out on that in just a moment. That's what's coming up, and with Budd, the apparent subject of a part of the NOVA examination, and somebody in close contact with Budd Hopkins, and we will call him by his first name only, John. My presumption is you'll hear or hear about John on the program. So all of that coming up in just a moment. And by the way, I've also got something from Gordon-Michael Scallion, which we'll get on afterward. For fairly serious message for you all. Yes, in office and what they're off. Please and the person we are going to call John. So first of all, Budd, are you there?
 
 [00:05:00] Budd Hopkins:  
 I certainly am.
@@ -566,16 +566,46 @@ We love you down here, Art.
 Thank you.
 
 [01:08:37] Caller 1:  
-And appreciate your program. Mr. Hopkins, I'm reading the book Abducted! by Debbie Jordan and Kathy Mitchell and it's a great comfort to me. I had an experience in 1966 when I was 12 years old. And I had a witness with me, my grandmother. And around 1980, I had the misfortune of talking with Dr. Philip Klass.
+And appreciate your program. Mr. Hopkins, I'm reading the book Abducted! by Debbie Jordan and Kathy Mitchell and it's a great comfort to me. I had an experience in 1966 when I was 12 years old. And I had a witness with me, my grandmother. And around 1980, I had the misfortune of talking with Dr. Philip Klass. And-
 
-[01:09:14] Art Bell:  
-You've given him a promotion. He's not a doctor. He's simply a print journalist with no expertise.
+[01:09:14] Budd Hopkins:  
+You've given him a promotion. He's not a doctor.
 
-[01:09:36] Caller 1:  
-He reassured me that it was a weather balloon that I saw. Of course, I was greatly relieved at that point. He answered all my questions everything i wanted to know about this incident and i matured and did some reading and realized that there was no way that this was a weather balloon that i saw and uh actually my grandmother recalled we weren't able to move, and there was missing time, and the weather balloons tend to do that.
+[01:09:17] Caller 1:  
+I'm-
+
+[01:09:18] Budd Hopkins:  
+He's simply a print journalist with no expertise.
+
+[01:09:23] Caller 1:  
+All right.
+
+[01:09:24] Budd Hopkins:  
+But, uh-
+
+[01:09:24] Caller 1:  
+Well, very well.
+
+[01:09:25] Art Bell:  
+And with a big agenda, I would like to add to that.
+
+[01:09:27] Budd Hopkins:  
+Right.
+
+[01:09:27] Art Bell:  
+I interviewed him.
+
+[01:09:28] Budd Hopkins:  
+And what was your conversation?
+
+[01:09:28] Caller 1:  
+And so he reassured me. This was on a talk radio program in the Bay Area, San Francisco. And he reassured me that it was a weather balloon that I saw. Of course, I was greatly relieved at that point. He answered all my questions, everything I wanted to know about this incident. And I matured and did some reading and realized that there was no way that this was a weather balloon that I saw. And, uh, actually my grandmother recalled we weren't able to move, and there was missing time. And, uh-
+
+[01:10:09] Budd Hopkins:  
+The weather balloons tend to do that.
 
 [01:10:12] Art Bell:  
-All right, look, thank you very much, ma'am, but I want to ask you this. In America, or in the world, what is the best evidence or compilation of numbers, how many people have had or claim to have had experiences?
+All right, look, thank you very much, ma'am. Budd, I want to ask you this. In America, or in the world, what is the best evidence or compilation of numbers, how many people have had or claim to have had experiences?
 
 [01:10:29] Budd Hopkins:  
 Well, we don't really know. It's never been a really careful compilation of everyone's case material. But in terms of the Roper survey, which I was involved with, with Dr. David Jacobs and others, and Dr. John Mack was involved in it too, by asking carefully worded questions and not mentioning abduction, but mentioning the kinds of symptoms that abductees commonly report, we came out with a very staggeringly high figure, perhaps as many as 1 in 50 Americans reporting experiences - strange, odd personal experiences such as periods of missing time with no explanation, etc. That are the kinds of things abductees report. So we have no absolute accurate measurement, of course, but the numbers are staggeringly high.

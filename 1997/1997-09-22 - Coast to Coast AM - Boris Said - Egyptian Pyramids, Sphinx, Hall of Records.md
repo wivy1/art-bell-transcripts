@@ -689,7 +689,7 @@ I mean, that was covered over every night, and you know, that was not an excavat
 Of course not.
 
 [01:11:51] Boris Said:  
-But that's when the thing that's when the as they say the is hit the fan because that's when we found out some extraordinary stuff. At that point, when we went to the inspector and said, look, we'd like you to look at this radar test. We'd like to do a comparative test somewhere where you know there's a tunnel.
+But that's when the thing- That's when the- As they say, the... the... it hit the fan, because that's when we found out some extraordinary stuff. At that point, when we went to the inspector and said, look, we'd like you to look at this radar test. We'd like to do a comparative test somewhere where you know there's a tunnel.
 
 [01:12:11] Art Bell:  
 Sure.
