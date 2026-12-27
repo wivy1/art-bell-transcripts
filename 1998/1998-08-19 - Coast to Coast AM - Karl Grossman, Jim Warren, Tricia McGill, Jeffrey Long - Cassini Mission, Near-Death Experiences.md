@@ -1916,13 +1916,19 @@ Important questions we could ask, and that really is. And it goes back to why. W
 Yep.
 
 [02:25:49] Tricia McGill:  
-They don't worry about dying all the time. My cat does not worry. Walk around worrying about.
+They don't worry about dying all the time. My cat does not worry- walk around worrying about-
 
 [02:25:55] Art Bell:  
 That's right.
 
 [02:25:55] Tricia McGill:  
-What's going to happen to it when it dies? At least we think it. We think it doesn't. At least we. That's right. We don't know for fact what my cat's thinking half the time she's asleep. But anyway, we just don't feel that animals like rabbits out in the forest are worried about necessarily dying. They may try to get away from that hawk, of course.
+What's going to happen to it when it dies?
+
+[02:25:57] Art Bell:  
+At least we think it- We think it doesn't.
+
+[02:25:59] Tricia McGill:  
+At least we- That's right. We don't know for fact what my cat's thinking half the time she's asleep. But anyway, we just don't feel that animals like rabbits out in the forest are worried about necessarily dying. They may try to get away from that hawk, of course.
 
 [02:26:18] Art Bell:  
 Yeah.
@@ -2594,7 +2600,25 @@ I just fought it. It was a very-I had been going through a great deal of trauma 
 Dr. McGill, have you heard stories like this?
 
 [02:58:59] Tricia McGill:  
-Oh, yes. Sharon, I got a chance to talk to her on the break a little bit, although we had to scream a lot. Yeah, there's been lots of cases. I don't even know where to start. There's so many cases of that where people have been absolutely guided by some mysterious force, a hand, a gentle nudge. I myself was saved from imminent death in a horrible wreck by the most mysterious magic. Do I have time to talk about that? Yep. Okay, quickly. I was coming back from a ski trip with my husband. Okay. I stopped in the Denny's. We had lunch. I left, and just as I was pulling out of the Denny's, I said, "Oh my gosh, I can't find my prescription sunglasses. I have to run back in and look for them." I looked everywhere, couldn't find them. Jumped back in the car. That took about a total four minutes.
+Oh, yes. Sharon, I got a chance to talk to her on the break a little bit, although we had to scream a lot.
+
+[02:59:06] Art Bell:  
+Yeah. Mm-hmm.
+
+[02:59:07] Tricia McGill:  
+Yeah, there's been lots of cases. I don't even know where to start. There's so many cases of that where people have been absolutely guided by some mysterious force, a hand, a gentle nudge. I myself was saved from imminent death in a horrible wreck by the most mysterious magic. Do I have time to talk about that?
+
+[02:59:30] Art Bell:  
+Yep.
+
+[02:59:31] Tricia McGill:  
+Okay, quickly. I was coming back from a ski trip with my husband. Okay. I stopped in the Denny's. We had lunch. I left, and just as I was pulling out of the Denny's, I said, "Oh my gosh, I can't find my prescription sunglasses. I have to run back in and look for them."
+
+[02:59:47] Art Bell:  
+Mm-hmm.
+
+[02:59:47] Tricia McGill:  
+I looked everywhere, couldn't find them. Jumped back in the car. That took about a total four minutes.
 
 [02:59:51] Art Bell:  
 Right.

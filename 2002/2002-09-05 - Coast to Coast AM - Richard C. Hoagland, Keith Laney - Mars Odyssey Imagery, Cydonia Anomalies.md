@@ -161,10 +161,22 @@ What everyone is seeing, and what Keith is going to come on in the next hour and
 All right.
 
 [00:10:53] Richard C. Hoagland:  
-Back to your central question: What do we see? What is down there? Yep. Well, the whole reason for taking an infrared picture is because it isn't a black and white. It isn't a surface scan. It isn't looking merely at the top of Mars. But if you pick the right bands, if you pick the right wavelengths, you basically can get penetration into and beneath the surface of another planet.
+Back to your central question: What do we see? What is down there?
+
+[00:10:57] Art Bell:  
+Yep.
+
+[00:10:58] Richard C. Hoagland:  
+Well, the whole reason for taking an infrared picture is because it isn't a black and white. It isn't a surface scan. It isn't looking merely at the top of Mars. But if you pick the right bands, if you pick the right wavelengths, you basically can get penetration into and beneath the surface of another planet.
 
 [00:11:17] Art Bell:  
-All right, infrared photography. Richard looks for heat signatures, or looks for difference in heat. In other words, if there's something going right, but generally that's the.
+All right, infrared photography, Richard, looks for heat signatures, or looks for difference in heat. In other words, if there's something-
+
+[00:11:25] Richard C. Hoagland:  
+It depends on the band.
+
+[00:11:27] Art Bell:  
+If there's something- Go on. Right, but generally that's the-
 
 [00:11:29] Richard C. Hoagland:  
 Well, if you're looking at shortwave infrared, it's basically light a little longer in wavelength than is reflection.

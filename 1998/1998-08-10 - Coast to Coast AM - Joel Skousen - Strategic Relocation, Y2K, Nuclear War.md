@@ -245,7 +245,13 @@ But you want to remember, there's a reason for that. It's not that they don't ha
 Why is this not being reported? In other words, as you point out, the mainstream press never mentions Russia anymore. As you point out, they depict them as benign. You're saying BS. They're not paying their people. They're developing weapons of mass destruction.
 
 [00:24:31] Joel Skousen:  
-They are. I mean, look at this complete underground nuclear complex, factories and live-in factories and conditions the size of the entire Washington D.C. metroplex, underground in the Ural Mountains, reported by the New York Times about a year and a half ago, and our yes-men intelligence community made excuses that this was totally defensive. It's just laughable the degree to which the administration will go to protect it. But you see, that tells you something. When you look at how much they're protecting it, look in contrast. For example, one little violation from Saddam Hussein for not letting a few inspectors in, and we raised the entire specter of war, don't we? Correct. Russia has never let our inspectors in. Has been in total violation of numerous treaties for years. Do we complain? Do we threaten war? Do we even say there's a problem? You see, what I'm saying is the cover-up always tells you something.
+They are. I mean, look at this complete underground nuclear complex, factories and live-in factories and conditions the size of the entire Washington D.C. metroplex, underground in the Ural Mountains, reported by the New York Times about a year and a half ago, and our yes-men intelligence community made excuses that this was totally defensive. It's just laughable the degree to which the administration will go to protect it. But you see, that tells you something. When you look at how much they're protecting it, look in contrast. For example, one little violation from Saddam Hussein for not letting a few inspectors in, and we raised the entire specter of war, don't we?
+
+[00:25:13] Art Bell:  
+Correct.
+
+[00:25:14] Joel Skousen:  
+Russia has never let our inspectors in. Has been in total violation of numerous treaties for years. Do we complain? Do we threaten war? Do we even say there's a problem? You see, what I'm saying is the cover-up always tells you something.
 
 [00:25:29] Art Bell:  
 What you're saying, if I can cut through, and I think I can, I think what you're saying is that we are actually in league with the Russians in hiding the fact that a nuclear exchange, and I presume that's what you're talking about, between Russia and the U.S. is, according to you, not only possible but perhaps probable.

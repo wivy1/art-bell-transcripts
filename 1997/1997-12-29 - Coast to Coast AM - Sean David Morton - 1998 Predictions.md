@@ -2213,10 +2213,10 @@ Oh yes.
 So as long as they continue along the lines of it being a medicinal herb, but the laws against that are going to collapse as these organized structures are going to collapse. We shouldn't be speaking in terms of destruction anymore. We should be thinking in terms of de-structuring because all of this is about to become de-structured all around you.
 
 [03:02:49] Art Bell:  
-All right. First-time caller line. You're on the air with Sean David Morton.
+All right. First-time caller line. You're on the air with Sean David Morton. Hello.
 
 [03:02:54] Caller 20 (Chip):  
-Hello. Thank you. This is Chip from Kansas City.
+Thank you. This is Chip from Kansas City.
 
 [03:02:56] Art Bell:  
 Hey, Chip.
@@ -2234,28 +2234,40 @@ Hey, how about those Chiefs?
 Well, yeah, I have a hundred push-up bet. They're not going to make it to the Super Bowl.
 
 [03:03:07] Sean David Morton:  
-Okay, well, I think they'll make it this year.
+Okay, well, I think they'll make it this year, but that's-
 
-[03:03:09] Caller 20 (Chip):  
-The Chiefs are not going to make.
-
-[03:03:10] Sean David Morton:  
-I think the Chiefs are the next most likely to make it. Myself.
+[03:03:09] Art Bell:  
+The Chiefs are not going to make- I think the Chiefs are the next most likely to make it myself.
 
 [03:03:13] Caller 20 (Chip):  
 Well, I'm going to do a hundred push-ups if they make it.
 
-[03:03:17] Sean David Morton:  
-Really? Really? But send me a video. Ah, it's not the sports channel.
+[03:03:17] Art Bell:  
+Really?
+
+[03:03:18] Caller 20 (Chip):  
+Really. But I will-
+
+[03:03:19] Art Bell:  
+Send me a video.
+
+[03:03:22] Sean David Morton:  
+All right, it's not the sports channel.
 
 [03:03:23] Caller 20 (Chip):  
-Well, I didn't. The key is I didn't tell them I'm going to do it all at one time.
+Well, I didn't-
 
-[03:03:27] Art Bell:  
+[03:03:23] Sean David Morton:  
+Anyway-
+
+[03:03:25] Caller 20 (Chip):  
+The key is I didn't tell them I'm going to do it all at one time.
+
+[03:03:27] Sean David Morton:  
 Oh, there we go.
 
 [03:03:29] Caller 20 (Chip):  
-I'll stretch about over it.
+I'll stretch 'em out over a year.
 
 [03:03:31] Art Bell:  
 All right. Anyway, do you have a question?

@@ -529,10 +529,22 @@ Do you have a ghost story for us?
 I certainly do, sir.
 
 [00:36:38] Art Bell:  
-Let her in.
+Let her rip.
 
 [00:36:38] Caller 8:  
-I have. Okay. So, I was in my house in Plymouth, New Hampshire, where I actually rented the apartment above an accounting office, and at one night at about 10 o'clock at night, all of a sudden I heard some loud noise, which sounded like somebody was down there slamming one of the doors. Then I heard what sounded like somebody going into a file cabinet and just ripping through the files, like you could just hear papers flying through. Yep. And then, and I was scared. I said, "Well, I'm-" I yelled down to it. I said, "Who's down there?" And I said, "I have a gun up here." And no response. Just started tearing through them even more. So I went and I called the local police. They showed up in three minutes. The noise stopped pretty much right as they showed up. I went out and, you know, greeted them and they were like, "Well, what's going on?" And they went and they checked all the doors to make sure nobody had broken in. And then, you know, sure enough, they said, "Oh, there's nobody in there." They shine their lights in there, whatever, and they left. Well, the next morning, or later that night, I heard nothing more. But then you know, the next morning, the accountant came in and said- I went down there and said to her- this was my landlord. I said, you know, "I thought I have to tell you, I called the police last night. I thought someone had broken in and been going through your files." She was like, "Well, nothing's out of order." And she's like, "That's really weird because I couldn't tell. It felt like somebody was holding the door when I tried to come in this morning."
+I have. Okay. So, I was in my house in Plymouth, New Hampshire, where I actually rented the apartment above an accounting office, and at one night at about 10 o'clock at night, all of a sudden I heard some loud noise, which sounded like somebody was down there slamming one of the doors. Then I heard what sounded like somebody going into a file cabinet and just ripping through the files, like you could just hear papers-
+
+[00:37:07] Art Bell:  
+Yep.
+
+[00:37:08] Caller 8:  
+Flying through.
+
+[00:37:08] Art Bell:  
+Yep.
+
+[00:37:09] Caller 8:  
+And then, and I was scared. I said, "Well, I'm-" I yelled down to it. I said, "Who's down there?" And I said, "I have a gun up here." And no response. Just started tearing through them even more. So I went and I called the local police. They showed up in three minutes. The noise stopped pretty much right as they showed up. I went out and, you know, greeted them and they were like, "Well, what's going on?" And they went and they checked all the doors to make sure nobody had broken in. And then, you know, sure enough, they said, "Oh, there's nobody in there." They shine their lights in there, whatever, and they left. Well, the next morning, or later that night, I heard nothing more. But then you know, the next morning, the accountant came in and said- I went down there and said to her- this was my landlord. I said, you know, "I thought I have to tell you, I called the police last night. I thought someone had broken in and been going through your files." She was like, "Well, nothing's out of order." And she's like, "That's really weird because I couldn't tell. It felt like somebody was holding the door when I tried to come in this morning."
 
 [00:38:16] Art Bell:  
 Oh, really?

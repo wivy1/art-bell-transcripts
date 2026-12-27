@@ -179,7 +179,13 @@ Yeah, well, they're saying ninety-four on their narrator, and they're displaying
 Well, maybe they launched a few things we didn't notice. Who knows?
 
 [00:13:57] Caller 3 (John):  
-I-I can't account for it. And I thought, well, maybe somebody's got a knowledge, and maybe Richard might have a knowledge. The curious thing to me that Richard's research on the actual position, because when they're going on this on the Earth views in the daylight or on the low light imaging camera, they're not telling you where they're at. There's no narrative usually, right? So you're kind of in the dark as an individual watching this over exactly where you're at.
+I-I can't account for it. And I thought, well, maybe somebody's got a knowledge, and maybe Richard might have a knowledge. The curious thing to me that Richard's research on the actual position, because when they're going on this on the Earth views in the daylight or on the low light imaging camera, they're not telling you where they're at. There's no narrative usually.
+
+[00:14:15] Art Bell:  
+Right.
+
+[00:14:16] Caller 3 (John):  
+So you're kind of in the dark as an individual watching this over exactly where you're at.
 
 [00:14:21] Art Bell:  
 Well, Richard, with regard to the Australian city, did a great deal of research and narrowed it down to Australia. They know exactly now where they were and what they were looking at. And you have to see this; it is the most remarkable footage I have ever seen. Period.
@@ -188,10 +194,22 @@ Well, Richard, with regard to the Australian city, did a great deal of research 
 I'd like to see it myself. I've got some of the other missions that Hamilton's furnished me.
 
 [00:14:43] Art Bell:  
-I understand. I'm holding this right now. With respect for Richard Hoagland, I would love to make an AVI file of it and upload it. And if he gives me permission, I will.
+I understand. I'm holding this right now. With respect for Richard Hoagland, I would love to make an AVI file of it and upload it.
+
+[00:14:52] Caller 3 (John):  
+Mm-hmm.
+
+[00:14:53] Art Bell:  
+And if he gives me permission, I will.
 
 [00:14:56] Caller 3 (John):  
-Yeah, I understand. Tom King's Otney Chapter House has got four minutes of it on his homepage. Oh, does he? Yes, because when I sent the copy to Bill,
+Yeah, I understand. Tom King's Otney Chapter House has got four minutes of it on his homepage.
+
+[00:15:02] Art Bell:  
+Oh, does he?
+
+[00:15:03] Caller 3 (John):  
+Yes, because when I sent the copy to Bill, he-
 
 [00:15:06] Art Bell:  
 Is it of what I'm talking about?
@@ -200,10 +218,10 @@ Is it of what I'm talking about?
 No, it's of the STS-80.
 
 [00:15:10] Art Bell:  
-Yeah, I know of the Australian city,
+Yeah, I know, of the Australian city.
 
-[00:15:13] Caller 3 (John):  
-But it's from the content that I sent.
+[00:15:12] Caller 3 (John):  
+Yeah. But it's from the content that I sent.
 
 [00:15:15] Art Bell:  
 Okay.

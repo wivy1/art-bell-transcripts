@@ -227,10 +227,16 @@ Hey, check out what somebody sent me. They sent me a computer file of this. Talk
 Hi. How are you? I thought we might move on to straight on to the Clinton sex scandal stuff, if that's okay with you. Unless you've got anything else you'd rather move to first.
 
 [00:20:37] Art Bell:  
-No, no, no, no. Sex scandal.
+No, no, no, no. Sex scandal. Sex scandal. Let's do it.
 
 [00:20:39] David John Oates:  
-Sex scandal. Everyone likes sex scandals, don't they? Yes. Let's look at a couple of reversals on Hillary to start off with. This is her famous interview on the Today Show where she made her comment about a right-wing conspiracy.
+Everyone likes sex scandals, don't they?
+
+[00:20:42] Art Bell:  
+Yes.
+
+[00:20:43] David John Oates:  
+Let's look at a couple of reversals on Hillary to start off with. This is her famous interview on the Today Show where she made her comment about a right-wing conspiracy.
 
 [00:20:51] Art Bell:  
 Ah, yes.
