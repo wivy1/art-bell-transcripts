@@ -1267,10 +1267,10 @@ You would pass the test.
 Well, okay then. So, oh, so that's just saying they don't want you drunk at work. So what?
 
 [01:16:42] Caller 16:  
-Well, true, but also, even if you did take a swig of some kind of mouthwash with alcohol, that could test positive. But it's zero tolerance in the airline industry. If you were tested positive or refused to test, you would be out of a job. I'm
+Well, true, but also, even if you did take a swig of some kind of mouthwash with alcohol, that could test positive. But it's zero tolerance in the airline industry. If you were tested positive or refused to test, you would be out of a job.
 
 [01:16:56] Art Bell:  
-Sorry, I don't have a problem with that.
+I'm sorry, I don't have a problem with that.
 
 [01:16:58] Caller 16:  
 But

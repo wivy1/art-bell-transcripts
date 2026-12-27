@@ -422,19 +422,43 @@ These were from sources within the company.
 So in other words, he was sick of North America.
 
 [00:31:45] David Giammarco:  
-Possibly, possibly. So he left for Europe, is what we heard. So I asked her today. Well, I said, is Brian here in the country or is he in Europe? And she said, Oh no, he's here. And I said, Oh, because I heard he left for Europe. And then she said, Well, maybe he's traveling. I don't know. So even she didn't want to reveal where he was. But so that's how it was left. So I'll be following up and seeing. And I said to her, you know, it's a shame. I said he's had, you know, he has the number one movie over the weekend. So you know, it'd be great to get him on the phone at least, talk to him about this movie, and you know. So she said, "Well, you know, we'll see what we can do," and it was sort of left at that.
+Possibly, possibly. So he left for Europe, is what we heard.
+
+[00:31:48] Art Bell:  
+I see.
+
+[00:31:48] David Giammarco:  
+So I asked her today. Well, I said, "Is Brian here in the country or is he in Europe?" And she said, "Oh no, he's here." And I said, "Oh, because I heard he left for Europe." And then she said, "Well, maybe he's traveling, I don't know." So even she didn't want to reveal where he was. But so that's how it was left. So I'll be following up and seeing. And I said to her, you know, it's a shame. I said he's had, you know, he has the number one movie over the weekend. So you know, it'd be great to get him on the phone at least, talk to him about this movie, and you know. So she said, "Well, you know, we'll see what we can do," and it was sort of left at that.
 
 [00:32:21] Art Bell:  
 Well, gee, what do we imagine, David? Could he be hiding from bad reviews that came out initially, or could he be really pissed off about something? Something he wasn't allowed to put in the movie that he wanted to.
 
 [00:32:36] Richard C. Hoagland:  
-Yeah, but the thing is, or if you go to the Time Magazine piece, which you know also is available on your site under my name, he says there are parts of it that are lyrical, that are beautiful, and the ending is exactly what you'd want. And I mean, it's a very positive review for this film.
+Yeah, but the thing is, Art, if you go-
+
+[00:32:37] Art Bell:  
+Or-
+
+[00:32:38] Richard C. Hoagland:  
+If you go to the Time Magazine piece, which-
+
+[00:32:40] Art Bell:  
+Yeah.
+
+[00:32:40] Richard C. Hoagland:  
+You know, also is available on your site-
+
+[00:32:43] Art Bell:  
+That's right.
+
+[00:32:43] Richard C. Hoagland:  
+Under my name, he says there are parts of it that are lyrical, that are beautiful, and the ending is exactly what you'd want. And I mean, it's a very positive review for this film.
 
 [00:32:53] Art Bell:  
 Well, he did use the word silly as well.
 
 [00:32:56] Richard C. Hoagland:  
-But there are silly parts of every movie, all right. I mean, we can start talking about all kinds of other movies. That doesn't make the whole.
+But there are silly parts of every movie, all right. I mean, we can start talking about all kinds of other movies. That doesn't make the whole film bad.
 
 [00:33:03] Art Bell:  
 No, but there were a lot of things wrong with this movie, and I outlined a few for you that I thought were wrong.

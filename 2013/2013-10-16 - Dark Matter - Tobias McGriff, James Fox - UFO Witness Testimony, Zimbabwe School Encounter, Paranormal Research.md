@@ -642,10 +642,28 @@ Yes, yes, yes, I remember that, and you just made me remember something that I'v
 Right.
 
 [01:48:30] James Fox:  
-A couple of days ago, and we had to talk kind of hypotheticals because you know obviously his position. I know he campaigned for Obama. He's very well connected, very high. I mean, it was really kind of funny actually. At the beginning of each interview, we say you know, can you state your name and talk a little bit about yourself and what you've done, and you know, he's like, well, I'm McPeak, and he spells his name out, and he says, well, you know, my job, I had a million people working for myself, I had this budget, and I think he said either in the hundreds of billions or one point something trillion, I can't, it was un, it was astronomical, right, and I have to, you know, brief the president, and thinking, wow, so we're talking hypotheticals, and I said, well, you know, if this happened, would that be considered, you know, could you think if the accounts to be believed, would you, you know, and he first of all said, you know, if any of the accounts are to be believed, then there's nothing in the United States Air Force or the military that he knows of, categorical sweeping statement, nothing that could be accounted for these machines that were reported since last 65, 70 years. Absolutely nothing. Then he said, you know, if these reports were believed and if you know, as the Air Force has full control or theoretically full control of our airspace, if there was an unidentified something that would not identify itself, jets would be scrambled and if they were unable to intercept, unable to determine what that was, that would be remain classified. And he said that. So then I, towards the end of the interview, because I didn't want to scare him off, I said, well, what about Roswell? And I thought he would just say, oh, you know, nothing. Yeah. And I said, well, because apparently those what files are missing or something. He said, no, no, they're all there. He said, I actually looked into that when I became Joint Chief of staff. Top, I said, really. He said, Yeah, there were thousands of documents, thousands. Kind of almost.
+A couple of days ago, and we had to talk kind of hypotheticals because you know obviously his position. I know he campaigned for Obama. He's very well connected, very high. I mean, it was really kind of funny actually. At the beginning of each interview, we say you know, can you state your name and talk a little bit about yourself and what you've done, and you know, he's like, well, I'm McPeak, and he spells his name out, and he says, well, you know, my job, I had a million people working for myself, I had this budget, and I think he said either in the hundreds of billions or one point something trillion, I can't, it was un, it was astronomical, right, and I have to, you know, brief the president, and thinking, wow, so we're talking hypotheticals, and I said, well, you know, if this happened, would that be considered, you know, could you think if the accounts to be believed, would you, you know, and he first of all said, you know, if any of the accounts are to be believed, then there's nothing in the United States Air Force or the military that he knows of, categorical sweeping statement, nothing that could be accounted for these machines that were reported since last 65, 70 years. Absolutely nothing. Then he said, you know, if these reports were believed and if you know, as the Air Force has full control or theoretically full control of our airspace, if there was an unidentified something that would not identify itself, jets would be scrambled and if they were unable to intercept, unable to determine what that was, that would be remain classified. And he said that. So then I, towards the end of the interview, because I didn't want to scare him off, I said, well, what about Roswell? And I thought he would just say, oh, you know, nothing.
+
+[01:50:04] Art Bell:  
+Yeah.
+
+[01:50:04] James Fox:  
+And I said, well, because apparently those what files are missing or something. He said, no, no, they're all there. He said, I actually looked into that when I became Joint Chief of staff. Top, I said, "Really?" He said, "Yeah, there were thousands of documents, thousands." Kind of almost-
 
 [01:50:22] Art Bell:  
-Wait a minute! Wait a minute! Wait a minute! Schiff was going after them. He was told officially, told by the government, that they appeared to have been destroyed some time ago.
+Mm.
+
+[01:50:23] James Fox:  
+I promise-
+
+[01:50:23] Art Bell:  
+Wait a minute! Wait a minute! Wait a minute! Schiff was going after them.
+
+[01:50:27] James Fox:  
+Yep.
+
+[01:50:27] Art Bell:  
+He was told officially, told by the government, that they appeared to have been destroyed some time ago.
 
 [01:50:33] James Fox:  
 General McPeak said they were all there. That he went and saw them. He did not have the time to go through them, but there were thousands. I have this on camera. There were thousands.

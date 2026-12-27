@@ -118,10 +118,10 @@ All right, Stan, let's rock. You're talking with this fellow in a bookstore, and
 [00:24:05] Stan Deyo:  
 Well, we asked the same questions after we got out of the place.
 
-It was surely a random meeting. There was no question about it being anything other than that. But he was well spoken, nicely dressed, older man, and there was even a little pin on his lapel that was off of the *Kitty Hawk*. That's not Army; that's Navy, obviously. But Holly
+It was surely a random meeting. There was no question about it being anything other than that. But he was well spoken, nicely dressed, older man, and there was even a little pin on his lapel that was off of the *Kitty Hawk*. That's not Army; that's Navy, obviously. But-
 
 [00:24:31] Art Bell:  
-Said he claimed a secret background of some sort.
+Holly said he claimed a secret background of some sort.
 
 [00:24:34] Stan Deyo:  
 Well, yeah, some of the things that he told me and told us, I knew myself were not widely known, and so I suppose I have to say, it's possible because what he says fits in with you know what a lot of people have been on your program talking about the future for the United States have been saying.
@@ -130,10 +130,19 @@ Well, yeah, some of the things that he told me and told us, I knew myself were n
 All right. All of that said, then what did he say?
 
 [00:24:57] Stan Deyo:  
-Well, he Holly asked him, you know, oh, how do you know about the wind roses and stuff? And he says, oh, we saw them in our research information gathering. And she says, we who's that? And he said he got a little bit kind of lower voice. And he said, I used to work in Army Intelligence. In fact, I was working for Stormin' Norman in the Gulf War One.
+Well, he- Holly asked him, you know, "Oh, how do you know about the wind roses and stuff?" And he says, "Oh, we saw them in our research and information gathering." And she says, "We? Who's that?" And he said- he got a little bit kind of lower voice. And he said, "I used to work in Army Intelligence. In fact, I was working for Stormin' Norman in the Gulf War One."
+
+[00:25:16] Art Bell:  
+Mm-hmm.
 
 [00:25:17] Stan Deyo:  
-So I thought, oh yeah. Anyway, he says we were running scenarios, war games here on American soil for future conflicts here on our soil, and something that we saw, and I won't explain any further than that, he said, told us that we needed to withdraw all the wind maps for the major cities of the United States. And we said, "Oh, you mean like for biological warfare stuff and nukes?" And he said, "No, for another reason." And we couldn't get that out of him. And he said, We studied things like tsunamis and coastal subsidence, sudden subsidence due to earthquake activity. And he said, You'll notice that we had signs put up all along the west coast saying this is a tsunami flood area, caution. And so when we give the warning, that people won't go into those areas.
+So I thought, oh yeah. Anyway, he says we were running scenarios, war games here on American soil for future conflicts here on our soil, and something that we saw, and I won't explain any further than that, he said, told us that we needed to withdraw all the wind maps for the major cities of the United States.
+
+[00:25:40] Art Bell:  
+Hmm.
+
+[00:25:41] Stan Deyo:  
+And we said, "Oh, you mean like for biological warfare stuff and nukes?" And he said, "No, for another reason." And we couldn't get that out of him. And he said, We studied things like tsunamis and coastal subsidence, sudden subsidence due to earthquake activity. And he said, You'll notice that we had signs put up all along the west coast saying this is a tsunami flood area, caution. And so when we give the warning, that people won't go into those areas.
 
 [00:26:10] Art Bell:  
 You know, I haven't seen those. On the other hand, I don't spend a lot of time at the coast. But a lot of our listeners say along the California, Oregon, Washington coast, you're saying they should be on the lookout that they would see some signs. What do they look like? Do you know?
