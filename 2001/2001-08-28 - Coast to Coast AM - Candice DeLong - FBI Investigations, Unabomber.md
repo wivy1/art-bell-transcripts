@@ -368,10 +368,10 @@ I saw the movie.
 Yeah, you know, just in case anyone hasn't, you know.
 
 [00:25:00] Art Bell:  
-And these things just decided to turn on humans, and they picked them off one by one. It was horrible.
+And these things just decided to turn on humans, and they picked them off one by one by one by one. It was horrible.
 
 [00:25:08] Caller 4:  
-About death count was just tremendous.
+Mm. About- death count was just tremendous.
 
 [00:25:11] Art Bell:  
 Yeah, I saw the movie, sir, and I appreciate the call. You're absolutely right. For anybody out there willing to listen, the behavior of animals is odd right now. Can you deny that? I don't think so. Speaking of animals, I have got a really, really, really, really, really cute picture on my webcam right now that I got tonight. First time ever, I got both of my pinky cats. Meaning, I've got a picture of myself holding Comet. He's the one on the left with his ears back, and Yeti, our darling new one, on the right, and they're together. And taking a picture like that with those two is a flesh-threatening experience. But I did get them to calm down and pay attention. Now, Comet, you know, if you get a camera, any kind of thing that looks like a camera within 20 feet of Comet, he'll be gone like you know the speeding bullet after Superman. I mean, he's just gone. He knows a camera, but he doesn't know my webcams, 'cause they're always there, and he hasn't figured out their cameras yet. So it's the only way I've ever, in recent years, been able to get a picture of Comet. He's one on the left, totally feral. The one on the right is our new little monster named Yeti. He's something else. But I got them both in one photograph. It's on my webcam right now. If you go to my website at `artbell.com`, click on program, and what is it? It says there program, and then Art Bell Studio Cam. You'll see the picture I took at 9:49 Pacific time, just a few minutes ago, actually, on the international line. You are on the air. Where are you, pray tell?
@@ -2528,7 +2528,7 @@ How much would you say the agency is moved by the media?
 I think when the media gets involved in any case, there's you know they can become media. The case can become media driven. That's not always bad. Case in point: the case in the news right now, the Chandra Levy case. I think, but for the media, Chandra Levy would just be another missing person, and this investigation that we've got going wouldn't have happened. And I believe, despite you know everyone in the world saying you're wrong, you're wrong, you're wrong, I believe this case is going to be solved. I don't know that it's going to be solved tomorrow.
 
 [02:32:57] Art Bell:  
-Yeah, I was.
+Yeah, I was gonna ask now-
 
 [02:32:58] Candice DeLong:  
 But I think we are going to know what happened.
@@ -2537,16 +2537,28 @@ But I think we are going to know what happened.
 Whether you think it'll actually come to a conclusion,
 
 [02:33:02] Candice DeLong:  
-I'm sorry, when or
+I'm sorry, when or-
 
 [02:33:04] Art Bell:  
-No, no, not when. You couldn't know that. But you already answered the question. Now, whether it will ever come to a conclusion,
+No, no, not when.
+
+[02:33:05] Candice DeLong:  
+Or do I?
+
+[02:33:05] Art Bell:  
+You couldn't know that. But you already answered the question. Now, whether it will ever come to a conclusion,
 
 [02:33:10] Candice DeLong:  
 I believe it will.
 
 [02:33:11] Art Bell:  
-Okay, I believe it will. Let's take a couple of calls. Wildcard line, you're on the air with Candice DeLong and Art Bell. Good morning.
+Yeah. Okay.
+
+[02:33:12] Candice DeLong:  
+I believe it will.
+
+[02:33:12] Art Bell:  
+Let's take a couple of calls. Wildcard line, you're on the air with Candice DeLong and Art Bell. Good morning.
 
 [02:33:17] Caller 10:  
 Is that me?
@@ -2555,7 +2567,7 @@ Is that me?
 That's you.
 
 [02:33:19] Caller 10:  
-Yeah, I have an observation and a question. You know, I'm sure. You know, when the ATF hit Waco, that they had their video cameras running to show essentially how they were going to. And this is a quote on you. They were going to legally exercise a search warrant. Of course, people came out of Waco. Says that the Unabomber. Offered on its own expense to X-ray all the weapons, remains that were there to determine whether or not there was anything illegal, and the federal government wouldn't have it. Now, I think that until this is resolved, I think that we really fear a Gestapo-like federal agency. I mean, the kind of thing that happened down there, we never even heard of coming out of Nazi Germany.
+Yeah, I have an observation and a question. You know, I'm sure. You know, when the ATF hit Waco, that they had their video cameras running to show essentially how they were going to. And this is a quote on you. They were going to legally exercise a search warrant. Of course, people came out of Waco says that Koresh met them at the door and was met with a hail of bullets. Now, you know, they bulldozed the thing afterward. They had a video clip, and this was discussed on Art Bell's KDWN show way back when. But anyway, in that video clip, it showed this modified tank chassis delivering your CS, hitting the upwind corner of that building. And there was a light in the upper window. That light went down, and a few seconds later, flames came up. Now, ma'am, I don't know how much research you've done on this, but, you know, a conspiracy law not only applies, in my opinion, to we as individuals, but also to people who are involved in this sort of thing. And the National Rifle Association offered on its own expense to X-ray all the weapons, remains that were there to determine whether or not there was anything illegal, and the federal government wouldn't have it. Now, I think that until this is resolved, I think that we really fear a Gestapo-like federal agency. I mean, the kind of thing that happened down there, we never even heard of coming out of Nazi Germany.
 
 [02:34:55] Art Bell:  
 All right. Well, now that man is representative of a lot of thought in the country about that incident, whether it's justified or not. That's the way it turned out, and there's a lot of people who believe as that man believes, and that had to have hurt. You know, it hurt everybody. There was an innocent time in America. I grew up in it in the '50s, and God, you know, when the FBI would come out and announce the capture of some fugitive that they'd been after for a long time, man, you could take that to the bank. The American people would believe the FBI, boom, boom, boom, boom, just like that. Even though Edgar Hoover was there, we just we believed every single word with good reason, and that's just not true anymore, is it?

@@ -3022,13 +3022,19 @@ Well, you know, let me share this with you real quick because there's probably a
 Right.
 
 [03:01:40] Albert Taylor:  
-So if you are, the big thing that I found is that most of us are trying to move the entire body and reconnect with the entire body, and it's very difficult, and maybe even frightening because we can't make it happen right away. But instead of trying to move the entire body and jump back in and sit up or something like that, just think about moving a small portion of your body, maybe the little finger, or your toe, or something like that. Because what happens is once you're able to move one of those, it's kind of just dominoes, and eventually you're reconnected, and you can move the physical body.
+So if you are, the big thing that I found is that most of us are trying to move the entire body and reconnect with the entire body, and it's very difficult, and maybe even frightening because we can't make it happen right away. But instead of trying to move the entire body and jump back in and sit up or something like that, just think about moving a small portion of your body, maybe the little finger, or your toe, or something like that. Because what happens is once you're able to move one of those, it's kind of just dominoes, and eventually you're reconnected, and you can move the physical body again.
 
 [03:02:13] Art Bell:  
 Either that or think immediately of the IRS.
 
 [03:02:17] Caller 16:  
-I think you just move your accounts on that one. At least it's the bigger body of your accounts. I did once had a, you know, I guess, paralysis, but that was under different situation, and I did move a finger, and I called for help. I broke loose, and it worked. But that was a different type of paralysis that people get when they're- before they're abducted. And there might be a correlation between that and moving the astral body out and kind of having an astral-
+No, I think you just move your accounts on that one.
+
+[03:02:18] Art Bell:  
+That'll bring you back.
+
+[03:02:21] Caller 16:  
+Or at least it's the bigger body of your account. I did once had a, you know, I guess, paralysis, but that was under different situation, and I did move a finger, and I called for help. I broke loose, and it worked. But that was a different type of paralysis that people get when they're- before they're abducted. And there might be a correlation between that and moving the astral body out and kind of having an astral-
 
 [03:02:47] Art Bell:  
 That's also a very very interesting observation. Thank you.
