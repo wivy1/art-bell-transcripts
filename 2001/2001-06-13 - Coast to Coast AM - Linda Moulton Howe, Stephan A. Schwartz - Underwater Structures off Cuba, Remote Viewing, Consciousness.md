@@ -1912,7 +1912,7 @@ Was in the year of '72, '73, and I was standing outside waiting for the school b
 How old were you?
 
 [02:40:38] Caller 11 (Colleen):  
-I could. I probably was around fourteen.
+I could. I probably was around 14.
 
 [02:40:40] Art Bell:  
 Okay.

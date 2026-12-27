@@ -2711,7 +2711,7 @@ Why? Boy, Evelyn?
 I would have to talk to her personally, get into her energy. It sounds as if a cycle has been placed upon them. It seems to be generational. It sounds like it's probably more than 75 years old, and so therefore.
 
 [02:25:24] Art Bell:  
-I think she said no. She said eighty-five, and you know, or eighty-seven. And by the time you get to be that age, you're going to see a lot of people come and go.
+I think she said no. She said 85, and you know, or 87. And by the time you get to be that age, you're going to see a lot of people come and go.
 
 [02:25:32] Evelyn Paglini:  
 Yeah, but if she's been having a rash of it, and it's she's been saying on children,

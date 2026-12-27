@@ -76,7 +76,7 @@ And as this progressed through my lifetime, I am now pushing 60 years old.
 You don't sound it. You don't sound it.
 
 [00:26:05] Caller 1 (Steve):  
-Oh well, thank you, but I am pushing sixty. Two years ago, all this stuff stopped.
+Oh well, thank you, but I am pushing 60. Two years ago, all this stuff stopped.
 
 [00:26:13] Art Bell:  
 All right, you're now distorting cellular distortion, Steve.

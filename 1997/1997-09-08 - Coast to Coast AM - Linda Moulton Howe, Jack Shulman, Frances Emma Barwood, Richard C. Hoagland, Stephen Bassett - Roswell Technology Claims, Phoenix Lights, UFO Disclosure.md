@@ -38,10 +38,10 @@ Then Colonel Corso says he was doing the same kind of operation in '61 to '63 fo
 All right, Linda, we're not going to have time to get into that report before we're right at the bottom of the hour here. I have just one question for you, and then we'll get to that report after the bottom of the hour. Linda, how old is this consultant?
 
 [00:20:35] Linda Moulton Howe:  
-He is. Let's see. He was a teenager in the mid 1960s, and so today he is in his what, fifty, fifty one?
+He is. Let's see. He was a teenager in the mid 1960s, and so today he is in his what, 50, 51?
 
 [00:20:48] Art Bell:  
-All right, so about forty nine. All right, forty nine, fifty, fifty one, somewhere in there. All right,
+All right, so about 49. All right, 49, 50, 51, somewhere in there. All right,
 
 [00:20:53] Linda Moulton Howe:  
 The consultant I believe is older.

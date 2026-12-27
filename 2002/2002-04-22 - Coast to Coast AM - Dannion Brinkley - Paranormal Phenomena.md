@@ -178,7 +178,7 @@ Yeah.
 You know, I had the opportunity to spend four or five years in a lot of places in America, not in America in the Americas, but in the whole world.
 
 [00:14:05] Art Bell:  
-Well, even if you hadn't had the NDEs, although I can't be sure, by the time you get to be our age, and I'm fifty five,
+Well, even if you hadn't had the NDEs, although I can't be sure, by the time you get to be our age, and I'm 55,
 
 [00:14:14] Dannion Brinkley:  
 I'd be dead now.

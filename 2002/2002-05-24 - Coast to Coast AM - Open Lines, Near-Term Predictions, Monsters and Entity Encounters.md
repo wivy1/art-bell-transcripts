@@ -1513,7 +1513,7 @@ Yes, but this is, but it was so dark, and I was like a dream within a dream. You
 And you said there was a third.
 
 [01:37:00] Caller 14:  
-Oh my gosh! Yes, and that happened within the past few years. I was okay. I was one of those girls that I had an abortion at seventeen.
+Oh my gosh! Yes, and that happened within the past few years. I was okay. I was one of those girls that I had an abortion at 17.
 
 [01:37:14] Art Bell:  
 Okay.
@@ -1525,7 +1525,7 @@ And what had happened is, is this young man kept coming to me in a vision, kept 
 Yes,
 
 [01:37:41] Caller 14:  
-Knew my soul. And now, if I would ever meet this man, I mean, I'd like to know where who he is, you know. But anyway, soon after that last time, I said, "Okay, I'll be your mother," you know, no problem. And really, I went to bed. It was within just. It was like either that night or within a few days. I don't have a time frame on that. I saw a young man boy around fourteen, fifteen, curled up in a corner in a room. This I was up a stairs in a room, and there was nothing in this room but this young boy curled up in the corner with blonde hair.
+Knew my soul. And now, if I would ever meet this man, I mean, I'd like to know where who he is, you know. But anyway, soon after that last time, I said, "Okay, I'll be your mother," you know, no problem. And really, I went to bed. It was within just. It was like either that night or within a few days. I don't have a time frame on that. I saw a young man boy around 14, 15, curled up in a corner in a room. This I was up a stairs in a room, and there was nothing in this room but this young boy curled up in the corner with blonde hair.
 
 [01:38:25] Art Bell:  
 Yes.

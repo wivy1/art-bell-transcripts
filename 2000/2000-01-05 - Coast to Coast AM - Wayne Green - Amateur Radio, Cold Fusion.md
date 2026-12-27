@@ -2444,7 +2444,7 @@ Well, we have a lot of misinformation, disinformation. You know, they say, well,
 And that works.
 
 [02:24:17] Wayne Green:  
-And it works. And they are turning out superb graduates, and they take kids from four years old on through twenty.
+And it works. And they are turning out superb graduates, and they take kids from 4 years old on through 20.
 
 [02:24:25] Art Bell:  
 And they don't. How do they? How do they take the graduates, Wayne, on to the next level or secondary education level without a grading system?

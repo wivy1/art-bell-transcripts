@@ -555,7 +555,7 @@ Mine wouldn't, but it doesn't depend on a lot of driving in the first place. I h
 Well, how do you think your brothers and sisters will behave when? You let me take you back. I you're old enough, right? You remember.
 
 [00:52:56] Caller 7 (Jim):  
-Thirty-seven. I remember. I was a kid. I remember the gas lines.
+37. I remember. I was a kid. I remember the gas lines.
 
 [00:52:59] Art Bell:  
 Do you and the fights and all that stuff?

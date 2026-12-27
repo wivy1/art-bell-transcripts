@@ -50,7 +50,7 @@ And I was at a camp where they had a lodge. I was seven or eight years old. I'm 
 Mm-hmm. Ouija boards are not to be played with, Phil. I mean, it's that simple. I have a story about a Ouija board that I still will not tell publicly, and you don't play with a Ouija board. I'm not so sure that it's a Ouija board itself, Phil. But when you intentionally sit down with a Ouija board, which ostensibly is to communicate with spirits or the dead, you're opening a door.
 
 [00:23:14] Caller 1 (Phil):  
-Well, I mean, that's what I was wondering. I said I was seven or eight years old, six, seven, eight-I don't know-I was that age. I was-I knew I was under ten.
+Well, I mean, that's what I was wondering. I said I was seven or eight years old, six, seven, eight-I don't know-I was that age. I was-I knew I was under 10.
 
 [00:23:23] Art Bell:  
 Right.

@@ -2293,7 +2293,7 @@ No.
 50 years old.
 
 [02:16:14] Art Bell:  
-Well, so what? Life isn't over at fifty. You can still. I'm sure you could still attract a monster.
+Well, so what? Life isn't over at 50. You can still. I'm sure you could still attract a monster.
 
 [02:16:21] Caller 37 (Carolyn):  
 I probably could.
@@ -2323,7 +2323,7 @@ All right.
 Thank you.
 
 [02:16:40] Art Bell:  
-Stay right there. Life doesn't end at fifty. mean, good low-cut blouse. You still bring a monster toward you. We'll be right back.
+Stay right there. Life doesn't end at 50. mean, good low-cut blouse. You still bring a monster toward you. We'll be right back.
 
 [02:18:01] Art Bell:  
 Exactly the one you'd want to send into the woods, right?

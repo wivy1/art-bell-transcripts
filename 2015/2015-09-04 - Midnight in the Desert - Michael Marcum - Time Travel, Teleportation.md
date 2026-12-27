@@ -1184,7 +1184,7 @@ So.
 I mean, a lot of 20-year-olds are like that. So.
 
 [01:08:53] Art Bell:  
-They are. And a lot of them never make thirty.
+They are. And a lot of them never make 30.
 
 [01:08:56] Michael Marcum:  
 Yeah. But ended up, I don't know. I guess I thought of it about a minute or two. Basically, I made sure everybody made sure the camera is ready. Because, like I said, if I had thought about it too much, I would have said, "Okay, this is dumb. I'm, I'm, I'm not doing it."

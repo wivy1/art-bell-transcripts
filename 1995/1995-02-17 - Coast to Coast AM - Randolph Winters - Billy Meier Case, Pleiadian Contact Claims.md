@@ -31,10 +31,10 @@ Well, that and the fact that the Pleiades that we know of are small blue suns, w
 I've got you. All right. So anyway, thank you for that explanation. I was very curious. Now, here was Billy. At this point, how old?
 
 [00:01:35] Randolph Winters:  
-Billy would have been about, what, thirty-five then.
+Billy would have been about, what, 35 then.
 
 [00:01:38] Art Bell:  
-Thirty-five, right? These are when the contacts resumed.
+35, right? These are when the contacts resumed.
 
 [00:01:41] Randolph Winters:  
 Yeah, he's got his family started, and he's standing there, and he's got his little camera out, and they're telling him that they've decided they want him to start taking photos, and they want him to seek publicity. They want him to tell his story to the newspapers and magazines and draw attention to himself. That I think they just really wanted to see, you know, what was going to happen. It was kind of like an experiment for them. Well, Billy does. He shoots a couple of rolls of film, and she says, "Well, I'll be back every week. I'll send you telepathic messages. We'll get together. I'll answer your questions. You can take more photos, and let's play it by ear and see how things go."

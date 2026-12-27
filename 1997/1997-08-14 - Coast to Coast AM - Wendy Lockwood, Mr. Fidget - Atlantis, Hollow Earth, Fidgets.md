@@ -1998,7 +1998,7 @@ No, no, no. I'm using that as an example in the sense of when people are. Everyb
 All right.
 
 [01:57:24] Mr. Fidget:  
-I got involved in the oil and gas investment business when I was oh god, what was that? Must have been nineteen, maybe twenty-one. I forget. My whole time perception is screwed up.
+I got involved in the oil and gas investment business when I was oh god, what was that? Must have been 19, maybe 21. I forget. My whole time perception is screwed up.
 
 [01:57:35] Art Bell:  
 What haven't you done? It's because you fidget too much. What haven't you been doing in your life? It sounds like you've done a little bit of almost everything.

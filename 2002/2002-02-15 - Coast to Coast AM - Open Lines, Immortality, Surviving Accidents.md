@@ -847,7 +847,7 @@ Oh, how old am I now?
 No, no. How old do you look now?
 
 [01:01:43] Caller 10 (Alan):  
-Oh, I look about fifty.
+Oh, I look about 50.
 
 [01:01:44] Art Bell:  
 Do you?

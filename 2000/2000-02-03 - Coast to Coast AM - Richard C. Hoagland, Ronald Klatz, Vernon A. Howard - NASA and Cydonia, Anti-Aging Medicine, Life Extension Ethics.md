@@ -1765,7 +1765,7 @@ Yeah.
 Well, there is going to be a protracted period of still debilitating illness before you come up with a complete magic pill to cure it all and make us completely immortal. There's going to be a protracted period of illness that's going to get you. In other words, if you cure cancer and you cure heart disease, then something else is, you know, arthritis or you know, who knows what.
 
 [02:30:21] Vernon A. Howard:  
-Well, something may get you, but I think Dr. Klatz would say whether it will be a protracted period of debilitation is moot, and I'm not equipped to address that question. That the phase of old age will be long, I think, is inevitable. That the phases of middle age will be long is inevitable. But I think our whole conception of what counts as middle age will be shifted further along the spectrum. In other words, instead of being from say forty to sixty, it'll be like sixty to eighty
+Well, something may get you, but I think Dr. Klatz would say whether it will be a protracted period of debilitation is moot, and I'm not equipped to address that question. That the phase of old age will be long, I think, is inevitable. That the phases of middle age will be long is inevitable. But I think our whole conception of what counts as middle age will be shifted further along the spectrum. In other words, instead of being from say 40 to 60, it'll be like 60 to 80
 
 [02:30:55] Art Bell:  
 as middle age.

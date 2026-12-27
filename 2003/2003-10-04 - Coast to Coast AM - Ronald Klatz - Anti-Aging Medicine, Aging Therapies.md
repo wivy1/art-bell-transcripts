@@ -1054,10 +1054,10 @@ But when I got started talking about life expectancies of 100 years of age, got 
 Okay.
 
 [01:30:43] Ronald Klatz:  
-Today, living to be a hundred is no big deal. There's 80,000 Americans age one hundred and above in the United States. There's 1.9 million Americans over the age of 65, and the fastest growing segment of our population is eighty-five. So talking about 100 years of ages doesn't raise any eyebrows anymore. So now I have to talk about people living to be 120 to 150.
+Today, living to be 100 is no big deal. There's 80,000 Americans age 100 and above in the United States. There's 1.9 million Americans over the age of 65, and the fastest growing segment of our population is 85. So talking about 100 years of ages doesn't raise any eyebrows anymore. So now I have to talk about people living to be 120 to 150.
 
 [01:31:05] Art Bell:  
-Well, if you could, if you could live, I mean, it is one of the points that you sent me. You mentioned the 5,000-year mark. If you could live to be 5,000 years old, doctor, then you could potentially, it seems, be immortal. Yes, immortal. I mean, five thousand, five million. Once you've lived that far beyond what we can live now, what's the diff?
+Well, if you could, if you could live, I mean, it is one of the points that you sent me. You mentioned the 5,000-year mark. If you could live to be 5,000 years old, doctor, then you could potentially, it seems, be immortal. Yes, immortal. I mean, 5,000, 5 million. Once you've lived that far beyond what we can live now, what's the diff?
 
 [01:31:26] Ronald Klatz:  
 There is probably once you get past a couple hundred years, there's no reason there's no reason why you have to die. Frankly, there are very plausible methods by which you could achieve practical immortality today. I'll tell you about a couple of them if you're interested.

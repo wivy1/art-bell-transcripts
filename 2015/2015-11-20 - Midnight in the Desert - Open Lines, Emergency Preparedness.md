@@ -1417,7 +1417,7 @@ I don't use a VPN. So, Dark Matter, I forget your address. Dark Matter is free t
 All right, and you also, please, you also get the live show?
 
 [01:34:23] Caller 17 (Tom):  
-Yeah, in fact, I was listening to it live on the bus. I was using my data on my cell phone, and I just got home because I went. I did some grocery shopping, and I thought I'd call in. I just had I had one query for you. You know, I've been thinking about time traveling. Yes. And I just want to pose this question: if I could, I you know, I just wonder if I could time travel back to myself somehow mentally and give myself advice back when I was twenty. Or
+Yeah, in fact, I was listening to it live on the bus. I was using my data on my cell phone, and I just got home because I went. I did some grocery shopping, and I thought I'd call in. I just had I had one query for you. You know, I've been thinking about time traveling. Yes. And I just want to pose this question: if I could, I you know, I just wonder if I could time travel back to myself somehow mentally and give myself advice back when I was 20. Or
 
 [01:34:51] Art Bell:  
 If
