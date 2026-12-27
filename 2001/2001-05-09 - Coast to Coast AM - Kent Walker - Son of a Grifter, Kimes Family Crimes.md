@@ -1088,7 +1088,7 @@ Did you know that the long con on Silverman was coming?
 No, I did not see that one coming. My mother and brother and I broke it off about a year before this happened. They were actually living in my house, and Mom had switched from using the Mexican people as maids to using homeless people. She'd go down to St. Vincent's or Shade Tree in Las Vegas, wow, and get people who were down in the luck to live with us, and bring them into our house when they were living with us. And I said, you know, we can't do this. The way you're treating these people, we're going to get sued. It's a horrible thing to do. It turned out to be a horrible argument. I saw that I lost the battle for Kenny. So that's where we broke it off. I didn't know about the Silverman or Kazdin murders until I found out in the newspaper.
 
 [01:25:09] Art Bell:  
-Okay, Kent. Hold on. Son of a Grifter is the book. My guest, Kent Walker, who wrote it with Mark Schone, S-C-H-O-N-E. The twisted tale of Sante and Kenny Kimes, the most notorious con artists in America. A memoir by the Other Son. I'm Art Bell.
+Okay, Kent. Hold on. Son of a Grifter is the book. My guest, Kent Walker, who wrote it with Mark Schone, S-C-H-O-N-E. The Twisted Tale of Sante and Kenny Kimes, the most notorious con artists in America. A memoir by the Other Son. I'm Art Bell.
 
 [01:27:17] Art Bell:  
 My guest is Kent Walker. He wrote a book about his brother and his mother, and you probably know the story. If you don't, and you're listening, you will know the story. So I suggest you stay right where you are.

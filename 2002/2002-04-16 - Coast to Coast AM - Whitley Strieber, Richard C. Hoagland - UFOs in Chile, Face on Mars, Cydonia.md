@@ -2846,7 +2846,7 @@ And when I was at Coral Castle, and I saw that big ring, which you said looks li
 Yes.
 
 [03:11:21] Richard C. Hoagland:  
-And then Robin, who by the way is in the other room listening on the CC radio, even as we speak here, we have to flip a coin now.
+And then Robin, who by the way is in the other room listening on the CC Radio, even as we speak here, we have to flip a coin now.
 
 [03:11:28] Art Bell:  
 Would you like to feel ten? Whoops! Sorry about that.

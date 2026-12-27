@@ -950,7 +950,7 @@ All right, Father. With that in mind, in the Bible, what what would you what wou
 There are passages in Scripture. I can't quote them off the top of my head, but there are passages both in the Old and the New Testament That speak against homosexuality, and the whole. But I should also emphasize, because in my book on The Destruction of the Christian Tradition, there is a chapter that deals with scripture, and also deals with what's called tradition. So, for a Catholic, one is not entirely dependent upon scripture; one also depends upon the traditional teachings of the Church, which are found outside of scripture.
 
 [01:00:38] Art Bell:  
-Yes, Father. The destruction of the Christian tradition is indeed the title of your book. The destruction of the Christian tradition. Can you give me a capsule view of what you mean by the destruction?
+Yes, Father. The Destruction of the Christian Tradition is indeed the title of your book. The Destruction of the Christian Tradition. Can you give me a capsule view of what you mean by the destruction?
 
 [01:00:52] Rama P. Coomaraswamy:  
 Well, in essence, I think the Christian tradition, which includes scripture, has been under attack for the last 300 years, and it has been all but destroyed. It cannot be completely destroyed because it speaks to the truth, and you can't destroy the truth. But certainly, the ordinary way in which the church presents itself has been drastically changed, and ever since Vatican II, which is also discussed in The Destruction of the Christian Tradition. Ever since then, the kind of destructive forces have been, as it were, officially put into the middle of the church.
@@ -1205,7 +1205,7 @@ Right. And this, of course, is the driving force under Vatican II, the Second Va
 Wow.
 
 [01:20:50] Rama P. Coomaraswamy:  
-And this, I go into, as I say, in considerable detail in the destruction of the Christian tradition, giving you just an example. They have virtually destroyed the apostolic succession and the making of bishops, which, of course, means that the priests in the new church are not priests.
+And this, I go into, as I say, in considerable detail in The Destruction of the Christian Tradition, giving you just an example. They have virtually destroyed the apostolic succession and the making of bishops, which, of course, means that the priests in the new church are not priests.
 
 [01:21:19] Art Bell:  
 I think you're in big trouble.

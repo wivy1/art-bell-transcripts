@@ -1606,4 +1606,4 @@ Appreciate it so much. Thank you.
 Have a great night.
 
 [02:25:31] Art Bell:  
-Indeed, Brotherhood of the Screaming Abyss. What a great title. My life with Terence McKenna. Dennis McKenna, Doctor Dennis McKenna, was our guest, and what a great show. So, listen, everybody. Thank you. We'll do it again tomorrow. And for those left on the line, I'm sorry we didn't get to you, but there's almost, well, not almost. There just is not enough time in a show to get to everybody, so I'm sorry you got left in the lurch. Good night.
+Indeed, Brotherhood of the Screaming Abyss. What a great title. My Life with Terence McKenna. Dennis McKenna, Doctor Dennis McKenna, was our guest, and what a great show. So, listen, everybody. Thank you. We'll do it again tomorrow. And for those left on the line, I'm sorry we didn't get to you, but there's almost, well, not almost. There just is not enough time in a show to get to everybody, so I'm sorry you got left in the lurch. Good night.

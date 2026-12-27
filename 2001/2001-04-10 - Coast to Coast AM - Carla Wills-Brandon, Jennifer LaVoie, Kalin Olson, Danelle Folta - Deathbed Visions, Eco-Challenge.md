@@ -1598,7 +1598,7 @@ Really?
 But in a lot of situations, family members will, they won't do such things. They'll take direction and they'll think that, well, here's a person who's in a position of power and authority, so we're going to do what he says.
 
 [02:02:29] Art Bell:  
-I just got a, I've got these messages by computer I get called fast blast during the show, and I just had one from somebody who said, her there was no such no resuscitation order given for the passing of their grandmother, and their grandmother was brought back three times, and the third time she was brought back, she was angry. What the hell did you bring me back for? I you know I didn't want to come back. I don't want to be back here. The process was underway. It was fine. Damn it, let me go. I mean, she was angry.
+I just got a, I've got these messages by computer I get called Fast Blast during the show, and I just had one from somebody who said, her there was no such no resuscitation order given for the passing of their grandmother, and their grandmother was brought back three times, and the third time she was brought back, she was angry. What the hell did you bring me back for? I you know I didn't want to come back. I don't want to be back here. The process was underway. It was fine. Damn it, let me go. I mean, she was angry.
 
 [02:03:03] Carla Wills-Brandon:  
 That's not uncommon.

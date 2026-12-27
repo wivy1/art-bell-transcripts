@@ -747,7 +747,7 @@ And Gene, as as as we get that thought too, tell me and in the best words you ca
 I hope.
 
 [01:17:56] George Noory:  
-Okay. With the with the energy, the as we call infinite energy, which is the name of your magazine,
+Okay. With the with the energy, the as we call Infinite Energy, which is the name of your magazine,
 
 [01:18:05] Eugene Mallove:  
 Right?

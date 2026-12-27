@@ -2504,7 +2504,7 @@ And it's true. It is funny. That one is on the video "Stupid Crooks Caught on Ta
 Now, some people actually may have seen this on television. I seem to recall having seen it.
 
 [01:38:43] Leland Gregory:  
-It might have been I used it a lot for promoting the book Hey Idiot and my book Stupid Crook book. So it could easily you could have seen it there or before. The guy is bearded and kind of looks like Charles Manson. He's dancing around trying to relieve his agit.
+It might have been I used it a lot for promoting the book Hey Idiot and my book Stupid Crook Book. So it could easily you could have seen it there or before. The guy is bearded and kind of looks like Charles Manson. He's dancing around trying to relieve his agit.
 
 [01:38:58] Art Bell:  
 You know that that's so stupid. I mean, I've got to stop here for a second. It's so bad, Leland, that you would think the man in question apparently he has no rights at all to that video. In other words, that that video is community property in essence. Is that that what it boils down to? I mean-

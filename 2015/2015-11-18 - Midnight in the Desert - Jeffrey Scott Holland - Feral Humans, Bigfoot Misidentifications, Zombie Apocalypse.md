@@ -1939,7 +1939,7 @@ He's talking about government using satellites, ELF waves, to target certain ind
 Well, extremely low frequency radio waves can affect a person's behavior. That much I know.
 
 [01:57:08] Caller 16:  
-Yeah. So he wrote a book about A New Breed: Satellite terrorism in America, and he's talking about how government is targeting these people who are already on these psychotropic drugs, and they're targeting them and get passing messages through their head and telling them a lot of these people when they finish these atrocities, shooting a lot of these people, and they always say they hear noises, they hear messages passing on to them.
+Yeah. So he wrote a book about A New Breed: Satellite Terrorism in America, and he's talking about how government is targeting these people who are already on these psychotropic drugs, and they're targeting them and get passing messages through their head and telling them a lot of these people when they finish these atrocities, shooting a lot of these people, and they always say they hear noises, they hear messages passing on to them.
 
 [01:57:40] Art Bell:  
 That's true. And that's

@@ -551,7 +551,7 @@ HAL 9000, great.
 Right, it gives me enough trouble that I think it's worthy of the name. The name, of course, comes from the movie Space Odyssey 2001.
 
 [00:52:07] Art Bell:  
-Space, yeah, of course. Your book, Bioevolution: How Biotechnology is Changing Our World. Science under siege. Now, what about that one? Science under siege. You, science under siege. How?
+Space, yeah, of course. Your book, BioEvolution: How Biotechnology Is Changing Our World. Science Under Siege. Now, what about that one? Science Under Siege. You, science under siege. How?
 
 [00:52:26] Michael Fumento:  
 What I did was I looked at a number of areas in which basically everybody was being told one thing, and it turned out that if you looked at the science, that that one thing they were being told was completely false, and these were not trivial subjects. These are subjects that are still in the news today, even though this book came out in 1993. Things like power lines causing cancer, although fortunately that to a great extent has died down. But I wrote about Agent Orange. That's still hot. I wrote about dioxin in general. That's still a hot issue. There are still a lot of things in this book, 11 years old though it be, that are really affecting people in very negative ways. That the science didn't support then, and certainly doesn't support now. And you know, I felt somebody has to counter these things.

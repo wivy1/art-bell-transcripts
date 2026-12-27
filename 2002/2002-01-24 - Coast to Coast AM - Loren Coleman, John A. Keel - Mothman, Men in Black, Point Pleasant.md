@@ -761,7 +761,7 @@ I mean, it absolutely is guaranteed. At least when you're on radio, these are yo
 Right.
 
 [01:16:38] Art Bell:  
-The Mothman prophecies. Why the word prophecies?
+The Mothman Prophecies. Why the word prophecies?
 
 [01:16:43] John A. Keel:  
 Because I started when I was chasing these things. I started getting a lot of mysterious phone calls.
@@ -2198,7 +2198,7 @@ Call at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reac
 My guest is the author of The Mothman Prophecies, John A. Keel. If you have a question for him, and I can see many of you do, that's what the telephone is for. The Mothman Prophecies motion picture starring Richard Gere and many others is being released today nationwide. I repeat, today nationwide, and so you'll be seeing a story about the life of my guest.
 
 [02:50:38] Art Bell:  
-As I said, the advertising works, and I'm obviously going to see that movie, as I am going to see the Mothman prophecies. Once again, here is John A. Keel. It is now going on 5 o'clock back in New York, a man whose blood has been drained by doing interview after interview has spent nearly three hours with us now, and soon the sun will be coming up where you are, John. Oh, they've got a lot of you know. Anyway, here we go. Better not say that. First-time caller line, you're on the air with John A. Keel. Hello.
+As I said, the advertising works, and I'm obviously going to see that movie, as I am going to see The Mothman Prophecies. Once again, here is John A. Keel. It is now going on 5 o'clock back in New York, a man whose blood has been drained by doing interview after interview has spent nearly three hours with us now, and soon the sun will be coming up where you are, John. Oh, they've got a lot of you know. Anyway, here we go. Better not say that. First-time caller line, you're on the air with John A. Keel. Hello.
 
 [02:51:17] Caller 8:  
 Hi.
@@ -2603,4 +2603,4 @@ Yes, indeed. Let's do it again. Thank you, John. Good night.
 Thank you very much.
 
 [03:10:06] Art Bell:  
-John A. Keel, the Mothman prophecies. I'm Art Bell from the high desert. Ta-ta.
+John A. Keel, The Mothman Prophecies. I'm Art Bell from the high desert. Ta-ta.

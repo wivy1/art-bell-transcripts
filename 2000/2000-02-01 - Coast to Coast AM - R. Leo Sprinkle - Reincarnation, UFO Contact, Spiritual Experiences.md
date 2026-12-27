@@ -374,13 +374,13 @@ Yes. So there are lots of people who are doing interesting work along this line,
 Enjoy your own
 
 [00:44:40] R. Leo Sprinkle:  
-Funeral. Yeah, enjoy your own funeral. He wrote an earlier book called After Life, After Death, What Happens, or something like that. He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
+Funeral. Yeah, Enjoy Your Own Funeral. He wrote an earlier book called After Life, After Death, What Happens, or something like that. He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
 
 [00:45:31] Art Bell:  
-God, I love the title of that book. Enjoy your own funeral.
+God, I love the title of that book. Enjoy Your Own Funeral.
 
 [00:45:33] R. Leo Sprinkle:  
-Enjoy your own funeral.
+Enjoy Your Own Funeral.
 
 [00:45:35] Art Bell:  
 Obviously, it's suggesting you can, in effect, attend attend and actually be there, and really find out what people were thinking. Like those who are truly mourning, and those are really secretly going. I always hated
@@ -1203,7 +1203,7 @@ And I know that you have a wide circle of professional colleagues, and I'm wonde
 Good question, and I'm not able to recall right now. But human genetic memory. There are some people who are doing work along this line, and I'm not thinking of a specific name right now. But if you write to me, 105 South Fourth Street, in Laramie, eight two zero seven zero. Maybe by that time I'll be able to give it better information.
 
 [01:52:41] Art Bell:  
-All right, that's really, really good advice, and I'm going to ask you to give out that address again. Also, your book, of course. Where is your book available? Soul samples.
+All right, that's really, really good advice, and I'm going to ask you to give out that address again. Also, your book, of course. Where is your book available? Soul Samples.
 
 [01:52:53] R. Leo Sprinkle:  
 It's available through Granite Publishing of Columbus, North Carolina, two eight seven two two.
@@ -1218,7 +1218,7 @@ I believe it's on `Amazon.com` and other other sources.
 If it's on `amazon.com`, we've got a link to it right now. So that's one way you can get it, folks. And
 
 [01:53:12] R. Leo Sprinkle:  
-Soul samples, personal explorations in reincarnation and UFO experiences, and my office address is one zero five South Fourth Street in Laramie, Wyoming eight two zero seven zero.
+Soul Samples, personal explorations in reincarnation and UFO experiences, and my office address is one zero five South Fourth Street in Laramie, Wyoming eight two zero seven zero.
 
 [01:53:29] Art Bell:  
 Okay, there are going to be a lot of people. You're going to get a lot of feedback from this program, Professor. No question about it. So it takes a while. I take it to respond. Do you do you still accept? I don't know if patience is the right word.
@@ -1287,7 +1287,7 @@ Recommendation by others. Okay, doctor, our time is up. What a pleasure having y
 It's been a pleasure for me. Thank you so much.
 
 [01:58:36] Art Bell:  
-I hope everybody runs out and grabs soul samples.
+I hope everybody runs out and grabs Soul Samples.
 
 [01:58:39] R. Leo Sprinkle:  
 And also a book, King of Travelers, by Ed Martin, about Jesus' lost years in India, and maybe someday Michael Robertson will get his work on lunar and solar eclipses and UFO sightings to the forefront. There are so many people.

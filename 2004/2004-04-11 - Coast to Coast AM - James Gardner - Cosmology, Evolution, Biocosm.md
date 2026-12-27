@@ -584,7 +584,7 @@ And that's putting some sticks together, isn't it? All right, this is going to b
 Thank you, Art.
 
 [00:46:17] Art Bell:  
-Great to have you. So, I guess the title says it all: intelligent life is the architect of the universe.
+Great to have you. So, I guess the title says it all: Intelligent Life Is the Architect of the Universe.
 
 [00:46:25] James Gardner:  
 Yeah, I tried to try to sum it up there, and that is a from the scientific perspective, that's a pretty radical idea, because most mainstream scientists view life and intelligent life as essentially accidents, accidental outcomes, a one lucky roll of the dice. And I think they're essentially looking through the wrong end of the telescope. I think that life and intelligence are the primary cosmic phenomena, and everything else is a secondary result of that.
@@ -812,7 +812,7 @@ Well, if it's viruses that represent the aliens, let me assure you, James, they'
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:16] Art Bell:  
-Mother and child reunion. Ever wonder what that was all about? I've heard rumors, but you could probably take it all kinds of ways. Perhaps we're the children. I guess the question is, whose mom? My guest is James Gardner. His book is Biocosm: The New Scientific Theory of Evolution. That's the new scientific theory of evolution. Intelligent life is the architect of the universe. So, James, do you believe that we were seeded? That some intelligence long past came through and seeded us.
+Mother and child reunion. Ever wonder what that was all about? I've heard rumors, but you could probably take it all kinds of ways. Perhaps we're the children. I guess the question is, whose mom? My guest is James Gardner. His book is Biocosm: The New Scientific Theory of Evolution. That's The New Scientific Theory of Evolution. Intelligent Life Is the Architect of the Universe. So, James, do you believe that we were seeded? That some intelligence long past came through and seeded us.
 
 [01:07:07] James Gardner:  
 Even more basic than that, I believe that our universe. It's very the physical constants of nature, the gravitational constant, the laws of physics were essentially tailor made to speed the cosmos on a pathway toward the emergence of life and intelligence. And that that was done in a prior cosmic cycle, that essentially terminated with a what's known in astrophysics as a big crunch, and which began again in a renewed cycle with the Big Bang. So yes, the answer is basically yes. We were seeded.

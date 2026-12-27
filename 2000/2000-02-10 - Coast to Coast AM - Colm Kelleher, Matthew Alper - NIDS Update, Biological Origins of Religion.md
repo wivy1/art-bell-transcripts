@@ -420,7 +420,7 @@ Christians, and it turned out very tragically. It was just a wonderful movie.
 A reasonably common occurrence, I think.
 
 [00:56:25] Art Bell:  
-It does seem to be a reasonably common occurrence, but it goes to the very center of what you have talked about in your book, the God part of the brain. Oh, hey, by the way, I understand your book is now on `Amazon.com`.
+It does seem to be a reasonably common occurrence, but it goes to the very center of what you have talked about in your book, The God Part of the Brain. Oh, hey, by the way, I understand your book is now on `Amazon.com`.
 
 [00:56:38] Matthew Alper:  
 Mm-hmm. As well as in Barnes and Noble.
@@ -501,7 +501,7 @@ You're not?
 No.
 
 [00:57:56] Art Bell:  
-Oh my! All right. Well, Neil deals with the brain as well. He's worked with some real experts in the area, and we might get him on the air with you for a few moments or so as the show goes on. But right now, I would like to have you stand by because we are out of time. So hold on. We'll be right back. I'm Art Bell, and this is Coast to Coast AM. Get that movie and watch it. At play in the fields of the Lord. It's very instructive.
+Oh my! All right. Well, Neil deals with the brain as well. He's worked with some real experts in the area, and we might get him on the air with you for a few moments or so as the show goes on. But right now, I would like to have you stand by because we are out of time. So hold on. We'll be right back. I'm Art Bell, and this is Coast to Coast AM. Get that movie and watch it. At Play in the Fields of the Lord. It's very instructive.
 
 [01:00:21] Art Bell:  
 Matthew Alper is here tonight. We're going to be talking a lot about our brains and God, and whether our brains are actually wired to believe in God, or a God, or a Creator, or a higher power. Whether we are literally demanded, it is demanded by our brains that we have such a belief to protect ourselves against greatest fear that man has. You know, as I consider Matthew Alper, strange as he may be, he's got a spectacular background, a very good education, and just before launching into what we really want to talk about tonight, you know, I really would like to know how he got to be smuggling trucks in Africa. Now that that strikes me as a really dangerous occupation-smuggling trucks in Africa. They pretty much shoot you when they catch you for that, don't they?
