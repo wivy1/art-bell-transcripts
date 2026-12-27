@@ -2828,19 +2828,88 @@ It certainly is.
 And unknown.
 
 [03:11:57] Art Bell:  
-And unknown. East of the Rockies. You're on the air with Father Malachi Martin. Where are you, please? Hello. Hello. We can barely hear you, sir. Where Where are you?
+And unknown. East of the Rockies. You're on the air with Father Malachi Martin. Where are you, please?
+
+[03:12:02] Caller 13 (Shane):  
+Hello.
+
+[03:12:03] Art Bell:  
+Hello. We can barely hear you, sir. Where Where are you?
 
 [03:12:04] Caller 13 (Shane):  
 Hello. Yes, my name is Shane, and I'm calling from Minneapolis.
 
 [03:12:08] Art Bell:  
-All right, Shane.
+All right.
+
+[03:12:08] Malachi Martin:  
+Shane.
 
 [03:12:08] Caller 13 (Shane):  
-And excuse me, I have a question. First, Father, I think you're a great man, and God bless you for what you're doing. Thank you. Just Just one thing. I was told that Lucifer can appear as an angel of light. That's right. Saint Paul says so. Yeah, and and what's the story with I'm excuse me. I'm a countryman from Ireland. Ah, what part? I'm from Galway. God help us, save us. All my family comes from Galway. No kidding. Yep. Well, I was told that Lucifer can appear as an angel of light. I'm just wondering what your what your thoughts on the life of Knock and the oh, I firmly believe in the 1879 revelation of Knock. I firmly believe in it. Yes. And what about all the later ones in the '80s with the Cork and Dublin? Well, that's something else.
+And excuse me, I have a question. First, Father,
 
-[03:13:07] Malachi Martin:  
-I the Church has not spoken on that, Shane.
+[03:12:14] Malachi Martin:  
+Yes.
+
+[03:12:14] Caller 13 (Shane):  
+I think you're a great man,
+
+[03:12:16] Malachi Martin:  
+Oh.
+
+[03:12:17] Caller 13 (Shane):  
+And God bless you for what you're doing.
+
+[03:12:19] Malachi Martin:  
+Thank you.
+
+[03:12:19] Caller 13 (Shane):  
+Just Just one thing. I was told that Lucifer can appear as an angel of light.
+
+[03:12:27] Malachi Martin:  
+That's right. Saint Paul says so.
+
+[03:12:29] Caller 13 (Shane):  
+Yeah, and and what's the story with I'm excuse me. I'm a countryman from Ireland.
+
+[03:12:35] Malachi Martin:  
+Ah, what part?
+
+[03:12:36] Caller 13 (Shane):  
+I'm from Galway.
+
+[03:12:37] Malachi Martin:  
+God help us, save us. All my family comes from Galway.
+
+[03:12:39] Caller 13 (Shane):  
+No kidding.
+
+[03:12:40] Malachi Martin:  
+Yep.
+
+[03:12:41] Caller 13 (Shane):  
+Well, I was told that Lucifer can appear as an angel of light.
+
+[03:12:45] Malachi Martin:  
+That's right.
+
+[03:12:46] Caller 13 (Shane):  
+And I'm just wondering what your what your thoughts on the life of Knock and the-
+
+[03:12:50] Malachi Martin:  
+Oh, I firmly believe in the 1879 revelation of Knock. I firmly believe in it.
+
+[03:12:58] Caller 13 (Shane):  
+Yes.
+
+[03:12:59] Malachi Martin:  
+And, um-
+
+[03:13:00] Caller 13 (Shane):  
+What about all the later ones in the '80s with the Cork and Dublin?
+
+[03:13:05] Malachi Martin:  
+Well, that's something else. I the Church has not spoken on that, Shane.
 
 [03:13:10] Caller 13 (Shane):  
 Yeah.
@@ -2861,10 +2930,16 @@ Yeah.
 And at the present moment, they're trying to make up their minds about Christine Gallagher.
 
 [03:13:28] Caller 13 (Shane):  
-Okay. Yeah. Well, I remember when I was living back in Ireland in the '80s. I mean, people were flocking like sheep. I don't.
+Okay. Yeah. Well, I remember when I was living back in Ireland in the '80s. I mean, people were flocking like sheep.
 
-[03:13:41] Malachi Martin:  
-I would think they were, but have patience, Shane. People are funny.
+[03:13:35] Malachi Martin:  
+I know-
+
+[03:13:36] Caller 13 (Shane):  
+I would think-
+
+[03:13:38] Malachi Martin:  
+They were, but have patience, Shane. People are funny.
 
 [03:13:42] Malachi Martin:  
 They're grasping. As Art says, there's a quickening going on, and people are getting panicky.

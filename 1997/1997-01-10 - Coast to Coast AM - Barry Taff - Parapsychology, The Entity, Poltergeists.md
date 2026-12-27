@@ -1567,69 +1567,81 @@ I'll listen on the air.
 That's an excellent question, and I thank you for asking it. We assumed that the manifestation might have been caused by an interplay, psychokinetic interplay between Mrs. B. and her three male children. As I implied, the implications of having three children and the volatile relationship and whatever incestuous, you know, libido, all of that involved at a psychokinetic level theoretically could have produced such a manifestation. But again, that's almost as weird as saying an alien did it. So I mean, but that's- it's intriguing because you're one of the first people that's ever asked me that in any talk show. I'm impressed by that question.
 
 [02:11:51] Art Bell:  
-All right, first-time caller line. You're on the air with Dr. Taff. Where are you calling from, please? Hello there. I can barely hear you, sir. Something wrong with your line? I'm sorry. Wildcard line, you're on the air. Whoops, would have been west of the Rockies. You're on the air with Doctor Taff. Where are you calling from, please?
+All right, first-time caller line. You're on the air with Dr. Taff. Where are you calling from, please? Hello there.
 
-[02:12:09] Caller 5 (Jake):  
+[02:11:57] Caller 5:  
+Hello?
+
+[02:11:58] Art Bell:  
+I can barely hear you, sir.
+
+[02:12:00] Caller 5:  
+Uh, yeah.
+
+[02:12:01] Art Bell:  
+Something wrong with your line? I'm sorry. Wildcard line, you're on the air. Whoops, would have been west of the Rockies. You're on the air with Doctor Taff. Where are you calling from, please?
+
+[02:12:09] Caller 6 (Jake):  
 This is Jake in Yakima.
 
 [02:12:10] Art Bell:  
 Hello, Jake.
 
-[02:12:11] Caller 5 (Jake):  
+[02:12:11] Caller 6 (Jake):  
 Thought maybe that cursed doll got you last night, or?
 
 [02:12:13] Art Bell:  
 Yeah, maybe.
 
-[02:12:15] Caller 5 (Jake):  
+[02:12:15] Caller 6 (Jake):  
 Morning, Doctor Taff.
 
 [02:12:16] Barry Taff:  
 Good morning.
 
-[02:12:17] Caller 5 (Jake):  
+[02:12:17] Caller 6 (Jake):  
 I heard you talking earlier about doppelgangers.
 
 [02:12:19] Barry Taff:  
 Right.
 
-[02:12:20] Caller 5 (Jake):  
+[02:12:20] Caller 6 (Jake):  
 I wonder if you'd heard the story of the German poet Goethe seeing his own doppelganger.
 
 [02:12:24] Barry Taff:  
 Yeah, I remember hearing about that.
 
-[02:12:26] Caller 5 (Jake):  
+[02:12:26] Caller 6 (Jake):  
 Is there a lot of cases of actually seeing a physical manifestation of yourself?
 
 [02:12:32] Barry Taff:  
 Oh yeah, we had a case in 1992 in the Lincoln Heights area where they were seeing the young child was- the family saw the child when they knew where he was over to the left and they saw him over to the right, and he wasn't even home. They saw him running around. That's a doppelganger.
 
-[02:12:50] Caller 5 (Jake):  
+[02:12:50] Caller 6 (Jake):  
 The one you talked about before was on the phone, right?
 
 [02:12:52] Barry Taff:  
 A girl was auditory, wasn't visual.
 
-[02:12:55] Caller 5 (Jake):  
+[02:12:55] Caller 6 (Jake):  
 But there are some that are actual visual?
 
 [02:12:58] Barry Taff:  
 Well, like I said, the one case we had in '92 in Lincoln Heights, they actually saw the child when he wasn't there. He was at school. He was miles away. Yet they saw his apparition going around the house.
 
-[02:13:07] Caller 5 (Jake):  
+[02:13:07] Caller 6 (Jake):  
 Is there ever any interaction with the visual?
 
 [02:13:10] Barry Taff:  
 Oh yeah, they sometimes they actually think it's the real child, the real person, and they don't even know it until it disappears on them.
 
-[02:13:15] Caller 5 (Jake):  
+[02:13:15] Caller 6 (Jake):  
 Well, when you were talking about the one where the girl was heard on the phone, you said that they spoke to her and she responded.
 
 [02:13:21] Barry Taff:  
 Yeah, they spoke to her, heard her voice. She talked to them. She knew every little detail about her double.
 
-[02:13:24] Caller 5 (Jake):  
+[02:13:24] Caller 6 (Jake):  
 Is there that kind of interaction with the visual too?
 
 [02:13:28] Art Bell:  
@@ -1647,19 +1659,19 @@ Well, there have been out-of-body experiences where people have bilocated; they'
 [02:14:02] Art Bell:  
 A first-time caller line. You're on the air with Dr. Taff. Hi.
 
-[02:14:06] Caller 6 (Dave):  
+[02:14:06] Caller 7 (Dave):  
 Hi. This is Dave from Danville.
 
 [02:14:07] Art Bell:  
 Yes, sir.
 
-[02:14:08] Caller 6 (Dave):  
+[02:14:08] Caller 7 (Dave):  
 Listen, I'm calling. I'm listening with total fascination. First of all, it's great to be on your show here talking to you, Art Bell. You're doing a real service to people across the country.
 
 [02:14:17] Art Bell:  
 Thank you.
 
-[02:14:18] Caller 6 (Dave):  
+[02:14:18] Caller 7 (Dave):  
 Any case, listening to Dr. Barry Taff and his case studies there brought to mind an incident that happened back in 1974. I was a junior officer in the army, stationed at Fort Knox, and it kind of leads me to a question to your guest there, and that is, in talking with a guy that lived next door to me in the officer quarters, he was telling me about paranormal activity that occurred at West Point, and it was really super fascinating, and also quite frightening. The guy had indicated that they were conducting seances and things at West Point there, and you know things that happened like the windows would fly open and they'd hear loud steps across the roof. In addition, there were things like activities like ghosts or apparitions that would appear in the cadet quarters that were well documented. Now, one could say, for example, that well, this is this guy's account, but I went and talked to other cadets, graduates from the academy, and they had the same explanations and same observations and knew of these things that were going on. And I was wondering. This leads me to the question to Dr. Taff: Is listening to your case studies? Obviously, you've picked up a lot of experience and that kind of stuff, and in the field of studying paranormal, have you taken that to places like West Point and tried to use that to investigate activities there?
 
 [02:15:53] Art Bell:  
@@ -1683,25 +1695,25 @@ That and the opposite end of it as well. The discipline that goes into developin
 [02:17:09] Art Bell:  
 Exactly. First-time caller line. You're on the air with Dr. Taff. Hi.
 
-[02:17:13] Caller 7 (Tom):  
+[02:17:13] Caller 8 (Tom):  
 Hello. My name is Tom, and calling from Omaha.
 
 [02:17:16] Art Bell:  
 Hello, Tom.
 
-[02:17:17] Caller 7 (Tom):  
+[02:17:17] Caller 8 (Tom):  
 Yes, I've had a lot of experience with photography, and the only one picture I want to address is the one with the arc over the head.
 
 [02:17:27] Barry Taff:  
 Right.
 
-[02:17:28] Caller 7 (Tom):  
+[02:17:28] Caller 8 (Tom):  
 I've seen that in the magazine. That picture is so easily faked that I really can't see that that would be.
 
 [02:17:38] Barry Taff:  
 You think it was fake?
 
-[02:17:40] Caller 7 (Tom):  
+[02:17:40] Caller 8 (Tom):  
 Ah, it's easily done.
 
 [02:17:43] Barry Taff:  
@@ -1722,13 +1734,13 @@ And his conclusion was he could find no explanation to account for those images.
 [02:18:06] Art Bell:  
 All right. Well, I can take a photograph and I can scan it, and I could probably, with work, fake as that caller pointed out, but certainly not on the negative. And if that was examined, then not a fake. West of the Rockies, you're on the air with Dr. Taff. Hi.
 
-[02:18:24] Caller 8:  
+[02:18:24] Caller 9:  
 Hi. I had a question about you were talking about the barometric pressure with the eardrum thing. Right. Right. That's happened to me a couple of times, and I was just wondering if that's just something that like I'm just going cuckoo, or that is something that.
 
 [02:18:41] Barry Taff:  
 Well, unless you're in an environment where there's other phenomena present, there's a number of reasons that can cause, you know, the eardrums or the Eustachian tube pressure changes, and it may have nothing to do with anything paranormal.
 
-[02:18:51] Caller 8:  
+[02:18:51] Caller 9:  
 Okay.
 
 [02:18:52] Barry Taff:  
@@ -1737,7 +1749,7 @@ All I'm saying is that in these environments we seem to encounter it. So it may 
 [02:18:57] Art Bell:  
 Where are you?
 
-[02:18:58] Caller 8:  
+[02:18:58] Caller 9:  
 I'm in Denver, Colorado.
 
 [02:18:59] Art Bell:  
@@ -1749,19 +1761,19 @@ Right.
 [02:19:12] Art Bell:  
 First-time caller line. You're on the air with Doctor Taff. Hi.
 
-[02:19:15] Caller 9 (Brian):  
+[02:19:15] Caller 10 (Brian):  
 This is Brian from Boise.
 
 [02:19:17] Art Bell:  
 Hello, Brian.
 
-[02:19:18] Caller 9 (Brian):  
+[02:19:18] Caller 10 (Brian):  
 I'm wondering about the alien hand syndrome. Do you know anything about that?
 
 [02:19:22] Barry Taff:  
 The alien hand syndrome?
 
-[02:19:24] Caller 9 (Brian):  
+[02:19:24] Caller 10 (Brian):  
 Yes.
 
 [02:19:25] Art Bell:  
@@ -1773,13 +1785,13 @@ That- where people claim their hand isn't their own and it sort of does things u
 [02:19:37] Art Bell:  
 All right, wild card line. You're on the air with Doctor Taff. Hello.
 
-[02:19:41] Caller 10:  
+[02:19:41] Caller 11:  
 Yes. Hi, Art. Hi, Doctor Taff.
 
 [02:19:43] Barry Taff:  
 Hi.
 
-[02:19:44] Caller 10:  
+[02:19:44] Caller 11:  
 I was just wondering when I was younger, about four years old, I experienced a haunted house. My parents moved into an older two-story home, and I lived with the doors rattling, with somebody walking around upstairs when I was downstairs, and it really terrified me. And the- it seemed to be attached to the ground, because my parents built a brand new house next door, and the whole event seemed to move over there to their new house.
 
 [02:20:25] Barry Taff:  
@@ -1800,31 +1812,31 @@ Oh yes, I mean unquestionably. We seek case houses. We seek cases out constantly
 [02:21:06] Art Bell:  
 East of the Rockies, you're on the air with Doctor Taff. Hi.
 
-[02:21:09] Caller 11:  
+[02:21:09] Caller 12:  
 How you doing? I got a comment about the Philadelphia Experiment.
 
 [02:21:14] Art Bell:  
 Sure. Where are you?
 
-[02:21:15] Caller 11:  
+[02:21:15] Caller 12:  
 I'm in Medina, Ohio, north of Cleveland.
 
 [02:21:18] Art Bell:  
 Yes, sir.
 
-[02:21:20] Caller 11:  
+[02:21:20] Caller 12:  
 I was about six years ago. I was bartending, and I met a guy. He came into bars on a Sunday afternoon. There was nobody there, and he was telling me about the Philadelphia Experiment. His he was in the service or worked for the government somehow, and he investigated it. I'm not exactly sure what he did, but he's telling me he saw pictures of the actual actual ship or whatever it was with the people fused to the in into the ship, he saw movies like a eight-millimeter film, I guess, of it of the actual people.
 
 [02:21:54] Art Bell:  
 Yes.
 
-[02:21:56] Caller 11:  
+[02:21:56] Caller 12:  
 Like after it happened.
 
 [02:21:57] Art Bell:  
 Yes.
 
-[02:21:57] Caller 11:  
+[02:21:57] Caller 12:  
 The ones that lived in in mental I guess they're in mental institution. He was saying for a while, and it was. I believed him. The way, just the conversation I had with him, it seemed like he was pretty credible person, and that's pretty much my comment about it.
 
 [02:22:15] Art Bell:  

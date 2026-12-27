@@ -464,9 +464,16 @@ Take care.
 [01:07:17] Gordon-Michael Scallion (recording):  
 Okay. Blessing.
 
-[01:07:18] Art Bell:  
-Bye. Gordon-Michael Scallion, and there you've got it. Now going again to the Caribbean, I believe. You're on the air. Good morning. Where are you calling from, please? Good morning.
+[01:07:18] Art Bell (recording):  
+Bye.
 
+[01:07:19] Art Bell:  
+Gordon-Michael Scallion, and there you've got it. Now going again to the Caribbean, I believe. You're on the air. Good morning. Where are you calling from, please?
+
+[01:07:28] Caller 8:  
+Good morning.
+
+[01:07:29] Art Bell:  
 All right. Turn your radio off, sir. Okay.
 
 [01:07:34] Caller 8:  

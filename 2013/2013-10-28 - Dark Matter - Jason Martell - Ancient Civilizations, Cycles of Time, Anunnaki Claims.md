@@ -1179,13 +1179,28 @@ There's another comet coming in.
 Are you referring to ISON?
 
 [02:32:49] Caller 7 (Bud):  
-And they said it. And they said it left the Oort cloud.
+And they said it. And they said it left the Oort cloud. You know.
 
-[02:32:53] Caller 7 (Bud):  
+[02:32:53] Art Bell:  
 Sir, can you hear me?
 
+[02:32:54] Caller 7 (Bud):  
+Now wait a-
+
 [02:32:55] Art Bell:  
-Hello, hello, hello. Can you hear me? Hello. Are you talking about? Are you talking about ISON?
+Hello.
+
+[02:32:55] Caller 7 (Bud):  
+Yeah.
+
+[02:32:56] Art Bell:  
+Hello, hello. Can you hear me?
+
+[02:32:57] Caller 7 (Bud):  
+Hello? Hello, yeah, I can hear you.
+
+[02:32:58] Art Bell:  
+Are you talking about? Are you talking about ISON?
 
 [02:33:01] Caller 7 (Bud):  
 Yep.

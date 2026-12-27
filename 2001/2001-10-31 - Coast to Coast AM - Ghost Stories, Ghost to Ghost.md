@@ -1654,19 +1654,31 @@ Now, why would you go after a scream? Well, no, no offense here, but I mean, the
 I did go back.
 
 [01:22:45] Art Bell:  
-How did you reason that one out?
+How did you reason that one out with yourself?
 
 [01:22:47] Caller 16 (Steve):  
 Well, there was a lot of reasons. The financial reasons were one.
 
 [01:22:50] Art Bell:  
-Yeah, I understand those. Yeah, you know,
+Yeah, I understand those.
+
+[01:22:51] Caller 16 (Steve):  
+You know.
+
+[01:22:51] Art Bell:  
+Yeah.
 
 [01:22:52] Caller 16 (Steve):  
-It's like you just move.
+Yeah, you know, it's like you just move.
 
 [01:22:53] Art Bell:  
-So you're hoping the best, right? Yeah, yeah, I'm with you. Okay.
+Sure. Yeah, yeah, yeah.
+
+[01:22:54] Caller 16 (Steve):  
+So you're hoping the best, right?
+
+[01:22:55] Art Bell:  
+Yeah, yeah, I'm with you. Okay.
 
 [01:22:57] Caller 16 (Steve):  
 We went back in, and
