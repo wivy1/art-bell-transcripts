@@ -767,7 +767,7 @@ So, anyways, that day he knew he was going to be transferred. That day, two guys
 All right, So, medical men in black.
 
 [01:08:18] Jim Keith:  
-Yeah. So, there's a good example of your basic governmentally connected men in black. That's one of the major categories. You know, if you'd like, Art, I've got a pretty cool Dugway proving ground story.
+Yeah. So, there's a good example of your basic governmentally connected men in black. That's one of the major categories. You know, if you'd like, Art, I've got a pretty cool Dugway Proving Ground story.
 
 [01:08:30] Art Bell:  
 All right. Coming up after the commercial break. All right. Okay. Let me go and do that. I wanted to let him tell that story because he was on cellular from Alaska.

@@ -2354,7 +2354,7 @@ Hi. This is the first time listening to your show, and I wish I would have heard
 Well, we've been here a long time. Yeah.
 
 [03:04:21] Caller 18 (Donna):  
-I was interested in a question for Ghost Wolf. Sure. About well, about a year ago, I started meditation. So I've done a lot of meditation and healing energy and all that. What I was wondering is is there a healing group in the area that is familiar with like ghost wolf prophecies and whatnot to help heal the planet?
+I was interested in a question for Ghost Wolf. Sure. About well, about a year ago, I started meditation. So I've done a lot of meditation and healing energy and all that. What I was wondering is is there a healing group in the area that is familiar with like Ghost Wolf prophecies and whatnot to help heal the planet?
 
 [03:04:46] Robert Ghost Wolf:  
 In your area?

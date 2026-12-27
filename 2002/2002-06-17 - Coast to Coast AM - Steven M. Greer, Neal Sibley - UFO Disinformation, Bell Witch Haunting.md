@@ -558,7 +558,7 @@ Exactly so.
 Now we're gonna find out later.
 
 [01:01:45] Art Bell:  
-Hold on, Neal. Hold on. We're at the bottom of the hour. We'll be right back. Neal Sibley is my guest. Subject: the Bell witch.
+Hold on, Neal. Hold on. We're at the bottom of the hour. We'll be right back. Neal Sibley is my guest. Subject: the Bell Witch.
 
 [01:03:06] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -975,7 +975,7 @@ What?
 So he could go around the world in a short time and then be back. I mean, this thing put on a show.
 
 [01:23:07] Art Bell:  
-Hold on, Neal. We'll be right back. What in God's name? Or would that be incorrect? Could do this or would do this. We're talking about the Bell ghost, Bell witch. Actually, maybe ghost. I don't know. I'm Art Bell, and I will be back, probably.
+Hold on, Neal. We'll be right back. What in God's name? Or would that be incorrect? Could do this or would do this. We're talking about the Bell ghost, Bell Witch. Actually, maybe ghost. I don't know. I'm Art Bell, and I will be back, probably.
 
 [01:24:48] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

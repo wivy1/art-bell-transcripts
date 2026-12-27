@@ -3486,7 +3486,7 @@ Pretty good, kinda.
 Yeah, and I'm from Minneapolis, and I recommend the Special Needs Inventors Club.
 
 [03:05:06] Art Bell:  
-Well, what I would recommend is a little bit of magnification. In other words, once you find it with your naked eye, then a simple monocular, a pair of binoculars, something like that. A bob crane has the ideal thing, but any kind of magnification will give you an astounding view west of the Rockies. You're on the air.
+Well, what I would recommend is a little bit of magnification. In other words, once you find it with your naked eye, then a simple monocular, a pair of binoculars, something like that. A Bob Crane has the ideal thing, but any kind of magnification will give you an astounding view west of the Rockies. You're on the air.
 
 [03:05:25] Caller 33 (Chris):  
 Hey, Art.

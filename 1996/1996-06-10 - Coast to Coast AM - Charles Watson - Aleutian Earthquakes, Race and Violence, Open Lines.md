@@ -204,7 +204,7 @@ Huh.
 And so it's actually it's really seismically it's somewhat doing its normal thing. It's got a couple of minor quakes every now and again.
 
 [00:14:33] Art Bell:  
-Someone sent me. Oh, I know what it was. I remember now. Somebody sent me a piece of email that said the Hayward fault, which is normally just sort of sludging along at a slow pace, has been lunging. Do you hear anything about that?
+Someone sent me. Oh, I know what it was. I remember now. Somebody sent me a piece of email that said the Hayward Fault, which is normally just sort of sludging along at a slow pace, has been lunging. Do you hear anything about that?
 
 [00:14:49] Charles Watson:  
 Yeah, there was a creep meter, and creep meters are they measure the soil displacement across the fault. You know what's happening in the near surface, the real you know, like 10 meters or so, Thirty top thirty feet, and usually this moves right after rainstorms. You know, you wet the ground; the ground gets wet, and then the friction gives way, and it kind of surges maybe a centimeter or two.
