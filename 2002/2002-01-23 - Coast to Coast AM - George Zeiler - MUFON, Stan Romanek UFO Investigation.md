@@ -548,7 +548,25 @@ An elderly man. Not, I mean, this is not a young man. This is an older man that'
 Same thing.
 
 [00:57:29] George Zeiler:  
-Things the same way. So we take and do comparative analysis of what those witnesses see and glean from it the scientific information that we can, and then we take and do all the physical processes. So. Another one that grabbed me was the young little girls that first saw it in the picnic. Now, here's this park that he pulls into. Now, Stan Romanek pulled into a park where this family was having a picnic. Now, mind you, this is a nice day. They've just finished having an all-day picnic for a 10-year-old birthday. You know, the whole family's gathered, and it's just getting toward dusk. It's there's still about 68 or 70 degrees. You know, there's virtually no clouds in the sky. There's some clouds coming from the southeast, and a little breeze. You know, six or seven miles an hour from the southeast. Right. Right. So that's kind of the setting. Full moon, just gorgeous night. And all of a sudden, these little girls are walking to the restroom, and they turn around and they see this blinking thing right along the top of the trees. The first words out of their mouth was, "Aliens, aliens!"
+Things the same way.
+
+[00:57:31] Art Bell:  
+Mm-hmm.
+
+[00:57:32] George Zeiler:  
+So we take and do comparative analysis of what those witnesses see and glean from it the scientific information that we can, and then we take and do all the physical processes. So. Another one that grabbed me was the young little girls that first saw it in the picnic. Now, here's this park that he pulls into. Now, Stan Romanek pulled into a park where this family was having a picnic. Now, mind you, this is a nice day. They've just finished having an all-day picnic for a 10-year-old birthday. You know, the whole family's gathered, and it's just getting toward dusk. There's still about 68 or 70 degrees. You know, there's virtually no clouds in the sky. There's some clouds coming from the southeast, and a little breeze. You know, six or seven miles an hour-
+
+[00:58:27] Art Bell:  
+Right.
+
+[00:58:27] George Zeiler:  
+From the southeast.
+
+[00:58:28] Art Bell:  
+Right.
+
+[00:58:29] George Zeiler:  
+So that's kind of the setting. Full moon, just gorgeous night. And all of a sudden, these little girls are walking to the restroom, and they turn around and they see this blinking thing right along the top of the trees. The first words out of their mouth was, "Aliens, aliens!"
 
 [00:58:45] Art Bell:  
 Really?
@@ -560,7 +578,13 @@ I mean, when you really listen to the tape, and you know, one of the things that
 Take them apart.
 
 [00:58:59] George Zeiler:  
-And take them apart. Sure. And we hear the little minute details as well as the visual things. But you hear these little girls saying, "Aliens, aliens! Look, mom, there's aliens."
+And take them apart.
+
+[00:59:00] Art Bell:  
+Sure.
+
+[00:59:00] George Zeiler:  
+And we hear the little minute details as well as the visual things. But you hear these little girls saying, "Aliens, aliens! Look, mom, there's aliens."
 
 [00:59:11] Art Bell:  
 Well, you know, on a scale of 1 to 10, with 10 being you know really solid stuff. How solid is this case?

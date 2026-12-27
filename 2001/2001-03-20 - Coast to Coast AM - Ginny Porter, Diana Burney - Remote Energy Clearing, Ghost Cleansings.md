@@ -2408,7 +2408,19 @@ Yes.
 I can produce about 4 kilowatts.
 
 [02:19:50] Caller 15:  
-4,000 watts. Yes. Direct sun. Yes. Aimed perpendicular.
+4,000 watts.
+
+[02:19:51] Art Bell:  
+Yes.
+
+[02:19:51] Caller 15:  
+On direct sun.
+
+[02:19:53] Art Bell:  
+Yes.
+
+[02:19:53] Caller 15:  
+Aimed perpendicular.
 
 [02:19:54] Art Bell:  
 Yes.
