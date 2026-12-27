@@ -2461,7 +2461,7 @@ Well, I'll tell you, Tom. There's no doubt about it. Two things are clear about 
 He did have some amazing formulas that those that he came up with
 
 [02:09:45] Malachi Martin:  
-Utterly amazing, and it was a gift. There's no doubt about it. Now look, I knew a few people in Ireland, the old Ireland I was born in the 1920s and '30s, who had extraordinary gifts too of curing, healing by touch, and who also could tell you what's going to happen to you on the morrow. These gifts, and I've met them in days past of the world I have lived in, but never so much in my youth in Ireland when life was much simpler. These gifts exist. There's no doubt. Edgar Cayce is an outstanding example. Of extraordinary psychic gifts.
+Utterly amazing, and it was a gift. There's no doubt about it. Now look, I knew a few people in Ireland, the old Ireland I was born in the 1920s and '30s, who had extraordinary gifts too of curing, healing by touch, and who also could tell you what's going to happen to you on the morrow. These gifts, and I've met them in days past of the world I have lived in, but never so much in my youth in Ireland when life was much simpler. These gifts exist. There's no doubt. Edgar Cayce is an outstanding example of extraordinary psychic gifts.
 
 [02:10:28] Caller 11 (Tom):  
 Definitely great gifts from God,
