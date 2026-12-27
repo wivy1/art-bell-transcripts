@@ -1694,16 +1694,28 @@ Well, in America, we used to have that. We used to go by that: only shoot when y
 Yeah, but you see, if you're dealing with a civilization that's more advanced than our own, and if you're really dealing with a civilization, as many believe, that that is capable of interstellar travel, then shooting at them, however good we think our technology is, is probably not a very good idea because they can probably shoot back with bigger and nastier things.
 
 [01:36:43] Art Bell:  
-Yeah, yeah, I'm certainly follow that line of thinking, but I do
+Yeah, yeah, I certainly follow that line of thinking, but I do think that-
 
 [01:36:48] Nick Pope:  
-Think that. But also, just just on a you know on a wider basis than that, we shouldn't be shooting at these people. We should be talking to them.
+But also, just on a, you know, on a wider basis than that, we shouldn't be shooting at these people. We should be talking to them.
 
 [01:36:56] Art Bell:  
-Well, I wouldn't for a second disagree with you. It's just that the military, I mean, that's what they do. They shoot, and they particularly shoot things that they think might be a threat. And I'm convinced that well, when they're over military bases or for example, missile silos here in this country or in the old Soviet Union, I would think the shoot the you know the urge to shoot would be absolutely irresistible, and that the military probably would do that. At the same time, though, I follow your line of reasoning that it would be stupid. I just don't think that would stop them.
+Well, I wouldn't for a second disagree with you. It's just that the military, I mean, that's what they do. They shoot, and they particularly shoot things that they think might be a threat. And I'm convinced that well, when they're over military bases or for example, missile silos here in this country or in the old Soviet Union, I would think the shoot- the, you know, the urge to shoot would be absolutely irresistible, and that the military probably would do that. At the same time, though, I follow your line of reasoning that it would be stupid. I just don't think that would stop them.
 
 [01:37:31] Nick Pope:  
-You may be right. I think it would come down almost to an individual decision from the chain of command, and rules of engagement is a whole area which I'd better not get into. Just generically, rules of engagement. I'm not talking about any special rules of engagement with UFOs. I just mean sort of judgmental shoot don't shoot situations. Yes. Yes. It's a difficult area. It's a very difficult area. But my view is that if any of these UFOs really are craft belonging to extraterrestrial civilizations, we should be reaching out with the hand of friendship and trying to establish a dialogue, and let's see what we can learn from each other.
+You may be right. I think it would come down almost to an individual decision from the chain of command, and rules of engagement is a whole area which I'd better not get into. Just-
+
+[01:37:44] Art Bell:  
+Aw, gee.
+
+[01:37:44] Nick Pope:  
+Generically, rules of engagement. I'm not talking about any special rules of engagement with UFOs. I just mean sort of judgmental shoot, don't shoot situations.
+
+[01:37:55] Art Bell:  
+Yes. Yes.
+
+[01:37:57] Nick Pope:  
+It's a difficult area. It's a very difficult area. But my view is that if any of these UFOs really are craft belonging to extraterrestrial civilizations, we should be reaching out with the hand of friendship and trying to establish a dialogue, and let's see what we can learn from each other.
 
 [01:38:20] Art Bell:  
 Nick, out of curiosity, if you were in charge of doing exactly that, reaching out with a hand of friendship-something very unmilitary-like-but nevertheless, you were in charge of trying to do that. How would you go about it?

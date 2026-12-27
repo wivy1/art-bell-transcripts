@@ -414,10 +414,22 @@ In the beautiful Illinois Valley. I did grow up within eyesight of the New York 
 Yeah, that is the feeling. I mean, at this hour, I sort of realized, self-diagnosed, and I realized I'm in shock. I've been in shock all day, just sitting, my eyes glazed, looking at report after report, each one seeming more impossible. Just impossible.
 
 [00:34:50] Caller 5 (Jay):  
-I didn't plan on commenting on this, but the internet sure took a hit today. I didn't have any TV all day. I had to access the internet, and it was very difficult to obtain any news. But I did have NPR tuned in. I just want to make a couple comments, and I do have a dream to relate to you that that's related. Well, my dad was in New York City. That was the thrust of my concern this morning. Was getting to work and getting on a line where I could try and contact Daddy. Works on Wall Street. Finally, he called me about noon, my time here in the West Coast, and he was okay. He made it to good. Now we don't have a lot of time here. Some hotel, and he was fine, but he was right there. I want to mention and answer your question about how this would change the United States, and I'm 32 years old. My generation has not seen the has not had a hands on or a direct mental contact with any kind of war or death like this-the things that we see on the news-are half a world away to us and detached. And this is right here. I think going to affect the younger people in a deep way. I, you know, like when somebody tells me that.
+I didn't plan on commenting on this, but the internet sure took a hit today. I didn't have any TV all day. I had to access the internet, and it was very difficult to obtain any news. But I did have NPR tuned in. I just want to make a couple comments, and I do have a dream to relate to you that that's related. Well, my dad was in New York City. That was the thrust of my concern this morning was getting to work and getting on a line where I could try and contact Dad. He works on Wall Street. Finally, he called me about noon, my time here in the West Coast, and he was okay. He made it to-
 
-[00:36:22] Art Bell:  
-Okay, I'm going to hold it there for you. I think you're right. I think it will affect the young people in a particularly profound way. And I'm not sure how it will change them. Actually, that's a question I really want to ask all of you tonight. How you think this is going to change America? Again, we're going to prevail. Make no mistake about that. We certainly will, but it will change us in many significant, profound ways that will affect all of our lives. Simple as that. Wildcard line, you're on the air. Hello.
+[00:35:38] Art Bell:  
+Good. Now we don't have a lot of time here, sir.
+
+[00:35:40] Caller 5 (Jay):  
+Some hotel, and he was fine, but he was right there. I want to mention and answer your question about how this would change the United States, and I'm 32 years old. My generation has not seen the- has not had a hands-on or a direct mental contact with any kind of war or death like this-the things that we see on the news-are half a world away to us and detached. And this is-
+
+[00:36:14] Art Bell:  
+Right here.
+
+[00:36:14] Caller 5 (Jay):  
+I think, going to affect the younger people in a deep way. I, you know, like when somebody tells me that they can-
+
+[00:36:26] Art Bell:  
+It will do that. Okay, I'm going to hold it there for you. I think you're right. I think it will affect the young people in a particularly profound way. And I'm not sure how it will change them. Actually, that's a question I really want to ask all of you tonight. How you think this is going to change America? Again, we're going to prevail. Make no mistake about that. We certainly will, but it will change us in many significant, profound ways that will affect all of our lives. Simple as that. Wildcard line, you're on the air. Hello.
 
 [00:36:59] Caller 6 (Philip):  
 Hello, Art.

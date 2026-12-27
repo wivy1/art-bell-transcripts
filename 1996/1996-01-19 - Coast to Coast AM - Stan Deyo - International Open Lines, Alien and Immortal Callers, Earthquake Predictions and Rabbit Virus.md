@@ -593,10 +593,22 @@ Yeah, it doesn't. Well, it's not really, really totally dark. You can see, you c
 That's as much light as you get, huh?
 
 [00:56:49] Caller 6:  
-Yeah, and in now, but in the summertime we get nothing but daylight, so it's well worth it, I guess. We don't dare go outside though at this time of year. But anyway, these four drunken Muskox counters here have come to the conclusion that when this year here comes the anti-American part.
+Yeah, and in now, but in the summertime we get nothing but daylight, so it's well worth it, I guess. We don't dare go outside though at this time of year. But anyway, these four drunken Muskox counters here-
+
+[00:57:04] Art Bell:  
+Mm-hmm.
+
+[00:57:04] Caller 6:  
+Have come to the conclusion-
+
+[00:57:06] Art Bell:  
+Yes.
+
+[00:57:06] Caller 6:  
+That when this year's- here comes the anti-American part.
 
 [00:57:08] Art Bell:  
-Yeah, sure.
+Yeah, I'm sure.
 
 [00:57:08] Caller 6:  
 Okay. So we figure you guys are a little bit wimpy when you weather or not, right? And then the second part of the problem, or the- I don't know how to put this.

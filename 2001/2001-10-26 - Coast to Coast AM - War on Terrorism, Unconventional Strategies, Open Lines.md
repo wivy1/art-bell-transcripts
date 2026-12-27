@@ -427,13 +427,31 @@ Yes.
 Everybody in the Middle East.
 
 [00:30:30] Art Bell:  
-Well, that was
+Well, that was a little-
 
 [00:30:31] Caller 6:  
-Right. Well, on the count of one man or twenty men's orders to destroy 5,000 people, and that don't make us any better. You know, that's the same stuff they're doing. You know, what we really need to do is go to these nations and ask them, you know, say, "What are your complaints with us?" and truly present care and concern to them, and desiring to help solve their dilemmas rather than showing revenge.
+Right. Well, on account of one man-
+
+[00:30:32] Art Bell:  
+Might be a little extreme.
+
+[00:30:33] Caller 6:  
+Or twenty men's orders-
+
+[00:30:36] Art Bell:  
+Yes.
+
+[00:30:36] Caller 6:  
+To destroy 5,000 people, and that don't make us any better. You know, that's the same stuff they're doing.
+
+[00:30:40] Art Bell:  
+Mm.
+
+[00:30:41] Caller 6:  
+You know, what we really need to do is go to these nations and ask them, you know, and say, "What are your complaints with us?" and truly present care and concern to them, and desiring to help solve their dilemmas rather than showing revenge.
 
 [00:30:54] Art Bell:  
-Okay, I appreciate your call and your suggestion, and I am just going to really try and not be judgmental, and just take your suggestions. And if yours is that we have a big peace hold down with them somewhere, then I'll let you present that. That's out of the box. All right, east of the Rockies, you're on the air. Hello.
+Okay, I appreciate your call and your suggestion, and I am just going to really try and not be judgmental, and just take your suggestions. And if yours is that we have a big peace hoedown with them somewhere, then I'll let you present that. That's out of the box. All right, east of the Rockies, you're on the air. Hello.
 
 [00:31:16] Caller 7 (Eric):  
 Hi, Art.

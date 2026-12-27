@@ -596,13 +596,13 @@ Thank you very much, and take care.
 So you'll either be among the saved or the eaten. East of the Rockies, you're on the air. Hello.
 
 [00:51:41] Caller 3:  
-Well, it figures, Mr. Bell. No, just just a little tribute to J.C. there. Hey, I
+Well, it figures, Mr. Bell. No, just a little tribute to J.C. there. Hey, uh-
 
 [00:51:47] Art Bell:  
-Thought for a second. Art, and
+I thought for a second. Yeah.
 
 [00:51:51] Caller 3:  
-I'm not. We must say that this show is a mover and shaker because after last night's show, suddenly the president wants to talk to the nation about the war in Iraq.
+Art, and I'm not- we must say that this show is a mover and shaker because after last night's show, suddenly the president wants to talk to the nation about the war in Iraq.
 
 [00:51:59] Art Bell:  
 What coincidence, huh?

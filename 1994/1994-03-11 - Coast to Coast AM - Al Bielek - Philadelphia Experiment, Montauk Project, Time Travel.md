@@ -1016,19 +1016,19 @@ That's a lot of power.
 That's a lot of power, and you had four coils on the deck of the ship, which were specially designed Tesla coils, designed by Tesla, primary only, which was a conical shape. It was narrow at the top and much broader at the base.
 
 [01:12:13] Art Bell:  
-Huh.
+Uh-huh.
 
 [01:12:13] Al Bielek:  
 It was hollow copper tubing, water cooled, as about an inch and a half in diameter, and it was pumped from both direct connected to the generators, which were below deck. There were two major major generators, 75 kVA each, and there were four outputs, two from each generator. They had to be very carefully phased also to produce a rotating magnetic field within the
 
 [01:12:37] Art Bell:  
-All right,
+All right, so-
 
 [01:12:37] Al Bielek:  
 Electric field.
 
 [01:12:38] Art Bell:  
-All right, so. All right, so these were producing the magnetic element.
+All right, so these were producing the magnetic element.
 
 [01:12:41] Al Bielek:  
 That is correct.
@@ -1045,10 +1045,16 @@ The mathematics of this is still buried and classified, and I do not, at this po
 I understand. I guess what I want to understand now is, so you've got four devices creating a magnetic field,
 
 [01:13:32] Al Bielek:  
-Right?
+Right.
 
 [01:13:33] Art Bell:  
-And you've got four antenna creating an RF field at 160 megahertz, and all of this somehow interacting. Was the were the magnetic fields also in rotation, or were they constant?
+And you've got four antenna creating an RF field
+
+[01:13:36] Al Bielek:  
+Right.
+
+[01:13:36] Art Bell:  
+At 160 megahertz, and all of this somehow interacting. Were the magnetic fields also in rotation, or were they constant?
 
 [01:13:44] Al Bielek:  
 No, they were rotating also, one inside the other at a different rate of speed. Actually, one was twice rotating at twice the speed of the other, but both rotating counterclockwise.
