@@ -476,19 +476,25 @@ Well, I would agree with him. And looking at the star maps that are presently in
 West of the Rockies, you're on the air with Graham Hancock. Hi.
 
 [01:08:33] Caller 4 (Ken):  
-Hello. This is Ken in Torrance, California.
+Hello. This is Ken in Cerritos, California.
 
 [01:08:36] Art Bell:  
 Yes, sir.
 
 [01:08:37] Caller 4 (Ken):  
-Oh, wonderful to get through. Hi. I'd like to compliment Graham on the wonderful way he puts his books together. They're very well read and easy to read.
+Oh, wonderful to get through.
+
+[01:08:39] Graham Hancock:  
+Hi.
+
+[01:08:39] Caller 4 (Ken):  
+I'd like to compliment Graham on the wonderful way he puts his books together. They're very well read and easy to read.
 
 [01:08:46] Graham Hancock:  
 Thank you.
 
-[01:08:48] Caller 4 (Ken):  
-I had a multiple question on the shafts in the Great Pyramid.
+[01:08:47] Caller 4 (Ken):  
+Appreciate it. I had a multiple question on the shafts in the Great Pyramid.
 
 [01:08:52] Graham Hancock:  
 Yes.

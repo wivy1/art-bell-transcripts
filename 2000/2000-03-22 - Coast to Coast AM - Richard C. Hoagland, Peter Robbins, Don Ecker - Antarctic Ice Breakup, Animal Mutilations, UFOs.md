@@ -227,10 +227,10 @@ You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:16:15] Art Bell:  
-Well, good evening and or good morning, wherever you may be. I'm Art Bell. Before the break and before returning to Richard, I've got a little bit of news for you on what's going on up in Oregon, and there's it really is kind of weird stuff. I've got Stephanie on the phone. Stephanie, I don't have your last name. What? Oh, yes, I do. Stephanie Nutt. Is that correct?
+Well, good evening and or good morning, wherever you may be. I'm Art Bell. Before the break and before returning to Richard, I've got a little bit of news for you on what's going on up in Oregon, and there's it really is kind of weird stuff. I've got Stephanie on the phone. Stephanie, I don't have your last name. What? Oh, yes, I do. Stephanie Nutt. Is that correct? Steph?
 
-[00:16:27] Caller 1 (Stephanie Nutt):  
-Steph. Yes.
+[00:16:29] Caller 1 (Stephanie Nutt):  
+Yes.
 
 [00:16:30] Art Bell:  
 Okay, there you are.
@@ -245,10 +245,10 @@ Your last name is Nutt?
 Yes, it is.
 
 [00:16:33] Art Bell:  
-Okay, and you're you work with NBC? Where? In Bend, Oregon.
+Okay, and you're you work with NBC? Where?
 
 [00:16:39] Caller 1 (Stephanie Nutt):  
-It's slightly west of. Actually, it's probably about an hour at least west of where the calves' bodies were discovered.
+In Bend, Oregon. It's slightly west of. Actually, it's probably about an hour at least west of where the calves' bodies were discovered.
 
 [00:16:52] Art Bell:  
 Uh huh. The first calves' bodies that were discovered, I was told. Do you have a radio on there, hon?

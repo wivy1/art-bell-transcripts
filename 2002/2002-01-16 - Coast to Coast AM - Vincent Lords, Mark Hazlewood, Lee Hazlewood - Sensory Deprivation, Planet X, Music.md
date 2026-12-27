@@ -2111,16 +2111,22 @@ That's absolutely okay. But he's not going up there because of what you are sayi
 No, he made that decision long ago.
 
 [02:33:24] Art Bell:  
-Huh. Okay, west of the Rockies. You're on the air with Mark Hazlewood.
+Huh. Okay, west of the Rockies. You're on the air with Mark Hazlewood. Hi.
 
-[02:33:27] Caller 13:  
-Hi. Hi. Hi. Yeah. Yes. Are you? Can you take my question?
+[02:33:28] Caller 13:  
+Hi, Art. Uh, yeah.
+
+[02:33:32] Art Bell:  
+Yes?
+
+[02:33:33] Caller 13:  
+Are you- Can you take my question?
 
 [02:33:36] Art Bell:  
-Well, I don't know. Is it that? Is it going to be that challenging? Yeah, we can take it. Probably. Go ahead. Let's have
+Well, I don't know. Is it that? Is it going to be that challenging? Yeah, we can take it. Probably. Go ahead. Let's have it.
 
 [02:33:44] Caller 13:  
-I was thinking that you know, if you tie all of this together, there's also that situation with the Antichrist. You know, the supposedly the Earth is going to go or in be in such a terrible way, and then someone is going to come along and solve all the problems.
+Well, I was thinking that you know, if you tie all of this together, there's also that situation with the Antichrist. You know, the supposedly the Earth is going to go or in be in such a terrible way, and then someone is going to come along and solve all the problems.
 
 [02:34:03] Art Bell:  
 Right. Right. Well, or offer to, or convince everybody that he can. Yes, the Antichrist.

@@ -522,12 +522,12 @@ Okay.
 [00:27:39] Caller 7 (Bob):  
 Very similar, but I think it plugs a few holes that the ultimatum resolution has in it. It provides for a constitutional method by passing an amendment, essentially amending the Constitution, which part of that would be to eliminate every amendment after the Tenth Amendment, while still providing for the good provisions that were provided by many of those amendments.
 
-For example, it says in the Repeal Amendment that there shall never be slavery. Things of that nature, but it still gets rid of a lot of the underhanded things that have been passed in the name of these more recent amendments to the Constitution, and it would essentially dissolve the federal government, but it would provide a method for re-instituting the federal government immediately, and it would eliminate all of the extraneous agencies such as the FEMA and the EPA and the BATS and the IRS and et cetera et cetera.
+For example, it says in the Repeal Amendment that there shall never be slavery. Things of that nature, but it still gets rid of a lot of the underhanded things that have been passed in the name of these more recent amendments to the Constitution, and it would essentially dissolve the federal government, but it would provide a method for re-instituting the federal government immediately, and it would eliminate all of the extraneous agencies such as the FEMA and the EPA and the BATF and the IRS and et cetera et cetera.
 
-I think if you sit down and read it, when you'll get it, you'll see it. It's a blueprint. All right.
+I think if you sit down and read it, when you'll get it, you'll see it. It's a blueprint.
 
 [00:28:40] Art Bell:  
-Well, I'd be glad to read it.
+All right. Well, I'd be glad to read it. And I will.
 
 [00:28:42] Caller 7 (Bob):  
 I hope you do, and I hope that you get the word out because otherwise, what Linda Thompson has done is she's provided a lot of people with ears open looking for a solution.

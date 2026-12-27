@@ -2180,10 +2180,16 @@ Yeah. Okay. The third truck. He's halfway up the hill, and the trailer broke in 
 Well, that's beyond the pale. At that point, you've got to decide. This was not a project to be.
 
 [02:07:15] Caller 15:  
-Well, that's what happened, Art. Did you? We finished. We finished the job. It was quite expensive, but.
+Well, that's what happened, Art.
+
+[02:07:18] Art Bell:  
+Did you, uh, cease and-
+
+[02:07:19] Caller 15:  
+We finished. We finished the job, and it was quite expensive, but-
 
 [02:07:22] Art Bell:  
-You finished the job.
+You finished the job?
 
 [02:07:24] Caller 15:  
 Yes, sir.

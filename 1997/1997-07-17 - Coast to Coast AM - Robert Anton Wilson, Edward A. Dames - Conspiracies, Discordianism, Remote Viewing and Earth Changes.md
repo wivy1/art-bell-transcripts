@@ -1777,7 +1777,13 @@ You're Art Bell?
 Yes, I am.
 
 [01:55:07] Caller 24:  
-Why, Art Bell? Hello. How are you?
+Well, hi, Art Bell.
+
+[01:55:08] Art Bell:  
+Hello.
+
+[01:55:09] Caller 24:  
+How are you?
 
 [01:55:10] Art Bell:  
 Fine.

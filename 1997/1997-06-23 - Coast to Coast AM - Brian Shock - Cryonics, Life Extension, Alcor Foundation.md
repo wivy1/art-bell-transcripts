@@ -2089,11 +2089,17 @@ Yeah. Right.
 [02:44:43] Art Bell:  
 We don't know about the nature of death.
 
-[02:44:45] Caller 20 (Chris):  
-This is a lot of hypotheticals because we're talking the future, so nobody knows what's you know this world may not exist in.
+[02:44:44] Caller 20 (Chris):  
+Well, yeah. This is a lot of hypotheticals because we're talking the future, so nobody knows what's you know this world may not exist in another hundred years.
 
 [02:44:51] Art Bell:  
-Are you? Are you? It's true. It's true. But listen, are you familiar with the phrase hedging your bets?
+Are you? Are you? It's true. It's true. But listen.
+
+[02:44:55] Caller 20 (Chris):  
+Yeah.
+
+[02:44:55] Art Bell:  
+Are you familiar with the phrase hedging your bets?
 
 [02:44:58] Caller 20 (Chris):  
 Well, to me, this is messing with nature, and you know, I don't think, I don't know.

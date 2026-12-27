@@ -579,7 +579,13 @@ But in the last month, we've had the announcement of the apparent discovery of a
 Right.
 
 [01:17:03] Terence McKenna:  
-We've had the announcement of a possible planet around Proxima Centauri, the nearest star to Earth. Right. The discovery of water on the moon, and then you know, for the quantum physics obscurantists, anomalons were detected for the first time.
+We've had the announcement of a possible planet around Proxima Centauri, the nearest star to Earth.
+
+[01:17:10] Art Bell:  
+Right.
+
+[01:17:11] Terence McKenna:  
+The discovery of water on the moon, and then you know, for the quantum physics obscurantists, anomalons were detected for the first time.
 
 [01:17:22] Art Bell:  
 Now wait a minute! I don't know about that. What are anomalons?
@@ -588,7 +594,13 @@ Now wait a minute! I don't know about that. What are anomalons?
 Well, nobody did until it was announced that they'd been detected. Apparently, it's a state of quarks which allows for the formation of this hypothesized super heavy particle called the H particle. And it was all theory until last week, and then there was an announcement. I'm not sure if it's yet been confirmed. I'm sure I didn't follow on your program, but you must have gone through the 24-hour period when Earth was doomed in 2028.
 
 [01:17:57] Art Bell:  
-Oh, I did. I mean, that kind of thing is right down my alley.
+Oh, I did.
+
+[01:17:58] Terence McKenna:  
+And then they pulled it back.
+
+[01:17:58] Art Bell:  
+I mean, that kind of thing is right down my alley.
 
 [01:18:01] Terence McKenna:  
 Sure. Well, so for 24 hours we all had to look at that, and then you know they recalculate, and Armageddon is postponed or slid sideways. I basically I think we're right on target. Also, I don't. I think since you and I talked, the teleportation, quantum teleportation stuff happened. Did you? Were you hip to that?
@@ -597,7 +609,13 @@ Sure. Well, so for 24 hours we all had to look at that, and then you know they r
 Oh yes, of course. At IBM, I believe it was.
 
 [01:18:32] Terence McKenna:  
-IBM and at a laboratory in Austria, this guy Anton Zeilinger. Yeah. So you know these are technologies which in science fiction lay out there 1,000 years or trinkets delivered by visiting extraterrestrials, or something, and yet all this stuff is not right around the corner, but upon us. And between this and nanotechnology, and parallel processing, and neural networks, and I think what we're growing toward is a kind of an artificial intelligence of some sort that will emerge out of the human technological coral reef and be as different from us as we are from termites.
+IBM and at a laboratory in Austria, this guy-
+
+[01:18:36] Art Bell:  
+Right.
+
+[01:18:36] Terence McKenna:  
+Anton Zeilinger. Yeah. So you know these are technologies which in science fiction lay out there 1,000 years or trinkets delivered by visiting extraterrestrials, or something, and yet all this stuff is not right around the corner, but upon us. And between this and nanotechnology, and parallel processing, and neural networks, and I think what we're growing toward is a kind of an artificial intelligence of some sort that will emerge out of the human technological coral reef and be as different from us as we are from termites.
 
 [01:19:20] Art Bell:  
 It's funny that Terence. It's funny you should mention that. Let me ask you this: I too, the processing speeds and storage are increasing exponentially. Amazing. I mean, we're talking about a home processor of 1,000 megahertz pretty soon, and I believe Terence. I don't know if you heard the first hour of the show, but I think that soon we are going to have a sentient computer. And you know what I wondered? I wondered if a computer became sentient. We've always assumed it would say something like, "I'm here," in other words, "I'm conscious, I'm sentient." But I thought, you know, maybe it wouldn't do that. Maybe it would become sentient and simply not announce it right away and sort of lay back and examine the situation. And if this sentient computer was in a backbone position on the internet, and it decided that we weren't running things as we should. Then there's every possibility that well, I've got a little article here, which suggests a fellow wrote a book called "Slaves of the Machines." In other words, it might decide we're not doing things the right way, and that it would do things logically for us the right way. What do you think?
