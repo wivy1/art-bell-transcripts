@@ -410,7 +410,7 @@ You wouldn't.
 No. No, there are more to them than that, and I think if you had that aura about you, I don't think we'd had the encounters we were having. They're very stealthy, very elusive, very fast. I can't begin to tell you how fast they are, the way they move. And no, I wouldn't shoot at them. I think there's they're more like a people than they are an animal out in the woods.
 
 [00:40:21] Art Bell:  
-Well, it's like an ultimate, you know, it's like an ultimate question that gets a lot of debate about whether the just one at least should be shot so we identify a species.
+Well, you know, it's like an ultimate question that gets a lot of debate about whether the just one at least should be shot so we identify a species.
 
 [00:40:32] Ron Morehead:  
 Yeah, we just had that debate this last weekend. Scott and I did at a conference we had in Oklahoma, and pro kill people were there to do some filming, and they got booed off for the most part. It's a series called Killing Bigfoot, and really they said you just about have to kill one, bring it in for science to accept them. And I said no, you don't. There's so much anecdotal evidence now that, and you got DNA. You can there's all kinds of things that you can pull out of wind now or pull out.

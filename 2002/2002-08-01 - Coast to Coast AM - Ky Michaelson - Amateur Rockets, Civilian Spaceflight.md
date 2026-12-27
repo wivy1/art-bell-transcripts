@@ -2884,7 +2884,7 @@ Yeah, we need thou we need a thousand acres. I mean, a thousand acres. We need a
 26 miles. Yep. So that means probably you end up talking to the Bureau of Land Management because they're the kind of people out here in Nevada who's got that kind of land.
 
 [02:53:08] Ky Michaelson:  
-Yeah, as a matter you know, as a matter of fact, the people we've been working with have been very cooperative. you know, that's that I will tell you that, and you know that's been the easiest part of this whole thing is working with those people.
+Yeah, you know, as a matter of fact, the people we've been working with have been very cooperative. you know, that's that I will tell you that, and you know that's been the easiest part of this whole thing is working with those people.
 
 [02:53:22] Art Bell:  
 Well, you're a doer, all right. Listen again, you've got a website. Anything else you want to plug while we've got a few seconds?

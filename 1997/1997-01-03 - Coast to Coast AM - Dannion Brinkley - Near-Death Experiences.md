@@ -2250,7 +2250,7 @@ All right.
 I was wondering, is there any time you guys are going to come to Portland where I can see a seminar or anything like that?
 
 [03:13:55] Dannion Brinkley:  
-Well, I'm going to make Art Bell start traveling with me on my tour so that we do shows together. But I have a schedule that I'm going to send to Art so that he can put, you know, he can put it on his network about where I'll be and when I'll be. But I'm sure I'm in Portland this year.
+Well, I'm going to make Art Bell start traveling with me on my tour so that we do shows together. But I have a schedule that I'm going to send to Art so that, you know, he can put it on his network about where I'll be and when I'll be. But I'm sure I'm in Portland this year.
 
 [03:14:16] Caller 15 (Sean):  
 Oh, that'll be awesome!

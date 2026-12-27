@@ -752,7 +752,7 @@ Yeah, if this keeps up, we're going to plant redwoods and we're going to start a
 Well, is it a good thing or a bad thing for you, Art? If you could do it over again, would you have all this rain again, or give it up?
 
 [00:53:33] Art Bell:  
-I'm not sure. That's a you know that's a really interesting question. It really is. I'm not sure yet of the answer. I like the desert as a desert, and I'm not sure that I'll be all that comfortable to see it change if that is in fact what's underway.
+I'm not sure. You know, that's a really interesting question. It really is. I'm not sure yet of the answer. I like the desert as a desert, and I'm not sure that I'll be all that comfortable to see it change if that is in fact what's underway.
 
 [00:53:52] Peter Ward:  
 Well, if you like a lot more people, if you have more rain, you're certainly going to get them.

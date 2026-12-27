@@ -916,7 +916,7 @@ Your point being?
 My point being that you go back to places like Athens. Athens is named after Athena, who's one of the female Nephilim. Rome is named after Romulus and Remus, one of the twins of the sons of another fallen angel. Heraklion is the city you fly into when you go to Crete in Greece. Heraklion is means the place of Hercules. Europe was a god from Europa. Asia was a god.
 
 [01:32:30] Art Bell:  
-I'm not denying the memory of and the continuation of these myths, and that places are named for you know very well known mythological characters. But that doesn't still. It's not sufficient reason to believe that it's all real, is it?
+I'm not denying the memory of and the continuation of these myths, and that places are named for you know very well-known mythological characters. But that doesn't still. It's not sufficient reason to believe that it's all real, is it?
 
 [01:32:51] Patrick Heron:  
 I'm saying it the other way around. I'm saying the reason that these names are on the places was because that's where these people came from.

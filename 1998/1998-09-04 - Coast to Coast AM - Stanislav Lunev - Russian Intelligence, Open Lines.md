@@ -1316,7 +1316,7 @@ Yes.
 We have heard rumors of Russia developing laser seismic weapons that would be developed to actually cause earthquakes, which are even better than many atomic weapons, electromagnetic and radio weapons. Development of these weapons is it still is it true? First, particularly about the seismic weapons, is that true?
 
 [01:58:32] Stanislav Lunev:  
-Are you kidding? I know that American people know so little about this hostile countries' policies, military research development. But for me, it was well known fact. And by the way, maybe you would be first who will know the official name of program which existed in former Soviet Union for the development of a seismic or tectonic weapons. Name of this program was Mercury 18.
+Are you kidding? I know that American people know so little about this hostile countries' policies, military research development. But for me, it was well-known fact. And by the way, maybe you would be first who will know the official name of program which existed in former Soviet Union for the development of a seismic or tectonic weapons. Name of this program was Mercury 18.
 
 [01:59:14] Art Bell:  
 Mercury. Let me be sure I've got it right.

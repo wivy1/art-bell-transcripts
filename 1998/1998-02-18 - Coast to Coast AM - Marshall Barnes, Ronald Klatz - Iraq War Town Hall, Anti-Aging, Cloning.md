@@ -2051,7 +2051,7 @@ I don't know, but
 I am. I'm fine.
 
 [02:58:47] Ronald Klatz:  
-I'm hoping that that will occur in my own lifetime because if that's the case, then truly, immortality of the conscious of our consciousness, immortality of our persona, will be achievable when we're able to download our personalities onto a chip. And wouldn't that create a rather interesting reality to perhaps early scriptures of heaven on earth, when we will in fact be able to be omniscient. When we can, you know, when we can have that digital cerebral interface, we will be omniscient. We will be, we will live truly forever, and we will be all knowing, and we will be able to merge our consciousness with those of many others, perhaps of millions of others.
+I'm hoping that that will occur in my own lifetime because if that's the case, then truly, immortality of the conscious of our consciousness, immortality of our persona, will be achievable when we're able to download our personalities onto a chip. And wouldn't that create a rather interesting reality to perhaps early scriptures of heaven on earth, when we will in fact be able to be omniscient. You know, when we can have that digital cerebral interface, we will be omniscient. We will be, we will live truly forever, and we will be all knowing, and we will be able to merge our consciousness with those of many others, perhaps of millions of others.
 
 [02:59:42] Art Bell:  
 To me, it's interesting to note that a mere 100 years ago, for what you're saying now, or its equivalent then, they would have put you on a large wooden cross with a bunch of kindling wood under you, and.

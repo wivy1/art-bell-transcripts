@@ -194,7 +194,7 @@ They do look like a lantern would look. They kind of bob through the air. They m
 Have you actually have you seen these yourself?
 
 [00:38:34] Caller 3 (Hannah):  
-Yes, I have. I've seen them myself. My brother and I both saw them at the same time. So we're kind of wondering if you know anything about ghost lights. I guess is what they're called. I've been looking at books for them. I got a book by Randall Floyd right in front of me called Ghost Lights, and it doesn't really, you know, it doesn't really seem like this is what I saw, but nonetheless, it's bizarre.
+Yes, I have. I've seen them myself. My brother and I both saw them at the same time. So we're kind of wondering if you know anything about ghost lights. I guess is what they're called. I've been looking at books for them. I got a book by Randall Floyd right in front of me called Ghost Lights, and, you know, it doesn't really seem like this is what I saw, but nonetheless, it's bizarre.
 
 [00:39:00] Art Bell:  
 Do you have a? You don't have fireflies up there, right? So it couldn't be a firefly.
