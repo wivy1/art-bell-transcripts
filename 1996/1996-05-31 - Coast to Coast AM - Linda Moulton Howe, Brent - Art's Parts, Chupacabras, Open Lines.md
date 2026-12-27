@@ -1897,7 +1897,7 @@ All right, all right,
 All right. Sir, sir, sir.
 
 [02:42:39] Caller 27:  
-Yeah. Hey, remember when Robert Ghostwolf was on?
+Yeah. Hey, remember when Robert Ghost Wolf was on?
 
 [02:42:42] Art Bell:  
 Yes,

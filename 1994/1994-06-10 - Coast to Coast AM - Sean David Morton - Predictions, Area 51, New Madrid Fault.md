@@ -1231,7 +1231,7 @@ Well, I gave a trigger once again, which was the best trigger that I could find,
 
 I am surprised that Rainier has not blown already. I know that there have been a lot of steam that's been coming out of Rainier. There've been a number of minor earthquakes, one one and a half to about two and a half, almost as high as threes in the at the foot of Mount Rainier, and the fact that we are looking at more volcanic activity and more earthquake activity in the Klamath Falls area on the border of Oregon and California. I think within the next couple of weeks.
 
-So that's your trigger. Instead of giving you a specific date, I will let you know that it that that a blow of Rainier will be preceded by substantial substantial earthquake activity in the area, and I think that that that volcan science is advanced enough that that volcanism is advanced enough in that area that they would be able to give some pretty major warnings to the population if rainier was going to blow.
+So that's your trigger. Instead of giving you a specific date, I will let you know that it that that a blow of Rainier will be preceded by substantial substantial earthquake activity in the area, and I think that that that volcan science is advanced enough that that volcanism is advanced enough in that area that they would be able to give some pretty major warnings to the population if Rainier was going to blow.
 
 [01:51:58] Caller 5 (Gary):  
 Okay. One last question. Can you tell anything about people specifically?

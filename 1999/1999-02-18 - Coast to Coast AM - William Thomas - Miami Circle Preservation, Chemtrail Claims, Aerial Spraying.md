@@ -8,7 +8,7 @@
 From the High Desert and the GREAT American Southwest, I bid you all a good evening or a good morning as the case may be wherever you are over this wide territory we cover and it's a lot of territory folks. From the Tahitian and Hawaiian Island chains in the west, eastward to the Caribbean and the US Virgin Islands, south into South America, north all the way to the poles and world-wide on the Internet. Thank you Broadcast.com. Soon, very soon now they installed the line today, with moving real-time video and audio on the Internet. So we're getting close. You know when the phone company actually delivers the line, you know you're close. And that came today. Next from Intel Corporation and Broadcast.com, I guess, the technician's will swarm here, install yet one more computer in an already computer infested room, and away we go. It's really going to be quite an experiment. For three months we're going to do some cutting-edge stuff that nobody has ever done, not with this new video Kodak.
 
 [00:01:11] Art Bell:  
-I've got big breaking news on Miami. On the Miami Circle and I think that Richard C. Hoagland is deserving of breaking the news to you. We've got Richard C. Hoagland and Robert Ghost Wolf, the real Robert Ghostwolf, standing by to break the news to you on what has occurred in Miami. And then next hour you're definitely not going to want to miss William Thomas and Contrails. And by the way for those you who are following the Contrail story, I took my own photographs, here over my little Pahrump Valley or not so little valley actually, of the damnedest Contrails you ever saw in your whole life. I've got'em up on the web now. You can go take a look. One more note that I should give you. We are getting slammed right now with a severe, I repeat, a severe electromagnetic storm from the sun. For those of you who follow things like this the "A Index" which is normally at about 10 or lower is right now at 63. This is one of the more severe storms we have experienced to date. And you might kind of let that little fact bounce around in the back of your mind after last night's program with Gordon-Michael Scallion. We're getting slammed. And so those of you who are used to listening to me at some long distant station may find tonight that you can't hear it. And that's because the absorption level in the ionosphere is reaching critical levels and so communications are going to be disrupted. This solar cycle is really something. So all of that in a moment.
+I've got big breaking news on Miami. On the Miami Circle and I think that Richard C. Hoagland is deserving of breaking the news to you. We've got Richard C. Hoagland and Robert Ghost Wolf, the real Robert Ghost Wolf, standing by to break the news to you on what has occurred in Miami. And then next hour you're definitely not going to want to miss William Thomas and Contrails. And by the way for those you who are following the Contrail story, I took my own photographs, here over my little Pahrump Valley or not so little valley actually, of the damnedest Contrails you ever saw in your whole life. I've got'em up on the web now. You can go take a look. One more note that I should give you. We are getting slammed right now with a severe, I repeat, a severe electromagnetic storm from the sun. For those of you who follow things like this the "A Index" which is normally at about 10 or lower is right now at 63. This is one of the more severe storms we have experienced to date. And you might kind of let that little fact bounce around in the back of your mind after last night's program with Gordon-Michael Scallion. We're getting slammed. And so those of you who are used to listening to me at some long distant station may find tonight that you can't hear it. And that's because the absorption level in the ionosphere is reaching critical levels and so communications are going to be disrupted. This solar cycle is really something. So all of that in a moment.
 
 [00:03:00] Art Bell:  
 Now let us go to the phones and as usual as we've been going through this now for, I don't know, how long, Richard?
@@ -98,7 +98,7 @@ Well he's probably celebrating. In fact we are going to pop champagne corks tomo
 Now I of course am at risk of having to eat a really foul shoe, and by the way people have been sending me recipes.
 
 [00:07:27] Art Bell:  
-Most of them recommending hot sauce. You know something very hot that would allow digestion or more likely indigestion, but at least consumption of a shoe. Robert Ghostwolf you're there right?
+Most of them recommending hot sauce. You know something very hot that would allow digestion or more likely indigestion, but at least consumption of a shoe. Robert Ghost Wolf you're there right?
 
 [00:07:40] Robert Ghost Wolf:  
 I'm here.
@@ -269,7 +269,7 @@ I heard a report just before we came on the air.
 Boy he had a lot to say about the Miami Circle!
 
 [00:21:07] Art Bell:  
-I mean he had a LOT to say. He confirms it's a sacred sight and look we've got Robert Ghostwolf, just before so we'll tease a little more. Robert we want to at least get your reaction to what has happened. I mean this is incredible, so from your point of view and the Native American point of view and actually the America's point of view, because there are people from all over the world who have come.
+I mean he had a LOT to say. He confirms it's a sacred sight and look we've got Robert Ghost Wolf, just before so we'll tease a little more. Robert we want to at least get your reaction to what has happened. I mean this is incredible, so from your point of view and the Native American point of view and actually the America's point of view, because there are people from all over the world who have come.
 
 [00:21:38] Robert Ghost Wolf:  
 Yes. This is part of the miracle. The miracle is that people sat there and prayed and they did something and they put aside their differences, they put aside they're cultural differences, they put aside their personal differences and they were unified in a singular focus on one action and a realization that whether intuitively, emphatically or whether they had a knowledge that was cellular memory which is the case with many Native American's understanding things about their sites and extension grids that Richard talks about, they're real. But we actually turned around and used the forces of good, the forces of heart and we made a difference. We actually made a difference. So I think that in a time, especially this particular time that we are going through where we are seeing all these icons being torn down all the way up to the Whitehouse. And what is sacred and what do you believe in, well you have to believe in your voice as a human being, that you can make a difference. And we definitely have made a difference.
@@ -419,7 +419,7 @@ No, it was a bottom-up decision.
 It was a bottom-up, it was people coming together. It really was the closing of a circle.
 
 [00:32:47] Art Bell:  
-Yeah, yeah, absolutely astounding, Richard. Ghostwolf?
+Yeah, yeah, absolutely astounding, Richard. Ghost Wolf?
 
 [00:32:49] Robert Ghost Wolf:  
 Yes.

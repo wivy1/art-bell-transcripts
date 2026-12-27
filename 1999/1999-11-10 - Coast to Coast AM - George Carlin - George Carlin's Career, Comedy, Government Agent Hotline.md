@@ -1006,7 +1006,7 @@ They buried, well, they shelved a project that they had been working on out ther
 What was the project?
 
 [01:18:31] Caller 9:  
-I cannot tell you, in fact, that I know what that is. I do know that my father's specialty is propulsion and stealth technology, and propulsion. And I know that there is already a stealth fighter, but there is not currently a stealth hypersonic spy craft. The let's see, the skunkworks at Lockheed has been working on the one that I can't remember what they're called.
+I cannot tell you, in fact, that I know what that is. I do know that my father's specialty is propulsion and stealth technology, and propulsion. And I know that there is already a stealth fighter, but there is not currently a stealth hypersonic spy craft. The let's see, the Skunk Works at Lockheed has been working on the one that I can't remember what they're called.
 
 [01:19:00] Art Bell:  
 Has your father ever mentioned working on anti-gravitic technology?

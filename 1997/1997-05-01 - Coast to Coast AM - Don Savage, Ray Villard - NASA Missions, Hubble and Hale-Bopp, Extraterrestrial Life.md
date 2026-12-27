@@ -29,7 +29,7 @@ D.C.
 Okay, and Ray?
 
 [00:06:30] Ray Villard:  
-Oh, I'm up in maryland, outside of Baltimore.
+Oh, I'm up in Maryland, outside of Baltimore.
 
 [00:06:32] Art Bell:  
 Okay, excellent. Gentlemen, first of all, welcome to the program. Glad to have you both on. You both. Let me be straight about this. You both are employees, or are you not, of NASA?
