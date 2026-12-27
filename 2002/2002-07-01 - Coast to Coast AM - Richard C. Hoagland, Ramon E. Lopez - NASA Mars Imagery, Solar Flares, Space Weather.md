@@ -446,25 +446,49 @@ Probably beginning with the beginning of business today, tomorrow.
 All right, good.
 
 [00:31:12] Richard C. Hoagland:  
-In addition to offering to go to the Germans to let us use their camera, which is a 2-meter framing camera and a 20-meter stereo camera, which he offered to act as a go between and send me copies of the email he sent to that scientist, he then was holding out the prospect of a mission that NASA is flying in 2005 called MRO, Mars Reconnaissance Orbiter. He said they'll pick a sexier title when they get the school kids to come up with the right kind of name. That one will have literally centimeter resolution art, inches resolution, and I said, you know, kind of in a snap way, I said, oh, Jim, we'll be able to see the girders, won't we? And he didn't say no. In fact, what he said, and Peter again is my witness, and Peter is going to put together a kind of a briefing paper where he lists what he heard.
+In addition to offering to go to the Germans to let us use their camera, which is a 2-meter framing camera and a 20-meter stereo camera, which he offered to act as a go between and send me copies of the email
+
+[00:31:26] Art Bell:  
+Yes.
+
+[00:31:26] Richard C. Hoagland:  
+He sent to that scientist, he then was holding out the prospect of a mission that NASA is flying in 2005 called MRO, Mars Reconnaissance Orbiter. He said they'll pick a sexier title when they get the school kids to come up with the right kind of name. That one will have literally centimeter resolution, Art.
+
+[00:31:49] Art Bell:  
+Wow.
+
+[00:31:50] Richard C. Hoagland:  
+Inches resolution, and I said, you know, kind of in a snap way, I said, oh, Jim, we'll be able to see the girders, won't we? And he didn't say no. In fact, what he said, and Peter again is my witness, and Peter is going to put together a kind of a briefing paper
+
+[00:32:06] Art Bell:  
+No, that's all right. Fine.
+
+[00:32:06] Richard C. Hoagland:  
+Where he lists
+
+[00:32:07] Art Bell:  
+Yep.
+
+[00:32:07] Richard C. Hoagland:  
+What he heard.
 
 [00:32:09] Art Bell:  
 Yep, yep, yep.
 
 [00:32:09] Richard C. Hoagland:  
-He said Garvin said that when we get the MRO images, he says your side, your perspective, your guys are going to be very, very happy.
+He said Garvin said that when we get the MRO images, he says your side, your perspective, your guys are going to be very, very happy. Now-
 
 [00:32:22] Art Bell:  
-Now, oh man, that there's a big drop and a big one.
+Oh man, that there's a big drop and a big one.
 
 [00:32:26] Richard C. Hoagland:  
 Of course, the whole conversation was.
 
 [00:32:29] Art Bell:  
-And now, how would you interpret that? What do you expect to see based on
+And now, how would you interpret that? What do you expect to see based on that comment?
 
 [00:32:32] Richard C. Hoagland:  
-That? The girders. The problem we've been having with this imagery, as I've said on the show again and again, is is a gizy problem. We're either standing up too close or back too far. If you don't get in the zone where you can see the structural detail of put together artificial stuff,
+The girders. The problem we've been having with this imagery, as I've said on the show again and again, is is a gizy problem. We're either standing up too close or back too far. If you don't get in the zone where you can see the structural detail of put together artificial stuff,
 
 [00:32:50] Art Bell:  
 Yes,
@@ -1748,7 +1772,7 @@ Well, you will get an increased amount of ultraviolet radiation, yeah, and that 
 Which have been…
 
 [02:21:54] Ramon E. Lopez:  
-How much? I don't know. I don't know. The increase in skin cancer rates are probably, you know, overall pretty small in terms of total number of additional incidences. It's not something that's acute. It's not immediately threatening. It's there though, and people do have to be aware of it.
+But how much? I don't know. I don't know. The increase in skin cancer rates are probably, you know, overall pretty small in terms of total number of additional incidences. It's not something that's acute. It's not immediately threatening. It's there though, and people do have to be aware of it.
 
 [02:22:18] Art Bell:  
 Well, I can't remember the stat, but there was a stat saying that for every percentile of loss of ozone above even North America, where we are, there would be x number of additional cancers per year. I think, right?
@@ -1793,10 +1817,10 @@ But there are many who feel that the planetary mechanics, in other words, the bo
 No, magnetic fields are produced by electric charges in motion,
 
 [02:24:47] Art Bell:  
-Right? But isn't
+Right, but isn't that-
 
 [02:24:48] Ramon E. Lopez:  
-That or changing changing electric fields in space and time, and that is independent of the size of the object. I mean, Earth, for all practical purposes, is neutrally charged. There are equal number of positive and negative charges, and the same thing with Jupiter and the other planets. It's motions of conducting material inside these planets, and that's driven more by the history of the planet. Is this is the center of the planet still molten? So so that metals and other conductors can flow around and create electric currents. I mean, that those are really the questions of how planetary magnetism is generated.
+Or changing electric fields in space and time, and that is independent of the size of the object. I mean, Earth, for all practical purposes, is neutrally charged. There are equal number of positive and negative charges, and the same thing with Jupiter and the other planets. It's motions of conducting material inside these planets, and that's driven more by the history of the planet. Is this is the center of the planet still molten? So so that metals and other conductors can flow around and create electric currents. I mean, that those are really the questions of how planetary magnetism is generated.
 
 [02:25:31] Art Bell:  
 Okay. East of the Rockies, you're on the air with Dr. Lopez. Hello.

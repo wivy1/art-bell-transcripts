@@ -3277,7 +3277,7 @@ Okay.
 No, I only had to go thank you on what Stanton had to say, and he interviewed some of the eyewitnesses, and it seemed very clear and unambiguous. So that's all I can tell you right now. First-time caller line, you're on the air. Hello. Hello.
 
 [02:51:04] Caller 46 (Kevin):  
-Hi, how are you doing?
+Hi, Art. How are you doing?
 
 [02:51:05] Art Bell:  
 I'm okay.
@@ -3289,31 +3289,43 @@ This is Kevin from Lakewood.
 Yes, sir.
 
 [02:51:08] Caller 46 (Kevin):  
-Hey, I'm just reading a book, and I'm about halfway through reading twice there.
+Hey, I'm just reading a book, and I'm about halfway through reading it twice there.
 
 [02:51:11] Art Bell:  
 Oh, *The Quickening*?
 
 [02:51:12] Caller 46 (Kevin):  
-Yeah. Yeah, it's 300 and 333 pages.
+Yeah.
+
+[02:51:13] Art Bell:  
+Um.
+
+[02:51:14] Caller 46 (Kevin):  
+Yeah, there's 333 pages, by the way.
 
 [02:51:16] Art Bell:  
 Three, well, 333 mark, 337 total.
 
 [02:51:20] Caller 46 (Kevin):  
-Right. Okay. I got four. To be technical, right?
+Right. Okay.
+
+[02:51:22] Art Bell:  
+To be exact.
+
+[02:51:22] Caller 46 (Kevin):  
+I got four. To be technical, right?
 
 [02:51:23] Art Bell:  
-I thought I was about right.
+I thought I was about right. Oh, what are you-
 
 [02:51:27] Caller 46 (Kevin):  
-Oh, what? Yeah, I called a while back.
+You had that, uh, you had a caller a while back talking about the, uh-
 
 [02:51:29] Art Bell:  
-Well, wait, hold it, hold it, hold it, hold it. What are your impressions of the book?
+Well, wait, hold it, hold it, hold it, hold it. What are your impressions?
 
 [02:51:33] Caller 46 (Kevin):  
-Oh, I liked it.
+Of the book? Oh, I liked it.
 
 [02:51:34] Art Bell:  
 Thank you.
@@ -3331,7 +3343,13 @@ I'd say so. Quite scary.
 Yep.
 
 [02:51:42] Caller 46 (Kevin):  
-Lost things, Mirra got my attention. I tell you. Mm-hmm. Very, very well written.
+A lot of things in there got my attention, I tell you.
+
+[02:51:44] Art Bell:  
+Mm-hmm.
+
+[02:51:45] Caller 46 (Kevin):  
+Very, very well written.
 
 [02:51:46] Art Bell:  
 Well, what I tried to do was simply document facts. Now we put a little bit of fiction in the front of each chapter to try to. Well, the idea of that was to try to show you where the facts presented were going to take us, but 90% of the book is simply documented fact, and that's what's so scary about it.
@@ -3343,7 +3361,13 @@ Yeah, I like the way you put the little story in the front there. Kind of brings
 Yes, sir.
 
 [02:52:20] Caller 46 (Kevin):  
-Makes it seem real. I guess is the word for it. Mm-hmm. Real than I make you imagine, anyway. Yeah, I called. He had a couple callers back. Was talking about the Virgin Mary appearances out in California City.
+Makes it seem real, I guess is the word for it.
+
+[02:52:23] Art Bell:  
+Mm-hmm.
+
+[02:52:24] Caller 46 (Kevin):  
+More real than, uh, make you imagine it, anyway. Yeah, that caller you had a couple callers back was talking about the Virgin Mary appearances out in California City.
 
 [02:52:31] Art Bell:  
 Yes, sir.

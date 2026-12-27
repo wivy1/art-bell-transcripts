@@ -110,15 +110,21 @@ If the helicopters are U.S. government, they might be from Fort Bragg further we
 Well, I know there have been advances in that technology. The enduring question for me is, why our government, which could get all the cattle it needs, would be interested? I understand an extraterrestrial connection that there could be that, or that they might go down to a farmer's land and snatch up cattle or mutilate them, but I just don't understand why our government would.
 
 [00:08:35] Linda Moulton Howe:  
-That's right. And what is interesting to me as a journalist and an investigator of the animal mutilation phenomena over the last 15 years is when you go back into old newspaper records, all the way back into the late '60s, into the early '70s, and on, there has been an association, eyewitness association, about dark, silent - always the term is used, “silent” - helicopters in the air above pastures where animals have been found mutilated. These dark, silent helicopters turn up. That, that has been such a chronic association throughout these almost 40 years now that the worldwide animal mutilation phenomena has been reported, that one sheriff in Colorado told me when I was working on the documentary A Strange Harvest that he and others in law enforcement had come to the conclusion that they were dealing with - he called it “creatures not from this planet” - and that he speculated that maybe these dark, silent helicopters that in some cases dissolved into clouds even some kind of camouflage being used by a non-human intelligence?
+That's right. And what is interesting to me as a journalist and an investigator of the animal mutilation phenomena over the last 15 years is when you go back into old newspaper records, all the way back into the late '60s, into the early '70s, and on, there has been an association, eyewitness association, about dark, silent - always the term is used, “silent” - helicopters in the air above pastures where animals have been found mutilated. These dark, silent helicopters turn up. That, that has been such a chronic association throughout these almost 40 years now that the worldwide animal mutilation phenomena has been reported, that one sheriff in Colorado told me when I was working on the documentary A Strange Harvest that he and others in law enforcement had come to the conclusion that they were dealing with - he called it “creatures not from this planet” - and that he speculated that maybe these dark, silent helicopters that in some cases dissolved into clouds even
 
-Now, this man is not trying to say that. He told me he thought that this was that these assets certainly like helicopters, but he could not find a design anywhere that matched these particular ones.
+[00:09:44] Art Bell:  
+Mm.
+
+[00:09:44] Linda Moulton Howe:  
+Were some kind of camouflage being used by a non-human intelligence.
+
+Now, this man is not trying to say that. He told me he thought that this was- that these acted certainly like helicopters, but he could not find a design anywhere that matched these particular ones.
 
 [00:10:03] Art Bell:  
 Well, if you'll excuse the expression, maybe these are morphing machines.
 
 [00:10:07] Linda Moulton Howe:  
-Morphing machines? Yeah. Well, if they are morphing machines, if there's anybody out there who knows any group or agency or industry in this country or other that can make such morphing helicopters, I would sure appreciate a call to my office tomorrow at area code 215-491-9840, or you can write me at post office box five thirty eight in Huntingdon Valley, Pennsylvania. That's box five thirty eight Huntingdon H U N T I N G D is in dog O N Valley P A zip code 19006. My fax number is area code 215-491-9842, and I would really genuinely like to hear anonymously off the record, or anyone on the record who might have any information about this strange helicopter activity in California or any place else, and how it might link to the animal mutilations.
+Morphing machines? Yeah. Well, if they are morphing machines, if there's anybody out there who knows any group or agency or industry in this country or other that can make such morphing helicopters, I would sure appreciate a call to my office tomorrow at area code 215-491-9840, or you can write me at post office box 538 in Huntingdon Valley, Pennsylvania. That's box 538, Huntingdon, H-U-N-T-I-N-G-D as in dog, O-N, Valley, P-A zip code 19006. My fax number is area code 215-491-9842, and I would really genuinely like to hear anonymously off the record, or anyone on the record who might have any information about this strange helicopter activity in California or any place else, and how it might link to the animal mutilations.
 
 And for Dreamland listeners interested in the books and documentary productions that I have done on these various kinds of phenomena, I now have a toll-free number: 800-707-9993. That's 800-707-9993.
 

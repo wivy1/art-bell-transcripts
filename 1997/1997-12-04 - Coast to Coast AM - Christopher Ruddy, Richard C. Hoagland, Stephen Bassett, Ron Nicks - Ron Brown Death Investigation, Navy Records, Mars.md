@@ -185,19 +185,31 @@ It is, and right now I've got Christopher Ruddy, who is an investigative reporte
 It sure ought to.
 
 [00:22:48] Art Bell:  
-We'll get back to that in a moment. I mean, you've got nothing to lose but the fact. Well, all right. Again, my website holds the pictorial evidence of what we're discussing. It's rather graphic, so be warned. It's at `www.artbell`, that's A-R-T-B-E-L-L, all strung together, dot com. `www.artbell.com`. Scroll down to the guest area. Click on the Chris Ruddy name, and you'll be right Chris. I have a question for you.
+We'll get back to that in a moment. I mean, you've got nothing to lose but the fact. Well, all right. Again, my website holds the pictorial evidence of what we're discussing. It's rather graphic, so be warned. It's at `www.artbell`, that's A-R-T-B-E-L-L, all strung together, dot com. `www.artbell.com`. Scroll down to the guest area. Click on the Chris Ruddy name, and you'll be right there. Now, Chris, I have a question for you.
 
 [00:23:18] Christopher Ruddy:  
 Yes.
 
 [00:23:20] Art Bell:  
-Say good and close your phone for me, and thank you. And there are those who would say that a .45-caliber bullet entering somebody's head from a medium or close distance would blow their entire side of their head off.
+Stay good and close to your phone for me.
+
+[00:23:21] Christopher Ruddy:  
+Yes, sir.
+
+[00:23:21] Art Bell:  
+And thank you. And there are those who would say that a .45-caliber bullet entering somebody's head from a medium or close distance would blow their entire side of their head off.
 
 [00:23:36] Christopher Ruddy:  
-Well, no, actually, in the article, I quote the former head of Army wound ballistics, one of the premier experts in this country, named Martin Fackler, who said that the wound is very typical of a gunshot. Now, Cogswell was originally told the measurement was .45. We have a photograph of the wound that's photographed with a ruler in captured in the picture. Right. And we had Fackler look at it. He did several calibrated instrumented experiments to see how wide it was. He said it was slightly small for a .45. It could be more comparable to a .40, 10-millimeter gun, which is very commonly used by law enforcement in the FBI today.
+Well, no, actually, in the article, I quote the former head of Army wound ballistics, one of the premier experts in this country, named Martin Fackler, who said that the wound is very typical of a gunshot. Now, Cogswell was originally told the measurement was .45. We have a photograph of the wound that's photographed with a ruler in captured in the picture.
+
+[00:24:03] Art Bell:  
+Right.
+
+[00:24:04] Christopher Ruddy:  
+And we had Fackler look at it. He did several calibrated instrumented experiments to see how wide it was. He said it was slightly small for a .45. It could be more comparable to a .40, 10-millimeter gun, which is very commonly used by law enforcement in the FBI today.
 
 [00:24:30] Art Bell:  
-You understand? I don't have to tell you what you're saying. In other words, you are alluding to the possibility that somebody on that plane, one of our people, or assassinated Ron Brown before the plane hit the ground.
+You understand? I don't have to tell you what you're saying. In other words, you are alluding to the possibility that somebody on that plane, one of our people, shot or assassinated Ron Brown before the plane hit the ground.
 
 [00:24:49] Christopher Ruddy:  
 Well, I'm not alluding to that. I'm saying that Brown was found when his body was returned. There are some people, the Telegraph people, sort of insinuate that some of the locals were there and could have shot the gun into the head.
