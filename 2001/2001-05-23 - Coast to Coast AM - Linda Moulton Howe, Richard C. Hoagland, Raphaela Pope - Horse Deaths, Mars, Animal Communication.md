@@ -95,7 +95,7 @@ Yep, and that's not even considering probably the trickle down effect. I know fa
 Well, Linda, can I say something? I've owned horses. Horses don't eat caterpillars. They're flailing in the wind. I don't think they know what's doing this, Linda. That's my opinion. I've watched horses eat. I've had them all my young life, and they don't eat caterpillars, Linda. They don't eat bugs and stuff.
 
 [00:14:03] Linda Moulton Howe:  
-Well, I haven't found anybody who said that the horses eat caterpillars either, which makes going after this a little bit. It seemed a red herring, but they know that there lot of cyanide in those cherry tree leaves, especially after that strange weather. And I think that the scientists now feel that they've got to explore every single possibility. And tomorrow, between 5 p.m. and approximately 8 p.m., there's going to be another one of the big, large meetings. In fact, they're going to webcast it on one of the Lexington, Kentucky, through their computer net, internet. And at my `earthfiles.com`, I will be making a notice about the website address that people can go to if they want to tune in for this live webcast tomorrow. And they're going to try to take everybody's questions, and they're going to try to go through the mycotoxin issue and they're going to try to deal with this whole caterpillar and the cherry tree question. And as you've just heard now from an entomologist and from a horse nutritionist, these are little pieces of puzzles. But right now, nothing is adding up to a whole picture. And they hope in another week they hope to have what are called enzyme tests out of the livers of some of these aborted foals and fetuses to see if they can find any evidence that the livers have tried to kick out cyanide. And there would be specific enzymes. If those enzymes are missing, you know that's right back to square one.
+Well, I haven't found anybody who said that the horses eat caterpillars either, which makes going after this a little bit, it seemed, a red herring, but they know that there is a lot of cyanide in those cherry tree leaves, especially after that strange weather. And I think that the scientists now feel that they've got to explore every single possibility. And tomorrow, between 5 p.m. and approximately 8 p.m., there's going to be another one of the big, large meetings. In fact, they're going to webcast it on one of the Lexington, Kentucky, through their computer net, internet. And at my `earthfiles.com`, I will be making a notice about the website address that people can go to if they want to tune in for this live webcast tomorrow. And they're going to try to take everybody's questions, and they're going to try to go through the mycotoxin issue and they're going to try to deal with this whole caterpillar and the cherry tree question. And as you've just heard now from an entomologist and from a horse nutritionist, these are little pieces of puzzles. But right now, nothing is adding up to a whole picture. And they hope in another week they hope to have what are called enzyme tests out of the livers of some of these aborted foals and fetuses to see if they can find any evidence that the livers have tried to kick out cyanide. And there would be specific enzymes. If those enzymes are missing, you know that's right back to square one.
 
 [00:15:43] Art Bell:  
 That's right.
@@ -128,16 +128,34 @@ Where we can't talk to her?
 No, no one can, and she's been out there basically, really since the Reuters story broke, and she will not be back for maybe another couple of weeks. I hope that I will be able eventually to talk to her directly and bring it to the Coast audience.
 
 [00:17:20] Art Bell:  
-All right, that's incredible. That we can't find out more about this amazing story. That National Geographic was so between the lines, silent on the whole thing. Even called you back to say sorry, but it's confidential. But they confirmed they're talking.
+All right, that's incredible. That we can't find out more about this amazing story. That National Geographic was so between the lines, silent on the whole thing. Even called you back to say "Sorry."
+
+[00:17:33] Linda Moulton Howe:  
+But it's confir-
+
+[00:17:33] Art Bell:  
+"Confidential."
+
+[00:17:34] Linda Moulton Howe:  
+But they confirmed they're talking to her.
+
+[00:17:35] Art Bell:  
+Well, they confirmed it. Oh yes, that's right.
 
 [00:17:37] Linda Moulton Howe:  
-Oh yes, that's right. I think that's the strongest thing that I could possibly report now outside of talking with Paulina Zelitsky herself.
+And I think that's the strongest thing that I could possibly report now outside of talking with Paulina Zelitsky herself.
 
 [00:17:43] Art Bell:  
 The fact the story has legs, as they say.
 
 [00:17:46] Linda Moulton Howe:  
-That's right. National Geographic said yes, they're talking, and it could happen that they do the videotaping in a submersible as early as June.
+That's right. That's right.
+
+[00:17:48] Art Bell:  
+Okay.
+
+[00:17:49] Linda Moulton Howe:  
+National Geographic said yes, they're talking, and it could happen that they do the videotaping in a submersible as early as June.
 
 [00:17:58] Art Bell:  
 Where's the mainstream media on this one-
@@ -344,7 +362,13 @@ Then about two hours later, I got three or four more calls. I mean, we've been t
 Yeah.
 
 [00:25:27] Richard C. Hoagland:  
-Knowing that we have this deadline to come up and do this stuff with you on the air tonight with the country, and the final word is the press conference tomorrow is not going to be a press conference. It will be an announcement of a press conference to be held next week, probably Wednesday, to which he has been ordered back to Washington. And he told me a few minutes ago that it looks as if the reason he was given was a cover. In fact, this is the real reason. All right, and that is pursuant to something that he revealed to me, which I can now talk a bit about tonight, and that is that this is all part of a new strategy when the Bush administration took over back in December and was beginning to formulate the transition. They apparently looked very hard at this issue because it's a real issue, and they have been making decisions to begin to reveal important information, leading us ultimately someday to a manned mission to Mars. Now, if you're going to get pregnant at some point, you got to get pregnant.
+Knowing that we have this deadline to come up and do this stuff with you on the air tonight with the country, and the final word is the press conference tomorrow is not going to be a press conference. It will be an announcement of a press conference to be held next week, probably Wednesday, to which he has been ordered back to Washington. And he told me a few minutes ago that it looks as if the reason he was given was a cover. In fact, this is the real reason.
+
+[00:26:00] Art Bell:  
+Mm.
+
+[00:26:00] Richard C. Hoagland:  
+All right? And that is pursuant to something that he revealed to me, which I can now talk a bit about tonight, and that is that this is all part of a new strategy when the Bush administration took over back in December and was beginning to formulate the transition. They apparently looked very hard at this issue because it's a real issue, and they have been making decisions to begin to reveal important information, leading us ultimately someday to a manned mission to Mars. Now, if you're going to get pregnant at some point, you got to get pregnant.
 
 [00:26:36] Art Bell:  
 All right. I see two possibilities here, and you pick. Maybe you'll add a possibility. Possibility A: NASA is going to suddenly release a fantastic, incredible, high-resolution, beautiful picture of the face on Mars. That's going to leave almost no doubt whatsoever, but that it's artificial. Possibility A. Possibility B. They sack you big time. In other words, they come out and they say, "Yes, we have new pictures of the so-called face on Mars." And if you think you saw a cat box before, now here is a cat box that's been used for a week by ten cats. In other words, they sack you. So, what do you think? That's B. You heard A.
@@ -380,7 +404,25 @@ Everybody can make their own mind up. Now let me tell you what I think might hap
 Because it had a left and a right half.
 
 [00:28:11] Richard C. Hoagland:  
-That's right. When I gave my presentation at the UN many years ago, back in '92, I presented images that we had created by flipping left and right halves over. In fact, it's also done on the Pax special, which is coming up again this Sunday evening, where we show that the left half is anthropoid, like a monkey. It looks hominid. Yes, but the right half looks feline. It looks like a cat, like a lion. The symbolic message of the face on Mars, from our analysis going back to '92, is it's like the Sphinx in Egypt. It's a man-lion image, a hominid feline image. Now, if they put out an image which shows that, all the people who claim that it had to be bisymmetrical to be artificial will say, "Ah, come on, it's a pile of rocks." Whereas those of us that have been a bit ahead of the curve and say that no, it's the fusion artistic image of two species designed to communicate something profound and important about our own history and hominid evolution in this system, this solar system, we will then have the actual data to move forward with that model. So I can see that it could be a bit of A and a bit of B, depending on the eye of the beholder.
+That's right. When I gave my presentation at the UN many years ago, back in '92, I presented images that we had created by flipping left and right halves over. In fact, it's also done on the Pax special, which is coming up again this Sunday evening, where we show that the left half is anthropoid, like a monkey. It looks hominid.
+
+[00:28:31] Art Bell:  
+Yes.
+
+[00:28:31] Richard C. Hoagland:  
+But the right half looks feline.
+
+[00:28:34] Art Bell:  
+Sure. Yeah.
+
+[00:28:34] Richard C. Hoagland:  
+It looks like a cat.
+
+[00:28:36] Art Bell:  
+Like a cat.
+
+[00:28:37] Richard C. Hoagland:  
+Like a lion. The symbolic message of the face on Mars, from our analysis going back to '92, is it's like the Sphinx in Egypt. It's a man-lion image, a hominid feline image. Now, if they put out an image which shows that, all the people who claim that it had to be bisymmetrical to be artificial will say, "Ah, come on, it's a pile of rocks." Whereas those of us that have been a bit ahead of the curve and say that no, it's the fusion artistic image of two species designed to communicate something profound and important about our own history and hominid evolution in this system, this solar system, we will then have the actual data to move forward with that model. So I can see that it could be a bit of A and a bit of B, depending on the eye of the beholder.
 
 [00:29:27] Art Bell:  
 Why? Why would they be thrust into this seemingly almost emergency discussion of press conference? In other words, we had the letters, and presumably somebody, when they wrote the letter, at least ensured these photos were on the website. You would think, right?
@@ -452,7 +494,31 @@ And my sourcing has told me from December on that there has been serious conside
 Yes.
 
 [00:32:10] Richard C. Hoagland:  
-And announced the Moon Mars Initiative, right? I was- one of the few times I was away from a telephone, I was literally in the middle of Yosemite National Park. In- I'm sorry, Yellowstone. All right, in Northern California, I was tracked down by CNN that night and asked if I would be on Crossfire to represent President Bush Senior's reasons for going to Mars. Now, think about this: the White House had any number of people they could have called to be on CNN to talk about the president's new initiative, right?
+And announced the Moon Mars Initiative.
+
+[00:32:12] Art Bell:  
+Right.
+
+[00:32:13] Richard C. Hoagland:  
+I was- one of the few times I was away from a telephone, I was literally in the middle of Yosemite National Park. In- I'm sorry, Yellowstone.
+
+[00:32:22] Art Bell:  
+Yellow-
+
+[00:32:22] Richard C. Hoagland:  
+All right?
+
+[00:32:23] Art Bell:  
+Yep.
+
+[00:32:23] Richard C. Hoagland:  
+In Northern California.
+
+[00:32:24] Art Bell:  
+Mm-hmm.
+
+[00:32:25] Richard C. Hoagland:  
+I was tracked down by CNN that night and asked if I would be on Crossfire to represent President Bush Senior's reasons for going to Mars. Now, think about this: the White House had any number of people they could have called to be on CNN to talk about the president's new initiative, right?
 
 [00:32:45] Art Bell:  
 Well, sure.
@@ -512,19 +578,31 @@ But my source said, in return, in response, look, if you guys are going to pull 
 Yeah.
 
 [00:35:53] Richard C. Hoagland:  
-Even the Skeptical Inquirer, yes, are not fans of us. This month, have a retracted piece written by Gary Posner, basically taking apart and ripping to shreds the 1998 cat box image JPL put out.
+Even the Skeptical Inquirer, yes, are not fans of us. This month, have a retracted piece written by Gary Posner, basically taking apart and ripping to shreds the 1998 cat box image JPL put out there.
 
 [00:36:05] Art Bell:  
-What the Skeptical Inquirer? Surely you jest with me.
+What? The Skeptical Inquirer?
+
+[00:36:07] Richard C. Hoagland:  
+Oh yeah.
+
+[00:36:08] Art Bell:  
+Surely you-
+
+[00:36:08] Richard C. Hoagland:  
+This month.
+
+[00:36:09] Art Bell:  
+Surely you jest with me.
 
 [00:36:10] Richard C. Hoagland:  
-I'm not. I am being totally serious.
+I'm not. I am being totally serious. Now-
 
 [00:36:13] Art Bell:  
 I know the Skeptical Inquirer. They're not like that.
 
 [00:36:14] Richard C. Hoagland:  
-In December, they did a hit piece on me on the cover, and we did a response on Enterprise and all that.
+Now, in December, they did a hit piece on me on the cover, and we did a response on Enterprise and all that.
 
 [00:36:19] Art Bell:  
 All right.

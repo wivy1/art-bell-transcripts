@@ -236,16 +236,28 @@ In super, I wish I could say the word, but you get the idea. Super dung. That's 
 A slave caste.
 
 [00:29:25] Art Bell:  
-Yeah, probably a slave. That's right. Yeah. I will not be a slave to a clone. How about you?
+Yeah, probably a slave. That's right.
+
+[00:29:27] Caller 3:  
+Yeah.
+
+[00:29:28] Art Bell:  
+I will not be a slave to a clone.
+
+[00:29:31] Caller 3:  
+Uh-huh.
+
+[00:29:31] Art Bell:  
+How about you?
 
 [00:29:32] Caller 3:  
-No, no way, no how. I worked too hard in my life. Live free. Live free or die.
+No, no way, no how. I worked too hard in my life.
 
-[00:29:39] Art Bell:  
-Right. Well-
+[00:29:36] Art Bell:  
+Live free. Live free or die, right?
 
 [00:29:39] Caller 3:  
-Yeah. Live free or go underground. One of the two.
+Well, yeah. Live free or go underground. One of the two.
 
 [00:29:44] Art Bell:  
 I see. Here we are. Underground before death.
@@ -458,7 +470,19 @@ Yeah.
 A big, fast wobble, like it's the pole almost go horizontal, or you know, from one side to the other, but then it rights itself finally after a bit of a wobble. And-
 
 [00:36:06] Art Bell:  
-Yeah, I know. But if you're trying to say that that was a depiction of what's going to happen to the Earth, then by the time that thing righted itself, as in the Earth righting itself, it would have thrown all of us off like so many fleas off the back of a dog. Oh no, sir! You believe me?
+Yeah, I know. But if you're trying to say that that was a depiction of what's going to happen to the Earth, then by the time that thing righted itself, as in the Earth righting itself,
+
+[00:36:19] Caller 6 (David):  
+Yeah.
+
+[00:36:19] Art Bell:  
+It would have thrown all of us off like so many fleas, like so many fleas off-
+
+[00:36:22] Caller 6 (David):  
+I'm not too sure. I don't know.
+
+[00:36:23] Art Bell:  
+Like so many fleas off the back of a dog. Oh no, sir! You couldn't- Believe me.
 
 [00:36:29] Caller 6 (David):  
 We don't feel the Earth going around at 500 miles an hour right now.
@@ -467,10 +491,16 @@ We don't feel the Earth going around at 500 miles an hour right now.
 No.
 
 [00:36:33] Caller 6 (David):  
-And it is.
+You know, and it is.
 
 [00:36:34] Art Bell:  
-But its even rotation on an axis is very important to us. And if it began to go like you just described,
+But its even rotation on an axis is very-
+
+[00:36:37] Caller 6 (David):  
+Yeah.
+
+[00:36:37] Art Bell:  
+Important to us. And if it began to go like you just described,
 
 [00:36:41] Caller 6 (David):  
 Yeah.
@@ -485,10 +515,10 @@ I just want to throw this in, and then the being or whoever this, you know, inte
 Yes.
 
 [00:36:49] Caller 6 (David):  
-Conveys to me sort of telepathically, non- not- didn't see his mouth move, but he says, "In your lifetime," and I was- that's 40, I was 45. He said-
+Conveys to me sort of telepathically, non- not- didn't see his mouth move, but he says, "In your lifetime," and I was- that's 40, I was 45.
 
 [00:36:59] Art Bell:  
-Excuse me, in your lifetime?
+He said- Excuse me, in your lifetime?
 
 [00:37:01] Caller 6 (David):  
 In my- he says, "In your lifetime."
@@ -839,7 +869,19 @@ The following will occur. So that's a common pattern. You know, even some of the
 Right.
 
 [01:19:50] Gordon-Michael Scallion:  
-We can also account for the volcanic activity. And the many- We can also look at the sun. Yes. Say, look what's happened at the sun.
+We can also account for the volcanic activity.
+
+[01:19:54] Art Bell:  
+And how many-
+
+[01:19:54] Gordon-Michael Scallion:  
+We can also look at the sun.
+
+[01:19:56] Art Bell:  
+Yes.
+
+[01:19:56] Gordon-Michael Scallion:  
+And say, look what's happening at the sun.
 
 [01:19:58] Art Bell:  
 Yes.
@@ -848,10 +890,34 @@ Yes.
 We can go to the next step, and we can say, "Let's look at our- the magnetic field of the Earth." We look at all these things, and they're all records off the chart and accelerating. So we know that something is going on, and the discussions would be what, and what will the outcome of this be?
 
 [01:20:19] Art Bell:  
-Let me tell you briefly, in the hour prior to your coming on, in fact, actually the last caller of the hour prior to your coming on tonight, a caller called up and said he had a vision. He had been meditating, and in this vision, he saw a man with a beard or something or another, and there was a globe rotating next to this man, and he took that to be the Earth. And all of a sudden, the globe, like a- he said, if you imagine a top, a spinning top, and somebody just sort of slamming it, tipping it with their finger, so it's going sideways almost. He said that's what happened to that globe. And the man turned to him and said, "In your lifetime." And that was the vision. And I said, "You may have some eerie echoes to be hearing here." Yeah, is that too far from what might happen?
+Let me tell you briefly, in the hour prior to your coming on, in fact, actually the last caller of the hour prior to your coming on tonight, a caller called up and said he had a vision. He had been meditating, and in this vision, he saw a man with a beard or something or another, and there was a globe rotating next to this man, and he took that to be the Earth. And all of a sudden, the globe, like a- he said, if you imagine a top, a spinning top, and somebody just sort of slamming it, tipping it with their finger, so it's going sideways almost. He said that's what happened to that globe. And the man turned to him and said, "In your lifetime." And that was the vision. And I-
+
+[01:21:08] Gordon-Michael Scallion:  
+Well-
+
+[01:21:09] Art Bell:  
+I said, "You may have some eerie echoes to be hearing here."
+
+[01:21:13] Gordon-Michael Scallion:  
+Yeah.
+
+[01:21:14] Art Bell:  
+Is that too far from what might happen?
 
 [01:21:18] Gordon-Michael Scallion:  
-The- I don't think it's too far. And again, we don't know the timeline. We're- my original timeline was that between 1998 and 2002. Right. Between that time period, we would see a shifting of the poles magnetically, and that the warning signs that we would see beforehand would be three major quakes in California, followed by a breaking up of or a splitting of some of the land masses in Southern California. The three quakes occurred. The splitting was only 44 miles in the area that I saw it occurring in, so that did not occur. We're still in that window. Whether it occurs in that window or in the 2012 window, which many remote viewers and sensitives are now believing, they believe that somehow these things have been put off until the year 2012. Coincidentally, when the Mayan calendar ends. Yeah, it's in with the Mayan calendar. I don't know. I know that we're in a window, and the hot part of this window is this summer.
+The- I don't think it's too far. And again, we don't know the timeline. We're- my original timeline was that between 1998 and 2002.
+
+[01:21:32] Art Bell:  
+Right.
+
+[01:21:33] Gordon-Michael Scallion:  
+Between that time period, we would see a shifting of the poles magnetically, and that the warning signs that we would see beforehand would be three major quakes in California, followed by a breaking up of or a splitting of some of the land masses in Southern California. The three quakes occurred. The splitting was only 44 miles in the area that I saw it occurring in, so that did not occur. We're still in that window. Whether it occurs in that window or in the 2012 window, which many remote viewers and sensitives are now believing, they believe that somehow these things have been put off until the year 2012.
+
+[01:22:19] Art Bell:  
+Coincidentally, when the Mayan calendar ends.
+
+[01:22:21] Gordon-Michael Scallion:  
+Yeah, it's in with the Mayan calendar. I don't know. I know that we're in a window, and the hot part of this window is this summer.
 
 [01:22:31] Art Bell:  
 This summer.
@@ -881,7 +947,13 @@ There are some things that I'm fairly confident are going to occur, which would-
 It's getting charged, all right. In fact, Neil in Dennison, Minnesota, is saying, "Just for your information, northern lights tonight are the best I've seen in 20 years." Listen, you people up north, go take pictures for us and send it to the website, please. Continue, Gordon.
 
 [01:27:59] Gordon-Michael Scallion:  
-Okay. The look. Before I do that, let me share the vision that I had because this is the primary reason why I agreed to be here at this time. The vision happened- I have a small farm, and during one of the days, I was out walking on a road, and the time period was early spring. I think it was last year, last March or April. Right. And I was walking on the road, and I was heading north. The road is a north-south road, and as I was walking along, all of a sudden I started feeling a vision coming on. And for me, what happens is I start feeling electrical sensations in my arm and spine, and that usually tells me that in about a minute or so I'm going to lose my vision. And so if I'm driving, I pull over, get out of the car, or just stop the car. Or if I'm walking or any place, I just try to go someplace quiet, away from anybody, and just be by myself. These events don't last long. You know, they last maybe a minute or two total, and then it just snaps back.
+Okay. The look. Before I do that, let me share the vision that I had because this is the primary reason why I agreed to be here at this time. The vision happened- I have a small farm, and during one of the days, I was out walking on a road, and the time period was early spring. I think it was last year, last March or April.
+
+[01:28:39] Art Bell:  
+Right.
+
+[01:28:41] Gordon-Michael Scallion:  
+And as I was walking on the road, and I was heading north. The road is a north-south road, and as I was walking along, all of a sudden I started feeling a vision coming on. And for me, what happens is I start feeling electrical sensations in my arm and spine, and that usually tells me that in about a minute or so I'm going to lose my vision. And so if I'm driving, I pull over, get out of the car, or just stop the car. Or if I'm walking or any place, I just try to go someplace quiet, away from anybody, and just be by myself. These events don't last long. You know, they last maybe a minute or two total, and then it just snaps back.
 
 [01:29:26] Art Bell:  
 Not great for driving, though.
@@ -1073,7 +1145,19 @@ That has not changed in the 20 years since I released the first one, or 22 years
 So you think that it can be nailed down at least that, if not this summer, then within our lifetimes? What would suggest that to you? Why wouldn't you imagine that when you were plopped down as you were in this vision that it wasn't 2300, summer of?
 
 [01:52:02] Gordon-Michael Scallion:  
-Well, when I've done- I did a series of shows on time travel for different projects and networks, and in combination with my own database of different visions I've had, the interesting thing always has been from the very beginning was that I would take, for example, even in a group, I would take groups of- you know, my typical group now, I don't do that many seminars anymore. I just don't have the time or the energy anymore. But they typically are around 1,000 people or so, and I'll take them all ahead in time, a decade at a time. So you know, we would start at 2000, and the next time we would look at it would be 2010, 2020. Right. And the interesting thing is that once I get up around 2012, I just don't see anything at all. I mean, it's like there's this quiet time period. There's nothing really going on. You know, where if I was to look at 2004 or '05, I would see all kinds of technical advances.
+Well, when I've done- I did a series of shows on time travel for different projects and networks, and in combination with my own database of different visions I've had, the interesting thing always has been from the very beginning was that I would take, for example, even in a group, I would take groups of- you know, my typical group now, I don't do that many seminars anymore. I just don't have the time or the energy anymore. But they typically are around 1,000 people or so, and I'll take them all ahead in time, a decade at a time. So you know, we would start at 2000, and the next time we would look at it would be 2010.
+
+[01:52:48] Art Bell:  
+Right.
+
+[01:52:48] Gordon-Michael Scallion:  
+2020.
+
+[01:52:48] Art Bell:  
+Right.
+
+[01:52:49] Gordon-Michael Scallion:  
+And the interesting thing is that once I get up around 2012, I just don't see anything at all. I mean, it's like there's this quiet time period. There's nothing really going on. You know, where if I was to look at 2004 or '05, I would see all kinds of technical advances.
 
 [01:53:09] Art Bell:  
 Kind of like you're hitting a wall.
