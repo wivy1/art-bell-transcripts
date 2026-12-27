@@ -782,25 +782,37 @@ There was, as I said, supposed to be a favorable major piece in the Washington i
 Okay, Richard. Look, if you look at this,
 
 [01:21:57] Richard C. Hoagland:  
-I'm just raising the possibility. I am not saying I know this happened. I'm just saying that I'm intrigued that no one has asked any questions because these people obviously are kooks. Well,
+I'm just raising the possibility. I am not saying I know this happened. I'm just saying that I'm intrigued that no one has asked any questions because these people obviously are kooks.
 
 [01:22:08] Art Bell:  
-Being
+Well, being-
 
 [01:22:09] Richard C. Hoagland:  
 No reasonable sane person in 20th century America can really believe there are spacecraft zipping around that would take you anywhere.
 
 [01:22:15] Art Bell:  
-Yeah, we're about to get that, but do that. But Richard, when you read this note, every major media, the major networks, ABC, how they were out here at my house, all-all of them. I'm not even going to bother kicking them off. The big ones covered this note, but you know what, Richard? In every single case, they ignored the first half of the note, which would lead you away from believing that they believe there was some sort of spaceship behind Hill Bob, and that it had been planned for 22 years, and only showed the second half of the note and laid it on the whole UFO thing. So, I mean, there was a carefully orchestrated campaign to lay this on ufology and UFOs in general, and they grabbed on to that like with 100 pounds of pressure, and they weren't going to let go. No matter the facts, they weren't going to let go. They wanted to blame this on ufology.
+Yeah, we're about to get that, but do that. But Richard, when you read this note, every major media, the major networks, ABC, how they were out here at my house, all-all of them. I'm not even going to bother ticking them off. The big ones covered this note, but you know what, Richard? In every single case, they ignored the first half of the note, which would lead you away from believing that they believe there was some sort of spaceship behind Hale-Bopp, and that it had been planned for 22 years, and only showed the second half of the note and laid it on the whole UFO thing. So, I mean, there was a carefully orchestrated campaign to lay this on ufology and UFOs in general, and they grabbed on to that like with 100 pounds of pressure, and they weren't going to let go. No matter the facts, they weren't going to let go. They wanted to blame this on ufology.
 
 [01:23:18] Richard C. Hoagland:  
-Well, what I thought interesting about the timepiece, the piece in Time magazine, yes, is that obviously it dealt with Courtney Brown.
+Well, what I thought interesting about the Time piece, the piece in Time magazine,
+
+[01:23:23] Art Bell:  
+Yes.
+
+[01:23:24] Richard C. Hoagland:  
+is that obviously it dealt with Courtney Brown.
 
 [01:23:28] Art Bell:  
 Yes,
 
 [01:23:28] Richard C. Hoagland:  
-It dealt with your show. It dealt with the discussion of the so-called companion, and then out of the blue, it dealt with you. It rang us into it.
+It dealt with your show. It dealt with the discussion of the so-called companion, and then out of the blue,
+
+[01:23:37] Art Bell:  
+It dealt with you.
+
+[01:23:38] Richard C. Hoagland:  
+It rang us into it.
 
 [01:23:39] Art Bell:  
 Yeah, I know.

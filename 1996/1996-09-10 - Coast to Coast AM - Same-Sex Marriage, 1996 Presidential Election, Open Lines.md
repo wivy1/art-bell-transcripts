@@ -2137,7 +2137,7 @@ They didn't do that. Why do you think they didn't do that? You hung up. I guess 
 It is. It is too hard. I mean, it is not in the constitution. So when this thing gets to the court, I'm telling you right now, it's gonna it's gonna throw this law right out on its ear. I think. Show me in the Constitution of the Bill of Rights where it says you can't marry somebody of the same sex. It's not there. So, pass laws, sign them. President Clinton do the politically expedient thing, which he will, of course, and then the whole thing's going to get tossed out. And I'll bet you that's exactly what Clinton knows too. I'll bet you. First-time caller line, you're on the air. Hi.
 
 [02:46:55] Caller 29 (Ray):  
-Yeah. All right.
+Yeah, Art.
 
 [02:46:56] Art Bell:  
 Yes, sir.
@@ -2149,7 +2149,7 @@ Yeah. This is Ray in Nebraska.
 Yes, sir.
 
 [02:46:59] Caller 29 (Ray):  
-One thing I thought that you or Cheryl either one would pick up on in the debate with Maxwell ago.
+One thing I thought that you or Cheryl either one would pick up on in the debate with Max a while ago.
 
 [02:47:07] Art Bell:  
 Right.
@@ -2413,19 +2413,31 @@ Well, I enjoy your show.
 Right. Take care. No, I understand what you're saying. Believe me. And you know, having been involved all these years in an interracial marriage, I have felt a lot of what the people who are advocates of gay marriage are talking about. So I know. I know. I still say, I'm sorry. It's my prejudice right now, and it certainly is. It's exposed for all the world to see. To me, it's not the same thing, and that's hypocrisy, huh? I suppose it's hypocrisy. But right now, there's nothing I can do about it except to try to think it over myself really hard, and you know, decide whether I'm going to come to some other conclusion based on hard thinking on the subject. It's pretty weak, but it's the best I can do. I have a natural, inborn, strong, profound revulsion for homosexuality. Sorry, that's a fact. I can't change it. However, I also have no good arguments other than that-that obvious prejudice against it. And I think the courts are going to overturn it. So there you are. Wildcard line, you're on the air. Hi.
 
 [02:56:32] Caller 33 (Sandy):  
-Hi, Arthur. This is Sandy in Phoenix.
+Hi, Art. This is Sandy in Phoenix.
 
 [02:56:34] Art Bell:  
 Yes, Sandy.
 
 [02:56:35] Caller 33 (Sandy):  
-You know, the Supreme Court can refuse to hear it at all. Well, and that may be the out. They do it all the time.
+You know, the Supreme Court can refuse to hear it at all.
+
+[02:56:39] Art Bell:  
+Well-
+
+[02:56:39] Caller 33 (Sandy):  
+And that may be the out. They do it all the time.
 
 [02:56:43] Art Bell:  
 Maybe they will once, or maybe they will twice, but I guarantee you, eventually, they will hear it.
 
 [02:56:48] Caller 33 (Sandy):  
-Well, what about polygamy? There's no constitutional law against that either.
+Well, what about polygamy? There's no law-
+
+[02:56:54] Art Bell:  
+Well-
+
+[02:56:55] Caller 33 (Sandy):  
+There's no constitutional law against that either.
 
 [02:56:58] Art Bell:  
 That's right.

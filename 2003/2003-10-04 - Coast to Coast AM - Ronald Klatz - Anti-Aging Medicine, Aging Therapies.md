@@ -884,7 +884,7 @@ So at least at the present time, that would be part of the whole McGilla.
 Well, we have a lot of plastic surgeons involved in anti-aging, and the reason for it is is that once people start looking better on the outside, then they suddenly become concerned about how they look on the inside. That's probably the the you know a bass ackwards way of looking at it. Yeah. But that's just human nature, and that's okay with me. I don't care how people get to anti-aging as long as they get to it, because it's really a new paradigm of healthcare for this new millennium. This has the anti-aging medicine truly has the potential to solve the healthcare crisis that this country is in, the entire Western world is in, because we look at disease from you know I believe the correct perspective, which is the prevention of disease and the amelioration of disease before it presents itself clinically and it's incurable.
 
 [01:20:52] Art Bell:  
-In my hot little paw, I have The New Anti-Aging Revolution, the book, and is it hyperbole or does it really? say? It says stopping the clock right here.
+In my hot little paw, I have The New Anti-Aging Revolution, the book, and is it hyperbole, or does it really say- It says "stopping the clock" right here.
 
 [01:21:04] Ronald Klatz:  
 Well, some things we can stop. I mean, we can stop bone loss. We can stop muscle loss to a large extent. We can slow down the process of neurological decline and cardiac dysfunction. You know, we can actually reverse skin aging.
