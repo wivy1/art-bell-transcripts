@@ -1643,10 +1643,16 @@ Well, yes. They. It's again an inner strength.
 So it's not that. But what I'm trying to say is, when you're saying it's a cult, my traditional understanding of a cult is that it doesn't quite work that way. People just don't walk out when they want to.
 
 [02:11:03] Caller 17:  
-Well, I don't know how many have walked out because we could have stayed for dinner, but these people donate all their services and are some very intelligent
+Well, I don't know how many have walked out because we-
+
+[02:11:05] Art Bell:  
+Quite a few.
+
+[02:11:06] Caller 17:  
+We could have stayed for dinner, but these people donate all their services and are some very intelligent people.
 
 [02:11:11] Art Bell:  
-People. So you were one one day there.
+So you were one, one day there?
 
 [02:11:13] Caller 17:  
 Ah, yes. But I mean, what we saw and we went out, and

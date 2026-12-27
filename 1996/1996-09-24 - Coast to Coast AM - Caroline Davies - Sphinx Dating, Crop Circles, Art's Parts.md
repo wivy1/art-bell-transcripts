@@ -2333,7 +2333,31 @@ Secondly, that there is nothing, and thirdly, that there is something, and we ju
 All right, west of the Rockies, you're on the air with Caroline Davies. Hi.
 
 [02:20:46] Caller 30:  
-Yeah. Hi, all right. Hi, Caroline. Hi. I have a couple questions about Egypt. First, since we're talking about the chambers, the last I had heard was the opening of those chambers was being blocked because of the private enterprise, and also supposedly tied in with the Edgar Cayce Foundation. What's happening now to change all that?
+Yeah. Hi, Art. Hi, Caroline.
+
+[02:20:48] Caroline Davies:  
+Hi.
+
+[02:20:49] Caller 30:  
+I had a couple questions about Egypt.
+
+[02:20:51] Caroline Davies:  
+Mm-hmm.
+
+[02:20:51] Caller 30:  
+First, since we're talking about the chambers, the last I had heard was the opening of those chambers was being blocked because of the private enterprise,
+
+[02:21:02] Caroline Davies:  
+Mm-hmm.
+
+[02:21:03] Caller 30:  
+and also supposedly tied in with the Edgar Cayce Foundation.
+
+[02:21:07] Caroline Davies:  
+Mm-hmm.
+
+[02:21:08] Caller 30:  
+What's happening now to change all that?
 
 [02:21:11] Art Bell:  
 All right, good question.

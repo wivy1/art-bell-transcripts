@@ -2504,22 +2504,82 @@ One thing though, the local broadcasters-they don't like it.
 No.
 
 [02:35:00] Art Bell:  
-No. I had a pirate station going on Amarillo Air Force Base for a year, really, and they do these surveys called Arbitrons, and we were 50 miles. The base was almost 50 miles away from Amarillo, 35 to 50, somewhere in there. And I finally built a transmitter strong enough that it made it into Amarillo, and it showed up on the Arbitrons, and we were off the air 10 minutes later. I mean, you should have heard the calls that went. I was standing in front of a general, along with Lynn Whitlake and another friend named Steve. Right, and we thought we were going to face the firing squad.
+No. I had a pirate station going on Amarillo Air Force Base for a year.
+
+[02:35:06] Caller 23:  
+Really?
+
+[02:35:07] Art Bell:  
+And they do these surveys called Arbitrons,
+
+[02:35:10] Caller 23:  
+Mm-hmm.
+
+[02:35:11] Art Bell:  
+and we were 50 miles. The base was almost 50 miles away from Amarillo, 35 to 50, somewhere in there. And I finally built a transmitter strong enough that it made it into Amarillo,
+
+[02:35:22] Caller 23:  
+Uh-huh.
+
+[02:35:23] Art Bell:  
+and it showed up on the Arbitrons, and we were off the air 10 minutes later. I mean, you should have heard the calls that went. I was standing in front of a general, along with Lyn Whitlake and another friend named Steve.
+
+[02:35:36] Caller 23:  
+Right.
+
+[02:35:37] Art Bell:  
+And we thought we were going to face the firing squad.
 
 [02:35:39] Caller 23:  
 They shut you down pretty hard, huh?
 
 [02:35:42] Art Bell:  
-We had it on the air for a full year, and the funny part of it was that the Air Force personnel had no idea that it was not legal, and so they gave us our own room in a barracks to set up the station and everything, poles to put up antennas. They had no idea what we were doing; that it wasn't legal. They thought it was great until we showed up on that survey, right?
+I have- We had it on the air for a full year, and the funny part of it was that the Air Force personnel had no idea that it was not legal, and so they gave us our own room in a barracks
+
+[02:35:55] Caller 23:  
+Wow.
+
+[02:35:55] Art Bell:  
+to set up the station and everything, poles to put up antennas. They had no idea what we were doing; that it wasn't legal. They thought it was great until we showed up on that survey.
 
 [02:36:07] Caller 23:  
-Because we were concerned about you know ownership of the airwaves and liberating it for ourselves and all.
+Right. Because we were concerned about, you know, ownership of the airwaves and liberating it for ourselves and all that.
 
 [02:36:13] Art Bell:  
-Well, you can't liberate something that everybody owns. Exactly. So, but you can end up in jail. This is true. Uh huh. So, you know, but aren't the airways the property of the people? Well, I don't think they're really anybody's property. Right. And that it's only regulated so that there will not be anarchy, and so what you're proposing is anarchistic. Yeah, but I but I but I understand. I mean, I understand. I have sympathy.
+Liber- Well, you can't liberate something that everybody owns.
+
+[02:36:17] Caller 23:  
+Exactly.
+
+[02:36:18] Art Bell:  
+So, but you can end up in jail.
+
+[02:36:23] Caller 23:  
+This is true.
+
+[02:36:24] Art Bell:  
+Uh-huh. So, you know-
+
+[02:36:26] Caller 23:  
+But aren't the airways the property of the people?
+
+[02:36:30] Art Bell:  
+Well, I don't think they're really anybody's property.
+
+[02:36:34] Caller 23:  
+Right.
+
+[02:36:34] Art Bell:  
+And that it's only regulated so that there will not be anarchy, and so what you're proposing is anarchistic.
+
+[02:36:41] Caller 23:  
+Yeah, but what about the- what about the-
+
+[02:36:41] Art Bell:  
+But I, but I, but I understand. I mean, I understand. I have sympathy.
 
 [02:36:45] Caller 23:  
-Only people with money can.
+Only people with money can get the right to broadcast.
 
 [02:36:46] Art Bell:  
 But I will not bail you out, though.

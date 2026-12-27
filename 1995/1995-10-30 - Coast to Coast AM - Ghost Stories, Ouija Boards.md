@@ -903,16 +903,22 @@ Well, what to say about that? We were talking about inviting entities in a few m
 Wildcard line, you're on the air. Good morning.
 
 [01:11:27] Caller 9:  
-Good morning, our WBC Duluth Superior.
+Good morning, Art. WEBC, Duluth-Superior.
 
 [01:11:30] Art Bell:  
 Ah, in Wisconsin.
 
 [01:11:32] Caller 9:  
-Actually, I'm in Duluth,
+Actually, I'm in Duluth, but-
 
 [01:11:34] Art Bell:  
-But Duluth, Minnesota. I'm sorry. Yeah.
+Duluth, Minnesota. I'm sorry.
+
+[01:11:35] Caller 9:  
+Yeah.
+
+[01:11:36] Art Bell:  
+All right.
 
 [01:11:36] Caller 9:  
 Yeah, your Detroit station is coming through pretty good too.

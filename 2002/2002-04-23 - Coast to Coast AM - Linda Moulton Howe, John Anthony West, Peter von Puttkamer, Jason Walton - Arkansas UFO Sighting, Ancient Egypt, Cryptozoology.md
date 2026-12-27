@@ -126,19 +126,31 @@ What are they here to do?
 How long have they been here? Why they doing it? There's just no end to the questions.
 
 [00:13:34] Linda Moulton Howe:  
-There are NASA satellites called clusters launched in July 2000 to study the magnetosphere. There are four of them that travel polar orbits together, and I wondered if cluster satellites could explain the strange triangle formation. So I contacted Melvin Goldstein, project manager of the Cluster Satellite Program at NASA Goddard in Greenbelt, Maryland.
+There are NASA satellites called clusters launched in July 2000 to study the magnetosphere. There are four of them that travel polar orbits together, and I wondered if Cluster satellites could explain the strange triangle formation. So I contacted Melvyn Goldstein, project manager of the Cluster Satellite Program at NASA Goddard in Greenbelt, Maryland.
 
 [00:14:00] Melvyn Goldstein (recording):  
 Then we pulled up the orbit here, and starting on day 104, which is April 14th, and running through day 105, which is the 15th, spacecraft are predominantly in the day side of the Earth, and throughout the entire day, one hundred four till the beginning of April 15th, they're out in front of the Earth on the day side, and it isn't until very late in the day on the fifteenth, which is Monday, that they actually go into the night side of the Earth. So it doesn't seem plausible.
 
 [00:14:40] Linda Moulton Howe (recording):  
-So they could not the cluster two satellites could not explain that sighting on Sunday of April 14th.
+So they could not- the Cluster II satellites
+
+[00:14:42] Melvyn Goldstein (recording):  
+No.
+
+[00:14:43] Linda Moulton Howe (recording):  
+could not explain that sighting on Sunday of
+
+[00:14:45] Melvyn Goldstein (recording):  
+No.
+
+[00:14:46] Linda Moulton Howe (recording):  
+April 14th?
 
 [00:14:48] Melvyn Goldstein (recording):  
 No, I don't. No, I don't think that's going to be viable as an explanation. I really have no idea what phenomena these people saw? There aren't that many satellites that are visible by naked eye, but there are a few.
 
 [00:15:11] Linda Moulton Howe (recording):  
-But we just eliminated that cluster too. Could not.
+But we just eliminated that Cluster II could not explain-
 
 [00:15:14] Melvyn Goldstein (recording):  
 Yeah, cluster is almost impossible to see with the naked eye. I mean, it's been seen with telescopes, but I would been very surprised if somebody actually had managed to see it with naked eye or even with binoculars.
@@ -2109,7 +2121,7 @@ USA Radio Network News. I'm Jason Walker. Nearly 100 airport workers in Washingt
 Our response has been to weave a web of terrorism prevention that brings together all agencies of justice at every level of government. There will be zero tolerance of security breaches at our nation's airports.
 
 [02:54:30] Jason Walker:  
-Ashcroft says the employees all had access to secure airport areas. The Coast Guard is unveiling new security regulations and increased measures to fight the war on terrorism. Scott Solado has the latest.
+Ashcroft says the employees all had access to secure airport areas. The Coast Guard is unveiling new security regulations and increased measures to fight the war on terrorism. Scott Salato has the latest.
 
 [02:54:42] Scott Salato:  
 Of the 5,000 ships sailing into New York Harbor this year, any one could carry terrorists, explosive cargo, or worse. That's why the Coast Guard has again beefed up shoreline and port security for New York. Coast Guard Commander Michael McAllister says airborne patrols over New York Harbor have been doubled. Foreign ship boardings and inspections tripled, and an increase made to 96 hours the advance notice arriving ships must provide to the Coast Guard. Scott Salato, New York.

@@ -1003,13 +1003,13 @@ This cloak is the cloak of the Prophet Muhammad. This cloak has special powers. 
 But somehow, our president has suggested that he slithered away. Maybe he slipped on the robe. Robe. I don't know. Robe. Slip right there. Well, you know, I have not made up my mind about a lot of things. And what he said about the reading of the Quran by this witch, the reading of the Bible, the reading of the Quran, the reading of any book by one of the great prophets, I think probably is. See, how can I do this without offending somebody? I think that reading the Quran and praying for something to occur is probably as powerful as reading the Bible and praying for something to occur. I'm not altogether sure about that yet, but I really do think so. I think that you can really reach any state of absolute faith and project power with prayer, and that that would occur probably with any religion. But I'm not sure about that part yet. You know, they've done double-blind studies on people who are sick, very sick, even critically ill, and are prayed for versus other groups who are not prayed for, and the results are absolutely startling and irrefutable. The group that's prayed for does by a great percentage better. They know that's true, and I would suspect it would be true of any religion that we know about, with a group praying to whoever their god is. But I don't know all that for sure. West of the Rockies, you're on the air. Hi.
 
 [01:48:14] Caller 13:  
-Hi, all right.
+Hi, Art?
 
 [01:48:14] Art Bell:  
-Yes,
+Yes, hi.
 
 [01:48:16] Caller 13:  
-Hi. I've got ghost activity in my house tonight.
+I've got ghost activity in my house tonight.
 
 [01:48:19] Art Bell:  
 You have ghost activity now?
