@@ -3613,16 +3613,34 @@ How are you doing tonight?
 Fine.
 
 [02:49:10] Caller 45 (Kurt):  
-Oh, good. I wanted to ask you. You mentioned a few days ago that you had two pictures of the chupacabra. yes. One of them looked slightly phony to you.
+Oh, good. I wanted to ask you. You mentioned a few days ago that you had two pictures of the chupacabra.
+
+[02:49:20] Art Bell:  
+Yes.
+
+[02:49:20] Caller 45 (Kurt):  
+And one of them looked slightly phony to you.
 
 [02:49:22] Art Bell:  
 Yes.
 
 [02:49:23] Caller 45 (Kurt):  
-I was wondering which one that was. I saw the one that was in your newsletter, or not in the newsletter. The one
+I was wondering which one that was. I saw the one that was in your newsletter, or not in the newsletter.
 
 [02:49:30] Art Bell:  
-In the newsletter is the one that I consider to be possibly. I don't say it's authentic, right? But I think it is more possible than the other.
+The one in the newsletter is the one that I-
+
+[02:49:32] Caller 45 (Kurt):  
+Yeah.
+
+[02:49:32] Art Bell:  
+Consider to be possibly. I don't say it's authentic.
+
+[02:49:36] Caller 45 (Kurt):  
+Right.
+
+[02:49:37] Art Bell:  
+But I think it is more possible than the other.
 
 [02:49:42] Caller 45 (Kurt):  
 Now the other one that wasn't the picture. One you said look phony. That wasn't the one taken somewhere in Sonora, Mexico, by chance, was it?
@@ -3631,10 +3649,10 @@ Now the other one that wasn't the picture. One you said look phony. That wasn't 
 I don't know. I don't know where it was taken. I mean, it was sent to me anonymously, so I, as is so much of this stuff, so I have no way of knowing.
 
 [02:49:59] Caller 45 (Kurt):  
-I have one in a Mexican publication that shows a dead chupacabra, or you know, what appears to be a dead chupacabra, that was supposedly found dead in Sonora, Mexico, and it's off. It's a really scary looking thing. Does
+I have one in a Mexican publication that shows a dead chupacabra, or you know, what appears to be a dead chupacabra, that was supposedly found dead in Sonora, Mexico, and it's off. It's a really scary looking thing.
 
 [02:50:14] Art Bell:  
-It look well?
+Does it look- Well-
 
 [02:50:16] Caller 45 (Kurt):  
 The feet on it look like a like like almost like like clawed bird feet.

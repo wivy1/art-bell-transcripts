@@ -641,10 +641,22 @@ Yes.
 So, and I just don't trust that information. I trust Dr. Bruce Greyson, who did a, I think, a very thorough and thoughtful study on this, and he says that they occur certainly, but they seem to be rare. And but then what do you make of that? I mean, just because you there are not many hellish near-death experiences. You can't infer anything about hell from it. I mean, I just don't know.
 
 [01:24:50] Art Bell:  
-All right. What would be the most fascinating NDE you've ever heard? There is certainly one for me. I did one on the show with a gal named Sarah that I'll never get over for the rest of my life. Uh huh. What an interview went on for about an hour and a half. She had every detail down. It was astounding. It just floored me when it happened. Every time I listen to it, I've listened since. It floors me. I mean, it just profoundly affected me. huh. How about you?
+All right. What would be the most fascinating NDE you've ever heard? There is certainly one for me. I did one on the show with a gal named Sarah that I'll never get over for the rest of my life.
+
+[01:25:02] Raymond Moody:  
+Uh huh.
+
+[01:25:03] Art Bell:  
+What an interview. Went on for about an hour and a half. She had every detail down. It was astounding. It just floored me when it happened. Every time I listen to it, I've listened since. It floors me. I mean, it just profoundly affected me.
+
+[01:25:16] Raymond Moody:  
+Uh huh.
+
+[01:25:18] Art Bell:  
+How about you?
 
 [01:25:20] Raymond Moody:  
-You know, one that I know of, or that actually, I haven't talked with this woman personally. I know her ex-husband, who is a psychiatrist, but I know of this case from a friend of mine, Dr. Michael Sabom, who's a cardiologist who studies near-death experiences in Atlanta, and he has directly interviewed this woman. Her name is Pam, and oh, some years ago, back in the '90s, Pam, who was at that time in her thirties and a very respected figure in the arts community in Atlanta, was found to have an inoperable brain aneurysm, and that is that it was in such a position that if the surgeons had gone in, it would have burst and she would have died on the table.
+You know, one that I know of, Art, that actually, I haven't talked with this woman personally. I know her ex-husband, who is a psychiatrist, but I know of this case from a friend of mine, Dr. Michael Sabom, who's a cardiologist who studies near-death experiences in Atlanta, and he has directly interviewed this woman. Her name is Pam, and oh, some years ago, back in the '90s, Pam, who was at that time in her thirties and a very respected figure in the arts community in Atlanta, was found to have an inoperable brain aneurysm, and that is that it was in such a position that if the surgeons had gone in, it would have burst and she would have died on the table.
 
 [01:26:13] Art Bell:  
 Right.

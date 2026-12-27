@@ -712,13 +712,37 @@ I beg your pardon.
 That's when they arrested us. We were in the, you know, in the brig.
 
 [00:31:48] Art Bell:  
-Oh wait a minute. Why? Wait a minute. Wait. huh. Why were you arrested?
+Oh, wait a minute.
+
+[00:31:49] Vance Davis:  
+In jail.
+
+[00:31:49] Art Bell:  
+Why? Wait a minute. Wait.
+
+[00:31:50] Vance Davis:  
+Uh-huh.
+
+[00:31:51] Art Bell:  
+Why were you arrested?
 
 [00:31:53] Vance Davis:  
 Well, because we went AWOL.
 
 [00:31:54] Art Bell:  
-Oh, okay. But what I'm getting at is what from the messaging you were getting. What drove you to Georgia? Why did you guys want to go to Georgia?
+Oh, okay. But-
+
+[00:31:55] Vance Davis:  
+Yeah.
+
+[00:31:56] Art Bell:  
+What I'm getting at is what from the messaging you were-
+
+[00:32:00] Vance Davis:  
+Mm-hmm.
+
+[00:32:00] Art Bell:  
+Getting, what drove you to Georgia? Why did you guys want to go to Georgia?
 
 [00:32:03] Vance Davis:  
 Well, we didn't want to go to Georgia. The circumstances after we were captured in Gulf Breeze, they took us there for interrogation purposes.
