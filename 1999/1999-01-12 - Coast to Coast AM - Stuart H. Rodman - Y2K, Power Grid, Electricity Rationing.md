@@ -2447,7 +2447,7 @@ And he has bought himself a 5,000-watt generator.
 Uh huh.
 
 [02:18:06] Caller 14 (Sean):  
-And he's been working for the power company for about 23 years, and he also has about four 55 gallon drums of gasoline that he has planned to store himself up for this next coming millennium. I just wanted to add that to your callers that have been adding in for the last few hours here.
+And he's been working for the power company for about 23 years, and he also has about four 55-gallon drums of gasoline that he has planned to store himself up for this next coming millennium. I just wanted to add that to your callers that have been adding in for the last few hours here.
 
 [02:18:29] Art Bell:  
 How do you feel when you listen to power company employees calling up as we had last hour?

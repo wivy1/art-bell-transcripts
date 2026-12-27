@@ -3179,7 +3179,7 @@ Yes, sir.
 So you manage to hold us pretty much as you drive.
 
 [02:33:44] Caller 29 (Brian):  
-Yeah, the big 50,000 watt stations help a lot.
+Yeah, the big 50,000-watt stations help a lot.
 
 [02:33:47] Art Bell:  
 Yes, they do. Well, that's one of the reasons I'm doing this because some of the big stations are getting drawn into this truckers' network thing, thinking that that's what truckers listen to.

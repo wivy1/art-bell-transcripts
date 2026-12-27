@@ -1731,7 +1731,7 @@ Based on what Hoagland claims he is, he would have to have known something there
 Well, bring out the big guns if you've got big guns. Bring them out.
 
 [01:56:38] James Collier:  
-Okay, now one other little gun before I go there. The famous shot of the Apollo of the lunar lander on the moon in Apollo sixteen has no crater underneath it, and it had a 10,000 pound down thrust engine, and it should and it doesn't even disturb a pebble underneath it. Why not? It should have blown a big crater.
+Okay, now one other little gun before I go there. The famous shot of the Apollo of the lunar lander on the moon in Apollo sixteen has no crater underneath it, and it had a 10,000-pound down thrust engine, and it should and it doesn't even disturb a pebble underneath it. Why not? It should have blown a big crater.
 
 [01:56:57] Richard C. Hoagland:  
 Actually, that is not true. When I looked at the Apollo 14 photography, which Ken provided me, was first generation, and it's very important that we compare apples with apples and oranges. And I wanted to look at this pristine, you know, film and photography, which had been kept in a vault for 30 years. One of the key things that I looked at was the close-ups under the descent engine bell of the blast effect on the lunar surface from the descent of Apollo 14, because obviously, as with James, I have been questioning every single facet of the lunar program, looking for inconsistencies, looking for where NASA is not telling us the truth, looking for ways in which I could calibrate or test this model that there's things on the moon they don't want us know we're there. And one of the things I found out with the close-ups that I had never had access to before was a radial striation pattern on a relatively hard pan surface, where the descent engine, as it came down, it blasted out radially very light stuff, and in fact you can see wind streaks radially extending out from the engine bell. But you do not see the crater. He's absolutely right. Now, why don't you see a crater? The answer has to do with the consistency of the lunar surface in opposition to the models of the lunar surface before we got there. In other words, it's very interesting to argue theory over fact.
@@ -1767,7 +1767,7 @@ I know, but the soil they took soil samples. They hand pounded a core into the g
 And they had incredible difficulty pounding it in a few feet away in other places.
 
 [02:00:07] James Collier:  
-Then how? There's another question we're going to deal with, but that's geology. But let me go to something else here because that's going to be a debate. Those people who want to believe that a 10,000 pound down thrust engine holding up tons of metal on the moon isn't going to blow away a crater under the Apollo sixteen shot of it that's in everybody's book in their home that they can go look at
+Then how? There's another question we're going to deal with, but that's geology. But let me go to something else here because that's going to be a debate. Those people who want to believe that a 10,000-pound down thrust engine holding up tons of metal on the moon isn't going to blow away a crater under the Apollo sixteen shot of it that's in everybody's book in their home that they can go look at
 
 [02:00:30] Richard C. Hoagland:  
 Crater on any of the missions. Look at Apollo eleven. Look at twelve. Look at fourteen. It didn't blow a crater, right? Huh?

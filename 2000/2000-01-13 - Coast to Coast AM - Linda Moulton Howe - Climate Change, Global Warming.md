@@ -1726,7 +1726,7 @@ Yeah, but as of the next millennium.
 Oh, sure. In the future, it may change, but for right now.
 
 [02:26:53] Art Bell:  
-Yeah, but I mean, when you think about, you get you get 100 year changes. You get a lot of people who live through those, at least, but you get very few comparatively in totality that live through a 1,000-year change. I mean, that's just a fact.
+Yeah, but I mean, when you think about, you get you get 100-year changes. You get a lot of people who live through those, at least, but you get very few comparatively in totality that live through a 1,000-year change. I mean, that's just a fact.
 
 [02:27:10] Caller 17:  
 Mathematically, that's not correct at this moment.

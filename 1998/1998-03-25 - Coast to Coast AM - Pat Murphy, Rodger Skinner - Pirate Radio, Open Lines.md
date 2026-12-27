@@ -917,7 +917,7 @@ Yeah,
 [00:44:58] Art Bell:  
 and there is still a place. Let me explain to the audience, sir. Thank you for that. Let me explain to the audience a little bit. The original reason that there were very high power AM stations in America, and I suppose throughout the rest of the world, it is no different. Probably even more of a reason to still have them. The original reason was that there were a lot of areas in America that were unserved by any local radio station, and so the only hope anybody had of hearing radio was once the sun went down and the ionosphere changed properties. They would be able to pick up stations at a great distance, and that is still true today.
 
-There are many areas, particularly out here in the West, where you could drive hundreds of miles, and if there were not very powerful stations, you would hear nothing. So there is still a need for these large, 50,000 watt virtual clear channel stations. That even that concept is slowly kind of disappearing, but I hope it doesn't, because unless America is concreted from one end to the other, possible someday, not in my lifetime, and there are local radio stations everywhere, then we still need the big uns. And I would be very sad indeed to see them disappear. West of the Rockies, you're on the air.
+There are many areas, particularly out here in the West, where you could drive hundreds of miles, and if there were not very powerful stations, you would hear nothing. So there is still a need for these large, 50,000-watt virtual clear channel stations. That even that concept is slowly kind of disappearing, but I hope it doesn't, because unless America is concreted from one end to the other, possible someday, not in my lifetime, and there are local radio stations everywhere, then we still need the big uns. And I would be very sad indeed to see them disappear. West of the Rockies, you're on the air.
 
 [00:46:31] Caller 7 (Sluggo):  
 Hello, Art. This is Sluggo from Richmond, California.
@@ -1820,7 +1820,7 @@ It's a good question. The very nature of piracy suggests they are not interested
 You know, from the time you have the idea until the thing goes on the air.
 
 [01:26:12] Pat Murphy:  
-We just built a station here, a 20,000 watt station, where we started from scratch. We cleared the land, we built the towers, right from the ground up, and it's cost about $850,000. And well, I haven't seen the lawyer's bill for last week.
+We just built a station here, a 20,000-watt station, where we started from scratch. We cleared the land, we built the towers, right from the ground up, and it's cost about $850,000. And well, I haven't seen the lawyer's bill for last week.
 
 [01:26:30] Art Bell:  
 There you are. So that really is one gigantic factor.
@@ -1861,7 +1861,7 @@ I'm sure I can't. I'm sure I'd get busted somehow. Are you generally as presiden
 Well, no, I just simply enjoy listening and logging what's going on. It is a phenomena that I think that the government has, and they have never in the history of this country understood that people seek and will be drawn to freedom and freedom of speech. And to me, it does seem a bit hypocritical, if you will, that the government wants to license the electromagnetic spectrum. It's kind of like saying you have to pay for sunlight. It's not something that I think the government can ultimately control. They control it with threats, but on the other hand,
 
 [01:30:03] Art Bell:  
-Yeah, but yes and no. I mean, you said you've got a 20,000 watt station.
+Yeah, but yes and no. I mean, you said you've got a 20,000-watt station.
 
 [01:30:07] Pat Murphy:  
 That's right.

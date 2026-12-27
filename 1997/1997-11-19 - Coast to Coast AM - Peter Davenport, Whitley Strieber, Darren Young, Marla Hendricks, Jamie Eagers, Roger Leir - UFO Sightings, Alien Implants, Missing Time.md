@@ -797,7 +797,7 @@ That's about how fast she drives.
 Yeah. Well, you know, about 70 or so. And so when we got there, Jamie called her husband in Glenrock, and was surprised when they were talking to find out that it was 4:45. It had taken two and a half hours to drive 84 miles. And between the four of us, I mean, we all, you know, maybe 10 minutes. We stopped and looked at this cloud, took the, you know, snapshot, and then the gas time because we have the record of my phone bill calling my husband at 2:05, and then the record of her phone bill, and like I say, 84 miles, and it took two and a half hours
 
 [01:24:06] Art Bell:  
-At 70 miles an hour with that one 10 minute stop. Right. Impossible. So there's roughly calculated how much missing time.
+At 70 miles an hour with that one 10-minute stop. Right. Impossible. So there's roughly calculated how much missing time.
 
 [01:24:14] Jamie Eagers:  
 An hour and 15 minutes.

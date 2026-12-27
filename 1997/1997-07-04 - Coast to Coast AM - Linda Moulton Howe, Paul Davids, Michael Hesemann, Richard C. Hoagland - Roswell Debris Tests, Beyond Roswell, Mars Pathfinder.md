@@ -776,7 +776,7 @@ Right.
 About 19.5 degrees on Mars, and the Earth was a little bit lower than 5 degrees, a shade under 5 degrees, four point something degrees.
 
 [01:37:06] Art Bell:  
-We had a 5 degree look. Yes.
+We had a 5-degree look. Yes.
 
 [01:37:08] Richard C. Hoagland:  
 Yep. Above the horizon. Now you know where we're looking. That this landing site is not level. It's not flat. It's very hilly and rolly.

@@ -2155,7 +2155,7 @@ That's a lot.
 Yeah.
 
 [01:58:58] Jan Newcombe Hodges:  
-Now, to get into a military application, or currency, or tracking any type of high-ticket item, high security, they need like a 128 bit stream.
+Now, to get into a military application, or currency, or tracking any type of high-ticket item, high security, they need like a 128-bit stream.
 
 [01:59:12] Art Bell:  
 Right.

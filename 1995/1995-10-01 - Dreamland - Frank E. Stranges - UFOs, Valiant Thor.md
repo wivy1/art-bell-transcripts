@@ -536,7 +536,7 @@ Based on?
 If I. If I were the government or any branch of government who retained the services of an expert cameraman to focus in and take a filmed record of an autopsy of a person from another planet, I would not allow that cameraman to be photographing people's shoulders and backs and the back of their heads and their legs and their feet, whatever, who are supposedly performing this autopsy. For me, I believe something should have been set up that would leave no question whatever. No question whatever as to its authenticity.
 
 [00:42:41] Art Bell:  
-OK. Well there are certain things that we do know. Uh, we know the film was from stock of one of three 20 year segments, one of which is '47.
+OK. Well there are certain things that we do know. Uh, we know the film was from stock of one of three 20-year segments, one of which is '47.
 
 [00:43:02] Frank E. Stranges:  
 Yes.
