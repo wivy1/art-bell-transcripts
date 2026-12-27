@@ -377,7 +377,7 @@ So you know, I mean, it's your butt.
 That's right.
 
 [00:46:19] Art Bell:  
-Now, some people obviously will not have heard the you know the first program that we did together, so we need to do a brief recap. What exactly are your plans
+Now, some people obviously will not have heard the you know the first program that we did together, so we need to do a brief recap. What exactly are your plans?
 
 [00:46:30] Brian Walker:  
 Okay. Well, just a real quick summary of what's going on. You know, when I was six years old, that's my first earliest memories of watching the space program. I'm 45 now, and that was at the very beginning. And like a lot of the kids in that day, I wanted to be an astronaut. But by the time I was about nine, I'd kind of concluded I just wasn't cut out for the military career slash academic side. And

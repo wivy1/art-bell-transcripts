@@ -1991,7 +1991,7 @@ Okay, let me stop you. Now you say because we are diversified ethnically, we sho
 Exactly because we have all.
 
 [02:45:27] Art Bell:  
-Wait, stop, stop, stop, stop. Okay. Wait. Then how can you justify going over to what used to be Yugoslavia and enforcing an ethnic separation
+Wait, stop, stop, stop, stop. Okay. Wait. Then how can you justify going over to what used to be Yugoslavia and enforcing an ethnic separation?
 
 [02:45:41] Caller 26 (Italian Stallion):  
 Because it could spread to Europe, you and everywhere else because you know I have a lot of relatives in Europe and Italy. I would hate to.

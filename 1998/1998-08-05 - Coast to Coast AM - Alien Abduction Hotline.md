@@ -238,7 +238,7 @@ Gee, there's something to look forward to.
 Well, I guess I will keep doing it until whatever it is I'm involved in is done.
 
 [00:29:11] Art Bell:  
-And do you have any idea what that is,
+And do you have any idea what that is?
 
 [00:29:16] Caller 2 (Max):  
 You know, I don't. I really don't right now, but it's getting close. It is really getting close. Whatever this is, because one of the things that I was told was these people are called upon at times to do things. They're needed for something, and what that really is specifically right now, I don't know. No, it wasn't a sinister.

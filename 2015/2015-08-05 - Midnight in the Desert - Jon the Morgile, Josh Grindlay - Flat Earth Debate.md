@@ -1391,7 +1391,7 @@ Yeah.
 Well, no. I don't think everything has to be labeled fake. I think that we've all been misled as an entire species to one specific end, which is to essentially trick us into believing we live on a finite, enclosed system with no escape. And they've done a great job of it because even the rational, skeptical, scientific, very brilliant minds of the world are trapped in a matrix of a globe model. And until you can just really,
 
 [01:17:42] Josh Grindlay:  
-Why do you? So, Jon, why do you suppose you know millions of people, scientifically educated people, many millions, hundreds of millions, really, could all be so completely trapped in this totally false view
+Why do you? So, Jon, why do you suppose you know millions of people, scientifically educated people, many millions, hundreds of millions, really, could all be so completely trapped in this totally false view?
 
 [01:18:03] Jon the Morgile:  
 Because it's all done since we've been very young. Since we've been very young, it's drilled into our paradigm and we never ever question it. That's why I'm telling you.

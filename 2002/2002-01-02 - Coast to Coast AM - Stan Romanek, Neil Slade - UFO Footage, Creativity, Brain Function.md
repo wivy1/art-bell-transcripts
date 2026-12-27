@@ -281,7 +281,7 @@ Well, a lot of what you described, this hopping from one location virtually to a
 Exactly.
 
 [00:22:19] Art Bell:  
-As a person who didn't believe anything like this before, how does it feel now to be out publicly admitting what you saw,
+As a person who didn't believe anything like this before, how does it feel now to be out publicly admitting what you saw?
 
 [00:22:31] Stan Romanek:  
 I never would have guessed in a million years.

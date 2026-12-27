@@ -635,7 +635,7 @@ How are you, sir?
 Good, sir. How are you?
 
 [01:06:24] Caller 4 (Jim):  
-Oh, fine. I've made several trips down there to the to your area, and have met several people down there, and they're all talking about the same things that you speak about. And there was a question I wanted to ask you: How are how is everybody holding up after that freeze that you experienced back in June,
+Oh, fine. I've made several trips down there to the to your area, and have met several people down there, and they're all talking about the same things that you speak about. And there was a question I wanted to ask you: How are how is everybody holding up after that freeze that you experienced back in June?
 
 [01:06:49] Robert Morning Sky:  
 The freeze that we experienced.
