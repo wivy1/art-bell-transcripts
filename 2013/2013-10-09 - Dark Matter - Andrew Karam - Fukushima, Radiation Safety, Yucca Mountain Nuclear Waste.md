@@ -2271,10 +2271,10 @@ Yeah, and I guess that's where the scientist part of me kind of goes to war with
 Well, what is?
 
 [02:59:03] Andrew Karam:  
-Personally, I think that it has to be cleaned up. I don't know that it has to be cleaned up so that every speck of contamination from the reactor is gone, but I think that it should be cleaned up to the point where we can say that the risk to the population from the remaining radioactivity is so low that it just it really is not worth worrying about. But whether that level is one in a ten thousand, one in a million, one in ten million, that's a decision that only the Japanese can make.
+Personally, I think that it has to be cleaned up. I don't know that it has to be cleaned up so that every speck of contamination from the reactor is gone, but I think that it should be cleaned up to the point where we can say that the risk to the population from the remaining radioactivity is so low that it just it really is not worth worrying about. But whether that level is one in a ten thousand, one in a million, one in ten million, that's a decision that only the Japanese can make. Yeah, that's kind of like-
 
-[02:59:31] Art Bell:  
-Yeah, that's kind of interesting. Do you think if the Japanese decided to dump the whole thing into the ocean that people would get upset?
+[02:59:32] Art Bell:  
+Do you- do you think if the Japanese decided to dump the whole thing into the ocean that people would get upset?
 
 [02:59:37] Andrew Karam:  
 I have no doubt that people would get upset.
@@ -2283,7 +2283,13 @@ I have no doubt that people would get upset.
 They're just not thinking scientifically, I guess.
 
 [02:59:44] Andrew Karam:  
-Well, and actually, if I can just make a comment on that,
+Well, and-
+
+[02:59:45] Art Bell:  
+Let's, let's- I'm sorry.
+
+[02:59:46] Andrew Karam:  
+And actually, if I can, if I can just make a comment on that,
 
 [02:59:49] Art Bell:  
 You may.

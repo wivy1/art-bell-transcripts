@@ -498,7 +498,13 @@ Pretty much, but for a complicated chromosomal reason, they're usually sterile, 
 How rare are they, Professor?
 
 [00:54:06] Bryan Sykes:  
-How rare are they? About one in between one in five and one in ten thousand are birthed, something like that. So you know, not exceptionally rare.
+Hmm?
+
+[00:54:06] Art Bell:  
+How rare are they?
+
+[00:54:07] Bryan Sykes:  
+There's about one in- between one in five and one in ten thousand births, something like that. So you know, not exceptionally rare.
 
 [00:54:18] Art Bell:  
 Really?

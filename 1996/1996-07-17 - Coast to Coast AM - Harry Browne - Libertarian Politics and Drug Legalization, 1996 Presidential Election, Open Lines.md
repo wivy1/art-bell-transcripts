@@ -1686,13 +1686,25 @@ Well, I think that- I think that most of America is leaning towards that way, le
 Sure.
 
 [03:17:50] Caller 20:  
-First of all, I felt that that your guest, Mr. Harry Browne, although he is a distinguished candidate, and I probably would vote for him over Mr. Perot, whoever's going to lead the Reform Party, because I'm not going to waste any more of my young votes on the Republicans or Democrats anymore. But he did. I felt mock your audience intelligence. You asked him about if he were elected president, he would release files if there are some. That's what he said about well, you oppose whatever.
+First of all, I felt that that your guest, Mr. Harry Browne, although he is a distinguished candidate, and I probably would vote for him over Mr. Perot, whoever's going to lead the Reform Party, because I'm not going to waste any more of my young votes on the Republicans or Democrats anymore. But he did. I felt mock your audience intelligence. You asked him about if he were elected president, he would release files if there are some. That's what he said about-
+
+[03:18:25] Art Bell:  
+Well, I- well-
+
+[03:18:26] Caller 20:  
+UFOs or whatever.
 
 [03:18:27] Art Bell:  
 Yeah, but that's a fair comment. I mean, he's not there yet. He doesn't know. And frankly, I'm not even convinced presidents know generally.
 
 [03:18:34] Caller 20:  
-Well, I'm not. I'm not either. But I mean, I am convinced as a regular Joe that there are many files and you know, Project Blue Book. That was a public affair, and that's a file. That's a big file, you know. And I felt that he was mocking our intelligence. And another beef I have with you is that you said that 65 of you know almost seven out of every ten children born in L.A. County are the L.A. County Hospital. Oh, that’s one specific hospital?
+Well, I'm not. I'm not either. But I mean, I am convinced as a regular Joe that there are many files and you know, Project Blue Book. That was a public affair, and that's a file. That's a big file, you know. And I felt that he was mocking our intelligence. And another beef I have with you is that you said that 65% of, you know, almost seven out of every ten children born in L.A. County are-
+
+[03:18:59] Art Bell:  
+The L.A. County Hospital.
+
+[03:19:01] Caller 20:  
+Oh, that’s one specific hospital?
 
 [03:19:03] Art Bell:  
 L.A. County Hospital.
@@ -1704,10 +1716,16 @@ Okay, well, you said-
 That’s what I said.
 
 [03:19:05] Caller 20:  
-Almost seven of them are illegal aliens.
+Almost seven of them are-
 
 [03:19:07] Art Bell:  
-I said 65%. That is correct.
+I said-
+
+[03:19:08] Caller 20:  
+Illegal aliens. 65%.
+
+[03:19:09] Art Bell:  
+That is correct.
 
 [03:19:10] Caller 20:  
 I it's hard for me to believe that, but I think you know I could be wrong, you know. But

@@ -659,7 +659,7 @@ And based on that, we as an average, if we look at the past, let's say since we'
 Yes, sir.
 
 [00:58:23] Gordon-Michael Scallion:  
-We find that out of every hundred, between anywhere between seventy-nine and eighty-seven out of hundred occur.
+We find that out of every hundred, between anywhere between seventy-nine and eighty-seven out of a hundred occur.
 
 [00:58:31] Art Bell:  
 All right, that's exactly where we're going to stop, and that will set up what you're about to hear. Good morning, Gordon-Michael Scallion is here. This is CBC.
