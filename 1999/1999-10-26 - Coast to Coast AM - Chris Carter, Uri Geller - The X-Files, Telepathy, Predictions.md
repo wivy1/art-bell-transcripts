@@ -115,7 +115,7 @@ Are You graciously invited me to go and do a Millennium episode, and it was a re
 It probably wasn't. It was probably a more of a science advisor pushing us in another direction because we are, I'd say, mostly immune to any kind of political or certainly politically correct pressure exerted on us.
 
 [00:13:18] Art Bell:  
-Well, I was getting ready to be another question, but I'll phrase it a little differently. Have you had any direct or indirect contact with anybody at NASA, JPL or ESA,
+Well, I was getting ready to be another question, but I'll phrase it a little differently. Have you had any direct or indirect contact with anybody at NASA, JPL or ESA?
 
 [00:13:31] Chris Carter:  
 You know I've been to various functions where I'll have people approach me and they'll tell me that they work in certain levels of government classified, in classified areas, and tell me, ask me where I get my information because they'll say, "You don't know how close you are." But the truth is, is that I'd say more often than not, although we're sort of voracious readers and scavengers of material, that we are really just creators of fiction and using all of the materials that come to us and creating fictions based on what are putative facts.

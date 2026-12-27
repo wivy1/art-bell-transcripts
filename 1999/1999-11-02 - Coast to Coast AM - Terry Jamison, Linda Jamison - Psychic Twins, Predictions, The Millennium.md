@@ -3153,7 +3153,7 @@ And I was wondering, did you watch Monday Night Football?
 Ah, yes, I did.
 
 [02:44:48] Caller 41 (Brian):  
-Did you happen to catch the commercial where they actually had, they had a guy walk into a supermarket, he ended up stealing a whole bunch of food. It looked like he was stealing. He walks out of the supermarket and all of a sudden a security guy touches him and says, "Sir, you forgot your receipt."
+Did you happen to catch the commercial where they actually had, they had a guy walk into a supermarket, he ended up stealing a whole bunch of food? It looked like he was stealing. He walks out of the supermarket and all of a sudden a security guy touches him and says, "Sir, you forgot your receipt."
 
 [02:45:05] Art Bell:  
 Yeah, I saw it. And the implication was that he had stolen all of this, and the security guy was about to bust him, but instead he just said, "Sir, you forgot your receipt." Now, what that commercial was saying is that it it's not going to. Soon there won't be any checkout. You just walk past the sensors. It records everything. It debits your account.

@@ -2477,7 +2477,7 @@ Yeah, they will give you that
 Because I got a snee-I got a real nasty suspicion that like most of them, it was slanted.
 
 [02:09:42] Art Bell:  
-Well, okay. How would you ask that question to elicit that response,
+Well, okay. How would you ask that question to elicit that response?
 
 [02:09:46] Caller 31 (The Hawk):  
 I don't know. I'm not, you know, I'm not into doing polls and stuff. But I've heard of several of them that were done that way, where they slant the questions, where you know you can only answer one or two ways, and they make it sound like you're answering something you're not really answering.

@@ -1569,13 +1569,13 @@ And you think that's why?
 I don't know. I have never had any major. I have never had anything. And I'm not.
 
 [01:56:52] Art Bell:  
-Oh, you got something. I mean, they didn't take your tonsils. Do you think you were implanted with something,
+Oh, you got something. I mean, they didn't take your tonsils. Do you think you were implanted with something?
 
 [01:56:56] Caller 13:  
 Art, I don't exercise.
 
 [01:56:58] Art Bell:  
-Do you think you were implanted with something,
+Do you think you were implanted with something?
 
 [01:57:01] Caller 13:  
 Art, I don't know.

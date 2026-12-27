@@ -1768,7 +1768,7 @@ There goes the final finger.
 It was like I was sucked in, like from my heart area, to the rest of my body. It was like sucked back into my body from behind my body, and I felt this that this was something that was very evil that had come against me to do something against me to get me to do something different the rest of my life. Well, from that time on,
 
 [02:29:14] Art Bell:  
-Listen, sir, can you hold through the break,
+Listen, sir, can you hold through the break?
 
 [02:29:16] Caller 4 (Todd):  
 Sure.

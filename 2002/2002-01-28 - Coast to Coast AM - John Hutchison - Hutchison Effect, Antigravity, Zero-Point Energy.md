@@ -2185,7 +2185,7 @@ Off the ground.
 Off the ground,
 
 [01:43:45] Art Bell:  
-1,500 pounds. All right. Do you think there's any possibility that generations, or even civilizations that predated ours, knew something about this in some way? You know, we don't know how the pyramids were built. We don't know how the Coral Castle down in Florida was built. We don't have a clue. Do you think it possible that some of this technology has been known to some people at other times in the world's history,
+1,500 pounds. All right. Do you think there's any possibility that generations, or even civilizations that predated ours, knew something about this in some way? You know, we don't know how the pyramids were built. We don't know how the Coral Castle down in Florida was built. We don't have a clue. Do you think it possible that some of this technology has been known to some people at other times in the world's history?
 
 [01:44:18] John Hutchison:  
 I think highly probable. Now, I do believe in other races in space because it's only logical because of the number of stars and planetary systems. What if there's some kind of intervention here, where they had equipment to help at that time period? I've been in the Great Pyramid. I've been in Egypt, and I'm thinking, how can somebody build something like this by dragging blocks along on wooden platforms to build a mountain? Literally a mountain.

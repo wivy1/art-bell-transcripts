@@ -582,7 +582,7 @@ Well, nature finds a way. In their case, intellectually, they learned how to rep
 Why I hate to say it, but all this does fit together for me. Now
 
 [01:35:52] William Louis McDonald:  
-I think art, autistics art. Can you imagine them as star pilots, especially with the behavioral characteristics that they show,
+I think art, autistics art. Can you imagine them as star pilots, especially with the behavioral characteristics that they show?
 
 [01:36:01] Art Bell:  
 I can.

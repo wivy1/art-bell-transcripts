@@ -799,7 +799,7 @@ The political will-that's and the money-that's an entirely different question.
 Yes, it is.
 
 [00:56:58] Art Bell:  
-Are you saddened as I am by the great pullback that we've made since the Apollo days,
+Are you saddened as I am by the great pullback that we've made since the Apollo days?
 
 [00:57:05] Alan Hale:  
 I would certainly have to say that I am. Of course, I was-I'm giving away a secret here-but I was 11 years old when Armstrong and Apollo, or Armstrong and Apollo, Armstrong and Aldrin. It's early in the morning here. Walked on the moon, and of course I was raised during-I was in elementary school during the '60s, and of course this was after Sputnik, and which kind of scared the pants off for the Americans.

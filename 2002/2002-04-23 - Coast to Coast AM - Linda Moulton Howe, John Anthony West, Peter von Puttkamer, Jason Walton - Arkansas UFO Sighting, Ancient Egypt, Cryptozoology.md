@@ -595,7 +595,7 @@ Sure, sure. Yeah, well, I've mentioned this to him for over the last few years, 
 And then, of course, I've got to find the money. That's what my Ancient Wisdom Foundation is for to put the money together to get these guys over here. It's not as though we're building a particle accelerator or you know building a missile defense shield. It's relatively financially small pickings, but still, I've got to put it together and then get us over there and get the get these you know get these scientists to report on it, and then we proceed from there.
 
 [00:45:39] Linda Moulton Howe:  
-And John, you made a very interesting point when we were talking earlier about that you are now in the challenge of where people were in dinosaur studies years ago. Could you elaborate on that,
+And John, you made a very interesting point when we were talking earlier about that you are now in the challenge of where people were in dinosaur studies years ago. Could you elaborate on that?
 
 [00:45:53] John Anthony West:  
 Sure, Linda. Yeah, a little bit. For hundreds of years, people were finding dinosaur bones and they were arguing over it. What is this? Is it a hoax? Is it a gift from God? Are they giants? And the idea that they were extinct animals was around for a long time, but nobody would accept it. And suddenly, I think the date is precisely 1838. I forget the name of the geologist. It might have been Cuvier, but somebody said the right thing at the right time, and all of a sudden everybody said, "Oh yes, this is what we've known all along. It's an extinct animal." And suddenly, once the penny dropped in the slot, within a couple of decades, the museums of the world were filled with dinosaurs because everybody was looking for them.

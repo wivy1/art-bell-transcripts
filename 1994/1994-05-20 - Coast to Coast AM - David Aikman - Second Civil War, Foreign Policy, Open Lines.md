@@ -162,7 +162,7 @@ At the same time, I wrote my book before the Los Angeles riots, and in it, I pre
 And I don't think it's inconceivable that you could have Los Angeles-type riots on a vastly increased scale. I don't think it would necessarily be a race war, although it might seem that way to start with. I don't think it would develop into that. Fortunately,
 
 [00:13:24] Art Bell:  
-By the way, David, have you heard some of the recent comments of Louis Farrakhan. Did you happen to catch the interview with him on ABC a couple of weeks ago?
+By the way, David, have you heard some of the recent comments of Louis Farrakhan? Did you happen to catch the interview with him on ABC a couple of weeks ago?
 
 [00:13:34] David Aikman:  
 I'm sorry, I missed those particular words. What did he say then?
@@ -840,7 +840,7 @@ And we're not going to do anything. It's it feels and seems racist.
 Well, the appalling thing is that this shows some of the most serious weaknesses of the United Nations. That it's composed of, you know, as I mentioned earlier, nearly 200 countries, the vast majority of which were not democratically elected, and which are very sensitive about the kind of powers their leaders have, and they don't want anything resembling the application of democratic principles and normal principles of justice to be applied to their situation.
 
 [01:02:58] Art Bell:  
-Do you think we will involve ourselves with Rwanda. We're going to keep it at arm's length.
+Do you think we will involve ourselves with Rwanda? We're going to keep it at arm's length.
 
 [01:03:03] David Aikman:  
 I don't think the United States would be involved, and I think it probably should not be because partly because of the inflammatory dangers of an American force being deployed in the very heart of Africa, which is almost an unwinnable situation militarily and politically, and partly because I don't think the United Nations can decide what it wants to do in the situation.
