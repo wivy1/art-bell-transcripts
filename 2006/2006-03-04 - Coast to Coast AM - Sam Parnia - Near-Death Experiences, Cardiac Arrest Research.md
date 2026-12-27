@@ -308,10 +308,16 @@ Toronto, Canada.
 Yes, multicultural city.
 
 [00:29:07] Art Bell:  
-I see. Well, hmm. You're a, you're a human being, and you're an extraterrestrial living among us now.
+I see. Well, hmm. You're a, you're a human being, and you're an extraterrestrial-
+
+[00:29:15] Caller 5 (Commander Ashtar):  
+Yes.
+
+[00:29:15] Art Bell:  
+Living among us now.
 
 [00:29:16] Caller 5 (Commander Ashtar):  
-Yes,
+Yes.
 
 [00:29:17] Art Bell:  
 You have a pronounced Canadian accent.
@@ -338,13 +344,31 @@ A. Well, so you know, having you is indeed a valuable thing as well. So having y
 My pleasure.
 
 [00:29:45] Art Bell:  
-Oh, and honor. Well, then tell me what what it is you're doing here. What is your mission? Why are you here? And how are we doing?
+Oh.
+
+[00:29:46] Caller 5 (Commander Ashtar):  
+And honor.
+
+[00:29:46] Art Bell:  
+Well, then tell me-
+
+[00:29:47] Caller 5 (Commander Ashtar):  
+Yes.
+
+[00:29:47] Art Bell:  
+What what it is you're doing here. What is your mission? Why are you here? And how are we doing?
 
 [00:29:54] Caller 5 (Commander Ashtar):  
 Thank you for asking.
 
 [00:29:55] Caller 5 (Commander Ashtar):  
-My name is actually Commander Ashtar. A-S-H-T-A-R. I am the commander of the civilization that has been misidentified as the Nephilim for the past 6.4 million years by the members of the human race. My civilization is actually called the Neverines. We are the Neverines.
+My name is actually Commander Ashtar. A-S-H-T-A-R. I am the commander of the civilization that has been misidentified as the Nephilim for the past 6.4 million years by the members of the human race.
+
+[00:30:16] Art Bell:  
+Mmm.
+
+[00:30:16] Caller 5 (Commander Ashtar):  
+My civilization is actually called the Neverines. We are the Neverines.
 
 [00:30:22] Art Bell:  
 Huh?
@@ -449,19 +473,25 @@ We stopped right in the middle of the highway there and got out of the truck, an
 How far?
 
 [00:36:22] Caller 6 (Eric):  
-I'd say what it appeared to be was maybe about 200 to 300 feet above us, and it was really bright.
+I'd say what it appeared to be was maybe about 200 to 300 feet above us.
+
+[00:36:28] Art Bell:  
+Okay.
+
+[00:36:28] Caller 6 (Eric):  
+And it was really bright.
 
 [00:36:29] Art Bell:  
-And
+And?
 
 [00:36:31] Caller 6 (Eric):  
 It was just like hovering there, and we couldn't really see what it was coming from or anything. And then it just was gone.
 
 [00:36:40] Art Bell:  
-And that was it, like that?
+And that was it?
 
 [00:36:41] Caller 6 (Eric):  
-And this is a really tight valley going up.
+Just like that. And this is a really tight valley going up.
 
 [00:36:44] Art Bell:  
 You had no experience, like missing time or anything of that sort, right?
@@ -1676,16 +1706,28 @@ And so, what we have to understand is that as human beings, we're very limited i
 Wow. East of the Rockies, you're on the air with Dr. Parnia. Good morning.
 
 [02:23:55] Caller 12:  
-Good morning, Art and Dr. Parnia. In response to the initial fast blast that indicated some questions about where consciousness is coming from, I wanted to cite the work of John Lorber from Sheffield University that did research on hydrocephalics and found that certain had very high IQs but virtually no brain, just about a millimeter or so of neural tissue lining the inside of the skull. So this flies in the face of the late great Wilder Penfield and his centrencephalic coordination of consciousness, or John C. Eccles and the parietal lobe, and etc. And it really disturbs a number out there that research brain activity when you find that there's virtually no gray matter or lobes or fissures to speak of, and you're talking about people having higher than normal IQs, and lastly, I wanted to respond to the diagnostic procedures for measuring this kind of very delicate activity. Well, far beyond MRI, as nuclear magnetic resonance is superconducting quantum interference technology or SQUIDs, these measure bioelectromagnetic phenomena down to the ionic structure. And coupled with the work of people like William A. Tiller, one of my favorite guests on your show, Art, his work on the power within the vacuum of an atom and the redundancy built throughout the universe makes superluminal communication possible, action at a distance, and it ties in well with the work of Jack Sarfatti and Henry Stapp and Karl Pribram that's looked at the holographic universe. So I thought these might be some interesting directions to pursue. Karl Pribram, Jack Sarfatti, yes, Tony Maytiller would be a good person to have on at some point.
+Good morning, Art and Dr. Parnia. In response to the initial fast blast that indicated some questions about where consciousness is coming from, I wanted to cite the work of John Lorber from Sheffield University that did research on hydrocephalics and found that certain had very high IQs but virtually no brain, just about a millimeter or so of neural tissue lining the inside of the skull. So this flies in the face of the late great Wilder Penfield and his centrencephalic coordination of consciousness, or John C. Eccles and the parietal lobe, and etc. And it really disturbs a number out there that research brain activity when you find that there's virtually no gray matter or lobes or fissures to speak of, and you're talking about people having higher than normal IQs, and lastly, I wanted to respond to the diagnostic procedures for measuring this kind of very delicate activity. Well, far beyond MRI, as nuclear magnetic resonance is superconducting quantum interference technology or SQUIDs, these measure bioelectromagnetic phenomena down to the ionic structure. And coupled with the work of people like William A. Tiller, one of my favorite guests on your show, Art, his work on the power within the vacuum of an atom-
+
+[02:25:15] Art Bell:  
+Yes.
+
+[02:25:15] Caller 12:  
+And the redundancy built throughout the universe makes superluminal communication possible, action at a distance, and it ties in well with the work of Jack Sarfatti and Henry Stapp and Karl Pribram that's looked at the holographic universe. So I thought these might be some interesting directions to pursue. Karl Pribram, Jack Sarfatti.
+
+[02:25:35] Art Bell:  
+Yes.
+
+[02:25:35] Caller 12:  
+William A. Tiller would be a good person to have on at some point.
 
 [02:25:38] Art Bell:  
-All right, discuss
+All right.
 
 [02:25:39] Caller 12:  
-The non-locality of the universe and how things can in fact be transmitted in a very physical way.
+Discuss the non-locality of the universe and how things can in fact be transmitted in a very physical way.
 
 [02:25:45] Art Bell:  
-All right, excellent, all excellent suggestions, and obviously, Doctor, your work could take many, many different directions, but with so few people doing the research, I just, you know, it. I can see how you've got to stay right on course for now. Anyway, someday maybe the world will wake up west of the Rockies. You're on the air with Doctor Parnia. Hello, hello,
+All right, excellent, all excellent suggestions, and obviously, Doctor, your work could take many, many different directions, but with so few people doing the research, I just, you know, it. I can see how you've got to stay right on course for now, anyway. Someday maybe the world will wake up. West of the Rockies, you're on the air with Doctor Parnia. Hello? Hello?
 
 [02:26:12] Caller 13 (Susan):  
 Hi. This is Susan.

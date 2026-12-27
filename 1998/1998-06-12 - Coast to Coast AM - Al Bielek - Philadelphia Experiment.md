@@ -1124,7 +1124,13 @@ No, no, I'm talking about when he came into the-
 I can barely hear you.
 
 [01:24:58] Caller 4:  
-When you popped into 1983 from the Eldridge, then the you as a young man came into 1983 where you as the older man was ostensibly still alive. So essentially, you were in two places at one time.
+When you popped into 1983 from the Eldridge-
+
+[01:25:03] Al Bielek:  
+Yeah.
+
+[01:25:04] Caller 4:  
+Then the you as a young man came into 1983 where you as the older man was ostensibly still alive. So essentially, you were in two places at one time.
 
 [01:25:18] Al Bielek:  
 Yeah, that's I theoretically that was possible. They knew that that was a problem, a potential problem. Three days before the arrival on 12 August '83, I was told take a hike, get off the base.
