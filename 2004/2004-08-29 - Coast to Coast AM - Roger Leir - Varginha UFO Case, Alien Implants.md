@@ -671,22 +671,22 @@ That would imply the body was accepting it for whatever reason.
 Yes, and of course now after I've done you know a number of these things, and actually we've gone on since you got that statistical data, we've done 12 cases now and removed 13 objects and submitted them all for very stringent analysis.
 
 [00:58:25] Art Bell:  
-How many of the objects? Thirteen, you say?
+How many of the objects? 13, you say?
 
 [00:58:28] Roger Leir:  
-Well, we've got thirteen objects out of twelve surgeries.
+Well, we've got 13 objects out of 12 surgeries.
 
 [00:58:31] Art Bell:  
-Do all thirteen of them exhibit that same kind of growth?
+Do all 13 of them exhibit that same kind of growth?
 
 [00:58:35] Roger Leir:  
 One did not because it was a very expensive piece of bottle glass.
 
 [00:58:42] Art Bell:  
-Oh, fine. So twelve out of thirteen.
+Oh, fine. So 12 out of 13.
 
 [00:58:45] Roger Leir:  
-Twelve out of thirteen had scientific interest. Three of these twelve were different. They were little grayish white balls about the size of a BB, and but they did also in the surrounding tissue there was no inflammatory response. And then one of these objects we removed was all biological and like the one in Whitley's ear would move underneath the skin when you touched it.
+12 out of 13 had scientific interest. 3 of these 12 were different. They were little grayish white balls about the size of a BB, and but they did also in the surrounding tissue there was no inflammatory response. And then one of these objects we removed was all biological and like the one in Whitley's ear would move underneath the skin when you touched it.
 
 [00:59:14] Art Bell:  
 That one, that whole story, still scares. You know, it just stands the hair up in the back of my neck. Honest to God, it does. I mean, when Whitley said the scalpel touched the object and the doctor said the object moved away from him, that freaks. That honestly freaks me out. Do you have any idea how one of these objects might have the power or ability to move?

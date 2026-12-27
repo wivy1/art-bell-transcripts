@@ -746,10 +746,10 @@ Well, there have been a total of 199 events of the types that you've mentioned. 
 Okay.
 
 [00:47:40] Dean Radin:  
-So of the 186 formal events, the overall odds against chance, as of now, basically, is 50,000 to one in favor of order appearing when there shouldn't be any.
+So of the 186 formal events, the overall odds against chance, as of now, basically, is 50,000 to 1 in favor of order appearing when there shouldn't be any.
 
 [00:47:55] Art Bell:  
-Oh my God! So now you've got some numbers for us. The possibility of these 186 being reflected as however they have been in the project would be about one in 50,000.
+Oh my God! So now you've got some numbers for us. The possibility of these 186 being reflected as however they have been in the project would be about 1 in 50,000.
 
 [00:48:09] Dean Radin:  
 That's right.

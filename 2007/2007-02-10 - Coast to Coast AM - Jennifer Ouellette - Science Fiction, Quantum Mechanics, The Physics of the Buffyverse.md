@@ -475,7 +475,7 @@ No, you're absolutely right, and maybe the next war that we fight, we'll never f
 Jennifer Ouellette is a recovering English major who stumbled into science by writing-that is, quite by accident-as a struggling freelance writer in New York City. She is the author of Black Bodies and Quantum Cats: Tales from the Annals of Physics and The Physics of the Buffyverse. She is associate editor of APS News, the monthly publication of the American Physical Society, writes for the American Institute of Physics TV project, Discoveries and Breakthroughs in Science, as well as its Inside Science news service. Jennifer is equally adept at writing about science in the popular press, most notably for Discover, Salon, and New Scientist. Wow, she has written about such varied topics as the acoustics of Mayan pyramids and New York City's subways, fractal patterns in the paintings of Jackson Pollock, the science behind architectural arches, and the precarious pitfalls of pseudoscience. Huh, a strong advocate of public outreach and education in the sciences and critical thinking in general. Jennifer presides over the popular science blog Cocktail Party Physics. Coming up in a moment, Jennifer Ouellette.
 
 [00:41:24] Art Bell:  
-You know, I would say in the sciences, probably by a ratio of about nine out of ten, it's men, not women. Jennifer, welcome to the program.
+You know, I would say in the sciences, probably by a ratio of about 9 out of 10, it's men, not women. Jennifer, welcome to the program.
 
 [00:41:34] Jennifer Ouellette:  
 Oh, thanks for having me.

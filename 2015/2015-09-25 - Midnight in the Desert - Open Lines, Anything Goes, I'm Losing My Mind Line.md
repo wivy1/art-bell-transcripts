@@ -80,7 +80,7 @@ You're sounding fine, and I don't rule out the fact that people calling on Skype
 Oh, I lost my mind years ago. That's all right. That's good. I was interested in last night's show. Doctor Jacobs, is it just me or is he getting more and more cynical?
 
 [00:11:49] Art Bell:  
-Well, I think he is getting more cynical, but I can't blame him in view of the topic that he was talking about. I mean, he's saying there is an invasion of Earth going on right now, and he. You know what? I after the show, I went home last night, and my wife reminded me that about what is it now? One, I think, in fifty-eight males are now coming up with autism. Yes, one in fifty-eight, which is so totally through the roof that I don't know why it didn't occur to me last night. I wish he had. I said you should have texted me, but could it be that we're slowly being taken over and affected?
+Well, I think he is getting more cynical, but I can't blame him in view of the topic that he was talking about. I mean, he's saying there is an invasion of Earth going on right now, and he. You know what? I after the show, I went home last night, and my wife reminded me that about what is it now? 1, I think, in 58 males are now coming up with autism. Yes, 1 in 58, which is so totally through the roof that I don't know why it didn't occur to me last night. I wish he had. I said you should have texted me, but could it be that we're slowly being taken over and affected?
 
 [00:12:44] Caller 2 (Matthew):  
 I don't know. Did you? I seen. I can't remember where it was, but a scientist, an astronomer, somebody looked at. You're of course familiar with Betty and Barney Hill.
@@ -1899,7 +1899,7 @@ You know the Shocking Blue.
 Something about that song. I don't know what it is, but I love it.
 
 [01:36:53] Caller 23 (Amy):  
-And that's what came on as the very next song, which is you know maybe a one in five thousand, one in ten thousand chance.
+And that's what came on as the very next song, which is you know maybe a 1 in 5,000, 1 in 10,000 chance.
 
 [01:37:01] Art Bell:  
 I would say maybe you were reading my mind, little Miss Hybrid.

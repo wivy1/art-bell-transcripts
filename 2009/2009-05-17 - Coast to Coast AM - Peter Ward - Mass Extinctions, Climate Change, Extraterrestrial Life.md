@@ -1108,7 +1108,7 @@ Good to hear you again, Art. Been listening since '87.
 Yeah, been around a long time.
 
 [02:24:06] Caller 15 (Steve):  
-Yeah, I used to pick you up out of Las Vegas. Anyway, my questions are two. One, if every male was required to get a vasectomy after their first child, wouldn't that cut the population in two generations down to less than a billion? And second, did you catch the NOAA report here recently that clearly states that nine out of ten of their weather stations no longer meet their own criteria as being a weather station because of encroachment of artificial heat sources such as asphalt? Seven out of ten of them have a two-degree temperature variant, and five out of ten of them have a five-degree temperature variant, meaning they're worthless in determining whether or not there's global warming.
+Yeah, I used to pick you up out of Las Vegas. Anyway, my questions are two. One, if every male was required to get a vasectomy after their first child, wouldn't that cut the population in two generations down to less than a billion? And second, did you catch the NOAA report here recently that clearly states that 9 out of 10 of their weather stations no longer meet their own criteria as being a weather station because of encroachment of artificial heat sources such as asphalt? 7 out of 10 of them have a two-degree temperature variant, and 5 out of 10 of them have a five-degree temperature variant, meaning they're worthless in determining whether or not there's global warming.
 
 [02:24:45] Art Bell:  
 All right, stay there.
@@ -1138,7 +1138,7 @@ Well, this is true, but the point is, is NOAA has regulations saying that there 
 Right. And a lot of that's getting more difficult to achieve all the time.
 
 [02:25:39] Caller 15 (Steve):  
-And nine out of ten of these weather stations have been encroached upon by airports, asphalt roadways, and other buildings going up near them, and they don't have NOAA's own regulations for being a weather station anymore.
+And 9 out of 10 of these weather stations have been encroached upon by airports, asphalt roadways, and other buildings going up near them, and they don't have NOAA's own regulations for being a weather station anymore.
 
 [02:25:50] Art Bell:  
 All right. Well, let's go back to your first point about males. Say that again, please.

@@ -299,7 +299,7 @@ I wonder how something or somebody like that survives very long, or maybe they d
 Well, when I talked about this to other locals, I heard a lot of similar stories in subsequent years from people who talked about old mountain men who have lost their minds, living deep in the mountains and revert to an animal like state. And so I began to think, okay, I'm onto something here. What if there really are like feral humans living in these deep remaining pockets of wilderness still in America?
 
 [00:30:47] Art Bell:  
-Boy, I sure would like to interview somebody like that, or in some way, I'd love it. I mean, what happened to them, and what happens to them? A psychiatrist, you know, you'd want somebody like that sit down and be analyzed. And I do understand that it can happen because God knows people are snapping in a million different ways, and there is a lot more dementia out there. We're in a period where one in fifty some odd male children are not well. I guess you've heard about that, right?
+Boy, I sure would like to interview somebody like that, or in some way, I'd love it. I mean, what happened to them, and what happens to them? A psychiatrist, you know, you'd want somebody like that sit down and be analyzed. And I do understand that it can happen because God knows people are snapping in a million different ways, and there is a lot more dementia out there. We're in a period where 1 in 50 some odd male children are not well. I guess you've heard about that, right?
 
 [00:31:24] Jeffrey Scott Holland:  
 What's that?
@@ -311,7 +311,7 @@ We have a disease in this land, which seems to be affecting male children, and I
 Surely not. One would think, and that's if we even think, okay, this is just somebody who ate a bad mushroom. Somebody's out in the woods on drugs. Eventually, the drugs wear off, and you're yourself again. So, I have I'm at a loss to explain.
 
 [00:32:31] Art Bell:  
-All right. Well, I hate to come back to this, but I guess I'm gonna. It's autism I was talking about, and it's one in fifty some odd male children now in America. Now, I don't know how a lot of parents handle autistic children. Some, of course, try to pull them out of it. Some of them get treatment, but you know what, Jeffrey? It could be that some of them get just turned out.
+All right. Well, I hate to come back to this, but I guess I'm gonna. It's autism I was talking about, and it's 1 in 50 some odd male children now in America. Now, I don't know how a lot of parents handle autistic children. Some, of course, try to pull them out of it. Some of them get treatment, but you know what, Jeffrey? It could be that some of them get just turned out.
 
 [00:33:01] Jeffrey Scott Holland:  
 I'll consider that possibility. Absolutely,
