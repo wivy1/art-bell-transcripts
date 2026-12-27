@@ -1391,13 +1391,16 @@ All right, let's do that, and then we'll get to the audience. We'll be right bac
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art
 
 [02:25:36] Art Bell:  
-Indicting NASA. Wow. We'll get back to Richard in a moment. Hopefully, your calls shortly. Well, all right. Back now to Richard C. Hoagland in New Mexico, and by the way, I can hear in my headphones. I get this little tiny buzz when it rains. It's the rain has begun here in the desert, which already is turning lush and green as it ought not be. Richard, the rain in Spain
+Indicting NASA. Wow. We'll get back to Richard in a moment. Hopefully, your calls shortly.
+
+[02:25:46] Art Bell:  
+Well, all right. Back now to Richard C. Hoagland in New Mexico, and by the way, I can hear in my headphones. I get this little tiny buzz when it rains. It's the rain has begun here in the desert, which already is turning lush and green as it ought not be. Richard-
 
 [02:26:06] Richard C. Hoagland:  
-Falls mainly on the satellite antenna.
+The rain in Spain falls mainly on the satellite antenna.
 
 [02:26:09] Art Bell:  
-Yeah, that's it. All right. Got him sick of rain, Richard. I'm really sick of it.
+Yeah, that's it. All right. God, I'm sick of rain, Richard. I'm really sick of it.
 
 [02:26:14] Richard C. Hoagland:  
 We had snow. Actually. Well, we're in the higher desert, so what do you expect?

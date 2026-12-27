@@ -400,6 +400,9 @@ It got closed down, and India's even cheaper than Canada.
 [00:53:20] Douglas Mulhall:  
 Yeah, yeah, and also it's further away and it's harder to control.
 
+[00:53:23] Art Bell:  
+That's right, so God bless them.
+
 [00:53:23] Douglas Mulhall:  
 So there are a number of court cases going on right now, but-
 
@@ -410,7 +413,13 @@ I bet. I bet. Who cares?
 Who cares? That's right.
 
 [00:53:30] Art Bell:  
-Who cares? Right. Have your fight in court and good luck. In the meantime, cheap drugs. Okay, so anyway, I want to move now to sort of other areas of nanotech. Something I asked you about years ago. I know somebody as hopeful and as I don't know what the right word is. You have a view of humanity that I don't quite share, but I do admire. Would say about Gray goo. Just drop that on you. Gray goo. Yes, gray goo is what?
+Who cares? Right. Have your fight in court and good luck. In the meantime, cheap drugs. Okay, so-
+
+[00:53:38] Douglas Mulhall:  
+Yeah.
+
+[00:53:38] Art Bell:  
+Anyway, I want to move now to sort of other areas of nanotech. Something I asked you about years ago. I know somebody as hopeful and as I don't know what the right word is. You have a view of humanity that I don't quite share, but I do admire. Would say about Gray goo. Just drop that on you. Gray goo. Yes, gray goo is what?
 
 [00:54:10] Douglas Mulhall:  
 Well, gray goo supposedly is the result of what happens when we reach the singularity and everything gets totally out of control, and nanobots turn everything into gray goo. So that's where the term gray goo comes from.
