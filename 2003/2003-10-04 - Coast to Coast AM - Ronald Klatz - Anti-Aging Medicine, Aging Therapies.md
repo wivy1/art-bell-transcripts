@@ -629,28 +629,97 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 In the nighttime, we're talking about what we all do: getting old. It was pretty well described by Dr. Klatz, but there are things on the horizon that really will shock you, and that's what we're going to be talking about tonight: anti-aging medicine is the real thing, and what they're close to is really fascinating, and the implications of it, of course, are amazing. So stay right there, and we'll do more of it. Well, let me try once more because I'm always going to be pushing you to places you don't want to go, doctor. But I mean, if there really was this magic elixir ready for the first human test, and there's nobody else around, would you, assuming that you had some confidence in it, risk it? And you know, if say it add another 50 or 100 years, would you?
 
 [01:06:45] Ronald Klatz:  
-Well, okay. If if there was, if it was, if it wasn't a question of safety, uh huh, it was only question of efficacy. There's always a little bit of a question. Okay, but if it was a very minor question of safety, okay, but see, that's that's the good thing about anti-aging medicine is that our docs and our our you know we're really very concerned about safety. And if the safety is there, then we don't care about the efficacy. We'll try anything because if it doesn't work, we're nowhere. We haven't lost anything.
+Well, okay. If there was, if it was, if it wasn't a question of safety-
+
+[01:06:50] Art Bell:  
+Uh-huh.
+
+[01:06:51] Ronald Klatz:  
+And it was only question of efficacy-
+
+[01:06:51] Art Bell:  
+Well, now wait a minute. There's always a little bit of a question.
+
+[01:06:54] Ronald Klatz:  
+Okay, but if it was a very minor question of safety-
+
+[01:06:57] Art Bell:  
+Okay.
+
+[01:06:57] Ronald Klatz:  
+But see, that's that's the good thing about anti-aging medicine is that our docs and our our you know we're really very concerned about safety. And if the safety is there, then we don't care about the efficacy. We'll try anything-
+
+[01:07:10] Art Bell:  
+Really?
+
+[01:07:10] Ronald Klatz:  
+Because if it doesn't work, we're nowhere. We haven't lost anything.
 
 [01:07:13] Art Bell:  
-Really,
+Really?
 
 [01:07:13] Ronald Klatz:  
-If it does work, great. Let me give you an example because I know what you're looking for. You want me to name names and give dates, and I'm going to give you one that I I rarely do this. Art, you know, I'm very conservative about this, but I'm going to tell you about a drug that has very good potential.
+If it does work, great. Let me give you an example because I know what you're looking for. You want me to name names and give dates, and-
+
+[01:07:20] Art Bell:  
+Well-
+
+[01:07:20] Ronald Klatz:  
+I'm going to give you one that I- I rarely do this, Art, you know-
+
+[01:07:23] Art Bell:  
+All right.
+
+[01:07:23] Ronald Klatz:  
+I'm very conservative about this, but I'm going to tell you about a drug that has very good potential.
 
 [01:07:29] Art Bell:  
 Oh,
 
 [01:07:29] Ronald Klatz:  
-That's kind of exciting. That we're looking at real seriously right now. There's a doctor Moskowitz who is with the used to be with the Veterans Administration, a researcher, a very fine researcher. Yeah. And he started this small company called Genomedics, and he has a website genomedics, G-E-N-O-M-E-D-I-C-S dot com. Right. And what he came up with, which was kind of interesting, is he discovered that angiotensin converting enzyme was associated with all kinds of aging-related diseases, including many forms of cancer, heart disease, also involved with vulnerability to viral infections such as West Nile virus, poliomyelitis, Saint Louis equine encephalitis, and even HIV. And what he has done is he has pulled hundreds and hundreds of research papers on this angiotensin-converting enzyme, and found that there is an association between people who have high levels of this enzyme, which occurs naturally with aging, and these diseases. And then what he has done with his company is he set up these clinical trials to give people the drug which blocks ACE. Now that may sound a little like out there.
+That's kind of exciting. That we're looking at real seriously right now. There's a doctor Moskowitz-
 
-[01:09:06] Art Bell:  
-Oh my God!
+[01:07:38] Art Bell:  
+Moskowitz.
+
+[01:07:38] Ronald Klatz:  
+Who is with the- used to be with the Veterans Administration, a researcher, a very fine researcher.
+
+[01:07:45] Art Bell:  
+Yeah.
+
+[01:07:45] Ronald Klatz:  
+And he started this small company called Genomedics, and he has a website genomedics, G-E-N-O-M-E-D-I-C-S dot com.
+
+[01:07:57] Art Bell:  
+Right.
+
+[01:07:57] Ronald Klatz:  
+And what he came up with, which was kind of interesting, is he discovered that angiotensin converting enzyme was associated with all kinds of aging-related diseases, including many forms of cancer, heart disease, also involved with vulnerability to viral infections such as West Nile virus, poliomyelitis, Saint Louis equine encephalitis, and even HIV. And what he has done is he has pulled hundreds and hundreds of research papers on this angiotensin-converting enzyme, and found that there is an association between people who have high levels of this enzyme, which occurs naturally with aging, and these diseases. And then what he has done with his company is he set up these clinical trials to give people the drug which blocks ACE.
+
+[01:09:03] Art Bell:  
+Huh.
+
+[01:09:04] Ronald Klatz:  
+Now that may sound a little like out there. Oh my God, you know, new drug to block-
 
 [01:09:07] Art Bell:  
-How many people have been?
+It's pretty far out there, yeah. How many people have been-
 
 [01:09:10] Ronald Klatz:  
-Let me finish a second on you. Yeah, the drug that he's using to block ACE has been in clinical practice for the last 25 years. It's been commonly used as an antihypertensive medication, and so it's out there. It's been tried. We know it's safe, and now he's applying this drug that is commonly used to a new purpose for a new purpose. And that's what most of the anti-aging drugs are all about, including human growth hormone, including DHEA. I'm giving you some examples of commonly used anti-aging drugs: melatonin, pregnenolone, progesterone. All these different drugs that are being used in anti-aging medicine have basically been out there for quite some time. This is kind of interesting because this is a new one, but again, it's been out there for a long time. But if he's right, what he has found is a death hormone or a death drug that our bodies produce that lead to this inevitable spiral of aging.
+Well-
+
+[01:09:11] Art Bell:  
+Do you know?
+
+[01:09:11] Ronald Klatz:  
+Let me finish a second, Art.
+
+[01:09:12] Art Bell:  
+Yeah.
+
+[01:09:12] Ronald Klatz:  
+The drug that he's using to block ACE has been in clinical practice for the last 25 years. It's been commonly used as an antihypertensive medication, and so it's out there. It's been tried. We know it's safe, and now he's applying this drug that is commonly used to a new purpose for a new purpose. And that's what most of the anti-aging drugs are all about, including human growth hormone, including DHEA. I'm giving you some examples of commonly used anti-aging drugs: melatonin, pregnenolone, progesterone. All these different drugs that are being used in anti-aging medicine have basically been out there for quite some time. This is kind of interesting because this is a new one, but again, it's been out there for a long time. But if he's right, what he has found is a death hormone or a death drug that our bodies produce that lead to this inevitable spiral of aging.
 
 [01:10:07] Art Bell:  
 And so then, what he has produced is an anti-death drug.
@@ -1981,10 +2050,10 @@ Only 8 to 12% of the people, but mostly consistently 10% of the people want to d
 Which is?
 
 [02:28:19] Caller 9:  
-I asked myself the question, and I asked two 72-year-olds and three 68-year-olds, and they said yes, the same motive as mine. Three 14-year-olds said to me, "No way."
+I asked myself the question, and I asked two 72-year-olds and three 68-year-olds, and they said yes, the same motive as mine. Three 14-year-olds said to me, "No way, no way."
 
 [02:28:28] Art Bell:  
-What's the wait a minute? What's the motive? Why
+What's the mo- Wait a minute. What's the motive? Why-
 
 [02:28:31] Caller 9:  
 Motive is we want to find out what happens next.
@@ -1992,17 +2061,32 @@ Motive is we want to find out what happens next.
 [02:28:33] Caller 9:  
 Absolutely.
 
+[02:28:35] Ronald Klatz:  
+Okay.
+
+[02:28:36] Art Bell:  
+What happens next.
+
 [02:28:36] Caller 9:  
-And people between the ages of 45 and 59, only a few, a handful of those said yes. 45 to 59, almost totally said no. One atheist said to me, "If I had the courage, I'd commit suicide." I said, "Why? It's much too tough."
+And people between the ages of 45 and 59, only a few, a handful of those said yes. 45 to 59, almost totally said no. One atheist said to me, "If I had the courage, I'd commit suicide." I said, "Why?" He says, "It's much too tough."
 
 [02:28:55] Ronald Klatz:  
-You know something? You know who wants the?
+You know something?
+
+[02:28:55] Caller 9:  
+Well, I find that reprehensible.
+
+[02:28:56] Ronald Klatz:  
+You know who wants to-
+
+[02:28:56] Caller 9:  
+My life gets more interesting by the day.
+
+[02:28:57] Ronald Klatz:  
+You know who wants-
 
 [02:28:57] Art Bell:  
-Hold on, caller.
-
-[02:28:59] Art Bell:  
-Go ahead.
+Hold on, caller. Go ahead.
 
 [02:29:01] Ronald Klatz:  
 You know who wants to live to be 150?
@@ -2010,8 +2094,11 @@ You know who wants to live to be 150?
 [02:29:04] Caller 9:  
 Me.
 
-[02:29:04] Art Bell:  
+[02:29:04] Ronald Klatz:  
 Well, me too.
+
+[02:29:05] Art Bell:  
+Yeah, aside from you, caller.
 
 [02:29:05] Ronald Klatz:  
 You know who definitely wants to live to be 150?
@@ -2035,19 +2122,22 @@ Yeah,
 We wouldn't be having people grasping for life as they are at every stage of life. Let's face it, you know people want to live, and they want to live under almost any circumstances, and with anti-aging medicine, the circumstances aren't so bad.
 
 [02:29:43] Art Bell:  
-Yes, but are you talking about putting an end to aging?
+Yes, but don't you think-
+
+[02:29:43] Ronald Klatz:  
+Because we're talking about putting an end to aging.
 
 [02:29:45] Art Bell:  
 But do you think they're answering that way because of the inevitability, from their point of view, of the death?
 
 [02:29:51] Ronald Klatz:  
-Yes, I think they are.
+Yes, I think they are. And I think if they knew-
 
 [02:29:52] Art Bell:  
 A rationalization.
 
 [02:29:54] Ronald Klatz:  
-As we did that, this that this scenario of old age will change, just as in the 1900s, the idea of half the people out there or being subjected or dying from the number one cause of death in the 1900s was diarrheal diseases.
+As we did, that this scenario of old age will change, just as in the 1900s, the idea of half the people out there or being subjected or dying from the number one cause of death in the 1900s was diarrheal diseases.
 
 [02:30:10] Art Bell:  
 Gotcha. Hold on, Doctor. Doctor Ronald Klatz is my guest, and we're talking about anti-aging. Want to live forever out there? Huh? Maybe it's coming.
