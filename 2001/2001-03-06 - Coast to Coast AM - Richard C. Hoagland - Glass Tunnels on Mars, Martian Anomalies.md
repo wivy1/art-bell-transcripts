@@ -355,7 +355,13 @@ He was just free associating in kind of frustration.
 Yes.
 
 [00:23:44] Richard C. Hoagland:  
-That his life had come down to this, and it was you know in other words they didn't even give him a fictitious name. It was Senator John Glenn, first American to orbit the Earth. Yep. So to me, I looked at this and I said it had disclosure, official disclosure, all over it. Now, what do you do? Remember back when Nixon was president,
+That his life had come down to this, and it was you know in other words they didn't even give him a fictitious name. It was Senator John Glenn, first American to orbit the Earth.
+
+[00:23:56] Art Bell:  
+Yep.
+
+[00:23:57] Richard C. Hoagland:  
+So to me, I looked at this and I said it had disclosure, official disclosure, all over it. Now, what do you do? Remember back when Nixon was president,
 
 [00:24:07] Art Bell:  
 Yes,
@@ -673,13 +679,25 @@ And in the bottom of the Hudson River, as you know, there are two major man-made
 They might still be there.
 
 [00:36:48] Richard C. Hoagland:  
-The Lincoln Tunnel and the Holland Tunnel. Yep. Preserved underneath the sediment.
+The Lincoln Tunnel and the Holland Tunnel.
+
+[00:36:50] Art Bell:  
+Yep.
+
+[00:36:51] Richard C. Hoagland:  
+Preserved underneath the sediments.
 
 [00:36:52] Art Bell:  
 And they might remain through those millions of years.
 
 [00:36:55] Richard C. Hoagland:  
-As the sediments eroded, as the wind blew them away.
+As the sediments eroded, as the-
+
+[00:36:57] Art Bell:  
+I've got you.
+
+[00:36:57] Richard C. Hoagland:  
+Wind blew them away.
 
 [00:36:58] Art Bell:  
 Oh no! It's obvious, Richard.

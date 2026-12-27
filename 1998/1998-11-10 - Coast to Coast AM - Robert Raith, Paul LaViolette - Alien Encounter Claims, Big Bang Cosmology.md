@@ -1365,10 +1365,22 @@ Yeah, the cosmic dust.
 So it could happen.
 
 [02:27:15] Paul LaViolette:  
-Yeah, it would turn greatly, at least greatly, red in the sun and darken the amount of light the Earth gets. Uh huh. The unusual thing is the Earth would be getting the same energy from the sun, but it would be in the infrared. So instead of coming to us as light, it's coming to us as heat.
+Yeah, it would turn greatly, at least greatly redden the sun and darken the amount of light the Earth gets.
+
+[02:27:23] Caller 3 (Bob):  
+Uh huh.
+
+[02:27:23] Paul LaViolette:  
+The unusual thing is the Earth would be getting the same energy from the sun, but it would be in the infrared. So instead of coming to us as light, it's coming to us as heat.
 
 [02:27:31] Art Bell:  
-We would perceive it though as darkness. Right. Fascinating. West of the Rockies, you're on the air with Doctor LaViolette. Hi.
+We would perceive it though as darkness.
+
+[02:27:34] Paul LaViolette:  
+Right.
+
+[02:27:35] Art Bell:  
+Fascinating. West of the Rockies, you're on the air with Doctor LaViolette. Hi.
 
 [02:27:39] Caller 4 (Quinton):  
 Hi. This is Quinton in Lake Oswego, Oregon.

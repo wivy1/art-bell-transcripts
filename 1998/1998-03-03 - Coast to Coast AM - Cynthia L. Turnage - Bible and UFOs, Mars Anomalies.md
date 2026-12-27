@@ -2129,7 +2129,19 @@ I mean, they were like trying to conserve every precious drop because they would
 Yep. East of the Rockies. You're on the air with Cynthia Turnage. Hi.
 
 [01:46:24] Caller 18:  
-Yeah. Yeah, I heard what you were talking about water on the moon and all that and vegetation. Yep. Yeah, there are small traces of like water and chemicals that make up a planet or a moon. Yeah. You know, and all these elements always, you know, collide with each other. Asteroids too, you know. And it's pretty interesting what that lady has to say. She's, you know, she's a real good talker, you know.
+Yeah. Yeah, I heard what you were talking about water on the moon and all that and vegetation.
+
+[01:46:30] Art Bell:  
+Yep.
+
+[01:46:31] Caller 18:  
+Yeah, there are small traces of like water and chemicals that make up a planet or a moon.
+
+[01:46:36] Art Bell:  
+Yeah.
+
+[01:46:37] Caller 18:  
+You know, and all these elements always, you know, collide with each other. Asteroids too, you know. And it's pretty interesting what that lady has to say. She's, you know, she's a real good talker, you know.
 
 [01:46:50] Art Bell:  
 Well, she's right here and she's listening to you.

@@ -3178,7 +3178,13 @@ Ah, Dave in Milwaukee.
 Yes, sir.
 
 [02:44:27] Caller 44 (Dave):  
-I just that's pretty sad about the Virgin Mary, first of all. Yep. Did you hear about the bees, honey bees?
+I just that's pretty sad about the Virgin Mary, first of all.
+
+[02:44:31] Art Bell:  
+Yep.
+
+[02:44:32] Caller 44 (Dave):  
+Did you hear about the bees, the honey bees?
 
 [02:44:34] Art Bell:  
 Ah, 95% gone, sir.
