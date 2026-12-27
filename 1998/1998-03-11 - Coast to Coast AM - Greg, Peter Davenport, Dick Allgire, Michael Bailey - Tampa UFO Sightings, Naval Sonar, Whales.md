@@ -263,10 +263,10 @@ All right. In my yard, and as I stepped outside, I could see coming towards us. 
 Mm-hmm.
 
 [00:30:34] Art Bell:  
-All right. The typical flare. It's a flare. Same story we got down in Phoenix. Yeah.
+All right. The typical flare. It's a flare. Same story we got down in Phoenix.
 
-[00:30:39] Peter Davenport:  
-And the interesting thing is that he was being told within minutes of the flares being fired in the middle of Lake Okeechobee by U.S. Air Force aircraft. Now, I no matter who it is, whether it's a military or any other officials, that's a pretty quick decision for them to make.
+[00:30:38] Peter Davenport:  
+Yeah. And the interesting thing is that he was being told within minutes of the event that there were flares being fired in the middle of Lake Okeechobee by U.S. Air Force aircraft. Now, I no matter who it is, whether it's a military or any other officials, that's a pretty quick decision for them to make.
 
 [00:31:02] Art Bell:  
 It sure is.
@@ -812,13 +812,19 @@ Well, the top, the that's the most they've ever put out is 195.
 All right.
 
 [01:13:05] Dick Allgire:  
-Today, when they were testing, they said it was around 155. That it was 155 decibels at eight tenths of a mile. They also claim that if whales are close or if they react, they stop. So they watch. If they see a whale 100 yards away, they immediately stop the test. Let me tell you an interesting question that was asked by another reporter. As and this was not on camera, but as we were kind of reporter from another TV station said, "Do you think if we were in a war situation and the U.S. were tracking hostile subs, that we would give a damn about some whales?" And the Navy said, "Well, in a war situation, couldn't answer that one."
+Today, when they were testing, they said it was around 155. That it was 155 decibels at eight tenths of a mile. They also claim that if whales are close or if they react, they stop. So they watch. If they see a whale 100 yards away, they immediately stop the test. Let me tell you an interesting question that was asked by another reporter. As and this was not on camera, but as we were kind of packing up, a reporter from another TV station said, "Do you think if we were in a war situation and the U.S. were tracking hostile subs,"
+
+[01:13:40] Art Bell:  
+Mm-hmm.
+
+[01:13:40] Dick Allgire:  
+"that we would give a damn about some whales?" And the Navy said, "Well, in a war situation, hmm." Couldn't answer that one.
 
 [01:13:50] Art Bell:  
 They didn't answer that one. Well, they can't. The answer is no.
 
-[01:13:54] Dick Allgire:  
-They were trying to protect our country.
+[01:13:53] Dick Allgire:  
+Well, you know, if they were trying to protect our country.
 
 [01:13:56] Art Bell:  
 Yeah, I understand. Even I understand that. Even I understand that. But you know, we're not at war. At least I haven't noticed. And these experiments, I believe. What was the argument? I guess I'm going to hear that in a few minutes from Greenpeace.

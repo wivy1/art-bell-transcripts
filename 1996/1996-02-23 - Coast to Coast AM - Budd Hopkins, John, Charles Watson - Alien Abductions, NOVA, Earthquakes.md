@@ -395,10 +395,16 @@ I gave them everything that they wanted or everything that they could have wante
 Right, but give me a kind of a mental picture, if you would. If they had received those x-rays, you know the quality of the x-rays, how do you think they would have debunked them?
 
 [00:54:37] Budd Hopkins:  
-Oh, I think they would have simply said it has to be a hoax. In other words, it has to have been faked by mistakes by the radiologist. I mean, I can't think of any, there's no other way we could have said it. There's not a mistake. I mean, this is clearly a metallic object, a very precise structure. That's in one case. In the case of a child in Europe, it looks rather different. It's located in the brain. I have three different x-rays at different points of view. I deliberately did not want them to have the x-ray material because I'm reserving that for my book. I mean, I do have some rights to my own material here, to make it seem that I wasn't forthcoming with it. Well, wasn't to not forth.
+Oh, I think they would have simply said it has to be a hoax. In other words, it has to have been faked by mistakes by the radiologist. I mean, I can't think of any, there's no other way we could have said it. There's not a mistake. I mean, this is clearly a metallic object, a very precise structure. That's in one case. In the case of a child in Europe, it looks rather different. It's located in the brain. I have three different x-rays at different points of view. I deliberately did not want them to have the x-ray material because I'm reserving that for my book. I mean, I do have some rights to my own material here, to make it seem that I wasn't forthcoming with it. Well, wasn't to not forth. I offered them absolutely anything else in the world that they needed to look at.
 
 [00:55:27] Budd Hopkins:  
-It's a simple idea of hiring, and NOVA spent, an estimate that I've heard is that NOVA spent something between $1 million and $2 million to make this program. They could have afforded to hire a surgeon to examine the wounds on people's, or the plastic surgeons, or whatever, on people's bodies and correlate what they have found about the nature of the cuts with the accounts that the person remembers, what the parents remember about the wounds, and so forth. There was absolutely no investigation whatsoever.
+It's a simple idea of hiring, and NOVA spent, an estimate that I've heard is that NOVA spent something between $1 million and $2 million to make this program. They could have afforded to hire a surgeon to examine the wounds on people's, or the plastic surgeons, or whatever, on people's bodies and correlate what they have found about the nature of the cuts with the accounts that the person remembers, if it involves children, what the parents remember about the wounds, and so forth.
+
+[00:56:03] Art Bell:  
+All right, well-
+
+[00:56:03] Budd Hopkins:  
+There was absolutely no investigation whatsoever.
 
 [00:56:08] Art Bell:  
 All right, well, didn't they apply some expertise to the statement that these wounds appear to be the normal, everyday sort of bumps and bruises you might get? Surely they offered some expert opinion saying that.
@@ -1668,7 +1674,13 @@ I've never mentioned that, but Gordon said, you know, but that's not what my vis
 Exactly.
 
 [02:22:04] Charles Watson:  
-And so, I've walked through one of his visions with him. And he called me up and I spent an hour and a half, two hours on the phone with him as he was passing through one of these things. He wanted to know what it, no kidding, what these visions that he was seeing meant to a geologist.
+And so, I've walked through one of his visions with him. And he called me up and I spent an hour and a half, two hours on the phone with him as he was passing through one of these things. He wanted to know what it-
+
+[02:22:16] Art Bell:  
+No kidding.
+
+[02:22:17] Charles Watson:  
+What these visions that he was seeing meant to a geologist.
 
 [02:22:21] Art Bell:  
 What does it mean? What does it mean?
@@ -1677,13 +1689,19 @@ What does it mean? What does it mean?
 It was it was kind of personal, and I probably should not go into it.
 
 [02:22:36] Art Bell:  
-All right, but it was. He has described the manner in which he sees these things to my audience.
+All right.
+
+[02:22:37] Charles Watson:  
+But it was very intense.
+
+[02:22:40] Art Bell:  
+He has described the manner in which he sees these things to my audience.
 
 [02:22:45] Charles Watson:  
-Yeah, and it is very personal.
+Yeah.
 
 [02:22:46] Art Bell:  
-You're right. You know, the television screen thing, where the one brighter than the other, or he can see them as if he's backed off from Earth. Right. See geologic events occurring.
+And it is very personal. You're right. You know, the television screen thing, where the one brighter than the other, or he can see them as if he's backed off from Earth. Right. See geologic events occurring.
 
 [02:22:59] Charles Watson:  
 He's become very personal.
@@ -1698,16 +1716,22 @@ That's right. Geologic or geographic regions. He's done a lot of work on how to 
 Yes. Oh, yes.
 
 [02:23:50] Charles Watson:  
-And anxiety. Yes. Very nervous and shaking.
+And anxiety.
+
+[02:23:52] Art Bell:  
+Yes.
+
+[02:23:52] Charles Watson:  
+Very nervous and shaking.
 
 [02:23:53] Art Bell:  
 Yes, I felt that from him many times when I talked to him.
 
 [02:23:57] Charles Watson:  
-Yeah, it translates.
+Yeah.
 
-[02:23:59] Art Bell:  
-And did it scare you?
+[02:23:58] Art Bell:  
+It translates. And did it scare you?
 
 [02:24:01] Charles Watson:  
 No, I mean it scared me for Gordon's personal health, because it seemed very a very draining, draining situation.
