@@ -31,10 +31,10 @@ Just one little item before we begin. This is the only time I'm ever going to sa
 Yes, that's correct.
 
 [00:24:59] Art Bell:  
-WSTA? WSTA
+WSTA?
 
 [00:25:01] Caller 1:  
-1340\.
+WSTA 1340.
 
 [00:25:02] Art Bell:  
 That's right. That's how to plug your affiliate while they're still in the air. All right. Listen, what's going on down there?
@@ -723,9 +723,15 @@ Take care. So there you have Rosicrucians. I know very little about them, but it
 Hi, Art. This is Eric from Tulsa.
 
 [00:51:50] Art Bell:  
-Hi, Eric. KQLL. KQLL.
+Hi, Eric.
 
-[00:51:52] Caller 5 (Eric):  
+[00:51:51] Caller 5 (Eric):  
+K-Q-U-L-L, Tulsa.
+
+[00:51:53] Art Bell:  
+K-Q-L-L.
+
+[00:51:55] Caller 5 (Eric):  
 Yeah.
 
 [00:51:56] Art Bell:  
@@ -738,16 +744,22 @@ I have three quick points I want to make.
 Sure.
 
 [00:52:00] Caller 5 (Eric):  
-Okay. On the first one, you were talking about your DX contest. Probably be a good idea to have before January 1st. And then on the second
+Okay. On the first one, you were talking about your DX contest. Probably be a good idea to have before January 1st. And then on the second point-
 
 [00:52:09] Art Bell:  
-Point. What are you talking about, DX contest?
+What are you talking about, DX contest?
 
 [00:52:11] Caller 5 (Eric):  
-You said at one minute time you mentioned having a DX contest, see how many people could get your.
+You said at one minute time you mentioned having a DX contest, see how many people could get your- as many-
 
 [00:52:16] Art Bell:  
-Oh, oh! In other words, how many radio stations people could hear me on? Right. Yeah, you've got a good point. After January 1st, who knows?
+Oh, oh! In other words, how many radio stations people could hear me on?
+
+[00:52:20] Caller 5 (Eric):  
+Right.
+
+[00:52:22] Art Bell:  
+Yeah, you've got a good point. After January 1st, who knows?
 
 [00:52:24] Caller 5 (Eric):  
 You might not need it then.
@@ -1064,28 +1076,64 @@ Yeah, you can send for it and get it.
 Well, then what kind of secret is that?
 
 [01:04:43] Caller 7:  
-We are required to do this. However, most people don't know it's available.
+We are required to do this.
+
+[01:04:48] Art Bell:  
+But that doesn't make sense. I mean-
+
+[01:04:48] Caller 7:  
+However, most people don't know it's available, though.
 
 [01:04:50] Art Bell:  
-So, what do they do now? They do now.
+But- well, they do now.
+
+[01:04:52] Caller 7:  
+You know, it's kind of like-
+
+[01:04:53] Art Bell:  
+They do now.
 
 [01:04:54] Caller 7:  
-Yes, sir, they do. But whether they send for it or not,
+Yes, sir, they do. But whether they send for it or not-
 
-[01:04:57] Art Bell:  
-Are you high enough in the order of the Eastern Star to really be sure that everything is in the Library of Congress?
+[01:04:56] Art Bell:  
+So, are you high enough in the order of the Eastern Star to really be sure that everything is in the Library of Congress?
 
 [01:05:03] Caller 7:  
 Ah, I was told this by my father, who was a 32nd-degree Mason and a Shriner.
 
 [01:05:10] Art Bell:  
-And you don't think your dad would?
+And you don't think your dad would? No, of course.
 
-[01:05:12] Caller 7:  
-No, I wouldn't expect my father to lie, and he volunteered this information because I asked him the same thing you were asking. "You know, how secret is it?" And he says, "Really, it's not." But we take an obligation, as, what do they call it, an oath or an obligation? And I assume when you give your word, you mean to keep it. That's right.
+[01:05:14] Caller 7:  
+I wouldn't expect my father to lie.
 
-[01:05:38] Art Bell:  
-Well,
+[01:05:17] Art Bell:  
+Well, of course.
+
+[01:05:17] Caller 7:  
+And he volunteered this information because I asked him the same thing you were asking. "You know, how secret is it?" And he says, "Really, it's not." But-
+
+[01:05:25] Art Bell:  
+Yeah, but that's what we-
+
+[01:05:26] Caller 7:  
+We take an obligation.
+
+[01:05:27] Art Bell:  
+Mm-hmm.
+
+[01:05:28] Caller 7:  
+As do- what do they call it, an oath or an obligation?
+
+[01:05:31] Art Bell:  
+Mm.
+
+[01:05:32] Caller 7:  
+And I assume when you give your word, you mean to keep it.
+
+[01:05:36] Art Bell:  
+That's right. Well-
 
 [01:05:38] Caller 7:  
 Well, you're asking these gentlemen to break their word.
@@ -4508,7 +4556,13 @@ Really?
 Yeah. Uh huh. So I can wheel around on it with ease.
 
 [03:07:22] Caller 31:  
-I cannot believe I'm speaking with you. Well, this is no.
+I cannot believe I'm speaking with you.
+
+[03:07:24] Art Bell:  
+Well.
+
+[03:07:25] Caller 31:  
+This is no- I wanted to comment-
 
 [03:07:25] Art Bell:  
 There are some things you have to. Some articles of faith that you just have to take.
@@ -4526,10 +4580,22 @@ Right, I'm pretty. I'm pretty skeptical about that.
 Uh huh.
 
 [03:07:49] Caller 31:  
-Because of the fact you asked him, you said Mel, can you provide photographs of this? And he said Trent.
+Because of the fact you asked him, you said, "Mel, can you provide photographs of this?" And he said-
 
-[03:07:56] Art Bell:  
-No. Well, no, that isn't quite right. That it's not quite right. What he said was, in the first interview that he would indeed try to do that.
+[03:07:55] Art Bell:  
+That's right.
+
+[03:07:56] Caller 31:  
+"Uh, no."
+
+[03:07:58] Art Bell:  
+Well, no, that isn't quite right.
+
+[03:07:58] Caller 31:  
+"No, Art, I can't get close enough." What's that?
+
+[03:08:00] Art Bell:  
+That- it's not quite right. What he said was, in the first interview that he would indeed try to do that.
 
 [03:08:06] Caller 31:  
 Uh huh.

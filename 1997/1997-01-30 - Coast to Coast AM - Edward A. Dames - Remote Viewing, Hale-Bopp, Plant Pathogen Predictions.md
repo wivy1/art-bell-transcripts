@@ -425,10 +425,10 @@ All right.
 Well, and the other reason is that it people are not going to believe this. Many people are not. Many people do, of course, because they sign up for courses. But they're just not going to really know it's true unless they do it for themselves. That's why we put this together.
 
 [00:45:11] Art Bell:  
-What about warnings? You hear me issue warnings. I better issue one right now. If you're disturbed by this kind of information, have children in the room. Turn off the radio, folks. Now, what is your warning, Ed, to your audience? When you, because we've talked about this, let me tell
+What about warnings? You hear me issue warnings. I better issue one right now. If you're disturbed by this kind of information, have children in the room. Turn off the radio, folks. Now, what is your warning, Ed, to your audience? When you, because we've talked about this-
 
 [00:45:26] Ed Dames:  
-You what my warning. I think Father Malachi Martin was right. If you are not dealing with a balanced person, and you put this technology into the hands of someone like that, it's going to take him possibly over the edge. But most people are balanced, and most people are going to take this and use it for discovery, self-discovery, exploration, and bettering the world.
+Let me tell you what my warning- I think Father Malachi Martin was right. If you are not dealing with a balanced person, and you put this technology into the hands of someone like that, it's going to take him possibly over the edge. But most people are balanced, and most people are going to take this and use it for discovery, self-discovery, exploration, and bettering the world.
 
 [00:45:47] Art Bell:  
 What about the people who might take it and use it for evil?
@@ -1417,7 +1417,10 @@ Yeah, right. That wheel, I think it's mentioned. All right, Ed, hold on. We'll b
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:03:29] Art Bell:  
-It certainly is, and the information being presented is of a very grim nature. And if you find this sort of information disturbing, please turn your radio off. Don't expose or hurt yourself. are some people, no doubt, who are better off not hearing this, not knowing. Judge the information, the material yourself. Make up your own mind. A major Ed Dames and the phones and you in a moment. All right, Major Ed Dames once again, and Major, here's a tough piece of email. With all due respect, the future Ed is always in motion. Your guest may be correct, Art, with regard to his remote viewing of the future, but it is not a certain one. I'm a psychic. I've seen several different futures, and I don't know if anyone on this earth has the ability to claim a certain future. Your response?
+It certainly is, and the information being presented is of a very grim nature. And if you find this sort of information disturbing, please turn your radio off. Don't expose or hurt yourself. There are some people, no doubt, who are better off not hearing this, not knowing. Judge the information, the material yourself. Make up your own mind. Uh, Major Ed Dames and the phones and you in a moment.
+
+[02:04:15] Art Bell:  
+All right, Major Ed Dames once again, and Major, here's a tough piece of email. "With all due respect, the future, Ed, is always in motion. Your guest may be correct, Art, with regard to his remote viewing of the future, but it is not a certain one. I'm a psychic. I've seen several different futures, and I don't know if anyone on this earth has the ability to claim a certain future." Your response?
 
 [02:04:46] Ed Dames:  
 If we're dealing with large-scale events, especially geophysical events like earthquakes, volcanoes, and weather changes, we're we're going to we're going to stand by our information based upon our empirical data, based upon last 13 years of working problems like this. In fact, it's one of the easiest things for a newly trained remote viewer to remote view is the next geophysical catastrophes, those types of things.

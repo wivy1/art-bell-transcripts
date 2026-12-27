@@ -38,10 +38,28 @@ Oh, that makes- yeah.
 'Cause a lot of-
 
 [00:26:45] Art Bell:  
-Absolutely makes sense, sir. Although I must say, even having said that, I've seen some loads going down the road. I bet a lot of other Americans have too. That look really suspicious with tarps, you know, with tarps over them, that kind of deal.
+Absolutely makes sense, sir. Although I must say, even having said that, I've seen some loads going down the road. I bet a lot of other Americans have too. That look really suspicious with tarps-
+
+[00:26:55] Caller 1 (Jay):  
+Right, yeah.
+
+[00:26:56] Art Bell:  
+You know, with tarps over them, that kind of deal.
 
 [00:26:58] Caller 1 (Jay):  
-Right. Well, anyway, I had this weird load, and I mean, I've done military loads before, and maybe like a wing or some military tank tracks or something like that. But I was called to go to the Army Research Lab, and I, you know, I'm in a semi, and so I was like, all right, sure. When I got there, I got escorted to a building, and a couple of people came out in white lab coats, and I'm like, all right, what is this? And they're carrying a five-gallon drum, and I said, all right, guys, you know, this is a semi. I got a 53-foot trailer. Yeah. Well, you know, is that it? And they said, yeah, that's it. I said, all right, well, what is it? And they both looked at each other, and they said, "It's diesel fuel."
+Right. Well, anyway, I had this weird load, and I mean, I've done military loads before, and maybe like a wing or some military tank tracks or something like that. But I was called to go to the Army Research Lab, and I, you know, I'm in a semi, and so I was like, all right, sure. When I got there, I got escorted to a building, and a couple of people came out in white lab coats, and I'm like, all right, what is this? And they're carrying a five-gallon drum.
+
+[00:27:33] Art Bell:  
+Yeah, those-
+
+[00:27:34] Caller 1 (Jay):  
+And I said, all right, guys, you know, this is a semi. I got a 53-foot trailer.
+
+[00:27:38] Art Bell:  
+Yeah.
+
+[00:27:38] Caller 1 (Jay):  
+Well, you know, is that it? And they said, yeah, that's it. I said, all right, well, what is it? And they both looked at each other, and they said, "It's diesel fuel."
 
 [00:27:48] Art Bell:  
 Oh, come! Oh, come on!
@@ -65,7 +83,25 @@ I have no idea. I said, "What is this, Miami, short of diesel fuel or something?
 Yeah, right.
 
 [00:28:26] Caller 1 (Jay):  
-Well, when I went down there, I got to the place. It's an electronics place. I said, "How would an electronics place be doing with diesel fuel?" So I walk inside to the receiving part of it, and I said, "Hey guys, I got a 5-gallon drum of diesel here, diesel fuel for you here." And they said, "Well, we don't have, we don't need diesel fuel. This is electronics place." I said, "Well, it says here on the bill of lading that it's from the Navy Research Lab," and they all looked and they all went, "Oh, oh, oh, yes, yes." Bring it in here, here, here. Bring it in here. We'll sign, and they signed the bills, and they said, "Okay, thank you very much," and like quickly ushered me out.
+Well, when I went down there, I got to the place. It's an electronics place. I said, "How would an electronics place be doing with diesel fuel?" So I walk inside to the receiving part of it.
+
+[00:28:40] Art Bell:  
+Yeah.
+
+[00:28:40] Caller 1 (Jay):  
+And I said, "Hey guys, I got a 5-gallon drum of diesel here, diesel fuel for you here."
+
+[00:28:46] Art Bell:  
+Yeah.
+
+[00:28:47] Caller 1 (Jay):  
+And they said, "Well, we don't have, we don't need diesel fuel. This is electronics place." I said, "Well, it says here on the bills of lading that it's from the Navy Research Lab."
+
+[00:28:54] Art Bell:  
+Uh-huh.
+
+[00:28:55] Caller 1 (Jay):  
+And they all looked and they all went, "Oh, oh, oh, yes, yes." Bring it in here, here, here. Bring it in here. We'll sign, and they signed the bills, and they said, "Okay, thank you very much," and like quickly ushered me out.
 
 [00:29:05] Art Bell:  
 Well, all right. This was how long ago?
