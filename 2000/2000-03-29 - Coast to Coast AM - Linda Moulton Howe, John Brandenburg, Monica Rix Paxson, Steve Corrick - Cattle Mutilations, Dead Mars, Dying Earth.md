@@ -2108,7 +2108,13 @@ Sure.
 We take out most of the ozone layer. There, after that, and actually, they just came up with this conclusion in the last month. We would then have an ultraviolet spring. In other words, the ozone layer would be so damaged that all of a sudden, all those really harmful ultraviolet radiation rays would be hitting the planet and hitting us, and they can kill you.
 
 [02:33:42] Monica Rix Paxson:  
-And you're right, Art. That we would essentially become another Mars, and that's why the book is titled "Dead Mars, Dying Earth." Because you're talking about, you know, devastating the biosphere, but the rock would still be here. It would be red. It would look a lot like Mars.
+And you're right, Art. That we would essentially become another Mars, and that's why the book is titled "Dead Mars, Dying Earth."
+
+[02:33:49] Art Bell:  
+That's right.
+
+[02:33:50] Monica Rix Paxson:  
+Because you're talking about, you know, devastating the biosphere, but the rock would still be here. It would be red. It would look a lot like Mars.
 
 [02:33:59] Steve Corrick:  
 As a matter of fact, Art, if you know, we just put up an ad on your website for the book, and the books there. The ad says first it says this is your planet, and there's a picture of planet Earth, and then it says this is your planet on global warming, and then there's a picture of Mars.
@@ -2117,10 +2123,19 @@ As a matter of fact, Art, if you know, we just put up an ad on your website for 
 Really?
 
 [02:34:17] Steve Corrick:  
-And you know, we Earth also, even though it's much more stable than Mars was, Earth does have the potential to dramatically shift states between the present state and some other unknown state. We don't really know what that is. I mean, we haven't had enough history to know. Yours is one scenario. A huge warming is another. A runaway greenhouse is one way. Another is just a progressive increase in temperature over a long period of time that is going to move all of the climate zones many of hundred hundreds of miles north. Sure. Create a band of desert all the way around the center of the planet. But we know that, however, you put more energy into the system, it's going to create a lot of problems for the planet.
+And you know, we- Earth also, even though it's much more stable than Mars was, Earth does have the potential to dramatically shift states between the present state and some other unknown state. We don't really know what that is. I mean, we haven't had enough history to know. Yours is one scenario. A huge warming is another. A runaway greenhouse is one way. Another is just a progressive increase in temperature over a long period of time that is going to move all of the climate zones many of hundred mi- hundreds of miles north and
+
+[02:34:47] Art Bell:  
+Sure.
+
+[02:34:48] Steve Corrick:  
+create a band of desert all the way around the center of the planet. But we know that, however, you put more energy into the system, it's going to create a lot of problems for the planet.
 
 [02:34:59] Art Bell:  
 The people living on it. Yes.
+
+[02:35:01] Monica Rix Paxson:  
+Yeah.
 
 [02:35:01] Steve Corrick:  
 Yeah.
@@ -2135,7 +2150,7 @@ We will.
 What I'd like to do is open the lines, and I know there's a lot of, as you well are aware, there are a lot of critics of this, who say this is such bunk, this whole global warming thing, and I'm not sure myself how much is man induced, how much is a natural cycle. The only thing I'm certain of is it's changing, and I think rapidly. What percentage to assign to the hand of man? I'm not sure about. Are you?
 
 [02:35:37] Steve Corrick:  
-Well, I don't think anybody can do that exactly.
+Yeah, well, I don't think anybody can do that exactly.
 
 [02:35:41] Monica Rix Paxson:  
 Pretty sure. Yeah.

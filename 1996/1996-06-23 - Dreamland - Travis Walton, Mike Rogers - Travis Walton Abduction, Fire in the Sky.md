@@ -89,19 +89,25 @@ Something like that. Nobody knew until we got up around a thicket of trees there
 When you say this thing, what what thing?
 
 [00:04:01] Mike Rogers:  
-Ah, a UFO type object. You know, the typical a
+Ah, a UFO type object. You know, the typical-
 
 [00:04:06] Travis Walton:  
-Glowing disc.
+A disc. A glowing disc.
 
 [00:04:07] Mike Rogers:  
-Yeah, glowing disc, large glowing disc, about 20 feet off the ground.
+Yeah, glowing disc, large glowing disc,
+
+[00:04:09] Art Bell:  
+About-
+
+[00:04:09] Mike Rogers:  
+about 20 feet off the ground, right.
 
 [00:04:10] Art Bell:  
 About 20 feet off the ground. How big would you say it was?
 
 [00:04:13] Mike Rogers:  
-Twenty twenty feet in diameter. Twenty five, maybe could even been thirty feet. I don't know. It's hard to guess. A round type object.
+20. 20 feet in diameter, 25 maybe. Could even been 30 feet. I don't know. It's hard to guess a round type object.
 
 [00:04:20] Art Bell:  
 Sure, sure.

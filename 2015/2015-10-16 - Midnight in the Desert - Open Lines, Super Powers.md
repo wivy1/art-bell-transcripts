@@ -412,7 +412,7 @@ Been around as long as you've been, almost as the show has.
 Holy moly! Well, welcome indeed, and hello to the group.
 
 [00:36:04] Caller 8 (Chuck):  
-I like wondering if you heard about the situation at the West Lake Landfill in Bridgeton, Missouri.
+I'd like to- wondering if you heard about the situation at the West Lake Landfill in Bridgeton, Missouri.
 
 [00:36:12] Art Bell:  
 Are you referring to the fire that's making its way toward nuclear junk?
@@ -424,13 +424,13 @@ Yes.
 Yeah, I'm afraid I have. In fact, I've got a story on it here. Let me see. It's pretty serious stuff. The landfill there has nuclear stuff in it-not good nuclear stuff, Cold War era stuff, nuclear waste-and it is now separated from an underground fire by 1,200 feet.
 
 [00:36:43] Caller 8 (Chuck):  
-Yeah, and according to latest estimates, about a thousand feet or three three hundred meters.
+Yeah, and according to latest estimates, it's about 1,000 feet or 300 meters.
 
 [00:36:51] Art Bell:  
 Yeah, if it gets to the nuclear stuff, well,
 
 [00:36:58] Caller 8 (Chuck):  
-Yeah, I wonder if you're gonna be doing a show on it any time soon.
+Yeah, I was wondering if you're gonna be doing a show on it any time soon.
 
 [00:37:02] Art Bell:  
 Well, you know, I obviously I knew about it. I've got the stories sitting here, so I'm aware of it. But you know, I don't really want to scare the hell out of people, and I think they're watching it very carefully. And I think the fire is not so much getting closer; it is a gigantic underground fire. But I mean, you're right, caller. It's a frightening situation. I just you know, if it starts moving, if it starts getting close, I'll be all over it. I just don't want to scare people.
