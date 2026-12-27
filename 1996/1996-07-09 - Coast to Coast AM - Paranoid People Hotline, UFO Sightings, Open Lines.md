@@ -2830,7 +2830,7 @@ There was a TWA aircraft with a lesser problem, but Delta is the one that.
 No, I'm talking about the colors on the side of the plane. Delta and American have similar colors.
 
 [02:05:45] Art Bell:  
-Yeah, but forget the colors. It said Delta D E L T A Delta.
+Yeah, but forget the colors. It said Delta, D E L T A, Delta.
 
 [02:05:48] Caller 35:  
 Right. I know that.

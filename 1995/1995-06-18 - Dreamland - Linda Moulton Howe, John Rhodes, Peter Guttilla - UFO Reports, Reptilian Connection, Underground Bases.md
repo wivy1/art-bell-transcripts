@@ -748,7 +748,7 @@ Okay. This is what you do. First of all, if it's something that you're really, r
 Sure.
 
 [01:07:46] John Rhodes:  
-Okay. Now I've had so many things missing through the mail. This is the only way I really truly get things where I want them to go. I figure if they're going to end up missing, I might as well make a little living at it. Now I'm going to give you an- I'll give you an address, and the address is John Rhodes R-H-O-D-E-S.
+Okay. Now I've had so many things missing through the mail. This is the only way I really truly get things where I want them to go. I figure if they're going to end up missing, I might as well make a little living at it. Now I'm going to give you an- I'll give you an address, and the address is John Rhodes, R-H-O-D-E-S.
 
 [01:08:04] Art Bell:  
 Right.

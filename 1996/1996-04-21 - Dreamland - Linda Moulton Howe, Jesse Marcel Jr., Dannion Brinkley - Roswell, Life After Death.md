@@ -700,7 +700,7 @@ Right.
 Two nine eight zero two, and if just send me a check or you know like a cashier's check, and tell me what you want me to say in it, and I will write it. And it's a hardback copy, and it's cheaper than you can buy it at the store, and it's personally signed by me. What I'm trying to accomplish is that people have a reference place to build a reference library for the period and the times that come. And it was I spent my money. I said, "Look, I want these books so that I can offer them to people from me and send my heart, my love along with the thing, and they can keep up with it as it unfolds."
 
 [01:10:15] Art Bell:  
-Where are you going to be busy, Dannion Brinkley? Post Office Box One Nine One Nine Aiken A I K E N South Carolina Zip Code Two Nine Eight Zero Two Right
+Where are you going to be busy, Dannion Brinkley? Post Office Box One Nine One Nine, Aiken, A I K E N, South Carolina Zip Code Two Nine Eight Zero Two Right
 
 [01:10:27] Dannion Brinkley:  
 $13.50. Regular cost 20 bucks, and I'll sign it, send it back to you. For as long as you know that, as I have them, and I'm trying to figure out a way to do the same thing with that piece, but I'm having to negotiate that, and I'm trying on my own to give to everybody at a in our own way a place to draw their reference from. Like peace in the light is you know it's out there still, and what I want people to do is this is how to deal with the issues of mom and dad and loss and how in 150 experiences to create closure. I think aren't one of the most horrendous things that happen is we have not set up a methodology by which people can develop closure by using the near-death experience as a way to look at life. All the things that's happened to me and this near-death experience, as both of them, has only brought me closer to understanding that we are powerful spiritual beings. We're heroes. We're not subject as little waves cast upon the land. We have a certain job and a mission because there is a great event about to take place. It'll either be the most perfect, wonderful change, or it will be the biggest mess we've ever been in. But it will be self-wrought. And mine is to say, hey guys, I'm not from India. I didn't, you know, I may talk like Deepak Chopra because I always laugh at Deepak and tell him he talks funny. But when he listens to this Southern American accent, he says I really don't have any place to talk to him. But
@@ -1276,7 +1276,7 @@ And not heard a lot of prophecy. Close in at that, and a lot of shockers. Dannio
 Tell him to write me, and I will send him copies. Tell people to send me two checks, and I'll send them. I'll get At Peace in the Light and Saved by the Light. I'll autograph them, and I'll send them to him if it takes me the rest of my life.
 
 [01:54:44] Art Bell:  
-All right, it's post office. It's Dannion Brinkley. Post office box one nine one nine Aiken A I K E N South Carolina, zip code two nine eight zero two right
+All right, it's post office. It's Dannion Brinkley. Post office box one nine one nine, Aiken, A I K E N, South Carolina, zip code two nine eight zero two right
 
 [01:54:56] Dannion Brinkley:  
 Thirteen fifty for each book and please write on the envelope. Art Bell is wonderful.

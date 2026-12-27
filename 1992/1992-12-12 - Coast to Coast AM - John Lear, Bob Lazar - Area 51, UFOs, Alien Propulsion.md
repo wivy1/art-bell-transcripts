@@ -2028,7 +2028,7 @@ Yes, this question's for Bob Lazar. I was reading an article in the Los Angeles 
 I'm familiar with a neutrino, but not the experiment they're conducting.
 
 [02:55:47] Caller 17:  
-Oh, really? Well, I suggest that you get that article. Is in the Los Angeles Times and very enlightening. I was curious if you were able to make any connection between the neutrino and the gallium experiment, but done being done by it's called Sage S-A-G-E.
+Oh, really? Well, I suggest that you get that article. Is in the Los Angeles Times and very enlightening. I was curious if you were able to make any connection between the neutrino and the gallium experiment, but done being done by it's called Sage, S-A-G-E.
 
 [02:56:09] Bob Lazar:  
 What specifically were the Russians doing?

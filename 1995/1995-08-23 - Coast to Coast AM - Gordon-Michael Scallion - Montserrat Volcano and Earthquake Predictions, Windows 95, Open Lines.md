@@ -1181,7 +1181,7 @@ Yes.
 And he was talking about the fact that they used resonating or sonar devices to locate walls, two walls in which the wood of the ark would be encased.
 
 [01:59:49] Caller 21 (Elizabeth):  
-And that reminded me of the Chaldean account of the flood and the fact that the Chaldean ark and the Chaldean C H A L D E A N were contemporaries or cousins of the Babylonians, and their ark actually had was encased with two layers, one on the inside and one on the outside of asphalt, which the ancients knew about, and it would be like a tarry petroleum mixture with some sort of gravel or stone mixed in with it. So this really does not just the size of the Chaldean Ark, which was 600 cubits, and that's much more in keeping with these aerial, these satellite photographs of the site.
+And that reminded me of the Chaldean account of the flood and the fact that the Chaldean ark and the Chaldean, C H A L D E A N, were contemporaries or cousins of the Babylonians, and their ark actually had was encased with two layers, one on the inside and one on the outside of asphalt, which the ancients knew about, and it would be like a tarry petroleum mixture with some sort of gravel or stone mixed in with it. So this really does not just the size of the Chaldean Ark, which was 600 cubits, and that's much more in keeping with these aerial, these satellite photographs of the site.
 
 [02:00:30] Art Bell:  
 Correct.

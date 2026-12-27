@@ -2730,7 +2730,7 @@ Dot com. So, all right, you'll get a lot of email.
 Yeah.
 
 [02:50:12] Art Bell:  
-Dannion at mail M-A-I-L, right?
+Dannion at mail, M-A-I-L, right?
 
 [02:50:16] Dannion Brinkley:  
 Yeah,

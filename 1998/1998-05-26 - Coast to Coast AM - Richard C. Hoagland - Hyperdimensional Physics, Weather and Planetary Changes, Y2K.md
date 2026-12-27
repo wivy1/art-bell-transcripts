@@ -614,7 +614,7 @@ Is the New World Order.
 The New World. I don't avoid it.
 
 [00:42:11] Caller 1:  
-Well, if you want to reach him, just call Richard Terrell T E R R E L L in Nebraska.
+Well, if you want to reach him, just call Richard Terrell, T E R R E L L, in Nebraska.
 
 [00:42:17] Art Bell:  
 Okay, okay. In other words, he's got a listed number or something.

@@ -2152,7 +2152,7 @@ U-N-E, as in sand dune.
 M-O-O-R-D-U-M-E.
 
 [02:12:20] Charles L. Moore:  
-D U-N-E. Yes.
+D-U-N-E. Yes.
 
 [02:12:22] Art Bell:  
 N as in-

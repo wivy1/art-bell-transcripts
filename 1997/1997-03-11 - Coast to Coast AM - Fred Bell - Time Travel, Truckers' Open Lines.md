@@ -858,7 +858,7 @@ At the University of Michigan Randolph Laboratory,
 Okay, in
 
 [00:48:34] Fred Bell:  
-The University of Michigan, and Doctor Katz K A T Z was the professor in charge of the whole thing.
+The University of Michigan, and Doctor Katz, K A T Z, was the professor in charge of the whole thing.
 
 [00:48:40] Art Bell:  
 All right,

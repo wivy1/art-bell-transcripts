@@ -299,7 +299,7 @@ And he wrote a book called "Resurrecting the Third Reich," and it's about a subj
 The New World-I don't avoid it.
 
 [00:42:04] Caller 3:  
-Well, if you want to reach him, just call Richard Terrell T E R R E L L in Nebraska.
+Well, if you want to reach him, just call Richard Terrell, T E R R E L L, in Nebraska.
 
 [00:42:10] Art Bell:  
 No, no, don't. Do not. Do not. Okay, okay. In other words, he's got a listed number or something.

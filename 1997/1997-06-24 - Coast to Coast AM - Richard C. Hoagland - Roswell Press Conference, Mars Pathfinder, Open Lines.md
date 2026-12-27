@@ -887,7 +887,7 @@ You know, Art, it's so weird. I'm going to take a shot in the dark here. I just 
 Never heard of him.
 
 [01:19:44] Caller 10 (Vince):  
-He's a real big technology expert, and he's predicting that a privately held company by the name of Tut Systems, Tut T U T, like King Tut. Yeah, yeah. He's predicting that this company is going to be like one of the big, big winners in this internet bandwidth race. You know, on the internet, the big logjam is the bandwidth, all the spectrums of communication.
+He's a real big technology expert, and he's predicting that a privately held company by the name of Tut Systems, Tut, T U T, like King Tut. Yeah, yeah. He's predicting that this company is going to be like one of the big, big winners in this internet bandwidth race. You know, on the internet, the big logjam is the bandwidth, all the spectrums of communication.
 
 [01:20:15] Art Bell:  
 That's correct.

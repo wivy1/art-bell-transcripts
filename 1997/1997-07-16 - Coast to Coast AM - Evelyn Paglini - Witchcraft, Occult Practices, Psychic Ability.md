@@ -2365,7 +2365,7 @@ It does.
 That would seem to confirm the whole reincarnation business, Doctor. We're coming to the end of the time; it's just flown by. So, I would like to give you an opportunity to give out whatever contact information. Now, we've got a web page linked to your web page on our site.
 
 [03:19:28] Evelyn Paglini:  
-Now, my email is `qep@msn.com`, and to write me, it's Paglini P-A-G-L-I-N-I at P.O. Box 57932, Sherman Oaks, two words, California 91413 and may I state one more thing?
+Now, my email is `qep@msn.com`, and to write me, it's Paglini, P-A-G-L-I-N-I, at P.O. Box 57932, Sherman Oaks, two words, California 91413 and may I state one more thing?
 
 [03:20:00] Art Bell:  
 You may.

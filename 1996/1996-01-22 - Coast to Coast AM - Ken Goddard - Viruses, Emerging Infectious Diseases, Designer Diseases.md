@@ -1995,7 +1995,7 @@ Prey and Wildfire are the wildlife.
 No, no, no. The publisher.
 
 [01:21:13] Ken Goddard:  
-Oh, it's Tor. Tor T-O-R. T-O-R. Tor.
+Oh, it's Tor. Tor, T-O-R. T-O-R. Tor.
 
 [01:21:17] Caller 19:  
 All right. All right. Thank you very much.

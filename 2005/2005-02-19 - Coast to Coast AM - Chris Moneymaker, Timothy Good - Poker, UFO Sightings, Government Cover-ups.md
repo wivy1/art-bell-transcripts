@@ -1203,7 +1203,7 @@ Well, if that's all they do, at the very least, that is a great step forward. Wh
 Please.
 
 [01:44:19] Timothy Good:  
-About the 1967 missile incidents, particularly at Malmstrom Air Force Base. It's called *Faded Giant*, and it's by Robert Salas S A L A S and James Klotz K L O T Z, with a foreword by Raymond Fowler. It's privately published, and it is available from Arcturus Books. Signed copies are available from Arcturus Books, and I'll give you the email there. It's R Girard. That's `rgirard321@aol.com`. And it's a very good book. They've got a lot of documents and case reports.
+About the 1967 missile incidents, particularly at Malmstrom Air Force Base. It's called *Faded Giant*, and it's by Robert Salas, S A L A S, and James Klotz, K L O T Z, with a foreword by Raymond Fowler. It's privately published, and it is available from Arcturus Books. Signed copies are available from Arcturus Books, and I'll give you the email there. It's R Girard. That's `rgirard321@aol.com`. And it's a very good book. They've got a lot of documents and case reports.
 
 [01:45:05] Art Bell:  
 All right, give us an idea of-
@@ -1646,7 +1646,7 @@ Yes, Keith.
 Hi, Timothy. I wanted to ask you about UFO abductees. In many cases, they claim there is a chip embedded in their neck or arm, and they had them surgically removed. My question is: there any assessment or analysis on just what exactly these things are and are they man-made? Thank you.
 
 [02:30:52] Timothy Good:  
-Well, well. First of all, let me mention that Roger Leir L E I R has written a book on his investigations. His extraction of some of these objects from quite a number of patients.
+Well, well. First of all, let me mention that Roger Leir, L E I R, has written a book on his investigations. His extraction of some of these objects from quite a number of patients.
 
 [02:31:07] Art Bell:  
 Have you looked into these? I've of course interviewed Dr. Leir. Roger is a good friend, and have you looked into his book and his claims?

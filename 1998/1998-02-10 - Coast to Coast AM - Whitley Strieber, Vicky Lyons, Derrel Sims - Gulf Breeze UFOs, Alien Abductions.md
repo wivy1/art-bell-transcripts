@@ -1496,7 +1496,7 @@ Yeah. Not my regular phone. Just my. You can contact me by email at derrel at ho
 Okay,
 
 [02:06:46] Derrel Sims:  
-At Holman H-O-L-M-A-N dot net. That's derrel at holman dot net.
+At Holman, H-O-L-M-A-N, dot net. That's derrel at holman dot net.
 
 [02:06:52] Caller 1 (Kathy):  
 All right.

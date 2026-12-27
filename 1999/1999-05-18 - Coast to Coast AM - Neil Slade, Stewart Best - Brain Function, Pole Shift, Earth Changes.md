@@ -2596,10 +2596,10 @@ It was- it's www.
 Yep.
 
 [02:39:56] Stewart Best:  
-Dot True, T R U without the E Insight I N S I G H T dot com.
+Dot True, T R U without the E, Insight, I N S I G H T, dot com.
 
 [02:40:04] Art Bell:  
-Okay, we will get a link up immediately. God, I should have done that a long time ago. That's www. True T R U Insight I N S I G H T dot com, right?
+Okay, we will get a link up immediately. God, I should have done that a long time ago. That's www. True, T R U, Insight, I N S I G H T, dot com, right?
 
 [02:40:16] Stewart Best:  
 Right.

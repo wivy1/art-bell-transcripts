@@ -1286,7 +1286,7 @@ It does, and people will have to be patient with me. The last time we did this, 
 Well, why don't we go ahead? Even though it's up there, why don't we give your specific email address? What is it?
 
 [02:39:01] Glenn Kimball:  
-It's `gkimball@xmission.com`, and the letter X and mission is M-I-S-S-O-I-O-N. Excuse me, mission M-I-S-S-I-O-N dot com. So it's G Kimball, spelled K-I-M-B-A-L-L.
+It's `gkimball@xmission.com`, and the letter X and mission is M-I-S-S-O-I-O-N. Excuse me, mission, M-I-S-S-I-O-N, dot com. So it's G Kimball, spelled K-I-M-B-A-L-L.
 
 [02:39:17] Art Bell:  
 Is all of this lowercase?

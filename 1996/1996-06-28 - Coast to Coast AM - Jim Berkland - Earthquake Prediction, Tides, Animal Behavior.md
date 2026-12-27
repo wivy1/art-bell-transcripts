@@ -3174,7 +3174,7 @@ German. German.
 Oh, right.
 
 [02:51:13] Jim Berkland:  
-Oh. While you're at it, let me talk to the author Thurston Clarke. Thurston Clarke C L A R K E, who got a Guggenheim And got a National Geographic award for previous books. He's recently come out with a book called California Fault, and he starts at the north end of the San Andreas and works his way clear down to about the Mexican border, talking to people such as myself. I've got a large part of the chapter in there, and he interviews predictors and cultists and historians. It's really an excellent sociological study. And if you want to get to the right to the trace, it's chapter 28: Lost Cats and Smashed Pigeons.
+Oh. While you're at it, let me talk to the author Thurston Clarke. Thurston Clarke, C L A R K E, who got a Guggenheim And got a National Geographic award for previous books. He's recently come out with a book called California Fault, and he starts at the north end of the San Andreas and works his way clear down to about the Mexican border, talking to people such as myself. I've got a large part of the chapter in there, and he interviews predictors and cultists and historians. It's really an excellent sociological study. And if you want to get to the right to the trace, it's chapter 28: Lost Cats and Smashed Pigeons.
 
 [02:51:58] Caller 19:  
 Chapter 28.

@@ -1035,7 +1035,7 @@ I don't know. Don't know. I'm going to do my best.
 [01:56:00] Art Bell:  
 So you haven't specifically looked at that. All right, Ed, hold tight. What we're going to do is open the phone lines, and any questions, criticisms, whatever you have for Ed Dames, up next.
 
-Here I am. Good morning, everybody. Filling in for George Noory, my guest is Major Ed Dames. Listen, want to slip this in? I've got email. If you'd like to email me, love to get it from you. I am Art Bell, A-R-T-B-E-L-L at mindspring dot com. That's Art Bell at mindspring M-I-N-D-S-P-R-I-N-G dot com or Art Bell at aol dot com. I think the mindspring address can take I can take more messages there. So once again, Art Bell at mindspring dot com or Art Bell at aol dot com. In a moment, Major Ed Dames and you.
+Here I am. Good morning, everybody. Filling in for George Noory, my guest is Major Ed Dames. Listen, want to slip this in? I've got email. If you'd like to email me, love to get it from you. I am Art Bell, A-R-T-B-E-L-L at mindspring dot com. That's Art Bell at mindspring, M-I-N-D-S-P-R-I-N-G, dot com or Art Bell at aol dot com. I think the mindspring address can take I can take more messages there. So once again, Art Bell at mindspring dot com or Art Bell at aol dot com. In a moment, Major Ed Dames and you.
 
 Well, all right, Ed. If you're ready, well, before we do that, you do have a new. I want to give you a chance to plug your DVD. It's called Viewing the Future: Grim Predictions by Major Ed Dames. And so, plug it. How do people get it? How much? All that?
 

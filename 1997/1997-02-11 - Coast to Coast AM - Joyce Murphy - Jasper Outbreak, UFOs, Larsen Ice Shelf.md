@@ -1701,7 +1701,7 @@ Anyway, listen. I want to clear up a couple of things for you down here in Orang
 All right.
 
 [01:35:57] Caller 13:  
-The bacteria that's going around is something that comes around once a year. The doctors have come on the television and they have explained it. The name of the bacteria, I'll spell it for you. It's M-E-N-I-N-G-O-C-O-C-C-E-M-I A.
+The bacteria that's going around is something that comes around once a year. The doctors have come on the television and they have explained it. The name of the bacteria, I'll spell it for you. It's M-E-N-I-N-G-O-C-O-C-C-E-M-I-A.
 
 [01:36:22] Art Bell:  
 Oh, for God's sakes!

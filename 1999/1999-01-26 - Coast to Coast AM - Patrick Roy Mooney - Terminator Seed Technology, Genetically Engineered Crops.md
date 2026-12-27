@@ -1662,7 +1662,7 @@ Well, they can call at any time. Of course, we have an answering machine for nig
 Okay, so that's 204-284-2217, and I would urge anybody in the press who has the proper body parts to print a story about this to do some inquiring quickly. 204-284-2217. How about an address?
 
 [02:06:41] Patrick Roy Mooney:  
-Yes, you can write to Suite one. Suite 202. Pardon me. Suite 202, 110 Osborne Street, and that's O S B O R N E Osborne Street, Winnipeg, Manitoba. And the postal code is R3L 1J4.
+Yes, you can write to Suite one. Suite 202. Pardon me. Suite 202, 110 Osborne Street, and that's O S B O R N E, Osborne Street, Winnipeg, Manitoba. And the postal code is R3L 1J4.
 
 [02:07:00] Art Bell:  
 What kind of postal code is that?

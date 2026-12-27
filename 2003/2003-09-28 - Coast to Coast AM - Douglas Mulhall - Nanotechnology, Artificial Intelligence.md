@@ -395,7 +395,7 @@ Yeah, I'm a fan of you know. I mean, I as a hobby, I study comparative mythology
 Yes. Yes.
 
 [00:40:47] Caller 6:  
-And I noticed the Aztec have they talk about five worlds. We're in the fifth world, and the last one was destroyed by flood, and this one is a world ruled by a sun god, Ollin O L L I N, and that it will be destroyed by earthquakes.
+And I noticed the Aztec have they talk about five worlds. We're in the fifth world, and the last one was destroyed by flood, and this one is a world ruled by a sun god, Ollin, O L L I N, and that it will be destroyed by earthquakes.
 
 [00:41:05] Art Bell:  
 Earthquakes.

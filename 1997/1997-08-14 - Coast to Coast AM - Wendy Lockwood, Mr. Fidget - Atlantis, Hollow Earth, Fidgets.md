@@ -3642,7 +3642,7 @@ No, I didn't.
 Well, do you want it?
 
 [02:59:14] Mr. Fidget:  
-Sure do. I'll scoot it out real quick here. It's here you go. If you send me an inquiry, a distributor inquiry, I'll answer it the best that I possibly can. My address is 309 Cedar C-E-D-A-R Street, number 4A, Santa Cruz, California 95060.
+Sure do. I'll scoot it out real quick here. It's here you go. If you send me an inquiry, a distributor inquiry, I'll answer it the best that I possibly can. My address is 309 Cedar, C-E-D-A-R, Street, number 4A, Santa Cruz, California 95060.
 
 [02:59:32] Caller 23:  
 95060\.

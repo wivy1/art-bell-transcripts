@@ -721,7 +721,7 @@ Well, that was a. I hate to sound like a busted record, but that was something t
 Yep.
 
 [01:27:55] Sean David Morton:  
-It's antibiotics don't seem to work on it. There's a couple of the only treatments that I know of are something called Essiac tea, and there's also an herb which is called elecampane root, which I was taking for it. That's E-L-E-C-A-M-P-A-N-E elecampane root, which seems to help the coughing, but it's completely resistant to antibiotics or at least the antibiotics we've got. Usually, because Australia's summer is our winter, these drug companies go down to Australia and pick up strains of the flu viruses down there, and then come up with flu shots for them, and then come back up to the United States and
+It's antibiotics don't seem to work on it. There's a couple of the only treatments that I know of are something called Essiac tea, and there's also an herb which is called elecampane root, which I was taking for it. That's E-L-E-C-A-M-P-A-N-E, elecampane root, which seems to help the coughing, but it's completely resistant to antibiotics or at least the antibiotics we've got. Usually, because Australia's summer is our winter, these drug companies go down to Australia and pick up strains of the flu viruses down there, and then come up with flu shots for them, and then come back up to the United States and
 
 [01:28:37] Art Bell:  
 Somehow they missed Sydney,

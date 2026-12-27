@@ -2020,7 +2020,7 @@ Think about it.
 Thank you.
 
 [01:43:02] Art Bell:  
-I couldn't agree more. Thank you very much, and take care. All right. I want to give out your email address again because somebody sent me a message and said no, it's too long. It's not a valid AOL address. It is too. I tried it. It's D R Reed R-E-E-D, Link, L-I-N-K at AOL dot com. That's `drreedlink@aol.com`.
+I couldn't agree more. Thank you very much, and take care. All right. I want to give out your email address again because somebody sent me a message and said no, it's too long. It's not a valid AOL address. It is too. I tried it. It's D R Reed, R-E-E-D, Link, L-I-N-K at AOL dot com. That's `drreedlink@aol.com`.
 
 [01:43:26] Jonathan Reed:  
 Correct.

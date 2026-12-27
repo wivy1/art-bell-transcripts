@@ -92,7 +92,7 @@ I go by the name of Kalum.
 Kalum.
 
 [00:12:13] Caller 2 (Kalum):  
-Kalum K A L U M.
+Kalum, K A L U M.
 
 [00:12:16] Art Bell:  
 Kalum, pretty exotic. All right, Kalum, what's up?

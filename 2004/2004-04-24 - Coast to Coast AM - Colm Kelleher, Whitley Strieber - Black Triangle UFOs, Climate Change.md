@@ -1423,7 +1423,7 @@ Okay. Is there any way that we could email? You could email me.
 Sure.
 
 [02:46:24] Colm Kelleher:  
-My- the email address for NIDS is NIDS N-I-D-S at A-N-V, Albert Norman Victor, dot net.
+My- the email address for NIDS is NIDS, N-I-D-S, at A-N-V, Albert Norman Victor, dot net.
 
 [02:46:33] Caller 9:  
 Okay.

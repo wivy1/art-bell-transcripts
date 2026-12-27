@@ -1331,7 +1331,7 @@ Well, that's all very interesting. We're so short on time. I'm glad it was at le
 I'll put in a good word for you. I'll put in a good word for you. She's currently working on a film and she's a little busy right now. But as I said, she still holds very, very keen interest in these types of issues we've discussed here this evening.
 
 [02:18:55] Art Bell:  
-Well, perhaps when she's done with her film, I usually have to catch authors between books and film stars between films. That's just the way it goes, and I understand how it is when you're doing a film. You're busy virtually from dawn until far after dusk, and it's hard work. Kevin, what a pleasure it has been to have you on one more time, folks. If you'd like to email Kevin Ryerson, it's simply Ryerson R-Y-E-R-S-O-N at excite dot com, and you can bet we'll have you back again.
+Well, perhaps when she's done with her film, I usually have to catch authors between books and film stars between films. That's just the way it goes, and I understand how it is when you're doing a film. You're busy virtually from dawn until far after dusk, and it's hard work. Kevin, what a pleasure it has been to have you on one more time, folks. If you'd like to email Kevin Ryerson, it's simply Ryerson, R-Y-E-R-S-O-N, at excite dot com, and you can bet we'll have you back again.
 
 [02:19:30] Kevin Ryerson:  
 Thank you, Art. I've enjoyed being on the program.

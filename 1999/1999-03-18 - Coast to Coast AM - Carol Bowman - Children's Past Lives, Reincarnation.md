@@ -1412,7 +1412,7 @@ Yeah, I can.
 All right, Carol, why don't you give your mailing address one more time?
 
 [02:16:31] Carol Bowman:  
-Okay, I'd love to hear from you. It's Carol Bowman B O W M A N, P.O. Box 4077, Elwyn, E L W Y N, PA, 19063.
+Okay, I'd love to hear from you. It's Carol Bowman, B O W M A N, P.O. Box 4077, Elwyn, E L W Y N, PA, 19063.
 
 [02:16:49] Art Bell:  
 Okay.
@@ -1421,7 +1421,7 @@ Okay.
 I would love to correspond with you because that's a very, very good story.
 
 [02:16:54] Art Bell:  
-All right, if you didn't get that, please, sir, pick up your pen and paper right now and I'll repeat it. It's Carol Bowman B O W M A N, P.O. Box 4077, Elwyn. That's E L W Y N, E L W Y N, Pennsylvania, a zip code 19063. Did I get it right, Carol?
+All right, if you didn't get that, please, sir, pick up your pen and paper right now and I'll repeat it. It's Carol Bowman, B O W M A N, P.O. Box 4077, Elwyn. That's E L W Y N, E L W Y N, Pennsylvania, a zip code 19063. Did I get it right, Carol?
 
 [02:17:18] Carol Bowman:  
 Yeah, perfect. That's a great story. It has all of the elements in it. Thanks for sharing that.

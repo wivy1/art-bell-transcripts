@@ -2100,7 +2100,7 @@ Yes.
 And I was wondering how much is written about his time there, as far as the theorists go.
 
 [02:36:01] Robert Morning Sky:  
-My understanding. There are several writings, and I writings I mean books. Apparently, there was a teacher in India, subsequent to the time or just after the time of the crucifixion, known as Issa I S S A, and apparently this was a teacher, a healer, someone who attended a mystery school, and it is remarkably close this individual to the persona of Jesus as portrayed in the Bible in the New Testament, and so.
+My understanding. There are several writings, and I writings I mean books. Apparently, there was a teacher in India, subsequent to the time or just after the time of the crucifixion, known as Issa, I S S A, and apparently this was a teacher, a healer, someone who attended a mystery school, and it is remarkably close this individual to the persona of Jesus as portrayed in the Bible in the New Testament, and so.
 
 [02:36:33] Caller 39:  
 And does he say anything about Christ's relationship with Buddhism when he was there?

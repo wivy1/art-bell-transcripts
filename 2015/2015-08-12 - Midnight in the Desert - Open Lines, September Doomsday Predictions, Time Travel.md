@@ -1800,7 +1800,7 @@ Fire away.
 Okay. Well, the thing about Chef Shostak is,
 
 [01:22:14] Art Bell:  
-By the way, it's Seth S-E-T-H Seth.
+By the way, it's Seth, S-E-T-H, Seth.
 
 [01:22:17] Caller 15 (Bob):  
 Okay, I'm sorry. Okay, you know, I really admire the work he's doing, and I'm I for one thing, I keep going back and forth as to whether I think there's a cover-up or, you know, he truly we truly haven't heard a single, you know, I don't know what to make of that. What I did want to say though is I get very frustrated by anyone, and I know he's a scientist and he wants, as he said, physical evidence would be the only way he would believe that UFOs are here on Earth. But what frustrates me is just how the readiness to discount any eyewitness testimony. You know, I mean, you take Travis Walton. You know, and I say to myself, you know, take his experience, or take your experiencing a UFO, or you know, it gets to the point where if you share so many eyewitness testimonies, and the scientists are quick-not just Seth, but scientists-discount all of that. It's almost as if, and I said your wormhole question about this yesterday. It's almost as if saying that, okay, does that mean that you would then, if you have such a belief, release every single criminal that's ever been convicted without physical evidence? I just get very frustrated.

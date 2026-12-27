@@ -77,7 +77,7 @@ Who's they?
 The people in the states.
 
 [00:23:25] Art Bell:  
-Yeah. Oh, you can send me email, sure. Art Bell at MindSpring dot com. That's A R T B E L L at MindSpring M I N D S P R I N G dot com.
+Yeah. Oh, you can send me email, sure. Art Bell at MindSpring dot com. That's A R T B E L L at MindSpring, M I N D S P R I N G, dot com.
 
 [00:23:36] Caller 2:  
 Yeah, I don't have a computer.

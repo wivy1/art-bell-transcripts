@@ -1922,7 +1922,7 @@ I talked to David Adair about a week ago.
 Oh, excellent! I was just in a conversation with him, John. If you could give out your web address and the phone number again, I'd appreciate that.
 
 [02:37:01] John A. Nolan:  
-Oh, surely! It's IntellPros, `www.intellpros` which is short for Intelligence Professionals I-N-T-E-L L P-R-O-S dot com.
+Oh, surely! It's IntellPros, `www.intellpros` which is short for Intelligence Professionals, I-N-T-E-L-L-P-R-O-S dot com.
 
 [02:37:15] Caller 4:  
 Okay, and your phone? You gave out a 612

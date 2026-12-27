@@ -1683,7 +1683,7 @@ And that's the best way to get to my site. So you get to the correct location. Y
 But see, there's people like out on the road and stuff like that, and they might go there after the link. So, that said, if they wanted to get to you and they went to Google and wanted to have you come up, what would they put in?
 
 [01:53:28] James McCanney:  
-Put J M McCanney M C C A N N E Y, and I'm the top one that comes up, and all those misinformation sites of bad mouthing me come up right underneath me. So pick the top one.
+Put J M McCanney, M C C A N N E Y, and I'm the top one that comes up, and all those misinformation sites of bad mouthing me come up right underneath me. So pick the top one.
 
 [01:53:46] Art Bell:  
 All right. So you mean there's actually sites that bad mouth you?

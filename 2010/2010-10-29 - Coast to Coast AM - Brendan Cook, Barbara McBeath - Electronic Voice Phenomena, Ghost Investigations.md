@@ -1587,7 +1587,7 @@ Well, clearly, what we've heard demands an explanation, because I sure as heck c
 Yes, it's Ghostpix, and that's P-I-X dot com.
 
 [02:01:32] Art Bell:  
-Ghostpix P-I-X dot com. That's easy. And up there you have recordings that can be reviewed that go back probably a decade or so. Eh?
+Ghostpix, P-I-X, dot com. That's easy. And up there you have recordings that can be reviewed that go back probably a decade or so. Eh?
 
 [02:01:40] Brendan Cook:  
 Yeah, actually a decade. In fact, I'm glad you brought that up. I just now updated the site with the audio played from tonight, so that's on the homepage right now.

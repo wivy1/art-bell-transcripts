@@ -1549,7 +1549,7 @@ No, okay.
 No. I would love to. That's you know a kid's dream, but no.
 
 [01:14:09] Art Bell:  
-All right, well somebody named Frode F R O D E in Trondheim, Norway says. Art, I corresponded with John years ago. Get to the part of levitation. He did that too. So when he means levitation, he means that you were able to suspend objects in midair.
+All right, well somebody named Frode, F R O D E, in Trondheim, Norway says. Art, I corresponded with John years ago. Get to the part of levitation. He did that too. So when he means levitation, he means that you were able to suspend objects in midair.
 
 [01:14:29] John Hutchison:  
 Well, yes, that's one of the effects is objects being suspended in midair. Yes. Well, people can actually just take a photograph of it.

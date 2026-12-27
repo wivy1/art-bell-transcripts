@@ -1176,7 +1176,7 @@ They have not. We think there are cameras on board that they're sneaking to the 
 Oh my!
 
 [01:06:38] Richard C. Hoagland:  
-And I documented this, and let me go through the story, and then you can pick it apart if you want. This spacecraft, when you go to the official websites, either the European Space Agency or the NASA Space Agency websites, and you type in Google LADEE L A D E E mission, you'll get a whole bunch of links. When you look through the instruments, there's only three instruments on this 800-pound spacecraft.
+And I documented this, and let me go through the story, and then you can pick it apart if you want. This spacecraft, when you go to the official websites, either the European Space Agency or the NASA Space Agency websites, and you type in Google LADEE, L A D E E, mission, you'll get a whole bunch of links. When you look through the instruments, there's only three instruments on this 800-pound spacecraft.
 
 [01:07:05] Art Bell:  
 And they are what?

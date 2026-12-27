@@ -3968,7 +3968,7 @@ Kenny, do you want to just go ahead and give out your email address?
 Okay, email address is `UFO@fuse.net`.
 
 [02:38:17] Art Bell:  
-That's F U S E fuse.
+That's F U S E, fuse.
 
 [02:38:19] Kenny Young:  
 Yes.

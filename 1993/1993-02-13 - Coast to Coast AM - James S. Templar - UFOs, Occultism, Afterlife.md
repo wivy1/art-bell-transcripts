@@ -109,7 +109,7 @@ Albuquerque.
 Albuquerque, New Mexico. Okay.
 
 [00:07:08] Caller 2:  
-I was wondering if this argon generator is being suppressed by the United States government. I understand the inventor, Mister Reich R E I C H, was held in prison 12 years.
+I was wondering if this argon generator is being suppressed by the United States government. I understand the inventor, Mister Reich, R E I C H, was held in prison 12 years.
 
 [00:07:23] James S. Templar:  
 That is correct. Of course, anything to do with medical mafia out there, and you try and heal anybody, alternate methods, and that's what they-he was using different, using this energy to heal people, and they put him in jail as a quack, and he was persecuted because of this. And while his books have still survived and are readily available, generally these devices are not used by anyone anymore, except for as experimental.
