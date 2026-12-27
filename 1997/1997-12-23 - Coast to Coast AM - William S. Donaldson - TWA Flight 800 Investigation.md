@@ -173,16 +173,28 @@ Well, so in other words, you thought that this lined out last line was not part 
 Yeah. Well, data. Yeah, exactly. And as it turns out, this type of flight data recorder has about a 30-hour playback, and it was only on the first 30 minutes of you know flight, so there was no data that that was still on the tape.
 
 [00:27:19] Art Bell:  
-So they do not previous they do not erase previous flights; they record over them, much as we might record a tape over another tape.
+So they do not erase previous flights; they record over them, much as-
+
+[00:27:24] William S. Donaldson:  
+Right.
+
+[00:27:24] Art Bell:  
+We might record a tape over another tape.
 
 [00:27:27] William S. Donaldson:  
 Right.
 
 [00:27:28] Art Bell:  
-Okay. Yeah. All right. So here's this line out last line, hard to decipher, but I take it you managed to decipher the line.
+Okay.
+
+[00:27:28] William S. Donaldson:  
+Yeah. So this thing-
+
+[00:27:29] Art Bell:  
+All right. So here's this lined-out last line, hard to decipher, but I take it you managed to decipher the line.
 
 [00:27:34] William S. Donaldson:  
-Right. And well, once you realize that it's a valid data line, and it is the last second recorded of startling because, for instance, here's what it tells you: the aircraft was climbing out, and I did a little look at the previous 10 or 15 seconds. It was climbing about 22 and a half feet per second. The airplane was-
+Right. And well, once you realize that it's a valid data line, and it is the last second recorded of the flight, it's startling because, for instance, here's what it tells you: the aircraft was climbing out, and I did a little look at the previous 10 or 15 seconds. It was climbing about 22 and a half feet per second. The airplane was-
 
 [00:28:01] Art Bell:  
 Right.

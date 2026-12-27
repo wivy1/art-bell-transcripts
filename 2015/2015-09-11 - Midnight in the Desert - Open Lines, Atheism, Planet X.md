@@ -699,16 +699,16 @@ No, no, no. Don't.
 I mean, I'll call. I'll hang up on the line because I was calling you on the phone too. So I was.
 
 [00:38:10] Art Bell:  
-Mo, whoever, whoever was calling on the Planet X is going to kill us. Line is gone.
+Mo, whoever, whoever was calling on the "Planet X is going to kill us" line is gone.
 
 [00:38:15] Caller 8:  
 That was me.
 
 [00:38:16] Art Bell:  
-That that was so. You believe that Planet X is going to kill us?
+That- that was- So you believe that Planet X is going to kill us?
 
 [00:38:20] Caller 8:  
-No, I believe it's not going to kill.
+No, I believe it's not going to kill-
 
 [00:38:21] Art Bell:  
 Well, then why would you call me on the Planet X is going to kill us line?
@@ -720,7 +720,19 @@ Well, I'm calling you on Skype now.
 In other words, you were hedging your bets.
 
 [00:38:30] Caller 8:  
-I guess I didn't hear you correctly. Yeah. Art, so I see. I'm ready. Let's get the other side going.
+I guess I didn't hear you correctly-
+
+[00:38:31] Art Bell:  
+Yeah.
+
+[00:38:32] Caller 8:  
+At first, Art, so-
+
+[00:38:32] Art Bell:  
+I see.
+
+[00:38:33] Caller 8:  
+I'm ready. Let's get the other side going.
 
 [00:38:34] Art Bell:  
 Well, I mean, what do you think about Ronald? He's packed up, ready to go. 23 days, all over.

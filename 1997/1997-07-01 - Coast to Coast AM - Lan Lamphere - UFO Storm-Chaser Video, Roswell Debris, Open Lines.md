@@ -1051,49 +1051,67 @@ No, unfortunately, there's a big story behind that. But at any rate, yeah, there
 Well, I don't know what to say. It is what it is. I made my promises. Thank you to Mel. And look, when you're in my business, if you don't keep your promises regarding information you receive, then pretty soon nobody comes to you with any more information. So you've got to keep your promises. I try to do that, and I really I have to do that. There's no other way. A lot of times it is inconvenient, but identifying Mel would have been a terrible breach of my professional ethics, such as they are, or you imagine them to be. West of the Rockies, you're on the air. Hi.
 
 [01:12:58] Caller 19:  
-Hey, what's up? I think I know what that bismuth stuff is. Bismuth magnesium, actually.
+Hey, what's up? I think I know what that bismuth stuff is.
 
-[01:13:05] Art Bell:  
+[01:13:01] Art Bell:  
+Bismuth magnesium, actually.
+
+[01:13:03] Caller 19:  
 Yeah. Is it in a frame?
 
-[01:13:05] Caller 19:  
-I beg your pardon.
+[01:13:05] Art Bell:  
+I beg your pardon?
 
-[01:13:06] Art Bell:  
+[01:13:06] Caller 19:  
 Is it incorporated in a frame of some kind?
 
-[01:13:10] Caller 19:  
-No. Well, anyway, I think I know what it is. What? If it's really from the early '50s or 40s or late '40s or whatever. Yes. It's consistent with a combination instrument. It's part magnetometer, part sail switch. It would go in the bottom of a well, one of the chambers of a collidometer, and it would their description of it being a airborne sensor. A collidometer is just a bunch of chambers in various sizes. Particles go through and make a 90-degree turn, and they fall out.
+[01:13:10] Art Bell:  
+No.
+
+[01:13:12] Caller 19:  
+Well, anyway, I think I know what it is.
+
+[01:13:13] Art Bell:  
+What?
+
+[01:13:14] Caller 19:  
+If it's really from the early '50s or '40 or late '40s or whatever-
+
+[01:13:18] Art Bell:  
+Yes.
+
+[01:13:18] Caller 19:  
+It's consistent with a combination instrument. It's part magnetometer, part sail switch. It would go in the bottom of a- well, one of the chambers of a collidometer, and it would be consistent with their description of it being a airborne sensor. A collidometer is just a bunch of chambers in various sizes. Particles go through 'em, make a 90-degree turn, and they fall out.
 
 [01:13:40] Art Bell:  
-The problem with this is that every rare metals manufacturer we've gone to, just about every good one in the U.S.
+Mm. The problem with this is that every rare metals manufacturer we've gone to, just about every good one in the U.S.-
 
 [01:13:47] Caller 19:  
-Well, I believe it was made by I can't. I don't think I said over the air bit. I think I know who made it. So send me the information.
+Well, I believe it was made by- I can't. I don't think I'll say it over the air, but I think I know who made it. So-
 
-[01:13:54] Art Bell:  
-Well, I don't have. There's no way I can. I don't. I don't do faxes and stuff.
+[01:13:53] Art Bell:  
+Send me the information.
 
-[01:14:00] Caller 19:  
-You don't do faxes. Don't you write letters?
+[01:13:55] Caller 19:  
+Well, I don't have- there's no way I could. I don't do faxes and stuff.
 
-[01:14:01] Art Bell:  
-Yeah, I could. I have to listen for your address later. But anyway, how many layers?
+[01:13:59] Art Bell:  
+You don't do faxes? Don't you write letters?
 
-[01:14:05] Caller 19:  
-There's twenty or something. It sounds like some. Okay, this changes its resistivity with magnetic flux. So, are you there?
+[01:14:01] Caller 19:  
+Yeah, I could. I'd have to listen for your address later. But anyway, how many layers? There's twenty or something? It sounds like some- okay, bismuth changes its resistivity with magnetic flux. So, are you there?
 
 [01:14:14] Art Bell:  
 I'm listening.
 
 [01:14:15] Caller 19:  
-Oh, so it's probably part of a sales switch.
+Oh, so it's probably part of a sail switch.
 
 [01:14:21] Art Bell:  
-No, I know. I you already said that.
+I know. You already said that.
 
 [01:14:22] Caller 19:  
-That would orient itself, and then this lens itself does not become radioactive. So if they were looking for you know, trace radio isotopes stuff like that, they would end up in the collidometer, which is a bunch of lightweight chambers. And then this thing would be part guidance, part you know, sales switch, and part instrument incorporated in the collidometer.
+That would orient itself, and then bismuth itself does not become radioactive. So if they were looking for you know, trace radioisotopes, stuff like that, they would end up in the collidometer, which is just a bunch of lightweight chambers. And then this thing would be part guidance, part you know, sail switch, and part instrument incorporated in the collidometer.
 
 [01:14:46] Art Bell:  
 All right. Well, I appreciate your call, sir, but that's just a big guess. And we have had scientists at Los Alamos, Sandia Labs, metals manufacturer that we've been able to tap on the shoulder, our scientists of nearly every stripe, labs that have tried to duplicate it, and these are the most powerful people in their fields in the country, and they don't have the slightest idea what it is, nor have they been able to duplicate it. So it may be as you suggest, but we've got a number of reports, including one that we paid for that was done at Carnegie in Washington, and our parts remain anomalous, unexplained, inexplicable. And presently, very arduous testing is going on with regard to apparent or thought to be anti-gravitic properties, and they are looking for a mass or weight reduction. Ah, and it's very delicate trying to get the proper voltage attached to this material. That's really all I can tell you right now. West of the Rockies, you're on the air. Hi.

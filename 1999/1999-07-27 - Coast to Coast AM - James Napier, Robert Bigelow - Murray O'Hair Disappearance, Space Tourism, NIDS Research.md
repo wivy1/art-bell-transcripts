@@ -1271,7 +1271,7 @@ The second one is, they're going to have to, for their own protection and the pr
 So, sort of a smaller astronaut qualification, really, in a way, not as an astronaut, but at least some minimal qualifications. You don't want a nut up there, and you don't want somebody to be sick.
 
 [01:57:31] Robert Bigelow:  
-Well, you also even minimum things. You want to be able to be sure that you understand what they might be allergic to, so that any foods would not be served to them, or certain kinds of you wouldn't want to give somebody an aspirin if they were allergic to that. So all those kinds of things have to be known beforehand. There would be an extensive survey that an applicant would fill out, and then that that isn't taken at face value. That is going to be completely redone again once the person checks into the orientation program.
+Well, you also even minimum things. You want to be able to be sure that you understand what they might be allergic to, so that any foods would not be served to them, or certain kinds of you wouldn't want to give somebody an aspirin if they were allergic to that. So all those kinds of things have to be known beforehand. There would be an extensive survey that someone who were an applicant would fill out, and then that that isn't taken at face value. That is going to be completely redone again once the person checks into the orientation program.
 
 [01:58:04] Art Bell:  
 Here's another thing. I'm sure you've flown a lot. I've flown a lot. Every time I fly, Bob, I get sick because some damn fool gets on an airplane with the flu and they're sneezing and coughing and hacking all the way to Chicago or New York, and by the- you know, a few days go by, and there you are down with the same thing.

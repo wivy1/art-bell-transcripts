@@ -734,7 +734,7 @@ Right.
 Would be thrown up into the high atmosphere.
 
 [01:08:52] Bonnie Ramthun:  
-It would be very similar to what happened with the meteor that killed the dinosaurs. You would create a blocking effect of the sun's rays, everything would cool down. Once you started the cooling down, it would cause an ice age, and you would end up with, you know, the few people who had survived, if they survived, would not then be able to plant or grow anything because the world would be glaciated, just as it was back in the ice age.
+It would be very similar to what happened with the meteor that killed the dinosaurs. You would create a blocking effect of the sun's rays, everything would cool down. Once you started the cooling down, it would cause an ice age, and you would end up with, you know, the few people who had survived, if they survived, would not then be able to plant or grow anything because the world would be glaciated, just as it was back in the ice age. And stuff.
 
 [01:09:19] Art Bell:  
 I just don't know how you could have, and of course ultimately you didn't. You said you began to have nightmares about it. Were you having nightmares about these scenarios?

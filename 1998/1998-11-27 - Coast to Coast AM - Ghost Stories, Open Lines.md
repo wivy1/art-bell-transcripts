@@ -982,7 +982,7 @@ Generators. Okay.
 Okay. And so I didn't really much believe him, and he gave me a midwatch, and I stood a midwatch on five and six switchgear, and heard somebody roaming around in the back room because what we had in that one switchgear we had our little office where we had our morning meetings and we had our you know gear pullers and our electrical equipment in there, and it sounded like someone opening, closing drawers and moving around. And I walk in there, and there's only one way in and out, one door, and you can see it from the switchgear where you're at. And I open the door, and there's nobody in there. And you know, I thought, well, maybe somebody's messing with me, but there was never anybody in that switchgear. And then I come to find out there was another ghost haunting number two and three switchgear. And by the way, if there's any listeners who were on the Enterprise who were in EE 30, electrical engineering group 30, they can verify this. And two and three switchgear, there was also a ghost. Now, from what I was told, these guys who were haunting had been vaporized by opening disconnects when they were fully energized, and what that had done is it drew an arc and created a fireball, and vaporized him and the switchgear around him. It just vaporized everything it touched, and so these people were instantly turned into gas.
 
 [01:09:06] Art Bell:  
-Cinder.
+Yeah, cinder.
 
 [01:09:07] Caller 9:  
 Right. And the one in two and three switchgear was more prevalent. One guy told me, says, "Yeah, you can't sleep in two and three switchgear because he'll keep you awake."

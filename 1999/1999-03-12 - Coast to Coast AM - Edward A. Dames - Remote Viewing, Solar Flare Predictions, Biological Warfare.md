@@ -737,10 +737,16 @@ Well, I'm not a psychic, so you'd have to give me 45 minutes to discern what you
 That's the length of a TRV session. My next question was obviously going to be, for the sake of the audience, if there was a test, a single test of something that blew out part of the atmosphere. You tell me whether that is connected with HAARP, and we need to worry about that?
 
 [00:58:33] Edward A. Dames:  
-It is not connected with HAARP. No, it was connected with a Star Wars initiative. It was a desperate, almost an act to keep up with the Joneses. I won't say who the Joneses are.
+It is not connected with HAARP. No, it was connected with a Star Wars initiative. It was a desperate, almost an act to keep up with the Joneses. I won't say who the Joneses are. Were.
 
 [00:58:50] Art Bell:  
-Were not hard to imagine. All right. One of the things that you said that we would talk about tonight is particularly intriguing. I don't have the slightest idea what it's about. You remote viewed Satan. I told you not to, but you did anyway, and it was really something else. And then you sent me a message saying, for this show, we would discuss something Workshop. What in the world is the Devil's Workshop, Ed?
+Not hard to imagine.
+
+[00:58:52] Edward A. Dames:  
+Mm-hmm.
+
+[00:58:53] Art Bell:  
+All right. One of the things that you said that we would talk about tonight is particularly intriguing. I don't have the slightest idea what it's about. You remote viewed Satan. I told you not to, but you did anyway, and it was really something else. And then you sent me a message saying, for this show, we would discuss something called the Devil's Workshop. What in the world is the Devil's Workshop, Ed?
 
 [00:59:21] Edward A. Dames:  
 Well, you recall that I spent a lot of time looking into this concept that there is an entity that is connected with our idea. And we covered all of that. And I said there's two things that I'm looking at now, and I want to follow up on. One is the strategy that this supernatural entity is attempting to execute, and the other is a project that it has. Now, the strategy I talked about involved at the time a our last show. I said that there are puppets, human puppets that are being manipulated, and that this one particular stratagem involved an assassination team of three individuals that would assassinate a high-ranking Israeli cleric or official. Remember that?
@@ -1214,25 +1220,67 @@ Aeolium?
 Aeolium from the Greek god's name Aeolus, who was the Greek god of winds. These things are real, and they really are living things. Where they came from, whether or not they've always been here, I do not know. What part they play in the ecology of the planet, I don't know that either. They appear to have different species. They appear not to be more intelligent than either an insect or somewhere between an insect and a bird, but they are real, Art.
 
 [01:29:03] Art Bell:  
-Well, you know, I think they're real too, and he's able to document what appears to be intelligent movement. Now we don't really see these things, but at certain speeds and shutter speeds, you see them. Well, we know how you can actually record them.
+Well, you know, I think they're real too, and he's able to document what appears to be intelligent movement. Now we don't really see these things, but at certain camera speeds and shutter speeds, you see them.
+
+[01:29:19] Edward A. Dames:  
+Well, we know how to capture-
+
+[01:29:19] Art Bell:  
+You can record them. You can actually record them.
 
 [01:29:22] Edward A. Dames:  
-Well, what we at PSI TECH we just again this was purely by accident, purely serendipitous. It was an adjunct to our Starman studies. We now know how to attract them like moths to a flame, and that's nice because we can spend more time studying them, which is not my primary purpose. I mean, I did not want to do this, but I think it's pretty important in terms of biology.
+Well, what we at PSI TECH we just again this was purely by accident, purely serendipitous. It was an adjunct to our Starman studies. We now know how to attract them like moths to a flame, and that's nice because we can spend more time studying them, which is not my primary purpose. I mean, I did not want to do this, but I think it's pretty important in terms of biology. And-
 
 [01:29:45] Art Bell:  
-And how do you attract them?
+How do you attract them?
 
 [01:29:47] Edward A. Dames:  
-That's a trade secret right now. Because I just you know your great great grandfather's great great grandfather thought the world was flat, and there's a lot of things happening. That was only what eight generations ago, of things are going on here now that would have been as inconceivable as electricity to our to that generation, and this is one of them. I think this whole new life form has passed us by because our eyes cannot see that particular spectrum very clearly, nor can we process information that rapidly. We're bandwidth limited, so we need instruments, Art, like the microscope, like the telescope, and like other things. Instruments become really important because, and if we don't design them correctly, we may miss entire life forms. The idea that Ray Bradbury had when he wrote the book Martian Chronicles about building an entire city on top of a people who you can't see, and having them try to communicate with you-that may be very real. So, when we go out to the stars, if we ever make it that far, we need to take instruments that are designed and engineered to look for possibly life forms like this that we will now begin to study.
+That's a trade secret right now.
+
+[01:29:50] Art Bell:  
+Ha ha.
+
+[01:29:51] Edward A. Dames:  
+But I just, you know, your great great grandfather's great great grandfather thought the world was flat, and there's a lot of things happening. That was only, what, eight generations ago.
+
+[01:29:59] Art Bell:  
+Uh-huh.
+
+[01:30:00] Edward A. Dames:  
+And a lot of things are going on here now that would have been as inconceivable as electricity to our to that generation, and this is one of them. I think this whole new life form has passed us by because our eyes cannot see that particular spectrum very clearly, nor can we process information that rapidly. We're bandwidth limited, so we need instruments, Art, like the microscope, like the telescope, and like other things. Instruments become really important because, and if we don't design them correctly, we may miss entire life forms. The idea that Ray Bradbury had when he wrote the book Martian Chronicles about building an entire city on top of a people who you can't see, and having them try to communicate with you-that may be very real. So, when we go out to the stars, if we ever make it that far, we need to take instruments that are designed and engineered to look for possibly life forms like this that we will now begin to study.
 
 [01:31:06] Art Bell:  
-Well, Jose Escamilla will get a great boost from what you have said. Well, he's a remarkable guy. It's really gutsy, as you point out, saying what he says.
+Well, Jose Escamilla will get a great boost from what you have said.
 
-[01:31:15] Edward A. Dames:  
-A lot of guts to do something like that because you know, I'm sure that I was not the only one that had a reaction like this, and yet I thought, wow, wouldn't it be neat? And it is.
+[01:31:10] Edward A. Dames:  
+Well-
+
+[01:31:11] Art Bell:  
+He's a remarkable guy. It's really gutsy, as you point out, saying what he says.
+
+[01:31:14] Edward A. Dames:  
+Takes a lot of guts to do something like that
+
+[01:31:16] Art Bell:  
+Yeah, oh yeah.
+
+[01:31:16] Edward A. Dames:  
+Because, you know, I'm sure that I was not the only one that had a reaction like this, and yet I thought, wow, wouldn't it be neat?
+
+[01:31:24] Art Bell:  
+Mm-hmm.
+
+[01:31:24] Edward A. Dames:  
+And it is.
 
 [01:31:25] Art Bell:  
-It is real. All right, back to Starman.
+It is.
+
+[01:31:25] Edward A. Dames:  
+It's real.
+
+[01:31:26] Art Bell:  
+All right, back to Starman now.
 
 [01:31:27] Edward A. Dames:  
 Okay. All right.

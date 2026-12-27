@@ -113,10 +113,16 @@ Well, over a year at least.
 I guess we better go back to the beginning when all of this began. A lot of people. You know, my audience is probably twice as size it was last time you and I talked. So, a lot of the audiences never heard a word from you. Now, when and how did you get involved in what became the Philadelphia Experiment? I mean, if you go back to the first moment when somebody said something to you about it, or when you knew about it, when was that?
 
 [00:08:38] Al Bielek:  
-Well, when I knew what I was being involved in, along with my brother Duncan, was after we were on the project. We both finished our schooling. We both had PhDs in physics. I from Harvard, and he from University of Edinburgh, Scotland. We enlisted in the Navy in September of 1939. 90-day wonder school. Didn't know what we were to be assigned to, but this 90-day wonder school was for those who are selected for special programs. We were given commissions as we joined the Navy.
+Well, when I knew what I was being involved in, along with my brother Duncan, was after we were on the project. We both finished our schooling. We both had PhDs in physics. I from Harvard, and he from University of Edinburgh, Scotland. We enlisted in the Navy in September of 1939. Went through a 90-day wonder school. Didn't know what we were to be assigned to, but this 90-day wonder school was for those who are selected for special programs. We were given commissions as we joined the Navy.
 
 [00:09:15] Art Bell:  
-You became JG. Oh, you became a lieutenant.
+You became-
+
+[00:09:15] Al Bielek:  
+Lieutenant JG.
+
+[00:09:16] Art Bell:  
+What did you- Oh, you became a lieutenant.
 
 [00:09:19] Al Bielek:  
 Yes, and then of course after Christmas we were assigned to the Institute of Advanced Study at Princeton, New Jersey.
@@ -125,13 +131,31 @@ Yes, and then of course after Christmas we were assigned to the Institute of Adv
 By the way, do you know that I was in the Air Force and second lieutenants were sort of like the bottom of the barrel. Ones who had come through these 90-day schools, Al. I mean, any enlisted man of any period at all in the service, there was no greater fear than somebody like you who just came out of 90 days and all of a sudden has all this power.
 
 [00:09:48] Al Bielek:  
-Yes, there are many stories told about the ninety-day wonders. None of them were true, too.
+Yes, there are many stories told about the ninety-day wonders.
+
+[00:09:52] Art Bell:  
+Mm.
+
+[00:09:54] Al Bielek:  
+That didn't apply-
+
+[00:09:54] Art Bell:  
+Most were true, too.
+
+[00:09:55] Al Bielek:  
+Did not apply to me at all.
 
 [00:09:56] Art Bell:  
-So anyway, you did get through it. You became a lieutenant, and they assigned you to do what?
+So anyway, you did, you did get through it. You became
+
+[00:09:59] Al Bielek:  
+Yeah.
+
+[00:09:59] Art Bell:  
+A lieutenant, and they assigned you to do what?
 
 [00:10:02] Al Bielek:  
-Well, all I told us was we were being assigned to the Institute of Advanced Study at Princeton, New Jersey, and we had no idea what it was about. Well, father apparently had arranged this because he had tremendous connections in the intelligence service, even though he had left the navy himself in 1929.
+Well, all they told us was we were being assigned to the Institute of Advanced Study at Princeton, New Jersey, and we had no idea what it was about. Well, father apparently had arranged this because he had tremendous connections in the intelligence service, even though he had left the navy himself in 1929.
 
 [00:10:18] Art Bell:  
 That was your father.
