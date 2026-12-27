@@ -633,7 +633,7 @@ That's who we are. Good morning. I have with me a whole array of people. It's Di
 At least half the people I see are dead. You mean that's not normal?
 
 [01:13:35] Art Bell:  
-All right. Anyway, I think that the gentlemen on the line right now are going to be happy to hear this because I'm getting a lot of these. This is typical. This is from John listening to WLS in Chicago, and he simply says, "Art, hey, I just downloaded the questions, and when they have a town hall meeting in the state of Illinois here, I plan on going and asking. I'll get back to you with a follow up. So I'm getting a whole lot of that. That's really good news. When we when we left though at the top of the hour, Peter Gersten was expressing some agitation at the fact that we perhaps were not as well prepared going into this as we might have been.
+All right. Anyway, I think that the gentlemen on the line right now are going to be happy to hear this because I'm getting a lot of these. This is typical. This is from John listening to WLS in Chicago, and he simply says, "Art, hey, I just downloaded the questions, and when they have a town hall meeting in the state of Illinois here, I plan on going and asking. I'll get back to you with a follow up." So I'm getting a whole lot of that. That's really good news. When we when we left though at the top of the hour, Peter Gersten was expressing some agitation at the fact that we perhaps were not as well prepared going into this as we might have been.
 
 [01:14:20] Richard C. Hoagland:  
 Art, let me address Peter's pessimism.
@@ -1703,7 +1703,7 @@ All right, good. We'll do it. Richard C. Hoagland is here. He'll spend the last 
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:26:27] Art Bell:  
-That's exactly what it is. Good morning, everybody. Richard C. Hoagland is here, and we're about to go to the phones. First, though, the usual required and energetic commercial messages. See, I knew that we would get this kind of fax just real quickly, Richard. It says, "Dear Art, if there is an alien base on Mars, due to the lack of atmosphere, it would certainly be underground. The Mars Lander signal says it's underground. One plus one equals the lander is underground in their base. Thank you, Lonnie.
+That's exactly what it is. Good morning, everybody. Richard C. Hoagland is here, and we're about to go to the phones. First, though, the usual required and energetic commercial messages. See, I knew that we would get this kind of fax just real quickly, Richard. It says, "Dear Art, if there is an alien base on Mars, due to the lack of atmosphere, it would certainly be underground. The Mars Lander signal says it's underground. One plus one equals the lander is underground in their base." Thank you, Lonnie.
 
 [02:27:09] Richard C. Hoagland:  
 Well, I disagree because if it was underground, we wouldn't hear a damn thing. All right, this man has obviously never tried to receive UHF signals. You know, from from

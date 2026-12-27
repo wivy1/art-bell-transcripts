@@ -1160,7 +1160,7 @@ Okay, I'll hold it right there. Gordon-Michael Scallion is my guest, and he did 
 Morning, everybody. Gordon-Michael Scallion is my guest, and we are discussing specific predictions right now. And I think we'll move a little further over toward the Middle East because I've got several questions coming right up.
 
 [02:10:04] Art Bell:  
-Once again, here's Gordon-Michael Scallion, and Gordon, I've got a story here which cleared the Jerusalem Post on the 8th. It says, "Arafat, in a speech broadcast today, said that a Palestinian Authority chairman, Yasser Arafat, threatened that if Israel does not retreat from Palestinian-ruled areas, there will be quote a disastrous explosion that will impact the stability of the whole world. Now, that you know, it could just be a boisterous threat. There are so many of them over there. However, that sounds pretty dire. And so, obviously, I'd like to know what you see coming for the Middle East.
+Once again, here's Gordon-Michael Scallion, and Gordon, I've got a story here which cleared the Jerusalem Post on the 8th. It says, "Arafat, in a speech broadcast today, said that a Palestinian Authority chairman, Yasser Arafat, threatened that if Israel does not retreat from Palestinian-ruled areas, there will be quote a disastrous explosion that will impact the stability of the whole world." Now, that you know, it could just be a boisterous threat. There are so many of them over there. However, that sounds pretty dire. And so, obviously, I'd like to know what you see coming for the Middle East.
 
 [02:10:57] Gordon-Michael Scallion:  
 Well, you know, the Middle East, of course, dominates the news. But India and Pakistan, of course, has overshadowed that as of late.

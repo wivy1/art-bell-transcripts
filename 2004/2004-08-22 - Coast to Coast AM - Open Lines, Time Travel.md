@@ -1993,7 +1993,7 @@ Well, I'm going to tell- let me finish the story.
 Please.
 
 [02:26:40] Caller 24 (Crystal):  
-Okay. So, you know, I remember telling her I was probably 18 or 19, and she was probably about a year younger than me. And I remember telling her, "Well, let's just, you know, everything's going to be okay. Let's just not panic here. Everything's going to be all right. Anyway, I noticed it raised up higher. I don't know how far off the ground it actually was, but I would say probably equal to a ten-story or fifteen-story, you know, building.
+Okay. So, you know, I remember telling her I was probably 18 or 19, and she was probably about a year younger than me. And I remember telling her, "Well, let's just, you know, everything's going to be okay. Let's just not panic here. Everything's going to be all right." Anyway, I noticed it raised up higher. I don't know how far off the ground it actually was, but I would say probably equal to a ten-story or fifteen-story, you know, building.
 
 [02:27:16] Art Bell:  
 Big.

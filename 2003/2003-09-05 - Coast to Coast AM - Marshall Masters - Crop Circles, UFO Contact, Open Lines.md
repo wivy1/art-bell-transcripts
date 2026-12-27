@@ -446,7 +446,7 @@ Well, but that that word covers a lot of territory. I mean, a lot of, awful lot 
 Yes, and
 
 [00:39:27] Art Bell:  
-And the optimists that I listen to, like yourself, tend to think these or sort of gloss over these events, saying, "Well, you know, everything is going to be a wonderful future. Yes, there's going to be a little rough spot there, but then, you know, we'll get over that. Well, in that little rough spot, millions or even billions die.
+And the optimists that I listen to, like yourself, tend to think these or sort of gloss over these events, saying, "Well, you know, everything is going to be a wonderful future. Yes, there's going to be a little rough spot there, but then, you know, we'll get over that." Well, in that little rough spot, millions or even billions die.
 
 [00:39:46] Marshall Masters:  
 That's right. But yeah, yes, it sounds cold and callous. But the question is, is what's better-that we persevere, evolve, become better, or we just become another layer in the fossil record, and some other species winds up digging us out of the ground like we're digging up the dinosaurs?
@@ -1921,7 +1921,7 @@ I was. I had held onto that equation for more than 30 years, and was finally wro
 You included the equation.
 
 [01:55:02] Caller 20 (Gary):  
-Yes, I did, and he basically in short wrote, "I must honestly say that items of information like your equation usually do not prove out. This would not disprove the reality of the experience. How could we know that such an item was not a deliberate red herring of the aliens? Now, he suggested that I contact a Mr. John Carpenter out of Springfield, Missouri.
+Yes, I did, and he basically in short wrote, "I must honestly say that items of information like your equation usually do not prove out. This would not disprove the reality of the experience. How could we know that such an item was not a deliberate red herring of the aliens?" Now, he suggested that I contact a Mr. John Carpenter out of Springfield, Missouri.
 
 [01:55:25] Art Bell:  
 Right.

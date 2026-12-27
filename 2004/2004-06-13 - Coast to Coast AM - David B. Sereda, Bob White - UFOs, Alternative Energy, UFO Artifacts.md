@@ -92,7 +92,7 @@ And I said, "I'll stay awake and watch this thing." Well, as we got closer, we r
 Uh huh.
 
 [00:08:05] Bob White:  
-And I reached over and shut the headlights off. There was no traffic on this was old Highway Six, and there was no traffic. And I just felt it was safe to do that. And I said, "Let's drive this way until you get close enough to it. I wanted to get out and look at it. And so anyway, I turned off the headlights when we got pretty close to it, and she pulled up to off the side of the road there, and I got out of the car to look at it. Now my first thought was, this is those big halogen lights, and they're doing night mining here.
+And I reached over and shut the headlights off. There was no traffic on this was old Highway Six, and there was no traffic. And I just felt it was safe to do that. And I said, "Let's drive this way until you get close enough to it." I wanted to get out and look at it. And so anyway, I turned off the headlights when we got pretty close to it, and she pulled up to off the side of the road there, and I got out of the car to look at it. Now my first thought was, this is those big halogen lights, and they're doing night mining here.
 
 [00:08:34] Art Bell:  
 Okay.

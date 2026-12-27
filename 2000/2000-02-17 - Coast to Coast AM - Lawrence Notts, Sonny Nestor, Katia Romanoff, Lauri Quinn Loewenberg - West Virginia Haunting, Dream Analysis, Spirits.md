@@ -2918,7 +2918,7 @@ So, anyways, he said it was two o'clock in the afternoon. He said, "Beautiful da
 Yeah.
 
 [02:58:25] Caller 8 (Missing Learjet Tim):  
-And they said, "Well, this is the way it works. Not speaking for NASA, but as a group, we're on the shuttle. If we want to do something, we get together, we have a discussion, and if we decide that we're not going to do it as a group, we make the decision, and that's the way it works. So we're not moving camp. So he just let it ride, and he waited till two o'clock that morning.
+And they said, "Well, this is the way it works. Not speaking for NASA, but as a group, we're on the shuttle. If we want to do something, we get together, we have a discussion, and if we decide that we're not going to do it as a group, we make the decision, and that's the way it works. So we're not moving camp." So he just let it ride, and he waited till two o'clock that morning.
 
 [02:58:45] Art Bell:  
 Yes.
