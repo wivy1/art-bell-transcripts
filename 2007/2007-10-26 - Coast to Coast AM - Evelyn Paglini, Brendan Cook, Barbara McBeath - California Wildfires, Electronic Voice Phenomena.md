@@ -1190,13 +1190,19 @@ And you were nowhere. Where were you during this, Barbara?
 I was probably upstairs.
 
 [01:16:00] Brendan Cook:  
-Yeah. Basically, what had happened is my flashlight went out as I was walking into the basement of the mausoleum. huh. And I figured I knew the mausoleum well enough that I could find the light switch without any light. Yeah. Well, you kind of find out that that didn't work out too well.
+Yeah. Basically, what had happened is my flashlight went out as I was walking into the basement of the mausoleum.
+
+[01:16:05] Art Bell:  
+Uh-huh.
+
+[01:16:06] Brendan Cook:  
+And I figured I knew the mausoleum well enough that I could find the light switch without any light. Yeah. Well, you kind of find out that that didn't work out too well.
 
 [01:16:15] Art Bell:  
 How many stairs did you fall down?
 
 [01:16:17] Brendan Cook:  
-Oh, there was a good 10. It's been this is hard marble staircase.
+Oh, there was a good 10. It's been- this is hard marble staircase, so...
 
 [01:16:23] Art Bell:  
 All right. Here it comes.

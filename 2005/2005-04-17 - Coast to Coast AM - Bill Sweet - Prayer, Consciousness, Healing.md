@@ -1933,16 +1933,34 @@ How are you doing, gentlemen?
 Okay.
 
 [02:51:17] Caller 20:  
-Well, it's kind of religious belief that two things of all religions always exist. One is thou shalt not kill, of course. huh. And the other aspect, you know, except for Buddha, because Buddha is one to one. But two or more are gathered in my name, you know, I am present. So, do you think possibly? I'm sorry, Bill. That I mean, was it your understanding that because you said they didn't necessarily believe in God, yet they were very spiritual people.
+Well, it's kind of religious belief that two things of all religions always exist.
+
+[02:51:23] Art Bell:  
+Uh-huh.
+
+[02:51:23] Caller 20:  
+One is thou shalt not kill, of course.
+
+[02:51:25] Art Bell:  
+Uh-huh.
+
+[02:51:26] Caller 20:  
+And the other aspect, you know, except for Buddha, because Buddha is one to one. But two or more are gathered in my name, you know, I am present. So, do you think possibly? I'm sorry, Bill. That I mean, was it your understanding that because you said they didn't necessarily believe in God, yet they were very spiritual people.
 
 [02:51:46] Bill Sweet:  
-They believed in God.
+No, they believed in God.
 
 [02:51:47] Caller 20:  
-Pardon me.
+You think- Pardon me?
 
 [02:51:48] Bill Sweet:  
-They believed in God. Okay. They were spiritual people. They worked for the church. They were believing God.
+They believed in God.
+
+[02:51:50] Caller 20:  
+Okay.
+
+[02:51:50] Bill Sweet:  
+They were spiritual people. They worked for the church. They were believing God.
 
 [02:51:55] Caller 20:  
 Okay. Do you think they were looking for a link? Do you think they were trying to do what the Catholic Church has always denied, in order to link science and basically, I suppose, in today's life, the regular person,

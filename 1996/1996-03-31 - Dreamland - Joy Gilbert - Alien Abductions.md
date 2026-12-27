@@ -189,10 +189,19 @@ All right. You mentioned. Let me see if I can get you in a little trouble or not
 Yes.
 
 [00:11:16] Art Bell:  
-It's a very sensitive subject with a lot of people, Joy. huh. These beings that you have been interacting with.
+It's a very sensitive subject with a lot of people, Joy.
+
+[00:11:19] Joy Gilbert:  
+Uh-huh.
+
+[00:11:21] Art Bell:  
+These beings that you have been interacting with.
+
+[00:11:25] Joy Gilbert:  
+Uh-huh.
 
 [00:11:26] Art Bell:  
-Huh. Are they representatives of the creator? Are they the creators? What?
+Are they representatives of the creator? Are they the creators? What?
 
 [00:11:31] Joy Gilbert:  
 Oh.

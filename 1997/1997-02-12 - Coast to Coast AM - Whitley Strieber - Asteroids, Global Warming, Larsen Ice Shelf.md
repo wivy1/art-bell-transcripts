@@ -2042,10 +2042,10 @@ Good morning, sir.
 Good morning to you.
 
 [02:58:33] Caller 22:  
-I talked to you last week about my mother, and we're she had a tumor removed.
+I talked to you last week about my mother, and we're- she had a tumor removed?
 
 [02:58:38] Art Bell:  
-Yes. Oh, yes. huh.
+Yes. Oh, yes. Uh-huh.
 
 [02:58:39] Caller 22:  
 And I'd just like to say that it came back benign.

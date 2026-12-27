@@ -60,13 +60,19 @@ So you had a whole life of violence.
 Oh yeah, I mean it was how I looked at things. It's how I dealt with it. I didn't listen to it two minutes. I knocked it out.
 
 [00:09:18] Art Bell:  
-What what service were you?
+What service were you in?
 
 [00:09:21] Dannion Brinkley:  
 Marine Corps.
 
 [00:09:21] Art Bell:  
-So you got out of the Marine Corps. huh. After Nam, you got out of the Marine Corps. I did the same thing. Mine was Air Force, but you know, after my time, four years. Thank you. Goodbye.
+So you got out of the Marine Corps.
+
+[00:09:23] Dannion Brinkley:  
+Mm-hmm.
+
+[00:09:24] Art Bell:  
+After Nam, you got out of the Marine Corps. I did the same thing. Mine was Air Force, but you know, after my time, four years. Thank you. Goodbye.
 
 [00:09:32] Dannion Brinkley:  
 Well, I stayed. I mean, I just went to work doing the same things, but on the outside, because then it was contracts. When you look at what a description of me would be now, would be plausible deniability, My existence, by you know, like I say, military intelligence is an oxymoron. But my my particular, if I had to describe it, it would be plausible, not deniability, that you could have someone who knew how to do it to do it, yet you could never take any responsibility for it. I think that what we let happen to us, Art, and I know you know this is true because we're in the same age group. That what we let happen is for one day, because we, a lot of people didn't want to really look at it. We chose to let lying, cheating, stealing, murder become ways in which we operated our government, our way of life.

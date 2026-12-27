@@ -2849,7 +2849,13 @@ Hi. Who's this?
 That is such an odd question.
 
 [03:08:03] Caller 21:  
-Oh, yes, it is. I'm sorry, I didn't recognize your voice right away. huh. I had to. I wanted to let you know. I have where I live. I live in Flint, Michigan.
+Oh, yes, it is. I'm sorry, I didn't recognize your voice right away.
+
+[03:08:07] Art Bell:  
+Uh-huh.
+
+[03:08:08] Caller 21:  
+I had to- I wanted to let you know. I have- where I live, I live in Flint, Michigan.
 
 [03:08:13] Art Bell:  
 Yes.

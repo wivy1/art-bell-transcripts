@@ -990,10 +990,10 @@ Yes.
 There's a piece you've been playing for about the last two and a half years. I've been listening to you, and it starts out with a pounding drum beat, and it's not the one that was just on. And I was wondering.
 
 [01:09:29] Art Bell:  
-Oh yes. huh.
+Oh yes. Uh-huh.
 
 [01:09:31] Caller 12 (Mark):  
-If you could tell me what the name of that one was,
+If you could tell me what the name of that one was and what the-
 
 [01:09:32] Art Bell:  
 Africa.

@@ -175,10 +175,22 @@ Uh, another thing I wanted to ask: Had you heard anything about an earthquake in
 An earthquake in Yuma. You know, I did hear something about an earthquake in Yuma, and I'm sorry I can't give you the details. But I, you know, now that you mention it, there surely, of course, there was one in the Bay Area, and then I did see something about Yuma, but I can't remember the details.
 
 [00:24:48] Caller 2 (Dennis):  
-I caught the tail end of it on the news, and I wasn't quite sure if it was what I was hearing. huh. The other thing, just a comment: It seems to me, David John Oates, who I really like, it's he strikes me as being just very easily influenced by the wrong people.
+Well, I caught the tail end of it on the news, and I wasn't quite sure if it was what I was hearing.
+
+[00:24:53] Art Bell:  
+Uh-huh.
+
+[00:24:55] Caller 2 (Dennis):  
+The other thing, just a comment: It seems to me, David John Oates, who I really like, it's he strikes me as being just very easily influenced by the wrong people.
 
 [00:25:07] Art Bell:  
-Does he? Yeah. You know, if I were you, I would. Have you made it to my website?
+Does he?
+
+[00:25:08] Caller 2 (Dennis):  
+Yeah.
+
+[00:25:08] Art Bell:  
+You know, if I were you, I would- Have you made it to my website?
 
 [00:25:12] Caller 2 (Dennis):  
 I haven't had the chance. I really.
