@@ -1251,10 +1251,10 @@ Yes.
 This is big stuff-very, very important stuff. Is it your feeling, Nick, that your government and my government know about all of this that we have encountered and made some kind of deal with these beings, whoever it is, or what do you think the state of knowledge is in our governments?
 
 [01:06:10] Nick Pope:  
-My honest answer to the question about the American government is, I have no idea. I could never get any access. Even I could never get anything other than the party line, which is we're not in this game anymore and haven't been since Blue Book was shut down in '69. In my own government, where I can speak, I hope with some degree of authority. My view, my feeling is that there is not a cover-up. That there's not any knowledge that these things are real. I think we're searching for answers. There are certainly many people in government in the military who are prepared to look at this with an open mind. But it's not my feeling that somewhere there's someone here that knows
+My honest answer to the question about the American government is, I have no idea. I could never get any access. Even I could never get anything other than the party line, which is we're not in this game anymore and haven't been since Blue Book was shut down in '69. In my own government, where I can speak, I hope with some degree of authority. My view, my feeling is that there is not a cover-up. That there's not any knowledge that these things are real. I think we're searching for answers. There are certainly many people in government in the military who are prepared to look at this with an open mind. But it's not my feeling that somewhere there's someone here that knows about it.
 
 [01:06:57] Art Bell:  
-About it. All right, all right, all right. Let me ask you this then: Is it your view and the view of a lot of Brits that the American government does know about it, has made contact, and does know a hell of a lot more than it's saying? I mean, do the British suspect the American government of knowing what they don't?
+Okay. All right, all right, all right. Let me ask you this then: Is it your view and the view of a lot of Brits that the American government does know about it, has made contact, and does know a hell of a lot more than it's saying? I mean, do the British suspect the American government of knowing what they don't?
 
 [01:07:18] Nick Pope:  
 A lot of people do, but I'd better not answer that question.
@@ -2311,13 +2311,49 @@ Well, I'm going to say something which probably won't be too popular with some o
 That's all right.
 
 [02:17:01] Nick Pope:  
-But I think that there is a genuine phenomenon in terms of the very simple circles, and that you know it hasn't gone away. It's just that it's not being reported when there are all these much more newsworthy crop circles, which make much better pictures in the newspapers, and I think the answer there, frankly, is likely to be some form of meteorological phenomenon. But I don't buy into the theory that these are being caused by UFOs, either either landing in some way and swelling these patterns or creating them with some sort of directed energy weapon. I just haven't seen anything that would support that hypothesis. Well,
+But I think that there is a genuine phenomenon in terms of the very simple circles, and that you know it hasn't gone away. It's just that it's not being reported when there are all these much more newsworthy crop circles, which make much better pictures in the newspapers, and I think the answer there, frankly, is likely to be some form of meteorological phenomenon. But I don't buy into the theory that these are being caused by UFOs, either either landing in some way and swirling these patterns or creating them with some sort of directed energy weapon. I just haven't seen anything that would support that hypothesis.
 
 [02:17:43] Art Bell:  
-Maybe you could explain to us how these intricate, amazing formations get done over acres and acres and acres of land without people getting caught and that sort of thing. I, I just, we all wonder about that.
+Well, maybe you could explain to us how these intricate, amazing formations get done over acres and acres and acres of land without people getting caught and that sort of thing. I, I just, we all wonder about that.
 
 [02:17:58] Nick Pope:  
-I think the first point is to stress that although people have this image of Doug and Dave as being of a kind of archetypal crop circle hoaxers, I think that firstly the answer is there are much larger teams of people out, so there's just more or less work for the individuals to do, and everyone has their little piece to do. The other answer to your question, and I'm going to have to choose my words extremely carefully here for legal reasons and not mention any names, is that of course some farmers might find it quite lucrative to have a pattern on their crop.
+I think the first point is to stress that although people have this image of Doug and Dave
+
+[02:18:04] Art Bell:  
+Yeah.
+
+[02:18:04] Nick Pope:  
+as being of a kind of archetypal
+
+[02:18:06] Art Bell:  
+That's right.
+
+[02:18:06] Nick Pope:  
+crop circle
+
+[02:18:07] Art Bell:  
+That's right.
+
+[02:18:07] Nick Pope:  
+hoaxers,
+
+[02:18:08] Art Bell:  
+Yes.
+
+[02:18:08] Nick Pope:  
+I think that firstly the answer is there are much larger teams of people out, so there's just more or less work for the individuals to do, and everyone has their little piece to do. The other answer to your question, and I'm going to have to choose my words extremely carefully here for legal reasons and
+
+[02:18:31] Art Bell:  
+Oh.
+
+[02:18:31] Nick Pope:  
+not mention any names,
+
+[02:18:32] Art Bell:  
+Oh.
+
+[02:18:32] Nick Pope:  
+is that of course some farmers might find it quite lucrative to have a pattern on their crop.
 
 [02:18:39] Art Bell:  
 No,

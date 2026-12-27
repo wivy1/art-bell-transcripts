@@ -2555,7 +2555,7 @@ Well, I don't know if I want to do it again because I don't know where I went.
 Oh well, you have a good point there.
 
 [03:32:23] Caller 16:  
-I mean, I absolutely went somewhere, but you know, a whole hour. I mean, it's not as bad as three or four hours, and I wasn't driving a tanker thing, God. Thank God I wasn't driving one. But I just sort of thought, okay, I wish I could remember where I went.
+I mean, I absolutely went somewhere, but you know, a whole hour. I mean, it's not as bad as three or four hours, and I wasn't driving a tanker, thank God. Thank God I wasn't driving one. But I just sort of thought, okay, I wish I could remember where I went.
 
 [03:32:44] Art Bell:  
 You must really like enclosed spaces.
@@ -2564,7 +2564,25 @@ You must really like enclosed spaces.
 Well, some, yeah. I was thinking if you could build your own coffin and get used to it. Not that I want to be buried because I don't. But
 
 [03:32:55] Art Bell:  
-Well, you could, you know, people they don't think about these things, but yeah, you could go out and buy a coffin and just sort of and try to get used to it. Oh, that's right. You know, spend a little recreational time in your coffin.
+Well, you could, you know, people they don't think about these things, but yeah, you could go out and buy a coffin
+
+[03:33:02] Caller 16:  
+And just sort of
+
+[03:33:02] Art Bell:  
+and try to get used to it.
+
+[03:33:03] Caller 16:  
+Sleep in it.
+
+[03:33:04] Art Bell:  
+You know? Yeah. Oh, that's right.
+
+[03:33:05] Caller 16:  
+You know.
+
+[03:33:05] Art Bell:  
+Spend a little recreational time in your coffin.
 
 [03:33:07] Caller 16:  
 Put the door down
@@ -2591,7 +2609,13 @@ Well, but that doesn't go together, so I decided to be cremated instead because 
 Well, there's a kind of sound with cremation too.
 
 [03:33:27] Caller 16:  
-You mean like the sizzle, like the frying?
+You mean like the sizzle?
+
+[03:33:28] Art Bell:  
+Like
+
+[03:33:28] Caller 16:  
+Like the frying?
 
 [03:33:29] Art Bell:  
 Like listen.
@@ -2600,13 +2624,19 @@ Like listen.
 Yeah, I don't know if I like that sound.
 
 [03:33:36] Art Bell:  
-Well, well, you'll find out.
+Well,
+
+[03:33:36] Caller 16:  
+Oh.
+
+[03:33:37] Art Bell:  
+Well, you'll find out.
 
 [03:33:39] Caller 16:  
-I guess it'll last. Well, you know how they cook you for several hours. I'm gonna get used to it and like it better than I think.
+I guess it'll last. Well, you know how they cook you for several hours. I might get used to it and like it better than I think, but
 
 [03:33:45] Art Bell:  
-But I can't imagine they cook you for several hours.
+I can't imagine they cook you for several hours.
 
 [03:33:47] Caller 16:  
 Oh, they do because no, I've taken the tour of the mortuary place.
