@@ -801,7 +801,7 @@ With the Reaper's diagnostician, Dr. Janis Amatuzio, like the song says, 40,000 
 I do recall hearing about that, and I don't recall knowing what the answer to that was, or if they ever figured out what that was.
 
 [01:20:59] Art Bell:  
-Right, right, exactly right. That's the same position I was left in. It is like they told the story and went, "Oh my God, what was that?" And then there was never any follow up.
+Right, right, exactly right. That's the same position I was left in. It is like they told the story and went, "Oh my God, what was that?" And then there was never any follow-up.
 
 [01:21:08] Janis Amatuzio:  
 And you know, at the in the forensic literature and at the meetings, I have never heard that case discussed.

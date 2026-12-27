@@ -422,7 +422,7 @@ Well, I learned it from a rabbi. He told me the very first thing ever mentioned 
 So again, bottom line, you're saying yes. The creator put his face on the bottom of the ocean.
 
 [00:35:28] Lloyd Stewart Carpenter:  
-Not only that, you got the Jesus King in the Middle East bending down with a nail going through his wrist in the same location as the Shroud of Turin, right there at the Suez Canal. And I have a big blow up of that coming in close at `777news.com`. They can see the demon on the South Atlantic Ocean floor, the entire South Atlantic, 666 at his mouth, longitude 60, latitude 66. Four images covering 70% of our planet, and then the entire Middle East, all of it. That King kneeling in prayer, and everybody's curious about the Great Pyramid. At the very center of his praying hand is the Great Pyramid of Giza, which E. Wallis Budge, a curator for the British Museum, said should be pronounced not Giza but Jesus.
+Not only that, you got the Jesus King in the Middle East bending down with a nail going through his wrist in the same location as the Shroud of Turin, right there at the Suez Canal. And I have a big blowup of that coming in close at `777news.com`. They can see the demon on the South Atlantic Ocean floor, the entire South Atlantic, 666 at his mouth, longitude 60, latitude 66. Four images covering 70% of our planet, and then the entire Middle East, all of it. That King kneeling in prayer, and everybody's curious about the Great Pyramid. At the very center of his praying hand is the Great Pyramid of Giza, which E. Wallis Budge, a curator for the British Museum, said should be pronounced not Giza but Jesus.
 
 [00:36:17] Art Bell:  
 Oh, really?

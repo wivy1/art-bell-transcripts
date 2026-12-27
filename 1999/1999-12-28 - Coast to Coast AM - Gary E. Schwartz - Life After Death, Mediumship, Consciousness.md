@@ -674,7 +674,7 @@ Gotcha.
 I mean, it really. This research did not really take off until we began working with superstar mediums, and that's, of course, the research which is most remarkable, and for which we completed our third experiment with the Dream Team, what we call the Dream Team of mediums, actually just two weeks ago.
 
 [01:13:24] Art Bell:  
-Oh, so this is very a very recent follow up research to the early stuff.
+Oh, so this is very a very recent follow-up research to the early stuff.
 
 [01:13:30] Gary E. Schwartz:  
 Yes, I mean, and we'll talk about this later. But as you know, we did the what was on HBO special Life Afterlife, and then we did a second experiment this summer, and now we've done the third experiment, and the third experiment was even more jaw-dropping than the second experiment.

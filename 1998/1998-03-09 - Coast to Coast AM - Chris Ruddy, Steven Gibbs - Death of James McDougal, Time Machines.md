@@ -1241,7 +1241,7 @@ I see. Is your device UL approved?
 Yeah, it's- yeah, I approved it.
 
 [01:14:22] Art Bell:  
-Oh, Steven, you know, do you know what the lost? Do you know that when you have a device that you plug directly into the wall, that you don't use a little step down transformer, you've got to have a UL approval. But and you get a little sticker there on the back says UL approved, or it's on a cord. A lot of times when you buy something, your device is not necessarily UL approved.
+Oh, Steven, you know, do you know what the lost? Do you know that when you have a device that you plug directly into the wall, that you don't use a little step-down transformer, you've got to have a UL approval. But and you get a little sticker there on the back says UL approved, or it's on a cord. A lot of times when you buy something, your device is not necessarily UL approved.
 
 [01:14:44] Steven Gibbs:  
 Yeah, no, not necessarily. No.

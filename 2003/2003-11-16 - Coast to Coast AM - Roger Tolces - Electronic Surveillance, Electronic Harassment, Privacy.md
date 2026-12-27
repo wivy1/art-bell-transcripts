@@ -805,7 +805,7 @@ It was a cell phone, right?
 Right.
 
 [01:03:10] Art Bell:  
-Yeah. And I don't ever recall her getting a $10,000 fine or any follow up anything on that score. Maybe there was something, but I kept looking for it and I never found that she got in trouble.
+Yeah. And I don't ever recall her getting a $10,000 fine or any follow-up anything on that score. Maybe there was something, but I kept looking for it and I never found that she got in trouble.
 
 [01:03:22] Roger Tolces:  
 Yeah. They did. They did charge her with something, and I think they settled it with probation, if I remember correctly.
@@ -1641,7 +1641,7 @@ And sticking together stuff that's pretty small, that actually is small for its 
 Sure.
 
 [02:02:36] Roger Tolces:  
-And all you got to be is on the same side of the step down transformer and you can be in the neighborhood listening to your neighbors.
+And all you got to be is on the same side of the step-down transformer and you can be in the neighborhood listening to your neighbors.
 
 [02:02:42] Art Bell:  
 Have you heard of broadband over power lines, Roger?

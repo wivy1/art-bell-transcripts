@@ -1544,7 +1544,7 @@ This was the other day when the American Cancer Society announced that they have
 I've heard that since I've been alive, old enough to watch TV and watch the fundraisers. They've always said that.
 
 [01:50:02] Leonard G. Horowitz:  
-Yeah. Well, read Emerging Viruses. Read my book, Emerging Viruses: AIDS and Ebola. You'll see that the American Cancer Society, again, this is kind of like a follow up arm of the Sloan Foundation. The Sloan Foundation, which pay for disinformation and population control, they brought us chemotherapy. You know what the first chemotherapy was,
+Yeah. Well, read Emerging Viruses. Read my book, Emerging Viruses: AIDS and Ebola. You'll see that the American Cancer Society, again, this is kind of like a follow-up arm of the Sloan Foundation. The Sloan Foundation, which pay for disinformation and population control, they brought us chemotherapy. You know what the first chemotherapy was,
 
 [01:50:21] Art Bell:  
 Doctor?

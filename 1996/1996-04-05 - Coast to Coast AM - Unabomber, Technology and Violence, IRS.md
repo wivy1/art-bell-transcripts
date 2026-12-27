@@ -2131,7 +2131,7 @@ Yeah, well, that was my first experience with one.
 Well, so did you shoot at it?
 
 [02:10:53] Caller 36:  
-No, no, no, no. We waited there a half a minute, and right after it was so bright you could read your watch. Anyhow, right after that, two F-4 Phantoms were coming up through Tejon Pass, and they really wanted him. They did a pop up mode. You know they-
+No, no, no, no. We waited there a half a minute, and right after it was so bright you could read your watch. Anyhow, right after that, two F-4 Phantoms were coming up through Tejon Pass, and they really wanted him. They did a pop-up mode. You know they-
 
 [02:11:11] Art Bell:  
 Now, did they shoot at him?
@@ -2143,7 +2143,7 @@ Oh boy, did they?
 Oh, they did.
 
 [02:11:14] Caller 36:  
-Yeah, they did a little pop up mode. Well, this thing was looking at us, we heard them coming, and he made a little move and did a radius turn, which meant the thing had mass. I was looking at the real article, and this thing took off down back where it came. In about eight seconds later, I heard the cannon go off, and we just looked at each other. I said, "Rern, what'd you see?" He says, "I saw nothing." I said, "Okay."
+Yeah, they did a little pop-up mode. Well, this thing was looking at us, we heard them coming, and he made a little move and did a radius turn, which meant the thing had mass. I was looking at the real article, and this thing took off down back where it came. In about eight seconds later, I heard the cannon go off, and we just looked at each other. I said, "Rern, what'd you see?" He says, "I saw nothing." I said, "Okay."
 
 [02:11:48] Art Bell:  
 Well, he's a good intelligence officer. All right. Well, we're going to have to stop the story there. Thank you. I kind of pictured this thing going around the mountain in the beginning of the story, kind of like the old good humor man playing, "She'll be coming round the mountain when she comes." East of the Rockies, you're on the air. Hello.

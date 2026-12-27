@@ -1628,7 +1628,7 @@ Well, yes, yes.
 And I said clearly on the air last hour, some of you would not have heard it, that to me that would have been way over the line, way over the line. But this is not.
 
 [01:42:27] Caller 20 (Craig):  
-Well, I agree. You know, that when I first heard the second follow up fact, I said, "Well, yeah, that sounds reasonable." Now, as I started thinking to myself,
+Well, I agree. You know, that when I first heard the second follow-up fact, I said, "Well, yeah, that sounds reasonable." Now, as I started thinking to myself,
 
 [01:42:36] Art Bell:  
 Right, sir, I've got to go. We're out of time. We'll be back.

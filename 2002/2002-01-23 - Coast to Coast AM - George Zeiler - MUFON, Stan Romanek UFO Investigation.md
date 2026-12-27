@@ -1145,7 +1145,7 @@ So they did diving there, and I guess there was some kind of they did military t
 Well, I have not, George. Is there anything in MUFON records that would?
 
 [01:48:16] George Zeiler:  
-It's not one that rings a bell. But that was my question. I was going to ask him if they saw any follow up, you know, military aircraft or anything like that. Because generally, my experience with something like that is those areas get sealed off very quickly, and there's no access to it.
+It's not one that rings a bell. But that was my question. I was going to ask him if they saw any follow-up, you know, military aircraft or anything like that. Because generally, my experience with something like that is those areas get sealed off very quickly, and there's no access to it.
 
 [01:48:36] Art Bell:  
 Yeah. Well, they said there was military diving there, so you know, as he pointed out, probably answers the question. It probably does. Yes. All right. First-time caller line. You're on the air with George A. Zeiler of MUFON. Hello.
