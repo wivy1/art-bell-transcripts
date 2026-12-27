@@ -1736,7 +1736,7 @@ So-
 He's- the caller is right.
 
 [02:00:59] Caller 17 (Kirk):  
-Everyone has just missed the point entirely, especially that the caller is about you know calling you immoral and all that kind of stuff, and I'm just that's ridiculous. You know, you have done nothing wrong.
+Everyone has just missed the point entirely, especially the caller is about you know calling you immoral and all that kind of stuff, and I'm just that's ridiculous. You know, you have done nothing wrong.
 
 [02:01:13] Patrick Combs:  
 I appreciate it.
