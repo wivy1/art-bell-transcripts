@@ -887,7 +887,7 @@ I think all are a possibility. I think we have to consider all of those options.
 Then possibly satellite? The Russians brag they can control weather, perhaps the path of a cyclone, or even the creation of a cyclone by satellite.
 
 [01:13:58] Scott Stevens:  
-Let's take them at their word and say they can. Let's take them at their word, because you look at the storms, and as these hurricanes tend to spin up and approach a certain velocity, almost to the limit of what the atmosphere can handle, because it looks like they're being spun up again towards Category Five and beyond, or very close to that limit, they're revealing bars, solid lines crossing the eyewalls in an exceptionally high shear environment.
+Let's take them at their word and say they can. Let's take them at their word, because you look at the storms, and as these hurricanes tend to spin up and approach a certain velocity, almost to the limit of what the atmosphere can handle, because it looks like they're being spun up again towards Category 5 and beyond, or very close to that limit, they're revealing bars, solid lines crossing the eyewalls in an exceptionally high shear environment.
 
 [01:14:28] Art Bell:  
 I did see some really weird things with some of the hurricanes that were approaching Florida. Some, oh, some of the oddest things happened. For example, it actually stopped at one point, and I can't forget, I can't remember. It was, I think it was in the, it might have been in the Gulf of Mexico. I'm trying to recall this last hurricane season. One hurricane stopped in front of an island.
@@ -902,7 +902,7 @@ And just made a lateral path, and then took off again as though it was so odd.
 It was on a schedule. It needed to stop there and was waiting for the next, you know, wavelength, the next trough coming in from the western U.S. as it approaches the Mid Atlantic. Okay, let's start this hurricane up. We can have it catch this incoming cold front so we can rain out.
 
 [01:15:14] Art Bell:  
-I agree with you. It very much looked manipulated. But the next question, of course, is why anybody would manipulate hurricanes, spool them up to near Cat Five, and then head them into land where they're going to do a tremendous amount of damage. If we have control of the weather, then why are we controlling it to our detriment, or is it not we that are under control?
+I agree with you. It very much looked manipulated. But the next question, of course, is why anybody would manipulate hurricanes, spool them up to near Cat 5, and then head them into land where they're going to do a tremendous amount of damage. If we have control of the weather, then why are we controlling it to our detriment, or is it not we that are under control?
 
 [01:15:37] Scott Stevens:  
 It obviously must not be we. It must not be we. So it's someone else. You know, if this was a tool that had been invented publicly, it would have been used publicly for the public's betterment, the public's good. We would have dealt with these hurricanes, probably brought them ashore in places that needed the rainfall in a somewhat weakened state, and then provided the rainfall for those parched areas.

@@ -317,7 +317,7 @@ The top wasn't there.
 No.
 
 [00:34:27] Art Bell:  
-Okay. This is giving people a pretty good idea of what we went through today. This kind of damage is across the valley. I mean, it's like we got slammed with a Category Three or Four hurricane or something.
+Okay. This is giving people a pretty good idea of what we went through today. This kind of damage is across the valley. I mean, it's like we got slammed with a Category 3 or 4 hurricane or something.
 
 [00:34:35] Caller 5:  
 Oh, it was terrible. It was absolutely terrible, and I could barely make my way home because it was so bad. No visibility. My little dog was so happy when I walked in.

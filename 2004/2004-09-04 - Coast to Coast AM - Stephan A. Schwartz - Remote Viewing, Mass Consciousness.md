@@ -273,7 +273,7 @@ I was worried about the next couple of weeks, but 10 years.
 Yeah, one right after another horrible hurricane season. So basically, Florida's incapacitated to like a big wasteland.
 
 [00:17:42] Art Bell:  
-Well, her prediction is off to a really good start, then, isn't it? Because that's certainly what's occurred this year so far. And again, there is yet another hurricane out of Africa. A well, I should say, out of Africa right now, and headed across the Atlantic on a course that mimics the one you just saw, a Frances take or is taking right now. But this business of marching right up to land, and then stopping, boom, right there, and being sort of half on and half off, and it just does incredible damage. Even though it's a category two, it's like a tornado that stays over one spot and just digs a hole in the ground. East of the Rockies, you're on the air. Hello.
+Well, her prediction is off to a really good start, then, isn't it? Because that's certainly what's occurred this year so far. And again, there is yet another hurricane out of Africa. A well, I should say, out of Africa right now, and headed across the Atlantic on a course that mimics the one you just saw, a Frances take or is taking right now. But this business of marching right up to land, and then stopping, boom, right there, and being sort of half on and half off, and it just does incredible damage. Even though it's a category 2, it's like a tornado that stays over one spot and just digs a hole in the ground. East of the Rockies, you're on the air. Hello.
 
 [00:18:31] Caller 7:  
 All right, how are you doing?
@@ -696,7 +696,7 @@ I was going to ask you. You said you're a weather connoisseur. You like to watch
 Yeah, I'm pretty weird with the weather.
 
 [00:41:19] Caller 15:  
-Did you know when it went from a Category Four to a Category Two?
+Did you know when it went from a Category 4 to a Category 2?
 
 [00:41:23] Art Bell:  
 Yes.
@@ -708,7 +708,7 @@ I was watching The 700 Club, and Sunday morning, or excuse me, Friday morning, t
 Yes.
 
 [00:41:47] Caller 15:  
-Well, it went from a Category Four to Category Two.
+Well, it went from a Category 4 to Category 2.
 
 [00:41:52] Art Bell:  
 Well, I hope you know what I hope that the prayer that he was doing had that effect, and maybe it did. Who am I to say one way or the other? However, all of this can be looked at in many different ways. And you know, had we done a mass thing with it, which I'm thankful we did not, those would say, well, look, it stopped, and now it's battering the hell out of East Coast Florida, and that was an unintended consequence. Or they might say, well, it went from four to two, and that did it. But we didn't do it, and it went from four to two anyway. Maybe it was Pat. All right, coming up, we'll switch gears and talk about something else, for which the rest of the country, I'm sure, is thankful. I'm Art Bell. Good morning.

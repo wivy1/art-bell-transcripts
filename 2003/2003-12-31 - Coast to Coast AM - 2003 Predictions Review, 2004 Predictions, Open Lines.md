@@ -469,13 +469,13 @@ Yes, sir. I've been feeling this for years now, and I think this year is the yea
 And your feeling about this is very strong.
 
 [00:24:45] Caller 6 (Mike):  
-Oh yeah, I've been. Well, they've been saying for years that the levee system has some serious problems with it, and a nice Category Five up the mouth of the Mississippi River.
+Oh yeah, I've been. Well, they've been saying for years that the levee system has some serious problems with it, and a nice Category 5 up the mouth of the Mississippi River.
 
 [00:24:56] Art Bell:  
 Okay, well, you know, if you think your own city is going to be destroyed, sir, obviously then you've made plans to leave, right?
 
 [00:25:04] Caller 6 (Mike):  
-Well, yeah. Well, whenever they tell us that a Category Four or higher is headed this way, I always leave.
+Well, yeah. Well, whenever they tell us that a Category 4 or higher is headed this way, I always leave.
 
 [00:25:09] Art Bell:  
 You're always
