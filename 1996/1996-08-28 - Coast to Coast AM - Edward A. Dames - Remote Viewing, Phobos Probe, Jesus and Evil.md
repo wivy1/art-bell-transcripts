@@ -1067,7 +1067,13 @@ Whether or not- what it is before death, we don't have a clear handle on.
 Major, are there some things that even with remote viewing capability, this may be an example of one of those things that simply will not be known?
 
 [01:28:31] Edward A. Dames:  
-I think that that there probably are. We've run into some pretty difficult problems. Ideas of afterlife or prelife being one of them. It may not be that it's inscrutable. It may be that we just don't have the proper software, if you will, the proper paradigms in place to these things. May be beyond our ken presently, and they may not be that remote viewing can't discern them properly. We just may not have the ability to convert them into concepts that we presently are understand.
+I think that that there probably are. We've run into some pretty difficult problems. Ideas of afterlife or prelife being one of them. It may not be that it's inscrutable. It may be that we just don't have the proper software, if you will, the proper-
+
+[01:28:53] Art Bell:  
+Mm.
+
+[01:28:53] Edward A. Dames:  
+Paradigms in place to- These things may be beyond our ken presently, and they may not be that remote viewing can't discern them properly. We just may not have the ability to convert them into concepts that we presently are- understand.
 
 [01:29:10] Art Bell:  
 All right. Do remote viewers have more difficulty, or is there a degree of difficulty greater or lesser in viewing the present, the future, or the past?

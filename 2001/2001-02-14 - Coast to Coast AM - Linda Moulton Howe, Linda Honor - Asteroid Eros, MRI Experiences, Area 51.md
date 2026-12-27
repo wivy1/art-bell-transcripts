@@ -956,10 +956,16 @@ Oh, it sure does. 2.4 megahertz, 180 cycles. My God, what kind of radio interfer
 Significant.
 
 [02:00:11] Art Bell:  
-I would imagine
+I would imagine.
 
-[02:00:13] Caller 5:  
-Significant. Yes. But that's a lot. More of a blanketing effect, more than an interference. Well, I guess you could call it an interference, more just a blocking than anything else.
+[02:00:12] Caller 5:  
+Significant. Yes.
+
+[02:00:14] Art Bell:  
+But that's a lot.
+
+[02:00:14] Caller 5:  
+More of a blanketing effect, more than an interference. Well, I guess you could call it an interference, more just a blocking than anything else.
 
 [02:00:20] Art Bell:  
 So sometimes these things are on at night for some reason.

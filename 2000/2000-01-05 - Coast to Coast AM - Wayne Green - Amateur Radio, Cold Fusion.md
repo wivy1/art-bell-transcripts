@@ -1145,19 +1145,31 @@ That's right. And what you do is you pass current through it, and you get the mo
 Small particles of what?
 
 [01:30:14] Wayne Green:  
-Well, they're using nickel is very good. Palladium works better.
+Well, they're using- nickel is very good. Palladium-
 
-[01:30:19] Art Bell:  
-Then you're talking about the nickel from the nickel.
+[01:30:20] Art Bell:  
+Oh, so you mean-
+
+[01:30:20] Wayne Green:  
+Works better.
+
+[01:30:21] Art Bell:  
+Then you're talking about the nickel from the nickel?
 
 [01:30:22] Wayne Green:  
 That's right.
 
 [01:30:23] Art Bell:  
-All right. So in other words, you just attach a lead. To a nickel on one side and a nickel on the other side,
+All right. So in other words, you just attach a lead-
+
+[01:30:26] Wayne Green:  
+Mm-hmm.
+
+[01:30:27] Art Bell:  
+To a nickel on one side and a nickel on the other side.
 
 [01:30:30] Wayne Green:  
-right?
+Right.
 
 [01:30:30] Art Bell:  
 And how much voltage and current do you need to apply to this lashup?
@@ -1166,10 +1178,34 @@ And how much voltage and current do you need to apply to this lashup?
 Oh, 15 volts or so will do it.
 
 [01:30:37] Art Bell:  
-15 volts,
+15 volts.
 
 [01:30:37] Wayne Green:  
-right? And you will find that you will be able, in many cases, to get more heat going out than the energy you're putting in. In other words, the glass will begin to get hot. That's right, and you can put thermometers in there and keep track of how much heat is being generated, and so forth. But sometimes it works, sometimes it doesn't, and they need to do more research. Now, if you recall history, Tesla went out and demonstrated that he could transmit power through the air. Through the air.
+Right.
+
+[01:30:38] Art Bell:  
+Not, not a lot of current.
+
+[01:30:39] Wayne Green:  
+And you will find that you will be able, in many cases, to get more heat going out than the energy you're putting in.
+
+[01:30:46] Art Bell:  
+In other words, the glass will begin to get hot.
+
+[01:30:48] Wayne Green:  
+That's right, and you can put thermometers in there and keep track of how much heat is being generated, and so forth.
+
+[01:30:56] Art Bell:  
+But sometimes it works, sometimes it doesn't.
+
+[01:30:59] Wayne Green:  
+And they need to do more research. Now, if you recall history, Tesla went out and demonstrated that he could transmit power-
+
+[01:31:08] Art Bell:  
+Through the air.
+
+[01:31:09] Wayne Green:  
+Through the air.
 
 [01:31:09] Art Bell:  
 That's right.
@@ -1187,7 +1223,13 @@ Uh, Department of Energy to make a statement that any university that does any c
 Yeah, but nobody, nobody squished it. I mean, it's out.
 
 [01:32:21] Wayne Green:  
-That's right. It that surprised them. And when the mini computer came out, the mainframe people laughed at it and said, you know, nobody will want those. Yeah. And the next thing you know, the mainframe people were out of business, except for IBM. And then when the microcomputer came along, the mini computer industry laughed at it and said those are just toys; they're never going to amount to anything. And I was publishing the main magazines in the field, and I couldn't get the heads-I couldn't get Olsen, I couldn't get Wang, and Data General, and so forth-to pay any attention to these microcomputers. And of course, they're all out of business.
+That's right. It that surprised them. And when the mini computer came out, the mainframe people laughed at it and said, you know, nobody will want those.
+
+[01:32:32] Art Bell:  
+Yeah.
+
+[01:32:33] Wayne Green:  
+And the next thing you know, the mainframe people were out of business, except for IBM. And then when the microcomputer came along, the mini computer industry laughed at it and said those are just toys; they're never going to amount to anything. And I was publishing the main magazines in the field, and I couldn't get the heads-I couldn't get Olsen, I couldn't get Wang, and Data General, and so forth-to pay any attention to these microcomputers. And of course, they're all out of business.
 
 [01:33:02] Art Bell:  
 Yeah. But that's not happening with cold fusion.

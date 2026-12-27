@@ -681,16 +681,25 @@ That's right. El Paso is right on the border.
 And across the river.
 
 [01:37:56] Art Bell:  
-So you yeah you've seen it, huh?
+So you, you-
+
+[01:37:57] Ken Gerhard:  
+Yeah.
+
+[01:37:58] Art Bell:  
+You've seen it, huh?
 
 [01:37:59] Caller 4:  
 Yeah, and it definitely wasn't a plane or anything like that. I mean, you could see a human type shape.
 
 [01:38:07] Ken Gerhard:  
-You should definitely go online and look up some of the videos of the- again, it's UFH unidentified flying humanoids, and there are some Mexican UFO researchers that have basically posted a lot of these videos of these strange. Sounds very similar to what you're describing-a man-like form, kind of just hovering around up in the air.
+You should definitely go online and look up some of the videos of the- again, it's UFH unidentified flying humanoids, and there are some Mexican UFO researchers that have basically posted a lot of these videos of these strange- Sounds very similar to what you're describing, a man-like form, kind of just hovering around up in the air.
 
-[01:38:29] Caller 4:  
-Wow! I'll look into it.
+[01:38:29] Art Bell:  
+Wow.
+
+[01:38:30] Caller 4:  
+Okay. I'll look into it.
 
 [01:38:31] Art Bell:  
 All right, caller, thank you. Very interesting. You see, people have seen these things. This is not an area that I'm very familiar with, Ken. I mean, I've heard of all of these things, but I've never seen one. So I guess I'm sort of at a disadvantage. But man, it's really cool and very interesting, and obviously there's something to it. People have seen it.

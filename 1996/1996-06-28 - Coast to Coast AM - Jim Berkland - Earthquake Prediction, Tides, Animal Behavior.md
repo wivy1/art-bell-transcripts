@@ -1020,7 +1020,13 @@ Yes, I got my bachelor's in geology at the University of California, Berkeley, a
 Yes. Well, I have a feeling the fax here, unsigned, other than a real geologist is one of your critics.
 
 [01:04:27] Jim Berkland:  
-Well, I'm a fellow in the Geological Society of America. I've been a member since 1959, and I am a member of the Seismological Society of America, the Earthquake Engineering Research Institute, the Pacific, the Peninsula Geological Society, the American Association for the Advancement of Science, and I founded the Saber Society, which was a inner. professional group. I operated for about 18 years here, based at San Jose State University. I take my science very seriously, and I find that if you close your mind, you're no longer a scientist.
+Well, I'm a fellow in the Geological Society of America. I've been a member since 1959, and I am a member of the Seismological Society of America, the Earthquake Engineering Research Institute, the Pacific, the Peninsula Geological Society, the American Association for the Advancement of Science, and I founded the Saber Society, which was a- interprofessional group that operated for about 18 years here at- based at San Jose State University.
+
+[01:04:58] Art Bell:  
+Mm-hmm.
+
+[01:04:59] Jim Berkland:  
+I take my science very seriously, and I find that if you close your mind, you're no longer a scientist.
 
 [01:05:07] Art Bell:  
 Well, there's a lot of closed minds in the scientific community because there's a lot of careers and theorems and so forth that are at stake. You know, complete changes, really, a paradigm changes, and people just don't want to give up their careers.
