@@ -222,7 +222,7 @@ Well, we have been in a testing mode for the last three and a half years. We've 
 That's incredible.
 
 [00:25:02] David Pares:  
-We're building model number fourteen, our new fractal arrays that we just started to cut out on our new CNC machine that we have.
+We're building model number 14, our new fractal arrays that we just started to cut out on our new CNC machine that we have.
 
 [00:25:12] Art Bell:  
 Fractal arrays that do what?

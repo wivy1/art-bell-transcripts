@@ -2629,7 +2629,7 @@ So, in other words, you think Everett should be freed?
 Well, I do for for if Everett has never has done nothing but send good information for them.
 
 [02:26:15] Art Bell:  
-Well, now that's that's a thank you. It's a horrible phone line, sir. I'm sorry. That's an open question, though, because I don't and I can't believe that Everett would stay where he is without the Ridd Pest Model Thirty Two Hundred keeping him right there.
+Well, now that's that's a thank you. It's a horrible phone line, sir. I'm sorry. That's an open question, though, because I don't and I can't believe that Everett would stay where he is without the Ridd Pest Model 3200 keeping him right there.
 
 [02:26:33] Rodney:  
 Right.
@@ -2836,10 +2836,10 @@ This is Penny from Burbank.
 Hi, Penny.
 
 [02:31:35] Caller 17 (Penny):  
-And I want to know if this would be true that he could capture or stop any entity with this Red Pest three thousand two hundred.
+And I want to know if this would be true that he could capture or stop any entity with this Red Pest 3200.
 
 [02:31:46] Art Bell:  
-Well, it's not just one Red Pest three thousand two hundred.
+Well, it's not just one Red Pest 3200.
 
 [02:31:49] Caller 17 (Penny):  
 But I meant, I meant focusing them. Would they all be affected by this same ultrasonic?
@@ -3073,7 +3073,7 @@ You'd serve up some sort of eviction notice.
 Yeah.
 
 [02:37:45] Art Bell:  
-All right. Well, thank you. Had you, you really should think about that, Rodney. In other words, Everett really could have jumped into your cat instead of causing your cat to jump. Right. And just well, but maybe not. Maybe your model three thousand two hundred rid pests are keep. In other words, the spirit could not leave with those rid pests still operative,
+All right. Well, thank you. Had you, you really should think about that, Rodney. In other words, Everett really could have jumped into your cat instead of causing your cat to jump. Right. And just well, but maybe not. Maybe your model 3200 rid pests are keep. In other words, the spirit could not leave with those rid pests still operative,
 
 [02:38:09] Rodney:  
 Um...

@@ -1070,7 +1070,7 @@ Okay.
 I've got a lot of computers, and I'm not sure I should be giving out information on that kind of thing. Frankly,
 
 [01:13:03] Kevin Mitnick:  
-You're running Windows Seven.
+You're running Windows 7.
 
 [01:13:06] Art Bell:  
 Yes, and I'm being invited to get Windows 10. By the way, should I do that or should I not?
@@ -1922,7 +1922,7 @@ Yeah. The second question I have.
 Well, you didn't answer the first one. Which? What operating system is it?
 
 [02:13:35] Caller 7 (Root User):  
-Oh, okay. Originally, when I believe that it got injected, it was Windows Seven.
+Oh, okay. Originally, when I believe that it got injected, it was Windows 7.
 
 [02:13:39] Art Bell:  
 Injected?
@@ -1946,7 +1946,7 @@ Infected. Infected. Very different than injected.
 Yeah, sort of. Well, it could have been SQL injected somehow, or you know what I mean. But like infected, we'll say. I'm like trying to find the root of.
 
 [02:13:59] Kevin Mitnick:  
-And what makes you think that somebody used a SQL injection to compromise your Windows Seven laptop? I think you said you had. Well,
+And what makes you think that somebody used a SQL injection to compromise your Windows 7 laptop? I think you said you had. Well,
 
 [02:14:08] Caller 7 (Root User):  
 I don't. But I just thought it was a like because when you take it off of like power and put in the put it in on battery.
