@@ -1363,11 +1363,26 @@ Probably.
 [02:56:40] Art Bell:  
 Yeah. Well, you need to go up to Georgia, Alabama, Mississippi.
 
-[02:56:43] Caller 9 (Greg):  
-Yeah, I grew some of those. Definitely a state away, sir.
+[02:56:43] Tobias McGriff:  
+Yeah, I grew up in Mobile.
+
+[02:56:44] Art Bell:  
+Some of those-
+
+[02:56:44] Caller 9 (Greg):  
+That's only a state away, sir.
+
+[02:56:45] Tobias McGriff:  
+There's a lot of people-
 
 [02:56:46] Art Bell:  
-It's only a state away. Yeah. But it's only a state away, but it's in another universe. Look here. By the way, Tobias, you don't have a cold, do you?
+It's only a state away.
+
+[02:56:48] Tobias McGriff:  
+Yeah.
+
+[02:56:48] Art Bell:  
+But it's only a state away, but it's in another universe. Look here. By the way, Tobias, you don't have a cold, do you?
 
 [02:56:58] Tobias McGriff:  
 I do. I'm sorry.
