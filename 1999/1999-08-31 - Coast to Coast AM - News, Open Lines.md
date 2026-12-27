@@ -319,7 +319,7 @@ Where is your briefing?
 It's at an undisclosed location.
 
 [00:16:26] Art Bell:  
-So the president has- You mean he's actually had to sneak away to listen to what you've had to say?
+Location. So the president has- You mean he's actually had to sneak away to listen to what you've had to say?
 
 [00:16:32] Caller 5 (Dan):  
 Yes, he was on vacation, and now he snuck away from that.
@@ -721,10 +721,16 @@ Well, yeah, is that the government? I don't know.
 I mean, which would you be more likely to believe?
 
 [00:27:11] Caller 10:  
-Well, no, it's government. They didn't want us to hear.
+Well, no, it's government. They didn't want us to hear-
 
 [00:27:16] Art Bell:  
-Uh huh. So you'd more likely believe that.
+Uh huh.
+
+[00:27:17] Caller 10:  
+Stuff this guy was-
+
+[00:27:17] Art Bell:  
+So you'd more likely believe that.
 
 [00:27:19] Caller 10:  
 Yeah.
@@ -763,16 +769,46 @@ KJAX. Two things for you, Art. I don't know if you're still talking to Sean Davi
 As soon as we can get him.
 
 [00:28:12] Caller 11:  
-And another thing, I was listening to you in Bakersfield, probably about seven months ago, Art, and the weirdest thing happened.
+And another thing, I was listening to you in Bakersfield, probably about seven months ago, Art.
+
+[00:28:16] Art Bell:  
+Yeah.
+
+[00:28:16] Caller 11:  
+And the weirdest thing happened.
 
 [00:28:17] Art Bell:  
 What?
 
 [00:28:17] Caller 11:  
-I was doing a paper route early in the morning. You happened to be talking about them green flashes that people had been seeing in night skies. Well, this was in Bakersfield, Art, and I was kind of up in the foothills above the city. Weirdest thing happens. I see this humongous flash green light, and it was so close to me, Art, that I actually braced myself for something that was about to hit. It was several hundred feet up in the air. It had to have landed. I don't know miles, maybe, you know, 15 miles at the most. I don't know what the hell it was, Art.
+I was doing a paper route early in the morning. You happened to be talking about them green flashes that people had been seeing in night skies. Well, this was in Bakersfield, Art, and I was kind of up in the foothills above the city.
+
+[00:28:30] Art Bell:  
+Mm-hmm.
+
+[00:28:30] Caller 11:  
+Weirdest thing happens. I see this humongous flash green light.
+
+[00:28:35] Art Bell:  
+Yep.
+
+[00:28:35] Caller 11:  
+And it was so close to me, Art, that I actually braced myself for something that was about to hit.
+
+[00:28:41] Art Bell:  
+You thought it was gonna hit. Yeah.
+
+[00:28:41] Caller 11:  
+It was several hundred feet up in the air.
+
+[00:28:43] Art Bell:  
+Mm-hmm.
+
+[00:28:43] Caller 11:  
+It had to have landed. I don't know miles, maybe, you know, 15 miles at the most. I don't know what the hell it was, Art. Scared the hell out of me.
 
 [00:28:50] Art Bell:  
-Landed, or crashed?
+Landed? Landed, or crashed?
 
 [00:28:52] Caller 11:  
 I don't know if it landed, crashed, Art. I didn't hear anything, but my body actually braced for some type of an explosion. You know when your body does that?
@@ -937,7 +973,7 @@ Haven't heard of those two guys, but-
 No?
 
 [00:35:13] Caller 15 (Mike):  
-No. I'm just curious if you listen to Liddy or Limbaugh or-
+No. I was just curious if you listen to Liddy or Limbaugh or-
 
 [00:35:19] Art Bell:  
 Oh, I see. Yeah, I will listen occasionally to Rush, not as much as I used to, and I haven't heard Gordon Liddy in a long, long time. How's he doing?
