@@ -311,7 +311,13 @@ Of course, the mighty KOGO. Welcome.
 Thank you very much. It's a pleasure talking to you. My question is: Is the human body capable of controlling and owning two different souls?
 
 [00:34:51] Art Bell:  
-Huh. I'm not even sure about one, but two. It's an intriguing question, to be sure. It's really an intriguing question. Do you think the human body, the human brain, is capable of having at this simultaneously two consciousnesses? I see. I'm not so sure about soul. It's such a- I don't know exactly what it is, but I do know what consciousness is because I can feel it, and so can you. So, are we talking? Do you really mean soul, or do you mean consciousness?
+Huh. I'm not even sure about one, but two. It's an intriguing question, to be sure. It's really an intriguing question. Do you think the human body, the human brain, is capable of having at this simultaneously two consciousnesses? I see. I'm not so sure about soul. It's such a- I don't know exactly what it is, but I do know what consciousness is because I can feel it, and so can you.
+
+[00:35:29] Caller 6 (Travis):  
+Sure.
+
+[00:35:29] Art Bell:  
+So, are we talking? Do you really mean soul, or do you mean consciousness?
 
 [00:35:34] Caller 6 (Travis):  
 Well, in that aspect, I'd have to say consciousness.

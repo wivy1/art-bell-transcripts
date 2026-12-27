@@ -818,7 +818,13 @@ And just glad to get through. I listen to you. I do security work at night, so y
 Oh well, good.
 
 [01:03:49] Caller 10:  
-I just want to. I agree. In my work, I'm a retired police officer. Also, the crime in this country is getting way out of hand. It is, yes. And our police are, in most cases, don't want to do anything about it. And I hate to say that as a retired police officer.
+I just want to. I agree. In my work, I'm a retired police officer. Also, the crime in this country is getting way out of hand.
+
+[01:03:57] Art Bell:  
+It is, yes.
+
+[01:03:58] Caller 10:  
+And our police are, in most cases, don't want to do anything about it. And I hate to say that as a retired police officer.
 
 [01:04:04] Art Bell:  
 Well, why do you say that as a retired police officer? I mean, most cops are out there trying to do the best they can, anyway.

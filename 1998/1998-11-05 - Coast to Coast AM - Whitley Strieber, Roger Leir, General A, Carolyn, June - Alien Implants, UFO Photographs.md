@@ -600,13 +600,25 @@ In February.
 In February. All right. Sweeps.
 
 [00:46:01] Whitley Strieber:  
-Anyway, the one he removed from- for the special was a typical example of what doctors' reactions are. This man had this thing in his hand. It was found by accident in an X-ray that had nothing to do with it, and he said to the doctor, to the HMO doctor, "I want it out." The HMO doctor said, "No, it's not doing anything to you, so we'll leave it in." It turned out to be quite fascinating, just like the book. The book it tells the whole story of this, and it allows the reader to draw his own or her own conclusions about what this is all about. It introduces you to a fascinating man who's had a remarkable life. Dr. Leir has accomplished something against all odds that probably never was- should have been done, or was expected to be done, and yet he has revealed one of the greatest secrets I think of our era, one that I am very personally involved in because, as you know, I had this object, an attempt made to remove this object from my ear, and as the doctor who did the surgery attested, when he came on this program last spring, the object moved on its own away from the scalp- under his scalpel.
+Anyway, the one he removed from- for the special was a typical example of what doctors' reactions are. This man had this thing in his hand. It was found by accident in an X-ray that had nothing to do with it, and he said to the doctor, to the HMO doctor, "I want it out." The HMO doctor said, "No, it's not doing anything to you, so we'll leave it in." It turned out to be quite fascinating, just like the book. The book it tells the whole story of this, and it allows the reader to draw his own or her own conclusions about what this is all about. It introduces you to a fascinating man who's had a remarkable life. Dr. Leir has accomplished something against all odds that probably never was- should have been done, or was expected to be done, and yet he has revealed one of the greatest secrets I think of our era, one that I am very personally involved in because, as you know, I had this object, an attempt made to remove this object from my ear, and as the doctor who did the surgery attested, when he came on this program last spring, the object moved on its own
+
+[00:47:26] Art Bell:  
+Away from the scalp-
+
+[00:47:26] Whitley Strieber:  
+Out from under his scalpel.
 
 [00:47:28] Art Bell:  
 Not once, but twice.
 
 [00:47:30] Whitley Strieber:  
-It was over an inch away from- That's right. And they had to conclude the surgery. As I'm sitting here, I've got my finger on it. It is still there. It has moved back to the original position
+It was over an inch away from-
+
+[00:47:32] Art Bell:  
+That's right.
+
+[00:47:33] Whitley Strieber:  
+And they had to conclude the surgery. As I'm sitting here, I've got my finger on it. It is still there. It has moved back to the original position
 
 [00:47:41] Art Bell:  
 Where it wanted to be.
