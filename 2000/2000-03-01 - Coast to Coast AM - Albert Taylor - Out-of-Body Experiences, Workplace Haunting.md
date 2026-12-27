@@ -1156,10 +1156,10 @@ flew at 100,000 plus.
 Plus
 
 [01:11:30] Albert Taylor:  
-and yeah, plus and at a speed of Mach three plus.
+and yeah, plus and at a speed of Mach 3 plus.
 
 [01:11:33] Art Bell:  
-Mach three.
+Mach 3.
 
 [01:11:34] Albert Taylor:  
 Yeah, back and it was this. We're talking about a 30 to 40 year old aircraft. Quite it's I mean very, very old. So 30 to 40 years ago,

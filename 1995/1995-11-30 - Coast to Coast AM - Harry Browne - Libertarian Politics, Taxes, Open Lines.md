@@ -1064,7 +1064,7 @@ Well, when you sink into the soft seats on air on the newly refurbished Air Forc
 Well, one small answer, and it's not the whole answer by any means, is that people like Robert Dole and Phil Graham and Lamar Alexander have lived off the government dole all of their lives. All they know are the perks of government. I have lived in the private sector. I am a best-selling author. I've made a great deal of money in my life. I have enjoyed life. I have flown on the Concorde four or five times. I don't think Air Force One is going to be any more exciting than that. I don't think that there is anything that the government has to offer that would compare with being at home here in Nashville with my wife, listening to a Puccini opera on the stereo. Certainly not listening to "Hail to the Chief."
 
 [02:01:51] Art Bell:  
-Yeah, the Concorde was fun. The only complaint I had was the heat. You get going Mach two, and boy, it starts warming up in there.
+Yeah, the Concorde was fun. The only complaint I had was the heat. You get going Mach 2, and boy, it starts warming up in there.
 
 [02:01:58] Harry Browne:  
 I don't remember that. It's been several years since I flew on it, and I don't remember that. But it was a wonderful experience.
