@@ -1459,7 +1459,7 @@ But when the being walked, which was later, he saw that he took that appendage a
 Now, when he described this, was there any indication of what the use of that would have been?
 
 [02:07:51] Roger Leir:  
-No, none whatsoever. But there was something else that happened. Ubirajara, who was sitting there listening to the testimony, when he talked about this appendage, he sat straight up in his chair and got kind of wild-eyed. And I looked at him and I said, you know, does that mean something to you? And he said, that explains it.
+No, none whatsoever. But there was something else that happened. Ubirajara, who was sitting there listening to the testimony, when he talked about this appendage, he sat straight up in his chair and got kind of wild-eyed. And I looked at him and I said, "you know, does that mean something to you?" And he said, "that explains it."
 
 [02:08:15] Art Bell:  
 All right, hold it right there. That explains it. Good place for a- From the high desert in the middle of the night with Dr. Roger Leir. I'm Art Bell.

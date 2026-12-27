@@ -1721,7 +1721,7 @@ Well, if I describe it, then all your viewers will be predisposed. But all right
 Yes. Oh no, no, no. You're not getting away with that. Okay.
 
 [01:55:59] Stephan A. Schwartz:  
-Well, I mean, they. What I will tell you that in 1978 they started talking about AIDS. They can call it AIDS. They said there's this blood disease that crosses over from primates, and it comes out of Africa, and it spreads all over the earth and kills tens of thousands of millions of people. And at the time, I thought, what in the world is this? And I took it to a friend of mine, who was the deputy director of cardiovascular research at NIH, and I said to him, what is this? And this was in 1979, I think. And he said, I have no clue. And of course, several years later, AIDS began, '81, whatever it was, began to emerge, and now it's very clear what it is.
+Well, I mean, they. What I will tell you that in 1978 they started talking about AIDS. They can call it AIDS. They said there's this blood disease that crosses over from primates, and it comes out of Africa, and it spreads all over the earth and kills tens of thousands of millions of people. And at the time, I thought, what in the world is this? And I took it to a friend of mine, who was the deputy director of cardiovascular research at NIH, and I said to him, "what is this?" And this was in 1979, I think. And he said, "I have no clue." And of course, several years later, AIDS began, '81, whatever it was, began to emerge, and now it's very clear what it is.
 
 [01:56:48] Art Bell:  
 Oh yes.

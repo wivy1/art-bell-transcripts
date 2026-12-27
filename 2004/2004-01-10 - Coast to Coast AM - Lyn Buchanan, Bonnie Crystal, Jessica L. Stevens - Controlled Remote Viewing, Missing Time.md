@@ -119,7 +119,7 @@ Hi.
 Okay, so your account of this experience roughly the same, of course. But you both realized this at the same time.
 
 [00:07:58] Jessica L. Stevens:  
-We realized it when we went by the power plant, and I said to Bonnie, I said, how far up the road is Mojave? And she said, well, it's just up the road a bit. And then we turned up to Kramer Junction, and I said, wait a minute, Kramer Junction is after. Oh my God, what happened to Mojave? And then you came on the air, and I think I told you, Art. Something very strange has just happened.
+We realized it when we went by the power plant, and I said to Bonnie, I said, "how far up the road is Mojave?" And she said, "well, it's just up the road a bit." And then we turned up to Kramer Junction, and I said, "wait a minute, Kramer Junction is after. Oh my God, what happened to Mojave?" And then you came on the air, and I think I told you, Art. Something very strange has just happened.
 
 [00:08:18] Art Bell:  
 Yeah, and so, Jessica, what do you think happened to you?

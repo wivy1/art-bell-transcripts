@@ -416,7 +416,7 @@ So anyway, they contacted me and wanted to do a story on a couple of things. One
 I interviewed him. I recall that description actually.
 
 [00:28:55] Roger Leir:  
-So I said, well, you know, maybe we could get him on the air, you know, do a program. So anyway, they went for it, and they said, what we want to do is to take a piece of this material and have it tested. Would you have any objection? And I said, no, I'd be delighted because there's no such thing as too much data.
+So I said, well, you know, maybe we could get him on the air, you know, do a program. So anyway, they went for it, and they said, "what we want to do is to take a piece of this material and have it tested. Would you have any objection?" And I said, "no, I'd be delighted because there's no such thing as too much data."
 
 [00:29:11] Art Bell:  
 Right.

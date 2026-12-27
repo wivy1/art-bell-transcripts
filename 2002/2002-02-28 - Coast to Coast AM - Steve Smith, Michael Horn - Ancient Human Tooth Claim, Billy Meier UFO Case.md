@@ -152,7 +152,7 @@ And Randy had showed it to two dentist friends of his, and they both said it was
 Child's tooth?
 
 [00:16:54] Steve Smith:  
-Yeah, I said, and I asked my dentist. I said, are you sure? Could this be simian? Could it be anything else but a human tooth? He said, no, it's a child's tooth.
+Yeah, I said, and I asked my dentist. I said, "are you sure? Could this be simian? Could it be anything else but a human tooth?" He said, "no, it's a child's tooth."
 
 [00:17:02] Art Bell:  
 Okay, well we've got lots and lots of dentists listening right now who will, I promise you, go to my website right now and either confirm or argue with that. But it does sure look like a tooth to me. Now, is there any question at all in your father's mind that this came from a core sample that was 4,300 feet down? Any question at all?

@@ -321,7 +321,7 @@ Well, I know that he moved away.
 I'm sure he did. Yes,
 
 [00:35:53] Greg Williams:  
-And I know through his daughter, who cared for me after I left the island, that he actually asked for a Bible. So the big thing I learned was when I was leaving, and I turned to him and I said, you know, why how could you risk your life and your family? Because I knew these guys would kill him and his family. And I said, how could you risk your life for me? And he said, because I believe we're brothers under the same God.
+And I know through his daughter, who cared for me after I left the island, that he actually asked for a Bible. So the big thing I learned was when I was leaving, and I turned to him and I said, "you know, why how could you risk your life and your family?" Because I knew these guys would kill him and his family. And I said, "how could you risk your life for me?" And he said, "because I believe we're brothers under the same God."
 
 [00:36:21] Art Bell:  
 All right. Well, listen, Greg, I've got to go, but thank you very, very, very much for the story. I hope your book does well. Can you imagine the terror of that? Being chained and watching your friend's head lopped off and getting that close yourself-that's what he went through. That's quite a story. I mean, homeless in Miami, and then damn near headless in the Philippines. East of the Rockies, you're on the air. Hello.
@@ -2052,7 +2052,7 @@ And so she told me that her husband had died several years before, really didn't
 Yes.
 
 [02:16:46] Caller 11 (Bill):  
-And said he was representing this estate. And I said, Oh, did she? She pass away? Because I remembered her. And he said, Yeah. He said, but we're having a real problem with this with your will. I said, Well, what's the problem with it? And he said, Well, you executed it three days after she died. Oh.
+And said he was representing this estate. And I said, "Oh, did she? She pass away?" Because I remembered her. And he said, "Yeah." He said, "but we're having a real problem with this with your will." I said, "Well, what's the problem with it?" And he said, "Well, you executed it three days after she died." Oh.
 
 [02:17:06] Art Bell:  
 Oh my God.

@@ -1638,7 +1638,7 @@ Yeah, but then if that were the case, why do they write about our awareness of d
 Sure.
 
 [02:09:18] Matthew Alper:  
-And it's in their Time magazine article. And I said, take a phrase like that. Where did that come from? He goes, Oh, that's just a string of words. Anyone could have come up with that.
+And it's in their Time magazine article. And I said, "take a phrase like that. Where did that come from?" He goes, "Oh, that's just a string of words. Anyone could have come up with that."
 
 [02:09:27] Art Bell:  
 The very least that should have been in there is a reference to your work as a basis, you know, for what they were laying out.

@@ -615,7 +615,7 @@ Sometimes I see shapes of, you know, they're slightly blurry, kind of like an ou
 What did you see?
 
 [01:04:08] Caller 4:  
-Well, he told me what I saw. He said, did you see a man in a leather jacket wearing an Indiana Jones cap? And I said, oh my God, yeah, I did. And from that point on, I've been more keenly aware that I'm that this thing is real that I'm seeing.
+Well, he told me what I saw. He said, "did you see a man in a leather jacket wearing an Indiana Jones cap?" And I said, "oh my God, yeah, I did." And from that point on, I've been more keenly aware that I'm that this thing is real that I'm seeing.
 
 [01:04:25] Art Bell:  
 Oh, there's no question about it. Thank you very much, sir. Well, listen. Number one, the second being he described sounded suspiciously like what we're calling shadow people, for lack of a better term. And these are being seen, you may want to know you are not wacko by thousands or even hundreds of thousands of people out there, so you're not alone, sir.

@@ -1846,7 +1846,7 @@ Oh yes.
 Something similar to that. And we're probably not that far away, a year maybe a few years at most to being able to do that. So that'll be kind of fun,
 
 [03:03:23] Caller 15 (Scott):  
-You know, because with REM they can tell things through REM rapid eye movement. The one time I'm sitting there at night, and my daughter comes out and she's talking says something or sits on the couch, and she's looking off into a blank stare. And I'm just I tried to talk to her a little bit, and I look at her, and I thought I'll be doggone. She's sleepwalking, and then she gets up and she goes to bed. And then I ask her the next day, I go, Hey, do you remember getting up and coming out and talking? And she says, No. Well, in order when you get to that point in time where you're sleepwalking, there's a lot of things going on in your head and you're sleeping. So-
+You know, because with REM they can tell things through REM rapid eye movement. The one time I'm sitting there at night, and my daughter comes out and she's talking says something or sits on the couch, and she's looking off into a blank stare. And I'm just I tried to talk to her a little bit, and I look at her, and I thought I'll be doggone. She's sleepwalking, and then she gets up and she goes to bed. And then I ask her the next day, I go, "Hey, do you remember getting up and coming out and talking?" And she says, "No." Well, in order when you get to that point in time where you're sleepwalking, there's a lot of things going on in your head and you're sleeping. So-
 
 [03:04:06] Michael Sebastian:  
 Right.

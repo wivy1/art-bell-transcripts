@@ -1258,7 +1258,7 @@ Because you're exposing things.
 You have the presence of mind to actually ask that.
 
 [01:42:33] Caller 11 (Jerry):  
-And so I says, well, what do you think about that show? And it was a she, and she says, well, you can't believe everything you hear on that show.
+And so I says, "well, what do you think about that show?" And it was a she, and she says, "well, you can't believe everything you hear on that show."
 
 [01:42:41] Art Bell:  
 Well, she was certainly right. You can't.

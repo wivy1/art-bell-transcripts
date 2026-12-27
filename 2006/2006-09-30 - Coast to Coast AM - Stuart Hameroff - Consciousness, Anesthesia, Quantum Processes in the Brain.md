@@ -343,7 +343,7 @@ Okay, well let me clarify. When I had my wisdom teeth removed, they gave me a sh
 Okay, well then that's different. So you,
 
 [00:48:22] Art Bell:  
-I remember the doctor put the needle in and just moved it a little bit, and I went, wow. Can you do that again? And he said, sure. And then put the rest of it in, and I went, and I was gone. But no, I was definitely completely out of it during that experience, and boy, did I dream.
+I remember the doctor put the needle in and just moved it a little bit, and I went, "wow. Can you do that again?" And he said, "sure." And then put the rest of it in, and I went, and I was gone. But no, I was definitely completely out of it during that experience, and boy, did I dream.
 
 [00:48:43] Stuart Hameroff:  
 Well, that's still. And a. First of all, you might have dreamt at the beginning and at the end coming out, and not in the middle, because it's kind of like you know diving a submarine. You go, you take it deep, and then you level off near the ocean floor. That's deep anesthesia. Then you come back up to the surface. So on the way down and the way up, you may dream, but in a deep anesthetic, you generally don't.

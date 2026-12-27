@@ -1486,7 +1486,7 @@ At MIT and was very scientific and also an artist, which I am, so I can visualiz
 You're going to have to hurry this up.
 
 [02:19:09] Caller 9 (Ben):  
-Right. Okay. Now she said, with all your interest, I'm surprised you have never done remote viewing, and I almost scoffed. You know, I said, remote viewing, what's that? So she told me, and I said, okay, let's set up an experiment empirically right now. We go inside, knee to knee in the lotus position for about two hours, talking about what's on the river immediately right now, not any other time. Okay. Now, what was going to be on the river were boats, obviously. I said, and we'll have to name the exact positions, the kind of boat, and where it's headed.
+Right. Okay. Now she said, "with all your interest, I'm surprised you have never done remote viewing," and I almost scoffed. You know, I said, "remote viewing, what's that?" So she told me, and I said, "okay, let's set up an experiment empirically right now." We go inside, knee to knee in the lotus position for about two hours, talking about what's on the river immediately right now, not any other time. Okay. Now, what was going to be on the river were boats, obviously. I said, and we'll have to name the exact positions, the kind of boat, and where it's headed.
 
 [02:19:40] Art Bell:  
 And what happened?

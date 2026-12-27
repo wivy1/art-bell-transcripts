@@ -522,7 +522,7 @@ That's really more like a phobia at this point, isn't it?
 [00:52:32] Budd Hopkins:  
 Oh well, the phobias-that's one of the most fascinating things, Art, of the way phobias can often be explained away when and can actually be lessened when the person realizes, as is often the case, the phobia is connected with a UFO experience.
 
-The actress Mare Winningham, who was in the film Intruders, called me and had me talk to a man she knew who thought he might have had these experiences. He had a terrible phobia of sharks. When we discussed that, and I said, well, I imagine trying to do a little leading. I said, I imagine you must, when you're afraid of sharks, you must think of that great big mouth with all those teeth. He said, no, no, I never think of that. I said, well, what do you think of when you think of sharks as being so scary? He said it's their eyes and something about their skin.
+The actress Mare Winningham, who was in the film Intruders, called me and had me talk to a man she knew who thought he might have had these experiences. He had a terrible phobia of sharks. When we discussed that, and I said, well, I imagine trying to do a little leading. I said, "I imagine you must, when you're afraid of sharks, you must think of that great big mouth with all those teeth." He said, "no, no, I never think of that." I said, "well, what do you think of when you think of sharks as being so scary?" He said it's their eyes and something about their skin.
 
 [00:53:20] Art Bell:  
 Well, their eyes. Of course, sharks' eyes are just dead cold.

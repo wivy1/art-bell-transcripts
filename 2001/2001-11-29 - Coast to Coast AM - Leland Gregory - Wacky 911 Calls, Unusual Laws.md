@@ -1160,7 +1160,7 @@ You know, because I was since I was right there in the center of it all, and she
 Many people made out of here. Many people made decisions like that. Believe me.
 
 [00:56:23] Leland Gregory:  
-Yeah. So it was very, very frightening. I called Joey Reynolds' people later that day, and I said, you know, of course you don't want me to come on the show, right? And they said, oh no, come on in. So I, this weirdest part was I walked down Broadway. From I went ahead from 65th to 14th. I walked down Broadway, completely deserted. All the buildings were closed. All the shops were closed. Very quiet. They had secured the whole street. The only traffic were ambulances and fire departments and police. No one was on the street. It was that was so creepy because you know Broadway is never closed.
+Yeah. So it was very, very frightening. I called Joey Reynolds' people later that day, and I said, "you know, of course you don't want me to come on the show, right?" And they said, "oh no, come on in." So I, this weirdest part was I walked down Broadway. From I went ahead from 65th to 14th. I walked down Broadway, completely deserted. All the buildings were closed. All the shops were closed. Very quiet. They had secured the whole street. The only traffic were ambulances and fire departments and police. No one was on the street. It was that was so creepy because you know Broadway is never closed.
 
 [00:57:09] Art Bell:  
 It's creepy, all right.

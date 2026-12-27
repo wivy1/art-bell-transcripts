@@ -630,7 +630,7 @@ And she began to talk to me.
 Oh.
 
 [00:58:30] Robert D. Miles:  
-And as she spoke to me, I could just feel this incredible calmness, and you know I said, you know, how is this possible? And she said, we're friends.
+And as she spoke to me, I could just feel this incredible calmness, and you know I said, "you know, how is this possible?" And she said, "we're friends."
 
 [00:58:45] Art Bell:  
 So you were thinking normally. I mean,
@@ -903,7 +903,7 @@ The person gave me a small, little like a boarding pass thing and directed me to
 You didn't have to pay anything.
 
 [01:13:08] Robert D. Miles:  
-No, and and I you know and and I said, you know what what is the cost? And he said, you know that's it's taken care of.
+No, and and I you know and and I said, "you know what what is the cost?" And he said, "you know that's it's taken care of."
 
 [01:13:16] Art Bell:  
 Oh, you did ask?

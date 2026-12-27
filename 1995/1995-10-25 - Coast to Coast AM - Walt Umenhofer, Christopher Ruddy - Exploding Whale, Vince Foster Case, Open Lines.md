@@ -152,7 +152,7 @@ I've had quite a bit of experience, even in the military, with explosives.
 Explosives, yeah.
 
 [00:14:05] Walt Umenhofer:  
-And so I, he says, I'm going to have everybody on top of those dunes up there. And I says, yeah, and I'm going to be the furthest S.O.B. on the south end. And I really was, and Vern and Ternic went with me, and everybody went way down the south end of this thing, and they made a you know kind of a big spectacle. They put the dynamite in there and run around with the reel of wire, and then they waved their hard hats for the all clear, and they signaled one another and what have you. And let me tell you, they touched that sucker off, and it looked like a nuclear explosion. When you see the tape, you'll know what I'm saying.
+And so I, he says, "I'm going to have everybody on top of those dunes up there." And I says, "yeah, and I'm going to be the furthest S.O.B. on the south end." And I really was, and Vern and Ternic went with me, and everybody went way down the south end of this thing, and they made a you know kind of a big spectacle. They put the dynamite in there and run around with the reel of wire, and then they waved their hard hats for the all clear, and they signaled one another and what have you. And let me tell you, they touched that sucker off, and it looked like a nuclear explosion. When you see the tape, you'll know what I'm saying.
 
 [00:14:45] Art Bell:  
 I was reminded of a fuel-air explosion, or some sort of or near a nuclear explosion. It was unbelievable.

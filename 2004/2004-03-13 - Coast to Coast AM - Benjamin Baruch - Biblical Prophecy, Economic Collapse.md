@@ -317,7 +317,7 @@ And I've seen it work, and sort of intuitively, I had a hunch that it had someth
 Makes sense.
 
 [00:32:04] Caller 7:  
-And I was in communication with a crop circle researcher named Paul Vigay, and I sort of started drawing these parallels, and I put it out to Paul, and asked him if there was any evidence of water, water tables underneath some of the crop circles. And he said yes, and I said, okay. Well, in that case, is there any evidence anywhere that that could be reduced to a frequency equation, and that possibly you could come up with some sort of musical equivalent? And he said, I don't know. Let me look into it. And the last I heard, in fact, that's what they were doing.
+And I was in communication with a crop circle researcher named Paul Vigay, and I sort of started drawing these parallels, and I put it out to Paul, and asked him if there was any evidence of water, water tables underneath some of the crop circles. And he said yes, and I said, "okay. Well, in that case, is there any evidence anywhere that that could be reduced to a frequency equation, and that possibly you could come up with some sort of musical equivalent?" And he said, "I don't know. Let me look into it." And the last I heard, in fact, that's what they were doing.
 
 [00:32:53] Caller 7:  
 Well, they were pulling musical frequencies out of these crop circle formations that were located over water,
