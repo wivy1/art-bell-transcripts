@@ -655,7 +655,7 @@ Doing doing what?
 I worked in the avionics bay is kind of-it's called an E-bay-and I had to do with the equipment rack design. Worked on the flight control areas. Wow. Did analysis on different configurations, analyzed if things would, you know, were feasible, if it would work, and actually did some hands-on work and actually helped construct the actual first stealth fighter ever. And we sent that off to for testing.
 
 [00:52:08] Art Bell:  
-Wow! I say again, pretty neat. Well, I've heard a number of things about, of course, the F-117. I guess is effective from a stealthy point of view, but I've heard a lot of things about the B two, which uses essentially the same technology, and I'm told that a lot of older radars, they see B B two's just fine. Is that true?
+Wow! I say again, pretty neat. Well, I've heard a number of things about, of course, the F-117. I guess is effective from a stealthy point of view, but I've heard a lot of things about the B-2, which uses essentially the same technology, and I'm told that a lot of older radars, they see B B-2s just fine. Is that true?
 
 [00:52:31] Albert Taylor:  
 I would say probably no. It's not true.
@@ -664,7 +664,7 @@ I would say probably no. It's not true.
 It's not true.
 
 [00:52:35] Albert Taylor:  
-The radar, the cross section and the signature of the B two, I think, is that of a hummingbird or smaller.
+The radar, the cross section and the signature of the B-2, I think, is that of a hummingbird or smaller.
 
 [00:52:42] Art Bell:  
 Really?
@@ -784,7 +784,7 @@ Lockheed Skunk Works.
 Sorry, sorry about that.
 
 [00:56:17] Albert Taylor:  
-And I've always been, like I said, I love things that fly, and I love spacecraft. So I left there and I went to the B one bomber program, right when I think President Reagan revised it.
+And I've always been, like I said, I love things that fly, and I love spacecraft. So I left there and I went to the B-1 bomber program, right when I think President Reagan revised it.
 
 [00:56:31] Art Bell:  
 Yes.
@@ -796,7 +796,7 @@ Because Jimmy Carter killed it.
 Oh yeah.
 
 [00:56:35] Albert Taylor:  
-And President Reagan revised it at the and it was designated the B one B, and I got on the B one B program, and I'm the one I helped design the flight controls and a lot of other things regarding the B one B aircraft. And I left. I That that you know, and then I started having these strange things happening to me, where this spiritual stuff started coming into my life.
+And President Reagan revised it at the and it was designated the B-1B, and I got on the B-1B program, and I'm the one I helped design the flight controls and a lot of other things regarding the B-1B aircraft. And I left. I That that you know, and then I started having these strange things happening to me, where this spiritual stuff started coming into my life.
 
 [00:57:00] Art Bell:  
 What's your educational background like?
@@ -856,7 +856,7 @@ Yes,
 That's it.
 
 [00:59:12] Albert Taylor:  
-And the flying was in me since I've been five years old because I've been flying in my dreams since then. So it was all the flying was in me long before my career in aerospace, long before. So I left the B one bomber program and I entered the black program which was the SDI program.
+And the flying was in me since I've been five years old because I've been flying in my dreams since then. So it was all the flying was in me long before my career in aerospace, long before. So I left the B-1 bomber program and I entered the black program which was the SDI program.
 
 [00:59:34] Art Bell:  
 You were in SDI.
