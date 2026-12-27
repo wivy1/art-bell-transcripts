@@ -203,10 +203,10 @@ It says that there are three dimensional structures that are so eerily familiar,
 All right, Ken, how much better are the photographs we expect to get from Surveyor?
 
 [00:25:50] Ken Johnston:  
-Okay, well I'm certainly not an expert in photography, but then from what I understand, that it'd be - is it about fifty times? Ten, ten, twenty times more. The one of the interesting things was that they had a program out here this week, the Sunday town meeting at the local TV program where they had DePetro was on it, and this was one of the things that he was pointing out that how important it is. He was stressing to Lou Friedman that when we do get the pictures back, that they will see in the eye socket, they will see that there's an eyeball in the eye socket. They'll see that there are actually teeth in the mouth, which they've been able to bring up with their special imaging process. We expect to see that kind of detail, unless unless that kind of
+Okay, well I'm certainly not an expert in photography, but then from what I understand, that it'd be - is it about fifty times? Ten, ten, twenty times more. The one of the interesting things was that they had a program out here this week, the Sunday town meeting at the local TV program where they had DePetro was on it, and this was one of the things that he was pointing out that how important it is. He was stressing to Lou Friedman that when we do get the pictures back, that they will see in the eye socket, they will see that there's an eyeball in the eye socket. They'll see that there are actually teeth in the mouth, which they've been able to bring up with their special imaging process. So we expect to see that kind of detail.
 
 [00:26:37] Art Bell:  
-Detail is masked.
+Unless, unless that kind of detail is masked.
 
 [00:26:40] Richard C. Hoagland:  
 And this again gets back to why this woman did not want the press, because we're talking about the focal point for the coverage of the entire mission, all gathered on one 100 by 50 foot strip of lawn, on a little you know piece of concrete located 6,135 feet from the launch pad, an hour before this thing was going up. So I'm standing there, toe to toe with this person who's getting progressively more angry and more insistent, and she's telling me things like, you know, well, if you don't take it down, I'm going to have to get the air force and they're going to eject you. So she did. She went and she got an air force. Was it a colonel?
