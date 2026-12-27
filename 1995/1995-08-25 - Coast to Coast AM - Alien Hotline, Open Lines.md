@@ -2998,6 +2998,9 @@ Before when?
 [02:09:07] Caller 34:  
 Oh, before many a time I have called you.
 
+[02:09:10] Art Bell:  
+Uh, not, not-
+
 [02:09:10] Caller 34:  
 I am from the Passian planet.
 
@@ -3032,10 +3035,10 @@ Okay, mine did was not like skin, and mine I know for the state that the United 
 But you are not responding to the question she asked about seamless construction of your craft.
 
 [02:10:11] Caller 34:  
-Well, Mike, my craft wasn't a skin, but it had no seam. It had just the entrance of the door, in which I travel in and out of.
+Well, my craft wasn't a skin, but it had no seam. It had just the entrance of the door, in which I travel in and out of.
 
 [02:10:20] Caller 32 (Karen):  
-All right, is this a part of the nano?
+All right, is this a product of nano?
 
 [02:10:23] Caller 34:  
 You couldn't have a seam because if you were to travel through time and space with a seam, it would cause an eruption.
@@ -3062,7 +3065,7 @@ Oh,
 You know. And this is a common thing done here upon the earth. If you look different, they amputate.
 
 [02:11:12] Art Bell:  
-Is it Karen in Houston?
+Is it Karen in Houston? Is that right, Karen?
 
 [02:11:13] Caller 32 (Karen):  
 Yes, it is.

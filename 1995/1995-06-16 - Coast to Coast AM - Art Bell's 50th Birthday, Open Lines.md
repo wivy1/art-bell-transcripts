@@ -3067,12 +3067,24 @@ East of the Rockies, you're on the air. Good morning. Hello. Oh no, wrong, wrong
 Yes.
 
 [02:46:32] Art Bell:  
-Oh, good. East of the Rockies.
+Oh, good.
+
+[02:46:33] Caller 42:  
+Hello, Art.
+
+[02:46:33] Art Bell:  
+East of the Rockies.
 
 How you doing, Cheyenne, Wyoming?
 
 [02:46:36] Caller 42:  
-Yeah, fine. And John and Tom and I and everybody else here in Carey Lane wants to wish you a happy birthday and many more.
+Yeah, fine. And John and Tom and I and everybody else here in Carey Lane wants to wish you a happy birthday.
+
+[02:46:42] Art Bell:  
+Ah, thank you.
+
+[02:46:42] Caller 42:  
+And many more.
 
 [02:46:43] Art Bell:  
 Thank you.

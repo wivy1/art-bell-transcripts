@@ -1516,19 +1516,31 @@ All right. Well, I appreciate your call, and I hope you're better. You don't sou
 Hello.
 
 [02:04:28] Art Bell:  
-Yes. Hello. Hello.
+Yes. Hello.
 
 [02:04:30] Caller 14:  
-Who? How am I speaking through, please?
+Hello. Who? Who am I speaking to, please?
 
 [02:04:32] Art Bell:  
-Well, uh, east of the Rockies.
+Well, uh-
 
-[02:04:34] Caller 14:  
-Yeah, yeah. Yes. Okay, this is Art Bell. I'm gonna turn my radio off.
+[02:04:33] Caller 14:  
+East of the Rockies, yeah.
+
+[02:04:34] Art Bell:  
+Yeah.
+
+[02:04:36] Caller 14:  
+Yes. Okay, this is Art Bell. I'm gonna turn my radio off.
 
 [02:04:39] Art Bell:  
-Good for you. He knows what he has to do. It's good. Now off. All right. Now that's off. All right. Good. Where are you? Now he hung up the phone. Wildcard line, you're on the air. Hello. All right. That's off. Hello there.
+Good for you. He knows what he has to do. It's good. Now off.
+
+[02:04:47] Caller 14:  
+All right. Now that's off.
+
+[02:04:48] Art Bell:  
+All right. Good. Well, where are you? Now he hung up the phone. Wildcard line, you're on the air. Hello. Hello there.
 
 [02:05:02] Caller 15:  
 Hello.
@@ -1537,7 +1549,7 @@ Hello.
 Yes. Turn your radio off.
 
 [02:05:05] Caller 15:  
-Off.
+It's off.
 
 [02:05:05] Art Bell:  
 Good. You're on the air.

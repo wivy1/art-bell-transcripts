@@ -449,7 +449,13 @@ I mean, but you have dozens and dozens of eyewitnesses that you know bombs were 
 I don't know that you have witnesses to bombs going off, as you put it. I'm not aware of those. I am aware of the statement by Silverstein when he said "pull it" and the controversy surrounding that. But no, I'm certainly not aware of any absolute facts with regard to 9/11 or with regard to aliens. So there's no gap, no hypocrisy in what I feel about all of this. The only thing I will tell you for sure is that which I've actually experienced. For example, I've told the story many times of the two sightings that I've had, personal, eyewitness, I saw it, kind of testimony. That doesn't mean it was an alien craft, and I've always maintained that. I don't know that for sure. This program covers many things. That doesn't mean that, for example, when I have a guest on that I endorse or agree with what is said. A lot of people make that mistake, and they make the assumption that because I cover something or I allow a guest to express an opinion, that I've signed on to that. Don't make that assumption, because it's simply not true. Only that which I've seen myself, which I can put my hands on, will I call a fact. Otherwise, it's just an opinion. East of the Rockies, you're on the air.
 
 [00:58:10] Caller 6:  
-Hello, Art. Hi. Hi. I just wanted to say I heard earlier that Miss Paglini-
+Hello, Art.
+
+[00:58:12] Art Bell:  
+Hi.
+
+[00:58:12] Caller 6:  
+Hi. I just wanted to say I heard earlier that Miss Paglini-
 
 [00:58:19] Art Bell:  
 Evelyn Paglini, yes.

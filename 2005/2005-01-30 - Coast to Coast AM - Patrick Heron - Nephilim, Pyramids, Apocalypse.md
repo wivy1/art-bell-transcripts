@@ -35,7 +35,13 @@ There are three French physicists who say they have now figured out how UFO engi
 He's going to the break first. Ain't nobody calling in. That's what he's doing.
 
 [00:19:54] Art Bell:  
-What now? I'm talking to you. You're on the air. This is it. What are you? What are you talking about? Break? There's no break. The break's over. Well, about a minute away. So you got to talk fast.
+What now? I'm talking to you. You're on the air. This is it. What are you? What are you talking about? Break? There's no break. The break's-
+
+[00:20:01] Caller 1:  
+Hey-
+
+[00:20:01] Art Bell:  
+Over. Well, about a minute away. So you got to talk fast.
 
 [00:20:05] Caller 1:  
 Hey, Art.
