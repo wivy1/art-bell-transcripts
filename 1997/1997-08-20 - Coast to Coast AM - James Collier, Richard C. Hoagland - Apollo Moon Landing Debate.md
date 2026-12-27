@@ -2025,10 +2025,10 @@ Well, no, I'm saying we have zero.
 How? Otherwise, you have how many?
 
 [02:17:55] James Collier:  
-You have six times. You have six times three. Seven times three went through the belt. Twenty-one.
+You have six times. You have six times three. Seven times three went through the belt. 21.
 
 [02:18:03] Richard C. Hoagland:  
-Oh, twenty-one. How many of those astronauts have died of cancer?
+Oh, 21. How many of those astronauts have died of cancer?
 
 [02:18:05] James Collier:  
 I'm saying they didn't go. They didn't even get skin cancer. They.

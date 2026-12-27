@@ -1412,7 +1412,7 @@ So the close-up that that I was going to show you, we can't show you.
 There are a total of 11 photographs there.
 
 [01:19:52] Richard C. Hoagland:  
-There should have been twelve.
+There should have been 12.
 
 [01:19:53] Art Bell:  
 Okay.

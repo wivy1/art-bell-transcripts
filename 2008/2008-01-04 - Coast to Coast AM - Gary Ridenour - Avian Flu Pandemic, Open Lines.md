@@ -911,7 +911,7 @@ Yeah,
 Hong Kong has already set up to use their stadiums as field hospitals. You know, a lot of people, a lot of countries have set up real plans for this. The problem is, is that when we run out of morphine for these people, then what do we do next? Do we dispatch them with a pistol, or what do we do? Furthermore, with no power, after a while, generators are horribly inefficient, and so pretty soon you don't have any fuel for the generator either.
 
 [01:17:02] Art Bell:  
-Right, right. But you said that if you were able to isolate yourself for what did you say, ten,
+Right, right. But you said that if you were able to isolate yourself for what did you say, 10,
 
 [01:17:09] Gary C. Ridenour:  
 8 to 10 days,

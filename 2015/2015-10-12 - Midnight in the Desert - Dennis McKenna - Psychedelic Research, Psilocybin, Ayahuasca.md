@@ -1570,7 +1570,7 @@ Yes, four years. Can you?
 No, no, caller, 40 years, forty.
 
 [02:22:57] Caller 12:  
-Oh, forty. I'm sorry. Forty. If it's appropriate, can you explain to us your doses and how often you've taken it, and your mission, so that we might understand. I'm not sure this is the appropriate thing to ask you, but you're such a great communicator. Maybe you could share with us your journey to understand what it is and why you're doing it. I'll get off. Great show, Art.
+Oh, 40. I'm sorry. 40. If it's appropriate, can you explain to us your doses and how often you've taken it, and your mission, so that we might understand. I'm not sure this is the appropriate thing to ask you, but you're such a great communicator. Maybe you could share with us your journey to understand what it is and why you're doing it. I'll get off. Great show, Art.
 
 [02:23:17] Art Bell:  
 All right, thank you, Doctor.

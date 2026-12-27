@@ -305,7 +305,7 @@ Right.
 And how many years does it take to get to Mars from here? On the movie, it was six months.
 
 [00:36:56] Art Bell:  
-Yeah, I believe presently, I don't know where 18 months came from, but I remember 18 months. It may be as little as six months. That may be about right, but I thought it was eighteen. I don't know anywhere.
+Yeah, I believe presently, I don't know where 18 months came from, but I remember 18 months. It may be as little as six months. That may be about right, but I thought it was 18. I don't know anywhere.
 
 [00:37:07] Caller 3 (Jason):  
 I don't think it's too far off before we're doing that. I mean, obviously, we're killing ourselves.

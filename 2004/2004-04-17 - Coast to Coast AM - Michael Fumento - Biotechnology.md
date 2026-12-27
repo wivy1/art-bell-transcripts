@@ -938,7 +938,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 My eternal thanks to a past blaster, indeed. It's Yoda we were talking about. Remember that mouse? Not three or four hundred times, but nevertheless, 136 years in human years. That's Yoda. The world's oldest mouse is named Yoda, and in human years, Yoda is 136 years of age. And looking for a mouse, I would say pretty good. Once again, Michael Fumento, who is a author, journalist, and attorney, specializing in science and health issues, and we're talking generally about biotechnology and the state of it right now, and what it may be like, say, in the next 25 years or so, and actually, we were talking about the Chinese, and you said you had actually talked to them, and they had lied to you, is what you said.
 
 [01:29:33] Michael Fumento:  
-Well, I believe they've lied. I look at all these things that they say are approved by their government, and you know, maybe in the year in which we approved thirty-five, they've approved two hundred.
+Well, I believe they've lied. I look at all these things that they say are approved by their government, and you know, maybe in the year in which we approved 35, they've approved 200.
 
 [01:29:47] Art Bell:  
 Really.

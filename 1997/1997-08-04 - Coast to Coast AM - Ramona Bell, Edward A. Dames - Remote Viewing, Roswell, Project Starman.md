@@ -1526,7 +1526,7 @@ It was me. It was almost at the end of the show. This is Charles, the son. It wa
 How long was the course that you folks took?
 
 [02:21:52] Caller 5 (Richard and Charles):  
-11 days was it? Well, a total of ten with a nine days with a one day off in the middle, making it ten.
+11 days was it? Well, a total of 10 with a nine days with a one day off in the middle, making it 10.
 
 [02:22:01] Art Bell:  
 10 days, huh? And what would you say to people out there who doubt this? Who doubt? You know, there's a lot of people who doubt. They think this is new age gobbledygook.

@@ -653,7 +653,7 @@ But the bottom line is it can't be as good for everybody, and you're saying it's
 Actually, the bottom line is this: for people who are usually our ideal students are older than 30 years old. They are students that are very balanced intellectually, emotionally, physically. They're in touch with themselves.
 
 [00:57:26] Art Bell:  
-Why over thirty? I mean, it takes that long to get straight, or what?
+Why over 30? I mean, it takes that long to get straight, or what?
 
 [00:57:29] Ed Dames:  
 Yeah, actually, it does. Actually, generally speaking, it does. The life experiences are necessary because once we turn your mind onto a target and ask you to describe something at a distance, that perception can be taught to a child. A child can be taught very easily to do the same thing that an adult can do, but when you come back with this perception that does not have a label on it, no word idea, yes, you need your memory needs to come up with a label, a word to describe what you're getting or the ability to sketch at least what you're perceiving. Sure, a child doesn't have that lexicon. The thesaurus is missing. They haven't had enough life experiences directly or indirectly to be able to say this is whatever. You see what I mean? Yes. We run into the same thing with the housewife, for instance. A housewife can be taught to become an extremely good remote viewer if she had never done anything in her life, but she might have trouble describing, let's say, the inside of a nuclear weapon or klystron tubes or something like that, and may have to revert to imagination and say, "Well, this is like a Cuisinart."
