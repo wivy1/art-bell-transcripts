@@ -240,11 +240,11 @@ Have you ever tried the trick of taking your hand and somebody else's hand and h
 [00:10:56] Vance Davis:  
 Correct. Yes, I have. I have done that.
 
-[00:10:57] Unknown Speaker 1:  
-Huh.
+[00:10:57] Art Bell:  
+Uh-huh.
 
 [00:10:58] Vance Davis:  
-Really weird feeling.
+Really weird feeling, Art.
 
 [00:10:59] Art Bell:  
 Yeah, very weird feeling. A disconnected sort of unusual feeling. Now I wonder if there is a parallel to two hands on the Ouija.
@@ -1951,8 +1951,8 @@ Thank you.
 [01:18:06] Caller 10:  
 And Vance, I wanted to ask. I agree with you on some of the things about the various things occurring that we can affect or change. One concern that I've had is on the health care bill that presently is underway, and particularly as I have looked at it, the mental health portion of that bill.
 
-[01:18:27] Unknown Speaker 2:  
-Huh.
+[01:18:27] Vance Davis:  
+Uh-huh.
 
 [01:18:28] Caller 10:  
 And I was wondering if you could remark on that.
@@ -4028,5 +4028,5 @@ I want to thank you all. I hope I see you on June 9th, last hour. We'll have one
 
 Either way, I know that this may seem out of place this morning, but I'll say it anyway. Everybody out there, have a nice day.
 
-[02:47:19] Unknown Speaker 3:  
+[02:47:19] Unknown Speaker 1:  
 Vance Davis.

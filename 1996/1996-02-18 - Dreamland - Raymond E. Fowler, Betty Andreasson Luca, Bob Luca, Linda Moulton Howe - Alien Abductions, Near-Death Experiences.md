@@ -411,7 +411,7 @@ And Bob, I think you were saying you saw your wife turn into pure light.
 [00:56:45] Bob Luca:  
 Right. And I'm going to run through this rather quickly. What happened was she was on the opposite side of the craft, and she had joined a group of people with these light beings, and it looked to me like they were playing a game, throwing back geometrical form, rolling up into a ball of light, so forth. The next thing I knew, a door had opened behind me, and there were two tall beings that took me into a room and began to impart information to me. First off, I was told that the people on the other side were going through a learning process to advance their knowledge on another plane. That I was not there because I was not advanced enough spiritually, and I fully agree to that. That it was a privilege for me even to be there. 
 
-Now, from this point, I was given information regarding the spirit. I was told, and again, this is a very brief version, that the spirit transcends time and dimension. The ultimate goal is to come closer and closer to the Creator. That our life experience is recorded from birth to death, including our deepest feelings and emotions, as well as our physical activity, that illness, sorrow, and distress actually serve a purpose in the larger order of things that is not readily apparent to those of us on this plane of existence. And that evil, and this was a surprise, that evil, although the negative aspect on the earthly plane, is necessary and again serves a purpose. Now, this might be oversimplifying it, but basically we're all given a free will by the Creator, and we all of us have the ability to do good or evil. It's our choice. Now, here's another thing that I was told that we are, mankind are advancing rapidly as far as technology, but are developing far behind spiritually. And they said that we are developing things that are harmful to ourselves, as you know, as well as our home planet. Right. And one thing that comes to mind, I'm sure many of your listeners are familiar with, is Project Heart.
+Now, from this point, I was given information regarding the spirit. I was told, and again, this is a very brief version, that the spirit transcends time and dimension. The ultimate goal is to come closer and closer to the Creator. That our life experience is recorded from birth to death, including our deepest feelings and emotions, as well as our physical activity, that illness, sorrow, and distress actually serve a purpose in the larger order of things that is not readily apparent to those of us on this plane of existence. And that evil, and this was a surprise, that evil, although the negative aspect on the earthly plane, is necessary and again serves a purpose. Now, this might be oversimplifying it, but basically we're all given a free will by the Creator, and we all of us have the ability to do good or evil. It's our choice. Now, here's another thing that I was told that we are, mankind are advancing rapidly as far as technology, but are developing far behind spiritually. And they said that we are developing things that are harmful to ourselves, as you know, as well as our home planet. Right. And one thing that comes to mind, I'm sure many of your listeners are familiar with, is Project HAARP.
 
 [00:58:41] Art Bell:  
 I did. As a matter of fact, I did the show I did. Friday night, Saturday morning was with Dr. Nick Begich, and we spent five hours on Project HAARP. So yes.
@@ -525,22 +525,40 @@ Without some trick in direction. Do you have any idea how long it will be before
 Well, a lot of people are feeling the year 2000, but I don't feel that. I feel that we will go through a lot of troublous times and a lot of terrible things with wars, of course, like the Word of God has said wars and rumors of wars and upheavals and weather conditions and so forth, all before it happens. But I don't feel as if any person can name the day or hour that it will finally be finished.
 
 [01:08:15] Art Bell:  
-Well, we certainly have been having strange weather. You moved from Connecticut to Virginia, and I'm sure Virginia this year probably feels like Connecticut.
+Well, we certainly have been having strange weather. You moved from Connecticut to Virginia,
 
-[01:08:24] Betty Andreasson Luca:  
-It does this year. I think we took it with us.
+[01:08:21] Betty Andreasson Luca:  
+Yeah.
+
+[01:08:21] Art Bell:  
+And I'm sure Virginia this year probably feels like Connecticut.
+
+[01:08:24] Bob Luca:  
+It does this year.
+
+[01:08:27] Betty Andreasson Luca:  
+I think we took it with us.
 
 [01:08:29] Bob Luca:  
 Exactly. We need to go further south or west.
 
 [01:08:32] Art Bell:  
-Well, you'd have to go away because they had freeze well down into Florida.
+Well, you'd have to go a ways because they had freeze well down into Florida.
 
 [01:08:37] Unknown Speaker 3:  
 Yeah.
 
 [01:08:37] Art Bell:  
-And my mom lives on out at the end of Long Island, and they have never seen a winter like this. Right. Right. So, has it begun?
+And my mom lives on out at the end of Long Island, and they have never seen a winter like this.
+
+[01:08:43] Betty Andreasson Luca:  
+Mm-hmm.
+
+[01:08:43] Bob Luca:  
+Right. Right.
+
+[01:08:45] Art Bell:  
+So, has it begun?
 
 [01:08:48] Betty Andreasson Luca:  
 Well, I think that it has been all the troubles that have been happening all over the world. It already has begun. Yes, these last times and troublous times, but I don't feel as if the end is going to happen like many people have been predicting in the year 2000 because our calendars are just not that accurate.
@@ -748,8 +766,12 @@ Recently, another man had an encounter in March 1977 that illustrates how the UF
 Absolutely.
 
 [01:31:41] Linda Moulton Howe:  
-And this appears to be part of this phenomena, which always stunned, confuses, and completely disorients humans at the time. And later they realize that in this case with this man, that these beings did something to frighten this man, perhaps to keep him away from them. But he was not hurt. Now the man prefers to remain anonymous, but gave me permission to replay excerpts of our conversation on Dreamland. Excellent. 
+And this appears to be part of this phenomena, which always stunned, confuses, and completely disorients humans at the time. And later they realize that in this case with this man, that these beings did something to frighten this man, perhaps to keep him away from them. But he was not hurt. Now the man prefers to remain anonymous, but gave me permission to replay excerpts of our conversation on Dreamland.
 
+[01:32:12] Art Bell:  
+Excellent.
+
+[01:32:13] Linda Moulton Howe:  
 His story began around three o'clock in the afternoon, when he was cutting underbrush from the swampy forest behind his house, from nowhere a small being appeared, dressed in a sparkly metallic blue bodysuit. The eyewitness thought that the being looked like a four-foot-tall old man with pale skin that appears to be scarred, like burn scars. And Scott Hopkins and others have had drawings from abductees who have drawn the surface of some of the beings that they've encountered as looking like it was pocked with scars. Now what follows on tape is the eyewitness's account of what happened next.
 
 [01:32:55] Linda Moulton Howe (recording):  
@@ -825,7 +847,7 @@ Okay, and then what happened?
 [01:39:03] Unknown Speaker 4 (recording):  
 It seems to me like when this took place, it's like I felt like it was being laughed at. Like maybe there's a cackle maybe there's cackling or something.
 
-[01:39:15] Linda Moulton Howe:  
+[01:39:15] Linda Moulton Howe (recording):  
 Okay.
 
 [01:39:16] Linda Moulton Howe:  
