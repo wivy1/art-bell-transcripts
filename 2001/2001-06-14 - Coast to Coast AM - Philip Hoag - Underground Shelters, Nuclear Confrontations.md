@@ -482,13 +482,19 @@ Oh, that was something, wasn't it?
 Wasn't it?
 
 [00:36:43] Art Bell:  
-We'll have him back on again. Give me one big toot on the horn there. All right. Lay it on me. Oh man, listen to that thing. How many pounds are you going down the road?
+We'll have him back on again. Give me one big toot on the horn there.
+
+[00:36:47] Caller 7 (Jim):  
+All right.
+
+[00:36:47] Art Bell:  
+Lay it on me. Oh man, listen to that thing. How many pounds are you going down the road?
 
 [00:36:53] Caller 7 (Jim):  
-Oh, we're looking at 80,000. Exactly. Thousand pounds.
+Oh, we're looking at 80,000. Exactly.
 
-[00:36:57] Art Bell:  
-80,000. All right. Thank you. 80,000 pounds. Wow. Now that's big. As I prepare to consider taking off in my RV, my measly little maybe 30,000 pounds. But I'll tell you, to me who mostly spends his time driving a Geo Metro, that is our primary car here, a Geo Metro. The concept of converting from that to a 30,000-pound vehicle is an interesting transition, and it takes a little shifting of the mind to avoid catastrophic occurrences. You have to think and act in a very different way when you have something 40 feet long. To me, see that's long. These guys there, they laugh at 40 feet. That's nothing to a trucker. But to me, going from a little Geo to 40 feet, that's- West of the Rockies, you're on the air. Hi.
+[00:36:55] Art Bell:  
+80,000 pounds. 80,000. All right. Thank you. 80,000 pounds. Wow. Now that's big. As I prepare to consider taking off in my RV, my measly little maybe 30,000 pounds. But I'll tell you, to me who mostly spends his time driving a Geo Metro, that is our primary car here, a Geo Metro. The concept of converting from that to a 30,000-pound vehicle is an interesting transition, and it takes a little shifting of the mind to avoid catastrophic occurrences. You have to think and act in a very different way when you have something 40 feet long. To me, see that's long. These guys there, they laugh at 40 feet. That's nothing to a trucker. But to me, going from a little Geo to 40 feet, that's- West of the Rockies, you're on the air. Hi.
 
 [00:37:52] Caller 8:  
 Hello. Yes. Yes, I have a just a little update on.
@@ -635,7 +641,13 @@ Talk about-
 Over 17 drownings.
 
 [00:46:59] Art Bell:  
-Talk about an underreported national story. They weren't ready for this at all. Usually, when we have a hurricane, Philip, you know, CNN will dispatch people to go stand in the eye and hang on a pole so we can watch them trying to get blown away, and they'll talk about it approaching and showing. They'll show pictures of people boarding up, you know, nailing boards on, and all the rest of it, and or sandbagging, getting ready for flooding. You know the usual that you see, right? But not with this storm. This storm began to happen as it was forecast.
+Talk about an underreported national story. They weren't ready for this at all. Usually, when we have a hurricane, Philip, you know, CNN will dispatch people to go stand in the eye and hang on a pole so we can watch them trying to get blown away, and they'll talk about it approaching and showing. They'll show pictures of people boarding up, you know, nailing boards on, and all the rest of it, and or sandbagging, getting ready for flooding. You know the usual that you see.
+
+[00:47:24] Philip Hoag:  
+Right.
+
+[00:47:25] Art Bell:  
+But not with this storm. This storm began to happen as it was forecast.
 
 [00:47:33] Philip Hoag:  
 Yeah, I heard it was totally unexpected, and the storm seemed to go out and then come back in, and
@@ -650,13 +662,25 @@ Did.
 It did, and then it just stayed right over Houston, creating a catastrophic event. But it's not the only thing that I mean. Weather all over the planet is obviously changing. The only argument seems to be why.
 
 [00:47:58] Philip Hoag:  
-Well, I think that only weather, but we're seeing other disasters. We're seeing wars. We're just seeing the quickening that you talk about, Art. And I think that the average American person is so wrapped up in, you know, chasing prosperity and going to the shopping malls and watching sporting events on TV that quite a bit of this just kind of goes by their right over their heads.
+Well, I think that it's not only weather, but we're seeing other disasters. We're seeing wars. We're just seeing the quickening that you talk about, Art. And I think that the average American person is so wrapped up in, you know, chasing prosperity and going to the shopping malls and watching sporting events on TV that quite a bit of this just kind of goes by their right over their heads.
 
 [00:48:29] Art Bell:  
-Well, now I'm not big on the malls, but lay off on the sporting events. Okay. I mean, you know, that's an important part of American life. There.
+Well, now I'm not big on the malls, but lay off on the sporting events.
+
+[00:48:32] Philip Hoag:  
+Okay.
+
+[00:48:33] Art Bell:  
+I mean, you know, that's an important part of American life. There.
 
 [00:48:37] Philip Hoag:  
-Well, I agree, and I think sporting is a great thing, and especially for our young children.
+Well, I agree, and I think sporting is a great, great thing, and especially
+
+[00:48:41] Art Bell:  
+No, I-
+
+[00:48:41] Philip Hoag:  
+For our young children.
 
 [00:48:42] Art Bell:  
 Look, I take your meaning. Don't worry about it. I take your meaning. We are kind of lost, I suppose, in modern civilization, aren't we?

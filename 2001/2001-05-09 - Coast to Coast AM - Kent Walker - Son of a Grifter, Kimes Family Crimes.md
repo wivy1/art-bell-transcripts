@@ -1475,7 +1475,7 @@ She picked up
 A hose.
 
 [01:44:45] Kent Walker:  
-A hose. The hose was by the front door. She picked up the end of the hose and beat the crap out of this guy, because he said, "Well, boys will be boys." That kid never picked on me again after that. You feel pretty safe in that type of protection. It was there was good stuff also. Even as an adult, you know, in researching for some of the grifter, people who were in Sante's life, her friends, you couldn't help but to walk away with the feeling that they didn't so much feel the loss of the true victims, they felt the loss of Sante from their lives. It was kind of spooky.
+A hose. The hose was by the front door. She picked up the end of the hose and beat the crap out of this guy, because he said, "Well, boys will be boys." That kid never picked on me again after that. You feel pretty safe in that type of protection. There was good stuff also. Even as an adult, you know, in researching for Son of the Grifter, people who were in Sante's life, her friends, you couldn't help but to walk away with the feeling that they didn't so much feel the loss of the true victims, they felt the loss of Sante from their lives. It was kind of spooky.
 
 [01:45:24] Art Bell:  
 You said your mom looked like Elizabeth Taylor, huh?
@@ -2867,7 +2867,13 @@ This is Dan from Oklahoma.
 Hello, Dan.
 
 [03:10:17] Caller 22 (Dan):  
-KTOK. Yes, sir. 1000.
+KTOK.
+
+[03:10:18] Art Bell:  
+Yes, sir.
+
+[03:10:18] Caller 22 (Dan):  
+1000.
 
 [03:10:19] Art Bell:  
 Yes.

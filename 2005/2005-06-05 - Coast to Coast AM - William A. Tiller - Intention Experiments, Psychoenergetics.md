@@ -2125,19 +2125,34 @@ I do medical research consulting and find alternatives for people's problems whe
 Right.
 
 [02:11:52] Caller 15:  
-So I got an idea. I made myself a makeshift Ouija board and asked for a name and phone number of just you know some help,
+So I got an idea. I made myself a makeshift Ouija board
+
+[02:11:56] William A. Tiller:  
+Okay.
+
+[02:11:56] Caller 15:  
+And asked for a name and phone number of just you know some help,
 
 [02:12:01] William A. Tiller:  
 Right?
 
 [02:12:01] Caller 15:  
-And I literally got a name and number of a specialist one in twenty in the United States that I was unable to find, and it panned out. Saved my life, and I was stunned, and it felt like a window of time opened up where this was possible, and I haven't been able to do it again, but it was so stunningly accurate. Okay.
+And I literally got a name and number of a specialist one in twenty in the United States that I was unable to find, and it panned out. Saved my life, and I was stunned, and it felt like a window of time opened up where this was possible, and I haven't been able to do it again, but it was so stunningly
+
+[02:12:24] William A. Tiller:  
+Yeah.
+
+[02:12:25] Caller 15:  
+Accurate that-
+
+[02:12:26] William A. Tiller:  
+Okay.
 
 [02:12:27] Art Bell:  
-All right. All right. I think we both get it. Yeah.
+All right. All right. I think we both get it.
 
-[02:12:30] William A. Tiller:  
-Yeah. And I don't have any difficulty with that. I find that if you're open to help from the universe, that you can get it in various ways.
+[02:12:29] William A. Tiller:  
+Yeah. Yeah. And I don't have any difficulty with that. I find that if you're open to help from the universe, that you can get it in various ways.
 
 [02:12:41] Art Bell:  
 But as she mentioned, it was sort of a small window of.
@@ -2347,19 +2362,31 @@ Well, Ingo is a really powerful mentalist.
 I'm aware of that.
 
 [02:24:28] William A. Tiller:  
-So and so, he would do very well. But you know, Ingo and I we've been friends a long time, and we've often played bridge together. And he's tried to do psychic bridge, and he's terrible at psychic bridge.
+And so he would do very well. But you know, Ingo and I we've been friends a long time, and we've often played bridge together. And he's tried to do psychic bridge, and he's terrible at psychic bridge.
 
 [02:24:45] Art Bell:  
 He almost deserves rebuttal for that.
 
 [02:24:47] William A. Tiller:  
-Well, I mean, he'll laugh, and I'd be happy to give him a chance.
+Well, I mean, he'll laugh, and
+
+[02:24:49] Art Bell:  
+Mm-hmm.
+
+[02:24:50] William A. Tiller:  
+I'd be happy to give him a chance.
 
 [02:24:52] Art Bell:  
-All right, you know, the basis to the question was: is in fact a more powerful, more disciplined mind, like Ingo's, able to get a significantly statistically result?
+All right, you know, the basis to the question was: is in fact a more powerful, more disciplined mind, like Ingo's, able to get a significantly
+
+[02:25:06] William A. Tiller:  
+Bigger signature?
+
+[02:25:06] Art Bell:  
+Statistically result? Yes.
 
 [02:25:08] William A. Tiller:  
-Yes. Let's see. Let me go back one step. In the first book, "Science and Human Transformation," I built a device that would respond to energies emitted from a human. It was a type of gas discharge device, and I found by looking at different people, the people who did best were sort of computer scientists, people who had very sharp, well-defined minds in that. Now, if we switch to the business of the meditation, it really is, I think, much more related to the devotion and the integrity and that you are putting into it, and your caring.
+Let's see. Let me go back one step. In the first book, "Science and Human Transformation," I built a device that would respond to energies emitted from a human. It was a type of gas discharge device, and I found by looking at different people, the people who did best were sort of computer scientists, people who had very sharp, well-defined minds in that. Now, if we switch to the business of the meditation, it really is, I think, much more related to the devotion and the integrity and that you are putting into it, and your caring.
 
 [02:25:52] Art Bell:  
 Oh yes.
