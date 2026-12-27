@@ -1577,7 +1577,7 @@ All right. All right. Interesting.
 A lot of hype.
 
 [01:41:13] Art Bell:  
-Yeah, a lot of hype. All right. Wall wildcard line. You're on the air with the Jamison twins.
+Yeah, a lot of hype. All right. Wildcard line. You're on the air with the Jamison twins.
 
 [01:41:18] Caller 14 (Jay):  
 Hello.

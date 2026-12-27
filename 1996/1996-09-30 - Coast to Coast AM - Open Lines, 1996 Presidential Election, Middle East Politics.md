@@ -358,10 +358,10 @@ Still rotting in jail.
 Yeah.
 
 [00:36:54] Caller 6 (Nick):  
-Okay. And what's the latest on Mad Man Marcum? You heard any more? I should be getting around with time.
+Okay. And what's the latest on Mad Man Marcum? You heard any more? He should be getting around with time, huh?
 
 [00:36:58] Art Bell:  
-Oh yes, I no. I talked to him about four or five days ago.
+Oh, yes, I- No, I talked to him about four or five days ago.
 
 [00:37:04] Caller 6 (Nick):  
 Oh, okay.
@@ -373,7 +373,19 @@ And-
 I might have missed that one.
 
 [00:37:05] Art Bell:  
-Yes, uh huh. And the deal is, he's still about a month away, but he's got the assistance of a large automobile company. That's all he would tell me. A big concern that is doing some manufacturing for him, and he's got the whole thing in a warehouse, and it's going to be built to spec by people who know what they're doing. So he's got some big money help, right? And that's where that's where it's at. About a month away.
+Yes, uh huh. And the deal is, he's still about a month away, but he's got the assistance of a large automobile company. That's all he would tell me. A big concern that is doing some manufacturing for him.
+
+[00:37:21] Caller 6 (Nick):  
+Mm-hmm.
+
+[00:37:22] Art Bell:  
+And he's got the whole thing in a warehouse, and it's going to be built to spec by people who know what they're doing. So he's got some big money help.
+
+[00:37:32] Caller 6 (Nick):  
+Great.
+
+[00:37:32] Art Bell:  
+And that's where it's at. About a month away.
 
 [00:37:34] Caller 6 (Nick):  
 Yeah, looking forward to hearing about that. All right. Well, welcome back. I want to thank WSMB in New Orleans for carrying you.
