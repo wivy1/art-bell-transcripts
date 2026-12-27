@@ -2150,7 +2150,7 @@ Thank you, Art, for taking my call.
 It sounds like you're calling from the bottom of a barrel.
 
 [02:05:30] Caller 6:  
-I'm trying to disguise my voice so that other people, friends that may be listening, won't recognize.
+I'm trying to disguise my voice so that other people, friends that may be listening, won't recognize me.
 
 [02:05:35] Art Bell:  
 There's no reason to do that kind of thing. Pamela's out here up front with her voice, and you're doing this.

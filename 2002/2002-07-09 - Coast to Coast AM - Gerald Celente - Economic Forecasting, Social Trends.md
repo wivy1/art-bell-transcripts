@@ -2013,10 +2013,10 @@ Hi. This is Suzanne from WOND, 1400, a little town of Absecon right outside of A
 Welcome.
 
 [02:34:11] Caller 20 (Suzanne):  
-And it's really an honor to speak with you. I want to thank you and Gerald. Thank you for being so articulate and such fine gentlemen. And I feel as though I'm talking with comrades of the spirit, I also have grown up. I'm 54. I've been practicing Buddhism, Nichiren Buddhism, Soka Gakkai Buddhism for 33 years, and I heard Art mention Nam-myoho-renge-kyo, which I have been practicing for 33 years. And with the time machine that you're so involved with, and your curiosity, and the last couple shows with that, and then with the new millennium of talking about the technology as far as the Aquarian Age coming in. And
+And it's really an honor to speak with you. I want to thank you and Gerald. Thank you for being so articulate and such fine gentlemen. And I feel as though I'm talking with comrades of the spirit, I also have grown up. I'm 54. I've been practicing Buddhism, Nichiren Buddhism, Soka Gakkai Buddhism for 33 years, and I heard Art mention Nam-myoho-renge-kyo, which I have been practicing for 33 years. And with the time machine that you're so involved with, and your curiosity, and the last couple shows with that, and then with the new millennium of talking about the technology as far as the Aquarian Age coming in. And-
 
 [02:35:15] Art Bell:  
-Right there. Do you have a specific question?
+All right, all right there. Do you have a specific question?
 
 [02:35:17] Caller 20 (Suzanne):  
 Yes. As far as I just wanted to really, I just wanted to thank you more than anything for all your articulate kind of communication with people and how much I've been learning. And I just wanted to plant a seed of hope in people's hearts that what we're talking about in the way of technology and prophecy. If you pull out a Quicksilver Messenger Service, one of the cries of the late '60s was "Pride of Man," and it's very prophetic if you listen to the words. But not to have a gloom because I feel as though, you know, with the Aquarian Age also technology.

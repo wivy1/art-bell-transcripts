@@ -1492,13 +1492,19 @@ Okay. There we go. Is that better?
 It's a little better. Yes.
 
 [02:17:44] Caller 11 (Jacob):  
-Okay. Much better now.
+Okay.
+
+[02:17:45] Art Bell:  
+Yep.
+
+[02:17:45] Caller 11 (Jacob):  
+Much better now?
 
 [02:17:46] Art Bell:  
 Yes, much better. Do you have a question?
 
-[02:17:50] Caller 11 (Jacob):  
-Yes. I wanted to ask a question for your guests tonight because I've heard a lot with abduction phenomena, things like cattle mutilations and half cats are another thing I've heard. And if he believes that alien life forms are benevolent, then where are these kind of stories coming from?
+[02:17:48] Caller 11 (Jacob):  
+Okay. Yes. I wanted to ask a question for your guests tonight because I've heard a lot with abduction phenomena, things like cattle mutilations and half cats are another thing I've heard. And if he believes that alien life forms are benevolent, then where are these kind of stories coming from?
 
 [02:18:11] Art Bell:  
 Oh, what a good question! What a good, good question. Cattle mutilations, half cats, things that at least to humans appear to be very, very negative. What about that, Grant?
