@@ -1485,7 +1485,13 @@ Yeah. Good morning, Art.
 Good morning.
 
 [01:56:02] Caller 18:  
-Doing fine. Okay. First of all, there was a song by Bread. It was called "I Would Like to Make It with You."
+Doing?
+
+[01:56:02] Art Bell:  
+Fine.
+
+[01:56:03] Caller 18:  
+Okay. First of all, there was a song by Bread. It was called "I Would Like to Make It with You."
 
 [01:56:09] Art Bell:  
 That may be true.
