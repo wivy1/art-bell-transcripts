@@ -2281,10 +2281,10 @@ How are you doing this evening?
 I'm all right.
 
 [01:57:11] Caller 34 (Tracy):  
-All right. Well, boy, I got to tell you, I I'm been listening to you for about a month now, and you have some great stuff on the air, and I really appreciate that. Well,
+All right. Well, boy, I got to tell you, I I'm been listening to you for about a month now, and you have some great stuff on the air, and I really appreciate that. But-
 
 [01:57:20] Art Bell:  
-I'm always amazed. We've been on the air for years in Seattle, Tracy, and yet we still get new listeners like you all the time. It is amazing.
+Well, I'm always amazed. We've been on the air for years in Seattle, Tracy, and yet we still get new listeners like you all the time. It is amazing.
 
 [01:57:28] Caller 34 (Tracy):  
 Well, I just you know heard about you through the grapevine and
@@ -3631,16 +3631,22 @@ Well, see, that's the difference on my program as opposed to yours. I don't know
 Well, you're very tolerant.
 
 [02:46:45] Art Bell:  
-I allow.
+I allow-
 
 [02:46:46] Caller 49:  
 I just play records.
 
 [02:46:47] Art Bell:  
-I allow people. You play records. I allow people to say what they want to say.
+I allow people- you play records. I allow people to say what they want to say.
 
 [02:46:51] Caller 49:  
-I I respect that, and I envy you. Why? I could do that. I have one other question.
+I respect that, and I envy you.
+
+[02:46:54] Art Bell:  
+Why?
+
+[02:46:54] Caller 49:  
+I wish I could do that. I have one other question.
 
 [02:46:56] Art Bell:  
 Instead of playing records, you mean?

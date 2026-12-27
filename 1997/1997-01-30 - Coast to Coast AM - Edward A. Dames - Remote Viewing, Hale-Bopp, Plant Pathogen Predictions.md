@@ -2602,13 +2602,25 @@ The ones that are already connected to something, or they're insane. We're all i
 It's a good answer. East of the Rockies, you're on the air with Major Ed Dames.
 
 [03:11:09] Caller 26:  
-Hi, Art. Hi, Ed. Hi there. Was listening in in Minneapolis on KSTP, but they cut away. They have
+Hi, Art. Hi, Ed.
+
+[03:11:12] Art Bell:  
+Hi there.
+
+[03:11:13] Caller 26:  
+Was listening in Minneapolis on KSTP, but they cut away.
 
 [03:11:21] Art Bell:  
-A morning show to do.
+They have a morning show to do.
 
 [03:11:22] Caller 26:  
-Yeah, which is useless. I I like two things: one from you, Art, and one from Ed.
+Yeah, which is useless. I-
+
+[03:11:25] Art Bell:  
+Well, now.
+
+[03:11:26] Caller 26:  
+I'd like two things: one from you, Art, and one from Ed.
 
 [03:11:29] Art Bell:  
 All right,

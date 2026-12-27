@@ -950,16 +950,22 @@ Oh, in May. Oh, so oh, it's coming up.
 It's coming up. It's been actually a very interesting turn of events the way things have all happened because you know, like I said, I'm 45 years old, and it was kind of unexpected that I would find love at this point in my life, but that's what it is. I don't know what else to say.
 
 [01:21:05] Art Bell:  
-Hey, it strikes.
+Hey, it strikes. That's-
 
 [01:21:06] Brian Walker:  
-That's it strikes. That's life. She's just such a lovely woman. I just can't even I can't even begin to say.
+It strikes.
+
+[01:21:07] Art Bell:  
+That's life.
+
+[01:21:07] Brian Walker:  
+And she's just such a lovely woman. I just can't even- I can't even begin to say it.
 
 [01:21:13] Art Bell:  
 Is she about your age?
 
 [01:21:14] Brian Walker:  
-No, no. She's quite a bit younger. She's twenty. She'll be 29 in April.
+No, no. She's quite a bit younger. She's twenty- she'll be 29 in April.
 
 [01:21:18] Art Bell:  
 29\.

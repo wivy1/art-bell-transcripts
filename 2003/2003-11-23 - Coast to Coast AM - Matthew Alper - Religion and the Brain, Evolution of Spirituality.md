@@ -1291,10 +1291,7 @@ Okay, okay.
 blind studies, where the people prayed for-
 
 [01:58:12] Matthew Alper:  
-Okay, and again, I don't know what your source is. I just know that they've yet to make it to mainstream media.
-
-[01:58:18] Matthew Alper:  
-Nevertheless,
+Okay, and again, I don't know what your source is. I just know that they've yet to make it to mainstream media. Nevertheless,
 
 [01:58:19] Art Bell:  
 That's not true.
