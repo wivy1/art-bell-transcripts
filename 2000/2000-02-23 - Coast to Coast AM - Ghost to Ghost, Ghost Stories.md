@@ -1143,7 +1143,7 @@ I just had a party home from a party one night, and literally wound up in a grav
 Now, now, wait a minute. Back up a little bit, please. You, how did you encounter this girl?
 
 [01:11:07] Caller 1 (Dean):  
-Well, actually, what it was is I just moved down here, and a friend of mine from Alaska had invited had moved down to Fort Worth. He invited me to a party. I've just turned eighteen, basically, it was kind of like a male bonding with the hope of female companionship.
+Well, actually, what it was is I just moved down here, and a friend of mine from Alaska had invited had moved down to Fort Worth. He invited me to a party. I've just turned 18, basically, it was kind of like a male bonding with the hope of female companionship.
 
 [01:11:19] Art Bell:  
 Yeah, I know. And

@@ -1198,7 +1198,7 @@ Good morning, everybody. I'm Art Bell. Sylvia Browne is here, internationally fa
 Once again, Sylvia Browne. Sylvia, a very, very good friend of mine, who had something happen to him and then acquired a very great deal of psychic ability. Following or in the beginning of this psychic ability, found that he couldn't take it. He couldn't sit in rooms of people. He couldn't go into crowded places because the din of information that was flowing to him from all the minds around him was absolutely unbearable. Have you gone through that?
 
 [01:50:49] Sylvia Browne:  
-Yes, when I was nineteen. But my grandmother, who had died a year before that, said, "You will get to that point, but she said you'll eventually know how to turn down the light because I can sympathize, empathize with this person totally because I know who had an ulcer, who was getting divorced? Who was going to die? I mean, it just got to be horrifying, you know. And you almost become agoraphobic at that point.
+Yes, when I was 19. But my grandmother, who had died a year before that, said, "You will get to that point, but she said you'll eventually know how to turn down the light because I can sympathize, empathize with this person totally because I know who had an ulcer, who was getting divorced? Who was going to die? I mean, it just got to be horrifying, you know. And you almost become agoraphobic at that point.
 
 [01:51:21] Art Bell:  
 Exactly. In other words, anybody's life is full of enough hell on earth as it is without getting everybody else bombarded by it. Right. So what? What in the world do you do?

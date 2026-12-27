@@ -3370,7 +3370,7 @@ Hey, good to talk to you, buddy. I hope your back gets to feeling better. Me and
 Yeah, wow.
 
 [02:46:33] Caller 45 (Professor):  
-Had a car wreck, compressed my vertebrae, lost about a half inch of my height when I was nineteen, and I'm in misery every day. But you know, life goes on, and I'm happy to be here.
+Had a car wreck, compressed my vertebrae, lost about a half inch of my height when I was 19, and I'm in misery every day. But you know, life goes on, and I'm happy to be here.
 
 [02:46:42] Art Bell:  
 Life goes on.

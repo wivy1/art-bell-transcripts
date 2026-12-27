@@ -886,7 +886,7 @@ We're the federal officers that you see in the unmarked trucks that ride along t
 Okay.
 
 [01:33:24] Caller 7:  
-I have two quick things to say. One, I had two experiences in my life. One recently, and one when I was about seventeen. We had a- oh, it's an old house in Detroit in an old area, and I was the only brave one out of the nine kids that slept in a certain part of the house that always had some strange happenings. And things got worse to the point where I started putting locks in the door. Well, one night I went to sleep and I woke up and my door was actually just ripped from the hinges, and nothing was missing. But I slept through that, which I'm a very light sleeper.
+I have two quick things to say. One, I had two experiences in my life. One recently, and one when I was about 17. We had a- oh, it's an old house in Detroit in an old area, and I was the only brave one out of the nine kids that slept in a certain part of the house that always had some strange happenings. And things got worse to the point where I started putting locks in the door. Well, one night I went to sleep and I woke up and my door was actually just ripped from the hinges, and nothing was missing. But I slept through that, which I'm a very light sleeper.
 
 [01:33:55] Art Bell:  
 You slept through your door being ripped off the hinges.

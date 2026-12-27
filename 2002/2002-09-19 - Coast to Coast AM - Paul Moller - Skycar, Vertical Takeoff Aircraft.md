@@ -398,7 +398,7 @@ That's amazing. I haven't seen anything like it either,
 But that was amazing. How long have you been dreaming, Doctor, really, of the sky car? I mean, of the concept since early on.
 
 [00:51:53] Paul Moller:  
-I think I wanted to. I think when I started designing the helicopter when I was about fifteen, I had really clearly identified something I wanted to do. I had, you know, built a number of things before that, but there was a real in that part of the world in which I lived. It was pretty rural, and getting anywhere was quite difficult. In the winter time, you had to walk through the snow through a couple miles to get to school. So, the idea of that kind of mobility, where you could go where you want when you want, like hummingbird, was very exciting.
+I think I wanted to. I think when I started designing the helicopter when I was about 15, I had really clearly identified something I wanted to do. I had, you know, built a number of things before that, but there was a real in that part of the world in which I lived. It was pretty rural, and getting anywhere was quite difficult. In the winter time, you had to walk through the snow through a couple miles to get to school. So, the idea of that kind of mobility, where you could go where you want when you want, like hummingbird, was very exciting.
 
 [00:52:27] Art Bell:  
 How did you do with your helicopter? I mean, not everybody builds a helicopter. That's a pretty big story all by itself.

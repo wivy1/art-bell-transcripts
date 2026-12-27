@@ -101,7 +101,7 @@ It's always been with me.
 Always, huh?
 
 [00:07:01] Stephanie:  
-And I always have psychic dreams. You know, like I had premonitions, like I was in a bad accident when I was nineteen, and I had dreamt the dream exactly the way it was going to happen, like a month before it happened.
+And I always have psychic dreams. You know, like I had premonitions, like I was in a bad accident when I was 19, and I had dreamt the dream exactly the way it was going to happen, like a month before it happened.
 
 [00:07:14] Art Bell:  
 Really?

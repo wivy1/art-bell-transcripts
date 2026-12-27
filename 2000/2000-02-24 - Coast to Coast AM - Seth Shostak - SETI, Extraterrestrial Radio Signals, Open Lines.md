@@ -497,13 +497,13 @@ And I'm treating it with shamanism and magic and things like that.
 Is it working?
 
 [00:35:43] Caller 5 (Wally):  
-Yeah, it works real well. I called a few weeks back and talked to Barbara Simpson about it, and she had a show about divination. And anyway, I've had you know a lot of very bad problems in my life. I was diagnosed with paranoid schizophrenic when I was about fifteen.
+Yeah, it works real well. I called a few weeks back and talked to Barbara Simpson about it, and she had a show about divination. And anyway, I've had you know a lot of very bad problems in my life. I was diagnosed with paranoid schizophrenic when I was about 15.
 
 [00:36:07] Art Bell:  
 How old are you now?
 
 [00:36:08] Caller 5 (Wally):  
-I'm forty three, and I'm married now, and I have two stepchildren. I have a full-time job, and I'm celebrating four years sober in AA Sunday.
+I'm 43, and I'm married now, and I have two stepchildren. I have a full-time job, and I'm celebrating four years sober in AA Sunday.
 
 [00:36:20] Art Bell:  
 Well, congratulations! As I'll tell you, as difficult a time as modern medicine has with paranoid schizophrenia in terms of treating it, if you are doing anything at all that's working, then you're doing something that medical science is not having a lot of luck with otherwise.

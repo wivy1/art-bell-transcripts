@@ -113,7 +113,7 @@ Mm-hmm. Well, hopefully somebody will someday.
 How long have you been an investigator of things of this sort?
 
 [00:09:21] Amy Hebert:  
-Officially, since I was twelve, but really since 1992, I started in studying UFOs, and I worked with Dr. Turner, Dr. Karla Turner.
+Officially, since I was 12, but really since 1992, I started in studying UFOs, and I worked with Dr. Turner, Dr. Karla Turner.
 
 [00:09:29] Art Bell:  
 Yes. Oh, yes, Dr. Turner.

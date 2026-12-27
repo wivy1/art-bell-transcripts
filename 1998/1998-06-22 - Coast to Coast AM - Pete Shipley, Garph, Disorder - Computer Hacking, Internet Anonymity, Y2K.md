@@ -1046,7 +1046,7 @@ And should be sent to a psychotherapist.
 Mm
 
 [01:21:09] Pete Shipley:  
-I'm trying to say is, I mean, to be honest, I mean, I'm in my mid-thirties. When I was about fifteen, I think I blew up the neighbor's mailbox.
+I'm trying to say is, I mean, to be honest, I mean, I'm in my mid-thirties. When I was about 15, I think I blew up the neighbor's mailbox.
 
 [01:21:17] Art Bell:  
 Mm

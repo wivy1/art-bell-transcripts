@@ -2359,7 +2359,7 @@ Hi, I just happen to be a ham.
 Oh,
 
 [02:31:12] Art Bell:  
-Great! Been a ham since I was twelve.
+Great! Been a ham since I was 12.
 
 [02:31:15] Ky Michaelson:  
 Oh wow! So I mean,

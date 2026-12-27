@@ -644,7 +644,7 @@ Art, thanks very much. It's great to be with you again.
 It's good to have you, Howard. You must have been some kid, huh?
 
 [00:54:48] Howard Bloom:  
-Well, you know, Art, I was the kind of kid who gets kicked around the block all the time. Yeah. They, let's see, they had a name for me when I was eleven. I was called the sickly scientist.
+Well, you know, Art, I was the kind of kid who gets kicked around the block all the time. Yeah. They, let's see, they had a name for me when I was 11. I was called the sickly scientist.
 
 [00:54:58] Art Bell:  
 The sickly?

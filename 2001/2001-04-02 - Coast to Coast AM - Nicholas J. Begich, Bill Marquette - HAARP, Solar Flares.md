@@ -1895,7 +1895,7 @@ I've been I've seen them my entire life, and the only people I've ever told were
 Yeah, well, if you told a flight surgeon back when you were flying that plane you just told me about, you'd been on the ground so fast.
 
 [02:43:22] Caller 15:  
-Exactly. Yeah. I told my parents, and based on their reaction, I didn't tell anybody for years. I told a girlfriend when I was about eighteen.
+Exactly. Yeah. I told my parents, and based on their reaction, I didn't tell anybody for years. I told a girlfriend when I was about 18.
 
 [02:43:34] Art Bell:  
 And how did she react? Out of curiosity.

@@ -690,7 +690,7 @@ All right. If we achieve immortality in our span of lives, now those of us that 
 It's about right. And we already have too many in many respects. If you look at it in just the global carrying capacity of the earth.
 
 [00:51:29] Art Bell:  
-Well, when I remember when I was eighteen, Harry, I was really in a reproductive mode. Now, if we all get to go back to a physiological eighteen, we're going to be like a bunch of bunnies. And if there are six billion of us already, and we've got polluted cities, we've got piles of awful stuff hanging over the cities because of the cars we burn and the fuel we use, the fossil fuel we use. What's going to happen if we stop dying and continue multiplying, just out of curiosity?
+Well, when I remember when I was 18, Harry, I was really in a reproductive mode. Now, if we all get to go back to a physiological 18, we're going to be like a bunch of bunnies. And if there are six billion of us already, and we've got polluted cities, we've got piles of awful stuff hanging over the cities because of the cars we burn and the fuel we use, the fossil fuel we use. What's going to happen if we stop dying and continue multiplying, just out of curiosity?
 
 [00:52:03] Harry Braun:  
 Yeah, you can't do one without the other, and there's no question that if you switch off the biological mechanisms of aging and allow cells and organisms to continue to regenerate, then you're also going to have to switch off the reproductive components of the DNA until such time as we're off the Earth and heading off into space somewhere on large spacecraft that can accommodate large numbers of people in space.

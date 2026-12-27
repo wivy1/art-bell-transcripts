@@ -1406,7 +1406,7 @@ Yeah, I was hoping you could elaborate on that, but first let me just get out wi
 All right.
 
 [01:34:55] Caller 5 (Andy):  
-And then when I was- Wait a minute, check it out. When I was fifteen, I saw a UFO, triangular shaped, you know, all sorts of lights underneath it. It rode right over our heads. I mean, 10 feet above the treetop level, right above us.
+And then when I was- Wait a minute, check it out. When I was 15, I saw a UFO, triangular shaped, you know, all sorts of lights underneath it. It rode right over our heads. I mean, 10 feet above the treetop level, right above us.
 
 [01:35:13] Art Bell:  
 I know, been there, done that, sir. Look, I appreciate your call, but you've given us a lot to chew on, and we don't have a lot of time. The appearance of beings, Ed, to people like that man just described, a dark-robed person, probably on the negative side of things, versus the lighter beings that he saw.

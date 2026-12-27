@@ -1265,7 +1265,7 @@ Hello there. Hi, Bob.
 Hello.
 
 [01:48:36] Caller 2:  
-Yeah, I know something about this generational stuff. Edgar Cayce is one of my distant, distant relatives, and my family's had Spiritism and everything in this line for forever, and by the time I was in sixth grade, I was regularly praying to be possessed by spirits and manifesting, developing my ESP and all kinds of things. Unfortunately, God saved me from this life of utter darkness when I was fifteen. And I've been getting together with the gal that you just recently delivered in Anchorage here.
+Yeah, I know something about this generational stuff. Edgar Cayce is one of my distant, distant relatives, and my family's had Spiritism and everything in this line for forever, and by the time I was in sixth grade, I was regularly praying to be possessed by spirits and manifesting, developing my ESP and all kinds of things. Unfortunately, God saved me from this life of utter darkness when I was 15. And I've been getting together with the gal that you just recently delivered in Anchorage here.
 
 [01:49:08] Bob Larson:  
 Oh, really?

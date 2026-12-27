@@ -1909,7 +1909,7 @@ Yeah, that I had taken some drug maybe that I didn't know.
 Do you know what it was?
 
 [02:51:47] Caller 20:  
-No, I just I found it in school in a bag, and I just you know I just wanted to try. You know, I was eighteen, I was very young, and so they just gave me a warning. They said, you know,
+No, I just I found it in school in a bag, and I just you know I just wanted to try. You know, I was 18, I was very young, and so they just gave me a warning. They said, you know,
 
 [02:51:59] Art Bell:  
 Maybe 16-year-olds shouldn't drive, even 18-year-olds. I don't know. I mean, you find this bag with a cigar. Who's taking it? Smoke it, huh?
@@ -1986,7 +1986,7 @@ Yep, and I'm my name is Caroline.
 Okay.
 
 [03:09:14] Caller 21 (Caroline):  
-And what I'm calling about is when I was fourteen in about 1961, I had a clinical death. I was in the operating room. I had appendicitis.
+And what I'm calling about is when I was 14 in about 1961, I had a clinical death. I was in the operating room. I had appendicitis.
 
 [03:09:27] Art Bell:  
 Oh yes.
@@ -2016,7 +2016,7 @@ And what happened was, I was, I could hear them talking, but what I was seeing w
 You went to Vegas in the sky?
 
 [03:10:08] Caller 21 (Caroline):  
-I went to Vegas, yeah. And I was only fourteen. I didn't even know poker, or I didn't even know what craps were. I found out later what they were. And anyways, I could hear everything they were saying.
+I went to Vegas, yeah. And I was only 14. I didn't even know poker, or I didn't even know what craps were. I found out later what they were. And anyways, I could hear everything they were saying.
 
 [03:10:24] Art Bell:  
 You realize that suggests there could be gambling on the other side.
@@ -2166,7 +2166,7 @@ And my name is Dale. And I was listening to you earlier, and a lady called talki
 Dragged 60 feet, I believe she said, through a virtual tunnel.
 
 [03:16:22] Caller 23 (Dale):  
-Yeah. Right. Well, I have something similar to this. This was back when I was sixteen, about '69, and it was in New York, in at Jones Beach in Long Island.
+Yeah. Right. Well, I have something similar to this. This was back when I was 16, about '69, and it was in New York, in at Jones Beach in Long Island.
 
 [03:16:32] Art Bell:  
 Yes.

@@ -107,7 +107,7 @@ Yeah,
 But children having near-death experiences-that's really something else. And what in the research for that book? What did you discover about children and NDEs?
 
 [00:08:50] Brad Steiger:  
-Well, I have to say that we contacted such as myself because I had a near-death experience. We talked about this before when I was eleven.
+Well, I have to say that we contacted such as myself because I had a near-death experience. We talked about this before when I was 11.
 
 [00:09:04] Art Bell:  
 Yes,

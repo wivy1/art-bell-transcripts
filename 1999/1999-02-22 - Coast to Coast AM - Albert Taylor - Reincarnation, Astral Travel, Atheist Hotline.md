@@ -2293,7 +2293,7 @@ That's kind of how I look at the outer wider the white casing is like the physic
 I never knew all that was in a golf ball.
 
 [02:03:11] Albert Taylor:  
-I was shocked too, but yeah, I found that out when I was about ten.
+I was shocked too, but yeah, I found that out when I was about 10.
 
 [02:03:15] Art Bell:  
 I have never cut open a golf ball.

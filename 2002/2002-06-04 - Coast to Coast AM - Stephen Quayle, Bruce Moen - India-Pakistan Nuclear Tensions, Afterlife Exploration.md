@@ -416,7 +416,7 @@ That's accurate. I. That is accurate. I have absolutely no doubt at this point i
 No doubt. Are you a big time religious person?
 
 [00:38:04] Bruce Moen:  
-No. No. No, I'm not. At least not in any organized religion way. I was raised in a church, although I didn't see the inside of one until I was about thirteen.
+No. No. No, I'm not. At least not in any organized religion way. I was raised in a church, although I didn't see the inside of one until I was about 13.
 
 [00:38:15] Art Bell:  
 What kind?

@@ -3174,7 +3174,7 @@ Hi, Art Bell. It's Deb Deb from Oakland, KSFO land.
 Your name isn't really Deb Deb, is it?
 
 [02:35:28] Caller 55 (Deb Deb):  
-Actually. It is. A guy by the name of Tom called me that when I was about ten.
+Actually. It is. A guy by the name of Tom called me that when I was about 10.
 
 [02:35:33] Art Bell:  
 And it stuck.
