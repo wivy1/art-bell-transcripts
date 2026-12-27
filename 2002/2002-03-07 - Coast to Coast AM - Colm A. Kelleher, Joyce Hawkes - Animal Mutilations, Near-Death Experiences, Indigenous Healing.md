@@ -1556,7 +1556,7 @@ Right. Who is? Who is? Do you know?
 Well, right. There's some, as I said, from NIH. Some Cleveland Clinic is supporting. There are little hints of it at the Science and Consciousness meeting that where Dean Radin was. So there's some private work going on, some of the in the public sector. What is exciting?
 
 [01:59:22] Art Bell:  
-Would it be your view that if there is a quantum level effect, that one person in concentration would be as much as 1 million people in concentration, or trying to heal? In other words, would there be a collective effect? Do you believe, or do you believe the power channels as easily through one as a million?
+Would it be your view that if there is a quantum level effect, that one person in concentration would be as much as 1 million people in concentration, or trying to heal? In other words, would there be a collective effect? Do you believe, or do you believe the power channels as easily through one as 1 million?
 
 [01:59:52] Joyce Hawkes:  
 Oh, oh, that's fun. Elisabeth Targ did a study. Russell Targ's daughter.

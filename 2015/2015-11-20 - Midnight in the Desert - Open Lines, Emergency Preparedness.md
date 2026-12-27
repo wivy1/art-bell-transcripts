@@ -1129,10 +1129,10 @@ How you doing? I make it a point to listen to you every night. I love your show.
 Thank you.
 
 [01:22:54] Caller 15 (Mike):  
-August 25th, last year, we threw a big pool party slash birthday party for a friend of mine. There were like 20 30 guests there. Okay. And at about five minutes after midnight, the party started breaking up, and there was about maybe a dozen people left around the pool, and I just happened to look up in the sky, and I started screaming. Everybody, look! And I was looking right over the light of the Luxor Hotel, and it there were I stopped counting after twelve.
+August 25th, last year, we threw a big pool party slash birthday party for a friend of mine. There were like 20 30 guests there. Okay. And at about five minutes after midnight, the party started breaking up, and there was about maybe a dozen people left around the pool, and I just happened to look up in the sky, and I started screaming. Everybody, look! And I was looking right over the light of the Luxor Hotel, and it there were I stopped counting after 12.
 
 [01:23:34] Art Bell:  
-Twelve what?
+12 what?
 
 [01:23:35] Caller 15 (Mike):  
 There were 12 lights in the sky in two formations of that were there were in circles. There were six in the front and six in the back, two circle formations of what we saw as UFOs.

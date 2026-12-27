@@ -2096,7 +2096,7 @@ They canceled the program. Hmm. I wonder why.
 I wonder why. Yes, I do too. Everybody, including myself, sat straight up, eyes wide open, when that happened, and said, "Oh my God!" But on the other side, as you point out, gosh, they canceled the program. They didn't give it another thought, publicly.
 
 [02:22:43] Charles Ostman:  
-Well, you know, Art, in your own experience with your giant thirteen tower array, or how many towers you have there, and you were getting all this voltage that you couldn't understand, I think you tapped into something interesting, and I would just let it hang at that. That there's a lot to be said for this yet to be publicly made available.
+Well, you know, Art, in your own experience with your giant 13 tower array, or how many towers you have there, and you were getting all this voltage that you couldn't understand, I think you tapped into something interesting, and I would just let it hang at that. That there's a lot to be said for this yet to be publicly made available.
 
 [02:23:00] Art Bell:  
 No doubt. Wildcard line, you're on the air with Charles Ostman. Hello.

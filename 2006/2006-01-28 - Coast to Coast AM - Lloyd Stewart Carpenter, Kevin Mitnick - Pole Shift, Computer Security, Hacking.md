@@ -1283,7 +1283,7 @@ And it's free.
 AVG is free. There's one that I actually used in the past called SpyCop, which I really liked. I think Webroot has like spyware scanner. I think Microsoft has a free one. I don't recall the name off the top of my head.
 
 [01:40:50] Art Bell:  
-Well, I'm you know I'm pretty careful, Kevin. Honestly, I am. I'm very mindful. I don't open you know attachments I don't know about. I'm careful with the websites I visit, but still, I must admit to you, Kevin, the last time I ran Spybot, which I think is pretty good, I had like a hundred and something in you know pieces of spyware in there. A hundred and something.
+Well, I'm you know I'm pretty careful, Kevin. Honestly, I am. I'm very mindful. I don't open you know attachments I don't know about. I'm careful with the websites I visit, but still, I must admit to you, Kevin, the last time I ran Spybot, which I think is pretty good, I had like 100 and something in you know pieces of spyware in there. 100 and something.
 
 [01:41:15] Kevin Mitnick:  
 Yeah.

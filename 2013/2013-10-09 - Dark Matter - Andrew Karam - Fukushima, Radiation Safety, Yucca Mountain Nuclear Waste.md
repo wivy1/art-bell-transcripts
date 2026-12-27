@@ -333,7 +333,7 @@ Oh, it did.
 It was in milk. It was in all kinds of things, right? And so, you know, you mentioned 137. We don't really know over the lifetime of the people that were exposed how many cancers we can really attribute or not attribute to Chernobyl. Do we?
 
 [00:42:11] Andrew Karam:  
-The World Health Organization estimated somewhere between four thousand to nine thousand cancers could occur from Chernobyl over 50 years post accident, and that there's no way that we can say that that's trivial or that that's a low number. That's a significant number.
+The World Health Organization estimated somewhere between 4,000 to 9,000 cancers could occur from Chernobyl over 50 years post accident, and that there's no way that we can say that that's trivial or that that's a low number. That's a significant number.
 
 But what they also found out was that, and I can't remember the exact number, but it was in the thousands of people who were evacuated from the area have died as a result of substance abuse or depression, anxiety, suicide, and things like that. You know, basically, they felt that the mental stress from the accident was just as great, if not greater, than the actual the cancers caused by the radiation.
 

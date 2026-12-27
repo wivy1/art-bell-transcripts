@@ -824,7 +824,7 @@ Eight seven.
 How much of a database have you built so far?
 
 [01:17:01] Joyce Riley:  
-Well, I hesitate to disclose a lot of this because I am concerned that certain people will want to get access to that database. But I will tell you that it's well over 500 individuals that have contacted me that are quite ill. Well over five hundred.
+Well, I hesitate to disclose a lot of this because I am concerned that certain people will want to get access to that database. But I will tell you that it's well over 500 individuals that have contacted me that are quite ill. Well over 500.
 
 [01:17:17] Art Bell:  
 Then you probably are able to see because of the fact that nobody will admit this, they really haven't begun to put together a database that an average medical doctor can get his hands on, have they?

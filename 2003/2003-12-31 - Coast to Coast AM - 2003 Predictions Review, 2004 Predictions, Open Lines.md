@@ -3592,7 +3592,7 @@ They are not always visions of events or things coming to pass. Typically, they'
 Let me try it a different way. Of those precognitive type experiences you've had, how many have come true?
 
 [02:40:45] Caller 61:  
-A handful, and they're never world shaking events. They're always small things. But a handful throughout the course of my life, I would have to say ten, maybe something like that.
+A handful, and they're never world shaking events. They're always small things. But a handful throughout the course of my life, I would have to say 10, maybe something like that.
 
 [02:40:55] Art Bell:  
 So do you put this high on the list of probability to occur?

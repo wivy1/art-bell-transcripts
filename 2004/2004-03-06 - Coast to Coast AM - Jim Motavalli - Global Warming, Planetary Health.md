@@ -859,7 +859,7 @@ Well, that's why I'm trying to connect it to the fish on people's plates.
 Yeah, that's good.
 
 [01:16:21] Jim Motavalli:  
-And we're facing, I think, globally, we've seen the population increase dramatically. Someone who was born 50 years ago has seen the population double in their lifetime. We now have 6 billion people on the planet. The prediction is that by 2100 we could have nine, ten billion.
+And we're facing, I think, globally, we've seen the population increase dramatically. Someone who was born 50 years ago has seen the population double in their lifetime. We now have 6 billion people on the planet. The prediction is that by 2100 we could have 9, 10 billion.
 
 [01:16:39] Art Bell:  
 Okay, there's another big argument, and you know, for the sake of being the devil here, I'll take the other side of it. People say there are vast unused areas. This whole talk of population increase being a danger is absolute bunk. This planet can support three or four times as many people as here right now, or twenty times, no problem. Don't even talk about it. Don't even worry about it.
@@ -880,19 +880,19 @@ Nor do many of us wish to be. So what do you think the world really can support 
 I think we've passed that carrying capacity now. That's why we're facing what they call the fifth extinction.
 
 [01:17:53] Art Bell:  
-Where was it? The five billion point? The four billion point? Where did we pass it?
+Where was it? The 5 billion point? The 4 billion point? Where did we pass it?
 
 [01:17:58] Jim Motavalli:  
-Oh, I would say probably around four billion.
+Oh, I would say probably around 4 billion.
 
 [01:18:00] Art Bell:  
 Around four.
 
 [01:18:01] Jim Motavalli:  
-I would put it around there. I mean, you can't give it an exact number. But I've heard scientists like Paul Ehrlich, who's a population scientist, he think he thinks one billion was probably where we should have stopped. One or two billion.
+I would put it around there. I mean, you can't give it an exact number. But I've heard scientists like Paul Ehrlich, who's a population scientist, he think he thinks 1 billion was probably where we should have stopped. 1 or 2 billion.
 
 [01:18:16] Art Bell:  
-So if you were the dictator of the world and you stepped forward and made your first edict about population, what is it? What edict would you issue? I mean, we have 6 billion people, and if we were in excess at one billion, then what do we do?
+So if you were the dictator of the world and you stepped forward and made your first edict about population, what is it? What edict would you issue? I mean, we have 6 billion people, and if we were in excess at 1 billion, then what do we do?
 
 [01:18:31] Jim Motavalli:  
 Well, I would have to say I don't know what the carrying capacity of the earth is. I would say we should study that. We should try to figure out what it is, and then try to live within our means. I think that's always a good idea. I think we have to look at the whole biosphere, the whole planet, and see what it's really capable of. And everything that we're doing right now, all the effects we're having, causing planetary extinctions and loss of plant life around the globe.

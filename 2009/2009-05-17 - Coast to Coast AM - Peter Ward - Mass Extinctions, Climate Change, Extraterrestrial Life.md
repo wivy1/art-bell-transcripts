@@ -287,7 +287,7 @@ Absolutely.
 Wow, that's fascinating. But if you get out, what about the big tomato here? What about the possibility of, as we understand it, intelligent life somewhere?
 
 [00:49:13] Peter Ward:  
-Well, that's the big hope, isn't it? Except that how much has SETI spent? 50 years of SETI work for nothing. I mean, at what point do you say you know maybe not? Well, it's at least maybe not in our corner of the galaxy where at least they can pick up radio waves. But they will admit even Seth Shostak, whom I know quite well, will admit that you know it isn't the one million estimate that Carl Sagan made. He suggested there may be 1 million civilizations in our galaxy, which means that any time you go out and look into the night sky, you would see at least one, and we would be hearing them. That's not true.
+Well, that's the big hope, isn't it? Except that how much has SETI spent? 50 years of SETI work for nothing. I mean, at what point do you say you know maybe not? Well, it's at least maybe not in our corner of the galaxy where at least they can pick up radio waves. But they will admit even Seth Shostak, whom I know quite well, will admit that you know it isn't the 1 million estimate that Carl Sagan made. He suggested there may be 1 million civilizations in our galaxy, which means that any time you go out and look into the night sky, you would see at least one, and we would be hearing them. That's not true.
 
 [00:49:51] Art Bell:  
 Well, 50 years is long, but it's not that long. In other words, anything transmitted at the speed of light would only be 50 years out by now, or 50 light years out by now, and that's not that far.

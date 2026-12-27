@@ -3333,7 +3333,7 @@ Okay.
 You got a tight. You got a tight squeeze, man.
 
 [02:17:14] Art Bell:  
-I got a good 40 clocks. There's no question about it. Maybe fifty. As a matter of fact, I'll tell you what I'll do. This time, I will count the clocks. How's that?
+I got a good 40 clocks. There's no question about it. Maybe 50. As a matter of fact, I'll tell you what I'll do. This time, I will count the clocks. How's that?
 
 [02:17:24] Caller 45:  
 No wonder Comet's bouncing off the walls. I'll talk to you later.

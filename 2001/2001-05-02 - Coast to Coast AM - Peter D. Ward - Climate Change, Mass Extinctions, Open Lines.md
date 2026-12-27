@@ -1061,7 +1061,7 @@ I've been loving it. I actually got to go on *Nightline* and debate them. And th
 Sagan?
 
 [01:42:51] Peter D. Ward:  
-Carl Sagan has- because another Carl of my life, Carl Sagan suggested he thought there were 1 million civilizations in our Milky Way right now. Well, that- SETI has disproven that. Maybe there's ten.
+Carl Sagan has- because another Carl of my life, Carl Sagan suggested he thought there were 1 million civilizations in our Milky Way right now. Well, that- SETI has disproven that. Maybe there's 10.
 
 [01:43:05] Art Bell:  
 So intelligent life is rare.

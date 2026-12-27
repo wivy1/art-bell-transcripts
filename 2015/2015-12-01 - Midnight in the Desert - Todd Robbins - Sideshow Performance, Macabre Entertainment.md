@@ -292,10 +292,10 @@ And they came to England and they were a huge hit there. And then the members of
 Right. Well, let's deal with one at a time if we can. And this is eating glass. Now there's just no way. Ah, I can remember once working in Las Vegas. This was years and years ago, and I would bring my coffee to work at the radio station with me in a you know in a thermos. And one day I poured my coffee as usual, and apparently I dropped something because it had all this flaky stuff that looked just exactly like glass, and I had been drinking it, and I thought, "Oh my God, I'm dead as a doornail." I've been drinking glass. It really wasn't glass. It was just that flaky stuff. Maybe some of it was glass. I'm not sure. People called me and said, "For God's sakes, eat bread quickly. Eat bread." So, here's the question, Todd. When you eat light bulbs, and I'm told you have eaten more light bulbs actually than anybody else in the world, is that right?
 
 [00:36:26] Todd Robbins:  
-Yeah, yeah, yeah. It's somewhere in the neighborhood of five thousand.
+Yeah, yeah, yeah. It's somewhere in the neighborhood of 5,000.
 
 [00:36:31] Art Bell:  
-Five thousand. So it's not a trick. It's not an illusion. You really eat them.
+5,000. So it's not a trick. It's not an illusion. You really eat them.
 
 [00:36:38] Todd Robbins:  
 Yeah, yeah. Like so many of the things, this is all based upon principles of physics and anatomy, and with anatomy, it's amazing how adaptive the human body can be. It's there's a way of chewing up the glass. The great thing about it is that you know, like we were talking earlier, a magician does a trick, and you go, "How did you do that? How'd you make that? How'd you know what card I selected?" And they'll say, "I can't tell you." But this stuff, the I find it's more interesting the more you know. It is again. I'm not trying to encourage anyone. I'm not. I mean, sort of explaining this, but I'm not instructing people on how to do this.

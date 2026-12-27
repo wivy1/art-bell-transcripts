@@ -515,7 +515,7 @@ Well, we handpicked a team. We put together a dream team, if you will, of spider
 In total, about how many people?
 
 [01:21:29] Peter von Puttkamer:  
-Well, all told, with our five team members and then our film crew and support team, we were about twenty.
+Well, all told, with our five team members and then our film crew and support team, we were about 20.
 
 [01:21:39] Art Bell:  
 Wow!

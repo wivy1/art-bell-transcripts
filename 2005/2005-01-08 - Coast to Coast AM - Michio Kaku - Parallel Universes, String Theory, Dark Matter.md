@@ -867,7 +867,7 @@ Well, intelligent life in our nearby sector of the galaxy. That's what the Terre
 That's still quite a few.
 
 [01:21:56] Michio Kaku:  
-Right? However, in the galaxy, the Milky Way galaxy has 100 billion stars, and we believe that about half of them, up to half, may have solar systems. The other half are probably double stars and therefore uninteresting. But perhaps half of the hundred billion stars in our own backyard have planetary systems, of which maybe 10% have Earth-like planets.
+Right? However, in the galaxy, the Milky Way galaxy has 100 billion stars, and we believe that about half of them, up to half, may have solar systems. The other half are probably double stars and therefore uninteresting. But perhaps half of the 100 billion stars in our own backyard have planetary systems, of which maybe 10% have Earth-like planets.
 
 [01:22:19] Art Bell:  
 Why are the double stars uninteresting?

@@ -1754,10 +1754,10 @@ You see, there is an advantage to being able to pick your own music. How you doi
 Once again, Doctor Jeffrey Long, who is, by the way, a radiation oncologist and has been compiling data on NDEs, near-death experiences, for how long, Doctor?
 
 [02:12:35] Jeffrey Long:  
-About six years, Art. Now we've got about seven hundred at this point.
+About six years, Art. Now we've got about 700 at this point.
 
 [02:12:39] Art Bell:  
-Of those seven hundred, how many have religious content as such to them, and how many are devoid of it?
+Of those 700, how many have religious content as such to them, and how many are devoid of it?
 
 [02:12:48] Jeffrey Long:  
 Well, it depends on what you call religious content.

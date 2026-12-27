@@ -1454,7 +1454,7 @@ I mean, I literally am handing somebody what they need. You know, if you want to
 It is listed in there?
 
 [01:36:24] Derrel Sims:  
-Those twenty, a number of those people are mentioned. Use the signatures on there are in his book on the people he exposed as station chiefs in the all over the world. They're handwritten on my documentation.
+Those 20, a number of those people are mentioned. Use the signatures on there are in his book on the people he exposed as station chiefs in the all over the world. They're handwritten on my documentation.
 
 [01:36:39] Art Bell:  
 Okay.

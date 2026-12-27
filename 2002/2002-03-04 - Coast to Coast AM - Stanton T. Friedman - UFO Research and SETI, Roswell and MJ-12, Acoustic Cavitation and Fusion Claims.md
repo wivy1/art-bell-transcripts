@@ -665,7 +665,7 @@ But I'm focused on our local neighborhood. By that I mean within 54 light years 
 Okay.
 
 [00:55:34] Stanton T. Friedman:  
-There are 1,000 stars, of which forty-six are similar to the sun and might be expected to have planets of life. Not too hot, not too cold, not too right, not too new.
+There are 1,000 stars, of which 46 are similar to the sun and might be expected to have planets of life. Not too hot, not too cold, not too right, not too new.
 
 [00:55:45] Art Bell:  
 Right.

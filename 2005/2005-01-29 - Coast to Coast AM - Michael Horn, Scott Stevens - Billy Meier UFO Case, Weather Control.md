@@ -1565,7 +1565,7 @@ True. I mean, but we're at war with somebody. We're definitely at war with someb
 So there's somebody attempting to manipulate one direction whilst we attempt to manipulate in another direction. Is that right?
 
 [01:48:38] Scott Stevens:  
-20 entities with twenty different agendas.
+20 entities with 20 different agendas.
 
 [01:48:41] Art Bell:  
 Mm-hmm. It was one of the military services. I can't recall which. Which not long ago, suggested by, what was it, 2050, or some year like that, they would own the weather. That was our military. So I wonder if we've taken, you know, partial possession of the weather already. You've got to see these pictures that Scott is talking about. Then all of a sudden the light begins to go on as you see these squares, these manipulated bits of large systems. We'll be right back.

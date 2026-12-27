@@ -1342,7 +1342,7 @@ That was a joke.
 That was a joke. You actually told a joke.
 
 [02:01:12] Douglas Mulhall:  
-For those of you who are interested in how to approach this whole thing. In Portland between November 7th and 10th, there's a Sustainable Nanotechnology Organization meeting that anyone on the West Coast might want to have a look at. They've got let me see now ten. It's a non-profit organization, mostly students. They've got ten topics ranging from food to energy to urban systems and education. So if anyone's interested in approaching sustainable nanotechnology, November 7 to 10, Portland. You can Google it.
+For those of you who are interested in how to approach this whole thing. In Portland between November 7th and 10th, there's a Sustainable Nanotechnology Organization meeting that anyone on the West Coast might want to have a look at. They've got let me see now 10. It's a non-profit organization, mostly students. They've got 10 topics ranging from food to energy to urban systems and education. So if anyone's interested in approaching sustainable nanotechnology, November 7 to 10, Portland. You can Google it.
 
 [02:01:50] Art Bell:  
 Okay. All right, Mike, you're on the air with Doug.

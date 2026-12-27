@@ -1811,7 +1811,7 @@ I completely agree. As I said at the very beginning, I don't think science would
 Right. East of the Rockies, you're on the air with James Gardner. Hello.
 
 [02:19:43] Caller 20:  
-Yes, sir. Hi. The person was describing the Ten Commandments, and in the recent political debates on these freedoms of religion and having different things in city buildings and that, I was taught that there are as many as seventeen commandments, and each religion picks their ten. And essentially, if you don't promote all seventeen, you're promoting just your religion.
+Yes, sir. Hi. The person was describing the Ten Commandments, and in the recent political debates on these freedoms of religion and having different things in city buildings and that, I was taught that there are as many as 17 commandments, and each religion picks their 10. And essentially, if you don't promote all 17, you're promoting just your religion.
 
 [02:20:09] Art Bell:  
 Well, I haven't seen them.

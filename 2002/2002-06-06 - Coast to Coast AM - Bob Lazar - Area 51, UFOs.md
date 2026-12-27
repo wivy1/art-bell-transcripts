@@ -212,10 +212,10 @@ Nothing. Okay, so you went out with the group, right?
 Yes.
 
 [00:26:18] Art Bell:  
-And it was estimated there were a thousand people there by another caller.
+And it was estimated there were 1,000 people there by another caller.
 
 [00:26:23] Caller 3:  
-I would say four to five hundred. I did not see a thousand.
+I would say four to five hundred. I did not see 1,000.
 
 [00:26:28] Art Bell:  
 All right. All right, four or five hundred.

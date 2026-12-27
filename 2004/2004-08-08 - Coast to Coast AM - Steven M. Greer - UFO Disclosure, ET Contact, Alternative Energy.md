@@ -830,16 +830,16 @@ Oh, well, 10 fingers on each hand.
 Yes, and I'm curious if anyone else has ever experienced that one.
 
 [00:36:44] Art Bell:  
-I've heard of. I believe I've heard of an extra finger. That's all I've ever heard of. You know, six fingers. Yeah, I've heard of that. That's a human anomaly that sometimes occurs. But ten? Ten. No way. No way. No way.
+I've heard of. I believe I've heard of an extra finger. That's all I've ever heard of. You know, six fingers. Yeah, I've heard of that. That's a human anomaly that sometimes occurs. But 10? 10. No way. No way. No way.
 
 [00:37:00] Caller 10 (Philip):  
 The story gets. The story gets a lot better here. As I.
 
 [00:37:03] Art Bell:  
-Better than ten fingers.
+Better than 10 fingers.
 
 [00:37:04] Caller 10 (Philip):  
-Yeah, better than ten fingers. As I grew up, I was in a bookstore, and I ran. I was in the new age section, and I ran across a book that was kind of interesting looking. And I looked through it, and it was about a person who has experienced contacts with aliens throughout this person's life, and had illustrations of each being.
+Yeah, better than 10 fingers. As I grew up, I was in a bookstore, and I ran. I was in the new age section, and I ran across a book that was kind of interesting looking. And I looked through it, and it was about a person who has experienced contacts with aliens throughout this person's life, and had illustrations of each being.
 
 [00:37:21] Art Bell:  
 Yeah.
@@ -851,16 +851,16 @@ Well, I'm going through the illustrations, and I guess you. I think you can gues
 No.
 
 [00:37:27] Caller 10 (Philip):  
-I turned to the page, and there's the ten finger man looking at me.
+I turned to the page, and there's the 10 finger man looking at me.
 
 [00:37:31] Art Bell:  
-All right, what more can you tell me about the ten? Now, nothing on earth has ten fingers.
+All right, what more can you tell me about the 10? Now, nothing on earth has 10 fingers.
 
 [00:37:36] Caller 10 (Philip):  
 Exactly. I know the only reason I remember this being.
 
 [00:37:39] Art Bell:  
-I mean, was this man in every other respect human, save the ten fingers on each hand, totaling twenty?
+I mean, was this man in every other respect human, save the 10 fingers on each hand, totaling 20?
 
 [00:37:47] Caller 10 (Philip):  
 No, is a very different looking type being. I would have to say maybe more reptilian like.
@@ -893,7 +893,7 @@ Not really. It's more like a brown color.
 That's kind of reptilian.
 
 [00:38:26] Caller 10 (Philip):  
-Maybe not a reptilian, huh? So, ten fingers. Here I'm looking at it at the picture, and I almost passed out. I almost fainted in the store because there's the being, and I had totally forgotten about it, and there it is, staring me face to face.
+Maybe not a reptilian, huh? So, 10 fingers. Here I'm looking at it at the picture, and I almost passed out. I almost fainted in the store because there's the being, and I had totally forgotten about it, and there it is, staring me face to face.
 
 [00:38:38] Art Bell:  
 Why?
@@ -902,7 +902,7 @@ Why?
 If anyone else has ever experienced that.
 
 [00:38:41] Art Bell:  
-Well, no, but imagine what it could do on a piano. Ten fingers. Whoo-hoo! Wildcard line, you're on the air. Hello.
+Well, no, but imagine what it could do on a piano. 10 fingers. Whoo-hoo! Wildcard line, you're on the air. Hello.
 
 [00:38:47] Caller 11 (Randy):  
 Yes, my name is Randy. I'm down here by Zapata, Texas.

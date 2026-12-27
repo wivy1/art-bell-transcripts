@@ -1142,7 +1142,7 @@ Well, okay, the most recent because the second most recent gets mixed in with al
 That's what I wanted. You know, to the average person, that sounds like a cave. It sounds like he's caving in.
 
 [01:22:32] Howard Bloom:  
-Well, but it's the opposite, because the tradition of Islam. First of all, the guy who started the militant tradition in Islam is Muhammad. In nine years, Muhammad was the commander of 65 military expeditions. He personally led twenty-seven of them. He, to use the words of the Ayatollah Khomeini, he killed and was killed. I mean, he was willing to be killed.
+Well, but it's the opposite, because the tradition of Islam. First of all, the guy who started the militant tradition in Islam is Muhammad. In nine years, Muhammad was the commander of 65 military expeditions. He personally led 27 of them. He, to use the words of the Ayatollah Khomeini, he killed and was killed. I mean, he was willing to be killed.
 
 [01:22:57] Art Bell:  
 But I mean, since when do you make a deal with the devil?
@@ -1430,7 +1430,7 @@ Yeah, and that means that when the United States told Franklin Roosevelt in 1936
 And then there was Cambodia.
 
 [01:37:02] Howard Bloom:  
-Peace groups have a consistent and look. I started marching in peace marches when I was a teenager in the 1950s, banning the bomb. I was marching against the war in Vietnam in Washington over and over again. I do not like war, and that's a vast understatement. But as long as there are people on this planet who do, those of us who don't, when we see violence about to happen, when we avert our eyes, we are accomplices in the deaths, and those deaths, in the case of World War One and World War Two, were deaths in the forty million range. And believe me, when nuclear weapons come into use, those deaths will be in the billions. And we, all of us who shut our eyes, will be accomplices, possibly in the destruction of all of humanity, and possibly even of all multicellular life. We will never kill off bacteria; they are so much better than us at research and development, creativity-that it's ridiculous.
+Peace groups have a consistent and look. I started marching in peace marches when I was a teenager in the 1950s, banning the bomb. I was marching against the war in Vietnam in Washington over and over again. I do not like war, and that's a vast understatement. But as long as there are people on this planet who do, those of us who don't, when we see violence about to happen, when we avert our eyes, we are accomplices in the deaths, and those deaths, in the case of World War One and World War Two, were deaths in the 40 million range. And believe me, when nuclear weapons come into use, those deaths will be in the billions. And we, all of us who shut our eyes, will be accomplices, possibly in the destruction of all of humanity, and possibly even of all multicellular life. We will never kill off bacteria; they are so much better than us at research and development, creativity-that it's ridiculous.
 
 [01:38:04] Art Bell:  
 All right. Since we've come to that, I have not yet asked you one question that relates to what tonight's show was supposed to be about.

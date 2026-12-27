@@ -788,7 +788,7 @@ And so what we did. Linda here was pretty much shattered from nose to toe in a t
 Oh my God!
 
 [00:49:09] Caller 7:  
-He's doing good today, but Linda has went through about what twelve now. Not count yet. She's went through about twelve botched surgeries. They've cut nerves. They've left her to a state where she would never walk again.
+He's doing good today, but Linda has went through about what 12 now. Not count yet. She's went through about 12 botched surgeries. They've cut nerves. They've left her to a state where she would never walk again.
 
 [00:49:29] Art Bell:  
 Oh my! Very bad. Yes.

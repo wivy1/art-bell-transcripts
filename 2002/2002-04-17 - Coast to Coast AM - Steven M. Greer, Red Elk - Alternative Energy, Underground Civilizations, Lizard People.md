@@ -1364,10 +1364,10 @@ Beats me, Mister Bell. All I know is these things happen, and they're going to g
 Well, I do believe that we're in the middle of a change, all right. And the weather appears to be leading the way. You know, again, I go to what's going to happen after all of this change occurs, and what kind of world we're going to have, and what kind of people are going to be the ones that are going to make it from here to there. I take it it's going to be a relatively small percentage compared to the six.
 
 [02:36:49] Red Elk:  
-If my math is correct, sir, ten million on this earth will be left.
+If my math is correct, sir, 10 million on this earth will be left.
 
 [02:36:52] Art Bell:  
-Yes, all right. Well, there are presently almost 6 billion people on the earth, if not by now more. So, if you're talking about a few million, maybe ten million people surviving, that's almost everybody dying. But of those who do make it, Red Elk, dire as this prediction is, what kind of people are most likely to make it?
+Yes, all right. Well, there are presently almost 6 billion people on the earth, if not by now more. So, if you're talking about a few million, maybe 10 million people surviving, that's almost everybody dying. But of those who do make it, Red Elk, dire as this prediction is, what kind of people are most likely to make it?
 
 [02:37:15] Red Elk:  
 Sir, every race, every creed, every color, and a mix mash from rich to the poorest. It is almost like throwing lots, and snake eyes comes up out of four hundred dice at one time.

@@ -575,7 +575,7 @@ It really did, and first for me on a personal level, it blew my mind that nobody
 When you say do the things we do, what do you mean?
 
 [00:57:59] Scott Flansburg:  
-Well, we're wired for numbers wrong. If you ask the average kid at a school to count their fingers, you know we have ten fingers, and they all go 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, and that's cool if you're counting your fingers. But in reality, the ten digits that make up all the numbers in the universe are really 0 through 9, and then and they fit on our hands like this. It sounds like this. It goes 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, and just like a computer or a calculator is wired to begin with zero, the human mind needs to recognize zero as the first digit, and I believe that is the power button to this muscle, this muscle in our brain that is a calculator, and we just didn't know how to turn it on.
+Well, we're wired for numbers wrong. If you ask the average kid at a school to count their fingers, you know we have 10 fingers, and they all go 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, and that's cool if you're counting your fingers. But in reality, the 10 digits that make up all the numbers in the universe are really 0 through 9, and then and they fit on our hands like this. It sounds like this. It goes 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, and just like a computer or a calculator is wired to begin with zero, the human mind needs to recognize zero as the first digit, and I believe that is the power button to this muscle, this muscle in our brain that is a calculator, and we just didn't know how to turn it on.
 
 [00:58:47] Art Bell:  
 So we've been off by one.
@@ -821,7 +821,7 @@ Oh, the nine circles around it.
 Yes.
 
 [01:11:30] Scott Flansburg:  
-Oh, I'm sorry. Well, because there's ten digits, 0 through 9, and you'll notice there's not nine circles. There's actually ten.
+Oh, I'm sorry. Well, because there's 10 digits, 0 through 9, and you'll notice there's not nine circles. There's actually 10.
 
 [01:11:37] Art Bell:  
 Right.

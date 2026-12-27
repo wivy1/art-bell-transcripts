@@ -1862,7 +1862,7 @@ Oh, I do have a computer, and I do get lots of email every day. But I stay off t
 Sure.
 
 [02:52:22] Stanton Friedman:  
-So I there were 100 hits, and I downloaded the first ten. And I got so mad because it was so full of baloney. I was going to respond to each and every one of these idiots, and then I decided, what a wasted time it would be. You know, if they were interested in the facts, they wouldn't have put out the garbage in the first place. I want to change the world, not one at a time. You know, do it wholesale. Go on the Art Bell show. So, partly because of that, and partly because it's been one heck of a busy time. The news group stuff that I do see. There's so much junk out there.
+So I there were 100 hits, and I downloaded the first 10. And I got so mad because it was so full of baloney. I was going to respond to each and every one of these idiots, and then I decided, what a wasted time it would be. You know, if they were interested in the facts, they wouldn't have put out the garbage in the first place. I want to change the world, not one at a time. You know, do it wholesale. Go on the Art Bell show. So, partly because of that, and partly because it's been one heck of a busy time. The news group stuff that I do see. There's so much junk out there.
 
 [02:52:56] Art Bell:  
 I know.

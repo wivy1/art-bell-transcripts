@@ -937,7 +937,7 @@ Oh, okay, sorry. So I say, you know, okay, I'm sorry, I'm sorry. And you know, t
 Right.
 
 [01:17:19] Caller 19 (Mike):  
-And as I look back, the man and his dog is gone. But in that field where I was standing, was about a hundred, over a hundred apparitions, gray-looking figures.
+And as I look back, the man and his dog is gone. But in that field where I was standing, was about 100, over 100 apparitions, gray-looking figures.
 
 [01:17:30] Art Bell:  
 What had been all those voices?

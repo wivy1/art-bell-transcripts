@@ -799,7 +799,7 @@ No, they don't.
 Oh, they crunched them.
 
 [00:49:54] Edward A. Dames:  
-That was a MIRV that had up to ten multiple independently targeted reentry vehicles. That means up to ten U.S. cities. Bye-bye.
+That was a MIRV that had up to 10 multiple independently targeted reentry vehicles. That means up to 10 U.S. cities. Bye-bye.
 
 [00:50:04] Art Bell:  
 Right.

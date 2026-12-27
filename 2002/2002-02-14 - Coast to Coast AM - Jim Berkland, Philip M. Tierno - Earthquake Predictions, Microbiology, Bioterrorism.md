@@ -131,7 +131,7 @@ Can you explain a seven or eight is a catastrophic earthquake? Yeah, an eight is
 Right.
 
 [00:11:40] Jim Berkland:  
-We normally get around the world sixteen major quakes per year. This year so far, we've only had one, and it came three days after the January full moon. But we haven't had one since. Now we normally get about one great earthquake, an eight, per year, and last year we had 19 quakes that exceeded 7.0, and fifteen were in my seismic window, and one was just a day out.
+We normally get around the world sixteen major quakes per year. This year so far, we've only had one, and it came three days after the January full moon. But we haven't had one since. Now we normally get about one great earthquake, an eight, per year, and last year we had 19 quakes that exceeded 7.0, and 15 were in my seismic window, and one was just a day out.
 
 [00:12:06] Art Bell:  
 Wow, that's some record. So, so, so, in other words, we're looking at your window, the biggest probably opportunity of the year from your point of view, and we're looking at Jack Coles'. May I understand more about what exactly is Jack Coles' monitoring? You said television interference of some kind.

@@ -906,7 +906,7 @@ Three hundred billion in our stars in our
 Galaxy.
 
 [00:57:54] Art Bell:  
-All right, Professor, hold on. Three hundred billion in our galaxy-that would be stars, which are suns. The majority of which would have planets around them. Think about the numbers. I'm Art Bell. We'll be right back.
+All right, Professor, hold on. 300 billion in our galaxy-that would be stars, which are suns. The majority of which would have planets around them. Think about the numbers. I'm Art Bell. We'll be right back.
 
 Once again, Doctor Alschuler, welcome back. 300 billion suns in our galaxy. Right.
 

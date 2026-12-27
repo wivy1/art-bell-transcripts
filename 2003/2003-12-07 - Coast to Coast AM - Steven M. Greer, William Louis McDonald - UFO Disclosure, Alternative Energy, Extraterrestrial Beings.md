@@ -521,7 +521,7 @@ And cross-reference to these surveys from other people's research, I came across
 That sounds about right.
 
 [01:08:52] William Louis McDonald:  
-Of those seventeen, eleven of them, I'm committed to eleven species, which includes multiple subspecies, castes, races, however you want to, you know, arrange them, and regarding those 11 species, I'm known for my drawings, which are on my website, and two of those types are actually presented tonight on Coast to Coast on their website. And thank you, Lex. And let's start with EBE-2 because EBE-2 is easy.
+Of those 17, 11 of them, I'm committed to 11 species, which includes multiple subspecies, castes, races, however you want to, you know, arrange them, and regarding those 11 species, I'm known for my drawings, which are on my website, and two of those types are actually presented tonight on Coast to Coast on their website. And thank you, Lex. And let's start with EBE-2 because EBE-2 is easy.
 
 [01:09:32] Art Bell:  
 Would he be the one on the top right?

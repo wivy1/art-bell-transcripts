@@ -1833,7 +1833,7 @@ Well, that's subjective question, but it's a fair question. Like.
 The sound in your mind is my favorite one.
 
 [01:27:03] Willie Nelson:  
-Well, you know there was a lot of records that I made back in those years that sort of got lost in the shuffle. The sound in your mind was one. Yesterday's wine was one. It came out many years ago. Now it's been reissued, but a lot of those records that a dozen or more that I felt like had well, you get a dozen albums, 10 songs an album. There's a hundred songs there that just got lost. So
+Well, you know there was a lot of records that I made back in those years that sort of got lost in the shuffle. The sound in your mind was one. Yesterday's wine was one. It came out many years ago. Now it's been reissued, but a lot of those records that a dozen or more that I felt like had well, you get a dozen albums, 10 songs an album. There's 100 songs there that just got lost. So
 
 [01:27:28] Caller 14:  
 Oh, they did, and those to me are the best ones.

@@ -1721,7 +1721,7 @@ Listening to KFOR.
 Yes, sir.
 
 [02:12:58] Caller 7 (James):  
-And glad to be on tonight. A couple of questions relating to her the ten dimensions of time and the one dimension. I mean, the ten dimensions of space and the one dimension of time and the universes that are unfolded within that.
+And glad to be on tonight. A couple of questions relating to her the 10 dimensions of time and the one dimension. I mean, the 10 dimensions of space and the one dimension of time and the universes that are unfolded within that.
 
 [02:13:17] Art Bell:  
 Yes.

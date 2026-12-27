@@ -497,7 +497,7 @@ Yes, just like the Taiwan legislature seems to do these days as well. Yes, and w
 I'm told that the golden pig year comes either only every 60 years or 600 years. Is that correct?
 
 [00:43:25] Ralph Sawyer:  
-Well, it's actually 60 years because the Chinese calendar uses a system, a running system of ten, what they call heavenly stems, and twelve earthly branches. And the twelve branches are associated with the 12 animals of the Chinese zodiac, which for this year would be the pig. So, if you start by running A in the first one and A in the bottom, you go A A and then B B, etc. So, it takes 60 to run the cycle because of the difference between the ten and the twelve. So, the characters for the golden pig can only come up every 60 years.
+Well, it's actually 60 years because the Chinese calendar uses a system, a running system of 10, what they call heavenly stems, and 12 earthly branches. And the 12 branches are associated with the 12 animals of the Chinese zodiac, which for this year would be the pig. So, if you start by running A in the first one and A in the bottom, you go A A and then B B, etc. So, it takes 60 to run the cycle because of the difference between the 10 and the 12. So, the characters for the golden pig can only come up every 60 years.
 
 [00:43:59] Art Bell:  
 Can you tell me why they're confused about their own calendar?

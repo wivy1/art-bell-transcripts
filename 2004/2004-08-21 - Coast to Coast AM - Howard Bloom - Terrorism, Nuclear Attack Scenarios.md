@@ -830,7 +830,7 @@ Okay, now you-if you were Osama, and you had a Pervez Musharraf to whom the Unit
 It was going to still happen. Yes.
 
 [01:34:02] Howard Bloom:  
-Exactly. Now your people used how many car bombs in Spain in order to change the Spanish elections? Ten. One failed to go off. It didn't matter.
+Exactly. Now your people used how many car bombs in Spain in order to change the Spanish elections? 10. One failed to go off. It didn't matter.
 
 [01:34:14] Art Bell:  
 It's a good point.

@@ -754,7 +754,7 @@ I want to get get some reporter, a couple reporters, go up there Sometime this y
 All right, but you are connecting them, and that's what causes this man to say what he said. He said again, Bigfoot is no more related to aliens than a gorilla is.
 
 [00:36:59] Stan Johnson:  
-Yeah, Bigfoot is an alien. He had his own planet up there at one time, his own planet, and they was like we were with Russia, trying to see who could build the biggest bomb, and they blew up their planet. So the other planets, 17 other planets, that's in our federation, we make eighteen. They went and picked them up, bought them off on their planet.
+Yeah, Bigfoot is an alien. He had his own planet up there at one time, his own planet, and they was like we were with Russia, trying to see who could build the biggest bomb, and they blew up their planet. So the other planets, 17 other planets, that's in our federation, we make 18. They went and picked them up, bought them off on their planet.
 
 [00:37:18] Art Bell:  
 Wait a minute, wait a minute, wait a minute. You said they blew up their planet.

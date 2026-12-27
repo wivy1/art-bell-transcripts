@@ -1417,10 +1417,10 @@ Yes, sir. One of the-
 You truly are a first-time caller, right? You never called before.
 
 [01:38:07] Caller 30:  
-No. One of our military personnel in Afghanistan is going to steal a body of one of the terrorists there after a terrorist attack and bury the body in a pigskin. It's going to become well known, and terrorism is going to drop off. And another soldier is going to do the same thing, and it's just going to stop the terrorists dead in their tracks because they won't get their seventy-seven virgins. And they're going to get the idea because at the turn of the century, the American soldiers.
+No. One of our military personnel in Afghanistan is going to steal a body of one of the terrorists there after a terrorist attack and bury the body in a pigskin. It's going to become well known, and terrorism is going to drop off. And another soldier is going to do the same thing, and it's just going to stop the terrorists dead in their tracks because they won't get their 77 virgins. And they're going to get the idea because at the turn of the century, the American soldiers.
 
 [01:38:47] Art Bell:  
-Sir, I think it was seventy-two, seventy-two virgins, maybe.
+Sir, I think it was 72, 72 virgins, maybe.
 
 [01:38:51] Caller 30:  
 Yeah, well, they did the same thing in the Philippines back at the turn of the last century, and it's going to happen, and it's going to happen before next summer.
@@ -1432,7 +1432,7 @@ All right, duly recorded as prediction number twenty-nine.
 All right.
 
 [01:39:09] Art Bell:  
-Thank you. It was seventy-two. Right, seventy-two virgins. Wild card line, you're on the air. Good morning.
+Thank you. It was 72. Right, 72 virgins. Wild card line, you're on the air. Good morning.
 
 [01:39:20] Caller 31 (Tommy):  
 Yes, this is Tommy.

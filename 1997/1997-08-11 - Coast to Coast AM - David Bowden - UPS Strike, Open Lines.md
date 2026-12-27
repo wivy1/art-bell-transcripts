@@ -479,7 +479,7 @@ Right.
 I don't know about that.
 
 [00:44:32] Caller 5 (Troy):  
-We had a district manager come down and talk to us last Thursday, and he told us that you know one of the things that that they've countered them they've asked for 10,000 jobs, and they've countered them with eleven thousand. He said we'll do better than that.
+We had a district manager come down and talk to us last Thursday, and he told us that you know one of the things that that they've countered them they've asked for 10,000 jobs, and they've countered them with 11,000. He said we'll do better than that.
 
 [00:44:46] Art Bell:  
 Well, you know, so far I've been unable to get a union representative to call or fax me. Does that surprise you?

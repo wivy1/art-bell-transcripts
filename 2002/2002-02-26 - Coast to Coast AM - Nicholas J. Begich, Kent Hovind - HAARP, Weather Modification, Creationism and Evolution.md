@@ -2093,10 +2093,10 @@ Well, there's 6,000 reptile species. There are 9,000 bird species. 4,000 mammals
 Okay. Making a major point.
 
 [02:07:54] Caller 12:  
-Four thousand.
+4,000.
 
 [02:07:55] Art Bell:  
-All right. Well, we'll get to that. 4,000 mammals. Let's just restrict it to the real nostrils here. All right. Right. Birds have nostrils, aren't you? So I'm okay, but sir, just for the sake of this argument, you're winning, I think. Four thousand nostrils in mammals. Now that's a big collection for Noah, and just how big could the ark have been? What are we missing, Doctor?
+All right. Well, we'll get to that. 4,000 mammals. Let's just restrict it to the real nostrils here. All right. Right. Birds have nostrils, aren't you? So I'm okay, but sir, just for the sake of this argument, you're winning, I think. 4,000 nostrils in mammals. Now that's a big collection for Noah, and just how big could the ark have been? What are we missing, Doctor?
 
 [02:08:17] Kent Hovind:  
 Well, he's counting species. Well, the Bible says nothing about species. The Bible says bring the basic kinds. A dog, a wolf, and a coyote are different species, but they're obviously the same kind of animal. And they're still interbreedable.

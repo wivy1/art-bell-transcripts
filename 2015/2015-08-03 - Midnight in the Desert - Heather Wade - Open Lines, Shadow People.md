@@ -196,7 +196,7 @@ The robot bounced around the Boston area and was briefly taken to sea. One day i
 Feel free to sniff our packets. Then, with a smile on your face, please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:32:40] Art Bell:  
-This song goes out to the Donald. They had the, you know, the first debate with how many was it? Fifteen, eighteen? You know, a whole bunch of potential candidates. Right? Not one of them even mentioned the name Trump. Not one. So Donald, this one's for you.
+This song goes out to the Donald. They had the, you know, the first debate with how many was it? 15, 18? You know, a whole bunch of potential candidates. Right? Not one of them even mentioned the name Trump. Not one. So Donald, this one's for you.
 
 [00:33:49] Art Bell:  
 Sorry, I couldn't resist. We're in open lines, and our guest tonight was a no-show or late. At any rate, not there. So sad, but I think we'll make it with open lines. You and I will we'll make it just fine. I'm going to bring on for a second my new producer for a very good reason. Hey, new producer. New producer, are you, are you, are you there?
@@ -1051,7 +1051,7 @@ Well, you know what? That's where it's kind of crazy. You can call me nuts, but 
 That's good.
 
 [01:15:59] Caller 11:  
-I don't know what it is, but it's crazy how they. I have a circle around me. They're driving. There's twenty in front. There's twenty behind. But I've got a circle of freedom around me.
+I don't know what it is, but it's crazy how they. I have a circle around me. They're driving. There's 20 in front. There's 20 behind. But I've got a circle of freedom around me.
 
 [01:16:09] Art Bell:  
 Okay, so you think that a circle of protection keeps trouble away?
