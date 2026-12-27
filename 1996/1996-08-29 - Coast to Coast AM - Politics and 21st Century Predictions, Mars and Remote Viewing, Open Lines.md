@@ -742,7 +742,7 @@ Huh. Well, I mean, still enough explosive, and you just close that little puppy 
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. All right, listen. Here's what's coming tonight. We're going to have open lines, as we're having tomorrow night. Dr. Hurtak will be here. A lot of people have been waiting for that interview. And Sunday coming up on Dreamland is Dr. Steven Greer, founder and director of the Center for the Study of Extraterrestrial Intelligence, or CSETI. That's going to be Sunday. CSETI coming up this Sunday on Dreamland. Dr. Hurtak tomorrow night. Tonight, it's all yours. West of the Rockies, you're on the air. Hi.
 
 [01:01:33] Caller 16:  
-Hi, this is the Economist, Monterrey. What I expect for the future if we cross the bridge?
+Hi, this is the Economist, Monterey. What I expect for the future if we cross the bridge?
 
 [01:01:39] Art Bell:  
 Yes.
