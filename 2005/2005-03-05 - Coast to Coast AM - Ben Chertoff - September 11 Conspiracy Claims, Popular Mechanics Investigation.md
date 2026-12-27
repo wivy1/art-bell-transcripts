@@ -144,13 +144,19 @@ I didn't know who Michael Chertoff was until the piece went to press, and I saw 
 So what did you do? Call mom and say, "Hey, mom, what's the deal?"
 
 [00:52:56] Ben Chertoff:  
-Well, actually, I called my father, and we chatted about it. And you know, there aren't many Chertoffs; it's a very uncommon name. So, in all likelihood, there probably is a relation. I don't know if that's the case. I don't.
+Well, actually, I called my father, and we chatted about it. And you know, there aren't many Chertoffs; it's a very uncommon name. So, in all likelihood, there probably is a relation. I don't know if that's the case. I don't know.
 
 [00:53:08] Art Bell:  
 Oh, you mean you're not even absolutely positive?
 
 [00:53:10] Ben Chertoff:  
-No, not at all. I mean, we traced our family tree back as far as we could, if there is a connection, it's probably in 19th century Belarus, where the family sort of split into two groups, and they didn't talk ever since. So -
+No, not at all.
+
+[00:53:12] Art Bell:  
+No.
+
+[00:53:12] Ben Chertoff:  
+I mean, we traced our family tree back as far as we could, if there is a connection, it's probably in 19th century Belarus, where the family sort of split into two groups, and they didn't talk ever since. So -
 
 [00:53:24] Art Bell:  
 I see.

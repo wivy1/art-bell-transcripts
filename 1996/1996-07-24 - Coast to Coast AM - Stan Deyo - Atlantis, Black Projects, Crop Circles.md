@@ -125,7 +125,7 @@ Well, hi. One thing I wanted to there are two little quick things here. One was 
 Right.
 
 [00:21:12] Caller 2:  
-Would you pay more money to fly in an airplane if the security if you would you if the security was tighter, would you pay more money? And I sat down. I thought to myself, I just flew out to Los Angeles not long ago, and on a seven fifty seven, there's close to 300 people on the plane, and each of them, I would say on average, I paid a lot more than that because I bought my ticket at the last.
+Would you pay more money to fly in an airplane if the security if you would you if the security was tighter, would you pay more money? And I sat down. I thought to myself, I just flew out to Los Angeles not long ago, and on a seven fifty seven, there's close to 300 people on the plane, and each of them, I would say on average, I paid a lot more than that because I bought my ticket at the last minute.
 
 [00:21:34] Art Bell:  
 Isn't that really almost a dumb question? I mean, what would the alternative be? No, no, actually, I'd rather have less security and pay less. I don't care if there's a bomb on my plane. I mean-

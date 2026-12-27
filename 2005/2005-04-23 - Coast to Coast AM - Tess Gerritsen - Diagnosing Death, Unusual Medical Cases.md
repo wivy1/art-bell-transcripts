@@ -1871,7 +1871,7 @@ Well, the mortality rate as the first group of people who died of the bird flu i
 Wow.
 
 [02:06:43] Tess Gerritsen:  
-This year it seems to be dropping a little bit. It's now down to about 40%, which means possibly the virus is changing. But just to compare countries, the U.S. What do we have? We are apparently going to be stockpiling enough to take care of 1% of our.
+This year it seems to be dropping a little bit. It's now down to about 40%, which means possibly the virus is changing. But just to compare countries, the U.S. What do we have? We are apparently going to be stockpiling enough to take care of 1% of our population.
 
 [02:06:57] Art Bell:  
 Doctor, is that what a virus does? In other words, if it, in its evolving way, decides it's too deadly, does it make the trade-off and becomes somewhat less lethal, but spread more easily so that it doesn't kill itself off? Is that what a smart virus does?
@@ -1880,10 +1880,10 @@ Doctor, is that what a virus does? In other words, if it, in its evolving way, d
 A virus doesn't care.
 
 [02:07:20] Art Bell:  
-Well, it wants to live. The
+Well, it wants to live, though. Well-
 
 [02:07:22] Tess Gerritsen:  
-Well, a virus wants to live, and as long as it can find new victims, it doesn't care if it killed the last one. So that you know, flus. This is the thing. The flu virus is a marvelous example of evolution. It's constantly changing because it constantly wants to jump from one victim to another.
+A virus wants to live, and as long as it can find new victims, it doesn't care if it killed the last one. So that you know, flus. This is the thing. The flu virus is a marvelous example of evolution. It's constantly changing because it constantly wants to jump from one victim to another.
 
 [02:07:39] Art Bell:  
 Right.
