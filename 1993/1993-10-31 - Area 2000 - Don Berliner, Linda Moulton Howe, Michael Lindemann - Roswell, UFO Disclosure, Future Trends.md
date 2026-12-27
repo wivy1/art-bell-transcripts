@@ -638,7 +638,7 @@ Hi, this is Mike in Las Vegas.
 Hi, Mike.
 
 [00:59:38] Caller 2 (Mike):  
-And I'd like to ask you, Art, when you'll be having your guest back on, who spoke about the Philadelphia experiment. And secondly, I'd like to ask Don if anyone has ever reported encountering female aliens. Thanks.
+And I'd like to ask you, Art, when you'll be having your guest back on, who spoke about the Philadelphia Experiment. And secondly, I'd like to ask Don if anyone has ever reported encountering female aliens. Thanks.
 
 [00:59:53] Art Bell:  
 Okay. Thank you. I'll answer the first question. Al Bielek will be back on. I don't yet know when. I had him on my syndicated program in the early morning some time ago, and we'll have him on again. Your turn, Don.

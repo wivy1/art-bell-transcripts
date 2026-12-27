@@ -1491,7 +1491,7 @@ And what did you see?
 Just lifted off the ground almost silently. It had a slight hissing sound to it, then drifted. It was quite amazing. I mean, I speak of it nonchalantly right now, but it's you know, there again, this was several years ago.
 
 [02:13:11] Art Bell:  
-Wow. You know, again, back for a second, magnetism. Large magnetic fields have indeed done strange things. Do you recall anything of the story, the Philadelphia experiment?
+Wow. You know, again, back for a second, magnetism. Large magnetic fields have indeed done strange things. Do you recall anything of the story, the Philadelphia Experiment?
 
 [02:13:24] Bob Lazar:  
 I've heard a lot about it.
@@ -1500,7 +1500,7 @@ I've heard a lot about it.
 And I want to run things. This is an unusual opportunity, Bob. So I want to run something by you. I had a friend, somebody I regarded as truly honest and extremely credible, and he told me about an experiment that he saw participated in Arizona, in which a very extremely large electromagnetic field was created, and he claims that he saw something disappear. I mean, flat, completely, poof, disappear when exposed to this field. Is such thing possible?
 
 [02:14:06] Bob Lazar:  
-Ah, well, that's kind of a loaded question. Is it possible for something to disappear when exposed to a large electromagnetic field? Yes. Do I think that that happened during the Philadelphia experiment? No. Do I think that mankind right now is capable of doing that? No. There isn't sufficient power generated in the entire output of the planet at this time to create a field of that distortion.
+Ah, well, that's kind of a loaded question. Is it possible for something to disappear when exposed to a large electromagnetic field? Yes. Do I think that that happened during the Philadelphia Experiment? No. Do I think that mankind right now is capable of doing that? No. There isn't sufficient power generated in the entire output of the planet at this time to create a field of that distortion.
 
 [02:14:32] Art Bell:  
 Wow. Ah, would the power plants inside these disks be capable of that kind of generation?

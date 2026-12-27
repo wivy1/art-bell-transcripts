@@ -3041,7 +3041,7 @@ Well, I'll tell you what. Al Bielek's on the phone. I'll tell you what. I'll tel
 Uh huh.
 
 [03:19:18] Art Bell:  
-A long, extensive, very careful, technical explanation of what occurred in the Philadelphia experiment, and we are going to run that show. I'm not going to tell you when, but it's going to be while I'm on vacation, and it will be a show that 99.9% of this audience, you included, has never heard. So I recommend you listen for it while I'm off flying off to Europe. Okay?
+A long, extensive, very careful, technical explanation of what occurred in the Philadelphia Experiment, and we are going to run that show. I'm not going to tell you when, but it's going to be while I'm on vacation, and it will be a show that 99.9% of this audience, you included, has never heard. So I recommend you listen for it while I'm off flying off to Europe. Okay?
 
 [03:19:43] Caller 37 (Katie):  
 And you're not going to tell us when that is?

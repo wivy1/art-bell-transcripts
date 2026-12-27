@@ -1390,7 +1390,7 @@ Well, I mean, we're talking about a unified field theory application.
 Yes.
 
 [02:00:56] Barry Taff:  
-Which is, you know, theoretically it's great, but I don't know if anyone's accomplished it. The I do know, in the Philadelphia experiment, they were trying for radar invisibility, and what they achieved was optical invisibility, among other things. So it's you know the physics behind this are probably you know locked away somewhere in a vault, a la Raiders of the Lost Ark.
+Which is, you know, theoretically it's great, but I don't know if anyone's accomplished it. The I do know, in the Philadelphia Experiment, they were trying for radar invisibility, and what they achieved was optical invisibility, among other things. So it's you know the physics behind this are probably you know locked away somewhere in a vault, a la Raiders of the Lost Ark.
 
 [02:01:16] Art Bell:  
 Do you think that? Did you ever look into it at all?
@@ -1801,7 +1801,7 @@ Oh yes, I mean unquestionably. We seek case houses. We seek cases out constantly
 East of the Rockies, you're on the air with Doctor Taff. Hi.
 
 [02:21:09] Caller 11:  
-How you doing? I got a comment about the Philadelphia experiment.
+How you doing? I got a comment about the Philadelphia Experiment.
 
 [02:21:14] Art Bell:  
 Sure. Where are you?
@@ -1813,7 +1813,7 @@ I'm in Medina, Ohio, north of Cleveland.
 Yes, sir.
 
 [02:21:20] Caller 11:  
-I was about six years ago. I was bartending, and I met a guy. He came into bars on a Sunday afternoon. There was nobody there, and he was telling me about the Philadelphia experiment. His he was in the service or worked for the government somehow, and he investigated it. I'm not exactly sure what he did, but he's telling me he saw pictures of the actual actual ship or whatever it was with the people fused to the in into the ship, he saw movies like a eight-millimeter film, I guess, of it of the actual people.
+I was about six years ago. I was bartending, and I met a guy. He came into bars on a Sunday afternoon. There was nobody there, and he was telling me about the Philadelphia Experiment. His he was in the service or worked for the government somehow, and he investigated it. I'm not exactly sure what he did, but he's telling me he saw pictures of the actual actual ship or whatever it was with the people fused to the in into the ship, he saw movies like a eight-millimeter film, I guess, of it of the actual people.
 
 [02:21:54] Art Bell:  
 Yes.
@@ -1828,7 +1828,7 @@ Yes.
 The ones that lived in in mental I guess they're in mental institution. He was saying for a while, and it was. I believed him. The way, just the conversation I had with him, it seemed like he was pretty credible person, and that's pretty much my comment about it.
 
 [02:22:15] Art Bell:  
-All right, sir. I appreciate your comment, but there's not a lot that can be said. I've always wondered. I think something really did go on with the Philadelphia experiment. That's clear, but if that many people were injured or killed, you would think that there would be certainly records of some kind. Although I guess our Pentagon can manipulate whatever they want, and people can be reported killed in various ways. I I just I don't know, and I'm sure you don't either, Doctor.
+All right, sir. I appreciate your comment, but there's not a lot that can be said. I've always wondered. I think something really did go on with the Philadelphia Experiment. That's clear, but if that many people were injured or killed, you would think that there would be certainly records of some kind. Although I guess our Pentagon can manipulate whatever they want, and people can be reported killed in various ways. I I just I don't know, and I'm sure you don't either, Doctor.
 
 [02:22:44] Barry Taff:  
 Well, it's like Roswell, the same thing. I mean, I'm sure there were records about what happened there, but they're mysteriously non-existent.

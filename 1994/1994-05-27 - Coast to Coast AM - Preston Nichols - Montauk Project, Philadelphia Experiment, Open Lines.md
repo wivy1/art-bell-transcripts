@@ -5,7 +5,7 @@
 **Topics:** Montauk Project, Philadelphia Experiment, Open Lines  
 
 [00:00:47] Art Bell:  
-From the high desert and the great American Southwest. I bid you good evening or good morning, whatever the case may be, and it varies across the time zones. So, hello there. How's that? Welcome to another edition of Coast to Coast AM/PM. My guest is indeed from Islip, East Islip, New York, Preston Nichols, and in effect, he's going to pick up where Al Bielek left off. And many of you, I know many of you, are very familiar with the story of the Philadelphia Experiment and Al Bielek. Don't know a lot about Preston Nichols and the Montauk Project, but as you know, Al Bielek referred to it as part of the Philadelphia experiment, so it's been a great curiosity for me and for many of you. And we are honored, therefore, to have Preston Nichols with us this evening. Let's go all the way to East Islip, New York, and Preston Nichols. Preston, are you there?
+From the high desert and the great American Southwest. I bid you good evening or good morning, whatever the case may be, and it varies across the time zones. So, hello there. How's that? Welcome to another edition of Coast to Coast AM/PM. My guest is indeed from Islip, East Islip, New York, Preston Nichols, and in effect, he's going to pick up where Al Bielek left off. And many of you, I know many of you, are very familiar with the story of the Philadelphia Experiment and Al Bielek. Don't know a lot about Preston Nichols and the Montauk Project, but as you know, Al Bielek referred to it as part of the Philadelphia Experiment, so it's been a great curiosity for me and for many of you. And we are honored, therefore, to have Preston Nichols with us this evening. Let's go all the way to East Islip, New York, and Preston Nichols. Preston, are you there?
 
 [00:01:48] Preston Nichols:  
 Yes, I'm here.
@@ -56,9 +56,9 @@ It is. Mhm.
 It begin, and what can you tell us about it?
 
 [00:03:04] Preston Nichols:  
-Well, as far as we know, it traces back to about 1947, when they decided to restart the Philadelphia experiment to find out what actually went wrong and why the people on the boat were not able to take the field.
+Well, as far as we know, it traces back to about 1947, when they decided to restart the Philadelphia Experiment to find out what actually went wrong and why the people on the boat were not able to take the field.
 
-As we've all heard before, the Philadelphia experiment is where they attempted to make a ship, a navy ship, radar invisible. They got total invisibility, and the thing disappeared. They got sucked into a hole in hyperspace between 1943 and 1983. Excuse me. I have a little bit of an allergy problem right now.
+As we've all heard before, the Philadelphia Experiment is where they attempted to make a ship, a navy ship, radar invisible. They got total invisibility, and the thing disappeared. They got sucked into a hole in hyperspace between 1943 and 1983. Excuse me. I have a little bit of an allergy problem right now.
 
 [00:03:43] Art Bell:  
 Yeah, it's bad all over the United States. Allergies are high everywhere.
@@ -89,7 +89,7 @@ So there will be some of it that you can talk about.
 Yeah, the Montauk Project I can talk of because that I never signed for. In fact, officially I never existed on that project.
 
 [00:05:37] Art Bell:  
-Oh. Well, all right. Let's back up a little bit. I'm sure that you've heard Al Bielek's description of the Philadelphia experiment.
+Oh. Well, all right. Let's back up a little bit. I'm sure that you've heard Al Bielek's description of the Philadelphia Experiment.
 
 [00:05:46] Preston Nichols:  
 Yes, I have many times.
@@ -104,7 +104,7 @@ If you read the popular Bill Moore book, Bill Moore compiled all sorts of inform
 
 Al is speaking essentially from personal experience, excuse me, and talking with a lot of other people that he's come across, just as I've come across people.
 
-The Philadelphia experiment did happen. It was definitely a high-energy physics project. There is other information coming to surface saying that Nikola Tesla had a input to it in the beginning.
+The Philadelphia Experiment did happen. It was definitely a high-energy physics project. There is other information coming to surface saying that Nikola Tesla had a input to it in the beginning.
 
 [00:06:56] Art Bell:  
 Correct.
@@ -349,7 +349,7 @@ If you can travel into the future, to me it means that we're already predestined
 All right, Preston Nichols is my guest. He was involved in the Montauk Project, and apparently there's more going on with it than I thought there was. All right, we're going to take our break here at the bottom of the hour. Come back, and we'll get some phone lines open shortly. If you have questions, time travel, mind control, the Montauk Project.
 
 [00:22:35] Art Bell:  
-Preston Nichols is my guest. He's a man who was involved in the Montauk Project, and we're finding out what the Montauk Project is all about. And it's more than just-it's apparently involved in related weapons systems development that was going on with the Philadelphia experiment, but mind control, apparently, and more.
+Preston Nichols is my guest. He's a man who was involved in the Montauk Project, and we're finding out what the Montauk Project is all about. And it's more than just-it's apparently involved in related weapons systems development that was going on with the Philadelphia Experiment, but mind control, apparently, and more.
 
 Preston, are you there?
 
@@ -636,7 +636,7 @@ How far have they come in the fidelity area?
 I don't know. Since '83, I have no knowledge.
 
 [00:34:04] Art Bell:  
-What part did Montauk play, or what part do you know that it played in the Philadelphia experiment? As I recall, Al Bielek said, "
+What part did Montauk play, or what part do you know that it played in the Philadelphia Experiment? As I recall, Al Bielek said, "
 
 [00:34:14] Preston Nichols:  
 Well, Montauk is the place where the two sailors came to."
@@ -740,13 +740,13 @@ Well, compared to the power that you, for example, with a modern single sideband
 You do about ten watt.
 
 [00:38:57] Art Bell:  
-Yeah, that's exactly right. So that seems like a good analogy to the beginning of the Philadelphia experiment versus the refinements that occurred at Montauk.
+Yeah, that's exactly right. So that seems like a good analogy to the beginning of the Philadelphia Experiment versus the refinements that occurred at Montauk.
 
 [00:39:08] Preston Nichols:  
 But still, at Montauk, they used tremendous amounts of power because they were trying to bend the space-time continuum, and it takes tremendous amounts of power. Any quantum physicists will tell you that it takes something like five and ten thousand ampere per meter magnetic fields.
 
 [00:39:26] Art Bell:  
-Yes, but the original Philadelphia experiment was, as you said, kind of a blunderbuss compared to what could be done today.
+Yes, but the original Philadelphia Experiment was, as you said, kind of a blunderbuss compared to what could be done today.
 
 [00:39:35] Preston Nichols:  
 Well, the Montauk Project was much more finesse. That's why Montauk Project controlled the vortex. They didn't control it from Philadelphia. They controlled it from Philadelphia was just another power source. That's all it was. Was an open-ended power source. They hadn't opened that.
@@ -806,7 +806,7 @@ All right, Preston, hang in there. You've got a bit of a rest here at the top of
 Okay,
 
 [00:42:20] Art Bell:  
-Preston Nichols is my guest. The Montauk Project, kind of a follow-up on the Philadelphia experiment, is the topic, and I promise we will get the telephone lines open into the next hour. I promise we will.
+Preston Nichols is my guest. The Montauk Project, kind of a follow-up on the Philadelphia Experiment, is the topic, and I promise we will get the telephone lines open into the next hour. I promise we will.
 
 [00:44:59] Art Bell:  
 Raging away on a Saturday morning. Good morning, everybody. Those of you just joining us at this hour. My guest is Preston Nichols, and he worked on the Montauk Project. Preston now is semi-retired and lives in East Islip, New York. And he's been telling us about the Montauk Project-incredible things. Travel through time, space, possibly-I guess both. Mind control, mind amplifiers, thought amplifiers. That's what we're talking about. Now back to Preston Nichols and the Montauk Project. Preston, are you there?
@@ -1423,7 +1423,7 @@ Based in real science, sir.
 Yeah, I have learned long ago not to stick up my nose at what appears to be fantastic, because I've been surprised too many times, and I'm sure of this, Preston, that we as human beings, our government, whoever the powers that be, would have great interest in mind control. And if they're not working on it, I think that would be more fantastic than believing that they are working on it. I mean, it's that simple.
 
 [01:10:11] Preston Nichols:  
-Well, I'd like to say at this point that if someone comes and asks me how much of the legend is true, I would tell them the Philadelphia experiment is true, the mind control aspiration, the mind control part of the project is probably 90 odd percent correct.
+Well, I'd like to say at this point that if someone comes and asks me how much of the legend is true, I would tell them the Philadelphia Experiment is true, the mind control aspiration, the mind control part of the project is probably 90 odd percent correct.
 
 I'm just not sure exactly how well the time tunnel worked. That would be my asset, you know, my assessment of how successful they were.
 

@@ -677,7 +677,7 @@ Yeah. Okay. Well, thanks, Lonner.
 [00:40:57] Art Bell:  
 All right. Well, thank you very much for the call, sir. Have a good morning. Well, okay.
 
-Prepare yourself. Assuming the telephones work between here and Atlanta, Georgia. Coming up next from Atlanta, Georgia, will be a man involved in the Philadelphia experiment, whose name is Al Bielek. He's fascinating. He documents what he says, for the most part. And I, I will just stay right where you are.
+Prepare yourself. Assuming the telephones work between here and Atlanta, Georgia. Coming up next from Atlanta, Georgia, will be a man involved in the Philadelphia Experiment, whose name is Al Bielek. He's fascinating. He documents what he says, for the most part. And I, I will just stay right where you are.
 
 [00:41:53] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -1533,7 +1533,7 @@ Ah, all right, hold that, hold it right there. We're at the top of the hour. You
 Okay.
 
 [01:56:02] Art Bell:  
-All right. What a story, huh? This is Al Bielek. You're listening to. He's with us from Atlanta, Georgia. Al Bielek was part of the Philadelphia experiment, and yes, we will open the telephone lines. So get ready for more from the high desert.
+All right. What a story, huh? This is Al Bielek. You're listening to. He's with us from Atlanta, Georgia. Al Bielek was part of the Philadelphia Experiment, and yes, we will open the telephone lines. So get ready for more from the high desert.
 
 [01:56:46] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
@@ -1840,7 +1840,7 @@ I'm curious. What's the difference between invisibility and time travel?
 All right, that actually is a pretty good question, Al. What do you have to say?
 
 [02:21:36] Al Bielek:  
-Okay, invisibility in terms of techniques that are used now, because I did not mention the fact that in 1947 that project was resurrected at the request of the Navy, and John von Neumann eventually did solve the problems in 1953. I was not around for it, and I don't know what techniques he used. Invisibility is a standard technique today called cloaking, available for the Navy fighter aircraft, the B-1 bomber, the B-2 bomber, Israeli aircraft, and others, and involves techniques which are probably highly evolved from the original Philadelphia experiment and perhaps different.
+Okay, invisibility in terms of techniques that are used now, because I did not mention the fact that in 1947 that project was resurrected at the request of the Navy, and John von Neumann eventually did solve the problems in 1953. I was not around for it, and I don't know what techniques he used. Invisibility is a standard technique today called cloaking, available for the Navy fighter aircraft, the B-1 bomber, the B-2 bomber, Israeli aircraft, and others, and involves techniques which are probably highly evolved from the original Philadelphia Experiment and perhaps different.
 
 The difference between invisibility is basically you are making an object invisible by cloaking it to any reflected energy. In other words, if you have no energy, light or radar or whatever reflected from an object, you can't see it. It's still there, but you can't see it.
 

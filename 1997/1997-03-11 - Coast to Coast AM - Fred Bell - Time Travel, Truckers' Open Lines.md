@@ -331,7 +331,7 @@ Yes.
 Okay. And so this is what happens, for example, at death when somebody, you know, in the moment that they die, an ounce of body changes, weight changes, because the consciousness has accelerated its energy and it's accelerating into the speed of light, and so therefore it takes an energy out of the body and it drops like an ounce. Okay. So that these energies are going into the astral plane.
 
 [00:19:57] Art Bell:  
-All right, doctor. We'll pick up with the astral plane when we get back. My guest is Doctor Fred Bell, and we're off somewhere into the astral plane. We will be talking about time travel and the Philadelphia experiment coming up. You're listening to the CBC Radio Network.
+All right, doctor. We'll pick up with the astral plane when we get back. My guest is Doctor Fred Bell, and we're off somewhere into the astral plane. We will be talking about time travel and the Philadelphia Experiment coming up. You're listening to the CBC Radio Network.
 
 [00:20:51] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -696,7 +696,7 @@ I remember
 This was during that time. Those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was very disoriented. I mean, it was very disorienting for me. My intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left-hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it really caused me to space out and behave in a strange way for a while.
 
 [00:38:20] Art Bell:  
-Well, now as you know, in the Philadelphia experiment,
+Well, now as you know, in the Philadelphia Experiment,
 
 [00:38:23] Fred Bell:  
 Right,
@@ -705,13 +705,13 @@ Right,
 It is legend or it is said that people were affected very much in the same way, or even more so, or even at the extreme, ended up in the middle of metal in a ship. Oh, it was horrible.
 
 [00:38:39] Fred Bell:  
-Right, right. Well, the for example, if in this type of pie machine, I plan to build another one one of these days, the next one will actually fly because you would have to lift if you were going to go back into the path. For example, you might end up inside of a mountain if you don't get get some altitude above the surface of the earth. And the Philadelphia experiment, they weren't really knowing what they were doing. It started out as radar invisibility.
+Right, right. Well, the for example, if in this type of pie machine, I plan to build another one one of these days, the next one will actually fly because you would have to lift if you were going to go back into the path. For example, you might end up inside of a mountain if you don't get get some altitude above the surface of the earth. And the Philadelphia Experiment, they weren't really knowing what they were doing. It started out as radar invisibility.
 
 [00:39:03] Art Bell:  
 Well, it sounds a lot like your experiment, even though fairly sophisticated, was still kind of a blunderbuss approach compared to, perhaps, what it ought to be.
 
 [00:39:14] Fred Bell:  
-Oh, hey, I agree 100%. And this is back in the '80s when I did this. I've learned a whole lot more since then. I've conditioned myself through holistic practices, keeping my system clear. To the DNA is definitely affected. I've done a tremendous work with human DNA on this stuff, and it's definitely affected. And you know, it really affects. Are you familiar with how the Philadelphia experiment originally started?
+Oh, hey, I agree 100%. And this is back in the '80s when I did this. I've learned a whole lot more since then. I've conditioned myself through holistic practices, keeping my system clear. To the DNA is definitely affected. I've done a tremendous work with human DNA on this stuff, and it's definitely affected. And you know, it really affects. Are you familiar with how the Philadelphia Experiment originally started?
 
 [00:39:43] Art Bell:  
 Well, that's the next thing we're going to talk about. I presume. I was going to reflect onto this.
@@ -723,13 +723,13 @@ Okay, I presume that it was an effort of the military. I mean, obviously we're a
 Right, right. And what happened was, you see, that down at the Bermuda Triangle, the Bermuda Triangle is a negative energy vortex that was set up by a previous race, probably Atlantis, that created some pretty negative things, what we call negative scalar waves, that were very, very hostile to the planet's environment. And so, if the last, the capital of Poseidon of Atlantis was destroyed, about where the Bermuda Triangle is about 12,000 years ago, leaving this vortex. And what happened was, see, they were mine sweepers are pretty much a wooden ship because if they weren't, they'd set off the mine. But a mine sweeper, even with it's got metal on it, and when it sails around the South Pacific in different places where they go, it gets magnetized by the Earth's magnetic field, just like you would if you were to take a nail and put a magnet to it and rub it up and down. Pretty soon, the nail's magnetized.
 
 [00:40:56] Art Bell:  
-Absolutely, Doctor. Hold it right there. We'll be back to you, and when we do come back, we will talk about the Philadelphia experiment and what you know about it. Gee, I wish I'd seen that machine in Long Beach before he had to tear it down. You're listening to the American CBC Radio Network. I'm Art Bell.
+Absolutely, Doctor. Hold it right there. We'll be back to you, and when we do come back, we will talk about the Philadelphia Experiment and what you know about it. Gee, I wish I'd seen that machine in Long Beach before he had to tear it down. You're listening to the American CBC Radio Network. I'm Art Bell.
 
 [00:41:48] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:42:13] Art Bell:  
-All right. Once again, here I am. My guest is Doctor Fred Bell. He built a time machine down in Laguna Beach, and we've been talking to him about that. He's going to tell us a little bit about the Philadelphia experiment, and I believe he knows something about that. And then we are going to take some calls from you. Well, all right. Back now to Doctor Fred Bell, Doctor,
+All right. Once again, here I am. My guest is Doctor Fred Bell. He built a time machine down in Laguna Beach, and we've been talking to him about that. He's going to tell us a little bit about the Philadelphia Experiment, and I believe he knows something about that. And then we are going to take some calls from you. Well, all right. Back now to Doctor Fred Bell, Doctor,
 
 [00:42:46] Fred Bell:  
 Hello.
@@ -870,7 +870,7 @@ Yeah, he still exists today, believe it or not.
 Huh.
 
 [00:48:43] Fred Bell:  
-And so we were destroying these coils in these sealed rooms, basically vaporizing them into another dimension. That's what we were that's what we started doing in there. The only thing I could figure out I didn't have the whole scope of the experiment in my eyes, but while I was involved with it, because I was working with that and another thing called the pinch effect, which was very similar. The pinch effect evolved from that, and that later on became cold fusion, what we call it in science today, is cold fusion. So out of our research, a whole bunch of things, different kinds of experiments began to take place. And then I, in my career, in my lifespan, I went and explored some of these other things. So I got off into all these side technologies, which were equally as fascinating and all involving time. So I mean, I just was doing a lot of stuff. The pinch effect. We one of the experiments we did with that, for example, was send shock waves down a tube to duplicate the shock wave from an atomic explosion and how it destroyed, you know, buildings and matter and things like that. That was one thing. Another, of course, was cold fusion, where you sustain the temperature of the sun, surface of the sun, inside of a tube held in place by a very powerful magnetic field, like we just described in the Philadelphia experiment. And that see, because when you start working with these fields, you start compressing, you know, energy down, you know, into it creates a in space. You know, for example, if a sun starts to die, it supernovas it explodes or it collapses.
+And so we were destroying these coils in these sealed rooms, basically vaporizing them into another dimension. That's what we were that's what we started doing in there. The only thing I could figure out I didn't have the whole scope of the experiment in my eyes, but while I was involved with it, because I was working with that and another thing called the pinch effect, which was very similar. The pinch effect evolved from that, and that later on became cold fusion, what we call it in science today, is cold fusion. So out of our research, a whole bunch of things, different kinds of experiments began to take place. And then I, in my career, in my lifespan, I went and explored some of these other things. So I got off into all these side technologies, which were equally as fascinating and all involving time. So I mean, I just was doing a lot of stuff. The pinch effect. We one of the experiments we did with that, for example, was send shock waves down a tube to duplicate the shock wave from an atomic explosion and how it destroyed, you know, buildings and matter and things like that. That was one thing. Another, of course, was cold fusion, where you sustain the temperature of the sun, surface of the sun, inside of a tube held in place by a very powerful magnetic field, like we just described in the Philadelphia Experiment. And that see, because when you start working with these fields, you start compressing, you know, energy down, you know, into it creates a in space. You know, for example, if a sun starts to die, it supernovas it explodes or it collapses.
 
 [00:50:16] Art Bell:  
 Right.
@@ -2001,7 +2001,7 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. E
 Ha ha ha. Good morning. Well, what did you think of Dr. Fred Bell? I'm getting all manner of reactions. Messing around with music, it definitely, definitely puts you in an altered state. Doesn't? That's one of the places this man was coming from.
 
 [01:43:11] Art Bell:  
-We may do more. Daryl in Rancho Mirage nails it. I think. He says you can almost refer into Dr. Bell. You could almost hear his frontal lobe processing at the level of a partially controlled fusion reaction. I'll bet his IQ is off scale. This is the kind of genius that makes the breakthroughs. And then he gives me good marks on the interview. Thank you. You know that that is that is correct. I think that's right. There are a lot of people you listen to, and they're right off on the edge. And sometimes it's a little difficult to tell. But Daryl is right. You could hear the man's brain racing along, and sometimes so quickly that it was difficult to keep up with. And so I kept trying to slow him down a little bit so that you could grasp what he was saying. But I recognized an awful lot of what he was saying as in concert with the kind of technology that was described in the Philadelphia experiment, the kind of technology that was described by Bob Lazar, who is said to have engineered or back engineered alien craft at an area near me called Dreamland. So, a very, very interesting interview. East of the Rockies, you're on the air. Hi.
+We may do more. Daryl in Rancho Mirage nails it. I think. He says you can almost refer into Dr. Bell. You could almost hear his frontal lobe processing at the level of a partially controlled fusion reaction. I'll bet his IQ is off scale. This is the kind of genius that makes the breakthroughs. And then he gives me good marks on the interview. Thank you. You know that that is that is correct. I think that's right. There are a lot of people you listen to, and they're right off on the edge. And sometimes it's a little difficult to tell. But Daryl is right. You could hear the man's brain racing along, and sometimes so quickly that it was difficult to keep up with. And so I kept trying to slow him down a little bit so that you could grasp what he was saying. But I recognized an awful lot of what he was saying as in concert with the kind of technology that was described in the Philadelphia Experiment, the kind of technology that was described by Bob Lazar, who is said to have engineered or back engineered alien craft at an area near me called Dreamland. So, a very, very interesting interview. East of the Rockies, you're on the air. Hi.
 
 [01:44:46] Caller 10:  
 Hey, good morning, Art.
@@ -2180,7 +2180,7 @@ I agree. I mean, they all seem to be moving in the same kind of direction. Defin
 I really would love to hear more stuff on Steven Gibbs. I've I know you, me, and other callers in the past have been asking a little bit about him.
 
 [01:58:51] Art Bell:  
-Well, I also would like to solicit. Thank you. Right now, anybody else who's got a good guest for me on the subject of time travel, I'm definitely stuck on this. I know it's a soft spot right here in the middle of my head. Time travel. I am absolutely fascinated by it, and I really do think it winds into Tesla technology, winds into the technology used during the so-called Philadelphia experiment, and the propulsion technology that so many people talk about. And I know this is going to fly over a lot of heads out there, but I'm telling you, somewhere there is somebody working on a time machine with today's technology, and I am bound and determined to find them. So if you know of a person like that, fax me at area code 702-727-8499, or send me email at art bell at aol dot com, Art Bell at aol dot com. Try and provide a phone number. West of the Rockies, you're on the air.
+Well, I also would like to solicit. Thank you. Right now, anybody else who's got a good guest for me on the subject of time travel, I'm definitely stuck on this. I know it's a soft spot right here in the middle of my head. Time travel. I am absolutely fascinated by it, and I really do think it winds into Tesla technology, winds into the technology used during the so-called Philadelphia Experiment, and the propulsion technology that so many people talk about. And I know this is going to fly over a lot of heads out there, but I'm telling you, somewhere there is somebody working on a time machine with today's technology, and I am bound and determined to find them. So if you know of a person like that, fax me at area code 702-727-8499, or send me email at art bell at aol dot com, Art Bell at aol dot com. Try and provide a phone number. West of the Rockies, you're on the air.
 
 [02:00:10] Caller 13 (David):  
 Art?
@@ -3761,7 +3761,7 @@ Hello, Dan.
 It's been a great night, Fred Bell. I thought it was pretty interesting, and gee, I hope you can get him back on. And you know, some of the things he was saying correlates real close to the alien reproduction vehicle.
 
 [02:57:16] Art Bell:  
-I know it. I know it. I heard. I heard all kinds of things that rang bells there, and with regard to the technology used during the so-called Philadelphia experiment, and all the rest of it, it all went click, click, click, click. And so he was an interesting guy.
+I know it. I know it. I heard. I heard all kinds of things that rang bells there, and with regard to the technology used during the so-called Philadelphia Experiment, and all the rest of it, it all went click, click, click, click. And so he was an interesting guy.
 
 [02:57:35] Caller 47 (Dan):  
 Yes, indeed. And you know, somebody who has a lot more stuff yet to tell you, if you could get him back on, would be Mark McCandlish.

@@ -1169,7 +1169,7 @@ Bingo. Okay, I had a feeling it was going to be that.
 Well, actually, believe it or not, that's probably not the most important element. It's actually it's important. We found out from a stability standpoint, it's important. But then we use an injector system that establishes what I'll just say is a necessary core environment, and that's the key element there is the injection of a gas reagent. The third step is that we use a high-energy laser array to introduce and then to induce and then modulate the field. And this is, I guess, I'll say for some of the scientists out there, this is similar, not identical, but similar to what's done in high-energy plasma physics.
 
 [00:51:13] Art Bell:  
-Well, let me tell you what's blowing me away about this. All right. Certainly. I don't know whether you are familiar with the story of the Philadelphia experiment.
+Well, let me tell you what's blowing me away about this. All right. Certainly. I don't know whether you are familiar with the story of the Philadelphia Experiment.
 
 [00:51:21] David Anderson:  
 Of course, I am. Absolutely. I share the same passion with you.
@@ -1448,7 +1448,7 @@ You know, what's interesting, Art, is that you know, obviously, my background in
 Is it just coincidence, Doctor, that you're on Long-
 
 [01:15:45] David Anderson:  
-I can anticipate where you're going with regards to the story of the Philadelphia experiment and the Phoenix project being moved to Montauk.
+I can anticipate where you're going with regards to the story of the Philadelphia Experiment and the Phoenix Project being moved to Montauk.
 
 [01:15:54] Art Bell:  
 That's right.
@@ -2219,7 +2219,7 @@ Well, hi there.
 And I got everything broken down real simple. Can be either expressed in space, atoms, or opinions. As for you, Art, and I got a question for the doctor, yes. In the EMR radiation spectrum, you got ionizing radiation, which is X-rays, UVs, visual, and non-ionizing radiation, which is radio, microwave, VDTs, and even in the non-ionizing frequency, you know, ELF is a hundred hertz frequency down to ten, you know, which will attack and rupture the organic molecules in the human cells. I'm just curious of what frequency are you testing at?
 
 [02:14:01] Art Bell:  
-All right, that's a really good question. Hold the answer, doctor. In fact, you stay on the line, caller. We've got a break here, but that's a really, really good question. In what frequency range? Now that may be proprietary. I don't know. We'll find out. But it's a really good question. I know in the case of the Philadelphia experiment, I know what the range was there. So we'll find out here in a moment. I'm Art Bell.
+All right, that's a really good question. Hold the answer, doctor. In fact, you stay on the line, caller. We've got a break here, but that's a really, really good question. In what frequency range? Now that may be proprietary. I don't know. We'll find out. But it's a really good question. I know in the case of the Philadelphia Experiment, I know what the range was there. So we'll find out here in a moment. I'm Art Bell.
 
 [02:15:51] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks,
@@ -2231,7 +2231,7 @@ And Dr. David Anderson is my guest. He has created something that I had no idea 
 Yeah. I was just curious of what frequency range he was testing in.
 
 [02:17:21] David Anderson:  
-Well, it's a two-part answer, Scott. If, as I mentioned, that there are two things that happen with frequency in our experiments. The first one is we do induce a rotational magnetic field, and there's two components to that. The frequency that we use, one of them is just over the 10-meter band, just over the TV band. The other one falls right at about 405 megahertz, which is probably going to fall very close to probably I don't know where was the Philadelphia experiment at.
+Well, it's a two-part answer, Scott. If, as I mentioned, that there are two things that happen with frequency in our experiments. The first one is we do induce a rotational magnetic field, and there's two components to that. The frequency that we use, one of them is just over the 10-meter band, just over the TV band. The other one falls right at about 405 megahertz, which is probably going to fall very close to probably I don't know where was the Philadelphia Experiment at.
 
 [02:17:50] Art Bell:  
 Don't tell me it was four or five. Actually, it was a hundred and something, 130 or 40 megahertz, I believe, and then later 400 megahertz.

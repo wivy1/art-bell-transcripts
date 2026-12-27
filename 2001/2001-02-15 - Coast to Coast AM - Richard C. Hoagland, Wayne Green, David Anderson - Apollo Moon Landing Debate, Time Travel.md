@@ -1031,7 +1031,7 @@ Oh my!
 Then we have an injector system that establishes a special environment, and then we use a high-energy laser array to induce the time warp field. So there is an electromagnetic component, but it's not. When we talk about time control technology, we quickly move to the Montauk Project.
 
 [00:57:15] Art Bell:  
-Oh, yeah. You betcha. I was going to just stop you right there, and I was going to say, do you realize what you just described is so close to what I've interviewed people supposedly involved in the Philadelphia experiment? They gave technical details, and they had large electromagnetic fields along with rotating RF fields.
+Oh, yeah. You betcha. I was going to just stop you right there, and I was going to say, do you realize what you just described is so close to what I've interviewed people supposedly involved in the Philadelphia Experiment? They gave technical details, and they had large electromagnetic fields along with rotating RF fields.
 
 [00:57:37] David Anderson:  
 Yes.
@@ -1040,10 +1040,10 @@ Yes.
 And that starting to sound an awful like what you just said.
 
 [00:57:41] David Anderson:  
-Actually not completely. We do have a rotational electromagnetic field, but it is a minor part of what we do. A critical part of what we do is an injector system where we establish a we use it we induce a gas reagent into the core of our generator, and then we use a high-energy laser array. That reagent in the laser ray is really what initiates and controls the field. However, it cannot be initiated without the electromagnetic field. Once we open up a time warp field, that electromagnetic field, the rotating electromagnetic field we have, really tapers off. We use it for control, but it's not as important after the field is opened as within the Philadelphia experiment, the stories of the Montauk Project. That was a key critical element,
+Actually not completely. We do have a rotational electromagnetic field, but it is a minor part of what we do. A critical part of what we do is an injector system where we establish a we use it we induce a gas reagent into the core of our generator, and then we use a high-energy laser array. That reagent in the laser ray is really what initiates and controls the field. However, it cannot be initiated without the electromagnetic field. Once we open up a time warp field, that electromagnetic field, the rotating electromagnetic field we have, really tapers off. We use it for control, but it's not as important after the field is opened as within the Philadelphia Experiment, the stories of the Montauk Project. That was a key critical element,
 
 [00:58:29] Art Bell:  
-But you don't necessarily rule out the possibility that in what was described in the Philadelphia experiment, or even in just very large electromagnetic fields, that anomalous things might be observed.
+But you don't necessarily rule out the possibility that in what was described in the Philadelphia Experiment, or even in just very large electromagnetic fields, that anomalous things might be observed.
 
 [00:58:44] David Anderson:  
 I certainly there's scientific plausibility for that. You know, what's interesting, Art, is that my background is 20 years as a military scientist doing what I do. You know, 20 years of background in mathematics and physics. But I learned recently, probably about four or five years ago, if I'm going to, you know, if we're going to be able to move forward with our research, we have to look at the information on time and time travel from many perspectives. And I've become familiar with many people all around the world, right here locally on Long Island. People like Peter Moon and Preston Nichols. You hear stories of the Montauk Project. Some of them are very extreme. Some of them have scientific plausibility. But what I've learned is, is that, is that there is foundation in scientific plausibility in many of the stories about time and time travel, even outside of the mathematics and physics textbooks. And I talk with people from the Federation of Damanhur in Italy, a cult that is based. Their whole life is based on the study and worship of time.

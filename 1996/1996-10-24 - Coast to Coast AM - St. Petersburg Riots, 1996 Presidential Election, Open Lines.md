@@ -2532,7 +2532,7 @@ Hi. I'd like to ask you a couple questions. First of all, I want to say that I r
 Thank you. Everybody's got questions. All right, go ahead.
 
 [02:05:01] Caller 36:  
-I believe it was back in June. There was a man talking about the Philadelphia experiment, and he was planning to prove it to a group of individuals. And I'm not sure exactly who it was or what all that entailed.
+I believe it was back in June. There was a man talking about the Philadelphia Experiment, and he was planning to prove it to a group of individuals. And I'm not sure exactly who it was or what all that entailed.
 
 [02:05:20] Art Bell:  
 Well, when I was on vacation in Russia, they replayed a program by Al Bielek. Could that have been it? Turn your radio off, sir. Sir, good. Could that have been it?
