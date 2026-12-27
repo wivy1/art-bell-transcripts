@@ -328,7 +328,7 @@ All right, now see you went. Oh well, so now we've got to hold your comment till
 [00:24:04] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft.
 
-[00:24:16] Unknown Speaker 1:  
+[00:24:16] Unknown Speaker 1 (recording):  
 Oh my God!
 
 [00:24:18] Leo Ashcraft:  
@@ -340,7 +340,7 @@ I was sleeping and got woken up by a massive explosion. I could just feel my who
 [00:24:55] Leo Ashcraft:  
 Witness to the explosion, Canadian teacher Monica Andrews. A shipment of dangerous goods in a warehouse went up in flames shortly before midnight, causing explosions so strong that they shook homes on the other side of the city and sent flaming debris flying over nearby high-rise buildings. Hundreds of injured people crowded into hospitals, arriving on foot and by car after emergency services were overwhelmed. Over 280 people were admitted to the hospital, and 32 were seriously injured. Poor safety conditions and widespread corruption contribute to hundreds of deaths in China's poorly regulated private mines each year, and in other industrial accidents. An explosion at a fireworks warehouse in July killed 15 people, and last year dozens died in a blast at a car parts factory in Shanghai. This is Dark Matter News.
 
-[00:25:43] Unknown Speaker 2:  
+[00:25:43] Unknown Speaker 2 (recording):  
 Thanks.
 
 [00:25:45] Leo Ashcraft:  
@@ -1560,7 +1560,7 @@ And there it was. Oh, I said that's the coolest thing I ever saw.
 [01:09:52] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. Los Angeles has been blackballed. The city has completed a program covering open air reservoirs with floating shade balls to protect water quality. City officials this week dumped the last 20,000 of 96 million black balls into the Los Angeles Reservoir in Simi Valley, 25 miles northwest of downtown. The four-inch diameter plastic balls block sunlight from penetrating the 175-acre surface of the reservoir. That prevents chemical reactions that can cause algae blooms and other problems, allowing the Department of Water and Power to meet U.S. Environmental Protection Agency water quality requirements. They have the added perk of aiding with the ravages of drought and are expected to keep about 300 million gallons annually from evaporating. The city began using shade balls in 2008, and they now also cover the Upper Stone, Elysian, and Ivanhoe Reservoirs.
 
-[01:10:49] Unknown Speaker 2:  
+[01:10:49] Unknown Speaker 2 (recording):  
 Thanks.
 
 [01:10:53] Leo Ashcraft:  
