@@ -798,7 +798,7 @@ Oh, that was going to be my question. It was covered with hair.
 Right, had a kind of a brownish red hair.
 
 [00:57:30] Art Bell:  
-Brownish red. And you estimated the weight? I think the male about three hundred and fifty pounds, the female about three hundred, huh?
+Brownish red. And you estimated the weight? I think the male about 350 pounds, the female about 300, huh?
 
 [00:57:40] Caller 11 (Bugs):  
 Something in that neighborhood.

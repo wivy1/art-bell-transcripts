@@ -2285,7 +2285,7 @@ And you claim to be how old?
 1,000 years.
 
 [02:20:09] Art Bell:  
-1,000 years old. One thousand years old. So you've seen a lot.
+1,000 years old. 1,000 years old. So you've seen a lot.
 
 [02:20:17] Caller 19:  
 Quite a bit, actually.

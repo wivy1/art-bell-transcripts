@@ -233,28 +233,43 @@ Yes.
 So, when you look at the historical record, for instance, I could share with you that the Hopi, they had said there would come a time in the future when a gourd of ashes would be dropped from the sky and it would burn everything and it would kill the fish in the ocean and nothing would live or grow in the area where it fell. So, when they saw the atomic bomb being dropped at the beginning of you know the end of the war, they thought, oh oh, and this seemed very significant to them. Well, in the Bible, 2,000 years ago, Jesus was on the Mount of Olives with his disciples and they were saying, gosh, you know, when he was talking about the things that were to come, because never sounded like cheerful stuff, you see. So they said, "Well, what would be some of the signs of your return and all these things coming to pass?" And so what Jesus has recorded saying in the Gospels is, "When the powers of heaven are shaken, etc., etc., that will be the sign of these things about to occur." So if you look, I mean, the deeper you can look into these things and examine what seems to be obvious, the deeper you can penetrate the real mystery of it. You know. So when you look at the translation from the Greek, the powers of heaven. Heaven is Uranus in Greek, but that's the same root word as uranium, as Uranus, the planet. You could equally well translate it as when the powers of uranium are shaken, you see.
 
 [00:30:05] Art Bell:  
-Which would which would point towards some sort of nuclear. So
+Which would-
+
+[00:30:05] Moira Timms:  
+So-
+
+[00:30:05] Art Bell:  
+Which would point towards some sort of nuclear-
 
 [00:30:08] Moira Timms:  
-That could be the atomic bomb, you know, an old prototype, you know, that kind of thing. And in fact, even when the atomic bomb was dropped, the code name was Baby Jesus, or Little Boy. The variations as to what it was actually called. It was
+So that could be the atomic bomb, you know,
+
+[00:30:10] Art Bell:  
+Yes.
+
+[00:30:10] Moira Timms:  
+An old prototype, you know, that kind of thing. And in fact, even when the atomic bomb was dropped, the code name was Baby Jesus, or Little Boy. There's variations as to what it was actually called.
 
 [00:30:22] Art Bell:  
-Little
+It was Little Boy and Fat Man.
 
 [00:30:23] Moira Timms:  
-Boy and Fat Man.
+Both are reported.
 
-[00:30:23] Unknown Speaker 1:  
+[00:30:24] Art Bell:  
 Mm-hmm.
 
 [00:30:25] Moira Timms:  
 And so anyway, the other thing that I'm thinking of that is similar is in the Great Pyramid. Now there's a little bit of misunderstanding about the Great Pyramid. You do not see prophecies inscribed in there, but there's a chronological timeline that's been gone over with a fine tooth comb by all kinds of researchers and people, so it's beyond a doubt that there is this timeline, and so when you get up into the uppermost chamber, it's been progressing like a month, an inch for a month, and then it changes at a certain point. Anyway, the midpoint of the king's chamber translates out to the date of 1945, when the first atomic testing was done.
 
+[00:31:08] Art Bell:  
+Mm-hmm.
+
 [00:31:09] Moira Timms:  
-And so after that, you know, when you come up against the wall, it's 1953, and so there is a sense that by 1953, the planetary karma had been set by that time. A lot of the Mayan calendric things cite 1983 as a key year in the world. When
+And so after that, you know, when you come up against the wall, it's 1953, and so there is a sense that by 1953, the planetary karma had been set by that time. A lot of the Mayan calendric things cite 1983 as a key year in the world.
 
 [00:31:28] Art Bell:  
-When you say set, Do you mean that whatever, in other words, whatever we're going to go on to, we are going to go on to. There is no turning back. The direction at that point is clear. Is that what you mean?
+When, when you say set, do you mean that whatever, in other words, whatever we're going to go on to, we are going to go on to. There is no turning back. The direction at that point is clear. Is that what you mean?
 
 [00:31:41] Moira Timms:  
 Well, it's like the course has been set.
@@ -757,7 +772,7 @@ Okay, Moira, do you remember? I've said this to a lot of my guests lately, and r
 [01:13:38] Art Bell:  
 You're listening to the CBC Radio Network from an area near Dreamland, in the High Desert. This is Dreamland.
 
-[01:13:51] Unknown Speaker 2:  
+[01:13:51] Unknown Speaker 1:  
 The G. Gordon Liddy Show, only on Talk 102. The bust is especially embarrassing for Mrs. Gore, a mental health expert who promoted family values, including a crusade to rate obscene rock lyrics, and she's written a book about raising R-rated children in an X-rated society. But here is the tip-off as to what happened, ladies and gentlemen.
 
 [01:14:14] Art Bell:  

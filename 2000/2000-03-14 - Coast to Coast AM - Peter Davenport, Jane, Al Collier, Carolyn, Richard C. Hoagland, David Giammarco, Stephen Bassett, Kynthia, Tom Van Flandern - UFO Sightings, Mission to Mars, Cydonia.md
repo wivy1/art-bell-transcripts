@@ -41,7 +41,7 @@ Yes. Well, it was Sunday night. And did you want me to go ahead and describe it?
 I sure do.
 
 [00:03:26] Carolyn:  
-Okay. We're flying approximately 32,000 feet, going about I would say five hundred twenty-five miles an hour, knots, whatever you want to call it. And we were going from Memphis to excuse me, Memphis to St. Louis.
+Okay. We're flying approximately 32,000 feet, going about I would say 525 miles an hour, knots, whatever you want to call it. And we were going from Memphis to excuse me, Memphis to St. Louis.
 
 [00:03:39] Art Bell:  
 St. Louis.

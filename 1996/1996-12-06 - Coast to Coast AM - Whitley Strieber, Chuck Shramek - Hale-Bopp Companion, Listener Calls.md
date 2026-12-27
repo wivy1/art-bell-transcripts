@@ -685,7 +685,7 @@ Not late. It's early. It's
 Early. All right. Somebody just sent me a fax, Whitley. Kind of intriguing. Whitley, what would Hale-Bopp's companion have looked like in the night sky about 2,000 years ago?
 
 [00:40:31] Whitley Strieber:  
-It's not a question I can answer, but it's very intriguing. I mean, you mean you mean if if Hale-Bopp passed thirty five hundred years ago?
+It's not a question I can answer, but it's very intriguing. I mean, you mean you mean if if Hale-Bopp passed 3,500 years ago?
 
 [00:40:38] Art Bell:  
 Yeah.

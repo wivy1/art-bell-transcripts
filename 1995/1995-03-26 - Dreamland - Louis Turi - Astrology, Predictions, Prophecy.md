@@ -194,11 +194,11 @@ I guess I want to ask about the source. People will call and they will ask, Doct
 [00:14:40] Louis Turi:  
 It's coming to me because my relationship with God and the universe. He has made people that have abilities in creating music, people that have ability in architectural design,
 
-[00:14:54] Unknown Speaker 1:  
+[00:14:54] Art Bell:  
 Yes.
 
 [00:14:55] Louis Turi:  
-In teaching. My gift is to be able to see past the physical manifestation, and you are now asking how the sun can cross the window without breaking it, and how we can feel the warmth behind this window. This is past the rational thought, Art. It's very deep. That's why I'm a doctor of metaphysics. I've studied and I combine this with my own gift.
+People in teaching. My gift is to be able to see past the physical manifestation, and you are now asking how the sun can cross the window without breaking it, and how we can feel the warmth behind this window. This is past the rational thought, Art. It's very deep. That's why I'm a doctor of metaphysics. I've studied and I combine this with my own gift.
 
 [00:15:16] Art Bell:  
 Doctor, I don't have - I cannot make predictions. I don't do them, but I have said lately to my audience that the psychic hairs on the back of my neck are standing straight up. It feels like a very strange time is coming, is close.
@@ -590,7 +590,7 @@ This is Larry from Redding, California, KQMS.
 Yes, sir.
 
 [00:37:27] Caller 4 (Larry):  
-And a couple of things. I'm a very, very strong listener of yours, and would like to have an answer to a couple of questions, if we might. One is, what do you predict to have happen in the Mount Shasta area? Since Redding is about 60 miles south of Mount Shasta in Northern California.
+And a couple of things, Art. Very, very strong listener of yours, and would like to have an answer to a couple of questions, if we might. One is, what do you predict to have happen in the Mount Shasta area? Since Redding is about 60 miles south of Mount Shasta in Northern California.
 
 And also we'd like to know if possibly you could do a- with the predictions that the doctor or whoever you have as a guest do a deadline prediction check on it to see if something did happen that particular day.
 
@@ -600,7 +600,7 @@ Oh well, we just gave dates, sir.
 [00:38:07] Louis Turi:  
 Yeah, we did. But however, however, providing you could give me the location, I could find the longitude and latitude. I work specifically for this area. However, it doesn't matter. The universal mind will take care of every single area. You guys are sitting on a fault. You are bound to jump. As simple as that. Now, the energy that's coming down, we're giving to you is the dates from April to June, and you check it out because you are going to jump.
 
-[00:38:31] Unknown Speaker 2:  
+[00:38:31] Caller 4 (Larry):  
 Okay.
 
 [00:38:31] Louis Turi:  
@@ -806,7 +806,7 @@ You have to understand. You have to be practical when it comes to this world. Th
 [00:48:48] Art Bell:  
 Yes, Doctor. All right, hold on. I do, yes. Hold on. We're at the top of the hour. You're listening to CBC.
 
-[00:48:58] Unknown Speaker 3 (recording):  
+[00:48:58] Unknown Speaker 1 (recording):  
 Now, as a public service, Talk 102 presents this radio quiz. Many stations.
 
 [00:49:10] Ross Mitchell (recording):  
@@ -975,8 +975,14 @@ Carolina.
 [00:57:16] Caller 12:  
 Uh-huh.
 
-[00:57:16] Louis Turi:  
-Okay, Dr. Turi speaking.
+[00:57:16] Art Bell:  
+Okay.
+
+[00:57:18] Caller 12:  
+Dr. Turi?
+
+[00:57:18] Louis Turi:  
+Speaking.
 
 [00:57:19] Caller 12:  
 How are you?
@@ -987,8 +993,8 @@ I'm doing good, my friend. Thank you.
 [00:57:21] Caller 12:  
 I have two questions. Will Saddam Hussein finish the Tower of Babel?
 
-[00:57:27] Art Bell:  
-Wait, what?
+[00:57:27] Louis Turi:  
+Will what?
 
 [00:57:28] Caller 12:  
 Will Saddam Hussein finish rebuilding the Tower of Babel?
@@ -1000,9 +1006,21 @@ Well, basically, Saddam Hussein is a nasty guy. He has some negative stars. Agai
 All right, but his question is with regard to the Tower of Babel. I believe he is rebuilding it.
 
 [00:57:56] Louis Turi:  
-Right. Yes. What I'm trying to tell you, he will do anything that he can to be- to respect his destiny that was imposed by his stars at birth, and he is a negative spirit.
+Right.
 
-[00:58:08] Unknown Speaker 4:  
+[00:57:56] Caller 12:  
+Right.
+
+[00:57:56] Louis Turi:  
+Yes.
+
+[00:57:57] Art Bell:  
+So you're-
+
+[00:57:57] Louis Turi:  
+What I'm trying to tell you, he will do anything that he can to be- to respect his destiny that was imposed by his stars at birth, and he is a negative spirit.
+
+[00:58:08] Caller 12:  
 Okay.
 
 [00:58:08] Louis Turi:  

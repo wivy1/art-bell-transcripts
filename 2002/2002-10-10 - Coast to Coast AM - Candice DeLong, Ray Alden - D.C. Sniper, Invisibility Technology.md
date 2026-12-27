@@ -2182,7 +2182,7 @@ And you remember those X-ray specs that you could buy from the magazines, the ol
 You mean the X-ray specs you used to look through women's garments and all that stuff?
 
 [02:36:58] Caller 8 (Doug):  
-Yeah, yeah, yeah. What if one million Chinese had some way, or say one million Russians had a way to click on their little device, and now you see it, now you don't, now you see it again.
+Yeah, yeah, yeah. What if 1 million Chinese had some way, or say 1 million Russians had a way to click on their little device, and now you see it, now you don't, now you see it again.
 
 [02:37:12] Ray Alden:  
 Yeah. Well, I think in the electronic embodiment that the fact is that there would be ways to defeat it using that technology that you just said. There are other embodiments that are not electronic. If you go into fiber optics, you are pan-spectral now. In other words, you're carrying all the frequencies. The only problem is with fiber optics is that you have a lossy environment in there where the intensity of the electromagnetic radiation that's coming through is less.
