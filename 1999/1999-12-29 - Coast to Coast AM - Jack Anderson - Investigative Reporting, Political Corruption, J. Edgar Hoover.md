@@ -2319,7 +2319,7 @@ And he can prove anything, and I tell my reporters that we don't know what the s
 Well, and then try tackling this one. I mean, we went round and round about this stupid Monica Lewinsky thing for I don't know how long. It absorbed our national attention, but there was a day when presidents did this kind of stuff. They just didn't get reported on. That's all.
 
 [03:12:37] Jack Anderson:  
-I have a rule that that a politician's government officials private life is his own business unless it interferes with his public performance. And by that token, I left these things alone. I still do. I didn't break the Lewinsky story,
+I have a rule that that a politician's government official's private life is his own business unless it interferes with his public performance. And by that token, I left these things alone. I still do. I didn't break the Lewinsky story,
 
 [03:13:00] Art Bell:  
 And you would not have.
