@@ -1304,7 +1304,7 @@ What you will see is a black and white montage and then a color montage taken a 
 Eight eight one, Richard.
 
 [01:46:10] Richard C. Hoagland:  
-Eight eight one. I'm sorry. Dot jpg. It's full dot jpg. It was the what they call the insurance panorama. It was the first panorama made by the spacecraft after it landed with the imp camera not deployed, not popped up on its mast, and it's a 360 panorama on a black and white grid with degrees at the bottom, so you can actually see where north is and south and east and west and where the twin peaks and all that.
+Eight eight one. I'm sorry. Dot jpg. It's full dot jpg. It was the what they call the insurance panorama. It was the first panorama made by the spacecraft after it landed with the IMP camera not deployed, not popped up on its mast, and it's a 360 panorama on a black and white grid with degrees at the bottom, so you can actually see where north is and south and east and west and where the twin peaks and all that.
 
 [01:46:38] Art Bell:  
 Yes.

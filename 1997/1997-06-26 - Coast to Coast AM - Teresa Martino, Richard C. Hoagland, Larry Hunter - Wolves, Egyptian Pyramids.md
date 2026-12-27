@@ -1265,7 +1265,7 @@ Right.
 That they're going to somehow have a interesting set of events intervene, which will delay the landing to July 20th, and it may or may not be at their advertised landing site. In fact, it could well be at Cydonia. There is a very important gap now between what NASA is stating and what we are predicting, and I, you know, I don't want to be shy about this. There is a definite divergence here of two views of reality. One curious footnote: NASA has posted on its website an advertisement for the little model that Mattel has made of the lander, the Pathfinder lander, the tetrahedral spacecraft, and the mini rover. And if you go to your website or our website, you will see that Keith has linked to JPL, to Caltech, to the full-page press release that JPL wrote announcing the availability of this Mattel toy commemorating Sojourner and the Pathfinder lander. So it's all kind of in limbo, and I don't know where we're going, other than we have predictions firmly on the board, and we'll just have to see what happens as the clock runs out.
 
 [01:27:04] Art Bell:  
-So we can all get our own little pathfinder.
+So we can all get our own little Pathfinder.
 
 [01:27:06] Richard C. Hoagland:  
 That's right, and it's made of metal and it's got little reticulated wheels, and it's supposed to be a neat little thing. And who knows what? Why anyone would want one, unless something really remarkable.

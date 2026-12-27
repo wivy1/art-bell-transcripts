@@ -2087,7 +2087,7 @@ Now, see what's really important here. If we don't leave this evening with peopl
 Yes.
 
 [02:31:55] Richard C. Hoagland:  
-That angular thing that has a thickness. That looks like a piece of metal. About a, at a distance from the lander, that would be about an inch thick piece of metal bent by wrenching forces and dropped by the rapidly moving water, where we could take this little guy or gal, you know, sojourner, run it up to it, turn it around, put the X-ray gadget on it, and if it came back iron or steel or titanium or whatever, bingo, we've got news.
+That angular thing that has a thickness. That looks like a piece of metal. About a, at a distance from the lander, that would be about an inch thick piece of metal bent by wrenching forces and dropped by the rapidly moving water, where we could take this little guy or gal, you know, Sojourner, run it up to it, turn it around, put the X-ray gadget on it, and if it came back iron or steel or titanium or whatever, bingo, we've got news.
 
 [02:32:28] Art Bell:  
 Ron, does that? Are you able to see that?
