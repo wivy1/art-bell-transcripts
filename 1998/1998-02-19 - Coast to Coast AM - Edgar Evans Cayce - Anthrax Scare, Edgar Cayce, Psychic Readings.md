@@ -538,7 +538,7 @@ In fact, I sent you a few messages.
 Yeah. All right. Do you have a question for Mr. Cayce?
 
 [00:49:10] Caller 1 (Martha):  
-I guess I would like to talk to Mr. Casey. I got to know the A.R.E. when my sister had psoriasis really bad and nobody could fix it, and of course every doctor has you know ten different reasons why you would have psoriasis.
+I guess I would like to talk to Mr. Cayce. I got to know the A.R.E. when my sister had psoriasis really bad and nobody could fix it, and of course every doctor has you know ten different reasons why you would have psoriasis.
 
 [00:49:27] Art Bell:  
 Sure.

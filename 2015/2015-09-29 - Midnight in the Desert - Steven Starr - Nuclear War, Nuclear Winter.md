@@ -1259,7 +1259,7 @@ Yes, Art.
 Yes,
 
 [02:22:35] Caller 9 (Wade):  
-This is Wade in Tennessee, and I don't believe you want call signs on there, but I am a ham, and I've got a question for you and Stephen.
+This is Wade in Tennessee, and I don't believe you want call signs on there, but I am a ham, and I've got a question for you and Steven.
 
 [02:22:41] Art Bell:  
 All right.

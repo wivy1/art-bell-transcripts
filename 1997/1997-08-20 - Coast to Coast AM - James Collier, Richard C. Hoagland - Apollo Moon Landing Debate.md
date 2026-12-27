@@ -94,7 +94,7 @@ All right. Well, after I received all this from Skipp Porteous, I called you, an
 That's right. I remember him saying not only saying that, but at the time I was in the studio when he was transcribing a book that I actually helped him write at the time, In which he says that people will be assigned to watch over a planet or two, will be God's messenger or agents in ordering and running the universe. Well, if he believes that we are going to be sort of ruling over planets throughout the universe, who are we ruling over? And if he believes that any intelligent life out there is demonic, are we? Is he then saying that we're ruling over demons, or or that we are demons, or that we are demons that we're ruling over ourselves? I mean, it sounds like a very contradictory thing to say. In other words, we could be the intelligent life out there.
 
 [00:12:39] Art Bell:  
-Exactly. So when you told me that all that, I thought right, and so I laid it back. Then I thought, no, wait a minute. I'm getting a million messages here, so I called Skip and I got the actual audio from the broadcast. And I called you back, and I played it to you, and you just about dropped my teeth. Yeah, dropped your teeth. And so he did indeed say those things.
+Exactly. So when you told me that all that, I thought right, and so I laid it back. Then I thought, no, wait a minute. I'm getting a million messages here, so I called Skipp and I got the actual audio from the broadcast. And I called you back, and I played it to you, and you just about dropped my teeth. Yeah, dropped your teeth. And so he did indeed say those things.
 
 [00:13:06] Danuta Soderman:  
 But listen, Art. I am no apologist for Pat Robertson. First of all, that let's make that real clear. But I also want to be fair. And from what I heard in the transcript, he was also saying that Deuteronomy calls for the stoning of adulterers.
@@ -127,7 +127,7 @@ It's easily construed to sound like he is advocating death for UFO believers. Bu
 Do you? Do you think he knows that his words are carried?
 
 [00:16:24] Danuta Soderman:  
-He knows that a lot of credence is given to his words. I have to say one thing that Skip mentioned, he said that these words were premeditated.
+He knows that a lot of credence is given to his words. I have to say one thing that Skipp mentioned, he said that these words were premeditated.
 
 [00:16:33] Art Bell:  
 Yes, well, he said that because they apparently had the graphic to go up on the screen as he was.

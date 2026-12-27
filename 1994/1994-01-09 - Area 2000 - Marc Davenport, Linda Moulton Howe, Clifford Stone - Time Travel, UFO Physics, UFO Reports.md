@@ -1077,7 +1077,7 @@ Yeah, I'm calling from Idaho.
 Okay.
 
 [01:40:00] Caller 4:  
-I wanted to ask Mark what he felt about some of the stuff that I've been hearing.
+I wanted to ask Marc what he felt about some of the stuff that I've been hearing.
 
 [01:40:04] Caller 4:  
 I listened to, when I was in Salt Lake City, K-Talk Radio, and they had this woman out of New Mexico who's publishing these journals called the Phoenix Journals. And I wonder what you felt about those and the validity of some of the stuff that's coming out through those journals. Are you familiar with them?
