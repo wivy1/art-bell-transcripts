@@ -797,13 +797,31 @@ I have no idea. Last I heard, she was hanging out with truck drivers and truck s
 Really?
 
 [01:26:23] J.C.:  
-We're tracking her, though. We're going to find her and bring her back home to the Lord. And in the meantime, I am looking for a new servant. They can reach me at boiling.
+We're tracking her, though. We're going to find her and bring her back home to the Lord. And in the meantime, I am looking for a new servant. And they can reach me at boiling pits of sewage...
 
 [01:26:30] Art Bell:  
-Servant, wait a minute. Wait a minute. Wait a minute. Wait a minute. You trample upon all women when you say something like that. What do you mean,
+Servant? Wait a minute. Wait a minute. Wait a minute. Wait a minute.
+
+[01:26:33] J.C.:  
+What?
+
+[01:26:33] Art Bell:  
+You trample upon all women when you say something like that. What do you mean, servant?
 
 [01:26:37] J.C.:  
-Women need to get back in the kitchen, back to the kids, and do what they're told? Listen, women are. This is another reason why God is angry at America because women they don't know their place anymore. Let me tell you, a woman is best when seen and not heard, but not seen wearing salacious things like the women these days. I go out to the mall and they've got belly button rings and skirts and shorts so small I can't believe what I see, and they need to cover up. They need the women need to cover up and shut up. And it's great when a woman is working at home and cleaning the kitchen and raising the children and doing her man's bidding. But like Ann, who is that, Ann Coulter? Is that her name? That had that book recently.
+Well, women need to get back in the kitchen, back to the kids, and do what they're told. Listen, women are—this is another reason why God is angry at America because women they don't know their place anymore. Let me tell you, a woman is best when seen and not heard, but not seen wearing salacious things like the women these days. I go out to the mall and they've got belly button rings and skirts and shorts so small I can't believe what I see, and they need to cover up. They need the women need to cover up and shut up. And it's great when a woman is working at home and cleaning the kitchen and raising the children
+
+[01:27:11] Art Bell:  
+Mm-hmm.
+
+[01:27:11] J.C.:  
+And doing her man's bidding. But like Ann, who is that, Ann Coulter? Is that her name?
+
+[01:27:18] Art Bell:  
+Yes, yes.
+
+[01:27:18] J.C.:  
+That had that book recently?
 
 [01:27:20] Art Bell:  
 Yes.
@@ -812,10 +830,16 @@ Yes.
 She's a wonderful conservative. But where's her husband?
 
 [01:27:25] Art Bell:  
-Well, I don't know. Where's Edna? I mean, Robin in Boulder, Colorado. You're on the air with J.C. Any comments for J.C.?
+Well, I don't know.
+
+[01:27:26] J.C.:  
+Her handler.
+
+[01:27:26] Art Bell:  
+Where's Edna? I mean, Robin in Boulder, Colorado. You're on the air with J.C. Any comments for J.C.?
 
 [01:27:31] J.C.:  
-Permission.
+Permission—wait!
 
 [01:27:32] Caller 12 (Robin):  
 Oh Lordy!
@@ -823,8 +847,14 @@ Oh Lordy!
 [01:27:33] J.C.:  
 Wait, woman, woman.
 
+[01:27:34] Art Bell:  
+Now, now, let—
+
+[01:27:35] J.C.:  
+Permission to speak.
+
 [01:27:35] Art Bell:  
-Now, J.C., let Robin say something.
+J.C., let Robin say something.
 
 [01:27:37] J.C.:  
 I had to give her permission first.
@@ -833,13 +863,22 @@ I had to give her permission first.
 He had to give you permission to speak, Robin.
 
 [01:27:45] Caller 12 (Robin):  
-Well, I live with a cat, and You hear that, J.C.?
+Well, I live with a cat, and...
+
+[01:27:49] J.C.:  
+Mm-hmm.
+
+[01:27:49] Art Bell:  
+You hear that, J.C.?
+
+[01:27:49] Caller 12 (Robin):  
+Helps me in the kitchen.
 
 [01:27:50] J.C.:  
 Yes, you live with a cat. Continue.
 
 [01:27:53] Caller 12 (Robin):  
-And she helped. She helps me in the kitchen.
+And she helps me in the kitchen.
 
 [01:27:55] J.C.:  
 She does.

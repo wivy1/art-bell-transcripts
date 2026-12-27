@@ -1281,43 +1281,40 @@ The home Redding, California. All right.
 [02:46:12] Caller 13 (Rob):  
 Yeah.
 
-Hey, I'm a recent. I just left the Democratic Party for Libertarian Party a couple months ago, and I'm going to school right now to go into law enforcement. But one of the things that I saw, been helping out police and stuff on a few things, is that drugs do cause most of the crime crime, and you know, I think it'd make it a lot easier on local agencies without all that, you know,
+Hey, I'm a recent. I just left the Democratic Party for Libertarian Party a couple months ago, and I'm going to school right now to go into law enforcement. But one of the things that I saw, been helping out police and stuff on a few things, is that drugs do cause most of the crime, and you know, I think it'd make it a lot easier on local agencies without all that, you know, having to deal with all these—
 
 [02:46:41] Harry Browne:  
-Have. I mean that the local law enforcement agencies would be free then to chase violent criminals instead of chasing pot smokers. Is that what you mean?
+I mean that the local law enforcement agencies would be free then to chase violent criminals instead of chasing pot smokers.
+
+[02:46:48] Art Bell:  
+Mm-hmm.
+
+[02:46:48] Caller 13 (Rob):  
+Correct.
+
+[02:46:48] Harry Browne:  
+Is that what you mean?
 
 [02:46:49] Caller 13 (Rob):  
-Yeah,
-
-[02:46:49] Harry Browne:  
-That's
-
-[02:46:50] Caller 13 (Rob):  
-Exactly
-
-[02:46:50] Harry Browne:  
-What
-
-[02:46:50] Caller 13 (Rob):  
-I mean.
+Yeah, that's exactly what I mean.
 
 [02:46:51] Harry Browne:  
-Right, I agree with you 100%. It the resources will always be limited, and to have police officers chasing people in alleged crimes when there is nobody actually making a complaint makes no sense whatsoever. The definition of a victimless crime is a crime in which no one complains to the police about it. Obviously, if somebody steals something from your house, you complain to the police. But if your neighbor is smoking pot, you don't complain to the police unless you're just a snoop. But the pot smoker doesn't have anybody complaining because he's not victimizing anybody. He may be hurting himself, and that's a debatable question. But the point is that he is not hurting anybody else in the process. And to have the police chasing those kinds of crimes means you're taking resources away from chasing the thugs who are terrorizing society. What do you think of Doctor
+Right, I agree with you 100%. The resources will always be limited, and to have police officers chasing people in alleged crimes when there is nobody actually making a complaint makes no sense whatsoever. The definition of a victimless crime is a crime in which no one complains to the police about it. Obviously, if somebody steals something from your house, you complain to the police. But if your neighbor is smoking pot, you don't complain to the police unless you're just a snoop. But the pot smoker doesn't have anybody complaining because he's not victimizing anybody. He may be hurting himself, and that's a debatable question. But the point is that he is not hurting anybody else in the process. And to have the police chasing those kinds of crimes means you're taking resources away from chasing the thugs who are terrorizing society today.
 
 [02:47:42] Art Bell:  
-Kavorky?
+And what do you think of Doctor Kevorkian?
 
 [02:47:44] Harry Browne:  
-I think people ought to have the right to decide when they want to take their own lives, and if they're incapable of doing that and in great pain, and somebody offers to help them, then then so be it. Obviously, there is a danger that a doctor might go over the line, but there's a danger that a doctor might perform a slip shot operation on you and kill you in the process. That's a danger that will exist under any circumstances.
+I think people ought to have the right to decide when they want to take their own lives, and if they're incapable of doing that and in great pain, and somebody offers to help them, then then so be it. Obviously, there is a danger that a doctor might go over the line, but there's a danger that a doctor might perform a slipshod operation on you and kill you in the process. That's a danger that will exist under any circumstances.
 
 [02:48:13] Art Bell:  
-I agree. I do agree. I really do. And I'm probably more of a libertarian, Harry, than I am a Republican. But I'm a well, you
+I agree. I do agree. I really do. And I'm probably more of a libertarian, Harry, than I am a Republican. But I'm a re—
 
 [02:48:21] Harry Browne:  
-Sure sound like a libertarian
+Well, you sure sound like a libertarian to me.
 
 [02:48:22] Art Bell:  
-To me. Yeah, I know.
+Yeah, I know. I know.
 
 [02:48:23] Harry Browne:  
 I was going to mail you a party card tomorrow.
