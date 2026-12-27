@@ -1552,7 +1552,7 @@ Right. Okay. Another thing I was wondering about: a lot of people talk about the
 Yeah.
 
 [02:02:47] Caller 4 (Joe):  
-Do the can your dogs track the smell and maybe find out if they live in a cave or something? Has anybody tried to track them with dogs?
+Do the- can your dogs track the smell and maybe find out if they live in a cave or something? Has anybody ever tried to track them with dogs?
 
 [02:02:55] Art Bell:  
 Good point.
