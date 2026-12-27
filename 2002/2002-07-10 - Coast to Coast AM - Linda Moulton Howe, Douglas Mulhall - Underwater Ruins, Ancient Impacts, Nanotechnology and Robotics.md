@@ -1058,7 +1058,7 @@ All right. I want to get to some calls. We've got a lot of people waiting. West 
 Thank you, Art. I would like to ask Douglas if he thinks that nanotechnology would help probe the surface of Mars without risking the lives of astronauts and cosmonauts to actually physically go up there.
 
 [02:27:47] Art Bell:  
-Good question. In other words, we're always debating Douglas manned, very expensive manned missions versus robotic missions. And so, what place might nanotechnology have in unmanned missions to Mars and elsewhere?
+Good question. In other words, we're always debating, Douglas, manned, very expensive manned missions versus robotic missions. And so, what place might nanotechnology have in unmanned missions to Mars and elsewhere?
 
 [02:28:02] Douglas Mulhall:  
 Nanotechnology has a huge role to place on it, and that is precisely why NASA is so interested in it. First of all, because nanobacteria tend to apparently get out of control and replicate inside astronauts when they're in weightlessness for a prolonged period of time, and that's why NASA is so interested in nanobacteria. In terms of reducing the risks, there are two ways to do that. The first thing is, as we mentioned earlier, if you can get these vehicles into outer space in a space elevator or launch them from the moon or somewhere else,

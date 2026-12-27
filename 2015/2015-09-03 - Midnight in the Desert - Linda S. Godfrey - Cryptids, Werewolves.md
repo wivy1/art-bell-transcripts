@@ -179,7 +179,7 @@ Dumb.
 And yep. And I know another guy who was a county official who, but to see this was after these things had occurred, and I've never been able to hook up the time frame with one of these known hoaxers with any of the known sightings. But yeah, this was a guy who was a government official, and he thought that it would be funny to put on a gorilla suit and run across the road. But he only did it once, and it's very dangerous. And I've often thought, really, they're not thinking about they could cause a car to go off the road for all they know, you know. But there are people who do it. I know that, and
 
 [00:26:08] Art Bell:  
-There are many, many county officials Linda that act like gorillas. We'll be back. Linda Godfrey is my guest. She knows about these creatures, for real, the real ones, the real beast types of Bray Road. This is Midnight in the Desert. I'm Art Bell.
+There are many, many county officials, Linda, that act like gorillas. We'll be back. Linda Godfrey is my guest. She knows about these creatures, for real, the real ones, the real beast types of Bray Road. This is Midnight in the Desert. I'm Art Bell.
 
 [00:26:34] Ross Mitchell (recording):  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only. Use Skype with a headset mic if on a computer, and call MITD fifty-five. That's MITD fifty-five.

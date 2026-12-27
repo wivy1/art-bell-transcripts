@@ -1932,7 +1932,7 @@ All right. And I will do that, and I'm sure Laurie will as well.
 Check it out, but I just thought I'd call and let you look at it. Okay, thanks, Art.
 
 [02:37:20] Art Bell:  
-Thank you, and I think Laurie that I've determined over the years that dealing with this kind of material and talking about these kinds of things brings them on. Thought about that at all?
+Thank you, and I think, Laurie, that I've determined over the years that dealing with this kind of material and talking about these kinds of things brings them on. Thought about that at all?
 
 [02:37:35] Laurie Jacobson:  
 Yes.

@@ -661,7 +661,7 @@ Oh, I'm sorry.
 And it was kind of a bittersweet day because I was able to, you know, say my last goodbyes to him through my dreams.
 
 [01:24:11] Art Bell:  
-You know, I think Terry that there is some inherent sense in us that tells us when things like this have happened. A lot of people ignore them, you know, they just sort of slough it off as a dream or it was this or that. But I think it's something we all have to some degree or another.
+You know, I think, Terry, that there is some inherent sense in us that tells us when things like this have happened. A lot of people ignore them, you know, they just sort of slough it off as a dream or it was this or that. But I think it's something we all have to some degree or another.
 
 [01:24:31] Caller 14 (Terry):  
 Right, I've had an odd dream even since then where him and I went shopping, and he went to try on some clothes and came out in a big bird costume. And I think in a way that's his way of contacting me, saying, "Hey, you need you need to get out of your rut. You need to start brightening back up." Because I've really taken this.

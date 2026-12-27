@@ -787,7 +787,7 @@ All right, but I've got a guy I interview, Matthew Alper, and he wrote a book ca
 Well, that's absolutely true. See, that is the other option. Either there is a genuine experience, a genuine survival, a genuine life after death, right? Or, all the stories we hear about it are just people making up stories, and that's why I think my research is so important because it shows that all of these stories are basically saying the same thing. They're all consistent, and you wouldn't have that consistency if people were just randomly making up stories.
 
 [00:58:53] Art Bell:  
-Well, another part of it is a life, a full life review of those Peter who report a life after death experience. How many report a full life review? Kind of a fast, you know, real -
+Well, another part of it is a life, a full life review of those, Peter, who report a life after death experience. How many report a full life review? Kind of a fast, you know, real -
 
 [00:59:08] Peter Novak:  
 Of the people. Well, first of all, the life review actually tends to occur at the very beginning of the light stage, or during the transition between the dark phase and the light phase. I mean, after they're floated in the dark void, and then they go through the tunnel, and then they find themselves in the realm of light. Usually, the life review occurs at the very beginning of that light phase, and I think that it occurs in the majority of the cases of people that report a light phase.

@@ -1265,7 +1265,7 @@ Okay, Postcards from Mars, huh?
 Yep.
 
 [02:29:47] Art Bell:  
-All right, let me ask you something that I ask the SETI people all the time. And just try and give me the best answer you can. If Professor, you came across a photograph that you just weren't ready for, something that indicated some larger form of life. I mean, something really, really shocking.
+All right, let me ask you something that I ask the SETI people all the time. And just try and give me the best answer you can. If, Professor, you came across a photograph that you just weren't ready for, something that indicated some larger form of life. I mean, something really, really shocking.
 
 [02:30:11] Jim Bell:  
 Yep.

@@ -1367,7 +1367,7 @@ Absolutely. Good, good, spacious, comfortable rooms, private facilities, spaciou
 How many people typically? What is the maximum capacity? I assume it is.
 
 [01:31:57] Paul Niskanen:  
-Well, this is a pretty big ship, and yet Art it only holds right around 1,200 people. This ship, if it were with other lines, would probably hold 1,600 to 2,000 people. But this one is geared right at 1,200.
+Well, this is a pretty big ship, and yet, Art, it only holds right around 1,200 people. This ship, if it were with other lines, would probably hold 1,600 to 2,000 people. But this one is geared right at 1,200.
 
 [01:32:15] Art Bell:  
 Oh, that'll mean a lot of room.

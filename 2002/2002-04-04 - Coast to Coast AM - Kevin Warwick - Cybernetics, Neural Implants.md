@@ -1241,7 +1241,7 @@ Yes.
 And then there are some other nerves knocking around that nobody really knows what they're doing, whether it's sort of evolution and they were there for some other purpose or something, but yeah, I mean what we want to do is tap into some of the sensory nerves, which are normally which we hope we've got, we hope we've got some. We're finding that out at the moment, but instead of use them for touch for feel, is to feed down ultrasonic signals. We have a bunch of robots that use ultrasonics, which is a bit like a bat senses the world, high-frequency sound. Humans don't have that sense, but we want to feed down onto the nerves the output from those sensors, so to try to give me an alternative sense directly to my brain, and that's where we'll really be looking at the point you're making there. You know, can we feed in different information directly to the brain and get the brain to hopefully make sense of it, make use of it?
 
 [01:30:11] Art Bell:  
-Well, if that happens, then Professor, you are really in the twilight zone.
+Well, if that happens, then, Professor, you are really in the twilight zone.
 
 [01:30:21] Kevin Warwick:  
 Well, yeah, but for real.

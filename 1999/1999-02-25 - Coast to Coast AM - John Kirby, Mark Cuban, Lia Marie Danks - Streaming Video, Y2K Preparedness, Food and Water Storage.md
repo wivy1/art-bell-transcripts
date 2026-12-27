@@ -1678,7 +1678,7 @@ That's a little deep for hand pumping. Is it a small well? It's not an old dug w
 It was.
 
 [01:27:40] Art Bell:  
-It's probably Lia like mine. I've got a well out back. It's down about 160 feet, I think.
+It's probably, Lia, like mine. I've got a well out back. It's down about 160 feet, I think.
 
 [01:27:46] Lia Marie Danks:  
 Yeah, I would talk to somebody who's an expert on wells, and you should be easily able to find one if you live in a rural area, and see what they say. But I, you possibly could do that. You can also pump water into a large holding tank, you know, 500 to 1,000 gallons. We've done that, and it works fine.

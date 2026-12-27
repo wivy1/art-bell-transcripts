@@ -1186,7 +1186,7 @@ Well, again, I think it's important, and I want to refer back to some comments o
 So then, Richard, who do you then conclude is her?
 
 [01:21:03] Richard C. Hoagland:  
-Do you have David the reference to the wolf serves the throne?
+Do you have, David, the reference to the wolf serves the throne?
 
 [01:21:07] David John Oates:  
 Ah, yes, I do.

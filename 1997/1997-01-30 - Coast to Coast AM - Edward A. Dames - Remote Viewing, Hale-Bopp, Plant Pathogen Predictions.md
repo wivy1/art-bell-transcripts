@@ -877,7 +877,7 @@ But it's airborne, so it'll be everywhere.
 Yeah, that's correct. But it starts there.
 
 [01:19:19] Art Bell:  
-It seems, in a way, so unfair because, you know, even I know Ed that America, industrialized America, consuming America, has probably, in a way, done more damage to the environment by a long shot than anybody in Africa ever dreamed about. Ironically,
+It seems, in a way, so unfair because, you know, even I know, Ed, that America, industrialized America, consuming America, has probably, in a way, done more damage to the environment by a long shot than anybody in Africa ever dreamed about. Ironically,
 
 [01:19:40] Ed Dames:  
 The seat of our birth, Homo sapiens, Africa.

@@ -2468,7 +2468,7 @@ No, no, actually, we didn't. I said, you mean in the sense that you are a relati
 That particular guy said he was from Mars.
 
 [02:40:29] Art Bell:  
-I know, but he admitted sir that it was in that sense that he said that.
+I know, but he admitted, sir, that it was in that sense that he said that.
 
 [02:40:34] Caller 21:  
 I didn't catch that.

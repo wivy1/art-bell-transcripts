@@ -788,7 +788,7 @@ Because in one of the photographs, I think the first photograph that's on the we
 As far as I know, it wasn't. As to another examination that happened later.
 
 [01:06:28] Art Bell:  
-Now, let's get to that. The time passes. Finally, you somehow, I guess, collect your senses and decide what your course of action is going to be. What do you do Doctor? Do you walk away and as you walked away, or did you?
+Now, let's get to that. The time passes. Finally, you somehow, I guess, collect your senses and decide what your course of action is going to be. What do you do, Doctor? Do you walk away and as you walked away, or did you?
 
 [01:07:00] Jonathan Reed:  
 I started to walk away. I started to grab my pack and think that it was getting late and if I was going to get out of the woods before it was dark. I was sick. I didn't know if I was going to get sicker. I had injured my hand that felt like a burn.

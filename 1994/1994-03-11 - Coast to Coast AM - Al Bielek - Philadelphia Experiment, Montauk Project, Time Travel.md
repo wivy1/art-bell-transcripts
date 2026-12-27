@@ -2353,7 +2353,7 @@ Well, we both. That makes all of us. Then thank you very much, caller.
 Okay.
 
 [02:47:56] Art Bell:  
-So the number of people Al who can tell this story are dwindling,
+So the number of people, Al, who can tell this story are dwindling,
 
 [02:48:00] Al Bielek:  
 Dwindling rapidly.

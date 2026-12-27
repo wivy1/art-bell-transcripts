@@ -976,7 +976,7 @@ Hi, thank you for calling my- Hi, Art. Thank you for taking my call.
 Sure.
 
 [02:15:51] Caller 9:  
-I've called a couple times in the past about this. I just have two brief questions and then one comment. My first question is if Professor, if you're familiar with simulation theory, and if you have any thoughts, particularly about that.
+I've called a couple times in the past about this. I just have two brief questions and then one comment. My first question is if, Professor, if you're familiar with simulation theory, and if you have any thoughts, particularly about that.
 
 [02:16:07] Michio Kaku:  
 Well, simulation theory is a huge area. Specifically, what kind of simulation are you talking about?

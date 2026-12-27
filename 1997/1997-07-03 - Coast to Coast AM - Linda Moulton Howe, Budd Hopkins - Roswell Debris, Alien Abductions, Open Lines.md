@@ -1334,7 +1334,7 @@ Yeah, that's Sheldon Nidle.
 Yeah.
 
 [02:07:02] Art Bell:  
-No, that Sheldon Nidle sir is not the government. Sheldon Nidle is receiving this information through some 70-year-old woman.
+No, that Sheldon Nidle, sir, is not the government. Sheldon Nidle is receiving this information through some 70-year-old woman.
 
 [02:07:10] Caller 13 (Dan):  
 Right.

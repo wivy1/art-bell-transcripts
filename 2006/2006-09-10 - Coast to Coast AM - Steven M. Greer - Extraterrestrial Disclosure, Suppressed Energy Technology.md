@@ -254,7 +254,7 @@ I didn't fool you, did I?
 No, but it was pretty good.
 
 [00:39:09] Caller 6:  
-This is not he. I just wanted to confirm Art that the F-89C Scorpion was armed with six 20-millimeter cannon, carried no rockets, no missiles. The Genie unguided atomic warheaded air-to-air missile. The prototype flew in perhaps 1957. So whatever's at the bottom of that lake is not a Genie rocket.
+This is not he. I just wanted to confirm, Art, that the F-89C Scorpion was armed with six 20-millimeter cannon, carried no rockets, no missiles. The Genie unguided atomic warheaded air-to-air missile. The prototype flew in perhaps 1957. So whatever's at the bottom of that lake is not a Genie rocket.
 
 [00:39:35] Art Bell:  
 Well, maybe not, but whatever it is, it's big, it's teardrop shaped, and it's the only thing next or anywhere near the aircraft, if you ask me.

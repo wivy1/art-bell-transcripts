@@ -1282,7 +1282,7 @@ But I know, and-
 And it's is small enough to fit in the shirt pocket.
 
 [01:19:20] Art Bell:  
-But you have a big pocket. It discouraged me though because the claim that people, the colloidal silver people claim, they claim Wayne that it kills all viruses.
+But you have a big pocket. It discouraged me though because the claim that people, the colloidal silver people claim, they claim, Wayne, that it kills all viruses.
 
 [01:19:35] Wayne Green:  
 Well, I don't know what other damage you're doing to your body. Oh, fair amount. I, you know, do you have mercury fillings?

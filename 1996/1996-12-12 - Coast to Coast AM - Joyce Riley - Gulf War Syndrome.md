@@ -1347,7 +1347,7 @@ You know, Art. At this point, there's a million Gulf War veterans' lives at stak
 That's the sad part. That really is the sad part.
 
 [02:10:51] Joyce Riley:  
-It is, and you know, you have Dr. Len Horowitz on your program, which I must commend you for. The guy has a tremendous book out called Emerging Viruses, and there you will see more of the ugly truth. It is there, America. Avail yourself, and we must do something because Art they have crossed the line in the sand. You know, I got letters after the last program of World War II pilots, and literally, this one guy said, "I'm listening to Art Bell, and I'm writing to you, and the blotches on this paper are the tears that I cannot control. I had no idea this was going on. I can never trust my government again."
+It is, and you know, you have Dr. Len Horowitz on your program, which I must commend you for. The guy has a tremendous book out called Emerging Viruses, and there you will see more of the ugly truth. It is there, America. Avail yourself, and we must do something because, Art, they have crossed the line in the sand. You know, I got letters after the last program of World War II pilots, and literally, this one guy said, "I'm listening to Art Bell, and I'm writing to you, and the blotches on this paper are the tears that I cannot control. I had no idea this was going on. I can never trust my government again."
 
 [02:11:26] Art Bell:  
 I had many very similar responses, Joyce. It's I'd like to say it's been a pleasure, but it's been kind of a horror having you on, and yet a pleasure to have you here personally. We will have you on again. I wish you well in your quest. Stay safe out there.

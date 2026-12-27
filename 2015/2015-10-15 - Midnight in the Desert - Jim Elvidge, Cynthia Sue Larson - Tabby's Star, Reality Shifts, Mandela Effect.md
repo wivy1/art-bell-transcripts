@@ -715,7 +715,7 @@ Yes,
 There are lots of other examples like that, from lines in movies, such as in Star Wars when Darth Vader says, you know, that famous line saying that something. He says something, and he says, "I am your father," and a lot of people remember that what he says is, "Luke, I am your father." But now, if you watch the movie, you'll see he actually says, "No, I am your father." And it's little things like that that just seem like, well, who cares? It's a small blip. Berenstein, Berenstain. What's the difference?
 
 [01:18:18] Art Bell:  
-Okay, well, right. But if we project this, could it be that we remember a lot of historical things, big ones, Doctor inaccurately, or
+Okay, well, right. But if we project this, could it be that we remember a lot of historical things, big ones, Doctor, inaccurately, or
 
 [01:18:32] Cynthia Sue Larson:  
 That is what I am suggesting exactly, and that's where it ties back into spontaneous remission from disease. I do see an absolute tie-in right there, and it comes from looking at reality from a quantum point of view, and that's where I go to Dr. Yasunori Nomura at UC Berkeley, because when I was talking with him in an interview, he really clarified it for me, explaining that if you look at time as you know, the universe is really having no beginning and no ending, which is very much what indigenous people have said. Then what you're looking at is we live in a small branch of a complete quantum state, and so we know what's going on in our immediate vicinity, but everything else that we're not looking at is a little fuzzy, so it might be changing.

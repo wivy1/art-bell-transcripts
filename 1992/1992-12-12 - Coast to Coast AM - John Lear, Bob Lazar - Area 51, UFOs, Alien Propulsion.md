@@ -288,7 +288,7 @@ Ah, there's a fellow named Dwayne John who sent me a fax, and there are a number
 Well, I don't think they've kept quiet. I think all the three networks have been down there and gotten film. But you know, you can just take so much film of lights in the sky. They're obviously strange, but there's no way you can prove they're extraterrestrial. I believe they are. I believe the Ed Walters story. There's a lot of people who've tried to discredit him, but there's an answer for all their arguments that are brought up. But oddly enough, nothing's been happening down in Gulf Breeze for about the last six months, unless it just started happening in the past few weeks.
 
 [00:38:07] Art Bell:  
-All right. I remember John an NBC report one night. I think it was Connie Chung, and it may have been in Tokyo, and they only showed it once, and they would never show it again, despite a lot of requests. But by golly, there was a saucer something in the sky, behind Connie Chung. I think it was Connie Chung, the reporter. And do you recall hearing any anything about that?
+All right. I remember, John, an NBC report one night. I think it was Connie Chung, and it may have been in Tokyo, and they only showed it once, and they would never show it again, despite a lot of requests. But by golly, there was a saucer something in the sky, behind Connie Chung. I think it was Connie Chung, the reporter. And do you recall hearing any anything about that?
 
 [00:38:30] John Lear:  
 I don't remember that specific one, but there have occasionally been reports like that. But you don't usually see it on the major networks in a news format. You usually see it on the shows like Sightings and Unsolved Mysteries and that type of stuff.

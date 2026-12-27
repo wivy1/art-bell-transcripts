@@ -1684,7 +1684,7 @@ You know, I might have my computer on. It might be doing it.
 Okay.
 
 [02:18:31] Caller 12:  
-But I'm a talented comedian and writer from Chicago. I've written for the Chicago Tribune, and I know Stephen that you couldn't possibly take ideas from us to you because you'd be overwhelmed by the responses with the listeners to our show, but as an honor to our show, I was wondering if I could give you my email address and if you would let me run a comedy idea for a movie I had past you by contacting me.
+But I'm a talented comedian and writer from Chicago. I've written for the Chicago Tribune, and I know, Stephen, that you couldn't possibly take ideas from us to you because you'd be overwhelmed by the responses with the listeners to our show, but as an honor to our show, I was wondering if I could give you my email address and if you would let me run a comedy idea for a movie I had past you by contacting me.
 
 [02:19:01] Stephen Simon:  
 Well, that's up, Art. How do you feel about that?

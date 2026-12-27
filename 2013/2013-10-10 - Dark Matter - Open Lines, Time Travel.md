@@ -942,7 +942,7 @@ I do. That I remember it was at the North Pole. I didn't remember the helicopter
 Well, it was like, well, they just actually flew the prototype about six months ago. It's actually a fan ducted fan jetpack. They call it a jetpack because it's jets jets of air, and they just flew it with a dummy. By the way, a real dummy, not like a
 
 [01:06:31] Art Bell:  
-Well. All right, I raise sir the same objection, and that is fine if there's a hole at the North Pole down into the center of the Earth. Great, but whether it's a jetpack or a helicopter, you're going to run out of air or fuel before you get anywhere near the center of the Earth,
+Well. All right, I raise, sir, the same objection, and that is fine if there's a hole at the North Pole down into the center of the Earth. Great, but whether it's a jetpack or a helicopter, you're going to run out of air or fuel before you get anywhere near the center of the Earth,
 
 [01:06:48] Caller 19 (John):  
 And the guy was blind.

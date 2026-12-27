@@ -1772,7 +1772,7 @@ Yes.
 And it was like a magnet had latched onto my heels and pulled me straight down. It was one of the craziest experiences I think I've ever had.
 
 [02:35:56] Art Bell:  
-This sir is a recurring theme tonight. Those who mock seem to well not make out too well.
+This, sir, is a recurring theme tonight. Those who mock seem to well not make out too well.
 
 [02:36:02] Caller 24 (Jason):  
 It seems to be that way, definitely.

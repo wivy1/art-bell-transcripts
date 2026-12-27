@@ -707,7 +707,7 @@ Unbelievable thunderstorms hit St. Louis and hit all different areas of the coun
 Know it. Now here's something I'm worried about, Whitley, and I know you're not a forecaster, and you have no way of knowing which way this totally mixed up system is going to go. Nobody knows; it's chaos. But I'm here in the desert, and as you know, in the summer near Death Valley, our temperatures well, they can hover between one fifteen and one twenty at its worst. Now, there wouldn't be a whole lot of change that would be required in an upward movement, kind of way, Whitley, to make this area uninhabitable for human beings.
 
 [01:28:12] Whitley Strieber:  
-That's right. That's absolutely correct. And you can have a situation that can develop in in. I think Art that it's actually a little farther south of you. I think that the places to be worried about are more like Tucson and Phoenix because they are, or if you want to be really concerned, Central India has a couple of times in the past few years approached the 130 mark, which is where the human 127, 130, where the human body becomes unable to process the heat.
+That's right. That's absolutely correct. And you can have a situation that can develop in in. I think, Art, that it's actually a little farther south of you. I think that the places to be worried about are more like Tucson and Phoenix because they are, or if you want to be really concerned, Central India has a couple of times in the past few years approached the 130 mark, which is where the human 127, 130, where the human body becomes unable to process the heat.
 
 [01:28:51] Art Bell:  
 Right.

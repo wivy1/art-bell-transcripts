@@ -168,7 +168,7 @@ Alzheimer's will do much same thing.
 Exactly. Well, Alzheimer's, which attacks all different parts of the brain, is probably one of the things it's attacking is your hippocampus and your right frontal lobe and all these aspects of consciousness which cause you to you know have a deterioration of sense of self. So again, for the person with Alzheimer's, when they die, are they going to live forever in that sort of Alzheimer stupor? Are they going to go back to before they had the Alzheimer's? And even then, are they going to go back a year before, ten years before? I mean, all humans are a work in progress. Some of us go from being hardened criminals to, you know, to saints. Some of us go from being, you know, we want to pursue music, and ten years later we don't care about music. We're interested in law. We have a change in every kind of preference.
 
 [00:26:28] Art Bell:  
-Well, many believe Matthew that we have something called a soul, which transcends these mental abilities that you're talking about right now, or mental. Right. I'm not sure what the right word is, but in other words, that we have a soul that transcends this, and we have not proven or disproven the existence of a soul as of yet.
+Well, many believe, Matthew, that we have something called a soul, which transcends these mental abilities that you're talking about right now, or mental. Right. I'm not sure what the right word is, but in other words, that we have a soul that transcends this, and we have not proven or disproven the existence of a soul as of yet.
 
 [00:26:55] Matthew Alper:  
 But if the soul implies identity, then how can we suggest that there's an eternal soul when identity is contingent?

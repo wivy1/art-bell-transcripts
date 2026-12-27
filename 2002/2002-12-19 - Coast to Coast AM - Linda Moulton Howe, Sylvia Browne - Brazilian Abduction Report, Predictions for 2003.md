@@ -1067,7 +1067,7 @@ Uh huh. Five or six years.
 Okay.
 
 [01:30:59] Art Bell:  
-Let's talk a little bit about continuing to talk about death. You, what is predetermined death time? I don't know. For example, I'm not sure Sylvia that I would want to know when I'm going to die. But it is eminently possible to know exactly when you're going to die, is it not?
+Let's talk a little bit about continuing to talk about death. You, what is predetermined death time? I don't know. For example, I'm not sure, Sylvia, that I would want to know when I'm going to die. But it is eminently possible to know exactly when you're going to die, is it not?
 
 [01:31:21] Sylvia Browne:  
 Sure. The amazing thing is we all have five exit points. Now you could say to me, why do we have five? But if I had seven, you'd say why seven?" I said the same thing. We all have five times in which we could go, but usually the final time is that's it. You know, it's like a near-death experience, and you decided not to go. But at the end of it, then you finally do go. I mean, that's
@@ -1955,7 +1955,7 @@ Hold on, Sylvia. We'll be right back. It is bottom of the hour. I'm Art Bell.
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:25:37] Art Bell:  
-Ah, that poor fellow couldn't quite get his question out, but he did get out the issue of the Nephilim. And you know, when you think about it, in an instant, God did change it all, didn't He? He saw what He saw, and it wasn't good, and He didn't like the mix. And in essence, for all at that instant, at that moment, times came to an end. All right, for a final segment here once again is Sylvia Browne. Is there anything Sylvia that we have should have covered tonight that we've somehow missed?
+Ah, that poor fellow couldn't quite get his question out, but he did get out the issue of the Nephilim. And you know, when you think about it, in an instant, God did change it all, didn't He? He saw what He saw, and it wasn't good, and He didn't like the mix. And in essence, for all at that instant, at that moment, times came to an end. All right, for a final segment here once again is Sylvia Browne. Is there anything, Sylvia, that we have should have covered tonight that we've somehow missed?
 
 [02:26:18] Sylvia Browne:  
 No, I just was you know interested in about my book, but other than that, no. I think we've done a marvelous job, and I'm so sorry that you are. Well, I'm not sorry. I mean, I'm sorry for the people that you're retiring.

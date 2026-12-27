@@ -2619,7 +2619,7 @@ Bielek, yeah. So, so many of these things have to do with electricity.
 Yes,
 
 [02:44:53] Caller 40 (Mitch, the Magic Christian):  
-And I know that you've had jobs. We sir are electrical beings ourselves, right? We have a right. We have a measurable, measurable non-electricity.
+And I know that you've had jobs. We, sir, are electrical beings ourselves, right? We have a right. We have a measurable, measurable non-electricity.
 
 [02:45:01] Art Bell:  
 Where are we headed?

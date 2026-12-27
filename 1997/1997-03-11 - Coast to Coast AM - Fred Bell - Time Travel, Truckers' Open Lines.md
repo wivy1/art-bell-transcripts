@@ -4538,7 +4538,7 @@ Whoa! After a month.
 Hey,
 
 [03:20:12] Caller 59:  
-I've been researching Art Al Bielek's thing.
+I've been researching, Art, Al Bielek's thing.
 
 [03:20:14] Art Bell:  
 Yes, sir.

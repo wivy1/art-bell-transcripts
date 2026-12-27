@@ -1379,7 +1379,7 @@ It was the end of July. It was the July again. My mind is. This is a little bit 
 Yeah.
 
 [02:26:58] Jack Shulman:  
-Yeah. It was. I believe it was July 31st, and the date on it was July 31st. So the perception that the consultant had was that in fact it was being placed on a specific duty, from approximately March 13th to 14th, in essence, protecting something from what I think Linda you and others have suggested was a UFO flyby.
+Yeah. It was. I believe it was July 31st, and the date on it was July 31st. So the perception that the consultant had was that in fact it was being placed on a specific duty, from approximately March 13th to 14th, in essence, protecting something from what I think, Linda, you and others have suggested was a UFO flyby.
 
 [02:27:21] Linda Moulton Howe:  
 Well, that was your story to me on tape from the consultant, meaning that the consultant had told you upon looking at the fax or hearing about the fax that. Correct. So it was your consultant's testimony.

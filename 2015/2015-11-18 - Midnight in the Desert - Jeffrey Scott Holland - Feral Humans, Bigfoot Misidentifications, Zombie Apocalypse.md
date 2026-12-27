@@ -1822,7 +1822,7 @@ Sure. Sure. Why not? You're happy to do it. You're a feral human.
 Yes, I am
 
 [01:51:27] Art Bell:  
-For real? Because we've heard sir that feral humans really can't talk, and you're saying that's wrong.
+For real? Because we've heard, sir, that feral humans really can't talk, and you're saying that's wrong.
 
 [01:51:37] Caller 15:  
 I'm saying that's wrong.

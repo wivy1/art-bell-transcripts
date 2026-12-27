@@ -2454,7 +2454,7 @@ No.
 Okay. I Had been Told
 
 [02:06:28] Art Bell:  
-Narcolepsy sir is a, I believe a, an illness where people are prone to falling asleep right in the middle of their daily activities, being at work, that kind of thing.
+Narcolepsy, sir, is a, I believe a, an illness where people are prone to falling asleep right in the middle of their daily activities, being at work, that kind of thing.
 
 [02:06:38] Caller 22 (Paul):  
 Right, but I was told because I had the sleep paralysis for quite a long time, and I was told that it's like another form of narcolepsy. It's actually a mild form of epilepsy.

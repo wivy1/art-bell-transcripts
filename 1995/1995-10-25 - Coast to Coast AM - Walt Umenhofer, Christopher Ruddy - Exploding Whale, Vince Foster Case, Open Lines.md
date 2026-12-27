@@ -1402,7 +1402,7 @@ Sure.
 Than I was getting out of the magazines that I was subscribing to.
 
 [01:52:29] Art Bell:  
-There are there are, sir similarities in the way the Washington Post had to doggedly pursue under criticism the story. Now that is what is happening here. Now how long has the press been in this condition? I don't know. Is it laziness?
+There are there are, sir, similarities in the way the Washington Post had to doggedly pursue under criticism the story. Now that is what is happening here. Now how long has the press been in this condition? I don't know. Is it laziness?
 
 [01:52:46] Caller 14:  
 I don't know. Back in those days, I think you know nobody wanted to report on what Kennedy was doing because it was the zeitgeist of the spirit of the times in those days was that we leave the president alone, the dirty things about the president alone, going all the way back to to

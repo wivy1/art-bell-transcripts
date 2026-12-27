@@ -2178,7 +2178,7 @@ So then, to me, again, the concept of the grid was one part goes down, the rest 
 That's right. That's right, and the only way to prevent this is to, A, use less, and, B, produce more. And producing more, in my book, means hey, get your you know get your own first. All right, put solar up on your house. If you do this, then when the grid goes out, if you have some batteries in there, you won't even know it happened.
 
 [02:37:08] Art Bell:  
-Okay, well then, to me, this means Richard that the entire concept of the saving concept of the grid is really its Achilles' heel as well.
+Okay, well then, to me, this means, Richard, that the entire concept of the saving concept of the grid is really its Achilles' heel as well.
 
 [02:37:19] Richard Perez:  
 Well, yeah, that's true.

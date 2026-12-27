@@ -2749,7 +2749,7 @@ Yes.
 And as you look at it,
 
 [02:32:04] Art Bell:  
-You don't. That sir is not in dispute.
+You don't. That, sir, is not in dispute.
 
 [02:32:06] Caller 31:  
 Well, the thing is, is that when you expand it and look at it, you don't see anything stuck there.

@@ -500,7 +500,7 @@ Including a lot for farmers.
 Oh my God! Put this country back to work. We could grow our own fuel. It makes material that we can tap paper without cutting the trees.
 
 [00:52:38] Art Bell:  
-Well, I always thought Merle that the first time a Democrat achieved office, whoever it was, you know, after the Reagan years and so forth and so on, Bush, when a Democrat finally got to office, they'd probably legalize pot or at least decriminalize it. But here came this President Clinton who got himself in a political jam over you know well I took a mouthful or a pot or something and never inhaled. Somehow got himself in trouble over that to the point where he couldn't do anything.
+Well, I always thought, Merle, that the first time a Democrat achieved office, whoever it was, you know, after the Reagan years and so forth and so on, Bush, when a Democrat finally got to office, they'd probably legalize pot or at least decriminalize it. But here came this President Clinton who got himself in a political jam over you know well I took a mouthful or a pot or something and never inhaled. Somehow got himself in trouble over that to the point where he couldn't do anything.
 
 [00:53:12] Merle Haggard:  
 You know, sometimes I wonder, in reality, just how much authority a president has now. And does he, the first day in office, do they take him in a little room and set him down? And then I look. This is what's going to happen. Here's the real rules of the road. Here's the real world. Here's how nature actually works.

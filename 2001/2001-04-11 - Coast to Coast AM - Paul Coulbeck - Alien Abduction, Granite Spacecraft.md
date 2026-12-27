@@ -2720,7 +2720,7 @@ Oh, you mean here on Earth?
 Yeah.
 
 [02:43:59] Art Bell:  
-An archaeological site that Paul that might tell her the most here on Earth is what she's asking.
+An archaeological site that, Paul, that might tell her the most here on Earth is what she's asking.
 
 [02:44:05] Paul Coulbeck:  
 No, I'm not really sure of that yet. I'm still looking for those myself.

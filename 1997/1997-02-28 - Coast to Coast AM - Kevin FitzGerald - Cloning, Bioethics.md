@@ -930,7 +930,7 @@ All right, doctor, hold on. We're at the bottom of the hour. We'll be right back
 I'm Art Bell, and my guest is Dr. Kevin FitzGerald from Loyola University, a geneticist, bioethicist, and Jesuit priest. How's that for a combo? Back to him in a moment.
 
 [01:51:05] Art Bell:  
-Back now to Dr. FitzGerald, Doctor from Diane in Los Angeles, who says her aunt developed breast cancer and had to have a mastectomy. Now they told her after the tumors were tested that she had five separate kinds of cancer at the same time. How is that possible?
+Back now to Dr. FitzGerald, Doctor, from Diane in Los Angeles, who says her aunt developed breast cancer and had to have a mastectomy. Now they told her after the tumors were tested that she had five separate kinds of cancer at the same time. How is that possible?
 
 [01:51:29] Kevin FitzGerald:  
 Wow, I mean that that's that's very rare. Possible in the sense that if she had had at some point an exposure to some kind of carcinogenic agent, you know, it could have been a chemical, could have been a radiation or something like that. Obviously, very powerful one, perhaps could have done something like that. Five separate tumors, all unique, I presume. That that that is rare. That's one way. The other is some people who have a genetic predisposition to getting cancer will get multiple different types of cancer. But this family doesn't sound like that's the situation because I gather that's a unique situation in their family that the mother got these five different types. So that's it's really amazing.

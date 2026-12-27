@@ -2207,7 +2207,7 @@ How then do you account for the increased skin cancer?
 Well, I think we're having increased reports of it. I'm not sure that the amount of skin cancer is actually increasing.
 
 [01:54:02] Art Bell:  
-There was also a report that men, cancer for men since World War II, all cancers have increased non-smoking related Wayne by 300% since World War II.
+There was also a report that men, cancer for men since World War II, all cancers have increased non-smoking related, Wayne, by 300% since World War II.
 
 [01:54:15] Wayne Green:  
 Right now, if you'll read some of the books, you'll find that this ties right in with the increase of dioxin and the increase in fluorides in our water, and that these go hand in hand. And our water is being fluorided all over the country, and the result of this seems to be an increase in cancer all over the country. And of course, dioxin has been put into our groundwater everywhere.

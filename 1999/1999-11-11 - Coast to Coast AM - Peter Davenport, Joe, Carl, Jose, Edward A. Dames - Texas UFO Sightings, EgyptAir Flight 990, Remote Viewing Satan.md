@@ -11,7 +11,7 @@ From the high desert and the Great American Southwest, I bid you all good evenin
 Thank you, Art. Greetings from Seattle once again. Boy, am I looking forward to this program tonight. This is the type of I know we've done a lot of programs together, but I think this is going to be a very, very interesting one for our listeners. You know, as I was sitting here during the first part of the program listening, it occurred to me that if we're not careful, there's going to be a rating system imposed on radio programs before we know it.
 
 [00:05:19] Art Bell:  
-I know I've thought that about my program Peter for a long time now. They're going to get me. It's just a matter of time. But that's all right. Until then, I'll have fun.
+I know I've thought that about my program, Peter, for a long time now. They're going to get me. It's just a matter of time. But that's all right. Until then, I'll have fun.
 
 [00:05:27] Peter Davenport:  
 I have similar concerns every once in a while, but it occurs to me that we may have a few listeners who to get through these UFO programs may need a sedative or two, whether prescribed by their physician or their favorite bartender. I don't know, but tonight's program, if they're going to sit through this one, they might want to make sure they have a refill on that prescription and a designated driver, because I think we've got we put together a pretty good program. And

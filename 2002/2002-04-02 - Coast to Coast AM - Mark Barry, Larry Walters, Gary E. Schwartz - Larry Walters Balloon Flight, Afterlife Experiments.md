@@ -1454,7 +1454,7 @@ All the computers, the eggs scattered around the world, reporting back to the co
 Yes.
 
 [01:31:17] Art Bell:  
-Did you see the graphs, Professor of the 9/11 event? And did you see them begin to go off the chart four hours prior to the event itself, and then for hours after the event itself, these are random number computers reporting back. Really, we believe they believe monitoring consciousness, the mass consciousness out there, and the fact that they started to go off the graph four hours prior to the event is so incredibly intriguing and mind-boggling in what it suggests about space and time and all kinds of things that I just wonder how that how you reacted to all of that.
+Did you see the graphs, Professor, of the 9/11 event? And did you see them begin to go off the chart four hours prior to the event itself, and then for hours after the event itself, these are random number computers reporting back. Really, we believe they believe monitoring consciousness, the mass consciousness out there, and the fact that they started to go off the graph four hours prior to the event is so incredibly intriguing and mind-boggling in what it suggests about space and time and all kinds of things that I just wonder how that how you reacted to all of that.
 
 [01:32:05] Gary E. Schwartz:  
 Well, one of the amazing discoveries that we report in the Afterlife Experiments book is that every now and then these mediums in the laboratory would literally see the future before it happened. We call them, you know, you've heard the term precognitive dreams or precognitive experiences.

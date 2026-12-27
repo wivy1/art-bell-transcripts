@@ -479,7 +479,7 @@ Many, many.
 You actually do make a connection to people. So you know, thought has form. Thought has substance, and prayer is the same exact thing. So when you can pray for something good, and you can actually have the intention for something bad.
 
 [00:57:52] Art Bell:  
-Oh, I do believe Ralph that we're connected. I think there's even science that backs it up. You know, this quantum entanglement business would suggest that even particles can become entangled with each other. So why not people? We're far more complicated.
+Oh, I do believe, Ralph, that we're connected. I think there's even science that backs it up. You know, this quantum entanglement business would suggest that even particles can become entangled with each other. So why not people? We're far more complicated.
 
 [00:58:13] Ralph Sarchie:  
 Sure.

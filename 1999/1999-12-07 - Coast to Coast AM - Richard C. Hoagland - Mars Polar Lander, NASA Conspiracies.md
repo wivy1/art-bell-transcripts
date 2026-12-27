@@ -568,7 +568,7 @@ Why send?
 Why send people home? Were there really two guys programming stuff to one of the Mars spacecraft who had nothing to do with NASA?
 
 [00:51:40] Richard C. Hoagland:  
-See, what I would like is for the honest folks who are listening, and we know Art that the honest people in NASA who would not be caught dead appearing with me anywhere, do listen. I know
+See, what I would like is for the honest folks who are listening, and we know, Art, that the honest people in NASA who would not be caught dead appearing with me anywhere, do listen. I know
 
 [00:51:50] Art Bell:  
 They do. Yeah.

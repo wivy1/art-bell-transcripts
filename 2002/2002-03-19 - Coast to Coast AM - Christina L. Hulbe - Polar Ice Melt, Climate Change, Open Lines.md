@@ -930,7 +930,7 @@ Mm-hmm.
 These days, I watch a lot of that. I.
 
 [01:51:28] Art Bell:  
-The Fox News sir just did a big report on everything we've been talking about tonight on the Arctic
+The Fox News, sir, just did a big report on everything we've been talking about tonight on the Arctic
 
 [01:51:37] Caller 9:  
 On the really.
