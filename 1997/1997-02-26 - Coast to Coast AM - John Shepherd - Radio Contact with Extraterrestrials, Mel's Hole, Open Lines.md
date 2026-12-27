@@ -434,7 +434,13 @@ Yes, they have. A matter of fact, here's an interesting story related to that, a
 And there is a photograph on the website of your grandma and grandpa with you there. It looks like you've already absorbed half the living room to me.
 
 [00:39:00] John Shepherd:  
-That's correct. Uh-huh. And they're kind of they got one side, the TV's got the other side, and equipment's got the rest. It's pretty much that's what it is. And there was even lab equipment and microscopes and other things in the entryway between the living room and dining room.
+That's correct.
+
+[00:39:01] Art Bell:  
+Uh-huh.
+
+[00:39:02] John Shepherd:  
+And they're kind of they got one side, the TV's got the other side, and equipment's got the rest. It's pretty much that's what it is. And there was even lab equipment and microscopes and other things in the entryway between the living room and dining room.
 
 [00:39:16] Art Bell:  
 I mean, surely people would come over and ask your grandparents whether you had lost your mind, or whether they had lost theirs, or worried about an explosion, or I mean, when you look at all of this equipment, John, to be honest with you, because of I understand the frequencies you're working with, everything is so gigantic that, I mean, to the average person, John, it looks like a madman's laboratory.
@@ -1567,7 +1573,19 @@ Salem, Oregon.
 And I'm wondering if there's a radio out there, maybe with a Select-A-Tenna, that I might be able to receive it during the day, if that's possible.
 
 [02:17:34] Art Bell:  
-I'm not so sure that Salem, Oregon would be an appropriate place to try to get KSFO. Mm-hmm. But there should be lots of alternatives for you there. For example, how about KYKN? Mm-hmm. 1430 on the dial in Salem, Oregon.
+I'm not so sure that Salem, Oregon would be an appropriate place to try to get KSFO.
+
+[02:17:40] Caller 17 (Dan):  
+Mm-hmm.
+
+[02:17:42] Art Bell:  
+But there should be lots of alternatives for you there. For example, how about KYKN?
+
+[02:17:50] Caller 17 (Dan):  
+Mm-hmm.
+
+[02:17:51] Art Bell:  
+1430 on the dial in Salem, Oregon.
 
 [02:17:55] Caller 17 (Dan):  
 Yeah, I think I'm getting you on KEX right now. That's Portland, right?
@@ -1771,7 +1789,13 @@ Really? Because it just doesn't seem possible that there's anything else. I mean
 Why?
 
 [02:32:44] Caller 23:  
-Why? Mhm. The only reason why I'd say that is...
+Why?
+
+[02:32:44] Art Bell:  
+Mhm.
+
+[02:32:46] Caller 23:  
+The only reason why I'd say that is...
 
 [02:32:48] Art Bell:  
 I mean, all those little pinpoints of light out there, they're stars.

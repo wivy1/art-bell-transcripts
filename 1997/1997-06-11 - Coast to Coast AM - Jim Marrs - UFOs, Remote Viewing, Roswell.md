@@ -1565,10 +1565,28 @@ Let's see.
 It's a Russian woman, Colonel Marina Popovich.
 
 [02:33:08] Art Bell:  
-Okay. Let's see. Where is she? Oh, you've got some really good crop circle photos in here too, don't you? Mm-hmm. I'll be doggone. I'm still looking. Oh, here it is. Yeah. Here it is. I'm going to see if I can get that. Let me try and get that up there for the internet viewers to see. It may be kind of hard to see, but this is a photograph of the object that was there apparently just before they lost touch with the spacecraft. And, God, that's interesting. I wonder what that was. Something obviously is coming up to meet spacecraft that are trying to probe Mars. All right. Okay, there we got it. Just absolutely incredible. How did you happen to get that? The that photograph?
+Okay. Let's see. Where is she? Oh, you've got some really good crop circle photos in here too, don't you?
 
-[02:34:03] Jim Marrs:  
-Yes, sir. It was part of a news article that appeared in the I think the credits right here, San Francisco Chronicle, back in '91, I think it was.
+[02:33:19] Jim Marrs:  
+Mm-hmm.
+
+[02:33:20] Art Bell:  
+I'll be doggone. I'm still looking. Oh, here it is.
+
+[02:33:23] Jim Marrs:  
+Yeah.
+
+[02:33:23] Art Bell:  
+Here it is. I'm going to see if I can get that. Let me try and get that up there for the internet viewers to see. It may be kind of hard to see, but this is a photograph of the object that was there apparently just before they lost touch with the spacecraft. And, God, that's interesting. I wonder what that was. Something obviously is coming up to meet spacecraft that are trying to probe Mars. All right. Okay, there we got it. Just absolutely incredible. How did you happen to get that?
+
+[02:34:02] Jim Marrs:  
+The... that photograph?
+
+[02:34:03] Art Bell:  
+Yes, sir.
+
+[02:34:04] Jim Marrs:  
+It was part of a news article that appeared in the I think the credits right here, San Francisco Chronicle, back in '91, I think it was.
 
 [02:34:13] Art Bell:  
 Okay, I'm going to have to see what I can do about getting hold of that myself. So many calls, a little time. East of the Rockies, you're on the air. Whoops, would have been west of the Rockies. You're on the air with Jim Marrs. Hi.

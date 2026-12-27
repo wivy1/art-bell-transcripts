@@ -305,7 +305,31 @@ Then you are telling me. I'm trying to grasp this. That in 2012 we will be in th
 Yes. Yeah. Yeah. Imagine that there's an etheric wind blowing forth from the galactic center, and the door that opens us to that etheric wind, which can offer the opportunity for growth, is the solstice doorway. So when the December solstice sun comes into convergence with the galactic center, and the Maya, by the way, were observing this convergence happening in the sky 2,000 years ago. They were observing the December solstice sun slowly moving towards the Milky Way, and they were projecting forward to the year we call 2012 and calling it a time of rare alignment.
 
 [00:35:34] Art Bell:  
-But all right, here's a clincher question, not clincher perhaps, but interesting. How the hell would the Maya know? I mean, their calendar is only, what, 100 years BC or something? Uh huh. All right, so we're talking about a 26,000-year cycle of which the Maya only had a very, very small portion to observe, cycles within cycles. But how would they know what would occur at the 26,000-year point, or how could they? Yeah. Even they weren't around 26,000. How could they even have mythology to deal with that?
+But all right, here's a clincher question, not clincher perhaps, but interesting. How the hell would the Maya know? I mean, their calendar is only, what, 100 years BC or something?
+
+[00:35:46] John Major Jenkins:  
+Uh huh.
+
+[00:35:47] Art Bell:  
+All right, so we're talking about a 26,000-year cycle of which the Maya only had a very, very small portion to observe, cycles within cycles. But how would they know what would occur at the 26,000-year point, or how could they
+
+[00:36:05] John Major Jenkins:  
+Yeah.
+
+[00:36:06] Art Bell:  
+Even...
+
+[00:36:06] John Major Jenkins:  
+Because they weren't around 26,000 years ago.
+
+[00:36:08] Art Bell:  
+How could they even have mythology to deal
+
+[00:36:10] John Major Jenkins:  
+Yeah.
+
+[00:36:10] Art Bell:  
+With that?
 
 [00:36:11] John Major Jenkins:  
 Well, they were challenged to interpret it, and I think the interpretation is sort of straightforward. Like even if we don't know anything about it, if we know that the galactic center is the heart and source, the Maya called it the womb of the Great Mother.

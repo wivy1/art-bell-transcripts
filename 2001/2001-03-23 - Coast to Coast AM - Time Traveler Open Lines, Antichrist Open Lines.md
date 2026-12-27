@@ -3346,7 +3346,19 @@ Well, it's a matter of who told them. But I was told this by Gabriel.
 The old Gabriel, the one with the horn, huh?
 
 [02:26:49] Caller 24:  
-Yes. Huh. Who is present on this earth at this time, preparing to complete his assigned task for the end. Mm-hmm. And basically, he explained to me that I had a certain responsibility and job to do, and that at the time that I am set to do it, I will then take upon myself the solar sails filled with light, such as his own,
+Yes.
+
+[02:26:50] Art Bell:  
+Huh.
+
+[02:26:51] Caller 24:  
+Who is present on this earth at this time, preparing to complete his assigned task for the end.
+
+[02:26:58] Art Bell:  
+Mm-hmm.
+
+[02:27:00] Caller 24:  
+And basically, he explained to me that I had a certain responsibility and job to do, and that at the time that I am set to do it, I will then take upon myself the solar sails filled with light, such as his own,
 
 [02:27:23] Art Bell:  
 And you will simply ride away on the winds of time. Right?
@@ -4816,10 +4828,16 @@ So you even know when you're going to die? Because most gravestones say, "Oh boy
 I don't want to answer anything like that. In fact, that's the thing that makes this whole thing not worth even having gone through. I regret it the most. Space exploration goes, blow your mind.
 
 [03:15:33] Art Bell:  
-Really? Uh huh. How about Mars? What do we find out about Mars? I mean, right now we have all these hints that there's more to Mars. I say what Mars? Right?
+Really?
 
-[03:15:41] Caller 37:  
-Well, I don't want to give any timeline, but somewhere down the line, Mars will be a past memory. We'll be on to much bigger things in space.
+[03:15:34] Caller 37:  
+Uh huh.
+
+[03:15:35] Art Bell:  
+How about Mars? What do we find out about Mars? I mean, right now we have all these hints that there's more to Mars.
+
+[03:15:39] Caller 37:  
+I tell you what, Mars, right... Well, I don't want to give any timeline, but somewhere down the line, Mars will be a past memory. We'll be on to much bigger things in space.
 
 [03:15:54] Art Bell:  
 Really?

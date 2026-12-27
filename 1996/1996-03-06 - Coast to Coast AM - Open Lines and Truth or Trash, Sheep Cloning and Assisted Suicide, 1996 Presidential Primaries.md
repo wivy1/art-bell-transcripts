@@ -334,10 +334,16 @@ Yes, by all means, do that right away, sir.
 Hi, Art. I'm from Twin Cities in Minnesota, where KSTP radio.
 
 [00:38:09] Art Bell:  
-You bet, the
+You bet, the biggest.
 
-[00:38:10] Caller 6:  
-Biggest. Huh? The big one. The big one. That's right. I just wanted to call you and say something about this cloning business. I'm totally against it. I believe that every individual has their own right to exist in their own body, not to be cloned. If people clone, I mean, it'd be like creating a world full of slaves, almost.
+[00:38:11] Caller 6:  
+Huh?
+
+[00:38:12] Art Bell:  
+The big one.
+
+[00:38:12] Caller 6:  
+The big one. That's right. I just wanted to call you and say something about this cloning business. I'm totally against it. I believe that every individual has their own right to exist in their own body, not to be cloned. If people clone, I mean, it'd be like creating a world full of slaves, almost.
 
 [00:38:29] Art Bell:  
 Well, they could be slaves. Now it depends on what you think they are. Now you're against the idea, but let's talk about what you think they are. If there was an exact duplicate made of you, what would that be? Would that be a human being with all the rights and with the soul of an individual, or would that be some cheap imitation of you, without a soul and any right to even exist?
@@ -1969,10 +1975,22 @@ Which was a very vague law, and we went and they.
 Good.
 
 [01:56:14] Caller 43 (Dolores):  
-They had no law in Oregon where you cannot you cannot force them to take you to court. The agency had to introduce anything into juvenile court. Huh. So we had to go to a U.S. district court in order for them to take us to court. 110 days, we went to court after my children had been battered severely in foster care, and it was documented. The children's doctors came to court, proved we didn't do it. The judge gave us full custody, ordered the agency to immediately put the children back in our possession. We were called back into court. I mean, we were called back into the prosecutor's office. Six weeks later, my children were severely emotionally traumatized, and the prosecutor said that they didn't want me talking about my book. They didn't want me to rewrite it. That to ensure that I did not cause him any problems, they were going to split custody with the state of Oregon and ourselves, me and my husband. Wow! And then they ordered us to get out of Oregon. We did.
+They had no law in Oregon where you cannot you cannot force them to take you to court. The agency had to introduce anything into juvenile court.
+
+[01:56:24] Art Bell:  
+Uh-huh.
+
+[01:56:25] Caller 43 (Dolores):  
+So we had to go to a U.S. district court in order for them to take us to court. 110 days, we went to court after my children had been battered severely in foster care, and it was documented. The children's doctors came to court, proved we didn't do it. The judge gave us full custody, ordered the agency to immediately put the children back in our possession. We were called back into court. I mean, we were called back into the prosecutor's office. Six weeks later, my children were severely emotionally traumatized, and the prosecutor said that they didn't want me talking about my book. They didn't want me to rewrite it. That to ensure that I did not cause him any problems, they were going to split custody with the state of Oregon and ourselves, me and my husband.
+
+[01:57:11] Art Bell:  
+Wow!
+
+[01:57:12] Caller 43 (Dolores):  
+And then they ordered us to get out of Oregon. We did.
 
 [01:57:15] Art Bell:  
-And you did.
+And you did. All right.
 
 [01:57:16] Caller 43 (Dolores):  
 We went to Missouri. They tracked us to Missouri.
@@ -2428,7 +2446,13 @@ All right. On my truth or trash line, you are on the air. Hello.
 Yeah, I got a story for you, Art.
 
 [02:13:55] Art Bell:  
-What is your first name? Owen. Owen, and where are you, Owen?
+What is your first name?
+
+[02:13:56] Caller 57 (Owen):  
+Owen.
+
+[02:13:57] Art Bell:  
+Owen, and where are you, Owen?
 
 [02:13:58] Caller 57 (Owen):  
 Princeton, Minnesota.
@@ -2533,10 +2557,22 @@ No, I wouldn't have.
 No, you would have put it in formaldehyde, or you would have just
 
 [02:16:08] Caller 59:  
-I would have taken it to the taxidermist, probably.
+No, I would have taken it to the taxidermist, probably.
 
 [02:16:11] Art Bell:  
-Yeah. Yeah. Had it stuffed? Uh huh. Uh huh. All right. Thank you very much. There's two for the truth. Gee, Owen is doing very well here, west of the Rockies. You're on the air, Owen's fish story.
+Yeah?
+
+[02:16:12] Caller 59:  
+Yeah.
+
+[02:16:12] Art Bell:  
+Had it stuffed?
+
+[02:16:13] Caller 59:  
+Uh huh.
+
+[02:16:14] Art Bell:  
+Uh huh. All right. Thank you very much. There's two for the truth. Gee, Owen is doing very well here, west of the Rockies. You're on the air, Owen's fish story.
 
 [02:16:22] Caller 60:  
 How you doing, Art?
@@ -3130,9 +3166,15 @@ Well, you may have a point there. You certainly may have a point there. I mean, 
 I think it's trash.
 
 [02:38:20] Art Bell:  
-You think it's trash? Okay, that's two for trash. Wildcard line, you're on the air. Doug, story, truth or trash? What do you think? No, west of the Rockies, truth or trash? True. True. All right, the next one's going to decide it, folks. That's it. We've got two for truth, and we've got two for trash. Doug's drunken Harpoon launch story in the Navy. Wildcard line, you're on the air. What do you think, truth or trash? Hello there. East of the Rockies, truth or trash?
+You think it's trash? Okay, that's two for trash. Wildcard line, you're on the air. Doug, story, truth or trash? What do you think? No, west of the Rockies, truth or trash?
 
-[02:38:55] Caller 79:  
+[02:38:33] Caller 79:  
+True.
+
+[02:38:34] Art Bell:  
+True. All right, the next one's going to decide it, folks. That's it. We've got two for truth, and we've got two for trash. Doug's drunken Harpoon launch story in the Navy. Wildcard line, you're on the air. What do you think, truth or trash? Hello there. East of the Rockies, truth or trash?
+
+[02:38:55] Caller 80:  
 Trash.
 
 [02:38:55] Art Bell:  
