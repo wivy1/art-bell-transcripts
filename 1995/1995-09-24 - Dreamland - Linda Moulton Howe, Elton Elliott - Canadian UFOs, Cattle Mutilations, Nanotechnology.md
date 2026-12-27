@@ -677,7 +677,7 @@ Minneapolis, Minnesota, and I like not to use it because it could be a cure for 
 All right, thank you. AIDS, you mentioned AIDS. We talked about AIDS. Absolutely, there is a pretty direct, immediate application for nanotechnology with regard to AIDS.
 
 [00:49:46] Elton Elliott:  
-With regard to AIDS, absolutely, I would think that should be one of the major areas of research once once we come up with an effective molecular assembly breakthrough. Would would would be simple. Would be simply to go through and to determine where that virus is in the body, what what the damaging effects it's doing on the cells, and simply stop that process. Now this is one of the areas where the Human Genome Project is going to help because it's going to get us give us a genetic blueprint of the body.
+With regard to AIDS, absolutely, I would think that should be one of the major areas of research once once we come up with an effective molecular assembly breakthrough. Would would would be simple. Would be simply to go through and to determine where that virus is in the body, what the damaging effects it's doing on the cells, and simply stop that process. Now this is one of the areas where the Human Genome Project is going to help because it's going to get us give us a genetic blueprint of the body.
 
 [00:50:15] Art Bell:  
 I understand the AIDS virus manages to attach itself almost in a incredibly perfect manner to the cells that it destroys. It's
@@ -767,7 +767,7 @@ Yes.
 I now a computer stores data in the binary code on a disk or on hard drive or whatever. And you're talking about downloading information from a human brain. And what I'm missing here is where has it ever been proven that that information is stored in the brain in hard form like that? Well, this is exactly what cells don't have. Yes or no binary code thing.
 
 [00:58:27] Elton Elliott:  
-This is exactly my concern. This is exactly my concern. When I said that a photograph of a sunset is not a sunset. It's an image of something. And and absolutely that absolutely our minds don't necessarily operate on on off switches. And of course on the other hand with the new work in DNA computers, and if you really want to look at it, which which don't operate on on off but operate off of the four amino acid bases that's in DNA. If you look at DNA, DNA is in a sense the computer that runs our bodies. So our bodies do operate on different processes.
+This is exactly my concern. This is exactly my concern. When I said that a photograph of a sunset is not a sunset. It's an image of something. And and absolutely that absolutely our minds don't necessarily operate on on off switches. And of course on the other hand with the new work in DNA computers, and if you really want to look at it, which don't operate on on off but operate off of the four amino acid bases that's in DNA. If you look at DNA, DNA is in a sense the computer that runs our bodies. So our bodies do operate on different processes.
 
 [00:59:01] Caller 7:  
 It runs a frog's body.

@@ -1156,7 +1156,7 @@ Well, I guess, but I obviously am a skeptic about it. But I think I am. I'm kind
 I do agree. I really do agree that somebody would be so convinced of something that just sort of grew and germinated on the internet that they would flee where they live. I know it's remarkable,
 
 [01:40:04] Caller 10:  
-And I'd kind of like to follow that mindset as it progresses throughout the next week. And who knows if he's right? We may never know. But if he's wrong, I'd kind of like to follow that progress and what what maybe truths he comes to.
+And I'd kind of like to follow that mindset as it progresses throughout the next week. And who knows if he's right? We may never know. But if he's wrong, I'd kind of like to follow that progress and what maybe truths he comes to.
 
 [01:40:23] Art Bell:  
 Well, we'll see what he has to say. That's for sure. All right, thank you very much. When you call, folks, people are requesting video. Don't do that. We don't accept video. We don't want to see you. We don't want you to see us. This is radio. We are an audio medium. So by all means, please do not try to bring up video when you call it. On top of that, it kind of interrupts the bandwidth.

@@ -2633,7 +2633,7 @@ Ah, his parentage. His parentage.
 His parentage.
 
 [03:06:14] Malachi Martin:  
-Parentage, yes. He's not. That's why when when one of our callers spoke about his being born, I said, No, I'm not saying that.
+Parentage, yes. He's not. That's why when one of our callers spoke about his being born, I said, No, I'm not saying that.
 
 [03:06:23] Art Bell:  
 Yeah, that he-

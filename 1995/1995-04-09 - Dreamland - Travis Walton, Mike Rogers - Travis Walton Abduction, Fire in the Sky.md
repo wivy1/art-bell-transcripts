@@ -711,7 +711,7 @@ Sure.
 And it made it possible for them to go out and conduct a real search.
 
 [00:35:05] Art Bell:  
-Which which they did. I guess the movie showed helicopters out.
+Which they did. I guess the movie showed helicopters out.
 
 [00:35:08] Mike Rogers:  
 Oh yeah, it was-

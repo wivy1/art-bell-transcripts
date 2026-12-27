@@ -1110,7 +1110,7 @@ Of course.
 We worked for the United Nations, National Security Council, other agencies.
 
 [01:32:44] Art Bell:  
-And what what is the mission at question here again?
+And what is the mission at question here again?
 
 [01:32:46] Edward A. Dames:  
 Mission is called the Near Earth Asteroid Rendezvous mission, and it is a spacecraft that was launched to rendezvous with a very large asteroid for the first time, and the last time they fired the rockets to maneuver this, the last time there was a burn,

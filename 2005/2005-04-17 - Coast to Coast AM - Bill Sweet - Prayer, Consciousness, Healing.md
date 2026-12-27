@@ -1115,7 +1115,7 @@ There still is a Spindrift, but it isn't as our experiments aren't as controlled
 But Bruce and John Klingbeil were essentially the driving force behind the organization during the period when the experiments were well controlled.
 
 [01:57:35] Bill Sweet:  
-He was the founders and the driving force behind Spindrift. Yes, that's right. And I think this problem they ran into, and you're talking about the suicides and everything. I think what what bothers people kind of like the movies that we all saw as kids, the Frankenstein movies. You know, the townsfolk would go up to the castle and burn it down because they didn't understand the experiments that Dr. Frankenstein was doing.
+He was the founders and the driving force behind Spindrift. Yes, that's right. And I think this problem they ran into, and you're talking about the suicides and everything. I think what bothers people kind of like the movies that we all saw as kids, the Frankenstein movies. You know, the townsfolk would go up to the castle and burn it down because they didn't understand the experiments that Dr. Frankenstein was doing.
 
 [01:57:55] Art Bell:  
 Right.

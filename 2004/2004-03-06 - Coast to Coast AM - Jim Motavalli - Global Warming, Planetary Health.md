@@ -1167,7 +1167,7 @@ And how this has been aggravated in recent years, where some of the most histori
 Are they really going to be able to handle it, or will they be underwater eventually?
 
 [01:38:03] Jim Motavalli:  
-I think they'll probably lose some of the land they reclaim from the sea, and people should remember that. Remember the idea of the Dutchman with his finger in the dike, and those dikes are there because they're a lot of what what constitutes land in Holland was reclaimed from the sea centuries ago and hundreds of years ago.
+I think they'll probably lose some of the land they reclaim from the sea, and people should remember that. Remember the idea of the Dutchman with his finger in the dike, and those dikes are there because they're a lot of what constitutes land in Holland was reclaimed from the sea centuries ago and hundreds of years ago.
 
 Moving on in our tour of the global problems, we could talk a little bit about island nations. And we sent a reporter named Dick Russell to Antigua and Barbuda, where he found that many of the resorts down there have lost beaches because beach erosion is a huge problem that's aggravated by global warming. When you have more storms and rising tides, you face losing beaches. I also reported on this in New Jersey, where you have large beach reclamation projects, where the Army Corps of Engineers comes in and dumps huge amounts of sand to reclaim lost beaches, and you're seeing this in island nations that don't have Army Corps of Engineers to solve this problem. I think one of the reasons you don't hear that much about this is some of these island countries are very dependent on tourism. If they publicize the fact that they are losing beaches, I think they would lose
 

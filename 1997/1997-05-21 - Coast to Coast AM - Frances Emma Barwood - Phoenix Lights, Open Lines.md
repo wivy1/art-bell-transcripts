@@ -56,7 +56,7 @@ A little friction.
 But the rest of the city council, you know, I would say that they're all, you know, they're really good, and you know, we all try to maintain a professional attitude when we're doing our job, and it's just at times.
 
 [00:08:45] Art Bell:  
-What what got you, Frances, to the city council? What got you in politics and motivated to begin doing things and become involved?
+What got you, Frances, to the city council? What got you in politics and motivated to begin doing things and become involved?
 
 [00:08:52] Frances Emma Barwood:  
 I kind of backed into it. Way back in 1985 or ’86, I was on a transportation subcommittee because of a road that was coming through with a freeway, and I found out after I had bought a house that the freeway was going to take a couple of feet of my front yard, and nobody would give me an answer.

@@ -613,7 +613,7 @@ Yes.
 I have heard, and I haven't seen real proof of it. I've just seen articles, you know, and anybody can write anything. But something to the effect that the blood cells of blacks and whites are are not exactly the same, and perhaps this intermixing is also a cause of sickle cell anemia because of the shape of the blood cells not being able to pass through the blood vessels properly.
 
 [00:38:31] Art Bell:  
-Incredible. Where where did you get that bit of twisted science?
+Incredible. Where did you get that bit of twisted science?
 
 [00:38:34] Caller 5:  
 Oh, Art, I couldn't tell. I read so many things, you know, that go through me, and I can't always remember authors.

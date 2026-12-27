@@ -1180,7 +1180,7 @@ It couldn't have been a meteorite because meteorites don't climb. Number one.
 Yeah, they sure don't.
 
 [01:43:58] Martin Caidin:  
-It can be any color. Number two, what what you saw and your dad saw, and I'm not putting you down with this at all. What you saw is exactly what you just described, and there's no other explanation for it without further information.
+It can be any color. Number two, what you saw and your dad saw, and I'm not putting you down with this at all. What you saw is exactly what you just described, and there's no other explanation for it without further information.
 
 [01:44:11] Art Bell:  
 Yeah.

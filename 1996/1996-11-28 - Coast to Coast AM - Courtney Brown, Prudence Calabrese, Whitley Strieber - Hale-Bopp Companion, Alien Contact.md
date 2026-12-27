@@ -1165,7 +1165,7 @@ It certainly does on quite a few levels.
 There's more.
 
 [01:39:24] Art Bell:  
-All right. Well, we'll get to it. Well, go ahead. What what more is there, ma'am?
+All right. Well, we'll get to it. Well, go ahead. What more is there, ma'am?
 
 [01:39:28] Caller 4:  
 Well, okay. When I remote viewed Hale-Bopp and his companion, I came in from the top. So looking at it from the top, the spikes were like flattened out, like you're looking down at it, and I went inside of it, and it is the most incredible, loving thing I have ever experienced in my life. It is love. It is life, and it is multifaceted, multi-leveled, and it is, in a sense, what I was told. It is us meeting us.

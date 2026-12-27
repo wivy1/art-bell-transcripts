@@ -1309,7 +1309,7 @@ You know, you might be right, Art. I wish I could say to you, oh no, no, no, it'
 Well, you're smart enough to consider at least what others seem to refuse to wish to consider, either because of societal pressure or because I don't know, because somehow it's all a done deal, and we laugh at these things, and we don't pay attention when people tell stories, and we don't even pay attention when we seemingly have proof. We just don't pay attention at all. So if it's what you say it is, it's going to be a done deal, and there's not going to be a thing we can do about it.
 
 [02:18:50] David Jacobs:  
-Yeah, you know, I fantasized about what's going to happen in the future and how how one of these days I'm going to be proven right and all the rest of that stuff. And but what I actually think is that if I'm ever proven right, nobody's going to care who said it first. They're going to think of only one thing: run.
+Yeah, you know, I fantasized about what's going to happen in the future and how one of these days I'm going to be proven right and all the rest of that stuff. And but what I actually think is that if I'm ever proven right, nobody's going to care who said it first. They're going to think of only one thing: run.
 
 [02:19:11] Art Bell:  
 That's right. Well, that's absolutely right. I just I I hope you're wrong, but I have this. I've always had since I talked to you the very first time. I had this nagging, terrible feeling that you were right. And again, that goes back to the question I asked at the beginning of the half hour. If you really feel you're right, and I can sense you feel that way, even if you're not willing to get out there as strongly as I am, then then what about this screaming from the top of the lungs thing?

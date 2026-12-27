@@ -140,7 +140,7 @@ National security threat.
 Security national security threat from reports of unidentified flying objects. In other words, the reports wouldn't be a threat to our national security. But
 
 [00:17:57] Art Bell:  
-I was always wondering how they define national security. I had people from silos, missile silos, professor, who said that their missiles were disabled. That was in this country, and I interviewed those fellows. Now, if disabling nuclear ICBM missiles is not a threat to security, then I would like their definition of what what security is.
+I was always wondering how they define national security. I had people from silos, missile silos, professor, who said that their missiles were disabled. That was in this country, and I interviewed those fellows. Now, if disabling nuclear ICBM missiles is not a threat to security, then I would like their definition of what security is.
 
 [00:18:21] R. Leo Sprinkle:  
 You're welcome, call me Leo, if you wish. But yes, indeed, it seems as if the question of security is is it military security or is it our sense of personal and mental security,
@@ -1266,7 +1266,7 @@ Tomb. Do you do get quite a few by consultation?
 But yes,
 
 [01:58:30] Art Bell:  
-Recommendation by others. Okay, doctor, our time is up. What what a pleasure having you on the air.
+Recommendation by others. Okay, doctor, our time is up. What a pleasure having you on the air.
 
 [01:58:34] R. Leo Sprinkle:  
 It's been a pleasure for me. Thank you so much.

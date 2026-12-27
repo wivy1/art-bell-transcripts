@@ -148,7 +148,7 @@ In other words, there's an umbrella of a protection that extends around some of 
 Then could it be that I serve? I serve a useful purpose.
 
 [00:33:22] Steven M. Greer:  
-That's correct. I think you serve a useful purpose, and I think that there are growing numbers of people within these very secret programs who did not even know what a lot of the agendas were that they were serving, because it's so compartmented. And I think once they found out what it is, that there is a large and growing number of people who support what what we're trying to do with getting the truth out about.
+That's correct. I think you serve a useful purpose, and I think that there are growing numbers of people within these very secret programs who did not even know what a lot of the agendas were that they were serving, because it's so compartmented. And I think once they found out what it is, that there is a large and growing number of people who support what we're trying to do with getting the truth out about.
 
 [00:33:43] Art Bell:  
 Doctor, if these are relatively benign beings, then why are we shooting at their craft?

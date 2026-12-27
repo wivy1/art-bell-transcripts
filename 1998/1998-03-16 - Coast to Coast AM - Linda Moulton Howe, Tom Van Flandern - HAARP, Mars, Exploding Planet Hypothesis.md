@@ -1650,7 +1650,7 @@ Mm-hmm.
 And I will scan that and put it up on the website, and we'll let people consider.
 
 [02:54:51] Caller 9:  
-Sure. And what what I would suggest, and the basis of my call is is to get one of these meteorite experts as a guest. The way I understand you, you like asteroids and meteorites. I think you'd find that so interesting.
+Sure. And what I would suggest, and the basis of my call is is to get one of these meteorite experts as a guest. The way I understand you, you like asteroids and meteorites. I think you'd find that so interesting.
 
 [02:55:06] Art Bell:  
 I do too, particularly the author of the book that you have.

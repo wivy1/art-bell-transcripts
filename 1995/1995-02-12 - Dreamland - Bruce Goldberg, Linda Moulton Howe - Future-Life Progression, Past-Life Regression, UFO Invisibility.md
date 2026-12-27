@@ -783,7 +783,7 @@ Right. The problem is that you see, unfortunately, I explain this more in my old
 Now you can, however, access your higher self, which is you in your perfect form, or you can access a master or guide, which is somebody that you probably known in past lives who has perfected themselves, but instead of going on to the God plane or the higher planes, has decided to stay around and help you and others to perfect themselves. But there's no real documentation or way we can even metaphysically, let alone scientifically, show that a person is actually contacting God. Their higher self or masters and guides are far more logical.
 
 [01:07:19] Art Bell:  
-All right, so we are on the lowest plane. Just as a matter of curiosity, when when there is an apparition, when there is a ghost or a spirit, or whatever it is that people call these things that appear, and it appears here on Earth, is it in effect slumming?
+All right, so we are on the lowest plane. Just as a matter of curiosity, when there is an apparition, when there is a ghost or a spirit, or whatever it is that people call these things that appear, and it appears here on Earth, is it in effect slumming?
 
 [01:07:35] Bruce Goldberg:  
 Slumming? Did you say slumming?

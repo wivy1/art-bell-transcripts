@@ -1444,7 +1444,7 @@ Okay, the episode was called The Architects of Fear. The theme was there was a s
 Yes.
 
 [02:13:08] Dr. Rod Lewis:  
-Have your listeners go out and get the episode about Kala. And basically, what what this episode was, the Klingon Empire was on the verge of anarchy and chaos on civil breakdown. They brought back their Messiah, Kala, in the form of a clone, but the people believed it was the real Kala. And the idea was to have him as the moral leader, and have the political structure working with him to ensure a stable society.
+Have your listeners go out and get the episode about Kala. And basically, what this episode was, the Klingon Empire was on the verge of anarchy and chaos on civil breakdown. They brought back their Messiah, Kala, in the form of a clone, but the people believed it was the real Kala. And the idea was to have him as the moral leader, and have the political structure working with him to ensure a stable society.
 
 [02:13:39] Art Bell:  
 This is beginning to make the Kennedy assassination sound simple.

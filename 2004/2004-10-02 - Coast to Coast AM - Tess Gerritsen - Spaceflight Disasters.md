@@ -2014,7 +2014,7 @@ Archaeons.
 Okay.
 
 [02:21:14] Tess Gerritsen:  
-They can probably survive a you know a time in orbit. In fact, they've how they found one. It's called a halo bacterium, which is actually an archaeon, even though they call it a bacterium. It's in the Dead Sea, and it lives in extremely salty conditions, and it can survive the vacuum of space. They have found that when when we have spacecraft in orbit and they flush their toilets,
+They can probably survive a you know a time in orbit. In fact, they've how they found one. It's called a halo bacterium, which is actually an archaeon, even though they call it a bacterium. It's in the Dead Sea, and it lives in extremely salty conditions, and it can survive the vacuum of space. They have found that when we have spacecraft in orbit and they flush their toilets,
 
 [02:21:41] Art Bell:  
 Mm-hmm.

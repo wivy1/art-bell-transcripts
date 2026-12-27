@@ -739,7 +739,7 @@ Right.
 And I went to historical societies and the genealogic societies, and I found a lot of information actually, and there were a lot of portraits available. And as it turned out, people do incarnate in groups, you know, based on shared karma, emotional attachments, and common goals. Well, the thing that that made so many portraits available was that two of the people in my group were portrait painters, and so a lot of the people that I was around during that time had their portraits done. And you know, not only did I recognize myself, you know, but I started to recognize people around me in this lifetime, back in that lifetime.
 
 [00:59:39] Art Bell:  
-You know, how how shocking was it? In other words, when you saw the portrait of yourself, how really close was it?
+You know, how shocking was it? In other words, when you saw the portrait of yourself, how really close was it?
 
 [00:59:48] Walter Semkiw:  
 It's it was quite close, you know. But what was more shocking? See, the thing that makes this believable is not just one person. I mean, if it was just me, if I just saw this one portrait of me, and researched that person's life and the personality traits. I still wouldn't be convinced.

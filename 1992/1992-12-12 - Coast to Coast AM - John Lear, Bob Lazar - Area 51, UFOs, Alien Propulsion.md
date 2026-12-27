@@ -1655,7 +1655,7 @@ Is it? Can you give me a few more minutes?
 Sure.
 
 [02:22:22] Art Bell:  
-All right. Very good. Then both of you stand by. What what a distinct pleasure, Bob Lazar and John Lear, both here, both together again. I guess they are frequently, and we'll get them back on the air together here in a moment. On the CBC and BRN radio network. I'm Art Bell, and I will tell you later how to get copies, tape copies of this program, because I know there's a lot of people having conniption fits now, wanting one. We'll be back in a moment.
+All right. Very good. Then both of you stand by. What a distinct pleasure, Bob Lazar and John Lear, both here, both together again. I guess they are frequently, and we'll get them back on the air together here in a moment. On the CBC and BRN radio network. I'm Art Bell, and I will tell you later how to get copies, tape copies of this program, because I know there's a lot of people having conniption fits now, wanting one. We'll be back in a moment.
 
 Good morning again from the Great American Southwest. I'm Art Bell, and Bob Lazar and John Lear are both with me at the moment. Back to them we go, gentlemen. You're on the air once again. Good morning, good morning, Bob. While we've still got you, you know, after you've gone through all this, this disaster. That's been what? How long has this been going on now, Bob? For a couple of years now.
 

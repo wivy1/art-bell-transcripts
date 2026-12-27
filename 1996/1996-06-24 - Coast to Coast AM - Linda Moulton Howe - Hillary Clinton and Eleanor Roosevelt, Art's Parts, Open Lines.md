@@ -1526,7 +1526,7 @@ Hillary's Dead People Hotline. Well, as I said, I think more appropriate would h
 Yeah.
 
 [01:30:37] Art Bell:  
-Or or even what to do. Now there was a time when Richard Nixon could have burned the Watergate tapes.
+Or even what to do. Now there was a time when Richard Nixon could have burned the Watergate tapes.
 
 [01:30:44] Caller 28 (Russell):  
 Mm-hmm. Yeah, maybe if he would have, you know, talked to Attila the Hun or something. But I was kind of thinking that, you know, in this hotline deal, that I don't know, it could just go in so many directions, and basically could have an endless stream of guests on your show.

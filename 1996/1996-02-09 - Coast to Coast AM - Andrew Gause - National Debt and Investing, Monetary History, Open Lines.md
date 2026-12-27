@@ -531,7 +531,7 @@ And this is an area of your expertise.
 Sure, wrote an article about it for the New England Times.
 
 [00:36:51] Art Bell:  
-What what actually is going on? They printed the $100 bills. We're all hearing.
+What actually is going on? They printed the $100 bills. We're all hearing.
 
 [00:36:56] Andrew Gause:  
 Right.

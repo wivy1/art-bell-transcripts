@@ -2087,7 +2087,7 @@ Yeah, that's right.
 Washington. So why would they be so late in doing this?
 
 [03:05:59] Art Bell:  
-Well, I think that look, if you look at what what Stan was saying, very carefully, he was saying that under the wrong conditions, there could easily still be a war, and that they know it, and that they are preparing for it,
+Well, I think that look, if you look at what Stan was saying, very carefully, he was saying that under the wrong conditions, there could easily still be a war, and that they know it, and that they are preparing for it,
 
 [03:06:17] Caller 16:  
 right?

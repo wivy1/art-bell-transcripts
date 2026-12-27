@@ -880,7 +880,7 @@ So you're saying there was a you're speculating there was a change in magnetic n
 Yes, yes, and and also enough.
 
 [01:46:11] Art Bell:  
-And where where again did this occur, please?
+And where again did this occur, please?
 
 [01:46:14] Caller 4 (Jim):  
 Around Whitehorse.

@@ -761,7 +761,7 @@ You should buy it. I agree. You should buy it.
 I think that maybe I'll go back tomorrow and get it.
 
 [01:06:57] Art Bell:  
-I wonder. I wonder, Katharina, what what it is that has some people who are abducted getting, in effect, messages for the world, and others like yourself, not really getting messages for the world, but just being subject of medical experimentation, apparently.
+I wonder. I wonder, Katharina, what it is that has some people who are abducted getting, in effect, messages for the world, and others like yourself, not really getting messages for the world, but just being subject of medical experimentation, apparently.
 
 [01:07:16] Katharina Wilson:  
 Yeah, I don't know. I ask that question a lot too. I myself, I've had an experience after both of the books were published this year. I saw a gray alien and a blonde child sitting side by side, and I watched the life force of the gray alien go into the blonde child. Where the little blonde boy - he looked like he was about five years old.
@@ -1255,7 +1255,7 @@ And a follow-up question: What does she think about what the government knows ab
 All right, thank you. What about that?
 
 [01:36:13] Katharina Wilson:  
-Well, that's an interesting question. If you want to talk about being horrified about being abducted by somebody, let's say how how would we all feel if we were abducted by our government, or you know, our members of the military?
+Well, that's an interesting question. If you want to talk about being horrified about being abducted by somebody, let's say how would we all feel if we were abducted by our government, or you know, our members of the military?
 
 So this is a subject that yes, Karla Turner has written about, and Leah Haley has written about, and I have written about. We have all seen military government people in our experiences, in our abduction experiences.
 
