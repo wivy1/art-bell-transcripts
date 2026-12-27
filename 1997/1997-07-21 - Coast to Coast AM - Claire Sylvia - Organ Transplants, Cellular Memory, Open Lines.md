@@ -250,9 +250,15 @@ I remember
 That week. They had Scottish plaid T-shirts, $19.50 on sale for $16.
 
 [00:30:40] Art Bell:  
-I know, people. Why is it you feel compelled to replay my own programs to me? I remember this. I did the program.
+I know, people. Why is it you feel compelled to replay my own programs to me? I remember this.
 
 [00:30:47] Caller 5 (Vince):  
+Well, you know-
+
+[00:30:47] Art Bell:  
+I did the program.
+
+[00:30:48] Caller 5 (Vince):  
 Well, I've been calling that number ever since. And this week they have that number again. 1950. They have short sleeve men's shirts on sale for $15, regularly $19.50. And that's that number that Richard Hoagland talks about.
 
 [00:31:04] Art Bell:  

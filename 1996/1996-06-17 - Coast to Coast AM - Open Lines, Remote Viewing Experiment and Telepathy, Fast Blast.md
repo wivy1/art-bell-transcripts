@@ -632,13 +632,13 @@ Well, you've had so many great shows here lately. You just got a wealth of stuff
 That's true.
 
 [00:38:52] Caller 7:  
-I'd be quite happy sitting back here in Kansas, listen to old Art Bell shows.
+I'd be quite happy sitting back here in Kansas, listen to old Art Bell shows. So-
 
 [00:38:56] Art Bell:  
-So if you can do that, I'd
+Old Art-
 
 [00:38:57] Caller 7:  
-Be happy.
+If you can do that, I'd be happy.
 
 [00:38:58] Art Bell:  
 Old Art is right. All right. Thank you very much. Of old, I'm getting old. 51 years old, my God. Do you know when I started this program, I was in my early 40s. This show, coast to coast. Well, actually, West Coast AM then Coast to Coast. I was in my early 40s, and I've been here ever since. Doesn't seem possible. Anyway, it leads me back to why should we celebrate birthdays? Why wouldn't it be a day instead when you would hang black crape, walk through in a mist of depression, one more year gone, and they go faster and faster and faster and faster as you go too, that's another thing that's hard to account for. First-time caller line, you're on the air. Hi.

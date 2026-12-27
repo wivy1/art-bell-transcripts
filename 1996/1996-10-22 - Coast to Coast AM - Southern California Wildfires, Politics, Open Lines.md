@@ -858,16 +858,16 @@ In is that where you are?
 Yeah, Evansville, Indiana. We get you out of a station in Kentucky across the river.
 
 [00:39:20] Art Bell:  
-Well, got
+Well-
 
 [00:39:21] Caller 11 (John):  
-A little riverboat casino.
+We got a little riverboat casino.
 
 [00:39:22] Art Bell:  
-Yeah, I was going to say those, sir.
+Yeah, I was going to say, though, sir.
 
 [00:39:24] Caller 11 (John):  
-Here and ride around and see all the sights here.
+You can cruise down here and ride around and see all the sights here.
 
 [00:39:26] Art Bell:  
 Oh, you do have a river, Bob. I was going to say otherwise, cruising to Indiana would require more than an icebreaker.
@@ -2982,10 +2982,10 @@ Yes, I realize that. I would just, for some reason, would think that Dole would 
 Well, I would certainly like to think so, but the record would be that he helped confirm those that were sent to him by President Clinton. So why would you think that his appointments would have would necessarily be? You know, I think both of them are going to be forced if there is a Republican House, as there is now. No matter who would get in, to force people in. Excuse me, to appoint people pretty much in the middle, no matter who gets in.
 
 [02:08:15] Caller 42 (Kevin):  
-Maybe
+Mm-hmm. Okay.
 
 [02:08:17] Art Bell:  
-I'm wrong. I don't think so.
+Maybe I'm wrong. I don't think so.
 
 [02:08:18] Caller 42 (Kevin):  
 Well, I just thought I'd throw that out at the people out there.

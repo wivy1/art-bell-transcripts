@@ -2506,19 +2506,25 @@ That's off the subject, but a couple nights ago, you guys. This is way off the s
 Those programs? I doubt that very much. I think we went. I think I don't think I know. Oh, I know we went. You know, I've talked to, like Edgar Mitchell. I believe him. He's an astronaut. He was there. Let's go to some more callers, if we can. First-time caller out there, also out there in Kansas City. Kevin, you're on Coast to Coast. Good morning, Kevin.
 
 [03:48:22] Caller 31 (Kevin):  
-Good morning. Physics question.
+Good morning.
+
+[03:48:23] George Noory:  
+Yes, sir.
+
+[03:48:23] Caller 31 (Kevin):  
+Physics question.
 
 [03:48:24] George Noory:  
 All right.
 
 [03:48:26] Caller 31 (Kevin):  
-If something gets warmer, it expands because what electrons and neutrons are running around more, and it gets colder, it shrinks.
+If something gets warmer, it expands because what electrons and neutrons are running around more, and it gets colder, it shrinks. Is that right?
 
-[03:48:33] Eugene Mallove:  
-Is that right? Well, you're saying something in a very general sense, but materials very often do shrink when they get colder. Okay, so if you have
+[03:48:35] Eugene Mallove:  
+Well, you're saying something in a very general sense, but materials very often do shrink when they get colder.
 
 [03:48:43] Caller 31 (Kevin):  
-A certain amount of mass that takes up a certain volume at a certain temperature. When it gets colder, it would shrink.
+Okay, so if you have a certain amount of mass that takes up a certain volume at a certain temperature. When it gets colder, it would shrink.
 
 [03:48:51] Eugene Mallove:  
 A solid typically will do that, yes.
@@ -2566,10 +2572,16 @@ Go ahead.
 I wouldn't have imagined it would be that measurable, though, in a let's say a truck weighing station.
 
 [03:50:42] George Noory:  
-No, I don't think it would either. West of the Rockies, out there in California, Michael, welcome to Coast to Coast. You are on with Doctor Mallove. Go ahead.
+No, I don't think it would either. West of the Rockies, out there in California, Michael, welcome to Coast to Coast. You are on
+
+[03:50:48] Caller 32 (Michael):  
+Hello.
+
+[03:50:48] George Noory:  
+with Doctor Mallove. Go ahead.
 
 [03:50:49] Caller 32 (Michael):  
-Hello. Good morning.
+Hello and good morning.
 
 [03:50:51] George Noory:  
 Yes, sir.
@@ -2577,29 +2589,53 @@ Yes, sir.
 [03:50:51] Caller 32 (Michael):  
 I have a question regarding the energy capabilities of an advanced civilization.
 
-[03:50:56] George Noory:  
+[03:50:56] Eugene Mallove:  
 Sure.
 
+[03:50:56] George Noory:  
+Mm-hmm.
+
 [03:50:56] Caller 32 (Michael):  
-And basically, I don't know if your guest has heard about the theory, but there's a theory that states there are three levels of energy that could be harnessed from the universe, and one being the energy of an atom, which we've already mastered, right, Lucio? And number two would be the energy of a star,
+And basically, I don't know if your guest has heard about the theory, but there's a theory that states there are three levels of energy that could be harnessed from the universe,
+
+[03:51:08] Eugene Mallove:  
+Yeah.
+
+[03:51:09] Caller 32 (Michael):  
+and one being the energy of an atom,
+
+[03:51:11] Eugene Mallove:  
+Yeah.
+
+[03:51:11] Caller 32 (Michael):  
+which we've already mastered,
+
+[03:51:13] Eugene Mallove:  
+Right.
+
+[03:51:13] Caller 32 (Michael):  
+I believe so. And number two would be the energy of a star,
 
 [03:51:18] Eugene Mallove:  
 Yeah,
 
 [03:51:18] Caller 32 (Michael):  
-And ultimately number three would be the energy of the solar system. I want to know what it was. If he's ever
+And ultimately number three would be the energy of the solar system. I want to know what it was. If he's ever heard about this theory
 
 [03:51:24] Eugene Mallove:  
-Heard of a galaxy, yeah, I've heard that. There are different civilizations that were classed in some of the speculations about the search for advanced extraterrestrial civilizations by microwave radio search. They classified them as type one, type two, type three. I forgot what type three. What type three? I think had command of the energy of an entire galaxy.
+Or of a galaxy.
+
+[03:51:26] Caller 32 (Michael):  
+and what he thinks about it.
+
+[03:51:26] Eugene Mallove:  
+Yeah, I've heard that. There are different civilizations that were classed in some of the speculations about the search for advanced extraterrestrial civilizations by microwave radio search. They classified them as type one, type two, type three. I forgot what type three. What type three? I think had command of the energy of an entire galaxy.
 
 [03:51:47] George Noory:  
-Yeah,
-
-[03:51:48] Eugene Mallove:  
-Galaxy.
+Mm-hmm.
 
 [03:51:48] Caller 32 (Michael):  
-That would be, yeah,
+Yeah, galaxy, that would be, yeah,
 
 [03:51:49] Eugene Mallove:  
 Right.

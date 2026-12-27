@@ -3041,16 +3041,40 @@ And he was joined later by Dr. Burr at the Yale Medical School.
 Okay, but I guess I'm asking for specifics.
 
 [02:51:18] Caller 20 (Darden):  
-Okay. If you, if there's a controlling force as far as the control of growth in an organism, then it has to be global. In other words, it has to involve all cells. And so, if you can find some materials in cells that make up the structure of cells that are involved in this, then we should be on the in the right direction.
+Okay. If you, if there's a controlling force as far as the control of growth in an organism, then it has to be global. In other words, it has to involve all cells. And so, if you can find some materials in cells that make up the structure of cells that are involved in this, then we should be on the in the right direction. Now-
 
 [02:51:50] Art Bell:  
 They're doing. They're doing that now.
 
 [02:51:52] Caller 20 (Darden):  
-Well, let me tell you what
+Well, let me tell you what the-
 
 [02:51:53] Art Bell:  
-The. In other words, they're doing for certain kinds of cancers. They're doing they're taking a sample of the cancer, the tissue. They're doing a genetic analysis of it, and then they're providing people with inoculations experimentally that attack those particular cells.
+In other words, they're doing for certain kinds of cancers.
+
+[02:51:57] Caller 20 (Darden):  
+Mm-hmm.
+
+[02:51:57] Art Bell:  
+They're doing they're taking a sample of the cancer,
+
+[02:52:01] Caller 20 (Darden):  
+Mm-hmm.
+
+[02:52:01] Art Bell:  
+The tissue. They're doing a genetic analysis of it,
+
+[02:52:05] Caller 20 (Darden):  
+Mm-hmm.
+
+[02:52:05] Art Bell:  
+And then they're providing people with inoculations experimentally
+
+[02:52:10] Caller 20 (Darden):  
+Mm-hmm.
+
+[02:52:10] Art Bell:  
+That attack those particular cells.
 
 [02:52:13] Caller 20 (Darden):  
 Okay.
@@ -3059,10 +3083,22 @@ Okay.
 Those inoculation programs are underway in Southern California and elsewhere.
 
 [02:52:18] Caller 20 (Darden):  
-Are you familiar with the term liquid crystals? Yes, there are biological structures that are also liquid crystalline in state, and
+Are you familiar with the term liquid crystals?
+
+[02:52:22] Art Bell:  
+Yes.
+
+[02:52:23] Caller 20 (Darden):  
+There are biological structures that are also liquid crystalline in state, and say-
 
 [02:52:33] Art Bell:  
-Say. I tell you what. This is getting communicate with me privately on this. This is getting a little deep for talk radio. So,
+I tell you what. This is getting communicate with me privately on this. This is getting a little deep for
+
+[02:52:39] Caller 20 (Darden):  
+Oh.
+
+[02:52:39] Art Bell:  
+Talk radio. So,
 
 [02:52:40] Caller 20 (Darden):  
 Okay,

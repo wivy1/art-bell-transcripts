@@ -513,7 +513,13 @@ That's what you have to do, guys.
 No, it's true. He came back and actually apologized. He wrote a very scathing…
 
 [00:37:15] Richard C. Hoagland:  
-Well, he has nothing to apologize for. It's that if you expect this to be a, you know, a lead-pipe cinch, you're wrong. If you hang with it and understand that you're looking at something that is a ruin, millions of years old, made of glass, photographed by 1960s technology, and that it requires an understanding of how to-you know-you got to be able to transcend the limitations of expecting to see a sign on things. You have to understand rectilinear geometry. You have to understand patterns. You have to understand when things are at right angles again and again and again. That ain't natural. That things sticking up above the lunar surface are not natural. Nothing should be up there. The very fact that there is anything up there-if we can get past the obvious stupidity of, “It's scratches” or “It's, you know, spots on the window.”
+Well, he has nothing to apologize for. It's that if you expect this to be a, you know, a lead-pipe cinch, you're wrong. If you hang with it and understand that you're looking at something that is a ruin, millions of years old, made of glass, photographed by 1960s technology, and that it requires an understanding of how to-you know-you got to be able to transcend the limitations of expecting to see a sign on things. You have to understand rectilinear geometry. You have to understand patterns. You have to understand when things are at right angles again and again and again. That ain't natural. That things sticking up above the lunar surface are not natural. Nothing should be up there. The very fact that there is anything up there-if we can get past the obvious stupidity of, “It's scratches” or “It's, you know, spots-”
+
+[00:38:07] Art Bell:  
+Yes.
+
+[00:38:07] Richard C. Hoagland:  
+“On the window.”
 
 [00:38:08] Art Bell:  
 Well, I think your recent evidence overcomes that one.
@@ -522,10 +528,10 @@ Well, I think your recent evidence overcomes that one.
 Let me give you an example that I think is important to keep in mind.
 
 [00:38:14] Art Bell:  
-Well, the last
+Well, we're-
 
 [00:38:15] Richard C. Hoagland:  
-Week or two,
+The last week or two,
 
 [00:38:16] Art Bell:  
 We're woefully out of time, Richard. Look, we will continue to get updates from you. We'll have you back on the program. Somebody here wants your fax number, and we're very short on time. So,

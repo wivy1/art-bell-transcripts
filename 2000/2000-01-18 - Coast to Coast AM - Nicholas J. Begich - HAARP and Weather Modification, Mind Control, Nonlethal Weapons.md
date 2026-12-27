@@ -924,13 +924,19 @@ They may very well be. And the fact is, electromagnetic weapon systems are proba
 Yeah, but we can't even stop the proliferation of atomic weapons right now.
 
 [01:49:59] Nicholas J. Begich:  
-I agree with that. I don't think we're going to stop the proliferation of them. I think that it's important for us to know what these things are, to have the discussion, to develop the necessary defenses. I have no disagreement with any of that. The things
+I agree with that. I don't think we're going to stop the proliferation of them. I think that it's important for us to know what these things are, to have the discussion, to develop the necessary defenses. I have no disagreement with any of that. The things that I do disagree with-
 
 [01:50:13] Art Bell:  
-That I do. Excuse me, but what are the? Just let's imagine an electromagnetic weapon that could produce a state of anarchy. Could suddenly sweep over people and they wouldn't even know it. They'd just be angry. They'd want to kill. They'd who knows. They'd you know, Mad Max scenario that would produce that kind of scenario in states or even across the United States. If that was in the hands of somebody else, they would use it. And I'm curious, Doctor, what would be a defense against that?
+Well, excuse me, but what are the- Just let's imagine an electromagnetic weapon that could produce a state of anarchy. Could suddenly sweep over people and they wouldn't even know it. They'd just be angry. They'd want to kill. They'd who knows. They'd you know, Mad Max scenario that would produce that kind of scenario in states or even across the United States. If that was in the hands of somebody else, they would use it. And I'm curious, Doctor, what would be a defense against that?
 
 [01:50:46] Nicholas J. Begich:  
-For individuals, I don't think there is any. I mean, if if a government were to, because the carriers you use are any number of carriers, so you would have to be able, you know, to monitor, you know, a lot of things. It's not as just a simple zero in on this carrier and zero in on this frequency. Right. So you've got a lot of different delivery systems. So I don't think it can be effectively guarded against by an individual. On the other hand, again, it depends upon the policy of government and what those government policies are. I mean, think about it from the standpoint of one of our allies. Okay, we have allies. We have a history of spying on our allies and using our CIA to do it, doing a lot of things that make our allies a little insecure.
+For individuals, I don't think there is any. I mean, if if a government were to, because the carriers you use are any number of carriers, so you would have to be able, you know, to monitor, you know, a lot of things. It's not as just a simple zero in on this carrier and zero in on this frequency.
+
+[01:51:05] Art Bell:  
+Right.
+
+[01:51:06] Nicholas J. Begich:  
+So you've got a lot of different delivery systems. So I don't think it can be effectively guarded against by an individual. On the other hand, again, it depends upon the policy of government and what those government policies are. I mean, think about it from the standpoint of one of our allies. Okay, we have allies. We have a history of spying on our allies and using our CIA to do it, doing a lot of things that make our allies a little insecure.
 
 [01:51:29] Art Bell:  
 As they do with us, by

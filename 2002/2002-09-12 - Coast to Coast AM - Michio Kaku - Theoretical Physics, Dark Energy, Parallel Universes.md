@@ -767,10 +767,16 @@ Okay.
 Well, you now know something about the universe faster than the speed of light, because you could have let those laser beams go on for years, millions of years, and so if you measure it here, then of course on the other side of the universe, you know something. Now the Big Bang was an explosion; everything came from an explosion. Actually, like I said before, it wasn't really an explosion; it was the expansion of space. But anyway, out of the Big Bang came many light beams, okay, including us, right? Therefore, if we make a measurement in our quadrant of the universe, in some sense, we know some information about the other side of the universe faster than the speed of light. Now, some people have claimed that maybe this is telepathy. Some people claim this is the subspace communicator on Star Trek when Captain Picard has to communicate with Starbase.
 
 [01:18:02] Art Bell:  
-Well, telepathy is just a word. Yeah.
+Well, telepathy is just a word.
 
 [01:18:05] Michio Kaku:  
-Many people have said many things about this. Okay. However, there is a catch, and there's always a catch to these things. Mm-hmm. The catch is you cannot send Morse code this way. If for example you know that light on this side of the universe is up, spinning up, you now know that on the other side of the universe is a counterpart where it's spinning down.
+Yeah. Many people have said many things about this. Okay. However, there is a catch, and there's always a catch to these things.
+
+[01:18:12] Art Bell:  
+Uh-huh.
+
+[01:18:13] Michio Kaku:  
+The catch is you cannot send Morse code this way. If for example you know that light on this side of the universe is up, spinning up, you now know that on the other side of the universe is a counterpart where it's spinning down.
 
 [01:18:27] Art Bell:  
 Right.

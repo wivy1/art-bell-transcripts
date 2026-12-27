@@ -1210,13 +1210,19 @@ That stopped me in my tracks because that's the same thing that I've been tellin
 It's the same thing you've told us.
 
 [01:07:34] Edward A. Dames:  
-It's
+It's-
 
 [01:07:34] Art Bell:  
-That there was
+That there was this wall.
 
 [01:07:35] Edward A. Dames:  
-This all. But that word itself. But the word itself is the same word. Word I've used, and that was independent of me. The end of time, and that's what I've been saying in the last few weeks to my crew. All right. I feel it's the end of time. When she said that, I was really enjoying listening to her. I don't necessarily agree with everything, but she's very enjoyable to listen to.
+But that word itself. But the word itself is the same word. Word I've used, and that was independent of me. The end of time, and that's what I've been saying in the last few weeks to my crew.
+
+[01:07:45] Art Bell:  
+All right.
+
+[01:07:45] Edward A. Dames:  
+I feel it's the end of time. When she said that, I was really enjoying listening to her. I don't necessarily agree with everything, but she's very enjoyable to listen to.
 
 [01:07:52] Art Bell:  
 Ray from Trenton, New Jersey, says Happy Holidays. Time, will it end? Did it ever begin? Is there a present, past, future, or just an eternal here and now that's always been and always will be? What does Ed Dames see when he remote views the concept of time? What does he see happening on the Earth 1,000 years from now? What does he see happening on the Earth 1 million years from now? And the answer is you also hit some kind of wall.
@@ -1630,19 +1636,31 @@ They have a nesting spot on the on Middle Caicos Island in the Caribbean, and if
 Really?
 
 [01:36:08] Edward A. Dames:  
-Yeah, they park themselves. They call it a nest, but they actually belong to this control system, and they're everywhere. They're essentially spies. They gather. They gather intelligence. They gather information. They spread about all over the darn earth.
+Yeah, they park themselves. They call it a nest, but they actually belong to this control system, and they're everywhere. They're essentially spies. They gather. They gather intelligence. They gather information.
+
+[01:36:19] Art Bell:  
+Are these-
+
+[01:36:19] Edward A. Dames:  
+They spread about all over the darn earth, and they-
 
 [01:36:22] Art Bell:  
-But these are living things. They're
+But these are living things?
 
 [01:36:23] Edward A. Dames:  
-Living things.
+They're living things, yes.
 
 [01:36:24] Art Bell:  
-Are they designed living?
+Are they designed living-
 
 [01:36:25] Edward A. Dames:  
-They're designed. They're designed living things. They're not an evolved life form. They're a designed life form. I know you think you get you gotta you've got let's say you have a civilization that's nominally 100 million years ahead of us. This is not a problem to make something like this, Art, especially when I tell you about the Roswell event and what went down there. You'll see that making something like a rod that gathers intelligence and is not a problem.
+Yes, they're designed. They're-
+
+[01:36:26] Art Bell:  
+Designed living things?
+
+[01:36:27] Edward A. Dames:  
+Uh-huh. They're not an evolved life form. They're a designed life form. I know you think you get you gotta you've got let's say you have a civilization that's nominally 100 million years ahead of us. This is not a problem to make something like this, Art, especially when I tell you about the Roswell event and what went down there. You'll see that making something like a rod that gathers intelligence and is not a problem.
 
 [01:36:58] Art Bell:  
 Ah, Ed, what sort of entity manufactured these to gather the intelligence?

@@ -1646,16 +1646,52 @@ Thank you for your wonderful guest, Mister Shandera. Shandera, let me say it cor
 Well, the answer is the answer to your question is that a lot of people of the caliber that you're talking about are scared to come forward, and they have good reason to be scared to come forward. Jaime gave us a very good example of that a few moments ago. A man who developed film wouldn't even talk about what was on it. Said it related to that thing in Roswell, and had a gun put to his head. And to this day, will not talk. A lot. Are there a lot of people? Do you think, Jaime, in that category?
 
 [02:39:13] Jaime Shandera:  
-Well, let me give you a different example. The if the way things are, especially compartmented, that that whole phrase has a very strong bearing on this whole issue. The aspect of compartmentalization is the brainchild of Dr. Vannevar Bush, in particular, who was also named as one of the MJ12 members. The idea of compartmentalization is that that if you have a specialty that that they need, you're brought into a compartment. Now you're given certain amount of information because they want you, if you're a physicist, let's say, to work on this. You don't know where it comes from, you don't know where it goes to, you don't know how any of it connects. But let's say for a moment that this individual decides that, holy cow, what I'm dealing with is extraterrestrially derived information. Right. I think the public has a right to know this. Right. And even though you know I've signed a security oath to get where I'm at, I've got to give this to a journalist. I got to give this to somebody. This story's got to get out. So let's say he gives me or anybody, you know, this piece of paper, this document that he's got. Now, if you're legitimate as a journalist, then you have to go back through the government somehow to validate the information. You can't simply take somebody's document and say, "Whoa, look, this is real." So the process of going back through, the document has dye tracers in it because of the compartmentalization and the security nature of the information, the dye tracers will first trigger security people. They don't have to know the content. All they know is there's a marker that just saw the light of day of a document that is not supposed to see the light of day. So the first questions are, who had it? Why does he have it? The proper division is notified. They will within a matter of hours identify what compartment it came out of. Because even if there were five different compartments that had to coordinate, they would know because of the dye tracer, the marker of some kind. It'll come all the way down to a misspelled word or the information.
+Well, let me give you a different example. The if the way things are, especially compartmented, that that whole phrase has a very strong bearing on this whole issue. The aspect of compartmentalization is the brainchild of Dr. Vannevar Bush, in particular, who was also named as one of the MJ12 members. The idea of compartmentalization is that that if you have a specialty that that they need, you're brought into a compartment. Now you're given certain amount of information because they want you, if you're a physicist, let's say, to work on this. You don't know where it comes from, you don't know where it goes to, you don't know how any of it connects. But let's say for a moment that this individual decides that, holy cow, what I'm dealing with is extraterrestrially derived information.
+
+[02:39:57] Art Bell:  
+Right.
+
+[02:39:58] Jaime Shandera:  
+I think the public has a right to know this.
+
+[02:40:00] Art Bell:  
+Right.
+
+[02:40:00] Jaime Shandera:  
+And even though you know I've signed a security oath to get where I'm at, I've got to give this to a journalist. I got to give this to somebody. This story's got to get out. So let's say he gives me or anybody, you know, this piece of paper, this document that he's got. Now, if you're legitimate as a journalist, then you have to go back through the government somehow to validate the information. You can't simply take somebody's document and say, "Whoa, look, this is real." So the process of going back through, the document has dye tracers in it because of the compartmentalization and the security nature of the information, the dye tracers will first trigger security people. They don't have to know the content. All they know is there's a marker that just saw the light of day of a document that is not supposed to see the light of day. So the first questions are, who had it? Why does he have it? The proper division is notified. They will within a matter of hours identify what compartment it came out of. Because even if there were five different compartments that had to coordinate, they would know because of the dye tracer, the marker of some kind. It'll come all the way down to a misspelled word or the information.
 
 [02:41:08] Art Bell:  
-In other words, because of the way everything is compartmentalized, they could know exactly, precisely, exactly where it came from.
+In other words, because of the way everything is compartmentalized, they could know exactly,
+
+[02:41:13] Jaime Shandera:  
+Precisely.
+
+[02:41:14] Art Bell:  
+exactly where it came from.
 
 [02:41:15] Jaime Shandera:  
-If there were five physicists, they had to work on the same project. Right. Each one would have the security, probably security, tracer on it, and they would have a different marker. They would identify which compartment it came from. So they would be able to identify the specific individual within a matter of hours. They would, if I was the one to receive it, they would never talk to me. They would come around. They would knock on that individual's door, and at that point, that man is in deep doo. I mean, he is. In other words, no
+If there were five physicists, they had to work on the same project.
+
+[02:41:17] Art Bell:  
+Right.
+
+[02:41:18] Jaime Shandera:  
+Each one would have the security, same, probably security dye tracer on it, and they would have a different marker. They would identify which compartment it came from. So they would be able to identify the specific individual within a matter of hours. They would, if I was the one to receive it, they would never talk to me. They would come around. They would knock on that individual's door, and at that point, that man is in deep doo-doo.
+
+[02:41:41] Art Bell:  
+Mm-hmm.
+
+[02:41:41] Jaime Shandera:  
+I mean, he is in major trouble.
 
 [02:41:42] Art Bell:  
-Matter how you protect your source, the mere imparting of the information is going to tell those who are watching over all this exactly where it came from.
+In other words, no matter how you protect your source, the mere imparting of the information
+
+[02:41:48] Jaime Shandera:  
+Leads right back to him.
+
+[02:41:49] Art Bell:  
+is going to tell those who are watching over all this exactly where it came from.
 
 [02:41:52] Jaime Shandera:  
 Right. And so, so here's what would happen. What would happen next is they would then say, all right, we can destroy your future. We can jail you, we can blackball you, we can do anything you want. But before we make our mind up, here, give this to your journalist.

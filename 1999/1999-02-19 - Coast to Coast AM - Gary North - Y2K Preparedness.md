@@ -439,16 +439,22 @@ Gotcha.
 All of a sudden, there was this increase of demand for the tenth ounce coins. Now that told us this is not related to traditional retirement buying. This is a new phenomenon, and it is the tenth ounce coins that have begun to disappear. In fact, not begun to disappear; they have disappeared. They have gone into the hopper, into people's pockets, not for retirement purposes, but for almost the opposite purpose-that is, to sustain them in case of a breakdown. The result is the mint cannot meet demand, couldn't meet demand, and now the Canadian mint can't meet demand for these smaller coins. These are Y2K coin, no question about it. That's what they are. Now, I expect shortly, like next week, for the quarter ounce coins to start getting in scarce supply, and then the half ounce. These have been the least popular coins, but people are going to buy what they can. This is a Y2K driven phenomenon, and you are not seeing any reference to this rationing in the even the financial press. There, I won't call it a blackout. There is simply a misperception of what is driving this system. Your listeners are probably the first people generally to find out about it in the larger population.
 
 [00:44:39] Art Bell:  
-So it's going to move up the chain then, and we're finally going to get to the one-ounce coins.
+So it's going to move up the chain then, and-
+
+[00:44:43] Gary North:  
+Fast.
+
+[00:44:44] Art Bell:  
+We're finally going to get to the one-ounce coins.
 
 [00:44:47] Gary North:  
-Yeah, and they will. That's right. It's
+Yeah, and they will. That's right. It's because-
 
 [00:44:52] Art Bell:  
 Being snapped up for Y2K.
 
 [00:44:52] Gary North:  
-Because people are going to buy what they can.
+People are going to buy what they can.
 
 [00:44:54] Art Bell:  
 Yeah.

@@ -1699,13 +1699,16 @@ Well, that's great to help our tourism industry. I apologize. I'm actually a Pop
 No, we're going to have to throw you off the air then, sir.
 
 [01:40:45] Caller 10 (Dave):  
-I was looking for the callsign book, the big one that gets published out of New Jersey, and I was looking. No, it's
+I was looking for the callsign book, the big one that gets published out of New Jersey.
+
+[01:40:52] Art Bell:  
+Yes.
+
+[01:40:52] Caller 10 (Dave):  
+And I was looking for-
 
 [01:40:53] Wayne Green:  
-Out of. Yes, okay.
-
-[01:40:54] Art Bell:  
-What about it?
+No, it's out of- Yes, okay. What about it?
 
 [01:40:55] Caller 10 (Dave):  
 Well, I was looking for the address for W6 Oscar Bravo Bravo, and I couldn't find it.
