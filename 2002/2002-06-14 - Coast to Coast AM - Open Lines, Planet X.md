@@ -2412,28 +2412,40 @@ No, just by myself. My wife left me about four years ago, and I decided just to 
 Wow. That is a trip. How big a catamaran do you think you'll be able to get?
 
 [02:14:12] Caller 31:  
-Well, I'm hoping at least forty to forty forty five forty eight feet.
+Well, I'm hoping at least 40 to 40, 45, 48 feet.
 
 [02:14:18] Art Bell:  
-Uh huh. So
+Uh huh. So, you-
 
 [02:14:20] Caller 31:  
-You sleep six or eight people.
+Just to sleep six or eight people.
 
 [02:14:21] Art Bell:  
-Yeah. So so pretty good size then.
+Yeah. So pretty good size then.
 
 [02:14:24] Caller 31:  
-But I've been sailing all my life. I had my first sailboat when I was eight years old.
+Mm-hmm. But I've been sailing all my life. I had my first sailboat when I was eight years old.
 
 [02:14:29] Art Bell:  
-You know, that's as good a goal as any. And somehow I can picture you out in the middle of the Pacific. Mm hmm. You know, with a wild, starry night and this big, glowing object bearing down on your catamaran.
+You know, that's as good a goal as any. And somehow I can picture you out in the middle of the Pacific.
+
+[02:14:35] Caller 31:  
+Mm-hmm.
+
+[02:14:35] Art Bell:  
+You know, with a wild, starry night and this big, glowing object bearing down on your catamaran.
 
 [02:14:41] Caller 31:  
 Hey, and if all the tidal waves flood everywhere, then hey, at least I'm on top of water.
 
 [02:14:46] Art Bell:  
-There'd be worse ways to go, anyway. Yep. Now you saw The Perfect Storm, right?
+There'd be worse ways to go, anyway.
+
+[02:14:48] Caller 31:  
+Yep.
+
+[02:14:49] Art Bell:  
+Now you saw The Perfect Storm, right?
 
 [02:14:51] Caller 31:  
 No.
@@ -2448,7 +2460,7 @@ No.
 It was a big, big boat, and it it just you know like a hundred-foot wave came along and. Yeah, sure.
 
 [02:15:02] Caller 31:  
-The reason, a main comment I wanted to make was actually I think would be good for Earth if 9 out of 10 people died.
+The reason I- Main comment I wanted to make was actually I think would be good for Earth if 9 out of 10 people died.
 
 [02:15:08] Art Bell:  
 Good for Earth?
@@ -2460,7 +2472,19 @@ Good.
 Good for Earth.
 
 [02:15:11] Caller 31:  
-We have such a screwed up society and backward society right now that it's almost irreparable. Irreparable. Yes. Not only that, but no sense even trying to repair it. You've got too many hard entrenched factions, whether it be Christian or Muslim or whatever.
+I mean, we have such a screwed up society and backward society right now that it's almost irrepar-
+
+[02:15:17] Art Bell:  
+Irreparable?
+
+[02:15:18] Caller 31:  
+Yeah, irreparable.
+
+[02:15:19] Art Bell:  
+Yes.
+
+[02:15:19] Caller 31:  
+Not only that, but no sense even trying to repair it. You've got too many hard entrenched factions, whether it be Christian or Muslim or whatever.
 
 [02:15:30] Art Bell:  
 Yeah.
@@ -2475,7 +2499,13 @@ Yeah. Well, I mean, some people believe that whether they believe the biblical o
 I mean, I grew up as a Southern Baptist missionary kid, and I, after seeing my second UFO at the age of 11, I felt no connection to the religion whatsoever.
 
 [02:16:01] Art Bell:  
-Really? Yep. A seeing UFOs destroyed your faith?
+Really?
+
+[02:16:02] Caller 31:  
+Yep.
+
+[02:16:02] Art Bell:  
+Seeing UFOs destroyed your faith?
 
 [02:16:05] Caller 31:  
 Well, the first one was seven. I was a little bit too young, but on the second one at 11, I was able to digest it.
@@ -2493,7 +2523,13 @@ But, you know, why do why would your faith be destroyed?
 Well, at that young of an age, understanding that the parents that raised me were Southern Baptist missionaries.
 
 [02:16:31] Art Bell:  
-I know, but what I'm saying is, even if there are aliens here, and it's certainly possible, I too have seen some inexplicable things. But even if they're here, why does that mean there's not a creator?
+I know, but what I'm saying is, even if there are aliens here-
+
+[02:16:35] Caller 31:  
+Uh-huh.
+
+[02:16:36] Art Bell:  
+and it's certainly possible, I too have seen some inexplicable things. But even if they're here, why does that mean there's not a creator?
 
 [02:16:46] Caller 31:  
 Ah, it depends on how you view the concept of the creator. Yes, do I honestly believe that some entity, whether it's extraterrestrial or whatever, created life here on Earth? Absolutely, I believe that part of the races were seeded. I believe that there, part of a couple of the core races are terrestrial, but I also believe that a couple might be.
@@ -2502,7 +2538,7 @@ Ah, it depends on how you view the concept of the creator. Yes, do I honestly be
 Maybe we're nothing but a petri dish that went bad.
 
 [02:17:13] Caller 31:  
-Well, petri dish someone screwed up.
+Well, petri dish that someone screwed up.
 
 [02:17:16] Art Bell:  
 All right, sir. I appreciate the call.

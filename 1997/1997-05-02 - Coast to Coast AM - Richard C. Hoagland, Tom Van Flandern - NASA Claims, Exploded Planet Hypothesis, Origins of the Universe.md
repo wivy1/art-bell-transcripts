@@ -1210,19 +1210,31 @@ It's in fact closer than 60 million, and the best opposition for Mars is 35 mill
 Okay.
 
 [01:43:30] Richard C. Hoagland:  
-All right. Okay. For a moment, it turns out that they're woefully wrong, but we'll assume them for one moment, all right. If you assume a resolution of 13 miles for Hubble at 60,000,000 miles, yes, as the smallest object, then at 93,000,000 miles, which is one third farther away, the object you could see, the smallest object, is one third bigger, right? So it's one third bigger than thirteen.
+For a moment, it turns out that they're woefully wrong, but we'll assume them for one moment, all right. If you assume a resolution of 13 miles for Hubble-
+
+[01:43:41] Art Bell:  
+Mm-hmm.
+
+[01:43:42] Richard C. Hoagland:  
+at 60,000,000 miles-
+
+[01:43:43] Art Bell:  
+Yes.
+
+[01:43:44] Richard C. Hoagland:  
+as the smallest object, then at 93,000,000 miles, which is one third farther away, the object you could see, the smallest object, is one third bigger, right? So it's one third bigger than thirteen.
 
 [01:43:56] Art Bell:  
 Right.
 
 [01:43:57] Richard C. Hoagland:  
-So it's on the order of maybe twenty twenty miles, right?
+So it's on the order of maybe 20, 20 miles, right?
 
 [01:44:00] Art Bell:  
 Okay.
 
 [01:44:01] Richard C. Hoagland:  
-Well, if Hale-Bopp was supposed to be 25 miles across, it means that even giving the large numbers, which I can prove are wrong, Hale-Bopp could have imaged the nucleus of of Hubble could have imaged the nucleus of Hale-Bopp and seen it separate from potential satellites. 
+Well, if Hale-Bopp was supposed to be 25 miles across, it means that even giving the large numbers, which I can prove are wrong, Hale-Bopp could have imaged the nucleus of- Hubble could have imaged the nucleus of Hale-Bopp and seen it separate from potential satellites. 
 
 What you really need is a realistic model of how the satellites are orbiting the nucleus or the biggest chunk. And what Tom and I have really had an interesting set of convergences on is that the idea that you have a solid lump like a peanut, orbited by other little separate lumps, and you kind of look at them and you see one frozen snapshot of one big guy and a bunch of small guys. Wrong picture. A much better picture is one big guy or a number of big guys together, orbited by a cloud of smaller pieces in a lenticular flattened nebula, very similar to the forming solar system, or very similar to photographs of galaxies-a spiral kind of flat plate-like object. All right. And that could have been overwhelmingly photographed by Hubble. In fact, there's some occultation data that was acquired in what March of last year, Tom.
 
