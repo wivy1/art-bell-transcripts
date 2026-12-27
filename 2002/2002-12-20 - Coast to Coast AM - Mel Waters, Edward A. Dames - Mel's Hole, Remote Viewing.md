@@ -668,13 +668,19 @@ And he said these creatures that live down in the earth. But what I'm getting is
 It's also possible, Mel. It's crossed my mind that very, very deep within the earth, there might even be a different set of laws of physics that might begin to well, be a reality that you would live with, and maybe that's why you're getting some such weird things up out of these holes.
 
 [00:28:29] Mel Waters:  
-Well, if I'm pulling up ice that keeps burning and it's not cold, and then and I mean,
+Well, if I'm pulling up ice that keeps burning and-
+
+[00:28:32] Art Bell:  
+Yeah.
+
+[00:28:32] Mel Waters:  
+And it's not cold, and then and I mean, something-
 
 [00:28:34] Art Bell:  
-Sounds like a different kind of physics going on here.
+Sounds like a different kind of physics, doesn't-
 
-[00:28:37] Mel Waters:  
-If we've got this metal collar that you cannot see from a certain distance and no longer registers on the mind or in the eye or in the retina. I'll tell you something. Remember, I told you I had I was given a replacement to the 1943 Roosevelt dime.
+[00:28:36] Mel Waters:  
+Going on here. If we've got this metal collar that you cannot see from a certain distance and no longer registers on the mind or in the eye or in the retina. I'll tell you something. Remember, I told you I had I was given a replacement to the 1943 Roosevelt dime.
 
 [00:28:54] Art Bell:  
 Yes, I recall.

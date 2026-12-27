@@ -464,31 +464,49 @@ Yeah. And I don't wish to come down too hard on him personally. It's the policy 
 Fine. Let's do the setup.
 
 [00:49:14] Peter Davenport:  
-Yeah. The first cut is going to introduce our listeners to the first sighting of this object. Again, it took place on Wednesday, the 22nd of April, at about 9:20 or 9:22 p.m. This is a young fellow, age 16, who was driving with his mother up about 20 miles north of Seattle. They saw an object that at first appeared to be stationary. Then it grew a tail. It dropped down vertically and then it streaked to the south southwest, which, by the way, is in the direction of Bangor Bay. Let's listen to this first cut. It's about 60 seconds long or so. All right.
+Yeah. The first cut is going to introduce our listeners to the first sighting of this object. Again, it took place on Wednesday, the 22nd of April, at about 9:20 or 9:22 p.m. This is a young fellow, age 16, who was driving with his mother up about 20 miles north of Seattle. They saw an object that at first appeared to be stationary. Then it grew a tail. It dropped down vertically and then it streaked to the south southwest, which, by the way, is in the direction of Bangor Base. Let's listen to this first cut. It's about 60 seconds long or so. Here we go.
 
 [00:49:51] Art Bell:  
-All right. Here we go.
+All right. All right. Here we go.
 
 [00:49:51] Peter Davenport (recording):  
 And what did you see on the twenty second of April, Peter?
 
 [00:49:56] Peter (recording):  
-Well, I saw a blue light that seemed to hover in the clouds. It was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three three seconds when started to grow a tail, and it was still stable when it grew the tail, and then it shot down across the sky at about a 45-degree angle, and that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.
+Well, I saw a blue light that seemed to hover in the clouds. It was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three, three seconds-
+
+[00:50:15] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:50:15] Peter (recording):  
+When it started to grow a tail, and it was still stable when it grew the tail.
+
+[00:50:21] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:50:22] Peter (recording):  
+And then it shot down across the sky at about a 45-degree angle.
+
+[00:50:28] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:50:28] Peter (recording):  
+And that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.
 
 [00:50:37] Peter Davenport (recording):  
 And what direction do you think it was going as it left your position?
 
 [00:50:40] Peter (recording):  
-From my position, it was headed about south, I believe.
+From my position, it was headed about south, I do believe.
 
 [00:50:45] Peter Davenport (recording):  
-And where were you located at the time of your sighting, please?
+Mm-hmm. And where were you located at the time of your sighting, please?
 
 [00:50:49] Peter (recording):  
 I was located about 3 miles south of Kenwanda.
 
-[00:50:55] Peter Davenport (recording):  
-Okay, so about roughly 20 miles north of Seattle.
+[00:50:54] Peter Davenport (recording):  
+Mm-hmm. Okay, so about roughly 20 miles north of Seattle.
 
 [00:50:57] Peter (recording):  
 Yeah.
@@ -497,7 +515,13 @@ Yeah.
 Okay. Now that was the first sighting of the object, so far as we are aware.
 
 [00:51:03] Art Bell:  
-Peter, what would remain stationary, grow a tail, and then just like out of you know, that's how when they go to warp drive in Star Trek. Yeah, that's exactly what it looks like.
+Peter, what would remain stationary, grow a tail, and then just like out of you know, that's how when they go to warp drive in Star Trek?
+
+[00:51:15] Peter Davenport:  
+Yeah.
+
+[00:51:16] Art Bell:  
+That's exactly what it looks like.
 
 [00:51:17] Peter Davenport:  
 That's the image that comes to mind too. Although let it be said that if, for example, a meteor is flying directly at you, it can appear stationary for sure. So it's the remaining reports that really put the whole thing into focus a little bit better. This fellow reported that it appeared to drop down vertically through overcast. That was the first report we took from him.

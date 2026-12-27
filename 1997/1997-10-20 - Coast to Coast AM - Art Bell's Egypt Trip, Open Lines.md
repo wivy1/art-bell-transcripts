@@ -81,25 +81,37 @@ How? How would I hide it? And why would I hide it?
 They think maybe you'll sneak it out in the middle of the night, but you won't, would you?
 
 [00:42:54] Zahi Hawass (recording):  
-Why? Give me one reason. But why, if you discover something here, you'll hide it? If you discover something here, all your gold is in there.
+Why? Give me one reason of why, if you discover something here, you'll hide it? If you discover something here-
 
-[00:43:02] Art Bell (recording):  
-No.
+[00:43:00] Art Bell (recording):  
+All your gold is in there.
 
-[00:43:04] Zahi Hawass (recording):  
-What they say doesn't make any sense. Why do you hide this? Why? It would be something to the whole world. There is no reason.
+[00:43:02] Zahi Hawass (recording):  
+No. What they say doesn't make any sense.
+
+[00:43:06] Art Bell (recording):  
+Oh, I-
+
+[00:43:06] Zahi Hawass (recording):  
+Why do you hide this? Why? It would be something to the whole world. There is no reason.
 
 [00:43:12] Art Bell (recording):  
-You're keeping it here to expose it to the world.
+Your purpose is here is to expose it to the world.
 
 [00:43:14] Zahi Hawass (recording):  
-They expect it. Yeah.
+Exactly.
+
+[00:43:15] Art Bell (recording):  
+Yeah.
+
+[00:43:15] Zahi Hawass (recording):  
+Exactly.
 
 [00:43:16] Art Bell (recording):  
 What do you think might be down there?
 
 [00:43:19] Zahi Hawass (recording):  
-In my opinion.
+In my opinion?
 
 [00:43:20] Art Bell (recording):  
 Your opinion.
@@ -111,13 +123,22 @@ The mystery has nothing. But to give the people that we hope that something can 
 Could be true.
 
 [00:43:28] Zahi Hawass (recording):  
-The people needs hope. But in my opinion, for someone who has studied every piece of sand in this area, I know there is nothing in this except a desert. This is what we do. There is no one single artifact or a piece of sand has been found in the plateau to prove the existence of Atlantis. Nothing. That's true.
+The people needs hope. But in my opinion, for someone who I studied every piece of sand in this area, I know there is nothing in this except a desert. This is what we do. There is no one single artifact or a piece of sand has been found in the plateau to prove the existence of Atlantis. Nothing.
 
 [00:43:47] Art Bell (recording):  
-Of Atlantis.
+That's true. Of Atlantis.
 
 [00:43:48] Zahi Hawass (recording):  
-All that is covered that you will see up from this moment to the end of your trip is something that's really covered every day. Yeah.
+All the discoveries-
+
+[00:43:50] Art Bell (recording):  
+Mm-hmm.
+
+[00:43:50] Zahi Hawass (recording):  
+That you will see up from this moment to the end of your trip, it is something that we recover every day.
+
+[00:43:57] Art Bell (recording):  
+Yeah.
 
 [00:43:57] Art Bell:  
 All right. Well, there you were. That was Zahi at the side of the Sphinx, suggesting there had been nothing found, and certainly nothing found to prove the existence of Atlantis. And he made reference to Bauval and Hancock. So I've got many, many more like that, but I will not play them for you now. I just wanted to give you a kind of a taste of what the sound was like, and of course I have a videotape and I have video to go with all of this, and it makes a lot more sense when you're able to see the video. And this is the one time I wish this was TV and not radio. I've got a lot of very good and interesting video.
