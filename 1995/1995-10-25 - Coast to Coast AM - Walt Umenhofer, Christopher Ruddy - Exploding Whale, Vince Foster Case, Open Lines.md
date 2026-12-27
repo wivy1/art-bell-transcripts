@@ -251,7 +251,7 @@ The guy from the everybody come up. This jeep arrived with all these hard hat of
 Yeah.
 
 [00:18:19] Walt Umenhofer:  
-They said, "Well, come on to our office." I said, "I'm not going to your office. I said, 'I'm going to call the governor.'"
+They said, "Well, come on to our office." I said, "I'm not going to your office." I said, "I'm going to call the governor."
 
 [00:18:24] Art Bell:  
 The governor,

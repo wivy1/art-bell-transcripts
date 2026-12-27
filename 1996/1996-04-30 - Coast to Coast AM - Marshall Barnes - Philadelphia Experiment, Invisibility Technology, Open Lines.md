@@ -3604,7 +3604,7 @@ Right. And he was going on about saying, oh, okay, and he was saying, she kept s
 And
 
 [03:08:05] Caller 50 (Jill):  
-He says, "He says no, this isn't Art Bell." And she says, "Oh, I'm really sorry. You probably hate me. I was really trying to call Art Bell."
+He says, he says, "no, this isn't Art Bell." And she says, "Oh, I'm really sorry. You probably hate me. I was really trying to call Art Bell."
 
 [03:08:12] Art Bell:  
 I see. Well, I don't think that's what happened to Margot Kidder, though. We've not heard the entire story yet, but she is under psychiatric care at the moment, and it's really kind of a sad story.

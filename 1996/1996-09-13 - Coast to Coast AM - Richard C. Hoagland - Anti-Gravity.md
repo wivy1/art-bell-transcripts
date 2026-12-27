@@ -1169,7 +1169,7 @@ I think you are. You are on the same road we are.
 I can't wait to talk to you and maybe by the time that we get out to Seattle you'll have something to show me. Don't be a stranger. Let me know between now and then.
 
 [02:41:39] Art Bell:  
-I want to touch on something and then we'll take our break. This is kind of off track but it is worth repeating to you. "Dear Art, I have been watching NBCs Nightside for a couple of hours tonight and guess what! They ran a story toward the end of the hour on 'Life on Europa' by a team of researchers at the University of California at Berkeley based on a paper published by Richard Hoagland some years ago. NBC said Mr. Hoagland wasn't available for comment the day they contacted him. Could you please ask Richard whether he has finally done something about that story on Nightside."
+I want to touch on something and then we'll take our break. This is kind of off track but it is worth repeating to you. "Dear Art, I have been watching NBCs Nightside for a couple of hours tonight and guess what! They ran a story toward the end of the hour on 'Life on Europa' by a team of researchers at the University of California at Berkeley based on a paper published by Richard Hoagland some years ago. NBC said Mr. Hoagland wasn't available for comment the day they contacted him. Could you please ask Richard whether he has finally done something about that story on Nightside?"
 
 [02:42:22] Richard C. Hoagland:  
 NBC never contacted me. Never attempted to.

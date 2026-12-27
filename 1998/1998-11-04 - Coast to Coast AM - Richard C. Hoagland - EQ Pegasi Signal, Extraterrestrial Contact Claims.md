@@ -1872,7 +1872,7 @@ I'm serious. Now, Richard, I've heard you say this a thousand times over the bro
 We're very short on time now.
 
 [01:54:53] Caller 7 (Jim):  
-Okay, I asked him the last time. I said, "What's going on?" And he says, "Everybody's head's fixing to roll down here." And I said, "Why?" And he says, "Well, he said, turmoil. This president that we've got in the White House now is not going to go down in history as being the most scandalous president in the 20th century. He's going to go down in history as being the president that blew the whistle that told the world the truth."
+Okay, I asked him the last time. I said, "What's going on?" And he says, "Everybody's head's fixing to roll down here." And I said, "Why?" And he says, "Well," he said, "turmoil. This president that we've got in the White House now is not going to go down in history as being the most scandalous president in the 20th century. He's going to go down in history as being the president that blew the whistle that told the world the truth."
 
 [01:55:21] Art Bell:  
 Well, he may yet. We'll see. My only comment on the whole election, Richard, was I thought Lewinsky won, and that's really not very far off course either. I mean, really, the big deal made over Lewinsky, I think, accounts for the Democrats' victory, or so-called victory, and they did have a bit of a victory in an off-year election. It's almost unprecedented, and the only factor that really is at work, other than the good economy and so forth and so on, is the big deal made over Monica Lewinsky. And now all of a sudden, I notice that the impeachment hearings are going to be quick and over by Thanksgiving. I'm told they were going to drag out forever before. So, you know, what you want to do? One more hour?

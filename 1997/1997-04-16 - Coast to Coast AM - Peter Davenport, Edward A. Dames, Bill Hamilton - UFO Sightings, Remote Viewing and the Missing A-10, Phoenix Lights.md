@@ -1502,7 +1502,7 @@ I would think I mean that that's their mission is to be concerned with air defen
 All right. Again, a similar question to you as the others. Would it be your feeling, Bill, that if something serious was going on, which it must be for this alert to be going on, that we would be told the truth about the reason for the alert?
 
 [01:54:40] Bill Hamilton:  
-No. You too, huh? I'm speaking from my own experience. When I was in Air Force Security Service, and we were briefed on giving cover stories about what we did. So I'm familiar with that. I mean, that's just if somebody approached us and asked us, "What do you do over there at that Air Force Base.
+No. You too, huh? I'm speaking from my own experience. When I was in Air Force Security Service, and we were briefed on giving cover stories about what we did. So I'm familiar with that. I mean, that's just if somebody approached us and asked us, "What do you do over there at that Air Force Base?"
 
 [01:55:06] Art Bell:  
 Yeah,

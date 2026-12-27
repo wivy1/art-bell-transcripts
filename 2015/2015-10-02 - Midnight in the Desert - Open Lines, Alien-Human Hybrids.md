@@ -2523,7 +2523,7 @@ Since then, I have had a number of people appear in my imagination just like tha
 Yes.
 
 [02:00:27] Caller 31 (Tom):  
-And this one lad stayed the you know the usual year like they do, and I kept seeing him in my imagination, standing right there at the corner of the hallway, kind of on the other side of my computer desk, looking at me. You know, this just occurred so many times. Finally, I just talked to him and I said, "I said, Johnny, are you out of the body?" And he said, "Yeah, yeah, I died of AIDS in '87."
+And this one lad stayed the you know the usual year like they do, and I kept seeing him in my imagination, standing right there at the corner of the hallway, kind of on the other side of my computer desk, looking at me. You know, this just occurred so many times. Finally, I just talked to him and I said, I said, "Johnny, are you out of the body?" And he said, "Yeah, yeah, I died of AIDS in '87."
 
 [02:00:56] Art Bell:  
 Oh my God!

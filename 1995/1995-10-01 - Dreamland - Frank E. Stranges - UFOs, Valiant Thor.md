@@ -299,7 +299,7 @@ I didn't get much rest that night, nor did I call my parents or anyone else that
 Huh.
 
 [00:24:01] Frank E. Stranges:  
-And when I. Let me just jump ahead to the following Monday. When I got off the plane in New York City at LaGuardia field the FBI was waiting to pick me up, not to ask a question, not one question about speaking with a man from another planet, but they said, "How in the hell did you get by two security guards going in and two coming out without any proper ID.
+And when I. Let me just jump ahead to the following Monday. When I got off the plane in New York City at LaGuardia field the FBI was waiting to pick me up, not to ask a question, not one question about speaking with a man from another planet, but they said, "How in the hell did you get by two security guards going in and two coming out without any proper ID?"
 
 [00:24:38] Art Bell:  
 Right.

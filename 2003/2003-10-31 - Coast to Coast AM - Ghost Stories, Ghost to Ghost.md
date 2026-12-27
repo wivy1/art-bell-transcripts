@@ -1945,7 +1945,7 @@ Anyway, so everybody went to sleep, and everything was fine, and we woke up the 
 Yes.
 
 [01:57:09] Caller 20 (Sarah):  
-And they said, "They said, well, it was really cute how your son let her back upstairs and you know looked like he was going to put her back to bed." And I said, "Well, I don't have a son. I just have the one daughter." And they looked at each other, and I looked at my husband, and we go, "You know, it's kind of strange that you saw two children."
+And they said, they said, "well, it was really cute how your son let her back upstairs and you know looked like he was going to put her back to bed." And I said, "Well, I don't have a son. I just have the one daughter." And they looked at each other, and I looked at my husband, and we go, "You know, it's kind of strange that you saw two children."
 
 [01:57:33] Art Bell:  
 Yes.

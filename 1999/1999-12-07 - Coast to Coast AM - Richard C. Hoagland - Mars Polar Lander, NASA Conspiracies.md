@@ -224,7 +224,7 @@ And he said in the press conference on Friday afternoon, after they had not hear
 Right.
 
 [00:15:51] Richard C. Hoagland:  
-He said, "Mr. Cook, he says, don't get me wrong, but are you in the next pass going to send all those people home and give up again like you did about an hour ago?" And I went, "What?" He said, "I noticed that after about 10 minutes, he says you seemed to give up and you told them all to just go home."
+He said, "Mr. Cook," he says, "don't get me wrong, but are you in the next pass going to send all those people home and give up again like you did about an hour ago?" And I went, "What?" He said, "I noticed that after about 10 minutes, he says you seemed to give up and you told them all to just go home."
 
 [00:16:10] Art Bell:  
 Yes.

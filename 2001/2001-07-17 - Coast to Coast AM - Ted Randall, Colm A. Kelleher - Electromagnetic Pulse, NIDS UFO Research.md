@@ -365,7 +365,7 @@ Really, and if you know, I mean, all of the you know, at first I mean we didn't 
 Sure, and climbing in power.
 
 [00:28:03] Ted Randall:  
-Right, and I mentioned that I mentioned it to the lady that's ahead of our Chamber of Commerce, and she said, "Well, as far as I know, she says there's no airstrip out there." So we drove all over looking. We couldn't see a thing that resembled an airstrip. We had heard rumors that there was one, but we never, you know. So when we put this up on the website, I've had several gentlemen that my son Matt had found some satellite photos of the place, and we put the satellite photos up, and I've gotten email back with arrows on it showing a 7,000-foot- what they're considering or saying is a runway that-
+Right, and I mentioned that I mentioned it to the lady that's ahead of our Chamber of Commerce, and she said, "Well, as far as I know," she says, "there's no airstrip out there." So we drove all over looking. We couldn't see a thing that resembled an airstrip. We had heard rumors that there was one, but we never, you know. So when we put this up on the website, I've had several gentlemen that my son Matt had found some satellite photos of the place, and we put the satellite photos up, and I've gotten email back with arrows on it showing a 7,000-foot- what they're considering or saying is a runway that-
 
 [00:28:41] Art Bell:  
 Would do it.
