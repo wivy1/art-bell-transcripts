@@ -1414,7 +1414,7 @@ And he wrote back to me that NASA is not canceling any plans to explore Europa.
 Well, it's not technically accurate. They did not approve two proposals to go to Europa, they quote did not make the cut, and I have that from Don Savage, who's going to be with us tomorrow night. Those were his words. They did not make the cut.
 
 [01:52:43] Caller 12 (Frank):  
-So these might be some questions to ask him in regards to this, because I've got this quote from from Doug Isabel that says exactly NASA is not cancelling any plans.
+So these might be some questions to ask him in regards to this, because I've got this quote from Doug Isabel that says exactly NASA is not cancelling any plans.
 
 [01:52:53] Art Bell:  
 Yeah, it's a matter. But sir, I'm telling you, it's a matter of phraseology. The way they put it, it didn't. The proposals didn't make the cut. We'll have Don Savage here tomorrow night. The man who said that. Okay. Okay. From NASA, so we don't have to wonder about that. West of the Rockies, you're on the air with Kevin Randle. Randle, hi. Hi. Where are you?

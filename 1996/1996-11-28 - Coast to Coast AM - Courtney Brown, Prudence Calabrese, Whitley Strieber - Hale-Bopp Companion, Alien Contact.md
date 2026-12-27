@@ -419,7 +419,7 @@ It's too good, exactly, and it would then narrow down who this particular person
 Right. Why does this person not yet wish to be known?
 
 [00:51:07] Prudence Calabrese:  
-Well, he, as he conveyed to us, he is wanting to get as much data as possible, and he wants to have a completely irrefutable analysis before he comes forward to the public. He is concerned that if he comes forward at this point with these photographs and some other evidence that he has, that it won't be enough, and that he'll just be besieged, and his whole career will be in turmoil. As as well as he kind of fears for the safety of his family and himself.
+Well, he, as he conveyed to us, he is wanting to get as much data as possible, and he wants to have a completely irrefutable analysis before he comes forward to the public. He is concerned that if he comes forward at this point with these photographs and some other evidence that he has, that it won't be enough, and that he'll just be besieged, and his whole career will be in turmoil. As well as he kind of fears for the safety of his family and himself.
 
 [00:51:43] Art Bell:  
 Of course.

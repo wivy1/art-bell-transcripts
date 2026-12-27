@@ -1646,7 +1646,7 @@ Well, thank you, Dragon. That's wow, it's quite an honor. Thank you for the comp
 Really, yes. Well, thank you. And and
 
 [02:01:30] Art Bell:  
-All right. So this really has changed your life. in In what way? Are you materially better off? Have things started going well? What's the deal?
+All right. So this really has changed your life. In what way? Are you materially better off? Have things started going well? What's the deal?
 
 [02:01:38] Caller 11 (Dragon):  
 Well, let me say that there was a time when I was really searching in religion, looking for truth.
