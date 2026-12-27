@@ -1932,14 +1932,26 @@ And they just talk about they're traveling behind these two rocks. It's just ope
 [02:17:05] Matthew Golombek (reversed recording):  
 Hurry over barracks, hurry over barracks.
 
+[02:17:08] Art Bell:  
+Mm.
+
 [02:17:08] David John Oates:  
-I mean, you know, a little bit of a tonal glitch on that one. But and the white man's skull, we see it now hidden.
+I mean, you know, a little bit of a tonal glitch on that one. But and the white man's skull, we see it-
+
+[02:17:15] Art Bell:  
+Yes.
+
+[02:17:15] David John Oates:  
+Now hidden.
 
 [02:17:16] Matthew Golombek (reversed recording):  
 And the white man's skull we see it now hidden. And the white man's skull we see it now hidden.
 
+[02:17:21] David John Oates:  
+I mean, I-
+
 [02:17:21] Art Bell:  
-Even I can grasp the metaphoric significance of that.
+Even I, even I can grasp the metaphoric significance of that.
 
 [02:17:27] David John Oates:  
 Oh, absolutely! It when I heard that one, it flipped me out.
@@ -2221,13 +2233,19 @@ Oh, we've had people in this country do that.
 Oh, I absolutely know. So he ran on the platform that he'd given up all his illicit life lifestyle. So a reporter comes to him and says, "Well, how do you plan to celebrate now, Mister Hawke?"
 
 [02:29:58] Unknown Speaker 4 (recording):  
-What do you celebrate? What do you celebrate? What is celebration like now?
+What are your celebration plans?
+
+[02:29:59] Bob Hawke (recording):  
+Beg your pardon?
+
+[02:30:00] Unknown Speaker 4 (recording):  
+What are your celebration plans now?
 
 [02:30:01] Bob Hawke (recording):  
 Oh, several cups of tea.
 
-[02:30:05] David John Oates:  
-A bit of sarcasm there.
+[02:30:07] David John Oates:  
+A bit of sarcasm there. And he says-
 
 [02:30:09] Art Bell:  
 Aussie sarcasm, yes.
@@ -2251,10 +2269,16 @@ I will definitely do that. It's hilarious. Let me run it again.
 Mr. Speaker. No.
 
 [02:30:48] David John Oates:  
-Tell me, what do you say, buddy?
+I mean, what do you say?
 
-[02:30:50] Art Bell:  
-Huh? Yeah, what do you say is right? I've never heard that's a riot.
+[02:30:49] Art Bell:  
+That's funny.
+
+[02:30:50] David John Oates:  
+Huh?
+
+[02:30:51] Art Bell:  
+Yeah, what do you say is right. I've never heard-that's a riot.
 
 [02:30:53] David John Oates:  
 Oh yeah. Well, here's one I found on Hillary Clinton on the Larry King show, and she's talking about life in the Washington way. And we're just loading this up now. And one, two, three, quick as a flash, here it is.

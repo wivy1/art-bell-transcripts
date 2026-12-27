@@ -3206,19 +3206,31 @@ I'd have been long gone, Mel.
 Well, again, the Basques are great.
 
 [02:24:24] Art Bell:  
-All right, well,
+All right, well, hold-
 
 [02:24:24] Mel Waters:  
-Hold no fear.
+Have no fear.
 
 [02:24:25] Art Bell:  
-Hold it, hold it right there, Mel. Here's this thing on the ground now. Not moving around much, but carefully studying each and every one of them, who by now retreated to a safe distance. That's where we'll pick up when we get back. I'm Art Bell.
+Hold it, hold it-
+
+[02:24:26] Mel Waters:  
+Oh.
+
+[02:24:26] Art Bell:  
+Right there, Mel. Here's this thing on the ground now. Not moving around much, but carefully studying each and every one of them, who by now retreated to a safe distance. That's where we'll pick up when we get back. I'm Art Bell.
 
 [02:25:24] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:25:59] Art Bell:  
-Well, I knew that Mel had found another hole, but I didn't know anything about all of this. This is incredible. Pretty freaky stuff. A number of questions for Mel. We'll try and get to the phones in this last half hour. Everybody, stay right where you are. I'm Art Bell. This is Coast to Coast AM. Once again, Mel Waters. So here is this thing staring at each and every one of you, examining you. Obviously intelligent in some way, and it looks like a seal, not like a sheep at all. Something like a sheep. Yeah. So that came out of this godforsaken tumor that was in this thing. What did you? What happened?
+Well, I knew that Mel had found another hole, but I didn't know anything about all of this. This is incredible. Pretty freaky stuff. A number of questions for Mel. We'll try and get to the phones in this last half hour. Everybody, stay right where you are. I'm Art Bell. This is Coast to Coast AM. Once again, Mel Waters. So here is this thing staring at each and every one of you, examining you. Obviously intelligent in some way, and it looks like a seal, not like a sheep at all.
+
+[02:26:35] Mel Waters:  
+Nothing like a sheep.
+
+[02:26:35] Art Bell:  
+Yeah. So that came out of this godforsaken tumor that was in this thing. What did you? What happened?
 
 [02:26:46] Mel Waters:  
 Well, you know, we got I got this the seal and he's you know he's kind of grinding, waddles around a little bit in the direction of the hole and he's just sort of is watching us some more and we're sort of kind of at a safe distance but we kind of encroach upon a little bit there and I'm telling Basque, you're the big brave Basque here. You know, don't be afraid of this thing here. I'm just you know just ordinary old guy here. Just so you know, we did we went up to it there and it just looked at us here and the look that it was giving us was the only way I can describe it. It was like the most compassionate look that I'd ever seen from any face. It just the way the eyes were looking and feeling this, and so some amount of time elapsed, and the little seal there starts to waddle again towards the hole, and I get this feeling that it wants to go up on the ledge, on the collar.
@@ -3410,10 +3422,10 @@ Just northern Nevada? Is that as-
 I'm going- I'm going to put it there. I don't want. I don't want. I don't want the tribal people up there to be overwhelmed by people you know rushing out of Reno to get up there and
 
 [02:39:26] Art Bell:  
-Right, which they would.
+Right, right, which they would.
 
 [02:39:28] Mel Waters:  
-And so on, all of that. I am going to go back.
+And doing all of that. I am going to go back.
 
 [02:39:33] Art Bell:  
 Do you think you could politely approach the Basque and without identifying the specific area get photographs?
