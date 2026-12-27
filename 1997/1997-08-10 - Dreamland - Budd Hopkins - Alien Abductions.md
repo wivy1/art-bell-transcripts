@@ -101,10 +101,16 @@ I drove up to where it went into the swamp and took out my camera. By this time,
 Then the end of July, David Shealy, owner of the Florida Panther Gift Shop in Big Cypress Trail Lakes Campground, found two large, 13.5 inch long primate-looking tracks and made plaster of Paris casts of them, and he found a chunk of reddish brown hair on a tree. He talked about these discoveries on a Fort Myers, Florida radio station around July 29th. This is what David Shealy in Ochopee, Florida, said happened next.
 
 [00:12:59] David Shealy (recording):  
-I came home from a radio station, this one in Fort Myers, and it's about 9:30 at night. I'm sitting in my house. I get a knock on my door, and there's two guys standing there dressed in black, and it's dark, and they got on sunglasses. And I'm thinking, oh my God, what's going on? Normally out here, it's either a friend or somebody who's in trouble, but I knew this was different. They came in, asked my name, they came into my house, they pulled out some kind of ID, and they said they were there to get the tracks and the hair. Well, I had left the tracks in my truck, and it was raining, and I didn't tell them that. But they said, "Well, what about the hair?" Well, I look over at the table because the hair's sitting there in the open, and then they look over at it, and I said, "Well, it's right here." I mean, it was too late by then. And then the one pulls open his jacket. He grabs the hair out of my hand. Pulls open his jacket. When he opens his jacket, I notice he's got on a big, like a belt with all kinds of bullets and clips and stuff. I don't. I'm not saying he had bullets. I'm saying it looked like it. There were like cart, like canisters on his belt. Definitely armed in some way. He was equipped. I don't know if you'd call it armed or not. He was equipped.
+I came home from a radio station, this one in Fort Myers, and it's about 9:30 at night. I'm sitting in my house. I get a knock on my door, and there's two guys standing there dressed in black, and it's dark, and they got on sunglasses. And I'm thinking, oh my God, what's going on? Normally out here, it's either a friend or somebody who's in trouble, but I knew this was different. They came in, asked my name, they came into my house, they pulled out some kind of ID, and they said they were there to get the tracks and the hair. Well, I had left the tracks in my truck, and it was raining, and I didn't tell them that. But they said, "Well, what about the hair?" Well, I look over at the table because the hair's sitting there in the open, and then they look over at it, and I said, "Well, it's right here." I mean, it was too late by then. And then the one pulls open his jacket. He grabs the hair out of my hand. Pulls open his jacket. When he opens his jacket, I notice he's got on a big, like a belt with all kinds of bullets and clips and stuff. I don't know. I'm not saying he had bullets. I'm saying it looked like it. There were like cart, like canisters on his belt.
+
+[00:14:11] Linda Moulton Howe (recording):  
+Definitely armed in some way?
+
+[00:14:14] David Shealy (recording):  
+He was equipped. I don't know if you'd call it armed or not. He was equipped.
 
 [00:14:18] Linda Moulton Howe (recording):  
-And as he opened up his jacket and took the hair, what did he do with the hair?
+Mm-hmm. And as he opened up his jacket and took the hair, what did he do with the hair?
 
 [00:14:23] David Shealy (recording):  
 About halfway from his waist, on his underarm, inside of his jacket, had a long slit, and it was like a pocket. And it kind of just fell open when he opened his jacket, and he stuck it right in that pocket.

@@ -74,7 +74,13 @@ And then when they're in the briefing room, they say, "Hey man, guess what? Art 
 Yeah.
 
 [00:12:32] John Lear:  
-Saw me flying. I guess I'm an alien, huh?" And that's their little joke that they play on the public. So I'm not saying that happened, but that's the little things that they like to do.
+Saw me flying. I guess I'm an alien, huh?"
+
+[00:12:34] Art Bell:  
+Yeah.
+
+[00:12:35] John Lear:  
+And that's their little joke that they play on the public. So I'm not saying that happened, but that's the little things that they like to do.
 
 [00:12:41] Art Bell:  
 John, my guess would have to be - I said it earlier in the week. If somebody pressed me against the wall and said, "We want your best guess, and out with it now, or we're punching you," I'd have had to say, "I thought that it might be some sort of military secret aircraft." That is my first guess, and there was nothing about it that would suggest, except that it's like it performed as nothing, John, I've ever seen or that I've understood on Earth could fly in the air, too slow, too quiet, too close.

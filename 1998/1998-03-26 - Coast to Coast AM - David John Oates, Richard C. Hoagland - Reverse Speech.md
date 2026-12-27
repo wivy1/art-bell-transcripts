@@ -2140,7 +2140,16 @@ Hear, hear.
 I mean, it's such a new field, and the skepticism out there is not as high as it was when I first went public, but it's still there, and it's got to be approached with great caution and respect. And I admonish anyone out there practicing reverse speech. Please exercise significant precaution in documentation. Make sure you follow the protocol down to the letter. And I don't know what else to say. Okay, let's move on. This is another one we're pulling up, and he's talking about a lethal event in 1999.
 
 [02:05:41] Ed Dames (recording):  
-Well, the the kill shot that PSI TECH is describing a very lethal event. We think we the best that we can do, and as remote viewers, is in 1999. We're saying spring of '99. The pre a precursor that we were talking about, right? We were saying that something may happen as early as December, and that was a coronal. There was a coronal mass ejection in December. Yes.
+Well, the kill shot that PSI TECH is describing a very lethal event. We think we the best that we can do, and as remote viewers, is in 1999. We're saying spring of '99. The pre- a precursor that we were talking about?
+
+[02:06:03] Art Bell (recording):  
+Right.
+
+[02:06:03] Ed Dames (recording):  
+We were saying that something may happen as early as December, and that was a coronal- There was a coronal mass ejection in December.
+
+[02:06:10] Art Bell (recording):  
+Yes.
 
 [02:06:10] David John Oates:  
 Now here we have another reference to Navy. You remember the reversal before? Defend that naval weapon.

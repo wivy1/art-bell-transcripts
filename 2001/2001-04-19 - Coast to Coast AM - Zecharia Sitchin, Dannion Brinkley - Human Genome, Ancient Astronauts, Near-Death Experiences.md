@@ -1007,7 +1007,25 @@ Yeah, that's really interesting-
 Because everything is connected in an energy field. Like we float in this.
 
 [01:10:31] Art Bell:  
-Okay, did you at that point have the kind of consciousness that would allow you to say to yourself, "Wow, look at me, look at them, I'm lying there, and look at them, and what's happened?" I mean, were you thinking at that? Did you have that kind of rational thought process at that time? Or you were no, just sort of detached, not even thinking about it, watching?
+Okay, did you at that point have the kind of consciousness that would allow you to say to yourself, "Wow, look at me, look at them, I'm lying there, and look at them, and what's happened?" I mean, were you thinking at that? Did you have that kind of rational-
+
+[01:10:51] Dannion Brinkley:  
+No.
+
+[01:10:51] Art Bell:  
+Thought process at that time? Or you were-
+
+[01:10:53] Dannion Brinkley:  
+No.
+
+[01:10:53] Art Bell:  
+No? Just sort of detached-
+
+[01:10:55] Dannion Brinkley:  
+Detached.
+
+[01:10:55] Art Bell:  
+Not even thinking about it, watching?
 
 [01:10:56] Dannion Brinkley:  
 Just detached observation. Where I was, I was comfortable and safe, and remember, my mind said, "If I wasn't on fire and burning-"
@@ -2546,7 +2564,13 @@ Okay. All right. Thank you very much.
 You're welcome. Take care. West of the Rockies. You're on the air with Dannion Brinkley. Hi.
 
 [02:43:16] Caller 4:  
-First, I wanted to say how much I appreciate the people you've had interviewed the last few days. It's been incredible. Thank you. I wondered, Dannion, I believe I've been called to do something here, and I heard a little bit of mention about you had a couple of years when first it was very difficult and to even be exposed to others and such. And I'm having difficulty, and I have a pretty clear vision of what to do, but I can't seem to get it done.
+First, I wanted to say how much I appreciate the people you've had interviewed the last few days. It's been incredible.
+
+[02:43:26] Art Bell:  
+Thank you.
+
+[02:43:27] Caller 4:  
+I wondered, Dannion, I believe I've been called to do something here, and I heard a little bit of mention about you had a couple of years when first it was very difficult and to even be exposed to others and such. And I'm having difficulty, and I have a pretty clear vision of what to do, but I can't seem to get it done.
 
 [02:43:54] Dannion Brinkley:  
 Well, I feel the same way. I've been at this for 25 years, but you see, remember, I'm living proof in the books that I write and the stuff that I do that you can get it done. I want to have a life. I have given- I'm 50 years old. I've given 25 years of my life to fulfill a project. I am within fingertips of accomplishing it, and I have the data in front of me, and I decided to, you know, talk to people, and the way I want to do it is to put it out on the web, `dannion.com`, and I'm going to build this and explain everything and put it out there. And I've now heard that you can even talk on the internet.
@@ -2555,7 +2579,13 @@ Well, I feel the same way. I've been at this for 25 years, but you see, remember
 You can. Caller, what's preventing you from-
 
 [02:44:32] Dannion Brinkley:  
-You can achieve it. If you really want a life, you can achieve it, and I want a life. I've already begun to design the new life that I get to be as Dannion Brinkley.
+You can achieve it.
+
+[02:44:34] Caller 4:  
+Well, I-
+
+[02:44:34] Dannion Brinkley:  
+If you really want a life, you can achieve it, and I want a life. I've already begun to design the new life that I get to be as Dannion Brinkley.
 
 [02:44:41] Art Bell:  
 Okay, but caller, what do you think is holding you up?
@@ -2564,7 +2594,13 @@ Okay, but caller, what do you think is holding you up?
 Well, I'm disabled. I don't have the money to- I'm supposed to build a spiritual retreat 60 miles southwest of here, and I have-
 
 [02:44:51] Dannion Brinkley:  
-Dislike me, doesn't it? I was dead, completely paralyzed, and I had to build a spiritual retreat. Did you have a near-death experience?
+Sounds just like me, doesn't it, Art? I was dead,
+
+[02:44:53] Art Bell:  
+Uh-huh.
+
+[02:44:54] Dannion Brinkley:  
+Completely paralyzed, and I had to build a spiritual retreat. Did you have a near-death experience?
 
 [02:44:59] Caller 4:  
 Very similar. I had an enlightenment experience on November 20th.
