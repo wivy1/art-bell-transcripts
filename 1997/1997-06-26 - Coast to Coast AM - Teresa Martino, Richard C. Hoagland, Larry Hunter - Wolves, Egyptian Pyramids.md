@@ -1610,7 +1610,7 @@ Well, it was sort of that, and through Reuters, I think. Okay. But the Egyptians
 All right, you two, hold on, and folks, we have only just begun. You have not heard the really incredible part yet. Stay right where you are. This is CBC.
 
 [02:00:05] Ross Mitchell (recording):  
-At 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+At 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:00:24] Art Bell:  
 It sure is. Good morning, Richard C. Hoagland is my guest. With him, Larry Hunter. The information you're about to hear is going to blow you away. It's nine. All right, so we've got this tunnel. We've got a door at the end. We've got a seemingly impossible puzzle, an area that no human being can get to. Zahi Hawass would not allow the laser look-see through this little tiny crack. As Zahi, according to our guest Larry Hunter, was under indictment himself,

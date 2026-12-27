@@ -1889,7 +1889,7 @@ Right, Mark. Well, what you've got to do is put on your beat frequency oscillato
 
 I have a little starter antenna kit hooked up. even the radio outside to see if I can get better reception. Everything else I'm able to pick up on the radio is a foreign language or also religious broadcast. And unfortunately, I'm monolingual. Find no solace in organized religion. Enjoy your show very much, and sorry I cannot pick up Dreamland. Knowing the way my taste runs, I was wondering if you might be able to jot down a few stations I should be able to pick up. Well, yes. If you have a starter kit, that means you've got the book, and that'll tell you exactly where the BBC, for example, is.
 
-Would you give me the number to your BBS? Yes, it is area code 702-727-7091 7091.
+Would you give me the number to your BBS? Yes, it is area code 702-727-7091, 7091.
 
 Were you a DJ in Okinawa around '69 through '72 on KSBK. Yes, Mark, I was. You bet I was. I was there for several years. Lived as a civilian there, almost as a Japanese person, actually, for years and years and years. And did a radio show on the only commercial broadcast station in the Far East, and that was indeed KSBK.
 

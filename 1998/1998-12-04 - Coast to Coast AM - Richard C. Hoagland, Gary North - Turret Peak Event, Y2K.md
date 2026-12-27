@@ -1987,7 +1987,7 @@ So that people, if they want to get on the list, they can do it, and all I have 
 Give me the numbers again. I'm not-
 
 [02:19:59] Gary North:  
-872 7733.
+872-7733.
 
 [02:20:03] Art Bell:  
 33\. Is that a 24-hour number?

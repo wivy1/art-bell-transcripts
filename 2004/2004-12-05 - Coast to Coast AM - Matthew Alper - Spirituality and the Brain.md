@@ -363,7 +363,7 @@ Uh huh.
 But at any rate, doggone it, they look good and-
 
 [00:34:49] Art Bell:  
-No, they look better than good. They look like a window on the world. I mean, there is as big a difference between regular TV and honest to God HD TV as there was between black and white and color. And you will notice the first time you walk into a Circuit City or one of those places that specializes in HD, you know your jaw will go down and hit your chest. I mean, it is that good. Really, it is. East of the Rockies, you're on the air. Hi.
+No, they look better than good. They look like a window on the world. I mean, there is as big a difference between regular TV and honest to God HDTV as there was between black and white and color. And you will notice the first time you walk into a Circuit City or one of those places that specializes in HD, you know your jaw will go down and hit your chest. I mean, it is that good. Really, it is. East of the Rockies, you're on the air. Hi.
 
 [00:35:18] Caller 3 (Barry):  
 Hi, Art. It's Barry from Pennsylvania.

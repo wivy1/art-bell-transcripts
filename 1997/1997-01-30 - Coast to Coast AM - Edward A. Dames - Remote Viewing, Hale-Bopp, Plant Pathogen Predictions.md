@@ -2146,7 +2146,7 @@ This gentleman wants to write me, I can give our PO box number two.
 All right, we will do that. Following the break here at the top of the hour. Okay. All right, Ed Dames is my guest. I'm Art Bell. We'll be right back.
 
 [02:43:39] Ross Mitchell:  
-Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network. It
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network. It
 
 [02:44:01] Art Bell:  
 Is. All right. From Bellevue, Nebraska, Ed. The following: If this is to come to pass, what about the rainforests all over the world? They're a direct link to the weather around the world. And if they didn't exist, we here in the U.S. would not receive much rain. And without rain, the U.S. would be without water. And without water, nothing would grow.

@@ -239,7 +239,7 @@ And here's the Talk 102 forecast for Central Illinois. Look for partly cloudy sk
 This is Talk 102. Think of us as food for the mind.
 
 [00:24:42] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:25:13] Art Bell:  
 Now again, here I am. Hi everybody. Back to John Ronner in just one moment.
@@ -558,7 +558,7 @@ And the Talk 102 forecast for Central Illinois calls for partly cloudy skies ton
 Don't go changing. You're right where you should be. Talk 102.
 
 [01:03:25] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:03:56] Art Bell:  
 Now again, here I am. Want to add, and we're going to talk about photography in just a moment. It's very interesting question. I have a special photograph from a lady who claims that it is a photograph of God, and that this, and doggone if it doesn't look like God too, but that this image that you will see on the photograph was not there when the picture was taken. Now we've got that on our bulletin board service, and you can download it and look for yourself. Bulletin board is open 24 hours a day, and if you would like to call it, it is area code 702-727-1709, 702-727-1709.
