@@ -173,7 +173,7 @@ It would have been, I suppose, in one way interesting, but I'm sitting here sayi
 Oh, yeah. Well, nowadays we're pretty much on top of these things, and satellites can be somewhat safeguarded from events like this.
 
 [00:11:50] Art Bell:  
-How does the one that produced the amazing auroral display Friday- How much- is there a way to describe how much bigger the flare we had today is than that one? In other words, with the Richter scale in earthquakes, we know we go by a magnitude of ten. When you look at this GOES X-ray scale, is it a linear progression or does it increase exponentially?
+How does the one that produced the amazing auroral display Friday- How much- is there a way to describe how much bigger the flare we had today is than that one? In other words, with the Richter scale in earthquakes, we know we go by a magnitude of 10. When you look at this GOES X-ray scale, is it a linear progression or does it increase exponentially?
 
 [00:12:18] Bill Marquette:  
 Right.

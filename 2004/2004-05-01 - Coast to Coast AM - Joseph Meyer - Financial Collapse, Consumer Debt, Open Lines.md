@@ -1952,13 +1952,13 @@ I think it is going to get worse before it gets better. I think a lot of people 
 Oh, by all means, we should have hit that earlier. Social Security.
 
 [02:38:28] Joseph Meyer:  
-You know, going back when Social Security was formed in the early 1930s, we had roughly 75 people paying in for every one drawing down benefits.
+You know, going back when Social Security was formed in the early 1930s, we had roughly 75 people paying in for every 1 drawing down benefits.
 
 [02:38:40] Art Bell:  
 Right.
 
 [02:38:40] Joseph Meyer:  
-We currently have three paying in for every one drawing down benefits.
+We currently have 3 paying in for every 1 drawing down benefits.
 
 [02:38:46] Art Bell:  
 My gosh.

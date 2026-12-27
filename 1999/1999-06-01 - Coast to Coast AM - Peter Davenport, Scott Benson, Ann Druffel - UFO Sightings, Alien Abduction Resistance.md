@@ -138,13 +138,13 @@ Height. As I said, it started out very low, just slightly above the tree line. M
 Right.
 
 [00:12:24] Scott Benson:  
-And subtending one inch of that aluminum rod, holding it at arm's length, about 30 inches from my eyes.
+And subtending 1 inch of that aluminum rod, holding it at arm's length, about 30 inches from my eyes.
 
 [00:12:32] Art Bell:  
 Right.
 
 [00:12:32] Scott Benson:  
-That sets up a ratio of one inch to 30 inches. Then I just do simple proportions using that same ratio. And if the object were at 200 yards from me, it would have been 30 feet long.
+That sets up a ratio of 1 inch to 30 inches. Then I just do simple proportions using that same ratio. And if the object were at 200 yards from me, it would have been 30 feet long.
 
 [00:12:47] Art Bell:  
 Okay.

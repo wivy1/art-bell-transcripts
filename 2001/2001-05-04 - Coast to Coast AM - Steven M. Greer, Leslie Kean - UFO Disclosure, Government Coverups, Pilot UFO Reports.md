@@ -137,7 +137,7 @@ It's a great question, and I asked Richard Haines that. He was a scientist who k
 I might.
 
 [00:18:01] Leslie Kean:  
-But he, you know, he said he couldn't say for sure. He's interviewed, you know, many, many pilots, but his estimate was somewhere between 20 and 40 are not reported for every one that is. But, you know, that's- well,
+But he, you know, he said he couldn't say for sure. He's interviewed, you know, many, many pilots, but his estimate was somewhere between 20 and 40 are not reported for every 1 that is. But, you know, that's- well,
 
 [00:18:14] Art Bell:  
 That tells you clearly-

@@ -1254,7 +1254,7 @@ Oh, viruses!
 I don't know about you, but I get it three or four times a day.
 
 [01:58:09] Art Bell:  
-Howard, I get it a hundred times more. I might get, let's see, for every ten emails I download, I get at least one Klez virus. I get various other viruses that I'm not adept at identifying, except that I can see them instantly. I don't need some virus program.
+Howard, I get it a hundred times more. I might get, let's see, for every 10 emails I download, I get at least 1 Klez virus. I get various other viruses that I'm not adept at identifying, except that I can see them instantly. I don't need some virus program.
 
 [01:58:28] Howard Rheingold:  
 Yeah,

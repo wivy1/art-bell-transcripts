@@ -1185,7 +1185,7 @@ And this type of phenomenon would do that. Not necessarily the galactic cosmic r
 Quite correct.
 
 [02:14:54] Paul LaViolette:  
-Solar flare tracks records. Dr. Zook from NASA studied the solar flare track records and found the a number of these tracks went up something like fifty fold as you go back to the end of the ice age from around 12 to 16 thousand years ago in that period.
+Solar flare tracks records. Dr. Zook from NASA studied the solar flare track records and found the a number of these tracks went up something like 50-fold as you go back to the end of the ice age from around 12 to 16 thousand years ago in that period.
 
 [02:15:19] Art Bell:  
 Have you been watching the recent reports of solar flares? We've been having some real whiz bangers, along with CMEs.
