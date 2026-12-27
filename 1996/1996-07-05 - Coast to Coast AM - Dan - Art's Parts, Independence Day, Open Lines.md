@@ -2148,7 +2148,7 @@ C5s. biggest plane in the world.
 Yeah, they're like flying warehouses.
 
 [02:15:49] Caller 27:  
-That's it. I think they carry about ten Greyhound buses at a time.
+That's it. I think they carry about 10 Greyhound buses at a time.
 
 [02:15:56] Art Bell:  
 Yeah, something like that.

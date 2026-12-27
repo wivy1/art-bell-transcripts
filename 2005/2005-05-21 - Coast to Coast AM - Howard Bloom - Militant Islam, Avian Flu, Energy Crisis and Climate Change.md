@@ -775,7 +775,7 @@ Good God!
 And the engines are mounted on the equivalent of the cushiest sort of shock absorbers you've ever seen in your life.
 
 [01:04:49] Art Bell:  
-All right, hold it right there. Two submarines, each with sixteen nuclear-tipped missiles. Submarines at any time virtually could come under the influence and control of Islamic terrorists. Now that's something to think about, isn't it? From the high desert in the middle of the night with Howard Bloom, where scary stories like this are told. I'm Art Bell.
+All right, hold it right there. Two submarines, each with 16 nuclear-tipped missiles. Submarines at any time virtually could come under the influence and control of Islamic terrorists. Now that's something to think about, isn't it? From the high desert in the middle of the night with Howard Bloom, where scary stories like this are told. I'm Art Bell.
 
 [01:07:02] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

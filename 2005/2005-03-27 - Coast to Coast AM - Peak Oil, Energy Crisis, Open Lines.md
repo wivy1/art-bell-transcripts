@@ -1449,7 +1449,7 @@ I think a lot of them are feeling a pinch.
 And I really shouldn't limit it to that. I mean, even the big trucking companies-they're really, by scale, facing the same thing.
 
 [01:41:59] Caller 18 (Larry):  
-Well, if you take a mile per gallon and multiply it by a hundred trucks, you can just imagine what they're spending extra.
+Well, if you take a mile per gallon and multiply it by 100 trucks, you can just imagine what they're spending extra.
 
 [01:42:05] Art Bell:  
 Yeah, I can. The independents, you guys are going to fall first, of course.

@@ -1103,7 +1103,7 @@ Listen, this one in Minot, Art-they not only got inside the silo, they lifted th
 Well, I heard about the scrambled circuitry. In fact, I heard they were just disabled. I didn't hear the exact details. I talked to one man who was called in to actually work on the circuitry after this occurred to try and figure out what the hell had happened. They never did. But I had not heard about the melted warhead. Melted the warhead. That's a new one.
 
 [01:03:44] Robert O. Dean:  
-The Minuteman at that time. I don't know whether they still do or not, but it had ten multiple targeted warheads on the end of the damn thing.
+The Minuteman at that time. I don't know whether they still do or not, but it had 10 multiple targeted warheads on the end of the damn thing.
 
 [01:03:53] Art Bell:  
 Right, MIRVed.

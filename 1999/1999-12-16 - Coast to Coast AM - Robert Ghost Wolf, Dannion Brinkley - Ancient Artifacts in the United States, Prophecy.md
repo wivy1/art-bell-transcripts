@@ -710,13 +710,13 @@ There's a lot more.
 A lot more?
 
 [00:39:59] Robert Ghost Wolf:  
-There's a lot more. We've just scratched the surface. But if this one exists, the culture, the history, tradition, myth says there are twelve of them.
+There's a lot more. We've just scratched the surface. But if this one exists, the culture, the history, tradition, myth says there are 12 of them.
 
 [00:40:10] Art Bell:  
 12 sites?
 
 [00:40:11] Robert Ghost Wolf:  
-Twelve of these locations where the records have been kept.
+12 of these locations where the records have been kept.
 
 [00:40:14] Art Bell:  
 Boy, don't you hope it's a hoax? I'm not sure. I'm not exactly sure what I hope as a result of this.

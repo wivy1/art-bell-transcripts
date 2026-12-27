@@ -850,7 +850,7 @@ Colin Kelly.
 Colin Kelly. My Air Force career is a lot more recent. I've heard the name though.
 
 [01:16:55] Martin Caidin:  
-Well, this was 1942, and the books today will tell you that Colin Kelly, Jr. took his B-17 and made a suicide dive into the 23,000-ton battleship Haruna. The truth is, Colin Kelly never rammed a battleship, never won the Medal of Honor, never attacked any ship, and in terms of a dive into it, but bombed that battleship from 23,000 feet with thirty Japanese fighters attacking him, and the airplane was set on fire. Colin Kelly stayed at the controls of his airplane till all his men bailed out, and then he bailed out, and as just as he did, his airplane exploded. His body fell to the ground about 3,000 feet from the tower at Clark Field and Manila in the Philippines.
+Well, this was 1942, and the books today will tell you that Colin Kelly, Jr. took his B-17 and made a suicide dive into the 23,000-ton battleship Haruna. The truth is, Colin Kelly never rammed a battleship, never won the Medal of Honor, never attacked any ship, and in terms of a dive into it, but bombed that battleship from 23,000 feet with 30 Japanese fighters attacking him, and the airplane was set on fire. Colin Kelly stayed at the controls of his airplane till all his men bailed out, and then he bailed out, and as just as he did, his airplane exploded. His body fell to the ground about 3,000 feet from the tower at Clark Field and Manila in the Philippines.
 
 [01:17:44] Art Bell:  
 Yes.

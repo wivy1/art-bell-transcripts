@@ -1376,7 +1376,7 @@ Yes, that's what I'm saying.
 Isn't that interesting?
 
 [02:37:47] Red Elk:  
-Only those that go through it and survive are those that the Creator has chosen. What will happen? You'll have 30 to 40 years of pure survival, deep survival, picking up a rock to hit another rock to make a knife, not knowing how to knap it, you know, into a sharp edge, but just busting rock against rock to cut. People in time will a big city will be sixteen mud huts like in Africa, made up of mud and what little vegetation they can find.
+Only those that go through it and survive are those that the Creator has chosen. What will happen? You'll have 30 to 40 years of pure survival, deep survival, picking up a rock to hit another rock to make a knife, not knowing how to knap it, you know, into a sharp edge, but just busting rock against rock to cut. People in time will a big city will be 16 mud huts like in Africa, made up of mud and what little vegetation they can find.
 
 [02:38:25] Art Bell:  
 But that means that everything we now know our big cities, our industrial might, our military might, our infrastructure. You said roads would essentially be gone. You'd only find short portions of them. What is it, Red Elk, that could do this kind of incredible, just incredible, unbelievable damage?

@@ -1865,7 +1865,7 @@ Yeah, SETI League. Absolutely, SETI League plug time.
 Now, to do that, you would ideally have a satellite dish, maybe one of the big C-band 12-foot satellite dishes, and that would be enough, right? Along with some few conversions or something.
 
 [02:02:07] H. Paul Shuch:  
-Well, that's what our hundred and fifteen stations around the world are using right now: converted backyard satellite TV dishes in the three to five meter diameter range, that's 10 to 15 feet or so. You add some electronics, which we help our members to construct,
+Well, that's what our 115 stations around the world are using right now: converted backyard satellite TV dishes in the three to five meter diameter range, that's 10 to 15 feet or so. You add some electronics, which we help our members to construct,
 
 [02:02:23] Art Bell:  
 Right.

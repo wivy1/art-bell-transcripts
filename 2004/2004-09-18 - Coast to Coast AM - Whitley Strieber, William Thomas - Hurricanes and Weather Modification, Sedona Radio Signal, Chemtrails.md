@@ -567,7 +567,7 @@ The patent called for it to be put into jet fuel. In fact, using airliners to do
 Well, again, the fellow who wrote the little critical bit that I read, you know, suggested that if what you say is going on is going on, it would be so logistically a nightmare that it would stick out like a sore thumb. What are you? How do you answer that?
 
 [01:14:36] William Thomas:  
-Well, I answer it by saying the United States Air Force has seven hundred. They admit to seven hundred tanker planes. They fly all the time.
+Well, I answer it by saying the United States Air Force has 700. They admit to 700 tanker planes. They fly all the time.
 
 [01:14:44] Art Bell:  
 No, but I mean the gathering of the materials, the dispensing, the loading, the you know, the whole logistical nightmare associated with a project of that magnitude.

@@ -1366,7 +1366,7 @@ Machines and.
 Beta machines were actually superior to VHS, but VHS out marketed them, and so now we have a format that's okay, but it's not as good as Beta was.
 
 [01:12:54] Caller 19 (Roger):  
-I like the Beta real well. I have a collection of them. Actually, I have about twenty Beta machines in my collection, and thirty of the RCA video disc players.
+I like the Beta real well. I have a collection of them. Actually, I have about 20 Beta machines in my collection, and 30 of the RCA video disc players.
 
 [01:13:05] Art Bell:  
 You have my goodness, sir. that my goodness, I'll say it again. That's incredible. Your house must look like a store. I too am a video fi. I love video. I love good video. Just love it, and I collect movies. So there you go. I've got satellite dishes coming out my ears. Love the technology. West of the Rockies, you're on the air. Hi.

@@ -2001,7 +2001,7 @@ Hi. I talked to you some time ago about the rockets that NASA is launching.
 Yes.
 
 [03:07:15] Caller 13 (Sandy):  
-I've got the paperwork. My contacts in Puerto Rico sent me some paper clippings today, and also quite an extensive letter. And apparently, they've already sent up two of the eleven rockets. Also, in conjunction with this, and in the same town from which the rockets were fired, there was another chupacabra attack. On
+I've got the paperwork. My contacts in Puerto Rico sent me some paper clippings today, and also quite an extensive letter. And apparently, they've already sent up 2 of the 11 rockets. Also, in conjunction with this, and in the same town from which the rockets were fired, there was another chupacabra attack. On
 
 [03:07:38] Art Bell:  
 Yeah, I'm hearing chupacabras are back.
