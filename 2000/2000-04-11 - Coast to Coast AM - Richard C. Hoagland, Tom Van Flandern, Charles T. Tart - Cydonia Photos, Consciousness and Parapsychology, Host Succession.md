@@ -926,10 +926,16 @@ Let me give you an example of that kind of misunderstanding. A friend of mine wh
 That is interesting. I have interviewed some of the world's best intuitives, and they have put partially into words what they have felt when they have visions or when they have intuitive sessions. Gordon-Michael Scallion's a really good example of that. He's-
 
 [01:27:52] Charles T. Tart:  
-Yeah. I think you've had Joe McMoneagle on.
+Yeah. I think you've had Joe McMoneagle on, right?
 
 [01:27:54] Art Bell:  
-Sure, sure I have. Yeah, Joe's really good. You did a lot of the early work on remote viewing, and a lot of my audience is very skeptical of remote viewing. Although perhaps as many guests as I've had in the area, not so many anymore. I don't know. Remote viewing is it? Is it, Doctor? Is it? Is it real?
+Sure, sure I have.
+
+[01:27:55] Charles T. Tart:  
+Yeah, Joe's really good.
+
+[01:27:56] Art Bell:  
+You did a lot of the early work on remote viewing, and a lot of my audience is very skeptical of remote viewing. Although perhaps as many guests as I've had in the area, not so many anymore. I don't know. Remote viewing is it? Is it, Doctor? Is it? Is it real?
 
 [01:28:16] Charles T. Tart:  
 Yes. And you know those folks who would really like to learn more about it. You know, there's going to be a conference in Mesquite toward the end of May. I've got a link to it on my website. I'm going to be one of the speakers there.

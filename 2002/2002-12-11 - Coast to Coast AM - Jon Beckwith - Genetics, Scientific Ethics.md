@@ -230,13 +230,37 @@ Hi. This morning, I went with my husband, and he had a meeting, and I just waite
 We are getting ready for something. Let me add to what you have just said. Not only have I seen the jets that you're talking about, but we have had over the last week or so here in Pahrump, Nevada, a constant stream of black, odd-looking, unmarked helicopters going directly over the house here, and really weird stuff. Just jets all over. The United States is getting ready to go to war.
 
 [00:34:14] Caller 4 (Kathy):  
-Oh, that's what's going on. I wondered if that was because they were flying like two came so close together. Look close from where you are on the ground, and like the chemtrails, just like absolutely, just like went together, and they were just flying. Just I saw so many of them just flying back and forth, back and forth, like in a grid pattern, but a straight grid pattern, and just laying down these trails. Yep. And they just all of a sudden just appear, and you'd see the lines and the chemtrails, and they just keep coming.
+Oh.
+
+[00:34:14] Art Bell:  
+That's what's going on.
+
+[00:34:16] Caller 4 (Kathy):  
+I wondered if that was because they were flying like two came so close together. Look close from where you are on the ground.
+
+[00:34:23] Art Bell:  
+Mm.
+
+[00:34:24] Caller 4 (Kathy):  
+And like the chemtrails, just like absolutely, just like went together, and they were just flying. Just I saw so many of them just flying back and forth, back and forth, like in a grid pattern, but a straight grid pattern, and just laying down these trails.
+
+[00:34:38] Art Bell:  
+Yep.
+
+[00:34:39] Caller 4 (Kathy):  
+And they just all of a sudden just appear, and you'd see the lines and the chemtrails, and they just keep coming.
 
 [00:34:44] Art Bell:  
-All right. Well, whether they're chemtrails or not, or just the jets flying maneuvers, would take some sort of analysis. But what you did say about the number of jets and aircraft in the air right now in our area, dead on the money. And thank you very much. Believe it.
+All right. Well, whether they're chemtrails or not, or just the jets flying maneuvers, would take some sort of analysis. But what you did say about the number of jets and aircraft in the air right now in our area, dead on the money. And thank you very much.
 
 [00:34:58] Caller 4 (Kathy):  
-I was just I was born and raised here, and I was just standing there going, "My God, what is going on?"
+Believe it. I was just-
+
+[00:34:58] Art Bell:  
+Yeah.
+
+[00:34:59] Caller 4 (Kathy):  
+I was born and raised here, and I was just standing there going, "My God, what is going on?"
 
 [00:35:03] Art Bell:  
 Well, preparation for a war is what's going on. Thank you. I think there's no question about it. We know to some degree, or even a great degree, what they've got in Iraq. We know they've got the willingness to use it, and I rather think that we are preparing for the inevitable. Again, why we're doing this dance with the UN and the rest of the world-I suppose I understand it to some degree politically, but we might as well just get ready. And we are getting ready to do business, so that's what you're seeing in our skies, east of the Rockies. You're on the air. Hello.

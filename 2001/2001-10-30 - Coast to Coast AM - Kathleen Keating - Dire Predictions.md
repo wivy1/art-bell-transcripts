@@ -1988,7 +1988,19 @@ Well, it's worked for me. But anyway, I think.
 If I had anthrax, I think I'd want antibiotics.
 
 [01:49:04] Caller 18 (Nancy):  
-Well, you know, everybody has their own opinion. That's true. But and I know it's worked for me. It's killed all kinds of bacteria for me, and colds and pneumonia and all kinds of stuff. So, anyway, you create your own reality by the belief system you have. So I feel if we don't start realizing that all religions on the planet teach love and forgiveness, and if we don't start walking our talk, like the Indians say, or practicing what we preach is forgiveness and love. We're never going to make it to the next level, like Dr. Kaku says. We need to start forgiving people and loving them.
+Well, you know, everybody has their own-
+
+[01:49:06] Art Bell:  
+That's true.
+
+[01:49:07] Caller 18 (Nancy):  
+Opinion.
+
+[01:49:07] Art Bell:  
+That's true.
+
+[01:49:08] Caller 18 (Nancy):  
+But and I know it's worked for me. It's killed all kinds of bacteria for me, and colds and pneumonia and all kinds of stuff. So, anyway, you create your own reality by the belief system you have. So I feel if we don't start realizing that all religions on the planet teach love and forgiveness, and if we don't start walking our talk, like the Indians say, or practicing what we preach is forgiveness and love. We're never going to make it to the next level, like Dr. Kaku says. We need to start forgiving people and loving them, and-
 
 [01:49:39] Art Bell:  
 Well, okay. Having said that, dear lady, and in the face of what just happened to America with the World Trade Centers coming down and the attack on the Pentagon, the anthrax, all everything that's happening, what would you do? Would you be giving out forgiveness and love, or would you be going to war?

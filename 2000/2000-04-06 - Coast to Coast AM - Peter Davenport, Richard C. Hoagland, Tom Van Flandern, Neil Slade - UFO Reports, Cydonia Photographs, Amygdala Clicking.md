@@ -1126,19 +1126,46 @@ They have two high-resolution pictures of that object from slightly different vi
 There's some incredible geometric structures, things that look like pipes.
 
 [00:56:21] Tom Van Flandern:  
-Yes,
+Yes.
 
 [00:56:21] Richard C. Hoagland:  
-On the ones I looked at a few minutes ago.
+On the ones-
+
+[00:56:21] Art Bell:  
+What?
+
+[00:56:22] Richard C. Hoagland:  
+That I looked at a few minutes ago.
+
+[00:56:23] Tom Van Flandern:  
+Yeah.
 
 [00:56:23] Art Bell:  
-What pipes? Hello, pipes. What?
+What? Pipes?
+
+[00:56:24] Richard C. Hoagland:  
+Pipes.
+
+[00:56:25] Art Bell:  
+Hello? Pipes? What?
 
 [00:56:25] Richard C. Hoagland:  
 Well, except on the scale the photographs are, they'd be subway tunnels. They'd be big enough to hold railroad cars.
 
 [00:56:33] Tom Van Flandern:  
-I call, I referred to them as features that look like entranceways. Yep. And one of them looks almost as if it's a roundish tunnel opening. What seems to go up under the plateau? You can see the bulge in the plateau where the tunnel seems to continue in under underground.
+I call- I referred to them as features that look like entranceways.
+
+[00:56:39] Richard C. Hoagland:  
+Yep.
+
+[00:56:39] Tom Van Flandern:  
+And one of them looks almost as if it's a roundish tunnel opening.
+
+[00:56:43] Art Bell:  
+What?
+
+[00:56:43] Tom Van Flandern:  
+Seems to go up under the plateau. You can see the bulge in the plateau where the tunnel seems to continue in under underground.
 
 [00:56:52] Art Bell:  
 A tunnel. Well, we all know Mars once had water on it. Could that be an artifact of the fact that there was water there, or is this? Is this more strikingly not natural, Professor?

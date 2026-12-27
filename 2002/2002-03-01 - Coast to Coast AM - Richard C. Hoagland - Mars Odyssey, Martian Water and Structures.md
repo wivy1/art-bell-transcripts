@@ -2063,13 +2063,40 @@ Hey, Art. This is Ian in Portland, Oregon.
 Yes, sir.
 
 [02:15:14] Caller 4 (Ian):  
-And looking at that color image, to me, you know, it really reminds me of an aerial view of Portland. Actually, I mean, it's sitting there right below the hills and just above the water level. It would look like a water level with all that red stuff. Mm-hmm. And then you look across the opposite side of the river. You know, there's that little smaller settlement for the folks that feel they've got to live over there. You know, it just really fits. And then if you scroll down.
+And looking at that color image, to me, you know, it really reminds me of an aerial view of Portland. Actually, I mean, it's sitting there right below the hills and just above the water level. It would look like a water level with all that red stuff.
+
+[02:15:28] Art Bell:  
+Mm-hmm.
+
+[02:15:29] Caller 4 (Ian):  
+And then you look across the opposite side of the river. You know, there's that little smaller settlement for the folks that feel they've got to live over there. You know-
+
+[02:15:37] Art Bell:  
+Well-
+
+[02:15:38] Caller 4 (Ian):  
+It just really fits. And then if you scroll down-
 
 [02:15:39] Richard C. Hoagland:  
-It looks familiar.
+It looks familiar. Because maybe it is.
 
-[02:15:42] Caller 4 (Ian):  
-Because maybe it does. It really does. And then that close-up on the lower right, or just to the right of Phobos thermal IR, right? I mean, that sure looks a lot like building rooftops with their air ducts and all that.
+[02:15:43] Caller 4 (Ian):  
+It does. It really does. And then that close-up on the lower right, or just to the right of Phobos thermal IR?
+
+[02:15:49] Richard C. Hoagland:  
+Right.
+
+[02:15:50] Caller 4 (Ian):  
+I mean, that sure looks a lot like building rooftops with their, you know-
+
+[02:15:54] Art Bell:  
+Sure does.
+
+[02:15:54] Richard C. Hoagland:  
+Doesn't it?
+
+[02:15:54] Caller 4 (Ian):  
+Air ducts and all that.
 
 [02:15:56] Art Bell:  
 It sure does. All right, caller, thank you. We're trying to get a quick kind of survey here. First-time caller line, you're on the air with Richard C. Hoagland and Art Bell. Hello.
@@ -3464,10 +3491,34 @@ Well then, fine, help them. But I mean, but we're not. But there will always be 
 But we're not helping them. I mean, how many? I forget what the stat was, but it was this huge percentage of like homeless people are severely mentally ill.
 
 [03:46:49] Art Bell:  
-Yep, and those we have a responsibility.
+Yep.
+
+[03:46:49] Caller 27 (Brandi):  
+You know.
+
+[03:46:50] Art Bell:  
+And those we have a responsibility to help.
 
 [03:46:52] Caller 27 (Brandi):  
-But we're not meeting that responsibility, and we're talking about spending billions of dollars to go look at the moon. And I mean, I'm totally, completely, horribly interested. Ever since I was a kid, you know, the whole astronaut when I was a kid. Thanks. Yep. But this just eats me up.
+But we're not meeting that responsibility-
+
+[03:46:54] Art Bell:  
+I agree with you.
+
+[03:46:54] Caller 27 (Brandi):  
+And we're talking about spending billions of dollars to go look at the moon. And I mean, I'm totally, completely, horribly interested. Ever since I was a kid, you know, the whole astronaut-
+
+[03:47:02] Art Bell:  
+Yep.
+
+[03:47:02] Caller 27 (Brandi):  
+When I was a kid thing.
+
+[03:47:03] Art Bell:  
+Yep.
+
+[03:47:04] Caller 27 (Brandi):  
+But this just eats me up. I mean-
 
 [03:47:05] Art Bell:  
 Well, we're a big country. I think we can walk and chew gum same time.

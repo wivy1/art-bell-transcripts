@@ -1546,13 +1546,25 @@ Listen on WTAM out of Cleveland.
 Ah, the big one.
 
 [01:20:22] Caller 24:  
-Yeah. Hey, listen. I think people have to wake up and smell the coffee. This we're in a fight to the finish. You know, these guys want to kill our children, our wives, our parents, everybody. These guys aren't going to give up.
+Yeah. Hey, listen. I think people have to wake up and smell the coffee. This- we're in a fight to the finish. You know, these guys want to kill our children, our wives, our parents, everybody. These guys aren't going to give up. We gotta-
 
 [01:20:34] Art Bell:  
-They have done so. They've already done it. They've already proven they'll do it, and obviously they'll do it again.
+They have done so. They've already done it. They've already proven they'll do it, and obviously-
 
-[01:20:38] Caller 24:  
-Yeah. And they will do it again. Yep. And what we have to do is we quickly identify these terrorists that flew the planes. So what we need to do is go after their family members.
+[01:20:37] Caller 24:  
+Exactly.
+
+[01:20:38] Art Bell:  
+They'll do it again, yeah.
+
+[01:20:39] Caller 24:  
+And they will do it again.
+
+[01:20:40] Art Bell:  
+Yep.
+
+[01:20:40] Caller 24:  
+And what we have to do is we quickly identify these terrorists that flew the planes. So what we need to do is go after their family members.
 
 [01:20:51] Art Bell:  
 Oh.
@@ -1567,7 +1579,13 @@ And do what?
 And kill the family members.
 
 [01:20:57] Art Bell:  
-But you're not. Are you talking about family members of the guys who crashed the planes into the World Trade Center and the Pentagon?
+But you-
+
+[01:20:57] Caller 24:  
+You know?
+
+[01:20:58] Art Bell:  
+But you're not- are you talking about family members of the guys who crashed the planes into the World Trade Center and the Pentagon?
 
 [01:21:05] Caller 24:  
 Exactly.

@@ -947,10 +947,22 @@ Well, so karma is an interesting thing. Yes, to stay level with yourself, but ka
 Sure.
 
 [00:56:48] Alan Mesher:  
-Because in the game of life, we are given free will. We can do what we want every day. We may have choices. Are we going to get up and have a good day? Right. Are we going to get up and eat good food? Are we going to get up and take a shower and look good and go out and give the day and our work the best we can give it? We all have choices to make every day, and that's wonderful to have free will. But on the other hand, there's another part of the equation that people oftentimes overlook, and that's the notion of karma, and that is the fruit of your actions. If you act good, you build up energy and momentum in your karmic bank account, and eventually good comes back to you. If you act badly, if you act ruthlessly, you know you can succeed by hurting people, by stomping them, by destroying them. Many people do that. It really is the path to the top. But you know the Buddha once said that people can do this, but eventually their evil actions will come back to them. Now he also said they may not come back to them in this lifetime. It may be other lifetimes up the road. But it is- ah, well, there's-
+Because in the game of life, we are given free will. We can do what we want every day. We may have choices. Are we going to get up and have a good day?
 
-[00:57:53] Art Bell:  
-Yeah, but there's the catch. Yeah, there's a lot of people who don't believe there are other lifetimes, nor for that matter do they believe there's really any particular hereafter. You know, up there, down there.
+[00:56:57] Art Bell:  
+Right.
+
+[00:56:57] Alan Mesher:  
+Are we going to get up and eat good food? Are we going to get up and take a shower and look good and go out and give the day and our work the best we can give it? We all have choices to make every day, and that's wonderful to have free will. But on the other hand, there's another part of the equation that people oftentimes overlook, and that's the notion of karma, and that is the fruit of your actions. If you act good, you build up energy and momentum in your karmic bank account, and eventually good comes back to you. If you act badly, if you act ruthlessly, you know you can succeed by hurting people, by stomping them, by destroying them. Many people do that. It really is the path to the top. But you know the Buddha once said that people can do this, but eventually their evil actions will come back to them. Now he also said they may not come back to them in this lifetime. It may be other lifetimes up the road. But it eventually comes back.
+
+[00:57:52] Art Bell:  
+Ah, well, there's the- yeah, but there's the catch.
+
+[00:57:54] Alan Mesher:  
+Yeah.
+
+[00:57:54] Art Bell:  
+There's a lot of people who don't believe there are other lifetimes, nor for that matter do they believe there's really any particular hereafter. You know, up there, down there.
 
 [00:58:05] Alan Mesher:  
 Absolutely true.

@@ -791,7 +791,13 @@ Like somehow you can prevent a person from killing themselves. It's such a stupi
 Yeah, that's right.
 
 [00:59:04] Patch Adams:  
-So let's just make him sane. Yep. And so, how can we believe anybody about anything to do with mental illness? You know, for me, mental illness, and this is what Rodney put in this last paragraph. He knows how much I'm. I consider almost all mental illness a consequence of a society that loves money and power.
+So let's just make him sane.
+
+[00:59:06] Art Bell:  
+Yep.
+
+[00:59:07] Patch Adams:  
+And so, how can we believe anybody about anything to do with mental illness? You know, for me, mental illness, and this is what Rodney put in this last paragraph. He knows how much I'm. I consider almost all mental illness a consequence of a society that loves money and power.
 
 [00:59:25] Art Bell:  
 Instead of, what happened if you hadn't gotten the care that you got when you voluntarily committed yourself?
