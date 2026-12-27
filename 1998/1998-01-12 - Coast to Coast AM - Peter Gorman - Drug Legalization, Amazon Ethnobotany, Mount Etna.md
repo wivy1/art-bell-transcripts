@@ -401,7 +401,7 @@ If you know somebody, it's 15 bucks. It used to be 125 for that same gram.
 That's incredible.
 
 [00:40:06] Peter Gorman:  
-This is after hundreds of billions of dollars. This is with nearly two million of us sitting in jail.
+This is after hundreds of billions of dollars. This is with nearly 2 million of us sitting in jail.
 
 [00:40:13] Art Bell:  
 My God, that's incredible.

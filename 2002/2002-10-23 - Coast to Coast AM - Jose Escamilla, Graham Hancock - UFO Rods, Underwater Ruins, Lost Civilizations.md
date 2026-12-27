@@ -855,7 +855,7 @@ Yeah.
 And I wonder if any path that man takes prevents the cycles that we - that you believe to be true? Pretty big question.
 
 [01:46:40] Graham Hancock:  
-It's a very big question, and you know again, ultimately it brings us back to spiritual issues. Is there a purpose and a meaning to human life, to the life of each individual, or what is it, six or eight billion of us on this planet?
+It's a very big question, and you know again, ultimately it brings us back to spiritual issues. Is there a purpose and a meaning to human life, to the life of each individual, or what is it, 6 or 8 billion of us on this planet?
 
 [01:46:58] Art Bell:  
 Yes.

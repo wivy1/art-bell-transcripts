@@ -3370,7 +3370,7 @@ He was.
 Yeah.
 
 [02:36:05] Art Bell:  
-We're all we're kind of all stuck for an answer on that one. You know, there's coming up on six billion of us now.
+We're all we're kind of all stuck for an answer on that one. You know, there's coming up on 6 billion of us now.
 
 [02:36:12] Caller 27 (Steve):  
 Uh huh.

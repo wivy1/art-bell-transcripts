@@ -383,7 +383,7 @@ I heard it went to Utah. Well, frankly, I think it's still right where it always
 Well, like he indicated that one of the reasons is stuff being seen around Phoenix and all that. It's not far from, I think, where I'm.
 
 [00:35:04] Art Bell:  
-Now wait a minute. Now hold on. Wouldn't it be a little brainless of anybody testing a secret craft to do it over a city of two million plus people?
+Now wait a minute. Now hold on. Wouldn't it be a little brainless of anybody testing a secret craft to do it over a city of 2 million plus people?
 
 [00:35:15] Caller 5:  
 Don't. I've got to talk to some more people about that. But anyway, one of the thing that was recently seen over Phoenix was one of their configurations. It's what I would call it a. It's not a delta. It's really like a swept wing, like a V configuration.

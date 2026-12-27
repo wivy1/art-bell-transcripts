@@ -2086,7 +2086,7 @@ Yeah. So they're not doing. They're not doing it for fun and games, and they're 
 Well, there was one in Vietnam called Search and Destroy.
 
 [02:39:02] Ellen Crystall:  
-Well, no, that's not it. But it was only one time. But it startled us because we had actually gone into a field and not had no hint that a ship was there. I mean, we there were about I don't know fifteen of us, and I and the joke was, you know, just it was like the blind leading the blind. Everybody would just follow me. I just pick a field and run into it, and all of a sudden the lights of a craft would be turning on and lifting off.
+Well, no, that's not it. But it was only one time. But it startled us because we had actually gone into a field and not had no hint that a ship was there. I mean, we there were about I don't know 15 of us, and I and the joke was, you know, just it was like the blind leading the blind. Everybody would just follow me. I just pick a field and run into it, and all of a sudden the lights of a craft would be turning on and lifting off.
 
 [02:39:31] Art Bell:  
 Did it not ever occur to you that what you were doing was potentially really dangerous?

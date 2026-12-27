@@ -1378,7 +1378,7 @@ Oh, there's all sorts of stuff going on, you know. Roger Leir and I were on the 
 Many, many people saw those objects. Peter.
 
 [01:32:22] Peter Davenport:  
-Yes, he was in Chloride, Arizona, which I estimate is about 20 miles, maybe to the northeast, maybe east northeast of Laughlin. And we got the report. I read it with eager delight because it tended to confirm the sighting that fifty of us had had right on the western bank of the Colorado River. And I quickly wrote him back asking him how he had found us, whether he had heard the broadcast on the 2nd of March. He said he no, no, he didn't know about us, hadn't heard the broadcast. The interesting thing about his report, Art, is he was 20 or 30 miles to the east of the observers that Roger and I were standing with in Laughlin, Nevada, and the objects were even to the east of him.
+Yes, he was in Chloride, Arizona, which I estimate is about 20 miles, maybe to the northeast, maybe east northeast of Laughlin. And we got the report. I read it with eager delight because it tended to confirm the sighting that 50 of us had had right on the western bank of the Colorado River. And I quickly wrote him back asking him how he had found us, whether he had heard the broadcast on the 2nd of March. He said he no, no, he didn't know about us, hadn't heard the broadcast. The interesting thing about his report, Art, is he was 20 or 30 miles to the east of the observers that Roger and I were standing with in Laughlin, Nevada, and the objects were even to the east of him.
 
 [01:33:11] Art Bell:  
 Of him. All right. Well, I had a whole raft. I should have talked to you about this. I had a whole raft of emails from people who saw these objects, Peter.
@@ -1390,7 +1390,7 @@ Yeah.
 Not just on that night, but on several consecutive nights at about the same time.
 
 [01:33:27] Peter Davenport:  
-Mm-hmm. Yeah. I'm not surprised, Art. And what this one report we got from Chloride seems to tell me, if in fact he was looking at the objects at the same time we in the group of fifty over in Laughlin were looking at them, what it tells me is that the objects that we could see must have been 20 or 30 miles away from us, and they were quite prominent. They were not large, but they were prominent, which means that they must have been sizable. We're talking about something that must have been. I'm only guessing now. I've not worked this out. 30, 40, 50 meters in diameter and highly luminous for us to have been able to see them from 20 or 30 miles away.
+Mm-hmm. Yeah. I'm not surprised, Art. And what this one report we got from Chloride seems to tell me, if in fact he was looking at the objects at the same time we in the group of 50 over in Laughlin were looking at them, what it tells me is that the objects that we could see must have been 20 or 30 miles away from us, and they were quite prominent. They were not large, but they were prominent, which means that they must have been sizable. We're talking about something that must have been. I'm only guessing now. I've not worked this out. 30, 40, 50 meters in diameter and highly luminous for us to have been able to see them from 20 or 30 miles away.
 
 [01:34:16] Art Bell:  
 People frequently ask if UFOs wish to visit Earth or be seen near Earth. Why would they have luminosity? Why would they have lights?

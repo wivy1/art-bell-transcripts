@@ -3509,7 +3509,7 @@ Yeah.
 And some that was pretty nasty.
 
 [02:48:18] Caller 33 (Gary):  
-Yeah. Well, I mean, it's turned the other way now. It used to be England. They had they called the English disease actually, all this hooliganism. But now it seems to be worse in Europe. Because my team Liverpool, when they travelled abroad a couple of weeks ago, fourteen of our supporters were stabbed by Italian fans.
+Yeah. Well, I mean, it's turned the other way now. It used to be England. They had they called the English disease actually, all this hooliganism. But now it seems to be worse in Europe. Because my team Liverpool, when they travelled abroad a couple of weeks ago, 14 of our supporters were stabbed by Italian fans.
 
 [02:48:37] Art Bell:  
 See there you are.

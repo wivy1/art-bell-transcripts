@@ -1612,7 +1612,7 @@ Well, unless they were robots, somebody brought them here, then.
 [02:21:04] Bob Lazar:  
 Oh, certainly. You know, some form of other creature had to have brought them here. There's no doubt about that.
 
-I just don't know if there are a hundred different civilizations visiting Earth. I don't know if a hundred other civilizations could find it.
+I just don't know if there are 100 different civilizations visiting Earth. I don't know if 100 other civilizations could find it.
 
 I'm.
 

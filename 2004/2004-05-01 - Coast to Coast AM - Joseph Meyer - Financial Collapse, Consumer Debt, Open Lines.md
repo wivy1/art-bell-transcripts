@@ -254,7 +254,7 @@ By stealing time from another group by killing them.
 Yes.
 
 [00:31:48] Caller 4 (Tom):  
-You know, it's like for 144,000 Christians to become immortal, they have to have an apocalypse and kill six billion of us.
+You know, it's like for 144,000 Christians to become immortal, they have to have an apocalypse and kill 6 billion of us.
 
 [00:31:56] Art Bell:  
 I see.

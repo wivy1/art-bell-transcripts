@@ -1557,7 +1557,7 @@ Well, it's full of paradoxes for one thing.
 Really?
 
 [02:41:53] Paul LaViolette:  
-There's a good book. It's called the Einstein Myth. I don't know if it's still in print, but they analyze a lot of the paradoxes, paradox and various things. Like for example, if you were, let's see, if there were a hundred different people moving at different velocities relative to a spaceship, according to relativity, they'd be in different frames.
+There's a good book. It's called the Einstein Myth. I don't know if it's still in print, but they analyze a lot of the paradoxes, paradox and various things. Like for example, if you were, let's see, if there were 100 different people moving at different velocities relative to a spaceship, according to relativity, they'd be in different frames.
 
 [02:42:16] Caller 7 (Dennis):  
 Yeah, sure.

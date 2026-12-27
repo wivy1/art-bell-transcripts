@@ -1919,7 +1919,7 @@ It's a big operation. We have 10,000 students. I teach advanced skills on the in
 Actually. We do know who else. There were, as far as organized military teams, there were the Soviets. The Chinese had a small effort. It's a little bit larger now, and in fact, the Chinese are the only ones doing it now.
 
 [03:50:16] Art Bell:  
-All right, but my question was going here, Ed, and it is now that we know of there are ten thousand plus remote viewers out there. Have you come to any conclusions at all about the impact of that many people doing what once only a few were doing? Is there any impact or any change at all?
+All right, but my question was going here, Ed, and it is now that we know of there are 10,000 plus remote viewers out there. Have you come to any conclusions at all about the impact of that many people doing what once only a few were doing? Is there any impact or any change at all?
 
 [03:50:36] Edward A. Dames:  
 No, not yet. What's happening? I've paid attention to this with a lot of care. They individuals are doing and acting the same way I did and acted 15 years ago when I learned this for the first time. They're still in awe. They are still to look at the things that they want to do, look at, and it isn't. I don't see any big effect yet at the conscious level, at an unconscious level, there's some something going on, but it hasn't broken through yet, objectively, to consciously, so that I can say, yes, this is happening here.

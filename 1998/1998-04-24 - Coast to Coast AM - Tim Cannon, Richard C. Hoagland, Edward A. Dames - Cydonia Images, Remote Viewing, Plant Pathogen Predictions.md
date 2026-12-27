@@ -53,7 +53,7 @@ Listening to Coast to Coast AM with Art Bell from the Kingdom of Nye.
 Ah, good morning. It's great to be here, everybody. A Friday night going into Saturday morning-always fun shows to do. At the top of the hour, it's remote viewer Ed Dames, affectionately called by his colleagues Doctor Doom, and for good reason. Though I'll tell you something regarding a number of-I hate to say predictions, because that is not what he makes-but things that he has said will occur. I have several that indeed have occurred, and in a moment, Richard C. Hoagland, and he's definitely wowed, like my faxers. Well, all right now to Albuquerque, New Mexico, which is the home or near Albuquerque of Richard C. Hoagland, who now has an enhanced version of the third set of Cydonia photographs that arrived this morning, and he sounds a lot like the people that are faxing me. Richard, is it that convincing?
 
 [00:14:55] Richard C. Hoagland:  
-It is spectacular. Oh, it's really something. Tomorrow, as the whole country knows by now, is my birthday. This is one hell of a birthday present. That's all I can say. Wow! And I'm going to be celebrating it with almost a thousand of our closest friends tomorrow night.
+It is spectacular. Oh, it's really something. Tomorrow, as the whole country knows by now, is my birthday. This is one hell of a birthday present. That's all I can say. Wow! And I'm going to be celebrating it with almost 1,000 of our closest friends tomorrow night.
 
 [00:15:12] Art Bell:  
 And you will have with you this latest enhanced photograph.

@@ -1910,7 +1910,7 @@ Uh-huh.
 That's an interesting name.
 
 [02:18:09] Caller 14 (Sabina):  
-I really liked hearing Patch Adams, and I think you have enough callers that maybe if all a million of them or two million of them would send in a dollar, he could build his hospital.
+I really liked hearing Patch Adams, and I think you have enough callers that maybe if all 1 million of them or 2 million of them would send in a dollar, he could build his hospital.
 
 [02:18:18] Art Bell:  
 That would do it. Yeah. That's right.

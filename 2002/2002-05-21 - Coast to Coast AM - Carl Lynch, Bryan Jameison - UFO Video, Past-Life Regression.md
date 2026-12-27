@@ -581,7 +581,7 @@ You do?
 Yeah, like in the beginning, we were.
 
 [00:47:38] Art Bell:  
-Okay, well then, explain the age-old question that everybody asks about reincarnation, and that is, you know, we're now six billion plus people on the planet. Oh, a lot of people on the planet.
+Okay, well then, explain the age-old question that everybody asks about reincarnation, and that is, you know, we're now 6 billion plus people on the planet. Oh, a lot of people on the planet.
 
 [00:47:51] Bryan Jameison:  
 That's right.

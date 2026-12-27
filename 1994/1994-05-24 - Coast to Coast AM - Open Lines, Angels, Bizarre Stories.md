@@ -273,7 +273,7 @@ The, yeah, one card.
 How come everyone is so concerned about welfare fraud, about, you know, illegal immigrants, and they're not concerned about the white middle class people who avoid their taxes, the white middle class people who abuse their children. They're always after. They're always after the minorities. They're always after the lower classes, and they do all these little things. They get cards to make sure that no one cheats, but they do nothing to protect people from the upper, you know, the upper classes who are cheating and doing the same things because they have all the money.
 
 [00:29:32] Art Bell:  
-Well, money rules. I don't deny that; it's true. What about the card? I mean, surely there is a lot of fraud, and surely a million or two million illegal aliens in this country are a hurtful thing. So
+Well, money rules. I don't deny that; it's true. What about the card? I mean, surely there is a lot of fraud, and surely 1 million or 2 million illegal aliens in this country are a hurtful thing. So
 
 [00:29:46] Caller 3:  
 I don't believe they're that hurtful.

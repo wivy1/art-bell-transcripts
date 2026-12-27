@@ -1647,7 +1647,7 @@ Some had been 50 to 60 years since their account occurred, and they still rated 
 That was a group of how many?
 
 [02:05:51] Dianne Arcangel:  
-Actually, 3,000 took the survey, but I could only use, I believe, it was some nine hundred and something people because this is something that I found. If anyone out there is listening and is going to do a survey, it was on the internet. It was quite a lengthy survey of 24 questions, some in two and three parts. What some of the respondents did is they began scoring, but then they were so excited that they skipped down and would write their questions, or they would write about their encounters. So those anything that was not totally filled out, I couldn't use.
+Actually, 3,000 took the survey, but I could only use, I believe, it was some 900 and something people because this is something that I found. If anyone out there is listening and is going to do a survey, it was on the internet. It was quite a lengthy survey of 24 questions, some in two and three parts. What some of the respondents did is they began scoring, but then they were so excited that they skipped down and would write their questions, or they would write about their encounters. So those anything that was not totally filled out, I couldn't use.
 
 [02:06:27] Art Bell:  
 Got it. You really do fascinate me because you really have held to some pretty strict standards of investigation and statement, particularly the investigation part. You've really taken a very straight course on this, and that makes your book very interesting. Of course.

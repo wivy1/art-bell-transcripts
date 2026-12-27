@@ -749,7 +749,7 @@ Yes, excellent question. Yes, I would have asked it.
 Yeah, and I ask this to my patients when they're in the deep state. I've been asking them this for years. The two most common answers to this, and there really are always answers to all of these questions. And if people just keep an open mind, I don't mean you. You have a very open mind, but the
 
 [01:14:51] Art Bell:  
-Well, there are now six billion of us, and growing, growing, growing. So what answers do you get?
+Well, there are now 6 billion of us, and growing, growing, growing. So what answers do you get?
 
 [01:14:57] Brian L. Weiss:  
 The most common answer, Art, is that it's so egocentric and so human-like to think of ourselves as the only people in the only place that there's so many dimensions and other places where souls or consciousness exists. This is just one little.

@@ -692,7 +692,7 @@ Yeah, that's all I saw.
 Yeah, that's all you saw.
 
 [00:38:24] Caller 9 (Kate):  
-Airplanes. But we did have somebody who was in our group, and she does claim to see it. And we're going to have her talk about it on Out There tomorrow or Sunday night. But we none of us saw it, and there were like thirty of us together.
+Airplanes. But we did have somebody who was in our group, and she does claim to see it. And we're going to have her talk about it on Out There tomorrow or Sunday night. But we none of us saw it, and there were like 30 of us together.
 
 [00:38:36] Art Bell:  
 So and there's nobody left there now? Would you say the general consensus was that it was a bust?

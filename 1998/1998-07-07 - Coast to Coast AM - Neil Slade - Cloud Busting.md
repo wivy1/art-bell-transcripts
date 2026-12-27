@@ -1733,7 +1733,7 @@ I think yes.
 What would happen? Could it be? In other words, is the effect magnified with many brains?
 
 [01:54:50] Neil Slade:  
-We don't know that, and that is what I was hoping that we would explore tonight. We have this is really, as far as I can tell, we can do something tonight that has never, ever been attempted in the history of the planet. We have. What do you have? Fifteen million or more people listening right now.
+We don't know that, and that is what I was hoping that we would explore tonight. We have this is really, as far as I can tell, we can do something tonight that has never, ever been attempted in the history of the planet. We have. What do you have? 15 million or more people listening right now.
 
 [01:55:11] Art Bell:  
 Yep.

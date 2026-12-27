@@ -1306,7 +1306,7 @@ Yeah, we put dams. I hear you. In other words, an artificial dam would put an in
 They say that this, in concert with our extraction of the synovial fluid of the planet, which is petroleum, imbalances the plates, and because there are natural forces that contribute to earthquake and volcano, anyhow, we are precipitating more disastrous and more frequent occurrences because of these combinations of ingredients, and the damming of water is contributing to that.
 
 [01:52:38] Art Bell:  
-All right, hold it right there. So in other words, the very energy that we need to exist, six billion of us, and going fast is what will do us in.
+All right, hold it right there. So in other words, the very energy that we need to exist, 6 billion of us, and going fast is what will do us in.
 
 [01:52:50] Michael Horn:  
 Okay.

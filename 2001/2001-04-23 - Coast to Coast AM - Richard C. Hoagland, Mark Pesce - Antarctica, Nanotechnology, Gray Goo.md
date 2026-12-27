@@ -26,7 +26,7 @@ And then yesterday, you know, we were ready because things have really wound up 
 Yeah, the second doctor, by the way, first one was-
 
 [00:02:31] Richard C. Hoagland:  
-Well, exactly. This is the one that replaced the doctor who had to come out because of the breast cancer a couple years ago, right, Doctor Nielsen. Anyway, it's a pretty bad place to be at the South Pole as the winter is setting in. There's no way to get out. You're hundreds and hundreds of miles from the nearest other human beings. There's only about fifty of you there. You know, it's- I'm actually watching on the website the live reports from people like 70South, which is a reporting service down there, and you can see the live temperature. It's minus 96 at the South Pole as we're talking right now.
+Well, exactly. This is the one that replaced the doctor who had to come out because of the breast cancer a couple years ago, right, Doctor Nielsen. Anyway, it's a pretty bad place to be at the South Pole as the winter is setting in. There's no way to get out. You're hundreds and hundreds of miles from the nearest other human beings. There's only about 50 of you there. You know, it's- I'm actually watching on the website the live reports from people like 70South, which is a reporting service down there, and you can see the live temperature. It's minus 96 at the South Pole as we're talking right now.
 
 [00:03:08] Art Bell:  
 Minus 96, 96 below Fahrenheit as we're talking. Well, I don't-

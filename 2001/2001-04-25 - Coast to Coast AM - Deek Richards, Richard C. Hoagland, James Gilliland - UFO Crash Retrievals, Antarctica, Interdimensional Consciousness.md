@@ -2381,7 +2381,7 @@ Okay.
 Most of the other people, though, are saying things like, "The site is slow. It's not just you. I'm on cable," or, let's see, "A sound is downloading now, but at about 50 bytes a second, I may hear it next week if I'm lucky." So that gives you some idea of what's happening to your website right now.
 
 [01:54:13] James Gilliland:  
-Well, we know that a million and a half of your listeners have computers. That's for sure.
+Well, we know that 1.5 million of your listeners have computers. That's for sure.
 
 [01:54:17] Art Bell:  
 Yeah, that's right. All right, so they're trying to get to what they can get to. All right, so I've got this CD, and by the way, it looks like it has... I'm trying to determine how many tracks are actually on. I guess just one. All right, describe to me where you were when you recorded this, and the circumstances around whatever is on here.

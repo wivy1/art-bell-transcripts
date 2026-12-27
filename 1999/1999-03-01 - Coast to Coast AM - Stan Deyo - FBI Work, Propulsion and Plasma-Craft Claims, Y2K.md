@@ -173,7 +173,7 @@ When you were talking about the deal with the FBI, there, earlier, Holly reminde
 What exactly? Exactly what kind of mind control?
 
 [00:23:33] Stan Deyo:  
-Well, at the academy, at least myself, I don't know how many others they were doing it to. We would be taken off one class I had. There was probably about sixty of us into a little theaterette, and they would have us look at a screen,
+Well, at the academy, at least myself, I don't know how many others they were doing it to. We would be taken off one class I had. There was probably about 60 of us into a little theaterette, and they would have us look at a screen,
 
 [00:23:46] Art Bell:  
 Yes.

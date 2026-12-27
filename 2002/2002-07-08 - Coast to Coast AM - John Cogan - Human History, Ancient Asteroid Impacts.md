@@ -905,7 +905,7 @@ I thought short people would be good, John. What do you think?
 I think so too.
 
 [01:30:07] Art Bell:  
-Shorter and dumber. All right. Well, listen. You know, all of that was then, and this is now. And I'm probably going to drive you right out of your area of expertise. But I mean, here we are with you know six billion plus people, and an environment that's deteriorating, and a world that is about a third used up, according to this report. And the only thing that could change things, and we were talking about this in the first hour, really would be a drastic reduction in population by whatever means. You know, disease, war, big rock, whatever. Any comments in that area?
+Shorter and dumber. All right. Well, listen. You know, all of that was then, and this is now. And I'm probably going to drive you right out of your area of expertise. But I mean, here we are with you know 6 billion plus people, and an environment that's deteriorating, and a world that is about a third used up, according to this report. And the only thing that could change things, and we were talking about this in the first hour, really would be a drastic reduction in population by whatever means. You know, disease, war, big rock, whatever. Any comments in that area?
 
 [01:30:45] John Cogan:  
 Well, boy, the asteroid did a good job.

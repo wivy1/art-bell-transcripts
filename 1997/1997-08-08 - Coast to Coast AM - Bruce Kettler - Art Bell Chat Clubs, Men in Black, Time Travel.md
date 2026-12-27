@@ -246,7 +246,7 @@ Right, just a black man in general.
 Yeah. Oh, holding in his hand an ankh.
 
 [00:24:43] Caller 2 (Vince):  
-Okay, you're doing a great job, and I know I'm personally responsible for at least a hundred new listeners here in Chicago. Great job, and we're happy to have Dreamland now. Thank you, WLS AM.
+Okay, you're doing a great job, and I know I'm personally responsible for at least 100 new listeners here in Chicago. Great job, and we're happy to have Dreamland now. Thank you, WLS AM.
 
 [00:24:52] Art Bell:  
 Yes, sir. Indeed, WLS, World's Largest Store, and you do now have Dreamland. And by Zve. Speaking of Dreamland, coming up this week on Dreamland is Budd Hopkins, author of Witnessed, Missing Time, and Intruders. Budd Hopkins, who is at his retreat, I guess I won't say where because people will go bug him, but he's going to be on Dreamland this Sunday. A first-time caller line, actually my combination line. You claim to be a man in black. Is that correct?

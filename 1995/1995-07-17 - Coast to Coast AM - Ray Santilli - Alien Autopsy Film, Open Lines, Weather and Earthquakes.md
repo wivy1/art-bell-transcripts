@@ -445,7 +445,7 @@ Why do we have nuclear weapons? Can anybody answer that? We've got them now, of 
 
 Now, presently, I see it as a civil war. The UN is useless. Should be pulled out at some expense, no doubt. Then we ought to be out of the UN, as far as I am concerned. However, the Serbs are then likely to continue. Greece, Turkey, who knows what ultimate ambitions the Serbs have? The minute they cross the border, I think then you've got arguably a use for a nuclear device, and you say, "Now listen here, either you're back across the border within your borders by such and such a time on such and such a date, or else." And we would have to mean it. Now, a likely target for a device like that, I don't know. military isolated, a demonstration that we mean it. Whatever. There is a great likelihood that, well, many people will recall this is how the First World War began. Same area, same basic problem, and that would be a use for a nuclear device.
 
-The alternative, sending in about five hundred thousand or more American troops to actually fight the Serbs, there'd be a lot of dead, a lot of dead. That'd go on for a long time. That'd be another Vietnam. Before I would do that as president, I would authorize such a threat, and yes, I would mean it. East of the Rockies, you're on the air. Good morning.
+The alternative, sending in about 500,000 or more American troops to actually fight the Serbs, there'd be a lot of dead, a lot of dead. That'd go on for a long time. That'd be another Vietnam. Before I would do that as president, I would authorize such a threat, and yes, I would mean it. East of the Rockies, you're on the air. Good morning.
 
 [00:51:22] Art Bell:  
 East of the Rockies, you're on the air.

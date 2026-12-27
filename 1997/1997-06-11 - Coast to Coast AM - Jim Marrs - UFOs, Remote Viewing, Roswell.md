@@ -1451,7 +1451,7 @@ I know of that sighting caller. Thank you, and he is correct. I've heard many re
 Now, let me ask you something along those lines. Here's something that puzzles me because I had somebody, we were talking about the Phoenix thing just a few days ago, and somebody brought up the idea. Well, again, maybe that's just secret government testing. But my question to you is, why would they test something over a population center like that? Why wouldn't they go off somewhere out in the mountains or over some place where there's hardly anybody to do their secret testing?
 
 [02:26:26] Art Bell:  
-I know. I've been asking that exact question. Doesn't make any sense, does it? No. If you're trying to keep something secret, you don't put it over an area of about two million plus people.
+I know. I've been asking that exact question. Doesn't make any sense, does it? No. If you're trying to keep something secret, you don't put it over an area of about 2 million plus people.
 
 [02:26:36] Jim Marrs:  
 Right. And then try to tell them it's flares.

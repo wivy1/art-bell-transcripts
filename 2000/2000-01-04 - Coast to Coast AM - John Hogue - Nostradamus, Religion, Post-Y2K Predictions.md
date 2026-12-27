@@ -1282,7 +1282,7 @@ That is usually what happens in great cycles of century, and I have in Messiahs 
 Yes,
 
 [02:04:21] John Hogue:  
-These things happen. The fall of the Roman Empire was a great example of this happening once before, 20 centuries ago. Things were coming unglued. It was probably as bad then as it is today. The difference is there were only 200 million people on the planet when Rome fell. There are now six billion of us, so that magnifies what's going on. Our technology is also magnify it. But there was murder. There's always been murder and war and stuff like this going on.
+These things happen. The fall of the Roman Empire was a great example of this happening once before, 20 centuries ago. Things were coming unglued. It was probably as bad then as it is today. The difference is there were only 200 million people on the planet when Rome fell. There are now 6 billion of us, so that magnifies what's going on. Our technology is also magnify it. But there was murder. There's always been murder and war and stuff like this going on.
 
 [02:04:48] Art Bell:  
 So then, by extension, does that mean we need a new religion?

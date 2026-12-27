@@ -485,7 +485,7 @@ Well, this was called together by Len and Lori Toye. Lori Toye has been a channe
 Oh yes, I've interviewed her.
 
 [00:43:58] Chet Snow:  
-Okay, and so she called this together. There were, I believe, twelve of us. Probably the most important person there was Dannion Brinkley, who's had several near-death experiences, and others. Tuella, who works with, she calls it the Ashtar Command.
+Okay, and so she called this together. There were, I believe, 12 of us. Probably the most important person there was Dannion Brinkley, who's had several near-death experiences, and others. Tuella, who works with, she calls it the Ashtar Command.
 
 [00:44:13] Art Bell:  
 Right.

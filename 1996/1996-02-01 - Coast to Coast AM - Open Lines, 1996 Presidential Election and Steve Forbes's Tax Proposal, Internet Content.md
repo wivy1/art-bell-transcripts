@@ -3032,7 +3032,7 @@ Well, unfortunately, American GIs are not like that.
 I'm well aware.
 
 [02:19:20] Caller 28 (Mark):  
-So my first two roommates in my dorm there when I was in the army were both Korean. They taught me how to speak Korean and taught me a lot of customs. They were what are called KATUSAs. Now there's only about four thousand of them in Korea, and that's Korean augmentee to the United States Army. And what those are the really, really rich sons. Okay, these are the movers and shakers sons.
+So my first two roommates in my dorm there when I was in the army were both Korean. They taught me how to speak Korean and taught me a lot of customs. They were what are called KATUSAs. Now there's only about 4,000 of them in Korea, and that's Korean augmentee to the United States Army. And what those are the really, really rich sons. Okay, these are the movers and shakers sons.
 
 [02:19:47] Art Bell:  
 I hear you.

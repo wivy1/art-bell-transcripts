@@ -913,7 +913,7 @@ I think that the most important strategy today that could take place would be th
 Right.
 
 [01:35:44] Stanley McDaniel:  
-And if you get you know twenty, thirty, or even a hundred really solid scientists, and they look at the data and come up with a good conclusion, I think that's the best thing that could be done.
+And if you get you know 20, 30, or even 100 really solid scientists, and they look at the data and come up with a good conclusion, I think that's the best thing that could be done.
 
 [01:35:55] Art Bell:  
 All right, very good. Line one. Good evening. You're on the air with Professor McDaniel.

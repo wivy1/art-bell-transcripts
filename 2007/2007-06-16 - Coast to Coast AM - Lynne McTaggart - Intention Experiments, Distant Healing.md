@@ -1043,7 +1043,7 @@ Okay, well, when I did experiments, big silly ones with the weather, things like
 Yes,
 
 [01:41:13] Art Bell:  
-It could be that millions of minds together did the job, or it could be that among those millions who were listening to me, there might have been ten or twelve or fifteen or a hundred natural Ingo type people out there who participated.
+It could be that millions of minds together did the job, or it could be that among those millions who were listening to me, there might have been 10 or 12 or 15 or 100 natural Ingo type people out there who participated.
 
 [01:41:34] Lynne McTaggart:  
 It you know this is one of those things we don't know yet. I mean, what does seem to be the case is remember, REG experiments at PEAR. Anybody could do it. Remote viewing. The work at the Stanford Research Institute. They used even CIA guys to do remote viewing. After a few sessions of training, they were able to do it too, and so you've got certain people who are the Ingo Swanns of the world, who are the amazing virtuosos, and then you have the rest of us who can also do it. We have the capacity to do it. I think we're all we all have this human potential, and it's just a matter of you know some people are really gifted, but we all can do it.

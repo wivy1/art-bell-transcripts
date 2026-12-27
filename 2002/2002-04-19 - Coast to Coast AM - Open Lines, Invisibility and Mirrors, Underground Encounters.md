@@ -1393,7 +1393,7 @@ Well, this is about invisibility, and I was at a party. This was New Year's Eve,
 Big one.
 
 [01:35:35] Caller 19:  
-Yeah, and it happened. It's very unusual. It happened at midnight, and there were a group of about ten or twelve of us at this party, and we were in the kitchen, and I was talking to the hostess's brother.
+Yeah, and it happened. It's very unusual. It happened at midnight, and there were a group of about 10 or 12 of us at this party, and we were in the kitchen, and I was talking to the hostess's brother.
 
 [01:35:49] Art Bell:  
 Right.

@@ -1329,7 +1329,7 @@ Half an hour after I concluded the interview with Bevan French and the host of G
 I recall.
 
 [01:41:43] Richard C. Hoagland:  
-And it was never heard from again. We went through with the press conference. We had about a hundred of the best and the brightest show up, and inevitably they said, "Well, what do you think happened to it?" And I suggested at that point that because of the Brookings report, which we had just found, and I actually had a copy of the report in the press kit that there was a rogue group within NASA which had been there for some time, which had taken it upon itself to hide this kind of information because of fear that civilization would collapse, which is what Brookings warned.
+And it was never heard from again. We went through with the press conference. We had about 100 of the best and the brightest show up, and inevitably they said, "Well, what do you think happened to it?" And I suggested at that point that because of the Brookings report, which we had just found, and I actually had a copy of the report in the press kit that there was a rogue group within NASA which had been there for some time, which had taken it upon itself to hide this kind of information because of fear that civilization would collapse, which is what Brookings warned.
 
 [01:42:18] Art Bell:  
 Right.

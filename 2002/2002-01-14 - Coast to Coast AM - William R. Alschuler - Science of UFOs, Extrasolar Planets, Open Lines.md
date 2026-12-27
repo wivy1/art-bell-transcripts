@@ -1917,7 +1917,7 @@ Right. And anybody can participate as long as you've got a handy PC. You go find
 So, in other words, you are helping the search for-
 
 [02:13:46] William R. Alschuler:  
-You are helping the search, and last time I looked, there were a million and a half participants in this. Yes, it's the single largest.
+You are helping the search, and last time I looked, there were 1.5 million participants in this. Yes, it's the single largest.
 
 [02:13:54] Art Bell:  
 I've been one of them,

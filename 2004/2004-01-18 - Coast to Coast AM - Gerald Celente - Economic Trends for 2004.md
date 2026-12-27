@@ -1652,7 +1652,7 @@ I know it is. It doesn't make me happy. You know, I stopped writing for a while 
 What do you think, trend wise, is going to be the next empire? If this is the beginning of the end or the end in progress of America as an empire, then what is to be the next empire? Is it going to be China?
 
 [02:05:51] Gerald Celente:  
-I don't think so. China has a billion and a half people and a million problems, and China is going to be a good place. China is going to be. I think China is going to end up being one of our worst nightmares, because when world markets start drying up, they're going to be very restive. I, as I was mentioning to you earlier, I think Argentina and that kind of place is going to be a good place to go to, because I also envision that there are going to be a lot of bigger than dirty bombs. I think like suitcase-sized nuclear bombs.
+I don't think so. China has 1.5 billion people and a million problems, and China is going to be a good place. China is going to be. I think China is going to end up being one of our worst nightmares, because when world markets start drying up, they're going to be very restive. I, as I was mentioning to you earlier, I think Argentina and that kind of place is going to be a good place to go to, because I also envision that there are going to be a lot of bigger than dirty bombs. I think like suitcase-sized nuclear bombs.
 
 [02:06:24] Art Bell:  
 Really?

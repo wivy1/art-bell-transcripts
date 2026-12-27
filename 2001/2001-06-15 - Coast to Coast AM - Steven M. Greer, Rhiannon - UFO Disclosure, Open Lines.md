@@ -2114,7 +2114,7 @@ And another thing, they need to make it illegal to keep those secrets. And you k
 But see, the problem here is that they thrive on those secrets. The secrets are what feed their children. The black ops programs that disperse more money than you can even imagine in your wildest dreams.
 
 [02:40:57] Caller 21 (Val):  
-And now that you can imagine the one hundred or so people, and they wake up in the middle of the night thinking, you know, I'm in a pretty elect group that have actually seen the files.
+And now that you can imagine the 100 or so people, and they wake up in the middle of the night thinking, you know, I'm in a pretty elect group that have actually seen the files.
 
 [02:41:07] Art Bell:  
 Yeah,

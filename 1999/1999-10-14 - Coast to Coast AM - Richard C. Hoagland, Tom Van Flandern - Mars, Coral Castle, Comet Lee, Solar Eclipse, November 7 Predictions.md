@@ -131,7 +131,7 @@ You mean astronomical.
 Astronomical, I'm sorry. That um, that sounds anything like this.
 
 [03:10:05] Tom Van Flandern:  
-Not at all. And I'm kind of nonplussed by Richard's last remark because I had a group in my own expedition to see the eclipse, just south of the Black Sea in Turkey, and we -- there were fifty of us -- and we didn't see any objects in space near the sun.
+Not at all. And I'm kind of nonplussed by Richard's last remark because I had a group in my own expedition to see the eclipse, just south of the Black Sea in Turkey, and we -- there were 50 of us -- and we didn't see any objects in space near the sun.
 
 [03:10:26] Richard C. Hoagland:  
 No, but you were several hundred miles away from where the NASA cameras were. And, remember when I asked you on your videos if there was anything?

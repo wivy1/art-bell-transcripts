@@ -773,7 +773,7 @@ Thank you for all the Gulf War veterans.
 Since the Gulf War finally here, Joyce, how many veterans have died?
 
 [01:21:15] Joyce Riley:  
-Well, the official figures from the Pentagon or from the Department of Veterans Affairs are eight thousand, but I will tell you that I have been told from physicians inside the Veterans Administration that it's way over twenty thousand, and that we're not being told the truth. They're not keeping a complete tally. They're certainly not keeping a tally of Guard and reservists that are dying. But I've been told from the inside by several sources that it's over twenty thousand, and we know that there are about two hundred thousand that are listed on the registries as being ill.
+Well, the official figures from the Pentagon or from the Department of Veterans Affairs are 8,000, but I will tell you that I have been told from physicians inside the Veterans Administration that it's way over 20,000, and that we're not being told the truth. They're not keeping a complete tally. They're certainly not keeping a tally of Guard and reservists that are dying. But I've been told from the inside by several sources that it's over 20,000, and we know that there are about 200,000 that are listed on the registries as being ill.
 
 [01:21:44] Art Bell:  
 I'm never going to feel the same way about our government again, Joyce. Thank you for being here, and trust me, we will move forward and pry them loose.

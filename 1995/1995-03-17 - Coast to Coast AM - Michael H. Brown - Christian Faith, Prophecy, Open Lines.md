@@ -109,7 +109,7 @@ I think it is if you don't have proper guidance. I was writing about - specifica
 I live there, Michael. I know-
 
 [00:11:22] Michael H. Brown:  
-Branch Brook Park, and at any rate, he had got caught in this murder with several other people or a couple other people, and turned into state witness in order to himself avoid jail, and ended up ratting on over seventy of his former buddies, including a lot of heavy hitters. I mean, they used to call them stone-cold killers in the parlance.
+Branch Brook Park, and at any rate, he had got caught in this murder with several other people or a couple other people, and turned into state witness in order to himself avoid jail, and ended up ratting on over 70 of his former buddies, including a lot of heavy hitters. I mean, they used to call them stone-cold killers in the parlance.
 
 And so I kind of wrote the story, and I, you know, I always was in consultation with county district attorney investigators, with high-level detectives, with FBI agents, with federal marshals, and I kind of knew where I could step and where I couldn't.
 

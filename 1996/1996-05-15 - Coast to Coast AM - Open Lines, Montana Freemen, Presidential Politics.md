@@ -1558,7 +1558,7 @@ One more small. Well, no, not a small. We'll dig. What if? You know, we're talki
 Yes.
 
 [01:40:04] Caller 27 (Dan):  
-And I was just thinking, you know, we're all talking about how you go in and you're going to take over those guys and you know do something with them. Well, that's what I think should go on. I think they're criminals. But what if instead of going in with force, you do the old Gandhi routine and go in there just unarmed, have your shirt off so they know you don't have any weapons on you, and you know, if they take a hundred or so agents and surround the place and walk in and peacefully arrest them, you think it'd work?
+And I was just thinking, you know, we're all talking about how you go in and you're going to take over those guys and you know do something with them. Well, that's what I think should go on. I think they're criminals. But what if instead of going in with force, you do the old Gandhi routine and go in there just unarmed, have your shirt off so they know you don't have any weapons on you, and you know, if they take 100 or so agents and surround the place and walk in and peacefully arrest them, you think it'd work?
 
 [01:40:36] Art Bell:  
 No.

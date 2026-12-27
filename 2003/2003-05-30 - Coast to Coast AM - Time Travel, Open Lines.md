@@ -2744,7 +2744,7 @@ Mass déjà vu. Back in the early '70s, I was in Tallahassee at a horseback ridi
 Yes.
 
 [02:34:17] Caller 26 (Kathleen):  
-And after the clinic, we a bunch of us decided to go to a restaurant. If I remember correctly, it was about ten or twelve of us at the time. And the restaurant that we got to, they didn't have a table big enough, you know, to accommodate that many people.
+And after the clinic, we a bunch of us decided to go to a restaurant. If I remember correctly, it was about 10 or 12 of us at the time. And the restaurant that we got to, they didn't have a table big enough, you know, to accommodate that many people.
 
 [02:34:31] Art Bell:  
 Right.
@@ -2780,7 +2780,7 @@ Yes, it was, and I mean, it wasn't like there was a significant thing happening.
 Oh no, that's an extremely interesting observation.
 
 [02:35:51] Caller 26 (Kathleen):  
-But it was almost like it didn't get. There was two people in the booth behind me that didn't get it at all. One person in the booth where I was sitting that didn't get it at all, and then there was a couple people at the other table that didn't get it. I think there was twelve of us all together, but the people who didn't get it did observe that we all had a funny look on our face, and they were like, "What's going on?" But those of us who did get it, it wasn't just a little light sense of déjà vu, you know, where you kind of like look at something, shake your head, and go on. It was a strong feeling of déjà vu.
+But it was almost like it didn't get. There was two people in the booth behind me that didn't get it at all. One person in the booth where I was sitting that didn't get it at all, and then there was a couple people at the other table that didn't get it. I think there was 12 of us all together, but the people who didn't get it did observe that we all had a funny look on our face, and they were like, "What's going on?" But those of us who did get it, it wasn't just a little light sense of déjà vu, you know, where you kind of like look at something, shake your head, and go on. It was a strong feeling of déjà vu.
 
 [02:36:23] Art Bell:  
 A seven-point Richter déjà vu. Yeah, no, I'm with you, and that would occur to many people at one time. Isn't that intriguing?

@@ -1186,7 +1186,7 @@ What kind of care. So then, would you just absorb such?
 No, no, no. You go. You you you do what you have to do militarily, but the use of nuclear is suicidal. It makes no sense because ultimately that stuff comes back and kills us. And you know, you find other ways, but on a small on a planet this small, you know, if we were on Jupiter or Saturn, maybe the stuff would dissipate.
 
 [01:05:48] Art Bell:  
-But let's go back to the Second World War then, for second, Harvey. Yeah, we used nuclear weapons at Hiroshima, Nagasaki, but the projections were that an assault on the Japanese mainland would cost a million American lives, a million American lives, and they made their decision based on that. Was that an incorrect decision, in your view?
+But let's go back to the Second World War then, for second, Harvey. Yeah, we used nuclear weapons at Hiroshima, Nagasaki, but the projections were that an assault on the Japanese mainland would cost 1 million American lives, 1 million American lives, and they made their decision based on that. Was that an incorrect decision, in your view?
 
 [01:06:16] Harvey Wasserman:  
 Well, I have a whole other view of how and why those weapons were used.

@@ -2075,7 +2075,7 @@ But I answer your question, and it's a good question: is that I'll show what I'v
 All right,
 
 [02:00:03] Robert O. Dean:  
-There's about a hundred of us, 180 of us in this group that will do the same thing.
+There's about 100 of us, 180 of us in this group that will do the same thing.
 
 [02:00:08] Art Bell:  
 All right, east of the Rockies, you're on the air with Robert O. Dean. Hello.

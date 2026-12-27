@@ -2837,7 +2837,7 @@ Well, just using some plain, simple, real physical punishment.
 Like what?
 
 [02:56:01] Caller 39:  
-Like a modern day stockade. Seems to me that they could take. Okay, most all the prisons in the country are overstocked, and if they had these stockades made up, fairly modern, shear-like thing, and they could take out you know a hundred of these prisoners and lock them up physically for four hours a day. That's something that prisoners won't like so much. No TV, no radio. Locked up, shut up, sit still. That's it.
+Like a modern day stockade. Seems to me that they could take. Okay, most all the prisons in the country are overstocked, and if they had these stockades made up, fairly modern, shear-like thing, and they could take out you know 100 of these prisoners and lock them up physically for four hours a day. That's something that prisoners won't like so much. No TV, no radio. Locked up, shut up, sit still. That's it.
 
 [02:56:31] Art Bell:  
 Yep.

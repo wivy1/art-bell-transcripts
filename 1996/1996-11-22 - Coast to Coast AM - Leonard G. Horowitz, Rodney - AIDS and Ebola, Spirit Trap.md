@@ -377,7 +377,7 @@ In fact, that's what they did. Remember, I said to you that they re-released
 Ebola. Yes, you said that.
 
 [00:27:24] Leonard G. Horowitz:  
-I said that. Now, here's the evidence for it. And I was, I was, I told at least two thousand, maybe three thousand health professionals during seminars between January a year ago, April was when Ebola chikwit broke out.
+I said that. Now, here's the evidence for it. And I was, I was, I told at least 2,000, maybe 3,000 health professionals during seminars between January a year ago, April was when Ebola chikwit broke out.
 
 [00:27:36] Art Bell:  
 I recall.
