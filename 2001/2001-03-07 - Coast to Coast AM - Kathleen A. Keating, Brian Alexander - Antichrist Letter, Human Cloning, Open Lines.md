@@ -2876,16 +2876,34 @@ Well, honestly, no.
 There was no room.
 
 [02:22:45] Caller 29 (Sarah):  
-No, but then again, society has changed since then. If you look at today, you don't have the same structures. The family influences aren't there. The societal influences aren't there. Even the media doesn't pressure you to be good. It's true. I mean, you look at TV. It's all violence. It's all hate. They don't show sex or love, though. They show hate and violence.
+No, but then again, society has changed since then. If you look at today, you don't have the same structures. The family influences aren't there. The societal influences aren't there. Even the media doesn't pressure you to be good.
+
+[02:23:01] Art Bell:  
+It's true.
+
+[02:23:01] Caller 29 (Sarah):  
+I mean, you look at TV. It's all violence. It's all hate. They don't show sex or love, though. They show hate and violence.
 
 [02:23:07] Art Bell:  
 Well, they show some sex.
 
 [02:23:08] Caller 29 (Sarah):  
-Yeah, but it's never in a loving context. No. In general, I mean, there's a lot of. I don't. I think a lot of these kids are just handed over to society to raise, or the parents aren't paying enough attention because this kid was crying out six months ago that he hated where he was at. He hated the people he was with.
+Yeah, but it's never in a loving context, is it?
+
+[02:23:14] Art Bell:  
+No.
+
+[02:23:15] Caller 29 (Sarah):  
+In general, I mean, there's a lot of. I don't. I think a lot of these kids are just handed over to society to raise, or-
+
+[02:23:24] Art Bell:  
+Yes, it's true.
+
+[02:23:25] Caller 29 (Sarah):  
+The parents aren't paying enough attention because this kid was crying out six months ago that he hated where he was at. He hated the people he was with.
 
 [02:23:31] Art Bell:  
-Oh, I hated a lot of places.
+Oh, I hated a lot of places where I was too.
 
 [02:23:32] Caller 29 (Sarah):  
 And so we're all, you know, most all of these kids were. And-

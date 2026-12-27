@@ -2426,13 +2426,19 @@ Yes. My name is Gloria. I'm calling from Milwaukee.
 Gloria.
 
 [02:16:58] Caller 31 (Gloria):  
-Yes. Now, I wanted to ask you. A few months ago, they were discussing this on Mr. Noory's show that they sent a Galileo space probe with 48 pounds of plutonium to crash into Jupiter. Yes. Now that sounds very dangerous to
+Yes. Now, I wanted to ask you. A few months ago, they were discussing this on Mr. Noory's show that they sent a Galilean space probe with 48 pounds of plutonium to crash into Jupiter.
+
+[02:17:12] Art Bell:  
+Yes.
+
+[02:17:12] Caller 31 (Gloria):  
+Now that sounds very dangerous to be tampering with the planets.
 
 [02:17:14] Art Bell:  
-If you're walking around on Jupiter.
+Only if you're walking around on Jupiter.
 
 [02:17:18] Caller 31 (Gloria):  
-What was the purpose?
+What was the purpose of it?
 
 [02:17:18] Art Bell:  
 And then if it were to come down on you, it would be very dangerous.
