@@ -2909,7 +2909,7 @@ Hoagland's 19.5 degrees. There's no getting around it.
 Yes.
 
 [02:44:36] Art Bell:  
-Oh, you would you like to comment on Mr. Hoagland's nineteen point five?
+Oh, you would you like to comment on Mr. Hoagland's 19.5?
 
 [02:44:41] Jim Berkland:  
 Yeah. In fact, I called him when I suddenly noticed that the giant crater in Yucatán is at 19.5 degrees, and none of his publications have talked about that. And he says, "Now that is interesting."

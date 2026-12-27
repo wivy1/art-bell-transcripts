@@ -170,10 +170,10 @@ And we know that we have a weight and a density anomaly that we've got to explai
 Okay, that's better than the way I'm hearing it. One and a half times, what it ought to be.
 
 [00:16:44] Linda Moulton Howe:  
-One point six.
+1.6.
 
 [00:16:45] Art Bell:  
-One point six. All right.
+1.6. All right.
 
 [00:16:46] Linda Moulton Howe:  
 1.6 times more dense.

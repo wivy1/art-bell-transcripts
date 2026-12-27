@@ -2141,10 +2141,10 @@ I'm going to be in Ketchikan.
 Ketchikan, KENI, 550 on the dial from Anchorage.
 
 [02:03:01] Caller 27 (Howard):  
-Five fifty
+550
 
 [02:03:02] Art Bell:  
-Anchorage. Five fifty, yes, sir.
+Anchorage. 550, yes, sir.
 
 [02:03:04] Caller 27 (Howard):  
 Okay, and what was the name of that again?
