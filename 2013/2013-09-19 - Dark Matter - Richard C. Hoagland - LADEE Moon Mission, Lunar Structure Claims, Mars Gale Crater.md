@@ -2769,7 +2769,7 @@ Excellent.
 Hey, it's great to talk to you guys. I just wanted to ask Richard about the Dark Knight satellite. I mean, is that thing real? I can't find any information on it. I mean, what the heck is it?
 
 [02:48:47] Richard C. Hoagland:  
-Okay, what he's talking about, Art, is in the 1950s. The government and NASA didn't exist then, of course. It's before 58. Announced. This is before the launch of Sputnik, and before the launch of Explorer One, our own first satellite. Okay. There was some object in polar orbit that they called the Dark Knight, and it. There were a couple of news stories, including in the Washington Post. I've got the actual stories, and then all references and knowledge disappeared. Now you know as much as I do.
+Okay, what he's talking about, Art, is in the 1950s. The government and NASA didn't exist then, of course. It's before 58. Announced. This is before the launch of Sputnik, and before the launch of Explorer 1, our own first satellite. Okay. There was some object in polar orbit that they called the Dark Knight, and it. There were a couple of news stories, including in the Washington Post. I've got the actual stories, and then all references and knowledge disappeared. Now you know as much as I do.
 
 [02:49:24] Art Bell:  
 Okay, fascinating. That's something to look into, isn't it?

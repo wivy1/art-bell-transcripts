@@ -735,7 +735,7 @@ Really. Well, this I actually explained to him the fine points of potassium-argo
 Right.
 
 [00:45:53] Hank Wesselman:  
-And when these volcanic ashes are projected out of a volcano, they contain a radioactive isotope of potassium called potassium forty, which decays at a predictable rate.
+And when these volcanic ashes are projected out of a volcano, they contain a radioactive isotope of potassium called potassium-40, which decays at a predictable rate.
 
 [00:46:03] Art Bell:  
 Rate
@@ -789,7 +789,7 @@ Well, what you do is you step heat the crystal so you burn off any contaminating
 I understand that, but I'm saying the original argon got in the rock in some through some other process.
 
 [00:48:07] Hank Wesselman:  
-Well, it wouldn't because it's a particular isotope of argon, argon forty, which stems from potassium forty, which is breaking down through time. And so this is the way in which a lot of rocks are dated. Of course, there are other methods as well. We have thermoluminescence now and fission-track dating. It's become a very exact science. And in fact, the potassium-argon dating method used to be useful only up to you know it really began about half a million years ago. So anything less than half a million years old was very difficult to date with it. Since that time, folks at the Berkeley Geochronology Center have developed a very very, I guess you could say it's almost like magic. It's almost like alchemy, in which they can actually date rocks that came out of Vesuvius, which are only about 2,000 years old, using this method. So this is the way in which we actually find out how old fossils actually are.
+Well, it wouldn't because it's a particular isotope of argon, argon-40, which stems from potassium-40, which is breaking down through time. And so this is the way in which a lot of rocks are dated. Of course, there are other methods as well. We have thermoluminescence now and fission-track dating. It's become a very exact science. And in fact, the potassium-argon dating method used to be useful only up to you know it really began about half a million years ago. So anything less than half a million years old was very difficult to date with it. Since that time, folks at the Berkeley Geochronology Center have developed a very very, I guess you could say it's almost like magic. It's almost like alchemy, in which they can actually date rocks that came out of Vesuvius, which are only about 2,000 years old, using this method. So this is the way in which we actually find out how old fossils actually are.
 
 [00:49:06] Art Bell:  
 All right. So what did the guy on the airplane say to you? I mean, he got he got. Hold on, sorry, holding that in his hand. What did he say?

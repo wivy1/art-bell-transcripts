@@ -1566,7 +1566,7 @@ I'm just going to start saying that. Yes, it's you. Go ahead.
 Yeah, no kidding. Anyway, my question was about the nuclear reactor problem that they've had in Japan and how and if it plays into any prophecy at all. You know.
 
 [02:59:48] Art Bell:  
-Ooh, darn good question. Yeah, it really is a darn good question because these things last so long. These cesium one thirty seven things. John,
+Ooh, darn good question. Yeah, it really is a darn good question because these things last so long. These cesium-137 things. John,
 
 [02:59:56] John Hogue:  
 It's a whole chapter in my future book on Fukushima, and it is a significant situation between November, coming November, and next November. They are moving these rods out of the pool, which is hanging exposed to the air on a derelict building that could fall over. And I don't see good things coming from that.
