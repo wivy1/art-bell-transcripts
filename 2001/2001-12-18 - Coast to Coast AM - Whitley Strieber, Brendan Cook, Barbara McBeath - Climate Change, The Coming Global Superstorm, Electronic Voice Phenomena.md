@@ -252,19 +252,49 @@ I know.
 Which is totally unexpected that the Martian polar caps are melting right now.
 
 [00:25:15] Art Bell:  
-I know. They. You know, when they announced that the other day, when I came on the air and I said, you know, how come? They tell us the ice caps on Mars are about to melt, and reminding myself we're the third out from the sun here, right? Third out from the sun, and so so yeah, and so if they're going to be affected in that manner, then for gosh sakes, why didn't the people who did this report ask any questions about the effect on the third planet?
+I know. They. You know, when they announced that the other day, when I came on the air and I said, you know, how come? They tell us the ice caps on Mars are about to melt, and reminding myself we're the third out from the sun here, right?
+
+[00:25:30] Whitley Strieber:  
+Right.
+
+[00:25:30] Art Bell:  
+Third rock from the sun. And-
+
+[00:25:32] Whitley Strieber:  
+Third planet.
+
+[00:25:33] Art Bell:  
+And so so yeah, and so if they're going to be affected in that manner, then for gosh sakes, why didn't the people who did this report ask any questions about the effect on the third planet?
 
 [00:25:47] Whitley Strieber:  
 Right, but they should have.
 
 [00:25:49] Art Bell:  
-Well, because right, they should have.
+Well-
+
+[00:25:49] Whitley Strieber:  
+Because-
+
+[00:25:49] Art Bell:  
+Darn right they should have.
 
 [00:25:51] Whitley Strieber:  
-We're here, and we're closer to the sun than Mars.
+We're here, and we're closer to the sun
+
+[00:25:53] Art Bell:  
+Sun.
+
+[00:25:53] Whitley Strieber:  
+Than Mars is.
 
 [00:25:54] Art Bell:  
-Yeah, that's right. That was my figuring too. Yeah, that was my figuring too. So I don't know what to say except again, I think there's this intentional I don't know head in the sand thing as far as a lot of people are concerned. They just cannot think about it, Whitley, and I don't know how we're going to get them to.
+Yeah, that's right. That was my figuring too.
+
+[00:25:56] Whitley Strieber:  
+Yeah.
+
+[00:25:57] Art Bell:  
+That was my figuring too. So I don't know what to say except again, I think there's this intentional I don't know head in the sand thing as far as a lot of people are concerned. They just cannot think about it, Whitley, and I don't know how we're going to get them to.
 
 [00:26:16] Whitley Strieber:  
 It's intentional on the part of people who think they have something to lose by facing it. Big companies, primarily, and the politicians who go with them. But I don't. I think that the average person is perfectly willing to face it, and not only that. I don't. I don't. I think we have any number of ways of getting around this. I think that we can probably learn to live with the changed climate.

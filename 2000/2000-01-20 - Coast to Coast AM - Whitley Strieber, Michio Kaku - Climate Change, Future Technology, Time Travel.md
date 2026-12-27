@@ -1058,7 +1058,7 @@ That's right, and the Europeans are definitely worried about this. You know, the
 That's right.
 
 [01:19:06] Michio Kaku:  
-And you realize that Europe, by rights, should be frozen. And the only reason why Europe is not frozen, being so high up in altitude,
+And you realize that Europe, by rights, should be frozen. And the only reason why Europe is not frozen, being so high up in altitude- latitude,
 
 [01:19:14] Art Bell:  
 Yes,
@@ -1067,10 +1067,40 @@ Yes,
 Is because of the water, the warm water of the Gulf Stream.
 
 [01:19:18] Art Bell:  
-Thank you. The currents, right? The North
+Thank you.
+
+[01:19:18] Michio Kaku:  
+It goes-
+
+[01:19:18] Art Bell:  
+The currents, right? The North Atlantic current.
 
 [01:19:20] Michio Kaku:  
-Atlantic current, up up Canada, up to Greenland, and into England. And if that ocean current is disrupted, because of the changes in the weather of the Earth, that means you could freeze a large parts of Europe and create a mini ice age.
+The current that go up Florida,
+
+[01:19:21] Art Bell:  
+Mm-hmm.
+
+[01:19:21] Michio Kaku:  
+Up up Canada,
+
+[01:19:22] Art Bell:  
+Mm-hmm.
+
+[01:19:23] Michio Kaku:  
+Up to Greenland, and into England.
+
+[01:19:25] Art Bell:  
+Mm-hmm.
+
+[01:19:25] Michio Kaku:  
+And if that ocean current is disrupted,
+
+[01:19:28] Art Bell:  
+Mm-hmm.
+
+[01:19:28] Michio Kaku:  
+Because of the changes in the weather of the Earth, that means you could freeze a large parts of Europe and create a mini ice age.
 
 [01:19:38] Art Bell:  
 Exactly. In other words, if you took, for example, all of the ice at the Arctic and began to add this cold fresh water to the salt water, why there's no telling what might happen.

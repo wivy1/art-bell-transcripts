@@ -2241,16 +2241,16 @@ Yeah, white that have specular metallic sheen reflections on the side facing the
 I do see that. Yes,
 
 [02:21:12] Richard C. Hoagland:  
-That's a piece of junk. It's a piece of mangled, battered machinery that, by the way, was uncovered by the rocket blast of the sky crane descent rockets as Curiosity landed. There were
+That's a piece of junk. It's a piece of mangled, battered machinery that, by the way, was uncovered by the rocket blast of the sky crane descent rockets as Curiosity landed. There were four-
 
 [02:21:28] Art Bell:  
-How can you not know that it's part of the landing apparatus? Oh,
+How can you not know that it's part of the landing apparatus at some point?
 
 [02:21:34] Richard C. Hoagland:  
-Oh, absolutely not. No, it's not. That's
+Oh, oh, absolutely not. No, it's not. That's one-
 
 [02:21:36] Art Bell:  
-One. How do you know that?
+How do you know that?
 
 [02:21:38] Richard C. Hoagland:  
 Because there's nothing like that on the spacecraft, and it would it didn't the sky crane when it left, the way the entry happened is you had a big heat shield. Thing zaps into Mars atmosphere at 13,000 miles an hour. It takes seven screaming minutes to go from the stratosphere all the way to the surface. The last few thousand feet, it is lowered on a device called a sky crane, which basically was a rocket-powered helicopter kind of craft with four sets of rockets. As it's hovering on the rockets, like an old 1950s sci-fi movie, it lowers Curiosity on nylon ropes to the surface. The computer then senses the lack of weight when the wheels touch the ground. The sky crane cuts with squibs, the nylon ropes, and the sky crane dashes off into the atmosphere and lands a couple of miles away over the hill.

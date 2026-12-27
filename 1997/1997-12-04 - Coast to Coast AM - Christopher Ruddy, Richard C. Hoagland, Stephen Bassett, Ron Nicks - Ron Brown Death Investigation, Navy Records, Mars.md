@@ -1087,19 +1087,55 @@ All right, this is a big story. Now, how do we direct the press? Steve, would yo
 Well, anybody, you know, my anybody wants to contact me on this in the press. Okay, hello, press out there. You want a Pulitzer Prize? Give me a call. I mean, you get in touch with my email, `paradigmrg@aol.com`. But let me make a point about the press. Art, I mentioned this before. Let me follow up something I talked to you before. Look, two major dailies in this country. I have been in contact with, fairly high level, guarding a full out meeting with the representatives of the witness pool, private, behind the scenes, no risks, no nonsense, so they can have an informed body of information to make a decision about major investigative journalism. Both of these papers are standing pat right now, and it's irritating me because the media is constantly doing this on a range of issues now, and but I'll tell you, the pressure is going to remain on them, and one of these papers is going to move pretty soon.
 
 [02:26:21] Art Bell:  
-Well, look, only a matter of time. Look, Steve, we've got the New York Times listening right now, the L.A. Times, the Biggies, the Chicago. Sometimes they're all listening. Again, again. Hold on, Richard. How did they get hold of you?
+Well, look, only a matter of time. Look, Steve, we've got the New York Times listening right now, the L.A. Times, the Biggies, the Chicago Sun-Times. They're all listening. Again-
+
+[02:26:30] Richard C. Hoagland:  
+There's a major story-
+
+[02:26:31] Art Bell:  
+Again- hold on, Richard. How did they get hold of you?
 
 [02:26:35] Stephen Bassett:  
-They can. I think the best way is is to get go paradigmrg, `paradigmrg@aol.com`. Right. They can certainly fax me at three zero one three zero. Go ahead. I'm sorry. Three zero one five six four four zero six six.
+They can. I think the best way is is to get go `paradigmrg`-
+
+[02:26:40] Art Bell:  
+`paradigmrg`.
+
+[02:26:42] Stephen Bassett:  
+`@aol.com`.
+
+[02:26:43] Art Bell:  
+Right.
+
+[02:26:44] Stephen Bassett:  
+They can certainly fax me at 301-
+
+[02:26:47] Art Bell:  
+30-
+
+[02:26:47] Stephen Bassett:  
+Five-
+
+[02:26:48] Art Bell:  
+Go ahead. I'm sorry. 30-
+
+[02:26:49] Stephen Bassett:  
+301-564-4066.
 
 [02:26:52] Art Bell:  
-Okay, we'll get that on again, Steve. And I want to thank you for being with us tonight. We've got to get to Ron Nicks, but we'll get this phone number out again.
+Okay, we'll get that on again, Steve. And I want to thank you for being with us tonight. We've got to get to Ron Nicks, but we'll get this phone number out again, all right?
 
 [02:27:00] Stephen Bassett:  
-As always, Art.
+A pleasure as always, Art.
 
 [02:27:01] Art Bell:  
-Take care, my friend. Richard, hold on. Good night, Steve. Good night, Steve. Indeed. This is Coast to Coast AM.
+Take care, my friend. Richard, hold on.
+
+[02:27:03] Richard C. Hoagland:  
+Good night, Steve.
+
+[02:27:05] Art Bell:  
+Good night, Steve, indeed. This is Coast to Coast AM.
 
 [02:27:42] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
