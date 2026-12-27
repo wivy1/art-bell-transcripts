@@ -1964,7 +1964,7 @@ Hell, or actually, we could just mix it all in with fruitcake because those thin
 Ah, you're all right, Andy. Let's go. Let's go to John in North Carolina. John, hi. You're on the air.
 
 [02:37:52] Caller 22 (John):  
-Art Lucio Roswells.
+Art, mucho Roswells.
 
 [02:37:55] Art Bell:  
 Thank you.

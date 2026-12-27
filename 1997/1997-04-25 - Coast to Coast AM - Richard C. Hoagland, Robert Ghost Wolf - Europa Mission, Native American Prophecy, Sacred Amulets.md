@@ -1603,7 +1603,7 @@ Hello.
 Hello. Where are you?
 
 [03:19:55] Caller 5 (Mickey):  
-This is Mickey from Costa Mesa, California. Costa Mesa, California.
+This is Mickey from Costa Mesa, Cali- Costa Mesa, California.
 
 [03:19:58] Art Bell:  
 Hi, Mickey.

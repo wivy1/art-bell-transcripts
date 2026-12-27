@@ -3145,10 +3145,19 @@ Do they claim to still have the residue of the one in the jar?
 [02:56:14] Jose Escamilla:  
 Yes, they do. They just haven't forwarded it to me. I don't know if they're holding out for money or something. I'm just waiting to get it.
 
-[02:56:20] James A. Peters:  
-Oh, we got a long-distance call from Mexico when it happened, though. They were pretty excited about it, so we still have our fingers crossed.
+[02:56:20] Art Bell:  
+Oh, brother.
 
-[02:56:26] Jose Escamilla:  
+[02:56:20] James A. Peters:  
+But we got a long-distance call from Mexico when it happened, though. They were pretty excited about it.
+
+[02:56:25] Jose Escamilla:  
+Yeah.
+
+[02:56:25] James A. Peters:  
+So we still have our fingers crossed that they'll be able to-
+
+[02:56:27] Jose Escamilla:  
 And believe me, once I get that evidence, I will definitely put it out. You know, Art, I will say, Art, I got it. Here it is.
 
 [02:56:34] Art Bell:  
@@ -3167,7 +3176,28 @@ Yes, my name's Tim, and I'm calling from the Ozarks.
 Hi, Jim.
 
 [02:56:43] Caller 12 (Tim):  
-How's it going, guys? Good. Love Missouri. Thank you. I've been living in Dallas for the last 30 years, and just moved back home with my wife Anne, who is from the Ozarks, and we've had some difficulty in picking up, you know, your broadcast locally. So we purchased the CCRadio, and I tell you, for everyone out there that has any doubts about the CCRadio, I tell you, it's one of the best buys.
+How's it going, guys?
+
+[02:56:44] Jose Escamilla:  
+Good, man.
+
+[02:56:44] James A. Peters:  
+Good. Love Missouri.
+
+[02:56:46] Caller 12 (Tim):  
+Thank you. I've been living in Dallas for the last 30 years, and just moved back home with my wife Anne, who is from the Ozarks, and we've had some difficulty in picking up, you know, your broadcast locally. So we purchased the CCRadio, and I tell you, for everyone out there that has any doubts about the CCRadio,
+
+[02:57:06] Art Bell:  
+Oh, I know.
+
+[02:57:06] Caller 12 (Tim):  
+I tell you, it's
+
+[02:57:07] Art Bell:  
+I know.
+
+[02:57:07] Caller 12 (Tim):  
+one of the best buys.
 
 [02:57:08] Art Bell:  
 I know. Thank you. That's true.
@@ -3185,7 +3215,13 @@ And I particularly like to listen to the streaming audio over the internet, and 
 Good.
 
 [02:57:27] Caller 12 (Tim):  
-I would like to comment on the pictures that I saw tonight. Please. First of all, I'm Cherokee Native American, and I'm very, very intuitive. While living in Dallas, I joined an organization. I guess it was in the middle '80s called the North Texas Parapsychology Association, headed up by the late John Catchings, who was a national known psychic. On many occasions, there we talked about these airfish. We didn't call them necessarily rods, but we talked about them. And you know, I've seen rods ever since I was well old enough to remember things in the air moving about. But I never really thought anything about it because, being intuitive, you know, you sense things maybe that other people overlook.
+I would like to comment on the pictures that I saw tonight.
+
+[02:57:31] Art Bell:  
+Please.
+
+[02:57:32] Caller 12 (Tim):  
+First of all, I'm Cherokee Native American, and I'm very, very intuitive. While living in Dallas, I joined an organization. I guess it was in the middle '80s called the North Texas Parapsychology Association, headed up by the late John Catchings, who was a national known psychic. On many occasions, there we talked about these airfish. We didn't call them necessarily rods, but we talked about them. And you know, I've seen rods ever since I was well old enough to remember things in the air moving about. But I never really thought anything about it because, being intuitive, you know, you sense things maybe that other people overlook.
 
 [02:58:17] Art Bell:  
 Yeah, yeah.
@@ -3196,8 +3232,11 @@ Well, they're so fleeting, people aren't really sure what they're reading if the
 [02:58:41] Art Bell:  
 Hold on, somebody just dropped a phone.
 
+[02:58:44] James A. Peters:  
+Not me.
+
 [02:58:44] Caller 12 (Tim):  
-Not me. Yes, I'm sorry,
+Yes, I'm sorry,
 
 [02:58:45] Jose Escamilla:  
 Not me. It's the FBI or CIA.
