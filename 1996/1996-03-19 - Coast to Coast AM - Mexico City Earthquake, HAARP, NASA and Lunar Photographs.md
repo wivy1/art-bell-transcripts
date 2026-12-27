@@ -382,7 +382,7 @@ Oh, of course, of course. And I hope you enjoyed your Barbra Streisand picture I
 Oh, hey, it's sitting right here. That hey, listen, that's one of the best photos of Streisand I've ever seen.
 
 [00:44:32] Caller 8 (Tim):  
-I've got forty, forty-five, something like that. I've collected over the years, and that's my favorite.
+I've got 40, 45, something like that. I've collected over the years, and that's my favorite.
 
 [00:44:37] Art Bell:  
 Oh well, it's now my favorite.

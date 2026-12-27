@@ -985,7 +985,7 @@ Protons determine what element you have.
 Right.
 
 [01:55:26] Caller 13 (Mr. Nomad):  
-Thirteen protons is aluminum. Twelve is magnesium. Fourteen is silicon.
+13 protons is aluminum. 12 is magnesium. 14 is silicon.
 
 [01:55:30] Art Bell:  
 Okay.

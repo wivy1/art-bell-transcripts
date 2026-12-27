@@ -699,7 +699,7 @@ Yes. Uh-huh.
 In my journal of April of '95, would you like to hear what 32 people had to say on a local call-in show that morning?
 
 [01:16:47] Art Bell:  
-Well, I don't want to know what each and every one of the thirty-two said, but give me an idea.
+Well, I don't want to know what each and every one of the 32 said, but give me an idea.
 
 [01:16:53] Caller 11:  
 Well, at the end of whatever comment, it was open radio.

@@ -1883,7 +1883,7 @@ I wanted to mention something in regards to you mentioned something about you we
 Well, I really feel in the cold. And I'm being honest with you.
 
 [02:08:15] Caller 25:  
-Yeah, I feel the same way. And what kind of topped things off for me, I heard on CNN the other night that the Clinton camp said that they had just about all the electoral votes except seventy. They need, I believe, it's seventy more to cinch the election. So that tells me that your vote doesn't mean anything anyway.
+Yeah, I feel the same way. And what kind of topped things off for me, I heard on CNN the other night that the Clinton camp said that they had just about all the electoral votes except 70. They need, I believe, it's 70 more to cinch the election. So that tells me that your vote doesn't mean anything anyway.
 
 [02:08:39] Art Bell:  
 Well, I wouldn't. No, look, I wouldn't even look at it that way. I've voted for people lots of times who didn't win, sir. I have no problem with doing that. What I'm talking about is ideologically, there's nobody out there right now that I'm drawn to. Isn't that horrible? I mean,

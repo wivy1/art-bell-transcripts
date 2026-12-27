@@ -1601,22 +1601,22 @@ Ah, good morning, RKEX. Great to get through. Kind of comment on Bosnia.
 Sure.
 
 [01:53:49] Caller 27:  
-But before that, I got a quick one-liner I just heard on CB radio-a lawyer line, a lawyer jab. What do you get when you cross a crooked lawyer with a crooked politician, Chelsea. I'm sorry. Anyway, that's terrible. All right, on this Bosnia thing, Monday night here in Portland on the ABC affiliate, they showed the troop dispersal, and I haven't heard you talk about it. Here's what they showed, and they showed the graphics: twenty thousand to these are Americans, twenty thousand to Bosnia,
+But before that, I got a quick one-liner I just heard on CB radio-a lawyer line, a lawyer jab. What do you get when you cross a crooked lawyer with a crooked politician, Chelsea. I'm sorry. Anyway, that's terrible. All right, on this Bosnia thing, Monday night here in Portland on the ABC affiliate, they showed the troop dispersal, and I haven't heard you talk about it. Here's what they showed, and they showed the graphics: 20,000 to these are Americans, 20,000 to Bosnia,
 
 [01:54:27] Art Bell:  
 Yes,
 
 [01:54:28] Caller 27:  
-Five thousand to Croatia, and three thousand to Hungary. I thought that was significant because it's the first time in 30 or 40 years that American, you know, NATO forces have been allowed in the former communist country. It's true, and I was startled, and then so that that equals twenty eight thousand, and then yesterday.
+5,000 to Croatia, and 3,000 to Hungary. I thought that was significant because it's the first time in 30 or 40 years that American, you know, NATO forces have been allowed in the former communist country. It's true, and I was startled, and then so that that equals 28,000, and then yesterday.
 
 [01:54:47] Art Bell:  
 Oh, include the carriers off the coast.
 
 [01:54:50] Caller 27:  
-Well, yesterday they said twenty thousand and eighteen thousand in support of the twenty thousand for a total. So now we're up to thirty eight.
+Well, yesterday they said 20,000 and 18,000 in support of the 20,000 for a total. So now we're up to 38.
 
 [01:54:57] Art Bell:  
-I know we're approaching forty thousand. I agree.
+I know we're approaching 40,000. I agree.
 
 [01:55:00] Caller 27:  
 But Art, what concerns me is what if North Korea, Iraq, some of these characters decide to drop the hammer? What are we going to do? We don't have that many active divisions anymore.

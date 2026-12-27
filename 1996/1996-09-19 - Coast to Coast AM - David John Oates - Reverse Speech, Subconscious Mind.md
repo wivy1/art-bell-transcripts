@@ -119,7 +119,7 @@ Right.
 But I would like to give people your website address. Well, I don't even need to do that. What we can do is we've got a link up on our web page now to your web page, and there are audio examples of reverse speech. Some of what you're going to probably hear right now.
 
 [00:12:43] David John Oates:  
-That is correct. I've got at least a hundred examples-
+That is correct. I've got at least 100 examples-
 
 [00:12:46] Art Bell:  
 Oh, you do?
@@ -128,7 +128,7 @@ Oh, you do?
 Of reverse speech on the website.
 
 [00:12:48] Art Bell:  
-Oh, you do a hundred.
+Oh, you do 100.
 
 [00:12:49] David John Oates:  
 Oh, at least that.

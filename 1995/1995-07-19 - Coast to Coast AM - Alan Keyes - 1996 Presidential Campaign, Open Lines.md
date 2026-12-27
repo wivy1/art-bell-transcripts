@@ -1088,7 +1088,7 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. E
 It absolutely is. At 192 affiliates, adding WAZL, Hazleton, Pennsylvania, and KIOV in Payette, Idaho.
 
 [01:42:01] Art Bell:  
-Boy, we're getting big fast. Going over two hundred soon, and we will party. At two hundred, we will party.
+Boy, we're getting big fast. Going over 200 soon, and we will party. At 200, we will party.
 
 All right, I said it was coming. It was inevitable. Here it is. Sir Charles the ridiculous is prepared to defend the president's position on affirmative action. It's really interesting. I just don't understand how you have it without having it. But if ever there was a president adept at having his cake and eating it too, it is Bill Clinton. So let's... I can't remember who's where. Who's on this? Oh, I can tell.
 

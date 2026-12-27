@@ -358,13 +358,13 @@ Why do you think you did, Dannion?
 Well, I think it was because people ask me all the time, Dannion, why do you think you were chosen to bring about this information and to build the centers, the things that I work on, and to deal with the health care issues, which is what they told me.
 
 [00:38:21] Art Bell:  
-You see so much death, Dannion's. You said a hundred and how many?
+You see so much death, Dannion's. You said 100 and how many?
 
 [00:38:25] Dannion Brinkley:  
-Fifty one,
+51,
 
 [00:38:26] Art Bell:  
-Hundred and fifty one people you've taken there.
+151 people you've taken there.
 
 [00:38:28] Dannion Brinkley:  
 Yeah, I live there every day. It's a it's my life.
