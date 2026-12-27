@@ -989,7 +989,13 @@ Using applied remote viewing for many, many years, and even before remote viewin
 Sure.
 
 [01:19:58] Ed Dames:  
-And after all that is said and done, it appears that not all of these objects, or in certain cases, they're not objects themselves. They're artifacts of propulsion. What we see with our visual range, and of course humans are bandwidth limited. We can only process a certain amount of sensory input. What we see is not the thing itself. It's a projection, like you would be the reflection of a searchlight on a layer of clouds. We would see this big spot on clouds and think it's a thing, a vehicle, because that's the best that we could do. After all these years, it looks like some of these solid objects, apparently solid, are moving in time. Almost, almost every validated remote viewing case that we have in our field work. I've led some field expeditions to hot spots in the American Southwest, where we have first remote viewed locations and then gone there on the ground, the same way we would find a criminal. These expeditions and have led us to believe that we're dealing with something that's moving through our window in time. We see it momentarily, and it's gone.
+And after all that is said and done, it appears that not all of these objects, or in certain cases, they're not objects themselves. They're artifacts of propulsion. What we see with our visual range, and of course humans are bandwidth limited. We can only process a certain amount of sensory input.
+
+[01:20:19] Art Bell:  
+That's right.
+
+[01:20:19] Ed Dames:  
+What we see is not the thing itself. It's a projection, like you would be the reflection of a searchlight on a layer of clouds. We would see this big spot on clouds and think it's a thing, a vehicle, because that's the best that we could do. After all these years, it looks like some of these solid objects, apparently solid, are moving in time. Almost, almost every validated remote viewing case that we have in our field work. I've led some field expeditions to hot spots in the American Southwest, where we have first remote viewed locations and then gone there on the ground, the same way we would find a criminal. These expeditions and have led us to believe that we're dealing with something that's moving through our window in time. We see it momentarily, and it's gone.
 
 [01:21:14] Art Bell:  
 Boy, does that make sense. I mean, it really does.

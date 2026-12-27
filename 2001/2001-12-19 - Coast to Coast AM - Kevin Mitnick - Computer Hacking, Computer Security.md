@@ -2195,13 +2195,25 @@ My name is Joe from Boston. I have a two-part question, Art. Kevin, I'm a friend
 You're not allowed to use a telephone?
 
 [02:44:06] Caller 15 (Joe):  
-I'm being denied a phone in my own home for the rest of my life. I'm using someone else's phone under my name. They won't allow me. Verizon's blacklisting me forever.
+I'm being denied a phone in my own home for the rest of my life. I'm using someone else's phone. Under my name, they won't allow me. Verizon's blacklisting me forever.
 
 [02:44:15] Kevin Mitnick:  
-That's amazing. It sounds like you need to leave to Canada.
+That's amazing.
+
+[02:44:16] Art Bell:  
+You must've been-
+
+[02:44:16] Kevin Mitnick:  
+It sounds like you need to leave- move to Canada.
+
+[02:44:17] Caller 15 (Joe):  
+Yeah, is there any-
 
 [02:44:18] Art Bell:  
-You must've been very bad. How about a cell phone?
+You must've been very bad.
+
+[02:44:20] Kevin Mitnick:  
+How about a cell phone?
 
 [02:44:21] Caller 15 (Joe):  
 Yeah, I can use, but I still want to have my own phone, you know, under my name. But how can one get in touch?

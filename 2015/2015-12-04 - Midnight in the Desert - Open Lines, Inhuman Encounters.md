@@ -2272,13 +2272,13 @@ Hi, Art. Only 7% of all historical wars are fought in the name of religion. I ju
 Thank you. Hello, you're on the air.
 
 [02:11:06] Caller 28:  
-Hi, Art. There's a new story in Canada about their drinking water being laced with moose DNA to create.
+Hi, Art. There's a new story in Canada about their drinking water being laced with moose DNA to create moose hy-
 
 [02:11:11] Art Bell:  
 Wait a minute. Laced with what?
 
 [02:11:14] Caller 28:  
-The water is laced with moose DNA in effort to create moose hybrids.
+The water is laced with moose DNA in effort to create moose hybrids. That's all.
 
 [02:11:21] Art Bell:  
 Okay, I thought I heard that. I wasn't sure. Hello, you're on the air.
