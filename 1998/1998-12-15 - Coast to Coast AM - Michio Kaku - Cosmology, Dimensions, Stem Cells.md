@@ -1355,10 +1355,10 @@ Well, this may come as a surprise to many of our listeners, but every scientist 
 Right.
 
 [01:51:28] Michio Kaku:  
-And that's how we can do it to Mars and to the other planets. We don't need a halfway house up there. We don't need a space station in that sense. So it's going to drain a lot of money.
+And that's how we can do it to Mars and to the other planets. We don't need a halfway house up there. We don't need a space station in that sense. So it's going to drain a lot of money away from the Mars project.
 
 [01:51:40] Art Bell:  
-Well, when you say go to Mars, do you mean send men to Mars or do you mean send robots?
+Well, when you say go to Mars, when you say go to Mars, do you mean send men to Mars or do you mean send robots to Mars?
 
 [01:51:47] Michio Kaku:  
 I think in the near term we should build a robot base on Mars. It would be quite cheap compared to the space station. You know, just last week we launched a Mars Climate Orbiter.

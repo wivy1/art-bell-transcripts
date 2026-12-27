@@ -1595,13 +1595,19 @@ Well, do you have? Do you have a computer?
 Well, I have access to one.
 
 [01:52:51] Art Bell:  
-You have access to one? At the library. I'll tell you what you do.
+You have access to one?
+
+[01:52:52] Caller 21:  
+At the library.
+
+[01:52:52] Art Bell:  
+Then I'll tell you what you do. You go-
 
 [01:52:52] Caller 21:  
 At the library.
 
 [01:52:54] Art Bell:  
-You go. All right. Well, that's fine. You go up to my website and you take a look at the picture of Area 51 that you said say doesn't exist. We've got a real nice photograph of it.
+You go- All right. Well, that's fine. You go up to my website and you take a look at the area of Area 50- the picture of Area 51 that you said- say doesn't exist. We've got a real nice photograph of it.
 
 [01:53:04] Caller 21:  
 Well, I didn't say that Area 51 didn't exist. I said that I didn't believe about the UFO. I know there's a lot of wide open spaces. My aunt lives in Phoenix. Hi, Mary.

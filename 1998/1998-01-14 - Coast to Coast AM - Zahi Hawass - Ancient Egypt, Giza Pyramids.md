@@ -209,7 +209,7 @@ I know that.
 I do not laugh at them at all. I say to the people all the time, "Look at other Egyptologists. They never really respond to any other theory except Egyptology." I am doing that. I'm, you know, I met Graham Hancock and I met Robert Bauval, and we are trying. I think this coming debate, as people are saying that the boat will be shaking in May, it is going to be good. This is the first time that we are going really to meet together.
 
 [00:15:33] Art Bell:  
-It is said, Doctor, that you at one time said that if Robert Bauval and Graham Hancock showed up at Giza, you would behead them and throw them something like that?
+It is said, Doctor, that you at one time said that if Robert Bauval and Graham Hancock showed up at Giza, you would behead them and throw them in a pit. Did you say something like that?
 
 [00:15:47] Zahi Hawass:  
 That's not true.

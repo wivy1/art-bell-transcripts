@@ -37,7 +37,13 @@ And the quality of life is not good.
 Terrible. And then again, although chemo does often knock out the tumors, they invariably come back, and when they come back, they're more virulent than ever. And Kathy elected not to take that route. She decided on hydrazine sulfate, and everything went swimmingly well until they discovered that mesentery. She found that she couldn't swallow. And that was it. There was just nothing, nothing more that we could do.
 
 [00:06:51] Art Bell:  
-It's very important that people understand that, A, it was certainly not hydrazine sulfate that killed her. B, hydrazine sulfate did indeed kill the tumors.
+It's very important that people understand that it was not, A, it was certainly not hydrazine sulfate that killed her.
+
+[00:06:59] Bob Guccione:  
+Oh, absolutely.
+
+[00:06:59] Art Bell:  
+B, B, hydrazine sulfate did indeed kill the tumors.
 
 [00:07:05] Bob Guccione:  
 You know what? If the last time we spoke, I think it was around. It was in September, I believe.

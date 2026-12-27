@@ -1008,10 +1008,22 @@ Yes, sir. Where are you?
 I'm in Galveston.
 
 [01:43:26] Art Bell:  
-Galveston, Texas. All right. Go ahead.
+Galveston, Texas.
+
+[01:43:28] Caller 11:  
+Texas.
+
+[01:43:28] Art Bell:  
+All right. Go ahead.
 
 [01:43:29] Caller 11:  
-All right. in Galveston. I got that. Go ahead. All It have been a submarine?
+All right. In Galveston.
+
+[01:43:33] Art Bell:  
+I got that. Go ahead.
+
+[01:43:35] Caller 11:  
+All right. Yeah, could it have been a submarine?
 
 [01:43:39] Art Bell:  
 Yes.

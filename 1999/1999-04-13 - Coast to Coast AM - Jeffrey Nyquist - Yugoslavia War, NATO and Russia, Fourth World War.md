@@ -210,7 +210,7 @@ And the Russian interceptor missiles are not point-to-point, like our Star Wars 
 Yes.
 
 [00:18:38] Jeffrey Nyquist:  
-What they have is they have two different kinds of warheads. Actually, these interceptors can carry up to one megaton a kind of bomb that puts out X-ray radiation.
+What they have is they have two different kinds of warheads. Actually, these interceptors can carry up to one megaton warheads. And they have a kind of bomb that puts out X-ray radiation.
 
 [00:18:51] Art Bell:  
 So, in other words, in this case, what you're saying is close counts.
