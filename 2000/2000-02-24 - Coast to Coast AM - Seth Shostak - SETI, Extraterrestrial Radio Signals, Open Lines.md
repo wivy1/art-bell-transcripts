@@ -1073,28 +1073,28 @@ Right. Well, yeah, there are several reasons why we don't transmit, but your fir
 Right.
 
 [01:16:36] Seth Shostak:  
-Before the last break, we were talking about the fact that this telescope, this big antenna, which is really it is, is what it is. It's just a backyard satellite dish on steroids, if you will. Does have a transmitter, which is used as I mentioned for mapping things like asteroids.
+Before the last break, we were talking about the fact that this telescope, this big antenna, which is really it is, is what it is. It's just a backyard satellite dish on steroids, if you will. Does have a transmitter, which is used as I mentioned for mapping things like Venus and
 
 [01:16:53] Art Bell:  
 Sure, sure.
 
 [01:16:53] Seth Shostak:  
-I've got on my lap here a picture of some asteroids that have been mapped with this thing. We might want to talk about that because it's an asteroid that's going to pass by the Earth.
+Asteroids. I've got on my lap here a picture of some asteroids that have been mapped with this thing. We might want to talk about that because it's an asteroid that's going to pass by the Earth.
 
 [01:17:00] Art Bell:  
 Well, actually, we will talk about that. But I mean, I'm talking about let's muster up billions of watts if we can,
 
-[01:17:08] Unknown Speaker 1:  
-Right?
+[01:17:08] Seth Shostak:  
+Right.
 
 [01:17:08] Art Bell:  
-And just blast out near hydrogen and see what happens. What is the argument? Actually, we're coming to the top of the hour. So when I come back, I want to ask you what the argument is against doing that. Okay.
+And just blast out near hydrogen and see what happens. What is the arg- Actually, we're coming to the top of the hour. So when I come back, I want to ask you what the argument is against doing that. Okay?
 
 [01:17:20] Seth Shostak:  
-All right. All right.
+All right.
 
 [01:17:21] Art Bell:  
-Stay right there. Seth Shostak is my guest, and again, I'll have him go over his background for you. But he heads SETI, that program that you saw in the movie Contact, and he's down in Arecibo right now, sitting inside the control room. You can actually see his picture live, if not too many of you go see it at once on my website. Just scroll down into the guest area. You'll see Seth Shostak's name and you'll see the webcam link listed. So use it sparingly, but do by all means go take a look. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
+All right. Stay right there. Seth Shostak is my guest, and again, I'll have him go over his background for you. But he heads SETI, that program that you saw in the movie Contact, and he's down in Arecibo right now, sitting inside the control room. You can actually see his picture live, if not too many of you go see it at once on my website. Just scroll down into the guest area. You'll see Seth Shostak's name and you'll see the webcam link listed. So use it sparingly, but do by all means go take a look. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [01:19:59] Art Bell:  
 And we've got the real McCoy with us this morning. Seth Shostak is at Arecibo. You can see him there on a webcam if you want to. Up on my webpage right now, you can actually see him live in Arecibo. We're going to talk a little bit in a moment why we're not marshaling billions of watts on this giant, giant dish, this dish on steroids, and calling others.
@@ -1405,8 +1405,8 @@ Yeah. Actually, you know, let me tell you something interesting. I am a ham oper
 [01:39:07] Art Bell:  
 The galaxy. I'm sure it's greener over there, but you know what they say about that.
 
-[01:39:21] Unknown Speaker 2 (recording):  
-To spend my time. I'm just a good love and rambling man. Hey, buddy, can you spare
+[01:39:15] Unknown Speaker 1 (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222. Or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:39:49] Art Bell:  
 It is indeed, and Seth Shostak, who is talking to you from Arecibo in the control room, the very same Arecibo you saw in the movie Contact, and his partner has. Oh no, there she is. She's back in the photograph again because we've got a live webcam, actually a pair of them, SetiCam A A and SetiCam B, looking right at them as we conduct the interview tonight, which will resume in a moment. All right, once again the same discussion for a second. That is, everybody listening, nobody transmitting, and I play around on the six-meter band too, and that has rare openings, but they happen. And everybody's sitting there listening, waiting for a signal, and save the occasional beacon that you can find that's on 24 hours, letting you know when the band really does open if you're lucky enough to hear it. You know, everybody's listening, and a lot of times when you'll transmit, you'll suddenly get an answer, but only because you transmitted.
@@ -2958,6 +2958,3 @@ Okay, bye-bye.
 
 [03:20:49] Art Bell:  
 Good night. That's all the time we've got, folks. That's it. That was great, Professor Seth Shostak. And my advice to you would be, if you can, contribute the SETI Institute at 2035, 2035 Landings Drive in Mountain View, California 94043. Good night.
-
-[03:21:13] Unknown Speaker 3:  
-SETI.

@@ -1422,7 +1422,19 @@ Or President Clinton. Maybe we just learned about your politics. I didn't hear n
 I thought I better shut up.
 
 [01:34:17] Art Bell:  
-In other words, we're not great people. We're good people, most of us, but not great. And a lot of these people who call themselves channelers. Oh yes, or sometimes hypnotherapists inevitably will tell people that seems to please stuff that pleases them. You know, you were Peter the Great in a previous lifetime, and there's too much of that going on. It is suspicious, frankly. It makes me suspicious.
+In other words, we're not great people. We're good people, most of us,
+
+[01:34:22] Elaine Stevens:  
+Mm-hmm.
+
+[01:34:22] Art Bell:  
+But not great. And a lot of these people who call themselves channelers.
+
+[01:34:26] Elaine Stevens:  
+Oh yes, I love them.
+
+[01:34:27] Art Bell:  
+Or sometimes hypnotherapists inevitably will tell people that seems to please stuff that pleases them. You know, you were Peter the Great in a previous lifetime, and there's too much of that going on. It is suspicious, frankly. It makes me suspicious.
 
 [01:34:46] Elaine Stevens:  
 Makes me irritated. I'm glad you're only suspicious.
@@ -1433,11 +1445,23 @@ I see.
 [01:34:50] Elaine Stevens:  
 Well, once again, my feeling is one of our little problems as humans is that we have wonderful egos.
 
-[01:35:00] Unknown Speaker 6:  
+[01:35:00] Art Bell:  
 Yes.
 
 [01:35:01] Elaine Stevens:  
-And some of us love to have those egos fed, spoon-fed, minute by minute. And if we can find someone who closes their eyes and changes their voice a bit and starts warbling about some great and wonderful thing that we once were,
+And some of us love to have those egos fed,
+
+[01:35:04] Art Bell:  
+Mm.
+
+[01:35:05] Elaine Stevens:  
+Spoon-fed, minute by minute.
+
+[01:35:07] Art Bell:  
+Mm-hmm.
+
+[01:35:07] Elaine Stevens:  
+And if we can find someone who closes their eyes and changes their voice a bit and starts warbling about some great and wonderful thing that we once were,
 
 [01:35:17] Art Bell:  
 Yes.
@@ -1550,16 +1574,16 @@ But what would be the point?
 You know. Well, well, all right. We'll have to pick up on that when we come back, which we will do in just a moment.
 
 [01:42:39] Unknown Speaker 3:  
-Talk is cheap, so get your money's worth. We're Talk One and Two.
+Talk is cheap, so get your money's worth. We're Talk 102.
 
-[01:42:47] Unknown Speaker 7:  
-The G. Gordon Liddy Show, only on Talk One Hundred and Two.
+[01:42:47] Unknown Speaker 6:  
+The G. Gordon Liddy Show, only on Talk 102.
 
-[01:42:50] Unknown Speaker 8:  
-The Ohio Radio Commission has a device, as you can probably hear, which any time any of us has a sexual thought, such as right now, I'm looking out the window and I've just seen a, and it works that way. It's just automatic, and the the the more intense are why the more this goes. So throughout the
+[01:42:50] Unknown Speaker 7:  
+The Ohio Radio Commission has a device, as you can probably hear, which any time any of us has a sexual thought, such as right now, I'm looking out the window and I've just seen a, and it works that way. It's just automatic, and the the the more intense are why the more this goes. So throughout the-
 
 [01:43:14] Unknown Speaker 8:  
-Call,
+Call.
 
 [01:43:16] Ross Mitchell (recording):  
 We continue now with your calls to Dreamland with Art Bell from the Kingdom of Nye.
@@ -1594,13 +1618,16 @@ With intelligent life, I presume he means from other planetary systems.
 I certainly presume that. Yes.
 
 [01:47:26] Elaine Stevens:  
-Yes.
-
-[01:47:26] Unknown Speaker 9:  
-Yes.
+Yes. Yes.
 
 [01:47:26] Art Bell:  
-We have. Is there anything at all that you can tell us about them?
+We have?
+
+[01:47:27] Elaine Stevens:  
+Mm-hmm.
+
+[01:47:28] Art Bell:  
+Is there anything at all that you can tell us about them?
 
 [01:47:31] Elaine Stevens:  
 I think that they are the same beings that we have contact with in this time. I think that we become more receptive. I know that when I've guided people to past lives, to places such as Atlantis or Atlantis, that one regression comes to mind very clearly, and that was of a man who was a sculptor, and in that lifetime, he is a sculptor now. He teaches art at a major university, and in that previous lifetime in Atlantis, he did a sculpture that was conducted in via water throughout the city. 

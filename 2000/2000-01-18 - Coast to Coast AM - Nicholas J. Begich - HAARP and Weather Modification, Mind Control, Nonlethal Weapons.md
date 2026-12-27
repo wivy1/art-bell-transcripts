@@ -210,7 +210,7 @@ All right, take care. My art was amazing. Oh, this one's good. You're going to l
 [00:26:58] Caller 4 (Paul):  
 Hello.
 
-[00:26:59] Unknown Speaker 1:  
+[00:26:59] Art Bell:  
 Hello.
 
 [00:26:59] Caller 4 (Paul):  
@@ -957,22 +957,16 @@ Technology. Okay, doctor. I think most of us know that you can detonate a nuclea
 Absolutely. In fact, it is cited within the documents on HAARP, and it's also cited on smaller scale weaponry down to the size weapons that are used for disabling an automobile for policing use, for instance. In fact, we have a Justice Department of Justice article on that very device and the patent that goes along with it. You know, all of this is from a small scale to a large scale. The principles apply. It's a matter of how big is your target, what is your delivery system, how much power do you have? Can you pulse that energy in a compact way where you don't require some huge source of energy? You just need to be able to release it in a very, very short span of time, and that's essentially what's been developed. There was even in at Phillips Lab, which was responsible to development of the HAARP technology. They demonstrate a pulse weapon that's just basically a huge bank of capacitors that store energy, then suddenly discharge it in one big burst.
 
 [01:54:46] Art Bell:  
-Right. Yes. Oh, I can certainly imagine that. I can certainly imagine that. Well, I'm not exactly sure where this leaves us. It seems to me it leaves us reasonably defenseless. In other words, right now, as you said, how about at the government level? In other words, if an energy device like that was unleashed on us, would we have a way? I mean, we can't even stop ballistic missiles. Can we stop something coming at the speed of light? I I don't
+Right. Yes. Oh, I can certainly imagine that. I can certainly imagine that. Well, I'm not exactly sure where this leaves us. It seems to me it leaves us reasonably defenseless. In other words, right now, as you said, how about at the government level? In other words, if an energy device like that was unleashed on us, would we have a way? I mean, we can't even stop ballistic missiles. Can we stop something coming at the speed of light? I, I don't see how.
 
 [01:55:20] Nicholas J. Begich:  
-See how. It's you know this is the whole nature of all of this. I mean, it forces you know at least in terms of you know what are the real threats and what are the real concerns. And when you look, I mean, the coming storm. I mean that that that is emerging as we speak in some part of the planet. The fact of the matter is these things are upon us. The technology is here. The discussion has to take place. What comes of it depends upon a lot of independent factors, but I can guarantee you, if no one does anything, we will see that brave new world appear in our lifetimes, and it's not going to be a pleasant place to be.
+It's you know this is the whole nature of all of this. I mean, it forces you know at least in terms of you know what are the real threats and what are the real concerns. And when you look, I mean, the coming storm. I mean that that that is emerging as we speak in some part of the planet. The fact of the matter is these things are upon us. The technology is here. The discussion has to take place. What comes of it depends upon a lot of independent factors, but I can guarantee you, if no one does anything, we will see that brave new world appear in our lifetimes, and it's not going to be a pleasant place to be.
 
 [01:56:01] Art Bell:  
 All right, hold on right there, doctor. We'll open up the phone lines when we get back. I'm Art Bell. Doctor Nick Begich is here. Earth Rising: The Revolution Toward a Thousand Years of Peace.
 
-[01:56:12] Unknown Speaker 2:  
-But we never,
-
 [01:56:16] Art Bell:  
-We never use psychological warfare.
-
-[01:56:18] Unknown Speaker 2:  
-Certainly not against our own people, right?
+But we never, we never use psychological warfare.
 
 [01:56:21] Art Bell:  
 Certainly not against our own people, right?
