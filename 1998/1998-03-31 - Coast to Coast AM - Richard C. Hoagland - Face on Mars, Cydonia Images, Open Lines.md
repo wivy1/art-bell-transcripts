@@ -1883,7 +1883,7 @@ But we know. I mean, you can argue that UFOs are a separate category, which is n
 Oh, I wouldn't argue that.
 
 [02:53:28] Richard C. Hoagland:  
-Well, you could argue that. There are people, you know, who would argue that. Obviously, my conspiracy is as good as yours. All right, all right. Obviously, President Kennedy existed and he was murdered. So I mean, it's a much simpler case. The fact is, we had a major full court press with you know the members of the Warren Court, representatives from Congress, who became President Gerald Ford, you know, former Secretaries of State, et al. And still, we have a president elected in the '90s whose first act, practically, was to ask, "What the hell really happened?
+Well, you could argue that. There are people, you know, who would argue that. Obviously, my conspiracy is as good as yours. All right, all right. Obviously, President Kennedy existed and he was murdered. So I mean, it's a much simpler case. The fact is, we had a major full court press with you know the members of the Warren Court, representatives from Congress, who became President Gerald Ford, you know, former Secretaries of State, et al. And still, we have a president elected in the '90s whose first act, practically, was to ask, "What the hell really happened?"
 
 [02:54:00] Art Bell:  
 Yep. But you know, I have said, and I am correct, Richard. If somebody had the absolute truth about Kennedy's assassination and stood up in front of some sort of national podium tomorrow and told that true story, we wouldn't move one inch. It would be one more conspiracy theory piled on the ten million that already exist regarding Kennedy,

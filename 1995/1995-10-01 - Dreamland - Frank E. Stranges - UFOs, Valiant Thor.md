@@ -44,7 +44,7 @@ Let me begin at the beginning. In 1945, my research into UFOs started when I was
 Ahh Hah!
 
 [00:02:04] Frank E. Stranges:  
-Well, he whipped out his pen, being a mathematician as well as a Bible student, and he started figuring and calculating. And said, "Sir, the velocity, the rate of speed, the impossible right angle turns. No sir! These were not geese!" And he was told, "Sir, you shut your mouth and don't ever open your head about this again.
+Well, he whipped out his pen, being a mathematician as well as a Bible student, and he started figuring and calculating. And said, "Sir, the velocity, the rate of speed, the impossible right angle turns. No sir! These were not geese!" And he was told, "Sir, you shut your mouth and don't ever open your head about this again."
 
 [00:02:33] Art Bell:  
 Really!
@@ -2357,7 +2357,7 @@ You can't tell that to people who are vacationing in Hawaii.
 No.
 
 [02:22:26] Frank E. Stranges:  
-And other places of the world. You see, Werner Von Braun was asked a question many years ago by one of our committee members, "Sir," he said, before he passed away, "what is your opinion of life on earth as opposed to life on other planets?" Well, he stroked his chin and he said, "Man would have to be an egotistical fool to think he's the only living creature in the entire universe." And he went on to say that, "It's my humble opinion that the planet earth is the insane asylum of the universe.
+And other places of the world. You see, Werner Von Braun was asked a question many years ago by one of our committee members, "Sir," he said, before he passed away, "what is your opinion of life on earth as opposed to life on other planets?" Well, he stroked his chin and he said, "Man would have to be an egotistical fool to think he's the only living creature in the entire universe." And he went on to say that, "It's my humble opinion that the planet earth is the insane asylum of the universe."
 
 [02:23:18] Art Bell:  
 Hmm.

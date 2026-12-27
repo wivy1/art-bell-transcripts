@@ -2982,7 +2982,7 @@ And they're telling people to be very careful. My
 Another cluster? Huh?
 
 [02:59:50] Caller 38 (Marie):  
-Yeah. My daughter had just four days ago. Her roommate has a little boy, and she was going to expose him to the measles, chickenpox, and I told her, "No, don't.
+Yeah. My daughter had just four days ago. Her roommate has a little boy, and she was going to expose him to the measles, chickenpox, and I told her, "No, don't."
 
 [03:00:00] Art Bell:  
 No, I wouldn't choose this. Boy, Oh, boy, that's really something.

@@ -1143,7 +1143,7 @@ Oh, I see. I didn't know how much of it was physical and how much it was emotion
 No, I've done a lot of reading about this.
 
 [01:49:06] R. Leo Sprinkle:  
-Well, the comment is well taken. That many people argue that going from one life to another, if we remembered everything about the past, then we might be flooded with more than we could deal with. And I remember talking with my wife one time when we were jogging early in the morning and the sun was coming over the hill. And I said, "This is great. Let's get together in the next lifetime." And she said, "Please, one life at a time.
+Well, the comment is well taken. That many people argue that going from one life to another, if we remembered everything about the past, then we might be flooded with more than we could deal with. And I remember talking with my wife one time when we were jogging early in the morning and the sun was coming over the hill. And I said, "This is great. Let's get together in the next lifetime." And she said, "Please, one life at a time."
 
 [01:49:33] Caller 5:  
 Well, see, I agree because if if we knew, some years ago there was some. I didn't see the movie, and and I, it was some goofy movie about some billionaire who, for one month, was challenged to be a street person, but he knew that after one month he would go back to his normal life, and so.

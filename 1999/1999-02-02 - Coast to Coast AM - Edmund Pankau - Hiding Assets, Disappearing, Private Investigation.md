@@ -2381,7 +2381,7 @@ Oh, it's for sale. There are mega information companies that make a living buyin
 So you would simply inquire about buying their mailing list?
 
 [02:03:59] Edmund Pankau:  
-Exactly. Or going to the company that has it and says, "I want you to tell me if this name shows up on it, and you know what would be the fee to tell me if it's there?
+Exactly. Or going to the company that has it and says, "I want you to tell me if this name shows up on it, and you know what would be the fee to tell me if it's there?"
 
 [02:04:11] Art Bell:  
 Or in worst case where they wouldn't do that, would you simply approach an employee and try and slip them a few hundred bucks under the table and say, please?

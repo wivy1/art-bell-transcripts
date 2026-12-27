@@ -104,7 +104,7 @@ All right. Before we go to the phones, this is very important. I got a, in fact,
 Yes, I'm super excited.
 
 [00:13:45] Art Bell:  
-I know you are. And but they wanted to do something, so they called the Egyptian Embassy, and the person there at first kind of poo-pooed the whole thing and said, "No, this isn't happening." And so the person then forwarded a lot of your information to this official in the embassy, and about two hours went by, and the call came, and the embassy guy was totally freaked out, to use the street term. I mean, he was very upset. He said, "My family goes way back and I'm sorry to say, but it looks as though your information is accurate.
+I know you are. And but they wanted to do something, so they called the Egyptian Embassy, and the person there at first kind of poo-pooed the whole thing and said, "No, this isn't happening." And so the person then forwarded a lot of your information to this official in the embassy, and about two hours went by, and the call came, and the embassy guy was totally freaked out, to use the street term. I mean, he was very upset. He said, "My family goes way back and I'm sorry to say, but it looks as though your information is accurate."
 
 [00:14:22] Graham Hancock:  
 Interesting.

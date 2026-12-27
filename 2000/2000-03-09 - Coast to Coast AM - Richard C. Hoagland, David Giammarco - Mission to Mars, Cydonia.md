@@ -370,7 +370,7 @@ Could it be, with that said, that they were so concerned with the reaction to th
 You know what? What I think the critics were having a problem with in the film wasn't so much the ideas in the film. It was, I think, some of the character development was a little clunky, was a little shallow. There was you know clunky dialogue. It was that sort of thing.
 
 [00:21:42] Art Bell:  
-And it moves somebody to say, "I'm glad you're dead.
+And it moves somebody to say, "I'm glad you're dead."
 
 [00:21:47] David Giammarco:  
 Yeah, I mean there were certain things like that. I mean, I found the story intriguing. I was intrigued by it, and by the end, the end of the film, people were I don't want to say on the edge of their seat. That's quite a cliche, but they were wrapped up in the ending.

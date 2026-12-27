@@ -787,7 +787,7 @@ Oh yeah, it's the company argument. What I'm
 Suggesting, and I'm not, I'm not saying you're wrong. I'm just saying you're giving us the straight line company argument here.
 
 [00:51:39] John A. Nolan:  
-Well, I'm suggesting that perhaps people, if they stood back from it and said, "How much of that am I willing to surrender?
+Well, I'm suggesting that perhaps people, if they stood back from it and said, "How much of that am I willing to surrender?"
 
 [00:51:46] Art Bell:  
 I'm also not saying you're right, by the way. Oh,

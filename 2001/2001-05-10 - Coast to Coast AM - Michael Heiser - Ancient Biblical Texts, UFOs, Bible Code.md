@@ -923,7 +923,7 @@ Yes,
 And what certain people say that this is what they're looking at. It's the only text I know that describes what a fallen watcher looks like, serpentine. Again, this is the kind of thing that The Facade goes into, well, lots and lots of stuff.
 
 [01:36:27] Art Bell:  
-Again, though, Mike, in every case, and I've talked to so many people who have dealt with evil entities. Put that in quotes, evil entities, and inevitably, every time when they've said, "Be gone in the name of our God, in the name of Jesus Christ, poof-they're gone.
+Again, though, Mike, in every case, and I've talked to so many people who have dealt with evil entities. Put that in quotes, evil entities, and inevitably, every time when they've said, "Be gone in the name of our God, in the name of Jesus Christ," poof-they're gone.
 
 [01:36:47] Michael Heiser:  
 You know who you should have on the show.

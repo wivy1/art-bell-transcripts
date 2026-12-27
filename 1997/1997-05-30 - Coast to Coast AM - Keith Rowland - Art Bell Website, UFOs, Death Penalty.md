@@ -3281,7 +3281,7 @@ Furthermore, in his philosophical musings, he reminded me something about someth
 Sure.
 
 [03:07:48] Caller 69 (Magic Christian):  
-He had a news conference one time when he invited in the press and into a little theater, and he was up on the stage in this throne-like thing, and he was surrounded by these big, tough-looking guys with Uzis and Mac-10s and whatnot. And one of the reporters said, "How come you have all this security here, Bhagwan? Are you afraid of dying?" And he just smiled, you know, that wise smile. He looked at the guy and he said, "No, I am not afraid of dying because when I die, to you I am gone, but to me you are gone.
+He had a news conference one time when he invited in the press and into a little theater, and he was up on the stage in this throne-like thing, and he was surrounded by these big, tough-looking guys with Uzis and Mac-10s and whatnot. And one of the reporters said, "How come you have all this security here, Bhagwan? Are you afraid of dying?" And he just smiled, you know, that wise smile. He looked at the guy and he said, "No, I am not afraid of dying because when I die, to you I am gone, but to me you are gone."
 
 [03:08:20] Art Bell:  
 I like that. All right, thank you.

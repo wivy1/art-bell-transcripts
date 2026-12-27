@@ -2530,7 +2530,7 @@ Well, you can send a check.
 Well, I would like to know the number where I could send the check.
 
 [02:45:36] Art Bell:  
-Well, they'll give you that. Oh. If you call that eight hundred number and say, "Give me the address where I can send the check?
+Well, they'll give you that. Oh. If you call that eight hundred number and say, "Give me the address where I can send the check?"
 
 [02:45:41] Caller 38:  
 Okay.

@@ -628,7 +628,7 @@ Well, the only thing I can tell you about that is I have some really good contac
 So, if you were to advise the average citizen, boom, boom, boom, boom, craft lands, door opens, whatever it is comes out, would you a go up and shake hands and say, as as a member of the human race, welcome to Earth, or would you run like hell?
 
 [01:02:38] John Lear:  
-Well, my original advice was run like hell, but like Whitley Strieber said when he saw what I wrote, he said, "Where?
+Well, my original advice was run like hell, but like Whitley Strieber said when he saw what I wrote, he said, "Where?"
 
 [01:02:47] Art Bell:  
 Run away! Run where? Exactly right, John. Let's take a couple of calls. Intersperse all this with some telephone calls. Here we go. Good morning on our east of the Rockies line. You're on the air. Where are you calling from, please?

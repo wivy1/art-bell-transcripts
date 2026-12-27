@@ -1244,7 +1244,7 @@ Well, I look. My attitude is once a person is known to have lied to you, that yo
 Well, he did say he was tired of the game. He did say that.
 
 [01:20:10] Art Bell:  
-Yeah, that's what I mean. That's that somebody who sounds like he's ready to say, "I've enough of this, and so here's the truth.
+Yeah, that's what I mean. That's that somebody who sounds like he's ready to say, "I've enough of this, and so here's the truth."
 
 [01:20:17] Richard C. Hoagland:  
 And it would be very nice to hear from him in a truthful manner.
