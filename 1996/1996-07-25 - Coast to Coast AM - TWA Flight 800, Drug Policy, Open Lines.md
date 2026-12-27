@@ -1573,7 +1573,7 @@ And she said she was out, out in the yard yesterday, and she said there's aircra
 Yeah, we do.
 
 [01:30:41] Art Bell:  
-Yeah, it's pretty busy about there. All right, all right, my friend. Thank you, and I, I, I do agree. Dear Art, I took the portrait of you off your website about two weeks ago. I noticed you were in front of your microphone, and you were wearing a suit. Do you always wear a suit to work? Why would you? The guest listeners don't see you. I'd understand you're wearing a t-shirt and jeans, but a suit? Come on, that's a bit obsessive about appearance. Love the show. That's Nick in Kenosha, listening to the Lip, WLIP. Ah, Nick, do I wear a pseudo all the time? Not only no, but hell no. I hate wearing suits, but I do it for some occasions, Nick. And the photograph that you're referring to was taken, you know, as a publicity photograph. It was taken by a newspaper when I did an interview. You know, so I thought I would try to look neat in appearance, and I put on a suit for special occasions. I put on a suit, but I don't like it. And am I wearing a suit as I sit here and speak with you now? No, you've got to be kidding! No way. That's punishment. East of the Rockies, you're on the air.
+Yeah, it's pretty busy about there. All right, all right, my friend. Thank you, and I, I, I do agree. Dear Art, I took the portrait of you off your website about two weeks ago. I noticed you were in front of your microphone, and you were wearing a suit. Do you always wear a suit to work? Why would you? The guests and listeners don't see you. I'd understand you're wearing a t-shirt and jeans, but a suit? Come on, that's a bit obsessive about appearance. Love the show. That's Nick in Kenosha, listening to the Lip, WLIP. Ah, Nick, do I wear a suit all the time? Not only no, but hell no. I hate wearing suits, but I do it for some occasions, Nick. And the photograph that you're referring to was taken, you know, as a publicity photograph. It was taken by a newspaper when I did an interview. You know, so I thought I would try to look neat in appearance, and I put on a suit for special occasions. I put on a suit, but I don't like it. And am I wearing a suit as I sit here and speak with you now? No, you've got to be kidding! No way. That's punishment. East of the Rockies, you're on the air.
 
 [01:32:07] Caller 20:  
 Yes.
@@ -2525,7 +2525,13 @@ It it well, it could be all of the above are possible, and we'll just keep press
 One of the two.
 
 [02:08:39] Caller 31 (Don):  
-That's well. The other thing was is that Major Dames is that correct? Dames D A M E S. Yeah, he was saying that it was parts of a time machine.
+That's- well, the other thing was is that Major Dame, is that correct?
+
+[02:08:44] Art Bell:  
+Dames, D-A-M-E-S. Dames.
+
+[02:08:46] Caller 31 (Don):  
+Yeah, he was saying that it was parts of a time machine.
 
 [02:08:48] Art Bell:  
 Yes.
@@ -2536,6 +2542,10 @@ And even if it is the use the Biefeld-Brown or the torsion for propulsion, it co
 [02:09:04] Art Bell:  
 It certainly is possible, sir.
 
+[02:09:06] Caller 31 (Don):  
+Yeah.
+
+[02:09:07] Art Bell:  
 I don't know. I just know we will continue. Thank you with the testing until we either reach a conclusion, run out of money, or have no more testing that can be done that will make a determination about it one way or the other. In other words, we press ahead till we find out something.
 
 [02:09:26] Art Bell:  
