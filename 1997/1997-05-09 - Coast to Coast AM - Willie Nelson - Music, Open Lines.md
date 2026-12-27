@@ -1551,7 +1551,7 @@ You know the stuff that's been getting into the groundwater, poisoning the water
 Yeah, this caller Willie's talking about some stuff in California. It's getting into the groundwater. They're getting wells closed down. Yeah. I, you know, Willie, I was pretty much political conservative in a lot of ways. I economically still very conservative, but boy, I'm telling you, Willie, I'm becoming really conscious of our ecology. Have you you travel around a lot? It seems to me like our weather's getting worse.
 
 [01:16:25] Willie Nelson:  
-Oh yeah, and I'm sure you've read books that predicted it. you know supposedly that time when the Earth is going through some changes. So it's important that everybody know that this is the natural progression.
+Oh yeah, and I'm sure you've read books that predicted it. It's, you know, supposedly that time when the Earth is going through some changes. So it's important that everybody know that this is the natural progression.
 
 [01:16:43] Art Bell:  
 Well,
@@ -1563,28 +1563,46 @@ Don't you think so?
 I don't know. I mean,
 
 [01:16:47] Willie Nelson:  
-Have you ever read a book? Have you ever read a book called Mother Mary's Message? Mother Mary's message. Mary,
+Have you ever read a book? Have you ever read a book called Mother Mary's Message? Mother Mary's Message. Mary's... world.
 
 [01:16:53] Art Bell:  
-Mary's message to the world. I've interviewed the author.
+Mary's Message to the World. I've interviewed the author.
 
 [01:16:56] Willie Nelson:  
 It's a very interesting book because it talks about the weather changes and why and when and it's very interesting.
 
 [01:17:06] Art Bell:  
-Well, here's what I think. I we agree the change is going on, but I don't know if it's natural. I think you know whether it's like a creator, God, or nature, and they may be like one and the same. That this earth is beginning to react to what we're doing. So I'm.
+Well, here's what I think. We agree the change is going on, but I don't know if it's natural. I think you know whether it's like a creator, God, or nature, and they may be like one and the same. That this earth is beginning to react to what we're doing. So I'm not-
 
 [01:17:27] Willie Nelson:  
-Well, I agree. I would agree with that a hundred percent. But I think what we were doing is a natural reaction. So the world, the earth itself, is taking a natural reaction to us. I think every few million years, the world has to, you know, to get rid of the folks and start all over again because we don't know how to handle it. Yeah. We haven't figured out how to treat the earth as a living entity, and we keep treating it like it was a you know piece of dead meat that you can do whatever you want to do to. And the earth is a big living thing, and all it has to do is belch a couple of times, and yeah, there's 8 million people gone.
+Well, I agree. I would agree with that a hundred percent. But I think what we were doing is a natural reaction. So the world, the earth itself, is taking a natural reaction to us. I think every few million years, the world has to, you know, to get rid of the folks and start all over again because-
+
+[01:17:44] Art Bell:  
+Yeah.
+
+[01:17:45] Willie Nelson:  
+We don't know how to handle it.
+
+[01:17:47] Art Bell:  
+Yeah.
+
+[01:17:47] Willie Nelson:  
+We haven't figured out how to treat the earth as a living entity, and we keep treating it like it was a you know piece of dead meat that you can do whatever you want to do to. And the earth is a big living thing, and all it has to do is belch a couple of times, and-
+
+[01:18:03] Art Bell:  
+And we're-
+
+[01:18:04] Willie Nelson:  
+Yeah, there's 8 million people gone, you know.
 
 [01:18:06] Art Bell:  
-Yeah, and we're gone. That's right. No, that's exactly right. And I'm afraid some of it might come from organized religion, you know, because some people interpret the Bible to mean that we can do whatever we want, that we have dominion over everything, and if we feel like concreting over everything around, no problem. Go ahead and and concrete and do whatever you want to do, and that's our right somehow or another. And I think that's just a sort of a misinterpretation. So I think you're right. I think we've probably been around a few times before and booted away. Look, we're coming to the top of the hour, Willie. I got a five-hour show, but it's four o'clock in the morning back there.
+Yeah, and we're gone. That's right. No, that's exactly right. And I'm afraid some of it might come from organized religion, you know, because some people interpret the Bible to mean that we can do whatever we want, that we have dominion over everything, and if we feel like concreting over everything around, no problem. Go ahead and concrete and do whatever you want to do, and that's our right somehow or another. And I think that's just a sort of a misinterpretation. So I think you're right. I think we've probably been around a few times before and booted away. Look, we're coming to the top of the hour, Willie. I got a five-hour show, but it's four o'clock in the morning back there.
 
 [01:18:46] Willie Nelson:  
-So
+Uh...
 
 [01:18:47] Art Bell:  
-I
+So, I... you-
 
 [01:18:48] Willie Nelson:  
 Well, are you getting sleepy?
@@ -2748,111 +2766,129 @@ Yeah, you know, this caller is saying something really important, and they don't
 Well, I think, yeah, I think people can they feel what you feel if you feel it deeply enough.
 
 [02:03:13] Art Bell:  
-That that's exactly it. That's exactly it. Hold on, Willie. We're at the bottom of the hour. We'll be right back.
+That's exactly it. That's exactly it. Hold on, Willie. We're at the bottom of the hour. We'll be right back.
 
-[02:03:52] Unknown Speaker 1:  
-I was selling timeshare there at the time. And I saw these buses, and I said, "Surely that's not." And I drove up, and sure enough, it was you. But they said that you were in Wilmington, some place, getting ready for a concert, and I really had a hard time believing that. I thought you were on the golf course somewhere, but they wouldn't tell us where.
+[02:03:52] Caller 29:  
+I was selling timeshare there at the time. And I saw these buses, and I said, "Surely that's not." And I drove up, and sure enough, it was you. But they said that you were in Wilmington, some place, getting ready for a concert, and I really had a hard time believing that. I thought you were out on the golf course somewhere, but they wouldn't tell us where.
 
 [02:04:08] Art Bell:  
 Do they protect you that way, Willie? Just so you can at least once in a while go off and play around quietly.
 
 [02:04:19] Willie Nelson:  
-Well, you know, it's as soon as the guys hit hit the stage area, well, everybody's kind of saying, "Well, where's Willie?" and none of them know nothing.
+Well, you know, it's as soon as the guys hit the stage area, well, everybody's kind of saying, "Well, where's Willie?" and none of them know nothing, you know, so...
 
 [02:04:29] Art Bell:  
-So, yeah, that's nice. People in my little town are good about that too. A lot of them know where I am, but they don't say. And you know, they just don't say. West of the Rockies, you're on the air with Willie Nelson. Hi.
+Yeah, that's nice. People in my little town are good about that too. A lot of them know where I am, but they don't say, and-
 
-[02:04:41] Caller 29:  
+[02:04:37] Willie Nelson:  
+Yeah.
+
+[02:04:37] Art Bell:  
+You know, they just don't say. West of the Rockies, you're on the air with Willie Nelson. Hi.
+
+[02:04:41] Caller 30:  
 Good morning, everybody.
 
 [02:04:42] Art Bell:  
 Good morning.
 
-[02:04:43] Caller 29:  
+[02:04:43] Caller 30:  
 Yeah, Art, I was surprised a couple breaks ago you played "What a Wonderful World," and not too long ago I sent you Willie's rendition of it.
 
 [02:04:50] Art Bell:  
 I love that song.
 
-[02:04:52] Caller 29:  
+[02:04:52] Caller 30:  
 Yeah, wish you would have played that tonight. My question to Willie was if he's reviving that song at all since it's becoming popular once again because his rendition is quite original as well.
 
 [02:05:04] Art Bell:  
 Yeah, I love that song, Willie.
 
 [02:05:05] Willie Nelson:  
-Well, thanks. I do too, and of course I learned it from some some Satchmo's records, and he does such a great job on it. I had a lot of nerve even trying it, but I liked the song so much I did it anyway.
+Well, thanks. I do too, and of course I learned it from some Satchmo's record, and he does such a great job on it. I had a lot of nerve even trying it, but I liked the song so much I did it anyway.
 
 [02:05:18] Art Bell:  
-There's just so much basic truth in that song. Yeah, it's a funny thing. I sat here sometimes during breaks. You know, I've got these four five minute breaks top bottom of the hour. I play music for myself. Yeah, because it sets my mood.
+There's just so much basic truth in that song.
+
+[02:05:21] Willie Nelson:  
+Yeah.
+
+[02:05:21] Art Bell:  
+It's a funny thing. I sat here sometimes during breaks. You know, I've got these four five minute breaks top bottom of the hour. I play music for myself.
+
+[02:05:31] Willie Nelson:  
+Yeah.
+
+[02:05:32] Art Bell:  
+Because it sets my mood.
 
 [02:05:35] Willie Nelson:  
-Yeah,
+Yeah. Absolutely.
 
 [02:05:36] Art Bell:  
 It sets my mood. You know, somebody's asking here, and I'll ask: Have you ever had any experience with? We sometimes talk about ghosts or spirits here, and I'm not altogether sure what happens to a person's spirit. You know, after their body's gone, have you ever had any experience that you could not explain with regard to something like that?
 
 [02:05:58] Willie Nelson:  
-No. not really. I believe other people do have them, but I've never had one.
+No. Not really. I believe other people do have them, but I've never had one.
 
 [02:06:08] Art Bell:  
 That's me too. Except that I can feel the presence of those who have left. I think. I mean, it's not like some misty white thing appearing or something. Just they're with me.
 
 [02:06:18] Willie Nelson:  
-Yeah, and but it doesn't appear to me as a ghost-like thing.
+Yeah, and but it doesn't appear to me as a ghost-like-
+
+[02:06:22] Art Bell:  
+Yeah.
 
 [02:06:23] Willie Nelson:  
-It's a more of a natural thing.
+Thing. It's a more of a natural thing.
 
 [02:06:26] Art Bell:  
 Yeah, it is natural. That's right. East of the Rockies, you're on the air with Willie Nelson in a marathon now. Hi.
 
-[02:06:32] Caller 30 (Mike):  
-Yeah, Willie, I'm calling from Somerset, Kentucky. Hey, this is Mike. Are you coming to Renfro Valley anytime soon?
+[02:06:32] Caller 31 (Mike):  
+Yeah, Willie, I'm calling from Somerset, Kentucky.
+
+[02:06:35] Willie Nelson:  
+Hey.
+
+[02:06:36] Caller 31 (Mike):  
+This is Mike. Are you coming to Renfro Valley anytime soon?
 
 [02:06:40] Willie Nelson:  
 Well, I'd like to. Is that still going strong?
 
-[02:06:42] Willie Nelson:  
-Yeah, it's yeah, it's done pretty good.
-
-[02:06:45] Caller 30 (Mike):  
-Had a question to ask you. Do you ever do anything with David Allan Coe anymore?
+[02:06:42] Caller 31 (Mike):  
+Yeah, it's done pretty good. I had a question to ask you. Do you ever do anything with David Allan Coe anymore?
 
 [02:06:50] Willie Nelson:  
 I haven't seen him in a while. I think last time I saw him was the Fourth of July picnic.
 
-[02:06:56] Caller 30 (Mike):  
+[02:06:56] Caller 31 (Mike):  
 Oh, really?
 
 [02:06:56] Willie Nelson:  
 Last year. I don't know what he's into these days.
 
-[02:07:00] Caller 30 (Mike):  
+[02:07:00] Caller 31 (Mike):  
 Really, I have a lot of his old, your old albums, his old albums, and I think the songs you've done with him are great.
 
 [02:07:07] Willie Nelson:  
-Thanks. Yeah,
+Thanks. Yeah, he's got a lot of talent.
 
-[02:07:08] Caller 30 (Mike):  
-He's
-
-[02:07:08] Willie Nelson:  
-He's got a lot of talent.
-
-[02:07:10] Caller 30 (Mike):  
+[02:07:10] Caller 31 (Mike):  
 Yeah. Is he still recording?
 
 [02:07:13] Willie Nelson:  
 I guess so. I think he is. I'm not really sure. I hadn't talked to him in about a year.
 
-[02:07:16] Caller 30 (Mike):  
+[02:07:16] Caller 31 (Mike):  
 Well, Willie, I appreciate it. I hope you get around to Renfro Valley.
 
 [02:07:21] Willie Nelson:  
 I hope so too. Tell them hello up there.
 
-[02:07:22] Caller 30 (Mike):  
+[02:07:22] Caller 31 (Mike):  
 Okay, sure will.
 
 [02:07:24] Art Bell:  
@@ -2864,8 +2900,8 @@ Yeah.
 [02:07:27] Art Bell:  
 A lot of places. West of the Rockies. You're on the air with Willie Nelson. Good morning.
 
-[02:07:31] Caller 31:  
-Hey, glad I'm glad I made it through here. Let me kill my radio. Okay. Hey, Art. Hi, Willie. How you guys doing?
+[02:07:31] Caller 32:  
+Hey, I'm glad I made it through here. Let me kill my radio. Okay. Hey, Art. Hi, Willie. How you guys doing?
 
 [02:07:37] Willie Nelson:  
 All right.
@@ -2873,19 +2909,25 @@ All right.
 [02:07:37] Art Bell:  
 All right.
 
-[02:07:38] Caller 31:  
-Hey, I just wanted to ask Willie and actually thank him. How did he and he touched on it earlier? How did he and Julio Iglesias ever get together? Because they seem to be just diametrically opposed to each other.
+[02:07:38] Caller 32:  
+Hey, I just wanted to ask Willie and actually thank him. How did he- and he touched on it earlier- how did he and Julio Iglesias ever get together? Because they seem to be just diametrically opposed to each other.
 
 [02:07:50] Art Bell:  
-I know. I thought the same thing.
+I know.
 
-[02:07:53] Caller 31:  
-Julio Iglesias is the international playboy, you know, and Willie Nelson is the down home country boy. It just it just seemed like a
+[02:07:51] Caller 32:  
+You know.
+
+[02:07:51] Art Bell:  
+I thought the same thing.
+
+[02:07:53] Caller 32:  
+Julio Iglesias is the international playboy, you know, and Willie Nelson is the down home country boy. It just seemed like a-
 
 [02:08:03] Art Bell:  
 Well, I was going to say he was a national the national playboy, if you know. So maybe that's
 
-[02:08:08] Caller 31:  
+[02:08:08] Caller 32:  
 Oh yeah, but anyway, it's kind of funny. The whole thing is, you know, I'm in the military, and every now and then, you know, you get called to do talent shows. You know, for your Christmas party, you know, we can't afford professional entertainment usually, so you just get a bunch of guys from the outfit. You know, go on, act crazy, and you know, there's your show, right? Well, I always usually win because I do the Julio Iglesias and the Willie Nelson song, and I kind of like end my act with it. It was kind of funny, though. I just wanted to hear from Willie how he got together with Julio and who originally had the idea.
 
 [02:08:44] Art Bell:  
@@ -2898,7 +2940,7 @@ I was in London, and I was listening to the radio at about three and four in the
 Huh.
 
 [02:09:42] Willie Nelson:  
-So at that time he was in Los Angeles doing his first session that he'd ever done in this country, and when Mark ran down his manager and found out where he was, and they asked him if he wanted to do a song with Willie Nelson, he said yes. So he came to Austin, Texas, brought a track to all the girls to Austin, Texas, to my studio, and we went in there and I did my voice, he put on his voice, and then he went back to LA and spent another, I guess, 90 days working on his part because he wasn't satisfied with his English, and that's the way it happened.
+So at that time he was in Los Angeles doing his first session that he'd ever done in this country, and when Mark ran down his manager and found out where he was, and they asked him if he wanted to do a song with Willie Nelson, he said yes. So he came to Austin, Texas, brought a track of "To All the Girls" to Austin, Texas, to my studio, and we went in there and I did my voice, he put on his voice, and then he went back to LA and spent another, I guess, 90 days working on his part because he wasn't satisfied with his English, and that's the way it happened.
 
 [02:10:25] Art Bell:  
 Boy, classic. The whole thing has been classic, Willie. We're out of time.
