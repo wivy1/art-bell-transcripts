@@ -103,7 +103,7 @@ All right. If you listened very carefully last night, Ed Dames told you that he 
 Right. So he just said these things just kind of come to him, in other words, and he tries to understand.
 
 [00:29:30] Art Bell:  
-Well, yes. Again, it probably is related to something quantum. We don't know. It's occurring at the speed of thought, not light. The speed of thought, and that apparently is instantaneous. So Ed Dames own words last night, he does not understand the medium that he does this through. Only how to do it, and he has refined the method of doing remote viewing. Certainly, since he was in the CIA program. Wildcard line, you are on the air.
+Well, yes. Again, it probably is related to something quantum. We don't know. It's occurring at the speed of thought, not light. The speed of thought, and that apparently is instantaneous. So Ed Dames' own words last night, he does not understand the medium that he does this through. Only how to do it, and he has refined the method of doing remote viewing. Certainly, since he was in the CIA program. Wildcard line, you are on the air.
 
 [00:30:01] Caller 4:  
 Hello.
