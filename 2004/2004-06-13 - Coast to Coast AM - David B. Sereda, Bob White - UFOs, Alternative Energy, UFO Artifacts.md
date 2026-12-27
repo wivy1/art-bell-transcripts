@@ -1655,7 +1655,7 @@ Okay, in Mexico, what happens? I got a call from a friend of mine named David Sa
 This really seems like almost a smoking gun kind of case.
 
 [01:33:58] David B. Sereda:  
-It's absolutely smoking gun because you have no visual confirmation, and that is the same as the NASA tapes. We have translucent discs of light that are very large, perhaps two to three miles in diameter, only visible on the ultraviolet cameras.
+It's absolutely smoking gun because you have no visual confirmation, and that is the same as the NASA tapes. We have translucent discs of light that are very large, perhaps 2 to 3 miles in diameter, only visible on the ultraviolet cameras.
 
 [01:34:12] Art Bell:  
 Right, but again, with respect to the Mexican case, where has this gone? Because so many of these things just get dropped, like they went off a cliff, and you don't hear anything else.

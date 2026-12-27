@@ -1454,7 +1454,7 @@ I'm relating this to something I saw back in August of '93 down along Interstate
 Yes.
 
 [02:01:43] Caller 8 (Richard):  
-And it started in that area. Basically, something I observed north of the interstate, approximately six to seven miles north of the interstate, and my guess would be something on the order of a mile and a half to two miles elevation between two ranges of rather sharp hills. And I'm wondering-
+And it started in that area. Basically, something I observed north of the interstate, approximately 6 to 7 miles north of the interstate, and my guess would be something on the order of a mile and a half to two miles elevation between two ranges of rather sharp hills. And I'm wondering-
 
 [02:02:06] Art Bell:  
 What did you see?

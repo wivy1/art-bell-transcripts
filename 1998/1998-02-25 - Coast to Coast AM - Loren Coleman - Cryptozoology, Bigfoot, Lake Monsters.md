@@ -53,7 +53,7 @@ Yep.
 Bigfoot is one of my all-time favorite topics, Loren. In your professional opinion, is Bigfoot real or the figment of our overactive imaginations?
 
 [00:09:42] Loren Coleman:  
-No, I think there's actually creatures in the Pacific Northwest that are unidentified primates, and I have, you know, I think there's a lot of hoaxing and there's a lot of misidentification in different parts of the rest of the United States, but in the Pacific Northwest, there's a creature that's anywhere between six to nine feet tall, that's bipedal, that leaves behind footprints with five toes, you know, giant footprints. That's why they call it Bigfoot, and before that, up in Canada, it was called Sasquatch, and still is.
+No, I think there's actually creatures in the Pacific Northwest that are unidentified primates, and I have, you know, I think there's a lot of hoaxing and there's a lot of misidentification in different parts of the rest of the United States, but in the Pacific Northwest, there's a creature that's anywhere between 6 to 9 feet tall, that's bipedal, that leaves behind footprints with five toes, you know, giant footprints. That's why they call it Bigfoot, and before that, up in Canada, it was called Sasquatch, and still is.
 
 [00:10:16] Art Bell:  
 Well, shouldn't we have more than footprints? I mean, I've seen, as you point out, there's been a lot of hoaxing, and people walk around on stilts, creating giant footprints and that kind of thing. How do you delineate between the hoax and the real thing?

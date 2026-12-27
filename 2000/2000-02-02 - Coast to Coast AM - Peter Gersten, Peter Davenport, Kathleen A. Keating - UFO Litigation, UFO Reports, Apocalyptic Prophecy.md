@@ -167,7 +167,7 @@ Yeah. Last week we were talking about Bigfoot. Really, not my specialty. Not my 
 Right.
 
 [00:11:28] Peter Davenport:  
-Monday morning, gentleman woke up early in the morning. I think 5:30, 6 o'clock in the morning, and he looked out on his one to two acre pond on his property, and he was riveted, apparently, by what he saw in the surface ice of the pond. The pond had about two to four inches of surface ice on it. What he saw from his picture window in Marceline, Missouri, was first of all an almost unnoteworthy was a large hole in the ice. He estimated about 16 or 18 inches in diameter.
+Monday morning, gentleman woke up early in the morning. I think 5:30, 6 o'clock in the morning, and he looked out on his 1 to 2 acre pond on his property, and he was riveted, apparently, by what he saw in the surface ice of the pond. The pond had about 2 to 4 inches of surface ice on it. What he saw from his picture window in Marceline, Missouri, was first of all an almost unnoteworthy was a large hole in the ice. He estimated about 16 or 18 inches in diameter.
 
 [00:12:02] Art Bell:  
 A hole in the ice.
@@ -179,7 +179,7 @@ A hole in the ice.
 How thick is the ice there?
 
 [00:12:05] Peter Davenport:  
-He estimated, depending on the location on the pond, two to four inches, roughly.
+He estimated, depending on the location on the pond, 2 to 4 inches, roughly.
 
 [00:12:11] Art Bell:  
 Okay, that's good hard ice.

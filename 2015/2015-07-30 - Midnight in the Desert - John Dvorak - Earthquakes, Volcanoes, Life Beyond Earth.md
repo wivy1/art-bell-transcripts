@@ -657,7 +657,7 @@ Well, the main effect, of course, is the tremendous amount of ash,
 Yes,
 
 [00:49:37] John Dvorak:  
-Which will go. I don't recall exactly what the maps are, but some, if you're within 50 miles or so, you'll probably have three to four feet of ash, and even as far as New York, you'll probably have something like a tenth of an inch of ash. That will certainly raise havoc to transportation and the farmland and so forth, the economy. But such a thing is extremely unlikely.
+Which will go. I don't recall exactly what the maps are, but some, if you're within 50 miles or so, you'll probably have 3 to 4 feet of ash, and even as far as New York, you'll probably have something like a tenth of an inch of ash. That will certainly raise havoc to transportation and the farmland and so forth, the economy. But such a thing is extremely unlikely.
 
 [00:50:08] Art Bell:  
 Good. Honestly, good. Now, again, I've got a lot of Northwest listeners, and of course, you know they're very concerned about Mount St. Helens with good reason.

@@ -7052,7 +7052,7 @@ Yeah, well it is. Well, I'll tell you, Art. If you ever get up this way, you'll 
 You're in the real bush, all right.
 
 [06:16:17] Caller 59 (Ron):  
-No electricity, no running water. Chop a hole through three to five feet ice to get my water.
+No electricity, no running water. Chop a hole through 3 to 5 feet ice to get my water.
 
 [06:16:23] Art Bell:  
 And how the hell do you keep warm?

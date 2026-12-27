@@ -374,7 +374,7 @@ So the depth was right. The shape was more or less right.
 Huh.
 
 [00:36:58] William H. Doleman:  
-And the width was. I mean, they said the furrow was reportedly about 10 feet wide. This was way. This was more like about three to four feet wide. But
+And the width was. I mean, they said the furrow was reportedly about 10 feet wide. This was way. This was more like about 3 to 4 feet wide. But
 
 [00:37:07] Art Bell:  
 Right.

@@ -288,7 +288,7 @@ Yes.
 And what we're trying to do is we're to get it so that we can forecast for not just large areas but any point in our forecast area.
 
 [00:36:16] Art Bell:  
-Yes. Well, to tell you how messed up it was though, when it was first done, we had a forecast here in Pahrump, Nevada, where it rarely, if ever, snows, of five days straight with accumulations of one to two inches.
+Yes. Well, to tell you how messed up it was though, when it was first done, we had a forecast here in Pahrump, Nevada, where it rarely, if ever, snows, of five days straight with accumulations of 1 to 2 inches.
 
 [00:36:29] Caller 7 (Randy):  
 Well, I said it's a work in progress. This is something that they've just started over the past couple of years. It actually is getting better.

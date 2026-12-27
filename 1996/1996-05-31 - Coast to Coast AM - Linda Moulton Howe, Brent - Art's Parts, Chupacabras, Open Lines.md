@@ -108,7 +108,7 @@ Yeah.
 Scrapes as those that might have impacted something.
 
 [00:13:24] Linda Moulton Howe:  
-Yes, there were very thin horizontal striations, which would be consistent if the little squares had come in contact with a surface and have rubbed across, but we just don't know at that point. We just know that there were these a few little tiny one to two micron silicon pieces. Now, for clarity, to discuss the anomalies that we have so far, let's go sort of in a short little list. That first, nearly pure aluminum that is 1 millimeter or less thick should be soft enough to bend. But the lab scientist said that the little squares are too hard to bend with his fingers. Now, that is unusual. But we need to do. We know we need to do further hardness testing on this,
+Yes, there were very thin horizontal striations, which would be consistent if the little squares had come in contact with a surface and have rubbed across, but we just don't know at that point. We just know that there were these a few little tiny 1 to 2 micron silicon pieces. Now, for clarity, to discuss the anomalies that we have so far, let's go sort of in a short little list. That first, nearly pure aluminum that is 1 millimeter or less thick should be soft enough to bend. But the lab scientist said that the little squares are too hard to bend with his fingers. Now, that is unusual. But we need to do. We know we need to do further hardness testing on this,
 
 [00:14:15] Art Bell:  
 So it's harder than you would expect it to be as pure aluminum. Now, still remember, folks, at this point they have now only tested the outside of these pieces in coming to the determination it was pure aluminum.

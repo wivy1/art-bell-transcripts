@@ -30,7 +30,7 @@ Well, apparently it is. Right in the middle, we are in the middle of what they c
 Huh.
 
 [00:13:42] Caller 1 (Sam):  
-They're saying two to three inches an hour until early this morning.
+They're saying 2 to 3 inches an hour until early this morning.
 
 [00:13:47] Art Bell:  
 Wow.
@@ -39,7 +39,7 @@ Wow.
 And then probably keep snowing all day.
 
 [00:13:51] Art Bell:  
-Two to three inches of snow an hour.
+2 to 3 inches of snow an hour.
 
 [00:13:54] Caller 1 (Sam):  
 Yes.

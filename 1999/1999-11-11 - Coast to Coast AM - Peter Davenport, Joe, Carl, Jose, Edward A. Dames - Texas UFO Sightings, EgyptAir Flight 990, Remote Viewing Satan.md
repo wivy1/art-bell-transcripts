@@ -2247,7 +2247,7 @@ Yes, we're looking at. In fact, the ocean levels are rising now, as you know. Th
 Right.
 
 [02:53:57] Edward A. Dames:  
-They're losing two of their atolls now. Population has actually had to move off the atolls. The atolls are being inundated, literally. They they're three they're three to six feet above the waterline, and they're about to become submerged. They're becoming submerged. So the water levels are rising faster. They will not be islands. They'll be hazards to shipping.
+They're losing two of their atolls now. Population has actually had to move off the atolls. The atolls are being inundated, literally. They they're three they're 3 to 6 feet above the waterline, and they're about to become submerged. They're becoming submerged. So the water levels are rising faster. They will not be islands. They'll be hazards to shipping.
 
 [02:54:20] Edward A. Dames:  
 Yes. Speed bumps.

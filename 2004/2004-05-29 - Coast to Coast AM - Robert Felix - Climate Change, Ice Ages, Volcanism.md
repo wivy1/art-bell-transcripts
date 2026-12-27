@@ -560,7 +560,7 @@ What El Nino does is it that's a warming ocean essentially is that the ocean the
 All right. Are you attributing the all of the ocean warming to underwater volcanism, or are there other factors?
 
 [01:01:27] Robert Felix:  
-I am attributing it all to underwater volcanism, I'm you know I'm certainly not having everyone agree with me on that, but yes, I think it's all. And one of the big reasons I believe this is that this has been published in Science is that the warming begins at 2 miles down. The ocean is warming 2 miles down before the surface, and I have no way in the world of imagining how we humans could heat the ocean 2 miles down prior to heating the surface. So that is why I would believe that. But my concern is what happens when all of this moisture starts falling in the winter time? No, there's no question of the warming oceans. They have warmed by two to three degrees since 1950. No question. I agree with you, 100%, and that in turn has led to greatly increased precipitation. Right now, worldwide flood activity is the worst that it's been since before Christopher Columbus. And again, what happens when all of that rain starts falling in the winter time?
+I am attributing it all to underwater volcanism, I'm you know I'm certainly not having everyone agree with me on that, but yes, I think it's all. And one of the big reasons I believe this is that this has been published in Science is that the warming begins at 2 miles down. The ocean is warming 2 miles down before the surface, and I have no way in the world of imagining how we humans could heat the ocean 2 miles down prior to heating the surface. So that is why I would believe that. But my concern is what happens when all of this moisture starts falling in the winter time? No, there's no question of the warming oceans. They have warmed by 2 to 3 degrees since 1950. No question. I agree with you, 100%, and that in turn has led to greatly increased precipitation. Right now, worldwide flood activity is the worst that it's been since before Christopher Columbus. And again, what happens when all of that rain starts falling in the winter time?
 
 [01:02:40] Art Bell:  
 More flooding.
@@ -1211,7 +1211,7 @@ It was. It was covered by more than a half a mile of ice. The ice extended as fa
 But this is still cold comfort for those in Seattle and the other areas you mentioned. A large number of my listeners.
 
 [01:54:10] Robert Felix:  
-Yes. Yeah. And well, almost all of Canada was covered by one to two miles of ice.
+Yes. Yeah. And well, almost all of Canada was covered by 1 to 2 miles of ice.
 
 [01:54:16] Art Bell:  
 Now you see. Again, I have many of concern, many concerned people because we're heard all across Canada. So thank you.

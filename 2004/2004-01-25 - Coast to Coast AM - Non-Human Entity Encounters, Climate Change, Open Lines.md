@@ -1751,7 +1751,7 @@ I'd love to share my encounter with a non-human entity.
 Share.
 
 [01:44:15] Caller 23 (Kyle):  
-Okay. This is about the spring of 2001. I was lying in bed late in the evening, past 12 midnight, with the lights on, and I opened my eyes to see a solid figure standing in my doorway, about five to six feet tall, in a long black gown, like a graduation kind of gown look like. Yes. Had this mask on, with like two vertical horns, and
+Okay. This is about the spring of 2001. I was lying in bed late in the evening, past 12 midnight, with the lights on, and I opened my eyes to see a solid figure standing in my doorway, about 5 to 6 feet tall, in a long black gown, like a graduation kind of gown look like. Yes. Had this mask on, with like two vertical horns, and
 
 [01:44:45] Art Bell:  
 Two vertical horns.

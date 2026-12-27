@@ -1864,7 +1864,7 @@ They found that the basic materials were silicone polymer, beryllium, aluminum, 
 Wow,
 
 [02:25:10] Jonathan Reed:  
-Some unknown, unidentifiable materials. That the layers inside of this thing, even though it's very thin in its actual thickness, it's only about 3/16 of an inch thick, is made up of layer after layer of micron, type layers, three to four microns in depth.
+Some unknown, unidentifiable materials. That the layers inside of this thing, even though it's very thin in its actual thickness, it's only about 3/16 of an inch thick, is made up of layer after layer of micron, type layers, 3 to 4 microns in depth.
 
 [02:25:36] Art Bell:  
 Wow!

@@ -188,7 +188,7 @@ All right. Human features, a hair. He he
 Looked he looked felt like a big ape, you know.
 
 [00:11:22] Witness X:  
-His hair was probably three to four inches long. It was a beautiful, beautiful hair. It was grayish brown color. I haven't seen that color on a another animal, you know, in the wild. I just.
+His hair was probably 3 to 4 inches long. It was a beautiful, beautiful hair. It was grayish brown color. I haven't seen that color on a another animal, you know, in the wild. I just.
 
 [00:11:40] Art Bell:  
 Ah, right. Is was it exactly like an ape that we would see in the zoo, or were there differences?

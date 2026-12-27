@@ -892,7 +892,7 @@ Well, today is the today, Stan. Actually, is the 25th now, and it was the 24th y
 Yes, sorry, all right, sorry, all right. It's old age. I'm reading my charts here. Yes, there was something there. I can't quite tell the latitude from here. I'm just trying to measure by count. One, two, three, four, five, six. I think. Yeah, yeah, yeah. It would be on a line if you took to South America to the little crook where Chile is, the top of Chile, where there's a little bend in the west coast of South America. Draw a line straight across from there, over and underneath the bottom portion of the Aleutian Islands. Where those two cross, there was a probably looks like about a Richter six or so earthquake. I haven't quite got the hard charts in front of me. It's just the colored charts.
 
 [01:13:14] Art Bell:  
-So in other words, that might account for four to six meter waves.
+So in other words, that might account for 4 to 6 meter waves.
 
 [01:13:18] Stan Deyo:  
 Could possibly be yes. All right. And there has been other activity.

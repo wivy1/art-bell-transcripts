@@ -569,7 +569,7 @@ It's been really exciting for me because I kind of just stumbled onto it. I didn
 All right, you know something also about the chupacabra, don't you?
 
 [00:42:02] Bill Miller:  
-Yes, that's right. In fact, there's been several sightings of the chupacabra in the Tampa Bay area. I'm not. I'm sure all your listeners are familiar with the chupacabra story. It's a very popular in the Hispanic community who've seen many sightings of it. A lot of people feel that the chupacabra, which is a, I think it's been described as three to four feet tall, with spines like coming out of the back of its head.
+Yes, that's right. In fact, there's been several sightings of the chupacabra in the Tampa Bay area. I'm not. I'm sure all your listeners are familiar with the chupacabra story. It's a very popular in the Hispanic community who've seen many sightings of it. A lot of people feel that the chupacabra, which is a, I think it's been described as 3 to 4 feet tall, with spines like coming out of the back of its head.
 
 [00:42:33] Art Bell:  
 Mm-hmm.

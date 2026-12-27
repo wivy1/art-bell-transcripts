@@ -780,7 +780,7 @@ And these discs are passing behind a 12-mile-long ruler. We have relativity. If 
 Right?
 
 [01:12:28] David B. Sereda:  
-And it's so obvious. Every person I've shown this really good quality copy I have. It's so obvious they're going behind. You can measure their minimum diameters, and they're an astounding. The large ones, if they're right up next to the back of the tether, they measure two to three miles in diameter. That's an Independence Day sized craft.
+And it's so obvious. Every person I've shown this really good quality copy I have. It's so obvious they're going behind. You can measure their minimum diameters, and they're an astounding. The large ones, if they're right up next to the back of the tether, they measure 2 to 3 miles in diameter. That's an Independence Day sized craft.
 
 [01:12:48] Art Bell:  
 Yes, it is.
@@ -1148,7 +1148,7 @@ All right, even just before we get into that, you were a NASA Mission Control ve
 I was as a contractor. I was working there from '75 through about '97, 22 years. I was working there on the first shuttle flights. Did orbital rendezvous work? Picked up that satellite, the LDEF satellite, with all the tomato seeds in it, and then helped design the initial orbits for the space station.
 
 [01:47:57] Art Bell:  
-All right. Well, I'm looking at the photographs on my website that David provided, NASA's UFOs, he calls them, and I think that's where we ought to start. I mean, there is the there's a picture of the tether, and behind it is this one to two mile or larger spacecraft that David says the black and white cameras on the shuttle captured. What if we're not seeing that? What are we seeing, James?
+All right. Well, I'm looking at the photographs on my website that David provided, NASA's UFOs, he calls them, and I think that's where we ought to start. I mean, there is the there's a picture of the tether, and behind it is this 1 to 2 mile or larger spacecraft that David says the black and white cameras on the shuttle captured. What if we're not seeing that? What are we seeing, James?
 
 [01:48:24] James Oberg:  
 Well, I'll have to explain to you what I think because David didn't get it right, and either I didn't make it clear or it got garbled. What we're seeing are things that we see all the time on the shuttle pictures. These are cameras, by the way, the black and white ones. They're pretty ordinary light cameras. I don't know where this ultraviolet range story came from, but they pick up the visible light, black and white, and the same things people see with their eyes out there. And often there'll be things around the shuttle, and this kind of debris is pretty common. You get to see this, and I've watched it for hundreds of hours in the control center. Often these are the kind of shots the vacation film. You throw away your bad shots and don't put the dirty ones out there. But they're pretty common. So what we're seeing here is the tether. Now it's at sunset because it's lit by the sun, and I don't know why they would say you couldn't you shouldn't be able to see it because it's too thin. It's I saw the tether myself from the street in front of my house.

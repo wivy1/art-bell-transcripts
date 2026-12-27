@@ -594,7 +594,7 @@ But he professed to be knowledgeable in the field of ufology. He was very intere
 Yeah.
 
 [00:47:49] Peter Davenport:  
-Now, Coast to Coast and its host back in 1997 had this case before. I don't know how many listeners you have, but many listeners within about an hour of the end of the what I consider to be the most dramatic UFO event, dramatic and overt UFO event that we are aware of in the field of ufology, objects one to two miles in width, and we'll return to that issue of size in a moment with our guest, went over the city of Phoenix, and they were over that city for an estimated hour and a half. I ask myself, how can it be that people still are not aware of what happened over Phoenix just about seven years ago? I'll never forget that night as long as I live. You and I talked a couple times before we went on the air with that case. You had gotten some reports too.
+Now, Coast to Coast and its host back in 1997 had this case before. I don't know how many listeners you have, but many listeners within about an hour of the end of the what I consider to be the most dramatic UFO event, dramatic and overt UFO event that we are aware of in the field of ufology, objects 1 to 2 miles in width, and we'll return to that issue of size in a moment with our guest, went over the city of Phoenix, and they were over that city for an estimated hour and a half. I ask myself, how can it be that people still are not aware of what happened over Phoenix just about seven years ago? I'll never forget that night as long as I live. You and I talked a couple times before we went on the air with that case. You had gotten some reports too.
 
 [00:48:49] Art Bell:  
 Absolutely, they began to flow in here.

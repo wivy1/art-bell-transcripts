@@ -1310,7 +1310,7 @@ Just had a quick question for the guy. I wanted to find out. This is more along 
 Yes, sir.
 
 [02:38:16] Caller 11:  
-I wanted to ask the gentleman if he could tell me whether or not we have a capability of sort of maybe changing the way that our ports are you know are serviced, maybe reorganizing our shipping lanes in sort of a an air traffic control type environment to where we're directing ships through specific areas and lanes of travel that then could be met at sea, possibly you know one to two miles out, whatever a safe radius would be.
+I wanted to ask the gentleman if he could tell me whether or not we have a capability of sort of maybe changing the way that our ports are you know are serviced, maybe reorganizing our shipping lanes in sort of a an air traffic control type environment to where we're directing ships through specific areas and lanes of travel that then could be met at sea, possibly you know 1 to 2 miles out, whatever a safe radius would be.
 
 [02:38:45] Art Bell:  
 Right. All right. Let me go ahead and carry on for you. He obviously wants enhanced security for the shipping to the United States, which is done in these very large containers, as you know, Russell. And so maybe you can answer from a two points of view here. One, as a physicist, you could tell us what is the state of the art in detection of things like, oh, I don't know, dirty bombs.

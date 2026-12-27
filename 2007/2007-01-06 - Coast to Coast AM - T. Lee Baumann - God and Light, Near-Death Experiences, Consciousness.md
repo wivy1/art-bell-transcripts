@@ -364,7 +364,7 @@ Well, yeah, Mister Walton and I we were actual about six years ago. We were pall
 Yeah, Travis is Travis is a very honest, straightforward guy. I interviewed him. I interviewed his boss. I interviewed all kinds of people on that case, and in my opinion, there's no question about it. That man was abducted by aliens.
 
 [00:37:51] Caller 8 (Jared):  
-Yeah, it's pretty interesting story, especially if you get a chance to sit down with him and talk to him about it. You know, there's no way there's no way it could be any different. But yeah, this weather thing is crazy. You know, when I was a kid growing up, the north side of all the buildings after the first snow, that same snow was on the ground in March, and we haven't had but two little storms and maybe three to four inches.
+Yeah, it's pretty interesting story, especially if you get a chance to sit down with him and talk to him about it. You know, there's no way there's no way it could be any different. But yeah, this weather thing is crazy. You know, when I was a kid growing up, the north side of all the buildings after the first snow, that same snow was on the ground in March, and we haven't had but two little storms and maybe 3 to 4 inches.
 
 [00:38:18] Art Bell:  
 Here's what I'd say to you: If you think it's crazy now, you just wait.

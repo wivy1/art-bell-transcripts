@@ -344,7 +344,7 @@ Yeah, yeah, I know you heard of it, but I mean, whether you heard or not, that t
 Well, that's the rumor.
 
 [00:30:09] Caller 8:  
-Yeah. Well, they found that they had convolutions of the brain, which means advanced intelligence or old age, and they were three to four feet high, and yeah, blue eyes and-
+Yeah. Well, they found that they had convolutions of the brain, which means advanced intelligence or old age, and they were 3 to 4 feet high, and yeah, blue eyes and-
 
 [00:30:21] Art Bell:  
 Where'd you get all this?
@@ -1661,7 +1661,7 @@ Wow! I had no idea.
 Individual nations can challenge it, but it's right now they accept the idea that it goes back to the UN. Not a good situation.
 
 [02:06:45] Art Bell:  
-No, I was thinking of you know three to five acres minimum for myself. No, huh?
+No, I was thinking of you know 3 to 5 acres minimum for myself. No, huh?
 
 [02:06:51] Robert Zimmerman:  
 No, they wouldn't let you. Yeah, you see, and the UN is made up of a lot of countries that believe in communal rights that they all should have a share in your success. So they're not going to let you own it. They're going to want their piece of the pie. They're very communist. A lot of them. So it's very, it's property rights don't exist yet in space for the citizens that will go someday. Yes, but at the moment, no.

@@ -1889,7 +1889,7 @@ That Jonathan would have been able to stop him from not being in the freezer.
 All right.
 
 [02:32:45] Jonathan Reed:  
-When I was in the woods and I saw it throwing my dog back and forth, it was throwing a 100-pound golden retriever six to eight feet from each side of its body, like it weighed a pound.
+When I was in the woods and I saw it throwing my dog back and forth, it was throwing a 100-pound golden retriever 6 to 8 feet from each side of its body, like it weighed a pound.
 
 [02:32:59] Art Bell:  
 So it obviously could have killed you if it had wanted to.
