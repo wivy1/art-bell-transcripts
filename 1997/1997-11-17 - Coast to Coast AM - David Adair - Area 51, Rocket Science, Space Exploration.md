@@ -3392,7 +3392,7 @@ Yeah, actually, you think together. Huh. That's symbiotic technology.
 It's unreal. It's telling. The thing that I wanted to ask too, well, not ask you, but in the early '50s, I was really into this type of situation too, and I had thought at back then about the speed of light travel using electromagnetic field propulsion, where you project it and then recapture it. Is that a feasible thing to look at, or am I way out in left field somewhere?
 
 [03:13:14] David Adair:  
-No, nobody's out of anything. I mean, somebody's theory that sounds strange to us could be the right one. One thing about theoretical physics, nobody's right or wrong, and you really can't prove somebody wrong the more you can prove them right.
+No, nobody's out of anything. I mean, somebody's theory that sounds strange to us could be the right one. One thing about theoretical physics, nobody's right or wrong, and you really can't prove somebody wrong no more you can prove them right.
 
 [03:13:30] Art Bell:  
 Well, I remember in high school, David. They would give us a test. They had a machine, and there would be a little red light that would come on, and you had your foot on an accelerator, like you were in a car.
