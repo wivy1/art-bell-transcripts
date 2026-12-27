@@ -1151,7 +1151,7 @@ In Los Angeles, that that same I have monthly weekend workshops, on the remote v
 Okay,
 
 [01:35:25] Edward A. Dames:  
-And the same number will get you information on both those things, Mindazzle and and the workshops, and that's 1-800-441-8547.
+And the same number will get you information on both those things, Mindazzle and the workshops, and that's 1-800-441-8547.
 
 [01:35:35] Art Bell:  
 Eight five four seven. That that number is good when?

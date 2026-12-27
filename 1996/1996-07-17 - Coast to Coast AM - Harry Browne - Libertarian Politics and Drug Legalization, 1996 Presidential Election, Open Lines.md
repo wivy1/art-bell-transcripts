@@ -970,7 +970,7 @@ I understand what you're saying. I think that there's a better, more direct way,
 Why would that be better than what I just suggested? It seems well because it's
 
 [02:08:33] Harry Browne:  
-Less complicated for one thing. It's hard for people to understand a scoring system in which you give a second choice, a third choice, and so on. Okay, I think it's more simple the other way, but either way is better than what we have now. I understand what you're saying, and and I'm certainly not going to argue the point with you.
+Less complicated for one thing. It's hard for people to understand a scoring system in which you give a second choice, a third choice, and so on. Okay, I think it's more simple the other way, but either way is better than what we have now. I understand what you're saying, and I'm certainly not going to argue the point with you.
 
 [02:08:51] Caller 9 (Tim):  
 Right, one more question. You were talking about the marijuana and the cig, and I was thinking, I was, I mean, do you think really believe that cigarettes, if they, I mean that that seems everybody's. I mean, there's a lot of people using cigarettes, and I can't imagine.

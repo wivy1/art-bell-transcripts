@@ -352,7 +352,7 @@ I realize that, but I'm saying I heard the same news report.
 Well, it may be true then.
 
 [00:34:42] Caller 7:  
-And and I heard it on two different stations, and I tried to call you all last night, and I could not get through because I thought it was really breaking news. So, but anyway, they are offering a peaceful, you know, solution, and I think that maybe our Justice Department ought to really, you know, go forth on this. Obviously, they have some things they want public, you know, some rulings that they want, you know, known to us.
+And I heard it on two different stations, and I tried to call you all last night, and I could not get through because I thought it was really breaking news. So, but anyway, they are offering a peaceful, you know, solution, and I think that maybe our Justice Department ought to really, you know, go forth on this. Obviously, they have some things they want public, you know, some rulings that they want, you know, known to us.
 
 [00:35:04] Art Bell:  
 Yeah.

@@ -160,7 +160,7 @@ And at this time, everybody has left, so I'm in this room by myself. You know, t
 Sure.
 
 [00:12:16] Gordon-Michael Scallion:  
-And and then I remember, you know, the news was on 11 p.m. and and it was at that moment that phenomena started occurring. The first thing that occurred is that I started observing light. They were more of a purple glowish light that seemed to be coming from outside of the from the hallway. The doors had swinging doors with glass windows. I started to observe it, and at first I looked at it and I thought that maybe it was some kind of equipment that they had out in the hallway that they were doing, and it was just light reflecting.
+And and then I remember, you know, the news was on 11 p.m. and it was at that moment that phenomena started occurring. The first thing that occurred is that I started observing light. They were more of a purple glowish light that seemed to be coming from outside of the from the hallway. The doors had swinging doors with glass windows. I started to observe it, and at first I looked at it and I thought that maybe it was some kind of equipment that they had out in the hallway that they were doing, and it was just light reflecting.
 
 And so I continued watching the news, and I was making notes, trying to figure out. In fact, I think I began to try to compose a letter to the client just to apologize for what was going on. So that was one of the things I had started. I had a pad and pencil there, which I had been using for notes.
 

@@ -647,7 +647,7 @@ Yeah.
 Huh. Yeah. Exactly. I got it. That's my philosophy on that. Some would say that this would happen because of the chaos that the world's in right now. And boy, it is a mess, and it deserves to be snuffed out. But you know, there was another thing that I was thinking. You know, the fact that at this particular point in history, it seems very interesting that we're having this expanded worldwide human consciousness going on right now.
 
 [00:58:08] Caller 10:  
-And and getting a little metaphysical, I was wondering if a global consciousness might be the one thing that could save us.
+And getting a little metaphysical, I was wondering if a global consciousness might be the one thing that could save us.
 
 [00:58:19] Art Bell:  
 Maybe push away Planet X. You know, a mass consciousness experiment to top them all and just push on Planet X until it finally begins to change orbit, and saves Earth. Well, there's a scenario for you. How about that? First-

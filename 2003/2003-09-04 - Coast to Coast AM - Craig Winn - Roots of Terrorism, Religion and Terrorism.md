@@ -1763,7 +1763,7 @@ Yes.
 Yes, sir. You're on the air.
 
 [02:25:51] Caller 11:  
-Revolving around what you said, Craig. Most of it is true. There's a lot of half truths or not filled in. What you said about Adolf Hitler is correct. Most of the jihad's, they have their books. Someone implanted wrong information for them to control the world. They're not stupid. You know, the Ottoman Empire is a continuation of Istanbul and and Constantinople.
+Revolving around what you said, Craig. Most of it is true. There's a lot of half truths or not filled in. What you said about Adolf Hitler is correct. Most of the jihad's, they have their books. Someone implanted wrong information for them to control the world. They're not stupid. You know, the Ottoman Empire is a continuation of Istanbul and Constantinople.
 
 [02:26:16] Art Bell:  
 What what what did Craig say that you could just call a half truth? A lot of what he said was half truth. You said

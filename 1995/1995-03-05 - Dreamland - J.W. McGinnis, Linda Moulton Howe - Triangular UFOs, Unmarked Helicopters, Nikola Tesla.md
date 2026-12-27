@@ -351,7 +351,7 @@ From a ground plane, you mean the Earth, or do you mean right? Simply the Earth 
 No, simply the Earth is what would be used under his original concept. He was to have one of these magnifying transmitters, variously at about every 50 miles. They would be effective in a 25-mile radius.
 
 [00:31:13] Art Bell:  
-Okay, but but again, you say from the Earth now? Did he have some sort of ground ground plane, ground wires running here to establish a ground, or how did he do that?
+Okay, but again, you say from the Earth now? Did he have some sort of ground ground plane, ground wires running here to establish a ground, or how did he do that?
 
 [00:31:26] J.W. McGinnis:  
 The Earth is acting as a capacitor. The Earth is charged now. It has all of this juice in it, and now we're going to bring a corresponding charge down to it, and that will complete the circuit, and there will be light. And that is what he demonstrated here in Colorado in 1900. And this is something that has never been repeated by nobody. Unfortunately, the very craft in which he developed with this here is just amongst a lot of other papers that were seized by the FBI upon his death in 1943. And I feel it gives rise to a lot of people that will speculate out of hand and maybe out of heart. They won't have the real information, if you know what I mean.

@@ -461,7 +461,7 @@ And they're not dumb. I mean, this is Palm Beach.
 You're on. You're on the air there right now. They're listening.
 
 [00:29:40] James Collier:  
-Okay. Yeah. Great. And they're mad. I mean, they got a city out there, Wellington. It wasn't a city. There's like 20,000 people out there, and and somebody got the bright idea: Hey, if we incorporate these people, we can become councilmen and mayors and set up judges and all that, and really get all the money out of these taxpayers more than they're paying the county. All right, and the people didn't want it, and the polls showed they couldn't possibly win, and it won. They became a city.
+Okay. Yeah. Great. And they're mad. I mean, they got a city out there, Wellington. It wasn't a city. There's like 20,000 people out there, and somebody got the bright idea: Hey, if we incorporate these people, we can become councilmen and mayors and set up judges and all that, and really get all the money out of these taxpayers more than they're paying the county. All right, and the people didn't want it, and the polls showed they couldn't possibly win, and it won. They became a city.
 
 [00:30:09] Art Bell:  
 James, you've reasonably documented what happened in Florida. How do you know this is going on everywhere?
