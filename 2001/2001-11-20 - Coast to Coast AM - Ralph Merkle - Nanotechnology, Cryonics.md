@@ -877,7 +877,7 @@ Well, you could think of it this way: we'll be able to pack more computer power 
 Oh my God!
 
 [00:53:29] Ralph Merkle:  
-We're going to be able to pack something like almost a billion Pentiums into that volume.
+We're going to be able to pack something like almost 1 billion Pentiums into that volume.
 
 [00:53:35] Art Bell:  
 Holy mackerel!

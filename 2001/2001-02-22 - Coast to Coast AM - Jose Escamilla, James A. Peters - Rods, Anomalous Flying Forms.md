@@ -890,10 +890,10 @@ No, because they had done a segment on the rods. They seen the evidence, and the
 Yes. Now you've done something tonight that we have not done much in the past, and that is you've put up how many video clips?
 
 [01:06:58] Jose Escamilla:  
-God, how many? Is about twelve.
+God, how many? Is about 12.
 
 [01:06:59] Art Bell:  
-Yeah, at least twelve video clips. Nice. Now the one big criticism that most people make is that well, maybe rods are either birds or insects, and it's a natural assumption to jump to when you're first saying what the hell is this?
+Yeah, at least 12 video clips. Nice. Now the one big criticism that most people make is that well, maybe rods are either birds or insects, and it's a natural assumption to jump to when you're first saying what the hell is this?
 
 [01:07:19] Jose Escamilla:  
 Exactly. That's the first assumption I made.

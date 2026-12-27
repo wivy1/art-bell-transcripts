@@ -164,7 +164,7 @@ For the last month, just one week before I came here, I did not. You know, I'm w
 Yes.
 
 [00:12:47] Zahi Hawass:  
-The Sphinx is not smiling. I meant by the Sphinx that all of us are Egyptian are very sad because of what's happened. That's why on the day in the morning of the 25th, when we took all the scaffolding out from the Sphinx, it was a day. It was an important day that now the Sphinx is restored. The Sphinx is safe. The Sphinx is smiling, and in the others also, we finished ten tombs to be opened for the first time to the public.
+The Sphinx is not smiling. I meant by the Sphinx that all of us are Egyptian are very sad because of what's happened. That's why on the day in the morning of the 25th, when we took all the scaffolding out from the Sphinx, it was a day. It was an important day that now the Sphinx is restored. The Sphinx is safe. The Sphinx is smiling, and in the others also, we finished 10 tombs to be opened for the first time to the public.
 
 [00:13:22] Art Bell:  
 Oh.

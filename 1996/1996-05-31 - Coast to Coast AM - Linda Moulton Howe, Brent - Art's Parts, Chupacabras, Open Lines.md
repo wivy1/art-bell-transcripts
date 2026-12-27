@@ -26,7 +26,7 @@ And in that opening, he said, "Quote: My grandfather was a member of the retriev
 Right,
 
 [00:06:03] Linda Moulton Howe:  
-And that his grandfather was sent to the crash site just after the incident was reported, and that he died in 1974, but not before he had sat down with his family or some of them and talked about the incident. And your anonymous source said, quoting from the April 10th letter, my grandfather stated that the metallic samples are quote pure extract aluminum unquote, and they were supposed to come from the crash of a UFO near Roswell, New Mexico. Well, we started three weeks ago the first test, and they were conducted on four of the ten different pieces that you sent the lab scientist colleague of mine.
+And that his grandfather was sent to the crash site just after the incident was reported, and that he died in 1974, but not before he had sat down with his family or some of them and talked about the incident. And your anonymous source said, quoting from the April 10th letter, my grandfather stated that the metallic samples are quote pure extract aluminum unquote, and they were supposed to come from the crash of a UFO near Roswell, New Mexico. Well, we started three weeks ago the first test, and they were conducted on 4 of the 10 different pieces that you sent the lab scientist colleague of mine.
 
 [00:06:48] Art Bell:  
 Maybe we better qualify without giving his name, of course, or where he is. The level of of academic. What am I trying to say?
@@ -44,7 +44,7 @@ Well, in terms of a professor in a university with major lab facilities who is a
 Okay.
 
 [00:08:29] Linda Moulton Howe:  
-Now, in these first tests three weeks ago, we looked at four of those ten different pieces that you sent.
+Now, in these first tests three weeks ago, we looked at 4 of those 10 different pieces that you sent.
 
 [00:08:38] Art Bell:  
 Maybe you better describe the entirety of the first shipment, just at least briefly, so people understand what it is that was sent to me.

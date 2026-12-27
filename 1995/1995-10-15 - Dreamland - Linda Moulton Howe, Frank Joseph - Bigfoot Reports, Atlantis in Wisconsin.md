@@ -212,7 +212,7 @@ This will tell us, and the anthropologists will tell us that the only people liv
 Right.
 
 [00:31:49] Frank Joseph:  
-But the mining that took place abruptly. There is no indication that the mining, which is still intact, by the way, it is still there. You can visit it on Isle Royale, which is this large island in Lake Superior, which is not often visited because it's hard to reach. But the ancient mining is still there, and their ancient tools are still there. Upwards of more than a million hammerstones, beautifully made hammerstones, have already been found. Many, many more than a million.
+But the mining that took place abruptly. There is no indication that the mining, which is still intact, by the way, it is still there. You can visit it on Isle Royale, which is this large island in Lake Superior, which is not often visited because it's hard to reach. But the ancient mining is still there, and their ancient tools are still there. Upwards of more than 1 million hammerstones, beautifully made hammerstones, have already been found. Many, many more than 1 million.
 
 [00:32:16] Art Bell:  
 All right, what do we know about the technology, or what can we surmise about the technology that would have been required to remove that volume of copper?

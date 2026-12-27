@@ -579,7 +579,7 @@ How much is the Big Kahuna?
 Oh, sold. I mean, I mean, could the Big Kahuna sit majestically on my front lawn without licensing?
 
 [00:53:51] Ky Michaelson:  
-Oh yeah, it's when it's when you'll send it up is when the problems start. Actually, the problems really don't start until you really go into space above 100,000 feet is when you start dealing with.
+Oh yeah, it's when you'll send it up is when the problems start. Actually, the problems really don't start until you really go into space above 100,000 feet is when you start dealing with.
 
 [00:54:04] Art Bell:  
 We'll get to that. We'll get to all that. But I mean, I could buy a Big Kahuna, and would it come? And I'd have to put it together, I suppose.

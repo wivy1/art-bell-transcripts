@@ -775,7 +775,7 @@ It doesn't take much. It sounds like, wipe out Canada with eleven, Iraq with fou
 Yeah, that's something to think about, isn't it?
 
 [01:10:52] Caller 6 (Mark):  
-I mean, you hear that we have thousands or eleven thousand nukes, and Russia has so many, and we don't need to need them all.
+I mean, you hear that we have thousands or 11,000 nukes, and Russia has so many, and we don't need to need them all.
 
 [01:10:59] Art Bell:  
 Oh no, we've had overkill, sir, forever. They're cutting back on the amount of weapons, specifically because that is true. You know, you could do away with humanity's ability to survive on the planet rather quickly, wouldn't take that many. There is an interesting argument, though, as disarmament continues and the number of nukes, it'll be interesting to know where the number of nukes crosses below the threshold and MAD, or mutual assured destruction is no longer possible, making nuclear warfare in the eyes of somebody or another, some crazed person out there, survivable. And so where that number of nukes would be, I don't know, but we continue to reduce them. Hopefully, we don't get totally below that number because then nuclear war would be all the more likely. East of the Rockies, you're on the air. Hello.

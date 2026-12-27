@@ -46,7 +46,7 @@ Okay, a hundred to one,
 Fighting for time.
 
 [00:10:38] Michio Kaku:  
-That's right. And stage two took place in the '80s when we had the PC. We had one person, one computer, and then Microsoft and Intel dominate stage two. But we're now entering stage three, and Microsoft is fighting for its life. In fact, and in stage three, we're going to have one human, one million computer chips distributed throughout the environment. By 2020, computer chips will cost one penny. That's the cost of bubble gum wrappers. That's the cost of scrap paper. A penny for each computer chip, which means we'll have them in our clothes, our glasses. We'll have them in the walls. We'll have wall screens. Next time you want to download a movie, you'll simply talk to your glasses and download Casablanca in your glasses.
+That's right. And stage two took place in the '80s when we had the PC. We had one person, one computer, and then Microsoft and Intel dominate stage two. But we're now entering stage three, and Microsoft is fighting for its life. In fact, and in stage three, we're going to have one human, 1 million computer chips distributed throughout the environment. By 2020, computer chips will cost one penny. That's the cost of bubble gum wrappers. That's the cost of scrap paper. A penny for each computer chip, which means we'll have them in our clothes, our glasses. We'll have them in the walls. We'll have wall screens. Next time you want to download a movie, you'll simply talk to your glasses and download Casablanca in your glasses.
 
 [00:11:25] Art Bell:  
 It. They actually have prototypes now, don't they?

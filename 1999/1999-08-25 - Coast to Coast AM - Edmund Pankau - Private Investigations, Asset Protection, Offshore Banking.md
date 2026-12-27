@@ -292,7 +292,7 @@ Okay.
 I just wanted to talk about a couple different things. One is, do you need a live cell to make a clone?
 
 [00:28:33] Art Bell:  
-Do you need a live cell to make a clone? No, I don't think so. You need the DNA, and I don't think that has to be taken from a live cell. It's probably it's probably better. I mean, you know, fresher DNA is better DNA.
+Do you need a live cell to make a clone? No, I don't think so. You need the DNA, and I don't think that has to be taken from a live cell. It's probably better. I mean, you know, fresher DNA is better DNA.
 
 [00:28:45] Caller 4 (Joe):  
 Yeah, but.

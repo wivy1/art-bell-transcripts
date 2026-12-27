@@ -2164,7 +2164,7 @@ All right?
 Thanks a lot.
 
 [01:55:27] Art Bell:  
-Take care. All right. You know, what would you do if you had one of those hundred suitcase nukes? Boy, I'm telling you. Local changes, no problem. Be something, huh? On my weird line, you're on the air. Good morning.
+Take care. All right. You know, what would you do if you had one of those 100 suitcase nukes? Boy, I'm telling you. Local changes, no problem. Be something, huh? On my weird line, you're on the air. Good morning.
 
 [01:55:44] Caller 19:  
 Yes, Art. I just call me from Alabama.

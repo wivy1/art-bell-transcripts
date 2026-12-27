@@ -734,7 +734,7 @@ You're my optimist.
 No, I agree. I agree with what he's saying, and this is the technology we've gotten this far. We've backed down from the global destruction of a nuclear war, for example. Now, who knows what we're going to do with the biological weapons?
 
 [00:53:26] Art Bell:  
-Okay, so that means you must know where those hundred suitcase nukes are.
+Okay, so that means you must know where those 100 suitcase nukes are.
 
 [00:53:30] Gregg Braden:  
 Art, what I know is this: whatever happens in our world out there,

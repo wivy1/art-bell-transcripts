@@ -2495,7 +2495,7 @@ Your Japanese fighting fish.
 Yes, sir. Alive, one piece.
 
 [01:48:03] Art Bell:  
-He oh, that's that's like that's like Alien. It's, you know. That must have been truly disgusting to watch.
+He oh, that's that's like Alien. It's, you know. That must have been truly disgusting to watch.
 
 [01:48:11] Caller 71 (Angel Eyes):  
 Yeah, it was. After the water, you know, we had to drain out most of the water for the blood.

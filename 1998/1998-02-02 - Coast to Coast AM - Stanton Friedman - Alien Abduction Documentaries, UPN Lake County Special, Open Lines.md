@@ -1811,7 +1811,7 @@ No.
 Ufologists tend to enlarge their story as time goes on. His has remained basically the same.
 
 [02:44:45] Stanton Friedman:  
-Not to expand it. Find a story that works. Stick with it. What's the point? I mean, look. I don't know. Somebody told me a hundred thousand of those models of his craft.
+Not to expand it. Find a story that works. Stick with it. What's the point? I mean, look. I don't know. Somebody told me 100,000 of those models of his craft.
 
 [02:44:55] Art Bell:  
 I've got one right here. The Testors aircraft saucer. No question about it.
@@ -2093,7 +2093,7 @@ Yeah, I was going to say anybody who thinks that that case has been explained aw
 Phil Klass.
 
 [03:04:40] Stanton Friedman:  
-Well, yeah, his new book targets me. What we're talking about having us do something? He's having was having a voice problem, had some back surgery, and he's got a very hoarse throat, and so he didn't go to the MUFON conference this past year, which he normally does go to, because he could barely talk. That makes it hard to do battle. So, you know, what can I say? Phil and I have been at it for a lot of years. I'll give him credit for something. After all, he made a big deal about the typeface on one of the operational memos he did at the White House. Well, he offered to pay me $100 each for every genuine memo, letter, et cetera, from the right time frame and so forth. In our library, and I spent weeks there, and I was going there anyway. To make a long story short, I came up with twenty out of my files. I knew he wouldn't buy them all because he didn't have signatures; they were carbons, Xerox's of carbons. But I knew I was going to the library, and when I sent him fourteen that had the same typeface, no more than $1,000.
+Well, yeah, his new book targets me. What we're talking about having us do something? He's having was having a voice problem, had some back surgery, and he's got a very hoarse throat, and so he didn't go to the MUFON conference this past year, which he normally does go to, because he could barely talk. That makes it hard to do battle. So, you know, what can I say? Phil and I have been at it for a lot of years. I'll give him credit for something. After all, he made a big deal about the typeface on one of the operational memos he did at the White House. Well, he offered to pay me $100 each for every genuine memo, letter, et cetera, from the right time frame and so forth. In our library, and I spent weeks there, and I was going there anyway. To make a long story short, I came up with 20 out of my files. I knew he wouldn't buy them all because he didn't have signatures; they were carbons, Xerox's of carbons. But I knew I was going to the library, and when I sent him 14 that had the same typeface, no more than $1,000.
 
 [03:05:48] Art Bell:  
 Yeah, I want to ask you about that. I know you guys have had bets for.

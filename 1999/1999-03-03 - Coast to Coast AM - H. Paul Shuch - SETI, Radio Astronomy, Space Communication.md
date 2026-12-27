@@ -1681,10 +1681,10 @@ And that would be to radio@setileague.org.
 Right, got you. I hope that a lot of people will sit back and decide that your effort is a worthy one, and take the few steps that, in many cases, will allow them to become part of this. I mean, it's really if you've got the dish sitting out there, and there are how many are there anyway? C band dishes sitting across America.
 
 [02:18:15] H. Paul Shuch:  
-There were several million sold during the peak of C band technology. The industry was installing a million dishes a year, and that went on for 10 years or so.
+There were several million sold during the peak of C band technology. The industry was installing 1 million dishes a year, and that went on for 10 years or so.
 
 [02:18:23] Art Bell:  
-A million a year, huh?
+1 million a year, huh?
 
 [02:18:25] H. Paul Shuch:  
 Right, and of course, when I moved into my new house up in northern Pennsylvania, nice radio quiet location, good place for radio astronomy, terrible place for receiving off-air TV. So I put in a Ku band digital system, a direct broadcast dish.

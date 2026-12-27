@@ -626,7 +626,7 @@ Oh, I see. To replicate it, yes, I suppose there would be that, but I would thin
 There's a lot of small countries who really don't have a nuclear program.
 
 [00:53:18] Art Bell:  
-So you well, there's a profit motive. Now, you could turn around and resell it to some small country somewhere, Peru, for example. They'd probably like have a nuke. Oh, Castro! Now think what Castro would pay for a nuke. Boy, that's a wonderful thought, Anthony. Trouble is, we all know who he'd use it against. I don't know. I'm trying to give it some thought. There's got to be a use. There's a hundred of them. It's reported out there. And we'll think of something. I appreciate your call, sir. Yep. I found this, so we'll be right back.
+So you well, there's a profit motive. Now, you could turn around and resell it to some small country somewhere, Peru, for example. They'd probably like have a nuke. Oh, Castro! Now think what Castro would pay for a nuke. Boy, that's a wonderful thought, Anthony. Trouble is, we all know who he'd use it against. I don't know. I'm trying to give it some thought. There's got to be a use. There's 100 of them. It's reported out there. And we'll think of something. I appreciate your call, sir. Yep. I found this, so we'll be right back.
 
 [00:54:21] Art Bell:  
 Jim in Las Vegas says, "Hey Art, why not use a Baylis Clockwork Generator on the Cassini Space Probe?" Well, Jim, the problem is the Baylis Clockwork Generator requires somebody to turn the crank. Now, I suppose you could send it out there and hope that as it wound down slowly, some six-fingered alien hand would come along and give it a good crank, but I wouldn't bet on that. On my international line, you're on the air. Good morning.
@@ -2630,7 +2630,7 @@ Anyways, you know we're laughing about it, but this is actually horrendously ser
 Yeah.
 
 [02:23:08] Art Bell:  
-And you just know out of a hundred, one of them's going to turn up in a bad place. Oh, unfortunately,
+And you just know out of 100, one of them's going to turn up in a bad place. Oh, unfortunately,
 
 [02:23:15] Caller 29 (Song):  
 that's the truth. People will be people.
@@ -3188,7 +3188,7 @@ Hi, Art. How are you?
 Okay.
 
 [02:49:47] Caller 34:  
-Say a question on the hundred missing nukes. Yeah. In your opinion, what organization would our country have that would be the most capable of trying to keep track of that type of thing and preventing some kind of disaster?
+Say a question on the 100 missing nukes. Yeah. In your opinion, what organization would our country have that would be the most capable of trying to keep track of that type of thing and preventing some kind of disaster?
 
 [02:50:02] Art Bell:  
 CIA.
@@ -3209,7 +3209,7 @@ Not all of us. I've never felt that way.
 Well, I haven't either, and it seems like we want to cut funds or even dissolve the organization that would be most capable of preventing a disaster.
 
 [02:50:27] Art Bell:  
-Well, I agree with you completely. I don't know what to say. You're absolutely correct. It's a, it's what we're facing. It's again, and I'm not shamelessly plugging my book, or maybe I am, but it's a subject covered in there, very extensively, and I expected it. I didn't quite expect a full hundred suitcase nukes to disappear. I mean, that's a little gross.
+Well, I agree with you completely. I don't know what to say. You're absolutely correct. It's a, it's what we're facing. It's again, and I'm not shamelessly plugging my book, or maybe I am, but it's a subject covered in there, very extensively, and I expected it. I didn't quite expect a full 100 suitcase nukes to disappear. I mean, that's a little gross.
 
 [02:50:51] Caller 34:  
 But in the quickening of technology that you talk about, it seems like the world becomes more dangerous, not less dangerous. And if our best defense and first and best defense would be somebody like the CIA, it seems to me that it's sort of absurd.
@@ -3686,7 +3686,7 @@ Thank you, and good night. So there you have it. Five-eighths, folks. An Area 51
 I really like this song. Can you tell? I'm an ABBA nut. Always have been. It's just something about them. It's something about their harmony. I'm not quite exactly sure what it is, but listen. I don't know. I like girls and I like harmony.
 
 [03:08:38] Art Bell:  
-Would somebody out there please email the people over at the Rogue Market and tell them to somehow fix what's going on? Because when we get a lot of traffic over there, it crashes, and my even now it's crashed my name, and it goes zero zero zero zero, and there's not even a name there. And I, if I was a stockholder, I'd be having a heart attack right now. I think, oh my God, I lost my shirt, but it'll be back later today. They'll get it fixed. Now they need do something to fix that because I don't want to be giving heart attacks to my investors, even if it is just rogue dollars, aren't I? Just checked on the internet, and the bombs used on Hiroshima and Nagasaki were about ten kilotons each. So I don't know how much damage one kiloton would do, but I know I would not want to have a front seat, Ron, in Bellevue, Washington. And then this, for your information, from Mike: the blast from a suitcase nuke would only level a short distance, maybe a square mile. However, the resulting firestorm could take out a city the size of Indianapolis. That is from a Defense Department estimate. You know, I wonder who had these things last. It's not like one or two bombs are gone, but a hundred, a hundred bombs, a hundred suitcase bombs. Come on, one, two, even five, but a hundred. You would think they would notice. How many do you suppose they had stockpiled? What did they have? This great room, like hangar thing, full of suitcases, or what? East of the Rockies, you're on the air.
+Would somebody out there please email the people over at the Rogue Market and tell them to somehow fix what's going on? Because when we get a lot of traffic over there, it crashes, and my even now it's crashed my name, and it goes zero zero zero zero, and there's not even a name there. And I, if I was a stockholder, I'd be having a heart attack right now. I think, oh my God, I lost my shirt, but it'll be back later today. They'll get it fixed. Now they need do something to fix that because I don't want to be giving heart attacks to my investors, even if it is just rogue dollars, aren't I? Just checked on the internet, and the bombs used on Hiroshima and Nagasaki were about ten kilotons each. So I don't know how much damage one kiloton would do, but I know I would not want to have a front seat, Ron, in Bellevue, Washington. And then this, for your information, from Mike: the blast from a suitcase nuke would only level a short distance, maybe a square mile. However, the resulting firestorm could take out a city the size of Indianapolis. That is from a Defense Department estimate. You know, I wonder who had these things last. It's not like 1 or 2 bombs are gone, but 100, 100 bombs, 100 suitcase bombs. Come on, 1, 2, even 5, but 100. You would think they would notice. How many do you suppose they had stockpiled? What did they have? This great room, like hangar thing, full of suitcases, or what? East of the Rockies, you're on the air.
 
 [03:10:37] Caller 42:  
 Yes, morning, Art.
@@ -4040,7 +4040,7 @@ Well, I'll ask you the same question. What do you think the odds are that one of
 Well, if you take a small pocket Geiger counter and start applying know the trunk area of various taxicabs. I think you'll probably find one.
 
 [03:21:28] Art Bell:  
-I would think that. Thank you very much. If they were putting them in suitcases, the obvious use for such a device is stealth. To be able to transport it, it would probably be lined with something that would prevent easy detection, wouldn't you think? I don't know how you do that. Lead-lined suitcase. Well, I don't know what you'd do, but I'm sure anybody ingenious enough to put one kiloton of a nuclear device in something the size of a suitcase would be ingenious enough to figure out a way that detection would be very difficult. I don't know. I know we have a special task force that looks for things like this, but a hundred of them, a hundred. East of the Rockies, you're on the air. Hi.
+I would think that. Thank you very much. If they were putting them in suitcases, the obvious use for such a device is stealth. To be able to transport it, it would probably be lined with something that would prevent easy detection, wouldn't you think? I don't know how you do that. Lead-lined suitcase. Well, I don't know what you'd do, but I'm sure anybody ingenious enough to put one kiloton of a nuclear device in something the size of a suitcase would be ingenious enough to figure out a way that detection would be very difficult. I don't know. I know we have a special task force that looks for things like this, but 100 of them, 100. East of the Rockies, you're on the air. Hi.
 
 [03:22:16] Caller 48 (Chip):  
 Hi, Art, this is Chip, Memphis. How you doing?

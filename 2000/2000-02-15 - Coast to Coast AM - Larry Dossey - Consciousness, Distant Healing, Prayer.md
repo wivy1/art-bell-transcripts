@@ -700,7 +700,7 @@ Let me give you an example of how this works,
 Please.
 
 [01:13:41] Larry Dossey:  
-Let's say you have a hundred test tubes of bacteria,
+Let's say you have 100 test tubes of bacteria,
 
 [01:13:45] Art Bell:  
 Right?

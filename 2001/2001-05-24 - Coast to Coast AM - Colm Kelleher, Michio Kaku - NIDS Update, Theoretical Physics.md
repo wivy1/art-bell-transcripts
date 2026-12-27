@@ -251,7 +251,7 @@ Possibly, but well, let's hope our sensors are delicate enough to pick up the ga
 Well, it's the perfect- It's something we would go to work real hard on. I mean, to get one up there, or to get a bunch of them up there, I'm sure we'd work real hard to make them undetectable. Maybe we can't do that, but I bet we're working on it.
 
 [00:15:55] Michio Kaku:  
-Well, yeah, you know, the original Excalibur program, which was proposed by Edward Teller, you know, my former mentor when I was in school, would require a thousand or so hydrogen bombs orbiting the Earth, and they were. It's called the Excalibur, and it would detonate as a hydrogen bomb and released X-ray lasers. An X-ray pulse would emerge from the satellite to shoot down any warheads.
+Well, yeah, you know, the original Excalibur program, which was proposed by Edward Teller, you know, my former mentor when I was in school, would require 1,000 or so hydrogen bombs orbiting the Earth, and they were. It's called the Excalibur, and it would detonate as a hydrogen bomb and released X-ray lasers. An X-ray pulse would emerge from the satellite to shoot down any warheads.
 
 [00:16:21] Art Bell:  
 I talked to somebody recently, and I just won't say in what field, who had the chance to have dinner with Dr. Teller and a conversation with Dr. Teller, and I asked him about Dr. Teller because I'm curious, and the only thing he said to me was the man is frightening. That's what he said. Scary, frightening.

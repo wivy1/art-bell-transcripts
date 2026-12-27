@@ -1013,7 +1013,7 @@ Yes, it is.
 Okay.
 
 [01:14:14] Glenn Kimball:  
-So these are by the way there are some seven thousand of these particular artifacts.
+So these are by the way there are some 7,000 of these particular artifacts.
 
 [01:14:22] Art Bell:  
 Where did you get this? Was it did this come from above ground? Did this come from underground?

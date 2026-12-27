@@ -979,10 +979,10 @@ Right.
 That's an astounding thing to contemplate, and it would take. You believe? You think the way to go would be millions of wind generators?
 
 [01:08:00] Harry Braun:  
-Ten million is what we need.
+10 million is what we need.
 
 [01:08:01] Art Bell:  
-Ten million. That would be hooked up, I presume, to the grid in all of the places where you would put wind generators because there's good amount of wind, right?
+10 million. That would be hooked up, I presume, to the grid in all of the places where you would put wind generators because there's good amount of wind, right?
 
 [01:08:11] Harry Braun:  
 Well, all through the country, all through the Midwest, and there's good wind sites almost in every state, and you can put wind machines offshore too. But the state-of-the-art systems, you could easily just in the Midwest, you could run the country and much of Europe.
@@ -1316,7 +1316,7 @@ Wow!
 Because it was not the collision of the planes into the building that caused them to collapse. It was the heat from that carbon-based fire that melted the steel and caused the buildings to collapse. Hydrogen could not have done that.
 
 [01:22:49] Art Bell:  
-How much money, Harry, would it cost us roughly to build a million generators of the sort you speak?
+How much money, Harry, would it cost us roughly to build 1 million generators of the sort you speak?
 
 [01:22:57] Harry Braun:  
 $5 trillion.
