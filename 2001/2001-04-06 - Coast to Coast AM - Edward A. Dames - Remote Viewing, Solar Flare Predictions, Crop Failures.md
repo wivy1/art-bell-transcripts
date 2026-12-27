@@ -305,7 +305,7 @@ No, we can't from Alberta.
 Are you kidding me?
 
 [00:28:02] Caller 4 (Mike):  
-No, I try every night.
+No, I try every night, and-
 
 [00:28:03] Art Bell:  
 And you try east of the Rockies, right?
@@ -317,7 +317,7 @@ Yeah. 1-800 ... 0533? Is that the last three numbers?
 No.
 
 [00:28:12] Caller 4 (Mike):  
-Well, I don't have it off the top of my head.
+Well, I don't have it off the top of my head, but I-
 
 [00:28:13] Art Bell:  
 It's 1-800-825-5033.
@@ -878,7 +878,7 @@ That's correct. Mind is outside time and space. Think of it as the fifth dimensi
 Okay, and again, the only thing that I know that you and people just like you struggle with all the time are timelines. They're the most difficult of all to nail down. You say an event will happen, and then a year or two will go by, and you've sort of taken an educated guess at a timeline. And if there are errors in remote viewing, it's not the target, but it's the time of the event.
 
 [01:01:05] Edward A. Dames:  
-The best analogy. That's correct. And the best it is a bugbear for remote viewing. There's one other, but that one is it. But what we can do is very accurately describe the nature of what is coming next. So, for instance, the best analogy would be if one were to look in the distance at a mountain. If one, if you're a remote viewer and you're looking in the distance at a large mountain, you can very accurately describe that mountain, but you may not be able to judge the distance. And then in back of it, you might see another larger feature, and you know that's next after this. So that's a good analogy for the X22 flare that we call the shot across the bow and what's coming next, which is what we call the kill shot.
+The best analogy- that's correct. And the best- it is a bugbear for remote viewing. There's one other, but that one is it. But what we can do is very accurately describe the nature of what is coming next. So, for instance, the best analogy would be if one were to look in the distance at a mountain. If one, if you're a remote viewer and you're looking in the distance at a large mountain, you can very accurately describe that mountain, but you may not be able to judge the distance. And then in back of it, you might see another larger feature, and you know that's next after this. So that's a good analogy for the X22 flare that we call the shot across the bow and what's coming next, which is what we call the kill shot.
 
 [01:01:48] Art Bell:  
 Yep. All right, hold it right there. By the way, 9393 that produced that is behind the sun now should be coming around the mountain or the sun in about 30 days now less. I'm Art Bell. This is Coast to Coast AM.
@@ -1318,8 +1318,20 @@ I read it to my audience. Yes, there was a lady in Moldavia selling bags of huma
 [01:38:11] Edward A. Dames:  
 Right, from the cancer ward.
 
+[01:38:12] Art Bell:  
+It's the truth.
+
+[01:38:13] Edward A. Dames:  
+Mm.
+
 [01:38:13] Art Bell:  
-God, it's from- that's right, from a cancer ward. God, it was awful. Yeah, I read it. I read it.
+God, it's from- that's right, from a cancer ward. God, it was awful.
+
+[01:38:17] Edward A. Dames:  
+Mm.
+
+[01:38:17] Art Bell:  
+Yeah, I read it. I read it.
 
 [01:38:18] Edward A. Dames:  
 But these incidents like these will become increasingly more frequent, and the frequency will match the demise of bovine stock and cattle and cows. And you know, this is real. I wouldn't be saying this. I'm not saying this for shock effect. I'm saying it so people start thinking about changing their diet, changing their life, and looking over the horizon. I mean, really, who would have ever imagined that such a thing would be happening in the UK, in the United Kingdom? That's happening right now.
@@ -1337,10 +1349,16 @@ No, except you.
 But you. But anybody who learns technical remote viewing professionally, and tunes into the future in very specific ways. We'll see things that unconscious is our best friend, and collectively the collective unconscious is our collective best friend. It's always trying to warn us, to trying to help us. Sometimes as individuals, unconscious will percolate up an idea in a dream, saying, "Don't get on that plane," or move, or do something like that, or get out of the house to warn us. And then we, as the night goes on, we wrap this little kernel of truth in a bunch of trash, and by the end of the dream, it's completely disguised. But in remote viewing, you get to hold on to that one little pristine snowball before it starts rolling downhill through the night, picking up all this debris.
 
 [01:39:46] Art Bell:  
-You know, that's very interesting, Ed, because there have been a lot of people-well, maybe not a lot, but quite a number-who have gotten off airplanes because they thought they were going to crash, and by God, the planes crashed, and they felt very guilty, and they had hard lives after that. But they did live. Now, I've always wondered: of the planes that do crash, how many people in that airplane had at least a fleeting thought before it finally took off? You know, I'm not at all comfortable with this. I'd like to get off this plane, but of course they don't do it.
+You know, that's very interesting, Ed, because there have been a lot of people-well, maybe not a lot, but quite a number-who have gotten off airplanes because they thought they were going to crash, and by God, the planes crashed, and they felt very guilty, and they had hard lives after that. But they did live. Now, I've always wondered: of the planes that do crash, how many people in that airplane had at least a fleeting thought before it finally took off? "You know, I'm not at all comfortable with this. I'd like to get off this plane." But of course they don't do it.
 
 [01:40:19] Edward A. Dames:  
-Yeah, well, we'll never know. I understand. One of the reasons that we are putting this Mindazzle kit on the streets for the public worldwide is to fine-tune and hone that natural, intuitive sense that people have, because very, very rapidly you learn how to say, aha, that's what it feels like for my unconscious when it tells me I'm right and when I'm wrong about these basic little targets. And even though you don't use remote viewing professionally, you'll begin to develop a sense internally without going out to the experts or a library.
+Yeah, well, one of the rea-
+
+[01:40:20] Art Bell:  
+We'll never know.
+
+[01:40:22] Edward A. Dames:  
+I understand. One of the reasons that we are putting this Mindazzle kit on the streets for the public worldwide is to fine-tune and hone that natural, intuitive sense that people have, because very, very rapidly you learn how to say, aha, that's what it feels like for my unconscious when it tells me I'm right and when I'm wrong about these basic little targets. And even though you don't use remote viewing professionally, you'll begin to develop a sense internally without going out to the experts or a library.
 
 [01:40:51] Art Bell:  
 Yes.
@@ -1628,7 +1646,7 @@ Indeed. All right, Ed. Hold on. Stay right there. When we come back, we'll begin
 Yes, I am Art Bell, and my guest is General Jamison Johnson. No, not really. I just-it's been so long since I played this that I thought I would do it just so Phil could keep his parodies contemporary. My guest actually is Major Ed Dames, and it's pretty serious stuff, really serious stuff. Cannibalism-that's the word of the night, no question about it. No doubt we'll end up in caves, cannibal caves. Doesn't sound good. It really doesn't. What's ahead for us? Do you want to look ahead? Well, you don't have to look ahead at that stuff. Remember, you can look ahead at other lighter stuff. And there's a new kit out. It's really a neat kit called Mindazzle, and it's only $79.95. So, having said that, in a moment we're going to get you on the phone with Major Ed Dames. Well, Ed, Matt up in Milwaukee, Wisconsin, concentrating on what you've been saying, flippantly asks, "What do we eat when all the worms and all my neighbors are gone?"
 
 [02:07:15] Edward A. Dames:  
-Chlorella and spirulina. That would work if you've got it. Otherwise, I think there's a sect that's called, I see, Breatharians or something like that. People who breathe air and they say they get their food from that sustenance from the air.
+Chlorella and spirulina. That would work if you've got it. Otherwise, I think there's a sect that's called, I see, Aeroliums or something like that. People who breathe air and they say they get their food from that sustenance from the air.
 
 [02:07:32] Art Bell:  
 Yes.
@@ -1637,10 +1655,16 @@ Yes.
 That might be a good practice to take up. I don't know if it works or not, but-
 
 [02:07:38] Art Bell:  
-I don't think so.
+I don't think so. I mean-
 
 [02:07:39] Edward A. Dames:  
-That's a flippant answer because I don't. I don't really know.
+That's a flippant answer-
+
+[02:07:41] Art Bell:  
+You-
+
+[02:07:41] Edward A. Dames:  
+Because I don't. I don't really know.
 
 [02:07:43] Art Bell:  
 Breathe air. That's right. Let them. Let them breathe air. All right. First-time caller line. You're on the air with Major Ed Dames. Hi.
@@ -1754,7 +1778,7 @@ I honestly don't know.
 And with regard to remote influencing, I know there have been some experiments with remote influencing. Some people I've had on have said that they believe it has been done, demonstrated. Do you think it's something ultimately that either we have done or will be able to do?
 
 [02:12:02] Edward A. Dames:  
-The it's I'm researching it now with members of my A-team professionally, psychokinesis, on-call directed psychokinesis. It's our sister science after all. Remote viewing is a passive act.
+The- it's- I'm researching it now with members of my A-team professionally, psychokinesis, on-call directed psychokinesis. It's our sister science after all. Remote viewing is a passive act.
 
 [02:12:20] Art Bell:  
 That's right.
@@ -1778,7 +1802,25 @@ But instead, we were wrecking our own computers, and we were doing it in ways th
 But that would still indicate that remote influencing, though not easily directed, is a real possibility, at least.
 
 [02:13:15] Edward A. Dames:  
-Psychokinesis is real, yes, and there are different modalities and ways of using it. It hasn't been effective. Interestingly, a very synchronicity of work here. Just yesterday, I got an email from my old Russian nemesis slash counterparts, who were in charge of the Russian program, they emailed me and wanted me to come to Russia, really, exactly for this reason, because they're invested. They've had successes in psychotronics and want me to go and evaluate their experiments. The program is probably run by the KGB.
+Psychokinesis is real, yes, and there are different modalities and ways of using it. It hasn't been effective. Interestingly, a very synchronicity of work here. Just yesterday, I got an email from my old Russian nemesis slash counterparts, who were in charge of the Russian program, they emailed me and wanted me-
+
+[02:13:38] Art Bell:  
+No kidding.
+
+[02:13:38] Edward A. Dames:  
+To come to Russia.
+
+[02:13:39] Art Bell:  
+Really?
+
+[02:13:40] Edward A. Dames:  
+Exactly for this reason, because they're investig- they've had successes-
+
+[02:13:44] Art Bell:  
+Figures.
+
+[02:13:44] Edward A. Dames:  
+In psychokinesis and want me to go and evaluate their experiments. The program is probably run by the KGB.
 
 [02:13:49] Art Bell:  
 Probably.
