@@ -410,16 +410,19 @@ What we're talking about is taking two highly complicated businesses, creating t
 Well, you're suggesting that many will fall.
 
 [00:54:17] Catherine Austin Fitts:  
-Well, the you know that one of the questions is: Is this the tip of the iceberg?
-
-[00:54:22] Art Bell:  
-But let me give you an example that's kind of...
+Well, the you know that one of the questions is: Is this the tip of the iceberg? But let me give you an example that's kind of...
 
 [00:54:25] Art Bell:  
 One would presume that the economic difficulties of present day brought him down. In other words, a lot of people suddenly needed liquidity, wanted liquidity that he finally didn't have. So, do you would you agree that's probably what brought all of this crashing down?
 
 [00:54:42] Catherine Austin Fitts:  
-Well, I don't think it was liquidity that it's one of two things. Is likely. It's liquidity that his network didn't have in a situation like this. He's providing cash to the network. The network is ensuring that he makes above market yields, and so his clients get the yields and proceed to finance something that they have no idea is financing, and it all works until the redemptions can't be met.
+Well, I don't think it was liquidity that he- It's one of two things is likely. It's liquidity that his network didn't have.
+
+[00:54:51] Art Bell:  
+Right.
+
+[00:54:51] Catherine Austin Fitts:  
+In a situation like this, he's providing cash to the network. The network is ensuring that he makes above market yields, and so his clients get the yields and proceed to finance something that they have no idea is financing, and it all works until the redemptions can't be met.
 
 So that's one possibility. The other possibility is economic warfare, and that is they're playing this game. As cash flows diminish, there's more and more fighting behind the scenes between various institutions who are keeping this complex game going because remember this is a complex game to keep going, particularly in this kind of environment, and one party pulls the plug on another party. So my question is, is this- you know, is this a war between factions? Because as the bubble dies down, remember all the factions running the covert side of the financial system are going to start competing in the game of musical chairs as the chairs get pulled.
 
@@ -427,10 +430,10 @@ So that's one possibility. The other possibility is economic warfare, and that i
 Okay, they say there's $50 billion ultimately involved in this. Could be more, who knows? But if I understand the whole Ponzi scheme set up correctly, it works until you finally don't have the money to, the liquidity, to meet demands, which no doubt were big during these very difficult times, you know, people were trying to cover this and that, and they asked for their money, and finally he couldn't provide it. I think that scenario is a bit more likely.
 
 [00:56:27] Catherine Austin Fitts:  
-Except for this, and here's why. Here's my big question mark: the Federal Reserve has lent trillions of dollars, trillions of dollars. I mean, right now Bloomberg has a lawsuit against the Fed because they won't disclose collateral on $2 trillion. And
+Right, except for this, and here's why. Here's my big question mark: the Federal Reserve has lent trillions of dollars, trillions of dollars. I mean, right now Bloomberg has a lawsuit against the Fed because they won't disclose collateral on $2 trillion. And we have a Fed-
 
 [00:56:46] Art Bell:  
-We have- So does Fox. Fox Financial also is suing.
+So does Fox. Fox Financial also is suing.
 
 [00:56:50] Catherine Austin Fitts:  
 Right? So we have trillions of dollars, and the Fed has made it clear. You know, we now have a Fed funds rate at 0%, and we have anecdotal information to suggest that the banks are lending to whoever the powers that be say please lend to. So when it comes to printing money, there's an infinite amount of money ready to cover whatever player who really needs it, who's on the inside. So this guy, so in that construct, remember, the $700 billion bailout is over on the administration side. Over on the central bank side, there appears to be an infinite amount of money to deal with whatever problems want to be kept going. And so, if you look at the amount of money that it would have taken for the Fed to ensure that J.P. Morgan or whoever the Madoff bankers are provide to keep the game going, it's there. So the question is, you know, AIG is being protected, but Lehman and Madoff are being thrown overboard. Why?
@@ -592,7 +595,13 @@ Okay, so let's look at that. Let's say that.
 Sounds a little high, but I guess it could be.
 
 [01:19:11] Catherine Austin Fitts:  
-Sounds a little high. I think my guess is that that estimate includes when TV is on and you're doing other things, so you're making dinner or you're getting dressed in the morning and the television is on.
+Sounds a little high. I think my guess is that that estimate includes when TV is on and you're doing other things, so you're making dinner.
+
+[01:19:18] Art Bell:  
+Okay.
+
+[01:19:18] Catherine Austin Fitts:  
+Or you're getting dressed in the morning and the television is on.
 
 [01:19:23] Art Bell:  
 Yeah, that means we're about to get it.
@@ -678,7 +687,7 @@ Well, that's how everybody got to Madoff.
 [01:28:06] Catherine Austin Fitts:  
 Ah,
 
-[01:28:07] Catherine Austin Fitts:  
+[01:28:07] Art Bell:  
 Yeah.
 
 [01:28:08] Catherine Austin Fitts:  
@@ -1121,9 +1130,21 @@ Well, it's a global taxation system. Everybody buys treasury securities and hold
 I guess the big question is, Catherine, do you think that they're going to be able to print enough money and inject it into the right places in the economy to save us from financial Armageddon? And then once they've saved us, if that actually happens, they can pull back that money and have a big bonfire with it somewhere before inflation devours us.
 
 [02:14:59] Catherine Austin Fitts:  
-Well, in theory, yes. I get back. You know, the answer is yes because the military. I mean, if you have sufficient weaponry, and if you have sufficient surveillance technology, you ought to be able to do it as long as you're willing to depopulate when and as necessary. So that's the heart of the slow burn. Yes, you know, I believe it is possible. I'm not saying that that's what's going to happen, but it is as a- as an operational matter and as an economic matter, it's possible. It's not the system that creates the most wealth, but it is the system that makes sure the current people in control remain in control. So, you can run a global taxation system.
+Well, in theory, yes. I get back. You know, the answer is yes because the military. I mean, if you have sufficient weaponry, and if you have sufficient surveillance technology, you ought to be able to do it as long as you're willing to depopulate when and as necessary.
 
-I don't think that ultimately that's where this is going to come out, because I come back. If you go back through history, ultimately systems that become too centralized fail because they're just not healthy enough. They're not intelligent enough. They're not productive enough. And you know the thing we're grappling with is how do we start to evolve to something that's more decentralized and has more health and less perversion, the kind of perversion that comes with highly centralized and manipulated systems. You can't do that unless you face what's really going on,
+[02:15:17] Art Bell:  
+Uh-huh.
+
+[02:15:18] Catherine Austin Fitts:  
+So that's the heart of the slow burn. Yes, you know, I believe it is possible. I'm not saying that that's what's going to happen, but it is as a- as an operational matter and as an economic matter, it's possible. It's not the system that creates the most wealth, but it is the system that makes sure the current people in control remain in control. So, you can run a global taxation system.
+
+I don't think that ultimately that's where this is going to come out, because I come back. If you go back through history, ultimately systems that become too centralized fail because they're just not healthy enough. They're not intelligent enough. They're not productive enough. And you know the thing we're grappling with is how do we start to evolve to something that's more decentralized and has more health and less perversion, the kind of perversion that comes with highly centralized and manipulated systems.
+
+[02:16:26] Art Bell:  
+Mm-hmm.
+
+[02:16:27] Catherine Austin Fitts:  
+You can't do that unless you face what's really going on.
 
 [02:16:31] Art Bell:  
 Larry in Manitoba, Canada. You're on the air with Catherine. Not a lot of time before the break here at the bottom of the hour.
@@ -1191,10 +1212,16 @@ Yeah, I'm in a bit of a powder keg situation. I have a building here in Tacoma t
 Okay, Catherine, what do you know about the beginning movements again of the credit markets? Is it going to start moving again, or you know, as he put it, are they just going to hold on to it no matter what somebody's credit score? The banks are just going to hold on to the money; they're not going to let it go.
 
 [02:22:36] Catherine Austin Fitts:  
-Well, right now the banks are not flowing credit to the economy, and I would not wait to see. I would not wait on the banks. There are tremendous numbers of investors who are unhappy with how they're doing in the stock market through the brokerage community, and the question is will they and can they shift to take up some of the space of the banks pulling out in the local market? So again, if we're shipping all of our capital to Wall Street and it's not coming back, the time has come to pull our capital out and start making markets locally. Can that be done? That- over the last five years, there's been a much larger market developing of individual investors providing this kind of mortgage and real estate financing. And so I would not wait for the banks. I'd start to look for alternative markets locally.
+Well, right now the banks are not flowing credit to the economy, and I would not wait to see. I would not wait on the banks. There are tremendous numbers of investors who are unhappy with how they're doing in the stock market through the brokerage community, and the question is will they and can they shift to take up some of the space of the banks pulling out in the local market? So again, if we're shipping all of our capital to Wall Street and it's not coming back, the time has come to pull our capital out and start making markets locally. Can that be done? That- over the last five years, there's been a much larger market developing of individual investors providing this kind of mortgage and real estate financing. And so I would not wait for the banks. I'd start to look for-
+
+[02:23:31] Art Bell:  
+Mm-hmm.
+
+[02:23:31] Catherine Austin Fitts:  
+Alternative markets locally.
 
 [02:23:33] Art Bell:  
-Well, that's what you've been preaching. Okay, to Seattle and Doug, you're on with Catherine. Good morning.
+Mm-hmm. Well, that's what you've been preaching. Okay, to Seattle and Doug, you're on with Catherine. Good morning.
 
 [02:23:39] Caller 6 (Doug):  
 Yes, good morning. Can you hear me?

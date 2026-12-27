@@ -288,13 +288,55 @@ Okay, I've had this weird - I've had three of these, and the only way I can desc
 Yeah.
 
 [00:34:53] Caller 6:  
-And it's - and, you know, I consider myself - I'm 32 years old. I consider myself a fairly intelligent person and blah, blah, blah, kind of coherent and rational and logical, whatever.
+And it's - and, you know, I consider myself - I'm 32 years old. I consider myself a fairly intelligent person and blah, blah, blah -
+
+[00:34:59] Art Bell:  
+Mm-hmm.
+
+[00:35:00] Caller 6:  
+Kind of coherent and rational and logical, whatever.
 
 [00:35:04] Art Bell:  
 We'll be the judge of that.
 
 [00:35:05] Caller 6:  
-Right, exactly. And I had three of these. One of the most - one of them was so significant. I was in Dallas, Texas, and I had a dream where I was. It was more like a kind of a vision, and I was woken up by someone that came onto my property. Like they had actually trespassed and woke me up out of this very, very, very, very strange dream. And I had had two more where my feet actually flew off the bed. Like they actually, my feet like literally felt like someone literally pushed my feet up. And then I had another one where someone came onto my property again and tapped my window and woke me up out of this dream. It was very, very strange, and I don't want to make a big deal about it.
+Right, exactly.
+
+[00:35:06] Art Bell:  
+Mm.
+
+[00:35:06] Caller 6:  
+And I had three of these. One of the most - one of them was so significant. I was in Dallas, Texas, and I had a dream where I was. It was more like a kind of a vision, and I was woken up by someone that came onto my property.
+
+[00:35:21] Art Bell:  
+Mm-hmm.
+
+[00:35:21] Caller 6:  
+Like they had actually trespassed -
+
+[00:35:24] Art Bell:  
+Mm.
+
+[00:35:24] Caller 6:  
+And woke me up out of this very, very, very, very strange dream.
+
+[00:35:29] Art Bell:  
+Hmm.
+
+[00:35:30] Caller 6:  
+And I had had two more where my feet actually flew off the bed. Like they actually, my feet like literally felt like someone literally pushed my feet up.
+
+[00:35:41] Art Bell:  
+Mm.
+
+[00:35:41] Caller 6:  
+And then I had another one where someone came onto my property again and tapped my window -
+
+[00:35:46] Art Bell:  
+Mm-hmm.
+
+[00:35:47] Caller 6:  
+And woke me up out of this dream. It was very, very strange, and I don't want to make a big deal about it. I just -
 
 [00:35:51] Art Bell:  
 Do you have any scoop marks or other physical manifestations of your experience?
@@ -591,7 +633,13 @@ I met him about five years ago. He actually was my doctor, and I had a very thor
 Wow!
 
 [00:54:05] Ray Kurzweil:  
-Where we're really collaborating, you know, very intensely on what we call these three bridges to radical life extension. And bridge one, which is about two-thirds of the book, is what you can do today to stay healthy, and you can really slow down the aging and disease process a lot more than people realize. And I mean, Dr. Grossman and myself do that ourselves. I had a extensive biological aging test at his clinic, which showed that I'm about 40, even though I'll be 57 in a few weeks, and I'm really not. I would say haven't aged very much in the last 15 years. In many ways, healthier than I was 20 years ago.
+Where we're really collaborating, you know, very intensely on what we call these three bridges to radical life extension. And bridge one, which is about two-thirds of the book, is what you can do today to stay healthy, and you can really slow down the aging and disease process a lot more than people realize. And I mean, Dr. Grossman and myself do that ourselves. I had a extensive biological aging test at his clinic, which showed that I'm about 40, even though I'll be 57 in a few weeks, and I'm really not. I would say haven't aged very much in the last 15 years.
+
+[00:54:45] Art Bell:  
+Do you want to -
+
+[00:54:45] Ray Kurzweil:  
+In many ways, healthier than I was 20 years ago.
 
 [00:54:48] Art Bell:  
 Do you want to live forever?
@@ -912,16 +960,34 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 In the dark, that's where we do business this night with Ray Kurzweil, and he co-authored a book with another guest we've had on called Dr. Terry Grossman, called Fantastic Voyage. And they mean what they say: live longer, live long enough actually to live forever, live long enough to live forever. Now, human beings are traditionally not interested in things that are going to occur long after they're gone. But listen carefully. What they're saying is, you don't have to be gone if you don't want to be. There are ways, even now, to begin the process to slow that down, and if you do enough, to then bring it to a complete halt in your lifetime.
 
 [01:29:47] Art Bell:  
-Gee, you know, during the break, I was thinking of interviewing a machine. Bad enough, right? But maybe by 2029, you'll be listening to your new host, the Talkmaster 500, the talk show host that really is a machine, not a human being at all. And I hadn't considered that. Now I think I'm not as happy. Anyway,
+Gee, you know, during the break, I was thinking of interviewing a machine. Bad enough, right? But maybe by 2029, you'll be listening to your new host, the Talkmaster 2500, the talk show host that really is a machine, not a human being at all. And I hadn't considered that. Now I think I'm not as happy. Anyway,
 
 [01:30:10] Ray Kurzweil:  
-Well, you know, actually, what's really going to happen is we're going to merge with our machines. I mean, in Fantastic Voyage, we talk about the third bridge, which is nanotechnology, and the killer app is nanobots or nanorobots. We'll be able to send millions of them into the capillaries of your brain. They'll keep you healthy from inside your body by killing pathogens and so forth. But they'll also communicate with your biological neurons and actually extend our intelligence, so that even biological humans like you and I will be enhancing our technology through this very intimate integration with our technology. And it's the nature of non-biological intelligence that it basically doubles in power every year, whereas our biological intelligence is fixed. So ultimately, when we get to the 2030s, it's going to be the non-biological portion of our intelligence that predominates.
+Well, you know, actually, what's really going to happen is we're going to merge with our machines. I mean, in -
+
+[01:30:18] Art Bell:  
+Yes.
+
+[01:30:18] Ray Kurzweil:  
+Fantastic Voyage, we talk about the third bridge, which is nanotechnology, and the killer app is nanobots or nanorobots. We'll be able to send millions of them into the capillaries of your brain. They'll keep you healthy from inside your body by killing pathogens and so forth. But they'll also communicate with your biological neurons and actually extend our intelligence, so that even biological humans like you and I will be enhancing our technology through this very intimate integration with our technology. And -
+
+[01:30:51] Art Bell:  
+Mm.
+
+[01:30:52] Ray Kurzweil:  
+It's the nature of non-biological intelligence that it basically doubles in power every year, whereas our biological intelligence is fixed. So ultimately, when we get to the 2030s, it's going to be the non-biological portion of our intelligence that predominates.
 
 [01:31:07] Art Bell:  
 The non-biological portion. In other words, by then we're more. That's another way of saying we're more machine than man.
 
 [01:31:14] Ray Kurzweil:  
-Right, but it's also important to understand that the nature of machine is going to be different. Right now, when you say machine, you think of something that's much less sophisticated, less complicated, less subtle, less supple than, say, a human being. The nature of a machine is going to change. Machines will actually be as subtle and as intelligent and as complex and deep and funny as humans.
+Right, but it's also important to understand that -
+
+[01:31:16] Art Bell:  
+That's pretty important.
+
+[01:31:16] Ray Kurzweil:  
+The nature of machine is going to be different. Right now, when you say machine, you think of something that's much less sophisticated, less complicated, less subtle, less supple than, say, a human being. The nature of a machine is going to change. Machines will actually be as subtle and as intelligent and as complex and deep and funny as humans.
 
 [01:31:38] Art Bell:  
 Oh wait! And funny? Did you say?
@@ -1248,7 +1314,13 @@ Now I'm going to maybe just tie a couple of things together here. I've noticed i
 Right.
 
 [01:58:08] Caller 10 (Andy):  
-And here's a comparison here. As you turn your conventional radio dial up from a lower frequency, as you turn it at the same rate, the frequency comes at you faster. Now, in the movie 2001: A Space Odyssey, the apes were using the tool, the bone, to attack the other apes.
+And here's a comparison here. As you turn your conventional radio dial up from a lower frequency, as you turn it at the same rate, the frequency comes at you faster.
+
+[01:58:23] Art Bell:  
+Mm-hmm.
+
+[01:58:25] Caller 10 (Andy):  
+Now, in the movie 2001: A Space Odyssey, the apes were using the tool, the bone, to attack the other apes.
 
 [01:58:34] Art Bell:  
 Right.
@@ -1257,10 +1329,10 @@ Right.
 And they tossed the bone up, and that bone became the rib of that orbiting space station.
 
 [01:58:41] Art Bell:  
-Okay, you're going to have to rush to it here.
+Okay, you're going to have to rush to it here now.
 
 [01:58:42] Caller 10 (Andy):  
-Okay, yep. Now, what I'm getting at here is, you know, as time goes on, technology exponentiates. That seems to be, you know, that's a given. Now, in the movie 2001, where they've sped up in the craft and they're going light speed, and the guy winds up in the room with his grandfather, or that grandfatherly being of himself, and that child offspring. The three of them were in the room, in that room together, as if time had sped up. Like everything I understand in the cosmos is circular.
+Okay, yep. Now, what I'm getting at here is, you know, as time goes on, technology exponentiates. That seems to be, you know, that's a given. Now, in the movie 2001, where they've sped up in the craft and they're going light speed, and the guy winds up in the room with his grandfather, or that grandfatherly being of himself, himself, and that child offspring. The three of them were in the room, in that room together, as if time had sped up. Like everything I understand in the cosmos is circular.
 
 [01:59:26] Art Bell:  
 And how you're relating all of that to all of this?
@@ -1449,10 +1521,10 @@ Gentle people, have you read the book Warp Speed A Plus?
 No.
 
 [02:17:25] Caller 12:  
-The book discusses.
+The book discusses -
 
 [02:17:26] Ray Kurzweil:  
-I'm sorry, I didn't say.
+I'm sorry, I didn't hear the -
 
 [02:17:28] Caller 12:  
 The separation of soft and regenerative biochemistry from hard chemistry.
@@ -1470,7 +1542,7 @@ Warp Speed A Plus.
 And also discusses how socialized automation shall fund socialized biochemistry, and is automationism shall fund biochemistryism.
 
 [02:17:56] Art Bell:  
-Ray, is that making sense to you?
+Ray? That make any sense to you?
 
 [02:17:59] Ray Kurzweil:  
 I'm not familiar with the book, but I'm not sure what the question is.
