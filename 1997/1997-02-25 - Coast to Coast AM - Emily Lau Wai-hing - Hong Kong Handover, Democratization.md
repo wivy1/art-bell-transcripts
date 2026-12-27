@@ -1768,8 +1768,11 @@ Let me get my radio real quick.
 [02:41:06] Art Bell:  
 All right, turn that sucker off.
 
-[02:41:08] Art Bell:  
-Okay. Okay.
+[02:41:08] Caller 22:  
+Okay.
+
+[02:41:09] Art Bell:  
+Okay.
 
 [02:41:10] Caller 22:  
 I talked to you earlier this evening about Steven Gibbs. The reason why I... This was before your show.
@@ -1982,10 +1985,16 @@ I was wondering if you could tell me. I'm from Oroville, California.
 Oroville, all right.
 
 [02:48:23] Caller 26 (Beverly):  
-Uh huh. My name is Beverly, and I get you on KPAY. Right. And I was wondering if you could tell me the best time in the early morning to see Hale-Bopp.
+Uh huh. My name is Beverly, and I get you on KPAY.
+
+[02:48:28] Art Bell:  
+Right.
+
+[02:48:29] Caller 26 (Beverly):  
+And I was wondering if you could tell me the best time in the early morning to see Hale-Bopp.
 
 [02:48:37] Art Bell:  
-About right now.
+Hale-Bopp? About right now.
 
 [02:48:38] Caller 26 (Beverly):  
 About right now?
@@ -1994,7 +2003,7 @@ About right now?
 Yep.
 
 [02:48:40] Caller 26 (Beverly):  
-Oh, good. I'll go out and see it.
+Oh, good. I'll go out and see it. I enjoy it so good.
 
 [02:48:41] Art Bell:  
 Go look a little bit north of east and about 30 degrees above the horizon, and if you see a fuzzy star, then go get a pair of binoculars or something and take a good look-see and see if you can see the tail.

@@ -1532,22 +1532,25 @@ Clear day, and we got this really eerie wind out of the east. I mean, usually, y
 Yes.
 
 [03:27:17] Caller 6 (Dave):  
-And I'll tell you, I just cried like a baby. Well, you know,
+And I'll tell you, I just cried like a baby. I don't know. It-
 
 [03:27:21] Art Bell:  
-I didn't mention it to Doctor Greer, but I have talked. I've talked to some people, sir, who were in the hospital with their loved one, and I talked to a lady who told me a story that I will never ever forget. She was actually she was crying. She was with a person who was dying, and she leaned over the person to hug them. And at that moment, you know, the heart monitor went to flat line, and the person died. Actually, as she was hugging them, and she felt the person or the essence of the person actually move through her. I will never forget that call. You would have had to have heard the way it was described to understand it. But oh God, it was amazing.
+Well, you know, I didn't mention it to Doctor Greer, but I have talked. I've talked to some people, sir, who were in the hospital with their loved one, and I talked to a lady who told me a story that I will never ever forget. She was actually she was crying. She was with a person who was dying, and she leaned over the person to hug them. And at that moment, you know, the heart monitor went to flat line, and the person died. Actually, as she was hugging them, and she felt the person or the essence of the person actually move through her. I will never forget that call. You would have had to have heard the way it was described to understand it. But oh God, it was amazing.
 
 [03:28:14] Caller 6 (Dave):  
 Eerie. I mean, like on Valentine's Day in '94, we buried my dad in Fort Logan Cemetery, Vietnam veteran, been in the Air Force for a number of years. I mean, I just I could not believe it. It was very strange.
 
 [03:28:29] Art Bell:  
-Well, thank you. It's not really that strange. It's strange, I guess, to consider because it's not something that we talk about and consider every day. But it's not really that strange, sir. And I really believe, despite my skepticism, as you hear on the radio, as you heard me lean on the good doctor. I really do believe that we have an existence that absolutely goes beyond the physical body, and that there is a place we go after death? And what the hell happened to this spoon? I'm telling you right now. I expected that is not what I expected. I was thinking it was going to curl up, you know, the way spoonbender spoons do. But instead, the damn thing straightened. It was pretty curly, you know, typical spoon curly, and now it's straighter. This is this is I don't know. This is kind of freaky. This is really weird. I almost wish I hadn't tried it, but I couldn't resist. Wildcard line, you're on the air. Hello. KQMS, right
+Well, thank you. It's not really that strange. It's strange, I guess, to consider because it's not something that we talk about and consider every day. But it's not really that strange, sir. And I really believe, despite my skepticism, as you hear on the radio, as you heard me lean on the good doctor. I really do believe that we have an existence that absolutely goes beyond the physical body, and that there is a place we go after death? And what the hell happened to this spoon? I'm telling you right now. I expected that is not what I expected. I was thinking it was going to curl up, you know, the way spoonbender spoons do. But instead, the damn thing straightened. It was pretty curly, you know, typical spoon curly, and now it's straighter. This is this is I don't know. This is kind of freaky. This is really weird. I almost wish I hadn't tried it, but I couldn't resist. Wildcard line, you're on the air. Hello.
+
+[03:29:48] Caller 7:  
+KQMS, Redding, California.
 
 [03:29:49] Art Bell:  
-in California. Oh, what a way to wind up a week.
+Oh, what a way to wind up a week.
 
 [03:29:52] Caller 7:  
-Isn't that great? Listen, about all these shootings.
+Isn't that great? Listen, about all these shootings-
 
 [03:29:55] Art Bell:  
 Did you do this spoon thing?
@@ -1562,10 +1565,10 @@ You did do it, didn't you?
 Well, remember, don't forget. If you ask for things, they happen.
 
 [03:30:06] Art Bell:  
-So be careful what you ask for. Yeah,
+So be careful what you ask for.
 
 [03:30:09] Caller 7:  
-that's old occult saying. Anyways, I. Yes.
+Yeah, that's old occult saying. Anyways, I- Yes?
 
 [03:30:14] Art Bell:  
 No, I'm just you know.
@@ -1574,7 +1577,7 @@ No, I'm just you know.
 Hey, this is my dime, buddy. You're supposed to be listening to me, not staring at the spoon.
 
 [03:30:21] Art Bell:  
-It's. I try to keep it on the line. It costs you more money that way.
+It's- I try to keep you on the line. It costs you more money that way.
 
 [03:30:25] Caller 7:  
 You're pretty good at it too.
@@ -1583,19 +1586,25 @@ You're pretty good at it too.
 Anyway, what? Where were you going?
 
 [03:30:29] Caller 7:  
-About these shootings and the other heinous things that have been happening in our society.
+About these shootings and the-
+
+[03:30:32] Art Bell:  
+Yes.
+
+[03:30:32] Caller 7:  
+Other heinous things that have been happening in our society.
 
 [03:30:34] Art Bell:  
 Yes, churches, schools.
 
 [03:30:36] Caller 7:  
-Yeah, the dragging of the black guy, which is really gross.
+Yeah, the dragging of the black guy, which is really gross. You know.
 
 [03:30:39] Art Bell:  
-The day trader, you name it, we could just go on and on. I know.
+The day trader, you name it, we could just go on and on and on...
 
 [03:30:43] Caller 7:  
-I, I like what I'll do is I will gather, medium. You know, pictures from magazines and stuff, talking about it, and I apply myself to the incidences psychically.
+I know. I, I, like, what I'll do is I will gather media, you know, pictures from magazines and stuff, talking about it, and I apply myself to the incidences psychically.
 
 [03:30:55] Art Bell:  
 Yes.

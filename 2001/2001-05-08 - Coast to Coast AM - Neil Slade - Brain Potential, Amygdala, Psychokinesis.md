@@ -2051,7 +2051,13 @@ Well, all right. Let me modify what you just said a little bit. You, of course, 
 Yeah.
 
 [02:50:04] Art Bell:  
-That I did, and that I haven't done for quite a while. Another thought I've had is there is said to be a collective consciousness, right?
+That I did.
+
+[02:50:05] Neil Slade:  
+Yeah.
+
+[02:50:05] Art Bell:  
+And that I haven't done for quite a while. Another thought I've had is there is said to be a collective consciousness, right?
 
 [02:50:17] Neil Slade:  
 Like what the 16-year-old kid clicked into?
@@ -2108,46 +2114,76 @@ Yeah,
 Bringing rain where there was none, that sort of thing, immediately obvious. But something I thought a little trickier, a little perhaps more useful down the line for all of us. I don't know if that kind of thing could be done, but if it could, millions of minds might be able to do it. Just a thought. All right, Wildcard Line, you're on the air with Neil Slade. Hello.
 
 [02:53:25] Caller 10:  
-Well, good morning, Neil. You were mentioning the solar plexus in the last hour. I just caught the end of it there. Yeah, I was wondering. Every once in a while, actually, quite frequently, it just started maybe a year and a half ago. I get this pressure right in the exactly in the solar plexus region. It feels almost exactly like someone is just taking their finger and pushing it back. And I don't think it's indigestion. And I have no idea. I'm not familiar with these subjects. Does that mean anything? Or you're saying something about it connects or the energy levels or something connects there? Have you ever heard that before?
+Well, good morning, Neil. You were mentioning the solar plexus in the last hour. I just caught the end of it there.
+
+[02:53:31] Neil Slade:  
+Yeah.
+
+[02:53:31] Caller 10:  
+I was wondering. Every once in a while, actually, quite frequently, it just started maybe a year and a half ago. I get this pressure right in the exactly in the solar plexus region. It feels almost exactly like someone is just taking their finger and pushing it back. And I don't think it's indigestion. And I have no idea. I'm not familiar with these subjects. Does that mean anything? Or you're saying something about it connects or the energy levels or something connects there? Have you ever heard that before?
 
 [02:54:00] Neil Slade:  
 I can't say that anyone's you know asked me about that specific thing before. And you know, just tonight we started tossing around this idea of the of you know this enteric brain and the second brain. So, it would hard it'd be hard for me to make you know a sort of personal diagnosis and any kind of general statement.
 
 [02:54:24] Caller 10:  
-Okay, and on the clicking the amygdala, I guess is how you say. You were on with Ian, and you did the same. You explained it the same way to him, but I think at the end of it, are you supposed to push the energy out forward through your forehead? Wasn't that one of the things you mentioned? Or
+Okay, and on the clicking the amygdala, I guess is how you say. You were on with Ian, and you did the same. You explained it the same way to him, but I think at the end of it, are you supposed to push the energy out forward through your forehead? Wasn't that one of the things you mentioned? Or-
 
 [02:54:43] Neil Slade:  
-Yeah,
+Yes.
 
 [02:54:44] Caller 10:  
 It. For me?
 
 [02:54:45] Neil Slade:  
-Yes, it was. I have a diagram in the Frontal Lobes Supercharge book as well. What you want to do is project the energy that's moving into the frontal lobes out back out to universe, completing the circuit. If you don't complete the circuit, you sort of become like a plugged up toilet, as it were. And all life energy is is you know when the environment is healthy, you have a circulation of energy.
+Yes.
+
+[02:54:45] Caller 10:  
+Okay.
+
+[02:54:46] Neil Slade:  
+It was. I have a diagram in the Frontal Lobes Supercharge book as well. What you want to do is project the energy that's moving into the frontal lobes out back out to universe, completing the circuit. If you don't complete the circuit, you sort of become like a plugged up toilet, as it were. And all life energy is is you know when the environment is healthy, you have a circulation of energy.
 
 [02:55:21] Art Bell:  
 Right.
 
 [02:55:22] Neil Slade:  
-And when the amygdala is clicked backwards, you're thinking me. You're thinking ego. You're thinking what's good for me? What's going to help me? Okay, what's going to make me feel good? Okay, well you have to grow beyond that. You're just an infant if you're just sucking in energy. The mature frontal lobes, adult, projects energy. It's. I like to think of the human system like a tube, for example. Okay, energy comes in the tube, and then it leaves the tube, and the circulation is what makes the human energy system vibrant because it's moving. If you plug up the hole, if you plug up one end of the tube and the energy doesn't leave the tube, it becomes stagnant and it becomes a non-moving thing, and the circulation ends, and that's the end of it. Okay, so you've got to project the energy out of the system, so circulation goes in a circular pattern, goes from universe into you and then back out to universe again, and it's very easily to visualize this as a beam of light leaving the frontal lobes, or you know any kind of projection that is going from you back out to universe. Okay,
+And when the amygdala is clicked backwards, you're thinking me. You're thinking ego. You're thinking what's good for me? What's going to help me? Okay, what's going to make me feel good? Okay, well you have to grow beyond that. You're just an infant if you're just sucking in energy. The mature frontal lobes, adult, projects energy. It's. I like to think of the human system like a tube, for example. Okay, energy comes in the tube, and then it leaves the tube, and the circulation is what makes the human energy system vibrant because it's moving. If you plug up the hole, if you plug up one end of the tube and the energy doesn't leave the tube, it becomes stagnant and it becomes a non-moving thing, and the circulation ends, and that's the end of it. Okay, so you've got to project the energy out of the system, so circulation goes in a circular pattern, goes from universe into you and then back out to universe again, and it's very easily to visualize this as a beam of light leaving the frontal lobes, or you know any kind of projection that is going from you back out to universe.
 
 [02:57:00] Art Bell:  
-I think I've got it. Time for one more, at least. First-time caller line. You're on the air with Neil Slade. Hi.
+Okay, I think I've got it. Time for one more, at least. First-time caller line. You're on the air with Neil Slade. Hi.
 
 [02:57:06] Caller 11 (Yvonne):  
-Hi. This is Yvonne from Arcata, California. Yes. KGOE. I just had a quick comment. Somebody called earlier and mentioned something about spontaneous combustion as sort of a backfire if you do it wrong. Right. I thought that. As
+Hi. This is Yvonne from Arcata, California.
+
+[02:57:10] Art Bell:  
+Yes.
+
+[02:57:10] Caller 11 (Yvonne):  
+KGOE. I just had a quick comment. Somebody called earlier and mentioned something about spontaneous combustion as sort of a backfire if you do it wrong.
+
+[02:57:20] Art Bell:  
+Right.
+
+[02:57:21] Caller 11 (Yvonne):  
+I thought that spontaneous-
 
 [02:57:23] Art Bell:  
-A possibility.
+Or as a possibility.
 
 [02:57:25] Caller 11 (Yvonne):  
-As a possibility. Right. Well, my understanding was is that they finally figured out that possibly spontaneous combustion had to do with something called a wicking process. Have you heard about that?
+As a possibility.
+
+[02:57:26] Art Bell:  
+Right.
+
+[02:57:27] Caller 11 (Yvonne):  
+Well, my understanding was is that they finally figured out that possibly spontaneous combustion had to do with something called a wicking process. Have you heard about that?
 
 [02:57:39] Art Bell:  
-Wicking? No, I don't think I have, Neil.
+Wicking? No, I don't think I have. Neil?
 
 [02:57:41] Neil Slade:  
-No.
+Nope.
 
 [02:57:41] Art Bell:  
 What? What is that, hon?
@@ -2156,13 +2192,19 @@ What? What is that, hon?
 Well, I'm not too good at describing it, but my understanding is that it has something to do with sort of an internal kind of a- Oh, you know what? I'm going to let it go at that. Someone out there who knows what I'm talking about, please call in and explain it better than I possibly could. Thanks, Art.
 
 [02:58:04] Art Bell:  
-Yeah, you're very welcome.
+All right. Yeah, you're very welcome.
 
 [02:58:05] Neil Slade:  
-But we were highly speculative on our own. Indeed, explanation of what.
+Well, we were highly speculative on our own-
+
+[02:58:08] Art Bell:  
+Indeed.
+
+[02:58:08] Neil Slade:  
+Explanation of what...
 
 [02:58:11] Art Bell:  
-Indeed, however, it's not that wild because if you can really generate the kinds of voltages and current that set that newspaper in that video on the website on fire, then I don't know. That's not so wild, in my opinion. But who am I? You've got to see that video, and I want to say that one more time for those who have joined the program late. If you want to see something that, I guess you've either got to believe that everything we're talking about tonight is real after you see the video, or you've got to believe it's some kind of hoax or magic, or it's one of the two. Either everything is real, or it's a trick, some kind of horrible trick, and it's been investigated, and it doesn't seem to be a trick. So that leads you back to the former. East of the Rockies, you're on the air with Neil Slade. Hello.
+Indeed. However, however, it's not that wild because if you can really generate the kinds of voltages and current that set that newspaper in that video on the website on fire, then I don't know. That's not so wild, in my opinion. But who am I? You've got to see that video, and I want to say that one more time for those who have joined the program late. If you want to see something that, I guess you've either got to believe that everything we're talking about tonight is real after you see the video, or you've got to believe it's some kind of hoax or magic, or it's one of the two. Either everything is real, or it's a trick, some kind of horrible trick, and it's been investigated, and it doesn't seem to be a trick. So that leads you back to the former. East of the Rockies, you're on the air with Neil Slade. Hello.
 
 [02:59:14] Caller 12:  
 Hello. This question is for Neil Slade.
