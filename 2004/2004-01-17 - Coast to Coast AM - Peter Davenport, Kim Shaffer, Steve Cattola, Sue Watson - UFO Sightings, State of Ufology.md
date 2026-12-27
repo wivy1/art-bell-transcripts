@@ -249,7 +249,7 @@ At its lowest point, it was probably a good guesstimation would be it was probab
 Okay.
 
 [00:19:13] Art Bell:  
-Well, listen, I Kim, you've done us and the nation a great service by getting the video. Good going.
+Well, listen, I, Kim, you've done us and the nation a great service by getting the video. Good going.
 
 [00:19:21] Kim Shaffer:  
 Thank you, sir.

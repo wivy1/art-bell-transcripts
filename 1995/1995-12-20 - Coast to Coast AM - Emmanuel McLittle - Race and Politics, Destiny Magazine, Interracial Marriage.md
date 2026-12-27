@@ -152,7 +152,7 @@ I remember
 Nothing really there that held me back.
 
 [00:17:56] Art Bell:  
-Yeah, I remember Emmanuel when I was young and lived in the Northeast, and we would ride through on the train areas of really rough areas of the Bronx and so forth. And I would look at the tenements there, and I would say, "Why would to myself? Why would anybody stay there? Why wouldn't they run away? Why wouldn't they grab their family and every penny every penny they could, you know, get their hands on and head for the hills?" Well,
+Yeah, I remember, Emmanuel, when I was young and lived in the Northeast, and we would ride through on the train areas of really rough areas of the Bronx and so forth. And I would look at the tenements there, and I would say, "Why would to myself? Why would anybody stay there? Why wouldn't they run away? Why wouldn't they grab their family and every penny every penny they could, you know, get their hands on and head for the hills?" Well,
 
 [00:18:28] Emmanuel McLittle:  
 Well, they don't because they are told that there's nowhere else to be. They don't because we are constantly told as blacks that there is a world out there that does not welcome us. We are given all kinds of illusions that actually create a psychological prison around those areas that we designate ourselves to live in. You see?

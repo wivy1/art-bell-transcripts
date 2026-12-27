@@ -1007,7 +1007,7 @@ Well, whatever it was, it cut the light down as it went, David. That's pretty we
 It is weird, and you know that's another theme that shows up in some of these accounts that people will have a nightlight, or you know sometimes there's light reflected in the mirror, and these things seem to be able to block them out or partially block them out sometimes.
 
 [01:56:15] Art Bell:  
-All right. I think this is Kel. Kel is that correct? Kel.
+All right. I think this is Kel. Kel, is that correct? Kel.
 
 [01:56:21] Caller 10 (Kel):  
 Yes, sir.

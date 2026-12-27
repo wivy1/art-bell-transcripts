@@ -853,7 +853,7 @@ The Bob-
 I have heard a number of-
 
 [01:30:07] Art Bell:  
-All right, I Victor, I have interviewed Bob Lazar. He basically contends that over a period of time he worked on several craft at Area S-4.
+All right, I, Victor, I have interviewed Bob Lazar. He basically contends that over a period of time he worked on several craft at Area S-4.
 
 [01:30:16] Victor:  
 Yes.

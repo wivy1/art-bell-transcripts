@@ -221,7 +221,7 @@ Let Let us go back to before what I just read. This began for you as it began as
 Right.
 
 [00:39:42] Art Bell:  
-It's lightning. It's terrifying. Absolutely terrifying, and I must confess, confess Albert, I have still, I can't get past the terror.
+It's lightning. It's terrifying. Absolutely terrifying, and I must confess, confess, Albert, I have still, I can't get past the terror.
 
 [00:39:53] Albert Taylor:  
 Yeah.

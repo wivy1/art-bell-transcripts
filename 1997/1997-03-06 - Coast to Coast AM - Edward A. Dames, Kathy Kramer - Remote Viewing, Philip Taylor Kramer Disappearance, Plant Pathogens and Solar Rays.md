@@ -2058,7 +2058,7 @@ Yes, sir.
 I'm. I was on a little bit ago. This is Terry in Reno.
 
 [02:54:34] Art Bell:  
-Reno, you Terry, you're not allowed to call back. Actually, you double broke rule: you get one call per night, and you especially only get one call on the first-time caller line. So we'll talk to you tomorrow. Wildcard line, you're on the air. Hi.
+Reno, you, Terry, you're not allowed to call back. Actually, you double broke rule: you get one call per night, and you especially only get one call on the first-time caller line. So we'll talk to you tomorrow. Wildcard line, you're on the air. Hi.
 
 [02:54:51] Caller 17 (Dana):  
 Hi, Art. It's Dana in Tennessee.

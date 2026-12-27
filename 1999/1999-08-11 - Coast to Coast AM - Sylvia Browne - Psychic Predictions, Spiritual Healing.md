@@ -263,7 +263,7 @@ To know literally when the time is and to literally leave.
 That's right. And every doctor, anybody who's ever attended people, not just myself, which I've certainly done a lot of, but anybody in the medical field, for anything, has actually seen this occur with some people. And we talk about mind over matter, but we don't really listen to it that much. And it really is. I'm going to will myself to go, and thereby simply release myself from this mortal coil, or very much like a person getting out of a car.
 
 [00:26:36] Art Bell:  
-Let me tell you a little story that a listener told me, and you tell me if this means anything to you. But this was a young lady whose mother was dying, and she was with her in the hospital, Sylvia. And when her mother died, or just before her mother died, she literally threw herself over her mother, hugged her, and was holding her at the exact moment of death, and she swore to me up and down Sylvia, that she felt her mother move
+Let me tell you a little story that a listener told me, and you tell me if this means anything to you. But this was a young lady whose mother was dying, and she was with her in the hospital, Sylvia. And when her mother died, or just before her mother died, she literally threw herself over her mother, hugged her, and was holding her at the exact moment of death, and she swore to me up and down, Sylvia, that she felt her mother move
 
 [00:27:09] Sylvia Browne:  
 Pass through her.

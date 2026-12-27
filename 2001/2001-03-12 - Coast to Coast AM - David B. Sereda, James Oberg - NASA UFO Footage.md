@@ -2083,7 +2083,7 @@ But why did you bring urine up as a well?
 Because I think in one of your emails to me, I mentioned a urine dump. I do think NASA also said it.
 
 [02:39:42] James Oberg:  
-David, you just David, you can't get anything straight.
+David, you just, David, you can't get anything straight.
 
 [02:39:44] David B. Sereda:  
 I got emails from you, James. I got about probably 20 or 30 emails from you, somewhere around there. Maybe, maybe two.

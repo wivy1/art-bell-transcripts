@@ -443,7 +443,7 @@ All right, back now to my guest Lawrence in West Virginia. Okay, Lawrence, we're
 Okay.
 
 [00:22:10] Art Bell:  
-All right. I didn't know you had videotaped Lawrence. Is there a way we can get copies of those?
+All right. I didn't know you had videotaped, Lawrence. Is there a way we can get copies of those?
 
 [00:22:21] Lawrence Notts:  
 Well, probably. I don't have nothing to copy them up with myself. But

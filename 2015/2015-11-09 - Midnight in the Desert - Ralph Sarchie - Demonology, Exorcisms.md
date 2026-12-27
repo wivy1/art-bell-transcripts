@@ -695,7 +695,7 @@ Well, you're still echoey, but go ahead.
 Well, I'm sorry about the connection. I thought it was better, but I wanted to ask your guest. Hello, Ralph. I wanted to ask your guest if he knew that about one of your guests earlier on your new show that told the story that Father Malachi Martin had been a contract agent for the Central Intelligence Agency.
 
 [01:23:05] Art Bell:  
-That's fact. Yes, let me investigate that right now. Indeed, I had a man on Ralph who said that in France, Father Malachi had been dispatched by the CIA in some way to retrieve an object at a dinner, as a matter of fact. And I wonder if you'd ever heard that that he had had any contacts at all with the CIA.
+That's fact. Yes, let me investigate that right now. Indeed, I had a man on, Ralph, who said that in France, Father Malachi had been dispatched by the CIA in some way to retrieve an object at a dinner, as a matter of fact. And I wonder if you'd ever heard that that he had had any contacts at all with the CIA.
 
 [01:23:39] Ralph Sarchie:  
 Well, yeah, but to tell you the truth, Father Martin has never really wow gone into that detail with me. But like I said, Art, after the documentary, I was put in the path of certain people who were very close to Father Martin that I was not aware of. Father Martin had a way of keeping his friends separate from one another, which is a pretty smart tactic if you really think about it.

@@ -205,7 +205,7 @@ Boy, is that a whole different, very important question?
 It's extremely important, and but
 
 [00:29:57] Art Bell:  
-But just Linda, just for a second, stick with this.
+But just, Linda, just for a second, stick with this.
 
 [00:30:00] Linda Moulton Howe:  
 That was the work he was doing with Paulina when they found this.

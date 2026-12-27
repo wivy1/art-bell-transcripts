@@ -302,7 +302,7 @@ Yes.
 And suddenly they slam the door. They slam the door. As if nothing, you know, for those
 
 [00:37:01] Art Bell:  
-Yeah, for those Richard, for those people out there who have been shaking their heads and saying, Ah, come on, a face on Mars, ah, come on, or whatever. This has affirmed by mainstream science, as projected by you 17 years ago. Now we know what's probable on Europa. Jim Forbes said it as well. Mainstream science says, Oh yes, this is probably where life is going to be found, and they're absolutely ruling out going there. The headshakers have got to slow down and go, huh?
+Yeah, for those, Richard, for those people out there who have been shaking their heads and saying, Ah, come on, a face on Mars, ah, come on, or whatever. This has affirmed by mainstream science, as projected by you 17 years ago. Now we know what's probable on Europa. Jim Forbes said it as well. Mainstream science says, Oh yes, this is probably where life is going to be found, and they're absolutely ruling out going there. The headshakers have got to slow down and go, huh?
 
 [00:37:33] Richard C. Hoagland:  
 We're talking a mission. See these two discovery missions that they canceled. These and and they didn't technically cancel them, they just didn't accept them. NASA's discovery program, so-called, is an effort at gold and faster, better, cheaper, quicker, that kind of thing.

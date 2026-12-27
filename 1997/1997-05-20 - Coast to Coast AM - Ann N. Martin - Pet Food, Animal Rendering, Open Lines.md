@@ -1404,7 +1404,7 @@ Next question. Ann, when you go to the store, there are there's a wide variety o
 No, no. I mean, what is in that? If you check the labels, the labels of the cheap ones and the labels of the expensive ones, there's very little difference in the ingredients used. Read labels.
 
 [01:19:27] Art Bell:  
-When when Ann is your book going? Well, you said September. Where is it going to be available?
+When when, Ann, is your book going? Well, you said September. Where is it going to be available?
 
 [01:19:34] Ann N. Martin:  
 It'll be available all over the U.S. and Canada. It's being published by NewSage Press in Portland, Oregon.

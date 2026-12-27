@@ -1911,7 +1911,7 @@ I know it's not my voice.
 That sounds nothing like Barbara.
 
 [02:14:33] Art Bell:  
-Huh? Well. Gee. Another woman in the house. Do you, do Barbara, do you have any sense of how many spirits are currently occupying your home?
+Huh? Well. Gee. Another woman in the house. Do you, do, Barbara, do you have any sense of how many spirits are currently occupying your home?
 
 [02:14:48] Barbara McBeath:  
 I. I think that there's at least three.
