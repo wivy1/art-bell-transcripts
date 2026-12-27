@@ -2056,7 +2056,7 @@ Right.
 We were actually at one point. There was a. You know how you buzz someone with an aircraft. I've done this before too, playing around with people. Sure. They did it to us. Sure. They did. We never got. We never got one of them to. I'll use the term loosely to land ever. We were hoping that might happen, but it did not happen. But it we got real close.
 
 [02:37:21] Art Bell:  
-Well, you remember you and I were discussing the ranch that Nids sponsors and what it would take to get one to land, and you remember you mentioned a mother and a child.
+Well, you remember you and I were discussing the ranch that NIDS sponsors and what it would take to get one to land, and you remember you mentioned a mother and a child.
 
 [02:37:35] Edward A. Dames:  
 As the years went by, we began to realize that we were being dealt with like not only as children but almost monkeys, as a very primitive race. And so, using technical remote viewing, we could get behind the agendas of these visitors. Let's call them.

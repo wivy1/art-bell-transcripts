@@ -2945,7 +2945,7 @@ Yes.
 Please move up a megacycle.
 
 [02:16:24] Art Bell:  
-Move up a mega cycle?
+Move up a megacycle?
 
 [02:16:25] Caller 40 (Dan):  
 You'll come in better.

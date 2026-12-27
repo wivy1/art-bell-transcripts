@@ -928,7 +928,7 @@ That's correct. Now, luckily, again, this pathogen does not seem to affect phyto
 I believe it is true that most of the oxygen that we get actually does come from the ocean, doesn't it? As opposed to the trees, I don't know what the breakdown is. Yeah, I think it's about 10 percent
 
 [01:27:45] Ed Dames:  
-That. But you better be glad that now we're affecting the oceans. What's killing a lot of the phytoplankton in the ocean are is the ozone, is increased UV B, a short wave ozone. So we're still going to have an aggravated problem with phytoplankton. But I don't think we're going to lose all of it.
+That. But you better be glad that now we're affecting the oceans. What's killing a lot of the phytoplankton in the ocean are is the ozone, is increased UVB, a short wave ozone. So we're still going to have an aggravated problem with phytoplankton. But I don't think we're going to lose all of it.
 
 [01:28:04] Art Bell:  
 All right, Ed. Can I take the gloves off with you for a second? I've got a fax in front of me, and it's going to let you come back with a hard answer, I would think. Art, if you wanted to, if you want to know who perpetrated the Hale-Bopp hoax, you need look no further than your guest tonight. Who else would have had the motive? Who had the most to gain from Courtney's falling on his face. Who was your guest's main competitor? Who was stealing your guest's thunder? Who else could hide it from Courtney and everybody else? They note you were in Hawaii. You told us that. I've seen this bandied about on the internet, so I thought I'd let you answer it directly.
