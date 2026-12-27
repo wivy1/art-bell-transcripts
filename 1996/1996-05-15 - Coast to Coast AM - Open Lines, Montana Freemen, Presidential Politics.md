@@ -140,10 +140,10 @@ They are.
 Yes, we have probably more nighttime coverage in the state of Montana than any radio program in existence, and so not only do the Freemen listen, but the FBI listen as well. So if you have some ideas,
 
 [00:27:52] Caller 2 (Ed):  
-Well, I don't know if they can call or not, but maybe they could give some kind of a signal, you know, that they're listening to our bell, and that. Okay. Well, my
+Well, I don't know if they can call or not, but maybe they could give some kind of a signal, you know, that they're listening to Art Bell, and that.
 
 [00:28:04] Art Bell:  
-Guess is, my guess is that the FBI has cut their phone line so that the only communication they can have is with the FBI.
+Okay. Well, my guess is, my guess is that the FBI has cut their phone line so that the only communication they can have is with the FBI.
 
 [00:28:14] Caller 2 (Ed):  
 Ah.
@@ -199,10 +199,10 @@ So it's real. Okay.
 Okay. Well, that's really all I wanted to know. Thanks.
 
 [00:30:32] Art Bell:  
-All right. Thank you. What it is? Different question. I've got a videotape that purports to have a real picture of a chupacabra. Video. We'll see. I'll be watching it in the morning. If there really is, if it really is there, you know, I will get a still and get it to you. Wildcard line, you're on the air. Hello. All
+All right. Thank you. What it is? Different question. I've got a videotape that purports to have a real picture of a chupacabra. Video. We'll see. I'll be watching it in the morning. If there really is, if it really is there, you know, I will get a still and get it to you. Wildcard line, you're on the air. Hello.
 
 [00:30:59] Caller 4 (Dale):  
-Right, Dale from Tacoma.
+Art, Dale from Tacoma.
 
 [00:31:00] Art Bell:  
 Hi, Dale.
@@ -522,11 +522,8 @@ That's right. That's right. They cannot stand rebellion. We know that.
 [00:50:04] Art Bell:  
 Well, I don't think that you can let an example of we've got guns and so you can't touch us. They can't really let that stand.
 
-[00:50:11] Unknown Speaker 1:  
-No.
-
-[00:50:12] Caller 10 (Kate):  
-No.
+[00:50:11] Caller 10 (Kate):  
+No. No.
 
 [00:50:12] Art Bell:  
 They just can't.
@@ -826,10 +823,10 @@ And you know that I understand. Hard luck. Sometimes it takes people a little bi
 So then, if you were in charge, you'd basically tell them, "Look, come out peacefully, or there's going to be a very dynamic entry."
 
 [01:02:03] Caller 14:  
-Exactly. All
+Exactly. And I-
 
 [01:02:04] Art Bell:  
-Right. All right, sir. Listen, I've got to run. We're at a break. I what you've said is clear, and maybe we ought to be surveying the audience on that generally this morning. Has it gone long enough, folks? Is it time for the FBI and ATF to move in? Are they not subject to the same laws that all of us are? And if you were hold to, if you decided you were going to hold off the police with guns, what do you think the police would do in your town? We'll be right back.
+All right. All right, sir. Listen, I've got to run. We're at a break. I- What you've said is clear, and maybe we ought to be surveying the audience on that generally this morning. Has it gone long enough, folks? Is it time for the FBI and ATF to move in? Are they not subject to the same laws that all of us are? And if you were hold to, if you decided you were going to hold off the police with guns, what do you think the police would do in your town? We'll be right back.
 
 [01:03:16] Art Bell:  
 Top of the morning, everybody. Now 271 affiliates strong. This is Coast to Coast AM. It's good to be here. It's an amazing thing to me. You know, we're going to be celebrating 300 radio stations before very long, and that blows me away. It really, really blows me away. Radio, great solution. Art set up large video screens around the Freemen compound and broadcast Al Gore speeches continuously 24 hours a day. And when they finally fall asleep, walk in and take them. That's Madison, Wisconsin, Mike. There seems to be no doubt that the Freemen broke the law and should be arrested. But don't you think they ought to be arrested by local, county, or state authorities, as the crimes are not federal in nature? Well, yes, they are. Don't you think the public might be more supportive of the authorities if other criminals, who wear federal badges, were prosecuted instead of being rewarded? Yeah. Dear Art, thought you'd like to know that during a discussion about Harp last Monday night with Dr. John Brasmussen, the diagnostic supervisor from Phillips Labs in charge of HARP, he said in front of witnesses that ham radio operators were heating up the ionosphere when they're transmitting because there were thousands of them, all transmitting globally, as he put it. I stated ham operators were only allowed 1,200 watts max. The antennas weren't pointed vertical but rather horizontally to bounce the signals to their destination. As a former ham, I think the ARRL and all ham operators need to know that the HARPies are trying to put the blame for what they're going to do or about to do to the ionosphere on us. What do you think? Richard in Glennallen, Alaska. Yes, siree, sir. I agree with you. This guy's one card or two cards short of a full deck. I don't know where the hell he gets off saying this kind of thing. It's ridiculous. Of course, hams transmit globally, but they don't transmit with antennas designed to put a narrow bandwidth, intense signals into one particular portion of the ionosphere. So I don't know where this guy's getting off. This scares me because if they're really trying to pass the buck, as it were, for what they're about to do, that means they're about to do something serious. We better keep an eye on them. East of the Rockies, you're on the air. Hi.
@@ -1201,10 +1198,10 @@ Well, no problem. I just wanted to say something now that I got that out of the 
 Okay.
 
 [01:25:41] Caller 21:  
-There
+Um.
 
 [01:25:42] Art Bell:  
-Probably is.
+There probably is.
 
 [01:25:43] Caller 21:  
 Yeah. Well, with most of us. But one thing that you said just a few minutes ago was that you felt that there was like a growing paranoia.
@@ -1867,19 +1864,31 @@ And I would like for you to point out to Charlie next time he calls that Sherman
 All right, all right, thank you, sir, Jacksonville, Florida. Yeah, can you imagine if Hitler had won? What would that be like? If the Nazis had eventually ruled the world, it would indeed be a very different place, wouldn't it? Horrible, absolutely horrible. West of the Rockies, you're on the air. Top of the morning.
 
 [01:58:21] Caller 33 (Louis):  
-Well, good morning, Art. This is Louis in Tacoma. Hi. Hi. Well, you know, somebody asked a question about that chupacabra and why, particularly, goat blood or sheep blood?
+Well, good morning, Art. This is Louis in Tacoma.
+
+[01:58:23] Art Bell:  
+Hi.
+
+[01:58:24] Caller 33 (Louis):  
+Hi. Well, you know, somebody asked a question about that chupacabra and why, particularly, goat blood or sheep blood?
 
 [01:58:33] Art Bell:  
 Yes.
 
 [01:58:34] Caller 33 (Louis):  
-And it just came to me that it would be. I wonder if it goes back to even when they used to use goats and sheep for sacrificial
+And it just came to me that it would be. I wonder if it goes back to even when they used to use goats and sheep for sacrificial-
 
 [01:58:43] Art Bell:  
-Lambs
+Lambs.
 
 [01:58:43] Caller 33 (Louis):  
-Purposes. Yeah, back in that time, and if trooper copper was just something that might have escaped from a demonic realm, that maybe it was just something that Satan is kind of like using, or actually just let loose only as a prelude to something else that might be coming, and so that we wouldn't really be shocked by.
+Purposes. Yeah.
+
+[01:58:44] Art Bell:  
+Mm-hmm.
+
+[01:58:45] Caller 33 (Louis):  
+Back in that time, and if chupacabra was just something that might have escaped from a demonic realm, that maybe it was just something that Satan is kind of like using, or actually just let loose only as a prelude to something else that might be coming, and so that we wouldn't really be shocked by.
 
 [01:59:10] Art Bell:  
 Maybe it's Satan's way of saying, "I'm here."
@@ -2077,10 +2086,10 @@ I have, and I'm not ridiculing them. They the ones that aggravated me are the on
 Well, I don't know that that's really true. This is what the media tells us, and that's all I know. That's all you know. That's all really anybody knows. I haven't seen their paperwork. I have studied the common law, and the common law, for instance, I beat three tickets in the last two years right here in St. Joseph without having to go to court because I bring lawful process to an unlawful court.
 
 [02:06:54] Art Bell:  
-Yeah, but at least you're doing it. You're doing it as you just suggested. The Freemen ought to be doing it, not hold up with guns.
+Yeah, but at least you're doing it. You're doing it as you just suggested. The Freemen ought to be doing it, not holed up with guns.
 
 [02:07:02] Caller 35 (Gary):  
-But I'm trying to let well enough alone. See, I could. Well, they're not hold. I'm not talking about holding up with guns now. I'm talking about common law process.
+But I'm trying to let well enough alone. See, I could- Well, they're not hold- I'm not talking about holding up with guns now. I'm talking about common law process.
 
 [02:07:10] Art Bell:  
 I understand.
@@ -3070,7 +3079,7 @@ No,
 I replayed the analysis two nights ago.
 
 [02:53:33] Caller 48 (Sally):  
-God, I see here
+God, I- See, here we-
 
 [02:53:35] Art Bell:  
 On this program.
@@ -3079,22 +3088,28 @@ On this program.
 KSFO doesn't carry you until midnight.
 
 [02:53:38] Art Bell:  
-That's when I did it. You weren't listening. Now,
+That's when I did it. You weren't listening.
 
 [02:53:41] Caller 48 (Sally):  
-Please
+Now, please tell me.
 
 [02:53:41] Art Bell:  
-Tell me. Actually, actually, I did it at one in the morning.
+Actually, actually, I did it at one in the morning.
 
 [02:53:44] Caller 48 (Sally):  
-Please tell me. I'm Burning the candle at both ends.
+Please tell me.
+
+[02:53:45] Art Bell:  
+Uh-
+
+[02:53:46] Caller 48 (Sally):  
+I'm burning the candle at both ends.
 
 [02:53:47] Art Bell:  
-Uh huh. Well, what you keep me awake
+Uh huh. Well, what it did is that-
 
 [02:53:49] Caller 48 (Sally):  
-At night, it's your fault.
+You keep me awake at night, it's your fault.
 
 [02:53:50] Art Bell:  
 They absolutely have verified my materials being extraterrestrial.
@@ -3313,10 +3328,10 @@ Well, it's the truth. They can't exist around that.
 They can't exist around the truth.
 
 [03:06:28] Caller 52:  
-No. Do
+No.
 
 [03:06:29] Art Bell:  
-You think they only attack goats that tell lies?
+Do you think they only attack goats that tell lies?
 
 [03:06:34] Caller 52:  
 I think chupacabras are running around in people's tightly twisted minds.
