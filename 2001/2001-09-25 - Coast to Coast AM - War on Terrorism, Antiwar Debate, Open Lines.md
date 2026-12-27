@@ -476,19 +476,31 @@ This I don't know, but in any case, it was in this context that I learned she wa
 Yeah, you better not give out.
 
 [00:26:57] Caller 3 (Al):  
-Yeah, yeah, I shouldn't name that name. Okay, let's just say the project lead for the first for IBM for the first computer chip, he was there for the in Cincinnati when they designed the computer system for the American phone telephone system.
+Yeah, yeah, I shouldn't name that name. Okay, let's just say the project lead for the first for IBM for the first computer chip, he was there for the in Cincinnati when they designed the computer system for the American phone telephone system, which is-
 
 [00:27:11] Art Bell:  
-Yes, this is all relatively amazing, not relevant. But
+Yes, but this is all relatively-
+
+[00:27:12] Caller 3 (Al):  
+Amazing.
+
+[00:27:13] Art Bell:  
+Not relevant.
 
 [00:27:13] Caller 3 (Al):  
-Okay, the bottom line is this: those jets are flown from the ground, as are our spacecraft, unmanned ones. The more successful.
+But okay, the bottom line is this: those jets are flown from the ground, as are our spacecraft, unmanned ones. The more successful ones.
 
 [00:27:21] Art Bell:  
-Well, they all begin on the ground, right?
+Well, they all begin on the ground.
 
-[00:27:24] Caller 3 (Al):  
-They all they take them off and they land them. Yes. Of course, I wouldn't want to get on a plane that didn't have a pilot and a copilot. But apparently, none of the panic buttons on any of those four jets was pushed, indicating that they were being hijacked. That's a little peculiar. But if that's not enough, all the black boxes were disconnected. Apparently,
+[00:27:23] Caller 3 (Al):  
+Right. They all- they take them off and they land them.
+
+[00:27:26] Art Bell:  
+Yes.
+
+[00:27:26] Caller 3 (Al):  
+Of course, I wouldn't want to get on a plane that didn't have a pilot and a copilot. But apparently, none of the panic buttons on any of those four jets was pushed, indicating that they were being hijacked. That's a little peculiar. But if that's not enough, all the black boxes were disconnected. Apparently,
 
 [00:27:43] Art Bell:  
 Not if you pull the pilot and co-pilot out of their seats, and you fly the plane yourself. Then that doesn't happen.

@@ -572,7 +572,19 @@ That's right.
 So and things are really changing. So these are pretty interesting stories. I just, you know, I wondered how really concerned about all of this. You, I mean, do you think it's a terminal, ultimate, terminal issue for the world's population if something is not done?
 
 [00:43:50] Mark McLaughlin:  
-Ultimately, yes. But the most important thing to think about is that we've been, you know, producing these emissions for a long period of time. The carbon age has been going on for quite a long time. So we've paid our we've put and pumped a lot of gases into the atmosphere. And the one thing I think it's important for us to understand that the to address this issue will be a multi generational thing, and it will also have to be an international community effort. This isn't the kind of thing. It's you knock out a coal plant here, and you knock out an oil refinery there, and okay, everything's looking rosy. It's going to take time to turn it around. Yep. But the beautiful thing about it, if you think about it, Art. I mean, addressing these emissions, first of all, will not change the CO2 concentration, will not change the possibility for global warming and those ramifications. But the immediate benefits will be healthier air and less health issues impacted by air pollution.
+Ultimately, yes. But the most important thing to think about is that we've been, you know, producing these emissions for a long period of time. The carbon age has been going on for quite a long time. So we've paid our we've put and pumped a lot of gases into the atmosphere. And the one thing I think it's important for us to understand that the to address this issue will be a multi generational thing, and it will also have to be an international community effort. This isn't the kind of thing. It's you knock out a coal plant here, and you knock out an oil refinery there, and okay, everything's looking rosy. It's going to take time to turn it around.
+
+[00:44:35] Art Bell:  
+Yep.
+
+[00:44:36] Mark McLaughlin:  
+But the beautiful thing about it, if you think about it, Art. I mean, addressing these emissions, first of all, will not change the CO2 concentration, will not change the possibility for global warming and those ramifications. But the immediate benefits will be healthier air and less health issues-
+
+[00:44:56] Art Bell:  
+Of course.
+
+[00:44:56] Mark McLaughlin:  
+Impacted by air pollution.
 
 [00:44:57] Art Bell:  
 Of course. There's a lot of that. I was in Las Vegas earlier in the day, and in Las Vegas, it's a bowl. You know, it's a pollution pot. If the conditions are right, and they've got an inversion going on right now, an air inversion, and what's to be seen there is incredible. The air hanging over the city is seen from a distance is a dark brown cloud, and I mean dark brown. That's what I saw earlier today. So

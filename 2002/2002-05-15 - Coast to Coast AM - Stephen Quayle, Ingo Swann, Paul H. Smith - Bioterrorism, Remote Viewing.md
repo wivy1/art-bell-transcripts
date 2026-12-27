@@ -1412,7 +1412,25 @@ Laser light is coherent light. It's light that's shifted from a random sort of t
 Sure. Sure.
 
 [02:40:03] Ingo Swann:  
-And when you talk about the power of prayer and super consciousness and things can change the future, it's true. But it has to some of it has to become coherent. Mm-hmm. And this begins at the individual level. You have to agree to be coherent with other people in terms of this. And if you can't agree with that, then it doesn't become coherent. And of course, we're socially engineered to think in terms of non-coherency, because it's to the advantage of a few to encourage that view. So our social, our worldwide social enclaves are- you can't say they're all coherent with each other, can you?
+And when you talk about the power of prayer and super consciousness and things can change the future, it's true. But it has to some of it has to become coherent.
+
+[02:40:14] Art Bell:  
+Mm-hmm.
+
+[02:40:15] Ingo Swann:  
+And this begins at the individual level. You have to agree to be coherent with other people-
+
+[02:40:22] Art Bell:  
+Mm-hmm.
+
+[02:40:22] Ingo Swann:  
+In terms of this. And if you can't agree with that, then it doesn't become coherent. And of course, we're socially engineered to think in terms of non-coherency-
+
+[02:40:35] Art Bell:  
+Mm-hmm.
+
+[02:40:35] Ingo Swann:  
+Because it's to the advantage of a few to encourage that view. So our social, our worldwide social enclaves are- you can't say they're all coherent with each other, can you?
 
 [02:40:46] Art Bell:  
 No.

@@ -611,25 +611,61 @@ Well, actually, I was just opening them.
 Uh huh. Well, when you get on and you get on the web, take a look at the photograph I took in the desert. It's absolutely awesome.
 
 [00:38:11] Caller 11:  
-Yeah, I'm a truck driver. Okay. I have had the occasion to pull atomized aluminum out of the suburbs of Chicago, going to Morton Thiokol.
+Yeah, I'm a truck driver.
+
+[00:38:15] Art Bell:  
+Okay.
+
+[00:38:16] Caller 11:  
+I have had the occasion to pull atomized aluminum out of the suburbs of Chicago, going to Morton Thiokol.
 
 [00:38:25] Art Bell:  
 Morton Thiokol was out here. Well, the rocket thing was out here in the desert. The one that blew up. Remember that?
 
 [00:38:30] Caller 11:  
-Right. They have some places in Utah also. Mm hmm. And atomized aluminum is used to stabilize the flame front, and it's used in the solid rocket engines of the shuttle.
+Right. They have some places in Utah also.
+
+[00:38:37] Art Bell:  
+Mm hmm.
+
+[00:38:39] Caller 11:  
+And atomized aluminum is used to stabilize the flame front, and it's used in the solid rocket engines-
+
+[00:38:49] Art Bell:  
+Mm-hmm.
+
+[00:38:49] Caller 11:  
+Of the shuttle.
 
 [00:38:49] Art Bell:  
 Yes.
 
 [00:38:51] Caller 11:  
-Now I was not aware that Hughes had a patent. Apparently they do. Evidently they do. But it does not surprise me that they are using atomized aluminum to in their jet fuels because this would stabilize the flame front for the compressors.
+Now I was not aware that Hughes had a patent.
+
+[00:38:59] Art Bell:  
+Well, apparently they do.
+
+[00:39:00] Caller 11:  
+Evidently they do. But it does not surprise me that they are using atomized aluminum to in their jet fuels because this would stabilize the flame front for the compressors in turbine engines.
 
 [00:39:18] Art Bell:  
 Well, I'm not sure. Listen, I'm not sure that they're doing it. Nobody's sure that they're doing it. It's suggested because they found rainwater. You know, unless you actually go up there into what's called a chemtrail, the only other way you can do it is the way he said he did it. That's what he said. If you recall last night, that they analyzed rainwater that came through these chemtrails, and they found what seven times the amount of aluminum they should have.
 
 [00:39:43] Caller 11:  
-Correct. But let's assume that they were using aluminum, atomized aluminum, just as Morton Thiokol called it, to stabilize the flame front on the compressors of jet engines. Might be. This would increase the output of the jet engine and make it more efficient.
+Correct. But let's assume that they were using aluminum, atomized aluminum, just as Morton Thiokol did-
+
+[00:39:55] Art Bell:  
+Mm-hmm.
+
+[00:39:56] Caller 11:  
+To stabilize the flame front on the compressors of jet engines.
+
+[00:40:00] Art Bell:  
+Might be.
+
+[00:40:01] Caller 11:  
+This would increase the output of the jet engine and make it more efficient.
 
 [00:40:06] Art Bell:  
 It might.
