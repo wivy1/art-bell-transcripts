@@ -902,13 +902,31 @@ Yes, I agree. I think if you look at the reincarnation research carefully, it re
 Of course.
 
 [01:08:14] Melvin Morse:  
-And you know, so what we're dealing with is you know children who are recalling past lives, and then people like Dr. Stevenson rigorously investigate these, and find out that sure enough, quite frequently they do report, you know, true past lives that seemingly they would have no way of knowing.
+And you know, so what we're dealing with is you know children who are recalling past lives, and then people like Dr. Stevenson rigorously investigate these, and find out that sure enough, quite frequently they do report, you know, true past lives that seemingly they would have no way of knowing. And-
 
 [01:08:32] Art Bell:  
-Sometimes doing it in other languages, Doctor. Yeah, exactly. How do you account for that?
+Sometimes doing it in other languages, Doctor. Is there-
+
+[01:08:36] Melvin Morse:  
+Yeah, exactly.
+
+[01:08:36] Art Bell:  
+How do you account for that?
 
 [01:08:37] Melvin Morse:  
-And you know, we'll just add some more credence to that research as you know, someone as skeptical as Carl Sagan made the comment that such information was at least worthy of further yes investigation. Yes. Okay. So, but look at this research carefully, and you find that there are well-documented cases in which two children remember the same past life, or one child remembering what they think is one past life, when actually analyzed very carefully, is two or three stories spliced into one. You know, these kinds of anomalies really make it more likely that we're tapping into sources and memories that are outside of our body, and that people are just mistakenly thinking that's a past life.
+And you know, we'll just add some more credence to that research as you know, someone as skeptical as Carl Sagan made the comment that such information was at least worthy of further-
+
+[01:08:53] Art Bell:  
+Yes.
+
+[01:08:53] Melvin Morse:  
+Investigation.
+
+[01:08:54] Art Bell:  
+Yes.
+
+[01:08:55] Melvin Morse:  
+Okay. So, but look at this research carefully, and you find that there are well-documented cases in which two children remember the same past life, or one child remembering what they think is one past life, when actually analyzed very carefully, is two or three stories spliced into one. You know, these kinds of anomalies really make it more likely that we're tapping into sources and memories that are outside of our body, and that people are just mistakenly thinking that's a past life.
 
 [01:09:35] Art Bell:  
 Yes, so that would suggest, though, that your life, for example, Dr. Morse's life, once it's over, remains in some realm, as some sort of complete record that occasionally somebody can tap into,
@@ -2237,13 +2255,22 @@ Oh, but Doctor, you know I listen to you, and you're such a contradiction in so 
 Well,
 
 [02:37:28] Art Bell:  
-You're a living, breathing, walking contradiction.
+You're a living-
 
-[02:37:31] Art Bell:  
-I mean, what of what?
+[02:37:29] Melvin Morse:  
+Yeah.
+
+[02:37:30] Art Bell:  
+Breathing, walking contradiction. I mean, what- of what-
 
 [02:37:32] Melvin Morse:  
-It's hard for me. I will admit, Art. I think you've done an excellent job of bringing out my own ambivalence with this material.
+It's hard for me.
+
+[02:37:33] Art Bell:  
+Of what use-
+
+[02:37:33] Melvin Morse:  
+You know, I will admit, Art. I think you've done an excellent job of bringing out my own ambivalence with this material.
 
 [02:37:39] Art Bell:  
 Yes,
@@ -2255,19 +2282,43 @@ It does go against my grain. It's hard for me to accept this on an emotional lev
 I know. I really appreciate, though, you're nevertheless just giving the hard, cold facts and not going beyond that. That's tough.
 
 [02:37:54] Melvin Morse:  
-It is. It's very difficult to you know to make the leap and say that there's some kind of life after death. I just I don't know. It just it.
+It is. It's very difficult to you know to make the leap and say that there's some kind of life after death. I just- I don't know. It just- it-
 
 [02:38:03] Art Bell:  
-I know. All right, first-time caller line. You're on the air with Dr. Melvin Morse. Hi.
+Hmm. I know.
+
+[02:38:05] Melvin Morse:  
+You know.
+
+[02:38:05] Art Bell:  
+All right, first-time caller line. You're on the air with Dr. Melvin Morse. Hi.
 
 [02:38:09] Caller 8:  
-Good evening, Art, and Doctor. Yes. I am the son of two ordained ministers, and obviously was brought up very spiritual and with religion, etc. And I have had two near-death experiences. One when I was 26 years old, and the other when I was 42. I would like to endorse 99% of what the good doctor has said this evening about all the experiences, the tunnel, the light, hearing what people are saying, etc. I think where the point that I wanted to make was when I came back on both occasions, it gave me a much, much greater appreciation of life.
+Good evening, Art.
+
+[02:38:10] Art Bell:  
+Good evening.
+
+[02:38:10] Caller 8:  
+And Doctor.
+
+[02:38:11] Melvin Morse:  
+Yes.
+
+[02:38:12] Caller 8:  
+I am the son of two ordained ministers, and obviously was brought up very spiritual and with religion, etc. And I have had two near-death experiences. One when I was 26 years old, and the other when I was 42. I would like to endorse 99% of what the good doctor has said this evening about all the experiences, the tunnel, the light, hearing what people are saying, etc. I think where the point that I wanted to make was when I came back on both occasions, it gave me a much, much greater appreciation of life.
 
 [02:38:49] Melvin Morse:  
 Yes.
 
 [02:38:50] Caller 8:  
-And I am not looking forward to death. However, I have to tell you, I do not fear death at all. Yeah. Matter of fact, there is a scripture that says, you know, I put before you life and death. Therefore, choose life. And I have learned to appreciate life more than I think I ever could if I had not had those experiences. And one of those experiences allowed me to meet my father, who had deceased, and speak.
+And I am not looking forward to death. However, I have to tell you, I do not fear death at all.
+
+[02:38:57] Melvin Morse:  
+Yeah.
+
+[02:38:57] Caller 8:  
+Matter of fact, there is a scripture that says, you know, I put before you life and death. Therefore, choose life. And I have learned to appreciate life more than I think I ever could if I had not had those experiences. And one of those experiences allowed me to meet my father, who had deceased, and speak.
 
 [02:39:15] Melvin Morse:  
 Now, are you listening to this, Art?
@@ -2276,16 +2327,16 @@ Now, are you listening to this, Art?
 No, I'm listening.
 
 [02:39:17] Melvin Morse:  
-Emphasizing the importance of living life.
+He's emphasizing the importance of living life.
 
 [02:39:21] Art Bell:  
 I'm listening.
 
 [02:39:21] Caller 8:  
-Yes, and but
+Yes, and I- the other-
 
 [02:39:22] Art Bell:  
-But by percentage, how many people get to have this experience that we're getting so excited about?
+But, but, but, but by percentage, how many people get to have this experience that we're getting so excited about?
 
 [02:39:29] Caller 8:  
 Well, Art, here's something-

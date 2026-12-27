@@ -1339,7 +1339,25 @@ Please do.
 Robert Raith was a writer, a freelance writer, who, after nine days, after nine days of having this hell in my house and having my life torn apart, I left the country. I left the United States. I went to Canada, because I didn't want my friends, my family, to continue to be harassed. They were burning effigies in their lawns. They were, you know, screaming at them on the phone. They were there were trucks driving through people's yards. I mean, you name it. Even during that time, there were some people hurt. They were physically beat up by people. But I decided I'm not going to put people through this. I'm going to get out of here.
 
 [01:55:54] Art Bell:  
-While how wait wait doctor, all the commotion you just talked about could only come if the news was out but good.
+Why all the-
+
+[01:55:54] Jonathan Reed:  
+So I left-
+
+[01:55:55] Art Bell:  
+How- wait, wait, Doctor.
+
+[01:55:58] Jonathan Reed:  
+Mm-hmm.
+
+[01:55:58] Art Bell:  
+All the commotion you just talked about-
+
+[01:56:00] Jonathan Reed:  
+Mm-hmm.
+
+[01:56:00] Art Bell:  
+Could only come if the news was out but good.
 
 [01:56:05] Jonathan Reed:  
 Well, the news was out enough so that all of my friends were now being threatened.
