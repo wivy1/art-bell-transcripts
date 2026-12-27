@@ -724,10 +724,10 @@ I'm from Detroit.
 And I'm 54 years old. And by the way, how old is Emmanuel?
 
 [01:11:29] Emmanuel McLittle:  
-Forty-seven.
+47.
 
 [01:11:29] Art Bell:  
-Forty-seven.
+47.
 
 [01:11:29] Caller 2:  
 Oh, okay, good.

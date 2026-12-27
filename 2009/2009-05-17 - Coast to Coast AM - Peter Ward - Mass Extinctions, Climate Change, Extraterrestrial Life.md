@@ -1108,7 +1108,7 @@ Good to hear you again, Art. Been listening since '87.
 Yeah, been around a long time.
 
 [02:24:06] Caller 15 (Steve):  
-Yeah, I used to pick you up out of Las Vegas. Anyway, my questions are two. One, if every male was required to get a vasectomy after their first child, wouldn't that cut the population in two generations down to less than a billion? And second, did you catch the NOAA report here recently that clearly states that 9 out of 10 of their weather stations no longer meet their own criteria as being a weather station because of encroachment of artificial heat sources such as asphalt? 7 out of 10 of them have a two-degree temperature variant, and 5 out of 10 of them have a five-degree temperature variant, meaning they're worthless in determining whether or not there's global warming.
+Yeah, I used to pick you up out of Las Vegas. Anyway, my questions are two. One, if every male was required to get a vasectomy after their first child, wouldn't that cut the population in two generations down to less than 1 billion? And second, did you catch the NOAA report here recently that clearly states that 9 out of 10 of their weather stations no longer meet their own criteria as being a weather station because of encroachment of artificial heat sources such as asphalt? 7 out of 10 of them have a two-degree temperature variant, and 5 out of 10 of them have a five-degree temperature variant, meaning they're worthless in determining whether or not there's global warming.
 
 [02:24:45] Art Bell:  
 All right, stay there.
@@ -1144,7 +1144,7 @@ And 9 out of 10 of these weather stations have been encroached upon by airports,
 All right. Well, let's go back to your first point about males. Say that again, please.
 
 [02:25:54] Caller 15 (Steve):  
-Yeah. If every male after their first child was required to have a vasectomy, either by stick or carrot, the population of the world would drop down to less than a billion in two generations. But no one will do it for the simple fact that nobody wants their army to be cut by a factor of 10.
+Yeah. If every male after their first child was required to have a vasectomy, either by stick or carrot, the population of the world would drop down to less than 1 billion in two generations. But no one will do it for the simple fact that nobody wants their army to be cut by a factor of 10.
 
 [02:26:11] Art Bell:  
 Okay, Professor. Comments on any or all of that?
