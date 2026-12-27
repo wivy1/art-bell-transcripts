@@ -257,7 +257,7 @@ A really thick package, and it outlines UPS's final best offer and stuff.
 Right.
 
 [00:32:06] Caller 2 (Jeff):  
-And I would have to see the other, you know, offer from the Teamsters. You know, like it's like a one sided thing. It seems to be is like a oh dancing with a gorilla almost oh I don't know but it the UPS's offer looks good it looks good but like I say I haven't seen you know the Teamsters offer so I think they should try to work out something that we can that the whole rank and file can vote on.
+And I would have to see the other, you know, offer from the Teamsters. You know, like it's like a one-sided thing. It seems to be is like a oh dancing with a gorilla almost oh I don't know but it the UPS's offer looks good it looks good but like I say I haven't seen you know the Teamsters offer so I think they should try to work out something that we can that the whole rank and file can vote on.
 
 [00:32:41] Art Bell:  
 Well, if this goes on a whole lot longer, we all lose.

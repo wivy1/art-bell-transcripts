@@ -547,7 +547,7 @@ Well, all right, back again with Bob Bigelow. Bob, welcome back.
 Oh, thank you.
 
 [01:01:02] Art Bell:  
-Actually, all of this aerospace business now is new. Prior to aerospace, you were into all kinds of paranormal subjects, very deeply into the paranormal, and I know you financed many, many scientists that I've interviewed on the air over the years, and I guess in some ways one sort of led in to the other, and in fact, kind of meshes or may mesh with the other. Is that so?
+Actually, all of this aerospace business now is new. Prior to aerospace, you were into all kinds of paranormal subjects, very deeply into the paranormal, and I know you financed many, many scientists that I've interviewed on the air over the years, and I guess in some ways one sort of led into the other, and in fact, kind of meshes or may mesh with the other. Is that so?
 
 [01:01:33] Robert Bigelow:  
 Ah, well, yeah, I think that's kind of fair to say. I think so.

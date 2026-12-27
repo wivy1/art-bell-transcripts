@@ -1816,7 +1816,7 @@ Because if our society were to change,
 Yeah,
 
 [02:03:27] Art Bell:  
-And believe me, deliveries and goods and items and things you need for living would be at they would be at an all time premium, and the people who would bring those, have a good day. Okay. Take care. Don't wish for disaster, but that would be the very first. They would rise to heroic levels, indeed. Truck drivers are generally pretty cool people, you know. I've got an RV, and we get the RV on the road from time to time, and you get to talk to truckers on CB, and they are the nicest people. And a lot of them, of course, have heard me because they're just out driving late at night, and that's what I like-late night driving, nothing like it.
+And believe me, deliveries and goods and items and things you need for living would be at they would be at an all-time premium, and the people who would bring those, have a good day. Okay. Take care. Don't wish for disaster, but that would be the very first. They would rise to heroic levels, indeed. Truck drivers are generally pretty cool people, you know. I've got an RV, and we get the RV on the road from time to time, and you get to talk to truckers on CB, and they are the nicest people. And a lot of them, of course, have heard me because they're just out driving late at night, and that's what I like-late night driving, nothing like it.
 
 [02:04:10] Art Bell:  
 East of the Rockies, you're on the air. Hi. Hello.

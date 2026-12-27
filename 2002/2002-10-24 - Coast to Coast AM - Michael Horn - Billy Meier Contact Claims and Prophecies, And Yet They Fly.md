@@ -173,7 +173,7 @@ Yeah. That was actually my question about the reptilians and dealing with the Il
 Billy.
 
 [00:13:43] Caller 3 (Adam):  
-Okay, has he considered the possibility that maybe this information is one sided? You're not getting the full picture.
+Okay, has he considered the possibility that maybe this information is one-sided? You're not getting the full picture.
 
 [00:13:51] Michael Horn:  
 Well, here's the thing: if you accept for a moment that this man, for 60 years since he was five years of age, has had contact with these people, he's been in their ships, he's been to whole other world, he's seen things that are still pure science fiction to us. If they wanted to mislead, if they wanted to, for what reason to dominate us, they could have taken over long ago. So far, every bit of prophetic stuff that I can check out that was supposed to happen, you know, or that happened, and I went back and found it in his material. It checks out. I think at a certain point we shouldn't even worry whether you know are these ETs, this that the other thing. Clearly, we're getting enough nudging from all over, including plenty of terrestrials, that we've got to clean up our act here.

@@ -881,7 +881,7 @@ But you know, I think that the stronger evidence is that the similarity in the e
 This is going to get to a very, very controversial question, which I can't resist asking you. You believe, then, obviously, we have what we loosely term as souls, something that continues after the physical life. You've already said that. Now, with that in mind, and I'm agreeing with you, there are positive and negative forces at work in the world right now, and occasionally the positive forces, as we may have seen with the Gulf War, can certainly prevail. There are about 1.5 million or more abortions per year in the U.S. Do you think that is a great negative force?
 
 [01:26:14] James Redfield:  
-I don't know. You know, in some manner, we have to learn to control, to take over the decisions about population growth. You know, I think that the Pope's stance against birth control, for instance, is short sighted. You know, I mean, I don't.
+I don't know. You know, in some manner, we have to learn to control, to take over the decisions about population growth. You know, I think that the Pope's stance against birth control, for instance, is short-sighted. You know, I mean, I don't.
 
 [01:26:39] Art Bell:  
 I agree.

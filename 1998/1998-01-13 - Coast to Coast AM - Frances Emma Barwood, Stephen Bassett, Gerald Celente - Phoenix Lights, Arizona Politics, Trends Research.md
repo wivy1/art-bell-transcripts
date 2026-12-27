@@ -743,7 +743,7 @@ So what we're going to see in this new millennium warfare is biological, chemica
 I take it you don't like our presence in Bosnia.
 
 [01:32:43] Gerald Celente:  
-Well, what we're saying is is that if you're going to have a presence or take or go into a situation, it has to be even handed, not one sided, because any time you take a side of one, you've alienated the side of another. So why do bombs explode in the French subways? Well, because France is giving billions of dollars to the military government in Algeria.
+Well, what we're saying is is that if you're going to have a presence or take or go into a situation, it has to be even-handed, not one-sided, because any time you take a side of one, you've alienated the side of another. So why do bombs explode in the French subways? Well, because France is giving billions of dollars to the military government in Algeria.
 
 [01:33:12] Art Bell:  
 Oh yes.

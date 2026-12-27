@@ -1441,10 +1441,10 @@ My friend Martin Caidin, who had done the PK work that I worked with, always kid
 Okay, I have a question for you. You said you had a conversation with him.
 
 [02:11:40] Loyd Auerbach:  
-Yeah, one sided.
+Yeah, one-sided.
 
 [02:11:42] Art Bell:  
-One sided. Okay, thank you. That clarifies.
+One-sided. Okay, thank you. That clarifies.
 
 [02:11:45] Loyd Auerbach:  
 Yeah, I didn't hear anything. I just, you know, I'm sure people thought I was just simply singing or something as they drove by me.
