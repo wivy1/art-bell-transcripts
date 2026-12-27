@@ -536,7 +536,7 @@ $800 million.
 Oh.
 
 [00:33:52] Richard C. Hoagland:  
-Close to a billion.
+Close to 1 billion.
 
 [00:33:53] Art Bell:  
 A lot of money.

@@ -1304,7 +1304,7 @@ And so I think that I can't tell you gold's going to explode in the next few day
 All right. Well, here we've got this fellow with what do you say thirty twenty thirty thousand dollars, sir?
 
 [02:37:21] Caller 9:  
-About sixty thousand.
+About 60,000.
 
 [02:37:22] Art Bell:  
 See, I'm sorry, $60,000 in money funds. What do you recommend to him?

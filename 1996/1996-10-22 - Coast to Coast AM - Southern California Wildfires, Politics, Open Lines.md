@@ -4698,7 +4698,7 @@ I've heard it. I thought I'd heard it mentioned on other talk radios, but it wou
 I wouldn't do that. I mean, that's what they make-that's what they make VCRs for.
 
 [03:11:18] Caller 62 (Mike) (recording):  
-And if I got a piece of that rock, they're offering $5,000 for. I believe I'd just call old Michael Jackson and maybe get a million from him, let him put it in his den.
+And if I got a piece of that rock, they're offering $5,000 for. I believe I'd just call old Michael Jackson and maybe get 1 million from him, let him put it in his den.
 
 [03:11:25] Art Bell (recording):  
 Well, I'm not sure Michael'd cough it up, but I'll tell you what-somebody else would cough up far more than $5,000. So I'm telling my listeners: if you find that meteorite, don't call NASA. Don't call NASA. I wasn't

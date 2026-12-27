@@ -2039,7 +2039,7 @@ That they would lose funding for the presently planned exploratory missions.
 Why?
 
 [01:22:57] Charles Shults III:  
-Because then people would say, well, you know, you've answered that question. There's no reason to spend a half a billion on this satellite that you're going to send there because we know the answer now. But I don't really see it that way. You know, economics and politics make very strange decisions about what we should and shouldn't do, and I think this is right there, and the other one is the religious standpoint. Many people who are strongly religious have a problem with accepting life anywhere other than on Earth.
+Because then people would say, well, you know, you've answered that question. There's no reason to spend 0.5 billion on this satellite that you're going to send there because we know the answer now. But I don't really see it that way. You know, economics and politics make very strange decisions about what we should and shouldn't do, and I think this is right there, and the other one is the religious standpoint. Many people who are strongly religious have a problem with accepting life anywhere other than on Earth.
 
 [01:23:24] Art Bell:  
 Bingo! Now I think you've hit it. Now I -

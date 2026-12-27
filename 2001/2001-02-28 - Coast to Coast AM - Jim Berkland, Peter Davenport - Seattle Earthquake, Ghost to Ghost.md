@@ -20,7 +20,7 @@ It was the second highest tide period of the month, what I call a secondary wind
 Well, while the news officially here, the Associated Press sort of seems to suggest there wasn't a lot of damage. I was watching CNN actually when the story broke, and I've watched the damage from the helicopters all day long, and the damage to me looks pretty damn bad.
 
 [00:02:22] Jim Berkland:  
-They're talking a billion, and I could believe it.
+They're talking 1 billion, and I could believe it.
 
 [00:02:25] Art Bell:  
 $1 billion.

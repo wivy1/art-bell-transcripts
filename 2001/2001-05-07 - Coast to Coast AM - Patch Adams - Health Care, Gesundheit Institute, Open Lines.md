@@ -860,7 +860,7 @@ Sure is.
 Eighty-five is the I think the last figure I heard for the average debt.
 
 [01:01:45] Art Bell:  
-Eighty-five thousand.
+85,000.
 
 [01:01:46] Patch Adams:  
 Yeah, inexcusable. It's just all part of how inexcusable will greed rear its ugly head until people say, "Let's try love."

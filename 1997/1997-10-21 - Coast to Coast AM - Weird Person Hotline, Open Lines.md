@@ -412,7 +412,7 @@ These are orgasmic machines.
 They are not toys. These are devices that are made to the standards of quality, durability, and safety that are much more closely related to medical or therapeutic or clinical devices. They sell the Sybian is $1,400.
 
 [00:42:58] Art Bell:  
-Fourteen hundred.
+1,400.
 
 [00:42:59] Caller 5:  
 The well, it can be had for around twelve fifty, but I'm just.
@@ -421,7 +421,7 @@ The well, it can be had for around twelve fifty, but I'm just.
 Do you discount occasionally?
 
 [00:43:05] Caller 5:  
-If we do offer discount offers, and the Venus II sells for ten ninety five, but it can be had for around nine fifty, and I'm not trying to hawk them, but it is a very peculiar.
+If we do offer discount offers, and the Venus II sells for 1,095, but it can be had for around nine fifty, and I'm not trying to hawk them, but it is a very peculiar.
 
 [00:43:16] Art Bell:  
 When you say ten ninety-five, you mean $1,095?

@@ -2208,7 +2208,7 @@ I see about five people a month that want to be checked for that.
 Really. Five people a month. Oh my. And how much would you charge if somebody like that man came to you and said, "Look, I really do want to know if something in my body is radiating any signal at all."
 
 [02:39:15] Roger Tolces:  
-Yeah. If they come to us, we charge them about five hundred, and it takes us about five to six hours to go through the whole thing because generally they want to sit and talk for an extended period of time about the situation that surrounds they're receiving the implant, and then of course we have information that, if you were to stack it up, would be about four foot high that they can look at, and then we sit there and try to after making measurements and things, if they do have one, there's quite a bit to talk about.
+Yeah. If they come to us, we charge them about 500, and it takes us about five to six hours to go through the whole thing because generally they want to sit and talk for an extended period of time about the situation that surrounds they're receiving the implant, and then of course we have information that, if you were to stack it up, would be about four foot high that they can look at, and then we sit there and try to after making measurements and things, if they do have one, there's quite a bit to talk about.
 
 [02:39:48] Art Bell:  
 Oh, there surely would be. All right,

@@ -1295,7 +1295,7 @@ Yes. The causes of that state is something else.
 A billion dollars short of a billion dollars, Father.
 
 [01:46:15] Malachi Martin:  
-Almost a billion, and out of court settlements.
+Almost 1 billion, and out of court settlements.
 
 [01:46:19] Art Bell:  
 Why? Why is there so much evil that it requires that kind of money to cover it?

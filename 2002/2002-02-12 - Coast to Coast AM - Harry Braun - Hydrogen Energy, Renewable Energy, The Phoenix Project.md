@@ -1454,7 +1454,7 @@ And this could be take today's average car. All right. How much money would it c
 Well, if you look, it would be very similar to what it costs to convert the car to natural gas from gasoline, and those have those conversion kits have been around for quite some time now. You're looking probably in the range of $1,500 to $2,000 per vehicle to convert the vehicle.
 
 [01:28:05] Art Bell:  
-Fifteen hundred to two thousand, huh? Now,
+1,500 to 2,000, huh? Now,
 
 [01:28:09] Harry Braun:  
 If mass produce that, of course, those numbers will come down.

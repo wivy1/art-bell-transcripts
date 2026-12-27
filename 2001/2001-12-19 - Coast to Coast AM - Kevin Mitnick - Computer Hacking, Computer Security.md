@@ -1529,7 +1529,7 @@ Thank you.
 Hi. I was wondering if you could elaborate at all on if you think that the government gave you a hard time in this case. Due more to the fact of what you found, maybe about what the government was doing, as opposed to some of the amount of money that they say that you.
 
 [02:12:34] Kevin Mitnick:  
-I think it was a mix. I think the government fully well knew that the damages didn't really get anywhere near you know the $300 million, or in my plea agreement, I had agreed that the damages were between five and ten million. But that was really, I just agreed to the number to settle the case. That happens consistently. But I also do believe that the government came down pretty hard on me because of the potential I had, and also because of some information that I'm not, you know, I'm not really at liberty to discuss, especially on a radio show.
+I think it was a mix. I think the government fully well knew that the damages didn't really get anywhere near you know the $300 million, or in my plea agreement, I had agreed that the damages were between 5 and 10 million. But that was really, I just agreed to the number to settle the case. That happens consistently. But I also do believe that the government came down pretty hard on me because of the potential I had, and also because of some information that I'm not, you know, I'm not really at liberty to discuss, especially on a radio show.
 
 [02:13:11] Caller 8:  
 I appreciate that.

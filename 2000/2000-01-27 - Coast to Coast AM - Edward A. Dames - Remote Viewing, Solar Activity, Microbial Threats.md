@@ -2027,7 +2027,7 @@ $249.95. Now this is a course that, when taught in person, used to cost. I don't
 $4,500.
 
 [02:36:02] Art Bell:  
-Forty-five hundred?
+4,500?
 
 [02:36:03] Edward A. Dames:  
 Yes.
@@ -2036,7 +2036,7 @@ Yes.
 Typically, yeah, I've heard even higher prices.
 
 [02:36:07] Edward A. Dames:  
-Forty-five hundred was it was it was the top of the line course, and we compacted that into this these tapes.
+4,500 was it was it was the top of the line course, and we compacted that into this these tapes.
 
 [02:36:15] Art Bell:  
 And you know, Ed, as you know, I have a full set of the tapes. I watched the first one; it was incredible. But something still holds me from watching the rest of them, and I don't know what it is, Ed. I all this time I put my hand on that set of tapes. I don't know how many times, and it's like I pull away.

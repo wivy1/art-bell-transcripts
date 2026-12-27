@@ -1271,7 +1271,7 @@ I would agree with that,
 Stephen. Is it one of those things that once you have begun? I mean, I have yet to talk to a remote viewer who was involved in the government program or otherwise who has said this is lousy. I'm bored or I'm uninterested. I'm not doing it anymore. Is it one of those things that once you've done, you will always do?
 
 [02:09:57] Joseph McMoneagle:  
-This is Joe. It's I. I always tell people that if you wanted me to sell my experience in this for $10 million, I probably wouldn't do it. However, if you offered me ten million at the beginning to do it, and then I knew what I knew now, I probably wouldn't participate.
+This is Joe. It's I. I always tell people that if you wanted me to sell my experience in this for $10 million, I probably wouldn't do it. However, if you offered me 10 million at the beginning to do it, and then I knew what I knew now, I probably wouldn't participate.
 
 [02:10:13] Art Bell:  
 I guess. Yeah, that's a good answer. That's really a good answer. All right. Well, we're about out of time. Anybody want to issue any final words here? I, of course would love to have you all back at some future point. But any final words for the American audience that is intensely interested in this whole thing you've been doing?

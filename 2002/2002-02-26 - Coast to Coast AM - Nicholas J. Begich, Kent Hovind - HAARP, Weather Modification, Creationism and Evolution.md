@@ -2009,7 +2009,7 @@ Pretty spiffy, sir.
 I am so excited to get this money.
 
 [02:05:03] Art Bell:  
-The quarter million.
+The 250,000.
 
 [02:05:03] Caller 12:  
 Oh yeah.

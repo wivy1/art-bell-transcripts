@@ -1313,7 +1313,7 @@ What is the limit?
 Well, I think that probably reasonably in five to eight years you could maybe be $1,000 a pound.
 
 [01:57:01] Art Bell:  
-All right, let's deal with a thousand a pound. I want to go up for a week, like Tito did. What's my ticket?
+All right, let's deal with 1,000 a pound. I want to go up for a week, like Tito did. What's my ticket?
 
 [01:57:08] David Livingston:  
 Well, hard to guess, but I a lot of people are estimating the cost would be down to $1 million to $1.5 million, and it'll stay that way for around 15 years.

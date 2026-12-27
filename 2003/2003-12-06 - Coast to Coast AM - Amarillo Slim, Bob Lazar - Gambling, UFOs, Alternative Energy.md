@@ -302,13 +302,13 @@ That's right.
 And so, what? How? What was the bet?
 
 [00:23:29] Amarillo Slim:  
-What he had on deposit, but after it got totaled, a lot of times, a lot of people thought he had more on deposit than he did. He had thirty-seven thousand.
+What he had on deposit, but after it got totaled, a lot of times, a lot of people thought he had more on deposit than he did. He had 37,000.
 
 [00:23:38] Art Bell:  
 $37,000. But actually, what was the bet?
 
 [00:23:42] Amarillo Slim:  
-Thirty-seven thousand and whatever odd change he had.
+37,000 and whatever odd change he had.
 
 [00:23:45] Art Bell:  
 No, that's the money. I meant, what were you betting on?

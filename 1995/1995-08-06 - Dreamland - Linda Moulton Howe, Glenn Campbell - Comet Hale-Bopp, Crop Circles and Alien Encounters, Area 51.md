@@ -478,7 +478,7 @@ So you're not allowed to go to this particular viewing point anymore. And if you
 Oh, you'd be arrested. I don't think you'd be shot, but you'd certainly get the full treatment. They would not be kind, and it results generally in a $600 fine.
 
 [00:45:08] Art Bell:  
-Six hundred.
+600.
 
 [00:45:09] Glenn Campbell:  
 Well, you can afford it, perhaps. We can just give it a try.

@@ -1849,7 +1849,7 @@ That was a great program last night, especially on the amalgams.
 Don't get me started. I've got root canals and amalgam, and do you know how much money it cost me to get myself in this condition?
 
 [01:52:27] Caller 25 (Dan):  
-Oh, probably ten thousand.
+Oh, probably 10,000.
 
 [01:52:28] Art Bell:  
 No, more like five.

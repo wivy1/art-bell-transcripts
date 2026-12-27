@@ -1676,7 +1676,7 @@ Okay. Let me backtrack for just a second. Do you remember, by chance, Art, and t
 Yes.
 
 [02:38:18] Don Ecker:  
-Okay. In essence, what was going on? The Glomar Explorer was a very specialized vessel, a naval vessel, that was developed to the tune of almost a billion. That's with a B.
+Okay. In essence, what was going on? The Glomar Explorer was a very specialized vessel, a naval vessel, that was developed to the tune of almost 1 billion. That's with a B.
 
 [02:38:34] Art Bell:  
 Right.

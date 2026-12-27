@@ -394,13 +394,13 @@ Can you imagine how horrible it would be, though, to clean up a couple of seals?
 Oh no!
 
 [00:26:54] Art Bell:  
-At a cost of probably in this case, they said they were among the more expensive. The average was eighty thousand, so over a hundred thousand dollars. You clean them up, you nurse them back to health, you release them. All the press is there. The little seals swim out and Chomp, chomp, chomp, chomp.
+At a cost of probably in this case, they said they were among the more expensive. The average was 80,000, so over $100,000. You clean them up, you nurse them back to health, you release them. All the press is there. The little seals swim out and Chomp, chomp, chomp, chomp.
 
 [00:27:12] Caller 5 (Mark):  
 Unbelievable!
 
 [00:27:13] Art Bell:  
-About a hundred thousand dollars per bite.
+About $100,000 per bite.
 
 [00:27:15] Caller 5 (Mark):  
 Well, they say truth is stranger than fiction sometimes, huh?

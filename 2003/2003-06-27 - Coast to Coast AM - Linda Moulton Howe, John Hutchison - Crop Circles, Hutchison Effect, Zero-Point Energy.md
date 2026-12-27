@@ -2230,7 +2230,7 @@ Yes.
 You sell you sell the tapes for four-hour tapes. How much are they?
 
 [02:17:19] John Hutchison:  
-Well, they're reduced down to a hundred each.
+Well, they're reduced down to 100 each.
 
 [02:17:22] Art Bell:  
 100 bucks a piece.
@@ -2775,7 +2775,7 @@ The result of which was
 How much would it cost to build a unit to power a house? And I gave the estimate of $5 million research.
 
 [02:38:43] Art Bell:  
-Five million to develop a prototype, you mean?
+5 million to develop a prototype, you mean?
 
 [02:38:48] John Hutchison:  
 That's basically it. Yes, Congressman Berkeley. I'll just say Berkeley and leave leave the last name out. He's a friend of mine who came personally here in '98 and wrote me a letter.
@@ -2787,7 +2787,7 @@ Well, it's actually a hell of a good question. Can you believe then that given $
 I would think so. Yes, you need a good scientific team with an understanding of many aspects of engineering, and of microchip technology, vacuum depositing technology. It can be done. If it was done on a Manhattan-style project, Art, it can be done.
 
 [02:39:28] Art Bell:  
-Well, that might take more. $5 million doesn't very much fund the pencils and pens used by most government. That's right. Projects of that that sort. I mean, five million wouldn't be anything at all. So that's quite an offer.
+Well, that might take more. $5 million doesn't very much fund the pencils and pens used by most government. That's right. Projects of that that sort. I mean, 5 million wouldn't be anything at all. So that's quite an offer.
 
 [02:39:44] John Hutchison:  
 Yes, my offer there that I sent out, but done on a Manhattan-style project with proper scientists, well-renowned scientists that you and I both know, like Hal Puthoff and others we both know, it could be done. I'm sure of it. A team effort.

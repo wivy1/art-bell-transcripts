@@ -280,7 +280,7 @@ They're going to be expensive because they're, you know, hand-built, roughly $1 
 Oh, that's really out of my range.
 
 [00:19:13] Paul Moller:  
-That's out of most people's ranges, but that'll come down very quickly. The second hundred is down to a quarter of a million, and by the time we're producing a few thousand units, we're down below $100,000. At automotive levels, predictions are that the vehicle will cost about the same as a modest automobile. There's nothing in it.
+That's out of most people's ranges, but that'll come down very quickly. The second hundred is down to 250,000, and by the time we're producing a few thousand units, we're down below $100,000. At automotive levels, predictions are that the vehicle will cost about the same as a modest automobile. There's nothing in it.
 
 [00:19:31] Art Bell:  
 You're kidding. I mean,
@@ -2137,7 +2137,7 @@ Great, thank you for calling.
 Thank you, and again, that phone number, folks, is area code 530-756-5086. And I would presume, Doctor, that not only the videotapes, but I guess if you were really hot, you could get on the list for whatever amount of dollars it takes - $25,000? What? Oh no, $5,000, you said.
 
 [01:58:24] Paul Moller:  
-Five thousand.
+5,000.
 
 [01:58:25] Art Bell:  
 To get on the list - that's not much at all.

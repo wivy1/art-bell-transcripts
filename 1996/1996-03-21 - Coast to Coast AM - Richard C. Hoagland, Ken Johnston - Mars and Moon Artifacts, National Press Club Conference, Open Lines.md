@@ -799,10 +799,10 @@ See, this is the kind of thing that it seems to me they cannot ignore. Now, duri
 No, not really. It's not that much.
 
 [01:10:22] Art Bell:  
-Whatever, ten million.
+Whatever, 10 million.
 
 [01:10:23] Richard C. Hoagland:  
-It's more like ten million.
+It's more like 10 million.
 
 [01:10:24] Art Bell:  
 All right, $10 million, and yet here's Richard C. Hoagland at a press conference with people like Ken Johnston and engineers and others, and they ignore it.

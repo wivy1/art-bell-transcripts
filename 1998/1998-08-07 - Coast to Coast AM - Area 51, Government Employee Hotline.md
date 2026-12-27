@@ -1060,7 +1060,7 @@ Would I or have I?
 No, no, no. I said, were you to violate it? To finish the sentence, what would be the repercussions?
 
 [00:45:01] Caller 7 (Fred):  
-I think it was a ten-year, ten thousand something like that was the bottom line on it. Yeah, 10 years in jail, $10,000 fine max for divulging things like that. But anyway, things are happening right now, and I've got to go back and do some work here for the.
+I think it was a ten-year, 10,000 something like that was the bottom line on it. Yeah, 10 years in jail, $10,000 fine max for divulging things like that. But anyway, things are happening right now, and I've got to go back and do some work here for the.
 
 [00:45:20] Art Bell:  
 All right, just one last big thing. You said you're involved in a suit against the government right now, and in fact, there is a group suing the government, claiming they were injured working with materials or by the government burning materials at Area 51, exotic materials.
