@@ -731,7 +731,13 @@ So-
 But from the perspective of the guy pulling the trigger, maybe the gun never goes off.
 
 [01:21:18] Charles Seife:  
-That's right. Every time he keeps pulling the trigger, and every time the universe splits, and in one universe the one guy dies, and in the other universe he survives. So, in the one-
+That's right. Every time he keeps pulling the trigger, and every time the universe splits, and in one universe the-
+
+[01:21:24] Art Bell:  
+Hmm.
+
+[01:21:25] Charles Seife:  
+One guy dies, and in the other universe he survives. So, in the one-
 
 [01:21:28] Art Bell:  
 Do not try this, folks. Do not try it.

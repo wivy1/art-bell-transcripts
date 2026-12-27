@@ -1942,7 +1942,13 @@ Art, I am not going to base my hope in the future of this country on opinion pol
 A 17- Well, I'm not here. I'm not a functionary of the Republican Party.
 
 [02:04:02] Caller 28:  
-No, I know you aren't. I know you aren't. But-
+No, I-
+
+[02:04:03] Art Bell:  
+Okay?
+
+[02:04:03] Caller 28:  
+I know you aren't. I know you aren't. But-
 
 [02:04:04] Art Bell:  
 And if there's a candidate in the Republican Party that turns me on, then away I will go on my own. But in the meantime, I don't care what people say. I'm going to say what I think, and what I think right now is that I'm totally disgusted.

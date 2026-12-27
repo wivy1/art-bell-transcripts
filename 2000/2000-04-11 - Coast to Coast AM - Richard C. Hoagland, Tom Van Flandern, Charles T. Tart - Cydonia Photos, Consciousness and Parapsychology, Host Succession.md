@@ -2281,7 +2281,7 @@ Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8
 [03:41:24] Art Bell:  
 There is absolutely no question about the fact that music produces an altered state of consciousness. I do it to myself all the time. During the breaks, I don't listen to the news. I don't do anything else. I sit and listen to the music. That's what I do, and it absolutely produces an altered state of consciousness for me, and a good one. It puts me in a better place. Music has that power. There are other things, but rarely as powerful outside of the world of drugs and, I suppose, some sorts of meditation. Music has that power. We'll get right back to Doctor Tart.
 
-[03:44:02] Bob Crane:  
+[03:44:02] Bob Crane (recording):  
 Hi, this is Bob Crane from the C. Crane Company. Everyone has grabbed the flashlight only to have it give out just when you need it the most. I want to tell you about the miracle of the new white LED flashlights. We have the CC Trek Light and the larger CC Expedition. The flashlight pays for itself because its batteries will last 15 times longer and the LED bulbs are guaranteed for life. You can drop it without hurting it and it's waterproof to 150 feet. Plus, it has a foolproof switch. If you want a flashlight you can always count on, try our CC Trek Light or CC Expedition. I personally guarantee that these are the best flashlights you will ever own. You can learn more about the LED flashlights plus dozens of other useful and innovative items by calling 800-522-8863. That number again for more information or a free catalog is 800-522-8863. That's 800-522-8863. And you can see the best flashlights on the web at `ccrane.com`.
 
 [03:45:00] Art Bell:  

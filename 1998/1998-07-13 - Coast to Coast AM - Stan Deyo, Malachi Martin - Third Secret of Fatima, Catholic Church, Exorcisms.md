@@ -74,10 +74,28 @@ So a sort of a big tent approach to religion.
 That's right. The new teaching, the new persuasion, although it's never been the official teaching of the church, it's just that it is a wave of opinion that has been adopted by a majority. Is that you have a right to be wrong in religious matters, and that is against the nature of the church. And then the chief one, the chiefest, if I could put it like that, difference is this: that originally, up to 1965, the Pope was considered to be the head of the Church, in the sense that he had absolute power, which he shared with nobody in religious matters, not in secular matters, but in religious matters.
 
 [00:09:13] Art Bell:  
-Infallible in religious.
+Infallible in religious matters.
 
 [00:09:14] Malachi Martin:  
-Infallible, yeah, and that he alone could dictate in religious matters under certain fixed conditions. He could determine what people should do and believe in religious matters. That has been changed to saying that he and all the bishops four hundred, four thousand and five hundred of them share the absolute power. Together, they're all colleagues. He is first among equals, and this destroys this traditional absolute power of the papacy as the vicar of Christ and as the source of infallible teaching.
+Infallible, yeah.
+
+[00:09:16] Art Bell:  
+Mm-hmm.
+
+[00:09:16] Malachi Martin:  
+And that he alone could dictate in religious matters under certain fixed conditions. He could determine what people should do and believe in religious matters.
+
+[00:09:28] Art Bell:  
+Mm-hmm.
+
+[00:09:28] Malachi Martin:  
+That has been changed to saying that he and all the bishops, 400- 4,500 of them, share the absolute power. Together, they're all colleagues. He is first among equals.
+
+[00:09:43] Art Bell:  
+Hmm.
+
+[00:09:44] Malachi Martin:  
+And this destroys this traditional absolute power of the papacy as the vicar of Christ and as the source of infallible teaching.
 
 [00:09:55] Art Bell:  
 So in essence, it seemingly democratizes the church.
