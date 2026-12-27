@@ -1325,10 +1325,16 @@ Yes, I would. For some reason, I want to know what happened.
 Okay. Well, are you in Seattle, you say?
 
 [01:07:11] Caller 4 (Maria):  
-Yes. Well, about an hour away from Seattle. All
+Yes. Well, about an hour away from Seattle.
 
 [01:07:13] Bruce Goldberg:  
-Right. Because I will be up there next May, and if you want to help us, I'll let you know what I'm going to be doing. Oh, excellent! Yeah. So I'll be, you know, I'll be doing age regression and past life there too. So you, but this is something that again I believe in always going back and reviewing things because regression usually causes psychosomatic issues. The nice thing about your situation is that you don't seem to be experiencing that now. So obviously you've gone through a lot of your own spiritual growth in the interim.
+All right. Because I will, I will be up there next May, and if you contact my office,
+
+[01:07:16] Caller 4 (Maria):  
+Oh, you will?
+
+[01:07:16] Bruce Goldberg:  
+I'll let you know what I'm going to be doing. Oh, excellent! Yeah. So I'll be, you know, I'll be doing age regression and past life there too. So you, but this is something that again I believe in always going back and reviewing things because regression usually causes psychosomatic issues. The nice thing about your situation is that you don't seem to be experiencing that now. So obviously you've gone through a lot of your own spiritual growth in the interim.
 
 [01:07:37] Art Bell:  
 All right. Well, she can contact you then when you get to Seattle, doctor. I have a question for you. It is true, and I've experienced it myself in a major crisis when you're about to die or something is you know you're really in crisis. Time slows to a crawl. What is it? What function accomplishes that for us? I've always wondered about that.
@@ -1679,25 +1685,31 @@ Yeah.
 How do you describe a color?
 
 [01:20:24] Bruce Goldberg:  
-Well, the woman was not born blind. She was blind when she was about
+Well, the woman was not born blind. She was blind when she was about, like,
 
 [01:20:27] Art Bell:  
-Like eight
+Ah.
 
 [01:20:27] Bruce Goldberg:  
-Or nine or ten years old, so she knew how it worked.
+eight or nine or ten years old, so she knew how it worked.
 
 [01:20:29] Art Bell:  
-Good answer. Good
+Good answer. Good answer.
 
 [01:20:29] Bruce Goldberg:  
-Answer. Okay, that's also true. That's Ray's case.
+Okay?
+
+[01:20:30] Art Bell:  
+All right.
+
+[01:20:30] Bruce Goldberg:  
+That's also true. That's Ray's case.
 
 [01:20:31] Art Bell:  
 All right.
 
 [01:20:32] Bruce Goldberg:  
-But let's talk about the Helen Keller syndrome here, okay?
+But wait, but let's talk about the, let's talk about the Helen Keller syndrome here, okay?
 
 [01:20:36] Art Bell:  
 All right.
