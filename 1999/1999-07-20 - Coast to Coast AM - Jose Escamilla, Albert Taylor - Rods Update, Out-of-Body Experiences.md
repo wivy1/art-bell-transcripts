@@ -2728,10 +2728,10 @@ You don't know?
 Nope.
 
 [02:55:13] Caller 14:  
-Okay. It just seemed that you guys were on kind of a similar level on certain things.
+Oh, okay. It just seemed that you guys were on kind of a similar level on certain things.
 
 [02:55:19] Art Bell:  
-I don't think so.
+No, I don't think so.
 
 [02:55:20] Caller 14:  
 Oh.
@@ -2752,7 +2752,7 @@ I thought I was.
 What? I am.
 
 [02:55:29] Albert Taylor:  
-That's what I've been told. I was.
+That's what I've been told I was.
 
 [02:55:30] Caller 14:  
 I am.
@@ -2760,8 +2760,8 @@ I am.
 [02:55:31] Art Bell:  
 That's what he's written about.
 
-[02:55:32] Caller 14:  
-The heralder of the New World Order?
+[02:55:32] Albert Taylor:  
+The heralder of the New World Order.
 
 [02:55:34] Art Bell:  
 So I don't keep track of him.
@@ -2773,7 +2773,13 @@ Oh no.
 You know when I take over, it's all over for him. So.
 
 [02:55:40] Caller 14:  
-Oh, you're taking over? Okay, I'm glad I know who to call.
+Oh, you're taking over?
+
+[02:55:43] Art Bell:  
+I got-
+
+[02:55:43] Caller 14:  
+Okay, well, I'm glad I know who to call.
 
 [02:55:44] Art Bell:  
 I gotta go. Thanks.

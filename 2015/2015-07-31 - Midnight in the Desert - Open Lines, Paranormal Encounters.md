@@ -1586,7 +1586,7 @@ Yeah. Just a shout out to all the rest of the BellGabbers out there and Roswells
 Oh, yes.
 
 [01:26:09] Caller 14 (Mr. Cool):  
-I can. I'm actually. I can see you on Periscope as well.
+I can. I'm actually. I can see you on Periscope as well. It's great.
 
 [01:26:12] Art Bell:  
 Well, not now. You can't because I stopped it.
@@ -1607,7 +1607,13 @@ I loved it.
 Yeah, I thought it was amazing.
 
 [01:26:32] Art Bell:  
-It really was good. I now I did enjoy San Andreas more. San Andreas really freaked me out, but Jurassic World was also a triumph of CGI.
+It really was good. I now I did enjoy San Andreas more.
+
+[01:26:38] Caller 14 (Mr. Cool):  
+Okay.
+
+[01:26:38] Art Bell:  
+San Andreas really freaked me out, but Jurassic World was also a triumph of CGI.
 
 [01:26:44] Caller 14 (Mr. Cool):  
 Yeah, it was amazing. I just- I'm really, really floored by- I just- I can't believe the sound quality. The sound quality. I mean, I- you sound incredible.

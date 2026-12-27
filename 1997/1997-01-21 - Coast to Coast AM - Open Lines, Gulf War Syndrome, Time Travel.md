@@ -2688,10 +2688,10 @@ It was something to do with the Hale-Bopp comet. They used it.
 Oh, you mean remote viewing?
 
 [01:46:06] Caller 38 (Bill):  
-Yeah, remote viewing. Yeah.
+Yeah, remote viewing.
 
 [01:46:07] Art Bell:  
-Uh-huh.
+Yes. Uh-huh.
 
 [01:46:08] Caller 38 (Bill):  
 Could you explain that to me?
@@ -2706,7 +2706,7 @@ On the 30th?
 Yep.
 
 [01:46:22] Caller 38 (Bill):  
-Okay, I was wondering to ask one more question.
+Okay, I was wanting to ask one more question.
 
 [01:46:24] Art Bell:  
 All right.
@@ -2733,10 +2733,10 @@ I might.
 Okay.
 
 [01:46:40] Art Bell:  
-All right. I appreciate it.
+All right.
 
 [01:46:41] Caller 38 (Bill):  
-Thanks.
+I appreciate it. Thanks.
 
 [01:46:41] Art Bell:  
 All right. Thank you. Would I try it? An interesting question. I'm pretty much pleased with when I am. In other words, I like the present. However, as a tourist, I sure wouldn't mind visiting. You know, I probably pick the mid '50s. There are some things growing up, and I was born in 1945, June the 17th, 1945. And there are some things that I know now that, if I were in that year, I could apply then to great advantage. And I will not detail it beyond that. Wildcard line, you're on the air. Hello.

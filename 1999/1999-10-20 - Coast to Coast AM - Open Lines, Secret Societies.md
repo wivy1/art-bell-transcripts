@@ -3770,10 +3770,28 @@ Well, yeah, right. What good is a gun without bullets?
 That's right.
 
 [02:45:52] Art Bell:  
-Throw it at somebody. That's about all.
+Throw it at somebody. That's about all you can do.
 
 [02:45:53] Caller 27:  
-Right. That's right. And the Collins is more of a witchcraft family, the generation of witchcraft. And when you do have a witchcraft, here's what I generational things going on that was my grandmother and my great grandmother's thing that's been in the family.
+That's right. That's right.
+
+[02:45:55] Art Bell:  
+Mm-hmm.
+
+[02:45:56] Caller 27:  
+And the Collins is more of a witchcraft family, the generation of witchcraft. And when you do have a witchcraft-
+
+[02:46:02] Art Bell:  
+Well, here's what I- Here's what I-
+
+[02:46:04] Caller 27:  
+Generational things going on that was my grandmother and my great grandmother's-
+
+[02:46:07] Art Bell:  
+Right.
+
+[02:46:08] Caller 27:  
+Something that's been in the family.
 
 [02:46:09] Art Bell:  
 Right. But in essence, you're part of all this.
@@ -4232,13 +4250,13 @@ Hello. Hello. Hello. This is Art Bell?
 Yes.
 
 [03:04:54] Caller 30:  
-Radio Utah. Radio.
+Wait, let me turn off the radio.
 
 [03:04:55] Art Bell:  
 Good. Good caller.
 
 [03:04:57] Caller 30:  
-And yeah, I have a. Yeah, I. I'm a.
+Okay. And yeah, I have a. Yeah, I. I'm a.
 
 [03:05:04] Art Bell:  
 Yes.
@@ -4250,7 +4268,13 @@ I'm a.
 You're a what?
 
 [03:05:08] Caller 30:  
-I'm a. Yes. Grand dervish.
+I'm a-
+
+[03:05:10] Art Bell:  
+Yes?
+
+[03:05:10] Caller 30:  
+Grand dervish.
 
 [03:05:11] Art Bell:  
 A grand dervish.
@@ -4262,10 +4286,28 @@ Dervish.
 Dervish.
 
 [03:05:14] Caller 30:  
-Dervish. The Frisbian society.
+Dervish.
+
+[03:05:15] Art Bell:  
+A grand dervish.
+
+[03:05:15] Caller 30:  
+In the Frisbian society.
 
 [03:05:16] Art Bell:  
-In the Frisbian society. Yes. Which has no no relationship to the round thing that one tosses these trees.
+In the Frisbian society.
+
+[03:05:18] Caller 30:  
+Yes.
+
+[03:05:21] Art Bell:  
+Which, which-
+
+[03:05:22] Caller 30:  
+It's an offshoot-
+
+[03:05:23] Art Bell:  
+Which has no no relationship to the round thing that one tosses these trees.
 
 [03:05:26] Caller 30:  
 It's a offshoot of the Baba Bee Happies of the '60s.
@@ -4274,9 +4316,15 @@ It's a offshoot of the Baba Bee Happies of the '60s.
 The Baba Bee Happies.
 
 [03:05:31] Caller 30:  
-Yes, the '60s.
+Yes, of the '60s. It-
 
 [03:05:33] Art Bell:  
+Does that-
+
+[03:05:34] Caller 30:  
+Focused on-
+
+[03:05:34] Art Bell:  
 Does that have anything to do with Baba Booey?
 
 [03:05:36] Caller 30:  
@@ -4295,7 +4343,7 @@ Baba Bee.
 It's a an Eastern religion that was kind of toyed with in the '60s by the hippie trail type people, and we believe that that when you die your soul goes on the roof and you can't get it down.
 
 [03:05:58] Art Bell:  
-A lot of Frisbee, right?
+Like a Frisbee, right?
 
 [03:06:01] Caller 30:  
 And oh, the instrument on the Steve Lawrence song.

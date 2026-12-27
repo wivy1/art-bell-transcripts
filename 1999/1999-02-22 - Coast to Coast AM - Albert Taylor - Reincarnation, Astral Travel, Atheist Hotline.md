@@ -1117,7 +1117,13 @@ Right. Right.
 You have.
 
 [00:57:12] Albert Taylor:  
-And without it, I totally would not even begin to even look in that direction. And not just one experience. It has taken me many, many, many times before I would even begin to look at this because I thought there was. I looked for every explanation because I didn't believe in this stuff at all.
+And without it, I totally would not even begin to even look in that direction.
+
+[00:57:18] Art Bell:  
+Mm-hmm.
+
+[00:57:18] Albert Taylor:  
+And not just one experience. It has taken me many, many, many times before I would even begin to look at this because I thought there was. I looked for every explanation because I didn't believe in this stuff at all.
 
 [00:57:30] Art Bell:  
 All right.
@@ -2527,10 +2533,16 @@ Don't you down deep don't you just you don't you know I'm not a real religious g
 No same here.
 
 [02:18:23] Caller 12 (Dave):  
-Isn't there something down deep that just—you just know that this can't be it?
+Isn't there something down deep that just—you just know that this-
+
+[02:18:25] Art Bell:  
+Yep.
+
+[02:18:25] Caller 12 (Dave):  
+Just can't be it? This can't be all there is.
 
 [02:18:26] Art Bell:  
-I do I agree with you, and with respect to animals, I agree with your earlier caller. Look, I know to some people this sounds whacked out, but I love my cats.
+I do. I do, I agree with you, and with respect to animals, I agree with your earlier caller. Look, I know to some people this sounds whacked out, but I love my cats.
 
 [02:18:37] Caller 12 (Dave):  
 Oh, Art, I had one. A reason I'm calling. I had one for 15 years. I've been trying to get through because there's been so many guests that we could have touched on the same topic. I had him for 15 years, and I had to put him down. And I'm 40 years old. I cried like a 12-year-old boy.

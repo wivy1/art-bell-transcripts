@@ -1980,7 +1980,7 @@ Because they, it's better not to do that.
 That's right.
 
 [01:59:43] Ann Druffel:  
-To work as a freelancer.
+To work as a freelancer. Yes.
 
 [01:59:44] Art Bell:  
 You have plenty to say for yourself, anyway.
@@ -2013,10 +2013,10 @@ Illinois, all right.
 Yes, I am. Ann, look, you talked about shapeshifters, and this was extremely interesting to me because I have had experience with being visited since I was about 10 years old, and I've seen three, four, now four different creatures so far. And the one interesting night was there was a lizard creature that came in, and the interesting thing that you said was, you know, how you can make them go away.
 
 [02:00:25] Ann Druffel:  
-Yes. Yes.
+Yes. Yes, that's the idea.
 
 [02:00:26] Caller 13:  
-Well, I did. Pardon me.
+Well, I did. Pardon me?
 
 [02:00:28] Ann Druffel:  
 That's the idea.

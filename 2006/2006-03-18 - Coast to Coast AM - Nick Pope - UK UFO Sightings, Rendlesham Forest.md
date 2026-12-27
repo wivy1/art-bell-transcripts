@@ -685,31 +685,97 @@ What about those?
 Yeah, they're there. I guarantee you, and we'll find them. But
 
 [00:36:09] Art Bell:  
-We found we actually found Saddam himself. He was in a little hole in the ground, and we found him. And we've had much longer now. And and and these weapons of mass destruction, by their very
+We found we actually found Saddam himself. He was in a little hole in the ground, and we found him. And we've had-
+
+[00:36:16] Caller 8 (Robert):  
+Art.
+
+[00:36:16] Art Bell:  
+Much longer now.
+
+[00:36:17] Caller 8 (Robert):  
+Art.
+
+[00:36:17] Art Bell:  
+And, and-
+
+[00:36:18] Caller 8 (Robert):  
+Art.
+
+[00:36:18] Art Bell:  
+And these-
+
+[00:36:19] Caller 8 (Robert):  
+Art.
+
+[00:36:19] Art Bell:  
+Weapons of mass destruction, by their very-
 
 [00:36:20] Caller 8 (Robert):  
-Nature, are big. Yes. I give you seven months to do something. I guarantee you, you could hide it in the state of Nevada. If I gave you a seven-month start.
+Art.
+
+[00:36:20] Art Bell:  
+Nature, are big.
+
+[00:36:21] Caller 8 (Robert):  
+Art.
+
+[00:36:22] Art Bell:  
+Yes.
+
+[00:36:22] Caller 8 (Robert):  
+I give you seven months to do something. I guarantee you, you could hide it in the state of Nevada. If I gave you a seven-month start.
 
 [00:36:30] Art Bell:  
 Oh yeah.
 
 [00:36:30] Caller 8 (Robert):  
-Guarantee you. So let's assume.
+Guarantee you. So-
 
 [00:36:32] Art Bell:  
-But wait, wait a minute, sir, sir. What? There, there's this big open question.
+Oh, yeah.
+
+[00:36:32] Caller 8 (Robert):  
+Let's assume-
+
+[00:36:32] Art Bell:  
+But wait, wait a minute, sir, sir.
+
+[00:36:34] Caller 8 (Robert):  
+Go ahead.
+
+[00:36:34] Art Bell:  
+There, there's this big open question.
 
 [00:36:36] Caller 8 (Robert):  
 Go ahead.
 
 [00:36:37] Art Bell:  
-If you're Saddam Hussein and you've got half a million U.S. troops coming at you, right, and the biggest air show, shock and awe, all the rest of it coming at you. See, if you're not, if you're going to, if you have those weapons,
+If you're Saddam Hussein-
+
+[00:36:38] Caller 8 (Robert):  
+Yeah, go ahead.
+
+[00:36:38] Art Bell:  
+And you've got half a million U.S. troops coming at you, right, and-
+
+[00:36:43] Caller 8 (Robert):  
+Go ahead, yeah.
+
+[00:36:43] Art Bell:  
+And the biggest air show, shock and awe-
+
+[00:36:46] Caller 8 (Robert):  
+Yeah.
+
+[00:36:46] Art Bell:  
+And all the rest of it coming at you. See, if you're not, if you're going to, if you have those weapons,
 
 [00:36:51] Caller 8 (Robert):  
-Go
+Go ahead.
 
 [00:36:51] Art Bell:  
-Ahead. That's when you're going to use them, because otherwise, you know, you're dead meat.
+That's when you're going to use them, because otherwise, you know, you're dead meat.
 
 [00:36:56] Caller 8 (Robert):  
 Well, how do you know that?
@@ -724,13 +790,13 @@ And who started this war, though?
 This one?
 
 [00:37:07] Caller 8 (Robert):  
-No,
+No, all of-
 
 [00:37:08] Art Bell:  
 We did.
 
 [00:37:08] Caller 8 (Robert):  
-The whole no. See, see, you can't.
+The whole- No. See, Art, see, you can't-
 
 [00:37:10] Art Bell:  
 Yes, I can. Oh, yeah, no, sir, I can.

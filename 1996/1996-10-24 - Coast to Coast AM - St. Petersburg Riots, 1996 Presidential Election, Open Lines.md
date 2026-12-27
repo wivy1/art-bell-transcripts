@@ -124,22 +124,28 @@ You're always asking the questions that we're thinking that we'd like to ask our
 I hope so.
 
 [00:20:31] Caller 2 (Tim):  
-Okay, have a good
+Okay, have a good night.
 
 [00:20:32] Art Bell:  
-Night. Hey, wait! One last thing, Tim. Sure. The Pope getting next to evolution here. What do you think about it's kind of surprising, isn't
+Hey, hey, wait! One last thing, Tim.
+
+[00:20:34] Caller 2 (Tim):  
+Oh. Sure.
+
+[00:20:35] Art Bell:  
+The Pope getting next to evolution here. What do you think about- It's kind of surprising, isn't it?
 
 [00:20:41] Caller 2 (Tim):  
-It? It is very surprising. I wish it would have happened before Malachi Martin was on. That would have been a great. You're
+It is very surprising. I wish it would have happened before Malachi Martin was on. That would have been a great question to ask.
 
 [00:20:49] Art Bell:  
-Absolutely right, and I would love to ask Malachi.
+You're absolutely right, and I would love to ask Malachi.
 
 [00:20:52] Caller 2 (Tim):  
-But it is something that would take an ordinary individual right back. That well,
+But it is, it is something that would take an ordinary individual right back. That-
 
 [00:20:57] Art Bell:  
-You know what? I didn't even bring it up with Malachi. I mean, here he is, a Catholic priest, and you would think normally you could-I guess you could ask a question like that-but you would certainly presume the answer would be, "Oh, Art, how can you ask somebody like me a question like that?" But maybe the answer's changed officially now. That's incredible. All
+Well, you know what? I didn't even bring it up with Malachi. I mean, here he is, a Catholic priest, and you would think normally you could-I guess you could ask a question like that-but you would certainly presume the answer would be, "Oh, Art, how can you ask somebody like me a question like that?" But maybe the answer's changed officially now. That's incredible. All
 
 [00:21:18] Caller 2 (Tim):  
 Right, thanks,
@@ -2137,10 +2143,13 @@ I first I wanted to commend you on the show with the bishop or whatever the Cath
 Catholic priest, yes.
 
 [01:53:25] Caller 32 (John):  
-Yeah, that was a great show. I thought any guest you've had on in the about the year that I've been listening, he was the most on the money for the questions that you asked them. But anyways, my question was, I called before one time and I got the Gabriel's horn on me before I got to finish.
+Yeah, that was a great show. I thought any guest you've had on in the about the year that I've been listening, he was the most on the money for the questions that you asked them. But anyways, my question was, I called before one time and I got the Gabriel's horn-
 
-[01:53:43] Unknown Speaker 4:  
-But
+[01:53:42] Art Bell:  
+Ah, yes.
+
+[01:53:42] Caller 32 (John):  
+On me before I got to finish, but-
 
 [01:53:43] Art Bell:  
 Oh yes.
@@ -2735,14 +2744,17 @@ I bet Mama pulled a good one on him.
 [02:10:25] Art Bell:  
 I bet. I'll see you.
 
-[02:10:26] Unknown Speaker 5:  
-Paper
-
 [02:10:26] Caller 38:  
-For it, or?
+Tape recorder?
 
 [02:10:26] Art Bell:  
-Yep. That's the thing. Bye bye. Watch your cats, everybody! I'm telling you, look out. We will return.
+Yep. That's the thing.
+
+[02:10:28] Caller 38:  
+Yep.
+
+[02:10:28] Art Bell:  
+Bye bye. Watch your cats, everybody! I'm telling you, look out. We will return.
 
 [02:12:31] Art Bell:  
 Do you remember at the beginning of the show when I told you you've got to be careful about these reports of situations that are fluid and underway? I'm referring now to what occurred in Saint Petersburg. I can't even tell you this is the straight stuff, but I've got a story from this morning's Tampa Tribune in front of me, and I'll read it to you or some of it. St. Petersburg, a police shooting sparked a violent outburst on the city's south side Thursday night, with hundreds of people rioting, looting, torching cars and stores, hurling Molotov cocktails, firing guns, and attacking police and journalists. The frenzy erupted when some people in the predominantly black area learned that a white police officer had shot a black motorist at the corner of 16th Street and 18th Avenue South. Details of the shooting were sketchy, but early today, police confirmed late Thursday, that the 18-year-old motorist died en route to the hospital. Police have not released his name. Police said the suspect's car was traveling east on 18th Avenue at more than 70 miles per hour when police pulled it over near the intersection at about 4:40 p.m. A witness said after the car was stopped, the suspect put his hands up. The car was still in gear, and the man's foot was on the brake. Police ordered the man out of the car. As the man opened the door and began to get out, it began moving toward the officer. The officer shot the suspect three times. said the witness, an 18-year-old woman who was in a car behind the suspects. The woman did not give her name. She said a woman passenger in the suspect's car was not injured. The White House expressed immediate concern about the riot. "Quote," said Mike McCurry, "We're making inquiries of local officials for an assessment of the situation." Police identified the police officer who shot the man as Jim Knight. He shot the suspect several times. By 11:30, fires were popping up at several locations in South St. Petersburg, with a community resort center at 15th Avenue and Fourth Street South, and a nearby post office reportedly destroyed. Rioting then mushroomed to surrounding neighborhoods, and police set up a command center near Tropicana Field. So, I guess I can see both sides of this. And to me, it looks like a tragedy. In other words, to the observer, to the casual observer on the sidewalk or behind the vehicle, it probably looked like the police assassinated this guy. Wouldn't you say? However, to the policeman, and I still question why a policeman would be in front of a stopped vehicle in a traffic stop, to that cop, I'm sure it looked like attempted murder, vehicular homicide. It's called. To him, it looked that way, and he was protecting his life. He thought. But this is obviously not going to go down easily. And on the face of it, you can understand why there was a riot. It looked like an assassination. If it came down as described here, I'm sure to the casual observer, it looked like an assassination. So now we know a little more, maybe, but even this. you know, who knows? We've got to wait. West of the Rockies, you're on the air.
@@ -3347,28 +3359,70 @@ As a matter of fact, I work in the same building as your radio station.
 Oh, you do?
 
 [02:39:43] Caller 49:  
-Yes. I'm a little bit jealous, but... Why? I've had that pass. I have a whole list of questions. All right. Let's get back to this... Didn't it? Not that I'm
+Yes. I'm a little bit jealous, but...
+
+[02:39:47] Art Bell:  
+Why?
+
+[02:39:47] Caller 49:  
+I've had that pass. I have a whole list of questions.
+
+[02:39:51] Art Bell:  
+All right.
+
+[02:39:52] Caller 49:  
+Let's get back to this frog thing, for one.
+
+[02:39:56] Art Bell:  
+Okay.
+
+[02:39:57] Caller 49:  
+And the person that called earlier said perhaps this green meteor-
+
+[02:40:03] Art Bell:  
+Yes.
+
+[02:40:04] Caller 49:  
+Was responsible for the frogs?
+
+[02:40:06] Art Bell:  
+That's what he said, yeah.
+
+[02:40:07] Caller 49:  
+Yeah, that's what he said, but I believe that the frog phenomenon antedated the green meteor by many months.
 
 [02:40:16] Art Bell:  
-Aware of. It's
+It did?
+
+[02:40:17] Caller 49:  
+Didn't it?
+
+[02:40:18] Art Bell:  
+Not that I'm aware of. It's only been-
 
 [02:40:20] Caller 49:  
-Only been. Green meteor was like two or three weeks ago,
+The green meteor was like two or three weeks ago, wasn't it?
 
 [02:40:23] Art Bell:  
-Wasn't it? Yes. And the frogs have
+Yes. And the frog stor-
 
 [02:40:25] Caller 49:  
-Been dating for many months. They
+The frogs have been mutating for many months.
 
 [02:40:29] Art Bell:  
-Have.
+They have?
 
 [02:40:30] Caller 49:  
-They?
+Haven't they?
 
 [02:40:31] Art Bell:  
-Not to my knowledge. Well, I just began, sir. Hello, sir. Hi, hello, sir. Hello, sir. Sir. Hello, hello. Can you pause for a sec?
+Not to my knowledge.
+
+[02:40:34] Caller 49:  
+Well-
+
+[02:40:35] Art Bell:  
+I just began- Sir. Hello, sir. Hi, hello, sir. Hello, sir. Sir. Hello, hello. Can you pause for a sec?
 
 [02:40:41] Caller 49:  
 Excuse me, I can barely hear you. I have to turn my radio down.
@@ -3849,7 +3903,13 @@ And they they they talk about abortion, but the real truth may be they just don'
 I don't know. I don't know. I I think that'd be a really, you know, if-
 
 [02:52:16] Art Bell:  
-So ask. I'll tell you what. Go back and ask your psychologically challenged girlfriend to elucidate further and get to the real truth.
+So ask. I'll tell you what. Go back and ask your psychologically challenged girlfriend-
+
+[02:52:21] Caller 51:  
+Yeah.
+
+[02:52:21] Art Bell:  
+To elucidate further and get to the real truth.
 
 [02:52:25] Caller 51:  
 Yeah. Yeah. Good idea.
@@ -3861,19 +3921,43 @@ All right, sir.
 All right.
 
 [02:52:29] Art Bell:  
-I appreciate the call. Have a good one. Wait a minute. Do you wish to make a mutated frog sound?
+I appreciate the call.
+
+[02:52:30] Caller 51:  
+Have a good one. I love the show.
+
+[02:52:31] Art Bell:  
+Oh, wait- Wait a minute.
+
+[02:52:32] Caller 51:  
+Yeah?
+
+[02:52:32] Art Bell:  
+Do you wish to make a mutated frog sound?
 
 [02:52:34] Caller 51:  
 No, I sure don't.
 
 [02:52:37] Art Bell:  
-Well, I can't say I blame you. Thank you very much. First-time caller line, you're on the air.
+All right. Well, I can't say as I blame you.
+
+[02:52:38] Caller 51:  
+Sorry.
+
+[02:52:38] Art Bell:  
+Thank you very much. First-time caller line, you're on the air.
 
 [02:52:43] Caller 52 (Rick):  
-All right. Hi. Hi. Rick. KPNW. Eleven twenty. That
+Art, hi.
+
+[02:52:44] Art Bell:  
+Hi.
+
+[02:52:45] Caller 52 (Rick):  
+Rick. KPNW. Eleven twenty. Eugene, Oregon.
 
 [02:52:48] Art Bell:  
-Was Rick, right? Not a mutated frog sound.
+That was Rick, right? Not a mutated frog sound.
 
 [02:52:50] Caller 52 (Rick):  
 Not a mutated. No. Sorry about that.
@@ -3885,7 +3969,7 @@ All right, Rick.
 Thrilled to get through. I can't believe it.
 
 [02:52:55] Art Bell:  
-I'm thrilled.
+I'm thrilled too.
 
 [02:52:57] Caller 52 (Rick):  
 Vidian. I wanted to ask you about Vidian.
@@ -3897,7 +3981,7 @@ Yes.
 I finally downloaded that on the computer.
 
 [02:53:03] Art Bell:  
-You did?
+You did, eh?
 
 [02:53:04] Caller 52 (Rick):  
 Does that still work?
