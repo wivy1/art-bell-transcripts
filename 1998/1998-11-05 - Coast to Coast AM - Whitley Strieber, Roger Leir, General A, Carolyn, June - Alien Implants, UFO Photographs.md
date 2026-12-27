@@ -2451,10 +2451,16 @@ Really? Well, that's nothing new. What about you two? How do you feel about this
 Well, I'm more worried about the increasing power of multinational corporations and the steady decrease in individual empowerment and individual privacy, than I am about these one-world government ideas because I just- you see all these contentious, fractious governments and a big company like Phillips Petroleum or Exxon or Microsoft or one of these gigantic international companies is actually bigger than most of those countries already. So to me, that's more an issue. I must say I don't think very much in terms of the Trilateral Commission and so forth. Because simply because I don't think that's where the real power is.
 
 [03:05:53] Art Bell:  
-Well, my observation has always been, if there is a great hidden hand running everything, it's not doing a very good job because the world is an awful mess.
+Well, my observation has always been, if there is a great hidden hand running everything, it's not doing a very good job because the world-
+
+[03:06:01] Whitley Strieber:  
+Yeah.
+
+[03:06:02] Art Bell:  
+Is an awful mess.
 
 [03:06:03] Whitley Strieber:  
-Got Parkinson's or something? That hand is not steady.
+Got Parkinson's or something? I mean, that hand is not, is not steady.
 
 [03:06:08] Art Bell:  
 Precisely. East of the Rockies, you're on the air with Whitley Strieber and Dr. Roger Leir. Hi.
@@ -2466,7 +2472,13 @@ Hi, Art. Dave up in Packerland, Milwaukee.
 Yes, sir.
 
 [03:06:17] Caller 10 (Dave):  
-Hey. Question for your guests tonight. I called you last weekend and asked you about this, and I figure I ask these guests now. You guys heard about the implant study that was done, I think, a couple weeks ago, where an implant was put in a person's head who was, I think, mute or deaf, and they were- the guy was able to communicate with a computer. And I was just wondering if you give some feedback as to about that technology and is that going to be something in the future and if it relates to Whitney's situation?
+Hey. Question for your guests tonight. I called you last weekend and asked you about this, and I figure I ask these guests now. You guys heard about the implant study that was done, I think, a couple weeks ago, where an implant was put in a person's head who was, I think, mute or deaf, and they were- the guy was able to communicate with a computer.
+
+[03:06:34] Unknown Speaker 2:  
+Was it-
+
+[03:06:34] Caller 10 (Dave):  
+And I was just wondering if you give some feedback as to about that technology and is that going to be something in the future and if it relates to Whitney's situation?
 
 [03:06:43] Art Bell:  
 All right. I don't think that's the kind of implant Whitley has.

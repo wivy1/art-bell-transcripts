@@ -569,13 +569,25 @@ It's been really exciting for me because I kind of just stumbled onto it. I didn
 All right, you know something also about the chupacabra, don't you?
 
 [00:42:02] Bill Miller:  
-Yes, that's right. In fact, there's been several sightings of the chupacabra in the Tampa Bay area. I'm not. I'm sure all your listeners are familiar with the chupacabra story. It's a very popular in the Hispanic community who've seen many sightings of it. A lot of people feel that the chupacabra, which is a, I think it's been described as three to four feet tall, with spines like coming out of the back of its head. Mm-hmm. It's a blood sucking type animal. It is particularly tough on farm animals and livestock. There's been many sightings in Puerto Rico. A lot of people have suggested that the chupacabra is perhaps a chemical weapons experiment by Castro or some other government that's gone bad.
+Yes, that's right. In fact, there's been several sightings of the chupacabra in the Tampa Bay area. I'm not. I'm sure all your listeners are familiar with the chupacabra story. It's a very popular in the Hispanic community who've seen many sightings of it. A lot of people feel that the chupacabra, which is a, I think it's been described as three to four feet tall, with spines like coming out of the back of its head.
+
+[00:42:33] Art Bell:  
+Mm-hmm.
+
+[00:42:33] Bill Miller:  
+It's a blood sucking type animal. It is particularly tough on farm animals and livestock. There's been many sightings in Puerto Rico. A lot of people have suggested that the chupacabra is perhaps a chemical weapons experiment by Castro or some other government that's gone bad.
 
 [00:42:54] Art Bell:  
 It wouldn't surprise me. I don't know. Are you able to document? What are you able to document in terms of not just sightings, but attacks on animals or even humans? Has there been any of that?
 
 [00:43:10] Bill Miller:  
-Well, there's been some livestock mutilations right down where our buddy Bob, the captain, the boat captain lives, Bob Bonell, in Ruskin, and Ruskin's a farming community. One of the things that I heard is that they think that perhaps it may have come up on the ships which come up from the Caribbean may have gotten you know. There's been many sightings in Miami, which is a heavy shipping port, and Tampa, of course, has some shipping coming in from the Caribbean also.
+Well, there's been some livestock mutilations right down where our buddy Bob, the captain, the boat captain lives, Bob Bonell,
+
+[00:43:19] Art Bell:  
+Uh-huh.
+
+[00:43:19] Bill Miller:  
+in Ruskin, and Ruskin's a farming community. One of the things that I heard is that they think that perhaps it may have come up on the ships which come up from the Caribbean may have gotten you know. There's been many sightings in Miami, which is a heavy shipping port, and Tampa, of course, has some shipping coming in from the Caribbean also.
 
 [00:43:39] Art Bell:  
 There was a car. Now I'm sure you probably saw the story, and it was either near Fort Lauderdale, I believe Fort Lauderdale, somewhere between there and Miami, and a car was attacked.

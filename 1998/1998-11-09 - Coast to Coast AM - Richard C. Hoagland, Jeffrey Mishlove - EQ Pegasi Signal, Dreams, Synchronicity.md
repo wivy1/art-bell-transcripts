@@ -2856,6 +2856,9 @@ Hey, you're talking to one of the world's great psychics, Art.
 [03:06:00] Art Bell:  
 Oh, really?
 
+[03:06:01] Jeffrey Mishlove:  
+Mm-hmm.
+
 [03:06:02] Beverly Jaegers:  
 Well, thank you for that. I just happened to get up, turn the radio on, and there was an old friend I hadn't heard from for decades.
 
@@ -2902,7 +2905,7 @@ Borrowing techniques from the Russians.
 Well, that sure brings up an interesting topic. Thank you, ma'am, and we'll talk to you at a greater length in the future. But she said the Russians. The Russians, Dr. Mishlove, have been doing this kind of work. Still are doing it. They don't laugh at it. They don't scoff at it. They still spend money on it extensively, rubles they don't have. I might add, they believe extensively in this sort of thing. Why do you think their culture allows that, and ours sort of laughs it off or scoffs at it?
 
 [03:07:46] Jeffrey Mishlove:  
-Well, they have their own skeptics as well. I've been to Russia. I've talked to researchers there, and I think partially there is a myth in this country that the Russians are ahead of us and much more advanced. I think basically the Russians are pragmatic and they're willing to look at what works, and actually in our culture we are too. And I think truth be told, the research and the cultural activity in this country is more evolved than the Russians have been doing, and with regard to Bev Jaeger who called, I really don't know the details of how she trained herself, but I do know she did that.
+Well, they have their own skeptics as well. I've been to Russia. I've talked to researchers there, and I think partially there is a myth in this country that the Russians are ahead of us and much more advanced. I think basically the Russians are pragmatic and they're willing to look at what works, and actually in our culture we are too. And I think truth be told, the research and the cultural activity in this country is more evolved than the Russians have been doing, and with regard to Bev Jaeger who called, I really don't know the details of how she trained herself, but I do know she did that, and-
 
 [03:08:26] Art Bell:  
 Well, she said the Russians.
