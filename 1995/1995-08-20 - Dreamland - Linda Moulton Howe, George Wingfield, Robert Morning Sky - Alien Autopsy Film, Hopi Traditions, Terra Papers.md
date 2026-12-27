@@ -823,7 +823,7 @@ Mike and Diane were living the American dream, enjoying family life until unexpe
 Because in fact, the madness that you mentioned earlier will come to an end. But I also have to say that my heart it hurts, it pains to think that there will be those because they refuse to look around them, they cover their eyes with blinders, are not going to be able to see what is going on. And I can only suggest that the comet, the eclipse, and what is going to occur between now and its appearance, I would suggest that we just let it speak for itself. And if it doesn't seem to speak with a thunder, I would be surprised.
 
 [01:53:48] Art Bell:  
-Here's one other fact seems relevant. Art, would you please ask your guest if he is aware of Terence McKenna's Time Wave? is a map of time derived from the Chinese I Ching or Book of Changes, and claims the end of time to be December 21st, 2012. From Pam and Jeff in Eugene, Oregon.
+Here's one other fax seems relevant. Art, would you please ask your guest if he is aware of Terence McKenna's Time Wave? It is a map of time derived from the Chinese I Ching or Book of Changes, and claims the end of time to be December 21st, 2012. From Pam and Jeff in Eugene, Oregon.
 
 [01:54:15] Art Bell:  
 Thank you.
