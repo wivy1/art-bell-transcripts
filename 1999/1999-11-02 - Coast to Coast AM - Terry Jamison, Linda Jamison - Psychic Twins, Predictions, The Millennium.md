@@ -1990,7 +1990,7 @@ Yes, so I've heard. All right. Okay.
 Thanks so much.
 
 [01:58:12] Art Bell:  
-All right, thank you. Wester, the Rockies, you're on the air with the Jamison twins.
+All right, thank you. West of the Rockies, you're on the air with the Jamison twins.
 
 [01:58:17] Caller 22 (Nadine):  
 Hi, this is Nadine calling from Newport Beach. Nadine, can you pick up for me?
@@ -2002,15 +2002,13 @@ Of course.
 Yeah. And I also practice Buddhism.
 
 [01:58:25] Art Bell:  
-Okay, you're gonna have to you're gonna have to screech out.
+Okay, you're gonna have to you're gonna have to screech at us.
 
 [01:58:27] Caller 22 (Nadine):  
-Oh, I'm sorry.
-
-Can you hear me?
+Oh, I'm sorry. Can you hear me okay now?
 
 [01:58:28] Art Bell:  
-Okay, now much better.
+Much better.
 
 [01:58:30] Caller 22 (Nadine):  
 Okay, well I practice Buddhism too. I'm an SGI member as well. Yay! Up here, yeah.
@@ -2784,7 +2782,7 @@ Uh-huh.
 We had only four copies.
 
 [02:25:16] Art Bell:  
-Well, there you are. Thank you very much. Yeah, I. The Quickening really is more of a current affair. Actually, it's rather prophetic, considering when it was written, and considering what we're going through now, and that's all I can say. You know, check it out for yourself. Be my guest. It's a good book. I'm still very, very, very proud of that book. I'll have a new one coming out soon. The Coming Global Superstorm. But I really do still recommend, if you can find it, The Quickening. I think you will find it contemporary. I think you will find it eye opening. And somewhat prophetic, though I do not profess to be any kind of prophet. As for the Rockies, you're on the air. Hello.
+Well, there you are. Thank you very much. Yeah, I. The Quickening really is more of a current affair. Actually, it's rather prophetic, considering when it was written, and considering what we're going through now, and that's all I can say. You know, check it out for yourself. Be my guest. It's a good book. I'm still very, very, very proud of that book. I'll have a new one coming out soon. The Coming Global Superstorm. But I really do still recommend, if you can find it, The Quickening. I think you will find it contemporary. I think you will find it eye opening. And somewhat prophetic, though I do not profess to be any kind of prophet. West of the Rockies, you're on the air. Hello.
 
 [02:26:16] Caller 34 (Ben):  
 Hi, Art. My name is Ben. I'm calling from Moses Lake, Washington.
@@ -2859,13 +2857,13 @@ Hi, Mr. Bill.
 Yes.
 
 [02:29:57] Caller 35:  
-Oh, I want. I wanted to talk to you about Bellingham and the chemtrails,
+Oh, I wanted to talk to you about Bellingham and the chemtrails.
 
 [02:30:02] Art Bell:  
-Bellingham,
+Yes.
 
 [02:30:02] Caller 35:  
-Washington.
+Bellingham, Washington.
 
 [02:30:03] Art Bell:  
 We may have William Thomas on the air tonight.
@@ -2874,10 +2872,22 @@ We may have William Thomas on the air tonight.
 Oh, okay. Well, I know I can't. I'm lucky to get through, and I listen to you all the time. And I just wanted to report that it is so bad here in the Northwest.
 
 [02:30:17] Art Bell:  
-That's what I understand. I've been getting a million emails and faxes.
+That's what I understand.
+
+[02:30:20] Caller 35:  
+Yep.
+
+[02:30:20] Art Bell:  
+I've been getting a million emails and faxes.
 
 [02:30:22] Caller 35:  
-Yep, and when you look at the sky, you don't really see a sky anymore. You see kind of a blanket of chemicals, with an occasional glimpse of the real sky.
+Yep, and when you look at the sky, you don't really see a sky anymore. You see kind of a blanket of chemicals,
+
+[02:30:29] Art Bell:  
+Yes.
+
+[02:30:29] Caller 35:  
+with an occasional glimpse of the real sky.
 
 [02:30:32] Art Bell:  
 Yes.
@@ -2886,10 +2896,10 @@ Yes.
 And I do enjoy your programs, and keep up the good work.
 
 [02:30:36] Art Bell:  
-Thank you so very much. I don't know what to make of chemtrails. We may have William Thomas on tonight if we can make connections. We've kind of arranged for it, and he's got some very shocking things, which are embargoed until we do the program. So I can't talk about it. But tomorrow night, with a little bit of luck, we'll connect with William Thomas. He was supposed to send me his phone number, and he didn't. Buzz of the Rockies, you're on the air.
+Thank you so very much. I don't know what to make of chemtrails. We may have William Thomas on tonight if we can make connections. We've kind of arranged for it, and he's got some very shocking things, which are embargoed until we do the program. So I can't talk about it. But tomorrow night, with a little bit of luck, we'll connect with William Thomas. He was supposed to send me his phone number, and he didn't. West of the Rockies, you're on the air. Hi.
 
 [02:31:04] Caller 36 (Craig):  
-Hi. Hi, Art. This is Craig Craig in Missoula.
+Hi, Art. This is Craig Craig in Missoula.
 
 [02:31:06] Art Bell:  
 Hello.
