@@ -1591,7 +1591,7 @@ It's $120K for whole body. It's $50K for neuro, and typically you pay for it wit
 Right, and I suppose if you have planned properly, you could be financially way ahead of the game when you come back.
 
 [01:44:03] Ralph Merkle:  
-Oh, absolutely. Benjamin Franklin, when he was dying, put a thousand pounds into an account in Philadelphia, another thousand pounds into an account in Washington, and 200 years later they were worth millions of dollars. So just to give you an illustration of compound interest.
+Oh, absolutely. Benjamin Franklin, when he was dying, put 1,000 pounds into an account in Philadelphia, another 1,000 pounds into an account in Washington, and 200 years later they were worth millions of dollars. So just to give you an illustration of compound interest.
 
 [01:44:22] Art Bell:  
 Of course, he's not around to enjoy it.

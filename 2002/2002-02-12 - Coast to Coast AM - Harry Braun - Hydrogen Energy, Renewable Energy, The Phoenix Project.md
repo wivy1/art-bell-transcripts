@@ -1535,7 +1535,7 @@ Well, let's talk about that for one second, Art. Let's talk about a fair account
 All right.
 
 [01:33:18] Harry Braun:  
-Because when we talk about what's economic, I heard in Senate testimony that our country's spending a billion dollars a week to fight the war on terrorism. I'm sorry, billion dollars a day. A day?
+Because when we talk about what's economic, I heard in Senate testimony that our country's spending $1 billion a week to fight the war on terrorism. I'm sorry, $1 billion a day. A day?
 
 [01:33:29] Art Bell:  
 That's a lot of money.

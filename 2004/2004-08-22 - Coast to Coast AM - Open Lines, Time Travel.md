@@ -1303,7 +1303,7 @@ Yeah, there's four rooms out there.
 That's what we spent the money on. Was just hanging around out there.
 
 [01:54:48] Art Bell:  
-Seven grand. Well, that's a hell of a story, man. Thank you very, very much for the call. That's really a cool story. Yeah, Bugsy. Bugsy was mafia. Bugsy is the man who founded Las Vegas. The founding father of Las Vegas. That's quite a claim, huh? Gangster founded the city. Well, he did. He could have. We've often wondered, you know, if he'd stumbled over the hill, Las Vegas might be where I'm sitting at the moment. That's an incredible story. And you know something else? It kind of figures that Bugsy'd be hanging around. And where else would he be? That was a good one. All right, we're reserving the first-time caller line now for time travelers only, and that number is 775-727-1222. But time travelers only. Wildcard line, you're on the air.
+7 grand. Well, that's a hell of a story, man. Thank you very, very much for the call. That's really a cool story. Yeah, Bugsy. Bugsy was mafia. Bugsy is the man who founded Las Vegas. The founding father of Las Vegas. That's quite a claim, huh? Gangster founded the city. Well, he did. He could have. We've often wondered, you know, if he'd stumbled over the hill, Las Vegas might be where I'm sitting at the moment. That's an incredible story. And you know something else? It kind of figures that Bugsy'd be hanging around. And where else would he be? That was a good one. All right, we're reserving the first-time caller line now for time travelers only, and that number is 775-727-1222. But time travelers only. Wildcard line, you're on the air.
 
 [01:55:46] Caller 19 (Peter):  
 Hi. Hi, this is Peter from Sedona.

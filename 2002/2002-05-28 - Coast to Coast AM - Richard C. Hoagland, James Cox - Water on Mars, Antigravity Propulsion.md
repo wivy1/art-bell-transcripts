@@ -1544,10 +1544,10 @@ Basically, we would like to get to a prototype status, which would be like ready
 But I mean, if I said, look, the funds are endless, and I'm here to write you a check, I want to know how much money it's going to take you. I'm ready to write.
 
 [01:19:01] James Cox:  
-I think hundred thousand dollars for the engineering and also to do duration testing.
+I think $100,000 for the engineering and also to do duration testing.
 
 [01:19:08] Art Bell:  
-Hundred thousand dollars, would you there? So, minus if you don't get the hundred thousand, which is really it's a lot, and yet it's a drop in the bucket with what you're talking about here. If you don't get the hundred thousand, you're going to proceed anyway, aren't you?
+$100,000, would you there? So, minus if you don't get the 100,000, which is really it's a lot, and yet it's a drop in the bucket with what you're talking about here. If you don't get the 100,000, you're going to proceed anyway, aren't you?
 
 [01:19:23] James Cox:  
 I'm going to plod along at my snail's pace with my limited resources, and the next step is to try to get my hands on that 10 horsepower engine.
@@ -1823,13 +1823,13 @@ Gotcha. Hold it right there, James. We will be right back. Jay Cox is my guest. 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:34:37] Art Bell:  
-Tomorrow night, by the way, is going to be very, very interesting. Major Ed Dames is going to be. We're going to ask about Chandra Levy, among many other things, of course. But we'll certainly ask about that. That one's really up in the air, kind of like this morning's topic. What an incredible topic! Kathy, fast blast. What have I missed? His pack cocks himself, working on anti gravity. Is it on your web? Yes, it is. By the way, she goes on. I printed the diagram. Is this some form of forced rapture? Forced rapture. So I don't know. That would be technology then that only the Christians would have, and off they'd go. Tombo dead, thinking this internet thing might finally take off. My guest is James Cox, and he's an engineer, and he's a lot of things. He's a wild man, but he may be absolutely right about what he's doing now. Mike in Las Vegas, I you know I think makes a pretty good observation. You know I get these little computer messages, James, as I do the show, and he does make a good point. He said, "Look, how hard could it be for him to get funding? I just don't get it." I mean, you're talking about the cost of a, and I mean not certainly a hundred grand to get really do it right, but I mean to get a model that would fly, or that's not the right word really, would do what it does anyway defy gravity or, you know, I keep getting stuck in all this just so people can understand it. I guess that includes me. But getting to that scale model, you're only talking about an engine and some work on your part. It's not that much money. How hard could it be to get that much money?
+Tomorrow night, by the way, is going to be very, very interesting. Major Ed Dames is going to be. We're going to ask about Chandra Levy, among many other things, of course. But we'll certainly ask about that. That one's really up in the air, kind of like this morning's topic. What an incredible topic! Kathy, fast blast. What have I missed? His pack cocks himself, working on anti gravity. Is it on your web? Yes, it is. By the way, she goes on. I printed the diagram. Is this some form of forced rapture? Forced rapture. So I don't know. That would be technology then that only the Christians would have, and off they'd go. Tombo dead, thinking this internet thing might finally take off. My guest is James Cox, and he's an engineer, and he's a lot of things. He's a wild man, but he may be absolutely right about what he's doing now. Mike in Las Vegas, I you know I think makes a pretty good observation. You know I get these little computer messages, James, as I do the show, and he does make a good point. He said, "Look, how hard could it be for him to get funding? I just don't get it." I mean, you're talking about the cost of a, and I mean not certainly 100 grand to get really do it right, but I mean to get a model that would fly, or that's not the right word really, would do what it does anyway defy gravity or, you know, I keep getting stuck in all this just so people can understand it. I guess that includes me. But getting to that scale model, you're only talking about an engine and some work on your part. It's not that much money. How hard could it be to get that much money?
 
 [01:36:39] James Cox:  
-The other thing that would be included, hopefully, would be to put together a computer simulation. I think that would be. I don't know if the same person could do it as the engineer, but somebody needs to do a mathematical modeling of it so we can really dig into optimizing the design. You're absolutely right. A hundred thousand should be able to be achievable. The only problem is, does take time.
+The other thing that would be included, hopefully, would be to put together a computer simulation. I think that would be. I don't know if the same person could do it as the engineer, but somebody needs to do a mathematical modeling of it so we can really dig into optimizing the design. You're absolutely right. 100,000 should be able to be achievable. The only problem is, does take time.
 
 [01:37:05] Art Bell:  
-Yeah, but even if you get a hundred grand, if you get the right size engine, now that's going to be cheap relatively compared to the hundred thousand, right?
+Yeah, but even if you get 100 grand, if you get the right size engine, now that's going to be cheap relatively compared to the 100,000, right?
 
 [01:37:13] James Cox:  
 Right.
@@ -2336,13 +2336,13 @@ Yeah, I'm I just like I said, asleep at the switch. And there's other videos on 
 All right, here's and you wouldn't have to sell that many to get enough money to you know at least try a model, would you?
 
 [01:58:38] James Cox:  
-Well, the hundred thousand. If I could sell a thousand, get a thousand customers,
+Well, the 100,000. If I could sell 1,000, get 1,000 customers,
 
 [01:58:44] Art Bell:  
 Yes, then obviously
 
 [01:58:45] James Cox:  
-A hundred dollars purchases each, I'd be in good shape.
+$100 purchases each, I'd be in good shape.
 
 [01:58:49] Art Bell:  
 You'd be in good shape. All right, Fritz in Phoenix, Arizona says hi, Art. According to my math, the personal lifter should be able to lift one of the cement test blocks off the ground. Has he tried to lift anything lighter than one hundred and fifty pounds? And if not, why not?

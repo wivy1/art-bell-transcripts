@@ -2822,7 +2822,7 @@ You're exactly there because I've suffered for many years with a problem. I've g
 I know.
 
 [02:59:00] Caller 26:  
-And it's really depressing. And before I had my illness, I worked quite a number of years in the banking business and so forth, and taking a loan application from a doctor or a potential doctor, he's only had about a year behind him. How that guy could actually estimate that he was going to make sixty grand that year, and this is back in the pre-eighties, okay? Based on the number of, he was an internal medicine specialist. Based on the number of procedures he was going to perform, was beyond me.
+And it's really depressing. And before I had my illness, I worked quite a number of years in the banking business and so forth, and taking a loan application from a doctor or a potential doctor, he's only had about a year behind him. How that guy could actually estimate that he was going to make 60 grand that year, and this is back in the pre-eighties, okay? Based on the number of, he was an internal medicine specialist. Based on the number of procedures he was going to perform, was beyond me.
 
 [02:59:35] Art Bell:  
 Well, it's not beyond me. Thank you. Did he get the loan?

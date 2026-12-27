@@ -449,13 +449,13 @@ Always,
 All the advanced technology that we have to offer, and the hormonal replacement therapy too. Right, that can be expensive. But if you're, you know, if you're like me and you're a little frugal and you know you're on a budget, you can do an entire anti-aging medicine program to the level of about 90% of everything for less than $4,000 a year.
 
 [00:35:31] Art Bell:  
-Four grand? Well, that's still money.
+4 grand? Well, that's still money.
 
 [00:35:35] Ronald Klatz:  
 It's money, but it's. I look at it as
 
 [00:35:37] Art Bell:  
-All right. Straight out question: That four grand a year?
+All right. Straight out question: That 4 grand a year?
 
 [00:35:41] Ronald Klatz:  
 Yeah.
@@ -1079,7 +1079,7 @@ Yeah,
 It's you know, we used to call it as something on toast, and it really is.
 
 [01:08:43] Art Bell:  
-Bottom line here, folks, seems to be if you can afford about four grand a month, beginning when you're how old, doctor?
+Bottom line here, folks, seems to be if you can afford about 4 grand a month, beginning when you're how old, doctor?
 
 [01:08:50] Ronald Klatz:  
 I would have no hesitation recommending starting an anti-aging program as soon as someone sees the first signs of aging, which is usually in one's 30s, but in the future, we may start doing anti-aging interventions in utero. As a matter of fact, we're doing them now. We're doing them now. When we find children who are born or who are in utero with heart problems, we go in and we do open heart surgery inside the uterus. You know, genetics. We're discovering ways to treat genetic diseases in the uterus. So, I mean, in the years to come, we're going to play with people's genetics and their metabolism earlier and earlier and earlier. But for right now, given the state of the art, I would say once someone starts to feel or notice some aging-related disorder, or discovers that they have a predisposition because of their genetics cancer or heart disease or diabetes, that they should start taking care of it right then and there. And if that's in their twenties, that's great.
