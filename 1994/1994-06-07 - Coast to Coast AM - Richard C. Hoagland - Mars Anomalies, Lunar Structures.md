@@ -978,7 +978,7 @@ In November of '69, the second lunar landing mission.
 I recall.
 
 [00:57:10] Richard C. Hoagland:  
-And there were fifty some, sixty some pictures reproduced in that catalog, and those were all perfect. And I began to say, this is kind of weird, because either we had a drastic fall off in catalog production technology at NASA between 1969 and 1971, or we had a radical shortage of ink, particularly white ink. Okay. Or maybe there's something more interesting because the photographs that were blank were of Ukert.
+And there were 50 some, 60 some pictures reproduced in that catalog, and those were all perfect. And I began to say, this is kind of weird, because either we had a drastic fall off in catalog production technology at NASA between 1969 and 1971, or we had a radical shortage of ink, particularly white ink. Okay. Or maybe there's something more interesting because the photographs that were blank were of Ukert.
 
 [00:57:41] Art Bell:  
 Uh huh.

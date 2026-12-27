@@ -22,7 +22,7 @@ In a moment, Linda Moulton Howe.
 Week three. Now to Linda Moulton Howe back in Philadelphia. Linda, good evening.
 
 [00:04:07] Linda Moulton Howe:  
-Hi, Art. Hi. I was really interested in your report about the issue of triangular craft putting beams down in forty-some states reported.
+Hi, Art. Hi. I was really interested in your report about the issue of triangular craft putting beams down in 40-some states reported.
 
 [00:04:17] Art Bell:  
 Yes.

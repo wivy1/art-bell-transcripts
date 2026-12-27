@@ -262,7 +262,7 @@ Okay, bismuth is one of the elements. It is next on the periodic chart beyond le
 My God!
 
 [00:27:04] Linda Moulton Howe:  
-In between each of these thin, thin layers of magnesium, and that there are fifteen or more layers of the magnesium bismuth, magnesium bismuth, magnesium bismuth, and so forth.
+In between each of these thin, thin layers of magnesium, and that there are 15 or more layers of the magnesium bismuth, magnesium bismuth, magnesium bismuth, and so forth.
 
 [00:27:18] Art Bell:  
 Ah, yeah, I could see the layers with a magnifying glass. Now I couldn't see what your scientists could see, but I could tell that it was layered very strangely, Linda.

@@ -164,7 +164,7 @@ And tune up and down the dial because you don't know exactly where to look. And 
 Yes.
 
 [00:23:40] Richard Berendzen:  
-In 1992, it was turned on in a major way in the 500th anniversary of the landing of Columbus in this hemisphere. But then, just a few months later, it was cut off again because of the budget squeeze here in Washington. Well, I'm a member of the board of the Planetary Society, and you know we're a very large space-oriented organization. And through private philanthropy, they provided the money so that a team up at Harvard is running what's called the billion-channel analyzer. So it is scanning up and down the radio dial, literally looking at a billion different frequency bands.
+In 1992, it was turned on in a major way in the 500th anniversary of the landing of Columbus in this hemisphere. But then, just a few months later, it was cut off again because of the budget squeeze here in Washington. Well, I'm a member of the board of the Planetary Society, and you know we're a very large space-oriented organization. And through private philanthropy, they provided the money so that a team up at Harvard is running what's called the billion-channel analyzer. So it is scanning up and down the radio dial, literally looking at 1 billion different frequency bands.
 
 [00:24:16] Art Bell:  
 Years ago, you'd be the perfect person to answer this. Really, there was something called the Brookings Report, and I bet you're familiar with it. If not, in brief, it simply says if we were to con if we were contacted or visited by an intelligence greater than ours, and that information got out, that it would so destroy religious scientific paradigms as to cause anarchy, people giving up on faiths, all that sort of crazy thing. What do you think?

@@ -1045,7 +1045,7 @@ Sort of. Not exactly, but sort of. In other words, if there was enough of the st
 Right.
 
 [01:33:25] Charles Ostman:  
-But I visualize sort of a generic organic gray goo of stuff, if you want to call it. It was like like genetic. You know, you might have like ten different variations that has a high percentage of protein, so you can actually get a meat like things out of it, and then you can flavor the meat certain ways. You know, all these things. But these are all chemistry processes. Therefore, once you've mapped in the software of that molecular matrix. Theoretically, yeah, you can have whatever steak with whatever flavor or something else, and you can invent things that don't exist now. This, to me, is the real boundary. I'm a consumer.
+But I visualize sort of a generic organic gray goo of stuff, if you want to call it. It was like like genetic. You know, you might have like 10 different variations that has a high percentage of protein, so you can actually get a meat like things out of it, and then you can flavor the meat certain ways. You know, all these things. But these are all chemistry processes. Therefore, once you've mapped in the software of that molecular matrix. Theoretically, yeah, you can have whatever steak with whatever flavor or something else, and you can invent things that don't exist now. This, to me, is the real boundary. I'm a consumer.
 
 [01:33:58] Art Bell:  
 You can invent things that do not now exist.
@@ -1165,7 +1165,7 @@ Well, actually, on my business card it says strategic synergist, and I actually,
 It's really hard to imagine a whole room of people like you together surviving.
 
 [01:37:29] Charles Ostman:  
-We there is a well. It's a new type of techno scientific discipline where social science, economics, and ten or twelve different set of disciplines have to actually be cross correlated to come up with one contiguous information stream.
+We there is a well. It's a new type of techno scientific discipline where social science, economics, and 10 or 12 different set of disciplines have to actually be cross correlated to come up with one contiguous information stream.
 
 [01:37:43] Art Bell:  
 All right. All right, Charles. Hold on. We're at the bottom of the hour. It is tomorrow tomorrow's world today, and you've got to kind of get in this to understand what it is he's talking about. But what he's really saying is, it's all here now. It's just learning to use it. We'll be right back.

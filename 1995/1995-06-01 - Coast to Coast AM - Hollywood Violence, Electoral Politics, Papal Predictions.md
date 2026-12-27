@@ -2197,10 +2197,10 @@ Yeah. You know this thing about Newt Gingrich?
 Yes.
 
 [02:27:01] Caller 36 (Big Al):  
-I disagree with. I don't think that he is prepared to be president. He's a brilliant man, and he's a good leader. But leading five hundred and some people in Congress and leading a whole nation are two different things.
+I disagree with. I don't think that he is prepared to be president. He's a brilliant man, and he's a good leader. But leading 500 and some people in Congress and leading a whole nation are two different things.
 
 [02:27:17] Art Bell:  
-Actually, a hundred less than that in Congress. You know, he can't lead anybody in the Senate. Well, who do you think is prepared to be president?
+Actually, 100 less than that in Congress. You know, he can't lead anybody in the Senate. Well, who do you think is prepared to be president?
 
 [02:27:27] Caller 36 (Big Al):  
 I think Bob Dole is better prepared than
@@ -2807,7 +2807,7 @@ That's right. Yeah,
 [02:56:11] Caller 46 (Rob):  
 If you're going to come, you know why be a softie about it?
 
-The reason I was calling was about the Ebola thing. You know, I've heard so many different things when it first came out. You know, when the first time I heard the story, there was like a hundred and some deaths, and then by the next day they had it down to like forty. And then the end of last week, I just all reporting of any kind kind of dropped right off the end. I wonder if you had any news about what was going on over there.
+The reason I was calling was about the Ebola thing. You know, I've heard so many different things when it first came out. You know, when the first time I heard the story, there was like 100 and some deaths, and then by the next day they had it down to like 40. And then the end of last week, I just all reporting of any kind kind of dropped right off the end. I wonder if you had any news about what was going on over there.
 
 [02:56:37] Art Bell:  
 Well, maybe some of the people doing the counting are infected.

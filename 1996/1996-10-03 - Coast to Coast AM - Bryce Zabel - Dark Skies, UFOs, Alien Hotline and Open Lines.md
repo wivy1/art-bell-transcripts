@@ -590,7 +590,7 @@ And we will come up with yet another alternative theory for some of what went on
 All right, let's go.
 
 [00:46:53] Bryce Zabel:  
-In fact, are there fifty other areas before you get to Area 51? That's what we want to know.
+In fact, are there 50 other areas before you get to Area 51? That's what we want to know.
 
 [00:46:58] Art Bell:  
 I'd like to know same thing. I have no idea. I know there's an S four, so it's not just numbers, but it's letters and numbers, and it's all mixed up. I have no idea, Bryce. East of the Rockies, you're on the air with Bryce Zabel. Hi.

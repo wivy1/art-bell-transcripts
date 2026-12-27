@@ -3107,7 +3107,7 @@ He didn't say. He just said that that seemed to be the only thing that all the p
 I don't want to believe that can occur.
 
 [02:46:58] Caller 33 (Cindy):  
-Oh, aren't you getting so big? Three hundred and sixty-some affiliates now.
+Oh, aren't you getting so big? 360-some affiliates now.
 
 [02:47:01] Art Bell:  
 Yeah.

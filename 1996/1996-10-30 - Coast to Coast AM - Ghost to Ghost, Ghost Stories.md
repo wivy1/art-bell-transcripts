@@ -1095,7 +1095,7 @@ Right. And well, we're out in the middle of the ocean. It's bound to get boring.
 Well, ships are as likely a place as any for a haunting, maybe more likely than most.
 
 [01:01:17] Caller 13:  
-Well, yeah, I was also in the Forrestal, and we had like you know there was a big fire on there, and we had well over a hundred and some people get killed.
+Well, yeah, I was also in the Forrestal, and we had like you know there was a big fire on there, and we had well over 100 and some people get killed.
 
 [01:01:26] Art Bell:  
 I recall.

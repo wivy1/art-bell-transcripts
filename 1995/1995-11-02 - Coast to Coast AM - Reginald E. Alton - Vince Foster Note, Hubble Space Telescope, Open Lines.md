@@ -2389,7 +2389,7 @@ Yeah, and I want to thank you. You have such a nice show.
 I know,
 
 [02:36:45] Caller 26:  
-And I get you in about sixteen different ways, probably on the coast here.
+And I get you in about 16 different ways, probably on the coast here.
 
 [02:36:49] Art Bell:  
 You do well.

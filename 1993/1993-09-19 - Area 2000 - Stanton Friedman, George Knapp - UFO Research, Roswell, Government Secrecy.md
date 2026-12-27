@@ -514,7 +514,7 @@ So if there were such things, they'd have to go through another dimension, and I
 Okay. On another subject, very quickly, and then we'll get the phone lines open. The recent Mars Observer mission. Boy, there's an awful lot of rumor going on about it, and I wonder what manner of it has reached you or what you can tell us about it.
 
 [00:57:35] Stanton Friedman:  
-Well, I got called by a Seattle radio station saying that charges had been made by Richard Hoagland and others that NASA, you know, destroyed it to avoid showing them pictures of Mars, and I think that's hogwash. I think one has to recognize if you look back over the history of space projects, there've been loads of failures, things that didn't work. Go back to the Roswell days; loads of the sixty or so V-2 rockets that were brought over from Germany didn't work when they were fired. They fizzled. Our first attempt to put a satellite up went dead on the pad. I mean, that's putting it very kindly.
+Well, I got called by a Seattle radio station saying that charges had been made by Richard Hoagland and others that NASA, you know, destroyed it to avoid showing them pictures of Mars, and I think that's hogwash. I think one has to recognize if you look back over the history of space projects, there've been loads of failures, things that didn't work. Go back to the Roswell days; loads of the 60 or so V-2 rockets that were brought over from Germany didn't work when they were fired. They fizzled. Our first attempt to put a satellite up went dead on the pad. I mean, that's putting it very kindly.
 
 [00:58:14] Art Bell:  
 So you're buying the explanation as given.

@@ -444,7 +444,7 @@ To give you an example, one of the most famous prophecies of Nostradamus, which 
 
 And this is one prophecy, one quantum future, if you will. Now there are about a dozen other prophecies, clearly using anagrams for Henry the Second, that describe in detail the man conquering northern Italy, keeping the peace between the Protestants and Catholics and citizens of France, and basically becoming someone equal, if not transcending, the power of Charles V of the Holy Roman Empire, his near was contemporary. And now none of that happened. Now, and most scholars go, "Well, that's- Nostradamus got that one wrong, didn't he?" And maybe he did.
 
-However, another possibility, and perhaps one of the reasons why so many of the quatrains are obscure, is maybe that was a quantum future that could have been accessed if he'd heeded the warning not to joust. So, what we may be doing now, and I pose in this essay in the book, that many of the famous two hundred or so quatrains that most scholars like myself like to cite about the accuracy of Nostradamus made, if the king had not followed that quantum future and followed the other one-
+However, another possibility, and perhaps one of the reasons why so many of the quatrains are obscure, is maybe that was a quantum future that could have been accessed if he'd heeded the warning not to joust. So, what we may be doing now, and I pose in this essay in the book, that many of the famous 200 or so quatrains that most scholars like myself like to cite about the accuracy of Nostradamus made, if the king had not followed that quantum future and followed the other one-
 
 [00:51:42] Art Bell:  
 John, must have forced you to do a lot of thinking about the nature of time.

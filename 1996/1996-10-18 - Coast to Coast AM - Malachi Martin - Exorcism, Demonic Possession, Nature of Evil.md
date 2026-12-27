@@ -1528,7 +1528,7 @@ Is that okay if I do that, Art?
 The question was, have they succeeded?
 
 [02:40:56] Caller 4:  
-Oh yes, yes. I ministered to a young lady last June. She had multiple nightmares every night. I mean, not just bad dreams, real nightmares. And we went through about oh two to three weeks of deliverance sessions and drove out twenty some demons. Many of them manifesting and speaking and telling us where they're from and...
+Oh yes, yes. I ministered to a young lady last June. She had multiple nightmares every night. I mean, not just bad dreams, real nightmares. And we went through about oh two to three weeks of deliverance sessions and drove out 20 some demons. Many of them manifesting and speaking and telling us where they're from and...
 
 [02:41:17] Art Bell:  
 Doctor, Doctor, is there a danger to what he is doing?

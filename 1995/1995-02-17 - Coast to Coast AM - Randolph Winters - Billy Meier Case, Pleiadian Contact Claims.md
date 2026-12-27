@@ -489,7 +489,7 @@ Yeah.
 And it's quite clearly a flying saucer, as we think of them. I would say almost with serrated edges. That's hard to describe, and a significant dome. And it's quite clear. Now, I'd like to put you on the spot and ask you if you would allow us to publish these photographs in a newsletter.
 
 [00:42:25] Randolph Winters:  
-You're certainly welcome to. As a matter of fact, because of our last show, I've had so many people ask me about the photos, and I'm just starting to get them together. We're putting them on tape to make a new videotape, and I've had quite a few people call me the last few days, and so I, I decided I, I made prints of quite a few of them. I've got about ten different ones laying here on the table of the new photos.
+You're certainly welcome to. As a matter of fact, because of our last show, I've had so many people ask me about the photos, and I'm just starting to get them together. We're putting them on tape to make a new videotape, and I've had quite a few people call me the last few days, and so I, I decided I, I made prints of quite a few of them. I've got about 10 different ones laying here on the table of the new photos.
 
 [00:42:46] Art Bell:  
 Yes.

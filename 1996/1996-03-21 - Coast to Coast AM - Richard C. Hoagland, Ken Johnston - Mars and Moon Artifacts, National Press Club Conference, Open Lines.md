@@ -310,7 +310,7 @@ All right. Since you're the great expert in this area, Ken, how can one photogra
 Well, that that came as a surprise to me because when we would be looking for specific views of the surface, as well as where lunar rocks and things were located, even stereo pairs had sequential numbering back whenever we were getting the original data. So that was a surprise to me.
 
 [00:31:41] Richard C. Hoagland:  
-We now have ten different versions of this one crucial frame, and they're all masquerading art under the same frame number. And for that reason alone, there should be a major inquiry. If I have an X amount of dollars in my bank account, and the IRS comes to me and they say, "Wait a minute, Mr. Hoagland, you have X dollars times ten."
+We now have 10 different versions of this one crucial frame, and they're all masquerading art under the same frame number. And for that reason alone, there should be a major inquiry. If I have an X amount of dollars in my bank account, and the IRS comes to me and they say, "Wait a minute, Mr. Hoagland, you have X dollars times ten."
 
 [00:32:03] Art Bell:  
 Right.

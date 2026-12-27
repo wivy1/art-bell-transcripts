@@ -2201,7 +2201,7 @@ I had an infected hair follicle in my groin area that got into my lymph system. 
 Wow! Did you get so? Did they have to? Did you get to surgery?
 
 [01:30:23] Caller 13 (Mike):  
-Yeah, I had twelve different surgical procedures. The last two were skin grafts to cover the wound. The largest wound they'd had here, that outside of burn victims.
+Yeah, I had 12 different surgical procedures. The last two were skin grafts to cover the wound. The largest wound they'd had here, that outside of burn victims.
 
 [01:30:36] Art Bell:  
 What did they tell you about it when you were going through this? Did they give you the normal? It's very rare.
