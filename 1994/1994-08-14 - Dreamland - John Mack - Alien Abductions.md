@@ -235,7 +235,7 @@ A lot of people have tried to do that. Their question is, you know, why, why don
 
 And videotapes. There's one case that Budd Hopkins reports where they had a videotape running all night, and you see people- there's no videotape of the actual abduction, but you see somehow the videotape gets turned off, and you see the people before the abduction, and you see them in a somewhat different relationship or coming back after the abduction, but you never see anything in between.
 
-And one of the properties that this phenomenon has, the energy properties, all kinds of tricks with electronic media. I mean, it would be- it would be- if they did not- they, whatever this 'they' is, did not want to be discovered, they would have no problem in incapacitating a video camera. I mean, that would be elementary.
+And one of the properties that this phenomenon has, the energy properties, is to effect all kinds of tricks with electronic media. I mean, it would be- it would be- if they did not- they, whatever this 'they' is, did not want to be discovered, they would have no problem in incapacitating a video camera. I mean, that would be elementary.
 
 [00:27:57] Art Bell:  
 Child's play. Child's play to them. Sure. On the toll-free line, you're on the air with Dr. Mack. Hi.
