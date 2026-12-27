@@ -2042,7 +2042,7 @@ Yeah.
 Also, I've heard stories about people that have threatened the plant if they didn't do better. They're going to throw it out. Exactly that. Exactly.
 
 [02:20:26] Art Bell:  
-But now they're trying. Wait a minute. Wait a minute. Who? Who? Who? Who? Who? Did that? Did that get action? If they- they, Cleve?
+But now they're trying. Wait a minute. Wait a minute. Whoa, whoa, whoa, whoa, whoa, whoa. Did that- did that get action? If they- they, Cleve?
 
 [02:20:33] Cleve Backster:  
 Yes.
@@ -2054,10 +2054,13 @@ It did?
 Oh, absolutely.
 
 [02:20:36] Art Bell:  
-In other words, get off your dying up.
+In other words, get off your dying duff.
+
+[02:20:38] Cleve Backster:  
+That's right.
 
 [02:20:39] Caller 17 (Bernard):  
-Yeah. If you don't give, you won't start living. I'm going to take you to the dump.
+Yeah. If you don't- if you don't- you won't start living, I'm going to take you to the dump.
 
 [02:20:43] Cleve Backster:  
 Yeah, I've had a number of people tell me experiences. Yeah, absolutely. You got to get down to earth with them.

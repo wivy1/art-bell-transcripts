@@ -1004,13 +1004,13 @@ You have propaganda institutions designed to get people to believe and to think 
 It's so serious, Richard, because when the Associated Press dispatches a story over the wire, as we just learned, it is then virtually reprinted by probably 90% of all the newspapers across America. That means that you've got one central source of information, and I use the word the word information, not news, because in this case it's quite obvious that what passed for a news story was actually actually belonged on the op-ed page or as an editorial, where it would have been just fine. This is a very non-trivial delineation between news and editorial comment. And as you point out, if we have now crossed that line, then we're in a very, very different America. So I think that the appeal to Mister Rosenthal should be made on journalistic integrity grounds rather than getting into an argument about you or for that matter me.
 
 [01:32:12] Richard C. Hoagland:  
-Absolutely,
+Absolutely. It's not personal.
 
-[01:32:13] Art Bell:  
-It's not not personal. It's about what journalism is becoming in America. It's a very important topic. Otherwise, it's going to just sound like you and I are sitting here whining about a story that was negatively aimed toward us. It's not just that.
+[01:32:14] Art Bell:  
+Yeah, it's not personal. It's about what journalism is becoming in America. It's a very important topic. Otherwise, it's going to just sound like you and I are sitting here whining about a story that was negatively aimed toward us. It's not just that. It's-
 
 [01:32:28] Richard C. Hoagland:  
-No, what bothersome to me is the process. And what was very serendipitous is that Lindsey Tackett and I have had, I think, three conversations. He called me. He started calling a couple of nights ago because he'd heard me on your show discussing the STS-80 video.
+No, what's bothersome to me is the process. And what was very serendipitous is that Lindsey Tackett and I have had, I think, three conversations. He called me. He started calling a couple of nights ago because he'd heard me on your show discussing the STS-80 video.
 
 [01:32:44] Art Bell:  
 Right.

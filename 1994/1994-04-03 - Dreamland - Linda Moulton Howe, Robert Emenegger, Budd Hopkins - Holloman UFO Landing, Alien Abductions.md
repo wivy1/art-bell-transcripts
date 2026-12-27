@@ -1467,34 +1467,82 @@ Did you?
 I didn't see that movie.
 
 [01:44:48] Art Bell:  
-Did you?
+Did you? Did you?
 
 [01:44:49] Caller 14:  
-Did you? But you reminded me. I asked approach control if they saw something on the radar that proceeded north at a high rate of speed, and they reported negative. And I have another question for you, Budd.
+But you reminded me. I asked approach control if they saw something on the radar that proceeded north at a high rate of speed, and they reported negative. And I have another question for you, Budd.
 
 [01:45:02] Budd Hopkins:  
-Sure, very quickly.
+Sure.
+
+[01:45:02] Art Bell:  
+Very quickly.
 
 [01:45:04] Caller 14:  
 Do you recall back in the '50s and into the '60s, there was the Air Force had an operation called Operation Blue Book. It was supposedly the big government collection of data on UFOs.
 
 [01:45:16] Budd Hopkins:  
-It was called Project Blue Book, and it was very little actually. It was billed as big, but it was little. But go ahead.
+Yeah. It was called Project Blue Book, and it was very little actually. It was billed as big, but it was little.
+
+[01:45:21] Caller 14:  
+Yeah.
+
+[01:45:21] Budd Hopkins:  
+But go ahead.
 
 [01:45:21] Caller 14:  
 Well, was that ever declassified? Have you ever had access to the?
 
 [01:45:26] Budd Hopkins:  
-Oh yeah, the material was declassified. But what's happened is that some other reports that we have found out about or got that were declassified separately, material was released about some very good sightings. We found out they were not in Project Blue Book. Really? And so the suggestion was that the really best cases were not not put there. So it's very ambiguous story. It's complicated.
+Oh yeah, the material was declassified. But what's happened is that some other reports that we have found out about or got that were declassified separately, material was released about some very good sightings. We found out they were not in Project Blue Book.
+
+[01:45:42] Caller 14:  
+Really?
+
+[01:45:43] Budd Hopkins:  
+And so the suggestion was that the really best cases were not not put there.
+
+[01:45:47] Art Bell:  
+Mm.
+
+[01:45:48] Budd Hopkins:  
+So-
+
+[01:45:48] Caller 14:  
+I have, I have a little an-
+
+[01:45:48] Budd Hopkins:  
+It's very ambiguous story. It's complicated.
 
 [01:45:51] Caller 14:  
 Yes, I have a little anecdotal information on that.
 
 [01:45:54] Art Bell:  
-Very quickly.
+Very quickly, caller.
 
 [01:45:54] Caller 14:  
-Okay, I have a friend who was in Germany in the Air Force. Subsequent to that, who was highly classified. I mean, he was working in highly classified project. Ran across an officer who was in that Operation Blue Book. Passed, say, hey, what about this? You know, we're down here in the vault. Tell me about it. He says, I do not want to discuss it, and that is the end of that.
+Okay, I have a friend who was in Germany in the Air Force subsequent to that,
+
+[01:45:58] Budd Hopkins:  
+Mm-hmm.
+
+[01:45:59] Caller 14:  
+who was highly classified. I mean, he was working in highly classified projects. Ran across an officer who was in that Operation Blue Book.
+
+[01:46:08] Budd Hopkins:  
+Mm-hmm.
+
+[01:46:08] Caller 14:  
+Asked, "Say, hey, what about this? You know, we're down here in the vault. Tell me about it."
+
+[01:46:12] Budd Hopkins:  
+Mm-hmm.
+
+[01:46:13] Caller 14:  
+He says, "I do not want to discuss it," and that is the end of that.
+
+[01:46:17] Budd Hopkins:  
+Mm-hmm.
 
 [01:46:18] Art Bell:  
 All right. Well, that has to be the end of that too. Thank you very much, caller.

@@ -1262,28 +1262,70 @@ I just wanted to talk to you about One of your callers earlier this evening that
 Okay.
 
 [01:54:10] Caller 20 (Jim):  
-I wanted to set something straight here with a lot of people. Not everybody who believes in the science or religion of Wicca believes in the Christian view of fate and as their all power. There's a lot of us out there who are very loving people. You know, we're a nature-based religion. We don't follow the.
+I wanted to set something straight here with a lot of people. Not everybody who believes in the science or religion of Wicca believes in the Christian view of Satan as their all power. There's a lot of us out there who are very loving people. You know, we're a nature-based religion. We don't follow the.
 
 [01:54:38] Art Bell:  
 Yep, I understand. Wicca is a nature-based religion. Basically, you worship nature.
 
 [01:54:44] Caller 20 (Jim):  
-Yeah, exactly. And you know your guest who was on that you did the interview with the other night. I'm unfortunately I haven't been able to hear that one yet. Hoping for a repeat back up here in Washington. And you know basically for a lot of the people out there and a lot of the callers who are calling in and a lot of the response that are that's been given so far seems to be reflecting that we all believe in Satan. And then you don't. No, no. As a matter of fact, a lot of us don't.
+Yeah, exactly. And you know your guest who was on that you did the interview with the other night. I'm unfortunately I haven't been able to hear that one yet. Hoping for a repeat back up here in Washington. And you know basically for a lot of the people out there and a lot of the callers who are calling in and a lot of the response that are that's been given so far seems to be reflecting that we all believe in Satan. And-
+
+[01:55:16] Art Bell:  
+Then you don't.
+
+[01:55:17] Caller 20 (Jim):  
+No, no. As a matter of fact, a lot of us don't.
 
 [01:55:18] Art Bell:  
 Do you believe? Do you believe in God?
 
 [01:55:21] Caller 20 (Jim):  
-Ah, yes, I do believe there's a supreme being. There's a God and there's a goddess. And a goddess. Yes, there's a it's a polarity thing. It's kind of hard to explain in a short period of time that we could probably discuss this.
+Ah, yes, I do believe there's a supreme being. There's a God and there's a goddess.
+
+[01:55:27] Art Bell:  
+And a goddess.
+
+[01:55:28] Caller 20 (Jim):  
+Yes, there's a- it's a polarity thing. It's kind of hard to explain in a short period of time that we could probably discuss this.
 
 [01:55:35] Art Bell:  
-Okay, but in every other major area of human endeavor, love where there's love, there's hate. Yeah, where there's joy, there's sorrow. There is an opposite to everything else. So why would if you do believe in a supreme being, why would you not believe that there is an opposite?
+Okay, but in every other major area of human endeavor-
+
+[01:55:39] Caller 20 (Jim):  
+Mm-hmm.
+
+[01:55:41] Art Bell:  
+Love, where there's love, there's hate.
+
+[01:55:45] Caller 20 (Jim):  
+Yeah.
+
+[01:55:45] Art Bell:  
+Where there's joy, there's sorrow. There is an opposite to everything else. So why would if you do believe in a supreme being, why would you not believe that there is an opposite?
 
 [01:55:55] Caller 20 (Jim):  
 Okay, what we firmly believe is that both the female and the male aspects of the deity hold both parts. I guess you can kind of compare it to the Roman or the Greek pantheon, where all of the gods and the goddesses there had both aspects of life within them, you know the love, the hate, the war, the peace.
 
 [01:56:19] Art Bell:  
-Yes, but you're talking of the human condition. I have good within me, and I no doubt have evil within me. Exactly. All right, and so do you, and so do we all. I suspect, as some of us disproportionately one or the other, but basically we all have both. But now separate that from a supreme being. Now you say there is a supreme being, and that supreme being is like us, good and bad. That there is no ultimate good. The supreme being is not any better necessarily than we are, but shares the same affable's of a good and evil.
+Yes, but you're talking of the human condition. I have good within me, and I no doubt have evil within me.
+
+[01:56:26] Caller 20 (Jim):  
+Exactly.
+
+[01:56:27] Art Bell:  
+All right, and so do you, and so do we all, I suspect.
+
+[01:56:29] Caller 20 (Jim):  
+Mm-hmm.
+
+[01:56:30] Art Bell:  
+Some of us disproportionately one or the other, but basically we all have both.
+
+[01:56:35] Caller 20 (Jim):  
+Yeah.
+
+[01:56:35] Art Bell:  
+But now separate that from a supreme being. Now you say there is a supreme being, and that supreme being is like us, good and bad. That there is no ultimate good. The supreme being is not any better necessarily than we are, but shares the same foibles of good and evil.
 
 [01:56:59] Caller 20 (Jim):  
 It's just like we are. If you were to apply this to a Christian view, we're created in the image of God. Okay. Well, our image has both the polarity of light and darkness within us. Why wouldn't the creator as well?
