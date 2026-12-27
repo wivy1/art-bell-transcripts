@@ -457,10 +457,10 @@ That's not true. I did know there was a problem.
 Okay. I'm sure some people do, but it was sort of a generalized comment made in a political argument because Charlie was saying, I think that all conservatives are mentally ill or something like that, and so I flew back at him, and it was in that spirit. And it is true, as you well know, that a lot of people who suffer some form of mental illness think the rest of the world is nuts.
 
 [00:46:06] Caller 6:  
-And maybe it
+And maybe it is.
 
 [00:46:08] Art Bell:  
-Is. Yeah, I've considered that.
+Yeah, I've considered that.
 
 [00:46:10] Caller 6:  
 No, I just wanted to call and say that because so many people listen to you and respect what you have to say, and I mean, I know I do. I listen to you every night, and there's just so much misinformation out about mentally ill. I'll tell you, I'm in an interracial marriage. My husband's what they call black. I'm what they call white, and I have much, much more trouble with prejudice and discrimination being mentally ill than I do being, you know, in an interracial marriage.
@@ -2379,7 +2379,13 @@ Definitely. That the government set them up.
 Right.
 
 [02:16:37] Art Bell:  
-And that these were a bunch of nice guys setting off rockets out in the desert. Right. Not planning anything nasty at all.
+And that these were a bunch of nice guys setting off rockets out in the desert.
+
+[02:16:41] Caller 42 (Max):  
+Right.
+
+[02:16:41] Art Bell:  
+Not planning anything nasty at all.
 
 [02:16:43] Caller 42 (Max):  
 Right. Right. Exactly.
@@ -2896,10 +2902,10 @@ Well, Bob Lazar claims that you can access the strong nuclear force with element
 Yeah. But how do you debate about that? Because we don't yet have element one one five.
 
 [02:34:48] Caller 54:  
-Well, according to
+Well, according to him-
 
 [02:34:49] Art Bell:  
-Him, on Earth,
+On Earth.
 
 [02:34:50] Caller 54:  
 According to him, you do.
