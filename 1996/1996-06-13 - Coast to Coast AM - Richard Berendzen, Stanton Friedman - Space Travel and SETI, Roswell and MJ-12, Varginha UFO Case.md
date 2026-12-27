@@ -2241,7 +2241,7 @@ Well, you know that area has received so much attention this past couple of year
 Sure.
 
 [03:13:57] Stanton Friedman:  
-There was a Cold War on. We didn't want spies copying our goodies, and so you know, stealth and the U two and the SR seventy one and maybe Aurora and all these things, and especially interesting the remotely piloted vehicles and I love this name uninhabited aerial
+There was a Cold War on. We didn't want spies copying our goodies, and so you know, stealth and the U-2 and the SR-71 and maybe Aurora and all these things, and especially interesting the remotely piloted vehicles and I love this name uninhabited aerial
 
 [03:14:18] Art Bell:  
 Vehicle. These things

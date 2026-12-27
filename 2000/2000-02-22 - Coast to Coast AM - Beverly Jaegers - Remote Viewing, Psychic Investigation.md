@@ -2886,7 +2886,7 @@ Did you hear it?
 Yes, I did. He said that he came upon this thing that would look like a big black triangle, and it was as big as a football field. It scared the bejesus out of him.
 
 [02:28:14] Art Bell:  
-This is an F sixteen pilot.
+This is an F-16 pilot.
 
 [02:28:16] Caller 18 (Debbie):  
 Yeah,

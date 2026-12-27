@@ -2321,7 +2321,7 @@ Yes, sir. Richard, it's great pleasure to speak with you again. This is John Vin
 Hi, John.
 
 [02:57:13] Caller 6 (John Vincent Sanders):  
-Again for helping me with that Fate magazine article in 1998, it was a big success. I'd like to suggest to you an alternative scenario for why NASA astronauts might be training in Arctic conditions. Okay, as you know, there's the U.S. Air Force and Boeing Space Systems were trying to develop a mini shuttle called the X-48, and also there's the ongoing X-33 VentureStar program, Lockheed Martin. Right. Now the Air Force has wanted its own private space fleet for years, going all the way back to the old Boeing X twenty and Dyna-Soar,
+Again for helping me with that Fate magazine article in 1998, it was a big success. I'd like to suggest to you an alternative scenario for why NASA astronauts might be training in Arctic conditions. Okay, as you know, there's the U.S. Air Force and Boeing Space Systems were trying to develop a mini shuttle called the X-48, and also there's the ongoing X-33 VentureStar program, Lockheed Martin. Right. Now the Air Force has wanted its own private space fleet for years, going all the way back to the old Boeing X-20 and Dyna-Soar,
 
 [02:57:47] Richard C. Hoagland:  
 Which was X-20,

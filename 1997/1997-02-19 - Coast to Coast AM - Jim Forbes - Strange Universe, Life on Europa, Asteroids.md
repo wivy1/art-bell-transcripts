@@ -601,7 +601,7 @@ Yeah, my name is Gecko.
 Yes, sir.
 
 [00:54:26] Caller 1 (Gecko):  
-My solution to an oncoming meteor would be to mold heat shield, heat proof seals on F A eighteen fighters, jet fighters, load them up with missiles, smart bombs, put. Radio controlled or remote control, autopiloted. What do you call them now?
+My solution to an oncoming meteor would be to mold heat shield, heat proof seals on F/A-18 fighters, jet fighters, load them up with missiles, smart bombs, put. Radio controlled or remote control, autopiloted. What do you call them now?
 
 [00:55:00] Art Bell:  
 I really don't know, sir.
@@ -610,7 +610,7 @@ I really don't know, sir.
 Anyway, anyway, equipment computerized that have surveillance.
 
 [00:55:09] Art Bell:  
-All right. Well, look. I hate to blow your bubble up, but interesting as all that sounds, the fact of the matter is, we do not now have the technology to stop a comet or an asteroid. Period. F sixteen s or anything else, to the best of my knowledge, unless we've got something I don't know that we have, and of course there is another entire story, Jim.
+All right. Well, look. I hate to blow your bubble up, but interesting as all that sounds, the fact of the matter is, we do not now have the technology to stop a comet or an asteroid. Period. F-16s or anything else, to the best of my knowledge, unless we've got something I don't know that we have, and of course there is another entire story, Jim.
 
 [00:55:32] Jim Forbes:  
 Yes.

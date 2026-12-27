@@ -2155,7 +2155,7 @@ It's an aircraft that was designed in '88 or built in '88, and they finally just
 What was it?
 
 [02:12:10] Caller 29 (Andreas):  
-It's a very strange box like shape aircraft. The flight, it's like a fighter. It was a precursor to the B two stealth and the F one seventeen.
+It's a very strange box like shape aircraft. The flight, it's like a fighter. It was a precursor to the B-2 stealth and the F-117.
 
 [02:12:19] Art Bell:  
 No kidding.

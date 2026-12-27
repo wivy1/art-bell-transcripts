@@ -744,10 +744,10 @@ Well, they've had to do a lot with the between aircraft. The ATC will not be abl
 Jose, did you you you just heard Captain Carl describe what he saw? Is that in essence what you saw, or did you have a different view?
 
 [00:51:42] Jose:  
-Actually, it was totally different. What I saw was it wasn't so much that I've been refueling as well. I flew the F sixteen, but I never saw anything like this.
+Actually, it was totally different. What I saw was it wasn't so much that I've been refueling as well. I flew the F-16, but I never saw anything like this.
 
 [00:51:55] Art Bell:  
-You flew the F sixteen for the Air Force as well.
+You flew the F-16 for the Air Force as well.
 
 [00:51:58] Jose:  
 Yeah.
@@ -759,7 +759,7 @@ All right.
 F-16.
 
 [00:52:00] Art Bell:  
-F sixteen. Not a
+F-16. Not a
 
 [00:52:01] Jose:  
 Hog.
@@ -870,7 +870,7 @@ All right, gentlemen, if you would hold on for a moment, we're at the bottom of 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:59:22] Art Bell:  
-Good morning. We're talking about something that happened over Texas on the 26th of October at about zero two thirty eight hours, two thirty eight in the morning, I presume local time. About 38,000 feet or so. We've got two crew members from separate major airline crews. We're not going to identify the airlines. One was a Boeing seven thirty seven eight hundred, brand new, and the other an Airbus A three twenty. And once again, along with Peter Davenport, gentlemen, you're back on the air again. So, Captain Carl, you said that it was very much like a refueling operation, but I guess without a transponder operating, without the air traffic controller being aware of it occurring in the area, it seems unlikely that's what it was. Or if it was, then it was irresponsible. Is that fair?
+Good morning. We're talking about something that happened over Texas on the 26th of October at about zero two thirty eight hours, two thirty eight in the morning, I presume local time. About 38,000 feet or so. We've got two crew members from separate major airline crews. We're not going to identify the airlines. One was a Boeing 737-800, brand new, and the other an Airbus A320. And once again, along with Peter Davenport, gentlemen, you're back on the air again. So, Captain Carl, you said that it was very much like a refueling operation, but I guess without a transponder operating, without the air traffic controller being aware of it occurring in the area, it seems unlikely that's what it was. Or if it was, then it was irresponsible. Is that fair?
 
 [01:00:24] Captain Carl:  
 Well, I'm not so sure it was irresponsible. I mean, you know, the military does conduct black operations, but-

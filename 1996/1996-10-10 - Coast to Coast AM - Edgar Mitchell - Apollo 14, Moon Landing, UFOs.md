@@ -1304,7 +1304,7 @@ How many people got sick?
 I can't answer that. In the early flights, I think one or two, one ever so often or so. It happened to quite a few guys.
 
 [01:43:48] Art Bell:  
-Wouldn't that be truly horrible in space? Because one time I took a hop on a C one thirty from Arizona up to New Jersey in the Air Force, and we were going through a succession of weather fronts. And I sat behind the pilot and I watched the altimeter. You know, twelve thousand, eleven thousand five hundred, twelve thousand, twelve thousand five hundred. I mean, we were all over the place. And I started to get sick, and I spent the rest of that hop, thank you, back in the can, filling it constantly, and it once it begins,
+Wouldn't that be truly horrible in space? Because one time I took a hop on a C-130 from Arizona up to New Jersey in the Air Force, and we were going through a succession of weather fronts. And I sat behind the pilot and I watched the altimeter. You know, twelve thousand, eleven thousand five hundred, twelve thousand, twelve thousand five hundred. I mean, we were all over the place. And I started to get sick, and I spent the rest of that hop, thank you, back in the can, filling it constantly, and it once it begins,
 
 [01:44:19] Edgar Mitchell:  
 It's miserable.

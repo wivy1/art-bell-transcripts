@@ -2292,7 +2292,7 @@ No, actually, well, yeah, I think they did run a show about the satellite.
 Right, I saw that one.
 
 [02:40:01] Caller 34 (Mark):  
-But they also had one on the SR seventy one Blackbird.
+But they also had one on the SR-71 Blackbird.
 
 [02:40:06] Art Bell:  
 Right.
