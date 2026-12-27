@@ -554,7 +554,13 @@ I really was. I really was.
 How quickly with Hale-Bopp there now, the Blue Kachina, how quickly do you feel that the next event might follow?
 
 [00:50:21] Lori Toye:  
-I don't know, but my sense on it, I, I, I'm looking, I'm, I'm still looking for the explosion of Mount Rainier. That is the other thing that I think is very key for us to look for. There, there is the old Indian prophecy that when, when little sister speaks, grandfather will answer. Yep. Little sister, Mount St. Helens. I'm looking for Mount Rainier. I think if we see that, as soon as we see that, then we need to seriously look at these prophecies, and start taking measures. And I mean, we need to start preparing not only spiritually, but we need to start then with some sort of physical preparation.
+I don't know, but my sense on it, I, I, I'm looking, I'm, I'm still looking for the explosion of Mount Rainier. That is the other thing that I think is very key for us to look for. There, there is the old Indian prophecy that when, when little sister speaks, grandfather will answer.
+
+[00:50:40] Art Bell:  
+Yep.
+
+[00:50:40] Lori Toye:  
+Well, little sister, Mount St. Helens. I'm looking for Mount Rainier. I think if we see that, as soon as we see that, then we need to seriously look at these prophecies, and start taking measures. And I mean, we need to start preparing not only spiritually, but we need to start then with some sort of physical preparation.
 
 [00:51:04] Art Bell:  
 Lori, where will be will there be a safe place?

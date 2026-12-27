@@ -2918,10 +2918,10 @@ And the one with Richard or Richard C. Hoagland talking about when that guy Paul
 Oh yes.
 
 [02:58:19] Caller 24:  
-And these guys got to talking about the
+And these guys got to talking about-
 
 [02:58:21] Art Bell:  
-EQ Peg affair.
+The EQ Peg affair.
 
 [02:58:22] Caller 24:  
 Right. Yeah. Absolutely. Yep. And we were letting them listen to those tapes and stuff, and they were kind of laughing. We had heard stuff before that they track stuff and that you don't hear about and stuff.

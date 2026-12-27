@@ -753,7 +753,13 @@ On the alien tunneling in the Earth. Do you know, or do you have anything?
 That is a good question. Yes, a lot of people have talked, Don, about alien tunneling and that there are mazes of tunnels that run underground. some cases from one state to another. What have you heard about that?
 
 [01:06:04] Don Berliner:  
-Nothing that impresses me. I'd like to see some evidence of it. You know, there are lots of theories, but any theory that isn't backed up by something doesn't carry a whole lot of weight. And so, I don't know who these theories come from, and if there is anything to support the theories. Yep. I'm not aware of anything.
+Nothing that impresses me. I'd like to see some evidence of it. You know, there are lots of theories, but any theory that isn't backed up by something doesn't carry a whole lot of weight. And so, I don't know who these theories come from, and if there is anything to support the theories.
+
+[01:06:23] Art Bell:  
+Yep.
+
+[01:06:23] Don Berliner:  
+I'm not aware of anything.
 
 [01:06:25] Art Bell:  
 Right, and everybody always wants to know where is all the dirt gone that was taken from these tunnels and all the rest of it. So you don't-that's not one of one of the things you lead give a lot of credence to.

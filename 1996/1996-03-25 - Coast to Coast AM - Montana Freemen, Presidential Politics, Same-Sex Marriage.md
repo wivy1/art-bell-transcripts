@@ -2513,7 +2513,13 @@ Okay, and then we turn away from all this. Are you saying that we turn away from
 Yeah.
 
 [02:20:00] Caller 27 (Chuck):  
-Okay, it's possible because you have to remember Pascal's argument. You know, what's the danger? And if you believe in you're wrong, what do you know? You know, no big loss. But if you believe and you don't believe, and you know the Christians are right, you're out for eternity. Yep. So you might as well believe, you know, it's sort of like the cosmic insurance. And one thing about the quickening, have you ever noticed how, for some strange reason, we want to draw, like, oh, it's fate, all these, you know, random happenings, all mean something.
+Okay, it's possible because you have to remember Pascal's argument. You know, what's the danger? And if you believe and you're wrong, what do you know? You know, no big loss. But if you believe and you don't believe, and you know the Christians are right, you're out for eternity.
+
+[02:20:14] Art Bell:  
+Yep.
+
+[02:20:14] Caller 27 (Chuck):  
+So you might as well believe, you know, it's sort of like the cosmic insurance. And one thing about the quickening, have you ever noticed how, for some strange reason, we want to draw, like, oh, it's fate, all these, you know, random happenings, all mean something.
 
 [02:20:28] Art Bell:  
 Well, let's put it this way: there are a number of people I can think of whose premium for cosmic insurance ought to be much higher.

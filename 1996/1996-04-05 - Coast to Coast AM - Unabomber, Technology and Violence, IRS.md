@@ -2629,7 +2629,13 @@ There are two other additional reactors, I believe, at Chernobyl.
 Okay.
 
 [02:35:52] Art Bell:  
-And the reactor that was covered in concrete is thought to be very dangerous, and they've talked about the possibility of an explosion there. Mm-hmm. So it could be. That's probably the CNN Presents program.
+And the reactor that was covered in concrete is thought to be very dangerous, and they've talked about the possibility of an explosion there.
+
+[02:36:03] Caller 44 (G H):  
+Mm-hmm.
+
+[02:36:04] Art Bell:  
+So it could be. That's probably the CNN Presents program.
 
 [02:36:09] Caller 44 (G H):  
 Yes.

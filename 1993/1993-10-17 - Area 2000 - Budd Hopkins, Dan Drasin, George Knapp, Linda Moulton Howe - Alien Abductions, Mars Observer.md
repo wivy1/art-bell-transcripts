@@ -1157,10 +1157,22 @@ They fly- they flew in formation, three in a row, back and forth across the dese
 Yeah. Well, that's a very interesting story. We do get situations like that. Did the planes make a tremendous roaring noise?
 
 [01:30:00] Caller 7:  
-After they left, yeah, they didn't move around the base. They made no noise. But after they got like 100 yards away, then there was a loud rumbling noise. Yeah. Well, I think the team made no noise, and it was only so far away. I probably could have ran to it.
+After they left, yeah. They didn't when they were right above us. They made no noise. But after they got like 100 yards away, then there was a loud rumbling noise.
+
+[01:30:08] Budd Hopkins:  
+Yeah. Well, I think-
+
+[01:30:10] Caller 7:  
+What I seen made no noise, and it was only so far away.
+
+[01:30:14] Budd Hopkins:  
+Mm-hmm.
+
+[01:30:15] Caller 7:  
+I probably could have ran to it.
 
 [01:30:17] Budd Hopkins:  
-Huh.
+Uh-huh.
 
 [01:30:17] Caller 7:  
 But we were only allowed to go only so far out of the boundaries.
@@ -1175,22 +1187,34 @@ Oh yes.
 And what happens in the dream?
 
 [01:30:27] Caller 7:  
-I just wake up and I'm sweating everywhere, and I don't understand why. I know I had a problem when I was there afterwards. We lived like 27 to a mobile home. Uh huh. You're not allowed outside the mobile home any time at night, and I found myself out in the middle of the yard.
+I just wake up and I'm sweating everywhere, and I don't understand why. I know I had a problem when I was there afterwards. We lived like 27 to a mobile home, and-
+
+[01:30:39] Budd Hopkins:  
+Uh-huh.
+
+[01:30:40] Caller 7:  
+You're not allowed outside the mobile home-
+
+[01:30:42] Budd Hopkins:  
+Mm-hmm.
+
+[01:30:42] Caller 7:  
+Any time at night, and I found myself out in the middle of the yard.
 
 [01:30:46] Budd Hopkins:  
-Huh.
+Uh-huh. Well-
 
 [01:30:46] Caller 7:  
-Well, and I woke up and I was there, and I got so scared because I knew I was not supposed to be out there.
+And I woke up and I was there, and I got so scared because I knew I was not supposed to be out there.
 
 [01:30:52] Budd Hopkins:  
 Yeah.
 
 [01:30:53] Caller 7:  
-Well, I think that
+And I... back in.
 
-[01:30:54] Budd Hopkins:  
-I think this should be looked into. And again, if you have that address that we gave, write to me and tell me where when you do. What's the closest big city to where you are in California?
+[01:30:53] Budd Hopkins:  
+Well, I think that- I think this should be looked into. And again, if you have that address that we gave, write to me and tell me where when you do. What's the closest big city to where you are in California?
 
 [01:31:12] Caller 7:  
 Redding, California,

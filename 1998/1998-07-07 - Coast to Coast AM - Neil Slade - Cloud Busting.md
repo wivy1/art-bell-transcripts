@@ -989,10 +989,16 @@ Yeah, yeah. There'd be no point to it. So, but this is also considered play beha
 That's true.
 
 [00:53:23] Neil Slade:  
-Right. Yep. And they bite each other and they chase each other around.
+Right?
+
+[00:53:24] Art Bell:  
+Yep.
+
+[00:53:24] Neil Slade:  
+And they bite each other and they chase each other around.
 
 [00:53:26] Art Bell:  
-You bet.
+You bet. You bet.
 
 [00:53:26] Neil Slade:  
 So a certain level of reptilian behavior is it can be handled and it's not destructive.

@@ -2870,7 +2870,13 @@ Hi. Yeah. Well, I got. I was going to ask you a bunch of questions, but I got th
 The Truster.
 
 [03:13:21] Caller 38:  
-The Truster. Yep. And did I understand you right? That your old shows are on. On your website.
+The Truster.
+
+[03:13:22] Art Bell:  
+Yep.
+
+[03:13:23] Caller 38:  
+And did I understand you right that your old shows are on- on your website?
 
 [03:13:29] Art Bell:  
 Absolutely.
