@@ -195,7 +195,7 @@ The Patterson
 One. That's right.
 
 [00:19:21] Ray Crowe:  
-Yeah, the thing has breast, and that's my main thing from it. There's a lot of other. One of the arguments, you know, well, if it's an early man, why is it hairy? Because early men were great brave hunters, and they chased antelope over the plains until they dropped, and therefore they lost their hair and became man. But now science is beginning to look just exactly to the opposite. He thinks those early people were scavengers and not hunters. Very well, they might be hairy. The size, Bigfoot's are reported to be pretty good size. That one there in California was seven foot three, I believe. But then Homo erectus is a pretty good guy.
+Yeah, the thing has breast, and that's my main thing from it. There's a lot of other. One of the arguments, you know, well, if it's an early man, why is it hairy? Because early men were great brave hunters, and they chased antelope over the plains until they dropped, and therefore they lost their hair and became man. But now science is beginning to look just exactly to the opposite. He thinks those early people were scavengers and not hunters. Very well, they might be hairy. The size, Bigfoots are reported to be pretty good size. That one there in California was seven foot three, I believe. But then Homo erectus is a pretty good guy.
 
 [00:19:59] Ray Crowe:  
 Leakey has uncovered one in Africa, Nariokotome Boy, I think they call it. He was a six footer, and generally they're six footers.

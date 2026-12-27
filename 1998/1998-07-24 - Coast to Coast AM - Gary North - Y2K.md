@@ -248,7 +248,7 @@ What about this food company? Do they still have the food?
 You can still get it, yes. And remember, you've still got.
 
 [03:43:43] Art Bell:  
-I can tell you. I know something about this. These food companies that sell 6 month's or a year's food, they are backed up, orders are backed up about a half a year right now.
+I can tell you. I know something about this. These food companies that sell 6 months' or a year's food, they are backed up, orders are backed up about a half a year right now.
 
 [03:44:11] Gary North:  
 Many of them are. You can still find some. But remember, look, you go into a local farm co-op or a local buyers' co-op, they are all over the country. If you want basic grains, you can still get them. You can't get all the fancy stuff. You can't get it nitrogen packed and so forth, but you can get basic grains and basic foods. I think people ought to do that. Then you can put in the order to one of the companies, and if you get it, great. But the point is, don't become completely dependent on somebody else's time schedule.

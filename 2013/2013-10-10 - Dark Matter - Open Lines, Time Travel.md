@@ -2443,7 +2443,7 @@ The Roswell Few.
 Thank you.
 
 [02:51:59] Caller 51 (Marianne):  
-I had a question about my cats. I have two lovely cats who are both Gemini's, and they're large Maine Coon cats. And I asked George Noory about this recently, and he didn't know anything. And I said I want to find an astrologer who can do a reading for my cats.
+I had a question about my cats. I have two lovely cats who are both Geminis, and they're large Maine Coon cats. And I asked George Noory about this recently, and he didn't know anything. And I said I want to find an astrologer who can do a reading for my cats.
 
 [02:52:32] Art Bell:  
 Well, George, I think he does know some astrologers. Actually,

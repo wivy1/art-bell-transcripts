@@ -50,7 +50,7 @@ It is dark, it is surrounded by apartment complexes and bank buildings and sits 
 Yes.
 
 [00:04:19] Richard C. Hoagland:  
-That scene because of millions of American's and because of you is going to remain there in perpetuity. We WON this afternoon.
+That scene because of millions of Americans and because of you is going to remain there in perpetuity. We WON this afternoon.
 
 [00:04:27] Art Bell:  
 What do you mean, we won?
@@ -332,7 +332,7 @@ Yes.
 Even if it's not your church you can't cut up a church. One of the union leaders, you know the Electric Union, was heard to say this afternoon in the huddles that were going on in the Baumann camp, you know, he said, "Michael I don't feel good about this." So your faxes and letters to the unions, all union members made a critical difference. When Stanley Price entered the chamber this morning, now he represents the Baumann camp, Mr. Baumann, all right, he's a brilliant attorney, he's a sharp guy dresses in, you know, thousand dollar suits or whatever, in front of everyone particularly Mr. Baumann he made a point of coming over to me and shaking my hand. At that point I knew we had won something bigger than just saving the circle. This is really ultimately about people, it's about going back closing the circle and remembering we all once were one. That's what this circle really represents. The unity of an ancient ancient culture that somehow could place this on a grid in synchronization with Stonehenge and the Pyramids and all the other things we've talked about at a time when no one was supposed to be able to know that stuff let alone do that stuff. And it's, as I have been saying, closing this circle. So to me this is a gateway now to a future and anything is possible. I have been here, I have witnessed in my empirical best science advisor mode, I have witnessed a miracle Art and Robert. And the miracle is going to continue.
 
 [00:27:55] Robert Ghost Wolf:  
-Well you've witnessed the rebirth of the Sacred Hoop that's been talked about for so long in the prophecies of Black Elk where we were all one and we will all come to one again and this is what the Hopi's have been waiting for for so long. It doesn't matter what incident triggers something like this. It matters that it happened and you were right in the middle of it when it happened.
+Well you've witnessed the rebirth of the Sacred Hoop that's been talked about for so long in the prophecies of Black Elk where we were all one and we will all come to one again and this is what the Hopis have been waiting for for so long. It doesn't matter what incident triggers something like this. It matters that it happened and you were right in the middle of it when it happened.
 
 [00:28:25] Richard C. Hoagland:  
 When I found out the news about the stone I immediately went to the front of the Commission Hall before the proceeding started and I knelt down in front of Alex Penelas the Mayor and the Secretary of State of the State of Florida and I told them. And what was so remarkable, everybody, is, you know I'm dealing with professional politicians, you should have seen the light go on in Alex Penelas' eyes. It's like he realized that his risk last night and there wasn't a vote yet and we really didn't know how this was going to go down because it's a hundred plus million dollar project.
@@ -356,7 +356,7 @@ Yep.
 Why do we have courts and judicial systems and why do we pay taxes and why do we have public projects and you know public discussions, it's because there's more to life than simply going to the supermarket?
 
 [00:29:43] Art Bell:  
-Richard to me what I means and I think I can speak for a lot of American's is that occasionally, God, occasionally it's too occasional, but at least it happened. We really can do, the spiritually vs. the money thing and politics and power, we can do the right thing. And we did. We have done a good thing, we have done the right thing and I believe in this whole Karma business and I think that for all of us it is a victory and I think it increases the spiritual level of everybody. So it's a victory for everybody!
+Richard to me what I means and I think I can speak for a lot of Americans is that occasionally, God, occasionally it's too occasional, but at least it happened. We really can do, the spiritually vs. the money thing and politics and power, we can do the right thing. And we did. We have done a good thing, we have done the right thing and I believe in this whole Karma business and I think that for all of us it is a victory and I think it increases the spiritual level of everybody. So it's a victory for everybody!
 
 [00:30:23] Richard C. Hoagland:  
 Now what I want to do is I want to do a show and obviously your schedule being what it is we'll have to decide it in the next couple of days, but the mayor has agreed to be a guest on your show, Art.
@@ -437,7 +437,7 @@ Well I'm pretty good friends with a bunch of major country stars so.
 Can we have Crystal Gayle, Art?
 
 [00:33:32] Robert Ghost Wolf:  
-She want's to come.
+She wants to come.
 
 [00:33:34] Art Bell:  
 Yeah, I mean Crystal might be arranged, Willie Nelson might be arranged.

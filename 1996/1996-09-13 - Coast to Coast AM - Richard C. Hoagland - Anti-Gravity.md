@@ -326,7 +326,7 @@ You're not adding or taking material from the magnets. All you're doing is chang
 Why?
 
 [00:57:52] Richard C. Hoagland:  
-Well, that's what we're all going to find out, aren't we? We don't know yet. Apparently, what we're dealing with here is a set of resonances. Remember how he say's earlier in the paragraph: the weight became unstable? and it went up and down?
+Well, that's what we're all going to find out, aren't we? We don't know yet. Apparently, what we're dealing with here is a set of resonances. Remember how he says earlier in the paragraph: the weight became unstable? and it went up and down?
 
 [00:58:09] Art Bell:  
 Yeah.
@@ -503,7 +503,7 @@ That is an excerpt with a few quotes from the much longer article that Matthews,
 It will be in the next half-hour. I'll have a copy of it. It doesn't matter. It is the essence though. It's roughly correct, isn't it?
 
 [01:15:57] Richard C. Hoagland:  
-Except for the editorial comment. You know, he's obviously speculating wildly there, but the fact is that Matthews found that Podkletnov's own co-author whose signature is on file, because you can't get these paper's published without going through a rather meticulous process. The Journal Physics D, which is in Britain, as opposed to Physica C, which is in Holland, had agreed to publish the later paper next week, or next month, I guess. And now Podkletnov has withdrawn it without giving any explanation. Well, his co-author claims that he was not even part of the experiment, and they've got his signature on record.
+Except for the editorial comment. You know, he's obviously speculating wildly there, but the fact is that Matthews found that Podkletnov's own co-author whose signature is on file, because you can't get these papers published without going through a rather meticulous process. The Journal Physics D, which is in Britain, as opposed to Physica C, which is in Holland, had agreed to publish the later paper next week, or next month, I guess. And now Podkletnov has withdrawn it without giving any explanation. Well, his co-author claims that he was not even part of the experiment, and they've got his signature on record.
 
 [01:16:38] Art Bell:  
 Yeah, but Richard, knowing all that, the speculation is not that wild.

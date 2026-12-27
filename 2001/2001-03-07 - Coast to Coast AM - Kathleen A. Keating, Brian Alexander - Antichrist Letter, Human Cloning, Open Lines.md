@@ -3989,7 +3989,7 @@ Yes, it's becoming a more and more common therapy now. From what I learned, I'm 
 Wow!
 
 [03:09:40] Caller 37 (Donna):  
-And then a couple of December's ago, I went in and they actually had taken samples of my own blood, centrifuged it, gotten out the stem cells from the blood, and they kill out my system with the chemotherapy and fed that back to me and basically regrew my immune system. And so far, it's been doing excellently.
+And then a couple of Decembers ago, I went in and they actually had taken samples of my own blood, centrifuged it, gotten out the stem cells from the blood, and they kill out my system with the chemotherapy and fed that back to me and basically regrew my immune system. And so far, it's been doing excellently.
 
 [03:09:59] Art Bell:  
 That's an incredible story.

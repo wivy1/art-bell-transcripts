@@ -35,7 +35,7 @@ And probably one of the more exciting programs that I've ever had. Gene says tha
 External tank.
 
 [00:07:02] Art Bell:  
-External tank, thank you. Use on the shuttle, basically, and take it into space instead of letting it crash back to Earth, and put them together, and literally create a tourist haven in space that would carry at any given time 300 tourists, and that the shuttles could be built at just a fraction of the current cost to take them back and forth, and to help construct more of these Disneyland's in space, and I spent hours talking to him about the concept. And so, because of your background, first thing I want to ask you about is: Is it really possible?
+External tank, thank you. Use on the shuttle, basically, and take it into space instead of letting it crash back to Earth, and put them together, and literally create a tourist haven in space that would carry at any given time 300 tourists, and that the shuttles could be built at just a fraction of the current cost to take them back and forth, and to help construct more of these Disneylands in space, and I spent hours talking to him about the concept. And so, because of your background, first thing I want to ask you about is: Is it really possible?
 
 [00:07:45] David Adair:  
 Oh, absolutely. It's an idea that's over 20 years old. First, I came out with Martin Marietta, the contractor that is building the external tanks, and they showed that on a technological level, it's extremely doable. That thing, that tank, is a good name for it. It's built like an army tank. It is so strong. It holds a half a million gallons of liquid hydrogen, liquid oxygen, and you can imagine at six pounds per gallon how much weight that thing can hold. So therefore, it's extremely strong structure.
