@@ -861,7 +861,7 @@ Well, apparently, at least according to the abductees, the greys don't understan
 Wow, wow. Well, we're plotting a lot of new territory this morning. It's very, very interesting. Let's pick up another call quickly. Wildcard line three, you're on the air. Coast to Coast AM with John Lear and Art Bell.
 
 [01:24:07] Caller 6:  
-Oh, thank you, thank you, Art. I have two quick questions, and I'll listen to them off the air. Number one, what these are people that have been abducted by aliens and been experimented on. Have they ever suffered ill effects when they get back to Earth from the medical experiences. Second question: Has John Lear ever known many Navy aviators, and has he ever had a desire, or has he ever landed on an aircraft carrier? And I'll hang up and listen.
+Oh, thank you, thank you, Art. I have two quick questions, and I'll listen to them off the air. Number one, what these are people that have been abducted by aliens and been experimented on. Have they ever suffered ill effects when they get back to Earth from the medical experiences? Second question: Has John Lear ever known many Navy aviators, and has he ever had a desire, or has he ever landed on an aircraft carrier? And I'll hang up and listen.
 
 [01:24:41] Art Bell:  
 All right, John.

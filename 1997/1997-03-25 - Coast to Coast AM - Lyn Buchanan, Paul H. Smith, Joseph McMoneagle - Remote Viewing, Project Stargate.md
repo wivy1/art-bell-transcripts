@@ -677,7 +677,7 @@ It happens so seldom.
 Remote viewers do agree now and then.
 
 [01:14:15] Art Bell:  
-Does anybody know why it was called Operation Stargate in the first place. I've always wondered.
+Does anybody know why it was called Operation Stargate in the first place? I've always wondered.
 
 [01:14:22] Lyn Buchanan:  
 Yes, they went around the office taking names. They said that on that one, they said that we would have the opportunity to pick our own names, and the pool we got together. I think the best name that came up from it was Stargate. Oh, that was the only time we had a chance to pick our own name.

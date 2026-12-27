@@ -1051,7 +1051,7 @@ Yes.
 No, they can live next door to you. You can marry them. You can have them in your family. You can run into them. I mean, we don't have to worry about demons and devils. We have enough mean, nasty, hateful people running around.
 
 [01:36:02] Art Bell:  
-We do indeed. Is it your view that there is a traditional heaven and hell, or do you think, as you just sort of suggested, that we're already there. We have only up to we can only go up from here.
+We do indeed. Is it your view that there is a traditional heaven and hell, or do you think, as you just sort of suggested, that we're already there? We have only up to we can only go up from here.
 
 [01:36:16] Sylvia Browne:  
 Oh, absolutely. And I think Milton had it right too when he said, "Within every man there is heaven and hell." I think it's here we go with circles within circles. I think that that's part of it. Man does create his own heaven and hell here. But nevertheless, even at that, it's a bad camping trip. Like I said, but the only place to go, as you just correctly said, is up from here. This is as bad as it gets.

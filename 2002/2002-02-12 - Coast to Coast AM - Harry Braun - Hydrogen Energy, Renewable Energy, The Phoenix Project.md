@@ -2157,7 +2157,7 @@ Right, or up in the Arctic Circle where it's 55 below ambient air temperature an
 Sure. Uh-huh.
 
 [02:08:11] Caller 12 (Steve):  
-Why can't you take that liquid hydrogen, put the tank on top of this temperature inversion tank, and generate electricity that way using the solar and the wind power as a backup. And then that way you only have to use the grid work for minimal amount of use.
+Why can't you take that liquid hydrogen, put the tank on top of this temperature inversion tank, and generate electricity that way using the solar and the wind power as a backup? And then that way you only have to use the grid work for minimal amount of use.
 
 [02:08:30] Harry Braun:  
 Well, that's a good question. I'm not qualified to answer that particular question because I haven't studied what exactly you're proposing. But I can assure you that as this, as the country moves from an oil economy to a hydrogen economy, you're going to have all of the engineers that work in the automotive and aerospace and energy industries all focusing on how to optimize that system.

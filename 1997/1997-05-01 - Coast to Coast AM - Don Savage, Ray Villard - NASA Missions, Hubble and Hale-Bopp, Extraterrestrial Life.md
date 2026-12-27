@@ -1088,7 +1088,7 @@ I have a question for you. Well, I actually have two, and I hope you don't mind 
 Okay.
 
 [02:26:45] Caller 9 (James):  
-All right. The first one is it. It might seem kind of cynical, but do you yourself? I was listening to the NASA interviews that you were holding. Right. Do you yourself believe that there is you know possible with the mass universe that's out there, intelligent life. I mean that we are not the only people.
+All right. The first one is it. It might seem kind of cynical, but do you yourself? I was listening to the NASA interviews that you were holding. Right. Do you yourself believe that there is you know possible with the mass universe that's out there, intelligent life? I mean that we are not the only people.
 
 [02:27:06] Art Bell:  
 Yeah, I think it's very likely that there is intelligent life. You bet I do. However, I'm not in the category of what you would call a believer, somebody who absolutely says it is so. Because until I see evidence of it, I think that's a foolish statement. I think it's very likely there is life, more likely than not. Well,

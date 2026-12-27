@@ -284,7 +284,7 @@ Oh yes, there is.
 The comet is closest to the Earth on March 22nd and closest to the Sun on April 1st, which means that theoretically speaking, the comet should be brightest right around the end of this month, beginning of April.
 
 [00:23:56] Art Bell:  
-Which is the more important date: the proximity to Earth or the proximity to the Sun.
+Which is the more important date: the proximity to Earth or the proximity to the Sun?
 
 [00:24:02] Alan Hale:  
 I don't really think there's either that's really more important than the other.

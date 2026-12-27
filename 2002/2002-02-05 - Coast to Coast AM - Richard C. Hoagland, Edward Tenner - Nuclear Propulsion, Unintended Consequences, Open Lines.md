@@ -802,7 +802,7 @@ Yes, that's holiday would be good. Yes, mm. There you are. Now, have you actuall
 The reason I suggested in the book is that the technology that we have, and that we've had since the mid-19th century, is different from all other technology in human history. Not that it's necessarily more sophisticated, because some of the old technology could be extremely sophisticated. I saw, for example, in a museum, very recently, some cloth that was woven out of cotton by the Incas, and it was finer cloth than has ever been made since. Nobody knows how to make cloth that fine, so people in the past have been technologically very sophisticated. But our technology is different because it consists of systems, and whenever you have a system with lots of parts interacting, you introduce possibilities of things going wrong that are almost impossible to diagnose.
 
 [00:48:29] Art Bell:  
-Oh well, again, though, what is this effect? I mean, what is it? Why wouldn't the odds of failure at any given moment be as great at any given moment as another. Why, when you either need them most or can least be able to diagnose and fix them, do they fail? There has to be something going on here that goes beyond what we understand conventionally.
+Oh well, again, though, what is this effect? I mean, what is it? Why wouldn't the odds of failure at any given moment be as great at any given moment as another? Why, when you either need them most or can least be able to diagnose and fix them, do they fail? There has to be something going on here that goes beyond what we understand conventionally.
 
 [00:49:08] Edward Tenner:  
 It is a mystery, and I don't pretend to have the answer to it. But I have experienced it. I think we all have.

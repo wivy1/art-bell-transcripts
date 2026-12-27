@@ -670,7 +670,7 @@ And there's any relationship, then it's an obvious question: either they gave us
 Well, a lot of the lines of evidence that we've had, and we're really talking about whispered conversations, kind of thing. That's fine. Seems to suggest the that there is technology has been recovered, but you know, there definitely is not a smoking gun from that perspective.
 
 [01:36:44] Art Bell:  
-Do you recall? Do you recall the testimony given by a colonel once who said that he actually was releasing technology into U.S. industry that had been recovered from Roswell, from the crash.
+Do you recall? Do you recall the testimony given by a colonel once who said that he actually was releasing technology into U.S. industry that had been recovered from Roswell, from the crash?
 
 [01:37:01] Colm Kelleher:  
 This was Colonel Corso.

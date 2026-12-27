@@ -1062,7 +1062,7 @@ Well, my position is any of these statements or incidents, whether it's photogra
 What
 
 [02:13:30] Peter Gersten:  
-I said, it's hearsay. Why are you reading the letter? Why don't you put the individual on, disguise his voice with a you know some kind of voice modification, and let him say what it is that was in the letter. Let him tell your audience what it is. Why read the letter?
+I said, it's hearsay. Why are you reading the letter? Why don't you put the individual on, disguise his voice with a you know some kind of voice modification, and let him say what it is that was in the letter? Let him tell your audience what it is. Why read the letter?
 
 [02:13:43] Art Bell:  
 Answer is because number one, he firmly said later in the letter that was it. He's done. He doesn't want to die. Whatever time he's got left, he wants to spend it quietly with his family. I respect that. I could have brought him on that way, or probably tried to talk him into it. But believe me, he would have been recognized. And so, if his fear is real,
