@@ -3313,7 +3313,7 @@ Well, he's been the last couple times. He's been on your show. He's talked about
 No, I've never heard him say that.
 
 [02:10:45] Caller 44 (Greg):  
-Well, he
+Well, he was-
 
 [02:10:46] Art Bell:  
 Never. Withholding information drives Mr. Hoagland nuts, and he's never considered that to be benevolent.

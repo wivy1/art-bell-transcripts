@@ -887,19 +887,19 @@ Sure.
 I'm sure there are a lot of people. The lines are absolutely jammed. So, stay around.
 
 [00:41:51] Lee Shargel:  
-I'm not this one. I'm up for the long haul.
+I've been up this long. I'm up for the long haul.
 
 [00:41:54] Art Bell:  
 Down in WFTL country, that's where we're heard in Fort Lauderdale, Florida.
 
 [00:41:57] Lee Shargel:  
-WFTL. WFTL
+WFTL?
 
 [00:41:59] Art Bell:  
-In Fort Lauderdale. Lauderdale. Yes. Oh,
+WFTL in Fort Lauderdale, yes.
 
 [00:42:00] Lee Shargel:  
-I didn't know that. I've been trying to find out where you are broadcasting.
+Oh, I didn't know that. I've been trying to find out where you are broadcasting.
 
 [00:42:03] Art Bell:  
 I just told you, WFTL in Fort Lauderdale.

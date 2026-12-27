@@ -2883,10 +2883,10 @@ See, I knew it. I knew it. I knew it.
 So you could have felt both of them, or you could have felt just the last one. But the first one, 10:12:04 seconds at 40 miles east of Barstow.
 
 [03:27:01] Art Bell:  
-Oh yes, that's not far away from me at all. It's
+Oh yes, that's not far away from me at all.
 
 [03:27:03] Caller 21:  
-About 117 miles as the crow flies from where you are.
+It's about 117 miles as the crow flies from where you are.
 
 [03:27:06] Art Bell:  
 Yeah, there you are, right?

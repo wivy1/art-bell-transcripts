@@ -2395,19 +2395,49 @@ Yes.
 And on the left side, it looked like a girl with flowers in her hand, bowing down, kind of sulking.
 
 [02:27:46] Art Bell:  
-Now, do you think that really was, or do you think it was your brain finding? No, I'm serious. Finding form. Right. You know, our brain wants to make sense out of things, right? Whether it's a cloud pattern or whatever it is, we want to make sense out of it. So sometimes we can see things, or was it clearly that it
+Now, do you think that really was, or do you think it was your brain finding? No, I'm serious. Finding form.
+
+[02:27:54] Caller 26:  
+Right.
+
+[02:27:54] Art Bell:  
+You know, our brain wants to make sense out of things. Whether it-
+
+[02:27:57] Caller 26:  
+Right.
+
+[02:27:58] Art Bell:  
+Whether it's a cloud pattern or whatever it is,
+
+[02:28:00] Caller 26:  
+Right.
+
+[02:28:00] Art Bell:  
+We want to make sense out of it. So sometimes we can see things, or was it clearly that?
 
 [02:28:04] Caller 26:  
-Was clearly that very distinct, very. There's no looking and staring and trying to make something out of it. It was very distinct. Where in the upper right or upper left, there's some kind of animal, and I think in the upper right there was like a face.
+It was clearly that. Very distinct, very. There's no looking and staring and trying to make something out of it. It was very distinct.
+
+[02:28:14] Art Bell:  
+Huh.
+
+[02:28:14] Caller 26:  
+Where in the upper right or upper left, there's some kind of animal, and I think in the upper right there was like a face.
 
 [02:28:26] Art Bell:  
-Well, look tomorrow.
+Well, look, tomorrow-
 
 [02:28:27] Caller 26:  
-They're very clear.
+And they're very, they're very clear.
 
 [02:28:27] Art Bell:  
 Yeah, tomorrow night's guest is going to talk about death. He's going to talk about NDEs, and it's a doctor. It's a doctor. So
 
 [02:28:37] Caller 26:  
-There was a doctor. The doctor, just not to cut you off, but the husband that had passed away, that had this house built, was a doctor. Yeah, and I think that you know because of the date and time of the house, I think there may have been a lot of house calls, and he might have operated on people there, and they passed away there, and they're still there.
+There was a doctor. The doctor, just not to cut you off, but the husband that had passed away, that had this house built, was a doctor.
+
+[02:28:47] Art Bell:  
+Yeah.
+
+[02:28:48] Caller 26:  
+And I think that you know because of the date and time of the house, I think there may have been a lot of house calls, and he might have operated on people there, and they passed away there, and they're still there.

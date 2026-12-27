@@ -2367,7 +2367,10 @@ Yeah, yeah, I understand that. Yeah, I would say it's misleading in the extreme,
 The religious aspect?
 
 [02:41:54] Art Bell:  
-For the religious aspect
+For the religious aspect.
+
+[02:41:55] Caller 14 (Kevin):  
+Right.
 
 [02:41:55] William Henry:  
 Of the djed pillar?
