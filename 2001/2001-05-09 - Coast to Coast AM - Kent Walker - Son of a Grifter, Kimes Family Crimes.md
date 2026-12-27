@@ -2948,7 +2948,7 @@ Yeah, absolutely. It's just a good joke when you say it to people.
 Not that I've been that good, mind you.
 
 [03:19:39] Caller 23 (John):  
-Anyway, you mentioned horses, and that's odd you did, because that's why I called. I heard one of the network radio feeds. I can't find it anywhere on TV. Saying, I think the number was three hundred or so. Racehorses in Kentucky have all lost their foals.
+Anyway, you mentioned horses, and that's odd you did, because that's why I called. I heard one of the network radio feeds. I can't find it anywhere on TV. Saying, I think the number was 300 or so. Racehorses in Kentucky have all lost their foals.
 
 [03:19:55] Art Bell:  
 Oh, you've been hearing about that too, have you?

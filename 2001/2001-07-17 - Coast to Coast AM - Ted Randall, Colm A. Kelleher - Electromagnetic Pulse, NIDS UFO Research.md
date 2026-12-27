@@ -2016,7 +2016,7 @@ Well, I think we can safely say that Oak Ridge, Tennessee, could be deemed Area 
 Well, we live in interesting times.
 
 [02:43:21] Caller 10:  
-I'm telling you, and Oak Ridge is really up there working night and day, and there's no telling. You know, the University of Tennessee. I found out about a month ago. The University of Tennessee itself has about fifteen different multi-million-dollar contracts with the government, and they are also working out of Oak Ridge, Tennessee.
+I'm telling you, and Oak Ridge is really up there working night and day, and there's no telling. You know, the University of Tennessee. I found out about a month ago. The University of Tennessee itself has about 15 different multi-million-dollar contracts with the government, and they are also working out of Oak Ridge, Tennessee.
 
 [02:43:44] Art Bell:  
 Well, I'm worried a lot about what science is doing. I think science is getting out ahead of our ability to ethically judge whether we should proceed with a lot of these things.

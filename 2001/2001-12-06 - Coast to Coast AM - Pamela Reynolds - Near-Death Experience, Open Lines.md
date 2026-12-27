@@ -2039,7 +2039,7 @@ A lot of our theoretical physicists, the best minds in the world, agree with you
 Really?
 
 [01:35:09] Art Bell:  
-Oh yes, I interview them here, and that is where all the speculation is going right now about other dimensions, eleven or more of them, actually.
+Oh yes, I interview them here, and that is where all the speculation is going right now about other dimensions, 11 or more of them, actually.
 
 [01:35:19] Pamela Reynolds:  
 Well, that amazes me.

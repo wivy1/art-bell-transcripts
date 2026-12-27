@@ -650,13 +650,13 @@ Hold it right there. We'll be right back. Doctor Steven Greer is my guest. This 
 All those witnesses, what is a mother to do? All that evidence, all those high-powered witnesses, Doctor Greer has got them. The question is, what are we going to do with them? We'll be dealing with that exact question in a moment.
 
 [01:51:17] Art Bell:  
-Once again, Dr. Greer, and all those witnesses, you have high government officials, you have scientists, you have well-placed people who have seen things and know things, ready to come forward. Maybe a hundred, more than a hundred.
+Once again, Dr. Greer, and all those witnesses, you have high government officials, you have scientists, you have well-placed people who have seen things and know things, ready to come forward. Maybe 100, more than 100.
 
 [01:51:35] Steven M. Greer:  
-I've got about two hundred.
+I've got about 200.
 
 [01:51:37] Art Bell:  
-Oh, two hundred now is it? Peter Gersten, you know, I'm going to ask you about this. Was going to depose you and Peter Davenport. Peter Davenport said if he was deposed, he would indeed give up the information he had. I believe you have been quoted as suggesting you would not. Is that correct?
+Oh, 200 now is it? Peter Gersten, you know, I'm going to ask you about this. Was going to depose you and Peter Davenport. Peter Davenport said if he was deposed, he would indeed give up the information he had. I believe you have been quoted as suggesting you would not. Is that correct?
 
 [01:52:01] Steven M. Greer:  
 Actually, Peter Gersten has never called and spoken to me. The only time I've ever heard from or about him is when he has put highly critical and inflammatory things out on the internet or sent very argumentative missives. There's a certain way to comport oneself, and there's a certain way to behave. And I think that it doesn't inspire confidence when there's not a dialogue. And I think that the other issue, and this is something which we're very sensitive to, is that we have a specific goal in having these people come forward, and that is to have a definitive, serious disclosure take place.

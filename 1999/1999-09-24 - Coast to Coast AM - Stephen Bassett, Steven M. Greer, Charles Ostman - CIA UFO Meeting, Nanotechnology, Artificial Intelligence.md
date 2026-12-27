@@ -628,7 +628,7 @@ I see this every day.
 Where are they doing this?
 
 [01:09:31] Charles Ostman:  
-Well, here in California, the handful of companies I just named are doing as a business. Let me give you an example. Randy Scott, who is the founder of Incyte, I actually went to this conference. You'll love this. This was the Seizing Opportunities in Emerging Biochip Technologies: Scientific Breakthroughs and Commercial Applications Conference. This was just last year here in San Francisco, and I've attended about maybe thirty or so these events just this year alone. I do so partly because I'm in the industry, partly because I do a lot of financial analysis.
+Well, here in California, the handful of companies I just named are doing as a business. Let me give you an example. Randy Scott, who is the founder of Incyte, I actually went to this conference. You'll love this. This was the Seizing Opportunities in Emerging Biochip Technologies: Scientific Breakthroughs and Commercial Applications Conference. This was just last year here in San Francisco, and I've attended about maybe 30 or so these events just this year alone. I do so partly because I'm in the industry, partly because I do a lot of financial analysis.
 
 [01:10:00] Art Bell:  
 Is this human DNA?

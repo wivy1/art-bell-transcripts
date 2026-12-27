@@ -560,7 +560,7 @@ Yeah, well, you know, that would be fine. You know, I have to be honest with you
 I see. No, all right, no problem. You know, do it at your convenience.
 
 [00:55:20] Michael Heiser:  
-But that would be great. I mean, my credentials are on the website. You know, I do translation work in twelve different languages. I know the languages. I know the texts. I can, when it's appropriate, sit in judgment on somebody. Does and I have very specific examples on the website that.
+But that would be great. I mean, my credentials are on the website. You know, I do translation work in 12 different languages. I know the languages. I know the texts. I can, when it's appropriate, sit in judgment on somebody. Does and I have very specific examples on the website that.
 
 [00:55:35] Art Bell:  
 All right, but bottom line, you're saying there is at the top a singular God
@@ -1415,7 +1415,7 @@ Well, there's
 You're looking at letters and words and sentences.
 
 [02:21:09] Caller 8:  
-Yeah, three. There's four different levels of what it can say, and as many as ten different levels of what it can say.
+Yeah, three. There's four different levels of what it can say, and as many as 10 different levels of what it can say.
 
 [02:21:16] Michael Heiser:  
 I gotcha. So you're really you're talking about methods of interpretation.

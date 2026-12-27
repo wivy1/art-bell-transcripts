@@ -1169,7 +1169,7 @@ This is Joe in Cocoa, Florida.
 Hi, Joe.
 
 [01:57:25] Caller 4 (Joe):  
-I've got a question for Dr. Jacobs. I'm an abduction researcher with CE4 Research Group, and we have right now over a hundred documented cases where we've been able to help these abductees, experiencers, defeat their experience and terminate the experience through the their faith and name and authority of Jesus Christ. We offer hope for these experiences. I wonder if is there any way that you can offer hope?
+I've got a question for Dr. Jacobs. I'm an abduction researcher with CE4 Research Group, and we have right now over 100 documented cases where we've been able to help these abductees, experiencers, defeat their experience and terminate the experience through the their faith and name and authority of Jesus Christ. We offer hope for these experiences. I wonder if is there any way that you can offer hope?
 
 [01:57:49] Art Bell:  
 I'm so glad you said that. And here's why, Doctor Jacobs. A few days ago on the show, maybe a week, I actually had an exorcist on here. And exorcists are famous for saying, "Be gone in the name of Jesus," right? Something like that. And I said at the time, you know, I've talked to a lot of abductees, and they've tried that, and most of the stories I've ever heard, it didn't have one bit of effect on the entities. Let's stick with that name for a second. What do you say?

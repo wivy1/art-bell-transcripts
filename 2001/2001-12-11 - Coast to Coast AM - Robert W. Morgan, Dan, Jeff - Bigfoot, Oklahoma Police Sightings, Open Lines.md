@@ -1601,7 +1601,7 @@ Okay, I think we really already answered this when I asked the question about th
 Yes, and it's kind of shows our weakness, and at the same time a kind of yearning for something beyond what we can see, touch, smell, and taste, et cetera. It kind of is akin when I ask people, they will tell me they are afraid of. Oh, I'd be afraid if I saw a ghost. And I said, my answer is, look at me, look at me right now. Are you afraid of me? Well, of course not. Well, if I die tomorrow and I come the next day to see you, why would you be afraid? And it's all it is is the driver is outside the car, you know, and there's no difference. But it's the same thing with the Bigfoot. We try to anything that we can't really grasp quickly, we like to think, and I think subconsciously wish that there is another dimension. There has to be something more than what.
 
 [02:27:55] Art Bell:  
-Oh well, I think there probably is. As we mentioned earlier, you know, most of the theoretical physicists who are right on top right now believe there may be eleven or more, and so I believe that. But in this case, you're just saying you think these creatures are as real as we are.
+Oh well, I think there probably is. As we mentioned earlier, you know, most of the theoretical physicists who are right on top right now believe there may be 11 or more, and so I believe that. But in this case, you're just saying you think these creatures are as real as we are.
 
 [02:28:12] Robert W. Morgan:  
 Yes, and I think it's our own limitations that are the problem.

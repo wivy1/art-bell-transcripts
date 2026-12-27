@@ -869,10 +869,10 @@ I the number of people that murdered over the years. That's a good question.
 Just a rough guess.
 
 [01:39:11] Drew Ross:  
-I'm going to guess that the number is around a hundred. Although the book covers a the book takes the reader with me as I interview various people and confront the issues. It's obviously a far less number that's covered in the book in order to get some detail and some information across.
+I'm going to guess that the number is around 100. Although the book covers a the book takes the reader with me as I interview various people and confront the issues. It's obviously a far less number that's covered in the book in order to get some detail and some information across.
 
 [01:39:28] Art Bell:  
-Okay, but in your career in this regard, you're saying about a hundred more or less. Of that number, how many did you conclude were innocent?
+Okay, but in your career in this regard, you're saying about 100 more or less. Of that number, how many did you conclude were innocent?
 
 [01:39:37] Drew Ross:  
 Well, I you know I've never had the job of deciding guilt or innocence.

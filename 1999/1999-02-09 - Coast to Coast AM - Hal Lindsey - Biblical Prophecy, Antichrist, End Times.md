@@ -2915,7 +2915,7 @@ You think it could obviously you lean toward the possibility of it being demonic
 Right. Because they certainly have the power to materialize things.
 
 [02:53:44] Art Bell:  
-I also interview a lot of scientists, and one of my favorite is Dr. Michio Kaku, New York City University, theoretical physicist, and he strongly believes that we are but one dimension, and that ultimately there will be discovered as many as ten to twelve or more dimensions.
+I also interview a lot of scientists, and one of my favorite is Dr. Michio Kaku, New York City University, theoretical physicist, and he strongly believes that we are but one dimension, and that ultimately there will be discovered as many as 10 to 12 or more dimensions.
 
 [02:54:06] Hal Lindsey:  
 This is possible.

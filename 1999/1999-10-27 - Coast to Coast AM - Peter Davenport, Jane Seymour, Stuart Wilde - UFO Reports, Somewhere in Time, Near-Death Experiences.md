@@ -503,10 +503,10 @@ Vibration. All right. So in other words, it's your view that these may not be ex
 The same way that ghosts can walk through the wall. So I was in a hotel in Ireland, like 15 years ago in Wexford, and I was lying on my bed. It was 11 at night, and this woman appeared in my room, and she was wearing an old shawl, and she was kind of miserable looking, and she just walked straight through the cupboard and the closet and walked out into the hallway. Okay, that would be like a low energy or lower energy than, let's say, the greys, who can act proactively, can come in, change a room, do things. You know, so she's at one oscillation. Let's say she's running at 50,000 cycles a second, and the greys are running at 300,000 cycles a second. Do you follow me?
 
 [01:01:00] Art Bell:  
-Yes, I do. And mainstream science follows you as well. Michio Kaku, Dr. Kaku, who I interview frequently, one of the great theoretical physicists we have today, says there are ten, and now he thinks possibly twelve dimensions. So it's not far out stuff anymore, Stuart.
+Yes, I do. And mainstream science follows you as well. Michio Kaku, Dr. Kaku, who I interview frequently, one of the great theoretical physicists we have today, says there are 10, and now he thinks possibly 12 dimensions. So it's not far out stuff anymore, Stuart.
 
 [01:01:20] Stuart Wilde:  
-No, I mean I'm a great follower of Kaku, and what he says is that our four dimensions rotate up to ten, and then they rotate up to twenty-six, and so there's a possibility of there being 26 dimensions of hyperspace, which form. I mean, it's like cake. So like this, I don't know. There's chocolate and there's cream and there's sponge and there's pastry and there's more chocolate and more cream and more sponge and more pastry until you get to 26. You know. Well, so now Kaku. I mean, I'm I have read every word that Kaku's ever written.
+No, I mean I'm a great follower of Kaku, and what he says is that our four dimensions rotate up to 10, and then they rotate up to 26, and so there's a possibility of there being 26 dimensions of hyperspace, which form. I mean, it's like cake. So like this, I don't know. There's chocolate and there's cream and there's sponge and there's pastry and there's more chocolate and more cream and more sponge and more pastry until you get to 26. You know. Well, so now Kaku. I mean, I'm I have read every word that Kaku's ever written.
 
 [01:01:48] Art Bell:  
 Oh, you have.

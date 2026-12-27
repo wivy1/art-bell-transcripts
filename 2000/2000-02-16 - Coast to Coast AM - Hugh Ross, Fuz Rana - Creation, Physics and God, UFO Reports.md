@@ -1371,7 +1371,7 @@ I got a few questions, but I'll try to stick to just a couple. I didn't get to h
 I don't think we've talked about that yet.
 
 [02:31:36] Hugh Ross:  
-We haven't. There are about sixteen different English translations of the Bible that I'm comfortable with. But hey, when push comes to shove, you go to the original languages: the Greek in the New Testament, the Hebrew in the Old Testament.
+We haven't. There are about 16 different English translations of the Bible that I'm comfortable with. But hey, when push comes to shove, you go to the original languages: the Greek in the New Testament, the Hebrew in the Old Testament.
 
 [02:31:52] Caller 9:  
 Okay, so do you think most of the English language ones are translated properly or not?

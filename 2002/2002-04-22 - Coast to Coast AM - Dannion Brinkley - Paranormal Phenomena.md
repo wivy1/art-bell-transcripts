@@ -1578,7 +1578,7 @@ That could talk to you.
 Yeah, I have one in Palmyra, a beautiful chandelier.
 
 [01:37:16] Art Bell:  
-So these were obviously twelve separate beings.
+So these were obviously 12 separate beings.
 
 [01:37:18] Dannion Brinkley:  
 Separate and so so magnificent. It was I can remember the taste of being humbled, Art, the humbling awe of these beings as it moved across me. I can remember that. This is distinct. These are the little moments that I hold on to.
