@@ -2411,10 +2411,7 @@ Oh, hurricanes. I mean tornadoes. Okay. All right. Well, I take that as a defini
 Yes.
 
 [02:12:05] Art Bell:  
-All right. Thank you very much for the call and take care. Wildcard line, you're on the air with Doctor Paglini.
-
-[02:12:10] Caller 22 (Robert):  
-Hello.
+All right. Thank you very much for the call and take care. Wildcard line, you're on the air with Doctor Paglini. Hello.
 
 [02:12:11] Caller 22 (Robert):  
 Yes. Hi, Art. I'm listening to you guys from 550 KFYI. My name is Robert, and I've got a question for you, Miss Evelyn. Can the craft be hereditary?

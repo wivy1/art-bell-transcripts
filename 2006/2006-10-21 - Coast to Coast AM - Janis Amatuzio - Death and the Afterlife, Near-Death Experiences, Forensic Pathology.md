@@ -81,10 +81,7 @@ That's it.
 Yeah, that's nice. So I hope you're fine.
 
 [00:11:36] Art Bell:  
-I'm fine. She's fine, and thank you very, very, very much for the call. That was indeed a young lady who visited us here in Manila about three or four weeks ago, and is now back home in Canada. And actually, that's the truth. My wife's name is Irene. Now it's spelled A-I-R-Y-N. I think I've explained this previously. I refuse to say Irene. I say Aaron. I kind of like Aaron. She kind of likes Aaron, as a matter of fact. And even a lot of Filipinos who pronounce her name pronounce it as Aaron. They've never seen that pronunciation before. Actually, the way it occurred is her mom wanted to name her Irene. However, the priest who did the water dabbing and baptized her was German, and he wanted not the spelling that her mom wanted, but A-I-R-Y-N as the Germans, I guess, would do it. And so that's how it ended up that way. But it eternally confuses people who are either Filipino or American. Therefore, I call her Erin. First-time caller line, you're on the air.
-
-[00:12:53] Caller 2:  
-Hi.
+I'm fine. She's fine, and thank you very, very, very much for the call. That was indeed a young lady who visited us here in Manila about three or four weeks ago, and is now back home in Canada. And actually, that's the truth. My wife's name is Irene. Now it's spelled A-I-R-Y-N. I think I've explained this previously. I refuse to say Irene. I say Aaron. I kind of like Aaron. She kind of likes Aaron, as a matter of fact. And even a lot of Filipinos who pronounce her name pronounce it as Aaron. They've never seen that pronunciation before. Actually, the way it occurred is her mom wanted to name her Irene. However, the priest who did the water dabbing and baptized her was German, and he wanted not the spelling that her mom wanted, but A-I-R-Y-N as the Germans, I guess, would do it. And so that's how it ended up that way. But it eternally confuses people who are either Filipino or American. Therefore, I call her Erin. First-time caller line, you're on the air. Hi.
 
 [00:12:55] Caller 2:  
 Hi.

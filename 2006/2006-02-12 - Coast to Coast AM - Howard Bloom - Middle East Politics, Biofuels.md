@@ -162,13 +162,16 @@ All right, I'm looking forward to hearing from you about how you do with it. All
 Fantastic, Art.
 
 [00:23:47] Art Bell:  
-Take care, buddy. Yeah. So you can if you wish take a leap and order these things that are not ready for American distribution directly from Japan. But with it comes an instruction manual in Japanese, and so I'm trying to restrain myself. I'm always, you know, I've always been out there on the edge of whatever technology is around. I've always been a, you know, a high quality video fan, so I'm very much into it. And Blu-ray, hurry up. East of the Rockies, you're on the air.
-
-[00:24:23] Caller 3 (Joe):  
-Hello.
+Take care, buddy. Yeah. So you can if you wish take a leap and order these things that are not ready for American distribution directly from Japan. But with it comes an instruction manual in Japanese, and so I'm trying to restrain myself. I'm always, you know, I've always been out there on the edge of whatever technology is around. I've always been a, you know, a high quality video fan, so I'm very much into it. And Blu-ray, hurry up. East of the Rockies, you're on the air. Hello.
 
 [00:24:24] Caller 3 (Joe):  
-Hello, this is Joe from Illinois.
+Hello.
+
+[00:24:24] Art Bell:  
+Hello. Yes.
+
+[00:24:24] Caller 3 (Joe):  
+This is Joe from Illinois.
 
 [00:24:25] Art Bell:  
 Hello, Joe.

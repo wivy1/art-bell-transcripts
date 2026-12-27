@@ -2209,10 +2209,7 @@ I've got it.
 Some of the other descriptions did suggest a little bit more height and depth. So there were some indications that we were dealing, in some of these cases at least, not with something flat and triangular, but something more diamond shaped.
 
 [02:10:06] Art Bell:  
-Right. Let me squeeze a call in. West of the Rockies, you're on the air with Nick Pope in Great Britain.
-
-[02:10:12] Caller 12 (Roger):  
-Hello.
+Right. Let me squeeze a call in. West of the Rockies, you're on the air with Nick Pope in Great Britain. Hello.
 
 [02:10:13] Caller 12 (Roger):  
 Hello. This is Roger from Washington State.
