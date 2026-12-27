@@ -2230,7 +2230,7 @@ Oh yeah.
 I fully understand that for you to establish credibility for what you do, you have to get them big and small. But are there any big ones coming?
 
 [02:38:59] Jim Berkland:  
-Well, everyone's concerned about the Northwest and that Cascadia trench, where the nine-plus magnitude quake hit on January 26th of 1700. Interesting how they came up with that. They knew the Indian legends about the big wave that came in and the villages that were destroyed. Well, geologists have mapped ups and downs of the seacoast there and forests that were buried and salt waves that come in and killed and kind of poisoned the soils.
+Well, everyone's concerned about the Northwest and that Cascadia Trench, where the nine-plus magnitude quake hit on January 26th of 1700. Interesting how they came up with that. They knew the Indian legends about the big wave that came in and the villages that were destroyed. Well, geologists have mapped ups and downs of the seacoast there and forests that were buried and salt waves that come in and killed and kind of poisoned the soils.
 
 [02:39:31] Art Bell:  
 Yes.

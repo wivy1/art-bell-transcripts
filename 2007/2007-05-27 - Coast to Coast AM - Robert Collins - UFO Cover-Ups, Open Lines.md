@@ -1419,7 +1419,7 @@ Hey, Art. Good to hear you. Glad to have you back in town. Hey, this is Bill fro
 Hey, Bill.
 
 [01:39:49] Caller 17 (Bill):  
-And I don't know if it's going to interest your listeners. I hope it does. But talking about this Dulce complex down there in New Mexico,
+And I don't know if it's going to interest your listeners. I hope it does. But talking about this Dulce Complex down there in New Mexico,
 
 [01:39:58] Art Bell:  
 Yes, sir.

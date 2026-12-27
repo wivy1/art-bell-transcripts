@@ -989,7 +989,7 @@ Well, we're going to see the melting of the polar ice cap, which is going to cau
 Well, all right. So if somebody wants to know, call and ask. Listen, I've got a question. One more question. Then I want to ask you about how to get the map. And the question comes from Hawaii. You're being heard in all of the Hawaiian Islands. They want to know what's going to occur in Hawaii. Give it to them straight.
 
 [01:24:15] Lori Toye:  
-Well, it's going to be rough during the times of changes there because they're going to have, of course, water that's going to flood completely over those islands. When you start getting the ring of fire going off, I'm sure they're going to have volcanic explosions, as well as tremendously high ocean waves that are just going to cover the islands. But the masters have said that there will be three islands that will survive the changes: their Kauai, Maui, and and Hawaii. But the other islands will all be covered up after the time of changes.
+Well, it's going to be rough during the times of changes there because they're going to have, of course, water that's going to flood completely over those islands. When you start getting the Ring of Fire going off, I'm sure they're going to have volcanic explosions, as well as tremendously high ocean waves that are just going to cover the islands. But the masters have said that there will be three islands that will survive the changes: their Kauai, Maui, and and Hawaii. But the other islands will all be covered up after the time of changes.
 
 [01:24:46] Art Bell:  
 Good night, Oahu.
@@ -1139,7 +1139,7 @@ And I would like to know how, Lori, are we going to fare here in Southeast Alask
 Okay, where-
 
 [01:28:02] Lori Toye:  
-We get a lot of inquiries from Alaska. You know, I didn't get to speak about the prophecies for Alaska, but you know, the Aleutian Islands, you know, are all part of that ring of fire, so expect many volcanic eruptions.
+We get a lot of inquiries from Alaska. You know, I didn't get to speak about the prophecies for Alaska, but you know, the Aleutian Islands, you know, are all part of that Ring of Fire, so expect many volcanic eruptions.
 
 [01:28:15] Caller 2:  
 Right. We live in- I'm like four hours from Canada.

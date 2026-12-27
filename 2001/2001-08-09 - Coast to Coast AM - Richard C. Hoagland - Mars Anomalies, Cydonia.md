@@ -2228,7 +2228,7 @@ Here we... well, we have Palermo's map. You know, computers can now take Mercato
 Right.
 
 [01:46:31] Richard C. Hoagland:  
-So what we did is we had Efrain wrap his map around a globe of Mars, and you wind up... Now, look at his captions. You wind up with most of the stains are on what's called the Tharsis bulge.
+So what we did is we had Efrain wrap his map around a globe of Mars, and you wind up... Now, look at his captions. You wind up with most of the stains are on what's called the Tharsis Bulge.
 
 [01:46:45] Art Bell:  
 Right.
@@ -2456,7 +2456,7 @@ And it would raise bulges both in the crust and in the oceans.
 Okay.
 
 [01:51:03] Richard C. Hoagland:  
-Now, if this occurred, all right, several important other things would happen. That huge bulge, the Tharsis bulge, has all those big volcanoes. What do big volcanoes do, Art? They belch stuff out.
+Now, if this occurred, all right, several important other things would happen. That huge bulge, the Tharsis Bulge, has all those big volcanoes. What do big volcanoes do, Art? They belch stuff out.
 
 [01:51:16] Art Bell:  
 Right.
@@ -2789,7 +2789,7 @@ Kind of. This is what we think happened. You had a primitive Mars with little li
 Yeah.
 
 [02:07:29] Richard C. Hoagland:  
-Mars gets captured. The Tharsis bulge and Arabia begin to develop under the tidal forces.
+Mars gets captured. The Tharsis Bulge and Arabia begin to develop under the tidal forces.
 
 [02:07:35] Art Bell:  
 Right.
@@ -3473,7 +3473,7 @@ Nobody's been able to explain this cliff. It is our proposal that this cliff was
 Right.
 
 [02:37:28] Richard C. Hoagland:  
-The problem is, boys and girls that under current conditions the waters could never get as high as the Tharsis bulge. The bulge is too high; it sticks up 25 kilometers in the sky. So how could he know there might have been an ocean or could be an ocean to lap at those cliffs to create those cliffs? That's why I put the picture in the paper because I think Arthur knows a little more than he's been telling.
+The problem is, boys and girls that under current conditions the waters could never get as high as the Tharsis Bulge. The bulge is too high; it sticks up 25 kilometers in the sky. So how could he know there might have been an ocean or could be an ocean to lap at those cliffs to create those cliffs? That's why I put the picture in the paper because I think Arthur knows a little more than he's been telling.
 
 [02:37:56] Art Bell:  
 Well, Arthur has always been very good at that kind of predictive science fiction.

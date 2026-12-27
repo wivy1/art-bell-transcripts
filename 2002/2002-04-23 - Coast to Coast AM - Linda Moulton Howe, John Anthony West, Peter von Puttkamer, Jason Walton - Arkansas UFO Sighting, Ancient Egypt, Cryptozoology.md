@@ -950,7 +950,7 @@ A lot of folks don't know that southern New Jersey is actually kind of a pristin
 Oh, Peter, they could be all across the country. Listen, we tend to live, you know, kind of in cities, but if you plan a road trip, which you ought to do because traveling overseas these days isn't much fun anyway. And you travel across the United States, you will realize very, very quickly that for all we are, 300 million of us, my God, there's a lot of barren territory out there and forested territory and just virtually untouched.
 
 [01:22:02] Peter von Puttkamer:  
-Yes, well, these pineys, I agree totally. I think there's lots of places for creatures to hide and dark corners for them to live in, and this place, the pine barrens, is certainly one. And the those two people we heard, it's a family named the Higginbothams, and they've been there since the 1940s. The first person we heard was the mom, and she? I mean, this is one of the only actual modern day sightings. I think that I mean it's a very clear daylight sighting of the Jersey Devil. And you know, I've interviewed a lot of people. You want to talk about credibility, right?
+Yes, well, these pineys, I agree totally. I think there's lots of places for creatures to hide and dark corners for them to live in, and this place, the Pine Barrens, is certainly one. And the those two people we heard, it's a family named the Higginbothams, and they've been there since the 1940s. The first person we heard was the mom, and she? I mean, this is one of the only actual modern day sightings. I think that I mean it's a very clear daylight sighting of the Jersey Devil. And you know, I've interviewed a lot of people. You want to talk about credibility, right?
 
 [01:22:46] Art Bell:  
 Yeah.
