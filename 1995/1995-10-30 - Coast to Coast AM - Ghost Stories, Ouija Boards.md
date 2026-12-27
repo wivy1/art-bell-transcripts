@@ -1866,10 +1866,22 @@ All right, sir, your phone is breaking up.
 Okay, can you hear me better?
 
 [02:07:48] Art Bell:  
-Yeah, it's better. Okay, quit moving around.
+Yeah, it's better.
+
+[02:07:50] Caller 19:  
+Okay.
+
+[02:07:50] Art Bell:  
+Quit moving around.
 
 [02:07:51] Caller 19:  
-All right, my mother is into the new age stuff. Yep. She was telling me about a lot of the stuff she used to do, and I tried it once. I tried to go back home. She called it like astral projection, and I tried that. I didn't know how to do it, but I was laying down on my bed, and I was concentrating as hard as I could on home, and I felt myself sit up. But when I looked, I was laying. I could see my body laying down, and I could see right through my legs. I could see through everything.
+All right, my mother is into the new age stuff.
+
+[02:07:54] Art Bell:  
+Yep.
+
+[02:07:55] Caller 19:  
+She was telling me about a lot of the stuff she used to do, and I tried it once. I tried to go back home. She called it like astral projection, and I tried that. I didn't know how to do it, but I was laying down on my bed, and I was concentrating as hard as I could on home, and I felt myself sit up. But when I looked, I was laying. I could see my body laying down, and I could see right through my legs. I could see through everything.
 
 [02:08:21] Art Bell:  
 Ooh, that's weird.

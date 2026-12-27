@@ -1455,7 +1455,13 @@ Saturday night at our meeting, while we were gathering just before the meeting, 
 I see.
 
 [01:17:53] Caller 22 (Tim):  
-So anyway, I wanted to call and salute you on your decision to have Mr. Alan Hale on your show. Yep. I think that's going to be great. Looking forward to it, sir.
+So anyway, I wanted to call and salute you on your decision to have Mr. Alan Hale on your show.
+
+[01:17:58] Art Bell:  
+Yep.
+
+[01:17:59] Caller 22 (Tim):  
+I think that's going to be great. Looking forward to it, sir.
 
 [01:18:01] Art Bell:  
 Well, we had quite a conversation, Tim. And look, this comet is too big and too important to let petty differences get in the way of an important discussion about it. I mean, this is going to be the most amazing sight that most most people in the world have seen in their lifetimes.

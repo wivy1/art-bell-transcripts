@@ -392,7 +392,7 @@ And you two were could be described at one time as close and friends. Is that tr
 Well, I would say yes. I, Mr. Dilettoso, had taken some unnecessary heat from our Texas headquarters on the Billy Meier case.
 
 [00:43:23] Art Bell:  
-Meaning, move on.
+Meaning MUFON.
 
 [00:43:24] Caller 1 (Richard Motzer):  
 Yes, uh huh. Which I am, you know, member.

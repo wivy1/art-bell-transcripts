@@ -112,13 +112,25 @@ Yeah.
 That's really dead. I mean, that's not near death. That's dead, Dannion.
 
 [00:11:26] Dannion Brinkley:  
-Well, the admission slip into the emergency room: patient unconscious, patient not breathing, patient no EKG, 17 to 56 minutes. Now I don't know what you call that, Art, but that sounds pretty dead to me.
+Well, the admission slip into the emergency room: patient unconscious, patient not breathing, patient no EKG, 17 to 56 minutes. Now I don't know what you call that, Art, but-
+
+[00:11:42] Art Bell:  
+Dead. Dead.
+
+[00:11:43] Dannion Brinkley:  
+That sounds pretty dead to me.
 
 [00:11:45] Art Bell:  
 How did they revive you, by the way?
 
 [00:11:48] Dannion Brinkley:  
-Well, I don't really know. I mean, you go through the standard thing where they put the paddles to your chest. Yep. You go through injections into your heart, but I wasn't really around for all of that. From the moment that the lightning struck me, as I watched them load me in the ambulance, as I watched them work on me, try to resuscitate me, all of a sudden, when they said he's gone, a tunnel formed. I moved down that tunnel. I came into a place of bright light. I began to feel all the childlike emotions that you feel when you're a kid. I was surrounded by light, but it was as though I was going home. It was as though I had just found a place that I was returning to for the first time. But I knew this was home. This was a place as though I'm back here, but I had come from this place. I think what's really important for everyone to understand is that we don't die, and once we put that into a perspective in our lives, because you know, I write all my books for the baby boomers. To those of us as we face our own mortality, we must help those who we love and who have loved us face theirs. And what I've done is learning that and knowing that you don't die is trying to help other people in my age group, baby boomers, deal with that issue. And in the course of that, from lecturing all over the world and from spending every day, I'm in my 18th year as a hospice volunteer.
+Well, I don't really know. I mean, you go through the standard thing where they put the paddles to your chest.
+
+[00:11:56] Art Bell:  
+Yep.
+
+[00:11:56] Dannion Brinkley:  
+You go through injections into your heart, but I wasn't really around for all of that. From the moment that the lightning struck me, as I watched them load me in the ambulance, as I watched them work on me, try to resuscitate me, all of a sudden, when they said he's gone, a tunnel formed. I moved down that tunnel. I came into a place of bright light. I began to feel all the childlike emotions that you feel when you're a kid. I was surrounded by light, but it was as though I was going home. It was as though I had just found a place that I was returning to for the first time. But I knew this was home. This was a place as though I'm back here, but I had come from this place. I think what's really important for everyone to understand is that we don't die, and once we put that into a perspective in our lives, because you know, I write all my books for the baby boomers. To those of us as we face our own mortality, we must help those who we love and who have loved us face theirs. And what I've done is learning that and knowing that you don't die is trying to help other people in my age group, baby boomers, deal with that issue. And in the course of that, from lecturing all over the world and from spending every day, I'm in my 18th year as a hospice volunteer.
 
 [00:13:21] Art Bell:  
 Right.
@@ -1676,8 +1688,17 @@ There's an emotional reaction, Dannion. I'm, you know, when people talk to me ab
 [02:28:16] Dannion Brinkley:  
 And the bill was passed. It's now law.
 
+[02:28:18] Art Bell:  
+Yeah.
+
 [02:28:18] Dannion Brinkley:  
-That means next month they don't get a check. Yep. So three months from now or four months from now, we will see such a movement in the cultural structure of this country. Just think about that.
+That means next month they don't get a check.
+
+[02:28:21] Art Bell:  
+Yep.
+
+[02:28:21] Dannion Brinkley:  
+So three months from now or four months from now, we will see such a movement in the cultural structure of this country. Just think about that, Art.
 
 [02:28:30] Art Bell:  
 I don't disagree with you.

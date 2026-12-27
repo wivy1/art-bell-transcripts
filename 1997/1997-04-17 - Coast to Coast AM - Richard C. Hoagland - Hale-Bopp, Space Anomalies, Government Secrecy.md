@@ -1622,10 +1622,16 @@ I want you to send the photographs to 122 Dodd, to the Enterprise Mission. Look 
 Ah, all right. Well, we'll see what happens. Now, Comet Hale-Bopp. Ah, there has been a great continuing argument about whether we have got a single large snowball, dirty snowball comet. That's what they call it. It's what Alan Hale called it on this program, or whether, as Tom Van Flandern suggested, several or even many orbiting objects that make up what we think is one object. Do I have that about right?
 
 [02:12:56] Richard C. Hoagland:  
-That's exactly right. Uh huh. And the reason that we care. I mean, if it was just because we want to know whether it's one object or a set of objects, I would, I'd be getting a lot of sleep right now.
+That's exactly right.
+
+[02:12:57] Art Bell:  
+Uh huh.
+
+[02:12:57] Richard C. Hoagland:  
+And the reason that we care. I mean, if it was just because we want to know whether it's one object or a set of objects, I would, I'd be getting a lot of sleep right now, all right?
 
 [02:13:08] Art Bell:  
-All right. Why is it important?
+Why is it important?
 
 [02:13:09] Richard C. Hoagland:  
 Ah, it is critical. It is crucial. It is perhaps the single most important astronomical observation that can be made in our solar system.

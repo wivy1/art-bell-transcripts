@@ -107,22 +107,34 @@ I'm doing all right, sir. Where are you?
 Right now I'm in Pottstown, PA.
 
 [00:24:08] Art Bell:  
-Pottstown, Pennsylvania.
+Pottstown, Pennsylvania. All right.
 
 [00:24:10] Caller 2 (Colonel Luna):  
-All right. A couple weeks back, I believe you had a. By the way, it's Colonel Luna listening to you on WPHT, the Big Talker 1210.
+Yep. A couple weeks back, I believe you had a. By the way, it's Colonel Luna listening to you on WPHT, the Big Talker 1210.
 
 [00:24:17] Art Bell:  
 That's a big one, all right.
 
 [00:24:18] Caller 2 (Colonel Luna):  
-Yep, 50,000-watt flamethrower. Mm-hmm. A couple weeks back, there you had a guest. I don't remember his name. You were talking about something about the weather conditions, and you were referencing your book, The Quickening, and
+Yep, 50,000-watt flamethrower.
+
+[00:24:21] Art Bell:  
+Mm-hmm.
+
+[00:24:22] Caller 2 (Colonel Luna):  
+A couple weeks back, there you had a guest. I don't remember his name. You were talking about something about the weather conditions, and you were referencing your book, The Quickening, and
 
 [00:24:33] Art Bell:  
 Probably The Coming Global Superstorm, actually.
 
 [00:24:35] Caller 2 (Colonel Luna):  
-Right. And you had mentioned something about, I believe, or your guest about NASA, and it reminded me of an article I had read a while back, and I went and researched that and pulled the book out. It's the Atlas on the Environment, and it's published by Prentice Hall Press.
+Right.
+
+[00:24:36] Art Bell:  
+Mm-hmm.
+
+[00:24:37] Caller 2 (Colonel Luna):  
+And you had mentioned something about, I believe, or your guest about NASA, and it reminded me of an article I had read a while back, and I went and researched that and pulled the book out. It's the Atlas on the Environment, and it's published by Prentice Hall Press.
 
 [00:24:56] Art Bell:  
 Yes, sir.

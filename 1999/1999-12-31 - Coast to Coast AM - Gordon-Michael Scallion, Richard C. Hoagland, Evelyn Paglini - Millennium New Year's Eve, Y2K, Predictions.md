@@ -871,13 +871,31 @@ Yes.
 That, in other words, are there wars in our future? Are they going to be over oil, water? What will we fight about if we fight, or will it all stop?
 
 [01:53:13] Gordon-Michael Scallion:  
-You know, as an idealist, I would wish that this new millennium would mean that we would never have another war, we would never have another terrorist, we would never, we wouldn't see shootings in schools of our children, by children. However, I know that the speed that the planet is running right now, going faster and faster, that we're heading for some place in destiny where there'll be great changes, and wars have been part of our lifestyle forever. Right. In the future, however, if I look past the year 2012, I don't see that. I see a time period where there isn't this kind of wars, but I do, I still see a war. There's a screen of that war, and it's still there, and it doesn't go away. And it, you know, it starts off in Turkey and goes to the Middle East. I don't know when. I just see it. I see it as one of those middle screens, which means that it hasn't gone away. But that could disrupt oil. But the next technology that will come after the fuel cell will be magnetic in nature. Magnetically, devices that are magnetically driven, but they're induced by an energy system contained within the Earth. It's like riding on the Earth's magnetic field. Right. Right. And so, since the magnetic field is all over the Earth, it's a simple matter of riding it and coupling to that energy.
+You know, as an idealist, I would wish that this new millennium would mean that we would never have another war, we would never have another terrorist, we would never, we wouldn't see shootings in schools of our children, by children. However, I know that the speed that the planet is running right now, going faster and faster, that we're heading for some place in destiny where there'll be great changes, and wars have been part of our lifestyle forever.
+
+[01:53:46] Art Bell:  
+Right.
+
+[01:53:47] Gordon-Michael Scallion:  
+In the future, however, if I look past the year 2012, I don't see that. I see a time period where there isn't this kind of wars, but I do, I still see a war. There's a screen of that war, and it's still there, and it doesn't go away. And it, you know, it starts off in Turkey and goes to the Middle East. I don't know when. I just see it. I see it as one of those middle screens, which means that it hasn't gone away. But that could disrupt oil. But the next technology that will come after the fuel cell will be magnetic in nature. Magnetically, devices that are magnetically driven, but they're induced by an energy system contained within the Earth. It's like riding on the Earth's magnetic field.
+
+[01:54:43] Art Bell:  
+Right. Right.
+
+[01:54:45] Gordon-Michael Scallion:  
+And so, since the magnetic field is all over the Earth, it's a simple matter of riding it and coupling to that energy.
 
 [01:54:52] Art Bell:  
 Okay, well that begins to move toward what we began with tonight-Tesla technology.
 
 [01:54:57] Gordon-Michael Scallion:  
-Yes. Uh huh. And I believe it is the same thing. I believe it's the standing wave technology that he was referring to. That's always present and it's there. It's a whole different system. I mean, you know, if you watch lightning storms and you see what really happens in this new incredible photography, this high-speed photography, you watch this bolt from the Earth go up to the cloud and then a strike coming back down.
+Yes.
+
+[01:54:58] Art Bell:  
+Uh huh.
+
+[01:54:58] Gordon-Michael Scallion:  
+And I believe it is the same thing. I believe it's the standing wave technology that he was referring to. That's always present and it's there. It's a whole different system. I mean, you know, if you watch lightning storms and you see what really happens in this new incredible photography, this high-speed photography, you watch this bolt from the Earth go up to the cloud and then a strike coming back down.
 
 [01:55:29] Art Bell:  
 That's correct.
