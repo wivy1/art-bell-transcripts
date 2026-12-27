@@ -852,19 +852,31 @@ I do. I'm an alcohol and drug counselor.
 Oh.
 
 [01:29:35] Caller 5 (Kelly):  
-One of the things that I think has been failed to be mentioned is the physiological effects. All right.
+One of the things that I think has been failed to be mentioned is the physiological effects.
 
 [01:29:44] Art Bell:  
-Look, we'll cover that. Can you afford to hold on? I'm sorry, we're at a break here at the bottom of the hour. All right. All right. Good. We'll bring you both back right after the bottom of the hour. Chris Conrad is my guest. We're discussing hemp, marijuana, Mary Jane. We'll have to come up with all the names. We'll be right back.
+All right, look, we'll cover that. Can you afford to hold on? I'm sorry, we're at a break here at the bottom of the hour. Can you hold on?
+
+[01:29:48] Caller 5 (Kelly):  
+Go right ahead.
+
+[01:29:49] Art Bell:  
+All right. Good. We'll bring you both back right after the bottom of the hour. Chris Conrad is my guest. We're discussing hemp, marijuana, Mary Jane. We'll have to come up with all the names. We'll be right back.
 
 [01:31:15] Art Bell:  
 It certainly is, and I'm Art Bell. My guest is Chris Conrad. We are having a discussion about marijuana.
 
-[01:31:28] Art Bell:  
+[01:31:46] Art Bell:  
 Back to it we go. Chris Conrad and my caller on line one. Caller, go ahead.
 
 [01:31:51] Caller 5 (Kelly):  
-Yeah, all right. The point that I wanted to speak to is what marijuana smoking does to the brain. All right. The norepinephrine, the serotonin, and the dopamine that we're just starting to fine tune and find out about. There's a good 150 more of those brainamines and neurotransmitters that we have no idea what they even do, but we know that they're strongly connected to mood. When you smoke marijuana, if you ever seen what that looks like through an MRI imaging machine, it looks like the Fourth of July.
+Yeah, Art. The point that I wanted to speak to is what marijuana smoking does to the brain.
+
+[01:31:59] Art Bell:  
+All right.
+
+[01:32:01] Caller 5 (Kelly):  
+The norepinephrine, the serotonin, and the dopamine that we're just starting to fine tune and find out about. There's a good 150 more of those brain amines and neurotransmitters that we have no idea what they even do, but we know that they're strongly connected to mood. When you smoke marijuana, if you ever seen what that looks like through an MRI imaging machine, it looks like the Fourth of July.
 
 [01:32:29] Art Bell:  
 All right, that's a fair question. The effect on the brain, Chris. How much do we know, and how much don't we know?
