@@ -561,7 +561,7 @@ Which is going to hurt you and me a lot more
 Than terrorism?
 
 [00:50:48] Bart Kosko:  
-Than an increase in terrorism, as bad as that terrorism is,
+Overall, than an increase in terrorism, as bad as that terrorism is,
 
 [00:50:51] Art Bell:  
 Yes.

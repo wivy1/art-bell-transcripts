@@ -1130,10 +1130,34 @@ Yeah, and that's an absolutely legitimate frame from the movie Three Men and a B
 It is
 
 [01:20:11] Richard Roeper:  
-Ted Danson. People will see if they go onto the website there, and I believe that Celeste Holm, the actress who played his mother, and they're holding up the little baby. That's right. The baby and and clearly visible in the background, a very eerie shot is this ghost-like apparition in the curtains. There, there's nothing doctored at all about that shot. And when that movie came out, especially when it came out on video, and over the years this story has continued to circulate. Yes. The story behind it was that the apartment in which the movie was filmed was once occupied by a young couple who had a nine-year-old boy who accidentally killed himself. There
+Ted Danson. People will see if they go onto the website there, and I believe that Celeste Holm, the actress who played his mother, and they're holding up the little baby in-
+
+[01:20:21] Art Bell:  
+That's right.
+
+[01:20:22] Richard Roeper:  
+Three Men and a Baby, and and clearly visible in the background, a very eerie shot is this ghost-like apparition in the curtains. There, there's nothing doctored at all about that shot. And when that movie came out, especially when it came out on video, and over the years this story has continued to circulate.
+
+[01:20:41] Art Bell:  
+Yes.
+
+[01:20:42] Richard Roeper:  
+The story behind it was that the apartment in which the movie was filmed was once occupied by a young couple
+
+[01:20:51] Art Bell:  
+Yeah.
+
+[01:20:52] Richard Roeper:  
+Who had a nine-year-old boy
+
+[01:20:53] Art Bell:  
+Yes.
+
+[01:20:53] Richard Roeper:  
+Who accidentally killed himself.
 
 [01:20:55] Art Bell:  
-You are
+There you are.
 
 [01:20:56] Richard Roeper:  
 With the father's shotgun.
@@ -1537,41 +1561,68 @@ Oh, come on, you know what I mean.
 [01:43:15] Richard Roeper:  
 But you know, the rumors about people being buried under home plate or in Jimmy Hoffa's case, maybe the end zone at the Meadowlands have been around forever, but they've never been able to dig up any evidence.
 
-[01:43:26] Art Bell:  
-Well, they couldn't. He'd be in concrete. There you go. No, as far as I know, it's not true.
+[01:43:26] Caller 2:  
+Okay.
 
-[01:43:31] Caller 2:  
-All right,
+[01:43:26] Art Bell:  
+Well, they couldn't. He'd be in concrete.
+
+[01:43:28] Richard Roeper:  
+There you go. No, as far as I know, it's not true.
 
 [01:43:31] Art Bell:  
-All right, thank you, ma'am. But he's somewhere. He is somewhere. He could
+All right?
+
+[01:43:31] Caller 2:  
+All right.
+
+[01:43:31] Art Bell:  
+All right, thank you, ma'am. But he's somewhere.
+
+[01:43:35] Richard Roeper:  
+He is somewhere.
+
+[01:43:36] Art Bell:  
+He could be-
 
 [01:43:36] Richard Roeper:  
-Be working with Elvis at Burger King, bro. You know.
+Might be working with Elvis at Burger King, for all we know.
 
 [01:43:41] Art Bell:  
-Yeah, Elvis stories. West of the Rockies, you're on the air with Richard Roeper. Hi. Hello. Hello. Yes, there you are, sir.
+Yeah, Elvis stories. West of the Rockies, you're on the air with Richard Roeper. Hi. Hello.
+
+[01:43:48] Caller 3:  
+Hello.
+
+[01:43:49] Art Bell:  
+Yes, there you are, sir.
 
 [01:43:50] Caller 3:  
 Yes. This story or something similar to it, you know, has been around for a long time. There's somebody's driving their car, and suddenly a person appears in the front seat, and issues some kind of an apocalyptic message, like you know, the end is near, or.
 
 [01:44:12] Art Bell:  
-Well, there's there's
+Well, there's-
 
 [01:44:13] Caller 3:  
-There's another version
+Or-
 
-[01:44:14] Art Bell:  
-Of that story in which the person is a hitchhiker,
+[01:44:13] Art Bell:  
+There's, there's another version of that story in which the person is a hitchhiker,
 
 [01:44:16] Caller 3:  
-Yeah, or a hitchhiker, and
+Yeah, or a hitchhiker,
 
 [01:44:17] Art Bell:  
-Then picked up, and they they they issue the apocalyptic story, and then they disappear.
+And then picked up, and they they they issue the apocalyptic story, and then they disappear.
 
 [01:44:21] Caller 3:  
-Yeah, suddenly they're out of the car. Oh yeah, there's a lot of stories about that. Yeah, it's been. I just wonder if Richard's heard anything like that.
+Yeah, suddenly they're out of the car.
+
+[01:44:23] Art Bell:  
+Oh yeah, there's a lot of stories about that.
+
+[01:44:25] Caller 3:  
+Yeah, it's been. I just wonder if Richard's heard anything like that.
 
 [01:44:29] Richard Roeper:  
 I have, and you know, in various neighborhoods, they give the ghost different names, and you know, sometimes refer to it as the vanishing hitchhiker. And yeah, again, you know, that's a tough one to really call an urban legend because I believe that things like that can absolutely happen. And I think you know, is it possible? Yeah, can you can any of us ever prove that it happened? No. And the only other thing is that it seems to have happened in so many different towns that you got to believe that in many cases it's just a local piece of folklore. It didn't really happen.

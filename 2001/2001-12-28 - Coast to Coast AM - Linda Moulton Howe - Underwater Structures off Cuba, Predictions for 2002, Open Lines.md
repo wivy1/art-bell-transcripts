@@ -2755,10 +2755,16 @@ That probably would be very bad for us. Yes, it would change all the tides and a
 Yeah, it could change the weather real bad.
 
 [02:25:14] Art Bell:  
-Werewolves would become the predominating species on Earth. Yeah. That would be bad. Any idea what might do that? I mean, it seems so stable right now. It seems
+Werewolves would become the predominating species on Earth.
+
+[02:25:18] Caller 31 (Bob):  
+Yeah.
+
+[02:25:20] Art Bell:  
+That would be bad. Any idea what might do that? I mean, it seems so stable right now.
 
 [02:25:26] Caller 31 (Bob):  
-Like maybe a meteor impact that was-
+It seems like maybe a meteor impact that was-
 
 [02:25:29] Art Bell:  
 Oh.
@@ -2770,7 +2776,7 @@ Coming could hit it.
 Yeah, that could do it.
 
 [02:25:32] Caller 31 (Bob):  
-Started spinning like a top.
+And started spinning like a top.
 
 [02:25:33] Art Bell:  
 That could do it. Yep,
@@ -2779,10 +2785,16 @@ That could do it. Yep,
 But I don't see it spinning real fast. I think it's going to just go slow.
 
 [02:25:39] Art Bell:  
-Well, it would still have a profound effect here. Huh. Yeah. Wow. Okay. Appreciate it. Thank you. It's number 73. Okay.
+Well, it would still have a profound effect here.
+
+[02:25:42] Caller 31 (Bob):  
+Uh-huh.
+
+[02:25:43] Art Bell:  
+Yeah. Wow. Okay. Appreciate it. Thank you. It's number 73.
 
 [02:25:47] Caller 31 (Bob):  
-Thank you, Art.
+Okay. Thank you, Art.
 
 [02:25:48] Art Bell:  
 Take care. In the continuing march of truly dire predictions for the year 2000. I mean, really dire. East of the Rockies, you're on the air.

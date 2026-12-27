@@ -1069,22 +1069,22 @@ There's meaning in the suffering.
 Meaning and purpose. Purpose in the suffering. In every moment of life, and I don't think we're going to know it. I don't think we're going to know it from this plane of existence. I think we're grappling to know that there's something after this, and I think I think I think my book offers good documentation.
 
 [01:34:32] Art Bell:  
-You know, that's not the message I would have expected from him. I mean, he took his own life. So, the message I would have expected, or I would have expected, let's put it this way, your mind to generate, would have been one that justified his death. But that statement doesn't necessarily justifies death at all. To suggest that every moment of life, good, bad, or ugly, is precious and important. Well,
+You know, that's not the message I would have expected from him. I mean, he took his own life. So, the message I would have expected, or I would have expected, let's put it this way, your mind to generate, would have been one that justified his death. But that statement doesn't necessarily justify his death at all. To suggest that every moment of life, good, bad, or ugly, is precious and important.
 
 [01:34:59] Joel Rothschild:  
-Maybe he was. Well, he was telling me and giving me hope to go forward because at that time I was suicidal. And so what he was trying to instill in me is a sense of hope that there was a meaning and there was a purpose in this. And if I could have experienced that knowing from someone departed who I shared this great friendship and this great love with, I would have that seed of hope in my heart, and you know, hope is an amazing thing. I mean, ultimately, you asked me earlier how am I still here. I have to say that a big chunk of it is hope,
+Well, maybe he was. Well, he was telling me and giving me hope to go forward because at that time I was suicidal. And so what he was trying to instill in me is a sense of hope that there was a meaning and there was a purpose in this. And if I could have experienced that knowing from someone departed who I shared this great friendship and this great love with, I would have that seed of hope in my heart, and you know, hope is an amazing thing. I mean, ultimately, you asked me earlier how am I still here. I have to say that a big chunk of it is hope,
 
 [01:35:37] Art Bell:  
-Hope and improved medicines, no doubt. But I mean, you at this
+Hope and improved medicines, no doubt. But I mean, you-
 
 [01:35:41] Joel Rothschild:  
-Point, yes,
+At this point, yes.
 
 [01:35:42] Art Bell:  
 You really should not have made it this far.
 
 [01:35:45] Joel Rothschild:  
-I shouldn't be here. All right, I've gone through four bouts of pneumocystis pneumonia before there was treatment for it, and and know that was at that time you know a fatal infection, so I shouldn't be here.
+I shouldn't be here. Art, I've gone through four bouts of pneumocystis pneumonia before there was treatment for it, and and know that was at that time you know a fatal infection, so I shouldn't be here.
 
 [01:35:57] Art Bell:  
 How close did you get to taking your own life? How close did you actually get?
