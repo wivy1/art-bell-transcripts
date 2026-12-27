@@ -1217,7 +1217,7 @@ I have. Scientists do not, as professional remote viewers, we know that there is
 Well, the sun's effect on our ionosphere, on our magnetic field, on just all kinds of things, Ed. On us.
 
 [02:35:55] Edward A. Dames:  
-Yes, and particularly on on it actually accelerates ozone depletion when you have this much activity. There's a study that I led for Lawrence Rockefeller years ago. I've mentioned it on this program that looked at the consequences of ozone depletion and a projection of what would happen. And it looks like it's going to go all the way. We're going to lose our ozone layer eventually. So I call these kinds of things OBE squared, overcome by not out of body experience, but overcome by events squared, because it's like not just the confluence of events, but a quantum leap, one right after another.
+Yes, and particularly on on it actually accelerates ozone depletion when you have this much activity. There's a study that I led for Laurance Rockefeller years ago. I've mentioned it on this program that looked at the consequences of ozone depletion and a projection of what would happen. And it looks like it's going to go all the way. We're going to lose our ozone layer eventually. So I call these kinds of things OBE squared, overcome by not out of body experience, but overcome by events squared, because it's like not just the confluence of events, but a quantum leap, one right after another.
 
 [02:36:42] Art Bell:  
 I don't suppose that you would like to comment on whether anything is being done to try and mitigate the ozone loss.

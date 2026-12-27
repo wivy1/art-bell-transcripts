@@ -377,7 +377,7 @@ RU-486.
 486\. Yeah, I got it.
 
 [00:50:39] Leonard Horowitz:  
-RU four trashing fetuses. Well, do you know who owns that? That is owned by the Population Council. That birth control pill. Who owns that? It was Lawrence Rockefeller that put together the Population Councils that gave rise to virtually every one that exists today for the United States.
+RU four trashing fetuses. Well, do you know who owns that? That is owned by the Population Council. That birth control pill. Who owns that? It was Laurance Rockefeller that put together the Population Councils that gave rise to virtually every one that exists today for the United States.
 
 [00:50:54] Art Bell:  
 Let's talk about that. Let's talk about that for a second. In other words, behind all of this is also-I'm sure you believe, some motivation to reduce the population. Population, right?

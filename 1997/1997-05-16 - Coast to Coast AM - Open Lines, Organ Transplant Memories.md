@@ -1299,7 +1299,7 @@ Absolutely.
 Yeah.
 
 [01:20:03] Caller 17 (Trudy):  
-I think there's no doubt about it. You know, the one thing that it makes reminds me of is that it's Joseph Mengele's stuff being carried out after you know.
+I think there's no doubt about it. You know, the one thing that it makes reminds me of is that it's Josef Mengele's stuff being carried out after you know.
 
 [01:20:12] Art Bell:  
 It really is.

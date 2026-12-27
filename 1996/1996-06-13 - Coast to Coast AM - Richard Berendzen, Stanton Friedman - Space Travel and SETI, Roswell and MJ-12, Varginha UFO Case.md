@@ -1360,7 +1360,7 @@ You know, that's right.
 I got that directly from him. That isn't made up, reconstructed, suggested by the evidence. He told me that face to face.
 
 [02:09:28] Art Bell:  
-Well, there's more. There's Goldwater and Lemay. I've got that on tape.
+Well, there's more. There's Goldwater and LeMay. I've got that on tape.
 
 [02:09:33] Stanton Friedman:  
 Yeah, I mean, you know, there are outstanding people involved, and even Major Jesse Marcel, the intelligence officer for the 509th. Now, there have been four different television programs. They all portrayed the wrong notion of how his story came to light, making him sound like an angry old man who wanted to vindicate himself because he was treated badly in '47.

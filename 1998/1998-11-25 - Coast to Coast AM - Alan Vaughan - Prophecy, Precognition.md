@@ -838,7 +838,7 @@ I investigated those sightings, the times when people see UFOs, they see aliens,
 Yes. Yes.
 
 [01:01:54] Alan Vaughan:  
-Now this was in collaboration with a researcher in the paranormal, especially a Bigfoot named Peter Gutilla. So he was able to find all this data and send it over to me, and I looked at the you know the tables of geomagnetic activity. A physicist friend wrote computer software to analyze all this, and so we got a very significant effect that links ESP, precognition, UFOs, all these with other dimensions, and that. But that's why time is, shall I say, subjective. It's not. It doesn't stay put.
+Now this was in collaboration with a researcher in the paranormal, especially a Bigfoot named Peter Guttilla. So he was able to find all this data and send it over to me, and I looked at the you know the tables of geomagnetic activity. A physicist friend wrote computer software to analyze all this, and so we got a very significant effect that links ESP, precognition, UFOs, all these with other dimensions, and that. But that's why time is, shall I say, subjective. It's not. It doesn't stay put.
 
 [01:02:40] Art Bell:  
 Well, for us in this dimension, time is precisely linear. In other words, I can sit here and watch the clock ticking my life away. But I'm very much open to the possibility that there is there are other dimensions. In fact, theoretical physicists in this country now, some of the best minds, are beginning to suggest there are dimensions, perhaps as many as 10 or 12 or more.

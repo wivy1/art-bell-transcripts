@@ -1875,7 +1875,7 @@ Yes. All right. This is Gina from Las Vegas.
 Yes.
 
 [02:29:57] Caller 11 (Gina):  
-You know, before I told you, I was the reincarnation of Kufu's daughter.
+You know, before I told you, I was the reincarnation of Khufu's daughter.
 
 [02:30:04] Art Bell:  
 You may have mentioned that. It may have slipped my mind.

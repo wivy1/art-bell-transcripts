@@ -158,7 +158,7 @@ Well, let's draw the bigger picture. The bigger picture is this: on January 5, 1
 That's right.
 
 [00:22:26] Stephen Bassett:  
-We discussed the executive briefings at the White House of Lindsey and Lake and Gibbons, the briefing in of Clinton by Rockefeller Lawrence Rockefeller, also Albert Gore, I believe, was briefed. Also Hillary Clinton was there at the ranch. Edgar Mitchell discussed his very firm belief that there's a UFO cover-up. Colonel Corso was still alive. That was discussed. This was a major show. We and we tied this package up around, as you know, the and included Hubble, Webb Hubbell's inquiries about UFOs at Justice.
+We discussed the executive briefings at the White House of Lindsey and Lake and Gibbons, the briefing in of Clinton by Rockefeller Laurance Rockefeller, also Albert Gore, I believe, was briefed. Also Hillary Clinton was there at the ranch. Edgar Mitchell discussed his very firm belief that there's a UFO cover-up. Colonel Corso was still alive. That was discussed. This was a major show. We and we tied this package up around, as you know, the and included Hubble, Webb Hubbell's inquiries about UFOs at Justice.
 
 [00:23:02] Art Bell:  
 Correct.
@@ -176,7 +176,7 @@ Eight days later, the Monica Lewinsky scandal breaks, and we go into a two-year 
 And I should be replaying those interviews on the radio too that I did with him. Well,
 
 [00:24:39] Stephen Bassett:  
-Hopefully, I sent some links to Keith, including a link to that archive show, and hopefully Keith can get around and get those links up on the front page of the site. But they are they will be at the Paradigm Clock site. They will be at the `x-ppac.org` site, and they're going to be up at CSETI as well. All of this stuff is going to be on these sites. So any one of those three people can go and get up to speed on this. So they didn't do that. Well, they're going to have to do it because the issue is still here. They need to be talking to Anthony Lake. Did you get briefed, Gibbons? Did you get briefed? They need to be talking to the president, or they need to be talking to Joe Lockhart and say, Mister Lockhart, was the president briefed by Lawrence Rockefeller?
+Hopefully, I sent some links to Keith, including a link to that archive show, and hopefully Keith can get around and get those links up on the front page of the site. But they are they will be at the Paradigm Clock site. They will be at the `x-ppac.org` site, and they're going to be up at CSETI as well. All of this stuff is going to be on these sites. So any one of those three people can go and get up to speed on this. So they didn't do that. Well, they're going to have to do it because the issue is still here. They need to be talking to Anthony Lake. Did you get briefed, Gibbons? Did you get briefed? They need to be talking to the president, or they need to be talking to Joe Lockhart and say, Mister Lockhart, was the president briefed by Laurance Rockefeller?
 
 [00:25:19] Art Bell:  
 Well, and why don't why not just have the press, Stephen, go to Admiral Woolsey and say, Look, did this meeting occur or did it not? I did. It happened.

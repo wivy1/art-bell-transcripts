@@ -1798,19 +1798,19 @@ Situation: the people would be less free under either one of those governments. 
 So, if that means a virtual police state, case raw.
 
 [01:50:04] Caller 22 (Charlie Liberal):  
-I believe that it should be national, to tell you the truth. But again, we probably disagree on that. Lastly, let me say on this. Yeah, as you know, Jennifer. You might not know this, but Gennifer Flowers came out with some tapes that she's selling for 20 bucks, and
+I believe that it should be national, to tell you the truth. But again, we probably disagree on that. Lastly, let me say on this. Yeah, as you know, Gennifer. You might not know this, but Gennifer Flowers came out with some tapes that she's selling for 20 bucks, and
 
 [01:50:19] Art Bell:  
 You mean conversations with the guy who sounds just like Bill Clinton?
 
 [01:50:22] Caller 22 (Charlie Liberal):  
-Yeah, right. But any anyway, let me just say that, and it's kind of familiar because you know I can't recall this, but there was some other extreme lady who came out with some tapes, selling them for 20 bucks. So, but I can't remember her name right now because it was Thomas or Thompson or something. But anyway, she I think she said something very interesting. She said that Bill Clinton would not sexually harass any female, and I have to I think Gennifer Flowers would know that better than anyone. But there is a rumor out that Jennifer.
+Yeah, right. But any anyway, let me just say that, and it's kind of familiar because you know I can't recall this, but there was some other extreme lady who came out with some tapes, selling them for 20 bucks. So, but I can't remember her name right now because it was Thomas or Thompson or something. But anyway, she I think she said something very interesting. She said that Bill Clinton would not sexually harass any female, and I have to I think Gennifer Flowers would know that better than anyone. But there is a rumor out that Gennifer.
 
 [01:50:53] Art Bell:  
-Oh well, then you mean that you buy into all Jennifer Flowers' story then?
+Oh well, then you mean that you buy into all Gennifer Flowers' story then?
 
 [01:50:59] Caller 22 (Charlie Liberal):  
-Well, some of it, but like I said, there's a rumor out. Jennifer Flowers apparently is.
+Well, some of it, but like I said, there's a rumor out. Gennifer Flowers apparently is.
 
 [01:51:04] Art Bell:  
 Well, then we have a real problem. Which girlfriend do we believe?
@@ -1819,7 +1819,7 @@ Well, then we have a real problem. Which girlfriend do we believe?
 Well, Gennifer Flowers apparently getting some. She's going to get some females together. They're going to go down to Washington with arms, and they're going to take some people hostage.
 
 [01:51:17] Art Bell:  
-Oh, goodbye, Charlie. Which which one of these gals do we believe? Which gal is lying? Jennifer Flowers says Bill Clinton would never harass a female, and Paula Jones says she was harassed. So which girlfriend do you believe, ladies and gentlemen? On the toll-free line, you're on the air. Hello.
+Oh, goodbye, Charlie. Which which one of these gals do we believe? Which gal is lying? Gennifer Flowers says Bill Clinton would never harass a female, and Paula Jones says she was harassed. So which girlfriend do you believe, ladies and gentlemen? On the toll-free line, you're on the air. Hello.
 
 [01:51:39] Caller 23:  
 Well, hello.
