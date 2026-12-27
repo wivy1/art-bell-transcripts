@@ -359,13 +359,10 @@ But something-
 Something. But I think that we're going to see a lot of regional events of perhaps unprecedented proportion in the coming years and decades, all leading up to some type of high point event.
 
 [00:35:06] Art Bell:  
-And-
+Mm.
 
-[00:35:06] Unknown Speaker 1:  
-I-
-
-[00:35:07] Michael H. Brown:  
-And we can discuss that later if you want. But-
+[00:35:06] Michael H. Brown:  
+And I- and we can discuss that later if you want. But-
 
 [00:35:09] Art Bell:  
 Yes, indeed. A lot of the prophets I talk to, again, and I talk to many of them, seem to suggest that prophecy is not a done deal. Scallion said it. Others have said it. That there are many possible courses or roads that we could, or realities or dimensions, or however you want to phrase it, that we can move down, and that we don't have to move down the one toward the big disaster.
@@ -1803,13 +1800,19 @@ Yep. Take care. That Kansas City, KCMO, Kansas City. What's a big radio station?
 Hi, Art. This is a first-time caller, long-time listener from Utah.
 
 [02:41:07] Art Bell:  
-Utah, yes, sir. KCNR, it's Salt Lake City.
+Utah, yes, sir. KC-
+
+[02:41:08] Caller 21:  
+And-
+
+[02:41:08] Art Bell:  
+KCNR, it's Salt Lake City.
 
 [02:41:11] Caller 21:  
 Yeah.
 
-[02:41:12] Unknown Speaker 2:  
-Huh.
+[02:41:12] Art Bell:  
+Uh-huh.
 
 [02:41:12] Caller 21:  
 And I was just wondering, what kind of mood are you in tonight?
@@ -1818,7 +1821,13 @@ And I was just wondering, what kind of mood are you in tonight?
 I don't know. Pretty good.
 
 [02:41:18] Caller 21:  
-Pretty good. I got a joke for you.
+Pretty good.
+
+[02:41:19] Art Bell:  
+Yeah.
+
+[02:41:19] Caller 21:  
+I got a joke for you.
 
 [02:41:20] Art Bell:  
 Is it clean?
@@ -2062,11 +2071,11 @@ Wash up?
 [02:48:31] Caller 25:  
 Wash up. I'm not- I'll try to send you the articles if I can find them. They still had the umbilical cords attached.
 
-[02:48:37] Unknown Speaker 3:  
-I mean,
+[02:48:37] Art Bell:  
+Huh.
 
-[02:48:38] Caller 25:  
-But see, this, this is what, you know. My feeling is that you cheapen life, you know, like this, and you know, I'm not saying the Catholic Church is completely responsible for this, but the thing is, you have to understand there's a limited amount of space on this earth.
+[02:48:37] Caller 25:  
+I mean, but see, this, this is what, you know. My feeling is that you cheapen life, you know, like this, and you know, I'm not saying the Catholic Church is completely responsible for this, but the thing is, you have to understand there's a limited amount of space on this earth.
 
 [02:48:53] Art Bell:  
 Well, I guess I understand preaching against abortion. You know, that just makes common sense. But why preach against that which will prevent that choice-
@@ -2074,14 +2083,14 @@ Well, I guess I understand preaching against abortion. You know, that just makes
 [02:49:02] Caller 25:  
 And also, too, and I think it was the city of Orange. They found a newborn infant in a cardboard box. I mean, the woman, she gave birth, just put the baby in a box, put a blanket over it. This guy thought it was like trash, and he went to pick it up. It was so heavy, he picked the- you know, pulled the blanket back, and there was newborn infant dead.
 
-[02:49:21] Unknown Speaker 4:  
+[02:49:21] Art Bell:  
 God.
 
 [02:49:22] Caller 25:  
 So-
 
 [02:49:23] Art Bell:  
-Yeah. All right. Thank you very much for the call. It was better when you were telling jokes. Yeah. Apparently, the story- this morning story about New Orleans is true. Gosh, what's happening in New Orleans? What is happening in New Orleans? I'm sure people down there, just, you know, they walk out in the morning and get their paper or turn on the radio, and they're just shaking their heads.
+Yeah. All right. Thank you very much for the call. God. It was better when you were telling jokes. Yeah. Apparently, the story- this morning story about New Orleans is true. Gosh, what's happening in New Orleans? What is happening in New Orleans? I'm sure people down there, just, you know, they walk out in the morning and get their paper or turn on the radio, and they're just shaking their heads.
 
 East of the Rockies, you're on. Whoops, would have been on the air. West of the Rockies, you're on the air. Good morning.
 
@@ -2389,10 +2398,7 @@ And by the way, have you noticed the great wave of isolationism internationally 
 Welcome.
 
 [03:07:25] Caller 32:  
-Yeah. Hi.
-
-[03:07:25] Unknown Speaker 5:  
-Good morning.
+Yeah. Hi. Good morning.
 
 [03:07:26] Art Bell:  
 Yes.
