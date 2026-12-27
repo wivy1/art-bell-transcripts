@@ -433,11 +433,17 @@ Right.
 [00:49:14] Larry Dossey:  
 So these SIDS researchers asked parents of babies who died from SIDS, "Did you ever have a premonition, or a dream, or a dream, or a very strong hunch that your baby was going to die?" And 21% of these parents said, "Yes, We knew it. We saw it coming, and this was so real to us that we made a big deal out of this with our pediatrician."
 
-[00:49:36] Larry Dossey:  
-So
+[00:49:36] Art Bell:  
+Hmm.
 
 [00:49:37] Larry Dossey:  
-Then the researchers said, "Well, you know, the parents just get worried like this all the time, and is this just normal for parents?" So they asked parents of normal babies who had no problem whatsoever, "Did you ever have this sort of premonition?" And only 2% of them said yes. So you have this huge disparity here. And so what happened was when these 21% of parents expressed these fears, these premonitions of impending doom to their baby, to their doctor, in every case, and there was no exception to this. In every case, the doctor responded to the premonition with outrage and ridicule, and and no instance were they willing to take any special precautions to monitor these babies to save their life. And if they had, if they had had some sort of worldview or an attitude toward consciousness which said, yeah, consciousness can manifest non locally outside of the body, outside of the present, then some of those babies art would be alive. So this is where.
+So then the researchers said, "Well, you know, the parents just get worried like this all the time, and is this just normal for parents?" So they asked parents of normal babies who had no problem whatsoever, "Did you ever have this sort of premonition?" And only 2% of them said yes. So you have this huge disparity here. And so what happened was when these 21% of parents expressed these fears, these premonitions of impending doom to their baby,
+
+[00:50:05] Art Bell:  
+Yes.
+
+[00:50:05] Larry Dossey:  
+to their doctor, in every case, and there was no exception to this. In every case, the doctor responded to the premonition with outrage and ridicule, and in no instance were they willing to take any special precautions to monitor these babies to save their life. And if they had, if they had had some sort of worldview or an attitude toward consciousness which said, yeah, consciousness can manifest non locally outside of the body, outside of the present, then some of those babies, Art, would be alive. So this is where...
 
 [00:50:38] Art Bell:  
 Boy, that's a thought.
@@ -1518,10 +1524,16 @@ Hi, Art Bell. It's Martin from Victoria, B.C.
 Yes, sir.
 
 [02:10:55] Caller 14 (Martin):  
-Hi, I wanted to ask you about William Thomas. Are you going to have him on again
+Hi, I wanted to ask you about William Thomas. Are you going to have him on again soon?
 
 [02:10:59] Art Bell:  
-Soon? Yes, yes, I am. Hold on a sec. We have echo. Let me get rid of that. Yes, sure. I'm following the contrail story, as you know, very, very closely.
+Yes, yes, I am.
+
+[02:11:00] Caller 14 (Martin):  
+Oh, okay.
+
+[02:11:01] Art Bell:  
+Hold on a sec. We have echo. Let me get rid of that. Yes, sure. I'm following the contrail story, as you know, very, very closely.
 
 [02:11:09] Caller 14 (Martin):  
 Yeah.
@@ -1533,13 +1545,25 @@ Did you hear what I said before the top of the hour?
 No, I didn't. Sorry. I wanted to have my radio off.
 
 [02:11:14] Art Bell:  
-All right, no, that's fine. That's fine. Somebody mentioned the contrails, kind of off topic, and I said, "Well, all right, I'll give you one back." Then off topic.
+All right, no, that's fine. That's fine. Somebody mentioned the contrails,
+
+[02:11:18] Caller 14 (Martin):  
+Mm-hmm.
+
+[02:11:19] Art Bell:  
+kind of off topic, and I said, "Well, all right, I'll give you one back." Then off topic.
 
 [02:11:22] Caller 14 (Martin):  
 Uh huh.
 
 [02:11:23] Art Bell:  
-The material contained in these contrails, we still don't know. You know, we've not got good high-altitude samples, but by everything we seem to be able to know so far, it's corrosive material. Corrosive material. Corrosive material. Now, let's all think together. What kind of problems have we had with corrosive material or corrosive effects in the air lately?
+The material contained in these contrails, we still don't know.
+
+[02:11:27] Caller 14 (Martin):  
+Mm-hmm.
+
+[02:11:28] Art Bell:  
+You know, we've not got good high-altitude samples, but by everything we seem to be able to know so far, it's corrosive material. Corrosive material. Corrosive material. Now, let's all think together. What kind of problems have we had with corrosive material or corrosive effects in the air lately?
 
 [02:11:55] Caller 14 (Martin):  
 I'm. I'm actually. I'm sorry, but I'm just shocked. I'm just shocked to hear that. Let alone.
@@ -1650,7 +1674,13 @@ Well, yeah, it's a failure to follow what the book says. I mean, just the fact t
 Yeah, but why would the name matter?
 
 [02:16:44] Caller 15:  
-Why? Yep. Well, the book states oh, probably three or four hundred times that that he went through the effort to give us his name.
+Why?
+
+[02:16:45] Art Bell:  
+Yep.
+
+[02:16:46] Caller 15:  
+Well, the book states oh, probably three or four hundred times that that he went through the effort to give us his name.
 
 [02:16:57] Art Bell:  
 But you know that just doesn't. I'm sorry, that's not logical to me. Maybe you can make it logical to me. But if by whatever name you pray to him and you're sincere and you love him, not using the name, then, would he really reject your pleas or your prayers based on the fact that you weren't saying his name right?
