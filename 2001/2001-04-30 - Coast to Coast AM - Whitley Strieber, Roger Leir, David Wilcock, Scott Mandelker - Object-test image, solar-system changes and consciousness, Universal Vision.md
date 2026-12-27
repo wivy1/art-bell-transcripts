@@ -1382,7 +1382,19 @@ Yes, absolutely.
 And how this kid has a cheek cell removed from his cheek, and they catch him with a porno magazine, and in the other room, his cheek cell registers the same shock that his body did in the room where they caught him.
 
 [01:37:47] Art Bell:  
-Uh-huh. Or even as impressive, the scientists who chopped the lettuce- I'm sure you've seen that, right? Or heard about that experiment. Mm-hmm. And then after a while, the same scientists- other scientists in white coats go by. Plant doesn't react. The scientist who had chopped the lettuce comes by or gets near, and they go berserk.
+Uh-huh. Or even as impressive, the scientists who chopped the lettuce- I'm sure you've seen that, right?
+
+[01:37:56] David Wilcock:  
+Of course, yeah.
+
+[01:37:56] Art Bell:  
+Or heard about that experiment.
+
+[01:37:58] David Wilcock:  
+Mm-hmm.
+
+[01:37:58] Art Bell:  
+And then after a while, the same scientists- other scientists in white coats go by. Plant doesn't react. The scientist who had chopped the lettuce comes by or gets near, and they go berserk.
 
 [01:38:09] David Wilcock:  
 Exactly.

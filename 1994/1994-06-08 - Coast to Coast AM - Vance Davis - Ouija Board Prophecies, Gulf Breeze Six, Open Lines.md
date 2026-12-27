@@ -2844,7 +2844,10 @@ Well, yes, it is. What's the point?
 Well, well, the point is, I'm just really concerned about, you know, I don't think that, you know, I think he's going to get a lot of people killed like you do, and, you know, I just, you know, it worries me. I got to admit to tell you that right now.
 
 [01:54:27] Art Bell:  
-Well, you've got good reason to be worried. Thank you very much for the call, New Orleans. Yep. Good reason to get worried. It's my assessment the president will make a mistake either by under or overreacting with regard to Korea, or Haiti, or both. Wish I didn't feel that way. Be right back. On the toll-free line, you're on the air. Hello.
+Well, you've got good reason to be worried. Thank you very much for the call, New Orleans. Yep. Good reason to get worried. It's my assessment the president will make a mistake either by under or overreacting with regard to Korea, or Haiti, or both. Wish I didn't feel that way. Be right back.
+
+[01:54:57] Art Bell:  
+On the toll-free line, you're on the air. Hello.
 
 [01:55:00] Caller 20 (Chris):  
 Hi, my name is Chris. I'm calling from Tacoma.

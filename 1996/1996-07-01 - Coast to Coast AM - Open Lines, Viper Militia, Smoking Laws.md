@@ -863,9 +863,18 @@ Well, that happened. I mean, you know, there's a difference in time zones here, 
 Yeah, that's true. I even got to talk to your wife that night. She was on.
 
 [01:13:39] Art Bell:  
-Oh, that's right. It's been a while since she's been on. I should have her on again.
+Oh, that's right. It's been a while since she's been on.
 
-[01:13:43] Caller 15 (Lily):  
+[01:13:41] Caller 15 (Lily):  
+Uh huh.
+
+[01:13:42] Art Bell:  
+I should have her on again.
+
+[01:13:42] Caller 15 (Lily):  
+Got a beautiful voice.
+
+[01:13:43] Art Bell:  
 Oh, she does. Yeah.
 
 [01:13:44] Caller 15 (Lily):  

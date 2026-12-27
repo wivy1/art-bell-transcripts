@@ -1825,13 +1825,25 @@ Right.
 The point is that you don't wait until you get them into orbit and you spend $500 million with the shuttle getting them there, and then suddenly find out that whoops, we sewed it wrong. So I interpreted this as a code, and the reason it was a spacesuit as a code. I mean, they could have used anything, right? Code words. I'm sure they have code words for emergencies, like when you're walking through an airport and you hear someone say, "Well, Mr. Thompson, please come to the front desk. The security guys know that Mr. Thompson, of course, means terrorists all over the damn airport, right? The reason the spacesuit was a code is because spacesuit is synonymous with safety, and you need your spacesuit if somebody's going to start shooting. And why would they start shooting? Go back and look at the NASA video, STS-80 and STS-48. We've got guys doing stuff upstairs that, frankly, is not in anybody's space program that I ever read about. So look, the bottom line is we are being lied to up, down, left, right, and Mr. Clinton is up to his eyebrows in this, and the Monica Lewinsky thing is one hell of a diversion and something to threaten him with. And my bet is, my projection is now that he's been a good boy, now that we've simply had vanilla for our State of the Union, and everything is fine, and oh yeah, we threatened Saddam, that you're going to see Ken Starr go back into his kennel, and you're going to see the Paula Jones thing move forward, and the Lewinsky problem will simply melt away.
 
 [02:08:33] Art Bell:  
-It would appear that way at this point. I feel that they offered a proffer, as you know. Yep. A kind of a sketch of what she would say if she testifies, and my understanding is that does not include supporting perjury statements or anybody asking her to lie or anything of that sort. And so, of course, you don't really have a legal case for anything if that.
+It would appear that way at this point. I feel that they offered a proffer, as you know.
+
+[02:08:40] Richard C. Hoagland:  
+Yep.
+
+[02:08:40] Art Bell:  
+A kind of a sketch of what she would say if she testifies, and my understanding is that does not include supporting perjury statements or anybody asking her to lie or anything of that sort. And so, of course, you don't really have a legal case for anything if that.
 
 [02:08:58] Richard C. Hoagland:  
-Well, what you've got here is you've got these tapes between her and I love the way they keep calling Tripp her friend. Yeah, but friends like that, you know, he needs animation.
+Well, what you've got here is you've got these tapes between her and I love the way they keep calling Tripp her friend.
 
-[02:09:07] Art Bell:  
-Yep.
+[02:09:04] Art Bell:  
+Yeah.
+
+[02:09:04] Richard C. Hoagland:  
+God, with friends like that, you know-
+
+[02:09:06] Art Bell:  
+Who needs enemies? Yep.
 
 [02:09:09] Richard C. Hoagland:  
 I have a question. You've got an obvious Bush operative in Linda Tripp.

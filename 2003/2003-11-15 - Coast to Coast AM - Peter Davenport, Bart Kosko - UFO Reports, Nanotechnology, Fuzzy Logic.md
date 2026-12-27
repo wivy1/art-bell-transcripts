@@ -41,7 +41,19 @@ Oh yes,
 We have covered some of the most interesting cases that I think have come into the National UFO Reporting Center over the last nine years. I could name a number of them, but obviously the one at the top of the list was the Phoenix Lights case that we did back in March of 1997. Thanks to your program and you, we had that information before God only knows how many millions or tens of millions of Americans before an hour had passed after the end of that dramatic sighting.
 
 [00:08:04] Art Bell:  
-You are of course correct. Maybe in retrospect now, with historical perspective, Peter, you could tell me how it was that you and I had that. It was a major event. You and I knew it. Everyone knew we had a major event on our hands. Yep. But the press dropped the ball big time. And then I can't remember, Peter. Maybe you can. It seemed like it was about a month or two or three later. Yeah. I mean, several months late. It's like it broke in the press. Like, wow, this just happened in Phoenix. Well, it didn't just happen. It was months earlier. What happened to the American press?
+You are of course correct. Maybe in retrospect now, with historical perspective, Peter, you could tell me how it was that you and I had that. It was a major event. You and I knew it. Everyone knew we had a major event on our hands.
+
+[00:08:21] Peter Davenport:  
+Yep.
+
+[00:08:22] Art Bell:  
+But the press dropped the ball big time. And then I can't remember, Peter. Maybe you can. It seemed like it was about a month or two or three later.
+
+[00:08:30] Peter Davenport:  
+Yeah.
+
+[00:08:31] Art Bell:  
+I mean, several months late. It's like it broke in the press. Like, wow, this just happened in Phoenix. Well, it didn't just happen. It was months earlier. What happened to the American press?
 
 [00:08:40] Peter Davenport:  
 Yeah. You know, people are shocked by the UFO phenomenon. They find it hard to believe. I am no less shocked by the American press and how stupid those people act in some instances. It was June 18th. It was Wednesday when the big news finally hit in USA Today. And then, of course, everybody had to follow suit, and that's when it broke. About 9 or 10 weeks after the event had occurred.
