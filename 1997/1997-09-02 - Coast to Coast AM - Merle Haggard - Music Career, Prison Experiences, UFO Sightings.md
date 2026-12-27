@@ -410,22 +410,37 @@ There has to be some sort of there has to be some something that holds certain p
 You think the death penalty will would stop somebody in prison from knifing another prisoner or knifing a guard, trying to get away if they could. In other words, does it? The question is deterrence. You know whether.
 
 [00:36:08] Merle Haggard:  
-I believe it's more for the protection of the help guards than it is anything else. I mean, they used to. It used to be when I was there that if you had, say, if you had one year to life with your sentence, if you were to draw blood on another convict or a guard, anybody, that life tail would get you on death row, and they would sentence you to death, and you know there were very few fights.
+I believe it's more for the protection of the help guards than it is anything else. I mean, they used to. It used to be when I was there that if you had, say, if you had one year to life with your sentence, if you were to draw blood on another convict or a guard, anybody, that life tail would get you on death row, and they would sentence you to death. And so you couldn't walk around, you know, there were very few fights in prison-
 
 [00:36:48] Art Bell:  
-Really,
+Really?
+
+[00:36:49] Merle Haggard:  
+When I was there.
 
 [00:36:50] Art Bell:  
-Really, you always sort of hear the opposite. And it is
+Really? You always sort of hear the opposite. And every-
 
 [00:36:52] Merle Haggard:  
-Now. It's there's a lot of racial things I understand that are in high spirited fashion going on there, like you know between the blacks and the Mexicans and the whites, and it's really bad now. You can't even speak to someone outside of your own race. It wasn't that way when I was there.
+There is now. It's... there's a lot of racial things I understand that are in high spirited fashion going on there, like you know between the blacks and the Mexicans and the whites, and it's really bad now. You can't even speak to someone outside of your own race. It wasn't that way when I was there.
 
 [00:37:12] Art Bell:  
 I wonder. You know, prison is like just a microcosm of society, and we're a little bit more polite about our racism out here, but it's still everywhere, and it's probably worse, not better. People, what is it with people anyway?
 
 [00:37:25] Merle Haggard:  
-I don't know. I hate it. I'm not a racist. I believe everyone with the feathers flock together, but when they go to the waterhole, they all get along.
+I don't know. I hate it. I'm not a racist. I believe everyone is created, you know, with the same... Everybody got two legs and a brain, and, you know, and the color of their skin is immaterial. It's, uh, we're all individuals. You know, I raise fox terriers. I can't even get a dog that resembles the other dog. All dogs are different.
+
+[00:37:54] Art Bell:  
+Yeah.
+
+[00:37:54] Merle Haggard:  
+And people are all different.
+
+[00:37:56] Art Bell:  
+Yeah.
+
+[00:37:56] Merle Haggard:  
+But, uh, we could take a lesson from the animals, you know, like, uh, all birds of a feather flock together, but when they go to the waterhole, they all get along.
 
 [00:38:06] Art Bell:  
 It's true, but what I can't figure out is why it's getting worse. I mean, we've got laws. The laws are all there. They say everybody's equal. Hiring practices, all that kind of stuff, but I believe the heart-you know-the hearts are getting worse.
@@ -1061,10 +1076,16 @@ Well, that's very kind of you. Yeah, you're right. I love it, and I do. And mone
 Oh yeah, I did too. You know, it was I didn't come out of San Quentin with $15 shoes and you know and walk into the Hall of Fame. It wasn't you know wasn't anything like that.
 
 [01:44:13] Art Bell:  
-But you knew it was going to happen, your experience that you're having here with book.
+But you knew it was going to happen.
 
 [01:44:15] Merle Haggard:  
-I wasn't all that surprised, I'll put it to you like that. I felt like that when we recorded the hit record, I knew it was a hit record before the public did.
+You know, I wasn't all that surprised, I'll put it to you like that. I was... I felt like that, you know, when we recorded the hit record, I knew it was a hit record before the public did.
+
+[01:44:32] Art Bell:  
+You can feel it when you get one?
+
+[01:44:34] Merle Haggard:  
+Absolutely. You know, it's just like this book of yours. You may write another book, and you may feel differently about it. You may feel like it'll sell and you may feel like it won't. You'll probably be right from your experience that you're having here with this book.
 
 [01:44:55] Art Bell:  
 Well, it's a funny thing. I. It's like this is my second book. I wrote a book about myself, which was interesting, and about radio and all that sort of thing. But then the second book wrote itself, sort of. I didn't.
@@ -1484,7 +1505,7 @@ Well, then, here comes part two. Is it not possible then that the present genera
 Well, I think you've answered the reason to why is there's not as much success in my backyard right now is because a lot of these same people that you're talking about can't really sincerely identify with a guy like me. They've they say you know I you know it's been so good that I can't think about having to go to prison, you know, or in some way or another, it's. I don't think they identify with me right now.
 
 [02:18:39] Art Bell:  
-Well, country music was always, at least it was always my understanding that it was about the real basics of life, and uh that they're uh as a custom uh or you know like at a music store yeah and if you've never really experienced the real basics of life, if you're a pretty shallow person, how do you write about it?
+Well, country music was always, at least it was always my understanding that it was about the real basics of life, and, uh, if you've never really experienced the real basics of life, if you're a pretty shallow person, how do you write about it?
 
 [02:18:55] Merle Haggard:  
 Yeah, it's like a trip that you know the Mark Twain, legendary Mark Twain. He traveled everywhere, and the stories were about what he saw and what he lived. My father passed away, and it was devastating to me. That I think that's why the Princess Diana thing was personal to me, is because my father was the hero of my life, and he died when I was nine, and. Uh I thought about those boys and uh you know and take all the royalties strip them from everything and just make them human beings they lost their murders and I identified with that. And I cried a tear or two.
@@ -1721,7 +1742,13 @@ Oh. Okay. I'm on the air.
 Yes, you are.
 
 [02:28:27] Caller 6:  
-Yes. Well, it's a pleasure. Show art. Thank you. Show, I'm a musician also. I've been since I was 14. I'm 41 now, and if anyone doesn't realize what a would be to Merle Haggard is got the most pure and original voice I've ever heard. Incredible. And my question for you, Merle, is: Do you have a couple of Telecasters? Were they made special for you before there was a Fender Custom Shop? They're pearl or they have an inlay on the headstock.
+Yes. Well, it's a pleasure. Enjoy... show, Art.
+
+[02:28:30] Art Bell:  
+Thank you.
+
+[02:28:30] Caller 6:  
+Great show. I'm a musician also. I've been since I was 14. I'm 41 now, and if anyone doesn't realize what a would be to Merle Haggard is got the most pure and original voice I've ever heard. Incredible. And my question for you, Merle, is: Do you have a couple of Telecasters? Were they made special for you before there was a Fender Custom Shop? They're pearl or they have an inlay on the headstock.
 
 [02:29:02] Merle Haggard:  
 You're talking about. They're doing a new kind of guitars with Fender. Fender out of my special guitar, and that's called a Dog Tele.
@@ -1729,20 +1756,29 @@ You're talking about. They're doing a new kind of guitars with Fender. Fender ou
 [02:29:13] Caller 6:  
 Oh, okay.
 
+[02:29:15] Merle Haggard:  
+And, uh, that they're, uh, as a custom, uh, where you can order it, you know, like at a music store.
+
 [02:29:23] Caller 6:  
-And you've had probably maybe 10 or 15 years, or maybe 10 years.
+Yeah, and you've had probably maybe 10 or 15 years, or maybe 10 years.
 
 [02:29:27] Merle Haggard:  
 It's a design that I came about after, you know, all the tearing and they're just tested. You know, all the years of doing it, it's all in that one guitar.
 
 [02:29:40] Caller 6:  
-Yeah, well, I tell you, the music that you wrote and sang and this is just incredible. I tell you, and there's nobody now that has any amount of soul, or I mean, the stuffs writing and your singing altogether as a pack to me the be you know for rock and roll. Much, it's often been an inspiration.
+Yeah, well, I tell you, the music that you wrote and sang and this is just incredible. I tell you, and there's nobody now that has any amount of soul, or I mean, the stuffs writing and your singing altogether as a pack to me the be you know for rock and roll.
+
+[02:29:56] Merle Haggard:  
+Thank... very much. That's awful-
+
+[02:29:57] Caller 6:  
+Been an inspiration.
 
 [02:29:59] Art Bell:  
 All right, well, call. You know, I'm not about certain electrons. I'll take 'em. I won't let them go. I keep. I don't turn them away like or did something or another. Is there? It's you know, I'm a radio. I'm just so into radio. Merle's crazy that way. And is it that way with the guitar? I mean, do you get matched?
 
 [02:30:23] Merle Haggard:  
-Well, there's a lot of years of playing guitars that weren't quite right, and what wasn't right, I could fix it. And that's kind of what this new guitar this guy's talking about. It's a Connell Gibson. It's a
+Well, there's a lot of years of playing guitars that weren't quite right, and what wasn't right, I could fix it. And that's kind of what... did with this new guitar this guy's talking about. It's a Connell Gibson. It's a Fender, and, uh, to the point to where that there isn't... There's nothing... with you and playing the mus- There's not anyth- about the guitar that isn't perfect.
 
 [02:30:56] Art Bell:  
 Yeah, and no blame on the guitar.
