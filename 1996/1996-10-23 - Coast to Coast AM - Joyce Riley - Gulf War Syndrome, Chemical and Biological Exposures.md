@@ -818,7 +818,7 @@ Okay, I believe it's full right now. The voicemail is full right now, but it wil
 Eight seven.
 
 [01:16:35] Joyce Riley:  
-5437. That's 713-587-5437. I can give my address, and what I want Gulf War veterans to do is tell me what unit you are with, where you are stationed, your symptoms, and I will send you the hundred page document package and the video and the song by Dave Riddell that has been dedicated to Gulf War veterans called "Where Are the Voices That Care."
+5437. That's 713-587-5437. I can give my address, and what I want Gulf War veterans to do is tell me what unit you are with, where you are stationed, your symptoms, and I will send you the 100-page document package and the video and the song by Dave Riddell that has been dedicated to Gulf War veterans called "Where Are the Voices That Care."
 
 [01:16:57] Art Bell:  
 How much of a database have you built so far?
