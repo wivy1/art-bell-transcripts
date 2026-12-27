@@ -425,7 +425,7 @@ Sure.
 So we end up with a middle course of action, and that middle course of action is not recommended by military experts or anybody else. Says this is how the best way to fight these guys.
 
 [00:48:47] Art Bell:  
-Okay, well I understand your political decision, right? Yeah, I understand you're retired CIA, but if shouldn't there be some analyst from your old organization who would sit down with the president and say, "Mr. President, I understand your political difficulty. However, if we continue on the present course, we're going to end up with a nation-state dedicated to our destruction in the Middle East. Something like that?
+Okay, well I understand your political decision, right? Yeah, I understand you're retired CIA, but if shouldn't there be some analyst from your old organization who would sit down with the president and say, "Mr. President, I understand your political difficulty. However, if we continue on the present course, we're going to end up with a nation-state dedicated to our destruction in the Middle East." Something like that?
 
 [00:49:14] Charles Faddis:  
 Should be and are people who tell presidents all the time the reality of world situations, and then presidents make their own decisions as to whether they feel like listening or whether they don't. You know, we've been doing that in regard to Iraq for some time, long before this president was up there. People back home who decide what intel reports they will pay attention to and which ones they won't.

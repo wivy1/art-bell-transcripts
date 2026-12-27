@@ -281,7 +281,7 @@ I would have thought so, and she said to me, "I said you know I heard the announ
 Okay.
 
 [00:33:38] Frances Barwood:  
-And I said, "That's great. I you know I just I really want to tell him that I appreciate that he's kind of stuck his neck out, and you know he's going to go ahead with this. And I said, "How are things?" And she said, "This place down here is-it's like a zoo." She goes, "I don't know what the heck is going on, but it's-it's just real active." And I mean, she said it in total sincerity. I have no no doubt that's exactly what was happening.
+And I said, "That's great. I you know I just I really want to tell him that I appreciate that he's kind of stuck his neck out, and you know he's going to go ahead with this." And I said, "How are things?" And she said, "This place down here is-it's like a zoo." She goes, "I don't know what the heck is going on, but it's-it's just real active." And I mean, she said it in total sincerity. I have no no doubt that's exactly what was happening.
 
 [00:34:04] Art Bell:  
 So, in other words, she wasn't chuckling. There was no little lilt of humor in her voice indicating to you this whole thing might be a setup.

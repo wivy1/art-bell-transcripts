@@ -4562,7 +4562,7 @@ And
 Rockets don't hover.
 
 [03:30:54] Caller 42:  
-Rockets don't hover, and I thought I was going to get sick and throw up all over the car. I didn't know what this thing was, and my mom's like, "Run inside, get your camera," and I was like, "No, go back to the truck stop. If this is what I think it is, if you know, let it take everybody else. If it's going to take us, and so we sat there in the parking lot and watched this thing, you know, basically just ascend into the sky till you couldn't see it anymore, which is about a 10-minute period. Then we went home. We, you know, we came home and then we saw this whole Heaven's Gate thing on the TV,
+Rockets don't hover, and I thought I was going to get sick and throw up all over the car. I didn't know what this thing was, and my mom's like, "Run inside, get your camera," and I was like, "No, go back to the truck stop. If this is what I think it is, if you know, let it take everybody else. If it's going to take us," and so we sat there in the parking lot and watched this thing, you know, basically just ascend into the sky till you couldn't see it anymore, which is about a 10-minute period. Then we went home. We, you know, we came home and then we saw this whole Heaven's Gate thing on the TV,
 
 [03:31:31] Art Bell:  
 and I and you connected them.

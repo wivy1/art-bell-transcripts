@@ -1505,7 +1505,7 @@ And in this particular case, you haven't heard anything yet. In this particular 
 Oh my.
 
 [01:35:51] Gary E. Schwartz:  
-Then John says, he says, "The grandmother is showing me that she had two dogs, two large poodles, in fact, a black poodle and a white poodle, and the white poodle tore up the house. And now you ask, how many people had grandmothers that had two large dogs, two poodles, a black poodle and a white poodle, and the white poodle tore up the house?
+Then John says, he says, "The grandmother is showing me that she had two dogs, two large poodles, in fact, a black poodle and a white poodle, and the white poodle tore up the house." And now you ask, how many people had grandmothers that had two large dogs, two poodles, a black poodle and a white poodle, and the white poodle tore up the house?
 
 [01:36:11] Art Bell:  
 Yeah, right. Now, now the numbers are going off the chart.

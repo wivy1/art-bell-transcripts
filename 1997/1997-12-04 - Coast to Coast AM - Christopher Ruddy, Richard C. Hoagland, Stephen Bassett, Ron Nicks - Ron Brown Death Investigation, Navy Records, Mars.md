@@ -50,7 +50,7 @@ He says, "How did things go?" And Gormley said, "Everything except for the hole 
 Yeah.
 
 [00:11:11] Christopher Ruddy:  
-And according to Cogswell, Gormley says, "Yeah, can you find a piece of the aircraft that could explain it? A bolt, or a cylinder, or a nut, or something that pounded into the head. And Cogswell dutifully did that, but he said to Gormley, "You know, do an autopsy. The man needs an autopsy."
+And according to Cogswell, Gormley says, "Yeah, can you find a piece of the aircraft that could explain it? A bolt, or a cylinder, or a nut, or something that pounded into the head." And Cogswell dutifully did that, but he said to Gormley, "You know, do an autopsy. The man needs an autopsy."
 
 [00:11:30] Art Bell:  
 Obviously.

@@ -158,7 +158,7 @@ I wonder if they're reacting to your lawsuit.
 Well, it seems unfortunately that there's a news blackout. Now I would be the last person to believe that.
 
 [00:21:02] Art Bell:  
-Why don't I do this? Why don't I, right now on the air, since we're in all these top markets, until Phil gets here? Why don't we? Why don't we say, "Hey, R.J. Reynolds, if you would like to come on and tell us the reasoning behind your ad, we'd be glad to give you airtime, and in fact, put you on the air with Peter Gersten, and we will not pummel you. We will simply gently inquire as to why you have done this. You are hereby officially invited. How about that, Peter?
+Why don't I do this? Why don't I, right now on the air, since we're in all these top markets, until Phil gets here? Why don't we? Why don't we say, "Hey, R.J. Reynolds, if you would like to come on and tell us the reasoning behind your ad, we'd be glad to give you airtime, and in fact, put you on the air with Peter Gersten, and we will not pummel you. We will simply gently inquire as to why you have done this. You are hereby officially invited." How about that, Peter?
 
 [00:21:32] Peter Gersten:  
 That's excellent. I love it. Definitely.

@@ -3833,7 +3833,7 @@ All right, well let's ask that. Is this whole Y2K thing? He says it's all BS, ju
 Well, I think it. While Y2K does exist, I personally do believe that it's being hyped, just like many summer movies, to be much bigger and better than they really are.
 
 [03:35:07] Art Bell:  
-That's an interesting comment. Here's somebody who says, "Look, could you ask your guest to comment on what could be accomplished if the hacker community united to accomplish a single goal, in other words, is the power of many greater than the power of one?
+That's an interesting comment. Here's somebody who says, "Look, could you ask your guest to comment on what could be accomplished if the hacker community united to accomplish a single goal, in other words, is the power of many greater than the power of one?"
 
 [03:35:22] Disorder:  
 Yeah, like we could all agree on a single thing to do. Hey, why don't we just do world peace while we're at it?

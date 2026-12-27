@@ -530,19 +530,67 @@ Oh yeah, I can certainly hear what he's hearing. Yeah. Well, let's look at anoth
 All right.
 
 [00:27:58] David John Oates:  
-Okay. This is the one right at the very end. All right.
+Okay.
+
+[00:27:58] Caller 1 (Ken):  
+All right. Excuse-
+
+[00:27:58] David John Oates:  
+This is the one right at the very end.
+
+[00:28:00] Caller 1 (Ken):  
+Excuse me, Art?
 
 [00:28:00] Art Bell:  
 Ken, hold on. You're not going anywhere. Relax.
 
-[00:28:02] David John Oates:  
-Sorry. No, you're right here. This is the one right at the very end, which I thought was fascinating because someone said he called back a while he was in a veterans hospital or something.
+[00:28:02] Caller 1 (Ken):  
+I'm sorry.
+
+[00:28:03] David John Oates:  
+No, you're all right here.
+
+[00:28:04] Art Bell:  
+Go ahead, David.
+
+[00:28:04] David John Oates:  
+This is the one right at the very end, which I thought was fascinating because someone said he called back a while he was in a veterans hospital or something?
+
+[00:28:11] Caller 1 (Ken):  
+Sure.
 
 [00:28:11] Art Bell:  
 Yeah, that's right.
 
 [00:28:15] David John Oates:  
-And this is where the satellite goes down, and he's got a little comment right at the end. I still don't get it. And backwards, it's going to get a shot or going to get a shot, which I didn't know when I presented. Was that a bullet shot or was that an All right. I mean, it's a touch of. It's a difficult one to present anyway. It's you know that's not one I would want to stake my reputation on that whole Area 51 call.
+And this is where the satellite goes down, and he's got a little comment right at the end.
+
+[00:28:19] Unknown Speaker 1 (recording):  
+I- I started getting-
+
+[00:28:22] David John Oates:  
+And backwards, it's "Going to get a shot" or "Gonna get a shot," which I didn't know when I presented. Was that a bullet shot or was that an inoculation?
+
+[00:28:31] Art Bell:  
+All right.
+
+[00:28:32] Unknown Speaker 1 (reversed recording):  
+Gonna get a shot.
+
+[00:28:34] Art Bell:  
+Mm.
+
+[00:28:34] Unknown Speaker 1 (reversed recording):  
+Gonna get a shot.
+
+[00:28:36] David John Oates:  
+I mean, it's a touch of-
+
+[00:28:37] Unknown Speaker 1 (reversed recording):  
+Gonna get a shot.
+
+[00:28:39] David John Oates:  
+It's a difficult one to present anyway. It's you know that's not one I would want to stake my reputation on that whole Area 51 call.
 
 [00:28:47] Art Bell:  
 All right, Ken.
@@ -554,9 +602,9 @@ Yeah.
 Did you hear that?
 
 [00:28:50] Caller 1 (Ken):  
-That's controversial. That's iffy. That's hard. That's not too easy. But the one that they've played earlier, heal the feet.
+That's controversial. That's iffy. That's hard. That's not too easy. But the one that Dave played earlier, "Heal the feet."
 
-[00:28:59] David John Oates:  
+[00:28:59] Art Bell:  
 Yeah.
 
 [00:29:00] Caller 1 (Ken):  
@@ -1537,19 +1585,46 @@ I am not. I do not know what satellite seven means completely. I do believe that
 Well, Art, it is interestingly coincidental that the seventh mission to Mars was Mars Observer, the one where I had four JPL engineers call me after our press conference and tell me it was not dead, it was alive and well, and NASA had taken it stealth. So now, in 1998, Malin says backwards, "Here's the lie with Satellite Seven," which segues into the next reversal, which is remarkable in what it tells us the real agenda is.
 
 [01:37:46] David John Oates:  
-Okay, let's move on.
+Okay.
+
+[01:37:46] Art Bell:  
+All right.
+
+[01:37:46] David John Oates:  
+Let's move on.
 
 [01:37:47] Michael Malin (recording):  
 For example, there are a lot of people are interested in whether or not you know there's life on planets around other solar systems, other stars, and so on.
 
-[01:37:57] David John Oates:  
-Well, okay, so you're saying you know people are wondering whether there's life on other stars and so forth. Yes, reversal through that night, the source of the Nile was sent out. This reversal rocked my socks off when I.
+[01:37:56] Linda (recording):  
+Mm-hmm.
+
+[01:37:57] Michael Malin (recording):  
+Well.
+
+[01:37:58] David John Oates:  
+Okay, so you're saying you know people are wondering whether there's life on other stars and so forth.
+
+[01:38:03] Art Bell:  
+Yes.
+
+[01:38:03] David John Oates:  
+Reversal: "Through that night, the source of the Nile was sent out." This reversal rocked my socks off when I-
 
 [01:38:11] Art Bell:  
 All right, let's hear it.
 
-[01:38:12] David John Oates:  
-Through the solar system now.
+[01:38:12] Michael Malin (reversed recording):  
+Through that night, the source of the Nile was sent out. Through that night, the source of the Nile was sent out.
+
+[01:38:19] David John Oates:  
+And again.
+
+[01:38:19] Michael Malin (reversed recording):  
+Through that night, the source of the Nile was sent out.
+
+[01:38:22] David John Oates:  
+You got that?
 
 [01:38:22] Art Bell:  
 Yes, clearly. I could hear it.
@@ -1557,11 +1632,38 @@ Yes, clearly. I could hear it.
 [01:38:24] David John Oates:  
 Exactly, clear reversal.
 
-[01:39:00] Richard C. Hoagland:  
-When the images came down in '93 from this spacecraft that we thought disappeared, through that night the source of the Nile was sent out. It was sent out from Mars as pictures received here. The source of the Nile. The Nile is a metaphor for the Egyptian civilization, Art. Not a big leap, just a little leap, okay? It's like when you say the White House, you don't mean the damn building, you mean the president, you mean the administration. That's right. All right. The source of the Nile, the source of that incredible thing they're worshiping, the basis of the Egyptian cosmology, the Egyptian civilization they revere, was sent out from Mars, from the lie of Satellite Seven, which was Mars Observer. Okay,
+[01:38:26] Richard C. Hoagland:  
+Now let me make a comment.
+
+[01:38:27] David John Oates:  
+So what do these things mean?
+
+[01:38:28] Art Bell:  
+Well, Richard?
+
+[01:38:28] Richard C. Hoagland:  
+Let me make a comment. Okay. In our work, 15 years of me and my colleagues attempting to get NASA to fess up and be honest and level with us as to what they found, we have developed an extraordinary model that links the monuments of Mars with the monuments of ancient Egypt, that there's some kind-
+
+[01:38:49] Art Bell:  
+Yes.
+
+[01:38:49] Richard C. Hoagland:  
+Of connection.
+
+[01:38:50] Art Bell:  
+Yes, I know.
+
+[01:38:50] Richard C. Hoagland:  
+Okay. Malin is saying, "Through that night, the source of the Nile was sent out." Meaning, remember, it follows on the "Hear the lie with Satellite Seven." When the images came down in '93 from this spacecraft that we thought disappeared, through that night the source of the Nile was sent out. It was sent out from Mars as pictures received here. The source of the Nile. The Nile is a metaphor for the Egyptian civilization, Art. Not a big leap, just a little leap, okay? It's like when you say the White House, you don't mean the damn building, you mean the president, you mean the administration.
+
+[01:39:27] Art Bell:  
+That's right.
+
+[01:39:28] Richard C. Hoagland:  
+All right. The source of the Nile, the source of that incredible thing they're worshiping, the basis of the Egyptian cosmology, the Egyptian civilization they revere, was sent out from Mars, from the lie of Satellite Seven, which was Mars Observer.
 
 [01:39:44] Art Bell:  
-Look, I look, I can't deny the possibility that it may be exactly as you suggest, Richard. But what I hear here is metaphoric statements that David has pulled in reverse, being fed to somebody who lives his life in metaphors.
+Okay, look, I look, I can't deny the possibility that it may be exactly as you suggest, Richard. But what I hear here is metaphoric statements that David has pulled in reverse, being fed to somebody who lives his life in metaphors.
 
 [01:40:02] Richard C. Hoagland:  
 I do not live my life in metaphors. I live my life in numbers.
