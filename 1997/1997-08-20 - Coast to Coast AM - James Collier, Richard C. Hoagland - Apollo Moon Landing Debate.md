@@ -64,13 +64,31 @@ Where does a person get Freedom Writer Magazine?
 Anyone who'd like a free sample copy could just write to us. It's Freedom Writer, W-R-I-T-E-R, and we're in Great Barrington, Massachusetts, and the zip is 01230. It's Freedom Writer, Great Barrington, Mass, 01230. And just mention the Art Bell show. We'll send a free copy out.
 
 [00:10:05] Art Bell:  
-All right, give the address one more time, people are slow. Freedom Writer Magazine, Great Barrington, yeah, Great
+All right, give the address one more time, people are slow. Freedom Writer Magazine, Great-
 
-[00:10:11] Skipp Porteous:  
-Barrington, Massachusetts. The zip is 01230.
+[00:10:07] Skipp Porteous:  
+Freedom Writer, yeah. Great Barrington, Massachusetts. The zip is 01230. As easy as one two three.
 
-[00:10:13] Art Bell:  
-As easy as one two three. Skipp, I really appreciate your coming on and rolling over this for us. I'm still absolutely astounded by it. Astounded. Thank you. Thank you very much. All right, Skipp. Take care. So that that is that, and there is Skipp Porteous. Now comes a young lady named Danuta. Now, who is Danuta? Danuta is somebody who sat across from as co-host Pat Robertson for five years. Five years-that's a long time. I think that's about right, isn't it, Danuta?
+[00:10:18] Art Bell:  
+Skipp, I really appreciate your coming on and rolling over this for us. I'm still absolutely astounded by it. Astounded. Thank you.
+
+[00:10:28] Skipp Porteous:  
+Well, I am too.
+
+[00:10:29] Art Bell:  
+Thank you very much.
+
+[00:10:30] Skipp Porteous:  
+Anytime, Art.
+
+[00:10:31] Art Bell:  
+All right, Skipp. Take care.
+
+[00:10:31] Skipp Porteous:  
+Take care.
+
+[00:10:32] Art Bell:  
+So that that is that, and there is Skipp Porteous. Now comes a young lady named Danuta. Now, who is Danuta? Danuta is somebody who sat across from as co-host Pat Robertson for five years. Five years-that's a long time. I think that's about right, isn't it, Danuta?
 
 [00:10:56] Danuta Soderman:  
 That's right. That's absolutely right, Art.
@@ -433,19 +451,19 @@ Well, let me finish my point.
 All right, but let's try and keep it brief if we can, and go back and forth here. 250 degrees.
 
 [00:50:06] Richard C. Hoagland:  
-The point is that photographing a nuclear weapon produces very high temperatures in the camera and on the film. Charlie was able to develop the film that could literally photograph a nuclear weapon. Part of the job description that NASA gave him was: "Look, give us a film that we can use on the moon, regardless of the time of day or night or whatever." And they were much more concerned with the light characteristics, the ability to record light, and the latitude, meaning the ability to record very bright objects and very dim objects on the same frame in the same exposure. They were not concerned with temperature because temperature was a non problem in terms of film technology even in 1965. All right, now
+The point is that photographing a nuclear weapon produces very high temperatures in the camera and on the film. Charlie was able to develop the film that could literally photograph a nuclear weapon. Part of the job description that NASA gave him was: "Look, give us a film that we can use on the moon, regardless of the time of day or night or whatever." And they were much more concerned with the light characteristics, the ability to record light, and the latitude, meaning the ability to record very bright objects and very dim objects on the same frame in the same exposure. They were not concerned with temperature because temperature was a non problem in terms of film technology even in 1965.
 
 [00:50:52] James Collier:  
-Did he have a how did he have a Kodak type arrangement where he could make the emulsion and
+All right, now did he have a- How did he have a Kodak type arrangement where he could make the emulsion and all that?
 
 [00:50:58] Richard C. Hoagland:  
-All that? What he did was he literally EG&G drew up the specs? He then would go to Rochester. They would literally hand produce in the lab emulsions to his specifications.
+What he did was he literally at EG&G drew up the specs. He then would go to Rochester. They would literally hand produce in the lab emulsions to his specifications.
 
 [00:51:08] James Collier:  
-All right, now stop right there. Do you have any proof of that? I used
+All right, now stop right there. Do you have any proof of that?
 
 [00:51:12] Richard C. Hoagland:  
-The film.
+I used the film.
 
 [00:51:13] James Collier:  
 Do you have any documented proof that your friend made specifications that Kodak built for him?
@@ -454,10 +472,16 @@ Do you have any documented proof that your friend made specifications that Kodak
 Yes, he has the spec. He has.
 
 [00:51:22] James Collier:  
-Can I get that documentation? Because you told me, and the laboratory was
+Can I get that documentation? Because you told me it and the laboratory was destroyed.
 
 [00:51:26] Richard C. Hoagland:  
-All. James, don't twist my words. All right, getting ahead of the story. All right,
+No, no, no. James, don't twist my words. All right?
+
+[00:51:29] James Collier:  
+Tell me what you said.
+
+[00:51:29] Richard C. Hoagland:  
+You're getting ahead of the story. All right?
 
 [00:51:31] James Collier:  
 Okay.
@@ -1684,15 +1708,27 @@ NASA video. The question, James, please let me.
 The question is whether or not we were on the moon, and toward that end, please, both of you, listen to this from Brett, Austin, Texas. As much as I distrust and generally dislike NASA or whatever it's become, there can be no doubt we went to the moon. There is actual physical proof that men were there because we left something there. Well, several somethings, but one thing in particular that can be verified easily and has been verified-that something was a hexagonal-shaped mirror designed so it bounces light back exactly in the direction from which it came. The McDonald Observatory in Texas bounced a laser off the mirror on the moon, which we left there in order to measure extremely precisely the distance from here to there. I forget the details which Apollo mission left it, but it's there.
 
 [01:52:57] James Collier:  
-All right, now I've dealt with that. In guy who did the moon thing. Oh, why do I draw a blank? Anyway, they should have put a reflector on there. Yes. They should have put it where any astronomer could have seen it. Instead, what they're doing is saying that you need a laser beam to do it, and you've got to be in the government to prove it. They could have put it there. The Hubble telescope has never photographed all of that garbage we supposedly left on the moon, and I don't know why that is. Why is that?
+All right, now I've dealt with that. In guy who did the moon thing. Oh, why do I draw a blank? Anyway, they should have put a reflector on there.
+
+[01:53:09] Richard C. Hoagland:  
+They did!
+
+[01:53:10] James Collier:  
+They should have put it where any astronomer could have seen it. Instead, what they're doing is saying that you need a laser beam to do it, and you've got to be in the government to prove it. They could have put it there. The Hubble telescope has never photographed all of that garbage we supposedly left on the moon, and I don't know why that is. Why is that?
 
 [01:53:29] Richard C. Hoagland:  
-James, the Hubble could not see it because it's very tiny. When I was with Cronkite doing the site surveys, we went out to the Lick Observatory, which at that point was the second largest telescope in the world. The largest was the 200-inch Palomar in Southern California. And I had the thrill of my young lifetime at that point because I was able to look through the 120-inch at the moon. Very few astronomers ever look through a huge telescope these days because all of the work is done electronically and by computer and CCD and chips and all that. But I actually got to look through the 120 inch, and the reason was that the 120 inch was being prepared that night in a supporting role to fire one of the laser beams at the retroreflectors that the Apollo 11 astronauts Armstrong and Aldrin were to set up during the Apollo 11 landing.
+James, James, the Hubble could not see it because it's very tiny. When I was with Cronkite doing the site surveys, we went out to the Lick Observatory, which at that point was the second largest telescope in the world. The largest was the 200-inch Palomar in Southern California. And I had the thrill of my young lifetime at that point because I was able to look through the 120-inch at the moon. Very few astronomers ever look through a huge telescope these days because all of the work is done electronically and by computer and CCD and chips and all that. But I actually got to look through the 120 inch, and the reason was that the 120 inch was being prepared that night in a supporting role to fire one of the laser beams at the retroreflectors that the Apollo 11 astronauts Armstrong and Aldrin were to set up during the Apollo 11 landing.
 
 Several of the missions carried these retroreflective packages, including the Russian Lunokhod missions with the reflectors built by the French, and many observatories all over the world, not just government, have bounced pulses, laser pulses, even amateurs have been able to time the distance between Earth and Moon, firing pulses off these little corner reflectors. So yes, the facts are correct. That is absolute proof that something is on the moon that was not there before 1969.
 
 [01:54:53] James Collier:  
-Well, it didn't mean man went there. But let me ask you this question: What was that? It doesn't mean man went there. The name I was looking for was Jules Verne in his movie going about going to the moon. In his book, said you could have put a giant reflector there where any telescope could have seen it. They could have done that, but they didn't do it. But that's very anecdotal. And whether an amateur can fire a laser beam, where's an amateur going to do that?
+Well, it didn't mean man went there. But let me ask you this question.
+
+[01:54:56] Richard C. Hoagland:  
+What was that?
+
+[01:54:57] James Collier:  
+It doesn't mean man went- The name I was looking for was Jules Verne in his movie going about going to the moon. In his book, said you could have put a giant reflector there where any telescope could have seen it. They could have done that, but they didn't do it. But that's very anecdotal. And whether an amateur can fire a laser beam, where's an amateur going to do that?
 
 [01:55:19] Richard C. Hoagland:  
 Where by having a large telescope and commercially available lasers, the technology has moved on in 30 years.
@@ -2673,10 +2709,16 @@ Believe me, the state of the art of motion pictures, Kubrick notwithstanding, in
 How do you get the LM and the rover into the side of the LM?
 
 [03:09:50] Richard C. Hoagland:  
-But you see, you keep focusing on you know almost inconsequential details. Why is that-
+But you see, you keep focusing on you know almost inconsequential details and forgetting the big picture.
 
-[03:09:57] James Collier:  
-Inconsequential? Well, if you couldn't get it to the moon, how did it get on the moon, and how did it get pictures?
+[03:09:56] James Collier:  
+Why is that inconsequential?
+
+[03:09:58] Richard C. Hoagland:  
+Why is-
+
+[03:09:58] James Collier:  
+Well, if you couldn't get it to the moon, how did it get on the moon, and how'd they get pictures of it?
 
 [03:10:02] Richard C. Hoagland:  
 But the fact is, you are claiming again that you have proof that one guy told you'd fold it one way. Produce for me a Boeing engineer. Produce for me a blueprint. Produce for me an actual template of how they claim they did it.
@@ -2685,7 +2727,13 @@ But the fact is, you are claiming again that you have proof that one guy told yo
 I got it. It's on the video.
 
 [03:10:18] Richard C. Hoagland:  
-It's on the video. It's on the video. And the source is from
+It's on the video.
+
+[03:10:19] James Collier:  
+It's on the video.
+
+[03:10:20] Richard C. Hoagland:  
+And the source is from?
 
 [03:10:22] James Collier:  
 NASA.
@@ -2697,10 +2745,16 @@ No, there is no NASA.
 It's from Boeing.
 
 [03:10:25] Richard C. Hoagland:  
-Did not build the lunar rover. Boeing did.
+NASA did not build the lunar rover. Boeing did.
 
-[03:10:29] James Collier:  
-Boeing. Yeah, it from Boeing. I got the pictures showing what folded in half, and it couldn't. It was a fraud picture. You can see it. There's no equipment on the thing that they got folded in half. None. There's no battery, no seats, no heat sinks, nothing. That's why I went.
+[03:10:28] James Collier:  
+It's from Boeing.
+
+[03:10:29] Richard C. Hoagland:  
+All right?
+
+[03:10:30] James Collier:  
+Yeah, I got it from Boeing. I got the pictures showing what folded in half, and it couldn't. It was a fraud picture. You can see it. There's no equipment on the thing that they got folded in half. None. There's no battery, no seats, no heat sinks, nothing. That's why I went.
 
 [03:10:44] Richard C. Hoagland:  
 When you say you have a picture, do you have a picture from the PR department or an actual engineering blueprint?

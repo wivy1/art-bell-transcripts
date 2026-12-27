@@ -731,7 +731,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 You know, like angels don't play this harp. Angels don't have red eyes. Anyway, we're going to talk more about the Mothman prophecies in a moment. That's a question in itself. Why? I wonder how why they derived the word prophecies. That implies that something was told about something that would happen, something prophetic. John A. Keel will be right back.
 
 [01:15:44] Art Bell:  
-Well, it certainly cannot be a coincidence because I don't believe in coincidences like this. That John Keel is on the program tonight, and the movie just happens to be being released today. This is not a coincidence. Yeah, astounding. Now they've probably been running you around doing interviews all over the place, haven't they?
+Well, it certainly cannot be a coincidence because I don't believe in coincidences like this. That John Keel is on the program tonight, and the movie just happens to be being released today. This is not a coincidence, right?
+
+[01:16:00] John A. Keel:  
+Isn't that astounding?
+
+[01:16:01] Art Bell:  
+Yeah, yeah, astounding. Now they've probably been running you around doing interviews all over the place, haven't they?
 
 [01:16:08] John A. Keel:  
 Yes, they have.
@@ -739,8 +745,8 @@ Yes, they have.
 [01:16:09] Art Bell:  
 Sucking your blood dry, right? Right up until the release date.
 
-[01:16:13] John A. Keel:  
-I've been interviewed by newspapers from all over the country and done a number of TV shows.
+[01:16:12] John A. Keel:  
+Yes, and I've been interviewed by newspapers from all over the country and done a number of TV shows.
 
 [01:16:22] Art Bell:  
 And newspapers are not as much fun. They somehow they always get stuff wrong.

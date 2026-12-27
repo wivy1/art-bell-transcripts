@@ -1493,7 +1493,13 @@ And also you need replicability, the ability to reproduce your results. And see,
 Boy, I agree with that one. First-time caller line, you're on the air with Dr. Barry Taff. Where are you, please?
 
 [02:30:47] Caller 11 (Greg):  
-Greg in St. Louis. Let me kill my radio.
+This is Greg in St. Louis.
+
+[02:30:50] Art Bell:  
+Hi.
+
+[02:30:50] Caller 11 (Greg):  
+Let me kill my radio.
 
 [02:30:50] Art Bell:  
 Okay, Greg, thank you.
@@ -1778,10 +1784,16 @@ What I wanted to know is, is it possible that our minds, being as little underst
 Okay, that's really a good question, Doctor. Here we are talking about all of this phenomena being connected in some other realm or dimension, and here's a lady saying, "Look, could it be that none of that is true, and all of this is generated in our own brains?" Something I guess you have to think about.
 
 [02:52:15] Barry Taff:  
-Well, I mean, from my own perspective, I'd say, for example, 98% of my caseload in terms of hauntings and whatever are psychokinetic, or poltergeist. That doesn't diminish their significance. It just tells us that the origin is suggestive of a living human agent. But we still have that other small percentage which strongly, strongly suggests we're dealing with discarnate intelligence of some sort. Whether it's recorded in space time that you know reconstruct itself, or it's some kind of consciousness that's trying to display itself. Who knows? The other phenomenon gets much more difficult to deal with. But the most common call we used to get at the lab was people who had precognitive dreams, and instead of thinking they perceive the future, they think they caused it. Their
+Well, I mean, from my own perspective, I'd say, for example, 98% of my caseload in terms of hauntings and whatever are psychokinetic, or poltergeist. That doesn't diminish their significance. It just tells us that the origin is suggestive of a living human agent. But we still have that other small percentage which strongly, strongly suggests we're dealing with discarnate intelligence of some sort. Whether it's recorded in space time that you know reconstruct itself, or it's some kind of consciousness that's trying to display itself. Who knows?
+
+[02:52:48] Art Bell:  
+Yeah.
+
+[02:52:48] Barry Taff:  
+The other phenomena gets much more difficult to deal with. But the most common call we used to get at the lab was people who had precognitive dreams, and instead of thinking they perceive the future, they think they caused it. They're deifying the situation.
 
 [02:53:01] Art Bell:  
-Well, that's a pretty good question.
+Well, there's a pretty good question.
 
 [02:53:03] Barry Taff:  
 That is one of the most common calls we used to get in the lab.
