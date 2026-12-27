@@ -770,7 +770,13 @@ Who knows it all.
 It is compartmentalized.
 
 [00:42:28] Vance Davis:  
-Correct. Obviously, so that the left hand doesn't know what the right hand is doing. If that makes any sense, it's a protection. Now, what I have done, I formed a company, a corporation that gathers information, books, documents, or storage. Certain things we do not talk about by contract. Other things we can, but it has to be done in the right way. Because if you're fed misinformation, then that messes up the kernels of truth. Because you have to dig through a lot of garbage to get to the key of what's really going on.
+Correct.
+
+[00:42:29] Art Bell:  
+Obviously, yes.
+
+[00:42:29] Vance Davis:  
+So that the left hand doesn't know what the right hand is doing. If that makes any sense, it's a protection. Now, what I have done, I formed a company, a corporation that gathers information, books, documents, or storage. Certain things we do not talk about by contract. Other things we can, but it has to be done in the right way. Because if you're fed misinformation, then that messes up the kernels of truth. Because you have to dig through a lot of garbage to get to the key of what's really going on.
 
 [00:43:06] Art Bell:  
 All right, so let's just cut through the garbage and say the information you're about to give us has come from sources inside NSA that you consider not to be disinformation sources you trust.
