@@ -191,16 +191,25 @@ All right, Linda, we'll get some information out in a minute. My God.
 Yep.
 
 [00:19:23] Art Bell:  
-Bigfoot, men in black, and helicopters.
+Bigfoot, men in black, and -
+
+[00:19:26] Linda Moulton Howe:  
+I know.
+
+[00:19:26] Art Bell:  
+Helicopters.
 
 [00:19:26] Linda Moulton Howe:  
 Ooh, I know.
 
 [00:19:28] Art Bell:  
-All right, hang tight. We'll be right back. From the high desert, an area near Dreamland.
+All right, hang tight. We'll be right back. From the high desert, an area near Dreamland. This is Dreamland.
 
-[00:19:37] Ross Mitchell:  
-This is Dreamland. The Talk Station, AM 1500 KSTP. From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here is Art Bell.
+[00:19:43] Unknown Speaker 1 (recording):  
+The Talk Station, AM 1500 KSTP.
+
+[00:20:12] Ross Mitchell (recording):  
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here is Art Bell.
 
 [00:20:45] Art Bell:  
 Once again, here I am. That's got to be a classic, absolute classic. A Bigfoot, a photograph, and by the way, Keith is looking now through the Naples News website, and we're going to see if we can get a link to it asap. Bigfoot, all kinds of witnesses, men in black, helicopters-a real classic, Linda.
@@ -331,8 +340,11 @@ You've got a good little break here.
 [00:41:53] Art Bell:  
 I want to take one second out and tell everybody that in a few moments there's a program on TBS called TOPX. You might want to go set your VCR right now. It begins in about two minutes or so. And I suspect pieces and parts or portions of my program are going to be on that. So set a VCR. Stay with Dreamland. TOPX on TBS beginning in about two minutes. That's a don't miss it kind of warning. I'm Art Bell from an area near Dreamland. This is Dreamland.
 
-[00:43:30] Ross Mitchell (recording):  
-AM fifteen hundred KSTP. From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+[00:43:30] Unknown Speaker 1 (recording):  
+AM 1500 KSTP.
+
+[00:43:54] Ross Mitchell (recording):  
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:44:18] Art Bell:  
 That's what it is. I'm Art Bell. My guest is Budd Hopkins, and he'll be back in a moment. Well, we've searched the Naples News website with no luck. If anybody out there has that particular photograph of Bigfoot, I would really appreciate it if you would send it to me at `ArtBell@aol.com` or my diligent webmaster Keith Rowland at Keith R. That's K E I T H R, all lowercase at `primenet.com`. We're trying to get hold of that photograph, Martin. Well, I guess you know when you're getting close because they begin coming after you, as they have come after me, as they have come after Budd Hopkins, and as I guess the whole thing is going to escalate. But Budd, let's turn away from this stupid war that's going on, and let's talk about what's really going on and what's really important. And you, last time you were on the program, I'm trying to remember when it was.
@@ -517,8 +529,11 @@ Yes, I have sketches from everybody, and I have reproduced those sketches in the
 [01:01:47] Art Bell:  
 I can understand that. All right, Budd, hold tight. We're at the bottom of the hour. My guest is Budd Hopkins. You're hearing the witnessed story. It is absolutely remarkable. Perhaps NOVA should have done a bit on that. What do you think? I'm Art Bell from the High Desert near Dreamland. This is Dreamland.
 
-[01:02:15] Ross Mitchell (recording):  
-The Talk Station, AM 1500 KSTP. From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. Now again, here's Art Bell.
+[01:02:16] Unknown Speaker 1 (recording):  
+The Talk Station, AM 1500 KSTP.
+
+[01:02:37] Ross Mitchell (recording):  
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:03:08] Art Bell:  
 Once again, here I am, pretty weird, competing with yourself. I just went in and watched myself on TOPX for a moment, running on TBS right now. If you have missed that, it's going to re air at 11:50 Pacific time, or 2:50 in the morning, I guess Eastern. It's a program called TOPX on WTBS or TBS, the Super Station. All right. Before we move on, and I've got a very interesting fact here. My guest is Budd Hopkins, and we want to finish up with Witnessed, which is a remarkable story. Why didn't NOVA do that one, Budd?
@@ -967,13 +982,13 @@ Well, I tell you, one of the interestingly, this having been written by Carl Sag
 [01:41:43] Art Bell:  
 Well, it was tender, actually, with respect to his real position. I think. All right, hold on, Budd. We're at the top of the hour once again, bottom of the hour actually, and boy, it's flown by. All right, I'm Art Bell. You're listening to Dreamland, and Budd Hopkins at that, on Dreamland, and we're discussing mainly abductions, and they too, but things are on the increase. Abductions, crop circles, animal mutilations, sightings. Think it might be leading to something. We'll be right back.
 
-[01:42:21] Ross Mitchell (recording):  
-AM 1500 KSTP
+[01:42:21] Unknown Speaker 1 (recording):  
+AM 1500 KSTP.
 
 [01:42:28] Art Bell:  
 Back now to Budd Hopkins. Budd, somebody asking you to comment on the Travis Walton abduction.  I interviewed Travis Walton and his boss, and it was one of the more interesting interviews that I've ever done. And for some odd reason, we appear to have lost Budd. So I can't ask him that until I get him back on the line. So let's see. We'll do something here and do exactly that and get him back on the line again. Such things occur, particularly and unusually occur, I might add, during programs like this because we have a special thing that locks callers in. It literally locks them in and will not allow the line to disengage. But something happened.
 
-[01:43:25] Unknown Speaker 1 (recording):  
+[01:43:25] Unknown Speaker 2 (recording):  
 What could be more cutting edge than Art's unique guests or his phenomenal website? The answer: you. Now you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artwork, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art's articles as well as stories and pictures you send in. You won't want to miss a single issue. To subscribe, call 1-800-917-4278 or send $39.95, four and a little more, to P.O. Box 3130, Central Point, Oregon 97502. Send your submissions to the same address. Articles must be typed. Do not send originals of photo or art as submissions become property of CBC. Subscribe now. Call 1-800-917-4278. 1-800-917-4278.
 
 [01:44:23] Art Bell:  
@@ -1225,5 +1240,8 @@ Okay.
 [02:01:15] Art Bell:  
 All right. There you go, Budd Hopkins, folks, and it has been a pleasure. I want to take a moment now to say, my book, The Quickening, is now generally available nationwide. Same deal. Go into any bookstore, the bookstore of your choice, and ask for it. If they don't have it, they can get it for you. It's called The Quickening, and I think it is increasingly important since what was written about we now appear to be right in the middle of the quickening by Art Bell. If you'd like a copy of this evening's show or any program we do, any Dreamland program or Coast with a guest, call 1-800-917-4278. Good night.
 
-[02:02:04] Art Bell:  
-AM fifteen hundred KSTP. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
+[02:02:04] Unknown Speaker 1 (recording):  
+AM 1500 KSTP.
+
+[02:02:06] Art Bell (recording):  
+This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
