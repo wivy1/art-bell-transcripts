@@ -1628,13 +1628,25 @@ Yeah, but my point is that you got to look before you find. You don't see the du
 Yes, oh yes.
 
 [02:33:55] Stanton Friedman:  
-So the point is that there are so many sightings going on all the time. What is really the difficulty? We're dealing with a PR problem, and I know the UPN show illustrated that. But most people don't report their sightings, and the more respectable the individual, the less likely to report their sightings. And all the good reporting detection systems-I better say their data is born classified. The good radar networks, the good spy satellites looking down-we tend to forget that they're looking down. If a saucer goes by, they'd see it. They won't tell you about it, though. So there's a lot more going on than we hear about. And until we unleash the powers of truth, and I don't know where to find them, we're going to be ignorant. And it bothers me, you know. Again, in the UPN angle, the New York Times three years, three and a half years back, turned an article about the Project Mogul stuff. You know. Oh yes. Left hand best position you can get in an American newspaper because when they stack up those Sunday papers, you know that's what you see.
+So the point is that there are so many sightings going on all the time. What is really the difficulty? We're dealing with a PR problem, and I know the UPN show illustrated that. But most people don't report their sightings, and the more respectable the individual, the less likely to report their sightings. And all the good reporting detection systems-I better say their data is born classified. The good radar networks, the good spy satellites looking down-we tend to forget that they're looking down. If a saucer goes by, they'd see it. They won't tell you about it, though. So there's a lot more going on than we hear about. And until we unleash the powers of truth, and I don't know where to find them, we're going to be ignorant. And it bothers me, you know. Again, in the UPN angle, the New York Times three years, three and a half years back, turned an article about the Project Mogul stuff, you know?
+
+[02:34:58] Art Bell:  
+Oh yes.
+
+[02:34:58] Stanton Friedman:  
+Left hand, best position you can get in an American newspaper because when they stack up those Sunday papers, you know that's what you see.
 
 [02:35:05] Art Bell:  
 Sure.
 
 [02:35:06] Stanton Friedman:  
-And they didn't do any research on Roswell. They just bought the Air Force explanation of Project Mogul, hook, line, and sinker. And not only was it on the front page of the New York Times, which is after all sold all around the country, but the Cleveland Plain Dealer and a whole bunch of other papers picked up on it from the New York Times service. Sure, I didn't hear any screams of protest about that. You know, that's a respectable publication. The writer has a Pulitzer Prize, and he did no research to check it.
+And they didn't do any research on Roswell. They just bought the Air Force explanation of Project Mogul, hook, line, and sinker. And not only was it on the front page of the New York Times, which is after all sold all around the country, but the Cleveland Plain Dealer and a whole bunch of other papers picked up on it from the New York Times News Service.
+
+[02:35:24] Art Bell:  
+Sure.
+
+[02:35:25] Stanton Friedman:  
+I didn't hear any screams of protest about that. You know, that's a respectable publication. The writer has a Pulitzer Prize, and he did no research to check it.
 
 [02:35:43] Art Bell:  
 They just write what they want to write, and if they've got a reputation to back it up, nobody does any digging. It just stands, yeah, unchallenged. All right, East of the Rockies, you're on the air with Stanton Friedman. Good morning. Hello. Hello. You're on the air.

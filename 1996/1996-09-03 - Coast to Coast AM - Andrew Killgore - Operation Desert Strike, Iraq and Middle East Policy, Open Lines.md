@@ -362,13 +362,25 @@ Well, they are. They have a big army and a pretty good army in Iraq. I don't kno
 Well,
 
 [00:44:42] Andrew Killgore:  
-But I I don't I don't well I put it this way, I would be very reluctant to see Iraq destroyed militarily. They they need there need needs to be some sort of a balance in the whole Arab-Iranian context, and without the Iraqi army there and the Iraqi military, then you'd have to get the Egyptians and everyone else. Someone would show up that line so that the Iranians would not be able to push into Iraq or into Kuwait. So there, there is a there is a balance along there that I would be afraid to see overthrown. Having
+But I I don't I don't well I put it this way, I would be very reluctant to see Iraq destroyed militarily. They they need there need needs to be some sort of a balance in the whole Arab-Iranian context, and without the Iraqi army there and the Iraqi military, then you'd have to get the Egyptians and everyone else. Someone would show up that line so that the Iranians would not be able to push into Iraq or into Kuwait. So there, there is a there is a balance along there that I would be afraid to see overthrown.
 
 [00:45:31] Art Bell:  
-Said having said that, hold on a second, caller. But Mr. Ambassador, if we think that we can maintain this strange little balance of keeping Saddam weak but not too weak, then we're as crazy as he is.
+Having said-
+
+[00:45:32] Caller 1 (Tim):  
+Hello?
+
+[00:45:32] Art Bell:  
+Having said that, hold on a second, caller. But Mr. Ambassador, if we think that we can maintain this strange little balance of keeping Saddam weak but not too weak, then we're as crazy as he is.
 
 [00:45:49] Andrew Killgore:  
-Well, it's odd. Is is our situation there is is is a little strange? It's a little strange,
+Well, it's odd. Is- our situation there is a little strange.
+
+[00:45:58] Caller 1 (Tim):  
+Yeah.
+
+[00:45:59] Andrew Killgore:  
+It's a little strange.
 
 [00:46:00] Caller 1 (Tim):  
 Mr. Ambassador. Is it worth it really, though, for us to fool with the situation just for President Clinton's presidential ambitions here?
@@ -389,19 +401,19 @@ But it seems only in pursuit of other objectives.
 I don't know. I think the caller raises an interesting question, Mama. I don't know. I was what we are doing now is very awkward.
 
 [00:47:03] Art Bell:  
-It's
+Yeah.
 
 [00:47:04] Andrew Killgore:  
-Very very awkward. Yes.
+It's very, very awkward, frankly.
 
 [00:47:05] Art Bell:  
-Oh
+Yes, oh yes.
 
 [00:47:05] Andrew Killgore:  
-Yes. And it's hard to see the end the end of it. Well,
+And it's hard to see the end the end of it.
 
 [00:47:09] Art Bell:  
-It's hard to see the reason for it. Then it's hard to see the end of it.
+Well, it's hard to see the reason for it. Then it's hard to see the end of it.
 
 [00:47:12] Andrew Killgore:  
 And I personally don't have a great deal of confidence in the president's ability and understanding of foreign affairs. I'm not sure he's keenly interested in him. And also, the Secretary of State, Warren Christopher, is not a strong man. He's he's a he he more or less does exactly what he's told. Obviously, a Secretary of State is going to do what the president wants.
@@ -1910,10 +1922,10 @@ Me too. All right. Thank you very much for the call. That's what has kept my min
 Hi, Art. How are you this morning?
 
 [02:24:39] Art Bell:  
-Well, I'm all right. I
+Well, I'm all right.
 
 [02:24:40] Caller 21:  
-Think this thing's all political. Let's kind of examine what Bill Clinton has to lose if he loses the election. We got the Paula Jones thing that won't go away. Three judges have decided not to throw this thing out, and just by the skin of his teeth was he allowed to, was he allowed not to be prosecuted while he was in office?
+I think this thing's all political. Let's kind of examine what Bill Clinton has to lose if he loses the election. We got the Paula Jones thing that won't go away. Three judges have decided not to throw this thing out, and just by the skin of his teeth was he allowed to, was he allowed not to be prosecuted while he was in office?
 
 [02:24:59] Art Bell:  
 That's true.
@@ -2330,22 +2342,28 @@ All right. Well, yeah. But thank you, Ed. Look, I'm sorry. I regard that as some
 My God! Don't tell me I finally made it. The great Art Bell.
 
 [02:41:38] Art Bell:  
-Well, this doesn't
+Well, there's-
 
 [02:41:39] Caller 26:  
-No great
+Wow.
 
 [02:41:39] Art Bell:  
-Art bells.
+No great Art Bells, just me.
 
-[02:41:40] Caller 26:  
-Just no. I just think any man who loves cats can't be all wrong, and I have two that I absolutely adore. And what turned me on to listening to you was Comet. And anyway, anybody, anybody who thinks that nowadays politics and showbiz are somewhat dissimilar. No, they're not. Are kidding themselves?
+[02:41:41] Caller 26:  
+No, I just think any man who loves cats can't be all wrong, and I have two that I absolutely adore. And what turned me on to listening to you was Comet. And anyway, anybody, anybody who thinks that nowadays politics and showbiz are somewhat dissimilar-
+
+[02:42:06] Art Bell:  
+No, they're not.
+
+[02:42:07] Caller 26:  
+Are kidding themselves.
 
 [02:42:08] Art Bell:  
 No, they're not.
 
 [02:42:09] Caller 26:  
-You know, they have to make the big splash because of one thing: art. You cannot get into people's minds and hearts and guts unless you excite them. However, if we had a system where, as in Australia, you had to vote or pay, people would pay attention because the people who wouldn't pay would have to support the elections of those who do. And then, of course, if the multimedia, you know, the ones that have licenses had to give free time to politicians. Guess what? That would take 90% of the money out of politics. Interesting.
+You know, they have to make the big splash because of one thing, Art. You cannot get into people's minds and hearts and guts unless you excite them. However, if we had a system where, as in Australia, you had to vote or pay, people would pay attention because the people who wouldn't pay would have to support the elections of those who do. And then, of course, if the multimedia, you know, the ones that have licenses had to give free time to politicians. Guess what? That would take 90% of the money out of politics. Interesting.
 
 [02:42:56] Art Bell:  
 Well, yeah, and also out of the pockets of broadcasters, ma'am. I that's not fair. There is this little thing called freedom that we're supposed to have in this country, and believe it or not, that means that you don't force private enterprise to do the state's bidding, and that includes broadcasters. Okay, that includes broadcasters. I would object violently if the FCC said broadcasters must give the following, must do this, must do that. Then you don't really have freedom of speech anymore? I know that may seem a hard sell to you, but it's not really. I mean, there's supposed to be freedom. And regarding paying, if you don't vote, I would now owe them money. Now, upset as I am about the fact that I missed it yesterday, I don't. You know, we shouldn't have to pay. I mean, that's not free. Look, freedom means freedom to be engaged or not be engaged. And I don't think that you can fine or should fine people for not being engaged. If they don't want to vote, and if they don't care about politics, and then so what? They should be free to do that. I do understand the spirit of what you're saying, but you need to think it through a little further. You don't charge people who don't vote. You don't punish people who don't vote. Voting is is is a right, not a rite of passage. I mean, you're allowed to pass whether or not you vote. It's just right, something you can do, something you don't have to do. East of the Rockies, you're on the air. Hi.

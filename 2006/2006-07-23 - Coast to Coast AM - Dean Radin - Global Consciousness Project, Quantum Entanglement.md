@@ -615,10 +615,22 @@ Yeah, I think we collectively we can tweak it. We can do we can push it in vario
 Well, I don't think we've given that one a try yet, and I hope we don't have to. But there may come a time, either with the global warming, which is beginning to get rather serious. I mean, look at what's going on in North America right now. West coast of the U.S. are having power brownouts, and everybody's worried about the power and the temperatures and all the rest of it. It's beginning to get rather serious, and if too many more years go by and it keeps increasing at the present rate. It's going to get very serious.
 
 [01:25:33] Dean Radin:  
-Yeah, yeah, and perhaps one of the biggest dangers is that things change slowly enough. I mean, even over the course of a couple of years, that's extremely fast in geological time. It sure is. But on the human day to day work, it's not that fast. But we could find ourselves in extremely serious trouble in a couple of years, and then we have to do something.
+Yeah, yeah, and perhaps one of the biggest dangers is that things change slowly enough. I mean, even over the course of a couple of years, that's extremely fast in geological time.
+
+[01:25:44] Art Bell:  
+It sure is.
+
+[01:25:45] Dean Radin:  
+But on the human day to day work, it's not that fast. But we could find ourselves in extremely serious trouble in a couple of years, and then we have to do something.
 
 [01:25:57] Art Bell:  
-Yeah, exactly, exactly. That's what I'm concerned about. So it may come to the point where either myself or whoever is sitting in this chair may decide that it needs to be used because otherwise there's going to be mass trouble. Anyway, anyway, getting back to something else I mentioned in that little piece of bumper music, all the world's asleep. Well, of course that doesn't occur, but indeed, about half the world at any given time probably is asleep. So I wonder if there's, have you looked at all at, you know, at that?
+Yeah, exactly, exactly. That's what I'm concerned about. So it may come to the point where either myself or whoever is sitting in this chair may decide that it needs to be used because otherwise there's going to be mass trouble. Anyway, anyway, getting back to something else I mentioned in that little piece of bumper music, all the world's asleep. Well, of course that doesn't occur, but indeed, about half the world at any given time probably is asleep.
+
+[01:26:26] Dean Radin:  
+Right.
+
+[01:26:26] Art Bell:  
+So I wonder if there's, have you looked at all at, you know, at that?
 
 [01:26:31] Dean Radin:  
 We have, yeah. And the easiest way to look at that in the Global Consciousness Project was by looking at New Year's, because New Year's occurs in each time zone, and there's I forget if there's either thirty-six or thirty-eight time zones because there are a number of them around the half hour, and anyway, you can separate the world into the waking half and the sleeping half. The sleeping half, in terms of time zones, actually occurs mostly over the Pacific Ocean, because in terms of population, there's very, very little population on the portion of the Earth that covers the Pacific Ocean. In fact, from space you can approach the planet and almost see only water if you come at it at the right angle.
