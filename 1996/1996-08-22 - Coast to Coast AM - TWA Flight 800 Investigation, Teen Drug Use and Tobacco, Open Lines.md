@@ -879,73 +879,97 @@ How do I fit in? Because they talk to me along other paths, like that. If they l
 [01:17:08] Art Bell:  
 Try to help them. That that's very interesting. I really appreciate your call, sir. But I I get maybe things have changed, maybe they've changed, but I remember when I was younger, and I think I, you know, I missed a lot of it because I went into the military service, boosh, into the military service. So I missed a lot of it. But what I do recall is that there were people who did drugs, and they ran with people who did drugs, and there were people who didn't do drugs, and they ran with people who didn't do drugs, and rarely, if ever, did the two mix. They just didn't mix. Now maybe that's different, and I can certainly allow for that. I would like to hear from others. But generally the two two groups did not enjoy each other's company, and there was a very sharp dividing line between those involved in the drug culture and those not. A very sharp dividing line. East of the Rockies, you're on the air. Hello.
 
-[01:18:19] Caller 14:  
+[01:18:19] Caller 14 (Scott):  
 Well, hello, Art.
 
 [01:18:21] Art Bell:  
-Got
+Good.
 
-[01:18:21] Caller 14:  
-Out here out Milwaukee area.
+[01:18:21] Caller 14 (Scott):  
+Scott out here, out Milwaukee area.
 
 [01:18:23] Art Bell:  
 Where?
 
-[01:18:24] Caller 14:  
+[01:18:24] Caller 14 (Scott):  
 Milwaukee, Wisconsin.
 
 [01:18:25] Art Bell:  
 Oh, okay, good.
 
-[01:18:26] Caller 14:  
+[01:18:26] Caller 14 (Scott):  
 I just have a comment about the cigarette thing.
 
 [01:18:29] Art Bell:  
 Yes, sir.
 
-[01:18:30] Caller 14:  
+[01:18:30] Caller 14 (Scott):  
 You know, if if they, you you think you know, I think it's just another way of organized crime trying to add another another little another little thing that they can control instead of government.
 
 [01:18:43] Art Bell:  
-Well, it is going to result in that, isn't it? If cigarettes are reduced eventually, as a controlled substance would be, to a prescription item, I mean that is where they're going to head. Yeah. Then of course it's going to create a black market, and it is going to then give give the criminals one more opportunity. No question
+Well, it is going to result in that, isn't it? If cigarettes are reduced eventually, as a controlled substance would be, to a prescription item, I mean that is where they're going to head.
 
-[01:19:03] Caller 14:  
-About it. That's just another little, another few bucks in their pockets, I guess. And
+[01:18:55] Caller 14 (Scott):  
+Yeah.
+
+[01:18:56] Art Bell:  
+Then of course it's going to create a black market, and it is going to then give give the criminals one more opportunity. No question about it.
+
+[01:19:03] Caller 14 (Scott):  
+Yeah. That's just another little, another few bucks in their pockets, I guess. And
 
 [01:19:08] Art Bell:  
 You'll be getting your cigarettes in a little baggie, you know.
 
-[01:19:11] Caller 14:  
+[01:19:11] Caller 14 (Scott):  
 Yeah. Roll your own. Roll your own. I think it's almost time to start doing that.
 
 [01:19:15] Art Bell:  
 Yeah.
 
-[01:19:16] Caller 14:  
+[01:19:16] Caller 14 (Scott):  
 But your other caller had hit it right on the head too with the idea about the high school. When I went to high school, it was easier to go out and buy a bag of marijuana than it was to buy a six pack of beer. you know, and it's. I think it's going to come down to that too. A lot more kids are going to start smoking if they if they go and if they go and make this a prescription only thing.
 
 [01:19:39] Art Bell:  
-Think of it. If they do that, even you know, rolling papers that were traditionally used generally for rolling joints, marijuana, they would be completely illegal because once tobacco is in essence illegal without prescription, then there is no reason at all. There's no reason at all then to have them.
+Think of it. If they do that, even you know, rolling papers that were traditionally used generally
 
-[01:20:00] Caller 14:  
+[01:19:45] Caller 14 (Scott):  
+Yeah.
+
+[01:19:45] Art Bell:  
+For rolling joints, marijuana,
+
+[01:19:47] Caller 14 (Scott):  
+Yeah.
+
+[01:19:48] Art Bell:  
+They would be completely illegal because once tobacco is in essence illegal without prescription, then there is no reason at all.
+
+[01:19:56] Caller 14 (Scott):  
+Yeah, there's only... Yeah.
+
+[01:19:58] Art Bell:  
+There's no reason at all then to have them.
+
+[01:20:00] Caller 14 (Scott):  
 Yeah, there's no reason even to have them.
 
 [01:20:01] Art Bell:  
 That's right.
 
-[01:20:02] Caller 14:  
-Hmm. Huh? Well, yeah, I can see where all this might be going.
+[01:20:02] Caller 14 (Scott):  
+All right. Hmm. Huh? Well, yeah, I can see where all this might be going.
 
 [01:20:07] Art Bell:  
 So can I.
 
-[01:20:08] Caller 14:  
+[01:20:08] Caller 14 (Scott):  
 Yeah.
 
 [01:20:09] Art Bell:  
 And I think this president, this administration, clearly is doing this to cover up the otherwise horrible stats regarding the really hard drugs.
 
-[01:20:19] Caller 14:  
+[01:20:19] Caller 14 (Scott):  
 Yeah.
 
 [01:20:20] Art Bell:  
@@ -1492,10 +1516,10 @@ Yes, uh-huh.
 You do teach now. As you look out over your class, what do you teach?
 
 [01:57:19] Caller 21 (Beth):  
-Language
+Language arts.
 
 [01:57:20] Art Bell:  
-Arts. Language arts. As you look out over your classroom during the day, what would your guess be with regard to how many of the people, percentage-wise, in the class are probably stoned?
+Language arts. As you look out over your classroom during the day, what would your guess be with regard to how many of the people, percentage-wise, in the class are probably stoned?
 
 [01:57:33] Caller 21 (Beth):  
 My guess would be 60%.

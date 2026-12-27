@@ -1028,19 +1028,19 @@ You've got no protection.
 Okay. All right. Let's go to who's next, and it looks like Denver. Hi.
 
 [01:49:43] Caller 10 (Mark the Amp-Shark):  
-Howdy, Art. It's Mark the Amp-Shark, out of Aurora, Colorado, KLZ 560, listening to. Oh, if I get this right, Kilowatt Yokohama. I'll help me with the rest, Nancy. Well, I screwed it all up.
+Howdy, Art. It's Mark the Amp-Shark, out of Aurora, Colorado, KLZ 560, listening to. Oh, if I get this right, Kilowatt Yokohama. Oh, help me with the rest. Nancy. Well, I screwed it all up, Art. I'm sorry.
 
 [01:49:57] Art Bell:  
-Yeah, you did. You got dyslexic. Exactly what I don't want people to do. It's Kilowatt
+Yeah, you did. You got dyslexic. Exactly what I don't want people to do. It's...
 
-[01:50:04] Caller 10 (Mark the Amp-Shark):  
-Nancy
+[01:50:03] Caller 10 (Mark the Amp-Shark):  
+Kilowatt, Nancy,
 
 [01:50:05] Art Bell:  
-Yokohama.
+Yokohama, Easy.
 
-[01:50:06] Caller 10 (Mark the Amp-Shark):  
-Easy. Easy.
+[01:50:05] Caller 10 (Mark the Amp-Shark):  
+Yokohama, Easy.
 
 [01:50:07] Art Bell:  
 There you go.
