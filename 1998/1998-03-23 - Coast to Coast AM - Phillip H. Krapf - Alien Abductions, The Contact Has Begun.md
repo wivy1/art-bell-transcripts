@@ -1265,22 +1265,40 @@ You can remain anonymous and still tell us what where.
 Okay, Salt Lake City. That'll identify me in some quarters. So all right. Okay, I have crucial additional information for Mr. Krapf, including the answer for you and Mr. Hoagland. Art to why Phoenix. I have a data bank that I've been collecting for a number of years and am operating. You've been told the truth, Mr. Krapf. This is very real. So I need to connect with you, or if we can, you know, protect my identity for the time being until I can tell you my story.
 
 [01:31:22] Phillip H. Krapf:  
-You can get hold of my publisher. You can contact me through my publisher on the internet. It's `www.hayhouse`, which is one word. Not that.
+You can get hold of my publisher. You can contact me through my publisher-
+
+[01:31:26] Caller 1:  
+Thank you, sir.
+
+[01:31:26] Phillip H. Krapf:  
+On the internet. It's `www.hayhouse`, which is one word.
 
 [01:31:30] Caller 1:  
-Slow down for me. Slow down for me. `www.hayhouse`. H-a-y-h o-u-s-e.
+Now, now, slow down for me. Slow down for me. W-W-W.
 
 [01:31:33] Art Bell:  
-Dot
+`www.hayhouse`.
 
-[01:31:37] Phillip H. Krapf:  
-Com. Hayhouse dot
+[01:31:35] Phillip H. Krapf:  
+H-A-Y-H-O-U-S-E dot com. Or they have a-
+
+[01:31:39] Caller 1:  
+Hay House dot-
 
 [01:31:40] Art Bell:  
-Com. Yes. Do you have
+Com.
+
+[01:31:40] Caller 1:  
+Com.
+
+[01:31:41] Art Bell:  
+Yes. Do you have-
 
 [01:31:42] Caller 1:  
-I'm not connected to the.
+I'm not connected to the-
+
+[01:31:43] Phillip H. Krapf:  
+Phone number.
 
 [01:31:43] Art Bell:  
 Ma'am, ma'am. Please hold on a second. Phillip, do you have a do you have a personal email address?

@@ -931,16 +931,22 @@ Not the way we're going at the moment. And by the way, while we're on the subjec
 Oh, it doesn't have to be. That fantasy doesn't have to be entertained. We're going to have the real thing here in the summer as it begins.
 
 [01:33:52] Art Bell:  
-All right. Yes. All right. Now let me make sure here that we're talking about something that you have remote viewed. Is this an event you have remote viewed?
+All right.
+
+[01:33:53] Edward A. Dames:  
+Microbes.
+
+[01:33:53] Art Bell:  
+Yes. All right. Now let me make sure here that we're talking about something that you have remote viewed. Is this an event you have remote viewed?
 
 [01:34:02] Edward A. Dames:  
 Yes.
 
 [01:34:02] Art Bell:  
-Avian
+It is.
 
 [01:34:02] Edward A. Dames:  
-Borne. Avian-borne diseases. Next up in terms of a catastrophe.
+Avian-borne, uh-huh. Avian-borne diseases. Next up in terms of a catastrophe.
 
 [01:34:07] Art Bell:  
 Okay. Well, I read a story recently that we are being bombarded. I mean, us as in Earth, with alien organisms all the time. They're crashing into Earth, you know, in the forms of meteors with some organic matter from some place or another with some little bug. Is that what you mean, or do you mean that we're going to be targeted by an alien intelligence?

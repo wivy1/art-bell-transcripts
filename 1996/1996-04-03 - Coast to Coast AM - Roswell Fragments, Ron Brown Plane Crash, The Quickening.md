@@ -92,13 +92,7 @@ There is no reason, as of yet, to use deadly force.
 Well, tear gas isn't deadly.
 
 [00:06:58] Art Bell:  
-No
-
-[00:06:58] Caller 2:  
-Tear
-
-[00:06:58] Art Bell:  
-Gas.
+No, tear gas.
 
 [00:06:59] Caller 2:  
 It'll draw them all out.

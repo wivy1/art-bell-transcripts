@@ -854,19 +854,31 @@ How you doing, Arthur?
 Okay, sir.
 
 [00:31:12] Caller 4:  
-All right, glad to hear you back. The caller about the, I guess the Bigfoot. Yes. I think might be a little bit better idea having him call his local zoo. They got a lot of veterinarians that work at zoos and stuff like that. I'm sure they'd be maybe.
+All right, glad to hear you back. The caller about the, I guess the Bigfoot.
+
+[00:31:17] Art Bell:  
+Yes.
+
+[00:31:17] Caller 4:  
+I think might be a little bit better idea having him call his local zoo. They got a lot of veterinarians that work at zoos and stuff like that. I'm sure they'd be maybe.
 
 [00:31:24] Art Bell:  
-Okay, well, I don't want to give away where he is because he didn't want to say that, but he's in a very, very small town.
+Okay, well, I don't want to give away where he is because he didn't want to say that, but he's in a-
+
+[00:31:28] Caller 4:  
+Yeah, no, no.
+
+[00:31:29] Art Bell:  
+He's in a very, very small town.
 
 [00:31:31] Caller 4:  
-Secluded
+Secluded area, yeah.
 
-[00:31:31] Art Bell:  
-Area, yeah.
+[00:31:32] Art Bell:  
+No, no.
 
 [00:31:32] Caller 4:  
-I understand that.
+Yeah, I understand that.
 
 [00:31:33] Art Bell:  
 No zoo. I suppose you know if you went to one of the major cities there, you'd find something. But offhand, no zoo near him.

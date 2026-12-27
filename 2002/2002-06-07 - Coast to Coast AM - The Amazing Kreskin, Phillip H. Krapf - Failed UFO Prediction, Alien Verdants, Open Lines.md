@@ -1030,22 +1030,34 @@ Good morning. How are you?
 I'm fine.
 
 [01:18:00] Caller 3:  
-Basically, the reason I called is to vent. You're good Said to do that on. It's a local teenager who needs a double lung and liver transplant.
+Basically, the reason I called is to vent. You're a good show to do that on. It's a local teenager who needs a double lung and liver transplant.
 
 [01:18:09] Art Bell:  
-Needs
+Needs a-
 
 [01:18:09] Caller 3:  
-That? No.
+But the-
 
 [01:18:10] Art Bell:  
-Wait a minute. Slow up. A local teenager who needs what kind of transplant?
+No, wait a minute. Slow up.
+
+[01:18:11] Caller 3:  
+Okay.
+
+[01:18:11] Art Bell:  
+A local teenager who needs what kind of transplant?
 
 [01:18:14] Caller 3:  
 A double lung and a liver transplant.
 
 [01:18:17] Art Bell:  
-A double a double lung and liver.
+A double-
+
+[01:18:18] Caller 3:  
+And-
+
+[01:18:18] Art Bell:  
+A double lung and liver?
 
 [01:18:20] Caller 3:  
 Yes.

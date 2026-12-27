@@ -652,22 +652,40 @@ Well, now you see, Pat Buchanan. I would imagine would be able to do a better jo
 Well, he spent most of his time defending Bob Dole. He didn't make any judgments as to whether Dole, you know, believes in his heart of hearts that what he said. He just marvelled at the depth and breadth of what he laid out, because this is kind of a watershed thing. Because no one's gotten really specific until Dole did what he did.
 
 [00:54:18] Art Bell:  
-Well, he did.
+Well, he did-
 
 [00:54:19] Caller 11 (Bill):  
-Time Warner, obviously, they're in fact they had the CEO or you know the head monkey about this.
+And Time Warner-
+
+[00:54:20] Art Bell:  
+Say-
+
+[00:54:20] Caller 11 (Bill):  
+Obviously, they're- In fact, they had the CEO or, you know, the head monkey-muck of-
 
 [00:54:27] Art Bell:  
-Time
+Time Warner.
 
 [00:54:27] Caller 11 (Bill):  
-Warner. And all he could do was label the thing some kind of ad hominem attack, which is not the case at all. It was a very detailed attack.
+Time Warner, and-
+
+[00:54:29] Art Bell:  
+Mm.
+
+[00:54:29] Caller 11 (Bill):  
+All he could do was label the thing some kind of ad hominem attack, which is not the case at all. It was a very detailed attack.
 
 [00:54:39] Art Bell:  
-No, it was. And
+No, it was.
 
 [00:54:40] Caller 11 (Bill):  
-I tend to agree with it, and I don't care whether Bob Dole means it or not. He's playing politics with this.
+And I tend to agree with it, and I don't care whether Bob Dole-
+
+[00:54:46] Art Bell:  
+Means it or not?
+
+[00:54:46] Caller 11 (Bill):  
+You know, is playing politics with this.
 
 [00:54:47] Art Bell:  
 Yeah.
@@ -2456,13 +2474,13 @@ Yeah. Good morning, Art.
 And to you.
 
 [02:42:34] Caller 42 (Richard):  
-Welcome back from your trip. This is Richard calling from PV,
+Welcome back from your trip. This is Richard calling from PV-
 
 [02:42:38] Art Bell:  
-KOGO
+Uh-
 
 [02:42:38] Caller 42 (Richard):  
-Country.
+KOGO country.
 
 [02:42:39] Art Bell:  
 Where?
@@ -2471,7 +2489,13 @@ Where?
 Palos Verdes.
 
 [02:42:41] Art Bell:  
-Palos Verdes. Okay. Well, see, that could mean Pahrump Valley.
+Palos Verdes. Okay.
+
+[02:42:43] Caller 42 (Richard):  
+Yeah.
+
+[02:42:43] Art Bell:  
+Well, see, that could mean Pahrump Valley.
 
 [02:42:46] Caller 42 (Richard):  
 Yeah. Say, I enjoyed your first broadcast on your return. Welcome back to the good old USA.
