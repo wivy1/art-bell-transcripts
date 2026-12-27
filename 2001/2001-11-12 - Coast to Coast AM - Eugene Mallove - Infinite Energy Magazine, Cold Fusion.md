@@ -1904,19 +1904,19 @@ I'm sure Harvey ran into those problems.
 Okay, let's go to west of the Rockies, Coos Bay, Oregon. Jack, you're on Coast to Coast. Good morning, Jack.
 
 [03:05:36] Caller 25 (Jack):  
-Hello, George. I have been on this on this airwaves for many years. First time I've talked to you. How are you doing?
+Hello, George. I have been on this airwaves for many years. First time I've talked to you. How are you doing?
 
 [03:05:42] George Noory:  
 I'm doing wonderful. Thank you.
 
 [03:05:43] Caller 25 (Jack):  
-Yeah, Mister Mallove. I know I'm a doctor, Mallove. I'm familiar with you. I've read some of your tomes.
+Yeah, Mister Mallove. I know I'm- or Doctor Mallove. I'm familiar with you. I've read some of your tomes.
 
 [03:05:51] Eugene Mallove:  
-Huh.
+Uh-huh.
 
 [03:05:52] Caller 25 (Jack):  
-But anyway, yeah, you're right. The thing is, you go up to Ketchikan, you're 18 foot tides. Anyway, familiar with a man named I think he's a doctor. I'm not sure, but anyway, Wayne Green.
+But anyway, yeah, you're right. The thing is, you go up to Ketchikan, you're 18 foot tides. Anyway, familiar with a man named- I don't know, I think he's a doctor. I'm not sure, but anyway, Wayne Green?
 
 [03:06:02] Eugene Mallove:  
 Oh yes,

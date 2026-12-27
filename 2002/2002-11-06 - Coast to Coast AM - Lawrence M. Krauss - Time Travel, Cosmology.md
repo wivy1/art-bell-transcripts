@@ -1727,7 +1727,13 @@ Right.
 Well, so the two observers are exactly identical as long as they're moving in uniform velocity, but the time when they become different is when the other observer slows down and turns around. Because when you slow down, you experience a force, g forces. You get pushed up against the steering wheel, or you get pushed back into your seat when you speed up, and that's when you are different than the person on the ground, and that's therefore the time when all of the action happens. So that's what separates the two observers. Is one had to slow down and speed back up again in order to make the round trip.
 
 [02:41:46] Art Bell:  
-That's incredible. All right, east of the Rockies, you're on the air with Professor. Hello. Yes.
+That's incredible. All right, east of the Rockies, you're on the air with Professor. Hello.
+
+[02:41:52] Caller 9 (Ryan):  
+Art?
+
+[02:41:53] Art Bell:  
+Yes.
 
 [02:41:53] Caller 9 (Ryan):  
 Big fan, Ryan here in Kansas City.
@@ -1736,7 +1742,7 @@ Big fan, Ryan here in Kansas City.
 Kansas City. Okay.
 
 [02:41:56] Caller 9 (Ryan):  
-I'm hoping to hear the doctor's thoughts on some really interesting issues. He's touched on one already. Maybe he can quickly go a little more in depth on the uncertainty principle and talk about the role that observation itself plays in affecting the motion of particles, but also ambient energy and how that might eliminate the need for taking fuel along on some trip that we take through space, but also here at home. You know, eliminate the need for fuel here as well.
+Called hoping to hear the doctor's thoughts on some really interesting issues. He's touched on one already. Maybe he can quickly go a little more in depth on the uncertainty principle and talk about the role that observation itself plays in affecting the motion of particles, but also ambient energy and how that might eliminate the need for taking fuel along on some trip that we take through space, but also here at home. You know, eliminate the need for fuel here as well.
 
 [02:42:23] Lawrence M. Krauss:  
 Well, those are all interesting questions. Let me see. Well, let me hit the Heisenberg one first. It is absolutely true that in quantum mechanics, when you observe a system, when you measure it, you change it. And we can. And again, it's absolutely crazy. Take that electron I was talking about earlier. Remember, I said if you just measured at the beginning and the end, it didn't take just one trajectory between them. It took many, but if you actually observe it all the way along, you'll observe it to take only one. So you're actually changing things by observing it. And we and again, this isn't science fiction. We can measure it with real elementary particles. They behave differently if you measure them when they're going from one place to another than if you don't measure them. And it is strange indeed. Now, as far as the ambient energy issue, you're in terms of interstellar travel or even travel within our solar system, you're absolutely right that not having the fuel on board a spacecraft saves you tremendously. Because if you carry the fuel on board, then you need yet more fuel because the fuel weighs stuff, you need more fuel to transport the fuel, right? And it's a vicious cycle. So if you could somehow, you know, beam energy or use energy from cosmic magnetic fields or something else to help power a spacecraft or solar sails, it is a much more efficient way of traveling throughout space. Now, as far as ambient energy on Earth, well, the best kind of ambient energy, of course, is the sun, and it's kind of sad and strange that we don't utilize that more. We do indirectly with our fossil fuels. It was solar energy that stored all those years in the fossil fuels. But one of the most sensible things to do would be, in fact, to recognize that the sun is a great source of energy and to try and utilize solar energy a lot more effectively than we are, and the amount of energy we would save by using solar energy is much would cost much less than the amount of energy it required to build new power plants.

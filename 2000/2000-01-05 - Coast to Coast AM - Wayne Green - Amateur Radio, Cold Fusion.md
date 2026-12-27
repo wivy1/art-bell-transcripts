@@ -1400,7 +1400,7 @@ It's the doggonest thing I ever heard, Wayne. I made my first six-meter contact 
 No, I used to have a lot of fun during the previous sunspot cycles, and sit there and talk to Cuba for an hour or so.
 
 [01:39:47] Art Bell:  
-Yeah, Cuba. Mr. only thing I get to talk to in Cuba now is Guantanamo Bay. Okay, Wayne. Now hold on. We'll be right back. We're at the bottom of the hour, and we're going to open lines. Any question you have for Wayne Green is absolutely fair game this night, whether it be ham radio or health-related. We've got some health-related news for you. Anything you want? He's here for you.
+Yeah, Cuba. The only thing I get to talk to in Cuba now is Guantanamo Bay. Okay, Wayne. Now hold on. We'll be right back. We're at the bottom of the hour, and we're going to open lines. Any question you have for Wayne Green is absolutely fair game this night, whether it be ham radio or health-related. We've got some health-related news for you. Anything you want? He's here for you.
 
 [01:41:17] Art Bell:  
 Oh, it takes all kinds. Wait till you hear the fax I've got from Greg in Redmond, Oregon. Correction: email just a few moments ago.

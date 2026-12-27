@@ -2169,19 +2169,37 @@ Yes, they're demonic deceptions. That's another position I've heard. So there's 
 Okay. First-time caller line. You're on the air with Professor Gonzalez. Hello.
 
 [02:46:15] Caller 11:  
-Hi. Hi. I have a couple of comments on probability and empirical evidence that you've been talking about.
+Hi.
+
+[02:46:15] Art Bell:  
+Hi.
+
+[02:46:16] Caller 11:  
+I have a couple of comments on probability and empirical evidence that you've been talking about.
 
 [02:46:21] Art Bell:  
 Yes.
 
 [02:46:21] Caller 11:  
-Hi, Art. Hi, Professor. Hi. First of all, I think the argument is turned a little analogous to the sun revolving around the Earth, and I'll expand on that. But I think you can talk all you want about the lack of empirical evidence for other civilizations or life at all out there. I don't know exactly to what end you define us being the only people. If you define us as being the only life or the only intelligent life,
+Hi, Art. Hi, Professor.
+
+[02:46:23] Guillermo Gonzalez:  
+Hi.
+
+[02:46:26] Caller 11:  
+First of all, I think the argument is turned a little analogous to the sun revolving around the Earth, and I'll expand on that. But I think you can talk all you want about the lack of empirical evidence for other civilizations or life at all out there. I don't know exactly to what end you define us being the only people. If you define us as being the only life or the only intelligent life,
 
 [02:46:53] Guillermo Gonzalez:  
 No, we in fact separate between three types of life in the book: simple life, complex life, which would be oxygen-breathing, largish metazoan creatures, and then technological life. So we argue that the probability, as we go up that scale of complexity, the probability gets lower and lower. So the probability for technological life would be the lowest.
 
 [02:47:16] Caller 11:  
-Rightly, but okay. Well, I'll just pause. Continue. I just think that the only I would offer that the only empirical and both of these are faith-based things. Whether you're atheist or whatever, your faith and your assumptions based on your whatever religion or science or whatever.
+Right.
+
+[02:47:16] Guillermo Gonzalez:  
+Probability.
+
+[02:47:18] Caller 11:  
+But okay. Well, I'll just continue. I just think that the only- I would offer that the only empirical- I mean, both of these are faith-based things. Whether you're atheist or whatever, your faith and your assumptions based on your whatever religion or science or whatever.
 
 [02:47:33] Art Bell:  
 Yes.

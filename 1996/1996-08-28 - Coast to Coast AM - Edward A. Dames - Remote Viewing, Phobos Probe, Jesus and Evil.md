@@ -218,10 +218,13 @@ All right, uh-
 We're- we're technological types of guys.
 
 [00:16:49] Art Bell:  
-Major, hold tight. We'll be right back. This is CBC. Back now to Major Ed Dames. A major. What do we know about this intelligence? I'm not going to say biological or machine. Do we know whether it is friendly or not so friendly?
+Major, hold tight. We'll be right back. This is CBC.
+
+[00:16:57] Art Bell:  
+Back now to Major Ed Dames. Major, what do we know about this intelligence? I'm not going to say biological or machine. Do we know whether it is friendly or not so friendly?
 
 [00:17:12] Edward A. Dames:  
-Well, I can only judge by the behavior and use our own analytical terms. It, I'm my company is not in the business about of making assessments and those in terms of in those terms.
+Well, I can only judge by the behavior and use our own analytical terms. My company is not in the business of making assessments in those terms.
 
 [00:17:31] Art Bell:  
 No, I understand. In other words, you do specific jobs, and you were commissioned by the Russians to find out what happened.
@@ -1832,16 +1835,19 @@ Thank you. I'm. This is this is really unusual. I had just gotten information la
 No, I'm going to just guess that the major will say that that mind course might be a good gateway to what he does. Major,
 
 [02:22:54] Edward A. Dames:  
-Actually, that's a good answer. Art is anything that allows one to recognize that there's another aspect of one's consciousness that does not come into play during normal waking hours is a good start for my course.
+Actually, that's a good answer, Art. Anything that allows one to recognize that there's another aspect of one's consciousness that does not come into play during normal waking hours is a good start for my course.
 
 [02:23:07] Art Bell:  
-All right. See, if I listen to you long enough, I can begin to get some of it. West of the Rockies, you're on the air with Major Ed Dames.
-
-[02:23:13] Caller 21:  
-Hi.
+All right. See, if I listen to you long enough, I can begin to get some of it. West of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:23:14] Caller 21:  
-Good morning, Art. Good morning, Major. Good morning. I was wondering if you had ever checked into biblical prophecies of the future, and also I'm not or HAARP either one of those, and one more, and I'll get off the line. Art does every around New Year's Eve predictions for the future year, and then he opens them up the next year.
+Good morning, Art. Good morning, Major.
+
+[02:23:16] Edward A. Dames:  
+Good morning.
+
+[02:23:16] Caller 21:  
+I was wondering if you had ever checked into biblical prophecies of the future, and also I'm not- or HAARP, either one of those, and one more, and I'll get off the line. Art does every around New Year's Eve predictions for the future year, and then he opens them up the next year.
 
 [02:23:38] Art Bell:  
 That's right.
