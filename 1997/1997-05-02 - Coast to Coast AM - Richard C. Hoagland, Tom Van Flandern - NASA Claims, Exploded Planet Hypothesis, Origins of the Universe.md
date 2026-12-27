@@ -1112,13 +1112,13 @@ No, I was thinking the orbit. But you go on to rotation. Well,
 Yeah, the period of rotation, the several different numbers arise from the analysis, and they're talking about all kinds of chaotic motion and precessions and so on. What they're actually seeing, of course, is is a mix of the actual spin of the nucleus and the orbiting of various objects around the nucleus.
 
 [01:39:26] Richard C. Hoagland:  
-The other problem is that with a short period comet, and people probably think the 75 years is a long time. Well, it is for a human lifetime, but for celestial events, it's just an eye blink. All right. That meant that comet Halley, and we know that it has been changed in terms of its orbit, had to have interacted at least once with one of the major planets of the solar system, right, Tom? If it did a Shoemaker-Levy nine, if it came close to Jupiter or Saturn on its way in the first time or the second time or the ten thousandth time, then that close approach could have stripped off most, if not all, of the satellites, leaving just one object. In other words, Halley is not a good example, and it's the only one we went to because of the historical politics of the missions, not the true science of the missions.
+The other problem is that with a short period comet, and people probably think the 75 years is a long time. Well, it is for a human lifetime, but for celestial events, it's just an eye blink. All right. That meant that comet Halley, and we know that it has been changed in terms of its orbit, had to have interacted at least once with one of the major planets of the solar system, right, Tom? If it did a Shoemaker-Levy 9, if it came close to Jupiter or Saturn on its way in the first time or the second time or the ten thousandth time, then that close approach could have stripped off most, if not all, of the satellites, leaving just one object. In other words, Halley is not a good example, and it's the only one we went to because of the historical politics of the missions, not the true science of the missions.
 
 [01:40:23] Art Bell:  
-All right. One of the questions that I asked the two NASA gentlemen last night was if the equivalent of Shoemaker-Levy nine were coming toward Earth. Could we have done anything about it? And they paused and they thought and they basically said, Nope. You know, we might have done something to a piece of it or pieces of it, but basically we would have been impacted. And if we'd been hit by pieces like that, it would have ended all life. You gentlemen agree?
+All right. One of the questions that I asked the two NASA gentlemen last night was if the equivalent of Shoemaker-Levy 9 were coming toward Earth. Could we have done anything about it? And they paused and they thought and they basically said, Nope. You know, we might have done something to a piece of it or pieces of it, but basically we would have been impacted. And if we'd been hit by pieces like that, it would have ended all life. You gentlemen agree?
 
 [01:40:52] Tom Van Flandern:  
-I would like to say first an answer to that that Jupiter makes its own problems in this regard. It's like a giant vacuum cleaner out there. Jupiter's gravity gravity is so intense that it grabs everything. If Shoemaker-Levy Nine had come by Earth at the same distance, that's approximately the same distance as Hale-Bopp. Now we'd hardly have
+I would like to say first an answer to that that Jupiter makes its own problems in this regard. It's like a giant vacuum cleaner out there. Jupiter's gravity gravity is so intense that it grabs everything. If Shoemaker-Levy 9 had come by Earth at the same distance, that's approximately the same distance as Hale-Bopp. Now we'd hardly have
 
 [01:41:20] Art Bell:  
 Noticed. However, it is possible that something could be on a trajectory that would hit Earth.
@@ -1136,7 +1136,7 @@ No.
 That was, that was in 1908, wasn't it?
 
 [01:41:36] Tom Van Flandern:  
-Yeah, I'm not speaking of Tunguska. I'm talking about our Shoemaker-Levy Nine here on Earth, which happened in 1913.
+Yeah, I'm not speaking of Tunguska. I'm talking about our Shoemaker-Levy 9 here on Earth, which happened in 1913.
 
 [01:41:43] Richard C. Hoagland:  
 Oh, the Cyrilids.
@@ -1314,7 +1314,7 @@ All right.
 In other words, every piece of data we've got is telling us that Tom could be right, and the tragedy is that the guys in charge of the big instrument that could have told us have decided it's not important.
 
 [01:47:54] Art Bell:  
-Well, they would say it wasn't worth the risk. They did say that. That's what they said. Again, I just before leaving Shoemaker-Levy Nine. If something the size of Shoemaker-Levy Nine plowed into Earth, or whatever pieces we couldn't blow out of their trajectory toward Earth, plowed into Earth, what would have happened, Tom?
+Well, they would say it wasn't worth the risk. They did say that. That's what they said. Again, I just before leaving Shoemaker-Levy 9. If something the size of Shoemaker-Levy 9 plowed into Earth, or whatever pieces we couldn't blow out of their trajectory toward Earth, plowed into Earth, what would have happened, Tom?
 
 [01:48:17] Tom Van Flandern:  
 Well, we would have had a scenario such as the happened supposedly to end the dinosaurs and 70% of the species on Earth at the KT boundary. I think that event was an earlier planetary explosion, the probably the parent planet of Mars. In fact, and we were we got hit here on Earth with quite a number of chunks of debris right around the same time, but whatever the cause, it was pretty catastrophic for the biology on the surface
