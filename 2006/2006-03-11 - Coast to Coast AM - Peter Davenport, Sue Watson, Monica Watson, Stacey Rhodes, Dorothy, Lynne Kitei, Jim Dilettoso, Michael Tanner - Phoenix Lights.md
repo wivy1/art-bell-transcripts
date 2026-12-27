@@ -374,7 +374,7 @@ InPhase Technologies holographic disc can store 40 times as much data as a DVD, 
 Well, that's awesome. Yeah. I mean, what's coming out shortly is Sony's Blu-ray, and then there's a competing technology called HD DVDs. I hadn't heard of what you're talking about, but yeah, we're at the precipice of a gigantic change in this country, a big one.
 
 [00:33:39] Caller 7 (Mark):  
-Well, it talks about it. A regular DVD does one bit when it's recording. This sucker does one point. Well, let's see. It flash stores one point two million bits of data. That is amazing. This was in the Atlanta Journal-Constitution on December 11th, 2005.
+Well, it talks about it. A regular DVD does 1 bit when it's recording. This sucker does one point. Well, let's see. It flash stores 1.2 million bits of data. That is amazing. This was in the Atlanta Journal-Constitution on December 11th, 2005.
 
 [00:34:00] Art Bell:  
 Yeah, all of these advances are astounding, and what it's going to mean, of course, is eventually holographs and all kinds of things that were, you know, Star Trek-ish, and it's going to be all. It's all going to be real. Perhaps not in our lifetimes, but we are laying the groundwork for it right now. There's simply no question about it. Someday the holodeck is going to be real. West of the Rockies, you're on the air. Hi.

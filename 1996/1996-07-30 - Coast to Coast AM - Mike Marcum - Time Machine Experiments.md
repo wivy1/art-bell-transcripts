@@ -1381,7 +1381,7 @@ Yeah. Well, it's like I was kind of like debating on how many. I knew it was goi
 Yeah.
 
 [00:49:35] Mike Marcum:  
-Then the ring would be- heck, at five thousand watts each, each thing then has to be pretty good size, and heck, the ring would be- geez, it'd be 150 feet wide, and that'd be too dang-
+Then the ring would be- heck, at 5,000 watts each, each thing then has to be pretty good size, and heck, the ring would be- geez, it'd be 150 feet wide, and that'd be too dang-
 
 [00:49:46] Art Bell:  
 Yeah, I can't believe the progress you've made. And then-

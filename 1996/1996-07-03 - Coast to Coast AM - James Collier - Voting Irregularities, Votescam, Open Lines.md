@@ -1957,7 +1957,7 @@ All right.
 How long is it going to take to correct this?
 
 [01:29:40] James Collier:  
-As fast as the American public wakes up. I mean, I just got on Art Bell's show. I've been doing lesser shows. I did a few fifty thousand watt, but it's just gotten to Art Bell, and if you understand what that means, it's the grassroots are growing, and when the American public, this next primaries around the country, I'd like to see a million people with video cameras out there, and you'll all see what I'm saying. Don't take my word for anything. Check out your own elections, and there's not one of you except paper ballot people who will come away with anything other than saying he was absolutely true. And then there's going to be a revolution.
+As fast as the American public wakes up. I mean, I just got on Art Bell's show. I've been doing lesser shows. I did a few 50,000 watt, but it's just gotten to Art Bell, and if you understand what that means, it's the grassroots are growing, and when the American public, this next primaries around the country, I'd like to see a million people with video cameras out there, and you'll all see what I'm saying. Don't take my word for anything. Check out your own elections, and there's not one of you except paper ballot people who will come away with anything other than saying he was absolutely true. And then there's going to be a revolution.
 
 [01:30:17] Caller 13 (Cliff):  
 That brings my next question: You wonder why the militias are all pissed off?
