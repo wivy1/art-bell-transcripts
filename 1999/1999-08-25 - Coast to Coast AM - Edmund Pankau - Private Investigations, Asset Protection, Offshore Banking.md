@@ -64,7 +64,7 @@ Well, I but not the wrapped in gold part.
 Well, I don't know because I thought it said that they had found dozens of apparently, you know, the upper hierarchy of.
 
 [00:21:45] Art Bell:  
-Yeah, but they're saying here now. Now wait a minute now. I don't know about that. They've got 110 mummies encased in gold, and they think there may be ten thousand more.
+Yeah, but they're saying here now. Now wait a minute now. I don't know about that. They've got 110 mummies encased in gold, and they think there may be 10,000 more.
 
 [00:21:54] Caller 1 (Chris):  
 Right, and then it had in there that also that they were just finding them, you know, this huge burial grounds, and they thought maybe they were the soldiers and the foot folk, you know, who you know constructed the pyramids and whatnot. But
@@ -76,13 +76,13 @@ Would you encase them in gold?
 No, I mean the. They weren't saying that about the other thousands, though, right?
 
 [00:22:16] Art Bell:  
-They were just saying that about the hundred. Well, you would presume yes, because they found 110 mummies. It says encased in gold, with possibly it says ten thousand more, yet buried at the same site.
+They were just saying that about the 100. Well, you would presume yes, because they found 110 mummies. It says encased in gold, with possibly it says ten thousand more, yet buried at the same site.
 
 [00:22:27] Caller 1 (Chris):  
 Right.
 
 [00:22:27] Art Bell:  
-So you would presume if the first hundred and ten are encased in gold.
+So you would presume if the first 110 are encased in gold.
 
 [00:22:31] Caller 1 (Chris):  
 Well, okay.

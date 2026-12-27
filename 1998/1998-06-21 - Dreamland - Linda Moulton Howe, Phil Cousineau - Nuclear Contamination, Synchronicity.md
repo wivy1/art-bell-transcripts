@@ -650,7 +650,7 @@ I spent some time in Southeast Asia years ago, and they have a wonderful phrase 
 That's right.
 
 [01:15:18] Phil Cousineau:  
-So time is relative. It's almost a cliche, but I found out recently that the Greeks, you know, the idea that the Eskimos have a hundred words for snow, and in Yiddish there are a hundred words for genius, and the Aztecs had four hundred words for potato and so on. The Greeks had nine gods or nine words for time.
+So time is relative. It's almost a cliche, but I found out recently that the Greeks, you know, the idea that the Eskimos have 100 words for snow, and in Yiddish there are 100 words for genius, and the Aztecs had 400 words for potato and so on. The Greeks had nine gods or nine words for time.
 
 [01:15:42] Art Bell:  
 Nine words.

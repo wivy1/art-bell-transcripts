@@ -1139,19 +1139,19 @@ And apparently, the first three and a half years will be a sort of a pseudo peac
 Well, I hate to sound like a cherry picker, but you know, the earlier part of the program and what we discussed, I had a kind of a big problem with a lot of it because I think it is mythology. However, however, when it gets to this part of the Bible, I have some very serious personal reservations that a lot of it's true. Now I don't know why. I mean, that makes me a cherry picker. I believe some of it. I don't believe some of it. But this part of the Bible, for some reason, something tells me that it's real.
 
 [01:56:55] Patrick Heron:  
-Well, let me just tell you about this guy who's called in the Book of Revelation, the beast. He goes on to become what was called the Antichrist. Was supposed to be a great political leader, and it says here in one part in Revelation 7, it says the beast which you saw once was now is not, and will come up out of the abyss and go to his destruction. And the inhabitants of the world whose names have not been written in the book of life from the creation of the world will be astonished when they see the beast because he once was now is not, yet will come again. This is the guy I was talking to you earlier about who it says in Revelation is the king of the spirits or the angels or the spirit men that now reside in this gloomy dungeon or prison called Tartarus, and we're told that in his name in Hebrew is Abaddon and Greek Apollyon, which means the destroyer. And it says he goes to his destruction. The reason it says he goes to destruction, most people thought, was because he's going to be destroyed. No, that's not it. He's going to destroy the world by the end of the seven years. Half the population of the world is going to be wiped out, which in today's terms is about three million. But it says -
+Well, let me just tell you about this guy who's called in the Book of Revelation, the beast. He goes on to become what was called the Antichrist. Was supposed to be a great political leader, and it says here in one part in Revelation 7, it says the beast which you saw once was now is not, and will come up out of the abyss and go to his destruction. And the inhabitants of the world whose names have not been written in the book of life from the creation of the world will be astonished when they see the beast because he once was now is not, yet will come again. This is the guy I was talking to you earlier about who it says in Revelation is the king of the spirits or the angels or the spirit men that now reside in this gloomy dungeon or prison called Tartarus, and we're told that in his name in Hebrew is Abaddon and Greek Apollyon, which means the destroyer. And it says he goes to his destruction. The reason it says he goes to destruction, most people thought, was because he's going to be destroyed. No, that's not it. He's going to destroy the world by the end of the seven years. Half the population of the world is going to be wiped out, which in today's terms is about 3 million. But it says -
 
 [01:58:06] Art Bell:  
-That would be three billion.
+That would be 3 billion.
 
 [01:58:07] Patrick Heron:  
-Three billion, excuse me.
+3 billion, excuse me.
 
 [01:58:08] Art Bell:  
 Yes.
 
 [01:58:09] Patrick Heron:  
-Three billion. Now it says here twice in this verse, the beast which you saw once was now is not, and will come up out of the abyss, because he once was, now is not. Yet will come again. What that is talking about, as I said to you earlier, Apollyon is the Greek spelling of who we would call Apollo, and Apollo was one of the main leaders of the pantheon of Greek gods way back in the time we spoke about. There's temples all over the place to this god Apollo, and Apollo in primeval times was the epitome of the beauty of man.
+3 billion. Now it says here twice in this verse, the beast which you saw once was now is not, and will come up out of the abyss, because he once was, now is not. Yet will come again. What that is talking about, as I said to you earlier, Apollyon is the Greek spelling of who we would call Apollo, and Apollo was one of the main leaders of the pantheon of Greek gods way back in the time we spoke about. There's temples all over the place to this god Apollo, and Apollo in primeval times was the epitome of the beauty of man.
 
 [01:58:44] Art Bell:  
 Okay, Patrick.

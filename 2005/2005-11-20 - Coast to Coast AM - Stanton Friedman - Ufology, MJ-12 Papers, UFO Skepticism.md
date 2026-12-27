@@ -992,22 +992,22 @@ And what I said, I gave him compliments for being probably the most effective pr
 And is there going to be another Phil Klass?
 
 [01:36:05] Stanton Friedman:  
-Well, there already are some contenders for the throne. Joe Nickell is one, of course, and you know he's the scientific investigator for CSICOP, and his three degrees are in English, which is a discontinuity there someplace. But anyway, Robert Sheaffer wrote an appreciation of Phil in the current issue of the Skeptical Inquirer, and to illustrate the problems I have with these people, these nasty, noisy, negativists, he says in there that Phil, nobody paid Phil. There was an agreement; he was offering $10,000, and you'd put up a certain amount of money a year for so many years. If the government announced that indeed there were flying saucers, or the National Academy of Sciences, something like that, and he said nobody kept to the terms of the agreement, and Friedman made a few payments, but it would have to be $250 a year for 20 years. Well, the fact of the matter is that I did publicly make my first payment, and then made nine more payments of $100 a year, not $250, and it was for 10 years. And I have a letter from Phil commenting about that. And you know what's the difference between $250 a year for 20 years versus $100 a year for 10? And I did make all ten payments.
+Well, there already are some contenders for the throne. Joe Nickell is one, of course, and you know he's the scientific investigator for CSICOP, and his three degrees are in English, which is a discontinuity there someplace. But anyway, Robert Sheaffer wrote an appreciation of Phil in the current issue of the Skeptical Inquirer, and to illustrate the problems I have with these people, these nasty, noisy, negativists, he says in there that Phil, nobody paid Phil. There was an agreement; he was offering $10,000, and you'd put up a certain amount of money a year for so many years. If the government announced that indeed there were flying saucers, or the National Academy of Sciences, something like that, and he said nobody kept to the terms of the agreement, and Friedman made a few payments, but it would have to be $250 a year for 20 years. Well, the fact of the matter is that I did publicly make my first payment, and then made nine more payments of $100 a year, not $250, and it was for 10 years. And I have a letter from Phil commenting about that. And you know what's the difference between $250 a year for 20 years versus $100 a year for 10? And I did make all 10 payments.
 
 [01:37:33] Art Bell:  
 Okay.
 
 [01:37:34] Stanton Friedman:  
-And then he neglected to mention another agreement we had, which is that he challenged me about one of the MJ-12 documents, the Cutler-Twining memo, a one pager that mentions NSC MJ-12, National Security Council MJ-12 Special Studies Project. And of course, he said it's obviously a phony, and he pointed out, as of course I had already noted, that it was done in the large pica type, but it should have been done in the small elite type, because the National Security Council and the White House used elite type. And he could prove it with these nine documents that he had obtained by mail. He of course never been to the Eisenhower Library, and this was 1954 while Eisenhower was president. And he challenged me. He offered me $100 each for every genuine letter, memo, et cetera, done in the same size and style type as the Cutler-Twining memo. Unfortunately, he set a limit of ten.
+And then he neglected to mention another agreement we had, which is that he challenged me about one of the MJ-12 documents, the Cutler-Twining memo, a one pager that mentions NSC MJ-12, National Security Council MJ-12 Special Studies Project. And of course, he said it's obviously a phony, and he pointed out, as of course I had already noted, that it was done in the large pica type, but it should have been done in the small elite type, because the National Security Council and the White House used elite type. And he could prove it with these nine documents that he had obtained by mail. He of course never been to the Eisenhower Library, and this was 1954 while Eisenhower was president. And he challenged me. He offered me $100 each for every genuine letter, memo, et cetera, done in the same size and style type as the Cutler-Twining memo. Unfortunately, he set a limit of 10.
 
 [01:38:32] Art Bell:  
-Oh, I see. And did you make all ten?
+Oh, I see. And did you make all 10?
 
 [01:38:35] Stanton Friedman:  
-Oh, I sent him fourteen.
+Oh, I sent him 14.
 
 [01:38:37] Art Bell:  
-Fourteen.
+14.
 
 [01:38:38] Stanton Friedman:  
 If there, if he hadn't set the limit, I'd have been a wealthy man. And he sent me a check for $1,000.

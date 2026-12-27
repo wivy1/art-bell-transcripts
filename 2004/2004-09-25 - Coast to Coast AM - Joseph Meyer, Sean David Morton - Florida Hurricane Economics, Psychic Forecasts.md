@@ -1775,7 +1775,7 @@ Do you think that 12 minds would have a power equal to twelve million minds?
 Depends on the- it depends on the focus, as I said. Not. It depends on the twelve minds focused directly. Depending on that focus, act like an acupuncture needle in the body, if you will. If you're at the center of a vortex, for example, where the ley lines all come together, where you're at the proper place on the planet, very much like a properly placed acupuncture needle, yes. Then, then yes, that it can equal that.
 
 [02:27:23] Art Bell:  
-But nevertheless, my question, the genesis of my question is about whether twelve million minds would have more power concentrated than twelve.
+But nevertheless, my question, the genesis of my question is about whether 12 million minds would have more power concentrated than 12.
 
 [02:27:33] Sean David Morton:  
 The best way to answer that is that if an event is coming towards you, it's like a wave in the ocean, and the only way to counter a wave in the ocean breaking on the shore, if you want to stop that wave from breaking on the shore,
@@ -1784,7 +1784,7 @@ The best way to answer that is that if an event is coming towards you, it's like
 Yes,
 
 [02:27:46] Sean David Morton:  
-You have to hit that wave with an equal and opposite wave. If one person jumps into the wave, the wave, the timeline, if you will, will just open up around that person and then close in, and the wave will hit. It's sort of like if you go back in time and you kill Hitler because you haven't changed the mass consciousness, that somebody else, you know, Heil Joe Schmo will spring up the next day to take his place. If you have 12 million people, if you go back in time and you convince a million people that Hitler is going to be bad, then and negative, then you can change the mindset of the consciousness specifically. Does that make sense?
+You have to hit that wave with an equal and opposite wave. If one person jumps into the wave, the wave, the timeline, if you will, will just open up around that person and then close in, and the wave will hit. It's sort of like if you go back in time and you kill Hitler because you haven't changed the mass consciousness, that somebody else, you know, Heil Joe Schmo will spring up the next day to take his place. If you have 12 million people, if you go back in time and you convince 1 million people that Hitler is going to be bad, then and negative, then you can change the mindset of the consciousness specifically. Does that make sense?
 
 [02:28:18] Art Bell:  
 Then you, I think it makes sense. So then, 12 million minds, then concentrated properly, would have more power.

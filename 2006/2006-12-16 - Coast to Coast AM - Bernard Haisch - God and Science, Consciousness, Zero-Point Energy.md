@@ -975,7 +975,7 @@ Oh, I'd like to ask the doctor if he's ever read Lobsang Rampa's books.
 Actually, I did about 10 years ago. There were a couple of them that I read.
 
 [02:36:46] Caller 16 (Margaret):  
-Well, I've read all twelve.
+Well, I've read all 12.
 
 [02:36:49] Bernard Haisch:  
 Mm-hmm.
