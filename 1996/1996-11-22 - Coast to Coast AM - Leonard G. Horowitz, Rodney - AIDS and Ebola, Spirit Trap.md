@@ -1277,7 +1277,7 @@ Yeah. Now here's I have to share this with you because it's a horrifying reality
 Okay, now that's not the worst. Here's the problem: you read the insert, package insert, and hepatitis B says that some 15% develop, 15% every time you take the vaccine, 15% develop a little redness and swelling in the injection site. No big, no big deal. About 12, 13, 14% develop cold flu symptoms, lymphadenopathy, swelling of lymph nodes. No big deal, I suppose we can live with that. 10, 12% develop worse symptoms. 8 to 10 more worse symptoms. 5, 6 more severe symptoms. 3, 4 very severe, potentially chronic illnesses, more symptoms. They say less than 1%. I'm telling you, I can't trust these people at all, knowing what they have done. I have to assume, as a healthcare professional and as a public health authority, that you have to assume when they say less than 1% suffer from drastic, life-threatening, chronic illnesses such as chronic rheumatoid arthritis, brain damage, mental retardation and perhaps even death. I have to assume 1%. Now, how many children do we have in the United States?
 
 [01:39:07] Art Bell:  
-Well, I don't know. We're about two hundred and sixty million total. Of that number, I don't know how many are children.
+Well, I don't know. We're about 260 million total. Of that number, I don't know how many are children.
 
 [01:39:11] Leonard G. Horowitz:  
 Well, let's figure conservatively twenty to thirty. I know there's about fifty, but let's give these people the benefit of the doubt. Let's say there's twenty to thirty million children,

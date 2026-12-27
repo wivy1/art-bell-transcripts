@@ -980,7 +980,7 @@ And it worked.
 It worked. It was they couldn't understand when it was going through court, and yet how come they gave a police officer? Of course, I was in plain clothes and that kind of stuff.
 
 [01:36:16] Art Bell:  
-You have you've had this ability all your life.
+You've had this ability all your life.
 
 [01:36:19] Caller 5 (Ron):  
 A good portion of it.

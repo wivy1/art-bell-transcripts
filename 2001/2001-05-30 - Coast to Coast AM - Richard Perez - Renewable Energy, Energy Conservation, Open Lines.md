@@ -239,7 +239,7 @@ Thank you. Specifically, the face on Mars and its orientation to what was probab
 Right.
 
 [00:25:02] Caller 3 (Greg):  
-And the face, the way it is designed, it is it's straight up into the air.
+And the face, the way it is designed, it's straight up into the air.
 
 [00:25:06] Art Bell:  
 Right.

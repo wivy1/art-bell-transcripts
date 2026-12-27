@@ -1718,7 +1718,7 @@ The initial explanation was they were flares,
 Which is patently absurd.
 
 [02:54:44] Art Bell:  
-Yes, this incident went on for a hundred and six minutes. Actually, it's documented very well on videotape. What do you make of this most recent incident? I know well that people who have asked questions about it, like Frances Barwood, Councilwoman, have had around the air, have been the are the victims now of a smear campaigns. Frankly,
+Yes, this incident went on for 106 minutes. Actually, it's documented very well on videotape. What do you make of this most recent incident? I know well that people who have asked questions about it, like Frances Barwood, Councilwoman, have had around the air, have been the are the victims now of a smear campaigns. Frankly,
 
 [02:55:13] Jaime Shandera:  
 Look what the governor did. I mean, it was the most bizarre activity I've ever seen.

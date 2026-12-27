@@ -476,7 +476,7 @@ It's a perfect possession. See, the classical form is the person who makes thems
 And how many people, Father, do you think are in that condition? Let's just talk about America right now. Forget the rest of the world on a percentile basis.
 
 [00:51:39] Malachi Martin:  
-Sure, a minimal crowd, a minimal set of people. By minimal, what do I mean? Well, we are two hundred and sixty million, isn't it, or something like that?
+Sure, a minimal crowd, a minimal set of people. By minimal, what do I mean? Well, we are 260 million, isn't it, or something like that?
 
 [00:51:50] Art Bell:  
 Yes.

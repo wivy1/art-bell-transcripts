@@ -2607,7 +2607,7 @@ Just two quick comments. One, whenever I heard Charlie Liberal last hour, I abou
 Okay.
 
 [03:15:36] Caller 43 (Chris):  
-And well, I have I've had no problems with the night shift. I worked for I worked it for about six months, I guess, and it's enjoyable. I don't want to work it forever, though.
+And well, I've had no problems with the night shift. I worked for I worked it for about six months, I guess, and it's enjoyable. I don't want to work it forever, though.
 
 [03:15:47] Art Bell:  
 Well, I guess I could say get a day job then.

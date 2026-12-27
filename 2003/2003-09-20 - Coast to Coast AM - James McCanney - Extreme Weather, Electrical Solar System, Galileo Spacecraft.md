@@ -840,7 +840,7 @@ Didn't know you had said all that. I mean, the audience, I'm sure, will hold you
 Right, and and you cannot say, well, there's going to be hurricane right here at latitude, longitude, such and such, but you can say on such and such a date there's a high probability of tremendous energy flux, and these are the conditions that are right for hurricanes and typhoons. And we have most of the people don't know about all the typhoons in the Pacific this year. We've had a tremendous number. In fact, there's one right now called Marty.
 
 [01:23:24] Art Bell:  
-Yeah, we mostly ignore them. I mean, there are people devastated over there. Ah, they're incredible. Of course, the traditional theory is the Pacific is a much longer route, so that they form, of course, off Baja or whatever, and then take off across Pacific. They've got a lot of very hot weather and very moist weather and very good conditions for building to gigantic size. And they do, in fact, get up to, you know, two hundred and twenty, two hundred and thirty miles an hour is not unusual. I've seen it.
+Yeah, we mostly ignore them. I mean, there are people devastated over there. Ah, they're incredible. Of course, the traditional theory is the Pacific is a much longer route, so that they form, of course, off Baja or whatever, and then take off across Pacific. They've got a lot of very hot weather and very moist weather and very good conditions for building to gigantic size. And they do, in fact, get up to, you know, 220, 230 miles an hour is not unusual. I've seen it.
 
 [01:23:51] James McCanney:  
 Right, right. So they do have the bigger storms over there, but the one in Korea called Mamea, something like that.

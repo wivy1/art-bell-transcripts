@@ -1465,16 +1465,46 @@ Oh, yeah, the old bromide. In answer to your first question, could they these hi
 Well, I'll tell you. My grandma and I both saw it, and she was she was she believed it may have been my grandfather who died before I was born. We both experienced something paranormal. I just experienced something very strange. It was a light, and it had form, and it was a real. It was a thing. She experienced a light, but it had a different appearance to her. So her impression. She's a very religious person, by the way. So I was surprised that she didn't come out of it with a as a religious experience, but she felt that it was her husband Bob, my grandfather. I got no impression from it other than that it was not of. I can't say it was not not of this world because obviously it was of this world, but it was not something that you know performed according to the nine year old physics that I knew at the time and never has. So there's something else out there. I know this. I don't know what it is.
 
 [03:20:00] Michael Heiser:  
-Even though you didn't get an impression, I hope you don't mind the conversation here. I'm just I'm curious. Even though you didn't get an impression, would you? Does that rule out a person, you know, in other words, personhood for this thing or whatever it was to you?
+Even though you didn't get an impression, I hope you don't mind the conversation here. I'm just I'm curious. Even though you didn't get an impression, would you? Does that rule out a person, you know, in other words, personhood for this thing or whatever it was to you? I'm wondering if you rule it out.
 
 [03:20:19] Caller 16:  
-No, not at all. In person, in what form? I got the impression that it was intelligent. Absolutely. Did I get the impression that it was human or that it spoke to me in any way? No.
+No, not at all.
+
+[03:20:22] Michael Heiser:  
+Okay.
+
+[03:20:22] Caller 16:  
+In person, in what form? I got the impression that it was intelligent. Absolutely. Did I get the impression
+
+[03:20:28] Michael Heiser:  
+Yeah.
+
+[03:20:28] Caller 16:  
+That it was human or that it spoke to me in any way? No.
 
 [03:20:32] Michael Heiser:  
 Right.
 
 [03:20:32] Caller 16:  
-I just got the. It would be like, maybe a lower form. If we're a lower form of life, it'd be like pulling a fish out of water and saying, "Hey, fish!" And that fish would be like, "What are you?" You know, it's another form of life. I would say that. And it was bright white. It was the whitest light I have ever seen. But it didn't. It was. It was pure white. So you would think it had all the hallmarks of a religious experience, but I did not get. If anything, it made me less religious and more open-minded to the fact that we are not the end-all be-all.
+I just got the. It would be like, maybe a lower form. If we're a lower form of life, it'd be like pulling a fish out of water and saying, "Hey, fish!"
+
+[03:20:41] Michael Heiser:  
+Mm-hmm.
+
+[03:20:41] Caller 16:  
+And that fish would be like, "What are you?"
+
+[03:20:45] Michael Heiser:  
+Mm-hmm.
+
+[03:20:45] Caller 16:  
+You know, it's another form of life. I would say that. And it was bright white. It was the whitest light I have ever seen. But it didn't. It was. It was pure white. So you would think it had all the hallmarks of a religious experience, but I did not get-
+
+[03:21:00] Michael Heiser:  
+Mm-hmm.
+
+[03:21:01] Caller 16:  
+If anything, it made me less religious and more open-minded to the fact that we are not the end-all be-all.
 
 [03:21:08] Michael Heiser:  
 Right. The reason I ask, and the way I'm thinking about personhood, I should have been clear. I'm talking about things like intelligence, which of course suggests decision-making ability. In other words, it made a decision to appear to you or something like that. And I would say, even though I can't process, you know, that experience because I didn't have it, right? My my own, you know, worldview here. You know, again, these are just thoughts that I'm thinking as I'm listening to you. The fact that this may, you know, have had, you know, these personal abilities. That's probably a better way to say it. Of course, doesn't rule out that there's a higher form that we would call God, and I would agree that this form, whatever it is, could appear God-like. In other words, all these thoughts that that could be extracted from this, I would find not threatening again to a theistic worldview. And since I accept a theistic worldview and I'm not a materialist, I could look at you and say, Hey, I really think you did have this experience. I don't think it was something you know flickering in your brain that wasn't working right or whatever that that you actually you know could indeed have this. But again, if you and I were you know we're friends having a friendly debate you know over at a over a cup of coffee or something, I would say, Hey, you know, you know, maybe you ought to fit this into a theistic worldview.

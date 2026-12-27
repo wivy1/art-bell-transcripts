@@ -37,7 +37,7 @@ Yeah, that was exciting. Just remember, though, about the vampires-don't go towa
 Yes.
 
 [00:29:49] Caller 1 (Dave):  
-In fact, in the 1930s, they had the same exact same thing occur on Black Thursday. Then the volume increased over the next couple days of that week, and it finally hit thirty-three million shares were traded, and guess what? We broke an all-time record just the other day. I think it was six hundred and eighty million shares traded hands.
+In fact, in the 1930s, they had the same exact same thing occur on Black Thursday. Then the volume increased over the next couple days of that week, and it finally hit 33 million shares were traded, and guess what? We broke an all-time record just the other day. I think it was 680 million shares traded hands.
 
 [00:30:10] Art Bell:  
 That was today. That's approaching what two-thirds of a trillion shares.

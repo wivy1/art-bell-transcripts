@@ -1661,7 +1661,7 @@ And they just freeze.
 And they freeze, and they're very hard to. It's very hard to judge distance and speed because it's such an odd phenomenon. It's just not something you see every day.
 
 [02:08:28] Art Bell:  
-They have they've had tornadoes do some pretty strange things, like for example, stay in one spot for 20 minutes and dig a hole in the ground.
+They've had tornadoes do some pretty strange things, like for example, stay in one spot for 20 minutes and dig a hole in the ground.
 
 [02:08:35] Warren Faidley:  
 Well, I don't know. I know that tornadoes can move in very odd directions, and the majority of tornadoes move, you know, towards the northeast. That's or towards the east.

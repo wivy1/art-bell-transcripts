@@ -2390,7 +2390,7 @@ Good morning. Professor Seth Shostak from SETI is here, and again I say, you kno
 That's an interesting question. As you know, the SETI@home receiver is maybe, you know, 30 feet away from where I'm sitting here in the next room, and collecting data that indeed some fraction of which is being distributed for that that SETI@home screensaver to be processed there. Now, there are something like what is it one over one and a half million people that have downloaded the screensaver and are crunching away on the data. So they've been sending a lot of this data back to Berkeley, and I think that the Art Bell team is in fact number one in terms of participants, isn't that right?
 
 [02:44:56] Art Bell:  
-Well, actually, I'm glad you asked. We started out, of course, after interviewing you and some others at the bottom of the pile, and we decided to start a team. Team Art Bell now has twelve thousand and sixty members, with two thousand two hundred and thirty-six point thirteen years of total CPU time, and the next closest would have about eighteen hundred and forty-five members. So, not only are we number one, but there's nothing even close.
+Well, actually, I'm glad you asked. We started out, of course, after interviewing you and some others at the bottom of the pile, and we decided to start a team. Team Art Bell now has 12,060 members, with 2,236.13 years of total CPU time, and the next closest would have about 1,845 members. So, not only are we number one, but there's nothing even close.
 
 [02:45:29] Seth Shostak:  
 That sounds like you're eight times beyond number two.

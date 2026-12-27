@@ -64,7 +64,7 @@ When somebody disappears in a national park, jurisdictionally, who does it belon
 So the National Park Service has a group of between 600 and 700 full-time sworn law enforcement officers that are trained by the Federal Law Enforcement Training Center. These people are very well trained, probably better than half the police officers in the United States. These people are full-time law enforcement rangers in the park, carrying guns with the responsibility of law enforcement. They have a hierarchy inside the Park Service of chiefs, directors, assistant directors, et cetera. They understand policing very well. They understand the sense of accountability. They're a large organization, and you see them at the park every once in a while, driving around. They write tickets, they make arrests, and they have a division inside of them called Special Agents. And the Special Agents are the detectives inside the Park Service that do the follow-up and the detective work.
 
 [00:09:11] Art Bell:  
-Okay, so they are they're federal, right?
+Okay, so they're federal, right?
 
 [00:09:14] David Paulides:  
 Oh yes.

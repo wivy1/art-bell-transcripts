@@ -2614,7 +2614,7 @@ Well, then it must be comforting for you to know you're not alone.
 It is kind of comforting. Actually, it's kind of alarming.
 
 [02:56:52] Art Bell:  
-Well, these things are real. People don't like to talk about them because they are they're criticized and ridiculed when they do. Look at poor Frances Barwood down in Phoenix. But the fact of the matter is these things are real. They really do happen. So I think that's why this is a home for that sort of thing. I mean, you're not laughed out here. I would laugh at you. You saw glowing orange light. Sure. Well, a lot of people.
+Well, these things are real. People don't like to talk about them because they're criticized and ridiculed when they do. Look at poor Frances Barwood down in Phoenix. But the fact of the matter is these things are real. They really do happen. So I think that's why this is a home for that sort of thing. I mean, you're not laughed out here. I would laugh at you. You saw glowing orange light. Sure. Well, a lot of people.
 
 [02:57:20] Caller 29 (Chris):  
 It was a strange situation because I don't normally stay up late in the evening when this happened.

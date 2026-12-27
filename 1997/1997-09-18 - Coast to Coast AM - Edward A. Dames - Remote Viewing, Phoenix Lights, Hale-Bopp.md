@@ -425,7 +425,7 @@ That's right.
 Okay.
 
 [00:50:35] Art Bell:  
-We know it was March 13th, and we know it was about a hundred and six minutes.
+We know it was March 13th, and we know it was about 106 minutes.
 
 [00:50:39] Edward A. Dames:  
 I think was the thirteenth through the eighteenth. There were spotty reports.

@@ -92,7 +92,7 @@ After the craft left, he obviously got back into the vehicle, and this is where 
 Oh.
 
 [00:08:27] Colm Kelleher:  
-And we have we've come across reports like this before, where two people go side by side into an incident, and one person sees something and reports vividly, the other person is either unable or unwilling to remember or to report anything, and that does have a parallel. But one of the cases that I wanted to talk about that had happened on the on this research property of ours, and this was during the late summer, when I was actually involved in this case personally.
+And we've come across reports like this before, where two people go side by side into an incident, and one person sees something and reports vividly, the other person is either unable or unwilling to remember or to report anything, and that does have a parallel. But one of the cases that I wanted to talk about that had happened on the on this research property of ours, and this was during the late summer, when I was actually involved in this case personally.
 
 [00:09:09] Art Bell:  
 So, some of the audience, I guess, should be grounded by knowing that Bob Bigelow has donated large sums of money to help research in the areas that we're talking about right now and others. And there was this ranch at an undisclosed location where all of these paranormal occurrences were happening. And Bob Bigelow simply bought the ranch, and they have set up a great deal of scientific study on that ranch. So that's what you're hearing right now. Go ahead, Colm.

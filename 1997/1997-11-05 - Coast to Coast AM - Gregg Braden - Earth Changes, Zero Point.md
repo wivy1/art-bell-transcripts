@@ -316,7 +316,7 @@ The particles are frozen aligned with wherever north and south is at that time.
 Right.
 
 [00:22:54] Gregg Braden:  
-So what scientists do what oceanographers will do is go out to the spreading centers in the ocean floors and they'll take core samples beginning at the spreading center and they'll go to the left and to the right and by doing that they create beautiful maps of ancient magnetism of the Earth and then they will they'll map those over the present intensity, and that ratio, the past over the present intensity, tells us the strength of the fields, and then the direction of the magnetic particles tells us the direction of those fields. That's one.
+So what scientists do what oceanographers will do is go out to the spreading centers in the ocean floors and they'll take core samples beginning at the spreading center and they'll go to the left and to the right and by doing that they create beautiful maps of ancient magnetism of the Earth and then they'll map those over the present intensity, and that ratio, the past over the present intensity, tells us the strength of the fields, and then the direction of the magnetic particles tells us the direction of those fields. That's one.
 
 [00:23:33] Art Bell:  
 Wow! So we get a very good scientific look at what has happened geologically with our magnetic fields over the last four and a half million years.

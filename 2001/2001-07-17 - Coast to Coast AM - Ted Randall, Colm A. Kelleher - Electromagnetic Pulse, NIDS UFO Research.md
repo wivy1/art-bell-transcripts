@@ -778,7 +778,7 @@ It's area code 702-798-1700, and we also have a website, `www.nidsci.org`. And w
 1,000 cases?
 
 [00:56:09] Colm A. Kelleher:  
-Close to a thousand, and we've got a lot more calls than that. But somewhere between seven hundred and fifty and a thousand cases, yeah, we've actually gone after, beat the bushes for eyewitnesses, and then we've cataloged the cases and we've put them onto a gigantic map of the United States to see if there's any patterns.
+Close to 1,000, and we've got a lot more calls than that. But somewhere between 750 and 1,000 cases, yeah, we've actually gone after, beat the bushes for eyewitnesses, and then we've cataloged the cases and we've put them onto a gigantic map of the United States to see if there's any patterns.
 
 [00:56:28] Art Bell:  
 Is there?

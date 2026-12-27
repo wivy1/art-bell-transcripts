@@ -730,16 +730,16 @@ Well, we get a five, about three fives of day, actually on average. For a quick 
 Okay.
 
 [00:44:18] Jim Berkland:  
-And for a five, you put down a thousand, so that's three a day. And for a four, about ten thousand. So see, these are really logarithmic. The energy involved of the earthquakes and the frequency, which is just the opposite. In fact, your single eight magnitude quake may have more energy in it than all of the other quakes that we've had experience.
+And for a five, you put down a thousand, so that's three a day. And for a four, about ten thousand. So see, these are really logarithmic. The energy involved of the earthquakes and the frequency, which is just the opposite. In fact, your single eight magnitude quake may have more energy in it than all of the other quakes that we've had experience-
 
 [00:44:40] Art Bell:  
-Boy, that's
+Boy, that's right.
 
 [00:44:40] Jim Berkland:  
-Right. All
+That year.
 
 [00:44:41] Art Bell:  
-Right. Well, the Bay Area is online now, so let's repeat the basic window information. What the special time is we're in right now, why we're in it, and what you predict to occur within it.
+All right. Well, the Bay Area is online now, so let's repeat the basic window information. What the special time is we're in right now, why we're in it, and what you predict to occur within it.
 
 [00:44:55] Jim Berkland:  
 Okay, this is what I call a seismic window, and it's the clearest one of the year, with the greatest probability of earthquakes in every seismic area. Well, most seismic areas in the world. There are a few exceptional areas that have their own time periods, but for most of the world, the window is wide open now, and will stay open through the 6th of July. And the reason it's open is that it's the day before the full moon, the second full moon in a single month, and so that will make it a blue moon. And the color doesn't really matter, but the fact that the moon is very close to us at this time makes that full moon when it rises on the thirtieth it'll look huge, and the tides.
@@ -1158,21 +1158,73 @@ Yes, Olga Kolbeck up here in Kalispelka. I know her very well.
 And another gentleman that was that had what sort of
 
 [01:15:30] Jim Berkland:  
-Radio sickness,
+Radio signals.
 
 [01:15:32] Caller 3:  
-A headache or something, and a few days before, yeah, or a week before, a quake would recur.
+A headache or something,
 
-Huh. Well, also I wanted to ask Art if he was that on Okinawa. Trying to remember, seventy five, seventy four.
+[01:15:33] Jim Berkland:  
+Uh-huh.
+
+[01:15:33] Caller 3:  
+And a few days before,
+
+[01:15:35] Jim Berkland:  
+Yes.
+
+[01:15:35] Caller 3:  
+Or a week before, a quake would recur.
+
+[01:15:38] Jim Berkland:  
+Uh-huh. Well, that's-
+
+[01:15:40] Caller 3:  
+Yeah. Also I wanted to ask Art if he was that on Okinawa. Trying to remember, seventy five, seventy four.
 
 [01:15:48] Art Bell:  
-Yeah, I went through some whiz bangers there, sir. Yeah, you bet. I was working, Jim, at a radio station KSBK in Naha, Okinawa. You know where Okinawa is. And we had a big, we had a microphone. You know, one of those old RCA ribbon microphones. It's a big mic, and it was hung from the ceiling by a tripod. In other words, three wires that came down from the ceiling. Yeah. And held held the mic right in front of us, and I'll tell you, you get some big earthquakes over there. Loose teeth. And I was oh, that's right I was on the air and I watched this microphone take off toward the wall which was about four or five feet away and head back toward me and I screamed and ducked and I would have knocked my teeth out yeah you know I just got down on the floor and rode that one out so I've been through some pretty big ones
+Yeah, I went through some whiz bangers there, sir. Yeah, you bet. I was working, Jim, at a radio station KSBK in Naha, Okinawa.
+
+[01:16:00] Jim Berkland:  
+Mm.
+
+[01:16:00] Art Bell:  
+And you know where Okinawa is.
+
+[01:16:01] Jim Berkland:  
+Mm-hmm.
+
+[01:16:02] Art Bell:  
+And we had a big, we had a microphone. You know, one of those old RCA ribbon microphones. It's a big mic.
+
+[01:16:08] Jim Berkland:  
+Mm.
+
+[01:16:09] Art Bell:  
+And it was hung from the ceiling by a tripod. In other words, three wires that came down from the ceiling.
+
+[01:16:14] Jim Berkland:  
+Yeah, yeah.
+
+[01:16:14] Art Bell:  
+And held the mic right in front of us, and I'll tell you, you get some big earthquakes over there.
+
+[01:16:20] Jim Berkland:  
+Lose some teeth.
+
+[01:16:21] Art Bell:  
+And I was oh, that's right I was on the air and I watched this microphone take off toward the wall which was about four or five feet away and head back toward me and I screamed and ducked and I would have knocked my teeth out. And-
+
+[01:16:34] Jim Berkland:  
+Yeah.
+
+[01:16:35] Art Bell:  
+You know, I just got down on the floor and rode that one out so I've been through some pretty big ones
 
 [01:16:40] Jim Berkland:  
-Well when a 6.2 Morgan Hill quake hit my plumb bob began to sort of box the compass it swung further and further towards the window and it actually began to touch the window and so I shouldn't have gotten next to the plate glass but I did and I cushioned it and brought it back to a resting point and it continued to then build up the swing again but never got as far as the window but Mike my colleague said well I'm sure glad you took it so easy because I'd have been scared if we hadn't been next to you. All
+Well when a 6.2 Morgan Hill quake hit my plumb bob began to sort of box the compass it swung further and further towards the window and it actually began to touch the window and so I shouldn't have gotten next to the plate glass but I did and I cushioned it and brought it back to a resting point and it continued to then build up the swing again but never got as far as the window but Mike my colleague said well I'm sure glad you took it so easy because I'd have been scared if we hadn't been next to you.
 
 [01:17:08] Art Bell:  
-Right, here we go again. West of the Rockies, you're on the air with Jim Berkland. Hi.
+All right, here we go again. West of the Rockies, you're on the air with Jim Berkland. Hi.
 
 [01:17:13] Caller 4:  
 Good morning, gentlemen.
@@ -2669,7 +2721,7 @@ Well, most likely, it's not going to be over a five.
 Okay.
 
 [02:41:36] Jim Berkland:  
-And see, we most Most people are going to survive anyway. You just don't want to take unusual chances. San Jose did quite well, really, in the Loma Prieta quake. We had no debt, and there were some locally poorly situated houses that had a lot of shaking. Our house here, we lost about 2 feet out of the swimming pool.
+And see, we most Most people are going to survive anyway. You just don't want to take unusual chances. San Jose did quite well, really, in the Loma Prieta quake. We had no deaths, and there were some locally poorly situated houses that had a lot of shaking. Our house here, we lost about 2 feet out of the swimming pool.
 
 We're not going to worry about that now because we filled it in after the kids grew up, and we have a lawn on top where the pool was, so we're not going to have any more water sloshing out. There was a water polo team at West Valley College that ball got swept up on the bank as the big seiche wave shook out about 10 feet of water. They were much closer to the fault. Half of them hung onto the hurricane fence there, and the other half said, "Surfs up and jump back in the pool to share in the sloshing."
 
@@ -2803,10 +2855,22 @@ A nose a mile long. So, not too far off from Earthling concept.
 There was a program called "The Mysterious Origins of Mankind." Did you see that?
 
 [02:45:52] Jim Berkland:  
-Ah, I think I may have seen one or two. All
+Ah, I think I may have seen one or two.
 
 [02:45:55] Art Bell:  
-Right. Well, it proposed a theory that suggests that there is, at various times, gigantic crustal movement that that everything shifts that you know, and that they have found a vegetation up at the North Pole and so forth and so on.
+All right. Well, it proposed a theory that suggests that there is, at various times, gigantic crustal movement that-
+
+[02:46:07] Jim Berkland:  
+Oh.
+
+[02:46:08] Art Bell:  
+That everything shifts, that-
+
+[02:46:09] Jim Berkland:  
+Yeah.
+
+[02:46:10] Art Bell:  
+You know, and that they have found a vegetation up at the North Pole and so forth and so on.
 
 [02:46:15] Jim Berkland:  
 No, yeah, well, I worked north of the Arctic Circle in the Brooks Range, and there were poppies and buttercups and everything growing in the hills, and right next to the glaciers and the frozen ground, permafrost is right there, about two feet down. So you can just picture an elephant wandering around and slipping into some sludge and getting frozen rather quickly, even with the buttercups in his stomach. It doesn't mean he lived in a temperate climate. And if he did, why did he need all the hair? And why did you have the woolly rhinoceroses and all this stuff? So, yeah, Sandberg or Ivan Sanderson, and I guess Casey and a few others talk about this massive displacement.

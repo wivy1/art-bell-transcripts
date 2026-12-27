@@ -480,10 +480,16 @@ Yes,
 And so you can go that way, or you can call a toll-free number, which is
 
 [00:53:36] William Thomas:  
-Eight eight eight six nine zero one two seven seven one two seven seven. It's twenty two ninety five post paid to your door. Very important information. All
+888-690-1277.
+
+[00:53:43] Art Bell:  
+1277.
+
+[00:53:45] William Thomas:  
+It's twenty two ninety five post paid to your door. Very important information.
 
 [00:53:50] Art Bell:  
-Right, we'll give that out again.
+All right, we'll give that out again.
 
 In the meantime, do you have an email address or a way people can contact you?
 
@@ -771,13 +777,19 @@ Shamrock.
 This shamrock apparently is from an air freight company's logo. These aircraft have also been seen, he says, further west. We are now trying to track that logo and identify the air freight company involved with these aircraft. Again, seeing spraying from lower altitudes than normal over Aspen today and in previous recent days.
 
 [01:20:51] Art Bell:  
-Somebody out there will know what that logo means and get it to us. Great, guarantee you. Okay, let us finish up with Patty. I know we're gonna have to get some phone calls in here. There is one other question, though, that I have. Just one more, William. It didn't get answered. It was asked earlier in a fax, and that is, if people out there encounter this goo or whatever in the hell it is, what do you say to them about, you know, attempting to collect it? Is that potentially dangerous?
+Somebody out there will know what that logo means and get it to us.
+
+[01:20:55] William Thomas:  
+Great.
+
+[01:20:56] Art Bell:  
+Guarantee you. Okay, let us finish up with Patty. I know we're gonna have to get some phone calls in here. There is one other question, though, that I have. Just one more, William. It didn't get answered. It was asked earlier in a fax, and that is, if people out there encounter this goo or whatever in the hell it is, what do you say to them about, you know, attempting to collect it? Is that potentially dangerous?
 
 [01:21:21] William Thomas:  
-It is. People ought to wear some kind of rudimentary mask and certainly plastic or latex gloves. Those precautions, however, ought to be adequate. Put it in a Ziploc bag if you don't have a petri dish, and email me, and we might be able to find a way to get it tested. The tests are expensive. I have a source now that may be able to do that for us. It is vital, though, that people videotape or take still pictures of the goo in the situation they find it. All
+It is. People ought to wear some kind of rudimentary mask and certainly plastic or latex gloves. Those precautions, however, ought to be adequate. Put it in a Ziploc bag if you don't have a petri dish, and email me, and we might be able to find a way to get it tested. The tests are expensive. I have a source now that may be able to do that for us. It is vital, though, that people videotape or take still pictures of the goo in the situation they find it.
 
 [01:21:56] Art Bell:  
-Right.
+All right.
 
 [01:21:56] William Thomas:  
 And they collect it very carefully to avoid contamination, and they collect it off glass, such as a windshield of a car, a metal roof, or aluminum siding, not from the ground or any surface that could be contaminated with dirt. That's messed up many of the samples so far.
@@ -1387,19 +1399,25 @@ And that's the way with all of us. When you go outside tonight, after you've com
 No, no, no. We'll settle for that one. Thank you very much. Yeah, I'm a big fan of music. It's a mood changer. It's a mood alterer. East of the Rockies, you're on air with William Thomas and Art Bell.
 
 [02:09:40] Caller 12 (Blair):  
-Hello, Art. Been a avid listener of yours for nine to nine years.
+Hello, Art.
+
+[02:09:41] Art Bell:  
+Hello.
+
+[02:09:41] Caller 12 (Blair):  
+I've been an avid listener of yours for nigh on to nine years.
 
 [02:09:44] Art Bell:  
-Nine on two. All
+Nigh on to. All right, sir.
 
-[02:09:45] Caller 12 (Blair):  
-Right, sir. My name is Blair. I'm in Little Rock, Arkansas.
+[02:09:46] Caller 12 (Blair):  
+Yeah. My name is Blair. I'm in Little Rock, Arkansas.
 
 [02:09:49] Art Bell:  
-Yes, sir. And
+Yes, sir.
 
-[02:09:52] Caller 12 (Blair):  
-State my made to earlier. The possible reasoning behind the contrails is that we haven't had a good war in a long time, and it could be the United States or the government, not the United States, but the government's way of controlling population.
+[02:09:50] Caller 12 (Blair):  
+And a statement I made to you earlier. The possible reasoning behind the contrails is that we haven't had a good war in a long time, and it could be the United States or the government, not the United States, but the government's way of controlling population.
 
 [02:10:09] Art Bell:  
 Well, I think that's what Williams been saying.

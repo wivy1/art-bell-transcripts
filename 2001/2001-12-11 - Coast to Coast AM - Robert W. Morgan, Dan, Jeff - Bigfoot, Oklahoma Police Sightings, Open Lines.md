@@ -179,7 +179,7 @@ Now, if that meteor entered into the Earth, and they say some postulate that it 
 Absolutely.
 
 [00:31:35] Caller 3 (Bob):  
-Now you move forward about forty-nine million nine hundred and ninety thousand years,
+Now you move forward about 49,990,000 years,
 
 [00:31:41] Caller 3 (Bob):  
 And here we are.

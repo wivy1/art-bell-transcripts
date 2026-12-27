@@ -737,7 +737,7 @@ Well, there. In fact, there have been a lot of here of late, recent newspaper ar
 Brother Love's Traveling Salvation Show, something like that.
 
 [00:54:16] Steve Grohman:  
-Okay. But we carry about three hundred and fifty to four hundred fossils with us, some of which are dinosaur bones and claws and whatnot. But also we have four live dinosaurs. And
+Okay. But we carry about 350 to 400 fossils with us, some of which are dinosaur bones and claws and whatnot. But also we have four live dinosaurs. And
 
 [00:54:27] Art Bell:  
 Wait a minute.

@@ -980,7 +980,7 @@ Yeah, they got delayed, but they're coming.
 Okay, and another question: When are you going to be on a real channel in Michigan? We can't hear you anymore.
 
 [01:25:37] Art Bell:  
-Well, we're of course on WCHR in near Detroit, yeah, and they're going to be increasing power radically shortly, and then we are we're in discussions which I can't talk about with another big station up there. So,
+Well, we're of course on WCHR in near Detroit, yeah, and they're going to be increasing power radically shortly, and then we're in discussions which I can't talk about with another big station up there. So,
 
 [01:25:55] Caller 13 (Phil):  
 Well, that'll be good. We're getting you out of Chicago and Rochester, New York, and all kinds of places.

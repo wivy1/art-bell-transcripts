@@ -284,7 +284,7 @@ Absolutely not. They're going to be very upset. A lot of folks will be upset. I 
 I will be upset if you cannot hear me. I don't. I you know. I had no idea that it would have this effect. Egad, Zooks!
 
 [00:18:53] David Kagan:  
-It is something that is being kept under wraps because it is it's a negative effect.
+It is something that is being kept under wraps because it's a negative effect.
 
 [00:18:58] Art Bell:  
 I would say so. Listen, David, we're at a break point. I've already heard enough to depress me. AM radio down the tubes, huh? You've got to be kidding! You've really got to be kidding! But I have a feeling he is not. His name is David Kagan. He wrote Sunstroke. I guess you better enjoy AM radio while you can.
