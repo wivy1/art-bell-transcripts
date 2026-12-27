@@ -1353,7 +1353,7 @@ Yes. And he might have been wanting to go out where we had been.
 I don't know. Strange stuff. That completely unrelated. All right. Now, how in the world did you two end up in a mental hospital?
 
 [01:43:23] Brendan Cook:  
-This, actually, we had an email from a lady. Oh, believe it was around the 16th of February, and she had asked if we could come in and investigate this building that she had just purchased, or rather, her husband had purchased for her. And she gave us some history on the building. She said that it at one time was a mental hospital. It had been closed for the last 20 years. Originally, it was built as an accounting office. There was a bank inside of it, and all that. And for I believe it was from 19 oh 1967 or 68 until 1981 was used as the local mental hospital.
+This, actually, we had an email from a lady. Oh, believe it was around the 16th of February, and she had asked if we could come in and investigate this building that she had just purchased, or rather, her husband had purchased for her. And she gave us some history on the building. She said that it at one time was a mental hospital. It had been closed for the last 20 years. Originally, it was built as an accounting office. There was a bank inside of it, and all that. And for I believe it was from 19- oh, 1967 or '68 until 1981 was used as the local mental hospital.
 
 [01:44:11] Art Bell:  
 Right.

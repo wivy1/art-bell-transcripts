@@ -1982,7 +1982,7 @@ All right. The next point I wanted to ask you about, or there's actually two. Th
 All right. All fair questions. Crop circles.
 
 [02:55:32] Edward A. Dames:  
-The company did actually a commercial contract for what was called the North American Center for Crop Circle Studies about 1992 or three 1992, and that's available on the internet somewhere, and I'm not sure what the website address is, but that study is up there.
+The company did actually a commercial contract for what was called the North American Center for Crop Circle Studies about 1992 or three- 1992, and that's available on the internet somewhere, and I'm not sure what the website address is, but that study is up there.
 
 [02:55:52] Art Bell:  
 What did you basically conclude?
