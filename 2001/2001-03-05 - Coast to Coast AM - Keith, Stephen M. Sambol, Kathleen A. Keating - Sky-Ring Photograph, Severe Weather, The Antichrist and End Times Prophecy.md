@@ -1385,7 +1385,7 @@ Mm-hmm.
 And he said he could actually walk down the street and recognize somebody who had made that deal, and it was a subtle difference, but something that he could recognize immediately.
 
 [01:16:41] Kathleen A. Keating:  
-I have gotten so that I can, and I talked to Father Martin about this because I had had a couple of instances where I saw a man who was in the position of a police officer, and he came to the house, and when he looked at me, there was nothing but abject evil in this man. I wouldn't have even called him a man at that point. There was something in his eyes, and I, and you know, he was a friend of my husband at the time, and I said, he's not coming in the house ever. And he said, don't be crazy. I said, no, I'll prove it to you. And I contacted Father Martin about it, and I said, "Is it possible for a person to see absolute evil in another person?"
+I have gotten so that I can, and I talked to Father Martin about this because I had had a couple of instances where I saw a man who was in the position of a police officer, and he came to the house, and when he looked at me, there was nothing but abject evil in this man. I wouldn't have even called him a man at that point. There was something in his eyes, and I, and you know, he was a friend of my husband at the time, and I said, "he's not coming in the house ever." And he said, "don't be crazy." I said, "no, I'll prove it to you." And I contacted Father Martin about it, and I said, "Is it possible for a person to see absolute evil in another person?"
 
 [01:17:21] Art Bell:  
 Yes.

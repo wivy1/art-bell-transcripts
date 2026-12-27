@@ -584,7 +584,7 @@ And I had thick boots on, and so then the door started vibrating on my side.
 Oh no!
 
 [00:29:52] Caller 3:  
-And the snow was coming down really hard, and I said, "Oh my God, the door is shaking!" And my husband Rick just said, "I can hear it." You know, and then it stopped shaking, and we it was snowing so hard we couldn't see out the window, so we waited a little while, and then Rick said, Come on, let's go see what that was. So we got out of the truck, so we started looking, and the snow stopped falling, and we could see this these two feet that came from the door, but it had like a tail or something was in between it dragging, you know, that was you know there,
+And the snow was coming down really hard, and I said, "Oh my God, the door is shaking!" And my husband Rick just said, "I can hear it." You know, and then it stopped shaking, and we it was snowing so hard we couldn't see out the window, so we waited a little while, and then Rick said, "Come on, let's go see what that was." So we got out of the truck, so we started looking, and the snow stopped falling, and we could see this these two feet that came from the door, but it had like a tail or something was in between it dragging, you know, that was you know there,
 
 [00:30:25] Art Bell:  
 Really?

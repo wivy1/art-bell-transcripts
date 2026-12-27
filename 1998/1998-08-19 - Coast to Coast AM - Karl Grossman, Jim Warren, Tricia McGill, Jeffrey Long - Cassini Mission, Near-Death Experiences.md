@@ -2252,7 +2252,7 @@ I know Dannion. Okay, I can say this about him. Okay, he is a character beyond w
 That's just right.
 
 [02:41:59] Tricia McGill:  
-But right. But to know him is to love him. He is a genuinely entertaining, exceptionally charismatic, believable, fun. You know, I asked him once, Dannion, what about you know all these earth changes that are predicted by people like Major Ed Dames and other remote viewers? And he said, Oh, go out and have a party, throw a ball.
+But right. But to know him is to love him. He is a genuinely entertaining, exceptionally charismatic, believable, fun. You know, I asked him once, "Dannion, what about you know all these earth changes that are predicted by people like Major Ed Dames and other remote viewers?" And he said, "Oh, go out and have a party, throw a ball."
 
 [02:42:24] Art Bell:  
 I know, yeah, that's Dannion.

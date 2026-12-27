@@ -109,7 +109,7 @@ You know, he said that he'd been doing some research on the net, and he had foun
 Well, actually, it's Dark Matter, but you know,
 
 [00:15:19] Ronnie Rennae Foster:  
-Yeah, it's Dark Matter. I think that he still used your name since it's a famous name. He said he saw that we were going to be guests on your show, and I was saying, "Yeah, we're real happy about it." And he said, "Well, you know, we can't have you doing our show if you're going to be doing his show because it's the same material, and it's just not, and it's close. You know, it's in close proximity to it." And I said, well, Tommy, you know, we're not doing your show till the end of the month, and we're talking about something different.
+Yeah, it's Dark Matter. I think that he still used your name since it's a famous name. He said he saw that we were going to be guests on your show, and I was saying, "Yeah, we're real happy about it." And he said, "Well, you know, we can't have you doing our show if you're going to be doing his show because it's the same material, and it's just not, and it's close. You know, it's in close proximity to it." And I said, "well, Tommy, you know, we're not doing your show till the end of the month, and we're talking about something different."
 
 [00:15:59] Art Bell:  
 Right. Right.

@@ -734,7 +734,7 @@ I may have a better one. The cell people want to put a 200-foot tower in back of
 Oh, you're kidding!
 
 [01:12:01] Wayne Green:  
-And I said, well, okay, as long as I can put my beams on it. And they said, no problem.
+And I said, "well, okay, as long as I can put my beams on it." And they said, "no problem."
 
 [01:12:06] Art Bell:  
 Really?

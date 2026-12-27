@@ -146,7 +146,7 @@ Now it gets even more interesting. Is I dated a girl for a short period of time 
 Wow.
 
 [00:22:30] Patrick Burns:  
-I said what? He said, "Oh yeah, it was all over the news. They each pulled a gun on each other. Boom, boom, shot each other dead right there in the-" You know, he said there were police cars all over the place, all over the news.
+I said, "what?" He said, "Oh yeah, it was all over the news. They each pulled a gun on each other. Boom, boom, shot each other dead right there in the-" You know, he said there were police cars all over the place, all over the news.
 
 [00:22:43] Art Bell:  
 Sure.

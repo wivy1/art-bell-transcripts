@@ -476,7 +476,7 @@ And told him who I was, and he was very apologetic and on the defensive. And I s
 Well, you hadn't sent a triangle. You had sent a rectangle.
 
 [00:33:29] Roger Leir:  
-That's correct. Now I said is there any chance I can get a copy of the data? And he says well I'm not supposed to do this, but you know since you're the owner of the piece, give me your email and I'll email it to you. And I said okay fine. And I said, also in your email, would you please put the description as close as you can as to what you tested? So he did, and I got two very nice two-page report signed by him. And then almost the following day, as synchronicity would have it, a package arrives in the mail.
+That's correct. Now I said, "is there any chance I can get a copy of the data?" And he says, "well I'm not supposed to do this, but you know since you're the owner of the piece, give me your email and I'll email it to you." And I said, "okay fine." And I said, "also in your email, would you please put the description as close as you can as to what you tested?" So he did, and I got two very nice two-page report signed by him. And then almost the following day, as synchronicity would have it, a package arrives in the mail.
 
 [00:34:05] Art Bell:  
 Yes.
