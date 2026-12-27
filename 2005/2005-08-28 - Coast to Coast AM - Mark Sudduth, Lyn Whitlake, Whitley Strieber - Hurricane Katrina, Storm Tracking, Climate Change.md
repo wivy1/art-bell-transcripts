@@ -1277,10 +1277,10 @@ They won't want to spend the money. They won't want to spend the money, and you 
 New York City,
 
 [01:56:22] Whitley Strieber:  
-Absolutely, because the not so much Manhattan, but Brooklyn is at jeopardy. If a storm like this were to strike New York or and Long Island, that area would be terribly damaged. Category five. This is, I believe, only the fourth category five that has actually made landfall in the United States. The last one of any significance. The last category five was Hurricane Andrew.
+Absolutely, because the not so much Manhattan, but Brooklyn is at jeopardy. If a storm like this were to strike New York or and Long Island, that area would be terribly damaged. Category 5. This is, I believe, only the fourth category 5 that has actually made landfall in the United States. The last one of any significance. The last category 5 was Hurricane Andrew.
 
 [01:56:52] Art Bell:  
-I don't know that that's going to be the case, Whitley. They did lower it to a four. It's at one-
+I don't know that that's going to be the case, Whitley. They did lower it to a 4. It's at one-
 
 [01:56:57] Whitley Strieber:  
 Let's see what happens after in the morning.
@@ -1391,7 +1391,7 @@ They say that.
 I guess I don't know what else to say. It's what it is. We're going to ride out the next several hours and see what happens. But either way, you've brought to light sort of a, I don't know, an angering aspect of all of this. That there was a study just slashed that would have, you know, looked at how this city of the state.
 
 [02:04:43] Whitley Strieber:  
-Would have at least looked into how to save New Orleans from a Category Five.
+Would have at least looked into how to save New Orleans from a Category 5.
 
 [02:04:46] Art Bell:  
 And they decided not to do it. Perhaps the thinking is there is really nothing that can be done. Could that be?
@@ -1463,7 +1463,7 @@ Well, it's my pleasure, and folks, keep up with the latest on `unknowncountry.co
 That's the website, `unknowncountry.com`. From the high desert in the middle of the night, we're watching like everybody else. Katrina.
 
 [02:11:45] Art Bell:  
-Katrina. That's what we're covering tonight. We're going to begin taking calls, and I hope you made note of those numbers. I'll roll over them again. Here's Katrina is now at 28.5 north, 89.6 west, about 110 miles south-south east of New Orleans, Louisiana. Winds remain at 155 miles an hour. That's about one mile an hour under Category Five, so it's an extremely dangerous hurricane, moving north at this moment at 12 miles per hour, again north. So let's see, it's 110 miles south-southeast of New Orleans, moving north. The pressure is 915 millibars. That's up a little bit. So what we're going to do now, I think, for however long we're going to do it, is to take calls. And if you would please, here's the way we'll line it up on the first set of lines. I would like people only in the affected area. And by first set of lines, I mean the first-time caller line, the wild card line, and perhaps the east of the Rockies line. All of those it seems would be appropriate for affected area callers. And then on the other two lines, west of the Rockies, international, we will go ahead and take calls because that's what talk radio does. But obviously, people on those lines cannot and will not be in the affected area. So with all of that in mind, let us begin. First-time caller line, you're on the air. Hi.
+Katrina. That's what we're covering tonight. We're going to begin taking calls, and I hope you made note of those numbers. I'll roll over them again. Here's Katrina is now at 28.5 north, 89.6 west, about 110 miles south-south east of New Orleans, Louisiana. Winds remain at 155 miles an hour. That's about one mile an hour under Category 5, so it's an extremely dangerous hurricane, moving north at this moment at 12 miles per hour, again north. So let's see, it's 110 miles south-southeast of New Orleans, moving north. The pressure is 915 millibars. That's up a little bit. So what we're going to do now, I think, for however long we're going to do it, is to take calls. And if you would please, here's the way we'll line it up on the first set of lines. I would like people only in the affected area. And by first set of lines, I mean the first-time caller line, the wild card line, and perhaps the east of the Rockies line. All of those it seems would be appropriate for affected area callers. And then on the other two lines, west of the Rockies, international, we will go ahead and take calls because that's what talk radio does. But obviously, people on those lines cannot and will not be in the affected area. So with all of that in mind, let us begin. First-time caller line, you're on the air. Hi.
 
 [02:13:15] Caller 4:  
 Hi. How are you, Art?
@@ -1619,10 +1619,10 @@ $0.50. Immediate. Yeah, they're saying that about 600,000 barrels is pumped ever
 This I just I cannot sleep right now. I know I've got things I have to do tomorrow, but I just I cannot go to bed this morning.
 
 [02:26:04] Art Bell:  
-The same problem I've been having. In fact, I had that yesterday morning. The news was breaking all over the place about this. It was in the middle of that strengthening when, for a time, it went to 175 miles an hour, and it went to Cat Five just like that. And I was glued to the coverage. I'm a total news junkie.
+The same problem I've been having. In fact, I had that yesterday morning. The news was breaking all over the place about this. It was in the middle of that strengthening when, for a time, it went to 175 miles an hour, and it went to Cat 5 just like that. And I was glued to the coverage. I'm a total news junkie.
 
 [02:26:20] Caller 5:  
-We know Thursday when this thing came in, you know, and everybody thought this thing was going to come in between my North Miami and Palm Beach, and this little crazy storm, a Category One hurricane, took a jog south and tore up some friend of mine's places down in Homestead, Florida.
+We know Thursday when this thing came in, you know, and everybody thought this thing was going to come in between my North Miami and Palm Beach, and this little crazy storm, a Category 1 hurricane, took a jog south and tore up some friend of mine's places down in Homestead, Florida.
 
 [02:26:37] Art Bell:  
 Oh.
@@ -1634,7 +1634,7 @@ Dumped 16 inches of rain. Then this thing did something they had never thought i
 Right.
 
 [02:26:51] Caller 5:  
-Then it was headed, slapped Panama City, which I'm in Columbus, Georgia. And when Opal came up, which was a Category Five before it made landfall, hit Panama City and was Category Three. Then it came up our area about 220 miles, and we had 60-mile-an-hour winds here in Columbus, and it was just terrible here. And these people here in Nashville, Tuesday in Nashville, and in Birmingham, they're going to probably have 75, 80 mile an hour winds out of this thing. It's just unreal.
+Then it was headed, slapped Panama City, which I'm in Columbus, Georgia. And when Opal came up, which was a Category 5 before it made landfall, hit Panama City and was Category 3. Then it came up our area about 220 miles, and we had 60-mile-an-hour winds here in Columbus, and it was just terrible here. And these people here in Nashville, Tuesday in Nashville, and in Birmingham, they're going to probably have 75, 80 mile an hour winds out of this thing. It's just unreal.
 
 [02:27:26] Art Bell:  
 You're quite right. I appreciate the call. I'm sure that's going to occur, and worse. This, of course, is going to move as you might imagine, right toward the Northeast Corridor. It's going to go over a bunch of mountains. There's going to be terrible flooding, and all kinds of things that are going to come of all this. But again, I want to go back to Dean's question of San Diego. I thought it's so relevant in a lot of interesting ways. We never have lost a city. We've never lost a city in the U.S. that I'm aware of. If we were to actually lose one of our major cities, I know it's absolutely unthinkable. But if we did, how would it affect the American psyche? I think there would be a very deep effect indeed. East of the Rockies, you're on the air. Hello.
@@ -1877,7 +1877,7 @@ But still, by and large, you think it's gone well.
 Oh man, it's gone great.
 
 [02:38:50] Art Bell:  
-Okay, Mario, thank you very, very much for the call. There's an evacuee, somebody who left everything at home and just left, and I guess took, as he said the deed to the house, that sort of thing. Hope the deed means something. We're watching very carefully. It's a Category Four storm now. Winds remaining though, unfortunately, at 155 miles an hour, but downgraded to a Category Four with about 115 millibars right now. I think 115 millibars is correct or 915 millibars. Excuse me, and that is remarkably low. And that little fight they had on CNN that I was telling you about, he was trying to explain at the time how really low that was and what that would mean if you were actually looking at your barometer. Wildcard line, you're on the air. Good morning.
+Okay, Mario, thank you very, very much for the call. There's an evacuee, somebody who left everything at home and just left, and I guess took, as he said the deed to the house, that sort of thing. Hope the deed means something. We're watching very carefully. It's a Category 4 storm now. Winds remaining though, unfortunately, at 155 miles an hour, but downgraded to a Category 4 with about 115 millibars right now. I think 115 millibars is correct or 915 millibars. Excuse me, and that is remarkably low. And that little fight they had on CNN that I was telling you about, he was trying to explain at the time how really low that was and what that would mean if you were actually looking at your barometer. Wildcard line, you're on the air. Good morning.
 
 [02:39:44] Caller 8 (Evie):  
 Hello.
@@ -2189,7 +2189,7 @@ I don't think there'll be anything left.
 It does indeed look as though it's just aiming. It's so incredibly aiming for New Orleans. Several days ago, if you listen to people talk, and I don't know what the talk was like in New Orleans. You were there. Maybe you can tell me. But the people I talked to seemed convinced from the beginning, and I'm going back several days now that New Orleans was flat, going to get hit, and damned if that isn't what's happening.
 
 [02:59:13] Caller 12 (Tom):  
-Yeah. Well, to be honest with you, on Friday, yeah, went to work, came home, I knew about the storm being down there, but last I heard, it was going to hit the panhandle of Florida, and went to sleep Friday night and I got up Saturday, did my little business around the house, turned on the TV, and Category Five heading right to New Orleans. I was shocked.
+Yeah. Well, to be honest with you, on Friday, yeah, went to work, came home, I knew about the storm being down there, but last I heard, it was going to hit the panhandle of Florida, and went to sleep Friday night and I got up Saturday, did my little business around the house, turned on the TV, and Category 5 heading right to New Orleans. I was shocked.
 
 [02:59:42] Art Bell:  
 Yes. Oh, I'm sure many were. I live in the overnight hours. It's a very good point. I, of course, knew about it, but a lot of people would have been just like yourself, you know, getting up at what? What time of day do you normally get up?
@@ -2741,7 +2741,7 @@ Miles, we're 200 miles from New Orleans.
 Yeah, so you're getting a pretty brisk breeze right now.
 
 [03:26:51] Caller 25:  
-Yeah, and they say it's going to get worse. And I had a couple of comments. You know, we've been through two tropical storms and two hurricanes since September of last year. We someone called earlier, and they were talking about Ivan, and this city was devastated, and it was a category three, a high three. But you know, I can only imagine what New Orleans is going through. And as bad as it is right now, those people, my house is still damaged. I mean, it's been a year, and my house is still damaged from Ivan. So those people are. This is just beginning for them. And the caller who made the comment about this is because of sin, and I just I can think of nothing that I did in my life that would have caused me to have spent the last year living and not me, but my child having to live in the situation that we're living in.
+Yeah, and they say it's going to get worse. And I had a couple of comments. You know, we've been through two tropical storms and two hurricanes since September of last year. We someone called earlier, and they were talking about Ivan, and this city was devastated, and it was a category 3, a high 3. But you know, I can only imagine what New Orleans is going through. And as bad as it is right now, those people, my house is still damaged. I mean, it's been a year, and my house is still damaged from Ivan. So those people are. This is just beginning for them. And the caller who made the comment about this is because of sin, and I just I can think of nothing that I did in my life that would have caused me to have spent the last year living and not me, but my child having to live in the situation that we're living in.
 
 [03:27:56] Art Bell:  
 I just don't buy into that whole theory, ma'am.
