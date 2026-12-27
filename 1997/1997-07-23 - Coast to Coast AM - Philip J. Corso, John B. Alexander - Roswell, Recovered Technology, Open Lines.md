@@ -1286,7 +1286,19 @@ He told me. He said, Phil. He said some of the at Roswell. He said that he said,
 That's right. That's how. That's how you know you begin to get attacked. Do you believe, Colonel, that foreign technology, the Foreign Technology Division, may still be involved in seeding this technology into industry because we didn't figure it all out back then?
 
 [01:33:42] Philip J. Corso:  
-I really, I can't say. I'm not clear anymore, and I haven't been in contact for a while. Or do people tell me, like these people in uniform just told me a week ago, is still going on. So I hope it is because it's important enough to keep on going. And I think some of these developments. I surprised my son one day because we build airplanes, these Rutan type airplanes, and a B-2 came over at their show, and I told him what to do, and he called me. He said, "On North Canada." Then he called me up and he said it came over and it flew like a little airplane. It held near impossible for a big airplane like that. That means some of the developments are going into that craft. It has to be.
+I really, I can't say. I'm not clear anymore, and I haven't been in contact for a while.
+
+[01:33:50] John B. Alexander:  
+Art-
+
+[01:33:50] Philip J. Corso:  
+Although people tell me, like these people in uniform just told me a week ago, is still going on. So I hope it is because it's important enough to keep on going. And I think some of these developments. I surprised my son one day because we build airplanes, these Rutan type airplanes, and a B-2 came over at an air show, and I told him what to do, and he called me. He said, "Oh, no, it can't." Then he called me up and he said it came over and it flew like a little airplane. It held near impossible for a big airplane like that.
+
+[01:34:22] Art Bell:  
+Mm-hmm.
+
+[01:34:23] Philip J. Corso:  
+That means some of the developments are going into that craft. It has to be.
 
 [01:34:27] John B. Alexander:  
 Say, Art.
@@ -1706,19 +1718,37 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. E
 The American CBC Radio Network. My guests are Doctor John Alexander and Colonel Philip J Corso retired. Back to them in a moment. All right, we thought we were done, but Colonel Corso said, "Gotta tell you about Albuquerque."
 
 [02:02:08] Philip J. Corso:  
-All right, this concerns you.
+Art, this concerns you.
 
 [02:02:10] Art Bell:  
-Are oh, it me? Okay.
+Ar- Oh, it- me? Okay.
 
 [02:02:11] Philip J. Corso:  
-I went in the bookstore, and there was 300 people there, and they set up a microphone. I had to talk to him, and at least a dozen women came up to me and said they'd heard your show, and they said, and Art, well, he sounded happy, real happy and pleased. I thought, well, I'm going to let him know that. And then an elder woman came up to me. She was on, not in the line, and she had heard your show, and she said she was in her sick bed, and got up out of her sick bed to come over and shake hands with me. And when she told me she got out of sick bed, she was leaning over and I was sitting down, and I reached up and hugged her, and she kissed me in the cheek and started to cry. So I figured it was all worthwhile right there.
+I went in the bookstore, and there was 300 people there, and they set up a microphone. I had to talk to him, and at least a dozen women came up to me and said they'd heard your show.
+
+[02:02:24] Art Bell:  
+Mm.
+
+[02:02:24] Philip J. Corso:  
+And they said, "And Art, well, he sounded happy, real happy and pleased." I told 'em, "Well, I'm going to let him know that." And then an elder woman came up to me. She was on, not in the line, and she had heard your show, and she said she was in her sick bed, and got up out of her sick bed to come over and shake hands with me. And when she told me she got out of sick bed, she was leaning over and I was sitting down, and I reached up and hugged her, and she
+
+[02:02:50] Art Bell:  
+Mm.
+
+[02:02:51] Philip J. Corso:  
+Kissed me in the cheek and started to cry. So I figured it was all worthwhile right there.
 
 [02:02:55] Art Bell:  
 Colonel, I understand.
 
 [02:02:56] Philip J. Corso:  
-And she heard your show too, and they praised you, Art. So I want you to know that, Colonel. I even at Albuquerque at the bookstore.
+And she heard your show too, and they praised you, Art. So I want you to know that.
+
+[02:03:02] Art Bell:  
+Colonel, I-
+
+[02:03:02] Philip J. Corso:  
+Happened at Albuquerque at the bookstore.
 
 [02:03:04] Art Bell:  
 Well, thank you. Where do you go from here?
@@ -1727,7 +1757,13 @@ Well, thank you. Where do you go from here?
 I'm going home tomorrow.
 
 [02:03:08] Art Bell:  
-Going home, sitting in my easy chair for a while. Well, it's an incredible thing that you have done, sir, for us, for our country, for the history books, and I personally want to thank you.
+Going home finally.
+
+[02:03:09] Philip J. Corso:  
+Sit in my easy chair for a while.
+
+[02:03:12] Art Bell:  
+Well, it's an incredible thing that you have done, sir, for us, for our country, for the history books, and I personally want to thank you.
 
 [02:03:23] Philip J. Corso:  
 Well, thanks, and I think you're-you know-we're all part of it. So are you, Art. And I hope it works out, and I hope we keep making improvements and stay a great country. Some of the things we did there I haven't told you about that should be done that they stopped us from doing, and sometime we'll talk about those too.

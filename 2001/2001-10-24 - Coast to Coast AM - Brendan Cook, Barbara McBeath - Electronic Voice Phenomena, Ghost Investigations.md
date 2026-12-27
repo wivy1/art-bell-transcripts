@@ -1937,22 +1937,40 @@ In his cell, you can see where he carved into the cement wall with his fingernai
 Carol Ann in Union, Missouri, writes to me. I'm reading my fast blasts, and a lot of other people have too. Aside from Carol Ann, I had a New York police sergeant on the air with me very shortly after the 9/11 disaster, and this man was a friend of Father Malachi Martin's. I don't know; you may have heard the show. At any rate, did one of you?
 
 [01:43:29] Brendan Cook:  
-I did.
+I did, actually.
 
 [01:43:29] Art Bell:  
-You did. He went to the well. Not he. Fellow officers have gone to you know Ground Zero, and they've done a lot of photography. And in that photography, they have had endless numbers of these orbs.
+You did. He went to the- Well, not he. Fellow officers have gone to, you know, Ground Zero, and they've done a lot of photography. And in that photography, they have had endless numbers of these orbs.
 
-[01:43:44] Art Bell:  
-I've seen some of them.
+[01:43:44] Barbara McBeath:  
+Yeah, I've seen some of them.
 
 [01:43:45] Art Bell:  
-Which that you have? You seen the photos? We've got them on the website. And he says they are the spirits of the departed. So obviously, a number of my listeners are curious whether it has occurred to you to try to get to or as near to the site as you can with your recorders.
+Which that you- Have you seen the photos?
+
+[01:43:48] Barbara McBeath:  
+Yeah.
+
+[01:43:48] Art Bell:  
+We've got them on the website.
+
+[01:43:50] Barbara McBeath:  
+Yeah.
+
+[01:43:50] Art Bell:  
+And he says they are the spirits of the departed. So obviously, a number of my listeners are curious whether it has occurred to you to try to get to or as near to the site as you can with your recorders.
 
 [01:44:05] Brendan Cook:  
 It has, but and this something we brought up on the show before. It's really a moral question. On you know, we may do it, but it would be maybe a decade from now.
 
 [01:44:19] Barbara McBeath:  
-No, I mean I think it wouldn't be very appropriate at this time. People are still in mourning. It's too soon, and you have to have respect for the families of these victims. I'm sure that. Because of the death that happened there, that was so fast and so much unfinished business from so many people.
+No.
+
+[01:44:20] Brendan Cook:  
+I mean-
+
+[01:44:20] Barbara McBeath:  
+I think it wouldn't be very appropriate at this time. People are still in mourning. It's too soon, and you have to have respect for the families of these victims. I'm sure that. Because of the death that happened there, that was so fast and so much unfinished business from so many people.
 
 [01:44:42] Art Bell:  
 There's going to be a lot of activity.
