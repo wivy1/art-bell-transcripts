@@ -989,13 +989,31 @@ About 10 days ago, we got a call from a police officer who had been on vacation 
 All right.
 
 [01:18:55] Unknown Speaker 3 (recording):  
-12:50. 12:50 a.m. or in the morning. Uh huh. Okay. There was four of us camping on a very, very, very remote area. It's basically rivers and bays, you know, and cliffs and stuff like that. It's very remote. Huh. At national park, we're camping at one of their campsites, and there was four of us in two tents. And me and my friend were kind of half asleep in our tent, and my other two friends, one of them was kind of asked the other, "Hey, well, what star is that?" Something like that, and everyone gets up and looks at it. And it was no star. It only had like a ring around it or something like that.
+12:50. 12:50 a.m. or in the morning.
+
+[01:18:59] Unknown Speaker 4 (recording):  
+Uh huh. Okay.
+
+[01:19:01] Unknown Speaker 3 (recording):  
+There was four of us camping on a very, very, very remote area. It's basically rivers and bays, you know, and cliffs and stuff like that. It's very remote.
+
+[01:19:15] Unknown Speaker 4 (recording):  
+Uh huh.
+
+[01:19:16] Unknown Speaker 3 (recording):  
+At national park, we're camping at one of their campsites, and there was four of us in two tents. And me and my friend were kind of half asleep in our tent, and my other two friends, one of them was kind of asked the other, "Hey, well, what star is that?" Something like that, and everyone gets up and looks at it. And it was no star. Just apparently had like a ring around it or something like that.
 
 [01:19:35] Unknown Speaker 4 (recording):  
 And what color was it?
 
 [01:19:36] Unknown Speaker 3 (recording):  
-It was red. And it was red, like a ring around it or something. Then it started moving around. The long and the short of it is, we watched this thing for close to an hour. It was in kind of the same general area of the sky, but it would go up and down and sideways, back and forth, and doing like almost like loops. It was like loops, just or like almost like figure eights and loops and loops in the sky. It would disappear and come back, and it was completely clear that night, not a cloud in the sky. You could see all the stars. It's not like we're going to find a cloud bank or anything. And then we finally got out a pair of binoculars and looked at it. And when I looked at it, the binoculars almost dropped. I didn't freak me out so much. It was you very definitely see a bright center light, which is what light? Wait, bright center light. There's two brighter lights off on each side, which were kind of a reddish color. And then there was a small light to the top and one small light to the bottom from the center. Four of us had seen that,
+It was red. And it was red, like a ring around it or something. Then it started moving around. The long and the short of it is, we watched this thing for close to an hour. It was in kind of the same general area of the sky, but it would go up and down and sideways, back and forth, and doing like almost like loops. It was like loops, just or like almost like figure eights and loops and loops in the sky. It would disappear and come back, and it was completely clear that night, not a cloud in the sky. You could see all the stars. It's not like it was going behind a cloud bank or anything.
+
+[01:20:21] Unknown Speaker 4 (recording):  
+Yeah.
+
+[01:20:23] Unknown Speaker 3 (recording):  
+And then we finally got out a pair of binoculars and looked at it. And when I looked at it through binoculars, about dropped them. It freaked me out so much. It was you very definitely see a bright center light, which was what, white? White, bright center light. There's two brighter lights off on each side, which were kind of a reddish color. And then there was a small light to the top and one small light to the bottom from the center. Four of us had seen that,
 
 [01:20:50] Unknown Speaker 4 (recording):  
 And did you all look through the binoculars?

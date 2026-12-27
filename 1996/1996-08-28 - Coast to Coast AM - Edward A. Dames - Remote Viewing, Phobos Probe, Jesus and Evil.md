@@ -101,7 +101,13 @@ I did.
 You sure did, and sure enough, all hell broke loose while I was on vacation with regard to Mars and the meteorite and life and all the rest of it. Is there anything else you can tell us about Mars or what is yet to come?
 
 [00:07:15] Edward A. Dames:  
-There's some very significant events to come in association with Mars. We planned that announcement, of course, that breakthrough to occur while you were on vacation. Ah, no, just kidding. Thanks. If you look at PSI TECH's website, our Transition Three Thousand website, you'll notice that there's a new report that's up and available to the public.
+There's some very significant events to come in association with Mars. We planned that announcement, of course, that breakthrough to occur while you were on vacation. Ah, no, just kidding.
+
+[00:07:29] Art Bell:  
+Thanks.
+
+[00:07:30] Edward A. Dames:  
+If you look at PSI TECH's website, our Transition Three Thousand website, you'll notice that there's a new report that's up and available to the public.
 
 [00:07:38] Art Bell:  
 Oh!
@@ -509,22 +515,25 @@ Well, I know this. Without plankton, the entire food chain begins to collapse,
 Doesn't it? But that-that's the very bottom of the food chain, and in the oceans. And but that plankton will come later. The problems with plankton will come later. Plankton has a diurnal ebb and flow that's vertical. Rises up to the top, gets hit by UV. There's a certain amount of die off there, and then sinks down to the bottom. You'll see the results first in shallow water, a shallow fresh water.
 
 [00:47:01] Art Bell:  
-For those who don't know, by the way, we are in the mid latitudes. For your reference, those of you who are listening in the U.S. We're in the mid latitudes, so that affects us. So a very serious environmental crisis ahead. Avertible? No, no.
+For those who don't know, by the way, we are in the mid latitudes. For your reference, those of you who are listening in the U.S. We're in the mid latitudes, so that affects us. So a very serious environmental crisis ahead. Avertible?
+
+[00:47:20] Edward A. Dames:  
+No.
+
+[00:47:21] Art Bell:  
+No.
 
 [00:47:21] Edward A. Dames:  
-Perhaps it may have been in the past. If we would have had the prescience and the foresight to, and even if we had the prescience and the foresight to predict what would happen if we continued to abuse our environment, we are not together as a group of nations enough to agree to have prevented the problem. There's no. There would have been no remedial action that would have been practical. Do
+No. Perhaps it may have been in the past. If we would have had the prescience and the foresight to, and even if we had the prescience and the foresight to predict what would happen if we continued to abuse our environment, we are not together as a group of nations enough to agree to have prevented the problem. There's no- there would have been no remedial action that would have been practical.
 
 [00:47:51] Art Bell:  
-You have any idea when we pass the point of no return?
+Do you have any idea when we pass the point of no return?
 
 [00:47:55] Edward A. Dames:  
-I think that ecologically speaking, probably around 2012 is the the drop dead date where there's there's there is no that's the point of no return.
+I think that ecologically speaking, probably around 2012 is the drop-dead date where there is no- that's the point of no return.
 
-[00:48:09] Art Bell:  
-East of the Rockies, you're on the air with Major Ed Dames.
-
-[00:48:11] Art Bell:  
-Hello.
+[00:48:08] Art Bell:  
+Mm-hmm. East of the Rockies, you're on the air with Major Ed Dames. Hello.
 
 [00:48:12] Caller 3 (Mark):  
 Hello. Good morning, Art.
@@ -539,7 +548,13 @@ And good morning, Major.
 Good morning.
 
 [00:48:16] Caller 3 (Mark):  
-Thank you for accepting my call. Sure. My name is Mark. I'm calling from Fort Wayne. I'm originally from the Philippines.
+Thank you for accepting my call.
+
+[00:48:17] Art Bell:  
+Sure.
+
+[00:48:18] Caller 3 (Mark):  
+My name is Mark. I'm calling from Fort Wayne. I'm originally from the Philippines.
 
 [00:48:21] Art Bell:  
 All right.
@@ -731,13 +746,19 @@ When we use our techniques to investigate an event, we go into the problem absol
 They're dangerous. They detract from what you do and how you do it, of course. So I can imagine you wouldn't want any preconceptions.
 
 [01:04:33] Edward A. Dames:  
-Oh, that's particularly the case if you're dealing with something that's totally outside your reins of experience, or one of the Tsars. I'll borrow my Russian counterpart's term, because there, your mind wants to try to fill in the blanks, and their one's personal analysis and imagination will fill in the blanks for you if you're not careful. Our professionals are taught not to do that.
+Oh, that's particularly the case if you're dealing with something that's totally outside your range of experience, or one's thesaurus. I'll borrow my-
+
+[01:04:41] Art Bell:  
+Mm-hmm.
+
+[01:04:42] Edward A. Dames:  
+my Russian counterpart's term, because there, your mind wants to try to fill in the blanks, and there, one's personal analysis and imagination will fill in the blanks for you if you're not careful. Our professionals are taught not to do that.
 
 [01:04:56] Art Bell:  
-All right, here's a good one for you. You were part of the government. Now you're private sector, and I wonder, in your various targets, do you ever major run into competition? Do
+All right, here's a good one for you. You were part of the government. Now you're private sector, and I wonder, in your various targets, do you ever, Major, run into competition?
 
 [01:05:13] Edward A. Dames:  
-You mean? Do we discern other remote viewers looking at the same thing?
+Do you mean, do we discern other remote viewers looking at the same thing?
 
 [01:05:18] Art Bell:  
 That's right.

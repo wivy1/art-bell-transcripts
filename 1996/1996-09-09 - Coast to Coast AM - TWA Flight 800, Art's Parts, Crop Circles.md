@@ -286,19 +286,25 @@ Art.
 That's me.
 
 [00:33:15] Caller 5 (James):  
-Art.
+Art. Great.
 
 [00:33:15] Art Bell:  
-Great. Turn your radio off, please.
+Turn your radio off, please.
 
 [00:33:17] Caller 5 (James):  
-Yeah, yeah, I got you. There you go. Listen, my friend. Well, let's start off. My name is James. I'm calling from Nashville, Tennessee, and I guess I've been listening for about two years now. I got my friend Ryan here with me. We're in college here, and you got to forgive me. I'm a little nervous, so bear with me. I
+Yeah, yeah, I got you.
+
+[00:33:18] Art Bell:  
+There you go.
+
+[00:33:19] Caller 5 (James):  
+Listen, my friend. Well, let's start off. My name is James. I'm calling from Nashville, Tennessee, and I guess I've been listening for about two years now. I got my friend Ryan here with me. We're in college here, and you got to forgive me. I'm a little nervous, so bear with me.
 
 [00:33:33] Art Bell:  
-Understand.
+I understand. I understand.
 
 [00:33:34] Caller 5 (James):  
-I understand. I've got a sort of an ultimate conspiracy theory here about the crop circles.
+I've got a sort of an ultimate conspiracy theory here about the crop circles.
 
 [00:33:41] Art Bell:  
 You know what somebody did? Somebody sent me a fax a little earlier tonight and said they think crop circles are HAARP. They also think that Saddam Hussein is going to be found with a with red burn marks all over him in the middle of a crop circle in Iraq.

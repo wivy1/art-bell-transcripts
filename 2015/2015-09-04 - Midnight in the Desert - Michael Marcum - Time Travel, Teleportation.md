@@ -1472,10 +1472,10 @@ Do you remember enough of your system that if you wanted to rebuild it now, you 
 Yeah, I mean, I'd say it's not 100%, but I would say probably between 90 and 95%. So, the rest I could basically do the trial and error thing and figure it out again. So,
 
 [01:29:02] Art Bell:  
-Do
+Do you think-
 
 [01:29:02] Michael Marcum:  
-You think right now is I mean, keep in mind this thing probably cost several million dollars. So, if I actually had to pay cash for everything.
+Right now is- I mean, keep in mind this thing probably cost several million dollars. So, if I actually had to pay cash for everything.
 
 [01:29:10] Art Bell:  
 Right.

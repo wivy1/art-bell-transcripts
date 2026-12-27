@@ -2903,16 +2903,46 @@ Yes. Hi. Hi, Art.
 Hi.
 
 [02:37:04] Caller 14 (Bill):  
-Hi. This is Bill from West Hartford, Connecticut. I am an atheist, a rational atheist. Let me bring this down to logic and reason and science. Now, Art, instead of saying God, G-O-D, as a supposed intelligence creating all this, there's another intelligence out there that you and I would agree as a studier of UFOs. That's ET. Now, what I'm trying to lead to is Michio Kaku talked about type one, type two, type three, etc., civilizations. Yes. A type two or three or four would have the energy, the power to control the planet. Now, bear with me. Bear with what I'm trying to say. It has to do with ETs type two or three or four who may be controlling the Earth and our weather. Let me explain. First of all, in the Bible, Genesis is wrong. That the where it says in the beginning God, etc. We know the Big Bang theory from astronomy. I am an amateur astronomer. You know the beginnings as opposed to Genesis does not tie in with cosmology and astronomy. Number two, evolution is correct. Evolution, which your guest-
+Hi. This is Bill from West Hartford, Connecticut. I am an atheist, a rational atheist. Let me bring this down to logic and reason and science. Now, Art, instead of saying God, G-O-D, as a supposed intelligence creating all this, there's another intelligence out there that you and I would agree as a studier of UFOs. That's ET. Now, what I'm trying to lead to is Michio Kaku talked about type one, type two, type three, etc., civilizations.
+
+[02:37:30] Art Bell:  
+Yes.
+
+[02:37:30] Caller 14 (Bill):  
+A type two or three or four would have the energy, the power to control the planet. Now, bear with me. Bear with what I'm trying to say. It has to do with ETs type two or three or four who may be controlling the Earth and our weather. Let me explain. First of all, in the Bible, Genesis is wrong. That the where it says in the beginning God, etc. We know the Big Bang theory from astronomy. I am an amateur astronomer. You know the beginnings as opposed to Genesis does not tie in with cosmology and astronomy. Number two, evolution is correct. Evolution, which your guest-
 
 [02:37:57] Art Bell:  
 Bill, Bill, Bill, Bill.
 
 [02:37:59] Caller 14 (Bill):  
-Yes, I'm trying to say. Slow down. Okay, I'm trying to say that I'm trying to say that modern.
+Yes, I'm trying to say-
+
+[02:38:00] Art Bell:  
+Slow down.
+
+[02:38:01] Caller 14 (Bill):  
+Okay, I'm trying to say that-
+
+[02:38:02] Art Bell:  
+Slow down, Bill.
+
+[02:38:03] Caller 14 (Bill):  
+I'm trying to say that modern-
+
+[02:38:03] Art Bell:  
+Bill, Bill.
+
+[02:38:04] Caller 14 (Bill):  
+Yes.
 
 [02:38:04] Art Bell:  
-Bill, Bill, Bill, Bill. Slow down.
+Bill.
+
+[02:38:05] Caller 14 (Bill):  
+Yes.
+
+[02:38:05] Art Bell:  
+Slow down.
 
 [02:38:06] Caller 14 (Bill):  
 I'm trying to say that modern day science shows that the biblical God is wrong. Therefore, if there were an intelligence that inspired people years ago, maybe it's ET extraterrestrials, and this is an evolutionary test. And instead of people being raptured up, they're captured into UFOs as specimens. If we have a nuclear war, what I'm trying to say is the ETs are seeing this as an evolutionary test. If we can make-

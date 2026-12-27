@@ -507,10 +507,16 @@ That's right.
 But it's intended for use in a British documentary about Roswell,
 
 [00:39:04] Art Bell:  
-Channel Four. I
+Channel Four, I think.
 
 [00:39:05] Steven Schiff:  
-Think that I understand will be shown. Round up. That I understand will be shown in the United Kingdom next month.
+That I understand will be shown.
+
+[00:39:08] Art Bell:  
+Round up-
+
+[00:39:09] Steven Schiff:  
+That I understand will be shown in the United Kingdom next month.
 
 [00:39:11] Art Bell:  
 That's right.

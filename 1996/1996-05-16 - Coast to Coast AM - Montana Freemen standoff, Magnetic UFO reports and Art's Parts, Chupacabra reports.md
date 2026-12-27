@@ -2174,16 +2174,16 @@ And we keep coming back until we learn all our lessons. And evidently there was 
 kind of like kind of like flunking in school.
 
 [02:31:32] Caller 38 (Sierra):  
-What that or almost like a computer glitch? I don't know. I don't know. But I just remember I was really sad at having to go, and then my next memory was being in my mother's womb before I was born, and I remember the safeness, the security. Like the other lady that briefly spoke about the light. It was a pinkish color. I don't remember hearing anything when I was there in the womb, but but I remember the delivery. I remember the bright lights. I even remember them wheeling me out beside my mother in the hospital in the particular room because I'm 47 now, so it's quite a few years ago. But I can tell you what the bed was like. In fact, I me and my mother went back about five years ago. My mother and I, I should say, and we went to the hospital where I was born. And I knew exactly, exactly the room we were in, the room number, and this isn't anything my mother discussed with me. It's
+What that or almost like a computer glitch? I don't know. I don't know. But I just remember I was really sad at having to go, and then my next memory was being in my mother's womb before I was born, and I remember the safeness, the security. Like the other lady that briefly spoke about the light. It was a pinkish color. I don't remember hearing anything when I was there in the womb, but but I remember the delivery. I remember the bright lights. I even remember them wheeling me out beside my mother in the hospital in the particular room because I'm 47 now, so it's quite a few years ago. But I can tell you what the bed was like. In fact, I me and my mother went back about five years ago. My mother and I, I should say, and we went to the hospital where I was born. And I knew exactly, exactly the room we were in, the room number, and this isn't anything my mother discussed with me.
 
 [02:32:37] Art Bell:  
-Amazing.
+It's amazing.
 
 [02:32:38] Caller 38 (Sierra):  
-and it's just something I've lived with since I was just a toddler and was able to reason and think.
+And it's just something I've lived with since I was just a toddler and was able to reason and think, that I've known of it.
 
 [02:32:44] Art Bell:  
-That I would, I would think, I would think such knowledge. Thank you. Would shape your entire life if you had memories of yourself prior to conception. Can you imagine how that would shape your whole view of life and your time on Earth? That's a remarkable story. I don't know what to say about that. Can any of the rest of you actually remember a time prior to birth, prior to conception? Yikes! In a soul hotel with windows, a rounded top, beautiful lights below, sort of a pre-soul place. No, not a pre-soul place. That is a soul pre-birth place, pre-conception location, waiting room, whatever. We'll be back.
+I would, I would think, I would think such knowledge (thank you) would shape your entire life if you had memories of yourself prior to conception. Can you imagine how that would shape your whole view of life and your time on Earth? That's a remarkable story. I don't know what to say about that. Can any of the rest of you actually remember a time prior to birth, prior to conception? Yikes! In a soul hotel with windows, a rounded top, beautiful lights below, sort of a pre-soul place. No, not a pre-soul place. That is a soul pre-birth place, pre-conception location, waiting room, whatever. We'll be back.
 
 [02:34:10] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

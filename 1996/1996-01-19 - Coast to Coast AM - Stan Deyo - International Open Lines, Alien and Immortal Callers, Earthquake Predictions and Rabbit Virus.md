@@ -3603,10 +3603,16 @@ Exactly, various bank accounts around United States. But anyway.
 One thing I'm curious about, and that is, you married them. At some point, didn't they notice that you didn't seem to be getting any older?
 
 [03:00:58] Caller 32 (Gabriella):  
-Yes, they did, and Art, it was harder to explain it to friends and business partners. And what I ended up doing was just wearing a scarf and sunglasses. And you know, I guess the best explanation was kind of pulled a Jackie Kennedy type of thing, where I covered my face a lot. Do
+Yes, they did, and Art, it was harder to explain it to friends and business partners. And what I ended up doing was just wearing a scarf and sunglasses. And you know, I guess the best explanation would be kind of pulled a Jackie Kennedy type of thing, where I-
+
+[03:01:17] Art Bell:  
+Mm.
+
+[03:01:17] Caller 32 (Gabriella):  
+Covered my face a lot.
 
 [03:01:19] Art Bell:  
-You have any idea what made you immortal?
+Do you have any idea what made you immortal?
 
 [03:01:23] Caller 32 (Gabriella):  
 I don't. That's the part that I I I want to. I'm trying to learn more about. I as I said before, I went into some sort of journey. I can I know that my soul or whatever it was in me went on a personal journey of some sort, and I came back with a message of some sorts. I really can't say, but I can tell you that there are other beings out there, and they're that are like myself.
