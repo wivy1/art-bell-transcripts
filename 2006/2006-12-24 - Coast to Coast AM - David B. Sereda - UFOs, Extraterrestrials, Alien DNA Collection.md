@@ -384,7 +384,7 @@ They are they're hovering. They're watching over us. And I often wonder, and thi
 Well, David, look, pull yourself back from the planet and look down on Earth as perhaps an alien would, and you tell me: what do you think would be more dangerous to the planet-a bunch of big, mostly plant-eating and some meat-eating giant trionosaurus whatevers-or what we're doing to the planet right now? Which is more dangerous to the planet?
 
 [00:53:51] David B. Sereda:  
-You know, it's really terrible to say this, but we are. I mean, it's what we're choosing to do right now, and I really believe most people, if we, if the corporations made it attainable for them to have a sustainable home that's running on solar power and wind power, and in one day, you know, helium three fusion, you know, fuel cells, they would do it. But the problem is they're not going to go very far out of their way to do that. I mean, I use energy saving light bulbs. I ride my bicycle when I can. I have a 40 mile per gallon car, but that even that is not enough. If the population doubles and you have these hybrids out there that are reducing emissions by even 50%, we're still not there.
+You know, it's really terrible to say this, but we are. I mean, it's what we're choosing to do right now, and I really believe most people, if we, if the corporations made it attainable for them to have a sustainable home that's running on solar power and wind power, and in one day, you know, helium-3 fusion, you know, fuel cells, they would do it. But the problem is they're not going to go very far out of their way to do that. I mean, I use energy saving light bulbs. I ride my bicycle when I can. I have a 40 mile per gallon car, but that even that is not enough. If the population doubles and you have these hybrids out there that are reducing emissions by even 50%, we're still not there.
 
 [00:54:32] Art Bell:  
 We're still not there. Anyway, David, if they threw a rock at the dinosaurs, what are they going to toss at us?
@@ -398,7 +398,7 @@ David, are you aware of this story of the hacker in England who hacked his way i
 Now I have no way of knowing whether that's true or not, but what if it is? Maybe we are looking for a way out, a way for humanity to continue if the worst should occur.
 
 [00:55:50] David B. Sereda:  
-Yeah, I think that you know maybe if we can seed chlorophyll on Mars, there's talk about the moon because the moon is is got the largest inventory of helium three, which was is the most energetic of all nuclear fuels. It's found in moon dust abundantly. 9 grams of helium three can produce the energy equivalent of 1,000 barrels of oil, and if you set up moon bases and mine helium three, and you could you know, cause it to undergo a successful fusion reaction, and you could, you know, you could set up a base there. I mean, it wouldn't be a very good lifestyle, really.
+Yeah, I think that you know maybe if we can seed chlorophyll on Mars, there's talk about the moon because the moon is is got the largest inventory of helium-3, which was is the most energetic of all nuclear fuels. It's found in moon dust abundantly. 9 grams of helium-3 can produce the energy equivalent of 1,000 barrels of oil, and if you set up moon bases and mine helium-3, and you could you know, cause it to undergo a successful fusion reaction, and you could, you know, you could set up a base there. I mean, it wouldn't be a very good lifestyle, really.
 
 [00:56:24] Art Bell:  
 No, it wouldn't, David. And if we cannot, in the process of its death, save our own planet, then what in the world are we doing, going to either our own moon or Mars or beyond? And what gives us any any hope whatsoever that we're going to do any better anywhere else?
@@ -751,7 +751,7 @@ Well, you know, there's people out there who don't believe that any of this is h
 Yeah, I've got this feeling that when people have on rubber boots that are up to their hips and the water has reached up to their knees and they're wading around, there'll still be people out there saying this is a bunch of meanwhile, you know.
 
 [01:43:05] David B. Sereda:  
-Well, because they don't want to face it. I mean, we had Proposition eighty seven in California, the most progressive state in you know sustainable technologies. It failed, and why? Because the oil companies spent a fortune $150 million in commercials to fight it. And you know, if you gave me $150 million to invest in helium three fusion, you know, breakthroughs in solar panels and these sort of things, I mean, we could progress so rapidly.
+Well, because they don't want to face it. I mean, we had Proposition eighty seven in California, the most progressive state in you know sustainable technologies. It failed, and why? Because the oil companies spent a fortune $150 million in commercials to fight it. And you know, if you gave me $150 million to invest in helium-3 fusion, you know, breakthroughs in solar panels and these sort of things, I mean, we could progress so rapidly.
 
 [01:43:32] Art Bell:  
 Okay, I've got a lot of people that want to talk to you.
@@ -1318,7 +1318,7 @@ And well, the oh wow, thank you, but the oh wow is on my side to be honored to j
 I second that. I want to know myself, caller. Thank you very much. What is the latest update on cold fusion? Last I heard, it went to Europe and they're working on it. What's going on?
 
 [02:36:38] David B. Sereda:  
-Well, the caller is actually calling about helium three fusion. It's not cold fusion. It's helium three is far more energetic than deuterium deuterium cold fusion, it produces 18 million electron volt energy charges per fusion, whereas cold fusion is producing 3.67.
+Well, the caller is actually calling about helium-3 fusion. It's not cold fusion. It's helium-3 is far more energetic than deuterium deuterium cold fusion, it produces 18 million electron volt energy charges per fusion, whereas cold fusion is producing 3.67.
 
 [02:36:55] Art Bell:  
 Nevertheless, do you have any update on cold fusion?

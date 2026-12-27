@@ -833,7 +833,7 @@ Military plans.
 Military plans.
 
 [01:16:02] Art Bell:  
-I take it wasn't to collect helium three. The military probably had something else in mind.
+I take it wasn't to collect helium-3. The military probably had something else in mind.
 
 [01:16:06] Charles Proser:  
 They wanted to base nuclear weapons on the moon.

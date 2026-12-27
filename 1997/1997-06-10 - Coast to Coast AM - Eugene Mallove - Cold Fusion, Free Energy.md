@@ -602,16 +602,16 @@ Exactly, and there can be no mistake when you have water flowing through a hot o
 What occurs?
 
 [01:16:26] Eugene Mallove:  
-Well, a whole host of things occurred. To ask what is cold fusion is about the same as asking what is chemistry at the beginning of chemistry. If you were to say what is chemistry in the beginning of, let's say, the 19th century, you know, it would be like asking for an encyclopedia. We are seeing aren't just the tip of an iceberg. In one instance, some excellent Japanese work and American work by the naval Navy people at the Naval Surface Weapons Center in California, China Lake, they have seen helium as a production. Professor Arata in Japan, who by the way was one of their original hot fusion people, now firmly in the cold fusion camp, he has seen in recent excellent publications helium four produced, or that is the ordinary form of helium that you find in toy balloons, and another form of helium called helium three, which is extremely rare on Earth. So when you see it in an experiment, you know, my God, we're producing a new element from hydrogen.
+Well, a whole host of things occurred. To ask what is cold fusion is about the same as asking what is chemistry at the beginning of chemistry. If you were to say what is chemistry in the beginning of, let's say, the 19th century, you know, it would be like asking for an encyclopedia. We are seeing aren't just the tip of an iceberg. In one instance, some excellent Japanese work and American work by the naval Navy people at the Naval Surface Weapons Center in California, China Lake, they have seen helium as a production. Professor Arata in Japan, who by the way was one of their original hot fusion people, now firmly in the cold fusion camp, he has seen in recent excellent publications helium-4 produced, or that is the ordinary form of helium that you find in toy balloons, and another form of helium called helium-3, which is extremely rare on Earth. So when you see it in an experiment, you know, my God, we're producing a new element from hydrogen.
 
 [01:17:32] Art Bell:  
-So in other words, in the process of cold fusion, they're finding helium three
+So in other words, in the process of cold fusion, they're finding helium-3
 
 [01:17:37] Eugene Mallove:  
-And helium four
+And helium-4
 
 [01:17:38] Art Bell:  
-And helium four,
+And helium-4,
 
 [01:17:39] Eugene Mallove:  
 But also in these Patterson cells and in other cells, such as Professor Dash in Oregon, and Doctor Mizuno in Japan, and a number of other people we could cite, they are seeing the changes in heavy metals. Now, in the case of the Patterson cell, where you have metal coating these plastic beads, what you get are changes in the thin metal, which have been looked at by Doctor Miley of Nuclear Engineering at the University of Illinois, and they find dramatic changes. They are quite akin in a way to fission, but one important difference: they are not radioactive.
@@ -1856,7 +1856,7 @@ Yes.
 It turns into something.
 
 [02:49:40] Art Bell:  
-Uh-huh. He talked about helium three and four.
+Uh-huh. He talked about helium-3 and 4.
 
 [02:49:44] Caller 18 (Dan):  
 Well, that was in the fusion process.
