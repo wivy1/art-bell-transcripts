@@ -1319,7 +1319,7 @@ All right. What do you know, Randolph, about - anybody or anything - inside the 
 Uh, Yeah. And there's quite a story to that:
 
 [01:41:39] Randolph Winters:  
-Just quickly since we're at the top of the hour, the Pleiadians tell us there are - three societies - living inside of the Earth, all technically quite more advanced than we are, and they've represented a threat to our US ever since they've learned about them back in the '40s. So we have three societies living in under ground facilities on our Earth they've told us about. Ah, some of 'em have ET's in them, some of 'em are humans just like ourselves living here that are far more advanced.
+Just quickly since we're at the top of the hour, the Pleiadians tell us there are - three societies - living inside of the Earth, all technically quite more advanced than we are, and they've represented a threat to our US ever since they've learned about them back in the '40s. So we have three societies living in underground facilities on our Earth they've told us about. Ah, some of 'em have ET's in them, some of 'em are humans just like ourselves living here that are far more advanced.
 
 [01:42:16] Art Bell:  
 All right.

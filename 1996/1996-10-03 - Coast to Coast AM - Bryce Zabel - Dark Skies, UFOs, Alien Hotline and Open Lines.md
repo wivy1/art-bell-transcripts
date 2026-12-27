@@ -3929,7 +3929,7 @@ Off. Thank you. How are you?
 I am fine.
 
 [03:09:46] Caller 50:  
-Ah, terrific show for this hour of the morning. I don't know how you do it, but in any event, I wanted to mention something to you, if I might. I've been trying to get into talk to you. Are you familiar with Doctor? Let me put it this way: Are you familiar with, or have you ever read the book, The Hollow Earth?
+Ah, terrific show for this hour of the morning. I don't know how you do it, but in any event, I wanted to mention something to you, if I might. I've been trying to get in to talk to you. Are you familiar with Doctor? Let me put it this way: Are you familiar with, or have you ever read the book, The Hollow Earth?
 
 [03:10:09] Art Bell:  
 Oh yes.

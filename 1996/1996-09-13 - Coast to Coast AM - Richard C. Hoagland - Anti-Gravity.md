@@ -254,7 +254,7 @@ In other words, that was normally occurring.
 You got it. Okay. "The transition temperature T measured was around 92 Kelvin with a width of 0.7 degrees Kelvin." That's important. In other words, 92 Kelvin is pretty damn high, well within liquid nitrogen. "The superconducting ceramic disk revealed a weak, but clearly detectable, shielding effect against the gravitational force at the temperatures from 20 to 70 degrees Kelvin. The sample" now this is with the disk just sitting there, doing nothing. The sample with the initial weight of 5.5 grams was found to lose about 0.05% of its weight when placed over the levitating disk without any rotation.
 
 [00:45:48] Art Bell:  
-Okay now, let me under stand this. The piece of glass placed above the levitating disk weighed suddenly less than it had weighed before.
+Okay now, let me understand this. The piece of glass placed above the levitating disk weighed suddenly less than it had weighed before.
 
 [00:45:58] Richard C. Hoagland:  
 When the disk was levitating.

@@ -538,7 +538,7 @@ The second power line goes right to the white building where the cop lives.
 Oh.
 
 [00:29:34] Preston Nichols:  
-And we believe it goes under ground from those buildings. Now, I was also going to mention is there are some cement buildings on top of what we call Radar Hill, where the radar tower is and the computer center is, which is physically part of the underground. And if you put your ears up against the cement walls, you'll hear like machinery running.
+And we believe it goes underground from those buildings. Now, I was also going to mention is there are some cement buildings on top of what we call Radar Hill, where the radar tower is and the computer center is, which is physically part of the underground. And if you put your ears up against the cement walls, you'll hear like machinery running.
 
 There are pipes that stick up out of the ground that I've dropped a microphone down, and you'll hear the whine of a turbine and the grinding of some sort of fan. Now, for a derelict station, what is the machinery that we hear running?
 
