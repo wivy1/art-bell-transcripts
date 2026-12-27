@@ -717,7 +717,7 @@ Ah, perhaps, but remember that even laser energy loses power, so to speak. The f
 Doctor, I have a question for you with regard to lasers. I understand how radio propagates. For example, when you transmit, we're using some sort of a beam antenna or even a satellite or a dish as a reflector. You transmit a main lobe, and then you have side lobes as well. That's true at RF frequencies. Is that true for laser projection as well?
 
 [01:56:57] Doug Beason:  
-Well, that's very insightful. Yes, it is. But lobes are very, very small because the lobes are really dependent upon the size of the wavelength. As it turns out, laser wavelengths are ten thousand to a hundred times thousand to a hundred thousand times smaller than RF wavelengths, and as a result, those lobes are going to be on the same order, very small. So you do get side lobes, but they're just infinitesimally small, and in fact,
+Well, that's very insightful. Yes, it is. But the lobes are very, very small because the lobes are really dependent upon the size of the wavelength. As it turns out, laser wavelengths are 10,000 to a hundred times thousand- to 100,000 times smaller than RF wavelengths, and as a result, those lobes are going to be on the same order, very small. So you do get side lobes, but they're just infinitesimally small, and in fact,
 
 [01:57:26] Art Bell:  
 And not dangerous compared to the main lobe.

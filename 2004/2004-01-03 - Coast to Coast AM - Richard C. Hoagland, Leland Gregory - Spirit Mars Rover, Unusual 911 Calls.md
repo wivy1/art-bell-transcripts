@@ -3766,28 +3766,49 @@ Well,
 And it's like here they are in the nut category, but
 
 [02:20:48] Art Bell:  
-Yeah, some of life's absolutely most painful moments really are funny. Yeah. And for him, obviously, it was frustrating, painful, and probably just like the worst day he ever had. I mean, oh, I only gag, but still. Still. And what made that funny was the frustration in his gagged lips. Right. It that came through real clearly how frustrated he was, and I think that's what made that is kind of
+Yeah, some of life's absolutely most painful moments really are funny. Yeah. And for him, obviously, it was frustrating, painful, and probably just like the worst day he ever had. I mean, oh, I only gag, but still. Still. And what made that funny was the frustration in his gagged lips.
+
+[02:21:09] Leland Gregory:  
+Right.
+
+[02:21:10] Art Bell:  
+It- that came through real clearly,
+
+[02:21:13] Leland Gregory:  
+Uh-huh.
+
+[02:21:13] Art Bell:  
+How frustrated he was, and I think that's what made it funny.
 
 [02:21:17] Leland Gregory:  
-What's funny because hearing just complaining, all mudd.
+That is kind of what's funny because you hear him just complaining, "Almond!"
 
 [02:21:24] Art Bell:  
-Now, see how did that one reach you? Do you recall? Was it an internet a nine one one dispatcher?
+Now, see how did that one reach you? Do you recall? Was it an internet drift to you, or what?
+
+[02:21:27] Leland Gregory:  
+It was a 911- a 911 dispatcher.
 
 [02:21:30] Art Bell:  
-Oh, it was a nine one one. Yeah.
+Oh, it was a 911-
+
+[02:21:31] Leland Gregory:  
+Yeah.
+
+[02:21:32] Art Bell:  
+Dis-
 
 [02:21:32] Leland Gregory:  
 Almost all the ones from the original CD, Wacky Nine One One, came from dispatchers.
 
 [02:21:39] Art Bell:  
-How many people like, of course, of all places to have it happen, Katie Couric? But how many people do you run into like that?
+How many people like, of course, of all places to have it happen, Katie Couric? But how many people do you run into like that? Who-
 
 [02:21:46] Leland Gregory:  
-That don't that don't think it's funny.
+That don't wa- that don't think it's funny?
 
 [02:21:48] Art Bell:  
-Well, what what a universe of people. 99.9% will think it's a riot, but just that one tenth one percent.
+Well, what a universe of people. 99.9% will think it's a riot, but just that one tenth one percent.
 
 [02:21:54] Leland Gregory:  
 Yeah,

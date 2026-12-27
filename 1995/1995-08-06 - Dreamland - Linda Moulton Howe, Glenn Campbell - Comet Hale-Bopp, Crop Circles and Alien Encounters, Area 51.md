@@ -483,13 +483,19 @@ Well, you can afford it, perhaps. We can just give it a try.
 Well, have you? I take it that during the time it was legal for you to do so, you have.
 
 [00:45:21] Glenn Campbell:  
-Well, I've certainly been up there hundred hundred times, perhaps
+Well, I've certainly been up there a hundred times, perhaps.
 
 [00:45:24] Art Bell:  
-A hundred times,
+A hundred times?
 
 [00:45:24] Glenn Campbell:  
-And never seen anything aside from some big aircraft, which perhaps I wasn't supposed to see. Big aircraft. This is among other things, Area 51 has been where we keep our Russian arsenal, the aircraft that we have purloined in various ways from the Soviets. Our Red Hat Squadron, as it's called.
+And never seen anything aside from some MiG aircraft, which perhaps I wasn't supposed to see.
+
+[00:45:33] Art Bell:  
+MiG aircraft?
+
+[00:45:33] Glenn Campbell:  
+I've never- this is, among other things, Area 51 has been where we keep our Russian arsenal, the aircraft that we have purloined in various ways from the Soviets. Our Red Hat Squadron, as it's called.
 
 [00:45:46] Art Bell:  
 No, I didn't know that.

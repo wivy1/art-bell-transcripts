@@ -812,19 +812,31 @@ When I asked her this specifically, she said, "Well, when did you predict this?"
 Sean, how much do we know about red mercury? In other words, by what percentage would it intensify a nuclear? Let's say we had a one kiloton nuclear briefcase type bomb. How much difference in kill power would this red mercury make?
 
 [01:20:52] Sean David Morton:  
-A nuclear suitcase bomb could technically take out approximately square mile with a kill factor of anywhere between, I would say maybe one hundred and one hundred fifty thousand people.
+A nuclear suitcase bomb could technically take out approximately square mile with a kill factor-
+
+[01:21:01] Art Bell:  
+Sounds right.
+
+[01:21:01] Sean David Morton:  
+Of anywhere between, I would say maybe one hundred and hundred fifty thousand people.
 
 [01:21:06] Art Bell:  
 Sounds about right.
 
 [01:21:06] Sean David Morton:  
-Whereas something pumped up with red mercury would take out a 3-mile radius with a kill factor of two hundred and fifty to five hundred thousand.
+Whereas something pumped up with red mercury would take out a 3-mile radius with a kill factor of two fifty to 500,000.
 
 [01:21:14] Art Bell:  
 Well, that's a big change.
 
 [01:21:17] Sean David Morton:  
-It's a big pump, and of course, what it does is that then, if the stuff gets into, and of course, if they explode one of these things next to a nuclear facility,
+It's a big- it's a big pump,
+
+[01:21:17] Art Bell:  
+Yeah, that's a really big change, yeah.
+
+[01:21:18] Sean David Morton:  
+And of course, what it does is that then, if the stuff gets into, and of course, if they explode one of these things next to a nuclear facility,
 
 [01:21:25] Art Bell:  
 Is it does the red mercury, if you know the technical details, actually enhance the size of the blast, or does it enhance the spread of radiation from it?
