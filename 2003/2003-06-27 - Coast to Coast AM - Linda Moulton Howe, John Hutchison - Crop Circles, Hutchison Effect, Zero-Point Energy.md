@@ -532,10 +532,16 @@ Stuff floating in the air, like pistols, and I think it was pistols. And
 You floated a gun?
 
 [00:55:55] John Hutchison:  
-Of course. Huh. I know it sounds nuts, crazy. That's
+Of course.
+
+[00:55:56] Art Bell:  
+Huh!
+
+[00:55:56] John Hutchison:  
+I know it sounds nuts, crazy-
 
 [00:55:58] Art Bell:  
-Probably what got you raided.
+That's probably what got you raided.
 
 [00:56:00] John Hutchison:  
 Oh, that was back in 1980. I got raided in 2002 when I was doing a special for Griffin Film Productions.

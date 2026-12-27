@@ -1473,30 +1473,54 @@ Well, it's hard to say. You know, science is based on reproducibility, and thing
 Well, they don't make rational statements about it.
 
 [01:47:32] Michio Kaku:  
-Oh yeah. Well, what we try to do is try we try to recreate like a detective a detective story is based on a crime and the crime happens only once is not reproducible, and we try to fill in the gaps. And that is where scientists or science is at its weakest. Science science is at its strength when we have reproducible results. So when we take a gas, we take a rock, we can pulverize it, analyze it, heat it up, sure, again and again and again, the laws of physics don't change in Russia. They don't change in the United States, and that's how we know so much about materials. But when we look at crimes and when we look at the Big Bang and things that happen once, then we're a little bit at a loss because we can't play with it. We have to reconstruct the scene of the crime. We have to infer and use indirect evidence to sort of piece things together. And when it comes to prophecies and when it comes to spirituality and religion, this is where we're also a little bit at a loss because it's hard to capture an angel in a laboratory. We can't study an angel in a laboratory. That doesn't mean that angels don't exist. It just means that we're at a loss because we don't have the data available to us, reproducible on demand. You see, so science has limits, and the limits of science is basically what is reproducible, and this is where predictions of the future were a little bit at a loss because, well, there are some scientists who think that perhaps there could be something called precognition, but the thing is you can't bottle it, you can't put it in a laboratory and measure it on demand. 
+Oh yeah. Well, what we try to do is try we try to recreate like a detective a detective story is based on a crime and the crime happens only once is not reproducible, and we try to fill in the gaps. And that is where scientists or science is at its weakest. Science science is at its strength when we have reproducible results. So when we take a gas, we take a rock, we can pulverize it, analyze it, heat it up,
 
-In other words, if I had a psychic who could tell me tomorrow's events in detail, like tomorrow's headlines, the headlines of next week, letter for letter, word for word, then I'd be convinced, okay? But it's difficult to do that because that would be a reproducible event.
+[01:47:59] Art Bell:  
+Sure.
+
+[01:47:59] Michio Kaku:  
+Again and again and again, the laws of physics don't change in Russia. They don't change in the United States, and that's how we know so much about materials. But when we look at crimes and when we look at the Big Bang and things that happen once, then we're a little bit at a loss because we can't play with it. We have to reconstruct the scene of the crime. We have to infer and use indirect evidence to sort of piece things together. And when it comes to prophecies and when it comes to spirituality and religion, this is where we're also a little bit at a loss because it's hard to capture an angel in a laboratory. We can't study an angel in a laboratory. That doesn't mean that angels don't exist. It just means that we're at a loss because we don't have the data available to us, reproducible on demand. You see, so science has limits, and the limits of science is basically what is reproducible, and this is where predictions of the future were a little bit at a loss because, well, there are some scientists who think that perhaps there could be something called precognition, but the thing is you can't bottle it, you can't put it in a laboratory and measure it on demand. 
+
+In other words, if I had a psychic who could tell me tomorrow's events in detail, like tomorrow's headlines, the headlines of next week, letter for letter, word for word, then I'd be convinced, okay? But it's difficult to do that because that would be a reproducible event. And-
 
 [01:49:19] Art Bell:  
-Well, if you guys did get an angel, I wouldn't give two cents for its welfare. Well,
+Well, if you guys did get an angel,
+
+[01:49:22] Michio Kaku:  
+Mm-hmm.
+
+[01:49:22] Art Bell:  
+I wouldn't give two cents for its welfare. I mean-
 
 [01:49:26] Michio Kaku:  
-If you saw the movie E.T., the first thing that the scientists wanted to do the ET was
+Well, if you saw the movie E.T., the first thing that the scientists wanted to do to E.T. was
 
 [01:49:32] Art Bell:  
-Dissect it and take
+Absolutely.
 
-[01:49:34] Michio Kaku:  
-It apart,
+[01:49:32] Michio Kaku:  
+Dissect it and take it apart, and-
 
 [01:49:34] Art Bell:  
 Rip that sucker apart, and let's see what makes it tick.
 
 [01:49:37] Michio Kaku:  
-Right. So that was not a very flattering portrayal of scientists in that
+Right. So that was not a very flattering portrayal of scientists in that movie E.T.
 
 [01:49:41] Art Bell:  
-Movie. All right. Here's something that should concern us today. We all talked about the weather, apparent climate change that's underway right now. Obviously, there would be thinking about efforts to remediate the change or even control the weather. Do you suppose that's going on right now, or will be shortly?
+Uh-huh. All right. Here's something that should concern us today. We all talked about the weather, apparent climate change
+
+[01:49:50] Michio Kaku:  
+Mm-hmm.
+
+[01:49:50] Art Bell:  
+That's underway right now. Obviously, there would be thinking about efforts to remediate the change or even control the weather.
+
+[01:50:00] Michio Kaku:  
+Mm-hmm.
+
+[01:50:01] Art Bell:  
+Do you suppose that's going on right now, or will be shortly?
 
 [01:50:05] Michio Kaku:  
 Well, a Type One civilization, by definition, could control or manipulate the weather because they control planetary forces. But we are maybe 100 years away from attaining Type One status. You can just do the math on a sheet of paper. We don't have the energy output to do that, which means that we're going to be at the mercy of a lot of climate change into the next decade without the ability to change it.

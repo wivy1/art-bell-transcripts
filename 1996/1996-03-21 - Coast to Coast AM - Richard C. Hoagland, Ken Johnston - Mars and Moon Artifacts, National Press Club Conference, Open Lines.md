@@ -1248,19 +1248,31 @@ This is Leonard's little sister.
 Is this Art?
 
 [01:59:56] Art Bell:  
-Yes. Turn your radio off, dear. Okay. Or tell Leonard to one of the two.
+Yes. Turn your radio off, dear.
+
+[01:59:59] Caller 4 (Leonard's little sister):  
+Okay-
+
+[01:59:59] Art Bell:  
+Or tell Leonard to, one of the two.
 
 [02:00:00] Caller 4 (Leonard's little sister):  
-Okay. Well, that's a pseudonym for.
+Okay. Well, that's a pseudonym for-
 
 [02:00:04] Art Bell:  
-You still got it on. If you don't turn that radio off, I'm going to have
+You've still got it on.
+
+[02:00:05] Caller 4 (Leonard's little sister):  
+You know, someone else. But-
+
+[02:00:06] Art Bell:  
+If you don't turn that radio off, I'm going to have to leave the line.
 
 [02:00:08] Caller 4 (Leonard's little sister):  
-To lead line. Okay, I was just listening the other day. The Christian that called you, and the reason the Christians try to talk to you with scripture is so that you'll understand what the Bible means. Well,
+It's off, it's off, it's off. Okay, I was just listening the other day. The Christian that called you, and the reason the Christians try to talk to you with scripture is so that you'll understand what the Bible means. And-
 
 [02:00:21] Art Bell:  
-That's fine, but that is one of my ground rules on this program.
+Well, that's fine, but that is one of my ground rules on this program.
 
 [02:00:24] Caller 4 (Leonard's little sister):  
 I know, I know. I love to hear you talk about the cats, and I think you're a wild and witty guy. But there's connections between Richard C. Hoagland, what he's saying about space,

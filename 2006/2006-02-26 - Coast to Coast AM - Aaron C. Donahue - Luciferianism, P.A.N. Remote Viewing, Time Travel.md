@@ -2036,16 +2036,28 @@ No comment.
 Yeah, I'm not going to. I'm not going to comment on his work, but I can tell you that there's a lot of holes. But I'm. I'm. I'm not here to denigrate other people or to make them look bad. I just wanted everyone to join together and kind of help out this planet problem we have.
 
 [02:19:55] Art Bell:  
-A lot of people asking about 6/6/06. six.
+A lot of people asking about 6/6/06.
 
 [02:19:58] Aaron C. Donahue:  
 Nothing.
 
 [02:20:00] Art Bell:  
-Not it. Just
+Nada. Just-
 
 [02:20:01] Aaron C. Donahue:  
-Nothing. Zero. I don't feel it. Don't see it. It's not in my records.
+Nothing.
+
+[02:20:01] Art Bell:  
+Just-
+
+[02:20:01] Aaron C. Donahue:  
+Zero. I don't feel it.
+
+[02:20:02] Art Bell:  
+Yeah.
+
+[02:20:02] Aaron C. Donahue:  
+Don't see it. It's not in my records.
 
 [02:20:03] Art Bell:  
 All right, west of the Rockies.

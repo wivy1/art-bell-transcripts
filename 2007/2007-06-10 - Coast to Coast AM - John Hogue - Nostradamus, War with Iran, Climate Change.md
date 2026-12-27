@@ -659,13 +659,13 @@ With atomic weapons,
 Almost a certainty.
 
 [01:29:16] John Hogue:  
-So, but but underneath all that, when I tried to explain, I do a lot of background explanation to these. Like in a radio show, I'm giving you kind of the point of the spear, which is the way it has to be in this idiom. But in the book, I spend 70,000 words of history and tying in prophecy to see how we kind of potentially can get to this future and how we can undermine it from happening. I'm definitely feeling like this book is my version, if you will, of trying to rightly interpret Pharaoh's dream to prevent a problem. I mean, it's a little bit like Joseph was asked to interpret the Pharaoh's dreams about a coming apocalyptic time. He interpreted that that there was some dry droughts coming that the grain should be. It basically gave him a preventative solution. And the first thing that that I think incumbent upon people who are involved in prophecy is to risk the calumny that they get from putting these things out. And
+So, but but underneath all that, when I tried to explain, I do a lot of background explanation to these. Like in a radio show, I'm giving you kind of the point of the spear, which is the way it has to be in this idiom. But in the book, I spend 70,000 words of history and tying in prophecy to see how we kind of potentially can get to this future and how we can undermine it from happening. I'm definitely feeling like this book is my version, if you will, of trying to rightly interpret Pharaoh's dream to prevent a problem. I mean, it's a little bit like Joseph was asked to interpret the Pharaoh's dreams about a coming apocalyptic time. He interpreted that that there was some dry droughts coming that the grain should be. It basically gave him a preventative solution. And the first thing that that I think incumbent upon people who are involved in prophecy is to risk the calumny that they get from putting these things out, and-
 
 [01:30:25] Art Bell:  
-Okay, let's talk about
+Okay, let's talk about-
 
 [01:30:27] John Hogue:  
-The table. Let's change it.
+And say, "Here it's on the table. Let's change it."
 
 [01:30:29] Art Bell:  
 Okay, let's talk about your prophecy with regard to Iran. How it's very short term. You're talking about this summer, very soon.

@@ -3365,10 +3365,10 @@ I, I don't know. I don't done by blacks. You mean?
 Uh huh.
 
 [02:57:10] Caller 38 (Steve):  
-I don't know what percentage I would put on
+I don't know what percentage I would put on that.
 
 [02:57:13] Art Bell:  
-That. Uh huh. All right. Well, thank you very much for the call. You are not exactly what I was looking for, but you're close. This is very interesting that somebody would embrace the concept that they are superior, and cite tests, intelligence tests that have been given, and then and then reject as bad testing when when confronted with the fact that Asians are outscoring whites, or simply attributed to what did he say? Discipline. Discipline. Well, is discipline then a measure of might, as in white is right, or Asian is right. Are we talking about discipline then, as a measure of superiority? A first-time caller line. You're on the air.
+Mm-hmm. All right. Well, thank you very much for the call. You are not exactly what I was looking for, but you're close. This is very interesting that somebody would embrace the concept that they are superior, and cite tests, intelligence tests that have been given, and then and then reject as bad testing when when confronted with the fact that Asians are outscoring whites, or simply attributed to what did he say? Discipline. Discipline. Well, is discipline then a measure of might, as in white is right, or Asian is right. Are we talking about discipline then, as a measure of superiority? A first-time caller line. You're on the air.
 
 [02:58:24] Caller 39:  
 Art Bell.

@@ -2205,25 +2205,25 @@ The sharks that he uses now, he has a company. His sharks are bred specifically 
 All right, good enough. Interesting, very interesting, and I can tell you, if I had terminal cancer, you can bet I'd be out there shopping for cartilage.
 
 [02:11:11] Wayne Green:  
-Well, you'd certainly read the book, and you'd read the Dr. Combi book too. Otherwise, my gosh, I wanted to cover one other thing. You mentioned you know longevity,
+Well, you'd certainly read the book, and you'd read the Dr. Combi book too. Otherwise, my gosh, I wanted to cover one other thing. You mentioned you know longevity.
 
 [02:11:21] Art Bell:  
-And
+Yeah.
 
 [02:11:21] Wayne Green:  
-I mentioned a few of the poisons. I didn't mention chlorine in the water. I didn't mention fluoride in the water. I didn't mention the poisons that we put in through immunization shots, air pollution, and sugar and white flour. Now the things that I add to my diet are flaxseed oil, garlic, and I take about a tablespoon of garlic a day, chopped garlic a day, a teaspoon of cayenne every day, extra minerals, vitamins A, C, and E, and I make sure to get ultraviolet light into my eyes when I go out for my daily walk, without glasses and so forth, and there's a wonderful book on that by again, Doctor William Douglass on the need for getting ultraviolet into your eyes, which we don't in the car and with dark glasses and through the glass in our houses and so forth.
+And I mentioned a few of the poisons. I didn't mention chlorine in the water. I didn't mention fluoride in the water. I didn't mention the poisons that we put in through immunization shots, air pollution, and sugar and white flour. Now the things that I add to my diet are flaxseed oil, garlic, and I take about a tablespoon of garlic a day, chopped garlic a day, a teaspoon of cayenne every day, extra minerals, vitamins A, C, and E, and I make sure to get ultraviolet light into my eyes when I go out for my daily walk, without glasses and so forth, and there's a wonderful book on that by again, Doctor William Douglass on the need for getting ultraviolet into your eyes, which we don't in the car and with dark glasses and through the glass in our houses and so forth.
 
 [02:12:20] Art Bell:  
-Let me ask you about the sun generally, Wayne. I have been doing this program for 13 years, an all-night show. So I'm like a bat, an owl. I'm out at night and generally sleeping during the day, and I rarely see the sun. Bad
+Let me ask you about the sun generally, Wayne. I have been doing this program for 13 years, an all-night show. So I'm like a bat, an owl. I'm out at night and generally sleeping during the day, and I rarely see the sun.
 
 [02:12:39] Wayne Green:  
-News. Bad
+Mm-hmm.
 
 [02:12:39] Art Bell:  
-News.
+Bad news?
 
-[02:12:41] Wayne Green:  
-It is not going to help you. Either get sun or get ultraviolet, and for goodness' sakes, read the Doctor Douglass book on it. Wonderful book on it.
+[02:12:40] Wayne Green:  
+Bad news. It is not going to help you. Either get sun or get ultraviolet, and for goodness' sakes, read the Doctor Douglass book on it. Wonderful book on it.
 
 [02:12:51] Art Bell:  
 Sorry, east of the Rockies. You're on the air with Wayne Green. Where are you, please?

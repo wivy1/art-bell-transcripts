@@ -198,10 +198,16 @@ All right, Steven. Let's get specific. Are you suggesting, and we'll get to moti
 That is exactly what I am suggesting. That these things do not happen by accident. That this is not happening by accident. That there is a design behind it all, and that it is meant to lead us to a particular in a particular direction.
 
 [00:30:13] Art Bell:  
-Okay, well that begs a million questions. So it does. First of all, what the hell are we talking about? Are we talking about subliminal messaging that's occurring? That's
+Okay, well that begs a million questions.
 
-[00:30:24] Steven Jacobson:  
-Part of it.
+[00:30:16] Steven Jacobson:  
+Sure does.
+
+[00:30:16] Art Bell:  
+First of all, what the hell are we talking about? Are we talking about subliminal messaging that's occurring?
+
+[00:30:23] Steven Jacobson:  
+That's part of it. That's part of it.
 
 [00:30:25] Art Bell:  
 Now there's laws against that, you know.
