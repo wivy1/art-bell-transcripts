@@ -5,22 +5,61 @@
 **Topic:** TWA Flight 800  
 
 [00:00:00] Art Bell:  
-All right. I dug this up from the Anomalous. Bless your heart, theanomalous dot com, and we've got it up at `artbell.com` right now. A video that's taken the internet by storm and deservedly so. I guess the Anomalous was chasing links all day, all afternoon, trying to get a copy of it, but there were copyright issues, said they. But good for them; they got it. They got a mirror site, and then we finally found it up. I think on YouTube. This is an alien. It's not really an alien, but it might as well be. I'm going to try and pronounce it. It's a Stygiomedusa gigantea. Maybe I might have got that right. I might not have. It was floating near an ROV in the Gulf of Mexico. It has been seen before, but I don't think we've ever seen this good a picture of it. I don't know what you'd call it, but it's not anything that looks like it comes from Earth. That's for sure. So you can take a look at it if you want. It's up at `artbell.com`, and it'll blow your mind. And then this other item caught my attention today. Hackers say they have exposed unfaithful partners across the world. There's this cheating site, a website Ashley Madison, where you know if you want to cheat on your partner. I guess what happened is somebody hacked into it, and the hackers said, "Look, either you take your site down, stop doing what you're doing, or we're going to dump this data." Well, dump the data. Apparently, they did. They accused people using the site, the owners of deceit, incompetence. Said the company had refused to bow to their demands to close the site, so they took matters into their own hands. And there's a lot of information out there, which includes names, addresses, credit card info, those who were part of it. Whoo! What a mess that's going to be, and what a mess we've got on our hands tonight in two more than one way. By the way, on behalf of Keith Rowland, he is going through some renewal jitters. That's, I guess, the way I would put it. Some of the people who joined, I don't know, like a month ago, are getting notices that they're expired. Don't worry, you're not expired. Well, I mean, maybe they technically think you are. Has something Keith tells me to do with the difference between West Coast time and Greenwich Mean Time, and that's all I know right now. Otherwise, I know. Don't worry. Don't email Keith. He's already having little digital babies. So okay, in a moment we're going to do something awfully serious, and it really, really is awfully serious. I like doing lighter shows, but you know the ultimate the question is: Would our own United States government shoot down a civilian airplane with two hundred and thirty passengers and crew by either in well, not intentionally? You can't even I can't imagine that. Would they do it by mistake, and then cover it up? I guess we're going to find out tonight. A lot of new stuff is going to be here. So, coming next is Bill Birnes, a New York Times best-selling author, the creator, consulting producer, writer, and lead host of History Channel's UFO Hunters, and one of the creators and guest experts on History's Ancient Aliens. He is currently featured as a commentator on Discovery's Unsolved NASA Files and the upcoming REELZ Doctor Feelgood. Birnes' forthcoming books are The Life and Times of Mickey Rooney in October, psychiatric criminology in January, UFO hunters book two in January, and Edison's last invention, the spirit phone, coming this spring. Fascinating stuff. Birnes holds a PhD and a JD. Was a National Endowment for the Humanities fellow, and is co-host of the Dark Matter Digital Network's Future Theater with co-host Nancy Birnes on Monday nights from 10 p.m. Eastern. With him will be Jim Sanders. Just so you know, Jim joined Seal Beach, Orange County Police Department back in 1966, straight out of college. Specialized in accident investigation for a majority of his career, medically retired in 1977, completed his BS degree at Christopher Newport University, Virginia, in 79. Worked in politics, 80 through 85. Ran a primary congressional campaign against John McCain. Was the first executive director of the Virginia Legislative Caucus. Began investigating federal lawlessness because of a conversation he had with Wall Street Journalist in 1986. Soldiers of Misfortune was his first book, co-authored with Mark Sauter, in 82. The Men We Left Behind, 93. The Downing of TWA Flight 800, 1997. Altered Evidence, 2000. First Strike, co-authored Jack Cashill, 2003, co-produced a documentary with Jack Cashill in 2004. Very prolific, huh? Currently working on the definitive book on TWA Flight eight hundred and a second book that will, for the first time, give the factual story of the behind-the-scenes war between White House extremists and a secret American military intelligence unit tracking the communist influence surrounding FDR and the KGB's monitoring of the military intelligence unit. Now, again, to me, the whole thing comes down to: Would we, if we did by mistake, shoot down an aircraft with two hundred and people on it, passengers and crew, would we hide that? Would we cover it up? By the end of this night, I guess you will know. That's what they tell me. So, coming up in a moment, Bill Birnes and TWA Flight 800. Bill Birnes and Jim Sanders. Bill and Jim, welcome to Midnight in the Desert.
+All right. I dug this up from the Anomalous. Bless your heart, theanomalous dot com, and we've got it up at `artbell.com` right now. A video that's taken the internet by storm and deservedly so. I guess the Anomalous was chasing links all day, all afternoon, trying to get a copy of it, but there were copyright issues, said they. But good for them; they got it. They got a mirror site, and then we finally found it up. I think on YouTube. This is an alien. It's not really an alien, but it might as well be. I'm going to try and pronounce it. It's a Stygiomedusa gigantea. Maybe I might have got that right. I might not have. It was floating near an ROV in the Gulf of Mexico. It has been seen before, but I don't think we've ever seen this good a picture of it. I don't know what you'd call it, but it's not anything that looks like it comes from Earth. That's for sure. So you can take a look at it if you want. It's up at `artbell.com`, and it'll blow your mind. And then this other item caught my attention today. Hackers say they have exposed unfaithful partners across the world. There's this cheating site, a website Ashley Madison, where you know if you want to cheat on your partner. I guess what happened is somebody hacked into it, and the hackers said, "Look, either you take your site down, stop doing what you're doing, or we're going to dump this data." Well, dump the data. Apparently, they did. They accused people using the site, the owners of deceit, incompetence. Said the company had refused to bow to their demands to close the site, so they took matters into their own hands. And there's a lot of information out there, which includes names, addresses, credit card info, those who were part of it. Whoo! What a mess that's going to be, and what a mess we've got on our hands tonight in two more than one way. By the way, on behalf of Keith Rowland, he is going through some renewal jitters. That's, I guess, the way I would put it. Some of the people who joined, I don't know, like a month ago, are getting notices that they're expired. Don't worry, you're not expired. Well, I mean, maybe they technically think you are. Has something Keith tells me to do with the difference between West Coast time and Greenwich Mean Time, and that's all I know right now. Otherwise, I know. Don't worry. Don't email Keith. He's already having little digital babies. So okay, in a moment we're going to do something awfully serious, and it really, really is awfully serious. I like doing lighter shows, but you know the ultimate the question is: Would our own United States government shoot down a civilian airplane with two hundred and thirty passengers and crew by either in well, not intentionally? You can't even I can't imagine that. Would they do it by mistake, and then cover it up? I guess we're going to find out tonight. A lot of new stuff is going to be here. So, coming next is Bill Birnes, a New York Times best-selling author, the creator, consulting producer, writer, and lead host of History Channel's UFO Hunters, and one of the creators and guest experts on History's Ancient Aliens. He is currently featured as a commentator on Discovery's Unsolved NASA Files and the upcoming REELZ Doctor Feelgood. Birnes' forthcoming books are The Life and Times of Mickey Rooney in October, psychiatric criminology in January, UFO hunters book two in January, and Edison's last invention, the spirit phone, coming this spring. Fascinating stuff. Birnes holds a PhD and a JD. Was a National Endowment for the Humanities fellow, and is co-host of the Dark Matter Digital Network's Future Theater with co-host Nancy Birnes on Monday nights from 10 p.m. Eastern. With him will be Jim Sanders. Just so you know, Jim joined Seal Beach, Orange County Police Department back in 1966, straight out of college. Specialized in accident investigation for a majority of his career, medically retired in 1977, completed his BS degree at Christopher Newport University, Virginia, in 79. Worked in politics, 80 through 85. Ran a primary congressional campaign against John McCain. Was the first executive director of the Virginia Legislative Caucus. Began investigating federal lawlessness because of a conversation he had with Wall Street Journalist in 1986. Soldiers of Misfortune was his first book, co-authored with Mark Sauter, in 82. The Men We Left Behind, 93. The Downing of TWA Flight 800, 1997. Altered Evidence, 2000. First Strike, co-authored Jack Cashill, 2003, co-produced a documentary with Jack Cashill in 2004. Very prolific, huh? Currently working on the definitive book on TWA Flight eight hundred and a second book that will, for the first time, give the factual story of the behind-the-scenes war between White House extremists and a secret American military intelligence unit tracking the communist influence surrounding FDR and the KGB's monitoring of the military intelligence unit. Now, again, to me, the whole thing comes down to: Would we, if we did by mistake, shoot down an aircraft with 230 people on it, passengers and crew, would we hide that? Would we cover it up? By the end of this night, I guess you will know. That's what they tell me. So, coming up in a moment, Bill Birnes and TWA Flight 800. Bill Birnes and Jim Sanders. Bill and Jim, welcome to Midnight in the Desert.
 
 [00:07:10] William Birnes:  
 Thank you.
 
 [00:07:11] Art Bell:  
-All right, I. You know what? You know what I just did. I just to start us out here, I Googled TWA Flight 800 just to see what. Here's what came up. In 1996, TWA Flight 800 was shot down south of Long Island. The government of the United States, despite the embarrassment of having been caught in court rigging lab tests and lying in its reports is still officially attributing the disaster to a spark in the center fuel tank, while government spokespeople insist the witnesses who saw a missile hit the jumbo jet are all drunks. Anybody want to react to that?
+All right. I-
+
+[00:07:12] Jim Sanders:  
+Good evening.
+
+[00:07:12] Art Bell:  
+You know what? You know what I just did? I just, to start us out here, I Googled TWA Flight 800 just to see what. Here's what came up. In 1996, TWA Flight 800 was shot down south of Long Island. The government of the United States, despite the embarrassment of having been caught in court rigging lab tests and lying in its reports is still officially attributing the disaster to a spark in the center fuel tank, while government spokespeople insist the witnesses who saw a missile hit the jumbo jet are all drunks. Anybody want to react to that?
 
 [00:07:51] Jim Sanders:  
-Well, that's amazingly they managed to sell that to the New York media, and of course the Gray Lady, the New York Times, kind of ran with whatever the FBI sent them, and NBC ran with whatever the NTSB sent them. But to believe that the news media of the United States would believe that New Yorkers-I mean, I'm from the West, so I'm willing to believe a lot about New Yorkers, yeah. They when they see something going up, it's actually something coming down. Yeah, and it was just pathetic, you know. And of course, it went on into to the residue that I got a hold of, and how can a thermite product be glue used by airlines? All
+Well, that's amazingly they managed to sell that to the New York media, and of course the Gray Lady, the New York Times, kind of ran with whatever the FBI sent them, and NBC ran with whatever the NTSB sent them. But to believe that the news media of the United States would believe that New Yorkers-I mean, I'm from the West, so I'm willing to believe a lot about New Yorkers, yeah. They when they see something going up, it's actually something coming down.
+
+[00:08:23] Art Bell:  
+Yeah.
+
+[00:08:23] Jim Sanders:  
+Yeah, and it was just pathetic, you know. And of course, it went on into to the residue that I got a hold of, and how can a thermite, you know, product be glue used by airlines?
 
 [00:08:38] Art Bell:  
-Right, well let us begin at the beginning, and that would be July 17th of '96 when it did go down. And by the way, I want to tell everybody, go to artbell dot com. You're probably already there looking at that sea creature. If you click on the picture of tonight's guests, you will then notice something else loads, and that's going to be two things: two still photographs and a video that you can see now. I, you know, you don't have to be a rocket scientist. I mean, not quite literally, to look at what you guys have presented, particularly the video. Not that it's great quality, but what is there? I mean, clearly shows the trail of a missile going up, not down, not fuel spilling down, and that's the old story I heard. It's something going up to meet that aircraft that then explodes. Well, the human mind does a funny thing when it sees that. It goes, "Well, look at that-a missile, and then an airplane getting destroyed." About right.
+All right, well let us
+
+[00:08:40] Jim Sanders:  
+Yeah.
+
+[00:08:40] Art Bell:  
+Begin at the beginning, and that would be
+
+[00:08:41] Jim Sanders:  
+Yeah.
+
+[00:08:41] Art Bell:  
+July 17th of '96 when it did go down. And by the way, I want to tell everybody, go to artbell dot com. You're probably already there looking at that sea creature. If you click on the picture of tonight's guests, you will then notice something else loads, and that's going to be two things: two still photographs and a video that you can see now. I, you know, you don't have to be a rocket scientist. I mean, not quite literally, to look at what you guys have presented, particularly the video. Not that it's great quality, but what is there? I mean, clearly shows the trail of a missile going up, not down, not fuel spilling down, and that's the old story I heard. It's something going up to meet that aircraft that then explodes. Well, the human mind does a funny thing when it sees that. It goes, "Well, look at that-a missile, and then an airplane getting destroyed." About right?
+
+[00:09:39] Jim Sanders:  
+That's exactly right.
 
 [00:09:39] William Birnes:  
-You're absolutely right. That's what happened. Yeah. This person who shot the video was-it was a beautiful night. The sun was setting. The moon was a crescent moon. I think the Venus was between its points. Beautiful night, and he's filming that. And then all of a sudden, out of the corner of his eye, in a different direction, he sees a contrail, a missile going up.
+You're absolutely right.
+
+[00:09:41] Jim Sanders:  
+Yeah.
+
+[00:09:41] William Birnes:  
+That's what happened. Yeah.
+
+[00:09:43] Jim Sanders:  
+Yeah.
+
+[00:09:44] William Birnes:  
+This person who shot the video was-it was a beautiful night. The sun was setting. The moon was a crescent moon. I think the Venus was between its points. Beautiful night, and he's filming that. And then all of a sudden, out of the corner of his eye, in a different direction, he sees a contrail, a missile going up.
 
 [00:10:03] Jim Sanders:  
 Right.
@@ -28,8 +67,17 @@ Right.
 [00:10:04] William Birnes:  
 And he focuses the camera on that, and he even says it looks like a rocket. And he and his friend are looking at this thing, and then there's an explosion in the distance. And the FBI sees that video, took it from this person, locked it away for 19 years, and it was Jim's ability to wind his way through the system of Freedom of Information Act and mandatory disclosures that eventually pried that video out from the government, and it's sitting right here, and it's declassified.
 
+[00:10:37] Jim Sanders:  
+Yeah.
+
 [00:10:37] Art Bell:  
-Can I ask a question about the video? Yes. Wasn't was it shot upside down?
+Can I ask a question about the video?
+
+[00:10:40] Jim Sanders:  
+Yeah. Yes.
+
+[00:10:41] Art Bell:  
+All right. Wasn't- was it shot upside down?
 
 [00:10:44] Jim Sanders:  
 No, it wasn't shot upside down, but it was shot by the world's worst amateur cameraman.
@@ -38,16 +86,28 @@ No, it wasn't shot upside down, but it was shot by the world's worst amateur cam
 All right. Well, I'm sort of half making a joke. It's not a joke at all. The only way that could not be a missile going up would be if the whole thing was shot upside down, and finally, the camera wasn't drunk, was it?
 
 [00:11:05] Jim Sanders:  
-No, the camera wasn't drunk. And to add to that story, I first picked up on it from a Fox News team that was out on Long Island that night trying to buy that video from the cameraman. God,
+No, the camera wasn't drunk. And to add to that story, I first picked up on it from a Fox News team that was out on Long Island that night trying to buy that video from the cameraman.
 
 [00:11:18] Art Bell:  
-I remember that. I remember the report of that.
+God, I remember that.
+
+[00:11:18] Jim Sanders:  
+As was-
+
+[00:11:19] Art Bell:  
+I remember the report of that.
 
 [00:11:22] Jim Sanders:  
-Right, right, and it actually was bought by someone that we believe was NBC, but we can't prove it. But we do have circumstantial evidence that it was because all these years that I've gone around talking, people swear they actually saw it once, and they were glued to the TV the rest of the night and never showed up again. All
+Right.
+
+[00:11:22] William Birnes:  
+Right.
+
+[00:11:23] Jim Sanders:  
+Right, and it actually was bought by someone that we believe was NBC, but we can't prove it. But we do have circumstantial evidence that it was because all these years that I've gone around talking, people swear they actually saw it once, and they were glued to the TV the rest of the night and never showed up again. And they always wondered what happened.
 
 [00:11:43] Art Bell:  
-Right, right. I hate to do this to you two guys because I've got to. On my Facebook, I announced we were going to do sort of blow open the whole TWA 800 story, and inevitably somebody popped in and wrote, "what's TWA eight hundred? So, you know enough time has gone by, guys, that we've got people who don't even remember this. So tell them where that flight started, who was on it, where it was going.
+All right. Oh, yeah. All right. Now, I hate to do this to you two guys because I've got to. On my Facebook, I announced we were going to do sort of blow open the whole TWA 800 story, and inevitably somebody popped in and wrote, "What's TWA 800?" So, you know enough time has gone by, guys, that we've got people who don't even remember this. So tell them where that flight started, who was on it, where it was going.
 
 [00:12:14] William Birnes:  
 Jim,
@@ -443,16 +503,22 @@ All right. Well, to finish answering the question, did they run over you? In oth
 Yeah, we couldn't put on a First Amendment defense. We were not allowed to defend ourselves, and I already told you about the jury. Yeah, and we couldn't put on a defense. How do you not get convicted?
 
 [00:50:21] William Birnes:  
-You see, what the whole case turned on was: a) there was no conspiracy, since Jim never asked for the residue in the first place; no two like minds conspired to commit a crime. Look,
+You see, what the whole case turned on was: a) there was no conspiracy, since Jim never asked for the residue in the first place; no two like minds conspired to commit a crime. So-
 
 [00:50:33] Art Bell:  
-It's just like somebody mailed me supposed parts from the crashed UFO in Roswell. Remember that
+Look, it's just like somebody mailed me supposed parts from the crashed UFO in Roswell. Remember that?
 
 [00:50:39] William Birnes:  
-Exactly? Right.
+Exactly. Right.
 
 [00:50:40] Art Bell:  
-It's just like that. It's like somebody hands it to you and says, "Okay, check this out for evidence," and then you're doomed.
+It's just like that.
+
+[00:50:41] William Birnes:  
+Exactly.
+
+[00:50:41] Art Bell:  
+It's like somebody hands it to you and says, "Okay, check this out for evidence," and then you're doomed.
 
 [00:50:47] William Birnes:  
 So that's piece one. Then piece two is when Jim and Liz, through their attorneys, go into court and say to the judge, "Well, this was a whole journalistic enterprise, I'm protected under the First Amendment. The judge then goes into contortions to throw out a First Amendment defense and say, "Well, you're really a souvenir hunter. You're not a journalist. You're a souvenir hunter. You're telling somebody to send you souvenirs from a plane crash, and so you get no journalistic defense." So she actually throws First Amendment out of the court. And so once you throw First Amendment out of the court, when you're a journalist, where is your defense? And then she taints the jury pool so nobody believed the government could engage in a conspiracy. So you can see what kind of a trial that was.
@@ -590,7 +656,7 @@ Oh yes,
 You know they act and you know frustratingly nice to each other instead of calling a spade, you know, so to speak. But anyway, they politely told them, hey, that's not what it says. Here's what it says, and they essentially you know give you the middle finger by ignoring it.
 
 [01:01:22] Art Bell:  
-Yeah, I'm familiar with how attorneys are in court. They fight like dogs, and then when they recess for lunch. They buy each other drinks, or you know, lunch or whatever. I've seen that a million times. I'm Art Bell. This is from an airline pilot named Greg. So, Zard has an airline pilot myself, flying the majority of my career in the New York area. Are there any other pilot reports? In other words, other pilots in the area while flying, witnessing the shootdown?
+Yeah, I'm familiar with how attorneys are in court. They fight like dogs, and then when they recess for lunch. They buy each other drinks, or you know, lunch or whatever. I've seen that a million times. I'm Art Bell. This is from an airline pilot named Greg. Says, "Art, as an airline pilot myself, flying the majority of my career in the New York area, are there any other pilot reports?" In other words, other pilots in the area while flying, witnessing the shootdown?
 
 [01:01:56] Jim Sanders:  
 Yeah, two National Guard pilots, Bauer and I can't remember the guy, Myers, Fritz Myers. They were both officers in the National Guard. One saw the backstop missile, and one saw the primary missile. They saw it. You know, those missiles converge on what was Flight 800, and they were so close to it, they had to back their helicopter up. I think it was Apache attack helicopter. Anyway, whatever it was a very sophisticated helicopter. They had to back it up to get out of the way of falling bodies.
@@ -1190,13 +1256,31 @@ Yes, this is Aaron.
 Hi.
 
 [01:45:13] Caller 12 (Aaron):  
-Hi. I want to know what they think of what the repercussions would really be if the truth ever came out. As far as you know, public security, national security, and also I would love to know if you are going to do another Halloween episode this year. I will take my questions off. All
+Hi. I want to know what they think of what the repercussions would really be if the truth ever came out. As far as you know, public security, national security, and also I would love to know if you are going to do another Halloween episode this year.
+
+[01:45:31] Art Bell:  
+Yes.
+
+[01:45:31] Caller 12 (Aaron):  
+I will take my questions off air.
 
 [01:45:33] Art Bell:  
-Right, you'll take your answers. My answer is yes, I will, gentlemen. I'm sorry, gentlemen.
+All right.
+
+[01:45:34] Caller 12 (Aaron):  
+Thank you.
+
+[01:45:34] Art Bell:  
+You'll take your answers. My answer is yes, I will. Gentlemen? I'm sorry, gentlemen.
 
 [01:45:40] Jim Sanders:  
-Yeah. Well, if we get on top of this, you know, if we get to ride the wave. I can't tell you what the result will be, but I can tell you that there will be political turmoil like we haven't seen probably since the Nixon era. And consider that the Nixon era was a college prank in essence-you know, going into the Democrat National Headquarters. And here we have 230 people that got taken out, and in our civil rights front over, and little minor things like that. So only if we manage to ride that wave will you see that. But if you do, it will be stupendous.
+Yeah. Well, if we get on top of this, you know, if we get to ride the wave. I can't tell you what the result will be, but I can tell you that there will be political turmoil like we haven't seen probably since the Nixon era. And consider that the Nixon era was a college prank in essence-you know, going into the Democrat National Headquarters. And here we have 230 people
+
+[01:46:06] Art Bell:  
+Right.
+
+[01:46:06] Jim Sanders:  
+That got taken out, and our civil rights run over, and little minor things like that. So only if we manage to ride that wave will you see that. But if you do, it will be stupendous.
 
 [01:46:16] Art Bell:  
 Okay, Hilo, Hawaii. You're on with Bill and Jim. Hi.
@@ -1370,7 +1454,13 @@ I was here. I have to work out the bugs, Art.
 Okay, work on the bugs because when I answered you weren't there.
 
 [01:55:09] Caller 16 (Sushi Dog):  
-Okay. Oh, look, I'm 64 years young, and I remember this very, very, very well. Look, I think anyone who should be indicted for conspiracy should be our good friend James Kallstrom. He killed the government. I believe James used to be the FBI director in the past. I may be wrong on that. The other thing is, is that that submarine had a crew, and I'm wondering since it was not commissioned yet, therefore the submarine was not technically there. But can you file a FOIA for the crew of that submarine? And if so, I wonder why nobody from the sub, the crew, has come out, or maybe that person may come out after this has been exposed. But my biggest beef is James Kallstrom, and I knew this guy was lying like a dirty rug on the floor when he was trying to explain way the accident.
+Okay. Oh, look, I'm 64 years young, and I remember this very, very, very well. Look, I think anyone who should be indicted for conspiracy should be our good friend James Kallstrom, a shill for the government.
+
+[01:55:26] Jim Sanders:  
+Yes.
+
+[01:55:28] Caller 16 (Sushi Dog):  
+I believe James used to be the FBI director in the past. I may be wrong on that. The other thing is, is that that submarine had a crew, and I'm wondering since it was not commissioned yet, therefore the submarine was not technically there. But can you file a FOIA for the crew of that submarine? And if so, I wonder why nobody from the sub, the crew, has come out, or maybe that person may come out after this has been exposed. But my biggest beef is James Kallstrom, and I knew this guy was lying like a dirty rug on the floor when he was trying to explain way the accident.
 
 [01:56:17] Art Bell:  
 Okay, all
@@ -1400,7 +1490,7 @@ I can answer this question real easily.
 Give it a shot.
 
 [02:02:24] Jim Sanders:  
-Okay, let me start with Bill Clinton signs Executive Order one two nine five eight. He signs that on March 11, 1997. That's the day after it's revealed that the red residue is outside their control. One two nine five eight removes whistleblower status from a very select number of people. It's the people working on CEC and only them. Well, after this thing is signed, a group of Navy officers get together. They're CEC Navy officers, they go to Washington D.C. and they hire a law firm. I knew somebody in the law firm who gave who kept me informed on what was going on. They were trying to find a way to get around the executive order so that they, as a group who knew exactly what happened, could become the whistleblowers that blew the case wide open. But they weren't willing to give up their careers and risk going to prison. Well, it was a very good Washington D.C. law firm, and they tried, but they could not come up with a legal way to get around that executive order. So the officers scurried back and shut their mouths and hunkered down. Over the years, we've Jack Cashel and I have talked to quite a number of people in the Navy, from submariners to just Navy people who were aware of what went on that night. Understandably, they aren't going to go public, but they do give us stuff on background. So there's no lack of people out there, but they're smart enough to understand what's going to happen to them because there is no one person that can stand up and say, unless it was the Chairman of the Joint Chiefs or you know somebody of that magnitude that can stand up and not be destroyed when they stand up.
+Okay, let me start with Bill Clinton signs Executive Order one two nine five eight. He signs that on March 11, 1997. That's the day after it's revealed that the red residue is outside their control. One two nine five eight removes whistleblower status from a very select number of people. It's the people working on CEC and only them. Well, after this thing is signed, a group of Navy officers get together. They're CEC Navy officers, they go to Washington D.C. and they hire a law firm. I knew somebody in the law firm who gave who kept me informed on what was going on. They were trying to find a way to get around the executive order so that they, as a group who knew exactly what happened, could become the whistleblowers that blew the case wide open. But they weren't willing to give up their careers and risk going to prison. Well, it was a very good Washington D.C. law firm, and they tried, but they could not come up with a legal way to get around that executive order. So the officers scurried back and shut their mouths and hunkered down. Over the years, we've- Jack Cashill and I have talked to quite a number of people in the Navy, from submariners to just Navy people who were aware of what went on that night. Understandably, they aren't going to go public, but they do give us stuff on background. So there's no lack of people out there, but they're smart enough to understand what's going to happen to them because there is no one person that can stand up and say, unless it was the Chairman of the Joint Chiefs or you know somebody of that magnitude that can stand up and not be destroyed when they stand up.
 
 [02:04:21] Art Bell:  
 So what do you do now? You wait for a knock on the door from one of the networks or somebody? What?
@@ -1523,13 +1613,22 @@ Well, some of my sources on the inside lay that off on Dr. Birky, Dr. Merritt Bi
 All right, gentlemen, we are officially out of time. So if you have anything final to say that you want to get across, say it quickly.
 
 [02:16:49] William Birnes:  
-Go ahead, Jim. Well, no. Basically, this is the story. This is the proof. The proof is on the website. We will have a book coming out. Read the book, but this is the story of the shootdown of Flight 800.
+Go ahead, Jim.
+
+[02:16:50] Jim Sanders:  
+Go ahead, Bill.
+
+[02:16:51] William Birnes:  
+Well, no. Basically, this is the story. This is the proof. The proof is on the website. We will have a book coming out. Read the book, but this is the story of the shootdown of Flight 800.
 
 [02:17:05] Art Bell:  
 All right. Well, I'm glad you were here to tell it, both of you.
 
 [02:17:09] Jim Sanders:  
 Good. Thanks for having us on.
+
+[02:17:09] William Birnes:  
+Thank you.
 
 [02:17:10] Art Bell:  
 Thank you very much. Thank you both, and good night.
