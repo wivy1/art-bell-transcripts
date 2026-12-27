@@ -2144,7 +2144,7 @@ Hi, Art. This is Mark in Palos Verdes, California.
 Hi, Mark.
 
 [02:22:21] Caller 32 (Mark):  
-Listen, about an hour ago, you had a lady from Palo Alto who seemed to be very sure of herself and her knowledge of the Constitution and what was wrong with what is going on up in Montana with the freemen. And if I could, I would briefly like to refute several points that she made.
+Listen, about an hour ago, you had a lady from Palo Alto who seemed to be very sure of herself and her knowledge of the Constitution and what was wrong with what is going on up in Montana with the Freemen. And if I could, I would briefly like to refute several points that she made.
 
 [02:22:40] Art Bell:  
 Go right ahead.

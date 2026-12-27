@@ -1409,7 +1409,7 @@ But simultaneously, he was looking into the archaeology and to get beneath the m
 Yes.
 
 [01:44:11] Richard C. Hoagland:  
-And he filled this lunch table between the plates and the cups and the saucers and whatever, with rocks from the desert, not only of the plateau but around the plateau. And he, as the waitress kept coming, and the rest of our party kept looking. He and I carried on this interesting conversation, moving plates aside and moving rocks aside, and you know, putting rocks here and putting rocks there, and doing basically stellar cartography on the ground, mirroring what is apparent in the sky over ancient Egypt. That he independently has been looking at quietly long before Bavall got interested in the theme. So that really got me intrigued with who this individual Larry Hunter was. Besides, I also then found out that Larry Hunter loves cats.
+And he filled this lunch table between the plates and the cups and the saucers and whatever, with rocks from the desert, not only of the plateau but around the plateau. And he, as the waitress kept coming, and the rest of our party kept looking. He and I carried on this interesting conversation, moving plates aside and moving rocks aside, and you know, putting rocks here and putting rocks there, and doing basically stellar cartography on the ground, mirroring what is apparent in the sky over ancient Egypt. That he independently has been looking at quietly long before Bauval got interested in the theme. So that really got me intrigued with who this individual Larry Hunter was. Besides, I also then found out that Larry Hunter loves cats.
 
 [01:44:56] Art Bell:  
 Oh, good for him!

@@ -2071,7 +2071,7 @@ Well, it's not. But it's damn sure not protected under the Second Amendment. Tha
 Right, right. But the right to right to keep, which is to own, and to bear, which is to have with you. But we'll not get into that argument. I wanted to make another point, if I could. I'm not going to argue the common law with you, although I am up to a debate with even a lawyer or a congressman or anybody else that wants to, if you want to, but I don't understand one thing. You're an intelligent person. I consider you an intelligent person after listening to you these last several years. I don't understand how you can ridicule people about using common law when it's apparent that you yourself have not studied the subject. I don't understand that, but
 
 [02:06:17] Art Bell:  
-I have, and I'm not ridiculing them. They the ones that aggravated me are the ones who called up and suggested that the freemen in Montana can do what they're doing because the Fed is doing what it's doing. Ludicrous.
+I have, and I'm not ridiculing them. They the ones that aggravated me are the ones who called up and suggested that the Freemen in Montana can do what they're doing because the Fed is doing what it's doing. Ludicrous.
 
 [02:06:32] Caller 35 (Gary):  
 Well, I don't know that that's really true. This is what the media tells us, and that's all I know. That's all you know. That's all really anybody knows. I haven't seen their paperwork. I have studied the common law, and the common law, for instance, I beat three tickets in the last two years right here in St. Joseph without having to go to court because I bring lawful process to an unlawful court.

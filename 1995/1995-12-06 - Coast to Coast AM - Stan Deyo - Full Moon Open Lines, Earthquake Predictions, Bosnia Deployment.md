@@ -2615,7 +2615,7 @@ That's simple political revenge.
 Do you think that Starr is ever going to come out with anything? I mean, what has he been doing?
 
 [02:39:11] Art Bell:  
-Well, I'm not privy to what he's doing, but the rumors are-I can tell you this: the rumors are there's some pretty heavy-duty whitewater-related stuff about to come up, bubbling up.
+Well, I'm not privy to what he's doing, but the rumors are-I can tell you this: the rumors are there's some pretty heavy-duty Whitewater-related stuff about to come up, bubbling up.
 
 [02:39:25] Caller 39 (Radio Free America):  
 You know, you said payback-you know-for for Wright, but wasn't Hillary Clinton? Wasn't she an attorney against Nixon too?
