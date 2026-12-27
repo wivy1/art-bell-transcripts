@@ -1538,7 +1538,7 @@ No, no, they're running a similar project apparently.
 Oh, oh, how now? How do you know that?
 
 [01:33:14] Clif High:  
-Part of our program art is the spiders themselves are looking for particular words.
+Part of our program, Art, is the spiders themselves are looking for particular words.
 
 [01:33:20] Art Bell:  
 Yeah.

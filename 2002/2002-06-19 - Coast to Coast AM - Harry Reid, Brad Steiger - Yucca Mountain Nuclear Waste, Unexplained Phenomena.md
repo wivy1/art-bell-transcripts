@@ -1031,7 +1031,7 @@ That's right. Yes, that's right. And then this, when we talk about the nonlocali
 You know about the Princeton experiments, I'm sure, that seem to prove there is such a thing. And with respect again to the giants, is it possible that the giants survive in our collective unconscious? That when you and I sit here and talk about them, and people sit out there listening to our talk about these, they know at some subconscious level that what we're saying is true.
 
 [01:21:25] Brad Steiger:  
-I believe that very firmly. And I think one evidence art that we have to mention are the huge city structures around this planet.
+I believe that very firmly. And I think one evidence, Art, that we have to mention are the huge city structures around this planet.
 
 [01:21:35] Art Bell:  
 Yes,

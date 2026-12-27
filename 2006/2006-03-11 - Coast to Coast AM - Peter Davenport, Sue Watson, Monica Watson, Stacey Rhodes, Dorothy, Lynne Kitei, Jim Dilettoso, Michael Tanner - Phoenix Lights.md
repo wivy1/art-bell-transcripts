@@ -2116,7 +2116,7 @@ You got it.
 Ah ha! How cool!
 
 [02:30:16] Peter Davenport:  
-The basements have always been my favorite room in any house I've ever lived in. They're cooler. I like the smell of concrete. This is one of the wildest things I've ever done in my life. But it's a project art that I've been working on actively for four years, and it finally came to fruition after a great deal of frustration.
+The basements have always been my favorite room in any house I've ever lived in. They're cooler. I like the smell of concrete. This is one of the wildest things I've ever done in my life. But it's a project, Art, that I've been working on actively for four years, and it finally came to fruition after a great deal of frustration.
 
 [02:30:40] Art Bell:  
 So your secret dream then was to own a missile silo.

@@ -2986,7 +2986,7 @@ No, well, because you're going to get recalled anyway. You don't have to find yo
 There is no astral GPS.
 
 [03:03:51] Albert Taylor:  
-No, no. But you, but you, even if you wanted to stay out and you were totally lost, you're going to be sucked back no matter what, anyway. So you don't have to worry about it because the thing about this art is, I've been doing this since I was five. I just found out about what it was nine years ago. Well,
+No, no. But you, but you, even if you wanted to stay out and you were totally lost, you're going to be sucked back no matter what, anyway. So you don't have to worry about it because the thing about this, Art, is, I've been doing this since I was five. I just found out about what it was nine years ago. Well,
 
 [03:04:05] Art Bell:  
 That would be reassuring to so many, I'm sure. But if you're doing it for the first time and you're coming back and you can't find your body,

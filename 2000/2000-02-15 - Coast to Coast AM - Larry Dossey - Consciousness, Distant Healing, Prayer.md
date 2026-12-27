@@ -147,7 +147,7 @@ That would fit the requirement for some people in that area. There are others, h
 All right, let's get down to brass tacks. When we talk about non-local activity of the brain, the mind, or the soul, whatever you want to call it, we're talking about something real. Really being able to leave the body, for example. Really being able to have precognition. We could go rolling through a whole litany of things that seem impossible with what we know conventionally. What is the best evidence that these things really are happening?
 
 [00:24:16] Larry Dossey:  
-The evidence which I really like are, you know, those wonderful double-blind, randomized, prospective, controlled experiments that medical scientists do to, for example, test the effect of a new medication. As it's turned out, you can use that same study design art to test the effects of your intentions at a distance, your wishes, your thoughts, and what is commonly called prayer. This has actually been done in study after study in the past few years with positive results. I think there's no way that one can look at this evidence in an even-handed way and easily dismiss it.
+The evidence which I really like are, you know, those wonderful double-blind, randomized, prospective, controlled experiments that medical scientists do to, for example, test the effect of a new medication. As it's turned out, you can use that same study design, Art, to test the effects of your intentions at a distance, your wishes, your thoughts, and what is commonly called prayer. This has actually been done in study after study in the past few years with positive results. I think there's no way that one can look at this evidence in an even-handed way and easily dismiss it.
 
 [00:25:00] Art Bell:  
 Prayer.

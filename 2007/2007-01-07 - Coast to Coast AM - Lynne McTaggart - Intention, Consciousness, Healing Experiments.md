@@ -607,7 +607,7 @@ What it is is I wanted to try to extrapolate from all of these different sources
 Okay, well, that's all it is then, and everybody or most everybody can do it, right?
 
 [01:02:04] Lynne McTaggart:  
-Most everybody can do it, but there are times, there are places. I mean, this is the other thing I was looking at. You know, what other conditions help? And I found that even our relation to the planets, you know, even certain geomagnetic times help. Using certain places again and again, there's been some evidence that the more you do intention in one place, the more it works. Stilling the mind is a really important thing, but also getting making your intention as specific as possible, focusing on compassion. But a really interesting thing that I found art was you know everybody talks about calming down and that the really important thing is to you know is to settle into what people call an alpha state, you know, where your brain slows down.
+Most everybody can do it, but there are times, there are places. I mean, this is the other thing I was looking at. You know, what other conditions help? And I found that even our relation to the planets, you know, even certain geomagnetic times help. Using certain places again and again, there's been some evidence that the more you do intention in one place, the more it works. Stilling the mind is a really important thing, but also getting making your intention as specific as possible, focusing on compassion. But a really interesting thing that I found, Art, was you know everybody talks about calming down and that the really important thing is to you know is to settle into what people call an alpha state, you know, where your brain slows down.
 
 [01:02:58] Art Bell:  
 Right,

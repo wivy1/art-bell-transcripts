@@ -1402,7 +1402,7 @@ This is Robert Raith.
 Okay, Robert,
 
 [01:53:37] Robert Raith:  
-And offering $1.5 million for the video, the private collector, and Jonathan flatly refused because this is information art that belongs to the world. And as a matter of fact, we are going to we were invited to speak at the International UFO UFO Congress in Laughlin, Nevada, in March.
+And offering $1.5 million for the video, the private collector, and Jonathan flatly refused because this is information, Art, that belongs to the world. And as a matter of fact, we are going to we were invited to speak at the International UFO UFO Congress in Laughlin, Nevada, in March.
 
 [01:54:02] Art Bell:  
 Yes,

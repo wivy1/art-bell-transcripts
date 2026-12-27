@@ -559,7 +559,7 @@ I'm here for a few more days, and then off to Washington D.C.
 On the Chandra Levy case. On the Chandra Levy case.
 
 [00:43:46] Edward A. Dames:  
-Yes, I'm hand carrying our data art to Washington D.C.
+Yes, I'm hand carrying our data, Art, to Washington D.C.
 
 [00:43:51] Art Bell:  
 Okay, so you obviously have new data, then, right?

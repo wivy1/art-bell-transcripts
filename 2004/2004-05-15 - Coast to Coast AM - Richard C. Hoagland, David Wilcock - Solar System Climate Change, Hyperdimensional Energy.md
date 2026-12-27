@@ -1043,7 +1043,7 @@ Yeah, exactly. And he's-
 To infinity virtually. In other words,
 
 [01:32:10] Richard C. Hoagland:  
-As the power of infinity, that is the amount of energy art in hyperdimensional space, in hyperspace, available to do all of the awful things you just described. There is no limit to it.
+As the power of infinity, that is the amount of energy, Art, in hyperdimensional space, in hyperspace, available to do all of the awful things you just described. There is no limit to it.
 
 [01:32:26] Art Bell:  
 All right, and I guess here's where David comes back in. Are you saying, David, that we're now seeing on all planetary bodies that we're able to observe sufficiently an increased energy level output? I think I've got that right. You're certainly saying yes. The answer is yes. Where do you think this is headed?

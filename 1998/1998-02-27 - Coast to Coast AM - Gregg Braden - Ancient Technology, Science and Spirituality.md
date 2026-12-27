@@ -47,7 +47,7 @@ I believe this is an example of a question that I ask. I actually just wrote an 
 Okay.
 
 [00:08:48] Gregg Braden:  
-And the question I posed is this: It's a more general question. Why is it that the discoveries that hold the greatest potential for bringing peace into our world are being delayed, and I believe the face on Mars is one of those. Certainly, the opening of the chambers under the Sphinx, the newly discovered chambers in the Great Pyramid, and the excavation of what appear to be archaeological sites under the ice in Antarctica. And the bottom line for all of those art is, if any one of those were to come to fruition publicly,
+And the question I posed is this: It's a more general question. Why is it that the discoveries that hold the greatest potential for bringing peace into our world are being delayed, and I believe the face on Mars is one of those. Certainly, the opening of the chambers under the Sphinx, the newly discovered chambers in the Great Pyramid, and the excavation of what appear to be archaeological sites under the ice in Antarctica. And the bottom line for all of those, Art, is, if any one of those were to come to fruition publicly,
 
 [00:09:26] Art Bell:  
 Then we've got a Brookings problem.
