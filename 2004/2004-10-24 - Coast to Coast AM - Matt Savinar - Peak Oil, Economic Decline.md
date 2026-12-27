@@ -239,7 +239,7 @@ And ween the time between the worlds.
 Oh,
 
 [00:30:25] Caller 3 (Lily):  
-Halloween. And it was originally a festival that celebrated its harvest time. So the seeds that grew into the fruit are now being harvested. Like you, you're when you're born, you sprout up, and in your life you bear fruit, and then the fruit is given to the world, and then you die from your body art. So in between the worlds, that's what there is. The time between the worlds.
+Halloween. And it was originally a festival that celebrated its harvest time. So the seeds that grew into the fruit are now being harvested. Like you, you're when you're born, you sprout up, and in your life you bear fruit, and then the fruit is given to the world, and then you die from your body, Art. So in between the worlds, that's what there is. The time between the worlds.
 
 [00:30:49] Art Bell:  
 All right.

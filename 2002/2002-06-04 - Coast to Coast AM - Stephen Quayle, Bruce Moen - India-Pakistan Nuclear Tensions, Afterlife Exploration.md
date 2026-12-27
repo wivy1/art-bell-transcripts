@@ -1814,7 +1814,7 @@ Or what I found out later was what this was. I watched this movie called Doctor 
 Oh,
 
 [02:18:08] Caller 3:  
-And that's when 10 years later I seen the movie art, and that's when it hit me like a ton of bricks. I thought, my God,
+And that's when 10 years later I seen the movie, Art, and that's when it hit me like a ton of bricks. I thought, my God,
 
 [02:18:15] Art Bell:  
 Got you.

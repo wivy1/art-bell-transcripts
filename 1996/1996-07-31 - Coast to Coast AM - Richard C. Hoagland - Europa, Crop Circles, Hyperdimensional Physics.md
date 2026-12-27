@@ -550,7 +550,7 @@ Oh, that's a good question. This is getting staff-intensive, all right?
 I understand.
 
 [00:38:57] Richard C. Hoagland:  
-I'm overworked. Poor Keith is overworked. We have just hired a helmsman for Enterprise here in New York, who is going to be coordinating the discussions. And we're announcing tonight that in the next few days we will have up at `www.enterprisemission.com`, and you can reach us directly or through your site art.
+I'm overworked. Poor Keith is overworked. We have just hired a helmsman for Enterprise here in New York, who is going to be coordinating the discussions. And we're announcing tonight that in the next few days we will have up at `www.enterprisemission.com`, and you can reach us directly or through your site, Art.
 
 We will have three sections of Enterprise up and running in the sense of two-way email, where if you email us, you will eventually see it posted as part of the continuing discussions.
 

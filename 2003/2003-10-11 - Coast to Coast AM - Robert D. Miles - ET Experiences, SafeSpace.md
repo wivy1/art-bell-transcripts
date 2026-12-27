@@ -2127,7 +2127,7 @@ Well, to me, just the miracle of being able to communicate to your listening aud
 That was a pretty good answer, actually. That was but not a bad answer.
 
 [02:27:56] Robert D. Miles:  
-I mean, 50 years ago, it would have been impossible, but now it's everyday occurrence. And part of the problem is is that we need to appreciate the tools that we have that we've never had before. I mean, this is the opportunity art, and you're one of the focal points of it.
+I mean, 50 years ago, it would have been impossible, but now it's everyday occurrence. And part of the problem is is that we need to appreciate the tools that we have that we've never had before. I mean, this is the opportunity, Art, and you're one of the focal points of it.
 
 [02:28:17] Art Bell:  
 Yes,

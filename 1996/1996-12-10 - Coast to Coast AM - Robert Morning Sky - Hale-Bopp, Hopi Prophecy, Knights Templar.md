@@ -1004,7 +1004,7 @@ Absolutely. Now the last two statements that you made about waking up in leaving
 Fascinating, fascinating. I whether you listen to Hopi prophecy or people who divine their information otherwise, or modern day prophets, or even Catholic prophecy, Father Malachi Martin. Everybody seems to be saying more or less the same thing, different paths, but very much the same thing. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [02:15:05] Caller 10:  
-Good morning, everybody. This is anonymous and accident-free. Love your show art.
+Good morning, everybody. This is anonymous and accident-free. Love your show, Art.
 
 [02:15:10] Art Bell:  
 Where are you? roughly.
