@@ -1457,7 +1457,7 @@ Well, I was wondering if he saw the same things that Courtney saw, or if he had 
 All right, question. The early work that you did with Courtney Brown,
 
 [02:25:33] Edward A. Dames:  
-I don't remember what Courtney got on against the target of God, but the Galactic Federation was a term that I first used in the with the military team. In fact, Mel Riley, one of these country's first remote viewers, who I later trained in coordinate remote viewing, was the first one that I ever gave this particular cue to see, and it was what we call today a topical search. It could perhaps be a false premise that there's no such thing as a Galactic Federation, but in fact there was, and we were going after the headquarters, and we described a particular world that science fictiony, but what can we do with that kind of information? Really, nothing. It's just there's nothing we can do with it. We can't go to that place to verify it. We can use it as grist for a book, but I don't know what else to say about it.
+I don't remember what Courtney got on against the target of God, but the Galactic Federation was a term that I first used with the military team. In fact, Mel Riley, one of these country's first remote viewers, who I later trained in coordinate remote viewing, was the first one that I ever gave this particular cue to see, and it was what we call today a topical search. It could perhaps be a false premise that there's no such thing as a Galactic Federation, but in fact there was, and we were going after the headquarters, and we described a particular world that science fictiony, but what can we do with that kind of information? Really, nothing. It's just there's nothing we can do with it. We can't go to that place to verify it. We can use it as grist for a book, but I don't know what else to say about it.
 
 [02:26:35] Art Bell:  
 There was a very serious incident with regard to Hale-Bopp that I know you know as much about as I do, or maybe you don't actually. But I know you know the rough story, and you know that there was a photograph promised not delivered, a photograph proven to be a fraud, and all the rest of it. Did you ever go back and do any work on the source of that photograph?
@@ -1529,13 +1529,31 @@ I spoke to Ed on a past call, a past show that he was on, and I asked him basica
 All right. Well, is there anything specifically there you want the major to comment on?
 
 [02:32:10] Caller 5:  
-If he has done any remote viewing on how angels work and how they perform what they do, why they do. All right, and also.
+If he has done any remote viewing on how angels work and how they perform what they do, why they do.
+
+[02:32:20] Art Bell:  
+All right.
+
+[02:32:21] Caller 5:  
+And also, I wanted to-
 
 [02:32:21] Art Bell:  
-Well, one thing. Hold, slow up. One thing at a time, Major.
+Well, one thing. Hold, slow up.
+
+[02:32:23] Caller 5:  
+Okay, go ahead.
+
+[02:32:24] Art Bell:  
+One thing at a time. Major?
 
 [02:32:26] Edward A. Dames:  
-All of my work, my contemporary work, personal work, not corporate work. My personal work deals with just that, angels and the angelic human alliance. I call it. That's it. That's all that I do personally these days. All right, using remote viewing on a personal level.
+All of my work, my contemporary work, personal work, not corporate work. My personal work deals with just that, angels and the angelic human alliance. I call it. That's it. That's all that I do personally these days.
+
+[02:32:42] Art Bell:  
+All right.
+
+[02:32:42] Edward A. Dames:  
+Using remote viewing on a personal level.
 
 [02:32:44] Art Bell:  
 All right, your next question.
@@ -1543,14 +1561,35 @@ All right, your next question.
 [02:32:46] Caller 5:  
 Yeah, that's good to hear. Also, you ask people to have a track record, and really, I'm more interested in teaching people, you know, just how to go about, you know, spiritually accomplishing what you accomplish.
 
-[02:33:05] Art Bell:  
-Well, look, I don't ask people to have a track record, but if they call me up like the caller did a few minutes ago and they say, "Look, what the major does is nothing. I can predict things down to the minute," and I ask them where the track record is, and they say in their own mind that's where the conversation has got to stop. Indeed.
+[02:33:05] Edward A. Dames:  
+Well-
 
-[02:33:23] Caller 5:  
-And I'd also like to know, since he said in my last call that you have you've been blocked by angels for whatever reason, I'd like to know what type of input you believe, and maybe was it audio? Was it verbal?
+[02:33:06] Art Bell:  
+Look, I don't ask people to have a track record, but if they call me up like the caller did a few minutes ago and they say, "Look, what the major does is nothing. I can predict things down to the minute," and I ask them where the track record is, and they say in their own mind that's where the conversation has got to stop.
+
+[02:33:22] Caller 5:  
+Mm-hmm.
+
+[02:33:23] Art Bell:  
+Indeed.
+
+[02:33:25] Caller 5:  
+And I'd also like to know, since he said in my last call that you've been blocked by angels for whatever reason, I'd like to know what type of input you got. Was it clairvoyant? Was it clairaudience, or just what was it that led you to believe? And maybe was it audio? Was it verbal-
+
+[02:33:48] Edward A. Dames:  
+No.
+
+[02:33:49] Caller 5:  
+Information?
 
 [02:33:49] Edward A. Dames:  
-No, it was the remote viewing protocols that we use. We could not describe the target. We could not lock on to the target. No matter what we did, we were able to. We were not able to acquire our remote viewing target. And when I turned this process back onto the agency, back onto what the mechanism that was interfering with this was about 1984. I realized there was something that I termed in those days an active agency that was editing. I used the word edit in 1984, editing the information, and I was more than intrigued. In fact, more than intrigued because some of these things were military operations, and you know, I needed to know why our protocols, our tried and true protocols, were not working in these specific instances. And that's when I turned the turn it back the turn it back onto the operating system, the protocols looking back at itself to find what, for all intents and purposes, to make a long story short, were the active agency, were angelic in nature.
+It was the remote viewing protocols that we use. We could not describe the target. We could not lock on to the target.
+
+[02:33:56] Art Bell:  
+Hmm.
+
+[02:33:57] Edward A. Dames:  
+No matter what we did, we were able to- We were not able to acquire our remote viewing target. And when I turned this process back onto the agency, back onto what the mechanism that was interfering with this, and this was about 1984, I realized there was something that I termed in those days an active agency that was editing. I used the word edit in 1984, editing the information, and I was more than intrigued. In fact, more than intrigued because some of these things were military operations, and you know, I needed to know why our protocols, our tried and true protocols, were not working in these specific instances. And that's when I turned it back onto the operating system, the protocols looking back at itself to find what, for all intents and purposes, to make a long story short, were the active agency, were angelic in nature.
 
 [02:35:02] Art Bell:  
 All right, good answer. Hold on, Ed. You've got a good long break through the top of this hour. I want to do two things very quickly. I want to tell all of you, no matter what else you do, before this weekend ends, I'm telling you, I'm telling you, go to my website `www.artbell.com`. Scroll down to the guest area. You'll see the name Richard C. Hoagland. Take a look at the brand new Mars photographs. They will blow your mind for the first time. Art Bell says he sees it. If I see it, you'll see it. If that's not an artificial object, then I don't know what would be declared to be one. That's all I've got to say on that subject. On the subject of Major Ed Dames, if you would like, and I'm already getting a lot of inquiries, if you would like a copy of this program, you can get it by calling one eight. It's going to be a four-hour program. 1-800-917-4278. That's 1-800-917-4278. And I would imagine now we're going to be needing to schedule something on these Mars artifacts come Monday. This is going to blow everybody away. `www.artbell.com`. Get up there before the weekend ends.
