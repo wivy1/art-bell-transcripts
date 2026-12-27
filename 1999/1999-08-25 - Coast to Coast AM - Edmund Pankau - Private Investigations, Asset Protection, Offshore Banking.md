@@ -325,10 +325,10 @@ Yeah.
 I mean, and they're talking about the possibility of actually doing it, bringing back extinct species. So.
 
 [00:29:02] Caller 4 (Joe):  
-Because I think
+Because I think-
 
 [00:29:03] Art Bell:  
-the answer, the answer must be that they can have dead cells with still properly constructed DNA for duplication.
+The answer, the answer must be that they can have dead cells with still properly constructed DNA for duplication.
 
 [00:29:10] Caller 4 (Joe):  
 Mhm. Because I would think it would be fascinating. I don't know if we should do it, but you could take cells from the Shroud of Turin, couldn't you?
@@ -340,10 +340,22 @@ Oh, there's a whole book written about that.
 Oh, there is.
 
 [00:29:23] Art Bell:  
-Oh yes, yes. Really? Mhm.
+Oh yes, yes indeed.
+
+[00:29:25] Caller 4 (Joe):  
+Really?
+
+[00:29:25] Art Bell:  
+Mhm.
 
 [00:29:26] Caller 4 (Joe):  
-Okay. Another thing I wanted to talk about was I met this guy one time.
+Okay.
+
+[00:29:28] Art Bell:  
+I-
+
+[00:29:28] Caller 4 (Joe):  
+Another thing I wanted to talk about was I met this guy one time.
 
 [00:29:32] Art Bell:  
 Yes.
@@ -373,13 +385,19 @@ And they went out in Nevada, and they had these tunnels built underground, and t
 You're kidding? No.
 
 [00:30:19] Caller 4 (Joe):  
-Yeah, and he was just-he was a freelance photographer, and I was at an ad agency.
+No. Yeah, and he was just-he was a freelance photographer, and I was at an ad agency.
 
 [00:30:25] Art Bell:  
 Are you going to tell me he's got a photograph?
 
 [00:30:27] Caller 4 (Joe):  
-I don't know. He just set up the cameras for him. I don't know who has the actual photographs or if they got it at the moment of explosion, like.
+I don't know. He just set up the cameras for him. I don't know who has the actual-
+
+[00:30:33] Art Bell:  
+Mm.
+
+[00:30:33] Caller 4 (Joe):  
+Photographs or if they got it at the moment of explosion, like.
 
 [00:30:36] Art Bell:  
 Well, you know what? It-who I would be the last person to say that that could not be-to take a photograph of the instant of a nuclear detonation and to observe a portal to another dimension. Wow.
@@ -2755,7 +2773,7 @@ And hang in there and fill the gap on Saturdays.
 Will do.
 
 [03:04:54] Art Bell:  
-You do nine hours?
+Do you do nine hours?
 
 [03:04:55] Caller 19 (Lone Gunman):  
 I got one hour.

@@ -914,7 +914,19 @@ Thank you for having me on.
 I squeezed pretty hard, but the
 
 [01:35:37] Dannion Brinkley:  
-And thank all those people for allowing me into their lives. And I also would recommend everybody. I mean, it's amazing. I love your sponsors. I would recommend everybody listening to pay attention to commodities. I mean, just for me, I'm not a financial advisor, and I'm not going to pretend to be one. But I would write for this kit. I would write for this kit. If everyone's out there listening, who thinks I have any sense at all? Look at commodities and be an expert in it. Because when paper doesn't have a value, when paper no longer has a value, where we live today, and the new money and the new currency is being issued, in our everyday lives, in our everyday lives, it's going to come to that, isn't it? Oh, absolutely! It's coming. It's already come to that. It's just the realization of it. If I'm right, from looking at how the predictions are, what's happening in Japan now will just roll across Europe and into America, and we're literally in a depression. Which for some people, it's the greatest moment they can have. For people who are not really paying attention to their spiritual selves and their mental unfoldment and what's trying to keep in control this massive explosion of spiritual growth, which is making us like when you said us the people who are fifty years old 10,000 a day are turning 50 years old. This impact, this impact is the greatest impact in the history. Million Americans and I think from nineteen forty, eighty one or two million Americans, they can speak with a voice concerning death, concerning issues, the quality of life, and they must understand that that's their responsibility as spiritual beings, not just as citizens or patriots. They must, and when they look at it, look at I mean I know I'm saying buy my books, but when you look at it.
+And thank all those people for allowing me into their lives. And I also would recommend everybody. I mean, it's amazing. I love your sponsors. I would recommend everybody listening to pay attention to commodities. I mean, just for me, I'm not a financial advisor, and I'm not going to pretend to be one. But I would write for this kit. I would write for this kit. If everyone's out there listening, who thinks I have any sense at all? Look at commodities and be an expert in it. Because when paper doesn't have a value, when paper no longer has a value, where we live today, and the new money and the new currency is being issued, in our everyday lives-
+
+[01:36:17] Art Bell:  
+It is going- Yep.
+
+[01:36:19] Dannion Brinkley:  
+In our everyday lives-
+
+[01:36:21] Art Bell:  
+It's going to come to that, isn't it?
+
+[01:36:23] Dannion Brinkley:  
+Oh, absolutely! It's coming. It's already come to that. It's just the realization of it. If I'm right, from looking at how the predictions are, what's happening in Japan now will just roll across Europe and into America, and we're literally in a depression. Which for some people, it's the greatest moment they can have. For people who are not really paying attention to their spiritual selves and their mental unfoldment and what's trying to keep in control this massive explosion of spiritual growth, which is making us like when you said us the people who are fifty years old 10,000 a day are turning 50 years old. This impact, this impact is the greatest impact in the history. Million Americans and I think from 1940, eighty-one or two million Americans, they can speak with a voice concerning death, concerning issues, the quality of life, and they must understand that that's their responsibility as spiritual beings, not just as citizens or patriots. They must, and when they look at it, look at I mean I know I'm saying buy my books, but when you look at it.
 
 [01:37:31] Art Bell:  
 Yeah, let's do that for a second. I mean, in a hard way. I've been meaning to do that. Two things are coming up. One is you're going to Las Vegas. I know you are, right?
@@ -926,16 +938,19 @@ Yes.
 When?
 
 [01:37:41] Dannion Brinkley:  
-I'm going to Las Vegas on the 20th for to deal with hospice and to talk about well, just tell my story and to talk about how and teach a technique that people can use in hospice work because if I think what I'm right about, as we're into this economic depression. So you're going to be speaking publicly. Yeah.
+I'm going to Las Vegas on the 20th for to deal with hospice and to talk about well, just tell my story and to talk about how and teach a technique that people can use in hospice work because if I think what I'm right about, as we're into this economic depression.
+
+[01:38:01] Art Bell:  
+So you're going to be speaking publicly?
+
+[01:38:03] Dannion Brinkley:  
+Yeah. And, uh-
 
 [01:38:03] Art Bell:  
 I want to drag this from you. Where are you going to be and when? On the 20th. Do you know when?
 
 [01:38:08] Dannion Brinkley:  
-20th.
-
-[01:38:09] Dannion Brinkley:  
-I'm in Las Vegas, and In Light Times magazine in Las Vegas is putting it on, and I don't know anything else about it.
+20th I'm in Las Vegas, and In Light Times magazine in Las Vegas is putting it on, and I don't know anything else about it.
 
 [01:38:19] Art Bell:  
 All right, all right. Well, we'll all have to find out then.
