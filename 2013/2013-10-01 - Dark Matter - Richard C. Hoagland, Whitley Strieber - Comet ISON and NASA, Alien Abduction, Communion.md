@@ -527,10 +527,40 @@ Right.
 This is a this is an Earth photograph taken by an exquisite amateur British astronomer named Damian Peach, who has one heck of a website. Go Google him and go look at those stunning images. He's doing professional Hubble level stuff with an amateur's telescope from Earth. This was a photograph he took a few days ago, and yeah, the comet is wonderfully emerald green. Why? It has to do with chemistry. Whatever comets are made of, when they get close to the sun, the solar ultraviolet light, both the wavelength and the intensity, the brightness increases. The brightness increases as it gets closer and closer. There's a magic point reached where the chemicals begin to combine. First of all, they have to melt. They have to sublime in a vacuum. Then they combine in weird ways, and then they stream off into the background. And the green comes from a gas called cyanogen, which is a mixture of carbon and hydrogen, and it's related to cyanide. It's deadly. When we passed through the tail of Halley's comet back in 1910, there were folks selling comet pills. There were other folks, yeah, really, to ward off the cyanide.
 
 [00:47:36] Art Bell:  
-I'd be over on another radio channel.
+I'd be over on another radio channel. Yeah.
 
 [00:47:39] Richard C. Hoagland:  
-Yep, cyanogen, and they were even selling submarine rides and telling people to take several days' worth of provisions so you could stay alive underwater while the rest of the population was casted up. Needless to say, the amount of cyanogen is a wisp because the pressures and densities are, you know, a trillionth of the Earth's atmosphere. So, it's an interesting phenomenon. The cyanogen may, in fact, be a clue as to the real nature of some comets, because not all comets turn green when they approach the Sun. So, let's move on to number eight. This is the one that really blew everybody's mind on the web. You know, a few weeks ago. This is a Hubble view from the Hubble archive, and below the image, below the thumbnail, there is a link directly to the Hubble archive. So you can see this is officially in the Hubble archives of the Hubble Space Telescope. This is a close-up with Hubble of the nucleus of Comet ISON, showing a stunning. Ready for it, tetrahedral 120-degree geometry of apparently three pieces in the nucleus of the comet. Except that's not what you're seeing. What you're seeing is geometry created deliberately by NASA at the Hubble Institute for God knows what reason. Art, I could speculate, but we don't have time because Whitley's coming up at Warp Nine, so I got to move through these fast. But the geometry was absolutely unequivocally created by the timing of when the Hubble camera was ordered to take the four hundred and forty second each three images. But for some reason, NASA composited all into one black and white image, which is never done. This is not how you do science on comets. So somebody at NASA wanted us to see this geometry. The geometry has a hidden meaning to someone somewhere. That's another show, but it's real, and that's what tells me that May and Brian Williams may have gotten the heads-up that something is going to be really interesting about ISON. So keep watching. Let's move on to number nine.
+Yep, cyanogen.
+
+[00:47:39] Art Bell:  
+Get your comet pills here.
+
+[00:47:40] Richard C. Hoagland:  
+And they were even selling submarine rides and telling people to take several days' worth of provisions so you could stay alive underwater while the rest of the population was gassed to death. Needless to say, the amount of cyanogen is a wisp because the pressures and densities are, you know, a trillionth of the Earth's atmosphere. So, it's an interesting phenomenon. The cyanogen may, in fact, be a clue as to the real nature of some comets, because not all comets turn green when they approach the Sun. So, let's move on to number eight.
+
+[00:48:15] Art Bell:  
+Okay.
+
+[00:48:15] Richard C. Hoagland:  
+This is the one that really blew everybody's mind on the web. You know, a few weeks ago. This is a Hubble view from the Hubble archive, and below the image, below the thumbnail, there is a link directly to the Hubble archive. So you can see this is officially in the Hubble archives of the Hubble Space Telescope. This is a close-up with Hubble of the nucleus of Comet ISON, showing a stunning. Ready for it, tetrahedral 120-degree geometry of apparently three pieces in the nucleus of the comet. Except that's not what you're seeing.
+
+[00:48:55] Art Bell:  
+Okay.
+
+[00:48:55] Richard C. Hoagland:  
+What you're seeing is geometry created deliberately by NASA at the Hubble Institute for God knows what reason. Art, I could speculate, but we don't have time because Whitley's coming up at Warp Nine, so I got to move through these fast.
+
+[00:49:13] Art Bell:  
+Yes.
+
+[00:49:13] Richard C. Hoagland:  
+But the geometry was absolutely unequivocally created by the timing of when the Hubble camera was ordered to take the 440-second-each three images that, for some reason, NASA composited all into one black and white image, which is never done. This is not how you do science on comets. So somebody at NASA wanted us to see this geometry. The geometry has a hidden meaning to someone somewhere. That's another show, but it's real, and that's what tells me that May and Brian Williams may have gotten the heads-up that something is going to be really interesting about ISON. So keep watching. Let's move on
+
+[00:49:56] Art Bell:  
+All right.
+
+[00:49:57] Richard C. Hoagland:  
+to number nine.
 
 [00:49:58] Art Bell:  
 All right, number nine.

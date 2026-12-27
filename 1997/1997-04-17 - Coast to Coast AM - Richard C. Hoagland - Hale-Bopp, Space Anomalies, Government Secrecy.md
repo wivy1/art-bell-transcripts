@@ -689,10 +689,22 @@ Toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Roc
 This is the CBC Radio Network.
 
 [01:15:52] Art Bell:  
-That's who we are. Good morning, my guest from Manhattan is Richard C. Hoagland. And if you've missed the first two hours, he is suggesting the possibility the Heaven's Gate suicides were not suicides. We'll get back to him in a moment. Six four three eight. Absolutely fresh flowers. Now back to Richard C. Hoagland. Richard, welcome back. You know, you really are right about one thing, and that is that I'm not aware of investigation details that would but a suicide. In other words, there were very few details released. They seem to conclude quickly and positively and completely that it was a suicide. And I'll give it back to you in one second. But I want to read the suicide note that came from heavensgate.com, and I want to discuss this with you a little bit. It reads as follows. I quote: "Whether Hale-Bopp has a companion or not is irrelevant from our perspective. However, its arrival is joyously very significant to us at Heaven's Gate. The joy is that our older member in the level above human, the kingdom of heaven, has made it clear to us that Hale-Bopp's approach is the marker we've been waiting for-the time for the arrival of the spacecraft from the level above human to take us home to their world in the literal heavens. Our 22 years of classroom here on planet Earth is finally coming to conclusion-graduation from the human evolutionary level. We are happily prepared to leave this world and go with T's crew. If you study the material on this website, you will hopefully understand our joy and what our purpose here on Earth has been. You may even find your boarding pass to leave with us during this brief window." Obviously, inviting other suicides. "We are so very thankful that we have been recipients of this opportunity to prepare for membership in their kingdom, and to experience their boundless caring and nurturing." End quote. That is the note that that was left on their
+That's who we are. Good morning, my guest from Manhattan is Richard C. Hoagland. And if you've missed the first two hours, he is suggesting the possibility the Heaven's Gate suicides were not suicides. We'll get back to him in a moment. Six four three eight. Absolutely fresh flowers. Now back to Richard C. Hoagland. Richard, welcome back.
+
+[01:16:18] Richard C. Hoagland:  
+Mm-hmm.
+
+[01:16:20] Art Bell:  
+You know, you really are right about one thing, and that is that I'm not aware of investigation details that would indicate that there was anything but a suicide. In other words, there were very few details released. They seem to conclude quickly and positively and completely that it was a suicide. And I'll give it back to you in one second. But I want to read the suicide note that came from heavensgate.com, and I want to discuss this with you a little bit. It reads as follows. I quote: "Whether Hale-Bopp has a companion or not is irrelevant from our perspective. However, its arrival is joyously very significant to us at Heaven's Gate. The joy is that our older member in the level above human, the kingdom of heaven, has made it clear to us that Hale-Bopp's approach is the marker we've been waiting for-the time for the arrival of the spacecraft from the level above human to take us home to their world in the literal heavens. Our 22 years of classroom here on planet Earth is finally coming to conclusion-graduation from the human evolutionary level. We are happily prepared to leave this world and go with T's crew. If you study the material on this website, you will hopefully understand our joy and what our purpose here on Earth has been. You may even find your boarding pass to leave with us during this brief window." Obviously, inviting other suicides. "We are so very thankful that we have been recipients of this opportunity to prepare for membership in their kingdom, and to experience their boundless caring and nurturing." End quote. That is the note that that was left on their-
 
 [01:18:26] Richard C. Hoagland:  
-Now. All right, let me ask a question.
+Now. All right,
+
+[01:18:26] Art Bell:  
+Their website.
+
+[01:18:26] Richard C. Hoagland:  
+let me ask a question.
 
 [01:18:27] Art Bell:  
 Yeah, sure.
@@ -1397,7 +1409,13 @@ If people go to the top of your website, they'll see a little blurb regarding En
 Just click on it.
 
 [01:56:13] Richard C. Hoagland:  
-Click on that, and it takes you directly to the good stuff.
+Click on that,
+
+[01:56:14] Art Bell:  
+Mm.
+
+[01:56:14] Richard C. Hoagland:  
+and it takes you directly to the good stuff.
 
 [01:56:17] Art Bell:  
 Yep.
