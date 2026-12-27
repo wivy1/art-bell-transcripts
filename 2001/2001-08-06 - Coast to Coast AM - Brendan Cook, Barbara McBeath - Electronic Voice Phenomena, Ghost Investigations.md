@@ -2030,7 +2030,7 @@ You know, I think it really. And then again, this doesn't make a whole lot of se
 That may be so. All right, on to the next one.
 
 [02:06:41] Barbara McBeath:  
-This next one was sent in to us after the last show, I believe, and I think this was sent in from Kenneth in Ohio. He emailed us and said that he was quite skeptical, but he had a micro cassette recorder and decided to go to a cemetery that was near his house. And he said it was very quiet, and this one word came on, and it says blasphemy.
+This next one was sent in to us after the last show, I believe, and I think this was sent in from Kenneth in Ohio. He emailed us and said that he was quite skeptical, but he had a microcassette recorder and decided to go to a cemetery that was near his house. And he said it was very quiet, and this one word came on, and it says blasphemy.
 
 [02:07:07] Art Bell:  
 Blasphemy, huh? All right, let's see if we can hear that. Here we go. It says in fine print. Here we go.
