@@ -1550,7 +1550,13 @@ And we've got a link up, of course, on our site.
 Great. Forward slash Wilco, and I will say that I have an information kit now available for faxing or emailing to media sources who contact me.
 
 [02:29:47] Art Bell:  
-All right, so media, if you've got the cojones for it, why don't you investigate this a little bit? Just email William Thomas at Wilco, W-I-L-C-O at `islandnet.com`. That's easy. Request information and then do what you're supposed to do: investigate. First-time caller. East of the Rockies, call toll-free 1-800-825-5033. David, we don't take last-
+All right, so media, if you've got the cojones for it, why don't you investigate this a little bit? Just email William Thomas at Wilco, W-I-L-C-O at `islandnet.com`. That's easy. Request information and then do what you're supposed to do: investigate. First-time caller.
+
+[02:30:09] Unknown Speaker 1:  
+East of the Rockies, call toll-free 1-800-825-5033.
+
+[02:30:15] Art Bell:  
+David, we don't take last-
 
 [02:30:16] Caller 10 (David):  
 Okay, I'm sorry. Did you blink that?

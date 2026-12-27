@@ -772,8 +772,11 @@ Okay, Moira, do you remember? I've said this to a lot of my guests lately, and r
 [01:13:38] Art Bell:  
 You're listening to the CBC Radio Network from an area near Dreamland, in the High Desert. This is Dreamland.
 
-[01:13:51] Unknown Speaker 1:  
-The G. Gordon Liddy Show, only on Talk 102. The bust is especially embarrassing for Mrs. Gore, a mental health expert who promoted family values, including a crusade to rate obscene rock lyrics, and she's written a book about raising R-rated children in an X-rated society. But here is the tip-off as to what happened, ladies and gentlemen.
+[01:13:51] Unknown Speaker 1 (recording):  
+The G. Gordon Liddy Show, only on Talk 102.
+
+[01:13:54] Unknown Speaker 2 (recording):  
+The bust is especially embarrassing for Mrs. Gore, a mental health expert who promoted family values, including a crusade to rate obscene rock lyrics, and she's written a book about raising R-rated children in an X-rated society. But here is the tip-off as to what happened, ladies and gentlemen.
 
 [01:14:14] Art Bell:  
 My view now of where this change is headed, or what this change is about, or where I feel we are in this change, and I can put it very simply, and I can live with it very easily, and have for quite some time now. There was once a movie; it is my favorite analogy, called The High and Mighty. It was a good movie. Moira may be old enough to remember The High and Mighty. I don't know, but it doesn't matter. It involved a reciprocal engine aircraft, motors, not jets, back in the days when we flew the Pacific Ocean from here to Japan or here to wherever. And about halfway across the Atlantic Ocean, the reciprocal engine aircraft of that day could only carry enough aviation gas, enough gas, so that they could go from point A to point B across the whole Pacific. Well, somewhere out across the mid-Pacific, at some point, about the halfway point, a little red light would come on in the cockpit, and under it would be a label that says "Point of No Return." Now, that simply means that you now have only enough gasoline to go on to your destination. Should anything go wrong, you do not have enough gasoline to turn around and go back to the point you took off from. Now, that analogy in mind, it is my view, looking at the world, listening to the news, and observing the earth changes that continue and quicken, that mankind's little red light came on some time ago. Now I can't tell you what's at the destination. I have no idea where we're going. In other words, I simply have felt for some time that that little red light has been on, so we're on the way. Does that analogy make sense to you, Moira?
@@ -1178,16 +1181,31 @@ Quite correct.
 On retrograde.
 
 [01:39:41] Art Bell:  
-Yes. Call toll free 1-800-618-8255.
+Yes.
+
+[01:39:43] Unknown Speaker 3 (recording):  
+Call toll free 1-800-618-8255.
 
 [01:39:48] Caller 7 (Mark):  
 Good night.
 
 [01:39:48] Art Bell:  
-Good night, sir. West of the Rockies, you are on the air with Moira Timms. Hello there. Oh no, I've got the wrong line. First-time caller line. You're on the air with Moira Timms. Hi. Hello. Hello. Turn your radio off, sir. Okay. There you go. Okay, you're on the air.
+Good night, sir. West of the Rockies, you are on the air with Moira Timms. Hello there. Oh no, I've got the wrong line. First-time caller line. You're on the air with Moira Timms. Hi.
+
+[01:40:02] Caller 8:  
+Hello?
+
+[01:40:02] Art Bell:  
+Hello. Turn your radio off, sir.
+
+[01:40:06] Caller 8:  
+Okay.
+
+[01:40:06] Art Bell:  
+There you go. Okay, you're on the air.
 
 [01:40:08] Caller 8:  
-Yes, i had a question for Moira.
+Yes, I had a question for Moira.
 
 [01:40:10] Art Bell:  
 All right, where are you?
