@@ -2795,7 +2795,7 @@ About- Well, it was probably over three thousand, but not everybody got in. I, I
 Yeah, I know. There was a lot of people up there.
 
 [02:39:41] Art Bell:  
-I know. I know. I was actually able to sign for about, I think, twenty-one hundred and some odd people, and that- and that had me signing from twelve noon until 8:30 at night, sir.
+I know. I know. I was actually able to sign for about, I think, 2,100 and some odd people, and that- and that had me signing from twelve noon until 8:30 at night, sir.
 
 [02:39:55] Caller 28:  
 Oh boy!

@@ -1238,10 +1238,10 @@ Well, that's great. I was going to ask you how I could encourage local stations 
 Well, what town are you actually in?
 
 [01:21:36] Caller 15:  
-Colebrook. It's a population of about twelve hundred.
+Colebrook. It's a population of about 1,200.
 
 [01:21:39] Art Bell:  
-Twelve hundred.
+1,200.
 
 [01:21:41] Caller 15:  
 But of course, I'm not far from Hartford, which is WTIC.

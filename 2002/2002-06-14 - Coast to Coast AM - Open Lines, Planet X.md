@@ -1496,7 +1496,7 @@ And 99% of the weapons, and 99% of the military, and 100% of the population outs
 Yeah.
 
 [01:32:32] Caller 22 (Steve):  
-Which means they're going to have to nuke any population center over fifty thousand in order to maintain control of the bunkers.
+Which means they're going to have to nuke any population center over 50,000 in order to maintain control of the bunkers.
 
 [01:32:38] Art Bell:  
 Do you think that they would honestly go that far? In other words, yeah, I understand. In other words, the bunkers would be under siege at the end, right? And you think both military and civilian?

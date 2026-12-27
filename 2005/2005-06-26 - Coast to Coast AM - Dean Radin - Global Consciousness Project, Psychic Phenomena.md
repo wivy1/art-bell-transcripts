@@ -1544,7 +1544,7 @@ Well, remember that that dog might be the one-in-a-million dog. In the studies w
 Well, that's true.
 
 [01:46:05] Dean Radin:  
-So, if we had the opportunity of scanning through a million people or a million couples, we could probably find a couple that was as good as that dog was.
+So, if we had the opportunity of scanning through 1 million people or 1 million couples, we could probably find a couple that was as good as that dog was.
 
 [01:46:15] Art Bell:  
 You know, you mentioned whispering and whispering in the ear earlier in the program. That you know, you hear you get to hear things about research that's going on, perhaps not so publicly, without telling us who's doing that research, can you give us an idea of what areas of research are being pursued privately and quietly?

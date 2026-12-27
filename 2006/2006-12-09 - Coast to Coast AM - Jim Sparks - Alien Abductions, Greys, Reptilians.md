@@ -707,7 +707,7 @@ Yeah, it took them a lot of years to let me loose. Now I wouldn't hurt them now,
 There's a big argument about what Greys are, Jim. Some people think they're robotic, manufactured creatures. Others think they're biological entities. It sounds like you think they're biological entities.
 
 [01:31:18] Jim Sparks:  
-They absolutely, in my experience, are, and they have. But see, they have more amongst them worker beings. So I mean, you could have a room of them. Let's say on board. Let's say there's a dozen in a room. Ten or eleven will be the little worker beings, which I know are partially robotic because I messed with them. Any time I could mess with any of them in my resistant days, I did. And oh God, I can just go on. There were times that I tried my hardest to see if I can bring out something human because I could see there was a the biolog. They were robotic. You could see something that was metallic, and yet you know what I learned about the eyes. I believe the eyes are about the huge eyes are to absorb energy so they can move around, just like a solar panel. Stimuli, movement, any kind of sound, any kind of movement energizes these things.
+They absolutely, in my experience, are, and they have. But see, they have more amongst them worker beings. So I mean, you could have a room of them. Let's say on board. Let's say there's a dozen in a room. 10 or 11 will be the little worker beings, which I know are partially robotic because I messed with them. Any time I could mess with any of them in my resistant days, I did. And oh God, I can just go on. There were times that I tried my hardest to see if I can bring out something human because I could see there was a the biolog. They were robotic. You could see something that was metallic, and yet you know what I learned about the eyes. I believe the eyes are about the huge eyes are to absorb energy so they can move around, just like a solar panel. Stimuli, movement, any kind of sound, any kind of movement energizes these things.
 
 [01:32:10] Art Bell:  
 That sounds like a machine, almost.
@@ -1275,7 +1275,7 @@ Yeah, and it's like war. We do the same thing over and over again. Again, by the
 No question.
 
 [02:44:24] Jim Sparks:  
-Now there's six billion of us, and well, I can get into more detail on that later. But we got other problems that they see we need to fix first for us to even be here. But one of the, I'm sorry, go ahead.
+Now there's 6 billion of us, and well, I can get into more detail on that later. But we got other problems that they see we need to fix first for us to even be here. But one of the, I'm sorry, go ahead.
 
 [02:44:35] Art Bell:  
 That's right. Was there any sense, Jim? That did was there ever any reference to a higher power that they believed or understood there to be a higher power than even themselves?

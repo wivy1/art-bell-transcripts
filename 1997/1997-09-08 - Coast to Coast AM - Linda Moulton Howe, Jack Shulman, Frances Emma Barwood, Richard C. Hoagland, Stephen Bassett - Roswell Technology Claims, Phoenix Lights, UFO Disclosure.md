@@ -1040,7 +1040,7 @@ Kathy Keeton is an interesting case. Just say that, let's just say that there ar
 And is there anybody? Is there anybody, Steve, that can run any numbers on the probability?
 
 [02:18:21] Stephen Bassett:  
-You mean actuarial analysis of people in a loose set of twenty or thirty?
+You mean actuarial analysis of people in a loose set of 20 or 30?
 
 [02:18:26] Art Bell:  
 Yeah.

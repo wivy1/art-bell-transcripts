@@ -1242,7 +1242,7 @@ I hope it works for you too.
 Right. Also, I read something or I heard it on the radio. I'm not sure. A letter that's supposed to go out to veterans of the Gulf War to go seek medical attention from the VA hospital. I haven't received one myself, and I'm retired. Like I said,
 
 [02:04:30] Joyce Riley:  
-Most people haven't. Even the people that were at the Khamisiyah bunker have not received that letter. I've got a list of all the people: twenty thousand eight hundred sixty-seven that are supposed to receive that letter that were at Khamisiyah from four to fifteen of March of ninety one. Unfortunately, most of them have not received the letter. I have seen a couple of them, but the whole problem is. So what if you get a letter? They're going to send you in. They're going to evaluate you, take your blood, and not treat you. And I'm unfortunately, I'm sorry. I know what's going on.
+Most people haven't. Even the people that were at the Khamisiyah bunker have not received that letter. I've got a list of all the people: 20,867 that are supposed to receive that letter that were at Khamisiyah from four to fifteen of March of ninety one. Unfortunately, most of them have not received the letter. I have seen a couple of them, but the whole problem is. So what if you get a letter? They're going to send you in. They're going to evaluate you, take your blood, and not treat you. And I'm unfortunately, I'm sorry. I know what's going on.
 
 [02:05:00] Art Bell:  
 All right, east of the Rockies, you're on the air with Joyce Riley. Hi.

@@ -755,7 +755,7 @@ Well, I believe that there were people that believed that were economic interest
 There is that, and of course, it's a strategic location. I mean, it's right in the middle of the Middle East.
 
 [01:01:44] Gerald Celente:  
-And I always give the example that really, you know, morals have very little to do with fighting wars. If everybody was so morally outraged, you go back to the mid-1990s when what was it? Eight hundred thousand, like that is like almost a million Rwandans was slaughtered in a month.
+And I always give the example that really, you know, morals have very little to do with fighting wars. If everybody was so morally outraged, you go back to the mid-1990s when what was it? 800,000, like that is like almost 1 million Rwandans was slaughtered in a month.
 
 [01:02:05] Art Bell:  
 They sure were.

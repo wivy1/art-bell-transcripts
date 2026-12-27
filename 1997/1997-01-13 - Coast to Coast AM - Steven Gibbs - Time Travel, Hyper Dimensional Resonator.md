@@ -548,7 +548,7 @@ Wow.
 Since 1986.
 
 [00:27:02] Art Bell:  
-So there could be a hundred time travelers out there.
+So there could be 100 time travelers out there.
 
 [00:27:06] Steven Gibbs:  
 Oh yeah, definitely.

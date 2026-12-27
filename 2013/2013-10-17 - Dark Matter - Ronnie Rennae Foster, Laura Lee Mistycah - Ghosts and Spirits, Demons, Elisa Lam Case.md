@@ -2476,7 +2476,7 @@ Okay.
 Ghosts are everywhere; they just are. I mean, everywhere.
 
 [03:10:46] Art Bell:  
-One would think that's true. I mean, we're a gigantic population-what, six billion on the planet or something, right?
+One would think that's true. I mean, we're a gigantic population-what, 6 billion on the planet or something, right?
 
 [03:10:51] Ronnie Rennae Foster:  
 Yeah.

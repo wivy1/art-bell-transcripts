@@ -2288,7 +2288,7 @@ Oh, I imagine that most people will think that it's absolute balderdash, and tha
 How many? How many others? Assuming we have millions listening right now, how many others of the blood do you think that might be listening that don't know, or maybe only suspect they are of the blood?
 
 [02:49:24] Nemo Hennessy:  
-We speculate that it might be in the nature of 500,000 to a million people out of the six million population, but we are not sure.
+We speculate that it might be in the nature of 500,000 to 1 million people out of the 6 million population, but we are not sure.
 
 [02:49:32] Art Bell:  
 Still, quite a few.

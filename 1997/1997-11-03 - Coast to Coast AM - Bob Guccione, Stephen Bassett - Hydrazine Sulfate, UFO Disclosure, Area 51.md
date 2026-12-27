@@ -1298,7 +1298,7 @@ That launches into an appeal, but something else happened, Art, along the way, w
 What?
 
 [02:27:08] Stephen Bassett:  
-Eventually, the number of people in this case amounted to twenty-six.
+Eventually, the number of people in this case amounted to 26.
 
 [02:27:11] Art Bell:  
 Ah.

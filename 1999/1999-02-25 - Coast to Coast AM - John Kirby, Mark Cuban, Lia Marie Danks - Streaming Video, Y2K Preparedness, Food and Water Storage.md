@@ -271,7 +271,7 @@ Hi.
 Okay. I guess, Lia, if you think that, or you worry, as I do, that it may be on the more difficult side regarding what we think is going to happen, let's get down to what you do. You were. How big is your family, Lia?
 
 [00:22:17] Lia Marie Danks:  
-Well, my husband and I have two grown children, but his parents are elderly, and we have to look out for them. He has a sister and a brother-in-law and a brother and a sister-in-law and their kids. So there's about ten or twelve of us all told in the family, and we're going preparing for all of us. Hopefully,
+Well, my husband and I have two grown children, but his parents are elderly, and we have to look out for them. He has a sister and a brother-in-law and a brother and a sister-in-law and their kids. So there's about 10 or 12 of us all told in the family, and we're going preparing for all of us. Hopefully,
 
 [00:22:37] Art Bell:  
 Are you all in Arkansas?

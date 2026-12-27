@@ -2989,7 +2989,7 @@ Yep.
 And that's basically the only way we're going to get to Mars.
 
 [02:40:17] Caller 19:  
-Well, Mars-I don't really want to go to Mars. I would rather see colonies with a million people or so cruising the asteroid belt for raw materials, and that way, put a refinery in space, pull out the asteroids.
+Well, Mars-I don't really want to go to Mars. I would rather see colonies with 1 million people or so cruising the asteroid belt for raw materials, and that way, put a refinery in space, pull out the asteroids.
 
 [02:40:29] Jan Newcombe Hodges:  
 Why people?

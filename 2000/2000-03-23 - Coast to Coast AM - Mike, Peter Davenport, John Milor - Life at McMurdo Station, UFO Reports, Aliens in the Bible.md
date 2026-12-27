@@ -1037,7 +1037,7 @@ In the flood of Noah, yes.
 Yeah, and Jesus said that we're going to have a return to the days of the flood of or a return to the days of Noah when that kind of stuff was happening. Matthew 24:15 and Luke 21:24 both indicate that we're going to see a return to that. That these beings are going to return to this world, and it marries right in with this concept that they are our creators. They're going to try to claim the title of God. And number one, that's blasphemy. Big, heavy, ugly word, but that's what you call it when you're jumping up and saying you're God. That's blasphemy. And number two, they're trying to say that they're going to be the ones that are going to take the credit for humanity evolving into this new age of enlightenment.
 
 [01:27:35] Art Bell:  
-Well, question for you, John: If such a creature were to come down in a ship, land, claim to be God, and appear to have godlike powers, how many people now on Earth, six billion plus, percentage-wise, do you think would buy it?
+Well, question for you, John: If such a creature were to come down in a ship, land, claim to be God, and appear to have godlike powers, how many people now on Earth, 6 billion plus, percentage-wise, do you think would buy it?
 
 [01:27:57] John Milor:  
 A lot, if they brought with them, say, genetic enhancements. Sure. Amazing technology.

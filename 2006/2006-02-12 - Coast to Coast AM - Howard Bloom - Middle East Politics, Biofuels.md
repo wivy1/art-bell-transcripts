@@ -1304,7 +1304,7 @@ Here's how the Guardian story went. Chalabi spent 25 years building up his conta
 Mm-hmm.
 
 [01:29:16] Howard Bloom:  
-Saddam Hussein. So you spent eight years and a million lives facing down Saddam Hussein, making war with Saddam Hussein, and you couldn't win.
+Saddam Hussein. So you spent eight years and 1 million lives facing down Saddam Hussein, making war with Saddam Hussein, and you couldn't win.
 
 [01:29:25] Art Bell:  
 Right.

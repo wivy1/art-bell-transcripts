@@ -342,7 +342,7 @@ Well, so far Montserrat is a volcanic island, and lately they've been having dis
 An 80% chance of?
 
 [00:49:33] Caller 7:  
-Chance. An 80% chance. That was the last I heard today at the five o'clock news here, St. Thomas, and they were ready at hand to evacuate. You know, as necessary. All the people that live there. I think Montserrat population is about ten thousand five hundred, and they're getting assistance from the other neighboring Caribbean islands: Antigua, Saint Kitts, Nevis, and everybody's at hand, ready and willing to help.
+Chance. An 80% chance. That was the last I heard today at the five o'clock news here, St. Thomas, and they were ready at hand to evacuate. You know, as necessary. All the people that live there. I think Montserrat population is about 10,500, and they're getting assistance from the other neighboring Caribbean islands: Antigua, Saint Kitts, Nevis, and everybody's at hand, ready and willing to help.
 
 [00:50:02] Art Bell:  
 Well, tell me something. Tell me something. Have you been following the predictions made by Scallion? Have you heard any of those on my program?

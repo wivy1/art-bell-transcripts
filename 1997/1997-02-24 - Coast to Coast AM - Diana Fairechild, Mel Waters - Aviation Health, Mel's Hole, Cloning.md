@@ -713,7 +713,7 @@ You know, I have a little story about this. I was on a New Zealand flight one ni
 Seven days, yes.
 
 [00:53:18] Diana Fairechild:  
-But and that's a you know a normal incubation time, what they say, from being in a toxic you know germ-filled environment. But this was just right in flight. I had a very severe sore throat, and I happened to be working the upper deck, so it's sort of like a little area where you get to know everybody. And within minutes that I felt this sore throat, three passengers said to me, out of a total of sixteen, "I have a sore throat. I have a sore throat. I have a sore throat."
+But and that's a you know a normal incubation time, what they say, from being in a toxic you know germ-filled environment. But this was just right in flight. I had a very severe sore throat, and I happened to be working the upper deck, so it's sort of like a little area where you get to know everybody. And within minutes that I felt this sore throat, three passengers said to me, out of a total of 16, "I have a sore throat. I have a sore throat. I have a sore throat."
 
 [00:53:45] Art Bell:  
 Oh, that's scary! Scary.

@@ -6476,10 +6476,10 @@ Yeah, got you got you again.
 No kidding. Uh, welcome. Proceed.
 
 [06:03:52] Caller 52 (Dave):  
-I predict for the population of Pahrump to increase thirty thousand more.
+I predict for the population of Pahrump to increase 30,000 more.
 
 [06:04:00] Art Bell:  
-Thirty thousand in one year?
+30,000 in one year?
 
 [06:04:03] Caller 52 (Dave):  
 Double.

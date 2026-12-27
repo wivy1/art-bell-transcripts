@@ -917,7 +917,7 @@ Yeah, it seems like there's like a spiritual genetic code, and there's like a im
 Yeah, but the physical similarities that have caused you to become a believer beyond any question that to me is amazing. I mean, how did you, other than obviously the research on yourself, you began researching others?
 
 [01:21:32] Walter Semkiw:  
-Yeah, oh well, no, it's a group of fifty that that I have, and I have portraits of these people from before and photographs of them now side by side, and the physical resemblances are amazing, and the family groups. I have whole families that are back together again, and I have four or five families that are back together again. I'll give you one of the more spectacular examples. In the prior lifetime, I knew a fellow who was career military, and he married a widow, and they had a couple kids. Well, in this lifetime, he's career military again. He married his wife when she was young, you know, and so he married the same woman.
+Yeah, oh well, no, it's a group of 50 that that I have, and I have portraits of these people from before and photographs of them now side by side, and the physical resemblances are amazing, and the family groups. I have whole families that are back together again, and I have four or five families that are back together again. I'll give you one of the more spectacular examples. In the prior lifetime, I knew a fellow who was career military, and he married a widow, and they had a couple kids. Well, in this lifetime, he's career military again. He married his wife when she was young, you know, and so he married the same woman.
 
 [01:22:19] Art Bell:  
 Right.

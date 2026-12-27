@@ -1504,13 +1504,13 @@ Okay, I was just doing a little bit of background when I was over in Sudan. I vi
 No, sir.
 
 [01:34:16] Wayne Green:  
-Well, it's a town right across from the capital, Khartoum, and they had a museum there having to do with the Battle of Omdurman in 1898, where Sir Kitchener, Lord Kitchener, had a small group of British soldiers, and they had a fight with the Mahdi, the Dervishes, and they had a battle of Omdurman. Forty-eight of Kitchener's people were killed. Over eleven thousand of the Mahdi were killed. Now that was technology. They were fighting with spears, and Kitchener was fighting with Gatling guns, with dum-dum bullets.
+Well, it's a town right across from the capital, Khartoum, and they had a museum there having to do with the Battle of Omdurman in 1898, where Sir Kitchener, Lord Kitchener, had a small group of British soldiers, and they had a fight with the Mahdi, the Dervishes, and they had a battle of Omdurman. 48 of Kitchener's people were killed. Over 11,000 of the Mahdi were killed. Now that was technology. They were fighting with spears, and Kitchener was fighting with Gatling guns, with dum-dum bullets.
 
 [01:35:00] Art Bell:  
 That would do it.
 
 [01:35:01] Wayne Green:  
-And they wiped out over eleven thousand. So let's say that we have some visitors from other galaxies that have developed thousands of years before we did, or hundreds of thousands. We're going to be just as sitting ducks if there's any kind of a fight. So I view all of these space operas as just you know entertainment and having nothing to do with reality. The aliens have been here. I believe they are still here, and are kind of pulling the strings behind the curtain.
+And they wiped out over 11,000. So let's say that we have some visitors from other galaxies that have developed thousands of years before we did, or hundreds of thousands. We're going to be just as sitting ducks if there's any kind of a fight. So I view all of these space operas as just you know entertainment and having nothing to do with reality. The aliens have been here. I believe they are still here, and are kind of pulling the strings behind the curtain.
 
 [01:35:47] Art Bell:  
 Well, that's where my question was headed. In other words, if they had in effect seeded life here, do you think they would be observing, you know, the Star Trek Prime Directive of not interfering, or that their interference would be invisible if it was there?

@@ -678,7 +678,7 @@ That's two shures. All right, then stay right where you are, and we'll be right 
 Two very learned gentlemen with perhaps a different point of view than yours. I'm Art Bell, and this is Coast to Coast AM, where that happens.
 
 [01:21:55] Art Bell:  
-Representing the internationally known, well-respected Reasons to Believe, my guests this morning are indeed an interesting pair, Doctor Hugh Ross and Doctor Fuz Rana. And they'll be back in a moment. And we're about to open the phone lines. Just one little question before we do that. All right. Once again, Doctor Hugh Ross and Doctor Fuz Rana, gentlemen, welcome back. Just one quick question. Going back to this factual matter that Christians are, in fact, the minority. The biggest minority, I concede, but nevertheless a minority in terms of religious belief among the current population of six billion plus on the planet. We proselytize. We try and convert. That is something that Christians do. Is that fair to say?
+Representing the internationally known, well-respected Reasons to Believe, my guests this morning are indeed an interesting pair, Doctor Hugh Ross and Doctor Fuz Rana. And they'll be back in a moment. And we're about to open the phone lines. Just one little question before we do that. All right. Once again, Doctor Hugh Ross and Doctor Fuz Rana, gentlemen, welcome back. Just one quick question. Going back to this factual matter that Christians are, in fact, the minority. The biggest minority, I concede, but nevertheless a minority in terms of religious belief among the current population of 6 billion plus on the planet. We proselytize. We try and convert. That is something that Christians do. Is that fair to say?
 
 [01:22:58] Hugh Ross:  
 Ah, certainly.
