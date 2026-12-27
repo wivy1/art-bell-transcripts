@@ -1241,16 +1241,34 @@ Yes,
 Hello. I'm actually in Topock, but I first time I ever spoke to you was when you were interviewing now the senatorial candidate. I've lost my notes, but it was Charles something.
 
 [01:48:43] Art Bell:  
-All right. Well, right now we've got Professor Forstchen here. So, do you have a question
+All right. Well, right now we've got Professor Forstchen here. So, do you have a question for him?
 
 [01:48:48] Caller 2:  
-For him? I understand that, but he was-he was. His premise was our biggest threat was biological. And between my call and your probing, we got him to admit that either by hacking, sabotage, EMP, or a natural disaster, that we could-the grid would go down. And he pointed out the fact that our transformers, there's like 12 critical ones, and they're not made in this country. I spoke to Professor Forstchen on his EMP show and. Mentioned the San Jose shooting, the destruction of the transformers.
+I understand that, but he was-he was. His premise was our biggest threat was biological. And between my call and your probing, we got him to admit that either by hacking, sabotage, EMP, or a natural disaster, that we could-the grid would go down. And he pointed out the fact that our transformers, there's like 12 critical ones, and they're not made in this country. I spoke to Professor Forstchen on his EMP show and mentioned the San Jose
+
+[01:49:34] William R. Forstchen:  
+Yeah.
+
+[01:49:35] Caller 2:  
+Shooting, the destruction of the transformers.
 
 [01:49:38] Art Bell:  
 Oh, you know, I'm sure you're absolutely right. There's all kinds of things in our infrastructure that would not be immediately or even reasonably replaced, probably in our lifetimes, Professor. Still there?
 
 [01:49:56] William R. Forstchen:  
-Yes, I'm. Okay. The gentleman that called in, I believe I recall our conversation, and yeah, the particularly the high level transformers that are boosting the energy along our, you know, boosting it up and then boosting it back down along our high transmission lines, none of them are made in the United States. Right. And according to one study presented in Impact America, 80% of our generating capacity would still be offline five years later.
+Yes, I'm- yes.
+
+[01:49:57] Art Bell:  
+Okay.
+
+[01:49:59] William R. Forstchen:  
+The gentleman that called in, I believe I recall our conversation, and yeah, the particularly the high level transformers that are boosting the energy along our, you know, boosting it up and then boosting it back down along our high transmission lines, none of them are made in the United States.
+
+[01:50:20] Art Bell:  
+Right.
+
+[01:50:20] William R. Forstchen:  
+And according to one study presented in Impact America, 80% of our generating capacity would still be offline five years later.
 
 [01:50:29] Art Bell:  
 Professor, minus an EMP, our electrical grid in the U.S. is a patchwork mess of deteriorating rut in the road, slung together junk anyway.

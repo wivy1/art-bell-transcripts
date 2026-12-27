@@ -2658,13 +2658,19 @@ Well, then why why are things going so socially to hell in this country, where w
 Well, I was looking at it more planetary, you know, as a global thing.
 
 [02:33:17] Art Bell:  
-Well, yes, but if you look at a lot of places where there's crushing poverty, no running water. I'm not talking
+Well, yes, but if you look at a lot of places where there's crushing poverty, no running water, or almost none.
 
-[02:33:23] Caller 34:  
-About the violence.
+[02:33:22] Caller 34:  
+I'm not talking about the violence.
 
 [02:33:23] Art Bell:  
-No electricity. Well, I am because we're measuring technological advance with respect to social retreat.
+No electricity. Well, I am-
+
+[02:33:25] Caller 34:  
+Oh.
+
+[02:33:25] Art Bell:  
+Because we're measuring technological advance with respect to social retreat.
 
 [02:33:32] Caller 34:  
 Well, to answer that question, then I would think is the fact that people don't get to know each other anymore. As an individual, even as a woman, I don't need. I can work and make my own money. I can create my own environment. I can pay my own rent. Any individual can do that. At one time in history and society, people were interneeded each other very much. Now we've gotten where we don't get to know people, so whatever fears we have, we don't have them dissipated by people discussing them. And people are alone and afraid. And so the best way to make yourself safe is say, "I'm safe in here, and it's bad out there." That's my look at it.

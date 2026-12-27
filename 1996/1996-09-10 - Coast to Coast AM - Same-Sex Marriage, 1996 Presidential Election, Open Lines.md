@@ -1717,16 +1717,10 @@ Oh hi.
 Oh hi.
 
 [02:24:29] Caller 25 (Lou):  
-Didn't expect to be answered so quickly.
+Morning. I didn't expect to be answered so quickly.
 
 [02:24:31] Art Bell:  
-Well, when you call, you should always expect I might answer.
-
-[02:24:34] Caller 25 (Lou):  
-That's
-
-[02:24:35] Art Bell:  
-How it works.
+Well, when you call, you should always expect I might answer. That's how it works.
 
 [02:24:36] Caller 25 (Lou):  
 That's good. I'm Lou, and I'm calling from New Mexico.
@@ -1743,7 +1737,7 @@ Oh yes.
 [02:24:44] Caller 25 (Lou):  
 Yeah. I guess I'm getting it on another station with a time delay. Okay. I there was a previous caller who called and I can appreciate the dilemma, as he said that you seem to be in about the issue of gay marriage.
 
-[02:25:01] Caller 25 (Lou):  
+[02:25:01] Art Bell:  
 Mm-hmm.
 
 [02:25:02] Caller 25 (Lou):  

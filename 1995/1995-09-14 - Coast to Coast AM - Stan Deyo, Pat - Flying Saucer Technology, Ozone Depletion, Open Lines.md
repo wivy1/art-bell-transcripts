@@ -2000,16 +2000,16 @@ Exactly because we have all.
 Wait, stop, stop, stop, stop. Okay. Wait. Then how can you justify going over to what used to be Yugoslavia and enforcing an ethnic separation?
 
 [02:45:41] Caller 26 (Italian Stallion):  
-Because it could spread to Europe, you and everywhere else because you know I have a lot of relatives in Europe and Italy. I would hate to.
+Because it could spread to Europe, you and everywhere else because you know I have a lot of relatives in Europe and Italy. I would hate to-
 
 [02:45:50] Art Bell:  
-But
+But you're saying-
 
 [02:45:50] Caller 26 (Italian Stallion):  
-You're saying spread
+Have that spread out.
 
 [02:45:52] Art Bell:  
-Out. Yeah, but you're saying the people with ethnic diversity should enforce ethnic separation elsewhere in the world.
+Yeah, but you're saying the people with ethnic diversity should enforce ethnic separation elsewhere in the world.
 
 [02:45:57] Caller 26 (Italian Stallion):  
 Yeah, but we have people that are from Croatia and Serbia here. I mean, would you? Those people are concerned about their relatives over there.

@@ -1739,10 +1739,10 @@ But your soul, your memories, the energy that is you,
 Right?
 
 [01:47:44] Katia Romanoff:  
-Is it going to exist? I often think that it's going to be stirred into the pool of souls. You sort of get stirred in and mixed up. So I think your dreams, your you're touching on memories of other lives, not necessarily lives that you lived, even, but yes, it could be. It could be reincarnation, but it could
+Is it going to exist? I often think that it's going to be stirred into the pool of souls. You sort of get stirred in and mixed up. So I think your dreams, your you're touching on memories of other lives, not necessarily lives that you lived, even, but yes, it could be. It could be reincarnation, but it could be-
 
 [01:48:07] Art Bell:  
-Be some of these lives that I've been in, or even the majority of them, have been lives that would have been parallel to my own. In other words, would have been going on when I was alive.
+Some of these lives that I've been in, or even the majority of them, have been lives that would have been parallel to my own. In other words, would have been going on when I was alive.
 
 [01:48:23] Katia Romanoff:  
 Yes. See, so there you are. You are touching, tapping into the pool of souls. We can reach out and touch. Computers can be connected. All the computers in one office building can be connected. So why can't all the minds

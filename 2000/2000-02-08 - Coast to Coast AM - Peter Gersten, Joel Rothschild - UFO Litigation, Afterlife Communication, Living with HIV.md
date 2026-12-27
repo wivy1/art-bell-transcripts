@@ -1270,16 +1270,34 @@ I remember the beginning of the AIDS epidemic because I was on the air, Joel, an
 Boy, that was really tough, Art. That was really, really tough. Difficult for so many people. So much hatred. You know, there's that that preacher somewhere I think in Oklahoma that that that protests at AIDS funerals.
 
 [01:51:49] Art Bell:  
-Oh yes, he goes
+Oh yes, he goes to funerals. Yeah.
 
 [01:51:51] Joel Rothschild:  
-To funerals. Yeah. Yeah, it's always tough to deal with hate. I mean, it hurts, and it's incredibly difficult. Well,
+Yeah, it's always tough to deal with hate. I mean, it hurts, and it's incredibly difficult.
 
 [01:51:59] Art Bell:  
-Hate of your fellow man-that's one thing, and it's hard enough. But to be suggesting that the creator, the God, would bring this forth on homosexuals-that was predominantly said at that time. That must have been really rough. Maybe not. Maybe not so rough for you. I don't know. I don't know.
+Well, hate of your fellow man-that's one thing, and it's hard enough. But to be suggesting that the creator, the God, would bring this forth on homosexuals-that was predominantly said at that time. That must have been really rough. Maybe not. Maybe not so rough for you. I don't know. I don't know.
 
 [01:52:17] Joel Rothschild:  
-Well, the intellectual answer to that is that it's predominantly heterosexuals in Asia. It's predominantly heterosexuals in Africa, and now in this country, it's predominantly heterosexual women that are getting it. Yeah. Women of color. Oh, I know. So you know, the intelligent answer is that you know that's obviously not the case. Yeah. It's still painful to hear.
+Well, the intellectual answer to that is that it's predominantly heterosexuals in Asia. It's predominantly heterosexuals in Africa, and now in this country, it's predominantly heterosexual women that are getting it.
+
+[01:52:29] Art Bell:  
+Yeah.
+
+[01:52:30] Joel Rothschild:  
+Women of color.
+
+[01:52:30] Art Bell:  
+Oh, I know.
+
+[01:52:31] Joel Rothschild:  
+So you know, the intelligent answer is that you know that's obviously not the case.
+
+[01:52:36] Art Bell:  
+Yeah.
+
+[01:52:37] Joel Rothschild:  
+It's still painful to hear.
 
 [01:52:38] Art Bell:  
 West of the Rockies, you're on the air with Joel Rothschild. Hi.
@@ -1447,16 +1465,16 @@ Did you?
 Yeah, and that was what the caller earlier was saying with this girl that you know the sister was going to have the abortion, and the only thing is I've never been able to turn them on or off.
 
 [02:04:32] Art Bell:  
-I understand that I've had a couple in my life, and I couldn't control them starting, and I couldn't control them stopping, and I even tried to bring them on on purpose and couldn't. It was a total waste of effort. But when they came to me, they were so strong that they could not be ignored. I the comparison I made with the experience I had was it was like ocean waves washing over me, compelling me to go and do something, which I ultimately finally did, which was silly. I don't really want to tell this whole story again, but someone had a signal.
+I understand that I've had a couple in my life, and I couldn't control them starting, and I couldn't control them stopping, and I even tried to bring them on on purpose and couldn't. It was a total waste of effort. But when they came to me, they were so strong that they could not be ignored. I the comparison I made with the experience I had was it was like ocean waves washing over me, compelling me to go and do something, which I ultimately finally did, which was silly. I don't really want to tell this whole story again, but someone was-
 
 [02:05:07] Joel Rothschild:  
-There you go, Art. You had one.
+You had a signal. There you go, Art. You had one.
 
 [02:05:09] Art Bell:  
-It was a signal. You had
+It was a signal.
 
 [02:05:10] Joel Rothschild:  
-One. There you had it. That sounds just about what it felt like to me.
+You had one. There you had it. That sounds just about what it felt like to me.
 
 [02:05:14] Art Bell:  
 Yeah, it was so compelling that you could not possibly ignore it, and that's the way it was for me. But it only happened once. Wildcard line, you're on the air with Joel Rothschild. Hi.

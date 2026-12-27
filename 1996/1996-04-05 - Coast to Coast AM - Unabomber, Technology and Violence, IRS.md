@@ -3214,10 +3214,10 @@ You're saying I pound on the Aryan movement?
 Yes, yes.
 
 [03:09:00] Art Bell:  
-I do. All
+I do. It is true.
 
 [03:09:01] Caller 54:  
-The time.
+You attack them all the time.
 
 [03:09:01] Art Bell:  
 I do. Yes.
