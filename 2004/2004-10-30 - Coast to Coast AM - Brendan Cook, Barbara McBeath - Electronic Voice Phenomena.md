@@ -156,34 +156,46 @@ No.
 No, that's a band-aid on a bullet wound. We need to return to the sanity of one time across the nation. One, but one time. That's all we need. If they want to have different time zones, fine, have them. I realize the necessity of it for the sun sets in different areas at different times. So fine, fine, fine. Keep your time zones. But damn it, stop this switch twice a year. First-time caller line, you're on the air. Hello.
 
 [00:19:29] Caller 5:  
-Art Art Bell, an honor to actually speak to you.
+Art Bell, an honor to actually speak to you.
 
 [00:19:32] Art Bell:  
 I'm glad to have you here.
 
 [00:19:33] Caller 5:  
-Awesome. Hey, the daylight savings time is a whole ball of wax. But those tones you were playing from HAARP, you were just playing the program, I guess, before this last night.
+Awesome. Hey, the daylight savings time is a whole ball of wax. But those tones you were playing from HAARP, you were just playing the program, I guess, before this, from last night?
 
 [00:19:41] Art Bell:  
-Yes.
+Yes. Yes.
 
 [00:19:41] Caller 5:  
-In the '70s and '80s, that first tone you played was a test line that we would call, and it would measure the distance of the loop that you're in.
+In the '70s and '80s, that first tone you played was a test line that we would call, and it would measure the distance of the loop that you're in. How far-
 
 [00:19:50] Art Bell:  
-Yeah, I've heard that too. It does sound similar to that. So I'm wondering if they're just
+Yeah, I've heard that too. It does sound similar to that, doesn't it? Yeah.
 
-[00:19:54] Caller 5:  
-Testing the frequency range to see what bounces back with the delay of certain
+[00:19:53] Caller 5:  
+So I'm wondering if they're just testing with the frequency range to see what bounces back with the delay of certain frequencies-
 
 [00:19:58] Art Bell:  
-Frequencies. Well, they're hitting the ionosphere with a whole bunch of power, sir, as you know, and maybe it's just let's you know do a wide range of frequencies and see what happens.
+Well, they're-
+
+[00:19:59] Caller 5:  
+Delayed returns.
+
+[00:19:59] Art Bell:  
+They're hitting the ionosphere with a whole bunch of power, sir, as you know, and maybe it's just let's you know do a wide range of frequencies and see what happens.
 
 [00:20:09] Caller 5:  
-Yeah. Well, I'm in Miami, so I'm pretty far from it. I'm sure that's up in the northwest. Ah,
+Yeah. Well, I'm in Miami, so I'm pretty far from it, I'm sure. That's up in the northwest?
 
 [00:20:14] Art Bell:  
-Alaska, actually, Yeah. It's all the way to Alaska, but I guess the idea would be, you know, just play a wide range and aim them at the ionosphere with enough RF to cook meat, you know, at 100 miles, and let's see what happens. It's science, folks. Harry, throw the switch now. Goodbye. Those are very wise words.
+Ah, Alaska, actually.
+
+[00:20:15] Caller 5:  
+Yeah.
+
+[00:20:16] Art Bell:  
+It's all the way in Alaska, but I guess the idea would be, you know, just play a wide range and aim them at the ionosphere with enough RF to cook meat, you know, at 100 miles, and let's see what happens. It's science, folks. Harry, throw the switch now. Goodbye. Those are very wise words.
 
 Good morning, everybody. I'm Art Bell. Now I want you to listen very carefully because our phone numbers on the weekend are a little bit different. So please make note
 

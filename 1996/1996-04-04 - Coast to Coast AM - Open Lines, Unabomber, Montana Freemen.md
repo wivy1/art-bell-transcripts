@@ -752,22 +752,22 @@ Somebody broke into her apartment and potentially tried to rape her. As far as I
 Strangled.
 
 [01:09:11] Caller 11 (Craig):  
-And you know, I thought about the time. I thought, you know, maybe my you know I remember the obsession that my brother had with it. So I never, I never told any, I never said, I never went to the police.
+And you know, I thought about the time. I thought, you know, maybe my you know I remember the obsession that my brother had with it. So I never, I never told any, I never said, I never went to the police. I never-
 
 [01:09:24] Art Bell:  
 Two two questions. Was the murder solved?
 
 [01:09:27] Caller 11 (Craig):  
-No,
-
-[01:09:28] Art Bell:  
-It's
-
-[01:09:28] Caller 11 (Craig):  
-An unsolved murder.
+No. It's an unsolved murder.
 
 [01:09:29] Art Bell:  
-Unsolved murder. And to this day, you think it's possible?
+Unsolved murder. And-
+
+[01:09:31] Caller 11 (Craig):  
+Yeah.
+
+[01:09:31] Art Bell:  
+And to this day, you think it's possible?
 
 [01:09:34] Caller 11 (Craig):  
 It's possible. There was other signs. I remember my mother caught my brother making strange phone calls. He would take my sister's high school annual. Look up pretty girls in the annual, and call them and make. I don't know if he was making obscene phone calls or if he was just calling to talk to them. But, you know, like I say, I was fairly young at the time. The thought crossed my mind. You know, maybe he had something to do with it. And then, being my brother, I said, "No, you know, I know him better than that. He's not going to get involved in anything like that." And I, to this day, I've never told anybody about it. And I don't know if they'd still have evidence around if they collected any evidence at the time. My brother has since disappeared.

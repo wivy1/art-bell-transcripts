@@ -1025,19 +1025,37 @@ Well, sure. There's been a lot of advance since the day of the Zenith, sir.
 Yeah.
 
 [01:15:02] Art Bell:  
-It was a- it was of its time, the classic radio. But you know, there's new transistor devices that are far by magnitudes more sensitive and selective. Actually,
+It was a- it was of its time, the classic radio. But you know, there's new transistor devices that are far by magnitudes more sensitive and selective.
 
 [01:15:15] Caller 8:  
-Yeah, this radio has eight tubes in it.
+Actually, yeah, this radio has eight tubes in it.
 
 [01:15:17] Art Bell:  
-Oy, you've got one of the really old ones. Yeah. All right.
+Oy, you've got one of the really old ones.
 
 [01:15:20] Caller 8:  
-Say, I think it's a 1948.
+Yeah,
+
+[01:15:21] Art Bell:  
+All right.
+
+[01:15:21] Caller 8:  
+I'd say, I think it's a 1948.
 
 [01:15:22] Art Bell:  
-That'd be about right. I've got to run. Okay. Thank you, sir. Thank you very much for the call, my international line. Now, I want people way out there. Give me somebody in the Pacific. I want somebody on Johnston Island, or on the island of Okinawa, or Japan, or China, or Guam, or Tahiti. I wish they could get through from Tahiti. I really, really would like to get a call from Tahiti. So what about it? International, 702-727-1222. That's area code 702-727-1222. On our international line, you're on the air. Hello. Hello.
+That'd be about right. I've got to run.
+
+[01:15:25] Caller 8:  
+Okay. Thank you, sir.
+
+[01:15:26] Art Bell:  
+Thank you very much for the call, my international line. Now, I want people way out there. Give me somebody in the Pacific. I want somebody on Johnston Island, or on the island of Okinawa, or Japan, or China, or Guam, or Tahiti. I wish they could get through from Tahiti. I really, really would like to get a call from Tahiti. So what about it? International, 702-727-1222. That's area code 702-727-1222. Gotta jump in on this quickly. Hello there, on our international line, you're on the air.
+
+[01:16:09] Caller 9:  
+Hello?
+
+[01:16:10] Art Bell:  
+Hello.
 
 [01:16:10] Caller 9:  
 Hi, Art.
@@ -1052,10 +1070,10 @@ How are you doing?
 I'm doing fine. Where are you?
 
 [01:16:14] Caller 9:  
-I'm from Longyearbyen, which
+I'm from Longyear, Spitsbergen.
 
 [01:16:17] Art Bell:  
-Is where.
+Which is where?
 
 [01:16:18] Caller 9:  
 It's about 150 miles north of Norway.

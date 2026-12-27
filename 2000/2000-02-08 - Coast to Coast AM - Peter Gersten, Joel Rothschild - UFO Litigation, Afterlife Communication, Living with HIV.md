@@ -313,10 +313,10 @@ Exactly. Now now you have to also remember that this case has a far-reaching eff
 I have one really important question here. In your opinion, would it be-I don't want to say legal-would it be something the government would do in response to an FOI request of the sort that you made, if there is a national security issue at stake here, for them to reply no? In other words, under the guise of national security, could they politically check the no box and get away with it?
 
 [00:29:08] Peter Gersten:  
-Well, that would be deceitful, and I only can go by past experience. In the lawsuit against the Central Intelligence Agency, documents, stated they found documents, and withheld them on national security grounds, which was upheld by the district court and the U.S. Court of Appeals. The National Security Agency searched their files, found documents, stated they found documents, and stated we're not giving them to you on national security. That was upheld by the district court, the U.S. Court of Appeals, and the U.S. Supreme Court. So there's precedent for the Department of Defense saying we have documents, you're not getting them, national security, and I'm sure Judge McNamee would uphold that decision. God, that would
+Well, that would be deceitful, and I only can go by past experience. In the lawsuit against the Central Intelligence Agency, documents, stated they found documents, and withheld them on national security grounds, which was upheld by the district court and the U.S. Court of Appeals. The National Security Agency searched their files, found documents, stated they found documents, and stated we're not giving them to you on national security. That was upheld by the district court, the U.S. Court of Appeals, and the U.S. Supreme Court. So there's precedent for the Department of Defense saying we have documents, you're not getting them, national security, and I'm sure Judge McNamee would upheld that decision.
 
 [00:29:51] Art Bell:  
-Hold. That would just start a firestorm by itself, though.
+God, that would hold- that would just start a firestorm by itself, though.
 
 [00:29:54] Peter Gersten:  
 Well, you'd get a lot of publicity.
@@ -1369,7 +1369,7 @@ No, I'm not patronizing you, Art. You are one bright man, because I'll tell you,
 Sure,
 
 [01:56:40] Joel Rothschild:  
-You're right. I mean, you're absolutely 100 right. That's how I learned to listen to the message.
+You're right. I mean, you're absolutely 100 percent right. That's how I learned to listen to the message.
 
 [01:56:47] Art Bell:  
 You're so fortunate.
@@ -1378,22 +1378,40 @@ You're so fortunate.
 I mean, I can't believe that you got that.
 
 [01:56:49] Art Bell:  
-So many of us, you know, we want to know, we want to believe, and that's why I have people like you on the radio, because I haven't met that same kind of concrete proof that you have. I wish I felt it. I wish I was as confident. Well,
+So many of us, you know, we want to know, we want to believe, and that's why I have people like you on the radio, because I haven't met that same kind of concrete proof that you have.
+
+[01:57:04] Joel Rothschild:  
+Mm-hmm.
+
+[01:57:04] Art Bell:  
+I wish I felt it.
+
+[01:57:06] Joel Rothschild:  
+Mm.
+
+[01:57:06] Art Bell:  
+I wish I was as confident.
 
 [01:57:08] Joel Rothschild:  
-Read the book.
+Well, read the book.
 
-[01:57:08] Art Bell:  
-It
+[01:57:11] Art Bell:  
+Yeah.
 
-[01:57:08] Joel Rothschild:  
-May it may it may give you some. I mean, you know, it's secondhand, but it's pretty pretty close to documenting it.
+[01:57:11] Joel Rothschild:  
+It may-
+
+[01:57:12] Art Bell:  
+That's right.
+
+[01:57:12] Joel Rothschild:  
+It may, it may give you some. I mean, you know, it's secondhand, but it's pretty pretty close to documenting it.
 
 [01:57:19] Art Bell:  
-Do you think that when somebody is open to this, when you have made yourself receptive to these sorts of messages, that they are very much more likely to be received? I guess the answer to that is absolutely
+Do you think that when somebody is open to this, when you have made yourself receptive to these sorts of messages, that they are very much more likely to be received? I guess the answer to that is absolutely yes, of course.
 
-[01:57:35] Joel Rothschild:  
-Yes. I would assume so, but I don't know. You know, these were thrust upon me. I didn't ask for any of this to happen. I didn't expect any of this. You know, and there's times where I wish, you know, I wish it would happen more. If something goes wrong, I'm wishing I would know. you know. I could hear Albert say what to do. It's just not something that you can turn on and off.
+[01:57:37] Joel Rothschild:  
+I would assume so, but I don't know. You know, these were thrust upon me. I didn't ask for any of this to happen. I didn't expect any of this. You know, and there's times where I wish, you know, I wish it would happen more. If something goes wrong, I'm wishing I would know. you know. I could hear Albert say what to do. It's just not something that you can turn on and off.
 
 [01:57:57] Art Bell:  
 Do you now feel his presence really gone? In other words, from where it was when you would get occasional signals, messages suddenly gone. I mean, you can feel the vacuum.
