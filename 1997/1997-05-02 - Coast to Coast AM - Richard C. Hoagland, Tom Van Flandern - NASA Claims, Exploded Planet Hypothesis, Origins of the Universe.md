@@ -407,7 +407,7 @@ Okay. Well, it touches on something that I think you asked your guests last nigh
 What is your favorite?
 
 [00:39:40] Tom Van Flandern:  
-The universe, as as as I see it, is the see it, is the one I described in my own book, which is a universe that is infinite and non-expanding. But the reason that has to come from first principles and has to be have to derive it deductively. You can't just guess at these things.
+The universe, as I see it, is the one I described in my own book, which is a universe that is infinite and non-expanding. But the reason that has to come from first principles and has to be- you have to derive it deductively. You can't just guess at these things.
 
 [00:40:02] Art Bell:  
 Infinite and non-expanding. In other words, it did not originate with Big Bang, but rather was, as we think of it, always there.
@@ -418,13 +418,14 @@ That's right. And your listener is asking a question about why we think the univ
 [00:40:17] Art Bell:  
 The redshift.
 
+[00:40:18] Tom Van Flandern:  
+Redshift of light from galaxies.
+
 [00:40:20] Art Bell:  
-Redshift of light from galaxies. It's
+It's not due to speed of the object leaving us, in effect, but rather that as the light passes, massive things.
 
-Not due to speed of the object leaving us, in effect, but rather that as the light passes, massive things. That's right.
-
-[00:40:31] Tom Van Flandern:  
-That's a little bit of a confusion of another effect, which is called gravitational lensing, which is the bending of light in the path. But the proposal that was referred to last night by your guests was an old idea that quasars, which have these very high red shifts, might actually be shot out of galaxies. That idea was discarded years ago, and current thinking is that the red shift of very high redshift objects like quasars is gravitational, meaning not not not that light, but light leaving this high redshift object. It may be, strong gravity field. Of to counter that gravity field, it loses energy on the way out, and that makes it redshifted.
+[00:40:33] Tom Van Flandern:  
+That's right. That's a little bit of a confusion of another effect, which is called gravitational lensing, which is the bending of light in the path. But the proposal that was referred to last night by your guests was an old idea that quasars, which have these very high red shifts, might actually be shot out of galaxies. That idea was discarded years ago, and current thinking is that the red shift of very high redshift objects like quasars is gravitational, meaning not not not that light, but light leaving this high redshift object. It may be, say, a superdense star. It would have such a strong gravity field. Of to counter that gravity field, it loses energy on the way out, and that makes it redshifted.
 
 [00:41:24] Art Bell:  
 All right.
