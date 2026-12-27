@@ -549,10 +549,16 @@ Right.
 What-
 
 [00:57:45] Peter Novak:  
-Of memory and of self-
+Of memory and of a self-
 
 [00:57:47] Art Bell:  
-Yeah, of any sort of self awareness at all,
+Yeah.
+
+[00:57:48] Peter Novak:  
+Self-awareness.
+
+[00:57:48] Art Bell:  
+Of any sort of self-awareness at all,
 
 [00:57:51] Peter Novak:  
 Right.

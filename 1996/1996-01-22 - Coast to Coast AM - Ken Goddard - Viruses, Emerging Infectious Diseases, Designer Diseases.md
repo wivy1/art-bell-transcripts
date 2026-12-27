@@ -807,24 +807,22 @@ Design-
 First of all, I don't know there'd be anything to stop it.
 
 [00:31:34] Art Bell:  
-You can't design a- Right, but you can't design a, by regulation, viruses and send them loose. I mean, you're not that level. But what about the private sector, Ken? What regulates that? Who says that some lab in Kansas City somewhere, privately funded, isn't doing something that would just tear the?
+You can't design a- Right, but you can't design a, by regulation, viruses and send them loose. I mean, you're not that level. But what about the private sector, Ken? What regulates that? Who says that some lab in Kansas City somewhere, privately funded,
 
-[00:31:53] Ken Goddard:  
-Yeah, that's the that's
+[00:31:50] Ken Goddard:  
+Mm-hmm.
 
-The problem. I mean, even to regulate a laboratory, it's very hard to know what's going on in a lab. People have made illicit drugs in college chemistry labs while regular experiments are going on. I mean, you know, most things are white powders. Ah, that's a problem. Yeah, you know how much of a police state you want us to be, and where you've got what hundreds of thousands of what FBI agents, my FBI buddies will whack me on the head, going out looking for these things. We don't do that.
+[00:31:50] Art Bell:  
+isn't doing something that would just scare the heck out of us?
+
+[00:31:54] Ken Goddard:  
+Well, that's the problem. I mean, even to regulate a laboratory, it's very hard to know what's going on in a lab. People have made illicit drugs in college chemistry labs while regular experiments are going on. I mean, you know, most things are white powders. Ah, that's a problem. Yeah, you know how much of a police state you want us to be, and where you've got what hundreds of thousands of what FBI agents, my FBI buddies will whack me on the head, going out looking for these things. We don't do that.
 
 [00:32:34] Art Bell:  
-All right, east of the Rockies, you're on the air with Ken Goddard.
+All right, east of the Rockies, you're on the air with Ken Goddard. Hi.
 
 [00:32:37] Caller 9:  
-Hi,
-
-[00:32:37] Art Bell:  
-How
-
-[00:32:37] Caller 9:  
-You doing?
+How you doing?
 
 [00:32:38] Art Bell:  
 Okay, where are you?

@@ -2913,10 +2913,10 @@ Well, you know, I must have misunderstood you because you said, "Well, we're goi
 For L.A.
 
 [02:38:15] Caller 39:  
-Well, okay. All
+Well, okay. Well-
 
 [02:38:16] Art Bell:  
-Right, thank thank you very much. We're celebrating two things in Los Angeles, okay? The fact that the survey just came out, L.A. is the second largest radio market in the whole country, and we're number one there. Number one. That's one thing, and the other is that they're going to start running Dreamland this coming Sunday, midnight three in L.A. So that's what we're celebrating. That's why that line is open for L.A. West of the Rockies, you're on the air. Hi.
+All right. Thank you very much. We're celebrating two things in Los Angeles, okay? The fact that the survey just came out, L.A. is the second largest radio market in the whole country, and we're number one there. Number one. That's one thing, and the other is that they're going to start running Dreamland this coming Sunday, midnight three in L.A. So that's what we're celebrating. That's why that line is open for L.A. West of the Rockies, you're on the air. Hi.
 
 [02:38:42] Caller 40:  
 Good morning. I just have a question.

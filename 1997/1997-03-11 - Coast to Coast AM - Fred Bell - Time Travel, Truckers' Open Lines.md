@@ -603,13 +603,19 @@ Yeah, at the moment all this energy concentrated with all these different freque
 Do you have any way to control which direction it goes?
 
 [00:34:15] Fred Bell:  
-Yeah, we we the way I did it, the way I worked with it, I only knew how to go forward. That's the only thing I could do. I all the whole idea of the experiment was to break out of. All
+Yeah, the way I did it, the way I worked with it, I only knew how to go forward. That's the only thing I could do. The whole idea of the experiment was to break out of-
 
 [00:34:26] Art Bell:  
-Right. How do you know? How do you know that you went anywhere? What you told me.
+All right. How do you know?
+
+[00:34:27] Fred Bell:  
+Physical plane.
+
+[00:34:28] Art Bell:  
+How do you know that you went anywhere? What you told me-
 
 [00:34:30] Fred Bell:  
-Well, it's real simple because in one of these capacitors, in one of these, the door to go into this thing was like had it had all these capacitors on it. had a had I had a hole through it, so had a porthole, and you could see out.
+Well, it's real simple because in one of these capacitors, in one of these, the door to go into this thing was like had it had all these capacitors on it. I had a hole through it, so had a porthole, and you could see out.
 
 [00:34:42] Art Bell:  
 Huh.
@@ -4292,10 +4298,10 @@ That's right. You guys have to pay a lot of extra money for tax, huh?
 It's just the exchange, not the tax.
 
 [03:15:15] Art Bell:  
-Oh yeah, there is a tax. There
+Oh yeah, there is a tax. There is too.
 
-[03:15:16] Caller 56 (Rob):  
-Is too. Okay, there might be, but mostly just exchange.
+[03:15:17] Caller 56 (Rob):  
+Okay, there might be, but mostly just exchange.
 
 [03:15:19] Art Bell:  
 I mean, they come. They come. My understanding is that when you order something, they actually come to your door and they collect that right when you get the item.

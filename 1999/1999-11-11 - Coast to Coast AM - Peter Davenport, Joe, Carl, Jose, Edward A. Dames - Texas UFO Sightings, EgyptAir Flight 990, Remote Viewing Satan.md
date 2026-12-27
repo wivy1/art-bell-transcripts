@@ -1441,10 +1441,10 @@ It appears to be. They appear to be the way the church fathers describe them as 
 What can you tell me about their function?
 
 [01:52:30] Edward A. Dames:  
-They are the they're engineers. They engineer circumstances. That's one thing that I know. They set up circumstances for us to walk into and to deal with. That's one thing that they do. All
+They're engineers. They engineer circumstances. That's one thing that I know. They set up circumstances for us to walk into and to deal with. That's one thing that they do.
 
 [01:52:45] Art Bell:  
-Right. Let me try this one out. We have had really reliable reports. I've had them on the air here, Ed, of UFOs hovering over U.S. strategic silos, ICBM silos. There have been reports on national television of objects hovering over Russian silos. In our case, missiles were actually shut down. In the case of the Russians, they were actually sent into a launch sequence. Now, I have information that you believe that not only are angels real, but that they disarmed-I repeat, disarmed-nuclear missiles worldwide, and nobody could explain it. And you believe that this is what they did. Is that accurate?
+All right. Let me try this one out. We have had really reliable reports. I've had them on the air here, Ed, of UFOs hovering over U.S. strategic silos, ICBM silos. There have been reports on national television of objects hovering over Russian silos. In our case, missiles were actually shut down. In the case of the Russians, they were actually sent into a launch sequence. Now, I have information that you believe that not only are angels real, but that they disarmed-I repeat, disarmed-nuclear missiles worldwide, and nobody could explain it. And you believe that this is what they did. Is that accurate?
 
 [01:53:42] Edward A. Dames:  
 In a couple of cases, there's something that I call-I term-transcendental technology, glowing spheres that hovered. Let's say, a securo in New Mexico was a good example. There was a case where a typical of this of this class of the phenomenon, a phenomenon, where a glowing sphere, actually several, hovered outside a nuclear weapon storage depot near Sakhalin.
@@ -2257,16 +2257,28 @@ I think there is an interesting thing occurring here that I'm beginning to notic
 Well, we know there are a lot of Russian suitcase nuclear devices missing, gone, gone, gone. We know that's true.
 
 [02:56:37] Edward A. Dames:  
-That's surmise. That that you don't know that you've heard that, but that is surmise. There may be some missing, but we're looking. PsiTech is looking at that now. We are actually going to look for missing special atomic demolitions munitions that may be in North America, and that project will begin next week. Having said that, recall that I've said that the first use of a nuclear weapon will be by the North Koreans. Right. That, of course, does not, you know, denigrate the search for these. Ostensibly, we'll find out if they're really here or not. These stay-behind devices that may or may not have made their way into the North American continent, we will find them. They are such unique targets that they're easy to find. Okay. Let's say.
+That's surmise. That that you don't know that you've heard that, but that is surmise. There may be some missing, but we're looking. PsiTech is looking at that now. We are actually going to look for missing special atomic demolitions munitions that may be in North America, and that project will begin next week. Having said that, recall that I've said that the first use of a nuclear weapon will be by the North Koreans.
 
-[02:57:30] Art Bell:  
+[02:57:09] Art Bell:  
+Right.
+
+[02:57:09] Edward A. Dames:  
+That, of course, does not, you know, denigrate the search for these. Ostensibly, we'll find out if they're really here or not. These stay-behind devices that may or may not have made their way into the North American continent, we will find them. They are such unique targets that they're easy to find.
+
+[02:57:29] Art Bell:  
+Okay, let's say-
+
+[02:57:30] Edward A. Dames:  
+They're easy to locate.
+
+[02:57:31] Art Bell:  
 Oh, let's let's take let's just set you up here with a scenario. Let's say Ed that you discovered that there was a nuclear device in Chicago. Okay. Let's say just just for the sake of argument, we're not saying there really is one, but you found one and you found it in Chicago. What the hell could you do with that information? What would you do with it?
 
 [02:57:54] Edward A. Dames:  
-FBI, the FBI, the Department of Energy, the White House, the Defense Intelligence Agency, and the Central Intelligence Agency would get a copy of PsiTech's reports, and we call these. If if it looks like a terror, if it was a hidden weapon, we would just report the location and other things. If it were a terrorist attempt, we would issue an intent to detonate warning report, and that would be an urgent report that would go to those agencies. All
+FBI, the FBI, the Department of Energy, the White House, the Defense Intelligence Agency, and the Central Intelligence Agency would get a copy of PsiTech's reports, and we call these. If if it looks like a terror, if it was a hidden weapon, we would just report the location and other things. If it were a terrorist attempt, we would issue an intent to detonate warning report, and that would be an urgent report that would go to those agencies.
 
 [02:58:27] Art Bell:  
-Right, hold on, Ed. We'll be right back, and we'll try and get to the phones in this final segment coming up. I'm Art Bell.
+All right, hold on, Ed. We'll be right back, and we'll try and get to the phones in this final segment coming up. I'm Art Bell.
 
 [03:00:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

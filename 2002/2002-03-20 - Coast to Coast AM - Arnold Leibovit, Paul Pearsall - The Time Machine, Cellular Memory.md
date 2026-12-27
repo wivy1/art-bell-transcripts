@@ -1090,13 +1090,19 @@ Not with this case because it's not mine.
 Okay.
 
 [01:20:04] Paul Pearsall:  
-The other ones tonight are the ones that I wanted to control. That all
+The other ones tonight, Art-
+
+[01:20:05] Art Bell:  
+Okay.
+
+[01:20:05] Paul Pearsall:  
+Are the ones that I wanted to control that for.
 
 [01:20:07] Art Bell:  
-Right? That's well,
+All right. That's fine.
 
 [01:20:07] Paul Pearsall:  
-That's possible, but that's not even the story. Here comes the story that I am part of the story. I am sure of. Here's the thing that stunned me, and again for your audience, this is hearsay. This is somebody telling me, then the kid telling me, so I had no way of controlling this.
+Well, that's possible, but that's not even the story. Here comes the story that I am- part of the story I am sure of. Here's the thing that stunned me, and again for your audience, this is hearsay. This is somebody telling me, then the kid telling me, so I had no way of controlling this.
 
 [01:20:21] Art Bell:  
 Right.

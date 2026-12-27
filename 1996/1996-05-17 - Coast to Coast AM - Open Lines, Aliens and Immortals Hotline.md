@@ -1144,37 +1144,61 @@ Then rest quietly, at ease, and we'll be right back.
 You're back on the air again. Thank you for holding.
 
 [01:04:13] Caller 16 (Stephen):  
-Hello,
+Hello.
 
 [01:04:13] Art Bell:  
-Hello. All
+Hello.
 
 [01:04:14] Caller 16 (Stephen):  
-Right. Project Argus. I just wanted to let people know over the airways because they can get more of them involved than probably the magazine can about Project Argus. And the name is, of course, based on the Greek mythological god Argus, who was all seeing with millions of eyes, right? And he can see everything at once,
+All right. Project Argus. I just wanted to let people know over the airways because they can get more of them involved than probably the magazine can about Project Argus. And the name is, of course, based on the Greek mythological god Argus, who was all seeing with millions of eyes.
+
+[01:04:34] Art Bell:  
+Right.
+
+[01:04:34] Caller 16 (Stephen):  
+And he can see everything at once.
 
 [01:04:36] Art Bell:  
-Right?
+Right.
 
 [01:04:36] Caller 16 (Stephen):  
-So anyway, SETI, the search for extraterrestrial intelligence program, lost its funding from the government, and a few scientists have been doing it cheaply, keeping it going. And
+So anyway, SETI, the search for extraterrestrial intelligence program, lost its funding from the government, and a few scientists have been doing it cheaply, keeping it going. And they came up with this idea.
 
 [01:04:48] Art Bell:  
-They well, they will nevertheless, yeah, they will nevertheless monitor literally millions, if not billions, of frequencies at the same time using large radio telescopes. It is what SETI was going to be, perhaps on a slightly smaller scale. You know what I wonder though, sir?
+Well, they will nevertheless, yeah, they will nevertheless monitor literally millions, if not billions, of frequencies at the same time using large radio telescopes. It is what SETI was going to be, perhaps on a slightly smaller scale.
+
+[01:05:03] Caller 16 (Stephen):  
+Correct.
+
+[01:05:03] Art Bell:  
+You know what I wonder though, sir?
 
 [01:05:05] Caller 16 (Stephen):  
-Yeah.
+Yes.
 
 [01:05:05] Art Bell:  
-If we did get a signal,
+If we did get a signal, would they tell us?
 
-[01:05:08] Caller 16 (Stephen):  
-Would they tell us? Well, they might now that the government's not involved.
+[01:05:11] Caller 16 (Stephen):  
+Well, they might now that the government's not involved.
 
 [01:05:14] Art Bell:  
 I wouldn't hold your breath,
 
 [01:05:16] Caller 16 (Stephen):  
-But I think it's a great idea to get because this way they can be with people all around the nation getting involved in it. We can have them pointed at all directions, just like Argus, all seen. I think it's a good idea, though.
+But I think it's a great idea to get because this way they can be with people all around the nation getting involved in it. We can have them pointed at all directions, just like Argus, all-seeing.
+
+[01:05:29] Art Bell:  
+Mm-hmm.
+
+[01:05:30] Caller 16 (Stephen):  
+And-
+
+[01:05:31] Art Bell:  
+All right.
+
+[01:05:31] Caller 16 (Stephen):  
+I think it's a good idea, though.
 
 [01:05:32] Art Bell:  
 All right, I do too. As a matter of fact, I do too. But I do question private or public whether we would really be told. I mean, I wonder what their list of notification reads like. In case you receive a signal, notify the following people. Who do you think is at the top of the list? CBS Dan Rather Wolf Blitzer on CNN. What do you think there are agency names toward the top of the list for notification? Or do you think there's more than one list west of the Rockies? You're on the air. Hello.

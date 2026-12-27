@@ -2242,11 +2242,11 @@ Yes, hello.
 [04:20:28] Caller 19 (Tom):  
 Hold on a second.
 
-[04:20:29] Art Bell:  
+[04:20:29] Caller 19 (Tom):  
 Got that?
 
 [04:20:30] Art Bell:  
-Yes, got that.
+Yeah, got that.
 
 [04:20:31] Caller 19 (Tom):  
 Right. Okay. What a surprise.
@@ -2255,13 +2255,13 @@ Right. Okay. What a surprise.
 Where are, where are you out there on the highway?
 
 [04:20:36] Caller 19 (Tom):  
-I'm at mile marker two sixteen on I-5, listening on eleven twenty KPNW out of Eugene, Oregon. All
+I'm at mile marker two sixteen on I-5, listening on eleven twenty KPNW out of Eugene, Oregon.
 
 [04:20:47] Art Bell:  
-Right.
+All right.
 
 [04:20:47] Caller 19 (Tom):  
-Art whacked out. Leave them caps alone. Got that?
+Art, whacked out. Leave them cats alone. Got that?
 
 [04:20:53] Art Bell:  
 Yeah.
@@ -2273,7 +2273,13 @@ Okay, great. Robert.
 Mhm.
 
 [04:20:56] Caller 19 (Tom):  
-Hello, Robert. Yes. Ghost Wolf. This is Tom.
+Hello, Robert.
+
+[04:20:58] Robert Ghost Wolf:  
+Yes.
+
+[04:20:58] Caller 19 (Tom):  
+Ghost Wolf. This is Tom.
 
 [04:21:00] Robert Ghost Wolf:  
 Hey, Tom.

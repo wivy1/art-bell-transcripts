@@ -26,7 +26,7 @@ Yeah, I guess so, as long as I don't bring up anything about.
 So you were getting the reports that Project Blue Book was collecting; that they were allowing to the public only those they were explaining. You were actually handling the files that were unexplained?
 
 [00:01:32] Kewper:  
-Yes. Probably not all of them, but at least we were one of the groups investigating the unexplained. I know when they closed down Project Blue Book they said they had found absolutely nothing as far as what they did in Project Blue Book that wasn't explained. And that was actually true because anything they didn't explain would be sent to Fort Belvoir in Virginia and then farmed out from there to other military. The FBI was involved with some of the things, too, I know, because FBI would show up on some of these peoples' doorsteps.
+Yes. Probably not all of them, but at least we were one of the groups investigating the unexplained. I know when they closed down Project Blue Book they said they had found absolutely nothing as far as what they did in Project Blue Book that wasn't explained. And that was actually true because anything they didn't explain would be sent to Fort Belvoir in Virginia and then farmed out from there to other military. The FBI was involved with some of the things, too, I know, because FBI would show up on some of these people's doorsteps.
 
 [00:02:10] Linda Moulton Howe:  
 What were the years that you were personally working in the CIA and handling these highly classified reports related to the UFO phenomenon?

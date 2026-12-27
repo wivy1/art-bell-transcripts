@@ -405,7 +405,7 @@ What's your feeling about that aspect of it, the out of body?
 [00:50:24] Raymond Fowler:  
 The aspect is that I've come across so many cases, including the one that Linda Moulton Howe was talking about, involving an out of the body experience abduction and the physical body being left behind. I've come across so many of those that I'm saying that my next, well, I'm working on it now, book will deal with this particular aspect.
 
-I think that you can't ignore these things. See, what a report written by an investigator usually reflects that investigator’s, unfortunately, because no one's completely objective, his or her's own world view.
+I think that you can't ignore these things. See, what a report written by an investigator usually reflects that investigator’s, unfortunately, because no one's completely objective, his or hers own world view.
 
 [00:51:08] Art Bell:  
 Sure.
