@@ -826,7 +826,7 @@ Ah, hello, Patrick Snow. Sorry, that's the last name.
 Yeah,
 
 [01:16:24] Caller 9 (Patrick):  
-Patrick in Portland, Oregon. Yeah, this is a very interesting topic. It's kind of synchronous for me. I was just reading about the Templars last night for the first time in quite a while in just an encyclopedia with a best friend of mine. Before that, the only thing I had read about them was just reading Umberto Eco's novel Foucault's Pendulum. So I just have a question for Mr. Morning Sky. Emphatically not for art. It's about the relationship between the Templars and Freemasonry, if there is one.
+Patrick in Portland, Oregon. Yeah, this is a very interesting topic. It's kind of synchronous for me. I was just reading about the Templars last night for the first time in quite a while in just an encyclopedia with a best friend of mine. Before that, the only thing I had read about them was just reading Umberto Eco's novel Foucault's Pendulum. So I just have a question for Mr. Morning Sky. Emphatically not for Art. It's about the relationship between the Templars and Freemasonry, if there is one.
 
 [01:16:55] Art Bell:  
 Oh, you know I can't comment on. Yeah,

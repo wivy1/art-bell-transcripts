@@ -875,7 +875,7 @@ Or area code 602-404-8094.
 Okay. Now, during what times?
 
 [01:49:54] Robert Morning Sky:  
-Usually, there is someone who is in the office, which is really in my home, anywhere from 7 or 8 in the morning through about midnight. We put in horrendously long hours, and if nobody is here, there is an answering machine on both lines so that people can reach us. We have a fax number if they want to reach us in that regard. But the Morning Sky Prophesies book, again, we just released, and then this new one, which is going to, I think, this really disturb a lot of people, is the world's oldest religion, in which we begin to define this is what it was, and this is where we have been in the past.
+Usually, there is someone who is in the office, which is really in my home, anywhere from 7 or 8 in the morning through about midnight. We put in horrendously long hours, and if nobody is here, there is an answering machine on both lines so that people can reach us. We have a fax number if they want to reach us in that regard. But the Morning Sky Prophecies book, again, we just released, and then this new one, which is going to, I think, this really disturb a lot of people, is the world's oldest religion, in which we begin to define this is what it was, and this is where we have been in the past.
 
 [01:50:32] Art Bell:  
 All right, and again, area code 602-404-8050, or area code 602-404-8094. Call between 8 in the morning and midnight Pacific time.
