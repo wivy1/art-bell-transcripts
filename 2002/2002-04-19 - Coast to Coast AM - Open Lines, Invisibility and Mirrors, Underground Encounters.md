@@ -3526,19 +3526,25 @@ How are you tonight?
 I'm well. I'm okay. Fascinated.
 
 [03:32:32] Caller 34:  
-Good. I've got well one quick little note I have is on your invisibility thing. Perhaps what you're doing with the cop was opposite invisibility.
-
-[03:32:40] Art Bell:  
-Where you actually
-
-[03:32:42] Caller 34:  
-Drew attention to yourself instead of making yourself invisible.
+Good. I've got well one quick little note I have is on your invisibility thing. Perhaps what you're doing with the cop was opposite invisibility, where you actually drew attention to yourself instead of making yourself invisible.
 
 [03:32:45] Art Bell:  
-Yeah, but I I thought and and most times you wouldn't you think it would be all right to just you know just inch past the cop. Yeah, he's doing this. Come on, I mean, but I mean, you're literally just crawling past him, but and so he's just watching this, toom toom toom toom. Finally, you get past him, and he flips on the lights, and oh man!
+Yeah, but I I thought and and most times you wouldn't you think it would be all right to just you know just inch past the cop? Yeah, you're doing the speed limit.
+
+[03:32:54] Caller 34:  
+Yeah, I mean, come on, right?
+
+[03:32:55] Art Bell:  
+I mean, but I mean, you're literally just crawling past him, but and so he's just watching this, toom toom toom toom. Finally, you get past him, and he flips on the lights, and oh man!
 
 [03:33:05] Caller 34:  
-Yeah, as a little boy, you know. But I do have a quick invisibility story for you. Oh. Yeah, about well, I guess it's about 10 years ago. My neighbor girl, I'm married. My neighbor girl used to come over. We always went swimming at night, you know, late at night, and she had a really possessive boyfriend that used to, you know, he would like stalk her almost. And on this one particular evening, it was a full moon out, and we were in the pool, you know, swimming around, no lights on other than the moonlight.
+Yeah, as a little boy, you know. But I do have a quick invisibility story for you.
+
+[03:33:09] Art Bell:  
+Oh?
+
+[03:33:10] Caller 34:  
+Yeah, about- well, I guess it's about 10 years ago. My neighbor girl, I'm married. My neighbor girl used to come over. We always went swimming at night, you know, late at night, and she had a really possessive boyfriend that used to, you know, he would like stalk her almost. And on this one particular evening, it was a full moon out, and we were in the pool, you know, swimming around, no lights on other than the moonlight.
 
 [03:33:31] Art Bell:  
 Yeah.
@@ -3547,10 +3553,10 @@ Yeah.
 And we see him sneak into her backyard.
 
 [03:33:33] Art Bell:  
-Oh,
+Oh, great!
 
 [03:33:34] Caller 34:  
-Great! Right next door.
+Right next door.
 
 [03:33:35] Art Bell:  
 Yeah.
@@ -3570,13 +3576,7 @@ It might have been.
 But he really, he really couldn't see you.
 
 [03:34:11] Caller 34:  
-No, absolutely not. And we joke about it even to this day, and we're still amazed at the fact that you know he never spotted myself or her.
-
-[03:34:19] Art Bell:  
-You know, it's
-
-[03:34:19] Caller 34:  
-Like he looked right through us, and we weren't even there.
+No, absolutely not. And we joke about it even to this day, and we're still amazed at the fact that you know he never spotted myself or her. You know, it's like he looked right through us, and we weren't even there.
 
 [03:34:22] Art Bell:  
 That's really weird, and you you knew he was looking for the two of you.
@@ -3660,10 +3660,10 @@ I'm in North Hollywood. I happened to call in late last last Friday's program.
 Oh, really? And here you are again.
 
 [03:36:27] Caller 35:  
-Yes, I've been listening to the tonight's program. I just wanted to make a distinction for your listeners. My experience is not intentional because I moved in to this house where the previous owners had left the mirror, so I'm not wanting to see these things that that are happening in front of the mirror. The other
+Yes, I've been listening to the tonight's program. I just wanted to make a distinction for your listeners. My experience is not intentional because I moved in to this house where the previous owners had left the mirror, so I'm not wanting to see these things that that are happening in front of the mirror. The other thing-
 
 [03:36:47] Art Bell:  
-Things. Wait, wait, what kind of things?
+What? What? Wait, wait, what kind of things?
 
 [03:36:49] Caller 35:  
 Well, I had mentioned where, like, I had been cleaning the mirror with a cloth, and I have to. The thing is, is I had to move the mirrors because I had two of them. Remember, I had mentioned where I had two on opposing walls.
@@ -3678,10 +3678,10 @@ Okay, so and last week I decided I had enough, so I just basically moved one mir
 Right.
 
 [03:37:08] Caller 35:  
-Once I've done that, I've started to hear whistling, and whistling. My dogs are sometimes growling before I can hear it. Maybe somebody's pissed
+Once I've done that, I've started to hear whistling, and the whistling- my dogs are sometimes growling before I can hear it.
 
-[03:37:21] Art Bell:  
-That you moved the mirror.
+[03:37:19] Art Bell:  
+Maybe somebody's pissed that you moved the mirror.
 
 [03:37:23] Caller 35:  
 Well, I think that to make a distinction, also that some mirrors, I would think some people would have to realize that some of these, not all mirrors, but I believe that some mirrors, it's almost like I don't even want to be undressed in front of it. It's like you're being watched. It's like it's not.
@@ -3690,22 +3690,28 @@ Well, I think that to make a distinction, also that some mirrors, I would think 
 Maybe you are being watched.
 
 [03:37:44] Caller 35:  
-Well, it's it could be
+Well, it's- it could be like-
 
 [03:37:46] Art Bell:  
-Like that instinct is very strong. You know when there's somebody in the room with you. That's one of the senses that humans share with animals. We know when there's somebody near us. We can sense
+That instinct is very strong. You know when there's somebody in the room with you. That's one of the senses that humans share with animals. We know when there's somebody near us. Sense-
 
-[03:37:58] Caller 35:  
-It. Right. The other thing I wanted to mention was that I think that the same thing can occur with reflections in a pond or in a lake because I've also had experience when I was a kid when I was in front of a lake and saw two figures behind me, but I couldn't see them because it was like in the in nighttime shadows.
+[03:37:57] Caller 35:  
+Well-
+
+[03:37:58] Art Bell:  
+We can sense it.
+
+[03:37:59] Caller 35:  
+Right. The other thing I wanted to mention was that I think that the same thing can occur with reflections in a pond or in a lake because I've also had experience when I was a kid when I was in front of a lake and saw two figures behind me, but I couldn't see them because it was like in the in nighttime shadows.
 
 [03:38:16] Art Bell:  
 Well, of course you're correct. There have been stories, haven't there, of reflections in the water.
 
 [03:38:23] Caller 35:  
-Right. So I think that the reflection part of it, aspect that, like, with the mirror, can also occur in bodies of water. Even
+Right. So I think that the reflection part of it, aspect that, like, with the mirror, can also occur in bodies of water. Even a swimming pool.
 
 [03:38:31] Art Bell:  
-A swimming pool makes absolute sense. Even a swimming pool. It makes absolute sense to me, sir. Yeah. So the answer is the reflectivity. The or you could call it feedback. It's feedback, right?
+Makes absolute sense. Even a swimming pool. It makes absolute sense to me, sir. Yeah. So the answer is the reflectivity. The or you could call it feedback. It's feedback, right?
 
 [03:38:44] Caller 35:  
 Right. And not everyone is willing to experience these things. Some of it's like, if the mirror wasn't that heavy, I just would pick it up and put it in the closet. But I'd have to get somebody to help me do that. It's just a very heavy old mirror. But now at the point I'm ready to do that. It's just put it in storage and cover it because the whistling that I'm hearing is evidently emanating from the mirror, and it's like at the odd hours of beyond twelve midnight. And yeah, I could go to sleep early, and then I in the middle of the night will hear some type of whistling, very faint whistlings. But the dogs will begin to growl first; they'll hear it before I do.
@@ -3714,10 +3720,10 @@ Right. And not everyone is willing to experience these things. Some of it's like
 That's not good.
 
 [03:39:23] Caller 35:  
-No, it is. Dogs
+No, it isn't.
 
 [03:39:24] Art Bell:  
-Growling. You know, dogs know something evil this way comes, and they don't growl for no reason.
+Dogs growling. You know, dogs know something evil this way comes, and they don't growl for no reason.
 
 [03:39:30] Caller 35:  
 And I hear the whistling, but it's like
@@ -3732,10 +3738,10 @@ Probably, or finding someone to buy it for me because it's such a really nice on
 Well, oh sure, sell somebody else your problem.
 
 [03:39:44] Caller 35:  
-So not everyone that's experiencing these things are intentionally sitting in front of a mirror wanting things to happen or
+So not everyone that's experiencing these things are intentionally sitting in front of a mirror wanting things to happen or see-
 
 [03:39:50] Art Bell:  
-See. Your point is well made, and it kind of cozies up very well with this lady's research, Donna Higbee, that I've been reading about tonight. I'm going to obviously try and pursue her as a guest, but she's doing deep research in these areas, and in almost every case, she has cited and documented. It's all been involuntary.
+Your point is well made, and it kind of cozies up very well with this lady's research, Donna Higbee, that I've been reading about tonight. I'm going to obviously try and pursue her as a guest, but she's doing deep research in these areas, and in almost every case, she has cited and documented. It's all been involuntary.
 
 [03:40:12] Caller 35:  
 Right.
@@ -3750,10 +3756,16 @@ When are you going to have Evelyn Paglini again?
 Oh, I'll have her soon. I Evelyn always comes back.
 
 [03:40:24] Caller 35:  
-I look forward to hearing from you.
+I look forward to hearing from you again.
 
 [03:40:25] Art Bell:  
-All right, sir. Take care. First-time caller line. You're on the air,
+All right, sir.
+
+[03:40:26] Caller 35:  
+Thank you.
+
+[03:40:26] Art Bell:  
+Take care. First-time caller line. You're on the air.
 
 [03:40:30] Caller 36:  
 Mr. Bell.
@@ -3773,13 +3785,13 @@ Amazing.
 Actually, those pele rocks from the islands-you got to send those back too.
 
 [03:40:41] Art Bell:  
-Oh, what rocks
+Oh, what rocks now?
 
 [03:40:42] Caller 36:  
-Now? The lava rocks from Hawaii.
+The lava rocks from Hawaii.
 
 [03:40:44] Art Bell:  
-Oh, yeah. I'm told that you cannot take them off the island if you do bad, very, very bad luck.
+Oh, yeah. I'm told that you cannot take them off the island. If you do, bad, very, very bad luck.
 
 [03:40:53] Caller 36:  
 Yeah, I actually had a friend bring me one once, and-
@@ -3800,34 +3812,43 @@ But I was actually in Honolulu, and that's where the story takes place. I was du
 So I just read this book called The Bourne Identity, and I thought I'd just shadow someone onto the plane, and so I tried it. I was feeling pretty bold.
 
 [03:41:44] Art Bell:  
-You just sort of got behind somebody and walked,
+You just sort of got behind somebody and walked?
 
 [03:41:49] Caller 36:  
-Right?
+Right.
 
 [03:41:50] Art Bell:  
-And tried to fall into his shadow.
+And-
+
+[03:41:51] Caller 36:  
+Tried to fall into his shadow.
 
 [03:41:52] Art Bell:  
 Yeah, I hear you. And what happened?
 
 [03:41:55] Caller 36:  
-Well, I actually stepped a little out of place, and I saw the stewardess, and how she saw me.
+Well, I actually stepped a little out of place, and I saw the stewardess, and-
+
+[03:42:01] Art Bell:  
+Oh.
+
+[03:42:01] Caller 36:  
+She saw me.
 
 [03:42:03] Art Bell:  
-But you had almost made it.
+But you had almost made it?
 
 [03:42:05] Caller 36:  
-I did, Mack, and I made it onto the plane.
+I did make- and I made it onto the plane.
 
 [03:42:08] Art Bell:  
-You made it onto the plane.
+You made it onto the plane?
 
-[03:42:11] Caller 36:  
+[03:42:09] Caller 36:  
 Yes. And I was, I couldn't believe what happened. You know, I was just sitting there in the seat. I just picked the seat. You know, and just sat down. Like, whoa! I can't believe I just did that.
 
 [03:42:22] Art Bell:  
-Boy, that takes that takes real, a real gigantic, monstrous con. He's.
+Boy, that takes- that takes real- a real gigantic, monstrous cojones.
 
 [03:42:28] Caller 36:  
 Well, I was a crazy skier back in those days, so it was fun. You know.
