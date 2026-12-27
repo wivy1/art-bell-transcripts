@@ -1275,7 +1275,7 @@ As you're talking like miscarriages and things like this.
 Yes, and full term births who suddenly perish before they're born.
 
 [01:29:34] James Van Praagh:  
-I haven't. No, I haven't had that. Although I have had guides have come through, and other relatives of people have come through and said that that soul needed to go through that experience, and that person who was carrying that that being, that baby, had to go through the experience as well. That it was a shared agreement between them. And you know, you have to remember, just not every soul is supposed to have experiences of seventy, eighty, ninety years. Right. Only need ten years, twenty years. Some only need to go to that birth experience. You know what I'm saying? So we can't measure things just by seventy or eighty, ninety years longevity.
+I haven't. No, I haven't had that. Although I have had guides have come through, and other relatives of people have come through and said that that soul needed to go through that experience, and that person who was carrying that that being, that baby, had to go through the experience as well. That it was a shared agreement between them. And you know, you have to remember, just not every soul is supposed to have experiences of 70, 80, 90 years. Right. Only need 10 years, 20 years. Some only need to go to that birth experience. You know what I'm saying? So we can't measure things just by 70 or 80, 90 years longevity.
 
 [01:30:10] Caller 2:  
 I suppose.
