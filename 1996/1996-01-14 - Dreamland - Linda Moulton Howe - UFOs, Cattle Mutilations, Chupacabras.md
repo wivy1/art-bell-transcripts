@@ -14,7 +14,13 @@ Well, what bothers me is I think the earlier facts are hit it on the head. They 
 Well, because Jupiter, the Jupiter effect in this solar system, it can pull things in or have some other kinds of effect, and they have to get these things past Jupiter before they really, really can determine it finally. So that's what's been happening.
 
 [00:01:05] Art Bell:  
-Well, I wish they'd said that before it passed Jupiter's effect. You know, it was as though they were saying, "We know for sure that it's going to be one to one point five AU. We guarantee that." And obviously, that was not quite correct.
+Well, I wish they'd said that before it passed Jupiter's effect. You know, it was as though they were saying, "We know for sure that it's going to be one to one point five AU."
+
+[00:01:17] Linda Moulton Howe:  
+Right.
+
+[00:01:17] Art Bell:  
+"We guarantee that." And obviously, that was not quite correct. I mean-
 
 [00:01:22] Linda Moulton Howe:  
 Right.
@@ -26,7 +32,7 @@ So there you are.
 Right.
 
 [00:01:24] Art Bell:  
-First-time caller line. You're on the air with Linda Moulton Howe. Hello.
+First-time caller line. You're on the air with Linda Howe. Hello.
 
 [00:01:27] Caller 1:  
 Hi. I was actually. I don't know if this is having to do with the topic in question right now, but I was wanting to ask Linda if she has had any information about non-humanoid, but nonetheless physical, non-Earthly organisms, like you know, in other words, like an alien animal or something like that.
@@ -38,13 +44,31 @@ Interesting question.
 Yeah, that is a very good question, and the only thing that really comes to mind are throughout the centuries there have been these constant reports of things like the strange all-black dogs or all-black cats that people have seen either seemingly disappear in thin air or have been associated where there have been a lot of strange animal deaths. These mysterious animals, are they something from another dimension? Are they associated with the UFO phenomenon? There seems to be some eyewitness links on the Bigfoot, for example, that the Bigfoot creature has been seen actually right next to silver discs with blonde-haired humanoids. There are several accounts like that, seemingly linking the Bigfoot to this UFO phenomenon in a very physical way. And the Bigfoot has also been very commonly described in the 1970s, especially in pastures and in fields where mutilated animals were found. It doesn't mean that somebody saw a Bigfoot mutilate animals. It means there's been an association, and in some of the abduction literature, people caught up in the abduction syndrome have said that they have the impression that the Bigfoot primate-type of creature that disappears in flashes of light is some kind of a biological android, like a robot, but certainly all biological that is doing work on this planet for something else of an advanced intelligence.
 
 [00:03:23] Art Bell:  
-Well, I hope you will follow up on the Bigfoot samples, and the reason I say that, Linda, is because a lot of times we get these very exciting reports about a sample or a photograph that is undeniable or something or another, and then then you never hear anything else about it. It drives me crazy.
+Well, I hope you will follow up on the Bigfoot samples, and the reason I say-
+
+[00:03:27] Linda Moulton Howe:  
+Yeah.
+
+[00:03:27] Art Bell:  
+That, Linda, is because a lot of times we get these very exciting reports-
+
+[00:03:31] Linda Moulton Howe:  
+Right.
+
+[00:03:31] Art Bell:  
+About a sample or a photograph that is undeniable or something or another, and then then you never hear anything else about it.
+
+[00:03:38] Linda Moulton Howe:  
+Right.
+
+[00:03:38] Art Bell:  
+It drives me crazy.
 
 [00:03:40] Linda Moulton Howe:  
 Right. It's hard to keep up with everything.
 
 [00:03:42] Art Bell:  
-I know. I know. West of the Rockies, you're on the air with Linda Moulton Howe. Hello.
+I know. I know. West of the Rockies, you're on the air with Linda Howe. Hello.
 
 [00:03:47] Caller 2:  
 Hello.
@@ -77,19 +101,28 @@ Well, Animal react... Art, animal reactions are so fascinating because in a lot 
 I had a golden retriever used to go to the bathtub. It was actually embarrassing. All right, hold on, I'll be right back to you. Whenever there'd be a bang or a noise, this golden retriever of mine, which I very much loved, named Coburg, would take off like a bandit and be centered in the bathtub, and you couldn't get that dog to move for a long time. We'll be right back.
 
 [00:08:40] Art Bell:  
-Okay, with that, back now to Linda Moulton Howe. Linda, are you there?
+Okay, with that, back now to Linda Howe. Linda, are you there?
 
 [00:08:45] Linda Moulton Howe:  
 Yeah, I am here.
 
 [00:08:46] Art Bell:  
-Good. All right, we've got time for a couple more. East of the Rockies, you're on the air with Linda Howe. Where are you calling from, please? I guess we missed them. West of the Rockies, you're on the air.
+Good. All right, we've got time for a couple more. East of the Rockies, you're on the air with Linda Howe. Where are you calling from, please? I guess we missed them. West of the Rockies, you're on the air. Hello?
 
-[00:08:57] Caller 3 (Dan):  
-Hello. This is Dan from San Diego, Marilyn. Hello. This is Dan from San Diego. Am I on?
+[00:08:57] Linda Moulton Howe:  
+Hello?
+
+[00:08:58] Caller 3 (Dan):  
+This is Dan from San Diego. Am I on?
+
+[00:09:00] Art Bell:  
+Hello?
+
+[00:09:00] Caller 3 (Dan):  
+This is Dan from San Diego. Am I on?
 
 [00:09:02] Art Bell:  
-Yes, you're on. Turn turn your radio off, Dan.
+Yes, you're on. Turn your radio off, Dan.
 
 [00:09:04] Caller 3 (Dan):  
 Okay. All right, hey, I've been trying to get through to you for months.
@@ -98,7 +131,7 @@ Okay. All right, hey, I've been trying to get through to you for months.
 All right. Well, you've made it.
 
 [00:09:09] Caller 3 (Dan):  
-All right. Great, Peter. Hey, I was talking to you know Wiseback.
+All right. Great, Peter. Hey, I think you know Wiseback?
 
 [00:09:12] Art Bell:  
 Yes.
@@ -113,10 +146,10 @@ Yes.
 Yeah, I was talking to him this morning, and I wanted to ask you a question because you didn't want to give me an answer. I wanted to know if do you think Howard Stern's *Miss America* book should be translated into Spanish or would it lose its cultural impact? I'm sort of a linguist.
 
 [00:09:27] Art Bell:  
-Oh no, I think Chinese, sir. Thank you. First-time caller line, you're on the air with Linda Howe.
+Oh no, I think Chinese, sir. Thank you. First-time caller line, you're on the air with Linda Howe. Hello.
 
-[00:09:32] Caller 4 (Tom):  
-Hello. Yes, this is Tom.
+[00:09:33] Caller 4 (Tom):  
+Yes, this is Tom.
 
 [00:09:35] Art Bell:  
 Hi, Tom. Where are you?
@@ -128,25 +161,25 @@ I'm in Geneva, Ohio.
 Yes, sir.
 
 [00:09:39] Caller 4 (Tom):  
-Yeah, I had an experience where I was in church, and I saw this like a gray alien creature. I came face to face with him, and he-I wrote Linda about this, and she never got back with me for some reason. Maybe she was too busy.
+Yeah, I had an experience where I was in church, and I saw this like a gray alien creature. I came face to face with him, and he-I wrote Linda about this, and she never got back with me for some reason. Maybe she was too busy, but-
 
 [00:09:58] Linda Moulton Howe:  
-But it's hard to keep up with all correspondence. And I apologize, but I do my best.
+It's hard to keep up with all correspondence. And I apologize, but I do my best.
 
 [00:10:03] Caller 4 (Tom):  
-Well, I figured you was probably busy, overwhelmed or something. But he sort of like gave me the this power to see into the future. I know it sounds crazy, but he gave me this power to see like an hour or two into the future, and I witnessed this lady get up in the first row of the church, and she put on a pink raincoat and went outside, and it started to rain. And right after church, the exact same thing that I saw happened. And this was like a gray creature, and he had like yellow, yellow cat eyes. And
+Well, I figured you was probably busy, overwhelmed or something. But he sort of like gave me this power to see into the future. I know it sounds crazy, but he gave me this power to see like an hour or two into the future, and I witnessed this lady get up in the first row of the church, and she put on a pink raincoat and went outside, and it started to rain. And right after church, the exact same thing that I saw happened. And this was like a gray creature, and he had like yellow cat eyes. And-
 
 [00:10:32] Linda Moulton Howe:  
-Okay, now what you're saying is that you had the impression of this being in your mind's eye, or you thought you were.
+Okay, now what you're saying is that you had the impression of this being in your mind's eye, or you thought you were-
 
 [00:10:39] Caller 4 (Tom):  
 I really couldn't tell.
 
 [00:10:41] Linda Moulton Howe:  
-Well, there have
+Well, there have been-
 
 [00:10:42] Caller 4 (Tom):  
-To me to me the creature looked absolutely real.
+I mean, to me, to me the creature looked absolutely real.
 
 [00:10:44] Linda Moulton Howe:  
 Yeah. Well, there have been stories of people being in church who say that they have seen either the kind of being you're describing, where they have seen tall beings with long hair, or they have seen beings with flowing robes. What it is about the process of going to church?
@@ -164,19 +197,19 @@ I think that when people go to church, they're concentrating on spiritual matter
 Right?
 
 [00:11:22] Art Bell:  
-And so I think it follows that with that kind of kind of the
+And so I think it follows that with that kind of... what?
 
 [00:11:29] Linda Moulton Howe:  
-Paradigm
+Kind of the paradigm they're in.
 
 [00:11:30] Art Bell:  
-They're in. Well, yeah, I guess "paradigm" is a fair word, a little overused, but fair. They're just in that mode, and so they're open to these kinds of things. That's just my best guess.
+Well, yeah, I guess "paradigm"'s a fair word, a little overused, but fair. They're just in that mode, and so they're open to these kinds of things. That's just my best guess.
 
 [00:11:43] Linda Moulton Howe:  
-Well, none of us really know, but there have been repeated patterns of stories like this, gentlemen. As far as you know, they seem incredible to people, even those that experience it. But they are reported many times, so it isn't just a single event.
+Well, none of us really know, but there have been repeated patterns of stories like this gentleman's. As far as... you know, they seem incredible to people, even those that experience it. But they are reported many times, so it isn't just a single event.
 
 [00:11:58] Art Bell:  
-Exactly. West of the Rockies. You're on the air with Linda Moulton Howe. Hello.
+Exactly. West of the Rockies. You're on the air with Linda Howe. Hello.
 
 [00:12:02] Caller 5:  
 Hi, Linda, and Art.
@@ -203,21 +236,27 @@ It was. It looked like a machine, but the eyes-they were real. The eyes were rea
 Well, my allusion was to the fact that abductees and so-called insiders in the government talk about the fact that the greys that interact with humans for the most part are not the primary intelligence, but that are in fact programmed biological androids made specifically to do work here, and the work can vary all over the place, and that raises an even bigger question: What is the intelligence behind the gray phenomena on the earth?
 
 [00:12:52] Art Bell:  
-And that might even be borne out by the Santilli autopsies, because right, it was mush inside that creature, save the crystal object removed. It didn't look like it should look. Of course, you know what should it look like? I have no idea. But I mean, it was-it almost seemed like biological soup.
+And that might even be borne out by the Santilli autopsies, because-
+
+[00:12:56] Linda Moulton Howe:  
+Right.
+
+[00:12:57] Art Bell:  
+It was mush inside that creature, save the crystal object removed. It didn't look like it should look. Of course, you know what should it look like? I have no idea. But I mean, it was-it almost seemed like biological soup.
 
 [00:13:11] Linda Moulton Howe:  
 Well, if it is, let's just say for a second that that crystal was some kind of a power source for a biological android, and the Santilli creatures are in fact cloned biological androids made to do a specific kind of work. We don't know how far this goes in terms of all kinds of cloned beings to do work for something else that's very advanced.
 
 [00:13:38] Art Bell:  
-All right,
+All right.
 
 [00:13:39] Linda Moulton Howe:  
-Big possibility.
+That's a distinct possibility.
 
 [00:13:40] Art Bell:  
 Possibly one more west of the Rockies for Linda Howe. You're on the air.
 
-[00:13:44] Linda Moulton Howe:  
+[00:13:44] Caller 6:  
 Okay.
 
 [00:13:45] Art Bell:  
@@ -227,7 +266,13 @@ Where are you calling from, sir?
 Missoula, Montana.
 
 [00:13:47] Art Bell:  
-Yes, sir. Go ahead. Go ahead. Go ahead.
+Yes, sir. Go ahead.
+
+[00:13:51] Caller 6:  
+Go ahead?
+
+[00:13:51] Art Bell:  
+Go ahead.
 
 [00:13:52] Caller 6:  
 Okay, I have to relate a story that happened to me in 1977.
@@ -257,7 +302,7 @@ Good night, Linda.
 Good night.
 
 [00:15:33] Art Bell:  
-See you next Sunday. That's Linda Moulton Howe, our faithful investigator for Dreamland. I'm Art Bell from the High Desert near Dreamland. Good night.
+See you next Sunday. That's Linda Howe, our faithful investigator for Dreamland. I'm Art Bell from the High Desert near Dreamland. Good night.
 
 [00:15:46] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.

@@ -185,13 +185,19 @@ I kind of coined the term eclectic ritualism, which is people, you know, people 
 This is eclectic ritualism, and this I think, to be honest with you, is the great unspoken movement that's sweeping through America right now. And I kind of put a label on it in Global Ritualism. I kind of addressed it, and I don't really claim to be unique, but I guess I have a lot of friends and a lot of contacts in many different levels. I know witches. I know many, many different kinds of Christians. I know a lot of New Age people. I know a lot of psychics. I know a lot of academics. I know a lot of psychologists, and they're all really doing the same kinds of things.
 
 [00:09:10] Art Bell:  
-I know that's-
+I know. That's what, as I said-
 
 [00:09:11] Denny Sargent:  
-What. I mean, yoga classes are being held at my Lutheran church.
+And I mean, yoga classes are being held at my Lutheran church.
 
 [00:09:14] Art Bell:  
-As I said, that's what's bothering me more than anything else, Denny, is that so many of these people are seeing and saying so many similar things that individually you can dismiss them, collectively you do so at your own peril.
+As I said, that's what's bothering me more than anything else, Denny, is that so many of these people are seeing and saying so many similar things that individually you can dismiss them. Collectively-
+
+[00:09:26] Denny Sargent:  
+Exactly.
+
+[00:09:26] Art Bell:  
+You do so at your own peril.
 
 East of the Rockies, you're on the air with Denny Sargent. Hi.
 
@@ -202,10 +208,16 @@ Hi.
 Turn your radio off. That's number one. Always turn your radio off. Tell us where you're calling from. Well, now he must have gone to turn his radio off.
 
 [00:09:41] Denny Sargent:  
-Well, just as a quick note, do you know what I think the greatest religious movement is right now? The World Wide Web.
+Well, just as a quick note, do you know what I think the greatest religious movement is right now?
+
+[00:09:45] Art Bell:  
+What?
+
+[00:09:45] Denny Sargent:  
+The World Wide Web. I do.
 
 [00:09:48] Art Bell:  
-I do. Oh, Denny.
+Oh, Denny.
 
 [00:09:49] Denny Sargent:  
 Because religion means the root of religion is the Greek word relagios, which means to relink.
@@ -216,8 +228,14 @@ All right. Having said that, and not wanting to expand on it, caller, are you th
 [00:10:02] Caller 3 (Mike):  
 Hello?
 
+[00:10:03] Art Bell:  
+Yes.
+
+[00:10:04] Caller 3 (Mike):  
+Hello?
+
 [00:10:04] Art Bell:  
-Yes. Yes, you're on the air, sir.
+Yes, you're on the air, sir.
 
 [00:10:05] Caller 3 (Mike):  
 Okay. Hi, this is Mike, Detroit Lake, Minnesota.
