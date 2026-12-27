@@ -1404,7 +1404,7 @@ Yeah.
 And I'm told that there is some significance to the number eleven in the Muslim or Islamic world, but I don't know what it is.
 
 [02:17:06] Art Bell:  
-All right, Chris in South Carolina, interesting question for you. He says, "I'd like to know what Candice thinks about the A300 that crashed in New York, New York. You know, it seems to have gone away much too quickly. If it was an A three hundred problem, why didn't they ground A three hundreds?"
+All right, Chris in South Carolina, interesting question for you. He says, "I'd like to know what Candice thinks about the A300 that crashed in New York, New York. You know, it seems to have gone away much too quickly. If it was an A300 problem, why didn't they ground A300s?"
 
 [02:17:24] Candice DeLong:  
 You mean the Airbus?
