@@ -1786,7 +1786,7 @@ Yeah, and never to go back. I'm sure.
 Never to go back.
 
 [02:41:28] Art Bell:  
-I listen. I appreciate the story. All you left out was the blood bloods. I mean, usually, I'm compelled to go into the root cellar. People inevitably go into the root cellar. I mean, or the cellar. And I just, for the life of me, unless you're a seasoned ghost investigator, why a young woman would go down into a cellar? I don't know. But that's the way every ghost movie that I've ever seen has it. You know, usually it's lady in a low cut blouse, and you know right away, boy, she's dead. She's dead. The one in the low cut blouse or the short skirt, deader than a doornail. Headed straight for the basement. In real life, would you do that? No, of course. That lady got knocked down. There, different story. East of the Rockies, you're on the air.
+I listen. I appreciate the story. All you left out was the blood bloods. I mean, usually, I'm compelled to go into the root cellar. People inevitably go into the root cellar. I mean, or the cellar. And I just, for the life of me, unless you're a seasoned ghost investigator, why a young woman would go down into a cellar? I don't know. But that's the way every ghost movie that I've ever seen has it. You know, usually it's lady in a low-cut blouse, and you know right away, boy, she's dead. She's dead. The one in the low-cut blouse or the short skirt, deader than a doornail. Headed straight for the basement. In real life, would you do that? No, of course. That lady got knocked down. There, different story. East of the Rockies, you're on the air.
 
 [02:42:21] Caller 17 (Gerald):  
 Yes. Good morning, Art. It's Gerald in Hamilton, Ontario, listening to you on 900 CHML.

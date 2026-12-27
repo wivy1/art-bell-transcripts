@@ -83,7 +83,7 @@ It's the weirdest feeling.
 I know. It's like missing your plane and having it crash.
 
 [00:21:52] Caller 1:  
-Yes, and I wanted to say about this flesh eating disease. We had a little boy die here in the hospital emergency room just lately. They've cut the hospital services here.
+Yes, and I wanted to say about this flesh-eating disease. We had a little boy die here in the hospital emergency room just lately. They've cut the hospital services here.
 
 [00:22:03] Art Bell:  
 There in Canada.
@@ -95,7 +95,7 @@ Yes.
 Of flesh-eating?
 
 [00:22:06] Caller 1:  
-Yes, and he had the flesh eating disease. He waited five hours to see a doctor, and by the time he saw a doctor, he died.
+Yes, and he had the flesh-eating disease. He waited five hours to see a doctor, and by the time he saw a doctor, he died.
 
 [00:22:13] Art Bell:  
 Well, thank you very much for that. And that, ladies and gentlemen, is the kind of call and email, hundreds of them, I'm telling you, and faxes that I'm getting. This is a big story, and somebody out there is intentionally ignoring it-not me. Something has happened, and no doubt, if they do begin running the story in the next few days, they're going to bring in some scientists who are going to say, "Well, we've always had this round, and these numbers really are not out of line with what we've seen in previous years." Yes, they are way out of line. So this is a big story, and I'm going to follow it very closely. West of the Rockies, you're on the air, top of the morning. Hello, hello, hello. Turn your radio off. That's number one.

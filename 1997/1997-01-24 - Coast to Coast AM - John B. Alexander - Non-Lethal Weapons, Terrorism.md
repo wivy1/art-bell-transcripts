@@ -103,7 +103,7 @@ We did that conventionally, and then, as far as you know, there is no truth to t
 No, I've heard several rumors about various kinds of computer attacks that were supposed to be done. There was another one that their air defense missiles supposedly had a reverse switch in things they had bought from the French. But again, I've seen nothing hard that would substantiate that.
 
 [00:12:29] Art Bell:  
-All right, doctor. When you first began presenting the concept or the idea of non lethal warfare, you're talking to the guys who have practiced nothing but lethal warfare, breaking things and killing people. How well did they accept Your your idea of disabling the enemy without without killing?
+All right, doctor. When you first began presenting the concept or the idea of non-lethal warfare, you're talking to the guys who have practiced nothing but lethal warfare, breaking things and killing people. How well did they accept Your your idea of disabling the enemy without without killing?
 
 [00:12:52] John B. Alexander:  
 Well, in reality, quite mixed, and I think the mixture tended to be based on level of responsibility. If I talked to guys whose responsibility was to take the next hill and get there with all of their troops alive,
@@ -452,7 +452,7 @@ No, I have a guess there, but it's no better than anybody else's. I come down on
 Do you buy the conventional explanation? They're leaning toward the heated air conditioning units causing some.
 
 [00:54:54] John B. Alexander:  
-I'm not sure what specific unit, but my guess is that you talked before about fuel air. That's basically what you're talking about is a fuel air explosion set off by something. But again, I I like to get into any detail because I do not have any more knowledge than and probably less than many other people listening.
+I'm not sure what specific unit, but my guess is that you talked before about fuel air. That's basically what you're talking about is a fuel-air explosion set off by something. But again, I I like to get into any detail because I do not have any more knowledge than and probably less than many other people listening.
 
 [00:55:18] Art Bell:  
 All right. Lasers again. Lasers. I understand that it would be possible to pulse a laser from space, a satellite, to build up a pulse, and and Would it be possible to use a laser with any effectiveness, or microwave radiation, with any effectiveness from space to Earth?

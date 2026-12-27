@@ -1635,7 +1635,7 @@ How you doing tonight?
 Fine.
 
 [02:10:13] Caller 24:  
-The other night when you was having that discussion about same sex marriages.
+The other night when you was having that discussion about same-sex marriages.
 
 [02:10:16] Art Bell:  
 Oh yes.

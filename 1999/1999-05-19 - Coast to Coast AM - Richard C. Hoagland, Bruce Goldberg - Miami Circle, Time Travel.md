@@ -1706,7 +1706,7 @@ And I walked out with this truck driver out the door into the store, and told hi
 Right.
 
 [01:38:48] Caller 3 (Tony):  
-And beyond that, at the end of the aisle, there was a full length mirror, and I watched him as he walked towards the customer service area. And I could see both him and the reflection in the mirror at the same time.
+And beyond that, at the end of the aisle, there was a full-length mirror, and I watched him as he walked towards the customer service area. And I could see both him and the reflection in the mirror at the same time.
 
 [01:39:07] Art Bell:  
 Right.

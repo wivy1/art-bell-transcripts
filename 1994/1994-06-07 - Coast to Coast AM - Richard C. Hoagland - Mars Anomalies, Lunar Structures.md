@@ -3340,7 +3340,7 @@ This was a device about the size of a box car, studded with different kinds of m
 
 Using that data and applying it to the amount of degradation we're seeing in the lunar materials, the lunar structures. If these things are not a half a billion years old, I'll eat my hat.
 
-Now, why do I pick that time? Now, right away, that means they're not human. They're so far before. The only thing existing on Earth at a half a billion years, guys, was blue green algae.
+Now, why do I pick that time? Now, right away, that means they're not human. They're so far before. The only thing existing on Earth at a half a billion years, guys, was blue-green algae.
 
 [02:42:21] Art Bell:  
 Well, of the pres-

@@ -1619,7 +1619,7 @@ Well, he didn't talk much about global warming. He the most he said, as I recall
 Well, the bottom line is if you raise the I think I think if you raise the global degree by one, if you raise you know raise it by even one degree, the flooding would be so you know millions would die. I mean it's it's
 
 [02:26:31] Art Bell:  
-Well, so it's important. In other words, if there is actually a warming going on, it's not it's a non trivial matter, correct?
+Well, so it's important. In other words, if there is actually a warming going on, it's not it's a non-trivial matter, correct?
 
 [02:26:38] Caller 21:  
 The evidence for it isn't there. That's my point.

@@ -1537,7 +1537,7 @@ And I instantly saw him as my aborted child, and he would be the age. He was the
 Yes.
 
 [01:38:37] Caller 14:  
-And but yet he was skinny and not formed, but he wasn't you know really anyway. He was curled up, and then this bulbous figure, this man like creature with a bulb for a bottom. I mean, it was odd. It looked like Jabba the Hutt.
+And but yet he was skinny and not formed, but he wasn't you know really anyway. He was curled up, and then this bulbous figure, this man-like creature with a bulb for a bottom. I mean, it was odd. It looked like Jabba the Hutt.
 
 [01:39:00] Art Bell:  
 Yes.

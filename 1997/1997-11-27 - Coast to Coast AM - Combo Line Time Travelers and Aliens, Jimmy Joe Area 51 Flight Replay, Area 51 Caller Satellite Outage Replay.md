@@ -4342,7 +4342,7 @@ Well, they said that they traveled into like the fourth dimension. That's right.
 Yes.
 
 [03:01:14] Caller 36:  
-And so, if it was false, and if Einstein is true about the speed of light, then the limit, how would they be able to get back without causing a rip in the space time continuum?
+And so, if it was false, and if Einstein is true about the speed of light, then the limit, how would they be able to get back without causing a rip in the space-time continuum?
 
 [03:01:28] Art Bell:  
 Well, there had to be a rip in the space-time continuum for there for them to go to the fourth dimension. So, what do you imagine that it's a one-way street? I mean, if they can go one way, they can go the other way too. The way I look at it, on my combo line, you're on the air. Good morning.

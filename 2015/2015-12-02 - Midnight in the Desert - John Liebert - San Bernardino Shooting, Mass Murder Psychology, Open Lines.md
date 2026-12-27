@@ -242,7 +242,7 @@ I do want to say that Admiral Yamamoto discouraged the Japanese in World War II 
 And
 
 [00:39:18] Caller 3 (Paul):  
-I also, because of your time in Asia, would and it's redundant to even say this to you. It's embarrassing, but I'm saying it to everyone out there. The most polite society known to history was the samurai-driven society because sword fights don't involve prolonged television type exchanges. Nor do knife fights. Generally, three moves, someone's down. Four moves at the most. This also has to do with hand to hand combat. And
+I also, because of your time in Asia, would and it's redundant to even say this to you. It's embarrassing, but I'm saying it to everyone out there. The most polite society known to history was the samurai-driven society because sword fights don't involve prolonged television type exchanges. Nor do knife fights. Generally, three moves, someone's down. Four moves at the most. This also has to do with hand-to-hand combat. And
 
 [00:39:57] Art Bell:  
 So, you apply this to this situation. How?

@@ -202,7 +202,7 @@ Hi, it's Audrey in Tulsa.
 Hello, Audrey.
 
 [00:26:30] Caller 7 (Audrey):  
-Couple of things. First of all, we've announced on the news tonight. Got our first case of flesh eating bacteria.
+Couple of things. First of all, we've announced on the news tonight. Got our first case of flesh-eating bacteria.
 
 [00:26:37] Art Bell:  
 Oh boy, you're going to have to speak up. You're so weak. Talk right into the phone, hon.

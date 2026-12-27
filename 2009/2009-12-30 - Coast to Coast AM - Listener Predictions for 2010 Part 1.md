@@ -1732,7 +1732,7 @@ Really?
 Not just in the south, but yeah, like I think like it's going to be like a ton of people are going to start getting hurt. I am, but I'm bisexual, but yeah.
 
 [01:52:13] Art Bell:  
-Okay. I- you know what shocked me and it really does shock me that they now are allowing same sex marriages in Mexico City, and that's just amazing. I mean, that's a predominantly Catholic country, and for them to have done that just blew me away.
+Okay. I- you know what shocked me and it really does shock me that they now are allowing same-sex marriages in Mexico City, and that's just amazing. I mean, that's a predominantly Catholic country, and for them to have done that just blew me away.
 
 [01:52:27] Caller 37 (Melanie):  
 Yeah, and like that's why like I wouldn't think that this would happen because it seems like everything is becoming so much more accepting. But I think it won't be the government necessarily that'll be anti-gay or whatever. It's going to be like the population, the masses. You know.

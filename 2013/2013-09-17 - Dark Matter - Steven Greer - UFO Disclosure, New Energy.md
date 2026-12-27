@@ -412,7 +412,7 @@ Yeah, yeah.
 You know, an Apple gets left in a bar somewhere, but beyond that, you know, there's a bullet. There's a bullet on the table with your name.
 
 [01:30:22] Steven Greer:  
-That you know, for all our vaunted technology, and this is one of the things I was talking with a lot of these folks about at this meeting out in this island in the Pacific is that yes, we have some cool communication devices and smartphones and computers, but guess what? We're plugging them into a coal fired power grid that is this creaky thing that is from the late 1800s and early 1900s in terms of its concept. So I said, you know, we're on the one hand we have one foot sort of in the future with the internet and all these electronics, but our most of our balance is tilted into this early industrial age fossil fuel world that really should have run its course many, many decades ago. And
+That you know, for all our vaunted technology, and this is one of the things I was talking with a lot of these folks about at this meeting out in this island in the Pacific is that yes, we have some cool communication devices and smartphones and computers, but guess what? We're plugging them into a coal-fired power grid that is this creaky thing that is from the late 1800s and early 1900s in terms of its concept. So I said, you know, we're on the one hand we have one foot sort of in the future with the internet and all these electronics, but our most of our balance is tilted into this early industrial age fossil fuel world that really should have run its course many, many decades ago. And
 
 [01:31:06] Art Bell:  
 So it hasn't.

@@ -1537,7 +1537,7 @@ I see. But
 This this is a real tough subject, far as going with the government wise. They want to make it legal and all that good stuff, but far as God's way, we wasn't meant to be down here.
 
 [02:13:14] Art Bell:  
-Depends on well, first of all, it depends on which branch of government you're talking about. The Senate just passed a measure the president will sign making against the law same sex marriage. So, the government, at least that branch of it, legislatively, and the executive branch is ostensibly against it. I think the judicial branch is going to turn all that over, but that's just my opinion.
+Depends on well, first of all, it depends on which branch of government you're talking about. The Senate just passed a measure the president will sign making against the law same-sex marriage. So, the government, at least that branch of it, legislatively, and the executive branch is ostensibly against it. I think the judicial branch is going to turn all that over, but that's just my opinion.
 
 [02:13:39] Caller 21:  
 Well, yeah, you got a good opinion there, but really, these carnal people down here like me and you, the government or anybody, ain't got no opinion on it whatsoever. The good Lord made the opinion himself that we will have children born by Mother Nature, and that's why He meant.
@@ -1795,7 +1795,7 @@ That's true.
 Yeah, I mean it's not.
 
 [02:27:25] Art Bell:  
-That's true, and I that's why I think all of the constitutional arguments are on the side of same sex marriage, and I think when it gets to the court, it's going to be overturned. Boosh.
+That's true, and I that's why I think all of the constitutional arguments are on the side of same-sex marriage, and I think when it gets to the court, it's going to be overturned. Boosh.
 
 [02:27:40] Caller 25 (Lou):  
 Mm-hmm.

@@ -1069,7 +1069,7 @@ We're not.
 Yeah, because I was watching these things and all, and reading these things, and they put out these like the CIA, Department of Defense, and all. They run these computer programs, or they make up these op lands, you know, contingencies for war, and in every one of them, China has always come out on top. Whether it's through CIA or Department of Defense or anything in that, and I think the government's smart enough not to start anything with them there because you know the military downsizing and all-we're too small for anything like that.
 
 [01:51:20] Art Bell:  
-Well, look if it came out if it came to all out nuclear war,
+Well, look if it came out if it came to all-out nuclear war,
 
 [01:51:26] Caller 10:  
 Right?

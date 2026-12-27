@@ -883,7 +883,7 @@ Right. Well, listen, it's a pleasure to talk to you. And it was only a couple ye
 Uh huh.
 
 [01:46:12] Caller 5 (Chris):  
-And I kind of went into this sort of hard to breathe, kind of like a trance like state, but I couldn't do anything, and it was literally like a physical hand pushing me up against the wall. So the kids milled by, and
+And I kind of went into this sort of hard to breathe, kind of like a trance-like state, but I couldn't do anything, and it was literally like a physical hand pushing me up against the wall. So the kids milled by, and
 
 [01:46:29] Art Bell:  
 Were you still plastered? Were you still plastered up against the wall as the girl came by?

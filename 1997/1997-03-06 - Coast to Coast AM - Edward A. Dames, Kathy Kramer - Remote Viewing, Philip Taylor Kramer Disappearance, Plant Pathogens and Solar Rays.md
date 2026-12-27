@@ -1513,7 +1513,7 @@ Hi, I'm calling from L.A. I just wanted to say that I think what Ed is saying is
 No,
 
 [02:19:05] Caller 8:  
-He he I think is one who discovered the resource of a blue green algae located in Klamath Falls in Oregon. Klamath Falls. It's not blue green algae that is going to be
+He he I think is one who discovered the resource of a blue-green algae located in Klamath Falls in Oregon. Klamath Falls. It's not blue-green algae that is going to be
 
 [02:19:18] Edward A. Dames:  
 The staple. It's green algae and specifically chlorella.

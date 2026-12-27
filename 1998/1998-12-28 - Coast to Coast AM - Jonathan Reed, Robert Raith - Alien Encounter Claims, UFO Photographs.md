@@ -1792,7 +1792,7 @@ It definitely was different, but there is similarities.
 Oh yeah,
 
 [01:36:05] Jonathan Reed:  
-Because they both had large oval almond shaped eyes. They both had grayish pinkish skin. You know, and they both were not from Houston.
+Because they both had large oval almond-shaped eyes. They both had grayish pinkish skin. You know, and they both were not from Houston.
 
 [01:36:22] Art Bell:  
 Right, east of the Rockies. You are on the air.

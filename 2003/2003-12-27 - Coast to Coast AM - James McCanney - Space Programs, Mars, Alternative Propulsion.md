@@ -2147,7 +2147,7 @@ Yeah, with mutually assured destruction doesn't exist anymore. If there's 100,00
 You know, I never thought about that. All right, actually, that's a fairly interesting question. If, particularly with perhaps the way the Chinese think about things, if there are 100,000 Chinese in space or on the moon or in Mars, wherever, then there is no longer the absolute mutual assured destruction any longer is there because the Chinese would continue.
 
 [02:41:21] James McCanney:  
-Well, if you followed the politics lately, they've pretty much done away with that principle in trying to construct a anti ballistic missile system. So what that's actually done is called caused an acceleration in the arms race, which we were trying to reverse, of course, a number of years ago.
+Well, if you followed the politics lately, they've pretty much done away with that principle in trying to construct a anti-ballistic missile system. So what that's actually done is called caused an acceleration in the arms race, which we were trying to reverse, of course, a number of years ago.
 
 [02:41:41] Art Bell:  
 Oh yeah.

@@ -134,7 +134,7 @@ Yeah, it is. And I've been so disappointed. Sometimes I wanted to move, but we'r
 And how do you do that?
 
 [00:16:07] Elaine:  
-Well, I gave him an offering after I had the face to face encounter, and I offered him three different types of food, and he took the pie.
+Well, I gave him an offering after I had the face-to-face encounter, and I offered him three different types of food, and he took the pie.
 
 [00:16:19] Art Bell:  
 What? He took the pie.

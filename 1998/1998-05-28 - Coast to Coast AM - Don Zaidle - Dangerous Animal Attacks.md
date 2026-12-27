@@ -1961,7 +1961,7 @@ In Texas.
 Don't have a lot of time, Anna.
 
 [02:19:19] Caller 13 (Anna):  
-Okay. I would like to submit that animals, while their value systems aren't the same as ours, they do feel a sense of responsibility. In point being my cats bringing me their kills, MP and police dogs that have continuously thrown themselves into the line of fire, bomb sniffing dogs who could just as easily be out in the field of grass playing, but they're
+Okay. I would like to submit that animals, while their value systems aren't the same as ours, they do feel a sense of responsibility. In point being my cats bringing me their kills, MP and police dogs that have continuously thrown themselves into the line of fire, bomb-sniffing dogs who could just as easily be out in the field of grass playing, but they're
 
 [02:19:44] Art Bell:  
 All right. I can see this is going to take some dialogue, so hold on during the break, okay?

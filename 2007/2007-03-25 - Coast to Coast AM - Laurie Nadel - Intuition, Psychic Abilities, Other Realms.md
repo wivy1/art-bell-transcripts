@@ -836,7 +836,7 @@ I had a near-death experience, and when I was 43, and it was not the traditional
 Did you actually have an arrest of breathing and heartbeat and that sort of thing?
 
 [01:51:37] Laurie Nadel:  
-I was having a near fatal asthma attack, and the doctor said later that I should have died, and I was told as I was trying to go over to the white light that I was being pushed back forcibly, and I could observe my body. I could see my body in spasm and choking, and I was told that I was meant to recover, and in fact I was told that I would use that experience to help other people, and that led me to again pursue another career in psychology and clinical hypnotherapy and working in the area of stress and health and post traumatic stress and teaching people how we have this very deep ability to call upon our intuition and creativity and healing intelligences to recover.
+I was having a near fatal asthma attack, and the doctor said later that I should have died, and I was told as I was trying to go over to the white light that I was being pushed back forcibly, and I could observe my body. I could see my body in spasm and choking, and I was told that I was meant to recover, and in fact I was told that I would use that experience to help other people, and that led me to again pursue another career in psychology and clinical hypnotherapy and working in the area of stress and health and post-traumatic stress and teaching people how we have this very deep ability to call upon our intuition and creativity and healing intelligences to recover.
 
 [01:52:34] Art Bell:  
 So you got to a door. Is there anything else you can describe about it? You said you felt a sort of a force field or something pushing you back.

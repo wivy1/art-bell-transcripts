@@ -2300,7 +2300,7 @@ Very carefully. No, it's not by telephone. As a certain recent occurrence has pr
 What is safe?
 
 [02:06:32] Gabriel:  
-Face to face contact, whether they know it you or not, that remains to be seen. You get a hold of them.
+Face-to-face contact, whether they know it you or not, that remains to be seen. You get a hold of them.
 
 [02:06:43] Art Bell:  
 You ever been? You ever been double-

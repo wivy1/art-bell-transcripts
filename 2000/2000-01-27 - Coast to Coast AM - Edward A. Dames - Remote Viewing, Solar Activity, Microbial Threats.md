@@ -1081,7 +1081,7 @@ Yes, I mentioned to you on a previous program that when the voice recorder is pu
 That's what you said.
 
 [01:31:23] Edward A. Dames:  
-Was that, and that is what took the aircraft down? Not a missile. Not wind shear. Not a Not a an air driven pump in system three breaking or something like that. It was an altercation in the cabin. And that's exactly what happened. Very easy task for technical remote viewing.
+Was that, and that is what took the aircraft down? Not a missile. Not wind shear. Not a Not a an air-driven pump in system three breaking or something like that. It was an altercation in the cabin. And that's exactly what happened. Very easy task for technical remote viewing.
 
 [01:31:40] Art Bell:  
 Very easy. In other words, this is the kind of task that remote viewing, technical remote viewing, shines at.

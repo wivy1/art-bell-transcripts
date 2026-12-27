@@ -164,7 +164,7 @@ All of that.
 All of it.
 
 [00:19:51] Richard C. Hoagland:  
-Yeah. It used to be the Soviet Union. It used to be you know all out nuclear war, MAD, mutual assured destruction, a response to a Soviet first strike, et cetera, et cetera. Now that we are friends with the Russians, and now that we are not mutually targeting, so we are told, missiles on each other's territory. Do you believe that, by the way? actually, yes, because my strong suspicion is that an awful lot of the Cold War was more hype than real to begin with, having to do with much more interesting agendas. And again, the deeper you get into this morass of who's telling you the truth and when and how much, the more you become very distrustful of anything you are told. Anything. I didn't used to be that way. Yeah, I am now.
+Yeah. It used to be the Soviet Union. It used to be you know all-out nuclear war, MAD, mutual assured destruction, a response to a Soviet first strike, et cetera, et cetera. Now that we are friends with the Russians, and now that we are not mutually targeting, so we are told, missiles on each other's territory. Do you believe that, by the way? actually, yes, because my strong suspicion is that an awful lot of the Cold War was more hype than real to begin with, having to do with much more interesting agendas. And again, the deeper you get into this morass of who's telling you the truth and when and how much, the more you become very distrustful of anything you are told. Anything. I didn't used to be that way. Yeah, I am now.
 
 [00:20:37] Art Bell:  
 That's both of us. I used to be very trustful. Actually, when the FBI, for example, would come to the podium when I was young and say something, it was like gold. I mean, it was just true.

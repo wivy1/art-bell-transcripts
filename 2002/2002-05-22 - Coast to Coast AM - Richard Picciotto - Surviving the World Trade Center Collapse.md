@@ -851,7 +851,7 @@ Right, right, and that's you know that was some people's view.
 And it's understandable, right?
 
 [01:12:10] Richard Picciotto:  
-And well, you know, we never had a collapse of a high rise building in the history of New York or in his like to that extent. I don't think of the history of the world. So it was something that was, you know, I won't say it wasn't considered because we did, you know, people were considering the effect of that heat on the metal structure of the building. What they were considering is an isolated collapse, a couple floors maybe collapsing. I don't think anyone considered the pancake collapse that actually did happen, the total devastation that happened. I, you know, that wasn't considered in the initial stages. Later on, it was being considered by some of the chiefs down in the command post, or the new makeshift command post.
+And well, you know, we never had a collapse of a high-rise building in the history of New York or in his like to that extent. I don't think of the history of the world. So it was something that was, you know, I won't say it wasn't considered because we did, you know, people were considering the effect of that heat on the metal structure of the building. What they were considering is an isolated collapse, a couple floors maybe collapsing. I don't think anyone considered the pancake collapse that actually did happen, the total devastation that happened. I, you know, that wasn't considered in the initial stages. Later on, it was being considered by some of the chiefs down in the command post, or the new makeshift command post.
 
 [01:13:00] Art Bell:  
 Some terrorist somewhere must have had an extremely good structural engineer, who knew exactly the way those towers were put together and exactly how much heat would be generated from the jet fuel that would be burning and what would happen. Do you think they knew all that?
@@ -2120,7 +2120,7 @@ Yeah, there are. But this has become the site has become a target, and if you ma
 Yeah, well, history's on your side. So a memorial,
 
 [02:50:09] Richard Picciotto:  
-A memorial, and you know, I'm not saying you have a 16-acre memorial. I have no problem with rebuilding the site, putting high rise buildings there. I just don't want super high rise buildings,
+A memorial, and you know, I'm not saying you have a 16-acre memorial. I have no problem with rebuilding the site, putting high-rise buildings there. I just don't want super high-rise buildings,
 
 [02:50:22] Art Bell:  
 Super towers there anymore.

@@ -1240,7 +1240,7 @@ So the word homosexual becomes the word homophile.
 Homophile.
 
 [01:25:42] Art Bell:  
-There certainly is a lot going on in the homosexual world, isn't there? In the homophile world, in other words, people same sex marriages now in Mexico City about the last place you would ever expect. And
+There certainly is a lot going on in the homosexual world, isn't there? In the homophile world, in other words, people same-sex marriages now in Mexico City about the last place you would ever expect. And
 
 [01:25:55] Caller 28 (Angela):  
 Brazil, as you said,

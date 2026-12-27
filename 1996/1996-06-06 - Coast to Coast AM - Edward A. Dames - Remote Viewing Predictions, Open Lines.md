@@ -2549,7 +2549,7 @@ And he mentioned something about demonic entities.
 Yes,
 
 [02:17:45] Caller 33 (Mitch):  
-Whereas Ed Dames had just as far as I think he went was non human intelligence or something like that.
+Whereas Ed Dames had just as far as I think he went was non-human intelligence or something like that.
 
 [02:17:50] Art Bell:  
 That's right.
