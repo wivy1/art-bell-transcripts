@@ -1241,10 +1241,10 @@ Okay.
 Yeah, whatever happened to the line item veto?
 
 [01:15:58] Art Bell:  
-Well, it's not in force yet. They're going to wait
+Well, it's not in force yet.
 
 [01:16:02] Caller 17 (Clifford):  
-till the new president comes in, or something.
+They're going to wait till the new president comes in, or something?
 
 [01:16:05] Art Bell:  
 You know, I really don't know the story. It kind of got delayed somehow, so I have no answer for you. I know it's supposed to be coming.
@@ -2916,10 +2916,10 @@ You mean when did Ray Santilli get them?
 Yes.
 
 [02:42:24] Art Bell:  
-Okay, that's
+Okay, that's a good question.
 
 [02:42:25] Ray Santilli:  
-A good question. I first saw them in the summer of 1993 at the house of the cameraman, and due to various problems, we didn't physically acquire them until December, January, or December last year, January this year.
+I first saw them in the summer of 1993 at the house of the cameraman, and due to various problems, we didn't physically acquire them until December, January, or December last year, January this year.
 
 [02:42:43] Art Bell:  
 Mm-hmm. Okay, so you've had them. You've had them for a while.

@@ -263,7 +263,13 @@ Now the important part of this is that you have to look at through the you go in
 Why would we need an anti-AIDS vaccine experimentally on in the military who went to the Gulf War?
 
 [00:26:25] Joyce Riley:  
-We wouldn't necessarily need it on the military. We would need it in large numbers of people. It's a large mass of people. Now we do know that there are experiments going on within the military. I believe it was Dr. Redfield and Dr. Yeah, Dr. Redfield that was doing the experiments with the AIDS patients in the military. There are AIDS patients, by the way, and there are people positive with AIDS.
+We wouldn't necessarily need it on the military. We would need it in large numbers of people. It's a large mass of people. Now we do know that there are experiments going on within the military. I believe it was Dr. Redfield and Dr. Yeah, Dr. Redfield that was doing the experiments with the AIDS patients in the military. There are AIDS patients, by the way-
+
+[00:26:48] Art Bell:  
+Right.
+
+[00:26:48] Joyce Riley:  
+And there are people positive with AIDS.
 
 [00:26:49] Art Bell:  
 Yes.
@@ -278,13 +284,19 @@ Of course.
 Mycoplasma fermentans incognitus,
 
 [00:27:14] Art Bell:  
-Which was very much AIDS-like. That's correct. Yes.
+Which was very much AIDS-like in-
+
+[00:27:17] Joyce Riley:  
+That's correct.
+
+[00:27:18] Art Bell:  
+Yes. Mm-hmm.
 
 [00:27:18] Joyce Riley:  
-And it appears to be a retroviral piece of material, or it appears to be a form of or a part of the envelope gene of HIV one. Now, this has been found in so many people. I cannot tell you. We've had three independent labs doing the tests on this, not just Dr. Nicolson in Irvine, California, but Dr. C at UC Irvine, and also Dr. Vojdani in Beverly Hills has a lab there in immunosciences, and they began doing the test on chronic fatigue sufferers, fibromyalgia, and Gulf War veterans. And lo and behold, they found about anywhere ranging from 40 to 60% of them positive with this mycoplasma. Now, the reason the mycoplasma is significant is because it appears to have 40% of the HIV-1 envelope gene attached to it or embedded deep into the nucleus of the white blood cell. Now, I was positive for this mycoplasma. It is so rare. It is so very rare, Art, that one should not have this mycoplasma fermentans incognitus or incognitus fermentans. One should not have that. What
+And it appears to be a retroviral piece of material, or it appears to be a form of or a part of the envelope gene of HIV one. Now, this has been found in so many people. I cannot tell you. We've had three independent labs doing the tests on this, not just Dr. Nicolson in Irvine, California, but Dr. C at UC Irvine, and also Dr. Vojdani in Beverly Hills has a lab there in immunosciences, and they began doing the test on chronic fatigue sufferers, fibromyalgia, and Gulf War veterans. And lo and behold, they found about anywhere ranging from 40 to 60% of them positive with this mycoplasma. Now, the reason the mycoplasma is significant is because it appears to have 40% of the HIV-1 envelope gene attached to it or embedded deep into the nucleus of the white blood cell. Now, I was positive for this mycoplasma. It is so rare. It is so very rare, Art, that one should not have this mycoplasma fermentans incognitus or incognitus fermentans. One should not have that.
 
 [00:28:27] Art Bell:  
-Does it do? What does it do to you?
+What does it do? What does it do to you?
 
 [00:28:30] Joyce Riley:  
 Well, it causes a reaction within the body in which it essentially, for the terms of simplicity, infects each organ system. It creates a problem in whichever organ system it attacks. For instance, if the mycoplasma attacks the synovial cells, the joint cells in the body, it creates an artificial form of arthritis. If it attacks the heart, it enlarges the heart and it causes an enlargement of the heart and an artificial well a cardiomyopathy, an idiopathic cardiomyopathy, which means swelling of the heart muscle. We don't know why. Now, this mycoplasma
