@@ -743,7 +743,7 @@ Well, it gets weirder. In 1955, with 1955, I think it was. Yeah, 3 years later, 
 Right,
 
 [01:14:11] Jeremy Meador:  
-And land on a runway like a normal airplane could. Well, once project once the X fifteen spy plane, they stopped doing that. They started using these bases to monitor UFOs and UFO tracking activity, supposedly, because I guess from workers that worked there in the '70s, they were saying that the government, what they saw in the military, was if a UFO had crashed here in the past, maybe they would come back in the future. Was their way of thinking at the time?
+And land on a runway like a normal airplane could. Well, once project once the X-15 spy plane, they stopped doing that. They started using these bases to monitor UFOs and UFO tracking activity, supposedly, because I guess from workers that worked there in the '70s, they were saying that the government, what they saw in the military, was if a UFO had crashed here in the past, maybe they would come back in the future. Was their way of thinking at the time?
 
 [01:14:40] Art Bell:  
 Isn't that interesting?

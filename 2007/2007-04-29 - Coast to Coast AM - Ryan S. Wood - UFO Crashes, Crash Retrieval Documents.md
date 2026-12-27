@@ -997,7 +997,7 @@ And you just saw the cockpit, right? You didn't see the whole craft.
 I did see the craft. I can tell you it was the X-29.
 
 [02:04:54] Ryan S. Wood:  
-Oh, X twenty nine.
+Oh, X-29.
 
 [02:04:55] Caller 8 (Randy):  
 Okay. It was a forward-swept wing aircraft.

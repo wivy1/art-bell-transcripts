@@ -473,7 +473,7 @@ Good. It appears to me that what happened in New York this morning is possible. 
 Why do you say that?
 
 [00:46:12] Caller 13 (Jack):  
-Well, like the footage that I saw, I mean, there was F eighteen s and F fifteen s in the area.
+Well, like the footage that I saw, I mean, there was F-18s and F-15s in the area.
 
 [00:46:19] George Noory:  
 And they were dispatched pretty quickly.
@@ -1447,7 +1447,7 @@ Yes, in a way it is. First of all, on the business of the potential Nazi atomic 
 They came close, though, didn't they?
 
 [02:39:03] Eugene Mallove:  
-Oh, they did. To come up with an atomic bomb, you a fission bomb, you need concentrated U two thirty five or plutonium, and probably they had problems doing just that. That was not an easy thing to do, so they failed, fortunately. And then, with the question of going to the space station for purity of materials, I don't think that's necessary. There are various things that can be done in space, but it seems to me that cold fusion is close enough to working with things that we've already seen. I mean, the acoustic triggered cold fusion works like a charm so far. Just takes some doing and skill to demonstrate it clearly.
+Oh, they did. To come up with an atomic bomb, you a fission bomb, you need concentrated U-235 or plutonium, and probably they had problems doing just that. That was not an easy thing to do, so they failed, fortunately. And then, with the question of going to the space station for purity of materials, I don't think that's necessary. There are various things that can be done in space, but it seems to me that cold fusion is close enough to working with things that we've already seen. I mean, the acoustic triggered cold fusion works like a charm so far. Just takes some doing and skill to demonstrate it clearly.
 
 Doctor Case's process is pretty good, and
 
