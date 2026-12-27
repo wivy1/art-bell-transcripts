@@ -134,10 +134,10 @@ Oh, you're in Seattle. I'm hearing stories about snow piled up as it never has b
 I've never seen it this way. People who live their lifetimes heard. First, yesterday we're talking about the 50 years ago, now people are saying we've never reported it. I mean, we had like 2 feet of snow. It's there the freeways are rivers because we also had about an inch and a half to two inches that has nowhere to go, so it's floating on top of the snow.
 
 [00:18:34] Art Bell:  
-And I guess a new one's coming in, so it's just it's ridiculous. All right, John, hold on. We're at the top of the hour, and we will talk about the seven final deadly.
+And I guess a new one's coming in, so it's just it's ridiculous. All right, John, hold on. We're at the top of the hour, and we will talk about the seven final deadly plagues.
 
 [00:18:45] Art Bell:  
-Blaze is in and puts out the fire. Or it may even be that you would consider an area like Seattle in the northwest. We are from two or three feet and we would die. But we since put out the fire by having good, deep shelters. In other words, we continue to play with Mother Nature, fool Mother Nature in effect. And I wonder if she will continue to escalate the battle, John.
+In and puts out the fire. Or it may even be that you would consider an area like Seattle in the northwest. We are from two or three feet of snow and we would die. But we since put out the fire by having good heated shelters. In other words, we continue to play with Mother Nature, fool Mother Nature in effect. And I wonder if she will continue to escalate the battle, John.
 
 [00:19:21] John Hogue:  
 Yeah. You know, the initial the initial problem that I see it potentially in future history is that. kind of a race of sleepwalkers. We are. We can be born as. You look at any child who's born; it's like an enlightened being, a little Buddha is coming to the world. You meet that child again in 10, 15 years, and he's a crushed mediocrity. And it's like, in some way, the civilization has function. I won't say it was it's worked, but I will say it is function by keeping people repressed from their own innate genius and their ability to perceive the whole picture. Certainly, it was a beautiful thing in the 1920s when great breakthroughs with polio and other diseases, but nobody really thought it out. They never sat back and said, "Hey, if we suddenly increase life expectancy, but we do nothing to balance that out with a population control regimen, look what's going to happen to us."

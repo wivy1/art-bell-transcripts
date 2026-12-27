@@ -257,22 +257,28 @@ Good morning, Richard, from the mountains of New Mexico, and Doctor Eugene Mallo
 Good morning, Art. From New Hampshire.
 
 [00:48:55] Art Bell:  
-From New Hampshire. Live free or die. How is?
+From New Hampshire.
 
-[00:48:57] Eugene Mallove:  
-That's right, live free or die.
+[00:48:56] Eugene Mallove:  
+Live free or die.
 
-[00:48:58] Art Bell:  
-How is it there? I hear there was a storm winding its way through.
+[00:48:57] Art Bell:  
+How is- That's right, live free or die. How is it there? I hear there was a storm winding its way through.
 
 [00:49:02] Eugene Mallove:  
-That huge quantities of snow. We've had 24-inch snows and 30-inch snows recently. An old New Hampshire style winter seems to be here. Actually, it's spring, of course, but this one was slightly mispredicted, at least for our area. We're supposed to get 14 inches. It looks more like two or three to me.
+We've had huge quantities of snow. We've had 24-inch snows and 30-inch snows recently. An old New Hampshire style winter seems to be here. Actually, it's spring, of course, but this one was slightly mispredicted, at least for our area. We're supposed to get 14 inches. It looks more like two or three to me.
 
 [00:49:17] Art Bell:  
-Yeah, that two or three feet. You mean inches? Two or three inches. Oh, I see.
+Yeah, that- two or three feet, you mean?
 
-[00:49:21] Eugene Mallove:  
-Two or three. Also, it wasn't as bad. Wasn't as bad as I thought. Did this one? But it's been pretty bad.
+[00:49:19] Eugene Mallove:  
+Inches.
+
+[00:49:20] Art Bell:  
+Two or three inch- Oh, I see. Two or three. Oh, so it wasn't as bad.
+
+[00:49:23] Eugene Mallove:  
+Wasn't as bad as they thought, this one. But it's been pretty bad.
 
 [00:49:25] Art Bell:  
 Yeah, it's amazing. All right.

@@ -996,10 +996,22 @@ Wait a minute. For the average folks here, stratospheric folding, please.
 Yes, stratospheric stratosphere or upper atmosphere is not in itself a weather causing arena. Our weather is formed in the troposphere, closer to the ground. When the stratospheric winds fold or dip down into the troposphere, weather changes. You can think of it as ocean waves influencing the depth below in ways that change in depth and altitude. And this atmospheric folding is where fronts and other weather events can take place. It's a very active regime where you get a mixing again from the stratosphere folding down into the troposphere. And, Art, you'd be interested to note in your book and in weather reports, we're seeing microbursts and mini tornadoes appearing seemingly out of nowhere, flattening trailer parks and towns across the United States. What's happening? It appears that the stratospheric folding is reaching ground level for brief periods. And again, if you want to mess with the weather, and I think it's a really risky thing to do, since the weather is already being messed with by global warming, you would insert your aircraft and your chemicals along lines of atmospheric or stratospheric folding.
 
 [01:40:20] Mike Castle:  
-Well, Art and William, the thing you Art you had said last night, and you repeated a couple times this evening about the loss of three hundred or three hundred fifty million trees. Matter of fact, last night she said three hundred fifty million because I repeated it to my wife and she said, "How many?" Well, I've got three hundred fifty million trees.
+Well, Art and William, the thing you Art you had said last night, and you repeated a couple times this evening about the loss of three hundred or three hundred fifty million trees. Matter of fact, last night you said three hundred fifty million because I repeated it to my wife and she said, "How many?"
+
+[01:40:36] Art Bell:  
+Well, I've got- I actually-
+
+[01:40:37] Mike Castle:  
+I said, "Three hundred fifty million trees."
 
 [01:40:38] Art Bell:  
-Actually, it's three hundred. I've got the three million trees. Here it is. Paris, AFP, reporting: three hundred million trees down in French storms. A catastrophe, in quotes. Yeah. It says two storms, which devastated France last week, destroyed about three hundred million trees, according to the National Forestry Office. It is a catastrophe, without president- precedent, rather, and that's the a quote from the ONF's technical director there.
+Actually, it's three hundred. I've got the-
+
+[01:40:40] Mike Castle:  
+Three million trees.
+
+[01:40:41] Art Bell:  
+Here it is. Paris, AFP, reporting: three hundred million trees down in French storms. A catastrophe, in quotes. Yeah. It says two storms, which devastated France last week, destroyed about three hundred million trees, according to the National Forestry Office. It is a catastrophe, without president- precedent, rather, and that's the a quote from the ONF's technical director there.
 
 [01:41:09] Mike Castle:  
 Well, the point I'm going to make, Art, was that you know, three hundred million trees. How can you possibly constitute that into loss of a organism that does one thing to live and that absorbs CO2 and gives off oxygen. That would in fact have a major effect on the CO2 that is going to in fact be free in the atmosphere to be the continuum of the greenhouse gas process.
