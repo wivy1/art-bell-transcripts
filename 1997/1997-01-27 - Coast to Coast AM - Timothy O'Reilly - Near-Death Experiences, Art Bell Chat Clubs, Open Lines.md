@@ -2113,7 +2113,13 @@ That kind of thing.
 Well, a lot of people, sir, have mentioned it, but I've never seen the actual medical study that documented it until now.
 
 [02:40:23] Caller 26 (Ethan):  
-I was getting a call. It was actually was about the solar system. Had an idea. He's mentioning about the asteroid belt. Now we talked about that before on another show about where it could have come from. Is I was thinking maybe if we had a binary star system, which most stars, larger number of them are, and had a collision, created the asteroid belt and caused nuclear fusion, nova, created the Jupiter, Neptune, Uranus, Neptune, the gaseous planets outward, and all the gases that went towards the sun was absorbed, and would create the asteroid belt that Neptune, at a different orbit, angular orbit from the other planets and the like, was occurring to me might be a thought, and Earth might have been the center when it fused, basically class the view.
+I was getting a call. It was actually was about the solar system. Had an idea. He's mentioning about the asteroid belt. Now we talked about that before on another show about where it could have come from. Is I was thinking maybe if we had a binary star system, which most stars, larger number of them are, and had a collision, created the asteroid belt and caused nuclear fusion,
+
+[02:40:48] Art Bell:  
+Mm-hmm.
+
+[02:40:48] Caller 26 (Ethan):  
+nova, created the Jupiter, Neptune, Uranus, Neptune, the gaseous planets outward, and all the gases that went towards the sun was absorbed, and would create the asteroid belt that Neptune, at a different orbit, angular orbit from the other planets and the like, was occurring to me might be a thought, and Earth might have been the center when it fused, basically class the view.
 
 [02:41:16] Art Bell:  
 Well, that might be. I appreciate the thought. I don't know how it was all formed. I don't know. Wildcard line? No. First-time caller line. You're on the air. Hi.

@@ -815,10 +815,10 @@ We've switched subjects. We're talking about your name, and now we're into calcu
 Yeah, but you-you-it's the whole story. You've got to answer. You make these calculations. You've got to be able to explain them. It's scientific, you know.
 
 [00:35:30] Richard C. Hoagland:  
-Well, what does this have to do with you?
+Well, what does this have to do with you? Because if you're not involved, Paul,
 
 [00:35:34] Paul Dore:  
-Because it's all about my name.
+It's all done in my name!
 
 [00:35:35] Richard C. Hoagland:  
 Why do you care? Paul,
@@ -830,7 +830,7 @@ Because I sent the signal according to you. Isn't that true?
 Hold it, hold it. We can only hear one person at a time.
 
 [00:35:43] Richard C. Hoagland:  
-Why should you care? Why? In other words, there used to be a saying by one of your.
+Why should you care? Why? In other words, there used to be a saying by one of your countrymen, Shakespeare.
 
 [00:35:48] Paul Dore:  
 It does not answer the question. It does not answer the question.

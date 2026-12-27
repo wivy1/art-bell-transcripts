@@ -488,7 +488,13 @@ Thank you.
 Why? Let's begin here. You told the story to Linda Moulton Howe on Dreamland Sunday, but you have never publicly told this story before. Why?
 
 [00:20:05] K. T. Frankovich:  
-No. I released it verbally through you first. At the same time, it's also coming out in print in a magazine called Unknown Magazine, which should be on the shelves this week. There were a couple of reasons I have not released this. First of all, this occurred in May of 1992. Right. In August of 1992, South Dade was devastated by Hurricane Andrew.
+No. I released it verbally through you first. At the same time, it's also coming out in print in a magazine called Unknown Magazine, which should be on the shelves this week. There were a couple of reasons I have not released this. First of all, this occurred in May of 1992.
+
+[00:20:32] Art Bell:  
+Right.
+
+[00:20:34] K. T. Frankovich:  
+In August of 1992, South Dade was devastated by Hurricane Andrew.
 
 [00:20:40] Art Bell:  
 I recall.

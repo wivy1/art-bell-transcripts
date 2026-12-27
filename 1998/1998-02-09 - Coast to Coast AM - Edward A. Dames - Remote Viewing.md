@@ -1637,7 +1637,13 @@ This field is in the current vernacular is called continuity of consciousness. W
 Yes.
 
 [02:43:57] Ed Dames:  
-And what will we be? Yes. My vice president in tape number four of module two has a lecture about why it's so difficult to discern them. And just to sum up, to paraphrase her, it goes like this: we have this physical bicameral brain now. This mind that associates itself with this physical reality that we have, the reality that we are before we come into existence in this body is so very different. The milieu is so very different than this physical milieu that we can't. There's no one-to-one correspondence.
+And what will we be?
+
+[02:43:59] Art Bell:  
+Yes.
+
+[02:44:02] Ed Dames:  
+My vice president in tape number four of module two has a lecture about why it's so difficult to discern them. And just to sum up, to paraphrase her, it goes like this: we have this physical bicameral brain now. This mind that associates itself with this physical reality that we have, the reality that we are before we come into existence in this body is so very different. The milieu is so very different than this physical milieu that we can't. There's no one-to-one correspondence.
 
 [02:44:37] Art Bell:  
 No reference.
