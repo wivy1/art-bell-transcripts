@@ -707,7 +707,7 @@ Yes, sir. We'll all be watching. Okay.
 Well, look, I appreciate it.
 
 [00:38:05] Art Bell:  
-All right. Take care. As you know, Mir has more trouble. The oxygen generator, the brand new one, is at least temporarily out of having to light oxygen-burning wicks or candles. Very interesting that these wicks or candles, whatever they are, produce oxygen. Because conventional wisdom always suggested when you light a candle, it takes us oxygen to burn. Now, obviously, these are specifically designed to emit oxygen. Somebody out there will know how it works. I don't. From the High Desert, coming up on the top of the hour. This is CBC.
+All right. Take care. As you know, Mir has more trouble. The oxygen generator, the brand new one, is at least temporarily out of commission. So they are having to light oxygen-burning wicks or candles. Very interesting that these wicks or candles, whatever they are, produce oxygen. Because conventional wisdom always suggested when you light a candle, it takes us oxygen to burn. Now, obviously, these are specifically designed to emit oxygen. Somebody out there will know how it works. I don't. From the High Desert, coming up on the top of the hour. This is CBC.
 
 [00:40:03] Ross Mitchell (recording):  
 Toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
