@@ -590,34 +590,61 @@ Hey, listen. Two things. One, one first up. Actually, I'll just talk about the H
 I would imagine so.
 
 [00:38:46] Caller 8:  
-But I was flying back from San Francisco last Friday, and I was flying over Nevada and Arizona, and I saw identical forms of structures as we were flying east. And what it looked like to me was they were runoff gullies. You know what I mean, like washout gullies. Yes. Okay,
+But I was flying back from San Francisco last Friday, and I was flying over Nevada and Arizona, and I saw identical forms of structures as we were flying east. And what it looked like to me was they were runoff gullies. You know what I mean, like washout gullies from flash flood-
 
-[00:39:05] Art Bell:  
-Fair enough. I thought that too regarding runoff, but not the other part. If you look carefully at these photographs, you will see, particularly if you look at the close-ups, you will see an obvious translucent quality to them that's impossible to explain. I mean, that's just impossible to explain unless it's glass or it's some type of almost clear but not quite clear material, and that's not something you would expect to see on Mars.
+[00:39:04] Art Bell:  
+Yes. Okay, fair enough. I thought that too regarding runoff, but not the other part. If you look carefully at these photographs, you will see, particularly if you look at the close-ups, you will see an obvious translucent quality to them that's impossible to explain. I mean, that's just impossible to explain unless it's glass or it's some type of almost clear but not quite clear material, and that's not something you would expect to see on Mars.
 
 [00:39:34] Caller 8:  
-Maybe it's some kind of some water condensation. Another question, though. I went through about I guess 800 of these images, and a good portion of them were in color, and I was wondering, do you know if it's false color or if the satellite?
+Maybe it's some kind of some water condensation. Another question, though. I went through about I guess 800 of these images, and a good portion of them were in color, and I was wondering, do you know if it's false color or if the satellite, the actual-
 
 [00:39:48] Art Bell:  
-No, no, no, no, no! It's real color. They get the color values, and they're very careful to correct them properly so that you get the real color. No, it's not.
+No, no, no, no, no! It's real color. They get the color values, and they're very careful to correct them properly so that you get the real color. No, it's color.
 
 [00:39:56] Caller 8:  
-Why don't they take all of them in color then?
+Right. Why don't they take all of them in color then?
 
 [00:39:58] Art Bell:  
 I don't know. A lot of the early missions had black and white cameras.
 
 [00:40:02] Caller 8:  
-Right. Okay. And because now that you've posted the quote unquote Antichrist's identity-
+Right. Okay. And because now that you've posted the quote unquote Antichrist's identity, what do you-
 
 [00:40:10] Art Bell:  
-That does not mean that you can say it on the air. All we did was post reposted the opinion of Miss Keating. That's right. Thank you.
+That does not mean that you can say it on the air.
+
+[00:40:13] Caller 8:  
+Right.
+
+[00:40:13] Art Bell:  
+All we did was post, Kath-
+
+[00:40:14] Caller 8:  
+Reposted the opinion of Miss Keating.
+
+[00:40:16] Art Bell:  
+Kathleen. That's right. Thank you.
+
+[00:40:17] Caller 8:  
+Uh-huh.
+
+[00:40:17] Art Bell:  
+Mm-hmm.
 
 [00:40:18] Caller 8:  
 Have you-
 
-[00:40:19] Art Bell:  
-East of the Rockies, call toll-free 1-800-825-5033. Now you just tried to give his name, and I had to bleep that out. Why did you do that?
+[00:40:19] Unknown Speaker 1 (recording):  
+East of the Rockies, call toll-free 1-800-825-5033.
+
+[00:40:25] Art Bell:  
+Now you just tried to give his name, and I had to bleep that out. Why'd you-
+
+[00:40:28] Caller 8:  
+Oh, sorry.
+
+[00:40:28] Art Bell:  
+Why did you do that?
 
 [00:40:29] Caller 8:  
 I wasn't aware that I wasn't supposed to. I apologize.

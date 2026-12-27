@@ -1334,12 +1334,18 @@ Yes.
 That He is unknowable in Himself, but He has taken trouble to reveal himself, and as Jesus said, who sees me sees the Father. Who knows me knows the Father, and that's the only way we can know God. But we can know Him in Christ, and whatever variation each culture puts on that, beginning with the color of the skin, because there are black Christs, there are yellow Christ statues, and there are occidental-looking Christ and Chinese-looking Christ. You know, that cultural variation is only a human way of talking about one and the same person. And when we finally look on His face, we will find that He's unique to Himself.
 
 [01:40:11] Caller 6 (Charles):  
-Well, of course, when you explain something to a child, you use metaphor because you're explaining something beyond his comprehension. That's right.
+Well, of course, when you explain something to a child, you use-
+
+[01:40:15] Malachi Martin:  
+You use-
+
+[01:40:15] Caller 6 (Charles):  
+Metaphor because you're explaining something beyond his comprehension.
 
 [01:40:18] Malachi Martin:  
-That's right. It's a very simple thing. It's a question of pedagogy. But I'm sure the reality of Christ is stunning, and will entail every trait of beauty that-
+That's right. That's right. It's a very simple thing. It's a question of pedagogy. But I'm sure the reality of Christ is stunning, and will entail every trait of beauty that-
 
-[01:40:35] Art Bell:  
+[01:40:35] Unknown Speaker 2 (recording):  
 Call toll free 1-800-618-8255.
 
 [01:40:40] Malachi Martin:  

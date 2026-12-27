@@ -1844,7 +1844,13 @@ It is mine too. I think it's extra pollen and stuff.
 Well, it's a combination of many things with the many weather fronts coming through here in the desert. Suddenly, when it's dry, it's suddenly humid, and of course, as the fronts come through, the winds blow, and when the winds blow, the pollens are transmitted from point A to B to C to D. Who knows? Probably down into Mexico by the time it's all over.
 
 [02:35:22] Caller 14 (Jennifer):  
-Oh yeah, and you know it is just so weird this year. We've even had tornadoes touch this area.
+Oh yeah, and you know it is just so weird this year. We've even had tornadoes touch-
+
+[02:35:29] Art Bell:  
+Oh, yeah.
+
+[02:35:29] Caller 14 (Jennifer):  
+In this area.
 
 [02:35:30] Art Bell:  
 Tornadoes, as a matter of fact, in the Bay Area recently.
@@ -1853,13 +1859,31 @@ Tornadoes, as a matter of fact, in the Bay Area recently.
 Mhm.
 
 [02:35:34] Art Bell:  
-Yep. I know it is. Thank you. It is completely beyond any record that I recall in my lifetime. I don't think there is. Of course, it's very short. I haven't been around that long, weather-wise. Weather has been around a long time. I haven't. But I've never seen anything like this. Have you? Really? Wildcard line. Call toll-free 1-800-618-8255. Well, that's the first rule you broke. We're not allowed to put your last name on the air. So, Joe from California. We will start all over again. Joe from California, welcome. Glad to have you. What's on your mind?
+Yep. I know it is. Thank you. It is completely beyond any record that I recall in my lifetime. I don't think there is. Of course, it's very short. I haven't been around that long, weather-wise. Weather has been around a long time. I haven't. But I've never seen anything like this. Have you? Really? Wildcard line.
+
+[02:35:59] Unknown Speaker 1 (recording):  
+Call toll-free 1-800-618-8255.
+
+[02:36:04] Art Bell:  
+Well, that's the first rule you broke. We're not allowed to-
+
+[02:36:07] Caller 15 (Joe):  
+Oh.
+
+[02:36:07] Art Bell:  
+Put your last name on the air. So-
+
+[02:36:09] Caller 15 (Joe):  
+Joe from California.
+
+[02:36:11] Art Bell:  
+We will start all over again. Joe from California, welcome. Glad to have you. What's on your mind?
 
 [02:36:15] Caller 15 (Joe):  
-I have a couple of questions. One of them is that your person you just had on, Joy-
+I have a couple of questions. One of them is that your person you just had on, Joy- Toye?
 
 [02:36:22] Art Bell:  
-Toye. Lori Toye.
+Lori Toye.
 
 [02:36:23] Caller 15 (Joe):  
 And is she affiliated at all with Elizabeth Clare Prophet's group out of California?
