@@ -2889,7 +2889,7 @@ But I never broadcast from eight to midnight.
 Uh huh. Well, this was written. Let me check. I believe in 1976 or thereabouts. Copyright 1976 by Celestial Arts.
 
 [02:44:27] Art Bell:  
-Well, let me think about that. I don't think it's me. You're right. It certainly sounds like me. Now let's see. Could I have? I'm going to have to think about the dates a little bit. Heard in the Bay Area then, possibly. 76. It could have been. It could have been. I'm going to have to do some reminiscing about dates. I'm really lousy on dates. But it is. It is just barely possible, actually. East of the Rockies, you're on the air. Hi.
+Well, let me think about that. I don't think it's me. You're right. It certainly sounds like me. Now let's see. Could I have? I'm going to have to think about the dates a little bit. Heard in the Bay Area then, possibly. '76. It could have been. It could have been. I'm going to have to do some reminiscing about dates. I'm really lousy on dates. But it is. It is just barely possible, actually. East of the Rockies, you're on the air. Hi.
 
 [02:45:01] Caller 41 (Wally):  
 Yeah. Good morning, Art. This is Wally from WODT. Who Dat? New Orleans.

@@ -518,7 +518,7 @@ Okay.
 Mount, or you know, Mount St Helens blew what, 1980?
 
 [00:41:34] Art Bell:  
-I think it was 80. Yeah.
+I think it was '80. Yeah.
 
 [00:41:35] Caller 9 (Tim):  
 And Mount Hood this morning has had 25 earthquakes.

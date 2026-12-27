@@ -376,7 +376,7 @@ Yeah. A what? Shall I call in? Are you talking about this year or for next year 
 1998.
 
 [00:28:09] Art Bell:  
-Ninety eight. Number ten.
+'98. Number ten.
 
 [00:28:10] Caller 5 (Robert):  
 Huh. Or as Mister Ghostwood would say, 2003.

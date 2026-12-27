@@ -678,7 +678,7 @@ Okay, if you go to the Majestic website, there's something called the first annu
 I believe I have. Yes.
 
 [00:54:16] Robert Collins:  
-Okay, well, the Red Book is a comp. Each those red those annual reports were put out every year, starting in around 1952. And so the 52, 53, 54, they took all those annual reports and put them together into one volume called the Red Book.
+Okay, well, the Red Book is a comp. Each those red those annual reports were put out every year, starting in around 1952. And so the '52, '53, '54, they took all those annual reports and put them together into one volume called the Red Book.
 
 [00:54:34] Art Bell:  
 Okay.

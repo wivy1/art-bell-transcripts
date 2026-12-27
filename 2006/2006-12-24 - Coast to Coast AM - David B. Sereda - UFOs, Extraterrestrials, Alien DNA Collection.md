@@ -257,7 +257,7 @@ Yeah, I've been listening to you for a long time. I've been listening to you sin
 Oh, of course.
 
 [00:38:20] Caller 6 (Jean):  
-It was like 1986, or yeah, 86.
+It was like 1986, or yeah, '86.
 
 [00:38:23] Art Bell:  
 About about that time, yes.

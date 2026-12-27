@@ -19,7 +19,7 @@ Yeah, Art. I'm in a relatively noisy phone booth out here. I'm going to hope tha
 Understandable.
 
 [00:01:55] Linda Moulton Howe:  
-I was in Eureka Springs this weekend at the Eureka Springs conference that discusses the large complex UFO phenomenon. One of the guests who spoke for the first time in 28 years about his experiences as a television producer and writer in 1972 to 74 with the Department of Defense working on a documentary called UFOs: Past, Present and Future was Robert Emenegger.
+I was in Eureka Springs this weekend at the Eureka Springs conference that discusses the large complex UFO phenomenon. One of the guests who spoke for the first time in 28 years about his experiences as a television producer and writer in 1972 to '74 with the Department of Defense working on a documentary called UFOs: Past, Present and Future was Robert Emenegger.
 
 In my new book Glimpses of Other Realities, I show a drawing that he used in the first edition of the book when it was published in 1974 and was never published again after that. And he explained to me some time back, and I'm going to play an excerpt actually with more details here in a minute. That this drawing was made in the presence of Department of Defense officials who had the photograph in 16mm taken from two cameras at Holloman Air Force Base in May of 1971, when there was what appeared to be a pre-arranged landing at Holloman Air Force Base in the White Sands Missile Range area.
 

@@ -931,7 +931,7 @@ All of these things are true, and they were documented when?
 Oh, 1975-
 
 [01:04:58] Art Bell:  
-Seventy-five.
+'75.
 
 [01:04:58] Dannion Brinkley:  
 And '76.

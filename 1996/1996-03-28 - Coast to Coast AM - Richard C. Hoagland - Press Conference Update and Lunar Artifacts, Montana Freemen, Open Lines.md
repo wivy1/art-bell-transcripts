@@ -2445,7 +2445,7 @@ All right. Do you? But
 It says it was made in 1947.
 
 [02:40:44] Art Bell:  
-Forty-seven, really?
+'47, really?
 
 [02:40:46] Caller 22:  
 Yeah, and I got it for $100.

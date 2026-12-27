@@ -1054,7 +1054,7 @@ And that's just dust grains that have been ejected, and then they just follow ar
 Oh,
 
 [01:16:19] Alan Hale:  
-In November of 1999, or possibly 98, possibly 99, possibly not at all. But we'll have to wait and see.
+In November of 1999, or possibly '98, possibly '99, possibly not at all. But we'll have to wait and see.
 
 [01:16:25] Art Bell:  
 All right, here's another one for you. We talked about an impact on Earth of a comet or an asteroid. What about something that just is a real close miss? And by close, I mean something that wouldn't hit the Earth, but would, in effect, just go knifing right through its atmosphere.

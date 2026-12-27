@@ -2711,7 +2711,7 @@ Well, wait a minute. What? How long ago was this?
 This was in 1992.
 
 [02:07:23] Art Bell:  
-So you suddenly split back to 86.
+So you suddenly split back to '86.
 
 [02:07:26] Caller 20 (Christopher):  
 1986.

@@ -1892,7 +1892,7 @@ How long ago did we send it?
 That was in 1974.
 
 [02:14:29] Art Bell:  
-Seventy four,
+'74,
 
 [02:14:31] Seth Shostak:  
 So it's going to take 21,000 years minus what 24 years to get there.

@@ -365,7 +365,7 @@ December.
 1995\.
 
 [00:52:36] Art Bell:  
-95. Okay.
+'95. Okay.
 
 [00:52:39] Boris Said:  
 So we then went back to Egypt in March with a full crew for I think almost five weeks, and we filmed some beautiful tombs on the West Bank, and we filmed in Luxor, and then we came down to the Giza Plateau, and Dr. Dobecki joined us, and there was a lot of ground penetrating radar and sonar exploration of the plateau. Dr. Schor had a five-year permit from the Egyptian government, renewable each year, and that was what he was operating under. And I had a permit to film his work, and he was paying the expenses at that point. Every time we needed more money, I would say, "Shall I raise some money?" And he would say, "No, I'll put it up." And so he became de facto the financial sponsor of the project.

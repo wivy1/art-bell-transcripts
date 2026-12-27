@@ -513,7 +513,7 @@ Right.
 Its effect on the presidency. What do you think about his seeking immunity? If he gets it, how's that going to look?
 
 [00:43:34] David Aikman:  
-Well, actually, immunity is virtually implicit in the constitutional definition of the presidency. In fact, there was a very interesting case that came up in 1982 when President Bush was the vice president. I think it was 82, maybe it was 92. I'm sorry, it would have been when Bush was president. Whether or not a president could be sued in office for offenses committed when he was not in office, and the verdict of a court judge in Washington was, it was perfectly all right to apply charges for offenses before the president came in office, when the president had stepped down, but it would be inappropriate when he was still in office.
+Well, actually, immunity is virtually implicit in the constitutional definition of the presidency. In fact, there was a very interesting case that came up in 1982 when President Bush was the vice president. I think it was '82, maybe it was '92. I'm sorry, it would have been when Bush was president. Whether or not a president could be sued in office for offenses committed when he was not in office, and the verdict of a court judge in Washington was, it was perfectly all right to apply charges for offenses before the president came in office, when the president had stepped down, but it would be inappropriate when he was still in office.
 
 [00:44:22] Art Bell:  
 All right, David. Again, I'm going to ask you to stand by. You can relax for a few moments, and we'll be right back after the top of the hour.

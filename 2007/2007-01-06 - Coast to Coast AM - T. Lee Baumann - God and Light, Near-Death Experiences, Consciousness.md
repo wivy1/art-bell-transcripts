@@ -433,7 +433,7 @@ Yeah, well, quite clearly. And you've been a doctor for how long?
 Oh, let's see. I graduated from medical school in 1976.
 
 [00:42:49] Art Bell:  
-Seventy-six.
+'76.
 
 [00:42:50] T. Lee Baumann:  
 So it's been about 30 years.

@@ -496,7 +496,7 @@ I'm 29.
 29\. Well, you're still pretty young. All right. What exactly, if you would again, because we have people joining the show at this hour, tell us again what happened to you.
 
 [00:55:19] Caller 3 (Woody):  
-19\. It was, I believe, 1992. Right there of the winter of 92. I was a traveling salesman, and I was in Nevada. I was staying in Reno, in the Shamrock Hotel, and I had met somebody, and wound up in Sparks after night on the town. And I didn't have a ride back because people were intoxicated, so I decided I was going to walk.
+19\. It was, I believe, 1992. Right there of the winter of '92. I was a traveling salesman, and I was in Nevada. I was staying in Reno, in the Shamrock Hotel, and I had met somebody, and wound up in Sparks after night on the town. And I didn't have a ride back because people were intoxicated, so I decided I was going to walk.
 
 [00:55:49] Art Bell:  
 Was this somebody a female?

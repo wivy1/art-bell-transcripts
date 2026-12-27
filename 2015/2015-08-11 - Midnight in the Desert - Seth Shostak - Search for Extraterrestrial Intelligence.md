@@ -1310,7 +1310,7 @@ Yes, yes, yes. But Seth, if you had to go in front of them and say, look, you ha
 Well, the first modern SETI experiment, Frank Drake's, was 1960.
 
 [01:31:13] Art Bell:  
-Sixty. Okay. Since 1960, what kind of argument do you make in front of that board?
+'60. Okay. Since 1960, what kind of argument do you make in front of that board?
 
 [01:31:18] Seth Shostak:  
 Well, the board is well aware of that, of course. They know the history of SETI, but they also know this thing that we actually discussed very briefly at the beginning of the show, and that is that whatever experiment you're doing this year is faster than every previous experiment because of the improvement in mostly compute power. What you can do every year gets faster. In fact, every two years, you can more or less double the speed of your search.

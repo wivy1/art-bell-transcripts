@@ -1115,7 +1115,7 @@ Well, it's a long and fairly tedious story, so I'll just give you the three sent
 Very.
 
 [01:23:06] Seth Shostak:  
-Well, then in 1980, I think it was either 80 or 81. This woman who was sitting behind me, Jill Tarter, happened to come to the university I was working at in Europe. 81, she says. Okay, just for a couple of months, and you know that's what she did for a living, listening, trying to eavesdrop on the aliens. And so we put together an experiment there in Holland to do a very simple SETI experiment where we looked at the center of our galaxy, and that's what got me started in this. And something like 10 years later, when I moved to California, I got a phone call from the SETI Institute, and they said, "Are you interested in a job here?" So that's more or less the way it went.
+Well, then in 1980, I think it was either '80 or '81. This woman who was sitting behind me, Jill Tarter, happened to come to the university I was working at in Europe. 81, she says. Okay, just for a couple of months, and you know that's what she did for a living, listening, trying to eavesdrop on the aliens. And so we put together an experiment there in Holland to do a very simple SETI experiment where we looked at the center of our galaxy, and that's what got me started in this. And something like 10 years later, when I moved to California, I got a phone call from the SETI Institute, and they said, "Are you interested in a job here?" So that's more or less the way it went.
 
 [01:23:47] Art Bell:  
 So you began working for SETI, not at the top, but no doubt, I don't know, rebooting computers or something.

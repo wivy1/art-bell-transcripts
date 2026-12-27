@@ -419,7 +419,7 @@ It took nearly 30 years, ostensibly since 1965, for this disruption to take plac
 Is there a marker? Is there a point, or was there an occurrence that marked that change?
 
 [00:38:16] Malachi Martin:  
-Yes, there was a meeting in Rome from 1962 to 1965 called the Second Vatican Council. A council in the church is a gathering in of all the bishops, and there were 2,800 bishops at that particular meeting for three years. They came for sessions in the autumn and the spring each of those years, 62, 63, 64, and 65, under a pope called Pope John the 23rd, fat, roly-poly, genial John the 23rd, the good Pope John, as they called him.
+Yes, there was a meeting in Rome from 1962 to 1965 called the Second Vatican Council. A council in the church is a gathering in of all the bishops, and there were 2,800 bishops at that particular meeting for three years. They came for sessions in the autumn and the spring each of those years, '62, '63, '64, and '65, under a pope called Pope John the 23rd, fat, roly-poly, genial John the 23rd, the good Pope John, as they called him.
 
 [00:38:46] Art Bell:  
 Yes.

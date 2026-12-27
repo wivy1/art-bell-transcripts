@@ -2685,7 +2685,7 @@ Of course.
 I've been getting faxes. Everybody's talking about June 9. That's today.
 
 [01:47:58] Caller 17:  
-Yeah. Yeah. As far as biblical prophecy goes, the only thing that I can see as far as the significance of dating times and things that we are to know about would probably be if you follow the Hebrew scriptures, would be September 15th of 1994 or 1996. I tend personally to believe it would be 94, which is supposed to be the scheduled Day of Atonement. And if you follow along the schedules of the Jubilees and the time periods and histories of biblical prophecy, that is supposed to be the close of man's probation time. Probation period.
+Yeah. Yeah. As far as biblical prophecy goes, the only thing that I can see as far as the significance of dating times and things that we are to know about would probably be if you follow the Hebrew scriptures, would be September 15th of 1994 or 1996. I tend personally to believe it would be '94, which is supposed to be the scheduled Day of Atonement. And if you follow along the schedules of the Jubilees and the time periods and histories of biblical prophecy, that is supposed to be the close of man's probation time. Probation period.
 
 Now, if you follow along with Revelation and Daniel, the plagues, the falling plagues, and the trumpets and things, those things are not supposed to happen until after the close of probation of mankind.
 
