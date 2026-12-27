@@ -777,12 +777,6 @@ Take care, partner.
 [00:43:14] Walt Umenhofer:  
 See you later.
 
-[00:43:15] Unknown Speaker 3:  
-What
-
-[00:43:47] Unknown Speaker 4:  
-Kind
-
 [00:44:29] Art Bell:  
 And now we're going to shift gears. It's a big shift of gears, everybody. But that's what this program does, as you will learn as time goes on. There is an investigative reporter that, because of the rate of our affiliate acquisition, a lot of you may not know. He is a mainstream, mainline reporter, investigative reporter for the Pittsburgh Tribune-Review. Has been doggedly hanging on the Vince Foster story when others have fallen away through pack laziness or maybe just being too comfortable, or we don't know a lot of reasons. You know the press is scared from the story. You may recall, 60 Minutes a few weeks ago did a couple weeks ago, three maybe did a big story on Chris Ruddy, which I considered to be a flat out hatchet job, in which a lot of Chris Ruddy's interview was left on the cutting room floor. We talked to Chris Ruddy shortly after that. Chris Ruddy has shocking blockbuster news for you this morning about the Foster investigation. There has been a breakthrough, and so here he is, all the way from New York. Thank you very much for getting up at this hour, Chris, in the middle of the night.
 
@@ -1581,7 +1575,7 @@ No.
 [02:03:28] Caller 16 (Diane):  
 The direct-
 
-[02:03:29] Unknown Speaker 5:  
+[02:03:29] Unknown Speaker 3:  
 Call toll free 1-800-618-8255.
 
 [02:03:35] Caller 16 (Diane):  

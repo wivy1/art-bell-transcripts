@@ -631,7 +631,13 @@ Anyway, I don't think I'm going to tell you after that.
 Fine.
 
 [00:53:00] Richard C. Hoagland:  
-Anyway, I'm old enough to have been Walter Cronkite's science advisor. Think about that. Anyway, so we were talking back and forth, and we have reached an agreement where Myron and Keith will operate and maintain the Enterprise Mission website. And it is officially launched tonight.
+Anyway, I'm old enough to have been Walter Cronkite's science advisor. Think about that. Anyway, so we were talking back and forth, and we have reached an agreement where Myron and Keith will operate and maintain the Enterprise Mission website.
+
+[00:53:17] Art Bell:  
+Mm-hmm.
+
+[00:53:18] Richard C. Hoagland:  
+And it is officially launched tonight.
 
 [00:53:22] Art Bell:  
 Tonight
@@ -2775,10 +2781,10 @@ Glass
 Is to basically put it in glass bricks and store it in a desert where there's little rainfall.
 
 [02:49:36] Art Bell:  
-So
+Yeah, I know.
 
 [02:49:37] Richard C. Hoagland:  
-There's no hydrochloric leaching or any kind of acidic attack of the glass, and the glass will sit there for tens of thousands of years with the radioactive material bottled up inside.
+So there's no hydrochloric leaching or any kind of acidic attack of the glass, and the glass will sit there for tens of thousands of years with the radioactive material bottled up inside.
 
 [02:49:46] Art Bell:  
 It damn well better.
