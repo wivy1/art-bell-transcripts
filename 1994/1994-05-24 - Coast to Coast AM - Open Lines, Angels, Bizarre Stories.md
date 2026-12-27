@@ -688,7 +688,7 @@ Hello, Art, from Wichita, Kansas, here.
 Wichita. Yes, and your radio station there is.
 
 [00:54:23] Caller 8:  
-KFH thirteen thirty.
+KFH 1330.
 
 [00:54:24] Art Bell:  
 KFH, yes, sir.

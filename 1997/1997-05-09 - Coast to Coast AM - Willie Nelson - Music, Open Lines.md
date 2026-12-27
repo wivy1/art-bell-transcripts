@@ -2050,7 +2050,7 @@ No, the alternative is an impossible situation. You can't win. Look at Waco. Loo
 Yeah, I agree with you. East of the Rockies, you're on the air with Willie Nelson. Good morning.
 
 [01:40:08] Caller 19 (Jeff):  
-All right, this is Jeff from Milwaukee, Wisconsin. WTMJ six twenty.
+All right, this is Jeff from Milwaukee, Wisconsin. WTMJ 620.
 
 [01:40:13] Art Bell:  
 Yes, sir.

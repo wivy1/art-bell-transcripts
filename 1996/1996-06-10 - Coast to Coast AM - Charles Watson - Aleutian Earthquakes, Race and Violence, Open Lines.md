@@ -3386,7 +3386,7 @@ Hi, Art. This is Scott from Modesto, California.
 Hi, Scott.
 
 [03:00:40] Caller 41 (Scott):  
-I'm listening on KMJ five eighty Fresno.
+I'm listening on KMJ 580 Fresno.
 
 [03:00:42] Art Bell:  
 Yes, sir.

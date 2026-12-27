@@ -472,7 +472,7 @@ Hi, Letty.
 Hey, we're listening to KOMO
 
 [00:45:29] Art Bell:  
-KOMO. KOMO, yes, indeed, 50,000 watts, right in the middle of the AM dial on one thousand.
+KOMO. KOMO, yes, indeed, 50,000 watts, right in the middle of the AM dial on 1000.
 
 [00:45:34] Caller 4 (Letty):  
 That's right. Hey, had a story for you. My father was a victim of a homicide back in 1976. I was nine years old.

@@ -3499,7 +3499,7 @@ All right.
 My question, first of all, is for Art. Art, I'm about to head up through one twenty seven into Pahrump, and I'm having problems with the radio signal. What is the station to listen to it through there?
 
 [02:34:18] Art Bell:  
-Try eight forty KVEG in Las Vegas, or eight ninety from Utah. Okay. Either one of those, or one thousand from Seattle. Okay.
+Try 840 KVEG in Las Vegas, or 890 from Utah. Okay. Either one of those, or 1000 from Seattle. Okay.
 
 [02:34:28] Caller 23 (Steve):  
 All right. Thank you very much.

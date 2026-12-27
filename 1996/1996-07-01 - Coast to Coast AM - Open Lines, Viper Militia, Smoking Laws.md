@@ -2755,10 +2755,10 @@ Stevens Point. Let me see. It seems to me that WSPO in Stevens Stevens Point car
 Okay. Cool.
 
 [02:30:26] Art Bell:  
-That's eleven or excuse me, ten ten on the dial.
+That's eleven or excuse me, 1010 on the dial.
 
 [02:30:30] Caller 47 (Clint):  
-Ten ten.
+1010.
 
 [02:30:31] Art Bell:  
 Yep.

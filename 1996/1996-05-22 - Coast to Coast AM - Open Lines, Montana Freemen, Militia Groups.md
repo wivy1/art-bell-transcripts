@@ -3015,7 +3015,7 @@ Thank you very much for the call. I do appreciate your call. You're exactly righ
 Yes, all right, Terry from Illinois. I picked you up on KSD out of St. Louis.
 
 [03:16:17] Art Bell:  
-Oh, the mighty one, five fifty. Yes, sir.
+Oh, the mighty one, 550. Yes, sir.
 
 [03:16:20] Caller 46 (Terry):  
 Okay, no, I just want to come in. I only got a minute here. I know that the way you just explained it to the other caller prior to myself, I agree with you a hundred percent. And Charles definitely showed his mentality again by putting his foot in his mouth by saying bringing the military in there, yeah, and without any thought of the kids, as you made mention of, you know, it's okay if we kill the kids, but not the federal people. And the only thing that's lacking tonight, if you squeeze it in 30 seconds, is we have the other Charles counterpart, Elizabeth, call in.

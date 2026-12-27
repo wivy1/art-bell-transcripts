@@ -1780,7 +1780,7 @@ Well, 1200, sir, would be San Antonio, Texas.
 I know, but right now that's what I was just listening.
 
 [01:44:18] Art Bell:  
-Holy mackerel! We must have unusual conditions tonight. If you're in Modesto and getting twelve hundred, that's awesome.
+Holy mackerel! We must have unusual conditions tonight. If you're in Modesto and getting 1200, that's awesome.
 
 [01:44:25] Caller 22:  
 Well, I need to get my hands on one of those CC radios.

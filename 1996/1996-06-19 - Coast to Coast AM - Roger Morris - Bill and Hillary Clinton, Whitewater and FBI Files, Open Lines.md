@@ -1706,7 +1706,7 @@ All right, a disaster in time coming up.
 Of the Rockies, you're on the air.
 
 [02:01:32] Caller 26 (Ant Man):  
-Hello, Art. This is Ant Man from Tucson, fourteen hundred KTUC. That's the way to do a promo. How are you doing tonight?
+Hello, Art. This is Ant Man from Tucson, 1400 KTUC. That's the way to do a promo. How are you doing tonight?
 
 [02:01:38] Art Bell:  
 All right.

@@ -497,7 +497,7 @@ Sure.
 To borrow a term from Star Trek, that the aliens will use to get our attention. So it's worth looking near those frequencies.
 
 [00:33:57] Art Bell:  
-And that is in fact then where you are looking. Now, what technology allows you to listen instead of on one frequency? For example, we were talking about KOMO on one thousand on the dials, right in the middle. So I pick that. What allows you to listen instead of just to KOMO to every single frequency in the broadcast band all at once? How does that get done?
+And that is in fact then where you are looking. Now, what technology allows you to listen instead of on one frequency? For example, we were talking about KOMO on 1000 on the dials, right in the middle. So I pick that. What allows you to listen instead of just to KOMO to every single frequency in the broadcast band all at once? How does that get done?
 
 [00:34:21] Seth Shostak:  
 Well, it's you know it's a big hunk of digital electronics. Of course, is the way you actually do that in a practical sense. But you could think of it conceptually as essentially building lots of receivers and sort of connecting them all together, and each one is tuned to the next channel up the dial. It really amounts to that. It's sort of having a multi-filter receiver that has, you know, it's 28 million receivers in one. That's really what it is.

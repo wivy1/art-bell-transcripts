@@ -2500,7 +2500,7 @@ Hey, my sister lives in San Francisco. How you doing over there in the city by t
 Oh, very well. Up many, many, many percentage points. Up like. I'd have to look it up like 45% or something like that from the last survey. So is that
 
 [02:38:13] Caller 48:  
-Right? That's great because I know there's a station over there that the other station eight ten I think it is, but they always claim that they're the number one station and they're.
+Right? That's great because I know there's a station over there that the other station 810 I think it is, but they always claim that they're the number one station and they're.
 
 [02:38:20] Art Bell:  
 Well, now understand this: you're talking about KGO.
@@ -2871,7 +2871,7 @@ Uh huh.
 And other nights on Spokane there.
 
 [02:55:04] Art Bell:  
-KGA. Yeah. KGA fifteen ten. Yeah.
+KGA. Yeah. KGA 1510. Yeah.
 
 [02:55:07] Caller 52 (Earl):  
 Yeah. It all depends on the weather. Which channel we get you on.

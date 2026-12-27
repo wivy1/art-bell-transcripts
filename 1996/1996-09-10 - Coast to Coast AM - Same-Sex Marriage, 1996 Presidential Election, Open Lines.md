@@ -1069,7 +1069,7 @@ Would I would not say Choate was a good choice.
 Well, on the all news station here in L.A. the the big one, not the network.
 
 [01:19:42] Art Bell:  
-Ten seventy.
+1070.
 
 [01:19:44] Caller 15:  
 No, no, that's the network.

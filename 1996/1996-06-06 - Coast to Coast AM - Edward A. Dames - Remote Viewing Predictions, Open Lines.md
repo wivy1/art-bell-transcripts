@@ -1679,7 +1679,7 @@ Okay.
 I'm trying to find out when I can hear Dreamland, and I get you on KABC. You know, 790 on the AM dial, and I don't know if there's any Dreamland. I can't find it.
 
 [01:43:35] Art Bell:  
-There isn't yet. Oh, I talked to KABC. Let me think about last about a week and a half ago, and they said then they're actively thinking about how and when they can run it. They have a Sunday evening show, I think, that is presently running and has been long running, and so they're trying to figure out where they can put it. If you get a chance, give them a call and ask them nicely to carry Dreamland, and I'm sure soon it will be there. In the meantime, if you listen around the dial, KOMO from Seattle, seven eighty, no doubt, from Reno. Six hundred from San Diego. One of those places, KVEG 840. You'll hear it there in L.A. on one of those places until KABC carries it.
+There isn't yet. Oh, I talked to KABC. Let me think about last about a week and a half ago, and they said then they're actively thinking about how and when they can run it. They have a Sunday evening show, I think, that is presently running and has been long running, and so they're trying to figure out where they can put it. If you get a chance, give them a call and ask them nicely to carry Dreamland, and I'm sure soon it will be there. In the meantime, if you listen around the dial, KOMO from Seattle, 780, no doubt, from Reno. 600 from San Diego. One of those places, KVEG 840. You'll hear it there in L.A. on one of those places until KABC carries it.
 
 [01:44:29] Caller 21 (Igor):  
 Nothing on FM though, right? It would only be on the AM side.

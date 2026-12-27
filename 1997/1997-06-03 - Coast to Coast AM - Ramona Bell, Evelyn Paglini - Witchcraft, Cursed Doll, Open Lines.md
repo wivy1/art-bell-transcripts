@@ -998,16 +998,16 @@ Ah, yeah. What I'm trying to do is find out. I'm in Fort Walton Beach, Florida.
 Fort Walton Beach.
 
 [01:33:06] Caller 9:  
-Yeah, and my father tells me all the time about your show, and he's in Tennessee, and then he moved to Houston. And what I'm trying to do is, I sit sit there close to the radio, trying to make out, you know, what I can from the KKRBE Houston, seven forty.
+Yeah, and my father tells me all the time about your show, and he's in Tennessee, and then he moved to Houston. And what I'm trying to do is, I sit sit there close to the radio, trying to make out, you know, what I can from the KKRBE Houston, 740.
 
 [01:33:27] Art Bell:  
 KT no, that's KTRH.
 
 [01:33:29] Caller 9:  
-KTRH, that's right. Right off seven forty.
+KTRH, that's right. Right off 740.
 
 [01:33:32] Art Bell:  
-On seven forty, but see now we're on Orlando seven forty.
+On 740, but see now we're on Orlando 740.
 
 [01:33:36] Caller 9:  
 Isn't it Orlando?
@@ -1550,7 +1550,7 @@ You're in Tampa, but you can hear me on seven forty.
 Yeah, I do listen to the regular five seventy
 
 [01:53:56] Art Bell:  
-on in Tampa. So, in other words, just to call in, you turned over to seven forty.
+on in Tampa. So, in other words, just to call in, you turned over to 740.
 
 [01:54:00] Caller 15 (Jim):  
 Actually, I got a question about that. The new station.
@@ -1721,7 +1721,7 @@ So you're saying he can
 seven forty.
 
 [01:58:13] Art Bell:  
-He can try that. Yeah. You know where else you might hear it? Eight ninety WLS in Chicago.
+He can try that. Yeah. You know where else you might hear it? 890 WLS in Chicago.
 
 [01:58:21] Caller 16:  
 Chicago, yeah.
@@ -1730,7 +1730,7 @@ Chicago, yeah.
 So you might hear it there. In fact, actually, what you can do is kind of play around, tune across the dial, and see where you can really hear it.
 
 [01:58:27] Caller 16:  
-Exactly. It's just that those two stations right now are the strongest, but twelve hundred is the. I mean, it's aces.
+Exactly. It's just that those two stations right now are the strongest, but 1200 is the. I mean, it's aces.
 
 [01:58:33] Art Bell:  
 It's the one, huh?

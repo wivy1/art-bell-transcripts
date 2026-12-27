@@ -1618,13 +1618,13 @@ Yes, sir. I am. And the best part of it was when you were talking by the Virgin 
 Yes, yes.
 
 [01:40:29] Caller 31:  
-I was right at the next station, Amical Station, dropping a little gas, and I heard you there on five seventy.
+I was right at the next station, Amical Station, dropping a little gas, and I heard you there on 570.
 
 [01:40:36] Art Bell:  
 Yes.
 
 [01:40:37] Caller 31:  
-And then I went to twelve ten, and I picked up another radio station, eleven ten. I think that came out of Carolina, if
+And then I went to 1210, and I picked up another radio station, 1110. I think that came out of Carolina, if
 
 [01:40:45] Art Bell:  
 I'm not mistaken. Ah, WBT in Charlotte. Yes.
@@ -1648,7 +1648,7 @@ Hi, I'm in Charlotte, North Carolina.
 WBT country, yes, sir.
 
 [01:44:11] Caller 32:  
-Yeah, and I'm listening to you on eleven ten, but I turned to twelve ten just for the heck of it.
+Yeah, and I'm listening to you on 1110, but I turned to 1210 just for the heck of it.
 
 [01:44:16] Art Bell:  
 And guess what?
@@ -1744,7 +1744,7 @@ Yes, sorry. This is Barry from Palmetto, Georgia.
 All right, Barry.
 
 [01:46:54] Caller 33 (Barry):  
-Yes, sir. About 30 minutes south of Atlanta, and I usually listen to you on six forty WGST, flipping over to twelve ten.
+Yes, sir. About 30 minutes south of Atlanta, and I usually listen to you on 640 WGST, flipping over to 1210.
 
 [01:47:02] Art Bell:  
 And there we were.
@@ -2080,7 +2080,7 @@ Especially well lately at night. Philly stations usually don't come down here be
 Well, it is an amazing thing to me that so many people who have called tonight, listening now to twelve ten, have you know previously been listening to us at a great distance somewhere else, and boom, all of a sudden there we are.
 
 [02:03:23] Caller 37 (Jeff):  
-And it's like the signal, especially from eight ninety Chicago. That's the one I usually tune into normally. WLS, right? And it's just twelve ten's making them look.
+And it's like the signal, especially from 890 Chicago. That's the one I usually tune into normally. WLS, right? And it's just twelve ten's making them look.
 
 [02:03:35] Art Bell:  
 Well, sure. I mean, twelve ten from Philadelphia to where you are to be like one hop, one E layer hop.

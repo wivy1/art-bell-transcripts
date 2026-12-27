@@ -1341,7 +1341,7 @@ That would be good.
 And I swear I wouldn't, but I've got it in me, and it's beginning to take shape. I don't want to talk about it yet, but I've got a good idea.
 
 [01:24:58] Caller 24:  
-Now they say if you once you get the idea, if you don't sit down and get right to it, then it kind of drifts away, and you don't feel like getting down and trying to pull it back out of your mind again. So maybe that would be next week's endeavors or whatever. But I do enjoy listening to your show. I work at nights. I drive truck at night, and I listen to you as much as I can. Comes eleven ten KFAB. I pick it up on that station.
+Now they say if you once you get the idea, if you don't sit down and get right to it, then it kind of drifts away, and you don't feel like getting down and trying to pull it back out of your mind again. So maybe that would be next week's endeavors or whatever. But I do enjoy listening to your show. I work at nights. I drive truck at night, and I listen to you as much as I can. Comes 1110 KFAB. I pick it up on that station.
 
 [01:25:21] Art Bell:  
 Big signal.

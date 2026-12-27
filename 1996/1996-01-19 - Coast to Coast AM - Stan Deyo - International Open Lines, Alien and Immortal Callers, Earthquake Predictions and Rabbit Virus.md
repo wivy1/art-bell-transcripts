@@ -238,7 +238,7 @@ Thank you very much. In other words, any biological organism to live on such a p
 Hi.
 
 [00:35:27] Caller 3 (Jeff):  
-Hi, Art. This is Jeff, the record cat from Milwaukee, six twenty WTMJ.
+Hi, Art. This is Jeff, the record cat from Milwaukee, 620 WTMJ.
 
 [00:35:34] Art Bell:  
 Yes, sir.
@@ -1058,10 +1058,10 @@ I don't really know.
 Do you know about where on the dial you're hearing it?
 
 [01:16:34] Caller 9:  
-It's in the high ranges. I'm not sure. Around eleven hundred, I think.
+It's in the high ranges. I'm not sure. Around 1100, I think.
 
 [01:16:39] Art Bell:  
-Eleven. Oh, that could be. If it's a one thousand, yes, it could be KOMO in Seattle, and they go north and they go right over the pole.
+Eleven. Oh, that could be. If it's a 1000, yes, it could be KOMO in Seattle, and they go north and they go right over the pole.
 
 [01:16:49] Caller 9:  
 Well, that very well could be with the something to do with the atmosphere and bouncing it off.

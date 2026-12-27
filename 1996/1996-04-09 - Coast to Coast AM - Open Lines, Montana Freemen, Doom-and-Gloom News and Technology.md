@@ -2315,7 +2315,7 @@ Because why we get you till three.
 Oh, I see.
 
 [02:20:29] Caller 39 (Jim):  
-On WJBO, and then I have to listen to you if I can on my car radio while I'm doing my paper route, either on seven ninety, eight ten, or five fifty.
+On WJBO, and then I have to listen to you if I can on my car radio while I'm doing my paper route, either on 790, 810, or 550.
 
 [02:20:40] Art Bell:  
 I see.

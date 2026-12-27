@@ -1632,7 +1632,7 @@ Oh, we sure are. Just over the mountain.
 Listening on the hot one.
 
 [01:52:59] Art Bell:  
-Eight forty KVEG.
+840 KVEG.
 
 [01:53:01] Caller 20:  
 All right, I got two points.

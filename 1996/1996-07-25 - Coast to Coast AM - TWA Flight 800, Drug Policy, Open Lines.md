@@ -3408,7 +3408,7 @@ It's my radio just doesn't get it very well.
 Wow! I mean, KEX ought to come in on two fillings in Portland.
 
 [02:38:26] Caller 41 (Kendra):  
-Is the mighty eleven ninety?
+Is the mighty 1190?
 
 [02:38:28] Art Bell:  
 Yeah, I mean, it's so strong.

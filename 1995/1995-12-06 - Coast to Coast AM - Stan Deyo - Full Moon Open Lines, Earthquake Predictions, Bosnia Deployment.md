@@ -227,7 +227,7 @@ Yeah, yes, sir. Is this the Art Bell show?
 It is.
 
 [00:38:00] Caller 5:  
-Oh, great. Yeah, I listen to you on fourteen eighty.
+Oh, great. Yeah, I listen to you on 1480.
 
 [00:38:07] Art Bell:  
 Well, I'm on a lot of fourteen eights. Where?

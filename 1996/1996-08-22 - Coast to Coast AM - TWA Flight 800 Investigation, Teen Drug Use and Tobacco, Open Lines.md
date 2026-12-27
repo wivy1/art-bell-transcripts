@@ -1636,7 +1636,7 @@ Before. Yes, it's something. Thank you. It's something I call the quickening, an
 Hi, Art. This is BJ in Las Vegas, listening on the Hot One.
 
 [02:10:02] Art Bell:  
-KVEG eight forty.
+KVEG 840.
 
 [02:10:04] Caller 24 (BJ):  
 There you go, neighbor.

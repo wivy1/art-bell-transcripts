@@ -5577,10 +5577,10 @@ What station in the Bay Area carries the program?
 KSFO in San Francisco.
 
 [03:16:44] Caller 45:  
-Oh, yeah. Okay, five sixty.
+Oh, yeah. Okay, 560.
 
 [03:16:45] Art Bell:  
-Yeah, five sixty in San Francisco. Sure. listen, give out. now anybody going to my website whenever it can be accessed again, and it can really now all except AOL, I guess. that mine is www.artbell.com, and the captain's is give it to him, Captain.
+Yeah, 560 in San Francisco. Sure. listen, give out. now anybody going to my website whenever it can be accessed again, and it can really now all except AOL, I guess. that mine is www.artbell.com, and the captain's is give it to him, Captain.
 
 [03:17:03] John Draper:  
 www.well.com forward slash user forward slash crunch. And

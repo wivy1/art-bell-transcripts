@@ -606,7 +606,7 @@ Yes. Well, actually, WHTK.
 WHTK.
 
 [00:52:29] Caller 8:  
-In twelve eighty. Actually, it's a W H... They're their sister stations.
+In 1280. Actually, it's a W H... They're their sister stations.
 
 [00:52:37] Art Bell:  
 Okay.
@@ -1630,7 +1630,7 @@ Where are you?
 I'm in Las Vegas.
 
 [01:51:29] Art Bell:  
-Fabulous Las Vegas. KVEG eight four zero.
+Fabulous Las Vegas. KVEG 840.
 
 [01:51:32] Caller 18:  
 Affirmative. Anyway, the reason I called was that I've got a little audio tape that I'd like to send you, and I don't know where to send it.
@@ -1732,7 +1732,7 @@ Yes.
 Holy moly!
 
 [01:53:58] Caller 19:  
-We used to have a station at twelve hundred. It's off the air now.
+We used to have a station at 1200. It's off the air now.
 
 [01:54:01] Art Bell:  
 Well, that's of course San Antonio.
@@ -1771,7 +1771,7 @@ Well, it's great being there.
 I figured I'd give you a radio check, long distance DX talk.
 
 [01:54:35] Art Bell:  
-That really is long distance. That's so totally cool. Eleven eighty. Well, that's a clear channel frequency, truly clear and they radiate equally in all directions.
+That really is long distance. That's so totally cool. 1180. Well, that's a clear channel frequency, truly clear and they radiate equally in all directions.
 
 [01:54:47] Caller 19:  
 Wow!

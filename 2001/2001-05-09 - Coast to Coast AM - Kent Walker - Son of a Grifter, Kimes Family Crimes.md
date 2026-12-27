@@ -2729,7 +2729,7 @@ And we found it very appropriate to be called Yeti. And then I told about your s
 I see. Well, she should be honored, not upset.
 
 [03:07:13] Caller 20 (Bernard):  
-I know it. The other question I have for you, real fast, is around the Louisville area, betwee-, before, uh, beside eight, eight four zero, is there any other station because they cut you off at five o'clock?
+I know it. The other question I have for you, real fast, is around the Louisville area, betwee-, before, uh, beside eight, 840, is there any other station because they cut you off at five o'clock?
 
 [03:07:28] Art Bell:  
 Well, they have a morning show to do, right?

@@ -355,7 +355,7 @@ Bye.
 See, then that's terrible. That's I took that out. I knew I knew that that was going to be trouble. I don't know why I let him go on. I knew it was going to be trouble. You can only imagine what he said. Maybe you can imagine what he said. It was a slam on the first lady. Hello there, on the wild card line, you're on the air.
 
 [00:36:14] Caller 5:  
-Saint Louis KSD five fifty.
+Saint Louis KSD 550.
 
 [00:36:17] Art Bell:  
 The mighty KSD, yes, sir.
@@ -1964,7 +1964,7 @@ Actually, I just called to ask you. Right now, I'm catching you on a radio stati
 K, what is it?
 
 [02:21:55] Caller 27:  
-P A Y ten sixty KPAY.
+P A Y 1060 KPAY.
 
 [02:21:59] Art Bell:  
 KPAY
@@ -3175,7 +3175,7 @@ I am in Yakima, Washington, calling from KIT.
 Yes, sir.
 
 [03:10:59] Caller 45:  
-Twelve eighty.
+1280.
 
 [03:10:59] Art Bell:  
 You bet.

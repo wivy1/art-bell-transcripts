@@ -2343,7 +2343,7 @@ After all these years, anyway. Jupiter, Florida.
 Okay. Welcome.
 
 [02:36:34] Caller 6:  
-WJNO. Yes. Twelve thirty.
+WJNO. Yes. 1230.
 
 [02:36:35] Art Bell:  
 Yes, sir.

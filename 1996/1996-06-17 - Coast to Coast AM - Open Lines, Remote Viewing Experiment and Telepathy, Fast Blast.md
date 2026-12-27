@@ -1573,7 +1573,7 @@ Yeah, well it usually is, and I have to pick you up through WOAI, which goes off
 That's right. Yes.
 
 [01:18:07] Caller 19 (Wendy):  
-Or fifteen hundred out of Minneapolis-Saint Paul.
+Or 1500 out of Minneapolis-Saint Paul.
 
 [01:18:11] Art Bell:  
 I believe we'll still be on the air in Kansas City for about another 13 minutes.
@@ -3448,7 +3448,7 @@ Hi there, this is ultra conservative TJ from San Clemente. Just a reminder that 
 Ah, it certainly is. As a matter of fact, it's in the Supreme Court right now, and they're going to take a look at Brady. First-time caller line, you're on the air.
 
 [02:28:11] Caller 96 (Gordon):  
-Happy birthday, Art. This is Gordon from Columbia, Mo. On KFRU fourteen hundred.
+Happy birthday, Art. This is Gordon from Columbia, Mo. On KFRU 1400.
 
 [02:28:16] Art Bell:  
 Yes, sir.

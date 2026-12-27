@@ -1854,7 +1854,7 @@ Thanks a lot.
 Thank you. Coming up on the half-hour mark from the high desert to the nation, this is CBC.
 
 [01:42:23] Art Bell:  
-Bell. Once again, I do seem to be here. Break to break to break. All right. Here's the deal, folks. For the next 25 minutes, we're holding our east of the Rockies line open for only WHAM people. Eleven eighty radio from Rochester, New York. I sort of included them in yesterday, and Detroit came in here like freight train, so I want to hear from the people listening to WHAM 1180, our new affiliate in Rochester, New York. That's where we're going right now to Rochester, New York, and a young lady who says she's listening to WHAM. How's everything in Rochester?
+Bell. Once again, I do seem to be here. Break to break to break. All right. Here's the deal, folks. For the next 25 minutes, we're holding our east of the Rockies line open for only WHAM people. 1180 radio from Rochester, New York. I sort of included them in yesterday, and Detroit came in here like freight train, so I want to hear from the people listening to WHAM 1180, our new affiliate in Rochester, New York. That's where we're going right now to Rochester, New York, and a young lady who says she's listening to WHAM. How's everything in Rochester?
 
 [01:42:59] Caller 22:  
 Oh, a little drizzly.

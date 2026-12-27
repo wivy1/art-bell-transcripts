@@ -1828,7 +1828,7 @@ Amazing, isn't it?
 Now, now you really have got to sit and wonder, and I do, if there are other forces at work, forces that I don't know about. Of course, people accuse me of knowing about them, and I don't. But it's all fallen into place for me too. Now, with all that in mind, you've got to imagine it's possible. Absolutely. Well said. All right. Thank you for the call. Wildcard line, you are on the air with Bruce Rux and Art Bell. Hi.
 
 [01:41:33] Caller 11 (Jay):  
-Hi there. Hello. This is Jay. I'm calling from Florida, and I'm on twelve hundred. Normally, I'm in Cleveland, listening on WTAM. I got a comment and a question. Comment is I did recently read a book on hypnosis. There was a scholarly work, and the research on that did indicate that you could make anybody do pretty much anything you want them to do. Pretty much. They tell people that the that they won't do things they would they wouldn't normally do, that's just to calm them down, to relax them, and gain the trust of the hypnotist. My question is whether Bruce's seen Dark City.
+Hi there. Hello. This is Jay. I'm calling from Florida, and I'm on 1200. Normally, I'm in Cleveland, listening on WTAM. I got a comment and a question. Comment is I did recently read a book on hypnosis. There was a scholarly work, and the research on that did indicate that you could make anybody do pretty much anything you want them to do. Pretty much. They tell people that the that they won't do things they would they wouldn't normally do, that's just to calm them down, to relax them, and gain the trust of the hypnotist. My question is whether Bruce's seen Dark City.
 
 [01:42:20] Art Bell:  
 Dark City?

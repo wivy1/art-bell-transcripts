@@ -2453,7 +2453,7 @@ Yes.
 Good. Good.
 
 [03:06:30] Caller 23 (Don):  
-Ah, my name is Don, and I listen to you on eight forty KXNT
+Ah, my name is Don, and I listen to you on 840 KXNT
 
 [03:06:34] Art Bell:  
 in Las Vegas.

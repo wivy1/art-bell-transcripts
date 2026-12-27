@@ -2255,7 +2255,7 @@ Right. Okay. What a surprise.
 Where are, where are you out there on the highway?
 
 [04:20:36] Caller 19 (Tom):  
-I'm at mile marker two sixteen on I-5, listening on eleven twenty KPNW out of Eugene, Oregon.
+I'm at mile marker two sixteen on I-5, listening on 1120 KPNW out of Eugene, Oregon.
 
 [04:20:47] Art Bell:  
 All right.

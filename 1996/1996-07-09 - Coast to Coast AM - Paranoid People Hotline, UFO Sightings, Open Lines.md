@@ -339,7 +339,7 @@ In this area.
 What station do you listen to?
 
 [00:34:39] Caller 5 (Katie):  
-This is eleven twenty KPNW.
+This is 1120 KPNW.
 
 [00:34:43] Art Bell:  
 And you mean

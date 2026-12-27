@@ -3731,7 +3731,7 @@ Ah, the Kingdom of Clark. Yes, Charles.
 How are you doing, Art?
 
 [02:59:19] Art Bell:  
-I'm just fine. KDWN seven twenty.
+I'm just fine. KDWN 720.
 
 [02:59:21] Caller 35 (Charles):  
 Yep. I just wanted to call About the nature of the universe, and what if I were to tell you that every guest, every guest that you've had on your show, beliefs were somewhat true, were at least at least partially true.
@@ -3770,7 +3770,7 @@ Hi, Art.
 Hello.
 
 [03:01:52] Caller 36 (Tony):  
-Ah, this is Tony in Austin, Texas. KLBJ five ninety.
+Ah, this is Tony in Austin, Texas. KLBJ 590.
 
 [03:01:56] Art Bell:  
 Hi, Tony.

@@ -2775,10 +2775,10 @@ KENN AM. KENN. Yes, Ken Radio.
 Okay.
 
 [02:37:13] Caller 41 (Jim):  
-Thirteen ninety on the radio.
+1390 on the radio.
 
 [02:37:15] Art Bell:  
-Thirteen ninety in Farmington.
+1390 in Farmington.
 
 [02:37:17] Caller 41 (Jim):  
 Yes.

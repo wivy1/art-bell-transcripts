@@ -3413,7 +3413,7 @@ Hi. Hi, Art.
 How are you doing?
 
 [04:15:59] Caller 26 (Chris):  
-All right. Great. This is Chris from Orlando, Florida. WDBO five eighty.
+All right. Great. This is Chris from Orlando, Florida. WDBO 580.
 
 [04:16:03] Art Bell:  
 Hi, Chris.

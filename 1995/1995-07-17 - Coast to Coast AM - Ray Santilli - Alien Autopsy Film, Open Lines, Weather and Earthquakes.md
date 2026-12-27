@@ -1040,13 +1040,13 @@ I'm in Reedsport, Oregon.
 Reedsport, Oregon. All right. Yeah,
 
 [01:10:10] Caller 15:  
-I listen to you. Well, I listen to you while I'm on my way home from work, and after I get home, so I start listening to you at KPNW eleven twenty.
+I listen to you. Well, I listen to you while I'm on my way home from work, and after I get home, so I start listening to you at KPNW 1120.
 
 [01:10:21] Art Bell:  
 That's it.
 
 [01:10:21] Caller 15:  
-And then I end up listening to you on eleven ninety KEX out of Portland.
+And then I end up listening to you on 1190 KEX out of Portland.
 
 [01:10:26] Art Bell:  
 Mm-hmm.
