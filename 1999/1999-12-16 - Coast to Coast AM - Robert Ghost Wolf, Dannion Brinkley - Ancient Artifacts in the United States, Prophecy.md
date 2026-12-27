@@ -1415,37 +1415,64 @@ All right.
 A couple things. First, congratulations on the success of your book.
 
 [01:32:34] Art Bell:  
-Thank you. It's been really good.
+Thank you.
 
-[01:32:35] Caller 3:  
-Oh, it's incredible. It sounds like it's awesome. I haven't got it yet, but I plan to pick it up. A couple things. A question and a comment. I'll get to the question first. Kind of sounds like you found a time capsule here. And one thing I was wondering is, do you think that possibly or maybe that you might actually find a physical being where you're currently digging? Now there is a question.
+[01:32:34] Caller 3:  
+Seems like it's been really good.
+
+[01:32:35] Art Bell:  
+Oh, it's incredible.
+
+[01:32:36] Caller 3:  
+It sounds like it's awesome. I haven't got it yet, but I plan to pick it up. A couple things. A question and a comment. I'll get to the question first. Kind of sounds like you found a time capsule here. And one thing I was wondering is, do you think that possibly or maybe that you might actually find a physical being where you're currently digging?
+
+[01:32:55] Art Bell:  
+Now there is a question.
 
 [01:32:56] Robert Ghost Wolf:  
 Let's put it this way: at this point, it's highly probable.
 
-[01:33:00] Art Bell:  
-Highly probable.
+[01:33:02] Caller 3:  
+Highly probable?
 
-[01:33:00] Robert Ghost Wolf:  
+[01:33:04] Robert Ghost Wolf:  
 I'll say that now.
 
 [01:33:05] Caller 3:  
-Terrific. That's that would be an excellent point. And here, I'm in the Clemente area of Albuquerque, New Mexico. Listening to you on 770 KOB. Yes, sir. And very spiritual area out here. And it seems like that in every portion of like a religion or some kind of sect, or you know, there's always a missing link that you know fails to tie everything together really tight. And it seems like this might actually be something that could tie almost all of those things together in a way of all different parts of religions and you know from every part of the country here on our earth.
+Terrific. That's- that would be an excellent find. And here, I'm in the Clemente area of Albuquerque, New Mexico. Listening to you on 770 KOB.
 
-[01:33:42] Art Bell:  
-And what do you think about that?
+[01:33:15] Art Bell:  
+Yes, sir.
 
-[01:33:44] Caller 3:  
-Do you think this could actually tie many things, like you know Catholicism, to you know Muslims and stuff like that? Do you think it has that kind of an impact?
+[01:33:16] Caller 3:  
+And very spiritual area out here. And it seems like that in every portion of like a religion or some kind of sect, or you know, there's always a missing link that you know fails to tie everything together really tight. And it seems like this might actually be something that could tie almost all of those things together in a way of all different parts of religions and you know from every part of the country here on our earth. And what do you think about that? Do you think this could actually tie many things, like you know Catholicism, to you know Muslims and stuff like that? Do you think it has that kind of an impact?
 
 [01:33:52] Robert Ghost Wolf:  
-Dannion and I talked extensively about that. Again, we're only looking at a you know teaspoon of what we are looking at in the whole with what we found, and we haven't even gone into the major excavation yet. But yes, it does do that, and I think that that ramification of that would have to do that. We're all going to have to do some mind changing here. We're going to have to look at things through another eye, and maybe that's you know like Art said, that's going to get a lot of people upset. Yeah, the truth doesn't always come sugar coated, and when what we're looking at right here is a global representation of different cultures. I mean, we've got African figures, we've got Sumerian figures, we've got ancient Hebrew, we've got Egyptian, we've got Roman, we've got Mayan, we've got Native American, and they're all tied together in this time capsule is a good word, and that's what these 12 sacred sites were, and they're not unknown. As a matter of fact, there's been a lot that's gone on with people trying to bring that information out. As I said in the beginning of the show, I've done a lot of work with speaking wind on this. All the sites are there. The time capsules? Is a good word for it. They're there, so we would have the records.
+Dannion and I talked extensively about that. Again, we're only looking at a you know teaspoon of what we are looking at in the whole with what we found, and we haven't even gone into the major excavation yet. But yes, it does do that, and I think that that ramification of that would have to do that. We're all going to have to do some mind changing here. We're going to have to look at things through another eye, and maybe that's you know like Art said, that's going to get a lot of people upset. Yeah, the truth doesn't always come sugar coated, and when what we're looking at right here is a global representation of different cultures. I mean, we've got African figures, we've got Sumerian figures, we've got ancient Hebrew, we've got Egyptian, we've got Roman, we've got Mayan, we've got Native American, and they're all tied together in this time capsule is a good word, and that's what these 12 sacred sites were, and they're not unknown. As a matter of fact, there's been a lot that's gone on with people trying to bring that information out. As I said in the beginning of the show, I've done a lot of work with Speaking Wind on this. All the sites are there. The "time capsules" is a good word for it. They're there, so we would have the records.
 
 [01:35:18] Caller 3:  
 Well, it sounds like you guys are on your way to hitting something big there. And thanks for letting me on the program tonight, Art.
 
 [01:35:26] Art Bell:  
-All right, sir. Team success and hello, Clem. Thank you. That's right. And if all of you, I recommend get to one of the two websites: mine, `www.artbell.com`, or wolf `lodge.org`. That's wolf `lodge.org`. The sites are dragging. Yeah, they're dragging slowly, but there is a long weekend ahead, and the holidays are coming. So the photographs will remain. Don't panic if you cannot get through. Just keep trying, and you will make it eventually. First-time caller line, you're on the air with Robert Ghost Wolf. Hi.
+All right, sir.
+
+[01:35:27] Caller 3:  
+Continued success and hello, Clem.
+
+[01:35:28] Art Bell:  
+Thank you.
+
+[01:35:29] Robert Ghost Wolf:  
+Thank you.
+
+[01:35:30] Art Bell:  
+Right. And if all of you, I recommend get to one of the two websites: mine, `www.artbell.com`, or `wolflodge.org`. That's `wolflodge.org`.
+
+[01:35:45] Robert Ghost Wolf:  
+The sites are dragging.
+
+[01:35:46] Art Bell:  
+Yeah, they're dragging slowly, but there is a long weekend ahead, and the holidays are coming. So the photographs will remain. Don't panic if you cannot get through. Just keep trying, and you will make it eventually. First-time caller line, you're on the air with Robert Ghost Wolf. Hi.
 
 [01:36:01] Caller 4 (William):  
 Hi, this is William in Great Falls, Montana.

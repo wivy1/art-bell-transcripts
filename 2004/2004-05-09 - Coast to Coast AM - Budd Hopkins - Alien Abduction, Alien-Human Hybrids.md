@@ -454,10 +454,22 @@ Oh, absolutely. That's the way it should be. That's the way it started out to be
 Not well, okay, all right, but as I said to you, sir, if they are in control, if there is some cabal behind the scenes jerking the strings of President Bush and all the others in high places, then they sure are screwing it up. They're not doing a very good job. They're very poor marionettes. Very poor indeed. So I don't know. I just it's incompetence is how I see all this. That's a word that continues to flash to mind is incompetence in letting all of this happen. On the one hand, we control the image of the war by not allowing photographs of the returning dead, and on the other hand, we don't control pictures of humiliation, whatever all went on, and God knows what's coming. Yeah. West of the Rockies, you're on the air. Hello.
 
 [00:37:17] Caller 8 (Ed):  
-Hi, Art. This is Ed in L.A. listening on KFI 640. Yes. Yeah. First about Tesla. I'm trying to start a Tesla museum project to build a Tesla Museum in the U.S. And from my knowledge, I don't think there's ever been a Tesla Museum in the U.S.
+Hi, Art. This is Ed in L.A. listening on KFI 640.
+
+[00:37:22] Art Bell:  
+Yes.
+
+[00:37:22] Caller 8 (Ed):  
+AM. Yeah. First about Tesla. I'm trying to start a Tesla museum project to build a Tesla Museum in the U.S. And from my knowledge, I don't think there's ever been a Tesla Museum in the U.S.
 
 [00:37:37] Art Bell:  
-Oh, I think there is somewhere. I remember hearing about it, but I could be wrong.
+Oh, I think there is somewhere.
+
+[00:37:39] Caller 8 (Ed):  
+There is?
+
+[00:37:39] Art Bell:  
+I remember hearing about it, but I could be wrong.
 
 [00:37:41] Caller 8 (Ed):  
 I well, I don't think it's very big, but also something else that relates to UFOs and so on. Have you ever heard of the Sonora Aero Club?
@@ -472,7 +484,19 @@ Yeah.
 No.
 
 [00:37:55] Caller 8 (Ed):  
-It was formed supposedly in the 1800s in Sonora, California. That's Northern California, right? And it was a sort of a secret society organization called NYZMA, and there was a man named Dellschau in there, and he was part of it, and got away, and they chased him, and he painted pictures of these airships that were seen in the 1890s over the U.S. And the University of Houston has a whole collection of them, and there's a website you can go to. But they look like this is no joke. They look like the Enterprise from the original Star Trek.
+It was formed supposedly in the 1800s in Sonora, California. That's Northern California.
+
+[00:38:03] Art Bell:  
+Right.
+
+[00:38:04] Caller 8 (Ed):  
+And it was a sort of a secret society organization called NYZMA, and there was a man named Dellschau in there, and he was part of it, and got away, and they chased him, and he painted pictures of these airships that were seen in the 1890s over the U.S.
+
+[00:38:27] Art Bell:  
+Mm-hmm.
+
+[00:38:28] Caller 8 (Ed):  
+And the University of Houston has a whole collection of them, and there's a website you can go to. But they look like this is no joke. They look like the Enterprise from the original Star Trek.
 
 [00:38:41] Art Bell:  
 Really?

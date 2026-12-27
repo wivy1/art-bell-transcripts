@@ -53,13 +53,19 @@ Minnesota.
 Yes, sir.
 
 [00:25:21] Caller 2 (Tony):  
-KSTP. Yeah. I guess part of the reason why I think people become disenchanted with politics, is they both Republicans and Democrats have become one and the same, and people just envision them as both crooks.
+KSTP. Yeah. I guess part of the reason why I think people have become disenchanted with politics, is they both Republicans and Democrats have become one and the same, and people just envision them as both crooks. And-
 
 [00:25:42] Art Bell:  
-And there is something to that, and there's right now not a lot of difference between Dole and Clinton. For example, Dole and Clinton both endorse the idea of continuing most favored trading status for China. Not, not even a difference there. Right. So I think we're going to end up with a status quo, and I think jeer's voice. Listen to the voices. They are not engaged. Well, I just don't see a lot of difference. Well, I just just-I'm not engaged. I'm not interested. I don't think Bob Dole can beat Bill Clinton. I could go on and on. All the things you're going to hear said. The Republicans squandered the best opportunity they've ever had. That was first caller. And all of that is true. So somehow the American people are just unengaged politically. They don't care. And I-I understand that feeling. West of the Rockies, you're on the air. Good evening,
+There is something to that, and there's right now not a lot of difference between Dole and Clinton. For example, Dole and Clinton both endorse the idea of continuing most favored trading status for China. Not, not even a difference there.
+
+[00:25:57] Caller 2 (Tony):  
+Right.
+
+[00:25:59] Art Bell:  
+So I think we're going to end up with a status quo, and I think- Did you hear his voice? Listen to the voices. They are not engaged. Well, I just don't see a lot of difference. Well, I just- I'm not engaged. I'm not interested. I don't think Bob Dole can beat Bill Clinton. I could go on and on. All the things you're going to hear said. The Republicans squandered the best opportunity they've ever had. That was first caller. And all of that is true. So somehow the American people are just unengaged politically. They don't care. And I-I understand that feeling. West of the Rockies, you're on the air. Hi.
 
 [00:26:45] Caller 3:  
-Art.
+Good evening, Art.
 
 [00:26:46] Art Bell:  
 Hello.
