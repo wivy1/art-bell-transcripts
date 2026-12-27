@@ -77,10 +77,10 @@ Sort of thing. Yeah, thank you very much for the call. I think we should communi
 Dark Matter Network News. This is Amy Martin. British lawmakers have voted to join an international campaign of airstrikes in Syria against the Islamic State. The 293 to 223 vote was reached in the British House of Commons Wednesday, as anti-war protesters booed outside. The decision was made after a heated ten and a half hour debate, during which British Prime Minister David Cameron said that Britain must strike now and not wait until terrorists strike the UK. Cameron has long wanted to target IS in Syria, but has been unsure of getting majority support in the House of Commons until now. He suffered an embarrassing defeat in 2013 when lawmakers rejected a motion backing attacks on the forces of Syrian President Bashar al-Assad, he said Britain was already a top target for IS attacks, and airstrikes would reduce the group's ability to plan more like what recently happened in Paris. British officials say Royal Air Force Typhoon and Tornado fighter jets, armed with Brimstone missiles capable of hitting moving targets, would bring the campaign highly accurate firepower and help minimize civilian casualties. Still, critics claim British airstrikes won't make much of an impact on IS as the nation has ruled out sending more ground forces to the fight. A scientist in China behind the world's largest facility for cloning claims to have the technology to create human replicants, but is holding off for fear of public reactions. His company currently aims to produce over one million cloned cattle per year for purposes of human consumption. They seek to become the world's first purveyor of cloned beef, breeding genetically identical super cattle that he promises will taste like Kobe and allow butchers to slaughter less and produce more in order to meet market demands. His company also plans to clone thoroughbred racehorses and dogs for pets and law enforcement. Zhu Jialong is already working with the Chinese Academy of Sciences to clone primates for disease research, but he says that the technology is already there to clone humans and boasts that no better company exists to do it if it's ever made legal. He envisions a future where offspring may have multiple parents or perhaps maybe even one genetic mother or father. He claims we want the public to see that cloning is really not that crazy. That scientists aren't weird, dressed in lab coats, hiding behind a sealed door doing weird experiments. The Tianjin facility will house a gene bank capable of holding up to approximately five million cellular samples frozen in liquid nitrogen. Perhaps a catalog of the world's endangered species for future regenerations. Their partners in South Korea are already working on a project to bring the woolly mammoth back from extinction by cloning cells preserved for thousands of years in the Siberian permafrost. This has been Amy Martin with Dark Matter Network News.
 
 [00:27:42] Art Bell:  
-From the rest of the world and what they think of the fact that apparently, or seemingly, or possibly, highly possibly, the same kind of terrorism that the world has been enduring most recently in Paris now is here. So we can talk about that. We can talk, if you wish, about Syria, because that's where all of this is coming from, right? It's being encouraged from Syria. The radical Muslims out there are getting the message out, and it's being received. Obviously, it got received in Paris, and apparently, or may have been received here. So we have this as a beginning, and what's going on in Syria? I want to talk to you about that too, because and again, the British are about to start bombing. Because I'm telling you, World War III can start there. And oh, by the way, the very center of ISIS's ideology is to bring about the end of the world. That's what they want-the end of the world. They want it to end. They want to be the agents that brings the end of the world. Yeah, that's really what they believe. Nobody would believe that. That's crazy, right? Guess not. So let's quickly go to John. Hello, John. Good
+From the rest of the world and what they think of the fact that apparently, or seemingly, or possibly, highly possibly, the same kind of terrorism that the world has been enduring most recently in Paris now is here. So we can talk about that. We can talk, if you wish, about Syria, because that's where all of this is coming from, right? It's being encouraged from Syria. The radical Muslims out there are getting the message out, and it's being received. Obviously, it got received in Paris, and apparently, or may have been received here. So we have this as a beginning, and what's going on in Syria? I want to talk to you about that too, because and again, the British are about to start bombing. Because I'm telling you, World War III can start there. And oh, by the way, the very center of ISIS's ideology is to bring about the end of the world. That's what they want-the end of the world. They want it to end. They want to be the agents that brings the end of the world. Yeah, that's really what they believe. Nobody would believe that. That's crazy, right? Guess not. So let's quickly go to John. Hello, John.
 
 [00:29:23] John Liebert:  
-Evening, Art. How you doing?
+Good evening, Art. How you doing?
 
 [00:29:25] Art Bell:  
 I'm doing okay. Can you get good and close to your mic, please?
@@ -146,7 +146,13 @@ Well, yeah,
 Yeah. He's absolutely right about that. Of course, if you're on a no-fly list, then hell no, you shouldn't be able to buy a gun.
 
 [00:30:58] John Liebert:  
-Well, I was talking with some friends today earlier when we just heard about this thing starting up in San Bernardino, and we got to talking about guns, and you know, you go to some of the political meetings here in this town, which I'm sure you've attended.
+Well, I was talking with some friends today earlier when we just heard about this thing starting up in San Bernardino, and we got to talking about guns, and you know, you go to some of the political meetings here in this town-
+
+[00:31:13] Art Bell:  
+Oh, I know.
+
+[00:31:14] John Liebert:  
+Which I'm sure you've attended and stuff, and-
 
 [00:31:16] Art Bell:  
 Listen, people have no idea this is still the Wild West out here, isn't it, sir?
@@ -710,13 +716,25 @@ All right. So if let's say that you looked at rather a military decision versus 
 I'll go for that.
 
 [01:08:08] Caller 8 (Dutch):  
-So you know how do we avoid Chamberlain's mistake and appeasement? You know how do we do that? Right? So, what we do is we leverage our technology. We leverage our technology in the Middle East when with the Russians, and we create no-fly zones. And when we draw a red line, we stick to that red line. So maybe right now, Assad is the lesser of two evils. And so, how do you prop up that government? Make it safer. Do no-fly zones, and make this a real military issue, whether it's on the borders of Turkey, Syria, or Iraq. You know, that's the thing. So, the next level
+So you know how do we avoid Chamberlain's mistake and appeasement? You know how do we do that? Right? So, what we do is we leverage our technology. We leverage our technology in the Middle East when with the Russians, and we create no-fly zones. And when we draw a red line, we stick to that red line. So maybe right now, Assad is the lesser of two evils. And so, how do you prop up that government? Make it safer. Do no-fly zones, and make this a real military issue, whether it's on the borders of Turkey, Syria, or Iraq. You know, that's the thing.
+
+[01:08:48] Art Bell:  
+All right. All right.
+
+[01:08:49] Caller 8 (Dutch):  
+So, the next level of strategic thinking is, right?
 
 [01:08:50] Art Bell:  
-Of strategic thinking is right. Hold it. Hold it. Hold it. Stop. Stop. Stop. Stop. Stop. All
+Let's talk- Can, can we- Hold it. Hold it. Hold it. Hold it.
+
+[01:08:52] Caller 8 (Dutch):  
+So if you- if ISIS-
+
+[01:08:53] Art Bell:  
+Stop. Stop. Stop. Stop. Stop. Stop.
 
 [01:08:54] Caller 8 (Dutch):  
-Right.
+All right.
 
 [01:08:55] Art Bell:  
 Let's talk about no-fly zones for a second because you said we should have a no-fly zone, right?
@@ -1223,10 +1241,10 @@ Yeah, yeah. They're helping us to death.
 That's right, exactly right, sir. And then on top of all this, and more important, even than this, awful as it is, you know, we're kind of on the edge of the possibility of a world war here.
 
 [01:55:19] Caller 11 (Dale):  
-Yeah. Yeah. And I don't, you know, my thought on that is like Turkey, you shot down a Russian plane. Yeah, I know it was over your airspace. I know this. I know that. But you don't shoot down Russian planes. So you know, staying out of World War Three-that that that has to be the bottom line. All
+Yeah. Yeah. And I don't, you know, my thought on that is like Turkey, you shot down a Russian plane. Yeah, I know it was over your airspace. I know this. I know that. But you don't shoot down Russian planes. So you know, staying out of World War Three-that that that has to be the bottom line.
 
 [01:55:37] Art Bell:  
-Right. So now we've got Russia that has brought these horrid, hardly accurate missiles in.
+All right. So now we've got Russia that has brought these horrid, hardly accurate missiles in.
 
 [01:55:44] Caller 11 (Dale):  
 All right.
@@ -1235,7 +1253,7 @@ All right.
 They got Hidjet Mach Five, and what happens if I don't know if they shoot down an American jet?
 
 [01:55:53] Caller 11 (Dale):  
-Then we say you're sorry, and we go on.
+Then we say, "Say you're sorry," and we go on.
 
 [01:55:57] Art Bell:  
 Yeah.
