@@ -2097,10 +2097,22 @@ Maybe something like that occurred on board the aircraft that crashed in Pennsyl
 Yeah. Well, from what I heard about that phone call, where someone phoned from the lavatory, that they decided to take over. You know, hand-to-hand combat, you could probably overwhelm them. But you could have all kinds of scenarios where the terrorists could plan ahead for that, such as booking half the plane. If they have that many suicidal terrorists, they could put 50, 60 of these people on board. And if it becomes an all-out battle on board, you know, the main thing is to secure the cockpit. And the cockpit doors can be broken into.
 
 [02:49:07] Art Bell:  
-Yeah, you know that's something I've noticed in all the flights that I've taken. It does not seem to me like the cockpit door is any more fortified than any other part of the aircraft.
+Yeah, you know that's something I've noticed in all the flights that I've taken. It does not seem to me like the cockpit door is any more fortified
+
+[02:49:18] Caller 36 (Dave):  
+No, it's not.
+
+[02:49:18] Art Bell:  
+Than any other part of the aircraft, and-
 
 [02:49:20] Caller 36 (Dave):  
-No, there is an electronic locking switch. There is a switch on the 757 and the 767 and probably all the major airliners, that's controllable by the pilots. You press the button and the door should be locked. However, if someone wants to, and all they have to do is grab one of the fire extinguishers that are in the back or any, you know, bash it in. Yep. But even then, when something like that happens, you would expect one pilot to keep an eye on the plane and the other one to get out of their seat and
+No, there is an electronic locking switch. There is a switch on the 757 and the 767 and probably all the major airliners, that's controllable by the pilots. You press the button and the door should be locked. However, if someone wants to, and all they have to do is grab one of the fire extinguishers that are in the back or any, you know-
+
+[02:49:41] Art Bell:  
+Bash it in.
+
+[02:49:43] Caller 36 (Dave):  
+Yep. But even then, when something like that happens, you would expect one pilot to keep an eye on the plane and the other one to get out of their seat and
 
 [02:49:52] Art Bell:  
 Yeah,

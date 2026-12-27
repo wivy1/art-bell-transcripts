@@ -1868,10 +1868,16 @@ Well, he told you what you need to know. I mean, how do you figure you're going 
 I have not a clue.
 
 [02:06:27] Art Bell:  
-Well, I do. I do. We're talking, we're talking clean sand dunes here,
+Well, I do. I do. We're talking, we're talking clean sand dunes here.
 
 [02:06:33] Caller 27 (Dale):  
-Right? That's true. That's right. Well, what do you think about the idea of him publishing like a survival guide?
+Right. That's true.
+
+[02:06:37] Art Bell:  
+That's right.
+
+[02:06:38] Caller 27 (Dale):  
+Well, what do you think about the idea of him publishing like a survival guide?
 
 [02:06:42] Art Bell:  
 Well, I I don't I don't know. I guess I guess it would be appropriate.

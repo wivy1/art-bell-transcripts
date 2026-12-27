@@ -611,7 +611,19 @@ I have felt an external force, you know, kind of pushing me the right way more o
 Well, you're right. I think you're right in that there are more there's more good than there is evil in the world. But boy, you can sure feel one catching up on the other.
 
 [01:15:26] Caller 10:  
-What if we did an experiment? What if you asked the Coast listeners? Maybe, you know, once every two months, just mention it. Set our intent. I was thinking when you were talking to Dr. Brenda and you said that you know the individual people would always do everything they could about global warming, but you weren't sure that the governments would. That's right. And the idea occurred to me at that time to suggest what if we focus our intent on trying to you know change the energy of the government, trying to change their intent so that whoever are in the places of power will do the right thing. But listening to Dr. Paglini tonight, and she made the comment, "We don't want to give it energy." These things that she's seeing.
+What if we did an experiment? What if you asked the Coast listeners? Maybe, you know, once every two months, just mention it. Set our intent. I was thinking when you were talking to Dr. Brenda and you said that you know the individual people would always do everything they could about global warming, but you weren't sure that the governments would.
+
+[01:15:45] Art Bell:  
+That's right.
+
+[01:15:46] Caller 10:  
+And the idea occurred to me at that time to suggest what if we focus our intent on trying to you know change the energy of the government, trying to change their intent so that whoever are in the places of power will do the right thing. But listening
+
+[01:16:05] Art Bell:  
+Mm.
+
+[01:16:05] Caller 10:  
+To Dr. Paglini tonight, and she made the comment, "We don't want to give it energy." These things that she's seeing.
 
 [01:16:10] Art Bell:  
 Yes.
