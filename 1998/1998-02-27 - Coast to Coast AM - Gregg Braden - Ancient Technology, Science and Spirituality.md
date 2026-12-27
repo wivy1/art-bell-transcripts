@@ -2053,7 +2053,7 @@ And they usually used to replay the first three hours after 3 a.m.
 Right, they're just carrying the full live show now.
 
 [02:24:55] Caller 9 (Denise):  
-Yeah, right. And so I would just encourage the listeners in KSFO hearing to contact the station to see if we can get that change and get you back on from three to six.
+Yeah, right. And so I would just encourage the listeners in KSFO hearing to contact the station to see if we can get that change and get you back on from 3 to 6.
 
 [02:25:04] Art Bell:  
 You're always welcome to allow or to encourage people to contact their local stations and encourage them to do as you, as a customer, would like.

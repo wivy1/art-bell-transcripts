@@ -3155,7 +3155,7 @@ Yeah, they might do that. I and I and I don't know. All I know is, sir, we're da
 Right. Well, I was on the assumption that he was going to broadcast until you know your whole show until 4 o'clock.
 
 [03:03:39] Art Bell:  
-No, no, until three.
+No, no, until 3.
 
 [03:03:41] Caller 26:  
 Okay.

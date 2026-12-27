@@ -329,7 +329,7 @@ That's right.
 Before the breaker hits.
 
 [00:38:40] Andrew Gause:  
-That's right. Absolutely. And if my flow of phone calls between three and five p.m. today is any indication, hundreds of thousands of investors are going to do the same thing you did. I had one gentleman who liquidated half of his stock holdings from his IRA last month at my urging and went into three-month and six-month bills. And now today he's calling me saying, "What about the other half? I wish I would have gotten that too. Is it too late? Should I get the other half?" And I told him with all my heart, sell. There was nothing else I could tell him to do. And I know that he will follow that advice when the morning comes.
+That's right. Absolutely. And if my flow of phone calls between 3 and 5 p.m. today is any indication, hundreds of thousands of investors are going to do the same thing you did. I had one gentleman who liquidated half of his stock holdings from his IRA last month at my urging and went into three-month and six-month bills. And now today he's calling me saying, "What about the other half? I wish I would have gotten that too. Is it too late? Should I get the other half?" And I told him with all my heart, sell. There was nothing else I could tell him to do. And I know that he will follow that advice when the morning comes.
 
 [00:39:12] Art Bell:  
 Is there a point at which it is too late when the advice changes? When the market has fallen so far that you have lost so much that you might as well hang on.

@@ -1952,7 +1952,7 @@ You want me to take this, Richard?
 Yes, Mike.
 
 [01:51:45] Michael Heiser:  
-Okay. Well, there are links on both my site and Richard's site to a page on my website that has all the information. It's October 25th. It's Saturday. It's an all-day event, eight in the morning till nine at night. We're having five speakers. There will be an extended hour and a half panel discussion attached. There will also be an extended hour and a half question and answer session. The number. May I get out? Give out the number, Art.
+Okay. Well, there are links on both my site and Richard's site to a page on my website that has all the information. It's October 25th. It's Saturday. It's an all-day event, 8 in the morning till 9 at night. We're having five speakers. There will be an extended hour and a half panel discussion attached. There will also be an extended hour and a half question and answer session. The number. May I get out? Give out the number, Art.
 
 [01:52:12] Art Bell:  
 Oh sure.
@@ -2294,7 +2294,7 @@ Okay, it's October 25th, which is a Saturday.
 It's two weeks from now.
 
 [02:10:53] Michael Heiser:  
-Yep. Boy, it seems just so short. It's an all day event, eight in the morning till nine at night. Eight o'clock is the registration on site. By the way, and we'll go into the wee hours of the night, so to speak. The number again is 262-595-2200. That's what you call to register, and the cost-I don't think I mentioned the cost last time-is $25. Now this is an all-day pass and two catered meals, so I mean you just can't beat it.
+Yep. Boy, it seems just so short. It's an all day event, 8 in the morning till 9 at night. Eight o'clock is the registration on site. By the way, and we'll go into the wee hours of the night, so to speak. The number again is 262-595-2200. That's what you call to register, and the cost-I don't think I mentioned the cost last time-is $25. Now this is an all-day pass and two catered meals, so I mean you just can't beat it.
 
 [02:11:30] Art Bell:  
 Okay. All right. All right.
@@ -2932,7 +2932,7 @@ And that is an updated title too. The last couple of weeks.
 You just threw that in to totally plaster somebody. Oh my! Well, all right. It has been a pleasure having you both on, and one final time. It's going to be when, where, and phone number. Quick, Mike.
 
 [02:48:48] Michael Heiser:  
-It will be in Kenosha, Wisconsin, which is just south of Milwaukee, and the number again is 262-595-2200. October 25th, eight in the morning till nine at night. $25 for two meals and the whole show.
+It will be in Kenosha, Wisconsin, which is just south of Milwaukee, and the number again is 262-595-2200. October 25th, 8 in the morning till 9 at night. $25 for two meals and the whole show.
 
 [02:49:05] Art Bell:  
 That's a good deal. All right.

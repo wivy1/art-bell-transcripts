@@ -1616,10 +1616,10 @@ And the lights went out at exactly 10:30.
 10:30. What time is it where you are now?
 
 [01:38:58] Caller 6 (Dan):  
-Right now it's ten till two.
+Right now it's 10 till 2.
 
 [01:39:00] Art Bell:  
-Ten till two, same as- so we're in sync.
+10 till 2, same as- so we're in sync.
 
 [01:39:04] Caller 6 (Dan):  
 Right.

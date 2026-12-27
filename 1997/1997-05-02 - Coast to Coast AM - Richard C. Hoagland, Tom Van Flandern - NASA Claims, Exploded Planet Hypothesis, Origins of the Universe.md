@@ -31,7 +31,7 @@ Tomorrow? Well, I'm saying tomorrow. We're talking about Saturday, May 3rd.
 Right.
 
 [00:02:25] Caller 1 (Floyd):  
-At twelve noon at the Unlimited Thought Bookstore in San Antonio. The address is 5525 Blanco Road. It's right at the intersection of Blanco and Oblate Street.
+At 12 noon at the Unlimited Thought Bookstore in San Antonio. The address is 5525 Blanco Road. It's right at the intersection of Blanco and Oblate Street.
 
 [00:02:37] Art Bell:  
 I like the name, the Unlimited Thought Bookstore.
@@ -43,13 +43,13 @@ It's the metaphysical and otherwise spiritual bookstore for probably 100 miles i
 Yeah, no, I like really like that name. All right, so again, it's going to be at that bookstore.
 
 [00:02:53] Caller 1 (Floyd):  
-Right, we're going to start at twelve noon tomorrow. We'll be there till three, and what it will be, well, it will show of what him has sent me and is sending me from the Denver Club to show him what we can do and what can come of a club. And we'll just set down a come up with a schedule for what we're going to do in the future. It's just kind of the first official meeting, and I hope we can draw as many people as possible.
+Right, we're going to start at 12 noon tomorrow. We'll be there till 3, and what it will be, well, it will show of what him has sent me and is sending me from the Denver Club to show him what we can do and what can come of a club. And we'll just set down a come up with a schedule for what we're going to do in the future. It's just kind of the first official meeting, and I hope we can draw as many people as possible.
 
 [00:03:17] Art Bell:  
 You can draw a lot of people. All right. Well, that's tomorrow in San Antonio. Then one more time, tell them where it is.
 
 [00:03:24] Caller 1 (Floyd):  
-Yeah, we're saying tomorrow, but it's actually it's Saturday. Yeah, today. Saturday, May 3rd. Right. From twelve noon to three p.m. Unlimited Thought Bookstore, intersection of Blanco Road and Oblate.
+Yeah, we're saying tomorrow, but it's actually it's Saturday. Yeah, today. Saturday, May 3rd. Right. From 12 noon to 3 p.m. Unlimited Thought Bookstore, intersection of Blanco Road and Oblate.
 
 [00:03:35] Art Bell:  
 All right, my friend. Let us know how it turns out.
@@ -1484,7 +1484,7 @@ Uh huh.
 Okay, which is half the size of the Earth, but it has no oceans at present. Which means if you do a calculation for the total land area, Tom, help me on this, okay? It's equivalent to the total land area on Earth. That's a huge amount of real estate to get high res-that is, 2 or 3 meter data, which is 6 or 8 feet data. All right, for the smallest thing you can see, of more than 1 or 2% is going to be pushing it in the two-year life of the expected mission. Just because of computer time and bandwidth and pointing and all those things.
 
 [01:59:42] Tom Van Flandern:  
-Well, just to fill in the details a little bit more, the spacecraft will be in an orbit that takes it over both Martian poles every time around, and every two hours roughly. Every two hours, and it will always be flying relative to day and night on Mars, such that the during the during the daytime passes, it'll always be two in the afternoon Mars time. 
+Well, just to fill in the details a little bit more, the spacecraft will be in an orbit that takes it over both Martian poles every time around, and every two hours roughly. Every two hours, and it will always be flying relative to day and night on Mars, such that the during the during the daytime passes, it'll always be 2 in the afternoon Mars time. 
 
 As it flies over during the course of the two-year mission, it will probably have of the order of 6 to 12 overflights of the somewhere in the Cydonia region. But the high-res camera is only able to take a strip maybe a kilometer to a kilometer and a half wide, so it could easily fly over, say, the pyramid there, but miss the face or one of the other artifacts. But flying over them and the images going into the camera doesn't get the images to Earth at all ever because the high-resolution data is so many bits, so many pixels. It uses up so much memory.
 

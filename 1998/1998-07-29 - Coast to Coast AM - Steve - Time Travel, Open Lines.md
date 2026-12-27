@@ -125,7 +125,7 @@ Yes.
 Yes. Then I don't know how that works.
 
 [00:22:49] Art Bell:  
-Okay. Well, then I'm sorry, but you don't qualify to be on my line. How about that? What did I say that line was for? You can call me on any other line, but that line is being restricted to those who, in fact, know time travel, physical time travel, is possible because they have done it. I wish you had the opportunity to hear the Dreamland last that we did with Doctor Goldberg, I'm sure many of you have. If you don't get Dreamland, ask your local affiliate to pick it up. It airs Sunday between six and nine p.m. Pacific time. East of the Rockies, you're on the air.
+Okay. Well, then I'm sorry, but you don't qualify to be on my line. How about that? What did I say that line was for? You can call me on any other line, but that line is being restricted to those who, in fact, know time travel, physical time travel, is possible because they have done it. I wish you had the opportunity to hear the Dreamland last that we did with Doctor Goldberg, I'm sure many of you have. If you don't get Dreamland, ask your local affiliate to pick it up. It airs Sunday between 6 and 9 p.m. Pacific time. East of the Rockies, you're on the air.
 
 [00:23:32] Caller 3:  
 Is this the Art Bell show?

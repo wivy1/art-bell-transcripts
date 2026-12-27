@@ -2308,7 +2308,7 @@ Four o'clock, right?
 I understand.
 
 [03:07:53] Caller 31:  
-Now at five fifteen, I went to go make a sandwich. When I came back at five thirty, it was gone. And I've never seen that before. I've looked at Hale-Bopp for the last two months, and I've never seen that there.
+Now at 5:15, I went to go make a sandwich. When I came back at 5:30, it was gone. And I've never seen that before. I've looked at Hale-Bopp for the last two months, and I've never seen that there.
 
 [03:08:07] Art Bell:  
 Well, then I missed it.

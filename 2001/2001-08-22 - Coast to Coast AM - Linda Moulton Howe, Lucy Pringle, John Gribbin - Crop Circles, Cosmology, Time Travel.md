@@ -1122,7 +1122,7 @@ Art, I have a story to tell you. My name is Daniel, and I'm in Santa Barbara. I 
 You did, didn't you?
 
 [02:05:39] Caller 6 (Daniel):  
-Anyway, it's a ghost story. I work in a hospital, and I work the midnight shift from eleven till seven in the morning.
+Anyway, it's a ghost story. I work in a hospital, and I work the midnight shift from 11 till 7 in the morning.
 
 [02:05:46] Art Bell:  
 Is this a recent ghost story?

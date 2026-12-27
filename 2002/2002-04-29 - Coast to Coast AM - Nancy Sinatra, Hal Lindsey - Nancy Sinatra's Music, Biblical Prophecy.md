@@ -2051,10 +2051,10 @@ I was going to bring in the Book of Mormon as well because they both have a conc
 Listen, dear, I hate to do it, but I've got to cut you off. We're running woefully short of time here. I.e., the program is ending. I want again, your series of tapes is available at a phone number right now. 24-hour number?
 
 [03:50:18] Hal Lindsey:  
-No, it's not 24. It's I'm sorry. It's nine to five West Coast time.
+No, it's not 24. It's I'm sorry. It's 9 to 5 West Coast time.
 
 [03:50:24] Art Bell:  
-Nine to five. It's 1-800-TITUS-35. That's right. It's 1-800-T-I-T-U-S-35. Or put another way, 1-800-848-8735. That's 1-800-848-8735.
+9 to 5. It's 1-800-TITUS-35. That's right. It's 1-800-T-I-T-U-S-35. Or put another way, 1-800-848-8735. That's 1-800-848-8735.
 
 [03:50:37] Hal Lindsey:  
 And they can order it through the website, by the way.

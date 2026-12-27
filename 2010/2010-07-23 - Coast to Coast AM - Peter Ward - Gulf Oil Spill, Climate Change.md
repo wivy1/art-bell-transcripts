@@ -636,7 +636,7 @@ Hey, Art, how you doing there? And Dr. Peter Ward, how you doing there?
 Very well.
 
 [01:51:29] Peter Ward:  
-I'm good, doing well, and thanks for asking. It's two in the morning where I am.
+I'm good, doing well, and thanks for asking. It's 2 in the morning where I am.
 
 [01:51:33] Caller 4 (Cornelius):  
 Oh,

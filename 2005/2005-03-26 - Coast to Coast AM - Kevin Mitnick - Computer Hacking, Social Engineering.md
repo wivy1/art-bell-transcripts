@@ -2204,7 +2204,7 @@ Hey, good good afternoon or good evening, I guess.
 Oh, okay.
 
 [02:24:03] Kevin Mitnick:  
-Or morning, yeah, that's right. It's one twenty.
+Or morning, yeah, that's right. It's 1:20.
 
 [02:24:05] Caller 10:  
 Yeah, it's morning time. My question to you: What I mean, I have hobbies, and one of my hobbies when I was a kid, about your age, was listen to like scanners and learn about different frequencies on the scanners and stuff like that.

@@ -3134,10 +3134,10 @@ And I want to tell you that you've changed our whole way of life.
 Oh my!
 
 [02:48:11] Caller 43 (Lola):  
-No matter what time we go to bed, I automatically wake up at 2 a.m. You're on from two to seven here.
+No matter what time we go to bed, I automatically wake up at 2 a.m. You're on from 2 to 7 here.
 
 [02:48:17] Art Bell:  
-Two to seven.
+2 to 7.
 
 [02:48:18] Caller 43 (Lola):  
 Yes.

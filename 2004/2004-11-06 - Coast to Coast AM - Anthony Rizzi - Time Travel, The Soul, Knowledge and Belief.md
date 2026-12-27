@@ -134,7 +134,7 @@ I want to see this happen.
 You want to see horror spread across every screen in America?
 
 [00:28:00] Caller 3:  
-Yes, and it's uncensored. They're going to play like PG-13 stuff during the day, and then you know, at seven p.m., they go all out, uncensored, uncut, no commercials, anything. It's just like HBO, except for it's on expanded cable.
+Yes, and it's uncensored. They're going to play like PG-13 stuff during the day, and then you know, at 7 p.m., they go all out, uncensored, uncut, no commercials, anything. It's just like HBO, except for it's on expanded cable.
 
 [00:28:14] Art Bell:  
 Well, we all know that in most good modern, even not so modern horror movies, why all dresses were low cut, and a big busty woman got you know eaten by monsters all the time. So, yeah, be lots of material for after seven or whatever.

@@ -769,7 +769,7 @@ About a year after the tragedy, through sympathizing with him and because I work
 Sure.
 
 [00:42:45] Caller 8 (Peggy):  
-Subsequently, we had two burglaries, and then had a burglar alarm installed. He was traveling to Sierra Vista and Fort Huachuca on a weekly basis with his job for the city there, and he'd be gone about five days a week. And this went on for months. After we put the burglar alarm on, he was gone, and each night he was gone at exactly two a.m. It would no later. Our burglar alarm would go off. When responding, the police couldn't find any entry, even the burglar alarm company had reviewed the system many, many times, and I don't know if you're familiar with Arizona. You can have your window open because of your swamp cooler,
+Subsequently, we had two burglaries, and then had a burglar alarm installed. He was traveling to Sierra Vista and Fort Huachuca on a weekly basis with his job for the city there, and he'd be gone about five days a week. And this went on for months. After we put the burglar alarm on, he was gone, and each night he was gone at exactly 2 a.m. It would no later. Our burglar alarm would go off. When responding, the police couldn't find any entry, even the burglar alarm company had reviewed the system many, many times, and I don't know if you're familiar with Arizona. You can have your window open because of your swamp cooler,
 
 [00:43:34] Art Bell:  
 Right?

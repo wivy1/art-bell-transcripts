@@ -1675,7 +1675,7 @@ Yes. Well, I called CFUN and talked to their program director, and he said he di
 Oh, they are. Mm-hmm.
 
 [02:08:13] Caller 25 (Juanita):  
-They are ran a little blurb on their radio that due to the demand, they're starting you at ten.
+They are ran a little blurb on their radio that due to the demand, they're starting you at 10.
 
 [02:08:21] Art Bell:  
 Well, thank you, thank you, thank you, CFUN.

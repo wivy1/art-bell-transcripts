@@ -560,7 +560,7 @@ Now you've got to remember this photograph, though. I you know of course I didn'
 Right.
 
 [01:21:25] Art Bell:  
-But that is a still photograph grabbed at that second of one twenty six and twenty one seconds in the morning. It could have been in some kind of motion.
+But that is a still photograph grabbed at that second of 1:26 and 21 seconds in the morning. It could have been in some kind of motion.
 
 [01:21:34] Dale Kaczmarek:  
 Exactly.

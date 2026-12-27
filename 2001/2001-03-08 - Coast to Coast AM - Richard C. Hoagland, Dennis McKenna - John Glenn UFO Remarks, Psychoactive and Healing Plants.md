@@ -1616,7 +1616,7 @@ Well, I'm getting a little bit. I'm running a little bit out of steam, but let's
 You've got it.
 
 [02:50:06] Dennis McKenna:  
-Four in the morning here.
+4 in the morning here.
 
 [02:50:08] Art Bell:  
 Oh, that's right.

@@ -1753,7 +1753,7 @@ Right now, you know, you're on KRAM here in St. Louis.
 St. Louis, yes.
 
 [02:04:56] Caller 24:  
-You know, and I have you on most nights. I fall asleep. You know, it's on low. You know, the people that follow you come on from six to nine.
+You know, and I have you on most nights. I fall asleep. You know, it's on low. You know, the people that follow you come on from 6 to 9.
 
 [02:05:07] Art Bell:  
 Uh huh.

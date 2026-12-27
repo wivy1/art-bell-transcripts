@@ -2883,7 +2883,7 @@ It does, huh?
 Yes, it does.
 
 [02:44:13] Art Bell:  
-But I never broadcast from eight to midnight.
+But I never broadcast from 8 to midnight.
 
 [02:44:15] Caller 40 (Reggie):  
 Uh huh. Well, this was written. Let me check. I believe in 1976 or thereabouts. Copyright 1976 by Celestial Arts.

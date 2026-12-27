@@ -560,7 +560,7 @@ Well, ten times. They should give you a bulk discount for that, Art. Yeah. But J
 There she is, huh?
 
 [00:44:58] Seth Shostak:  
-There she is. She's right here, and it's actually her shift from midnight to 6 a.m. I take the early shift from six to midnight.
+There she is. She's right here, and it's actually her shift from midnight to 6 a.m. I take the early shift from 6 to midnight.
 
 [00:45:05] Art Bell:  
 Well, this is absolutely cool. I mean, it's really neat. I guess I'm experiencing what the rest of my audience. Well, all right. So, what I see you sitting by are three gigantic monitors and computers all over the place. Computers, computer. What? I heard a beep. Computers everywhere.
@@ -2906,7 +2906,7 @@ I think that was at your end, not at mine.
 Yeah, it was. I can't let you make all the sounds. Well, you know, these shows they go so quickly, and there's so much. How long are you going to be down there? I'm down here for another week. For about another week, huh? Another week. How many times a year are you down there? Twice. Twice a year for what? A couple of weeks each time? Typically two three weeks. What actually takes you down there? Are you reviewing what's being done? What work are you doing when you're there?
 
 [03:19:14] Seth Shostak:  
-Well, my principal job when I'm here is to be, you know, one of the observers. I actually sit at the telescope. Usually, my shift is from six to midnight, and then we have a second shift from midnight to 6 a.m. And you sit here and you know watch what's going on. It's pretty much automated, but in the case of the signal, of course, you need human intervention.
+Well, my principal job when I'm here is to be, you know, one of the observers. I actually sit at the telescope. Usually, my shift is from 6 to midnight, and then we have a second shift from midnight to 6 a.m. And you sit here and you know watch what's going on. It's pretty much automated, but in the case of the signal, of course, you need human intervention.
 
 [03:19:35] Art Bell:  
 You bet. By the way, what time is it now in Puerto Rico?

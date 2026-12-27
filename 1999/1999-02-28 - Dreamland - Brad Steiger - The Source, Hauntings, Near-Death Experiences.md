@@ -402,7 +402,7 @@ Often, however, there's a simple explanation. Alien Invasion Week, a TLC televis
 This is KOMO, KOMO, KOMO. News Talk 1000.
 
 [00:51:23] Scoot:  
-This is Scoot on KOMO News Talk 1000. All things that fly, even the birds, are heading to the Puyallup Fairgrounds for the Northwest Aviation Conference and Trade Show. It's February 27 to 28. Doors will open at 9 a.m. on Saturday and 10 a.m. on Sunday. This annual event is free to the public. And join me for Seattle's hottest talk about Seattle's biggest issues weekday mornings, nine to eleven, here on KOMO News Talk 1000.
+This is Scoot on KOMO News Talk 1000. All things that fly, even the birds, are heading to the Puyallup Fairgrounds for the Northwest Aviation Conference and Trade Show. It's February 27 to 28. Doors will open at 9 a.m. on Saturday and 10 a.m. on Sunday. This annual event is free to the public. And join me for Seattle's hottest talk about Seattle's biggest issues weekday mornings, 9 to 11, here on KOMO News Talk 1000.
 
 [00:51:43] Unknown Speaker 7 (recording):  
 Newstalk 1000. KOMO, Seattle. Fisher Broadcasting. The best news. Plus traffic every 6 minutes in the morning. On KOMO, Newstalk 1000. Seattle's news, traffic and weather station.

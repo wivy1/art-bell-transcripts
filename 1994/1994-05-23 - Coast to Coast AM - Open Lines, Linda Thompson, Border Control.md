@@ -964,7 +964,7 @@ Yes.
 Hi. What time is it there?
 
 [00:47:42] Art Bell:  
-What time is it here? It's ten after one in the morning on the West Coast.
+What time is it here? It's 10 after 1 in the morning on the West Coast.
 
 [00:47:46] Caller 14:  
 Okay, I'm listening to you on like three different channels and it's delayed. I'm really surprised I got in.
@@ -1690,7 +1690,7 @@ Are they really now? What time does that air?
 7 to 10 o'clock on Sunday night.
 
 [01:19:27] Caller 22 (Conrad):  
-Okay, seven to ten. Okay, Sam, new your your show here, and I assumed that it was during the same time period.
+Okay, 7 to 10. Okay, Sam, new your your show here, and I assumed that it was during the same time period.
 
 [01:19:32] Art Bell:  
 No, sir, it is not. It's 7 to 10 Sunday night Pacific time.

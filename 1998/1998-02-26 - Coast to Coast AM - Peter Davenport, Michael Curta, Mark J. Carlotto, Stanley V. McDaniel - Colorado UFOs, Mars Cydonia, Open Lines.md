@@ -371,7 +371,7 @@ They alleged, and that was consistent with space junk. This object did not tonig
 All right, give your phone number out, Peter.
 
 [00:35:12] Peter Davenport:  
-Yeah, the National UFO Reporting Center hotline is area code 206-722-3000 up to midnight tonight would be fine Pacific time, or they may call anytime after eight a.m. tomorrow morning.
+Yeah, the National UFO Reporting Center hotline is area code 206-722-3000 up to midnight tonight would be fine Pacific time, or they may call anytime after 8 a.m. tomorrow morning.
 
 [00:35:25] Art Bell:  
 What about you, Michael? Any number you want to give out?

@@ -2128,7 +2128,7 @@ On. I am now. I don't know about your condition. No,
 I mean, what's your time out there?
 
 [02:10:56] Art Bell:  
-Not the same as your time there. It's let's see, three oh nine and thirty five seconds.
+Not the same as your time there. It's let's see, 3:09 and 35 seconds.
 
 [02:11:02] Caller 28:  
 Okay, and it's Tuesday morning, the ninth.

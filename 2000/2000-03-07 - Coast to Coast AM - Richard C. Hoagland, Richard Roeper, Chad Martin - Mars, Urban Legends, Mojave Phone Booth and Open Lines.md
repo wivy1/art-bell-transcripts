@@ -1962,10 +1962,10 @@ I was talking to the world.
 You were you were actually awake at that hour.
 
 [02:02:21] Chad Martin:  
-I get up in the mornings before the sun comes up, get my coffee on. I put the phone in receiver, and I have stood in that phone booth to-up to three eight, from seven to three. Seven in the morning till three in the morning.
+I get up in the mornings before the sun comes up, get my coffee on. I put the phone in receiver, and I have stood in that phone booth to-up to three eight, from 7 to 3. 7 in the morning till 3 in the morning.
 
 [02:02:33] Art Bell:  
-Till three in the morning.
+Till 3 in the morning.
 
 [02:02:34] Chad Martin:  
 Yes. I leave the phone booth. I can't speak for three days.

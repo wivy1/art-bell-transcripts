@@ -1812,7 +1812,7 @@ Right, and I would always, as I do in my meditations, always begin and end with 
 There are going to be people, Whitley, who are going to need, literally need, counseling.
 
 [02:48:06] Whitley Strieber:  
-Well, I'll be there eleven to twelve central time every night this week in the open chat room and available. And they can always leave questions for me in the bulletin board section called Questions for Whitley.
+Well, I'll be there 11 to 12 central time every night this week in the open chat room and available. And they can always leave questions for me in the bulletin board section called Questions for Whitley.
 
 [02:48:22] Art Bell:  
 Okay. All right, and that that email address again.

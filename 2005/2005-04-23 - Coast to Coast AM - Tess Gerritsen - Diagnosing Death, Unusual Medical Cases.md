@@ -1466,7 +1466,7 @@ And you know, you don't get much sleep that way.
 No, and you would be prone to mistakes, no question about it. And I suppose many times coming to a patient and having to make a decision without your eyes being all the way open and your brain fully functioning after a cup of coffee, huh?
 
 [01:39:08] Tess Gerritsen:  
-That's right. And the way the schedule works is when you're on call, people don't really know what means what it means to be on call. You get to the hospital at seven a.m. You work all day. You work all through the next through that night, and the next morning you work all day again. That's 36 hours potentially of being on your feet, depending on how busy a hospital it is. You could imagine why residents do make mistakes in terms of you know whether or not you're abused. It depends on the personality of the doctor who is your supervisor. They're called attending physicians.
+That's right. And the way the schedule works is when you're on call, people don't really know what means what it means to be on call. You get to the hospital at 7 a.m. You work all day. You work all through the next through that night, and the next morning you work all day again. That's 36 hours potentially of being on your feet, depending on how busy a hospital it is. You could imagine why residents do make mistakes in terms of you know whether or not you're abused. It depends on the personality of the doctor who is your supervisor. They're called attending physicians.
 
 [01:39:40] Art Bell:  
 Yes.

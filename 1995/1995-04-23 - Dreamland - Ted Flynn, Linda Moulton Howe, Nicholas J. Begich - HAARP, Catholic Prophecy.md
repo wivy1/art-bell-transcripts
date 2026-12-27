@@ -778,7 +778,7 @@ Thank you.
 I love your show, and I'd like to hear more about your weekly show. So plug it.
 
 [01:07:42] Art Bell:  
-Well, it's on Tuesday night through Saturday morning, from eleven at night to four in the morning Pacific time.
+Well, it's on Tuesday night through Saturday morning, from 11 at night to 4 in the morning Pacific time.
 
 [01:07:50] Caller 5:  
 That's what I like to sleep. Anyway, this is my question because I've been listening in and out as I was cleaning the van and everything. And my question is, what do we do? What's the good, positive side of all this?

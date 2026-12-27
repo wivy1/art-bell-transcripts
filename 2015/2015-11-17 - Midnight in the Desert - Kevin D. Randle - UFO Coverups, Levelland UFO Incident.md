@@ -1159,7 +1159,7 @@ Well, here's what I would say. I would say that American natives who are at leas
 Well, and that was something I should say. If you take a look at the statistics, you see that most people, most UFO sightings take place between 6 p.m. and 9 p.m. when you'd be outside barbecuing or whatever, you know, that sort of thing. The sightings seemed to correspond with people are outside doing stuff.
 
 [01:55:33] Art Bell:  
-In other words, if you don't look up, you're not going to see something. That's what. That's really what it boils down to, right? Between six and nine, as you point out, people are outside, more likely to at least glance upward if they detect some sort of movement. But 90% of the time, 99% of the time,
+In other words, if you don't look up, you're not going to see something. That's what. That's really what it boils down to, right? Between 6 and 9, as you point out, people are outside, more likely to at least glance upward if they detect some sort of movement. But 90% of the time, 99% of the time,
 
 [01:55:51] Kevin D. Randle:  
 Uh huh.

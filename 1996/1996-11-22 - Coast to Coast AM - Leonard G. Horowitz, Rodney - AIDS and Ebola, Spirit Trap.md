@@ -2008,7 +2008,7 @@ No, I watched that tonight. This is in the email.
 Oh, I see. All right, yeah, it is. As a matter of fact, that's right. That's right. Here it is: our planes will be confused, and air controllers will be stunned. Catastrophe will fall upon the world's aviation due to the unheard signals from our cousins that are presently trying to contact us. God, that's right. It's right here. It's right here. And you sent that to me before the fax.
 
 [02:09:57] Rodney:  
-Right. I sent that yesterday at eight thirty-six p.m.
+Right. I sent that yesterday at 8:36 p.m.
 
 [02:10:00] Art Bell:  
 Yeah, that's when you sent it. All right, Rodney. Do you want to give your last name, or are you?
@@ -4048,7 +4048,7 @@ Hi, Art. I'm Dave from Fort Lauderdale.
 Hi, Dave.
 
 [03:05:46] Caller 32 (Dave):  
-We lose you here at six a.m., so I haven't been able to listen for the last hour. I'm not sure what's been coming up.
+We lose you here at 6 a.m., so I haven't been able to listen for the last hour. I'm not sure what's been coming up.
 
 [03:05:51] Art Bell:  
 Well, we've got Rodney on.

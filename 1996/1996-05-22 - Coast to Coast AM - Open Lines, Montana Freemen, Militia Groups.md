@@ -94,7 +94,7 @@ Yeah.
 Well, that's okay.
 
 [00:25:53] Caller 2:  
-But as far as the we get you from two a.m. to five a.m. here in Jamestown.
+But as far as the we get you from 2 a.m. to 5 a.m. here in Jamestown.
 
 [00:26:01] Art Bell:  
 Well, I'm just glad you enjoy the show.

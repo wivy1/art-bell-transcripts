@@ -1724,10 +1724,10 @@ You're in the Mountain Standard Time.
 No, I'm Pacific.
 
 [01:34:24] Caller 4 (Dan):  
-Pacific. That would be six fifty-seven p.m.
+Pacific. That would be 6:57 p.m.
 
 [01:34:28] Art Bell:  
-Six fifty-seven.
+6:57.
 
 [01:34:30] Caller 4 (Dan):  
 That's when it crosses the equator.

@@ -2923,7 +2923,7 @@ Right after his paper was published, he was killed in a head-on collision on the
 Coincidence, of course. All right, Richard, hold on. We'll be right back to you. A half hour to go. You're listening to the American CBC Radio Network. I'm Art Bell. Stay right where you are.
 
 [02:54:45] Art Bell:  
-Birthday boy here in a moment, Richard C. Hoagland. Spry indeed for the early seventies, wouldn't you say? Tomorrow night, I want to remind you that Edgar Mitchell, Apollo fourteen astronaut, Edgar Mitchell will be here at one a.m. Pacific time. You don't want to miss that. We'll be asking him a lot about, well, a lot about what you've heard this morning, and I guess what it's like to walk on the moon too. I bet he's answered that five trillion times. Maybe we'll fish about for a different answer tomorrow night. Now, back to Richard C. Hoagland. Richard, you're back on the air again.
+Birthday boy here in a moment, Richard C. Hoagland. Spry indeed for the early seventies, wouldn't you say? Tomorrow night, I want to remind you that Edgar Mitchell, Apollo fourteen astronaut, Edgar Mitchell will be here at 1 a.m. Pacific time. You don't want to miss that. We'll be asking him a lot about, well, a lot about what you've heard this morning, and I guess what it's like to walk on the moon too. I bet he's answered that five trillion times. Maybe we'll fish about for a different answer tomorrow night. Now, back to Richard C. Hoagland. Richard, you're back on the air again.
 
 [02:55:20] Richard C. Hoagland:  
 Yeah, I'm getting kind of spry here.

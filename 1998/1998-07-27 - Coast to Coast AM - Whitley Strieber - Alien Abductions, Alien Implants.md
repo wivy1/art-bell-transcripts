@@ -2808,7 +2808,7 @@ Carefully consider what we all face in the very near future, and if we are to su
 Well, if that's what has to happen, then we're doomed.
 
 [03:07:10] Caller 20 (Yhoen):  
-There will be signs given to the whole world again. I've had many other signs given about me and what's going on. Again, on August the 8th, it's a Saturday. I would suggest that each one of you take a look at the evening sky in the east on that evening at eight p.m.
+There will be signs given to the whole world again. I've had many other signs given about me and what's going on. Again, on August the 8th, it's a Saturday. I would suggest that each one of you take a look at the evening sky in the east on that evening at 8 p.m.
 
 [03:07:30] Art Bell:  
 All right. Well, I'll focus my studio cam in that direction just in case. West of the Rockies, you're on the air with Whitley Strieber and Art Bell.

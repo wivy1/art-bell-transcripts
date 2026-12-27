@@ -1157,13 +1157,13 @@ right? Did you know that that was cut completely out?
 Well, it always is. That's what I'm saying. During half the year, it always is. The second hour is lost because of the one hour. Or let's see. Right now, what time is it there? It's—it's same time
 
 [01:57:06] Caller 19 (Lloyd):  
-right there. It's one fifty-five.
+right there. It's 1:55.
 
 [01:57:07] Art Bell:  
 Yeah, okay, it's same time. But as you, no,
 
 [01:57:11] Caller 19 (Lloyd):  
-you have one fifty-five also.
+you have 1:55 also.
 
 [01:57:13] Art Bell:  
 That's correct. That's correct. So they could be carrying the show. A concurrent with what's going on right now, but they probably have a contract that they signed last year with whoever comes on before me. And then when the time changes, ba boom, you've got a contractual conflict. So I don't know what the resolution to that is.

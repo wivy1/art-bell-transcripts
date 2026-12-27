@@ -982,7 +982,7 @@ Yes, that's correct.
 What time?
 
 [01:15:45] Art Bell:  
-Seven to ten.
+7 to 10.
 
 [01:15:48] Caller 7:  
 Saturday and Sunday?

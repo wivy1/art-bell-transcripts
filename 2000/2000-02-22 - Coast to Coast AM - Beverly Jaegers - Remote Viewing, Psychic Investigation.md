@@ -1159,7 +1159,7 @@ There is. We used to do in fact up until two years ago, we did a show with CBS e
 I can imagine. Actually, I interviewed a poor fellow the other day in West Virginia. Did you hear that?
 
 [01:09:03] Beverly Jaegers:  
-West Virginia? No. To be honest, I was teaching that night. I came in at one thirty when he was gone.
+West Virginia? No. To be honest, I was teaching that night. I came in at 1:30 when he was gone.
 
 [01:09:11] Art Bell:  
 I see. Hell of a case. He cut timber on Native American land, Cherokee, I believe, and he's been haunted ever since. He's lost everybody in his family. His mother took off. His fiancee took off. He gets gouged in the eyes. Things move. He's tortured, actually, and that is still the case right now. But all of these things-they're important to investigate from my point of view in wanting to know about, you know, what comes next. It's man's biggest question. His biggest fear is death, and his biggest question is whether it's really all over.

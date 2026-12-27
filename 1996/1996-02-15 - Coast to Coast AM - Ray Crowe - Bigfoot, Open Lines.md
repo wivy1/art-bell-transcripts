@@ -785,7 +785,7 @@ Numbers play a big role in anybody's calendar, sir.
 Okay.
 
 [01:35:42] Art Bell:  
-Or time. It's one fourteen and twenty five seconds.
+Or time. It's 1:14 and 25 seconds.
 
 [01:35:45] Caller 5 (Steve):  
 But it all relates to each other, correct?

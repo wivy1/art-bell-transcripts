@@ -1321,7 +1321,7 @@ Really?
 Yeah. These children had not been exposed to Western media, TV, all that. They were all questioned independently. I saw both John Mack and the children. Each John Mack did not lead these children on.
 
 [01:47:45] Art Bell:  
-I'm with you. All right. This is a one of the better hooks that I've seen come along. You want to know what those children said? Well, Ed saw the tape. I know. I want to know. So in a moment, if you'll just stay where you are, you too will know. I'm Art Bell. It's two a.m.
+I'm with you. All right. This is a one of the better hooks that I've seen come along. You want to know what those children said? Well, Ed saw the tape. I know. I want to know. So in a moment, if you'll just stay where you are, you too will know. I'm Art Bell. It's 2 a.m.
 
 [01:49:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.

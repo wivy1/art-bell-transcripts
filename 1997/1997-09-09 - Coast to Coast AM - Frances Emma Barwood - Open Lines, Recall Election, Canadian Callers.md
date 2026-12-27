@@ -2042,7 +2042,7 @@ Newfoundland. I'm as far east as you can get in North America and still be in No
 How? What time is it there now?
 
 [02:07:04] Caller 25 (Patrick):  
-It's right now four, four fifty-five a.m.
+It's right now four, 4:55 a.m.
 
 [02:07:10] Art Bell:  
 So you're?

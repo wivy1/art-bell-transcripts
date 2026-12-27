@@ -1895,7 +1895,7 @@ How you doing? This is Don from Georgia.
 Georgia, all right.
 
 [02:11:38] Caller 17 (Don):  
-Yes, sir. I just want to relay experience I had. I guess about six years ago, I was working a job where I was working from six in the evening to six in the morning.
+Yes, sir. I just want to relay experience I had. I guess about six years ago, I was working a job where I was working from 6 in the evening to 6 in the morning.
 
 [02:11:46] Art Bell:  
 My kind of job.

@@ -816,10 +816,10 @@ Right.
 4164\. Now that's mainly a daytime number.
 
 [01:25:19] Gordon-Michael Scallion:  
-That's a nine to five Eastern.
+That's a 9 to 5 Eastern.
 
 [01:25:21] Art Bell:  
-Nine to five Eastern area code 603-363-4164 or?
+9 to 5 Eastern area code 603-363-4164 or?
 
 [01:25:29] Gordon-Michael Scallion:  
 Or they can do it by fax.

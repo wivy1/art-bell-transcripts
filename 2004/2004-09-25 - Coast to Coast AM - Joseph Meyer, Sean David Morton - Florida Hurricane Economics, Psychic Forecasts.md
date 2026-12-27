@@ -1201,7 +1201,7 @@ Yeah, we're going to fade off here, so...
 Talk about the draft. We'll talk about Iran. We'll talk about Syria. We'll talk about religion.
 
 [01:25:49] Art Bell:  
-The draft. I want to talk about the draft. I want to talk about a change in mission in Iraq. Also, a change in mission. What do you suppose that might be? Saving the Iraqi people, finding those weapons of mass destruction we haven't been able to find yet. Let's see. It's two a.m.
+The draft. I want to talk about the draft. I want to talk about a change in mission in Iraq. Also, a change in mission. What do you suppose that might be? Saving the Iraqi people, finding those weapons of mass destruction we haven't been able to find yet. Let's see. It's 2 a.m.
 
 [01:26:10] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now.

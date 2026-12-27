@@ -1794,7 +1794,7 @@ Right.
 You agree with me?
 
 [01:53:48] Whitley Strieber:  
-I agree completely. Incidentally, Art, I have now gotten into my notes and I'm going to be at Borders, 3700 Torrance Boulevard, from four to six.
+I agree completely. Incidentally, Art, I have now gotten into my notes and I'm going to be at Borders, 3700 Torrance Boulevard, from 4 to 6.
 
 [01:53:58] Art Bell:  
 4 to 6 in the afternoon?

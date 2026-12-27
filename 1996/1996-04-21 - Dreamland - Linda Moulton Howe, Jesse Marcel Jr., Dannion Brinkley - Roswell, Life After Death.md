@@ -858,7 +858,7 @@ Yeah, great show. They're doing a good job, and I was listening. I think my show
 May seventh.
 
 [01:24:46] Dannion Brinkley:  
-May seventh at nine p.m. on UPN Paranormal Borderline. But what's so significant about it is my segment's just Dannion Brinkley. You know, it has to do with me being able to go from this side of the world to the other side and come back and talk to people on the other side, and that I can do that naturally. I live in both worlds, and I try to teach ways. Like in that piece in the light, I teach ways that you yourself can do that, and that you can do it faster by being a hospice volunteer than any other way.
+May seventh at 9 p.m. on UPN Paranormal Borderline. But what's so significant about it is my segment's just Dannion Brinkley. You know, it has to do with me being able to go from this side of the world to the other side and come back and talk to people on the other side, and that I can do that naturally. I live in both worlds, and I try to teach ways. Like in that piece in the light, I teach ways that you yourself can do that, and that you can do it faster by being a hospice volunteer than any other way.
 
 [01:25:18] Art Bell:  
 All right.
@@ -1192,7 +1192,7 @@ That's a blockbuster. It's a major event. If this is true, the whole if the worl
 Yeah, this would do it. I agree with Fritz. It's
 
 [01:50:35] Dannion Brinkley:  
-May seventh on Paranormal Borderline at nine p.m. on UPN.
+May seventh on Paranormal Borderline at 9 p.m. on UPN.
 
 [01:50:41] Art Bell:  
 It's

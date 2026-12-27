@@ -1861,7 +1861,7 @@ Doing just great, thanks.
 It's getting pretty early there in New Jersey.
 
 [02:32:55] H. Paul Shuch:  
-Yes, it's 20 minutes until five in the morning here.
+Yes, it's 20 minutes until 5 in the morning here.
 
 [02:32:57] Art Bell:  
 Okay, here they come. First-time caller line. You're on the air with Dr. Shuch. Hi.

@@ -472,7 +472,7 @@ Yeah, I believe.
 What time is it there now?
 
 [00:47:57] Caller 7:  
-Oh, thirteen past one.
+Oh, 13 past 1.
 
 [00:48:00] Art Bell:  
 Well, then you're right. It's going to be light by then. That may ruin it.
@@ -1087,7 +1087,7 @@ Well, he was talking about the glowing circular object with the green tail.
 Yes.
 
 [01:13:43] Caller 17:  
-Six years ago, on March 16th at 10 minutes to six in the evening, it was still light. I sat down on my couch and looked up the slope toward my driveway, less than 50 feet away, and I saw this glow. And I went to the window, and there was a like a huge. I'd say it had to be as big as say a bus.
+Six years ago, on March 16th at 10 minutes to 6 in the evening, it was still light. I sat down on my couch and looked up the slope toward my driveway, less than 50 feet away, and I saw this glow. And I went to the window, and there was a like a huge. I'd say it had to be as big as say a bus.
 
 [01:14:07] Art Bell:  
 Yes.
