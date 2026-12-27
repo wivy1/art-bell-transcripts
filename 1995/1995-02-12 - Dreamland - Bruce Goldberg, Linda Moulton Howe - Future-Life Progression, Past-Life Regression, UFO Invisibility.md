@@ -890,7 +890,7 @@ Oregon. Okay, what is your question?
 [01:13:08] Caller 6:  
 Last week I had my first regression, and to work on a specific issue.
 
-[01:13:14] Unknown Speaker 3:  
+[01:13:14] Bruce Goldberg:  
 Mm-hmm.
 
 [01:13:16] Caller 6:  

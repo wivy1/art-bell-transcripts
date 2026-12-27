@@ -1699,7 +1699,10 @@ Incidentally, I should remind you one more time: we have prefeeds going on now, 
 [01:46:29] Art Bell:  
 Once again, Ginny Porter and Diana Burney, welcome back, you two.
 
-[01:46:33] Unknown Speaker 1:  
+[01:46:33] Ginny Porter:  
+Thank you.
+
+[01:46:33] Diana Burney:  
 Thank you.
 
 [01:46:34] Art Bell:  

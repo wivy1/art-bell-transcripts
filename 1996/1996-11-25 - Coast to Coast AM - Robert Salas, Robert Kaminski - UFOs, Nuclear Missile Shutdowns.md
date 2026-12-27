@@ -71,22 +71,43 @@ All right. What can you tell us about the Minuteman? I know of the Minuteman, bu
 Well, it again, this is back in 1967, because I certainly don't know anything about the current weapon systems.
 
 [00:03:25] Art Bell:  
-Sure,
-
-[00:03:25] Unknown Speaker 1:  
-Sure.
+Sure, sure.
 
 [00:03:25] Robert Salas:  
-But back then, the Minuteman One missile system was an intercontinental ballistic missile, of course, nuclear warhead, and it could have reached targets that you know were. know, again, I don't want to even talk about the range of the missiles.
+But back then, the Minuteman One missile system was an intercontinental ballistic missile, of course, nuclear warhead, and it could have reached targets that, you know, were. Well, you know, again, I don't want to even talk about the range of the missiles.
 
 [00:03:51] Art Bell:  
-All right, to say ICBM, right? To say ICBM is right. To say ICBM is to say that it could reach another continent. Intercontinental ballistic missile. So
+All right.
+
+[00:03:52] Robert Salas:  
+But it was strategic missiles.
+
+[00:03:52] Art Bell:  
+To say ICBM. Right. To say ICBM is
+
+[00:03:54] Robert Salas:  
+Strategic missile system.
+
+[00:03:55] Art Bell:  
+Right. To say ICBM is to say that it could reach another continent. Intercontinental ballistic
 
 [00:04:02] Robert Salas:  
-Right
+Right.
+
+[00:04:02] Art Bell:  
+missile. So
+
+[00:04:02] Robert Salas:  
+Right.
 
 [00:04:03] Art Bell:  
-Could have made it to the other side. These are the big bad ones.
+could have made it to the other side.
+
+[00:04:05] Robert Salas:  
+Right.
+
+[00:04:05] Art Bell:  
+These are the big bad ones.
 
 [00:04:07] Robert Salas:  
 Yes.

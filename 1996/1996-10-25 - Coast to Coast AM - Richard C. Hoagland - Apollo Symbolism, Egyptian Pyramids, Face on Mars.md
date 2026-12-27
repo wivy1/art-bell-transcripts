@@ -1258,10 +1258,10 @@ Yes.
 [01:33:36] Richard C. Hoagland:  
 Shaft from the Queen's Chamber, one of the two chambers in the Great Pyramid, up this shaft 66 meters, over 180 feet, where, in 1991, it found a door, a door with two little handles, one of which had corroded off. Obviously, extraordinarily ancient. At which point, Gantenbrink and his robot are summarily ejected from the plateau by Dr. Zahi Hawass, none other.
 
-[01:34:08] Art Bell:  
-Okay.
+[01:34:08] Richard C. Hoagland:  
+Okay?
 
-[01:34:09] Unknown Speaker 1:  
+[01:34:09] Art Bell:  
 Okay.
 
 [01:34:10] Richard C. Hoagland:  
@@ -1271,7 +1271,25 @@ That shaft, according to Bauval, in concert with Gantenbrink's measurements, is 
 Oh, I thought it was Orion. I'm sorry.
 
 [01:34:25] Richard C. Hoagland:  
-No, it's Sirius. Sirius. It's the ascending passage in the King's Chamber, which is aimed toward Orion. Thank you. The one out of the Queen's chamber is aimed toward Sirius, his consort, his twin, his double, in the metaphorical, mythological metaphor.
+No, it's Sirius.
+
+[01:34:26] Art Bell:  
+Sirius. Sirius, okay.
+
+[01:34:27] Richard C. Hoagland:  
+It's the ascending passage in the King's Chamber, which is aimed
+
+[01:34:30] Art Bell:  
+Orion.
+
+[01:34:31] Richard C. Hoagland:  
+toward Orion.
+
+[01:34:32] Art Bell:  
+Thank you.
+
+[01:34:33] Richard C. Hoagland:  
+The one out of the Queen's chamber is aimed toward Sirius, his consort, his twin, his double, in the metaphorical, mythological metaphor.
 
 [01:34:41] Art Bell:  
 Yes.
