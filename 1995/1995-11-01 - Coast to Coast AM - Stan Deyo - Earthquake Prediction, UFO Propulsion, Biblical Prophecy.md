@@ -48,22 +48,22 @@ I can barely hear you, sir.
 Oh, I'm sorry. Is that better?
 
 [00:24:10] Art Bell:  
-That's better. You've got to talk into the phone. That's
+That's better. You've got to talk into the phone. That's why they call it the mouthpiece.
 
 [00:24:13] Caller 1:  
-Why they called him out.
+Yeah, really. Hang on.
 
 [00:24:14] Art Bell:  
-Where are you calling from?
+Yeah. Where are you calling from?
 
 [00:24:16] Caller 1:  
 I'm calling from the social state of California, San Luis Obispo.
 
-[00:24:20] Art Bell:  
-San Luis Obispo. Okay.
+[00:24:18] Art Bell:  
+Ah, yes. San Luis Obispo. Okay.
 
 [00:24:22] Caller 1:  
-Anyway, about serial people, just go back, kind of look at Chamberlain and Hitler.
+Anyway, about Sarajevo, people just go back, kind of look at Chamberlain and Hitler.
 
 [00:24:26] Art Bell:  
 Yes.

@@ -1556,10 +1556,10 @@ Yes, and I wouldn't say that it hasn't happened before, and it won't happen a hu
 Well, I hope you're right. I really hope you're right.
 
 [02:23:10] Caller 20:  
-Well, I'd like to have somebody prove, come up with some facts instead of I don't
+Well, I'd like to have somebody prove, come up with some facts instead of, "Well, I don't know, but-"
 
 [02:23:15] Art Bell:  
-Know what the problem is, though, sir. The scientists, the people that have sure much more knowledge than I do and study this, are arguing with each other about it. So, you know, I mean, really, who are you and I?
+Well, you know what the problem is, though, sir? The scientists, the people that have sure much more knowledge than I do and study this, are arguing with each other about it. So, you know, I mean, really, who are you and I?
 
 [02:23:31] Caller 20:  
 Let me drop one thing in here before I leave, Art.
@@ -1568,10 +1568,10 @@ Let me drop one thing in here before I leave, Art.
 Sure.
 
 [02:23:34] Caller 20:  
-It's kind of strange that Dow Chemicals patents up on this. In the last four, five, six years, we've been hearing about this ozone depletion.
+It's kind of strange that Dow Chemical's patent's up on this. In the last four, five, six years, we've been hearing about this ozone depletion.
 
 [02:23:43] Art Bell:  
-In other words, time to pick up a patent on some other substance that you can then make money.
+In other words, time to pick up a patent on some other substance that you can then make money on, right?
 
 [02:23:48] Caller 20:  
 And do away with everything that you made money on, so nobody else can do it.

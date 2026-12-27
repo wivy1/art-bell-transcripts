@@ -1285,41 +1285,59 @@ Okay, I'll check that out. I think I know what that is too.
 [02:18:11] Art Bell:  
 All right. Yes, that sounds like a logical answer to me. First-time caller, line. You're on the air with the Dream Team. Where are you, please?
 
-[02:18:19] Caller 7:  
+[02:18:19] Caller 7 (Lauren):  
 In Washington.
 
 [02:18:20] Art Bell:  
 Oh, Washington again. All right.
 
-[02:18:23] Caller 7:  
-I have this weird thing. This is line. This weird thing that happens that only happened twice, and it's I don't know if it's a dream, but the first time it happened about a month ago, and I was just having a dream about, like a shopping mart, and I kept watching this Indian lady with a shopping cart, and then when I woke up, my eyes were closed, and I actually saw the Indian lady, and it wasn't nothing was moving, but I just kind of thought it was weird. And then American
+[02:18:23] Caller 7 (Lauren):  
+I have this weird thing. This is Lauren. This weird thing that happens that only happened twice, and it's I don't know if it's a dream, but the first time it happened about a month ago, and I was just having a dream about, like a shopping mart, and I kept watching this Indian lady with a shopping cart, and then when I woke up, my eyes were closed, and I actually saw the Indian lady, and it wasn't nothing was moving, but I just kind of thought it was weird. And then, like-
 
 [02:18:55] Pat Fregia:  
-India lady, or India like a Native American, Native
+American India- India lady, or India?
 
-[02:19:00] Caller 7:  
-American. And then, and the even weirder thing was about like a month ago, I don't know what I was dreaming about, but when I woke up, and I saw another thing against my eyelids, and it was actually like a cartoon. It was like a racing cartoon, like a racing car cartoon. And it happened several times, and I was just wondering if you've ever heard of this or what it is, because it was just weird, actually, sort of dreaming that I was seeing it.
+[02:18:58] Caller 7 (Lauren):  
+Like a Native American?
+
+[02:18:59] Pat Fregia:  
+Native American.
+
+[02:19:00] Caller 7 (Lauren):  
+Mm-hmm. And then, and-
+
+[02:19:02] Pat Fregia:  
+Yes.
+
+[02:19:03] Caller 7 (Lauren):  
+The even weirder thing was about like a month ago, I don't know what I was dreaming about, but when I woke up, and I saw another thing against my eyelids, and it was actually like a cartoon. It was like a racing cartoon, like a racing car cartoon. And it happened several times, and I was just wondering if you've ever heard of this or what it is, because it was just weird, actually, sort of dreaming that I was seeing it.
 
 [02:19:31] Pat Fregia:  
 Okay, in the first case, this is not uncommon at all, and what is happening is more than likely she is one of your guides, and she has made herself manifest to you. She has clarified her presence to you, so you can begin to deal with her on a direct level, not necessarily just through a dream state, but she needs she you need to know of her presence and be aware of you have someone to assist you and help you. On the second situation, the cartoon, it probably is an indication that you're over revving your motor, which is the physical body, and it is a humorous way of saying lighten up and Slow down.
 
-[02:20:16] Caller 7:  
-Have you heard of these actual seeing things before?
+[02:20:16] Caller 7 (Lauren):  
+So you've heard of these actual seeing things before? Like-
 
-[02:20:19] Pat Fregia:  
-Like, yes.
+[02:20:20] Pat Fregia:  
+Yes.
 
-[02:20:21] Caller 7:  
+[02:20:21] Caller 7 (Lauren):  
 Huh?
 
 [02:20:21] Pat Fregia:  
 When you open up your eyes from a dream state, and then the article, or the person from the dream state is in front of you in the room.
 
-[02:20:29] Caller 7:  
+[02:20:29] Caller 7 (Lauren):  
 Yes. Wow. Well, thanks.
 
 [02:20:32] Art Bell:  
-All right. Okay. Thank you. East of the Rockies, you're on the air with the Dream Team. Hello.
+All right.
+
+[02:20:32] Caller 7 (Lauren):  
+Okay.
+
+[02:20:33] Art Bell:  
+Thank you. East of the Rockies, you're on the air with the Dream Team. Hello.
 
 [02:20:37] Caller 8 (Nancy):  
 Hey.
