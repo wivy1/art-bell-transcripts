@@ -410,7 +410,7 @@ Now how they made the thing user friendly in a nutshell, this is alluded to in s
 Well, no, I don't know what you mean. What do you mean when you cut them off from normal human clocks?
 
 [00:24:50] Preston Nichols:  
-Well, the Earth has a clock. It's commonly called the Schumann resonance, discovered by W. O. Schumann, which every time lightning strikes in the cavity between the upper atmosphere, the ionosphere, and the Earth, this cavity rings. The frequency is around eight hertz. It flows between seven hertz and nine hertz, typically depending upon the time of day.
+Well, the Earth has a clock. It's commonly called the Schumann resonance, discovered by W. O. Schumann, which every time lightning strikes in the cavity between the upper atmosphere, the ionosphere, and the Earth, this cavity rings. The frequency is around 8 hertz. It flows between 7 hertz and 9 hertz, typically depending upon the time of day.
 
 [00:25:13] Art Bell:  
 That's very low.

@@ -775,7 +775,7 @@ Okay. Let's back up. Let's lay out Charlie's model. Charlie is listening in the 
 Correct.
 
 [00:57:05] Richard C. Hoagland:  
-Which is radio signals that are typically one or two hertz, one or two cycles per second.
+Which is radio signals that are typically 1 or 2 hertz, 1 or 2 cycles per second.
 
 [00:57:10] Art Bell:  
 Usually down, he's listening for things that are in the Earth.
