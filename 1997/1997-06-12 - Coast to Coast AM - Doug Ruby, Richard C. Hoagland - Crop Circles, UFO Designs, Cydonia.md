@@ -136,7 +136,13 @@ Gotcha.
 Okay. Now, besides that, by the time that show occurred, the dolphins and the trainers had established a rapport between the two of them. They understood each other to a great degree. Can you see that?
 
 [00:20:22] Art Bell:  
-Yes. In other words, as communication increased, understanding between the species obviously would increase. Sure. That that makes absolute sense.
+Yes. In other words, as communication increased, understanding between the species obviously would increase.
+
+[00:20:31] Doug Ruby:  
+Sure.
+
+[00:20:32] Art Bell:  
+That that makes absolute sense.
 
 [00:20:34] Doug Ruby:  
 There was a bonding that took place.
@@ -144,8 +150,8 @@ There was a bonding that took place.
 [00:20:35] Art Bell:  
 A bonding? Yes, I'm sure that's right. And so then you-
 
-[00:20:39] Doug Ruby:  
-So I.
+[00:20:40] Doug Ruby:  
+So I, I said-
 
 [00:20:40] Art Bell:  
 You approach crop circles the same way.
@@ -1443,13 +1449,25 @@ But in any case, do you see a possibility of a very high level hoax in some of t
 All right. Well, in fact, as a matter of fact, let's convert that first to the simpler form of the question. There was Doug and Dave, and so I would ask you, Doug, how do we know that we're not involved here either in a low level, as in Doug and Dave, or high level, as in military hoaxes?
 
 [02:37:09] Doug Ruby:  
-I think the proof is right there in front of your face. Remember something: every TV documentary done in this country has alluded to it's all hoaxers. Any information that's coming out of England or around the world about crop circles is given no attention or is not put on in the mainstream of media in this country at all. There is very little information about this going on at this time or in the previous years. So what I'm saying to you is, if you want to look at the government or what you're looking at here as a scenario, I don't believe it's just the opposite. They don't want us to become attracted to these formations again, they do not want this information out. And another viewpoint of that is, these formations are so intricate, the information being conveyed. For instance, Dr. Gerald Hawkins deciphered a number of the early on simpler formations and arrived at a number of musical notes from this.
+I think the proof is right there in front of your face. Remember something: every TV documentary done in this country has alluded to it's all hoaxers. Any information that's coming out of England or around the world about crop circles is given no attention or is not put on in the mainstream of media in this country at all. There is very little information about this going on at this time or in the previous years. So what I'm saying to you is, if you want to look at the government or what you're looking at here as a scenario, I don't believe it's just the opposite. They don't want us to become attracted to these formations again, they do not want this information out. And another viewpoint of that is, these formations are so intricate, the information being conveyed. For instance, Dr. Gerald Hawkins deciphered a number of the early on simpler formations and arrived at a number of musical notes
 
-[02:38:19] Art Bell:  
-Yes. And are you referring to Stephen Hawkins?
+[02:38:17] Art Bell:  
+Yes.
+
+[02:38:18] Doug Ruby:  
+from this, and-
+
+[02:38:21] Art Bell:  
+Are you referring to Stephen Hawking?
 
 [02:38:24] Doug Ruby:  
-No, no, Gerald Hawkins.
+No.
+
+[02:38:25] Art Bell:  
+No.
+
+[02:38:25] Doug Ruby:  
+No, Gerald Hawkins.
 
 [02:38:25] Art Bell:  
 Gerald Hawkins.

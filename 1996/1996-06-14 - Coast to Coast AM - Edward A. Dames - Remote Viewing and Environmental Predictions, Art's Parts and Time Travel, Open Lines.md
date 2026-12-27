@@ -583,10 +583,10 @@ As far as we know in the company, it appears that it's an environmental problem.
 So you're saying that what is occurring to our upper stratosphere atmosphere is like a cancer that once begun is going to eat everything alive before it's done.
 
 [01:07:44] Edward A. Dames:  
-No, what I'm saying is that I just use that as an analogy. There's many holes. The atmosphere is deteriorating. There are lots of holes that will begin to appear, small ones, letting not just one large ozone hole over the poles, and that has gone unnoticed so
+No, what I'm saying is that I just use that as an analogy. There's many holes. The atmosphere is deteriorating. There are lots of holes that will begin to appear, small ones, letting not just one large ozone hole over the poles, and that has gone unnoticed so far.
 
-[01:08:01] Art Bell:  
-Far. Well, I know that they've documented thinning of ozone across North America, for example, somewhere between trying to remember now 3 and 7%, something like that, that will account for X number more. skin cancer and so forth and so on, really quite serious. But you're talking about additional actual holes.
+[01:08:02] Art Bell:  
+Well, I know that they've documented thinning of ozone across North America, for example, somewhere between trying to remember now 3 and 7%, something like that, that will account for X number more. skin cancer and so forth and so on, really quite serious. But you're talking about additional actual holes.
 
 [01:08:22] Edward A. Dames:  
 Yes, I'm talking about a lot of scattered shotgun, quilt work, patchwork type of holes in the ozone layer. I don't, I'm not certain that everybody realizes how serious this is. Life could not have begun on Earth until that that ozone layer was in place. Every time amino acids came together to bond, bam, they were hit by without the ozone layer to protect them. They hit by ionizing radiation and the links are broken up. So that had to be in place before life could begin, and it needs to be in place if life is to continue. We're not going to evolve as a race. Maybe we're not meant to, unless we survive.
@@ -628,10 +628,10 @@ All right, here's something from our last interview. After you had said most of 
 Beverly Hills,
 
 [01:11:38] Art Bell:  
-California. Beverly Hills of all places. And I said, so what are you going to do personally? And you said, well, I'm moving west and south. And I said, to an island? And you said something like that. And this was, and I said, well, gee, west, you know, in the water, not identifying specifically where your company was going to go, but when you gave other people advice, you told them go north, and so it hit me later. You're telling the population to go north, but you're saying we're going south and west. Could you clarify that for us? There's
+California. Beverly Hills of all places. And I said, so what are you going to do personally? And you said, well, I'm moving west and south. And I said, to an island? And you said something like that. And this was, and I said, well, gee, west, you know, in the water, not identifying specifically where your company was going to go, but when you gave other people advice, you told them go north, and so it hit me later. You're telling the population to go north, but you're saying we're going south and west. Could you clarify that for us, or-
 
 [01:12:13] Edward A. Dames:  
-Actually a number of different places we've looked at that are sanctuaries. I happen to be heading toward some islands, yes. But we know that Switzerland, the Swiss Alps, and that area is also a sanctuary. I'll give you the reasons why.
+There's actually a number of different places we've looked at that are sanctuaries. I happen to be heading toward some islands, yes. But we know that Switzerland, the Swiss Alps, and that area is also a sanctuary. I'll give you the reasons why.
 
 [01:12:33] Art Bell:  
 All right.
@@ -863,7 +863,7 @@ There isn't any charter, and so there's no money for that. It has to be put into
 Major. There was a 2020 program. I think it was 2020, in which they documented objects that had appeared above Soviet missile silos, and as a matter of fact, one of them activated the launch sequence for a Soviet ICBM, and they continued to document. There was this object above, and they went into launch sequence. There's no question about it. The Russians totally freaked out, tore everything apart. I mean everything, every panel out of there after this incident. Tried to find out what had happened, and there were no answers. No answers. And there have been stories of objects hovering above our sites as well.
 
 [01:34:06] Edward A. Dames:  
-That's true, but I want to get back to the that that is correct. Those events have happened. They are real. They are extraterrestrial in nature. I don't want to go too deeply into that now, except I want to make sure that we understand that the government isn't hiding anything, visa versa. That there's the satellite photography that can't be released is because we do not want to give away. As I didn't, I don't watch a lot of television. But if they suggested that some of these photographs can't be released because it would divulge the capabilities of the satellite, then that's correct. That's the reason that this is so classified. Some of those, and that's the only evidence that we have, other than art's part of allegedly alien activity.
+That's true, but I want to get back to the that that is correct. Those events have happened. They are real. They are extraterrestrial in nature. I don't want to go too deeply into that now, except I want to make sure that we understand that the government isn't hiding anything, visa versa. That there's the satellite photography that can't be released is because we do not want to give away. As I didn't, I don't watch a lot of television. But if they suggested that some of these photographs can't be released because it would divulge the capabilities of the satellite, then that's correct. That's the reason that this is so classified. Some of those, and that's the only evidence that we have, other than Art's Parts, of allegedly alien activity.
 
 [01:34:51] Art Bell:  
 Yes.
@@ -1097,16 +1097,16 @@ And what did you see?
 Well, there was a very interesting machine that rose up from the surface of the planet to meet yet another machine that was in orbit, a different type. Both these machines, quite almost sentient vehicles, if you will, unmanned, actually converged on the Phobos two, and one actually came in contact with it. And the rest is in the report. I'll have that report out on the available for listeners in the next couple of months.
 
 [01:49:30] Art Bell:  
-Right. You train people to do what you do, and you do so now in a very intensive seven-day course.
+Right. You train people to do what you do, and you do so now in a very intensive seven-day course, right?
 
 [01:49:39] Edward A. Dames:  
 Nine days.
 
 [01:49:39] Art Bell:  
-Nine days. It's actually
+Nine, oh, it's nine days.
 
 [01:49:40] Edward A. Dames:  
-Ten. The students are required to take a mid-course break.
+Nine days. It's actually ten. The students are required to take a mid-course break.
 
 [01:49:45] Art Bell:  
 Required to. In other words, it's so damn intensive they've got to take the break.
@@ -1295,13 +1295,13 @@ I understand. Well, that's about all they're good for. You should crunch that on
 Well, I'm a young young guy. I'm 26 years old, almost 27, and I've been listening to your show for about a, oh, I'd say, about a year and a half, year year and a half, and I hear you talking about the quickening and Major Ed and many other people. And one question I might have, I don't have an answer to it, but couldn't what you call the quickening and a lot of these things with this remote viewing and type of thing be a matter of perspective. In other words, if I was a Jewish person in 1930s in Germany, I would say that maybe I wouldn't use the word quickening, but certainly to me, there would be something like the quickening. If I was a Rome Roman in Rome right before the Huns took over,
 
 [02:07:04] Art Bell:  
-And
+Mm-hmm.
 
 [02:07:05] Caller 1 (Dan):  
-That type of thing, all throughout history, isn't you know there's always doomsday. I'm not saying you're a doomsday prophet, but there's
+and that type of thing, all throughout history, isn't you know there's always doomsday. I'm not saying you're a doomsday prophet, but there's always-
 
-[02:07:12] Art Bell:  
-Always look. Yes, absolutely. The answer is absolutely yes. I view it that way, but you know what?
+[02:07:13] Art Bell:  
+No, there's, look. Yes, absolutely. The answer is absolutely yes. I view it that way, but you know what?
 
 [02:07:19] Caller 1 (Dan):  
 What?
@@ -1337,10 +1337,10 @@ We may be just entering a period of time that which I call the quickening that w
 Yeah, it's true. The second part, and I'll hang up and hopefully I can get your list answer to this. It revolves around the remote viewing. Yes. Have you done much research into it? I went on his page, and there's not everything is email, email, email.
 
 [02:08:30] Art Bell:  
-Right, that's what I understand. There's a second site. Oh, I should have mentioned that. I just talked to Keith. I went
+Right, that's what I understand. There's a second site. Oh, I should have mentioned that. I just talked to Keith.
 
 [02:08:36] Caller 1 (Dan):  
-To that site.
+I went to that site.
 
 [02:08:37] Art Bell:  
 You did.
@@ -1352,13 +1352,13 @@ Yes.
 All right.
 
 [02:08:38] Caller 1 (Dan):  
-And I've been reading while I've been listening on my headset. My wife does likes you, but not that much. She wants to get her sleep. Well,
+And I've been reading while I've been listening on my headset. My wife does likes you, but not that much. She wants to get her sleep.
 
 [02:08:46] Art Bell:  
-She's not that cool as far as I'm concerned either. I'm just kidding. It
+Well, she's not that cool as far as I'm concerned either. I'm just kidding.
 
-[02:08:50] Caller 1 (Dan):  
-Seems I'm having a hard time getting a grip on this, and it seems to be. I don't, you know, Mr. Major Ed.
+[02:08:51] Caller 1 (Dan):  
+It seems I'm having a hard time getting a grip on this, and it seems to be. I don't, you know, Mr. Major Ed.
 
 [02:09:02] Art Bell:  
 Yes.
@@ -1448,16 +1448,22 @@ I don't feel it today.
 Well, yeah, I understand because sneaking up on you. But basically, you're young. Suppose I were to say, all right, sorry. You know what? You've got about four months. You're going out in front of an eighteen wheeler, smushed roadkill.
 
 [02:13:56] Caller 2:  
-It's strange that you say that because I work security at a trucking company. These guys come here, run over me every night just for
+It's strange that you say that because I work security at a trucking company. These guys come here, run over me every night just for fun.
 
 [02:14:05] Art Bell:  
-Fun. Sorry to laugh. Don't
+Sorry to laugh.
 
 [02:14:06] Caller 2:  
-Be sorry.
+Don't be sorry.
 
 [02:14:07] Art Bell:  
-I think it's funny. All right, so you got smushed. You're going to get smushed now. Don't tell me that wouldn't ruin your next four months.
+So-
+
+[02:14:07] Caller 2:  
+I think it's funny too.
+
+[02:14:08] Art Bell:  
+All right, so you got smushed. You're going to get smushed now. Don't tell me that wouldn't ruin your next four months.
 
 [02:14:15] Caller 2:  
 No, I don't think it would. I think what it would do is give me time enough to get everything in order.
@@ -1848,16 +1854,22 @@ Yes.
 I think you should go to chapter 33.
 
 [02:30:40] Art Bell:  
-I probably should have asked him about.
+I probably should have asked him about-
 
 [02:30:43] Caller 7 (Mike):  
-I wanted to. Uh huh. I just
+I wanted to.
+
+[02:30:44] Art Bell:  
+Uh-huh.
+
+[02:30:44] Caller 7 (Mike):  
+Uh, but-
 
 [02:30:45] Art Bell:  
-Couldn't get it all in. I mean, there
+I just couldn't get it all in. I mean, there were, you know-
 
-[02:30:46] Caller 7 (Mike):  
-Were oh, I know. But that has a lot of that information in there, I believe, because what I was wondering about Courtney's book and how much credence to put into it, and then when I heard Major Dames tonight say exactly what I read about the Mars stuff, especially and the way Martian civilization came to its demise.
+[02:30:47] Caller 7 (Mike):  
+Oh, I know. But that has a lot of that information in there, I believe, because what I was wondering about Courtney's book and how much credence to put into it, and then when I heard Major Dames tonight say exactly what I read about the Mars stuff, especially and the way Martian civilization came to its demise.
 
 [02:31:18] Art Bell:  
 Mm-hmm. Well, he said, "Think Mars," and I think that you're exactly on target. Thank you. And if he if if the major was here, he'd probably say-what do you think he'd say? Probably say-he'd probably say, "Yeah, read that chapter." First time caller line, you're on the air. Hi.
@@ -2033,16 +2045,16 @@ Larry. Hello. Nice to talk to you, my friend.
 I can I can sort of barely hear you. I hear you, but not real well. So get it get.
 
 [02:36:32] Caller 11 (Larry):  
-It's nice to talk to you, my
+It's nice to talk to you, my friend.
 
-[02:36:33] Art Bell:  
-Friend. And you, where are you?
+[02:36:34] Art Bell:  
+And to you. Where are you?
 
 [02:36:35] Caller 11 (Larry):  
-I'm in Colorado,
+I'm in Colorado, K H O W.
 
 [02:36:37] Art Bell:  
-K H O W. K H O K Howland, Denver. Yes.
+K H O, KHOW in Denver. Yes.
 
 [02:36:40] Caller 11 (Larry):  
 Right. I owe you an apology. I the one that suggested you look at the movie The Ten Commandments with the Gabriel's horn, and I mistakenly said Jericho horn.

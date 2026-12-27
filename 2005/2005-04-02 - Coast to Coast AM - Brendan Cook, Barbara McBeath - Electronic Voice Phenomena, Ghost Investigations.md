@@ -1512,10 +1512,10 @@ To me, listening to this over and over and over again, and this is what really b
 A child drowning is what you think?
 
 [01:57:16] Brendan Cook:  
-Yeah, I mean, I can't take it any other way. And you know, we've played this for quite a few people that aren't in our group that don't normally listen to EVP. Yes. Didn't tell them what they were going to be listening for. Other than everything you hear in this clip, should not have been there at the time. And they all come up with the same conclusion that this sounds like a child being murdered. Oh
+Yeah, I mean, I can't take it any other way. And you know, we've played this for quite a few people that aren't in our group that don't normally listen to EVP. Yes. Didn't tell them what they were going to be listening for. Other than everything you hear in this clip, should not have been there at the time. And they all come up with the same conclusion that this sounds like a child being murdered.
 
 [01:57:41] Art Bell:  
-My God! All right. Anything else we should know before I play it.
+Oh my God! All right. Anything else we should know before I play it.
 
 [01:57:46] Brendan Cook:  
 About the only other thing you should know is that you will hear water in this clip being thrashed around.
