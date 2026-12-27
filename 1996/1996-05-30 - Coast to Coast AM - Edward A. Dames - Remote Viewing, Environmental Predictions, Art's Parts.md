@@ -1062,11 +1062,17 @@ Hi, Mike.
 [02:06:09] Caller 14 (Mike):  
 Haven't talked to you for a little while.
 
-[02:06:12] Art Bell:  
-Kray Company, a country rather, K R A E. Yep,
+[02:06:10] Art Bell:  
+That's KRAE company, country rather, K-R-A-E.
 
 [02:06:16] Caller 14 (Mike):  
-Fourteen eighty Kray. Yes, sir. I wanted to let you know that your new affiliate there in Cleveland was on here loud and clear at 1 o'clock. So they definitely got the power.
+Yep, 1480 KRAE.
+
+[02:06:18] Art Bell:  
+Yes, sir.
+
+[02:06:19] Caller 14 (Mike):  
+I wanted to let you know that your new affiliate there in Cleveland was on here loud and clear at 1 o'clock. So they definitely got the power.
 
 [02:06:26] Art Bell:  
 You were hearing Cleveland in Wyoming?

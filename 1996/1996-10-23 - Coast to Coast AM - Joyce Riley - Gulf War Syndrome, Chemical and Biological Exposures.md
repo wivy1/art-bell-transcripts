@@ -1409,19 +1409,31 @@ Because I can get it up on a web page and available to millions.
 Now, I don't have the full study. Representative Shays has been attempting to get it also, and the Pentagon has denied him three times. But we do have the figures showing the tumor death, the tumor rates in '91, '92, '93, and '94, which I can provide to you.
 
 [01:48:58] Art Bell:  
-You should do that then. In fact, you should send me a package of any relevant information, and I'll get it up on our web page. All right?
+You should do that then.
+
+[01:49:00] Joyce Riley:  
+Yes.
+
+[01:49:00] Art Bell:  
+In fact, you should send me a package of any relevant information, and I'll get it up on our web page. All right?
 
 [01:49:05] Joyce Riley:  
 Wonderful.
 
 [01:49:06] Art Bell:  
-Absolutely. All right. West of the Rockies, you're on the air with Joyce Riley. Hello.
+All right.
+
+[01:49:06] Joyce Riley:  
+Absolutely.
+
+[01:49:07] Art Bell:  
+All right. West of the Rockies, you're on the air with Joyce Riley. Hello.
 
 [01:49:09] Caller 13 (Frank):  
-Hi, Art Bell. This is Frank, and I'm calling from K S Sacramento, K S T
+Hi, Art Bell. This is Frank, and I'm calling from KS- Sacramento, KSTE.
 
 [01:49:15] Art Bell:  
-E. Yes, sir.
+Yes, sir.
 
 [01:49:15] Caller 13 (Frank):  
 Radio. I just want to thank her very much for what she's doing. I've never served in the military, but it's really sad that these are people that have fought for our country, and this is how our government has fed them.

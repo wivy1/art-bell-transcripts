@@ -905,34 +905,85 @@ Well, I left a couple of messages for Richard in the duration of time when he ha
 A helicopter pilot reported to her.
 
 [01:14:24] Jim Dilettoso:  
-Yes, and I called Richard up directly to her. One person, I know. And when you read the report, you see that she is not admitting that they officially ever said it. So I called up and, in my amusement, said something like "Good work." And I certainly would not say anything derogatory about Captain Bienz.
+Yes, and I called Richard up directly to her. One person, I know. And when you read the report, you see that she is not admitting that they officially ever said it. So I called up and, in my amusement, said something like "Good work." And I certainly would not say anything derogatory about Captain Bienz, particularly to Richard.
 
 [01:14:44] Caller 1 (Richard Motzer):  
-Now give me enough time here, Art, so I can go and try to find that.
+Well, give me enough time here, Art, so I can go and try to find that.
 
 [01:14:48] Art Bell:  
-Oh, you'll have the time. All right.
+Oh, you'll have the time.
 
 [01:14:50] Caller 1 (Richard Motzer):  
-I just want to know how I'm going to patch it. Okay, I'll figure it out here.
+All right.
+
+[01:14:50] Art Bell:  
+I just want to-
+
+[01:14:51] Caller 1 (Richard Motzer):  
+I got to figure out how I'm going to patch it. Okay, I'll figure it out here.
 
 [01:14:53] Art Bell:  
-It doesn't matter. I mean, you can if it's an answering machine, right? Is what it is.
+It doesn't matter. I mean, you can if it's an answering machine, right? Is what it is, right?
 
 [01:14:58] Caller 1 (Richard Motzer):  
 Oh no, no. What I did. Oh, excuse me, Art. What I did was I turned my eight-millimeter camcorder on and photographed the answer machine as I pushed to play the message. Yeah, I have it archived on eight-millimeter camcorder film. It was easy enough. It was on the answer machine. I could just push the button. So I'm sorry you didn't understand what I'm up against on this end. I have to first of all get the camcorder out. I got to put an audio patch out.
 
 [01:15:22] Art Bell:  
-Yeah. Well, to get an audio, I mean you can. Yeah, that's true. You've got to find a way to get some audio. Right.
+Yeah. Well, to get an audio, I mean you can. Yeah, that's true. You've got to find a way to get some audio.
 
 [01:15:27] Caller 1 (Richard Motzer):  
-Yeah. Loud audio. Good enough. I can just put the phone up to it. But I'm sorry you didn't understand that. No, it's a digital answering machine. It has a maximum of 25 messages, and you have to clear it off. And so you did this to save it. Well, yeah, we'll give you a good like eight, nine, ten, and it's even more.
+Right. Yeah.
 
-[01:15:40] Art Bell:  
-I'll do my best. Okay. Fine. That will help settle it because, Jim, you're saying that when you talked to the captain, she was sick of hearing from people basically about this whole thing.
+[01:15:27] Art Bell:  
+Loud audio.
+
+[01:15:28] Caller 1 (Richard Motzer):  
+Good enough, I can just put the phone up to it. But I'm sorry you didn't understand that. No, it's a digital answering machine. It has a maximum of 25 messages, and you have to clear it off. So-
+
+[01:15:35] Art Bell:  
+And so you did this to save it. Well, yeah,
+
+[01:15:37] Caller 1 (Richard Motzer):  
+That's right.
+
+[01:15:37] Art Bell:  
+We'll give you a good like eight, nine, ten minutes, even more.
+
+[01:15:40] Caller 1 (Richard Motzer):  
+Okay, I'm going to do my best. Okay?
+
+[01:15:42] Art Bell:  
+Fine.
+
+[01:15:43] Caller 1 (Richard Motzer):  
+All right.
+
+[01:15:43] Art Bell:  
+That will help settle it because, Jim, you're saying that when you talked to the captain,
+
+[01:15:49] Jim Dilettoso:  
+Yes.
+
+[01:15:49] Art Bell:  
+She was sick of hearing from people basically about this whole thing.
 
 [01:15:52] Jim Dilettoso:  
-Well, this was today when she called the lab. Huh. This discussion with Richard is about a call maybe a month ago. When I think that's fairly close. Let me try to remember. I was in Atlanta the week before. Yeah, that would be pretty accurate. I would say three to four weeks ago would be correct.
+Well, this was today when she called the lab.
+
+[01:15:55] Art Bell:  
+Uh-huh.
+
+[01:15:56] Jim Dilettoso:  
+This discussion with Richard is about a call maybe a month ago. When-
+
+[01:16:00] Caller 1 (Richard Motzer):  
+I think that's fairly close. Let me try to remember.
+
+[01:16:02] Jim Dilettoso:  
+Yeah.
+
+[01:16:04] Caller 1 (Richard Motzer):  
+I was in Atlanta the week before. Yeah, that would be pretty accurate. I would say three to four weeks ago would be correct.
 
 [01:16:10] Art Bell:  
 All right.
@@ -941,7 +992,22 @@ All right.
 And I said she denies. In fact, I called Tom Taylor, the state director, and told him specifically that she had just denied it, that she had ever said it, or that they would ever send up flares.
 
 [01:16:22] Caller 1 (Richard Motzer):  
-All right. Let me try to find it.
+All right.
+
+[01:16:22] Art Bell:  
+All right.
+
+[01:16:23] Caller 1 (Richard Motzer):  
+Let me try to find it.
 
 [01:16:23] Art Bell:  
-All right, Richard, go. Okay. The tail of the tape coming up maybe after the top of the hour. I'm Art Bell, and this is CBC. KSTP, St. Paul, Minneapolis.
+All right, Richard, go.
+
+[01:16:25] Caller 1 (Richard Motzer):  
+Okay.
+
+[01:16:26] Art Bell:  
+The tail of the tape coming up maybe after the top of the hour. I'm Art Bell, and this is CBC.
+
+[01:16:41] Unknown Speaker 1 (recording):  
+KSTP, St. Paul, Minneapolis.
