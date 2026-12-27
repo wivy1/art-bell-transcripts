@@ -1064,7 +1064,7 @@ Well, that computer code is what I'm talking about as far as those mathematicall
 I have not yet. I would love to interview him, though.
 
 [00:57:10] Cynthia L. Turnage:  
-Well, it's in the book. It's in the book, the Bible Code. It says in the coded part, it does say the code was given to us to save us. So this is like Christ's way of saying, even though things are going to be bad until I get back, and there's going to be this war when I get back between the forces of the home planet and the serpent faction here, and plus all that stuff going on in the Middle East has to do with what I'm talking about, and I'll explain that later. But this Bible Code can help us because we can get answers, like it tells us about earthquakes. They're going to take place.
+Well, it's in the book. It's in the book, The Bible Code. It says in the coded part, it does say the code was given to us to save us. So this is like Christ's way of saying, even though things are going to be bad until I get back, and there's going to be this war when I get back between the forces of the home planet and the serpent faction here, and plus all that stuff going on in the Middle East has to do with what I'm talking about, and I'll explain that later. But this Bible Code can help us because we can get answers, like it tells us about earthquakes. They're going to take place.
 
 [00:57:43] Art Bell:  
 Right.

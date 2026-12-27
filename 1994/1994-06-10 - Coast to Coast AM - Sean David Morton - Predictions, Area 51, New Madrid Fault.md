@@ -11,7 +11,7 @@ Right now, let me begin the program by telling you about a switch that is occurr
 
 Okay, who is Sean Morton? Sean Morton is kind of an interesting individual. He's worked has an extensive background in television and film. Worked with Gene Roddenberry in the early 1980s. Now I wonder how you get from living in a monastery, which he did, a Tibetan monastery, to television with Star Trek, Gene Roddenberry, then Star Trek: The Next Generation. As a matter of fact, Mr. Roddenberry even purchased a TV series from him called The Guardians. He's written music videos for a number of very popular artists. Was the first person to interview Billy Meier in Switzerland nearly five years ago, and has purchased the rights to the Meier case film. Has been hired as a consultant for the upcoming Fox TV program Encounters. The show will be a summer replacement for Brisco County Jr. and they hope to be the lead-in to X-Files this coming fall. Was associate producer on a television production called UFO Contactees.
 
-Has a deep psychic background, is the author of the Millennium Factor, which not only predicts world history for the next thirty years, but gives exact details of the whereabouts of the Antichrist and how he will come to power. A second book written called The Gulf Breeze Prophecies was co-written with a guest we had the other night, U.S. Intelligence Officer Vance Davis. And it goes on and on unsolved mysteries, and so forth and so on. Television appearances Montel Williams, and so forth and so in rounding out our week of predictions, prophecy, doom, and disaster, we're going to have Sean Morton on, and he's got a lot of contemporary news for you as well.
+Has a deep psychic background, is the author of The Millennium Factor, which not only predicts world history for the next thirty years, but gives exact details of the whereabouts of the Antichrist and how he will come to power. A second book written called The Gulf Breeze Prophecies was co-written with a guest we had the other night, U.S. Intelligence Officer Vance Davis. And it goes on and on unsolved mysteries, and so forth and so on. Television appearances Montel Williams, and so forth and so in rounding out our week of predictions, prophecy, doom, and disaster, we're going to have Sean Morton on, and he's got a lot of contemporary news for you as well.
 
 Some news on Korea. He's got some knowledge about Korea of all things. So, why don't we find out just who this Sean Morton is? And he's tied up with Vance Davis since they co-authored a book. So, hello, Sean.
 
@@ -648,13 +648,13 @@ Thank you.
 I would like to begin to take some calls. Are you up for that?
 
 [01:06:05] Sean David Morton:  
-I am. Let me just mention for anybody that wants to actually get the Gulf Breeze Prophecies, which I co wrote with Vance, or my book The Millennium Factor. Can I give a number out? Is that okay?
+I am. Let me just mention for anybody that wants to actually get The Gulf Breeze Prophecies, which I co wrote with Vance, or my book The Millennium Factor. Can I give a number out? Is that okay?
 
 [01:06:16] Art Bell:  
 Of course.
 
 [01:06:17] Sean David Morton:  
-The telephone number is 310-217-7579. That's 310-217-7579. And I have the Delphi Associates newsletter, which you can subscribe to. Twelve issue subscription. We've also got the Millennium Factor, which I wrote, and then of course the Gulf Breeze Prophecies, which has Vance's predictions and prophecies. That was written in '93, and then my book was written in nineteen
+The telephone number is 310-217-7579. That's 310-217-7579. And I have the Delphi Associates newsletter, which you can subscribe to. Twelve issue subscription. We've also got The Millennium Factor, which I wrote, and then of course The Gulf Breeze Prophecies, which has Vance's predictions and prophecies. That was written in '93, and then my book was written in nineteen
 
 [01:06:45] Art Bell:  
 By the way, you have reviewed Sean's prophecies, Vance's prophecies, and how? What is his percentage of success?
@@ -2928,7 +2928,7 @@ And that's exactly what the coroner found was Koresh and his main band were all 
 All right, Sean, we're out of time. Okay. One more time, give them your phone number.
 
 [03:25:50] Sean David Morton:  
-Okay, just to wrap up, my telephone number is 310-217-7579. It's PRI, the Prophecy Research Institute for the Delphi Associates newsletter, the Millennium Factor, or the Gulf Breeze Prophecies. You can write to PRI at 2207 Hermosa Avenue, H E R M O S A, Hermosa Beach, California 90254. Art, you're a prince. Thank you so much for having me. I know I was only supposed to be on for like 20 minutes, and I really appreciate you having me on the show.
+Okay, just to wrap up, my telephone number is 310-217-7579. It's PRI, the Prophecy Research Institute for the Delphi Associates newsletter, The Millennium Factor, or The Gulf Breeze Prophecies. You can write to PRI at 2207 Hermosa Avenue, H E R M O S A, Hermosa Beach, California 90254. Art, you're a prince. Thank you so much for having me. I know I was only supposed to be on for like 20 minutes, and I really appreciate you having me on the show.
 
 [03:26:19] Art Bell:  
 Thanks, Sean. Take care.

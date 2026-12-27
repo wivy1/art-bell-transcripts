@@ -916,7 +916,7 @@ Now, if you put all of that together and couple it to a zero-point energy, anti-
 Now, is there any way at all to follow the money, Nick? I know the black budgets are carefully protected, but I wonder-you can always get something if you can follow the money, right?
 
 [01:20:23] Nick Cook:  
-Absolutely. Well, follow the money was one of my kind of key guiding tenets when I wrote the Hunt for Zero Point. And there are periods of time when you can follow the money. The World War Two period was one of them. But, well, as you know, in the black world, that money is essentially unaccountable.
+Absolutely. Well, follow the money was one of my kind of key guiding tenets when I wrote The Hunt for Zero Point. And there are periods of time when you can follow the money. The World War Two period was one of them. But, well, as you know, in the black world, that money is essentially unaccountable.
 
 [01:20:46] Art Bell:  
 Right.
@@ -1627,7 +1627,7 @@ Thank you.
 Great, Mr. Cook. Had you ever met Thomas Bearden, and what do you think of his work and what do you think of his MEG?
 
 [02:44:21] Nick Cook:  
-I haven't met Tom Bearden, but we have been in some dialogue over the years. As you may or may not know, I mention Tom Bearden's MEG at the end of the Hunt for Zero Point. The significance of it at the time I wrote about the MEG was that the U.S. Patent Office had just accepted a patent application on it, and as I'm sure you know, the Patent Office is very leery about accepting patents on devices that are either so-called free energy devices or perpetual motion machines. So the mere fact that they accepted that patent for Tom Bearden's MEG device struck me as extremely significant. The pity is, is that since then we haven't seen any commercially derived hardware stemming from that theoretical breakthrough. I hope that it's coming. I understand that it's been bogged down as much by commercial differences between the partners involved in that venture. But I'm certainly involved in discussions with people like Tom, who have developed similar devices. So I know that they're out there, and I think Tom Bearden's doing great work. And I hope you know that his MEG achieves the success that it deserves.
+I haven't met Tom Bearden, but we have been in some dialogue over the years. As you may or may not know, I mention Tom Bearden's MEG at the end of The Hunt for Zero Point. The significance of it at the time I wrote about the MEG was that the U.S. Patent Office had just accepted a patent application on it, and as I'm sure you know, the Patent Office is very leery about accepting patents on devices that are either so-called free energy devices or perpetual motion machines. So the mere fact that they accepted that patent for Tom Bearden's MEG device struck me as extremely significant. The pity is, is that since then we haven't seen any commercially derived hardware stemming from that theoretical breakthrough. I hope that it's coming. I understand that it's been bogged down as much by commercial differences between the partners involved in that venture. But I'm certainly involved in discussions with people like Tom, who have developed similar devices. So I know that they're out there, and I think Tom Bearden's doing great work. And I hope you know that his MEG achieves the success that it deserves.
 
 [02:45:43] Caller 19:  
 Thank you.

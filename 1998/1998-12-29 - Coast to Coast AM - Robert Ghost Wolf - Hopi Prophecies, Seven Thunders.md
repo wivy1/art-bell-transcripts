@@ -853,7 +853,7 @@ And we're putting out a newsletter so that because there's so much that the only
 What's the name of the newsletter?
 
 [01:13:22] Robert Ghost Wolf:  
-It's called the Wolf Report.
+It's called The Wolf Report.
 
 [01:13:23] Art Bell:  
 The Wolf Report. Good.
@@ -2340,7 +2340,7 @@ All right, we're woefully short on time. His final question was about safe haven
 Well, to use old Indian wisdom, head east, young man.
 
 [03:24:05] Art Bell:  
-Is that old Indian wisdom? All right. Well, listen. We've come to the end of another one. I want to get it out for you one more time. You have a newsletter now that's brand new called the Wolf Report, and you can get it by calling one of two numbers: either 1-800-905-8367. That's 1-800-905-8367, or area code 509-465-1606. That's 509-465-1606. Robert, as always, it has been a great pleasure. Only shadowed by the sad occurrence with Speaking Wind, may he rest in peace. Thank you, my friend. We'll do it again.
+Is that old Indian wisdom? All right. Well, listen. We've come to the end of another one. I want to get it out for you one more time. You have a newsletter now that's brand new called The Wolf Report, and you can get it by calling one of two numbers: either 1-800-905-8367. That's 1-800-905-8367, or area code 509-465-1606. That's 509-465-1606. Robert, as always, it has been a great pleasure. Only shadowed by the sad occurrence with Speaking Wind, may he rest in peace. Thank you, my friend. We'll do it again.
 
 [03:24:56] Robert Ghost Wolf:  
 Okay.

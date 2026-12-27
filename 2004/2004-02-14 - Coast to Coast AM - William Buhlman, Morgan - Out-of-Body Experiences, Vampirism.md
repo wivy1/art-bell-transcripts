@@ -3106,10 +3106,10 @@ I've got you. All right, listen. Hold on. We're at a break point. I'll bring you
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:28] Art Bell:  
-You're going home, maybe not maybe, but eventually we're all going home, and maybe that's what that experience is kind of like, kind of like going home. We're talking about out of body, the ability of you, everybody, if you want to, to go out of your body. Yes, it can be done. Once again, William Buhlman, who again, folks, has written two books. So if you want to know more, it's the obvious way: the Secret of the Soul and his latest, I guess, Adventures Beyond the Body. Is that correct?
+You're going home, maybe not maybe, but eventually we're all going home, and maybe that's what that experience is kind of like, kind of like going home. We're talking about out of body, the ability of you, everybody, if you want to, to go out of your body. Yes, it can be done. Once again, William Buhlman, who again, folks, has written two books. So if you want to know more, it's the obvious way: The Secret of the Soul and his latest, I guess, Adventures Beyond the Body. Is that correct?
 
 [02:33:11] William Buhlman:  
-Oh, the Secret of the Soul
+Oh, The Secret of the Soul
 
 [02:33:12] Art Bell:  
 Is the latest,
@@ -3118,7 +3118,7 @@ Is the latest,
 Most recent.
 
 [02:33:14] Art Bell:  
-Okay, that's it. Boy, what a great title, the Secret of the Soul. I mean, is that is that? Do you think that's descriptive of what's in that book, The Secret of the Soul?
+Okay, that's it. Boy, what a great title, The Secret of the Soul. I mean, is that is that? Do you think that's descriptive of what's in that book, The Secret of the Soul?
 
 [02:33:26] William Buhlman:  
 I think it is. It's that's exactly what it's about. I think OBEs is a direct path to the soul.

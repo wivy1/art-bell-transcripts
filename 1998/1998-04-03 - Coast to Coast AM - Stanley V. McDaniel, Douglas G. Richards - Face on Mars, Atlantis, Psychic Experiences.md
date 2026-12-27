@@ -1127,7 +1127,7 @@ That and the Atlantis book, Mysteries of Atlantis Revisited, are there, and then
 Okay.
 
 [02:23:26] Douglas G. Richards:  
-800-333-4499, and can probably order either of my books, either the Psychic Quest or Mysteries of Atlantis Revisited, through ARE.
+800-333-4499, and can probably order either of my books, either The Psychic Quest or Mysteries of Atlantis Revisited, through ARE.
 
 [02:23:37] Art Bell:  
 Okay, that is a I take it a daytime during the week answered number or what?
