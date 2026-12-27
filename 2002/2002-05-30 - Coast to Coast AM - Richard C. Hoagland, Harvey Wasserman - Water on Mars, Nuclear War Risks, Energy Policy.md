@@ -2044,7 +2044,7 @@ There is plenty of evidence to show that.
 No, I'm sorry. The Encyclopedia Britannica, and Karl- written by Karl Z. Morgan, the founder of the health physics profession, has put forward that there is no dose of radiation that can proven to be safe for any and all human beings. And the reason for this, by the way, is the unborn. There is no dose of radiation that cannot help but affect an embryo in the uterus, and you'll never find- that's why pregnant women cannot be X-rayed even once. And- and so certainly no, the whole planet will not die as a result of a nuclear exchange between India and Pakistan. But on the other hand, the radiation will go everywhere, and some of it will affect some of the people all the way from Chicago and Texas to New York and California. And- and that's just the way it is.
 
 [02:05:26] Caller 1 (Brian):  
-Yes, but I mean, what you're saying, what you're saying is that if- if one particulate, you know, if one nucleus of strontium ninety shows up in Chicago, you are claiming that that's going to lead to someone's death.
+Yes, but I mean, what you're saying, what you're saying is that if- if one particulate, you know, if one nucleus of strontium-90 shows up in Chicago, you are claiming that that's going to lead to someone's death.
 
 [02:05:34] Harvey Wasserman:  
 Well, it's not going to be one. It's going to be more than one, and there will be enough to go into people's lives.

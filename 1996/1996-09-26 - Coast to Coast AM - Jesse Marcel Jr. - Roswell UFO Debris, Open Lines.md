@@ -2313,7 +2313,7 @@ And he wrote a book called Magnetic Current. Never was published. You know, neve
 Well, he must have known something again to take it to the grave.
 
 [02:01:41] Caller 20 (Jeff):  
-Yeah. Well, the people that he got the land from originally, when he showed up, he told the owner, which was his only friend, that he discovered the. Which they interviewed, the secrets how they did the pyramids. They got the home film of him in his coral castle. And what happened to him? He put suit on, went to town one day, took himself into the hospital and died in the hospital. He had tuberculosis.
+Yeah. Well, the people that he got the land from originally, when he showed up, he told the owner, which was his only friend, that he discovered the. Which they interviewed, the secrets how they did the pyramids. They got the home film of him in his Coral Castle. And what happened to him? He put suit on, went to town one day, took himself into the hospital and died in the hospital. He had tuberculosis.
 
 [02:02:08] Art Bell:  
 Really?

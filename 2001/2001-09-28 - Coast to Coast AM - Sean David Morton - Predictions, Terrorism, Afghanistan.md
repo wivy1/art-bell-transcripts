@@ -1100,7 +1100,7 @@ Yeah, the vig or the Ponzi or whatever.
 The Ponzi. That's right.
 
 [01:47:56] Sean David Morton:  
-But the eleventh coin, which is the payment, the beginning of the Babylonian system- is forbidden. I mean, expressly by God in the Old Testament. It's forbidden by Moses. I mean, there's a reason why Jesus drove the money changers out of the temple. Of course, Muhammad strictly forbids it, and they practice no interest banking in Iran or any of the fundamentalist countries. Now, here's what's interesting, though. Here's the caveat: is that if you were a Hebrew or a Muslim, you could loan money at interest to an infidel, to somebody who was not of your race or not of your religion, because it was considered a way to enslave that person by loaning them money at interest. So here they build the Tower of Babel, and the Lord comes along, and scatters them over the surface of the whole country, and they abandon the building of the city. They therefore call it's named Babel, which means confusion, because it was there that the Lord confused the designs of the country, and thus from there the Lord scattered them all over the surface of the land, and that's directly out of Genesis chapter 11. Right. Now here's the creepy part that really freaks me out is I'm looking at it going, okay, the land of Shinar is where the first tower of Babel was built, and I thought, well, what does Shinar mean? And I get out an Aramaic Strong's Concordance of the Bible, and anybody out there who's a Bible fiend can you know look this up themselves. And I looked up the word Shinar. You know what Shinar actually means in ancient Aramaic?
+But the eleventh coin, which is the payment, the beginning of the Babylonian system- is forbidden. I mean, expressly by God in the Old Testament. It's forbidden by Moses. I mean, there's a reason why Jesus drove the money changers out of the temple. Of course, Muhammad strictly forbids it, and they practice no interest banking in Iran or any of the fundamentalist countries. Now, here's what's interesting, though. Here's the caveat: is that if you were a Hebrew or a Muslim, you could loan money at interest to an infidel, to somebody who was not of your race or not of your religion, because it was considered a way to enslave that person by loaning them money at interest. So here they build the Tower of Babel, and the Lord comes along, and scatters them over the surface of the whole country, and they abandon the building of the city. They therefore call it's named Babel, which means confusion, because it was there that the Lord confused the designs of the country, and thus from there the Lord scattered them all over the surface of the land, and that's directly out of Genesis chapter 11. Right. Now here's the creepy part that really freaks me out is I'm looking at it going, okay, the land of Shinar is where the first Tower of Babel was built, and I thought, well, what does Shinar mean? And I get out an Aramaic Strong's Concordance of the Bible, and anybody out there who's a Bible fiend can you know look this up themselves. And I looked up the word Shinar. You know what Shinar actually means in ancient Aramaic?
 
 [01:49:16] Art Bell:  
 No.
@@ -1112,7 +1112,7 @@ It means bush land.
 Oh. Does it really? Bush land.
 
 [01:49:23] Sean David Morton:  
-So the tower of Babel was built in bush land, and now guess who's president of the United States?
+So the Tower of Babel was built in bush land, and now guess who's president of the United States?
 
 [01:49:29] Art Bell:  
 Wow.

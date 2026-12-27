@@ -62,10 +62,10 @@ Art.
 Yes.
 
 [00:25:01] Caller 3 (Charlie):  
-Oh, okay. This is Charlie in Juarez.
+Oh, okay. This is Charlie in Juárez.
 
 [00:25:04] Art Bell:  
-Juarez.
+Juárez.
 
 [00:25:05] Caller 3 (Charlie):  
 Mexico.
