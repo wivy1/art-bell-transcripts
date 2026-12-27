@@ -2179,7 +2179,7 @@ They're no longer enrolled as psychology students, and after that, we have no re
 Oh man, what a story! How many times have you lost time?
 
 [02:05:41] Caller 27:  
-Probably ten.
+Probably 10.
 
 [02:05:44] Art Bell:  
 Do you have any pills left?

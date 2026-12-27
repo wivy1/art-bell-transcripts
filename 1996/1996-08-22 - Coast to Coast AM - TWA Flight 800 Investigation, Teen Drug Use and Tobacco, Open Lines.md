@@ -2161,10 +2161,10 @@ Oh, I agree. But I was never educated about a lot of things in my life by my par
 How many times have you done LSD?
 
 [02:37:09] Caller 30 (Chief Full of Reality and Humor):  
-Oh, probably a thousand.
+Oh, probably 1,000.
 
 [02:37:12] Art Bell:  
-Thousand times.
+1,000 times.
 
 [02:37:12] Caller 30 (Chief Full of Reality and Humor):  
 And

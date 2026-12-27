@@ -1024,7 +1024,7 @@ Gushing from above, Yeshua was my mighty name, and the clouds rejoiced.
 That's also on my website too.
 
 [01:50:48] Art Bell:  
-That's incredible. Right, gentlemen. Listen, we're at a break. When we come back, we'll pick up from this point, and we'll let Grant plug what he would like to plug if he has a book. He's written seventeen. He ought to have one, huh? I'm Art Bell.
+That's incredible. Right, gentlemen. Listen, we're at a break. When we come back, we'll pick up from this point, and we'll let Grant plug what he would like to plug if he has a book. He's written 17. He ought to have one, huh? I'm Art Bell.
 
 [01:53:25] Jim Chenevey:  
 CBS News. I'm Jim Chenevey. President Bush en route to Brussels and a gathering of NATO ministers. CBS News correspondent Mark Knoller reports.
