@@ -1394,10 +1394,22 @@ Yeah, that's an interesting idea.
 Okay, so Jim, how was DMT?
 
 [02:19:47] Jim Elvidge:  
-Well, boy, I probably shouldn't have even said that, but I guess you know now that the cat's out of the bag. I basically, it's kind of the way it's described. You know, the reality that I was able to observe visually completely went away, and a new one took its place. And the one that took its place was very fractal. It was beautiful. It was unfolding colors, flowers. You know, geometrical patterns like fractal patterns, and but at the same time, I was fully conscious. I mean, I could hear what was happening around me. I could hear people moving around in the room. I knew exactly what was going on. All I had to do was get past the two minutes or three minutes that this experience took, and then I was just back to where I was before. So it was really an interesting idea. And there was somebody who wrote a paper on this. I think the guy's name was Gallimore, if I remember, where he looked at the patterns in the brain on DMT and not on DMT. By the way, DMT is other than sugar, fructose or glucose, it's the one thing that passes through the blood-brain barrier, so it's like your brain craves this as much as it craves this one other chemical, glucose, that it gets its nourishment from. So it occurs naturally; it occurs naturally in the brain, and you know, it's a mystery that some people say it changes the channel of your perception. Others say that is just hallucinatory. It's hard to say. What I really wanted to do was see an entity.
+Well, boy, I probably shouldn't have even said that, but I guess you know now that the cat's out of the bag. I basically, it's kind of the way it's described. You know, the reality that I was able to observe visually completely went away, and a new one took its place. And the one that took its place was very fractal. It was beautiful. It was unfolding colors, flowers. You know, geometrical patterns like fractal patterns, and but at the same time, I was fully conscious. I mean, I could hear what was happening around me. I could hear people moving around in the room. I knew exactly what was going on. All I had to do was get past the two minutes or three minutes that this experience took, and then I was just back to where I was before. So it was really an interesting idea. And there was somebody who wrote a paper on this. I think the guy's name was Gallimore, if I remember, where he looked at the patterns in the brain on DMT and not on DMT. By the way, DMT is other than sugar, fructose or glucose, it's the one thing that passes through the blood-brain barrier, so it's like your brain craves this as much as it craves this one other chemical, glucose, that it gets its nourishment from. So it occurs naturally; it occurs naturally in the brain, and you know, it's a mystery that some people say it changes the channel of your perception. Others say that is just hallucinatory. It's hard to say.
 
 [02:21:28] Art Bell:  
-Did you feel any- Right. I - no, look. I understand why you tried it. Did you come away with any insights? Did any channels get flipped?
+Did you-
+
+[02:21:29] Jim Elvidge:  
+What I really wanted to do was see an entity.
+
+[02:21:29] Art Bell:  
+Did you feel any- Right. I-
+
+[02:21:32] Jim Elvidge:  
+I didn't.
+
+[02:21:32] Art Bell:  
+No, look. I understand why you tried it. Did you come away with any insights? Did any channels get flipped?
 
 [02:21:39] Jim Elvidge:  
 Not really, to be honest. And I was with somebody who actually did experience other entities. They talk about machine elves and these kinds of things.

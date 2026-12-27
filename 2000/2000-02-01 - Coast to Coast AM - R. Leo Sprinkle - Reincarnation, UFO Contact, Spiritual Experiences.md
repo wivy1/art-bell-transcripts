@@ -323,10 +323,10 @@ You know the movie we were talking about that I have so much respect for. That w
 No, I haven't seen the movie. I've heard about it.
 
 [00:40:57] Art Bell:  
-You should go and see that really soon. Believe me. I
+You should go and see that really soon. Believe me.
 
 [00:41:03] R. Leo Sprinkle:  
-Understand. It's a good one.
+I understand it's a good one.
 
 [00:41:03] Art Bell:  
 Yeah, it's a good one. Did you hear the little commercial that just ran about seeing people who are dead?
@@ -667,7 +667,13 @@ So then, you don't disagree that there may be some races that are not necessaril
 Oh yes. That don't have our best interests in mind. Oh yeah, there are. But you see, if you look at it, just like going down the street, you can turn toward a policeman or you can turn toward a thug in the alley. And the question is, why are some people headed down the alley and why are some people walking down the street?
 
 [01:16:58] Art Bell:  
-We're at the top of this hour. Do you want to stick around, answer a few phone questions, or okay, good, stay right where you are then. Dr. Leo Sprinkle is my guest. We'll be right back. Now these are powerful words. Words of love. It's probably the most powerful thing in the universe, I suspect. Oh, my God.
+We're at the top of this hour. Do you want to stick around, answer a few phone questions?
+
+[01:17:02] R. Leo Sprinkle:  
+Sure.
+
+[01:17:02] Art Bell:  
+Or- Okay, good, stay right where you are then. Dr. Leo Sprinkle is my guest. We'll be right back. Now these are powerful words. Words of love. It's probably the most powerful thing in the universe, I suspect. Oh, my God.
 
 [01:18:45] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -756,19 +762,22 @@ I'll be seventy in August.
 Well, see that.
 
 [01:23:46] R. Leo Sprinkle:  
-We are sixty-nine. Close call.
+We are sixty-nine.
 
-[01:23:48] Art Bell:  
-Close
-
-[01:23:48] R. Leo Sprinkle:  
-Call.
+[01:23:47] Art Bell:  
+Close call. Close call.
 
 [01:23:48] Caller 1:  
 Right. Right.
 
-[01:23:50] R. Leo Sprinkle:  
-So good for you that you can talk about it.
+[01:23:50] Art Bell:  
+So-
+
+[01:23:50] Caller 1:  
+And-
+
+[01:23:51] R. Leo Sprinkle:  
+Good for you that you can talk about it.
 
 [01:23:53] Caller 1:  
 Yes, but I had something that Art Bell has spoken about many times, and that is about space travel, and you can't do it because if we have space travel, how are we going to get there, and so forth and so on. And at one time, I had a poltergeist. That's not important, but the experiences that I had were things disappearing and then coming back. And I went to UCLA and sought help from a doctor Anna, who was with Doctor Stella Morse at that time. That was in
@@ -1049,7 +1058,7 @@ Yes, Mike.
 [01:45:09] Caller 4 (Mike):  
 And I had an experience happen to where I basically made contact with a being that was completely humanoid-looking, shape everything.
 
-[01:45:18] Unknown Speaker 1:  
+[01:45:18] Art Bell:  
 Yes.
 
 [01:45:18] Caller 4 (Mike):  
@@ -1251,19 +1260,25 @@ Huh?
 So, so then there is some chance that even in the mainstream, it's not automatically
 
 [01:57:22] R. Leo Sprinkle:  
-Not automatically. In fact, some people, in my opinion, as they look back on it, they realize that being a patient for a physician or being a an ally for a psychiatrist or dealing with professional people, that they were helping the professional person learn. Now, it had kind of rough, you know, just like a child who comes up with information that the parent can't handle. But in my opinion, many professors, many scientists are confounded by what UFO experiences develop and show to them. I've often wondered if there were money available, we bring half a dozen UFO experiences together who have had information about cancer cures.
+Not automatically. In fact, some people, in my opinion, as they look back on it, they realize that being a patient for a physician or being a an ally for a psychiatrist or dealing with professional people, that they were helping the professional person learn. Now, it had kind of rough, you know, just like a child who comes up with information that the parent can't handle. But in my opinion, many professors, many scientists are confounded by what UFO experiencers develop and show to them. I've often wondered if there were money available, we bring half a dozen UFO experiencers together who have had information about cancer cures-
 
 [01:58:08] Art Bell:  
-Do you get a lot by consultation,
+Do you get a lot by consultation?
 
 [01:58:10] R. Leo Sprinkle:  
-Or get some people together who have propulsion systems for UFOs? Sure. Usually these people have some information, but not all the information. Because if they had all the information, they'd probably be disappearing into some unknown, unknown
+Or get some people together who have propulsion systems for UFOs.
 
-[01:58:26] Art Bell:  
-Tomb. Do you do get quite a few by consultation?
+[01:58:16] Art Bell:  
+Sure.
+
+[01:58:16] R. Leo Sprinkle:  
+Usually these people have some information, but not all the information. Because if they had all the information, they'd probably be disappearing into some unknown, unknown tomb.
+
+[01:58:27] Art Bell:  
+Do you do get quite a few by consultation?
 
 [01:58:29] R. Leo Sprinkle:  
-But yes,
+But yes, uh-huh.
 
 [01:58:30] Art Bell:  
 Recommendation by others. Okay, doctor, our time is up. What a pleasure having you on the air.
@@ -1275,10 +1290,16 @@ It's been a pleasure for me. Thank you so much.
 I hope everybody runs out and grabs soul samples.
 
 [01:58:39] R. Leo Sprinkle:  
-And also a book, King of Travelers, by Ed Martin, about Jesus' lost years in India, and maybe someday Michael Robertson will get his work on lunar and solar eclipses and UFO sightings to the forefront. There are so many people. Thank you. Ed,
+And also a book, King of Travelers, by Ed Martin, about Jesus' lost years in India, and maybe someday Michael Robertson will get his work on lunar and solar eclipses and UFO sightings to the forefront. There are so many people.
+
+[01:58:53] Art Bell:  
+Thank you, Doctor.
+
+[01:58:53] R. Leo Sprinkle:  
+Thank you.
 
 [01:58:54] Art Bell:  
-Good night.
+And good night.
 
 [01:59:58] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1638,10 +1659,22 @@ Yes. Yes. Yes. Oh, all of that's true, but. the other way to think about it is t
 Doesn't that almost support my theory that that if you're interested in it, if you're open to it, that you create it?
 
 [02:16:15] Art Bell:  
-No, not necessarily. We're talking about its occurrence or its experience by a person. You're suggesting it's all within the mind. I'm saying, well, the process to get there may be within mind, but it may be as real as I said in the dreamland, open as the air you breathe.
+No, not necessarily. We're talking about its occurrence or its experience by a person. You're suggesting it's all within the mind.
+
+[02:16:26] Caller 13:  
+Yeah.
+
+[02:16:26] Art Bell:  
+I'm saying, well, the process to get there may be within mind, but it may be as real, as I said in the Dreamland open, as the air you breathe.
 
 [02:16:38] Caller 13:  
-You see, I hope it is, and I'm open to it. It just you know nothing's presented itself, and I guess I just you know I wish these aliens would just come come down and just come on, let's get it over with.
+Mm-hmm.
+
+[02:16:39] Art Bell:  
+You see?
+
+[02:16:40] Caller 13:  
+I hope it is, and I'm open to it. It just you know nothing's presented itself, and I guess I just you know I wish these aliens would just come come down and just come on, let's get it over with.
 
 [02:16:52] Art Bell:  
 Sometimes you can't see past the nose on your face. Other times you can see for miles, miles, miles.

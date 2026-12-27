@@ -400,7 +400,7 @@ I was at the time very fascinated with the interplay of the brain and psychiatry
 [00:50:33] Art Bell:  
 Isn't it pretty strange to- I mean, what's it like to come face to face with one of these horrible murderers? What-
 
-[00:50:46] Drew Ross:  
+[00:50:49] Drew Ross:  
 What's it feel like?
 
 [00:50:49] Art Bell:  
@@ -413,10 +413,10 @@ Oh, there's definitely people that are unrepentant, and that just offer no remor
 The parole board, most likely.
 
 [00:52:04] Drew Ross:  
-Right, the parole board, or if they think that the psychiatrist or psychologist can do something to help them, that they will try to pull one over on you and act remorseful. Those are in some way for me were more chilling because they sometimes can start to get you going until you, especially if you're not observing them outside of the interview room, if you're just believing what they say to you and you don't watch how they talk-
+Right, the parole board, or if they think that the psychiatrist or psychologist can do something to help them, that they will try to pull one over on you and act remorseful. Those are in some way for me were more chilling because they sometimes can start to get you going until you, especially if you're not observing them outside of the interview room, if you're just believing what they say to you and you don't watch how they talk to-
 
 [00:52:30] Art Bell:  
-Were you the psychiatrist that would sit down with these murderers at times and trying to determine if, in fact, they were truly repentant in some way, felt differently about everything, or masking it all so they can get out there and kill again?
+Well, were you the psychiatrist that would sit down with these murderers at times and trying to determine if, in fact, they were truly repentant in some way, felt differently about everything, or masking it all so they can get out there and kill again?
 
 [00:52:48] Drew Ross:  
 Yeah, I was. I did both treatment and evaluation, and the evaluations were a whole array of evaluations, including evaluations for the insanity defense and evaluations related to sentencing, and also those that were related to whether someone who had been acquitted by reason of insanity and had been put in a secure hospital whether they were ready to be released to a lesser care setting. So the answer, simple answer to question is yes. I was a psychiatrist sitting with a person trying to make a report so that the court could make that decision.

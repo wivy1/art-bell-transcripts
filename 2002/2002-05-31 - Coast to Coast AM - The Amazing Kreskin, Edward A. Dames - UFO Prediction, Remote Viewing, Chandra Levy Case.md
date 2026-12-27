@@ -1021,10 +1021,16 @@ That's good.
 Okay. If they exist now, now we tip our hand. We show our hand.
 
 [01:16:09] Art Bell:  
-Oh,
+Oh, that's right.
 
 [01:16:09] Edward A. Dames:  
-That's right. And now everybody knows that what we have, and so they can prepare defenses against it. So it's a economically in terms of defense monies, it's a very difficult decision to make. But the the the upside is no
+And now everybody knows that what we have, and so they can prepare defenses against it. So it's a economically in terms of defense monies, it's a very difficult decision to make. But-
+
+[01:16:22] Art Bell:  
+Sure.
+
+[01:16:22] Edward A. Dames:  
+The upside is no
 
 [01:16:26] Art Bell:  
 Nuclear war.
@@ -1123,10 +1129,10 @@ And and that is what led me to suspect that maybe, you know, the guy is actually
 How the pyramids were built. Yes.
 
 [01:24:26] Edward A. Dames:  
-That I mean, I'm just hypothesizing again, and thinking that maybe he locked on to a construction method somewhere in the distant past, whether it was in Egypt or someplace else, where this method was actually used. Do
+That I mean, I'm just hypothesizing again, and thinking that maybe he locked on to a construction method somewhere in the distant past, whether it was in Egypt or someplace else, where this method was actually used.
 
 [01:24:39] Art Bell:  
-You think Ed, the Egyptians, would have had the technology or any sort of technological level that would have let them pump that kind of water for that purpose.
+Do you think, Ed, the Egyptians would have had the technology or any sort of technological level that would have let them pump that kind of water for that purpose?
 
 [01:24:51] Edward A. Dames:  
 Well, they could have used sand too, you know. Sand would have worked. It would have been a lot more, you know, a lot more. It would have been more difficult, but sand could have worked just as easily as water, especially if you're loading it with a bunch of hired help or slaves.
@@ -1342,7 +1348,13 @@ Okay, that brings up a really interesting question that I would like answered. Y
 I hope so.
 
 [01:34:57] Art Bell:  
-Is it is it well yes, but by now in all your remote viewing experience, you should know whether it is indeed possible to change outcomes or not.
+Is it-
+
+[01:34:57] Edward A. Dames:  
+I hope so.
+
+[01:34:58] Art Bell:  
+Is it- Well, yes, but by now in all your remote viewing experience, you should know whether it is indeed possible to change outcomes or not.
 
 [01:35:08] Edward A. Dames:  
 Art, if the event is very large, it appears that it can't be changed.
@@ -2159,10 +2171,10 @@ Yeah, it was a dicey, very dicey situation. In fact, that's one of the reasons I
 Caller, caller, you know from personal knowledge that Ed's scenario is sound.
 
 [02:28:34] Caller 15 (Daniel):  
-Yes. And as a kind of a follow-up, I don't know if anybody is aware that we had it all published here at in Omaha in one of the newspapers that on 9/11 the United States Air Force was sitting there doing an exercise to load all nuclear weapons on the planes and gas them up, and they were all sitting on the runways when they heard about the two towers going down. That's a very as well as all of the nuclear weapons on the missiles. We were going through a regular exercise here, and the whole world could have been in a real big tangle if somebody had decided to use all that stuff. All
+Yes. And as a kind of a follow-up, I don't know if anybody is aware that we had it all published here at in Omaha in one of the newspapers that on 9/11 the United States Air Force was sitting there doing an exercise to load all nuclear weapons on the planes and gas them up, and they were all sitting on the runways when they heard about the two towers going down. That's a very as well as all of the nuclear weapons on the missiles. We were going through a regular exercise here, and the whole world could have been in a real big tangle if somebody had decided to use all that stuff.
 
 [02:29:17] Art Bell:  
-Right. Well, I appreciate your call. Thank you very much. Actually, this may be one of the few times, Ed, that you've been able to come on my show, at least at the beginning of the show, and give what amount to comforting words to people.
+All right. Well, I appreciate your call. Thank you very much. Actually, this may be one of the few times, Ed, that you've been able to come on my show, at least at the beginning of the show, and give what amount to comforting words to people.
 
 [02:29:33] Edward A. Dames:  
 It's probably be the last time, but I'm glad I could accommodate your listeners at least for once.

@@ -368,13 +368,13 @@ Very, very massive. Right. Which means with a ship this of this design, you coul
 Okay. All right. Well, that was the question.
 
 [00:25:10] Richard C. Hoagland:  
-My problem was, you know, the idea of blowing up an A-bomb behind you and then being accelerated forward. Why wouldn't you be smashed flat? So because the pusher plate had a set of shock absorbers, and you had a cyclic shock mechanism to attenuate.
+My problem was, you know, the idea of blowing up an A-bomb behind you and then being accelerated forward. Why wouldn't you be smashed flat? So because the pusher plate had a set of shock absorbers, and you had a cyclic shock mechanism to attenuate the jolt.
 
 [00:25:26] Art Bell:  
-Well, it wouldn't be a full A-bomb going off
+Well, it wouldn't be a full A-bomb going off back there, right?
 
 [00:25:31] Richard C. Hoagland:  
-They were tiny tactical nukes, but still, you know, the concept of blowing up an atomic bomb.
+Well, they were tiny tactical nukes, but still, you know, the concept of blowing up an atomic bomb on your rear end-
 
 [00:25:35] Art Bell:  
 Are we talking about- Yeah, I know. Are we talking about a kiloton?
