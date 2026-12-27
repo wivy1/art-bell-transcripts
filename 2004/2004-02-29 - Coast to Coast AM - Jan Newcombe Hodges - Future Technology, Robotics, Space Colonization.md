@@ -770,7 +770,7 @@ One can be a cannonball. One can be a ping pong ball. They'll do exactly the sam
 Yes.
 
 [00:54:13] Jan Newcombe Hodges:  
-Let's take ten ping pong balls and duct tape them together.
+Let's take 10 ping pong balls and duct tape them together.
 
 [00:54:17] Art Bell:  
 Yes.

@@ -3157,7 +3157,7 @@ That one broke me up. I'm so sorry. Yeah, I learned to do something a long time 
 Set, oh, of course, you can separate traffic.
 
 [02:30:23] Caller 26:  
-Yes. What I do is, is I learn to do this through a certain amount of meditation and incantation, and what I can do is I can separate them just by you meditate first, and you do this over a study of a period of time. And for the Los Angeles listeners, this will be important to them. Very. I used to work in Long Beach, and I used to go over to a San Pedro area, okay. And that 405 over there is about oh ten lanes wide anyway, and I was in a hurry always because I worked the night shift.
+Yes. What I do is, is I learn to do this through a certain amount of meditation and incantation, and what I can do is I can separate them just by you meditate first, and you do this over a study of a period of time. And for the Los Angeles listeners, this will be important to them. Very. I used to work in Long Beach, and I used to go over to a San Pedro area, okay. And that 405 over there is about oh 10 lanes wide anyway, and I was in a hurry always because I worked the night shift.
 
 [02:30:54] Art Bell:  
 Sure.

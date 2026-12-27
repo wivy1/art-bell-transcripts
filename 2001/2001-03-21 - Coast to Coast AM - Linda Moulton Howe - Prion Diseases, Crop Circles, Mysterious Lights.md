@@ -1460,7 +1460,7 @@ Isn't that an extraordinary description?
 It certainly is. Yes, that's amazing, Linda. Absolutely amazing. And so, the bottom line answer to the questions that you get like this would be: there are snow circles, there are ice circles, and guess what, folks? There's even dirt circles. You remember some photographs we had some years ago, Linda?
 
 [02:43:17] Linda Moulton Howe:  
-Yes. Ed and Chris Sherwood in California went out, and it was so elaborate. It was. Remember, it had about fourteen or sixteen of these spokes coming around a circle.
+Yes. Ed and Chris Sherwood in California went out, and it was so elaborate. It was. Remember, it had about 14 or 16 of these spokes coming around a circle.
 
 [02:43:29] Art Bell:  
 I sure do.

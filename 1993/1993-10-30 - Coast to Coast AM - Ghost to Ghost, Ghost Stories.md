@@ -1856,7 +1856,7 @@ Right, and we got to the back bathroom, and I had I happened to go in first, and
 Oh yes,
 
 [02:19:48] Caller 31:  
-It had been lifted up past the doorway, and then it was like about 2 feet above the doorway, and had been tightened all. And it had like it probably had about twelve or thirteen of those latches you screw in and tighten.
+It had been lifted up past the doorway, and then it was like about 2 feet above the doorway, and had been tightened all. And it had like it probably had about 12 or 13 of those latches you screw in and tighten.
 
 [02:20:01] Art Bell:  
 Right,

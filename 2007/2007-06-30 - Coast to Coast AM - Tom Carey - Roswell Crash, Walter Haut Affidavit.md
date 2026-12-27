@@ -965,7 +965,7 @@ I sure would.
 All right, so we have actually several three crash sites.
 
 [01:43:13] Tom Carey:  
-Yes, total. Believe there. Well, one is one is what we call a body site. It wasn't a case where the craft came down and crashed again. It's just that it blew up over Brazel's sheep pasture, perhaps struck with lightning. Perhaps a malfunction of some sort.
+Yes, total. Believe there. Well, one is what we call a body site. It wasn't a case where the craft came down and crashed again. It's just that it blew up over Brazel's sheep pasture, perhaps struck with lightning. Perhaps a malfunction of some sort.
 
 [01:43:33] Art Bell:  
 Actually, I was going to additionally ask: Is there any possibility, or has it been suggested, Tom, that we may have shot it down?

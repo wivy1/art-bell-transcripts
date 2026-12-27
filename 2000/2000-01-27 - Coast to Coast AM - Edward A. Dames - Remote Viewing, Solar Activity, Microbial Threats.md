@@ -846,7 +846,7 @@ Yeah, it appears that and that's one analogy. One analogy. It's hard and cold in
 Can you tell me how this will proceed? They will. Of course, you have said they'll get much worse and much the weather much weirder, the storms much stronger. But will it culminate in some catastrophic event? Will it culminate in intervention? Will it culminate in, or will we just pass through it to another cycle of some sort?
 
 [01:10:12] Edward A. Dames:  
-I'm not sure, but it's a two pronged attack. That I am sure of. One is one is weather as a function of solar behavior, and the other is a microbial attack. So it's two pronged. The microbial attack is on plants as well as animals, so food crops. It's going after the attacker is going after our food.
+I'm not sure, but it's a two pronged attack. That I am sure of. One is weather as a function of solar behavior, and the other is a microbial attack. So it's two pronged. The microbial attack is on plants as well as animals, so food crops. It's going after the attacker is going after our food.
 
 [01:10:36] Art Bell:  
 John, I've got to say you've been rock steady, going back at least 18 months, if not more, when everybody was concerned about Y2K, and because frankly nobody knew what was going to happen with Y2K, nobody knew. Even the experts, the government experts, they didn't know.

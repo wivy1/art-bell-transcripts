@@ -982,7 +982,7 @@ He's emotionally a basket case. I mean, you take a man that has stolen this much
 Yeah.
 
 [01:06:57] Edmund Pankau:  
-A man that has spent hundreds of thousands of dollars buying ten Mercedes, buying one house for $3.5 million cash, another house for $1 million cash, and the pressure of knowing that the government is looking for him.
+A man that has spent hundreds of thousands of dollars buying 10 Mercedes, buying one house for $3.5 million cash, another house for $1 million cash, and the pressure of knowing that the government is looking for him.
 
 [01:07:13] Art Bell:  
 Yeah.

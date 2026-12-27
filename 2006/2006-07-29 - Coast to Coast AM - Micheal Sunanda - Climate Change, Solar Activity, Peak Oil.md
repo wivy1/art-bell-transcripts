@@ -1367,7 +1367,7 @@ Okay, now hydrogen atoms are so much smaller than oxygen atoms. You know they go
 Why don't we try your question? What actually is your question?
 
 [02:31:59] Caller 26:  
-Well, let's see. Let's see if you made the oxygen atoms the size of a golf or a tennis ball, and hydrogen atoms the size of a golf ball. So you put two hundred tennis balls in the deal and 400 hydrogen deals. It seems to me like they come out about level. It wouldn't be the same amount of volume, and I don't know why there's a difference in the volume.
+Well, let's see. Let's see if you made the oxygen atoms the size of a golf or a tennis ball, and hydrogen atoms the size of a golf ball. So you put 200 tennis balls in the deal and 400 hydrogen deals. It seems to me like they come out about level. It wouldn't be the same amount of volume, and I don't know why there's a difference in the volume.
 
 [02:32:27] Art Bell:  
 Okay, I wish I could answer your question, but I'm not sure that I properly understand your question. One interesting experiment I recall regarding water and electrolysis is to take. Don't do this at home, please. Don't do this because somebody's going to get hurt. Try maybe I should not even describe the. I you know what I won't do it because inevitably somebody will try it and get hurt. It is a very interesting experiment, but it involves using 110 volts of electricity. So I'll refrain. West of the Rockies, you're on the air.

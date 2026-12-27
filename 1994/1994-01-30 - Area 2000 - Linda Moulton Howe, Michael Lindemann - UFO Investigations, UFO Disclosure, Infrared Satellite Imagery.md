@@ -321,7 +321,7 @@ Right.
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:26:45] Art Bell:  
-Good evening, everybody. I'm Art Bell. This is Area 2000. Linda Moulton Howe is here in the studio with us this evening, and I've just told you, and I'll tell you again about the big, big book giveaway beginning at 9 o'clock in the morning and going until we've given away fifty of her brand new books. Glimpses of Other Realities.
+Good evening, everybody. I'm Art Bell. This is Area 2000. Linda Moulton Howe is here in the studio with us this evening, and I've just told you, and I'll tell you again about the big, big book giveaway beginning at 9 o'clock in the morning and going until we've given away 50 of her brand new books. Glimpses of Other Realities.
 
 All right, Linda. Indeed, we've got Michael Lindemann coming up in just a moment. So, go ahead. I think he's got a way of introducing himself.
 

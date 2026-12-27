@@ -1820,7 +1820,7 @@ And then I put some like corn plasters on it so the eggs wouldn't roll off, and 
 They fainted.
 
 [02:07:21] Cleve Backster:  
-They were talking to each other. You know, the first one went down, that was it, the signal went out. So I had about ten hard-boiled eggs, but one reaction when the first egg went down.
+They were talking to each other. You know, the first one went down, that was it, the signal went out. So I had about 10 hard-boiled eggs, but one reaction when the first egg went down.
 
 [02:07:28] Art Bell:  
 All right. So then the kindest thing one can do for an egg is to tell it what's coming, give it a chance to pass out, and then get its little head cracked, right?

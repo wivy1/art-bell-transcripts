@@ -959,7 +959,7 @@ And I said, "Hey, has this got anything to do with my ghost problem?" Slapped me
 Uh-huh.
 
 [00:51:39] Lawrence Notts:  
-And really trashed it up, and I said, "Do you want them- that graveyard cleaned up?" And that thing slapped me twice, right, real quick. And I said, "I can understand that." So I took seventeen truckloads of firewood out of that graveyard, made it look, took all the brush out of it, and planted pine trees around it. Made it look real nice, and put up a permanent stainless steel sign.
+And really trashed it up, and I said, "Do you want them- that graveyard cleaned up?" And that thing slapped me twice, right, real quick. And I said, "I can understand that." So I took 17 truckloads of firewood out of that graveyard, made it look, took all the brush out of it, and planted pine trees around it. Made it look real nice, and put up a permanent stainless steel sign.
 
 [00:52:07] Art Bell:  
 You did?

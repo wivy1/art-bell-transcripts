@@ -1858,7 +1858,7 @@ West of the Rockies, you're on the air with Bill McDonald. Hi.
 Hi, and good day to you, Bill. You're doing a fabulous job. I've introduced, excuse me, Colonel Wendell Stevens and some other highly placed military in the Canadian and American armed forces. I'm fifth generation armed forces, and I've been in this game a bit on the periphery for about 25 years. You're covering just about all the bases I can think, and I'd like to draw your- You didn't fly the stuff up here by helicopters. You actually tunneled up from Utah into our mountain range, and I think you've done very, very well this evening.
 
 [02:43:29] William Louis McDonald:  
-That tunnel system, according to my witnesses, runs from Cheyenne Mountain to Groom Lake, and then out to China Lake in California. And that it's the size of the 5 Freeway. It's up to ten lanes with maglev trains running in between.
+That tunnel system, according to my witnesses, runs from Cheyenne Mountain to Groom Lake, and then out to China Lake in California. And that it's the size of the 5 Freeway. It's up to 10 lanes with maglev trains running in between.
 
 [02:43:48] Art Bell:  
 Wow!

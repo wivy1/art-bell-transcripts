@@ -1287,7 +1287,7 @@ Exactly. Here's a quote. And what happened? This is from our Trends Journal. I w
 And you would think that that sentiment would be as true today with the war as it was then. So in other words, if we are attacked, you would understand the use of the very worst or best we've got, depending on how you look at it.
 
 [01:39:32] Gerald Celente:  
-But it won't do anything because you can't win a war in New Millennium warfare, and that's something again we've been writing about for years, long before the terrorist attack. And New Millennium warfare is basically these weapons of mass destruction that you could buy at wholesale prices in the early 1990s with the collapse of the former Soviet Union, and we wrote about the hundred suitcase-sized nuclear weapons. You know.
+But it won't do anything because you can't win a war in New Millennium warfare, and that's something again we've been writing about for years, long before the terrorist attack. And New Millennium warfare is basically these weapons of mass destruction that you could buy at wholesale prices in the early 1990s with the collapse of the former Soviet Union, and we wrote about the 100 suitcase-sized nuclear weapons. You know.
 
 [01:40:02] Art Bell:  
 Yeah. Do you believe they're out there?

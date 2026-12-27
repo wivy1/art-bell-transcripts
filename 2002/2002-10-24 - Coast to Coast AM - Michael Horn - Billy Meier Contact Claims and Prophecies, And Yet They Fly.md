@@ -125,7 +125,7 @@ Just click on the book.
 All right, there they are. There's the pictures.
 
 [00:11:38] Michael Horn:  
-Yeah, you see, and this is just you know if you scroll around that page and you look at the poster and you know the sounds can be downloaded from there. This is something. If people get that this is not your this is not your run-of-the-mill "I'm being contacted by the Space Brothers" stuff. There's a photo gallery there. There's a photo poster. There's a book. There's sounds. We want people to do some hard, critical work and think because this will open for us. If more human beings start to explore these things and question them and entertain the thoughts, this will bring us closer. I believe what they're trying to do is bring.
+Yeah, you see, and this is just you know if you scroll around that page and you look at the poster and you know the sounds can be downloaded from there. This is something. If people get that this is not your run-of-the-mill "I'm being contacted by the Space Brothers" stuff. There's a photo gallery there. There's a photo poster. There's a book. There's sounds. We want people to do some hard, critical work and think because this will open for us. If more human beings start to explore these things and question them and entertain the thoughts, this will bring us closer. I believe what they're trying to do is bring.
 
 [00:12:13] George Noory:  
 I tell you, they are great pictures, Michael.

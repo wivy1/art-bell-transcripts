@@ -698,7 +698,7 @@ Yes.
 JoAnn, could you elucidate on whether this was the man I think you said earlier that instructed you to seek out. Yes. Yes. You didn't go. Didn't you know? Expound on that. Could you tell a little about him?
 
 [00:49:42] Art Bell:  
-All right, sir. She can, but it's going to have to be after the break. Ladies, we're coming up to the breaks. Tight. Relax for a few moments. One more hour with JoAnn and Star and Max the Crystal Skull. There are only thirteen ancient crystal skulls in the world. JoAnn has one of them. We'll be back.
+All right, sir. She can, but it's going to have to be after the break. Ladies, we're coming up to the breaks. Tight. Relax for a few moments. One more hour with JoAnn and Star and Max the Crystal Skull. There are only 13 ancient crystal skulls in the world. JoAnn has one of them. We'll be back.
 
 [00:50:13] Art Bell:  
 Was it 20/20 or 60 Minutes? One of them went down there and exposed the Filipino healers. That's what I recall.
@@ -929,7 +929,7 @@ You mean was it a self-portrait?
 Was it a self-portrait or was it a portrait of an ideal type of the type of person who the craftsman that crafted the skull?
 
 [00:59:00] Art Bell:  
-Or are the ancient skulls the thirteen of them in the world not terrestrial in origin at all?
+Or are the ancient skulls the 13 of them in the world not terrestrial in origin at all?
 
 [00:59:08] JoAnn Parks:  
 They're not. Well, they're all believed to be terrestrial by some people, but they're all different in size and detail. There are no two alike.
