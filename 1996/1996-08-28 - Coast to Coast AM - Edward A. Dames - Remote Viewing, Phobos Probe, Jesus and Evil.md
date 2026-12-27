@@ -1400,10 +1400,10 @@ All righty. I missed your show about a week ago, and my father told me about it,
 The major, my guest right now, has said that one of the things he sees is the jet stream, in effect, coming down to the deck, producing tremendous winds on Earth.
 
 [01:55:02] Caller 14:  
-And does he know what the duration would like? Is that going to take like five years for it to happen, and then it's going to last for five years? All
+And does he know what the duration would like? Is that going to take like five years for it to happen, and then it's going to last for five years, or what?
 
 [01:55:10] Art Bell:  
-Right, that's a reasonable question.
+All right, that's a reasonable question.
 
 [01:55:12] Edward A. Dames:  
 We don't have timelines on that event. We know that it's beginning to happen now. That the jet stream is shifting southward and it's beginning to writhe like a snake, but it's also beginning to drop. And when it does, it will come close to the surface of the Earth and produce lots of microbursts and lots of very turmoil-related weather patterns, and that will really aggravate crop growing.
@@ -1448,10 +1448,22 @@ I'm in Las Vegas.
 Las Vegas. All right.
 
 [01:59:24] Caller 15 (Brenda):  
-My name is Brenda, and I have a few questions. First of all, I'd like to know if he has any opinions as far as astrology, tarot reading, and other fortune telling. And also, I'd like to know with his ability and his teaching of it, what is the ultimate purpose and goal of having and knowing that, other than to make money? All
+My name is Brenda, and I have a few questions. First of all, I'd like to know if he has any opinions as far as astrology, tarot reading, and other fortune telling. And also, I'd like to know with his ability and his teaching of it, what is the ultimate purpose and goal of having and knowing that, other than to make money?
 
 [01:59:47] Art Bell:  
-Right, not negative, really, but no, I understand. No, it's a perfectly reasonable question. First, astrology. We'll settle for just asking about astrology, the stars, the study of the stars, and their effect on human beings and behavior and so forth.
+All right.
+
+[01:59:47] Caller 15 (Brenda):  
+Not to sound negative, really, but I mean-
+
+[01:59:49] Art Bell:  
+No, I understand. No, it's a
+
+[01:59:50] Caller 15 (Brenda):  
+Okay.
+
+[01:59:51] Art Bell:  
+Perfectly reasonable question. First, astrology. We'll settle for just asking about astrology, the stars, the study of the stars, and their effect on human beings and behavior and so forth.
 
 [02:00:04] Edward A. Dames:  
 I don't know a lot about it, Art and Brenda. I've been known as a military officer to hold those things in disdain. I've gone. I've publicly made statements like that before, but those were probably naive, if not ignorant, statements. I just don't know whether there's something there or not, and I haven't looked at it personally.
