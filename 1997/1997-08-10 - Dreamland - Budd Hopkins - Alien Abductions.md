@@ -989,10 +989,16 @@ AM 1500 KSTP.
 Back now to Budd Hopkins. Budd, somebody asking you to comment on the Travis Walton abduction.  I interviewed Travis Walton and his boss, and it was one of the more interesting interviews that I've ever done. And for some odd reason, we appear to have lost Budd. So I can't ask him that until I get him back on the line. So let's see. We'll do something here and do exactly that and get him back on the line again. Such things occur, particularly and unusually occur, I might add, during programs like this because we have a special thing that locks callers in. It literally locks them in and will not allow the line to disengage. But something happened.
 
 [01:43:25] Unknown Speaker 2 (recording):  
-What could be more cutting edge than Art's unique guests or his phenomenal website? The answer: you. Now you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artwork, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art's articles as well as stories and pictures you send in. You won't want to miss a single issue. To subscribe, call 1-800-917-4278 or send $39.95, four and a little more, to P.O. Box 3130, Central Point, Oregon 97502. Send your submissions to the same address. Articles must be typed. Do not send originals of photo or art as submissions become property of CBC. Subscribe now. Call 1-800-917-4278. 1-800-917-4278.
+What could be more cutting edge than Art's unique guests or his phenomenal website? The answer: you. Now you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artwork, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art's articles as well as stories and pictures you send in. You won't want to miss a single issue. To subscribe, call 1-800-917-4278 or send $39.95, foreign a little more, to P.O. Box 3130, Central Point, Oregon 97502. Send your submissions to the same address. Articles must be typed. Do not send originals of photo or art as submissions become property of CBC. Subscribe now. Call 1-800-917-4278. 1-800-917-4278.
 
 [01:44:23] Art Bell:  
-All right, it's happened before, and now it's happened again. I have no idea how it occurs, but we were suddenly disconnected. But it's a very interesting phenomenon because I have a little mechanism here that locks a guest line in, uh huh, so that literally nothing can happen. And more times than not, when I'm doing these kinds of shows, it happens. I was asking a question that you obviously couldn't have heard.
+All right, it's happened before, and now it's happened again. I have no idea how it occurs, but we were suddenly disconnected. But it's a very interesting phenomenon because I have a little mechanism here that locks a guest line in.
+
+[01:44:39] Budd Hopkins:  
+Uh-huh.
+
+[01:44:40] Art Bell:  
+So that literally nothing can happen. And more times than not, when I'm doing these kinds of shows, it happens. I was asking a question that you obviously couldn't have heard.
 
 [01:44:49] Budd Hopkins:  
 No, I didn't.
@@ -1004,10 +1010,22 @@ I wanted you to comment if you would.
 Uh huh.
 
 [01:44:53] Art Bell:  
-I interviewed Travis Walton. I interviewed Travis Walton's boss.  I heard the whole story. They've taken lie detector tests. It's one of the more interesting, well-documented abduction cases. What did you think of it?
+I interviewed Travis Walton. I interviewed Travis Walton's boss.
+
+[01:44:57] Budd Hopkins:  
+Uh-huh.
+
+[01:44:58] Art Bell:  
+I heard the whole story. They've taken lie detector tests. It's one of the more interesting, well-documented abduction cases. What did you think of it?
 
 [01:45:07] Budd Hopkins:  
-I think it's a very solid case, and the my sense of Travis and the people with him is that they have complete integrity. This is the interesting thing to always bear in mind. These young men, some of whom don't even get along with each other now at this point, that's correct, have stayed by this story for 22 years. Now, one knows that whatever little bits of money were made out of the film and the book, which I'm sure were minuscule, everyone thinks there's huge amounts of money floating around. There isn't, but the point is, whatever small amount of money that may have been handed to some of the crew members, which would be minuscule amounts, I mean, maybe a few hundred dollars, just as a courtesy thing, as anyone would have done. Any one of those people could have gone to you know Inside Edition or hard copy or one of the tabloid shows and made a mint by exposing this if this were a hoax.
+I think it's a very solid case, and the my sense of Travis and the people with him is that they have complete integrity. This is the interesting thing to always bear in mind. These young men, some of whom don't even get along with each other now at this point-
+
+[01:45:25] Art Bell:  
+That's correct.
+
+[01:45:26] Budd Hopkins:  
+Have stayed by this story for 22 years. Now, one knows that whatever little bits of money were made out of the film and the book, which I'm sure were minuscule, everyone thinks there's huge amounts of money floating around. There isn't, but the point is, whatever small amount of money that may have been handed to some of the crew members, which would be minuscule amounts, I mean, maybe a few hundred dollars, just as a courtesy thing, as anyone would have done. Any one of those people could have gone to you know Inside Edition or hard copy or one of the tabloid shows and made a mint by exposing this if this were a hoax.
 
 [01:46:09] Art Bell:  
 I had a very difficult time getting them on the air. They really didn't want it. They don't want to.

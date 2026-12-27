@@ -1691,7 +1691,16 @@ Yeah, what is causing this? I mean, I've had this for like seven years. I can se
 Are you using lead acid batteries?
 
 [02:22:32] Caller 7 (Lady of Knik):  
-Yeah, the TBO2, right? The two six volt cap batteries. All right.
+Yeah, the TBO2, right?
+
+[02:22:33] Art Bell:  
+Oh.
+
+[02:22:34] Caller 7 (Lady of Knik):  
+The two 6-volt cap batteries.
+
+[02:22:35] Art Bell:  
+All right.
 
 [02:22:35] Gregg Braden:  
 Well, without knowing more about what's happening and without getting in, Art, in the interest of time for a long conversation. What I'm hearing sounds like a phenomenon associated with scalar kinds of technology, scalar potential being moved around in the atmosphere. And it may very well be that far north. I know there's some scalar facilities up in that part of the world, and she may be seeing some of that in her home power system.

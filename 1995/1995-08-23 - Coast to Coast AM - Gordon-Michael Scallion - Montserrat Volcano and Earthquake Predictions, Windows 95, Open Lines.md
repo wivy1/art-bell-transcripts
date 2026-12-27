@@ -2315,16 +2315,22 @@ But it only works as a regular 16 color card under Windows 95.
 Well, Windows 95 should have installed new drivers.
 
 [02:53:42] Caller 38:  
-Yeah, but didn't recognize. Didn't
+Yeah, but didn't recognize my card.
 
 [02:53:44] Art Bell:  
-Recognize your card, huh?
+Didn't recognize your card, huh?
 
 [02:53:47] Caller 38:  
 So I would recommend that people check out beforehand that they can get Windows 95 drivers for the equipment.
 
 [02:53:55] Art Bell:  
-Well. It's it'll be interesting to see how many people have the same exact problem. They supposedly had drivers that would cover about everything that's out there. Now you may be proof they don't. Thank you, thank you very much for the call, sir. Thanks. A little problem. I'm going to put that one down. I too have a video card that gives me 16 million colors. You know, two megs of video RAM. And I know I'm kind of being chicken, but I'm one of those who I'm so happy with what I've got now that it's hard to imagine I could be happier. My computers are running at the moment. You know, you get very angry at them, and it has not always been this way, but they're running very well. And so there's the old saying, "Don't fix it if it ain't broken," right? Well, it ain't broken. Nevertheless, the temptation to fix it remains. Windows 95 line, you're on the air.
+Well, it'll be interesting to see how many people have the same exact problem. They've supposedly had drivers that would cover about everything that's out there. Now you may be proof they don't. Thank-
+
+[02:54:09] Caller 38:  
+Right.
+
+[02:54:09] Art Bell:  
+Thank you very much for the call, sir. Thanks. A little problem. I'm going to put that one down. I too have a video card that gives me 16 million colors. You know, two megs of video RAM. And I know I'm kind of being chicken, but I'm one of those who I'm so happy with what I've got now that it's hard to imagine I could be happier. My computers are running at the moment. You know, you get very angry at them, and it has not always been this way, but they're running very well. And so there's the old saying, "Don't fix it if it ain't broken," right? Well, it ain't broken. Nevertheless, the temptation to fix it remains. Windows 95 line, you're on the air.
 
 [02:54:59] Caller 39:  
 Hi, Art.
@@ -2357,19 +2363,37 @@ Compaq.
 Oh, a laptop?
 
 [02:55:15] Caller 39:  
-No, no, it's a regular four standing model.
+No.
+
+[02:55:16] Art Bell:  
+No, just Compaq.
+
+[02:55:16] Caller 39:  
+It's a regular-
+
+[02:55:17] Art Bell:  
+Okay.
+
+[02:55:17] Caller 39:  
+Floor-standing model.
 
 [02:55:18] Art Bell:  
-Four eighty six. Yeah. How many megs of memory?
+486?
+
+[02:55:19] Caller 39:  
+Yeah.
+
+[02:55:20] Art Bell:  
+How many megs of memory?
 
 [02:55:22] Caller 39:  
 Sixteen.
 
 [02:55:22] Art Bell:  
-Sixteen. Okay. See, I've got eight. I haven't updated yet, but I understand it runs on eight. Oh, yeah. Yeah,
+Sixteen. Okay. See, I've got eight. I haven't updated yet, but I understand it runs on eight okay.
 
 [02:55:30] Caller 39:  
-It's doing multitasking real smooth.
+Yeah, it's doing multitasking real smooth.
 
 [02:55:32] Art Bell:  
 Yeah, that's what I've heard. Do you have a lot of applications?
@@ -2410,11 +2434,14 @@ Sure will.
 [02:56:34] Art Bell:  
 Because that's the only thing that's scaring me a little bit. We'll be right back.
 
+[02:56:38] Art Bell:  
+West of the Rockies, you're on the air.
+
 [02:56:40] Caller 40:  
-Yeah, I'm still from Sacramento. I was curious how many system operators that run bulletin boards that they're having any problems, like you know, front end, front door type thing with the Windows 95. Think about that.
+Yeah, I'm still from Sacramento. I was curious how many system operators that run bulletin boards that they're having any problems, like you know, front end, front door type thing with the Windows 95. What do you think about that?
 
 [02:56:53] Art Bell:  
-I
+I-
 
 [02:56:54] Caller 40:  
 I'm skeptical, like you.
@@ -2432,22 +2459,34 @@ Well, I know. I know. I've heard though, and this is the truth that I think it's
 That's curious because I read a lot of quick mail and stuff like that. That, that's offline mail, for people to understand what that is. But anyhow, there's a lot of articles in there of problems after problems after problems with Windows 95 that I've... And I've read nothing but problems for, you know, like system operators and stuff.
 
 [02:57:37] Art Bell:  
-Yeah, well, look, I'm with you. I'm staying with 3.11 in until I get a lot of calls saying, Art, you're crazy if you don't go to Windows 95. Yeah, I agree there. So yeah,
+Yeah, well, look, I'm with you. I'm staying with 3.11 in until I get a lot of calls saying, Art, you're crazy if you don't go to Windows 95.
+
+[02:57:45] Caller 40:  
+Yeah, I agree there.
+
+[02:57:46] Art Bell:  
+So-
 
 [02:57:47] Caller 40:  
-For multitasking, it would make sense from a user's point. But you know, if you're offering something to somebody, then you know, you I don't know. Like you said, if it's not broken, why mess with it? Like if the car engine's dirty, why clean it?
+Yeah, for multitasking, it would make sense from a user's point. But you know, if you're offering something to somebody, then you know, you I don't know. Like you said, if it's not broken, why mess with it? Like if the car engine's dirty, why clean it?
 
 [02:58:01] Art Bell:  
-Yeah, But you know, that's also a little like saying, it sure is fun driving my my 25-year-old Lincoln. car, when you could be driving a brand new, you know, whiz bang something or another. And so, you know, you got yours
+Yeah, But you know, that's also a little like saying, it sure is fun driving my my 25-year-old Lincoln. car, when you could be driving a brand new, you know, whiz bang something or another. And so, you know, you say-
 
 [02:58:19] Caller 40:  
-Backed up on tape. I got my Windows 3.1 and DOS 3.1 backed up on CD ROM.
+You got yours backed up on tape. I got my Windows 3.1 and DOS 3.1 backed up on CD ROM.
 
 [02:58:25] Art Bell:  
-Oh,
+Oh, that's-
 
 [02:58:25] Caller 40:  
-That's yeah. See, I don't worry about viruses at all. If I go down, I'm up in three hours.
+So I- yeah. See,
+
+[02:58:26] Art Bell:  
+That's even better.
+
+[02:58:26] Caller 40:  
+I don't worry about viruses at all. If I go down, I'm up in three hours.
 
 [02:58:30] Art Bell:  
 That's cool.
