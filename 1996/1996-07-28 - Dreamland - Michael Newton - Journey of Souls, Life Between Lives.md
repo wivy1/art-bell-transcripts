@@ -658,16 +658,16 @@ Yes, we talked about it a little earlier, and sometimes it's hard to put your fi
 Well, yes, but then one might presume for any given hand, no matter how you play it, the outcome will be the same.
 
 [01:02:02] Michael Newton:  
-You could argue that, but let's face it. If we're going back to the poker hand, a skilled poker player might win the hand. A poor poker player might lose the hand. So you know, a lot depends on our techniques and skills in life, and what we bring to life in the way of our past experiences. What kind of an emotional level we have in the body we've been assigned to, what kind of intellectual level. There's so many variables.
+You could argue that, but let's face it. If we're going back to the poker hand, a skilled poker player might win the hand. A poor poker player might lose the hand. So you know, a lot depends on our techniques and skills in life, and what we bring to life in the way of our past experiences. What kind of an emotional level we have in the body we've been assigned to, what kind of intellectual level. There's so many variables-
 
 [01:02:32] Art Bell:  
-All right, without
+All right, without-
 
 [01:02:33] Michael Newton:  
-Without
+When it comes to karma.
 
 [01:02:34] Art Bell:  
-Stealing from Tom Clancy, let me give you a good book title then.
+Without stealing from Tom Clancy, let me give you a good book title then.
 
 [01:02:38] Michael Newton:  
 Okay.

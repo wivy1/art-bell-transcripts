@@ -1423,19 +1423,31 @@ Well, first off, one of the main concept concepts of identity Christian is that 
 Yeah, well, okay.
 
 [01:26:06] Caller 12 (Jeff):  
-Because
+Because-
 
 [01:26:08] Art Bell:  
-Whether they are or not, how are whites supreme?
+Whether they are or not,
+
+[01:26:09] Caller 12 (Jeff):  
+Uh-huh.
+
+[01:26:10] Art Bell:  
+How are whites supreme?
 
 [01:26:11] Caller 12 (Jeff):  
-Well, I wasn't calling to get into religious discussion with you because you don't like Bible verses over the. Well,
+Well, I wasn't calling to get into religious discussion with you because you don't like Bible verses over the air.
 
 [01:26:15] Art Bell:  
-I mean, you're the one who started out with an I'm a Christian identity person. All right, so you're a white supremacist.
+Well, I mean, you're the one who started out with an I'm a Christian identity person. All right, so you're a white supremacist.
 
 [01:26:22] Caller 12 (Jeff):  
-Yes, I am. Even a skinhead. I'm a white separatist.
+Yes, I am.
+
+[01:26:23] Art Bell:  
+Even a skinhead.
+
+[01:26:24] Caller 12 (Jeff):  
+I'm a white separatist.
 
 [01:26:25] Art Bell:  
 Well, now wait a minute. Now you moved away from that one pretty quick. Either you are a white supremacist, which means you believe the white race is supreme.

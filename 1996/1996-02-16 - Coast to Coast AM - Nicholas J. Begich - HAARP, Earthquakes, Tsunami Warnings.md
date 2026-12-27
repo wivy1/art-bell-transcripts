@@ -621,22 +621,28 @@ Yeah, I kind of got a not exactly three-part question, but there's three parts i
 Well, I don't know about. All right, hold hold it right there. Hold it right there. Positive ions. I was aware of Russia's Over the Horizon radar. Ham radio operators called it the Woodpecker, a damnable thing that would mess up communications across a lot of the spectrum. I remember that, Doctor. Positive ions.
 
 [01:56:59] Nicholas J. Begich:  
-Yeah, I've not heard that before. I have heard the Woodpecker, and we referenced it in the book, and it was attributed with having had not only disturbing effects on ham radio operators, but there were reports of it also affecting behavior or the health of people, certainly. And I believe it was Eugene, Oregon, was the actual area that was experiencing that. But these transmitters that the former Soviet Union had that are still there are the ones that are referenced by John Heckscher as being similar to the HAARP program, which is you know another irony in all of this, you know, because they were attributed with having had effects on weather, on power systems in Canada, on behavior. All of it was I won't say unsubstantiated, but not as substantiated as I like to see things, as far as you know, consistently documented. But nonetheless, they were attributed with those effects shortly after those transmissions were starting to raise a lot of attention. Is when the United States entered the weather modification treaties in 1976, where we agreed with, I believe it was a little over 60 other countries, to not use weather modification weapons as weapons of war. So you know you have those correlations. We also know of the microwave beaming of the U.S. Embassy that
+Yeah, I've not heard that before. I have heard the Woodpecker, and we referenced it in the book, and it was attributed with having had not only disturbing effects on ham radio operators, but there were reports of it also affecting behavior or the health of people, certainly. And I believe it was Eugene, Oregon, was the actual area that was experiencing that. But these transmitters that the former Soviet Union had that are still there are the ones that are referenced by John Heckscher as being similar to the HAARP program, which is you know another irony in all of this, you know, because they were attributed with having had effects on weather, on power systems in Canada, on behavior. All of it was I won't say unsubstantiated, but not as substantiated as I like to see things, as far as you know, consistently documented. But nonetheless, they were attributed with those effects shortly after those transmissions were starting to raise a lot of attention. Is when the United States entered the weather modification treaties in 1976, where we agreed with, I believe it was a little over 60 other countries, to not use weather modification weapons as weapons of war. So you know you have those correlations. We also know of the microwave beaming of the U.S. Embassy that raised-
 
 [01:58:27] Art Bell:  
-Raised
+Oh, yes.
 
 [01:58:28] Nicholas J. Begich:  
-Quite quite a stir. We reference that in the book.
+Quite a, quite a stir. We reference that in the book also.
 
 [01:58:31] Art Bell:  
 All right, this was a three parter, so we better dig back into it. Go ahead, sir.
 
 [01:58:35] Caller 2 (Dennis):  
-I appreciate the time. My second part is who are these brilliant minds that that come up with such a complicated device, if you will, to do such an unwise thing, and my third is oh god! During his laps, I kind of forgot. All right.
+I appreciate the time. My second part is who are these brilliant minds that that come up with such a complicated device, if you will, to do such an unwise thing, and my third is oh god! During his lapse, I kind of forgot.
 
 [01:58:53] Art Bell:  
-Well, look. Well, answer this part. That's a good one. Yeah, that's a good one.
+All right, well, look, that's a-
+
+[01:58:54] Caller 2 (Dennis):  
+Well, let's answer this part and it'll come back.
+
+[01:58:55] Art Bell:  
+That's a good one. Yeah, that's a good one.
 
 [01:58:57] Nicholas J. Begich:  
 You know, in terms of the scientists, you know, first of all, let's be fair fair about it. In that sense, is that many of these people are very, very specialized in their work, and the way the government develops weapon systems, they do compartmentalize it in the sense that certain parts of the project are housed in various locations. Same way the Manhattan Project was built, and any other major weapons initiative is built. So, what you have on the HAARP scientists team or scientific team are predominantly atmospheric physicists, radio engineers, and engineering types building this gadget, this big device. But on the other end of the country are where they're working with the effects, biological effects of radio frequency weapons. And here in Alaska, you know, during the planning stage, they were talking about, no, they don't have any biological effects. Well, at the same time, on the other end of the country, they're getting funding based on the biological effects of pulsed radio frequency. So the scientific teams are compartmentalized and they operate under a need to know principle, where they get the information they need for their specific part, and that's what they're focused on. You know, what what we also did, one of the things we did is we sent our press releases, our initial press releases on our information to all the scientists that had addresses listed in any of the literature provided by HAARP, which involved almost 100 scientists, on the hope that if they looked at the work and looked at the whole implication of the project, maybe a few of them would come forward or step forward, or maybe even just step out of the project.

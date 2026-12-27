@@ -835,28 +835,28 @@ But you know, he was elected with 43%, if I remember correctly.
 Yeah.
 
 [01:06:19] Caller 12 (Gerhard):  
-And since then, he has only taken hits below the waterline, like NAFTA, like GATT, Somalia, Haiti, Bosnia, on and on and on. I mean, he is really damaged goods. I think that anybody could take him out, but it would be the most fun to see Pat Buchanan do it. To see those two in a debate, you know, Pat has had many, many years of experience of sitting across the table from.
+And since then, he has only taken hits below the waterline, like NAFTA, like GATT, Somalia, Haiti, Bosnia, on and on and on. I mean, he is really damaged goods. I think that anybody could take him out, but it would be the most fun to see Pat Buchanan do it. To see those two in a debate, you know, Pat has had many, many years of experience of sitting across the table from-
 
 [01:06:48] Art Bell:  
-Oh, I know.
+Oh, I know. People just like-
 
 [01:06:49] Caller 12 (Gerhard):  
-People
-
-[01:06:49] Art Bell:  
-Just like
-
-[01:06:49] Caller 12 (Gerhard):  
-People
+Hysterical-
 
 [01:06:50] Art Bell:  
-Just like Bill Clinton.
+People just like Bill Clinton.
 
 [01:06:52] Caller 12 (Gerhard):  
-From hysterical high decibel level liberals and just tearing them to shreds.
+From hysterical high decibel level liberals and just-
+
+[01:06:55] Art Bell:  
+I know.
+
+[01:06:56] Caller 12 (Gerhard):  
+Tearing them to shreds.
 
 [01:06:57] Art Bell:  
-I know,
+I know.
 
 [01:06:57] Caller 12 (Gerhard):  
 You know, it would be. I mean, I would love to see him do it, but hey, I don't care who does it.

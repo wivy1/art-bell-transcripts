@@ -889,10 +889,10 @@ That's true.
 But let me just read something that we had quoted here in our article called "The Aviary, The Aquarium, and Eschatology." And for those who don't know what eschatology is, that's just a politically correct term for the end of the world, which apparently the national security establishment, for obvious reasons, is very interested in. But anyway, we we quote here. He claims that SciTech has performed these projects to date. Now these are some of the projects that that SciTech was engaged in. He calls these things Enigma penetration, the Tunguska event, Enigma penetration, Soviet Phobos 2 spacecraft imaged anomaly that has to do with the Phobos 2 probe that went dead outside of Mars' orbit. Okay. Projected technologies, advanced deep space propulsion systems, clandestine Iraqi biological weapons facilities, a relook at the KAL flight 007 shootdown, atmospheric ozone depletion, projected consequences and remedial technologies, and the Saint Exupery crash site. And we go on to say here that Mr. Dames also made statements regarding UFOs during a phone conversation with Dan Smith. It says remote viewing of many UFO events are blocked by an external agency.
 
 [01:32:17] Art Bell:  
-Says
+Hmm.
 
 [01:32:18] Dr. Rod Lewis:  
-UFO type viewing encounters two types of entities: aliens and angels. Angels, or excuse me, aliens are more physical with quasi physical type craft. They are in trouble and need our resources, which they take. And if humans are involved, they receive mental impressions to confuse what is really going on. And this has to do with the alien abduction phenomenon. I think he's referring to this.
+Says UFO type viewing encounters two types of entities: aliens and angels. Angels, or excuse me, aliens are more physical with quasi physical type craft. They are in trouble and need our resources, which they take. And if humans are involved, they receive mental impressions to confuse what is really going on. And this has to do with the alien abduction phenomenon. I think he's referring to this.
 
 [01:32:42] Art Bell:  
 Doctor, in what area is your doctorate?

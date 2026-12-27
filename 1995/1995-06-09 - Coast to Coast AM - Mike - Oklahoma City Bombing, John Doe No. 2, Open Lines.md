@@ -1689,19 +1689,19 @@ Oh, it's been a complete news channel effort. There's been team coverages on bec
 
 As far as the investigation on number two, it's basically been Jayna, myself, and another reporter named Brad Edwards, who's a very diligent and experienced reporter. He's been working on it also, but it has been a group effort.
 
-I have employees, but to be completely honest with you, I want to keep my employees completely out of this and not put them in any
+I have employees, but to be completely honest with you, I want to keep my employees completely out of this and not put them in any possible-
 
 [02:01:51] Art Bell:  
-Possible
+Danger.
 
 [02:01:52] Mike:  
 Harm way.
 
 [02:01:52] Art Bell:  
-I- in harm's way. I want to give you a chance to respond to the people that are saying this is some big hoax, and Channel Four, and you, and Jayna, and the whole group are doing nothing but perpetrating a hoax. It's such a horrible, terrible allegation to make, and I don't believe it for one second. But what would you say to them, Mike?
+I under- in harm's way, yeah. I want to give you a chance to respond to the people that are saying this is some big hoax, and Channel Four, and you, and Jayna, and the whole group are doing nothing but perpetrating a hoax. It's such a horrible, terrible allegation to make, and I don't believe it for one second. But what would you say to them, Mike?
 
 [02:02:15] Mike:  
-I would put it this way: it's our backyard. There would be absolutely nothing for myself or the news channel to gain if it was anything but 100, something we would stand by. They're already the number one news channel in the- this area. Why would they do a hoax? They're already at number one.
+I would put it this way: it's our backyard. There would be absolutely nothing for myself or the news channel to gain if it was anything but 100% something we would stand by. They're already the number one news channel in the- this area. Why would they do a hoax? They're already at number one.
 
 [02:02:33] Art Bell:  
 And why would they put all this at risk?

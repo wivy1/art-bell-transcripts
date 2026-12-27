@@ -1854,13 +1854,10 @@ Couldn't get it all in. I mean, there
 Were oh, I know. But that has a lot of that information in there, I believe, because what I was wondering about Courtney's book and how much credence to put into it, and then when I heard Major Dames tonight say exactly what I read about the Mars stuff, especially and the way Martian civilization came to its demise.
 
 [02:31:18] Art Bell:  
-Mm
-
-[02:31:19] Art Bell:  
-Well, he said, "Think Mars," and I think that you're exactly on target. Thank you. And if he if if the major was here, he'd probably say, "What do you think he'd say? Probably say, he'd probably say, yeah, read that chapter. First time caller line, you're on the air.
+Mm-hmm. Well, he said, "Think Mars," and I think that you're exactly on target. Thank you. And if he if if the major was here, he'd probably say-what do you think he'd say? Probably say-he'd probably say, "Yeah, read that chapter." First time caller line, you're on the air. Hi.
 
 [02:31:41] Caller 8:  
-Hi. Hi. I had a question.
+Hi. I had a question.
 
 [02:31:45] Art Bell:  
 Sure. Where are you?
@@ -1869,13 +1866,13 @@ Sure. Where are you?
 Oh, this is I'm calling from San Diego.
 
 [02:31:50] Art Bell:  
-This
+All right.
 
 [02:31:50] Caller 8:  
-Is K O G O country. K
+This is KOGO country.
 
 [02:31:52] Art Bell:  
-O G O, it is. Yes, indeed.
+KOGO, it is. Yes, indeed.
 
 [02:31:54] Caller 8:  
 Yeah.

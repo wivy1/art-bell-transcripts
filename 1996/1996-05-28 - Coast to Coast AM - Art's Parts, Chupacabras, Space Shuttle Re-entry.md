@@ -2347,7 +2347,7 @@ Idaho City.
 Mm-hmm.
 
 [02:04:30] Art Bell:  
-All
+All right.
 
 [02:04:30] Caller 38:  
 And I'm a respiratory therapist, and I work nights for about five years.
