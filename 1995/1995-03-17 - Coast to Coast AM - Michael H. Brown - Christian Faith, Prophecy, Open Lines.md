@@ -971,7 +971,7 @@ I'm very, I'm very concerned about the former republics of the Soviet Union. I'm
 You know about the riots now going on.
 
 [01:31:08] Michael H. Brown:  
-When I saw that recently, I said, "Watch out," because I've been wondering about Turkey for years now, and and and we have to we have to be we have to be very wary of what could happen with these former republics of the Soviet Union, because our- when, when the Virgin Mary came to Medjugorje, it was in Yugoslavia, and in 1981 she came saying, "Peace, have peace, because if you don't, there's going to be." She implied a hideous conflict, and at the time no one paid attention because Yugoslavia looked like it was going to make the easiest transition to democracy and capitalism.
+When I saw that recently, I said, "Watch out," because I've been wondering about Turkey for years now, and and and we have to be very wary of what could happen with these former republics of the Soviet Union, because our- when, when the Virgin Mary came to Medjugorje, it was in Yugoslavia, and in 1981 she came saying, "Peace, have peace, because if you don't, there's going to be." She implied a hideous conflict, and at the time no one paid attention because Yugoslavia looked like it was going to make the easiest transition to democracy and capitalism.
 
 [01:31:46] Art Bell:  
 That's right.

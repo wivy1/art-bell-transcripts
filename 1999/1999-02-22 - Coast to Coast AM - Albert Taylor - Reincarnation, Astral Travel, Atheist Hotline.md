@@ -1597,7 +1597,7 @@ Yeah, I believe in God.
 How can you believe in God and not the devil?
 
 [01:18:17] Albert Taylor:  
-Well, because you know, a lot you know, a lot has to do with my experiences. Oh, I'll tell you the biggest thing that convinces me is my aunt. God rest her soul. Died in 1982 of cancer in Cedars-Sinai Hospital.
+Well, because you know, a lot has to do with my experiences. Oh, I'll tell you the biggest thing that convinces me is my aunt. God rest her soul. Died in 1982 of cancer in Cedars-Sinai Hospital.
 
 [01:18:34] Art Bell:  
 Right.

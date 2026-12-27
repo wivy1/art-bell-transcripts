@@ -2250,7 +2250,7 @@ Yeah, it'll be hitting everything else as soon as, I guess as soon as, you know,
 Well, I know I've got it sitting in email right now, so I'll be seeing it shortly.
 
 [02:39:16] Caller 25 (Dan the Man):  
-Oh, yeah, yeah. Well, they're connecting, well, they're connecting Vince Foster with selling espionage, or being involved in espionage with Israel. Can you believe that?
+Oh, yeah, yeah. Well, they're connecting Vince Foster with selling espionage, or being involved in espionage with Israel. Can you believe that?
 
 [02:39:29] Art Bell:  
 You know, my friend, it's to the point where I just, I accept things that I hear like this and without judgment. And I don't say, "What a bunch of baloney," or "I believe it."

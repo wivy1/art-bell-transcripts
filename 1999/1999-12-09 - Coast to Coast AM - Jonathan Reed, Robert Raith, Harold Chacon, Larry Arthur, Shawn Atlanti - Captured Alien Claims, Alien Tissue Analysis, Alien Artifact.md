@@ -2460,7 +2460,7 @@ So I went home from San Diego.
 We don't have a lot of time here,
 
 [02:51:44] Jonathan Reed:  
-So. Okay, and I when I went when I went back to where I was staying at the time, which was in Canada, I went to sleep. I got up the next day. I went out. I had breakfast. I got a newspaper, and as I was coming back to my car, a man forced me against the side of my car at gunpoint with a gun in my chest. A man in his early 30s, dressed in a jogging suit. He said nothing. He pushed me back. As he pushed me back, I grabbed the gun and I forced it away from the center of my chest, up and to my left, and it went off. Probably because I grabbed it, but it was a reaction. It was not conscious. Okay. And
+So. Okay, and I when I went back to where I was staying at the time, which was in Canada, I went to sleep. I got up the next day. I went out. I had breakfast. I got a newspaper, and as I was coming back to my car, a man forced me against the side of my car at gunpoint with a gun in my chest. A man in his early 30s, dressed in a jogging suit. He said nothing. He pushed me back. As he pushed me back, I grabbed the gun and I forced it away from the center of my chest, up and to my left, and it went off. Probably because I grabbed it, but it was a reaction. It was not conscious. Okay. And
 
 [02:52:31] Art Bell:  
 And then what?

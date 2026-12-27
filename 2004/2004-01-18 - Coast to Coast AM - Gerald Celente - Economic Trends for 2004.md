@@ -1628,7 +1628,7 @@ So anyway, that's how I look at things, and that's why when I say I'm a politica
 In those kind of conditions, though, as I say, you're right up at a Mad Max point anyway. So I guess you better also have guns.
 
 [02:04:31] Gerald Celente:  
-Exactly. You know, I'm not, you know, I'm not opposed to that stuff. Look, I'm also, I also teach close combat martial arts. I've been in it for over 20 years.
+Exactly. You know, I'm not opposed to that stuff. Look, I'm also, I also teach close combat martial arts. I've been in it for over 20 years.
 
 [02:04:48] Art Bell:  
 That's all in all, you have forecasted an awfully, awfully bleak. I mean, wouldn't you have rather been a trends guy right after the Second World War when you could have said, hey, you know, things are gonna get great. There's gonna be jobs and industrial revolution, and you know, said that kind of stuff instead of what you're saying today.

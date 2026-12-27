@@ -794,7 +794,7 @@ Mm-hmm. Well, and that's a very that's also a very interesting point.
 Yes, and
 
 [00:59:59] Elton Elliott:  
-It it it this entire thing, you know, it it you when you talk about creating when you talk about creating life, and one of the concerns that I have, and I come from a background, my parents were very very Christian, so I come from a very strong Christian background.
+It it it this entire thing, you know, it it you when you talk about creating life, and one of the concerns that I have, and I come from a background, my parents were very very Christian, so I come from a very strong Christian background.
 
 [01:00:17] Art Bell:  
 Then you must be challenged by just all over the place.
@@ -857,7 +857,7 @@ Right. Right. Exactly. A teraflop.
 And now, are we using this to cure cancer? Are we using it to better mankind? No. What you told me was we're using this to simulate nuclear explosions.
 
 [01:05:13] Elton Elliott:  
-Yes. Absolutely. According to articles in the New York Times and the Portland Oregonian, precisely because the computer is being designed at Intel's headquarters up here in Oregon, not too far from where I live. Yeah, I think that I think it's I think it's really fascinating that a company as wealthy as Intel. Well, you talk about corporate welfare.
+Yes. Absolutely. According to articles in the New York Times and the Portland Oregonian, precisely because the computer is being designed at Intel's headquarters up here in Oregon, not too far from where I live. Yeah, I think that I think it's really fascinating that a company as wealthy as Intel. Well, you talk about corporate welfare.
 
 [01:05:36] Art Bell:  
 I'm not blaming Intel.

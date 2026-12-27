@@ -1178,7 +1178,7 @@ You didn't send me the best fidget.
 Well, now it's a matter of opinion until you see them. Well, I mean,
 
 [01:26:37] Art Bell:  
-I'm going to take I'm going to take the fanciest model that you sent, and I'm going to try to go some time. In other words, I'm going to try to move in time.
+I'm going to take the fanciest model that you sent, and I'm going to try to go some time. In other words, I'm going to try to move in time.
 
 [01:26:47] Caller 12 (Mr. Fidget):  
 Okay.

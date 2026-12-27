@@ -1527,7 +1527,7 @@ Well, you know, I don't know that they did, but you know, this is again the kind
 So you're saying, could have been?
 
 [02:39:13] Nicholas J. Begich:  
-Yeah, absolutely. And you know, that's where, you know, that's where this stuff gets really tough, because without international monitoring, which means a certain level of sophistication on the part of those that are making those observations, you got to know what to look for. You know, that's where it really needs to start. And you know, some of this technology, you know, when you think about it, the idea of transferring, the way technology works, is we're very, very dependent on almost every kind of technological thing that affects our lives in the West, and our vulnerability to systems that use that as a vehicle for weapons applications is pretty-
+Yeah, absolutely. And you know, that's where this stuff gets really tough, because without international monitoring, which means a certain level of sophistication on the part of those that are making those observations, you got to know what to look for. You know, that's where it really needs to start. And you know, some of this technology, you know, when you think about it, the idea of transferring, the way technology works, is we're very, very dependent on almost every kind of technological thing that affects our lives in the West, and our vulnerability to systems that use that as a vehicle for weapons applications is pretty-
 
 [02:39:48] Art Bell:  
 Boy, you keep, weapons comes up a lot. Languishing east of the Rockies was that caller. I'm sorry, I left you on hold there too long. In Missouri, it was talking about the antennas in Missouri, right, caller? And Illinois,

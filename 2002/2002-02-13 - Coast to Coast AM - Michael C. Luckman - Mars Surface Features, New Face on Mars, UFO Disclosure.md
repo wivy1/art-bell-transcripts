@@ -1111,7 +1111,7 @@ Well, let me respond as Joan might have. I know Joan. I met her in Los Angeles. 
 Yeah, well, probably because we're not ready. We're not ready to deal with them, and it's sort of evidenced by the fact that she, you know, disinvited me. I think people are just afraid to deal with it. Some people are not. Listeners to your show, and them mostly are not.
 
 [01:15:53] Art Bell:  
-I'm not even- I'm not even a little afraid of it. I deal with it all the time. You are. You are convinced they are here, and you believe that we have not yet been officially contacted because we're not ready. Is that correct?
+I'm not even a little afraid of it. I deal with it all the time. You are. You are convinced they are here, and you believe that we have not yet been officially contacted because we're not ready. Is that correct?
 
 [01:16:09] Michael C. Luckman:  
 That's correct. But you know what would be very interesting, Art. I don't know if you're open to this, but let me just throw it out.

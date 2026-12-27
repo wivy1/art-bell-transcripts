@@ -451,7 +451,7 @@ I do have a web page.
 Do you?
 
 [00:58:53] Art Bell:  
-Yes. If you go to the if you go to the web browser, if you go to the web browser and simply enter Art Bell, it will take you right there.
+Yes. If you go to the web browser, if you go to the web browser and simply enter Art Bell, it will take you right there.
 
 [00:59:02] Stan Deyo:  
 All right. All right. Okay. Well, I'll do that, and I won't do it just now. I'll have to do it after we get off the air.

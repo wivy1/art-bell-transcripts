@@ -1435,7 +1435,7 @@ Well, frankly, you're our less developed cousins, and my understanding, at least
 Well, then you've been doing a lousy job lately.
 
 [02:00:28] Caller 12 (Six Finger):  
-Well, no, you were. Yes, things are going to happen. You really haven't endangered yourself that much. You know, if I, you know, if I let my little brother climb up a tree, yeah, maybe he'll fall out, but you know, maybe he won't. And at any rate, he'll learn how to climb the tree.
+Well, no, you were. Yes, things are going to happen. You really haven't endangered yourself that much. You know, if I let my little brother climb up a tree, yeah, maybe he'll fall out, but you know, maybe he won't. And at any rate, he'll learn how to climb the tree.
 
 [02:00:50] Art Bell:  
 I know, but we're all up on a very thin branch right now, and I can hear it creaking.

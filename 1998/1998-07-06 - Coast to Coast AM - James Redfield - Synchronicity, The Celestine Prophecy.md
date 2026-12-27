@@ -905,7 +905,7 @@ All right, and I look. I think that certainly everybody would prefer that there 
 Do you believe in a God, large God, G, who is a vengeful God?
 
 [01:29:08] James Redfield:  
-You know, I think it's no, I don't. I but I do think the structure is set so that you know, if you know, if we get into a place where a deep fear, where our actions are violent toward other people, that karma is a real thing, and that those kinds of actions have a spiritual consequence, and it doesn't come in the afterlife; it comes right here. And in terms of the quickening, I think karma is very, very rapid right now. I think if you go out and you do you negatively try to manipulate people or you try to bring them down,
+You know, I think it's no, I don't. I but I do think the structure is set so that you know, if we get into a place where a deep fear, where our actions are violent toward other people, that karma is a real thing, and that those kinds of actions have a spiritual consequence, and it doesn't come in the afterlife; it comes right here. And in terms of the quickening, I think karma is very, very rapid right now. I think if you go out and you do you negatively try to manipulate people or you try to bring them down,
 
 [01:29:50] Art Bell:  
 Comes back real quick.

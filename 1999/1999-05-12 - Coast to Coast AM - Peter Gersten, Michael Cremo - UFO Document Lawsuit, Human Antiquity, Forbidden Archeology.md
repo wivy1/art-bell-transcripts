@@ -2227,7 +2227,7 @@ That's what the evidence actually suggests to me, that, you know, I don't deny t
 Right. And what about the sons of God in Genesis 6? What's your take on that? Do you believe that they were you know genetically superior Herculean-type men from other galaxies?
 
 [02:41:15] Michael Cremo:  
-Well, you know, I, you know, I was reading a little bit recently about the whole question of giants, and you know, apparently there's some evidence that some of the early creations there by God, the sons of Seth and the Nephilim, were considered to be giants of some kind.
+Well, you know, I was reading a little bit recently about the whole question of giants, and you know, apparently there's some evidence that some of the early creations there by God, the sons of Seth and the Nephilim, were considered to be giants of some kind.
 
 [02:41:42] Caller 3:  
 Yeah, they were, yeah.

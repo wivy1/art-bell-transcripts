@@ -1829,7 +1829,7 @@ I suppose. I mean, I, you know, personally, I find some of that. You know, I mea
 Yes, but you saw some of the very same dark forces that they talk about.
 
 [02:44:44] Daniel Pinchbeck:  
-Right, which makes me even more gives me an even deeper level of understanding of why there's not really much sense in eliciting that kind of stuff. That, you know, I mean, reality itself is magic. You know, we're, you know, we're living in, you know, I mean, the Buddhists interestingly called it Maya, the world of illusion. Interestingly, that's the same name as the you know civilization of the classical Maya, who were very involved in magic and illusion. I think that what we need to do at this point is rather than kind of separating off into these kind of ceremonial magical situations, is to invest deeper in the magic that is real reality. You know if that makes any sense.
+Right, which makes me even more gives me an even deeper level of understanding of why there's not really much sense in eliciting that kind of stuff. That, you know, I mean, reality itself is magic. You know, we're living in, you know, I mean, the Buddhists interestingly called it Maya, the world of illusion. Interestingly, that's the same name as the you know civilization of the classical Maya, who were very involved in magic and illusion. I think that what we need to do at this point is rather than kind of separating off into these kind of ceremonial magical situations, is to invest deeper in the magic that is real reality. You know if that makes any sense.
 
 [02:45:23] Art Bell:  
 I think so. First-time caller line, you're on the air with Daniel Pinchbeck. Hi.

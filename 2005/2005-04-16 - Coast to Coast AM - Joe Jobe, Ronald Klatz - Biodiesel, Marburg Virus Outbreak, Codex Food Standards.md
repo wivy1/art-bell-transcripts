@@ -1261,7 +1261,7 @@ Well,
 Do you?
 
 [01:54:33] Ronald Klatz:  
-Not offhand, no. You know, it's certainly it's not even it's not even a discussion point. You know, around coffee after these conferences are over, no one's looking at that.
+Not offhand, no. You know, it's certainly it's not even a discussion point. You know, around coffee after these conferences are over, no one's looking at that.
 
 [01:54:45] Art Bell:  
 Good.

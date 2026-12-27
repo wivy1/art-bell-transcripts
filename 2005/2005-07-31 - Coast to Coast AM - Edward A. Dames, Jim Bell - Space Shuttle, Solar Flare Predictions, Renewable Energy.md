@@ -2396,7 +2396,7 @@ Well, no, I agree with you because the way I looked at it was, you know, because
 Well, congratulations.
 
 [02:21:08] Jim Bell:  
-And I didn't, you know, I didn't really, you know, I didn't really register because I was 10 years old, but I remember all the, you know, it kind of impressed me with the adults.
+And I didn't, you know, I didn't really register because I was 10 years old, but I remember all the, you know, it kind of impressed me with the adults.
 
 [02:21:15] Art Bell:  
 Well, yes, but some leaders like Steven Greer are saying yes, it's real. Now you've seen it with your own eyes, so you might even say yes, it's real.

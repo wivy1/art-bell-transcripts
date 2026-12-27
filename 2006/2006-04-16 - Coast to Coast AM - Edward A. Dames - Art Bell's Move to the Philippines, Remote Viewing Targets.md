@@ -2222,7 +2222,7 @@ Mine or the unit's?
 Or either one.
 
 [02:16:47] Edward A. Dames:  
-There's a there's a number there's a number of operations in the unit that will never be made public because it gives away operatives. But I think let me give you one of my favorite. It's one of my favorite, and it's attributable really to Mel Riley and to Joe McMoneagle. They they could not we could not figure out how a certain KGB agent we knew he was KGB, but we needed the goods on this guy operating out of a certain country's embassy. How he was communicating with Moscow, we couldn't figure it out. Nobody, CIA couldn't do it, so they gave the task to the remote viewing unit, the psychic spy unit.
+There's a number of operations in the unit that will never be made public because it gives away operatives. But I think let me give you one of my favorite. It's one of my favorite, and it's attributable really to Mel Riley and to Joe McMoneagle. They they could not we could not figure out how a certain KGB agent we knew he was KGB, but we needed the goods on this guy operating out of a certain country's embassy. How he was communicating with Moscow, we couldn't figure it out. Nobody, CIA couldn't do it, so they gave the task to the remote viewing unit, the psychic spy unit.
 
 [02:17:21] Art Bell:  
 Right.

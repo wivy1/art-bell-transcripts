@@ -988,7 +988,7 @@ What would be your reaction?
 All right, thank you, thank you, caller. What would be your reaction if the feds were moving in your county, Sheriff?
 
 [00:55:07] Joe Arpaio:  
-Well, that's a great, that's a great question, and it's hard to second guess Waco. You know, I'm an ex-fed myself after 30 years, so I know that side of the fence. Now I'm the sheriff, and I have a different hat. But let me say this: I don't think that if I was a sheriff and that occurred here, my deputies would be directing traffic. I hope you get the message on that.
+Well, that's a great question, and it's hard to second guess Waco. You know, I'm an ex-fed myself after 30 years, so I know that side of the fence. Now I'm the sheriff, and I have a different hat. But let me say this: I don't think that if I was a sheriff and that occurred here, my deputies would be directing traffic. I hope you get the message on that.
 
 [00:55:32] Art Bell:  
 I do. Do you want to give us your view, or would you rather not, on what did occur at Waco since you were with the feds yourself?

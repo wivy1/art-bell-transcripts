@@ -3422,7 +3422,7 @@ Yeah, I mean I actually agree. I think that what they should do in a situation l
 Now I've got an idea. How about this? This would be technically feasible, that the ATM on request would give you voice commands of what is being digitally read out. Now there is an idea.
 
 [02:50:26] Caller 47 (Marty):  
-That's a good, that's a good idea.
+That's a good idea.
 
 [02:50:28] Art Bell:  
 All right, listen, I'm- my show is over.

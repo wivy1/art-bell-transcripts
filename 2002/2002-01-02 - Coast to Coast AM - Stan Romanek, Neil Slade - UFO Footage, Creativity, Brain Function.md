@@ -1631,7 +1631,7 @@ And describe conversations while he is wired up to an EEG machine, showing that 
 Right.
 
 [01:45:26] Neil Slade:  
-And who can move needles with his mind? Anybody knows this guy knows, and he says, "Yes, there is a mind separate from the body and brain." So you know, until I come up with better proof, you know, I would tend to, you know, I would tend to believe someone like this.
+And who can move needles with his mind? Anybody knows this guy knows, and he says, "Yes, there is a mind separate from the body and brain." So you know, until I come up with better proof, you know, I would tend to believe someone like this.
 
 [01:45:48] Art Bell:  
 Well, the proof part is closing in. Are you? Have you become aware of the Lancet article? It's going all over the place now.

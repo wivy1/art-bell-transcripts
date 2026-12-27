@@ -56,7 +56,7 @@ The thought I had was a really scary thought that there's maybe someone out ther
 Well, they're beginning now. They're beginning now, sir, to develop an awful lot of very serious evidence about who did this. I mean, many, many suspects. Even now, I hear at the top of this hour, a material witness just arrested. They really are beginning to know conclusively who did this. Do you doubt that?
 
 [00:06:43] Caller 1:  
-No, I don't. It's just a terrible thought I had, and I, you know, like all other people's thoughts, you know, they're, you know, they're not always true. It's just something we think. What if? Can I bug you with something else, really quick?
+No, I don't. It's just a terrible thought I had, and I, you know, like all other people's thoughts, you know, they're not always true. It's just something we think. What if? Can I bug you with something else, really quick?
 
 [00:06:58] Art Bell:  
 Sure.

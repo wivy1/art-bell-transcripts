@@ -4124,7 +4124,7 @@ This is Andrew in Coupeville, Washington.
 Yes, sir.
 
 [03:45:14] Caller 30 (Andrew):  
-Hello. Hi. I'm kind of like a, you know, a newbie or a wannabe hacker, and I just kind of wondered, like, if you guys could recommend any other path, you know, besides, you know, besides getting subscriptions to 2600 and Blacklisted.
+Hello. Hi. I'm kind of like a, you know, a newbie or a wannabe hacker, and I just kind of wondered, like, if you guys could recommend any other path, you know, besides getting subscriptions to 2600 and Blacklisted.
 
 [03:45:28] Pete Shipley:  
 Okay, I've got a book you want to buy and read. This is my. I have nothing to do with this book. This is not anything that makes you make you money. Buy TCP/IP Illustrated Volumes 1, 2, and 3. Read them back to back. Okay. How do you spell that? You will be walk. You'll walk on water.

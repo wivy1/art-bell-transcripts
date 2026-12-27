@@ -1206,7 +1206,7 @@ Of course they would. Of course they would. Certainly, if you know, if it was ru
 Well, one of those areas, to some degree at least, is a lot of Europe. A lot of Europe has pretty good rail systems and transportation within cities. Paris is great; you can bop around Paris very efficiently underground on the rails.
 
 [02:03:17] James Howard Kunstler:  
-And you can get to a train station and hop on a train to Amsterdam and get to Amsterdam and take a tram into the heart of Amsterdam without ever having to get into a car and without suffering because of it. You know, people in Europe don't feel, you know, they don't feel like losers because they're getting on trains. You know, but it's obviously a different social experience. You know, you have to, you know, you have to feel that it's okay to be with other human beings acting in a civilized manner.
+And you can get to a train station and hop on a train to Amsterdam and get to Amsterdam and take a tram into the heart of Amsterdam without ever having to get into a car and without suffering because of it. You know, people in Europe don't feel, you know, they don't feel like losers because they're getting on trains. You know, but it's obviously a different social experience. You know, you have to feel that it's okay to be with other human beings acting in a civilized manner.
 
 [02:03:49] Art Bell:  
 It's true.

@@ -1677,7 +1677,7 @@ Well, I've been thinking about that too, and there are two possible answers. The
 I hadn't thought of that. In fact, that's exactly what code may suggest.
 
 [02:28:42] Whitley Strieber:  
-Yeah, well, I don't think that you know. I on the other on the other hand, the fact that it's in code means that it's obviously not intended for us in the normal way.
+Yeah, well, I don't think that you know. I on the other hand, the fact that it's in code means that it's obviously not intended for us in the normal way.
 
 [02:28:56] Art Bell:  
 Well, I don't know if I find that benign.

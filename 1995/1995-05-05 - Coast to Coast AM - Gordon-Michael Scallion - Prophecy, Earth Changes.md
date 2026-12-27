@@ -1053,7 +1053,7 @@ Would this follow the major Earth changes we've just covered? So, in other words
 It would be several states joining together, and it's mostly because of Earth changes and economic collapse, which I believe we're about to begin. I believe both those things are going to occur this year, and it's going to force states to pull their resources together, and share fire departments, share police departments, schools, things of this nature and resources, and also I believe we'll go back to a gold standard and a commodities standard as a way of commerce and-
 
 [01:39:25] Art Bell:  
-Well, we'll be- well, we'll be a much smaller country.
+Well, we'll be a much smaller country.
 
 [01:39:29] Gordon-Michael Scallion:  
 Yeah.
@@ -1074,7 +1074,7 @@ I don't know that. The visions I basically see at that time is, it's like a calm
 Right.
 
 [01:40:22] Gordon-Michael Scallion:  
-And so I think as I develop and I get more more background information and more vision, it then it prepares me for the for the next for the next series of things.
+And so I think as I develop and I get more more background information and more vision, it then it prepares me for the next series of things.
 
 [01:40:32] Art Bell:  
 All right, Gordon, that's a good place to hold it. Hold it right there. Gordon-Michael Scallion is my guest. You can order a copy of this program beginning now by calling 1-800-917-4278. That's 1-800-917-4278. We'll be right back.

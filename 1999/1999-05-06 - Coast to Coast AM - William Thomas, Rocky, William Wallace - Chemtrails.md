@@ -253,7 +253,7 @@ How's he hanging in there?
 We should all be so stoic.
 
 [00:24:03] Art Bell:  
-Yeah, yeah. I've really heard that's a rough that's a rough road. Kidney stones are a rough road. So you're his nurse, huh?
+Yeah, yeah. I've really heard that's a rough road. Kidney stones are a rough road. So you're his nurse, huh?
 
 [00:24:11] Holly Deyo:  
 Well, I can't complain about the work. Pretty good patient. I think he's already passed a couple of them, and this one they're going to give it another month to see if it will come on its own.

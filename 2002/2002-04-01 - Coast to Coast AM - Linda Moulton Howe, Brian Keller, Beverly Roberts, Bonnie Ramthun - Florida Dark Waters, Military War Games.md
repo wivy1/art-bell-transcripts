@@ -2693,7 +2693,7 @@ Hey, this is Ramadan here on Spaceship Earth.
 Yes.
 
 [02:46:32] Caller 12 (Ramadan):  
-I wanted to ask her about the Tesla thing. You think that that was a good that was a good metaphor that you said, the hand of God. You think that God might be having a hand in all this? You think there might be a lot of synchronicity to all this?
+I wanted to ask her about the Tesla thing. You think that that was a good metaphor that you said, the hand of God. You think that God might be having a hand in all this? You think there might be a lot of synchronicity to all this?
 
 [02:46:50] Bonnie Ramthun:  
 I'm a Christian. I believe God's looking over me at all times, and I pray very hard all the time. So I'm hoping he's looking out for us.

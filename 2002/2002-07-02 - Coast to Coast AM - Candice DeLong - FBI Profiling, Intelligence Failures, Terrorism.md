@@ -89,7 +89,7 @@ Okay. Anyway, I just wanted to tell you some things about the time machine.
 Yes.
 
 [00:28:19] Caller 2:  
-Well, this is kind of similar, but what do you think about this? Because a guy knew he told me about this. This is what he thinks, but it kind of makes sense to me. And anyway, anyway, I heard if if you if you travel if you travel in space, you know, and if you just keep going and going, you would end up back in like in the beginning of time.
+Well, this is kind of similar, but what do you think about this? Because a guy knew he told me about this. This is what he thinks, but it kind of makes sense to me. And anyway, anyway, I heard if you travel in space, you know, and if you just keep going and going, you would end up back in like in the beginning of time.
 
 [00:28:41] Art Bell:  
 You would end up in the beginning of time. Well, others, yeah, there's there is that there is that possibility. Yes, yeah. If you could travel fast enough, long enough, I suppose that could occur.

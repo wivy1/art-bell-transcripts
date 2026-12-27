@@ -1549,7 +1549,7 @@ I see. Do you think you have children elsewhere?
 I hope not.
 
 [02:37:14] Art Bell:  
-When you when you hear when you hear people like Dr. David Jacobs and talk about what happens during these abductions, surely you must that must give you a case of the heebie-jeebies, because.
+When you hear people like Dr. David Jacobs and talk about what happens during these abductions, surely you must that must give you a case of the heebie-jeebies, because.
 
 [02:37:28] Caller 1 (Peggy):  
 Yeah, it kind of does because I wonder if they did something with me and really I think maybe I have just one small flash of a memory where they might have I was I was like face down on a table and they may have been doing something with a probe.

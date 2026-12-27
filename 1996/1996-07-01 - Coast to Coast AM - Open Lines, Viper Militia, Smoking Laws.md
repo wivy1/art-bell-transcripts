@@ -498,7 +498,7 @@ Uh-huh. And we don't have no chupacabra up here. Is that just a thing in the sta
 Well, I know some people that are planning to capture what chupacabras have come across our southern border, and put them up there where you are.
 
 [00:50:58] Caller 8 (Paul):  
-No, I think it's - I think it's a farce, Art. I really do. It's just like I'd really like to see the proof.
+No, I think it's a farce, Art. I really do. It's just like I'd really like to see the proof.
 
 [00:51:07] Art Bell:  
 Maybe we could call it Art's farce.
@@ -2150,7 +2150,7 @@ That's right.
 And he gets all sorts of M ninety, well, not M nineties, like black caps and stuff.
 
 [02:14:01] Art Bell:  
-Oh, I haven't had a oh, I haven't had a good M eighty or ninety in a long time.
+Oh, I haven't had a good M eighty or ninety in a long time.
 
 [02:14:05] Caller 36 (Ethan):  
 Oh, we do them every year because his dad, when he was a little boy, did them all the time, so he still has a whole bunch left.
