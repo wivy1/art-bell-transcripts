@@ -696,9 +696,7 @@ I mentioned Chicago earlier because I know that's where you are, isn't it?
 Well, thanks, Art. Send everyone to my home, why don't you?
 
 [01:14:01] Art Bell:  
-You're in Chicago.
-
-You're in Chicago, right?
+You're in Chicago. You're in Chicago, right?
 
 [01:14:03] Ronald Klatz:  
 Yeah.

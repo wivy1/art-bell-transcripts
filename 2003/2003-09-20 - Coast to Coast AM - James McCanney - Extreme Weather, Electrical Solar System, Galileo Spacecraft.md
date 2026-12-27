@@ -205,9 +205,7 @@ Thank you.
 Right, take care. Now he's right. I just heard about the RF tagging thing. It is new, and that's kind of worrisome. If misused, that's always the hitch and the gitch with technology, isn't it? There is a powerful new technology, and it can be used for good or evil. Right? That's most technology, and most new powerful technology can be used for good or evil. East of the Rockies, you're on the air, Coast to Coast AM with Art Bell. Hi.
 
 [00:35:16] Caller 4 (Caleb):  
-Hello, Art.
-
-My name is Caleb. I'm calling from Birmingham, Alabama. I'm listening to you on 960 WERC, and I'm sorry, I'm kind of a little nervous.
+Hello, Art. My name is Caleb. I'm calling from Birmingham, Alabama. I'm listening to you on 960 WERC, and I'm sorry, I'm kind of a little nervous.
 
 [00:35:26] Art Bell:  
 Are you? Well, relax. Your telephone line, though, is kind of bad. It's crackling and crunching. Oh. Anyway, Birmingham. Okay. Well, welcome. What's up?

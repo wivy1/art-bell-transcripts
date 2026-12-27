@@ -2673,9 +2673,7 @@ Oh, I agree with that,
 And and and say that I love your show. I've been working the swing shift here in Eugene, Oregon. This is Mike, by the way, and I've been since I've been working the swing shift. I've been listening to the show, and I just love it.
 
 [02:21:52] Art Bell:  
-Well,
-
-It passes the hours, doesn't it?
+Well, it passes the hours, doesn't it?
 
 [02:21:54] Caller 15 (Mike):  
 Oh, it surely does. Yeah, it's a great spot in my insomnia.

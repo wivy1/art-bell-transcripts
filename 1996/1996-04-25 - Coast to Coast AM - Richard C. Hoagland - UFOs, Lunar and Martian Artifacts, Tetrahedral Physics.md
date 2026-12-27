@@ -325,9 +325,7 @@ Yeah, and we have more than one example of this kind of redundant redundancy of 
 But the objects we're talking about, 20 miles or more above the surface of the moon, it's just-it's impossible. It seems that the astronauts-is there any way that the astronauts could not have seen these objects?
 
 [00:34:47] Richard C. Hoagland:  
-No, there's no way.
-
-Simple answer is no.
+No, there's no way. Simple answer is no.
 
 [00:34:50] Art Bell:  
 There's no trick of light, nor the fact that they were basically a nearly clear, made of glass. Nothing
@@ -2291,9 +2289,7 @@ No. No. Well, before we cut this channel off, it depends on what you mean by ind
 It had particulation, which said that it had not been to this solar system previously. So, due to the fact that it was not near this sun,
 
 [02:27:58] Richard C. Hoagland:  
-No, not quite.
-
-What I said was that the reports of course corrections, as far as I can determine, are totally erroneous.
+No, not quite. What I said was that the reports of course corrections, as far as I can determine, are totally erroneous.
 
 [02:28:07] Caller 6:  
 Right. Okay.

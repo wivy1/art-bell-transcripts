@@ -94,9 +94,7 @@ Well, if you don't have homogeneity, that is, if you don't have a shared history
 Well, what? How do you delineate between the values? In other words, black people mixing with white people, mixing with Hispanics and Asians, and so forth and so on. How are the values so very different because of the skin color?
 
 [00:14:33] William Pierce:  
-Well,
-
-You know, the values that we have are a product of our history and our genes, and the people who made up this country, or who made up, let's say, white society in this country, had at least a reasonably common background. We all came from Europe. We all went through similar experiences and similar environments over tens of thousands of years, before we came to this country, conquered it, settled it, and began building a new civilization here.
+Well, you know, the values that we have are a product of our history and our genes, and the people who made up this country, or who made up, let's say, white society in this country, had at least a reasonably common background. We all came from Europe. We all went through similar experiences and similar environments over tens of thousands of years, before we came to this country, conquered it, settled it, and began building a new civilization here.
 
 [00:15:09] Art Bell:  
 Are we, by nature, a warrior people?
@@ -212,9 +210,7 @@ In a population if that population is to be able to respond to changes in enviro
 So that in going far beyond it, we then, in your opinion, weaken the genetic strain instead of strengthening.
 
 [00:23:55] William Pierce:  
-Yeah,
-
-We we threaten it with annihilation.
+Yeah, we we threaten it with annihilation.
 
 [00:24:00] Art Bell:  
 There is currently in the news the story of the Freemen in Montana. Are you keeping up on this?
@@ -325,9 +321,7 @@ No, no, you're sort of implying that my book was the inspiration for the bombing
 That may have certainly been the cause within Mr. McVeigh's mind, but the methodology is just about exactly that described in your book.
 
 [00:37:49] William Pierce:  
-Well,
-
-You know, as I said, I try to be realistic,
+Well, you know, as I said, I try to be realistic,
 
 [00:37:52] Art Bell:  
 Doctor. We'll pick up on this note. We're at the top of the hour here, so just relax and we'll be back. My guest is Doctor William Pierce. His book, reincarnating on the bookshelves, The Turner Diaries.

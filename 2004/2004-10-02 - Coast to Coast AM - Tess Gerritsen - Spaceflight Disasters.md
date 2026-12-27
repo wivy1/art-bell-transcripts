@@ -1240,9 +1240,7 @@ It would explain. It could explain some of these near-death experiences. I mean,
 No, no. There have been some instances that are truly amazing that I could tell you about. But you're right. Nobody has ever come back from the dead.
 
 [01:38:08] Tess Gerritsen:  
-And you know, as a skeptic, I'm. Remember The X-Files Mulder and Scully. I'm afraid I'm the Scully.
-
-I'm the one who's going to be shooting it down every step of the way.
+And you know, as a skeptic, I'm. Remember The X-Files Mulder and Scully. I'm afraid I'm the Scully. I'm the one who's going to be shooting it down every step of the way.
 
 [01:38:20] Art Bell:  
 Do you remember the movie Contact?

@@ -1211,9 +1211,7 @@ You know, maybe you can react to this for me. The most troublesome thing that an
 I've been dead, so I. And if anybody should burn in hell for eternity, it should have been me. I didn't have the devil blinking me in the rear end with a pitchfork or anything. There was no gates of fire or anything. There's nothing like that happening. It was just I'm going to tell you that no, you're right. You don't go to the light. Yeah, and you do eventually. But what's involved is when the brain stops functioning, and I know firsthand. I was in some 40-degree temperatures, so I was well preserved.
 
 [01:44:46] Art Bell:  
-What happened?
-
-What happened to you?
+What happened? What happened to you?
 
 [01:44:47] Aaron C. Donahue:  
 I had an anaphylactic reaction to penicillin. I shouldn't be telling people because I get I have now over 200 death threats. So as a result of my very

@@ -1539,7 +1539,7 @@ I'm certain. Now look, first of all, I'm not a gambler. The only time I've ever 
 Yeah, that's gambling.
 
 [02:42:29] Courtney Brown:  
-- and I put 187 pennies into a slot machine, and lost every one. Now listen: I don't gamble. I'm a very conservative person. I have a pristine reputation in non- linear chaos catastrophe theory type application and social scientific research. I don't need the problems of a book on ETs. The reality is, I don't do anything unless I'm certain. I'm certain enough to risk my entire professional career. If there are no Martians, I wouldn't be able to get an article, I wouldn't be able to get a letter published with Dear Abby --
+\- and I put 187 pennies into a slot machine, and lost every one. Now listen: I don't gamble. I'm a very conservative person. I have a pristine reputation in non- linear chaos catastrophe theory type application and social scientific research. I don't need the problems of a book on ETs. The reality is, I don't do anything unless I'm certain. I'm certain enough to risk my entire professional career. If there are no Martians, I wouldn't be able to get an article, I wouldn't be able to get a letter published with Dear Abby --
 
 [02:43:06] Art Bell:  
 A point well made, and the last one this hour, looks like we'll go the whole way, stay right there, I'm

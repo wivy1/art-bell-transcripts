@@ -4279,9 +4279,7 @@ Chupacabra.
 West of the Rockies, you're on the air.
 
 [02:53:03] Caller 141:  
-This is the Chupacabra.
-
-Do you know where your cat comet is right now?
+This is the Chupacabra. Do you know where your cat comet is right now?
 
 [02:53:06] Art Bell:  
 Actually, I do. Yes, I do. East of the Rockies, you're on the air.

@@ -1149,9 +1149,7 @@ And but I think I found out pretty much what's going on, and so I'm continuing m
 And fatalistic is the right word. That's kind of ominous for a lot of us, of course. Laugh. All right, on the east of the Rockies line, you're on the air with John Lear. Hi.
 
 [01:32:21] Caller 11 (Kevin):  
-Yeah, this is Hey, Art.
-
-This is Kevin from KCMO.
+Yeah, this is Hey, Art. This is Kevin from KCMO.
 
 [01:32:24] Art Bell:  
 KCMO, Kansas City. Yes.
@@ -1912,9 +1910,7 @@ You're saying that most of the information in the books that you read are not oc
 No.
 
 [02:01:18] Caller 27:  
-No, because I read a book about 10 years ago called The Cosmic Trigger: Final Secret of the Illuminati,
-
-and how they were going to duplicate the Second Coming of Christ with the alien deal, that people would believe that they were going to be saved by aliens.
+No, because I read a book about 10 years ago called The Cosmic Trigger: Final Secret of the Illuminati, and how they were going to duplicate the Second Coming of Christ with the alien deal, that people would believe that they were going to be saved by aliens.
 
 [02:01:37] Art Bell:  
 Yeah, right, John. I understand what he's saying. I'm sure a lot of the religious folks out there think you've got three sixes somewhere tattooed under your hairline, huh, John?

@@ -471,9 +471,7 @@ I think that people who have sightings are not only looking at something physica
 I don't know if it's always grand. I know that a lot of people, particularly professional people, when they begin biting into all of this, find it's pretty sour indeed because they get a lot of criticism from their colleagues.
 
 [00:48:38] Leo Sprinkle:  
-Yeah, I think that that's part of the plan. There's a guy named Deardorff, Dr. Jim Deardorff, professor emeritus of atmospheric sciences, Oregon State,
-
-and he argues that the ET strategy for Earth would be to puzzle people and to provide information without physical evidence, so that they have to grapple philosophical with their experiences
+Yeah, I think that that's part of the plan. There's a guy named Deardorff, Dr. Jim Deardorff, professor emeritus of atmospheric sciences, Oregon State, and he argues that the ET strategy for Earth would be to puzzle people and to provide information without physical evidence, so that they have to grapple philosophical with their experiences
 
 [00:49:01] Art Bell:  
 And the motivation?

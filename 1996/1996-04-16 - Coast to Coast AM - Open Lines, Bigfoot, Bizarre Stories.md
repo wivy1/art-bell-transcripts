@@ -2337,9 +2337,7 @@ Okay, I'm also involved in a tactical team, long-range shooting, and I've got a 
 Yep.
 
 [02:13:23] Caller 35 (Fred):  
-And started talking about loads available for the particular rifles that Bugs was talking about.
-
-I have to agree with him. He's right.
+And started talking about loads available for the particular rifles that Bugs was talking about. I have to agree with him. He's right.
 
 [02:13:32] Art Bell:  
 Did you first? Let me ask you. Did you hear Bugs?

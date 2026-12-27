@@ -872,9 +872,7 @@ Yeah, I'll do another hour.
 You do another half hour. All right, well, you know, if you are going to do a half hour, you might as well do an hour. You shouldn't do just half hours. You can do another hour standing on your head.
 
 [01:33:08] Dannion Brinkley:  
-Okay,
-
-Let's go.
+Okay, let's go.
 
 [01:33:09] Art Bell:  
 You know you can.

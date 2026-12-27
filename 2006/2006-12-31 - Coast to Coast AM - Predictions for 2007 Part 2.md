@@ -2439,9 +2439,7 @@ Oh Boy.
 I hope I'm wrong on that. Yeah, but I the one.
 
 [02:34:02] Art Bell:  
-Would it be?
-
-Do you feel like it would be a terrorist action? In other words, it's not another country launching on us, is it?
+Would it be? Do you feel like it would be a terrorist action? In other words, it's not another country launching on us, is it?
 
 [02:34:10] Caller 57 (Rusty):  
 I don't feel that it is a terrorist action. I think it's a country.

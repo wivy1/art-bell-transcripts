@@ -1768,9 +1768,7 @@ There are major changes coming around that time. The Bible says.
 Is that the Bible, or is that the Mayan calendar?
 
 [02:06:37] Caller 16:  
-No, sir. No, sir.
-
-Listen, the Bible says that nobody knows the date.
+No, sir. No, sir. Listen, the Bible says that nobody knows the date.
 
 [02:06:43] Art Bell:  
 Okay.

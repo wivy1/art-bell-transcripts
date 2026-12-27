@@ -1513,7 +1513,6 @@ Welcome.
 Thank you. Good evening, Mr. McLittle. I have read your magazine and enjoyed it. Two issues you've brought up, I feel very strongly about. One I agree, and the other, I disagree with you. Okay. First of all, when it comes to liberals, you couldn't be more right. I feel that conservatives use their power and resources to empower big government and big business to continue exploiting people.
 
 [01:52:24] Emmanuel McLittle:  
-  
 Yes.
 
 [01:52:24] Caller 7:  
@@ -2570,7 +2569,6 @@ Right. Right.
 Distraction because it's painful in there.
 
 [02:50:41] Caller 21:  
-  
 Mm-hmm.
 
 [02:50:42] Emmanuel McLittle:  

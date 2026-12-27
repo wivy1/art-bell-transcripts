@@ -377,9 +377,7 @@ All right, here we go. Open lines. Anything you want to talk about? Want to cont
 Ah, how you doing there, Art?
 
 [00:21:24] Art Bell:  
-I'm doing okay, sir.
-
-Where are you?
+I'm doing okay, sir. Where are you?
 
 [00:21:25] Caller 2 (Gene):  
 Gene calling from Hawaii.

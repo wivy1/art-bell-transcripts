@@ -725,9 +725,7 @@ Are you going to vote Libertarian or what?
 I'll be damned if I know. I'm right now politically. I'm out in the cold, adrift, and I frankly have been that way for quite a while. And if you've listened to me, you know that's true. So I've seen what's coming. I knew how it was going to end up, and I've been getting fried by people like you for a long time. And now you're on here singing the same song that I've been singing.
 
 [01:07:29] Caller 10 (Radio Free America):  
-So I'll
-
-Keep true to my word.
+So I'll keep true to my word.
 
 [01:07:31] Art Bell:  
 All right, deal. Let's see you. You see, I don't just do a talk show. I'm a talk show listener. I listen to talk shows, lots of talk shows, and there are some fairly frequent callers like this caller. And I don't frankly mind being slammed. And to fill you in, he called me a big sellout. Is what he did. Went on another station, said, "A sellout like Ding Dong, or I forget how he referred to me, Tinker Bell, I think, something like that." Then I'm a sellout because I come on here and tell you what I really believe, as opposed to being some sort of cheerleader. And you know, it's free country, and I'm a public person, and he's welcome to take a shot at me. It's just that I just didn't have him do it face to face. So that was what that was all about. I listen to talk radio too. West of the Rockies, you're on the air.

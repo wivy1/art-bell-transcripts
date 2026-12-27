@@ -1803,9 +1803,7 @@ All right, indulge just a couple calls here. We are a talk show. Wildcard line t
 I finally made it in.
 
 [02:35:45] Art Bell:  
-Good, good, good.
-
-Where are you calling from, sir?
+Good, good, good. Where are you calling from, sir?
 
 [02:35:47] Caller 13:  
 Ah, Las Vegas.

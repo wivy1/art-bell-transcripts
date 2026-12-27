@@ -2046,9 +2046,7 @@ Thank you. And turn me over to your husband.
 Okay, I'll be getting him. Just a minute.
 
 [02:01:05] Art Bell:  
-All right. Very good. Lori Toye has been my guest. She is the one who received the dreams, the prophecy that led to the map that they have produced,
-
-and now we're going to talk briefly with her husband. I wonder if he's there. Are you there, sir?
+All right. Very good. Lori Toye has been my guest. She is the one who received the dreams, the prophecy that led to the map that they have produced, and now we're going to talk briefly with her husband. I wonder if he's there. Are you there, sir?
 
 [02:01:22] Lenard Toye:  
 Yes, I am.
@@ -2229,9 +2227,7 @@ How would they get it?
 That's right.
 
 [02:11:27] Lenard Toye:  
-You can either write to us at PO Box 2511, Payson, Arizona. The zip code is 85547.
-
-Or you can give us a call at area code 602-474-1341.
+You can either write to us at PO Box 2511, Payson, Arizona. The zip code is 85547. Or you can give us a call at area code 602-474-1341.
 
 [02:11:47] Art Bell:  
 Okay, there's actually somebody at that number right now, isn't there?

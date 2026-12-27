@@ -943,9 +943,7 @@ See, I'm a little troubled by the metaphor of building of bridges that President
 That seemed to be the central theme.
 
 [01:09:18] Caller 20 (Andy):  
-And I haven't heard anyone comment on the use of that metaphor as opposed to a metaphor that perhaps might be a little more well, a little more useful. I'm trying to imagine when we build bridges, we're typically trying to cross over something. And
-
-I'm wondering what it is, in fact, that President Clinton wants us to imagine ourselves crossing over.
+And I haven't heard anyone comment on the use of that metaphor as opposed to a metaphor that perhaps might be a little more well, a little more useful. I'm trying to imagine when we build bridges, we're typically trying to cross over something. And I'm wondering what it is, in fact, that President Clinton wants us to imagine ourselves crossing over.
 
 [01:09:42] Art Bell:  
 Well, he wants us to cross over into the land where children don't kill children anymore, where children's lives are not shattered by violence in the schoolyards, where it's safe in the streets, where crime is a rare exception, not the norm. That's what he wants.

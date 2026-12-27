@@ -1055,9 +1055,7 @@ I was wondering if the test was ever made on a person that was dying, and if the
 It's a very good question. The problem is that I don't know of any technology where they've had video cameras of Kirlian. It's always it's always still photos, and I don't know of any research of that being done. The only thing I know that's close to that is what I mentioned earlier, the MacDougall research where they weigh the body right when it was expiring, and there was a three-quarter-of-an-ounce difference.
 
 [01:38:25] Art Bell:  
-Okay,
-
-But surely they've done Kirlian photography of dead bodies.
+Okay, but surely they've done Kirlian photography of dead bodies.
 
 [01:38:29] Bruce Goldberg:  
 Oh, oh, sure. I mean, Kirlian photography of a dead animal or plant will show nothing.

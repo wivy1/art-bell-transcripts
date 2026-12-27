@@ -321,9 +321,7 @@ Okay. As you see on that star, the- on that image, the stars are not trailed. Th
 A large university-sized telescope.
 
 [00:34:04] Olivier Hainaut:  
-Yes. Yes.
-
-Not a smaller telescope. A real big telescope.
+Yes. Yes. Not a smaller telescope. A real big telescope.
 
 [00:34:09] Art Bell:  
 What size is your telescope?

@@ -3334,9 +3334,7 @@ Something like that. Yeah, that'd be cool.
 Thanks. You bet. See you later. Yeah, that's it. I've always I've taken that tack. You know, I mean, the more you deny something, the more people say, "That's you. You're a one-worlder. You're in the Triilateral Commission, aren't you? Council on Foreign Relations. We know you sit there. You're a Mason. You're CIA. You're the devil." Don't deny it. I mean, it stops them cold. You know, if they think you're the devil, let them think you're the devil. West of the Rockies, you're on the air.
 
 [02:25:20] Caller 84 (Barbara):  
-Hi, Art. This is Barbara in Surprise, Arizona, the other part of the desert.
-
-Happy, happy birthday, love your show.
+Hi, Art. This is Barbara in Surprise, Arizona, the other part of the desert. Happy, happy birthday, love your show.
 
 [02:25:26] Art Bell:  
 Thank you.

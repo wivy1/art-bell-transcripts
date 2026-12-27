@@ -2509,9 +2509,7 @@ Yeah, we can always use those. Yeah, we can. First-time caller line, you're on t
 Yes, hi, Art. Pleasure to speak to you.
 
 [02:29:03] Art Bell:  
-Hey, our first woman of the night.
-
-Where are you calling from?
+Hey, our first woman of the night. Where are you calling from?
 
 [02:29:05] Caller 5:  
 Unfortunately, Harrisburg, Pennsylvania.

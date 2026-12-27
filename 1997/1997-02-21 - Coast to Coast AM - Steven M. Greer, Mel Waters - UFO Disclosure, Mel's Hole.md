@@ -2267,9 +2267,7 @@ With a light. That's a cool idea. That's a cool idea. Quarter thousand feet. We'
 Well, you know, quite a bit of line.
 
 [02:40:20] Art Bell:  
-Now he says this hole is what, 9 foot 9 inches?
-
-That's big enough for a human being to be lowered.
+Now he says this hole is what, 9 foot 9 inches? That's big enough for a human being to be lowered.
 
 [02:40:28] Caller 24 (Joe):  
 Yeah, I just wondered. There's a lot of mines around here.

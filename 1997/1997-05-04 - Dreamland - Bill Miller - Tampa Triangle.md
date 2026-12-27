@@ -871,9 +871,7 @@ I actually witnessed it off of Key Biscayne.
 Oh, Key Biscayne. I'm sorry. Could this be attributed to say possibly air pollution and or meteorological occurrence as well?
 
 [00:58:48] Bill Miller:  
-Well,
-
-I understand what you're saying. I monitor the meteorological conditions very closely when I'm out there. It's a natural part of the job, and I'm very experienced with fog.
+Well, I understand what you're saying. I monitor the meteorological conditions very closely when I'm out there. It's a natural part of the job, and I'm very experienced with fog.
 
 [00:58:59] Caller 4:  
 Is there any magnetic interference or something like that too?

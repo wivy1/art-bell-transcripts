@@ -413,9 +413,7 @@ All right, west of the Rockies, you're on the air with JoAnn and Star.
 Hi.
 
 [00:35:43] Art Bell:  
-Hi.
-
-Where are you?
+Hi. Where are you?
 
 [00:35:44] Caller 2:  
 In Medford, Oregon.

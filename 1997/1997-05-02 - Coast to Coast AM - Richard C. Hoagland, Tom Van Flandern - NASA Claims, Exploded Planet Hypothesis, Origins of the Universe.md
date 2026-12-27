@@ -2082,9 +2082,7 @@ All right. Well, look, I have no argument for you there, and I think that would 
 Okay. This is me. Then.
 
 [02:37:56] Art Bell:  
-Yes, that's you.
-
-Where are you?
+Yes, that's you. Where are you?
 
 [02:37:58] Caller 2 (Doc):  
 I'm calling from San Francisco. My name is Doc.

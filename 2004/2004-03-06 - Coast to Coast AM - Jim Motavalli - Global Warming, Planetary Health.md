@@ -835,9 +835,7 @@ Well, we can start saying this, Art, but then as more and more things start to d
 I'm saying it to provoke you.
 
 [01:14:34] Jim Motavalli:  
-Okay, you've provoked me. I'm an environmentalist, Art.
-
-This has got me provoked.
+Okay, you've provoked me. I'm an environmentalist, Art. This has got me provoked.
 
 [01:14:39] Art Bell:  
 Okay, fine. So what? The whales disappear. I mean, when does it when does it affect me? When does it bother me living in Atlanta, living in New York?
