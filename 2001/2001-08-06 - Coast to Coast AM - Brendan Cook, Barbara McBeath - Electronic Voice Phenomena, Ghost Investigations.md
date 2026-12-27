@@ -74,7 +74,13 @@ Yes, I'm kind of from Chicago.
 From Chicago, the windy city. How you doing, sir?
 
 [00:18:19] Caller 2:  
-You're very good, thank you. I've been listening to the Art Bell show for many, many years, and I have some stories to tell. I think you have the open lines, man, right?
+Yeah, very good, thank you. I've been listening to the Art Bell show for many, many years.
+
+[00:18:24] Art Bell:  
+Huh.
+
+[00:18:25] Caller 2:  
+And I have some stories to tell. I think you have the open lines, man, right?
 
 [00:18:29] Art Bell:  
 Have what?
@@ -356,13 +362,13 @@ And I also have realized now that I have been remote viewing all my life.
 Well, you know, people say that, but I'm not so sure that you've been remote viewing. Well, you probably are psychic. But remote viewing is such a specific discipline. You must go to school virtually or get tapes that will instruct you, because it's so specific in protocols. It's probably fair to say you've been psychic all your life.
 
 [00:34:12] Caller 6 (Jenny):  
-Well, that's probably true. As a matter of fact, when I was a teenager, I it happened to me all the time, and I was living in such a dysfunctional family and was so afraid that I sort of suppressed it because it frightened me.
+Well, that's probably true. As a matter of fact, when I was a teenager, it happened to me all the time, and I was living in such a dysfunctional family and was so afraid that I sort of suppressed it because it frightened me.
 
 [00:34:27] Art Bell:  
 You know something? I'm beginning to wonder if anybody-I haven't talked to anybody in years who has lived in a functional family. I mean, it's like they're all dysfunctional. Do you know anybody in a fully functional Ozzie and Harriet kind of family?
 
 [00:34:43] Caller 6 (Jenny):  
-Well, now that I'm older, I know that's true. But when I was a teenager, I thought that my family was the only one.
+Well, now that I'm older, I know that that's true. But when I was a teenager, I thought that my family was the only one.
 
 [00:34:49] Art Bell:  
 The only one? Yeah. No. No. No. No.
@@ -560,7 +566,7 @@ No, not yet.
 All right, I appreciate the call, sir. Thank you very much. Another triangle report. There's no question these vehicles are real. One question that you would have to ask yourself, and I ask myself all the time, is if it would be an alien craft. Surely it would not need navigation lights, and yet the one I saw had, in effect, I don't know if they were navigation lights, but it had lights. And why would an alien craft have lights? You would think it wouldn't need them. It could disappear. It could morph. It could do whatever it is those craft do. But the one I saw had lights too. That might indicate it's one of ours. What do you think?
 
 [00:41:21] Art Bell:  
-We're all born into this house and riders on the storm of life, aren't we? This night we're going to ride into a cemetery and we're going ghost hunting. Would you like to come along? The Ghost Investigators Society is next with recordings from the other side. Hey, listen very quickly. I thought this was exceptionally cool. I'm going to do an advertisement for Hardin Optical in a moment, but Eric Martin, who bought a telescope just like mine, just like the one you get, took a photograph of the moon. He writes, "A photo of the moon I took with the telescope you advertised. I just put my Sony Mavica up, looking through the eyepiece," and I sure would like to know how Eric has done this. I put the photograph on my website because it is astounding. How did you do that? I tried the same thing. Of course, I didn't get my camera down to the macro level, which is what I should have done, I suppose. But he got a remarkable picture for just putting a, you know, a camera up to the eyepiece of a telescope. Absolutely astounding, and that's on the website right now at `artbell.com`. If you wish, take a look. In the meantime, let's tell you all about it. And now, the Ghost Investigators Society, originated by Jenny Nielsen, Roger, and Barbara McBeath, and Brendan Cook. Brendan is the webmaster of the GIS website, and we've got a link to it on our site. He has been conducting ghost research and ghost investigations in the field for the last three years. Brendan was very skeptical about EVP, that's electronic voice phenomena, until that is, he recorded EVP for himself three and one half years ago. It happened. Now it can happen for you too, and if you listen closely tonight, they'll tell you how you can do it if you have the cojones for it. His desire to learn how EVP happens has been the driving force in his continuation of conducting ghost research and investigations. His goal is to help explain the phenomena of EVP. Since Barbara was a small child and able to read, she has researched and read everything she could get her hands on concerning true ghost experiences, from true ghost stories of experiencers to case files from ghost researchers in the field, plus her own interviews with those who have experienced ghost phenomena. Although she grew up with grandparents who had practiced spiritualism, and she indulged in it herself until she reached young adulthood, her views have changed over the years toward the entities that she used to deal with in her seances and the ghosts that linger in our realm. She was raised not to fear the entities who were in her house as a child and does not fear the ghosts who remain among us. She's been researching and investigating for over 30 years. Here would be the two of them, Brendan and Barbara. Welcome.
+We're all born into this house and riders on the storm of life, aren't we? This night we're going to ride into a cemetery and we're going ghost hunting. Would you like to come along? The Ghost Investigators Society is next with recordings from the other side. Hey, listen very quickly. I thought this was exceptionally cool. I'm going to do an advertisement for Hardin Optical in a moment, but Eric Martin, who bought a telescope just like mine, and just like the one you can get, took a photograph of the moon. He writes, "A photo of the moon I took with the telescope you advertised. I just put my Sony Mavica up, looking through the eyepiece," and I sure would like to know how Eric has done this. I put the photograph on my website because it is astounding. How did you do that? I tried the same thing. Of course, I didn't get my camera down to the macro level, which is what I should have done, I suppose. But he got a remarkable picture for just putting a, you know, a camera up to the eyepiece of a telescope. Absolutely astounding, and that's on the website right now at `artbell.com`. If you wish, take a look. In the meantime, let's tell you all about it. And now, the Ghost Investigators Society, originated by Jenny Nielsen, Roger, and Barbara McBeath, and Brendan Cook. Brendan is the webmaster of the GIS website, and we've got a link to it on our site. He has been conducting ghost research and ghost investigations in the field for the last three years. Brendan was very skeptical about EVP, that's electronic voice phenomena, until that is, he recorded EVP for himself three and one half years ago. It happened. Now it can happen for you too, and if you listen closely tonight, they'll tell you how you can do it if you have the cojones for it. His desire to learn how EVP happens has been the driving force in his continuation of conducting ghost research and investigations. His goal is to help explain the phenomena of EVP. Since Barbara was a small child and able to read, she has researched and read everything she could get her hands on concerning true ghost experiences, from true ghost stories of experiencers to case files from ghost researchers in the field, plus her own interviews with those who have experienced ghost phenomena. Although she grew up with grandparents who had practiced spiritualism, and she indulged in it herself until she reached young adulthood, her views have changed over the years toward the entities that she used to deal with in her seances and the ghosts that linger in our realm. She was raised not to fear the entities who were in her house as a child and does not fear the ghosts who remain among us. She's been researching and investigating for over 30 years. Here would be the two of them, Brendan and Barbara. Welcome.
 
 [00:44:42] Brendan Cook:  
 Good morning.
@@ -1015,11 +1021,11 @@ You're kidding?
 [01:12:14] Barbara McBeath:  
 They had had experiences and had people tell them of experiences that they had had. Most of the time, you know, we'll invite them to be there with us just for our own safety.
 
-[01:12:24] Art Bell:  
-Well, I'll tell you, of all the groups out there that I get ghost stories from, I would say the police are the most prolific. I get more ghost stories, really serious ghost stories.
+[01:12:23] Art Bell:  
+Yeah. Well, I'll tell you, of all the groups out there that I get ghost stories from, I would say the police are the most prolific. I get more ghost stories, really serious ghost stories.
 
-[01:12:37] Barbara McBeath:  
-Locations, you know, it's quiet. They go to areas that have a lot of activity many times, and they have a lot of experiences. It's very surprising.
+[01:12:36] Barbara McBeath:  
+Yeah, because they're in locations, you know, it's quiet. They go to areas that have a lot of activity many times, and they have a lot of experiences. It's very surprising.
 
 [01:12:48] Art Bell:  
 Well, sure. They're associated with crimes and violence and the underside of civilization. And yes, I would imagine if ghostliness is connected with that sort of activity, then sure. Okay, so occasionally they'll actually come to the cemetery with you. All right, so.
@@ -2351,7 +2357,13 @@ Okay. All right. Well, we got to take a break, but we'll do that when we come ba
 Remember, we're only here for a blink of an eye, the cosmic blink of an eye. Anybody who passes away, you might as well tell them, "See you tomorrow," because you will. But we're there forever. At least many believe that. I'm Art Bell, and this is Coast to Coast AM. So appropriate, isn't it? All right, welcome back, my two guests, of course, Barbara McBeath and Brendan Cook from the GIS, the Ghost Investigators Society. Not everybody in the world has a computer, folks. If they want to get hold of you, and they can't email you or get to your website, do you have any sort of address or phone number that you can give people?
 
 [02:22:11] Barbara McBeath:  
-I did up until I we moved recently, and we're going to get that reestablished soon. Okay, we'll post it on the website.
+I did up until I we moved recently, and we're going to get that reestablished soon.
+
+[02:22:18] Art Bell:  
+Okay.
+
+[02:22:18] Barbara McBeath:  
+We'll post it on the website.
 
 [02:22:20] Art Bell:  
 All right, very good, because there are people not with us yet in the computer age.
@@ -2474,22 +2486,25 @@ Hi. Congratulations on 500 again.
 Ah. Thank you.
 
 [02:27:19] Caller 14:  
-I actually did take the advice and after the last program and went to a cemetery and got pretty hair-raising results. But I was wondering if you'd ever noticed any sort of pinging or something during a recording. It was like what we had noticed during ours was that it would be like the static would start breaking down and then a like a small ping or a like a
+I actually did take the advice and after the last program and went to a cemetery and got pretty hair-raising results. But I was wondering if you'd ever noticed any sort of pinging or thumping during a recording. It was like what we had noticed during ours was that it would be like the static would start breaking down and then, like a small ping or a small bump would come up.
 
 [02:27:48] Barbara McBeath:  
-Popping sound or snapping.
+Like a popping sound or snapping?
 
-[02:27:50] Caller 14:  
-Right.
+[02:27:49] Caller 14:  
+Yeah. Right.
 
 [02:27:51] Barbara McBeath:  
 Yes.
 
-[02:27:51] Art Bell:  
-Yes.
+[02:27:51] Brendan Cook:  
+Yes, we have actually within the last few months realized that before a lot of EVPs we will get a pop or a bang or some kind of weird-
 
-[02:27:52] Brendan Cook:  
-We have actually within the last few months realized that before a lot of EVPs we will get a pop or a bang or some kind of weird snap sound. Yeah, that's a precursor to the voice.
+[02:28:02] Barbara McBeath:  
+Snap sound.
+
+[02:28:03] Brendan Cook:  
+Yeah, that's a precursor to the voice.
 
 [02:28:05] Art Bell:  
 Huh.
@@ -2501,22 +2516,31 @@ That's interesting. But yeah, that was a definite incredible experience for us. 
 Oh, we don't mean to do that.
 
 [02:28:18] Caller 14:  
-No, no, no. It was completely our own fault. But yeah, we were chased out like four times.
+No, no, no. It was completely our own fault. But yeah, we were chased out like four times by-
 
 [02:28:23] Brendan Cook:  
 Well, I mean, it is amazing to go out and do this, especially when you realize it doesn't really take that much to do it.
 
+[02:28:29] Caller 14:  
+Yeah.
+
 [02:28:29] Art Bell:  
-Caller, what do you mean you were chased down?
+Caller, caller, what do you mean you were chased down?
 
 [02:28:32] Caller 14:  
-Well, we see. I was more or less skeptical, and I met a friend, and we went to a cemetery that he used to go to in his younger days. And I mean, like we saw a lot of like you know the little balls floating around and ghost lights.
+Well, we- See, I was more or less skeptical, and I met a friend, and we went to a cemetery that he used to go to in his younger days. And I mean, like we saw a lot. A lot of, like, you know, the little balls floating around and-
 
-[02:28:51] Art Bell:  
-Right, right.
+[02:28:50] Barbara McBeath:  
+Ghost lights?
 
 [02:28:51] Caller 14:  
-And then we start hearing some little screams anytime we tried to approach a certain part of the cemetery. So he pretty much just left every time. But yeah, we got really good results. We had one say, "Yes, we have visitors," and then we got another one that says, "I can hear you," and then another one. Well, then some of the others we couldn't really make out as easily, but I'll try and send some of those your way.
+Right, right. And then we started hearing some little screams anytime we tried to approach a certain part of the cemetery. So we-
+
+[02:28:57] Art Bell:  
+Mm.
+
+[02:28:57] Caller 14:  
+Pretty much just left every time. But yeah, we got really good results. We had one say, "Yes, we have visitors," and then we got another one that says, "I can hear you," and then another one. Well, then some of the others we couldn't really make out as easily, but I'll try and send some of those your way.
 
 [02:29:16] Brendan Cook:  
 You have the capability to transfer those to WAV files. We'd love to hear them.
