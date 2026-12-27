@@ -1514,7 +1514,7 @@ Yeah, there are magnets all over the place.
 Your earphones have magnets.
 
 [01:56:32] Art Bell:  
-Ed, I have some expensive equipment in here, and I have enough trouble with it as it is. I don't need millions of minds scourging around here. Oh, God knows what it could do. I no. See this. This is why. This is why I have not continued with these experiments because I know beyond any shadow of a doubt it's true. We're absolutely on to something. It's real as can be. We've had proof six ways from Sunday. I think probably the force that's moved is moving in the same realm in which you remote viewers are very close. It has something to do with the collective consciousness, and remote viewing has something to do with the collective consciousness. And this is a very strong, not to be tampered with force until understood. And I don't understand the first damn thing about it.
+Ed, I have some expensive equipment in here, and I have enough trouble with it as it is. I don't need millions of minds scourging around here. Oh, God knows what it could do. I- no. See, this, this is why. This is why I have not continued with these experiments because I know beyond any shadow of a doubt it's true. We're absolutely on to something. It's real as can be. We've had proof six ways from Sunday. I think probably the force that's moved is moving in the same realm in which you remote viewers are very close. It has something to do with the collective consciousness, and remote viewing has something to do with the collective consciousness. And this is a very strong, not to be tampered with force until understood. And I don't understand the first damn thing about it.
 
 [01:57:27] Edward A. Dames:  
 Psychokinesis or telekinesis is our sister science, as you know. And I have a graduate colloquium on psychokinesis later this year, and we're starting a project, but it won't involve your clock.
@@ -1967,9 +1967,13 @@ Twenty twenty.
 Great. Okay. Well, then here's the reason I'm asking. The tooth from the core sample aside, which you have explained, there are, God, there are so many geologic findings, Ed, that would seem to suggest that man has been on Earth so much longer than everybody believes. That man has come and gone. Civilizations have come and gone. It would be then relatively easy, would it not, for a remote viewer to look back and either confirm or put to rest that whole argument?
 
 [02:27:33] Edward A. Dames:  
-It is relatively easy for remote viewer to look back and to describe past civilizations. What is a better? We need to go beyond that. Obviously, if you're going to pursue that as a course of action, and look for the remnants of the civilization. Because without the evidence, it's you know talk is cheap. You get you need ground truth. So one needs to be able to do that too. I would love to do it. I think would be wonderful. There are many wonderful projects, but life is short. You know, death is awaiting me, and before I go, I want to find this Starman device, which is here on Earth somewhere.
+It is relatively easy for remote viewer to look back and to describe past civilizations. What is a better? We need to go beyond that. Obviously, if you're going to pursue that as a course of action, and look for the remnants of the civilization. Because without the evidence, it's you know talk is cheap. You get you need ground truth. So one needs to be able to do that too. I would love to do it. I think would be wonderful. There are many wonderful projects, but life is short. You know, death is awaiting me, and before I go, I want to find this Starman device.
 
-One single unique thing. Yes, it's ten out again that monolith. You call everything. You call anything. It's everything and anything. It's a Starkey. It's a the Ark of the Covenant, the Grail, a transporter, time machine. It's it. If I told you exactly how it operated. It's incredible. It actually interacts with one as you come close to it. It susses you out and then relays the information both to something in space and to an underground area on the planet Mars. After that, we don't. This is all automatic. It collects intelligence as it sits there every day, all the time. It integrates the intelligence and sort of relays that out. And we again, it's something we don't understand. It's be it's beyond our frame of reference. But well, what the heck, you know, it's an adventure, and I have to admit that's why I'm pursuing it.
+[02:28:10] Art Bell:  
+Hmm. Which is here on Earth somewhere.
+
+[02:28:13] Edward A. Dames:  
+One single unique thing. Yes, it's tantamount to, again, that monolith. You call everything. You call anything. It's everything and anything. It's a Starkey. It's a the Ark of the Covenant, the Grail, a transporter, time machine. It's it. If I told you exactly how it operated. It's incredible. It actually interacts with one as you come close to it. It susses you out and then relays the information both to something in space and to an underground area on the planet Mars. After that, we don't. This is all automatic. It collects intelligence as it sits there every day, all the time. It integrates the intelligence and sort of relays that out. And we again, it's something we don't understand. It's be it's beyond our frame of reference. But well, what the heck, you know, it's an adventure, and I have to admit that's why I'm pursuing it.
 
 [02:29:13] Art Bell:  
 All right, Wildcard line, you're on the air with Major Ed Dames. Good morning.
@@ -1981,19 +1985,25 @@ Good morning. How are you guys doing?
 All right, sir. Where are you?
 
 [02:29:21] Caller 12:  
-I'm one of those interesting minds in L.A. Okay. And anyway, Ed is one of your most interesting guests. I could I could say.
+I'm one of those interesting minds in L.A.
+
+[02:29:23] Art Bell:  
+Okay.
+
+[02:29:25] Caller 12:  
+And anyway, Ed is one of your most interesting guests, I could say.
 
 [02:29:31] Art Bell:  
 Yes.
 
 [02:29:32] Caller 12:  
-Anyway, for Mr. Dames, something I've been doing for a few years, I sort of do little experiments that I keep into myself. But it looks like the cat's out of the bag, according to the latest news. I've been setting up a camcorder on a tripod at night and pointing it at the brightest star. I thought many years ago that when we're trying to receive radio communications from other stars or whatever, sort of ridiculous, but the best way, the more bang for your buck, is optically with lasers, and you could send very little wattage, and you could reach very a very sharp point. Yeah, it's called a laser.
+Anyway, for Mr. Dames, something I've been doing for a few years, I sort of do little experiments that I keep into myself. But it looks like the cat's out of the bag, according to the latest news. I've been setting up a camcorder on a tripod at night and pointing it at the brightest star. I thought many years ago that when we're trying to receive radio communications from other stars or whatever, sort of ridiculous, but the best way, the more bang for your buck, is optically with lasers, and you could send very little wattage, and you could reach a very sharp point in universe... a laser.
 
-[02:30:09] Edward A. Dames:  
-OSETI, optical SETI, the optical search for extraterrestrial intelligence.
+[02:30:08] Edward A. Dames:  
+Yeah, it's called OSETI, optical SETI, the optical search for extraterrestrial intelligence, yes.
 
 [02:30:14] Caller 12:  
-That's right. What I did is Venus, or brightest star in the sky. I use a camcorder, and I zoomed up on the planet, and I use high shutter speed. I slow it down, and I've received images of people, humans, and robes. And it's really crazy. My heart almost stopped when I did that.
+That's right. What I did is Venus, or brightest star in the sky. I use a camcorder, and I zoomed up on the planet, and I use high shutter speed. I slow it down, and I've received images of people, humans in robes. And it's really crazy. My heart almost stopped when I did that.
 
 [02:30:31] Art Bell:  
 Well, why don't you capture some of these images and email them to me?

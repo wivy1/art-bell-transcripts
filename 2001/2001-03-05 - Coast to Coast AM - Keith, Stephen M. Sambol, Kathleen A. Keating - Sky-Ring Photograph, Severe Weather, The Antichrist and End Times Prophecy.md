@@ -623,7 +623,19 @@ A loopy loop,
 And come back towards the southwest, and it'll pass south of Long Island on Tuesday.
 
 [00:27:00] Art Bell:  
-You're kidding. You mean it'll virtually do a, yep, a circle, huh, a full circle. No kidding.
+You're kidding. You mean it'll virtually do a-
+
+[00:27:05] Steven M. Sambol:  
+Yep.
+
+[00:27:05] Art Bell:  
+A circle.
+
+[00:27:06] Steven M. Sambol:  
+Uh-huh.
+
+[00:27:08] Art Bell:  
+A full circle. No kidding.
 
 [00:27:09] Steven M. Sambol:  
 Yeah, it has to do with the development and intensification of the upper low that is associated with the low on the surface. There's an awful lot of energy in terms of strong jet wind speeds coming into that upper low, and it's causing it to be forced further and further south, and that surface low is just going to be reflecting the movement of the upper low. And the other thing that I have for you, the central pressure of the storm up in New England is now 28.99 inches.

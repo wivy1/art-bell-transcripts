@@ -1606,7 +1606,13 @@ But all of us have that ability. All of us have that ability. There's no doubt i
 Listen, the witches knew this a long time ago.
 
 [02:03:41] Paul Pearsall:  
-Well, hasn't every culture? Yes. The Apaches would kill the buffalo and eat the heart to get its energy.
+Well, hasn't every culture?
+
+[02:03:43] Art Bell:  
+Yes.
+
+[02:03:43] Paul Pearsall:  
+The Apaches would kill the buffalo and eat the heart to get its energy.
 
 [02:03:46] Art Bell:  
 Yes,
@@ -1618,13 +1624,19 @@ Every indigenous medicine. What's the fourth chakra? The heart. What does Ayurve
 So, would you say that those who did that, who ate the heart for the energy, well, they could have been-they could have been right?
 
 [02:04:17] Paul Pearsall:  
-It's hard to say because I want to wonder. It's hard to say no. Yeah, it's hard to say no on this, but I doubt that it's going to be a digestive problem. But if we're really talking, as you and I were speculating before, all connections are there.
+It's hard to say because I wonder. Certainly any-
+
+[02:04:20] Art Bell:  
+It's hard to say no.
+
+[02:04:21] Paul Pearsall:  
+Yeah, it's hard to say no on this, but I doubt that it's going to be a digestive problem. But if we're really talking, as you and I were speculating before, all connections are there. And-
 
 [02:04:30] Art Bell:  
-You know, you know, Doctor. There, there have been, there have been mass serial killers who, believe it or not, essentially believed the same thing. Some pretty awful cases, but I mean, they actually came up with the same explanation that they could assume that person's power by some cannibalistic act. So
+You know, you know, Doctor. There, there have been, there have been mass serial killers who, believe it or not, essentially believed the same thing. Some pretty awful cases, but I mean, they actually came up with the same explanation that they could assume that person's power by some cannibalistic act. So-
 
 [02:04:57] Paul Pearsall:  
-Remember again, from all of this, every story I've told you so far, even though the effects are profound, listen to the emotion behind this. It's almost always a loving emotion and a subtle effect. Even that last story I read to you from the tape. This was not some. They describe it with such caring and sensitivity. If there's any common theme in every journal article we published about these cases, is there's a gentleness and caring motive for this behind both sides of this? That's a very important lesson. Maybe, just maybe, that's teaching us that this consciousness we're talking about is a pretty loving kind of consciousness. If we tune into it, maybe it's the brain that has such a bad attitude.
+But remember again, from all of this, every story I've told you so far, even though the effects are profound, listen to the emotion behind this. It's almost always a loving emotion and a subtle effect. Even that last story I read to you from the tape. This was not some. They describe it with such caring and sensitivity. If there's any common theme in every journal article we published about these cases, is there's a gentleness and caring motive for this behind both sides of this? That's a very important lesson. Maybe, just maybe, that's teaching us that this consciousness we're talking about is a pretty loving kind of consciousness. If we tune into it, maybe it's the brain that has such a bad attitude.
 
 [02:05:42] Art Bell:  
 Well, there's the donor to think about for a second. I mean, if we're talking, we tend to, of course, talk about the recipient because the recipient is alive and we can get stories from the recipient. But if you're considering being a donor, for example, don't you have to consider the possibility that some of your consciousness, since we don't know so much about all of this right now, that some of your consciousness may live, and one thought pattern might be that you don't want that to occur. I mean, as you consider whether or not you want to be a donor, and I know I'm talking heresy here because you all need donors, but that would be have to be something you would think about that perhaps you would live on in some way that you probably ought not to in God's world. I don't know.

@@ -2479,8 +2479,17 @@ Ah, back to prison.
 [02:24:25] Barbara McBeath:  
 I was relating a story about a prisoner that I had read about in an article. The name of the article was "Too Evil to Live." It was about this terrible man, and you're going to hear me talking about him. I said, I mean, every time he'd go to a different location. He was known by a different name at each prison from other prisons, and every prison he was incarcerated in, he escaped from. And this man's voice was recorded, and he sounds like he knew the man. He goes, "Oh yes."
 
-[02:25:06] Brendan Cook:  
-Huh. And this man, he was incarcerated in this prison for, I believe it was a year and a half. Really? Or obviously, like Barbara mentioned, he did escape.
+[02:25:06] Art Bell:  
+Huh.
+
+[02:25:07] Brendan Cook:  
+And this man, he was incarcerated in this prison for, I believe it was a year and a half.
+
+[02:25:12] Art Bell:  
+Really?
+
+[02:25:13] Brendan Cook:  
+Or obviously, like Barbara mentioned, he did escape.
 
 [02:25:15] Art Bell:  
 Well, let's let everybody make their own judgments. Here you go.
@@ -2903,13 +2912,25 @@ Where the others should have picked it up and didn't.
 Is there a wide difference in the volume? Do you sometimes get very loud ones, or are they almost always? Oh, we got to pick this up out of the noise. We got to get it out of the noise. We can hear it as way down there.
 
 [02:47:32] Brendan Cook:  
-We do sometimes get extremely loud voices. They'll be louder than us. Really? In fact, the one that we played tonight, the one that says that for Katie.
+We do sometimes get extremely loud voices.
+
+[02:47:35] Art Bell:  
+You do?
+
+[02:47:35] Barbara McBeath:  
+They'll be louder than us.
+
+[02:47:37] Art Bell:  
+Really?
+
+[02:47:37] Brendan Cook:  
+In fact, the one that we played tonight, the one that says "That for Katie?"
 
 [02:47:40] Art Bell:  
 Yes.
 
 [02:47:40] Brendan Cook:  
-That was obviously louder than any of us.
+I mean, that was obviously louder than any of us.
 
 [02:47:42] Art Bell:  
 Very loud. Yes.

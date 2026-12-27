@@ -296,7 +296,13 @@ Yes, I know.
 I don't know if that's going to do any good because anyone with a background in electronics that's commented has said this will not work. About six countries have tried test cases and said it's not going to work.
 
 [00:40:44] Art Bell:  
-Well, that's really something. I mean, why would Japan, which is a very technologically advanced society, right up there with us, if not beyond, in some areas, they tossed it out on its ear? Yep. Surely our own government would have had to have reviewed why the Japanese threw it out, why other countries have thrown it out, but we're embracing it.
+Well, that's really something. I mean, why would Japan, which is a very technologically advanced society, right up there with us, if not beyond, in some areas, they tossed it out on its ear?
+
+[00:40:57] Joe Walsh:  
+Yep.
+
+[00:40:59] Art Bell:  
+Surely our own government would have had to have reviewed why the Japanese threw it out, why other countries have thrown it out, but we're embracing it.
 
 [00:41:09] Joe Walsh:  
 Well, something smells really bad. That's all I can say.
