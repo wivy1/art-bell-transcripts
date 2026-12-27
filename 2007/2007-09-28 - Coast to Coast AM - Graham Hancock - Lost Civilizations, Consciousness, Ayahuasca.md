@@ -364,7 +364,7 @@ No, they're not.
 We have set this up. We have set it up.
 
 [00:37:25] Art Bell:  
-Wait, wait, wait, wait. The American people are not lazy. The American actually, the American people are some of the hardest working people in the world. The Europeans take like five weeks vacation. The American people, if you look into it, sir, are very hardworking.
+Wait, wait, wait, wait. The American people are not lazy. The American actually, the American people are some of the hardest working people in the world. The Europeans take like five weeks' vacation. The American people, if you look into it, sir, are very hardworking.
 
 [00:37:41] Caller 6 (Ed):  
 Oh yes, yes, I understand that. Yeah, I'm well. I'm on guard duty right now.

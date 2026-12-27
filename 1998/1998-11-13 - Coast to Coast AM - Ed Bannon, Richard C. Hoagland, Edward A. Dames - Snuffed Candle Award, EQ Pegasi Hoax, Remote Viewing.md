@@ -677,7 +677,7 @@ Yes, I know you have reports.
 We think we have found the staging area. I'm not going to be any more specific. I want people if they see anything in Arizona unusual, report it.
 
 [00:39:30] Art Bell:  
-All right. Now, bear in mind, everybody, that we're cranking up to go spank Saddam again. No doubt, not get him, but just to throw away a few million dollars worth of cruise missiles. So activity could be related to that because there is mobilization going on all over the place.
+All right. Now, bear in mind, everybody, that we're cranking up to go spank Saddam again. No doubt, not get him, but just to throw away a few million dollars' worth of cruise missiles. So activity could be related to that because there is mobilization going on all over the place.
 
 [00:39:47] Richard C. Hoagland:  
 But the problem is that these reports are coming from places where, A, it isn't an army base, you know, military, Navy, Air Force, whatever. And two, you wouldn't assemble equipment in the middle of an Arizona desert to go to Iraq. It's kind of a long trek without an airfield. So this looks more like, in terms of the December 7th event, and again, everyone who thinks that we're crying wolf, pay attention to the data points. There are several go/no-go decision points in this trend curve. We have been given privately information as to the exact location and the timetable of the assembly of the military cordon around this so-called landing site.

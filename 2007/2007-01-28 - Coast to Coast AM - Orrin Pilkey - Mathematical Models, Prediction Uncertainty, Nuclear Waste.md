@@ -1094,7 +1094,7 @@ And not with and not taking on the radiation, but neutralizing it in a manner th
 Mm-hmm.
 
 [02:10:38] Caller 13 (Trent):  
-And they demonstrated, they showed the Geiger counter, and I as I recall, it was something like 200 years worth of deterioration, or -
+And they demonstrated, they showed the Geiger counter, and I as I recall, it was something like 200 years' worth of deterioration, or -
 
 [02:10:47] Art Bell:  
 That's right.

@@ -1162,7 +1162,7 @@ He says he is, anyway, although he sounded really frantic tonight.
 I'm not sure. I wasn't. I just listened the last like five minutes. My friend just called me.
 
 [01:07:16] Art Bell:  
-Only five minutes experience with the program.
+Only five minutes' experience with the program.
 
 [01:07:19] Caller 11:  
 Yeah.

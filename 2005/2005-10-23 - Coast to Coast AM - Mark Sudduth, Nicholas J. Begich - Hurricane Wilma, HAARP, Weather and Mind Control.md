@@ -140,7 +140,7 @@ That is a very good question. I am very interested in this kind of power that ma
 So you're entranced by the power, right?
 
 [00:19:03] Mark Sudduth:  
-And absolutely. And I, if hurricanes did not hurt people and kill people and destroy billions of dollars worth of property, everybody could come out and enjoy a really spectacular force of nature. But unfortunately, they do do those bad things, and as I said a few minutes ago, people have got to learn to adapt.
+And absolutely. And I, if hurricanes did not hurt people and kill people and destroy billions of dollars' worth of property, everybody could come out and enjoy a really spectacular force of nature. But unfortunately, they do do those bad things, and as I said a few minutes ago, people have got to learn to adapt.
 
 [00:19:26] Art Bell:  
 All right, we're about done here, Mark. Time-wise, but very quickly, go ahead and plug your website, would you please? Because Mark is, I don't know, doing this kind of as a job, right, Mark?

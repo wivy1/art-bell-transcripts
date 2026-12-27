@@ -2138,7 +2138,7 @@ Hi, Art. This is Barbie in Mesa.
 Barbie. Yes.
 
 [01:43:49] Caller 33 (Barbie):  
-I wanted to put in my two cents worth about the age thing. You were wondering why we celebrate our birthdays. Well. Since I turned 21, I've been celebrating my birthday because every year older I get, I get a little bit smarter. Also, you were talking about. Well,
+I wanted to put in my two cents' worth about the age thing. You were wondering why we celebrate our birthdays. Well. Since I turned 21, I've been celebrating my birthday because every year older I get, I get a little bit smarter. Also, you were talking about. Well,
 
 [01:44:04] Art Bell:  
 How do you know that's just a matter of? It might be just a matter of perception. As more brain cells die, you simply start begin to think more of yourself.

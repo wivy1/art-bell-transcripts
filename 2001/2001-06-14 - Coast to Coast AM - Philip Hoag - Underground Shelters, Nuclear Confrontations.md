@@ -728,7 +728,7 @@ Sure. Right. Sure.
 Now the new policy, which Mr. Clinton instituted, was that we would absorb a first strike before we would launch retaliation.
 
 [00:54:25] Art Bell:  
-Well, that's just stupid. Now, why would we absorb a first strike? Well, I'll give you his argument. I mean, come on. There's other than the subs. We've got about what 25 or 30 minutes warning if they launch from their own home territory. But subs less warning. So, what do you mean we'd absorb a first strike? What kind of idiotic?
+Well, that's just stupid. Now, why would we absorb a first strike? Well, I'll give you his argument. I mean, come on. There's other than the subs. We've got about what 25 or 30 minutes' warning if they launch from their own home territory. But subs less warning. So, what do you mean we'd absorb a first strike? What kind of idiotic?
 
 [00:54:46] Philip Hoag:  
 Well, I agree. Now, now I'll give you the warped logic behind this. It's like we're doing this as a show of good faith.

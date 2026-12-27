@@ -1815,7 +1815,7 @@ $12 billion in Time. You know, I don't know whether to believe everything I read
 Billions.
 
 [01:53:29] Caller 22:  
-12 billion bucks worth of assets that NASA has no idea where it's at.
+12 billion bucks' worth of assets that NASA has no idea where it's at.
 
 [01:53:33] Art Bell:  
 Lost in space, eh?

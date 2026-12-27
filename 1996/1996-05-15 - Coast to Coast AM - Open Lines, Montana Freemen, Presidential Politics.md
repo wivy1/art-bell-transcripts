@@ -3175,7 +3175,7 @@ Well, I don't know what is weirder, goat suckers or Citizen Dole.
 Citizen Dole. It's a very wise move on his part, Elizabeth. Well,
 
 [02:59:56] Caller 50 (Elizabeth):  
-What has he got? Like 72 years worth of voting record hung around his neck, or something?
+What has he got? Like 72 years' worth of voting record hung around his neck, or something?
 
 [03:00:01] Art Bell:  
 Yeah, something like that. Not quite really that much as an adult voter, but...

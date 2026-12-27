@@ -1716,7 +1716,7 @@ Yeah.
 I would rather be dead.
 
 [02:08:33] Art Bell:  
-Well, you know, there's a lot of people with that attitude. That's cool. I mean, just go out. You know, if they give you 30 minutes warning, there's incoming. You go out and you look at the sky, greet your maker, and wait for the flash. I mean, cool.
+Well, you know, there's a lot of people with that attitude. That's cool. I mean, just go out. You know, if they give you 30 minutes' warning, there's incoming. You go out and you look at the sky, greet your maker, and wait for the flash. I mean, cool.
 
 [02:08:48] Caller 16 (Pat):  
 Well, that was my thought.

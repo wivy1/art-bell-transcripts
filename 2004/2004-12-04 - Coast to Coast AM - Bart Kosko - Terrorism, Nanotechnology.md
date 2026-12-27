@@ -1818,7 +1818,7 @@ Because you know how we're living in a sue-me, sue-you world now. You know.
 Yep. Yep. Yep. Professor?
 
 [02:26:09] Bart Kosko:  
-I think you're absolutely right, and they probably are scrambling to do that right now. The trouble is, we don't have 10 years worth of data of a lot of people using digital cell phones, and again, the study we cited, the one from Sweden in the Journal of Epidemiology, just came out. Of course, hasn't been replicated yet, but it was a good study. I mean, its findings, as far as standard statistical techniques go, were not due to chance. Given that, it would be negligent or worse on the part of a manufacturer not to look very hard to see what the cause might be and to try to innovate around that. The trouble is, right now, all we have is the sheer empirical finding of these benign tumors. We just don't know the mechanism that causes that.
+I think you're absolutely right, and they probably are scrambling to do that right now. The trouble is, we don't have 10 years' worth of data of a lot of people using digital cell phones, and again, the study we cited, the one from Sweden in the Journal of Epidemiology, just came out. Of course, hasn't been replicated yet, but it was a good study. I mean, its findings, as far as standard statistical techniques go, were not due to chance. Given that, it would be negligent or worse on the part of a manufacturer not to look very hard to see what the cause might be and to try to innovate around that. The trouble is, right now, all we have is the sheer empirical finding of these benign tumors. We just don't know the mechanism that causes that.
 
 [02:26:48] Art Bell:  
 And you had a question for me? Go ahead.

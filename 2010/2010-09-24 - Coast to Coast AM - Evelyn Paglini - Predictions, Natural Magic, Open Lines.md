@@ -233,7 +233,7 @@ Yeah,
 You went well beyond that. You said massive numbers of people will be evacuated and so on and so on. It was really interesting.
 
 [00:42:50] Evelyn Paglini:  
-I just saw thousands of people being evacuated. I saw tens of billions of dollars worth of damage, and I just couldn't believe it. It was like one after another after another.
+I just saw thousands of people being evacuated. I saw tens of billions of dollars' worth of damage, and I just couldn't believe it. It was like one after another after another.
 
 [00:43:03] Art Bell:  
 That's right.

@@ -1186,7 +1186,7 @@ Knock them off
 Like they were saying, well, winter's coming and you can't really conduct operations. The general said, au contraire, and one of the things that he pointed out was exactly what you just said-that they can use all of their heat sensing equipment in the winter, and it's incredibly effective then.
 
 [01:02:32] Caller 18 (Ron):  
-Well, I think that's the way it's going to go down, and this is a real war, and we've got billions of dollars worth of technology over there, and this is for real. And I think, you know, all the other ideas are, you know, sort of not really with it, and this is the way it's going to go down.
+Well, I think that's the way it's going to go down, and this is a real war, and we've got billions of dollars' worth of technology over there, and this is for real. And I think, you know, all the other ideas are, you know, sort of not really with it, and this is the way it's going to go down.
 
 [01:02:48] Art Bell:  
 You didn't go for the dogs with charges?
@@ -2494,7 +2494,7 @@ These are pretty good. Anyway, start off with a bunker buster.
 Yes.
 
 [01:59:42] Caller 35 (Tom):  
-And take out the 10,000 pounds worth of high explosive and put sugar in it.
+And take out the 10,000 pounds' worth of high explosive and put sugar in it.
 
 [01:59:50] Art Bell:  
 Sugar.

@@ -434,7 +434,7 @@ When we sat down to play, she played me a $100,000 freezeout. We, you had to pla
 Sure.
 
 [00:31:59] Amarillo Slim:  
-So prior to playing, they're going after the chips. Well, it takes a little while to get a couple hundred thousand dollars worth of chips and get a couple of decks and the dealer and everything. So as I said, I'm a coffee hound anyway. I said, Betty, I'm going to have a cup of coffee. Would you like something to drink? She said, Well, thank you." Slim said, "I would. I'd like some hot tea." So they brought her some hot tea. While they're getting all this ready, and I'd finished my coffee, I looked at her and I said, "Betty, how was your tea?" "Ooh, the tea was very nice, Slim. Thank you very much. I enjoyed it." Well, in about 40 minutes after that, well, a pot come up that a show dog couldn't jump over. I mean, it's really in technicolor. You know what I'm saying?
+So prior to playing, they're going after the chips. Well, it takes a little while to get a couple hundred thousand dollars' worth of chips and get a couple of decks and the dealer and everything. So as I said, I'm a coffee hound anyway. I said, Betty, I'm going to have a cup of coffee. Would you like something to drink? She said, Well, thank you." Slim said, "I would. I'd like some hot tea." So they brought her some hot tea. While they're getting all this ready, and I'd finished my coffee, I looked at her and I said, "Betty, how was your tea?" "Ooh, the tea was very nice, Slim. Thank you very much. I enjoyed it." Well, in about 40 minutes after that, well, a pot come up that a show dog couldn't jump over. I mean, it's really in technicolor. You know what I'm saying?
 
 [00:32:40] Art Bell:  
 Yeah.

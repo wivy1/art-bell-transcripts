@@ -1085,7 +1085,7 @@ We're absorbing it through our skin, and it affects the thyroid. And now has ano
 Do you have to take it before the event, or can you take it after?
 
 [01:17:12] Ted Wright:  
-It's very, very nice if you have 24 hours warning. There's an 80 capsule, 80 pill procedure. But if you don't have a warning, as soon as you know you're in trouble, you start taking it immediately, and that would help.
+It's very, very nice if you have 24 hours' warning. There's an 80 capsule, 80 pill procedure. But if you don't have a warning, as soon as you know you're in trouble, you start taking it immediately, and that would help.
 
 [01:17:26] Art Bell:  
 Yeah, the odds are you're not going to get a warning. I mean, how many of us sit around saying-

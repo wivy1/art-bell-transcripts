@@ -979,7 +979,7 @@ Spooky matter. Well, there is spooky action at a distance. That was Einstein's w
 Right.
 
 [01:06:47] Seth Shostak:  
-But, Ken, just to make sure that you get this, according to Einstein, gravity waves travel at the speed of light. They don't go faster than light. They don't go faster than radio waves, and they're really hard to detect because we haven't even detected them yet. We got you know millions of dollars worth of equipment looking for gravity waves, and they still haven't scored. And to generate a gravity wave that's strong enough for somebody to pick it up, you know, in some other star system, you know, requires doing something really impressive, like shaking your planet or shaking a star, or something like that. It's hard.
+But, Ken, just to make sure that you get this, according to Einstein, gravity waves travel at the speed of light. They don't go faster than light. They don't go faster than radio waves, and they're really hard to detect because we haven't even detected them yet. We got you know millions of dollars' worth of equipment looking for gravity waves, and they still haven't scored. And to generate a gravity wave that's strong enough for somebody to pick it up, you know, in some other star system, you know, requires doing something really impressive, like shaking your planet or shaking a star, or something like that. It's hard.
 
 [01:07:20] Caller 4 (Ken):  
 What if it's brain to brain communication? I mean, ESP has been long known as a possibility.

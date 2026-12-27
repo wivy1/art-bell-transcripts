@@ -84,7 +84,7 @@ I think we're liable to go after Iraq at some point here, if not at the beginnin
 Yeah, even when it's over, it'll still never be back to normal the way it was, though. I don't believe so, anyway.
 
 [00:18:59] Art Bell:  
-No, I don't think so. I have not felt normal. I noticed the TV dispatched some recent survey done of the American people that said one out of three was having a hard time sleeping. I'm one of those three. I, the first week, I think I got six hours sleep total. It was terrible. Wow. So, no, it's not normal, and it's not going to be normal for some time to come.
+No, I don't think so. I have not felt normal. I noticed the TV dispatched some recent survey done of the American people that said one out of three was having a hard time sleeping. I'm one of those three. I, the first week, I think I got six hours' sleep total. It was terrible. Wow. So, no, it's not normal, and it's not going to be normal for some time to come.
 
 [00:19:24] Caller 2 (Dave):  
 Yeah, this hit a lot closer to home than I imagined, but I guess you should expect something like that.

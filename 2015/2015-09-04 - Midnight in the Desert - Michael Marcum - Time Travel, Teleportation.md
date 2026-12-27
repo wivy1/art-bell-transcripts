@@ -2841,7 +2841,7 @@ Here's the thing about going backwards in time. I mean, this is why even theoret
 Boy, it sure is. Well, you know, it's just been an amazing story with you now, you know, spanning now decades, and I just wonder what the next step is. I like the idea of a book, but in terms of your actual experimentation, on the one hand you could say I'm done, I don't want to die. On the other hand you could say, I'm not done, I'm still in my prime, and if I did a big machine before, I can do a bigger one now or do it better.
 
 [02:56:00] Michael Marcum:  
-Well, I don't know about bigger. I mean, that was pretty. The last one was pretty big, and I did basically. There was like a oh geez, there was like probably four or five years worth of experimentation I could do with that before I decided to basically I want to get learn all I can. I mean, it's kind of like building a bigger and bigger particle accelerator. You don't. You want to basically milk it for all it's worth before you go build a bigger one. So,
+Well, I don't know about bigger. I mean, that was pretty. The last one was pretty big, and I did basically. There was like a oh geez, there was like probably four or five years' worth of experimentation I could do with that before I decided to basically I want to get learn all I can. I mean, it's kind of like building a bigger and bigger particle accelerator. You don't. You want to basically milk it for all it's worth before you go build a bigger one. So,
 
 [02:56:24] Art Bell:  
 A very fast question, maybe from Connecticut. I think. Hello.

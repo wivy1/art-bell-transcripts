@@ -371,7 +371,7 @@ Of course not.
 Yeah, you never do, right? You actually didn't have to do this on the show, but you chose. Well, you choose in life, not just on the show, but in life, not to wear shoes. Why?
 
 [00:35:31] Cody Lundin:  
-Well, that's a multi-pronged answer. One, I don't like being anyone's, you know what? And you can take a very highly trained special forces operator and take off their boots, and they're worthless. You know, so if I can take a hundred-dollar piece of gear and rip through a million dollars worth of training from the U.S. government, there's something wrong.
+Well, that's a multi-pronged answer. One, I don't like being anyone's, you know what? And you can take a very highly trained special forces operator and take off their boots, and they're worthless. You know, so if I can take a hundred-dollar piece of gear and rip through a million dollars' worth of training from the U.S. government, there's something wrong.
 
 [00:35:51] Art Bell:  
 All right, can I ask a quick question?

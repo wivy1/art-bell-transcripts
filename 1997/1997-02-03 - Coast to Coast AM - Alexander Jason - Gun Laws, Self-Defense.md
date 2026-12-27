@@ -2347,7 +2347,7 @@ And so you couple, as a matter of fact, if Clinton had not increased taxes in 93
 The president will give his State of the Union address tonight. I am told that one of the things he will propose is a $98 billion tax cut for American families. And the Republicans initially seemed to say, hey, right on. But now they're sort of beginning to hedge a little bit on it. How do you react to such a proposal?
 
 [02:52:54] Steve Forbes:  
-Well, you always have to read the fine print with this president. And there are a lot of small tax increases, apparently, that they're going to propose, tens of billions of dollars worth. And also, too, we do need a cut in the capital gains tax if we're to have this economy continue to grow and create new jobs.
+Well, you always have to read the fine print with this president. And there are a lot of small tax increases, apparently, that they're going to propose, tens of billions of dollars' worth. And also, too, we do need a cut in the capital gains tax if we're to have this economy continue to grow and create new jobs.
 
 [02:53:14] Art Bell:  
 All right, well, in that category, he is apparently going to propose up to a $500,000, one-time capital gains tax cut for the sale of a house.

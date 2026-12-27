@@ -740,7 +740,7 @@ I'll get to. Anyways, where was I? Sorry.
 Well, you were about to tell me what they were looking for because we don't have a lot of time. So
 
 [00:34:08] Caller 5:  
-I'm not exactly sure what they were looking for, but I mean they were really well financed and extreme high technology equipment, and then they dress really poorly and really shoddy shoes and clothes and trucks, beat up trucks. But like in a beat up truck, at least millions of dollars worth of computer equipment behind the seats of the truck.
+I'm not exactly sure what they were looking for, but I mean they were really well financed and extreme high technology equipment, and then they dress really poorly and really shoddy shoes and clothes and trucks, beat up trucks. But like in a beat up truck, at least millions of dollars' worth of computer equipment behind the seats of the truck.
 
 [00:34:27] Art Bell:  
 No kidding.

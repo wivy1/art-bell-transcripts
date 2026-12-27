@@ -839,7 +839,7 @@ They sure did, and that was a bizarre thing. Is that no one really knew what was
 Is that why we're not doing it so much anymore?
 
 [00:42:22] James Oberg:  
-Yeah, I'm probably going to do a book on that because we do have a real dysfunctional kind of partnership here and right now, and there's hours and hours worth of discussions there. But I think it's a case of just not understanding each other's programs and not reacting to each other's programs, but just to our misperceptions of them, and that's the issue that I really like to get into, both professionally and privately. Which is, we got to see things clearly, or else what we're doing in response are going to be wrong, and useless at best, and harmful at worst.
+Yeah, I'm probably going to do a book on that because we do have a real dysfunctional kind of partnership here and right now, and there's hours and hours' worth of discussions there. But I think it's a case of just not understanding each other's programs and not reacting to each other's programs, but just to our misperceptions of them, and that's the issue that I really like to get into, both professionally and privately. Which is, we got to see things clearly, or else what we're doing in response are going to be wrong, and useless at best, and harmful at worst.
 
 [00:42:58] Art Bell:  
 James, I saw The Right Stuff, and I kind of imagined that NASA in those early years really was kind of like that movie. Was it?

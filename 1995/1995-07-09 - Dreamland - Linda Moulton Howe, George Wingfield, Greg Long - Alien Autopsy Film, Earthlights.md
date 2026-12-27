@@ -182,7 +182,7 @@ And George, isn't it true that the photographer explained to Santilli that he ha
 [00:25:12] George Wingfield:  
 That's correct. The cameraman says that he worked for the military in the 1940s. And in June of 1947, this is a month earlier than is generally supposed, he was called. He was sent from Washington, D.C., down to Roswell to take part in a clear-up operation, which was to clear up the debris of a crashed flying disc. And also, this involved, he didn't know it at the time, but it involved the recovery of alien bodies, which was subsequently autopsied in a military hospital in Dallas, Texas.
 
-And he took several hours of film footage. Sixteen-millimeter film. This is sixteen-millimeter film. He took probably five or six hours. And most of it he developed himself and submitted to his superiors, which is what they wanted. And they got what they wanted, but there's quite a lot of footage left behind at the end of it. In fact, about 90 minutes worth.
+And he took several hours of film footage. Sixteen-millimeter film. This is sixteen-millimeter film. He took probably five or six hours. And most of it he developed himself and submitted to his superiors, which is what they wanted. And they got what they wanted, but there's quite a lot of footage left behind at the end of it. In fact, about 90 minutes' worth.
 
 [00:26:09] Art Bell:  
 So then, this footage that we now have is what was left over, rather than extra copies that he made?

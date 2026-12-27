@@ -422,7 +422,7 @@ Good evening, Art, from the Low Desert. This is Gary calling from Palm Springs.
 Welcome.
 
 [00:33:04] Caller 6 (Gary):  
-Thank you very much. First of all, I called you on the subject of Nostradamus, but I have to add my two cents worth about the email that you got. It just -
+Thank you very much. First of all, I called you on the subject of Nostradamus, but I have to add my two cents' worth about the email that you got. It just -
 
 [00:33:14] Art Bell:  
 Yes.

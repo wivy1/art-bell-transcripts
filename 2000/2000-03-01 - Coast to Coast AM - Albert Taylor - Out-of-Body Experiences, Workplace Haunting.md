@@ -326,7 +326,7 @@ Yeah, well, about twenty twenty-five feet away from it.
 Well, these milling machines-I really don't know what kind of machine. I was joking, you know, with a drill thing. I'm kind of sad. I'm sorry. What what what are they actually? What what do they do? If you were to get tangled up in one of them, what would happen to you?
 
 [00:32:39] Caller 1:  
-I would have about four seconds worth of life before it would be over. You don't have any time to react. You just can't.
+I would have about four seconds' worth of life before it would be over. You don't have any time to react. You just can't.
 
 [00:32:45] Art Bell:  
 Well, I mean, what would the machine do?

@@ -437,7 +437,7 @@ Oh, I got down exactly at the point that I'd given up putting line in there, and
 80,000 feet.
 
 [00:20:04] Mel Waters:  
-Zero. And I don't know, that translates to like, what, 15 miles worth of line?
+Zero. And I don't know, that translates to like, what, 15 miles' worth of line?
 
 [00:20:10] Art Bell:  
 Oh my God.

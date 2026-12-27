@@ -1328,7 +1328,7 @@ He gimmicked the program so that the minute I started working it, it would bomb.
 Oh, he sabotaged you. Oh, now that would make you very angry.
 
 [01:31:00] Lyn Buchanan:  
-Yes. Yes, I had spent a good eight months writing that program, and he did it on purpose. And as soon as it bombed, I looked up, and you know the generals were chuckling and all this, and he was standing in the back of the room, and he pointed his finger at me and mouthed "gotcha," and I got just flaming angry, and I know better than to do that because of the incidents that have happened in my life, and yet it was uncontrollable. And sure enough, many millions of dollars worth of computer equipment went down. And like I say, I wasn't about to tell anyone that I had done it because they would think I was crazy.
+Yes. Yes, I had spent a good eight months writing that program, and he did it on purpose. And as soon as it bombed, I looked up, and you know the generals were chuckling and all this, and he was standing in the back of the room, and he pointed his finger at me and mouthed "gotcha," and I got just flaming angry, and I know better than to do that because of the incidents that have happened in my life, and yet it was uncontrollable. And sure enough, many millions of dollars' worth of computer equipment went down. And like I say, I wasn't about to tell anyone that I had done it because they would think I was crazy.
 
 [01:31:50] Art Bell:  
 Do you know what happened to those computers?
@@ -1337,7 +1337,7 @@ Do you know what happened to those computers?
 Well, basically, they just kind of fried.
 
 [01:31:55] Art Bell:  
-They fried. Millions of dollars worth of computers fried.
+They fried. Millions of dollars' worth of computers fried.
 
 [01:31:59] Lyn Buchanan:  
 And so anyway, when I was standing there in front of General Stubblebine, he his scowl turned into a big wide grin, and he said, "Have I ever got a job for you?" And pretty soon there was in Washington D.C. in a program that I had never heard of, and in fact when they told me what the program was, my first reaction was I'm on Candid Camera, right? Because you know I didn't believe the government would have any kind of a program like that.

@@ -1369,7 +1369,7 @@ I just had a quick I guess, observance if you'd like to call it that, and then j
 Okay, observe first.
 
 [01:34:12] Caller 13 (John):  
-Well, last week my brother took a trip over to Jacksonville. He's going to just have a few weeks vacation, and he decided to take a Greyhound over there.
+Well, last week my brother took a trip over to Jacksonville. He's going to just have a few weeks' vacation, and he decided to take a Greyhound over there.
 
 [01:34:21] Art Bell:  
 Right.

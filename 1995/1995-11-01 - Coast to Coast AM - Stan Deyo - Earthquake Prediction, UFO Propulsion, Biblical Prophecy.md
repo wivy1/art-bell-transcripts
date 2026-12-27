@@ -2829,7 +2829,7 @@ Yeah, look, I don't know about Richard stuff. I've followed up Cuddy's videos. I
 Was just pointing it out.
 
 [02:40:08] Stan Deyo:  
-I'm not being. I'm being flippant. I there's so much going on at the moment that I'm getting a bit tired because we're working seven days a week here and getting about four hours sleep a night.
+I'm not being. I'm being flippant. I there's so much going on at the moment that I'm getting a bit tired because we're working seven days a week here and getting about four hours' sleep a night.
 
 [02:40:19] Art Bell:  
 Stan, you're right about that. There's so much going on. It's the quickening. That's what I call it. Listen, we're at the top of the hour. I'd like the audience in the next hour to be able to ask you a question. So relax and we'll be right back to you. Stan Deyo from Perth, Australia. Right back.

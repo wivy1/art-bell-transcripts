@@ -458,7 +458,7 @@ The wreckage itself is only about two and a half minutes worth film.
 About two and a half minutes.
 
 [00:25:04] Bob Shell:  
-The autopsy itself is about 18 minutes. The one that we've seen portions of. The tent scene of what Fox has is about two minutes of it. The whole scene is about 14 minutes long, and the first autopsy is about 12 minutes long. In addition to that, there's something on the order of about 90 minutes worth of assorted footage. It's all associated with this. That varies from good quality through to mediocre through to absolutely awful quality. And much of that is still in the process of being restored.
+The autopsy itself is about 18 minutes. The one that we've seen portions of. The tent scene of what Fox has is about two minutes of it. The whole scene is about 14 minutes long, and the first autopsy is about 12 minutes long. In addition to that, there's something on the order of about 90 minutes' worth of assorted footage. It's all associated with this. That varies from good quality through to mediocre through to absolutely awful quality. And much of that is still in the process of being restored.
 
 The most intriguing roll of film of all, to me, is one roll of film that has not been restored and put onto tape yet, but will be at some point.
 
@@ -2092,7 +2092,7 @@ Well, you are indeed a very, very brave man to come on to 5 o'clock in the morni
 I'm happy to be here.
 
 [02:04:21] Art Bell:  
-Truly a pleasure, and thank you very much. Have a good morning. All right, there you are, ladies and gentlemen. Nothing to hawk, nothing to gain, just information, lots of it, three hours worth of it.
+Truly a pleasure, and thank you very much. Have a good morning. All right, there you are, ladies and gentlemen. Nothing to hawk, nothing to gain, just information, lots of it, three hours' worth of it.
 
 [02:06:18] Art Bell:  
 Good morning, everybody, and welcome. If whatever radio station you are listening to does not carry the entire program, you might give them a call, and I always urge people to do this, and I'll do it again now. When you do, please be polite. We have a lot of very, very, what's the right word? A loyal fans of the program, and they get exercised greatly many times when they call radio stations. So please be nice if you do call, and I do urge you to call and ask them to carry more of the program. But by all means, be polite when you do so. Seem to be a reasonable person when you call.

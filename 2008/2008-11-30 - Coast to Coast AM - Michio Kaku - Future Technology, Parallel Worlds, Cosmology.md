@@ -746,7 +746,7 @@ There's nothing you can do. The even a comet could conceivably whip around the s
 Right.
 
 [01:50:42] Michio Kaku:  
-But then you would get about two weeks warning once you see the tail. In a worst case scenario, a comet could sneak up from behind the sun with no tail, sprout a tail, and then you have two weeks warning before it clobbers the Earth. So that's something to think about. That's the worst case scenario for a cometary impact. Two weeks warning.
+But then you would get about two weeks' warning once you see the tail. In a worst case scenario, a comet could sneak up from behind the sun with no tail, sprout a tail, and then you have two weeks' warning before it clobbers the Earth. So that's something to think about. That's the worst case scenario for a cometary impact. Two weeks' warning.
 
 [01:51:03] Art Bell:  
 I've actually seen depictions of what would occur, and I'm told that all life on Earth would be gone, right down to the lowest level possible. And that if there ever was to be life on Earth again after a hit like that, it would come from sort of a middle place under the Earth. In other words, of far enough below the Earth so that the fire would not consume it, and yet not so far into the Earth that the heat would kill it. So eventually, microbes would crawl back up from this center location and re-inhabit. You know, there'd be life once again on Earth, but this would be millions or billions of years from impact.

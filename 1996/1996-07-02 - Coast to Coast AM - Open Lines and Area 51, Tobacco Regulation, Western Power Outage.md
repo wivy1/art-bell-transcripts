@@ -1380,7 +1380,7 @@ Good morning, everybody. With reference to the lady who called about the Fullert
 
 Now, those perhaps who actually did go and apply, if they could prove they were turned down because of specific discriminatory reasons. Those might have a chance in court. But to imagine that people could go and apply for a settlement based on the fact that they would tell their attorney that well, they thought about going down to apply, but they didn't because they thought they'd be discriminated against. That they could collect. That's nuts. Absolutely nuts. 
 
-And so my and also my comment on the callers was not a reflection on that particular caller. It was the prior two hours worth of callers or the majority of them. Something crazy out there tonight. Absolutely crazy. Maybe it is the continuing window of full moon or something-I don't know. West of the Rockies, you're on the air. Hello, hello, goodbye. East of the Rockies, you're on the air. Good morning.
+And so my and also my comment on the callers was not a reflection on that particular caller. It was the prior two hours' worth of callers or the majority of them. Something crazy out there tonight. Absolutely crazy. Maybe it is the continuing window of full moon or something-I don't know. West of the Rockies, you're on the air. Hello, hello, goodbye. East of the Rockies, you're on the air. Good morning.
 
 [01:41:24] Caller 26:  
 Good morning, Art.

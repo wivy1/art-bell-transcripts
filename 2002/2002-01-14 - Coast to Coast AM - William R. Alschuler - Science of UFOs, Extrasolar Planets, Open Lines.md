@@ -1049,7 +1049,7 @@ Well, that depends, I guess. I think that there is equipment in the world if it 
 Well, that's not very far.
 
 [01:06:37] William R. Alschuler:  
-No, but it's you know it's far enough depending on the speed to give you either hours warning or days warning or maybe just minutes' warning, depending on what it's doing.
+No, but it's you know it's far enough depending on the speed to give you either hours' warning or days' warning or maybe just minutes' warning, depending on what it's doing.
 
 [01:06:45] Art Bell:  
 That's right. Just minutes.
@@ -1779,7 +1779,7 @@ Really?
 Yep. But Halley's comet is largely ice, and the feeling is that while that would do damage, it wouldn't be as significant as if it were solid rock. Of course, there are some solid rocks around which are that big, and maybe some of them will eventually head our way. Though, as I think I said earlier, we don't know of any. A one-mile diameter item would be enough, probably, to completely blow away, say, the whole of Manhattan. The whole of Manhattan and some surroundings, also, and create significant firestorms in the forests of the Northeast.
 
 [02:02:53] Art Bell:  
-Now, then, of curiosity, should we? Let's say we detected something like this, and we said to ourselves, okay, next time around in three years next time around it's going to hit us. It would seem like a high probability. You know we can get the numbers crunch better when it gets closer, but a high probability it's going to hit us. And we had three years warning. What could we do about it?
+Now, then, of curiosity, should we? Let's say we detected something like this, and we said to ourselves, okay, next time around in three years next time around it's going to hit us. It would seem like a high probability. You know we can get the numbers crunch better when it gets closer, but a high probability it's going to hit us. And we had three years' warning. What could we do about it?
 
 [02:03:19] William R. Alschuler:  
 I think the best bet would probably be to try to divert it. There's an argument going on about this, but if we tried to blow it up, something that was say 10 miles in diameter disintegrated into things which were a mile in diameter, which sprayed us. That maybe some would miss us, but some would still hit. Yes. Would do major damage. So it might be a wiser course to try to implant rocket motors on the thing, or maybe to somehow put up shielded bomb explosions, which forced it to take a slightly different path and miss us altogether.

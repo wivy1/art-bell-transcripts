@@ -3050,7 +3050,7 @@ It's going to be the most boring damn election we've ever had.
 There is. You're exactly right. But Gore's involved. I mean, there's so many people that are involved in this deal.
 
 [02:14:04] Art Bell:  
-I have held the view for a long time, and if it turns out to be Bush Gore, I honestly hold the view that there's not two cents worth of difference in the way they will govern.
+I have held the view for a long time, and if it turns out to be Bush Gore, I honestly hold the view that there's not two cents' worth of difference in the way they will govern.
 
 [02:14:14] Caller 22:  
 They can't do anything. They're not in control. They're just a fantastic figurehead. They're able to communicate.

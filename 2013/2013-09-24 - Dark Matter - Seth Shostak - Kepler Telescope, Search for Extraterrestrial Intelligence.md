@@ -173,7 +173,7 @@ I you know I don't know the answer to that. It wasn't terribly expensive. It was
 Well, there you go. We should have spent billions.
 
 [00:31:37] Seth Shostak:  
-Well, maybe we should. Well, there's this good news with Kepler. I mean, I will say something here because you know you can't point it very accurately. You can't use it for finding planets anymore, but it's still usable for other astronomical projects. So NASA is soliciting the astronomical community and saying, hey, you know, can you think of something that you could use a space based telescope that's really in great shape, except we can't point it extremely accurately? So there's that. Plus the fact that there's something like two years worth of data that Kepler made before the wheel quit. That's still in the data processing pipeline, so it will undoubtedly, you know, be the discoverer of yet another couple of thousand planets. So,
+Well, maybe we should. Well, there's this good news with Kepler. I mean, I will say something here because you know you can't point it very accurately. You can't use it for finding planets anymore, but it's still usable for other astronomical projects. So NASA is soliciting the astronomical community and saying, hey, you know, can you think of something that you could use a space based telescope that's really in great shape, except we can't point it extremely accurately? So there's that. Plus the fact that there's something like two years' worth of data that Kepler made before the wheel quit. That's still in the data processing pipeline, so it will undoubtedly, you know, be the discoverer of yet another couple of thousand planets. So,
 
 [00:32:20] Art Bell:  
 I hope so. If not, then maybe they can sell it on Amazon.

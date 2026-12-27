@@ -1235,7 +1235,7 @@ I don't think that the greys are. You know, I wouldn't argue that the, for examp
 Isn't it also reasonable that if we're being watched and not contacted, again we come back to this prime directive. I suppose if we're being watched and not contacted, we might get exactly what we get, and that is occasional photographs that really cannot be explained. Even Blue Book came up with quite a bit, a fairly decent percentage that simply had no rational explanation. They shook their heads and said, "We don't know."
 
 [01:51:27] Seth Shostak:  
-Well, I'm not sure that I agree with that. I really have problems with that because if we're just talking about five years worth of sightings or even ten years, I would say, okay, the fact that these pictures are you know you look at the pictures of the UFO seen over Hawaii recently, or the descriptions of what was seen at O'Hare Airport here in November and so forth.
+Well, I'm not sure that I agree with that. I really have problems with that because if we're just talking about five years' worth of sightings or even ten years, I would say, okay, the fact that these pictures are you know you look at the pictures of the UFO seen over Hawaii recently, or the descriptions of what was seen at O'Hare Airport here in November and so forth.
 
 [01:51:47] Art Bell:  
 Yes.

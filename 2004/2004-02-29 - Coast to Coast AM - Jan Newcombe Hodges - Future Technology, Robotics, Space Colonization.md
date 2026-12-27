@@ -342,7 +342,7 @@ Hi, Art. This is Jack in Tucson.
 Hey, Jack.
 
 [00:32:51] Caller 9 (Jack):  
-I'd like to say first off that review was excellent. It was right on the money, and I can tell you I spent almost $10 for the popcorn and a drink, and I don't think I got 10 cents worth.
+I'd like to say first off that review was excellent. It was right on the money, and I can tell you I spent almost $10 for the popcorn and a drink, and I don't think I got 10 cents' worth.
 
 [00:33:01] Art Bell:  
 It's almost enough to make me jump in the car and go see it in the theater, not wait for the DVD. And there are not many movies I will do that for. But it sounds like a monstrously important emotional impact on people, and that's what a good movie is, huh?
@@ -665,7 +665,7 @@ I was contacted by Three Mile Island personnel, and they said we have to get in 
 Uh-huh.
 
 [00:50:01] Jan Newcombe Hodges:  
-All right. And the robot itself could be equipped with spotlights, monitoring equipment, hydrolancing to wash down walls. Had a major gripper on there; it could pick up 250 pounds worth of material, move things out of the way, go in. Basically, it went in where humans couldn't go first. It was the first entry unit.
+All right. And the robot itself could be equipped with spotlights, monitoring equipment, hydrolancing to wash down walls. Had a major gripper on there; it could pick up 250 pounds' worth of material, move things out of the way, go in. Basically, it went in where humans couldn't go first. It was the first entry unit.
 
 [00:50:21] Art Bell:  
 Did you operate it when it went in, Jan?

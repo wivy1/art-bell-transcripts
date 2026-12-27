@@ -2157,7 +2157,7 @@ You know, one one thing that I think sometimes gets missed. You know, we could l
 Okay, I see where you're coming from, but still, you've got to propel car A, B, C, and D, millions of them, from here to there, and that's going to cost a lot of energy, right?
 
 [02:16:05] Caller 24 (Joe):  
-Yes, it would. But we have a lot of coal in this country. We have, you know, there's still a lot of oil, but we could generate electricity using it more efficiently. Use, you know, pollution controls. You know, millions of dollars worth of pollution controls to really get it clean electricity and just be more efficient.
+Yes, it would. But we have a lot of coal in this country. We have, you know, there's still a lot of oil, but we could generate electricity using it more efficiently. Use, you know, pollution controls. You know, millions of dollars' worth of pollution controls to really get it clean electricity and just be more efficient.
 
 [02:16:28] Art Bell:  
 And according to this trucker that called a little while ago. Every emission control they put on a car reduces the mileage that it gets, or truck.
@@ -2235,7 +2235,7 @@ And you know, the only reason we have 6 billion plus people on the planet is bec
 Dead right.
 
 [02:21:07] Caller 25 (Sean):  
-And at any given time in this country, we've only got about what three days worth of food on reserve.
+And at any given time in this country, we've only got about what three days' worth of food on reserve.
 
 [02:21:13] Art Bell:  
 Something like that.
@@ -2427,7 +2427,7 @@ Listen to you a long time. First-time caller. I've been waiting about an hour no
 Uh huh.
 
 [02:30:31] Caller 29:  
-And I've got to put my two cents worth on this energy crisis.
+And I've got to put my two cents' worth on this energy crisis.
 
 [02:30:35] Art Bell:  
 Fire away.
@@ -2867,7 +2867,7 @@ I think it can. And the question that you're asking, "Would we kill for oil?" is
 Well, you're about the fifth person this morning, at least, to tell me that. You're absolutely correct. I happen to believe that also. We are doing that, but there's. It's going to get a lot worse. It's going to get a whole lot worse.
 
 [02:53:08] Caller 36 (Brian):  
-It seems that Bush's energy solution is all centers around ANWR, which the stories differ, the estimates differ. You know, is it six months worth of supply up there or a couple of years? Regardless, I think that we should conserve that for national emergencies, primarily war and protection of our country, rather than just squandering that as we do much of the other.
+It seems that Bush's energy solution is all centers around ANWR, which the stories differ, the estimates differ. You know, is it six months' worth of supply up there or a couple of years? Regardless, I think that we should conserve that for national emergencies, primarily war and protection of our country, rather than just squandering that as we do much of the other.
 
 [02:53:33] Art Bell:  
 I'm - I absolutely agree with you. Listen, thank you so very much for calling.

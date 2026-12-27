@@ -44,7 +44,7 @@ Yes, that's right. Nothing keeps going up forever. Eventually, and not eventuall
 Do we have any idea, Mish, how many of these kinds of loans were made?
 
 [00:07:43] Michael Shedlock:  
-Oh, there's trillions of dollars worth of these loans that were made. Some of them are resetting now, and actually, that's why the Fed has been on this massive campaign here of slashing interest rates. It's to bail out some of these people that got into ARMs, these teaser rates that Greenspan recommended back in 2003, 2004. Those rates are about ready to reset now, so the Fed has slashed interest rates, hoping, like heck, that it can prevent some of these people or keep some of these people in their homes. But it's not going to work.
+Oh, there's trillions of dollars' worth of these loans that were made. Some of them are resetting now, and actually, that's why the Fed has been on this massive campaign here of slashing interest rates. It's to bail out some of these people that got into ARMs, these teaser rates that Greenspan recommended back in 2003, 2004. Those rates are about ready to reset now, so the Fed has slashed interest rates, hoping, like heck, that it can prevent some of these people or keep some of these people in their homes. But it's not going to work.
 
 [00:08:25] Art Bell:  
 That's what I was going to ask: Is it going to work?

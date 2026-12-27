@@ -451,7 +451,7 @@ It could have been extremely bad. It would have been a nightmare. It would have 
 And so we certainly will. Yes.
 
 [00:52:15] Richard Preston:  
-I wanted to mention to you that what I discovered when I was working on the new book. The title of this new book is the Cobra Event, and it's a novel. It's a suspense novel about biological terrorism, and it's based on about three years worth of research that I did. And there's quite a lot of nonfiction in the book. There's quite a lot of reality in it. One of the things I discovered was that one of the reasons why the United States Army was so scared about Ebola virus near Washington is that Ebola virus is now known to be what is called a strategic operational biological weapon. It is a weapon, and it has apparently been loaded into warheads.
+I wanted to mention to you that what I discovered when I was working on the new book. The title of this new book is the Cobra Event, and it's a novel. It's a suspense novel about biological terrorism, and it's based on about three years' worth of research that I did. And there's quite a lot of nonfiction in the book. There's quite a lot of reality in it. One of the things I discovered was that one of the reasons why the United States Army was so scared about Ebola virus near Washington is that Ebola virus is now known to be what is called a strategic operational biological weapon. It is a weapon, and it has apparently been loaded into warheads.
 
 [00:52:55] Art Bell:  
 Now wait a minute, Richard. I thought that the U.S. didn't do that kind of thing anymore.

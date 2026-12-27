@@ -248,7 +248,7 @@ An argon or a fluorescent or some other frequency.
 That's correct.
 
 [00:32:30] Caller 2 (Stephen):  
-Again, just had to throw my two cents worth in.
+Again, just had to throw my two cents' worth in.
 
 [00:32:34] Art Bell:  
 But think about it. Think about what's enabling us to begin to see them. We stumbled across a gigantic, incredibly large phenomena that's real, and there are creatures coexisting on the planet with us that we're just now starting to see. That's pretty incredible stuff.

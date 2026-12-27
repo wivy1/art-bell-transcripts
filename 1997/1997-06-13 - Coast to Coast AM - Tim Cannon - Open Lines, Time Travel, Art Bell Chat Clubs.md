@@ -2549,7 +2549,7 @@ Uh... I don't mean to be disrespectful, but, uh...
 That's all right. If you want to be disrespectful, go ahead.
 
 [02:27:28] Caller 29:  
-I just thought I'd throw in my two cents worth. I've been listening to you do what I consider is waste your time tonight, talking nonsense. My feeling is that there is no.
+I just thought I'd throw in my two cents' worth. I've been listening to you do what I consider is waste your time tonight, talking nonsense. My feeling is that there is no.
 
 [02:27:43] Art Bell:  
 I'm curious about one thing, sir.
@@ -2591,10 +2591,10 @@ I beg your pardon?
 I've heard a lot of phrases.
 
 [02:28:17] Caller 29:  
-Yeah. Well, I like I said, it's just my two cents worth. But
+Yeah. Well, I like I said, it's just my two cents' worth. But
 
 [02:28:21] Art Bell:  
-Well, no, I'm happy for you to throw in your two cents worth. But how can you be sure?
+Well, no, I'm happy for you to throw in your two cents' worth. But how can you be sure?
 
 [02:28:29] Caller 29:  
 Well, I just-

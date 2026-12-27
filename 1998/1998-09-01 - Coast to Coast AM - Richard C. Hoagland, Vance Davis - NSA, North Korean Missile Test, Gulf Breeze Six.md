@@ -1073,7 +1073,7 @@ Not particularly, actually,
 Because in the intelligence community, technical remote viewing is only one piece of a multitude of information gathering devices.
 
 [01:02:23] Art Bell:  
-Yeah, I've asked every remote viewer that I've had on, and I think I've had most of them, if not all. And they all say remote viewing has ended, which is interesting because if it worked, it wouldn't have been ended. I mean, anybody with two cents worth of common sense would know politics or not, chuckle factor or not. If it really worked, it would still be going on now. Period.
+Yeah, I've asked every remote viewer that I've had on, and I think I've had most of them, if not all. And they all say remote viewing has ended, which is interesting because if it worked, it wouldn't have been ended. I mean, anybody with two cents' worth of common sense would know politics or not, chuckle factor or not. If it really worked, it would still be going on now. Period.
 
 [01:02:49] Vance Davis:  
 Even if it worked 25% of the time,

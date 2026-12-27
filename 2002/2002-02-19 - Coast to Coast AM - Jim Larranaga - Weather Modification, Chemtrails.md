@@ -290,7 +290,7 @@ Hi, Art. Well, actually, it was back in 1998. There was a tremendously awesome h
 You know, I think I remember the reports of that.
 
 [00:44:15] Jim Larranaga:  
-Yeah, millions of dollars worth of damage back then.
+Yeah, millions of dollars' worth of damage back then.
 
 [00:44:18] Art Bell:  
 What was it like?

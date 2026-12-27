@@ -125,7 +125,7 @@ It was promptly on the dot at 11 a.m. We got Jim Garvin on the phone, and we spe
 Okay.
 
 [00:15:04] Richard C. Hoagland:  
-And Peter would be with us, but he is zonked tonight because he only had three hours sleep last night. Apparently, there is some case he's preparing.
+And Peter would be with us, but he is zonked tonight because he only had three hours' sleep last night. Apparently, there is some case he's preparing.
 
 [00:15:09] Art Bell:  
 That's right. If you can give me the substance of the call and the bottom line.
@@ -1964,7 +1964,7 @@ As far as the global warming issue goes, I don't know which is more important. T
 Well, I hate to inject politics, but it's unavoidable. I mean, we are not implementing the Kyoto Treaty. There was a big brouhaha here recently, where the president, he said, bureaucracy released a report saying that indeed man's hand is responsible for what's going on. All the rest of it. The president went berserk, said it came from his own bureaucracy, and he didn't agree with the report at all. And we're not going to really take any action. It looks as though other than what we did for with respect to the ozone, but with respect to global warming, we are not going to implement any change that will affect our economy, which is already highly affected right now anyway. Any comments on all that?
 
 [02:39:45] Ramon E. Lopez:  
-Well, my personal view is that it would not be a smart thing to impose, essentially hundreds of billions of dollars worth of taxes on our economy to deal with an issue that still, scientifically, we have not worked through completely. I think that that additional study is needed, and eventually we might have to try to do some kind of remediation to deal with.
+Well, my personal view is that it would not be a smart thing to impose, essentially hundreds of billions of dollars' worth of taxes on our economy to deal with an issue that still, scientifically, we have not worked through completely. I think that that additional study is needed, and eventually we might have to try to do some kind of remediation to deal with.
 
 [02:40:16] Art Bell:  
 What do you say to the people who say yes, but by the time we conclusively prove it scientifically, it will be too late.

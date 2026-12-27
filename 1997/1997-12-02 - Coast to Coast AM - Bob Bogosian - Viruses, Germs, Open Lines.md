@@ -144,7 +144,7 @@ Yep.
 But I, you know, I figure, you know, if the world was really going to come to an end, that you know, he would try to make it as cheap as possible.
 
 [00:17:12] Art Bell:  
-Well, there's a million ways that you could look at it. In other words, he needs the money to go and do what he's going to do. Yeah, and he says that outright, and I understand that. The other though is that he's now selling. In other words, once he's let all of this out on videotape, that's really going to be the end of it because that's all you need. You don't need to go to the thousands of dollars worth of courses anymore. So, who knows? Yeah, you know the answer for you personally. What if you don't think it's a good deal? Don't buy it.
+Well, there's a million ways that you could look at it. In other words, he needs the money to go and do what he's going to do. Yeah, and he says that outright, and I understand that. The other though is that he's now selling. In other words, once he's let all of this out on videotape, that's really going to be the end of it because that's all you need. You don't need to go to the thousands of dollars' worth of courses anymore. So, who knows? Yeah, you know the answer for you personally. What if you don't think it's a good deal? Don't buy it.
 
 [00:17:49] Caller 2 (John):  
 You got it.

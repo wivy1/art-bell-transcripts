@@ -1169,7 +1169,7 @@ Yeah, but he's going to leave eventually. Eventually, and there's going to be an
 Well, I'm worried because it looks like the Bush administration is hell bent on militarizing space, and we can talk about this now or later in the program. But when you militarize space, that's completely 180 degrees away from commercial development.
 
 [01:46:15] Art Bell:  
-Listen, I can go further than Richard with this in this regard. Here's my view: we worry a lot about a war about ICBMs taking off from Russia or China or wherever, all and heading toward the U.S. and we'd have what 35 minutes warning or 30 minutes warning or less, whatever it is, except for the subs and they get here pretty quickly. However, if you had a bomb in space or several bombs in space, there wouldn't be any warning at all, would there? In other words, you would simply see a city disappear. It would, right?
+Listen, I can go further than Richard with this in this regard. Here's my view: we worry a lot about a war about ICBMs taking off from Russia or China or wherever, all and heading toward the U.S. and we'd have what 35 minutes' warning or 30 minutes' warning or less, whatever it is, except for the subs and they get here pretty quickly. However, if you had a bomb in space or several bombs in space, there wouldn't be any warning at all, would there? In other words, you would simply see a city disappear. It would, right?
 
 [01:46:58] David Livingston:  
 Absolutely. But there also would not be any warning if you put a bomb on a freighter and sailed into New York Harbor or into San Francisco or Oakland. Or if someone said you could mail it by FedEx, you know, or bring it in on a ride or truck across the border.

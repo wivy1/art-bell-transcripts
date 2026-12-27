@@ -283,7 +283,7 @@ I guess so. I mean, it's not like you hear about it a lot on the news or even at
 Well, it would. And I've been doing some research on tsunamis, and it's interesting that every so often on this planet, a really big wave comes. Apparently, almost all of China was inundated by a wave about 15,000 years ago. So much so that there are areas in China that are called Ivory Mountains, where they mine ivory from animal tusks. That were these enormous quantities of animals were swept up into this area in central China like seaweed is swept up at the edge of the beach when the tide comes in.
 
 [00:28:38] Art Bell:  
-So if this baby goes, the United States would have about seven hours notice, maybe.
+So if this baby goes, the United States would have about seven hours' notice, maybe.
 
 [00:28:45] Whitley Strieber:  
 They would be the seven worst hours in history, and we would have seven to ten hours. Ten hours. New York would have the seven hours, of course, and Bermuda would have about two. The Bahamas and I mean, we wouldn't get that far, but down in the central and eastern Caribbean, they'd have eight or nine hours, and Canada would have seven, about also and that wave could range anywhere from 50 or 60 feet to 300 feet in height, and it would-

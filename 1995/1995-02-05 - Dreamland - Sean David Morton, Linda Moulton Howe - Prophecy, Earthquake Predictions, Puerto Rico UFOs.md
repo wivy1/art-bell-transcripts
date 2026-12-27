@@ -331,7 +331,7 @@ All right, we're on the air on KVI, of course, in Seattle, and so I'm sure they'
 Well, the thing about volcanic volcanoes is that unlike earthquake prediction, which is somewhat of an arcane psychic science. There's a great deal of warning that comes before a volcano. They have sensors all over that mountain, and so if now this is of course if the government agrees to actually warn the people in Seattle before something like this occurs, but they knew well in advance before Mount St. Helens blew and were able to evacuate much of the towns of Mount St. Helens there in Washington and Oregon.
 
 [00:37:11] Art Bell:  
-What do you know about policy with regard to warnings? For example, if there was going to be a catastrophic quake and they had 24 hours notice in Southern California, would they tell everybody or not?
+What do you know about policy with regard to warnings? For example, if there was going to be a catastrophic quake and they had 24 hours' notice in Southern California, would they tell everybody or not?
 
 [00:37:22] Sean David Morton:  
 Well, they didn't here in Southern California. The calls that I got here was that, and I got calls from friends of mine who were paramedics and they were in the air 24 hours a day in emergency mode eight days before the Northridge quake actually occurred, and they were calling me on the phone saying, "Look, I don't know what's going on, but something is about to happen. It's costing the city $75,000 to $100,000 a day to have these emergency paramedics up in the air, and we don't know why we're up here."

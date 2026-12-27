@@ -341,7 +341,7 @@ Great!
 Just what we need.
 
 [00:37:49] Sean David Morton:  
-Well, all these countries will be crippled, and I want you to remember this term because you're going to hear a lot about it. They're called polymorphic viruses, and they're going to alter code to evade detection and wreak a huge amount of damage. And these PVs, as they'll be called, will cause they'll cause billions of damage, billions of dollars worth of damage, and lost data. They'll also be used to excuse and empower a consortium of internet police, possibly out of the United Nations. So we need to watch for copyright infringement, trademark violations, and other sins against intellectual property.
+Well, all these countries will be crippled, and I want you to remember this term because you're going to hear a lot about it. They're called polymorphic viruses, and they're going to alter code to evade detection and wreak a huge amount of damage. And these PVs, as they'll be called, will cause they'll cause billions of damage, billions of dollars' worth of damage, and lost data. They'll also be used to excuse and empower a consortium of internet police, possibly out of the United Nations. So we need to watch for copyright infringement, trademark violations, and other sins against intellectual property.
 
 [00:38:22] Art Bell:  
 And all of this will no doubt begin as some little clerk in a government office in some obscure place opens a piece of email that says "I love you."

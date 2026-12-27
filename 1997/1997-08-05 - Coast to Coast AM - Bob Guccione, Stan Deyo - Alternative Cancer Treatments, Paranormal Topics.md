@@ -392,7 +392,7 @@ Oh you're right. If you depend entirely on the system, you're dead. If you can a
 Actually, they tried to kill all vitamins. You know, they were raiding vitamin. In fact, they still do. They raid vitamin stores.
 
 [00:36:43] Bob Guccione:  
-Because people are taking vitamins not medicine. They take vitamins to prevent, as a prophylactic experience, to prevent the use of medicines down the line, and that takes money out of the pockets of the pharmaceutical companies. And we're talking about tens of billions of dollars worth of business that these corporations throw off.
+Because people are taking vitamins not medicine. They take vitamins to prevent, as a prophylactic experience, to prevent the use of medicines down the line, and that takes money out of the pockets of the pharmaceutical companies. And we're talking about tens of billions of dollars' worth of business that these corporations throw off.
 
 [00:37:04] Art Bell:  
 It's always money.

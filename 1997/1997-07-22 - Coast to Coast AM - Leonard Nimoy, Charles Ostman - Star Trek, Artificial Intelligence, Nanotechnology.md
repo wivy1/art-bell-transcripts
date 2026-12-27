@@ -1871,7 +1871,7 @@ Good morning. All right, this is Marcus, your Episcopal Pagan in Portland.
 Welcome.
 
 [02:15:52] Caller 15 (Marcus):  
-Hi. Let me throw my two cents worth in here. As somebody who's got over 17 years in computer operations as an end user, I have a rather jaundiced view about the omnipotence of computers to begin with. And take it from personal experience, if a computer or computer-like device ever achieved sentience, ever had the what I think it's been referred to as the order of connectivity duplicating that in the human brain of such a complexity that sentience were possible,
+Hi. Let me throw my two cents' worth in here. As somebody who's got over 17 years in computer operations as an end user, I have a rather jaundiced view about the omnipotence of computers to begin with. And take it from personal experience, if a computer or computer-like device ever achieved sentience, ever had the what I think it's been referred to as the order of connectivity duplicating that in the human brain of such a complexity that sentience were possible,
 
 [02:16:19] Art Bell:  
 Yes,

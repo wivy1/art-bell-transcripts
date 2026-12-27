@@ -2339,7 +2339,7 @@ Ah, reverse speech.
 Yes.
 
 [02:30:27] Caller 33:  
-I have called around. I am looking for any help that anyone can give me about getting the equipment to do this. I mean, as far as a regular cassette player, I call around, and we're talking four and five hundred dollars worth of equipment. From what I, you know, talking to people.
+I have called around. I am looking for any help that anyone can give me about getting the equipment to do this. I mean, as far as a regular cassette player, I call around, and we're talking four and five hundred dollars' worth of equipment. From what I, you know, talking to people.
 
 [02:30:45] Art Bell:  
 Nah, nah, nah, nah, nah. My-

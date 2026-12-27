@@ -608,7 +608,7 @@ Everyone. Everyone.
 Is this going 24 hours a day?
 
 [00:42:41] Seth Shostak:  
-No, I wish it were. It's not. It goes 24 hours a day when we're on the telescope, but you know they're in Green Bank. We can only afford to pay for about a quarter of the telescope time that's available on that antenna. So that means that every couple of months we get a couple of weeks worth of observing time.
+No, I wish it were. It's not. It goes 24 hours a day when we're on the telescope, but you know they're in Green Bank. We can only afford to pay for about a quarter of the telescope time that's available on that antenna. So that means that every couple of months we get a couple of weeks' worth of observing time.
 
 [00:42:59] Art Bell:  
 Oh my! Oh my! I say again, why, as a society, a civilized technological society, are we not looking full time with the best we have, Seth?
@@ -2075,7 +2075,7 @@ Well, I'm not sure whom I'd call. You know, I really don't know. I suspect that 
 You'd certainly want to be really sure before you made a call to the press.
 
 [02:31:28] Seth Shostak:  
-That's right, and that's why I think that the scenario depicted in these protocols is probably unrealistic because it takes time to be really sure. It takes you know a couple of days worth of confirmation. I mean, we've seen that it took 24 hours to track down that that signal we got last year that was due to a satellite, and you know it may take a couple of days before you're really sure, and you don't want to cry wolf. You don't want to say you found it and it turns out you haven't. But you can see what's going to happen. You know, half halfway through that confirmation process, some paper is going to decide, well, this looks close enough. We're going to run with it anyhow.
+That's right, and that's why I think that the scenario depicted in these protocols is probably unrealistic because it takes time to be really sure. It takes you know a couple of days' worth of confirmation. I mean, we've seen that it took 24 hours to track down that that signal we got last year that was due to a satellite, and you know it may take a couple of days before you're really sure, and you don't want to cry wolf. You don't want to say you found it and it turns out you haven't. But you can see what's going to happen. You know, half halfway through that confirmation process, some paper is going to decide, well, this looks close enough. We're going to run with it anyhow.
 
 [02:32:02] Art Bell:  
 Take the SOHO incident, since it's such a good one. You were a couple of days before you decided that was SOHO, and for a while you thought, well, it could be ET, assuming that confirmations had continued to come in, and that it wasn't SOHO. How much more time? How much more time than two days would have gone by before there would have been a general sort of announcement?
@@ -2288,7 +2288,7 @@ Well, you know, it depends on how limited, unlimited is. I guess unlimited,
 Unlimited.
 
 [02:40:36] Seth Shostak:  
-Well, if it's really unlimited, yep. You would build a very large collecting area on the backside of the moon. That's the first thing you'd do, and maybe you'd build it out of these small satellite dishes that are made in such enormous quantity now because they're inexpensive and you can just you know cover acres and acres, square miles worth of real estate with those things and make a huge antenna that way. That's an obvious thing to do.
+Well, if it's really unlimited, yep. You would build a very large collecting area on the backside of the moon. That's the first thing you'd do, and maybe you'd build it out of these small satellite dishes that are made in such enormous quantity now because they're inexpensive and you can just you know cover acres and acres, square miles' worth of real estate with those things and make a huge antenna that way. That's an obvious thing to do.
 
 [02:41:00] Art Bell:  
 It's true, and again, referencing the movie Contact, Jodie Foster was using such a lashup with large, larger dishes.

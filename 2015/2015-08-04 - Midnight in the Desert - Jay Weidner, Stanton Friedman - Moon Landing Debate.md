@@ -1161,7 +1161,7 @@ Okay, well, check that out, Art. I think you'll be kind of fascinated by the que
 All right.
 
 [01:58:00] Caller 4:  
-So that's my three cents worth for tonight.
+So that's my three cents' worth for tonight.
 
 [01:58:03] Jay Weidner:  
 Yeah.

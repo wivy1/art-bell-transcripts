@@ -737,7 +737,7 @@ So I come home and try to digest because I wasn't sleeping well. I go down to th
 Yes.
 
 [00:57:28] Caller 4:  
-So I figure I'll try to get a couple hours sleep. Come back the next night. Next night, okay. Beautiful. Go down there at dusk. Beautiful sunset on the beach. Start my signaling process.
+So I figure I'll try to get a couple hours' sleep. Come back the next night. Next night, okay. Beautiful. Go down there at dusk. Beautiful sunset on the beach. Start my signaling process.
 
 [00:57:41] Art Bell:  
 I hope. By the way, you were using a C. Crane LED light.

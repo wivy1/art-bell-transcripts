@@ -1003,7 +1003,7 @@ Three months.
 Yeah, three months, and even then, the astronomers won't be able to gauge the effects of this thing as it comes by.
 
 [01:20:07] Art Bell:  
-Okay, Ed, hold on. We're at the top of the hour. About three months notice. Gee, for something that big, that means it does come in quickly.
+Okay, Ed, hold on. We're at the top of the hour. About three months' notice. Gee, for something that big, that means it does come in quickly.
 
 Well, I'm almost sorry I asked. Major Ed Dames, is my guest. We have a lot of material to get through. The mystery rash, the fossilized tooth, the next target here on U.S. soil, the terrorists. We'll be right back. Oh my God.
 

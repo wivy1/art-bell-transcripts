@@ -2025,7 +2025,7 @@ I mean, I didn't want to be in a situation and caught up and get caught in the c
 Trying to figure out whether you could survive.
 
 [02:06:21] Chad Martin:  
-Yeah, and then I so I packed up, on two weeks, three weeks worth of food, about a month worth of water, all the firewood I can get. I did run out of firewood, three nights before I left. But thank God a rancher came through for me. So I just packed up and I took off and I found that plateau and I'm driving up this old mining road and I'm just tearing the hell out of my van, and I come around this bend, and there is this phone booth, and it's just so odd. I'm looking.
+Yeah, and then I so I packed up, on two weeks, three weeks' worth of food, about a month worth of water, all the firewood I can get. I did run out of firewood, three nights before I left. But thank God a rancher came through for me. So I just packed up and I took off and I found that plateau and I'm driving up this old mining road and I'm just tearing the hell out of my van, and I come around this bend, and there is this phone booth, and it's just so odd. I'm looking.
 
 [02:06:52] Art Bell:  
 So then, did you actually begin all of this? I mean, this is almost. We talked about urban legends before I got you on the phone. This is almost in the category of the urban legend. You know, the phone booth out in the middle of the desert with a guy who talks to people from around the world.

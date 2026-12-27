@@ -1944,7 +1944,7 @@ Okay, well, your system could be used for anything, any sort of device. All righ
 Well, right now it's anywhere between two years and a month. It depends on where we happen to be looking at a time. At the time.
 
 [02:44:15] Art Bell:  
-I see. So a month to two years notice. Assuming the very best, and we had two years full notice, are we now prepared to deflect whatever it would be?
+I see. So a month to two years' notice. Assuming the very best, and we had two years full notice, are we now prepared to deflect whatever it would be?
 
 [02:44:29] Charles Shults III:  
 Right now we are not, but there is a plan that we could put in place that would get us there pretty quickly.

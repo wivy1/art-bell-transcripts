@@ -2786,7 +2786,7 @@ Hello. Hello, Wayne.
 Hi.
 
 [02:11:59] Caller 8:  
-Hi, hi. You know, as a kid, I read your magazine. You know, I never bought it as a kid. I always went to the library. Like they would have a huge stack of them, and I would like go through like, you know, like a couple years worth. Boy, I'd like to comment on the whole sort of internet versus ham radio issue.
+Hi, hi. You know, as a kid, I read your magazine. You know, I never bought it as a kid. I always went to the library. Like they would have a huge stack of them, and I would like go through like, you know, like a couple years' worth. Boy, I'd like to comment on the whole sort of internet versus ham radio issue.
 
 [02:12:17] Art Bell:  
 Oh, good. I'll tell you what, caller. We're at the bottom of the hour, but I really do want to hear this. Can you hold on?

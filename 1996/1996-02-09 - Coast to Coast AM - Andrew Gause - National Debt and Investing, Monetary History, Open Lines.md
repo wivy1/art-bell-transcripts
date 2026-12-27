@@ -3117,7 +3117,7 @@ anybody that doesn't invest in gold is a fool.
 Yeah, I know.
 
 [02:53:00] Caller 35 (Phil):  
-So, okay, my two cents worth.
+So, okay, my two cents' worth.
 
 [02:53:02] Art Bell:  
 Thank you, my friend. Look, anybody who goes and takes all of their money and puts it in gold is a fool. Anybody who doesn't recognize the tangibles, and that's what he was preaching, are going to be very, very important, and that any portfolio should contain some percentage of tangibles, whether it's gold, silver, food, guns, tangibles, things, is not a very safe portfolio at all. So, Mr. Gause was correct, and this last caller was correct as well, and so am I. Okay, east of the Rockies, you're on the air. Hi. Hello. West of the Rockies, you're on the air. Good morning.

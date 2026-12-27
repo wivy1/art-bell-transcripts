@@ -311,7 +311,7 @@ This is Ronnie calling from Euless, Texas, listening on 570 KLIF.
 All right, Ronnie.
 
 [00:22:40] Caller 5 (Ronnie):  
-Well, in answer to that question, I think I've had about seven hours sleep since the 11th, and you know, it's strange. I had nightmares for about three nights before this happened.
+Well, in answer to that question, I think I've had about seven hours' sleep since the 11th, and you know, it's strange. I had nightmares for about three nights before this happened.
 
 [00:22:50] Art Bell:  
 Did you?
@@ -1817,7 +1817,7 @@ No, no, and no on the second point. No, we haven't done anything. We haven't loo
 All right.
 
 [02:14:23] Edward A. Dames:  
-Okay. And if we were to target Osama bin Laden, when I was the operations and training officer for the remote viewing team, it would have taken us three days and six team members to come up with a location that's even close to the real location. Right now, with the team I have these days and times, about four hours. We could do it in four hours worth of work, but that's enough time for the target to have moved. Now we've done this before in the case of Libyan Muammar Gaddafi and Saddam Hussein, but those individuals, even when we were on target, there were problems getting to the target.
+Okay. And if we were to target Osama bin Laden, when I was the operations and training officer for the remote viewing team, it would have taken us three days and six team members to come up with a location that's even close to the real location. Right now, with the team I have these days and times, about four hours. We could do it in four hours' worth of work, but that's enough time for the target to have moved. Now we've done this before in the case of Libyan Muammar Gaddafi and Saddam Hussein, but those individuals, even when we were on target, there were problems getting to the target.
 
 [02:15:02] Art Bell:  
 I know you did a lot of work on during the Iraq War, didn't you?

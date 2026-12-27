@@ -431,7 +431,7 @@ I don't think so.
 No.
 
 [00:45:28] Michio Kaku:  
-Let me say right now that I'm in favor of the space program, and I'm thrilled to the pictures of the Hubble Space Telescope and the Voyager space mission. But I think this time NASA went a little too far. I think they went off the deep end on this one, and you know because Cassini is the mother of all plutonium space shots, 72 pounds worth of the most toxic chemical known to science.
+Let me say right now that I'm in favor of the space program, and I'm thrilled to the pictures of the Hubble Space Telescope and the Voyager space mission. But I think this time NASA went a little too far. I think they went off the deep end on this one, and you know because Cassini is the mother of all plutonium space shots, 72 pounds' worth of the most toxic chemical known to science.
 
 [00:45:51] Art Bell:  
 72 pounds? What's that? I mean, I weigh 200.
