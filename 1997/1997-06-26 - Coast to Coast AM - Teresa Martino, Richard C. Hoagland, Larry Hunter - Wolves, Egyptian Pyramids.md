@@ -1418,19 +1418,43 @@ Oh, good for him!
 Larry Hunter lives with a number of cats. In fact, I think, Art, If you ask him really kindly, we can get him to proffer one of his cats into the cat box.
 
 [01:45:06] Art Bell:  
-All right, the cat box is an area of the website where we put cat pictures. And one of the links here is that us cat people seem to be more than casually interested in Egypt. I just throw that out there for whatever it's worth.
+All right, the cat box is an area of the website where we put cat pictures.
 
-[01:45:22] Richard C. Hoagland:  
+[01:45:12] Richard C. Hoagland:  
+And one of the links here is that us cat people seem to be more than casually interested in Egypt.
+
+[01:45:20] Art Bell:  
 That's true.
 
+[01:45:20] Richard C. Hoagland:  
+I just throw that out there for whatever it's worth.
+
+[01:45:22] Art Bell:  
+That's true.
+
+[01:45:23] Richard C. Hoagland:  
+That's a pattern I'm noticing.
+
 [01:45:24] Art Bell:  
-All right, the audience needs to understand that you and I have been sitting on information for a couple of months now that we could not quite confirm sufficiently to go public with it. Yep. And what Larry has done is to give us bring back. As a matter of fact, he's just back from Egypt today, actually yesterday now, with the evidence that is going to allow us to go public with what you're about to hear.
+All right, the audience needs to understand that you and I have been sitting on information for a couple of months now that we could not quite confirm sufficiently to go public with it.
+
+[01:45:35] Richard C. Hoagland:  
+Yep.
+
+[01:45:36] Art Bell:  
+And what Larry has done is to give us bring back. As a matter of fact, he's just back from Egypt today, actually yesterday now, with the evidence that is going to allow us to go public with what you're about to hear.
 
 [01:45:50] Richard C. Hoagland:  
-So why don't we bring him on and then I'll kind of go through the rest of the story? Sure. I won't do what I normally do is make everybody wait till the very, very end.
+So why don't we bring him on and then I'll kind of go through the rest of the story? Because-
+
+[01:45:53] Art Bell:  
+Sure.
+
+[01:45:54] Richard C. Hoagland:  
+I won't do what I normally do is make everybody wait till the very, very, very, very end.
 
 [01:45:56] Art Bell:  
-Yeah, please don't, Larry. Welcome to the program.
+Yeah, please don't. Larry, welcome to the program.
 
 [01:46:00] Larry Hunter:  
 Thank you, Art.

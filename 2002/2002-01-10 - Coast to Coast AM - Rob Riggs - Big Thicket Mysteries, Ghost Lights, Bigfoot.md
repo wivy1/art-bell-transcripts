@@ -44,7 +44,13 @@ That's right. That's exactly right. And which one is that?
 KLBJ AM.
 
 [00:03:49] Art Bell:  
-Uh-huh. KLBJ. LBJ. Mm-hmm. That means something. LBJ.
+Uh-huh. KLBJ. LBJ.
+
+[00:03:52] Rob Riggs:  
+Mm-hmm.
+
+[00:03:53] Art Bell:  
+That means something. LBJ.
 
 [00:03:55] Rob Riggs:  
 Lyndon Baines Johnson.

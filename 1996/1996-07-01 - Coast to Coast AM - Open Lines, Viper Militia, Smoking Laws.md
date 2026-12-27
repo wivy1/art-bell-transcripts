@@ -145,10 +145,10 @@ And if he doesn't, he doesn't, he is not going to win.
 In '88, he gave this speech at the Republican convention, the Massachusetts Liberal speech.
 
 [00:30:52] Art Bell:  
-It was
+Mm-hmm.
 
 [00:30:53] Caller 2 (American Observer):  
-A brilliant piece of rhetoric.
+It was a brilliant piece of rhetoric.
 
 [00:30:55] Art Bell:  
 Yes,
@@ -872,7 +872,13 @@ Oh, she does. Yeah.
 Uh huh. Yeah. One thing I want to ask you about was, did you see Sunday on Fox their preview of Independence Day?
 
 [01:13:51] Art Bell:  
-Oh, I know a lot about Independence Day. Uh huh. I've got a copy of the script.
+Oh, I know a lot about Independence Day.
+
+[01:13:53] Caller 15 (Lily):  
+Uh huh.
+
+[01:13:54] Art Bell:  
+I've got a copy of the script.
 
 [01:13:55] Caller 15 (Lily):  
 Oh wow. That is so weird. I mean, the preview started out about the movie, and then they went into this plan about the Space Command and all this stuff. I mean, it was real.

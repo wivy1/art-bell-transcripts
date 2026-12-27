@@ -1497,13 +1497,37 @@ Yeah. Well, you know, there was a guy who called, and you kind of cut him off, a
 Yes.
 
 [01:36:28] Caller 20:  
-About I think it was John, one of the apostles, who Jesus said he could live. Yes,
+About I think it was John, one of the apostles, who Jesus said he could live-
 
 [01:36:34] Art Bell:  
-I am familiar with the basically
+Yes, I am familiar with the passage, sir.
 
 [01:36:35] Caller 20:  
-Forever. Yes, if you know if you know anything, Mormonism has sir actually three. Do they call them Nephites that were also immortals?
+Basically forever.
+
+[01:36:36] Art Bell:  
+Yes, but, but-
+
+[01:36:36] Caller 20:  
+If you know if you know anything-
+
+[01:36:38] Art Bell:  
+But-
+
+[01:36:38] Caller 20:  
+Mormonism-
+
+[01:36:38] Art Bell:  
+Sir?
+
+[01:36:39] Caller 20:  
+Has-
+
+[01:36:40] Art Bell:  
+Sir?
+
+[01:36:40] Caller 20:  
+Actually three. Do they call them Nephites that were also immortals?
 
 [01:36:44] Art Bell:  
 Okay, sir.

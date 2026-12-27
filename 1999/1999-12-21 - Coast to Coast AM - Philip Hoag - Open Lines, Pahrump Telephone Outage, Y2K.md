@@ -773,13 +773,19 @@ Well, well, well.
 So what's happening?
 
 [00:36:32] Art Bell:  
-Absolutely nothing. Uh huh. In other words, as you just heard, that phone official explained they've had some kind of massive failure, so we're not going to be getting any phone calls in or out of Pahrump.
+Absolutely nothing.
+
+[00:36:33] Caller 8:  
+Uh huh.
+
+[00:36:34] Art Bell:  
+In other words, as you just heard, that phone official explained they've had some kind of massive failure, so we're not going to be getting any phone calls in or out of Pahrump.
 
 [00:36:44] Caller 8:  
 Mm-hmm.
 
 [00:36:44] Art Bell:  
-Even to Vegas, apparently.
+Even to Las Vegas, apparently. And-
 
 [00:36:47] Caller 8:  
 Yeah, we were had some friends who were trying to call through to the hospitals, starting at like 4:30, and couldn't get through.

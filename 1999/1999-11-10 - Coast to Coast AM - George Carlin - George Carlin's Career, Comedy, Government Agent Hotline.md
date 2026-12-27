@@ -277,19 +277,55 @@ Well, that may be true, but an article by John Quinn states that they are making
 Really, in Puerto Rico?
 
 [00:33:38] Caller 3:  
-In Puerto, not only Puerto Rico, it's
+In Puerto, not only Puerto Rico, it's supposed, supposedly be a closed-
 
-[00:33:41] Art Bell:  
-supposed supposedly be a now we're on the air in San Juan, San Juan, Puerto Rico. So supposed to be a I can ask
+[00:33:44] Art Bell:  
+Now we're on the air in San Juan.
+
+[00:33:46] Caller 3:  
+Okay, well-
+
+[00:33:46] Art Bell:  
+San Juan, Puerto Rico. So-
+
+[00:33:47] Caller 3:  
+Supposed to be a-
+
+[00:33:49] Art Bell:  
+I can ask-
 
 [00:33:49] Caller 3:  
-Navy SEAL closed naval base that has underground tunnels going in and out of the ocean, and is supposedly being run. Now this is an article by Jonathan. Wait a minute,
+Navy SEAL closed naval base that has underground tunnels going in and out of the ocean.
+
+[00:33:56] Art Bell:  
+Wow.
+
+[00:33:56] Caller 3:  
+And is supposedly being run. Now this is an article by John Quinn-
 
 [00:34:00] Art Bell:  
-hold it, hold it. Underground tunnels going in and out of the ocean. Yes, sub submarine activity. You mean a place where a secret place where submarines come in underneath, kind of like in a James Bond movie.
+Wait a minute, hold it, hold it. Underground tunnels going in and out of the ocean?
+
+[00:34:06] Caller 3:  
+Yes, sub submarine activity.
+
+[00:34:08] Art Bell:  
+You mean a place where a secret place where submarines come in underneath, kind of like in a James Bond movie.
 
 [00:34:19] Caller 3:  
-Well, according to the article, yes. And this is a credible. This this is an this is a credible person, a John Quinn, that wrote this article. Okay, well, this base is supposed to be run by not only government officials but by gray aliens. Unquote. And there has been reports of
+Well, according to the article, yes. And this is a credible-
+
+[00:34:23] Art Bell:  
+All right.
+
+[00:34:24] Caller 3:  
+This this is an this is a credible person, a John Quinn, that wrote this article.
+
+[00:34:29] Art Bell:  
+Mm-hmm.
+
+[00:34:32] Caller 3:  
+Okay, well, this base is supposed to be run by not only government officials but by gray aliens. Unquote. And there has been reports of
 
 [00:34:45] Art Bell:  
 now the grays. They probably can make wormholes.
@@ -1237,13 +1273,19 @@ Oh yeah. There would be nothing left.
 I know. It's just wonderful to consider.
 
 [01:33:33] Art Bell:  
-Well, there are scientists, by the way, who do consider that every now and then there is a complete extinction. Everything goes. Yep. And everything begins again.
+Well, there are scientists, by the way, who do consider that every now and then there is a complete extinction. Everything goes.
+
+[01:33:40] George Carlin:  
+Yep.
+
+[01:33:41] Art Bell:  
+And everything begins again.
 
 [01:33:42] George Carlin:  
-Well, you know, if you're talking about 65 million years ago with the reptiles and all, that'd be
+Well, you know, if you're talking about 65 million years ago with the reptiles and all, I mean-
 
 [01:33:48] Art Bell:  
-One.
+That'd be one.
 
 [01:33:48] George Carlin:  
 That's certainly a possible random achievement that we could attain to have one of those fellows hit us. And I read once. By the way, I was very disappointed that the bolide didn't hit on June 30th. I want you to know I listen as often as I can, Art. It's not regular, but it's probably two or three times a month.
