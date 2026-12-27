@@ -191,7 +191,7 @@ Well, I would suspect that even if, like 1% of type zero civilizations make it t
 Do you imagine the odds to be that tall?
 
 [00:30:33] Michio Kaku:  
-I think. Well, we're being tested in some sense. We're at that juncture, that same juncture that these other civilizations have also faced. Yes. We're at that very. In other words, the generation of humans now alive is the most important generation of humans that have ever walked the earth. They're the only generation that have within it the power to master element ninety-two, uranium, and pollution. And this is the coming of age of any type zero civilization. We're being tested right now. This very generation now alive is the most important generation of all the generations that have walked the earth for the last 2 million years, ever since we separated from the apes. So that's why it's important for us to understand that in outer space, very few type zeros have actually made it to type one and type two.
+I think. Well, we're being tested in some sense. We're at that juncture, that same juncture that these other civilizations have also faced. Yes. We're at that very. In other words, the generation of humans now alive is the most important generation of humans that have ever walked the earth. They're the only generation that have within it the power to master element 92, uranium, and pollution. And this is the coming of age of any type zero civilization. We're being tested right now. This very generation now alive is the most important generation of all the generations that have walked the earth for the last 2 million years, ever since we separated from the apes. So that's why it's important for us to understand that in outer space, very few type zeros have actually made it to type one and type two.
 
 [00:31:19] Art Bell:  
 So the odds are not with us.
@@ -596,7 +596,7 @@ All right. Well, that brings on this question then from San Diego by fax. I thin
 I think that's an extremely perceptive question. On a very basic level, the transition from Type Zero to Type One is the most excruciating because all the animalistic, barbarian instincts given to us from evolution, caveman instincts, are still with us. And whether or not we can harness uranium and harness chemicals without polluting ourselves to death or blowing ourselves up is very important. However, once you attain Type One status, you're planetary. You can communicate with any other being on the Earth. Racial differences, sectarian differences, melt away, and then the problems become spiritual in the sense that no comet can destroy a Type Two. They have starships that will simply, you know, deflect comments that come their way.
 
 [01:13:32] Art Bell:  
-Yes, but we face the possibility of extinction in the exploration of element ninety-two. Don't we face the same possibility with the exploration of some exotic material?
+Yes, but we face the possibility of extinction in the exploration of element 92. Don't we face the same possibility with the exploration of some exotic material?
 
 [01:13:43] Michio Kaku:  
 Possibly, but I think the great dilemmas facing us today on the Earth are the dilemmas of power, money, race. You know, the fractal lines you can even see within American society, right?
@@ -769,7 +769,7 @@ And I wrote a book going through the war plans of the Pentagon, showing that yes
 Sure.
 
 [01:30:56] Michio Kaku:  
-And they're declassified now, by the way. They are publicly available in national archives. So I wrote a book detailing how close we came to blowing ourselves up in several crises: the Korean War, the Vietnam War, several crises where American presidents reached for the atomic bomb and made it clear that we would use the atomic bomb in warfare. And I wrote the book because I began to realize that we may never reach Type One status. We may never reach the fraternity of stars and star systems out there, which probably do exist, but if we let our nationalistic passions get the way with us, element ninety-two may do us in, like it has probably already done in many Type Zero civilizations that reached for Type One status and never made it.
+And they're declassified now, by the way. They are publicly available in national archives. So I wrote a book detailing how close we came to blowing ourselves up in several crises: the Korean War, the Vietnam War, several crises where American presidents reached for the atomic bomb and made it clear that we would use the atomic bomb in warfare. And I wrote the book because I began to realize that we may never reach Type One status. We may never reach the fraternity of stars and star systems out there, which probably do exist, but if we let our nationalistic passions get the way with us, element 92 may do us in, like it has probably already done in many Type Zero civilizations that reached for Type One status and never made it.
 
 [01:31:44] Art Bell:  
 Well, I'm curious. Everybody says such a war would be totally unwinnable.

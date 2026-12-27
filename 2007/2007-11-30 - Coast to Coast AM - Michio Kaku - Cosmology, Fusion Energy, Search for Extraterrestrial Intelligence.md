@@ -416,10 +416,10 @@ And I think our chances of making it out that far are about, well, not as good a
 Uh huh. So she may never live to spend all that money.
 
 [00:46:04] Art Bell:  
-Well, I don't know. But the truth is, given our propensity for self destruction, given the current state of the world with all the ice melting and all the rest of it, I mean, really, given element ninety two, what do you really calculate our chances to get out to the new bubble place?
+Well, I don't know. But the truth is, given our propensity for self destruction, given the current state of the world with all the ice melting and all the rest of it, I mean, really, given element 92, what do you really calculate our chances to get out to the new bubble place?
 
 [00:46:27] Michio Kaku:  
-Well, you know, it's a race against time. If you take a look at not the universe now, but just the planet Earth, right? It's a race against time, whether we're going to make it to the end of the century. One of my friends, Sir Martin Rees, who is the Royal Astronomer of England, he reports to the Queen. He gives it fifty-fifty that either will unleash a germ, will unleash element ninety-two uranium, or perhaps will fry ourselves with global warming. He gives it fifty-fifty odds that we'll reach twenty-one hundred.
+Well, you know, it's a race against time. If you take a look at not the universe now, but just the planet Earth, right? It's a race against time, whether we're going to make it to the end of the century. One of my friends, Sir Martin Rees, who is the Royal Astronomer of England, he reports to the Queen. He gives it fifty-fifty that either will unleash a germ, will unleash element 92 uranium, or perhaps will fry ourselves with global warming. He gives it fifty-fifty odds that we'll reach twenty-one hundred.
 
 [00:47:02] Art Bell:  
 Well,

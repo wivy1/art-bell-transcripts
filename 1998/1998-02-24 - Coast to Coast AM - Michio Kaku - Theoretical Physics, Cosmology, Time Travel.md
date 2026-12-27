@@ -905,7 +905,7 @@ Yes, the problem with this is that even though our galaxy may have many Type Zer
 They just wink out
 
 [01:09:49] Michio Kaku:  
-Because of pollution, because of wars. Okay, and element ninety two. Every civilization in the universe will discover element ninety two, uranium, and with uranium comes the ability to blow yourselves apart. And then, as Dustin Hoffman discovered in the movie The Graduate, you will also discover plastics, and with plastics comes the hydrocarbon chemistry, which means pollution. And so, pollution and the bomb are the two threats that may prevent us from reaching type one status.
+Because of pollution, because of wars. Okay, and element 92. Every civilization in the universe will discover element 92, uranium, and with uranium comes the ability to blow yourselves apart. And then, as Dustin Hoffman discovered in the movie The Graduate, you will also discover plastics, and with plastics comes the hydrocarbon chemistry, which means pollution. And so, pollution and the bomb are the two threats that may prevent us from reaching type one status.
 
 [01:10:18] Art Bell:  
 Let me throw this at you: we were talking earlier of travel between bubbles. Now, is it possible, doctor, that something could come along and turn you on your ear with regard to what you believe is necessary to, for example, travel between bubbles. Suppose, for example, that somebody were to find a way with mental power to create the same kind of conditions that would allow for travel. And I go back now to a couple of movies I've seen where time travel has been done with mental facility. Is it possible that physics could be turned on its ear at some point? It has been before.

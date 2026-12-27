@@ -1197,7 +1197,7 @@ Do you think we'll make it? And when I ask that, I ask it in the spirit of Dr. K
 Uh-huh.
 
 [01:51:11] Art Bell:  
-He suggests that we are kind of a zero type planet right now, and then he envisions a type one, type two, and type three civilization. With number three being a bunch of Qs running around and better, but we're type zero right now. And he says that the chances of making it to be a type one, and we're on the cusp of that. You know that we're sort of getting close to a type one oneish civilization. The chances aren't too good, frankly. That since the discovery of element ninety two, our chances of making it to type one are very slim, realistically and honestly, very slim. That he suspects most civilizations get to the point we do, blow themselves to smithereens.
+He suggests that we are kind of a zero type planet right now, and then he envisions a type one, type two, and type three civilization. With number three being a bunch of Qs running around and better, but we're type zero right now. And he says that the chances of making it to be a type one, and we're on the cusp of that. You know that we're sort of getting close to a type one oneish civilization. The chances aren't too good, frankly. That since the discovery of element 92, our chances of making it to type one are very slim, realistically and honestly, very slim. That he suspects most civilizations get to the point we do, blow themselves to smithereens.
 
 [01:51:53] Wil McCarthy:  
 I don't, I don't see that. Truthfully, we talked a little bit before about measure and countermeasure, about every threat having a response.
