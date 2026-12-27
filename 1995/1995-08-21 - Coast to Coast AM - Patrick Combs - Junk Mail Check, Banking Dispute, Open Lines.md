@@ -2062,7 +2062,7 @@ Yeah, and they the ark also had an opening in the floor engineered so that as th
 Oh, that's incredible.
 
 [02:22:28] Caller 23 (Herr Wilhelm):  
-And and it would get rid of the refuse of the animal, and at the same time it would replace the air in the ark. So it constantly got fresh air, and I forget how many cycles per minute this thing would go up and down, and automatically from the work of the ocean and the water it would automatically breathe as a human being and replace the air and get rid of the refuse.
+And it would get rid of the refuse of the animal, and at the same time it would replace the air in the ark. So it constantly got fresh air, and I forget how many cycles per minute this thing would go up and down, and automatically from the work of the ocean and the water it would automatically breathe as a human being and replace the air and get rid of the refuse.
 
 [02:22:54] Art Bell:  
 That's amazing.

@@ -1428,7 +1428,7 @@ Yeah. Puzzled me. I have a question for Mister Bell. Right. He made a comment ea
 Now. Yes, and that what he did was quite primitive.
 
 [01:17:08] Caller 6:  
-And and I was wondering if he could explain, you know, what propulsion he was talking about, and in some detail.
+And I was wondering if he could explain, you know, what propulsion he was talking about, and in some detail.
 
 [01:17:19] Art Bell:  
 All right.

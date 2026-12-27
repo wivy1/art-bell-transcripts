@@ -143,7 +143,7 @@ Did you know that by law, in Australia, schoolchildren are required to wear prot
 No, I didn't know that.
 
 [00:26:31] Art Bell:  
-Well, now you do. The ozone hole is as real as a heart attack. Unfortunately, and and we don't really know where it's going from here. There are those who hope and presume that because of the change with regard to CFCs, that the ozone hole will eventually repair itself. But they don't really know. Wildcard Line, you're on the air. Hello.
+Well, now you do. The ozone hole is as real as a heart attack. Unfortunately, and we don't really know where it's going from here. There are those who hope and presume that because of the change with regard to CFCs, that the ozone hole will eventually repair itself. But they don't really know. Wildcard Line, you're on the air. Hello.
 
 [00:26:58] Caller 3:  
 Hello, Mister Bell. Want to ask you, what is your take about John Kerry and President Bush being members of the Skull and Bones Society?

@@ -3672,7 +3672,7 @@ Yeah, well, we live close to the U.S. border here. We have no problems. You know
 Well, we're grateful to have you two there.
 
 [02:47:15] Caller 44 (James):  
-And and I've been listening to you for about a year, and just thought I'd call. I work a lot of graveyard shifts and stuff like that. And I don't know. It's kind of nice to have you on the air there through the night.
+And I've been listening to you for about a year, and just thought I'd call. I work a lot of graveyard shifts and stuff like that. And I don't know. It's kind of nice to have you on the air there through the night.
 
 [02:47:27] Art Bell:  
 I'm glad you're there too. Thank you, sir.

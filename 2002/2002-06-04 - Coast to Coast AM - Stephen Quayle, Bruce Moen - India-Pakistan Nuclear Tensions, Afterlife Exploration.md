@@ -47,7 +47,7 @@ Yeah, but I don't think it's unreasonable because again the thing is is that in 
 Yeah,
 
 [00:08:24] Stephen Quayle:  
-And you know, look at all the I don't you know Fox and and MSNBC they're carrying nuclear terror stuff every single
+And you know, look at all the I don't you know Fox and MSNBC they're carrying nuclear terror stuff every single
 
 [00:08:31] Art Bell:  
 Hour on the hour. I know. Answer this for me, Stephen. If if if the balloon went up with India and Pakistan, what do you think China's readiness condition would turn to? What do you think the Russians' readiness condition would turn to? And here in the U.S., do you think that Putin and President got that straightened out when they last talked? I mean, they had to see this conceivably coming, so it had to be like one of the topics.

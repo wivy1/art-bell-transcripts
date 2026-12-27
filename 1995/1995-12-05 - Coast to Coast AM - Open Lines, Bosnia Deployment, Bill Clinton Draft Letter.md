@@ -2644,7 +2644,7 @@ Yeah, I was just going to say I I just picked up the they just reissued that fir
 Okey dokey.
 
 [02:29:34] Caller 34 (Mike):  
-And and it's really a great CD. I mean for you know even that many years ago. I mean you've got Doctor John playing keyboards for.
+And it's really a great CD. I mean for you know even that many years ago. I mean you've got Doctor John playing keyboards for.
 
 [02:29:42] Art Bell:  
 Oh, listen, this woman's into the blues now. She and

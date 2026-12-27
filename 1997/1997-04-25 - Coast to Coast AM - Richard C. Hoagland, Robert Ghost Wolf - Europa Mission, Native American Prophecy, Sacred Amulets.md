@@ -2519,7 +2519,7 @@ In the White Mountains too. Oh, fascinating! Art, I must be a Pleiadian along wi
 I know they find me too.
 
 [04:41:52] Caller 23 (Carol):  
-And and I communicate with them the same way you do. I mean, it's like they, you know, my bed's full of cats at night. You know, my husband almost gets shoved out, but anyway, this is Carol from Mesa. By the way, I'm the Mad Faxer. So,
+And I communicate with them the same way you do. I mean, it's like they, you know, my bed's full of cats at night. You know, my husband almost gets shoved out, but anyway, this is Carol from Mesa. By the way, I'm the Mad Faxer. So,
 
 [04:42:06] Art Bell:  
 Carol, wonderful. Thank you very much.

@@ -1724,7 +1724,7 @@ Well, there was another film on there that that showed the explosion, and you co
 If they had that, they'd have been showing it over and over and over again.
 
 [01:33:53] Caller 22 (Jim):  
-I would think so too, but I haven't seen it again. And and I just thought when you brought it up, I said, "Well, I saw that on TV myself, and why haven't they reshown that?"
+I would think so too, but I haven't seen it again. And I just thought when you brought it up, I said, "Well, I saw that on TV myself, and why haven't they reshown that?"
 
 [01:34:02] Art Bell:  
 All right, sir. I appreciate the call, but I think you're wrong. I really do. If they had a picture of the explosion of that airliner, I guarantee by now you would have seen it until you thought your head would explode. No, I don't believe so. The photograph they did have might because it was dark in the background. You might have thought that you were seeing something in the air, but indeed it was burning debris on the ground. Now, if I'm wrong about that, fine. Somebody come on along and tell me so. But I'm-I believe that's correct. You're on the air, Coast to Coast, AM with Art Bell. Good morning.

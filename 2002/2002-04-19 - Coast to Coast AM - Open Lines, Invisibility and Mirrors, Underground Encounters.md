@@ -1675,7 +1675,7 @@ Well, see, that's another thing. I suspect lots of people can do this. And you w
 Well, I think have you ever seen these statistics on the amount of theft that is like terrible 10 or 20% or something like that. I wonder how much of it is due to people like you.
 
 [01:48:08] Caller 21:  
-And and I was wondering about that girl that called from Chicago.
+And I was wondering about that girl that called from Chicago.
 
 [01:48:12] Art Bell:  
 Yes.
