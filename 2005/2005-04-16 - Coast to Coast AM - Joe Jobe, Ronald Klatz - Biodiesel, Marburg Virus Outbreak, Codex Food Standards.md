@@ -666,10 +666,16 @@ There are two possibilities. One is nature, and that because the world is so pop
 I'm you know all right. I the trouble is I just don't know, and I wish I knew. And if anybody really knows what is going on out there, I would really appreciate if they give me a call. I promise to keep it all very confidential. But you know, I'm not sleeping well at nights these days because I just don't know. And the world is getting to be a very strange place because straightforward things that you would think, you know, should be done with regard to limiting pollution, with regard to energy, with regard to global peace, they just don't seem to be happening.
 
 [01:11:42] Art Bell:  
-All right, let me cast another hot coal on the fire of suspicion here. There are a lot of people, Doctor, beginning to keep track of the seemingly unusual number of biological experts getting murdered, or dying very suspiciously.
+All right, let me cast another hot coal on the fire of suspicion here. There are a lot of people, Doctor, beginning to keep track of the seemingly unusual number of biological experts getting murdered.
+
+[01:12:04] Ronald Klatz:  
+Oh, yeah.
+
+[01:12:05] Art Bell:  
+Or dying very suspiciously.
 
 [01:12:07] Ronald Klatz:  
-Yes,
+Yes, about fifty of them.
 
 [01:12:08] Art Bell:  
 A lot of people are keeping track of this. Fifty, is it fifty now?

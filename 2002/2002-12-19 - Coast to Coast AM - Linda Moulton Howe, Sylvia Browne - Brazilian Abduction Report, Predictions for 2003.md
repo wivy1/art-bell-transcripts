@@ -995,7 +995,13 @@ All right, we've encouraged Sylvia to another telephone, so we might have a bit 
 Yes.
 
 [01:26:56] Art Bell:  
-The end of time is a hard thing for most people to even contemplate, to even think about the end of time, the end of virtually everything. I mean, as I suppose most people believe in creation, the majority of the people in this country being Christian, will believe in creation. Then this would be the, in essence, the opposite of creation. It would be either the planned or the unplanned end of everything. Do you see the hand of the Creator in this end?
+The end of time is a hard thing for most people to even contemplate.
+
+[01:27:02] Sylvia Browne:  
+I know.
+
+[01:27:03] Art Bell:  
+To even think about the end of time, the end of virtually everything. I mean, as I suppose most people believe in creation, the majority of the people in this country being Christian, will believe in creation. Then this would be the, in essence, the opposite of creation. It would be either the planned or the unplanned end of everything. Do you see the hand of the Creator in this end?
 
 [01:27:30] Sylvia Browne:  
 Well, I think that this has always been the training ground. Let's say for us to come down into this, not to be negative, into this hellhole to learn for God, and then when that schematic is over, then it's over, and people that are really trying to come down and learn spiritually through all their lifetimes or whatever have learned, and then that's the end of this schematic.
