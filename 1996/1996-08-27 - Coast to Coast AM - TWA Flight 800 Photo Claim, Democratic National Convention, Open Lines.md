@@ -1501,22 +1501,46 @@ Yeah. Well, I hope they don't. I mean, these are. I suppose you could love a rat
 Yeah, they said that there was. I think it got exaggerated with each telling, but that was right from the beginning, so I believe that's probably true.
 
 [01:59:04] Art Bell:  
-It just brings back to me that that old saying in the movie: "No tongues, no tongues." All right. Well, thank you very much for the call and take care. I mean, kissing rats. Wildcard line, you're on the air. Good morning.
+It just brings back to me that that old saying in the movie: "No tongues, no tongues." All right. Well, thank you very much for the call.
+
+[01:59:14] Caller 26 (Mike):  
+Oh, thank you, sir.
+
+[01:59:15] Art Bell:  
+And take care. I mean, kissing rats. Wildcard line, you're on the air. Good morning.
 
 [01:59:23] Caller 27:  
-Hello, Art. Yes, sir. It's good to talk to you after listening to you for so long. Where are you? I'm in Flagstaff.
+Hello, Art.
+
+[01:59:24] Art Bell:  
+Yes, sir.
+
+[01:59:26] Caller 27:  
+It's good to talk to you after listening to you for so long.
+
+[01:59:29] Art Bell:  
+Where are you?
+
+[01:59:30] Caller 27:  
+I'm in Flagstaff.
 
 [01:59:32] Art Bell:  
-Flagstaff, New Mex or Flagstaff, Arizona. Excuse
+Flagstaff, New Mex or Flagstaff, Arizona. Excuse me.
 
 [01:59:34] Caller 27:  
-Me. Flagstaff, California.
+Flagstaff, California.
 
 [01:59:36] Art Bell:  
-You in California?
+Are you in California?
 
 [01:59:37] Caller 27:  
-No, you're right. Flagstaff, Arizona, but it's becoming Flagstaff, California.
+No, you're right.
+
+[01:59:38] Art Bell:  
+Arizona.
+
+[01:59:38] Caller 27:  
+Flagstaff, Arizona, but it's becoming Flagstaff, California.
 
 [01:59:42] Art Bell:  
 I know.
@@ -1552,10 +1576,22 @@ Hey, this is Paul in Somerville, Texas.
 Yes, Sir.
 
 [02:01:16] Caller 28 (Paul):  
-And I've been looking at your photograph here, and I've got a computer program where I can really play with the pixels on this thing, and it looks to me like we've definitely got some type of missile here. Well, if
+And I've been looking at your photograph here, and I've got a computer program where I can really play with the pixels on this thing, and it looks to me like we've definitely got some type of missile here.
 
 [02:01:29] Art Bell:  
-It isn't that, look, I'll say it again. You know, you know, you're looking at it. It's pretty indistinct. Well, that's true. However, it is obviously something. It is cylindrical. It seems to have a flare coming from behind it. Right. It's in flight at the right time in the right place, and I think it absolutely cannot be ignored.
+Well, if it isn't that, look, I'll say it again. You know, you know, you're looking at it. It's pretty indistinct.
+
+[02:01:38] Caller 28 (Paul):  
+Well, that's true.
+
+[02:01:39] Art Bell:  
+However, it is obviously something. It is cylindrical. It seems to have a flare coming from behind it.
+
+[02:01:47] Caller 28 (Paul):  
+Right.
+
+[02:01:48] Art Bell:  
+It's in flight at the right time in the right place, and I think it absolutely cannot be ignored.
 
 [02:01:54] Caller 28 (Paul):  
 Well, now in this photograph, there are apparently two very small bright sources. One being the apparent flare at the end of the cylinder,

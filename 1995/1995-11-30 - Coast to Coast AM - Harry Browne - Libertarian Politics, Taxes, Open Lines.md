@@ -464,16 +464,16 @@ Here I am. Well, actually, that was kind of cool. It was possible on our end to 
 Yes, I am.
 
 [01:04:06] Art Bell:  
-Are you here? Oh, good. All right. Boy, I'll tell you. As you pointed out to me when we reconnected, it was probably all the talk of social security that did it. Anyway, you're back, and here's a fax to the both of us. Arnt, love the show. This evening's guest, Harry Browne, is remarkably sensible on many issues, but each area requires massive change and reform, as Mr. Browne must know, with every major change, an adjustment period is needed. Specifically, what transitions do you see as being the most difficult, and what would you do to ease the pain of the transition? I mean, these are big changes you're talking
+Are you here? Oh, good. All right. Boy, I'll tell you. As you pointed out to me when we reconnected, it was probably all the talk of social security that did it. Anyway, you're back, and here's a fax to the both of us. Arnt, love the show. This evening's guest, Harry Browne, is remarkably sensible on many issues, but each area requires massive change and reform, as Mr. Browne must know, with every major change, an adjustment period is needed. Specifically, what transitions do you see as being the most difficult, and what would you do to ease the pain of the transition? I mean, these are big changes you're talking about.
 
 [01:04:45] Harry Browne:  
-About. Of course they are, but the fact of the matter is, if you ask the government to undertake a program of transition to phase out some federal function over a period of time, you are signing the death knell of freedom. What you are saying is the government is never going to get out because government does not extricate itself easily from things, and any government program to ease the transition from people for people off of welfare or from federal education to no federal aid to education and so on is just a government program, and a government program is not going to work any better than the government program we're trying to get rid of. So the only thing to do is to get the government out of it. But the thing that is lacking
+Of course they are, but the fact of the matter is, if you ask the government to undertake a program of transition to phase out some federal function over a period of time, you are signing the death knell of freedom. What you are saying is the government is never going to get out because government does not extricate itself easily from things, and any government program to ease the transition from people for people off of welfare or from federal education to no federal aid to education and so on is just a government program, and a government program is not going to work any better than the government program we're trying to get rid of. So the only thing to do is to get the government out of it. But the thing that is lacking-
 
 [01:05:28] Art Bell:  
-When
+A sharp knife.
 
 [01:05:28] Harry Browne:  
-Republicans talk about cutting is that they are not putting any money in the hands of the American people to be able to take care of this transition themselves. That's the important part of it.
+When Republicans talk about cutting is that they are not putting any money in the hands of the American people to be able to take care of this transition themselves. That's the important part of it.
 
 [01:05:38] Art Bell:  
 So you do it with a sharp knife.

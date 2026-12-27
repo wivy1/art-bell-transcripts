@@ -316,10 +316,10 @@ It's hard for me to say. As I said, it was it was very interesting. It was very 
 All right, René, I'm looking forward to the broadcast. I know a lot of other people are looking forward to the broadcast. Are you going to be in it?
 
 [00:21:46] René Barnett:  
-No, I won't be in it. I'm a behind the scenes kind
+No, I won't be in it. I'm a behind the scenes kind of person.
 
 [00:21:48] Art Bell:  
-Of person. Behind the scenes, huh? How do you? I would like to get one more impression from you, and that is, of course, the trail of where this came from is almost as important, maybe not quite as important, but almost as important, at least as the video itself. To know the origin of it, and is that origin, in your opinion, strong or weak? The trail, in other words, how much we know about where it came from.
+Behind the scenes, huh? How do you- I would like to get one more impression from you, and that is, of course, the trail of where this came from is almost as important, maybe not quite as important, but almost as important, at least as the video itself. To know the origin of it, and is that origin, in your opinion, strong or weak? The trail, in other words, how much we know about where it came from.
 
 [00:22:18] René Barnett:  
 Well, I know only you know what I've been told by Rocket Pictures and what I've seen now on their particular documentary, and part of this will be shown on Strange Universe on Monday. We see the gentleman that brought this video to Rocket Films, and although we see him in shadow and his voice has been manipulated somewhat, it's almost as though you know you can kind of see the person and you can get the outline of his face and. But I think that his identity and hopefully we'll get more close to it in the future. We're certainly going to be following it up on Strange Universe at some later date. But at this time, I have not been allowed to speak personally with the gentleman. He identifies himself only as Victor, which I don't believe is his real first name.
