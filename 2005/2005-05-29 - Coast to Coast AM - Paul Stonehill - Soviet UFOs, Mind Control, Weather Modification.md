@@ -1085,10 +1085,10 @@ Yeah, but they've been flying there also for centuries before when there were no
 Paul, with all the years of study you've done on the Soviet now Russian side, Ukraine, all the rest of it, are you now convinced that some of the objects that we're seeing that we call UFOs are in fact alien spacecraft? Is there any doubt in your mind about that?
 
 [02:06:43] Paul Stonehill:  
-I have no doubt in my mind that an other that another intelligence, not maybe ET, but an alien intelligence, is here, and is watching us. Is watching what we're doing to the planet, based again on the reports, and sometimes is trying to interfere. And such we can name Chernobyl. I can name a small lake in the Central Asia that can destroy whole countries below if it ever bursts out. You know, UFOs.
+I have no doubt in my mind that another- that another intelligence, not maybe ET, but an alien intelligence, is here, and is watching us. Is watching what we're doing to the planet, based again on the reports, and sometimes is trying to interfere. And such we can name Chernobyl. I can name a small lake in the Central Asia that can destroy whole countries below if it ever bursts out. You know, UFOs have been-
 
 [02:07:16] Art Bell:  
-What? What do you know? I'm not sure what you mean. A lake.
+What? What do you know? I'm not sure what you mean. A lake?
 
 [02:07:19] Paul Stonehill:  
 Lake Sarez contains 17, I think, millions of cubic feet of water. It's being held in place by a dam. If that dam breaks down, water comes down the mountain, and with it, many a number of countries below disappear, because it's such a huge amount of water. It's a very strange formation. And Soviets who had studied American SDI tests in the atmosphere, they had a they have a station, they had a station, a watch station in the area, and a lot of the reports they had was gigantic disc-like objects who would enter the waters of the Lake Sarez, go in and out. Why would they be interested in a lake on top of the Pamir Mountains with no there is nothing there? Would it be that they want to prevent a natural catastrophe from happening?

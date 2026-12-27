@@ -1565,16 +1565,28 @@ We don't know a whole lot about death because people don't come back other than 
 Yes, the suspended animation surgery.
 
 [02:23:58] Art Bell:  
-Absolutely. Welcome back, Mrs. Cotter. That got it. That's it.
+Absolutely.
+
+[02:23:59] Ronald Klatz:  
+"Welcome Back, Mrs. Khadder."
+
+[02:24:00] Art Bell:  
+That- you got it. That's it. And-
 
 [02:24:01] Ronald Klatz:  
 I'm very familiar with that because what I do for a living, anti-aging medicine, is a pursuit and you know is an avocation. My vocation is I'm involved in a biotechnology company that has taken that suspended animation surgery technique and collapsed it down into a briefcase-sized emergency medicine device that can be brought into the field in war or in ambulances and can plug into a person's carotid arteries and put the brain on hold in a state of hypothermia.
 
 [02:24:32] Art Bell:  
-Put the brain on hold
+Put the brain on hold.
 
 [02:24:34] Ronald Klatz:  
-And essentially allow the emergency medical personnel, instead of 5 minutes to resuscitate an individual, because that's how long they have before their brain dies inextricably once they're plugged in, they could be kept in a state of suspended animation for as long as an hour.
+And-
+
+[02:24:35] Art Bell:  
+So-
+
+[02:24:35] Ronald Klatz:  
+essentially allow the emergency medical personnel, instead of 5 minutes to resuscitate an individual, because that's how long they have before their brain dies inextricably once they're plugged in, they could be kept in a state of suspended animation for as long as an hour.
 
 [02:24:51] Art Bell:  
 Indeed, she was gone for I think 40 minutes or something like that, and the big question at the end of the program was where was she?
