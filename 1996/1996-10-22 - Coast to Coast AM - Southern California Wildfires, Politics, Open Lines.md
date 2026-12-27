@@ -541,7 +541,7 @@ Okay.
 All right.
 
 [00:28:34] Caller 6 (Rusty):  
-And the other one was is dark skies.
+And the other one was is Dark Skies.
 
 [00:28:38] Art Bell:  
 Yes.

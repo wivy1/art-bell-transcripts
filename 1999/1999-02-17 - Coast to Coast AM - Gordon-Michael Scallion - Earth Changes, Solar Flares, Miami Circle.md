@@ -139,7 +139,7 @@ Right.
 And so, by cutting back my schedule, learning to say no, which was very difficult for me to do.
 
 [00:14:24] Art Bell:  
-I have a terrible time with it. Terrible time with it. As a matter of fact, I want to ask you something. I know that you went on, I bet with some trepidation, The Roseanne show. The Roseanne show has been pursuing me, and when you went on Roseanne, a lot of people sent me faxes and email and said, "Man, Gordon was great on Roseanne." And somehow, I figured Roseanne would come at you in a very antagonistic way, but she didn't, did she?
+I have a terrible time with it. Terrible time with it. As a matter of fact, I want to ask you something. I know that you went on, I bet with some trepidation, The Roseanne Show. The Roseanne Show has been pursuing me, and when you went on Roseanne, a lot of people sent me faxes and email and said, "Man, Gordon was great on Roseanne." And somehow, I figured Roseanne would come at you in a very antagonistic way, but she didn't, did she?
 
 [00:14:51] Gordon-Michael Scallion:  
 No. It. As you know, we've talked about this before, but the last time I was in California was 1991, and I went out there because my guides told me that these earthquakes were going to happen in Landers and Big Bear, and then so they gave me the windows it would happen, and it said that these this will be set in motion a series of other things that will happen between '98 and 2001. So it was very important for me to go at that time, and I went and I did that, and I had not returned. There was there's weekly offers to go out there to do various shows, and I've said no, and I said I just have not been back there.
@@ -163,7 +163,7 @@ Yeah, I bet you have.
 It's either that, either you learn to say no, or you have a mental crisis, or you have a physical crisis, or you die. It comes down to about that, I think.
 
 [00:17:05] Gordon-Michael Scallion:  
-Yeah. This last, I went to California and I agreed to go onto the Roseanne show. I knew it was coming. My guides had told me that I would need to return to California for one day in 1999, and so I knew that you know three four years ago, and I was just waiting until I got the next piece of instructions.
+Yeah. This last, I went to California and I agreed to go onto The Roseanne Show. I knew it was coming. My guides had told me that I would need to return to California for one day in 1999, and so I knew that you know three four years ago, and I was just waiting until I got the next piece of instructions.
 
 [00:17:28] Art Bell:  
 So you just didn't know why at the time?

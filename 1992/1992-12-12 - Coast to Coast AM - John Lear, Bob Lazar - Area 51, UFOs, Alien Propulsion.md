@@ -68,7 +68,7 @@ I could only describe it as trailing fire and sparks and so on and so on. And su
 Well, there's a lot of strange things flying around.
 
 [00:14:23] Art Bell:  
-Yes, there are out in my valley, John. I see some mighty strange stuff. All right, I watched. I don't suppose you happened to see sightings last night, did you?
+Yes, there are out in my valley, John. I see some mighty strange stuff. All right, I watched. I don't suppose you happened to see Sightings last night, did you?
 
 [00:14:34] John Lear:  
 No, I forgot to watch. What was on?
@@ -896,7 +896,7 @@ KDWN Las Vegas.
 [01:29:25] Art Bell:  
 Good morning again from Las Vegas. You're listening to the CBC and BRN networks. I'm Art Bell with John Lear, and we're going to continue through the night with some pretty strange stuff. If you're frightened by all this sort of thing, turn your radio off. Don't expose yourself to something that would be harmful to you personally. For the rest of you with strong constitutions, let's continue.
 
-Good morning again, John. Let's cover what we were going to. We'll get to the naval aviators. Okay. But the lasting effects, and I was telling you about the fellow with the returning red marks that I think was on sightings-a very convincing case. How many people have physical effects that endure?
+Good morning again, John. Let's cover what we were going to. We'll get to the naval aviators. Okay. But the lasting effects, and I was telling you about the fellow with the returning red marks that I think was on Sightings-a very convincing case. How many people have physical effects that endure?
 
 [01:30:11] John Lear:  
 Well, I don't know. What you mean in percentage-wise?

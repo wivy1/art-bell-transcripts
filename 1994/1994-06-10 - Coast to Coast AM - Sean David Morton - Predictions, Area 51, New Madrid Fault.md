@@ -1579,7 +1579,7 @@ Yeah, it's kind of spooky.
 There seems to be a lot of that going around.
 
 [02:05:02] Caller 10 (Matt):  
-Yeah. Anyway, Sean, my question to you is, you were on the Montel Williams show
+Yeah. Anyway, Sean, my question to you is, you were on the Montel Williams Show
 
 [02:05:06] Sean David Morton:  
 On the 27th of December, yeah?
@@ -1613,7 +1613,7 @@ There there you go.
 Excuse as to why though? How?
 
 [02:06:33] Sean David Morton:  
-Well, I can tell you that the Montel Williams show may or may not be on the air next year. Montel has a production company. He's working on a one-hour drama series starring himself called The Education of Mister Waters. He really doesn't want to do the talk show thing anymore. He wants to get into acting, and he was supposedly shooting this pilot, or he had some conflict of interest with our shooting schedule or something. That's how it was told to me.
+Well, I can tell you that the Montel Williams Show may or may not be on the air next year. Montel has a production company. He's working on a one-hour drama series starring himself called The Education of Mister Waters. He really doesn't want to do the talk show thing anymore. He wants to get into acting, and he was supposedly shooting this pilot, or he had some conflict of interest with our shooting schedule or something. That's how it was told to me.
 
 [02:06:56] Art Bell:  
 All right, well, that's not a very good reason not to do what he promised.

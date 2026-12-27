@@ -2082,7 +2082,7 @@ Bob, can you hear me now?
 Yes.
 
 [01:39:36] Richard C. Hoagland:  
-Okay. I was saying I am somewhat confused because in other shows, for instance, Jeff Rense’s Sightings on the Laura Lee show, all over the internet, in some of the material that has been sent to me by people, you know, who you've corresponded with. Who, frankly, the things you have called me, the names you have called me, the assertions you have made about Enterprise.
+Okay. I was saying I am somewhat confused because in other shows, for instance, Jeff Rense’s Sightings on the Laura Lee Show, all over the internet, in some of the material that has been sent to me by people, you know, who you've corresponded with. Who, frankly, the things you have called me, the names you have called me, the assertions you have made about Enterprise.
 
 [01:40:01] Robert A.M. Stephens:  
 Are you referring to Turkey Hoagland?

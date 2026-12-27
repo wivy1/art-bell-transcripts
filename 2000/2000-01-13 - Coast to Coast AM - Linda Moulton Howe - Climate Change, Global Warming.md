@@ -30,7 +30,7 @@ And you do interview after interview after interview after, and it was really in
 And again, and basically you're telling the same story again and again and again. But it was neat. It really was kind of fun. So we had the satellite tour; it was a big tour. Then, then we had, then we had an interview on the Today Show. Now, chronologically, this is not all necessarily in correct order. And Matt Lauer interviewed us on the Today Show. And Matt, for whatever reason, decided to make it a kind of a contentious interview, which I thought was okay.
 
 [00:07:20] Art Bell:  
-If that's what he wanted to do. And it was kind of contentious, so I hope you managed to catch it. It was interesting. I thought very interesting and kind of neat, also. And afterward, got to meet Katie Couric. She came up and shook hands, and everybody else on the Today show set was very nice. But for some reason, Matt decided to make a fairly
+If that's what he wanted to do. And it was kind of contentious, so I hope you managed to catch it. It was interesting. I thought very interesting and kind of neat, also. And afterward, got to meet Katie Couric. She came up and shook hands, and everybody else on the Today Show set was very nice. But for some reason, Matt decided to make a fairly
 
 [00:07:46] Art Bell:  
 Contentious interview, and that that was okay. You can view it for yourself and decide how it was handled. So I hope you got to see that.

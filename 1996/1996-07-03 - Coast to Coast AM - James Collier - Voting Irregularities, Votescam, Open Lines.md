@@ -3415,7 +3415,7 @@ His name is as hard to say as the chupacabra.
 Nemo Maraschino. yeah. He also wrote another book called "Every Man Is Atomic."
 
 [02:42:04] Art Bell:  
-Every man is atomic.
+Every Man Is Atomic.
 
 [02:42:06] Caller 33:  
 That's right. Hey, you know, good, I'm going-

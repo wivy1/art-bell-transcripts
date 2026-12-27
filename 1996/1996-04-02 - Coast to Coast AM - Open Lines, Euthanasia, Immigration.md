@@ -2638,7 +2638,7 @@ And the poodle, it's a standard poodle, the one that's 11 now. He tied up with t
 No, it's a very good point, and I'm not at all convinced that castration would prevent recurrence of the crime. I think that a lot of it has to do with mental disturbance that eclipses physical need or physical drive, and I think that a lot of the crime is mental.
 
 [02:50:09] Caller 31 (Jim):  
-Sure, and you know, with our brain and everything, you know, I just the point with the dogs is just to make you know the fact that the even the physical thing, and I think this dog, being in there with that other dog, just having other males that were entire around, caused the behavior that he wouldn't even have known. You know, it was still an instinctive thing for him. Sure. For the human, we've got our brain working, and I also wanted to make a pitch for. I've heard you say in a show before that you like the old Star Trek. I don't remember if you was the old original or the next generation.
+Sure, and you know, with our brain and everything, you know, I just the point with the dogs is just to make you know the fact that the even the physical thing, and I think this dog, being in there with that other dog, just having other males that were entire around, caused the behavior that he wouldn't even have known. You know, it was still an instinctive thing for him. Sure. For the human, we've got our brain working, and I also wanted to make a pitch for. I've heard you say in a show before that you like the old Star Trek. I don't remember if you was the old original or the Next Generation.
 
 [02:50:48] Art Bell:  
 I'm a fan of the original.

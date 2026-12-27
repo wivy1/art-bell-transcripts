@@ -407,7 +407,7 @@ Yep.
 It kind of went off the air during the Heaven's Gate deal.
 
 [00:32:45] Art Bell:  
-No, it went off the air because it didn't get good domestic ratings. Now it was a series that was murdered, not didn't die naturally of natural it was preempted just about every single week. Just about every week, dark skies got preempted. I played William Paley on MJ-12 on the board. It was really cool, but it was one scene, and it took about two hours to film the one scene. I just don't understand TV. TV is a different world. Wildcard line, you're on the air. Hello.
+No, it went off the air because it didn't get good domestic ratings. Now it was a series that was murdered, not didn't die naturally of natural it was preempted just about every single week. Just about every week, Dark Skies got preempted. I played William Paley on MJ-12 on the board. It was really cool, but it was one scene, and it took about two hours to film the one scene. I just don't understand TV. TV is a different world. Wildcard line, you're on the air. Hello.
 
 [00:33:33] Caller 9:  
 Yeah, is this a Art Bell show?
