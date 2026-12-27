@@ -2966,7 +2966,7 @@ Yeah, yeah. We call it the Canadarm.
 The you call it what?
 
 [02:41:51] Caller 32:  
-The Canadarm. Nobody else calls it that, but that's what we call it. You know, just just so people know that we made it, Canadian listeners.
+The Canadarm. Nobody else calls it that, but that's what we call it. You know, just so people know that we made it, Canadian listeners.
 
 [02:42:00] Art Bell:  
 Is there a little Canadian flag on the side of it?

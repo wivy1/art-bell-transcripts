@@ -3399,7 +3399,7 @@ Pennsylvania, right by Villanova.
 I see. Okay.
 
 [02:50:25] Caller 57 (Paul):  
-Right, and WPHT has done a wonderful job. I can hear you all the way till 6 o'clock. This is just great, and I just don't know what to say. It's oh, and by the way, just just as a as an interesting twist, I recent I realized in the last hour that I've been up since 1:30 on Sunday in the afternoon.
+Right, and WPHT has done a wonderful job. I can hear you all the way till 6 o'clock. This is just great, and I just don't know what to say. It's oh, and by the way, just as a as an interesting twist, I recent I realized in the last hour that I've been up since 1:30 on Sunday in the afternoon.
 
 [02:50:47] Art Bell:  
 Really,

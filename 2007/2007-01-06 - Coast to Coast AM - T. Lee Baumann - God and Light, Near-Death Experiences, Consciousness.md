@@ -717,7 +717,7 @@ Exactly, and art. There is something I would like to say to you and the listener
 None of us do.
 
 [01:13:15] T. Lee Baumann:  
-That's just just a point I do wish to throw in there.
+That's just a point I do wish to throw in there.
 
 [01:13:17] Art Bell:  
 Well, point made. None of us have all the answers.

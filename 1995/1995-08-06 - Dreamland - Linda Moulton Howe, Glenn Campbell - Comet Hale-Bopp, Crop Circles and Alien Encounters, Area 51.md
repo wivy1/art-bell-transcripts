@@ -250,7 +250,7 @@ He is a fascinating case, and he remains. Although I know him, I don't know him 
 All right, a lot of people in the audience are saying I have no idea who Bob Lazar is. So who is he?
 
 [00:25:19] Glenn Campbell:  
-Well, this whole the whole source, perhaps, of most of this area of fifty one interest came from Bob Lazar, a Las Vegas resident who came forward in 1989 on a local Las Vegas television station to claim that he had worked with alien craft at a site just just south of Area 51 at Papoose Lake. This was a very detailed story, a very coherent story that was just limited to this hardware that he claims to have worked with.
+Well, this whole the whole source, perhaps, of most of this area of fifty one interest came from Bob Lazar, a Las Vegas resident who came forward in 1989 on a local Las Vegas television station to claim that he had worked with alien craft at a site just south of Area 51 at Papoose Lake. This was a very detailed story, a very coherent story that was just limited to this hardware that he claims to have worked with.
 
 He says he worked with discs, and he can explain in great detail how these discs operate. Although he does not know where they came from, he feels certain that these are extraterrestrial discs that the government has somehow acquired. This was the spark that set off the interest in Area 51 and sent everybody up to Rachel to look for flying saucers themselves.
 

@@ -993,7 +993,7 @@ I did miss the first part of the show, so I hope the questions I have haven't al
 [01:34:50] Bruce Goldberg:  
 Oh yeah, that's no, that is a good question, Jennifer. Basically, you are when you're on the astral plane, you have what's called a silver cord, and there is no danger of you really dying. People in near-death experiences, the only time they actually die is, of course, when they medically for medical reasons will trans- will, will expire. But when you're having a near-death experience naturally, without being as a result of a heart attack or something medical, you are perfectly safe.
 
-In fact, if you do it via tapes like the tapes I was talking about, there's always a white light protection on those tapes to help you to just just in case to give you additional protection, if you will, just so that you can the experiences as pleasant as possible. There's never any danger. And if anything, the only danger in life is not going through these experiences because then you deny yourself the access of your higher self.
+In fact, if you do it via tapes like the tapes I was talking about, there's always a white light protection on those tapes to help you to just in case to give you additional protection, if you will, just so that you can the experiences as pleasant as possible. There's never any danger. And if anything, the only danger in life is not going through these experiences because then you deny yourself the access of your higher self.
 
 [01:35:39] Caller 6 (Jennifer):  
 So you're

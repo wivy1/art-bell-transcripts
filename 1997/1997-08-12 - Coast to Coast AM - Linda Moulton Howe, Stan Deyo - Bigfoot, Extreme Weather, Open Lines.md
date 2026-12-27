@@ -2246,7 +2246,7 @@ Oh, really?
 Yeah, I'm waiting and waiting and waiting. I've been thinking about special ordering it, but if I was going to do that, I would have tried to get it when you were autographed.
 
 [02:26:59] Art Bell:  
-Yeah, no, just just ask the bookstore for it. They'll get it to you.
+Yeah, no, just ask the bookstore for it. They'll get it to you.
 
 [02:27:02] Caller 21:  
 Yeah.

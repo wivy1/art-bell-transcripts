@@ -1097,7 +1097,7 @@ Well, first of all, let me ask you your question backwards, bro.
 Just assuming it's a good shoot.
 
 [01:31:42] Alexander Jason:  
-Yes. Whether or not the person's killed or not, if you kill them, you're probably going to have more suits because all the relatives get involved. Oh boy, this is our chance to make some big money here. So just just from what I've seen, that that's the way it goes. But remember this: you are not you're not trying to kill anybody. You are trying to prevent a crime from occurring. You're trying to protect your life. That's what you're doing. You're not trying to kill people. You're trying to protect a life, your own or someone else's.
+Yes. Whether or not the person's killed or not, if you kill them, you're probably going to have more suits because all the relatives get involved. Oh boy, this is our chance to make some big money here. So just from what I've seen, that that's the way it goes. But remember this: you are not you're not trying to kill anybody. You are trying to prevent a crime from occurring. You're trying to protect your life. That's what you're doing. You're not trying to kill people. You're trying to protect a life, your own or someone else's.
 
 [01:32:12] Art Bell:  
 Well, yes, but the presumption of that question is that is what you're doing. Now it goes back to what this caller said about the kneecap shot. In other words, if you're a good enough shot that you could disable him by taking out his knee, should you do that or should you shoot to kill?

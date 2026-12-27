@@ -2483,7 +2483,7 @@ And I find that it was really almost amusing how some of the people use some of 
 Well, I said define marriage, and one guy paused for about five seconds and hung up.
 
 [02:24:49] Caller 29 (Mike):  
-Yeah, I caught that. I caught that. A couple of things, just just a few things, you know. So you know, people don't twist themselves in circles when they say, like, you know, does God acknowledge or does God bless the marriage? Well, God is the giver of life, and that's pretty universally accepted in all religions.
+Yeah, I caught that. I caught that. A couple of things, just a few things, you know. So you know, people don't twist themselves in circles when they say, like, you know, does God acknowledge or does God bless the marriage? Well, God is the giver of life, and that's pretty universally accepted in all religions.
 
 [02:25:08] Art Bell:  
 Yes, sir.

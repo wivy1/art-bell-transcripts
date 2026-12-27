@@ -1546,7 +1546,7 @@ Do you want me to run that again at normal speed?
 Sure.
 
 [01:19:56] David John Oates:  
-Okay, let me just just cue this up. And yes, that's quite correct. You're getting used to it now, you know. And it takes a few hours of hearing these things to get used to. Plus the fact you've been a ham ham radio operator for years.
+Okay, let me just cue this up. And yes, that's quite correct. You're getting used to it now, you know. And it takes a few hours of hearing these things to get used to. Plus the fact you've been a ham ham radio operator for years.
 
 [01:20:11] Art Bell:  
 That's right.

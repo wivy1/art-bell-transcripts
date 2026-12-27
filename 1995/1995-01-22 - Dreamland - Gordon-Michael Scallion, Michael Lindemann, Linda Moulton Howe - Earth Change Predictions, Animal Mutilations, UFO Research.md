@@ -616,7 +616,7 @@ Parts of it are the fifty miles from where I am would not be towards the coast. 
 Well, you mentioned Florida just before we go. You predict 100 mile an hour winds hitting the south, hitting Florida. I guess the Florida Keys, Georgia, the southeast.
 
 [01:01:59] Gordon-Michael Scallion:  
-Yeah, that that has occurred since I published that back in early December. But there's more. I see a lot more wind coming, and it's not just in the hurricane season, but I see it occurring in the spring, and continuing like I said, ninety-five is going to be, you know, the year of the strong winds, and you're going to see that everywhere, not just just in Florida, but you're going to be across the country.
+Yeah, that that has occurred since I published that back in early December. But there's more. I see a lot more wind coming, and it's not just in the hurricane season, but I see it occurring in the spring, and continuing like I said, ninety-five is going to be, you know, the year of the strong winds, and you're going to see that everywhere, not just in Florida, but you're going to be across the country.
 
 [01:02:27] Art Bell:  
 Gordon, it's an incredible immediate future you have drawn for us. Very sobering. I want to thank you for being here. You've agreed to come on perhaps later in the year. We desperately want to have you on again. Sorry, this is all the time we have. But boy, what a pleasure!

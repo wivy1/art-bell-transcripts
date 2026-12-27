@@ -3290,7 +3290,7 @@ And I'll tell you too, and watch the events now the next couple days. Because re
 I sure do.
 
 [03:18:12] Caller 11:  
-Yeah, and then just just watch a couple days.
+Yeah, and then just watch a couple days.
 
 [03:18:13] Art Bell:  
 It actually went straight off scale. They couldn't even measure it.

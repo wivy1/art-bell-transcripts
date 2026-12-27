@@ -678,7 +678,7 @@ My guest is Professor Courtney Brown. He is a tenured Ph.D. professor at Emory U
 Dr. Courtney has told us that under scientific conditions, it is possible to take eight trained remote viewers. I said eight in separate rooms, assigning them a target, not one that they know of, but a number that relates to a target, or more specifically, actually does not. And the eight remote viewers will go to their target, report the information. Then these eight will be gathered together. The notes, the information on the target, will be identical. It can be done with trained pros to the point where it is or can achieve near 100% accuracy. That's scientific. It's repeatable, and I guess it's real. And it's kind of frightening, isn't it, Doctor, for the uninitiated?
 
 [01:30:05] Courtney Brown:  
-Well, for the uninitiated, it can be a little bit new, and all new things are a little bit surprising. But I want to say just just just to just to help clarify something, that the results necessarily are not are not necessarily identical across remote viewers, and that is because the personality of each remote viewer is involved in what they particularly go for.
+Well, for the uninitiated, it can be a little bit new, and all new things are a little bit surprising. But I want to say just to just to help clarify something, that the results necessarily are not are not necessarily identical across remote viewers, and that is because the personality of each remote viewer is involved in what they particularly go for.
 
 [01:30:30] Art Bell:  
 But isn't the goal to suppress as much of that?

@@ -1542,7 +1542,7 @@ Hi, Art. Doctor. Oh. This is Dennis in Oklahoma, and see, I got a couple of comm
 All right.
 
 [02:41:10] Caller 7 (Dennis):  
-First is like myths. I believe that to tell, I mean, they really-they tell a lot of truth, even though they're not like actual. They don't-they don't spell it like spell it out like a book. I mean, there's a lot of truth in myths and and and like zodiac, just just just like what the doctor's saying.
+First is like myths. I believe that to tell, I mean, they really-they tell a lot of truth, even though they're not like actual. They don't-they don't spell it like spell it out like a book. I mean, there's a lot of truth in myths and and and like zodiac, just like what the doctor's saying.
 
 [02:41:35] Art Bell:  
 Yes.

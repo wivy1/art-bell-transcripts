@@ -2554,7 +2554,7 @@ Well, how about you add in some anti-missile systems along with those?
 You mean to defend against missiles?
 
 [02:30:25] Caller 24:  
-Right, and then and then you give many more of the fuel air bomb tipped missiles and spread them out all over the country so that they're more defensible and add in anti-missile defense systems with them and just just trade them in.
+Right, and then and then you give many more of the fuel air bomb tipped missiles and spread them out all over the country so that they're more defensible and add in anti-missile defense systems with them and just trade them in.
 
 [02:30:39] Art Bell:  
 So, in other words, give the participants new toys.

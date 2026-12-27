@@ -749,7 +749,7 @@ This is John.
 Hi, John.
 
 [01:11:56] Caller 1 (John):  
-Hello, Sean. Hi. Boy, this is kind of frightening stuff here. I begin to feel my heart rate increase just just hearing you talk talk about this.
+Hello, Sean. Hi. Boy, this is kind of frightening stuff here. I begin to feel my heart rate increase just hearing you talk talk about this.
 
 [01:12:06] Art Bell:  
 Well, go ahead.
@@ -990,7 +990,7 @@ Yes, sir.
 Again, because so many stations have joined us, what you had to say about Korea last hour was very important. Please repeat it.
 
 [01:34:24] Sean David Morton:  
-Okay. that basically what I can tell you is that about 72 hours ago, we sent a squadron of B-52s there, along with YF-22 stealth fighters and stealth bombers. There, as we speak in Tokyo now, from the same source that gave me that, he talked about how the Koreans. It was in his opinion that the Koreans, and this was a man who used to work counterterrorism, that North Korea had in fact six atomic weapons, two old style ones and four newer ones. That they had just what we're most worried about had just developed the delivery systems, specifically the guidance systems and what have you, to be able to possibly take a shot at Tokyo. And we've answered that. I mean, just just today in the news, I believe it was Clinton who said that if if a nuclear attack in fact, takes place, that would be the end of North Korea, and we're getting we're getting ready to go in, guns blazing to do something about it. I don't know how we can't. We've got to go in and take out some of these positions because we can't just leave a loose cannon like North Korea just kind of laying around.
+Okay. that basically what I can tell you is that about 72 hours ago, we sent a squadron of B-52s there, along with YF-22 stealth fighters and stealth bombers. There, as we speak in Tokyo now, from the same source that gave me that, he talked about how the Koreans. It was in his opinion that the Koreans, and this was a man who used to work counterterrorism, that North Korea had in fact six atomic weapons, two old style ones and four newer ones. That they had just what we're most worried about had just developed the delivery systems, specifically the guidance systems and what have you, to be able to possibly take a shot at Tokyo. And we've answered that. I mean, just today in the news, I believe it was Clinton who said that if if a nuclear attack in fact, takes place, that would be the end of North Korea, and we're getting we're getting ready to go in, guns blazing to do something about it. I don't know how we can't. We've got to go in and take out some of these positions because we can't just leave a loose cannon like North Korea just kind of laying around.
 
 [01:35:28] Art Bell:  
 Well, since you're in the business of predictions, how do you see this unwinding? In other words, what do you see happening?

@@ -1062,7 +1062,7 @@ Oh no, no, not no. I'm sorry, I was conflating the two. No, Ed Dames and the kil
 Yeah, in other words, you don't think the world's about to end?
 
 [02:08:22] Caller 20 (Ted):  
-Yeah, just just to kind of you know counter a few prevalent notions on the show versus yeah, basically 2012 and the and Ed Dames. Well intentioned though, I believe you.
+Yeah, just to kind of you know counter a few prevalent notions on the show versus yeah, basically 2012 and the and Ed Dames. Well intentioned though, I believe you.
 
 [02:08:34] Art Bell:  
 Forget 2012, sir. Forget 2012.

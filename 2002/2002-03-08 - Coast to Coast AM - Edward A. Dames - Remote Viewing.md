@@ -1415,7 +1415,7 @@ Oh no no, it's a it's not an experiment, it's a demonstration in case you needed
 What were you proposing to do to my clock? Let me just ask that.
 
 [01:52:20] Edward A. Dames:  
-Well, mine, the psychokinetic effect, sort of a big PK party on the air, and your clock would be the recipient of this. would be to turn all your listening audience's attention to the magnet in the clock, because the psychokinetic effect is very influential in magnetic fields. There's what I call a pre-quantum field, and just just below the magnetic field, there's an effect. And everybody's mind that turn if everyone turned their attention, if for instance to your clock when I said go,
+Well, mine, the psychokinetic effect, sort of a big PK party on the air, and your clock would be the recipient of this. would be to turn all your listening audience's attention to the magnet in the clock, because the psychokinetic effect is very influential in magnetic fields. There's what I call a pre-quantum field, and just below the magnetic field, there's an effect. And everybody's mind that turn if everyone turned their attention, if for instance to your clock when I said go,
 
 [01:52:57] Art Bell:  
 Yes,

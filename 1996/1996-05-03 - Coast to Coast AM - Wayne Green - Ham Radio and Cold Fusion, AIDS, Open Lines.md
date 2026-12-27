@@ -2645,7 +2645,7 @@ As the hydrogen there in there heat loads up, you will find that it begins to ge
 Ah, yes. And one other warning, and that is that the water will continue to get hot, and then if you don't cool that water in some way, it will either boil off or possibly even explode.
 
 [02:07:04] Wayne Green:  
-Well, if it boils up, then you can generate-you know-it just will take off on its own. So don't let it do that, and just just use it to test out the principle, and then you'll find that this works.
+Well, if it boils up, then you can generate-you know-it just will take off on its own. So don't let it do that, and just use it to test out the principle, and then you'll find that this works.
 
 [02:07:17] Art Bell:  
 All right.

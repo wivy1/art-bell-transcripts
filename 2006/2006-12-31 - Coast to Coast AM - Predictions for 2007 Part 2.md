@@ -2262,7 +2262,7 @@ Baffin Island, I have to say I believe it when you start hearing stuff like that
 Yeah.
 
 [02:28:54] Caller 54 (Curtis):  
-Yeah, and just just the fact of these dry Christmases, even like I'm formerly from Alberta, like northern Alberta, and I remember a thunderstorm on Christmas Day in northern Alberta, which is basically unheard of.
+Yeah, and just the fact of these dry Christmases, even like I'm formerly from Alberta, like northern Alberta, and I remember a thunderstorm on Christmas Day in northern Alberta, which is basically unheard of.
 
 [02:29:06] Art Bell:  
 It's beginning to change quickly, sir, and there aren't many doubters anymore. I appreciate the call. Thank you very much. Your prediction, by the way, was one o six? Let's go east to Bernard in Atlanta, Georgia. Bernard, you're on here.

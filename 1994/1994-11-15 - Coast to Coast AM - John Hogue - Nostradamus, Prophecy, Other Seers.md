@@ -602,7 +602,7 @@ Yes, would you be willing to describe that for us?
 [01:02:04] John Hogue:  
 Well, basically, I had had a very- It was back in 1981 on Ash Wednesday in March of '81. I had just come back from India from a meditation retreat, and I had- was hovering at the door to- I was going to go visit my girlfriend, Thyme, who was about a two-hour drive down from Palos Verdes to Long Beach. She was going to fix me dinner, and I just called her up and said, "I'm coming." Right. So that's preamble.
 
-Then I was at the door, and I couldn't go any farther. I had this immense feeling that something, like you were saying before, big was going to happen, something momentous. It felt like a little ant that was going to be crushed by something I couldn't even see. And I said to my mother, I said, "Why, why can't I get out of here? What is happening?" And then I just just hovered and waited there at the door, and then something kind of just pushed me out. Got in the car.
+Then I was at the door, and I couldn't go any farther. I had this immense feeling that something, like you were saying before, big was going to happen, something momentous. It felt like a little ant that was going to be crushed by something I couldn't even see. And I said to my mother, I said, "Why, why can't I get out of here? What is happening?" And then I just hovered and waited there at the door, and then something kind of just pushed me out. Got in the car.
 
 20 minutes later, I was going through an intersection in Long Beach, and someone ran the red light at 55 miles an hour and hit me in the driver's door of my little two-door Maverick. And I mean, it was quite an amazing experience to see the force of that collision. I was wearing my seat belt, that's why I'm still here. It was almost like steel and metal, plastic started ripping away from me like garments, like sheets being ripped. It was amazing to see the fluidity of things in that one shattering moment. And at that moment, I was propelled into a-
 
@@ -2152,7 +2152,7 @@ Okay, the Millennium Book of Prophecy. For this book, it is 1-800-331-3761. And 
 And you told me which which of the books is it? The first one that's selling, you said, just like crazy.
 
 [03:02:13] John Hogue:  
-Well, this is actually happening with both books. It's like the poor printers can't keep up with it. They- as soon as they get into the bookstores, they go. So, if you don't find it in your bookstore, the other thing you do is just just order- have them. They're on the computers.
+Well, this is actually happening with both books. It's like the poor printers can't keep up with it. They- as soon as they get into the bookstores, they go. So, if you don't find it in your bookstore, the other thing you do is just order- have them. They're on the computers.
 
 [03:02:29] Art Bell:  
 You can go down to B- B. Dalton, or whatever, and or-

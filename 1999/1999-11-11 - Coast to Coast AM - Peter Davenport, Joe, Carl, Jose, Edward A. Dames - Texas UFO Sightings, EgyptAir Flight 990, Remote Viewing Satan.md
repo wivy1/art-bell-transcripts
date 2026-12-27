@@ -2274,7 +2274,7 @@ Okay, let's say-
 They're easy to locate.
 
 [02:57:31] Art Bell:  
-Oh, let's let's take let's just set you up here with a scenario. Let's say Ed that you discovered that there was a nuclear device in Chicago. Okay. Let's say just just for the sake of argument, we're not saying there really is one, but you found one and you found it in Chicago. What the hell could you do with that information? What would you do with it?
+Oh, let's let's take let's just set you up here with a scenario. Let's say Ed that you discovered that there was a nuclear device in Chicago. Okay. Let's say just for the sake of argument, we're not saying there really is one, but you found one and you found it in Chicago. What the hell could you do with that information? What would you do with it?
 
 [02:57:54] Edward A. Dames:  
 FBI, the FBI, the Department of Energy, the White House, the Defense Intelligence Agency, and the Central Intelligence Agency would get a copy of PsiTech's reports, and we call these. If if it looks like a terror, if it was a hidden weapon, we would just report the location and other things. If it were a terrorist attempt, we would issue an intent to detonate warning report, and that would be an urgent report that would go to those agencies.

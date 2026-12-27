@@ -748,7 +748,7 @@ Mm-hmm.
 Sort of a- sort of a kind of a jealousy or a hatred or
 
 [00:58:37] Caller 10 (Maja):  
-Yeah, pretty much. It's the most they can do to get us found out or just just basically get the general populace after us is a plus on their side.
+Yeah, pretty much. It's the most they can do to get us found out or just basically get the general populace after us is a plus on their side.
 
 [00:58:49] Art Bell:  
 Have you ever been identified by a vampire?

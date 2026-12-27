@@ -1306,7 +1306,7 @@ And at that level, you're talking about hardly any oxygen at all. Then there wou
 Huh.
 
 [01:16:48] Albert Taylor:  
-But yes, you know, it doesn't surprise me. I mean, we have vehicles that are probably that would just just make us think that we are the aliens.
+But yes, you know, it doesn't surprise me. I mean, we have vehicles that are probably that would just make us think that we are the aliens.
 
 [01:16:59] Art Bell:  
 We are the aliens.

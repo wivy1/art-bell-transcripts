@@ -509,7 +509,7 @@ I wouldn't say it's easier. I would just say that it's that this process called 
 Why? In other words, why? When you say stuck, it conjures up in my mind visions of what we call a ghost, a spirit who's still earthbound for some reason or another, is attached to some material thing or was killed this quickly they didn't know that they're dead or something like that.
 
 [00:43:03] Bruce Moen:  
-Precisely. In fact, in fact, I would say that those are a couple of classic reasons why people get stuck. Let me talk a little bit about what it means to be stuck, just just for a moment.
+Precisely. In fact, in fact, I would say that those are a couple of classic reasons why people get stuck. Let me talk a little bit about what it means to be stuck, just for a moment.
 
 [00:43:14] Art Bell:  
 Sure.
