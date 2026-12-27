@@ -700,7 +700,19 @@ Correct. In Montana.
 Yes. Has there been a correlation in Great Britain between crop circles and UFO sightings?
 
 [01:12:41] Colm Kelleher:  
-I don't know if that study has ever been done, and- really need the numbers, you know. You need numbers up in the several dozen on in each category in order to be able to do it. Because the Montana study that we did, where we're talking about a two-year period in which nearly 70 animals were mutilated and a hundred, close to 150 cases of UFO activity were reported. So it stands out in our minds as being one of the few times when police blotters, the original police blotters, could be analyzed statistically because the times and the dates of each of these events were annotated by the law enforcement officers.
+I don't know if that study has ever been done, and you really need the numbers, you know. You need numbers up in the-
+
+[01:12:49] Art Bell:  
+Yeah, sure.
+
+[01:12:50] Colm Kelleher:  
+In the several dozen on- in each category in order to be able to do it. Because the Montana study that we did, where we're talking about a two-year period in which nearly 70 animals were mutilated and
+
+[01:13:03] Art Bell:  
+Mm.
+
+[01:13:04] Colm Kelleher:  
+A hundred- close to 150 cases of UFO activity were reported. So it stands out in our minds as being one of the few times when police blotters, the original police blotters, could be analyzed statistically because the times and the dates of each of these events were annotated by the law enforcement officers.
 
 [01:13:27] Art Bell:  
 Okay.
@@ -724,7 +736,13 @@ Well, taking the mutilation, one of the fastest, rapid reactions that we've ever
 This was on the ranch.
 
 [01:14:41] Colm Kelleher:  
-Yes, on the a property that we had purchased up there in Utah, and had walked 300 yards to proceed to tag other animals there. In that time interval, which was about 45 minutes, the newborn calf had been mutilated. In other words, most of its body tissue was gone when the rancher and his wife came back 45 minutes later. Now this happened in broad daylight. It happened with no cover. In other words, the nearest fence line was about 100 meters away, and it happened with two potential eyewitnesses within 300 yards of the animal. Now, the rancher called us at 11 11 o'clock in the morning after finding immediately after finding the animal. We were on a plane and we had three people, including me, there within six hours, so we were standing over that animal, that dead animal, within six hours of death, and that was the fastest, rapid reaction. In other words, we could get to the animal very quickly, and the interesting thing, or the most inexplicable thing pertaining to your question about this, was that at first superficial sight, this looked like a real predator attack. However, there was not a drop of blood on the grass. The animal was laid out perfectly, spread-eagled, with all four legs stretched like in a cross. It was almost like a ritual laying out of the animal. It had no inside internal organs whatsoever. There was all of the flesh had been cleaned from the ribs. Its left ear had been totally removed at the skull. With what we did subsequent pathology analysis and microscopic analysis in several different laboratories, who all confirmed that a sharp instrument had been used to remove that ear. Furthermore, one of the femurs that the animal had been physically torn out and laid on the grass about 10 feet away from the animal.
+Yes, on the- a property that we had purchased up there in Utah, and had walked 300 yards to proceed to tag other animals there. In that time interval, which was about 45 minutes, the newborn calf had been mutilated. In other words, most of its body tissue was gone when the rancher and his wife came back 45 minutes later. Now this happened in broad daylight. It happened with no cover. In other words, the nearest fence line was about 100 meters away, and it happened with two potential eyewitnesses within 300 yards of the animal. Now,
+
+[01:15:30] Art Bell:  
+That's incredible.
+
+[01:15:30] Colm Kelleher:  
+The rancher called us at 11- 11 o'clock in the morning after find- immediately after finding the animal. We were on a plane and we had three people, including me, there within six hours, so we were standing over that animal, that dead animal, within six hours of death, and that was the fastest, rapid reaction. In other words, we could get to the animal very quickly, and the interesting thing, or the most inexplicable thing pertaining to your question about this, was that at first superficial sight, this looked like a real predator attack. However, there was not a drop of blood on the grass. The animal was laid out perfectly, spread-eagled, with all four legs stretched like in a cross. It was almost like a ritual laying out of the animal. It had no inside internal organs whatsoever. There was all of the flesh had been cleaned from the ribs. Its left ear had been totally removed at the skull with what- we did subsequent pathology analysis and microscopic analysis in several different laboratories, who all confirmed that a sharp instrument had been used to remove that ear. Furthermore, one of the femurs that the animal had been physically torn out and laid on the grass about 10 feet away from the animal.
 
 [01:17:00] Art Bell:  
 Wow.
@@ -1014,18 +1032,36 @@ So you're saying then that the radio frequencies are bouncing back, and then tha
 Well, I couldn't speculate that far, but resonating in some way with something that's causing the buzzing, and the disorienting feeling that people are getting, racing pulse, that kind of thing, exactly the kind of thing that it is, it was said HAARP could potentially produce.
 
 [01:40:05] Colm Kelleher:  
-Was that kind of thing also found in Taos? The no, because I wasn't aware of physiological reactions in Taos.
+Was that kind of thing also found in Taos? The-
+
+[01:40:08] Art Bell:  
+No.
+
+[01:40:09] Colm Kelleher:  
+Because I wasn't aware of physiological reactions in Taos.
 
 [01:40:12] Art Bell:  
-No, no, no. Although that kind of deep low-frequency rumble is an irritant to human beings.
+No, no.
+
+[01:40:13] Colm Kelleher:  
+Yeah.
+
+[01:40:13] Art Bell:  
+No. Although that kind of deep low-frequency rumble is an irritant to human beings.
 
 [01:40:19] Colm Kelleher:  
-Yeah, of course.
+Yeah.
 
 [01:40:20] Art Bell:  
-Yeah. Okay, west of the Rockies, you're on the air with Colm Kelleher. Hello. Hello.
+Of course.
 
-[01:40:28] Unknown Speaker 2:  
+[01:40:20] Colm Kelleher:  
+Yeah.
+
+[01:40:22] Art Bell:  
+Okay, west of the Rockies, you're on the air with Colm Kelleher. Hello. Hello.
+
+[01:40:28] Caller 8:  
 Hello.
 
 [01:40:28] Art Bell:  
@@ -1034,55 +1070,55 @@ Yes, sir. You're on the air. You're on the air, sir. Going once, going twice, go
 [01:40:37] Art Bell:  
 Wildcard line. You're on the air with Colm Kelleher. Hello.
 
-[01:40:40] Caller 8:  
+[01:40:40] Caller 9:  
 Wow, Art Bell.
 
 [01:40:41] Art Bell:  
 Yes, sir.
 
-[01:40:42] Caller 8:  
+[01:40:42] Caller 9:  
 Hey, I just want to pay a patronage to your show. Around here we say patronage. I'm sorry.
 
 [01:40:51] Art Bell:  
 Oh, that's correct. Thank you.
 
-[01:40:52] Caller 8:  
+[01:40:52] Caller 9:  
 Kind of a subjective, kind of a patriotic, you know, patriarchal kind of thing. But if I could, I'd just like to, you know, glorify your ego a minute and just ask you a question and have you respond, maybe, possibly.
 
 [01:41:06] Art Bell:  
 Well, I've got a guest right now, sir. So I'd prefer you glorified his ego and asked him a question.
 
-[01:41:11] Caller 8:  
+[01:41:11] Caller 9:  
 Well, that's exactly what I'd be happy to do.
 
 [01:41:13] Art Bell:  
 Good. Okay.
 
-[01:41:14] Caller 8:  
+[01:41:14] Caller 9:  
 Could you put me on hold?
 
 [01:41:16] Art Bell:  
 You're asking to be put on hold.
 
-[01:41:18] Caller 8:  
+[01:41:18] Caller 9:  
 Yeah.
 
 [01:41:19] Art Bell:  
 Oh, you're on the air. Why do you want to be put on hold?
 
-[01:41:21] Caller 8:  
+[01:41:21] Caller 9:  
 Son of a gun! Well, because I would like to ask the question.
 
 [01:41:24] Art Bell:  
 Well, go ahead.
 
-[01:41:25] Caller 8:  
+[01:41:25] Caller 9:  
 I never got to talk to you before.
 
 [01:41:27] Art Bell:  
 Sir, you're on the air. This is it. This is your moment. Ask your question.
 
-[01:41:30] Caller 8:  
+[01:41:30] Caller 9:  
 I got on late, and I've always wanted to talk to Art Bell, and I've talked to everybody at Books-A-Million and everywhere around the world that you know talks about Art Bell. And I mean, and then I get on the air, and I don't know that I'm on the air. I know they're talking about the crop field things. I studied a lot of Jungian archetypal psychology, and I just want to say that I think that it's a, it's you know those British kids playing a prank, and I mean, you know
 
 [01:41:59] Art Bell:  
@@ -1133,31 +1169,31 @@ Oh, sure.
 [01:46:22] Art Bell:  
 All right. Well, then here it comes. First-time caller line. You're on the air with Colm Kelleher and Art Bell. Good morning.
 
-[01:46:27] Caller 9 (Don):  
+[01:46:27] Caller 10 (Don):  
 Good morning. This is Don. I'm listening to you, out of Bowling Green, Kentucky, 1510 WLAC, out of Nashville.
 
 [01:46:34] Art Bell:  
 All right for you, Don.
 
-[01:46:35] Caller 9 (Don):  
+[01:46:35] Caller 10 (Don):  
 All right, thank you, and good honor. Mr. Kelleher, have you heard of anything about this massive UFO in Maine that happened on the 22nd at about 10:14 p.m.?
 
 [01:46:49] Colm Kelleher:  
 I've seen the reports, but we haven't done any investigation of it.
 
-[01:46:53] Caller 9 (Don):  
+[01:46:53] Caller 10 (Don):  
 It, according to family members that lived there, it blacked out the sky, and not only that, it coincided at the same time with three or four other towns within a 25-mile radius. So, you haven't heard of anything because they were they're listening to your show this show tonight and wondering.
 
 [01:47:14] Colm Kelleher:  
 Do you happen to have any phone numbers? Because we would
 
-[01:47:17] Caller 9 (Don):  
+[01:47:17] Caller 10 (Don):  
 Yes, I will give them. I will call your number and I will give that to you.
 
 [01:47:23] Colm Kelleher:  
 Yeah, because the person that we have on the line can take those numbers of the eyewitnesses because we'd like to talk to those people.
 
-[01:47:30] Caller 9 (Don):  
+[01:47:30] Caller 10 (Don):  
 Okay, in fact, I'll have them contact you personally. That'd be great to know if you heard of anything. And thank you very much.
 
 [01:47:37] Art Bell:  
@@ -1181,13 +1217,13 @@ That's right.
 [01:48:11] Art Bell:  
 All right. Wildcard line, you're on the air with Colm Kelleher. Hello.
 
-[01:48:14] Caller 10 (Bill):  
+[01:48:14] Caller 11 (Bill):  
 Yes. Hello.
 
 [01:48:15] Art Bell:  
 Yes, sir.
 
-[01:48:16] Caller 10 (Bill):  
+[01:48:16] Caller 11 (Bill):  
 Hi, Art. Hi. This is Bill in West Hartford, Connecticut. Dr. Kelleher, I am an amateur astronomer, and I have a fantastic idea regarding the origins of these beings that are in the UFOs, and I do think there's something to ufology. It has to do with timelines. Let me explain. What I'm going to say solves the question that Dr. Carl Sagan was fond of saying that an alien being many trillions of miles away, light years away, independent biological evolution could have less chance of mating, or even if their science was million years ahead of us, combining with human sperm or egg, than a man could mate with a petunia. Now, if instead these beings are not so much some where, meaning where, but some when, what I'm trying to say is, if you consider Dr. John Gribbin's multiverse or Michio Kaku's multiverse, different timelines of the Earth, what I'm trying to say is, let's say if that asteroid that we know hit the Earth 65 million years ago and destroyed the dinosaurs, let's say in an Earth of another timeline that asteroid missed the Earth by 1 million miles or whatever, and these dinosaurs had 65 million more years to evolve from then to now. Could some of these aliens, the Grays, be sort of I'll coin a term, dinosauroids, meaning intelligent dinosaurs who evolved to these beings now because they had 65 more million more years to live?
 
 [01:49:27] Art Bell:  
@@ -1223,31 +1259,31 @@ Yeah.
 [01:51:34] Art Bell:  
 All right. East of the Rockies, you're on the air with Colm Kelleher. Good morning.
 
-[01:51:39] Caller 11 (Chris):  
+[01:51:39] Caller 12 (Chris):  
 Good morning.
 
 [01:51:39] Art Bell:  
 Yes, sir. Where are you? Where are you? Hello. Going once.
 
-[01:51:47] Caller 11 (Chris):  
+[01:51:47] Caller 12 (Chris):  
 Hello.
 
 [01:51:47] Art Bell:  
 Yes, speak. Speak.
 
-[01:51:48] Caller 11 (Chris):  
+[01:51:48] Caller 12 (Chris):  
 Hi, this is Chris in Chicago.
 
 [01:51:50] Art Bell:  
 Yes, Chris.
 
-[01:51:51] Caller 11 (Chris):  
+[01:51:51] Caller 12 (Chris):  
 And I have something to comment concerning the what was happening in southern Germany.
 
 [01:52:00] Art Bell:  
 Oh, the buzzing, yes.
 
-[01:52:02] Caller 11 (Chris):  
+[01:52:02] Caller 12 (Chris):  
 Yeah. Well, from what was said about it, sounds exactly like what would happen if someone was being exposed to high power microwaves or radar waves. In fact, the late Fortean researcher Frank Edwards once wrote about that in one of his books that some people have the ability to hear radar waves, and it sounds similar to bees buzzing.
 
 [01:52:29] Art Bell:  
@@ -1259,7 +1295,7 @@ Yes, and actually James McCampbell, who is also very well known for research wit
 [01:53:25] Art Bell:  
 Caller?
 
-[01:53:26] Caller 11 (Chris):  
+[01:53:26] Caller 12 (Chris):  
 Yes. Also, Scientific American in a past issue, I forget what year and month, they did an article on that, on the same thing, in which they were discussing how the experimental setup, how people can hear, some people in a ring can hear microwaves.
 
 [01:53:47] Art Bell:  
@@ -1271,19 +1307,19 @@ Well, just on that too, we had a case pretty close to that experimental ranch we
 [01:54:21] Art Bell:  
 Oh, what a strange world! West of the Rockies, you're on the air with Colm Kelleher. Good morning.
 
-[01:54:26] Caller 12 (Indo):  
+[01:54:26] Caller 13 (Indo):  
 Good morning. I just so this is Indo over in San Diego, and I was just had two questions. One to Dr. Kelleher: Do you happen to know if on most crop circles, or specifically on the Galaxy one, whether or not the circles are clockwise or counterclockwise?
 
 [01:54:46] Colm Kelleher:  
 I don't have information on these particular ones, but I know in general they're both. They're both. Clockwise and anti-clockwise, and sometimes they're both in the same formation. In other words, there's a. Sometimes the swirl goes clockwise, and then the next circle down, the swirl will be anti-clockwise.
 
-[01:55:06] Caller 12 (Indo):  
+[01:55:06] Caller 13 (Indo):  
 I see. The second question is, it's kind of a question and comment. It seemed to me if these were made from a higher being or from extraterrestrials or something like that, that they'd be very precise in their formation and symmetry. And whereas the galaxy one is very symmetrical, it seems. I was noticing a small, I guess a very small problem with the symmetry. I don't know if you can go to the internet, but the one from Steve Alexander, the photo of the galaxy one, it shows on the spiral coming up from the center circle between the seventh and eighth circles. There's a big space on between the circles coming down from each of those, as opposed to the other spirals in the same position. And I was just curious what you thought about. You know, it seems like with a problem like that, it would have to be a man-made circle or crop formation because of that lack of complete symmetry. I don't know. What do you think about that?
 
 [01:56:18] Colm Kelleher:  
 Are you talking about the Chilbolton formation?
 
-[01:56:21] Caller 12 (Indo):  
+[01:56:21] Caller 13 (Indo):  
 Yes, I guess it's there by the Chilbolton, but yeah, the one with the 409 circles.
 
 [01:56:27] Art Bell:  
@@ -1292,25 +1328,25 @@ Oh.
 [01:56:27] Colm Kelleher:  
 Oh, I see the Milk Hill one.
 
-[01:56:29] Caller 12 (Indo):  
+[01:56:29] Caller 13 (Indo):  
 Oh, I see. Yes, the galaxy or Milk Hill.
 
 [01:56:32] Colm Kelleher:  
 Okay, and you're saying that there's a-
 
-[01:56:35] Caller 12 (Indo):  
+[01:56:35] Caller 13 (Indo):  
 That there's a problem with-
 
 [01:56:39] Colm Kelleher:  
 A lack of symmetry.
 
-[01:56:40] Caller 12 (Indo):  
+[01:56:40] Caller 13 (Indo):  
 Yeah, that there's a lack of symmetry. I could walk you through it if you're looking at the actual picture that I'm looking at by Steve Alexander. It's on Art's website. Let me see. It's at `artbell.com/circles5.html`.
 
 [01:56:59] Art Bell:  
 Okay, well, I can't put all that in right now, but I'll see if I can get to the- I think at a moment I can get to the big picture of it here. Hold on, just one second.
 
-[01:57:07] Caller 12 (Indo):  
+[01:57:07] Caller 13 (Indo):  
 Okay.
 
 [01:57:08] Colm Kelleher:  
@@ -1328,19 +1364,19 @@ Oh, you are. So you're saying that at any angle, even from an airplane?
 [01:58:04] Colm Kelleher:  
 Well, not from an airplane, but I'm talking about from the ground. And the aerial shot does not show the terrain, and there are small hills and small valleys in the terrain in this field where the crop circle or crop formation is, which means that at any given point, you cannot see the total formation.
 
-[01:58:29] Caller 12 (Indo):  
+[01:58:29] Caller 13 (Indo):  
 Right. I guess so. It's obviously that you're saying that it's not made by man.
 
 [01:58:36] Colm Kelleher:  
 Well, I'm saying it's not made on the ground. I would speculate that it's made from the air.
 
-[01:58:45] Caller 12 (Indo):  
+[01:58:45] Caller 13 (Indo):  
 Wow. That's and you were mentioned, I think, before either by aircraft or of some sort that you can't even you know begin to speculate on how they did it, like whether it be microwave radiation or something like that.
 
 [01:58:57] Colm Kelleher:  
 Well, some of the speculation is laser, which is micro microwave laser, or some kind of maybe even high intensity infrared, or straight microwave.
 
-[01:59:12] Caller 12 (Indo):  
+[01:59:12] Caller 13 (Indo):  
 I see.
 
 [01:59:13] Art Bell:  
@@ -1364,7 +1400,7 @@ It's the explanation that the so-called military or government explanation gets 
 [02:00:14] Art Bell:  
 Yeah, wouldn't you wonder why your government would be doing that, sir?
 
-[02:00:17] Caller 12 (Indo):  
+[02:00:17] Caller 13 (Indo):  
 Right, right. I just, I can't fathom why they would do that, and it's just, I really want to, I really want to believe that it's, you know, from, you know, extraterrestrial, because it'd be an interesting, I don't know, way of communicating.
 
 [02:00:32] Art Bell:  
@@ -1382,67 +1418,67 @@ And because traditionally during UFO waves in the '40s and '50s, for example, th
 [02:01:57] Art Bell:  
 Good question. Maybe time for one more. East of the Rockies, you're on the air with Colm Kelleher. Hi.
 
-[02:02:03] Caller 13:  
+[02:02:03] Caller 14:  
 Hello.
 
 [02:02:03] Art Bell:  
 Hello. Where are you?
 
-[02:02:04] Caller 13:  
+[02:02:04] Caller 14:  
 Fort Myers, Florida.
 
 [02:02:06] Art Bell:  
 Okay.
 
-[02:02:07] Caller 13:  
+[02:02:07] Caller 14:  
 What do you think if it was like a teenager using an Etch A Sketch, just passing time?
 
 [02:02:15] Art Bell:  
 What I don't know what you mean.
 
-[02:02:17] Caller 13:  
+[02:02:17] Caller 14:  
 Using the wheat fields as an Etch A Sketch.
 
 [02:02:19] Colm Kelleher:  
 But how?
 
-[02:02:21] Caller 13:  
+[02:02:21] Caller 14:  
 How?
 
 [02:02:21] Art Bell:  
 Yes.
 
-[02:02:22] Caller 13:  
+[02:02:22] Caller 14:  
 How?
 
 [02:02:22] Art Bell:  
 Yes.
 
-[02:02:23] Caller 13:  
+[02:02:23] Caller 14:  
 The method wouldn't be up to us, but he's just amusing himself.
 
 [02:02:29] Art Bell:  
 I don't.
 
-[02:02:29] Caller 13:  
+[02:02:29] Caller 14:  
 Playing in a medium where he can create something and then it goes away.
 
 [02:02:34] Art Bell:  
 Come down to the ground with us, sir. How did this teenager do it? Hello.
 
-[02:02:41] Caller 13:  
+[02:02:41] Caller 14:  
 Everybody's been talking about radio waves. That could be a way. I don't mean a teenager from Earth. I mean a teenager from outer space.
 
 [02:02:49] Art Bell:  
 You mean somebody just amusing themselves? A prankster, huh?
 
-[02:02:54] Caller 13:  
+[02:02:54] Caller 14:  
 Yes.
 
 [02:02:54] Art Bell:  
 The son of Q.
 
-[02:02:56] Caller 13:  
+[02:02:56] Caller 14:  
 Yes.
 
 [02:02:56] Art Bell:  
