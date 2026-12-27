@@ -1695,7 +1695,13 @@ Yeah, an expedition where they are going to excavate a tunnel, a shaft that they
 But Zahi said again and again, if anything, this was not a burial chamber. Haven't you ever heard him scream that?
 
 [02:44:14] Sean David Morton:  
-What you mean that of the King's Chamber you mean? Yeah. Well, obviously he doesn't believe that now, and now he thinks that Khufu is buried somewhere. He claims, according to the interview, I never heard him say that, but according to the interview, he now claims that he thinks that they might find Khufu. But they're doing something in there beginning in 2005 that's going to be an expedition slash excavation of a new tunnel and or shaft that they discovered.
+What, you mean that of the King's Chamber, you mean?
+
+[02:44:17] Art Bell:  
+Yeah, mm-hmm.
+
+[02:44:18] Sean David Morton:  
+Well, I- obviously he doesn't believe that now, and now he thinks that Khufu is buried somewhere. He claims, according to the interview, I never heard him say that, but according to the interview, he now claims that he thinks that they might find Khufu. But they're doing something in there beginning in 2005 that's going to be an expedition slash excavation of a new tunnel and or shaft that they discovered.
 
 [02:44:37] Art Bell:  
 How could you not ask him how he came to these new beliefs?

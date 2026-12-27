@@ -2361,10 +2361,7 @@ Uh-huh.
 And they put on demonstration at the Power Show in Los Angeles, a unit that was required 1 watt of drive and was giving 1,000 watts of heat. Measured by a calorimeter, right there.
 
 [02:18:39] Caller 12 (Mike):  
-Oh, but what about the guy in Japan?
-
-[02:18:43] Caller 12 (Mike):  
-He- did he use polonium?
+Oh, but what about the guy in Japan? He- did he use polonium?
 
 [02:18:45] Wayne Green:  
 The guy in Japan is a theoretician.

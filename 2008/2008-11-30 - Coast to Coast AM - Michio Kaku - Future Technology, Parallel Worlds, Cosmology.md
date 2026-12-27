@@ -272,13 +272,25 @@ And it again, within a day or so, a lot of it will be traveling over Europe and 
 Right?
 
 [00:50:05] Michio Kaku:  
-And then a day later, milk in New York City began to register a certain amount of iodine-131. So even New York City was hit with a teeny amount of radiation from Chernobyl as the winds were carried around the world, and iodine one one thirty one is water soluble, so it got into the milk.
+And then a day later, milk in New York City began to register a certain amount of iodine-131. So even New York City was hit with a teeny amount of radiation from Chernobyl as the winds were carried around the world, and iodine one- one thirty-one is water soluble, so it got into the milk.
 
 [00:50:28] Art Bell:  
-Well, it looks to me like Northern Africa, Europe would be first hit, and then, as you mentioned, eventually, of course, North America. How bad could it be for Europe?
+Mm-hmm. Well, it looks to me like Northern Africa, Europe would be first hit, and then, as you mentioned, eventually, of course, North America. How bad could it be for Europe?
 
 [00:50:43] Michio Kaku:  
-Well, again, the winds will carry in a known way, and it'll diminish to a degree. For example, if it rains like it rained during the Chernobyl accident, a lot of these fission products are water soluble. Cesium and strontium will wash into the soil, in which case the cabbages and vegetables grown in the Kiev region became quite radioactive, and so vegetables sold from the from Kiev had large levels of radiation because of the fact that it rained and a lot of the fission products washed into the soil. So it's a grave danger that we have to worry about. And speaking about grave dangers, President-elect Obama is going to have to deal with the fact that Iran, just this month, almost everyone who's analyzed the situation has acknowledged that they now have enough uranium, unenriched uranium, to build an atomic bomb, if they were to enrich it all the way to 90%, environmental groups, peace groups, the Pentagon has been monitoring the situation very carefully, and we do believe they have enough unenriched uranium that has to then be enriched all the way to 90% in order to create one atomic bomb. So I think we have to realize that the bomb has proliferated.
+Well, again, the winds will carry in a known way, and it'll diminish to a degree. For example, if it rains like it rained during the Chernobyl accident, a lot of these fission products are water soluble. Cesium and strontium will wash into the soil, in which case the cabbages and vegetables grown in the Kiev region became quite radioactive.
+
+[00:51:07] Art Bell:  
+Mm.
+
+[00:51:07] Michio Kaku:  
+And so vegetables sold from the- from Kiev had large levels of radiation because of the fact that it rained and a lot of the fission products washed into the soil. So it's a grave danger that we have to worry about. And speaking about grave dangers, President-elect Obama is going to have to deal with the fact that Iran, just this month, almost everyone who's analyzed the situation has acknowledged that they now have enough uranium, unenriched uranium, to build an atomic bomb, if they were to enrich it all the way to 90%.
+
+[00:51:47] Art Bell:  
+Mm-hmm.
+
+[00:51:48] Michio Kaku:  
+Environmental groups, peace groups, the Pentagon has been monitoring the situation very carefully, and we do believe they have enough unenriched uranium that has to then be enriched all the way to 90% in order to create one atomic bomb. So I think we have to realize that the bomb has proliferated.
 
 [00:52:07] Art Bell:  
 Are they going to be allowed to finish the job? You think?

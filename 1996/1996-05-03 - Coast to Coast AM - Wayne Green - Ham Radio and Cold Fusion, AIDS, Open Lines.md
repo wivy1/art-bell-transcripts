@@ -2975,16 +2975,16 @@ Yes, I'd like to. This is my first-time call here. What I'd like to say is, if I
 Turn turn your radio off, sir.
 
 [02:15:38] Caller 12:  
-Yes.
+Yes. How's that?
 
-[02:15:38] Art Bell:  
-How's that? Just turn it off.
+[02:15:39] Art Bell:  
+Just turn it off.
 
 [02:15:40] Caller 12:  
-Okay. What I'd like to say is, is First off, if I could just have 45 seconds just to mention a couple of things. First off, is there an element fifteen, and if so, how is it spelled? Oh, sir, I'm
+Okay. What I'd like to say is, is- first off, if I could just have 45 seconds just to mention a couple of things. First off, is there an element fifteen, and if so, how is it spelled? Number two-
 
 [02:15:56] Art Bell:  
-I'm going to ask you again to turn your radio off, and it'd be the last time I'm going to ask. Okay.
+Uh, sir, I'm- I'm going to ask you again to turn your radio off, and it'd be the last time I'm going to ask. Okay.
 
 [02:16:01] Caller 12:  
 Yes, sir. It's turned off.
@@ -2996,7 +2996,7 @@ Yeah. Thank. Thank you.
 Number two, footprints on the moon. Is it regular sand? And if there is, there's no atmosphere there. Would they leave footprints? Number three, the rocket imprints that were left from the rocket leaving. Same thing. It's a regular sand. There's no air. Number four, John Glenn on down.
 
 [02:16:24] Art Bell:  
-Hold on. Look, we can't take a whole laundry list here. Let's take them one at a time. Element fifteen.
+Hold on. Look, we can't take a whole laundry list here. Let's take them one at a time. Element fifteen?
 
 [02:16:29] Caller 12:  
 One fifteen.
@@ -3004,8 +3004,8 @@ One fifteen.
 [02:16:30] Art Bell:  
 Oh, one fifteen.
 
-[02:16:33] Caller 12:  
-Is there such a thing?
+[02:16:32] Caller 12:  
+Mm-hmm. Is there such a thing?
 
 [02:16:35] Wayne Green:  
 How would I know? When I went to college, it ended at ninety-two, and that was the end of the line.

@@ -348,10 +348,10 @@ Okay, yeah, 1080 sure, but also that's horizontal though, correct, or is that ve
 I think that's let's see, 1080 would be-
 
 [00:34:34] Caller 2 (Stephen):  
-1080 by seven, seven eight, right?
+1080 by seven hun- seven eight, right?
 
 [00:34:36] Art Bell:  
-It'd be actually 1025 by 1025 is what I've got, for example.
+No, it would- it'd be actually 1025 by 1025 is what I've got, for example.
 
 [00:34:41] Caller 2 (Stephen):  
 Okay. Well, I was told next year they're going to have it in the horizontal also.

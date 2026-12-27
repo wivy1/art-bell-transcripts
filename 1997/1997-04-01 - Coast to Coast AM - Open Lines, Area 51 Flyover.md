@@ -151,13 +151,13 @@ I think this old boy's gonna head up here for me.
 I wouldn't be surprised.
 
 [00:07:04] Caller 1 (Jimmy Joe):  
-Oh, he's gonna be up here right directly because he's in F-16, sure as hell. He's coming to hold on here.
+Oh, he's gonna be up here right directly because he's in F-16, sure as hell. He's coming- uh, hold on here.
 
 [00:07:11] Art Bell:  
 I would advise you to turn your-
 
-[00:07:14] Caller 1 (Jimmy Joe):  
-Come on, baby. We get to this.
+[00:07:13] Caller 1 (Jimmy Joe):  
+Hold on in here. We can do this.
 
 [00:07:15] Art Bell:  
 I would advise you to turn on your radio.

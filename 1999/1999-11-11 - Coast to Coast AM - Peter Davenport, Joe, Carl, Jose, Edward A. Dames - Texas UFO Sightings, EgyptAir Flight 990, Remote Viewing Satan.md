@@ -759,10 +759,10 @@ All right.
 F-16.
 
 [00:52:00] Art Bell:  
-F-16. Not a
+F-16.
 
 [00:52:01] Jose:  
-Hog.
+Not the Hog.
 
 [00:52:02] Art Bell:  
 Right. I got you. And so you've never seen anything like this. You've seen typical refueling formations before. In what way did this differ?

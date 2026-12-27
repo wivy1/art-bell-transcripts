@@ -1003,13 +1003,19 @@ How about Connecticut? They've got that what is it $365 million lottery going on
 That would be wonderful to see something like that. I don't know of anybody who's recalled lottery numbers, but you know anything is possible. I don't think there's any limitations, but I do warn people against that because I - it happened to me, Art, and I'm coming. It's coming from the horse's mouth. I saw something that I did everything I could to change. I thought, well, it doesn't. If nothing's etched in stone, I can I have free will and I could change it. And this thing still unfolded.
 
 [01:09:34] Art Bell:  
-Break it down. What did you see?
+Break it down. Break it down. What did you see?
 
 [01:09:37] Albert Taylor:  
-It was the disintegration of my family, of my immediate family, and that's changed. It's been years, and it's been like ten
+It was the disintegration of my family, of my immediate family.
+
+[01:09:41] Art Bell:  
+The d- the dis-
+
+[01:09:41] Albert Taylor:  
+And that's changed. It's been years now. It's been like 10 years now.
 
 [01:09:44] Art Bell:  
-Wait, wait, wait, wait, wait! Disintegration of your family.
+Wait, no, no, no, wait, wait, wait, wait! Disintegration of your family.
 
 [01:09:47] Albert Taylor:  
 Of my marriage.
