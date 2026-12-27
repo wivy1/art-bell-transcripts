@@ -2167,7 +2167,7 @@ The video will be available through our video distribution system. There's an 80
 
 You put yourself on a reservation list right now because they don't have it yet. They will in a few weeks.
 
-And just ask for volume 3 in the Hoagland's Mars series, which will be Hoagland's Mars, Volume Three: The Moon Mars Connection.
+And just ask for volume 3 in the Hoagland's Mars series, which will be Hoagland's Mars, Volume Three: The Moon-Mars Connection.
 
 [01:54:04] Art Bell:  
 When would it be in their hands? In all probability.

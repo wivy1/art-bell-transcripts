@@ -635,7 +635,7 @@ Very kind of you.
 Thank you. He is indeed a professor, and his book is After Contact: The Human Response to Extraterrestrial Life. And he'll be right back.
 
 [00:58:34] Art Bell:  
-Good morning, everybody. Professor Albert Harrison is with us, and he'll be right back. We'll call him Al, but it's hard. Somebody who's got a Ph.D. ought to at least be called professor, if not doctor. But I'll try. All right, Professor, tell me when you wrote a book like this called "After Contact." After contact, the human response to extraterrestrial life. The presumption is there is going to be contact. Do you presume there is going to be contact?
+Good morning, everybody. Professor Albert Harrison is with us, and he'll be right back. We'll call him Al, but it's hard. Somebody who's got a Ph.D. ought to at least be called professor, if not doctor. But I'll try. All right, Professor, tell me when you wrote a book like this called "After Contact." After Contact, The Human Response to Extraterrestrial Life. The presumption is there is going to be contact. Do you presume there is going to be contact?
 
 [00:59:14] Albert A. Harrison:  
 I would. The way I answer that is that I think that the probability is high enough that I was willing to write the book. I personally, you know, as a matter of personal belief, not scientific knowledge, do believe that there's many inhabited worlds out there, and that eventually we will be able to make contact with one or more of them.
@@ -1130,7 +1130,7 @@ I'm fixed fine.
 You're fixed fine. All right, then caller, hold on. You want to hold on? I will hold on because it's a very good question, Professor. You've got a good break coming up here. Professor Albert A. Harrison is my guest. His book, After Contact: The Human Response to Extraterrestrial Life. We'll be right back.
 
 [02:00:54] Art Bell:  
-My gosh, that's a pretty song, isn't it? Pretty, pretty song. From the University of California at Davis, my guest is Professor Albert A. Harrison, and his book is After Contact. After Contact, mind you, the human response to extraterrestrial life. And I should now ask him, Professor, how would people get your book? Is it generally available in bookstores nationwide? Can they call a number? What do they do?
+My gosh, that's a pretty song, isn't it? Pretty, pretty song. From the University of California at Davis, my guest is Professor Albert A. Harrison, and his book is After Contact. After Contact, mind you, The Human Response to Extraterrestrial Life. And I should now ask him, Professor, how would people get your book? Is it generally available in bookstores nationwide? Can they call a number? What do they do?
 
 [02:02:13] Albert A. Harrison:  
 Well, I think that they can check for it at their favorite real or virtual bookstore, and or internet bookstore, I guess is the appropriate term.

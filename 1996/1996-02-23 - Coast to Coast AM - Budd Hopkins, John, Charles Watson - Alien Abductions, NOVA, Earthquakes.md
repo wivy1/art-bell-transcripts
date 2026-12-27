@@ -1293,10 +1293,10 @@ Oh, okay. It's www dot Seismo, which is S-E-I-S-M-O, dash, Watch, W-A-T-C-H, dot
 And on there will be what?
 
 [02:02:26] Charles Watson:  
-It's got some examples of our newsletter. It's got some seismowatch with Seismo-Fax Alert. It tells a little bit about what seismowatch is all about. It's kind of it's very in the beginning stage. "Under construction" is the term.
+It's got some examples of our newsletter. It's got some Seismo-Watch with Seismo-Fax Alert. It tells a little bit about what Seismo-Watch is all about. It's kind of it's very in the beginning stage. "Under construction" is the term.
 
 [02:02:39] Art Bell:  
-Well, I wonder if you know what you've gotten yourself into. In other words, you said you would be willing to give people a free example of seismowatch.
+Well, I wonder if you know what you've gotten yourself into. In other words, you said you would be willing to give people a free example of Seismo-Watch.
 
 [02:02:45] Charles Watson:  
 Oh yeah,

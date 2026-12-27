@@ -708,7 +708,7 @@ That's good.
 Question for you. Now, I've heard references to Zecharia Sitchin, and he was actually the first time I'd ever read of the Cydonia region and the pyramids and other structures that are on Mars. I was wondering if you knew anything about, say, corresponding theories that Mr. Sitchin might have, along with Mr. Hoagland.
 
 [00:54:05] Art Bell:  
-Well, yes, you'd want to read a book called The Twelfth Planet, sir, by Zecharia Sitchin. Twelfth planet and a full a series of books. We'll have Zecharia Sitchin back on again. He is a very, very interesting guest. East of the Rockies, you're on the air. Good morning,
+Well, yes, you'd want to read a book called The Twelfth Planet, sir, by Zecharia Sitchin. Twelfth Planet and a full a series of books. We'll have Zecharia Sitchin back on again. He is a very, very interesting guest. East of the Rockies, you're on the air. Good morning,
 
 [00:54:26] Caller 16 (Phil):  
 Mr. Bell.
@@ -2050,7 +2050,7 @@ Well, without change, it can be very catastrophic. But that is precisely the poi
 A lot of my writing right now is on sustainability.
 
 [02:35:25] Art Bell:  
-Good, doctor. Hold on. His writing is entitled "The Way of the Explorer," and he's making you an offer this morning that I'm sure you can't refuse. I'm going to send off my 35. That's the name of Doctor Mitchell's book, "The Way of the Explorer," and he's willing to send you an autographed, dedicated copy. An autographed copy. I would grab this up, and the way you get it is send $35, check, money order, cash, whatever. Really, you shouldn't send cash. To P.O. Box 6728. That's Post Office Box 6728, Lake Worth. That's two words: Lake Worth, Florida. 33461. And I'll do that one more time. The way of the explorer, $35, to Post Office Box six seven two eight, Lake Worth, Florida, three three four six one. When we come back, we'll begin to take a few calls. And by the way, to my very very good friend at Gateway, the answer is absolutely yes. Private message. We'll be right back.
+Good, doctor. Hold on. His writing is entitled "The Way of the Explorer," and he's making you an offer this morning that I'm sure you can't refuse. I'm going to send off my 35. That's the name of Doctor Mitchell's book, "The Way of the Explorer," and he's willing to send you an autographed, dedicated copy. An autographed copy. I would grab this up, and the way you get it is send $35, check, money order, cash, whatever. Really, you shouldn't send cash. To P.O. Box 6728. That's Post Office Box 6728, Lake Worth. That's two words: Lake Worth, Florida. 33461. And I'll do that one more time. The Way of the Explorer, $35, to Post Office Box six seven two eight, Lake Worth, Florida, three three four six one. When we come back, we'll begin to take a few calls. And by the way, to my very very good friend at Gateway, the answer is absolutely yes. Private message. We'll be right back.
 
 [02:37:03] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
