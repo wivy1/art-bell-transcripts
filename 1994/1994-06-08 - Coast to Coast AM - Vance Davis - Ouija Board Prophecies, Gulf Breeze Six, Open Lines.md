@@ -1919,7 +1919,7 @@ Yeah, Art. This is Dan from Kearney, Missouri.
 Hi, Dan.
 
 [01:17:06] Caller 9 (Dan):  
-Hey, I caught the tail. I was catching the tail end of your show with Mr. Davis there, and was wondering what the big prediction for June 9th was, and if Mr. Davis had any other predictions he could share with?
+Hey, I caught the tail. I was catching the tail end of your show with Mr. Davis there, and was wondering what the big prediction for June 9th was, and if Mr. Davis had any other predictions he could share with us?
 
 [01:17:17] Art Bell:  
 All right, before we answer that, what have you heard about June 9th? Anything or just what you heard here?

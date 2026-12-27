@@ -1516,10 +1516,10 @@ It was a series of strange solar storms, or I should say geomagnetic storms that
 Right.
 
 [01:47:09] Guy Cramer:  
-The week after 9/11, when the stock market was falling, and U.S. Naval Space Warfare Command was following my research for the previous year, where we were showing the stock.
+The week after 9/11, when the stock market was falling, and U.S. Naval Space Warfare Command was following my research for the previous year, where we were showing the stock market.
 
 [01:47:20] Joseph A. Resnick:  
-They follow everybody's research, Guy.
+They follow everybody's research, Guy, not just yours.
 
 [01:47:22] Guy Cramer:  
 Oh, they do, yes. But the stock markets tend to fluctuate with natural ion ratios, and they were well aware that we were showing this correlation on our website.

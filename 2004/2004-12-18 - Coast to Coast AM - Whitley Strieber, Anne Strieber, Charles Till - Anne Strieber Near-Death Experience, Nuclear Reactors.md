@@ -728,13 +728,19 @@ And it has enriched fuel. That is to say that the fissionable material in these 
 So you don't need to enrich it.
 
 [00:57:11] Charles Till:  
-So you don't need, and what that involved was a rather difficult process to use what is called heavy water, a form of water looks like ordinary water, but does not absorb neutrons like the ordinary water.
+So you don't need, and what that involved was a rather difficult process to use what is called heavy water, a form of water looks like ordinary water, but does not absorb neutrons like the ordinary water does.
 
 [00:57:34] Art Bell:  
 I believe heavy water is used to store spent fuel rods. Is it not?
 
 [00:57:39] Charles Till:  
-No, no. You would never use it for that. It's far too expensive.
+No.
+
+[00:57:40] Art Bell:  
+It's not?
+
+[00:57:40] Charles Till:  
+No. You would never use it for that. It's far too expensive.
 
 [00:57:44] Art Bell:  
 Oh.

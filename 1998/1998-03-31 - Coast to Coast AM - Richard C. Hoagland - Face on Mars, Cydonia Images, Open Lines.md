@@ -854,7 +854,13 @@ Absolutely, 100% right. See, this is where Stephen and I disagree, Steve Bassett
 Yep.
 
 [01:35:48] Richard C. Hoagland:  
-There is too much at stake. Too much has gone under the bridge and over the dam. There are too many lies waiting behind closed doors to fall out if there's one major and if those photographs, God help us, next week show real artifacts, the feeding frenzy around Monica Lewinsky will look like the proverbial Sunday school picnic. You will find every closet, every secret, every agency hounded and demanded of anything they contain. Not only in artifacts on the moon and Mars and other places, but the un you know the U word we're not supposed to utter UFOs.
+There is too much at stake. Too much has gone under the bridge and over the dam. There are too many lies waiting behind closed doors to fall out if there's one major paradigm crack. And if those photographs, God help us, next week show real artifacts,
+
+[01:36:06] Art Bell:  
+Mm-hmm.
+
+[01:36:07] Richard C. Hoagland:  
+the feeding frenzy around Monica Lewinsky will look like the proverbial Sunday school picnic. You will find every closet, every secret, every agency hounded and demanded of anything they contain. Not only in artifacts on the moon and Mars and other places, but the un you know the U word we're not supposed to utter UFOs.
 
 [01:36:31] Art Bell:  
 Yeah.
@@ -2150,7 +2156,19 @@ New Agey stuff, huh?
 Yeah, that's the way it originally sounded, but then when I woke up, then I heard him talking about that and supporting that. So it's funny because I was going to talk to you in the future yet regarding this situation. I can't really do it with those around here because they're going to think I'm, you know, blaspheming the scriptures or something. Could I make excuse me? I get tongue-tied here. Could I make a quick rundown as to what I believe the scriptures have to say, really quick?
 
 [03:10:07] Art Bell:  
-Well, let me ask you a question first. First, and if it's not accurate, then I will let you proceed. Okay. Do you believe basically the scriptures, when read in their totality, would suggest that indeed there are things that we do not understand, UFOs, apparitions, ghosts, that sort of thing, and that they deceiving things that come not from God, but from the enemy of God to deceive us? Is that what you believe?
+Well, let me ask you a question-
+
+[03:10:10] Caller 17:  
+Go ahead.
+
+[03:10:10] Art Bell:  
+first. First, and if it's not accurate, then I will let you proceed.
+
+[03:10:15] Caller 17:  
+Okay.
+
+[03:10:16] Art Bell:  
+Do you believe basically the scriptures, when read in their totality, would suggest that indeed there are things that we do not understand, UFOs, apparitions, ghosts, that sort of thing, and that they all basically are deceiving things that come not from God, but from the enemy of God to deceive us? Is that what you believe?
 
 [03:10:43] Caller 17:  
 I believe that in certain situations, yes, and I believe that some of these extraterrestrials, whatever, that are actually legit, but that they're actually Satan's people.

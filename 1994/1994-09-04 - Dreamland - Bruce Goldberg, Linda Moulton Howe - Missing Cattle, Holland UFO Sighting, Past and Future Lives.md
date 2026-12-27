@@ -1312,7 +1312,13 @@ No, I did, but I mean what you're referring to right now. In order to see a chan
 In this lifetime, right?
 
 [01:53:16] Bruce Goldberg:  
-If you're perceiving a future life, then what you're focusing in on is really that future life. And yes, you can raise your- what you will manifest in this life will be a spiritual uplifting. Right. But you won't necessarily know where you are because you're now focusing in on the future life, not the future of this life. You see?
+If you're perceiving a future life, then what you're focusing in on is really that future life. And yes, you can raise your- what you will manifest in this life will be a spiritual uplifting.
+
+[01:53:27] Caller 13 (Joyce):  
+Right.
+
+[01:53:27] Bruce Goldberg:  
+But you won't necessarily know where you are because you're now focusing in on the future life, not the future of this life. You see?
 
 [01:53:33] Caller 13 (Joyce):  
 Right. Right.

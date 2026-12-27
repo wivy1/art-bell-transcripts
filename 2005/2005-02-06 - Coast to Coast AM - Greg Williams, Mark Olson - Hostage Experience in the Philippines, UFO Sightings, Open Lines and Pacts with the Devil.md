@@ -2277,7 +2277,13 @@ I see.
 Thank goodness. But and I am on a path of redeeming myself in this lifetime.
 
 [02:25:42] Art Bell:  
-Wait a minute. Just a moment now. You said that you believe you have lived many times, up to a half dozen times.
+Wait a minute. Just a moment now.
+
+[02:25:44] Caller 14 (Georgia):  
+Uh-huh.
+
+[02:25:44] Art Bell:  
+You said that you believe you have lived many times, up to a half dozen times.
 
 [02:25:48] Caller 14 (Georgia):  
 Oh, many more than that.
@@ -2286,7 +2292,7 @@ Oh, many more than that.
 Well, okay.
 
 [02:25:50] Caller 14 (Georgia):  
-But I've compromised myself in a half dozen.
+But I've compromised myself in a half dozen lives.
 
 [02:25:52] Art Bell:  
 Yes, clearly I got that part. So here's what I'm worried about. If you believe in many lives, as so many people do, and you believe that you've made deals with the devil in all those past lives, then karmically, well, I just don't know about this current lifetime.

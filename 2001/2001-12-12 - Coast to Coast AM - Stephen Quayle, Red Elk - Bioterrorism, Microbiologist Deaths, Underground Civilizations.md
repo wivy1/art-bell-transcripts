@@ -659,7 +659,13 @@ Red Elk, question for you, please. I have been interviewing of late a lot of peo
 Some yes, some come from a little higher levels. Some come from other areas that are outside of our countries, are outside of our world's world as most people understand it. I do see these shadow people, and I'm not concerned about them too much. It they're easy to overcome. As I'm quite a follower of your program, my friend.
 
 [00:53:51] Art Bell:  
-Oh, you are. Well, then maybe you would like to explain to everybody plagued by these things how to overcome
+Oh, you are.
+
+[00:53:52] Red Elk:  
+Oh, yeah.
+
+[00:53:52] Art Bell:  
+Well, then maybe you would like to explain to everybody plagued by these things how to overcome them.
 
 [00:54:00] Red Elk:  
 First off, and the greatest, or next to the greatest, is no fear. Have no fear. That's easy to say.
