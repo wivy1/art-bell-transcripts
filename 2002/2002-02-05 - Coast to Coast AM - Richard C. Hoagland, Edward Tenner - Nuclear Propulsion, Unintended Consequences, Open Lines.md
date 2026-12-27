@@ -1018,7 +1018,7 @@ Oh well, it's Jorgen Ingmann and his guitar.
 Okay, have a good morning. Thank you for the request. First-time caller line, you're on the air. Hello.
 
 [01:13:52] Caller 3 (Mike):  
-Hey, this is Mike from Headlight, North Carolina.
+Hey, Art, this is Mike from Havelock, North Carolina.
 
 [01:13:55] Art Bell:  
 Hello, Mike. Turn your radio off, please.
@@ -1030,10 +1030,16 @@ Oh, my bad. I didn't actually expect to get through.
 Well, yes, you always expect to get through when you dial.
 
 [01:14:03] Caller 3 (Mike):  
-My bad. This is what I got, Art. The guy that was calling with the technology is trying to kill you theory. Or no, actually it was just-
+My bad. This is what I got, Art. The guy that was calling with the technology is trying to kill you theory. Or no, actually it was his book, wasn't it?
 
 [01:14:13] Art Bell:  
-No, no, no. Not that it's right. Although that does occur, technology fails at the most inopportune moments, almost as though it's getting revenge on you.
+No, no, no. Not that it's trying to kill you.
+
+[01:14:16] Caller 3 (Mike):  
+Well, I know that's not what he said, but-
+
+[01:14:17] Art Bell:  
+Although that does occur, technology fails at the most inopportune moments, almost as though it's getting revenge on you.
 
 [01:14:26] Caller 3 (Mike):  
 Right, and the thing he was talking about with football and rugby.
@@ -2511,19 +2517,31 @@ I have a message for your listeners. I had some bad information a couple months 
 Bad information.
 
 [02:29:51] Caller 25:  
-I yeah, I accused the entity that goes by the Grayesses of being the creators of mankind from the start. So if anybody please heard this, please ignore it. It was bad information I had. Amy McGray's are not. Yeah, I had some information that I found and accused them of being God. Unfortunately, I was wrong.
+And I, yeah, I accused the entity that goes by the G-R-A-Y-S's of being the creators of mankind from the start. So if anybody please heard this, please ignore it. It was bad information I had.
+
+[02:30:04] Art Bell:  
+You mean the Grays are not, uh-
+
+[02:30:07] Caller 25:  
+Yeah, I had some information that I found and accused them of being G-O-D. Unfortunately, I was wrong.
 
 [02:30:14] Art Bell:  
-How did you determine you're wrong, or that the information was incorrect?
+How did you determine you're wrong, or that-
+
+[02:30:17] Caller 25:  
+That?
+
+[02:30:17] Art Bell:  
+the information was incorrect?
 
 [02:30:18] Caller 25:  
 Well, just from studying, you know, entities above.
 
 [02:30:23] Art Bell:  
-I see. So-
+I see. So it's-
 
 [02:30:24] Caller 25:  
-The bodies and stuff like that.
+You know, the bodies and stuff like that.
 
 [02:30:25] Art Bell:  
 So it's just something that came to you.

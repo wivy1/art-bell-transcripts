@@ -137,7 +137,7 @@ That's how I do it.
 Okay, thanks.
 
 [00:27:17] Art Bell:  
-You're very welcome. That was an easy one. Yes, I find it important to still have that, as she put it, ambiance around me as I do the program. I'm not sure why, but that's the very first thing I did. We ordered mini blinds for the entire condo, then put in some very dark. Matter you know what? I took a photograph, or I actually I had Airyn take a photograph of me sitting in my work position here, just prior to the beginning of the program, I had forgotten to do that, so I did that, and I will rush in during the top of this next hour, process the photograph if I'm able to that quickly, and send it up to the net so you can actually see where I am. You can see at least a portion of the small room from which I broadcast. On the first-time caller line, you are on the air. Hello.
+You're very welcome. That was an easy one. Yes, I find it important to still have that, as she put it, ambiance around me as I do the program. I'm not sure why, but that's the very first thing I did. We ordered mini blinds for the entire condo, then put in some very dark cur- A matter of- You know what? I took a photograph, or I actually I had Airyn take a photograph of me sitting in my work position here, just prior to the beginning of the program, I had forgotten to do that, so I did that, and I will rush in during the top of this next hour, process the photograph if I'm able to that quickly, and send it up to the net so you can actually see where I am. You can see at least a portion of the small room from which I broadcast. On the first-time caller line, you are on the air. Hello.
 
 [00:28:12] Caller 4 (Ryan):  
 Hello. All right, this is Ryan from Dayton.
@@ -495,7 +495,31 @@ They do. Yeah, they do show up. But anyway, let me just finish my list for you s
 Sure.
 
 [01:02:51] Neal Adams:  
-They one of the things about dinosaurs is that it shows the confidence and how much they essentially owned the world in that they laid their eggs on the ground. Now, and of course, they had eggs. If you compare that to mammals, for example, mammals carry their eggs inside their bodies, and of course, they give birth to live young. So, if you were going to compare dinosaurs and mammals, you'd say, "Well, the mammals are far superior to the dinosaurs." They put their eggs in danger every time they lay them. They lay them on the ground. Birds lay them in the trees, lay them on mountains, but they would never lay them on the ground because they would be fall prey to anything. It shows how powerful a hold the dinosaurs had on the Earth. They also, and this is opinion. I've told you everything. Everything I've told you so far is fact. This is opinion. I believe that they migrated hemispherically. That is, they migrated from the northern part of the continent to the southern part of the continent. Now you could say, well, you can't do that because you have oceans in between. But during the ages of dinosaurs, remember, there were no oceans in between. And even if you go to what is called the Pangaea theory, where they say that was everything was one big giant island, if you have one big giant island that covers only one quarter of the Earth, migrating from the northern part of the of that island to the southern part of that island would not be a strange thing. Now, what would like inspire such a theory? Well, you know, we have what we call birds, and birds are what's left of the dinosaurs.
+They one of the things about dinosaurs is that it shows the confidence and how much they essentially owned the world in that they laid their eggs on the ground. Now, and of course, they had eggs. If you compare that to mammals, for example, mammals carry their eggs inside their bodies,
+
+[01:03:09] Art Bell:  
+Mm.
+
+[01:03:09] Neal Adams:  
+and of course, they give birth to live young. So, if you were going to compare dinosaurs and mammals, you'd say, "Well, the mammals are far superior to the dinosaurs." They put their eggs in danger every time they lay them. They lay them on the ground. Birds lay them in the trees, lay them on mountains, but they would never lay them on the ground because they would be-
+
+[01:03:26] Art Bell:  
+Mm.
+
+[01:03:26] Neal Adams:  
+fall prey to anything.
+
+[01:03:28] Art Bell:  
+Mm-hmm.
+
+[01:03:28] Neal Adams:  
+It shows how powerful a hold the dinosaurs had on the Earth. They also, and this is opinion. I've told you everything. Everything I've told you so far is fact. This is opinion. I believe that they migrated hemispherically. That is, they migrated from the northern part of the continent to the southern part of the continent. Now you could say, well, you can't do that because you have oceans in between. But during the ages of dinosaurs, remember, there were no oceans in between. And even if you go to what is called the Pangaea theory, where they say that was everything was one big giant island, if you have one big giant island that covers only one quarter of the Earth, migrating from the northern part of the of that island to the southern part of that island would not be a strange thing.
+
+[01:04:15] Art Bell:  
+Right.
+
+[01:04:15] Neal Adams:  
+Now, what would like inspire such a theory? Well, you know, we have what we call birds, and birds are what's left of the dinosaurs.
 
 [01:04:24] Art Bell:  
 So I've been told. Yes.

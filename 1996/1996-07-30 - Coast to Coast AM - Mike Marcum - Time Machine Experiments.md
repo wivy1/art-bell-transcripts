@@ -3331,7 +3331,7 @@ Is this thing going to generate a lot of heat?
 Good question, Madman.
 
 [01:58:16] Mike Marcum:  
-Well, let's see. Ah, well, since the current of sparks only three milliamps, I doubt it. Now, as far as the electromagnets go, they'll be probably they'll be running pretty warm.
+Well, let's see. Ah, well, since the current of the spark's only three milliamps, I doubt it. Now, as far as the electromagnets go, they'll be probably they'll be running pretty warm.
 
 [01:58:31] Caller 25 (Brian):  
 Yeah. Well, what I'm wondering about is maybe I'm not wear this rubber suit, and you're going to get a lot of resistance and a lot of heat, and I wouldn't want that melting to you, and especially this tin shield you're talking about.
