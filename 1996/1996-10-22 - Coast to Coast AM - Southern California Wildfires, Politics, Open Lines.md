@@ -2505,10 +2505,10 @@ I'm Al calling from Wooster, and I had a trouble sleeping tonight, so I figured 
 Is that Worcester, Mass?
 
 [01:47:37] Caller 36 (Al):  
-No, that be sorry, Wooster, Ohio, Wayne
+No, that be Wo- sorry, Wooster, Ohio, Wayne County.
 
 [01:47:39] Art Bell:  
-County. Ohio. All right.
+Ohio. All right.
 
 [01:47:41] Caller 36 (Al):  
 Yes, sir. My call is a reference to the two H's, hope and history. And if I may, I would just like to say that I heard some callers previously saying that there was we don't know about the future. There's no hope. It seems like, and then you referred about taking one day at a time, I just like to make this brief thing comment. I'm a Bible-believing Christian, if I may say that, and I also enjoy listening to Chuck Harder, by the way. But God laid out history in 585 BC all the way to the present time, and He told us exactly what was going to happen. And I'd like to end with this: it says the Bible says, “Righteousness exalts a nation, but sin is a reproach to any people.” Thank you.

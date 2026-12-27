@@ -380,19 +380,49 @@ And you now you know there's skeptics out there, and you know I listen to your s
 No, I look. I think that your idea, their idea, is brilliant. As a matter of fact, let's see how many of the audience we can get to do that. There are a million camcorders out there.
 
 [00:25:47] Caller 5:  
-They really are. Now, what you know, you heard the report on the kids in Oregon four or five weeks ago. We're just outside filming for their yearbook. Yes. And when they brought it in to edit it, lo and behold, this they see you know, there's an object appears. Right. And it's so far, it looks quite valid. Now, the argument has always been by those who don't believe. Well, those computer people can do anything now with graphics, and that's true. Yes. But if each individual go out and set their camcorder up and just let it run.
+They really are. Now, what- you know, there were- you heard the report on the kids in Oregon four or five weeks ago, were just outside filming for their yearbook?
+
+[00:25:58] Art Bell:  
+Yes.
+
+[00:25:58] Caller 5:  
+And when they brought it in to edit it, lo and behold, this they see you know, there's an object appears.
+
+[00:26:05] Art Bell:  
+Right.
+
+[00:26:05] Caller 5:  
+And it's so far, it looks quite valid. Now, the argument has always been by those who don't believe. Well, those computer people can do anything now with graphics, and that's true.
+
+[00:26:19] Art Bell:  
+Yes.
+
+[00:26:19] Caller 5:  
+But if each individual go out and set their camcorder up and just let it run.
 
 [00:26:24] Art Bell:  
 Oh no! Look, I thank you very much. I think it is a brilliant idea, and so yes, let's try it, folks, on the next clear night that you have. What a good idea! You know, we've got these very sensitive CCD cameras now that will do quite well at night, and you can take your camcorder out, put it on a tripod, open it to a wide-angle view, and just let it run for a couple hours. Then bring it back in, and go fast forward through your videotape and see what you get. No, what a good idea, a very, very good idea, and the reason it's such a good idea is because people generally don't look up, and you know it's kind of a pain in the butt to devote a couple of hours to standing there waiting for something obscure and odd to occur. I mean, nobody's going to do that. Well, there might be a few, but they're really on the fringe. On the other hand, this idea has some merit. You take out a camcorder. You most of them, the new ones, will adjust quite well, and if something really anomalous comes along, you'll get it. I like it. East of the Rockies, you're on the air. Hi.
 
 [00:27:48] Caller 6:  
-Oh, hi, Howard. Hello. I'm turning the radio off here.
+Oh, hi, Art.
+
+[00:27:49] Art Bell:  
+Hello.
+
+[00:27:50] Caller 6:  
+Let me turn my radio off here.
 
 [00:27:51] Art Bell:  
 All right, where are you calling from?
 
 [00:27:53] Caller 6:  
-Texas. Texas. Yes. Are you familiar with a gentleman, Rodney Stich, S-T-I-C-H?
+Texas.
+
+[00:27:54] Art Bell:  
+Texas.
+
+[00:27:55] Caller 6:  
+Yes. Are you familiar with a gentleman, Rodney Stich, S-T-I-C-H?
 
 [00:27:58] Art Bell:  
 Yes.

@@ -2243,7 +2243,7 @@ Yes, I have OS/2 and got the Windows 95. And Windows 95 did just fine, except fo
 Well, did it just flat refuse to run some of the older stuff?
 
 [02:49:21] Caller 36 (Clinton):  
-Yeah, it got fouled up in the hard drive, but I had prepped the machine with Norton Utilities for Windows, and we've experienced some people over here having virus programs. There's got a lot of virus programs running through the system when you download.
+Yeah, it got fouled up in the hard drive, but I had prepped the machine with Norton Utilities for Windows, and we've experienced some people over here having virus programs. There's got a lot of virus programs running through the system when you download stuff.
 
 [02:49:41] Art Bell:  
 Right.

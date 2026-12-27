@@ -1283,8 +1283,17 @@ Okay, Jim. Whoa, whoa, whoa, whoa. The only thing we don't do here is allow you 
 [02:05:16] Caller 5 (Jim):  
 Oh, I'm sorry.
 
+[02:05:16] Dannion Brinkley:  
+That's right.
+
 [02:05:16] Art Bell:  
-So let us begin anew here. Your name is Jim. Jim. And where are you, Jim?
+So let us begin anew here. Your name is Jim?
+
+[02:05:19] Caller 5 (Jim):  
+Jim.
+
+[02:05:19] Art Bell:  
+And where are you, Jim?
 
 [02:05:21] Caller 5 (Jim):  
 San Diego.
@@ -1296,10 +1305,10 @@ All right, fire away.
 Hi, Jim.
 
 [02:05:24] Caller 5 (Jim):  
-Hi, Art. This is the first-time caller, but I'm trying to order a radio, and that 800 number isn't working. You have another?
+Hi, Art. This first-time caller, but I'm trying to order a radio, and that 800 number isn't working. Do you have another number?
 
-[02:05:34] Dannion Brinkley:  
-No, they're doing it two days in a row, Art.
+[02:05:32] Dannion Brinkley:  
+Oh, no, they're doing it two days in a row, Art.
 
 [02:05:34] Art Bell:  
 Well, sir, the number will not be active until 7:30 in the morning.
