@@ -2290,13 +2290,25 @@ Well, the issue is, I because I told you what my bias was in the beginning.
 You did.
 
 [02:22:06] William A. Tiller:  
-I have no difficulty with God. God and I are on good terms. But it's not the -
+I have no difficulty with God. God and I are on good terms. But it's not the term that-
 
 [02:22:12] Art Bell:  
-So you are willing to say that this power, this ability, this phenomena comes from God?
+So you are willing to say that this power, this-
+
+[02:22:16] William A. Tiller:  
+Well, but-
+
+[02:22:16] Art Bell:  
+Ability, this phenomena comes from God?
 
 [02:22:19] William A. Tiller:  
-Well, but in what way? Absolutely. As far as I'm concerned, everything does.
+Well, but in what way?
+
+[02:22:20] Art Bell:  
+Absolutely.
+
+[02:22:21] William A. Tiller:  
+As far as I'm concerned, everything does. And every-
 
 [02:22:24] Art Bell:  
 Ah, it's a safe answer, but there's got to be numbers for all this, and there's no numbers for God.

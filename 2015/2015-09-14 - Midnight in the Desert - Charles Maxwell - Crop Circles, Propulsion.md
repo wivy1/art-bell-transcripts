@@ -1447,7 +1447,19 @@ However, they would get closer to each other and further apart from each other. 
 Pretty creepy.
 
 [01:50:47] Caller 14 (Chris):  
-Away from each other. Yep. And they would switch positions. Oh, stars! Not like it was a single object rotating.
+Away from each other.
+
+[01:50:47] Art Bell:  
+Yep.
+
+[01:50:48] Caller 14 (Chris):  
+And they would switch positions.
+
+[01:50:50] Art Bell:  
+Oh, stars-
+
+[01:50:50] Caller 14 (Chris):  
+Not like it was a single object rotating, but-
 
 [01:50:53] Art Bell:  
 Stars don't do that.
@@ -1471,10 +1483,16 @@ I'm a student of comparative religion at Christopher Newport University.
 Yes.
 
 [01:51:43] Caller 14 (Chris):  
-And he made a comment about Horus and Mithra and Jesus and how these were all basically the same figure. And I actually, for a while, believe that myself. But upon doing a little bit more investigation, I found out that's not really true. That Mithras, for instance, was born of a rock and not of a virgin, and he sacrificed a bull to eat a dinner with a sun god, which is about the closest parallel you could draw. And Horus was never baptized, nor was he killed. Osiris, his father, was, but he himself was not. And these claims, I found out when I was actually doing a research paper on it last year, originate from a guy called Gerald Massey, who was a nineteenth century. Well, he was involved with Madame Blavatsky,
+And he made a comment about Horus and Mithra and Jesus and how these were all basically the same figure. And I actually, for a while, believe that myself. But upon doing a little bit more investigation, I found out that's not really true. That Mithras, for instance, was born of a rock and not of a virgin, and he sacrificed a bull to eat a dinner with a sun god, which is about the closest parallel you could draw. And Horus was never baptized, nor was he killed. Osiris, his father, was, but he himself was not. And these claims, I found out when I was actually doing a research paper on it last year, originate from a guy called Gerald Massey,
+
+[01:52:38] Art Bell:  
+Mm-hmm.
+
+[01:52:38] Caller 14 (Chris):  
+Who was a nineteenth century. Well, he was involved with Madame Blavatsky, and-
 
 [01:52:46] Art Bell:  
-And what do you say to an atheist? I mean, he just doesn't believe, period.
+Well, what do you say to an atheist? I mean, he just doesn't believe, period.
 
 [01:52:51] Caller 14 (Chris):  
 Well, from what I heard from him, it's sort of a contention that I have with a lot of atheists. I obviously can't force someone to believe anything.

@@ -2143,7 +2143,13 @@ Oh, it's a very unseasonably warm night. Very warm.
 Is it?
 
 [01:43:18] Caller 29:  
-Well, it's warm for the day that it is in December. It's very warm. Mm-hmm. And I'm a 17-year-old, and I've been listening to you just for about a year now, and I try and stay up on weekends just to hear the show. It's so great.
+Well, it's warm for the day that it is in December. It's very warm.
+
+[01:43:24] Art Bell:  
+Mm-hmm.
+
+[01:43:26] Caller 29:  
+And I'm a 17-year-old, and I've been listening to you just for about a year now, and I try and stay up on weekends just to hear the show. It's so great.
 
 [01:43:36] Art Bell:  
 Oh, thank you. That's very kind.

@@ -1507,11 +1507,26 @@ Hi, Greg.
 [02:14:43] Caller 10 (Greg):  
 I thought you guys would be interested, and this might be reopened now. Do you remember that special they did on either the Discovery Channel or TLC, where they had General Ramey holding those papers in his hands right in front of the weather balloon lie, but that guy I can't recall his name with the computer, you know, enhanced that and blew it up, and we could actually read what was on the paper?
 
+[02:15:10] Tom Carey:  
+Right.
+
 [02:15:10] Art Bell:  
-That's right.
+That's right, yes.
 
 [02:15:10] Tom Carey:  
-Yes, David Rudiak really going on. Yes, that was David Rudiak. Did the most work on that. Uh huh. And but it's a great story because who would have thought that the architect of the Roswell cover-up, General Ramey, would provide one of the keys to unlocking the case? Because we now have computer programs that can enhance that memo that he was holding.
+Dave Rudiak.
+
+[02:15:11] Caller 10 (Greg):  
+What was really going on.
+
+[02:15:13] Tom Carey:  
+Yes, that was David Rudiak. Did the most work on that.
+
+[02:15:16] Caller 10 (Greg):  
+Uh huh.
+
+[02:15:18] Tom Carey:  
+And but it's a great story because who would have thought that the architect of the Roswell cover-up, General Ramey, would provide one of the keys to unlocking the case? Because we now have computer programs that can enhance that memo that he was holding, the telex.
 
 [02:15:42] Art Bell:  
 No, he certainly could not have imagined that then.

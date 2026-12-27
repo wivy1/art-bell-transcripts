@@ -146,16 +146,46 @@ Oh, absolutely, that's fair to say. I mean, look at all the unfunded pension lia
 I know, you know, I know that these things make people angry, but they're still a small, very tiny part of the economy. Actually, even though they make people angry, the real big problem, it seems to me, is oil and the price of oil, because it's going to ultimately affect every single thing we buy, and that is the economy.
 
 [00:23:22] Michael Shedlock:  
-Well, we have a situation where there's peak oil. We are not running out of oil, but we're running out of oil that can be gotten cheaply. And until we put in some policies that are likely to do something about that, but instead we put in policies that subsidize ethanol. So now we have ethanol subsidized. So we have corn that should be going to feed cattle, going to produce ethanol, instead of say importing ethanol from Brazil that wants to actually export it to us for a far cheaper price than what we can produce it for here in the United States, and instead we're growing corn, and that's causing the food stocks to go up. It's causing everything. It's just a massive distortion everywhere you look at. The government has distorted the picture of what's happening. Now, I actually expect short term that oil prices are going to come down, and the reason is I think the recession is going to be longer and deeper than anyone thinks. So, if oil prices do come down, it'll be a sign probably that things are really bad. Not necessarily that things are getting better. I see a recession coming, not just to the United States, but I see one coming to the UK. There's property bubbles in the UK and Spain and Ireland that are just as big in the United States. There's an enormous property bubble in Vancouver and Toronto and Canada. Those prices are going to crash, and Europe is going to hit a recession as well.
+Well, we have a situation where there's peak oil. We are not running out of oil, but we're running out of oil that can be gotten cheaply. And until we put in some policies that are likely to do something about that, but instead we put in policies that subsidize ethanol. So now we have ethanol subsidized. So we have corn that should be going to feed cattle, going to produce ethanol, instead of say importing ethanol from Brazil that wants to actually export it to us for a far cheaper price than what we can produce it for here in the United States, and instead we're growing corn, and that's causing the food stocks to go up. It's causing everything. It's just a massive distortion everywhere you look at. The government has distorted the picture of what's happening. Now, I actually expect short term that oil prices are going to come down, and the reason is I think the recession is going to be longer and deeper than anyone thinks. So, if oil prices do come down, it'll be a sign probably that things are really bad. Not necessarily that things are getting better. I see a recession coming, not just to the United States, but I see one coming to the UK. There's property bubbles in the UK and Spain and Ireland that are just as big in the United States. There's an enormous property bubble in Vancouver and Toronto in Canada.
+
+[00:25:04] Art Bell:  
+Mm-hmm.
+
+[00:25:06] Michael Shedlock:  
+Those prices are going to crash, and Europe is going to hit a recession as well.
 
 [00:25:13] Art Bell:  
-All right, Michael. What about the dollar? The dollar has been falling against most other currencies. I spent some time not long ago in the Philippines. At that time, one U.S. dollar equaled 53 Philippine pesos. Right now, I haven't looked today, but it's probably in the order of 40 or 41 pesos. So it's fallen from 53 to 40.
+All right, Mish. What about the dollar? The dollar has been falling against most other currencies. I spent some time not long ago in the Philippines. At that time, one U.S. dollar equaled 53 Philippine pesos. Right now, I haven't looked today, but it's probably in the order of 40 or 41 pesos. So it's fallen from 53 to 40.
 
 [00:25:37] Michael Shedlock:  
-It's fallen against almost every. It's fallen against every major currency. That's for sure. And it's fallen against a lot of minor currencies as well. I don't follow the Philippines, but my gosh! In 2000, the euro was at 0.85, and now it's at 1.57. That's almost what is that? Almost double. The U.S. dollar has fallen in half in relationship to the euro in the last seven years. That's a pretty big decline, wouldn't you say?
+It's fallen against almost every. It's fallen against every major currency.
+
+[00:25:41] Art Bell:  
+Currency.
+
+[00:25:42] Michael Shedlock:  
+That's for sure.
+
+[00:25:43] Art Bell:  
+Right.
+
+[00:25:43] Michael Shedlock:  
+And it's fallen against a lot of minor currencies as well. I don't follow the Philippines, but my gosh! In 2000, the euro was at 0.85, and now it's at 1.57.
+
+[00:25:59] Art Bell:  
+Wow.
+
+[00:26:00] Michael Shedlock:  
+That's almost what is that? Almost double. The U.S. dollar has fallen in half in relationship to the euro in the last seven years. That's a pretty big decline, wouldn't you say?
 
 [00:26:14] Art Bell:  
-I would say it's gigantic. Is there anything that can? Is there anything that can or will be done about it? In other words, do you expect that trend to continue or reverse?
+I would say it's gigantic.
+
+[00:26:16] Michael Shedlock:  
+And-
+
+[00:26:16] Art Bell:  
+Is there anything that can- Is there anything that can or will be done about it? In other words, do you expect that trend to continue or reverse?
 
 [00:26:23] Michael Shedlock:  
 I expect that trend to reverse. I expect the yen, however, to strengthen. And what we've had is a massive carry trade going on in Japan. The carry trade for-

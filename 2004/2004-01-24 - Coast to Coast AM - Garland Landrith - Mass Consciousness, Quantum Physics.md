@@ -49,7 +49,13 @@ Way up north.
 Yeah, it's actually warmer up here than the East Coast again.
 
 [00:11:22] Art Bell:  
-Is it really? Mm-hmm. How warm?
+Is it really?
+
+[00:11:23] Caller 2 (Chris):  
+Mm-hmm.
+
+[00:11:24] Art Bell:  
+How warm?
 
 [00:11:24] Caller 2 (Chris):  
 One above.

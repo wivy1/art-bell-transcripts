@@ -746,7 +746,13 @@ Can we slow down for one moment? I mean, you just said something that doesn't ma
 Well, they did it with remote viewing.
 
 [00:59:15] Art Bell:  
-That's well, they did. All right, yeah, they did. That's right. But otherwise, the government is not known to be a big contributor with funds to anything paranormal, other than as you point out, remote viewing.
+That's-
+
+[00:59:16] William Birnes:  
+I mean, that's how the whole remote viewing started.
+
+[00:59:16] Art Bell:  
+Well, they did. All right, yeah, they did with- That's right. But otherwise, the government is not known to be a big contributor with funds to anything paranormal, other than as you point out, remote viewing.
 
 [00:59:32] William Birnes:  
 I'm including UFOs in the paranormal. I'm including human beings with abilities to manipulate things. I mean, Uri Geller, Joel can certainly talk to Uri Geller's involvement with American intelligence services. So they were investigating aspects of human behavior or human abilities.
