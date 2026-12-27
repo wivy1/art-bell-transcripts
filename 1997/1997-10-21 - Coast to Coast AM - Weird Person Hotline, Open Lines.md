@@ -3493,7 +3493,7 @@ No. I was just talking about a carburetor.
 A carburetor?
 
 [02:46:05] Caller 30:  
-I heard on the radio a while ago, or at least I'm listening on the tape. I got a hundred mile an hour carburetor.
+I heard on the radio a while ago, or at least I'm listening on the tape. I got a 100 mile an hour carburetor.
 
 [02:46:10] Art Bell:  
 Well, first of all, you've got your radio on. That's a no-no.
@@ -3505,7 +3505,7 @@ Yeah.
 Yeah. Number two, no, we were not talking. Well, only in passing. There are a couple of guys who claim to have something real hot up in Canada, and I said, "You've still got your radio on." I got it off. You got it off now. It's the old 100-mile-per-gallon carburetor story, you know, that's locked up somewhere in oil company shelf.
 
 [02:46:36] Caller 30:  
-You know, there's a bunch of designs. There's like 8 or 10 designs for the as a vapor carburetor or a hundred mile carburetor. But I got one that's running on an engine. If you'd like to see it.
+You know, there's a bunch of designs. There's like 8 or 10 designs for the as a vapor carburetor or a 100 mile carburetor. But I got one that's running on an engine. If you'd like to see it.
 
 [02:46:48] Art Bell:  
 Where?
