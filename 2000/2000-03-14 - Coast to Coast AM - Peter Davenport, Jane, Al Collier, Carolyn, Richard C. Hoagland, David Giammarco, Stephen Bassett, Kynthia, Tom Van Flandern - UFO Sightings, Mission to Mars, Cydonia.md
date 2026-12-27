@@ -191,13 +191,31 @@ I saw it Saturday night.
 It was Friday night.
 
 [00:10:40] Richard C. Hoagland:  
-Here in Albuquerque, and the theater was packed. And fortunately, they had arrived earlier and gotten tickets. Otherwise, we would not have gotten in. What's remarkable at that level is that there has been this incredible, you know, drumbeat of negative. Because I have never seen a film, a major motion picture film, since maybe I don't know, The Bonfire of the Vanities, which was a film done with Bruce Willis as one of the stars and directed by De Palma, which has received so much pre-negative publicity. So I was going in expecting, you know, grimly. Well, we were able to throw a dog here, and remember the fact that you're cheering for the folks that are dying. Yeah. Well, I'm looking at my watch and I'm watching the stuff and I'm thinking, this person is dingbats. This is a good film. This is you know it's the '90s. I mean it's late '90s, early 2000, but it's and it's not 2001 because De Palma obviously was going for story and character and involvement and warm fuzzy emotional stuff. This very interesting scene with a you know the young astronaut and his son who's you know worried that daddy's going to be away for a year or two years and I mean it's all I'm sitting there wondering why are people so pissed off at this movie and the more I watched, the more that thought became a very important point of analysis because it's almost like you have two different moviegoers that have gone and then seen this.
+Here in Albuquerque, and the theater was packed. And fortunately, they had arrived earlier and gotten tickets. Otherwise, we would not have gotten in. What's remarkable at that level is that there has been this incredible, you know, drumbeat of negative. Because I have never seen a film, a major motion picture film, since maybe I don't know, The Bonfire of the Vanities, which was a film done with Bruce Willis as one of the stars and directed by De Palma, which has received so much pre-negative publicity. So I was going in expecting, you know, grimly. Well, we were able to throw a dog here, and remember the fact that you're cheering for the folks that are dying?
+
+[00:11:20] Art Bell:  
+Yeah.
+
+[00:11:21] Richard C. Hoagland:  
+Well, I'm looking at my watch and I'm watching the stuff and I'm thinking, this person is dingbats. This is a good film. This is you know it's the '90s. I mean it's late '90s, early 2000, but it's and it's not 2001 because De Palma obviously was going for story and character and involvement and warm fuzzy emotional stuff. This very interesting scene with a you know the young astronaut and his son who's you know worried that daddy's going to be away for a year or two years and I mean it's all I'm sitting there wondering why are people so pissed off at this movie and the more I watched, the more that thought became a very important point of analysis because it's almost like you have two different moviegoers that have gone and then seen this.
 
 [00:12:09] Art Bell:  
 Well, I know why they're pissed.
 
 [00:12:11] Richard C. Hoagland:  
-Those that love it or those that like it, and those that really hate it. Yep. And the fact that I mean, look, the worst thing you can say is there are a lot of missed opportunities. Now I'm prejudiced because I happen to know a great deal of things that could have been put in this movie, which would have made it the most extraordinary film of all time. But that's me. That's because of the research we're doing. The fact is that if you're going as a moviegoer, as looking at this as a work of art that has to be internal to itself, which is the only way you can really view these things. A lot of the feedback I'm getting is from folks who say, hey, it's pretty damn good, and the effects are extraordinary, and the feeling of being on Mars and over Mars is, you know, wondrous. And the end scenes, you know, when they get to the MacGuffin, as Hitchcock used to say, is done with grandeur and with hope and with, I mean, it's got a lot going for it. This film is not a dog. So then, why all this publicity? That it is. Why did CNN, for instance, review it and say this movie is the worst of all time, and it gives bad names to bad movies, which I think is slightly over the top. It's almost as if there had been a frenetic campaign, a political campaign, across this past weekend to keep the American people from going to see this movie. Oh my gosh! You don't suppose they wouldn't want us to see a movie about Cydonia and the other things on Mars, do you?
+Those that love it or those that like it,
+
+[00:12:13] Art Bell:  
+Mm-hmm.
+
+[00:12:14] Richard C. Hoagland:  
+And those that really hate it.
+
+[00:12:15] Art Bell:  
+Yep.
+
+[00:12:16] Richard C. Hoagland:  
+And the fact that I mean, look, the worst thing you can say is there are a lot of missed opportunities. Now I'm prejudiced because I happen to know a great deal of things that could have been put in this movie, which would have made it the most extraordinary film of all time. But that's me. That's because of the research we're doing. The fact is that if you're going as a moviegoer, as looking at this as a work of art that has to be internal to itself, which is the only way you can really view these things. A lot of the feedback I'm getting is from folks who say, hey, it's pretty damn good, and the effects are extraordinary, and the feeling of being on Mars and over Mars is, you know, wondrous. And the end scenes, you know, when they get to the MacGuffin, as Hitchcock used to say, is done with grandeur and with hope and with, I mean, it's got a lot going for it. This film is not a dog. So then, why all this publicity? That it is. Why did CNN, for instance, review it and say this movie is the worst of all time, and it gives bad names to bad movies, which I think is slightly over the top. It's almost as if there had been a frenetic campaign, a political campaign, across this past weekend to keep the American people from going to see this movie. Oh my gosh! You don't suppose they wouldn't want us to see a movie about Cydonia and the other things on Mars, do you?
 
 [00:13:36] Art Bell:  
 Okay, it didn't work.

@@ -359,10 +359,16 @@ All right. Yeah, take me to get through. I think that China is going to take ove
 I'd say that's a pretty good guess.
 
 [00:34:42] Caller 6:  
-Yeah, someone already predicted it.
+Yeah, someone already predicted it?
 
 [00:34:45] Art Bell:  
-Oh, I don't know. I. Yeah, I think I'm. I'm sure that one of the predictions involved that. I'm the Chinese. Chinese want Taiwan.
+Oh, I don't know. I-
+
+[00:34:47] Caller 6:  
+Oh.
+
+[00:34:47] Art Bell:  
+Yeah, I think I'm- I'm sure that one of the predictions involved that. The Chinese want Taiwan.
 
 [00:34:53] Caller 6:  
 Oh yeah, and they're going to seize this opportunity when we're doing other things.
@@ -371,7 +377,13 @@ Oh yeah, and they're going to seize this opportunity when we're doing other thin
 And as far as they are concerned, Taiwan belongs to them. And actually, in a lot of ways, they have a fair case. It'd be interesting to see what the U.S. would do if they decided to do it.
 
 [00:35:06] Caller 6:  
-I have a question for you. Yep. Is there a correlation between Native American heritage and people predicting things, or is that just something I've noticed?
+I have a question for you.
+
+[00:35:08] Art Bell:  
+Yep.
+
+[00:35:08] Caller 6:  
+Is there a correlation between Native American heritage and people predicting things, or is that just something I've noticed?
 
 [00:35:16] Art Bell:  
 Oh well, there is a rich tradition of Native American prediction. Certainly, just as we have, as Christians have, a very rich tradition. Boy, I get in trouble for that, right? And records of predictions that are made in the Bible. Native Americans have them, and every religion on the face of the earth has these predictions and visions from some of the early religious leaders that began these various religions. So yes, east of the Rockies, you are on the air. Good morning.

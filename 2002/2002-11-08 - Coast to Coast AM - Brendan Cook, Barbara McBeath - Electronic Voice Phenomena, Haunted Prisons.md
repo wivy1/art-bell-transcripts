@@ -2291,7 +2291,13 @@ Of course.
 Have you done that?
 
 [02:29:48] Brendan Cook:  
-Not extremely far away. Definitely not overseas or anything. Uh-huh. But we do go as far as we possibly can.
+Not extremely far away. Definitely not overseas or anything.
+
+[02:29:55] Art Bell:  
+Uh-huh.
+
+[02:29:56] Brendan Cook:  
+But we do go as far as we possibly can.
 
 [02:29:58] Art Bell:  
 Okay. Email address. How do they get hold of you?

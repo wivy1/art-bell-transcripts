@@ -1274,10 +1274,10 @@ I've heard that. And that is true, exactly on the opposite side, huh?
 That's right. And by the end of 1954, in the span between 1950 and 1954, they had nine different ships and several hundred persons missing. That includes airplanes as well as marine vessels. So what happened was the Japanese government- this is officially now- they put a series of scientists into a ship. The name of the ship was the Kaiyo Maru No. 5. And on this ship, they had all the appropriate instruments that would be needed to check for magnetic anomalies, gravitational anomalies, and they were also trying to figure out if it might have just been like a whirlpool or a tidal wave or some sort of natural thing. Not surprisingly, as they proceeded forward with this investigation, their ship suddenly vanished with all the crew and the investigating scientists, and no trace of wreckage was ever found.
 
 [01:29:39] Art Bell:  
-What?
+What? What?
 
-[01:29:41] David Wilcock:  
-What? Yeah, and in the wake of this event, the Japanese government declared the Devil's Sea to be an official hazardous area. Now, here's the thing that I think is going to start to open people up to the fact that this is a lot bigger than just two spots on the Earth. The Bermuda Triangle is situated at 80 degrees west longitude on the Earth,
+[01:29:42] David Wilcock:  
+Yeah, and in the wake of this event, the Japanese government declared the Devil's Sea to be an official hazardous area. Now, here's the thing that I think is going to start to open people up to the fact that this is a lot bigger than just two spots on the Earth. The Bermuda Triangle is situated at 80 degrees west longitude on the Earth,
 
 [01:30:04] Art Bell:  
 Right.
@@ -2299,14 +2299,26 @@ They call it a discontinuity.
 [03:08:20] Scott Mandelker:  
 Right.
 
+[03:08:21] David Wilcock:  
+That's the implosion of the timeline.
+
 [03:08:21] Art Bell:  
-And they have no name for it. Yeah. Is that what it is? Yes. Right.
+And they have no name for it.
+
+[03:08:23] Scott Mandelker:  
+Yeah.
+
+[03:08:23] Art Bell:  
+Yeah. Is that what it- Yes. Right.
 
 [03:08:25] Scott Mandelker:  
 Yeah.
 
 [03:08:25] David Wilcock:  
 The implosion of the timeline.
+
+[03:08:26] Scott Mandelker:  
+Yeah.
 
 [03:08:26] Art Bell:  
 All right. You two, hold on. We're at the bottom of the hour. I'm Art Bell. You know, this fits so well as I was listening to it. Listen to the words.
