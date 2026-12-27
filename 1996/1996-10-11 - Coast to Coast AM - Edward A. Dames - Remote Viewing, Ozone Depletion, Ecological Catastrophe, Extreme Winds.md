@@ -20,7 +20,7 @@ I didn't know your middle name was Arthur.
 It's a good name. My mother thought so.
 
 [01:10:14] Art Bell:  
-Yes, so did mine. Ed, its great to have you back on the program, again & boy, do we have good reason to have you here. Just for the benefit of those who recently tuned in, & we have many, many new listeners, who are sitting there going, "Huh?", what's Technical Remote Viewing & can we get "Technical Remote Viewing 101" short version?
+Yes, so did mine. Ed, it's great to have you back on the program, again & boy, do we have good reason to have you here. Just for the benefit of those who recently tuned in, & we have many, many new listeners, who are sitting there going, "Huh?", what's Technical Remote Viewing & can we get "Technical Remote Viewing 101" short version?
 
 [01:10:57] Edward A. Dames:  
 We can. Essentially, we avail ourselves of a technology of discovery, whereby anyone who is not a "natural psychic" can download, from the collective unconscious, very accurate, detailed information. This is a technique that was discovered in 1983, after a lot of funding from Dept. of Defense. In essence, it's a grammar & a syntax for the way that the unconscious mind, or the unconscious, communicates with conscious awareness. It allows us, in a very structured fashion, to recognize when we were "on target," target generally being a person, a place, a thing or an event anywhere in space or time---to differentiate target-related data from our own imagination & from our own analysis, based upon one's experience.

@@ -3082,7 +3082,7 @@ I have the HAARP String Buster.
 What's that?
 
 [03:16:37] Caller 44:  
-Well, you take your antenna, you receive that one to one hundred cycles in a transmission.
+Well, you take your antenna, you receive that 1 to 100 cycles in a transmission.
 
 [03:16:44] Art Bell:  
 Yes.

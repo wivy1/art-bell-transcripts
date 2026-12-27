@@ -2913,7 +2913,7 @@ They did. Yeah, and they found some, and it was kind of funny the way they just 
 Yeah, there's quite a bit of physical evidence connected with this thing, which a lot of people just don't realize. And there were also abnormal magnetic readings there. Travis, I'm sure, remembers off the top of his head what those were.
 
 [03:04:11] Travis Walton:  
-Yeah, well, they just they just went, you know, they were like eight, ten, and up to twelve gauss, I believe it was, above background, above the surrounding area. This whole thing was gridded off, and measurements were taken.
+Yeah, well, they just they just went, you know, they were like 8, 10, and up to 12 gauss, I believe it was, above background, above the surrounding area. This whole thing was gridded off, and measurements were taken.
 
 [03:04:23] Art Bell:  
 Okay, not all of us understand what is average, and so how far above average that represents.

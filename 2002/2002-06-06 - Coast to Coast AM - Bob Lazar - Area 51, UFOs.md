@@ -1244,7 +1244,7 @@ It's a big flash.
 Big flash, very hard to photograph.
 
 [01:05:19] Bob Lazar:  
-Yeah, very high speed, and you know they wanted to actually see the fireball expanding as it cracks the case and moves apart. And you know you're talking over a million frames a second.
+Yeah, very high speed, and you know they wanted to actually see the fireball expanding as it cracks the case and moves apart. And you know you're talking over 1 million frames a second.
 
 [01:05:30] Art Bell:  
 Wow!

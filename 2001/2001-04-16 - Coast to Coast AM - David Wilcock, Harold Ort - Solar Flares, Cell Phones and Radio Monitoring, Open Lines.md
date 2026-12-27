@@ -2942,7 +2942,7 @@ There are a lot of strange whistles on citizens' band.
 I know.
 
 [02:47:46] Caller 11 (Olan):  
-And they seem to be coming from eight kilocycle up to ten kilocycle FM subcarriers on adjacent channels. The adjacent channel laps over into the next channel and give you-
+And they seem to be coming from 8 kilocycle up to 10 kilocycle FM subcarriers on adjacent channels. The adjacent channel laps over into the next channel and give you-
 
 [02:48:01] Art Bell:  
 Look. When you have people who are just hopping in between channels and going berserk and running amplifiers and doing all the crap they do up on CB, then why would you be surprised at anything you'd hear?
@@ -2972,7 +2972,7 @@ So they're secrets, and-
 No, they're not secrets. They're places where there's supposed to be a clear space, but the CBers doing what they always do are violating it and jumping in there, and worse yet, jumping up above 11 meters altogether and getting into the ham bands. I'm going back to my boiling in oil or fingernails.
 
 [02:49:10] Caller 11 (Olan):  
-But you're so close to discovering a secret surveillance communication system, and they operate in these- they operate on these FM subcarriers. You- in order to receive these subcarriers, you have to stagger tune your IF transformers to get those eight kilocycle up to ten kilocycle.
+But you're so close to discovering a secret surveillance communication system, and they operate in these- they operate on these FM subcarriers. You- in order to receive these subcarriers, you have to stagger tune your IF transformers to get those 8 kilocycle up to 10 kilocycle.
 
 [02:49:32] Art Bell:  
 I know, I know. All right, sir. Thank you very much. Trust me, you are in the process of discovery, and I hope you enjoy tuning in between. But trust me when I tell you, tis nothing new, and any good communications receiver will cover those so-called secret frequencies. No problem. So make what of it you will, and have fun listening to the secrets. We'll be right back.
