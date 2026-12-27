@@ -154,8 +154,17 @@ April 25th.
 [00:26:31] Caller 1 (Robert):  
 We'd like to remember you on your birthday, sir. My final question, if I may ask. Because of the past, I've listened to all of the programs in which you spoke on. Do you feel that the cover-up is because of embarrassments and people concerned about their futures, or do you think it's because of secrecy and what lies ahead?
 
+[00:26:56] Art Bell:  
+All right.
+
 [00:26:57] Richard C. Hoagland:  
-Right. Ah, both. Both. There are layers. This is like an onion. Harry Rosenthal is not in on the cover-up. Harry Rosenthal is a guy doing a job who is, you know, he rubs shoulders with folks that he admires and you know likes to pal around with and is best buddies with. And when they call him up and ask him to do something, he does it because they're authority figures. They represent truth, justice in the American way, and they know how to pull Harry's string. The folks that are really the villains in this piece is not Harry Rosenthal. I am not mad at Harry Rosenthal. Harry Rosenthal, as you'll hear later, has some problems. He's not checked lately with what it is internally to be a journalist. Why you start out with a pencil and a typewriter, wanting to write about truth about what's really going on. He is merely a minor player in a much bigger problem, which is people inside who are manipulating the Harry Rosenfels of the world, getting them to do their dirty work while they get away scot-free. Those are the people we have to be concerned about.
+Ah, both.
+
+[00:26:59] Art Bell:  
+Both.
+
+[00:26:59] Richard C. Hoagland:  
+There are layers. This is like an onion. Harry Rosenthal is not in on the cover-up. Harry Rosenthal is a guy doing a job who is, you know, he rubs shoulders with folks that he admires and you know likes to pal around with and is best buddies with. And when they call him up and ask him to do something, he does it because they're authority figures. They represent truth, justice in the American way, and they know how to pull Harry's string. The folks that are really the villains in this piece is not Harry Rosenthal. I am not mad at Harry Rosenthal. Harry Rosenthal, as you'll hear later, has some problems. He's not checked lately with what it is internally to be a journalist. Why you start out with a pencil and a typewriter, wanting to write about truth about what's really going on. He is merely a minor player in a much bigger problem, which is people inside who are manipulating the Harry Rosenthals of the world, getting them to do their dirty work while they get away scot-free. Those are the people we have to be concerned about.
 
 [00:28:06] Art Bell:  
 All right. Let's see. First-time caller line. You're on the air with Richard Charles Hoagland.
@@ -1489,19 +1498,37 @@ Okay. Hold hold. Just a second.
 All right. I'd be glad to. I have a little bit of a problem with where you've been on this, Richard, on the murder aspect of it. I understand what you're saying when you say, "What else could it be?"
 
 [02:07:51] Richard C. Hoagland:  
-No, I no. There are two data points. We have figured out the accident was on a clock. That immediately implies planning.
+No, I-
 
-[02:08:03] Art Bell:  
-Immediately. All right. Okay, that's data point one and data point two. You've or really you've
+[02:07:52] Art Bell:  
+And-
+
+[02:07:52] Richard C. Hoagland:  
+No, there are two data points. We have figured out the accident was on a clock. That immediately implies planning. Immediately. All right?
+
+[02:08:04] Art Bell:  
+Okay, that's data point one, and data point two you've- or, really, you've already explained.
 
 [02:08:07] Richard C. Hoagland:  
-Already explained. Point number two, Betty Grissom is claiming now there was an official NASA cover up involving the agency and astronauts from the beginning.
+Data point number two, Betty Grissom is claiming now there was an official NASA cover-up involving-
+
+[02:08:14] Art Bell:  
+Yep.
+
+[02:08:14] Richard C. Hoagland:  
+The agency and astronauts-
+
+[02:08:16] Art Bell:  
+Yep.
+
+[02:08:16] Richard C. Hoagland:  
+From the beginning.
 
 [02:08:17] Art Bell:  
-Yep, I agree. Number
+Yep, I agree, but-
 
 [02:08:18] Richard C. Hoagland:  
-Three, the actual cause of the fire is listed on the books as unknown.
+Number three, the actual cause of the fire is listed on the books as unknown.
 
 [02:08:24] Art Bell:  
 All right, caller. My fax number is area code 702-727-8499. You get me information, I'll follow up.

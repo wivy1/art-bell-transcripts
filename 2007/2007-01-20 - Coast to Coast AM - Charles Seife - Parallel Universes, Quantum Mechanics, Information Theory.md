@@ -415,7 +415,7 @@ Yeah, and I mean, there's you can certainly base a definition on that, and if yo
 Exactly. I and I don't think that any computer, or even the best computers we have, save perhaps something behind a government black door. I don't think any computer has demonstrated self-awareness yet.
 
 [01:17:58] Charles Seife:  
-I agree, and it not only has it have no computers shown self-awareness. No computers can even fake self-awareness. There's a test called the Turing test, named after the Alan Turing, a mathematician who worked on cryptography for many years. The Turing test is a test to see whether a computer can fake it and pretend that it's human and convince a human that it really isn't a computer. And every year there's a number of Turing test contests, and no one has won it and really convincingly had a computer fake humanness.
+I agree, and it- not only has it- have no computers shown self-awareness, no computers can even fake self-awareness. There's a test called the Turing test, named after the Alan Turing, a mathematician who worked on cryptography for many years. The Turing test is a test to see whether a computer can fake it and pretend that it's human and convince a human that it really isn't a computer. And every year there's a number of Turing test contests, and no one has won it and really convincingly had a computer fake humanness.
 
 [01:18:38] Art Bell:  
 Yeah, and you've got to wonder what the world is going to be like when somebody wins.

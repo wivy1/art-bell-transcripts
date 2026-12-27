@@ -1591,7 +1591,7 @@ No, no, I really haven't. They've done some amazing things with that. I mean, th
 That's right.
 
 [02:02:31] Jennifer Ouellette:  
-But they actually, yeah, you can use magnetic fields and manipulate them to make them strong enough to support the weight of, say, a mouse or a frog or something. It's not anti-gravity. It's not anti-gravity. Has a very, very specific meaning in a physics context, and that's not what this is. It sure looks like it, but it's not.
+But they actually, yeah, you can use magnetic fields and manipulate them to make them strong enough to support the weight of, say, a mouse or a frog or something. It's not anti-gravity. It's not- anti-gravity has a very, very specific meaning in a physics context, and that's not what this is. It sure looks like it, but it's not.
 
 [02:02:51] Art Bell:  
 Is there likely ever to be, as the name would suggest, anti-gravity?
