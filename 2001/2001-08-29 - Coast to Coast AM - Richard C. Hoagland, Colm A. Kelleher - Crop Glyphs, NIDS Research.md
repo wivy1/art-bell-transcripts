@@ -1176,7 +1176,7 @@ Good morning. This is Don. I'm listening to you, out of Bowling Green, Kentucky,
 All right for you, Don.
 
 [01:46:35] Caller 10 (Don):  
-All right, thank you, and good honor. Mr. Kelleher, have you heard of anything about this massive UFO in Maine that happened on the 22nd at about 10:14 p.m.?
+All right, thank you. It's an honor. Mr. Kelleher, have you heard of anything about this massive UFO in Maine that happened on the 22nd at about 10:14 p.m.?
 
 [01:46:49] Colm Kelleher:  
 I've seen the reports, but we haven't done any investigation of it.
@@ -1442,11 +1442,8 @@ Using the wheat fields as an Etch A Sketch.
 [02:02:19] Colm Kelleher:  
 But how?
 
-[02:02:21] Caller 14:  
-How?
-
 [02:02:21] Art Bell:  
-Yes.
+How? Yes. How-
 
 [02:02:22] Caller 14:  
 How?
@@ -1470,7 +1467,13 @@ Come down to the ground with us, sir. How did this teenager do it? Hello.
 Everybody's been talking about radio waves. That could be a way. I don't mean a teenager from Earth. I mean a teenager from outer space.
 
 [02:02:49] Art Bell:  
-You mean somebody just amusing themselves? A prankster, huh?
+You mean somebody just-
+
+[02:02:52] Caller 14:  
+Amusing themselves.
+
+[02:02:53] Art Bell:  
+A prankster, huh?
 
 [02:02:54] Caller 14:  
 Yes.
@@ -1481,8 +1484,8 @@ The son of Q.
 [02:02:56] Caller 14:  
 Yes.
 
-[02:02:56] Art Bell:  
-Look, that's as good an answer as any other. The fact of the matter is, there are really no good answers. I think that all we've really sort of determined is this has not been done on the ground. And again, I would invite anybody to get some you know graduate level students together, give them what they want, and let them go have at it, trying to duplicate this in the overnight hours, and then we'll know.
+[02:02:59] Art Bell:  
+Well, look, that's as good an answer as any other. The fact of the matter is, there are really no good answers. I think that all we've really sort of determined is this has not been done on the ground. And again, I would invite anybody to get some you know graduate level students together, give them what they want, and let them go have at it, trying to duplicate this in the overnight hours, and then we'll know.
 
 [02:03:29] Colm Kelleher:  
 Yeah, I just got a an interesting email on the face formation that in which this gentleman Patrick Tolan is saying that the face is actually a composite of a male and a female face.
