@@ -1769,10 +1769,10 @@ Well, I'm not going to argue with praying. I'm just not going to argue with it. 
 It happens. I think it happens all the time, and I think that people have managed to divert hurricanes. That you know, I've directly been experienced with people that have actually stopped earthquakes or you know pushed things away from them.
 
 [02:26:56] Art Bell:  
-Do you think that 12 minds would have a power equal to twelve million minds?
+Do you think that 12 minds would have a power equal to 12 million minds?
 
 [02:27:01] Sean David Morton:  
-Depends on the- it depends on the focus, as I said. Not. It depends on the twelve minds focused directly. Depending on that focus, act like an acupuncture needle in the body, if you will. If you're at the center of a vortex, for example, where the ley lines all come together, where you're at the proper place on the planet, very much like a properly placed acupuncture needle, yes. Then, then yes, that it can equal that.
+Depends on the- it depends on the focus, as I said. Not. It depends on the 12 minds focused directly. Depending on that focus, act like an acupuncture needle in the body, if you will. If you're at the center of a vortex, for example, where the ley lines all come together, where you're at the proper place on the planet, very much like a properly placed acupuncture needle, yes. Then, then yes, that it can equal that.
 
 [02:27:23] Art Bell:  
 But nevertheless, my question, the genesis of my question is about whether 12 million minds would have more power concentrated than 12.
