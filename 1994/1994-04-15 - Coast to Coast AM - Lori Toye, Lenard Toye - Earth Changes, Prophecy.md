@@ -247,7 +247,7 @@ Right now, that is. Those are representations of energy vortexes.
 Oh.
 
 [00:19:25] Lori Toye:  
-But before we get in to energy vortexes, I'd like to back up a minute.
+But before we get into energy vortexes, I'd like to back up a minute.
 
 [00:19:31] Art Bell:  
 All right. Well, so would I. Because let me ask one quick question, Lori. Okay. These changes, whatever will bring them on, and we'll talk about that.

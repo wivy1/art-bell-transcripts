@@ -1202,7 +1202,7 @@ I suppose, but it's still not a real big one. I mean, if two-thirds of the Earth
 For myself, it's totally, absolutely inevitable. Simply because you know I've read to find this information, I've had to sift through a quite a bit of spiritual material. And for one, I didn't put a lot of this in my book because you know I wanted just the focus of it is just you know the reality of it. It's inbound. It causes calamities with each passage. But on a purely spiritual side, I believe this to be part of the perfection of a new society that's supposed to spring up from the ruins of this one. The hundreds of millions of people that are left in order to survive will have to come together, and they will have to work together in order to survive. And this will be the beginning of something that's hopefully beautiful.
 
 [01:27:22] Art Bell:  
-Where do you think you fit in to the new society?
+Where do you think you fit into the new society?
 
 [01:27:28] Mark Hazlewood:  
 I hope to be there. I hope to help people and spend time with you know my family, make friends, and be optimistic at every turn. I eat very frugally. I like to show people that they don't need very much food at all in order to survive. You know, food is going to be hard to come by in after times.

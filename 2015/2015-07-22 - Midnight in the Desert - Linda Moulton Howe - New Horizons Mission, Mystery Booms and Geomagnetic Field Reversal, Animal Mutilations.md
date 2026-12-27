@@ -51,7 +51,7 @@ Well, I guess that is one way to sum it up, but I think that if you consider a l
 Would a real patriot, Linda, object to having their phone calls and their emails monitored by the NSA?
 
 [00:16:26] Linda Moulton Howe:  
-I don't know, but what I was going to say is that all of these crop formations that have had language and binary code, the translations are and have been repeated. We oppose deception, and so if we are dealing on a planet where it's very complex and there may not be one agenda, I doubt that. I can tell you that I think there are mixed agendas. Then that in and of itself complicates all these matters of trying to explain to a world family: here is the truth, because there may not be a single truth. But does that mean, Art, that we should all buy in to living on a concocted planet?
+I don't know, but what I was going to say is that all of these crop formations that have had language and binary code, the translations are and have been repeated. We oppose deception, and so if we are dealing on a planet where it's very complex and there may not be one agenda, I doubt that. I can tell you that I think there are mixed agendas. Then that in and of itself complicates all these matters of trying to explain to a world family: here is the truth, because there may not be a single truth. But does that mean, Art, that we should all buy into living on a concocted planet?
 
 [00:17:16] Art Bell:  
 No. But if they oppose deception, they better not make contact with our political structure. That's what I think.

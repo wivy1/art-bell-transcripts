@@ -1285,7 +1285,7 @@ Yeah. So I relaxed, and as I relaxed, it let go. Whatever it was, let go. The bu
 Right.
 
 [01:22:00] Caller 16 (Dennis):  
-And then it just blended right back in to the shadows in the hallway. Uh huh. And scary to say the least. I said to myself, I said, if this ever happens again, I'm going to find out what it is.
+And then it just blended right back into the shadows in the hallway. Uh huh. And scary to say the least. I said to myself, I said, if this ever happens again, I'm going to find out what it is.
 
 [01:22:15] Art Bell:  
 You know what you got to wonder, sir?

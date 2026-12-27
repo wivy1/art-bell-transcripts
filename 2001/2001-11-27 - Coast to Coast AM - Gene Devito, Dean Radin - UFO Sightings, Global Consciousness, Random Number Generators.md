@@ -968,7 +968,7 @@ Have you heard of people who do what's called cloud busting?
 Yes.
 
 [00:58:23] Art Bell:  
-Do you dismiss it, or do you think it might fit in to what we're talking about?
+Do you dismiss it, or do you think it might fit into what we're talking about?
 
 [00:58:31] Dean Radin:  
 Well, I have a very liberal approach to anomalies of all types, so I hardly ever dismiss anything out of hand. If I have the time, I like to look at as much of the raw data as I can get a hold of, or I listen to colleagues of mine who have done that. In the case of cloud busting, I know there's a lot of legend and lore about such things, and I've seen some data. And I guess I can get to the point where my interest is piqued, and I'd be willing to look in more detail at such things. But how to make the connection between cloud busting and informational twists, because now cloud busting is a gigantic effect, the macroscopic effect. But it could be that the actual seed to begin the cloud busting itself could be microscopic. So I'm not saying I believe in it yet, but I'm saying that there may be a plausible connection.

@@ -1624,7 +1624,7 @@ If there's life attached to it, and that's the pattern. And remember, science be
 Mm-hmm.
 
 [02:10:30] Richard C. Hoagland:  
-Every time NASA goes to the hill, all right, with a variety of different mission options to get money. What's the one common thread that they always somehow wind in to their requests to the American people for money to go and do things? The search for life.
+Every time NASA goes to the hill, all right, with a variety of different mission options to get money. What's the one common thread that they always somehow wind into their requests to the American people for money to go and do things? The search for life.
 
 [02:10:46] Art Bell:  
 Sure.

@@ -1071,7 +1071,7 @@ Yes. Let me go back to the map for a second. In my book, I do describe the kind 
 Okay.
 
 [02:12:36] Gordon-Michael Scallion:  
-The changes I've seen in people in 1988, I did a paper and distributed it, and actually published it about these children that I saw that were coming in to the world that were different. I described them as children of the Blu-ray. And these children somehow had these very special, unique gifts. They were a lot of them wouldn't eat meat, for example. Just at birth, they just they wouldn't idiot. They couldn't handle meat. They were very bright, highly intuitive. They they tended to almost you know and now of course it's been you know several several decades later where I meet parents now and they remind me that that back in the '80s. So you're
+The changes I've seen in people in 1988, I did a paper and distributed it, and actually published it about these children that I saw that were coming into the world that were different. I described them as children of the Blu-ray. And these children somehow had these very special, unique gifts. They were a lot of them wouldn't eat meat, for example. Just at birth, they just they wouldn't idiot. They couldn't handle meat. They were very bright, highly intuitive. They they tended to almost you know and now of course it's been you know several several decades later where I meet parents now and they remind me that that back in the '80s. So you're
 
 [02:13:31] Art Bell:  
 You're talking about an evolutionary change.

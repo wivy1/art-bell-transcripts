@@ -1852,7 +1852,7 @@ Yeah, I think I can agree with that. This is the couple of times that it's happe
 Yeah,
 
 [01:37:35] Caller 5 (Frank):  
-Because it just really, you know, like I said, it's definitely something that should be explored, and I like the validity in the testing with the criminals and clicking the amygdala because if that is something that in the future that could possibly be used as a therapeutic resolve to maybe get people back in to the general public, then I definitely think that's something worth researching. Also,
+Because it just really, you know, like I said, it's definitely something that should be explored, and I like the validity in the testing with the criminals and clicking the amygdala because if that is something that in the future that could possibly be used as a therapeutic resolve to maybe get people back into the general public, then I definitely think that's something worth researching. Also,
 
 [01:38:02] Neil Slade:  
 Well, you know, I worked for many years at psychiatric hospitals in Denver, I created and led therapeutic art and music workshops, and we had one place, West Pines Psychiatric Hospital. We had a large group of very disturbed children who came from really wrecked homes, and they had attention deficit disorder. And I was able to help them click their amygdala forward into creativity. We also did this in the Denver Public Schools, and on the website there's an example of a musical composition that these kids who were thought to have been uncontrollable created. So you know this really has practical and useful applications with people who are disturbed and have other behavioral problems.

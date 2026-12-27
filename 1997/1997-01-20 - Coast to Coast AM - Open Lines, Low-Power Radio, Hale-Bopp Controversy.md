@@ -3949,7 +3949,7 @@ But I have it. I have my VCR set to record the next two or three programs that w
 Well, you'll have to keep us informed because I can't get him here.
 
 [03:10:05] Caller 53 (Tim):  
-He has lots of- what he does is read at the beginning of his program. He reads the news of the week or the past several weeks, nation news, nationwide news, and worldwide news, and then reads Bible prophecy how it fits in to the end times and things like that. It's a very fascinating show and one I can tolerate watching real easily. Well, so I'll keep you posted.
+He has lots of- what he does is read at the beginning of his program. He reads the news of the week or the past several weeks, nation news, nationwide news, and worldwide news, and then reads Bible prophecy how it fits into the end times and things like that. It's a very fascinating show and one I can tolerate watching real easily. Well, so I'll keep you posted.
 
 [03:10:28] Art Bell:  
 All right, good. Thank you. Keep us posted. First-time caller line, you're on the air. Hi.

@@ -2653,7 +2653,7 @@ Believe it or not, the major conspiracy to silence me and anybody around me come
 Right. The wormhole is asking what happened to Gary? Is Gary alive or dead?
 
 [03:24:03] Jonathan Reed:  
-Well, after we went on your show, Art, I had not had any contact with him for years. Nobody thought he was alive, and some relatives of his called me, verified, in fact, who I was, and I went to see him. Gary had been beaten and left for dead on the side of a road with severe brain injuries, and literally was on his last moments. And I used the Link Artifact and took him with me to that round room and saw his life change before my eyes. I saw him, his spirit, his energy, his life force, whatever you want to call it, I saw it given back to him, and him put in to the collective. And those are my words.
+Well, after we went on your show, Art, I had not had any contact with him for years. Nobody thought he was alive, and some relatives of his called me, verified, in fact, who I was, and I went to see him. Gary had been beaten and left for dead on the side of a road with severe brain injuries, and literally was on his last moments. And I used the Link Artifact and took him with me to that round room and saw his life change before my eyes. I saw him, his spirit, his energy, his life force, whatever you want to call it, I saw it given back to him, and him put into the collective. And those are my words.
 
 [03:24:54] Art Bell:  
 Everybody, everybody, everybody who's even had a brush with you and this whole thing has been affected dramatically, haven't they?

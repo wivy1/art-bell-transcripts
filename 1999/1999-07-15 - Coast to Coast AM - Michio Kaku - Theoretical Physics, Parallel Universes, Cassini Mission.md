@@ -437,7 +437,7 @@ These bubbles cannot burst because just like timelines cannot be dammed, these b
 Well, see, if the foam of the beer never went away, they'd really have something.
 
 [00:35:21] Michio Kaku:  
-That's right. But bubbles can collapse. That's what happens to these bubbles. They pop out of existence, and most of them, the vast majority of them, pop right back in to nothingness. So these bubbles pop in and out of nothingness all the time, and our universe is quite special. It popped and kept on expanding for 15 billion years.
+That's right. But bubbles can collapse. That's what happens to these bubbles. They pop out of existence, and most of them, the vast majority of them, pop right back into nothingness. So these bubbles pop in and out of nothingness all the time, and our universe is quite special. It popped and kept on expanding for 15 billion years.
 
 [00:35:41] Art Bell:  
 All right. Again, with the beer analogy, the head of the beer, even bubbles that are in the center of the head of the beer sometimes are disappearing, while others take their place. Yes?

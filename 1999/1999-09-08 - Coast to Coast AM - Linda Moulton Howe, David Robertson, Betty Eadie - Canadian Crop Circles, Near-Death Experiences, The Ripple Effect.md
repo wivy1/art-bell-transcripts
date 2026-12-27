@@ -860,7 +860,7 @@ Yes, and she was sitting and having these imaginary visits or something with
 Eleanor Roosevelt.
 
 [01:39:52] Betty Eadie:  
-Right, and I understood the process that she was using, and actually, it - you might say she was sitting down and having a conversation with her own cellular memory, because all of our cells have memories of everything they just recall, and so where people recall memories of pre life as this person or that person or the other, it is not that they lived that life; they are just tapping in to what has already existed, even if it is another person's life. This is - our cell memories are passed down genetically.
+Right, and I understood the process that she was using, and actually, it - you might say she was sitting down and having a conversation with her own cellular memory, because all of our cells have memories of everything they just recall, and so where people recall memories of pre life as this person or that person or the other, it is not that they lived that life; they are just tapping into what has already existed, even if it is another person's life. This is - our cell memories are passed down genetically.
 
 [01:40:31] Art Bell:  
 Well, the evidence for that would be borne out, and I know you know about the lady who had the heart and lungs transplanted onto her from, I believe, an 18-year-old boy or a youngster, and she woke up with cravings for, I think it was beer and pizza. I don't know what it was, what an 18-year-old would want. And then later, she - and this is what really blew me away, Betty - she dreamed the donor's name.

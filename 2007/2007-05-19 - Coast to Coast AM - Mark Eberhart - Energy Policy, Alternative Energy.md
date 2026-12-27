@@ -1361,7 +1361,7 @@ That sounds so appealing, and I've heard a number of people say this. Let's burn
 Well, our president said it, so I would assume that he had some science behind what he said. I'm curious, how much energy do you need to put in versus what you get out when you're talking about hydrogen?
 
 [01:48:07] Mark Eberhart:  
-Okay, if you're talking about water, you have to put more in to the water than you're going to get out from burning the hydrogen.
+Okay, if you're talking about water, you have to put more into the water than you're going to get out from burning the hydrogen.
 
 [01:48:18] Art Bell:  
 Well, gee.

@@ -2270,7 +2270,7 @@ Okay, well, as long as he's cognizant of it, and he's because that's why space f
 Sure.
 
 [02:32:51] Caller 10 (George):  
-Everything is pre-qualified. The no chances are taken, and there's lots of redundancy built in to any system that has to control the flight of the aircraft.
+Everything is pre-qualified. The no chances are taken, and there's lots of redundancy built into any system that has to control the flight of the aircraft.
 
 [02:33:00] Art Bell:  
 So, what kind of chance do you think he has?

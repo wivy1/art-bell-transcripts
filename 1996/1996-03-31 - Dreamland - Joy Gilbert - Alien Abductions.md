@@ -599,7 +599,7 @@ I think, I think, no. I think that people choose the experiences that they have 
 
 And I agree because I have a life, and I have a daughter, and I have a husband, and I've lived my life too. And my life hasn't always been rose-colored glasses.
 
-But I can assure you, when you tap in to the whole picture, when you get your body plugged in to creation, and you see the way creation operates, you understand that the experiences that people have, whether they appear to be real or not, are only an illusion. And this phenomenal existence that we identify with so vehemently and fight over and hurt each other over and cry over is just just particles of light.
+But I can assure you, when you tap into the whole picture, when you get your body plugged in to creation, and you see the way creation operates, you understand that the experiences that people have, whether they appear to be real or not, are only an illusion. And this phenomenal existence that we identify with so vehemently and fight over and hurt each other over and cry over is just just particles of light.
 
 [00:39:10] Art Bell:  
 But if Joy's husband were to be charged with child molestation, molestation of his own children, it would be a very important distinction.
