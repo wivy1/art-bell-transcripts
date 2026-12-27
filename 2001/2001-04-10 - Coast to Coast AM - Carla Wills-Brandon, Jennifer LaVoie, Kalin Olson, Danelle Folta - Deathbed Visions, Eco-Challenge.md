@@ -1715,7 +1715,7 @@ That's awfully complicated. I've always thought that that premise was incredibly
 Why?
 
 [02:12:25] Carla Wills-Brandon:  
-Because in a lot of cultures, when a person turns forty, they begin contemplating their death and making preparations for their death, and looking into spiritual matters, and it's seen as a part of their growth process. In certain primitive cultures, when a person is at the moment of death. That's when they are seen as being their most psychic. They have one foot in the afterlife and one foot on this side.
+Because in a lot of cultures, when a person turns 40, they begin contemplating their death and making preparations for their death, and looking into spiritual matters, and it's seen as a part of their growth process. In certain primitive cultures, when a person is at the moment of death. That's when they are seen as being their most psychic. They have one foot in the afterlife and one foot on this side.
 
 [02:12:55] Art Bell:  
 I agree. All right, listen. I promise phones here. They come. First-time caller line. You're on the air with Doctor Carla Wills-Brandon. Hi.

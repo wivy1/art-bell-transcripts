@@ -2479,7 +2479,7 @@ And I'm calling from Brighton, Colorado.
 Excellent.
 
 [02:24:30] Caller 31 (Diana):  
-My true story, my experience happened some years ago when I was attending the school for the visually impaired in Louisiana, and I was about sixteen, seventeen, around that age, and I had just laid down to bed, and I was living in a dorm, and my room was like at the end of the hall, and I was the only one in that room.
+My true story, my experience happened some years ago when I was attending the school for the visually impaired in Louisiana, and I was about 16, 17, around that age, and I had just laid down to bed, and I was living in a dorm, and my room was like at the end of the hall, and I was the only one in that room.
 
 [02:24:55] Art Bell:  
 Were you completely sightless?

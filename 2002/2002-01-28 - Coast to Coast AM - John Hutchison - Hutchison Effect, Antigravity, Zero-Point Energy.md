@@ -20,10 +20,10 @@ Well, I'm in New Westminster, British Columbia, and on the west coast.
 All right. And how old are you now, John?
 
 [00:03:16] John Hutchison:  
-Well, I forgot, but I'm into life extension, so well, I think I'm about fifty-five,
+Well, I forgot, but I'm into life extension, so well, I think I'm about 55,
 
 [00:03:20] Art Bell:  
-About fifty-five.
+About 55.
 
 [00:03:22] Art Bell:  
 Okay. When did you begin your experiments with Tesla technology? I mean, how did you get involved in that in the first place?

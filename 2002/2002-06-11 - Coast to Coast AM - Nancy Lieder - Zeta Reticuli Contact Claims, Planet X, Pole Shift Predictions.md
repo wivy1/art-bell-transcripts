@@ -122,10 +122,10 @@ I'm doing pretty good. My name's Kate. I'm calling right outside of Denver area.
 Yeah, they're the big ones. How old are you now?
 
 [00:24:44] Caller 2 (Kate):  
-Oh, I'm almost thirty now.
+Oh, I'm almost 30 now.
 
 [00:24:47] Art Bell:  
-Almost thirty. You still, yeah. But you still remember those snow days real well, huh?
+Almost 30. You still, yeah. But you still remember those snow days real well, huh?
 
 [00:24:51] Caller 2 (Kate):  
 Well, yeah, and well, little details like that that I pick up on from my limited perspective out here.

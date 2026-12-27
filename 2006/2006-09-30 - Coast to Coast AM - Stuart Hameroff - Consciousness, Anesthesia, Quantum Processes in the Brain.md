@@ -841,7 +841,7 @@ Hi. Hi. This is Jeff in Grosse Pointe, Michigan, just outside of Detroit.
 Hi, Jeff.
 
 [02:05:06] Caller 10 (Jeff):  
-Yes, sir. Have you ever done any experiments at all, or and done any surveys with people who have been put to sleep in surgery, and they remember what's going on? Because I've had several surgeries as a child, and I'm almost thirty now. But here in at our children's hospital, what we offer our patients is, in case of a if you don't want to give a shot, they can breathe through this mask, and we have several different flavors: cherry, orange, bubble gum. I'm sure you're familiar with those.
+Yes, sir. Have you ever done any experiments at all, or and done any surveys with people who have been put to sleep in surgery, and they remember what's going on? Because I've had several surgeries as a child, and I'm almost 30 now. But here in at our children's hospital, what we offer our patients is, in case of a if you don't want to give a shot, they can breathe through this mask, and we have several different flavors: cherry, orange, bubble gum. I'm sure you're familiar with those.
 
 [02:05:39] Stuart Hameroff:  
 Yeah.

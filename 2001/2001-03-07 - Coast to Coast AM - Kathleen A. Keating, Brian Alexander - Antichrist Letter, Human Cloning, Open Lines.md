@@ -464,7 +464,7 @@ And actually, a friend of mine and myself were talking about this once, and she 
 I don't think it's music. We've been over that video games, television, music. Ah, baloney. It doesn't. It. I just. But listen, Jason. In your life, how old are you now?
 
 [00:35:46] Caller 5 (Jason):  
-I'm nineteen.
+I'm 19.
 
 [00:35:46] Art Bell:  
 All right. Sometimes, Jason, can't you feel evil? I mean, can't you literally feel the urge for evil? It doesn't mean you do it. But you feel it, right? The urge to do something really evil.

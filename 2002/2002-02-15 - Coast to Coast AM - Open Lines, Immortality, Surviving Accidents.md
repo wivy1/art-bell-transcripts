@@ -703,7 +703,7 @@ And so
 I learned a lesson.
 
 [00:59:00] Caller 9:  
-I just I'm about seventy now. Looking over my life, I've come to conclusion that it is programmed.
+I just I'm about 70 now. Looking over my life, I've come to conclusion that it is programmed.
 
 [00:59:07] Art Bell:  
 Maybe those people who do succeed, you know, suicide or whatever.

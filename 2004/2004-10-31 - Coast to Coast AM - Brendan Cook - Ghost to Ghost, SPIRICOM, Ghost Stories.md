@@ -1469,7 +1469,7 @@ And then I, my girlfriend came over like a month later to live with me, and she 
 We've had like multiple witnesses now, several calls tonight with multiple witnesses, and here's another one. So, so she wouldn't have a thing to do with it, huh?
 
 [02:14:19] Caller 20:  
-No. And then my mother came to visit, and the first morning my mother now my and my mother I was thirty two, my mother was fifty six, and the first morning she got up she said, "Well, I must be missing your father very much because I had this dream last."
+No. And then my mother came to visit, and the first morning my mother now my and my mother I was 32, my mother was 56, and the first morning she got up she said, "Well, I must be missing your father very much because I had this dream last."
 
 [02:14:38] Art Bell:  
 Well, by the time your mom got there, didn't you feel somewhat incumbent on your part to warn people?
@@ -1859,7 +1859,7 @@ And then I heard somebody say my name from behind me. They went Clint, really qu
 Yes.
 
 [02:38:42] Caller 25 (Clint):  
-So I stood up and I ran down this little hill out onto the road, and I was standing there and I was really scared. And I was seventeen, sixteen, seventeen. I started to cry because I was, you know, I didn't know what to do. I didn't know where to run because I couldn't see anything. And suddenly I saw two white figures, and I thought maybe it was a stop sign or something because they were just standing there and they were white in the distance. Then they started moving and coming towards me and they were yelling my name.
+So I stood up and I ran down this little hill out onto the road, and I was standing there and I was really scared. And I was 17, 16, 17. I started to cry because I was, you know, I didn't know what to do. I didn't know where to run because I couldn't see anything. And suddenly I saw two white figures, and I thought maybe it was a stop sign or something because they were just standing there and they were white in the distance. Then they started moving and coming towards me and they were yelling my name.
 
 [02:39:07] Art Bell:  
 Yes.

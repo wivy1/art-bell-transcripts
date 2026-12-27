@@ -32,16 +32,16 @@ It sure is.
 Really making it big. How old are you now? You willing to say?
 
 [00:05:34] Mark Farner:  
-I'm fifty-seven.
+I'm 57.
 
 [00:05:35] Art Bell:  
-Fifty-seven.
+57.
 
 [00:05:36] Mark Farner:  
 Yeah.
 
 [00:05:37] Art Bell:  
-Well, I just made sixty. So, listen, man, when you were playing that music, I was playing your music. You know, I was radio station to radio station, Top 40 all over the country. So I was playing that stuff.
+Well, I just made 60. So, listen, man, when you were playing that music, I was playing your music. You know, I was radio station to radio station, Top 40 all over the country. So I was playing that stuff.
 
 [00:05:49] Mark Farner:  
 Thanks, brother. I appreciate it.

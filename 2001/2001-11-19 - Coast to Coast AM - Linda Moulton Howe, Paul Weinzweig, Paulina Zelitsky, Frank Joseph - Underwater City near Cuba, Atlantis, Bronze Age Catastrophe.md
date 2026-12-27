@@ -284,10 +284,10 @@ The attacks happened. They started probably when I was about 15 or 16 years old.
 And you are now.
 
 [00:33:11] Caller 4 (Jennifer):  
-I'm now twenty five.
+I'm now 25.
 
 [00:33:12] Art Bell:  
-Twenty five.
+25.
 
 [00:33:13] Caller 4 (Jennifer):  
 Yeah.

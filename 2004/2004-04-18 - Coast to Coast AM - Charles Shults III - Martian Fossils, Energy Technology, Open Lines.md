@@ -1766,7 +1766,7 @@ Both sides.
 Well, I guess more specifically, what is the other side?
 
 [02:16:02] Caller 8:  
-Well, like in my son's case, he's eleven. He is quite a bit like the oh, what was that movie? I can't think of it now. But anyway, the one with Dustin Hoffman, Rain Man. Yeah, that was it, Rain Man.
+Well, like in my son's case, he's 11. He is quite a bit like the oh, what was that movie? I can't think of it now. But anyway, the one with Dustin Hoffman, Rain Man. Yeah, that was it, Rain Man.
 
 [02:16:20] Art Bell:  
 Rain Man.

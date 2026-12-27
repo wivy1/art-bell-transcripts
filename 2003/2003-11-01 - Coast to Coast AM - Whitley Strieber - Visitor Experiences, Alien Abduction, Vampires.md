@@ -116,7 +116,7 @@ It was cheaper than throwing in tungsten.
 I see. So, so you direct the entire United States government in this effort to keep our own sun from blowing up in our faces. You don't sound old enough to be doing that.
 
 [00:27:10] Caller 2 (Dan):  
-I'm nearly fifty.
+I'm nearly 50.
 
 [00:27:12] Art Bell:  
 Are you? I guess maybe you're old enough then. So, I mean, who do you when you send your orders? Who do you send them to?

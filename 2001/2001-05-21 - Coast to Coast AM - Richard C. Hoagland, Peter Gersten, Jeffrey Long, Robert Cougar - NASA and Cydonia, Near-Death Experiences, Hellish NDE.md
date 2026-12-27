@@ -2092,7 +2092,7 @@ Well, we have you know weird weather patterns, weird looking skies, and then dre
 Well, yes, I know.
 
 [02:45:49] Caller 8 (Mary):  
-And then I wanted to tell you a long time ago. My father had a car accident just before I turned 17, and a month later, to the very day, I was going to a new job. I was seventeen, had to work because he was gone, and I was driving a little '63 Dodge Dart convertible. And I went to pass someone on a country road. It signaled, beeped my horn, and this guy turned into me. My convertible swerved across the road, across the bridge, rolled three times, and all my life I've been very blessed and protected by God and His angels. He put me in a translucent bubble. The car spun around me twice. It ended up upside down in a ditch. It was March. There was water running in the ditch. Every bit of glass was broken. The frame was crushed into the mud.
+And then I wanted to tell you a long time ago. My father had a car accident just before I turned 17, and a month later, to the very day, I was going to a new job. I was 17, had to work because he was gone, and I was driving a little '63 Dodge Dart convertible. And I went to pass someone on a country road. It signaled, beeped my horn, and this guy turned into me. My convertible swerved across the road, across the bridge, rolled three times, and all my life I've been very blessed and protected by God and His angels. He put me in a translucent bubble. The car spun around me twice. It ended up upside down in a ditch. It was March. There was water running in the ditch. Every bit of glass was broken. The frame was crushed into the mud.
 
 [02:46:59] Art Bell:  
 Brother.
@@ -2689,7 +2689,7 @@ I'm gonna shut the door though. That'll make sure it's off. Okay. One thing is f
 Sure.
 
 [03:17:01] Caller 17 (Patricia McGill):  
-Well, first of all, Sarah, after her experience, I decided to get two independent past life regressionists to work on her to see if there's anything that we could come up with. We found out that she had a past life as a Tibetan monk, and she was beheaded at a young age, like about twenty. And that could account for why she had what's considered to be a Tibetan experience with the those monsters that were flaming.
+Well, first of all, Sarah, after her experience, I decided to get two independent past life regressionists to work on her to see if there's anything that we could come up with. We found out that she had a past life as a Tibetan monk, and she was beheaded at a young age, like about 20. And that could account for why she had what's considered to be a Tibetan experience with the those monsters that were flaming.
 
 [03:17:32] Art Bell:  
 Yeah, nobody really put that together until after she was on the air, and then everybody put it together.

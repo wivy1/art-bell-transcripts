@@ -325,7 +325,7 @@ Good. My story happened in 1971. My stepfather, who was in the Navy at the time,
 I take it when you showed when you tried to show this fully clothed skeleton to somebody else, it was not there.
 
 [00:48:29] Caller 6 (Derek):  
-Correct. It only showed in front of me. I was eleven at the time, 1974. So the next morning, I did tell my parents, and of course, upon further investigation, we found out that the family had to move because the father had passed away, and when you're in the Navy, of course, if you have no naval dependents, they have to move.
+Correct. It only showed in front of me. I was 11 at the time, 1974. So the next morning, I did tell my parents, and of course, upon further investigation, we found out that the family had to move because the father had passed away, and when you're in the Navy, of course, if you have no naval dependents, they have to move.
 
 [00:48:51] Art Bell:  
 That's right.

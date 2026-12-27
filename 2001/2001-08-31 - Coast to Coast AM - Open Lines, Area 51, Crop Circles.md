@@ -1861,10 +1861,10 @@ In fact, well, the reason I ask is I think maybe my husband and I were abducted.
 Tell me what happened. How old are you?
 
 [01:33:50] Caller 25:  
-Oh, I'm thirty.
+Oh, I'm 30.
 
 [01:33:51] Art Bell:  
-Thirty. What happened to you all?
+30. What happened to you all?
 
 [01:33:52] Caller 25:  
 Oh well, last Friday, actually it was Saturday morning. We woke up, and I'm eating breakfast, and I look over at my husband. He's got this huge bruise on his arm. I'm like, "What the hell did you do to your arm?"

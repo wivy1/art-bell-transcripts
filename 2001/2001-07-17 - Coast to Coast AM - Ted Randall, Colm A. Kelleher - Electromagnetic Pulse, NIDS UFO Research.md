@@ -2154,7 +2154,7 @@ Well, I had another experience. It's so maybe too lengthy, but basically, when I
 You mean like the sun came out at night?
 
 [02:48:04] Caller 11:  
-Not. It was almost more like a giant spotlight. You know, just like a giant white light. I mean, and it just wipes all thoughts out of my mind, except like, what am I seeing? And I was maybe about eleven or twelve when this happened. And you know, my face is just pressed against the window pane, and it seemed to just you know I don't really have a concept of how long I was looking at it. Seemed like kind of a long time, but maybe it wasn't. I'm not sure. And it seemed to suddenly just zoom off towards the front of the house.
+Not. It was almost more like a giant spotlight. You know, just like a giant white light. I mean, and it just wipes all thoughts out of my mind, except like, what am I seeing? And I was maybe about 11 or 12 when this happened. And you know, my face is just pressed against the window pane, and it seemed to just you know I don't really have a concept of how long I was looking at it. Seemed like kind of a long time, but maybe it wasn't. I'm not sure. And it seemed to suddenly just zoom off towards the front of the house.
 
 [02:48:36] Art Bell:  
 So actually, did you lose time?

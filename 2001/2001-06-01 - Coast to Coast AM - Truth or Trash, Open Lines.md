@@ -1357,7 +1357,7 @@ Oh yeah, they had docks down on the lake.
 Right.
 
 [01:08:15] Caller 24 (Tom):  
-My grandpa would dock his boat, take out skiing. Yep. But I was sitting on the beach. I was making a castle or something. I don't remember. I was like ten. But all of a sudden, I was looking out on the lake, and I see this big dark cloud that's coming out of the forest. It's on the other side of the lake. And I remember I was just looking at it, thinking, "That's odd," because it was all the skies are blue, and this big dark cloud, and it's coming out of the forest across the lake.
+My grandpa would dock his boat, take out skiing. Yep. But I was sitting on the beach. I was making a castle or something. I don't remember. I was like 10. But all of a sudden, I was looking out on the lake, and I see this big dark cloud that's coming out of the forest. It's on the other side of the lake. And I remember I was just looking at it, thinking, "That's odd," because it was all the skies are blue, and this big dark cloud, and it's coming out of the forest across the lake.
 
 [01:08:40] Art Bell:  
 It looked black.
@@ -5356,10 +5356,10 @@ I've actually had this experience since I've been a small child, and it's about 
 How old are you? How old are you now?
 
 [03:24:51] Caller 100:  
-I'm eighteen.
+I'm 18.
 
 [03:24:52] Art Bell:  
-Eighteen.
+18.
 
 [03:24:53] Caller 100:  
 Seen it since I was about six.

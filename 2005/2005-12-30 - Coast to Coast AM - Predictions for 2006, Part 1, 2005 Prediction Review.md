@@ -2464,7 +2464,7 @@ Well, I have something that I don't know if you'd call it a prediction or just a
 Yes.
 
 [01:47:01] Caller 46:  
-And I don't know if that's psychic or just an awareness. But I just have this feeling that in this year we have the boomers turning sixty. We're going to see a real shift in our culture. There's going to be a kind of a cultural revolution where older people are going to have enough of the youth culture.
+And I don't know if that's psychic or just an awareness. But I just have this feeling that in this year we have the boomers turning 60. We're going to see a real shift in our culture. There's going to be a kind of a cultural revolution where older people are going to have enough of the youth culture.
 
 [01:47:30] Art Bell:  
 Yes, and?

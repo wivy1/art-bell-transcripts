@@ -381,7 +381,7 @@ I was working on the cruise missile project.
 Oh.
 
 [00:38:18] Caller 1 (Kate):  
-I was a systems analyst, and you know, basically just analyzing all of the information for the missile. And they had Tomahawk and Sidewinder out there also. And the almost two years that I was working on the project, three days after starting at the lab, I met a gentleman who had an office down the way from mine. And I walked around in the first three days and said hello to everybody and introduced myself. And this gentleman was coming out of his office, and I knew by the name plate that his name was Roger. So I yelled down and I said, "Roger, how are you? Good morning." And he didn't stop. And I thought, okay, maybe he didn't hear me. You know, maybe he has a hearing disability or something. So I kind of hurried behind him and tapped him on the shoulder, and I said, Roger, how are you doing today? My name is Kate. I just started. I just wanted to, you know, introduce myself. And he turned and looked at me, and you could see in his face, his name was not Roger. To start off the story there. So over the next few months, I made friends with Roger. He, in the course of speaking with him on our lunch hours, he, from what I gathered, he was at Roswell. So he said he was seventeen. So that alerted me to the fact that he was born in 1930.
+I was a systems analyst, and you know, basically just analyzing all of the information for the missile. And they had Tomahawk and Sidewinder out there also. And the almost two years that I was working on the project, three days after starting at the lab, I met a gentleman who had an office down the way from mine. And I walked around in the first three days and said hello to everybody and introduced myself. And this gentleman was coming out of his office, and I knew by the name plate that his name was Roger. So I yelled down and I said, "Roger, how are you? Good morning." And he didn't stop. And I thought, okay, maybe he didn't hear me. You know, maybe he has a hearing disability or something. So I kind of hurried behind him and tapped him on the shoulder, and I said, Roger, how are you doing today? My name is Kate. I just started. I just wanted to, you know, introduce myself. And he turned and looked at me, and you could see in his face, his name was not Roger. To start off the story there. So over the next few months, I made friends with Roger. He, in the course of speaking with him on our lunch hours, he, from what I gathered, he was at Roswell. So he said he was 17. So that alerted me to the fact that he was born in 1930.
 
 [00:39:51] Art Bell:  
 So this must have been a fairly older fella.
@@ -687,7 +687,7 @@ Yeah.
 And you were how old?
 
 [01:01:47] Caller 2:  
-I was twenty-four. Wait, twenty. I guess it's more than 10 years. I was about 26 years old.
+I was 24. Wait, 20. I guess it's more than 10 years. I was about 26 years old.
 
 [01:01:55] Art Bell:  
 26 years old. And what was your condition that you were ready to make a deal?
@@ -1725,7 +1725,7 @@ Because, well-
 All right. Go ahead and describe, if you would, the hole we're talking about here.
 
 [01:57:52] Caller 9 (Kimberly):  
-Okay. I haven't seen it for a few years, but what I remembered as a child, when my brother and I would, we were allowed by the time we were old enough. I mean, when you were young, you were not allowed to go near the thing, till we were about maybe thirteen or fourteen. Then we were supposedly supposed to be smart enough, you know, not to do anything stupid. But I and now I saw it a couple years ago, but it's about probably closer to 30 feet. It's very round.
+Okay. I haven't seen it for a few years, but what I remembered as a child, when my brother and I would, we were allowed by the time we were old enough. I mean, when you were young, you were not allowed to go near the thing, till we were about maybe 13 or 14. Then we were supposedly supposed to be smart enough, you know, not to do anything stupid. But I and now I saw it a couple years ago, but it's about probably closer to 30 feet. It's very round.
 
 [01:58:25] Art Bell:  
 30-foot round hole.

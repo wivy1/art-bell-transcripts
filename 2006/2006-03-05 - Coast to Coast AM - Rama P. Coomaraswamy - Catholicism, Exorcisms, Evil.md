@@ -923,10 +923,10 @@ Yeah, you said you called me an exorcist. Now, I should like to make it clear th
 I understand. All right. What is your age, if we might ask?
 
 [00:57:20] Rama P. Coomaraswamy:  
-I'm seventy six.
+I'm 76.
 
 [00:57:22] Art Bell:  
-Seventy six. All right. All right. I would also like to sort of relay something onto you, as I do the program, Father. I get these little computer messages from listeners. You know, as it's going along, they can send them, and one of them that I've got here says from James in, let's see, Toronto, Canada. He says, "Art, the statement from your guest that homosexuality is evil is just plain hurtful and mean. I'm a gay man, and I don't remember choosing my sexuality, and I go about my life treating others with dignity and respect. How can love be evil?" I kind of agree with that, Father. How can love even, even if it's something that I might not agree with, or the church might not agree with, but if it's love, how can that be evil? I'd like to understand that myself.
+76. All right. All right. I would also like to sort of relay something onto you, as I do the program, Father. I get these little computer messages from listeners. You know, as it's going along, they can send them, and one of them that I've got here says from James in, let's see, Toronto, Canada. He says, "Art, the statement from your guest that homosexuality is evil is just plain hurtful and mean. I'm a gay man, and I don't remember choosing my sexuality, and I go about my life treating others with dignity and respect. How can love be evil?" I kind of agree with that, Father. How can love even, even if it's something that I might not agree with, or the church might not agree with, but if it's love, how can that be evil? I'd like to understand that myself.
 
 [00:58:22] Rama P. Coomaraswamy:  
 Well, love is dependent upon the will, and one can love bad things as well as good things, so that not all love is to be necessarily approved. Now, I certainly insist that I would treat a homosexual with dignity and with respect. That doesn't mean that I necessarily would approve of his lifestyle.

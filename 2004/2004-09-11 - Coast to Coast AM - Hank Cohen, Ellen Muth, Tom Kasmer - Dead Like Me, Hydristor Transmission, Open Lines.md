@@ -2020,7 +2020,7 @@ Not a bit. Not a bit. Hey, you're talking about nine eleven.
 Yes.
 
 [01:56:39] Caller 12 (Mark):  
-I'm 40 years old, okay? And a buddy of mine he's sixty two. And 104.7 here ran a really good tribute for nine eleven. It was hard to listen to. Was that good?
+I'm 40 years old, okay? And a buddy of mine he's 62. And 104.7 here ran a really good tribute for nine eleven. It was hard to listen to. Was that good?
 
 [01:56:54] Art Bell:  
 Yeah.

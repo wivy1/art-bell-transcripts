@@ -773,7 +773,7 @@ Oh, this happened five months ago.
 Five months ago.
 
 [00:35:26] Caller 9 (Mary):  
-I'm fifty.
+I'm 50.
 
 [00:35:28] Art Bell:  
 Anyway, all right. I was going to make a I was about to make a comment about teenagers and excess energy, but you weren't teen, obviously,

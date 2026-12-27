@@ -2449,7 +2449,7 @@ And I have a story that dates back to right around 1970, when my family and I we
 Uh huh.
 
 [02:03:16] Caller 27 (Jack):  
-We had been living in an old farmhouse, sitting on 12 acres of land. And I was nine or ten at the time, and my brother was four or five, and we shared an upstairs bedroom. This had to be three, four in the morning. I felt like I needed to use the bathroom, so I get up, put my little feet on the floor, and I start walking out to the hallway. Something didn't feel quite right. You know, we had that sinking feeling that something is just wrong.
+We had been living in an old farmhouse, sitting on 12 acres of land. And I was 9 or 10 at the time, and my brother was four or five, and we shared an upstairs bedroom. This had to be three, four in the morning. I felt like I needed to use the bathroom, so I get up, put my little feet on the floor, and I start walking out to the hallway. Something didn't feel quite right. You know, we had that sinking feeling that something is just wrong.
 
 [02:03:46] Art Bell:  
 Sure.

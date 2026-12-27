@@ -95,10 +95,10 @@ I'll be one of your missing entities, maybe a shadow person myself.
 That would be satisfying enough for you? In other words, you're- how old are you now?
 
 [00:27:18] Caller 2 (Thomas):  
-I'm thirty-eight.
+I'm 38.
 
 [00:27:20] Art Bell:  
-Thirty-eight, not even to your prime yet.
+38, not even to your prime yet.
 
 [00:27:23] Caller 2 (Thomas):  
 Well-

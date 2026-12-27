@@ -1076,7 +1076,7 @@ And he and I were over there. We're complaining it was cold, and then something 
 Oh, that's to even consider, even think that a child's voice would be present after an inmate of that sort was executed. Anybody want to explain to me what that?
 
 [01:36:14] Barbara McBeath:  
-Oh, I know they did have a young prisoner there that was probably about fourteen or fifteen at one time in the frontier days. But this voice sounds younger than that. Yeah,
+Oh, I know they did have a young prisoner there that was probably about 14 or 15 at one time in the frontier days. But this voice sounds younger than that. Yeah,
 
 [01:36:27] Brendan Cook:  
 I don't believe it's that young.

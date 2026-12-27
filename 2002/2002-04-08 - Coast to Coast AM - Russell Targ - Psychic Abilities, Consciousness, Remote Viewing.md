@@ -1718,7 +1718,7 @@ Yeah, I don't listen to your show very much. Just started recently here in the l
 Okay.
 
 [02:42:54] Caller 15 (Bud):  
-Maybe a little longer. I've been listening to stuff you guys talk to on there and everything, and I got to say I'm over fifty, and I've listened to about the shadow people. I've listened about.
+Maybe a little longer. I've been listening to stuff you guys talk to on there and everything, and I got to say I'm over 50, and I've listened to about the shadow people. I've listened about.
 
 [02:43:06] Art Bell:  
 Sir, we've got very limited amount of time here.

@@ -104,7 +104,7 @@ Well, you're talking to a real unusual man, that's for sure. And the one thing t
 Well, one quote from him was that in his opinion, no matter what else, Father Ernetti would not have lied about this.
 
 [00:29:16] John Chambers:  
-Yeah, the thing is that that Father François Brune knew Ernetti well. As you know, he encountered him when Brune was very young. He was about twenty-three, and had been doing postgraduate. He was French, but had been doing some graduate studies in Rome, and hitchhiked up to Venice to have a look at the basilicas and bumped into Ernetti seemingly by chance. And they talked. Ernetti told him his story, and Father Brune was of course totally.
+Yeah, the thing is that that Father François Brune knew Ernetti well. As you know, he encountered him when Brune was very young. He was about 23, and had been doing postgraduate. He was French, but had been doing some graduate studies in Rome, and hitchhiked up to Venice to have a look at the basilicas and bumped into Ernetti seemingly by chance. And they talked. Ernetti told him his story, and Father Brune was of course totally.
 
 [00:29:48] Art Bell:  
 His mind was blown. Why do you think Ernetti told him the story?

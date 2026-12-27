@@ -2478,7 +2478,7 @@ I mean, I grew up as a Southern Baptist missionary kid, and I, after seeing my s
 Really? Yep. A seeing UFOs destroyed your faith?
 
 [02:16:05] Caller 31:  
-Well, the first one was seven. I was a little bit too young, but on the second one at eleven, I was able to digest it.
+Well, the first one was seven. I was a little bit too young, but on the second one at 11, I was able to digest it.
 
 [02:16:12] Art Bell:  
 And that destroyed literally destroyed your faith.

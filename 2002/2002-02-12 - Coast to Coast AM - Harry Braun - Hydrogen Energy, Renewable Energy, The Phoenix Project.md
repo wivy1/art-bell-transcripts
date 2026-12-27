@@ -1995,16 +1995,16 @@ Right. Why would anyone want to even live for that long here when who knows what
 Well, that's an awfully separate kind of question. How old are you now?
 
 [02:03:37] Caller 11:  
-I'm twenty.
+I'm 20.
 
 [02:03:38] Art Bell:  
-You're twenty.
+You're 20.
 
 [02:03:39] Caller 11:  
 Yes, I am.
 
 [02:03:39] Art Bell:  
-Well, at twenty, you kind of think you're going to live forever, anyway, don't you?
+Well, at 20, you kind of think you're going to live forever, anyway, don't you?
 
 [02:03:42] Caller 11:  
 Yeah. I would hate to do that. Actually, I kind of think of it like the Brave New World, that book.
