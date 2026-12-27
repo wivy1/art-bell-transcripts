@@ -958,7 +958,7 @@ Yeah, very much so. And we're going to see it breaking forth forthwith. By talki
 There have been, Father, a couple of interesting news items from the Vatican with respect to unidentified flying objects being, in fact, real. I forget. It may have been a bishop, high official of the church, went on television in Italy and made some sort of statement to that effect. And so there have been a few things like that. You've almost got to wonder if they're not sort of preparing the way for more information to follow.
 
 [00:56:10] Charles L. Moore:  
-Well, if you want to go onto that for a minute, let's deal with the June 30th phenomenon. By the way, I also know Graham Hancock and visited him in Devon.
+Well, if you want to go on to that for a minute, let's deal with the June 30th phenomenon. By the way, I also know Graham Hancock and visited him in Devon.
 
 [00:56:20] Art Bell:  
 Oh, a wonderful man, a good friend.

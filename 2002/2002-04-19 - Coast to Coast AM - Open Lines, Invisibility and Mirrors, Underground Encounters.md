@@ -1040,7 +1040,7 @@ All the same stuff.
 Yes, except except perhaps when you do it with video, you enhance the effect even further, and maybe you're getting a look across some kind of barrier, and to be able to get a still image of that, pretty cool.
 
 [01:14:06] Caller 10:  
-Well, that's what I'm saying. Ouija boards, all that might be the same stuff. But anyway, onto the subject of Red Elk and inner earth and holes in the ground and stuff.
+Well, that's what I'm saying. Ouija boards, all that might be the same stuff. But anyway, on to the subject of Red Elk and inner earth and holes in the ground and stuff.
 
 [01:14:14] Art Bell:  
 Oh yes, yes,

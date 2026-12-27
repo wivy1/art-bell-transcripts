@@ -500,7 +500,7 @@ Ah yes, Baretta, not Columbo. I never really watched either one much, but anyway
 Thanks a lot.
 
 [01:03:37] Art Bell:  
-Thanks for being here. I've got to go onto a commercial break, but I just I absolutely couldn't resist asking: You really ride a bicycle everywhere? You don't even have a car.
+Thanks for being here. I've got to go on to a commercial break, but I just I absolutely couldn't resist asking: You really ride a bicycle everywhere? You don't even have a car.
 
 [01:03:47] John Zerzan:  
 No, Eugene's pretty flat. It's I need the exercise.

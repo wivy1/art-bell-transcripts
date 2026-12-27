@@ -458,10 +458,10 @@ All right, this makes sense to me. In other words, they were in effect training 
 In training the muscle, so to speak.
 
 [00:34:28] Art Bell:  
-Yeah. Okay. And it makes sense. Was that the totality, or did you then begin to graduate onto other things?
+Yeah. Okay. And it makes sense. Was that the totality, or did you then begin to graduate on to other things?
 
 [00:34:36] Dan Sherman:  
-Oh no, I graduated onto other things.
+Oh no, I graduated on to other things.
 
 [00:34:40] Art Bell:  
 Okay. All right. So you got. We're up to the point where you have pretty well completed or mastered the computer portion of it. Then what?

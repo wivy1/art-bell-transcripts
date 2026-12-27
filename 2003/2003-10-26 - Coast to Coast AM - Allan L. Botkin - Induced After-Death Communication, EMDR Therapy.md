@@ -1922,7 +1922,7 @@ You really do need a guide.
 All right.
 
 [02:23:52] Caller 11 (Lori):  
-Okay, I'd like to thank my good friend Rick for turning me onto your show, Art.
+Okay, I'd like to thank my good friend Rick for turning me on to your show, Art.
 
 [02:23:55] Art Bell:  
 Well, I'd like to thank him too. Thank you. See you later. There you go. Got to have a guide. First-time caller line. You're on the air with Doctor Botkin. Hello.

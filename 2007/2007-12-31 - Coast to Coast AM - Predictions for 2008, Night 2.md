@@ -606,7 +606,7 @@ And man, you saved my life. I just want to tell you that I just served some rece
 Oh.
 
 [00:31:16] Caller 11 (Andrew):  
-And we picked your show up on the radio. We had little headsets, you know, and a guy that I met in there turned me onto your show. He said he'd been listening to it for years.
+And we picked your show up on the radio. We had little headsets, you know, and a guy that I met in there turned me on to your show. He said he'd been listening to it for years.
 
 [00:31:26] Art Bell:  
 Yeah, you just would not believe how many letters I get from guys in the joint,

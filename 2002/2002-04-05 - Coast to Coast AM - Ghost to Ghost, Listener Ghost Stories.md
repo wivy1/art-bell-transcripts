@@ -1417,7 +1417,7 @@ The same guy, and I and we described it, and she just you know she independently
 I can't tell you how I appreciate your calling. That is strange to get these two calls a row, huh?
 
 [02:15:46] Caller 12:  
-And I have plenty other things if you want, but you probably want to get onto other people. But
+And I have plenty other things if you want, but you probably want to get on to other people. But
 
 [02:15:50] Art Bell:  
 I will move on. No, that's plenty. Thank you very much. Sodomized by. I'm really hesitant to use the word ghost, even though we're calling this Ghost to Ghost. I'm not sure what you call that. Any of the rest of you know? It's no doubt. It's going to bring out a lot of stories. I'm going to get a lot of email on this now, and probably other calls as well. It's very, very strange to get two in a row. That would be. You would think by its very nature, you wouldn't have a hard time calling that one evil at all, would you? East of the Rockies, you're on the air. Hello.

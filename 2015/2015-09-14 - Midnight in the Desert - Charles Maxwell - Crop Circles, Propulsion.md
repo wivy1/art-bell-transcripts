@@ -686,7 +686,7 @@ Oh, goodness me! I think that as long as you know we get across the point that w
 I know.
 
 [01:15:06] Charles Maxwell:  
-You know what I mean. We're trying to work with observational data, and our model is the electrical universe. So we contend that there's actually a lot of electricity out there and a lot of plasma. And this is David Talbott's wonderful work that kind of turned me onto this. But this idea that curvature, spacetime, the Einsteinian relativistic model-it's got all kinds of problems. And when you really look at who's making the advances, who makes the major inventions, Marconi's, the Tesla's, the Edison's-these are electrical engineers working in the real world with electricity.
+You know what I mean. We're trying to work with observational data, and our model is the electrical universe. So we contend that there's actually a lot of electricity out there and a lot of plasma. And this is David Talbott's wonderful work that kind of turned me on to this. But this idea that curvature, spacetime, the Einsteinian relativistic model-it's got all kinds of problems. And when you really look at who's making the advances, who makes the major inventions, Marconi's, the Tesla's, the Edison's-these are electrical engineers working in the real world with electricity.
 
 [01:15:41] Art Bell:  
 Oh yes,

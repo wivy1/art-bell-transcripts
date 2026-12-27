@@ -1292,7 +1292,7 @@ Okay, okay. Sorry again. Thank you again so much for having me, Art. I've been o
 Sure. You bet.
 
 [02:00:23] Caller 9 (Nathan):  
-A shout out to Bordentown, my dad John, who I experienced lost time with, and turned me onto your show, and my uncle Bob. And you know, keep it weird, New Jersey. I love you so much, Art. You're a huge, huge influence in my life. It's so great to hear you back on the air.
+A shout out to Bordentown, my dad John, who I experienced lost time with, and turned me on to your show, and my uncle Bob. And you know, keep it weird, New Jersey. I love you so much, Art. You're a huge, huge influence in my life. It's so great to hear you back on the air.
 
 [02:00:39] Art Bell:  
 Thank you, my friend. All right, well there you have it, the Jersey Devil. I have no idea what is the Jersey Devil anyway.

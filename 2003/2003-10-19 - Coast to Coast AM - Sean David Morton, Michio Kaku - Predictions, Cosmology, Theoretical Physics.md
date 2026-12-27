@@ -1691,7 +1691,7 @@ Although they are cranking up.
 They're cranking up. So in the future, China will be a problem. But President Bush is pointing at the Chinese today, stating that that's the reason why we're not going to do it. And the Chinese look at us and say, "Well, you're a bunch of hypocrites. You've been polluting the atmosphere for 200 years, and then you blame the Chinese for a future production of carbon dioxide. It doesn't add up.
 
 [02:21:40] Art Bell:  
-All right, onto a more cheerful subject. I do want to take some calls here shortly. Really have been a few extremely recent breakthroughs in the world of genes and the study of genes and aging,
+All right, on to a more cheerful subject. I do want to take some calls here shortly. Really have been a few extremely recent breakthroughs in the world of genes and the study of genes and aging,
 
 [02:21:57] Michio Kaku:  
 Right?

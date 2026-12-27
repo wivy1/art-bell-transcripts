@@ -853,7 +853,7 @@ Well, I think this is where the question of a consensus or a debate on our natio
 Christopher in Colorado, you're on with Ralph.
 
 [01:50:17] Caller 14 (Christopher):  
-Yes, first of all, Mister Bell, I've been listening ever since my good friend Alvy turned me onto you in the '80s, and I've enjoyed immensely. Mister Sawyer, is it?
+Yes, first of all, Mister Bell, I've been listening ever since my good friend Alvy turned me on to you in the '80s, and I've enjoyed immensely. Mister Sawyer, is it?
 
 [01:50:30] Ralph Sawyer:  
 Yes, sir.
