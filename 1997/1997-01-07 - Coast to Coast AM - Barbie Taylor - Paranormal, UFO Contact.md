@@ -914,7 +914,13 @@ Well, we saw not only the triangle craft, which, by the way, the very same thing
 All right. Well, I'm beginning to get confused with regard to these objects and whether they are part of a mystical experience or whether they are really solid craft from elsewhere. In other words, whether these are popping in and out of some other dimension or time, or whether they're actually from another place far, far away.
 
 [01:21:27] Barbie Taylor:  
-Well, see, I believe it can be all of the above. I don't think that those things are necessarily mutually exclusive. I believe that there are very real craft, nothing but kind of craft, that they may have the technology of understanding the dimension of time and be able to go in and out of dimensions so that we would perceive them at one point and then maybe not perceive them at another point. So I think they can travel interdimensionally. And also, I believe that there. Doctor, it's not certain that there are bases here too where these crafts are located, whether it's underground or in remote areas.
+Well, see, I believe it can be all of the above. I don't think that those things are necessarily mutually exclusive. I believe-
+
+[01:21:35] Art Bell:  
+Mm.
+
+[01:21:35] Barbie Taylor:  
+That there are very real craft, nuts-and-bolts kind of craft, but that they may have the technology of understanding the dimension of time and be able to go in and out of dimensions so that we would perceive them at one point and then maybe not perceive them at another point. So I think they can travel interdimensionally. And also, I believe that there. Doctor, it's not certain that there are bases here too where these crafts are located, whether it's underground or in remote areas, or-
 
 [01:22:10] Art Bell:  
 Well, I have a feeling you're right, and I don't know. Stand by, Doctor. We'll be back to you. Which of the above is true? But one of them is, because clearly, very clearly, something really is going on. We'll be right back.

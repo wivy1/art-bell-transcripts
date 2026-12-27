@@ -482,10 +482,28 @@ They attack it on one hand, and then the next hand, they talk about these incred
 But that is what happens when we look at things that we have fear of. This does not have to be about fear. This is about hope for all of us, and I personally believe that if we can start to look at this thing not as a fear-based idea-
 
 [00:35:53] Art Bell:  
-Well, let me stop you there for a second, Doctor. Yes. Let's consider your story. As I consider your story, I'm not sure that I'm comfortable that it's a warm and fuzzy story, and I'm not sure that I'm comfortable that I should be fearful of your encounter or encounters like your encounter. I'm not sure which it should be. I'm not sure what your encounter tells us about how we should feel about them.
+Well, let me stop you there for a second, Doctor.
+
+[00:35:55] Jonathan Reed:  
+Yes.
+
+[00:35:55] Art Bell:  
+Let's consider your story.
+
+[00:35:57] Jonathan Reed:  
+Mm-hmm.
+
+[00:35:58] Art Bell:  
+As I consider your story, I'm not sure that I'm comfortable that it's a warm and fuzzy story, and I'm not sure that I'm comfortable that I should be fearful of your encounter or encounters like your encounter. I'm not sure which it should be. I'm not sure what your encounter tells us about how we should feel about them.
 
 [00:36:19] Jonathan Reed:  
-Well, and let's, Robert, let's put it this way. All right, in regard to the alien being, which I took to fondly calling Freddie, I was in his presence for hours and hours while he was alive. He never attacked me. In fact, he almost playfully gestured to me. He had the strength of probably three times what I did. He probably could have torn me apart just with his muscles, but he was extremely gentle. This was an intelligent creature. The ones we need to be afraid of may be within our own camp.
+Well, let's-
+
+[00:36:19] Robert Raith:  
+Sure, and-
+
+[00:36:20] Jonathan Reed:  
+Let's, Robert, let's put it this way, Art. In regard to the alien being, which I took to fondly calling Freddie, I was in his presence for hours and hours while he was alive. He never attacked me. In fact, he almost playfully gestured to me. He had the strength of probably three times what I did. He probably could have torn me apart just with his muscles, but he was extremely gentle. This was an intelligent creature. The ones we need to be afraid of may be within our own camp.
 
 [00:37:01] Art Bell:  
 Yeah, no kidding. Like the ones who went through your house.

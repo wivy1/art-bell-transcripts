@@ -876,7 +876,19 @@ Right.
 And I just like to hear his opinion on that because I don't really think they're doing it in a good will fashion. Myself, I can't see they do so many other things. I can't let them off the hook for that.
 
 [01:44:52] Art Bell:  
-So, in other words, with regard to the chemtrails, as we call them, you don't think they're high minded at all?
+So, in other words, with regard to the chemtrails, as we call them-
+
+[01:44:55] Caller 2:  
+Right.
+
+[01:44:56] Art Bell:  
+You don't-
+
+[01:44:56] Caller 2:  
+Right.
+
+[01:44:57] Art Bell:  
+You don't think they're high minded at all?
 
 [01:44:58] Caller 2:  
 Not at all.
@@ -885,7 +897,7 @@ Not at all.
 Stan?
 
 [01:45:01] Stan Deyo:  
-Well, do you remember Art back in the and ma'am back in the old early '60s where they had reports of UFOs flying over populated areas, and occasionally they would be webbing fall down to the ground? Do you remember those reports?
+Well, do you remember, Art, and ma'am, back in the, oh, early '60s where they had reports of UFOs flying over populated areas, and occasionally there would be webbing fall down to the ground? Do you remember those reports?
 
 [01:45:15] Art Bell:  
 I took many of them. Yes, I know.
