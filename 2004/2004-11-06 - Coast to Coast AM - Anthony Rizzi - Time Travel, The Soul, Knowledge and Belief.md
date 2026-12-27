@@ -1592,7 +1592,7 @@ Well, just from the past, we've had opportunities to do this many times, and we 
 Right.
 
 [02:11:33] Anthony Rizzi:  
-And that he calculated that it was one chance in 20 million. But with such huge odds, he claims that well, why are we doing this? And but you know, actually, it's again based on a theory that we don't really understand too well. So it's not really it's one in 20 million, but we don't know what the odds on the one in 20 million are. So you know, it's not impossible, and I think that we could easily do it if we're not careful. It just it seems like we're smart enough to keep ourselves from the bigger ones. It's the more subtle ones we seem to be not so good at. It's the ones where we shoot ourselves in the foot on a daily basis.
+And that he calculated that it was 1 chance in 20 million. But with such huge odds, he claims that well, why are we doing this? And but you know, actually, it's again based on a theory that we don't really understand too well. So it's not really it's 1 in 20 million, but we don't know what the odds on the 1 in 20 million are. So you know, it's not impossible, and I think that we could easily do it if we're not careful. It just it seems like we're smart enough to keep ourselves from the bigger ones. It's the more subtle ones we seem to be not so good at. It's the ones where we shoot ourselves in the foot on a daily basis.
 
 [02:12:10] Art Bell:  
 Yes.

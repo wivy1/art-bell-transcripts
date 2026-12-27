@@ -92,10 +92,10 @@ Yes.
 And we will report later in the week what we get. One of the things that this source has reported, if I can call up my emails here, is that there appears to have been four people on that rescue flight who were not exactly being rescued.
 
 [00:10:08] Art Bell:  
-Four of 11.
+4 of 11.
 
 [00:10:09] Richard C. Hoagland:  
-Four out of the 11, and this source, which is, as I said, placed in a position to know, says categorically that those four either quit or were fired.
+4 out of the 11, and this source, which is, as I said, placed in a position to know, says categorically that those four either quit or were fired.
 
 [00:10:21] Art Bell:  
 Well, I told you my sources were saying there was a big brawl down there, big fistfight down there. So, I, you know, I have no idea what the truth is anymore about this, and we may never know.

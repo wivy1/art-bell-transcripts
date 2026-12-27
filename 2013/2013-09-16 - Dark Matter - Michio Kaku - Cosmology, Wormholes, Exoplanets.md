@@ -389,7 +389,7 @@ Yeah,
 And that means somewhat Earth-like, yes.
 
 [01:02:16] Michio Kaku:  
-Yeah, that's right. Last time we talked, you know, we were just hoping that we would be able to identify planets way out there orbiting other stars. Now we've identified 2,000 planets, and now we can take a census of the Milky Way galaxy. This is a first. We've never been able to do this before. We now realize that over 50% of all stars at night you see in the Milky Way have planets of some sort. Over 50% of all stars have planets, and of them, we think that maybe one out of every 200 has an Earth-like planet. That means in our own backyard, the Milky Way galaxy, with about 200 billion stars, we have about 1 billion Earth-like planets in our own backyard. This is astounding.
+Yeah, that's right. Last time we talked, you know, we were just hoping that we would be able to identify planets way out there orbiting other stars. Now we've identified 2,000 planets, and now we can take a census of the Milky Way galaxy. This is a first. We've never been able to do this before. We now realize that over 50% of all stars at night you see in the Milky Way have planets of some sort. Over 50% of all stars have planets, and of them, we think that maybe 1 out of every 200 has an Earth-like planet. That means in our own backyard, the Milky Way galaxy, with about 200 billion stars, we have about 1 billion Earth-like planets in our own backyard. This is astounding.
 
 [01:03:05] Art Bell:  
 It is astounding, and it begs the question: Where the hell are they?

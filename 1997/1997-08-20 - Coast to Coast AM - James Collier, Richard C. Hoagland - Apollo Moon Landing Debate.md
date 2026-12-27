@@ -2022,13 +2022,13 @@ Died on Apollo 13. He came home, ran for Congress, and died of cancer.
 Correct.
 
 [02:18:21] Richard C. Hoagland:  
-So one out of 20. How many? 21?
+So 1 out of 20. How many? 21?
 
 [02:18:24] James Collier:  
 Right.
 
 [02:18:25] Richard C. Hoagland:  
-So in a random sample of people in your neighborhood in America tonight, is one out of every 21 people dying of cancer, or is the statistic much greater? In other words, my gut feeling is that the death rate from cancer for astronauts as a unit, as a population study group is much higher than the average population, meaning that they did suffer some kind of deleterious environmental effect.
+So in a random sample of people in your neighborhood in America tonight, is 1 out of every 21 people dying of cancer, or is the statistic much greater? In other words, my gut feeling is that the death rate from cancer for astronauts as a unit, as a population study group is much higher than the average population, meaning that they did suffer some kind of deleterious environmental effect.
 
 [02:18:54] Art Bell:  
 Point well made, Richard. But I have a question for both of you.
