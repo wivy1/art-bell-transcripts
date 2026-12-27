@@ -30,10 +30,22 @@ A customer came in. I work strictly nights at a gas station, and you get me thro
 I am.
 
 [00:21:37] Caller 1 (Teresa):  
-And he said, "An awesome guy on the radio. You've got to hear him." I turned you on once, and I've been addicted ever since.
+And he says, "An awesome guy on the radio. You've got to hear him." I turned you on once, and-
+
+[00:21:42] Art Bell:  
+All right.
+
+[00:21:42] Caller 1 (Teresa):  
+I've been addicted ever since.
 
 [00:21:43] Art Bell:  
-Let's hear the episode.
+Let's hear the-
+
+[00:21:44] Caller 1 (Teresa):  
+Okay.
+
+[00:21:44] Art Bell:  
+Episode that-
 
 [00:21:45] Caller 1 (Teresa):  
 Okay. What happened to me was a fellow came into the gas station. He couldn't pump his gas. I had to instruct him, make a long story short, go out and show him how to do it.
@@ -54,7 +66,7 @@ This gentleman was about - what he looked like, he was about 40 years of age.
 40 years of age, and you had to go show him how to pump gas.
 
 [00:22:04] Caller 1 (Teresa):  
-I had to show him how to do it. Obviously, first I went on the intercom, told him how to do it: lift the red lever, push the button, blah blah blah. He did not know how to do it. I had to go out. I was getting frustrated. It's like, haven't you ever pumped gas before? He said, "No, no big deal." So he pumped his gas. Came into the gas station. He took out, and you've got to understand something here. I've got this all on tape. Okay.
+I had to show him how to do it. Obviously, first I went on the intercom, told him how to do it: lift the red lever, push the button, blah blah blah. He did not know how to do it. I had to go out. I was getting frustrated. It's like, haven't you ever pumped gas before? He said, "No, no big deal." So he pumped his gas. Came into the gas station. He took out, and you got to understand something here. I've got this all on tape. Okay.
 
 [00:22:25] Art Bell:  
 Okay. Proceed.
@@ -66,7 +78,13 @@ Pardon me.
 Proceed. He took out what?
 
 [00:22:28] Caller 1 (Teresa):  
-Okay. He took out his wallet, all right, to pay for his gas. In his wallet was a whole bunch of old 1857 money, bills, coins, Canadian old 1857 money. And I said to him, "Where did you get all this money?" He says, "I earn it. This is what I earn my money." And I says to him, "Okay, well, it's not this time and date." I says, "But you have to pay me $20 in your gas, up to date." So he did that. No big deal. He gave me a $20 bill, paid for his gas.
+Okay. He took out his wallet, all right, to pay for his gas.
+
+[00:22:32] Art Bell:  
+Yeah.
+
+[00:22:33] Caller 1 (Teresa):  
+In his wallet was a whole bunch of old 1857 money, bills, coins, Canadian old 1857 money. And I said to him, "Where did you get all this money?" He says, "I earn it. This is what I earn my money." And I says to him, "Okay, well, it's not this time and date." I says, "But you have to pay me $20 in your gas, up to date." So he did that. No big deal. He gave me a $20 bill, paid for his gas.
 
 [00:22:59] Art Bell:  
 How was he dressed?
@@ -240,22 +258,40 @@ Yeah, yeah.
 Okay. What's on your mind?
 
 [00:33:01] Caller 5:  
-Oh, what's on my mind? You dropped me off. You had me on the air. Oh, wow. We're not on the air.
+Oh, what's on my mind? You dropped me off. You had me on the air.
 
 [00:33:04] Art Bell:  
-I'm sorry about that. Yeah.
+Oh, well-
+
+[00:33:04] Caller 5:  
+Or not on the air.
+
+[00:33:05] Art Bell:  
+Yeah, I'm sorry about that. Yeah, again, my-
 
 [00:33:06] Caller 5:  
-Yeah. No, it's beyond your control. I think the Halloween poltergeists are after you.
+Yeah. No, it's beyond your control. I think the-
+
+[00:33:08] Art Bell:  
+Way beyond my-
+
+[00:33:08] Caller 5:  
+Halloween poltergeists are after you.
 
 [00:33:11] Art Bell:  
-You know, I hadn't thought about that. But you're right. I mean, I said we're entering the Halloween zone, right?
+You know, I hadn't thought about that. But you're right. I mean-
+
+[00:33:14] Caller 5:  
+Actually, they-
+
+[00:33:15] Art Bell:  
+I said we're entering the Halloween zone, right?
 
 [00:33:16] Caller 5:  
-Yeah.
+Yeah. Listen, Art-
 
 [00:33:17] Art Bell:  
-Listen, now we should add that you're listening to KNYE, 95.1 FM, Pahrump, Nevada, right?
+We should add that you're listening to KNYE, 95.1 FM, Pahrump, Nevada, right?
 
 [00:33:24] Caller 5:  
 Are you guessing that, or did you just know that?
@@ -264,7 +300,7 @@ Are you guessing that, or did you just know that?
 I just, I - it was a wild, a WAG, a wild-ass guess.
 
 [00:33:30] Caller 5:  
-Oh, oh, well, I also listened to 770 in Albuquerque and 720. Your old station.
+Oh, oh, well, I also listened to 770 in Albuquerque and 720. Your old station in Vegas, KDWN.
 
 [00:33:36] Art Bell:  
 Yeah, that's the old alma mater. That's right.
@@ -281,8 +317,20 @@ Okay. Well, I don't know what it's on my mind. You're doing Ghost to Ghost. I've
 [00:33:44] Art Bell:  
 No, no, Ghost to Ghost is tomorrow night.
 
+[00:33:46] Caller 5:  
+Tomorrow night.
+
+[00:33:47] Art Bell:  
+Yeah.
+
 [00:33:47] Caller 5:  
-Yes, I know that. So I don't know what you want. What do you want to hear tonight? A weird story or a ghost? Or-
+Yes, I know that.
+
+[00:33:48] Art Bell:  
+Yeah.
+
+[00:33:49] Caller 5:  
+So I don't know what you want. What do you want to hear tonight? A weird story or a Ghost to Ghost, or-
 
 [00:33:53] Art Bell:  
 No, something quick.
@@ -300,7 +348,19 @@ Yes, Art. How would you like an amusing goat story?
 An amusing clean goat story?
 
 [00:35:46] Caller 6:  
-Yes. Oh yes. Very clean. This all started about World War One. It was an old man that worked with my father, told me this story in 1947. He was in the habit of saddling up his pony, riding to the local watering hole in somewheres in Missouri, and every night when they come home, I there was a white apparition would appear in the pasture.
+Yes. Oh yes.
+
+[00:35:47] Art Bell:  
+Yeah.
+
+[00:35:47] Caller 6:  
+It's very clean.
+
+[00:35:47] Art Bell:  
+Yeah.
+
+[00:35:48] Caller 6:  
+This all started about World War One. It was an old man that worked with my father, told me this story in 1947. He was in the habit of saddling up his pony, riding to the local watering hole in somewheres in Missouri, and every night when they come home, why, there was a white apparition would appear in the pasture.
 
 [00:36:14] Art Bell:  
 Oh.
@@ -321,16 +381,16 @@ You know, no offense, but that's not real bright. I mean, if you really acknowle
 Nobody said that old Hap was bright.
 
 [00:36:58] Art Bell:  
-Yeah. Okay. So he gets the gun.
+Yeah. Okay. So he gets the gun. Yeah.
 
-[00:37:00] Caller 6:  
-Yeah. So anyway, he comes home in the wee hours of the morning with a snootful, and he unloads this pistol at this white apparition.
+[00:37:02] Caller 6:  
+So anyway, he comes home in the wee hours of the morning with a snootful, and he unloads this pistol at this white apparition.
 
 [00:37:13] Art Bell:  
 Oh, good.
 
 [00:37:13] Caller 6:  
-Rides pell-mell home, and the next morning, while he decides that he's going to go out in the pasture and see if he got anything, and he went out there and he found his father's pedigreed white-faced bull just dead or no.
+Rides pell-mell to home, and the next morning, why, he decides that he was going to go out in the pasture and see if he got anything, and he went out there and he found his father's pedigreed white-faced bull just deader'n hell.
 
 [00:37:28] Art Bell:  
 Huh. Well, as I said at the beginning, you know, that's just not the way to approach it. I appreciate your call, but that's not - and there go my phone lines again. That's depressing. Every line ringing just stopped. Well, there are some more ringing. So let's keep on moving, shall we? East of the Rockies, you're on the air. Hello there. There I lost it. There I lost it again. My phones are going on and off and on and off. Oh, there they go off again. Let me try and answer a call here. Hi there. First-time caller line. You're on the air.
@@ -403,22 +463,52 @@ It is indeed. Good morning, everybody. Well, tragedy once again strikes. Damn it
 
 And by the way, I want to tell you tomorrow night, assuming that we have phone lines that are functioning, what I'm going to do is to have you call in with the scariest ghost stories, yes, but particularly entity attacks. One of the scariest programs we ever did on these airwaves was one night when we did a show on entity attacks, and I mean when you actually get attacked by something from elsewhere. And so that's exactly what I'm going to be looking for tomorrow night with the traditional Ghost to Ghost. We're going to make this a particularly scary version.
 
-You know what? I'm going to try it one more time. I'm going to try to get the GIS folks up here one more time. Ever hopeful that you never know, this just might somehow clear up or something. I'm going to give that a try. In a moment, we'll get them on the line and at least try. Well, of course, absolutely no guarantees of what's about to happen. What's about to happen is probably that we're going to lose all our phones as we have been in succession. However, I am going to try once again to redial my guests who I really wanted to have on tonight, and we're going to see if we can't make something work. It looked like we were dead, and we probably are. But I had wanted to try at least this one last time. GIS people, hello. Hello. You're both there, huh?
+You know what? I'm going to try it one more time. I'm going to try to get the GIS folks up here one more time. Ever hopeful that you never know, this just might somehow clear up or something. I'm going to give that a try. In a moment, we'll get them on the line and at least try. Well, of course, absolutely no guarantees of what's about to happen. What's about to happen is probably that we're going to lose all our phones as we have been in succession. However, I am going to try once again to redial my guests who I really wanted to have on tonight, and we're going to see if we can't make something work. It looked like we were dead, and we probably are. But I had wanted to try at least this one last time. GIS people, hello.
+
+[00:44:24] Brendan Cook:  
+Hello?
+
+[00:44:24] Barbara McBeath:  
+Hello?
+
+[00:44:25] Art Bell:  
+You're both there, huh?
 
 [00:44:26] Barbara McBeath:  
 Yeah, we are.
 
 [00:44:27] Art Bell:  
-This is Barbara and Brendan. I should tell you, they are members, but two of them, of the GIS, the Ghost Investigators Society. And in the first hour of my program, I read a story from the Denver Post. In fact, only part of a story from the Denver Post about the two of you and the GIS. Right? That's correct. Did you guys know that story had run?
+This is Barbara and Brendan. I should tell you, they are members, but two of them, of the GIS, the Ghost Investigators Society. And in the first hour of my program, I read a story from the Denver Post. In fact, only part of a story from the Denver Post about the two of you and the GIS. Right?
+
+[00:44:49] Brendan Cook:  
+That's correct.
+
+[00:44:50] Art Bell:  
+Did you guys know that story had run?
 
 [00:44:52] Brendan Cook:  
-Actually, I didn't know that it had run yet. Oh. I didn't know it was going to be around Halloween.
+Actually, I didn't know that it had run yet.
+
+[00:44:56] Art Bell:  
+Oh.
+
+[00:44:56] Brendan Cook:  
+I did know it was going to be around Halloween.
 
 [00:44:58] Art Bell:  
-Ah, well, it is, it's in the Denver Post, my friend, and so there you are. You're famous, or maybe you're a little infamous. I don't know. Yeah, well, who knows? But they're giving you - actually, in a lot of ways, I thought they treated you in the press fairly well.
+Ah, well, it is, it's in the Denver Post, my friend, and so there you are. You're famous, or maybe you're a little infamous. I don't know.
 
-[00:45:16] Barbara McBeath:  
-Oh, that's good. That's nice. That's nice to know.
+[00:45:08] Brendan Cook:  
+Yeah, well, who knows?
+
+[00:45:10] Art Bell:  
+But they're giving you - actually, in a lot of ways, I thought they treated you in the press fairly well.
+
+[00:45:16] Brendan Cook:  
+Oh, that's good.
+
+[00:45:17] Barbara McBeath:  
+That's nice. That's nice to know.
 
 [00:45:19] Art Bell:  
 And of course, they gave us a number of tracks that you had recorded in that prison. That's a kind of an interesting story that you went into a prison. Did you talk to the people? Now, of course, prison is no more used as prison, but still, did you go and talk to them before you did this?

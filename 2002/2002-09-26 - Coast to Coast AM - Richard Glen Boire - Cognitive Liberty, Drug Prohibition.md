@@ -50,10 +50,22 @@ I think it would be used. I think the question is, you know, how would they use 
 Okay, well let's discuss actually the efficacy of controlling drugs. Period. I mean, is it appropriate to control some drugs to take drugs by law out of the hands of people, put them in jail when they're found with them, and make it illegal to possess and use or whatever, traffic in whatever, is that all wrong, or do you see any cases where it's appropriate?
 
 [00:05:25] Richard Glen Boire:  
-Well, the first question is, what... Does the government have the power to do this? And there's no place that we have seen that the federal government, at least, has the power to determine that particular states of mind are authorized and others are not. And what they're doing right now? I mean, we had prohibition, alcohol prohibition, right? And the only way that that was permissible was based on a constitutional amendment. There's been no constitutional amendment to usher in drug prohibition. This was something that came in, you know, some of it came in, in the early part of the 20th century, but it-
+Well, the first question is, what... Does the government have the power to do this? And there's-
+
+[00:05:30] Art Bell:  
+Well-
+
+[00:05:30] Richard Glen Boire:  
+No place that we have seen that the federal government, at least, has the power to determine that particular states of mind are authorized and others are not. And what they're doing right now? I mean, we had prohibition, alcohol prohibition.
+
+[00:05:44] Art Bell:  
+Right.
+
+[00:05:45] Richard Glen Boire:  
+And the only way that that was permissible was based on a constitutional amendment. There's been no constitutional amendment to usher in drug prohibition. This was something that came in, you know, some of it came in, in the early part of the 20th century, but it really-
 
 [00:06:01] Art Bell:  
-Really, you're saying what? The government has no legal basis on which to enforce any laws at all on drugs. Is that your case?
+So you're saying what? The government has no legal basis on which to enforce any laws at all on drugs. Is that your case?
 
 [00:06:10] Richard Glen Boire:  
 There's no basis in the Constitution for the government to say that this drug is legal and this is not legal. So they don't have a federal police power. They don't have the right to so-called control the health of the citizen. That's something that's given to the states under our Constitution.
@@ -107,7 +119,13 @@ Well, all right.
 We don't make those illegal.
 
 [00:09:00] Art Bell:  
-Well, but okay, if we look at history, the Chinese, for example, right, with the Opium Wars and all the rest of that. I mean, for a while they went and they sort of opened it up, and then they decided that it was anti-productive, and you know, based on that, they went to war against it, right? So there are some examples in history of suddenly opening up, and the result thereof.
+Well, but okay, if we look at history, the Chinese, for example, right, with the Opium Wars and all the rest of that. I mean, for a while they went and they sort of opened it up, and then they decided that it was anti-productive, and you know, based on that, they went to war against it, right?
+
+[00:09:19] Richard Glen Boire:  
+Well-
+
+[00:09:19] Art Bell:  
+It was... So there are some examples in history of suddenly opening up, and the result thereof.
 
 [00:09:27] Richard Glen Boire:  
 Well, actually, there's the basis of a lot of the laws, especially the earliest laws, were really racist laws led by the United States. So particularly with respect to opium, the first law was banning the smoking of opium, in which most of you know was legal up until the turn of the century, and most people here in the United States were using opium as a tincture, as something that they would take in drops. That was one of the most widely prescribed medicines at the time. However, the Chinese were the only people who were coming into the United States and smoking opium. And so the first series of laws in the United States were laws that banned only the smoking of opium. So these were laws that were really targeting a particular race. And we see that again when we looked at the early history of marijuana prohibition. It also targeted blacks and Hispanics who were predominant smokers and were you know there was concern at the time that you know this was one way to control these people. They may get out of line, and so we can see this time and time again. The drugs are actually used as a method for controlling particular classes of people. And if you look over time, even up to recent times, the fact of the matter is that the drugs that the government has made illegal, or which are illegal today, have at moments in time been legal, and have also been conducive to incredible creative and self-examinative sort of experiences. For instance, just you know, several years ago, Richard Feynman, the famous physicist who was the one that discovered why it was the space shuttle exploded, you know, this guy was someone who was very open and honest about his use of marijuana. Despite the fact that it was illegal, he believed that he had you know novel ideas and various insights into scientific theories through the use of this drug.
