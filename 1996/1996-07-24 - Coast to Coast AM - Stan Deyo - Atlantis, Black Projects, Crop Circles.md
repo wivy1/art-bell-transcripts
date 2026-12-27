@@ -1728,22 +1728,34 @@ Stan is not God.
 I was just going to ask him for the lotto numbers for the next.
 
 [01:50:36] Art Bell:  
-He's, you know, yeah, he's a great guy, but he's not God. Okay. Well,
+He's, you know, yeah, he's a great guy, but he's not God.
+
+[01:50:38] Caller 24 (Shane):  
+Okay.
+
+[01:50:39] Art Bell:  
+Anyway.
 
 [01:50:39] Caller 24 (Shane):  
-I just wanted to say that I guess I'm a physics major. I'm a graduate student.
+Well, I just wanted to say that I guess I'm a physics major. I'm a graduate student.
 
 [01:50:46] Art Bell:  
 Yes, sir.
 
 [01:50:46] Caller 24 (Shane):  
-Working on my master's, and it kind of irks me sometimes when I know your listeners mean well when they call in about science and stuff like that, but they tend to, I guess, get the facts. Well,
+Working on my master's, and it kind of irks me sometimes when I know your listeners mean well when they call in about science and stuff like that, but they tend to, I guess, get the facts.
 
 [01:50:58] Art Bell:  
-They're not all physics majors.
+Well, they're not all physics majors.
 
 [01:51:00] Caller 24 (Shane):  
-Well, I noticed that because the last your fax who called in said that the accelerating photons. Yes. Well, last time I checked, I don't think a photon can accelerate. I mean that's just through my you know course work and experience and whatnot.
+Well, I noticed that because the last your fax who called in said that the accelerating photons.
+
+[01:51:06] Art Bell:  
+Yes.
+
+[01:51:06] Caller 24 (Shane):  
+Well, last time I checked, I don't think a photon can accelerate. I mean that's just through my you know course work and experience and whatnot.
 
 [01:51:15] Stan Deyo:  
 You're saying the velocity of light is constant?
@@ -1752,7 +1764,31 @@ You're saying the velocity of light is constant?
 Yes.
 
 [01:51:19] Stan Deyo:  
-Ah, that's bad. Well, I know that's what they teach, but certainly let me ask you this: Does the velocity of light change in a different density medium? Yes, it does. Right. If space is not uniform, will it change its velocity through space? If it passes through another medium, yes. But it's not because. Okay. I think what our caller, I think what that caller meant that you're talking to before was probably the density, the photon density has increased rather than the velocity, but I understood what he was saying.
+Ah, that's sad. Well-
+
+[01:51:22] Caller 24 (Shane):  
+Why do you say that?
+
+[01:51:22] Stan Deyo:  
+I know that's what they teach, but certainly let me ask you this:
+
+[01:51:25] Caller 24 (Shane):  
+Okay.
+
+[01:51:25] Stan Deyo:  
+Does the velocity of light change in a different density medium?
+
+[01:51:28] Caller 24 (Shane):  
+Yes, it does.
+
+[01:51:29] Stan Deyo:  
+Right. If space is not uniform, will it change its velocity through space?
+
+[01:51:35] Caller 24 (Shane):  
+If it passes through another medium, yes. But it's not because-
+
+[01:51:38] Stan Deyo:  
+Okay. I think what our caller, I think what that caller meant that you're talking to before was probably the density, the photon density has increased rather than the velocity, but I understood what he was saying.
 
 [01:51:47] Art Bell:  
 All right, and I think I almost do now myself. Very good, thank you, Stan. And our first-time caller line, you're on the air with Stan in Australia. Where are you, please?

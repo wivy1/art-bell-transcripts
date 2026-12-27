@@ -3191,10 +3191,40 @@ All right, you know what, caller? Thank you. I'm glad you brought that up.
 I'd like to get a copy.
 
 [02:38:20] Art Bell:  
-Let's have a dentist call in. I want a dentist to call me. Would everybody calling right now please stop calling? I want a dentist to call who thinks that amalgam fillings are just fine because my dentist and every other one I've ever been to says there's not a damn thing wrong with amalgam fillings. Nothing. They don't make you sick. They don't poison you. And I would like to hear an argument on this subject. And therefore, I want a dentist to call me. And maybe my own dentist, if she's out there. Boy, what a beauty she is, too. And I know the way dentists are. I mean, root canals, for example. You face a choice, Wayne, when your tooth is that far gone. Yep, been there, done that. Me too, lots of times, and it's either. And I've gone into the dentist. I've said, "The hell with it, pull that tooth. I don't want it anymore. Get it out of there." Right. Inevitably, they say, "Oh no, oh no, we can save that tooth."
+Let's have a dentist call in. I want a dentist to call me. Would everybody calling right now please stop calling? I want a dentist to call who thinks that amalgam fillings are just fine because my dentist and every other one I've ever been to says there's not a damn thing wrong with amalgam fillings. Nothing. They don't make you sick. They don't poison you. And I would like to hear an argument on this subject. And therefore, I want a dentist to call me. And maybe my own dentist, if she's out there. Boy, what a beauty she is, too. And I know the way dentists are. I mean, root canals, for example. You face a choice, Wayne, when your tooth is that far gone.
+
+[02:39:05] Wayne Green:  
+Yep, been there, done that.
+
+[02:39:07] Art Bell:  
+Me too, lots of times, and it's either. And I've gone into the dentist. I've said, "The hell with it,"
+
+[02:39:12] Wayne Green:  
+Mm-hmm.
+
+[02:39:12] Art Bell:  
+"Pull that tooth. I don't want it anymore. Get it out of there."
+
+[02:39:15] Wayne Green:  
+Right.
+
+[02:39:16] Art Bell:  
+Inevitably, they say, "Oh no,"
+
+[02:39:17] Wayne Green:  
+Right.
+
+[02:39:17] Art Bell:  
+"Oh no, we can save that tooth."
 
 [02:39:19] Wayne Green:  
-Right. Been there. Yep. And but you will not let them talk you into that if you read the book on my guide by Meinig. You will not ever let a root canal stay in your mouth.
+Right. Been there.
+
+[02:39:21] Art Bell:  
+Yep.
+
+[02:39:22] Wayne Green:  
+And but you will not let them talk you into that if you read the book on my guide by Meinig. You will not ever let a root canal stay in your mouth.
 
 [02:39:33] Art Bell:  
 Okay. Well, I'm not. I'm not a dentist. I would like to hear from a dentist. So hold on, Wayne. You can spend more time?
@@ -3902,22 +3932,37 @@ I can't get into that.
 Why work? Why work up the stew over things like that? Oh, for heaven's sakes! That's not creative.
 
 [03:15:38] Art Bell:  
-Oh yes, it is. Oh yes, it is. Revenge is indeed creative and satisfying. Believe me. East of the Rockies, you're on the air with Wayne Green. Hello. Morning. Good morning.
+Oh yes, it is. Oh yes, it is. Revenge is indeed creative and satisfying. Believe me. East of the Rockies, you're on the air with Wayne Green. Hello.
+
+[03:15:50] Caller 17 (Lawrence):  
+Morning.
+
+[03:15:51] Art Bell:  
+Good morning.
 
 [03:15:52] Caller 17 (Lawrence):  
-Green, I got a couple suggestions for you. Get Kevin Trudeau's new speed reading course. It's not too highly priced, and it increases your reading speed five times in about a three and a half hour video cassette workbook setup.
+Wayne Green, I got a couple suggestions for you. Get Kevin Trudeau's new speed reading course. It's not too highly priced, and it increases your reading speed five times in about a three and a half hour video cassette workbook setup.
 
 [03:16:11] Art Bell:  
 Well, Wayne says he can read what is it, 1 million words a minute or something?
 
 [03:16:15] Wayne Green:  
-Well, I've got a fellow that I talked to yesterday who's got a course that kind of guarantees 25,000 words a minute. There you are, and has people reading up to 2 million words a minute with his course.
+Well, I've got a fellow that I talked to yesterday who's got a course that kind of guarantees 25,000 words a minute.
 
-[03:16:30] Art Bell:  
-Give me a break! Oh yeah, that's what I said too.
+[03:16:24] Art Bell:  
+Oh, there you are.
+
+[03:16:25] Wayne Green:  
+And has people reading up to 2 million words a minute with his course.
+
+[03:16:30] Caller 17 (Lawrence):  
+Give me a break!
+
+[03:16:31] Art Bell:  
+Oh yeah, that's what I said too. Give me a break.
 
 [03:16:32] Caller 17 (Lawrence):  
-Yeah, this is Lawrence.
+Yeah, this is Lawrence from Alexandria, Virginia.
 
 [03:16:33] Wayne Green:  
 And he's going to send me more information on that, and I'm going to try it, and I'll let you know.
@@ -3926,34 +3971,73 @@ And he's going to send me more information on that, and I'm going to try it, and
 All right, where are you calling from?
 
 [03:16:39] Caller 17 (Lawrence):  
-This is Lawrence from Alexandria, Virginia. Yes, sir. And I listen to WZHF Health and Fitness Radio out here in Arlington.
+This is Lawrence from Alexandria, Virginia.
+
+[03:16:41] Art Bell:  
+Yes, sir.
+
+[03:16:42] Wayne Green:  
+Mm-hmm.
+
+[03:16:42] Caller 17 (Lawrence):  
+And I listen to WZHF-
+
+[03:16:45] Art Bell:  
+Okay.
+
+[03:16:46] Caller 17 (Lawrence):  
+Health and Fitness Radio out here in Arlington.
 
 [03:16:47] Art Bell:  
 Yes, sir.
 
 [03:16:48] Caller 17 (Lawrence):  
-I listen in the daytime. I listen to that program. Their daytime health information. Do they say things like this about amalgam? About they had a program here in the last couple weeks, and what the problem is, the American Medical Association has got control over removing them, and they've had people calling the right dentist.
+I listen in the daytime. I listen to that program. Their daytime health information.
 
-[03:17:13] Wayne Green:  
-Right.
+[03:16:55] Art Bell:  
+Do they say things like this about amalgam, about root canals, that kind of thing?
 
-[03:17:13] Caller 17 (Lawrence):  
-They had people calling with success stories. One lady years ago, when she became a teenager at 14, had straight A's and her grades started failing, and one thing led to another. She could hardly make it through college, and come to find out, it was a filling she received with about the age of 14. But several people called in and told success stories about having fillings removed. And other people called in and identified the fact that when they find the AMA ADA American Dental Association finds out that fillings are being removed, they revoke their dental license.
+[03:16:58] Caller 17 (Lawrence):  
+They had a program here in the last couple weeks, and what the problem is, the American Medical Association has got control over removing them, and they've had people call in with-
 
-[03:17:55] Wayne Green:  
-Is that right? Oh, they've revoked Doctor Huggins in Colorado Springs, who's the one of the leaders in this. But he's got a list of dentists that you can go to. Oh, what? Who secretly have the amalgam removed?
+[03:17:12] Wayne Green:  
+You have to find the right dentist. Right.
 
-[03:18:09] Caller 17 (Lawrence):  
-What is this backroom removals?
+[03:17:15] Caller 17 (Lawrence):  
+They had people call in with success stories. One lady years ago, when she became a teenager at 14, had straight A's and her grades started failing, and one thing led to another. She could hardly make it through college, and come to find out, it was a filling she received with about the age of 14. But several people called in and told success stories about having fillings removed. And other people called in and identified the fact that when they find the AMA ADA American Dental Association finds out that fillings are being removed, they revoke their dental license.
+
+[03:17:55] Art Bell:  
+Is that right?
+
+[03:17:56] Wayne Green:  
+Right. Oh, they've revoked Doctor Huggins in Colorado Springs, who's the one of the leaders in this. But he's got a list of dentists that you can go to-
+
+[03:18:07] Caller 17 (Lawrence):  
+Well, I go to a dentist-
+
+[03:18:07] Art Bell:  
+Oh, what? Who secretly back-
+
+[03:18:08] Wayne Green:  
+To have the amalgam removed.
+
+[03:18:09] Art Bell:  
+What is this, backroom removals?
 
 [03:18:11] Wayne Green:  
 Right.
 
 [03:18:12] Caller 17 (Lawrence):  
-As a young man and teaches dentistry and has a practice and also has some background in nutritional. Cures gum disease by nutrition rather than surgery and that sort of thing.
+I go to a dentist that is a young man and teaches dentistry and has a practice and also has some background in nutritional. Cures gum disease by nutrition rather than surgery and that sort of thing.
 
 [03:18:30] Wayne Green:  
-But well, if you improve the immune system, it'll take an awful beating from mercury and root canals and everything else. But we're not doing that. We're poisoning ourselves with things like tobacco and caffeine and immunization shots and aspartame and fluorides and so forth and continually beating the devil out of our immune system.
+Mm-hmm.
+
+[03:18:31] Caller 17 (Lawrence):  
+But-
+
+[03:18:32] Wayne Green:  
+Well, if you improve the immune system, it'll take an awful beating from mercury and root canals and everything else. But we're not doing that. We're poisoning ourselves with things like tobacco and caffeine and immunization shots and aspartame and fluorides and so forth and continually beating the devil out of our immune system.
 
 [03:18:56] Art Bell:  
 And by the way, we didn't go to the moon.

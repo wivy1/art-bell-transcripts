@@ -152,25 +152,43 @@ I know. I can tell you're not a believer in global warming, but you know, here I
 What have we had all day long in Nevada?
 
 [00:30:02] Art Bell:  
-Winds, well, steady straight-line winds between 40 and 50 miles an hour all day long.
+Winds, well, steady straight-line winds between 40 and 50 miles an hour all day long. Since early morning.
 
 [00:30:11] Caller 2:  
-I'm in Northern Colorado. We're about to get those.
+I'm in northwest Colorado. We're about to get those.
 
 [00:30:13] Art Bell:  
 Uh huh. Well, batten down the hatches. That's all I can say. One thing is clear, sir. Our weather is changing.
 
 [00:30:22] Caller 2:  
-Uh-huh. Uh-huh. And yes, and millions of years ago there were dinosaurs.
+Uh-huh.
+
+[00:30:23] Art Bell:  
+Uh-huh.
+
+[00:30:23] Caller 2:  
+And yes, and millions of years ago there were dinosaurs.
 
 [00:30:26] Art Bell:  
 That's right.
 
 [00:30:27] Caller 2:  
-And the weather changed, and then millions of years later there were mastodons.
+And the weather changed, and then-
+
+[00:30:29] Art Bell:  
+Well-
+
+[00:30:30] Caller 2:  
+Millions of years later there were mastodons.
 
 [00:30:31] Art Bell:  
-The main story is the weather changed. The rock came down. In fact, we're going to be talking about extinctions at the top of this hour, and we'll certainly talk about this aspect of it. You know, I know what school you're from, that there is no global warming. It's all ridiculous. We couldn't possibly, try as we might, harm the earth. And you know what? I agree with that assessment. My point: try as we might, we can't harm the earth. It's not the earth I'm worried about. It's all of us on the earth. Now, what's the major distinction? Whether we- you know, we're not going to destroy the Earth.
+The main story is-
+
+[00:30:32] Caller 2:  
+And the weather changed!
+
+[00:30:33] Art Bell:  
+The rock came down. In fact, we're going to be talking about extinctions at the top of this hour, and we'll certainly talk about this aspect of it. You know, I know what school you're from, that there is no global warming. It's all ridiculous. We couldn't possibly, try as we might, harm the earth. And you know what? I agree with that assessment. My point: try as we might, we can't harm the earth. It's not the earth I'm worried about. It's all of us on the earth. Now, what's the major distinction? Whether we- you know, we're not going to destroy the Earth.
 
 [00:31:09] Caller 2:  
 I agree with you.

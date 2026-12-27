@@ -1757,7 +1757,13 @@ There you are.
 And it's true. You know, it's very troublesome. You know you can't. You don't know who you're communicating with, and they're all over, and they do have they do splash. The equipment's not good, but will it stop them? No. Will it encourage more?
 
 [01:42:54] Art Bell:  
-Yeah, but doesn't that send the message that no, I don't think there's enough of you, and you're unenforceable enough. We'll just throw up our hands and say, okay, all the rules are gone.
+Yeah, but doesn't that send the message that-
+
+[01:42:57] Harold Ort:  
+No, I don't think so.
+
+[01:42:57] Art Bell:  
+If there's enough of you, and you're unenforceable enough. We'll just throw up our hands and say, okay, all the rules are gone.
 
 [01:43:05] Harold Ort:  
 Not really. I don't believe it. I believe he's more into that the three watt guy. He's not the guys that are doing the linears. They're going to do it anyway. You know, it's not the guy going 65 and the 60. It's the guy going 95 that you and I want to stop, and that can be stopped, and will be stopped, frankly. But somebody that's doing 3 watts and talking to Sweden, not coming over the neighbor's telephone, probably no more than I am in my ham on my ham station, should be allowed to. Let's just, in other words, like they say, lighten up and let them, you know, let what's been happening since 1958 happen legally and remove a ridiculous law from the books. I don't think it's going to encourage the linear operators, but that's a personal opinion.

@@ -2300,19 +2300,37 @@ I think it's this is something we've never seen before. I think it's also import
 That is exactly what they look like. As a matter of fact, land landforms that were altered.
 
 [02:48:24] Steve Corrick:  
-And you know the bottom line. We've said this in a couple of different ways, but the bottom line is if there was this advanced life on Mars, and I think we can all pretty well agree that it's gone now. At very best, it's there's some microbes under underground. But if there if life existed on Mars, then Mars is a headstone that we look at every night. Indeed, it's the ultimate reminder of how precious life is and how much we must take care of this planet.
+And you know the bottom line. We've said this in a couple of different ways, but the bottom line is if there was this advanced life on Mars, and I think we can all pretty well agree that it's gone now. At very best, it's there's some microbes under underground. But if there if life existed on Mars, then Mars is a headstone that we look at every night.
+
+[02:48:46] Art Bell:  
+Indeed.
+
+[02:48:47] Steve Corrick:  
+And it's the ultimate reminder of how precious life is and how much we must take care of this planet where life still can survive.
 
 [02:48:54] Art Bell:  
-Perhaps how tenuous it is. By the way, if I said tornadoes hit Houston earlier, I think I did. I was wrong. It was Fort Worth, of course. Fort Worth. Yeah.
+Perhaps how tenuous it is. By the way, if I said tornadoes hit Houston earlier, I think I did. I was wrong.
+
+[02:49:01] Steve Corrick:  
+Fort Worth, yeah.
+
+[02:49:02] Art Bell:  
+It was Fort Worth, of course. Fort Worth.
 
 [02:49:04] Steve Corrick:  
-You know, Art, that they've also hit in the last year. They've hit downtown Memphis.
+Yeah. You know, Art, that they've also hit in the last year. They've hit downtown Memphis.
 
 [02:49:09] Art Bell:  
 Oh, I know.
 
 [02:49:10] Steve Corrick:  
-Salt Lake City, first time ever. Yep. Of course, the terrible one in Oklahoma, which was a class five storm, like nothing they've ever seen before.
+Salt Lake City, first time ever.
+
+[02:49:12] Art Bell:  
+Yep.
+
+[02:49:12] Steve Corrick:  
+And of course, the terrible one in Oklahoma, which was a class five storm, like nothing they've ever seen before.
 
 [02:49:18] Art Bell:  
 Actually, they said it might have been six.

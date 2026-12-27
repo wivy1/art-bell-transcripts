@@ -986,7 +986,13 @@ Well, first of all, we're not talking about biofeedback per se. We're talking ab
 Okay.
 
 [00:52:20] James V. Hardt:  
-But the question: Could it be used negatively? Yes. If any experience that you have as a living human being, you have only because you have a certain pattern of brainwaves, and if you learn how to change that pattern, you will have different experiences. But the thing is, people prefer to move into happiness, joy, contentment, understanding, rather than moving into anger and fear and things like that. So if you have them, if you give them a choice,
+But the question: Could it be used negatively? Well-
+
+[00:52:23] Art Bell:  
+Yes.
+
+[00:52:23] James V. Hardt:  
+If any experience that you have as a living human being, you have only because you have a certain pattern of brainwaves, and if you learn how to change that pattern, you will have different experiences. But the thing is, people prefer to move into happiness, joy, contentment, understanding, rather than moving into anger and fear and things like that. So if you have them, if you give them a choice,
 
 [00:52:48] Art Bell:  
 Yes.
@@ -998,7 +1004,13 @@ They're going to move toward the light.
 I was told that was a trick.
 
 [00:52:53] James V. Hardt:  
-Well, if you have a gun to someone's head, you can make him. You can perhaps compel them to learn brainwave patterns, which would be unpleasant. But if you've already got that kind of control over them, you don't need brainwave feedback.
+Well, if you have a gun to someone's head, you can make him. You can perhaps compel them to learn brainwave patterns, which would be unpleasant.
+
+[00:53:02] Art Bell:  
+All right.
+
+[00:53:03] James V. Hardt:  
+But if you've already got that kind of control over them, you don't need brainwave feedback.
 
 [00:53:06] Art Bell:  
 A week, professor, is a very short time. A week is a very short time. What can you do in a week that would actually boost somebody's IQ by 10 points? I really am curious.

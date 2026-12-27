@@ -1028,16 +1028,28 @@ All right, let's review what we're talking about. AIDS is a virus. Well, maybe. 
 Well, thank you, welcome. That's the company that markets AZT. One of the books you need to read-that's on my list of books-you're crazy if you don't read-is called "Dirty Medicine," and a lot of that is the history of the Welcome Company and their promotion of AZT, which has never shown any sign of helping people with AIDS.
 
 [01:07:19] Art Bell:  
-All right, I'll tell you. Indeed,
+All right, I'll tell you, I-
 
 [01:07:21] Wayne Green:  
-It often makes it worse.
+Indeed it often makes it worse.
 
 [01:07:22] Art Bell:  
-Yeah, I interviewed you. You know, Dr. Dozing.
+Yeah, I-
+
+[01:07:22] Wayne Green:  
+According to the book.
+
+[01:07:23] Art Bell:  
+I interviewed you- you know, Dr. Dozing.
 
 [01:07:25] Wayne Green:  
-Mm-hmm. Yep. And I just got his new book.
+Mm-hmm. Yep.
+
+[01:07:26] Art Bell:  
+Uh-
+
+[01:07:26] Wayne Green:  
+And his- I just got his new book.
 
 [01:07:27] Art Bell:  
 All right, Dr. Dozing does not think that AIDS is a virus.

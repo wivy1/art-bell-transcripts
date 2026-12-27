@@ -1226,7 +1226,13 @@ And if that's what we are, that's what they are. It seems like it could work wit
 Well, it does seem like it may be so because there is the opposite. There are these people who are I don't know. Anytime they get close to anything electrical or anything else, it just fizzes.
 
 [01:26:16] Caller 5:  
-I have the opposite effect on the stuff. Will like the radio station will go out if I walk into the room. Really? Whereas my housemate, when he walks into a room, the stuff will work.
+I have the opposite effect on the stuff will- Like the radio station will go out if I walk into the room.
+
+[01:26:22] Art Bell:  
+Really?
+
+[01:26:22] Caller 5:  
+Whereas my housemate, when he walks into a room, the stuff will work.
 
 [01:26:27] Art Bell:  
 Well, maybe the two of you are a balancing mechanism.
@@ -1238,10 +1244,22 @@ It's possible.
 You break it, he fixes it.
 
 [01:26:32] Caller 5:  
-Exactly. Can I make a quick comment about your clones?
+Exactly.
+
+[01:26:34] Art Bell:  
+Huh!
+
+[01:26:34] Caller 5:  
+And can I make a quick comment about your clones?
 
 [01:26:38] Art Bell:  
-Sure. Not my clones.
+Sure.
+
+[01:26:38] Caller 5:  
+I mean the-
+
+[01:26:39] Art Bell:  
+Not my- Hey, not my clones.
 
 [01:26:39] Caller 5:  
 Not your clones, but this guy, this clone thing. You were talking about how government might want to make soldiers.

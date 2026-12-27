@@ -1268,7 +1268,13 @@ We don't. We're not there yet. But that's partially because the implications of 
 Is it probable that there is immense power somehow entangled with all of this? That there will be a power?
 
 [01:22:51] Dean Radin:  
-Every new piece of information or knowledge carries power. Knowledge is power. So, is there power? Yes. It's a peculiar sort of power, though, because in a holistic medium, yet another metaphor is: it's as though you're looking, you're trying to examine your eye by looking in a mirror.
+Every new piece of information or knowledge carries power. Knowledge is power.
+
+[01:22:58] Art Bell:  
+Mm-hmm.
+
+[01:22:59] Dean Radin:  
+So, is there power? Yes. It's a peculiar sort of power, though, because in a holistic medium, yet another metaphor is: it's as though you're looking, you're trying to examine your eye by looking in a mirror.
 
 [01:23:16] Art Bell:  
 Right.
@@ -1283,7 +1289,7 @@ When you say holistic, you mean the connected aspect of everything.
 Mm-hmm. Yeah, everything is connected. It sounds a little bit like a tautology, you know, arguments that involved that seem to be empty. It's like an empty argument because everything is everything, and yet that does seem to be what quantum mechanics, at least one interpretation of it, a number of theoretical physicists are beginning to propose the idea that everything really is connected to everything else.
 
 [01:24:15] Art Bell:  
-It clearly seems to be the field that remote viewers work in. Have you looked carefully at remote viewing, skeptically at remote viewing, and what conclusions have you come to?
+Everything. Mm-hmm. It clearly seems to be the field that remote viewers work in. Have you looked carefully at remote viewing, skeptically at remote viewing, and what conclusions have you come to?
 
 [01:24:33] Dean Radin:  
 Well, remote viewing is not that different from telepathy and precognition and all the rest. While I've looked at all of the experiments in great gory detail. When you look at the whole batch of them, the reason why I just use the word psi is just the placeholder for some form of connected information flow. And the one point is your head, and the other points are anywhere in the universe, anywhere in space and time.
