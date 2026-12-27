@@ -80,7 +80,7 @@ I mean, I understand what the plan is, sir. But let's face it: when you create a
 Sure, you always have the Frankenstein thing there. You know, where it could run wild and it could mutate all of us, make us look like a bunch of grays.
 
 [00:25:24] Art Bell:  
-I mean, there you were, and you just moved gene thirty four eighteen 30 seconds of a zillionth of a quarter of an inch to the right, and my God, you've got Godzilla.
+I mean, there you were, and you just moved gene 34, 18/32 of a zillionth of a quarter of an inch to the right, and my God, you've got Godzilla.
 
 [00:25:36] Caller 1:  
 That's true. Yeah, the information. So, like when you're talking about creating life, information that I've got a long time ago stated that some of the UFOs that people have seen, the ones that are crashed, those actually creatures in there were weren't actually they were basically biological robots that pilot those aircraft because they found the bodies to be riddled with tumor cells because of a leaking power system.

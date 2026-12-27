@@ -119,7 +119,19 @@ I am in New York.
 Okay, all right. Let us now again discuss the bank vault conditions that this 72.3 pounds of plutonium is going to be encased in, so that should it come flying back, why they will simply go to wherever this bank vault falls and pick it up intact and take it away safely, right?
 
 [00:22:54] Karl Grossman:  
-Well, that's what they would. The impression that the PR people from NASA would like to lead. But as I say, Poehler, and indeed he wrote a letter when he's on the draft environmental impact statement for Cassini, where he goes through these measurements, and I should just perhaps add it. It starts off with the 0.02 inches or three 1/28 of an inch of iridium, and then it's followed, he notes, by two graphite shells, each less than a quarter inch thick, insulating foil, and finally a quarter 1/16 inch thin aluminum. And you know, he says this is not hardly shielding at all. This isn't heavily shielded. And he goes on and on about there's the possibility here for, as he describes it, Dr. Poehler, the mother of all accidents, if all this plutonium gets out. And-
+Well, that's what they would. The impression that the PR people from NASA would like to lead.
+
+[00:22:59] Art Bell:  
+Mm.
+
+[00:23:00] Karl Grossman:  
+But as I say, Poehler, and indeed he wrote a letter when he's on the draft environmental impact statement for Cassini, where he goes through these measurements, and I should just perhaps add it. It starts off with the 0.02 inches or 3/128 of an inch of iridium, and then it's followed, he notes, by two graphite shells, each less than a quarter inch thick, insulating foil, and finally a quarter- 1/16 inch thin aluminum. And you know, he says this is-
+
+[00:23:36] Art Bell:  
+Hm.
+
+[00:23:36] Karl Grossman:  
+Not hardly shielding at all. This isn't heavily shielded. And he goes on and on about there's the possibility here for, as he describes it, Dr. Poehler, the mother of all accidents, if all this plutonium gets out. And-
 
 [00:23:52] Art Bell:  
 All right, let's examine the facts. You described the shielding.

@@ -997,19 +997,49 @@ So whichever way you do it, from the sky or down from the ground, it would. You 
 Well, the same thing that it does when it hits land, and I always ask people this question: Do you think the hurricane, when it hits land, hits trees and buildings, and that's what stops it?
 
 [01:33:54] Art Bell:  
-Well, that's no. Well, wait a minute. Traditional thought is that a hurricane gets over land, and it no longer has the energy from the ocean to feed to it.
+Well, that's-
+
+[01:33:55] James McCanney:  
+No.
+
+[01:33:56] Art Bell:  
+Well, wait a minute. Traditional thought is that a hurricane gets over land, and it no longer has the energy from the ocean-
+
+[01:34:04] James McCanney:  
+Mm.
+
+[01:34:04] Art Bell:  
+To feed to it.
 
 [01:34:05] James McCanney:  
-Right, but if you realize that the that, for example, we've seen hurricanes on Mars. There are no oceans on Mars. We've literally had hurricanes over land, and we I call them himacanes. But meteorologically, they are not classified as a hurricane or any type of storm. But we regularly have, you know, a twenty-eight 28 say pressure millibar pressure over land, you get the same swirling clouds, dynamic activity. I've seen it.
+Right, but if you realize that the that, for example, we've seen hurricanes on Mars. There are no oceans on Mars. We've literally had hurricanes-
 
-[01:34:39] Art Bell:  
-Yep,
+[01:34:15] Art Bell:  
+Very good point.
+
+[01:34:15] James McCanney:  
+Over land, and we- I call them himacanes. But meteorologically, they are not classified as a hurricane or any type of storm. But we regularly have, you know, a 28, say, pressure, millibar pressure over land,
+
+[01:34:34] Art Bell:  
+That is, that is true.
+
+[01:34:35] James McCanney:  
+You get the same swirling clouds,
+
+[01:34:36] Art Bell:  
+Yeah, yeah, I've seen it.
+
+[01:34:37] James McCanney:  
+Dynamic activity, yeah.
+
+[01:34:38] Art Bell:  
+I've seen it. Yep.
 
 [01:34:39] James McCanney:  
-They've been in your area, right down there. I've seen it.
+They've been in your area, Art, down there. I've seen it down there.
 
 [01:34:42] Art Bell:  
-Yeah, sure.
+I've seen it. Yeah, sure.
 
 [01:34:43] James McCanney:  
 And so, literally, you know, they do exist over land. But the point is that when you realize that the energy balance equation simply cannot provide the hurricane with that amount of energy, you have to look elsewhere for that energy and something that's going to form that eye with the sucking up and keeping that low pressure cell down there. How do you keep a low pressure cell anywhere when there's air moving into it at 100 miles an hour?
