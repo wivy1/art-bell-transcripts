@@ -125,10 +125,10 @@ All right. Well, I'll imagine you sitting out there cringing in front of your ra
 All right, you've got to ask him the tough questions, though, Art.
 
 [00:17:38] Art Bell:  
-Well, hey, that's what I'm. Don't
+Well, hey, that's what I'm-
 
 [00:17:39] Caller 1:  
-Go. All right, I'm glad you're on tonight.
+Don't go- Right, I'm glad you're on tonight.
 
 [00:17:40] Art Bell:  
 That's what I'm here for, brother. All right, thank you.

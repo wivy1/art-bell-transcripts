@@ -745,13 +745,19 @@ Most cells have a unique protein wall that surrounds them, like like a little, l
 That's right.
 
 [01:12:30] Charles Ostman:  
-When the virus happens to run into the cell that it's designed to mate with, it bonds. I mean, physically, like hand to a glove, gloms itself on there. Yep. When zymatic action, it tears through the cell wall.
+When the virus happens to run into the cell that it's designed to mate with, it bonds. I mean, physically, like hand to a glove, gloms itself on there.
+
+[01:12:37] Art Bell:  
+Yep.
+
+[01:12:38] Charles Ostman:  
+Through enzymic action, it tears through the cell wall.
 
 [01:12:40] Art Bell:  
-AIDS AIDS virus is a good
+AIDS, AIDS virus is a good example.
 
 [01:12:42] Charles Ostman:  
-Example. Exactly. Goes to the cytoplasm, finds those ribosomes, and what the ribosomes do is they're like the chemical foundry for the cell. They spit out more RNA and they sort of maintain a metabolic process engine of sorts. And in fact, most all diseases, including aging itself, is the result of those metabolisms failing for some reason. They cannot supply some missing ingredient as part of the chemical stew that keeps that cell functioning.
+Right. Exactly. Goes to the cytoplasm, finds those ribosomes, and what the ribosomes do is they're like the chemical foundry for the cell. They spit out more RNA and they sort of maintain a metabolic process engine of sorts. And in fact, most all diseases, including aging itself, is the result of those metabolisms failing for some reason. They cannot supply some missing ingredient as part of the chemical stew that keeps that cell functioning.
 
 [01:13:10] Art Bell:  
 So then, for example, you might suggest nanotechnology developed eventually could reverse or stop the aging process.
@@ -1000,16 +1006,40 @@ All right. Could you ask Charles, please, Art? This is by fax. If nanotech could
 Yeah, right,
 
 [01:31:26] Art Bell:  
-As in Star Trek. In other words, you're manipulating at the molecular level, so you create-you have a machine-is well, I don't know if machine is the right word. You have a technology that allows creation of food out of out of
+As in Star Trek. In other words, you're manipulating at the molecular level, so you create-you have a machine-is well, I don't know if machine is the right word. You have a technology that allows creation of food.
+
+[01:31:39] Charles Ostman:  
+Yes.
+
+[01:31:39] Art Bell:  
+Out of, out of
 
 [01:31:41] Charles Ostman:  
-Biomass. And here's-and it's a wonderful question. And this is one of the better answers, or have been better visions that I try to my because everybody wants to talk about the dark side, dark darkness cells. I want to try to offer something that at least. No, I want
+Biomass. And here's-and it's a wonderful question. And this is one of the better answers, or have been better visions that I try to my because everybody wants to talk about the dark side. Darkness sells. I want to try to offer something that's at least the potential-
 
 [01:31:54] Art Bell:  
-To look at both sides.
+No, I want to look at both sides.
 
 [01:31:55] Charles Ostman:  
-Yeah. So here we go. Okay, fine. Right now, and look, I'm not an environmental nut by any means, but I just look at hard facts and hard facts. And I've been to Brazil. I've actually seen what's happened down there. I know. I know. I know. It takes you know 10 times or 12 times the biomass to like feed a cow from what you actually extract from in terms of nutritional value would make a whole heck of a lot more sense than just growing the cow as an animal and killing it. If you could simply fabricate the stuff that resembles its flesh, bloodily. Remember, if I could just grow a steak, now whether that's done with cloning technology or with an actual nanowire, okay, there could be some arguments about the technology, but that's the kind of thing I'm looking for. I.e., you have generic sort of peptide stew, if you will, out of which you can contrive the food substance of choice. That's a great application.
+Yeah. So here we go. Okay, fine. Right now, and look, I'm not an environmental nut by any means, but I just look at hard facts and hard facts. And I've been to Brazil. I've actually seen what's happened down there. I've actually
+
+[01:32:05] Art Bell:  
+I know.
+
+[01:32:05] Charles Ostman:  
+Traveled- I'm
+
+[01:32:06] Art Bell:  
+I know.
+
+[01:32:06] Charles Ostman:  
+Painfully aware of this whole scenario.
+
+[01:32:07] Art Bell:  
+I know.
+
+[01:32:08] Charles Ostman:  
+It takes you know 10 times or 12 times the biomass to like feed a cow from what you actually extract from in terms of nutritional value would make a whole heck of a lot more sense than just growing the cow as an animal and killing it. If you could simply fabricate the stuff that resembles its flesh, bloodily. Remember, if I could just grow a steak, now whether that's done with cloning technology or with an actual nanowire, okay, there could be some arguments about the technology, but that's the kind of thing I'm looking for. I.e., you have generic sort of peptide stew, if you will, out of which you can contrive the food substance of choice. That's a great application.
 
 [01:32:42] Art Bell:  
 A peptide stew.

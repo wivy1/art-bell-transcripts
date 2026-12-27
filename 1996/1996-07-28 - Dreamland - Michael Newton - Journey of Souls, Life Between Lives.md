@@ -835,13 +835,25 @@ Well, being an amateur archaeologist and a historian, I have very much enjoyed m
 Boy, is that that's amazing! All right, doctor. Bottom of the hour again. Rest will be right back to you. My guest is Doctor Michael Newton. Such a thing as transmigration, I do suspect. I'd want to come back as a cat, and if I had to be a vegetable, I think perhaps an artichoke. All right, everybody, take care. A quick break, and we'll be right back from the high desert to the world. This is Dreamland.
 
 [01:11:27] Caller 5:  
-And I've got the name of it, but it kind of went like this: like if you did harm to a person while you were living, when you die, that person comes back to do harm to you when you're passing away. Anything
+And I've got the name of it, but it kind of went like this: like if you did harm to a person while you were living, when you die, that person comes back to do harm to you when you're passing away.
+
+[01:11:40] Michael Newton:  
+Mm-hmm.
+
+[01:11:40] Caller 5:  
+Anything about that?
 
 [01:11:41] Art Bell:  
-About that? You mean a physical harm or torture of the soul or something over there?
+You mean a physical harm or torture of the soul or something over there?
 
-[01:11:46] Caller 5:  
-Same kind of torture goes back onto you.
+[01:11:45] Caller 5:  
+Yeah, same kind of torture
+
+[01:11:48] Art Bell:  
+All right.
+
+[01:11:48] Caller 5:  
+Goes back onto you.
 
 [01:11:49] Art Bell:  
 I follow you. Is it that direct?

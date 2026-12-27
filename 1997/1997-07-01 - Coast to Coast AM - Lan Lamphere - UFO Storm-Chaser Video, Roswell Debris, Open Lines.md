@@ -1138,16 +1138,10 @@ Why then do you think they would write stories now, breaking all over the mainst
 Well, I'll bet Richard Hoagland a million dollars that we'll land on the Fourth of July. No way it's not going to land on the fourth. It will either crash or land on the fourth. There's no way it can be delayed into the twentieth, and there's no way it will go to Cydonia. A couple reasons: the Pathfinder is a solar-powered spacecraft, almost a rover, and you need to be at this latitude where the landing site is designated in Ares Vallis, get proper solar illumination for your power source. To go to Cydonia, you're getting way cut down your solar requirements, and the spacecraft is there's no way it's not going into orbit. So it's going dead into Mars.
 
 [01:17:46] Art Bell:  
-No, that's true.
-
-[01:17:47] Caller 20:  
-It's not. It's
-
-[01:17:49] Art Bell:  
-Like a rifle shot.
+No, that's true. It's not. It's like a rifle shot.
 
 [01:17:49] Caller 20:  
-Exactly. So it's going dead into Mars, and on the fourth of July, it's Friday. It's either going to crash and form a new crater on Mars where it's going to land, and there's no way I'd be willing to take them up on a wager. Anything you want to bet? It's not gonna land on the 20th of July. It's gonna land on the 4th.
+Exactly. So it's going dead into Mars, and on the fourth of July, this Friday, it's either going to crash and form a new crater on Mars or it's going to land, and there's no way. I'd be willing to take them up on a wager, anything he wants to bet. It's not gonna land on the 20th of July. It's gonna land on the 4th.
 
 [01:18:05] Art Bell:  
 No, you may be right.
