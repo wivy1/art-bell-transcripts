@@ -662,7 +662,7 @@ Because the ocean rise and fall, as Linda correctly pointed out on Friday, from 
 Right.
 
 [00:39:17] Richard C. Hoagland:  
-So the last time the ocean was that low, Nicks tells me was get this, hold on to your hats, folks, 65 million years ago by conventional geological dating.
+So the last time the ocean was that low, Nicks tells me, was, get this, hold on to your hats, folks, 65 million years ago by conventional geological dating.
 
 [00:39:30] Art Bell:  
 That's close to the dinos, right?
