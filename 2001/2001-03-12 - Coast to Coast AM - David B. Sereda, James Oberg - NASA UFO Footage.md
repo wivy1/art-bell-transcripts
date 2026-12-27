@@ -1388,22 +1388,22 @@ Yeah, we saw image and then we saw the swarm. What is that? What is now called t
 Mysterious.
 
 [01:59:25] David B. Sereda:  
-Yeah. Considering that you work or you're associated with NASA in the Brookings report, I don't believe personally.
+Yeah. Considering that you work or you're associated with NASA in the Brookings Report, I don't believe personally.
 
 [01:59:31] James Oberg:  
-What does it have to do with the Brookings report?
+What does it have to do with the Brookings Report?
 
 [01:59:32] David B. Sereda:  
 I don't believe personally.
 
 [01:59:34] James Oberg:  
-I've never heard of the Brookings report.
+I've never heard of the Brookings Report.
 
 [01:59:35] David B. Sereda:  
 Well, we won't go there if you haven't heard of it.
 
 [01:59:37] Art Bell:  
-James, you've never heard of the Brookings report?
+James, you've never heard of the Brookings Report?
 
 [01:59:38] James Oberg:  
 I have, not at work. I have it. I have in my space age mythology interest, but that's nothing.

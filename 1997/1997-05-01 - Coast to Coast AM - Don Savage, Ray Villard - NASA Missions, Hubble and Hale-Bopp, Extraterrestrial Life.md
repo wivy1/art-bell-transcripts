@@ -131,7 +131,7 @@ This is a Don Savage. Don. There was a report called the Brookings Report. Are y
 Yes, I am.
 
 [00:15:26] Art Bell:  
-Okay. Would it, in your opinion, be true or not that we, meaning I guess you and NASA and the government, still operate on the or do operate on the basis of the conclusions of the Brookings report?
+Okay. Would it, in your opinion, be true or not that we, meaning I guess you and NASA and the government, still operate on the or do operate on the basis of the conclusions of the Brookings Report?
 
 [00:15:41] Don Savage:  
 Well, no, it's not. That's not even an operable document right now. What- it's basically an historical document. It was written for NASA, as the title implies, by the Brookings Institute back in 1960, or that's when it was published. The- at the time NASA was being formed during, you know, from 1958, from- pieced together from other agencies and given a charter to go explore space, kind of a, you know, somewhat vague charter. The Brookings Institute was asked to put together a team of very eminent scientists, thinkers, and philosophers, and to decide, you know, what it is- what should be the goals of an agency that would explore space?
@@ -197,7 +197,7 @@ Independence Day too.
 Well, I was going to mention that. I mean it goes all over the place.
 
 [00:19:48] Art Bell:  
-What I guess I'm asking is, does NASA and do you still embrace those, or do you embrace those aspects of the Brookings report, or is it now your view that all of that has changed? And should we find life, it would be accepted reasonably well.
+What I guess I'm asking is, does NASA and do you still embrace those, or do you embrace those aspects of the Brookings Report, or is it now your view that all of that has changed? And should we find life, it would be accepted reasonably well.
 
 [00:20:06] Don Savage:  
 Well, you know, it doesn't really matter, I guess. And in one respect, how we think it's going to be accepted, because we have a charter to get get this out,
@@ -221,7 +221,7 @@ Now here again, Art Bell.
 Good morning, NASA is here in the personages of Don Savage and Ray Villard. get back to them in a moment. K-R-C, or in numbers, 1-888-465-3572. Back now to Don Savage and Ray Villard, gentlemen. Good
 
 [00:22:00] Art Bell:  
-Morning. Good morning again. All right. Back for a second to the Brookings report. I can say his name, though you might not. His name is Richard Hoagland. He's been a guest here a bunch of times. He's one of the first people who've been saying things that no doubt have brought you to the program. Now, I have one great disagreement with Richard, and I've had it for a long time regarding the Brookings report and its conclusions about how our institutions all sorts would react to announcement of life, and I'm here referring now to more than microbial life found in a rock from Mars. I happen to believe that the Brookings report is probably right, and you know I sit here and do talk radio, and I talk to people of all stripes and sorts. I've done it for years, and I can tell you that a lot of fundamentalist religious folks out there would find the discovery of life extremely disturbing to their belief systems, and that it would cause quite a bit of social disruption. I believe that Richard Hoagland does not, and are you suggesting to me that you, in effect, agree with Richard that those findings with regard to Brookings are not true anymore?
+Morning. Good morning again. All right. Back for a second to the Brookings Report. I can say his name, though you might not. His name is Richard Hoagland. He's been a guest here a bunch of times. He's one of the first people who've been saying things that no doubt have brought you to the program. Now, I have one great disagreement with Richard, and I've had it for a long time regarding the Brookings Report and its conclusions about how our institutions all sorts would react to announcement of life, and I'm here referring now to more than microbial life found in a rock from Mars. I happen to believe that the Brookings Report is probably right, and you know I sit here and do talk radio, and I talk to people of all stripes and sorts. I've done it for years, and I can tell you that a lot of fundamentalist religious folks out there would find the discovery of life extremely disturbing to their belief systems, and that it would cause quite a bit of social disruption. I believe that Richard Hoagland does not, and are you suggesting to me that you, in effect, agree with Richard that those findings with regard to Brookings are not true anymore?
 
 [00:23:25] Don Savage:  
 Well, again, I don't call them findings exactly. Conclusions. They were, I guess, suggestions of the kinds of reactions that might occur, and they ran the gamut from you know disruptions and certainly in some societies and cultures would react more strongly than others, and then at the other end of the scale, it could possibly you know bring the world together in a new unity. So it just was all over the place in terms of what they said are possibilities, and we need to study it more. And that was really their bottom line: was this really needs to be studied by sociologists before we really understand.
