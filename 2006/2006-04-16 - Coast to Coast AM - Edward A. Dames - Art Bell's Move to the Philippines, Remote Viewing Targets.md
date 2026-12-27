@@ -1661,7 +1661,7 @@ Thank you again.
 Anything that we've missed in the show so far before I go back to the lines that you want to get to?
 
 [01:52:40] Edward A. Dames:  
-Nothing that I can think of. I just realized that I've done Easter shows with you, Christmas, New Year's, Halloween, and Father's Day.
+Nothing that I can think of. I just realized that I've done Easter shows with you, Christmas, New Year's, Halloween, and Father's Day. Over the last-
 
 [01:52:47] Art Bell:  
 That's amazing. We've just about run the gamut.
@@ -1673,19 +1673,31 @@ Well, nine and a half years.
 Nine and a half years. First-time caller line. You're on the air with Major Ed Dames. Good morning.
 
 [01:52:55] Caller 15:  
-Good morning, gentlemen. Major, I wanted to ask you a question. You were talking about Osama bin Laden. Do you think that the military will use your intelligence or your remote viewing and be able to capture him? First and a second question: Would you be willing to conquer something like finding the Ark of the the Lost Ark of the Covenant?
+Good morning, gentlemen. Major, I wanted to ask you a question. You were talking about Osama bin Laden. Do you think that the military will use your intelligence or your remote viewing and be able to capture him? First and a second question: Would you be willing to conquer something like finding the Lost Ark of the Covenant?
 
 [01:53:19] Art Bell:  
 Okay.
 
 [01:53:20] Edward A. Dames:  
-The second question first. I used my military team and under the guise of advanced training to describe the to research and describe using remote viewing the Ark of the Covenant. Fascinating project, but the reason I would not want to recover. And by the way, it's hidden. It's actually hidden.
+The second question first. I used my military team and under the guise of advanced training to research and describe using remote viewing the Ark of the Covenant. Fascinating project, but the reason I would not want to recover. And by the way, it's hidden. It's actually hidden.
 
 [01:53:41] Art Bell:  
 Still.
 
 [01:53:42] Edward A. Dames:  
-Still hidden in Jerusalem. It's not in Ethiopia. It's in Jerusalem. The reason why you would not want to recover it would really be a catalyst to World War III. I mean, World War III has really started. It's a slow burn, but this thing is is really the Ark of the Covenant is really claimed by three nations by three three different religions, and to pull it out of its hiding place and expose it and expose its location and its keepers would really catalyze war, I believe, and that's the reason I don't want to put an X on that. But
+Still hidden in Jerusalem. It's not in Ethiopia. It's in Jerusalem. The reason why you would not want to recover it would really be a catalyst to World War III. I mean, World War III has really started. It's a slow burn, but this thing is really-the Ark of the Covenant is really claimed by three nations, by three different religions, and to pull it out of its hiding place and expose it and expose its location
+
+[01:54:05] Art Bell:  
+Mm-hmm.
+
+[01:54:05] Edward A. Dames:  
+And its keepers would really catalyze war, I believe, and that's the reason I don't want to-
+
+[01:54:12] Art Bell:  
+All right.
+
+[01:54:12] Edward A. Dames:  
+Put an X on that partic-
 
 [01:54:13] Art Bell:  
 All right, Osama,

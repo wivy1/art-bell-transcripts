@@ -2504,13 +2504,13 @@ Really?
 Yeah. So it was. It was. It was unbelievable, and as a matter of fact, an hour later, I saw another one too, but it wasn't quite as bright. You know, it was just in the same area. I don't think anybody has said anything about that one. You know, it wasn't nearly as big. But this one, oh god, this one was unbelievable. That is great. I can't believe I got through.
 
 [02:21:15] Art Bell:  
-Well, I'm glad you made it, and I thank you for the report. All
+Well, I'm glad you made it, and I thank you for the report.
 
 [02:21:18] Caller 26:  
-Right.
+All right.
 
 [02:21:18] Art Bell:  
-All right. Take care. Yes. So there you are. And again, they don't really know what it is, and the guesses range from a meteorite, big one, to a part of a asteroid, part of a or a fragment of a comet, or something re-entering the atmosphere. Meaning, of course, meaning of course that we had sent it up first. So I don't know, but something streaked into our atmosphere tonight. What do you suppose it might have been? More talk radio to come. Stay right there.
+All right. Take care. Yes. So there you are. And again, they don't really know what it is, and the guesses range from a meteorite, big one, to a part of a asteroid, part of a or a fragment of a comet, or something re-entering the atmosphere. Meaning, of course, that we had sent it up first. So I don't know, but something streaked into our atmosphere tonight. What do you suppose it might have been? More talk radio to come. Stay right there.
 
 [02:22:58] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
@@ -3911,13 +3911,19 @@ No, I'd prefer you don't. Just give us a synopsis.
 Okay, the synopsis is that a man wrote a letter on the stationery of his employer and said that he had information on the alleged federal government complicity in the crash of the TWA flight and the Challenger flight, and that as a result of that, he's been getting death threats. So we had to get a killer parrot to guard his home. No kidding.
 
 [03:09:08] Art Bell:  
-Well, that's even weirder than stuff I do. I bet you it was
+Well, that's even weirder than stuff I do. I mean-
 
 [03:09:11] Caller 49:  
-A green one.
+I bet you it was a green one.
 
 [03:09:12] Art Bell:  
-Yeah, it probably was green killer parrot. All right, thank you. How does he do with that sort of writing? Syndicated. Really? A green killer parrot. Call toll free 1-800-618-8255. Well, wild card line, you're on the air. Good morning.
+Yeah, it probably was. Green killer parrot. All right, thank you. How does he do with that sort of writing? Syndicated. Really? A green killer parrot.
+
+[03:09:26] Unknown Speaker 1 (recording):  
+Call toll free 1-800-618-8255.
+
+[03:09:33] Art Bell:  
+Well, wild card line, you're on the air. Good morning.
 
 [03:09:35] Caller 50:  
 Good morning.
@@ -4253,19 +4259,16 @@ Then how do you know you're really seeing aliens?
 Well, they tell me they're from Pleiades, and they're from the city from S Complex.
 
 [03:19:36] Art Bell:  
-Well,
+Well, you shou-
 
 [03:19:36] Caller 53 (Al):  
-You've had-I've have had about fourteen or fifteen meetings with.
+And I have had about fourteen or fifteen meetings with-
 
 [03:19:40] Art Bell:  
 With them? Well, you should have them call me when I have the alien line open. On the alien line, you're on the air.
 
-[03:19:49] Caller 53 (Al):  
-Oh, I could do that.
-
-[03:19:51] Art Bell:  
-Who needs an alien to do that? East of the Rockies, you're on the air.
+[03:19:49] Art Bell:  
+Oh, I could do that. Who needs an alien to do that? East of the Rockies, you're on the air.
 
 [03:19:54] Caller 54:  
 Yeah.
@@ -4274,10 +4277,16 @@ Yeah.
 Hello. Turn your-
 
 [03:19:57] Caller 54:  
-Am I on the air?
+Oh, am I on the air?
 
 [03:19:58] Art Bell:  
-Yes, you are. That means turn your radio off.
+Yes, you are. That means-
+
+[03:19:59] Caller 54:  
+Okay.
+
+[03:20:00] Art Bell:  
+Turn your radio off.
 
 [03:20:01] Caller 54:  
 I will. Right. Say, I was wondering. Let's see. I've come across some pretty startling information as far as alien encounters, and you know their part in our history and who they actually are,

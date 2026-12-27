@@ -899,34 +899,25 @@ There were any ground-based observers that had were able to report the fact to t
 True.
 
 [01:11:14] David Kagan:  
-To the solar power satellite will be the structure itself in space. These specular reflections; these are the incident sunlight reflections that will occur just from sunlight and reflecting off the enormous solar cell arrays. It will be to such an extent that each one of these ultimate-sized satellites will produce the equivalent in light output to a quarter moon.
+To the solar power satellite will be the structure itself in space. These specular reflections; these are the incident sunlight reflections that will occur just from sunlight and reflecting off the enormous solar cell arrays. It will be to such an extent that each one of these ultimate-sized satellites will produce the equivalent in light output to a quarter moon. A quarter moon.
 
 [01:11:42] Art Bell:  
-Oh, you're kidding! It'll be as bright as-
+Oh, you're kidding! It'll be as bright-
 
 [01:11:45] David Kagan:  
-No, I'm not kidding.
-
-[01:11:46] David Kagan:  
-Bright
+No, sir, I'm not kidding. It will be-
 
 [01:11:47] Art Bell:  
-As a quarter moon?
+As bright as a quarter moon?
 
 [01:11:47] David Kagan:  
-Yes, this is established. This is all in the documents that are available in certain quarters. The this has been written up. Now, something that bright will interfere with optical astronomy. This has been written up.
+That's right. Yes, this is established. This is all in the documents that are available in certain quarters. This has been written up. Now, something that bright will interfere with optical astronomy. This has been written up, incidentally, in Sunstroke.
 
 [01:12:03] Art Bell:  
-Oh, I'm sure it would.
-
-[01:12:03] David Kagan:  
-Yes,
-
-[01:12:04] Art Bell:  
-Certainly, of course.
+Oh, I'm sure it would. Yes, certainly, of course.
 
 [01:12:04] David Kagan:  
-Right. The astronomers in Sonstburg got all upset about the the this incident specular sunlight reflection. Now, do you remember, circa 1959 to 1961, the echo balloons that were inflated in space?
+Right. The astronomers in Sunstroke got all upset about this incident specular sunlight reflection. Now, do you remember, circa 1959 to 1961, the echo balloons that were inflated in space?
 
 [01:12:21] Art Bell:  
 I do.
@@ -1175,10 +1166,16 @@ Out of St. Louis.
 St. Louis, yes, sir.
 
 [01:32:53] Caller 2:  
-Mm-hmm. Yeah, you did get a little bit of one of my questions answered too, because I was wondering if you had some sort of a steered feedback to overload the system. Of course, I do believe you have a possibility of defeating it temporarily with something like a chaff field, like we used against the Germans, and maybe you know some sort of a reflector to help shield you if you're beneath it. But I was thinking, with something as powerful as this, you could defocus it as much as maybe even 100 times, and still have enough radiation there to be fatal to people on the ground. In other words, you could probably cover better than 250 miles square, you know, like something the size of Kansas, maybe. And another thing I was thinking that the way he was talking, maybe we ought to have a 30,000-foot-tall antenna because we'd more than double our efficiency. It's
+Mm-hmm. Yeah, you did get a little bit of one of my questions answered too, because I was wondering if you had some sort of a steered feedback to overload the system. Of course, I do believe you have a possibility of defeating it temporarily with something like a chaff field, like we used against the Germans, and maybe you know some sort of a reflector to help shield you if you're beneath it. But I was thinking, with something as powerful as this, you could defocus it as much as maybe even 100 times, and still have enough radiation there to be fatal to people on the ground. In other words, you could probably cover better than 250 miles square, you know, like something the size of Kansas, maybe. And another thing I was thinking that the way he was talking, maybe we ought to have a 30,000-foot-tall antenna because we'd more than double our efficiency.
 
 [01:33:47] Art Bell:  
-An interesting point. It's an interesting point. Thank you, David. How well are they going to be able to focus this beam on the ground? And is he correct when he suggests that the higher the antenna, the less the loss?
+It's an interesting point.
+
+[01:33:48] Caller 2:  
+For the pickup.
+
+[01:33:49] Art Bell:  
+It's an interesting point. Thank you. David, how well are they going to be able to focus this beam on the ground? And is he correct when he suggests that the higher the antenna, the less the loss?
 
 [01:34:04] David Kagan:  
 To a certain extent, in regards to the second question, the higher the antenna, the less the loss. The however, what we're talking about initially is the solar satellite being used to generate electricity. Now, in our scenario, and in the Defense Department scenario, that yes, the solar satellite would be used most of the time to generate efficient electricity from space.
@@ -1973,16 +1970,16 @@ Another fascinating show, I have to admit.
 Yes.
 
 [02:30:11] Caller 12:  
-And also, I appreciate your sarcasm. It's greatly needed at times during your show. As far as us being confronted or asked about anything, the last 40 years, when when have when have we been asked about any major?
+And also, I appreciate your sarcasm. It's greatly needed at times during your show. As far as us being confronted or asked about anything, the last 40 years, when have we been asked about any major-
 
 [02:30:27] Art Bell:  
-Okay, but the last 40 years have been wrapped into the Cold War, things are, after all, changing. I mean, we're staging what we're going to do in Bosnia from Hungary. That's
+Okay, but the last 40 years have been wrapped into the Cold War, things are, after all, changing. I mean, we're staging what we're going to do in Bosnia from Hungary. Think-
 
 [02:30:37] Caller 12:  
-True. Think
+Well, that's true. That's true.
 
 [02:30:38] Art Bell:  
-Hard about that, right? So things have changed.
+Think hard about that, right? So things have changed.
 
 [02:30:41] Caller 12:  
 That's very true. The comment I wanted to make: Have you seen the new trailers out for the movie Independence Day? That's going to be released.
