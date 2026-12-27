@@ -798,9 +798,15 @@ So art art this is not anybody's fault. We our educational system is abysmal, in
 And so the gene pool is purified.
 
 [01:02:35] Richard C. Hoagland:  
-That's right. Now, what happens in school is that instead of continuing this abstraction process where we learn to generalize about the world, where we learn to realize that parallel vertical structures don't normally occur on alien landscapes without trees. All right,
+That's right. Now, what happens in school is that instead of continuing this abstraction process where we learn to generalize about the world, where we learn to realize that parallel vertical structures don't normally occur on alien landscapes without trees.
 
-[01:02:53] Unknown Speaker 2:  
+[01:02:52] Art Bell:  
+Right.
+
+[01:02:52] Richard C. Hoagland:  
+All right?
+
+[01:02:53] Art Bell:  
 Right.
 
 [01:02:53] Richard C. Hoagland:  
@@ -1679,13 +1685,28 @@ So is there argument that it was this venting that was causing the challenge?
 That's what the conventional NASA explanation was that there was venting, but here's the problem. The spacecraft was never stabilized in one direction; it was rotating, called the barbecue mode. You know, set up so that it would spin gently in sunlight, so that it would warm and cool all sides of the spacecraft uniformly. And there was lots of discussion about setting up the barbecue mode. And I remember vividly sitting in the studio in New York during this the harrowing final hours, as Jim Lovell, literally so cold his teeth were chattering, was describing to the ground how he could see the Earth moving past the window, and then a few minutes later the Moon moving past the window, and he would say whether it was higher or lower, indicating that the rotating motion was coning, was precessing, so that they were rotating. Right now, if I have a jet on a rotating spacecraft, which is turning around like a water sprinkler, then what will happen is that the jetting action, assuming there's any fuel left in those tanks, any oxygen, after days,
 
 [01:49:03] Art Bell:  
-Yeah, I would say that that would be quite a supposition that there would be anything left at all to be
+Yeah,
 
-[01:49:09] Unknown Speaker 3:  
-Right.
+[01:49:03] Richard C. Hoagland:  
+In a vacuum?
+
+[01:49:03] Art Bell:  
+I would say that that would be quite a supposition that there would be anything left
+
+[01:49:08] Richard C. Hoagland:  
+Any left.
+
+[01:49:08] Art Bell:  
+At all to be-
+
+[01:49:09] Richard C. Hoagland:  
+All right. Now,
+
+[01:49:09] Art Bell:  
+Sure.
 
 [01:49:10] Richard C. Hoagland:  
-Now, now there was water being boiled off from the heat exchanger radiators in the lunar module, which we heard about.
+Now there was water being boiled off from the heat exchanger radiators in the lunar module, which we heard about.
 
 [01:49:17] Art Bell:  
 Right.
@@ -2074,19 +2095,22 @@ Right? Yes, indeed.
 And the president just was over there having meetings with Yeltsin and colleagues, saying, "Guys, you got to keep this under better control because we don't want to face you know a kind of a truck nuke in the middle of Washington someday."
 
 [02:13:28] Art Bell:  
-Well, not to mention the fact that I still don't think, or I'm not aware of, the technology we have to stop two or three incoming ballistic anything's.
+Well, not to mention the fact that I still don't think, or I'm not aware of, the technology we have to stop two or three incoming ballistic anythings.
 
 [02:13:35] Richard C. Hoagland:  
-Well, the odds of a random group being able to fire ballistic missiles is small. The odds of a random group being able to purchase black market plutonium, smuggle it in through, let's say, the Caribbean or the Mexican border or someplace like that, or fly it into Minot, Arkansas. I'm being facetious, please.
+Well, the odds of a random group being able to fire ballistic missiles is small. The odds of a random group being able to purchase black market plutonium, smuggle it in through, let's say, the Caribbean or the Mexican border or someplace like that.
+
+[02:13:50] Art Bell:  
+Mm-hmm.
+
+[02:13:50] Richard C. Hoagland:  
+Or fly it into Mena, Arkansas. I'm being facetious, please. All right?
 
 [02:13:53] Art Bell:  
-Ah,
+Ah! Ah!
 
-[02:13:54] Unknown Speaker 4:  
-Ah. All
-
-[02:13:55] Richard C. Hoagland:  
-Right, and then build the weapon here and take it in a Ryder truck to the middle of Washington. That's a much more likely scenario if you believe any of this is as a likely scenario.
+[02:13:54] Richard C. Hoagland:  
+All right, and then build the weapon here and take it in a Ryder truck to the middle of Washington. That's a much more likely scenario if you believe any of this is as a likely scenario.
 
 [02:14:04] Art Bell:  
 Well, that's true.
@@ -2339,10 +2363,10 @@ Right.
 It can make images of objects in space in X-rays.
 
 [02:30:18] Art Bell:  
-Well, it
+Well, it saw.
 
 [02:30:20] Richard C. Hoagland:  
-Saw. What the guys did was as a kind of a lark, you know, maybe in the middle of the night when nobody was looking, they just kind of turned it towards the comet and took some data. In other words, they acted as real scientists. They didn't have a defensible position in their back pocket that could say to anybody, "This is why we think we might find something." They just decided. I mean, good grief, guys! They decided to just look, and because they threw away their preconceptions, they made a stunning Nobel-level prize discovery. When the prizes get around to be handing out, they found X-rays coming from Hyakutake, this comet that flew by the Earth between March 25th and April 1st.
+What the guys did was as a kind of a lark, you know, maybe in the middle of the night when nobody was looking, they just kind of turned it towards the comet and took some data. In other words, they acted as real scientists. They didn't have a defensible position in their back pocket that could say to anybody, "This is why we think we might find something." They just decided. I mean, good grief, guys! They decided to just look, and because they threw away their preconceptions, they made a stunning Nobel-level prize discovery. When the prizes get around to be handing out, they found X-rays coming from Hyakutake, this comet that flew by the Earth between March 25th and April 1st.
 
 [02:31:01] Art Bell:  
 Why? Why? Why is it emitting X-rays?
@@ -2409,10 +2433,10 @@ Okay.
 [02:34:15] Art Bell:  
 We'll take the sun up a little further on the east coast. Stay right where you are. You're listening to the CBC Radio Network, the American CBC Radio Network. We'll be right back.
 
-[02:35:04] Art Bell:  
+[02:34:42] Art Bell:  
 Come on, wake up out there!
 
-[02:35:08] Unknown Speaker 5:  
+[02:34:46] Art Bell:  
 Don't touch that dial.
 
 [02:35:15] Ross Mitchell (recording):  
@@ -2565,11 +2589,14 @@ No, no kidding.
 [02:41:36] Caller 8 (Paul):  
 No, and I guest starred in the title role of a Ray Bradbury theater episode entitled, appropriately enough, The Martian.
 
-[02:41:43] Unknown Speaker 6:  
+[02:41:44] Art Bell:  
+Hmm!
+
+[02:41:44] Richard C. Hoagland:  
 Marvelous.
 
-[02:41:44] Caller 8 (Paul):  
-I wanted to ask you, Richard, about the castle.
+[02:41:45] Caller 8 (Paul):  
+And I wanted to ask you, Richard, about the castle.
 
 [02:41:50] Richard C. Hoagland:  
 Yes, the castle.

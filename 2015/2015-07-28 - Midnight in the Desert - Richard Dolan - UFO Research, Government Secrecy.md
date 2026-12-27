@@ -1096,16 +1096,10 @@ The solution to?
 To how we can secure all of these the information about these questions that we've been asking. I know you didn't come back from retirement or vacation just to keep asking the same question over and over again.
 
 [02:19:46] Art Bell:  
-Got that right.
+You got that right.
 
 [02:19:46] Caller 8 (Ronald):  
-We are all- we are questioned out, and I started thinking about that a while ago, and I decided to write a book. And if I can say the name of the book, I'll say it.
-
-[02:19:54] Caller 8 (Ronald):  
-It's fine.
-
-[02:19:55] Caller 8 (Ronald):  
-But I wrote it in a book, which is available on Amazon.
+We are all- we are questioned out, and I started thinking about that a while ago, and I decided to write a book. And if I can say the name of the book, I'll say it. It's fine with- but I wrote it in a book, which is available on Amazon. And it's called The Second Coming.
 
 [02:19:58] Art Bell:  
 Shameless plug. All right, what's the name of the book?

@@ -173,28 +173,52 @@ All right, and
 So you've got some serious problems in how this thing is normally discussed, and I think that is one of the issues. You got two factors: one, the subject matter itself, which is astounding, but I think what is more astounding is the way it's been managed.
 
 [00:26:50] Art Bell:  
-All right. Again, I've got to backtrack. I mean, you went flying by this. We reproduced an alien vehicle, alien reproduction vehicle, and we test fluid now. If you don't mind, would you roll over that one a little slower and tell me what you did, or can you talk about it?
+All right. Again, I've got to backtrack. I mean, you went flying by this. We reproduced an alien vehicle, alien reproduction vehicle,
+
+[00:26:59] Steven Greer:  
+Yeah.
+
+[00:26:59] Art Bell:  
+And we test flew it. Now, if you don't mind, would you roll over that one a little slower and tell me what you did, or can you talk about it?
 
 [00:27:07] Steven Greer:  
-Yes, I can talk about this. Well, back in 1988, there was an air show at the North facility of Edwards, and many people, those who out there listening who know, are smiling now. But there are assets that that exist there that are primarily underground, where these objects not only have been studied, but have also been design systems have been put in place that utilize advanced technology systems based on extraterrestrial devices, which have been studied for 50 years, and these things have been made into prototype vehicles, which are fully operational. In other words, they are human manufacture, but they sure as hell look like a UFO, and they function pretty similar to one. And they are silent, and they levitate, and they use anti gravity type technologies that reduce the existence of the gravitational field around them. And these things are fully operational and have been for quite some time. My God, Doctor.
+Yes, I can talk about this. Well, back in 1988, there was an air show at the North facility of Edwards, and many people, those who out there listening who know, are smiling now. But there are assets that that exist there that are primarily underground, where these objects not only have been studied, but have also been design systems have been put in place that utilize advanced technology systems based on extraterrestrial devices, which have been studied for 50 years, and these things have been made into prototype vehicles, which are fully operational. In other words, they are human manufacture, but they sure as hell look like a UFO, and they function pretty similar to one. And they are silent, and they levitate, and they use anti gravity type technologies that reduce the existence of the gravitational field around them. And these things are fully operational and have been for quite some time.
 
-[00:28:09] Art Bell:  
-I don't know what to say. How do you document this? I mean, you are saying we have
+[00:28:06] Art Bell:  
+My God, Doctor. Um, um, I don't know what to say. How do you document this? I mean, you're saying we've got-
 
-[00:28:15] Steven Greer:  
-Multiple witnesses who have been there and who have worked on these systems who can be subpoenaed.
+[00:28:14] Steven Greer:  
+We have multiple witnesses who have been there and who have worked on these systems who can be subpoenaed.
 
 [00:28:19] Art Bell:  
-All right, there was a 1988 air show, and they flew what in front of people?
+All right, there was a 1988 air show,
+
+[00:28:22] Steven Greer:  
+Mm-hmm.
+
+[00:28:22] Art Bell:  
+And they flew what in front of people?
 
 [00:28:25] Steven Greer:  
-Things that looked like a dome disc that came out and levitated and went and down and around and then back into its little place. And this was a secret air show. Oh yes, absolutely. And there were, it was a close hold group of people there, and I know the names of a few of the folks who were there because we have witnesses who were present when this happened. We also have a very good schematic sketch of both the external and internal design of this object.
+Things that looked like a dome disc that came out and levitated and went up and down and around and then back into its little place.
+
+[00:28:33] Art Bell:  
+And this was a secret air show?
+
+[00:28:35] Steven Greer:  
+Oh yes, absolutely. And there were, it was a close hold group of people there, and I know the names of a few of the folks who were there because we have witnesses who were present when this happened. We also have a very good schematic sketch of both the external and internal design of this object.
 
 [00:28:53] Art Bell:  
 Can you give us any sense of what sort of propulsion system such a device would use? We're all very curious about anti gravity. Of course, you know they're doing experiments in Finland and elsewhere right now with anti gravitic materials. But what you're implying is that they're about a decades ahead of where we are right now.
 
 [00:29:16] Steven Greer:  
-Of course, I mean anything. Here's a maxim for your listeners to keep in mind. Anything that you're hearing about in the non covert world is at least a couple of decades and several generations behind what is going on in the black world. That's easy. And I will remind you that before his death, Ben Rich, who was the head of Lockheed and had been head of Skunk Works, stated to a group of people, including a man who is on our team who lives out in California, is an IBM executive. Right. And he stated that we already had the means to travel among the stars. And he said specifically, we already had the capacity for interstellar travel, but that it was locked in these super secret black projects, and it would take virtually an act of God to get this stuff out to the public. That's what we're trying to change, because these technologies have the capacity, and not just the potential, but the true capacity to reverse all the pollution that we have in the world today, and to absolutely alter the way that the human race is currently faced with extinction in terms of environmental disaster, shortage of oil, and things of this sort. We know these things already exist and are fully operational, and I consider it virtually a crime against humanity that this thing has been managed the way it is.
+Of course, I mean anything. Here's a maxim for your listeners to keep in mind. Anything that you're hearing about in the non covert world is at least a couple of decades and several generations behind what is going on in the black world. That's easy. And I will remind you that before his death, Ben Rich, who was the head of Lockheed and had been head of Skunk Works, stated to a group of people, including a man who is on our team who lives out in California, is an IBM executive.
+
+[00:29:48] Art Bell:  
+Right.
+
+[00:29:48] Steven Greer:  
+And he stated that we already had the means to travel among the stars. And he said specifically, we already had the capacity for interstellar travel, but that it was locked in these super secret black projects, and it would take virtually an act of God to get this stuff out to the public. That's what we're trying to change, because these technologies have the capacity, and not just the potential, but the true capacity to reverse all the pollution that we have in the world today, and to absolutely alter the way that the human race is currently faced with extinction in terms of environmental disaster, shortage of oil, and things of this sort. We know these things already exist and are fully operational, and I consider it virtually a crime against humanity that this thing has been managed the way it is.
 
 [00:30:42] Art Bell:  
 The things you're saying are absolutely incredible. Incredible. Now, I would like to ask this. There was, there are actually now two examples of incredible video taken on the shuttle. One is STS 48. The other, the other is a late, a latter example that I've not yet seen, STS 80.
