@@ -1469,10 +1469,10 @@ Oh my God, really?
 Now it had been. Now this is. It's going to start getting weird here. It had been sealed since 1841, and what happened was this thing came back to him before he died. He had a stroke and he was dying, and he wrote everything down. You know, he wanted to write up a full report of the haunting for their daughter.
 
 [01:55:19] Art Bell:  
-No, no, wait, but this was okay. So this was the man who eventually did marry Betsy,
+No, no, wait, but this was okay. So this was the man who eventually did marry Betsy?
 
 [01:55:23] Neal Sibley:  
-Right? Right. This. I should have told you this. The spirit wanted Betsy to marry this person and not the other person.
+Right, right. This- I should have told you this. The spirit wanted Betsy to marry this person and not the other person.
 
 [01:55:29] Art Bell:  
 Oh, oh, oh! Now it comes together.
@@ -1487,22 +1487,22 @@ In other words, the spirit had in mind who Betsy was going to marry.
 Right, because it wanted this information to be revealed.
 
 [01:55:39] Art Bell:  
-Oh, I've got you. Okay.
+Oh, I've got you. Okay, so-
 
 [01:55:41] Neal Sibley:  
-It's starting to make sense now. This
+Starting to make sense now, piece at a time.
 
 [01:55:42] Art Bell:  
-Is the time. Yup, yup, yup. Okay.
+Yeah. Yup, yup, yup. Okay.
 
 [01:55:44] Neal Sibley:  
-So, anyhow, in this man, what's really weird about this manuscript is it's discovered in by a lady in Port Gibson, Mississippi.
+So, anyhow, in this man- what's really weird about this manuscript is it's discovered in- by a lady in Port Gibson, Mississippi.
 
 [01:55:53] Art Bell:  
-Why was it sealed? I mean, was it hidden or just?
+Why was it sealed? I mean, was it hidden or just being-
 
 [01:55:55] Neal Sibley:  
-Yeah, she found it in the attic of an old home. Okay, and she opened it for the first time, and it was written to their daughter, Betsy Bell's daughter. Okay, Richard Powell, Betsy Bell's daughter.
+Yeah, but she found it in the attic of an old home. Okay, and she opened it for the first time, and it was written to their daughter, Betsy Bell's daughter. Okay, Richard Powell and Betsy Bell's daughter.
 
 [01:56:11] Art Bell:  
 Oh.

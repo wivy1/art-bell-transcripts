@@ -1274,10 +1274,10 @@ And the other thing on the taking of the antibiotics, aren't we running a chance
 Yeah, I don't advocate that. I have not taken an antibiotic in decades, and I would certainly if I had a catastrophic infection. But you know, for viral, that's not going to work.
 
 [02:33:38] Art Bell:  
-Not at all. And by the way, for the previous caller, escaping Earth's gravitational field, whether it's to low Earth orbit or 22,300 miles, is not a great deal of difference. The greatest energy required is the early energy to get up off the ground and out of the low atmosphere. So if you can go into low Earth orbit and do it, getting to something in the Clarke Belt, particularly that's relatively stationary with respect to Earth, is not that much more of a chore. Let's
+Not at all. And by the way, for the previous caller, escaping Earth's gravitational field, whether it's to low Earth orbit or 22,300 miles, is not a great deal of difference. The greatest energy required is the early energy to get up off the ground and out of the low atmosphere. So if you can go into low Earth orbit and do it, getting to something in the Clarke Belt, particularly that's relatively stationary with respect to Earth, is not that much more of a chore. Let's go-
 
 [02:34:14] John Jay Harper:  
-Go. Velocity, you're in freefall, right?
+Once you're into escape velocity, you're in freefall, right?
 
 [02:34:16] Art Bell:  
 Precisely. West of the Rockies, Anna in Phoenix. You're on with John.

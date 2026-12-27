@@ -1133,16 +1133,19 @@ Hi, I'm calling from Metlakatla, Alaska.
 Hi there.
 
 [01:27:53] Caller 2:  
-And I would like to know how, Lori, are we going to fare here in Southeast Alaska? No one ever mentions us up here, and I'm. Okay,
+And I would like to know how, Lori, are we going to fare here in Southeast Alaska? No one ever mentions us up here, and I'm getting ready to move on down there.
 
-[01:28:01] Lori Toye:  
-Where we get a lot of inquiries from Alaska. You know, I didn't get to speak about the prophecies for Alaska, but you know, the Aleutian Islands, you know, are all part of that ring of fire, so expect many volcanic eruptions. Right.
+[01:28:01] Art Bell:  
+Okay, where-
+
+[01:28:02] Lori Toye:  
+We get a lot of inquiries from Alaska. You know, I didn't get to speak about the prophecies for Alaska, but you know, the Aleutian Islands, you know, are all part of that ring of fire, so expect many volcanic eruptions.
 
 [01:28:15] Caller 2:  
-We live in. I'm like four hours from Canada.
+Right. We live in- I'm like four hours from Canada.
 
 [01:28:19] Lori Toye:  
-Okay, southeastern. Exactly where?
+Okay, southeastern. Exactly where? Near British Columbia, or-
 
 [01:28:23] Art Bell:  
 Yeah, exactly. I'm curious too.
@@ -1162,14 +1165,23 @@ You'll see the northern slope gone. Oh, gosh. At least one eighth of it is gone.
 [01:28:59] Art Bell:  
 One eighth gone.
 
+[01:29:01] Caller 2:  
+So I-
+
 [01:29:01] Lori Toye:  
-Oh, I. You can see in the I AM America Map. You get a really clear idea, or go to my website. I have a map downloaded there. You'll be able to see quite clearly how that is depleted.
+You can see in the I AM America Map. You get a really clear idea, or go to my website. I have a map downloaded there. You'll be able to see quite clearly
+
+[01:29:09] Caller 2:  
+Oh, all right.
+
+[01:29:10] Lori Toye:  
+how that is depleted.
 
 [01:29:13] Art Bell:  
-God, you know you're giving it all away. You've got a map up up there. It's
+God, you know you're giving it all away. You've got a map up there?
 
 [01:29:16] Lori Toye:  
-Important. Yes, it's important. People need to know. The time is now. We're in the times of changes now.
+It's important. Yes, it's important. People need to know. The time is now. We're in the times of changes now.
 
 [01:29:23] Art Bell:  
 Will Ketchikan be there?
@@ -1250,10 +1262,10 @@ Sure.
 It's an honor to speak with you. I was hoping that you could help me with the location of something. The recent thing that has been shown to me in all my visions was a temple, and I know it was not in the United States. I was shown the blueprint of it. I was shown the finished product of this temple, the mountains around it, and the bluest, deepest, world deep blue ocean that was near this. And at the end of my vision, I was shown a throne inside of the temple, and the floor was made of a blue marble, and the throne as well, but it was empty.
 
 [01:34:06] Lori Toye:  
-So this was like a remote viewing situation. You think you saw the future? Well,
+So this was like a remote viewing situation. You think you saw the future, or-
 
 [01:34:10] Caller 4:  
-No. I mean, it was just it was shown to me. I know that there's a place where you know it could be the second coming. I don't know, but this temple-I've just been going crazy trying to find the location of this temple. It's going to be rebuilt, but I just don't know where. And
+Well, no. I mean, it was just- it was shown to me. I know that there's a place where you know it could be the second coming. I don't know, but this temple-I've just been going crazy trying to find the location of this temple. It's going to be rebuilt, but I just don't know where. And I-
 
 [01:34:35] Lori Toye:  
 So you think you might have been in the future then?
@@ -1264,14 +1276,17 @@ Oh yes, definitely.
 [01:34:39] Lori Toye:  
 If you were in the future, well, you know, you could be perhaps in one of the Golden City vortex areas because, as I understand it, according to the prophecies, they will be quite beautiful after the times of changes that they will be rebuilt with sort of a temple-like feeling to them.
 
+[01:34:59] Art Bell:  
+Mm.
+
 [01:34:59] Caller 4:  
-Well, I saw
+Well, I saw the temple.
 
 [01:35:00] Lori Toye:  
-The. It's very possible that that is where
+It's very possible that that is where you were at.
 
 [01:35:02] Caller 4:  
-I saw. I was shown. I was shown the whole floor plan. That, and then after it was completed, I was shown the whole entire area and the whole entire temple itself-the roof, the sides, the front. It had these cement round, beautiful pillars with this front steps leading up to the entrance.
+I saw- I was shown the whole floor plan, the- and then after it was completed, I was shown the whole entire area and the whole entire temple itself-the roof, the sides, the front. It had these cement round, beautiful pillars with this front steps leading up to the entrance.
 
 [01:35:22] Lori Toye:  
 Well, you know, we've had people who've written our office who have seen the same thing.

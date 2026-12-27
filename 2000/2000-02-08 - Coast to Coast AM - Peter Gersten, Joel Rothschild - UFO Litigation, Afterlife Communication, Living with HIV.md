@@ -1249,13 +1249,7 @@ Yeah, I did see it. I did see it.
 It makes you wonder if there's. You know, we talk about the other side like it's far away. Maybe it isn't far away at all. Maybe it's all happening at once, and it's all around us. That's what the man just said, and that reminded me of the Sixth Sense.
 
 [01:50:12] Joel Rothschild:  
-And that's
-
-[01:50:13] Art Bell:  
-You know certainly a lot of people believe
-
-[01:50:14] Joel Rothschild:  
-That. And it's I again you know I defer to my standard answer. I don't know. Is it important to know, Art? Is that important?
+And that's, you know, certainly a lot of people believe that. And it's- I, again, you know, I defer to my standard answer. I don't know. Is it important to know, Art? Is that im-
 
 [01:50:24] Art Bell:  
 I don't know. I.
@@ -1264,7 +1258,7 @@ I don't know. I.
 What was important for me is to know that there was something there.
 
 [01:50:30] Art Bell:  
-Yeah, I think that I think it's important to me too. I want to know, and I think it's the biggest question that all men and all women face. Period. It's that simple.
+Yeah, I think that's- I think it's important to me too. I want to know, and I think it's the biggest question that all men and all women face. Period. It's that simple.
 
 [01:50:42] Joel Rothschild:  
 Now, before these experiences happened to me, a caller like that would have called on a show, and I would have said that he was full of it. I would never have even believed him, and having lived through it firsthand, I think Yeah, it's amazing. It's happening to other people, so you know, it's changed me, and hopefully the book changes other people and opens the door to them having their own experiences.
