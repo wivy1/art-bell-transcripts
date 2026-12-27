@@ -2068,7 +2068,13 @@ We play with it. We play with it. Play with what?
 Yeah, that's right. Play with.
 
 [02:26:50] David John Oates:  
-The next one is a big question which I will let Richard answer next time he's on your program, and it says we feel we'll beat the law. We feel we'll beat the law. Will be blown. And once more. Oh, here we go. Will be blown. There we go. Actually, let me squeeze just one final one. Sure. This was on a reporter who was actually asked the questions, and it was such a clear reversal. I normally, you know, I just didn't. I quite. I heard it quite by accident when I was rewinding the tape.
+The next one is a big question which I will let Richard answer next time he's on your program, and it says we feel we'll beat the law. We feel we'll beat the law. Will be blown. And once more. Oh, here we go. Will be blown. There we go. Actually, let me squeeze just one final one.
+
+[02:27:10] Art Bell:  
+Sure.
+
+[02:27:11] David John Oates:  
+This was on a reporter who was actually asked the questions, and it was such a clear reversal. I normally, you know, I just didn't. I quite. I heard it quite by accident when I was rewinding the tape.
 
 [02:27:25] Unknown Speaker 2 (recording):  
 These very dramatic differences in temperature and wind between five feet up and right down on the surface it suggests that in the immediate neighbourhood of the surface there is in fact a distinct micro environment.
@@ -2082,8 +2088,8 @@ Oh my God! Oh my! Just give that to me at regular speed again.
 [02:27:54] David John Oates:  
 Yeah, extremely clear reversal. I mean, you know.
 
-[02:28:01] Art Bell:  
-My.
+[02:28:00] Art Bell:  
+My, my, my.
 
 [02:28:02] David John Oates:  
 And there we go. And Mars reversals.
@@ -2092,7 +2098,13 @@ And there we go. And Mars reversals.
 All right. With the remaining time that we have, David, why don't you just-I know you've got a grand file there, full of celebrity reversals, full of-you know-pick the clearest, most interesting reversals that you can think, and just fill up the rest of the time.
 
 [02:28:27] David John Oates:  
-Okay. Well, then that's what we'll do. Sure. I'm just going to move to another directory for this one.
+Okay. Well, then that's what we'll do.
+
+[02:28:29] Art Bell:  
+Sure.
+
+[02:28:30] David John Oates:  
+I'm just going to move to another directory for this one.
 
 [02:28:32] Art Bell:  
 We'll go to total random picking by David himself.
@@ -2110,13 +2122,13 @@ Oh yeah. Okay.
 Would that be something you'd take on?
 
 [02:28:44] David John Oates:  
-Oh sure. Yeah. Let's go for it. I'd like to do that. I've had a bit of a chuckle about that as well as the Chevy falling out of the sky.
+Oh sure. Yeah. Let's go for it. I'd like to do that. I've had a bit of a chuckle about that as well as the Chevy falling out of the sky, you know.
 
 [02:28:52] Art Bell:  
 Oh yes.
 
 [02:28:53] David John Oates:  
-We will look at that. Sure. Okay. This is a reversal that got me into a lot of trouble in Australia, and I'm playing this because the Australian media have just started to take notice of me again, and I was asked this week to appear on the equivalent of Australia's 60 Minutes, and they're sending a team out in September, I believe, to film. Okay. So that was a great coup for me. And this is the Prime Minister of Australia back in 1987. He just won the election, and this man had a very had quite a dark reputation. He was he's in the Guinness Book of Records as winning the world's beer drinking championships. He was a well-known womaniser, confessed to adultery on TV a couple of times, and he actually and so he ran.
+But we will look at that. Sure. Okay. This is a reversal that got me into a lot of trouble in Australia, and I'm playing this because the Australian media have just started to take notice of me again, and I was asked this week to appear on the equivalent of Australia's 60 Minutes, and they're sending a team out in September, I believe, to film. Okay. So that was a great coup for me. And this is the Prime Minister of Australia back in 1987. He just won the election, and this man had a very had quite a dark reputation. He was he's in the Guinness Book of Records as winning the world's beer drinking championships. He was a well-known womaniser, confessed to adultery on TV a couple of times, and he actually and so he ran.
 
 [02:29:44] Art Bell:  
 Oh, we've had people in this country do that.
