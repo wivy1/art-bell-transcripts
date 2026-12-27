@@ -1471,34 +1471,52 @@ Wow.
 And the last one that we called, they didn't answer the telephone. I mean, it was almost like a catch twenty-two, and I'm going, "What do you mean they don't answer the telephone?" It took me four days before I reached Fallon Naval Base, and they said, "Why do you have to call here?" I said, "Because it's on our list. It's something we have to do. If we don't, it's a $100,000 fine." And he says, "This is-this is a quote from him." He says, "I don't know, but somebody in Washington D.C. must be smoking some bad weed." I asked him his name. Couldn't even tell me. Yeah. But I mean, it was the stuff that they have made us go through to get through these hoops. I doubt in this day and age the Wright brothers would ever fly if they had to go through these agencies and get all wound up in all this red tape.
 
 [01:40:29] Art Bell:  
-It all, I mean, pushing through the red tape and all the rest of this to get-I mean, why in the world do you actually want to be the first private citizen to put a rocket into space? Why? Well, you
+It all, I mean, pushing through the red tape and all the rest of this to get-I mean, why in the world do you actually want to be the first private citizen to put a rocket into space? Why? I mean-
 
 [01:40:43] Ky Michaelson:  
-Know, I'll tell you-it goes all the way back when I was a young boy when I went to school. I'm totally dyslexic, and I was called stupid, dumb, and I don't want your kind around here. When I was a young boy, and that gave me my personality that I have and the drive that I have, and you know, I hold 72 state, national, international speed records and a lot of other things that I've accomplished in my life that I'm really proud of.
+Well, you know, I'll tell you-it goes all the way back when I was a young boy when I went to school. I'm totally dyslexic, and I was called stupid, dumb, and I don't want your kind around here. When I was a young boy, and that gave me my personality that I have and the drive that I have, and you know, I hold 72 state, national, international speed records and a lot of other things that I've accomplished in my life that I'm really proud of.
 
 [01:41:04] Art Bell:  
-So you were dyslexic, and they-yeah, yeah-and they thought so. They thought you were just simply not intelligent,
+So you were dyslexic, and they thought-
+
+[01:41:05] Ky Michaelson:  
+Oh, totally, yeah.
+
+[01:41:06] Art Bell:  
+Yeah, and they thought-
+
+[01:41:06] Ky Michaelson:  
+Oh, yeah.
+
+[01:41:07] Art Bell:  
+So they thought you were just simply not intelligent.
 
 [01:41:10] Ky Michaelson:  
-Right? And they didn't know that back in the '50s, they didn't know what it was, and they just thought that I copped an attitude, or I was dumb, or stupid, or whatever. You know, I flunked first grade. I went to summer school all the time. I went through all that, and you know, plus what the teachers said to me. It was hard on me when I was a young boy.
+Right. And they didn't know that back in the '50s, they didn't know what it was, and they just thought that I copped an attitude, or I was dumb, or stupid, or whatever. You know, I flunked first grade. I went to summer school all the time. I went through all that, and you know, plus what the teachers said to me. It was hard on me when I was a young boy.
 
 [01:41:26] Art Bell:  
 Well, somebody with that background, and obviously that was a big disadvantage. I mean, even if the teachers thought if you flunked first grade, nobody flunks first grade. You flunked first grade. So how did somebody like that get from there to rockets?
 
 [01:41:39] Ky Michaelson:  
-Well, you know, I pretty much have educated myself. To this day, my mind-you know, my mind itself will not allow me to divide. I mean, there's a lot of things that I can't do, but if I can't do it, somebody else surely can do it. Or that's what you got computers for, you know. But I now I love history. You know, I love to learn every day. I, you know, I watch the Learning Channel or Discovery or History, and I mean, I'm just totally in that. I try to keep packing stuff into my brain, and you know, I mean, I just love this. And I've done a lot of research in this rocket program. We got it's not something we just jumped into, and we also have. I mean, when we first started this program out, it was my wife and I, and then Jerry Larson came into it, and then Eric Knight came into it, and now there's approximately 30 amateurs that are involved in some of the universities and schools that built some of the electronic packages for us and the avionics and stuff like that. So it's a true amateur project, and lo and behold, we have a lot of people that I keep coming into. But it costs a lot of money to do this, and you know, I'm retired now. I made a fair living in my life, but you know, we're doing a little thing on calling cards. You like to put a calling card in there. You know, we charge $50 for that calling card, but it will go into space and we'll sign it and authenticate it. You know, and eventually down the road, you know, that's a piece of history, and that calling card be worth a lot of money, of
+Well, you know, I pretty much have educated myself. To this day, my mind-you know, my mind itself will not allow me to divide. I mean, there's a lot of things that I can't do, but if I can't do it, somebody else surely can do it. Or that's what you got computers for, you know. But I now I love history. You know, I love to learn every day. I, you know, I watch the Learning Channel or Discovery or History, and I mean, I'm just totally in that. I try to keep packing stuff into my brain, and you know, I mean, I just love this. And I've done a lot of research in this rocket program. We got it's not something we just jumped into, and we also have. I mean, when we first started this program out, it was my wife and I, and then Jerry Larson came into it, and then Eric Knight came into it, and now there's approximately 30 amateurs that are involved in some of the universities and schools that built some of the electronic packages for us and the avionics and stuff like that. So it's a true amateur project, and lo and behold, we have a lot of people that I keep coming into. But it costs a lot of money to do this, and you know, I'm retired now. I made a fair living in my life, but you know, we're doing a little thing on calling cards. You like to put a calling card in there. You know, we charge $50 for that calling card, but it will go into space and we'll sign it and authenticate it. You know, and eventually down the road, you know, that's a piece of history, and that calling card be worth a lot of money.
 
 [01:43:03] Art Bell:  
-Course. Listen, I want to ask you about something pretty far out there. You're obviously interested in propulsion systems of all sorts, right?
+Of course.
+
+[01:43:04] Ky Michaelson:  
+You know, so-
+
+[01:43:04] Art Bell:  
+Listen, I want to ask you about something pretty far out there. You're obviously interested in propulsion systems of all sorts, right?
 
 [01:43:11] Ky Michaelson:  
 Yes, sir.
 
 [01:43:12] Art Bell:  
-Okay. Well, in the first hour of the show tonight, which you might not have heard, I read from Jane's Defence Weekly, very credible publication. Oh, yeah.
+Okay. Well, in the first hour of the show tonight, which you might not have heard, I read from Jane's Defence Weekly, very credible publication. You agree?
 
 [01:43:20] Ky Michaelson:  
-Oh, yes.
+Oh, yes. Oh, yes.
 
 [01:43:21] Art Bell:  
 The headline is "Anti-Gravity Propulsion Comes Out of the Closet." Boeing, the world's largest aircraft manufacturer, has admitted it is now working on experimental anti-gravity projects that could overturn a century of conventional aerospace propulsion technology if the science underpinning them can be engineered into hardware. So Boeing is working on anti-gravity.
