@@ -1580,7 +1580,7 @@ It does not look like it's Native American, but I'm sure that claim would be mad
 Obviously, and we anticipate that, and we're certainly going to be willing to entertain rational discussion on the issue. You know, if everyone draws swords at this moment in history, we're going to get that. We won't know anything about this for 25 years.
 
 [01:41:50] Art Bell:  
-Okay, let's try this. With regard to the texts that might be found there, were there any texts removed that you're aware of from the original looting,
+Okay, let's try this. With regard to the texts that might be found there, were there any texts removed that you're aware of from the original looting?
 
 [01:42:03] Glenn Kimball:  
 Absolutely not.

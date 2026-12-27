@@ -878,7 +878,7 @@ Is that why the Catholic Church went and got their mountaintop telescope?
 I do think it is. I know Pope John Paul II is very interested in what's going on overhead, and I think they are anticipating a comet in the relatively near future. A comet. A comet, if not two of them.
 
 [00:58:24] Art Bell:  
-Are you referring to something that will be seen in the heavens as a sign or a comet on a collision course with Earth,
+Are you referring to something that will be seen in the heavens as a sign or a comet on a collision course with Earth?
 
 [00:58:31] Kathleen A. Keating:  
 Both.

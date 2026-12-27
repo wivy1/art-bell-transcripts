@@ -320,7 +320,7 @@ So that by midday Monday, right? If we've been lucky, there it'll be.
 That's right.
 
 [00:33:34] Art Bell:  
-In the meetings that you just most recently had, Professor, was there any discussion of the implications for society and how it would be handled if it seems unambiguously not natural,
+In the meetings that you just most recently had, Professor, was there any discussion of the implications for society and how it would be handled if it seems unambiguously not natural?
 
 [00:33:51] Stanley V. McDaniel:  
 You know that that was what we had expected might be brought up, and that was where we were going to say perhaps we could provide some useful input to NASA because in our research group we have two philosophers, one anthropologist, one archaeologist, and people who are familiar with symbols and communication, and one of us is a professor of religion, and so on. And so we thought, well, we could offer to assist in the interpretation if something like that occurred. And when they said, no, we're going to be neutral, we're not going to interpret, that actually ended that. Yes.

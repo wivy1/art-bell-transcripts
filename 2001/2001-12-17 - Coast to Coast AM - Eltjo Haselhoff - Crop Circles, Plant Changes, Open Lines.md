@@ -1511,7 +1511,7 @@ Yeah, my battery, and so did the battery of the news reporter who was there. It'
 West of the Rockies, you're on the air with the Professor Haselhoff in the Netherlands. Hello. Hello there. Oh, wait a minute. I didn't press the button. Now you're on the air. I'm sorry. Go ahead.
 
 [02:48:10] Caller 14:  
-Good morning, Art. Good morning, Professor Haselhoff. I do believe that there's a possibility that these might be microwave, like you touched on a while ago, frequencies from very high up with instrumentation that we haven't even imagined yet. But the question is, do you believe that there's a possibility that these crop circles around the planet could possibly be a guidance system for the spaceships coming in from far away,
+Good morning, Art. Good morning, Professor Haselhoff. I do believe that there's a possibility that these might be microwave, like you touched on a while ago, frequencies from very high up with instrumentation that we haven't even imagined yet. But the question is, do you believe that there's a possibility that these crop circles around the planet could possibly be a guidance system for the spaceships coming in from far away?
 
 [02:48:47] Art Bell:  
 A guidance system. All right.

@@ -1591,7 +1591,7 @@ You actually, despite your illness, you've prospered fairly well, haven't you? Y
 I've been, I've been very successful. I've been very blessed.
 
 [02:12:47] Art Bell:  
-Was it true prior to your illness, as well as after your illness and after the death of your friend,
+Was it true prior to your illness, as well as after your illness and after the death of your friend?
 
 [02:12:55] Joel Rothschild:  
 I've always done well, and I've always done I've had a fairly successful life. But after Albert's death, it was tenfold. There's no comparison. I couldn't do anything wrong. You know, I bought a piece of property; it doubled in value.

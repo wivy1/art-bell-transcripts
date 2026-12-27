@@ -1589,7 +1589,7 @@ West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. Firs
 And at last, Ingo Swann, the father of remote viewing, and probably one of our nation's greatest. He said it himself, psychics, but a word that probably doesn't travel too well. So, whatever word you want to put to it, do that. Mental telepathy, intuitive ability-I don't think it matters. You know what we're talking about. I know I've never heard that sound, and I never want to hear that sound. Back now to our guest, Ingo Swann. Ingo, you know, one of the great interests in my life has been the concept, the idea of time travel. And I have been told by many, if not all, the remote viewers, that remote viewing, the present, is only one of the things you can do. That, in effect, time travel, or viewing into the future or into the past, is equally possible. Is would you agree with that?
 
 [01:59:50] Ingo Swann:  
-Hypothetically, yes, but there's evidence for that. And in fact, do you mind if I review some experiments at SRI,
+Hypothetically, yes, but there's evidence for that. And in fact, do you mind if I review some experiments at SRI?
 
 [02:00:01] Art Bell:  
 Not at all. Go right ahead.

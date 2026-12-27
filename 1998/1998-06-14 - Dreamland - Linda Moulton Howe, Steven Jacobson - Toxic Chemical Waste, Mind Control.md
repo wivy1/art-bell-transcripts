@@ -525,7 +525,7 @@ I know. I saw the movie and I followed the scandal.
 Okay, that the parallels between what was actually happening and that movie are somewhat uncanny because of the amount of time that it takes to prepare a film before it goes into distribution. That get a question: Is it coincidence? Well, yeah.
 
 [00:50:08] Art Bell:  
-Why should we not imagine it's coincidence,
+Why should we not imagine it's coincidence?
 
 [00:50:11] Steven Jacobson:  
 Pardon?

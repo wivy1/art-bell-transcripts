@@ -425,7 +425,7 @@ Yeah, I've got you. I've got you. All right.
 He authorized it.
 
 [00:26:03] Art Bell:  
-Could it be? Could it be that they've got this stuff parked on some URL that's not quite public or some derivation of the normal URL,
+Could it be? Could it be that they've got this stuff parked on some URL that's not quite public or some derivation of the normal URL?
 
 [00:26:16] Peter Gersten:  
 Well, that's what originally Richard thought. That Malin reluctantly posted these images on the internet, but made it so difficult that nobody could get to them.

@@ -536,7 +536,7 @@ So she might have okay. So she might have had a motivation then to have a birth 
 Exactly, exactly. But as far as where she comes from, a change because also then during the slavery trial went to the sentencing phase. That time frame, it was very chic to reduce your sentence by claiming to be sexually abused when you were a child.
 
 [00:54:42] Art Bell:  
-Okay, slow up. Where were you living when this slavery thing came about,
+Okay, slow up. Where were you living when this slavery thing came about?
 
 [00:54:47] Kent Walker:  
 This was in Las Vegas. I had made the break from her. I was a helicopter pilot in the United States Army, and she literally reached in and grabbed me out of the army against my will. It wasn't my choice to help them fight the maids case because attached with the criminal case.

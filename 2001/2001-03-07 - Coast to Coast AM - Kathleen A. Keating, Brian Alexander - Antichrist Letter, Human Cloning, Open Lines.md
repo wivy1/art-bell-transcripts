@@ -998,7 +998,7 @@ Did you interview some of them, and what did they say?
 I interviewed as many people as I could find, and they told me stories about losing children to accidents. They told me stories about being married, being infertile, wanting to have children, having gone through three or four rounds of IVF, hope, and then having that dashed. They would like to try to use cloning then to do that. And-
 
 [01:07:30] Art Bell:  
-Of that number of people, Brian, how many of them were under the misconception that cloning would produce an exact duplicate,
+Of that number of people, Brian, how many of them were under the misconception that cloning would produce an exact duplicate?
 
 [01:07:38] Brian Alexander:  
 There were a couple of people who had lost children, who were hoping to literally recreate the children. Other people who had lost loved ones knew that they would not get an exact duplicate; that they would get a unique individual. But we're hoping to just sort of recapture some of the traits of the past person.

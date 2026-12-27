@@ -2870,7 +2870,7 @@ In other words, why not just say it? Yeah. Yeah. Thanks for the call. Why not ju
 Oh, hi, Art. It's a real pleasure to get a hold of you.
 
 [02:57:58] Art Bell:  
-Glad you have. Where are you,
+Glad you have. Where are you?
 
 [02:57:59] Caller 30 (Jeffrey):  
 Jeffrey. Calling from Ohio.

@@ -2564,7 +2564,7 @@ Well,
 We fit in better in this society. We're not here to. We're not here in positions of authority. We're here to ease these things.
 
 [02:33:49] Art Bell:  
-Many who claim to be time travelers tonight have said that we are firmly headed toward a one-world control, a centralization of control. Is that true,
+Many who claim to be time travelers tonight have said that we are firmly headed toward a one-world control, a centralization of control. Is that true?
 
 [02:34:03] Caller 23:  
 Mister Bell, it is, but not everyone will partake in it, and there will never be a time when everyone is under one control. There will always be rebellion, and that's good.
@@ -2783,7 +2783,7 @@ Person should check back. He knows where he has to be. His GTX number is 1053, a
 Yes,
 
 [02:43:44] Caller 26:  
-They can't be. The time travel is so unique. The first time traveler was a you might know the name. A real time traveler, where we didn't have to use all kinds of fancy things, computerized things to get us back and forth, was a person by the name of you might Bill Lear. Does that name mean anything to you,
+They can't be. The time travel is so unique. The first time traveler was a you might know the name. A real time traveler, where we didn't have to use all kinds of fancy things, computerized things to get us back and forth, was a person by the name of you might Bill Lear. Does that name mean anything to you?
 
 [02:44:12] Art Bell:  
 Bill Lear?

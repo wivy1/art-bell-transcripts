@@ -683,7 +683,7 @@ All right, now here's somebody. I guess we're going to get into a little bit of 
 Oh, absolutely. Wouldn't do this otherwise.
 
 [00:41:46] Art Bell:  
-And they decide they don't want to be discovered by us. Could they reasonably take steps with technology not very far beyond ours to see to it that we don't find out about them,
+And they decide they don't want to be discovered by us. Could they reasonably take steps with technology not very far beyond ours to see to it that we don't find out about them?
 
 [00:42:02] Seth Shostak:  
 I think they probably could. You think about it. I mean, what makes us visible? You know, how are we broadcasting our presence?

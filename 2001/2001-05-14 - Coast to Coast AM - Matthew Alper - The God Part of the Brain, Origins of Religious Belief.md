@@ -454,7 +454,7 @@ They could be cured.
 That's right. They could be brought back to their original identity, but because the church or all churches, you know, have so much political clout, these dysfunctions are not seen as such. They're seen as you know being touched by God. They're seen as miracles, divine interventions, and for that reason, society has yet to you know have the courage to say, you know, these are not divine interventions. This is a dysfunction. This person is in pain, and they need to be cured. We want to bring them back to themselves. We want to bring them back to their families so that they can have the experience of love and living a normal, functional life.
 
 [00:56:49] Art Bell:  
-Tell me something. If we had such pill, Matthew, do you think the church would view that pill as even more evil than RU-486,
+Tell me something. If we had such pill, Matthew, do you think the church would view that pill as even more evil than RU-486?
 
 [00:57:00] Matthew Alper:  
 Which is RU-486? Is that the abortion pill?

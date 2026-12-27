@@ -458,7 +458,7 @@ Yes. If this third secret of Fatima were made public,
 Yes,
 
 [01:00:41] Art Bell:  
-Could it be the shock that the public, that the church needs,
+Could it be the shock that the public, that the church needs?
 
 [01:00:49] Malachi Martin:  
 It could be, and that is one reason why it's not published and why it's sunk into a limbo, out of which it's not going to come easily. It would be a shock. There's no doubt about that. It would affect people in different ways, though, Art. Some people would, on being told that this was authentically the third secret of Fatima, they would get extremely angry.
