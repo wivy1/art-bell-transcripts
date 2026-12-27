@@ -1783,7 +1783,7 @@ Okay.
 I was working in production.
 
 [01:42:09] Art Bell:  
-All right. What I'm going to ask you to do is what I've been telling everybody. I'm sincerely sorry, but it's just not good enough to be on the air. I may have made it worse actually by trying to have you repair it. So go to the Skype Echo Server and say something and wait for it to come back and you will see how you sound and you can make improvements and test and you can use that Echo Server as frequently as you like until you sound really really good. So we're going to let's see. Let's go to. Iowa City, Iowa.
+All right. What I'm going to ask you to do is what I've been telling everybody. I'm sincerely sorry, but it's just not good enough to be on the air. I may have made it worse actually by trying to have you repair it. So go to the Skype Echo Server and say something and wait for it to come back and you will see how you sound and you can make improvements and test and you can use that Echo Server as frequently as you like until you sound really really good. So we're going to let's see. Let's go to Iowa City, Iowa.
 
 [01:42:47] Caller 19:  
 Hello. Oh, I'm so glad you picked up. Because if you'd waited another minute, I would have broken your two drink maximum.

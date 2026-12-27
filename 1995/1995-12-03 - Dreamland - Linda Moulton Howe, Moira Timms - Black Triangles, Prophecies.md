@@ -716,7 +716,7 @@ Well, just because some people want to hear all science, that's what's real to t
 Now that that comment, I don't understand. One first, see, I may ask a question. I do not understand what you just said.
 
 [01:08:58] Moira Timms:  
-My perception is that. Christians only want Jesus to say what is so. If somebody else says the same thing as Jesus, they take argument with it. And I am saying there's one truth, and Jesus spoke it. But other people spoke it too in its essential elements. And so I don't believe that we have to be exclusive about
+My perception is that Christians only want Jesus to say what is so. If somebody else says the same thing as Jesus, they take argument with it. And I am saying there's one truth, and Jesus spoke it. But other people spoke it too in its essential elements. And so I don't believe that we have to be exclusive about
 
 [01:09:21] Caller 1:  
 The truth. So that you're saying that other people can be prophets.

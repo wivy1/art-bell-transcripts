@@ -803,7 +803,7 @@ Is all good.
 A lot of the 70-year-olds may not be watching, but in that group that you really need, you've got them.
 
 [00:59:09] Bryce Zabel:  
-Well, so far, you know, it seems to be that way. And I also you know think that. Dark Skies is very friendly to multiple generations. I have, you know, young kids who enjoy watching the show because of the effects and the creatures and just the kind of the fun of the thing. But there, but a lot of my contemporaries enjoy the show because of the '60s angle. And then my father, for example, who is watching the show, is a history teacher who I'm sure is watching the show and probably finds certain things to be fairly problematic and other things to be very interesting. But it's fun to watch.
+Well, so far, you know, it seems to be that way. And I also you know think that Dark Skies is very friendly to multiple generations. I have, you know, young kids who enjoy watching the show because of the effects and the creatures and just the kind of the fun of the thing. But there, but a lot of my contemporaries enjoy the show because of the '60s angle. And then my father, for example, who is watching the show, is a history teacher who I'm sure is watching the show and probably finds certain things to be fairly problematic and other things to be very interesting. But it's fun to watch.
 
 [00:59:50] Art Bell:  
 Well, as you move through the years, I think the caller made a very good point about the music. You're already utilizing it, aren't you, at every opportunity to sort of date the time along with the cars and everything else, you have to.

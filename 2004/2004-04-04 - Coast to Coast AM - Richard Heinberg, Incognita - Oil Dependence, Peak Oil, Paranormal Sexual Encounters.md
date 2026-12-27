@@ -758,7 +758,7 @@ Right. Well, it's hard to say because it's possible that there would be an actua
 Oh yes.
 
 [01:17:53] Richard Heinberg:  
-Following the peak, with the general realization, you know, that the era of cheap energy is over, and what's left is limited supply, and therefore whoever gets it gets there first. Effectively owns the pile, so there could be considerable competition for supplies at that point, including international competition between consuming nations, U.S. and I think China is the most likely candidate.
+Following the peak, with the general realization, you know, that the era of cheap energy is over, and what's left is limited supply, and therefore whoever gets it gets there first effectively owns the pile, so there could be considerable competition for supplies at that point, including international competition between consuming nations, U.S. and I think China is the most likely candidate.
 
 [01:18:21] Art Bell:  
 Oh yes, the amount of industry going on in China right now is frightening, Richard. I've seen it with my own eyes. It is frightening. They're going to begin consuming enormous amounts of oil now. Doesn't it all come down? I mean, Iraq's one thing. That's war.

@@ -931,7 +931,7 @@ Yeah, me coming up and so forth, and. If
 You were an Israeli, what would your attitude be right now?
 
 [01:06:15] Caller 14 (Ed):  
-Ah well, I would think that I would want to protect my country most of all. That's the first thing. So. Yep. Ah, you know, it's tough. If you try to take the guns away from the Palestinians, police, that's gonna that is gonna cause a civil war, and that's gonna be. A real bloody conflict that's gonna be hard to resolve one way or the other. So. Anyway, about another question about the somebody called in and said that somebody talked about using magnets on for back pain and so forth.
+Ah well, I would think that I would want to protect my country most of all. That's the first thing. So. Yep. Ah, you know, it's tough. If you try to take the guns away from the Palestinians, police, that's gonna that is gonna cause a civil war, and that's gonna be a real bloody conflict that's gonna be hard to resolve one way or the other. So. Anyway, about another question about the somebody called in and said that somebody talked about using magnets on for back pain and so forth.
 
 [01:06:52] Art Bell:  
 Yes.
