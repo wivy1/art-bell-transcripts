@@ -5,7 +5,7 @@
 **Topics:** UFO Sightings in Texas, Earthquakes, Open Lines
 
 [00:00:30] Art Bell:  
-From the high desert and the great American Southwest. I bid you all good evening or good morning, as the case may be, in whatever exotic time zone you reside in, from the Hawaiian and Tahitian island chains all the way east to the Caribbean and the U.S. Virgin Islands, south well into South America, north to the Poland worldwide. On the internet, this is Coast to Coast AM. Good morning, everybody. Great to be here. I have the distinct pleasure and honor. Isn't that the way they say it? Of welcoming WPHT AM in the nation's fifth largest market, Philadelphia, Pennsylvania. And I know that area well, for I once lived in a little town called Media, Pennsylvania, about 12 miles outside of Philly. And as a matter of fact, Philadelphia was where I got my first ham license, the FCC office in Philadelphia. I'll never forget that. Very nervous moment. My mom drove me into Philadelphia, and I took the test. It's also an area where I acquired my first pinball machine. A place called Chester, Pennsylvania. I was about thirteen, I think. I'll never forget that. Someday I'll tell you that story. Anyway, we are proud to have WPHT in Philadelphia. Along, they are, by the way, a very non-trivial radio station. They're twelve ten on the dial and 50,000 watts of clear channel kaboom. So they are heard. I don't know in a circle that seems to you know primary coverage nighttime that goes up to Vermont, New Hampshire, probably out to eastern Ohio and then down south, it probably can be heard in North Carolina, and you get the picture if you draw a circle around Philadelphia. Plus the ships at sea, of course. So welcome, welcome to the program, and I want to thank Diane Kridland for helping us get on there. Thank you, Diane. Hopefully, we will not disappoint you. It's going to be mainly open lines tonight, and so I suspect we'll open the lines for Philadelphia at some point down the line here a little bit. But first, there is some breaking news, and it involves something seen in Texas. And I guess the calls began coming in to the Seattle UFO Reporting Center, and something very big has been seen down Texas Way. So in a moment, we will speak with Peter Davenport. And if any of you between Austin and Dallas saw whatever in the heck this was, I would like to open my East of the Rockies line for you, or any other line you can manage to get through on. And if everybody else would just hold off a little bit, this is kind of an ongoing tonight kind of thing. There was a well, we'll tell you all about it in a moment. But if whatever it was was seen by yourself, then please call us at 1-800-825-5033. 1-800-825-5033. You're going to hear all about it in just one moment.
+From the high desert and the great American Southwest. I bid you all good evening or good morning, as the case may be, in whatever exotic time zone you reside in, from the Hawaiian and Tahitian island chains all the way east to the Caribbean and the U.S. Virgin Islands, south well into South America, north to the Poland worldwide. On the internet, this is Coast to Coast AM. Good morning, everybody. Great to be here. I have the distinct pleasure and honor. Isn't that the way they say it? Of welcoming WPHT AM in the nation's fifth largest market, Philadelphia, Pennsylvania. And I know that area well, for I once lived in a little town called Media, Pennsylvania, about 12 miles outside of Philly. And as a matter of fact, Philadelphia was where I got my first ham license, the FCC office in Philadelphia. I'll never forget that. Very nervous moment. My mom drove me into Philadelphia, and I took the test. It's also an area where I acquired my first pinball machine. A place called Chester, Pennsylvania. I was about thirteen, I think. I'll never forget that. Someday I'll tell you that story. Anyway, we are proud to have WPHT in Philadelphia. Along, they are, by the way, a very non-trivial radio station. They're 1210 on the dial and 50,000 watts of clear channel kaboom. So they are heard. I don't know in a circle that seems to you know primary coverage nighttime that goes up to Vermont, New Hampshire, probably out to eastern Ohio and then down south, it probably can be heard in North Carolina, and you get the picture if you draw a circle around Philadelphia. Plus the ships at sea, of course. So welcome, welcome to the program, and I want to thank Diane Kridland for helping us get on there. Thank you, Diane. Hopefully, we will not disappoint you. It's going to be mainly open lines tonight, and so I suspect we'll open the lines for Philadelphia at some point down the line here a little bit. But first, there is some breaking news, and it involves something seen in Texas. And I guess the calls began coming in to the Seattle UFO Reporting Center, and something very big has been seen down Texas Way. So in a moment, we will speak with Peter Davenport. And if any of you between Austin and Dallas saw whatever in the heck this was, I would like to open my East of the Rockies line for you, or any other line you can manage to get through on. And if everybody else would just hold off a little bit, this is kind of an ongoing tonight kind of thing. There was a well, we'll tell you all about it in a moment. But if whatever it was was seen by yourself, then please call us at 1-800-825-5033. 1-800-825-5033. You're going to hear all about it in just one moment.
 
 [00:05:24] Art Bell:  
 All right. Once again, what I want to do is hold open my East of the Rockies line only for people who have seen the object that you're about to hear described. This is an ongoing story. The Seattle UFO Reporting Center is one of the biggest and busiest in the nation, and the guy who runs it is Peter Davenport. Here he is. Hi, Peter.
@@ -1168,25 +1168,25 @@ And I just wanted you to know what I go through to get to you every night.
 Well, I appreciate that, but I, you know, I'm holding this line open for
 
 [01:12:58] Caller 22 (Brian):  
-Twelve ten, right?
+1210, right?
 
 [01:12:59] Art Bell:  
 Yeah.
 
 [01:12:59] Caller 22 (Brian):  
-I'm listening to you on twelve ten.
+I'm listening to you on 1210.
 
 [01:13:01] Art Bell:  
 In Michigan?
 
 [01:13:01] Caller 22 (Brian):  
-I sure am. I leave work at usually three thirty. I left early tonight, and I get you for about 10 miles on FNT out of Flint, and then I play with eleven eighty and eleven hundred all the way to Saginaw, and then from Saginaw across over to Harrison.
+I sure am. I leave work at usually three thirty. I left early tonight, and I get you for about 10 miles on FNT out of Flint, and then I play with 1180 and 1100 all the way to Saginaw, and then from Saginaw across over to Harrison.
 
 [01:13:17] Art Bell:  
 Uh huh.
 
 [01:13:17] Caller 22 (Brian):  
-I listen to you usually on WLS, but it's in and out. And tonight you mentioned twelve ten, and I turned it over, and there you were,
+I listen to you usually on WLS, but it's in and out. And tonight you mentioned 1210, and I turned it over, and there you were,
 
 [01:13:24] Art Bell:  
 Loud and clear. They must have. All right. Well, thank you very much. I'll tell you, they must have some kind of pattern then, because the pattern, you know, they have what's called a pattern book, and it's very old. I don't think you can get them anymore. My boss has one, and we looked up the pattern for Philadelphia, and it showed a very nice circle which seemed to cut through Vermont and New Hampshire and to eastern Ohio and then down across the top third of North Carolina and then, of course, out to sea. Apparently, with a good radio, why, that is an understated pattern. East of the Rockies, you're on the air. Hi.
@@ -1261,7 +1261,7 @@ Well, I'm
 I'm about I don't know 10 miles west of Riverhead.
 
 [01:15:29] Art Bell:  
-And I suppose hearing us on our new twelve ten.
+And I suppose hearing us on our new 1210.
 
 [01:15:32] Caller 23 (Nancy):  
 I've been listening to you for about three years. Three years. This is the first time I've ever wanted to call you because I just couldn't resist talking about mouse food.
@@ -1426,7 +1426,7 @@ Hi. Let me hit my remote control here and turn this radio off. How you doing, Ar
 Okay, where are you?
 
 [01:24:59] Caller 29:  
-From southeastern Connecticut, and I got to tell you that twelve ten a.m. is the greatest thing to happen to southern Connecticut. We can actually hear you now reliably. It's terrific.
+From southeastern Connecticut, and I got to tell you that 1210 AM is the greatest thing to happen to southern Connecticut. We can actually hear you now reliably. It's terrific.
 
 [01:25:08] Art Bell:  
 Well, then say
@@ -1606,7 +1606,7 @@ Hi. Yes, is this Art Bell?
 It is. Turn your radio off, please.
 
 [01:40:16] Caller 31:  
-Yes, sir. I just did. I'm a truck driver. I'm here in Tampa, Florida, and I'm listening to you on twelve ten.
+Yes, sir. I just did. I'm a truck driver. I'm here in Tampa, Florida, and I'm listening to you on 1210.
 
 [01:40:21] Art Bell:  
 No.
@@ -1654,13 +1654,13 @@ Yeah, and I'm listening to you on 1110, but I turned to 1210 just for the heck o
 And guess what?
 
 [01:44:17] Caller 32:  
-And I'm from. I grew up in New Jersey, so I listened to twelve ten news for the first 26 years of my life, and kind of neat that I turned on twelve ten and I didn't even realize I can get it here.
+And I'm from. I grew up in New Jersey, so I listened to 1210 news for the first 26 years of my life, and kind of neat that I turned on 1210 and I didn't even realize I can get it here.
 
 [01:44:32] Art Bell:  
 Well, as I well, it's an amazing signal. I grew up. Part of my early life was in a place called Media, Pennsylvania, outside Philadelphia. So sure, I used to listen to WCAU, and that's one of the reasons I've got a case of the heebie jeebies tonight because I guess you know that was one of those heroic radio stations of your childhood, and now here I am on it.
 
 [01:44:53] Caller 32:  
-Hey, you know, if I'm not mistaken, isn't that transmitter in New Jersey, in South Jersey, in Moorestown, the twelve ten?
+Hey, you know, if I'm not mistaken, isn't that transmitter in New Jersey, in South Jersey, in Moorestown, the 1210?
 
 [01:44:59] Art Bell:  
 You know, they. I seem to recall something about that.
@@ -1813,7 +1813,7 @@ All the way from Georgia, huh?
 That's right.
 
 [01:48:20] Art Bell:  
-All right. All out of Georgia. All right. Well, it's going to be easier to find out what Philadelphia does not cover. Twelve ten. We're still holding the line open for Philadelphia. WPHT-AM twelve ten. Love to hear from you.
+All right. All out of Georgia. All right. Well, it's going to be easier to find out what Philadelphia does not cover. 1210. We're still holding the line open for Philadelphia. WPHT-AM 1210. Love to hear from you.
 
 [01:50:32] Art Bell:  
 That's what it is-live talk radio in the nighttime, going who knows where. Art, you say that a poll revealed that 58% of men claim that they've slept with women they actively dislike? Well, I-I CNN said that, sir. I didn't. He goes on. Could these women actually be their wives? That's from Babs in St. Louis. Yeah, you might be onto something there.
@@ -1831,7 +1831,7 @@ Yes, sir. Where are you?
 Gloucester City, New Jersey, right across the river from Philly.
 
 [01:53:43] Art Bell:  
-All right. And hearing twelve ten like a bomb, I imagine.
+All right. And hearing 1210 like a bomb, I imagine.
 
 [01:53:46] Caller 34:  
 Like a bomb. Actually, it's the first time I ever heard you guys, and I've been enjoying the show.
@@ -2068,22 +2068,22 @@ Hi, hi, Art. Hello. East of the Rockies, this is Jeff from Dover, Delaware.
 Dover, Delaware.
 
 [02:02:24] Caller 37 (Jeff):  
-Of course, I've been listening to your earlier eight ninety and eleven hundred and all that. The signal fine. Just wanted to say thank you, WCAU, WPHT, whoever you are now. Thank you for broadcasting the show. So apparently
+Of course, I've been listening to your earlier 890 and 1100 and all that. The signal fine. Just wanted to say thank you, WCAU, WPHT, whoever you are now. Thank you for broadcasting the show. So apparently
 
 [02:02:40] Art Bell:  
 They come into Dover, Delaware fairly well,
 
 [02:02:43] Caller 37 (Jeff):  
-Especially well lately at night. Philly stations usually don't come down here because of the you know. I'm sure you know about the E skip, the E layer, and all that. Oh yes, and it just doesn't really you know it's it it fades more than it's steady, for some reason twelve ten tonight is coming in like really really big time. No fading at all. No no no not much noise.
+Especially well lately at night. Philly stations usually don't come down here because of the you know. I'm sure you know about the E skip, the E layer, and all that. Oh yes, and it just doesn't really you know it's it it fades more than it's steady, for some reason 1210 tonight is coming in like really really big time. No fading at all. No no no not much noise.
 
 [02:03:10] Art Bell:  
-Well, it is an amazing thing to me that so many people who have called tonight, listening now to twelve ten, have you know previously been listening to us at a great distance somewhere else, and boom, all of a sudden there we are.
+Well, it is an amazing thing to me that so many people who have called tonight, listening now to 1210, have you know previously been listening to us at a great distance somewhere else, and boom, all of a sudden there we are.
 
 [02:03:23] Caller 37 (Jeff):  
-And it's like the signal, especially from 890 Chicago. That's the one I usually tune into normally. WLS, right? And it's just twelve ten's making them look.
+And it's like the signal, especially from 890 Chicago. That's the one I usually tune into normally. WLS, right? And it's just 1210's making them look.
 
 [02:03:35] Art Bell:  
-Well, sure. I mean, twelve ten from Philadelphia to where you are to be like one hop, one E layer hop.
+Well, sure. I mean, 1210 from Philadelphia to where you are to be like one hop, one E layer hop.
 
 [02:03:41] Caller 37 (Jeff):  
 That's right. Okay, at least you know. Well, I digress. Let me get to the cat food thing.

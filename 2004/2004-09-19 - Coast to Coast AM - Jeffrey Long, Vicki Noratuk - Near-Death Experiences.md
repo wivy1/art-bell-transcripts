@@ -152,7 +152,7 @@ Music kind of sets the mood. You know, it really does. Music, and that's one thi
 Hi. Hi, Art. This is Tim from L.A. Listening to you on KFI.
 
 [00:25:03] Art Bell:  
-Yes, sir. The big one, six forty.
+Yes, sir. The big one, 640.
 
 [00:25:05] Caller 4 (Tim):  
 Big one. Yes. I'd like to know if you could upload the HAARP sound to your website because yesterday my girlfriend and I were listening to the sound, and she got really frisky. If you know what I mean.
@@ -284,7 +284,7 @@ Hi, Art. This is Mike.
 Hey, Mike.
 
 [00:29:52] Caller 7 (Mike):  
-Auburn, Washington, KVI AM five seventy.
+Auburn, Washington, KVI AM 570.
 
 [00:29:55] Art Bell:  
 Yes, sir.

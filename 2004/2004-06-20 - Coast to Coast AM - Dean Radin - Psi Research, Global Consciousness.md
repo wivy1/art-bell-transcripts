@@ -654,7 +654,7 @@ Oh you're welcome.
 Right. Take care. First-time caller line, you're on the air. Hello.
 
 [00:40:34] Caller 9:  
-Hello, Mr. Bell. Hi, I'm calling out of KONA six ten out of Kennewick. Enjoy your show. Been listening for about oh, about three or four months now.
+Hello, Mr. Bell. Hi, I'm calling out of KONA 610 out of Kennewick. Enjoy your show. Been listening for about oh, about three or four months now.
 
 [00:40:41] Art Bell:  
 Yes, sir.

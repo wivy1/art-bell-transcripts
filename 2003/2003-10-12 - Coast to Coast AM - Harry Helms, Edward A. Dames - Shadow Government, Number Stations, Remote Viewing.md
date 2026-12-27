@@ -319,13 +319,13 @@ Speculation had it that perhaps this was a Cuban jammer because there's a Spanis
 Right. No, that wouldn't make sense.
 
 [00:24:27] Harry Helms:  
-I use some very advanced listening equipment, and I was able to discover the signal was actually on eleven thirty six in between the channels on the AM band.
+I use some very advanced listening equipment, and I was able to discover the signal was actually on 1136 in between the channels on the AM band.
 
 [00:24:38] Art Bell:  
 That might account for the whistling.
 
 [00:24:40] Harry Helms:  
-That's right, because the signals were beating against that on eleven forty. What was even weirder was when I started listening closely to this and found out it was relaying stations in Nevada and Southern California.
+That's right, because the signals were beating against that on 1140. What was even weirder was when I started listening closely to this and found out it was relaying stations in Nevada and Southern California.
 
 [00:24:56] Art Bell:  
 What?

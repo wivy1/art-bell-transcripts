@@ -2462,7 +2462,7 @@ Mine? They're not mine. They're ours, my friend.
 [02:22:50] Caller 28 (Paul):  
 Yes, and I'm listening on CC Radio, of course.
 
-My stations I listen to would be the eleven ten and twelve ten. But I believe the crop circles are the poachers in the divine garden of souls. And Ed Dames has talked about this that we really are a crop of souls.
+My stations I listen to would be the 1110 and 1210. But I believe the crop circles are the poachers in the divine garden of souls. And Ed Dames has talked about this that we really are a crop of souls.
 
 [02:23:14] Art Bell:  
 Yeah. Oh yes, and many and others have as well. It's a fascinating theory. Poachers in the divine crop of souls, garden of souls, garden of souls. Well, and

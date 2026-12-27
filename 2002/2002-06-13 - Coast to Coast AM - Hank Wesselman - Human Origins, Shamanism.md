@@ -613,7 +613,7 @@ That's right.
 Uh huh. Wild stab there.
 
 [00:35:49] Caller 7 (T):  
-This is T on KFI AM six forty.
+This is T on KFI AM 640.
 
 [00:35:53] Art Bell:  
 Oh, what a monster!

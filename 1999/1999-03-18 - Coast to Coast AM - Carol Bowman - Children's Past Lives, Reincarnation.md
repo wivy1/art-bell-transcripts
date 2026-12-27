@@ -1598,7 +1598,7 @@ Good evening, Art. Good evening, Miss Bowman.
 Hi.
 
 [02:30:27] Caller 10 (Jake):  
-I've been studying these kind of things for about the last 25 years. I'm not quite a decade older than Art is, and you have said everything exactly on the money. These are things I've learned from various disciplines. Everything ties together. Indeed, from our scriptures, our Western scriptures, there was a great bowdlerization. Material was taken out, and one point I'd like to make is this: the flock of souls that seem to cling together throughout the years and the generations. I, when I was younger, coined the phrase for it: the karma kazi. It's a support group. By the way, this is Jake from Plantation, Florida, listening in on Charlotte eleven ten.
+I've been studying these kind of things for about the last 25 years. I'm not quite a decade older than Art is, and you have said everything exactly on the money. These are things I've learned from various disciplines. Everything ties together. Indeed, from our scriptures, our Western scriptures, there was a great bowdlerization. Material was taken out, and one point I'd like to make is this: the flock of souls that seem to cling together throughout the years and the generations. I, when I was younger, coined the phrase for it: the karma kazi. It's a support group. By the way, this is Jake from Plantation, Florida, listening in on Charlotte 1110.
 
 [02:31:22] Art Bell:  
 Oh yes.

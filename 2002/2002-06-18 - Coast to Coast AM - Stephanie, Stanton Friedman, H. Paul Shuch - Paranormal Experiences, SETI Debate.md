@@ -1237,7 +1237,7 @@ Even before.
 Yeah, 1946 when Jimmy Doolittle talked to the Swedish Defense Department. Nobody's seen a report of that about all the sightings, over 1,000 sightings of what they called ghost rockets before flying saucer.
 
 [01:19:52] H. Paul Shuch:  
-Well, from where I sit, Stan, in the shadow of WABC seven seventy, one of our network affiliates at the SETI League office, from where I sit, I see that an awful lot of misinformation has been presented. Oh yes, governance and that misinformation could very well be for the purposes of throwing us off the track. Now, yes,
+Well, from where I sit, Stan, in the shadow of WABC 770, one of our network affiliates at the SETI League office, from where I sit, I see that an awful lot of misinformation has been presented. Oh yes, governance and that misinformation could very well be for the purposes of throwing us off the track. Now, yes,
 
 [01:20:09] Art Bell:  
 But doctor, you just said what we don't know.

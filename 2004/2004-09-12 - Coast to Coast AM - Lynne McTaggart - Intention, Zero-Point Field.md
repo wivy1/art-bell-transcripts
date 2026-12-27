@@ -514,7 +514,7 @@ This is John in Naples, Florida.
 Uh huh.
 
 [00:34:42] Caller 11 (John):  
-WNOG twelve seventy.
+WNOG 1270.
 
 [00:34:44] Art Bell:  
 Yes, sir.

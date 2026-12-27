@@ -2687,7 +2687,7 @@ Good morning, Art.
 Good morning. You must be in a truck.
 
 [03:13:34] Caller 26:  
-Yeah, hey, how did you guess? Listening to you on seven eighty out of Reno.
+Yeah, hey, how did you guess? Listening to you on 780 out of Reno.
 
 [03:13:38] Art Bell:  
 Just a wag.

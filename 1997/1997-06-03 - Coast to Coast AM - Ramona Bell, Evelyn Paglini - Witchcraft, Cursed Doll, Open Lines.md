@@ -1541,13 +1541,13 @@ Yeah, that's the way it works. You know, people are reactive, and I do a lot of 
 East of the Rockies, you're on the air. Hello.
 
 [01:53:45] Caller 15 (Jim):  
-This is Jim, I'll let you know I'm in Tampa, but I can hear you on seven forty.
+This is Jim, I'll let you know I'm in Tampa, but I can hear you on 740.
 
 [01:53:50] Art Bell:  
-You're in Tampa, but you can hear me on seven forty.
+You're in Tampa, but you can hear me on 740.
 
 [01:53:53] Caller 15 (Jim):  
-Yeah, I do listen to the regular five seventy
+Yeah, I do listen to the regular 570
 
 [01:53:56] Art Bell:  
 on in Tampa. So, in other words, just to call in, you turned over to 740.
@@ -1571,7 +1571,7 @@ Except on the Saturday night rebroadcast.
 Yes.
 
 [01:54:09] Caller 15 (Jim):  
-Is seven forty going to be running in the last hour of your show? Because here they don't, except on the rebroadcast on Saturday.
+Is 740 going to be running in the last hour of your show? Because here they don't, except on the rebroadcast on Saturday.
 
 [01:54:18] Art Bell:  
 You know, I don't know. They're going to carry it seven days a week, and it looks like two to five, which means probably it's about to go off here in 10 minutes.
@@ -1694,13 +1694,13 @@ Well, I'm picking you up very, very loudly on WOAI
 San Antonio, Texas. Oh man, they are. That is such a big signal.
 
 [01:57:48] Caller 16:  
-Yeah, but I wanted to tell that that guy from who was listening on seven forty.
+Yeah, but I wanted to tell that that guy from who was listening on 740.
 
 [01:57:52] Art Bell:  
 Yes.
 
 [01:57:53] Caller 16:  
-Over wherever he's listening, turn over to twelve hundred because we're getting a really.
+Over wherever he's listening, turn over to 1200 because we're getting a really.
 
 [01:57:59] Art Bell:  
 Well, he yeah, but he doesn't need to. You don't understand. He's sitting right in the middle of a 50,000-watter in Orlando listening. He doesn't.
@@ -1718,7 +1718,7 @@ that called earlier.
 So you're saying he can
 
 [01:58:12] Caller 16:  
-seven forty.
+740.
 
 [01:58:13] Art Bell:  
 He can try that. Yeah. You know where else you might hear it? 890 WLS in Chicago.

@@ -1082,7 +1082,7 @@ No,
 No. So maybe a robin or a bluebird. That's fair enough.
 
 [01:37:49] Caller 12 (Phantom):  
-Yeah. Oh, and I forgot to mention, I listened to you on AM six thirty in Utah. Oh well,
+Yeah. Oh, and I forgot to mention, I listened to you on AM 630 in Utah. Oh well,
 
 [01:37:55] Art Bell:  
 That is so kind. Do you know the call letters?
@@ -1454,7 +1454,7 @@ Hello.
 Hello.
 
 [01:56:54] Caller 19:  
-Yes, I'm calling from WQTT twelve seventy here in Marysville, Ohio.
+Yes, I'm calling from WQTT 1270 here in Marysville, Ohio.
 
 [01:57:00] Art Bell:  
 That's the way to do it. Thank you,

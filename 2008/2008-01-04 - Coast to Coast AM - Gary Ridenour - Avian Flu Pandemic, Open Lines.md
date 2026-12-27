@@ -380,7 +380,7 @@ Exactly this. The reason why it's not just ideas that somebody doesn't want us t
 All right. All right. Your message is now clear. Like Pons and Fleischmann, for example. Cold fusion couldn't get it done here. Went to Europe. So that sort of thing does occur. A lot of scientific research that, for one reason or another, can't be done here is done there. Wasn't always the case in America. We used to be leaders in nearly everything. But a lot of it, including ideas, now has to go elsewhere. Wildcard line, you're on the air. Good morning.
 
 [00:31:58] Caller 11 (Tommy):  
-Hello, Art. This is Tommy from Seattle, KVI five seventy.
+Hello, Art. This is Tommy from Seattle, KVI 570.
 
 [00:32:02] Art Bell:  
 Yes, sir.

@@ -1956,7 +1956,7 @@ Art.
 Yes.
 
 [02:06:44] Caller 34 (Thomas):  
-It's Thomas, truck driver. Been picking up out of South Carolina and East Tennessee off of eleven hundred.
+It's Thomas, truck driver. Been picking up out of South Carolina and East Tennessee off of 1100.
 
 [02:06:50] Art Bell:  
 Well, I appreciate that, but we're holding this open right now for Connecticut.
@@ -2740,7 +2740,7 @@ Yeah.
 And every time you finish your drink, you've got to go over, and once you reach a certain level, they've got to say no.
 
 [02:30:00] Caller 47 (Clint):  
-Yeah, there you go. Another thing, I listen to you on eleven ten out of Omaha, Nebraska, up here, but it comes in real, real in and out sometimes. Do you know of a local affiliate up north here? Maybe I can pick you up a little better.
+Yeah, there you go. Another thing, I listen to you on 1110 out of Omaha, Nebraska, up here, but it comes in real, real in and out sometimes. Do you know of a local affiliate up north here? Maybe I can pick you up a little better.
 
 [02:30:12] Art Bell:  
 Well, where are you?
