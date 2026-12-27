@@ -1462,6 +1462,12 @@ I couldn't do it. Great God, Art.
 [01:41:16] Art Bell:  
 All right, fine.
 
+[01:41:18] Dannion Brinkley:  
+That's where I messed-
+
+[01:41:18] Art Bell:  
+I unders-
+
 [01:41:19] Dannion Brinkley:  
 That's where I messed up. So everybody, after you have the panoramic life review, no matter what you think, after you have the panoramic life review, and when you get to that point where you get a chance to forgive yourself, you better do it because it took me two more times to get there, Art. I had to do it two more times, and that's where I messed up the most.
 

@@ -623,7 +623,7 @@ Coming out of the hole and extending up into the sky.
 Oh,
 
 [00:27:16] Mel Waters:  
-It was like just-
+It was like just the-
 
 [00:27:18] Art Bell:  
 That is weird.

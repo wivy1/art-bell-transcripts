@@ -218,22 +218,22 @@ Yes, we do.
 You don't happen to have that handy, do you?
 
 [00:15:58] Robert Raith (recording):  
-I don't have it handy.
+I don't have it handy, no.
 
 [00:15:59] Art Bell (recording):  
 Oh, too bad.
 
 [00:16:01] Robert Raith (recording):  
-But we'll get it to you.
+But we'll get it to you. We'll get it to you, Art.
 
 [00:16:03] Art Bell (recording):  
 And I suppose that the good doctor, if I were to get him, would be from an undisclosed location.
 
 [00:16:11] Robert Raith (recording):  
-Yes, he would be. Mm-hmm.
+Yes, he would be.
 
 [00:16:13] Art Bell (recording):  
-And he's told you he's willing to come on the air and present this story exclusively on my program.
+Mm-hmm. And he's told you he's willing to come on the air and present this story exclusively on my program.
 
 [00:16:18] Robert Raith (recording):  
 Yes, absolutely. What happened was we were actually ready to go forward just after you announced

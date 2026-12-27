@@ -56,8 +56,14 @@ All right, there was the first segment I wanted to play you. Now, obviously the 
 
 Now, what I'm going to play for you when we come back from the break is the actual trek that we were making up the Great Pyramid. Now, what I am going to play for you, you're going to have to listen very carefully because it was a noisy environment. I went up inside the Great Pyramid, the Great Pyramid, going up to the King's Chamber where the sarcophagus is, the one I actually laid down in. That's a whole other story. But on the way up, it's a very long, hot, difficult trek with a lot of people. Zahi Hawass, the director of antiquities at Giza, was directly ahead of me, and I don't think he knew that I had the camcorder running. Now I was huffing and puffing, and you will hear me very much out of breath, along with everybody else that was making the climb. But Zahi is directly in front of me, and Zahi, when I first met him, of course, was an extremely cordial, extremely seemingly open man, a very even-tempered man, I might add, very even-tempered. You know, when I was in his office, it was all smiles, and he was just glad handing me, and seemed to be a very, very nice man. But I had the camcorder running as we were making the climb up inside the Great Pyramid to the King's Chamber, and you will hear Zahi if you listen very carefully. You will hear him saying things to the tourists that were in front of us, like "I am the director of Antiquities here. I'm the director of this whole place. Move, move." So listen very carefully and see if you're able to hear that. It comes now. This is again as we were climbing the Great Pyramid.
 
+[00:40:31] Zahi Hawass (recording):  
+Go ahead, please!
+
 [00:40:40] Zahi Hawass (recording):  
-I'm the director of this.
+I'm the director of this. I need everyone to take a side, a line, and go!
+
+[00:41:08] Zahi Hawass (recording):  
+I'm the director of this place.
 
 [00:41:22] Art Bell:  
 Well, anyway, that was it. That was Zahi directly in front of me, and you could hear me huffing and puffing. That was a real, very serious climb. But as Zahi climbed in front of me, he was getting very annoyed, very annoyed with the people in front of him. So I thought I would play that little audio clip, and here is one more. This particular clip, again with everybody huffing and puffing as we're marching all over the place, is right at the side of the Sphinx. At the side of the Sphinx, there is a large hole, which has gone down X number of meters that Bauval and Hancock. In fact, you will hear Zahi mention Bauval and Hancock, who think that Zahi is hiding something, and he mentions Bauval and Hancock, and this claim says there's absolutely, absolutely nothing down here. So here's that audio clip.
