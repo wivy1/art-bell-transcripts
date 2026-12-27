@@ -129,13 +129,13 @@ I understand. You know, my clients are the same way. What also freaks people out
 Well, let me ask you.
 
 [00:18:34] Cody Lundin:  
-Imagine.
+You can imagine.
 
 [00:18:35] Art Bell:  
-Yes, do you go along with that? In other words, Koppel said studies have shown that after a year, one in only one out of ten would be left alive.
+Yes, do you go along with that? In other words, Koppel said studies have shown that after a year, one in- only one out of 10 would be left alive.
 
 [00:18:46] Cody Lundin:  
-Well, I think common sense has shown that we don't know what the hell we're doing anymore on this planet. I see that all the time in my courses. You know, so what I mean by that is, we become disassociated with what it takes to live. We're an advanced quote-unquote civilization that doesn't know where to put the poop if the toilet doesn't work, that doesn't know how to feed ourselves, and that doesn't, you know, know where the water is coming short of out of the faucet in the wall. So, if you took a whole civilization and realized that most of these people in the civilization don't know how to get basic human needs met, would you call that an advanced society or not?
+Well, I think common sense has shown that we don't know what in the hell we're doing anymore on this planet. I see that all the time in my courses. You know, so what I mean by that is, we become disassociated with what it takes to live. We're an advanced quote-unquote civilization that doesn't know where to put the poop if the toilet doesn't work, that doesn't know how to feed ourselves, and that doesn't, you know, know where the water is coming short of out of the faucet in the wall. So, if you took a whole civilization and realized that most of these people in the civilization don't know how to get basic human needs met, would you call that an advanced society or not?
 
 [00:19:28] Art Bell:  
 No, not in the sense that you mean it, of course. We-

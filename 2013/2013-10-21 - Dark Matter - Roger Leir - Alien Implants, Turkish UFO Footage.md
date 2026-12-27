@@ -479,16 +479,34 @@ Yeah, you could dump all the money in the black budget projects in the world, an
 No idea.
 
 [01:21:30] Roger Leir:  
-No idea. No one. No one else has any idea either. But here it is, folks. You know, you look at it, you see it. You know, with new equipment, and these carbon nanotubes are then. You know, let's take a wire, for example, without any insulation on it, and you take the wire and you wrap two wires together, you know, and then you know you continue doing this until you have what a cable, and then you throw some insulation on it and you've got an insulated cable. So this is what we find with carbon nanotube technology in these objects. Now where do they go? They go with a pattern like a circuitry, and remember, we're looking under an electron microscope that's looking at this about seven hundred and fifty to eight eight nine hundred and fifty thousand times magnification, and they run into what we call orthorhombic crystals. I know that sounds tremendously complex, but it's not.
+No idea. No one. No one else has any idea either. But here it is, folks. You know, you look at it, you see it. You know, with new equipment, and these carbon nanotubes are then. You know, let's take a wire, for example, without any insulation on it, and you take the wire and you wrap two wires together, you know, and then you know you continue doing this until you have what a cable, and then you throw some insulation on it and you've got an insulated cable. So this is what we find with carbon nanotube technology in these objects. Now where do they go? They go with a pattern like a circuitry, and remember, we're looking under an electron microscope that's looking at this about 750 to eight- eight- 950,000 times magnification, and they run into what we call orthorhombic crystals. I know that sounds-
+
+[01:22:30] Art Bell:  
+Right.
+
+[01:22:30] Roger Leir:  
+Tremendously complex, but it's not.
 
 [01:22:32] Art Bell:  
 Way over my head.
 
 [01:22:34] Roger Leir:  
-It's very easy to explain. It's a crystal that's a rectangle, simple rectangle.
+It's very easy to explain. It's a crystal that's a rectangle. Simple-
+
+[01:22:41] Art Bell:  
+Okay.
+
+[01:22:42] Roger Leir:  
+Rectangle.
 
 [01:22:42] Art Bell:  
-All right. Here's a question for you. Here's a question for you, doctor. Do you have any knowledge of, or guesses even, how these various implants interact or associate with human biology?
+All right.
+
+[01:22:42] Roger Leir:  
+And these rectangles-
+
+[01:22:44] Art Bell:  
+Here's a question for you. Here's a question for you, doctor. Do you have any knowledge of, or guesses even, how these various implants interact or associate with human biology?
 
 [01:23:01] Roger Leir:  
 We have some idea. We used to think that they were being powered by the nervous system, as is UCLA now powering small motors to run servos in artificial prosthetic devices, but now we've kind of changed our opinion because we know that you can broadcast energy, and if you broadcast energy, for example, by use of a scalar wave, you can power these objects remotely. So let's just accept that as a possibility. The next thing, in reference to your question of how it's used in the human body, obviously these things we know are being used to relay information of some kind of data, a data pattern.

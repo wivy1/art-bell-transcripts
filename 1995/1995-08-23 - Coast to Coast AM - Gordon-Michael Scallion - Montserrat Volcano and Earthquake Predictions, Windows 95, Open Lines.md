@@ -1067,7 +1067,13 @@ Okay.
 And what he's done is just picked some large areas where earthquakes occur frequently of that magnitude, and probably just the statistics have worked out that he's lucked out so far.
 
 [01:53:06] Art Bell:  
-Well, that may be, but over a period of say 10 years, his accuracy rating is 86 or 7 percent, something like that. And I, you know, you can say good guesses, and I've thought about that. And sure, you can predict things are going to occur in the Ring of Fire, and they definitely will. But when-
+Well, that may be, but over a period of say 10 years, his accuracy rating is 86 or 7%, something like that. And I, you know, you can say good guesses, and I've thought about that.
+
+[01:53:17] Caller 19 (Ed):  
+Mm-hmm.
+
+[01:53:17] Art Bell:  
+And sure, you can predict things are going to occur in the Ring of Fire, and they definitely will. But when-
 
 [01:53:23] Caller 19 (Ed):  
 Well, that's essentially what-
