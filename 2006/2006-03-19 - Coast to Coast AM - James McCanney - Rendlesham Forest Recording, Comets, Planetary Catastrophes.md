@@ -1345,13 +1345,19 @@ Yeah, and what is amazing is why astronomers are so adamant about denying that t
 I don't get it. I mean, there are some that are in relatively short orbits. I guess to bring them back around that we know about those, but then there's some in very long ones that we don't know a thing about yet, right?
 
 [01:32:59] James McCanney:  
-Right. Well, the object Sedna is in an orbit which brings it the closest distance is three times the distance to Pluto, and then it goes out to something like 87 times the distance to Pluto. And I'm talking
+Right. Well, the object Sedna is in an orbit which brings it the closest distance is three times the distance to Pluto, and then it goes out to something like 87 times the distance to Pluto. And, um-
 
 [01:33:12] Art Bell:  
-About a complete intruder, though.
+I'm talking about a complete intruder, though.
 
 [01:33:14] James McCanney:  
-Right. That's just an example.
+Right.
+
+[01:33:15] Art Bell:  
+Sedna's interest-
+
+[01:33:15] James McCanney:  
+Well, that's just an example. I mean-
 
 [01:33:16] Art Bell:  
 Yeah, it is.

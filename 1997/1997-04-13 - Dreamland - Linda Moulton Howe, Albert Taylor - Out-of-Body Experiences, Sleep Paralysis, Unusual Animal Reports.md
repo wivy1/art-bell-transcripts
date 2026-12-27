@@ -598,10 +598,16 @@ Isn't that the same sort of thing? I know a lot of the religious people are goin
 Well, yeah, I guess that you know when I said that prayer in the past when I was a child, basically it was because of some kind of fearful thing about sleep. Because we say I pray the Lord my soul to take. You know, if I should die before I wake.
 
 [01:07:23] Art Bell:  
-Well, better he should get it than the other
+Well, better he should get it than the other guy. Right?
 
-[01:07:25] Albert Taylor:  
-Guys. Right. He's going to get it anyway. That that particular prayer I think kind of comes from fear. But see, you don't have to necessarily. In my case, and a lot of other people and students that I've had, you don't have to pray at all. I mean, I recommend prayer. Don't get me wrong, but you don't have to do it to pray for protection because you are protected. No matter if you pray for it not. As a matter of fact, what you are doing is you're a child going out into a schoolyard and there is a teacher or a guide if you want to call it. They're looking after you. No matter even if you try to hurt yourself, there's someone there to help you.
+[01:07:27] Albert Taylor:  
+He's going to get it anyway.
+
+[01:07:31] Art Bell:  
+I hope so.
+
+[01:07:31] Albert Taylor:  
+But that's- you know, that that particular prayer I think kind of comes from fear. But see, you don't have to necessarily. In my case, and a lot of other people and students that I've had, you don't have to pray at all. I mean, I recommend prayer. Don't get me wrong, but you don't have to do it to pray for protection because you are protected. No matter if you pray for it not. As a matter of fact, what you are doing is you're a child going out into a schoolyard and there is a teacher or a guide if you want to call it. They're looking after you. No matter even if you try to hurt yourself, there's someone there to help you.
 
 [01:08:05] Art Bell:  
 Well, having said that, before the top of the hour, we never. You know, I'm coming back to it. I said, did you ever have a bad experience? And you said yes. And you said, but it was my own fault. So tell us about that, please.
@@ -871,13 +877,13 @@ I see. Now there is no chance. I pass this on from my wife, who's listening in t
 Mm-hmm.
 
 [01:18:57] Art Bell:  
-And it's And what
+And it's-
 
 [01:18:59] Albert Taylor:  
-A wonderful lady she
+And a wonderful lady she is.
 
 [01:19:00] Art Bell:  
-Is. She is. It may seem a silly question, but it is an interesting one. While you are out traveling,
+She is. It may seem a silly question, but it is an interesting one. While you are out traveling,
 
 [01:19:06] Albert Taylor:  
 Uh-huh.

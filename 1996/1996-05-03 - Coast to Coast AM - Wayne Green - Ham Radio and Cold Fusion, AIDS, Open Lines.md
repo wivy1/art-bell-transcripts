@@ -3832,16 +3832,13 @@ Yeah, how you doing?
 Yeah, I'm doing fine. Turn your radio off.
 
 [02:48:55] Caller 27:  
-Turn my radio
+Turn my radio off?
 
 [02:48:56] Art Bell:  
-Off. Turn your radio off.
+Turn your radio off.
 
 [02:48:58] Caller 27:  
-Yeah, okay. Yeah,
-
-[02:48:59] Caller 27:  
-I'm doing fine.
+Uh, okay.
 
 [02:49:00] Art Bell:  
 All right.
@@ -3862,13 +3859,19 @@ All right. What's on your mind?
 I was gonna call about the occult.
 
 [02:49:13] Art Bell:  
-The occult. You heard the little story I read. What do you want to say about the occult? You want a ticket? No, I
+The occult. You heard the little story I read. What do you want to say about the occult?
 
 [02:49:22] Caller 27:  
-Didn't hear the story you
+Um.
+
+[02:49:22] Art Bell:  
+You want a ticket to-
+
+[02:49:23] Caller 27:  
+No, I didn't hear the story you read.
 
 [02:49:24] Art Bell:  
-Read. You didn't. Well, it's it involves some boys in San Luis Obispo who tortured, raped, and murdered a 15-year-old girl so they might get a ticket to hell.
+You didn't. Well, it's it involves some boys in San Luis Obispo who tortured, raped, and murdered a 15-year-old girl so they might get a ticket to hell.
 
 [02:49:34] Caller 27:  
 Well, that's Satanism.
@@ -3889,10 +3892,16 @@ Yeah, part of it.
 Mm-hmm. Are you into this sort of thing?
 
 [02:49:48] Caller 27:  
-Well, I would.
+Well, I was.
 
 [02:49:50] Art Bell:  
-You were. Yeah. Do you torture and murder anybody?
+You were.
+
+[02:49:52] Caller 27:  
+Yeah.
+
+[02:49:53] Art Bell:  
+Do you torture and murder anybody?
 
 [02:49:54] Caller 27:  
 No, I didn't torture or murder anybody.
@@ -3901,10 +3910,10 @@ No, I didn't torture or murder anybody.
 That's good point for you.
 
 [02:49:58] Caller 27:  
-But I did cast a spell one
+But I did cast a spell one time.
 
 [02:50:01] Art Bell:  
-Time. On on a person.
+On on a person?
 
 [02:50:04] Caller 27:  
 Yep.
@@ -3934,10 +3943,10 @@ Well, then why didn't you get her?
 But I backed down.
 
 [02:50:24] Art Bell:  
-You backed down. She came after you with glassy eyes, staring into the distance, wanting your body, and you turned her down. Is that right? Yeah,
+You backed down. She came after you with glassy eyes, staring into the distance, wanting your body, and you turned her down. Is that right?
 
 [02:50:33] Caller 27:  
-Pretty much.
+Yeah, pretty much.
 
 [02:50:34] Art Bell:  
 All right. Well, I don't know what to say about that. I don't believe it works. If it did, I would have tried it my- Does it work? Does anybody know? Can you cast a spell and get somebody? Hmm? West of the Rockies, you're on the air. Hi.

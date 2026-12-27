@@ -776,22 +776,28 @@ Yeah, in principle. Also, the force of a hydrogen bomb is unlimited. Many people
 No, see, I didn't know that. I've never heard that.
 
 [01:53:34] Michio Kaku:  
-Yeah, there's a ceiling with regards to uranium bombs. There's only so much energy you can get out of a uranium bomb, like Hiroshima or Nagasaki. But a hydrogen bomb has no limit, and hydrogen bombs are based on stages, and you simply pack stages one after the other, and you could blow the whole planet apart. Of course, the Pentagon is not interested in doing this. The Russians sent the world's record by detonating a bomb that was about something like 80 megatons.
+Yeah, there's a ceiling with regards to uranium bombs. There's only so much energy you can get out of a uranium bomb, like Hiroshima or Nagasaki. But a hydrogen bomb has no limit, and hydrogen bombs are based on stages, and you simply pack stages one after the other, and you could blow the whole planet apart.
+
+[01:53:51] Art Bell:  
+Really?
+
+[01:53:51] Michio Kaku:  
+Of course, the Pentagon is not interested in doing this. The Russians sent the world's record by detonating a bomb that was about something like 80 megatons.
 
 [01:54:01] Art Bell:  
 80 or 100 megatons. I remember that.
 
 [01:54:03] Michio Kaku:  
-Yeah, that's right. That was the biggest bomb ever detonated. And then the question came: you know, how far could they go? And the answer is, they could go on forever. It's unlimited. However, militarily, it's useless because you simply make a big hole and lots of fallout, and it has no military advantage. It's just basically a threat to beat your chest and to scare the enemy, but it has no practical application. But yeah, the hydrogen bombs have basically no limit to their
+Yeah, that's right. That was the biggest bomb ever detonated. And then the question came: you know, how far could they go? And the answer is, they could go on forever. It's unlimited. However, militarily, it's useless because you simply make a big hole and lots of fallout, and it has no military advantage. It's just basically a threat to beat your chest and to scare the enemy, but it has no practical application. But yeah, the hydrogen bombs have basically no limit to their power.
 
 [01:54:31] Art Bell:  
-Power. No limit.
+No limit?
 
 [01:54:32] Michio Kaku:  
-No,
+No limit.
 
 [01:54:32] Art Bell:  
-No. I don't know a lot about how to construct a hydrogen bomb, but without giving away anything important, what is it you do to continually make it larger? You said you add stages.
+Um, I don't know a lot about how to construct a hydrogen bomb, but without giving away anything important, what is it you do to continually make it larger? You said you add stages.
 
 [01:54:43] Michio Kaku:  
 That's right. A hydrogen bomb is built like a watch these days. Many stages are put together, where you have fission, fusion, fission, setting off each other in different stages.
@@ -800,7 +806,7 @@ That's right. A hydrogen bomb is built like a watch these days. Many stages are 
 Right.
 
 [01:54:54] Michio Kaku:  
-And we have computer programs that track the shock wave microsecond by microsecond as it evolves. Right. And then lithium deuteride is the active ingredient that you want to detonate. That's what makes hydrogen bombs go.
+And we have computer programs that track the shock wave microsecond by microsecond as it evolves. And then lithium deuteride is the active ingredient that you want to detonate. That's what makes hydrogen bombs go.
 
 [01:55:10] Art Bell:  
 Right.

@@ -202,10 +202,10 @@ So, they viewed you as uncooperative, at the very least, and full of information
 Yeah, they beat me up twice. They damaged my spine, my kidney, and right now, even right now, the doctors here in America, I'm lucky to be in America. They're trying to help me Now I feel much better, much better. I have two doctors who take care of my health. So and now you can imagine how I feel or the people like me feel right now. Seeing the former agents of KGB, not only former but the present day agents of KGB here in America, and I see them sometimes, elegant, speaking fluently English, and driving wonderful, very expensive cars. They have they're buying their lands and their houses here, and the you know they're getting the red carpet treatment here in America. Red carpet and the people, even Americans, they very easily forgot how many lives were broken by these guys. Now they are looking very attractive. They are businessmen, and they are very polite, smiling. Their English is perfect, but and the people just forgot. It's the you know, it hurts me very deeply.
 
 [00:28:10] Art Bell:  
-What is it like now to live in Moscow? We hear so many stories about life now in Moscow and Russia. What is it like? How it
+What is it like now to live in Moscow? We hear so many stories about life now in Moscow and Russia. What is it like? How-
 
-[00:28:22] Luba Brezhneva:  
-Depends. It depends if you are wealthier, you have one lifestyle. If you are poor, it's absolutely different.
+[00:28:21] Luba Brezhneva:  
+It depends. It depends if you are wealthier, you have one lifestyle. If you are poor, it's absolutely different.
 
 [00:28:28] Art Bell:  
 Well, let let us talk about poor because I guess there are very few, very few rich and many poor.
@@ -767,13 +767,19 @@ On speakerphone.
 Where are you?
 
 [01:09:17] Caller 6:  
-Oh, in Kansas. Kansas. No, you know I forgot my teeth.
+Oh, in Kansas.
+
+[01:09:20] Art Bell:  
+Kansas.
+
+[01:09:20] Caller 6:  
+No, you know I forgot my teeth.
 
 [01:09:23] Art Bell:  
-All right. Well, we'll just move on then. No teeth, no call. West of the Rockies, you're on the air. Hello,
+All right. Well, we'll just move on then. No teeth, no call. West of the Rockies, you're on the air.
 
 [01:09:28] Caller 7:  
-I'm listening in Portland, Oregon.
+Hello, I'm listening in Portland, Oregon.
 
 [01:09:30] Art Bell:  
 Yes.
@@ -1096,7 +1102,7 @@ You may be right. You may be right. Well, thank you for having me on, Art.
 Thank you, and take care. I'll say again what I said earlier, and I think this is key. We have a good man who cannot win, and a bad man who can win, and that's the way I see all of this shaping up. I think it's going to be a lot closer than it is right now. That is a natural thing as we get closer to election day. But unless something really radically changes, and by the way, I do have a little idea of what that could be, then I think we'll get four more years of Bill Clinton. That's what I think, and I think all of us individually, collectively, we're the ones who will bring or hold away God's wrath.
 
 [01:42:48] Art Bell:  
-Good morning, everybody. It's good to be here. I'm Art Bell, and I'll just leave that last article at that. That's Wall Street Journal, and the Democrats are training their people how to call talk radio, and the advice seems to be deflect, deny, evade, and act stupid. Well, that shouldn't be hard for many of my callers of that persuasion. That's what they do. I've noticed that for years. When losing an argument, change the subject. You can tell the ones that have gone through this training course, can't you? Doc is perhaps the prime example, followed by Charlie, and then a long list of others. Art advertising integrity. Please explain to me why you advertised L'Aprina Liquid Aspirin long before you tested it. Well, how do you know that's right? You're wrong. I don't put anything on the air without testing it. And what I used L'Aprina first for, long before I advertised it, actually, was my back. I have a terrible back, and it worked moderately well on that. I have a, you know, a deep problem with two discs in the lower part of my back, and have had for years. It's my cross to bear, and I noted that it worked on that, and that's when I began advertising it. Then I did not use it again because I didn't have an owie until I destroyed my thumb. So that's your answer. I don't advertise anything without trying it. That's it. Period. I don't do it. And this, dear Art, regarding the polls showing Clinton ahead of Dole, I saw one just tonight showed Clinton twenty-three points ahead of Dole, and in the three key states, the figures were New York, Clinton twenty-four points ahead; California, twenty-three points ahead; Florida, thirteen points ahead. Obviously, people would rather have Clinton than Dole under any circumstances. Maybe people are tired of conservatives. Period. Now, bear in mind this is signed liberal Sue in Illinois, but the figures I think are roughly accurate, and they reflect something totally frightening. I mean, to me, completely and utterly frightening. How can the guy bounce back again after what we're seeing going on right now in Washington? I mean, some of this stuff really is scary, but it doesn't seem to bother the American public. These are not just Democrat polls; these are polls of the American people. It's the damnedest thing I've ever seen. Anyway, to the phones we go. Open lines. Anything you want to talk about is fair game. That's the way it works on this program, and you never know what's coming. Here it comes. East of the Rockies, you're on the air. Hello.
+Good morning, everybody. It's good to be here. I'm Art Bell, and I'll just leave that last article at that. That's Wall Street Journal, and the Democrats are training their people how to call talk radio, and the advice seems to be deflect, deny, evade, and act stupid. Well, that shouldn't be hard for many of my callers of that persuasion. That's what they do. I've noticed that for years. When losing an argument, change the subject. You can tell the ones that have gone through this training course, can't you? Doc is perhaps the prime example, followed by Charlie, and then a long list of others. Art advertising integrity. Please explain to me why you advertised L'Aprina Liquid Aspirin long before you tested it. Well, how do you know that's right? You're wrong. I don't put anything on the air without testing it. And what I used L'Aprina first for, long before I advertised it, actually, was my back. I have a terrible back, and it worked moderately well on that. I have a, you know, a deep problem with two discs in the lower part of my back, and have had for years. It's my cross to bear, and I noted that it worked on that, and that's when I began advertising it. Then I did not use it again because I didn't have an owie until I destroyed my thumb. So that's your answer. I don't advertise anything without trying it. That's it. Period. I don't do it. And this: "Dear Art, regarding the polls showing Clinton ahead of Dole, I saw one just tonight showed Clinton twenty-three points ahead of Dole, and in the three key states, the figures were New York, Clinton twenty-four points ahead; California, twenty-three points ahead; Florida, thirteen points ahead. Obviously, people would rather have Clinton than Dole under any circumstances. Maybe people are tired of conservatives. Period." Now, bear in mind this is signed liberal Sue in Illinois, but the figures I think are roughly accurate, and they reflect something totally frightening. I mean, to me, completely and utterly frightening. How can the guy bounce back again after what we're seeing going on right now in Washington? I mean, some of this stuff really is scary, but it doesn't seem to bother the American public. These are not just Democrat polls; these are polls of the American people. It's the damnedest thing I've ever seen. Anyway, to the phones we go. Open lines. Anything you want to talk about is fair game. That's the way it works on this program, and you never know what's coming. Here it comes. East of the Rockies, you're on the air. Hello.
 
 [01:45:53] Caller 14 (Mike):  
 Well, good evening, Mr. Bell.
@@ -1774,19 +1780,28 @@ Oh, Dan, you got to speak up.
 Okay.
 
 [02:22:02] Art Bell:  
-All right, go ahead. On
+All right, go ahead.
 
-[02:22:05] Caller 26 (Dan):  
-Getting a Republican elected this year.
+[02:22:04] Caller 26 (Dan):  
+On getting a Republican elected this year.
 
 [02:22:08] Art Bell:  
 Yes.
 
 [02:22:09] Caller 26 (Dan):  
-Yeah, I figure a show like yours is what we need for him to get on there, and I also believe you know he needs to come out and cut himself away from all the issues going on. You know, like you know, make his statement about the FBI files, about Travelgate, about Whitewater, and everything, and then get to the real issues, you know, and just get away from all that, you know, and then finally, you know, probably shoot Duke. But for independent, I figure, you know, the only independent I could see would really help if we get him to go independent would be Colin Powell.
+Yeah, I figure a show like yours is what we need for him to get on there, and I also believe you know he needs to come out and cut himself away from all the issues going on. You know, like you know, make his statement about the FBI files, about Travelgate, about Whitewater, and everything, and then get to the real issues, you know, and just get away from all that.
 
-[02:22:53] Caller 26 (Dan):  
-Colin Powell. Yeah.
+[02:22:39] Art Bell:  
+Hmm.
+
+[02:22:39] Caller 26 (Dan):  
+You know, and then finally, you know, probably shoot Duke. But for independent, I figure, you know, the only independent I could see would really help if we get him to go independent would be Colin Powell.
+
+[02:22:53] Art Bell:  
+Colin Powell.
+
+[02:22:54] Caller 26 (Dan):  
+Yeah.
 
 [02:22:55] Art Bell:  
 Colin Powell, indeed, if he were to run, which he has squarely said he is not going to, would have a chance of being a viable independent candidate that I could support. Maybe. I mean, did we ever really learn enough about Colin Powell? But viability is not a trivial issue. I mean, Powell is viable. Survey after survey has shown he's the only one who might be able to beat both of them. So if he were to run, I would be forced to investigate and look very carefully at Mr. Powell. So that that would be a maybe, depending on what he was all about. Will we ever know? I'll be back.
@@ -1877,7 +1892,10 @@ Well, I wish I felt the way you did. At least do. At least you've got sort of a.
 Very much so.
 
 [02:33:37] Art Bell:  
-Maybe I will. Happened before.
+Maybe I will.
+
+[02:33:38] Caller 28:  
+Happened before.
 
 [02:33:38] Art Bell:  
 Maybe I. Well, that's right. Miracles happen.
@@ -1886,7 +1904,13 @@ Maybe I. Well, that's right. Miracles happen.
 Yes.
 
 [02:33:41] Art Bell:  
-All right. Thank you. Good show. Take care. Thank you. Take care. I just I feel this intense need to come on and tell you not what I hope, but what I think and what I observe. And so that's what I'm doing. West of the Rockies, you're on the air.
+All right. Thank you.
+
+[02:33:42] Caller 28:  
+Good show. Good to talk to you.
+
+[02:33:43] Art Bell:  
+Yep. Thank you. Take care. I just I feel this intense need to come on and tell you not what I hope, but what I think and what I observe. And so that's what I'm doing. West of the Rockies, you're on the air.
 
 [02:34:05] Caller 29 (Doctor Democrat):  
 Doctor Democrat.
