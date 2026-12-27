@@ -140,16 +140,28 @@ And this is the kachina. Now there are families of kachinas. There are animal ka
 Okay.
 
 [00:26:57] Robert Morning Sky:  
-Years ago, I was presenting a lecture at one of the universities here in Arizona, I was presenting the stories, the mythology, the legends, the cosmology behind these figures, and it was specifically geared towards the family of Star Kachinas. I had, for example, a figure known as Iwiro, who is known as he has a black and white face. Sohu, who has a yellow face, and then there were several different Star Kachinas. And as I was explaining each one, the audience, again not versed in the Hopi names and in the cosmology, they said, "Well, which one of the Star Kachinas are you talking about? Is that the yellow paws starcucina? Is that the black and white paws starcucina?" And the figure even back then that I was talking about is Nangasohu, who represents a long-tailed star. As a matter of fact, the longest-tailed star in all of the starcucina family. He is remarkable because one, he has a blue face with an enormous four-pointed star right emblazoned on the front of the face of the cucina. The headdress that this cucina wears is astounding. It's enormous. It's like those war bonnets that you see in the old movies, and it trails all the way down to the floor. Nangasohu is properly referred to in the Hopi world as the Chasing Star or even the Meteor Kachina. However, in the lecture, I pointed to this Cachina as a what I was suggesting at that time, as I am now, a participant in prophecies, and I referred to him as the Blue Pause Star Kachina. Ah, I've got you. Okay. I came on your program, and I have to say that in my excitement to talk about the prophecies, I did not afford the audience an opportunity, the explanation, and I referred to this as the Blue Star Kachina. I've been doing this for 30 years now. I have to tell you, when I presented this lecture, actually it was about 25 years ago.
+Years ago, I was presenting a lecture at one of the universities here in Arizona, I was presenting the stories, the mythology, the legends, the cosmology behind these figures, and it was specifically geared towards the family of Star Kachinas. I had, for example, a figure known as Iwiro, who is known as- he has a black and white face. Sohu, who has a yellow face, and then there were several different Star Kachinas. And as I was explaining each one, the audience, again not versed in the Hopi names and in the cosmology, they said, "Well, which one of the Star Kachinas are you talking about? Is it the yellow, pause, Star Kachina? Is it the black and white, pause, Star Kachina?" And the figure even back then that I was talking about is Nangasohu, who represents a long-tailed star. As a matter of fact, the longest-tailed star in all of the Star Kachina family. He is remarkable because one, he has a blue face with an enormous four-pointed star right emblazoned on the front of the face of the kachina. The headdress that this kachina wears is astounding. It's enormous. It's like those war bonnets that you see in the old movies, and it trails all the way down to the floor. Nangasohu is properly referred to in the Hopi world as the Chasing Star or even the Meteor Kachina. However, in the lecture, I pointed to this Kachina as a- what I was suggesting at that time, as I am now, a participant in prophecies, and I referred to him as the Blue, pause, Star Kachina.
+
+[00:28:55] Art Bell:  
+Ah, I've got you.
+
+[00:28:56] Robert Morning Sky:  
+Okay? I came on your program, and I have to say that in my excitement to talk about the prophecies, I did not afford the audience an opportunity, the explanation, and I referred to this as the Blue Star Kachina. I've been doing this for 30 years now. I have to tell you, when I presented this lecture, actually it was about 25 years ago.
 
 [00:29:18] Art Bell:  
 Right.
 
 [00:29:18] Robert Morning Sky:  
-I had several elders and some Hopi political elders, some councilmen, who came to me and said, "You can't do that. You are misrepresenting. You've made a mistake." I explained to them, but I also understood that in simplifying the descriptive term, I may have conveyed a misimpression. So I got to be honest. I caught a lot of stuff. I caught flak from some Hopi because I had referred to this as the Blue Paw Star Kachina. And wouldn't you know, a faculty member wrote an article that ended up in one of the newspapers. I was quoted, and of course I, I suffer the brunt of the. I know how
+I had several elders and some Hopi political elders, some councilmen, who came to me and said, "You can't do that. You are misrepresenting. You've made a mistake." I explained to them, but I also understood that in simplifying the descriptive term, I may have conveyed a misimpression.
+
+[00:29:40] Art Bell:  
+Mm-hmm.
+
+[00:29:40] Robert Morning Sky:  
+So I got to be honest. I caught a lot of stuff. I caught flak from some Hopi because I had referred to this as the Blue, pause, Star Kachina. And wouldn't you know, a faculty member wrote an article that ended up in one of the newspapers. I was quoted, and of course I, I suffer the brunt of the-
 
 [00:30:03] Art Bell:  
-I know how that goes.
+I know how, I know how that goes.
 
 [00:30:04] Robert Morning Sky:  
 Oh yeah.
