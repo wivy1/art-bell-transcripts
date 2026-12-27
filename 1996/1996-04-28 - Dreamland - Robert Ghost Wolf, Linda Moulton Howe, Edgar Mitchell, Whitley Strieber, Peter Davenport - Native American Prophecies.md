@@ -1016,13 +1016,25 @@ Hi, Mark.
 I want to turn my radio down here.
 
 [01:34:38] Art Bell:  
-Turn it off all the way. Turn it off.
+Turn it off all the way.
 
-[01:34:40] Caller 7 (Mark):  
-Okay, Robert. Yeah. You mentioned my my remote control here. Okay, there we go. Robert, you mentioned that the Hopi elders believe that the summit height Yucutaki is their Blue Star Kachina. Now, is there now there is another Hopi Apache Native American, a Robert Morning Sky, who believes that Hale-Bopp could possibly be the Blue Star.
+[01:34:39] Caller 7 (Mark):  
+Turn it all- Okay, Robert.
+
+[01:34:41] Robert Ghost Wolf:  
+Yeah.
+
+[01:34:42] Caller 7 (Mark):  
+You mentioned- my, my remote control here. Okay, there we go. Robert, you mentioned that the Hopi elders believe that the comet Hyakutake is their Blue Star Kachina. Now, is there now there is another Hopi Apache Native American, a Robert Morning Sky, who believes that Hale-Bopp could possibly be the Blue Star.
 
 [01:35:07] Robert Ghost Wolf:  
-You're talking about the Red Kachina. I'm talking about the Blue Star. I know that it is what they refer to as the Blue Kachina.
+You're talking about the Red Kachina?
+
+[01:35:10] Caller 7 (Mark):  
+I'm talking about the Blue Star.
+
+[01:35:10] Robert Ghost Wolf:  
+Red comet. I know that it is what they refer to as the Blue Kachina.
 
 [01:35:16] Caller 7 (Mark):  
 Do you know a Robert Morning Sky?
@@ -1037,13 +1049,10 @@ Do you know his work or?
 No, I'm not that familiar with his work.
 
 [01:35:26] Caller 7 (Mark):  
-Okay, I'd like to also mention that the Blue Star Kachinas also appear in pairs. And would it be safe to say that while Hayu Katakii was buzzing through the Dippers, Hill Bob could be seen in Sagittarius?
+Okay, I'd like to also mention that the Blue Star Kachinas also appear in pairs. And would it be safe to say that while Hyakutake was buzzing through the Dippers, Hale-Bopp could be seen in Sagittarius?
 
 [01:35:40] Robert Ghost Wolf:  
-Correct.
-
-[01:35:43] Art Bell:  
-You are correct.
+Correct. You are correct.
 
 [01:35:44] Art Bell:  
 All right. So, you believe though that Hyakutake was the Blue Kachina?

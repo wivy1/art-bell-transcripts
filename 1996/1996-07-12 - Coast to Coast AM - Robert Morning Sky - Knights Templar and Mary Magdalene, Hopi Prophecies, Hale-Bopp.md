@@ -625,37 +625,37 @@ And again, not being someone who has any official status or position, I don't ha
 Yes,
 
 [01:00:12] Robert Morning Sky:  
-You know I found it quite an interesting paradox or contradiction because here I'm denied any status or position within my own tribe and I'm not petitioning or asking for that. I can live quite well with that, you know, fate. But to be then invited by other elders to stand with them and address this, I was very, very proud. What obviously I was not able to attend the conference. I was very disappointed. But what I would say is that by and large, those individuals, the elders who
-
-[01:00:43] Caller 6 (Richard):  
-Are holding the star knowledge, One of the things I have discovered after the fact is that they did not attend the conference. That they themselves have had some difficulties. In fact, one of the elders who did speak at the conference, I was called just last week
-
-[01:00:57] Robert Morning Sky:  
-And was advised that he is missing. Oh,
+You know I found it quite an interesting paradox or contradiction because here I'm denied any status or position within my own tribe and I'm not petitioning or asking for that. I can live quite well with that, you know, fate. But to be then invited by other elders to stand with them and address this, I was very, very proud. What obviously I was not able to attend the conference. I was very disappointed. But what I would say is that by and large, those individuals, the elders who are holding the star knowledge, one of the things I have discovered after the fact is that they did not attend the conference. That they themselves have had some difficulties. In fact, one of the elders who did speak at the conference, I was called just last week and was advised that he is missing. He is not-
 
 [01:01:00] Art Bell:  
-I'm sorry. Sorry to hear that. But again, Robert, to concentrate on my question, their reaction to your information.
+Oh, I'm sorry. Sorry to hear that. But again, Robert, to concentrate on my question-
+
+[01:01:05] Robert Morning Sky:  
+Uh-huh.
+
+[01:01:05] Art Bell:  
+Their reaction to your information.
 
 [01:01:09] Robert Morning Sky:  
-Off the record, when we are on the you know the back country of the reservation or behind the things that the pow wow, they're very supportive. On the record, in front of the public eye, in front of the media.
+Off the record, when we are on the you know the back country of the reservation or behind the scenes at the powwow, they're very supportive. On the record, in front of the public eye, in front of the media.
 
 [01:01:22] Art Bell:  
 Wouldn't touch it with a ten foot pole.
 
-[01:01:24] Caller 6 (Richard):  
+[01:01:24] Robert Morning Sky:  
 That's correct.
 
 [01:01:25] Art Bell:  
-That's kind of what
+Uh-huh. That's kind of what I-
 
 [01:01:26] Robert Morning Sky:  
-It. Can I understand the position?
+And I understand the position. And so I-
 
 [01:01:27] Art Bell:  
-And so I'm
+All right.
 
-[01:01:28] Caller 6 (Richard):  
-Not offended by their position.
+[01:01:28] Robert Morning Sky:  
+I'm not offended by their position at all.
 
 [01:01:29] Art Bell:  
 All right. All right. West of the Rockies, you're on the air with Robert Morning Sky. Hello.
