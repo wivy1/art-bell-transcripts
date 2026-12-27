@@ -914,10 +914,16 @@ Come on now, I need your help on this vote. It's obvious the evil Gilmour forces
 Hi.
 
 [01:05:33] Art Bell:  
-Hi. All right. All right. Okay.
+Hi.
+
+[01:05:33] Scott Mandelker:  
+Here.
+
+[01:05:34] Art Bell:  
+All right. All right, Doctor-
 
 [01:05:35] David Wilcock:  
-I'm ready to tackle that point that you just made about hamburger.
+Okay, Art, I'm ready to tackle that point that you just made about hamburger.
 
 [01:05:39] Art Bell:  
 Yes. Yes, hamburger.
@@ -1244,7 +1250,13 @@ Holy smokes! So, 10 minutes- gentlemen, hold on. We're going to pick up on that 
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:25:28] Art Bell:  
-You know, I've been thinking about the space tourist, Mr. Tito. I think he's a wise man. I have no idea how rich he is, but if you had $40 million, what's $20 million to go to space? Never going to happen to anybody else, right? Not another civilian. And so, what's $20 million of your money? How much money can anybody use, period? How much can they use? So, what's $20 million? What the hell? Why not? I think Tito's right on the money. Glad, glad the Russians did it. Now, one more item, and that is the Weakest Link voting. I need your help here, folks. I need your help. Remember, I had forgotten to say use Internet Explorer. It's very important you use Internet Explorer as your browser to go over there. What you do is get Internet Explorer. Go to my website at `www.artbell.com`, and there you will see under What's New the link to the whole Weakest Link thing. And what you've got to remember in all this is that the evil Rick Gilmour is the one you've got to vote for as the weakest link. Do not vote for me; vote for Rick Gilmour. And when you do that, you help me. It's the whole concept of Weakest Link. Now, 10 others have already gone down, and I just found out today that I'm in the finals. I didn't even know this whole contest was going on. I mean, they've got a whole section at the bottom where it says "Goodbye," and under "Goodbye," they've got 10 other people that have already, you know, like Rush and Laura, have already bit the dust. So you can help me out by going to my website under What's New and just follow the link over and vote for Rick Gilmour. He's got- he's certainly marshaling his evil minions to go over there and try and tamper with this vote. Well, I mean, that's the wrong word. That's not fair. He's not tampering. He's just encouraging his evil minions to vote for me. So I'm encouraging all of my highly evolved minions to vote for the evil Rick Gilmour. Anyway, that's it. In a moment, we will return. 10 minutes. 10 minutes. Boy, we have talked about time so many times. How many times on this program have we discussed this, and timeline slips and all kinds of things? And here we've got a National Airlines airliner that goes through the Bermuda Triangle, and then there's a 10-minute differential on all the clocks and watches when they land. Incredible. All right, back now to my guests, my esteemed guests. What a program this already is. Dr. Scott Mandelker and David Wilcock. Gentlemen, Welcome back. Thank you. 10 minutes of difference on all the watches and all the timekeeping instruments in the aircraft?
+You know, I've been thinking about the space tourist, Mr. Tito. I think he's a wise man. I have no idea how rich he is, but if you had $40 million, what's $20 million to go to space? Never going to happen to anybody else, right? Not another civilian. And so, what's $20 million of your money? How much money can anybody use, period? How much can they use? So, what's $20 million? What the hell? Why not? I think Tito's right on the money. Glad, glad the Russians did it. Now, one more item, and that is the Weakest Link voting. I need your help here, folks. I need your help. Remember, I had forgotten to say use Internet Explorer. It's very important you use Internet Explorer as your browser to go over there. What you do is get Internet Explorer. Go to my website at `www.artbell.com`, and there you will see under What's New the link to the whole Weakest Link thing. And what you've got to remember in all this is that the evil Rick Gilmour is the one you've got to vote for as the weakest link. Do not vote for me; vote for Rick Gilmour. And when you do that, you help me. It's the whole concept of Weakest Link. Now, 10 others have already gone down, and I just found out today that I'm in the finals. I didn't even know this whole contest was going on. I mean, they've got a whole section at the bottom where it says "Goodbye," and under "Goodbye," they've got 10 other people that have already, you know, like Rush and Laura, have already bit the dust. So you can help me out by going to my website under What's New and just follow the link over and vote for Rick Gilmour. He's got- he's certainly marshaling his evil minions to go over there and try and tamper with this vote. Well, I mean, that's the wrong word. That's not fair. He's not tampering. He's just encouraging his evil minions to vote for me. So I'm encouraging all of my highly evolved minions to vote for the evil Rick Gilmour. Anyway, that's it. In a moment, we will return. 10 minutes. 10 minutes. Boy, we have talked about time so many times. How many times on this program have we discussed this, and timeline slips and all kinds of things? And here we've got a National Airlines airliner that goes through the Bermuda Triangle, and then there's a 10-minute differential on all the clocks and watches when they land. Incredible. All right, back now to my guests, my esteemed guests. What a program this already is. Dr. Scott Mandelker and David Wilcock. Gentlemen, welcome back.
+
+[01:28:19] Scott Mandelker:  
+Thank you.
+
+[01:28:19] Art Bell:  
+10 minutes of difference on all the watches and all the timekeeping instruments in the aircraft?
 
 [01:28:26] David Wilcock:  
 Absolutely. Here's the next point I want to advance.

@@ -2874,19 +2874,25 @@ Hi, this is Dave from Kodiak, Alaska.
 Kodiak, Alaska. Hi, Dave.
 
 [02:38:21] Caller 33 (Dave):  
-Yeah. Hi. I tore open the Revelation seals in 1989, and I'd like to tell you where they are. They're in the San Bernardino Main Branch Library, San Bernardino, California. They're in the Old Testament in art and the New Testament in art.
+Yeah. Hi. I tore open the Revelation seals in 1989, and I'd like to tell you where they are. They're in the San Bernardino Main Branch Library, San Bernardino, California. They're in the Old Testament in art and the New Testament in art. And-
 
 [02:38:40] Art Bell:  
-And wait a minute. You tore. Well, you tore. You're saying you tore open the seals. All seven seals? All seven of them?
+Wait a minute. You tore- well, you tore- you're saying you tore open the seals. All seven seals?
+
+[02:38:46] Caller 33 (Dave):  
+Yes, I did.
+
+[02:38:46] Art Bell:  
+All seven of them?
 
 [02:38:47] Caller 33 (Dave):  
-Yes, I took.
+Yes, I took- yes.
 
-[02:38:48] Art Bell:  
-Yes.
+[02:38:49] Art Bell:  
+And you-
 
 [02:38:49] Caller 33 (Dave):  
-And and my right index finger.
+I tore 'em with my right index finger.
 
 [02:38:52] Art Bell:  
 Yes, and you. Where did you find them?
@@ -2895,19 +2901,25 @@ Yes, and you. Where did you find them?
 They're at the San Bernardino Main Branch Library.
 
 [02:38:58] Art Bell:  
-You mean you actually?
+You mean you actually-
 
 [02:38:59] Caller 33 (Dave):  
-In art.
+In the Old Testament in art.
 
 [02:39:00] Art Bell:  
-You actually found them there.
+You actually found them there?
 
 [02:39:02] Caller 33 (Dave):  
-Yes, the Holy Spirit guided me to the seals, and Psalm eighty nine nineteen was nineteen eighty nine. The event happened.
+Yes, the Holy Spirit guided me to the seals, and Psalm 89:19 was 1989. And the event happened.
 
 [02:39:12] Art Bell:  
-And you and and then and then you left them there.
+And you-
+
+[02:39:12] Caller 33 (Dave):  
+And the seals-
+
+[02:39:13] Art Bell:  
+And then and then you left them there?
 
 [02:39:16] Caller 33 (Dave):  
 Well, they're yeah, they're there, and you can tell which pages were sealed because the tears will fit together like puzzle pieces.
@@ -2922,10 +2934,22 @@ Yeah, they're there.
 You're not. I bet you're trying to cause trouble for that library.
 
 [02:39:35] Caller 33 (Dave):  
-No, I'm not. No. Why was the thing that was going on with Waco?
+No, I'm not. No. No. I-
+
+[02:39:37] Art Bell:  
+No. Why-
+
+[02:39:38] Caller 33 (Dave):  
+The thing that was going on with Waco-
 
 [02:39:40] Art Bell:  
-Why? Wait a minute. Hold it. Hold it. Hold it. Why would you call? Why would you call and tell me something like this?
+Why- why- wait a minute. Hold it. Hold it. Hold it. Why would you call?
+
+[02:39:43] Caller 33 (Dave):  
+Okay.
+
+[02:39:43] Art Bell:  
+Why would you call and tell me something like this?
 
 [02:39:47] Caller 33 (Dave):  
 To let you know that the Word of God is active and it's happening, and the seals are mentioned in Revelation chapter 5, and within one of the seals that I tore open, it says, "After a long course history of misunderstanding and stagnant bog holes in religion, the truth of truths and the mystery of mysteries is revealed," and I found there's something about a hidden birth.
