@@ -1358,10 +1358,10 @@ Oh God, no, God no.
 And you believe
 
 [01:53:23] Sylvia Browne:  
-That people fear life more than
+That people fear life more than-
 
 [01:53:25] Art Bell:  
-Before all of this ends, before the end of time arrives, or whatever's ending. I guess time that these others will arrive, and they will show us other things that we have imagined, like antigravity.
+That before all of this ends, before the end of time arrives, or whatever's ending. I guess time that these others will arrive, and they will show us other things that we have imagined, like antigravity.
 
 [01:53:37] Sylvia Browne:  
 Sure, the antigravitational rods, which I'm convinced, and I talked to Dr. Zahi Hawass, and he said to me privately, "Of course, here I am." He said, "I would never say this openly, but I believe you." I said, "Come on, these stones didn't get here by any thousands of people. They were, and I."

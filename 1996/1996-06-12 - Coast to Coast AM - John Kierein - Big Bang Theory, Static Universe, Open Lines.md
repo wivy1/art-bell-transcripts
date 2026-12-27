@@ -2718,19 +2718,25 @@ Yes.
 Uh huh. And what is the nightlife like in Ashland?
 
 [03:08:35] Caller 41 (Andrew):  
-Oh, actually, there's no place to eat here after midnight.
+Oh, actually, there's no place to eat here after midnight. No place at all. You got your Seven Eleven, and-
 
-[03:08:39] Art Bell:  
-No
+[03:08:46] Art Bell:  
+Yeah.
 
-[03:08:42] Caller 41 (Andrew):  
-Place at all. You got your Seven Eleven, and you're happy with that.
+[03:08:46] Caller 41 (Andrew):  
+You're happy with that.
 
 [03:08:47] Art Bell:  
 Yeah. Well, you know, I suppose the grass is always greener.
 
 [03:08:52] Caller 41 (Andrew):  
-Yes. Yeah. It certainly is up here.
+Yes.
+
+[03:08:53] Art Bell:  
+Yeah.
+
+[03:08:54] Caller 41 (Andrew):  
+It certainly is up here.
 
 [03:08:55] Art Bell:  
 All right. Thank you.

@@ -272,13 +272,19 @@ No.
 Okay. A quarter of a million, 95% or 5% of that 250,000 is still a lot of people, and those people are simply never,
 
 [00:36:19] Butch Witkowski:  
-Yeah,
+Gone. Yeah,
 
 [00:36:19] Art Bell:  
-Never found. They're
+Never found. They're gone, gone, gone.
 
 [00:36:21] Butch Witkowski:  
-Gone, gone, gone. Men, women, children of all ages, all backgrounds, from judges to street cleaners. I mean, it's just they just seem to disappear off the face of the earth, and it seems to be a phenomenon that is only in the Western countries. You know, like they keep numbers, of course, in England and Germany, France, but when you get to the smaller countries like, or larger countries that don't keep those numbers like Africa and Middle East, you know the numbers are phenomenal. And if you just add another five years onto them, you're talking about quite a few people.
+Never found. Gone.
+
+[00:36:22] Art Bell:  
+Mm-hmm.
+
+[00:36:23] Butch Witkowski:  
+Men, women, children of all ages, all backgrounds, from judges to street cleaners. I mean, it's just they just seem to disappear off the face of the earth, and it seems to be a phenomenon that is only in the Western countries. You know, like they keep numbers, of course, in England and Germany, France, but when you get to the smaller countries like, or larger countries that don't keep those numbers like Africa and Middle East, you know the numbers are phenomenal. And if you just add another five years onto them, you're talking about quite a few people.
 
 [00:37:05] Art Bell:  
 Yeah, you're talking about a lot of people.

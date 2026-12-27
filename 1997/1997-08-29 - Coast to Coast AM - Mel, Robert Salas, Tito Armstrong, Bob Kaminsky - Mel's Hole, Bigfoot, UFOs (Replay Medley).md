@@ -3035,10 +3035,10 @@ Right, which is very interesting indeed. It is, and it seems to be spreading qui
 I would hesitate to hazard a guess, but basically the consensus, if there is any, seems to be that this is something that that is not native to the Earth. I mean, however strange that sounds. I think regarding everything that's been going on, that's our best bet. And then if we go from there, then. I mean, then we go from there. But this is definitely something that that hasn't been seen before, and everything about it, even its attacks, the way it does this, samples that have been collected of the creature itself, point to something that that hasn't been seen, that is not native to the Earth.
 
 [02:19:52] Art Bell:  
-Not native to the Earth. Which
+Not native to the Earth.
 
 [02:19:55] Tito Armstrong:  
-I mean, by that I mean that that, for example, the chemical composition of blood samples taken have been have not been able to be classified in any way, and even the way that this creature attacks animals hasn't been seen before. So that's basically what I mean by this. It is something totally new.
+Which, I mean, by that I mean that that, for example, the chemical composition of blood samples taken have been have not been able to be classified in any way, and even the way that this creature attacks animals hasn't been seen before. So that's basically what I mean by this. It is something totally new.
 
 [02:20:16] Art Bell:  
 Well, the theories I get, Tito, are that it may have come through a veil, through an opening from another dimension. It may have come. It may be something new. Maybe it's something from one of our labs. You know, we're doing a lot of genetic tampering about these days. So you think, though, that it comes from off world?

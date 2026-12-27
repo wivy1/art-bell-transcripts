@@ -2423,16 +2423,22 @@ You give away money.
 I help people that need it. I took care of my family.
 
 [02:09:59] Art Bell:  
-So now on top of everything else, you're Robin Hood. Yeah, Robin Hood, Prince of Stupid. Prince of Stupid. Well, all right, Prince of Stupid, Gabriel. Hold on. When we come back, we are going to open the lines, and this is going to be extremely interesting. I mean, really interesting. I'm Art Bell. You're in the place where you can expect anything. This is Coast to Coast AM.
+So now on top of everything else, you're Robin Hood.
+
+[02:10:03] Gabriel:  
+Yeah, Robin Hood, Prince of Stupid.
+
+[02:10:06] Art Bell:  
+Prince of Stupid. Well, all right, Prince of Stupid, Gabriel. Hold on. When we come back, we are going to open the lines, and this is going to be extremely interesting. I mean, really interesting. I'm Art Bell. You're in the place where you can expect anything. This is Coast to Coast AM.
 
 [02:11:56] Art Bell:  
 A night with Gabriel. Actually, good morning, everybody. I'm Art Bell. It's all for you to decide for yourselves with respect to what you're hearing, and I'm doing that myself as I'm listening, learning all of this for the first time right along with you, and sort of balancing it all in my mind. I know for sure there are people who do what Gabriel says he does. There's no question about it. These people exist. Whether he's one of them or not, I guess you're making up your mind as we go. And it's a very interesting program. I've always wished for diversity on this program, and this is certainly no disappointment.
 
 [02:15:19] Art Bell:  
-All right, I'm about to open the phone lines, Gabriel. Moment
+All right, I'm about to open the phone lines, Gabriel.
 
 [02:15:22] Gabriel:  
-Of truth.
+Moment of truth.
 
 [02:15:23] Art Bell:  
 Yeah. What do you think you're going to get?
@@ -2441,22 +2447,46 @@ Yeah. What do you think you're going to get?
 Oh, I'm going to get a lot of interesting calls. I'm sure I'm going to get skeptics.
 
 [02:15:31] Art Bell:  
-Yeah. I mean- Yep. You're going to get skeptics. I'm sure of it.
+Yeah.
+
+[02:15:31] Gabriel:  
+I mean-
+
+[02:15:32] Art Bell:  
+Yep. You're going to get skeptics. I'm sure of it.
 
 [02:15:34] Gabriel:  
 But like I said, the point is not so much the skept- to try and prove the skeptics. I mean, I go out and prove it to myself every day. So that's you have to be stable enough within yourself to be able to accept people coming at you because of what they don't understand. But the interesting thing is, in my line of work, you have that shield of anonymity and the cloak of obscurity around you. And I'm kind of opening myself up. So,
 
 [02:16:03] Art Bell:  
-Well, actually, here comes it. Look, here, Mark in Sydney, Australia. I get these questions, you know, on my computer. So all the way from Sydney, Australia says, "Doesn't Gabriel trust the telephone he's using right now to talk to you?"
+Well, actually, here comes it. Look, here, Mark in Sydney, Australia. I get these questions, you know, on my computer.
+
+[02:16:08] Gabriel:  
+Mm-hmm.
+
+[02:16:08] Art Bell:  
+So all the way from Sydney, Australia says, "Doesn't Gabe- does Gabriel trust the telephone he's using right now to talk to you?"
 
 [02:16:15] Gabriel:  
-Not second, no. Not as far as I can throw it, and I can heave it an awful distance.
+Not second, no.
+
+[02:16:18] Art Bell:  
+Not-
+
+[02:16:18] Gabriel:  
+Not as far as I can throw it, and I can heave it an awful distance.
 
 [02:16:21] Art Bell:  
-So telephones are, in terms of security, those phones are bad, not worth a damn. So no,
+So telephones are, in terms of security, they're-
+
+[02:16:25] Gabriel:  
+Telephones are bad.
+
+[02:16:26] Art Bell:  
+Not worth a damn. So-
 
 [02:16:27] Gabriel:  
-Not at all. They can triangulate your appropriate location, wherever you might be, with on a telephone.
+No, not at all. They can triangulate your appropriate location, wherever you might be, with on a telephone.
 
 [02:16:33] Art Bell:  
 After you've done these operations, Gabriel, there's got to be people out there in different parts of the world that would love to skin you alive.

@@ -1855,10 +1855,13 @@ Well, I think that your view of HAARP in terms of its output potentials over bro
 Is it?
 
 [02:03:06] Joseph A. Resnick:  
-It's, Guy. Could you help me here a little bit and explain this to the minimal with regard to the minimal effects of the phenomenon on
+It's, Guy. Could you help me here a little bit and explain this to the minimal with regard to the minimal effects of the phenomenon?
+
+[02:03:15] Art Bell:  
+Mm.
 
 [02:03:16] Guy Cramer:  
-The positive ion effects.
+On the positive ion effects?
 
 [02:03:17] Joseph A. Resnick:  
 That's correct.

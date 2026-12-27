@@ -1836,16 +1836,22 @@ Oh no, I have another. I know I have another round of near death. I probably, I 
 That's it.
 
 [02:12:54] Dannion Brinkley:  
-Yeah, and I know that the last year will be horrendous, and people say, "Daniel, don't say that. Don't don't put that mindset in place." And I said, "Well, I've already seen it. You know, what people? I nineteen."
+Yeah, and I know that the last year will be horrendous, and people say, "Dannion, don't say that. Don't don't put that mindset in place." And I said, "Well, I've already seen it." You know, Art, what people- I nineteen-
 
 [02:13:08] Art Bell:  
-Yeah, I saw you when you were there, so I know.
+Yeah, I saw you when you were there, so I-
+
+[02:13:10] Dannion Brinkley:  
+Yeah.
+
+[02:13:10] Art Bell:  
+I know.
 
 [02:13:11] Dannion Brinkley:  
-Yeah, but see, I predicted the 1989 heart failure. I wrote it in a newspaper article like three years before it happened, and I told the people, you know, I you know that was before when I used to just tell everything. Now I've learned through you know how you do a little better. You don't tell all that stuff, but I know pretty much what goes on around me, and I'm good at being able to sense those kinds of things. But I've seen part of what my future holds and but and the time limit in the visions in the boxes, the boxes of knowledge is what I call them. I saw where I no longer I saw things up to 2012, but after about 2003 or four, I didn't exist in them. There was not a framework. Why I worked so hard with this trip to Egypt and this
+Yeah, but see, I predicted the 1989 heart failure. I wrote it in a newspaper article like three years before it happened, and I told the people, you know, I you know that was before when I used to just tell everything. Now I've learned through you know how you do a little better. You don't tell all that stuff, but I know pretty much what goes on around me, and I'm good at being able to sense those kinds of things. But I've seen part of what my future holds and but and the time limit in the visions in the boxes, the boxes of knowledge is what I call them. I saw where I no longer I saw things up to 2012, but after about 2003 or four, I didn't exist in them. There was not a framework. Why I worked so hard with this trip to Egypt and this-
 
 [02:14:01] Art Bell:  
-must be that must be an eerie feeling to be able to see into the future past your own existence and realize that your existence is halted, your physical existence at any rate. That that must be a really weird feeling.
+Must be- that must be an eerie feeling to be able to see into the future past your own existence and realize that your existence is halted, your physical existence at any rate. That that must be a really weird feeling.
 
 [02:14:16] Dannion Brinkley:  
 Well, you know, I've had to learn to live with it, Art. You know, I don't have a choice. I've been through this so much, and sure, there's parts about about what I've been through and what I because you know personally what I go through. I just don't. I like for people to think about me and put their love and help me. But you know, I have a lot of problems. There's a lot of problems in this. But what a person really learns to do is, if you be the best and do the best that you can, and you put as much love in this world and enough caring in this world, you know, good bad things happen to good people. But if you put enough care into this world, then you have strengthened your own resolve. You have created and made a difference. And why I'm so intense and you know I push so hard at the things I believe in because I know when my time's done. But I also know this: I can remember a many a day in my life when tomorrow wasn't coming.

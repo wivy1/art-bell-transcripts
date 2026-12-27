@@ -769,7 +769,7 @@ Exactly the same, really. I mean, it's exactly the same. The there's absolutely 
 Of a human,
 
 [00:50:18] Michael C. Luckman:  
-Of a human just superimposed on the face on the surface.
+Of a human just superimposed on the face on the surface of Mars.
 
 [00:50:21] Art Bell:  
 I agree with you. It is an absolutely human face, like the guy next door.

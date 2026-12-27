@@ -624,28 +624,31 @@ All right, we're going to certainly get to that. But again, the ethics. Now, if 
 Yeah. Well, you understand that this level of secrecy that you're talking about being broken, only exists within the limitations of our genetic makeup. Once you break that, there are no secrets anymore. I'll give you an example.
 
 [01:22:21] Art Bell:  
-At that plane, yes, but here on Earth, doctor,
+At that plane, yes, but here on Earth, doctor, that is theft.
 
 [01:22:24] Courtney Brown:  
-That is on Earth now. We've broken it now on Earth. In the physical level, we're no longer limited by this anymore. We can remote view anything. So all those secrets are no longer secrets. No
+No, on Earth now. We've broken it now on Earth. In the physical level, we're no longer limited by this anymore. We can remote view anything. So all those secrets are no longer secrets.
 
 [01:22:36] Art Bell:  
-More secrets.
+No more secrets.
 
 [01:22:37] Courtney Brown:  
 Let me give you an example. In my book, Cosmic Voyage, there's a chapter. I was monitored by a former retired high-ranking member of the military during the entire process of writing this book, of doing the research. And this monitor sent me under completely blind conditions into the White House, into the Oval Office.
 
 [01:22:57] Art Bell:  
-Oh,
+Oh, really?
 
 [01:22:58] Courtney Brown:  
-Really? And I described that session, and it took 25 minutes for me to go through the procedures. And finally, I said to the monitor, "I'm sorry, but the only thing I'm getting is I'm in a room. It's round, and I'm standing in front of the president. President Clinton is here. What am I supposed to do now?" and at that point the the monitor ended the session because that indeed was the target, and he and he told me afterwards that's the target. Let's end the session, and that took 25 minutes. And then the monitor said, "Yeah, we could have done some interesting things. I could have sent you into the mind of the president, but you know, being former military types, we still have some respect for the commander in chief. But the reality is, he could have sent me right into the mind of the president to extract any information that was necessary."
+And I described that session, and it took 25 minutes for me to go through the procedures. And finally, I said to the monitor, "I'm sorry, but the only thing I'm getting is I'm in a room. It's round, and I'm standing in front of the president. President Clinton is here. What am I supposed to do now?" and at that point the the monitor ended the session because that indeed was the target, and he and he told me afterwards that's the target. Let's end the session, and that took 25 minutes. And then the monitor said, "Yeah, we could have done some interesting things. I could have sent you into the mind of the president, but you know, being former military types, we still have some respect for the commander in chief. But the reality is, he could have sent me right into the mind of the president to extract any information that was necessary."
 
 [01:23:42] Art Bell:  
 Seems to me, Doctor, if you can really do that, you could be killed for that.
 
 [01:23:47] Courtney Brown:  
-Well, no, it's not because of me. You see, we're teaching people how to do this now, so you could be killed. You could be killed for that.
+Well, no, it's not because of me. You see, we're teaching people how to do this now, so, Art, you don't have to believe anymore.
+
+[01:23:53] Art Bell:  
+You could be killed. You could be killed for that.
 
 [01:23:55] Courtney Brown:  
 What's that?

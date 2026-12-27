@@ -451,10 +451,10 @@ Let's get right to it.
 Or the worst of NASA depending
 
 [00:51:46] David John Oates:  
-On your point of view. Okay, this is the one is from Ray Villard and he's talking about how they select the projects they're going to fund and he's particularly talking about Hub, Hubble in this case, but it's a general discussion of how they choose what they're going to do. The selection and who gets to use Hubble is made by
+On your point of view. Okay, this is the one is from Ray Villard and he's talking about how they select the projects they're going to fund and he's particularly talking about Hub, Hubble in this case, but it's a general discussion of how they choose what they're going to do.
 
-[00:52:09] Ray Villard (recording):  
-Committees, peer review committees of other astronomers who come to Baltimore, meet at the institute, they sort through the proposals, make their recommendations to our director,
+[00:52:06] Ray Villard (recording):  
+The selection on who gets to use Hubble is made by committees, peer review committees of other astronomers who come to Baltimore, meet at the institute, they sort through the proposals, make their recommendations to our director,
 
 [00:52:19] David John Oates:  
 And in reverse we hear him thinking about another project they want to look at. Is the way I understand reverse speech and it says backwards, "What's locked up with their starship? This needs to be known."
