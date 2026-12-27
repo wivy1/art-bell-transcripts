@@ -2487,7 +2487,7 @@ Wanna take a ride exclusively on the Dark Matter Digital Network? This is Midnig
 Or MITD51 by Skype in North America and MITD55 internationally. My guest is a historic guy. Somebody I frankly thought was dead, but he's not. David in Los Angeles writes something that, as I bring back this caller and Mike, I think you all should hear. Art, I'm a real estate broker, and whenever someone just disappears from a property, we call a company to trash everything inside. Most times, we have no idea, nor do we care what's going into the dumpster. Then we rent to a new tenant. That's how it works. Caller, you're back on with Madman Mike.
 
 [02:40:53] Caller 15 (Ryan):  
-Yes, sir. And I just, you know, it's a very fascinating story. I'm kind of like thinking maybe this was a story that would have been good for truth or trash. It's just there's too many holes in the story. Likewise. Guy disappeared. Well, a guy disappears for two years, and law enforcement, the media is not alerted. Somebody panicking that witnessed this.
+Yes, sir. And I just, you know, it's a very fascinating story. I'm kind of like thinking maybe this was a story that would have been good for Truth or Trash. It's just there's too many holes in the story. Likewise. Guy disappeared. Well, a guy disappears for two years, and law enforcement, the media is not alerted. Somebody panicking that witnessed this.
 
 [02:41:14] Art Bell:  
 I looked for the guy myself.

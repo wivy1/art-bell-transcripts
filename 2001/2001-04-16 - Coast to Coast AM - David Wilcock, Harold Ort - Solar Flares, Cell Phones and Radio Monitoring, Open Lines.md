@@ -3533,7 +3533,7 @@ You're not lying. You're telling the truth.
 Telling the truth.
 
 [03:18:28] Art Bell:  
-That I'll tell you. That story is so good it would qualify for truth or trash at the end, and then you'd have to say it was true.
+That I'll tell you. That story is so good it would qualify for Truth or Trash at the end, and then you'd have to say it was true.
 
 [03:18:34] Caller 18 (Don):  
 It is definitely.

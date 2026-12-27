@@ -4,7 +4,7 @@
 **Topics:** Truth or Trash, Fast Blast, Open Lines
 
 [00:00:31] Art Bell:  
-From the high desert in the great American Southwest on the Fourth of July. I bid you all good morning, good evening, as the case may be. Yes, we are live tonight. Not yet another regurgitated recycling, relentless repeat with the real thing right now from the Tahitian and Hawaiian Islands eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. Top o' the morning, everybody. I'm Art Bell. It's good to be here, and as I said, we're live, not taking a day off, nor will we tomorrow. Be here both days and Sunday on Dreamland as well. So you get live talk radio, and I imagine across the dial it is nothing but regurgitation. Anyway, we may do a little truth or trash. It seems like kind of a truth or trash night to me, and that's a lot of fun. Some of you will not know what truth or trash is, but you're about to find out. Let me roll by a few things here. One, I thought this was appropriate, Mr. Bell. All of you, happy Independence Day to you and your family. 220 years and counting. I hope it is not a countdown. Cheyenne in Palm Springs. That's a good question. You think it's a count up or a count down? Are we counting forward, or are we counting counting forward to some end point? I don't know. Hard 
+From the high desert in the great American Southwest on the Fourth of July. I bid you all good morning, good evening, as the case may be. Yes, we are live tonight. Not yet another regurgitated recycling, relentless repeat with the real thing right now from the Tahitian and Hawaiian Islands eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. Top o' the morning, everybody. I'm Art Bell. It's good to be here, and as I said, we're live, not taking a day off, nor will we tomorrow. Be here both days and Sunday on Dreamland as well. So you get live talk radio, and I imagine across the dial it is nothing but regurgitation. Anyway, we may do a little Truth or Trash. It seems like kind of a Truth or Trash night to me, and that's a lot of fun. Some of you will not know what Truth or Trash is, but you're about to find out. Let me roll by a few things here. One, I thought this was appropriate, Mr. Bell. All of you, happy Independence Day to you and your family. 220 years and counting. I hope it is not a countdown. Cheyenne in Palm Springs. That's a good question. You think it's a count up or a count down? Are we counting forward, or are we counting counting forward to some end point? I don't know. Hard 
 
 Now, the latest from Saudi Arabia is kind of a surprise. No fertilizer bomb over there, folks. 3,000 pounds of plastic, normal construction type plastic, called RDX, rapid explosive type plastic, and they found part of a timer. This then is a sophisticated weapon, and not not some crude, thrown together fertilizer type bomb. So, in other words, somebody with a lot of money did this. Now, it still may be somebody inside Saudi Arabia, but they have ruled out Iraq. They have ruled out Syria, and they have not ruled out Iran. It may be Iran. If it is, we've got a problem, or the president has a problem. The day is going to come when we are going to come to blows with the nation of Iran. It is not if; it's when. We'll see. An independent safety inspection team has a dire warning for the U.S. Space Agency: either use slow plans to cut shuttle program costs, or you risk a serious accident. Anybody want to take a ride? Boris Yeltsin appealing in his victory for reconciliation with the communists, not very likely. President Clinton praising Yeltsin's victory. L.A. partying as usual. Five injured there in an immigration protest. The question whether illegal aliens should or should not receive benefits when they come to this country, and one person was injured seriously, several others injured somewhat less seriously. No more bodies found in the fireworks factory that blew up, and so that story continues. The first lady has marked American independence by being overseas in Czechoslovakia. Very patriotic. And Charles has made Diana an offer of, I don't know, 30 million, something like that, and she can keep her title. And that is about the extent of the news as it is on this day. 
 
@@ -31,7 +31,7 @@ I'm fine.
 Very good.
 
 [00:17:34] Art Bell:  
-Do you have a truth or trash story?
+Do you have a Truth or Trash story?
 
 [00:17:35] Caller 1 (Marv):  
 Yes, I sure do.
@@ -280,7 +280,7 @@ Well, sure, and you know, there's a mountain range just south of Nellis. There, 
 But the door did jam. Was just shortly after takeoff, and I'll tell you, that was an exciting flight. I had to change my flights when I got there.
 
 [00:26:04] Art Bell:  
-I understand, Marv. I thank you. You have fooled the panel as usual. The panel begins by going down in flames. Now you see how it works. If you've got a truth or trash story, the number to call is area code 702-727-1222 would not have wanted to have been on that flight.
+I understand, Marv. I thank you. You have fooled the panel as usual. The panel begins by going down in flames. Now you see how it works. If you've got a Truth or Trash story, the number to call is area code 702-727-1222 would not have wanted to have been on that flight.
 
 [00:26:49] Art Bell:  
 Here we go again on my Truth or Trash line. You are on the air. What is your first name, please? Oh, wait a minute. I've got you on the wrong place here. Hold on. Now you're on the air. What is your first name, please?
@@ -343,7 +343,7 @@ What did the taxi driver have to say about this?
 He was just happy to receive a little bit of the reward. Reward for being a good citizen. He's one of these Joe citizen kind of people. I don't know what the hell was wrong with him.
 
 [00:28:25] Art Bell:  
-All right. Well, actually, this is a very, very good truth or trash story, Vinnie. Hold on a second. We'll find out what the audience thinks. Now I don't want to color anybody's response out there, but how many of you buy what you just heard? East of the Rockies, you're on the air. Vinnie's money story: truth or trash?
+All right. Well, actually, this is a very, very good Truth or Trash story, Vinnie. Hold on a second. We'll find out what the audience thinks. Now I don't want to color anybody's response out there, but how many of you buy what you just heard? East of the Rockies, you're on the air. Vinnie's money story: truth or trash?
 
 [00:28:43] Caller 7:  
 Well, Art, I mean, trash.
@@ -463,7 +463,7 @@ Oh, unbelievable! Unbelievable is right. All right, Vinny. Thank you. You have f
 Hello.
 
 [00:31:39] Art Bell:  
-Do you have a truth or trash story?
+Do you have a Truth or Trash story?
 
 [00:31:41] Caller 12 (Beth):  
 Yes. Beth in Boise.
@@ -725,7 +725,7 @@ So the panel once again goes down. That's three in a row. Three up, three down. 
 Okay.
 
 [00:38:55] Art Bell:  
-Take care. Again, the only line now that you can call to tell a truth or trash story is 702-727-1222. All other lines are devoted to panel renderings. On my Truth or Trash line, you're on the air.
+Take care. Again, the only line now that you can call to tell a Truth or Trash story is 702-727-1222. All other lines are devoted to panel renderings. On my Truth or Trash line, you're on the air.
 
 [00:39:13] Caller 19 (Greg):  
 Hi, Art. Hello. It's Grand Rapids, Greg.
@@ -774,7 +774,7 @@ I thought it was quite appropriate.
 He was in the doghouse. Yes, sir. Well, that's a very interesting story, but I think I shall not submit it. I thank you for telling it to us, but I'm not going to submit it to a panel. It is sort of, it's sort of subjective. In the doghouse, huh? All right. Well, these must be quality stories, now, people. Quality stories. Do you hear me? So when we come back, we'll make another stab at it. A couple of them were pretty good here. So far, the panel, panel's gone down in terrible flames. One, two, three in a row. We only submit the good ones to. These have got to be Rod Serling kind of strange stories, folks.
 
 [00:43:21] Art Bell:  
-What we're doing is playing truth or trash, and I better get some good stories here, or we won't be for long. These have got to be weird, Rod Serling-like stories-no ghost stories, No UFO stories. You can either lie your tail end off, or you can tell us the absolute truth. We will then submit it to the panel, and they will tell us whether they think it is truth or trash. So here we go with another one. Let's see what we get. This sounds kind of interesting. What is your first name, please?
+What we're doing is playing Truth or Trash, and I better get some good stories here, or we won't be for long. These have got to be weird, Rod Serling-like stories-no ghost stories, No UFO stories. You can either lie your tail end off, or you can tell us the absolute truth. We will then submit it to the panel, and they will tell us whether they think it is truth or trash. So here we go with another one. Let's see what we get. This sounds kind of interesting. What is your first name, please?
 
 [00:43:57] Caller 20 (Bill):  
 Bill.
@@ -1304,7 +1304,7 @@ So you hit something?
 Yeah.
 
 [00:58:48] Art Bell:  
-All right. Well, that is not going to the panel. 16-year-olds hit things driving all the time. Yeah. Not putting that one to the panel. If you want to tell a truth or trash story, and it's good enough to be submitted to a panel, I mean that was just you know you something 16-year-olds hit something all the time. First time a truth or trash line. You're on the air. Hello.
+All right. Well, that is not going to the panel. 16-year-olds hit things driving all the time. Yeah. Not putting that one to the panel. If you want to tell a Truth or Trash story, and it's good enough to be submitted to a panel, I mean that was just you know you something 16-year-olds hit something all the time. First time a truth or trash line. You're on the air. Hello.
 
 [00:59:08] Caller 30 (RC):  
 Yeah. Art. This is RC in Seattle.
@@ -1852,7 +1852,7 @@ Thank God. You got that out of Playboy, did you?
 No, no, no. Actually, a friend of mine told me that that had happened to some friends of his, and then I thought the story was so absolutely hilarious. I told it to a couple of other people, and they said, and everybody knew someone who said that that had happened to them in Tijuana or in Baja, or somebody even told me it had happened to them in Detroit.
 
 [01:21:36] Art Bell:  
-All right, my friend. Thank you. I'm I am not going to get over that toothbrush story for some time to come. I'm afraid. Well, all right. The stories are improving, degenerating, but improving. God, that was awful. Absolutely awful. Urban legend, not a good one either, but sort of sickeningly interesting. That's the category I put it in. All right, we're going to break here and we'll do more truth or trash. It is the July Fourth holiday weekend. Anything goes, obviously.
+All right, my friend. Thank you. I'm I am not going to get over that toothbrush story for some time to come. I'm afraid. Well, all right. The stories are improving, degenerating, but improving. God, that was awful. Absolutely awful. Urban legend, not a good one either, but sort of sickeningly interesting. That's the category I put it in. All right, we're going to break here and we'll do more Truth or Trash. It is the July Fourth holiday weekend. Anything goes, obviously.
 
 [01:23:52] Art Bell:  
 It is a holiday weekend, and so we are playing something called Truth or Trash. And the last story will be with me for the rest of my life. Oh man, it was awful. I'll never look at a toothbrush in a motel the same way again. Ever? It's horrible, horrible, horrible, horrible. Truth or trash is the object of the game. is simple. I need a very Rod Serling-like kind of story. No ghost stories, no precognition stories, that sort of thing. Just doesn't. No UFO stories. Those kinds of things don't fly. These have got to relate in some way to real life, and they've got to be weird, really weird, hard to believe, or I guess easy to believe, but weird. Now you can lie your tail end off, or you can tell the truth. Object is to fool the panel. The panel is actually doing better than normal this morning. A little bit better than half, I would say. The panel has been nailing my callers, and here comes another one. The only line on which you can tell a story. Now, I need to make that clear. There's only one line where you can tell a story. That's area code 702-727-1222, 702-727-1222. All other lines are for rendering judgments on the stories. And on my truth or trash line, you are on the air. What is your first name, please?
@@ -3007,7 +3007,7 @@ All right, Raven. Take care.
 Okay, bye-bye.
 
 [02:04:25] Art Bell:  
-Bye-bye. Gotcha. So the panel's average sinks once again. Truth or trash is what it's called. We do it every now and then. It's a holiday. We're doing it now. I'm Art Bell, and you are listening to the Unpredictable CBC Radio Network.
+Bye-bye. Gotcha. So the panel's average sinks once again. Truth or Trash is what it's called. We do it every now and then. It's a holiday. We're doing it now. I'm Art Bell, and you are listening to the Unpredictable CBC Radio Network.
 
 [02:05:49] Art Bell:  
 Again, here I am. Good morning, everybody. It is awfully good to be with you. It is a holiday weekend, and we're just kind of fooling around. It's called Truth or Trash, and it will continue for the remainder of this hour. In a moment, to our Truth or Trash line for yet another story. You're on the air. What is your first name, please?
@@ -3088,7 +3088,7 @@ That's it.
 Well, it was. I wanted to say that this camping ground was the most beautifully preserved saguaro cactus forest I'd ever seen because nobody goes out there. They say only about 100 people a year.
 
 [02:09:42] Art Bell:  
-Okay, Rich, but that is not a story for truth or trash. I thank you, but it's not a story. It's interesting, but not not exactly truth or trash quality, Rich. Most interesting part of it was that your life's dream is to stand next to a nuclear device. You know, when you think about it, that's I don't know if it's a good life's dream, but it's weird. Now it'd be pretty cool to stand next to a hydrogen bomb that was active, with the button, and you could put your finger on the button. Now that would be cool. I'm not saying you'd push it, but it would be kind of cool, wouldn't it? All right, let's see if we can get a truth or trash quality story here. You're on the air. Hello.
+Okay, Rich, but that is not a story for Truth or Trash. I thank you, but it's not a story. It's interesting, but not not exactly truth or trash quality, Rich. Most interesting part of it was that your life's dream is to stand next to a nuclear device. You know, when you think about it, that's I don't know if it's a good life's dream, but it's weird. Now it'd be pretty cool to stand next to a hydrogen bomb that was active, with the button, and you could put your finger on the button. Now that would be cool. I'm not saying you'd push it, but it would be kind of cool, wouldn't it? All right, let's see if we can get a truth or trash quality story here. You're on the air. Hello.
 
 [02:10:26] Caller 84 (Ron):  
 Yes. My name is Ron.
@@ -3733,7 +3733,7 @@ Why are they boycotting you? I don't understand.
 I don't know. God knows. Because whatever I did, I got up middle of the nowhere, unknown person, and started organizing and did a really good job. My directories are better than anyone else. They've been in the business for 20 years, and now discrimination stretching over my head. And after my directory published, they started boycotting and going on online and discriminating and slandering, and they called me unstable. And what do you think about it? And
 
 [02:34:00] Art Bell:  
-Well, I think it's not a story that I would submit to the panel. It's not a truth or trash kind of story, Nancy. I'm sorry that you're being discriminated against, but it's not in the spirit of what we're doing here, Nancy. Sorry, truth or trash line. You're on the air. Good morning.
+Well, I think it's not a story that I would submit to the panel. It's not a Truth or Trash kind of story, Nancy. I'm sorry that you're being discriminated against, but it's not in the spirit of what we're doing here, Nancy. Sorry, truth or trash line. You're on the air. Good morning.
 
 [02:34:16] Caller 99 (Ben):  
 Yes, Art. This is Ben Coyle from Santa Monica, California.

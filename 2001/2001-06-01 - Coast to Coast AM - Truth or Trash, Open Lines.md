@@ -100,10 +100,10 @@ All right. Listen. Hold on. I'm going to think about this during my break. All r
 Sure.
 
 [00:20:59] Art Bell:  
-Okay. Stay right there. Truth or trash-that's the name of the game. What do you think of this story? The question is how he broke his neck. The real question is, do you believe what that fellow just told us? Could it possibly be true?
+Okay. Stay right there. Truth or Trash-that's the name of the game. What do you think of this story? The question is how he broke his neck. The real question is, do you believe what that fellow just told us? Could it possibly be true?
 
 [00:23:31] Art Bell:  
-This is one of the happier songs around, I think. Don't you? Listen, everybody. The truth or trash light is lit. That's what we're going to do: truth or trash. And we have begun with a story of Tinian back in wartime and the island of Tinian out in the Pacific, where a Japanese plane with its wheels down was circling the island, which is not friendly thing to do back then. And they shot at it a few times. Plane landed, taxied, engine off. They went and checked the pilot, and he had a broken neck. Does that about sum it up, sir?
+This is one of the happier songs around, I think. Don't you? Listen, everybody. The Truth or Trash light is lit. That's what we're going to do: Truth or Trash. And we have begun with a story of Tinian back in wartime and the island of Tinian out in the Pacific, where a Japanese plane with its wheels down was circling the island, which is not friendly thing to do back then. And they shot at it a few times. Plane landed, taxied, engine off. They went and checked the pilot, and he had a broken neck. Does that about sum it up, sir?
 
 [00:24:10] Caller 1:  
 Yes, it does.
@@ -214,7 +214,7 @@ You bet.
 Take care. All right. So you get the idea. If anybody out there has a sensational story, and he was on the right track there, definitely with his story. How could that be? How could a guy have a broken neck and land a plane? I just don't think you could do it. He was dead with a broken neck when the engine just shortly after the engine went off, and yet he claims that many people have told this story, and it's apparently a true story from the Second World War. Okay, we'll be right back.
 
 [00:27:27] Art Bell:  
-Now again, the rules for truth or trash: no paranormal stories because we cannot possibly judge those. Only weird real life stories of the unbelievable and possibly even the great lie. Doesn't matter. You can tell giant lies here if you want to. The whole point is to try and fool a jury of your peers, which the last man didn't even begin to do. I took four votes, one more than I should have, and they all pegged it as true. How I don't know, and why I don't know. So, we'll go fishing for another good story here. East of the Rockies, you're on the air. Hello.
+Now again, the rules for Truth or Trash: no paranormal stories because we cannot possibly judge those. Only weird real life stories of the unbelievable and possibly even the great lie. Doesn't matter. You can tell giant lies here if you want to. The whole point is to try and fool a jury of your peers, which the last man didn't even begin to do. I took four votes, one more than I should have, and they all pegged it as true. How I don't know, and why I don't know. So, we'll go fishing for another good story here. East of the Rockies, you're on the air. Hello.
 
 [00:28:03] Caller 6 (Mike):  
 Hello, Art. This is Mike from Cleveland.
@@ -1138,7 +1138,7 @@ A double eclipse.
 A double eclipse, and I swear, Art, I just I couldn't figure it out. I sat and watched that until it eclipsed again.
 
 [00:56:58] Art Bell:  
-Well, okay, a very interesting story, but not one that I will send to a jury. We'll let people comment on that if they want to. Two eclipses. Sounded as though she certainly believed exactly what she was saying. Not really a truth or trash story, but a very interesting story. Why would the moon? How could the moon? Actually, it couldn't, could it? That really can't happen, can it? A wildcard line. You're on the air. Hello.
+Well, okay, a very interesting story, but not one that I will send to a jury. We'll let people comment on that if they want to. Two eclipses. Sounded as though she certainly believed exactly what she was saying. Not really a Truth or Trash story, but a very interesting story. Why would the moon? How could the moon? Actually, it couldn't, could it? That really can't happen, can it? A wildcard line. You're on the air. Hello.
 
 [00:57:25] Caller 22 (Nate):  
 Hello, sir. I have a story for you.
@@ -1249,7 +1249,7 @@ Hey, hi, Art, how you doing?
 Okay.
 
 [01:01:15] Caller 23 (Clifford):  
-I got a great truth or trash story for you.
+I got a great Truth or Trash story for you.
 
 [01:01:18] Art Bell:  
 Let's hear it.
@@ -2662,7 +2662,7 @@ It's a lie.
 It's a lie. All right. Well, listen. Let me tell you. You sold me. I would have said that was true. Thank you very much. I'm afraid that I would have bid on that one. Oh my! We'll be right back.
 
 [01:51:29] Art Bell:  
-Good morning, and the truth or trash light is lit. That's what we're doing right now. If you've got a good story, fine. Otherwise, if you're calling, you're subject to be immediately corralled as a juror. That's where it goes in real life too. I mean, you just get a little notice says you will report. Right? That's how it works. So that's how it works here too. All right, we've got a story, I think, right here. You're on the air, sir.
+Good morning, and the Truth or Trash light is lit. That's what we're doing right now. If you've got a good story, fine. Otherwise, if you're calling, you're subject to be immediately corralled as a juror. That's where it goes in real life too. I mean, you just get a little notice says you will report. Right? That's how it works. So that's how it works here too. All right, we've got a story, I think, right here. You're on the air, sir.
 
 [01:51:57] Caller 59 (Jim):  
 Yes.
@@ -3634,7 +3634,7 @@ Well, that that is a pretty big deal. I mean, there should have been a big, bang
 So I never heard the tail end whether he was freaked out that he just killed somebody, and he didn't want to stop because of that, or he didn't know.
 
 [02:20:32] Art Bell:  
-That's absolutely awful. I appreciate your call, but that's awful. One can only imagine. Anyway, we've now got a combination of truth or trash, if you wish it, or open lines with whatever you want coming right up. Into the night, once again we go west of the Rockies. You're on the air. Good morning.
+That's absolutely awful. I appreciate your call, but that's awful. One can only imagine. Anyway, we've now got a combination of Truth or Trash, if you wish it, or open lines with whatever you want coming right up. Into the night, once again we go west of the Rockies. You're on the air. Good morning.
 
 [02:20:57] Caller 76 (Troy):  
 Hi, this is Troy. I'm calling from San Lorenzo.
@@ -4195,7 +4195,7 @@ Pretty much the you know at this, and then the cat became you know just totally 
 I'm I hear you, and I believe you also. No need to ask. My cat Comet is probably a little mentally damaged. He's my wild cat, and I think that he was out in the wild, starving so long that he was mentally damaged. And so it has been a several year process now of bringing him back, and he is to the point now where I can do anything I want with him. He's sort of my cat, but and my wife, but mainly me. I mean, I used to go in there armored, you know, to pet him. Some story. I'll tell it again someday. Anyway, he's my cat, and really nobody else's. He has no truck with strangers. Think they'd put it that way down in Texas. West of the Rockies, you're on the air. Hello.
 
 [02:43:51] Caller 86 (Gino):  
-Yeah, I got a truth or trash story.
+Yeah, I got a Truth or Trash story.
 
 [02:43:55] Art Bell:  
 Good one.
@@ -4504,7 +4504,7 @@ It is true, yes.
 It is true. All right, thank you very much. Here, honey, wear this. We're gonna go hunting. You're gonna be the decoy.
 
 [02:54:21] Art Bell:  
-Well, the guy with the Chalupa story got me. The Chalupa story apparently is absolutely true. All kinds of people truther trashed me and said, actually trashed me and said, "Art, you blew it." It is true. It seems impossible, but apparently it's true. What can I say? Beyond that, we're into open lines now, and truth or trash, if you wish it, but otherwise, generally, open lines. Stay right there, and we'll be right back.
+Well, the guy with the Chalupa story got me. The Chalupa story apparently is absolutely true. All kinds of people truther trashed me and said, actually trashed me and said, "Art, you blew it." It is true. It seems impossible, but apparently it's true. What can I say? Beyond that, we're into open lines now, and Truth or Trash, if you wish it, but otherwise, generally, open lines. Stay right there, and we'll be right back.
 
 [02:55:20] Art Bell:  
 Into the night and the land of the unknown, flashing telephone lines.

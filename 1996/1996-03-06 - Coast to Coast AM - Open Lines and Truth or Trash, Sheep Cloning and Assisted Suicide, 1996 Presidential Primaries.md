@@ -688,7 +688,7 @@ Okay, and the other fax you read last night and repeated today about the populat
 Yes.
 
 [00:56:25] Caller 11 (Steve):  
-I putting two and two together, I'm thinking that might be a way of introducing trash to truth or trash. I maybe not the sheep cloning thing, which is very hard to believe. Scottish people, of all, I mean, do they have any Scottish scientists? I wasn't aware that they did.
+I putting two and two together, I'm thinking that might be a way of introducing trash to Truth or Trash. I maybe not the sheep cloning thing, which is very hard to believe. Scottish people, of all, I mean, do they have any Scottish scientists? I wasn't aware that they did.
 
 [00:56:44] Art Bell:  
 Yes, they do.
@@ -1321,7 +1321,7 @@ You could write. You could write a novel about that.
 Oh yeah.
 
 [01:31:06] Art Bell:  
-You know, just putting in all kinds of detail, and I can see it as a movie of the week. All right. Well, I'm putting this aside. We have trashed this man's story, well told as it admittedly was. And Dave, you need to get to us quickly. Since he originally sent it by email, he may not have a fax. But we need the answer, Dave. We'll just put it aside till we get that answer. Now, I am now going. Now we're going to go for the real thing, or we will here in a moment. Go for the real thing. We're going to play truth or trash. This time though, we're going to have people on the phone telling their story, and they'll tell their story, and then I'll come to you as the audience. If you want to ask the person a question, you're allowed to do that. If you just want to trash them or say it sounded good to me, you can do that. Now remember, the truth or trash line is the only place you can tell a story, and it better be a good one too. I'm judge of that, and if it's not a good story, it does not get right, here we go. On our Truth or Trash line, you're on the air. What is your first name?
+You know, just putting in all kinds of detail, and I can see it as a movie of the week. All right. Well, I'm putting this aside. We have trashed this man's story, well told as it admittedly was. And Dave, you need to get to us quickly. Since he originally sent it by email, he may not have a fax. But we need the answer, Dave. We'll just put it aside till we get that answer. Now, I am now going. Now we're going to go for the real thing, or we will here in a moment. Go for the real thing. We're going to play Truth or Trash. This time though, we're going to have people on the phone telling their story, and they'll tell their story, and then I'll come to you as the audience. If you want to ask the person a question, you're allowed to do that. If you just want to trash them or say it sounded good to me, you can do that. Now remember, the truth or trash line is the only place you can tell a story, and it better be a good one too. I'm judge of that, and if it's not a good story, it does not get right, here we go. On our Truth or Trash line, you're on the air. What is your first name?
 
 [01:32:35] Caller 25 (Velma):  
 Velma.
