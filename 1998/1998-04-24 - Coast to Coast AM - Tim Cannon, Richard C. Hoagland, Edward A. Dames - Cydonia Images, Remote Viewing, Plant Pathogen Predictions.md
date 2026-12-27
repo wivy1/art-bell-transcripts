@@ -884,7 +884,7 @@ Because there's a lot of talent out there that beats even what we had access to 
 All right, hold tight. We're at the bottom of the hour. Major Ed Dames is my guest. This, of course, is Coast to Coast AM.
 
 [01:35:59] Unknown Speaker 2 (recording):  
-Broadcasting to 20 states and 5 Canadian provinces with 50,000 watts of Twin Cities radio. You're listening to AM1500 KSTP, St. Paul, Minneapolis.
+Broadcasting to 20 states and 5 Canadian provinces with 50,000 watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis.
 
 [01:36:13] Art Bell (recording):  
 AM 1500 KSTP.

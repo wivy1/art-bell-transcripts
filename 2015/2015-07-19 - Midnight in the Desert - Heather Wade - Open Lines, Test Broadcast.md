@@ -1726,10 +1726,10 @@ But it seems like there's a lot of buffering, and I switched between the two lis
 What is the secondary?
 
 [01:51:26] Caller 14 (Randy):  
-Well, let me see. What was that? What were they called here? Let me see if I can see them on here. I listened on the pop-up player, and that seemed to be better than the TuneIn radio.
+Well, let me see. What was that? What were they called here? Let me see if I can see them on here. I listened on the pop-up player, and that seemed to be better than the TuneIn Radio.
 
 [01:51:35] Art Bell:  
-Okay, TuneIn radio was dropping out a little.
+Okay, TuneIn Radio was dropping out a little.
 
 [01:51:39] Caller 14 (Randy):  
 Well,

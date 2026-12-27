@@ -224,7 +224,7 @@ Strangest thing you got right now is rain.
 We don't have just rain. We have flash flooding now, Merle. It's really serious. We have some very serious storms coming over.
 
 [00:24:00] Merle Haggard:  
-I just I'm watching the weather channel here on the satellite and it's showing it's raining in Barstow.
+I just I'm watching the Weather Channel here on the satellite and it's showing it's raining in Barstow.
 
 [00:24:08] Art Bell:  
 Yeah, yeah, I'm in a little place called Pahrump, Nevada, about 65 miles west of Las Vegas. I'm near Death Valley.

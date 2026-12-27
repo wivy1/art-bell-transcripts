@@ -953,10 +953,10 @@ Yes, sir.
 XM or radio?
 
 [00:49:34] Caller 16 (John):  
-XM radio.
+XM Radio.
 
 [00:49:35] Art Bell:  
-XM radio.
+XM Radio.
 
 [00:49:36] Caller 16 (John):  
 Yeah.

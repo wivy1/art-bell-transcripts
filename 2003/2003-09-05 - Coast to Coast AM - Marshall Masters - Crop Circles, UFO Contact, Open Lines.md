@@ -1492,7 +1492,7 @@ Hi, Art. Is it me?
 It is. Though only you can be certain. Yes.
 
 [01:32:48] Caller 15:  
-Yeah. Well, I want to put a plug in for your CC radio. I'm listening to you from a station 400 miles away.
+Yeah. Well, I want to put a plug in for your CC Radio. I'm listening to you from a station 400 miles away.
 
 [01:32:56] Art Bell:  
 That's right.
@@ -1501,7 +1501,7 @@ That's right.
 Yeah.
 
 [01:32:57] Art Bell:  
-The CC radio can do that. It really can.
+The CC Radio can do that. It really can.
 
 [01:32:59] Caller 15:  
 Oh, it's fantastic. My question that I asked you before was: with the Hubble telescope, it's to be said that the Big Bang is around 14 to 15 billion light years away.
