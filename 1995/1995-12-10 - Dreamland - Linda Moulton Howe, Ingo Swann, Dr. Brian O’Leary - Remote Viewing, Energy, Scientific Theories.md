@@ -516,7 +516,7 @@ Yeah, but all you'd have to do, Doctor, is hook up one house, disconnect the pow
 And we're getting very much closer to that day, and so look for it in the news. So far, there's been pretty much a media blackout.
 
 [01:00:00] Art Bell:  
-So you're saying it is it is going to happen?
+So you're saying it is going to happen?
 
 [01:00:03] Dr. Brian O'Leary:  
 Oh yes, but the problem is

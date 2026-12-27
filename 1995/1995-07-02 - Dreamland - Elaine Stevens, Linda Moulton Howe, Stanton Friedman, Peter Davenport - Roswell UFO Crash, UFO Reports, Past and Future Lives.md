@@ -348,7 +348,7 @@ I've got you. So then, it is the people themselves that are able to go into a de
 Yeah, you can't take everyone to that state, and what's happening? It's a demonstration, really, of the incredible power of the human mind.
 
 [00:34:36] Art Bell:  
-All right, how would you characterize somebody who, in effect, can't, can't be hypnotized? Elaine, is that person? Do they simply have a very strong will, or the inability to concentrate or and relax? How do you characterize them? Are a would you characterize them as a strong person or an obstinate person or what?
+All right, how would you characterize somebody who, in effect, can't be hypnotized? Elaine, is that person? Do they simply have a very strong will, or the inability to concentrate or and relax? How do you characterize them? Are a would you characterize them as a strong person or an obstinate person or what?
 
 [00:34:56] Elaine Stevens:  
 I would characterize them as someone who is afraid of losing control. I never hypnotize anyone without first fully explaining the process and what my role is in it, and having them be very, very aware of the fact that they are in control, and I even give a suggestion on all the hypnosis tapes I create in every session I do, that if you're uncomfortable for any reason, you'll simply open your eyes and be wide awake. And that suggestion can be followed by a person should they choose, you know, to bring themselves out of hypnosis.

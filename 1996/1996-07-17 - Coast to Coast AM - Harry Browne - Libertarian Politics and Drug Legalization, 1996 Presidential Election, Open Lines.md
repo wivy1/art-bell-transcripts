@@ -547,7 +547,7 @@ Okay, it's 1-800-272-1776. That's 1-800-272-1776, and we'll send you information
 One of them's money. I mean, Harry Browne is not taking federal matching funds; he's turned them down. That that that really is a thing to me, Harry. It must have been a tough choice, as you said. There was some dissension about it in your party.
 
 [01:31:22] Harry Browne:  
-Yes, it was not a tough choice for me. I could not have imagined from the very beginning taking the funds, but some people advised me that I ought ought to, but it never, never was a question in my mind.
+Yes, it was not a tough choice for me. I could not have imagined from the very beginning taking the funds, but some people advised me that I ought to, but it never, never was a question in my mind.
 
 [01:31:34] Art Bell:  
 All right, here comes a hard foreign policy question for a libertarian. Okay, Harry Browne is president. The situation in Russia deteriorates. Boris Yeltsin kicks the bucket. She's probably going to do anyway, pretty soon. Alexander, I think it is Lebed, turns out to be not such a nice guy. Resumes the war in Chechnya. There become a big problem. Harry stays out of Chechnya, right?

@@ -1460,7 +1460,7 @@ All right, off to Alabama and Woody. You're on with Andy.
 Roswells, Art. Two things. Hypnotized by Fleetwood Mac. Is that in your wheelhouse, sir?
 
 [02:04:09] Art Bell:  
-I don't I don't know. I'll check into it.
+I don't know. I'll check into it.
 
 [02:04:12] Caller 11 (Woody):  
 Also, yes, Andy. I was wondering, what kind of timeline are we looking for before we're atomically altering elements? I mean, that can't be more than a few hundred years out, right?
