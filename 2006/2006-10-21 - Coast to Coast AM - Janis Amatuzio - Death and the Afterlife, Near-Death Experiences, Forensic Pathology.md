@@ -117,7 +117,7 @@ Yeah, it's almost like the old Shadow series. You know, you can't see him becaus
 That's right.
 
 [00:13:53] Caller 2:  
-But I've had people, like girlfriends, who were actually looking for me, who I was within five or six feet of them, and they could not see me. And I always thought that was very interesting that the human mind has so many abilities that we haven't even tapped.
+But I've had people, like girlfriends, who were actually looking for me, who I was within 5 or 6 feet of them, and they could not see me. And I always thought that was very interesting that the human mind has so many abilities that we haven't even tapped.
 
 [00:14:16] Art Bell:  
 Well, it does. It does. Now, sir, the question is: we're actually moving toward conceptually being invisible. I mean, really -

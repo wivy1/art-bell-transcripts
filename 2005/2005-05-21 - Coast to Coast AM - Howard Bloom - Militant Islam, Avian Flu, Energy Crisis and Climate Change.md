@@ -1086,7 +1086,7 @@ Yeah, because frankly, that's how bacteria do it. Bacteria live in cities that m
 That is pretty amazing.
 
 [01:43:04] Howard Bloom:  
-They float, drift. They're working right now, 2 miles beneath your feet and mine. They are eating granite, Art. They are turning granite into biomass. They are turning granite into fuel. 3 miles below the ocean, and you know that the ocean trenches go down four or five miles.
+They float, drift. They're working right now, 2 miles beneath your feet and mine. They are eating granite, Art. They are turning granite into biomass. They are turning granite into fuel. 3 miles below the ocean, and you know that the ocean trenches go down 4 or 5 miles.
 
 [01:43:20] Art Bell:  
 Oh yes.

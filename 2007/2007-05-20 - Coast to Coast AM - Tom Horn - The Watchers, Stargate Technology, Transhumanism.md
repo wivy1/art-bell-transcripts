@@ -383,7 +383,7 @@ It would make it a lot more uncomfortable.
 It sure would.
 
 [00:27:27] Caller 6:  
-10 degrees would be unsustainable. I mean, if the Earth's temperature does rise, it's only going to be a you know two or three degrees, but that would be enough to do significant damage to crops worldwide.
+10 degrees would be unsustainable. I mean, if the Earth's temperature does rise, it's only going to be a you know 2 or 3 degrees, but that would be enough to do significant damage to crops worldwide.
 
 [00:27:40] Art Bell:  
 It sure would. And I think that's a direction we're headed. I don't think there. You know, the old theory, two or three decades ago, was that we were about to go into another ice age. They've simply revised that, and I think with solid scientific evidence have proven that indeed we're in the middle instead of global warming. Now that may be attaching itself to a natural cycle of some sort or another. I can't deny that because I can't prove it one way or the other. But I think clearly we're on the rise. First-time caller line, you're on the air. Hello. Hello. Going once.

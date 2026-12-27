@@ -958,7 +958,7 @@ Well, I think that the issue of global warming and of rising sea levels today is
 Surely there is no denying the change, no matter what.
 
 [02:32:30] Graham Hancock:  
-No denying the change; it's a huge change. I remember as a child in England, we used to see snow every winter, deep snow up to my knees in snow, and now we never see snow in England at all. I mean, it just doesn't fall. So definitely, within the short span of a single human lifetime, the climate has changed enormously. Definitely, sea level is rising again. There's no doubt that people within who live within two or three feet of the sea are going to be finding their feet underwater within a few years from now.
+No denying the change; it's a huge change. I remember as a child in England, we used to see snow every winter, deep snow up to my knees in snow, and now we never see snow in England at all. I mean, it just doesn't fall. So definitely, within the short span of a single human lifetime, the climate has changed enormously. Definitely, sea level is rising again. There's no doubt that people within who live within 2 or 3 feet of the sea are going to be finding their feet underwater within a few years from now.
 
 [02:33:01] Art Bell:  
 Okay, perhaps finally from Sedona, Arizona comes Tobias. Hi, Tobias.

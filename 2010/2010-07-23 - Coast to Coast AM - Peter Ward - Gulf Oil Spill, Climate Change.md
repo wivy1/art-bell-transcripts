@@ -759,7 +759,7 @@ The caller has a great point that obviously Mercury is so close to the Sun that 
 Of course.
 
 [02:05:04] Peter Ward:  
-But the fact that the Earth is showing these what is really going to be five or six degrees in the next 60, 70 years that the IPCC is to be agreed. That's so far out of the ballpark of anything else happening in the solar system. I mean, it's just outrageous what's going on compared to the others. Yeah, Mercury is going to raise so many degrees above what it was. It's a relative statement. So again, it just it totally discredits the idea that it is not something of our atmosphere, but it's something of outer space that's warming us.
+But the fact that the Earth is showing these what is really going to be 5 or 6 degrees in the next 60, 70 years that the IPCC is to be agreed. That's so far out of the ballpark of anything else happening in the solar system. I mean, it's just outrageous what's going on compared to the others. Yeah, Mercury is going to raise so many degrees above what it was. It's a relative statement. So again, it just it totally discredits the idea that it is not something of our atmosphere, but it's something of outer space that's warming us.
 
 [02:05:40] Art Bell:  
 Okay, good enough. Wildcard line, you are on the air from wherever you are with Dr. Peter Ward and Art Bell. Hi.

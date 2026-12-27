@@ -1473,7 +1473,7 @@ Yeah, I'd never seen anything like this. And then, following that experience, a 
 Really?
 
 [01:41:44] Caller 17 (Bill):  
-And I couldn't compare it to anything I'd seen before. It has like a 17-foot wingspan. The thing is over like six or seven feet tall. It's got a humanoid type body. I saw that movie, Jeepers Creepers, and it just sent a chill up my spine. It looks so much like that.
+And I couldn't compare it to anything I'd seen before. It has like a 17-foot wingspan. The thing is over like 6 or 7 feet tall. It's got a humanoid type body. I saw that movie, Jeepers Creepers, and it just sent a chill up my spine. It looks so much like that.
 
 [01:42:01] Art Bell:  
 I hope the hell we're not doing it. But

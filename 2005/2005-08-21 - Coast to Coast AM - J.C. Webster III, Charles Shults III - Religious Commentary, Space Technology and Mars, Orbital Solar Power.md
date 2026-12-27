@@ -1595,7 +1595,7 @@ The fibers, yes, the fibers have been successfully manufactured, and it looks li
 Okay, this sounds like Jack and the Beanstalk. How would you begin building this monstrosity? Would you start from the ground going up?
 
 [00:59:17] Charles Shults III:  
-Actually, you'd start from orbit because you'd put a factory or a manufacturing facility and an assembly plant up in orbit, and then you would start building the cable and extending it toward the ground. And if you just manufactured four or five kilometers a day, well, in no time at all, the thing would be scraping on the ground, and then you'd anchor it down and you'd send up your first cable car.
+Actually, you'd start from orbit because you'd put a factory or a manufacturing facility and an assembly plant up in orbit, and then you would start building the cable and extending it toward the ground. And if you just manufactured 4 or 5 kilometers a day, well, in no time at all, the thing would be scraping on the ground, and then you'd anchor it down and you'd send up your first cable car.
 
 [00:59:41] Art Bell:  
 It seems. What would hold it? Just the strength. Just yeah. What would hold it up? Is it okay?

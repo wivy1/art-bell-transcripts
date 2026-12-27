@@ -1187,7 +1187,7 @@ But a couple of you can see how the clouds are simply notched at regular interva
 I do.
 
 [01:34:14] Scott Stevens:  
-You see how about every four kilometers, every four or five kilometers, they're just hatched, and it's the regular interval. And when you begin to climb up from the back of that cold front, there is an opening or a large square, and where that opening begins, the clouds are shifted exactly 90 degrees.
+You see how about every four kilometers, every 4 or 5 kilometers, they're just hatched, and it's the regular interval. And when you begin to climb up from the back of that cold front, there is an opening or a large square, and where that opening begins, the clouds are shifted exactly 90 degrees.
 
 [01:34:30] Art Bell:  
 Oh, I do see that.

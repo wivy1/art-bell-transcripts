@@ -1415,7 +1415,7 @@ Thank you very much. Well, my story basically is, I guess, kind of unique becaus
 You mean like a blob of?
 
 [02:02:21] Caller 17 (Tim):  
-Yeah, and it started and it shot towards me. I'm like, whoa! And I slammed on the brakes, and it just passed through me and over my head. Stupid me! I forgot that it was raining. The brakes locked up, so I started to pump the brakes, and after pumping the brakes, I pulled over to the right, and I came like within feet, like two or three feet from a police car, and I was just in shock. Police officer walks out of the car, looks at me, and he said, "Are you okay?" I said, "Yes," and he said, "Did you see what I saw? Did you see what I see?" And I said, "No," because I thought he would like take me to a rubber room or have me arrested for being under the influence. And I go, no officer. And he heard the radio on. He goes, "Ooh, ghost to ghost, huh?" And I go, "Huh?"
+Yeah, and it started and it shot towards me. I'm like, whoa! And I slammed on the brakes, and it just passed through me and over my head. Stupid me! I forgot that it was raining. The brakes locked up, so I started to pump the brakes, and after pumping the brakes, I pulled over to the right, and I came like within feet, like 2 or 3 feet from a police car, and I was just in shock. Police officer walks out of the car, looks at me, and he said, "Are you okay?" I said, "Yes," and he said, "Did you see what I saw? Did you see what I see?" And I said, "No," because I thought he would like take me to a rubber room or have me arrested for being under the influence. And I go, no officer. And he heard the radio on. He goes, "Ooh, ghost to ghost, huh?" And I go, "Huh?"
 
 [02:03:09] Art Bell:  
 Really?
