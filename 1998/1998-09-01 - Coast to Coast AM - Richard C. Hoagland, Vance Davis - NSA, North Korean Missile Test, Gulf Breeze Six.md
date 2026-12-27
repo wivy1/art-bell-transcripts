@@ -902,7 +902,13 @@ Dames said somebody would be in jail. Let me tell you why that's not happening.
 Okay.
 
 [00:51:41] Richard C. Hoagland:  
-And it has to do with what happened to Flight 800, TWA 800. Around 800, as you know, I got pulled into this by people calling me. Very similar to what's happened the last few days, giving me information, stories from military sources, from FAA sources, from pilot sources, from Boeing engineer sources, and my conclusion, even before you found Commander Donaldson, was that that aircraft was shot down with a missile.
+And it has to do with what happened to Flight 800, TWA 800. Around 800, as you know, I got pulled into this by people calling me. Very similar to what's happened the last few days, giving me information, stories from military sources, from FAA sources, from pilot sources, from Boeing engineer sources, and my conclusion, even before you found Commander Donaldson-
+
+[00:52:06] Art Bell:  
+Mm-hmm.
+
+[00:52:07] Richard C. Hoagland:  
+Was that that aircraft was shot down with a missile.
 
 [00:52:09] Art Bell:  
 Mm-hmm.
