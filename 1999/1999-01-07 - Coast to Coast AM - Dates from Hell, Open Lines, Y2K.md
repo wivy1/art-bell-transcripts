@@ -2101,22 +2101,28 @@ Why would they do that?
 To control currency or to control any means of exchange, so that they can reissue a new currency or whatever they want to do. I suppose that would be my best guess, anyway. And in regard to your thing about the phone companies, yeah, I'm having a lot of the same trouble. I work for a small radio station up here.
 
 [01:36:11] Art Bell:  
-You too,
+You too?
 
 [01:36:13] Caller 24 (Nick):  
-and
+And-
 
 [01:36:14] Art Bell:  
-really, you've been getting all circuits are busy and fast busy signals, that kind of crap.
+Really?
+
+[01:36:15] Caller 24 (Nick):  
+Yeah.
+
+[01:36:15] Art Bell:  
+You've been getting all circuits are busy and fast busy signals, that kind of crap.
 
 [01:36:19] Caller 24 (Nick):  
-A lot of the, as a matter of fact, this is the first time I've been able to get through. I knew,
+A lot of the, as a matter of fact, this is the first time I've been able to get through on this-
 
 [01:36:24] Art Bell:  
-I knew it. I knew it. I knew I couldn't be the only one
+I knew, I knew it. I knew it. I knew I couldn't be the only one.
 
 [01:36:28] Caller 24 (Nick):  
-on this line. You're trying to call in on your line. I've been getting the same thing for the last couple of months or so, three months.
+On this line. You're trying to call in on your line. I've been getting the same thing for the last couple of months or so, three months.
 
 [01:36:35] Art Bell:  
 No kidding.

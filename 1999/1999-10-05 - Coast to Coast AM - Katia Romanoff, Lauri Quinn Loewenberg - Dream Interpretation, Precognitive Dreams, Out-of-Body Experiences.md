@@ -1193,7 +1193,13 @@ No, no. I'm just checking.
 No, no, no, no, nothing like that. It's just a big, powerful animal, and I often have dreams like that of different kinds of animals, where they come up to me, and they're really big and powerful, like even like a gorilla. I've had a dream where several times where a big, powerful gorilla was, you know, right at me, and it wasn't, it wouldn't hurt me, but I could feel like it was gonna, you know, it could.
 
 [01:41:54] Katia Romanoff:  
-Charles, you're describing yourself. You're saying big, powerful, a magnificent animal. That's you. You have that within you, and it's trying to get your attention. It says, "See, I won't hurt you, even though I have the ability to hurt other things. You, I will not hurt. In other words, you could choose in your business to climb all over everyone and not care who or what gets hurt, but you don't.
+Charles, you're describing yourself.
+
+[01:41:57] Art Bell:  
+Mm.
+
+[01:41:57] Katia Romanoff:  
+You're saying big, powerful, a magnificent animal. That's you. You have that within you, and it's trying to get your attention. It says, "See, I won't hurt you, even though I have the ability to hurt other things. You, I will not hurt." In other words, you could choose in your business to climb all over everyone and not care who or what gets hurt, but you don't.
 
 [01:42:23] Lauri Quinn Loewenberg:  
 You know what, Charles is your name, right?
