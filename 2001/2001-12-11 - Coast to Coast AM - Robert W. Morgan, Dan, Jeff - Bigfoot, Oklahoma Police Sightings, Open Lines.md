@@ -830,7 +830,7 @@ It was a big gun, big caliber.
 I guess it was. Okay, I was curious that sometimes they'll come to target practice and watch.
 
 [01:20:59] Dan:  
-And when we both had a target picture, you know, we both had guns drawn and a target picture to shoot at, and we're both trained, you know, to kill. And at no time did either one of us it never crossed either one of our minds to go ahead and shoot it because we knew we were, you know, our the caliber of weapons that we had were just too small.
+And when we both had a target picture, you know, we both had guns drawn and a target picture to shoot at, and we're both trained, you know, to kill. And at no time did either one of us it never crossed either one of our minds to go ahead and shoot it because we knew we were, you know, our the caliber of weapons that we had were just too small. There's no way.
 
 [01:21:20] Robert W. Morgan:  
 I'm glad you didn't do it anyway.
@@ -848,10 +848,28 @@ Yeah,
 All right.
 
 [01:21:25] Robert W. Morgan:  
-He never threatened you, did he?
+And he never threatened you, did he?
 
 [01:21:27] Dan:  
-No, no. We had gone back since, and I know what you were going to say to that about you're glad that I didn't shoot it because of the theory that if there's one, there's probably at least one more there. You bet. And we have gone back since, and we'll have. I've heard rocks clacking together on one side of the camp. I mean, we're talking 10 feet in the woods, and 20 feet on the other side of the woods. You'd hear rocks clacking and movement, and so on and so forth.
+No, no. We had gone back since, and I know what you were going to say to that about you're glad that I didn't shoot it because of the theory that if there's one, there's probably at least one more there.
+
+[01:21:42] Robert W. Morgan:  
+You bet.
+
+[01:21:43] Dan:  
+And we have gone back since, and we'll have- I've heard rocks clacking together on
+
+[01:21:49] Robert W. Morgan:  
+Mm-hmm.
+
+[01:21:49] Dan:  
+One side of the camp.
+
+[01:21:50] Art Bell:  
+Wow.
+
+[01:21:50] Dan:  
+I mean, we're talking 10 feet in the woods, and 20 feet on the other side of the woods. You'd hear rocks clacking and movement, and so on and so forth.
 
 [01:21:59] Art Bell:  
 Well, Dan, in the same area, have there been locals reporting anything like this?

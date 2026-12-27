@@ -557,7 +557,13 @@ No, I'm with you too. I mean, conventional electrical engineering and physics is
 I mean that's an outrageous. That's just an outrageous voltage.
 
 [00:38:09] Richard C. Hoagland:  
-Let me understand, Colin. If you were to stand still in these formations at a particular spot, you'd get your plus 80 volts. Absolutely. If you moved a little bit to the left or right or north or south,
+Let me understand, Colin. If you were to stand still in these formations at a particular spot, you'd get your plus 80 volts.
+
+[00:38:18] Colin Andrews:  
+Absolutely. Only-
+
+[00:38:19] Richard C. Hoagland:  
+If you moved a little bit to the left or right or north or south,
 
 [00:38:22] Colin Andrews:  
 Nothing.
@@ -572,13 +578,19 @@ Zero.
 Was it when you were standing at the peak, was it pulsing or was it constant?
 
 [00:38:31] Colin Andrews:  
-No, at whilst if you were stood on the actual grid line, it was constant. I see. Only by moving,
+No, at whilst if you were stood on the actual grid line, it was constant.
+
+[00:38:36] Richard C. Hoagland:  
+I see.
+
+[00:38:36] Colin Andrews:  
+It's only by moving-
 
 [00:38:38] Richard C. Hoagland:  
-Pulsing was basically you're walking through the electrostatic pattern.
+So the pulsing was basically you're walking through the electrostatic pattern.
 
 [00:38:41] Colin Andrews:  
-From the zero point.
+Correct. Correct. From the zero point to the peak.
 
 [00:38:42] Art Bell:  
 Yeah, if it's pulsing, you see at a high enough frequency, it's going to appear to be a steady voltage anyway because it's in essence vibrating. You can think of it as vibrating.

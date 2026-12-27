@@ -1589,13 +1589,25 @@ How would I have stopped it in the '40s in the U.S.?
 Yes.
 
 [02:36:39] John Zerzan:  
-I don't know. I might have. I might have. I don't know. I'm not the- I'm not a conscientious objector. I'm not a pacifist, so I mean, I would have perhaps ended up in the military. I see. I don't know.
+I don't know. I might have. I might have. I don't know. I'm not the- I'm not a conscientious objector. I'm not a pacifist, so I mean, I would have perhaps ended up in the military.
+
+[02:36:50] Art Bell:  
+I see. Okay.
+
+[02:36:50] John Zerzan:  
+I don't know.
 
 [02:36:51] Art Bell:  
-That's interesting. But other than that, you know, I'll move on from that. Other than that, for example, today, you don't see the need for a military. Yes.
+That's interesting. But other than that, you know, I'll move on from that. Other than that, for example, today, you don't see the need for a military. Yes?
 
 [02:37:03] John Zerzan:  
-Well, it's. I mean, let's put it this way: if you could say, you could pose it this way. What if there was some kind of revolution that I'm talking about, other people are talking about? Then other countries might just take advantage of that. You could put it that way, perhaps. And then, what would happen if we undid all this stuff, including all the high-tech weaponry and everything else? Right. Then we'd be prey to the other people that that haven't done it yet.
+Well, it's. I mean, let's put it this way: if you could say, you could pose it this way. What if there was some kind of revolution that I'm talking about, other people are talking about? Then other countries might just take advantage of that. You could put it that way, perhaps. And then, what would happen if we undid all this stuff, including all the high-tech weaponry and everything else?
+
+[02:37:25] Art Bell:  
+Right.
+
+[02:37:25] John Zerzan:  
+Then we'd be prey to the other people that that haven't done it yet.
 
 [02:37:30] Art Bell:  
 Yes, isn't that logical?
@@ -2114,16 +2126,34 @@ Well, you have me in terms of the technical stuff of how it actually works. But 
 And many of them are interfering with legitimate broadcasters. Neither one getting heard very well. That's my point.
 
 [03:41:59] John Zerzan:  
-Aren't they so low powered and local that that doesn't happen all that much? Or sometimes,
+Aren't they so low powered and local that that doesn't happen all that much? Or-
 
 [03:42:04] Art Bell:  
-But you know, if and the FCC clamps down, and they damn well ought to clamp down.
+Oh, sometimes. But you know, if- and the FCC clamps down, and they damn well ought to clamp down.
 
 [03:42:08] John Zerzan:  
-Well, they have. They've been there have been raids. Yep. But I don't know. That's if you think that it's legitimate to visit some damage on a corporation that's these mega commercial radio stations. I mean, I don't have a lot of respect for the stuff that they're pumping out. It's part of the
+Well, they have. They've been- there have been raids.
+
+[03:42:12] Art Bell:  
+Yep.
+
+[03:42:12] John Zerzan:  
+But I don't know. That's if you think that it's legitimate to visit some damage on a corporation that's these mega commercial radio stations. I mean, I don't have a lot of respect for the stuff that they're pumping out. It's part of the-
 
 [03:42:30] Art Bell:  
-Well, one thing they're pumping out right now is you. Some of the biggest listen. Right here, WABC in New York, WLS in Chicago, KFI in Los Angeles. We're talking some of the well, the biggest radio stations in the entire country right now, and they're pumping out you.
+Well, one thing they're pumping out right now is you.
+
+[03:42:31] John Zerzan:  
+Part of the stupid culture.
+
+[03:42:32] Art Bell:  
+Some of the biggest- listen.
+
+[03:42:34] John Zerzan:  
+Right here. Yep.
+
+[03:42:35] Art Bell:  
+WABC in New York, WLS in Chicago, KFI in Los Angeles. We're talking some of the well, the biggest radio stations in the entire country right now, and they're pumping out you.
 
 [03:42:44] John Zerzan:  
 There you go. Another contradiction, eh?
