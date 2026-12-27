@@ -56,13 +56,13 @@ The whole area is so, I don't know, early America beautiful. I mean, it's just a
 Oh yeah, and the wind's not blowing. It's like 80 degrees here.
 
 [00:07:52] Art Bell:  
-It's 80 there. Uh huh. We're getting 40 miles per hour plus. It's screaming. The devil winds of the desert, I call it. All right.
+It's 80 there. Uh huh. We're getting 40 miles per hour plus. It's screaming. The devil winds of the desert, I call it. All right, well, so anyway-
 
 [00:08:00] Dannion Brinkley:  
-When it's not lightning.
+Long as it's not lightning.
 
 [00:08:02] Art Bell:  
-Yeah. Well, hey, did you like my little or maybe you didn't like? I don't know. When you hear that sound, does that have a sort of a mental effect on you?
+Yeah. Yeah. Well, hey, did you like my little or maybe you didn't like? I don't know. When you hear that sound, does that have a sort of a mental effect on you?
 
 [00:08:14] Dannion Brinkley:  
 Absolutely, it does.
@@ -1506,25 +1506,43 @@ Starts to sound a little religious here at cathedral.
 Yeah, but when I've been to I did a tour of Europe, and I went into all the cathedrals of Europe.
 
 [01:35:29] Art Bell:  
-Yes, I've been in many of them. I mean, there. When you go into them, you
+Yes, I've been in many of them. I mean, they're-
+
+[01:35:32] Dannion Brinkley:  
+Yeah.
+
+[01:35:32] Art Bell:  
+They're- when you go into them, you have- you feel-
 
 [01:35:35] Dannion Brinkley:  
-Have you feel it will make you reverent.
+It will make you reverent. I don't care who you are.
 
 [01:35:36] Art Bell:  
-I don't care who you are. That's right. Okay, so a cathedral, huh?
+Yeah, of course. That's right.
+
+[01:35:38] Dannion Brinkley:  
+You know, and-
+
+[01:35:38] Art Bell:  
+Okay, so a cathedral, huh?
 
 [01:35:39] Dannion Brinkley:  
-Yeah, I mean, they will make you in awe of the human consciousness, and they built them and designed them in sacred art and forms that that came from over there. I've seen the original model now, Art, of where those cathedrals came from. The original models over there in the spirit world, and it's where you come from, and it's a place that you're a part of that you go to after you have this near-death experience, or this death and the panoramic life review. You go to this place, and it's where you reunite with your grouping. You know, you we come from different levels and different places, and some of us are more advanced than others, and some of us like me are lesser advanced. Then we have medium range people and teams come. I mean, this is what I believe because I've watched it through three, and I've been you know.
+Yeah, I mean, they will make you in awe of the human consciousness, and they built them and designed them in sacred art and forms that that came from over there. I've seen the original model now, Art, of where those cathedrals came from. The original models over there in the spirit world, and it's where you come from, and it's a place that you're a part of that you go to after you have this near-death experience, or this death and the panoramic life review. You go to this place, and it's where you reunite with your grouping. You know, you we come from different levels and different places, and some of us are more advanced than others, and some of us like me are lesser advanced. Then we have medium range people and teams come.
+
+[01:36:20] Art Bell:  
+I know.
+
+[01:36:21] Dannion Brinkley:  
+I mean, this is what I believe because I've watched it through three, and I've been you know.
 
 [01:36:25] Art Bell:  
 All right, so then what came to you then?
 
 [01:36:27] Dannion Brinkley:  
-Then these 12 beings appeared, and I always have to start out by saying they are like colors. They were like honor and greatness and everything that you would think of if you could see a being, and they were spaced apart and they were animated, but they were beings that were different from the being that was with me. With
+Then these 12 beings appeared, and I always have to start out by saying they are like colors. They were like honor and greatness and everything that you would think of if you could see a being, and they were spaced apart and they were animated, but they were beings that were different from the being that was with me. They were-
 
 [01:36:48] Art Bell:  
-With or without specific form.
+With- with or without specific form?
 
 [01:36:50] Dannion Brinkley:  
 They had form. They had an outline and a form.
@@ -2934,20 +2952,32 @@ Okay.
 [03:08:35] Dannion Brinkley:  
 And using the spheres of music. Now this may be odd to you, but you think of a song that you composed for your father, a song that you would compose about your father, and as you find those chords and that musical in those spheres, and you play that music for your mother, it gives him a way to take the spheres of music or the spheres of sound that vibration move through you as you compose it and play it for her, and you will see a miraculous improvement in the condition of her, and in the condition of how well she's able to regain as much of the use of herself as she should as a stroke. But you know, you are the vehicle.
 
+[03:09:15] Caller 17 (Rod):  
+Um-
+
 [03:09:16] Dannion Brinkley:  
-Sorry.
+Try me.
 
 [03:09:16] Caller 17 (Rod):  
-A couple questions: Am I going to make out career-wise for the next couple of years?
+A couple questions: Am I going to make out career-wise for the next couple of years? And-
+
+[03:09:24] Dannion Brinkley:  
+Well-
 
 [03:09:24] Art Bell:  
-And no, we're not doing.
+No, we're not doing psy-
 
 [03:09:25] Dannion Brinkley:  
-I can do that for this one, Art. If you do what I tell you, you will. If you go and write this song for your mother, and you know, you'd be amazed at what's going to happen when you get your father to come and help you as you write a song thinking about your father, and you play it for your mother, you'll be amazed.
+I can do that for this one, Art. If you do what I tell you, you will.
+
+[03:09:29] Caller 17 (Rod):  
+And-
+
+[03:09:29] Dannion Brinkley:  
+If you go and write this song for your mother, and you know, you'd be amazed at what's going to happen when you get your father to come and help you as you write a song thinking about your father, and you play it for your mother, you'll be amazed at what happens to your career.
 
 [03:09:40] Art Bell:  
-All right, now let me stop you cold, Dan. I know, and I, a lot of the audience knows you can do psychic readings. We don't do those, and I don't do them on this program. And I know it's irresistible for you.
+All right, now let me, let me stop you cold, Dan. I know, and I, a lot of the audience knows you can do psychic readings. We don't do those, and I don't do them on this program. And I know it's irresistible for you.
 
 [03:09:56] Dannion Brinkley:  
 I know I'm cheating, Art, but I had to get one in.
@@ -2958,18 +2988,28 @@ Hold on, hold on, hold on, as best you can, Dan, and don't do it.
 [03:10:04] Dannion Brinkley:  
 Okay.
 
-Sorry, you caught it.
+[03:10:06] Art Bell:  
+All right.
+
+[03:10:06] Dannion Brinkley:  
+Sorry, you caught me.
 
 [03:10:07] Art Bell:  
-Wildcard line, you're on the air with Dannion Brinkley.
+All right. Wildcard line, you're on the air with Dannion Brinkley.
 
 [03:10:10] Art Bell:  
 Hello.
 
 [03:10:11] Caller 18 (Cayman):  
-Hello. Hello. Well, hello. What a pleasure, Art. Dannion.
+Hello.
 
-[03:10:15] Art Bell:  
+[03:10:12] Art Bell:  
+Hello.
+
+[03:10:13] Caller 18 (Cayman):  
+Well, hello. What a pleasure, Art. Dannion.
+
+[03:10:15] Dannion Brinkley:  
 Hello.
 
 [03:10:15] Caller 18 (Cayman):  

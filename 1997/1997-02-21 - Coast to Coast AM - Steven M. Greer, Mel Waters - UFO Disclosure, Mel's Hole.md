@@ -3142,26 +3142,41 @@ As far as I know, there's no newspaper accounts of it. You know, not in the Dail
 [03:09:45] Art Bell:  
 Well, there will be now. There will be now.
 
+[03:09:47] Mel Waters:  
+Oh-
+
 [03:09:47] Caller 33 (Barry):  
-Well, as usual, you've heard it here first, folks, on Art Bell, before I get serious, I just wanted to kind of lighten things up here and ask if you'd consider making a contract with the refuse collection department from Yakima County. You could probably make a killing on that.
+Well, as usual, you've heard it here first, folks, on Art Bell.
+
+[03:09:51] Art Bell:  
+That's right. That's right.
+
+[03:09:52] Caller 33 (Barry):  
+Before I get serious, I just wanted to kind of lighten things up here and ask if you'd consider making a contract with the refuse collection department from Yakima County. You could probably make a killing on that.
 
 [03:10:04] Mel Waters:  
 You know, I read an article in the paper how they wanted to close down our local dump out here, and I almost seriously suggested.
 
 [03:10:15] Art Bell:  
-Listen, there's another. Here's another possibility for you. Do you know that I live near an area where there's supposed to be a high level nuclear dump? Now, if this is really in effect a bottomless pit, whoa! You may have something that the U.S. government wants,
+All right, listen, there's another. Here's another possibility for you. Do you know that I live near an area where there's supposed to be a high level nuclear dump? Now, if this is really in effect a bottomless pit, whoa! You may have something that the U.S. government wants,
 
 [03:10:35] Mel Waters:  
 So I could like rent this thing out.
 
 [03:10:36] Art Bell:  
-You're damn right, and move away as quick as possible.
+You're damn right.
+
+[03:10:37] Caller 33 (Barry):  
+Mm-hmm.
+
+[03:10:37] Mel Waters:  
+And move away as quick as possible.
+
+[03:10:38] Art Bell:  
+They'd bring- Well-
 
 [03:10:39] Caller 33 (Barry):  
-Anyways,
-
-[03:10:42] Caller 33 (Barry):  
-I wanted to mention here. We've got many, many mediums of technology, and the gentleman who suggested radar, I think, was onto something. You know, say, for instance, that Guinness was a, you know, came out and was going to- you know, they're pretty thorough with their investigation before they're going to print you.
+Anyways, I wanted to mention here. We've got many, many mediums of technology, and the gentleman who suggested radar, I think, was onto something. You know, say, for instance, that Guinness was a, you know, came out and was going to- you know, they're pretty thorough with their investigation before they're going to print you.
 
 [03:11:07] Art Bell:  
 Yeah, that's true.
@@ -3332,7 +3347,7 @@ Hello, Terry. Oh, you up in Washington again?
 Yeah. Right. Well, I was wondering about how much does 15 miles of fishing line weigh?
 
 [03:16:14] Mel Waters:  
-I have no idea. I'm just letting that sucker go down. I have not-
+I have no idea. I'm just letting that sucker go down. I have not reeled it in.
 
 [03:16:18] Caller 35 (Terry):  
 What if you've already hit the bottom and you got a pound of fishing line on it?
@@ -3341,10 +3356,16 @@ What if you've already hit the bottom and you got a pound of fishing line on it?
 That's right.
 
 [03:16:23] Caller 35 (Terry):  
-Letting it down.
+You're just letting it down.
 
 [03:16:25] Mel Waters:  
-Yeah, I should hit the bottom. I should weigh one of those spools because I'm getting them in 5,000-yard spools.
+Yeah, I should-
+
+[03:16:25] Caller 35 (Terry):  
+You've already hit the bottom.
+
+[03:16:27] Mel Waters:  
+I should weigh one of those spools because I'm getting them in 5,000-yard spools.
 
 [03:16:32] Caller 35 (Terry):  
 Yeah.
