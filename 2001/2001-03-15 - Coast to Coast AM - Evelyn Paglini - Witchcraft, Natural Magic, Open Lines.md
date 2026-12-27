@@ -1301,7 +1301,7 @@ You know, you in your listening audience, and I have permission from this one pe
 Yes.
 
 [01:29:46] Evelyn Paglini:  
-I have one man who had had a curse placed upon him from a South African voodoo priest. Not only was he fighting demons in the night where he could not sleep, but he had a growth that was on his back. He was in his late fifties, and his life for the last twenty some odd years had been hell. When I got involved with him, not only did we remove the curse, give him his sleepless nights, take away the growth on his shoulder, but I also increased his love life. Where now he's married and just recently had a child.
+I have one man who had had a curse placed upon him from a South African voodoo priest. Not only was he fighting demons in the night where he could not sleep, but he had a growth that was on his back. He was in his late fifties, and his life for the last 20 some odd years had been hell. When I got involved with him, not only did we remove the curse, give him his sleepless nights, take away the growth on his shoulder, but I also increased his love life. Where now he's married and just recently had a child.
 
 [01:30:26] Art Bell:  
 Yeah. Now, see, that's practical magic. You really did.

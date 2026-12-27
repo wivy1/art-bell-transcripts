@@ -1847,7 +1847,7 @@ Apparently so. Now, this comes out of the movie JFK. But I've got to tell you ri
 No kidding.
 
 [02:41:37] M. R. Franks:  
-Long, long ago, we're going back thirty some years, but I worked for Jim Garrison back then, and my mind. When the film and the book represent that this occurred in a newspaper in Australia, I've never gone and researched the newspaper, but I have no reason to doubt it. They're from what I consider highly credible sources. Of course, my former boss is a highly credible source to me. In any event,
+Long, long ago, we're going back 30 some years, but I worked for Jim Garrison back then, and my mind. When the film and the book represent that this occurred in a newspaper in Australia, I've never gone and researched the newspaper, but I have no reason to doubt it. They're from what I consider highly credible sources. Of course, my former boss is a highly credible source to me. In any event,
 
 [02:42:06] Art Bell:  
 Well, I'm going to do some research on that, and maybe you can help me with that. I would love to have any documentation of that you might have at all. First-time caller line, you're on the air with Professor Franks. Hello.

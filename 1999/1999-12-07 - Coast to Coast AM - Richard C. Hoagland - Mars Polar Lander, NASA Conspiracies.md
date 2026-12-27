@@ -658,7 +658,7 @@ That every other, you know, high value-and I'll use that as opposed to extraordi
 That's kind of different. Yes.
 
 [00:59:05] Richard C. Hoagland:  
-So obviously, there is an emotional, subjective, psychological, qualitative component, and it can never be divorced. The problem is, the science is supposed to try to eliminate this uneven playing field. Is supposed to at least go through the pretense that we subject all claims to the same standard. Well, in fact, over the last 25 or 30 years, the Cydonia claim-the discovery by an official NASA mission to Mars of evidence that looks like life-as part of the search for life, which is what Viking was about-has been met not with any objective, rational, public test of that hypothesis, but has been met with ridicule, with character assassination, with all kinds of things beyond the realm of possibility, with the hiding of data, with the lying about evidence, with misleading letters going to Congress, and all of this is not Hoagland claiming it. This is all in Stan McDaniel's epic work on the study of the investigation of Cydonia that did not take place for a quarter of a century, for one human generation. Then we get to the point where we're going to send a mission back, the first mission in twenty some years called Mars Observer, and I am in a debate on Good Morning America with the program scientist Bevan French, and during that whole debate, all that we ask for is look, test the theory, test the hypothesis, simply take new pictures and give them to us live, so we won't be snookered,
+So obviously, there is an emotional, subjective, psychological, qualitative component, and it can never be divorced. The problem is, the science is supposed to try to eliminate this uneven playing field. Is supposed to at least go through the pretense that we subject all claims to the same standard. Well, in fact, over the last 25 or 30 years, the Cydonia claim-the discovery by an official NASA mission to Mars of evidence that looks like life-as part of the search for life, which is what Viking was about-has been met not with any objective, rational, public test of that hypothesis, but has been met with ridicule, with character assassination, with all kinds of things beyond the realm of possibility, with the hiding of data, with the lying about evidence, with misleading letters going to Congress, and all of this is not Hoagland claiming it. This is all in Stan McDaniel's epic work on the study of the investigation of Cydonia that did not take place for a quarter of a century, for one human generation. Then we get to the point where we're going to send a mission back, the first mission in 20 some years called Mars Observer, and I am in a debate on Good Morning America with the program scientist Bevan French, and during that whole debate, all that we ask for is look, test the theory, test the hypothesis, simply take new pictures and give them to us live, so we won't be snookered,
 
 [01:00:37] Art Bell:  
 Right?
@@ -1694,7 +1694,7 @@ That the human race has evolved from the caves.
 Oh, yeah.
 
 [02:05:05] Richard C. Hoagland:  
-We finally developed spaceships, and we're exploring our own backyard for the first time. Right. So we started sending out probes thirty some years ago. The first Mars mission, successful mission, was 1965.
+We finally developed spaceships, and we're exploring our own backyard for the first time. Right. So we started sending out probes 30 some years ago. The first Mars mission, successful mission, was 1965.
 
 [02:05:18] Art Bell:  
 That's right.

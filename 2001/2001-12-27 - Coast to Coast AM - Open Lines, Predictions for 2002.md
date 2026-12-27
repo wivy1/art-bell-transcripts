@@ -742,7 +742,7 @@ Oh, he absolutely would be. Why? Oh, he's written so many books, and many, in fa
 What is happening now with the Catholic Church? Is it in a resurgence? Are all churches now in a resurgence?
 
 [01:00:30] Caller 12:  
-I think that the Catholic Church is in a resurgence, absolutely. And I think that John Paul II has so much to do with it. He, I think, he will go down as one of the doctors of the Church in the future, the effect that he's had in the last twenty some years is enormous, and Father Groeschel is so cognizant of all these aspects as well as other religions. He's really all right.
+I think that the Catholic Church is in a resurgence, absolutely. And I think that John Paul II has so much to do with it. He, I think, he will go down as one of the doctors of the Church in the future, the effect that he's had in the last 20 some years is enormous, and Father Groeschel is so cognizant of all these aspects as well as other religions. He's really all right.
 
 [01:01:06] Art Bell:  
 Sold.

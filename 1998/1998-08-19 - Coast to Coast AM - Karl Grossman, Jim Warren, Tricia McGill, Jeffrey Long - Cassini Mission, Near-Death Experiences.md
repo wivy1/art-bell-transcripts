@@ -446,7 +446,7 @@ And they can be, especially children, can be pulled out of ice water after they 
 All right. What about room temperature? Let's say that you're working on a patient. You've got a patient in an operating room, and the heart ceases functioning, and you're monitoring brain wave activity. Would you normally expect to see a cessation of measurable activity in three to five minutes at room temperature?
 
 [00:44:17] Jeffrey Long:  
-Somewhere around three to five minutes, you're talking about some significant damage. You get out five to ten or more minutes, and you're probably going to have some irreversible cessation of brain function, I.e., our current concept of clinical brain death.
+Somewhere around three to five minutes, you're talking about some significant damage. You get out 5 to 10 or more minutes, and you're probably going to have some irreversible cessation of brain function, I.e., our current concept of clinical brain death.
 
 [00:44:30] Art Bell:  
 And yet, there are people like Dannion Brinkley, friend of mine, and others who have been dead at room temperatures or even above because he was struck by lightning.

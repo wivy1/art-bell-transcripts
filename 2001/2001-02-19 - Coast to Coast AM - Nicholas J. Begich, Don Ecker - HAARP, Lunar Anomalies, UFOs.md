@@ -1736,7 +1736,7 @@ I have some things that are truly astounding. It's kind of like that letter you 
 Right, of course, you're not going to give the book away.
 
 [02:41:42] Don Ecker:  
-So the bottom line is, what I'm trying to do is, when this book is published, raise enough real questions, and I'm not talking about, you know, I'm not talking about foo for all. I'm not talking about bogus material. I'm talking about real, ironclad, legitimate questions that NASA has been ducking for thirty plus years.
+So the bottom line is, what I'm trying to do is, when this book is published, raise enough real questions, and I'm not talking about, you know, I'm not talking about foo for all. I'm not talking about bogus material. I'm talking about real, ironclad, legitimate questions that NASA has been ducking for 30 plus years.
 
 [02:42:05] Art Bell:  
 Yes, you're telling me that's what what what is in your book is like a generation or two beyond what you've let me see on the website.

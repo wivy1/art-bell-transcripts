@@ -439,7 +439,7 @@ You might want to go up to X40, X50, something like that.
 X40 or X50.
 
 [00:40:19] Ramon E. Lopez:  
-Yeah, that's and let me tell you, Art, this is just totally a guess. The biggest thing that we've got on record for forty some years is X28. So let's go ahead and make an X50, and who knows? That might not be enough either to capture some flares.
+Yeah, that's and let me tell you, Art, this is just totally a guess. The biggest thing that we've got on record for 40 some years is X28. So let's go ahead and make an X50, and who knows? That might not be enough either to capture some flares.
 
 [00:40:34] Art Bell:  
 Uh huh.

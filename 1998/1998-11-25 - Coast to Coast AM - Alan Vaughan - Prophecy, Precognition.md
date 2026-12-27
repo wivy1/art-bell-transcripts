@@ -682,10 +682,10 @@ And that the United States is paying for all this.
 How old are you, Doctor?
 
 [00:53:14] Alan Vaughan:  
-I'll be sixty-two next month.
+I'll be 62 next month.
 
 [00:53:17] Art Bell:  
-Sixty-two. So you've been doing this for a while.
+62. So you've been doing this for a while.
 
 [00:53:19] Alan Vaughan:  
 Yes, I've been.

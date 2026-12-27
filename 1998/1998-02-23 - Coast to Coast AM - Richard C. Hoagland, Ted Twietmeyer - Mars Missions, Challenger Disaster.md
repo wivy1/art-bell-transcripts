@@ -89,7 +89,7 @@ Cydonia and other places, there are potentially artificial structures built by s
 Get a sense of how good the Surveyor is. The last photographs we took in orbit of Mars were taken how long ago?
 
 [00:09:54] Richard C. Hoagland:  
-For twenty some years, 1976.
+For 20 some years, 1976.
 
 [00:09:59] Art Bell:  
 So it's 22 years. 1976. Now, how does the resolution from the camera on board Mars Global Surveyor compare to the resolution that we got in 1976? Because I don't know how high the orbit was then or what kind of camera we had.

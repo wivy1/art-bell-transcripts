@@ -718,7 +718,7 @@ Sensitive.
 Sensitive. All right.
 
 [00:35:31] Beverly Jaegers:  
-There there we have to get a whole new vocabulary going here. I've been fighting that for the last thirty some years.
+There there we have to get a whole new vocabulary going here. I've been fighting that for the last 30 some years.
 
 [00:35:37] Art Bell:  
 Huh.

@@ -728,7 +728,7 @@ Correct. Tell them to call in. I'll straighten them out on the timeline. That wi
 Well, is there any margin in your own mind for the possibility that you could be wrong about the timeline?
 
 [00:55:41] Kent Hovind:  
-Oh, certainly. Yeah. I mean, any scientist has to keep his eyes open and say, you know, maybe I'm wrong, and it's a theory. And so far, it's been thirty some years for me studying this avidly, and I see nothing in science to contradict the clear, obvious teaching of Scripture that the Earth is six or seven thousand years old, and there was a flood about 4,500 years ago,
+Oh, certainly. Yeah. I mean, any scientist has to keep his eyes open and say, you know, maybe I'm wrong, and it's a theory. And so far, it's been 30 some years for me studying this avidly, and I see nothing in science to contradict the clear, obvious teaching of Scripture that the Earth is six or seven thousand years old, and there was a flood about 4,500 years ago,
 
 [00:55:59] Art Bell:  
 Right?
@@ -1061,7 +1061,7 @@ If it is, then we better believe it. If it isn't, you can't say it's a good book
 So it's not even a good book. It would be a bad book if it's not true.
 
 [01:12:43] Kent Hovind:  
-Yeah, it's a bad book if it's not true because it's making claims that are simply lies. So I have studied it for thirty some years and have not seen any reason to doubt it scientifically. And I've done 67 debates at universities and would be glad to come do any more. I just can't find any opponents.
+Yeah, it's a bad book if it's not true because it's making claims that are simply lies. So I have studied it for 30 some years and have not seen any reason to doubt it scientifically. And I've done 67 debates at universities and would be glad to come do any more. I just can't find any opponents.
 
 [01:13:00] Art Bell:  
 Really?

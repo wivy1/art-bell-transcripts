@@ -17,7 +17,7 @@ Good evening, Art.
 Hello, Richard. All right. For those who might not have heard our earlier shows in the week, a very, very quick synopsis of the situation.
 
 [00:01:52] Richard C. Hoagland:  
-Well, we've been at this what twenty some years, looking at the possibilities that the face on Mars, photographed by Viking back in 1976, represented an artifact of an ancient Martian civilization.
+Well, we've been at this what 20 some years, looking at the possibilities that the face on Mars, photographed by Viking back in 1976, represented an artifact of an ancient Martian civilization.
 
 [00:02:04] Art Bell:  
 Yeah, you wrote the book, Mission … The Monuments of Mars.

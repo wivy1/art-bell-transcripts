@@ -335,7 +335,7 @@ There was no previous mission.
 Okay.
 
 [00:15:33] Richard C. Hoagland:  
-The previous mission was Apollo 10, which did not land; was prohibited from landing. The mission before that was Apollo 8, which did not land; went into orbit. So the first landing, and they only stayed about twenty some hours, which was you know less than one Earth day, and the moon, the sun moves because of lunar rotation about 13 degrees per day. So it was higher on the second day than the first day. But there were no pictures taken outside on the second day because the lunar EVA was done the night of the first landing, and they left the next morning.
+The previous mission was Apollo 10, which did not land; was prohibited from landing. The mission before that was Apollo 8, which did not land; went into orbit. So the first landing, and they only stayed about 20 some hours, which was you know less than one Earth day, and the moon, the sun moves because of lunar rotation about 13 degrees per day. So it was higher on the second day than the first day. But there were no pictures taken outside on the second day because the lunar EVA was done the night of the first landing, and they left the next morning.
 
 [00:16:03] Wayne Green:  
 Yeah, have you read-

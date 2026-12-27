@@ -2712,7 +2712,7 @@ They don't have engineering blueprints that they'll give you. And I do have sche
 They're from Boeing. All right. I want to interject something here. Try this one out, either one of you. To Art and to the gang from West Thomas. I was a Grumman human factors engineer responsible for videotaping the lunar module cold flow facility for training purposes. This was at Grumman behind Plant Five in Bethpage, where Richard did his simulations. Cold flow refers to the cryogenic systems on the lunar module. It became obvious there was no coordination between the various engineering departments, no overall test concept, so there was no way for me to produce a meaningful training tape. In other words, there was no way I could see for the lunar module propulsion system to actually work. In 1969, when we watched Apollo 11 land, I was in Plant Five with the engineering team. We all turned to each other and said, "How the blank? I'll you can imagine the word there. How the blank did they do that? We were totally amazed. Any comments, Richard?
 
 [03:12:05] Richard C. Hoagland:  
-Well, the obvious comment is I know West Thomas, and I'm just a tad suspicious of that fact. Okay. Okay. I've known West Thomas for twenty some years.
+Well, the obvious comment is I know West Thomas, and I'm just a tad suspicious of that fact. Okay. Okay. I've known West Thomas for 20 some years.
 
 [03:12:15] Art Bell:  
 You mean you're suspicious of his claim of where he was? No, no,

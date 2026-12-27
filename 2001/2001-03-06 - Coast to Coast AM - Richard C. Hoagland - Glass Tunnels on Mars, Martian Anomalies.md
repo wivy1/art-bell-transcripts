@@ -53,7 +53,7 @@ You know that that's all a very normal thing, and I think it has nothing to do w
 Your keyword "old," Sir Arthur.
 
 [00:06:25] Richard C. Hoagland:  
-I've known him thirty some years.
+I've known him 30 some years.
 
 [00:06:27] Art Bell:  
 Sir Arthur is definitely getting there.
@@ -1153,7 +1153,7 @@ It isn't. On that scenario, I mean, that's basically what I started talking abou
 Yes. Oh yes.
 
 [01:04:21] Richard C. Hoagland:  
-Where I looked into the camera and said, "We are the Martians"? Yes. Based on the twenty-some years I've been at this, God, it seems that long. Gosh, that's my conclusion, that the reason there's a Face on Mars is because we built it in memorialization of us, and that we, you know, when I say we are the Martians, our great, great, great, great, great, great, great, multiply that by however many you want, grandfathers and grandmothers had to come here, because, as you said, it went to hell in a handbasket.
+Where I looked into the camera and said, "We are the Martians"? Yes. Based on the 20-some years I've been at this, God, it seems that long. Gosh, that's my conclusion, that the reason there's a Face on Mars is because we built it in memorialization of us, and that we, you know, when I say we are the Martians, our great, great, great, great, great, great, great, multiply that by however many you want, grandfathers and grandmothers had to come here, because, as you said, it went to hell in a handbasket.
 
 [01:04:50] Art Bell:  
 Yes.

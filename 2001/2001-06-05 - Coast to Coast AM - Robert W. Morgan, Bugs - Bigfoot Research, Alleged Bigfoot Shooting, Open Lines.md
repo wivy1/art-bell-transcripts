@@ -463,7 +463,7 @@ And I'm here on purpose, and it's carrying on some things. We've had some rather
 Encounters. Yes. With Bigfoot.
 
 [00:45:18] Robert W. Morgan:  
-Yes, and so what I'm trying here is, since I found that I needed an area where I wasn't known and where people would not waste their time playing nonsense, and starting from scratch. And at the same time, of course, I love Montana. I've been in and out of Montana for twenty-some years, and it's absolutely fabulous.
+Yes, and so what I'm trying here is, since I found that I needed an area where I wasn't known and where people would not waste their time playing nonsense, and starting from scratch. And at the same time, of course, I love Montana. I've been in and out of Montana for 20-some years, and it's absolutely fabulous.
 
 [00:45:40] Art Bell:  
 All right. So your quest continues, and you've been researching Bigfoot for how long, Robert?
@@ -886,7 +886,7 @@ To the foot.
 I, you would know where to dig.
 
 [01:11:06] Bugs:  
-To be honest with you, this happened thirty plus years ago, and I have not been out there since.
+To be honest with you, this happened 30 plus years ago, and I have not been out there since.
 
 [01:11:13] Art Bell:  
 Bugs, when you had these things lying on the ground, what did you guys talk about, and why did you decide to bury them?

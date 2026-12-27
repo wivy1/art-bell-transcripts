@@ -3368,7 +3368,7 @@ You're going to get probably a lot of email because of this.
 Oh, I might. I keep going and looking at it so often. It's kind of scary. It's pretty scary because I treat every email as if it's me writing someone else, and it makes really difficult to ignore them. And I want to answer everyone, but man,
 
 [03:17:02] Art Bell:  
-It's because people have very strong feelings about this. Well, stronger than our government knows, and if they knew how strong, I think they wouldn't have been dicking around for the last thirty plus years.
+It's because people have very strong feelings about this. Well, stronger than our government knows, and if they knew how strong, I think they wouldn't have been dicking around for the last 30 plus years.
 
 [03:17:13] Brian Walker:  
 Oh no, I mean it's ridiculous. We should have never, we should have never left the moon. We should have never left without a human.

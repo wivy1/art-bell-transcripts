@@ -455,7 +455,7 @@ New York time.
 No problem.
 
 [00:51:49] Peter Gorman:  
-Let's assume it's a fake one. But yeah, I mean, you know, from my point of view, I see it a lot down in Peru. I spend a lot of time down in Peru over the last fifteen or so years, a couple of months a year, and I'm about to take a year off to spend a year down there.
+Let's assume it's a fake one. But yeah, I mean, you know, from my point of view, I see it a lot down in Peru. I spend a lot of time down in Peru over the last 15 or so years, a couple of months a year, and I'm about to take a year off to spend a year down there.
 
 [00:52:08] Art Bell:  
 You're going to take a year off.

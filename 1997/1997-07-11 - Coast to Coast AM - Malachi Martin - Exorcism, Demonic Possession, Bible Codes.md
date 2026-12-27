@@ -2498,7 +2498,7 @@ Pardon me. I've heard it called that. Called a guidebook for the future church.
 Yes, that's a difficult thing to. It is called that by a lot of people, but it. She doesn't face, not quite formulate the problems that we have today. Presumably, those will be the problems of tomorrow. The main problem being the total disintegration of the organisation. The pope, bishop, priest, nun, diocese-that structure is decaying, is obsolescing. Obsoleting, and is not reviving. It's the structure of the church is is up for grabs, and she doesn't touch on that. She does talk about the spirits of the church, and she does talk about the call to holiness and the reasons for striving for holiness and the rules for it. But the precise difficulty we're passing through, she doesn't deal with.
 
 [02:55:25] Caller 14 (Garrett):  
-Is it true that she lived on the Eucharist for sixty some years alone?
+Is it true that she lived on the Eucharist for 60 some years alone?
 
 [02:55:30] Malachi Martin:  
 Yes. Yes. This was verified. Without eating any food. Yes, this was verified. But she's not the first one. Teresa of Konnersreuth was the same thing, and the Nazis certified that because they didn't believe it and they isolated her, and she lived right through it all, with the same food only, just the host, special host. So Luisa Piccarreta, but that's it's not the first time in history, and won't be the last.

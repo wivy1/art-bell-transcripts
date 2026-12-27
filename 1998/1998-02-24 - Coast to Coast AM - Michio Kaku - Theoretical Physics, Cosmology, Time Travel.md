@@ -911,7 +911,7 @@ Because of pollution, because of wars. Okay, and element ninety two. Every civil
 Let me throw this at you: we were talking earlier of travel between bubbles. Now, is it possible, doctor, that something could come along and turn you on your ear with regard to what you believe is necessary to, for example, travel between bubbles. Suppose, for example, that somebody were to find a way with mental power to create the same kind of conditions that would allow for travel. And I go back now to a couple of movies I've seen where time travel has been done with mental facility. Is it possible that physics could be turned on its ear at some point? It has been before.
 
 [01:11:09] Michio Kaku:  
-Yes, every fifty or so years, physics is turned upside down and backwards. However, each time physics was turned upside down, it built on the previous foundation.
+Yes, every 50 or so years, physics is turned upside down and backwards. However, each time physics was turned upside down, it built on the previous foundation.
 
 [01:11:21] Art Bell:  
 Right.

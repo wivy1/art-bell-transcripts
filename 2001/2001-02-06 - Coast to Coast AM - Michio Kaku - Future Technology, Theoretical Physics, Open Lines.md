@@ -1457,7 +1457,7 @@ Well,
 People are one. People, our children are going to wonder how come we missed it when it came to all the danger signs, the population explosion, the question of global warming, the question of pollution. How could we miss it?
 
 [01:53:45] Caller 9 (John):  
-I think Hitler in his time was a first world politician and represented the thinking of first world peoples. Since in that fifty or so years since then, we've moved to where such people are third world and you know, on the fringe, on the minority. So I don't see Hitler happening again in any worldwide or you know, significant way.
+I think Hitler in his time was a first world politician and represented the thinking of first world peoples. Since in that 50 or so years since then, we've moved to where such people are third world and you know, on the fringe, on the minority. So I don't see Hitler happening again in any worldwide or you know, significant way.
 
 [01:54:10] Michio Kaku:  
 Unless they have lots of little Hitlers with hydrogen bombs.

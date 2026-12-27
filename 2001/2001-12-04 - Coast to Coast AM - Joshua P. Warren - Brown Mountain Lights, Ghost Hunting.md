@@ -686,7 +686,7 @@ Well, you know, I've heard lots of tales about unexplained lights appearing at t
 Oh yes, yes, yes. Small lights flitting about, and then the instant appearance of a crop circle. Now, I'm not sure if it's the same. We're talking about the same thing here, but this has been going on for so long. Do you? I'm going to ask you to go out on a limb and just speculate for me what it might be. Do you think it's a natural occurrence, some sort of disturbance from the earth or atmospheric disturbance, or something a bit more paranormal?
 
 [00:43:09] Joshua P. Warren:  
-Well, I personally believe at this point that we're looking at a manifestation of the earth, a natural manifestation, albeit a certainly bizarre one. And I say that simply because at this point, based upon you know ten plus years of research, I've never found any evidence to make me necessarily believe there's any reason to jump to a more supernatural conclusion, so to speak. But you know, I've addressed theories regarding ball lightning and, of course, marsh gas.
+Well, I personally believe at this point that we're looking at a manifestation of the earth, a natural manifestation, albeit a certainly bizarre one. And I say that simply because at this point, based upon you know 10 plus years of research, I've never found any evidence to make me necessarily believe there's any reason to jump to a more supernatural conclusion, so to speak. But you know, I've addressed theories regarding ball lightning and, of course, marsh gas.
 
 [00:43:39] Art Bell:  
 There's some new information about plasma balls. I don't know if you've been keeping up on that or not.

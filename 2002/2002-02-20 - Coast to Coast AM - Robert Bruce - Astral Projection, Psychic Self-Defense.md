@@ -1067,7 +1067,7 @@ Yes, and this is actually provable if you have the skills. If you examine a lot 
 Right.
 
 [01:42:55] Robert Bruce:  
-But all authors today have continued the empty body theory, which started a hundred odd years ago with early authors like Muldoon, where he considered that the actual spirit, your soul, your mind, left your body and your body was left empty an empty shell.
+But all authors today have continued the empty body theory, which started 100 odd years ago with early authors like Muldoon, where he considered that the actual spirit, your soul, your mind, left your body and your body was left empty an empty shell.
 
 [01:43:16] Art Bell:  
 Yes.

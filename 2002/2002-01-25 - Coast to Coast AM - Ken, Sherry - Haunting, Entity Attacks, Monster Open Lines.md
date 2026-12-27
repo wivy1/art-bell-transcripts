@@ -2475,7 +2475,7 @@ I'd like to hear him again or something if he ever comes in because he says he's
 Yes, I recall.
 
 [02:08:53] Caller 11:  
-Okay, because I haven't heard those. I've heard the about the supernova, and he says it's a hundred some days until something happens.
+Okay, because I haven't heard those. I've heard the about the supernova, and he says it's 100 some days until something happens.
 
 [02:09:02] Art Bell:  
 Yeah. Well, why worry about that when I had a caller just a little while ago who said later today at six something or another six fifty-seven p.m. Pacific time, this big giant comet's coming by, and is going to cause massive electrical storms here on Earth and and and murder most electronic equipment.

@@ -2393,7 +2393,7 @@ That's a tough question because if I had declined that particular employment, it
 But isn't that what everybody says?
 
 [02:43:24] H. Paul Shuch:  
-Yes, of course it's true that there will always be people willing to develop weapons systems. In my case, there were lots of rationales. The Vietnam War was still on. It was very easy to justify my actions. From my perspective now, of thirty-some odd years later, probably I would have stayed in academia.
+Yes, of course it's true that there will always be people willing to develop weapons systems. In my case, there were lots of rationales. The Vietnam War was still on. It was very easy to justify my actions. From my perspective now, of 30-some odd years later, probably I would have stayed in academia.
 
 [02:43:42] Art Bell:  
 Really? Well, I think again, in closing here because we are closing, we're running out of time. You both have a very great deal of area of agreement, not too much disagreement. You're both great guys, and I want to thank you both for being here tonight.

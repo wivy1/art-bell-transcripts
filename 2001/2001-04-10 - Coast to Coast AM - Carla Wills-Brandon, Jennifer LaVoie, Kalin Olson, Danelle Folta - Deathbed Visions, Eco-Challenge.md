@@ -1802,7 +1802,7 @@ I know. I had to say that. I'm sorry.
 All right.
 
 [02:16:38] Caller 2:  
-I just want to relate to you an experience, a few experiences I had. Number one, I live in San Mateo, California, and one night I looked out my window and I saw a shooting star, heading straight north and short and bright. I saw it for certain, and I shared with my mother, whose house I was at, that I saw it. She didn't make anything of it, but when I awoke the next morning, I found out that my friend of ten or so years had just passed away, and it turns out that he passed away at the time, just about the time that I saw that star.
+I just want to relate to you an experience, a few experiences I had. Number one, I live in San Mateo, California, and one night I looked out my window and I saw a shooting star, heading straight north and short and bright. I saw it for certain, and I shared with my mother, whose house I was at, that I saw it. She didn't make anything of it, but when I awoke the next morning, I found out that my friend of 10 or so years had just passed away, and it turns out that he passed away at the time, just about the time that I saw that star.
 
 [02:17:22] Art Bell:  
 Well, that's pretty loose anecdotal evidence, unless you thought your friend passed away when you saw that star, unless you made the relationship at that point.

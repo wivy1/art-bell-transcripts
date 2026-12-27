@@ -1510,7 +1510,7 @@ I'm a security officer.
 Okay.
 
 [02:18:51] Caller 16 (Diana):  
-I just wanted to say I'm the one that called last week, and you said to email, but I don't have an address. I mean, a computer to email you concerning when I told you I had been dead for forty some minutes when I had my son
+I just wanted to say I'm the one that called last week, and you said to email, but I don't have an address. I mean, a computer to email you concerning when I told you I had been dead for 40 some minutes when I had my son
 
 [02:19:07] Art Bell:  
 Oh, oh!

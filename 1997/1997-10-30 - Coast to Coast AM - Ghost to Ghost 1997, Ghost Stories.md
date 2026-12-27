@@ -1878,7 +1878,7 @@ Right now, it's anywhere between five and ten below.
 It's getting cold. Oh yeah. All right. Welcome to the program.
 
 [03:42:05] Caller 23 (Scotty):  
-Oh yeah. A story I got. One of my father told me that happened to him when he was about four years old. He's seventy-two now, so this happened like sixty-some years ago.
+Oh yeah. A story I got. One of my father told me that happened to him when he was about four years old. He's 72 now, so this happened like 60-some years ago.
 
 [03:42:18] Art Bell:  
 Sure.

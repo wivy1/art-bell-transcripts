@@ -769,7 +769,7 @@ Somewhere in that order of magnitude, I'm betting closer to 300,000.
 I see. All right.
 
 [00:52:01] Richard C. Hoagland:  
-Now the reason that that celestial mechanics marker is important is because it's about the only thing that you can absolutely count on about any of this. You know, astronomy is pretty simple. Orbital mechanics is really well known. Newton's laws of you know gravity and Kepler's laws of motion. So we're able to track back the history of the planets and how they tilt and wobble and all that. Or actually, JPL and NASA has done this, and using their calculations as when, you know, with a little geometry, as I published in The Monuments of Mars, my book covering all of this investigation for the last twenty some years, we came out with an order of magnitude estimate of a half a million years. Now, here on Earth, a half a million years ago, there wasn't much going on. The most advanced guys that we conceive of in the geological record, the fossils that they dig up every now and then, was it was a primitive, you know, sloped browed guy, gal called a Homo erectus. But what is really fascinating is, on the order of 200,000 to 250,000 years ago, there was this remarkable leap forward on Earth, and even the mainstream anthropologists have discovered this from looking at the taxonomy of the fossils. The-
+Now the reason that that celestial mechanics marker is important is because it's about the only thing that you can absolutely count on about any of this. You know, astronomy is pretty simple. Orbital mechanics is really well known. Newton's laws of you know gravity and Kepler's laws of motion. So we're able to track back the history of the planets and how they tilt and wobble and all that. Or actually, JPL and NASA has done this, and using their calculations as when, you know, with a little geometry, as I published in The Monuments of Mars, my book covering all of this investigation for the last 20 some years, we came out with an order of magnitude estimate of a half a million years. Now, here on Earth, a half a million years ago, there wasn't much going on. The most advanced guys that we conceive of in the geological record, the fossils that they dig up every now and then, was it was a primitive, you know, sloped browed guy, gal called a Homo erectus. But what is really fascinating is, on the order of 200,000 to 250,000 years ago, there was this remarkable leap forward on Earth, and even the mainstream anthropologists have discovered this from looking at the taxonomy of the fossils. The-
 
 [00:53:25] Art Bell:  
 And this was how long ago this leap took?
@@ -3043,7 +3043,7 @@ And you would see the change in thermal conductivity. You'd be able to see if th
 We've tried a lot of things, Richard. Do you really think there's a strategy for getting to the truth that really might work?
 
 [02:25:51] Richard C. Hoagland:  
-Well, I've only been at this what twenty some years.
+Well, I've only been at this what 20 some years.
 
 [02:25:53] Art Bell:  
 Yes, and that's my point.

@@ -2126,7 +2126,7 @@ Okay. Hello, Art.
 Yes, sir. Hi.
 
 [02:23:46] Caller 5:  
-How are you doing? It's very interesting that you have this subject tonight because the same thing I've been trying to tell people for almost twenty some years now is like they don't want to believe it or they think it's unbelievable.
+How are you doing? It's very interesting that you have this subject tonight because the same thing I've been trying to tell people for almost 20 some years now is like they don't want to believe it or they think it's unbelievable.
 
 [02:23:57] Art Bell:  
 Well, what happened to you?

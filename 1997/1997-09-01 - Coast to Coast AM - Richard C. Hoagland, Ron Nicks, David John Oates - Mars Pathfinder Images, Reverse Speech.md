@@ -572,7 +572,7 @@ Well, you did a wonderful thing there, Arthur.
 Thank you, my friend.
 
 [00:56:35] Caller 8 (Hank Mann):  
-You've always been a humanitarian. One of the things I admired about you is the way you dealt with people and like somebody asked you the other night on your show, they want to know how do you learn all the things you learn and how do you know all the things you know. You continue to amaze me after twenty some years of knowing you and I listen to you every single day and I just- day's not complete without the Art Bell show.
+You've always been a humanitarian. One of the things I admired about you is the way you dealt with people and like somebody asked you the other night on your show, they want to know how do you learn all the things you learn and how do you know all the things you know. You continue to amaze me after 20 some years of knowing you and I listen to you every single day and I just- day's not complete without the Art Bell show.
 
 [00:56:58] Art Bell:  
 Thank you, Hank. Good luck to you, my friend.
@@ -1220,7 +1220,7 @@ Well, one of the things that I've tried to do in organizing enterprise over the 
 Sure.
 
 [01:39:22] Richard C. Hoagland:  
-That's what leadership is all about. And so, you know, I have several tests that I run. I have you know Susan Caravan, and I make many, many jokes about the Caravan test. If I can show Susan something on a screen and she recognizes it, then I know it'll fly in Poughkeepsie. Well, Ron, as a professional, you know, thirty plus years in the field, he became the professional test. If he could see this stuff and could agree with me that it was pretty damn interesting, then I knew we had something to go with.
+That's what leadership is all about. And so, you know, I have several tests that I run. I have you know Susan Caravan, and I make many, many jokes about the Caravan test. If I can show Susan something on a screen and she recognizes it, then I know it'll fly in Poughkeepsie. Well, Ron, as a professional, you know, 30 plus years in the field, he became the professional test. If he could see this stuff and could agree with me that it was pretty damn interesting, then I knew we had something to go with.
 
 [01:39:52] Art Bell:  
 All right. Well, you've got to begin by taking the public from A to B, because so far the public is going to probably be like me. And of all the photographs I've seen, save the Twin Peaks that we did a whole show on, most of what I've seen, Richard, are rocks.
@@ -1241,7 +1241,7 @@ Yes.
 All right. So, well, TV is not a bad place to start, depending on which image you're looking at.
 
 [01:40:20] Richard C. Hoagland:  
-But you had to be there at the very beginning, the first night when NASA made the mistake, and we can talk about whether it was a mistake or it was carefully planned by some within the agency of basically trying to prove us wrong. Remember during Mars Observer how I made a huge fuss about the fact that after thirty some years of doing this, NASA was not going to in '93 give us live images.
+But you had to be there at the very beginning, the first night when NASA made the mistake, and we can talk about whether it was a mistake or it was carefully planned by some within the agency of basically trying to prove us wrong. Remember during Mars Observer how I made a huge fuss about the fact that after 30 some years of doing this, NASA was not going to in '93 give us live images.
 
 [01:40:44] Art Bell:  
 Yes.
