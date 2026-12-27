@@ -1491,7 +1491,13 @@ Doing fine. Okay. First of all, there was a song by Bread. It was called "I Woul
 That may be true.
 
 [01:56:10] Caller 18:  
-That was about 1970 or '71. Uh huh. Okay.
+That was about 1970 or '71.
+
+[01:56:12] Art Bell:  
+Uh-huh.
+
+[01:56:12] Caller 18:  
+Okay.
 
 [01:56:13] Art Bell:  
 But the question was "Precious and Few."
@@ -1647,7 +1653,19 @@ That is the voice of Ross Mitchell. And then, actually, when you get to the song
 West of the Rockies, on the Wild Card Line,
 
 [02:02:38] Art Bell:  
-That's Ross Mitchell. And there's more. Wild Card Line, you're on the air. Hello. Hello. Hello. Yes, hello.
+That's Ross Mitchell. And there's more. Wild Card Line, you're on the air. Hello.
+
+[02:02:47] Caller 20:  
+Hello?
+
+[02:02:48] Art Bell:  
+Hello.
+
+[02:02:49] Caller 20:  
+Hello?
+
+[02:02:49] Art Bell:  
+Yes, hello.
 
 [02:02:50] Caller 20:  
 Art Bell show?
@@ -1656,7 +1674,13 @@ Art Bell show?
 Yes, that's true.
 
 [02:02:52] Caller 20:  
-Wow. Wow. I don't believe it.
+Wow.
+
+[02:02:53] Art Bell:  
+Wow.
+
+[02:02:54] Caller 20:  
+I don't believe it.
 
 [02:02:55] Art Bell:  
 Try and believe it.
@@ -1674,7 +1698,13 @@ Wow. Am I talking to Art Bell?
 Yes, I'm the only one here.
 
 [02:03:04] Caller 20:  
-You're the only one there. Yes. Well, you do sound different.
+You're the only one there?
+
+[02:03:06] Art Bell:  
+Yes.
+
+[02:03:07] Caller 20:  
+Well, you do sound different.
 
 [02:03:07] Art Bell:  
 I know. Everybody says that.
@@ -1692,10 +1722,10 @@ I will turn it off.
 Okay. I will wait.
 
 [02:03:20] Caller 20:  
-I'm the only. You're the only one there.
+I'm the only. You're the only one there. Hold on.
 
-[02:03:27] Art Bell:  
-Hold on.
+[02:03:23] Art Bell:  
+Mm-hmm.
 
 [02:03:30] Caller 20:  
 Oh my goodness.
@@ -1806,19 +1836,37 @@ I've got a fax here too. I've got a fax.
 You're going to fax me donuts?
 
 [02:05:27] Caller 20:  
-Well, I could fax you a picture of it. I'll fax you a Starbucks joke that you may like. All right. Yeah, I was listening the other night, and this idiot comes on the air, and he was really bad-mouthed.
+Well, I could fax you a picture of it. I'll fax you a Starbucks joke that you may like.
+
+[02:05:32] Art Bell:  
+All right.
+
+[02:05:34] Caller 20:  
+Yeah, I was listening the other night, and this idiot comes on the air, and he was really bad-mouthing you.
 
 [02:05:39] Art Bell:  
 By idiot, you mean Curtis?
 
 [02:05:41] Caller 20:  
-Yeah, I, you know, he was just fuming at the mouth. Said that was the first station you started with, apparently, and you didn't have the guts to go back on there and defend yourself.
+Yeah, I, you know, he was just fuming at the mouth. Said that was the first station you started with, apparently,
+
+[02:05:47] Art Bell:  
+You know, that's...
+
+[02:05:47] Caller 20:  
+And you didn't have the guts to go back on there and defend yourself.
 
 [02:05:51] Art Bell:  
-What was he saying? That really?
+Was he saying that, really?
 
 [02:05:53] Caller 20:  
-Yeah, he was saying you didn't have the guts to defend yourself, and he was going to go to one of your launchings, your book launchings, and he was going to make a public fool out of you.
+Yeah, he was saying you didn't have the guts to defend yourself, and he was going to go to one of your launchings, your book launchings,
+
+[02:06:01] Art Bell:  
+Yes.
+
+[02:06:01] Caller 20:  
+And he was going to make a public fool out of you.
 
 [02:06:05] Art Bell:  
 Really?
@@ -1830,13 +1878,19 @@ Yeah, that's what he was saying. I've been trying to get a hold of you to let yo
 You mean he's going to go, for example, to the Today Show? We're going to do the Today Show.
 
 [02:06:13] Caller 20:  
-Apparently,
+Apparently he was going to...
 
 [02:06:14] Art Bell:  
-He was going to, and he's going to hold up signs, calling me the Antichrist, and he's going to, and he's going to make a fool out of me.
+And he's going to hold up signs, calling me the Antichrist, and he's going to, and he's going to make a fool out of me?
 
 [02:06:20] Caller 20:  
-Exactly. Uh huh. Exactly. You know, I get your newsletter, and I, here in Canada, we get a lot of the stuff that's been recycled, like a year or two years down the road, and you know, it's nice to hear a live program once in a while, especially when I'm making donuts every night. I put it on and I hear you.
+Exactly.
+
+[02:06:21] Art Bell:  
+Uh-huh.
+
+[02:06:22] Caller 20:  
+Exactly. You know, I get your newsletter, and I, here in Canada, we get a lot of the stuff that's been recycled, like a year or two years down the road, and you know, it's nice to hear a live program once in a while, especially when I'm making donuts every night. I put it on and I hear you.
 
 [02:06:41] Art Bell:  
 Well, you know, people are able to judge things for themselves, and they will see me, and then they will see Curtis and his beret bunch holding up signs, calling me the Antichrist, and they'll make their own judgments about who is the idiot.

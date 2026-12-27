@@ -3389,10 +3389,10 @@ A, you know, I earlier when you're talking with the Baptist guy.
 Oh yes.
 
 [02:50:50] Caller 20 (Shane):  
-You mentioned about people, or scientists believing that maybe we'd reach immortality in the next 50 to you know 30 somewhere
+You mentioned about people, or scientists believing that maybe we'd reach immortality in the next 50 to, you know, 30 to 50 years.
 
 [02:51:00] Art Bell:  
-Between 30 and 50 years. Yes,
+Somewhere between 30 and 50 years. Yes.
 
 [02:51:03] Caller 20 (Shane):  
 That's unreal.
@@ -3401,10 +3401,22 @@ That's unreal.
 And no, actually it's real.
 
 [02:51:06] Caller 20 (Shane):  
-Yeah, well I mean I kind of I follow that nanotechnology and that science and that is just so interesting. You know
+Yeah, I know. Well, I mean I kind of I follow that nanotechnology and that science and that is just so interesting.
 
 [02:51:14] Art Bell:  
-What really annoys me about it? I'm just going to miss it. I mean I'm just barely going to miss it. I'm 54 years old right now. Uh huh. And another 50 years? I don't think so. 30? Probably not. So people are going to get to be immortal just after I kick. How unfair can you get?
+You know what really annoys me about it?
+
+[02:51:15] Caller 20 (Shane):  
+Hmm?
+
+[02:51:16] Art Bell:  
+I'm just going to miss it. I mean I'm just barely going to miss it. I'm 54 years old right now.
+
+[02:51:24] Caller 20 (Shane):  
+Uh-huh.
+
+[02:51:25] Art Bell:  
+And another 50 years? I don't think so. 30? Probably not. So people are going to get to be immortal just after I kick. How unfair can you get?
 
 [02:51:35] Caller 20 (Shane):  
 That is right.

@@ -1043,13 +1043,25 @@ And Lake Mead is the big drinking water supply for Las Vegas. And there were fro
 Well, you know, and there are those who say, you know, it's not fair to extrapolate from other species to human health. And I think that's the case. I make in this book is basically the line between us and them, between other species and people, has been crossed. The same things we're doing to the environment that are causing an organism to emerge is killing fish.
 
 [01:27:48] Art Bell:  
-Well, why do they call it the food? Why do they call it the food chain? It's a food chain, right? Huh. Uh huh. We're at the top of it.
+Well, why do they call it the food? Why do they call it the food chain? It's a food chain, right?
+
+[01:27:54] Rodney Barker:  
+Mm-hmm.
+
+[01:27:55] Art Bell:  
+Uh-huh. We're at the top of it.
 
 [01:27:57] Rodney Barker:  
-Oh, I see. Yeah, I know.
+Oh, I see. Yeah, I know. Yeah.
 
-[01:28:00] Art Bell:  
-East of the Rockies, you're on the air with first time callers. Call area 702-727-1222. Oh, hold it, Steve. We can't allow you to put a last name on the air.
+[01:28:01] Art Bell:  
+East of the Rockies, you're on the air with...
+
+[01:28:03] Ross Mitchell (recording):  
+First-time callers, call area 702-727-1222.
+
+[01:28:09] Art Bell:  
+Oh, hold it, Steve. We can't allow you to put a last name on the air.
 
 [01:28:12] Caller 6 (Steve):  
 Okay.
@@ -1058,7 +1070,16 @@ Okay.
 So let us begin again. Your name is Steve, and Steve, where are you calling from?
 
 [01:28:16] Caller 6 (Steve):  
-I'm calling from Wilmington, North Carolina. Uh huh. Two questions for you, and maybe main concern. This you said it's going might go be going airborne, right? No,
+I'm calling from Wilmington, North Carolina.
+
+[01:28:19] Art Bell:  
+Mm-hmm.
+
+[01:28:20] Caller 6 (Steve):  
+Two questions for you, and maybe main concern. This you said it's going might go be going airborne, right?
+
+[01:28:29] Art Bell:  
+No.
 
 [01:28:29] Rodney Barker:  
 It does. The toxin aerosolizes.

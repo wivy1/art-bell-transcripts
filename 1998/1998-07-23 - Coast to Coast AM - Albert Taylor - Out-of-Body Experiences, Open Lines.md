@@ -1979,7 +1979,13 @@ Well, I'm living in a cow pasture out in North Alabama.
 Isn't that kind of uncomfortable? I mean, you're sharing it with the cows.
 
 [02:26:59] Caller 26:  
-Honey, love it. They're the only neighbors I have. I see. But I want to know if you have any material or any information about Salton Sea.
+Honey, I love it. They're the only neighbors I have.
+
+[02:27:03] Art Bell:  
+I see.
+
+[02:27:06] Caller 26:  
+But I want to know if you have any material or any information about Salton Sea.
 
 [02:27:14] Art Bell:  
 Not particularly. What? What are you curious about?
@@ -2384,13 +2390,19 @@ Thank you.
 Thank you. What do you suppose a dispassionate, logically driven, emotionless machine would decide about our present state of affairs? Huh? First-time caller line. You're on the air.
 
 [02:46:23] Caller 32 (Molly):  
-Yes. I'm calling. Yes. Hello. Do
+Yes. I'm calling. Yes. Hello. I...
 
 [02:46:29] Art Bell:  
-You see, now you're providing a wonderful example of how confusing it is when you leave your radio on for the entire audience. You're still listening to it, aren't you?
+Do you, do you see, now you're providing a wonderful example of how confusing it is when you leave your radio on for the entire audience. You're still listening to it, aren't you?
 
-[02:46:43] Caller 32 (Molly):  
-Yes. I'm turning it off.
+[02:46:42] Caller 32 (Molly):  
+Yes.
+
+[02:46:43] Art Bell:  
+Mm-hmm.
+
+[02:46:44] Caller 32 (Molly):  
+I'm turning it off.
 
 [02:46:45] Art Bell:  
 Cool.
