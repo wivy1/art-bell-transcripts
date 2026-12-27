@@ -432,7 +432,7 @@ Okay, so there was no, there was, there wasn't any X-ray in 1863.
 That's right.
 
 [01:01:28] Andrew D. Basiago:  
-There's no way that one of those historical, even if it was the best, let's say Hasselblad eight by ten of that era, you can get a blur from somebody walking while the film was being exposed, but you can't get a blob from somebody disappearing in situ.
+There's no way that one of those historical, even if it was the best, let's say Hasselblad 8 by 10 of that era, you can get a blur from somebody walking while the film was being exposed, but you can't get a blob from somebody disappearing in situ.
 
 [01:01:41] Art Bell:  
 No, no, no, no. This clearly looks like some kind of X-ray, some kind of something. Hold tight, we've got a break right here.

@@ -494,7 +494,7 @@ Well, to be honest, Art, I was just having a lot of fun, and I'm not kidding. An
 What was the first anomalous effect that you noted, John?
 
 [00:47:03] John Hutchison:  
-It was a large chunk of Bakelite, about an inch thick, roughly eight by six, which flipped over and hit a counter, made a large bang, and I turned on all the lights and thought, well, that's kind of interesting. Then later on, when the lights are on and the equipment running, I saw a piece of the metal flying across the room. I honestly didn't think anything. I didn't think it was important. I thought, well, maybe it's high tension electrostatic of some type. But then word leaked out, and people started to come around taking photographs.
+It was a large chunk of Bakelite, about an inch thick, roughly 8 by 6, which flipped over and hit a counter, made a large bang, and I turned on all the lights and thought, well, that's kind of interesting. Then later on, when the lights are on and the equipment running, I saw a piece of the metal flying across the room. I honestly didn't think anything. I didn't think it was important. I thought, well, maybe it's high tension electrostatic of some type. But then word leaked out, and people started to come around taking photographs.
 
 [00:47:36] Art Bell:  
 So there are many photographs and quite a bit of old footage, I guess, of these things that you claim are true: disappearing metal, disintegration, levitation, things floating in the air, that kind of thing.

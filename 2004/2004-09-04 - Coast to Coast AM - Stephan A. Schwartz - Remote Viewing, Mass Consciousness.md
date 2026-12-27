@@ -552,7 +552,7 @@ We have sustained winds now here at 45 miles an hour, and by the time I get off,
 That's a lot of sustained wind. That's really a lot of sustained wind. And you know, if something doesn't
 
 [00:33:23] Caller 12:  
-I don't know if you can hear it or not. I'm in a little guard shack here. It's just a little seven by seven shack, and it's
+I don't know if you can hear it or not. I'm in a little guard shack here. It's just a little 7 by 7 shack, and it's
 
 [00:33:31] Art Bell:  
 So that's what you're going to have to do during the hurricane. You're going to have to stand in a little shack.

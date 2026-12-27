@@ -955,7 +955,7 @@ And yeah, they break the door down, and nobody's in there. And here's the kicker
 Right.
 
 [00:59:18] Caller 10 (Jason):  
-So we're like, you know, looking. The bathroom's very small. It's like maybe like five by eight, you know. So there's nowhere to hide in there.
+So we're like, you know, looking. The bathroom's very small. It's like maybe like 5 by 8, you know. So there's nowhere to hide in there.
 
 [00:59:27] Art Bell:  
 Right.

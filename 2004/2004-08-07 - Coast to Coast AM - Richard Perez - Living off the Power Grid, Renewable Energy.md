@@ -963,7 +963,7 @@ Into solar collectors on the roof, flat plate collectors.
 Right.
 
 [00:59:23] Richard Perez:  
-Four, four by eight foot, 4 feet wide, eight-foot-long panels on the roof.
+Four, 4 by 8 foot, 4 feet wide, eight-foot-long panels on the roof.
 
 [00:59:29] Art Bell:  
 And then how does it transfer that heat to your home?
@@ -1080,13 +1080,13 @@ So. And you know, building codes generally, well, here on the West Coast in Oreg
 Right.
 
 [01:08:24] Richard Perez:  
-And that doesn't mean that's all the insulation that you can have there, but that's what they specify on new construction. Old construction can have anything from no insulation at all, right? Just you know, walls with a dead air space in there, and you know, that's going to be like R2 or so up to modern construction R19. But this doesn't mean you have to stop there. For example, if you've got an older home and say it was built in the '50s or '40s, and it doesn't have two by six studs in the walls. It has two by four studs, and the insulation is barely there when it was installed. And now it's barely there at all. When it's time to paint it or reside it, and you strip the old siding off, you've got an excellent opportunity there to lay foam. This is basically a foam-based insulative material, four by eight sheets, aluminum foil on both sides. Lay up one inch, two inches of foam, and then put on the new siding.
+And that doesn't mean that's all the insulation that you can have there, but that's what they specify on new construction. Old construction can have anything from no insulation at all, right? Just you know, walls with a dead air space in there, and you know, that's going to be like R2 or so up to modern construction R19. But this doesn't mean you have to stop there. For example, if you've got an older home and say it was built in the '50s or '40s, and it doesn't have 2 by 6 studs in the walls. It has 2 by 4 studs, and the insulation is barely there when it was installed. And now it's barely there at all. When it's time to paint it or reside it, and you strip the old siding off, you've got an excellent opportunity there to lay foam. This is basically a foam-based insulative material, 4 by 8 sheets, aluminum foil on both sides. Lay up one inch, two inches of foam, and then put on the new siding.
 
 [01:09:33] Art Bell:  
 And that would make how much difference?
 
 [01:09:35] Richard Perez:  
-Oh, that would give you roughly double the insulation that you had before. Depending on the foam product, you can go from R12 to R20 doing this. And in our home it's conventional two by six construction, with conventional foam in the, I mean, conventional fiberglass insulation in the walls, and then we added the foam outside, before we added the siding material, and we doubled up on the foam on the roof, and by doing this, we came out with R30 walls, and an R60 roof, and the thing virtually doesn't leak heat, is very efficient. We live up in the mountains of Oregon, and it's cool at night. We're at altitude, so what we do is open all the windows at night in the summertime, let the cool mountain breezes roll through, chill the house down. In the morning, when we get up, we close them. It can be 90, 95 degrees outside, and it'll be 70, 75 degrees inside.
+Oh, that would give you roughly double the insulation that you had before. Depending on the foam product, you can go from R12 to R20 doing this. And in our home it's conventional 2 by 6 construction, with conventional foam in the, I mean, conventional fiberglass insulation in the walls, and then we added the foam outside, before we added the siding material, and we doubled up on the foam on the roof, and by doing this, we came out with R30 walls, and an R60 roof, and the thing virtually doesn't leak heat, is very efficient. We live up in the mountains of Oregon, and it's cool at night. We're at altitude, so what we do is open all the windows at night in the summertime, let the cool mountain breezes roll through, chill the house down. In the morning, when we get up, we close them. It can be 90, 95 degrees outside, and it'll be 70, 75 degrees inside.
 
 [01:10:39] Art Bell:  
 That's very impressive.
@@ -2205,7 +2205,7 @@ And thank you. And I live in a mobile home, and I wondered if there's any manufa
 That's an awfully good question.
 
 [02:37:41] Richard Perez:  
-In general, no, because of the nature of the home and the fact that it has to be moved. But I'll tell you what solar installers have been doing for mobile homes. We'll put you up a power shed right outside, a little ten by twelve shed right outside. PVs on the roof, batteries if you want them, inverter inside, and your house can be as solar as anyone else's house. And if you want, you know, we can also put solar hot water up on there too, so your water is heated by solar.
+In general, no, because of the nature of the home and the fact that it has to be moved. But I'll tell you what solar installers have been doing for mobile homes. We'll put you up a power shed right outside, a little 10 by 12 shed right outside. PVs on the roof, batteries if you want them, inverter inside, and your house can be as solar as anyone else's house. And if you want, you know, we can also put solar hot water up on there too, so your water is heated by solar.
 
 [02:38:10] Art Bell:  
 All right, I have a question about pre manufactured homes, Richard. Mobile homes, whatever you want to call them, you know they have very nice double, even triple wide ones now. There's a story out there that's widely believed, and I want to know if it's true or not. And that's that pre-manufactured homes are, because of the nature of the way they're made, you know, they're made in mass, right, and they're manufactured, so they actually have better tolerances in the home, and they actually have foot for foot better insulation as well. Is that a true statement, or is that what? What would you use horsepucky?

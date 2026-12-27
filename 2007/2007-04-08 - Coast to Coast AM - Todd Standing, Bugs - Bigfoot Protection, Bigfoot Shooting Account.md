@@ -1478,7 +1478,7 @@ It was a cow because you know.
 Yeah, was it obvious at that distance that it was covered with hair?
 
 [02:06:06] Bugs:  
-Oh yeah, you could see the hair because in our scopes that we were using, at Fire Point, this thing was probably 150 yards out, and our scopes were what I used was a three by nine variable, and that's like 35 feet, yeah, 35 feet to 100, I believe, or something in that neighborhood. So at that range, you could see. I could see the features, and it looked like a bear.
+Oh yeah, you could see the hair because in our scopes that we were using, at Fire Point, this thing was probably 150 yards out, and our scopes were what I used was a 3 by 9 variable, and that's like 35 feet, yeah, 35 feet to 100, I believe, or something in that neighborhood. So at that range, you could see. I could see the features, and it looked like a bear.
 
 [02:06:37] Todd Standing:  
 What color were the eyes when you shined the light on them?
