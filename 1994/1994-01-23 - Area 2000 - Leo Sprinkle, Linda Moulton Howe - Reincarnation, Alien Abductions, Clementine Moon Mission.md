@@ -948,7 +948,7 @@ Yes, the example you gave was a good one. When I finally got to be thirteen, my 
 [01:30:06] Leo Sprinkle:  
 Yeah. Mm-hmm. Because you realize the pain and suffering, and so that was a that's a good example of a lesson that you didn't have to repeat over and over.
 
-Other times were like the guy who went to Italy and sang, and everybody said encore, encore. He sang again, and encore, encore. Finally, he said, I'm tired. I can't go on. And the guy in the balcony said, You've got to keep it up until you get it right. Well, maybe that's the way it is with some of our lessons in lifetimes that we repeat until we get it right.
+Other times were like the guy who went to Italy and sang, and everybody said "encore, encore." He sang again, and "encore, encore." Finally, he said, "I'm tired. I can't go on." And the guy in the balcony said, "You've got to keep it up until you get it right." Well, maybe that's the way it is with some of our lessons in lifetimes that we repeat until we get it right.
 
 [01:30:38] Art Bell:  
 Yes, I wonder if in my next life I will have to again shoot a squirrel or its equivalent.

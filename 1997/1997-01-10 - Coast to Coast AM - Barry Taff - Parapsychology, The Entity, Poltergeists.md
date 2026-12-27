@@ -1339,7 +1339,7 @@ You do?
 Yes, I do. I think time is- the dimension is real and as true as the other three dimensions we live in. It's just that we don't know how to manipulate it yet.
 
 [01:57:59] Art Bell:  
-Well, okay. Then inevitably, once you answer a question like that, people will say, then is it not possible that people from some future date, when this has been figured out, are visiting here?
+Well, okay. Then inevitably, once you answer a question like that, people will say, "then is it not possible that people from some future date, when this has been figured out, are visiting here?"
 
 [01:58:14] Barry Taff:  
 Well, but it may not work like a movie either. It may not work. In other words, if we had a time machine today, theoretically, based on what we do know, you couldn't go back and interact with the past where you never were. You could go back and watch it.

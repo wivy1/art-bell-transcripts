@@ -944,7 +944,7 @@ Yeah, and the subtitle is "The San Diego-Tijuana Region: A Case Study."
 A case study, and so all your work is in that specific area. You certainly keep referring to - that's fine.
 
 [01:04:58] Jim Bell:  
-I well, I did actually because somebody said, well, you know, people kept saying, well, gee, that's good for us here because we got plenty of sunshine here, but you know, what about Seattle? You know, so I did run the numbers for Seattle, and whereas we have to cover 18% of our buildings and parking lots. And I didn't do a survey of, you know, per capita, you know, buildings and parking lots in Seattle. But I said, well, if there's the same number of buildings and parking lots per person in Seattle, they'd only have to cover 28%.
+I well, I did actually because somebody said, well, you know, people kept saying, "well, gee, that's good for us here because we got plenty of sunshine here, but you know, what about Seattle?" You know, so I did run the numbers for Seattle, and whereas we have to cover 18% of our buildings and parking lots. And I didn't do a survey of, you know, per capita, you know, buildings and parking lots in Seattle. But I said, well, if there's the same number of buildings and parking lots per person in Seattle, they'd only have to cover 28%.
 
 [01:05:27] Art Bell:  
 28%. Gee, I figured people living in Seattle would have to walk around with solar powered hats. No, huh?

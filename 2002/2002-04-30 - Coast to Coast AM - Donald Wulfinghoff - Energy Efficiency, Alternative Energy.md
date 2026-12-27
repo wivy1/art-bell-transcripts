@@ -980,7 +980,7 @@ Heavily vented attics and trees everywhere, so your typical beautiful Key West h
 That's right.
 
 [01:26:31] Donald Wulfinghoff:  
-So just heat or cool one room at a time. And you say, well, gee, isn't that uncomfortable and primitive? No, because if you insulate the house real well, none of the spaces are ever going to get uncomfortably hot or cold.
+So just heat or cool one room at a time. And you say, "well, gee, isn't that uncomfortable and primitive?" No, because if you insulate the house real well, none of the spaces are ever going to get uncomfortably hot or cold.
 
 [01:26:44] Art Bell:  
 Too radical either way.

@@ -1269,7 +1269,7 @@ Yeah. I mean, devil, definitely devil. So you know, they feel that any such atta
 It's unfortunate that some people think that way. My own feeling is that with better education in this country, and with more education that really describes what science does, what a computer does, how the human brain at the phenomenological level works, I think that a lot of this mythology associated with the devil, or a lot of these thoughts that somehow the beast is rearing its head by virtue of our interfacing with mechanical devices, I think we go a long way to eradicating these unfortunate ideas.
 
 [01:38:51] Art Bell:  
-So, if it were a positive situation, you'd say, hook me up.
+So, if it were a positive situation, you'd say, "hook me up."
 
 [01:38:55] Brian Greene:  
 Yes.

@@ -1071,7 +1071,7 @@ Sure.
 You are - you have an end-user subscriber who is subscribing to a service, and he's paying for it directly. There's really nothing wrong with that model.
 
 [02:18:07] Art Bell:  
-No, no, no. But see, they thought, you know, I pay my internet provider, and so why in the hell should I have to pay for Streamlink?
+No, no, no. But see, they thought, "you know, I pay my internet provider, and so why in the hell should I have to pay for Streamlink?"
 
 [02:18:14] Lauren Weinstein:  
 Well, here's the other side of the question, though, and this is what really cuts to the heart of this controversy, which is okay. You have the subscriber who wants to listen to the Art Bell show over the internet, right? Wants to listen to Coast to Coast over the internet.

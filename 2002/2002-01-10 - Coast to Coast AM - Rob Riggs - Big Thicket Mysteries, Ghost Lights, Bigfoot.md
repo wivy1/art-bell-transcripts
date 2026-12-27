@@ -71,7 +71,7 @@ As a matter of fact, the forested areas of East Texas are roughly equivalent to 
 That's a lot of forest.
 
 [00:05:01] Rob Riggs:  
-Yeah. So just to give people an idea of the scale, I know when a lot when some people hear that there's a Bigfoot in Texas, they immediately think, well, how could there be a Bigfoot in Texas? Well, because you know we have a lot of suitable habitat.
+Yeah. So just to give people an idea of the scale, I know when a lot when some people hear that there's a Bigfoot in Texas, they immediately think, "well, how could there be a Bigfoot in Texas?" Well, because you know we have a lot of suitable habitat.
 
 [00:05:17] Art Bell:  
 Obviously, I mean, if Bigfoot is real,

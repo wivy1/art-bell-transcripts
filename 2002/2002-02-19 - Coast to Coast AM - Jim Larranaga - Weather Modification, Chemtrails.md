@@ -892,7 +892,7 @@ Probably not.
 So it would be justifiably extremely classified, whether or not it violated treaties or anything else. Something on that scale would be justifiably classified and would be way beyond any treaties consideration or enforcement. Correctability, right?
 
 [01:34:23] Jim Larranaga:  
-It would be. Yeah, they would say, for the good of mankind, we need to look at this and start doing things.
+It would be. Yeah, they would say, "for the good of mankind, we need to look at this and start doing things."
 
 [01:34:29] Art Bell:  
 Or for the good of mankind here in North America, more likely,

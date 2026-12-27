@@ -733,7 +733,7 @@ Yes.
 Yes. You must have gone through, aside from the fact that you were very ill, you must have gone through one gigantic withdrawal all at once.
 
 [00:57:22] Lorraine Day:  
-No. Well, when I first did this, I wasn't really ill. I only had a small tumor at that time, and I did this. And you can say, well, you mean the diet didn't work? The diet was the right diet, but it's not enough by itself. You have to do other things. But I did not. I just decided I was going to do that. I decided I didn't want to die.
+No. Well, when I first did this, I wasn't really ill. I only had a small tumor at that time, and I did this. And you can say, "well, you mean the diet didn't work?" The diet was the right diet, but it's not enough by itself. You have to do other things. But I did not. I just decided I was going to do that. I decided I didn't want to die.
 
 [00:57:39] Art Bell:  
 Mm-hmm. Why? Why did? What? What gave you the clue? Since you had previously been like everybody else. What gave you the clue to start doing this? I mean, when did the light bulb go off? What caused it?

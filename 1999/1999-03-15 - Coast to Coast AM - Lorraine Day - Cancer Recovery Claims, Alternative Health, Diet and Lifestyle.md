@@ -1957,7 +1957,7 @@ Okay. Well, first of all, let's just look at the trends. In 1900, the percentage
 Oh, I'm not even going to begin to make this argument. I wouldn't even try because I know you're correct. All I'm saying is, why are there these seeming exceptions to the rule?
 
 [02:31:03] Lorraine Day:  
-Okay, first of all, the people who now live to a ripe old age, and you'll find people who you know a few now most of these people die. The ones that you see living to a ripe old age are the exception and not the rule. And you might say, why are they the exception? First of all,
+Okay, first of all, the people who now live to a ripe old age, and you'll find people who you know a few now most of these people die. The ones that you see living to a ripe old age are the exception and not the rule. And you might say, "why are they the exception?" First of all,
 
 [02:31:18] Art Bell:  
 I am saying that. I'm asking that.

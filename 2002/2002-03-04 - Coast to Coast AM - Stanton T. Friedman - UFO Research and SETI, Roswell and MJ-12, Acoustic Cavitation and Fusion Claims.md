@@ -482,7 +482,7 @@ And land, and reportedly crash and all kinds of things,
 Pick up specimens once in a while.
 
 [00:39:42] Art Bell:  
-Yeah, yeah. I just explain to me, what you think their motivation could be with regard to their behavior. Now I know that obviously you can say, well, we don't think alike, so I can't possibly understand that. But take your best shot at what their motivation might be for what we have observed.
+Yeah, yeah. I just explain to me, what you think their motivation could be with regard to their behavior. Now I know that obviously you can say, "well, we don't think alike, so I can't possibly understand that." But take your best shot at what their motivation might be for what we have observed.
 
 [00:39:59] Stanton T. Friedman:  
 Okay. My view is that a there may be many different reasons for coming here. I have one paper that has twenty six listed. Silly ones like their graduate students doing their thesis work on the development of a primitive society. Their broadcasters are the weekly show, idiocy, and the boondocks.

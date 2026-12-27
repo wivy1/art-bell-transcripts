@@ -249,7 +249,7 @@ My personal view, and I'm not trying to push it on anybody, is we've really gone
 I agree with you. I gave up on that. So now, some years ago, the system is too large for any individual to contemplate changing effectively or at all.
 
 [00:17:27] Philip Hoag:  
-And my solution that I've gone to is the most effective way that I can apply myself is to do something that will really effect change, and that is to take care of my family, my friends, and my relatives, because you know that's the control of my resources that I can expend. And I think it's important we kind of touch on the psychology here, because some people will say, well, you know, you just got a bad attitude. You know, you've got a negative attitude.
+And my solution that I've gone to is the most effective way that I can apply myself is to do something that will really effect change, and that is to take care of my family, my friends, and my relatives, because you know that's the control of my resources that I can expend. And I think it's important we kind of touch on the psychology here, because some people will say, "well, you know, you just got a bad attitude. You know, you've got a negative attitude."
 
 [00:18:01] Art Bell:  
 I hear that all the time about myself.

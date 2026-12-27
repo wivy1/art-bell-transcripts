@@ -1319,7 +1319,7 @@ Oh well, gosh, you know one of the great things about John Glenn's flight was th
 Good point.
 
 [02:01:03] Robert Bigelow:  
-You know he's 77 years old, and I think that was one of the best things that has come along in a long time. So we can say, well, my gosh, if he can do it, I can do it too.
+You know he's 77 years old, and I think that was one of the best things that has come along in a long time. So we can say, "well, my gosh, if he can do it, I can do it too."
 
 [02:01:13] Art Bell:  
 And in many cases, Bob, after all, those are the people that would have the kind of resources it would take to go buy a ticket, right?

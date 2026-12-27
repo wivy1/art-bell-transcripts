@@ -597,7 +597,7 @@ Because I think I've been reincarnated with Hitler's spirit.
 Oh. Well. How sorry I am for you.
 
 [00:56:08] Art Bell:  
-Well, me too, and I think I've had calls from him before. Interesting, Sean. We only have a second here before the bottom of the hour. I just want to ask this: people will call up, and we'll get them yet tonight. I promise. They will say, Sean, where does the power for your predictive ability come from? Does it come from God, Sean, or does it come from the devil?
+Well, me too, and I think I've had calls from him before. Interesting, Sean. We only have a second here before the bottom of the hour. I just want to ask this: people will call up, and we'll get them yet tonight. I promise. They will say, "Sean, where does the power for your predictive ability come from? Does it come from God, Sean, or does it come from the devil?"
 
 [00:56:36] Sean David Morton:  
 Gosh, well, I certainly hope it comes from God. I all I'm trying to do with this is try to warn people, try to talk to people about what I see coming. You know, it has nothing to do. You know, I'm nothing.

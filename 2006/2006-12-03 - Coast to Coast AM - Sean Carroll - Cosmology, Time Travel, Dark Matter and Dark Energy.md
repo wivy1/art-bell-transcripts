@@ -381,7 +381,7 @@ No, not at all.
 Why?
 
 [00:54:27] Sean Carroll:  
-Well, there's two reasons. There's the wimpy reason, and there's the extremely strong reason. The wimpy reason is that everything that we understand or think to understand about black holes says that even if you make one, it will very quickly evaporate. It will just disappear. And now you might say, well, maybe we don't know what's going on, and that's true. On the other hand, the things that are going to be happening at the particle accelerator at CERN, so in Geneva, outside Geneva, CERN, the particle accelerator is going to be turning on next year, going to be reaching energies that we've never reached before in experiments here on Earth,
+Well, there's two reasons. There's the wimpy reason, and there's the extremely strong reason. The wimpy reason is that everything that we understand or think to understand about black holes says that even if you make one, it will very quickly evaporate. It will just disappear. And now you might say, "well, maybe we don't know what's going on," and that's true. On the other hand, the things that are going to be happening at the particle accelerator at CERN, so in Geneva, outside Geneva, CERN, the particle accelerator is going to be turning on next year, going to be reaching energies that we've never reached before in experiments here on Earth,
 
 [00:55:05] Art Bell:  
 Right?

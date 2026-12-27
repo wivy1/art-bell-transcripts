@@ -274,7 +274,7 @@ Sure, I mean if that is ever presented, I'd be happy to do it. And one of the th
 All right, folks. Show is ending. The White House number is area code 202-456-1111. Final words, very quickly, Stephen Bassett.
 
 [00:39:30] Stephen Bassett:  
-Yeah, I do not believe we've ever had a better time. If the American people make their move and make their interests known, I think the press is prepared to respond. I think we have a whole range of public officials that can be approached tomorrow, from Edgar Mitchell on up through the president himself. And I think American people say, hey, we want these people talked to. We want this thing outed. I think it will happen.
+Yeah, I do not believe we've ever had a better time. If the American people make their move and make their interests known, I think the press is prepared to respond. I think we have a whole range of public officials that can be approached tomorrow, from Edgar Mitchell on up through the president himself. And I think American people say, "hey, we want these people talked to. We want this thing outed." I think it will happen.
 
 [00:39:54] Art Bell:  
 All right, gentlemen, that's it. We're out of time. Thank you both. I can't wait to see what's going to happen as a result of this. Good night all. Good night. All right, there you have it, folks. Steven Greer, Stephen Bassett. I'm Art Bell. This is Coast to Coast AM.

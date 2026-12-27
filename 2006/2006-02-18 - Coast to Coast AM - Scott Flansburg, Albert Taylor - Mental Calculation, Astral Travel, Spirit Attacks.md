@@ -701,7 +701,7 @@ My story begins when I was five years old, and I would wake up in the middle of 
 That's terrifying.
 
 [00:47:13] Albert Taylor:  
-It is. For a five-year-old, it's very terrifying, and because my family is very superstitious, when I would finally, when I was able to move and jump out of my bed, I would go running into my grandmother's room, who stayed with us at the time, and I would say, Grandma, Grandma, I was paralyzed and I couldn't move, and there was somebody calling my name, and my grandmother, God bless her soul, she would say, Well, that's because a witch was coming to steal your soul, and because you were bad, now go back to bed.
+It is. For a five-year-old, it's very terrifying, and because my family is very superstitious, when I would finally, when I was able to move and jump out of my bed, I would go running into my grandmother's room, who stayed with us at the time, and I would say, "Grandma, Grandma, I was paralyzed and I couldn't move, and there was somebody calling my name," and my grandmother, God bless her soul, she would say, "Well, that's because a witch was coming to steal your soul, and because you were bad, now go back to bed."
 
 [00:47:39] Art Bell:  
 You're a devil's child. Leave my presence. Yes.

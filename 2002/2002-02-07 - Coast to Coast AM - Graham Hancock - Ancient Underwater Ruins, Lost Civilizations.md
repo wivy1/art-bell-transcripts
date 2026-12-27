@@ -1865,7 +1865,7 @@ Well, I've always been doubtful whether real information about an impending glob
 That's right. That's exactly how it survives, actually.
 
 [03:01:28] Graham Hancock:  
-It's part of the definition of what a government is, unfortunately. So I'm very suspicious of any early warning system actually being communicated to the public, simply because you know the officials and the bureaucrats concerned would worry about panic and they would say, well, maybe it's not going to happen, and anyway we've got to look after ourselves. So you know all of that.
+It's part of the definition of what a government is, unfortunately. So I'm very suspicious of any early warning system actually being communicated to the public, simply because you know the officials and the bureaucrats concerned would worry about panic and they would say, "well, maybe it's not going to happen, and anyway we've got to look after ourselves." So you know all of that.
 
 [03:01:51] Art Bell:  
 All right, wildcard line, you're on the air with Graham Hancock. Hello.

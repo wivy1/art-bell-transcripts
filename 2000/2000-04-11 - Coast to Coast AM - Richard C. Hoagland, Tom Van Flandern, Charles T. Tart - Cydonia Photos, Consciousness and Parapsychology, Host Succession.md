@@ -791,13 +791,13 @@ That's right, and you can do that either in terms of a detailed look at the way 
 No, I mean I can touch the desk, I can touch the cards I've got here, I can touch things, I can feel them. I have all kinds of sensory input that's confirming for me that this is real.
 
 [01:07:31] Charles T. Tart:  
-That's not good enough, Art. Okay, see, you're jumping down to particulars, and some people will do that. Some people will say, for instance, I can touch things now, and in my dreams I have no sense of touch.
+That's not good enough, Art. Okay, see, you're jumping down to particulars, and some people will do that. Some people will say, for instance, "I can touch things now, and in my dreams I have no sense of touch."
 
 [01:07:42] Art Bell:  
 No, that's not true. I've dreamt touch.
 
 [01:07:45] Charles T. Tart:  
-Oh, that's right. That's my point. Other people will say, no, I touch things in my dreams all the time, so I can't tell whether it's a dream or waking by touch. I have to use some other thing.
+Oh, that's right. That's my point. Other people will say, "no, I touch things in my dreams all the time, so I can't tell whether it's a dream or waking by touch. I have to use some other thing."
 
 [01:07:53] Art Bell:  
 But I can't dream the kind of complexity that I have here.

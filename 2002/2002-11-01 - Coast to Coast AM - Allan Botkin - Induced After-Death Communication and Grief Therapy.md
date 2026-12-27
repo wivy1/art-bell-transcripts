@@ -721,7 +721,7 @@ Certainly, it would if these are real experiences. First of all, then this certa
 All right. Let's go.
 
 [01:28:59] Allan Botkin:  
-Some people have asked me, well, what about mosquitoes? Well, I don't know.
+Some people have asked me, "well, what about mosquitoes?" Well, I don't know.
 
 [01:29:03] George Noory:  
 No, there's a chain. I think of probably so of intelligence. I think that has something to do with it. East of the Rockies, you are on Coast to Coast with my guest, Dr. Allan Botkin. Go ahead.

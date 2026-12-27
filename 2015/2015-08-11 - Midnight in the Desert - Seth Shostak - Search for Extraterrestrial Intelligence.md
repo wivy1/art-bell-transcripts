@@ -340,7 +340,7 @@ Well, I don't quite remember that that way, Art.
 But maybe it was 50 years. I don't know.
 
 [00:32:35] Seth Shostak:  
-Yeah, yeah. What I do remember saying, and this I would say again. In fact, I'm going to say it again right now. If we don't, if SETI doesn't succeed by I don't know, say 2050. That's a long way off. 2050. So that's 30 some, 35 years away. If we don't find something by then, because by then we will have looked at millions of star systems, millions. At this point, we've looked at thousands, but because of the improvements in technology, by then you looked at a fair sample of star systems, and if you don't find anything after looking at millions of star systems, you know some people would say, okay, that proves it. We're the smartest things in this part of the universe, and a lot of my neighbors believe that's true.
+Yeah, yeah. What I do remember saying, and this I would say again. In fact, I'm going to say it again right now. If we don't, if SETI doesn't succeed by I don't know, say 2050. That's a long way off. 2050. So that's 30 some, 35 years away. If we don't find something by then, because by then we will have looked at millions of star systems, millions. At this point, we've looked at thousands, but because of the improvements in technology, by then you looked at a fair sample of star systems, and if you don't find anything after looking at millions of star systems, you know some people would say, "okay, that proves it. We're the smartest things in this part of the universe," and a lot of my neighbors believe that's true.
 
 [00:33:15] Art Bell:  
 Would you be one of those saying that at that point?

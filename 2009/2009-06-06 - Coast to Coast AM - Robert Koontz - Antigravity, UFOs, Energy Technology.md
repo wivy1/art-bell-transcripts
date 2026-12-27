@@ -319,7 +319,7 @@ So we have the testimony, and then there's also Philip J. Corso, Colonel Corso's
 I've heard Colonel Corso many times.
 
 [00:55:00] Robert Koontz:  
-I know you have, Art. I've listened to it many times, over and over again. I dissect these things. I deconstruct everything. I say, Why would this guy lie? Why? I don't just say, Oh yeah, yeah, yeah. I don't necessarily believe anything. I really think about it. And Colonel Corso was not a man who's going to be making up these kind of stories. Very few of these guys would do that.
+I know you have, Art. I've listened to it many times, over and over again. I dissect these things. I deconstruct everything. I say, "Why would this guy lie? Why?" I don't just say, "Oh yeah, yeah, yeah." I don't necessarily believe anything. I really think about it. And Colonel Corso was not a man who's going to be making up these kind of stories. Very few of these guys would do that.
 
 [00:55:22] Art Bell:  
 But it's still Bob, anecdotal. Maybe you can make the argument that collectively all of this eyewitness testimony adds up to a smoking gun, but not for the really hard-hearted.

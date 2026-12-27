@@ -1836,7 +1836,7 @@ Yes, and he
 How they live and he ate mice and all that stuff. And he went around and sprayed himself. He put a big circle of human spray around his camp. Now, what would that do?
 
 [02:26:43] Penelope Smith:  
-Well, what that would do is, I mean, he's acting like the wolves, and they would recognize his scent and that he was making territory like them. So they'd go, okay, well, this guy's making territory like we do.
+Well, what that would do is, I mean, he's acting like the wolves, and they would recognize his scent and that he was making territory like them. So they'd go, "okay, well, this guy's making territory like we do."
 
 [02:26:55] Art Bell:  
 So that would have worked. They would respect that territory.

@@ -874,7 +874,7 @@ Well, that's right.
 You know, that's what they do.
 
 [01:04:05] Art Bell:  
-All right, we're at a break point here, Lynne. Hold on, and when we come back, I'm going to ask you what I've asked so many others: if remote viewing works, and obviously you believe it does, then why would the government have terminated the program with prejudice? Just about right. And is it going on now? A very good question. And any government who could really spy on their enemy or our enemies, we have many around the world right now, and do it accurately. Would they give that up and say, Oh, it's nothing? I don't think so.
+All right, we're at a break point here, Lynne. Hold on, and when we come back, I'm going to ask you what I've asked so many others: if remote viewing works, and obviously you believe it does, then why would the government have terminated the program with prejudice? Just about right. And is it going on now? A very good question. And any government who could really spy on their enemy or our enemies, we have many around the world right now, and do it accurately. Would they give that up and say, "Oh, it's nothing"? I don't think so.
 
 [01:06:30] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

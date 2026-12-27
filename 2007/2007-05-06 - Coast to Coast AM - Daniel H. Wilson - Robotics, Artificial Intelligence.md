@@ -430,7 +430,7 @@ Yeah, I think a lot of that stuff is in our future. Although they, of course, in
 Yeah, yeah. Actually, in the movie there was no way to turn it off. They had I think five key words or phrases that would then initiate the bonding between the boy and mom, and it was so good. Anyway, where in the world are we, in your estimation, with artificial intelligence? How are we going to even know when we get there?
 
 [00:43:05] Daniel H. Wilson:  
-Well, artificial intelligence is a huge field, and in any scientific endeavor, you try to nail down some really specific problem that you can solve, and you can say, okay, look, I did this. Now let's go to the next problem.
+Well, artificial intelligence is a huge field, and in any scientific endeavor, you try to nail down some really specific problem that you can solve, and you can say, "okay, look, I did this. Now let's go to the next problem."
 
 [00:43:17] Art Bell:  
 Yeah.

@@ -151,7 +151,7 @@ And it's like putting it in a microwave. And there are people who think that thi
 Yes.
 
 [00:09:28] Richard C. Hoagland:  
-The EM effect, the electromagnetic effects, I believe, in terms of the physics that we're looking at, are side effects. They're not primary, and that means we have to get over into Tom Bearden's area and his whole scalar discussions, which really is what hyperdimensional physics is. You know, when I use the term hyperdimensional physics, people scratch their heads and say, What in the world is Hoagland talking about? Well, some are more familiar if I use the term scalar electromagnetic.
+The EM effect, the electromagnetic effects, I believe, in terms of the physics that we're looking at, are side effects. They're not primary, and that means we have to get over into Tom Bearden's area and his whole scalar discussions, which really is what hyperdimensional physics is. You know, when I use the term hyperdimensional physics, people scratch their heads and say, "What in the world is Hoagland talking about?" Well, some are more familiar if I use the term scalar electromagnetic.
 
 [00:09:56] Art Bell:  
 Okay.

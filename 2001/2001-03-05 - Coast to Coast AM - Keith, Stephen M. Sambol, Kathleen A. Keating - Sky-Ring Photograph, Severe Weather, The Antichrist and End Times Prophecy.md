@@ -1559,7 +1559,7 @@ Yes.
 He came up in the Bible code, and I've got it up on the website if it ever comes back up, and he's listed there as vice president with his wife Lynn. His her name is there. Heart is listed. Power, the UN apparently, upheaval and war, and just fascinating things. Now there are five paths for every person in the Bible code. You know we have free will, so whatever we choose to do with our lives is reflected in the code.
 
 [01:29:42] Art Bell:  
-Again, people would ask, why would God encode anything? Why not just let it be plain words, easy to understand for all?
+Again, people would ask, "why would God encode anything? Why not just let it be plain words, easy to understand for all?"
 
 [01:29:51] Kathleen A. Keating:  
 Because I think it would impinge on free will. I think that if we knew our futures, we might not make the same decisions, and we certainly wouldn't learn from our mistakes.

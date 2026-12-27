@@ -467,7 +467,7 @@ Well, remains to be seen. It's been fun talking to them. When I get to talk to t
 That's correct.
 
 [01:09:43] Art Bell:  
-And so yes, I am. I'm very honored. And I, you know, some people will say, well, you can be so open-minded, your brains fall out. I think that you should be so open-minded that you listen to all sides. And I, for example, let me give you another example. Maybe this is brains falling out, but there has been this big argument between people who believe that God created us, and other people who believe that God had not a thing to do with it, that it was evolution that we crawled up out of the muck, and came along and finally became modern man. Well, I've always felt that why couldn't God have had a hand in evolution?
+And so yes, I am. I'm very honored. And I, you know, some people will say, "well, you can be so open-minded, your brains fall out." I think that you should be so open-minded that you listen to all sides. And I, for example, let me give you another example. Maybe this is brains falling out, but there has been this big argument between people who believe that God created us, and other people who believe that God had not a thing to do with it, that it was evolution that we crawled up out of the muck, and came along and finally became modern man. Well, I've always felt that why couldn't God have had a hand in evolution?
 
 [01:10:28] Robert Morning Sky:  
 Absolutely.

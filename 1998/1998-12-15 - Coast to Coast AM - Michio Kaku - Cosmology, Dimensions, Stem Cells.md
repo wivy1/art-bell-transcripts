@@ -699,7 +699,7 @@ Yeah, because the system actually operates slightly differently. One of my frien
 Right.
 
 [01:06:24] Michio Kaku:  
-But if you overload it, then they in turn borrow power from the next, borrow power from the next, until you have this domino effect, and the domino effect can ripple out and cripple whole power systems. Now you may say to yourself, well, they must have compensated for this, right? But the probability of this happening is so small, and therefore they tend to overlook this problem as a serious problem.
+But if you overload it, then they in turn borrow power from the next, borrow power from the next, until you have this domino effect, and the domino effect can ripple out and cripple whole power systems. Now you may say to yourself, "well, they must have compensated for this, right?" But the probability of this happening is so small, and therefore they tend to overlook this problem as a serious problem.
 
 [01:06:47] Art Bell:  
 No. What I'm asking is, why are the doors not designed to slam shut at some point?

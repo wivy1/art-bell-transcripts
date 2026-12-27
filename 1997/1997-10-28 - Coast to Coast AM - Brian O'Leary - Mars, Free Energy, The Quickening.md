@@ -707,7 +707,7 @@ Uh huh. Well, this is definitely not an aircraft. Whatever it is.
 Well, my advice to you would be, get another camera.
 
 [01:05:34] Caller 10 (Debbie):  
-Uh huh. And my neighbors, I say, hey, do you watch the lights at night? And all my neighbors go, oh yeah, the UFOs. Everybody knows around here. You know, they watch the same thing I do. But
+Uh huh. And my neighbors, I say, "hey, do you watch the lights at night?" And all my neighbors go, "oh yeah, the UFOs." Everybody knows around here. You know, they watch the same thing I do. But
 
 [01:05:47] Art Bell:  
 Well, we need pictures.

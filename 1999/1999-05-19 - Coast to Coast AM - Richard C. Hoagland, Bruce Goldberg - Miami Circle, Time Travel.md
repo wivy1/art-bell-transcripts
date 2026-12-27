@@ -92,7 +92,7 @@ And Senator Connie Mack's fax number is 202-224-8022. 202-224-8022.
 And that's for Senator Mack.
 
 [00:05:12] Richard C. Hoagland:  
-Senator Mack. Now, if people send faxes, and you can send any opinion you want. I mean, you don't have to agree to preserve the circle. You can say, you know, plow the damn thing under. The point is that this is democracy, and if you express your opinion, it's important that the people who care, the people who have an opinion, express it. It's really, really, really simple. I talked to the office this afternoon, and they said that the more encouragement they get, the easier it will be for Graham, who is the sponsor of the bill, to convince the other senators to make this as part of the National Park System. And we're actually talking about Biscayne Bay National Park.
+Senator Mack. Now, if people send faxes, and you can send any opinion you want. I mean, you don't have to agree to preserve the circle. You can say, "you know, plow the damn thing under." The point is that this is democracy, and if you express your opinion, it's important that the people who care, the people who have an opinion, express it. It's really, really, really simple. I talked to the office this afternoon, and they said that the more encouragement they get, the easier it will be for Graham, who is the sponsor of the bill, to convince the other senators to make this as part of the National Park System. And we're actually talking about Biscayne Bay National Park.
 
 [00:05:45] Art Bell:  
 Yeah, actually, enough faxes, even though they're paper, actually finally create backbone.

@@ -494,7 +494,7 @@ Ah, good question, Art. I do think that there will be some sort of interruptions
 Oh.
 
 [00:48:50] Stan Deyo:  
-And they don't really, they don't, they can't give us an answer either. They say, well, we think we'll be okay, but we can't guarantee anything. So that's about as good as I can guarantee you as well.
+And they don't really, they don't, they can't give us an answer either. They say, "well, we think we'll be okay, but we can't guarantee anything." So that's about as good as I can guarantee you as well.
 
 [00:49:01] Art Bell:  
 That's basically the same sort of answer that people are getting here, Stan. There was one written. I had a letter from the power company, and they said we can provide you with power. Or we absolutely, probably can provide you with power, is what they said.
