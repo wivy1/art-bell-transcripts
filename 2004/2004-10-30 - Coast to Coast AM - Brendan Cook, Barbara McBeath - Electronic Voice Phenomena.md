@@ -452,10 +452,10 @@ No, not at all. There should not be any reason at all because down here in Flori
 But sir, to put Americans, in fact the world, through this mindless, pagan, stupid exercise twice a year, there must be a secret reason that we don't know about. Otherwise, it truly is mindless.
 
 [00:34:48] Caller 11 (Steve):  
-Yeah, it's totally mindless, exactly, and it makes everybody insane. I mean, because nobody knows what time it is if they just go by the sun, because when it's twelve noon, the sun is straight overhead, so that's where they should be synchronized to. Right? I guess.
+Yeah, it's totally mindless, exactly, and it makes everybody insane. I mean, because nobody knows what time it is if they just go by the sun, because when it's twelve noon, the sun is straight overhead, so that's where they should be synchronized to. Right?
 
-[00:35:03] Art Bell:  
-I don't know. I'm just.
+[00:35:01] Art Bell:  
+I guess. I don't know. I'm just-
 
 [00:35:04] Caller 11 (Steve):  
 Maybe you should get some people on your program to sign a petition against it. I remember you did something in Miami about that Miami Circle thing, and they were going to build some condos on that historic site.

@@ -446,22 +446,28 @@ Well, I've got an email address if you'll only give it.
 You have an email address, all right? Oh, that's a good beginning. Give it by all means.
 
 [00:48:13] Mike Castle:  
-Okay, it's E-K-I-M, and address my name spelled backwards.
+Okay, it's EKIM, and actually it's my name spelled backwards. E-K-I-M.
 
 [00:48:21] Art Bell:  
-E-K-I-M. EKIM Castle, C-A-S-T-L-E, all lowercase, at yahoo dot com.
+E-K-I-M.
 
-[00:48:31] Mike Castle:  
-Sort of little play on words because I do so much with environmental chemistry. I thought, well, you know, e Earth chemistry. I kind of thought that was.
+[00:48:23] Mike Castle:  
+Castle, C-A-S-T-L-E, all lowercase, at yahoo dot com. Sort of a little play on words because I do so much with environmental chemistry. I thought, well, you know, e Earth chemistry. I kind of thought that was.
 
 [00:48:39] Art Bell:  
-Yeah, let's see if I've got it right. Let's see if I've got L E at yahoo dot com.
+Yeah, let's see if I've got it right. E-K-I-M-C-A-S-T-L-E at yahoo dot com.
 
 [00:48:49] Mike Castle:  
 Correct.
 
 [00:48:50] Art Bell:  
-All right. So we are really, really, really asking anybody with a Lear jet. We'd even, in fact, we'd even consider a Citation. A Citation, huh? That's true. That would get up to altitude as well, wouldn't it? Mike, do you think that we're doing the right thing? In other words, if this is some kind of government black program to do some serious remediation, should we be uncovering it?
+All right. So we are really, really, really asking anybody with a Lear jet.
+
+[00:48:56] Mike Castle:  
+Art, we'd even, in fact, we'd even consider a Citation.
+
+[00:49:01] Art Bell:  
+A Citation, huh? That's true. That would get up to altitude as well, wouldn't it? Mike, do you think that we're doing the right thing? In other words, if this is some kind of government black program to do some serious remediation, should we be uncovering it?
 
 [00:49:26] Mike Castle:  
 I think if there is the downside that we suspect right now with the- especially the bacterial being a side effect, if you will, I think that there should be because I believe that there are better ways than in fact going about this, possibly even abating the problem to begin with. Possibly, I mean, we ban chlorofluorocarbons.
@@ -1029,22 +1035,61 @@ That's true. And Richard Hogan, by the way, can in fact participate and probably
 Right. Right. You might have to put it inside the aircraft. And I certainly hope that people get in touch with you through your email and in touch with me through my website, and we can coordinate this response.
 
 [01:45:25] Mike Castle:  
-I also, I think it's going to be full too. And what is your William? What is your good? Good question. What is your email?
+I hope so, and I think it's going to be full too. And what is your- William, what is your e-
+
+[01:45:32] Art Bell:  
+Good, good question. What-
+
+[01:45:33] Mike Castle:  
+What is your email?
 
 [01:45:35] William Thomas:  
-My email is Wilco, W-I-L-C-O, at islandnet. One island. Islandnet is L-A-N-D-N-E-T dot com. My website is `islandnet.com/wilco`, and I've got an excerpt from my report and information on how to obtain that report on my website.
+My email is Wilco, W-I-L-C-O, at islandnet.
 
-[01:46:00] Art Bell:  
-Okay, good. William, quick question for you: Are we now experiencing more or fewer contrails, chemtrails, whatever they are?
+[01:45:42] Art Bell:  
+One word?
+
+[01:45:42] William Thomas:  
+And island, Islandnet.
+
+[01:45:44] Mike Castle:  
+Island.
+
+[01:45:44] William Thomas:  
+I-S-L-A-N-D-N-E-T dot com. My website is `islandnet.com/wilco`, and I've got an excerpt from my report and information on how to obtain that report on my website.
+
+[01:46:00] Mike Castle:  
+Okay, good.
+
+[01:46:01] Art Bell:  
+William, quick question for you: Are we now experiencing more or fewer contrails, chemtrails, whatever they are?
 
 [01:46:13] William Thomas:  
-A good question. What I am seeing, and my researchers are seeing, and a lot of Americans are seeing, is we are right back to where we were last year in terms of intensified spraying, and we seem to have repeated a pattern of more frequent and heavy spraying starting around November through December and on into springtime, with a cut back around June and then cranking up through the summer months. So that in effect, we have abnormally high numbers of upper respiratory hospital admissions throughout the year now. But isn't it interesting that the increased spraying takes place during the height of flu season? So that if you wanted to mask or attempt to mask the detrimental health effects of the chemtrail spraying, that's when
+A good question. What I am seeing, and my researchers are seeing, and a lot of Americans are seeing, is we are right back to where we were last year in terms of intensified spraying, and we seem to have repeated a pattern of more frequent and heavy spraying starting around November through December and on into springtime, with a cut back around June and then cranking up through the summer months. So that in effect, we have abnormally high numbers of upper respiratory hospital admissions throughout the year now. But isn't it interesting that the increased spraying takes place during the height of flu season? So that if you wanted to mask or attempt to mask the detrimental health effects of the chemtrail spraying-
 
 [01:47:09] Art Bell:  
-What better time? Yeah, indeed. Well, obviously, yeah, the two of you need to get together.
+That's when you'd do it.
+
+[01:47:09] William Thomas:  
+What better time?
+
+[01:47:11] Art Bell:  
+Yep, indeed. Well, obviously,
+
+[01:47:13] Mike Castle:  
+Yeah.
+
+[01:47:13] Art Bell:  
+The two of you need to get together.
 
 [01:47:16] Mike Castle:  
-Yeah, I'd like to offer one of the thing, Art. We call them contrails. We call them chemtrails. But after some of the things that William has said tonight, Don and I kind of said maybe we should call these bio haz trails. I'm just wondering if somebody's not doing that, or is just shortening it to bio trails.
+Yeah, I'd like to offer one other thing, Art. We call them contrails. We call them chemtrails. But after some of the things that William has said tonight, Don and I kind of said maybe we should call these bio haz trails. I'm just wondering if somebody's not doing that.
+
+[01:47:32] Art Bell:  
+Or just shorten it to bio trails.
+
+[01:47:33] Mike Castle:  
+Bio-
 
 [01:47:34] William Thomas:  
 We need to sample them first, gentlemen. They certainly appear chemical because of the prismatic effect that we're seeing. I really would like to get up there with you, Mike, and stick a probe in these things and just get an analysis.

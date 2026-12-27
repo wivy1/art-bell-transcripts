@@ -3036,28 +3036,61 @@ But a modified form of papal power is going to come true because of the fact tha
 Absolutely, yes.
 
 [02:49:14] Malachi Martin:  
-Of course,
+Then-
 
 [02:49:15] Caller 14 (Joan):  
-That would be a help with joining, having friends with the Orthodox. It would of course. One difference.
+But of course that would be a help with joining, having friends with the Orthodox.
+
+[02:49:19] Malachi Martin:  
+It would, of course.
+
+[02:49:20] Caller 14 (Joan):  
+That's the one difference.
 
 [02:49:21] Malachi Martin:  
-It would of course. Although that's a long way away to judge by the Orthodox. They don't want to have. They don't want heroes telling them. Uh huh. Bartholomew of of the patriarch of Constantinople and Alexy of Moscow couldn't be more contemptuous.
+It would of course. Although that's a long way away,
+
+[02:49:24] Caller 14 (Joan):  
+Uh-huh.
+
+[02:49:25] Malachi Martin:  
+To judge by the Orthodox. They don't want to have. They don't want heroes telling them.
+
+[02:49:28] Art Bell:  
+Hmm.
+
+[02:49:29] Caller 14 (Joan):  
+Uh-huh.
+
+[02:49:29] Malachi Martin:  
+Bartholomew of- of the patriarch of Constantinople and Alexy of Moscow couldn't be more contemptuous.
 
 [02:49:35] Caller 14 (Joan):  
-But
+Uh-huh.
 
 [02:49:36] Malachi Martin:  
-The present pope is always is almost grumbling with them in the good sense of the word. But they sort of walk by them. They sort of say, Oh no, you've got to change everything. We don't care about the papacy. It's quite a distance away. Unless unless keeping our eyes in the skies, we see the sign and the Queen of Heaven comes. It's you know at that stage at the age of 81 and my age of 76, we shouldn't really care about it, John, because I think that it will be after our time, darling. We'll be playing hop to looking down.
+But the present pope is always- is almost groveling with them in the good sense of the word. But they sort of walk by him. They sort of say, Oh no, you've got to change everything. We don't care about the papacy.
 
-[02:50:11] Caller 14 (Joan):  
-I hope,
+[02:49:46] Caller 14 (Joan):  
+Oh.
+
+[02:49:47] Malachi Martin:  
+It's quite a distance away. Unless unless keeping our eyes in the skies, we see the sign and the Queen of Heaven comes. It's you know at that stage at the age of 81 and my age of 76, we shouldn't really care about it, Joan, because I think that it-
+
+[02:50:06] Caller 14 (Joan):  
+Yeah.
+
+[02:50:07] Malachi Martin:  
+It will be after our time, darling, you know. We'll be playing harps looking down, I hope.
 
 [02:50:12] Art Bell:  
 Dear lady. Thank you. We've got to leave you.
 
 [02:50:13] Caller 14 (Joan):  
 Thank you. Bye bye, and thank you, doctor.
+
+[02:50:16] Malachi Martin:  
+God bless you.
 
 [02:50:16] Art Bell:  
 Take care. Before I forget it, before it gets away from me, you've got a lot of books out. Latest being Windswept House.
