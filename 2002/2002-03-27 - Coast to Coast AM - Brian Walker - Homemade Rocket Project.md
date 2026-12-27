@@ -1298,10 +1298,10 @@ Well, that depends on the- that depends. There's a lot there that's kind of unkn
 And at the fastest, how fast will you be going?
 
 [01:39:11] Brian Walker:  
-It could reach speeds of between Mach three and Mach four.
+It could reach speeds of between Mach 3 and Mach 4.
 
 [01:39:15] Art Bell:  
-Mach three and-
+Mach 3 and-
 
 [01:39:16] Brian Walker:  
 By time it-
@@ -1319,13 +1319,13 @@ So you are going to break the sound barrier some number of times.
 It'll well break the sound barrier very quickly once it you know it within the first you know probably 20 seconds of launch it will have already broken.
 
 [01:39:31] Art Bell:  
-Now I've broken the sound barrier. I've been in a jet, broken the sound barrier twice, a Mach two and better. How would you describe the feeling that you have when you break the sound barrier?
+Now I've broken the sound barrier. I've been in a jet, broken the sound barrier twice, a Mach 2 and better. How would you describe the feeling that you have when you break the sound barrier?
 
 [01:39:45] Brian Walker:  
 Well, you know when we when I broke the sound barrier in the MiG, I didn't even know it. The only way I could tell was looking at the instruments, all the instruments that depend upon airflow, you know, vertical or the airspeed indicator and stuff. Just as you reach that point, they flutter, and other than that, I didn't have any feeling that I was breaking the sound barrier.
 
 [01:40:07] Art Bell:  
-That sounds very interesting because I went to Paris on the Concorde, and of course it's a very smooth flight, probably unlike the MiG. But in the Concorde, when we hit Mach one, you could kind of feel a sort of a slight backward and then a slight forward motion. It was very subtle, but you could sort of feel a slight backward and then a forward motion. It was kind of it was really interesting. Same deal at Mach two.
+That sounds very interesting because I went to Paris on the Concorde, and of course it's a very smooth flight, probably unlike the MiG. But in the Concorde, when we hit Mach 1, you could kind of feel a sort of a slight backward and then a slight forward motion. It was very subtle, but you could sort of feel a slight backward and then a forward motion. It was kind of it was really interesting. Same deal at Mach 2.
 
 [01:40:37] Brian Walker:  
 Well, I'm very certain that different aircraft obviously have different characteristics in that respect.
@@ -1802,7 +1802,7 @@ From his backyard. Okay. And you know balls the size I can't describe. You know 
 Oh well.
 
 [02:07:29] Caller 6 (Mike):  
-No, well, you expect to beat the terminal velocity by re-entering the atmosphere to be able to jump out of the plane at the Earth speed. I mean, you know, terminal velocity has that name for that reason. Well, it'll kill you if you jump out at a thousand times Mach one.
+No, well, you expect to beat the terminal velocity by re-entering the atmosphere to be able to jump out of the plane at the Earth speed. I mean, you know, terminal velocity has that name for that reason. Well, it'll kill you if you jump out at a thousand times Mach 1.
 
 [02:07:51] Brian Walker:  
 Oh, I won't be. No, the one, the small rocket, the test rocket that I'll be jumping from will not be traveling. That's going much. You know, 15,000 feet, and I will actually exit it in a transitional period when it is actually near a standstill because the rocket will go up and it will run out of momentum, and it'll there'll be a point in time where it has actually come to a standstill before it begins descending. So I'll be coming out of it before it reaches that. I do not plan on leaving the confines of the capsule on the full-size rocket, unless that was the absolute last chance. I've got three basic backup systems in the main rocket, and the last one would be to separate the two halves and get out of the thing in the. But I have not yet been able to come up with a scenario where I would actually have to do that.
