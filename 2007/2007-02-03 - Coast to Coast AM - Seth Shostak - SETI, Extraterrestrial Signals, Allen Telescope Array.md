@@ -1163,7 +1163,7 @@ Okay, but they do not say you can't aim your antenna at Zeta Reticuli, for examp
 No, they don't say that. But if you were transmitting somewhere in the microwave region and you really were transmitting into space, inevitably you'd collide with somebody's satellite. You'd be on the input frequency of somebody's satellite somewhere, and you'd end up getting in trouble. I bet you.
 
 [01:45:33] Seth Shostak:  
-Well, I'm not so sure of that. Work it out. I mean, I'm not going to work it out here now. But you know, if you work out the numbers, if you have some backyard antenna that's you know it's maybe 10 feet across. It's maybe 15 feet across. It's not thousand feet across. So, and then you put your 1,500-watt transmitter on it. You aim it up in the sky, and some satellite zips through the beam there in a matter of two seconds. I don't think you're going to cause it a heck of a lot of damage.
+Well, I'm not so sure of that. Work it out. I mean, I'm not going to work it out here now. But you know, if you work out the numbers, if you have some backyard antenna that's you know it's maybe 10 feet across. It's maybe 15 feet across. It's not 1,000 feet across. So, and then you put your 1,500-watt transmitter on it. You aim it up in the sky, and some satellite zips through the beam there in a matter of two seconds. I don't think you're going to cause it a heck of a lot of damage.
 
 [01:46:00] Art Bell:  
 Unless you're anywhere near the Clarke Belt, then you do all kinds of damage. You might even black out HBO or something.

@@ -912,7 +912,7 @@ The emphasis is on how much is it going to cost me, not what kind of quality I'm
 Yes.
 
 [01:24:24] Peter Cochrane:  
-A mobile operator in the United Kingdom, which is about is less than half the size of Texas, will install just over 30,000 cell sites. Okay, 30,000 cell sites in the United States for the whole of the United States. They install 22,000, or thereabouts. So instead of having mobile phone cells that are of the order 1 to 15 kilometers max, that's that sort of, shall we say, half a mile to ten miles across. In the United States, you get cells that are 40 miles across, and so the signal becomes much more variable. And if you're in an automobile or indeed walking, you find a lot of blank spots where the signal disappears.
+A mobile operator in the United Kingdom, which is about is less than half the size of Texas, will install just over 30,000 cell sites. Okay, 30,000 cell sites in the United States for the whole of the United States. They install 22,000, or thereabouts. So instead of having mobile phone cells that are of the order 1 to 15 kilometers max, that's that sort of, shall we say, half a mile to 10 miles across. In the United States, you get cells that are 40 miles across, and so the signal becomes much more variable. And if you're in an automobile or indeed walking, you find a lot of blank spots where the signal disappears.
 
 [01:25:22] Art Bell:  
 Well, yes, but even when someone's close to a cell site, in many cases, the digital signal is so poor, Peter, that it just-I can't understand why people put up with it and why there is not more of a scream for better quality because it could be done.

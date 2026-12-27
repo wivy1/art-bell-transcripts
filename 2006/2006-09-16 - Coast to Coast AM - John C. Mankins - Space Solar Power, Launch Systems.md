@@ -698,7 +698,7 @@ Well. For example, if you look at how a rocket goes into space, the first, and y
 Yes,
 
 [01:31:31] John C. Mankins:  
-It turns out that you burn about 10 times more fuel to get the first thousand feet per second than you do to get the last thousand feet per second. You just have this terrible amount of energy to get going at all, and this and all that is fuel, and the fuel has to lift the fuel that lifts the fuel. This is the rocket equation. Well, if you can do something about the front end of that, just give it a little push. This is like a catapult on an aircraft carrier. It makes it. It makes a very disproportionate difference in the overall economics of the launch system. It's a virtual first stage, an electric first stage.
+It turns out that you burn about 10 times more fuel to get the first 1,000 feet per second than you do to get the last 1,000 feet per second. You just have this terrible amount of energy to get going at all, and this and all that is fuel, and the fuel has to lift the fuel that lifts the fuel. This is the rocket equation. Well, if you can do something about the front end of that, just give it a little push. This is like a catapult on an aircraft carrier. It makes it. It makes a very disproportionate difference in the overall economics of the launch system. It's a virtual first stage, an electric first stage.
 
 [01:32:13] Art Bell:  
 So you would-I'm trying to imagine what something like this would look like.

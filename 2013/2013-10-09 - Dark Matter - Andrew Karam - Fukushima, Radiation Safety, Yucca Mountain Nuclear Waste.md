@@ -1649,7 +1649,7 @@ That would, Mal, I would probably have the same reaction to that as when my sons
 Because it might not be safe.
 
 [02:16:47] Andrew Karam:  
-There's a couple things. I mean, first of all, you know, like say you bring in and you just decide to bury that entire part of Japan under a foot of clean topsoil. Well, that'll reduce the radiation dose rates at the surface. But then you've got to think that all the plants that you plant there, their roots, a lot of them go down more than ten feet or more than a foot or whatever, and so if their roots go down into it, and they're going to start bringing the contamination up and putting that into the trees and the leaves, and pretty soon it just migrates up to the surface.
+There's a couple things. I mean, first of all, you know, like say you bring in and you just decide to bury that entire part of Japan under a foot of clean topsoil. Well, that'll reduce the radiation dose rates at the surface. But then you've got to think that all the plants that you plant there, their roots, a lot of them go down more than 10 feet or more than a foot or whatever, and so if their roots go down into it, and they're going to start bringing the contamination up and putting that into the trees and the leaves, and pretty soon it just migrates up to the surface.
 
 [02:17:16] Art Bell:  
 Oh gosh!

@@ -3667,7 +3667,7 @@ And as soon as I got up to, I basically yanked her over. Yeah, and it's basicall
 Yes, just a moment. Just a moment left.
 
 [03:26:40] Caller 35:  
-Okay, the raindrops started hitting in like a ten feet circle just around us only, and she fell to her knees, and I had to actually pick her up, and we got the link out there.
+Okay, the raindrops started hitting in like a 10 feet circle just around us only, and she fell to her knees, and I had to actually pick her up, and we got the link out there.
 
 [03:26:57] Art Bell:  
 Well, of course, another totally rational reaction. Thank you very much. In the forest of the dead in Japan, where the attitude about death and dying and religion and everything, for that matter, is so different that it's hard to contemplate. Here on the international line, you're on the air with Ghost to Ghost AM. Hello.

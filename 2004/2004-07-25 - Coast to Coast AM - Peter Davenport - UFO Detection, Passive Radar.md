@@ -854,7 +854,7 @@ Yeah, it's a very good question, and I will take a stab at it. But I will point 
 Well, I know some. Look, Peter, I'm no genius in the area. I know some. You know, I worked in microwave. I'm a ham operator, so I have some background, but not a genius in the area, and I have no idea what kind of resolution?
 
 [01:44:18] Peter Davenport:  
-Well, I think we can get a grasp on this. We can put a handle on it when we stop for to consider for a moment that the U.S. Navy is able to reputedly is able to detect something the size of a grapefruit at a distance of about sixteen or seventeen thousand statute miles. But-
+Well, I think we can get a grasp on this. We can put a handle on it when we stop for to consider for a moment that the U.S. Navy is able to reputedly is able to detect something the size of a grapefruit at a distance of about 16 or 17 thousand statute miles. But-
 
 [01:44:40] Art Bell:  
 They're dealing with their own active system in that case. We're proposing using existing very strong signals and computer power to begin to resolve. I wonder how much. I mean that's the big question.

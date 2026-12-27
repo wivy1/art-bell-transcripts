@@ -2503,7 +2503,7 @@ Sure.
 I wanted to ask Jim about when they dig into. Actually, I'm really sensitive to Earth's movements. I've had multiple injuries, and that's one of the reasons. Plus, I've lived on the West Coast, and I've felt earthquakes, and I've been over in Europe, and I know the feeling in the big cities with the underground and what like the trains and that that are underground. And when they tunnel underground like that, and they're putting an underground tunnel, does that have any effect elsewhere on the Earth? Like if there's tunnelling going on, would that be
 
 [02:52:38] Jim Berkland:  
-Not miles away? Not miles away. In the county building, we're on the seventh floor, and all the women, especially, began to complain they were feeling earthquakes. Well, it turns out they were building the electric rail and the jackhammers out in the street, really vibrating up the columns of the building a few, you know, fifty yards away, and vibrating the building. And so, after they finished the jackhammers, the little microquakes ended.
+Not miles away? Not miles away. In the county building, we're on the seventh floor, and all the women, especially, began to complain they were feeling earthquakes. Well, it turns out they were building the electric rail and the jackhammers out in the street, really vibrating up the columns of the building a few, you know, 50 yards away, and vibrating the building. And so, after they finished the jackhammers, the little microquakes ended.
 
 [02:53:05] Art Bell:  
 So, and there are people though that are also sensitive in the way she described, aren't there?

@@ -109,7 +109,7 @@ And those hit the news in late '51, early '52. Life magazine, of course, did a b
 Yes.
 
 [00:11:38] Michael Rugg:  
-They went with me, and when we got there, of course, it wasn't there. And so they proceeded to tell me, "Don't worry, don't be afraid. Forget about it. It was probably just a tramp." And I said, "What's a tramp?" And they said, "Well, a homeless person. They probably don't have great hygiene. They don't shave every day. You know, they're out in the woods. Yeah, you probably saw a homeless person, a tramp." So I learned that a tramp is a ten-foot-tall hairy man.
+They went with me, and when we got there, of course, it wasn't there. And so they proceeded to tell me, "Don't worry, don't be afraid. Forget about it. It was probably just a tramp." And I said, "What's a tramp?" And they said, "Well, a homeless person. They probably don't have great hygiene. They don't shave every day. You know, they're out in the woods. Yeah, you probably saw a homeless person, a tramp." So I learned that a tramp is a 10-foot-tall hairy man.
 
 [00:12:06] Art Bell:  
 All right, can you establish credentials other than your own experience for your study of Bigfoot?

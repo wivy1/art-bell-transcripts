@@ -692,7 +692,7 @@ Oh, I would. It's the stuff doesn't have a particularly high R value per inch, s
 Right.
 
 [01:09:20] Donald Wulfinghoff:  
-So figure about R-3 per inch. So if you want to get up to R-30, ten inches of it or
+So figure about R-3 per inch. So if you want to get up to R-30, 10 inches of it or
 
 [01:09:29] Art Bell:  
 Okay,

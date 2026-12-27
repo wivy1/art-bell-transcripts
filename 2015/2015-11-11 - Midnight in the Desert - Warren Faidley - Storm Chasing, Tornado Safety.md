@@ -1288,10 +1288,10 @@ And I wasn't thinking of consequences, right? But I knew that this was a heavy c
 Yes.
 
 [02:12:29] Caller 14:  
-Right at the hundred mark, maybe a few miles over a hundred.
+Right at the 100 mark, maybe a few miles over 100.
 
 [02:12:33] Art Bell:  
-Hundred miles an hour. Headed into a tornado, fast as you can.
+100 miles an hour. Headed into a tornado, fast as you can.
 
 [02:12:37] Caller 14:  
 Yes.

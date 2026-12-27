@@ -306,7 +306,7 @@ And the expenditure of fuel would, with an eighty-gallon tank, he had the extra 
 Sure.
 
 [00:31:10] David Pares:  
-So when he hit up into the Bimini Island region, there were the clouds, the thunderstorms were beginning to close in around, and he saw an opening between these two last building cells going up very quickly, and there was a hole, and he could see blue sky onto the other side. Pilots referred to these as like sucker holes, and it happened to be going in about the right direction that he needed to get to land. So he went and he took it, and as he went through this, the girth of these clouds down into the ocean areas are greater than five miles. There are many times into the ten to fifteen, twenty mile thicknesses.
+So when he hit up into the Bimini Island region, there were the clouds, the thunderstorms were beginning to close in around, and he saw an opening between these two last building cells going up very quickly, and there was a hole, and he could see blue sky onto the other side. Pilots referred to these as like sucker holes, and it happened to be going in about the right direction that he needed to get to land. So he went and he took it, and as he went through this, the girth of these clouds down into the ocean areas are greater than five miles. There are many times into the 10 to 15, 20 mile thicknesses.
 
 [00:31:53] Art Bell:  
 Right.

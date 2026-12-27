@@ -221,7 +221,7 @@ Yeah, they're claiming as you go down toward the center of the planet, you know,
 Yes.
 
 [00:07:09] Richard C. Hoagland:  
-About, I think the temperature rises about a degree every thousand feet or something.
+About, I think the temperature rises about a degree every 1,000 feet or something.
 
 [00:07:14] Art Bell:  
 Mm-hmm.
@@ -1880,7 +1880,7 @@ And that's a perfectly balanced system. And you just think how often does an aut
 Although I had a car that threw one when I was young.
 
 [01:39:09] James Cox:  
-We, if I can build this thing to the commercial quality that we have every day in the automobile engine, we're going to have a device that has equal reliability. I mean, you can get a hundred, two hundred thousand miles out of these engines these days.
+We, if I can build this thing to the commercial quality that we have every day in the automobile engine, we're going to have a device that has equal reliability. I mean, you can get 100, 200 thousand miles out of these engines these days.
 
 [01:39:27] Art Bell:  
 That's true. That's true. And but you know, I mean, the first application seems like the one you're working on, the backpack. But my God, James, how would you control? I mean, people right now bump into each other on sidewalks. They bump into each other in automobiles, and at the rate of fifty thousand or better a year, kill themselves in car crashes. If they were, if we were filling the sky like little bees from a hive,
