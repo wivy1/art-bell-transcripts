@@ -1742,19 +1742,22 @@ No, not telephone. Okay. Also, how to contact you? He wanted to know how to cont
 Oh, you can just get on `sylvia.org`. I mean, that's as simple as it is. `sylvia.org` is my website. You can find out all the information about me.
 
 [02:14:32] Art Bell:  
-`sylvia.org`. Okay, well that's easy. East of the Rockies, you're on the air with Sylvia Browne.
+`sylvia.org`.
 
-[02:14:38] Caller 3:  
+[02:14:34] Sylvia Browne:  
+Dot org.
+
+[02:14:34] Art Bell:  
+Okay, well that's easy. East of the Rockies, you're on the air with Sylvia Browne. Hi.
+
+[02:14:39] Caller 3:  
 Hi.
 
 [02:14:39] Art Bell:  
 Hi.
 
-[02:14:39] Sylvia Browne:  
-Hi.
-
 [02:14:40] Caller 3:  
-Yeah, say hi, Art Sylvia. I don't know if you remember me or not, but in 1995 we were on a program called The Other Side together.
+Yeah, say hi, Art. Sylvia, I don't know if you remember me or not, but in 1995 we were on a program called The Other Side together. And-
 
 [02:14:48] Sylvia Browne:  
 Oh yes, I do remember that with the Ron with yeah with Ron Ziskin, four point. Yes.

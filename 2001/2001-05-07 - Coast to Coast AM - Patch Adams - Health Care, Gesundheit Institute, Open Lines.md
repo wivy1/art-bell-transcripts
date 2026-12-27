@@ -2129,7 +2129,13 @@ Good morning.
 Hi.
 
 [02:29:07] Art Bell:  
-Hi. Dave. Dave.
+Hi.
+
+[02:29:07] Caller 17 (Dave):  
+This is Dave.
+
+[02:29:08] Art Bell:  
+Dave?
 
 [02:29:08] Caller 17 (Dave):  
 Dave from Michigan.

@@ -1424,7 +1424,7 @@ Hello.
 Hello.
 
 [01:34:53] Caller 11:  
-My name is Hi Father Coomaraswamy. Basically, want to number one offer a little bit of assistance into a demonstration on the existence of the devil. And Art, I think that at least as far as you have said before, I think you have a feeling that there is truly evil in the world, and there are evil people.
+My name- and hi, Father Coomaraswamy. Basically, want to number one offer a little bit of assistance into a demonstration on the existence of the devil. And Art, I think that at least as far as you have said before, I think you have a feeling that there is truly evil in the world, and there are evil people.
 
 [01:35:17] Art Bell:  
 It-
@@ -1439,10 +1439,16 @@ It would seem so. Yes.
 And do you believe that there are different levels of evil?
 
 [01:35:26] Rama P. Coomaraswamy:  
-Well, I think yes. There are different levels of evil, and there are different levels of attacks by demons. Well, and
+Well, I think yes. There are different levels of evil.
+
+[01:35:29] Caller 11:  
+Well-
+
+[01:35:29] Rama P. Coomaraswamy:  
+And there are different levels of attacks by demons.
 
 [01:35:35] Caller 11:  
-This was primarily for Art, just as a demonstration to him. But if there are different levels of evil, and there are different levels of good, then there must be an ultimate evil, and there must be an ultimate good.
+Well, and this was primarily for Art, just as a demonstration to him. But if there are different levels of evil, and there are different levels of good, then there must be an ultimate evil, and there must be an ultimate good.
 
 [01:35:52] Rama P. Coomaraswamy:  
 Well, I think that's certainly true.

@@ -387,19 +387,13 @@ Oh yeah, of course.
 He was killed. Suppose he was killed in France.
 
 [00:53:26] Art Bell:  
-You're sure it was Jim Morrison?
-
-[00:53:28] Caller 8 (Tim):  
-Yeah,
-
-[00:53:28] Art Bell:  
-I've been to his gravesite outside Paris in the suburbs of Paris.
+You're sure it was Jim Morrison? Yeah, I've been to his gravesite outside Paris in the suburbs of Paris.
 
 [00:53:33] Caller 8 (Tim):  
 Sure was.
 
 [00:53:33] Art Bell:  
-Uh huh. Okay, well that's a that's I guess a good one. If you get to see somebody like that, Jim Morrison, of course. How can you really be sure? How can you really be sure? I mean, did he stop? Did he tell you that he really was Jim Morrison? Produce ID showing he was Jim Morrison? Sing you a little song or what? Okay, let's go to my home state, Nevada, and I think her name is Array? Array?
+Uh huh. Okay, well that's a that's I guess a good one. If you get to see somebody like that, Jim Morrison. Of course, how can you really be sure? How can you really be sure? I mean, did he stop? Did he tell you that he really was Jim Morrison? Produce ID showing he was Jim Morrison? Sing you a little song or what? Okay, let's go to my home state, Nevada, and I think her name is Array? Array?
 
 [00:54:05] Caller 9:  
 Array Al.

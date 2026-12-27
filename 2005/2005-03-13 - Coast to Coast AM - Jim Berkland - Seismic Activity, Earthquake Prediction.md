@@ -433,13 +433,31 @@ Yes.
 I am a farmer, and I just wanted to really thank you for your program last night and kind of getting the word out on soybean diesel, which I produce.
 
 [00:35:08] Art Bell:  
-You're very welcome, sir. I mean, if suppose it really happened, and truckers across America began using soybean fuel for diesel. How much difference would that make to you and to the rest of our country's farmers?
+You're very welcome, sir. I mean, if suppose it really happened, and truckers across America began using soybean fuel for diesel.
+
+[00:35:20] Caller 9:  
+Yes.
+
+[00:35:20] Art Bell:  
+How much difference would that make to you and to the rest of our country's farmers?
 
 [00:35:25] Caller 9:  
-It would be absolutely huge due to the fact that Argentina and Brazil, within the next, I would guess, four to five years, are going to be the king soybean producers. You know, they're going to be the main soybean producer. So, if we can find a whole other use for biodiesel and soybeans, that would be huge to not only the American farmer but to the rest of the population as far as price of fuel and other products that can come from soybeans.
+It would be absolutely huge due to the fact that Argentina and Brazil, within the next, I would guess, four to five years, are going to be the king soybean producers.
+
+[00:35:36] Art Bell:  
+Uh-huh.
+
+[00:35:36] Caller 9:  
+You know, they're going to be the main soybean producer. So, if we can find a whole other use for biodiesel and soybeans, that would be huge to not only the American farmer but to the rest of the population as far as price of fuel and other products that can come from soybeans.
 
 [00:35:52] Art Bell:  
-Then I can't think. Then why not do it? And as I told Willie Nelson last night, maybe we have a chance right here and now to talk to the truckers out across America, and there are these certain locations where this soybean fuel-that's right from soybeans-can be put directly into your standard diesel engine with no modification, no changes whatsoever. And there are certain locations where you can actually get this fuel now and give it a try. You don't have to change a thing; just fill her up and go. Wildcard line, you're on the air. Hello, hello.
+Then I-
+
+[00:35:52] Caller 9:  
+Well.
+
+[00:35:53] Art Bell:  
+I can't think. Then why not do it? And as I told Willie Nelson last night, maybe we have a chance right here and now to talk to the truckers out across America, and there are these certain locations where this soybean fuel-that's right from soybeans-can be put directly into your standard diesel engine with no modification, no changes whatsoever. And there are certain locations where you can actually get this fuel now and give it a try. You don't have to change a thing; just fill her up and go. Wildcard line, you're on the air. Hello, hello.
 
 [00:36:34] Caller 10:  
 Is that me?
