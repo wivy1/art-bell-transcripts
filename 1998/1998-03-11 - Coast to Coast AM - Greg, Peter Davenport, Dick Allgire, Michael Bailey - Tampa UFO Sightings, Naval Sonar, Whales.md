@@ -176,13 +176,28 @@ Oh yes.
 Every time I call into your show, I get calls for weeks at the station. Please, people in Hawaii. Yes, I'm an Art Bell fan too, and I'd love to talk to you, but I just don't have time. Please don't flood calls to the. I get so many calls from people they hear me. Oh, Dick, you're an Art Bell fan. I heard you on Art Bell, and they want to talk about this and that. So,
 
 [00:17:13] Art Bell:  
-So in other words, don't let me do my worst.
+So in other words, don't bug the station.
 
-[00:17:14] Dick Allgire:  
-Yeah, I understand. You're too popular.
+[00:17:13] Dick Allgire:  
+Please let me do my work.
+
+[00:17:15] Art Bell:  
+Yeah, I understand.
+
+[00:17:16] Dick Allgire:  
+You're too popular.
 
 [00:17:17] Art Bell:  
-Very kind of you, Dick. Thank you so much. And I'm going to put you on hold. All right? Okay. All right, stand by. That's Dick Allgire in Honolulu, a reporter for KITV News, and you just heard a copyrighted report. And we have him to thank for that. So, what I'm going to do is stall for a second, play a commercial, and I'll be right back. What we're going to do is pick up Peter Davenport at the bottom of the hour. We're going to play it kind of fast and loose tonight. We've got plenty of time on radio, fortunately. That's the thing about radio versus TV. We don't have to do things in a one or two minute at best slice. We can take time and sort of digest them slowly. Dick, thank you so very much, and thank you also KITV in Honolulu for allowing that to occur. That was quite a report, boy. You could hear the low frequency, a blasting out, and you could hear the very high whale returns, which sound. You know, I'm not a whale listener, but they sounded. If I had to use a word, I would use the word distressed. Now that's just a layman's uninformed reaction to what I heard. Low sound, high distressed sound, but maybe that's not true. I am very interested in the Greenpeace allegation that these very same, and I had no idea it was 195 decibels. Good lord! These very same sounds caused damage to Navy divers, human beings, memory loss. And I would like to hear from somebody in Greenpeace, and I know they're listening in Hawaii. So if you are Greenpeace, please fax me a phone number, and I'll get you on the air. My fax number is, and everybody else, please stop faxing me for a while so they can get through. I'd like to hear from a marine biologist in Hawaii or Greenpeace. My fax number is area code 702-727-8499, 702-727-8499. One other story that I just got: Scientists are scrambling to determine what killed hundreds of fish spotted north of the 520 floating bridge yesterday afternoon. That's near Seattle. The day after they began tests of powerful air guns used to detect hidden earthquake faults. What? Whether the fish kill and the air blast were related remains unclear. The State Department of Fish and Wildlife fielded a handful of calls between 1 and 2 p.m. And biologists on board a research vessel spotted large pockets of dead fish, as well a state fish pathologist was expected today to recover some of the juvenile fish carcasses to determine what caused their death. So, we're monitoring all sorts of interesting, environmentally related, worrisome stories. And oh yeah, wasn't the Cold War over? I'm Art Bell and this is Coast to Coast AM, the talk station, AM 1500 KSTP.
+Very kind of you, Dick. Thank you so much. And I'm going to put you on hold. All right?
+
+[00:17:21] Dick Allgire:  
+Okay.
+
+[00:17:22] Art Bell:  
+All right, stand by. That's Dick Allgire in Honolulu, a reporter for KITV News, and you just heard a copyrighted report. And we have him to thank for that. So, what I'm going to do is stall for a second, play a commercial, and I'll be right back. What we're going to do is pick up Peter Davenport at the bottom of the hour. We're going to play it kind of fast and loose tonight. We've got plenty of time on radio, fortunately. That's the thing about radio versus TV. We don't have to do things in a one or two minute at best slice. We can take time and sort of digest them slowly. Dick, thank you so very much, and thank you also KITV in Honolulu for allowing that to occur. That was quite a report, boy. You could hear the low frequency, a blasting out, and you could hear the very high whale returns, which sound. You know, I'm not a whale listener, but they sounded. If I had to use a word, I would use the word distressed. Now that's just a layman's uninformed reaction to what I heard. Low sound, high distressed sound, but maybe that's not true. I am very interested in the Greenpeace allegation that these very same, and I had no idea it was 195 decibels. Good lord! These very same sounds caused damage to Navy divers, human beings, memory loss. And I would like to hear from somebody in Greenpeace, and I know they're listening in Hawaii. So if you are Greenpeace, please fax me a phone number, and I'll get you on the air. My fax number is, and everybody else, please stop faxing me for a while so they can get through. I'd like to hear from a marine biologist in Hawaii or Greenpeace. My fax number is area code 702-727-8499, 702-727-8499. One other story that I just got: Scientists are scrambling to determine what killed hundreds of fish spotted north of the 520 floating bridge yesterday afternoon. That's near Seattle. The day after they began tests of powerful air guns used to detect hidden earthquake faults. What? Whether the fish kill and the air blast were related remains unclear. The State Department of Fish and Wildlife fielded a handful of calls between 1 and 2 p.m. And biologists on board a research vessel spotted large pockets of dead fish as well. A state fish pathologist was expected today to recover some of the juvenile fish carcasses to determine what caused their death. So, we're monitoring all sorts of interesting, environmentally related, worrisome stories. And oh yeah, wasn't the Cold War over? I'm Art Bell and this is Coast to Coast AM.
+
+[00:20:56] Unknown Speaker 2 (recording):  
+The talk station, AM 1500 KSTP.
 
 [00:21:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.

@@ -554,7 +554,7 @@ Yeah. I was wondering if you got an email from me earlier in the week. I live in
 Okay, I got about 2,000 emails, or 3,000, maybe, or 4,000 on the skunk ape.
 
 [00:40:20] Caller 5:  
-Yeah, well, what-
+Yeah, well, it-
 
 [00:40:22] Art Bell:  
 What did you say about it?
@@ -578,22 +578,22 @@ And something about 3 o'clock in the morning tore down about 10 feet of fence, j
 So you're thinking you had a close encounter of the skunk ape kind?
 
 [00:41:03] Caller 5:  
-Oh yeah, my brother.
+Oh yeah. My brother-in-law and my husband did also.
 
 [00:41:05] Art Bell:  
-Why do you think? Okay, why do you think? Why do you think it would jump up on top of your trailer? Now that would freak anybody out big time. Why would it do that?
+Why do you think- Okay, why do you think? Why do you think it would jump up on top of your trailer? Now that would freak anybody out big time. Why would it do that?
 
 [00:41:14] Caller 5:  
 I don't know. That's what I kind of wondered because we've had that story of the skunk ape around here for a long time, at least 20, 30 years that I've heard of. And well,
 
 [00:41:31] Art Bell:  
-You know, sometimes when you know, sometimes when you got a box and you've got a content, you want to eat something and it just won't come out, and you turn the box upside down and you shake it trying to get it out.
+You know, sometimes when you know, sometimes when you got a box and you've got a content, you want to eat something and it just won't come out, and you turn the box upside down and you shake it trying to get it out? Maybe-
 
 [00:41:40] Caller 5:  
-Maybe that's not what it was trying to do.
+I hope that's not what it was trying to do.
 
 [00:41:43] Art Bell:  
-Maybe it was trying to get you to run out of the box, you know.
+Yeah, maybe it was trying to get you to run out of the box, you know.
 
 [00:41:47] Caller 5:  
 But I had to laugh. Oh no, we didn't. No, not till morning. I was kind of laughing about what you said about all the bubbas running around with their guns.

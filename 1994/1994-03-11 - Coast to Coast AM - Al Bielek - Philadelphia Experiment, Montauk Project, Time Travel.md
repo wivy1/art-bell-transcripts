@@ -648,22 +648,22 @@ The way I understood it on the little bit of news report that came through, the 
 Well, yes, he is. The Massachusetts Supreme Court ruled that the gays and lesbians would have to be allowed to march, and on that news, the mayor has apparently decided to cancel the parade.
 
 [00:40:04] Caller 6:  
-What I heard him say was that since I can't remember, it was the Shriners or the VFW.
+What I heard him say was that since- I can't remember if it was the Shriners or the VFW.
 
 [00:40:11] Art Bell:  
-Yeah, supporters pulled out.
+Yeah, supporters pulled out. That's true.
 
 [00:40:12] Caller 6:  
 Pulled out, and that next year the city would have a parade even if they had to support it themselves.
 
 [00:40:19] Art Bell:  
-Well, there is that aspect, but it did sound to me as though the mayor was fully in support of the cancellation. Certainly, that's the way NBC put it. Yeah.
+Well, there is that aspect, but it did sound to me as though the mayor was fully in support of the cancellation. Certainly, that's the way NBC put it.
 
 [00:40:28] Caller 6:  
-Well, I'm all for him anyway. That and this last fellow about the animals not intermixing. Yeah,
+Yeah. Well, I'm all for him anyway. That and this last fellow about the animals not intermixing.
 
-[00:40:35] Art Bell:  
-Wasn't that something?
+[00:40:34] Art Bell:  
+Yeah, wasn't that something?
 
 [00:40:36] Caller 6:  
 Even guppies will go after swordtails and platies.
@@ -672,12 +672,12 @@ Even guppies will go after swordtails and platies.
 Well, I don't know where he came up with that. I, to me, he was concocting and making science and little bits and pieces that he's heard to fit his view of the two races or races mixing.
 
 [00:40:55] Caller 6:  
-Yeah. Okay. Well, thanks, Lonner.
+Yeah. Okay. Well, thanks a lot, Art.
 
 [00:40:57] Art Bell:  
 All right. Well, thank you very much for the call, sir. Have a good morning. Well, okay.
 
-Prepare yourself. Assuming the telephones work between here and Atlanta, Georgia. Coming up next from Atlanta, Georgia, will be a man involved in the Philadelphia Experiment, whose name is Al Bielek. He's fascinating. He documents what he says, for the most part. And I, I will just stay right where you are.
+Prepare yourself. Assuming the telephones work between here and Atlanta, Georgia. Coming up next from Atlanta, Georgia, will be a man involved in the Philadelphia Experiment, whose name is Al Bielek. He's fascinating. He documents what he says, for the most part. And I- Well, just stay right where you are.
 
 [00:41:53] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.

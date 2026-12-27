@@ -661,28 +661,34 @@ Good morning, Art.
 Hi. Where are you?
 
 [00:51:52] Caller 12:  
-Calling from Albany, New York, to send you out the new affiliate station. I don't have to stretch my short antenna that far this time.
+Calling from Albany, New York, to send you out the new Philadelphia station.
+
+[00:51:55] Art Bell:  
+Ah.
+
+[00:51:56] Caller 12:  
+I don't have to stretch my Select-A-Tenna that far this time.
 
 [00:51:58] Art Bell:  
 What do you normally listen to?
 
 [00:51:59] Caller 12:  
-T A M or W L S.
+TAM or WLS.
 
 [00:52:03] Art Bell:  
-Okay, and.
+Okay, and-
 
 [00:52:04] Caller 12:  
-I was from Phoenix originally, so I came to Albany. It's been, you know, it's wonderful to hear you in this market. One quick what if for you?
+I'm from Phoenix originally, so I came to Albany. It's been, you know, it's wonderful to hear you in this market. One quick what if for you?
 
 [00:52:09] Art Bell:  
 Sure.
 
 [00:52:10] Caller 12:  
-What if reserve was federal?
+What if the Reserve was federal?
 
 [00:52:14] Art Bell:  
-Well, then all the information my sponsors giving out would be incorrect.
+Well, then all the information my sponsor's giving out would be incorrect.
 
 [00:52:17] Caller 12:  
 Well, I'm not. Yeah, I didn't. I don't mean to, you know, mention your sponsors too much. That's, you know, it's an interesting what if I thought of when I heard your commercial one day.
@@ -715,7 +721,19 @@ Doug from Depoe Bay, Oregon. Remember me? Called you a couple times already.
 Welcome back.
 
 [00:53:59] Caller 13 (Doug):  
-Yeah, good to hear from you. Yeah, I call myself the militia man now, but less political. So, yeah, very interesting tonight. Yeah, that thing in Texas is very interesting. Yes, I'm following it. Yeah, it's good to hear from you. Finally got through. I'm using a kind of a speed dialer thing. All right. Well, you're through, so go ahead. Okay. Well, I'm just listening to your show, and it's exciting to be on. Have been able to talk to you for.
+Yeah, good to hear from you. Yeah, I call myself the militia man now, but less political. So, yeah, very interesting tonight. Yeah, that thing in Texas is very interesting.
+
+[00:54:08] Art Bell:  
+Yes.
+
+[00:54:09] Caller 13 (Doug):  
+I'm following it. Yeah, it's good to hear from you. Finally got through. I'm using a kind of a speed dialer thing.
+
+[00:54:14] Art Bell:  
+All right. Well, you're through, so go ahead.
+
+[00:54:16] Caller 13 (Doug):  
+Okay. Well, I'm just listening to your show, and it's exciting to be on. Have been able to talk to you for.
 
 [00:54:22] Art Bell:  
 I know you already said all that, sir. Go ahead and say what you want to say.
@@ -1504,10 +1522,16 @@ Okay, where are you?
 From southeastern Connecticut, and I got to tell you that 1210 AM is the greatest thing to happen to southern Connecticut. We can actually hear you now reliably. It's terrific.
 
 [01:25:08] Art Bell:  
-Well, then say
+Well, then say thank you, WPHT.
 
-[01:25:08] Caller 29:  
-Thank you, WPHT. Absolutely beautiful signal. A little bit of fading, but not bad at all. Good, Art. You said you didn't want to talk too much about the Fed. That's fine, but you could confirm this for me or one of your listeners. I had heard from several sources that the IRS, the Internal Revenue Service, is also a private, if you will, entity or agency?
+[01:25:11] Caller 29:  
+Absolutely beautiful signal. A little bit of fading, but not bad at all.
+
+[01:25:15] Art Bell:  
+Good.
+
+[01:25:17] Caller 29:  
+Art, you said you didn't want to talk too much about the Fed. That's fine, but you could confirm this for me or one of your listeners. I had heard from several sources that the IRS, the Internal Revenue Service, is also a private, if you will, entity or agency?
 
 [01:25:31] Art Bell:  
 No,
@@ -1516,7 +1540,13 @@ No,
 Not true.
 
 [01:25:33] Art Bell:  
-Not true. The but but the Fed definitely is private.
+Not true.
+
+[01:25:34] Caller 29:  
+Mm-hmm. Okay.
+
+[01:25:35] Art Bell:  
+But the Fed definitely is private.
 
 [01:25:37] Caller 29:  
 Yeah. And last but not least, you left out one important part of the media here. How would Art Bell cover the end of the world? But I think you already-
@@ -3930,34 +3960,64 @@ Hi, Art. I just had a couple of things real quick.
 Sure.
 
 [03:04:52] Caller 64 (Tony):  
-First thing was sort of along the technology line. Number one, and this is Tony calling from San Diego, KFMB. Yes, sir. Wanted to ask if any of your listeners might be aware of any technology aware. I mean, combining cellular telephones and TDDs, if you're familiar with those, or what were formerly known as TTYs for the hearing impaired users. I know it's a far-fetched combination, but if anybody knows the combination available to put into a vehicle these days, I'd appreciate some input on that.
+First thing was sort of along the technology line. Number one, and this is Tony calling from San Diego, KFMB.
+
+[03:05:00] Art Bell:  
+Yes, sir.
+
+[03:05:01] Caller 64 (Tony):  
+Wanted to ask if any of your listeners might be aware of any technology aware. I mean, combining cellular telephones and TDDs, if you're familiar with those, or what were formerly known as TTYs for the hearing impaired users. I know it's a far-fetched combination, but if anybody knows the combination available to put into a vehicle these days, I'd appreciate some input on that.
 
 [03:05:23] Art Bell:  
 All right.
 
 [03:05:24] Caller 64 (Tony):  
-And the second thing is going back. I've been trying to get through for quite some time. When you were talking about the suicides in Rancho Santa Fe. Oh yes. Now this is something that I deal with quite a bit. You know, it's one of those things that I have to put up with, and I deal with in my own certain way, but that night there, I noticed there were quite a few callers that just seemed very, very, I want to say, cynical towards people that have a battle with suicidal thoughts. And you know, I didn't hear you, or maybe I missed it. I didn't think I heard you stand up on behalf of those who have legitimate reasons for those thoughts. You know, do you follow my reasoning here?
+And the second thing is going back. I've been trying to get through for quite some time. When you were talking about the suicides in Rancho Santa Fe.
+
+[03:05:34] Art Bell:  
+Oh, yes.
+
+[03:05:35] Caller 64 (Tony):  
+Now this is something that I deal with quite a bit. You know, it's one of those things that I have to put up with, and I deal with in my own certain way, but that night there, I noticed there were quite a few callers that just seemed very, very, I want to say, cynical towards people that have a battle with suicidal thoughts. And you know, I didn't hear you, or maybe I missed it. I didn't think I heard you stand up on behalf of those who have legitimate reasons for those thoughts. You know, do you follow my reasoning here?
 
 [03:06:09] Art Bell:  
-I do, but I disagree entirely with the concept of suicide, and I think it is. I talked extensively about it.
+I do, but I disagree entirely with the concept of suicide, and I think it is-
+
+[03:06:18] Caller 64 (Tony):  
+True.
+
+[03:06:19] Art Bell:  
+I talked extensively about it.
 
 [03:06:21] Caller 64 (Tony):  
-Right. It's not. Well, I don't see it
+Right. It's not. Well, I don't see it as-
 
 [03:06:22] Art Bell:  
-As. So I'm not standing up for anybody who has those thoughts? I'm trying to convince them that they're all wrong, and they are all wrong.
+So I'm not standing up for anybody who has those thoughts. I'm trying to convince them that they're all wrong, and they are all wrong.
 
 [03:06:30] Caller 64 (Tony):  
 Well,
 
 [03:06:30] Art Bell:  
-It is, however, an individual choice. True. Now, after I have argued, and I'm not going to present my arguments. Oh no,
+It is, however, an individual choice.
+
+[03:06:34] Caller 64 (Tony):  
+True. That is correct.
+
+[03:06:34] Art Bell:  
+Now, after I have argued, and I'm not going to present my arguments against it right now.
 
 [03:06:38] Caller 64 (Tony):  
-No, I remember it. I do remember it.
+Oh, no, no, I remember it. I do remember it.
 
 [03:06:39] Art Bell:  
-I'm going to say it is an individual choice, and if you want to take your own life, what I said, and then and now, is that the government has no business telling you or trying to control what you do with your own life, none whatsoever.
+I'm going to say it is an individual choice, and if you want to take your own life, what I said, and then and now,
+
+[03:06:46] Caller 64 (Tony):  
+Mm-hmm.
+
+[03:06:47] Art Bell:  
+is that the government has no business telling you or trying to control what you do with your own life, none whatsoever.
 
 [03:06:53] Caller 64 (Tony):  
 Right.

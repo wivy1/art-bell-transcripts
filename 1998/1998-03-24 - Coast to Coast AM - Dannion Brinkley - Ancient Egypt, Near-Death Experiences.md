@@ -227,13 +227,16 @@ So he would not digest that information very well at all, and I don't think that
 We all know he is. Well, you know, you look at it like this: there's stuff going on that we don't know about because yet they hadn't quite understood what they were discovering. Like they discovered a brand new tomb while they were while people were walking around on the plateau looking at the Sphinx.
 
 [00:16:36] Art Bell:  
-Hold that thought for a moment because I've got to get something on the air. Dannion Brinkley is my guest. A brand new tomb. Yes, I've heard something about that. Now, very quickly, there is a bulletin for all areas of the Pacific Basin except California, Oregon, Washington, British Columbia, and Alaska. A tsunami watch is in effect. Okay, for New Zealand, New Caledonia, Cook Islands, American Samoa, Fiji, Western Samoa, French Polynesia, other areas of the Pacific as well. An earthquake, preliminary magnitude 8.1, occurred 25th, 25 March, 03:13 Universal Time, exactly where it was suggested that it occurred, and so Jim Berkland is correct. We have had the- well, it's been 18 months since we've had anything of this size-an 8.1 earthquake-and that is a tsunami watch, not a warning. I'm Art Bell from the High Desert. This is Coast to Coast AM,
+Hold that thought for a moment because I've got to get something on the air. Dannion Brinkley is my guest. A brand new tomb. Yes, I've heard something about that. Now, very quickly, there is a bulletin for all areas of the Pacific Basin except California, Oregon, Washington, British Columbia, and Alaska. A tsunami watch is in effect. Okay, for New Zealand, New Caledonia, Cook Islands, American Samoa, Fiji, Western Samoa, French Polynesia, other areas of the Pacific as well. An earthquake, preliminary magnitude 8.1, occurred 25th, 25 March, 03:13 Universal Time, exactly where it was suggested that it occurred, and so Jim Berkland is correct. We have had the- well, it's been 18 months since we've had anything of this size-an 8.1 earthquake-and that is a tsunami watch, not a warning. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[00:17:42] Unknown Speaker 1 (recording):  
-The station that launched a broadcasting empire, fifty thousand watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis, 1500
+[00:17:48] Unknown Speaker 1 (recording):  
+The station that launched a broadcasting empire, fifty thousand watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis.
 
-[00:17:59] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. Now here again is Art.
+[00:18:00] Unknown Speaker 2 (recording):  
+-teen hundred KSTP.
+
+[00:18:30] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:18:45] Art Bell:  
 Once again, here I am, but the pain. All right. Usually, when Dannion is here, I hog his time, and I'm going to do that through the top of the hour. But next hour, I am going to allow you to ask Dannion questions. Now, there was a new tomb uncovered, Dannion.
@@ -407,7 +410,13 @@ And people are safe. And you look at it; they're a little more socialist than I 
 Now, this Saddam business,
 
 [00:37:12] Dannion Brinkley:  
-Like you said, there's a whole lot of stuff going on there that are governments and things that, when you take a good look at it, you realize we're all hiding something. All the Western countries and Iraqi people, you know, Iraqi government is hiding something.
+Like you said, there's a whole lot of stuff going on there that are governments and things that, when you take a good look at it, you realize we're all hiding something. All the Western countries and Iraqi people-
+
+[00:37:26] Art Bell:  
+You know, you know, you-
+
+[00:37:26] Dannion Brinkley:  
+I mean, Iraqi government is hiding something.
 
 [00:37:29] Art Bell:  
 Yeah, you know, then they're hiding what we gave them.
@@ -416,10 +425,13 @@ Yeah, you know, then they're hiding what we gave them.
 You got it.
 
 [00:37:32] Art Bell:  
-Yeah, I know. Dannion, hold on. We're at the top of the hour, as I promised. When we come back, I'm going to open the phone lines, and you can ask Dannion anything you like. Dannion Brinkley is my guest. I'm Art Bell from the High Desert. This is Coast to Coast AM, the talk station, AM 1500 KSTP.
+Yeah, I know. Dannion, hold on. We're at the top of the hour, as I promised. When we come back, I'm going to open the phone lines, and you can ask Dannion anything you like. Dannion Brinkley is my guest. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[00:38:32] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at one five zero three three, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[00:37:57] Unknown Speaker 2 (recording):  
+The talk station, AM 1500 KSTP.
+
+[00:38:52] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:39:30] Art Bell:  
 Once again, here I am in this hour. I'm going to turn Dannion Brinkley over to you. So if you have a question for Dannion, come now, folks. We'll get him back on the air in a moment. All right, now back to Dannion Brinkley in Washington D.C. of all places.

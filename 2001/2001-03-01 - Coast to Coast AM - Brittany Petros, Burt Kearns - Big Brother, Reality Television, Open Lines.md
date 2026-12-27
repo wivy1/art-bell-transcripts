@@ -1108,7 +1108,13 @@ What about people's privacy? Now I know that you've got to get the story, and I 
 That was the name of the game in the heyday of reality television when there were 10 shows competing for the same story, a lot of money being thrown around to get those stories. Yes, it was no holds barred, and sometimes it did get ugly. Witnesses in criminal cases would be harassed. Witnesses in criminal cases would be paid. Going back to the William Kennedy Smith case, the star witness in the case sold her story to A Current Affair for $40,000, and her testimony proved to be worthless. Her testimony was thrown out of court, and the defendant was found not guilty.
 
 [01:12:46] Art Bell:  
-Yeah, and in most cases, and I remember this as matter of fact during the O.J. trial. In most cases, if tabloid TV was able to get to a witness and get them to tell their story and pay them for it, that was the end of that testimony, right?
+Yeah.
+
+[01:12:47] Burt Kearns:  
+I remember-
+
+[01:12:47] Art Bell:  
+And in most cases, and I remember this as matter of fact during the O.J. trial. In most cases, if tabloid TV was able to get to a witness and get them to tell their story and pay them for it, that was the end of that testimony, right?
 
 [01:13:00] Burt Kearns:  
 Oh, most definitely. And that was where when things really got out of hand. Tabloid television did get out of hand, as it as the people who were running it really lost the sense of morality, where the story was everything.
