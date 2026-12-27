@@ -221,16 +221,28 @@ All right. Again, now let's go back to where we were before the top of the hour,
 Okay.
 
 [00:27:27] Art Bell:  
-Most people are going to say our calendar is in effect the Christian calendar based on the death of Christ. And they're going to be disinclined to think they should be watching some other calendar for any reason at all.
+Most people are going to say our calendar is in effect the Christian calendar based on the death of Christ.
+
+[00:27:36] John Major Jenkins:  
+Mm-hmm.
+
+[00:27:37] Art Bell:  
+And they're going to be disinclined to think they should be watching some other calendar for any reason at all.
 
 [00:27:45] John Major Jenkins:  
 Right. Well, there are many calendar traditions, including the Judeo-Christian, that have an apocalyptic prophecy in the Judeo-Christian tradition.
 
-[00:27:58] Art Bell:  
-That's true. Revelations.
+[00:27:56] Art Bell:  
+That's true.
+
+[00:27:57] John Major Jenkins:  
+Revelation.
+
+[00:27:57] Art Bell:  
+That's true. That's true.
 
 [00:27:58] John Major Jenkins:  
-That's true. Now, the thing is, with the Maya calendar and its prophecy of a transformational time, in my survey of world literature, it's only the Maya cosmology that identifies the underlying reason why, and it has to do with what we might call galactic alignment.
+Now, the thing is, with the Maya calendar and its prophecy of a transformational time, in my survey of world literature, it's only the Maya cosmology that identifies the underlying reason why, and it has to do with what we might call galactic alignment.
 
 [00:28:17] Art Bell:  
 Okay, galactic alignments.
