@@ -680,7 +680,7 @@ Right. So the important part is would be letters that would be missing in the te
 Or added,
 
 [01:20:26] Michael Heiser:  
-Or missing or added, and not just different letters. Right. And how many of those do you think would matter in those fifteen verses? You know, we're not statisticians, but just
+Or missing or added, and not just different letters. Right. And how many of those do you think would matter in those 15 verses? You know, we're not statisticians, but just
 
 [01:20:37] Grant Jeffrey:  
 No. I have seen statements on the internet that tell us that there's oh, about seventeen different letter variations and one actual word that the Dead Sea Scrolls, the word "light" that is added to verse 11. I haven't been able to access because my Acrobat is not working on my computer to access your full site to see what you were claiming, but the fact of the matter is, it seems that most of the problem, well, at least certainly a part of the problem you have with the phenomena, is that when you look at some of the Dead Sea Scrolls, you find considerable textual variation from the Masoretic text. The Masoretic text, for our listeners, is the text that Orthodox Jews have been using for the last 1,000 years or so, and they believe it has been faithfully copied out and handed down. Enormous care was taken by the Jewish scholars down through the centuries to literally count the number of letters in the Book of Genesis, count the middle letter, count the middle sentence. Count up every one of the letters so that they had a control long before computers as to accuracy, and it is astonishing.
@@ -772,13 +772,13 @@ Not errors. They're just spelling style,
 Or whatever you want to call it. Inaccuracies from what originally was intended. How about if we use that phrase? That it wouldn't destroy the Bible code. It would just perhaps cripple it a little bit. But you would see enough of the code because-
 
 [01:38:32] Michael Heiser:  
-Not in this fifteen verse sample. You take 115 letter differences in the span of only 990 letters.
+Not in this 15-verse sample. You take 115 letter differences in the span of only 990 letters.
 
 [01:38:39] Art Bell:  
 Yes, but have you used a particular area with what you consider to be high error rates?
 
 [01:38:44] Michael Heiser:  
-No, I just picked the passage out of his book, Isaiah 52 and 53. Okay, I use the fifteen verses in his book. Same stuff.
+No, I just picked the passage out of his book, Isaiah 52 and 53. Okay, I use the 15 verses in his book. Same stuff.
 
 [01:38:52] Grant Jeffrey:  
 All right.
@@ -862,7 +862,7 @@ What would happen is what Grant brought up earlier, when he said that that the s
 All right,
 
 [01:43:43] Michael Heiser:  
-Grant, it fits the entire thing in only fifteen verses. There's a hundred and fifteen. If we you know if you extrapolated this out to the whole Hebrew Bible or the whole Torah, again, all we're talking about is spelling style. But if you want to code and you think it's from God, then use the text that is closest to when God inspired the text.
+Grant, it fits the entire thing in only 15 verses. There's 115. If we you know if you extrapolated this out to the whole Hebrew Bible or the whole Torah, again, all we're talking about is spelling style. But if you want to code and you think it's from God, then use the text that is closest to when God inspired the text.
 
 [01:44:00] Grant Jeffrey:  
 Well,

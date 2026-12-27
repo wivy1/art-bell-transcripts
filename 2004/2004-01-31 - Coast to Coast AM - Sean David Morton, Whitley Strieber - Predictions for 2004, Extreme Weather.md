@@ -1371,7 +1371,7 @@ Yeah. Let me. Can I mention the newsletter before we take some calls?
 Yeah. Go ahead.
 
 [02:19:23] Sean David Morton:  
-Okay. All right. Real quick. We've tried to simplify everything. We've done so much work. We've completely revamped the website. We put some great things up there. It's the Super Bowl weekend, so we're going to give a Super Bowl special. The usual price of the Delphi Associates newsletter, the newsletter you have to have today because it tells you all about tomorrow, is $60 for 12 issues. It is a sixteen-page full-color magazine. We take no outside advertising. We don't sell anybody's names to mailing lists or numbers. The only number you need to have is 888-452. Excuse me, 7999. That's 888-452-7999. The Super Bowl special, which will only last until well, actually until Monday, is $50. So we're giving $10 off this weekend.
+Okay. All right. Real quick. We've tried to simplify everything. We've done so much work. We've completely revamped the website. We put some great things up there. It's the Super Bowl weekend, so we're going to give a Super Bowl special. The usual price of the Delphi Associates newsletter, the newsletter you have to have today because it tells you all about tomorrow, is $60 for 12 issues. It is a 16-page full-color magazine. We take no outside advertising. We don't sell anybody's names to mailing lists or numbers. The only number you need to have is 888-452. Excuse me, 7999. That's 888-452-7999. The Super Bowl special, which will only last until well, actually until Monday, is $50. So we're giving $10 off this weekend.
 
 [02:20:09] Art Bell:  
 No problem, folks. Remember, spend like there's no tomorrow.

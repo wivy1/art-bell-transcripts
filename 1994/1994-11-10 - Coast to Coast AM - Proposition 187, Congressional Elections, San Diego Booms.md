@@ -3027,7 +3027,7 @@ Well, these are my words.
 Okay.
 
 [02:47:17] Caller 49:  
-Jigsaw pieces together and came up with this article. Okay? His, his, she states that he has a he is incapable of cognitive. The thinking, it's being, it's so it's known so widely that it's being publicized now in Time, and Clinton's fractured attention span and his distractibility, his incessant talking, are further manifestations of his compulsive disorder. They provide further evidence that we have a mentally impaired president in the White House. I wish you would try to get her on for an interview because this is a twenty-five-page, shocking, beyond belief article.
+Jigsaw pieces together and came up with this article. Okay? His, his, she states that he has a he is incapable of cognitive. The thinking, it's being, it's so it's known so widely that it's being publicized now in Time, and Clinton's fractured attention span and his distractibility, his incessant talking, are further manifestations of his compulsive disorder. They provide further evidence that we have a mentally impaired president in the White House. I wish you would try to get her on for an interview because this is a 25-page, shocking, beyond belief article.
 
 [02:47:55] Art Bell:  
 All right, gotcha. It sounds like it'd be a fascinating interview, and maybe I will pursue it. A short attention span? What, our president? God, I'm shocked. We'll be back.

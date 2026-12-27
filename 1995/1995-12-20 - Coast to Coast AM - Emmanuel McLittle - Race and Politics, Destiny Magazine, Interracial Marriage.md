@@ -120,7 +120,7 @@ Yes.
 So, what would you say to them? There, many of them traveling down a very different road than for some surprising reason you traveled. What happened to you? What can they take from what you did?
 
 [00:11:59] Emmanuel McLittle:  
-Well, I want to mention that I talk to them by way of a sixty-page glossy magazine every other month. But the route that I took was one that I believe is offered to all of them. And when I say them, I mean there are brothers and sisters sitting in Detroit that I haven't seen or spoken to in 20 years. And this distance that exists between them and I is the result of my having moved in an entirely different and foreign direction as they.
+Well, I want to mention that I talk to them by way of a 60-page glossy magazine every other month. But the route that I took was one that I believe is offered to all of them. And when I say them, I mean there are brothers and sisters sitting in Detroit that I haven't seen or spoken to in 20 years. And this distance that exists between them and I is the result of my having moved in an entirely different and foreign direction as they.
 
 And it began with reading and finding out that I wasn't so stupid and throwing off this sense of inferiority that comes with anger, hostility that young men develop. And when I sat in a classroom with rather well-to-do white students at Mercy College, and I made the first discovery that I was not stupid, that I had some kind of understanding about life and other things that some of these students did not, and that I needed to do nothing but get the mechanics, the reading, the study habits, the discipline to make it through the course material, to carry a decent-sized load. And that happened to me in the very, very first year.
 

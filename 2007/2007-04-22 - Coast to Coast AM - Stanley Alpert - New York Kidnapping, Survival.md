@@ -850,7 +850,7 @@ That's right. That's right. You know, it was instinctual, and I got to tell you,
 Sure.
 
 [01:22:56] Stanley Alpert:  
-About crime, because you kind of get used to it. You know, I've got some of the vignettes from what happened to me and my brother and other family members growing up in New York are in The Birthday Party. Some of them are not in there because there wasn't space for all of them in a three hundred page memoir.
+About crime, because you kind of get used to it. You know, I've got some of the vignettes from what happened to me and my brother and other family members growing up in New York are in The Birthday Party. Some of them are not in there because there wasn't space for all of them in a 300-page memoir.
 
 [01:23:17] Art Bell:  
 Yeah.

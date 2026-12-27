@@ -2203,7 +2203,7 @@ And our eight hundred number for the videos, the NASA briefings, the UN stuff, t
 Okay.
 
 [01:57:29] Richard C. Hoagland:  
-1-800-424-0031. Actually, you can't get the Clementine paper through the eight hundred number. You can get it through the fax machine by sending a request here, and then we send it on to the people who are actually drop shipping the documents, which is this thirty-six-page paper that you got a copy of, and
+1-800-424-0031. Actually, you can't get the Clementine paper through the eight hundred number. You can get it through the fax machine by sending a request here, and then we send it on to the people who are actually drop shipping the documents, which is this 36-page paper that you got a copy of, and
 
 [01:57:45] Art Bell:  
 I'm holding it in my hand.

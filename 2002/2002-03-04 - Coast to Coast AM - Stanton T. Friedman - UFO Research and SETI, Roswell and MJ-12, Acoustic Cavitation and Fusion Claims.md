@@ -1085,7 +1085,7 @@ Well, yeah, they'll see it on the website. And look, you know, it's not a big mo
 Yeah.
 
 [01:22:17] Stanton T. Friedman:  
-You know, you don't make a lot of money on a ninety-page report with cardstock covers and stuff. But they've been fussing about it, and people are fussing at me. And you know, I what? What?
+You know, you don't make a lot of money on a 90-page report with cardstock covers and stuff. But they've been fussing about it, and people are fussing at me. And you know, I what? What?
 
 [01:22:27] Art Bell:  
 So if we sell a lot of them, it'll be a good Stanton Friedman Legal Defense Fund, right?
