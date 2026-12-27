@@ -947,10 +947,10 @@ Well, somebody who might not like what you're doing.
 Well, I've received some phone calls and been given some messages, but other than that, no, sir.
 
 [01:24:35] Art Bell:  
-Okay. East of the Rockies, you're on the air with Joyce Joyce Riley. Good evening. Good morning. Good
+Okay. East of the Rockies, you're on the air with Joyce Riley. Good evening. Good morning.
 
 [01:24:42] Caller 5 (Fred):  
-Evening, Art. My name is Fred from Keyport, Pennsylvania.
+Good evening, Art. My name is Fred from McKeesport, Pennsylvania.
 
 [01:24:44] Art Bell:  
 Yes, sir.
@@ -1025,7 +1025,7 @@ Hi, I would like to discuss with Joyce. I have an acquaintance who was a nurse i
 Oh yes.
 
 [01:28:56] Caller 6 (Emily):  
-And she had brought up the idea, or she had told us that, from what she understood, there were times when, because so many soldiers had been deployed at you know such a small amount of time, they would run out of these human vaccines, and they would use vaccines that were vegetarian vaccines instead. often at times against the soldiers' wills, they you know they would give them the opportunity to have the shot, and if they refused it, they would have two MPs hold them down and give it to them anyways.
+And she had brought up the idea, or she had told us that, from what she understood, there were times when, because so many soldiers had been deployed at you know such a small amount of time, they would run out of these human vaccines, and they would use vaccines that were veterinarian vaccines instead. Often at times against the soldiers' wills, they you know they would give them the opportunity to have the shot, and if they refused it, they would have two MPs hold them down and give it to them anyways.
 
 [01:29:27] Art Bell:  
 All right, familiar with that, Joyce?
@@ -1040,19 +1040,19 @@ Caller, are you willing to supply an affidavit?
 I, it's not. I wasn't the one there personally. It's a friend of mine.
 
 [01:30:10] Art Bell:  
-I would like for
+Can you get ho-
 
 [01:30:11] Joyce Riley:  
-The nurse too. Yes.
+I would like for the nurse to, yes.
 
 [01:30:12] Art Bell:  
 Yeah. Can you get hold of that person?
 
 [01:30:14] Caller 6 (Emily):  
-Possibly. Another thing, issue two, is we were in a microbiology class together, and our teacher said that because the vaccines, if they were once intended for veterinary use, could cause various you know mutations, cellular mutations that could result in you know illnesses that we you know. All
+Possibly. Another thing, issue two, is we were in a microbiology class together, and our teacher said that because the vaccines, if they were once intended for veterinary use, could cause various you know mutations, cellular mutations that could result in you know illnesses that we, you know-
 
 [01:30:32] Art Bell:  
-Right. Thank you. Please get something to us, Joyce. At some point, are you going to walk in front of a congressional investigating committee?
+All right. Thank you. Please get something to us. Joyce, at some point, are you going to walk in front of a congressional investigating committee?
 
 [01:30:41] Joyce Riley:  
 I don't know. I have asked to testify before the congressional committees, I have not been allowed thus far. I would like to testify. Representative Shays of Connecticut is now doing an oversight committee on the Gulf War, and I've requested numbers of times. If your listeners would like to call Representative Shays and tell him, I want the truth out. You want Dr. Nicholson and you want Joyce Riley to testify. We are going to tell the truth. We will tell it like it is, and America needs to hear this. They're not going to hear it from the oversight hearings they've got right now. Representative Shays of Connecticut.

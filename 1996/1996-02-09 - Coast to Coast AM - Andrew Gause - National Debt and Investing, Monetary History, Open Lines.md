@@ -2406,13 +2406,25 @@ Oh, yeah.
 And you are so right, my friend. You brought joy and sunshine to a very sweet lady's heart, and just wanted to personally thank you for that. It was a wonderful idea, and I'm glad I did it.
 
 [02:18:36] Art Bell:  
-Well, we check out our advertisers. It is a good deal.
+Well, we check out our advertisers. It is-
+
+[02:18:38] Caller 26 (Tom):  
+I-
+
+[02:18:38] Art Bell:  
+It is a good deal, yeah.
 
 [02:18:39] Caller 26 (Tom):  
-Yeah. It Was amazing because her feedback was verbatim. I mean, she loved everything about them-the massive quantity, the way they looked-and it was great. I had one question pertaining to tonight's topic, though. All
+It was amazing because her feedback was verbatim. I mean, she loved everything about them-the massive quantity, the way they looked-and-
+
+[02:18:46] Art Bell:  
+Mm-hmm.
+
+[02:18:46] Caller 26 (Tom):  
+It was great. I had one question pertaining to tonight's topic, though.
 
 [02:18:50] Art Bell:  
-Right.
+All right.
 
 [02:18:52] Caller 26 (Tom):  
 In terms of mail-order gold, I'm such a skeptic. How do I know, or how do I check out that I didn't get back like gold-plated lead?

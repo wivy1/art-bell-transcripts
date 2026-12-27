@@ -3663,13 +3663,25 @@ Interesting stuff on the radio. Great stuff. Very different. I'm happy finally s
 Gobbledygook.
 
 [03:00:22] Caller 24 (Zach):  
-Exactly. Instead of this BS. Anyway, that was the comment. Mr. Bell, Mr. Fidget, sir.
+Exactly. Instead of this BS. Anyway. Anyway.
 
-[03:00:33] Mr. Fidget:  
-Yes
+[03:00:28] Art Bell:  
+Anyway what?
+
+[03:00:30] Caller 24 (Zach):  
+Okay. That was the comment to you, Mr. Bell.
+
+[03:00:33] Art Bell:  
+Thank you.
+
+[03:00:33] Caller 24 (Zach):  
+Mr. Fidget, sir.
+
+[03:00:34] Mr. Fidget:  
+Yes, sir.
 
 [03:00:35] Caller 24 (Zach):  
-Sir, how you doing?
+How you doing?
 
 [03:00:36] Mr. Fidget:  
 Well, I have to tell you, I've been better and I've been worse, but I've never been quite the same.
