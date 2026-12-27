@@ -605,7 +605,13 @@ And that's a very common signature of ball lightning. The hums, and as it was os
 Generates neutrons. All right, now be careful. We're not scientists here, but I guess my question would be, does that mean some sort of fusion process is underway?
 
 [00:49:14] Charles Cagle:  
-No. In fact, fusion—we can get to that in a little bit, but that wasn't the source of the neutrons. In fact, fusion can occur in ball lightning, and of course that was probably the big interest in ball lightning, because here was a stable plasma. You know, here we build these. We spent $40 billion over 40 years building these tokamaks and whatnot at Princeton and-
+No. In fact, fusion—we can get to that in a little bit, but that wasn't the source of the neutrons. In fact, fusion can occur in ball lightning, and of course that was probably the big interest in ball lightning, because here was a stable plasma. You know, here we build these. We spent $40 billion over 40 years-
+
+[00:49:36] Art Bell:  
+Right.
+
+[00:49:37] Charles Cagle:  
+Building these tokamaks and whatnot at Princeton and-
 
 [00:49:39] Art Bell:  
 Right. We want fission. We want to figure out fission.

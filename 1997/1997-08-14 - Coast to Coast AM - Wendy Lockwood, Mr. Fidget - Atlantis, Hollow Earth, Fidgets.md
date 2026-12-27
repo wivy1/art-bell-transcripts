@@ -1562,7 +1562,7 @@ Delivery for local stores.
 And you listen to my program.
 
 [01:35:49] Caller 11 (Troy):  
-Yeah, and I pulled up one of our stores is by where this guy was calling, and I heard him say that he was at two payphones and using two two hands.
+Yeah, and I pulled up one of our stores is by where this guy was calling, and I heard him say that he was at two payphones and using two hands.
 
 [01:35:59] Art Bell:  
 And he's telling the truth.
@@ -1574,7 +1574,7 @@ Well, I mean.
 I mean, there are two payphones there? He's outside of a grocery store, and you're making a delivery. All that's true.
 
 [01:36:08] Caller 11 (Troy):  
-Oh yeah, absolutely. I heard it just as I was pulling up. He talked about a delivery truck, and I jumped out and yelled our bell, and he waved me over.
+Oh yeah, absolutely. Absolutely. I heard it just as I was pulling up. He talked about a delivery truck, and I jumped out and yelled "Art Bell," and he waved me over.
 
 [01:36:18] Art Bell:  
 Ah, ah, my. And what town are you in, please?
@@ -1589,13 +1589,19 @@ Santa Cruz.
 Absolutely true. I don't know if these things work, but never met the guy. But it's absolutely true. He's standing right here.
 
 [01:36:32] Art Bell:  
-Well, you're a real trooper to have been doing that. To come to the phone like this, and oh, well,
+Well, you're a real trooper to have been doing that. To come to the phone like this, and-
 
 [01:36:40] Caller 11 (Troy):  
-It's a thrill for me to talk to you.
+Oh, well, it's a thrill for me to talk to you.
 
 [01:36:42] Art Bell:  
-Well, it's a thrill for me to talk to you, and it's even weirder to talk to the fidget guy.
+Well, it's a thrill for me to-
+
+[01:36:43] Caller 11 (Troy):  
+Right.
+
+[01:36:44] Art Bell:  
+Talk to you, and it's even weirder to talk to the fidget guy.
 
 [01:36:46] Caller 11 (Troy):  
 Yeah, I bet.

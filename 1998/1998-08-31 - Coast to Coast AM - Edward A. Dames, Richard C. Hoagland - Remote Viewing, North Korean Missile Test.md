@@ -1915,31 +1915,43 @@ Hello, Greg.
 I have two questions for Major Ed Dames. One is, I thought we had a large surplus of money. At least the government is telling us we're supposed to have a large surplus of money. How are the bonds supposed to default? And after that, I have another question.
 
 [02:03:07] Art Bell:  
-Okay, a large surplus of money, sir. Ah, even I'm not an economist, but while we have a positive yearly deficit, we have a debt that
+Okay, a large surplus of money, sir. Ah, even I'm not an economist, but while we have a positive yearly deficit, we have a debt that-
 
 [02:03:21] Ed Dames:  
-Three hundred billion.
+300 billion.
 
 [02:03:24] Art Bell:  
-Well, actually, our debt as a nation is in the trillions of dollars. There are arguments about how many trillions it is.
+You could- you can't- well, actually, our debt as a nation is in the trillions of dollars. Trillions of dollars.
+
+[02:03:36] Ed Dames:  
+The current-
+
+[02:03:37] Art Bell:  
+And there are arguments about how many trillions it is.
 
 [02:03:39] Ed Dames:  
-Our current balance of payments is three hundred.
+Our current balance of payments is 300-
 
 [02:03:43] Art Bell:  
-That's a yearly debt that you're talking about.
+That's a yearly deficit you're talking about.
 
 [02:03:45] Ed Dames:  
 Yes.
 
 [02:03:46] Art Bell:  
-Yeah, the debt is gigantic, caller. So does that clarify anything?
+Yeah, the debt is gigantic, caller. So does that clarify anything for you?
 
 [02:03:51] Caller 13 (Greg):  
-We're supposed to have a balanced budget. Is that correct?
+Well, we're supposed to have a balanced budget. Is that correct?
 
 [02:03:53] Art Bell:  
-Actually, we have a surplus at the moment, but that is as nothing compared to the actual debt. Do you understand the difference?
+Actually, we have a surplus-
+
+[02:03:56] Caller 13 (Greg):  
+That's what I thought.
+
+[02:03:57] Art Bell:  
+At the moment, but that is as nothing compared to the actual debt. Do you understand the difference?
 
 [02:04:03] Caller 13 (Greg):  
 Yes, I do.
@@ -1948,13 +1960,22 @@ Yes, I do.
 Okay.
 
 [02:04:05] Caller 13 (Greg):  
-I do. How though is the are the bonds going to how are we going to default?
+I do. How, though, are the bonds going to- how are we going to default?
 
-[02:04:13] Ed Dames:  
-All right. Let me give an example.
+[02:04:13] Art Bell:  
+All right.
+
+[02:04:14] Ed Dames:  
+Well, let me give an example.
 
 [02:04:15] Art Bell:  
-Ed, hold on. We're at the bottom of the hour, and that question certainly deserves a good answer, and it will get one when we get back from break. Clock says I got to do this from the High Desert. I'm Art Bell. My guest is PSI TECH's Major Ed Dames. We will be right back.
+Ed, Ed-
+
+[02:04:15] Ed Dames:  
+Okay.
+
+[02:04:16] Art Bell:  
+Ed, Ed, hold on. We're at the bottom of the hour, and that question certainly deserves a good answer, and it will get one when we get back from break. Clock says I got to do this from the High Desert. I'm Art Bell. My guest is PSI TECH's Major Ed Dames. We will be right back.
 
 Okay, Ed, you heard me recite basically what's been occurring overnight in the markets. Tokyo up, everything else in Asia down. Russia up, everything else in Europe down. And our S&P futures up an incredible 21 a few minutes ago, which indicate the market indicates market will open way up. I smell intervention all over the place here.
 

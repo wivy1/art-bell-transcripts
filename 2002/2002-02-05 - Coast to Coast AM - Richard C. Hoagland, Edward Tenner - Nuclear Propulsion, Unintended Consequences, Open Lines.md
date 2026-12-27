@@ -242,13 +242,19 @@ Well, that's the implicit assumption that that's down the road. This is, you kno
 Well, why else would they want nuclear power in space?
 
 [00:18:16] Richard C. Hoagland:  
-This is the proverbial camel's nose under the tent. The budget line item for this year, for 2003, which is not this year, is next year really, is about fifty million, and as you said, that's nothing. Well, it's a lot to me, but maybe Art Bell thinks it's nothing.
+This is the proverbial camel's nose under the tent. The budget line item for this year, for 2003, which is not this year, is next year really, is about 50 million, and as you said, "Mm. That's nothing!" Well, it's a lot to me, but maybe Art Bell thinks it's nothing.
 
 [00:18:34] Art Bell:  
-Well, in terms of going to Mars, exactly, it's sure nothing, Richard.
+Well, in terms of going to Mars-
+
+[00:18:38] Richard C. Hoagland:  
+Exactly.
+
+[00:18:38] Art Bell:  
+It's sure nothing, Richard.
 
 [00:18:40] Richard C. Hoagland:  
-But it's a down payment. It's the it's to get the program started to get it funded. They're talking now about $1 billion over five years to have a workable off-the-shelf system where you can actually start going places. All right, and they're talking about massive reactors to fuel nuclear electric rocket propulsion.
+But it's a down payment. It's to get the program started to get it funded. They're talking now about $1 billion over five years to have a workable off-the-shelf system where you can actually start going places. All right, and they're talking about massive reactors to fuel nuclear electric rocket propulsion.
 
 [00:19:01] Art Bell:  
 Why do you think? Why do you think it would be a secret mission? Why not a fully public mission?
