@@ -1242,7 +1242,7 @@ Yeah, I know. I know. I know. I know. And here's what I have to say about it, ok
 Hello.
 
 [01:07:23] Caller 17 (John):  
-Hello, this is John in Danville, Virginia.
+Hi, Art. This is John in Danville, Virginia.
 
 [01:07:27] Art Bell:  
 Yes, John.

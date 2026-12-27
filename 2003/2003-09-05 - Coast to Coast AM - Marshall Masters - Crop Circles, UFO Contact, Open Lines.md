@@ -2458,11 +2458,24 @@ Thank you for the call. Take care. East of the Rockies. Guess what? You're on th
 Yeah.
 
 [02:22:30] Art Bell:  
-Okay, turn your radio off, please. That's number one. Good, thank you. Bless you. Hello, hello,
+Okay, turn your radio off, please. That's number one.
+
+[02:22:32] Caller 28 (Paul):  
+Yes, sir.
+
+[02:22:33] Art Bell:  
+Good, thank you. Bless you.
+
+[02:22:35] Caller 28 (Paul):  
+Yes, hello?
+
+[02:22:36] Art Bell:  
+Hello.
 
 [02:22:37] Caller 28 (Paul):  
-Hello,
+Hello?
 
+[02:22:38] Art Bell:  
 Hello.
 
 [02:22:39] Caller 28 (Paul):  

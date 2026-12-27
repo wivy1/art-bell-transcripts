@@ -1643,8 +1643,11 @@ I appreciate your call. Okay, thanks a lot. Thank you, and I don't know what we'
 [01:09:48] Caller 23 (Brett):  
 Hello, Art.
 
-[01:09:49] Caller 23 (Brett):  
-Hi. This is Brett calling from Ohio.
+[01:09:50] Art Bell:  
+Hi.
+
+[01:09:51] Caller 23 (Brett):  
+This is Brett calling from Ohio.
 
 [01:09:52] Art Bell:  
 Yes, sir.

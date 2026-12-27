@@ -3046,13 +3046,10 @@ Absolutely.
 And that's what we're really talking about right now with OBEs.
 
 [02:25:27] Art Bell:  
-Okay, east of the Rockies, you're talking about it now with William Buhlman. Hello,
+Okay, east of the Rockies, you're talking about it now with William Buhlman. Hello.
 
 [02:25:31] Caller 12 (Anthony):  
-Hi, William.
-
-[02:25:32] Caller 12 (Anthony):  
-Hi, Art.
+Hi, William. Hi, Art.
 
 [02:25:32] Art Bell:  
 Hi.
