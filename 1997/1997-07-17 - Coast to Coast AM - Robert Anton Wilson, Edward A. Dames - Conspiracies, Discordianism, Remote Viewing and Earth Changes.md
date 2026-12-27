@@ -362,7 +362,7 @@ I guess you got to be very superstitious to believe in Marxism.
 Ah, yeah. How do we rank superstition-wise in the world? Are we a very superstitious people? You know, it's hard when you're living right in the middle of it to understand where you fit in with respect to the rest of the world. Are we very superstitious?
 
 [00:35:44] Robert Anton Wilson:  
-Well, I've done a certain amount of traveling, but I would say we're a lot more superstitious than the Swedes or the Scandinavians generally. We're not as superstitious as the Irish. We're not as superstitious as the Mexicans. Were a lot more superstitious than the English, so I don't know. We're somewhere in the middle of the superstition range.
+Well, I've done a certain amount of traveling, but I would say we're a lot more superstitious than the Swedes or the Scandinavians generally. We're not as superstitious as the Irish. We're not as superstitious as the Mexicans. We're a lot more superstitious than the English, so I don't know. We're somewhere in the middle of the superstition range.
 
 [00:36:10] Art Bell:  
 All right, let's try another subject with you. Another grand conspiracy, Robert, is that the oil companies have miles and miles of shelves with carburetors that get incredible amounts of mileage. That there is free energy, alternative energy, fuel cells that are available, but just can't be developed or are being suppressed by the big oil companies. What do you have to say about it?

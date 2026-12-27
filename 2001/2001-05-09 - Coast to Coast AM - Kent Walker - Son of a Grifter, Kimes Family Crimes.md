@@ -2411,7 +2411,7 @@ And if they hadn't been caught, if they hadn't been tripped up that way, yeah, i
 Yeah, bigger and grander scale.
 
 [02:49:56] Art Bell:  
-And again, you have no idea. You believe they were working towards something really, really big, but you don't know what that was. Yeah, because your brothers never told you.
+And again, you have no idea. You believe they were working towards something really, really big, but you don't know what that was. Yeah, because your brother's never told you.
 
 [02:50:05] Kent Walker:  
 My brother, I've not heard anything from mom or Kenny at all in that respect. But some friends who, or people I have befriended with the media of the book, who've been part of this investigation on the media side since 1996, has told me some things, and I think the money was going to the Bahamas to pull something really big off. It was all speculation, no proof, no just the opinion of Kent Walker.

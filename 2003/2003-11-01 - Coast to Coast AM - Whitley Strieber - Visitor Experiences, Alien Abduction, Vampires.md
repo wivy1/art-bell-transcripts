@@ -332,7 +332,7 @@ Oh, okay. Well, I'll have to check some of that on the archives on that.
 Well, when you like the last caller, look at everything that is going on right now, and it is going on, whether they can manage to explain it or they have to say they don't know, it does add up to something coming, right?
 
 [00:34:20] Caller 4 (Blair):  
-Yeah, and that's just probably just one aspect. The other aspect could be sort of the separation of the sheep's and goats, or the cleansing, the bipolar situation where people are making final decisions, I'm going to be on this side or I'm going to be on that side.
+Yeah, and that's just probably just one aspect. The other aspect could be sort of the separation of the sheeps and goats, or the cleansing, the bipolar situation where people are making final decisions, I'm going to be on this side or I'm going to be on that side.
 
 [00:34:32] Art Bell:  
 Well, sir, are you a sheep or a goat?
