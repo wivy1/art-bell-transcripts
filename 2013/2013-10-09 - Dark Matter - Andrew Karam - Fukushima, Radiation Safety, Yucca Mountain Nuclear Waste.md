@@ -1256,7 +1256,7 @@ Well, but what would the ideal, I think, would be to find something that, and ag
 Right. Of course, having all of this material, this really awful material, in one place does present a sort of a national security problem, right?
 
 [01:51:05] Andrew Karam:  
-Yeah, but having it in fifty some odd places also presents a problem.
+Yeah, but having it in 50 some odd places also presents a problem.
 
 [01:51:09] Art Bell:  
 It does,
@@ -1265,7 +1265,7 @@ It does,
 Yeah.
 
 [01:51:10] Art Bell:  
-But transporting it from fifty different places to one place, well, it has its own set of problems.
+But transporting it from 50 different places to one place, well, it has its own set of problems.
 
 [01:51:17] Andrew Karam:  
 Yeah, there's that too. I, as I mentioned before, I grew up in Ohio, and they used to trans or transfer the weapons-grade uranium from the uranium enrichment plant there to wherever it was the next step to make the nuclear weapons, and they did that without any of those shipments getting stolen. You know, we can transport it safely, but obviously nothing is perfect. You know, what we have to do is to try to reduce the risks as much as we can, and then hopefully have enough contingencies built in or well enough trained people to try to cope with the unexpected.

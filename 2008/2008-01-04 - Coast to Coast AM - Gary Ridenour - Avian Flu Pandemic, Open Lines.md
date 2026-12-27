@@ -392,7 +392,7 @@ I want to wish you and yours long life and all the happiness you can stand.
 Thank you.
 
 [00:32:09] Caller 11 (Tommy):  
-Now, to my point. During one of the thirty or more visitations from these gray guys that have been coming around to see me, I had the opportunity to ask them what were crop circles, and they said it's religious graffiti from one of the other alien races.
+Now, to my point. During one of the 30 or more visitations from these gray guys that have been coming around to see me, I had the opportunity to ask them what were crop circles, and they said it's religious graffiti from one of the other alien races.
 
 [00:32:26] Art Bell:  
 Religious graffiti.

@@ -97,7 +97,7 @@ All right, HU is a toning technique, and it's based on physics and vibration and
 I can't hit that tone.
 
 [00:19:10] Nicole Sebastian:  
-Let me tell you, your own pitch is perfect, Art. So, however it comes out, that's just meant for you. And HU is actually an ancient, sacred, universal name for God, and it's where the word human comes from. The word human actually means God, man, God within man, and in our research of the word, we found the word "HU" in thirteen different world religions and their sacred book, from Christianity all the way to Zoroastrianism.
+Let me tell you, your own pitch is perfect, Art. So, however it comes out, that's just meant for you. And HU is actually an ancient, sacred, universal name for God, and it's where the word human comes from. The word human actually means God, man, God within man, and in our research of the word, we found the word "HU" in 13 different world religions and their sacred book, from Christianity all the way to Zoroastrianism.
 
 [00:19:43] Art Bell:  
 Well, don't think I won't try it because I will, and it better work or I'm coming after you.

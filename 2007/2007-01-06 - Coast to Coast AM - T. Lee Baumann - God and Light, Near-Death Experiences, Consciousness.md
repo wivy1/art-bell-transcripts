@@ -1434,7 +1434,7 @@ Thank you very much for taking my call, Mister Bell.
 Sure,
 
 [02:33:08] Caller 18 (Joe):  
-East Los Angeles. I want to talk about antimatter. What is it? Black matter in the universe, dark matter they call it. And I want to talk about quarks. Our quarks they also have an infinite ability. Quarks and this issue of multi dimensions that we somehow coexist. Like there's ten of me in ten different other dimensions, all acting itself out. I don't know if that's true or not. I don't know if there's hundreds of me acting out in multi dimensions. Maybe you could explain that to me.
+East Los Angeles. I want to talk about antimatter. What is it? Black matter in the universe, dark matter they call it. And I want to talk about quarks. Our quarks they also have an infinite ability. Quarks and this issue of multi dimensions that we somehow coexist. Like there's 10 of me in 10 different other dimensions, all acting itself out. I don't know if that's true or not. I don't know if there's hundreds of me acting out in multi dimensions. Maybe you could explain that to me.
 
 [02:33:43] Art Bell:  
 All right. Well, let's tackle that last one on multi dimensions. The others might be more suited for somebody else, doctor.

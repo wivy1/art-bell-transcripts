@@ -696,7 +696,7 @@ And what happens is two bees get together and say, "Hey, tell everybody, meet us
 Yeah.
 
 [00:54:50] Richard C. Hoagland:  
-But if you spread them out through several square miles, and think of the number of square feet there are in a square mile, it turns out that you wouldn't even notice the bees in that space, even millions of them. And globally, if we do a rough calculation, about a billion, more or less, give or take, bees have disappeared in the Northern Hemisphere between here.
+But if you spread them out through several square miles, and think of the number of square feet there are in a square mile, it turns out that you wouldn't even notice the bees in that space, even millions of them. And globally, if we do a rough calculation, about 1 billion, more or less, give or take, bees have disappeared in the Northern Hemisphere between here.
 
 [00:55:17] Art Bell:  
 A lot of bees, Richard. Einstein is quoted as saying that four years after the bees are gone, so will go humanity. What do you think? What do you think he based that on?

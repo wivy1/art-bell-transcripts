@@ -391,7 +391,7 @@ All it takes is one real one, Ryan. Has there been one real one? Hold your answe
 I don't for one second think that there is nothing going on. I've seen with my own eyes. I've had two really incredible sightings and I'm not alone. There are millions and millions and millions of you who have seen these things, so there really is something in our skies. There's something in our skies that is not conventional aircraft. There's no question about it. What I've seen in both cases didn't resemble any sort of conventional anything that we've got or even have come close to it, or has even been leaked. For example, nothing. So something really is going on. If there's been so much as one crash in which we've recovered hardware and or biological entities, that's all it takes. It doesn't take 74 crashes. It only takes one real one. Ryan Wood, back in a moment.
 
 [01:00:44] Art Bell:  
-All right, Ryan's new book, "Majic Eyes Only," reviews 74 UFO crashes and subsequent retrievals. Now, since that book, there have apparently been ten more, and we'll try and cover what we can. But what I said, Ryan, was we only need one that's absolutely the real McCoy.
+All right, Ryan's new book, "Majic Eyes Only," reviews 74 UFO crashes and subsequent retrievals. Now, since that book, there have apparently been 10 more, and we'll try and cover what we can. But what I said, Ryan, was we only need one that's absolutely the real McCoy.
 
 [01:01:04] Ryan S. Wood:  
 That's right.
@@ -424,7 +424,7 @@ At the time of this one in '76, went to Wright-Patterson. This was the only case
 Okay, what about one close to home here? Something near Devils Hole, Nevada, right?
 
 [01:05:09] Ryan S. Wood:  
-Yeah, yeah. This is one of the new ten or so that I'm working on. The story here, right right on the border of the California-Nevada near Devils Hole, which is where the Death Valley National Monument is. It's just up the road from Pahrump there.
+Yeah, yeah. This is one of the new 10 or so that I'm working on. The story here, right right on the border of the California-Nevada near Devils Hole, which is where the Death Valley National Monument is. It's just up the road from Pahrump there.
 
 [01:05:36] Art Bell:  
 That's right.
@@ -796,7 +796,7 @@ And it's only happened a couple of times.
 It sounds to me like you're going to go back to this Devils Hole area. Do you have an expectation that something major is still there?
 
 [01:48:52] Ryan S. Wood:  
-Yes, I have an expectation that there's still evidence there, and I think there's evidence at you know one of the talks that I had at last year's crash retrieval conference was I had a experimental plane archaeologist come and present, and after his presentation, he'd been to a hundred different classified airplane crashes. Some of it, you know, very super secret. Some of it, you know, both stealth fighter crashes and so forth. And I walked away with a profound happiness that there's no way in hell that they can cover up a crash effectively. If it impacts the ground and spreads around, they can't pick it all up.
+Yes, I have an expectation that there's still evidence there, and I think there's evidence at you know one of the talks that I had at last year's crash retrieval conference was I had a experimental plane archaeologist come and present, and after his presentation, he'd been to 100 different classified airplane crashes. Some of it, you know, very super secret. Some of it, you know, both stealth fighter crashes and so forth. And I walked away with a profound happiness that there's no way in hell that they can cover up a crash effectively. If it impacts the ground and spreads around, they can't pick it all up.
 
 [01:49:39] Art Bell:  
 Yeah,
