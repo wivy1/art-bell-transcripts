@@ -1375,7 +1375,7 @@ What do you know about him? Well, he lives over in Houma, Louisiana. I didn't kn
 Yes, they do.
 
 [02:11:25] Stanton Friedman:  
-And a couple comes up to me after a full house lecture and says, "Ever hear anything about a crash flying saucer in New Mexico?" Well, yeah, I've heard stories. Tell me more. They tell me about a friend of theirs who worked for the government, mind you, the Soil Conservation Service, another outstanding individual, in Socorro, New Mexico, and he had told them about coming across a downed flying saucer with bodies next to it. I got that information, passed it on to Bill Moore, with whom I had worked very hard on the research that led to the first book, the Roswell incident, first book about Roswell, 1980, mind you.
+And a couple comes up to me after a full house lecture and says, "Ever hear anything about a crash flying saucer in New Mexico?" Well, yeah, I've heard stories. Tell me more. They tell me about a friend of theirs who worked for the government, mind you, the Soil Conservation Service, another outstanding individual, in Socorro, New Mexico, and he had told them about coming across a downed flying saucer with bodies next to it. I got that information, passed it on to Bill Moore, with whom I had worked very hard on the research that led to the first book, The Roswell Incident, first book about Roswell, 1980, mind you.
 
 [02:12:03] Art Bell:  
 Right.

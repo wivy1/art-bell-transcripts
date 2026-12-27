@@ -524,7 +524,7 @@ Yes. What we've done is we've done an abridgment of that book and put it in with
 Thanks.
 
 [00:44:56] Art Bell:  
-Sheila Ostrander and Lynn Schroeder, and their book is Psychic discoveries, the Iron Curtain lifted.
+Sheila Ostrander and Lynn Schroeder, and their book is Psychic Discoveries, The Iron Curtain Lifted.
 
 [00:45:02] Sheila Ostrander:  
 Weather experiments, which has had a great effect on the weather. One of them has to do with heating up the ionosphere, and they then beaming this around the world. And they've been all kinds of evidence over the years that the Russian experiments doing that have caused enormous changes in the weather. And now in Alaska, they're setting up a system to do the same thing on this continent, and perhaps this is going to have even more tremendous impact on the weather.

@@ -447,7 +447,7 @@ That's correct.
 Your, I hate to say job, but your function as a Benedictine would be what?
 
 [00:44:28] Michael Dimond:  
-Would be to you know serve God and help save other people's souls and hopefully try to save my own soul in the process. And to educate people as to what the Catholic Church really teaches, because so many people are confused and they don't really know what's going on. And so our particular study is to try to inform people as to what has really happened, especially over the last 60 years. And that's why we put together this book, The Truth about what really happened to the Catholic Church after Vatican II. It's a 658-page book, has about 220 color photos, over 1,700 references, and it is, in our opinion, the most comprehensive book ever produced on the changes and what has been happening in the Catholic Church over the last roughly 60 years.
+Would be to you know serve God and help save other people's souls and hopefully try to save my own soul in the process. And to educate people as to what the Catholic Church really teaches, because so many people are confused and they don't really know what's going on. And so our particular study is to try to inform people as to what has really happened, especially over the last 60 years. And that's why we put together this book, The Truth About What Really Happened to the Catholic Church After Vatican II. It's a 658-page book, has about 220 color photos, over 1,700 references, and it is, in our opinion, the most comprehensive book ever produced on the changes and what has been happening in the Catholic Church over the last roughly 60 years.
 
 [00:45:20] Art Bell:  
 As a Benedictine, what kind of life do you lead as opposed to say a priest?

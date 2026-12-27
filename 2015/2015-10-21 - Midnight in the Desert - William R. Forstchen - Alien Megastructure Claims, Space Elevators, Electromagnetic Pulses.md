@@ -179,7 +179,7 @@ I have to be honest with you. I understand what an EMP attack would do, but spen
 Yes.
 
 [00:34:50] Art Bell:  
-Anyway, so I want to talk a little bit. We will get to that, I promise. But I want to get to pillar to the sky, and I want to get to-
+Anyway, so I want to talk a little bit. We will get to that, I promise. But I want to get to Pillar to the Sky, and I want to get to-
 
 [00:34:59] William R. Forstchen:  
 Great. I love talking about this book. Thank you.
@@ -302,7 +302,7 @@ Yeah. I. It's funny because I was eating at my favorite restaurant here in Black
 $10 a pound. All right. Imagine the structure for me, the pillar, if you will, to get to that efficiency and where. How big would it be? We're talking about these nanotubes or C sixty. The final product. How big would it be?
 
 [00:42:38] William R. Forstchen:  
-It could go any size we want. In my novel pillar to the sky, we start off by just laying out some threads of sufficient strength to be hauling additional material from the Earth's surface up the geosync, the math works out that laying out that first wire is going to cost into the tens of billions of dollars.
+It could go any size we want. In my novel Pillar to the Sky, we start off by just laying out some threads of sufficient strength to be hauling additional material from the Earth's surface up the geosync, the math works out that laying out that first wire is going to cost into the tens of billions of dollars.
 
 [00:43:01] Art Bell:  
 Tens of billions. All right.
@@ -638,7 +638,7 @@ Yeah.
 It might take a story like this to get confirmed, to get us on the move again. Would take something at that level, I think, to do it, because otherwise, short of your pillar to the sky, economically, there are not reasons enough, in their opinion, to do it.
 
 [01:03:58] William R. Forstchen:  
-One of the main factors I wrote in the pillar to the sky was it solves the energy crisis once and for all, because once you got the pillar, what's the product you can ship back down, put out solar panels, collect energy, and then you have them hardwired. One of the beauties of some of the carbon nanotubing we're looking at is they're super; they can be super conductive as well.
+One of the main factors I wrote in the Pillar to the Sky was it solves the energy crisis once and for all, because once you got the pillar, what's the product you can ship back down, put out solar panels, collect energy, and then you have them hardwired. One of the beauties of some of the carbon nanotubing we're looking at is they're super; they can be super conductive as well.
 
 [01:04:23] Art Bell:  
 Ooh, really?
@@ -755,7 +755,7 @@ What a concept!
 Wow, it's neat, isn't it?
 
 [01:11:20] Art Bell:  
-Beyond neat. Yes. All right. Let us move now to other areas, and let us consider your book one second after and an electromagnetic pulse. Let's begin at the beginning. Short version: What is an electromagnetic pulse, and how is it made?
+Beyond neat. Yes. All right. Let us move now to other areas, and let us consider your book One Second After and an electromagnetic pulse. Let's begin at the beginning. Short version: What is an electromagnetic pulse, and how is it made?
 
 [01:11:43] William R. Forstchen:  
 Yeah, yeah, yeah. I'm actually in my brain. I'm shifting gears at this moment from happy smiling to okay. Let's get to the serious stuff now.
@@ -986,7 +986,7 @@ Kilo. It's a fission weapon. God, that's very on by modern standards, a very uns
 Okay. Well, as you remember, I mentioned earlier in the show that it seems to me that such a deed, whether it be one or three weapons ignited, as set off as you said, would it seems to me that it would produce World War III so quickly that it would gee, I don't know, almost be academic in some senses. Yeah, it would go off, and yeah, it would be crippling to the United States, no question about it. However, we would respond, certainly in kind. Now, if it were the North Koreans, I think that quickly the mix would escalate to the Russians, the Chinese. I just think it would be all over quite quickly. Your thoughts on that?
 
 [01:30:27] William R. Forstchen:  
-In my novel, one second after, towards the end of the book, we finally have some outside information come into the town of Black Mountain, North Carolina, and my main character says, "Okay, who started all this?"
+In my novel, One Second After, towards the end of the book, we finally have some outside information come into the town of Black Mountain, North Carolina, and my main character says, "Okay, who started all this?"
 
 [01:30:41] Art Bell:  
 Professor, listen, I am sorry. No, you got issues. No, I no. We've got a break.
@@ -1064,7 +1064,7 @@ But let's take a city like Phoenix or Las Vegas. Where does it get its water? Th
 Yes,
 
 [01:36:29] William R. Forstchen:  
-It would be a field day. It would be an absolute field day for them. And then disease control. What happens in nursing homes? I put a chapter into the novel one second after because while I was working on it, my father was in a nursing home last months of his life. And interviewing the staff there, they said half the people in here will be dead within 36 to 48 hours.
+It would be a field day. It would be an absolute field day for them. And then disease control. What happens in nursing homes? I put a chapter into the novel One Second After because while I was working on it, my father was in a nursing home last months of his life. And interviewing the staff there, they said half the people in here will be dead within 36 to 48 hours.
 
 [01:36:54] Art Bell:  
 That's certainly believable. Yes.
@@ -1106,7 +1106,7 @@ Yes.
 I mean, I do believe in being armed. I believe in our right to be armed, and I exercise that.
 
 [01:40:26] William R. Forstchen:  
-That's why when I wrote one second after, I was thinking top down, still of hoping the influence at the federal level. My thinking has shifted in six years, and I take delight when I get a chance to talk at length with somebody like you, reaching out to a lot of people. Think from the bottom up. Plan for yourself. Plan for your family. Then plan for your neighbors and your friends, and learn to work together. Now, do it now, not later.
+That's why when I wrote One Second After, I was thinking top down, still of hoping the influence at the federal level. My thinking has shifted in six years, and I take delight when I get a chance to talk at length with somebody like you, reaching out to a lot of people. Think from the bottom up. Plan for yourself. Plan for your family. Then plan for your neighbors and your friends, and learn to work together. Now, do it now, not later.
 
 [01:40:57] Art Bell:  
 I also have a water well in the ground. That's where we get our water, Professor, and the battery backup and the alternative energy that I've got: wind generator and solar panels. Pull will drive the of the pump in the ground, so I have water, and the and water probably is going to be your first, most important asset. Without water, you don't live.

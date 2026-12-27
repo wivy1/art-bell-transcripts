@@ -248,7 +248,7 @@ Yes, well maybe there is not one. Scott, hold on, we're at the bottom of the hou
 Could there be a creature out there capable of doing what the chupacabra is said to have done? Is it paranormal? Is it a throwback? Is it something from ancient days when dinosaurs roamed the earth? Or is it something brand new? Or is it something from a lab somewhere? We'll talk about all these possibilities and continue to tell you about this horrid little creature called the chupacabra in a moment.
 
 [00:24:17] Art Bell:  
-Back now to Scott Corrales, his book soon to come out. Not out, by the way, Chupacabras and other mysteries. When will your book be available? Incidentally,
+Back now to Scott Corrales, his book soon to come out. Not out, by the way, Chupacabras and Other Mysteries. When will your book be available? Incidentally,
 
 [00:24:28] Scott Corrales:  
 July fourth.
@@ -962,7 +962,7 @@ It's a consolation prize to add it to the endangered species list. It doesn't do
 All right, Scott, hold on. We'll do one more hour. Phones are going nuts here, so stand by. Scott Corrales is my guest. He has the background and has done the research on the chupacabra and other similar mysteries. So if you have questions about these weird creatures, and I guess in a way it also involves Bigfoot, and this whole range of creatures that seem to come and go in a most horrific way, here we are.
 
 [01:28:24] Art Bell:  
-My guest is Scott Corrales. He has authored a book called Chupacabras and other mysteries. He knows about such things. His background includes such things. He has investigated for years. Monsters, things you would not want to meet in the middle of the night. Things that sound like this. We'll get back to him in a moment.
+My guest is Scott Corrales. He has authored a book called Chupacabras and Other Mysteries. He knows about such things. His background includes such things. He has investigated for years. Monsters, things you would not want to meet in the middle of the night. Things that sound like this. We'll get back to him in a moment.
 
 [01:31:28] Art Bell:  
 Now back to Scott Corrales. Scott has been investigating things like the Chupacabra and other monster mysteries for many, many years. And so, if you have any questions, come now. Scott, are you there?
