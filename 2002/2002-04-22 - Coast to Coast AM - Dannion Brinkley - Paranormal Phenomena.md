@@ -1446,10 +1446,10 @@ All right, you want to ask me a question? Go ahead.
 How do you get me to tell my ultimate soul perspectives about my near-death experience when no one can get that off of me?
 
 [01:33:10] Art Bell:  
-I don't know because I'm a control freak. All
+I don't know because I'm a control freak. All right, so...
 
 [01:33:12] Dannion Brinkley:  
-Right. Well, how do you do it? I was, you know, I just wanted to say that it's amazing how you do this.
+Well, how do you do it? I was, you know, I just wanted to say that. It's amazing how you do this.
 
 [01:33:16] Art Bell:  
 Because you've never really told this the way you're telling it now.
@@ -1458,7 +1458,13 @@ Because you've never really told this the way you're telling it now.
 No, never.
 
 [01:33:20] Art Bell:  
-All right. So here we are at this. You're part of the Crystal City, and this being is not going in with you.
+All right.
+
+[01:33:20] Dannion Brinkley:  
+Never.
+
+[01:33:20] Art Bell:  
+So here we are at this. You're part of the Crystal City, and this being is not going in with you.
 
 [01:33:27] Dannion Brinkley:  
 Yeah, I'm expanding, Art. The the Dannion that is is is not anymore. It's I'm different. I'm like lost. I don't really know who I am, but I am so comfortable in. I feel so safe because my job had been done, and what I had to go through to get to this next phase of growing and expanding, and this being staying with me. I believe that the being merged with me, Art. I can never get this to be true to know this, but it disappeared because that I had taken a deep breath, and when I took the breath, the entrance lit up as though it was the energy was colors. You know, it was red, and I mean the color of it, the violet, then a hue of red.

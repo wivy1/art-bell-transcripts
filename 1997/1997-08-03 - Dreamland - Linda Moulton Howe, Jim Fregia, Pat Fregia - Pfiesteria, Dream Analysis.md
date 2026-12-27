@@ -1481,13 +1481,13 @@ Okay, because like I said, I try to open the door, but then the phone rings or s
 Right. So you need to program yourself and ask yourself to continue when you get to that spot and have your question ready when you open the door.
 
 [02:35:58] Caller 9:  
-Okay.
+Okay. Thanks a lot.
 
 [02:35:58] Pat Fregia:  
-For whoever inside the door. All
+For whoever inside the door.
 
 [02:36:00] Art Bell:  
-Right. Thank you very much. Here's one for you two by fax. Art and team, I've had this dream once or twice a year since I was a teen. I'm 43 now. In the beginning, it used to upset me terribly, but I've had it so many times, it's just now a curiosity. The places, situations are always different, but the theme, always the same. Dead bodies, usually hundreds of them, and somehow it's my responsibility to dispose of them. I never remember what caused the deaths, but I know that I don't want them found. Sometimes I stuff them in garbage bags, and put them in with the trash, in which case they break through the plastic bags. In a lot of dreams, I bury them, and they come to the surface, or someone inadvertently digs them up. Anyway, almost always they are discovered. Any thoughts?
+All right. Thank you very much. Here's one for you two by fax. Art and team, I've had this dream once or twice a year since I was a teen. I'm 43 now. In the beginning, it used to upset me terribly, but I've had it so many times, it's just now a curiosity. The places, situations are always different, but the theme, always the same. Dead bodies, usually hundreds of them, and somehow it's my responsibility to dispose of them. I never remember what caused the deaths, but I know that I don't want them found. Sometimes I stuff them in garbage bags, and put them in with the trash, in which case they break through the plastic bags. In a lot of dreams, I bury them, and they come to the surface, or someone inadvertently digs them up. Anyway, almost always they are discovered. Any thoughts?
 
 [02:36:54] Pat Fregia:  
 Yes, this is not an uncommon dream. This is another one of those dreams that you would be absolutely amazed.
