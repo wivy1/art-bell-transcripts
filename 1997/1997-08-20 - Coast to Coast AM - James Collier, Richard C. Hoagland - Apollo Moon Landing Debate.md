@@ -892,7 +892,7 @@ Well, tell, believe me, we had a budget of several million dollars for these sho
 Why didn't you tell us that?
 
 [01:11:06] Richard C. Hoagland:  
-And during Apollo Twelve, when Alan Bean pointed the TV camera at the sun, so we suddenly lost all live TV, now, which in hindsight I think is incredibly suspicious. We had to go for the four six hour space walk. You know the EVA with simulations that I designed at Bethpage.
+And during Apollo 12, when Alan Bean pointed the TV camera at the sun, so we suddenly lost all live TV, now, which in hindsight I think is incredibly suspicious. We had to go for the four six hour space walk. You know the EVA with simulations that I designed at Bethpage.
 
 [01:11:26] James Collier:  
 There's a famous picture of Alan Bean taken by Conrad or Conrad taken by Bean. That you see it everywhere. It's the astronaut in the suit. Yep, and what you see is the camera is mounted on their chest. But Art, if you have that picture, ever get to see it? It's in every book and it's in advertising. The camera is taken from two feet above the head of the astronaut, shooting down on his head. How did they do that?
@@ -1510,7 +1510,7 @@ Well, so what are we talking about here then? A fake gap between the Americans a
 Yeah, right. Well, here's the thing.
 
 [01:39:04] Richard C. Hoagland:  
-Well, Jim, then let me ask you this: Do you think that Ed White did the space walk from the Gemini capsule on Gemini four?
+Well, Jim, then let me ask you this: Do you think that Ed White did the space walk from the Gemini capsule on Gemini 4?
 
 [01:39:11] James Collier:  
 I don't know because I can't go any farther. But they're probably doing it now, so they probably figured it out. But in the space race of '65, which I'll get to later, and how this all started, I think the Russians fake that, and then the Americans took that clue, realizing they could do that and pull the wool over people's eyes, and therefore, by 1969, when they didn't have the technology to go to the moon, because I haven't even discussed the LEM yet, they said, "Hell, we're going to lose thirty billion dollars, and we're not going to do this." And the question is, Walter Cronkite and you had to have known that you knew it was faked in studios. You were a big science writer. The people at the Post and I-believe me-for people who have-I haven't even begun to give you the guns yet.
@@ -1815,10 +1815,10 @@ I know, but the soil they took soil samples. They hand pounded a core into the g
 And they had incredible difficulty pounding it in a few feet away in other places.
 
 [02:00:07] James Collier:  
-Then how? There's another question we're going to deal with, but that's geology. But let me go to something else here because that's going to be a debate. Those people who want to believe that a 10,000-pound down thrust engine holding up tons of metal on the moon isn't going to blow away a crater under the Apollo sixteen shot of it that's in everybody's book in their home that they can go look at
+Then how? There's another question we're going to deal with, but that's geology. But let me go to something else here because that's going to be a debate. Those people who want to believe that a 10,000-pound down thrust engine holding up tons of metal on the moon isn't going to blow away a crater under the Apollo 16 shot of it that's in everybody's book in their home that they can go look at
 
 [02:00:30] Richard C. Hoagland:  
-Crater on any of the missions. Look at Apollo eleven. Look at twelve. Look at fourteen. It didn't blow a crater, right? Huh?
+Crater on any of the missions. Look at Apollo 11. Look at 12. Look at 14. It didn't blow a crater, right? Huh?
 
 [02:00:38] James Collier:  
 Didn't? It never blew a crater.
@@ -2004,7 +2004,7 @@ No, no, just because he found something doesn't mean he did accurate measurement
 Maybe the military did the measurements.
 
 [02:16:08] Richard C. Hoagland:  
-They put it up on the Explorer One end. There were two. James, there were all kinds of spacecraft that we sent on sizzling lunar trajectories between 1958, when Explorer One went up, and 1968, when the first Apollo Eight went around the moon. Those spacecraft carried all kinds of measurement instruments to actually measure the belts, not theoretical profiles, but actual measurements at different times, different you know solar flare activity, et cetera. The fact that the radiation is high does not mean it was lethal. Now, here's the question I have for you. Okay. What is the ratio of cancer in the human population in the United States as a whole per hundred thousand?
+They put it up on the Explorer 1 end. There were two. James, there were all kinds of spacecraft that we sent on sizzling lunar trajectories between 1958, when Explorer 1 went up, and 1968, when the first Apollo 8 went around the moon. Those spacecraft carried all kinds of measurement instruments to actually measure the belts, not theoretical profiles, but actual measurements at different times, different you know solar flare activity, et cetera. The fact that the radiation is high does not mean it was lethal. Now, here's the question I have for you. Okay. What is the ratio of cancer in the human population in the United States as a whole per hundred thousand?
 
 [02:16:53] James Collier:  
 I don't know.
@@ -2238,7 +2238,7 @@ So how can you put out a 90-minute tape and not provide the best evidence?
 Wait, I'll give you what I've got. Believe me, this tape is just the beginning of my investigation. Because remember, I did it to send to NASA. So what I've got is the analysis. What I do have, and several of the things I do have, we've already talked about the shadows that obviously show you that keep altering themselves on the moon surface, and when they walk out from outside the LM, their shadow, the LM is one time its length, and they go to three, and then it goes to less than their leg. But that isn't the thing now.
 
 [02:30:12] Richard C. Hoagland:  
-When wait wait wait, we have already documented that NASA has a lot more footage than it's publicly admitting. There are 11, maybe 12, now copies of one Apollo ten frame, AS 4822, AS10-32-4822. 12 different versions, all masquerading under one frame number. That means if you use that rule of thumb, there's 12 times more film that we haven't seen. So when they put it out in various formats, I can see where they might get a bit confused. That proves is there's something weird going on. You know, Jim, look, you strike me, particularly when you wrote that first book, Vote Scam, as a pretty decent guy out for the truth. What I want to know is why not once this evening have you even raised the possibility that our model for this weirdness might be right, and that what you could be seeing is part of a bigger problem? I was, and the government went and found out something extraordinary, and because of people like Pat Robertson, remember how the show started?
+When wait wait wait, we have already documented that NASA has a lot more footage than it's publicly admitting. There are 11, maybe 12, now copies of one Apollo 10 frame, AS 4822, AS10-32-4822. 12 different versions, all masquerading under one frame number. That means if you use that rule of thumb, there's 12 times more film that we haven't seen. So when they put it out in various formats, I can see where they might get a bit confused. That proves is there's something weird going on. You know, Jim, look, you strike me, particularly when you wrote that first book, Vote Scam, as a pretty decent guy out for the truth. What I want to know is why not once this evening have you even raised the possibility that our model for this weirdness might be right, and that what you could be seeing is part of a bigger problem? I was, and the government went and found out something extraordinary, and because of people like Pat Robertson, remember how the show started?
 
 [02:31:14] James Collier:  
 Yeah.
@@ -2481,13 +2481,13 @@ That's exactly what they did say.
 What's the pay?
 
 [02:50:34] Richard C. Hoagland:  
-Jim, do you remember Apollo Nine?
+Jim, do you remember Apollo 9?
 
 [02:50:36] James Collier:  
 Yeah.
 
 [02:50:37] Richard C. Hoagland:  
-Well, Apollo Nine was the test of the lunar module in Earth orbit.
+Well, Apollo 9 was the test of the lunar module in Earth orbit.
 
 [02:50:39] James Collier:  
 I know, but they never flew it in a gravity sense. It didn't fly in gravity anywhere on the moon or here. And Richard, how did it move horizontal to the moon's surface? I've asked Grumman to show me any paperwork showing what type of jet propulsion moved it sidewards, and they don't have it.
@@ -2790,7 +2790,7 @@ I'm suspicious of his representation of that incident.
 Okay.
 
 [03:12:25] James Collier:  
-Well, I mean the public can hear it. They couldn't fit the rover into the side of the LEM that made Apollo fifteen, sixteen, and seventeen a total fraud because it was never there.
+Well, I mean the public can hear it. They couldn't fit the rover into the side of the LEM that made Apollo 15, 16, and 17 a total fraud because it was never there.
 
 [03:12:38] Richard C. Hoagland:  
 And Jim, you understand there were different LMs for different blocks.
@@ -2937,7 +2937,7 @@ I got your video. Please don't. All right,
 Let Richard get his website business out of the way. Go ahead. Go ahead.
 
 [03:17:11] Richard C. Hoagland:  
-On our website tonight, I had Keith put up stills Apollo Ten footage of Earthrise seen over Mare Smythii during the Apollo Ten May 1969 mission. It is the most astonishing sequence of video, frankly, that I have found in the entire Apollo sequence. It shows an Earth rising over an airless body, visibly distorted, becoming less so as it rises higher, exactly as the Moon appears distorted when it sets or rises behind the atmosphere of the Earth. The problem is, it isn't symmetrically distorted. It is asymmetrically distorted. It is geometrically being refracted. The light is being bent, I've got several sets of images up tonight on the website, which is available through Art Bell's website because there's a link showing this detailed time lapse footage taken by the 60-millimeter DAC camera that was mounted in the window of the lunar module. If we never went to the moon, James, how did that sequence of photographs get back to Earth?
+On our website tonight, I had Keith put up stills Apollo 10 footage of Earthrise seen over Mare Smythii during the Apollo 10 May 1969 mission. It is the most astonishing sequence of video, frankly, that I have found in the entire Apollo sequence. It shows an Earth rising over an airless body, visibly distorted, becoming less so as it rises higher, exactly as the Moon appears distorted when it sets or rises behind the atmosphere of the Earth. The problem is, it isn't symmetrically distorted. It is asymmetrically distorted. It is geometrically being refracted. The light is being bent, I've got several sets of images up tonight on the website, which is available through Art Bell's website because there's a link showing this detailed time lapse footage taken by the 60-millimeter DAC camera that was mounted in the window of the lunar module. If we never went to the moon, James, how did that sequence of photographs get back to Earth?
 
 [03:18:21] Art Bell:  
 And the answer is

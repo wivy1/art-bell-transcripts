@@ -199,7 +199,7 @@ It's we've been very close to the CEV Crew Exploration Vehicle and Crew Launch V
 Well, that's going to be one hell of a window of opportunity for you, isn't it?
 
 [00:27:37] Robert Bigelow:  
-Well, there is a wild card to that. The wild - one of the wild cards, at least - there might be more than one, but one wild card is what SpaceX might do, and over in El Segundo, with Elon Musk, runs that company. He's trying to perfect the Falcon One, and he's starting to initiate a second launch in a few months, in November, and he wants to work his way up to larger launch vehicles. Now, if he succeeds, he could wind up being this country's answer to competitive launch, expendable launch vehicles, and possibly a transportation system that might be competitive to what Russia and other countries are going to have.
+Well, there is a wild card to that. The wild - one of the wild cards, at least - there might be more than one, but one wild card is what SpaceX might do, and over in El Segundo, with Elon Musk, runs that company. He's trying to perfect the Falcon 1, and he's starting to initiate a second launch in a few months, in November, and he wants to work his way up to larger launch vehicles. Now, if he succeeds, he could wind up being this country's answer to competitive launch, expendable launch vehicles, and possibly a transportation system that might be competitive to what Russia and other countries are going to have.
 
 [00:28:24] Art Bell:  
 Are you in close communication with him?

@@ -164,7 +164,7 @@ We are. The other thing that's happened that was good is some of our friends the
 All right, Richard C. Hoagland, a frequent guest on my program, has made some incredible statements about artificial structures, crystalline or glass-like, on the moon. And interestingly, in your material here, it talks about Russian analysis of space probe discovered artificial structures on the moon. Same thing. Richard talks about what do the Russians claim they have found?
 
 [00:15:45] Sheila Ostrander:  
-Well, these are really, really fascinating. We were able to get this material out. Some of it is from the Soviet probe Luna Nine that landed at the Ocean of Storms,
+Well, these are really, really fascinating. We were able to get this material out. Some of it is from the Soviet probe Luna 9 that landed at the Ocean of Storms,
 
 [00:15:55] Art Bell:  
 Yes,

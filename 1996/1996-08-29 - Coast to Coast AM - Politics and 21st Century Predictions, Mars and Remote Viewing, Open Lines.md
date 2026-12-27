@@ -2038,7 +2038,7 @@ Really?
 The FBI find kinetic evidence of an explosion, but not really any chemical evidence of an explosive. The a meteor about the size of a baseball, by the time it gets to 13,000 feet where the airplane is, is reduced to the size of a golf ball and surrounded by a-
 
 [02:11:11] Art Bell:  
-Oh no! A meteor. Look, a meteor would definitely do it. I wouldn't begin to argue with you on that. But the odds of a meteor hitting a seven hundred and forty-seven in flight probably are pretty high.
+Oh no! A meteor. Look, a meteor would definitely do it. I wouldn't begin to argue with you on that. But the odds of a meteor hitting a 747 in flight probably are pretty high.
 
 [02:11:23] Caller 41 (Lauren):  
 It's not statistically. It's a very low probability, but it's not a zero probability. A zero probability be like somebody in L.A. with a slingshot. Would be zero.

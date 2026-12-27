@@ -1832,7 +1832,7 @@ Well, I was going to say From the Earth to the Moon. They didn't get as technica
 You know, I actually saw the first one, and then something happened, and I forgot to tape it or look at it every Sunday because you know life goes on.
 
 [02:06:03] Art Bell:  
-Okay, well they give one segment to Apollo thirteen, but they were very light on the technical side of things.
+Okay, well they give one segment to Apollo 13, but they were very light on the technical side of things.
 
 [02:06:12] Richard C. Hoagland:  
 Okay, on the way home, remember, they've turned everything off, and they've got their trajectory lined up, so they're going to enter the ocean or enter the atmosphere over the Pacific Ocean, and hopefully things work right. Right. They detected a mysterious shallowing of the trajectory. Remember that?
