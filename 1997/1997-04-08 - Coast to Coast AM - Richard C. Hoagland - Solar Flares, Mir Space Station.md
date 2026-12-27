@@ -434,7 +434,7 @@ We all know, we know exactly what's going to happen. You have a huge blob of ele
 Okay.
 
 [00:18:30] Richard C. Hoagland:  
-Back when Van Allen put up the first measurement gadget on Explorer One back in 1958 in January, our first satellite in Earth orbit, back when NASA was just just an infant.
+Back when Van Allen put up the first measurement gadget on Explorer 1 back in 1958 in January, our first satellite in Earth orbit, back when NASA was just just an infant.
 
 [00:18:42] Art Bell:  
 Right.

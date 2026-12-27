@@ -2440,7 +2440,7 @@ That's exactly right.
 Yeah.
 
 [02:02:40] Richard C. Hoagland:  
-There is a caption on it. It says NASA-LRC-3, meaning NASA Langley Research Center, which was the management agency within NASA that ran the Lunar Orbiter program, and number three refers to Lunar Orbiter Three mission.
+There is a caption on it. It says NASA-LRC-3, meaning NASA Langley Research Center, which was the management agency within NASA that ran the Lunar Orbiter program, and number three refers to Lunar Orbiter 3 mission.
 
 [02:02:55] Art Bell:  
 Okay, so that's there, Richard. We have to pause here. It's the

@@ -944,7 +944,7 @@ So we sent three astronauts, John Young, Tom Stafford, and Gene Cernan, in their
 So you're saying, why do a recon? Why not give them the fuel and do it on that mission?
 
 [01:14:06] Richard C. Hoagland:  
-Exactly. And if they don't, if they can't make it, if they get down to the what was called Highgate, where they pitched over and saw the landing site, if something happens, they fire the ascent stage. They come on back. They rendezvous. They come home, and you try again with eleven.
+Exactly. And if they don't, if they can't make it, if they get down to the what was called Highgate, where they pitched over and saw the landing site, if something happens, they fire the ascent stage. They come on back. They rendezvous. They come home, and you try again with 11.
 
 [01:14:19] Art Bell:  
 So what's the answer? Why not do it then?
@@ -1499,13 +1499,13 @@ All of the landing sites now on the moon, it turns out, are part of this Orion p
 Okay.
 
 [01:44:47] Richard C. Hoagland:  
-So twelve and eleven are connected. It turns out that if you were standing at the twelve site at the moment, eleven lands. Remember, twelve is several hundred miles to the west.
+So 12 and 11 are connected. It turns out that if you were standing at the 12 site at the moment, 11 lands. Remember, 12 is several hundred miles to the west.
 
 [01:44:59] Art Bell:  
 Yes.
 
 [01:44:59] Richard C. Hoagland:  
-In darkness. The only thing that's at the twelve site is Little Surveyor Three. Remember Surveyor Three?
+In darkness. The only thing that's at the 12 site is Little Surveyor 3. Remember Surveyor 3?
 
 [01:45:07] Art Bell:  
 I do.
