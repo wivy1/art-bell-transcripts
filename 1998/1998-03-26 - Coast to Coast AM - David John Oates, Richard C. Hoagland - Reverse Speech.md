@@ -1383,11 +1383,23 @@ Richard?
 [01:29:32] Richard C. Hoagland:  
 I didn't understand the question.
 
-[01:29:33] Art Bell:  
-Is her the goddess?
+[01:29:33] David John Oates:  
+Is the
+
+[01:29:34] Art Bell:  
+You-
+
+[01:29:34] David John Oates:  
+"Her" the goddess?
 
 [01:29:36] Richard C. Hoagland:  
-Yeah, her is the goddess. Is Isis, which was Sirius,
+Yeah, "her"
+
+[01:29:37] Art Bell:  
+Thank you.
+
+[01:29:37] Richard C. Hoagland:  
+Is the goddess. Is Isis, which was Sirius,
 
 [01:29:40] Art Bell:  
 Thank you,

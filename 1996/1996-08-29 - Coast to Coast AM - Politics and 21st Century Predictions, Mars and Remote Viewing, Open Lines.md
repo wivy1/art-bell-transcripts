@@ -1596,7 +1596,19 @@ I'm going to tell you why because people nowadays love scandal. They love to rea
 In other words, they're afraid that if Bob Dole gets in there, there will be no scandal. It'll be a quiet, boring four years. But if we reelect Clinton, there will be constant sex scandals and who knows what all over the next four years. And the press loves it. Well, you know, you're really right. And yesterday's press coverage proves it because it's like even the press was bored with the convention until yesterday. And man, when this scandal broke, they all lit their faces lit up. It's like we've got something finally. Man, this is going to be fun. And they got every Democrat operative they could in there and beat them over the head with it and watched what happened just for the fun of it. It's like blood sport.
 
 [01:46:34] Caller 32 (Scott):  
-That's it exactly. And Clinton, you know, another thing about him too. He's like a used car salesman. You put a Herb Tarlie suit on him, he'll sell you the Yugo, but the Yugo won't make it over the bridge.
+That's it exactly.
+
+[01:46:36] Art Bell:  
+Yeah.
+
+[01:46:36] Caller 32 (Scott):  
+And Clinton,
+
+[01:46:37] Art Bell:  
+Yeah.
+
+[01:46:37] Caller 32 (Scott):  
+You know, another thing about him too. He's like a used car salesman. You put a Herb Tarlek suit on him, he'll sell you the Yugo, but the Yugo won't make it over the bridge.
 
 [01:46:46] Art Bell:  
 I-
