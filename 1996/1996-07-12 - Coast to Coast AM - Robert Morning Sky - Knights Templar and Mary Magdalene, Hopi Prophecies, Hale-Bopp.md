@@ -901,31 +901,34 @@ Right. Go ahead, Robert.
 In response to the last comments about the Muslim religion and some of the basic tenets that he's proposing, I am familiar with them and agree with them, not from a religious connotation, but again from the research. In going back to the question on the protocols of Zion, I am familiar with the writings. My research, and again, not wanting to, all right, listen to me, not wanting to upset anyone, my research does not show that the protocols are true. They're not real. They seem to have been fabricated in a deliberate effort to discredit the Jewish people. And so, I'm familiar with them. I think that there may be some things in there that are accurate. However, I find in general they seem to be inflammatory. Listen to me again, but I don't I don't support the protocols as being an accurate and a true document. On the other hand, as I said, there may be a couple of things in there that that seem to be quite accurate.
 
 [01:20:59] Art Bell:  
-Your career, as you have known it, is over. I know that. Yeah. Yeah. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
+Mm-hmm. Your career, as you have known it, is over, isn't it?
+
+[01:21:02] Robert Morning Sky:  
+I know that, yeah.
+
+[01:21:03] Art Bell:  
+Yeah. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [01:21:08] Caller 11 (Joe):  
 Great. Art, I really appreciate your show. This one is a. Oh well, I don't know what it is, but it's really something.
 
 [01:21:15] Art Bell:  
-Yeah. It
+Yeah. It is.
 
 [01:21:16] Caller 11 (Joe):  
-Is. Mister Morning Sky, I'm a Christian man. This is Joe in Conroe, Texas, by the way.
+Mister Morning Sky, I'm a Christian man. This is Joe in Conroe, Texas, by the way.
 
 [01:21:21] Art Bell:  
 Yes, sir.
 
 [01:21:22] Caller 11 (Joe):  
-And I am trying very valiantly to practice Christian tolerance here of your views and your research. And I would have to say that even though I know you said it in the context of what your reply would be if you were asked to renounce your belief under torture,
+And I am trying very valiantly to practice Christian tolerance here of your views and your research. And I would have to say that even though I know you said it in the context of what your reply would be if you were asked to renounce your beliefs under torture,
 
 [01:21:41] Art Bell:  
-I believe I believe I was extracting his intestines.
+I believe I was extracting his intestines.
 
 [01:21:44] Caller 11 (Joe):  
 Right.
-
-[01:21:45] Caller 11 (Joe):  
-Right,
 
 [01:21:45] Art Bell:  
 Yeah,

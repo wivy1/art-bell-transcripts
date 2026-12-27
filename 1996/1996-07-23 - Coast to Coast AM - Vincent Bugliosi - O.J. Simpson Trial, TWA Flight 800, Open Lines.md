@@ -2196,16 +2196,46 @@ You know what I would say so far, sir?
 Mm-hmm.
 
 [02:37:23] Art Bell:  
-Satellites have to be focused. In other words, they can yeah, they can read license plates, but they've got to be looking at something. They don't see everything at once. You've got to point them a certain direction.
+Satellites have to be focused. In other words, they can yeah, they can read license plates, but they've got to be looking at something. They don't see everything at once. You've got to
+
+[02:37:32] Caller 26:  
+They wouldn't
+
+[02:37:33] Art Bell:  
+point them a certain direction.
 
 [02:37:33] Caller 26:  
-Field it or have a heat scanner.
+feel the- or have a heat scanner?
 
 [02:37:35] Art Bell:  
-No, they are not all seeing. Satellites have to be told to look in a certain place. What I'm beginning to have a problem with here is the way the information is being disseminated about this? It's beginning to smell bad.
+No, they are not all seeing.
+
+[02:37:38] Caller 26:  
+Yeah.
+
+[02:37:38] Art Bell:  
+Satellites have to be told to look in a certain place. What I'm beginning to have a problem with here is the way the information is being disseminated about this? It's beginning to smell bad.
 
 [02:37:50] Caller 26:  
-Oh yeah, well they said they found a fuselage, and now they're like, no, it wasn't there. On ABC News, I believe the report was the lady saying that they told her they located her relative's body, and then they told her that was a mistake, and she wound up calling somebody to tell them about it. Yeah. But and then on the other side, I have another comment for your upcoming Russia trip. Sure. Heard this either on ABC News or else the other news station I listen to in town in L.A. Here.
+Oh yeah, well they said they found a fuselage, and now they're like, no, it wasn't there. On ABC News, I believe the report was the lady saying that they told her they located her relative's body, and then they told her
+
+[02:38:03] Art Bell:  
+Yeah.
+
+[02:38:03] Caller 26:  
+that was a mistake, and she wound up calling somebody to tell them about it.
+
+[02:38:06] Art Bell:  
+Yeah.
+
+[02:38:06] Caller 26:  
+But- and then on the other side, I have another comment for your upcoming Russia trip.
+
+[02:38:11] Art Bell:  
+Sure.
+
+[02:38:12] Caller 26:  
+Heard this either on ABC News or else the other news station I listen to in town in L.A. here.
 
 [02:38:16] Art Bell:  
 Yes.
@@ -2217,16 +2247,22 @@ They talked about two Russians that were arrested because they supposedly were s
 Oh my God!
 
 [02:38:29] Caller 26:  
-They arrested the two because they don't know whether they're connected with the murder that took place at their
+And they-
+
+[02:38:31] Art Bell:  
+Thanks a lot.
+
+[02:38:31] Caller 26:  
+They arrested the two because they don't know whether they're connected with the murder that took place at their apartments or whatever.
 
 [02:38:34] Art Bell:  
-apartments. That's great. Look, I'll take a snack.
+That's great. Well, look, I'll take a snack.
 
 [02:38:37] Caller 26:  
 Yeah, don't eat the almost like hot dogs on the streets in New York.
 
 [02:38:41] Art Bell:  
-Well, I thanks for the call.
+Well, I- thanks for the call, sir.
 
 [02:38:43] Caller 26:  
 Have a good trip.

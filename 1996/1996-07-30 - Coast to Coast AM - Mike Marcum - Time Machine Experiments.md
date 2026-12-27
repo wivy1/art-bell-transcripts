@@ -1477,10 +1477,16 @@ Hi.
 Hi. Where are you, sir?
 
 [00:53:19] Caller 1 (Tony):  
-I'm. This is Tony. I'm in Issaquah, and let's not come
+I'm- This is Tony. I'm in Issaquah. I'm listening on KOMO.
 
 [00:53:23] Art Bell:  
-On. Okay. Seattle. Yes, sir.
+Okay.
+
+[00:53:25] Caller 1 (Tony):  
+Seattle.
+
+[00:53:26] Art Bell:  
+Yes, sir.
 
 [00:53:27] Caller 1 (Tony):  
 What was the name of the guy in Springfield, Oregon, who's doing it too?
@@ -2057,10 +2063,10 @@ Okay, Art. If you would, at the end of the hour, play Louis Armstrong.
 Yeah, yeah, yeah. It might fit. It might fit. West of the Rockies, you're on the air. Hello.
 
 [01:12:38] Caller 7 (Rick):  
-Hi, Art. This is Rick from the Monte K K O M O in Seattle.
+Hi, Art. This is Rick from the mighty K-O-M-O in Seattle.
 
 [01:12:42] Art Bell:  
-Come on, Seattle. Yes, sir.
+KOMO in Seattle. Yes, sir.
 
 [01:12:44] Caller 7 (Rick):  
 Yes, sir. I would like to ask the madman three questions. One of them was it an aluminum screw that he threw through the?
@@ -2069,10 +2075,10 @@ Yes, sir. I would like to ask the madman three questions. One of them was it an 
 Huh.
 
 [01:12:53] Mike Marcum:  
-Actually, heck, no. Yeah, the heck, the electromagnet says probably steel. It was not a sheet metal screw of any kind, man.
+Actually, heck, no. Yeah, the heck, it stuck to a magnet, so it's probably steel.
 
-[01:13:04] Caller 7 (Rick):  
-Okay, well the second question is, as you said that time-wise, could you reverse as far as the DC current? Could you reverse the magnetic field? And somehow, if this worked, go back in time. Would that be the?
+[01:13:01] Caller 7 (Rick):  
+It was not a sheet metal screw of any kind then, huh? Okay, well the second question is, as you said that time-wise, could you reverse as far as the DC current? Could you reverse the magnetic field? And somehow, if this worked, go back in time. Would that be the?
 
 [01:13:19] Mike Marcum:  
 That's I think. Well, that's a possibility. It's one we'll be working on. Find out what controls what. Like putting messing

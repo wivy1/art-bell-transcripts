@@ -1360,10 +1360,10 @@ I recall.
 Yeah, same thing.
 
 [02:04:15] Art Bell:  
-Listen, we are at the top of the hour. You want to? There's a million calls here. Sure, sure. I'll
+Listen, we are at the top of the hour. You want to- There's a million calls here.
 
-[02:04:20] Dr. Rod Lewis:  
-Be happy to field some calls.
+[02:04:19] Dr. Rod Lewis:  
+Sure. Sure, I'll be happy to field some calls.
 
 [02:04:21] Art Bell:  
 All right, good. Let's field some calls then. Coming up next, we'll get more into the telephone. So stay right where you are. It is a fascinating area, no question about it. My guest is Dr. Rod Lewis from Houston, and I guess it's just one of those kinds of nights. That's why they call it open line, unscreened, spontaneous talk radio. We'll be right back.

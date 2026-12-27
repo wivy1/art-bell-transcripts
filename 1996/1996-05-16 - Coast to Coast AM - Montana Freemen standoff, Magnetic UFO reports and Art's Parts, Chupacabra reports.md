@@ -1158,13 +1158,19 @@ I was in. I never got an answer. I was in Moscow last April of '95.
 Uh huh.
 
 [01:30:58] Caller 19 (John):  
-And my advice is, the run from St. Pete to Moscow. Yeah. Do not fly
+And my advice is, the run from St. Pete to Moscow.
+
+[01:31:03] Art Bell:  
+Yeah.
+
+[01:31:03] Caller 19 (John):  
+Do not fly Aeroflot.
 
 [01:31:05] Art Bell:  
-Aeroflot. Yeah, I've heard
+Yeah, I've heard that.
 
 [01:31:05] Caller 19 (John):  
-That. Do not travel alone. Other than that, it's cool. You'll love it.
+And do not travel alone. Other than that, it's cool. You'll love it.
 
 [01:31:09] Art Bell:  
 Yeah, I'm bound and determined. You know, St. Petersburg is the safe and pretty place to go. But while I'm there, I really want to see Moscow, and so I'm going to go.
@@ -1173,22 +1179,22 @@ Yeah, I'm bound and determined. You know, St. Petersburg is the safe and pretty 
 Well, on April 10th last year, I was in Lenin's tomb looking at Lenin.
 
 [01:31:24] Art Bell:  
-Is that right? It's
+Is that right?
 
 [01:31:25] Caller 19 (John):  
-A once in a lifetime. I've been in 19 countries. You will not regret it. But don't travel alone. Don't travel alone at night. And don't fly Aeroflot.
+It's a once in a lifetime. I've been in 19 countries. You will not regret it. But don't travel alone. Don't travel alone at night. And don't fly Aeroflot.
 
 [01:31:35] Art Bell:  
 How did Lenin seem to you?
 
 [01:31:37] Caller 19 (John):  
-Stuffed. They don't really let you look to keep the line moving, you know.
+Stuffed. They don't really let you look. They keep the line moving, you know.
 
 [01:31:43] Art Bell:  
-Yeah, sure. But the good
+Yeah, I'm sure they do.
 
 [01:31:44] Caller 19 (John):  
-News is he's still he's still stuffed.
+But the good news is he's still he's still stuffed.
 
 [01:31:46] Art Bell:  
 All right, sir. Thank you. Still stuffed. Yeah. I don't know why I want to do that, and I know that it is a little bit dangerous. I've heard a lot about Moscow, but I really do want to see it. It's kind of an option from St. Petersburg, one day, and yeah, you only live once. Play hard, right? West of the Rockies, you're on the air.
@@ -1293,7 +1299,19 @@ Well, what I think is that them is us.
 Uh-huh.
 
 [01:35:00] Art Bell:  
-In other words, I listen to people busily being paranoid, cynical, anti-government, blaming everything on the government when the majority of the blame rests with the image in the mirror. Actually, in other words, the government may be a bit rascally and may do things that ought not do. I'm not saying it doesn't, but most of what it does, it does in response to what we're doing.
+In other words, I listen to people busily being paranoid, cynical, anti-government, blaming everything on the government
+
+[01:35:10] Caller 21 (Tom):  
+Uh-huh.
+
+[01:35:10] Art Bell:  
+when the majority of the blame rests with the image in the mirror, actually. In other words, the government may be a bit rascally and may do things it ought not do.
+
+[01:35:21] Caller 21 (Tom):  
+Mm.
+
+[01:35:21] Art Bell:  
+I'm not saying it doesn't, but most of what it does, it does in response to what we're doing.
 
 [01:35:26] Caller 21 (Tom):  
 Yeah, I agree. I think it is up to us to better this world in whatever way we can, and each person,
