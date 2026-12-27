@@ -1026,7 +1026,7 @@ So I said, "Oh God!" I mean, I said, "I don't care about this ritual. I got to y
 Oh my God!
 
 [01:23:32] Caller 12 (Zach):  
-And I blow, of course, I blow that out. And as soon as I come back, I'm panicking. My friend comes up the stairs and said, "The ritual is over." And I tell him everything that I, you know, I just told you. And he says, "Well, to begin the ritual, I have to summon the energies from the east. So that's why the fire might have jumped, and then I banished them to the west, and that's why it jumped again. And I said, well, what about the South?" And he said, "Well, what do you mean?" And I said, "Well, it pinged several times, and it did it throughout the half hour. So you're doing the ritual." And he said, "Well, I have no idea why it did that."
+And I blow, of course, I blow that out. And as soon as I come back, I'm panicking. My friend comes up the stairs and said, "The ritual is over." And I tell him everything that I, you know, I just told you. And he says, "Well, to begin the ritual, I have to summon the energies from the east. So that's why the fire might have jumped, and then I banished them to the west, and that's why it jumped again." And I said, "well, what about the South?" And he said, "Well, what do you mean?" And I said, "Well, it pinged several times, and it did it throughout the half hour. So you're doing the ritual." And he said, "Well, I have no idea why it did that."
 
 [01:24:13] Art Bell:  
 Oh, that's weird stuff. I guess lucky that everything didn't burn.

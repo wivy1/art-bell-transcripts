@@ -525,7 +525,7 @@ I did. And NASA. This is how I approach them. It's a little funny story. I just 
 Right.
 
 [00:53:06] Tess Gerritsen:  
-So he said, "What goes on in your book? What happens?" And I had to admit that just about all the astronauts die aboard ISS. And he said, "That doesn't sound too good." I said, and also a shuttle crashes and everybody dies aboard that. He said, Why should I help you?
+So he said, "What goes on in your book? What happens?" And I had to admit that just about all the astronauts die aboard ISS. And he said, "That doesn't sound too good." I said, "and also a shuttle crashes and everybody dies aboard that." He said, "Why should I help you?"
 
 [00:53:22] Art Bell:  
 Yes.

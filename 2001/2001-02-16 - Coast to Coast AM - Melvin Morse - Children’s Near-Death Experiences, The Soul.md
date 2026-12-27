@@ -2039,7 +2039,7 @@ And she was resuscitated. So I asked her what she remembered about the time she 
 Yes.
 
 [02:22:24] Melvin Morse:  
-And she says to me, she doesn't remember anything except she said suddenly I remember that the you were asking for that crash cart thing and the nurses were bringing it to you. She said, and then you did something to me. And she said, suddenly I saw my grandmother, and I was just so shocked to see her. And her grandmother, of course, had died. And then she says to me, and then I was back, and that was her whole experience. And I said to her, Well, what do you mean by that? You were back, and she clenched her fingers in frustration and pounded them on her knees, and she said, "That's what I've been trying to figure out."
+And she says to me, she doesn't remember anything except she said suddenly I remember that the you were asking for that crash cart thing and the nurses were bringing it to you. She said, and then you did something to me. And she said, suddenly I saw my grandmother, and I was just so shocked to see her. And her grandmother, of course, had died. And then she says to me, "and then I was back," and that was her whole experience. And I said to her, "Well, what do you mean by that? You were back," and she clenched her fingers in frustration and pounded them on her knees, and she said, "That's what I've been trying to figure out."
 
 [02:23:03] Art Bell:  
 Oh.

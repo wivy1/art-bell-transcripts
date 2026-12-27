@@ -393,7 +393,7 @@ Yeah, yeah. So in '77, I'm not, you know, let me see, '77, and he was born in '3
 That's fine.
 
 [00:40:04] Caller 1 (Kate):  
-So anyway, during the course of the time that I was there, I only saw him maybe a dozen times, and what bothered me was the fact that he seemed like a very nice fellow, but there was something within his very being that he was fearful of. He did not want to speak of what he was doing. I asked him, well, you know, what do you do here? And he said, "Oh, I, you know, do this and that." But it wasn't happiness that he, you know, liked his job. He was very just fearful. You could tell that there was something going on that he didn't want to be a part of.
+So anyway, during the course of the time that I was there, I only saw him maybe a dozen times, and what bothered me was the fact that he seemed like a very nice fellow, but there was something within his very being that he was fearful of. He did not want to speak of what he was doing. I asked him, "well, you know, what do you do here?" And he said, "Oh, I, you know, do this and that." But it wasn't happiness that he, you know, liked his job. He was very just fearful. You could tell that there was something going on that he didn't want to be a part of.
 
 [00:40:47] Art Bell:  
 Did you find out what that was?
