@@ -572,7 +572,7 @@ I would say it's the topic.
 The topic.
 
 [00:54:52] Douglas Mulhall:  
-It's the. It's not like a topic. It's the topic. the The United States government is pouring billions of dollars into it. Most universities, major universities in the United States, are working very, very seriously on nanotechnology. In every state in the United States now, there are universities that are working on nanotechnology. Plus, it's happening in China. It's happening in Europe. It's happening all over the world. It's. It's not certainly not confined to the United States. And in fact, the United States is behind on a number of these technologies compared to, for example, the Germans and you know some other countries.
+It's the. It's not like a topic. It's the topic. The United States government is pouring billions of dollars into it. Most universities, major universities in the United States, are working very, very seriously on nanotechnology. In every state in the United States now, there are universities that are working on nanotechnology. Plus, it's happening in China. It's happening in Europe. It's happening all over the world. It's. It's not certainly not confined to the United States. And in fact, the United States is behind on a number of these technologies compared to, for example, the Germans and you know some other countries.
 
 [00:55:33] Art Bell:  
 Isn't this ultimately, when you look out, I don't know. You tell me how many years, but it's going to at some point utterly transform our lives, the way we live them, and everything that is around us. I mean, literally everything is going to be transformed by this. Ultimately, is it that strong, or is that too strong?

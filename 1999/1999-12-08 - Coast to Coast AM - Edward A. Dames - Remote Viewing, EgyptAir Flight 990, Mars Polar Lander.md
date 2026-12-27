@@ -1303,7 +1303,7 @@ Correct.
 Have you had any recent information on that project?
 
 [01:35:58] Edward A. Dames:  
-Yes and no. The no that the time is just not right. We're not going to be able to induce contact, and we're just going to have to wait. The the yes is something unexpected.
+Yes and no. The no that the time is just not right. We're not going to be able to induce contact, and we're just going to have to wait. The yes is something unexpected.
 
 [01:36:16] Caller 5 (Dan):  
 Okay. Secondly, do you get a sense of a magnetic pole shift in the near future?
