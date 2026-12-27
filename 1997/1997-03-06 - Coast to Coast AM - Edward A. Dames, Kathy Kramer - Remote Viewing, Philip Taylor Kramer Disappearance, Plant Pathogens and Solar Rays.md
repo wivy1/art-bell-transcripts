@@ -68,10 +68,10 @@ That's right.
 That's amazing. Ah, really is amazing.
 
 [00:08:09] Kathy Kramer:  
-We had calls from Canada. We had calls from all over the United States, and yeah, we had a lot of people call. All
+We had calls from Canada. We had calls from all over the United States, and yeah, we had a lot of people call.
 
 [00:08:18] Art Bell:  
-Right. Well, I wish that the news, Kathy, was better. And I understand. I hear your coughing. I know you got the flu on top of everything else. So I'm gonna put you back on hold for a second, Kath, and bring Ed Dames on so that everybody understands what it is they're about to hear. So sit tight for just a minute. Ed, are you there?
+All right. Well, I wish that the news, Kathy, was better. And I understand. I hear your coughing. I know you got the flu on top of everything else. So I'm gonna put you back on hold for a second, Kath, and bring Ed Dames on so that everybody understands what it is they're about to hear. So sit tight for just a minute. Ed, are you there?
 
 [00:08:39] Edward A. Dames:  
 I'm here.
@@ -124,22 +124,22 @@ Well, it's ongoing. What we do first is ascertain whether or not the target is d
 All right, I take it then. The details beyond that get significantly more difficult because you're looking and trying to identify a physical area.
 
 [00:16:47] Edward A. Dames:  
-Some some of the details are not that difficult, but the locational data, if we're dealing with a homogeneous area, yes, it can be quite difficult. That was the case when we did work for the FBI in the Unabomber. There is another set of individuals that are involved in the Unabomber cases, as I've mentioned, and locating them in a city in the Midwest was very difficult because there's very many cities that are homogeneous in nature. They all look and feel the same, and it took a matter of a few weeks to locate the other individuals. It's the same with the Kramer case. We're dealing with a site, a burial site, and now we are dealing with a murder. So it's
+Some some of the details are not that difficult, but the locational data, if we're dealing with a homogeneous area, yes, it can be quite difficult. That was the case when we did work for the FBI in the Unabomber. There is another set of individuals that are involved in the Unabomber cases, as I've mentioned, and locating them in a city in the Midwest was very difficult because there's very many cities that are homogeneous in nature. They all look and feel the same, and it took a matter of a few weeks to locate the other individuals. It's the same with the Kramer case. We're dealing with a site, a burial site, and now we are dealing with a murder. So it's-
 
 [00:17:28] Art Bell:  
-Our was this the Taylor case more or less difficult than other missing persons that you've had to go look for or have gone look to look for?
+Was this, the Taylor case, more or less difficult than other missing persons that you've had to go look for or have gone to look for?
 
 [00:17:39] Edward A. Dames:  
 It's about the same.
 
 [00:17:40] Art Bell:  
-About the
+About the same.
 
-[00:17:42] Edward A. Dames:  
-Same. The grave site is. All
+[00:17:41] Edward A. Dames:  
+About the same. The grave site is-
 
 [00:17:43] Art Bell:  
-Right, hold that information, Ed. We're at the bottom of the hour, and when I come back, I want to bring you both on the line. All right?
+All right, hold that information, Ed. We're at the bottom of the hour, and when I come back, I want to bring you both on the line. All right?
 
 [00:17:49] Edward A. Dames:  
 Okay.
@@ -796,13 +796,31 @@ Is we bracket the target using landmarks, and the landmarks don't have to be emo
 So in other words, the audience needs to understand there is not some magic date that suddenly drifts in front of your eyes. That is not the way it's done.
 
 [01:28:37] Edward A. Dames:  
-No. Now psychics can sometimes, natural psychics will sometimes have that occur to them, but we are not psychics. We're remote viewers. So now we get into how we will pinpoint a specific day and hour. We've got to use a physical reference point because the abstract ideas have no tangible value. It's very and we don't know where we are in time without referencing to something tangible. So For instance, the idea of calendrical time, March 8th, 1997, has no meaning in the collective unconscious. So we've got to look at physical reference points. So, the best way to do that is to use an orrery, and an orrery is an ancient began as a medieval astrolabe. You remember those brass devices that were white clockworks that showed, in a Copernican sense, the position of the heavenly bodies. Well, there are modern day components software that show the positions of the heavenly bodies on two dimensions on your computer screen.
+No. Now psychics can sometimes, natural psychics will sometimes have that occur to them, but we are not psychics. We're remote viewers. So now we get into how we will pinpoint a specific day and hour. We've got to use a physical reference point because the abstract ideas have no tangible value. It's very and we don't know where we are in time without referencing to something tangible. So For instance, the idea of calendrical time, March 8th, 1997, has no meaning in the collective unconscious. So we've got to look at physical reference points. So, the best way to do that is to use an orrery, and an orrery is an ancient began as a medieval astrolabe. You remember those brass devices that were white clockworks that showed, in a Copernican sense-
+
+[01:29:30] Art Bell:  
+Yes.
+
+[01:29:30] Edward A. Dames:  
+The position of the heavenly bodies.
+
+[01:29:33] Art Bell:  
+Yes.
+
+[01:29:33] Edward A. Dames:  
+Well, there are modern day components software that show the positions of the heavenly bodies on two dimensions on your computer screen.
 
 [01:29:41] Art Bell:  
 Sure.
 
 [01:29:41] Edward A. Dames:  
-So what we do as remote viewers is, once we lock on to an event and we're not sure where we are in time, we go into a higher stage in an advanced tool and we sketch the relative positions of planets vis a vis our star, the sun. Oh, fascinating! And then we go further. We sketch on that particular time when this event is occurring the phase of the moon and its position in the sky and so on. And by using physical reference points like that, we can extrapolate, we can interpolate the hour and the day.
+So what we do as remote viewers is, once we lock on to an event and we're not sure where we are in time, we go into a higher stage in an advanced tool and we sketch the relative positions of planets vis-a-vis our star, the sun.
+
+[01:29:57] Art Bell:  
+Oh, fascinating!
+
+[01:29:58] Edward A. Dames:  
+And then we go further. We sketch on that particular time when this event is occurring the phase of the moon and its position in the sky and so on. And by using physical reference points like that, we can extrapolate, we can interpolate the hour and the day.
 
 [01:30:16] Art Bell:  
 Oh, so you can really you can refine it. What a fascinating way to do so. All right. Since we're on the subject of L.A. and you're being heard in L.A., people there are concerned, not overwrought with, but concerned about the possibility of an earthquake. Do you know anything specific?
@@ -1282,7 +1300,13 @@ Yeah, we didn't explore it any further. We automatically assumed that. See, this
 All right, east of the Rockies, you're on the air with Major Ed Dames. Hello.
 
 [02:08:12] Caller 3 (Rich):  
-Hello, I'm Major. Hi, Art. This is Rich out in Minnesota.
+Hello, Major.
+
+[02:08:14] Edward A. Dames:  
+Hi.
+
+[02:08:14] Caller 3 (Rich):  
+Art. This is Rich out in Minnesota.
 
 [02:08:16] Art Bell:  
 Yes, sir.
@@ -1300,7 +1324,13 @@ Absolutely not. It's-we're putting fire into the hands of people. What they do w
 Okay. Because I don't know. I think I might have a clue for you. If you're Remote View Rich and take a look up on his mirror. Thank you.
 
 [02:08:55] Art Bell:  
-You're welcome. So in other words, you're just turning this technology loose. That's correct, Ed. And what people do with it is what people will do with it. There are good and bad people out there. Are you at all concerned about what may occur? I mean, that many people out there in the plane remote viewing. I think I asked you this earlier, but are there not possible consequences to that?
+You're welcome. So in other words, you're just turning this technology loose-
+
+[02:09:04] Edward A. Dames:  
+That's correct.
+
+[02:09:05] Art Bell:  
+Ed. And what people do with it is what people will do with it. There are good and bad people out there. Are you at all concerned about what may occur? I mean, that many people out there in the plane remote viewing. I think I asked you this earlier, but are there not possible consequences to that?
 
 [02:09:29] Edward A. Dames:  
 I just I can only hark back. I can only look at my own experience and witness what this has done to and for me, and to and for others around me. And I think that it is 95% positive nominally and 5% negative.
@@ -1414,16 +1444,19 @@ Me too. Oh, I see. Okay, Ed, we're both working for the new world order.
 Let's see. The only work I did for the UN was to find Saddam Hussein's biological warfare stockpiles because the CIA, MI5, and six, and the KGB and the UN couldn't find them. So now, what does that make me?
 
 [02:15:38] Art Bell:  
-I don't know. Are you CFR,
+I don't know. Are you CFR, Ed?
 
 [02:15:42] Edward A. Dames:  
-Ed? are we both in that together now?
-
-[02:15:44] Art Bell:  
-I got to check my mail.
+Are we both in that together now? I got to check my mail.
 
 [02:15:46] Art Bell:  
-Thanks, pal. East of the Rockies, you're on the air with Major Ed Dames. Good morning.
+Thanks, pal.
+
+[02:15:47] Edward A. Dames:  
+I didn't know if I was recruited.
+
+[02:15:49] Art Bell:  
+Thanks. East of the Rockies, you're on the air with Major Ed Dames. Good morning.
 
 [02:15:52] Caller 6 (Bill):  
 Yes, sir. This is Bill. I'm calling from Michigan.
@@ -1615,13 +1648,25 @@ Next question.
 Two items. These are shorter. I heard here recently, firsthand, remote viewer and author, psychic warrior author David Morehouse, state TWA 800 was hit with a high energy beam. Would you allow him and Major Dames to come on the show at the same time together?
 
 [02:25:06] Art Bell:  
-Well, I'm not sure what the point would be. Major Dames has already commented on Mr. Morehouse, and they have diverging views of what happened to Flight 800. They're not going to do that for another reason, aren't They? Yeah. Plus, what's the point? In other words, the NTSB will clear up who's correct eventually.
+Well, I'm not sure what the point would be. Major Dames has already commented on Mr. Morehouse, and they have diverging views of what happened to Flight 800.
+
+[02:25:18] Edward A. Dames:  
+I'm not going to-
+
+[02:25:18] Art Bell:  
+If, sir, if-
+
+[02:25:20] Edward A. Dames:  
+Do that for another reason, Art.
+
+[02:25:21] Art Bell:  
+Yeah, if- plus, what's the point? In other words, the NTSB will clear up who's correct eventually.
 
 [02:25:26] Caller 10:  
-Okay. Well, then that would be my final point. Contrary to what Major Dame says, the National Transportation Safety Board is very much a political animal, and this is spelled out in great detail. So, in other
+Okay. Well, then that would be my final point. Contrary to what Major Dames says, the National Transportation Safety Board is very much a political animal, and this is spelled out in great detail.
 
 [02:25:40] Art Bell:  
-Words, you're saying you're not going to believe what they say anyway?
+So, in other words, you're saying you're not going to believe what they say anyway?
 
 [02:25:43] Caller 10:  
 No, you're putting words in my mouth. I just allow me to finish what I'm saying.
