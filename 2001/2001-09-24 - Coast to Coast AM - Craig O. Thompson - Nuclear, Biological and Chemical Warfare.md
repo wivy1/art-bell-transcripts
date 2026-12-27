@@ -1214,25 +1214,40 @@ Three-part question on the issue of gas masks. At the point that you find out th
 If I could, first let me just say about the suits. Biologically, it's more important to protect your respiratory system than it is your skin. You can literally wash off if you have, you know, if you know what's happened. If you know there's been a dispersal, then certainly you can wash off everything if you're well clothed and you wear gloves, for example. If you're around people, it's not necessarily important to have the type of suit you would have for a chemical event, where you'd have very caustic substances that could potentially burn through clothing.
 
 [02:02:28] Art Bell:  
-What about his first question? And he said, by the time it gets, by the time you find a mask on, it's too late.
+All right. What about his first question? And he said, by the time it gets, by the time-
+
+[02:02:33] Caller 15:  
+You find out-
+
+[02:02:33] Art Bell:  
+You get a mask on, it's too late.
 
 [02:02:36] Craig O. Thompson:  
 Well, yeah, you don't. You just don't go, for example, to the opera and carry a mask in there with you. You brought up a very good point about Israel. Most people have masks available to them there. We have not even considered that here. It's never even been thought about, at least at any public level. Maybe at some governmental level, but obviously nothing's ever been done.
 
 [02:02:57] Art Bell:  
-Should we have masks, Craig, should we have masks?
+Should we have masks? Craig, should we have masks?
 
-[02:03:02] Craig O. Thompson:  
-Well, you know, yes. If you want to at least to be take a precautionary position, it would be no different than having the food in storage, the water in storage, and a gas mask. But let me tell you where I would have it, perhaps more than any place else, are areas where you know that there are chemical plants, okay, and areas where there
+[02:03:02] Caller 15:  
+Well-
+
+[02:03:03] Craig O. Thompson:  
+Well, you know, yes. If you want to at least to be take a precautionary position, it would be no different than having the food in storage, the water in storage, and a gas mask. But let me tell you where I would have it, perhaps more than any place else, are areas where you know that there are chemical plants.
+
+[02:03:24] Art Bell:  
+Okay.
+
+[02:03:25] Craig O. Thompson:  
+And areas where-
 
 [02:03:26] Art Bell:  
-Could be an accident,
-
-[02:03:27] Craig O. Thompson:  
 Where there could be an accident.
 
+[02:03:27] Craig O. Thompson:  
+Where there could be an accident, number one, for example.
+
 [02:03:28] Art Bell:  
-Number one, for example, we have very little time. Caller, you had one last question.
+All right. All right. We have very little time. Caller, you had one last question.
 
 [02:03:32] Caller 15:  
 Yes, on what happens with a specially designed biological gene that gets introduced to our food supply, i.e., cattle, i.e., mad cow disease.

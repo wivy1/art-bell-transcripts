@@ -2520,13 +2520,25 @@ Hello.
 Hello.
 
 [03:13:34] Caller 15 (Bruce):  
-Hello. I'm calling from Muskoka.
+Hello.
+
+[03:13:35] Art Bell:  
+Hello.
+
+[03:13:35] Caller 15 (Bruce):  
+I'm calling from Muskoka.
 
 [03:13:36] Art Bell:  
 I beg your pardon.
 
 [03:13:38] Caller 15 (Bruce):  
-Bruce calling from Muskoka. Muskoka. Yes, is it Bell?
+Bruce calling from Muskoka.
+
+[03:13:39] Art Bell:  
+Muskoka?
+
+[03:13:40] Caller 15 (Bruce):  
+Is this Art Bell?
 
 [03:13:41] Art Bell:  
 Yes, it is. Where is Muskoka?

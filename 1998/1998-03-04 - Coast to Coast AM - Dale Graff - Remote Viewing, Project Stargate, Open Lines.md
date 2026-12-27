@@ -1049,7 +1049,13 @@ Okay, well maybe it is. I just have a different way of looking at it.
 If you could, for example, leap ahead and understand your knowledge of your own investments in the stock market two years or five years from now, you'd really be on to something, wouldn't you?
 
 [01:23:07] Dale Graff:  
-Yeah. Again, this gets into the probability thing because when you're going into something like that, which has a huge amount of other interactions, almost an infinite amount of other decisions that are going on in that time frame. Right. I would say the problem if you do come up with the perception of what a particular stock might be five years from now. I would give it a low probability of occurrence. There's too many other things going along that would affect potentially that outcome. It's a possible future, but I would say it's not a probable one. So here I go back to my probability way of looking at things.
+Yeah. Again, this gets into the probability thing because when you're going into something like that, which has a huge amount of other interactions, almost an infinite amount of other decisions that are going on in that time frame.
+
+[01:23:20] Art Bell:  
+Right.
+
+[01:23:20] Dale Graff:  
+I would say the problem if you do come up with the perception of what a particular stock might be five years from now. I would give it a low probability of occurrence. There's too many other things going along that would affect potentially that outcome. It's a possible future, but I would say it's not a probable one. So here I go back to my probability way of looking at things.
 
 [01:23:43] Art Bell:  
 Sure.
@@ -1058,7 +1064,13 @@ Sure.
 In fact, I think this is exactly what happens in most of the so-called pre-cognitive statements that you read about from time to time in the paper, or any time people try to perceive very far ahead in time, things don't work very well. Once in a while, you'll come into something that's very mind blowing, but you know was that a chance guess or not? You don't know. But I'm saying I don't see an awful lot of evidence for accurate stuff beyond some near-term field that we have. Yeah, I'm just not comfortable with anything beyond, you know, a few weeks at a time.
 
 [01:24:17] Art Bell:  
-When you were in the Department of Defense with this program, then DIA, yeah. What was the general attitude about you and your group? Did they think you guys were out of your minds?
+When you were in the Department of Defense with this program, then DIA-
+
+[01:24:22] Dale Graff:  
+Yes.
+
+[01:24:22] Art Bell:  
+What was the general attitude about you and your group? Did they think you guys were out of your minds?
 
 [01:24:29] Dale Graff:  
 Well, there were people that did that, but early on, we had some very encouraging people in the chain of command at various levels that thought we were not out of our mind, but that we were ahead of time, more or less. Here he is, timing.

@@ -1043,10 +1043,10 @@ I'll be listening.
 All right, take care. I make no predictions about it. Doctor Mitchell's presentation a little more laid back than Richards. That's true. So it depends on how it all comes down. Now you all know my style, and it is to allow as much as possible a free flowing debate, assuming that it remains civilized, I will allow exactly that. I really can't stand presidential debates where each party gets exactly one minute or two minutes to say what they want to say, and then the other guy goes, and they can't turn around and go at each other. So I'm going to aim for something in between, and I'll control it if it gets out of control, or at least I will try. But otherwise, I will allow them to have at each other as they would like. Now I think it'll remain, hope it will remain civilized, but I make no predictions because on the one hand you've got a fellow who says there are 20-mile-high glass structures on the moon, and on the other hand you've got a guy who stood on the moon, where they're supposed to be. So that is a debate that may not last very long. I don't know, but it should be electrifying. East of the Rockies, you're on the air. Hi.
 
 [01:18:24] Caller 26:  
-How are you, Art? Fine.
+How are you, Art?
 
-[01:18:26] Art Bell:  
-Turn your radio off, sir.
+[01:18:25] Art Bell:  
+Fine. Turn your radio off, sir.
 
 [01:18:26] Caller 26:  
 Yeah, so I turned it the wrong way. I have an idea about where the chupacabra came from.
@@ -1055,7 +1055,13 @@ Yeah, so I turned it the wrong way. I have an idea about where the chupacabra ca
 Okay.
 
 [01:18:32] Caller 26:  
-And that's the it's coming after comet to avenge attacking comets attack on the devil's mouthpiece. I hope not. Hey, don't think that's possible?
+And that's the it's coming after comet to avenge attacking comets attack on the devil's mouthpiece.
+
+[01:18:43] Art Bell:  
+I hope not.
+
+[01:18:44] Caller 26:  
+Hey, you don't think that's possible?
 
 [01:18:46] Art Bell:  
 Well, no.

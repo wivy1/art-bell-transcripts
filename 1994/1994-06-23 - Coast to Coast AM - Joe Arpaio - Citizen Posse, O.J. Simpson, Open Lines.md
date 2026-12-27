@@ -1079,10 +1079,10 @@ Hello.
 Where are you, sir?
 
 [00:58:03] Caller 15:  
-I'm from-
+I'm from Phoenix.
 
 [00:58:04] Art Bell:  
-Phoenix. Phoenix. All right.
+Phoenix. All right.
 
 [00:58:07] Caller 15:  
 Yeah. How did your- the bird problem at the jail work out?

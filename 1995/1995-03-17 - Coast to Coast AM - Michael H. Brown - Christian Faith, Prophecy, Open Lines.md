@@ -1335,22 +1335,34 @@ Yeah, I called you before.
 Yes.
 
 [02:14:17] Caller 12 (Sean):  
-Yeah. First, I talked to the program director here, QR77, about getting Dreamland on.
+Yeah. First, I talked to the program director here
+
+[02:14:20] Art Bell:  
+Oh?
+
+[02:14:20] Caller 12 (Sean):  
+At QR77, about getting Dreamland on.
 
 [02:14:23] Art Bell:  
 Ah, what station?
 
 [02:14:25] Caller 12 (Sean):  
-Ah, QR77. CHQR. CHQR.
+Ah, QR77. CHQR.
 
-[02:14:28] Art Bell:  
-77.
+[02:14:27] Art Bell:  
+CHQR.
 
 [02:14:29] Caller 12 (Sean):  
-He said he'd have to listen to the show.
+77. He said he'd have to listen to the show.
 
 [02:14:32] Art Bell:  
-All right. Well, I'm. I'm going to make it easy for you. I'm going to give you our network offices and tell you who to talk to. You got a pencil?
+All right. Well, I'm-
+
+[02:14:33] Caller 12 (Sean):  
+So I gave him the times it was on.
+
+[02:14:34] Art Bell:  
+I'm going to make it easy for you. I'm going to give you our network offices and tell you who to talk to. You got a pencil?
 
 [02:14:42] Caller 12 (Sean):  
 Oh, gee.

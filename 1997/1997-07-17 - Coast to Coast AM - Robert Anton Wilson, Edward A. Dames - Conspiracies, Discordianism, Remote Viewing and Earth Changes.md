@@ -1391,7 +1391,7 @@ No, no, no, Granger, Texas.
 Okay, well, I'm confused. Anyway, it doesn't matter. You're down there somewhere. How are you doing?
 
 [01:32:40] Caller 19 (Philip):  
-Good. I'd like to know. You know, what's your name? Evelyn Paglini.
+Good. I'd like to know. You know, what's her name? Evelyn Koslinski?
 
 [01:32:47] Art Bell:  
 Paglini.

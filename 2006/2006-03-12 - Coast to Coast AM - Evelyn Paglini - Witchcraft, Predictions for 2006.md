@@ -2369,7 +2369,13 @@ And they have, and some of the most powerful in the nation have. Someday, Art, I
 But I hope that even if you're one of the non-believers, as you listen to these calls, and as you listen to these people who do understand that these things go on, the very least you should come away from in this program is to understand there's a world out there that you don't know about. There's a world you don't understand out there. It beats cursing the darkness. First-time caller line, you're on the air with Evelyn Paglini. Hello.
 
 [02:10:53] Caller 21:  
-Yes. Good morning, Art. Good morning, Miss Evelyn. Good morning. I was actually calling about. I live in West Kentucky, and the New Madrid Fault is, of course, near me. And you had made some predictions earlier in the show. I didn't know if you had possibly meant the New Madrid Fault, and also maybe if you could tell me something about maybe some tornadic activity for this summer.
+Yes. Good morning, Art. Good morning, Miss Evelyn.
+
+[02:10:56] Evelyn Paglini:  
+Good morning.
+
+[02:10:56] Caller 21:  
+I was actually calling about. I live in West Kentucky, and the New Madrid Fault is, of course, near me. And you had made some predictions earlier in the show. I didn't know if you had possibly meant the New Madrid Fault, and also maybe if you could tell me something about maybe some tornadic activity for this summer.
 
 [02:11:18] Evelyn Paglini:  
 As I had mentioned, there is going to be earthquakes not only in California but in the Midwest.
