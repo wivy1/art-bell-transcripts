@@ -5,7 +5,7 @@
 **Topics:** Reverse Speech, NASA Interviews, Victor Interview  
 
 [00:00:00] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening and/or good morning, as the case may be, across all these many, many time zones stretching from the Hawaiian and Tahitian island chains, all the way eastward to the Caribbean and the U.S. Virgin Islands, and south into South America, north to the pole. Worldwide on the internet, we ought to call it Worldwide AM or something. Good morning, everybody. This is actually Coast to Coast AM, and I'm Art Bell. And tonight we are going to take we're going to delve into the world of reverse speech. And so prepare yourself. This should be more than just a little interesting, I would say. The man we're going to be interviewing is David John Oates. He is the originator of reverse speech. I know there are a lot of new people with us who have never heard of reverse speech, so we will endeavor in the first segment to tell you what it is, why it is, that sort of thing, and then in the next segment we will we'll do reversals on. Well, I wonder how many of you remember when Ray Villard and Don Savage were my guests from NASA? They spent several hours with us, and there have been extensive reversals done on the guys from NASA, and then of course there was the mysterious Victor who says that he smuggled an alien video, an interrogation video of an alien from Area 51, and he used a voice changer. Remember that? So the mysterious Victor will also be reversed. And now, what is reverse speech, and why is it important? Well, if you've never heard David John Oates, you're about to find out. David has a speech impediment himself. Has had all his life. That led him into the study of speech in general, and then he kind of stumbled into reverse speech. Not what the Beatles did by putting reverse phrases intentionally into music, but rather utterances of human beings that, when reversed, tend to and we'll talk about all this in a moment, tend to be like a great lie detector or a confirmation of that which you are saying forward. It is truly an interesting, if not fascinating, technology that has been now recognized by the U.S. government. We'll talk about that, and we'll find out about the recent fire. Now, I want to tell everybody right off the bat several things. Number one, we've got a studio cam, and you will tonight see a modification of the studio cam. Tonight, you'll be able to see a shot from the front and the rear. In some shots, you will see a front-on picture of me doing the radio program. In other shots, you will see a second camera, which is on automatically sequencing, and provides a shot of the studio console that I've got here, and the operating position and all the rest of that. So, we have made a very serious modification to this studio cam, and I think you'll enjoy it. Provides a little variety. It'll be interesting to see how much detail you're able to make out. So, if you want to see me doing the program, not that I would necessarily go watch a radio guy, I'm not sure I would. They are nearly photographic quality images, and they change all the time. And every now and then you're going to catch me doing something probably I ought not be doing, and I'm sure everybody will squirrel and save those away to use for embarrassing me at a later moment, like something said in reverse that you didn't want known. Yeah, so, so such is life. We're having a lot of fun with this. Anyway, we've got two shots now, and all you've got to do is go on up to the website and log in at `www.artbell.com`, and look for where it says it'll say under the new items there it'll say live studio cam. Maybe it ought to say cams plural now. Maybe it does for all I know. All David John Oates in a moment. The K R C. Okay, here is David John Oates. David is in Southern California, right? David,
+From the high desert and the great American Southwest, I bid you all good evening and/or good morning, as the case may be, across all these many, many time zones stretching from the Hawaiian and Tahitian island chains, all the way eastward to the Caribbean and the U.S. Virgin Islands, and south into South America, north to the pole. Worldwide on the internet, we ought to call it Worldwide AM or something. Good morning, everybody. This is actually Coast to Coast AM, and I'm Art Bell. And tonight we are going to take we're going to delve into the world of reverse speech. And so prepare yourself. This should be more than just a little interesting, I would say. The man we're going to be interviewing is David John Oates. He is the originator of reverse speech. I know there are a lot of new people with us who have never heard of reverse speech, so we will endeavor in the first segment to tell you what it is, why it is, that sort of thing, and then in the next segment we will we'll do reversals on. Well, I wonder how many of you remember when Ray Villard and Don Savage were my guests from NASA? They spent several hours with us, and there have been extensive reversals done on the guys from NASA, and then of course there was the mysterious Victor who says that he smuggled an alien video, an interrogation video of an alien from Area 51, and he used a voice changer. Remember that? So the mysterious Victor will also be reversed. And now, what is reverse speech, and why is it important? Well, if you've never heard David John Oates, you're about to find out. David has a speech impediment himself. Has had all his life. That led him into the study of speech in general, and then he kind of stumbled into reverse speech. Not what the Beatles did by putting reverse phrases intentionally into music, but rather utterances of human beings that, when reversed, tend to and we'll talk about all this in a moment, tend to be like a great lie detector or a confirmation of that which you are saying forward. It is truly an interesting, if not fascinating, technology that has been now recognized by the U.S. government. We'll talk about that, and we'll find out about the recent fire. Now, I want to tell everybody right off the bat several things. Number one, we've got a studio cam, and you will tonight see a modification of the studio cam. Tonight, you'll be able to see a shot from the front and the rear. In some shots, you will see a front-on picture of me doing the radio program. In other shots, you will see a second camera, which is on automatically sequencing, and provides a shot of the studio console that I've got here, and the operating position and all the rest of that. So, we have made a very serious modification to this studio cam, and I think you'll enjoy it. Provides a little variety. It'll be interesting to see how much detail you're able to make out. So, if you want to see me doing the program, not that I would necessarily go watch a radio guy, I'm not sure I would. They are nearly photographic quality images, and they change all the time. And every now and then you're going to catch me doing something probably I ought not be doing, and I'm sure everybody will squirrel and save those away to use for embarrassing me at a later moment, like something said in reverse that you didn't want known. Yeah, so, so such is life. We're having a lot of fun with this. Anyway, we've got two shots now, and all you've got to do is go on up to the website and log in at `www.artbell.com`, and look for where it says it'll say under the new items there it'll say live studio cam. Maybe it ought to say cams plural now. Maybe it does for all I know. All right, to David John Oates in a moment. The K R C. Okay, here is David John Oates. David is in Southern California, right? David,
 
 [00:05:25] David John Oates:  
 That is correct. Just north of San Diego.
@@ -14,10 +14,22 @@ That is correct. Just north of San Diego.
 All right, and there is an example of speech impediment. And since you were a child, you had a stuttering problem. Is that correct?
 
 [00:05:40] David John Oates:  
-Yeah, that's correct. When I was a teenager, it was extremely bad, and as a result, I actually dropped out of high school because I couldn't talk and no one would talk to me. I just left and went out on my own. Yeah, it's gotten better as time goes on, and now nervousness. You can tell the amount of my nervousness by the extent of my stutter. So it basically disappeared for the most part now, except it's still there.
+Yeah, that's correct. When I was a teenager, it was extremely bad, and as a result, I actually dropped out of high school because I couldn't talk and no one would talk to me. I just left and went out on my own. Yeah, it's gotten better as time goes on, and now it appears with nervousness. You can tell the amount of my nervousness by the extent of my stutter.
+
+[00:06:04] Art Bell:  
+Sure.
+
+[00:06:04] David John Oates:  
+So it's basically disappeared for the most part now, except it's still there, as you can tell.
 
 [00:06:10] Art Bell:  
-Well, sure. So it would make sense to me. It really would make sense to me that you would investigate speech or try and figure out why it is you stuttered. By the way. Yes. What is the conventional explanation for why people stutter?
+Well, sure. So it would make sense to me. It really would make sense to me that you would investigate speech or try and figure out why it is you stuttered. By the way-
+
+[00:06:22] David John Oates:  
+Yes.
+
+[00:06:23] Art Bell:  
+What is the conventional explanation for why people stutter?
 
 [00:06:27] David John Oates:  
 Well, it depends. There's many different reasons. I'm actually not an expert on it. I really, you know, I've been concerned with my own unique stutter, which is a hereditary condition. My grandfather stuttered and my father stuttered.
@@ -677,10 +689,19 @@ Here's somebody who sent me email saying, "If the end is coming, of what possibl
 That's hilarious.
 
 [01:02:51] Art Bell:  
-Well, I mean it really is true when you think about it. Except that for whatever times left, why you never know. It may become valuable, or maybe it'll be worth nothing. Hold it in your hand, it'd be worth it. I would think. Yeah. So. Anyway, all right, we've got a couple of more kids, and then it's off to NASA. Okay.
+Well, I mean it really is true when you think about it. Except that for whatever times left, why you never know. It may become valuable, or maybe it'll be worth nothing.
+
+[01:03:00] David John Oates:  
+Yeah, well, just to hold it in your hand, it'd be worth it, I would think. Yeah, so-
+
+[01:03:06] Art Bell:  
+Anyway, all right, we've got a couple of more kids, and then it's off to NASA.
+
+[01:03:09] David John Oates:  
+Okay. We're rolling.
 
 [01:03:17] David John Oates:  
-We're rolling. And this one is actually three months of age, and I used to say your children started at four months, but this sort of breaks that theory. And backwards, you'll hear a little bit of gibberish, and right at the end, the kid says hello.
+And this one is actually three months of age, and I used to say your children started at four months, but this sort of breaks that theory. And backwards, you'll hear a little bit of gibberish, and right at the end, the kid says hello.
 
 [01:03:33] Art Bell:  
 Oh my God! Isn't that amazing?
@@ -1274,13 +1295,19 @@ I'm not sure about that myself.
 I know I went over and over that, and I'll just play it one more time. Making sure that they're medium, but but it'll pass both.
 
 [01:46:03] Art Bell:  
-That could have been medium.
+That could have been medium?
 
 [01:46:05] David John Oates:  
-Well, it could have been radium. There's two possibilities. It could be an alloy that we don't. I don't know what it is. That's
+Well, it-
+
+[01:46:05] Art Bell:  
+That could have been radium?
+
+[01:46:07] David John Oates:  
+There's two possibilities. It could be an alloy that we don't- I don't know what it is.
 
 [01:46:13] Art Bell:  
-A good point.
+That's a good point.
 
 [01:46:14] David John Oates:  
 So we just don't recognise it. But one of my students in class who wants to remain anonymous has a very good friend who's a scientist for NASA, and he rang this chap up who also wants to remain anonymous. So you've got to realise this is sort of second-hand information.
@@ -1412,16 +1439,46 @@ That's all right. Go right ahead.
 Okay.
 
 [01:54:28] Don Savage (recording):  
-They can think of any number of explanations until we get better pictures that maybe would say something else. You know, it's a wait and see attitude. They feel that you know certainly worth going back and taking pictures. We know that the public is interested in it.
+They can think of any number of explanations until we get better pictures that maybe would say something else. You know, it's a wait and see attitude. They feel that you know certainly worth going back and taking pictures. We know that the public is interested in it, and-
 
 [01:54:42] David John Oates:  
-Okay, this one says, "Let me look." They don't. They don't want to share. They don't want to share. They don't want to share. He's even cut it. They don't want to share. He's even cut the cut out on it. Now this one is concerning. This one made me angry. The next two reversals. First one says they warned you first, but we get the gun now.
+Okay, this one says, "Let me look. They don't want to share."
+
+[01:54:47] Don Savage (recording):  
+They don't want to share.
+
+[01:54:49] Don Savage (recording):  
+They don't want to share.
+
+[01:54:51] David John Oates:  
+He's even cut it.
+
+[01:54:52] Don Savage (recording):  
+They don't want to share.
+
+[01:54:54] David John Oates:  
+He's even cut the cut out on it. Now this one is concerning. This one made me angry. The next two reversals. First one says they warned you first, but we get the gun now.
 
 [01:55:05] Art Bell:  
 What?
 
-[01:55:07] David John Oates:  
-They warned you first. Get me to get McAdnall. They warned you first. Get me to get McAdnall. Hear that one? Yep. They warned you. They warned you first. Get me to get McAdnall. Okay, that got me angry. And the next one's just as bad. Says, seal it, thirst the old way, purse in it, eliminate it. And actually, it doesn't actually say eliminate it because the e's not there. It just eliminate it. But the whole. Let me play it, then I'll explain what I think it means. See a surf yonder way, Earth, then it, no, no, no, this. See a surf yonder way, Earth, then it, no, no, no, this. Hearing that one, okay?
+[01:55:07] Don Savage (recording):  
+They warned you first. Get me to get McAdnall. They warned you first. Get me to get McAdnall.
+
+[01:55:11] David John Oates:  
+Hear that one?
+
+[01:55:12] Art Bell:  
+Yep.
+
+[01:55:13] David John Oates:  
+They warned you-
+
+[01:55:14] Don Savage (recording):  
+They warned you first. Get me to get McAdnall.
+
+[01:55:17] David John Oates:  
+Okay, that got me angry. And the next one's just as bad. Says, seal it, thirst the old way, purse in it, eliminate it. And actually, it doesn't actually say eliminate it because the e's not there. It just eliminate it. But the whole. Let me play it, then I'll explain what I think it means. See a surf yonder way, Earth, then it, no, no, no, this. See a surf yonder way, Earth, then it, no, no, no, this. Hearing that one, okay?
 
 [01:55:44] Art Bell:  
 I hear it, but not as clearly.
@@ -2783,16 +2840,22 @@ I would totally agree. And I thought, you, the end result of denial is intense a
 Yeah, and so my word to you, David, is get ready because there are going to be some angry people.
 
 [03:16:55] David John Oates:  
-I know. I've already taken
+I know. I've already taken precautions.
 
 [03:16:58] Art Bell:  
-Precautions. Very quickly, East of the Rockies, you're on the air with David. Hi.
+Very quickly, East of the Rockies, you're on the air with David. Hi.
 
 [03:17:03] Caller 13 (Daniel):  
-Yes. Hello, Art. Hello, David. Hi. How are you, sir? Hi. This is Daniel East of the Rockies, and I had a very interesting experience because I was actually the recipient of one of those flung out boy. This is a curious one. When you were doing a reverse speech analysis of the evening when Courtney Brown was being interviewed and mildly beaten up by Art Bell and Whitley Strieber around that time, when all
+Yes. Hello, Art. Hello, David.
+
+[03:17:05] David John Oates:  
+Hi. How are you, sir?
+
+[03:17:06] Caller 13 (Daniel):  
+Hi. This is Daniel East of the Rockies, and I had a very interesting experience because I was actually the recipient of one of those little flung-out "Boy, this is a curious one"s when you were doing a reverse speech analysis of the evening when Courtney Brown was being interviewed and mildly beaten up by Art Bell and Whitley Strieber around that time, when he was-
 
 [03:17:34] Art Bell:  
-Right, you got to make it quick. We're out of time here.
+All right, you got to make it quick. We're out of time here.
 
 [03:17:36] Caller 13 (Daniel):  
 He was withholding information regarding the astronomer who was hoaxing him.
