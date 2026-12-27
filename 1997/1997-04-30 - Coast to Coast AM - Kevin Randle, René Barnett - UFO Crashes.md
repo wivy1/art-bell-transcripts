@@ -541,7 +541,7 @@ All right, whether it's the Condon Committee or Blue Book or any of the other in
 It's my opinion that there has been no good scientific investigation of the UFO phenomenon. There have been things such as the Condon Committee or Project Blue Book that you mentioned that were supposed to be doing that sort of thing, and everybody sits around and says, "Well, the Project Blue Book, the Air Force looked at 12,000 UFO sightings. Right. They were able to explain all but 701, and is that 701? And it's a significant number. And if you take a look at it from a statistical point of view, it really isn't 701 unexplained sightings out of 12,000. But what you have to take a look at is what the Air Force said. They said, "Well, the rest of them were astronomical phenomenon, weather phenomenon, weather balloons, aircraft misidentifications, and hoaxes. What they don't tell you is about 4,000 of the cases in the Project Blue Book files are stamped insufficient data for scientific analysis, which means there's no explanation for them, but they are labeled.
 
 [00:48:48] Art Bell:  
-All right, and blue book blue book concluded, didn't it, at the very end, that whatever it is, it's not a threat to national security. Wasn't that in their final statement?
+All right, and Blue Book Blue Book concluded, didn't it, at the very end, that whatever it is, it's not a threat to national security. Wasn't that in their final statement?
 
 [00:48:57] Kevin Randle:  
 That was what they always they always played off. Well, it's no threat to national security. We have done our job because it doesn't threaten the national security. We don't have to look at this anymore.

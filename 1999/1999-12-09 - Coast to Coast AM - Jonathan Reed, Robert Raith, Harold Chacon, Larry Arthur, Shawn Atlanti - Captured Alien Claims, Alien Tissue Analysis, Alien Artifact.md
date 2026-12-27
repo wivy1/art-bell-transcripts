@@ -1168,7 +1168,7 @@ Hello there. Is this Shawn?
 Shawn Atlanti.
 
 [01:42:38] Art Bell:  
-Shawn Atlanti. Shawn Atlanti. You are a member of MUFON, which is a mutual UFO network, right?
+Shawn Atlanti. Shawn Atlanti. You are a member of MUFON, which is a Mutual UFO Network, right?
 
 [01:42:46] Shawn Atlanti:  
 That's correct. I'm also a MUFON field investigator and a certified hypnotherapist who regresses people that have abduction experiences or contact experiences.

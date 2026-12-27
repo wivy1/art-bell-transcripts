@@ -2750,7 +2750,7 @@ I think it's a very beautiful question, and I think that what I would say is tha
 Well, is there any guarantee that somebody who would be deeply enough into this to be practicing remote influencing, for example, or remote healing, or something of that magnitude that they were very, very adept at. Is there any guarantee they would automatically be morally pure as a result of the process they've gone through, or is it entirely possible you could have, you know, a psi Hitler?
 
 [02:36:26] Marilyn Schlitz:  
-Well, what we talked about before, you know, I think that there is the light and the dark inherent in all things. So we can ask the same question about the human genome project, and we can say that as a culture we have privileged that project and put a lot of our resources toward that. A lot of our money, billions of dollars, have gone into the genome project, and so that is really a wonderful way in which we have, you know, galvanized our collective mind. It just seems as though it's not a complete story.
+Well, what we talked about before, you know, I think that there is the light and the dark inherent in all things. So we can ask the same question about the Human Genome Project, and we can say that as a culture we have privileged that project and put a lot of our resources toward that. A lot of our money, billions of dollars, have gone into the genome project, and so that is really a wonderful way in which we have, you know, galvanized our collective mind. It just seems as though it's not a complete story.
 
 [02:37:03] Art Bell:  
 Well, part of the future of that story might be building mindless slaves.

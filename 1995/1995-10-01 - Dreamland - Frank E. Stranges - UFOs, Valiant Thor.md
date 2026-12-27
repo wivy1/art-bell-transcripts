@@ -1253,7 +1253,7 @@ Alright. The information that we have in those two video tapes contains facts, f
 So it actually contains detailed information in the Dead Sea Scrolls about UFOs.
 
 [01:21:20] Frank E. Stranges:  
-That is right. And this is why that neither the Huntingdon Library nor the Rockefeller foundation nor the Institute of Biblieque in Jerusalem will ever allow any of this to get out through their channels.
+That is right. And this is why that neither the Huntingdon Library nor the Rockefeller Foundation nor the Institute of Biblieque in Jerusalem will ever allow any of this to get out through their channels.
 
 [01:21:39] Art Bell:  
 I'm surprised, well, of course you really wouldn't want to accuse them of that, but, uh, have you been threatened?

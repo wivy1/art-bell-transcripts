@@ -3352,7 +3352,7 @@ I do. I believe that man-made space-related technology will provide the beginnin
 So, space technology somehow gives us a breakthrough that does what? A medical breakthrough that does what?
 
 [02:22:14] Caller 62 (Willow):  
-A medical breakthrough that provides information for us at the cellular level. I don't know if it's going to be related to the human genome project or stem cell research or any number of ways that you want to look at us as a race on a cellular level-
+A medical breakthrough that provides information for us at the cellular level. I don't know if it's going to be related to the Human Genome Project or stem cell research or any number of ways that you want to look at us as a race on a cellular level-
 
 [02:22:34] Art Bell:  
 That's a very interesting prediction. It almost sounds as though you have some real knowledge about something going on. Do you?

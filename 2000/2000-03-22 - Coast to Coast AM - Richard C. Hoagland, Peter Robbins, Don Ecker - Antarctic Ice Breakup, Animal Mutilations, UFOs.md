@@ -580,7 +580,7 @@ I hate to say it, but I don't agree, and I'll tell you why. We've known about Cy
 Well, yes, as a debate.
 
 [00:32:20] Richard C. Hoagland:  
-Yeah, but as a debate, only because NASA has not played fair. If you look at the McDaniel report, look at all the lying and cheating and stealing that NASA has done under various guises to Congress and to members of the media, and changing the subject and claiming there were photographs that existed that disconfirmed it, and the stuff that Sagan did in Parade magazine.
+Yeah, but as a debate, only because NASA has not played fair. If you look at the McDaniel Report, look at all the lying and cheating and stealing that NASA has done under various guises to Congress and to members of the media, and changing the subject and claiming there were photographs that existed that disconfirmed it, and the stuff that Sagan did in Parade magazine.
 
 [00:32:37] Art Bell:  
 Yeah, a lot of suspicion.

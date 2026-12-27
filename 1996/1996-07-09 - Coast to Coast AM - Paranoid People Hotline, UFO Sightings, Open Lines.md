@@ -2316,7 +2316,7 @@ Well, I've been trying to get into you since the middle of the show last night w
 Glad you enjoyed it.
 
 [01:46:47] Caller 30 (Steve):  
-I have a copy of the McDaniel report.
+I have a copy of the McDaniel Report.
 
 [01:46:49] Art Bell:  
 Yes.

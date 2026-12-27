@@ -1049,7 +1049,7 @@ That would be something to see,
 Wouldn't it? I mean, you never know. They make predictions about comets. Sometimes they underrate them. Sometimes they overrate them. But I've got a feeling, Hale-Bopp, from a spectacle point of view, is not going to be a disappointment. It's going to be a big one.
 
 [01:19:18] Caller 12 (Chris):  
-I also noticed Major Dames was talking about his other project Starman, and that they were keeping that close to the chest.
+I also noticed Major Dames was talking about his other Project Starman, and that they were keeping that close to the chest.
 
 [01:19:25] Art Bell:  
 That's right. That's why I didn't press him on that because obviously he said- Was saying to me, they didn't really want to talk about that.
