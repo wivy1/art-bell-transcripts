@@ -126,7 +126,7 @@ What are they here to do?
 How long have they been here? Why they doing it? There's just no end to the questions.
 
 [00:13:34] Linda Moulton Howe:  
-There are NASA satellites called clusters launched in July 2000 to study the magnetosphere. There are four of them that travel polar orbits together, and I wondered if Cluster satellites could explain the strange triangle formation. So I contacted Melvyn Goldstein, project manager of the Cluster Satellite Program at NASA Goddard in Greenbelt, Maryland.
+There are NASA satellites called Clusters launched in July 2000 to study the magnetosphere. There are four of them that travel polar orbits together, and I wondered if Cluster satellites could explain the strange triangle formation. So I contacted Melvyn Goldstein, project manager of the Cluster Satellite Program at NASA Goddard in Greenbelt, Maryland.
 
 [00:14:00] Melvyn Goldstein (recording):  
 Then we pulled up the orbit here, and starting on day 104, which is April 14th, and running through day 105, which is the 15th, spacecraft are predominantly in the day side of the Earth, and throughout the entire day, one hundred four till the beginning of April 15th, they're out in front of the Earth on the day side, and it isn't until very late in the day on the fifteenth, which is Monday, that they actually go into the night side of the Earth. So it doesn't seem plausible.
@@ -153,7 +153,7 @@ No, I don't. No, I don't think that's going to be viable as an explanation. I re
 But we just eliminated that Cluster II could not explain-
 
 [00:15:14] Melvyn Goldstein (recording):  
-Yeah, cluster is almost impossible to see with the naked eye. I mean, it's been seen with telescopes, but I would been very surprised if somebody actually had managed to see it with naked eye or even with binoculars.
+Yeah, Cluster is almost impossible to see with the naked eye. I mean, it's been seen with telescopes, but I would been very surprised if somebody actually had managed to see it with naked eye or even with binoculars.
 
 [00:15:29] Art Bell:  
 Besides, Linda, they don't stop.

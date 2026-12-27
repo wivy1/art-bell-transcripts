@@ -695,7 +695,25 @@ Yeah, sure. So I only worry about the neighborhood. All right. You know, that's 
 Yeah, we're heavily endeavoring in that area.
 
 [00:58:19] Stanton T. Friedman:  
-Yeah, I'm not trying to make a value judgment. I'm just saying we're able to do that now, where we couldn't even dream of doing it back then. But the Earth happens to be-it really is-the densest planet in the solar system. I don't mean the people that maybe could do. I don't know, but I mean per cubic foot of Earth weighs more than a cubic foot of any other planet in the solar system. Jupiter's heavier because it's bigger, but it's not denser. And what does that mean? It means we've got more of the very dense elements. Things like, well, radium, osmium, uranium, platinum, gold. These things are 18 times. Well, uranium is 19 times denser than water. It's almost twice as dense as lead. And these things are rarer in the universe. So heavy metals. So we're a good geological site. Yeah, I mean, go west, young man. What was it for? It wasn't to have-
+Yeah, I'm not trying to make a value judgment. I'm just saying we're able to do that now, where we couldn't even dream of doing it back then. But the Earth happens to be-it really is-the densest planet in the solar system. I don't mean the people that maybe could do. I don't know, but I mean per cubic foot of Earth weighs more than a cubic foot of any other planet in the solar system. Jupiter's heavier because it's bigger, but it's not denser. And what does that mean? It means we've got more of the very dense elements. Things like, well, radium, osmium, uranium, platinum, gold. These things are 18 times. Well, uranium is 19 times denser than water. It's almost twice as dense as lead.
+
+[00:59:07] Art Bell:  
+Hm.
+
+[00:59:07] Stanton T. Friedman:  
+And these things are rarer in the universe,
+
+[00:59:09] Art Bell:  
+So-
+
+[00:59:09] Stanton T. Friedman:  
+the heavy metals.
+
+[00:59:10] Art Bell:  
+So we're a good geological site.
+
+[00:59:12] Stanton T. Friedman:  
+Yeah, I mean, go west, young man. What was it for? It wasn't to have-
 
 [00:59:15] Art Bell:  
 All right. Well, but all right. Let's take your concern with the immediate neighborhood, as you call it. If Zeta Reticuli had planets which were developed, well developed, then oh my God, we should be getting all kinds of signals. And that was, you know, I mean, they look all the time at Zeta Reticuli, and they never get anything particularly intelligent.
@@ -707,7 +725,13 @@ Well, they haven't been looking at Zeta Reticuli all the time because you got to
 That's right.
 
 [01:00:06] Stanton T. Friedman:  
-Of course, they got to be aimed at us for us to pick them up. But of course, they might be aimed at the guys in the neighborhood instead of at us.
+Of course, they got to be aimed at us for us to pick them up. But of course,
+
+[01:00:11] Art Bell:  
+But from your-
+
+[01:00:11] Stanton T. Friedman:  
+they might be aimed at the guys in the neighborhood instead of at us.
 
 [01:00:13] Art Bell:  
 Well, yeah, but from your point of view, I mean, since we're such a special place, if there were an attempt at communication, that might be a fair way to look at it.
@@ -719,7 +743,13 @@ But why communicate when you can go? Now, the SETI specialists will say, "Well, 
 I understand.
 
 [01:00:46] Stanton T. Friedman:  
-You know, so a there's no reason to assume that we know what their means of communication is. We've had radio for give it 100 years. You know, 150 years ago, would you say the best means for long-distance communication is smoke signals? Obviously. Yeah. You see what I'm getting at. So if they're you know a measly 10,000 years ahead of us, you're going to tell me they're still stuck at the level of radio?
+You know, so a there's no reason to assume that we know what their means of communication is. We've had radio for give it 100 years. You know, 150 years ago, would you say the best means for long-distance communication is smoke signals? Obviously.
+
+[01:01:05] Art Bell:  
+Yeah.
+
+[01:01:05] Stanton T. Friedman:  
+You see what I'm getting at. So if they're you know a measly 10,000 years ahead of us, you're going to tell me they're still stuck at the level of radio?
 
 [01:01:13] Art Bell:  
 No, probably not. But
@@ -761,7 +791,7 @@ I think they're right on the edge of looking at it
 Because that would seem a likely spot to look, and if they really haven't looked there,
 
 [01:02:17] Stanton T. Friedman:  
-Hey! But remember the discovery that these were the closest to each other pair of sun-like stars in habit came out of the Betty and Barney Hill star map work, and that smacks of UFOs, and we don't want anything to do with that.
+Hey! But remember the discovery that these were the closest to each other pair of sun-like stars in the neighborhood came out of the Betty and Barney Hill star map work, and that smacks of UFOs, and we don't want anything to do with that.
 
 [01:02:29] Art Bell:  
 Well, that's true, isn't it?

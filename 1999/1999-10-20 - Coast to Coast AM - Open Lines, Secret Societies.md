@@ -1541,16 +1541,40 @@ Okay. Well. Okay. First of all, to clarify the master mason thing.
 Yeah.
 
 [01:22:35] Caller 9:  
-First, you petition a lodge. Usually by a friend, you have to be recommended. Then you're, they check your references, your background. Mm. Then you're proved, and then you're you go through a ceremony, and then you're a mason. Then you have to go. Then somebody is appointed to you to go through what they call your three blue degrees.
+First, you petition a lodge. Usually by a friend, you have to be recommended. Then you're, they check your references, your background.
+
+[01:22:46] Art Bell:  
+Mm.
+
+[01:22:47] Caller 9:  
+Then you're proved, and then you're you go through a ceremony, and then you're a mason. Then you have to go. Then somebody is appointed to you
+
+[01:22:59] Art Bell:  
+Mm-hmm.
+
+[01:23:00] Caller 9:  
+to go through what they call your three blue degrees. And-
 
 [01:23:06] Art Bell:  
 So when you're a blue mason, you're hardly anything at all.
 
 [01:23:10] Caller 9:  
-Well, well, you have to get your first three degrees to become a master mason. Mm-hmm. Then you're a master Mason, and then you can go on to go through the Scottish Rite.
+Well, well, you have to get your first three degrees to become a master mason.
+
+[01:23:13] Art Bell:  
+Mm-hmm.
+
+[01:23:14] Caller 9:  
+Then you're a master Mason,
+
+[01:23:15] Art Bell:  
+I see.
+
+[01:23:15] Caller 9:  
+and then you can go on to go through the Scottish Rite.
 
 [01:23:18] Art Bell:  
-Sorry, so then Master Mason is not as high as one would think.
+So all right, so then Master Mason is not as high as one would think.
 
 [01:23:22] Caller 9:  
 No, it's right the very beginning.

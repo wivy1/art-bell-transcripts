@@ -1424,7 +1424,25 @@ That for me?
 I said that should provide openings up to six meters.
 
 [02:05:48] Caller 23 (Scott):  
-Oh yes, in fact, I saw reports on the web cluster today of European stations working aurora on two meters. So that's how high it went. Wow. And what? And what now? If you combine Aurora, sporadic E, and the F layer openings you've been getting, you're going to see, you're going to definitely hear warbling. You're going to be hearing signals coming out from all kinds of different angles, and even time delays that are going to cause that. Time delays of microseconds, but enough to make you feel like you're warbling.
+Oh yes, in fact, I saw reports on the web cluster today of European stations working aurora on two meters. So
+
+[02:05:56] Art Bell:  
+Oh, cool.
+
+[02:05:56] Caller 23 (Scott):  
+that's how high it went.
+
+[02:05:58] Art Bell:  
+Wow.
+
+[02:05:58] Caller 23 (Scott):  
+And what- and what now, if you combine Aurora,
+
+[02:06:01] Art Bell:  
+Yes.
+
+[02:06:02] Caller 23 (Scott):  
+sporadic E, and the F layer openings you've been getting, you're going to see, you're going to definitely hear warbling. You're going to be hearing signals coming out from all kinds of different angles, and even time delays that are going to cause that. Time delays of microseconds, but enough to make you sound like you're warbling.
 
 [02:06:16] Art Bell:  
 Well, I'm a very happy camper because I bought a new HF rig not long ago, and I just got a 736R Yaesu, and I've got two meters, 440, six meters, and 1.2 gigs in it.
@@ -1433,7 +1451,7 @@ Well, I'm a very happy camper because I bought a new HF rig not long ago, and I 
 Not enough power.
 
 [02:06:31] Art Bell:  
-I'm getting a big problem.
+So I'm getting at it. I beg your pardon?
 
 [02:06:33] Caller 23 (Scott):  
 Not enough power without the amplifiers.
