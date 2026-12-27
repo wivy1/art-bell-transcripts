@@ -1271,7 +1271,7 @@ I wasn't talking about light affecting gravity. I was talking about light being 
 Okay. So a vacuum in itself would that be a place to start experimental wise to see if things react differently in those controlled environments?
 
 [01:43:13] Lisa Randall:  
-We don't really need to do that. What we can look for are just to see how gravity spreads out, how electromagnetism spreads out. So because gravity is so much weaker, it's a little harder to study gravity. So that's why we've only studied gravity down to distances of about tenth of a millimeter, whereas electromagnetism we understand down to distances of about ten to the minus seventeenth centimeters. So it's a huge difference.
+We don't really need to do that. What we can look for are just to see how gravity spreads out, how electromagnetism spreads out. So because gravity is so much weaker, it's a little harder to study gravity. So that's why we've only studied gravity down to distances of about tenth of a millimeter, whereas electromagnetism we understand down to distances of about 10 to the minus 17th centimeters. So it's a huge difference.
 
 [01:43:41] Art Bell:  
 When we get instruments capable of measuring gravity waves, is it your expectation that we will find much, Professor, that we do not understand? In other words, gravity fields that we were not prepared to understand should be there.
@@ -1295,10 +1295,10 @@ Well, the thing is, you need dramatic phenomena to happen in those other dimensi
 Well, when SETI goes looking for others, they look up near hydrogen. As a frequency, is there a similar marker with regard to gravity waves that one might want to look for?
 
 [01:45:12] Lisa Randall:  
-Yeah, that's an excellent question, and it really depends on your theory. So, for example, in this theory that explains the weakness of gravity, we know the specific frequency range we want to look in - it's about ten to the minus four megahertz - and that is actually what a future gravity wave detector will look for.
+Yeah, that's an excellent question, and it really depends on your theory. So, for example, in this theory that explains the weakness of gravity, we know the specific frequency range we want to look in - it's about 10 to the minus 4 megahertz - and that is actually what a future gravity wave detector will look for.
 
 [01:45:29] Art Bell:  
-Ten to the minus four megahertz. Is that what you said?
+10 to the minus 4 megahertz. Is that what you said?
 
 [01:45:33] Lisa Randall:  
 Yeah, I should look up those numbers.
@@ -1424,7 +1424,7 @@ Well, I don't know a lot about these experiments, so let me first qualify my rem
 Right?
 
 [01:54:21] Lisa Randall:  
-Well then, all of electromagnetism, all of RF, all of the stuff that involves electromagnetism, really looks the same as if those dimensions aren't even there. Those extra dimensions don't play any role at all in electromagnetism. They might only play a role in gravity. Now of course, if these things are in extra dimensions, then we would, in principle, have to worry about them. If the electromag, if suppose there wasn't a brane and electromagnetism did travel throughout the extra dimensions, but you know, if it did that, well, what would happen would be we would see particles that travel in the extra dimension that are charged. The electron would travel in the extra dimension and be charged, and so we know we haven't seen those extra charged particles. So that gives us a very strong constraint on what the size of the extra dimension could be. It's about 10 to the minus 17 centimeters if electromagnetism and the electron travel in the extra dimensions. So it's very unlikely the extra dimension plays a role in that case either. So this is the kind of thing I'm talking about. You can sort of put together what you know from other experiments and ask what role extra dimensions can play in this. And I think in this case we'd say it's very little. So that's just the way it is. I just want to correct something I said earlier about gravitational waves, which is just that they're in the millihertz frequency, ten to the minus four hertz, maybe ten to the minus three. Just want to make - get that number right.
+Well then, all of electromagnetism, all of RF, all of the stuff that involves electromagnetism, really looks the same as if those dimensions aren't even there. Those extra dimensions don't play any role at all in electromagnetism. They might only play a role in gravity. Now of course, if these things are in extra dimensions, then we would, in principle, have to worry about them. If the electromag, if suppose there wasn't a brane and electromagnetism did travel throughout the extra dimensions, but you know, if it did that, well, what would happen would be we would see particles that travel in the extra dimension that are charged. The electron would travel in the extra dimension and be charged, and so we know we haven't seen those extra charged particles. So that gives us a very strong constraint on what the size of the extra dimension could be. It's about 10 to the minus 17 centimeters if electromagnetism and the electron travel in the extra dimensions. So it's very unlikely the extra dimension plays a role in that case either. So this is the kind of thing I'm talking about. You can sort of put together what you know from other experiments and ask what role extra dimensions can play in this. And I think in this case we'd say it's very little. So that's just the way it is. I just want to correct something I said earlier about gravitational waves, which is just that they're in the millihertz frequency, 10 to the minus 4 hertz, maybe 10 to the minus 3. Just want to make - get that number right.
 
 [01:55:39] Art Bell:  
 Okay, that would be significantly different. That's for sure.
