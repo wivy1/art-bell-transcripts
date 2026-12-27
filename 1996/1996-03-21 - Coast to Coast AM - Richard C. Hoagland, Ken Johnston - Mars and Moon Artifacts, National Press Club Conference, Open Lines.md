@@ -1862,7 +1862,7 @@ Bite you probably bite you right in the hand.
 Yes, well, so to speak.
 
 [02:36:39] Art Bell:  
-All right, thank you very much for the call, sir. I appreciate it. Mad cow disease. You imagine having to slaughter 11 million cattle? Eleven million cattle-an entire nation's cattle-that's utterly unbelievable. They're moving in that direction. Oh, it can't jump species. I tell you, that sentence should be: We should make a collection of famous last words. In fact, write. Let me write that down. Famous last words. Not a big, a great category to ask you about, wouldn't it? Famous last words. Anybody else have any they want to contribute? Famous last words. It can't possibly jump species. Ah, that's the one I'm going to contribute right there. Said the scientist. East of the Rockies, you're on the air. Hello.
+All right, thank you very much for the call, sir. I appreciate it. Mad cow disease. You imagine having to slaughter 11 million cattle? 11 million cattle-an entire nation's cattle-that's utterly unbelievable. They're moving in that direction. Oh, it can't jump species. I tell you, that sentence should be: We should make a collection of famous last words. In fact, write. Let me write that down. Famous last words. Not a big, a great category to ask you about, wouldn't it? Famous last words. Anybody else have any they want to contribute? Famous last words. It can't possibly jump species. Ah, that's the one I'm going to contribute right there. Said the scientist. East of the Rockies, you're on the air. Hello.
 
 [02:37:47] Caller 15:  
 Hello, Mr. Bell.

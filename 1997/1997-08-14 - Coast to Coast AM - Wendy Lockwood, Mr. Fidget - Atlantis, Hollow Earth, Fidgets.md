@@ -2379,7 +2379,7 @@ They probably would last that long, wouldn't they?
 Oh yeah, I've got a stainless steel one in my pocket here. The shelf life is 10,000 years.
 
 [02:16:06] Art Bell:  
-Ten thousand.
+10,000.
 
 [02:16:07] Mr. Fidget:  
 No, I'm going to give it to my great grandkids.

@@ -1088,7 +1088,7 @@ Excuse me just below timberline at about what altitude then?
 About 11,000 feet.
 
 [02:04:32] Art Bell:  
-Eleven thousand, that's way up there.
+11,000, that's way up there.
 
 [02:04:33] Caller 6 (Ann):  
 Yeah, very thin air.

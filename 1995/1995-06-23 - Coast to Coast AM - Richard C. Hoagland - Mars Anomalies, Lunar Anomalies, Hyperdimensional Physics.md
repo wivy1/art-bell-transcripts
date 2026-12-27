@@ -1523,7 +1523,7 @@ Okay.
 It could detect the flickering of a star 1 million light years away, flickering at over 100,000 times per second. It could also detect a flickering coded laser beam, blinking, at 100,000 times per second, which is how many bits per second, Art?
 
 [01:32:22] Art Bell:  
-A hundred thousand.
+100,000.
 
 [01:32:22] Richard C. Hoagland:  
 100,000 bits per second.

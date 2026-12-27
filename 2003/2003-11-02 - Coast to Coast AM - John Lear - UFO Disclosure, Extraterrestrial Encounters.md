@@ -1031,7 +1031,7 @@ Yeah, I'm one of the top 21 top secret military witnesses. Went to Washington to
 How many thousand faxes went?
 
 [02:12:26] Caller 1 (Dan):  
-Twenty thousand.
+20,000.
 
 [02:12:27] Art Bell:  
 20,000 faxes. Okay, John. If you could talk to, I don't know, maybe Dr. Greer for example, and you were to sit down with Dr. Greer and talk to him about what he's doing, what would you say to him?

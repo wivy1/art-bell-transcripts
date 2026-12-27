@@ -176,7 +176,7 @@ And that's a nice variation. And then there's the superstring theory in which yo
 So in other words, until we actually see things begin beginning to come closer to us, and rather than redshift, we get a different color one night, then we'll know. Otherwise, it's all just theory. Is that about right?
 
 [00:19:32] Robert Anton Wilson:  
-Well, David Bohm, one of the great physicists, said maybe the laws of the universe are changing. Maybe we haven't been studying them long enough to notice it, but they may be different 300 years from now than they've been for the last three hundred.
+Well, David Bohm, one of the great physicists, said maybe the laws of the universe are changing. Maybe we haven't been studying them long enough to notice it, but they may be different 300 years from now than they've been for the last 300.
 
 [00:19:44] Art Bell:  
 Very good. Hold tight. We're at the bottom of the hour. We'll be right back. This is CBC.

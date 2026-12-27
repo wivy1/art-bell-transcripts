@@ -328,13 +328,19 @@ You know, you know the answer I get from most of them? Most psychics, they say, 
 Mm-hmm.
 
 [00:16:27] Art Bell:  
-In that way, cosmically, ultimately, it wouldn't work out. That there's some sort of, you know, karmic price to pay for greedily using your ability to find out what's going to happen on the Nasdaq or the Dow the next day or the next week, and and or to any single company or something like that, and that the great moral and ethical code of the cosmos won't allow that to occur. I see. So, in other words, that's baloney.
+In that way, cosmically, ultimately, it wouldn't work out. That there's some sort of, you know, karmic price to pay for greedily using your ability to find out what's going to happen on the Nasdaq or the Dow the next day or the next week, and and or to any single company or something like that, and that the great moral and ethical code of the cosmos won't allow that to occur.
+
+[00:16:56] Beverly Jaegers:  
+Well, you see, Art-
+
+[00:16:57] Art Bell:  
+So, in other words, that's baloney.
 
 [00:16:59] Beverly Jaegers:  
-Yeah, I didn't come in that door. I knew I'd never heard the word ESP. I was raised in a very anti-mystical family. I don't think anybody in the family ever knew a psychic, talked about one, ever been one, or been two one, strictly mostly cops. All
+Yeah, I didn't come in that door. I knew I'd never heard the word ESP. I was raised in a very anti-mystical family. I don't think anybody in the family ever knew a psychic, talked about one, ever been one, or been to one, strictly mostly cops.
 
-[00:17:19] Art Bell:  
-Right. Once again, here's Beverly Jaegers. Beverly, welcome back.
+[00:17:24] Art Bell:  
+All right. Once again, here's Beverly Jaegers. Beverly, welcome back.
 
 [00:17:28] Beverly Jaegers:  
 Well, thank you.

@@ -1954,7 +1954,7 @@ They took your children.
 Yes. And we were not allowed to see them for 110 days.
 
 [01:55:59] Art Bell:  
-A hundred and ten. Wait a minute! Wait a minute! Wait a minute! This requires a little explanation, Dolores. On what basis did they say they were taking your children?
+110. Wait a minute! Wait a minute! Wait a minute! This requires a little explanation, Dolores. On what basis did they say they were taking your children?
 
 [01:56:07] Caller 43 (Dolores):  
 They charged us with medical neglect.

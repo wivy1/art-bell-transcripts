@@ -242,7 +242,7 @@ Then, second, secondly, this is followed by a great asteroid impact upon the sea
 3,000 feet.
 
 [00:25:08] Larry Wilson:  
-Three thousand.
+3,000.
 
 [00:25:09] Art Bell:  
 Huh.

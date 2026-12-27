@@ -1347,13 +1347,13 @@ Now you be careful, and I'm going to tell you why to be careful. I just had Dann
 Huh.
 
 [01:26:31] Art Bell:  
-He had. He got yeah, 5,000 books. Five thousand.
+He had. He got yeah, 5,000 books. 5,000.
 
 [01:26:35] Jim Berkland:  
-Well, I can handle five thousand.
+Well, I can handle 5,000.
 
 [01:26:36] Art Bell:  
-You can handle five thousand.
+You can handle 5,000.
 
 [01:26:37] Jim Berkland:  
 Yes, I have a lot of newsletters left over.

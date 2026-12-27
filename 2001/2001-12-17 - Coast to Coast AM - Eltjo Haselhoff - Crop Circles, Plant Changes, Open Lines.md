@@ -890,7 +890,7 @@ Yes, but isn't it even possible though, professor, that we're just talking about
 Oh, absolutely. The thing is, though, that this effect seems to be present in nearly all of the crop circles that have appeared ever since we record them, and that's in the order of 10,000 in the last 25 years or so.
 
 [01:24:57] Art Bell:  
-Ten thousand.
+10,000.
 
 [01:24:58] Eltjo Haselhoff:  
 So, if there are in fact 10,000 of these formations and they all have these optical properties, obviously they cannot be designed by one single man. I mean, that or made by one group of people. There must have been many people involved, right? Hundreds, thousands of people.

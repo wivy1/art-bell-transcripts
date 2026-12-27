@@ -614,7 +614,7 @@ Yeah, 20 or 30 hertz. That's what I thought.
 Right.
 
 [01:10:52] Art Bell:  
-So a hundred thousand.
+So 100,000.
 
 [01:10:54] Gary E. Schwartz:  
 100,000 cycles per second, which is very, very high. I'm way above what the human ear can hear, and what we were looking for was not only whether or not we could establish some sort of feedback process between the two. This meant we had to have high-speed computers and high-speed microphones and so on, but also the question was to what extent could we get evidence that this process was different when Linda was, for example, attempting to receive communication with her father, than if she was looking at a picture, for example, of a control subject or a person that she didn't know,

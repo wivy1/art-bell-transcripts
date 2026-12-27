@@ -4045,13 +4045,19 @@ It's a lot of really good background information on- the name of the publication
 Would you turn your radio off, please?
 
 [03:13:07] Caller 56:  
-Oh, sure.
+Oh, sure. I will.
 
 [03:13:08] Art Bell:  
 Or there's going to be a doomsday comet that will get us all.
 
 [03:13:11] Caller 56:  
-Right. Okay. Yeah. Well, this one could do it, eh? Oh well, the subtitle.
+Right. Okay. Yeah. Well, this one could do it, eh?
+
+[03:13:16] Art Bell:  
+Uh, wha-
+
+[03:13:16] Caller 56:  
+The subtitle for this-
 
 [03:13:17] Art Bell:  
 Excuse me. What could do it?

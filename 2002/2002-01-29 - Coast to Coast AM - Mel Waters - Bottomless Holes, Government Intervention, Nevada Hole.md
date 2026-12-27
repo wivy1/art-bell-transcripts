@@ -920,7 +920,7 @@ Which was
 80,000 feet.
 
 [00:54:24] Art Bell:  
-Eighty thousand?
+80,000?
 
 [00:54:25] Mel Waters:  
 Eight thousand times ten, or eight zero zero zero is over 80,000 feet. Something like 15 miles of line went into that hole.

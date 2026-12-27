@@ -204,7 +204,19 @@ Well, you could do that. The old spark transmitters, which I think you're referr
 Yes.
 
 [00:19:32] Seth Shostak:  
-More than 100 years ago, the very earliest radio transmitters in the 1890s and so forth, they did make radio waves, and they made radio waves that made noise all over the band, just the way a bolt of lightning does. But as soon as you learn a little bit about you know radio engineering, you stop doing that because you're paying for all those kilowatt hours to make signals that are all over the dial. Whereas, in fact, you want them at a specific point on the dial because you get more information that way. So, you know, I don't think that they're using spark transmitters, but of course, you know, they didn't send me any email about what they're using, if they're using anything at all.
+More than 100 years ago, the very earliest radio transmitters in the 1890s and so forth, they did make radio waves, and they made radio waves that made noise all over the band, just the way a bolt of lightning does.
+
+[00:19:44] Art Bell:  
+Mm.
+
+[00:19:45] Seth Shostak:  
+But as soon as you learn a little bit about you know radio engineering, you stop doing that because you're paying for all those kilowatt hours to make signals that are all over the dial. Whereas, in fact, you want them at a specific point on the dial.
+
+[00:19:58] Art Bell:  
+Sure.
+
+[00:19:59] Seth Shostak:  
+Because you get more information that way. So, you know, I don't think that they're using spark transmitters, but of course, you know, they didn't send me any email about what they're using, if they're using anything at all.
 
 [00:20:08] Art Bell:  
 Right. So what I'm getting at here is, even if we don't get a specific signal, as it were, and we may or may not, who knows? But an increased noise floor might indicate an active civilization doing God knows what.

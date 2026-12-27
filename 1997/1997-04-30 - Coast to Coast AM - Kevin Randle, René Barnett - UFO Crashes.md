@@ -1608,7 +1608,7 @@ And a gentleman called in said in the early 1970s at a drive-in theater. I don't
 Not that one specifically, but I've heard similar things. A UFO made an appearance over a football game and 80,000 people saw it.
 
 [02:06:58] Art Bell:  
-Eighty thousand.
+80,000.
 
 [02:06:59] Kevin Randle:  
 80,000 people saw this thing, and so the Air Force, the Air Force, and the government would have us believe that UFO sightings are very rare and very few people see them. And the less education you have, the less sophistication you have, the more likely you are to see flying saucers. And the evidence just doesn't bear that out.

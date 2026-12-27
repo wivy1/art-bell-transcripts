@@ -2140,7 +2140,7 @@ Well, not always, not always.
 Roswell and there's some other.
 
 [02:41:59] Ellen Crystall:  
-Well, Roswell was only one. You know, there are about three hundred crashes since Roswell.
+Well, Roswell was only one. You know, there are about 300 crashes since Roswell.
 
 [02:42:06] Art Bell:  
 300 crashes.

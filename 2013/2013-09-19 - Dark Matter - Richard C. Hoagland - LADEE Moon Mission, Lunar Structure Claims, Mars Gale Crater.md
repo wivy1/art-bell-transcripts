@@ -420,19 +420,25 @@ Absolutely.
 And from this data, remember this is official NASA data. All we did was to scan it into the computer from a print I got from one of my sources at Goddard years ago. Paper trail, absolutely unquestionably from NASA. And when we scanned it and simply amped the contrast and the brightness, bingo! This amazing geometry pops out above the horizon. Above,
 
 [00:27:02] Art Bell:  
-All right,
+All right. All right.
 
 [00:27:03] Richard C. Hoagland:  
 Where there should be nothing at all,
 
 [00:27:04] Art Bell:  
-Right?
+Right. Question.
 
 [00:27:05] Richard C. Hoagland:  
 You should see nothing but a few stars.
 
 [00:27:06] Art Bell:  
-Question: I have a question. Obviously, it's been a long time since back in 1967, right? And at some point, NASA had to have explained what it is that we're seeing in this photograph. I want to know what they say.
+Question: I have a question.
+
+[00:27:08] Richard C. Hoagland:  
+Hmm?
+
+[00:27:10] Art Bell:  
+Obviously, it's been a long time since back in 1967, right? And at some point, NASA had to have explained what it is that we're seeing in this photograph. I want to know what they say.
 
 [00:27:24] Richard C. Hoagland:  
 Okay, NASA says, and it's actually in the caption: the brilliant beading along the horizon. They are attributing to electrostatically suspended dust a few inches above the lunar surface due to the electric fields between the daylight side and the nighttime on what's called the terminator, which moves westward at several miles per hour because of the slow rotation rate of the moon,

@@ -1506,7 +1506,7 @@ Well, in years.
 Well, the paleontologists say 20,000 years.
 
 [01:22:53] Art Bell:  
-Oh, just twenty thousand.
+Oh, just 20,000.
 
 [01:22:54] Caller 2 (Chuck):  
 But the they have found evidence in Russia, like on Wrangel Island, 3,000 years, and there's legends of people that would say that it's been within the last twelve fifteen hundred years. Some of these things. These and there were so many more animals.

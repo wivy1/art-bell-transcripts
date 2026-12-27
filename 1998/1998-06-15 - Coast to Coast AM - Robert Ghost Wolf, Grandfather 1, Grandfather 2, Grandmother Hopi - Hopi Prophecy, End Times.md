@@ -890,7 +890,7 @@ All right, wonderful. And the title of the two books,
 Last Cry and Winds of Change, which is like volume 2 of the Last Cry. And in the book there's over 400 prophecies.
 
 [02:25:14] Art Bell:  
-Four hundred. Okay, let's go to the phone and give some listeners an opportunity to ask questions. On the first-time caller line, you're on the air with Robert Ghost Wolf.
+400. Okay, let's go to the phone and give some listeners an opportunity to ask questions. On the first-time caller line, you're on the air with Robert Ghost Wolf.
 
 [02:25:24] Caller 1 (Dee):  
 Hello. Hey, this is Dee from Coon Rapids, Minnesota.
