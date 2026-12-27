@@ -95,10 +95,34 @@ Yep.
 And there'll be about 75 million people within a stone's throw of this. This will travel by the schoolyards, people's businesses, and of course their homes.
 
 [00:13:23] Art Bell:  
-How much additional facility is there for storage left to cover the next 100 years? Is it sufficient if it stayed where it was?
+How much additional facility is there for storage left to cover the next 100 years? Is it sufficient
+
+[00:13:30] Harry Reid:  
+Yes.
+
+[00:13:30] Art Bell:  
+if it stayed where it was?
 
 [00:13:31] Harry Reid:  
-What they would do is take them out of the cooling ponds, as I said at Calvert Cliffs, what they're doing there, take them out of the cooling ponds, put them in dry cask storage containers, which is which is on site storage, and certainly we've already spent at Yucca Mountain $8 billion, and it's estimated that by the time that's finished, it would be upwards of $80 billion, some say $100 billion, whereas you can store them on site for an average of maybe $10 million or $15 million per site. Think of how the savings of that to the American people and the safety factor involved. I mean, realistically, you're not going to be able to ship 135 ton casks all over America. People aren't going to allow that to happen. We have learned in years past that any time the federal government starts talking about you're okay with things nuclear, you go back to the early part of last century where they had these over the counter drugs that people used for arthritis and toothaches and stuff that rotted out people's bones and killed some. We know that X rays. They said that was safe. My father in law died as 53 years old from leukemia as a result of having worked as an X-ray technician as a young man. We know the above ground nuclear tests here in Nevada were extremely dangerous, made lots of people sick and killed people. So when the federal government comes to us and said, "Don't worry, don't worry, everything is going to be just fine. We're going to haul this stuff and nobody has to worry about a thing," we're dealing with the most poisonous substance known to man, plutonium, and you can't haul it safely, especially with terrorists waiting around every corner.
+What they would do is take them out of the cooling ponds, as I said at Calvert Cliffs, what they're doing there, take them out of the cooling ponds, put them in dry cask storage containers, which is which is on site storage, and certainly we've already spent at Yucca Mountain $8 billion, and it's estimated that by the time that's finished, it would be upwards of $80 billion, some say $100 billion, whereas you can store them on site for an average of maybe $10 million or $15 million per site. Think of how the savings of that to the American people and the safety factor involved. I mean, realistically, you're not going to be able to ship 135 ton casks all over America. People aren't going to allow that to happen. We have learned in years past that any time the federal government starts talking about you're okay with things nuclear, you go back to the early part of last century
+
+[00:14:24] Art Bell:  
+Mm-hmm.
+
+[00:14:25] Harry Reid:  
+where they had these over the counter drugs that people used for arthritis and toothaches and stuff
+
+[00:14:30] Art Bell:  
+Mm-hmm.
+
+[00:14:31] Harry Reid:  
+that rotted out people's bones and killed some.
+
+[00:14:33] Art Bell:  
+Mm-hmm.
+
+[00:14:33] Harry Reid:  
+We know that X rays. They said that was safe. My father-in-law died as a 53 years old from leukemia as a result of having worked as an X-ray technician as a young man. We know the above ground nuclear tests here in Nevada were extremely dangerous, made lots of people sick and killed people. So when the federal government comes to us and said, "Don't worry, don't worry, everything is going to be just fine. We're going to haul this stuff and nobody has to worry about a thing," we're dealing with the most poisonous substance known to man, plutonium, and you can't haul it safely, especially with terrorists waiting around every corner.
 
 [00:15:06] Art Bell:  
 And how long will this stuff have to be safely stored?
@@ -2281,10 +2305,34 @@ Holy mackerel! 43 states. Yep.
 And there will be about 75 million people within a stone's throw of this. This will travel by the schoolyards, people's businesses, and of course their homes.
 
 [02:16:26] Art Bell:  
-How much additional facility is there for storage left to cover the next 100 years? Is it sufficient if it stayed where it was?
+How much additional facility is there for storage left to cover the next 100 years? Is it sufficient
+
+[02:16:33] Harry Reid:  
+Yes.
+
+[02:16:34] Art Bell:  
+if it stayed where it was?
 
 [02:16:35] Harry Reid:  
-What they would do is take them out of the cooling ponds, as I said at Calvert Cliffs, what they're doing there, take them out of the cooling ponds, put them in dry cask storage containers, which is which is on site storage, and certainly we've already spent at Yucca Mountain $8 billion, and it's estimated that by the time that's finished, it would be upwards of $80 billion, some say $100 billion, whereas you can store them on site for an average of maybe $10 million or $15 million per site. Think of how the savings of that to the American people and the safety factor involved. I mean, realistically, you're not going to be able to ship 135 ton casks all over America. People aren't going to allow that to happen. We have learned in years past that any time the federal government starts talking about you're okay with things nuclear, you go back to the early part of last century where they had these over the counter drugs that people used for arthritis, toothaches, and stuff, rotted out people's bones and killed some. We know that X-rays. They said that was safe. My father-in-law died at 53 years old from leukemia as a result of having worked as an X-ray technician as a young man. We know the above ground nuclear tests here in Nevada were extremely dangerous, made lots of people sick and killed people. So when the federal government comes to us and said, "Don't worry, don't worry, everything is going to be just fine, we're going to haul this stuff, and nobody has to worry about a thing. We're dealing with the most poisonous substance known to man, plutonium, and you can't haul it safely, especially with terrorists waiting around every corner.
+What they would do is take them out of the cooling ponds, as I said at Calvert Cliffs, what they're doing there, take them out of the cooling ponds, put them in dry cask storage containers, which is which is on site storage, and certainly we've already spent at Yucca Mountain $8 billion, and it's estimated that by the time that's finished, it would be upwards of $80 billion, some say $100 billion, whereas you can store them on site for an average of maybe $10 million or $15 million per site. Think of how the savings of that to the American people and the safety factor involved. I mean, realistically, you're not going to be able to ship 135 ton casks all over America. People aren't going to allow that to happen. We have learned in years past that any time the federal government starts talking about you're okay with things nuclear, you go back to the early part of last century
+
+[02:17:28] Art Bell:  
+Mm-hmm.
+
+[02:17:29] Harry Reid:  
+where they had these over the counter drugs that people used for arthritis and toothaches and stuff
+
+[02:17:34] Art Bell:  
+Mm-hmm.
+
+[02:17:34] Harry Reid:  
+rotted out people's bones and killed some.
+
+[02:17:36] Art Bell:  
+Mm-hmm.
+
+[02:17:37] Harry Reid:  
+We know that X-rays. They said that was safe. My father-in-law died as a 53 years old from leukemia as a result of having worked as an X-ray technician as a young man. We know the above ground nuclear tests here in Nevada were extremely dangerous, made lots of people sick and killed people. So when the federal government comes to us and said, "Don't worry, don't worry, everything is going to be just fine, we're going to haul this stuff, and nobody has to worry about a thing," we're dealing with the most poisonous substance known to man, plutonium, and you can't haul it safely, especially with terrorists waiting around every corner.
 
 [02:18:10] Art Bell:  
 And how long will this stuff have to be safely stored?

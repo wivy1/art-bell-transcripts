@@ -2420,10 +2420,10 @@ Yeah, he tends to think that these aliens or so-called aliens are another attemp
 Well, you know, I've had a lot of people, or not a lot, but a few people write me and ask me if I felt that I was possessed in some way, and these were the communications that I was having, and of course I don't know I've never been actively possessed, so I don't know exactly what it feels like, but I don't think this was possession. And as far as your question about the spiritual realm, you know, there's just so many different avenues again that we can go down that way, and I have absolutely no idea. I believe, I firmly believe, because of the fabric of the content or the content of the conversations and the communication, I believe that it was another intelligence, a created intelligence from God. I didn't sense that it was evil intelligence, inherently evil anyway. So I don't know where to go with that question.
 
 [03:09:07] Art Bell:  
-All right, no, that's a good answer. First-time caller line, you're on the air.
+All right, no, that's a good answer. First-time caller line, you're on the air. Hi.
 
 [03:09:12] Caller 25 (Tim):  
-Hi, Art Bell.
+Art Bell?
 
 [03:09:13] Art Bell:  
 Yes.
@@ -2435,7 +2435,13 @@ Oh, great. Just listen to Dan and yourself.
 Right.
 
 [03:09:17] Caller 25 (Tim):  
-And a really great show tonight. Thank you. Coming from Canada.
+And a really great show tonight.
+
+[03:09:20] Art Bell:  
+Thank you.
+
+[03:09:20] Caller 25 (Tim):  
+Coming from Canada.
 
 [03:09:22] Art Bell:  
 Okay.
@@ -2443,50 +2449,95 @@ Okay.
 [03:09:22] Caller 25 (Tim):  
 And the snow is coming down, and you're so lucky to live in the South. You American.
 
-[03:09:28] Art Bell:  
+[03:09:25] Art Bell:  
 Well, it's raining. It's raining down here.
 
 [03:09:28] Caller 25 (Tim):  
-It is. Yeah. Okay, liquid sunshine, right?
+It is?
+
+[03:09:28] Art Bell:  
+Yeah.
+
+[03:09:29] Caller 25 (Tim):  
+Okay, liquid sunshine, right?
 
 [03:09:30] Art Bell:  
-Liquid sunshine. Absolutely.
+Liquid sunshine. Mm.
 
-[03:09:32] Caller 25 (Tim):  
-I know it's getting close to the end of the show, but I've been troubled by this thing for like many, many years.
+[03:09:31] Caller 25 (Tim):  
+Absolutely. I know it's getting close to the end of the show, but I've been troubled by this thing for like many, many years.
 
 [03:09:41] Art Bell:  
 What thing?
 
 [03:09:41] Caller 25 (Tim):  
-This thing that I'm 43 years of age. I'm an old guy, and like from Canada, you haven't heard too many war stories, like crazy things. But about four or five years ago, my hair started falling out the back of my head. I'm getting old. It's like they call it up here, growing a balding cap. You know, you understand. And one of my friends noticed. He said, "Tim, that's a hell of a scar you've got in the back of your head." I said, "What are you talking about? I've got a scar that's like over 4 inches on the back of my head."
+This thing that I'm 43 years of age. I'm an old guy, and like from Canada, you haven't heard too many war stories, like crazy things. But about four or five years ago, my hair started falling out the back of my head. I'm getting old. It's like they call it up here, growing a bathing cap.
+
+[03:09:59] Dan Sherman:  
+Mm-hmm.
+
+[03:10:00] Art Bell:  
+Yeah.
+
+[03:10:00] Caller 25 (Tim):  
+You understand? And one of my friends noticed. He said, "Tim, that's a hell of a scar you've got in the back of your head." I said, "What are you talking about? I've got a scar that's like over 4 inches on the back of my head."
 
 [03:10:13] Art Bell:  
 Really?
 
 [03:10:13] Caller 25 (Tim):  
-Yeah, yeah, really. And it's a funny thing because last Christmas, Christmas before, two years ago, back home with my mom, I said, "Hey, Mom, did I ever fall off my bicycle or anything like stupid like that?" Sure. And she said, "Oh no, no, you didn't, because I've never been in anyways, I had the family look at the back of my head, and I have a-it's a really bad scar, and it hasn't been detected till, as I said.
+Yeah, yeah, really. And it's a funny thing because last Christmas, Christmas before, two years ago, back home with my mom, I said, "Hey, Mom, did I ever fall off my bicycle or anything like stupid like that?"
+
+[03:10:25] Art Bell:  
+Sure.
+
+[03:10:26] Caller 25 (Tim):  
+And she said, "Oh no, no, you didn't." Because I've never been in the hospital. So anyways, I had the family look at the back of my head, and I have a-it's a really bad scar, and it hasn't been detected till, as I said.
 
 [03:10:38] Art Bell:  
 Till your hair fell out.
 
 [03:10:40] Caller 25 (Tim):  
-Until it fell out. Makes sense.
+Until it fell out.
 
 [03:10:41] Art Bell:  
-43 years of age.
+Makes sense.
+
+[03:10:41] Caller 25 (Tim):  
+At 43 years of age.
+
+[03:10:42] Art Bell:  
+Yep.
 
 [03:10:42] Caller 25 (Tim):  
-Yep. And I had a crew cut until I was about seven years of age, like you could see the back of my head, and no one noticed anything like that. And it wasn't there. It was not there.
+And I had a crew cut until I was about seven years of age, like you could see the back of my head, and no one noticed anything like that.
+
+[03:10:49] Art Bell:  
+And it wasn't there.
+
+[03:10:50] Caller 25 (Tim):  
+It was not there.
 
 [03:10:51] Art Bell:  
-Well, you know what I would recommend to you? I don't- Go see a doctor. Yeah, absolutely. I'm serious, and get an MRI and see if you've got something in there.
+Well, you know what I would recommend to you?
+
+[03:10:53] Caller 25 (Tim):  
+I don't- Go see a doctor.
+
+[03:10:55] Art Bell:  
+Yeah, absolutely. I'm serious.
+
+[03:10:56] Caller 25 (Tim):  
+Well, I-
+
+[03:10:56] Art Bell:  
+And get an MRI and see if you've got something in there.
 
 [03:11:00] Caller 25 (Tim):  
-Art, Art, Art! Come on, come on. It's not going to happen.
+Art, Art, Art! Come on, come on. That's not going to happen, but I-
 
 [03:11:04] Art Bell:  
-But why not?
+Why not?
 
 [03:11:04] Caller 25 (Tim):  
 Well, because you know,
@@ -2495,7 +2546,13 @@ Well, because you know,
 If I had a scar, particularly a big and long one that I couldn't account for, I'd want to know why.
 
 [03:11:12] Caller 25 (Tim):  
-Well, the only thing that scared me is I fell off a Ski-Doo trailer up here a year ago last summer, and I had a displaced collarbone, and I had the surgery to put it back in place. And that's the only place, the only time, excuse me, I've ever been in a hospital, and it was surgery. So I asked a doctor about this thing, like as a joke. Yeah. He looked at that, and he's a surgeon. He's an orthopedic surgeon.
+Well, the only thing that scared me is I fell off a Ski-Doo trailer up here a year ago last summer, and I had a displaced collarbone, and I had the surgery to put it back in place. And that's the only place, the only time, excuse me, I've ever been in a hospital, and it was surgery. So I asked the doctor about this thing, like as a joke.
+
+[03:11:32] Art Bell:  
+Yeah.
+
+[03:11:32] Caller 25 (Tim):  
+And he looked at that, and he's a surgeon. He's an orthopedic surgeon.
 
 [03:11:35] Art Bell:  
 What did he say?
@@ -2504,10 +2561,22 @@ What did he say?
 He said that is a surgical scar in the back of your head.
 
 [03:11:40] Art Bell:  
-All right. Well, in the end of conversation, I would have it checked out. That's right. I would go to a doctor and have an MRI. And obviously, if it's been confirmed as a surgical scar and you didn't have surgery, it's a no excuse the expression no brainer, sir. Wildcard line, you're on the air with Dan Sherman. Hello.
+All right. Well, in the end of conversation, I would-
+
+[03:11:42] Dan Sherman:  
+Have it checked out.
+
+[03:11:43] Art Bell:  
+That's right. I would go to a doctor and have an MRI. And obviously, if it's been confirmed as a surgical scar and you didn't have surgery, it's a no- excuse the expression- no-brainer, sir. Wildcard line, you're on the air with Dan Sherman. Hello.
 
 [03:11:59] Caller 26 (Professor):  
-Good morning, Art. Good morning, Dan. This is Professor here in Columbus, Georgia.
+Good morning, Art. Good morning, Dan.
+
+[03:12:01] Dan Sherman:  
+Morning.
+
+[03:12:01] Caller 26 (Professor):  
+This is Professor here in Columbus, Georgia.
 
 [03:12:03] Art Bell:  
 Yes, sir.
@@ -2516,13 +2585,19 @@ Yes, sir.
 You know my take on this, Art. By the way, you know I was right about the Phoenix Lights. Remember when I predicted they were a hologram to you and Lam Lips here? Anyway, Dan, have you ever considered that it's possible that this intelligence that you were in contact with could be of the realm of demons? Because I've had some encounters with them personally, and then they can come on as nice guys and they can come on as evil people. You know, their whole job is deception.
 
 [03:12:32] Art Bell:  
-Well, again, as a Dan comes from a background as a fundamentalist Christian, so I would imagine that probably occurred to you, didn't it?
+Well, again, as a- Dan comes from a background as a fundamentalist Christian, so I would imagine that probably occurred to you, didn't it?
 
 [03:12:41] Dan Sherman:  
-Well, you know, it never occurred to me until people started to bring it up, I mean, after the story came out, and but you know, I actually have experienced in within the church, and you know, because I come from a Pentecostal background, I've experienced you know things such as that, not personally, but have seen it, and so I'm very wary of that, but this never crossed my mind that it was of any type of demonic origin, yeah, origin. It was just because I didn't sense that that I was in danger in any way. I didn't sense any of that. Again, but you know, you never know. I have absolutely no idea. I can't say it
+Well, you know, it never occurred to me until people started to bring it up, I mean, after the story came out, and but you know, I actually have experienced in within the church, and you know, because I come from a Pentecostal background, I've experienced you know things such as that, not personally, but have seen it, and so I'm very wary of that, but this never crossed my mind that it was of any type of demonic-
+
+[03:13:15] Art Bell:  
+Origin.
+
+[03:13:15] Dan Sherman:  
+Yeah, origin. It was just because I didn't sense that that I was in danger in any way. I didn't sense any of that. Again, but you know, you never know. I have absolutely no idea. I can't say it for sure.
 
 [03:13:32] Art Bell:  
-For sure. I take it there are many, many more details in your book.
+I take it there are many, many more details in your book.
 
 [03:13:36] Dan Sherman:  
 Oh yeah.

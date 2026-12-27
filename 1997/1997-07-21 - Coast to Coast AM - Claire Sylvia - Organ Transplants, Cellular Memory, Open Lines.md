@@ -1987,7 +1987,13 @@ Well, I have a chapter in my book where some scientists are addressing these iss
 Yes.
 
 [01:58:39] Claire Sylvia:  
-There's talk about energy fields. It's really very exciting that this is open now for discussion. And there's a woman called Julie Motz who's doing very exciting work. She's working right along in the OR rooms with the surgeons in New York at Columbia Presbyterian Hospital, who are doing these transplants. And when the organs come in from the donors before they are transferred into the recipients' bodies, she does healing, cleansing work with the organs, freeing the trauma from the spirit, from the organs, so that they go in a clean way. I believe this is what my processing through the years that I actually did without knowing that I was doing it. That this was happening to me.
+There's talk about energy fields. It's really very exciting that this is open now for discussion. And there's a woman called Julie Motz who's doing very exciting work. She's working right along in the OR rooms with the surgeons in New York at Columbia Presbyterian Hospital, who are doing these transplants. And when the organs come in from the donors before they are transferred into the recipients' bodies, she does healing, cleansing work with the organs, freeing the trauma from the spirit, from the organs, so that they go in a clean way.
+
+[01:59:18] Art Bell:  
+Huh.
+
+[01:59:18] Claire Sylvia:  
+And I believe this is what my processing through the years that I actually did without knowing that I was doing it. That this was happening to me.
 
 [01:59:26] Art Bell:  
 All right, Claire, we're at the top of the hour, so relax. And when we come back, if you wouldn't mind taking a few calls.
@@ -2017,10 +2023,22 @@ Yeah, in a way, it was because it was like where was this information coming fro
 And some of his dreams too, I guess.
 
 [02:07:16] Claire Sylvia:  
-Dreams that were coming through me. They were becoming my dreams, but they were really of him.
+His dreams that were coming through me.
+
+[02:07:18] Art Bell:  
+Whew.
+
+[02:07:19] Claire Sylvia:  
+They were becoming my dreams, but they were really of him.
 
 [02:07:23] Art Bell:  
-All right. Again, your book is Change of Heart. A change of heart. A change of heart.
+All right. Again, your book is Change of Heart. A Change of-
+
+[02:07:26] Claire Sylvia:  
+A Change of Heart.
+
+[02:07:26] Art Bell:  
+A Change of Heart.
 
 [02:07:27] Claire Sylvia:  
 A memoir, co-authored by me, Claire Sylvia, and William Novak.
@@ -2035,13 +2053,13 @@ I hope you read it.
 Who is William Novak?
 
 [02:07:38] Claire Sylvia:  
-William Novak wrote Iacocca. He wrote Ollie North, Mayflower Madam, the Nancy Reagan story, Tip O'Neill, Magic Johnson. His fantasy was always to write for a non-celebrity who had a compelling story, who was accessible to him.
+William Novak wrote Iacocca. He wrote Ollie North, Madam Mayflower, the Nancy Reagan story, Tip O'Neill, Magic Johnson. His fantasy was always to write for a non-celebrity who had a compelling story, who was accessible to him.
 
 [02:07:57] Art Bell:  
 You've got a compelling story, all right.
 
 [02:07:58] Claire Sylvia:  
-Yeah, and we live a town apart. So we, when we got together, we started writing almost every day, and it was a wonderful collaboration. We're still we become good friends.
+Yeah, and we live a town apart. So we, when we got together, we started writing almost every day, and it was a wonderful collaboration. We're still- we've become good friends.
 
 [02:08:09] Art Bell:  
 When did the operation take place? What date?
