@@ -1424,7 +1424,7 @@ I don't think so. Well, I don't think so because if we could connect Flight 800 
 Right, but I, you know, I fly a lot, and you know, planes don't just drop an engine and fall out of
 
 [01:57:54] Art Bell:  
-The sky. Well, seven forty sevens generally don't. That's right. But I look-if we had it connected to Iraq, I guarantee they would have said so, and it would have been politically a ninety percenter to go after Iraq for that. So they-they would have said so. We-we don't know yet.
+The sky. Well, 747s generally don't. That's right. But I look-if we had it connected to Iraq, I guarantee they would have said so, and it would have been politically a ninety percenter to go after Iraq for that. So they-they would have said so. We-we don't know yet.
 
 [01:58:09] Caller 14:  
 Right, and the thing with that, you know, it'll be literally months before they'll ever delve up all the, you know, pertinent forensic evidence.

@@ -720,7 +720,7 @@ He looked awful. He looked devastated. He looked horrified. And I've been thinki
 Or maybe something like this could have been Air Force One.
 
 [01:23:35] Caller 4 (Anne):  
-Yes, because it's a seven forty-seven also.
+Yes, because it's a 747 also.
 
 [01:23:39] Art Bell:  
 Sure, sure, yes, sure. The answer is yes. They could have.

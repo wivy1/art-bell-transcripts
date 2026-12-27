@@ -3043,7 +3043,7 @@ Yeah.
 Wouldn't that be awful?
 
 [03:00:45] Art Bell:  
-Well, I would think the guy driving the seven forty seven would win.
+Well, I would think the guy driving the 747 would win.
 
 [03:00:49] Caller 42:  
 Yeah, yeah, that's true.
