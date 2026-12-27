@@ -1481,7 +1481,7 @@ But it was rather yeah it was rather interesting when I heard first, and as long
 Fifty one, I think is where they were.
 
 [02:32:20] Caller 3 (Rand):  
-What area 51?
+What Area 51?
 
 [02:32:21] Art Bell:  
 Right. Okay. Right. Okay.

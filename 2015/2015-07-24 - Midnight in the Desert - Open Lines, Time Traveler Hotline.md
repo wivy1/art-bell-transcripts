@@ -1233,7 +1233,7 @@ Want to take a ride?
 Yes, indeed. All right. Well, listen. Thank you very much for the call. On my time traveler line, they're all ringing. Everything in here is lit up like a Christmas tree. Remember, ArtBell51. That's my Twitter, ArtBell51. Maybe toward the bottom of the hour, I'm going to go on Periscope. So this is Midnight.
 
 [01:15:38] Ross Mitchell (recording):  
-Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
+Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:15:55] Art Bell:  
 Got a little hitch in its giddyap there. All right, so that is the public number 952-225-5278. Time travelers, which frankly seem to abound, come to us through Roswell. That's right, through Roswell. The number to call if you're a real time traveler 575-208-7787, 575-208-7787. And if you're overseas, all you've got to do is Skype us MITD55, MITD55. Let's go to Wayne, Michigan, and say, "Yo, you're on the air, midnight."
@@ -1953,7 +1953,7 @@ Yes. It still spooks me. Still spooks me. Just telling you the story.
 Yeah, I'm sure. All right, thank you very much. Can you imagine that just blasted into the past, where you can clearly see it's a past? Oh my! We'll be right back.
 
 [01:46:46] Ross Mitchell (recording):  
-Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
+Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:47:00] Art Bell:  
 That would be me. We're doing open lines. Anything you want to talk about is absolutely fair game. We do have a line open for time travelers, and that number goes or is routed, I guess, through Roswell, New Mexico, it's area code 575-208-7787. And I must say, we have done very well in the time traveler category. Now, there's no way to know if you know if we're really talking to a time traveler or not. But in all seriousness, I do think that time travel either is happening now, people can actually travel in time, or will be able to travel in time. And when you talk to people like this and you question them about you know when they are and what's going on, then whenever then is, you get some interesting answers. And of course, you can sort of write it down. And if you're still alive when that year comes, I'm still bothered by this cell phones get thicker thing. That just can't be. I would go with the fellow who said implants. Right? On Skype, it's - how do I pronounce your name?
