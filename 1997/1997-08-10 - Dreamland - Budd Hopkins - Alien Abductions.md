@@ -527,7 +527,7 @@ Did they do the same? Did they supply you with sketches at any point?
 Yes, I have sketches from everybody, and I have reproduced those sketches in the book. But that's only part of it. Ultimately, I rounded up another witness who was driving down with her boyfriend, and he saw the UFO too down on the FDR Drive, which is an elevated highway directly above where these political figures' cars had stopped, and they saw the UFO. And they have a period of missing time, apparently, but they described the UFO in exactly the same position above the building. I have somebody uptown, higher up in Manhattan, who was having an abduction experience that night. Who saw that while she was being taken into a UFO at her location, she saw this orange-red UFO downtown in the area of Linda's building. I also have somebody who lived in Linda's apartment complex who woke up that night feeling extremely strange and found the entire courtyard of her building. It's the building that Linda was abducted from. The whole courtyard was lit up by a very uncanny, very frightening light. She said she would never sleep. She had her husband actually move the bed away from the window. She was afraid. After that, not knowing, of course, what had happened to anybody, she didn't want to ever be near that window again.
 
 [01:01:47] Art Bell:  
-I can understand that. All right, Budd, hold tight. We're at the bottom of the hour. My guest is Budd Hopkins. You're hearing the witnessed story. It is absolutely remarkable. Perhaps NOVA should have done a bit on that. What do you think? I'm Art Bell from the High Desert near Dreamland. This is Dreamland.
+I can understand that. All right, Budd, hold tight. We're at the bottom of the hour. My guest is Budd Hopkins. You're hearing the Witnessed story. It is absolutely remarkable. Perhaps NOVA should have done a bit on that. What do you think? I'm Art Bell from the High Desert near Dreamland. This is Dreamland.
 
 [01:02:16] Unknown Speaker 1 (recording):  
 The Talk Station, AM 1500 KSTP.
@@ -1061,7 +1061,7 @@ I have so many questions, I'm just going to shorten it down. You talked in your 
 No. She, I have to say, she did have one experience with Richard, an abduction experience that occurred after the time frame of the book. They were abducted again, and it's quite a strange experience. I have a tape recording from Richard dealing with that very briefly, but Linda is the kind of person who doesn't really want to explore her experiences. She wishes it would stop. She doesn't like what's happened. It's created a lot of havoc within her family, with her children, and so I have a feeling that she might downplay certain recollections when she talks to me.
 
 [01:49:02] Caller 3:  
-Well, I read in your intruders, and I think that it was Kathy Jordan that wrote the book afterwards. Abducted.
+Well, I read in your Intruders, and I think that it was Kathy Jordan that wrote the book afterwards. Abducted.
 
 [01:49:12] Budd Hopkins:  
 Yes.

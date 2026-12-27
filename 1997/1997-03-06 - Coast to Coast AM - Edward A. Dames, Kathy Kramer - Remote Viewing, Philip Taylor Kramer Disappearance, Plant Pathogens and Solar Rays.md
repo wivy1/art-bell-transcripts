@@ -1039,7 +1039,7 @@ David Morehouse was with the remote viewing unit for about a year, little over a
 Okay.
 
 [01:46:48] Edward A. Dames:  
-And he was taught through the upper intermediate stages of what then was called coordinate remote viewing. Dave was discharged from the army for less than honorable conditions, and some of your listeners who care to familiarize themselves with Dave's case know that he wrote a book, Psychic warrior, and Dave has been in trouble both in the military and has been accused of prevarication in a lot of his public works. And I think the best assessment that a reader or someone who cared to inquire about David Morehouse could make would be simply to go out and listen to what he see what he's done and see what he said and and to and to judge them themselves. I'm not going to do that.
+And he was taught through the upper intermediate stages of what then was called coordinate remote viewing. Dave was discharged from the army for less than honorable conditions, and some of your listeners who care to familiarize themselves with Dave's case know that he wrote a book, Psychic Warrior, and Dave has been in trouble both in the military and has been accused of prevarication in a lot of his public works. And I think the best assessment that a reader or someone who cared to inquire about David Morehouse could make would be simply to go out and listen to what he see what he's done and see what he said and and to and to judge them themselves. I'm not going to do that.
 
 [01:47:50] Art Bell:  
 All right, Buchanan, Courtney Brown, others, remote viewers are all at each other's throats.
@@ -1645,7 +1645,7 @@ Okay.
 Next question.
 
 [02:24:45] Caller 10:  
-Two items. These are shorter. I heard here recently, firsthand, remote viewer and author, psychic warrior author David Morehouse, state TWA 800 was hit with a high energy beam. Would you allow him and Major Dames to come on the show at the same time together?
+Two items. These are shorter. I heard here recently, firsthand, remote viewer and author, Psychic Warrior author David Morehouse, state TWA 800 was hit with a high energy beam. Would you allow him and Major Dames to come on the show at the same time together?
 
 [02:25:06] Art Bell:  
 Well, I'm not sure what the point would be. Major Dames has already commented on Mr. Morehouse, and they have diverging views of what happened to Flight 800.

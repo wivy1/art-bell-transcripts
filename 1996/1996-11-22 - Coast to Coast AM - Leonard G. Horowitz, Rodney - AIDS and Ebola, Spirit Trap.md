@@ -389,7 +389,7 @@ I said that. Now, here's the evidence for it. And I was, I was, I told at least 
 I recall.
 
 [00:27:37] Leonard G. Horowitz:  
-Okay. Now, starting in January, I was already predicting to healthcare professionals throughout the United States during OSHA compliance and infection control seminars that they could expect another Ebola outbreak sometime soon. How was I able to predict that, given it had not broken out for 20 years? Here's how: as a media expert, all you have to do is read between the lines, read the writing on the wall. First of all, I'm going to call on your memory here. Remember, the movie outbreak was trouncing its competitions in the box office.
+Okay. Now, starting in January, I was already predicting to healthcare professionals throughout the United States during OSHA compliance and infection control seminars that they could expect another Ebola outbreak sometime soon. How was I able to predict that, given it had not broken out for 20 years? Here's how: as a media expert, all you have to do is read between the lines, read the writing on the wall. First of all, I'm going to call on your memory here. Remember, the movie Outbreak was trouncing its competitions in the box office.
 
 [00:28:08] Art Bell:  
 Yes.
@@ -506,7 +506,7 @@ That's a terribly serious allegation.
 Unfortunately, there's based on all the scientific facts as well as the circumstantial evidence. Any fool would have to speculate that that is a seriously plausible theory and explanation for the events. Again, remember. it was the same strain, virtually identical to Ebola Zaire. How could a same virus that mutates extremely rapidly, with no known host species, go 20 years, over a thousand miles, and come out the same exact virus, or virtually identical?
 
 [00:35:33] Art Bell:  
-You know what you're saying is so close to outbreak that it's not even funny. None of it's funny, but I mean, it really is very close to the investigative side of outbreak, isn't it?
+You know what you're saying is so close to Outbreak that it's not even funny. None of it's funny, but I mean, it really is very close to the investigative side of Outbreak, isn't it?
 
 [00:35:45] Leonard G. Horowitz:  
 Well, Robin Cook is a physician. He did exactly what I did. He went into to the research literature and he started to dig. And what I found in the government documents and the scientific reports would make anyone's hair stand on end. I mean, if you're basically normal human being with basic loving motives and ethics and morals, you can't conceive of what these people have done. You just cannot.
