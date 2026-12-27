@@ -892,7 +892,19 @@ He wrote him a letter.
 I got you. All right. So you trust the man as a source? What's he saying now?
 
 [01:28:49] Caller 1:  
-Correct. He emailed me with an attachment, stating in it, and I'll try and put it in a nutshell because I don't know how much time I have to talk about this. that what's to come is on or about November the 14th. You're going to see a major pullout in the stock market, and the reason behind that is, you know, I'll get to that. On or about the turn of the century, of course, the new year, he alluded to in his letter, and I'm not going to use any exact quotes because he writes in quite a unique fashion, and you might recognize that. Yes, that several major U.S. cities will be destroyed, and he said that the government is going to allude to possible extraterrestrial source of this occurrence. He said that the reason will be that in order to jump into a type of martial law-
+Correct. He emailed me with an attachment, stating in it, and I'll try and put it in a nutshell because I don't know how much time I have to talk about this, that what's to come is on or about November the 14th. You're going to see a major pullout in the stock market, and the reason behind that is, you know, I'll get to that. On or about the turn of the century, of course, the new year, he alluded to in his letter, and I'm not going to use any exact quotes because he writes in quite a unique fashion, and-
+
+[01:29:36] Art Bell:  
+Yes.
+
+[01:29:36] Caller 1:  
+You might recognize that.
+
+[01:29:38] Art Bell:  
+Yes.
+
+[01:29:40] Caller 1:  
+That several major U.S. cities will be destroyed, and he said that the government is going to allude to possible extraterrestrial source of this occurrence. He said that the reason will be that in order to jump into a type of martial law-
 
 [01:30:17] Art Bell:  
 You've got to have an emergency, right?
