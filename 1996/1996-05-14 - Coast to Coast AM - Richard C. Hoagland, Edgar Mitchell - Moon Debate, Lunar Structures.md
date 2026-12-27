@@ -569,13 +569,19 @@ Well, what in the world are you doing?
 No, no, no. The radical difference is we're looking at effects on film and optical effects consistent with known physics, and trying to explain what we're seeing in the images, and speculating who did it and where they came from, that is real speculation. I have no idea.
 
 [00:53:24] Edgar Mitchell:  
-But wait a minute, what type of I think the structure here is our problem. I don't have any problem at all with a molecular effect, but when you're talking an unnatural structure, then you're talking something that is not occurring by natural physics. Okay,
+But wait a minute, what type of I think the structure here is our problem. I don't have any problem at all with a molecular effect, but when you're talking an unnatural structure, then you're talking something that is not occurring by natural physics.
 
 [00:53:44] Richard C. Hoagland:  
-Let me give you some more
+Okay, let me give you some more data.
 
 [00:53:45] Edgar Mitchell:  
-Data. So then you need to address if it's an unnatural structure. How did it get there? And that is not speculation. Well, no, I mean part of your theory.
+So then you need to address if it's an unnatural structure. How did it get there? And that is not speculation.
+
+[00:53:53] Richard C. Hoagland:  
+Well, no, I mean, obviously-
+
+[00:53:53] Edgar Mitchell:  
+That is a part of your theory.
 
 [00:53:55] Richard C. Hoagland:  
 Okay, if it's an unnatural structure, and we can agree, and you and I are obviously not going to agree tonight that it's unnatural. But let's assume at some point we get to where we agree. If we agree that it's unnatural, then of course the next question is who built it.
@@ -593,25 +599,37 @@ Aren't you claiming it's unnatural?
 At based on what we looked at, four years of data from manned and unmanned missions, I would be hard pressed to explain this as anything now but an unnatural set of explanations.
 
 [00:54:27] Edgar Mitchell:  
-Okay, then you've jumped right into it. Don't gloss it over. If you're having to claim it's unnatural, that opens up an entirely different ballgame of explanation.
+Okay, then you've jumped right into it. Don't gloss it over.
+
+[00:54:29] Richard C. Hoagland:  
+No.
+
+[00:54:29] Edgar Mitchell:  
+If you're having to claim it's unnatural, that opens up an entirely different ballgame of explanation.
 
 [00:54:34] Richard C. Hoagland:  
 Well, no,
 
 [00:54:35] Edgar Mitchell:  
-I would say it has to be natural. As a use Occam's razor, you must approach it with a more simple explanation if possible. And if that doesn't work, go to your unnatural. But let's look at natural explanations.
+I would say it has to be natural. As a- use Occam's razor. You must approach it with a more simple explanation if possible. And if that doesn't work, go to your unnatural. But let's look at natural first.
 
-[00:54:49] Richard C. Hoagland:  
-Why is unnatural versus natural a simpler explanation? In your own book, Ed, and I'm sitting here, by the way, fascinated by your book, and I heartily recommend it, The Way of the Explorer. All right, with Dwight Williams. Let's mention your other author, okay?
+[00:54:47] Richard C. Hoagland:  
+But wait a minute. Why is unnatural versus natural a simpler explanation? In your own book, Ed, and I'm sitting here, by the way, fascinated by your book, and I heartily recommend it, The Way of the Explorer. All right, with Dwight Williams. Let's mention your other author, okay?
 
-[00:55:02] Art Bell:  
-Richard,
+[00:55:02] Edgar Mitchell:  
+Yeah, sure.
 
 [00:55:04] Richard C. Hoagland:  
-You make the case for the phenomena of ESP and telepathy and a whole series of avant-garde experiences. Richard, most people are unnatural.
+You make the case for the phenomena of ESP and telepathy and a whole series of avant-garde experiences.
+
+[00:55:14] Art Bell:  
+Richard.
+
+[00:55:14] Richard C. Hoagland:  
+Most people are unnatural.
 
 [00:55:15] Art Bell:  
-Richard, you're headed off into a good direction, but I don't want you to unwind it with a break. We're at a break, so gentlemen, relax, get a cup of coffee, whatever. We'll be right back to you, Richard C. Hoagland, and Doctor Edgar Mitchell, the Apollo 14 astronaut, are my guests. We'll be back.
+Richard, you're headed off into a good direction, but I don't want you to unwind it with a break. We're at a break, so gentlemen, relax, get a cup of coffee, whatever. We'll be right back to you. Richard C. Hoagland and Doctor Edgar Mitchell, the Apollo 14 astronaut, are my guests. They'll be back.
 
 [00:55:43] Art Bell:  
 To our debate. Gentlemen, can either one or both of you explain any way that these structures, as you have described, Richard, could possibly be a natural phenomenon? They would have to be unnatural by definition, wouldn't they?
