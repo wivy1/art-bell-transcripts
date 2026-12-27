@@ -2902,7 +2902,7 @@ Like the ground sloth.
 Right.
 
 [03:49:22] Peter von Puttkamer:  
-Those things are huge. They're like 10 feet high. They have fangs about 5 inches long, and they weigh about 2,000 pounds. And they have actually found evidence that basically early Native Americans were corralling these and penning them like cattle in caves and like domesticating them. They were around at the same time, five to ten thousand years ago. These things still walked around the New World, and there are suggestions that these animals may still be there. So we're looking at a whole, you know, doing more of these programs. We're hoping there's a public interest in this, and we want to do.
+Those things are huge. They're like 10 feet high. They have fangs about 5 inches long, and they weigh about 2,000 pounds. And they have actually found evidence that basically early Native Americans were corralling these and penning them like cattle in caves and like domesticating them. They were around at the same time, 5 to 10 thousand years ago. These things still walked around the New World, and there are suggestions that these animals may still be there. So we're looking at a whole, you know, doing more of these programs. We're hoping there's a public interest in this, and we want to do.
 
 [03:50:06] Art Bell:  
 Oh, there's a gigantic interest in this.

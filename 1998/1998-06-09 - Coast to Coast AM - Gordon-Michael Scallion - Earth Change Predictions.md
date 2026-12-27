@@ -376,7 +376,7 @@ Right. Now the key thing is, what is causing the magma to stir? You know, what i
 Right.
 
 [00:55:52] Gordon-Michael Scallion:  
-And is this a cycle? Now we know, for example, by taking ice core samples and just core samples, and measuring the magnetites in these samples, we know that the Earth's magnetic field changes, and in many cases, perhaps thousands of cases, it reverses its direction, and it seems to occur on a cycle of about ten or twelve thousand years.
+And is this a cycle? Now we know, for example, by taking ice core samples and just core samples, and measuring the magnetites in these samples, we know that the Earth's magnetic field changes, and in many cases, perhaps thousands of cases, it reverses its direction, and it seems to occur on a cycle of about 10 or 12 thousand years.
 
 [00:56:17] Art Bell:  
 A pole reversal.

@@ -272,7 +272,7 @@ A myth of science.
 A myth. Well, science is really- I mean, science is a myth based upon the myth that we can understand the world mathematically, and we see certain correspondences which more or less fit that. So we are mythological. We're storytellers, and scientists are just the mathematical end of storytelling.
 
 [00:43:24] Art Bell:  
-All right. Well, how do we get from something that is theoretically smaller than a quark? In where there is nothing else, there is nothing else moving. There's no reference. There's no other matter, and there is this sudden explosion, resulting in the amount of matter that we now are able to see in look back time to I don't know, ten, thirteen billion years, whatever it is. We can look back now. It just doesn't seem reasonable to me.
+All right. Well, how do we get from something that is theoretically smaller than a quark? In where there is nothing else, there is nothing else moving. There's no reference. There's no other matter, and there is this sudden explosion, resulting in the amount of matter that we now are able to see in look back time to I don't know, 10, 13 billion years, whatever it is. We can look back now. It just doesn't seem reasonable to me.
 
 [00:43:51] Fred Alan Wolf:  
 No, it isn't reasonable. The universe itself is not fully reasonable. It's not fully logical. There are many areas which we simply can't. We don't have the language or the tools to really find out. So to say the universe began as a point smaller than a quark, down to a size which is so small as to be well beyond any practicality at all, is a model. It's a story, and I can't think of a better one.
@@ -641,7 +641,7 @@ In other words, that's the only hope.
 And the younger generation comes up and says, "What the hell are those guys all worried about? Of course, you can do that."
 
 [01:19:55] Art Bell:  
-Your view on the existence of intelligent life elsewhere? I refer now out to the edge, whatever it is, ten, twelve billion years, whatever.
+Your view on the existence of intelligent life elsewhere? I refer now out to the edge, whatever it is, 10, 12 billion years, whatever.
 
 [01:20:07] Fred Alan Wolf:  
 I'm sure there's intelligent life elsewhere. I mean, it can't be anything else but intelligent life elsewhere.

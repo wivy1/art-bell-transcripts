@@ -658,7 +658,7 @@ Maybe there's a lot of wisdom in that, Rose. I think that other dimensions are a
 Hey, Art. I was watching pro football today, and I think you're right about the computers taking over. You know, look at the instant replay delays, the human judgment.
 
 [00:40:15] Art Bell:  
-I know. During it's funny, isn't it? I mean, if there's a questionable call, they can collect I don't know twenty, thirty thousand votes from the audience about which way it's going to go between the time that they decide it's questionable and the time the referee comes out from under the little thing, ready to make his judgment.
+I know. During it's funny, isn't it? I mean, if there's a questionable call, they can collect I don't know 20, 30 thousand votes from the audience about which way it's going to go between the time that they decide it's questionable and the time the referee comes out from under the little thing, ready to make his judgment.
 
 [00:40:35] Caller 14:  
 Yeah, yeah, I'm still pulling for our own human wetware. You know, our 90% plus water bods more important than the hardware connections, aren't you?

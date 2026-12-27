@@ -1589,7 +1589,7 @@ Flight plan, and a transponder,
 Right,
 
 [01:50:41] Brian Walker:  
-Or you need a waiver. Now, when members of the High Powered Model Rocket Club, when they want to launch rockets to fifty, sixty thousand feet, or whatever, they will apply to the FAA for a waiver, and if it's determined that their launch location and altitude and time when they want to launch is not going to interfere with commercial air traffic, they're issued a waiver.
+Or you need a waiver. Now, when members of the High Powered Model Rocket Club, when they want to launch rockets to 50, 60 thousand feet, or whatever, they will apply to the FAA for a waiver, and if it's determined that their launch location and altitude and time when they want to launch is not going to interfere with commercial air traffic, they're issued a waiver.
 
 [01:51:01] Art Bell:  
 Really?

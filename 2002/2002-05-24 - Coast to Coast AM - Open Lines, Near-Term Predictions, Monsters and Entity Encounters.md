@@ -664,7 +664,7 @@ Okay. Well, Antarctica is covered by about four or five miles of ice in thicknes
 Linda Moulton Howe.
 
 [00:55:00] Caller 7 (Jim):  
-Oh, excuse me. Yeah, it'd be the Ross Ice Shelf mainly. But anyway, with all of this ice breaking off, there's so much ice on this continent that the mountains that are seventeen, nineteen thousand feet, the continent is depressed by the ice. And if there was no ice, the mountains would be higher than the Himalayas.
+Oh, excuse me. Yeah, it'd be the Ross Ice Shelf mainly. But anyway, with all of this ice breaking off, there's so much ice on this continent that the mountains that are 17, 19 thousand feet, the continent is depressed by the ice. And if there was no ice, the mountains would be higher than the Himalayas.
 
 [00:55:26] Art Bell:  
 Right. Well, anyway, so what is your prediction, sir?
@@ -688,7 +688,7 @@ And with these mountain ranges.
 Oh boy!
 
 [00:55:49] Caller 7 (Jim):  
-Going up from seventeen to nineteen thousand feet to pushing up towards as high as the Himalayas.
+Going up from 17 to 19 thousand feet to pushing up towards as high as the Himalayas.
 
 [00:55:56] Art Bell:  
 All right, I think I've got it. That there'll be that's a very interesting prediction. Now you know what? I don't know a whole lot about the geology of the Antarctic. Do you? Other than as he pointed out, there's a lot of ice there. But if they had something that approached a ten magnitude at the Antarctic, everything could potentially break apart down there. Boy, talk about an instantly catastrophic event. Now there, there's one to look at for six weeks. Oh, that would be catastrophic, all right. Most of the ice, probably of the continent, with the ten would slide into the water. World water levels, like you know, a big fat guy jumping into the bathtub. Well, that's the effect. You get the idea.

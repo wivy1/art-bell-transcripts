@@ -655,7 +655,7 @@ Yeah.
 It has an equal and opposite reaction, which would...
 
 [00:56:16] Art Bell:  
-Well, escape velocity is somewhere around seventeen, eighteen thousand miles an hour, sir.
+Well, escape velocity is somewhere around 17, 18 thousand miles an hour, sir.
 
 [00:56:21] Caller 9 (Bob):  
 Well, yeah, but I'm talking about you get down to fine points. Even micro forces add up.

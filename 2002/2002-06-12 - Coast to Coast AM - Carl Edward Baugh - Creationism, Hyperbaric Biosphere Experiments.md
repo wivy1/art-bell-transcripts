@@ -1665,7 +1665,7 @@ Want to talk about the Sphinx?
 Yeah.
 
 [02:32:12] Art Bell:  
-All right, all right, all right, Doctor. The Sphinx. They can date the water erosion and all that to I don't know twelve, thirteen thousand years, and they're even talking about a lot more years now, that would seem to be a problem, Doctor.
+All right, all right, all right, Doctor. The Sphinx. They can date the water erosion and all that to I don't know 12, 13 thousand years, and they're even talking about a lot more years now, that would seem to be a problem, Doctor.
 
 [02:32:25] Carl Edward Baugh:  
 Okay, I have read John Anthony West's book. I have his book; have a copy. Find it very interesting. I don't simply exclude myself to those who agree with me totally. I want to be a thinker. I have seen the Sphinx in person, and I've climbed Cheops Pyramid adjacent to the Sphinx. Made a radio broadcast atop Cheops Pyramid.

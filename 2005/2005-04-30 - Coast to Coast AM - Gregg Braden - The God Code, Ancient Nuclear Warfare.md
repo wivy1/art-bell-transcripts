@@ -1361,7 +1361,7 @@ That's incredible. All right, a question for you, Gregg.
 Yeah.
 
 [02:00:37] Art Bell:  
-Think of our modern civilization, our modern world, our cities, New York, L.A., Chicago, our monuments to modern technology. If we had a full scale nuclear war right now, this moment, and the world became bereft of humans, and then we came back and looked in another five or ten thousand years, would all the signs of our current civilization be nothing but radioactive dust, identifiable, not past perhaps a few pipes for water?
+Think of our modern civilization, our modern world, our cities, New York, L.A., Chicago, our monuments to modern technology. If we had a full scale nuclear war right now, this moment, and the world became bereft of humans, and then we came back and looked in another 5 or 10 thousand years, would all the signs of our current civilization be nothing but radioactive dust, identifiable, not past perhaps a few pipes for water?
 
 [02:01:15] Gregg Braden:  
 Well, I think it's a good question. I mean, if you go to a mall in a large city and think of it 5,000 years from now, the glass is going to be gone. The metal structure holding up the walls is going to be gone. The marble floors will be there. Just as we find in these ancient civilizations. In other words, a lot of the things that we look for to define civilization would deteriorate within five to eight thousand years.

@@ -749,7 +749,7 @@ Sure.
 And therefore, get over a longer distance in a shorter time.
 
 [01:20:04] Art Bell:  
-Okay. So I'd be sort of skimming treetops over the mountain there, a couple thousand feet. All right. God, that sounds like fun. Boy, that sounds like fun. And I'm sure this is all you've been dreaming about now. You mentioned higher flight to 25,000 feet. Now, obviously, at twelve, thirteen thousand feet, whatever, you've got to begin to pressurize an aircraft, or everybody faints.
+Okay. So I'd be sort of skimming treetops over the mountain there, a couple thousand feet. All right. God, that sounds like fun. Boy, that sounds like fun. And I'm sure this is all you've been dreaming about now. You mentioned higher flight to 25,000 feet. Now, obviously, at 12, 13 thousand feet, whatever, you've got to begin to pressurize an aircraft, or everybody faints.
 
 [01:20:25] Paul Moller:  
 That's correct.

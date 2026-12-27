@@ -68,7 +68,7 @@ Well, you never know. I mean, we now know that about every well, it's not genera
 That is a lot.
 
 [00:24:06] Jerry Pournelle:  
-But most of it burns up in the higher atmosphere, and you don't know about it. Every now and then, you get something like the Tunguska event of 1905 in Siberia, where a stony asteroid went off with about 10 megatons of force at maybe ten or eleven thousand feet. Fortunately, that happened before we had all these nuclear weapons poised to blow each other up, or somebody because you couldn't have told the difference between the one and the other. They the Russians could easily have thought it would have been an atom bomb, except that it wasn't, of course.
+But most of it burns up in the higher atmosphere, and you don't know about it. Every now and then, you get something like the Tunguska event of 1905 in Siberia, where a stony asteroid went off with about 10 megatons of force at maybe 10 or 11 thousand feet. Fortunately, that happened before we had all these nuclear weapons poised to blow each other up, or somebody because you couldn't have told the difference between the one and the other. They the Russians could easily have thought it would have been an atom bomb, except that it wasn't, of course.
 
 [00:24:42] Art Bell:  
 If there was something coming our way, evil comet, asteroid, whatever. Do we have the ability, in your opinion? Everybody always asks this. To stop it, do we have the?
@@ -683,7 +683,7 @@ Well, it's the you understand what they're flying is a scale model to demonstrat
 Understood.
 
 [00:56:39] Jerry Pournelle:  
-But a full-fledged single stage to orbit ship basically puts up somewhere between nine and twenty thousand pounds in orbit, essentially for the price of the fuel.
+But a full-fledged single stage to orbit ship basically puts up somewhere between 9 and 20 thousand pounds in orbit, essentially for the price of the fuel.
 
 [00:56:53] Jerry Pournelle:  
 Which is to say, unlike the shuttle, where the flights are in the order of between $500 million and $1 billion a flight for 35,000 pounds to orbit.
@@ -692,7 +692,7 @@ Which is to say, unlike the shuttle, where the flights are in the order of betwe
 Yeah,
 
 [00:57:05] Jerry Pournelle:  
-You're talking about somewhere between nine and nineteen thousand pounds to orbit for a few million dollars, not a billion.
+You're talking about somewhere between 9 and 19 thousand pounds to orbit for a few million dollars, not a billion.
 
 [00:57:15] Art Bell:  
 Wow.

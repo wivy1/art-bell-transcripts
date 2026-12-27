@@ -1698,7 +1698,7 @@ Well, we know a couple. Again, I'll be discussing these the general public and t
 What about where you are? What about the islands there?
 
 [02:07:42] Edward A. Dames:  
-Not that, not that. On the Big Island of Hawaii or Maui, you've got volcanoes that are twelve, fourteen thousand feet high. So you can go up very quickly, and there's plenty of fresh water and there's plenty to eat.
+Not that, not that. On the Big Island of Hawaii or Maui, you've got volcanoes that are 12, 14 thousand feet high. So you can go up very quickly, and there's plenty of fresh water and there's plenty to eat.
 
 [02:07:56] Art Bell:  
 And that's why you're there.

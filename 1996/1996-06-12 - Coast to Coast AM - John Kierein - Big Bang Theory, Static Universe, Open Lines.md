@@ -143,7 +143,7 @@ A static universe, it's always been, always will be.
 Yep, that's what it looks like.
 
 [00:18:25] Art Bell:  
-All right, now what about this nine to fifteen billion miles out? Do we find nothing beyond that, or can we simply not see beyond that, or are there fuzzy little things out there indicating that beyond this point there is more?
+All right, now what about this 9 to 15 billion miles out? Do we find nothing beyond that, or can we simply not see beyond that, or are there fuzzy little things out there indicating that beyond this point there is more?
 
 [00:18:44] John Kierein:  
 Well, I think there's more, and what happens is light, as you look out farther and farther and farther, the light gets shifted to longer and longer and longer wavelengths until it's shifted out of the visible, and then and and you and you no longer can see it there. But it then has gone into the longer wavelengths, out into the radio wavelengths, and you get a smooth background of very, very long wavelength, a potentially infinitely long wavelength. But of course, infinitely long wavelength means zero energy, so it's just totally lost all of its energy to the intervening material. And so the whole universe is then filled with very low frequency radiation. It turns out it's this fellow Grote Reber that I mentioned earlier. Who believe me, I wrote a paper when I talked about the redshift in the sun back about 1968, and I, as when you read that introductory paragraph where I talked about how the redshift is greater at the edge of the sun or the limb of the sun than it is at the center.

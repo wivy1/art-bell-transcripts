@@ -2357,7 +2357,7 @@ Yeah.
 He just talks about the star system Sirius and about an African tribe that knew about the dark companion like thousands of years ago.
 
 [02:44:50] Art Bell:  
-The Sitchin thing, I think, is what he's talking about, and that postulates that there is a rogue planet that every so often ten or twelve thousand years or whatever it is, returns, bringing with it great changes and disasters here on Earth and all the rest of it. And there are people that have theorized that there may be such a planet on a very long return cycle.
+The Sitchin thing, I think, is what he's talking about, and that postulates that there is a rogue planet that every so often 10 or 12 thousand years or whatever it is, returns, bringing with it great changes and disasters here on Earth and all the rest of it. And there are people that have theorized that there may be such a planet on a very long return cycle.
 
 [02:45:16] Seth Shostak:  
 Well, that's yeah, fairly similar to this Nemesis hypothesis. Right. There's something shaking up the comets in our own solar system, causing a couple of them to slam into the Earth and wreak havoc and destruction here and ruin your whole day, particularly if you're a dinosaur.

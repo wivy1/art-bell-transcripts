@@ -3607,7 +3607,7 @@ an immunity.
 However, I think that building up immunity stuff is bunk. You've got an immune system. If it's in generally good condition, you're resistant. If not, you get colds. But on an airliner, sir, when you're dealing with recirculated sneezes and coughs, you've got a different situation than just casual contact in the store, you know, or downtown.
 
 [03:21:10] Caller 38:  
-Art, I used to fly somewhere between thirty and fifty thousand miles a year. I know exactly what you're talking about. But that's back in the days when I was based out of Washington D.C. and quite simply, you know, I was exposed to everything. And even then, I was a fairly healthy person. You know, I'd get a cold or two every once in a while.
+Art, I used to fly somewhere between 30 and 50 thousand miles a year. I know exactly what you're talking about. But that's back in the days when I was based out of Washington D.C. and quite simply, you know, I was exposed to everything. And even then, I was a fairly healthy person. You know, I'd get a cold or two every once in a while.
 
 [03:21:27] Art Bell:  
 Yeah.

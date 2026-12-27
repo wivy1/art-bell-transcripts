@@ -575,7 +575,7 @@ Well, we can look. We can look back almost to what one would call the beginning 
 How far?
 
 [01:19:24] Ray Villard:  
-Well, that depending on the actual expansion rate of the universe, that could be about twelve or thirteen billion light years. Okay,
+Well, that depending on the actual expansion rate of the universe, that could be about 12 or 13 billion light years. Okay,
 
 [01:19:33] Don Savage:  
 And there is some controversy, I might add, about just how old the universe is, and Hubble is helping to try to resolve that. And we hope in a few years maybe we will have a pretty good answer. Is the universe you know 8 billion years old? Is it twelve? Is it fifteen? So you know that's that bears on your question. In fact,

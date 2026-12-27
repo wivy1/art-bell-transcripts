@@ -3216,7 +3216,7 @@ I'm not surprised they don't do that now anyway, but
 Because people are going to be firing guns and that kind of thing into the air, and nobody wants to get shot in the butt.
 
 [03:12:56] Caller 44:  
-No, I know, and that makes bad news for the gun owners. But you know, they're doing this all throughout the state of Oregon. Now, this has come down to our department, and this is statewide. And I'll tell you, our administration would not spend extra money if they didn't have to. And so, this is kind of a surprise that they hired a whole shift for manning an extra ambulance and an engine. Now, Klamath Falls is only like a population of about forty, forty-five thousand people. So we're not talking big city here.
+No, I know, and that makes bad news for the gun owners. But you know, they're doing this all throughout the state of Oregon. Now, this has come down to our department, and this is statewide. And I'll tell you, our administration would not spend extra money if they didn't have to. And so, this is kind of a surprise that they hired a whole shift for manning an extra ambulance and an engine. Now, Klamath Falls is only like a population of about 40, 45 thousand people. So we're not talking big city here.
 
 [03:13:23] Art Bell:  
 Right.

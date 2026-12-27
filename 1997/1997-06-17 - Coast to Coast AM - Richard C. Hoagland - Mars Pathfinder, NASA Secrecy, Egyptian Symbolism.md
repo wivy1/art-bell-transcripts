@@ -1132,7 +1132,7 @@ That it surrounds the spacecraft, it will literally come from 100,000 feet down 
 Wow! Oh yeah, I didn't know any of this. That's absolutely amazing. So they're got this thing slam in, much the way like a rifle bullet. That's amazing.
 
 [01:38:10] Richard C. Hoagland:  
-It's got a big. It's got a heat shield, and the heat shield will take out a major heat pulse and slow it down. It then has parachutes, a ringsail parachute. It fires those with squibs and pops those parachutes at I think it's thirty, forty thousand feet, something like that.
+It's got a big. It's got a heat shield, and the heat shield will take out a major heat pulse and slow it down. It then has parachutes, a ringsail parachute. It fires those with squibs and pops those parachutes at I think it's 30, 40 thousand feet, something like that.
 
 [01:38:26] Art Bell:  
 Fascinating. Hold tight, Richard. We used up most of this half hour with my birthday. That's over now.

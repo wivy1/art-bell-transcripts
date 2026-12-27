@@ -80,7 +80,7 @@ But it stopped anyway. It stopped dead cold. And at that point, I got the binocu
 Couldn't be a commercial liner.
 
 [00:11:31] Art Bell:  
-Forty, fifty thousand feet easily, maybe more. And this object made no noise, none. And I think we. How long did we stand out there, handing the binoculars back and forth and watching this damn thing?
+40, 50 thousand feet easily, maybe more. And this object made no noise, none. And I think we. How long did we stand out there, handing the binoculars back and forth and watching this damn thing?
 
 [00:11:48] Ramona Bell:  
 Well, total about six minutes total.

@@ -1134,7 +1134,7 @@ Yeah, I'm quite used to that. You know, it's unfortunately the case that the ver
 No, I suppose not.
 
 [02:23:42] Graham Hancock:  
-I believe in being upfront with my readers about who I am and what I do. And I think altered states of consciousness are important. I wrote my book Supernatural to show that the embracing of altered states of consciousness by our ancestors, thirty or forty thousand years ago was undoubtedly what switched on the modern human mind. And some of the greatest thinkers of our time. I mean, I wonder if your, if the person who sent you that message has, you know, also written off all the work of Carl Sagan. You know, because Carl Sagan was a great advocate of marijuana and a very big user of marijuana. I wonder if they're going to write off the work of Francis Crick, the discoverer of the double helix of DNA, because Francis Crick regularly used LSD in the early 1950s and late 1940s.
+I believe in being upfront with my readers about who I am and what I do. And I think altered states of consciousness are important. I wrote my book Supernatural to show that the embracing of altered states of consciousness by our ancestors, 30 or 40 thousand years ago was undoubtedly what switched on the modern human mind. And some of the greatest thinkers of our time. I mean, I wonder if your, if the person who sent you that message has, you know, also written off all the work of Carl Sagan. You know, because Carl Sagan was a great advocate of marijuana and a very big user of marijuana. I wonder if they're going to write off the work of Francis Crick, the discoverer of the double helix of DNA, because Francis Crick regularly used LSD in the early 1950s and late 1940s.
 
 [02:24:33] Art Bell:  
 Now we'll see if I get another message.

@@ -827,7 +827,7 @@ Well, you know, each time it would be a little different, but from what I unders
 Between the Sun and Earth, correct?
 
 [00:50:32] Mark Hazlewood:  
-You know, it's headed towards being pulled faster and faster by its own gravity and the Sun's gravity towards it. You know, at the last minute it veers away because you know I don't know if you're aware that just within the last so year or so, the new theory of gravity is it's a particle flow in both directions, and that's what will keep it from hitting the Sun. It'll just sail on by, and it slows it down at the last moment before it passes by, as far as how far away, let's just say anywhere from I don't know ten to twenty million miles away.
+You know, it's headed towards being pulled faster and faster by its own gravity and the Sun's gravity towards it. You know, at the last minute it veers away because you know I don't know if you're aware that just within the last so year or so, the new theory of gravity is it's a particle flow in both directions, and that's what will keep it from hitting the Sun. It'll just sail on by, and it slows it down at the last moment before it passes by, as far as how far away, let's just say anywhere from I don't know 10 to 20 million miles away.
 
 [00:51:13] Art Bell:  
 Okay, that's a pretty big mass coming that close. It obviously is going to have effects here on Earth, right?

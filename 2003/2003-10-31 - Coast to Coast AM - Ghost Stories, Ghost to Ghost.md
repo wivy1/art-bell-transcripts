@@ -3055,7 +3055,7 @@ But I had a flight the following day after they were closing up the house, and I
 Creepy enough, huh?
 
 [02:54:59] Caller 30 (Cynthia):  
-And I'm guessing it's about ten to twelve thousand square feet. Huge building. It's three stories with a full attic, a basement.
+And I'm guessing it's about 10 to 12 thousand square feet. Huge building. It's three stories with a full attic, a basement.
 
 [02:55:06] Art Bell:  
 Right.

@@ -367,7 +367,7 @@ Exactly. There are only two possibilities. One is extraordinary, and the other i
 Well, all right.
 
 [00:28:38] Richard C. Hoagland:  
-The extraordinary is that the site is so old that this sacred piece of land is so ancient and so revered that it goes back to around the last ice age when the Atlantic Ocean was several hundred feet lower than it is now, and that means thirteen to fourteen thousand years ago this complex was begun. That's the you know extraordinary. The unbelievable is that it was done more recently in the last several thousand years by a technology that we have only recently reinvented, meaning hydrological pumps and cofferdams and stuff like that. The fact is that Bob Carr was so excited when I called him earlier tonight and told him we had found through Gypsy Graves' wonderful efforts a hard copy at the museum of this vital article, which will be faxed to all interested parties tomorrow morning.
+The extraordinary is that the site is so old that this sacred piece of land is so ancient and so revered that it goes back to around the last ice age when the Atlantic Ocean was several hundred feet lower than it is now, and that means 13 to 14 thousand years ago this complex was begun. That's the you know extraordinary. The unbelievable is that it was done more recently in the last several thousand years by a technology that we have only recently reinvented, meaning hydrological pumps and cofferdams and stuff like that. The fact is that Bob Carr was so excited when I called him earlier tonight and told him we had found through Gypsy Graves' wonderful efforts a hard copy at the museum of this vital article, which will be faxed to all interested parties tomorrow morning.
 
 [00:29:32] Art Bell:  
 Oh my!

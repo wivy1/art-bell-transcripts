@@ -1388,7 +1388,7 @@ Yes, I'm familiar with the research. I think Jaime Maussan posted the details, a
 Why Mexico?
 
 [02:48:21] J. J. Hurtak:  
-Mexico has this historic relationship with the indigenous cultures. This is also true for parts of North America. We find that there's a situation now developing that will bring Mexico, the United States, and Canada closer together as the symbol of the dove, the La Paloma, makes itself known. These three countries share a unique history with the indigenous people and some of the experiments that were created here tens of thousands of years ago. And I believe this new work in anthropology and culture history will identify key areas of rewriting history via things that we're finding now in Mexico. For that matter, we've been finding also areas in Brazil that go back something on the order of forty to fifty thousand years.
+Mexico has this historic relationship with the indigenous cultures. This is also true for parts of North America. We find that there's a situation now developing that will bring Mexico, the United States, and Canada closer together as the symbol of the dove, the La Paloma, makes itself known. These three countries share a unique history with the indigenous people and some of the experiments that were created here tens of thousands of years ago. And I believe this new work in anthropology and culture history will identify key areas of rewriting history via things that we're finding now in Mexico. For that matter, we've been finding also areas in Brazil that go back something on the order of 40 to 50 thousand years.
 
 [02:49:12] Art Bell:  
 There have been recent incidences in Brazil as well. East of the Rockies, you're on the air with the Hurtaks. Good morning.

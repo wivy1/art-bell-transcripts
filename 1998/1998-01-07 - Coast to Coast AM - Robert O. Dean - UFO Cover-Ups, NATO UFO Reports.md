@@ -1206,7 +1206,7 @@ About 50 years of research and 50 years of studying theology, philosophy, ancien
 What evidence, Bob, is there that they are our creators?
 
 [01:02:14] Robert O. Dean:  
-Well, as I told you once, the first chapter of Genesis makes it pretty damn clear, and if you do the research, you'll find that the same essential story is told in the Enuma Elish, the ancient Sumerian epic of the creation. You find that it's in the Quran. You will find that it's in the Hindu philosophies. The Hindu philosophies are ancient. The theological philosophies go back eight, ten thousand years, and the same essential story is told: that we are a created race. We literally have been seeded on this planet, and we've got some friends in high places, and we've not alone, and we've never been alone.
+Well, as I told you once, the first chapter of Genesis makes it pretty damn clear, and if you do the research, you'll find that the same essential story is told in the Enuma Elish, the ancient Sumerian epic of the creation. You find that it's in the Quran. You will find that it's in the Hindu philosophies. The Hindu philosophies are ancient. The theological philosophies go back 8, 10 thousand years, and the same essential story is told: that we are a created race. We literally have been seeded on this planet, and we've got some friends in high places, and we've not alone, and we've never been alone.
 
 [01:02:55] Art Bell:  
 Well, there is a problem with the evolution theory, of course.

@@ -1580,7 +1580,7 @@ I understand, sir. Do you have a question for Graham?
 Anyway, for Graham, yeah, you know, we're about what 11,000 years past the what's considered the meltdown of the ice age, are we not?
 
 [02:41:36] Graham Hancock:  
-Well, it carried on until about 7,000 years ago. But if you were looking for a central focus of it, that would be roughly between fourteen and eleven thousand years ago.
+Well, it carried on until about 7,000 years ago. But if you were looking for a central focus of it, that would be roughly between 14 and 11 thousand years ago.
 
 [02:41:46] Caller 20 (Jack):  
 Yeah. Okay. Well, anyway, the thing is, I sit at 65 feet above. I'm on the on an inlet bay, is where I'm at. Anyway, I'm 65 feet above the bay. Anyway, but I was looking at this. They talk about if Antarctica melted off, that we'd have a rise of 300 feet. Well, we've already risen what 150 feet, have we not?

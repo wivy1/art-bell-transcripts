@@ -714,7 +714,7 @@ Well, and how many of those will actually hit us? I don't think anybody's really
 Yes,
 
 [00:48:19] William R. Alschuler:  
-Are pretty rare. And as far as we can tell, probably one in ten million years, maybe.
+Are pretty rare. And as far as we can tell, probably 1 in 10 million years, maybe.
 
 [00:48:25] Art Bell:  
 Well, they said that this wasn't nearly so big. I forget, only like 300 meters or something like that. But they said that it would have made a hole a couple of miles deep and taken out a good medium-sized city, and you know, totally

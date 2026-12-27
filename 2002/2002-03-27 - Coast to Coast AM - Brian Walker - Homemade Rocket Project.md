@@ -1985,7 +1985,7 @@ No, no, no. I'm going to stay in. I'm going to stay in the capsule. The capsule.
 That leads into my second question.
 
 [02:16:47] Brian Walker:  
-So if I get but then if I get down if I'm at ten fifteen thousand feet and I'm only 2 miles to the west of the landing site, I will continue to fall to a lower altitude. Minimum opening altitude though would probably be oh probably around eight to ten thousand feet because that way if the primary parachute system failed, there'd be plenty of time for the backup.
+So if I get but then if I get down if I'm at ten fifteen thousand feet and I'm only 2 miles to the west of the landing site, I will continue to fall to a lower altitude. Minimum opening altitude though would probably be oh probably around 8 to 10 thousand feet because that way if the primary parachute system failed, there'd be plenty of time for the backup.
 
 [02:17:08] Art Bell:  
 Boy, it sure would be impressive for the people on the ground if you can come nearly back to the launch point. Yeah, that would be awesome. Yeah, sweet.

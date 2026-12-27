@@ -1304,7 +1304,7 @@ In Tucson, Arizona.
 Okay.
 
 [02:16:31] Caller 12:  
-The Holy Spirit in me bows to the Holy Spirit in thee. I wish just as a precept here, at the 20-year level of my engineering career, I went out and lived in seclusion in the desert for seven years. In between, I did go to India and spend two turns of five months deep deep into the Himalayas at the nineteen to twenty two thousand foot level with illumined masters up around Simla. And additionally, I have been around the world many times. I spent nine years in the Air Force flying. I've been around the world many times, and so some of these other tours during that seven-year period, where I spent with deep spiritual, mystical teachers in all of major world religions, gave me even deeper insights to many things.
+The Holy Spirit in me bows to the Holy Spirit in thee. I wish just as a precept here, at the 20-year level of my engineering career, I went out and lived in seclusion in the desert for seven years. In between, I did go to India and spend two turns of five months deep deep into the Himalayas at the 19 to 22 thousand foot level with illumined masters up around Simla. And additionally, I have been around the world many times. I spent nine years in the Air Force flying. I've been around the world many times, and so some of these other tours during that seven-year period, where I spent with deep spiritual, mystical teachers in all of major world religions, gave me even deeper insights to many things.
 
 [02:17:26] Art Bell:  
 Based on all that, do you have a question?

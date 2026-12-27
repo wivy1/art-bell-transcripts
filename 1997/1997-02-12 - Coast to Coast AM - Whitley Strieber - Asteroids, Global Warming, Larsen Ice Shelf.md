@@ -2525,7 +2525,7 @@ Okay, in that, remember HAL Two Thousand?
 Of course.
 
 [03:21:32] Caller 32 (John):  
-Okay. So this is a very ancient knowledge. It's written about in the Vedas, which are supposed to be about twelve, thirteen thousand years old. And that is that. Lucifer is called an angel in scriptures, right?
+Okay. So this is a very ancient knowledge. It's written about in the Vedas, which are supposed to be about 12, 13 thousand years old. And that is that. Lucifer is called an angel in scriptures, right?
 
 [03:21:51] Art Bell:  
 Correct.

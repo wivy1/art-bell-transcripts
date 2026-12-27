@@ -1520,7 +1520,7 @@ At any rate, having said all that, is it is this a natural cycle that humans are
 The proverbial reset button.
 
 [02:19:36] Edward A. Dames:  
-The defrag and reboot, and there'll be a few people left though to start this process rolling again. I think that's why there's a lot of ambiguity, a confusion in the records. Our records stretch back to maybe 9,000 years ago, but that we're saying this event maybe ten to twelve thousand years in its cycle, periodicity, and our records just don't go quite back that far, and so a lot of information is lost.
+The defrag and reboot, and there'll be a few people left though to start this process rolling again. I think that's why there's a lot of ambiguity, a confusion in the records. Our records stretch back to maybe 9,000 years ago, but that we're saying this event maybe 10 to 12 thousand years in its cycle, periodicity, and our records just don't go quite back that far, and so a lot of information is lost.
 
 [02:20:08] Art Bell:  
 All right. Some.
