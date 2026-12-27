@@ -1478,7 +1478,7 @@ Where are they now? Why aren't they part of the battle now? If we're coming up o
 Well, man's mind made all these decisions. We made decisions to do certain things, and I don't think that they could abrogate our free will, which they would have to do if they intervene every time. There would be no free will. That would be equivalent to, in its own way, to a totalitarian dictatorship. So they stand by, allow us to make the mistakes.
 
 [02:59:15] Art Bell:  
-Yes, but on the other side, I ask you, I said, if we have free will, then why don't we have any chance of collectively stopping what's about to come? And you say, well, it can't be stopped; it's gone too far.
+Yes, but on the other side, I ask you, I said, "if we have free will, then why don't we have any chance of collectively stopping what's about to come?" And you say, "well, it can't be stopped; it's gone too far."
 
 [02:59:32] Edward A. Dames:  
 It's too big; it has reached a threshold. We've we're brilliant. We're brilliant beings. We're very intellectual. Our minds are brilliant.

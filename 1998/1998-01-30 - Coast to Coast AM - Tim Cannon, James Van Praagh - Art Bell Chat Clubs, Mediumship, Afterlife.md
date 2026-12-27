@@ -440,7 +440,7 @@ That's exactly right. And if you wanted to play the piano down here, you never h
 All right. We'll see you over there. Green Bay would have won.
 
 [00:30:23] James Van Praagh:  
-Ha ha ha ha ha ha. And they do play sports over there. They have activities. They talk. Many times I've brought through a man. I said, Boy, he's talking about golf. Did this man like to play golf on the earth? He said, Oh yes, he played all the time. I said, Well, he's showing me golf. He's playing golf over there.
+Ha ha ha ha ha ha. And they do play sports over there. They have activities. They talk. Many times I've brought through a man. I said, "Boy, he's talking about golf. Did this man like to play golf on the earth?" He said, "Oh yes, he played all the time." I said, "Well, he's showing me golf. He's playing golf over there."
 
 [00:30:37] Art Bell:  
 Ah ah ah.

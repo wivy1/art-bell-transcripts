@@ -1025,7 +1025,7 @@ Witnesses, like in The Entity case, are very important, but they don't stay. It 
 Photographic evidence.
 
 [01:32:42] Barry Taff:  
-Well, videotape. And unfortunately, today with modern technology, anything can be faked. And people always say, well, that could be done on a computer. That's the computer. That's CGI work. And I said, well, you know, just because something can be faked doesn't mean that the real event, you know, it didn't occur. That's like saying because we could make a movie about going to the moon and make it look like we were really there, that we never went with Apollo.
+Well, videotape. And unfortunately, today with modern technology, anything can be faked. And people always say, "well, that could be done on a computer. That's the computer. That's CGI work." And I said, well, you know, just because something can be faked doesn't mean that the real event, you know, it didn't occur. That's like saying because we could make a movie about going to the moon and make it look like we were really there, that we never went with Apollo.
 
 [01:33:05] Art Bell:  
 Well, yes, but when you add eyewitness testimony, multiple eyewitness testimony, and photographic evidence-

@@ -1705,7 +1705,7 @@ I am going to do that, and this video is going to nail it on the head. I mean, I
 Okay, from a listener: "Hi, Art and Jose. This is Woody in San Diego. Amazing video. The only way that I can describe these things are by imagining a stretched out jellyfish that is then flattened. The undulating wave-like motions that it uses to move through the air are amazing. I'm also astounded at the size of these things. Now, I expected them to be about the size of a bee at most, but these things are big. It's hard to believe that we don't notice them. Yeah, I've studied environmental science at the University of California, and I'm extremely interested in determining the niche that these creatures fill in our environment."
 
 [01:42:02] Jose Escamilla:  
-Thank you. One of the best connotations behind this because that's the same feeling we have. You know, the underwater footage taken by National Geographic Explorer was brought to us by a guy named Edward Lopez out of New York. Who, you know, he can't go out skyfishing, but what he does is he watches a lot of TV. And he said, Jose, you'll never believe this. He says, I've got rods flying around gorillas. You know the Gorillas in the Mist thing.
+Thank you. One of the best connotations behind this because that's the same feeling we have. You know, the underwater footage taken by National Geographic Explorer was brought to us by a guy named Edward Lopez out of New York. Who, you know, he can't go out skyfishing, but what he does is he watches a lot of TV. And he said, "Jose, you'll never believe this." He says, "I've got rods flying around gorillas." You know the Gorillas in the Mist thing.
 
 [01:42:28] Art Bell:  
 Oh yes.

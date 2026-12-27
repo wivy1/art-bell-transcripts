@@ -179,7 +179,7 @@ That's why the galaxy could be teeming with all sorts of interesting conversatio
 Well, how about this? In other words, is there a way when you talk to the people at SETI and they're looking at all these millions of frequencies? By the way, they've got this big program now for people with PCs to help them out, help them look. My question is, if we decided we wanted to look for a spread spectrum signal, could we engage a computer, a large one, a Cray, or whatever it would take, to begin looking for some sort of a pattern that it could begin to recognize, and then start toward looking for a key?
 
 [00:24:09] Michio Kaku:  
-That's right, but it costs money, and that's the bottom line. So when I confronted the director of the SETI Institute on the East Coast and the on the West Coast and the SETI League on the East Coast, and I asked them, well, obviously you're looking at the wrong signal. You should look at all signals. And they said, well, look, we're very poor on money. We're not funded. The government withdrew funding for our project a few years ago.
+That's right, but it costs money, and that's the bottom line. So when I confronted the director of the SETI Institute on the East Coast and the on the West Coast and the SETI League on the East Coast, and I asked them, "well, obviously you're looking at the wrong signal. You should look at all signals." And they said, "well, look, we're very poor on money. We're not funded. The government withdrew funding for our project a few years ago."
 
 [00:24:32] Art Bell:  
 Was that wise?
@@ -629,7 +629,7 @@ And I thought it was a very, very interesting question, and it was as a represen
 Well, when Jodie Foster was asked that question before that congressional committee, "Do you believe in God?" that was the most embarrassing two minutes of cinema that I've ever sat through. You squirmed for two minutes as she hemmed and hawed, and then finally said, "I answered that. I would have answered it differently. I would have said God by whatever symbols or words you describe the deity, by whatever concepts you ascribe to the deity, this machine, this wormhole machine to the planet Vega, would take you as close as humanly possible to that conception of God. So, God, by whatever symbols, signs, conventions, and mythologies we ascribe to the deity, these machines that we scientists are building are going to take us as close as possible to the deity. Now, let me give you an example. But-
 
 [01:09:27] Art Bell:  
-But the specific question was, and I understand that's a very careful answer. But they would have pressed you, and they said, do you? They would have said, do you believe in that deity, the one described in the Bible?
+But the specific question was, and I understand that's a very careful answer. But they would have pressed you, and they said, "do you?" They would have said, "do you believe in that deity, the one described in the Bible?"
 
 [01:09:42] Michio Kaku:  
 I would answer the following, the way Einstein that question. That he said there are really two kinds of gods: the god of order and the god of intervention. The god of order is a god of harmony that gives us the gorgeous laws of relativity and the quantum principle that gives us the Big Bang, gives us DNA molecules, and gives us life as we know it on the Earth. That's the god of harmony, the god of order, the god of mathematics, the god of relativity and the quantum theory. And then we have the god of intervention, the god that answers prayers, the god that parts the waters, the god of Isaac, Jacob, and Moses.

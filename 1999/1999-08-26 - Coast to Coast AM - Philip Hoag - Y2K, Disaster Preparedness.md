@@ -640,7 +640,7 @@ And that's a good place to focus. And when we look at what I've got a chapter in
 There you are.
 
 [00:48:40] Philip Hoag:  
-You know, one of the good options is just go to your doctor say, you know, I'm a little concerned about Y2K. Most doctors know about it. You say, I want to, you know, I want to have a one or two month cushion of medications. For a lot of people, this is going to be a big financial expenditure.
+You know, one of the good options is just go to your doctor say, "you know, I'm a little concerned about Y2K." Most doctors know about it. You say, "I want to, you know, I want to have a one or two month cushion of medications." For a lot of people, this is going to be a big financial expenditure.
 
 [00:48:58] Art Bell:  
 Have you done that?

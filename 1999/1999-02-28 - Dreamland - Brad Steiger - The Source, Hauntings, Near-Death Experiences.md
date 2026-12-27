@@ -477,7 +477,7 @@ I start. I started. This was what I was going to say to answer your question abo
 Sure.
 
 [01:03:47] Brad Steiger:  
-And she said, you know, Dad, even though that was the most frightening time of my life at the time, she says now, I see that it really gave me a bonus. And I said, well, Julie, what's that? She says, it proved to me, it gave me my proof that there's life after death, that there is something that survives and continues. So interestingly, that is what even the spookiest ghost story can do, is it's still an affirmation that life goes on beyond the physical.
+And she said, you know, Dad, even though that was the most frightening time of my life at the time, she says now, I see that it really gave me a bonus. And I said, "well, Julie, what's that?" She says, "it proved to me, it gave me my proof that there's life after death, that there is something that survives and continues." So interestingly, that is what even the spookiest ghost story can do, is it's still an affirmation that life goes on beyond the physical.
 
 [01:04:24] Art Bell:  
 Yes, but

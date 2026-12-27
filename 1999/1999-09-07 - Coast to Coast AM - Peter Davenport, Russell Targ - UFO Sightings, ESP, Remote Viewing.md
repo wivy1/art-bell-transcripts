@@ -525,7 +525,7 @@ Oh, of course not. I don't know. I not only don't know where they've gone, but I
 Right?
 
 [01:16:27] Russell Targ:  
-And you say, let me tell you about myself. My name is Art, and I live in wherever I live. And she says, well, tell me what's your problem. That woman is not really a psychic. The real psychic will say, no, no, don't tell me anything. I don't want to know anything because everything you tell her makes her job harder. So she wants to work with a blank slate and know nothing. So a real psychic does not go on a fishing expedition.
+And you say, "let me tell you about myself. My name is Art, and I live in wherever I live." And she says, "well, tell me what's your problem." That woman is not really a psychic. The real psychic will say, "no, no, don't tell me anything. I don't want to know anything" because everything you tell her makes her job harder. So she wants to work with a blank slate and know nothing. So a real psychic does not go on a fishing expedition.
 
 [01:17:00] Art Bell:  
 They don't want to know anything.

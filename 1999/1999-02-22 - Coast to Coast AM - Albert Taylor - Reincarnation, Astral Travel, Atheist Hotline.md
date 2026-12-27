@@ -649,7 +649,7 @@ Right.
 These are all from some single source that we don't fully understand yet, and they don't teach about it in Sunday school.
 
 [00:35:07] Albert Taylor:  
-Right, right, and even scientists are coming to the point now. NASA scientists are coming to the point now where they're admitting that 90% of the matter in the universe is dark matter, and you can't perceive it. So if we're only seeing 10%, then my God, what is out there, and what is all around us, even? So and people say, well, if I can't see it or touch it, then how do I know it exists? Well, you can't see or touch radio waves either, and they exist. So our five senses are very limited on what we can perceive, and there is a whole spectrum of things out there that we can't readily discern.
+Right, right, and even scientists are coming to the point now. NASA scientists are coming to the point now where they're admitting that 90% of the matter in the universe is dark matter, and you can't perceive it. So if we're only seeing 10%, then my God, what is out there, and what is all around us, even? So and people say, "well, if I can't see it or touch it, then how do I know it exists?" Well, you can't see or touch radio waves either, and they exist. So our five senses are very limited on what we can perceive, and there is a whole spectrum of things out there that we can't readily discern.
 
 [00:35:44] Art Bell:  
 I can, however, explain radio waves. I can explain the process and how it occurs, and why you don't see it. But I can't explain reincarnation. I can't explain soul travel. I can't explain coming out of your body with your soul, and I still can't even conceive exactly what my soul is.

@@ -565,7 +565,7 @@ Sure, the question, I suppose, is: Do we have that technology, or was that being
 That is the question, yes, indeed.
 
 [00:58:50] Nick Pope:  
-Yeah, and I kind of tend to think that we don't have that technology. But as I say, you know, I simply don't know. But I have a similar case to that actually, and again, some people think: Why is it that all these really good sightings happen in America? I have a case not too dissimilar to that involving a huge triangular-shaped craft.
+Yeah, and I kind of tend to think that we don't have that technology. But as I say, you know, I simply don't know. But I have a similar case to that actually, and again, some people think: "Why is it that all these really good sightings happen in America?" I have a case not too dissimilar to that involving a huge triangular-shaped craft.
 
 [00:59:15] Art Bell:  
 Yes.

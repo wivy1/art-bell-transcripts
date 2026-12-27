@@ -734,7 +734,7 @@ Well, we have kind of gone all over. I think what Phil did from his perspective 
 Right.
 
 [01:00:57] John B. Alexander:  
-And I would ask them, you know, the big question is where does stuff go? And I say, can you? Do you have it? Can you corroborate it? And they would say, no. And so I said, then we should not believe Phil Corso. And they said, oh no, he did really strange stuff.
+And I would ask them, "you know, the big question is where does stuff go?" And I say, "can you? Do you have it? Can you corroborate it?" And they would say, "no." And so I said, "then we should not believe Phil Corso." And they said, "oh no, he did really strange stuff."
 
 [01:01:18] Art Bell:  
 In other words, they're saying I don't want to admit any of this. I don't want any part of it. But then you ask about Colonel Corso, and they say, well, yes.

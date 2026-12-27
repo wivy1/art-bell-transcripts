@@ -1090,7 +1090,7 @@ Well, his name anyway.
 Thank you.
 
 [01:05:22] Kathleen A. Keating:  
-Yeah, and and then I ran it by. He said, you know, we talked to another colleague, a mutual friend, and she told me. She said, you know who that is, don't you? And I said, well, I'm afraid I do. And she said, that's the Antichrist. And she said, you're not the only one that that's happened to. There's a writer in England.
+Yeah, and and then I ran it by. He said, you know, we talked to another colleague, a mutual friend, and she told me. She said, "you know who that is, don't you?" And I said, "well, I'm afraid I do." And she said, "that's the Antichrist." And she said, you're not the only one that that's happened to. There's a writer in England.
 
 [01:05:40] Art Bell:  
 What did Father say?

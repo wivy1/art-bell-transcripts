@@ -611,7 +611,7 @@ Yeah, they took my arm and drew a little graph on it and pricked each little are
 No kidding.
 
 [01:01:13] Bob Lazar:  
-And in fact, I was not permitted back to work. And I think for two weeks until there was a reaction, or if there was to be a reaction with any of the substances they put on my skin, and they said, you know, we're working with some extremely exotic materials here that we're not all that familiar with, and we want to know if there's going to be any problem with it. And I said, well, that's again odd, but acceptable. And I was also given an injection there too, which was a oh yeah, which was a wide spectrum. What did they call it?
+And in fact, I was not permitted back to work. And I think for two weeks until there was a reaction, or if there was to be a reaction with any of the substances they put on my skin, and they said, "you know, we're working with some extremely exotic materials here that we're not all that familiar with, and we want to know if there's going to be any problem with it." And I said, "well, that's again odd, but acceptable." And I was also given an injection there too, which was a oh yeah, which was a wide spectrum. What did they call it?
 
 [01:01:51] Art Bell:  
 Antibiotics?

@@ -754,7 +754,7 @@ Right.
 You can do as you will.
 
 [01:17:20] Albert Taylor:  
-You can go anywhere. There aren't any limitations. Some people say, well, if two people don't want you to come into their bedroom, will there be some kind of barrier? Well, unfortunately, no, there won't be. No, you have access.
+You can go anywhere. There aren't any limitations. Some people say, "well, if two people don't want you to come into their bedroom, will there be some kind of barrier?" Well, unfortunately, no, there won't be. No, you have access.
 
 [01:17:31] Art Bell:  
 You stay the hell out of my bedroom, Albert.

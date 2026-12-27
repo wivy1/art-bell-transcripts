@@ -782,7 +782,7 @@ I don't think Mark Fuhrman told them about the tapes. Do you?
 No.
 
 [01:24:54] Art Bell:  
-So you know, minus the tapes, you've got to remember the Fuhrman testimony was very damning. I mean, he was. Everybody thought, oh, he's going to be a bad witness, but he was a great witness. Now, what's going to happen when this great witness goes on the stand, asked if he lied, and he says, I'm, I'm going to have to take the fifth on that one. What? How's that going to affect the jury? We'll be right back.
+So you know, minus the tapes, you've got to remember the Fuhrman testimony was very damning. I mean, he was. Everybody thought, oh, he's going to be a bad witness, but he was a great witness. Now, what's going to happen when this great witness goes on the stand, asked if he lied, and he says, "I'm, I'm going to have to take the fifth on that one." What? How's that going to affect the jury? We'll be right back.
 
 [01:26:19] Art Bell:  
 Good morning, everybody. Welcome to the largest live overnight talk show in America. This is Coast to Coast AM. It's good to be here. Retrenching just a little bit, very quickly, I hope.

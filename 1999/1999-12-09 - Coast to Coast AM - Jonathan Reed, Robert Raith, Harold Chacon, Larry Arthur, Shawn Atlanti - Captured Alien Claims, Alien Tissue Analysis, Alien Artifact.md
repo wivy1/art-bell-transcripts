@@ -2226,7 +2226,7 @@ And I got out the video camera and I videotaped it.
 Right.
 
 [02:43:54] Jonathan Reed:  
-And people say, how could you do that? How could you come to do that? I didn't have anything else to do. In my mind, my mind was saying, don't believe this. This isn't true. This isn't happening to you. This isn't in front of your face.
+And people say, "how could you do that? How could you come to do that?" I didn't have anything else to do. In my mind, my mind was saying, "don't believe this. This isn't true. This isn't happening to you. This isn't in front of your face."
 
 [02:44:10] Art Bell:  
 All right. So gather evidence, obviously.

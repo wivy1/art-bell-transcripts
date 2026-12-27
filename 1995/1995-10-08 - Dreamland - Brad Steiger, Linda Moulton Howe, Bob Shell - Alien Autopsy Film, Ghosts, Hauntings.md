@@ -492,7 +492,7 @@ Most hauntings, Brad, seem to be, I've noticed, because of unrequited love, beca
 [00:39:15] Brad Steiger:  
 I have - I still have to intellectualize things. You have to bear with me. I think there are varieties of hauntings. I used to when someone said a soul waiting to move on, I thought, oh no, come on. Now I see that that truly could be the case in some hauntings.
 
-I think when we're dealing with a ghost phenomena, a ghost is like a photograph. A ghost is a photograph that somehow replicates itself in the environment. People say, why are these ghosts always built around terrible things that have happened? Well, they're not. There are happy ghosts. I've gone to places and I hear from people all the time, who have a ghost that they consider like a member of the family.
+I think when we're dealing with a ghost phenomena, a ghost is like a photograph. A ghost is a photograph that somehow replicates itself in the environment. People say, "why are these ghosts always built around terrible things that have happened?" Well, they're not. There are happy ghosts. I've gone to places and I hear from people all the time, who have a ghost that they consider like a member of the family.
 
 [00:39:56] Art Bell:  
 I've heard that too.

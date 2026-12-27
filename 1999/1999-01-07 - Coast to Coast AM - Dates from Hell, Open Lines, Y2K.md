@@ -3109,7 +3109,7 @@ Oh hell yeah, I ate it. I ate what whatever he and cut it in little tiny bits an
 Yes.
 
 [02:15:36] Caller 35 (Kathy):  
-And I said, he said, I have a chess set. And I was like, wait, wait a minute, we're not going the right way. Where are we? Because I was so turned around. And I said, I don't understand where are we going? And he says, Oh, I have a chess set at my place. We're almost there. And I said, Okay, well, I got to go soon. And I got kids at home.
+And I said, he said, I have a chess set. And I was like, wait, wait a minute, we're not going the right way. Where are we? Because I was so turned around. And I said, "I don't understand where are we going?" And he says, "Oh, I have a chess set at my place. We're almost there." And I said, "Okay, well, I got to go soon. And I got kids at home."
 
 [02:15:58] Art Bell:  
 Listen, listen, I've got a break here because I've got a bottom of the hour break. We'll get this after the bottom of the hour.
@@ -3223,7 +3223,7 @@ And I suggest you take me home immediately to head this off because the kids are
 Yeah.
 
 [02:23:02] Caller 35 (Kathy):  
-And he got in. He didn't say another word. Got in the car and silently drove me home. Dropped me off. And I went inside and called his ex-wife. And I said, what were you thinking? And I told her, and she goes, Oh, I thought he was over all of that.
+And he got in. He didn't say another word. Got in the car and silently drove me home. Dropped me off. And I went inside and called his ex-wife. And I said, "what were you thinking?" And I told her, and she goes, "Oh, I thought he was over all of that."
 
 [02:23:21] Art Bell:  
 Oh no, my God.

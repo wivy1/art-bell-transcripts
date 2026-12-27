@@ -834,7 +834,7 @@ Much deeper ones.
 You mean things, for example, like feeding plutonium to children.
 
 [01:33:22] Joe Firmage:  
-Things like that. Things like well, I won't go into them now. But then there are the gray zones. People ask, well, how could this great secret be kept for so so long? Well, read the summary of the book, and there's a whole chapter dedicated to how the intelligence community keeps secrets.
+Things like that. Things like well, I won't go into them now. But then there are the gray zones. People ask, "well, how could this great secret be kept for so so long?" Well, read the summary of the book, and there's a whole chapter dedicated to how the intelligence community keeps secrets.
 
 [01:33:41] Art Bell:  
 Well, I just pointed to the plutonium story. We didn't know about that till Hazel O'Leary came forward and said, "Guess what?"

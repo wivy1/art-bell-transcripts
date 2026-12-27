@@ -542,7 +542,7 @@ And we were low on firewood, so we said, let's go out to the Kaibab, where there
 Was, huh?
 
 [00:28:18] Caller 3:  
-Yes. And so we parked the truck, and all of a sudden it just started snowing harder. So we decided to wait a few minutes, and then we saw what appeared to be like snowmobiles coming towards us, and my husband Rick said, you know, what are these guys doing out here this late? And I go, I don't know. I go, is that a truck? And he said, no, it looks like snowmobiles, and they were heading straight at us. Next thing, we were asleep, and we next thing
+Yes. And so we parked the truck, and all of a sudden it just started snowing harder. So we decided to wait a few minutes, and then we saw what appeared to be like snowmobiles coming towards us, and my husband Rick said, "you know, what are these guys doing out here this late?" And I go, "I don't know." I go, "is that a truck?" And he said, "no, it looks like snowmobiles," and they were heading straight at us. Next thing, we were asleep, and we next thing
 
 [00:28:46] Art Bell:  
 You were asleep?
