@@ -170,10 +170,10 @@ Well, do you argue with their stats? I mean, let us discuss, for example, the Ti
 Yes.
 
 [00:26:13] Art Bell:  
-And what are the chances on all the Titan fours we've launched, how many have blown up?
+And what are the chances on all the Titan IVs we've launched, how many have blown up?
 
 [00:26:18] Karl Grossman:  
-Well, it's a little under. I mean, there's been a there was Titan threes and you know through all the Titan record is oh about 4%, 5% of failure. With chemically fueled rockets, I mean, you get into that kind of failure rate of a few percent. So you know we know there's a certain risk.
+Well, it's a little under. I mean, there's been a there was Titan IIIs and you know through all the Titan record is oh about 4%, 5% of failure. With chemically fueled rockets, I mean, you get into that kind of failure rate of a few percent. So you know we know there's a certain risk.
 
 [00:26:38] Art Bell:  
 Okay.
@@ -191,7 +191,7 @@ Well, I agree. I think this is kind of like, frankly, three stooges go to space.
 Three.
 
 [00:27:13] Karl Grossman:  
-To aim, essentially, a gun containing plutonium at your head, figuring you're just going to miss it slightly. But I no, I just think it's nuts. And in terms of the 1 in 1 million, I mean, how do they know? In science, you know, because you've gotten empirical evidence, you've done enough experiments, enough tests, so you can figure it's a 5% failure rate on a Titan four or what have you. But
+To aim, essentially, a gun containing plutonium at your head, figuring you're just going to miss it slightly. But I no, I just think it's nuts. And in terms of the 1 in 1 million, I mean, how do they know? In science, you know, because you've gotten empirical evidence, you've done enough experiments, enough tests, so you can figure it's a 5% failure rate on a Titan IV or what have you. But
 
 [00:27:42] Art Bell:  
 Okay, but when they're coming back, when they're going to use Earth gravity as a slingshot to increase speed yet again and head out towards Saturn. They're going to be doing presumably mid-course maneuvers burns so that they come precisely at this 500-mile point. Correct.
