@@ -2580,7 +2580,7 @@ Right.
 I appreciate your call, sir. Thank you. East of the Rockies, you're on the air. Good morning.
 
 [03:26:47] Caller 29:  
-Good morning. Last night you had a woman on who was talking about your guest the other night, Stan, and you said that theomatics was the same thing as what he was talking about, and it's not. I don't know if I have time to explicate the distinction between them, but he was talking about the what these researchers at the University of Haifa have come up with all the coded messages. In other words, you go like every forty nine spaces and take a Hebrew letter and you'll come up with the word Hitler or cannibal or
+Good morning. Last night you had a woman on who was talking about your guest the other night, Stan, and you said that theomatics was the same thing as what he was talking about, and it's not. I don't know if I have time to explicate the distinction between them, but he was talking about the what these researchers at the University of Haifa have come up with all the coded messages. In other words, you go like every 49 spaces and take a Hebrew letter and you'll come up with the word Hitler or cannibal or
 
 [03:27:23] Art Bell:  
 Right.

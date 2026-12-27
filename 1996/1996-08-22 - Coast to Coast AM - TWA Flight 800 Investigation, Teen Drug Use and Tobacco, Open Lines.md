@@ -1921,7 +1921,7 @@ Trying to get you is like playing slots. You know, I get it, and then it'll ring
 I know.
 
 [02:26:32] Caller 28:  
-Twenty-five rings or so.
+25 rings or so.
 
 [02:26:33] Art Bell:  
 I know it's the phone company.

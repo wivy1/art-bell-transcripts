@@ -1451,7 +1451,7 @@ And I am not easy to convince.
 Well, either am I. So let me hear it. How? What? What is it in that book that convinced you?
 
 [01:31:46] Wayne Green:  
-Well, several things. He had about thirty gotchas, as he calls them.
+Well, several things. He had about 30 gotchas, as he calls them.
 
 [01:31:53] Art Bell:  
 All right, let's hear a few.

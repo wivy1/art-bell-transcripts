@@ -994,7 +994,7 @@ But not a text scholar.
 No, but
 
 [01:50:27] Michael Heiser:  
-There are sixty three letter differences.
+There are 63 letter differences.
 
 [01:50:29] Art Bell:  
 Excuse me, gentlemen.
@@ -1460,7 +1460,7 @@ I do believe that there are Bible code researchers that use the BHS. And what is
 That's a modern text built on the medieval work of the Masoretes.
 
 [02:41:40] Grant Jeffrey:  
-But it's a variant from the Masoretic text used by the Jews and their Bible. And what is interesting is that they find that there are codes, but there are less codes per section. Where, let's say, they find twelve codes about Hitler and the Holocaust in the Masoretic text, they find maybe eight in the BHS. We talked a lot about Isaiah 53, but just so our listeners get an example of some other types of codes that are fascinating. One of the most interesting ones, statistically, and by the way, anyone's interested on the internet, go to Bible Code Critic and take a look at the Holocaust codes in Deuteronomy chapter 8 to 12. I talked about them in my book, and here's what they found initially. They found the name Hitler every 22 letters, Auschwitz, Belsen, another death camp, Berlin, King of the Nazis, Levi, an evil house rose up, Eichmann, and a people crying murder and slaughter. And there's a whole lot more. They found that that particular internet site goes into it, and also a statistical analysis. I think you'd find it fascinating.
+But it's a variant from the Masoretic text used by the Jews and their Bible. And what is interesting is that they find that there are codes, but there are less codes per section. Where, let's say, they find 12 codes about Hitler and the Holocaust in the Masoretic text, they find maybe eight in the BHS. We talked a lot about Isaiah 53, but just so our listeners get an example of some other types of codes that are fascinating. One of the most interesting ones, statistically, and by the way, anyone's interested on the internet, go to Bible Code Critic and take a look at the Holocaust codes in Deuteronomy chapter 8 to 12. I talked about them in my book, and here's what they found initially. They found the name Hitler every 22 letters, Auschwitz, Belsen, another death camp, Berlin, King of the Nazis, Levi, an evil house rose up, Eichmann, and a people crying murder and slaughter. And there's a whole lot more. They found that that particular internet site goes into it, and also a statistical analysis. I think you'd find it fascinating.
 
 [02:42:53] Michael Heiser:  
 And I would say the same criticism applies. You take those passages, look at the Septuagint, look at the Dead Sea Scrolls, and look at the scribal notations there. Put you know work on the text. Put the letters.

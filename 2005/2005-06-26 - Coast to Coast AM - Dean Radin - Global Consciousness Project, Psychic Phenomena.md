@@ -1730,7 +1730,7 @@ Are a way of describing what happened without saying exactly what it was.
 Right. No question about it.
 
 [01:56:40] Dean Radin:  
-And then the next day, September 10, 2001, at 5 p.m. Eastern time, somebody writes, "It is of something falling. It will be a chaotic scene." Another person says, "Intense, too hot to handle, blasting. Is the coast clear? They were checking the coast." And then the last one that matched was a series of eleven trials that a person entered one hour before the first airplane crashed into the World Trade Center, and these are the words: "White House, gone in the blink of an eye, scalded, man's folly, band red, surging, palace, not easily conned, U.S. power base, flexing muscles and surprise."
+And then the next day, September 10, 2001, at 5 p.m. Eastern time, somebody writes, "It is of something falling. It will be a chaotic scene." Another person says, "Intense, too hot to handle, blasting. Is the coast clear? They were checking the coast." And then the last one that matched was a series of 11 trials that a person entered one hour before the first airplane crashed into the World Trade Center, and these are the words: "White House, gone in the blink of an eye, scalded, man's folly, band red, surging, palace, not easily conned, U.S. power base, flexing muscles and surprise."
 
 [01:57:26] Art Bell:  
 Wow!

@@ -1691,7 +1691,7 @@ In how we choose to apply our limited resources. I am schooled as a radio astron
 Stan.
 
 [01:52:47] Stanton Friedman:  
-And my approach is that my background leads me, having worked on far out advanced technology systems and worked under security, which Paul has too. So he's not ignorant about security, and he doesn't make some of the strange comments that have been made by SETI specialists about national security. I want to look at the evidence that they're here. I want to look in detail. I've been to nineteen archives. Look at some government documents we have, like the Operation Majestic Twelve documents discussed in *Top Secret/Majic*. M A J.
+And my approach is that my background leads me, having worked on far out advanced technology systems and worked under security, which Paul has too. So he's not ignorant about security, and he doesn't make some of the strange comments that have been made by SETI specialists about national security. I want to look at the evidence that they're here. I want to look in detail. I've been to 19 archives. Look at some government documents we have, like the Operation Majestic Twelve documents discussed in *Top Secret/Majic*. M A J.
 
 [01:53:20] H. Paul Shuch:  
 By the way, I have to compliment you on that very fine book, Stan. Nicely done.

@@ -331,7 +331,7 @@ There was nothing on the tape; that nothing had been recorded. So what I'm sayin
 Yeah.
 
 [00:32:40] Jim Forbes:  
-And two of the followers of these people who've come up with this idea, one teaches Eastern religion at Wright State, another teaches karate at Wright State. And they went to the basketball coach of the university and suggested that, "Why don't you try this tape?" So for the next six games, one hour prior to each game, the Wright State players sit in their locker room, put towels over their heads to block out any other sort of, you know, distraction, and they play this tape that has no sound. And all I can tell you is that they won only three of their first seventeen games, and they've won three of the six since they've started doing this. And they believe it. So in the belly of Middle America, they're into Eastern philosophy right now. So that's the balance.
+And two of the followers of these people who've come up with this idea, one teaches Eastern religion at Wright State, another teaches karate at Wright State. And they went to the basketball coach of the university and suggested that, "Why don't you try this tape?" So for the next six games, one hour prior to each game, the Wright State players sit in their locker room, put towels over their heads to block out any other sort of, you know, distraction, and they play this tape that has no sound. And all I can tell you is that they won only three of their first 17 games, and they've won three of the six since they've started doing this. And they believe it. So in the belly of Middle America, they're into Eastern philosophy right now. So that's the balance.
 
 [00:33:38] Art Bell:  
 Well, who's to say that perhaps chi on a tape is simply not detectable by conventional means?

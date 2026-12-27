@@ -1619,7 +1619,7 @@ With the media, like I'm not sure. According to Kenny, he did not tell the autho
 You must have been interviewed by the FBI, I would imagine.
 
 [01:58:11] Kent Walker:  
-I was an interesting story, also. Oh, on the first two days when this first made the national media, I had over fifty news agencies from around the world just jump on us. They attacked my home, my business. I don't mean attack, but it felt like an attack.
+I was an interesting story, also. Oh, on the first two days when this first made the national media, I had over 50 news agencies from around the world just jump on us. They attacked my home, my business. I don't mean attack, but it felt like an attack.
 
 [01:58:31] Art Bell:  
 I understand.

@@ -727,7 +727,7 @@ Good morning, Art. Good morning, Doctor Alexander.
 Hi.
 
 [01:31:41] Caller 2:  
-I've got a couple things I'd like to say. One, it needs to be addressed to you, Art. Dialing to Doctor Alexander, but Art, you've got some barmacs on your line you need to get taken care of. I've been trying to call you for about four weeks on both the West Coast, West of the Rockies line, your Watts line, and else. About every fourteen rings, got this robot female that comes on the line and says, "You know, sir."
+I've got a couple things I'd like to say. One, it needs to be addressed to you, Art. Dialing to Doctor Alexander, but Art, you've got some barmacs on your line you need to get taken care of. I've been trying to call you for about four weeks on both the West Coast, West of the Rockies line, your Watts line, and else. About every 14 rings, got this robot female that comes on the line and says, "You know, sir."
 
 [01:32:01] Art Bell:  
 Everybody, everybody suffers the same.
