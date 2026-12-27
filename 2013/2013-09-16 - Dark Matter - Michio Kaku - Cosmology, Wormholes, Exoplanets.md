@@ -623,10 +623,10 @@ That's how we know that these wandering black holes exist. That I would worry ab
 All right. So let's say you wake up one morning, you get a call from an astronomer who, or many astronomers, who are suddenly saying, "Look, we have an increasingly large number of stars disappearing from the field that we're capable of viewing." In other words, something's headed apparently directly toward us.
 
 [01:27:36] Michio Kaku:  
-Yeah, I would worry about that. And another worry is that when stars collide, they can release a burst of radiation called a gamma ray burst, and there's one a potential gamma ray burster headed our way, wr one hundred four, and we think that we are within the kill radius. We're within the kill radius of this gigantic cosmic firecracker when it goes off. Just Google it wr one hundred four. Google it.
+Yeah, I would worry about that. And another worry is that when stars collide, they can release a burst of radiation called a gamma ray burst, and there's one a potential gamma ray burster headed our way, WR one hundred four, and we think that we are within the kill radius. We're within the kill radius of this gigantic cosmic firecracker when it goes off. Just Google it WR one hundred four. Google it.
 
 [01:28:07] Art Bell:  
-I'm writing that down right now. Wr one hundred four.
+I'm writing that down right now. WR one hundred four.
 
 [01:28:10] Michio Kaku:  
 Right, it's two gigantic stars that are dying. They're in the death dance, chasing each other. So we know the plane of this, and it will undergo a gamma ray burst, which is the largest source of energy other than the Big Bang itself, and it could be headed our way.

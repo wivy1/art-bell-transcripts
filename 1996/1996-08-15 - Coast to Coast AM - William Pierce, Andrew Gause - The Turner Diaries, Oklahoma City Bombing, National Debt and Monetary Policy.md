@@ -1193,7 +1193,7 @@ That's about right. You would have probably gotten the same if you found a bette
 Pretty low, Andrew. True, I'm sure true. And so, boy, how did we get into this derivatives business anyway? It seems like a fairly recent invention of somebody's.
 
 [01:51:24] Andrew Gause:  
-Right, the Federal Reserve Bank's open market committee encourages the use of derivatives because they use them to shelter or to hide their financial maneuvers. In other words, so if the Federal Reserve Bank of New York decides that interest rates need to go down, and in order to make them go down, they should buy bonds, thereby driving down the price.
+Right, the Federal Reserve Bank's Open Market Committee encourages the use of derivatives because they use them to shelter or to hide their financial maneuvers. In other words, so if the Federal Reserve Bank of New York decides that interest rates need to go down, and in order to make them go down, they should buy bonds, thereby driving down the price.
 
 [01:51:49] Art Bell:  
 Mm-hmm.

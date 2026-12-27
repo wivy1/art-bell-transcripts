@@ -908,7 +908,7 @@ For actually, for a combination of things, for marking. First of all, the magnet
 Well, gee, doctor, if a glow were to begin to emanate, say, just above the area being radiated, Alaska, nobody would notice. Alaskans would think, "Oh, more pretty northern lights."
 
 [02:18:32] Nicholas J. Begich:  
-Exactly, and that's you know, here you have the Active Auroral, you know, high-frequency Active Auroral Research Project, and you know, it's again, it's sort of the misnomer. You know, you title things to you know lead people to believe one thing when something else is going on, and that's very deliberate on the part of military planners. That's something that's actually laid out in their instructions to contractors and subcontractors as how to make a project appear one way while it's doing something else.
+Exactly, and that's you know, here you have the Active Auroral, you know, High Frequency Active Auroral Research Project, and you know, it's again, it's sort of the misnomer. You know, you title things to you know lead people to believe one thing when something else is going on, and that's very deliberate on the part of military planners. That's something that's actually laid out in their instructions to contractors and subcontractors as how to make a project appear one way while it's doing something else.
 
 [02:18:57] Art Bell:  
 Anything else, caller?

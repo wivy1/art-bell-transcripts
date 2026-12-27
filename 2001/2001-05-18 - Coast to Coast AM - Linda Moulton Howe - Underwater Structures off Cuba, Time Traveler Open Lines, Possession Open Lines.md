@@ -41,7 +41,7 @@ You can't get the numbers there because of political problems.
 Yes.
 
 [00:08:33] Linda Moulton Howe:  
-And it said that this company was based in British Columbia, and so I went to operators there and asked for advanced digital communications in both of the area codes in British Columbia, and the operator came up with a company that she said was that name and went by ADC. And I talked with people there about this story, they knew nothing. They referred me to their international headquarters in Minneapolis. They knew nothing. An executive director of communications called me back even in the evening and said she was very puzzled. They didn't know anything about this. They didn't do any underwater exploration. They were a broadband telecommunications company. I said, "Ask her." I said, "Well, can you try to find out what company is using the same letters that you're using?" And she said that she would. She called me back again and said that she had not been able to come up with anything on that company.
+And it said that this company was based in British Columbia, and so I went to operators there and asked for Advanced Digital Communications in both of the area codes in British Columbia, and the operator came up with a company that she said was that name and went by ADC. And I talked with people there about this story, they knew nothing. They referred me to their international headquarters in Minneapolis. They knew nothing. An executive director of communications called me back even in the evening and said she was very puzzled. They didn't know anything about this. They didn't do any underwater exploration. They were a broadband telecommunications company. I said, "Ask her." I said, "Well, can you try to find out what company is using the same letters that you're using?" And she said that she would. She called me back again and said that she had not been able to come up with anything on that company.
 
 [00:09:35] Art Bell:  
 So it's looking. I remember you called me right, and you said, "Hey, Art."
@@ -71,7 +71,7 @@ I well, she went away and then she came back. This is two or three times, and fi
 She gave you permission, right? And another thing is, Linda, if she had to go away that many times, you can speculate the conversation in the background was, "Hey, I got a reporter on the line on this Cuba thing. What the hell do I say?"
 
 [00:11:12] Linda Moulton Howe:  
-Well, and I actually think that she didn't know much, and that was what surprised me because she is director of plans and programs, and so whatever has been happening, it has been happening either at a small number of decision makers, or this is truly something that has just come to light at National Geographic, because as you will hear, Paulina Zelitsky is known to National Geographic, and apparently has made a proposal for further research. But here we go, after trying to get contact information for Paulina Zelitsky, the Cuban Academy of Sciences, and advanced digital communications from National Geographic Society, and to confirm this story, the following are the only comments that National Geographic spokeswoman Barbara Moffet would give today.
+Well, and I actually think that she didn't know much, and that was what surprised me because she is director of plans and programs, and so whatever has been happening, it has been happening either at a small number of decision makers, or this is truly something that has just come to light at National Geographic, because as you will hear, Paulina Zelitsky is known to National Geographic, and apparently has made a proposal for further research. But here we go, after trying to get contact information for Paulina Zelitsky, the Cuban Academy of Sciences, and Advanced Digital Communications from National Geographic Society, and to confirm this story, the following are the only comments that National Geographic spokeswoman Barbara Moffet would give today.
 
 [00:12:09] Art Bell:  
 Here we go.
@@ -89,7 +89,7 @@ Who is Advanced Digital Communications?
 I'm afraid I don't know details on that.
 
 [00:13:18] Linda Moulton Howe (recording):  
-But does the National Geographic Society have knowledge about advanced digital communications?
+But does the National Geographic Society have knowledge about Advanced Digital Communications?
 
 [00:13:25] Barbara Moffet (recording):  
 I'm sure we do. And yes, Linda, I could find out more on that if you need me to call you back on that. I didn't ask that question.

@@ -769,7 +769,7 @@ Well, you know, we have to use logic in this scenario because basically, if they
 Right?
 
 [01:40:29] James Gilliland:  
-And that they found out later that there were agreements made, and a lot of it wasn't even ETS. A lot of it had to do with our own government as well, and some background.
+And that they found out later that there were agreements made, and a lot of it wasn't even ETs. A lot of it had to do with our own government as well, and some background.
 
 [01:40:37] Art Bell:  
 Okay, so in other words, you do feel that our government has made a deal with some of these aliens, that that deal allows these aliens to take people. Is that -

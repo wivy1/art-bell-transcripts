@@ -563,7 +563,7 @@ Oh yes, I think so. I actually, actually, I'm convinced of it. When I started pr
 Sure.
 
 [00:47:39] Ronald Klatz:  
-This was about 25 years ago, and it was not uncommon 25 years ago to find the intensive care units filled with people who were in their 50s and 60s. In fact, even a few 40-year-olds with heart disease, stroke, cancers, lung diseases were quite prominent. I lived in the East Coast, and there was still coal miners' lung and coal miner inhalation problems. You know, at that time, today, if you go into most intensive care units, it's rare to find people in there who are under the age of sixty. Most of the intensive care unit occupants are in their seventies and their eighties today. A few in their sixties, but not a lot. And so, what we're seeing is we're seeing this ratcheting upward of the diseases of aging. And I think it's very important that we understand that because when the American Academy of Anti Aging Medicine began its message to the public, the message was that aging was not inevitable. That what we consider to be natural aging may in fact simply be a constellation of degenerative diseases that ultimately lead, or degenerative metabolic function that ultimately lead to disease and finally to death. And when we start talking that way, I mean, we raised the hairs on the back of a lot of our scientific colleagues' neck and took a lot of heat from the media.
+This was about 25 years ago, and it was not uncommon 25 years ago to find the intensive care units filled with people who were in their 50s and 60s. In fact, even a few 40-year-olds with heart disease, stroke, cancers, lung diseases were quite prominent. I lived in the East Coast, and there was still coal miners' lung and coal miner inhalation problems. You know, at that time, today, if you go into most intensive care units, it's rare to find people in there who are under the age of sixty. Most of the intensive care unit occupants are in their seventies and their eighties today. A few in their sixties, but not a lot. And so, what we're seeing is we're seeing this ratcheting upward of the diseases of aging. And I think it's very important that we understand that because when the American Academy of Anti-Aging Medicine began its message to the public, the message was that aging was not inevitable. That what we consider to be natural aging may in fact simply be a constellation of degenerative diseases that ultimately lead, or degenerative metabolic function that ultimately lead to disease and finally to death. And when we start talking that way, I mean, we raised the hairs on the back of a lot of our scientific colleagues' neck and took a lot of heat from the media.
 
 [00:49:08] Art Bell:  
 Okay, but this is where I have a hard time understanding this. I know that we have conquered many diseases. We probably have a cleaner environment in which to live, he says. In one way, in other words, we have vitamins. We do things that we didn't do way back then. Things that have extended our lives to the point you just mentioned a moment ago, the average lifespan.
@@ -716,7 +716,7 @@ With the technology that we are experimenting with right now, yes, absolutely. A
 No, I want to. Oh, Dr. White, I did in fact interview Dr. White. Of course, he did the monkey brain transplants.
 
 [01:05:36] Ronald Klatz:  
-Absolutely, he is a member of the Academy of the American Academy of Anti Aging Medicine. He lectured for us about three years ago. Fantastic lecture. He wants to do this in humans because I know that that is another technology. You combine brain transplants with cloning technology,
+Absolutely, he is a member of the Academy of the American Academy of Anti-Aging Medicine. He lectured for us about three years ago. Fantastic lecture. He wants to do this in humans because I know that that is another technology. You combine brain transplants with cloning technology,
 
 [01:05:54] Art Bell:  
 I know,
@@ -1132,7 +1132,7 @@ That's right. We'll be right back.
 Oh, that's something else you might want to think about. We don't have to have short people anymore because there'll be a pill like Alice. You take it, you get bigger. Well, Ari, we are discussing aging and really a lot more, and we're doing it with Dr. Ronald Klatz, who is probably the world's expert in this area of medicine, as well as Dr. Vernon Howard, who is obviously an expert expert in the social consequences, discussing the ethical and social consequences of such a gigantic revolution. It would indeed be a gigantic revolution. Dr. Klatz is president and founder of the Anti-Aging Academy, the Academy of actually Anti-Aging is the way I think it's put. And I believe there is an offer on the table, Dr. Klatz. They can phone your Anti-Aging Medicine Center, the American Academy of Anti-Aging, and they can get something sent to them. What?
 
 [01:41:56] Ronald Klatz:  
-Yeah, we have a we got a great deal for your listeners, Art. I always enjoy doing your show, and at the American Academy of Anti Aging Medicine here in Chicago. I have an 800 line set up, and there's I think there's five incoming lines. So hopefully they won't be busy, or if they are, you can just call back.
+Yeah, we have a we got a great deal for your listeners, Art. I always enjoy doing your show, and at the American Academy of Anti-Aging Medicine here in Chicago. I have an 800 line set up, and there's I think there's five incoming lines. So hopefully they won't be busy, or if they are, you can just call back.
 
 [01:42:13] Art Bell:  
 But they're going to be locked up.
@@ -1144,7 +1144,7 @@ Oh well, okay, then that's great because we want to get this information out. Yo
 Right.
 
 [01:42:38] Ronald Klatz:  
-And so if your listeners call this number, the American Academy of Anti Aging Medicine in Chicago, at it's an 800 number, 877-477-9577. I'll say that one more time. Eight—
+And so if your listeners call this number, the American Academy of Anti-Aging Medicine in Chicago, at it's an 800 number, 877-477-9577. I'll say that one more time. Eight—
 
 [01:42:51] Art Bell:  
 Please.
@@ -1234,7 +1234,7 @@ As a matter of fact, last time I was on the show and we connected to you. It was
 Can imagine.
 
 [01:46:24] Ronald Klatz:  
-And the important thing that I'd like to just say one last thing: commercial, not very commercial, because we're not commercial. We're nonprofit. But what I'd really like the listeners to do is I'd like them to join the American Academy of Anti Aging Medicine. We're a society that's open to the general public. Our goal is to make the American Academy of Anti Aging Medicine the next American Heart Association, because if we have enough enough members of the general public, we will be able to redirect the focus of research in Washington, the the the $15 billion or so that are spent on medical research, on scientific research, and direct it towards things that count, that that will count within our lifespan. I mean, it's you know, research on the snail darter and on you know, you know, these kind of interesting but not necessarily critical issues are important. But realize the government is only spending $1 million or less on clinical anti-aging medical research.
+And the important thing that I'd like to just say one last thing: commercial, not very commercial, because we're not commercial. We're nonprofit. But what I'd really like the listeners to do is I'd like them to join the American Academy of Anti-Aging Medicine. We're a society that's open to the general public. Our goal is to make the American Academy of Anti-Aging Medicine the next American Heart Association, because if we have enough enough members of the general public, we will be able to redirect the focus of research in Washington, the the the $15 billion or so that are spent on medical research, on scientific research, and direct it towards things that count, that that will count within our lifespan. I mean, it's you know, research on the snail darter and on you know, you know, these kind of interesting but not necessarily critical issues are important. But realize the government is only spending $1 million or less on clinical anti-aging medical research.
 
 [01:47:23] Art Bell:  
 Did you hear the little song I played coming into this short people?
@@ -2386,7 +2386,7 @@ You know, it's interesting. A lot of callers are interested in these anti-aging 
 Obviously.
 
 [03:15:57] Ronald Klatz:  
-On our website at `www.worldhealth.net` with the American Academy of Anti Aging Medicine, our website has literally thousands of pages, several hundred of them devoted to new anti-aging drug therapies and nutrients, and really an in depth look at many of these new therapies that are out there. And our site is completely non commercial. You need to be very careful on the internet because so many of the sites are selling a product. We don't sell anything, and we're a nonprofit medical society, so we try and walk that very very straight and narrow line of being scientific and accurate. But what we do offer on our website at worldhealth.net is information that addresses almost all aspects of anti-aging pharmacology treatment, and with Dr. Howard's help and Tufts University, we're even going to start delving into the philosophical and sociological issues of aging that will be on our website as well.
+On our website at `www.worldhealth.net` with the American Academy of Anti-Aging Medicine, our website has literally thousands of pages, several hundred of them devoted to new anti-aging drug therapies and nutrients, and really an in depth look at many of these new therapies that are out there. And our site is completely non commercial. You need to be very careful on the internet because so many of the sites are selling a product. We don't sell anything, and we're a nonprofit medical society, so we try and walk that very very straight and narrow line of being scientific and accurate. But what we do offer on our website at worldhealth.net is information that addresses almost all aspects of anti-aging pharmacology treatment, and with Dr. Howard's help and Tufts University, we're even going to start delving into the philosophical and sociological issues of aging that will be on our website as well.
 
 [03:16:55] Art Bell:  
 Oh, it will.

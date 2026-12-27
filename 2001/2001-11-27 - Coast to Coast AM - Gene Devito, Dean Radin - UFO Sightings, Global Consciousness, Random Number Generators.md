@@ -1130,7 +1130,7 @@ I guess it's the astronomer looking up at the sky and finding some amazing thing
 Precisely. So, just the news of your project, your ongoing project, creates additional non-randomness as people consider the concept. Is that- would that be fair?
 
 [01:14:16] Dean Radin:  
-More specifically, as they consider the global consciousness project itself, it puts a big smudge on our telescope lens.
+More specifically, as they consider the Global Consciousness Project itself, it puts a big smudge on our telescope lens.
 
 [01:14:24] Art Bell:  
 Aye aye aye.
@@ -1706,7 +1706,7 @@ Yeah, Arthur C. Clarke said that. Another favorite quote I have is, "I have yet 
 And toward that end, in the way this appears to me, and with the experiments that I have done and the results I've had, I actually got to the point. You know, people. Well, we. I was shocked, along with the rest of the nation, that Rush Limbaugh was going deaf. I mean, right out of the blue, he announced he was going deaf, and I thought, let us conduct a grand experiment. I haven't done it years. Let's try again. Richard C. Hoagland called me and said, "Why?" Talked to Dean Radin. He said there would be some sort of monitoring going on with the eggs, and so know that that's going on. So at the same time, I thought, well, let's see if we can drive the needle up at Princeton, where the data is being collected, or whatever. Let's see if we could affect. So we did a kind of a dual experiment with Rush Limbaugh's hearing and with actually trying to affect your graph. Now I'm just a simple talk show host, doctor. But a graph was forwarded to me by Richard, which apparently came from you, which just you know, you look at the graph and here's this giant spike right at about the right time when we did that show, and I went, oh my God. Then I began thinking about it, and people said, no, let's do it again, let's do it again. I know you wrote something that supposedly is mildly interesting, good scientific response, indeed. For me, after all these experiments, it was more than mildly interesting. It absolutely astounded me. And then I started thinking, you know, we could do it again. We could try it again and see if we achieved similar results. But then I started thinking, you know what? This is so big and so important. I'm not sure that it would necessarily be a good thing to prove this scientifically. If all of this is proven scientifically, Doctor, there are a lot of avenues that will open up and a lot of people who will become involved on both sides, the good side and the negative side. I'm not sure we're ready for this. Are you?
 
 [02:08:02] Dean Radin:  
-Well, in terms of proof, we actually, for all practical purposes, we already have proof. We don't need any more proof. And in addition, of course, that the experiment was going in the wrong direction for the global consciousness project in particular.
+Well, in terms of proof, we actually, for all practical purposes, we already have proof. We don't need any more proof. And in addition, of course, that the experiment was going in the wrong direction for the Global Consciousness Project in particular.
 
 [02:08:21] Art Bell:  
 I'm sure.

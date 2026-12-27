@@ -191,13 +191,13 @@ There was one instance in the database where he got 100% correct.
 So it can be done.
 
 [00:24:56] Joseph McMoneagle:  
-One one. This is Joe. I'd like to say something about the accuracy. I've been working for over 13 years with the cognitive sciences lab in California. That that's the original founders of the original research in remote viewing, and we have collected statistics on dozens of remote viewers, what I would call world-class remote viewers. Generally speaking, on an average, a very good remote viewer can be expected to make contact with a target site about 60 to 65% of the time, and out of the information they provide, the accuracy of the information will run anywhere from 35 to 88%. Now, there there are times when a good remote viewer will get 100% or near 100% quality remote viewing, but those are extremely rare. And when someone establishes their sort of history over a long period of time, say 10 to 19 years, that's the kind of percentages you can expect.
+One one. This is Joe. I'd like to say something about the accuracy. I've been working for over 13 years with the Cognitive Sciences Lab in California. That that's the original founders of the original research in remote viewing, and we have collected statistics on dozens of remote viewers, what I would call world-class remote viewers. Generally speaking, on an average, a very good remote viewer can be expected to make contact with a target site about 60 to 65% of the time, and out of the information they provide, the accuracy of the information will run anywhere from 35 to 88%. Now, there there are times when a good remote viewer will get 100% or near 100% quality remote viewing, but those are extremely rare. And when someone establishes their sort of history over a long period of time, say 10 to 19 years, that's the kind of percentages you can expect.
 
 [00:25:59] Art Bell:  
 Are those percentages increased with a team?
 
 [00:26:04] Joseph McMoneagle:  
-No, from a research standpoint, everything that we have in the database that we've looked at at the cognitive sciences lab would indicate that if you had 10 very expert remote viewers all looking at the same target, as an example, and eight say one thing and two say another, that it's just as likely that the two will be correct and the eight won't be.
+No, from a research standpoint, everything that we have in the database that we've looked at at the Cognitive Sciences Lab would indicate that if you had 10 very expert remote viewers all looking at the same target, as an example, and eight say one thing and two say another, that it's just as likely that the two will be correct and the eight won't be.
 
 [00:26:30] Art Bell:  
 All right. Our government, at least according to the Nightline program that ran, financed Stargate over 20 years with $20 million or something like that. At the end of which they more or less declared it to be a failure and stopped the program. So all three were in it. Was it a failure? This
@@ -815,7 +815,7 @@ A gathering of Eagles from Project Stargate, the military's remote viewing proje
 All right, back now to my guests, and I will ask for the sake of the radio audience once again that they all identify themselves by their first name at least as they speak; otherwise, it is confusing. Lyn Buchanan, Joe McMoneagle, and Paul Smith all once again back, gentlemen. Before we get started, I would like to ask you: my webmaster is listening. We've got a link right now to the homepage for controlled remote viewing. If you would like any other links up, say so now and we'll get them up right away.
 
 [01:32:19] Joseph McMoneagle:  
-Yes, this is Joe. The cognitive sciences lab link is `www.jsasoc.com/~csl/index.html`.
+Yes, this is Joe. The Cognitive Sciences Lab link is `www.jsasoc.com/~csl/index.html`.
 
 [01:32:43] Art Bell:  
 Okay, I got it. So I assume my webmaster did. It'll be up within minutes. Any others?

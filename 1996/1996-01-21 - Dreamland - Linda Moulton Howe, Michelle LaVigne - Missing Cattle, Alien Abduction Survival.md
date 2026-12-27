@@ -377,7 +377,7 @@ For the most part, I've learned that a lot of the things that they've told me do
 There are people who say they lie.
 
 [00:26:58] Michelle LaVigne:  
-Oh yeah, yeah, and you know that they do play head games on people, and so I know that sometimes people who are experiencing things that seem like lies, when they get these partial memories and everything, as they start to fill them in, they realize that they were some sort of test or that they were some sort of event, and also that ETS have this really silly sense of humor that some people just don't get. So when when the ETS play a joke on them,
+Oh yeah, yeah, and you know that they do play head games on people, and so I know that sometimes people who are experiencing things that seem like lies, when they get these partial memories and everything, as they start to fill them in, they realize that they were some sort of test or that they were some sort of event, and also that ETs have this really silly sense of humor that some people just don't get. So when when the ETs play a joke on them,
 
 [00:27:22] Art Bell:  
 Silly. Now that's actually interesting.
@@ -469,7 +469,7 @@ Well, that's a really difficult question because there seems to be an awful lot.
 Mean like abductee support groups.
 
 [00:33:07] Michelle LaVigne:  
-Kind of like that. Only also sort of like a UFO high is the way I kind of put it, where people are taught things. They interact with other humans and other ETS, and so a lot of my abductions have a lot to do with this experience beyond the medical experiences. A lot of times when I'm picked up, I'm asked to teach classes where I you know have a group of people and I'm teaching them one concept or another. Other times when after a medical exam, I may be asked to attend a lecture or something. So, there seems to be an awful lot of learning going on and an awful lot of teaching going on. The ETs seem to.
+Kind of like that. Only also sort of like a UFO high is the way I kind of put it, where people are taught things. They interact with other humans and other ETs, and so a lot of my abductions have a lot to do with this experience beyond the medical experiences. A lot of times when I'm picked up, I'm asked to teach classes where I you know have a group of people and I'm teaching them one concept or another. Other times when after a medical exam, I may be asked to attend a lecture or something. So, there seems to be an awful lot of learning going on and an awful lot of teaching going on. The ETs seem to.
 
 [00:33:52] Art Bell:  
 Well, okay, hold it. If there's a lot of learning and a lot of teaching, then you ought to be able to more or less answer my question, and that is, what do they want with us?
@@ -1228,7 +1228,7 @@ Yeah, actually, this is the really neat part that you don't see in the media eit
 Michelle, and call her. Hold on. You know, that is so interesting because it seems to me that's the road to proof. In other words, if people in disparate places who have not known each other in any other way are able to separately corroborate a conversation. You're approaching some pretty significant proof. It seems to me.
 
 [01:20:31] Michelle LaVigne:  
-It's outstanding. It really is. Because generally in the past, if one person has had a memory of an event and they remember seeing another event, maybe that other person doesn't really have a memory of it. But what we're seeing more and more recently, and I don't know if it's that people are or that the ETS are allowing people to have more control, or that people are learning to control this more, or maybe people are reading the book and they're starting to understand. Plug plug. No, but seriously.
+It's outstanding. It really is. Because generally in the past, if one person has had a memory of an event and they remember seeing another event, maybe that other person doesn't really have a memory of it. But what we're seeing more and more recently, and I don't know if it's that people are or that the ETs are allowing people to have more control, or that people are learning to control this more, or maybe people are reading the book and they're starting to understand. Plug plug. No, but seriously.
 
 [01:21:01] Art Bell:  
 Oh, we'll get the plug in. Don't worry.

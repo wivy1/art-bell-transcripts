@@ -1102,7 +1102,7 @@ All right.
 I know people that, incidentally, that are working in the Pat Buchanan campaign that are trying to get his father to appear with Pat.
 
 [01:20:55] Art Bell:  
-Why? I heard Pat Buchanan comment on the Michael New thing on Meet the press, and Mr. Buchanan's comment was that Michael New should obey a lawful order.
+Why? I heard Pat Buchanan comment on the Michael New thing on Meet the Press, and Mr. Buchanan's comment was that Michael New should obey a lawful order.
 
 [01:21:06] Caller 17 (Ken):  
 I believe he since modified that opinion. That was several weeks ago.

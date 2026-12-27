@@ -726,7 +726,7 @@ Begich.
 Begich. Could you tell us what HAARP stands for again? I didn't get all that. It was a high frequency.
 
 [02:05:22] Nicholas J. Begich:  
-It's a mouthful. It's a high frequency active auroral research project. It's the acronym the military has has chosen his HAARP for that lengthy title.
+It's a mouthful. It's a High Frequency Active Auroral Research Project. It's the acronym the military has has chosen his HAARP for that lengthy title.
 
 [02:05:35] Caller 4:  
 Yeah. Okay. And is the last time he was on art show. I believe I heard that there's another one of these transmitters in Puerto Rico.
