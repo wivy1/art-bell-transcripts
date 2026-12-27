@@ -1204,34 +1204,70 @@ Good evening. This is Jeffrey calling from Alta Loma, listening to the radio smo
 Yeah. Okay.
 
 [02:26:06] Caller 10 (Jeffrey):  
-And I have a brief premonition story, and I'd like the professor to comment on how he would classify the story. All right. In the. December of 1996, January of 1997, I was busily driving my commute and going to work every day, and I had this feeling that I was going to get hit on the left side of my car. And I actually had a couple dreams along that line. And sure enough, about the second week of January, in a rainstorm, somebody ran a stop sign and blam hit me on the left side of my car, and it all just fell into place. So I was wondering how he might classify that experience.
+And I have a brief premonition story, and I'd like the professor to comment on how he would classify the story.
+
+[02:26:14] Art Bell:  
+All right.
+
+[02:26:14] Caller 10 (Jeffrey):  
+In December of 1996, January of 1997, I was busily driving my commute and going to work every day, and I had this feeling that I was going to get hit on the left side of my car.
+
+[02:26:28] Art Bell:  
+Mm-hmm.
+
+[02:26:29] Caller 10 (Jeffrey):  
+And I actually had a couple dreams along that line. And sure enough, about the second week of January, in a rainstorm, somebody ran a stop sign and blam hit me on the left side of my car, and it all just fell into place. So I was wondering how he might classify that experience.
 
 [02:26:46] Art Bell:  
-Professor,
+Mm-hmm. Professor?
 
 [02:26:48] Rupert Sheldrake:  
-Well, I mean that does sound like a possible case of precognition. It's a bit like Art's story of knowing someone was going to slam into his car outside his house. Yeah, I mean, I think that, I mean, I think it's certainly possible, and I think quite a number of these stories do concern cars and car accidents.
+Well, I mean that does sound like a possible case of precognition, and it's a bit like Art's story of knowing someone was going to slam into his car-
+
+[02:26:58] Art Bell:  
+Mm-hmm.
+
+[02:26:58] Rupert Sheldrake:  
+outside his house.
+
+[02:26:59] Art Bell:  
+Mm-hmm.
+
+[02:27:01] Rupert Sheldrake:  
+Yeah, I mean, I think that, I mean, I think it's certainly possible, and I think quite a number of these stories do concern cars and car accidents.
 
 [02:27:11] Art Bell:  
-That's because we care a lot about cars here in America. I know in Britain you share a similar love for these machines.
+That's because we care a lot about cars here in America.
+
+[02:27:15] Rupert Sheldrake:  
+Yes.
+
+[02:27:15] Art Bell:  
+And I know in Britain you share a similar love for these machines.
 
 [02:27:19] Rupert Sheldrake:  
 Well, I don't have one myself, oddly enough.
 
 [02:27:21] Art Bell:  
-But I know,
+You don't?
 
-[02:27:23] Rupert Sheldrake:  
-Yes, I know a lot of people are passionate about them.
+[02:27:22] Rupert Sheldrake:  
+But I know, yes, I know a lot of people are passionate about them, yes.
 
 [02:27:25] Art Bell:  
-Yes, they are. They become attached to them like family members.
+They are. They become attached to them like family members.
 
 [02:27:29] Rupert Sheldrake:  
-Yes. So I think yes, I think certainly I think it's possible. I think the best thing really with precognitions and a lot of these phenomena is to keep a log. You know what the skeptics say is well, you forget all the times you're wrong, and we remember the times you're right.
+Yes. So I think yes, I think certainly I think it's possible. I think the best thing really with precognitions and a lot of these phenomena is to keep a log. You know what the skeptics say is well, you forget all the times you're wrong, and-
+
+[02:27:45] Art Bell:  
+Quite right.
+
+[02:27:45] Rupert Sheldrake:  
+we remember the times you're right.
 
 [02:27:47] Art Bell:  
-Right, right.
+Quite right.
 
 [02:27:47] Rupert Sheldrake:  
 Best way to deal with that particular point, which is a reasonable point, is to keep a log of premonitions or precognitions or of possible psychic phenomena, and then you can see how many times you're right and wrong. And if there's hundreds of times when you're wrong and only a few you're right, it could be a chance thing. My own feeling is that, and in fact, when people have kept logs, that the success rate is in fact quite impressive. But you know, for anyone who has precognitions on a regular basis, keeping a log is just a simple diary or notebook is the best way to deal with it.

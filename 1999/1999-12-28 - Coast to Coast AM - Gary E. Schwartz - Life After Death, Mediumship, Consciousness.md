@@ -1421,13 +1421,25 @@ So you have to rule that out. So how do you? And if we can rule those things out
 Yes.
 
 [02:10:41] Gary E. Schwartz:  
-So why is it that? So that's why I'm trying to be conservative. I'm saying, you know, that the we don't have definitive proof yet. But I'll tell you a lot of data that are powerfully consistent with that final interpretation. I'll give you two examples, and they're one of them. Both of them are were absolutely quote accidents. That is, we didn't make them happen, but both point to this interpretation. Let's first take the HBO experiment. In that experiment, there were five mediums. It was George Anderson, John Edward, Suzane Northrop, Anne Gehman, and Laurie Campbell. And we had a sitter who individually met with each of these people. Now, here's what happened. Each of the five mediums perceived that there was a dead son. Three of them got the initial M, and one of them got the name Michael. Now, by the way, she did have a deceased son. The son actually killed himself. His initial was M, and the name was Michael. None of the mediums said that there was a deceased daughter, and none of them gave a you know a wrong initial as we said for the son. So their perception was absolutely perfect. However, the claim could be made that they picked up all of this from the mind of the sitter. Correct.
+So why is it that? So that's why I'm trying to be conservative. I'm saying, you know, that the we don't have definitive proof yet. But I'll tell you a lot of data that are powerfully consistent with that final interpretation. I'll give you two examples, and they're one of them. Both of them are were absolutely quote accidents. That is, we didn't make them happen, but both point to this interpretation. Let's first take the HBO experiment. In that experiment, there were five mediums. It was George Anderson, John Edward, Suzane Northrop, Anne Gehman, and Laurie Campbell. And we had a sitter who individually met with each of these people. Now, here's what happened. Each of the five mediums perceived that there was a dead son. Three of them got the initial M, and one of them got the name Michael. Now, by the way, she did have a deceased son. The son actually killed himself. His initial was M, and the name was Michael. None of the mediums said that there was a deceased daughter, and none of them gave a you know a wrong initial as we said for the son. So their perception was absolutely perfect. However, the claim could be made that they picked up all of this from the mind of the sitter.
+
+[02:12:00] Art Bell:  
+Correct.
+
+[02:12:01] Gary E. Schwartz:  
+Right?
 
 [02:12:01] Art Bell:  
 Correct.
 
 [02:12:02] Gary E. Schwartz:  
-Now, in addition, all five of the mediums perceived a little dead dog. Who is a chihuahua.
+Now, in addition, all five of the mediums perceived a little dead dog, whose name-
+
+[02:12:10] Art Bell:  
+Oh, a little dead dog.
+
+[02:12:11] Gary E. Schwartz:  
+Who is a Chihuahua.
 
 [02:12:12] Art Bell:  
 Yeah.
@@ -1436,16 +1448,40 @@ Yeah.
 None of them perceived a dead cat. The interesting thing is that none of them got the initial of the dog, or his name. Now listen to this. When we asked the sitter afterward,
 
 [02:12:28] Art Bell:  
-Yeah,
+Yes.
 
 [02:12:28] Gary E. Schwartz:  
-Who was his dog? She says, "Oh, that's Pee Wee. Pee Wee is our little chihuahua. Pee Wee did this and Pee Wee did that. Pee Wee was such a cute dog" over and over. In other words, she always referred to the dog as Pee Wee. Yeah. Never referred to them as a little tan and black thing. It was always Pee Wee this, Pee Wee that.
+Who was this dog? She says, "Oh, that's Pee Wee. Pee Wee is our little Chihuahua. Pee Wee did this and Pee Wee did that. Pee Wee was such a cute dog" over and over. In other words, she always referred to the dog as Pee Wee.
+
+[02:12:39] Art Bell:  
+Yes.
+
+[02:12:40] Gary E. Schwartz:  
+Never referred to them as a little tan and black thing. It was always Pee Wee this, Pee Wee that.
 
 [02:12:44] Art Bell:  
 Yes.
 
 [02:12:45] Gary E. Schwartz:  
-And over the time that I've worked with her, she has she said his name hundreds of times. Now, if the mediums were getting the information about the dog from her. What would they have also done? They should have picked up the dog's- Pee Wee. Yeah, none of them did. So what I subsequently did was I asked them how often do they get the names of animals, and the answer is virtually never. So that's what's suggestive that what they're doing is they're seeing the little dog. They're not actually getting it from the
+And over the time that I've worked with her, she has she said his name hundreds of times. Now, if the mediums were getting the information about the dog-
+
+[02:12:55] Art Bell:  
+From her.
+
+[02:12:56] Gary E. Schwartz:  
+From her, what would they have also done? They should have picked up-
+
+[02:13:00] Art Bell:  
+Pee Wee.
+
+[02:13:00] Gary E. Schwartz:  
+the dog's- Pee Wee.
+
+[02:13:01] Art Bell:  
+Yeah.
+
+[02:13:02] Gary E. Schwartz:  
+None of them did. So what I subsequently did was I asked them how often do they get the names of animals, and the answer is virtually never. So that's what's suggestive that what they're doing is they're seeing the little dog. They're not actually getting it from the
 
 [02:13:18] Art Bell:  
 Boy.
@@ -1454,10 +1490,10 @@ Boy.
 You see that now? Let me give you the more interesting one. You ready for this one?
 
 [02:13:22] Art Bell:  
-Yes. The jaw dropping.
+Yes.
 
-[02:13:23] Gary E. Schwartz:  
-You ready for the jaw dropping?
+[02:13:22] Gary E. Schwartz:  
+This is the jaw-dropper. You ready for the jaw-dropper?
 
 [02:13:23] Art Bell:  
 I'm ready.
