@@ -576,7 +576,19 @@ Okay.
 The guy that was fired was the director of the Supreme Council of Antiquities, a guy named Amir Bakar, because he was, and there there have been, there's been a lot of sneaky stuff going on with some antiquity theft. There were two kids that I talked to that turned in a gold statue about a year ago, and the kids were arrested, and they were taken to trial. And somebody stole the statue, and a wooden statue was put in it, put in its place. Zahi was very much embarrassed when they presented 14 similar statues to the president, and somebody turned their back, and suddenly there were only 13 statues there. You know, so there's a lot of people with sticky fingers running around Egypt. But as far as the chambers go, the ultrasounding has found a dead space, or in other words, an open area in the in front of the Sphinx's paws, and also on the right shoulder of the Sphinx, there's a sort of a square chamber, and underneath that bedrock there, there's kind of a dead area there. Now the only other space that's been found that was shown to me was in the Sphinx complex. There is a crack in the floor that was flooded because it was raining very, very hard. It was actually the first time Cairo had been flooded in I think 23 years or something while I was there. And they moved this big rock, and there was a sort of a crack in this part of the temple that you can only get in with a key and a special permit, and it was full of water. And they said, well this is this is the only underground tunnel that they're going to be exploring and taking a look at. There was no, I mean the rumors that I heard was that supposedly either on September 19th or December 5th, that they were going to open the door at the end of the star shaft of the Queen's Chamber, and that they opened it and found a statue of Louis Farrakhan or something or something that looked like Louis Farrakhan looking up at the star Sirius, and it was just all nonsense.
 
 [00:57:15] Art Bell:  
-All right, well that information came to Richard Hoagland from sources supposedly good ones at Giza, and you're saying it's not true. No, it just no. All right. Second point, Richard Hoagland also said this: there was an entryway at the front of the Sphinx that was being guarded, and that from this entryway were coming the sounds of chanting. Not true or true?
+All right, well that information came to Richard Hoagland from sources supposedly good ones-
+
+[00:57:22] Sean David Morton:  
+Right.
+
+[00:57:22] Art Bell:  
+At Giza, and you're saying it's not true.
+
+[00:57:25] Sean David Morton:  
+No, it just- no.
+
+[00:57:26] Art Bell:  
+All right. Second point, Richard Hoagland also said this: there was an entryway at the front of the Sphinx that was being guarded, and that from this entryway were coming the sounds of chanting. Not true or true?
 
 [00:57:39] Sean David Morton:  
 Not true.
@@ -591,13 +603,25 @@ There's a the only space that I can tell you that's in front of the Sphinx is th
 What happens, by the way, if you get caught doing that?
 
 [00:57:54] Sean David Morton:  
-Well, we did get caught, but you know, you know, you just you give them a little baksheesh and they let you go. But there's a there's an area at the back of the Sphinx that's been cleared out. There's literally a hole right at sort of the sphincter of the Sphinx, right where the tail is. That goes down about 12 feet, and this area has been cleared out because they've placed new steel reinforcing beams in the back of the new brickwork that they've just done at the back of the Sphinx. Right. In the front of the Sphinx, in between the paws, there's a hole. I mean, it's not a chamber. It's a hole that's about 4 feet by about 6 feet, and it's simply made up with a you know there's like a grate there and it's just all stuff that they it's basically a hole that was made when they were doing the restoration on the paws. That's it.
+Well, we did get caught, but you know, you know, you just you give them a little baksheesh and they let you go. But-
+
+[00:57:59] Art Bell:  
+I see.
+
+[00:58:00] Sean David Morton:  
+There's a- there's an area at the back of the Sphinx that's been cleared out. There's literally a hole right at sort of the sphincter of the Sphinx, right where the tail is. That goes down about 12 feet, and this area has been cleared out because they've placed new steel reinforcing beams in the back of the new brickwork that they've just done at the back of the Sphinx.
+
+[00:58:21] Art Bell:  
+Right.
+
+[00:58:22] Sean David Morton:  
+In the front of the Sphinx, in between the paws, there's a hole. I mean, it's not a chamber. It's a hole that's about 4 feet by about 6 feet, and it's simply made up with a you know there's like a grate there and it's just all stuff that they it's basically a hole that was made when they were doing the restoration on the paws. That's it.
 
 [00:58:40] Art Bell:  
-Right. I've got some very or had highly detailed. I'm sure there's still there pictures of the Sphinx and in front between the paws it looks like you know there should be a sign that says under construction or something. Right.
+Right. I've got some very- or had- highly detailed, and I'm sure they're still there, pictures of the Sphinx and in front between the paws it looks like you know there should be a sign that says under construction or something.
 
 [00:58:53] Sean David Morton:  
-Well, there's there's a there's a scaffolding all along the left side of the Sphinx that they're working in the back.
+Right. Well, there's there's a there's a scaffolding all along the left side of the Sphinx that they're working in the back.
 
 [00:58:57] Art Bell:  
 Right. Right.

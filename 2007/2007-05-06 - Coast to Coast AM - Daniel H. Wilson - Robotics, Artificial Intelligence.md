@@ -215,7 +215,7 @@ Right.
 Then why shouldn't we get our tax money?
 
 [00:26:27] Caller 6:  
-Okay.
+Okay, let me tell-
 
 [00:26:27] Art Bell:  
 I mean, if we don't give them numbers, then they don't pay tax at all, and that hurts us even more.
@@ -230,7 +230,13 @@ $59 billion?
 Billion.
 
 [00:26:46] Art Bell:  
-Billion. That's one billion.
+Billion. That's a lot of money.
+
+[00:26:47] Caller 6:  
+Billion.
+
+[00:26:48] Art Bell:  
+Yeah.
 
 [00:26:48] Caller 6:  
 $24 billion was sent back in refunds, mailed to their houses, mailed to their wherever they were living.
