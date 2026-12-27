@@ -2385,13 +2385,13 @@ Well, caution is. Is I think that's something that is a smart and to be skeptica
 Yeah. Now I understand all that, and your book does explain how to do it, and it beats reinventing the wheel. So how much is your book, Soul Traveler?
 
 [02:31:55] Albert Taylor:  
-I think God, lots of people coming. Whoever it's the paperback is coming out in April. It's eight dollars on `Amazon.com`.
+I think God, lots of people coming. Whoever it's the paperback is coming out in April. It's $8 on `Amazon.com`.
 
 [02:32:04] Art Bell:  
-All of eight dollars.
+All of $8.
 
 [02:32:05] Albert Taylor:  
-All of eight dollars. It's a good deal. It has an epilogue that brings it up to date that I just finished writing a few months ago.
+All of $8. It's a good deal. It has an epilogue that brings it up to date that I just finished writing a few months ago.
 
 [02:32:12] Art Bell:  
 Oh, no kidding.

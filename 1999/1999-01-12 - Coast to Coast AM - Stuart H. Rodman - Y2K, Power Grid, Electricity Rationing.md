@@ -1985,13 +1985,13 @@ Or it might be another third-party issue. For example, is something like a hospi
 That's- Thank you very much. That is dead on the money, Stuart. I hadn't even thought about that part of it. I think when Gary North was on once, he said this is going to be a field day for the lawyers.
 
 [01:52:18] Stuart H. Rodman:  
-Right, and I'm sure he's correct. Yes, I saw some guesstimates by MSNBC when they were covering the Senate hearings with Senators Bennett and Dodd last summer, and MSNBC was estimating, based on testimony, that the cost of litigation potentially at that time, if intervention was not undertaken, could exceed one trillion dollars.
+Right, and I'm sure he's correct. Yes, I saw some guesstimates by MSNBC when they were covering the Senate hearings with Senators Bennett and Dodd last summer, and MSNBC was estimating, based on testimony, that the cost of litigation potentially at that time, if intervention was not undertaken, could exceed $1 trillion.
 
 [01:52:42] Art Bell:  
-One trillion dollars.
+$1 trillion.
 
 [01:52:45] Stuart H. Rodman:  
-One trillion dollars.
+$1 trillion.
 
 [01:52:46] Art Bell:  
 All right, you've got a minimal website up, and I should tell the audience that we've got a link to it if you want to read more about this. Stuart Rodman's website is available by going to my website `www.artbell.com`. Scroll down to the name Stuart H. Rodman, click on it, and you will go to his website. Also, by the way, don't forget, take a look at Art's Hole. That's right, Art's Hole. The new photograph I put on the website as of tonight. There is no explanation to go with it. That will be forthcoming, eventually. Anything like that?
