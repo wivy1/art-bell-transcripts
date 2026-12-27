@@ -267,13 +267,19 @@ Oh, absolutely. If there weren't similarities, I would. We wouldn't be talking. 
 I mean-
 
 [00:32:46] David Jacobs:  
-And nobody has the slightest idea what they are, and nobody outside of me and other UFO researchers have ever heard anything like that. And so it's a procedure- it's procedures that that are both physical and mental as well. In other words, one time I was working with a woman, and she was a young girl at the time. And stop me if I've said this before, and she said that this being was staring at her. And I said, Well, you know, what's he staring at? Is he staring at your the fact that you're laying there? You know, assuming you're standing around or something. And she said, No, no, he's staring. He's pretty close to me. I said, Well, yeah, you know, is he looking at your head or something? And he said, or your body, you know. He she said, no, no, no. He's looking at my eyes. He's looking at my eyes. I said, well, how far away is he from you? And she said, well, his forehead is touching mine.
+And nobody has the slightest idea what they are, and nobody outside of me and other UFO researchers have ever heard anything like that. And so it's a procedure- it's procedures that that are both physical and mental as well. In other words, one time I was working with a woman, and she was a young girl at the time. And stop me if I've said this before, and she said that this being was staring at her. And I said, Well, you know, what's he staring at? Is he staring at your the fact that you're laying there? You know, assuming you're standing around or something. And she said, No, no, he's staring. He's pretty close to me. I said, Well, yeah, you know, is he looking at your head or something? And he said- or your body, you know? He- she said, no, no, no. He's looking at my eyes. He's looking at my eyes. I said, well, how far away is he from you? And she said, well, his forehead is touching mine.
 
 [00:33:51] Art Bell:  
 Wow.
 
 [00:33:52] David Jacobs:  
-And I said, well, can you close your eyes? She said, no. I said, well, can you avert your eyes? You know, go left, right, left, right, left, right. She said, no. And I had absolutely no idea what that was.
+And I said, well, can you close your eyes? She said, no. I said, well, can you avert your eyes? You know, go left, right, left, right, left, right.
+
+[00:33:58] Art Bell:  
+Mm-hmm.
+
+[00:33:59] David Jacobs:  
+She said, no. And I had absolutely no idea what that was.
 
 [00:34:08] Art Bell:  
 And very interesting. I mean, if you think about our vision, if we were forehead to forehead, doctor, I couldn't make out details of you at all.

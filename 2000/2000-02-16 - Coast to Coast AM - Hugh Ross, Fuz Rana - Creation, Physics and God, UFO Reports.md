@@ -1149,13 +1149,19 @@ Let me give you a good person-specific argument, and see how you deal with this.
 [02:08:39] Hugh Ross:  
 Well, I would agree that a lot of that is psychologically induced, but there's also warning in the Bible that angels, pardon me, that Satan and his demons will appear as angels of light. So I mean, after all, their motive is to deceive us.
 
-Now, my own father had that kind of experience where his dead father quote came and visited him, and that had a little conversation with him. I don't believe that that was my grandfather. I believe it was a demon taking the form of my grandfather, communicating to my dad. Now you know, years later we look upon that and say, yeah, there is deception going on in that visit. But at the time, my father explains it as a very pleasant, warm experience, comforting experience he had. It was only years later that he recognized that this was not something that was benevolent. So they do fear the angels of light.
+Now, my own father had that kind of experience where his dead father quote came and visited him, and that had a little conversation with him. I don't believe that that was my grandfather. I believe it was a demon taking the form of my grandfather, communicating to my dad. Now you know, years later we look upon that and say, yeah, there is deception going on in that visit. But at the time, my father explains it as a very pleasant, warm experience, comforting experience he had. It was only years later that he recognized that this was not something that was benevolent.
+
+[02:09:33] Art Bell:  
+Hmm.
+
+[02:09:34] Hugh Ross:  
+You know, so they do appear as angels of light.
 
 [02:09:36] Art Bell:  
 By what manner did he recognize it years later as not benevolent?
 
 [02:09:40] Hugh Ross:  
-Well, I mean, for one thing, there was contradictions. My quote: "Grandfather was saying that he was visiting from the other side, but one of the things he told my father: 'If anybody tells you there's anything like life after death, don't believe him.' Well, I mean, there's an internal contradiction going on there.
+Well, I mean, for one thing, there was contradictions. My, quote, "grandfather" was saying that he was visiting from the other side, but one of the things he told my father: "If anybody tells you there's anything like life after death, don't believe him." Well, I mean, there's an internal contradiction going on there.
 
 [02:10:02] Art Bell:  
 Many have studied these near-death experiences where people report the typical tunnel and the relatives and the light, the very bright light, and these people have, you know, they have virtually had no life signs at all, and they've had these incredible experiences that seem so similar. Have you investigated these, and what do you make of them?

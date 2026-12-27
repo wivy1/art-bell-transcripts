@@ -1354,13 +1354,19 @@ Oh, I know. I know him for 20 years or something like that.
 You've known Evan Marshall for 20 years?
 
 [01:49:37] Alexander Jason:  
-Yes, I think so. 20, maybe longer. Everything is a hoax. His data supposedly is a hoax. It's a joke. He says it's all secret. He can't reveal sources. I challenge him publicly. I said, look, if you think you have data like this, you don't want to show it to me because I'm going to steal your information or whatever. Let's agree upon a neutral party. Publicly challenge you, a neutral scientist, to review your data, see if it's true.
+Yes, I think so. 20, maybe longer.
+
+[01:49:39] Caller 7 (Kevin):  
+And you're saying he's a hoax?
+
+[01:49:40] Alexander Jason:  
+His data supposedly is a hoax. It's a joke. He says it's all secret. He can't reveal sources. I challenge him publicly. I said, look, if you think you have data like this, you don't want to show it to me because I'm going to steal your information or whatever. Let's agree upon a neutral party. Publicly challenge you, a neutral scientist, to review your data, see if it's true.
 
 [01:49:59] Art Bell:  
 What is the controversy here? Is it velocity versus the argument we're having right now?
 
 [01:50:05] Caller 7 (Kevin):  
-Well, the gentleman, you're totally correct in stating that velocity is not the only factor. But I mean, there are years and years and years. The 125 grand to my jacket at Hollow Point.
+Well, the gentleman, you're totally correct in stating that velocity is not the only factor. But I mean, there are years and years and years. The 125-grain semi-jacketed hollow point-
 
 [01:50:16] Art Bell:  
 No, no, no, no. What I'm, excuse me. What I'm asking is, what is the controversy between these two gentlemen mentioned? Between you, Jason, and the other gentleman.
