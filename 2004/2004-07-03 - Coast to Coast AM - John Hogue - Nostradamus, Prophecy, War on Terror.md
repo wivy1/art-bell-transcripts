@@ -1660,7 +1660,7 @@ All right. Did you hear that, John?
 Yes. Well, you know, this is one of the mistakes. Actually, Bush, President Bush, has said, and his advisers should have done a little more study of the word "assalam." Means to submit, literally, and it's to surrender, and Islam, as I understand the word from studying it, does not mean peace. But then one could also argue that Christianity and its Prince of Peace has been responsible in the last 2,000 years for killing more people than any other religion in the last 5,000, 6,000 years. So is that a peaceful religion either?
 
 [02:46:04] Caller 11:  
-No, secular humanism killed more people than Christianity gets. Stalled?
+No, secular humanism killed more people than Christianity. You forget Stalin.
 
 [02:46:08] John Hogue:  
 No, that's simply not true. You know, half the population of Europe died because one side thought their interpretation of Jesus Christ was more important than the other. And Thirty Years' War killed half of Central Europe's population. The Crusades, the Cathars, the fact that people who believed in the same God in World Wars One and Two worshipped the same savior, butchered each other first in twenty millions and then in sixty millions. It is, you know. It's. I'm sorry if it hurts people's feelings, but sometimes the truth hurts. And if we're going to really be religious on this planet, we have to reassess, or maybe live up to the beautiful statements of our great religious leaders like Jesus and Buddha and others. Do unto others as you'd have them do unto you. Love your neighbor. Love your enemy. That's not being followed right now, by either side.
@@ -1672,13 +1672,19 @@ Didn't you state that? Didn't you not state that Islam was a religion of peace e
 I said it was. I don't remember, except it. But if I didn't, let me. If I did, let me clarify that it is a. It is. Of course, this is the thing that's so terrible about radio. We're going to say in a few words what a whole religion is.
 
 [02:47:30] Art Bell:  
-You've got to in this case shows any.
+You've got to in this case. Show's ending.
 
 [02:47:32] John Hogue:  
-And simply, it is to surrender to God, to surrender to Allah, to surrender to existence, to surrender to love.
+Yeah, and simply, it is to surrender to God, to surrender to Allah, to surrender to existence, to surrender to love.
 
 [02:47:40] Caller 11:  
-So when Muhammad was moving, so when Muhammad was moving his army through the Arabian Peninsula at will, forcing one village after another to accept, yeah, to accept Islam or die. He was doing it peacefully.
+So when Muhammad was moving-
+
+[02:47:41] John Hogue:  
+To surrender to peace.
+
+[02:47:44] Caller 11:  
+So when Muhammad was moving his army through the Arabian Peninsula at will, forcing one village after another to accept, yeah, to accept Islam or die. He was doing it peacefully.
 
 [02:47:58] John Hogue:  
 Well, there again, that's another thing. That I'm-he was no more peaceful than the crusaders that were going through the same area, killing people who didn't follow, or the American Indians of North and South America who didn't submit to the conquistadors and the whites coming to their land. You know, there's a whole lot of contradiction you can throw back and forth. And I go back to my point. I'm simply saying, let's finish with a real controversial statement. I pose to you that in the coming centuries, people may look back at our religions and say, in the name of peace and love and God, these religions retarded human spiritual growth for thousands of years, and they all had to fade away before human beings could truly discover their true religious nature.
@@ -1729,7 +1735,13 @@ Yes.
 But you know, half the world religions believe that we live only one life. The other half believe we live many lives. So there's a 50-50 chance that if you don't make the world today better, you may be reincarnated in your own mess. So make it better.
 
 [02:51:33] Art Bell:  
-That's a whole nother program which we can surely do, John. Yes. Listen, brother. Thank you for being here. It's a fantastic, it was a fantastically controversial, fun program. It really was. What a great discussion! Thanks.
+That's a whole nother program which we can surely do, John.
+
+[02:51:37] John Hogue:  
+Yes.
+
+[02:51:38] Art Bell:  
+Listen, brother. Thank you for being here. It's a fantastic, it was a fantastically controversial, fun program. It really was. What a great discussion! Thanks.
 
 [02:51:46] John Hogue:  
 So nice to hear you get your voice again.

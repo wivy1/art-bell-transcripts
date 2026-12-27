@@ -676,7 +676,13 @@ What you call adventure is actually stupidity. Stupidity and youthful testostero
 Well, the girls decided to go, and it was you know the lunch hour that we had, and that was pretty much over. So being studious individuals, they went back to school, and we stayed there, of course. And on the downstairs floor, there were cells, holding cells.
 
 [00:47:20] Art Bell:  
-Ah. Made of. That's right. There would be cells, wouldn't there, in a old courthouse?
+Ah.
+
+[00:47:21] Caller 9 (Andrew):  
+Made of, you know-
+
+[00:47:21] Art Bell:  
+That's right. There would be cells, wouldn't there, in a old courthouse?
 
 [00:47:24] Caller 9 (Andrew):  
 Well, there sure were, and a couple of them had doors at both ends. There were like long, narrow cells with a door at one end, iron bar grates, and a door at the other end.

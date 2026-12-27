@@ -1823,7 +1823,19 @@ Well, I don't either. Your views are fairly dissimilar at some very important ju
 I have no doubts. But see, I haven't checked their work. I've made it a point not to read what everybody else is saying or doing in the field. I wanted to go in without any preconceived notions, because I found that if you have a theory, you'll find evidence to support that theory. So I didn't want any of that. So it was cold turkey. If what I come up with is the same thing that Dick Sutphen comes up with, and Helen Wambach came up with, or Edith Fiore came up with, if we all come up with the same thing, then I will assume that we're either all right or all wrong.
 
 [01:56:27] Art Bell:  
-Yeah. All right. I'd like to take some phone calls if you're up for it in the next hour. Okay, good. Stick around. We'll do exactly that. My guest is Bryan Jameison, and it's interesting. I used to listen to other talk show hosts constantly, you know, religiously, in fact. And I haven't done that in years. I don't listen now to other talk show hosts for that exact reason. I just I don't want that influence. I don't want to be influenced at all by what I think and therefore what I say on the radio and what I explore on the radio, so I stopped doing that some years ago. I'm Art Bell from the High Desert.
+Yeah. All right. I'd like to take some phone calls if you're up for it in the next hour.
+
+[01:56:32] Bryan Jameison:  
+Sure.
+
+[01:56:32] Art Bell:  
+Okay, good.
+
+[01:56:33] Bryan Jameison:  
+Love to.
+
+[01:56:33] Art Bell:  
+Then stick around. We'll do exactly that. My guest is Bryan Jameison, and it's interesting. I used to listen to other talk show hosts constantly, you know, religiously, in fact. And I haven't done that in years. I don't listen now to other talk show hosts for that exact reason. I just I don't want that influence. I don't want to be influenced at all by what I think and therefore what I say on the radio and what I explore on the radio, so I stopped doing that some years ago. I'm Art Bell from the High Desert.
 
 [01:57:05] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1883,10 +1895,16 @@ And a very humble, very devout young woman, and some of those places were real h
 So, in a way, we're forced to judge ourselves.
 
 [02:01:55] Bryan Jameison:  
-Of course, that's the only judge that is, as far as I'm concerned.
+Of course, that's the only judge there is, as far as I'm concerned.
 
 [02:02:00] Art Bell:  
-Well, that's controversial, didn't we? Yeah, of course we did. That's right. Wildcard line, you're on the air with Bryan Jameison. Hello.
+Well, that's controversial, too.
+
+[02:02:01] Bryan Jameison:  
+We just stepped over a line, didn't we?
+
+[02:02:02] Art Bell:  
+Yeah, of course we did. Well, that's all right. Wildcard line, you're on the air with Bryan Jameison. Hello.
 
 [02:02:08] Caller 4:  
 Well, how you doing?
