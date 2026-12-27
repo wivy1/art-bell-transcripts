@@ -711,11 +711,14 @@ I yeah. I can't say that.
 [00:51:05] Art Bell:  
 Yeah. All right. Well, thank you for the call. See, anybody who is prepared to come on the air here and say I see aliens, Art, has got to be prepared to say how they know they see aliens, how they know they're aliens. You would not have developed a talent like this over many, many years after a physical accident. I mean, whiplash does not transfer your vision to anyway. Why waste time? You're on the air.
 
-[00:51:33] Caller 13 (Thomas):  
+[00:51:33] Art Bell:  
 Hello.
 
+[00:51:36] Art Bell:  
+Hello?
+
 [00:51:36] Caller 13 (Thomas):  
-Hello, Thomas in Georgia.
+Thomas in Georgia.
 
 [00:51:38] Art Bell:  
 Hey, Thomas.
@@ -1251,7 +1254,7 @@ I absolutely love that. Hey everybody, it's the weekend. It's Friday night, Satu
 [01:16:56] Art Bell:  
 Going to my superpower line, you are on the air.
 
-[01:16:59] Caller 20 (Chuck):  
+[01:16:59] Art Bell:  
 Hello.
 
 [01:17:01] Caller 20 (Chuck):  
@@ -1446,7 +1449,7 @@ It's well, yeah, yeah, it is. It's really spooky because technically, did you in
 [01:24:17] Art Bell:  
 Yeah. Good question. All right, sir. Thank you very much for the call. Interesting. I've contemplated that. Would I accept being hooked up to a machine that would allow me to travel the highways and byways and rutted roads of the internet? I guess that would be the ultimate goal, right? If you were hooked up to a computer, you'd want to be where everything is, and that would be the internet. Going to my superpower line. You are on the air.
 
-[01:24:47] Caller 22 (Ruby):  
+[01:24:47] Art Bell:  
 Hello.
 
 [01:24:48] Caller 22 (Ruby):  

@@ -1238,7 +1238,7 @@ Got this strange feeling. He was pushing it. He was just.
 [01:05:11] Art Bell:  
 Yeah, I know. I know. I know. I know. And here's what I have to say about it, okay? And I think I said this on Facebook. We don't need gun control. We need mental health. What happened? Ronald Reagan was a president that I very much admired, but he did something during his tenure that I did not admire that much. He basically opened the doors of the mental asylums across America, and out they went. Now, I think we have a mental health problem, not a gun problem. Guns are just things. People are the ones who decide to use them, and a decision to use one randomly, as in going into a school and shooting up a bunch of people. So if that was accurate, you can be in the news. That's crazy, isn't it? C-R-A-Z-Y, crazy. So that's just my opinion. I understand there are many, but that's mine. And we don't need gun control. We need control of people. Anyway, we have open lines tonight. Anything you want to talk about? I've got a special line. And if you think you're married to an alien, that's right. It's called "I'm Married to an Alien" line. If you're married to an alien, call me at area code 575-208-7787. Let me give that one more time, because it's not a normal number we give out. Area code 575-208-7787. That said, let's. Well, no. Wait a minute. There we go. We've got one. Are you married to an alien? Hello. Going once. Going twice. He hung up. See, she was probably lurking in the background. Let's go to the state of Virginia. You're on the air.
 
-[01:07:22] Caller 17 (John):  
+[01:07:22] Art Bell:  
 Hello.
 
 [01:07:23] Caller 17 (John):  

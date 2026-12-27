@@ -853,14 +853,14 @@ Can't argue with that, I guess.
 [01:33:09] Art Bell:  
 All right, let's go to Phoenix. You're on the air with Ralph Sarchie.
 
-[01:33:13] Caller 5 (Michael):  
+[01:33:13] Art Bell:  
 Hi.
 
 [01:33:15] Caller 5 (Michael):  
-Hi, this is Michael. Yep,
+Hi, this is Michael.
 
 [01:33:18] Art Bell:  
-First-time caller, right?
+Yep, first-time caller, right?
 
 [01:33:20] Caller 5 (Michael):  
 Yes, sir. At least in the last 20 years. Good to hear you back on the air, Art.
