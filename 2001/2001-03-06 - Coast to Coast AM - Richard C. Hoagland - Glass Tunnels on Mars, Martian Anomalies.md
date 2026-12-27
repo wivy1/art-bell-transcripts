@@ -1033,13 +1033,25 @@ That's right. So we're looking at these things. We put this on the web and we ra
 Could be.
 
 [00:53:05] Richard C. Hoagland:  
-The problem with that is there's also parts of these things that look very geometric and technological. So then, of course, I mean, as long as we're speculating, you know, we decided okay. Let's speculate that if you had an intelligent civilization, that civilization has control of a lot of different processes once it gets very sophisticated and very old, right? Science, engineering.
+The problem with that is there's also parts of these things that look very geometric and technological. So then, of course, I mean, as long as we're speculating, you know, we decided okay. Let's speculate that if you had an intelligent civilization, that civilization has control of a lot of different processes once it gets very sophisticated and very old, right?
+
+[00:53:28] Art Bell:  
+Sure.
+
+[00:53:28] Richard C. Hoagland:  
+Science, engineering.
 
 [00:53:29] Art Bell:  
 Sure.
 
 [00:53:29] Richard C. Hoagland:  
-What are we now developing as a brand new skill that has not existed on this planet for a very long time, if ever? Control of our biology, and if you marry biology with engineering, you get biological engineering, a la genetic engineering. That's right. And you can create, for instance, life forms of any size you want to do many things that you want. In other words, instead of building steam shovels, suppose you create giant organisms that eat dirt and make tunnels. This sounds a bit like an episode in Star Trek called the Horta.
+What are we now developing as a brand new skill that has not existed on this planet for a very long time, if ever? Control of our biology, and if you marry biology with engineering, you get biological engineering, a la genetic engineering.
+
+[00:53:49] Art Bell:  
+That's right.
+
+[00:53:49] Richard C. Hoagland:  
+And you can create, for instance, life forms of any size you want to do many things that you want. In other words, instead of building steam shovels, suppose you create giant organisms that eat dirt and make tunnels. This sounds a bit like an episode in Star Trek called the Horta.
 
 [00:54:11] Art Bell:  
 It does, yes.

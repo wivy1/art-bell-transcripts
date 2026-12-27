@@ -1085,10 +1085,16 @@ If it did happen, there'd be a new religion. Take it right to your knees. For th
 All right. Remember, what you're hearing this morning is prophecy. Doesn't mean it's going to come true. It doesn't mean it isn't. It's prophecy. Edgar Cayce style and many others, Ruth Montgomery, a very well respected, who now says that the inevitable end has been put off a little bit, few years. But you know, there is something I would like to personally interject here, and that is that I feel and have felt for some time, and I'm not really wrong about this. I never have been. A looming event, a big looming event of some kind that will affect all of mankind. And I know a lot of people are feeling that more and more these days. Now I guess we could ignore it, and usually we do. You know, I mean, you get busy every day and you're doing a lot of other things, and so you don't talk about it. But I have felt this for years, John. The last few years, actually, I felt there is a big looming event for mankind on the horizon. I don't know the nature of it. I can just feel it in every bone of my body.
 
 [02:32:31] John Hogue:  
-Oh yeah, it's some of the clearest prophecies about that. Like I would say, hundreds of prophecies I deal with in my books, like 1000 for 2000, the Sirens and others, is really about this. This sort of buildup, and there's all kinds of dimensions to it. We're living in such unique times. We've never had, for instance, so many people on the planet just putting out their psychic subconscious thoughts. That's right. And speak of subtler electromagnetic influences. The native peoples of the world all share a common belief that since the early 1990s and for the next 30 years, the whole energy of the world is going to increase about oh, you know, it's going to double, and there'll be more energy for people to basically call go into what I called in Messiahs The Coming Mind Broil. Mind Broil.
+Oh yeah, it's some of the clearest prophecies about that. Like I would say, hundreds of prophecies I deal with in my books, like 1000 for 2000, Messiahs and others, is really about this. This sort of buildup, and there's all kinds of dimensions to it. We're living in such unique times. We've never had, for instance, so many people on the planet just putting out their psychic subconscious thoughts.
+
+[02:33:00] Art Bell:  
+That's right.
+
+[02:33:01] John Hogue:  
+And speak of subtler electromagnetic influences. The native peoples of the world all share a common belief that since the early 1990s and for the next 30 years, the whole energy of the world is going to increase about oh, you know, it's going to double, and there'll be more energy for people to basically call go into what I called in Messiahs The Coming Mind Broil.
 
 [02:33:33] Art Bell:  
-Well, let me tell you this. I did something pretty unusual and kind of clunky on the air a couple of years ago, year and a half ago. I had for the first time on national radio, I had real Hopi elders come on the air. I had to have a translator on the phone to have them on, and what they said to me was that the changes are already underway. That there was no time left. They would not normally ever come on the air like this, but that it has already begun.
+Mind Broil. Well, let me tell you this. I did something pretty unusual and kind of clunky on the air a couple of years ago, year and a half ago. I had for the first time on national radio, I had real Hopi elders come on the air. I had to have a translator on the phone to have them on, and what they said to me was that the changes are already underway. That there was no time left. They would not normally ever come on the air like this, but that it has already begun.
 
 [02:34:09] John Hogue:  
 Yes.

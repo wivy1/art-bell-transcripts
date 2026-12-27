@@ -398,7 +398,7 @@ M. King Hubbert basically drew a curve and said that our availability of oil is 
 Wow.
 
 [00:48:27] Donald Wulfinghoff:  
-Well, since the 1950s, Hubbert made predictions about when certain things would happen. For example, he predicted that the U.S. peak of production would occur in 1970. He said this back in the '50s. Everybody said you're wrong. We have enough oil to go forever. Well, indeed, it peaked in 1970s. So you have very little oil production now in the United States compared to the boom times. So his curve has held up pretty well, and basically what it says is that by about the year 2010, and that number floats. Some people say as early as 2000, other people say out by 2015. But sometime around now, between now and the next 15 years, the world will use up approximately half of all the oil and gas that ever existed. Now let me emphasize: I'm talking about oil and gas, not coal, not uranium, not other things. Now the trouble is this: if you look at a curve of consumption of oil and gas, which are our primary energy sources at this point, you see that it started out slow and built up exponentially as automobiles were invented, as gas was used for home heating, and so forth. So it was a rapidly rising consumption. Well, we're at about the halfway point, approximately now. The remaining now we took just about one century to get to this point. It was in the late 1800s that Colonel Drake first drilled for oil in Pennsylvania, and then got natural gas as a nuisance product.
+Well, since the 1950s, Hubbert made predictions about when certain things would happen. For example, he predicted that the U.S. peak of production would occur in 1970. He said this back in the '50s. Everybody said you're wrong. We have enough oil to go forever. Well, indeed, it peaked in 1970s. So you have very little oil production now in the United States compared to the boom times. So his curve has held up pretty well, and basically what it says is that by about the year 2010, and that number floats. Some people say as early as 2000, other people say out by 2015. But sometime around now, between now and the next 15 years, the world will use up approximately half of all the oil and gas that ever existed. Now let me emphasize: I'm talking about oil and gas, not coal, not uranium, not other things. Now the trouble is this: if you look at a curve of consumption of oil and gas, which are our primary energy sources at this point, you see that it started out slow and built up exponentially as automobiles were invented, as gas was used for home heating, and so forth. So it was a rapidly rising consumption. Well, we're at about the halfway point, approximately now. The remaining- Now, we took just about one century to get to this point. It was in the late 1800s that Colonel Drake first drilled for oil in Pennsylvania, and then got natural gas as a nuisance product.
 
 [00:50:07] Art Bell:  
 I assume that the peak years that you spoke of would also be probably when we look back at it historically, the cheapest years.
@@ -410,7 +410,25 @@ Yeah, correct. Absolutely.
 All right.
 
 [00:50:18] Donald Wulfinghoff:  
-I like to use the analogy that oil is like water in a sponge. You start out with a sponge full of water, and then you squeeze the water out. Well, squeezing the first half of the water out of the sponge is pretty easy. Yep. But then, as you want to get more and more water out of the sponge, it gets progressively harder. And I think, unfortunately, that analogy will follow through with petroleum. It'll be pretty easy to squeeze the sponge until you get to the very end, when abruptly it'll get much harder. And when will that occur? Well, we don't know. But with pretty complete certainty, I think it's going to happen. Oh, probably we're going to have a severe energy. We're going to run out of oil and gas as a commodity that you can burn. Certainly within this century. My guess is that those of us who aren't too old will live to see it, and for sure, our children will live to see it. By the end of this century, oil and gas will be gone.
+I like to use the analogy that oil is like water in a sponge. You start out with a sponge full of water, and then you squeeze the water out. Well, squeezing the first half of the water out of the sponge is pretty easy.
+
+[00:50:32] Art Bell:  
+Yep.
+
+[00:50:33] Donald Wulfinghoff:  
+But then, as you want to get more and more water out of the sponge, it gets progressively harder. And I think, unfortunately, that analogy will follow through with petroleum. It'll be pretty easy to squeeze the sponge until you get to the very end, when abruptly it'll get much harder.
+
+[00:50:51] Art Bell:  
+Mm-hmm.
+
+[00:50:53] Donald Wulfinghoff:  
+And when will that occur? Well, we don't know. But with pretty complete certainty, I think it's going to happen. Oh, probably we're going to have a severe energy- We're going to run out of oil and gas as a commodity that you can burn. Certainly within this century. My guess is that those of us who aren't too old will live to see it, and for sure, our children will live to see it.
+
+[00:51:20] Art Bell:  
+What about-
+
+[00:51:20] Donald Wulfinghoff:  
+By the end of this century, oil and gas will be gone.
 
 [00:51:22] Art Bell:  
 What about the? I mean, right now it's headed back up. What about the price of gas in our lifetimes? What do we have to look forward to in the next, say, 40 years, gas price-wise?

@@ -1792,7 +1792,13 @@ It's what happens here in the atmosphere is where this thing is pointed. There i
 So the materials actually come from here?
 
 [01:48:36] Edward A. Dames:  
-Yes. Yes. Is it taken right out of the atmosphere? Lots of carbon, nitrogen, oxygen. Yep. Of course. Put them together somehow, make a solid thing out of it. Smash it into the ground, make a green or gray alien, whatever you want, and you'd stoop over and look at you, and it could be, you know, but it's not going to be there. It's going to evaporate or melt like ice.
+Yes. Yes. Is it taken right out of the atmosphere? Lots of carbon, nitrogen, oxygen.
+
+[01:48:40] Art Bell:  
+Yep. Of course.
+
+[01:48:41] Edward A. Dames:  
+Put them together somehow, make a solid thing out of it. Smash it into the ground, make a green or gray alien, whatever you want, and you'd stoop over and looks at you, and it could be, you know, but it's not going to be there. It's going to evaporate or melt like ice.
 
 [01:48:54] Art Bell:  
 All right, let's assume for a second this is so. What possible motivation could there be for the creation of these quicksilver-like wonderment items here on Earth? Why do this, Ed?

@@ -1357,25 +1357,61 @@ Oh yeah, they had docks down on the lake.
 Right.
 
 [01:08:15] Caller 24 (Tom):  
-My grandpa would dock his boat, take out skiing. Yep. But I was sitting on the beach. I was making a castle or something. I don't remember. I was like 10. But all of a sudden, I was looking out on the lake, and I see this big dark cloud that's coming out of the forest. It's on the other side of the lake. And I remember I was just looking at it, thinking, "That's odd," because it was all the skies are blue, and this big dark cloud, and it's coming out of the forest across the lake.
+My grandpa would dock his boat,
+
+[01:08:17] Art Bell:  
+Yep.
+
+[01:08:17] Caller 24 (Tom):  
+Take out skiing.
+
+[01:08:18] Art Bell:  
+Yep.
+
+[01:08:18] Caller 24 (Tom):  
+But I was sitting on the beach. I was making a castle or something. I don't remember. I was like 10. But all of a sudden, I was looking out on the lake, and I see this big dark cloud that's coming out of the forest. It's on the other side of the lake. And I remember I was just looking at it, thinking, "That's odd," because it was all the skies are blue, and this big dark cloud, and it's coming out of the forest across the lake.
 
 [01:08:40] Art Bell:  
-It looked black.
+And it looked black.
 
 [01:08:41] Caller 24 (Tom):  
-Black cloud. Yeah. Like a big black thunder cloud.
+Black cloud.
+
+[01:08:43] Art Bell:  
+Yeah.
+
+[01:08:43] Caller 24 (Tom):  
+Like a big black thunder cloud.
 
 [01:08:44] Art Bell:  
 Gotcha.
 
 [01:08:44] Caller 24 (Tom):  
-And it's coming over the lake, and I'm just looking at it, and it-I don't know how close it got to us, but someone yelled, "Bees!" Bees! Bees! And everybody started running.
+And it's coming over the lake,
+
+[01:08:47] Art Bell:  
+Uh-huh.
+
+[01:08:47] Caller 24 (Tom):  
+And I'm just looking at it, and it-I don't know how close it got to us, but someone yelled, "Bees!"
+
+[01:08:53] Art Bell:  
+Bees?
+
+[01:08:54] Caller 24 (Tom):  
+Bees!
+
+[01:08:55] Art Bell:  
+Ah!
+
+[01:08:55] Caller 24 (Tom):  
+And everybody started running.
 
 [01:08:56] Art Bell:  
 Oh my God!
 
 [01:08:58] Caller 24 (Tom):  
-My grandma grabbed me by my shoulders like a vulture. The talons just grabbed in.
+I remember my grandma grabbed me by my shoulders like a vulture. The talons just grabbed in.
 
 [01:09:03] Art Bell:  
 Yeah.
@@ -4183,16 +4219,40 @@ I got you a cat story.
 Okay.
 
 [02:41:16] Caller 85 (Eric):  
-Several years ago, a neighbor of ours had litter of kittens, and we had. Well, one of the cats was deformed and had some problems, and so my mom decided, being soft-hearted, she picked it up, took care of it. Cat was cross-eyed, and she took it to the vet. Had some mental problems, and no one could get around this cat. This cat would tear you up. Yep. And shortly thereafter, my father contracted. Well, I contracted. He got esophageal cancer, and during that time, the cat kind of took to him, and after he passed away, the cat would always come into the room and look and kind of you know get startled because my dad would always sit in this certain chair, and it just kind of blows the theory of how you know we can sit there and label an animal as not being intelligent. Oh,
+Several years ago, a neighbor of ours had litter of kittens, and we had. Well, one of the cats was deformed and had some problems,
+
+[02:41:30] Art Bell:  
+Aw.
+
+[02:41:30] Caller 85 (Eric):  
+And so my mom decided, being soft-hearted, she picked it up, took care of it. Cat was cross-eyed, and she took it to the vet. Had some mental problems, and no one could get around this cat. This cat would tear you up.
+
+[02:41:50] Art Bell:  
+Yep.
+
+[02:41:51] Caller 85 (Eric):  
+And shortly thereafter, my father contracted. Well, I contracted. He got esophageal cancer,
+
+[02:42:00] Art Bell:  
+Mm-hmm.
+
+[02:42:01] Caller 85 (Eric):  
+And during that time, the cat kind of took to him, and after he passed away, the cat would always come into the room and look and kind of you know get startled because my dad would always sit in this certain chair, and it just kind of blows the theory of how you know we can sit there and label an animal as not being intelligent, and-
 
 [02:42:31] Art Bell:  
-I know.
+Oh, I know.
 
 [02:42:32] Caller 85 (Eric):  
 Pretty much the you know at this, and then the cat became you know just totally gentle. Got to where you could pet it, but from to this day it's been a year and a half, and that cat gets right up in his chair, sits there. Doesn't let anybody near that chair.
 
 [02:42:52] Art Bell:  
-I'm I hear you, and I believe you also. No need to ask. My cat Comet is probably a little mentally damaged. He's my wild cat, and I think that he was out in the wild, starving so long that he was mentally damaged. And so it has been a several year process now of bringing him back, and he is to the point now where I can do anything I want with him. He's sort of my cat, but and my wife, but mainly me. I mean, I used to go in there armored, you know, to pet him. Some story. I'll tell it again someday. Anyway, he's my cat, and really nobody else's. He has no truck with strangers. Think they'd put it that way down in Texas. West of the Rockies, you're on the air. Hello.
+Huh.
+
+[02:42:53] Caller 85 (Eric):  
+But-
+
+[02:42:53] Art Bell:  
+I'm- I hear you, and I believe you also. No need to ask. My cat Comet is probably a little mentally damaged. He's my wild cat, and I think that he was out in the wild, starving so long that he was mentally damaged. And so it has been a several year process now of bringing him back, and he is to the point now where I can do anything I want with him. He's sort of my cat, but and my wife, but mainly me. I mean, I used to go in there armored, you know, to pet him. Some story. I'll tell it again someday. Anyway, he's my cat, and really nobody else's. He has no truck with strangers. Think they'd put it that way down in Texas. West of the Rockies, you're on the air. Hello.
 
 [02:43:51] Caller 86 (Gino):  
 Yeah, I got a Truth or Trash story.
@@ -5422,10 +5482,16 @@ Oh yeah, very, very regular.
 I don't know what I'm going to do with all this. I don't know what we're going to do with it. I appreciate your call, hon.
 
 [03:26:25] Caller 100:  
-Actually, as a matter of fact, I wanted to say hi to everybody in your chat room.
+Actually, as a matter of fact, I wanted to say hi to everybody in your chat room. They're yelling at me.
 
 [03:26:28] Art Bell:  
-You're in the chat room, huh? Yep. Okay.
+You're in the chat room, huh?
+
+[03:26:31] Caller 100:  
+Yep.
+
+[03:26:32] Art Bell:  
+Okay.
 
 [03:26:32] Caller 100:  
 Bye.
@@ -5434,7 +5500,13 @@ Bye.
 Bye. Take care. Wonder if she plays harem girl. A six-foot-high shadow guy that just sort of lurks around. I just I don't know what to do with these stories. It's so obvious that something very serious is going on. A real phenomena is upon us. Something new, folks. West of the Rockies, you're on the air.
 
 [03:27:04] Caller 101:  
-Hey, what's up, Art? You. Hey, it's a doggy dog world out there, ain't it?
+Hey, what's up, Art?
+
+[03:27:06] Art Bell:  
+You.
+
+[03:27:06] Caller 101:  
+Hey, it's a doggy dog world out there, ain't it?
 
 [03:27:09] Art Bell:  
 It's a doggy dog world. Yes.

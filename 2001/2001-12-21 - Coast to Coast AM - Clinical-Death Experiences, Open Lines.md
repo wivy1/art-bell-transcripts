@@ -1107,11 +1107,17 @@ Yeah.
 [01:51:05] Caller 13:  
 And about 10 minutes later, my dog comes running through the dog door, runs right up next to where I'm working, and she pulls a remake of that scene from Poltergeist, where the dog jumps up on the bed where the entities have used the wall as an entry port. You remember that scene?
 
-[01:51:25] Art Bell:  
-Oh yes, I do.
+[01:51:24] Art Bell:  
+You're ki- Oh yes, I do.
 
 [01:51:26] Caller 13:  
-No, I'm not kidding. She did it. She and she put on her best play growl, play bark, and she was just being wiggy, you know, kind of running around in circles. Yep. And I couldn't make anything out about it. And then I realized last night as I was laying in bed reading, I had the only thing that that I can call it is a shadow orb, and it flew right at my face. And I mean, it was profound. I dropped the book I was reading. The dog jumped it out of foot. And well, maybe I nodded off or something. You know, I mean, you try to find ways to explain things when you live alone, and there's no one else there to witness these things. You know.
+No, I'm not kidding, Art. She did it. And she put on her best play growl, play bark, and she was just being wiggy, you know, kind of running around in circles.
+
+[01:51:37] Art Bell:  
+Yep.
+
+[01:51:37] Caller 13:  
+And I couldn't make anything out about it. And then I realized last night as I was laying in bed reading, I had- The only thing that I can call it is a shadow orb, and it flew right at my face. And I mean, it was profound. I dropped the book I was reading. The dog jumped about a foot. And well, maybe I nodded off or something. You know, I mean, you try to find ways to explain things when you live alone, and there's no one else there to witness these things. You know.
 
 [01:52:11] Art Bell:  
 Yeah. How are you handling this living there alone? I mean, how can you even handle this happening?

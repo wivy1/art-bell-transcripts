@@ -351,16 +351,22 @@ Yes, it has.
 I-I know you haven't been, and I haven't been sleeping well either. I keep falling asleep and then having weird dreams, and I think the whole country is in a kind of a paralysis. This is a turning point for something, and I just want to express my heartfelt feelings for the victims and their families, and for these. I mean, I really admired what you did for the guys on Flight 93 because I think they really were heroes. I think this is the one little ray that comes out of this. Under times of extraordinary duress, we find what we're really made of.
 
 [00:45:27] Art Bell:  
-That's a pretty big ray in my mind. I it's incredible what they did. Having their families on board, knowing what was going to happen, they decided obviously to end their lives. I mean, that's as big a sacrifice as it gets.
+That's a pretty big ray in my mind. It's incredible what they did. Having their families on board, knowing what was going to happen, they decided obviously to end their lives. I mean, that's as big a sacrifice as it gets.
 
 [00:45:43] Richard C. Hoagland:  
 And I also think that maybe the passengers on Flight 77 also should be thought of in similar vein, because according to Fleischer this afternoon, they had credible intelligence that that flight was the one that hit the Pentagon was headed for the White House, and for some reason it didn't. It diverted.
 
 [00:46:06] Art Bell:  
-Diverted, right?
+It diverted. Right.
 
 [00:46:07] Richard C. Hoagland:  
-But it, and this is important, Art. It hit the wrong side of the Pentagon. Mm-hmm. And if you had the amount of planning, you just said AP is reporting 50 people involved.
+But it, and this is important, Art. It hit the wrong side of the Pentagon.
+
+[00:46:12] Art Bell:  
+Mm-hmm.
+
+[00:46:13] Richard C. Hoagland:  
+And if you had the amount of planning, you just said AP is reporting 50 people involved.
 
 [00:46:18] Art Bell:  
 That's right.
