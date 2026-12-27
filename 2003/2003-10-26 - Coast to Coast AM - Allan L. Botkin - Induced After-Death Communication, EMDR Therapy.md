@@ -1391,7 +1391,7 @@ So you've developed this procedure now to the point where you can take in the hi
 Okay. This is a perfect time for that question too. I was doing virtually everybody, 98%, and the 2% that they weren't having ADCs, it was really clearly obvious why they just didn't want to follow through on the procedure, or something else came up, they didn't want to work on, or something.
 
 [01:45:47] Art Bell:  
-Doctor, hold your response. Okay, we're at the bottom of the hour, and we'll be right back, and we'll deal with that 2%. Find out what the current percentage is from the high desert. I'm Art Bell.
+Doctor, hold your response. Okay, we're at the bottom of the hour, and we'll be right back, and we'll deal with that 2%. Find out what the current percentage is. From the high desert, I'm Art Bell.
 
 [01:46:02] Ross Mitchell (recording):  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
@@ -1682,7 +1682,7 @@ That's right.
 You're going to eventually have to face them again. I thought. And indeed, people, the combat vets I've worked with, and the people they've killed, at the time they might have killed somebody feeling a lot of anger and rage and exhilaration, but you know, later in life, when that anger starts to drop off, or you know, it can be much later in life, people start to feel guilty. You know, I remember the look, you know, of fear in the eyes of the enemy before I shot him, and so on, and you know that face to face kind of killing is always very difficult, and many of my vets have ADC'd enemy soldiers they killed, and they always work it out. They always it always ended up a positive result. As a matter of fact, it's interesting. Some of my vets have come away. Many of them have said, you know, they say, you know, Doc, it's really strange. I just not only feel like he and I are okay with each other, I feel like we now have a special bond, like we're friends.
 
 [02:07:17] Art Bell:  
-Doctor, hold on. We're at the top of the hour. When we come back, yes, we'll open up the telephone lines, and you can ask Doctor Allan Botkin what you will about ADCs from the high desert. I'm Art Bell, and this is Coast to Coast AM.
+Doctor, hold on. We're at the top of the hour. When we come back, yes, we'll open up the telephone lines, and you can ask Doctor Allan Botkin what you will about ADCs. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [02:07:38] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now.

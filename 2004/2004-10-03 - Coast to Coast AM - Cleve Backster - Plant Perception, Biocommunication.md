@@ -161,7 +161,7 @@ How do you feel about the concept of two virgins being sacrificed to put a rest 
 That would be a terrible waste.
 
 [00:20:53] Art Bell:  
-All right, I'll take that as your reaction, and indeed, that is a legitimate reaction from the high desert in the middle of the night, which is where we do all kinds of biz. This is Coast to Coast AM. I'm Art Bell.
+All right, I'll take that as your reaction, and indeed, that is a legitimate reaction. From the high desert in the middle of the night, which is where we do all kinds of biz, this is Coast to Coast AM. I'm Art Bell.
 
 [00:21:20] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now.
@@ -1250,7 +1250,7 @@ And the results?
 There was a vast difference, and this was all very well controlled and showed on the TV show.
 
 [01:25:49] Art Bell:  
-All right, hold tight, Cleve. We'll be right back. Cleve Backster is my guest from the High Desert. This is Coast to Coast AM, and I'm Art Bell in the nighttime, where we do our duty.
+All right, hold tight, Cleve. We'll be right back. Cleve Backster is my guest. From the High Desert, this is Coast to Coast AM, and I'm Art Bell in the nighttime, where we do our duty.
 
 [01:25:58] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

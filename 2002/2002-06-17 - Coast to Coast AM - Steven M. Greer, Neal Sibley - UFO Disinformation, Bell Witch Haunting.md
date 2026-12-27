@@ -1691,7 +1691,7 @@ Extension. Excuse me. Went in from the side, not the bottom.
 The side, like it was fired out of a gun.
 
 [02:04:17] Art Bell:  
-Hold it right there, Neal. We're about to get Neal's story. Actually, we're already beginning to get it of the Bell Witch from the High Desert. I'm Art Bell.
+Hold it right there, Neal. We're about to get Neal's story. Actually, we're already beginning to get it of the Bell Witch. From the High Desert, I'm Art Bell.
 
 [02:05:49] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1913,7 +1913,7 @@ Now, kind of like I'm not a plumber, you know, if there's a leak, all I'm going 
 Right, right. I had to just turn it over to the Lord. See, I can't defeat the spirit. What I was doing, I was starting to think, well, that I personally was going to remove this thing. And again, this was my first experience, so it was a you know what you call on-the-job training. So, anyhow, that you know after that you know I'm really starting to get sort of antsy, you know, and I'm really you know.
 
 [02:23:31] Art Bell:  
-All right, all right, hold on, Neal. We got to wrap this up in the next segment. Neal Sibley is my guest from the High Desert. This is Coast to Coast AM, and I'm Art Bell.
+All right, all right, hold on, Neal. We got to wrap this up in the next segment. Neal Sibley is my guest. From the High Desert, this is Coast to Coast AM, and I'm Art Bell.
 
 [02:25:09] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.

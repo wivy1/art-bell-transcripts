@@ -752,7 +752,7 @@ Gigawatts.
 And if we were to convert that from sunlight into electricity, and we got let's say 70% of that as useful electrical power. Now we're talking at almost 60 gigawatts of power, and that could be beamed down in the form of laser light and collected at the ground. And if ultimately the end, we only got 80% of that recovered, and that's a high figure. It may be considerably less. We'd be talking about 47 gigawatts.
 
 [01:04:05] Art Bell:  
-All right. Now hold it right there, and we're going to come right back to this. This is so fascinating. As he points out, if you've been to the gas station lately, well, you know the importance of what we're discussing right now. Why not collect it in space and send it back to Earth from the high desert in the middle of the night? I'm Art Bell.
+All right. Now hold it right there, and we're going to come right back to this. This is so fascinating. As he points out, if you've been to the gas station lately, well, you know the importance of what we're discussing right now. Why not collect it in space and send it back to Earth? From the high desert in the middle of the night, I'm Art Bell.
 
 [01:05:28] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell

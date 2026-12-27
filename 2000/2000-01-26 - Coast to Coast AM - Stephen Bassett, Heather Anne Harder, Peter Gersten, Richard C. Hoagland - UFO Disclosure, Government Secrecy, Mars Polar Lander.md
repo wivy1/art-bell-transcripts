@@ -91,7 +91,7 @@ Listen, we're breaking here at the bottom of the hour. We can sort of continue t
 Turn up.
 
 [00:15:40] Art Bell:  
-Good. Stay right there, Steve. Stephen Bassett, and coming up in a moment, Dr. Heather Anne Harder, a Democrat and a presidential candidate from the High Desert, where the winds howled earlier today. This is Coast to Coast AM.
+Good. Stay right there, Steve. Stephen Bassett, and coming up in a moment, Dr. Heather Anne Harder, a Democrat and a presidential candidate. From the High Desert, where the winds howled earlier today, this is Coast to Coast AM.
 
 [00:15:55] Unknown Speaker 1 (recording):  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.

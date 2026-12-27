@@ -2484,7 +2484,7 @@ Great, Art. And tell Ramona give her my love and hug her for me. And I really en
 Good night.
 
 [02:46:32] Art Bell:  
-Good night. That is Albert Taylor and his book, of course, Soul Traveler. Thank you all very much. I am not going to plug my book again right now because my, can you believe it? My my publisher said, lighten up. We can't sell them this fast. We'll be sold out. So I'm not, I'm actually not plugging it. I will simply say to get a copy of this show, call 1-800-917-4278 from the High Desert. I'm Art Bell. Good night.
+Good night. That is Albert Taylor and his book, of course, Soul Traveler. Thank you all very much. I am not going to plug my book again right now because my, can you believe it? My my publisher said, lighten up. We can't sell them this fast. We'll be sold out. So I'm not, I'm actually not plugging it. I will simply say to get a copy of this show, call 1-800-917-4278. From the High Desert, I'm Art Bell. Good night.
 
 [02:47:05] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.

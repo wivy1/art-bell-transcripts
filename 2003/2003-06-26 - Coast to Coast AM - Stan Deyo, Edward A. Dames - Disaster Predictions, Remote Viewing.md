@@ -104,7 +104,7 @@ Yeah, it's well underway. I mean, permanent at least from a nothing's permanent.
 Yes, even the Hopi have been warning about the sun causing great damage here.
 
 [00:20:27] Art Bell:  
-That's right. That's right. All right, all right. We're obviously up to a break point here, so hold on, Stan. We'll be right back. And what this man in the bookstore had to say beyond the wind chart thing is extremely worrisome. It's one of those scary kind of things. So get ready. That's what's coming next. Stan Deyo is my guest. A little later, Major Ed Dames from the High Desert. I'm Art Bell.
+That's right. That's right. All right, all right. We're obviously up to a break point here, so hold on, Stan. We'll be right back. And what this man in the bookstore had to say beyond the wind chart thing is extremely worrisome. It's one of those scary kind of things. So get ready. That's what's coming next. Stan Deyo is my guest. A little later, Major Ed Dames. From the High Desert, I'm Art Bell.
 
 [00:22:20] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, Call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.

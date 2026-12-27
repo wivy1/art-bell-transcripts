@@ -3140,7 +3140,7 @@ Give that zip code again.
 30281\.
 
 [03:02:31] Art Bell:  
-All right, and we'll give that again before the end of the program. So if you want to know more, there is one way to know more, or you can wait for the movie from the High Desert. I'm Art Bell, and this is Coast to Coast AM.
+All right, and we'll give that again before the end of the program. So if you want to know more, there is one way to know more, or you can wait for the movie. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [03:03:35] Ross Mitchell:  
 Is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.

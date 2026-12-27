@@ -1816,7 +1816,7 @@ Oh yes, because it would be directed. It would be used by a certain, you know, s
 Ah, there's a lot of people would have fits about birds falling out of the air. Believe me, all right, James. People falling out of the.
 
 [02:29:01] Art Bell:  
-That'll be even worse, yeah. James McCanney is my guest from the High Desert. I'm Art Bell. This is Coast to Coast AM.
+That'll be even worse, yeah. James McCanney is my guest. From the High Desert, I'm Art Bell. This is Coast to Coast AM.
 
 [02:30:13] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

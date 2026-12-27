@@ -2270,7 +2270,7 @@ Around time.
 Yeah, they didn't go through time, but they went around time with some sort of electromagnetic energy and using time.
 
 [03:01:29] Art Bell:  
-So in other words, very much like Howard Stern. All right, hang tight. We'll be right back and do another half hour. Dan Sherman is my guest from the high and rainy desert. I'm Art Bell, and this is Coast to Coast AM. Stay right where you are. All right. I just got this from Dale in Atlanta. Atlanta, Georgia, he says nine manatees are have just been found dead in the Gulf Coast around Fort Myers, Florida, and red tide is suspected. Interesting. Lately, Dan, we've been receiving a lot of kind of ominous news about the environment, our environment. Were any messages you received oriented toward warnings or anything that would have to do with the environment at all?
+So in other words, very much like Howard Stern. All right, hang tight. We'll be right back and do another half hour. Dan Sherman is my guest. From the high and rainy desert, I'm Art Bell, and this is Coast to Coast AM. Stay right where you are. All right. I just got this from Dale in Atlanta. Atlanta, Georgia, he says nine manatees are have just been found dead in the Gulf Coast around Fort Myers, Florida, and red tide is suspected. Interesting. Lately, Dan, we've been receiving a lot of kind of ominous news about the environment, our environment. Were any messages you received oriented toward warnings or anything that would have to do with the environment at all?
 
 [03:02:50] Dan Sherman:  
 No, nothing. Nothing. Nothing.

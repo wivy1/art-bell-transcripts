@@ -1559,7 +1559,7 @@ Right. So our chance is not real great.
 Not very good.
 
 [02:08:05] Art Bell:  
-Professor, hold on. Coming up on the top of the hour, we'll take a brief break and be right back with Professor Michio Kaku from the High Desert, moving through the night like a freight train. This is Coast to Coast AM and I'm Art Bell.
+Professor, hold on. Coming up on the top of the hour, we'll take a brief break and be right back with Professor Michio Kaku. From the High Desert, moving through the night like a freight train, this is Coast to Coast AM and I'm Art Bell.
 
 [02:09:43] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

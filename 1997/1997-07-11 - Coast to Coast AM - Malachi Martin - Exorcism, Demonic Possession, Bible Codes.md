@@ -1880,7 +1880,7 @@ And then even her mother passes away, and she for life for her life has the suff
 Yes.
 
 [02:12:57] Art Bell:  
-I'll ask more about it when we get back. Father Malachi Martin is my guest from the High Desert on a very early Saturday morning. This is CBC. Back to Father Malachi Martin, the young lady who called, or not so young.
+I'll ask more about it when we get back. Father Malachi Martin is my guest. From the High Desert on a very early Saturday morning, this is CBC. Back to Father Malachi Martin, the young lady who called, or not so young.
 
 [02:13:22] Malachi Martin:  
 Have we lost contact with her?
