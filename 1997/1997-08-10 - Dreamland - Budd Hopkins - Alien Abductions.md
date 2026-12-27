@@ -47,10 +47,46 @@ No, I couldn't get anybody to get out of the van. I didn't have the camera with 
 Well, you've been in this country for 42 years of your life. Intuitively, at your gut level, did you feel that you were looking at something that was some sort of a separate kind of creature?
 
 [00:08:26] Steve Goodbread (recording):  
-I, when I was initially sitting there, I was in awe of what was over there. I, you know, I didn't think about it being something phony. It didn't appear to be phony. It appeared to be something over there, unique, and something I couldn't explain. And I was, you know, I was just as much in awe as everybody else. I was kind of peeking over there, trying to figure out what it was. And you know, I guess if I would have thought about it being somebody over there trying to play a prank, I might have tried to get over there and stop it. You know, because I'm not, I don't want my tour operation to get into any type of deal like that. Nor do I want anybody else down there playing jokes on us that are going down there. But, you know, my intuition was that it was real.
+I, when I was initially sitting there, I was in awe of what was over there. I, you know, I didn't think about it being something phony. It didn't appear to be phony.
 
-[00:09:09] Linda Moulton Howe:  
-Okay. Whatever it was. Another tour guide, Dow Rowland of Everglade Day Safari, had four adults and two boys in his van when they saw a primate creature three times. Dow Rowland.
+[00:08:37] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:08:38] Steve Goodbread (recording):  
+It appeared to be something over there, unique,
+
+[00:08:42] Linda Moulton Howe (recording):  
+Right.
+
+[00:08:42] Steve Goodbread (recording):  
+and something I couldn't explain.
+
+[00:08:44] Linda Moulton Howe (recording):  
+Right.
+
+[00:08:44] Steve Goodbread (recording):  
+And I was, you know, I was just as much in awe as everybody else. I was kind of peeking over there, trying to figure out what it was. And you know, I guess if I would have thought about it being somebody over there trying to play a prank, I might have tried to get over there and stop it. You know, because I'm not, I don't want my tour operation to get into any type of deal like that.
+
+[00:09:02] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:09:03] Steve Goodbread (recording):  
+Nor do I want anybody else down there playing jokes on us that are going down there.
+
+[00:09:05] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:09:06] Steve Goodbread (recording):  
+But, no, my, my intuition was that it was real.
+
+[00:09:09] Linda Moulton Howe (recording):  
+Okay.
+
+[00:09:10] Steve Goodbread (recording):  
+Whatever it was.
+
+[00:09:12] Linda Moulton Howe:  
+Another tour guide, Dow Rowland of Everglade Day Safari, had four adults and two boys in his van when they saw a primate creature three times. Dow Rowland.
 
 [00:09:16] Dow Rowland (recording):  
 Eight-year-old shouts, "Bigfoot! Bigfoot!" I guess he'd seen on TV or something. Anyhow, we turned and looked the direction he was looking, and about a hundred yards up the road, at the edge of the brush out near outside, next to the road, was Bigfoot, and that's what it looked like.

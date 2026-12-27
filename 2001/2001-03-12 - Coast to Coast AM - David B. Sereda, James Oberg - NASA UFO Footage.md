@@ -1645,7 +1645,13 @@ But some of the people at MIT are seriously proposing this as a model for dark m
 Gotcha. But I'm wondering, what's the greatest likelihood? If we were to pop into it, would we be lonely, looking back at this and invisible, or would we be in a completely alternate place?
 
 [02:15:37] Michio Kaku (recording, 2001-02-06):  
-Well, we would be in a completely alternate place. It's not clear what the laws of physics would be. Currently, we think that the meta laws of physics, the laws of all these bubbles, is something called superstring theory, the theory of ten-dimensional hyperspace. So we think that the meta theory that governs all these bubbles is string theory. However, there are many solutions of string theory, millions of them. Each one perhaps corresponding to one of these bubbles. Now, in these other bubbles, they may look quite different from ours. They may have protons that decay very rapidly, so there's no DNA. However, maybe there's a universe that is just one quantum event different from our universe. Maybe a cosmic ray went through Hitler's mother, and Hitler was never born because of one cosmic ray that caused a miscarriage-
+Well, we would be in a completely alternate place. It's not clear what the laws of physics would be. Currently, we think that the meta laws of physics, the laws of all these bubbles, is something called superstring theory, the theory of ten-dimensional hyperspace.
+
+[02:15:50] Art Bell (recording, 2001-02-06):  
+Mm-hmm.
+
+[02:15:51] Michio Kaku (recording, 2001-02-06):  
+So we think that the meta theory that governs all these bubbles is string theory. However, there are many solutions of string theory, millions of them. Each one perhaps corresponding to one of these bubbles. Now, in these other bubbles, they may look quite different from ours. They may have protons that decay very rapidly, so there's no DNA. However, maybe there's a universe that is just one quantum event different from our universe. Maybe a cosmic ray went through Hitler's mother, and Hitler was never born because of one cosmic ray that caused a miscarriage-
 
 [02:16:26] Art Bell (recording, 2001-02-06):  
 Mm-hmm.
