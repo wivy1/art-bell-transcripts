@@ -1541,7 +1541,7 @@ Yes, I was.
 Well, if you had been in a war, you would probably have been ordered to kill innocent people along with the other people if, for example, you drop a bomb. Bombs are not target specific.
 
 [01:24:08] Art Bell:  
-All right. Here are a couple of facts that have come in. Then we'll go back to the lines. "Hi, Art, something has bothered me from the beginning of the case. Why would someone who has just blown up a federal building and killed about 150 people be taken into custody so easily? I think anyone who had committed such a terrible crime would not allow a lone patrolman to stop and arrest him. Does the attorney have any comments on this?"
+All right. Here are a couple of faxes that have come in. Then we'll go back to the lines. "Hi, Art, something has bothered me from the beginning of the case. Why would someone who has just blown up a federal building and killed about 150 people be taken into custody so easily? I think anyone who had committed such a terrible crime would not allow a lone patrolman to stop and arrest him. Does the attorney have any comments on this?"
 
 [01:24:33] Douglas Palaschak:  
 Yes, I do. My comment at the very beginning was nobody's proved McVeigh did anything. As far as legally, he is innocent until somebody brings in some evidence. So that of course is the first defense.
@@ -1754,7 +1754,16 @@ Maybe he'll use the opposite of the Twinkie defense. In other words, perhaps he'
 That's brilliant, Art. That's great. Let me write that down.
 
 [01:35:56] Art Bell:  
-Oh God! East of the Rockies, you're on the air with Douglas. Hello. Hello. Yes, sir. You're on the air. No, that's me. Art. Sorry.
+Oh God! East of the Rockies, you're on the air with Douglas. Hello?
+
+[01:36:02] Douglas Palaschak:  
+Hello.
+
+[01:36:02] Art Bell:  
+Yes, sir. You're on the air.
+
+[01:36:04] Douglas Palaschak:  
+No, that's me, Art. Sorry.
 
 [01:36:05] Caller 28:  
 Yes, I've got two statements really to say.

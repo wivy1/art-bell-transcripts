@@ -558,13 +558,37 @@ Rocketdyne site now. Rocketdyne was taken over by Boeing as well as U.S. Energy,
 Oh my!
 
 [01:08:11] General A:  
-I said, not going any further. I said, I am an officer. They said, show ID, which I did not have. I said I will be only too happy to do so, and they asked me to leave. With the type of weapons they had, weapons that are not available to the normal personnel in the armed services today, that I'm aware of, I without question turned around, got my car, and departed. I got down the hill. I called up Dr. Leir and told Dr. Leir what happened, and I was angry because I usually get my way. I understand. I said going up with an ID. If not there, I'll be up there tomorrow, and I'll find out what's going on. There's obviously something was going on. They had equipment up there. Had several trucks. There are a lot of Hummers, the type of Hummers that we're using in the Kuwait War. They had one large communication van with the spinning antenna on top.
+I said, not going any further. I said, I am an officer. They said, show ID, which I did not have. I said I will be only too happy to do so, and they asked me to leave. With the type of weapons they had, weapons that are not available to the normal personnel in the armed services today, that I'm aware of,
+
+[01:08:34] Art Bell:  
+Mm-hmm.
+
+[01:08:35] General A:  
+I without question turned around, got my car, and departed.
+
+[01:08:40] Art Bell:  
+I, I, I-
+
+[01:08:40] General A:  
+I got down the hill. I called up Dr. Leir and told Dr. Leir what happened, and I was angry because I usually get my way.
+
+[01:08:48] Art Bell:  
+I understand.
+
+[01:08:48] General A:  
+And I said, I'm going up with an ID. If not today, I'll be up there tomorrow, and I'll find out what's going on. There's obviously something was going on. They had equipment up there. Had several trucks. There are a lot of Hummers, the type of Hummers that we're using in the Kuwait War. They had one large communication van with the spinning antenna on top.
 
 [01:09:15] Art Bell:  
 General, what time of night was this, please?
 
 [01:09:16] General A:  
-It was afternoon. It was about early afternoon, sometime.
+It was afternoon. It was about-
+
+[01:09:18] Art Bell:  
+Was in the af-
+
+[01:09:18] General A:  
+early afternoon, sometime.
 
 [01:09:19] Art Bell:  
 All right, and you're saying that the ground was charred,
@@ -576,10 +600,10 @@ Charred black and hot.
 Black and hot.
 
 [01:09:26] General A:  
-I just jumped out of the car. Just jumping out of the car and standing there for a few moments, the heat came right through my shoes.
+I just jumped out of the car. Just jumping out of the car and standing there for a few moments, the heat came right through my shoes. It was that hot.
 
 [01:09:33] Art Bell:  
-Is that hot? My God. So, all right. So, you're. I understand. With no ID and with weapons, you turn around and leave. You're angry. You're going to go back the next day.
+My God. So, all right. So, you're. I understand. With no ID and with weapons, you turn around and leave. You're angry. You're going to go back the next day.
 
 [01:09:42] General A:  
 That's right.

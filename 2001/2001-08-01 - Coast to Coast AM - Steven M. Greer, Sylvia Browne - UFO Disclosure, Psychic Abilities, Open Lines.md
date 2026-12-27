@@ -587,7 +587,7 @@ Yeah, but then the about a few paragraphs down, then you get Joseph. You are in 
 That's a good point. So. How do you reconcile then? How do you reconcile that, or do you not? I mean, if the Bible sends then mixed messages on the subject.
 
 [01:00:10] Sylvia Browne:  
-Well, the Bible, God loved the Bible. I mean, I think it was for its own time. I'm much more a New Testament than an Old Testament, but you will find in the Bible, for instance, that okay, all of a sudden God doesn't like the Ammonites and tells you know everybody to go over and kill the Ammonites. Well, logically you have to say to yourself, who didn't God make the Ammonites? I mean, you know, it really gets to be crazy after a while. Or the one I love is when God asks Eve where Adam is. I mean, does that worry anybody? I mean, what do you mean? Does he know where Adam is?
+Well, the Bible, God loved the Bible. I mean, I think it was for its own time. I'm much more a New Testament than an Old Testament, but you will find in the Bible, for instance, that okay, all of a sudden God doesn't like the Ammonites and tells you know everybody to go over and kill the Ammonites. Well, logically you have to say to yourself, who didn't God make the Ammonites? I mean, you know, it really gets to be crazy after a while. Or the one I love is when God asks Eve where Adam is. I mean, does that worry anybody? I mean, what do you mean? Doesn't he know where Adam is?
 
 [01:00:50] Art Bell:  
 Right.
@@ -596,7 +596,7 @@ Right.
 He made Adam.
 
 [01:00:52] Art Bell:  
-Right.
+All right.
 
 [01:00:52] Sylvia Browne:  
 But you see, is the Bible holy? Is it a beautiful word? Of course it is, because it was trying to show man the analogy of the rebuttal of the Egyptian gods. You know that we were the monotheistic group, and we had to have a god that was more ferocious than any other god. And I understand that. See, our Bible is not new. It was actually taken from the Babylonian text almost verbatim. And if anybody, I say to people, don't accept my word for it. Research. Read. The Babylonian and the Sumerian texts have Jonah and the whale, Noah and the ark. You know, this is no- not a new story.
