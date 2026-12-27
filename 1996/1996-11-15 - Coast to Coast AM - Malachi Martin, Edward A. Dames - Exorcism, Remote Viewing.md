@@ -2871,13 +2871,31 @@ The sign of Satan is the serpent.
 Okay.
 
 [02:43:38] Malachi Martin:  
-That's the distinction. But we know, as in exorcisms, there are two very distinct beings. Very distinct beings. In fact, every demon is distinct from every other demon, but it's by their functions. So Lucifer sent his sidekick to bring the apple to Eve. Yes, he did. I directed all
+That's the distinction. But we know, as in exorcisms, there are two very distinct beings. Very distinct beings. In fact, every demon is distinct from every other demon, but it's by their functions, you know.
+
+[02:43:49] Caller 13 (Joe):  
+So Lucifer sent his sidekick to bring the apple to Eve?
+
+[02:43:54] Malachi Martin:  
+Yes, he did.
+
+[02:43:55] Caller 13 (Joe):  
+I understand.
+
+[02:43:56] Malachi Martin:  
+He directed all that.
 
 [02:43:56] Art Bell:  
-That. First-time caller line. You're on the air with Dr. Martin. Hi.
+First-time caller line. You're on the air with Dr. Martin. Hi.
 
 [02:44:00] Caller 14 (Joan):  
-Hello. Good day. Good day, Dr. Martin. My name is Joan.
+Hello. Good day, Art. Good day, Dr. Martin.
+
+[02:44:02] Malachi Martin:  
+Good day, ma'am.
+
+[02:44:02] Caller 14 (Joan):  
+My name is Joan.
 
 [02:44:03] Art Bell:  
 Where are you, Joan?
@@ -3054,7 +3072,7 @@ It would of course. Although that's a long way away,
 Uh-huh.
 
 [02:49:25] Malachi Martin:  
-To judge by the Orthodox. They don't want to have. They don't want heroes telling them.
+To judge by the Orthodox. They don't want to have- they don't want to hear or tell of us.
 
 [02:49:28] Art Bell:  
 Hmm.

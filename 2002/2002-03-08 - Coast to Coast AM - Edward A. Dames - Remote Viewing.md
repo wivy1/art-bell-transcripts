@@ -985,10 +985,10 @@ That means it's pretty soon.
 I'd say within next decade or two is my guess. Possibly within the next couple of years. We're not sure. We're not sure, but it's within our it's on our watch.
 
 [01:19:29] Art Bell:  
-Is there any way, as you look ahead, that you can determine when science will begin to go? Oh shoot! You know, or the equivalent of what pilots say as they go in.
+Is there any way, as you look ahead, that you can determine when science will begin to go? Oh shoot! You know, or the equivalent of what pilots say as they go in, I'm told.
 
 [01:19:41] Edward A. Dames:  
-I'm told it's too fast. What happens is this thing comes in like a bat out of hell into the solar system, and this the the event.
+It's too fast. What happens is this thing comes in like a bat out of hell into the solar system, and this- the event-
 
 [01:19:49] Art Bell:  
 Yeah, but they're going to have some notice.

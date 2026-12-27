@@ -1352,31 +1352,55 @@ Now they're going into space soon.
 Very, very soon, by hook or by crook. Yeah, by actually very soon they're going to have a man in space. Perhaps even in the next few days there'll be a big headline, or or he'll not make it. Whatever
 
 [01:38:08] Edward A. Dames:  
-They're doing that for one reason, it's a new space race out there. That's the new strategic high ground because they know what the U.S. plans are in space and they cannot afford to be left behind. Or
+They're doing that for one reason, it's a new space race out there. That's the new strategic high ground because they know what the U.S. plans are in space and they cannot afford to be left behind, or they will never-
 
 [01:38:20] Art Bell:  
-You know, I hate to say this, but I would say in that regard, thank God. And it might seem strange to say that, but you know what? Back when we had a space race going with the Russians, we were really active in space. We were making leaps and jumps and bounds and going a mile a minute. But since the Soviets faded as a threat, so did our space program.
+Well, you know, I hate to say this, but I would say in that regard, thank God. And it might seem strange to say that, but you know what? Back when we had a space race going with the Russians, we were really active in space. We were making leaps and jumps and bounds and going a mile a minute. But since the Soviets faded as a threat, so did our space program.
 
 [01:38:41] Edward A. Dames:  
-You're wrong.
+You're wrong, Art.
 
 [01:38:42] Art Bell:  
-Faded. Oh, but it did. Well, I mean, parts of it did, Ed. The man. The
+Faded. Oh, but it did. Well, I mean,
+
+[01:38:44] Edward A. Dames:  
+You're wrong.
+
+[01:38:44] Art Bell:  
+Parts of it did, Ed. The manned part.
 
 [01:38:47] Edward A. Dames:  
-Civilian parts did.
+The civilian parts did, Art.
 
 [01:38:48] Art Bell:  
-Yeah, the the part. Well, the how about the part of going on past the moon to Mars and beginning to reach out a little bit? That part.
+Yeah, the part. Well, the- how about the part of going on past the moon to Mars and beginning to reach out a little bit? That part.
 
 [01:38:56] Edward A. Dames:  
 I agree with you there. That's sad. The scientific part, but the military part, it did not.
 
 [01:39:02] Art Bell:  
-Well, I guess I agree. Yeah, sure.
+Well, I guess I have to agree.
+
+[01:39:02] Edward A. Dames:  
+This is what's going on.
+
+[01:39:03] Art Bell:  
+Yeah, sure.
 
 [01:39:04] Edward A. Dames:  
-This is what's going on now. The new high ground is the moon. It's not space. You're vulnerable in space. You're vulnerable to directed energy weapons and all kinds of other things. Sure. EMP bursts and all of that.
+This is what's going on now. The new high ground is the moon. It's not space. You're vulnerable in space. You're vulnerable to directed energy weapons
+
+[01:39:13] Art Bell:  
+Mm-hmm.
+
+[01:39:13] Edward A. Dames:  
+And all kinds of other things.
+
+[01:39:15] Art Bell:  
+Sure.
+
+[01:39:15] Edward A. Dames:  
+EMP bursts and all of that.
 
 [01:39:16] Art Bell:  
 Yes.

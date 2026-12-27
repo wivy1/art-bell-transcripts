@@ -2574,16 +2574,16 @@ And and real quick, two two other comment, Art. I think for corroboration on som
 It wouldn't be us that finds it necessarily. It would be a salvage operation.
 
 [03:16:54] Art Bell:  
-Yeah,
+Yeah, you've already identified
 
 [03:16:54] Edward A. Dames:  
-You've already identified
+We have located-
 
 [03:16:55] Art Bell:  
-Where it is. You've already told us where
+Where it is. You've already told us where it is.
 
 [03:16:57] Edward A. Dames:  
-A a wing. But we also said we want to go after it. That's becoming difficult because Kiribati's where it's at. The off the off the, and you can see the exact site if you go to our website. We actually have X's on what we say is a wing and an engine on the reefs, just to the west of one of the atolls, Kuria, the atoll that's in this decade called Kuria.
+A wing. But we also said we want to go after it. That's becoming difficult because Kiribati's where it's at. The off the off the, and you can see the exact site if you go to our website. We actually have X's on what we say is a wing and an engine on the reefs, just to the west of one of the atolls, Kuria, the atoll that's in this decade called Kuria.
 
 [03:17:25] Art Bell:  
 You've got a map up there, then.
