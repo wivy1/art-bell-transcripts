@@ -77,11 +77,9 @@ What is it that you think you understood? Backing up again for a second about th
 Well, what I saw was a growing heterogeneity in American society, a breakdown of the homogeneity that we had had up to that time, an increasing cosmopolitanism, and accompanying that a growing alienation, a breakdown of the bonds of community, a loss of the feeling of identity that we had felt as a people up until that time. And again, I think that that was on target. That's what we're seeing today.
 
 [00:12:36] Art Bell:  
-Okay, code words, a few code words, but drawing from the 60 Minutes conclusion, which you seem to sort of grudgingly, you know, confirm that to get America back, or to solve this growing problem as you perceived it, the blacks, Jews, even Hispanics, basically must
+Okay, code words, a few code words, but drawing from the 60 Minutes conclusion, which you seem to sort of grudgingly, you know, confirm that to get America back, or to solve this growing problem as you perceived it, the blacks, Jews, even Hispanics, basically must go?
 
 [00:12:59] William Pierce:  
-Go.
-
 Well, any society which is to remain healthy has to maintain a reasonable degree of homogeneity. You have to have a consensus among the people. You have to have a shared sense of history, a sense of family, if the society is to hold together, remain healthy, and continue to move forward in a progressive sort of way. If we've lost that, one way or another, have to get it back.
 
 [00:13:27] Art Bell:  
@@ -118,16 +116,16 @@ As we were indeed.
 Do, do we carry any genetic guilt for that, Doctor?
 
 [00:16:10] William Pierce:  
-Oh, I don't believe that we do. You know, the course of world history has been the one of conflict between peoples, between races, with the ones who were strong being able to take territory away from the ones who were weak or were not willing to fight, and imposing their genes and their values on the
+Oh, I don't believe that we do. You know, the course of world history has been the one of conflict between peoples, between races, with the ones who were strong being able to take territory away from the ones who were weak or were not willing to fight, and imposing their genes and their values on the land.
 
-[00:16:38] Art Bell:  
-Land. Probably not one of your favorite people, Reverend Louis Farrakhan.
+[00:16:39] Art Bell:  
+Probably not one of your favorite people, Reverend Louis Farrakhan.
 
 [00:16:44] William Pierce:  
 Well,
 
 [00:16:45] Art Bell:  
-Very interesting, actually intellectually interesting individual to me. I would also like to interview him, but I'm sure familiar with the way he feels about the black race in America and the white race in America. In many ways, you are strange intellectual bedfellows, are you not?
+Very interesting, actually intellectually interesting individual to me. I would also like to interview him, but you're, I'm sure, familiar with the way he feels about the black race in America and the white race in America. In many ways, you are strange intellectual bedfellows, are you not?
 
 [00:17:05] William Pierce:  
 Well, that's true to a certain extent. You know, it's an interesting thing when I had this Mike Wallace interview coming up for 60 Minutes. I'd never seen Mike Wallace interview people before. I'd heard that he was a tough interviewer.
@@ -237,10 +235,10 @@ Is there any way that you can see a justification for their in effect constructi
 Yeah, you know, as long as they do this among themselves, of course, more power to them. I think that the unfortunate thing is that they were able to get some other folks involved in this thing by sending their checks out to buy things that they wanted, like new tractors and so on, and they really shouldn't have done that. They should have thought this thing through a little more carefully because that brought the federal government into it.
 
 [00:26:26] Art Bell:  
-Yes,
+Yes, it did.
 
 [00:26:27] William Pierce:  
-I did. I do sympathize with their basic position of just wanting to be left alone, of feeling that the government was pushing them too hard, even before they did these things, which the government decided it had to step in and deal with forcefully.
+But I do sympathize with their basic position of just wanting to be left alone, of feeling that the government was pushing them too hard, even before they did these things, which the government decided it had to step in and deal with forcefully.
 
 [00:26:44] Art Bell:  
 Well, if we are to maintain any form or level of civilization, then there has to be some rule of law. I mean, their mortgages could not be paid, so they simply stopped paying them, and so forth and so on, and the checks and the death threats issued with regard to local officials. Now, should the FBI or should a government or law enforcement group be doing essentially what's being done right now, and that is trying to bring them to justice?
@@ -282,10 +280,10 @@ Well, you know, I hope that we don't have to go through all of the bloodshed and
 Would you consider more likely a race war or civil war-that is, a war against waged against the government-or would they be concurrent?
 
 [00:33:52] William Pierce:  
-Well, I think probably a concurrent situation. I think probably it will be more of a civil war, but I think there will be a large racial aspect to that civil war component.
+Well, I think probably a concurrent situation. I think probably it will be more of a civil war, but I think there will be a large racial aspect to that civil war.
 
-[00:34:05] Art Bell:  
-Yes.
+[00:34:04] Art Bell:  
+Component, yes.
 
 [00:34:05] William Pierce:  
 Yes.
@@ -335,23 +333,26 @@ It was the subject story on sixty. Survey and indeed, his motivation for doing w
 [00:39:49] William Pierce:  
 Yeah, you know, the truck bomb is the weapon of choice for the terrorist who wants to blow up a building. It was a truck bomb that was used to blow up the Marine Barracks in Lebanon. When was that? 1984. It was a truck bomb which was used to blow up the World Trade Center.
 
-[00:40:14] William Pierce:  
-Yes. And Timothy McVeigh, who I understand was a student of military science, must have been aware of this. That it's the weapon which has been used traditionally, and it's the weapon which makes sense, if you want to do large-scale damage to a strong structure like a concrete building, no question about it.
+[00:40:13] Art Bell:  
+Oh, yes.
 
-[00:40:39] Art Bell:  
-But he is also known to have been, in effect, a student of yours. So combined with the chapter in your book and the fact that he regarded it almost as a bible, I mean, it makes the connection almost impossible to deny.
+[00:40:14] William Pierce:  
+And Timothy McVeigh, who I understand was a student of military science, must have been aware of this. That it's the weapon which has been used traditionally, and it's the weapon which makes sense, if you want to do large-scale damage to a strong structure like a concrete building.
+
+[00:40:37] Art Bell:  
+No question about it. But he is also known to have been, in effect, a student of yours. So combined with the chapter in your book and the fact that he regarded it almost as a bible, I mean, it makes the connection almost impossible to deny.
 
 [00:40:54] William Pierce:  
 Well, you know, I don't know what you think. Suppose a criminal goes out and hangs someone, and you say, "Well, look, we found a copy of this Western novel with him, and in this book, there is a hanging, and they used a rope. They used a rope in this hanging, this criminal also used a rope. He must have gotten the idea from reading this Western. I mean, that's that's stretching it. The fact is that if you want to hang somebody, you use a rope. If you want to blow up a building, you use a truck bomb with fertilizer.
 
 [00:41:30] Art Bell:  
-And
+Mm-hmm.
 
 [00:41:31] William Pierce:  
-I
+And-
 
 [00:41:32] Art Bell:  
-Recall doing an interview on the radio. Another radio station was interviewing me, and I began to see the pictures of Oklahoma City, and that moment is sort of ingrained in my memory, the way so many others are throughout our history-the Kennedy assassination, so forth. And that moment when you began to see what was going on in Oklahoma, didn't it flash through your mind?
+I recall doing an interview on the radio. Another radio station was interviewing me, and I began to see the pictures of Oklahoma City, and that moment is sort of ingrained in my memory, the way so many others are throughout our history-the Kennedy assassination, so forth. And that moment when you began to see what was going on in Oklahoma, didn't it flash through your mind?
 
 [00:41:53] William Pierce:  
 What flashed through my mind?
@@ -460,13 +461,19 @@ Excuse me.
 That's a message.
 
 [00:50:59] William Pierce:  
-Well, the folks who were fighting against the government in the Turner diaries were concerned about a specific threat, and that was this computerized identity card system that the government was developing.
+Well, the folks who were fighting against the government in the Turner diaries were concerned about a specific threat, and that was this computerized identity card system-
 
 [00:51:17] Art Bell:  
-Yes, and the
+Yes.
 
-[00:51:18] William Pierce:  
-computers were in the basement of the FBI headquarters, and so that's why they put the bomb there.
+[00:51:17] William Pierce:  
+That the government was developing.
+
+[00:51:19] Art Bell:  
+Yes.
+
+[00:51:19] William Pierce:  
+And the computers were in the basement of the FBI headquarters, and so that's why they put the bomb there.
 
 [00:51:23] Art Bell:  
 Actually, almost a Unabomber kind of message, really.
@@ -517,7 +524,31 @@ Okay.
 Do you think that that which you describe? You said you believe in God. Then you said, "Well, God is kind of nature, or maybe nature." Do you think that nature or God looks upon white people in a more kindly way than it does those of other skin colors?
 
 [00:54:43] William Pierce:  
-And now you're You're making God anthropomorphic. I am here, and I don't look at it that way at all. I am a person of European ancestry. I value more the things that my people have done. I value things like Western civilization and the values that are at the root of Western civilization. I value the history of my own people. I value the great men of my own people more than I do the values and the people and the history associated with other racial groups. Okay. I can't. I can't speak for God.
+And now you're making God anthropomorphic-
+
+[00:54:47] Art Bell:  
+I am, yes.
+
+[00:54:48] William Pierce:  
+Here, and I don't look at it that way-
+
+[00:54:52] Art Bell:  
+Mm.
+
+[00:54:52] William Pierce:  
+At all. I am a person of European ancestry.
+
+[00:54:58] Art Bell:  
+Mm-hmm.
+
+[00:54:58] William Pierce:  
+I value more the things that my people have done. I value things like Western civilization and the values that are at the root of Western civilization. I value the history of my own people. I value the great men of my own people more than I do the values and the people and the history associated with other racial groups-
+
+[00:55:30] Art Bell:  
+Okay, well-
+
+[00:55:31] William Pierce:  
+On this planet, but I can't. I can't speak for God.
 
 [00:55:33] Art Bell:  
 Wouldn't it be these very men that you describe, that you admire, values you admire, who would bring about a system of identification that you would see blown up? Wouldn't it be?
@@ -640,21 +671,22 @@ So then, that day, of course, is gone. We now have what we have. So, ideally, th
 Well, I think we need to have separate societies again. I doubt that those societies will be equal. They will be different societies. They will have different types of people in them.
 
 [01:06:58] Art Bell:  
-Well, again, though, I refer to equality with regard to constitutional rights, civil rights,
+Well, again, though, I refer to equality with regard to constitutional rights, civil rights, etc.
 
-[01:07:04] William Pierce:  
-Etc.
+[01:07:05] William Pierce:  
+Well, I think we're going to have different constitutions. People need to have governments and laws and societies, institutions that are reflections of their own nature.
 
-I think we're going to have different constitutions. People need to have governments and laws and societies, institutions that are reflections of their own nature. And different types of people are going to have different societies, different governments.
+[01:07:16] Art Bell:  
+Mm-hmm.
+
+[01:07:17] William Pierce:  
+And different types of people are going to have different societies, different governments.
 
 [01:07:20] Art Bell:  
 Well, then, this is asking you to speculate, of course, but just out of curiosity, how would you see a separate white nation, or how would you see it delineated from a separate black nation?
 
 [01:07:32] William Pierce:  
-Yeah,
-
-[01:07:33] William Pierce:  
-Well, you know, you're asking me a question which I can't just answer off the top of my head. If I were in a position to design a new society, I would work on that problem, but it would be something that I would take a long time to work out. I would think about it very carefully. I would seek the advice of a lot of other people. I can't answer that off the top of my head. In general, I try to avoid hypothetical questions in these interviews because I don't like to make snap judgments on anything.
+Yeah, well, you know, you're asking me a question which I can't just answer off the top of my head. If I were in a position to design a new society, I would work on that problem, but it would be something that I would take a long time to work out. I would think about it very carefully. I would seek the advice of a lot of other people. I can't answer that off the top of my head. In general, I try to avoid hypothetical questions in these interviews because I don't like to make snap judgments on anything.
 
 [01:08:06] Art Bell:  
 Well, it's just something that I imagined you would have thought of since you feel that that is the only possible direction that will that will, or ultimate direction, whether we have a race war or we don't have a race war, that will cure this problem. So then, you must have occasionally imagined the differences between these governments, structures, lands, peoples.
@@ -681,7 +713,7 @@ During the interview with Mike Wallace on Sunday, he asked you about your admira
 You know, after the First World War, Germany was in pretty bad shape economically, they had a government known as the Weimar Republic, which tolerated homosexual behavior, which tolerated all sorts of things that a certain liberal set found very congenial, but which was very distressing to the more tradition-minded component in the among the German people. And Hitler developed policies and programs which restored Germany to health, not only to economic health, not only political strength, but to moral and spiritual health, he managed to get all of the German people, or virtually all of them, behind him with this policy. These policies that that he formulated, he did a job which was nothing short of miraculous. And I'm not the only one who has looked upon these policies with a degree of admiration. Winston Churchill, back prior to the Second World War, expressed his admiration for what Hitler had done in Germany for Hitler's policies and programs.
 
 [01:11:52] Art Bell:  
-When it finally got down to it, though, we all know what the Final Solution was. about that part of it?
+When it finally got down to it, though, we all know what the Final Solution was. What about that part of it?
 
 [01:12:03] William Pierce:  
 Well, you know, one of the things that Hitler and his followers were determined to do in Germany was to free German society from the very disproportionately strong Jewish influence that had built up during the period of the Weimar Republic. The German newspapers were disproportionately in Jewish hands. The legal profession was very heavily in Jewish hands. The Jews had developed a disproportionately strong influence in the universities, in the arts, and Germans.
@@ -690,19 +722,25 @@ Well, you know, one of the things that Hitler and his followers were determined 
 Why, why, before we go on, why, by the way, do you think that occurred?
 
 [01:12:50] William Pierce:  
-Well, the Jews have, by working together, by having a strong sense of racial solidarity, by cooperating with each other, had a great advantage toward doing that sort of thing in every country that they have moved into. The
+Well, the Jews have, by working together, by having a strong sense of racial solidarity, by cooperating with each other, had a great advantage toward doing that sort of thing in every country that they have moved into.
 
 [01:13:06] Art Bell:  
-Very thing you admire, natural selection,
+The very thing you admire, natural selection.
 
 [01:13:09] William Pierce:  
-Right? When it is something that is done by my people to strengthen their own position, but not
+Right. When it is something that is done by my people to strengthen their own position, but when it-
 
 [01:13:18] Art Bell:  
 Not when it's done by anybody else.
 
 [01:13:20] William Pierce:  
-But not when it's done by somebody else, so that it weakens my people and affects my people. Now, if a group of people in their own part of the world do this. It's not my concern. I don't worry about it. I don't resent it. But the German people did resent the situation that had developed in Germany, and they set about to change that situation. They instituted, from 1933, when Hitler became chancellor, they instituted a program to essentially de-Judaize German society. Indeed, they rooted the Jews out of the teaching profession. That is, Jews could remain in the teaching profession, but they could only teach Jews in Jewish schools. They rooted them out of journalism. Jews could still publish newspapers, but only newspapers for the Jewish community. They rooted them out of entertainment. They rooted them out of German economic life, and the result of this was that the Jews began to see Germany as a place without a future for them, and they began leaving the country. There were some 600,000 Jews in Germany in 1933 when Hitler became chancellor. That number had decreased to approximately two hundred thousand by 1939 when the Second World War broke out. Two-thirds of the Jews had physically left Germany, and their influence over German life had virtually been neutralized.
+But not when it's done by somebody else, so that it weakens my people and affects my people. Now, if a group of people in their own part of the world do this. It's not my concern. I don't worry about it. I don't resent it. But the German people did resent the situation that had developed in Germany, and they set about to change that situation. They instituted, from 1933, when Hitler became chancellor, they instituted a program to essentially de-Judaize German society.
+
+[01:13:55] Art Bell:  
+Indeed.
+
+[01:13:56] William Pierce:  
+They rooted the Jews out of the teaching profession. That is, Jews could remain in the teaching profession, but they could only teach Jews in Jewish schools. They rooted them out of journalism. Jews could still publish newspapers, but only newspapers for the Jewish community. They rooted them out of entertainment. They rooted them out of German economic life, and the result of this was that the Jews began to see Germany as a place without a future for them, and they began leaving the country. There were some 600,000 Jews in Germany in 1933 when Hitler became chancellor. That number had decreased to approximately two hundred thousand by 1939 when the Second World War broke out. Two-thirds of the Jews had physically left Germany, and their influence over German life had virtually been neutralized.
 
 [01:14:56] Art Bell:  
 And Adolf Hitler, of course, went far beyond that when he then in lands he successively conquered, collected generally the Jews and made a good shot at genocide and killed millions.
@@ -720,25 +758,43 @@ Was held up as an example of an extermination camp, and there was a big plaque a
 Do you suggest did not occur?
 
 [01:15:45] William Pierce:  
-It did not occur at Dachau, and that that is generally recognized now. The plaque has come down, and it is admitted that there never was a gas chamber at Dachau in which anyone was gassed.
+It did not occur at Dachau, and that that is generally recognized now. The plaque has come down, and it is admitted that there never was a gas chamber at Dachau-
+
+[01:15:55] Art Bell:  
+Mm.
+
+[01:15:55] William Pierce:  
+In which anyone was gassed.
 
 [01:15:57] Art Bell:  
 And other camps?
 
 [01:15:58] William Pierce:  
-Well, in other camps, I don't really know. Duffy, as it has developed, in order if you question it, you've got to look at the details. You've got to look at the facts. You can't say, "Well, there was a Holocaust or there wasn't a Holocaust." You've got to say, "What specifically do you allege happened? What What are all the details which together make up the Holocaust?" And if you think that maybe that wasn't entirely true, you've got to look at it detail by detail. Examine the specific alleged to have happened, and see whether or not, in fact, they were true.
+Well, in other camps, I don't really know. Duffy, as it has developed, in order if you question it, you've got to look at the details. You've got to look at the facts. You can't say, "Well, there was a Holocaust or there wasn't a Holocaust." You've got to say, "What specifically do you allege happened? What What are all the details which together make up the Holocaust?" And if you think that maybe that wasn't entirely true, you've got to look at it detail by detail. Examine the specific instances that are alleged to have happened, and see whether or not, in fact, they were true. And when you do that-
 
-[01:16:34] Art Bell:  
-And when you do that, do you think it was partially true?
+[01:16:35] Art Bell:  
+Do you think it was partially true?
 
 [01:16:37] William Pierce:  
-I think it was partially true. Yes, that just as the government in this country rounded up citizens of Japanese descent and put them in internment camps or concentration camps, the same thing happened in Germany and in the German occupied territories during the Second World War.
+I think it was partially true, yes.
+
+[01:16:39] Art Bell:  
+Partially true.
+
+[01:16:40] William Pierce:  
+That just as the government in this country rounded up citizens of Japanese descent and put them in internment camps or concentration camps, the same thing happened in Germany and in the German occupied territories during the Second World War.
 
 [01:16:56] Art Bell:  
-Though certainly, what we did with the Japanese constitutionally was was not constitutional. I guess I have to say, well, we did not.
+Though certainly, what we did with the Japanese constitutionally was not constitutional, I guess I have to say.
+
+[01:17:04] William Pierce:  
+Well-
+
+[01:17:04] Art Bell:  
+We did not-
 
 [01:17:05] William Pierce:  
-Although I'll make a constitutional judgment on that or not, I don't think the Supreme Court raised a big fuss about that fact during the war.
+I don't know whether I'll make a constitutional judgment on that or not. I don't think the Supreme Court raised a big fuss about that fact during the war.
 
 [01:17:13] Art Bell:  
 Well, they've certainly redressed it, Doctor. We're at the top of the hour.

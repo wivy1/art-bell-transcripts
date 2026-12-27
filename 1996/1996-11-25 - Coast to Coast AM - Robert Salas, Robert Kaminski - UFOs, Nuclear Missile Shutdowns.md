@@ -26,13 +26,13 @@ Thank you for having me on your show.
 I'm happy to have you, Robert. Are you? You were in what service? The Air Force.
 
 [00:01:44] Robert Salas:  
-I was in the Air Force up until 1971.
+I was in the Air Force up until 1971. And then I
 
 [00:01:47] Art Bell:  
 Until 71.
 
 [00:01:48] Robert Salas:  
-Had a voluntary separation, resigned, and so I'm not. I haven't been in the Air Force since 19.
+had a voluntary separation, resigned, and so I'm not. I haven't been in the Air Force since 19.
 
 [00:01:57] Art Bell:  
 Okay, you were an Air Force what officer?
@@ -119,7 +119,13 @@ And you were stationed. What do you call the area down below ground? Is it a bun
 Yeah, it's called the launch control. Well, the launch control center is the capsule that you were referring to that was located in it, and it's about 60 to 80 feet underground.
 
 [00:04:27] Art Bell:  
-How many people man those things. Two, two officers. That's what we always see in the movies.
+Mm. How many people man those things? Two? Two officers?
+
+[00:04:32] Robert Salas:  
+Two. Two officers.
+
+[00:04:33] Art Bell:  
+That's what we always see in the movies.
 
 [00:04:35] Robert Salas:  
 Right, right. That's what it was then, and that's in the Minuteman system. The other weapon systems that we had, the Atlas, the I guess the Atlas. I'm not sure what the other ones were, but they may have had more than two. But we only had two down there.
@@ -212,16 +218,28 @@ Right. So we take turns with rest, you know, sleeping. But we'd have to be awake
 But what the other could sleep, huh?
 
 [00:08:15] Robert Salas:  
-Right.
+Right. Uh-huh.
 
 [00:08:16] Art Bell:  
-All right. Again, we are getting some interference, Robert, from your portable phone. It's making some noise or something. Maybe you could get a little closer to the base. Okay, fine. All right. The event that we're talking about now occurred where in that three-year period?
+All right. Again, we are getting some interference, Robert, from your portable phone. It's making some noise or something. Maybe you could get a little closer to the base.
+
+[00:08:26] Robert Salas:  
+Okay, fine.
+
+[00:08:27] Art Bell:  
+All right. The event that we're talking about now occurred where in that three-year period?
 
 [00:08:36] Robert Salas:  
 Oh, it occurred in March. March 16th, actually, 1967.
 
 [00:08:42] Art Bell:  
-March 16th, 1967. Right. All right. What exactly happened? Were you in the middle of a shift, or where were you?
+March 16th, 1967.
+
+[00:08:44] Robert Salas:  
+Right.
+
+[00:08:45] Art Bell:  
+All right. What exactly happened? Were you in the middle of a shift, or where were you?
 
 [00:08:50] Robert Salas:  
 Right. This was toward the end of our shift in the morning, and I got one one call first from my topside guards that he'd seen UFOs or or lights, very strange lights up above the launch control facility there, and others had seen them and they'd been watching them for a while.
@@ -245,7 +263,7 @@ All right, and there must have been some sort of fence or some sort of something
 Yes, there was a perimeter fence.
 
 [00:09:44] Art Bell:  
-Perimeter fence. Perimeter fence. And so they were calling you from the base, or
+Perimeter fence. And so they were calling you from the base, or
 
 [00:09:48] Robert Salas:  
 They were calling me from right above me, actually.
@@ -314,13 +332,13 @@ That's right. In other words, they went no go or off alert, and they could not b
 And what does that mean? Does that mean that the system has detected that there is some sort of malfunction in the missile or in the mechanism that would launch it? Something faulty, and so it begins an auto shutdown.
 
 [00:13:14] Robert Salas:  
-That's correct. That's basically it. There's there was some problem within the system, so that the missile could not be properly launched. And so the system warned us and. that the vessel had gone off alert and not launchable, and this happened to at least. My original recollection was that we lost just about all of them. But I recently contacted my commander, the fellow that was in command with me down there in the capsule, and he seemed to think we had lost five or so, and I seem to remember it was more than that. So we're both.
+That's correct. That's basically it. There's there was some problem within the system, so that the missile could not be properly launched. And so the system warned us and- that the missile had gone off alert and not launchable, and this happened to at least. My original recollection was that we lost just about all of them. But I recently contacted my commander, the fellow that was in command with me down there in the capsule, and he seemed to think we had lost five or so, and I seem to remember it was more than that. So we're both.
 
 [00:14:02] Art Bell:  
-Did
+Did they go-
 
 [00:14:03] Robert Salas:  
-They? It was somewhere between five and ten vessels that we lost. Then.
+It was somewhere between five and ten missiles that we lost that day.
 
 [00:14:06] Art Bell:  
 All right. Did they go offline simultaneously, one after the other? Over what kind of period of time can you?
@@ -412,7 +430,7 @@ Yeah, yeah.
 This I take it never made headlines anywhere. Of course, it would have made front page headlines all over the country.
 
 [00:21:15] Robert Salas:  
-No, this was a classified incident. It was classified for a long time. As a matter of fact, it was only declassified when we requested information about a possibility of missile missile shutting down. We didn't even mention about those. We in our request, we mentioned, you know, if to send us information about any times that they've had major shutdowns of these weapon systems.
+No, this was a classified incident. It was classified for a long time. As a matter of fact, it was only declassified when we requested information about a possibility of missiles shutting down. We didn't even mention UFOs. We in our request, we mentioned, you know, if to send us information about any times that they've had major shutdowns of these weapon systems.
 
 [00:21:48] Art Bell:  
 So
@@ -457,7 +475,13 @@ And you were told you simply could never talk about it, or
 Right.
 
 [00:23:36] Art Bell:  
-The United States has always maintained that UFOs are no threat to national security. Simple as that. As a matter of fact, that's how they closed out Project Blue Book with that statement. Right. You know, whatever they are, they're not a threat to national security.
+The United States has always maintained that UFOs are no threat to national security. Simple as that. As a matter of fact, that's how they closed out Project Blue Book with that statement.
+
+[00:23:48] Robert Salas:  
+Right.
+
+[00:23:49] Art Bell:  
+You know, whatever they are, they're not a threat to national security.
 
 [00:23:52] Robert Salas:  
 Right.
@@ -493,7 +517,13 @@ I got a call
 Around the same time period.
 
 [00:26:38] Art Bell:  
-Yep, I got a call 10 minutes before the program tonight from a man in South Dakota, who said, you know, he was worried that he couldn't talk about this either. He said in South Dakota, and I don't know exactly. I've never really personally seen a blast door, but he said they're gigantic and very heavy. They weigh tons, and he said one was missing, just simply came up missing, and that's absolutely impossible. It's not something you throw into the back of a pickup and haul away.
+Yep, I got a call 10 minutes before the program tonight from a man in South Dakota, who said, you know, he was worried that he couldn't talk about this either. He said in South Dakota, and I don't know exactly. I've never really personally seen a blast door, but he said they're gigantic and very heavy. They weigh tons, and he said one was missing, just simply came up missing,
+
+[00:27:03] Robert Salas:  
+Mm.
+
+[00:27:03] Art Bell:  
+and that's absolutely impossible. It's not something you throw into the back of a pickup and haul away.
 
 [00:27:08] Robert Salas:  
 Right, right, right. But there's also a missile base in South Dakota, and my understanding is that there there were sightings similar to ours. Although I have not heard of an incident such as ours occurring there.
@@ -592,7 +622,13 @@ Absolutely. And so this is just a plain indication that the Air Force was coveri
 Yeah. All right. Another avenue of underlining what you've said here would be to get some of the others to come forward.
 
 [00:34:29] Robert Salas:  
-Yes, and I'd like to make an appeal to anybody that's listening that might have been present and saw these UFOs during this time period, during this incident. If they could contact me or through you, would like to hear from them.
+Yes, and I'd like to make an appeal to anybody that's listening that might have been present and saw these UFOs during this time period, during this incident. If they could contact me or through you,
+
+[00:34:49] Art Bell:  
+All right.
+
+[00:34:49] Robert Salas:  
+would like to hear from them.
 
 [00:34:50] Art Bell:  
 All right. What about your commander and some of the others at Echo Flight, for example? Have you spoken with them? Are they willing to come forward?
@@ -697,10 +733,22 @@ Right?
 Right. All right. How frequently, Bob, did you guys get a call saying ten ICBMs just shut down with a UFO hovering over them?
 
 [00:41:33] Robert Kaminski:  
-Art, to my knowledge, that happened only once to us. Now it happened other places, according to what Bob Salas is saying, but the only project that I know that I was handed was one of them, and it was on Echo Flight because it was the one that had 10 missiles go down.
+Art, to my knowledge, that happened only once to us. Now it happened other places, according to what Bob Salas is saying, but the only project that I know that I was handed was one of them, and it was on Echo Flight
+
+[00:41:49] Art Bell:  
+Echo-
+
+[00:41:49] Robert Kaminski:  
+because it was the one that had 10 missiles go down.
 
 [00:41:52] Art Bell:  
-What are the odds of ten missiles? Impossible. Impossible.
+What are the odds of ten missiles?
+
+[00:41:54] Robert Kaminski:  
+Impossible.
+
+[00:41:55] Art Bell:  
+Impossible?
 
 [00:41:56] Robert Kaminski:  
 It's absolutely impossible. Even if the power leading to the sites go down. These sites are so complex in their design and electronics, and they're so duplicated in circuitry and intertied to other sites and other launch control facilities.
@@ -712,7 +760,13 @@ It's virtually impossible to shut down 10 sites.
 That's what I would think. All right, so you were responsible then for dispatching a team to Echo Company to go and find out what the hell happened.
 
 [00:42:27] Robert Kaminski:  
-Exactly. I was hand at the time. I was handed it. I was not told that there was UFO involvement. I was just told, Hey, we have a strange occurrence. Ten missiles went down. It's your job to organize a team and send them out there immediately and have them investigate. call over the place, look at everything, check out every possibility, and come back and write a report. Well, we sent out glaciologists, we sent out engineers, electronics people, technicians. We sent them out there to check everything out.
+Exactly. I was hand at the time. I was handed it. I was not told that there was UFO involvement. I was just told, Hey, we have a strange occurrence. Ten missiles went down. It's your job to organize a team and send them out there immediately and have them investigate. call over the place, look at everything, check out every possibility, and come back and write a report.
+
+[00:42:50] Art Bell:  
+Hmm.
+
+[00:42:51] Robert Kaminski:  
+Well, we sent out glaciologists, we sent out engineers, electronics people, technicians. We sent them out there to check everything out.
 
 [00:43:00] Art Bell:  
 And
