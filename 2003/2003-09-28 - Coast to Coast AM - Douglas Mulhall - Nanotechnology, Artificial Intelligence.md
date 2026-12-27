@@ -206,40 +206,70 @@ But hey, are you ever going to do a show on cosmic radio waves? Some of the stat
 All right, I'll check it out and maybe I'll do a show on it. You never know. Hey, I ran into something before the show that is irreverent. I acknowledge it is irreverent. My cat's still in here. My wife brings me a bulletin of minor but interesting significance. Oh, by the way, two things that I should note before I even move on, and that's the webcam. You'll notice on the website `coasttocoastam.com` that in the upper left-hand corner it says "Art's Webcam," and on the webcam tonight I have included Ramona in the photograph. I think it's kind of a cute picture of us. Much cuter of her. She is really a reason to go up there and take a look. My normal sour face is there as usual, but believe me, it's not the same kind of thing to be able to look at Ramona as it is to look at me as it is to be able to look at Ramona. She has a serious eye appeal. All right, now so that's on the webcam, and then I ran into something that Ramona just handed me a note about an irreverent article called "How to Cook an Alien." An alien, that's right. How to cook an alien? It's up now under Hot Topics on the website. I found this about half hour before. And if you search through this website, it's from Australia, where they may have to worry about cooking aliens soon. The way it's going down there. Anyway, it is an Australian website, I believe, and you'll get a kick out of it. Even the subtopics. I mean, when it first comes up, you see the barbecue. You know, an alien type, sort of shaped barbecue. It's got various sub. In fact, I really should go over to it and read some of the subcategories to you, but you can have fun reading it yourself. So I'm told. Lex Lonehood, the webmaster, now tells me that it's now up there. I guess he got home and got his phone message. I said this thing is a riot. If you can get it up there, do it. So it's up there, under hot topics. It says how to cook an alien. You definitely want to check that out. Wildcard line, you're on the air. Hi.
 
 [00:34:31] Caller 4 (Patrick):  
-Hello. Hello. This is Patrick from Eugene, Oregon.
+Hello?
+
+[00:34:31] Art Bell:  
+Hello.
+
+[00:34:32] Caller 4 (Patrick):  
+This is Patrick from Eugene, Oregon.
 
 [00:34:34] Art Bell:  
 Hello, Patrick.
 
 [00:34:35] Caller 4 (Patrick):  
-I've got a comment about last night's show. Okay. And the overwhelming sentiment was that there were no good guys out there in space. It was just the grays against us.
+I've got a comment about last night's show.
+
+[00:34:38] Art Bell:  
+Okay.
+
+[00:34:38] Caller 4 (Patrick):  
+And the overwhelming sentiment was that there were no good guys out there in space. It was just the grays against us.
 
 [00:34:44] Art Bell:  
-Oh no no no no no no no no no no no not true. The certainly, David feels that at least the odds are fifty-fifty with regard to you know whether there are friends or our enemies. He's not saying that he's definitely right. He's simply saying, look, everybody out there has been saying they're warm, friendly, fuzzy little guys are going to save our butts. Well, you know, "don't depend on that" is what he's saying.
+Oh no no no no no no no no no no no not true. The- certainly, David feels that at least the odds are fifty-fifty with regard to
+
+[00:34:57] Caller 4 (Patrick):  
+Hmm.
+
+[00:34:58] Art Bell:  
+you know, whether they're our friends or our enemies. He's not saying that he's definitely right. He's simply saying, look, everybody out there has been saying they're warm, friendly, fuzzy little guys
+
+[00:35:10] Caller 4 (Patrick):  
+Right.
+
+[00:35:10] Art Bell:  
+are going to save our butts. Well, you know, "don't depend on that" is what he's saying.
 
 [00:35:14] Caller 4 (Patrick):  
-I see.
-
-[00:35:15] Caller 4 (Patrick):  
-Well, I've also run across some information that may or may not be true. Maybe okay. If you're an abductee, you can try this out, I guess. I read the story about a guy who was out in his lawn and he saw his wife being beamed up to a ship or something, and he yelled out, "Stop or my God will crush your ship." And and they looked at him confused and said, "Well, okay." We then they dropped her. I guess they don't understand what God is or don't understand that whole thing. So I guess if you're a religious person or not, you can try it out. It didn't work.
+I see. Well, I've also run across some information that may or may not be true. Maybe okay. If you're an abductee, you can try this out, I guess. I read the story about a guy who was out in his lawn and he saw his wife being beamed up to a ship or something, and he yelled out, "Stop or my God will crush your ship." And and they looked at him confused and said, "Well, okay." We then they dropped her. I guess they don't understand what God is or don't understand that whole thing. So I guess if you're a religious person or not, you can try it out. Maybe it'll work.
 
 [00:35:46] Art Bell:  
-Well, and they dropped her. I hope from not too high an altitude.
+Well, and they dropped her, huh?
 
-[00:35:50] Unknown Speaker 2:  
+[00:35:48] Caller 4 (Patrick):  
 Yeah.
+
+[00:35:48] Art Bell:  
+I hope from not too high an altitude.
 
 [00:35:50] Caller 4 (Patrick):  
 Yeah.
 
-[00:35:51] Art Bell:  
-All right. Well, thank you very much. So they just dropped her. Drop her, or we're going to crush that thing. On the international line, you are on the air, Tally Ho.
+[00:35:50] Art Bell:  
+Yeah, well, all right. Well, thank you very much. So they just dropped her. Drop her, or we're going to crush that thing. On the international line, you are on the air, Tally Ho.
 
 [00:36:05] Caller 5:  
-Hello, Art. That was me. I didn't.
+Hello, Art. How did you know it was me?
 
-[00:36:08] Art Bell:  
-I just took a snap. Oh, Tally! Oh, British bit, you see. Yeah, no kidding. Lucky one.
+[00:36:07] Art Bell:  
+I, I didn't. I, I just took a stab.
+
+[00:36:08] Caller 5:  
+Oh, the tally-ho British bit, you see.
+
+[00:36:10] Art Bell:  
+Yeah, no kidding. Lucky one.
 
 [00:36:13] Caller 5:  
 Okay. I was actually thinking maybe it's worth discussing soon.
