@@ -1396,7 +1396,7 @@ Hey, Betsy.
 Hey, I can be a testimony to the radio. My husband's got one.
 
 [01:30:42] Art Bell:  
-The CC radio?
+The CC Radio?
 
 [01:30:43] Caller 18 (Betsy):  
 Yeah.
@@ -1783,7 +1783,7 @@ I know, but right now that's what I was just listening.
 Holy mackerel! We must have unusual conditions tonight. If you're in Modesto and getting 1200, that's awesome.
 
 [01:44:25] Caller 22:  
-Well, I need to get my hands on one of those CC radios.
+Well, I need to get my hands on one of those CC Radios.
 
 [01:44:28] Art Bell:  
 Yes, you do. They are a 50,000-watt Clear Channel station on 1200 in San Antonio, Texas. So that's amazing.

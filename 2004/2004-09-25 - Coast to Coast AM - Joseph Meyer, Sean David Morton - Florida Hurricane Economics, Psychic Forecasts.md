@@ -702,7 +702,7 @@ I'm calling from Middletown, Connecticut.
 Connecticut. All right. Well, we're taking Florida only at the moment. But if you have a real quick comment,
 
 [00:39:01] Caller 13:  
-Okay, quick comment. I got the CC radio that I heard advertised from you.
+Okay, quick comment. I got the CC Radio that I heard advertised from you.
 
 [00:39:06] Art Bell:  
 Yes, sir.

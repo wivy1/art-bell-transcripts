@@ -1822,7 +1822,7 @@ Yeah, they're still sticking up there. Nine peaks, I guess. And actually, they g
 All right, west of the Rockies, you're on the air with John Cogan. Hi.
 
 [02:26:28] Caller 15 (Robert):  
-Yeah, hi. This is Robert in Northern California, I guess, all Northern Bay Area, I guess. I'm listening to Seattle on 1188 on my CC radio with my son Gene.
+Yeah, hi. This is Robert in Northern California, I guess, all Northern Bay Area, I guess. I'm listening to Seattle on 1188 on my CC Radio with my son Gene.
 
 [02:26:39] Art Bell:  
 Seattle would be 1000.
