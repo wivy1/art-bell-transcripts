@@ -512,33 +512,39 @@ Mm-hmm.
 That... the Hale-Bopp fiasco made me livid. It was the wrong way to target something. A professional team of viewers would have known immediately that something was awry. I felt so bad for the instructors at Farsight Institute. I went onto their website and instruct them how to target properly. Target that so-called companion to not assume to simply take a photograph, the one that they had to put a circle. Then this is the actually the very unambiguous way that we can target something. To draw a circle around the photograph of the so-called companion, and call that the target. And if it is not a real thing, and in this case it apparently wasn't, what the remote a professional remote viewer will do is start to download information and write down sketches of somebody sitting in a room somewhere, hunched over a photograph or a light table, instead of being out in space somewhere.
 
 [00:52:40] Art Bell:  
-In other words, you would get the view of somebody committing a fraud
+In other words, you would get the view of somebody committing a fraud.
 
 [00:52:46] Ed Dames:  
-Immediately,
+Immediately.
 
 [00:52:47] Art Bell:  
-And
+Uh-huh.
 
 [00:52:48] Ed Dames:  
-And and the same thing holds for prudence. I mean, all
+And the same thing holds for Prudence. I mean, her...
 
 [00:52:51] Art Bell:  
-Right.
+All right.
 
 Well, I am not saying that Shramek's photograph was a fraud at all, and as a matter of fact, there's quite a bit of evidence that it is what it was. Now, whether it was a star, which astronomers say, or not, I don't know. I have no way of knowing.
 
 [00:53:08] Ed Dames:  
-Well, it is a piece of cake for a Psi Tech team. It's just a piece of cake for Psi Tech to to or any of the people that are trained in the home study course, for goodness sake, to put a circle around a target like that, and they'll be taught how to properly target and cue in in the home study course, and to stay in technical remote viewing structure. That is to go right by the rules, right by the book, and they'll be able to discern exactly what the nature of that target is. What Courtney did was to take. It's essentially he. It's still a tantism. It would be like discovering an airliner, and using it as a snowblower or a ground taxi, never knowing what he could do or knowing how to fly it.
+Well, it is a piece of cake for a Psi Tech team. It's just a piece of cake for Psi Tech to to or any of the people that are trained in the home study course, for goodness sake, to put a circle around a target like that, and they'll be taught how to properly target and cue in in the home study course, and to stay in technical remote viewing structure. That is to go right by the rules, right by the book, and they'll be able to discern exactly what the nature of that target is.
+
+[00:53:39] Art Bell:  
+All right.
+
+[00:53:39] Ed Dames:  
+What Courtney did was to take... It's essentially, he... It's dilettantism. It would be like discovering an airliner, and using it as a snowblower or a ground taxi, never knowing what he could do or knowing how to fly it.
 
 [00:53:55] Art Bell:  
 So, with respect to the remote viewing part of it, Courtney made his error in your view because he abandoned all of the protocols that you taught. Plain and simple.
 
 [00:54:08] Ed Dames:  
-That that's correct. And all
+That's correct. And...
 
 [00:54:10] Art Bell:  
-Right, now let's get down to the harder aspect of it, the one that I have addressed. The photograph that we were given, ostensibly from a top ten university professor, has, to my satisfaction, and almost everybody else, has been shown to have been a fraud, a perpetrated hoax, a fraud taken originally from a photograph posted on the University of Hawaii's website, and it had been there since I think September 1 of '95. And can you? Will you? Would you be willing to remote view? Who committed that fraud? Because right now, if you've read Courtney's statement, and I'm sure you have, he is unwilling to allow us to pursue any of the alleged existing physical evidence.
+All right, now let's get down to the harder aspect of it, the one that I have addressed. The photograph that we were given, ostensibly from a top ten university professor, has, to my satisfaction, and almost everybody else, has been shown to have been a fraud, a perpetrated hoax, a fraud taken originally from a photograph posted on the University of Hawaii's website, and it had been there since I think September 1 of '95. And can you? Will you? Would you be willing to remote view? Who committed that fraud? Because right now, if you've read Courtney's statement, and I'm sure you have, he is unwilling to allow us to pursue any of the alleged existing physical evidence.
 
 [00:55:09] Ed Dames:  
 We'd be perfectly willing to do that, but you have to make a decision what you would like first, Mr. Kramer, or or the perpetrator.
