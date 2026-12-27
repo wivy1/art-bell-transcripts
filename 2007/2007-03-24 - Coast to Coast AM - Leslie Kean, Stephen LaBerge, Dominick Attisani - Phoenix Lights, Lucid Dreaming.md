@@ -546,13 +546,13 @@ You know, it just doesn't make sense. But if you realize you're dreaming while y
 Sure. Before I go there, though, I'd like to ask: Art, you know, during the day, do you ever reflect on the fact that you're awake? I would guess I'm going to put the answer out there that very few of us do.
 
 [00:48:55] Art Bell:  
-I really don't. I mean, I'm very much aware of the fact that I'm awake, but I don't spend time
+I really don't. I mean, I'm very much aware of the fact that I'm awake, but I don't spend time-
 
 [00:49:01] Dominick Attisani:  
-Thinking about it.
+Thinking about it. Right.
 
 [00:49:02] Art Bell:  
-Thinking about it? No.
+Thinking about it. No.
 
 [00:49:03] Dominick Attisani:  
 Yeah. So part of the beginning, I think, of the lucid dreaming exercise or practice is to become aware of what you're doing, whether it be awake or in a dream, and to reflect on it. So, you know, if we don't during the day occasionally step back and say, "Am I awake?" Right? Do that reflective check. It's habitual not to actually say, "You know, am I dreaming?" And is this really a dream? So part of the long-term practice is to do a double take once in a while and make sure that you are where you think you are, because in the dream world, it's exactly the same. It's very hard to discriminate the difference between being awake and being asleep. Now to answer the question that Stephen put out there, why do I like to lucid dream? Well, the first one is for the pure pleasure of it-to be able to do something that I always wanted to do, or do something that I've done again. Sort of like going into the Star Trek holodeck and dialing in just about an experience that I'd like to have.
@@ -765,7 +765,19 @@ Yeah.
 Now, I have interviewed over the years a lot of people on out-of-body experiences, and many of these people, gentlemen, maintain that the experience they have while out of body is real. It's verifiable. It can be proven. They can quote what people said and what, for example, what people were doing. They were able to be in somebody else's bedroom or in the company of somebody else in another house somewhere else, and they could relate what that person was doing, and then later verify that indeed that's what they were doing. Do you both believe that that is actually possible or not?
 
 [01:17:09] Stephen LaBerge:  
-Well, if you put it that way, is it possible? I suppose it's possible, but in most experiences, where most people, for example, in my book, in the lucid dreaming book, I've got a chapter called "Dreaming, Illusion, and Reality." It's available free on the internet if you want to look at it. It describes Karlis Osis's experiments where he had, say, approximately 100 people who claimed to be able to do exactly as he described to leave their bodies and go. Say, all right, come look at what's in the office here? In the right and what happened was that say of the 100 people, yes, we all saw it and reported what they saw, but only maybe two or three of them had a correspondence. That for most of the rest, they thought they were there, but they weren't really. So my interpretation of that is: say, well, it's sometimes a paranormal information transfer occurs in dreams. Somehow, you sometimes people get information about what's going on in a remote location, like remote viewing. Perhaps Dominick can talk about that later. But the what's happening is, in all cases, it's a dream. So it's a dream that may be informed by some extra information or what you believe is going on, it this is a complicated issue. We have laboratory studies showing that you're more likely to have the experience of leaving your body perceptually if you have a wake-initiated dream, which is to say, if your REM sleep is interrupted. So you were briefly awake. You may not know you're awake. People often, I've had the experience myself, the out-of-body experience, and so has Dominick. It feels completely real, and if you don't check the reality fully, you may be confused and say, "This can't be a dream. Dreams aren't real. This was real." Yet when people have lucid dreams, they experience this feels as real as real can be, as anything. What do you say, Dominick?
+Well, if you put it that way, is it possible?
+
+[01:17:12] Art Bell:  
+I do.
+
+[01:17:13] Stephen LaBerge:  
+I suppose it's possible, but in most experiences, where most people, for example, in my book, in the lucid dreaming book, I've got a chapter called "Dreaming, Illusion, and Reality." It's available free on the internet if you want to look at it. It describes Karlis Osis's experiments where he had, say, approximately 100 people who claimed to be able to do exactly as he described to leave their bodies and go. Say, "All right, come look at what's in the office here, in the-"
+
+[01:17:48] Art Bell:  
+Yes.
+
+[01:17:49] Stephen LaBerge:  
+Right? And what happened was that, say, of the 100 people, "Yes, we all saw it," and reported what they saw, but only maybe two or three of them had a correspondence. That for most of the rest, they thought they were there, but they weren't really. So my interpretation of that is: say, well, it's sometimes a paranormal information transfer occurs in dreams. Somehow, you sometimes people get information about what's going on in a remote location, like remote viewing. Perhaps Dominick can talk about that later. But the what's happening is, in all cases, it's a dream. So it's a dream that may be informed by some extra information or what you believe is going on, it this is a complicated issue. We have laboratory studies showing that you're more likely to have the experience of leaving your body perceptually if you have a wake-initiated dream, which is to say, if your REM sleep is interrupted. So you were briefly awake. You may not know you're awake. People often, I've had the experience myself, the out-of-body experience, and so has Dominick. It feels completely real, and if you don't check the reality fully, you may be confused and say, "This can't be a dream. Dreams aren't real. This was real." Yet when people have lucid dreams, they experience this feels as real as real can be, as anything. What do you say, Dominick?
 
 [01:19:18] Dominick Attisani:  
 Yeah, in fact, in some lucid dreams, hard walls are hard, where in other lucid dreams, you can put your hand through them. It really depends upon how much belief you invest in the dreamscape.

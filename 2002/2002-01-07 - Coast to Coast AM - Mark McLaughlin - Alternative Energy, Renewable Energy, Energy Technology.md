@@ -68,7 +68,19 @@ Hi, Art.
 Hello.
 
 [00:22:13] Caller 3 (Lindsay):  
-Hi, I just had a question for you. Well, you had, I guess, like about a week ago, had asked for a couple people to call you. It said my name, Lindsay, in Seattle. Yeah. Did you? Was that? I didn't. I wasn't sure if I heard it right or not.
+Hi, I just had a question for you.
+
+[00:22:16] Art Bell:  
+Yeah.
+
+[00:22:16] Caller 3 (Lindsay):  
+Well, you had, I guess, like about a week ago, had asked for a couple people to call. You had said my name, Lindsay, in Seattle.
+
+[00:22:22] Art Bell:  
+Yeah.
+
+[00:22:22] Caller 3 (Lindsay):  
+Did you? Was that? I didn't. I wasn't sure if I heard it right or not.
 
 [00:22:27] Art Bell:  
 That I was asking for what now?
@@ -89,7 +101,7 @@ I don't know. I read some emails on the air. Maybe it was that.
 Oh, okay. Well, I'd sent you some pictures of UFOs, but I don't know if maybe that was it or not. But.
 
 [00:22:52] Art Bell:  
-Could be a lot of photographs that are really, really interesting. I pass on to my webmaster, and then we decide whether we're going to put them up. So.
+Could be. A lot of photographs that are really, really interesting, I pass on to my webmaster, and then we decide whether we're going to put them up. So.
 
 [00:23:00] Caller 3 (Lindsay):  
 Okay.

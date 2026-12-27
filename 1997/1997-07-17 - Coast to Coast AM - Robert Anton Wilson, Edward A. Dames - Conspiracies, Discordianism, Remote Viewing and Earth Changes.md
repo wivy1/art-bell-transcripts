@@ -1115,7 +1115,13 @@ What are your views on money? You just mentioned money. Ted Turner once said som
 Oh, I don't know. I like money. I think money is wonderful stuff. I'd like to have bags and bags of it.
 
 [01:16:25] Art Bell:  
-Lots of bags of it, huh? Well, do you? Not quite. Okay, East of the Rockies, you're on the air with Robert Anton Wilson. Hi.
+Lots of bags of it, huh? Well, do you?
+
+[01:16:29] Robert Anton Wilson:  
+Not quite.
+
+[01:16:32] Art Bell:  
+Okay, East of the Rockies, you're on the air with Robert Anton Wilson. Hi.
 
 [01:16:35] Caller 14:  
 Hi, Art. I'd like to ask your guest a conspiracy that I firmly believe is backed up with facts is that Pope John Paul the First was murdered by members of the P2 to cover up a huge scandal that is still playing out involving the Vatican Bank, and I believe that the man was poisoned. You know, the Vatican would not allow an autopsy on the body, right? And it was just so sudden, and they had a series of false statements about the man's past health and all kinds of other things.
@@ -2389,13 +2395,13 @@ Well, the machine is actually self-learning and self-replicating using a separat
 Well, 2012 is a particularly interesting year to have come from without risking a paradox. Can you tell us generally what was going on then?
 
 [02:46:13] Caller 26 (Steve):  
-Okay, that's the problem which I'm running into because we're we sent approximately 10 of my colleagues, some scientists, and we were sent back, and we assume that there's five different timelines, which you can be sent back in, was sent in a timeline essentially to research what happened.
+Okay, that's the problem which I'm running into because we sent approximately 10 of my colleagues, some scientists, and we were sent back, and we assume that there's five different timelines, which you can be sent back in, and I was sent in a timeline essentially to research what happened.
 
 [02:46:37] Art Bell:  
 What do you mean what happened?
 
 [02:46:39] Caller 26 (Steve):  
-Well, because the year 2012, something strange happens within the time machine was actually you know operated when it first became operational. Within a month, we were the experimenters to go back, and the problem I ran into when I went to Salt Lake City, I didn't find a single scientist which I knew many of my knew for years. I didn't find my family, and I'm not listed anywhere on the entire birth records of my original birthplace.
+Well, because the year 2012, something strange happens within the time the time machine was actually, you know, operated when it first became operational. Within a month, we were the experimenters to go back, and the problem I ran into when I went to Salt Lake City, I didn't find a single scientist which I knew. Many, many of 'em I knew for years. I didn't find my family, and I'm not listed anywhere on the entire birth records of my original birthplace.
 
 [02:47:13] Art Bell:  
 Oh boy,
@@ -2506,25 +2512,25 @@ That's correct.
 Wrong on that one, but I don't discount everything he says. I mean I don't know if he isn't, however, a real Doctor Doom as the other remote viewers have called him over the years. There is a book out by a James Schnabel on remote viewers, and I don't know if you've heard of the book. It's in paperback form now, and a friend of mine alerted me to this book.
 
 [02:52:31] Art Bell:  
-What's the name of
+What's the name of it?
 
 [02:52:32] Caller 27 (Josie):  
-It? It's I think the name of it is called Remote Viewers, and it's by James Schnabel. S C H N A B E L, I believe is how you spell it.
+It's- I think the name of it is called Remote Viewers, and it's by James Schnabel. S C H N A B E L, I believe is how you spell it.
 
 [02:52:40] Art Bell:  
 Okay.
 
 [02:52:41] Caller 27 (Josie):  
-It's in Barnes and Noble and every bookstore, and they.
+It's in Barnes and Noble and every bookstore, and they-
 
 [02:52:45] Art Bell:  
-I
+I absolutely-
 
 [02:52:46] Caller 27 (Josie):  
-Absolutely
+Ed Dames is criticized by the people.
 
 [02:52:47] Art Bell:  
-Well Ed Dames has been look, look.
+Well, Ed Dames has been- look, look.
 
 [02:52:50] Caller 27 (Josie):  
 Yeah.
