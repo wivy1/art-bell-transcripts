@@ -601,10 +601,22 @@ Well, I know he's got the same name as I do.
 Well, what? Yeah, I understand that, but I mean, in terms of the big guy up there.
 
 [00:46:51] Caller 5:  
-Yeah, he's no-he's not a heavenly father exactly. He's a pretty earthly guy, but very elegant. Very approaches things with aplomb. Elegant,
+Yeah, he's-
+
+[00:46:52] Art Bell:  
+Or, or the-
+
+[00:46:52] Caller 5:  
+No, he's not a heavenly father exactly. He's a pretty earthly guy, but-
+
+[00:46:56] Art Bell:  
+Mm.
+
+[00:46:56] Caller 5:  
+Very elegant. Very approaches things with aplomb.
 
 [00:47:00] Art Bell:  
-Elegant Armani suits, elegant.
+Elegant, elegant? Armani suits elegant?
 
 [00:47:02] Caller 5:  
 Pardon me.
@@ -613,7 +625,7 @@ Pardon me.
 Armani suits type elegant.
 
 [00:47:05] Caller 5:  
-He wears. He wore a suit while he was working.
+He wears. He wore a suit while he was working, yeah.
 
 [00:47:07] Art Bell:  
 Yeah, yeah, yeah.
@@ -1864,7 +1876,13 @@ Well, if it's a general sort of thing.
 Yeah, I just want to say, vote Connor for senior class president, since I'm running, and so I just want to say that to anyone who's listening.
 
 [01:31:42] Art Bell:  
-You called me up to give a plug. You're running for class president. No, I called senior class president, or no, somebody else is.
+You called me up to give a plug. You're running for class president.
+
+[01:31:47] Caller 14 (Connor):  
+No, I called-
+
+[01:31:47] Art Bell:  
+Senior class president, or no, somebody else is.
 
 [01:31:50] Caller 14 (Connor):  
 No, that's me.
@@ -1876,13 +1894,25 @@ That's you.
 Yeah.
 
 [01:31:51] Art Bell:  
-So you called you up to propose the time. You're giving yourself a plug for senior class president on a national radio program.
+So you gi-
+
+[01:31:52] Caller 14 (Connor):  
+I called you up to propose the time travel ques-
+
+[01:31:53] Art Bell:  
+You're giving yourself a plug for senior class president on a national radio program.
 
 [01:31:59] Caller 14 (Connor):  
 Yeah.
 
 [01:32:00] Art Bell:  
-I saw a movie. Did you see that movie about the girl who was running for? I think it was senior class president. Matter of fact, there's a whole movie about it. They were sabotaging each other, and oh, it was vicious.
+I saw a movie. Did you see that movie-
+
+[01:32:02] Caller 14 (Connor):  
+Which one?
+
+[01:32:03] Art Bell:  
+About the girl who was running for? I think it was senior class president. Matter of fact, there's a whole movie about it. They were sabotaging each other, and oh, it was vicious.
 
 [01:32:14] Caller 14 (Connor):  
 No, I don't think I saw that one.
@@ -1891,10 +1921,16 @@ No, I don't think I saw that one.
 Yeah, well, I can't think of the name of it offhand. Somebody will come up with it.
 
 [01:32:19] Caller 14 (Connor):  
-Okay.
+Okay. Well, um-
 
 [01:32:20] Art Bell:  
-Well, you should watch it. It'll help you with tactics. What are you promising? What's your platform?
+You should watch it. It'll help you with tactics.
+
+[01:32:24] Caller 14 (Connor):  
+Well-
+
+[01:32:24] Art Bell:  
+What are you promising? What's your platform?
 
 [01:32:27] Caller 14 (Connor):  
 My platform?
@@ -2272,7 +2308,7 @@ Yeah.
 And one other thing, I thought I'd mention.
 
 [01:45:00] Art Bell:  
-Well, you'll have to hold on, all right?
+All right. Well, you'll have to hold on, all right?
 
 [01:45:01] Caller 16 (Steve):  
 Okay, sure.

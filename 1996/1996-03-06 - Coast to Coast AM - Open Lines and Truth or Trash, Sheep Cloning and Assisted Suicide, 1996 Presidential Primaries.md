@@ -10,7 +10,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 I may play a little Truth or Trash later. I've got a walloping story to start it out. You remember I read you the population figures last night about what's going to happen to the population of the Earth. Mathematical proof, my faxer says. 1996, five billion people. 2030, ten billion. 2045, twenty billion. 2052, forty billion. 2055, eighty billion. Are you feeling crowded? 2057, 160 billion. And 2058, 320 billion. Then he says after that we're looking at the doubling to occur monthly, weekly, daily, hourly, until sometime in 2059 when it reaches infinity with literally trillions of people. Of course, there's no way Earth could ever handle that many. Even an increase to 10 billion by 2029 is enough to wipe the Earth clean of all resources, and even if we stayed at the present 5 billion, we'd still run out of time. This will be occurring in our lifetime. The question is, what would have to happen to stop this out-of-control growth rate? And that introduces my next fax. I'm sorry, this one's email. Hi Art, I was startled to hear the statistics about the trend in population growth. Then Mark called in with a proposed series of methods to decrease the rate of growth, which was not received favorably. Well, yeah, he was going to have more abortions, more homosexual marriages, and little Kevorkian clinics where old people could go to be shredded. Anyway, my faxer goes on, or my emailer. Then I got to thinking: what if the opposite occurred? All of which are possible: no abortions, no birth control of any kind. All homosexuals became heterosexuals and began to have children. Increased tax benefits for children, increased welfare for children, allow priests and nuns to marry and have children, etc., etc., etc. How would that affect the trend? How would that affect the numbers? Thank you for your thought-provoking shows. And now those culminate in the following bit of Ninth Circuit Court of Appeals news. The Ninth is out west. The question, whose life is it anyway? The answer from the Ninth Circuit Court of Appeals yesterday is as follows. Listen very closely. This is going to change the world. Here is their decision. Quote: A competent, terminally ill adult, having lived nearly the full measure of his life, has a strong liberty interest in choosing a dignified and humane death rather than being reduced at the end of his existence to a childlike state of helplessness, diapered, sedated, and incompetent, that, ladies and gentlemen, is a decision which effectively strikes down the Washington law and affirms the Oregon law. You know, Washington passed a law said you can't have assisted suicide. Oregon tried to pass one, says you do. Now, Oregon's law will become law, I guess, and Washington's law will be struck down. Wesley Smith of the Anti-Euthanasia Task Force said, "I think the founding fathers are turning over in their graves tonight." This says the state, in effect, can divide those lives it cares about from those it does not. Remember the Kevorkian clinics with the spiral tower of infinity above them, indicating where you may be going. So that's a real shocker, and I suppose it's going to go to the Supreme Court. But I wonder, on balance, whether you agree or disagree with what they have said. They're basically saying that old people or sick people have choice. Here's that word again: choice. The only difference here is that this may shock you. I agree with them, and I think that any competent, terminally ill adult, right or wrong, should and does have the choice to determine whether they're going to go out with a whimper and a diaper, or in their manner of choosing. I mean, it's a basic thing, you know. Whose life is it anyway, baby? It's yours and it's mine. And there's nobody, nobody, who's going to tell me what I cannot do with my life. If I decide I'm going to end it, I shall do it. That's my decision. It's my life, and as far as I'm concerned, anybody who says it isn't can do some exercises that I won't delineate here. Cloning. God, this is such an interesting story. It's all about cloning, cloning, and I don't know if I've got time to get it on here. So I'll tell you what. I'll just let that stand as a little bit of a teaser because I'm going to talk to you in a moment about cloning, and I'm going to take it all the way out. Well, there's been something that has happened in Scotland. I'll tell you all about it. And then I've got a computer horror story for you. It's, God, I'm going to admit something awful here. Scientists in Scotland have just successfully cloned sheep. Do you know what I mean when I say clone? I mean clone. I mean they are duplicating sheep. I mean exact duplicates, not close, not relatives, not twins, clones. Do you know what that means? That means if you were to yank from this sheep, some sheep DNA, you would see the precise same helix. These aren't clones, folks. These are the same sheep. That's what cloning means. It means turning out exact, precise duplicates. Now let's think about that a little bit. If they can turn out cloned, duplicate sheep, that means the technology to clone human beings is available now. N-O-W. Now. We can clone now. We'll be right back.
 
 [00:20:09] Art Bell:  
-Good morning, everybody. Well, anyway, let me develop this a little further. First of all, this is the truth. They have cloned sheep, exact duplicates, now in Scotland. If that can be done for sheep, it can absolutely be done for human beings. The process of separation, a genetic separation, and then implantation is exactly the same. So, after you ask, should it be done? That's the obvious question. Should things or animals or people, things, but animals or people, be cloned? That's the obvious question. But a deeper question is: Would a clone, say of you or of me, be in itself a separate soul, an actual soul, or would it be a simple shadow of the original soul, without attributes otherwise human, without rights given to any other human? Would a clone be, as we understand it, a human being or simply a mere shadow imitation of the original? How would you treat that? Would you give clones human rights? Could you clone something so that you had available body spare parts? Well, you could, but should you? Lots and lots of good questions attendant with this. Now, I'm going to admit something that has me psychologically crushed. All right, I fancy myself as getting fairly literate in the computer world, and I am not. I took a very nice laptop computer that I have, and I brought it from room A to room B. So as I might hook up now, this is going to get a little deep. The computer users will appreciate it; the others perhaps not. I've got a program called LapLink, and that allows the transmission of data from one computer to another very rapidly. It's very efficient way of doing it. And in order to use this LapLink program, you simply plug in a parallel cable from one computer to the other computer. Easy, right? Should be. On computers, for even those of you that don't know, on the back of computers there are various plugs for a mouse and parallel connectors and serial connectors and modem connectors and. But you see, they very conveniently and logically, make them all a different size so that you cannot plug something into a plug it should not go into. You know, dummy proof. The only problem is I own a scanner, and for some godforsaken reason, the company that made this scanner put in a precise parallel connector. You know, just the same as the one that goes to your printer, for example. To further complicate matters, they power the scanner from the card, which means there is power on the parallel connector. Beginning to get the idea now. So I came in here. I have come to realize, and plugged my portable computer directly into my scanner card, applying God knows how many volts directly into the parallel port, probably frying the card. I thought I fried the disk drive, so I thought you cannot break the broken. So I did something I never should have done. I took my 540 meg teeny weeny disk drive apart, thinking that I might, you know, stumble into a fix. Well, I thought the computer had just fried itself. This morning, I happened to look over and notice my scanner wasn't working, and I looked at the port and I just put my head in my hands, realizing that I had done one of the dumbest things I'd ever done in my whole life. Given the fact that they were idiots to make the make it an exact parallel port, I was an idiot not to look first. So I just sort of, you know, I put my head in my hands and I went, "God punish me."
+Good morning, everybody. Well, anyway, let me develop this a little further. First of all, this is the truth. They have cloned sheep, exact duplicates, now in Scotland. If that can be done for sheep, it can absolutely be done for human beings. The process of separation, a genetic separation, and then implantation is exactly the same. So, after you ask, should it be done? That's the obvious question. Should things or animals or people, not things, but animals or people, be cloned? That's the obvious question. But a deeper question is: Would a clone, say of you or of me, be in itself a separate soul, an actual soul, or would it be a simple shadow of the original soul, without attributes otherwise human, without rights given to any other human? Would a clone be, as we understand it, a human being or simply a mere shadow imitation of the original? How would you treat that? Would you give clones human rights? Could you clone something so that you had available body spare parts? Well, you could, but should you? Lots and lots of good questions attendant with this. Now, I'm going to admit something that has me psychologically crushed. All right, I fancy myself as getting fairly literate in the computer world, and I am not. I took a very nice laptop computer that I have, and I brought it from room A to room B. So as I might hook up now, this is going to get a little deep. The computer users will appreciate it; the others perhaps not. I've got a program called LapLink, and that allows the transmission of data from one computer to another very rapidly. It's very efficient way of doing it. And in order to use this LapLink program, you simply plug in a parallel cable from one computer to the other computer. Easy, right? Should be. On computers, for even those of you that don't know, on the back of computers there are various plugs for a mouse and parallel connectors and serial connectors and modem connectors and. But you see, they very conveniently and logically, make them all a different size so that you cannot plug something into a plug it should not go into. You know, dummy proof. The only problem is I own a scanner, and for some godforsaken reason, the company that made this scanner put in a precise parallel connector. You know, just the same as the one that goes to your printer, for example. To further complicate matters, they power the scanner from the card, which means there is power on the parallel connector. Beginning to get the idea now. So I came in here. I have come to realize, and plugged my portable computer directly into my scanner card, applying God knows how many volts directly into the parallel port, probably frying the card. I thought I fried the disk drive, so I thought you cannot break the broken. So I did something I never should have done. I took my 540 meg teeny weeny disk drive apart, thinking that I might, you know, stumble into a fix. Well, I thought the computer had just fried itself. This morning, I happened to look over and notice my scanner wasn't working, and I looked at the port and I just put my head in my hands, realizing that I had done one of the dumbest things I'd ever done in my whole life. Given the fact that they were idiots to make the make it an exact parallel port, I was an idiot not to look first. So I just sort of, you know, I put my head in my hands and I went, "God punish me."
 
 [00:25:09] Art Bell:  
 Oh, one of those days, folks. So anyway, there's lots of good stuff to talk about, and actually, I'm fairly well tempted. I've got a letter here from an immigrant. I want to read you. It's a long letter, but God, it's good. And I've got an item sent to me, and I think I may do Truth or Trash here at the top of the hour. If you've never played that, you're in for a lot of fun. I may do it; depends on my mood. We'll see how it goes here. Here are the numbers. Let us begin. Open line, unscreened, strange talk radio. That's what we do here. First-time callers to the program who are willing to venture forth. Area code 702-727-1222. 702-727-1222. The wildcard lines are area code 702-727-1295. 702-727-1295. West of the Rockies and toll-free it is at 1-800-618-8255. If you're east of the Rockies, way back there, the number is 1-800-825-5033. 1-800-825-5033. So that's the name of that tune, and here we go to the first-time caller line. You're on the air. Hello.
@@ -199,25 +199,13 @@ Yes, Art. Okay, Pahrump, Nevada. This is Wayne from San Jose, California.
 All right, Wayne.
 
 [00:33:38] Caller 4 (Wayne):  
-Okay, I know how far our voices can go and will go, but I do believe Buchanan does have the right idea. But I don't think he's going to make it. I'm very hopeful for the condition of what he's going for, but there is so much holding him back, like a little bit of.
+Okay, I know how far our voices can go and will go, but I do believe Buchanan does have the right idea. But I don't think he's going to make it. I'm very hopeful for the condition of what he's going for, but there is so much holding him back, like a little bit of-
 
 [00:34:01] Art Bell:  
-Well, how about like losing all the primaries? Yeah,
+Well, how about like losing all the primaries? I mean, that holds him back.
 
 [00:34:05] Caller 4 (Wayne):  
-Losing
-
-[00:34:05] Art Bell:  
-Losing a
-
-[00:34:06] Caller 4 (Wayne):  
-Lot of primaries. Okay,
-
-[00:34:08] Art Bell:  
-I can't believe
-
-[00:34:08] Caller 4 (Wayne):  
-You. It's sound different on the telephone than you do in the air.
+Yeah, like losing- losing- losing a lot of primaries. Okay, I can't believe you sound different on the telephone than you do in the air.
 
 [00:34:11] Art Bell:  
 Really? Yes. Nobody ever says that.
@@ -1132,7 +1120,7 @@ There are,
 And it's nice to have a format.
 
 [01:15:33] Art Bell:  
-And this is the home for them, ma'am. Thank you very much for the call. The strange, the unusual, the bizarre, the different-this is definitely the home for it. And I don't mind, as I keep saying, there really is an awful lot more to life than politics. And I now, every now and then, I just sort of get up here with politics. I mean, I could do it, you know, I can. And but I just-I don't know. I get excited about it when something exciting happens. But right now, all I see ahead is Dole, Dole, Dole, Dole. Far as the eye can see, it's Dole, and I am uninspired. I go back to my famous favorite statement made by a little CNN gal the other night: voting for Bob Dole, kind of like kissing your sister. Nobody's doing it with much passion, but they are doing it. "Art, could this cloning thing be the abomination that causes desolation? Think about it. Could a soulless being created by humans actually become the anti-human or anti-Christ? Sounds like a very bad B movie, don't you think?" Vicky in Farmington, New Mexico. Vicky, life in the modern U.S. of A. is kind of like a bad B movie. Many days, of the Rockies, you're on the air. Hello.
+And this is the home for them, ma'am. Thank you very much for the call. The strange, the unusual, the bizarre, the different-this is definitely the home for it. And I don't mind, as I keep saying, there really is an awful lot more to life than politics. And I now, every now and then, I just sort of get up here with politics. I mean, I could do it, you know, I can. And but I just-I don't know. I get excited about it when something exciting happens. But right now, all I see ahead is Dole, Dole, Dole, Dole. Far as the eye can see, it's Dole, and I am uninspired. I go back to my ever-famous favorite statement made by a little CNN gal the other night: voting for Bob Dole, kind of like kissing your sister. Nobody's doing it with much passion, but they are doing it. "Art, could this cloning thing be the abomination that causes desolation? Think about it. Could a soulless being created by humans actually become the anti-human or anti-Christ? Sounds like a very bad B movie, don't you think?" Vicky in Farmington, New Mexico. Vicky, life in the modern U.S. of A. is kind of like a bad B movie. Many days. East of the Rockies, you're on the air. Hello.
 
 [01:17:10] Caller 18 (Jack):  
 Yes, it's Jack in Charleston, South Carolina.
@@ -1945,22 +1933,52 @@ And simultaneously, unbeknownst to me, there was another man who worked for the 
 Yes.
 
 [01:55:25] Caller 43 (Dolores):  
-He was murdered. I started getting strange calls and visitors. Yes. And the police came into my house in April of 1985, and they confiscated every written scrap of paper they could find in my house.
+He was murdered. I started getting strange calls and visitors.
+
+[01:55:31] Art Bell:  
+Yes.
+
+[01:55:32] Caller 43 (Dolores):  
+And the police came into my house in April of 1985.
+
+[01:55:38] Art Bell:  
+Yes.
+
+[01:55:38] Caller 43 (Dolores):  
+And they confiscated every written scrap of paper they could find in my house.
 
 [01:55:41] Art Bell:  
 Oh my gosh.
 
 [01:55:42] Caller 43 (Dolores):  
-Are typed and they carried it out. They took all then three of my children away.
+Or typed, and they carried it out. They took all then three of my children away.
 
 [01:55:52] Art Bell:  
 They took your children.
 
 [01:55:53] Caller 43 (Dolores):  
-Yes. And we were not allowed to see them for 110 days.
+Yes. And-
+
+[01:55:57] Art Bell:  
+So-
+
+[01:55:57] Caller 43 (Dolores):  
+We weren't- not allowed to see them for 110 days.
 
 [01:55:59] Art Bell:  
-110. Wait a minute! Wait a minute! Wait a minute! This requires a little explanation, Dolores. On what basis did they say they were taking your children?
+110-
+
+[01:56:01] Caller 43 (Dolores):  
+We- We finally got-
+
+[01:56:02] Art Bell:  
+Wait a minute! Wait a minute! Wait a minute! This requires a little explanation, Dolores.
+
+[01:56:05] Caller 43 (Dolores):  
+Yes.
+
+[01:56:05] Art Bell:  
+On what basis did they say they were taking your children?
 
 [01:56:07] Caller 43 (Dolores):  
 They charged us with medical neglect.
@@ -1969,10 +1987,10 @@ They charged us with medical neglect.
 Medical neglect.
 
 [01:56:10] Caller 43 (Dolores):  
-Which was a very vague law, and we went and they.
+Which was a very vague law, and we went and they-
 
 [01:56:13] Art Bell:  
-Good.
+Good heavens.
 
 [01:56:14] Caller 43 (Dolores):  
 They had no law in Oregon where you cannot you cannot force them to take you to court. The agency had to introduce anything into juvenile court.
@@ -2326,7 +2344,19 @@ My name's Todd.
 Todd. All right.
 
 [02:08:07] Caller 53 (Todd):  
-Let's see. About two years ago. Well, it was right during the Nicole Brown Simpson trial thing. Me and a bunch of buddies were camping in one of the most remote places in Oregon, up there, Three Sisters Wilderness, Metolius River area. Okay. Let me see. How do I start? Well, okay. You got to take four-wheel drives to get up there. The roads really ready. It's about 30 miles of ready roads. Takes about two hours to get up to where we go.
+Let's see. About two years ago. Well, it was right during the Nicole Brown Simpson trial thing. Me and a bunch of buddies were camping in one of the most remote places in Oregon, up there, Three Sisters Wilderness, Metolius River area.
+
+[02:08:20] Art Bell:  
+Okay.
+
+[02:08:22] Caller 53 (Todd):  
+Let me see. How do I start? Well, okay. You got to take four-wheel drives to get up there.
+
+[02:08:25] Art Bell:  
+Okay.
+
+[02:08:26] Caller 53 (Todd):  
+The roads really ready. It's about 30 miles of ready roads. Takes about two hours to get up to where we go.
 
 [02:08:32] Art Bell:  
 Right.
@@ -2485,10 +2515,10 @@ Yeah.
 That's disgusting. What did you do with it?
 
 [02:14:24] Caller 57 (Owen):  
-We threw it back in the lake. We're
+We threw it back in the lake. We were so scared.
 
 [02:14:27] Art Bell:  
-So. Well, you know, you'd have to wonder about that. I mean, would that be the right thing to do, or could you're throwing that two-tailed fish back in the lake, possibly have caused or allowed it to multiply, causing more two-tailed fish and genetic change forever? Have you ever wondered about that?
+Well, you know, you'd have to wonder about that. I mean, would that be the right thing to do, or could you're throwing that two-tailed fish back in the lake, possibly have caused or allowed it to multiply, causing more two-tailed fish and genetic change forever? Have you ever wondered about that?
 
 [02:14:48] Caller 57 (Owen):  
 Well, I don't know. We never fished on that lake again. I'll tell you, we got off that lake mighty quick.
