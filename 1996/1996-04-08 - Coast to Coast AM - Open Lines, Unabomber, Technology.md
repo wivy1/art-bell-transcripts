@@ -1834,7 +1834,13 @@ Because there are times when I don't want to have anything to do with people, an
 So maybe you're the free woman of the desert.
 
 [01:58:56] Caller 22 (D):  
-Well, in some instances, but I think a lot of people at times feel that way. They, we work so hard to build a life. We go to school. Yes, I know. We go to college, and we, other people go to the military, and you know we do things in life that we have to do to advance ourselves to the future. But sometimes when we get there, it's like, why did we come?
+Well, in some instances, but I think a lot of people at times feel that way. They, we work so hard to build a life. We go to school.
+
+[01:59:09] Art Bell:  
+Yes, I know.
+
+[01:59:09] Caller 22 (D):  
+We go to college, and we, other people go to the military, and you know we do things in life that we have to do to advance ourselves to the future. But sometimes when we get there, it's like, why did we come?
 
 Why did we come this far?
 
@@ -1842,7 +1848,13 @@ Why did we come this far?
 All right, no, you're absolutely right. And what I said, I sort of stand by, and that is that technology makes it possible for us to not interact, or to have the choice to not interact with people one to one, face to face. There was a time in this country where if you wanted the latest rumor, you had to go to the barber shop. At the very least, you had to hang over your fence and talk to your next door neighbor. Now, the latest news, the latest rumors, the latest everything can come to you at the speed of light, right into your own home, in one of zillions of ways: interactive cable, computers, you name it. And the information is just like that if you want it, and it enables you to do everything you want without moving, without interacting socially. So think about that a little bit. It's true. First-time caller line, you're on the air.
 
 [02:00:37] Caller 23:  
-Oh my goodness! Hi. Hi. Greetz ninety ninth. How are you doing?
+Oh my goodness! Hi.
+
+[02:00:39] Art Bell:  
+Hi.
+
+[02:00:39] Caller 23:  
+Greetz ninety ninth. How are you doing?
 
 [02:00:41] Art Bell:  
 Ah, very well, thank you.
@@ -1862,8 +1874,11 @@ Well, then you're not allowed to use this line, I'm afraid.
 [02:00:51] Caller 23:  
 Now what? Wait, wait, before you cut up.
 
-[02:00:53] Art Bell:  
-Call toll free 1-800-618-8255. Now, now you just hit a bunch of touch tones, and I can't let you do that. Well, now he hung up. You can't hit touch tones when you're on the air. Not allowed. West of the Rockies, you're on the air. Hello.
+[02:00:53] Unknown Speaker 1 (recording):  
+Call toll free 1-800-618-8255.
+
+[02:00:59] Art Bell:  
+Now, now you just hit a bunch of touch tones, and I can't let you do that. Well, now he hung up. You can't hit touch tones when you're on the air. Not allowed. West of the Rockies, you're on the air. Hello.
 
 [02:01:10] Caller 24 (Italian Stallion):  
 Hey, Art. This is the Italian Stallion. Long time no hear from you.

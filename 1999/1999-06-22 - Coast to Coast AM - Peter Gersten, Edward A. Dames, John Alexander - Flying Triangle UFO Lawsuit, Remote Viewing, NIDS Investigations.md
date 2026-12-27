@@ -889,7 +889,7 @@ Well, I'm sorry to say you got the main part of it right. He is obviously-
 [00:52:38] Edward A. Dames:  
 Well, we better be right when we tell Pat, for instance, the Clifton girl.
 
-[00:52:44] Art Bell:  
+[00:52:44] Unknown Speaker 2 (recording):  
 West of the Rockies, call toll free 1-800-618-8255.
 
 [00:52:49] Edward A. Dames:  
@@ -908,7 +908,7 @@ Yeah, there was an arrest made then?
 Yes, there was.
 
 [00:53:34] Art Bell:  
-Oh, okay.
+Oh, okay. I was-
 
 [00:53:35] Edward A. Dames:  
 So we had faxed-

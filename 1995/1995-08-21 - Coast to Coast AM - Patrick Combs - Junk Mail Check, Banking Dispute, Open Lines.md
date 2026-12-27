@@ -2489,10 +2489,7 @@ Hello.
 Hello.
 
 [02:39:29] Caller 27:  
-Sir, let
-
-[02:39:32] Caller 27:  
-Me ask. I'm not even sure I have the right number.
+Sir, let me ask. I'm not even sure I have the right number.
 
 [02:39:34] Art Bell:  
 Wait, but you might not. Who are you trying to reach?
@@ -2501,7 +2498,13 @@ Wait, but you might not. Who are you trying to reach?
 I'm trying to reach Art Bell.
 
 [02:39:37] Art Bell:  
-Well, you've got the right number. Then you're on the air. See.
+Well, you've got the right number then. You're on the air.
+
+[02:39:39] Caller 27:  
+Okay, good.
+
+[02:39:40] Art Bell:  
+See.
 
 [02:39:41] Caller 27:  
 Question: Did you hear the the deal? Let me turn this lower. Did you hear the deal about the James Norman?
@@ -2530,11 +2533,11 @@ Right.
 [02:40:06] Caller 27:  
 False.
 
-[02:40:07] Art Bell:  
+[02:40:07] Unknown Speaker 7 (recording):  
 Call toll free 1-800-618-8255.
 
 [02:40:12] Art Bell:  
-Yeah, I know. I I am aware of.
+Yeah, I know. I am aware of-
 
 [02:40:14] Caller 27:  
 You aware of this?
