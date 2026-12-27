@@ -635,7 +635,7 @@ And we've tried to get information out of Peterson Air Force Base, both the Spac
 That's very disappointing. And yet, I guess I understand that if something big was going on, they wouldn't want to panic anybody, whether it was strategic or something apparently from space. They wouldn't want to panic anybody, so they would tell us some sort of little cover story, much like the one we're hearing right now about domestic terrorism. Is just very hard to buy, where in Cheyenne Mountain and NORAD are concerned. All right, Peter, hold on, and we'll be right back to you. So a lot of high strangeness tonight that may turn out to be explained very easily, but at this moment the answer is not. I'm Art Bell.
 
 [01:01:58] Art Bell:  
-Good morning, everybody. I'm Art Bell. My guest is Peter Davenport, and we are talking about the alert at Cheyenne Mountain NORAD. We're talking about an object imaged by a GOES nine satellite. That those images, plural, are on my website. One analog and one infrared. Take a look and let us know what you think. Said to be at the tropospheric level, 5 to 10 or 11 miles above ground, or in this case, water, off the coast of San Francisco. On the west coast, we've had many, many reports of increased military activity. This is in concert again with an alert at Cheyenne Mountain. For unknown reasons, they're talking about a terrorist. It doesn't make sense. Cheyenne is hardened against a nuclear attack. Why would they be concerned about a terrorist with an A ten or a truck bomb or anything else? Just thought. Back now to Peter Davenport at the UFO Reporting Center in Seattle, and Peter. Before I forget it, would you give out your number?
+Good morning, everybody. I'm Art Bell. My guest is Peter Davenport, and we are talking about the alert at Cheyenne Mountain NORAD. We're talking about an object imaged by a GOES nine satellite. That those images, plural, are on my website. One analog and one infrared. Take a look and let us know what you think. Said to be at the tropospheric level, 5 to 10 or 11 miles above ground, or in this case, water, off the coast of San Francisco. On the west coast, we've had many, many reports of increased military activity. This is in concert again with an alert at Cheyenne Mountain. For unknown reasons, they're talking about a terrorist. It doesn't make sense. Cheyenne is hardened against a nuclear attack. Why would they be concerned about a terrorist with an A-10 or a truck bomb or anything else? Just a thought. Back now to Peter Davenport at the UFO Reporting Center in Seattle, and Peter. Before I forget it, would you give out your number?
 
 [01:03:26] Peter Davenport:  
 You bet. Also, I'd like to give out our website address if I could, please.
@@ -716,16 +716,13 @@ Hi, this is Bryan Smeathers, General Manager
 WMTA, our affiliate there.
 
 [01:06:36] Caller 8 (Bryan Smeathers):  
-And Bill and I have been on the internet tonight. He just sent me an email concerning the Cheyenne Mountain and Peterson Air Force Base, which is a Space Command. The theory out there is, and I'll forward the email to you. All
+And Bill and I have been on the internet tonight. He just sent me an email concerning the Cheyenne Mountain and Peterson Air Force Base, which is a Space Command. The theory out there is, and I'll forward the email to you.
 
-[01:06:54] Unknown Speaker 1:  
-Right,
-
-[01:06:55] Art Bell:  
-All right, please. But
+[01:06:54] Art Bell:  
+All right. All right, please.
 
 [01:06:55] Caller 8 (Bryan Smeathers):  
-For brevity here, the theory is right now that the security increase, which now prohibits all civilian and military tours and visits to Cheyenne Mountain and Peterson Air Force Base, Space Command, requires 100% photo ID personal verification to staff identity before entry. May be due to recognition that Button, referring to the pilot of the A10, might have dropped his bombs to lighten the A10 and extend its range into southern Wyoming or eastern Utah, where he had some quote prearranged and quote landing spot set up. This from today's Denver Post, and that's from Bill Settlemyer over via
+But for brevity here, the theory is right now that the security increase, which now prohibits all civilian and military tours and visits to Cheyenne Mountain and Peterson Air Force Base, Space Command, requires 100% photo ID personal verification to staff identity before entry. May be due to recognition that Button, referring to the pilot of the A-10, might have dropped his bombs to lighten the A-10 and extend its range into southern Wyoming or eastern Utah, where he had some, quote, prearranged, end quote, landing spot set up. This from today's Denver Post, and that's from Bill Settlemyer over via
 
 [01:07:45] Art Bell:  
 Bill Settlemyer is at NSN, which is the company that uplinks My Signal. by the way, folks. So, he's a credible source. Boy, I really want to thank you, and I'll look forward to that email being forwarded.
@@ -734,19 +731,19 @@ Bill Settlemyer is at NSN, which is the company that uplinks My Signal. by the w
 Okay, Art, it'll be there shortly.
 
 [01:08:01] Art Bell:  
-Thank you, my friend. Take care. All right, bye
+Thank you, my friend. Take care.
 
 [01:08:02] Caller 8 (Bryan Smeathers):  
-Bye.
+All right, bye-bye.
 
 [01:08:03] Art Bell:  
 All right, stranger and stranger, huh?
 
-[01:08:07] Unknown Speaker 2:  
-Yeah,
+[01:08:07] Peter Davenport:  
+Yeah. Certainly is.
 
 [01:08:08] Art Bell:  
-That is. I I just I don't get this, Peter. One incident after another. It seems west of the Rockies. You're on the air with Peter Davenport. Hi.
+I just, I don't get this, Peter. One incident after another. It seems west of the Rockies. You're on the air with Peter Davenport. Hi.
 
 [01:08:18] Caller 9 (Steve):  
 Hi, Art. This is Steve in Riverside, California.
@@ -793,14 +790,14 @@ They were coming in and parking.
 [01:11:01] Art Bell:  
 I've got you. All right. Thank you. Thank you very much. First-time caller line, you're on the air with Peter Davenport and Art Bell.
 
-[01:11:10] Unknown Speaker 3:  
+[01:11:10] Caller 10:  
 Hey.
 
-[01:11:11] Unknown Speaker 4:  
-Hello.
+[01:11:11] Art Bell:  
+Hello. Hello?
 
 [01:11:12] Caller 10:  
-Hello.
+Hello?
 
 [01:11:12] Art Bell:  
 Yes, sir.
@@ -1127,16 +1124,13 @@ Yeah.
 Peter, we've got to go. Thank you, my friend, and we will talk to you as the occasion arises.
 
 [01:22:11] Peter Davenport:  
-Been delightful. Thank you.
+It's been delightful. Thank you, Art.
 
 [01:22:13] Art Bell:  
 Take care.
 
-[01:22:21] Unknown Speaker 5:  
-Now
-
 [01:22:54] Art Bell:  
-It is indeed a night of high strangeness. There are reports of lights being seen. There are military photographs of objects, impossibly large, off the coast of California. Reports of military activity. NORAD is on alert, ostensibly because of a terrorist threat. It is most widely thought, which seems not a satisfactory explanation for why NORAD and Cheyenne Mountain, hardened to be able to take a direct nuclear hit, would be concerned about, let us say, a stray A-10, or even a person with a bomb in a truck. So we're thoughtful on these matters. If you want to see the photographs in question that we've been discussing with Peter Davenport, they're on my website at www.artbell.com. These photographs were not taken by an amateur, but rather by the Goz9 satellite. Very briefly, just before I bring Ed Dames, Major Ed Dames, on from PSI TECH, you weren't expecting that, were you? Hi, Art. As you know, they have sealed the mountain here in Colorado, and the military is on full alert here. I live just a few blocks from Buckley Air Base here in the Denver suburb of Aurora. Buckley is the home of the Second Division Space Warning Center, the receiving and tracking station for NORAD. I am an avid military air monitor and have been monitoring Buckley most of the day. While Buckley is normally an active base, the military air traffic in and out of here today has been nearly nonstop. A friend advised me that he heard on G. Gordon Liddy's show that they were flying a special radar system into Buckley today. While you can't get real close to Buckley, you don't really need to be, as you can see it from about 30 miles away. The mountain, as we call it here in Colorado, is normally open, and once you pass the guard station, you could drive right into the mountain to the blast door. Once it is sealed, nobody gets in or out. So that's from Michael Michael Kirda, who is the Colorado MUFON state director. Now, a bit of a surprise for you. Here from California is Major Ed Dames. A side text, Ed Dames, a remote viewer, and I think most of you should be familiar with him and his work. Major Dames, welcome to the program.
+It is indeed a night of high strangeness. There are reports of lights being seen. There are military photographs of objects, impossibly large, off the coast of California. Reports of military activity. NORAD is on alert, ostensibly because of a terrorist threat. It is most widely thought, which seems not a satisfactory explanation for why NORAD and Cheyenne Mountain, hardened to be able to take a direct nuclear hit, would be concerned about, let us say, a stray A-10, or even a person with a bomb in a truck. So we're thoughtful on these matters. If you want to see the photographs in question that we've been discussing with Peter Davenport, they're on my website at www.artbell.com. These photographs were not taken by an amateur, but rather by the GOES-9 satellite. Very briefly, just before I bring Ed Dames, Major Ed Dames, on from PSI TECH, you weren't expecting that, were you? Hi, Art. As you know, they have sealed the mountain here in Colorado, and the military is on full alert here. I live just a few blocks from Buckley Air Base here in the Denver suburb of Aurora. Buckley is the home of the Second Division Space Warning Center, the receiving and tracking station for NORAD. I am an avid military air monitor and have been monitoring Buckley most of the day. While Buckley is normally an active base, the military air traffic in and out of here today has been nearly nonstop. A friend advised me that he heard on G. Gordon Liddy's show that they were flying a special radar system into Buckley today. While you can't get real close to Buckley, you don't really need to be, as you can see it from about 30 miles away. The mountain, as we call it here in Colorado, is normally open, and once you pass the guard station, you could drive right into the mountain to the blast door. Once it is sealed, nobody gets in or out. So that's from Michael Michael Kirda, who is the Colorado MUFON state director. Now, a bit of a surprise for you. Here from California is Major Ed Dames. PSI TECH's Ed Dames, a remote viewer, and I think most of you should be familiar with him and his work. Major Dames, welcome to the program.
 
 [01:26:07] Edward A. Dames:  
 Good evening, Art.
@@ -1244,16 +1238,19 @@ All right. In behalf of some people who have ordered your PSI TECH training tape
 Yes, certainly. They are about three and a half weeks behind schedule because of some editing glitches, and we're working fast and furious on those now to fix that. So my apologies for the tardiness of the delivery.
 
 [01:34:37] Art Bell:  
-All right. So the answer is they're going out about three and one half weeks from now, or you're just three.
+All right. So the answer is they're going out about three and one half weeks from now, or you're just three and a half-
 
-[01:34:42] Unknown Speaker 6:  
-One,
-
-[01:34:43] Edward A. Dames:  
-The first of May is the delivery date for the introductory tape.
+[01:34:42] Edward A. Dames:  
+One, the first of May is the delivery date for the introductory tape.
 
 [01:34:47] Art Bell:  
-First of May. That's about two weeks.
+First of May.
+
+[01:34:48] Edward A. Dames:  
+Mm-hmm.
+
+[01:34:48] Art Bell:  
+That's about two weeks.
 
 [01:34:49] Edward A. Dames:  
 Yes.
@@ -1351,14 +1348,11 @@ I think so.
 [01:40:38] Art Bell:  
 All right, Ed. Thank you very much for coming on the show this morning.
 
-[01:40:41] Unknown Speaker 7:  
-Okay,
-
 [01:40:41] Edward A. Dames:  
-I hope I've been of some help.
+Okay, I hope I've been of some help.
 
 [01:40:43] Art Bell:  
-Thank you very much. Take care. It is a night of great mystery and concern. Why? we have been? Are we under an alert status for? Well, now in excess, I know personally of 12 hours when they began announcing it. About this time, actually on CNN.
+Thank you very much. Take care. It is a night of great mystery and concern. Why, oh why, would we have been on- are we under an alert status for, well, now in excess, I know personally, of 12 hours, when they began announcing it about this time, actually, on CNN?
 
 [01:41:50] Art Bell:  
 In a moment, the Assistant State Director for MUFON in Arizona, Bill Hamilton. He's the guy who got the good footage of the stuff going on over Arizona. You know, all those flares. Bill Hamilton coming up in a moment. Who just sent me a fax which says we have had sightings south of here near Chandler and College. I think it's C O L L I D G E College on the night of April 14th. There was a sighting in Tucson, April 12th, a UFO chased by jets going west. Last night at about nine thirty, there was a sighting over South Mountain in Phoenix. We've had reports in Arizona of stepped up military activity and military alerts. Don't know why. The sighting reports have been coming in nearly every night since last weekend. Bill Hamilton, he'll be here in a moment. Here from Phoenix, Arizona, is Bill Hamilton. And Bill, I had a caller a little while ago, who said, "You know this whole UFO thing. How come UFOs are never seen over urban areas?" I assume that you would argue with that.
@@ -1541,13 +1535,16 @@ Now I'm not sure.
 That contradicts what eyewitnesses say they are seeing.
 
 [01:57:05] Art Bell:  
-It also makes me a little angry. You mean if there was an invasion of our airspace in Arizona by an unknown object, they wouldn't send up an interceptor because it was nighttime?
+It also makes me a little angry. You mean if there was an invasion of our airspace in Arizona
 
-[01:57:17] Unknown Speaker 8:  
-Well,
+[01:57:11] Bill Hamilton:  
+Yes.
 
-[01:57:19] Bill Hamilton:  
-You have to remember that primarily Luke Air Force Base is a training base for F sixteen pilots, and now whether they have some kind of tactical crew out there or not.
+[01:57:11] Art Bell:  
+by an unknown object, they wouldn't send up an interceptor because it was nighttime?
+
+[01:57:17] Bill Hamilton:  
+Well, you have to remember that primarily Luke Air Force Base is a training base for F-16 pilots, and now whether they have some kind of tactical crew out there or not.
 
 [01:57:31] Art Bell:  
 Well, sure, but it wouldn't be the only base capable of responding to an object that they could not identify.
@@ -1735,7 +1732,13 @@ It's a good point. Although I'm not real crazy about this NORAD lockdown.
 Yeah, well, neither am I. And of course, we can guess all night long. We're really not going to know.
 
 [02:09:14] Art Bell:  
-And that's exactly what we're going to be doing: guessing all night long, missing a ten sightings everywhere, NORAD locking down. It's not good. No, I hope. All right, thank you very much for the call. I hope it's good, but I rather think that it is not. The sightings so far, no big deal. Of course, we're just people who see things in the sky. We are not NORAD. Now, NORAD may be reacting in a very different way with very much different information than we are privy to. But the caller is right, and I want to caution you all. What you're going to hear, other than what I've had in terms of hard information this morning, and I've reached out to get as much as I could. The rest of it is going to be speculation, and there's really nothing else one can do. East of the Rockies, you are on the air. Good morning.
+And that's exactly what we're going to be doing: guessing all night long. Missing A-10, sightings everywhere, NORAD locking down. It's not good.
+
+[02:09:25] Caller 18:  
+No.
+
+[02:09:26] Art Bell:  
+I hope. All right, thank you very much for the call. I hope it's good, but I rather think that it is not. The sightings so far, no big deal. Of course, we're just people who see things in the sky. We are not NORAD. Now, NORAD may be reacting in a very different way with very much different information than we are privy to. But the caller is right, and I want to caution you all. What you're going to hear, other than what I've had in terms of hard information this morning, and I've reached out to get as much as I could. The rest of it is going to be speculation, and there's really nothing else one can do. East of the Rockies, you are on the air. Good morning.
 
 [02:10:15] Caller 19:  
 Hey, Art. Can you hear me very well?
@@ -1756,7 +1759,31 @@ My wife's brother is not in the service, but he's been with the government for a
 Yes,
 
 [02:10:52] Caller 19:  
-And he basically said, "Take mom and the rest of the family and get out of Louisville for this weekend." I don't know whether you realize or not, but Louisville has a derby festival this weekend. A what? It's a Kentucky Derby coming up in May. Right. We have a derby festival this weekend, and every year we have the biggest fireworks show in the country, and that's coming up this on the nineteenth, coincidentally. Also this year, we're having the biggest air show in history on Saturday the nineteenth. Now, what is very odd is with this, ATN been missing, and we're having an air show. You know, what's to say this thing can't just come by, and people think we're gonna we're gonna draw well over a million people within a 3-mile radius.
+And he basically said, "Take mom and the rest of the family and get out of Louisville for this weekend." I don't know whether you realize or not, but Louisville has a derby festival this weekend.
+
+[02:11:04] Art Bell:  
+A what?
+
+[02:11:05] Caller 19:  
+It's a Kentucky Derby
+
+[02:11:07] Art Bell:  
+Right.
+
+[02:11:07] Caller 19:  
+coming up in May.
+
+[02:11:08] Art Bell:  
+Right.
+
+[02:11:09] Caller 19:  
+We have a derby festival this weekend, and every year we have the biggest fireworks show in the country, and that's coming up this on the nineteenth, coincidentally. Also this year, we're having the biggest air show in history on Saturday the nineteenth.
+
+[02:11:24] Art Bell:  
+Uh-huh.
+
+[02:11:24] Caller 19:  
+Now, what is very odd is with this A-10 been missing, and we're having an air show. You know, what's to say this thing can't just come by, and people think we're gonna we're gonna draw well over a million people within a 3-mile radius.
 
 [02:11:39] Art Bell:  
 Yeah,
