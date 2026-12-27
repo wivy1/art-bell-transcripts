@@ -659,7 +659,7 @@ It sat literally on top of a rocket. They would blast it off. That was the space
 Gotcha.
 
 [00:54:18] James McCanney:  
-And it would fly back in to the atmosphere, and so they had their first woman cosmonaut was 1962, and so they had a space program where they were launching literally daily from their two big launch sites out in the middle of the steppes.
+And it would fly back into the atmosphere, and so they had their first woman cosmonaut was 1962, and so they had a space program where they were launching literally daily from their two big launch sites out in the middle of the steppes.
 
 [00:54:38] Art Bell:  
 Daily, huh? Wow.

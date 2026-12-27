@@ -834,7 +834,7 @@ I think that's my worry too. I think it is possible to do all of this and it all
 Quite right.
 
 [01:17:44] Peter Cochrane:  
-And you know the I always look at my passport and feel that the photograph in my passport is of someone else. It definitely doesn't look like me. It's a very poor representation of me, and yet a very simple thing to do, and indeed I travel into the United States a lot. And for those people who are listening who do not travel in and out of the United States, you now have your fingerprints taken, and your face is recorded by camera as you go in to the United States.
+And you know the I always look at my passport and feel that the photograph in my passport is of someone else. It definitely doesn't look like me. It's a very poor representation of me, and yet a very simple thing to do, and indeed I travel into the United States a lot. And for those people who are listening who do not travel in and out of the United States, you now have your fingerprints taken, and your face is recorded by camera as you go into the United States.
 
 [01:18:16] Art Bell:  
 No kidding, they're now fingerprinting?

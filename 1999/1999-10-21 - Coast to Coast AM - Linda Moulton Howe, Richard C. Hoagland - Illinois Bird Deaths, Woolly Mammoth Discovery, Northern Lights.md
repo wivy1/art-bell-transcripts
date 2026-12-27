@@ -380,7 +380,7 @@ With the red carpet all the way up.
 Yes.
 
 [00:23:07] Richard C. Hoagland:  
-The President of the United States, the eight hundred pound gorilla of the free world, turns majestically, walks back down hall. The C-SPAN camera pans out to give us this beautiful framed shot. He then makes a sharp left-hand turn to enter the White House, and the door that he entered to begin the press conference and the door is locked. I shouldn't imagine. He cannot get in to the White House, and it's in full view. And of course, C-SPAN cameras are running, and they keep the audio running. And the buzz among the press, the world press gathered, is what the hell is going on? The president has been locked out of the White House.
+The President of the United States, the eight hundred pound gorilla of the free world, turns majestically, walks back down hall. The C-SPAN camera pans out to give us this beautiful framed shot. He then makes a sharp left-hand turn to enter the White House, and the door that he entered to begin the press conference and the door is locked. I shouldn't imagine. He cannot get into the White House, and it's in full view. And of course, C-SPAN cameras are running, and they keep the audio running. And the buzz among the press, the world press gathered, is what the hell is going on? The president has been locked out of the White House.
 
 [00:23:50] Art Bell:  
 I figure it was Hillary.

@@ -170,7 +170,7 @@ Or the way society looks at them. A lot of those people are going to jump in, an
 Yeah, a lot of those Saturday night parties are going to turn into cocaine fest.
 
 [00:16:36] Mark Fuhrman:  
-And you know, it's interesting. You know, I've never been a narcotics user. I've never even smoked a cigarette. I've just never been interested in it. And the one thing that when you get in arguments with people or discussions, I don't care however you cut it, you know, they say, "Well, alcohol." Well, you know, when I go in to a Mexican restaurant and have some chips and salsa, and I have a beer with lunch, I don't go into that place to get drunk. I have a beer and I walk out.
+And you know, it's interesting. You know, I've never been a narcotics user. I've never even smoked a cigarette. I've just never been interested in it. And the one thing that when you get in arguments with people or discussions, I don't care however you cut it, you know, they say, "Well, alcohol." Well, you know, when I go into a Mexican restaurant and have some chips and salsa, and I have a beer with lunch, I don't go into that place to get drunk. I have a beer and I walk out.
 
 [00:17:09] Art Bell:  
 Sure.

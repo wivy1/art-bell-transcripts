@@ -1823,7 +1823,7 @@ That's about the same speed as a router motor. You know, when you- if you're usi
 Right.
 
 [02:13:36] Caller 38 (Spirit Walker):  
-And you have to gear that up. And once you gear that up, the other half of that now that will begin to suck the energy in to the cell. This will replace all the reactors. And then I don't know if you know. Okay, the dark matter.
+And you have to gear that up. And once you gear that up, the other half of that now that will begin to suck the energy into the cell. This will replace all the reactors. And then I don't know if you know. Okay, the dark matter.
 
 [02:13:53] Art Bell:  
 Man, I've got another question. A couple of questions. Hold on. A couple of questions. How big is this thing that you built in diameter? Let's say.

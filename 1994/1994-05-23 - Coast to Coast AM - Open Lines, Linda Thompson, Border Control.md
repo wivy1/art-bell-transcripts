@@ -1297,7 +1297,7 @@ Hi, this is Kamala, and I'm calling from Bozeman, Montana.
 Bozeman, Montana. Welcome to the program.
 
 [01:01:38] Caller 18 (Kamala):  
-Hi, thank you. I'm really concerned about that Linda Thompson thing. Also, another thing I'm really concerned with are all of the UN troops that are coming in to the different states. I've had.
+Hi, thank you. I'm really concerned about that Linda Thompson thing. Also, another thing I'm really concerned with are all of the UN troops that are coming into the different states. I've had.
 
 [01:01:53] Art Bell:  
 Do you know? I have yet to see my first UN troop. I know they're here, and I when I was in the Air Force, I used to train with them, but I have not seen this big influx. Where are they in Montana?

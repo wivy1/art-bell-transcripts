@@ -776,7 +776,7 @@ They actually, I actually took this and put him on the flange.
 Right.
 
 [00:33:36] Mel Waters:  
-And he just dived in to the hole,
+And he just dived into the hole,
 
 [00:33:38] Art Bell:  
 Like a seal into the water.

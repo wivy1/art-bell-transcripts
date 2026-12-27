@@ -3666,7 +3666,7 @@ I'm in North Hollywood. I happened to call in late last last Friday's program.
 Oh, really? And here you are again.
 
 [03:36:27] Caller 35:  
-Yes, I've been listening to the tonight's program. I just wanted to make a distinction for your listeners. My experience is not intentional because I moved in to this house where the previous owners had left the mirror, so I'm not wanting to see these things that that are happening in front of the mirror. The other thing-
+Yes, I've been listening to the tonight's program. I just wanted to make a distinction for your listeners. My experience is not intentional because I moved into this house where the previous owners had left the mirror, so I'm not wanting to see these things that that are happening in front of the mirror. The other thing-
 
 [03:36:47] Art Bell:  
 What? What? Wait, wait, what kind of things?

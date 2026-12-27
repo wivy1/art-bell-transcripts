@@ -1108,7 +1108,7 @@ Yes, it was wonderful. But this world later, in fact, several years later after 
 I'm not.
 
 [01:05:14] Sarah:  
-Okay, anyway, it was luminescent. Everything was lit from within, and sparkling, and living, and gorgeous. And it was very interesting because as I went toward this world, of course I wanted to go in there. I was like, oh yeah. As I started to pass through the doorway, it was as if my little star nose got stuck against a piece of plastic wrap, and I couldn't go any further in to this world.
+Okay, anyway, it was luminescent. Everything was lit from within, and sparkling, and living, and gorgeous. And it was very interesting because as I went toward this world, of course I wanted to go in there. I was like, oh yeah. As I started to pass through the doorway, it was as if my little star nose got stuck against a piece of plastic wrap, and I couldn't go any further into this world.
 
 [01:05:44] Art Bell:  
 Oh.

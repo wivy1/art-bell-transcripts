@@ -1321,7 +1321,7 @@ No? No. Sorry. Pam, she was on Friday, and we repeated the show, and Pam Reynold
 Right.
 
 [01:23:21] Art Bell:  
-So they had to do something. They reduced her body temperature, drained out all her blood. Her heart stopped. Her brain waves stopped completely. No EEG, nothing, for one hour. During this time, they were able to go in to her brain, and since all the blood was out of her body,
+So they had to do something. They reduced her body temperature, drained out all her blood. Her heart stopped. Her brain waves stopped completely. No EEG, nothing, for one hour. During this time, they were able to go into her brain, and since all the blood was out of her body,
 
 [01:23:43] Gregory Little:  
 Yeah.

@@ -688,7 +688,7 @@ And the guy was describing. He was with his four friends, and they had helmets w
 Right.
 
 [00:56:36] Caller 11:  
-And they're dragging this net out in to the water, and they caught something. And they said whatever it was, it was big. There's four guys with this net, and this thing was throwing them all around. And it finally tore loose of this net, which he described as a pretty thick net, and knocked them all into the water. They lose their hats.
+And they're dragging this net out into the water, and they caught something. And they said whatever it was, it was big. There's four guys with this net, and this thing was throwing them all around. And it finally tore loose of this net, which he described as a pretty thick net, and knocked them all into the water. They lose their hats.
 
 [00:56:57] Art Bell:  
 Yes.

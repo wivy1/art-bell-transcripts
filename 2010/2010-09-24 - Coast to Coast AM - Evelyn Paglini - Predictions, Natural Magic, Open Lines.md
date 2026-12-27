@@ -1429,7 +1429,7 @@ No, there's a complete routine. Please follow it. All doors must be closed. All 
 Thank you, thank you very much.
 
 [02:19:52] Evelyn Paglini:  
-You know, Art, so many people out there have moved into an apartment and don't realize or a home, and that they should cleanse that home before they move in or that apartment because walls have ears. If people have been fighting and arguing in that home, it's going to seep in to the walls. If people have been sick for a long, long time and suffering, that too is going to be there, let alone if there is a spirit or an energy force or a negativity that has been sent. So you must cleanse the home because it'll start fights, arguments. It'll drain you of energy. It'll make you sick. It feeds off of you.
+You know, Art, so many people out there have moved into an apartment and don't realize or a home, and that they should cleanse that home before they move in or that apartment because walls have ears. If people have been fighting and arguing in that home, it's going to seep into the walls. If people have been sick for a long, long time and suffering, that too is going to be there, let alone if there is a spirit or an energy force or a negativity that has been sent. So you must cleanse the home because it'll start fights, arguments. It'll drain you of energy. It'll make you sick. It feeds off of you.
 
 [02:20:31] Art Bell:  
 You know, Evelyn, there must be a lot of truth in that because in many, if not all, states, when you buy a home where something, whether there's I don't know, been a murder or a haunting or something like that,

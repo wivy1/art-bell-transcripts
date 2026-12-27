@@ -305,7 +305,7 @@ Well, Reader's Digest version of the show, this professor perfected miniaturizat
 Yes,
 
 [00:35:35] Caller 1 (Rob):  
-Or flowing around it rather, and it appeared to be a sun and planets, you know, going around them, and a couple of minutes later, after the bad guys came in to the professor's home, you know, to try and arrest his son and daughter-in-law,
+Or flowing around it rather, and it appeared to be a sun and planets, you know, going around them, and a couple of minutes later, after the bad guys came into the professor's home, you know, to try and arrest his son and daughter-in-law,
 
 [00:35:56] Art Bell:  
 Yes,
@@ -353,7 +353,7 @@ Right.
 What happened to you? Very briefly.
 
 [00:38:12] Caller 2 (Brett):  
-A couple nights ago, my I was you know sound asleep in bed, and my daughter came in to my room and woke me up, and said, "Daddy, there's someone in my room." So I, of course, jumped right up and went in, and as soon as I came in the door, there was a boy about oh 10, 12 years old sitting on the bed, facing away from me. And I, as soon as I stepped into the room, he turned and looked at me, and there was just something weird about him. He had this the sheepish grin on his face. Then he opened his mouth, and his he just had these teeth that were just weren't human teeth. And just he stared at me.
+A couple nights ago, my I was you know sound asleep in bed, and my daughter came into my room and woke me up, and said, "Daddy, there's someone in my room." So I, of course, jumped right up and went in, and as soon as I came in the door, there was a boy about oh 10, 12 years old sitting on the bed, facing away from me. And I, as soon as I stepped into the room, he turned and looked at me, and there was just something weird about him. He had this the sheepish grin on his face. Then he opened his mouth, and his he just had these teeth that were just weren't human teeth. And just he stared at me.
 
 [00:38:53] Art Bell:  
 Holy smokes.

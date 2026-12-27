@@ -552,7 +552,7 @@ And they will get into the engine of your car, and they love to eat the wiring.
 It's happening to me.
 
 [00:37:21] Caller 7:  
-Yeah, and so and they love when they get in to a house.
+Yeah, and so and they love when they get into a house.
 
 [00:37:24] Art Bell:  
 Let me tell you how bad. Let me tell you how bad it was. We had a mouse that got in the heater, you know, the heater part of the car.

@@ -1711,7 +1711,7 @@ I'm not arguing with lifestyle.
 That's right.
 
 [02:17:06] Caller 16:  
-I'm not arguing with that. But when they come in to the ER, the biggest thing you're going to ask them is the history. If going to be predisposed if they have a family history. There's fathers.
+I'm not arguing with that. But when they come into the ER, the biggest thing you're going to ask them is the history. If going to be predisposed if they have a family history. There's fathers.
 
 [02:17:19] Art Bell:  
 I think if I'm listening to the doctor correctly, what she's saying is, yeah, sure, predisposition may be true, but if you conduct your life in the manner that she's been describing, and you change your habits in the manner she's been describing, eating, exercise, sun, on and on and on, that you can change what otherwise might occur because of predisposition or anything else.

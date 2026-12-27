@@ -914,7 +914,7 @@ Yes, I do.
 That's amazing. All right, let's hear it.
 
 [01:17:23] Caller 16 (Pavo):  
-Usually, people that enter in to my domain receive an eerie feeling when they see all of the murals and.
+Usually, people that enter into my domain receive an eerie feeling when they see all of the murals and.
 
 [01:17:37] Art Bell:  
 I can only imagine what your area looks like, Pavo.

@@ -821,7 +821,7 @@ When you say fire it in, what do you mean? A hundred connections? How do you fir
 Well, it's on a little array. It's on a like a hairbrush, but much, much smaller, obviously. And the whole array is fired in one go with a very a sort of miniature pneumatic drill.
 
 [00:56:31] Art Bell:  
-Oh, you're kidding! You mean so if you could picture this a little tiny millions of little brushes, little connection points, and it's fired in to the nerve? How do they match, or do they just assume that they're going to get x number of connections to the nerve, firing it in?
+Oh, you're kidding! You mean so if you could picture this a little tiny millions of little brushes, little connection points, and it's fired into the nerve? How do they match, or do they just assume that they're going to get x number of connections to the nerve, firing it in?
 
 [00:56:51] Kevin Warwick:  
 Well, that's what we're about. I mean, it's very much into the unknown because I mean, medical research in this area, people maybe tend to think, oh, we know about how all the nerves work, and very little is known. And one thing we're hoping to do is actually move things on a little bit by having.

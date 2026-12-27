@@ -2835,7 +2835,7 @@ Yes. Yes, and you know, if you have an all-man's military training facility, the
 I don't either. If she- if one of the guys asked to not have the haircut, I don't think they would be able to get away with it.
 
 [02:28:01] Art Bell:  
-No, no, no, no, no, no, no. When I went in to the Air Force, it wasn't called. It wasn't a haircut. What they did is they took a thing and went. "Next." Well, anyway,
+No, no, no, no, no, no, no. When I went into the Air Force, it wasn't called. It wasn't a haircut. What they did is they took a thing and went. "Next." Well, anyway,
 
 [02:28:19] Caller 39 (Joanne):  
 I just wanted to call and tell you I enjoyed the show.

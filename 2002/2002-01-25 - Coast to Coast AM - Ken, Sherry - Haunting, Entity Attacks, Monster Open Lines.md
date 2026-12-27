@@ -387,7 +387,7 @@ And there's a bite mark that takes six weeks to heal.
 It took six weeks, and he kept putting peroxide, and it, you know, it was quite something.
 
 [00:29:31] Art Bell:  
-You know, I ask Ken, and I'll ask you too, and maybe, maybe you'll have the same answer. But after going in to your son's room and hearing a radio blaring "Time to Kill, Time to Kill," most people would be so out of there, Sherry.
+You know, I ask Ken, and I'll ask you too, and maybe, maybe you'll have the same answer. But after going into your son's room and hearing a radio blaring "Time to Kill, Time to Kill," most people would be so out of there, Sherry.
 
 [00:29:45] Sherry:  
 Oh, I tried. I was so terrified. I was so scared, and yet it was there was some kind of a power that took over. And Ken was such a skeptic, even though he was hearing the things that were happening, you know, he said, "Well, nothing happens when you're with me."

@@ -1631,7 +1631,7 @@ He's raised a point that I'll mention. That is that one of the problems is this,
 Okay.
 
 [02:50:06] Stephen Bassett:  
-And you perhaps would like you're a member of the staff of a Congress person and you maybe want to get some information on it, discuss it a little bit. You're going to have the head of the number one abortion rights group or abortion group come in to your office and sit there, and have that get around. This is a very intense and difficult way to enter dialogue. It's much easier to deal with a lobbyist who's representing that group and maybe some others.
+And you perhaps would like you're a member of the staff of a Congress person and you maybe want to get some information on it, discuss it a little bit. You're going to have the head of the number one abortion rights group or abortion group come into your office and sit there, and have that get around. This is a very intense and difficult way to enter dialogue. It's much easier to deal with a lobbyist who's representing that group and maybe some others.
 
 [02:50:32] Art Bell:  
 Yeah.

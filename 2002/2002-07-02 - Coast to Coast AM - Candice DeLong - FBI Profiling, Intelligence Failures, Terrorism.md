@@ -536,7 +536,7 @@ Yes. Yes.
 Incredible.
 
 [00:59:04] Candice DeLong:  
-That's interesting. And they, I don't even know if they could give me a list, but let's say for the sake of argument, I go in to a library and I say, "Who's checked out the Turner Diaries and the Anarchist Cookbook in the last year?" And they hand me a list.
+That's interesting. And they, I don't even know if they could give me a list, but let's say for the sake of argument, I go into a library and I say, "Who's checked out the Turner Diaries and the Anarchist Cookbook in the last year?" And they hand me a list.
 
 [00:59:20] Candice DeLong:  
 Right now, I'm not going to go open up an investigation on all those people, but what I am going to do, I'm going to take that list back to the office, and I'm going to start running names through a computer and see if I get the same name turns up somewhere else. For example, maybe I might find out that not only did Art Bell check out the Anarchist Cookbook as well as the Turner Diaries, my computer search tells me that Art Bell was seen at an underground meeting for the We Want to Blow Up America group two months ago. So now I have two thing now I have something else that has piqued my interest in Art Bell, and then we keep checking and checking. Tremendous amount of people, I'm thinking, I'm guessing, check out books like this just because they're curious, and they would never build a bomb.

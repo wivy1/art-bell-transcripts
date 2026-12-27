@@ -1879,7 +1879,7 @@ And I was I spoke him that that night, and it somewhat changed my life. I was yo
 That is correct
 
 [01:27:46] Caller 22 (Stephen):  
-About things coming in to our solar system.
+About things coming into our solar system.
 
 [01:27:53] Art Bell:  
 Well, no, not exactly. We yeah,
@@ -2329,7 +2329,7 @@ About their encounters with Bigfoot.
 Yes,
 
 [01:40:46] Caller 25 (Rory):  
-And one guy was telling me he was like 12 years old, and every spring and summer he would sleep outside. He would grab his sleeping bag, go out on the yard, and just crash the whole night. And every now and then, you know, he told me a bear would come in to the yard and go through the garbage pit bins, and he would just curl up in the sleeping bag and just wait for them to go.
+And one guy was telling me he was like 12 years old, and every spring and summer he would sleep outside. He would grab his sleeping bag, go out on the yard, and just crash the whole night. And every now and then, you know, he told me a bear would come into the yard and go through the garbage pit bins, and he would just curl up in the sleeping bag and just wait for them to go.
 
 [01:41:18] Art Bell:  
 Yes.

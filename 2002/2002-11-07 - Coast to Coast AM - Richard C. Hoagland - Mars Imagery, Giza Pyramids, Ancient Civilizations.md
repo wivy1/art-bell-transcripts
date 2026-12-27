@@ -1537,7 +1537,7 @@ And they replastered the wall. Furthermore, they found up in the grand gallery, 
 Yes,
 
 [01:32:38] Richard C. Hoagland:  
-As someone was jackhammering in to the pyramid in the bottom underneath in the queen's chamber.
+As someone was jackhammering into the pyramid in the bottom underneath in the queen's chamber.
 
 [01:32:44] Art Bell:  
 Yes.
