@@ -890,7 +890,7 @@ Yeah, we end up at White Sands. We land there. Von Braun told me be careful of s
 Yeah.
 
 [01:12:27] David Adair:  
-So he understood that part. So we end up at White Sands. I get there, White Sands, and it's now June 20th, 1971, and I'm now 17 years old. And we prep the thing for launching, and Colonel told me that there may be a plane coming in, and he said, "If it's a black plane, he said, we may have some interesting people." Well, sure enough, this black DC-9 comes in and outsteps all these people in suits with mirror sunglasses, and the colonel's going, "Oh God, DOD," and I went, "What is DOD?" What is DOD? Yeah, he said Department of Defense. Of course. And this one guy steps out. He was an older guy, just silver white hair and blue eyes, wearing a little khaki outfit. And I recognized who he was. Von Braun showed me pictures of this guy before.
+So he understood that part. So we end up at White Sands. I get there, White Sands, and it's now June 20th, 1971, and I'm now 17 years old. And we prep the thing for launching, and Colonel told me that there may be a plane coming in, and he said, "If it's a black plane," he said, "we may have some interesting people." Well, sure enough, this black DC-9 comes in and outsteps all these people in suits with mirror sunglasses, and the colonel's going, "Oh God, DOD," and I went, "What is DOD?" What is DOD? Yeah, he said Department of Defense. Of course. And this one guy steps out. He was an older guy, just silver white hair and blue eyes, wearing a little khaki outfit. And I recognized who he was. Von Braun showed me pictures of this guy before.
 
 [01:13:27] Art Bell:  
 Who was he?

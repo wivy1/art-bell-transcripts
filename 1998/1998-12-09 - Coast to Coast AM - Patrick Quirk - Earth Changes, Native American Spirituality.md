@@ -2082,7 +2082,7 @@ Sure.
 All right, stand by. We'll try and keep you on the line during this break. This is interesting. Someone writes to me, "Hey, Art, I've got a cold too, and I was so desperate that I tried your guest's suggestion. The salt water, wash the menthol behind the ears trick. I felt silly as hell, and I was glad my wife was asleep, but it worked almost immediately. My head cleared up. Be sure and consult your shaman before trying this." Signed, Bill. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:20:00] Art Bell:  
-All right. This is kind of interesting, and I'm going to take this just before we go back to Speaking Wind. I've been getting a lot of email and faxes about "Have you seen that thing in the sky tonight?" And now I've got a caller saying that it's what you said, "Have you seen that thing in the sky," right, caller? What are you talking about, anyway?
+All right. This is kind of interesting, and I'm going to take this just before we go back to Speaking Wind. I've been getting a lot of email and faxes about "Have you seen that thing in the sky tonight?" And now I've got a caller saying that it's what you said, "Have you seen that thing in the sky?" right, caller? What are you talking about, anyway?
 
 [02:20:23] Caller 15:  
 All right. I walked home from work tonight, 2 o'clock.

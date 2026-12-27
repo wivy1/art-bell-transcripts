@@ -993,7 +993,7 @@ John Holliman is the science reporter, the space reporter for CNN.
 Yes, indeed.
 
 [01:21:48] Richard C. Hoagland:  
-Well, I was at that point feeling a little bit pissed off at CNN because they did not show up. They promised us on the phone they would show up. They did not show up. So I, you know, I pick up the phone and I said to John, "I said, hi, John. I said, Dick Hoagland here. I'm a fan of yours." And he said, "Dick, he says I'm becoming a fan of yours. What in the world is going on? Tell me about these pictures."
+Well, I was at that point feeling a little bit pissed off at CNN because they did not show up. They promised us on the phone they would show up. They did not show up. So I, you know, I pick up the phone and I said to John, "I said, hi, John. I said, Dick Hoagland here. I'm a fan of yours." And he said, "Dick," he says, "I'm becoming a fan of yours. What in the world is going on? Tell me about these pictures."
 
 [01:22:13] Richard C. Hoagland:  
 And we had a conversation. He has agreed that he wants to do a major story on this. He wants to do it while Ken and company are still here in Washington at the Washington bureau.

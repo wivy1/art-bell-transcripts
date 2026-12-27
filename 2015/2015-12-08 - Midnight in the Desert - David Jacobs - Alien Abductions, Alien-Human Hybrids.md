@@ -1195,7 +1195,7 @@ My guest is Dr. David Jacobs. We're talking about nothing less than the takeover
 Caller, you're back on the air with Doctor Jacobs.
 
 [02:07:48] Caller 9:  
-Okay, I'm going to backtrack a little bit and let you know that this is for real. At my friend's location, the father of this individual who was protecting an extremely high federal official, he had pictures on the wall of his son on inside the private jet of this official, as well as on the tarmac at the airport. Multiple photos, right? So I know this is no BS. So when I asked him, what do you think? How do you think the U.S. would fare in a major engagement with Russia or China or both? And he said, "Believe me," he said, "if it comes to a point where they start pushing buttons, he said, you would not want to survive." He said, "the living would envy the dead."
+Okay, I'm going to backtrack a little bit and let you know that this is for real. At my friend's location, the father of this individual who was protecting an extremely high federal official, he had pictures on the wall of his son on inside the private jet of this official, as well as on the tarmac at the airport. Multiple photos, right? So I know this is no BS. So when I asked him, what do you think? How do you think the U.S. would fare in a major engagement with Russia or China or both? And he said, "Believe me," he said, "if it comes to a point where they start pushing buttons," he said, "you would not want to survive." He said, "the living would envy the dead."
 
 [02:08:40] Art Bell:  
 Yes, yes, yes. We know that nuclear war, radiation. Yes.

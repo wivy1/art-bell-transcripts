@@ -1356,7 +1356,7 @@ Yeah.
 What was said about Pratt was lies. And if Pat really felt that, then Pat shouldn't have let Pratt go. Pat should have stood by what he said yesterday. He believes and kept him right there and fought for him.
 
 [02:10:17] Caller 13 (Mark):  
-Well, he did say tonight, though. He said, "Look, he said Larry was standing up for me back in '92, and a lot of other people wouldn't." And he says, "And I'm standing up for him right now." Now, I, you know, maybe-
+Well, he did say tonight, though. He said, "Look," he said, "Larry was standing up for me back in '92, and a lot of other people wouldn't." And he says, "And I'm standing up for him right now." Now, I, you know, maybe-
 
 [02:10:29] Art Bell:  
 Well, those are words. Those are words. But the fact is-

@@ -1573,7 +1573,7 @@ Almost everybody. Yeah, okay, I got it, I got it. Almost everybody brings up the
 Sure, or Laci Peterson, or any number of all these people that are missing on a daily level.
 
 [02:22:27] Art Bell:  
-Well, they have located missing people. What I'm trying to get through to you is, you have not sufficiently honest. I can tell you haven't. When you have, when you say something like "What's an Ingo Swann," you demonstrate to me that I'm sorry, you haven't done much study in this area. And what I'm saying to you is that you need to. You really need to. You need to give it a fairer look. And if you, if you're saying to me, "What's an Ingo Swann," you haven't looked.
+Well, they have located missing people. What I'm trying to get through to you is, you have not sufficiently honest. I can tell you haven't. When you have, when you say something like "What's an Ingo Swann?" you demonstrate to me that I'm sorry, you haven't done much study in this area. And what I'm saying to you is that you need to. You really need to. You need to give it a fairer look. And if you, if you're saying to me, "What's an Ingo Swann?" you haven't looked.
 
 [02:22:54] Matthew Alper:  
 Well, I mean, I've looked through, you know, all the journals that do research on the Skeptics Society, et cetera, that do research on every type of paranormal phenomena. Not only have I found that they-

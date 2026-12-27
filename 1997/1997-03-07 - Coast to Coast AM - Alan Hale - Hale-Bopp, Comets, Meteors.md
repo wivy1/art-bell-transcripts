@@ -649,7 +649,7 @@ Yes, he did.
 Yeah. Now the fact that he was 90 something may or may not have had anything to do with that. But
 
 [00:48:33] Art Bell:  
-That's right. Listen, we're heard all over the world, and I've got a fax here that says, "Hi, Art Mark from Sydney, Australia. Do you know, or could you please ask Alan whether I can see Comet Hale-Bopp in the southern skies." So, what about somebody way down in Australia?
+That's right. Listen, we're heard all over the world, and I've got a fax here that says, "Hi, Art Mark from Sydney, Australia. Do you know, or could you please ask Alan whether I can see Comet Hale-Bopp in the southern skies?" So, what about somebody way down in Australia?
 
 [00:48:52] Alan Hale:  
 Okay, right now he is out of luck.

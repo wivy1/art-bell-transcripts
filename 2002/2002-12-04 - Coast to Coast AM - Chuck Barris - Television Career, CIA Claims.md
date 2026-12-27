@@ -107,7 +107,7 @@ Okay, well you ask me the questions. I don't make sense, but it was like 1976 or
 Okay, well let's get to the Bob Lazar part.
 
 [00:06:11] Caller 1 (Paulette):  
-Well, there I was doing it, and I knew he wasn't from there. And I said, "Hey, what are you passing through?" He says, "No, I work down the road." I said, "Oh, I said, well, gee, the Chicken Ranch." He says, "That's the only thing out there." He says, "No, he says there's a base out there I work on." I said, "Oh, you mean you're with Nellis?" He says, "Well, no, not really. It's sort of a private base."
+Well, there I was doing it, and I knew he wasn't from there. And I said, "Hey, what are you passing through?" He says, "No, I work down the road." I said, "Oh," I said, "well, gee, the Chicken Ranch." He says, "That's the only thing out there." He says, "No, he says there's a base out there I work on." I said, "Oh, you mean you're with Nellis?" He says, "Well, no, not really. It's sort of a private base."
 
 [00:06:33] Art Bell:  
 Oh, now this is very interesting because it validates to some degree Bob Lazar's story. As you know, a lot of people cast aspersions on the story that he ever worked out there, and they expunged all records, virtually making him into a non-person. So if he actually told you that offhand, that is, that's kind of some interesting corroboration for what he's said.

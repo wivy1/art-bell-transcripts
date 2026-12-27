@@ -894,7 +894,7 @@ No, I think they'd find them extremely, extremely boring.
 Really?
 
 [00:54:22] Caller 10:  
-Yes. And comment about your book. I have this lady friend that's going to be getting your book, and she's told me. She said, "Well, she said, I'll let you read it after I get done with it." And of course, I've heard people call in and say, "You know, hey, Art, you talk too much about your book. You talk too much about your book." Well, I wrote a magazine article back in '83, which was in a national magazine, and I still talk about it.
+Yes. And comment about your book. I have this lady friend that's going to be getting your book, and she's told me. She said, "Well," she said, "I'll let you read it after I get done with it." And of course, I've heard people call in and say, "You know, hey, Art, you talk too much about your book. You talk too much about your book." Well, I wrote a magazine article back in '83, which was in a national magazine, and I still talk about it.
 
 [00:54:51] Art Bell:  
 Well, as you notice, I have shut my mouth about it, and I'm waiting basically until I'm sure that just about everybody's got it, then I'll let the audience talk about the book. They can flame it or whatever they want to do.

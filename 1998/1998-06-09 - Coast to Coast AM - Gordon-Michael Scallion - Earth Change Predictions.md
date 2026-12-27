@@ -116,7 +116,7 @@ And I said, "This is why I'm seeing these visions. There were, you know, there w
 Sure.
 
 [00:08:49] Gordon-Michael Scallion:  
-In the morning, we woke up. Nurse comes in, addresses me by name, and without thinking, I respond to her. And she looks at me kind of strange and picks up the chart. He says, "Aren't you the fellow that came in last night that can't speak?" And I said, "Oh, I guess I'm. I guess I'm okay." Said, "I guess I'm ready to go home." She says, "Well, the doctor will be in shortly." He tells us round shortly, and I said, "By the way, I said, what was in those IVs?" I said, "You know, what was in there?" And she cut me off and she said, "Well, you'll have to talk to the doctor about that."
+In the morning, we woke up. Nurse comes in, addresses me by name, and without thinking, I respond to her. And she looks at me kind of strange and picks up the chart. He says, "Aren't you the fellow that came in last night that can't speak?" And I said, "Oh, I guess I'm. I guess I'm okay." Said, "I guess I'm ready to go home." She says, "Well, the doctor will be in shortly." He tells us round shortly, and I said, "By the way," I said, "what was in those IVs?" I said, "You know, what was in there?" And she cut me off and she said, "Well, you'll have to talk to the doctor about that."
 
 [00:09:21] Art Bell:  
 Uh huh.

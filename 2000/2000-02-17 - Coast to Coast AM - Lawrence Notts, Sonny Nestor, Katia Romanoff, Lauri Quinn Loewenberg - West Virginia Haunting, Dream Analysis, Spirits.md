@@ -1079,7 +1079,7 @@ Yeah.
 What did he say, Lawrence?
 
 [00:55:48] Lawrence Notts:  
-Basically he said, "Listen, well, the doctor's a woman, but." Okay. She said, "Well, she said I can give you something to help relieve the stress, stress in your life." Said I can give you medicine for that, but as far as medicine for that ghost problem you got, they don't make nothing for that. But she said I can give you some Stress relieving pills, so that that helps my nerve and helps keep me from getting my nerve shot so bad that that my nervous system overloads or anything. Because when I've come to the conclusion too that through time and experience, I just can't get to sleep before three o'clock.
+Basically he said, "Listen, well, the doctor's a woman, but." Okay. She said, "Well," she said, "I can give you something to help relieve the stress, stress in your life." Said I can give you medicine for that, but as far as medicine for that ghost problem you got, they don't make nothing for that. But she said I can give you some Stress relieving pills, so that that helps my nerve and helps keep me from getting my nerve shot so bad that that my nervous system overloads or anything. Because when I've come to the conclusion too that through time and experience, I just can't get to sleep before three o'clock.
 
 [00:56:39] Art Bell:  
 Yeah, he stays awake with lights, folks. We had some people join at the top of this last hour with lights, which will kind of keep these things at bay, but they're not gone. They're just waiting.

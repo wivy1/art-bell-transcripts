@@ -467,7 +467,7 @@ Even with that motivation, I mean, we, we're, we're talking about a woman with o
 Still, she smoked,
 
 [00:44:01] Elaine Stevens:  
-And still she smoked. I went into the my daughter happened to be a patient in the hospital at the time, also, and she said to her, "Oh, my mom can help you," and I went in, of course, to see my child, and and she said, "Mama, you know this woman's having a problem. They're going to cut and blow." And I said, "Oh, I said if you would like, I would be happy to bring my equipment to the hospital."
+And still she smoked. I went into the my daughter happened to be a patient in the hospital at the time, also, and she said to her, "Oh, my mom can help you," and I went in, of course, to see my child, and and she said, "Mama, you know this woman's having a problem. They're going to cut and blow." And I said, "Oh," I said, "if you would like, I would be happy to bring my equipment to the hospital."
 
 [00:44:23] Art Bell:  
 All right, Elaine, we'll have. We've got to hold the story right there.

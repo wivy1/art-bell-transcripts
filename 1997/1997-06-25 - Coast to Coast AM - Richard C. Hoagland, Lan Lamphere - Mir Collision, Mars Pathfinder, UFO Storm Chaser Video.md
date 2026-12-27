@@ -263,7 +263,7 @@ And the thing that struck me-two things. One is the rivets on the outside.
 Yes.
 
 [00:39:51] Richard C. Hoagland:  
-And two, it was so cramped inside with valves and plumbing and pipes and all that that one of our guys, Tom Stafford, said, "Look, he says, I'll run the boat with it, but I'll be damned if I'll go up in it."
+And two, it was so cramped inside with valves and plumbing and pipes and all that that one of our guys, Tom Stafford, said, "Look," he says, "I'll run the boat with it, but I'll be damned if I'll go up in it."
 
 [00:40:07] Art Bell:  
 Really?

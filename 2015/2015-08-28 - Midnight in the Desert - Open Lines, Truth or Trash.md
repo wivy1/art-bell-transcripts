@@ -3722,7 +3722,7 @@ Well, Art, here's the story. Until I was 14, I did not realise that my parents w
 Okay, and the story is?
 
 [02:11:46] Caller 48 (Richard):  
-Well, I was terrified by this guy called Frankenstein. And he says to me, he says, Richard, this is Bill. This is Bill. And I says, "Oh, I says, hello, Bill." And I shook his hand. I never forget it. And he took me out into his room. He says, "Come on," he says, "Bill's going to show you who he is." Bill Pratt was Boris Karloff. It was Boris Karloff.
+Well, I was terrified by this guy called Frankenstein. And he says to me, he says, Richard, this is Bill. This is Bill. And I says, "Oh," I says, "hello, Bill." And I shook his hand. I never forget it. And he took me out into his room. He says, "Come on," he says, "Bill's going to show you who he is." Bill Pratt was Boris Karloff. It was Boris Karloff.
 
 [02:12:20] Art Bell:  
 It was real Boris Karloff.

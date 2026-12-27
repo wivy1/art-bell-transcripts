@@ -2579,7 +2579,7 @@ Yeah, yeah, really, I know, in a joking kind of way, so we went over there and w
 Yeah.
 
 [03:00:15] Caller 19 (Robert):  
-And I said, "No, no, not really. This is my first time here." And she says, "Oh, she goes, what? What did you put on?" And I told her some of the groups I put on. She goes, "Oh, I like those groups." And we started just talking there, you know, at the jukebox. And my friend, I look over at my friend, and he's like laughing at me, like, "Yeah, you know, there he goes."
+And I said, "No, no, not really. This is my first time here." And she says, "Oh," she goes, "what? What did you put on?" And I told her some of the groups I put on. She goes, "Oh, I like those groups." And we started just talking there, you know, at the jukebox. And my friend, I look over at my friend, and he's like laughing at me, like, "Yeah, you know, there he goes."
 
 [03:00:33] Art Bell:  
 She didn't say anything like, "Come a little closer. You're so strong. The night is."

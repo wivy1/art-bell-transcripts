@@ -40,7 +40,7 @@ And I said sure. So I stayed there, and at night in the living room on a couch, 
 The only indication though, cold spots?
 
 [00:23:05] Caller 1 (Peter):  
-Cold spots, yeah. And well, nothing really happened but the spots. And the next day, I mentioned to my friend, I said, "What's?" I felt cold spots and hot spots, and it's kind of strange. And he says, "Oh, that's my dad. He died many years ago. He looks after me." And I said, "Well, I said, you know, that's kind of spooky, and I got a little scared." He says, "Oh, don't worry. He's not going to bother you. He just protects me." Well, I stayed the second night, and there was footsteps down the stairs, the hot spots, the cold spots again, and I'm getting scared. I'm getting the cold chills up the back of my spine. I can feel the hairs going up and everything.
+Cold spots, yeah. And well, nothing really happened but the spots. And the next day, I mentioned to my friend, I said, "What's?" I felt cold spots and hot spots, and it's kind of strange. And he says, "Oh, that's my dad. He died many years ago. He looks after me." And I said, "Well," I said, "you know, that's kind of spooky, and I got a little scared." He says, "Oh, don't worry. He's not going to bother you. He just protects me." Well, I stayed the second night, and there was footsteps down the stairs, the hot spots, the cold spots again, and I'm getting scared. I'm getting the cold chills up the back of my spine. I can feel the hairs going up and everything.
 
 [00:23:57] Art Bell:  
 Oh yes.

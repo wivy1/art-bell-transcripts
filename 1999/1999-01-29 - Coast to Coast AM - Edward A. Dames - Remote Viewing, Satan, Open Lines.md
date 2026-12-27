@@ -191,7 +191,7 @@ Absolutely.
 No, there's no question. It's absolutely genuine.
 
 [00:28:39] Richard C. Hoagland:  
-The question seems to be, "Why is nobody lifting a finger to stop the bulldozers."
+The question seems to be, "Why is nobody lifting a finger to stop the bulldozers?"
 
 [00:28:45] Art Bell:  
 Well, I was coming to that. You say that we have three working days?

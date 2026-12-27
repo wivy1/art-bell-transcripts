@@ -1337,7 +1337,7 @@ Now, when I presented this theory at Bob Brown's conference years ago, Dr. Karla
 Which are
 
 [01:53:46] Derrel Sims:  
-The physiological and psychological learning with very little training or no training. She said, "Prove it." And I said, "Well, young lady, I said I have a at the time a third degree black belt in Japanese karate." She says, "A lot of people have that." I said, "Well, this is not like some systems where you can order your belt in advance." I said, "Lady, I said this is something you have to earn. It's about like a four-year education."
+The physiological and psychological learning with very little training or no training. She said, "Prove it." And I said, "Well, young lady," I said, "I have a at the time a third degree black belt in Japanese karate." She says, "A lot of people have that." I said, "Well, this is not like some systems where you can order your belt in advance." I said, "Lady," I said, "this is something you have to earn. It's about like a four-year education."
 
 [01:54:08] Art Bell:  
 Yes.
