@@ -1073,7 +1073,19 @@ Go ahead.
 I guess the real question is, could she use remote viewing to find that special person?
 
 [01:20:51] Edward A. Dames:  
-Yes. Yes, you can do that. But you have to be. And when you do this, you have to spend a lot of time on that person and sketch them, sketch the workplace, the environment, the personality of the person, so that you don't walk right by them. Because remember, on a personal trajectory, the path that you're going down, it's a given you are going to meet up with these people on your personal trajectory because that's it's a it's a done deal. On an optimum trajectory, that's a path that you are not on in most cases. Some people are on it. There you have to really be watchful because if you're describing this person that is your optimal soulmate or the person that is optimally you should be with next in terms of fulfillment, right? You may walk right by that person and never know. Exactly. That's have to be on your toes, and you need a good description.
+Yes. Yes, you can do that. But you have to be. And when you do this, you have to spend a lot of time on that person and sketch them, sketch the workplace, the environment, the personality of the person, so that you don't walk right by them. Because remember, on a personal trajectory, the path that you're going down, it's a given you are going to meet up with these people on your personal trajectory because that's it's a it's a done deal. On an optimum trajectory, that's a path that you are not on in most cases. Some people are on it. There you have to really be watchful because if you're describing this person that is your optimal soulmate or the person that is optimally you should be with next in terms of fulfillment,
+
+[01:21:41] Art Bell:  
+All right.
+
+[01:21:42] Edward A. Dames:  
+You may walk right by that person and never know.
+
+[01:21:44] Art Bell:  
+Exac- That's what she was asking.
+
+[01:21:45] Edward A. Dames:  
+So you have to be on your toes, and you need a good description.
 
 [01:21:48] Art Bell:  
 So, in other words, Ed, you could turn a crapshoot into a sure thing.

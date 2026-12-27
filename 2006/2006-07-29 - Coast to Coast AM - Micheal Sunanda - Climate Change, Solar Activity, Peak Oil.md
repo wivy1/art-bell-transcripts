@@ -307,7 +307,7 @@ Traveling back and forth from college, I heard them all.
 Right. We don't have a lot of time here, so.
 
 [00:39:51] Caller 8 (Ron):  
-Okay. What I want to know are now you've started a new life there in the Philippines. You're going to start a family.
+Okay. What I want to know are now you've started a new life there in the Philippines. You're going to start a family?
 
 [00:40:04] Art Bell:  
 Thank you for that question, and the answer to that question is I don't know. I think I'll put it to you this way: I'm not going to prevent the possibility. So, should it occur, then it occurs. And on that note, which could have used expansion if I'd had the time, we're going to close. Come back with Micheal Sunanda, and he's going to talk about global warming. That's well overdue. So I'm looking forward to that. That's coming up next. I'm Art Bell. This is Coast to Coast AM from Manila in the Philippines.
