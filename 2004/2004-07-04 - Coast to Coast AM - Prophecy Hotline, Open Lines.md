@@ -1657,7 +1657,10 @@ Yeah, although the last couple of years it's gotten kind of rough, especially si
 Well, it is what it is, you know. It's just some people interpret it that way. Others sometimes, if you just say that negative things are going to happen, well, it's on the Bush watch. So you know, they take that as Bush bashing. It's not always.
 
 [01:46:05] Caller 24 (John):  
-I understand. I understand that if you think that bad things are going to happen, I understand that. But
+I understand. I understand that if you think that bad things are going to happen, I understand that. But-
+
+[01:46:10] Art Bell:  
+Yeah.
 
 [01:46:11] Ross Mitchell (recording):  
 Do the wild thing at 775-727-1295.
@@ -1666,10 +1669,28 @@ Do the wild thing at 775-727-1295.
 Well, I don't know.
 
 [01:46:16] Caller 24 (John):  
-And but anyway, my prediction, and I don't know what you term as short term.
+And but-
+
+[01:46:18] Art Bell:  
+Anyway.
+
+[01:46:18] Caller 24 (John):  
+My prediction, and I don't know what you term as short term.
 
 [01:46:22] Art Bell:  
-Well, I mean, you know, not. I was thinking 18 months. 18. Well, that's short enough. Okay.
+Well-
+
+[01:46:22] Caller 24 (John):  
+But-
+
+[01:46:23] Art Bell:  
+I mean, you know, not for the next generation.
+
+[01:46:25] Caller 24 (John):  
+I was thinking 18 months.
+
+[01:46:26] Art Bell:  
+18. Well, that's short enough. Okay.
 
 [01:46:28] Caller 24 (John):  
 I think in the next 18 months we're going to see a coup in the Palestinian Authority.
@@ -2914,13 +2935,31 @@ Congratulations!
 I just want to say thank y'all for keeping me entertained all that time.
 
 [02:42:52] Art Bell:  
-Oh well, you're very welcome, and congratulations on top of it.
+Oh well, you're very welcome-
+
+[02:42:54] Caller 42 (Catherine):  
+And I'm-
+
+[02:42:54] Art Bell:  
+And congratulations on top of it.
 
 [02:42:56] Caller 42 (Catherine):  
 Okay, and I'm still listening at you, okay?
 
 [02:42:59] Art Bell:  
-Okay. Take care. Bye bye. Bye bye. West of the Rockies, you're on the air. Hello.
+Okay.
+
+[02:42:59] Caller 42 (Catherine):  
+Okay.
+
+[02:43:00] Art Bell:  
+Take care.
+
+[02:43:00] Caller 42 (Catherine):  
+Bye bye.
+
+[02:43:01] Art Bell:  
+Bye bye. West of the Rockies, you're on the air. Hello.
 
 [02:43:04] Caller 43:  
 Yes, is that me?

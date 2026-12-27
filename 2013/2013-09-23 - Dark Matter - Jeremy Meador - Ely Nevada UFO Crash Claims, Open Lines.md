@@ -1685,7 +1685,7 @@ I found it fascinating. The guy called about the mirror. I had an incident my wi
 Yes.
 
 [02:37:27] Caller 12:  
-And I sat up in the bed and I looked at that, and I was like, looked at her. So you hear that? She goes, Yeah. And I say, What in the world? And it just kept wiggling. And I was getting ready to get out of bed to go see what it was. And my wife grabs me. She goes, No, no, no, no, no, no. I says, Well, something's obviously in there. I don't know what, but anyway, the door just opened. Door handle to open, you know. And I was just, I was flabbergasted. I was just like, What, you know? And anyway, we had a mirror, one of those long rectangular mirrors, she does on that door. And just as that door opened, that mirror cracked.
+And I sat up in the bed and I looked at that, and I was like, looked at her. So you hear that? She goes, "Yeah." And I was like, "What in the world?" And it just kept wiggling. And I was getting ready to get out of bed to go see what it was. And my wife grabs me. She goes, "No, no, no, no, no, no, no." I says, "Well, something's obviously in there. I don't know what," but anyway, the door just opened. Door handle to open, you know. And I was just, I was flabbergasted. I was just like, What, you know? And anyway, we had a mirror, one of those long rectangular mirrors, she does on that door. And just as that door opened, that mirror cracked.
 
 [02:38:04] Art Bell:  
 I wonder. I wonder what it is about mirrors. Do you have any thoughts? There's something that has to do with paranormal and mirrors. I don't know what it is.
@@ -2057,7 +2057,13 @@ Thank you, Art.
 Thank you, and take care. I've always been ill disposed to red eyes, red glowing eyes. As a matter of fact, there was a story of a chupacabra. I think it turned out to be a dog. I'm not really sure, but part of the description of what this guy saw, he shot what he thought was a chupacabra, and they're still arguing, I think, about what it was. But it had red, glowing eyes. Don't like red eyes. Dark Matter, you're on the air. Hello.
 
 [02:58:39] Caller 18:  
-Hi, Art. Welcome back. Thank you. Mega Roswells to you.
+Hi, Art. Welcome back.
+
+[02:58:42] Art Bell:  
+Thank you.
+
+[02:58:45] Caller 18:  
+Mega Roswells to you.
 
 [02:58:47] Art Bell:  
 Excellent.
@@ -2138,7 +2144,13 @@ This is Mike from Dang it, shut up. From Modesto, California, Mega Roswell Ditto
 Thank you.
 
 [03:02:02] Caller 19 (Mike):  
-Wanted to ask you a question. Yeah. I have a cat, and I'm going to sound crazy because I'm not a nut. But this cat sits on numerous occasions, looking up at the ceiling and following something.
+Wanted to ask you a question.
+
+[03:02:05] Art Bell:  
+Yes.
+
+[03:02:06] Caller 19 (Mike):  
+I have a cat, and I'm going to sound crazy because I'm not a nut. But this cat sits on numerous occasions, looking up at the ceiling and following something.
 
 [03:02:20] Art Bell:  
 Now, I know. Oh yes. Oh no, you're not crazy. I've seen it all the time with my cats. They see things that we do not. There's no question about it.
@@ -2348,7 +2360,19 @@ Hi, this is Mike calling from Central California. I had a quick question. If you
 I might. Sure. Why not?
 
 [03:18:20] Caller 23 (Mike):  
-All right. I sure missed those. Anyways, I'll keep it short. That was it. Great to hear you back on seven. Yeah, I had some other stuff, but I totally forgot. Seven three.
+All right. I sure missed those. Anyways, I'll keep it short. That was it. Great to hear you back on.
+
+[03:18:25] Art Bell:  
+That was fast.
+
+[03:18:26] Caller 23 (Mike):  
+Seven- Yeah.
+
+[03:18:27] Art Bell:  
+All right.
+
+[03:18:27] Caller 23 (Mike):  
+Yeah, I had some other stuff, but I totally forgot. Seven three.
 
 [03:18:30] Art Bell:  
 Totally blew it out of your mind. Seven three. That's ham radio. Truth or trash. That's kind of fun, and it's very simple. You simply get somebody who's got a story. You know, it wouldn't be as easy for me because I'm not. I would have to actually screen the calls to some degree myself. To get somebody who's got a really outrageous story and let them tell it, and then kind of have a panel of three or four people to judge whether it's truth or trash, and then have the person come back and you know tell the panel if they're right or wrong. It's a lot of fun.
@@ -2360,7 +2384,7 @@ Ah, you're on Dark Matter. Hello. Hello. No, I guess you're not.
 Let's try this one. Dark Matter, you're on the air. Hi.
 
 [03:19:24] Caller 24:  
-Hi, Art Ross. How do you, my friends?
+Hi, Art. Roswell to you, my friends.
 
 [03:19:26] Art Bell:  
 Thank you.
@@ -2375,13 +2399,25 @@ Wait a minute!
 Couldn't explain it.
 
 [03:19:41] Art Bell:  
-When you were a kid throwing snowballs at cars, I've seen you. You saw a big orange fireball in the sky?
+When you were a kid throwing snowballs at cars-
+
+[03:19:44] Caller 24:  
+Yes, sir.
+
+[03:19:44] Art Bell:  
+I think I've seen you. You saw a big orange fireball in the sky?
 
 [03:19:48] Caller 24:  
-Yeah, in northeast Pennsylvania, and couldn't explain it. I looked it up on the internet, couldn't find
+Yeah, in northeast Pennsylvania, and couldn't explain it. I looked it up on the internet, couldn't find nothing.
 
 [03:19:54] Art Bell:  
-Nothing. Maybe it was a driver shooting back.
+Maybe it was a dr-
+
+[03:19:54] Caller 24:  
+But-
+
+[03:19:55] Art Bell:  
+Maybe it was a driver shooting back.
 
 [03:19:57] Caller 24:  
 It could have been. It could have been. But the second incident that we saw in that matter was right after 9/11. It was the week, more or less, the week going into the week after. We were driving up Newburgh, New York. We're 18-wheeler drivers, and we were doing drop and hooks, turn around, coming back. Well, you know that Stewart Airport's up there, and they have the Army base or whatever. We saw three lights in the sky right against Interstate 4 with a dome light, you know, like a reddish dome light in the middle. Guy with me, he's a die-hard Jehovah's Witness, and we both looked at it. We pulled over off the road down the road because we were a little nervous. This thing did not go up and down left or right. It like it went straight. It didn't, no hovering or nothing. I mean, we were underneath it, didn't see nothing. But a little bit ago, my cousin was going down the other direction because we all had to come down in the PA. He saw the same identical thing, but we had to get out away from the cell phone. You know, the towers are bad between the mountains. Cut the other side in the Pennsylvania. He called me, said you won't believe what I saw, and he got me hooked on you. I give him the reason why I'm loving that you're back. Well, he saw the identical thing down in Pennsylvania off Interstate 78.
