@@ -1112,25 +1112,37 @@ For a while in Vietnam, they kept saying, "Well, the bird flu is not present her
 Sure.
 
 [01:34:56] Gary C. Ridenour:  
-So they, it's very complicated in how they, you know, try to examine this virus.
+So they, it's very complicated on how they, you know, try to examine this virus, but-
 
 [01:35:02] Art Bell:  
-So we have not really managed to isolate and transport a human to human version of this virus to say the CDC for examination.
+So we have not really managed to isolate and transport a human to human version of this virus-
+
+[01:35:11] Gary C. Ridenour:  
+No.
+
+[01:35:11] Art Bell:  
+To, say, the CDC for examination.
 
 [01:35:14] Gary C. Ridenour:  
-No, it's they get to other countries and other countries look at it and you know they'll say we're not we don't think maybe their method of analyzing the genetic structure is not the way that we do it and that so we always get tend to get different sort of answers to the problem when we before we were talking about the three waves of flu in 1918 two of the waves were in 1918 were never reported because the military thought it was bad for morale.
+No, it's, um-
+
+[01:35:16] Art Bell:  
+Wow.
+
+[01:35:16] Gary C. Ridenour:  
+They get to other countries and other countries look at it, and, you know, they'll say, we're not-we don't think maybe their method of analyzing the genetic structure is not the way that we do it and that. So we always get-tend to get different sort of answers to the problem. When we were-before we were talking about the three waves of flu in 1918, two of the waves were in 1918, were never reported because the military thought it was bad for morale.
 
 [01:35:46] Art Bell:  
-I'm sure it was
+Oh, I'm sure it was.
 
 [01:35:47] Gary C. Ridenour:  
 During the war.
 
 [01:35:48] Art Bell:  
-Yeah,
+Yeah.
 
 [01:35:48] Gary C. Ridenour:  
-You know, and in the meantime, the Germans lost so many people from the flu that they suddenly in 19 late 1918 turned around and looked back to Germany and "Wow, we don't have any recruits. We've lost a whole lot of people that make all the weapons and bullets and things for us. They're gone. We got to find a way of, you know, suing for peace because we're out of the war." So they went ahead with the armistice and then the treaty of Versailles.
+You know, and in the meantime, the Germans lost so many people from the flu that they suddenly in 19-late 1918 turned around and looked back to Germany and said, "Wow, we don't have any recruits. We've lost a whole lot of people that make all the weapons and bullets and things for us. They're gone. We got to find a way of, you know, suing for peace because we're out of the war." So they went ahead with the armistice and then the treaty of Versailles.
 
 [01:36:20] Art Bell:  
 What kind of quarantines do you imagine we would see if we begin to see the real human-to-human transmission? Obviously, the whole world is going to be concerned, and they're going to take pretty draconian steps, I would think, very quickly.
