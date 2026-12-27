@@ -898,7 +898,7 @@ Think of it as a lever and a fulcrum.
 All right. And how is Mister DeLorean going to use it? And what do you can you tell us about anything about his plans? By the way, for a new car, while we're at it.
 
 [00:55:04] Tom Kasmer:  
-Well, he hasn't shared a lot of that with me, and I don't feel that I should overly question him. He's kind of built one car and made seventy seven hundred examples of it, and I respect his ability.
+Well, he hasn't shared a lot of that with me, and I don't feel that I should overly question him. He's kind of built one car and made 7,700 examples of it, and I respect his ability.
 
 [00:55:24] Art Bell:  
 All right.

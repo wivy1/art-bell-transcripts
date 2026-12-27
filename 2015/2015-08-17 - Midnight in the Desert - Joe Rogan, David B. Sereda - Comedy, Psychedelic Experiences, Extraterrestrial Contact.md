@@ -767,7 +767,7 @@ And I said, "Oh yeah, I've been there. I actually had lunch with Glenn Seaborg t
 And how many of them wanted to talk about it?
 
 [00:52:37] David B. Sereda:  
-And not one. And Seaborg didn't look at me crazy that day when I said I saw the saucer. He said his assistant Albert Giorgio had thirty seven levels above top secret. He told me Seaborg had, and Seaborg said, "There's nobody working on anything like that in our government." So he said, "I don't know what it was."
+And not one. And Seaborg didn't look at me crazy that day when I said I saw the saucer. He said his assistant Albert Giorgio had 37 levels above top secret. He told me Seaborg had, and Seaborg said, "There's nobody working on anything like that in our government." So he said, "I don't know what it was."
 
 [00:52:59] Art Bell:  
 Was it Close Encounters of the Third Kind? I think it was where they were showing the air traffic controller and the plane saw a UFO just right by it. The controller said, "You want to report this?" "No, I don't want to report one of those."

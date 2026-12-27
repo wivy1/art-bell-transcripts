@@ -2640,7 +2640,7 @@ Wonderful. I have information for you about the machine that the alien used few 
 Oh yes?
 
 [02:18:56] Caller 36:  
-I found it yesterday on the internet. They are selling telephone that can disguise your voice in sixteen different ways for 59.95.
+I found it yesterday on the internet. They are selling telephone that can disguise your voice in 16 different ways for 59.95.
 
 [02:19:04] Art Bell:  
 59.95. That seems like a...

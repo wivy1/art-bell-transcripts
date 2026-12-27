@@ -172,7 +172,7 @@ If we can activate just your audience to get others involved, and we cause that 
 Are you going to get into any of the debates?
 
 [00:23:55] Heather Anne Harder:  
-Well, again, that's up to the American people. If I can raise the $5,000 in twenty states. I have to be invited into the debates because it's part of the rules. The stronger my base through popular support through the contributions as required by FEC.
+Well, again, that's up to the American people. If I can raise the $5,000 in 20 states. I have to be invited into the debates because it's part of the rules. The stronger my base through popular support through the contributions as required by FEC.
 
 [00:24:11] Art Bell:  
 Excuse me. Do you mean $5,000 in each state or $5,000 in each twenty states?

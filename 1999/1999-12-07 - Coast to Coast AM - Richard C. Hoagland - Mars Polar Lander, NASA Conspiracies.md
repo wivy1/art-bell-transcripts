@@ -818,7 +818,7 @@ Zero eight.
 Two zero. Got it.
 
 [01:07:11] Richard C. Hoagland:  
-Now, if they're really lazy or they want to be super anonymous and go through fifteen different ISPs and repeaters and bounce off nine satellites so that no one ever well, we can do that now.
+Now, if they're really lazy or they want to be super anonymous and go through 15 different ISPs and repeaters and bounce off nine satellites so that no one ever well, we can do that now.
 
 [01:07:21] Art Bell:  
 Yeah, I know.

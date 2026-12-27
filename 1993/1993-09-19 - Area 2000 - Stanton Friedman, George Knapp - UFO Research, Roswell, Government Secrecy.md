@@ -218,7 +218,7 @@ I'm still here.
 Good. So you'll be here in Las Vegas lecturing then?
 
 [00:25:06] Stanton Friedman:  
-Yes, that's at the beginning of a tour that's going to last five weeks, sixteen talks. I hope I'm up to it. I'm not as young as I used to be for this sort of thing. Lots of colleges, management clubs, even two planetarium lectures and a library conference or two. It's going to be a busy time.
+Yes, that's at the beginning of a tour that's going to last five weeks, 16 talks. I hope I'm up to it. I'm not as young as I used to be for this sort of thing. Lots of colleges, management clubs, even two planetarium lectures and a library conference or two. It's going to be a busy time.
 
 [00:25:26] Art Bell:  
 But sounds fascinating. My point was that with your belief that the government is covering up all of this with regard to UFOs, that in itself is so incredible that they could keep successfully such a secret, that I just wonder why you're so hesitant to believe that a more minor matter like Bob Lazar couldn't be taken care of.

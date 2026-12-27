@@ -1968,7 +1968,7 @@ My list, pardon me, my guide. It isn't just a list because I give a brief descri
 Right, of course not.
 
 [01:51:49] Wayne Green:  
-And one of the things that I ask in there: look, if you run into a book that I'm crazy if I haven't read, let me know. And I'm about 100 books behind here on reading the ones that they recommended. And as a matter of fact, Barnes & Noble called yesterday. Says we have fifteen more books.
+And one of the things that I ask in there: look, if you run into a book that I'm crazy if I haven't read, let me know. And I'm about 100 books behind here on reading the ones that they recommended. And as a matter of fact, Barnes & Noble called yesterday. Says we have 15 more books.
 
 [01:52:03] Art Bell:  
 So in other words, they come to you and submit books for your list, huh?

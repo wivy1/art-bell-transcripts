@@ -2497,7 +2497,7 @@ Look, I have always argued from the moment I got into this and realized that the
 Yep.
 
 [02:25:24] Richard C. Hoagland:  
-Do you realize that if we send an expedition, even a robotic expedition, that could bring samples back, and we went into laboratories at Cydonia and simply took the bottles off the shelf and sent them home. We might find the most astonishing cures for the top fifty diseases of humankind in the world, particularly if those folks were related and more advanced than us. The benefits so far outweigh not knowing, and if the impediment to not knowing is a political hangup.
+Do you realize that if we send an expedition, even a robotic expedition, that could bring samples back, and we went into laboratories at Cydonia and simply took the bottles off the shelf and sent them home. We might find the most astonishing cures for the top 50 diseases of humankind in the world, particularly if those folks were related and more advanced than us. The benefits so far outweigh not knowing, and if the impediment to not knowing is a political hangup.
 
 [02:25:56] Art Bell:  
 Okay, you know what else we might find out, Richard? I mean, I'm glad you said that. But suppose, for example, we found out that what killed Mars and killed all the previous residents of Mars is soon going to kill us. That might be something that you might not want to put on tomorrow's Daily News headline,

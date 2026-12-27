@@ -476,7 +476,7 @@ Believe that it accounts for about 20% of the gross national product of this cou
 [00:48:13] Ted Flynn:  
 It's huge. That means you know you get the G7 nations, the largest seven nations in the world that lend money. California is about the eighth largest country in the world.
 
-If you put it in perspective like that, yet in one of the top one hundred businesses in the eighth largest country in the world, pornography is in there, and the center of all pornography for the United States was the epicenter of the earthquake, Northridge, California.
+If you put it in perspective like that, yet in one of the top 100 businesses in the eighth largest country in the world, pornography is in there, and the center of all pornography for the United States was the epicenter of the earthquake, Northridge, California.
 
 [00:48:44] Art Bell:  
 All right, Ted. Look, I want to stop you there. Every line I have is ringing. People want to talk to you. Let's let them get on the line. East of the Rockies, you're on the air with Ted Flynn. Where are you calling from, please?
