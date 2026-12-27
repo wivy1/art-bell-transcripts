@@ -340,7 +340,7 @@ Fact, this Sunday, I'm going to be doing a show with Stanton Friedman, who will 
 Thank you, Art.
 
 [00:41:13] Art Bell:  
-And I trust Stephen, you are still there.
+And I trust, Stephen, you are still there.
 
 [00:41:16] Stephen Bassett:  
 Certainly, Joe. Welcome to the party.

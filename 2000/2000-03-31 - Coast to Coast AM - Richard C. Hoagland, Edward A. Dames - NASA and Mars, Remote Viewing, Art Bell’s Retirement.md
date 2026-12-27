@@ -496,7 +496,7 @@ Good. He's a remarkable man, isn't he?
 He is indeed, and despite his humbleness, he is the father of remote viewing.
 
 [00:57:05] Art Bell:  
-It was hard for me to understand Ed, how such a great natural like Ingo Swann was used to come up with what eventually became these very strict protocols that were used in the military. He explained it, but I still didn't fully understand it. Maybe you can tell me how that happened.
+It was hard for me to understand, Ed, how such a great natural like Ingo Swann was used to come up with what eventually became these very strict protocols that were used in the military. He explained it, but I still didn't fully understand it. Maybe you can tell me how that happened.
 
 [00:57:29] Ed Dames:  
 It is a long story, but I can try to make it a short one. Ingo was one of the few great naturals in this country in this era. He mentioned a few others: Hella Hammid, Harold Sherman were two others that were very good. Pat was the first one that were utilized as a baseline by the intelligence community to see if we could utilize their talents to gain access to programs that were very classified in other countries.

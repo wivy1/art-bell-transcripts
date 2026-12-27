@@ -392,7 +392,7 @@ For at least yeah, days or weeks.
 Yeah, it just keeps getting worse. The more we talk about it, it's that's why so many people I've seen on the news, national news stories, are just crying because it's just it's terrible. If this comes to pass as it looks right now, it'll definitely dwarf. This is not a bold statement. It'll dwarf what we went through with September 11th in terms of loss of life.
 
 [00:41:09] Art Bell:  
-Mark the temperatures in the Gulf, the water in the 90s that's feeding this godforsaken storm. How unusual is it for the Gulf waters to be at 85 and then well into even the 90-degree mark and better? That seems awfully hot, right? Isn't it?
+Mark, the temperatures in the Gulf, the water in the 90s that's feeding this godforsaken storm. How unusual is it for the Gulf waters to be at 85 and then well into even the 90-degree mark and better? That seems awfully hot, right? Isn't it?
 
 [00:41:32] Mark Sudduth:  
 Yes, it's very unusual. We typically see waters in the mid 80s in the Gulf of Mexico, even off the coast of North Carolina, where I live. The water temperature is 30 degrees Celsius, are getting very close to 86, 87 degrees Fahrenheit, and that is well above normal. Most of the Atlantic Basin is very much above normal right now, temperature-wise on the sea surface, and also the deeper that water is warm, the more upper oceanic heat content is available for these lethal hurricanes, and the Gulf of Mexico has areas of very high upper oceanic heat content.

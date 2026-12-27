@@ -1663,7 +1663,7 @@ Okay.
 Number one reason doesn't work because they are in fact plenty big enough. They'd be the size of a full moon in the sky.
 
 [02:19:34] Art Bell:  
-Although James, it does work if you consider that they're seen in the ultraviolet.
+Although, James, it does work if you consider that they're seen in the ultraviolet.
 
 [02:19:38] James Oberg:  
 Well, that was his third. Right. We're working through the list from the beginning.

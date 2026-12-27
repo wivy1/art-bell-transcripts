@@ -65,7 +65,7 @@ To a considerable extent, yeah.
 How many of you out there bought what you just heard?
 
 [00:06:11] Linda Moulton Howe:  
-So Art I don't think that John Carlin at the National Archives is the problem. I think this story is pointing at the National Research Laboratory. The right hand doesn't know what the left hand is doing and that there is a possibility that if there is that kind of — left hand not knowing what the right hand is doing, somebody may have done this deliberately and that is what bothers me a lot.
+So, Art, I don't think that John Carlin at the National Archives is the problem. I think this story is pointing at the National Research Laboratory. The right hand doesn't know what the left hand is doing and that there is a possibility that if there is that kind of — left hand not knowing what the right hand is doing, somebody may have done this deliberately and that is what bothers me a lot.
 
 [00:06:41] Art Bell:  
 Well that's where I was going too.

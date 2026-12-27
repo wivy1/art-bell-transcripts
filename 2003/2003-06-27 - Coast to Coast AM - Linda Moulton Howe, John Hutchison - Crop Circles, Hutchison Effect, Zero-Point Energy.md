@@ -1750,7 +1750,7 @@ Anybody specifically. So I'll delete the reference to that.
 Sorry about that.
 
 [01:54:17] Art Bell:  
-But I mean, you've been that close, huh? And you would see somebody like you-they're always John going to suffer at the hands of their own government. They're going to suffer at the hands of industry that doesn't want something out there yet. I mean, somebody like you're nobody in terms of their willingness willingness to step over you and stomp on you like.
+But I mean, you've been that close, huh? And you would see somebody like you-they're always, John, going to suffer at the hands of their own government. They're going to suffer at the hands of industry that doesn't want something out there yet. I mean, somebody like you're nobody in terms of their willingness willingness to step over you and stomp on you like.
 
 [01:54:38] John Hutchison:  
 Oh

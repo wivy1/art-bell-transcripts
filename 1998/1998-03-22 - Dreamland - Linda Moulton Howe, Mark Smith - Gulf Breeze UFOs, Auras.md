@@ -131,7 +131,7 @@ Well, I think it might be an exit on an interterrestrial highway. You know, Gulf
 Very impressive. So I know, I know, being here that we are in a watery area that is just surrounded by all kinds of navy and military operations in this entire Pensacola Gulf Breeze area, and it seems that military areas have always drawn this phenomena for whatever the reason.
 
 [00:12:58] Art Bell:  
-Well, actually, even if you want to imagine Linda that it might be some sort of dimensional vehicle, his point is well taken that there could be natural entry and exit points for such things. It's within reason.
+Well, actually, even if you want to imagine, Linda, that it might be some sort of dimensional vehicle, his point is well taken that there could be natural entry and exit points for such things. It's within reason.
 
 [00:13:11] Linda Moulton Howe:  
 It's true. That's true, and because there's been so much activity, why does it cycle? It was only on March 20th on Friday night, 6:15, that Don is then traveling with his wife Cindy, they're on one of the big bridges here, and Cindy, start out with what you saw.

@@ -1005,7 +1005,7 @@ Willie, the the other people who work with you, like Gator, who listens to this 
 Oh yeah, yeah. It's a very gypsy you know, lifestyle, and you have to love that.
 
 [00:57:49] Art Bell:  
-Listen, country music. The guy who called from Oregon. Are there places Willie that you go back to a whole lot, and then places you don't get to too frequently? Is that the way it works, or are you like all over the place?
+Listen, country music. The guy who called from Oregon. Are there places, Willie, that you go back to a whole lot, and then places you don't get to too frequently? Is that the way it works, or are you like all over the place?
 
 [00:58:06] Willie Nelson:  
 Well, there are certain places that I really enjoy playing. That I some of them that I've been playing since I really first started playing. Places like John T. Floore's and Helotes, and well, there's maybe a few of those around the country. There's Dewey Groom Longhorn Club in Dallas. There was the now there's new big big beer joints, you know, opening up all over the country. But I like to go back to those old places that I used to play because the atmosphere is still there.
@@ -1065,7 +1065,7 @@ That's I was in Finland about a year ago. That's a really interesting part. What
 Oh, I love it. It's beautiful. I like all of that area up there.
 
 [01:00:16] Art Bell:  
-I was in Helsinki, and it's an amazing part of the world. It really is an amazing. I mean, it's old, but it's clean. And somehow Willie, in our cities in America, when they get old, they're not clean.
+I was in Helsinki, and it's an amazing part of the world. It really is an amazing. I mean, it's old, but it's clean. And somehow, Willie, in our cities in America, when they get old, they're not clean.
 
 [01:00:30] Willie Nelson:  
 Yeah. No, I really do like the places that I've been up in there. Norway, I love Norway. Have you ever been there?

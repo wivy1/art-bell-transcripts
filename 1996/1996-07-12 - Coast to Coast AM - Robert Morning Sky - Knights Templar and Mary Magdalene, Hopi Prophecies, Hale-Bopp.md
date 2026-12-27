@@ -1573,7 +1573,7 @@ Yes.
 Okay, Art. You got it.
 
 [02:08:18] Art Bell:  
-We'll be right back. Now to Robert Morning Sky. Robert again, thank you for staying on because the last hour after this incredible four hours plus now, I would have just been answering questions that you should have been answering, and I'd be sitting here saying, "Well, that's a question you should be asking, Mister Morning Sky."
+We'll be right back. Now to Robert Morning Sky. Robert, again, thank you for staying on because the last hour after this incredible four hours plus now, I would have just been answering questions that you should have been answering, and I'd be sitting here saying, "Well, that's a question you should be asking, Mister Morning Sky."
 
 [02:08:59] Robert Morning Sky:  
 Well, I thank thank you very much. You know, for the opportunity. It's obvious I am a little tired in that, but the response, the you know, the people that have been calling and that

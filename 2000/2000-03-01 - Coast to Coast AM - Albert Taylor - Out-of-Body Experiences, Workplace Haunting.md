@@ -2708,7 +2708,7 @@ You guys have been touching on a lot of stuff that directly impacts my ever-chan
 Mm-hmm.
 
 [02:42:45] Caller 9:  
-But instead of getting to all that, and instead of like debating a lot of, I'm next. I come from a an ex-Protestant background, so I really I enjoyed your joke Art about how do you know you don't you're not being bamboozled by an entity. But instead of getting into all...
+But instead of getting to all that, and instead of like debating a lot of, I'm next. I come from a an ex-Protestant background, so I really I enjoyed your joke, Art, about how do you know you don't you're not being bamboozled by an entity. But instead of getting into all...
 
 [02:43:04] Art Bell:  
 Oh, I was not totally joking about that at all. I mean...
@@ -3161,7 +3161,7 @@ Hello.
 Hello. Yes.
 
 [03:14:38] Caller 15:  
-Hi. Yeah. Yeah. He was name dropping Dannion Brinkley about the great work with the hospices and you know people feed the poor. But my question was specifically this: that I know, and and you have stated this Art on your show that when this sort of event occurs, there's a tremendous amount of fear. And the point is, I have seen just as your your guest
+Hi. Yeah. Yeah. He was name dropping Dannion Brinkley about the great work with the hospices and you know people feed the poor. But my question was specifically this: that I know, and and you have stated this, Art, on your show that when this sort of event occurs, there's a tremendous amount of fear. And the point is, I have seen just as your your guest
 
 [03:15:05] Art Bell:  
 The hooded hooded

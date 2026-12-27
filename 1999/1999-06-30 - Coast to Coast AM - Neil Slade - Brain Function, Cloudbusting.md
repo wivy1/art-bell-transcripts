@@ -2494,7 +2494,7 @@ Oh, now that's a winner! Have a better place all around, sure. But you know what
 I think it almost requires it. I think we have to get smarter, and we have to use those frontal lobes types of behaviors to evolve as a civilization. You know, one can see one's personal life dramatically improve. You get along with people much, much better when you're clicking forward. You don't get in fights with people. You find yourself in situations. You find yourself not being in stressful situations. So if you multiply that times, you know, many people in the population, I think you'll find it's true. The TM people, you know, many, many years ago, found that when they had a certain percentage of people meditating, which is a frontal lobe's type of activity, in a population, the crime rate went down in the particular city that they were trying to experiment in. So all the evidence leads to what this gentleman was proposing as being the case.
 
 [02:13:07] Art Bell:  
-Well, the only place Neil that you and I disagree is with respect to the possible negative uses of these energies. I think they are equal to the possible positive uses, and I know you don't.
+Well, the only place, Neil, that you and I disagree is with respect to the possible negative uses of these energies. I think they are equal to the possible positive uses, and I know you don't.
 
 [02:13:22] Neil Slade:  
 Yeah.

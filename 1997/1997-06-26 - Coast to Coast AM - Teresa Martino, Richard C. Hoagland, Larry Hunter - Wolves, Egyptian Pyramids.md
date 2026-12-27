@@ -2132,7 +2132,7 @@ Or that that he was that that references to that he was there, not that I ever t
 I understand that. Right.
 
 [02:46:22] Larry Hunter:  
-That was two of the new items that he put on this agenda. That I had my own research going on, and I'm doing other things that also at a later time, if we have the time, I'd like to share with you Art and your listeners the research that I've been doing over about an 18 year
+That was two of the new items that he put on this agenda. That I had my own research going on, and I'm doing other things that also at a later time, if we have the time, I'd like to share with you, Art, and your listeners the research that I've been doing over about an 18 year
 
 [02:46:39] Art Bell:  
 Period. Okay, we will get to that. Let me ask you this: the confrontation that will occur or is occurring this morning between the general, the police, and Zahi Hawass. If it turns out that that Zahi has been doing this without legitimate authority, what will happen?

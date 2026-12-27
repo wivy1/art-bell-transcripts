@@ -2000,7 +2000,7 @@ You mean statues of gargoyles?
 Well, that's what I was wondering. I heard that on that other planet, there are gargoyle-like people. I was wondering if these ones might be in hibernation or something.
 
 [02:31:40] Art Bell:  
-Well, you're right about one thing. He is all over Europe. There are statues of gargoyles. I mean, they're everywhere. They're very common, and I suppose that you would suggest Nancy that these are
+Well, you're right about one thing. He is all over Europe. There are statues of gargoyles. I mean, they're everywhere. They're very common, and I suppose that you would suggest, Nancy, that these are
 
 [02:31:57] Nancy Lieder:  
 Past life forms that somebody saw, like the Book of the Vedas from India. Could I have the Zetas answer that? I personally don't know.

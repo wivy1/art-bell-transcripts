@@ -1217,7 +1217,7 @@ Yeah, bad, bad, bad.
 Methane and sugar they go methane way. That's not the bio way. Bio is through different kinds of renewable energy that's less polluting than any petroleum. I guess the figure in the newspapers and even off-roading diesel trucks. So you know, do you think your car is going to be slow? You can have an off-road diesel truck that'll kick ass. They actually say it lubricates better than regular diesel, and is 78% less pollutant. Also, the fact that the Earth needs 70%-the top scientists in the world are saying this. Earth needs 70% of what we are right now to keep our CO2 gases at this level. We need to quit by 70%. The number one pollutant factor is motor vehicles. I've heard.
 
 [02:17:49] Art Bell:  
-Okay, let's let the - Morgan hold tight a moment. Morgan, hold tight. Let's let the professor comment on that.
+Okay, let's let the - Morgan, hold tight a moment. Morgan, hold tight. Let's let the professor comment on that.
 
 [02:17:56] Peter Ward:  
 Well, there's certainly an awful lot of motor vehicles putting a tremendous amount of pollutants in, but don't forget that an awful lot of energy comes from coal-fired plants as well. And we in the United States are thought to be the are called the Saudi Arabia of coal. As oil gets more expensive, once again we start looking back at coal plants, and these are tremendously hard on the environment. It's funny; I just got an email in that said, "Ask me who did I vote for in the last presidential elections." I don't know. It's interesting topic, and all of this, of course, is economics. It's all political, but it's all about species survival. Again, not so much humans, but certainly those animals and plants around us.

@@ -458,7 +458,7 @@ Yeah, it was something like that, I guess. I don't remember any of that because 
 Okay, oh.
 
 [00:18:18] Caller 5 (Pete):  
-Okay, and I've got, and I've still got to this day. This is the first time Art I've ever told anybody the story. I told my wife a little bit about it because I really believe that you know things are going to happen here. Yes. With you know these sightings that they've been having over right now,
+Okay, and I've got, and I've still got to this day. This is the first time, Art, I've ever told anybody the story. I told my wife a little bit about it because I really believe that you know things are going to happen here. Yes. With you know these sightings that they've been having over right now,
 
 [00:18:33] Art Bell:  
 We don't have a lot of time here. You had a pain in your chest.

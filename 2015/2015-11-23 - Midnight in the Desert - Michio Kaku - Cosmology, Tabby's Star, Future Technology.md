@@ -807,7 +807,7 @@ And you said somewhere in the future. So I'm very glad to
 Okay.
 
 [01:52:49] Caller 4 (Magus):  
-See you made this happen. Now, what I want to know is: Do you think Doctor Kaku that maybe somewhere, hundreds of years into the future, string theory and what scientists work on proving now, could be obsolete? Maybe we could learn that the universe functions very, very differently than what we think happens now. And my second question is regarding to the terrorists and their impact on scientific discoveries. Do you think that maybe it's not just them, like you said, also the U.S. Congress and maybe countries in general or even big companies? No one wants scientific achievements because everything is about money. I mean, you need if you discover a new energy source. Who's to say that that will be free?
+See you made this happen. Now, what I want to know is: Do you think, Doctor Kaku, that maybe somewhere, hundreds of years into the future, string theory and what scientists work on proving now, could be obsolete? Maybe we could learn that the universe functions very, very differently than what we think happens now. And my second question is regarding to the terrorists and their impact on scientific discoveries. Do you think that maybe it's not just them, like you said, also the U.S. Congress and maybe countries in general or even big companies? No one wants scientific achievements because everything is about money. I mean, you need if you discover a new energy source. Who's to say that that will be free?
 
 [01:53:53] Art Bell:  
 All right, all right. There's two questions there. So, string theory obsolete?

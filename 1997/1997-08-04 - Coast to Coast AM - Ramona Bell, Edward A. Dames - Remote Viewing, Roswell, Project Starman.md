@@ -1058,7 +1058,7 @@ Sure.
 They that microwave radiation fades in and out, and Carl Sagan, when he co-authored this paper, he realized that this is a great problem-that you could have a signal that's here one moment and gone the next, and never realize that that might be an actual a steady extraterrestrial intelligent signal.
 
 [01:47:46] Art Bell:  
-Interesting, you should mention that because I believe Ed that it is absolutely correct that SETI has detected I don't know a two or three dozen signals at various times that it thought might have been of a not natural origin, but they were unable to hold on to them, and that's fact.
+Interesting, you should mention that because I believe, Ed, that it is absolutely correct that SETI has detected I don't know a two or three dozen signals at various times that it thought might have been of a not natural origin, but they were unable to hold on to them, and that's fact.
 
 [01:48:09] Ed Dames:  
 Yes, and I, but a very advanced race will probably not use microwave radiation to communicate for technical reasons that I won't go into tonight. But suffice it to say that the way we arrived at the right way to do it was via technical remote viewing. We actually looked at what would be the proper beacon or signal to gain contact, and that was a laser. There's an aspect of the SETI program that looks at the visual spectrum.

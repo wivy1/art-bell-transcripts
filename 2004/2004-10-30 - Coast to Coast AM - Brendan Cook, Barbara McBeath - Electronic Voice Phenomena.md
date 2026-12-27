@@ -1187,7 +1187,7 @@ All right, that was Brendan. Just and it's acting weird. Was the electromagnetic
 This was actually it was going all the way up to about 13 millivolts, and when you know figure that the average reading in this home was about 0.4, I mean it was pretty high fluctuations. I mean even for a lot of things that we have seen with it, do you think that has been one of the highest?
 
 [01:13:51] Art Bell:  
-Yes. Do you? That's interesting. Do you think Brendan that it takes that electromagnetic energy to make that communication or make a manifestation something that you can see is electromagnetic force? What's involved in
+Yes. Do you? That's interesting. Do you think, Brendan, that it takes that electromagnetic energy to make that communication or make a manifestation something that you can see is electromagnetic force? What's involved in
 
 [01:14:09] Brendan Cook:  
 You know I actually I do think that they use this energy to do it, and I you know I don't know if they're creating this energy or using the energy that's already there, and then somehow amplifying it. But I think, you know, a lot of this correlates with the, you know, you've heard this story all the time that somebody's going to investigate ghosts and all their equipment fails. And I think, you know, these entities and these ghosts are actually using the batteries and, you know, any sort of power that they can gather to manifest themselves.

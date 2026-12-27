@@ -1043,7 +1043,7 @@ Right.
 And because I've been going all across the country and teaching remote viewing seminars with my whole spiritual remote viewing aspect of this, of trying to take this wondrous technology out of I think what the military's done to it and use it for you know peace and prosperity, and you know use it for health and healing and personal enrichment. I'm tapped into a fabulous base of people who have been immensely talented and very, very gifted in regards to remote viewing. And you know, I sort of I've laughingly called these people the Doom Patrol because I'm in the process of giving them coordinates of things that I want to know. And if I actually get a chance to work with these guys and do something, I mean, my one, I mean, my biggest sorrow in doing all of this has been that you know it's great to get up on the radio and maybe publish all this, but I just see over and over and over and over ways that we could stop things or give a warning and to actually be listened to.
 
 [01:36:50] Art Bell:  
-Wow! How Sean do we stop things?
+Wow! How, Sean, do we stop things?
 
 [01:36:54] Sean David Morton:  
 Well, like for example, the classic example is that they found a nuclear bomb in New York Harbor for God for goodness' sakes. You know, using a person of this type of ability. I mean, there you are. You know, possibly that you know maybe they'll round up Bin Laden or maybe they'll you know here's the guy that before I did the remote viewing I thought he was killed in the first part of February, but maybe he was just wounded by because remember there were reports on the 4th of February.

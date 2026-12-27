@@ -101,7 +101,7 @@ When did you get sick, and what kind of illness did you contract?
 From January to July of 1991, I served as a flight nurse in a reserve unit, Kelly Air Force Base, as the 32nd Air Evacuation Squadron at Kelly Air Force Base,
 
 [00:11:52] Art Bell:  
-Texas. I know it. I was Air Force medic, also Joyce.
+Texas. I know it. I was Air Force medic, also, Joyce.
 
 [00:11:55] Joyce Riley:  
 Oh, really?

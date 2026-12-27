@@ -98,7 +98,7 @@ Well he's probably celebrating. In fact we are going to pop champagne corks tomo
 Now I of course am at risk of having to eat a really foul shoe, and by the way people have been sending me recipes.
 
 [00:07:27] Art Bell:  
-Most of them recommending hot sauce. You know something very hot that would allow digestion or more likely indigestion, but at least consumption of a shoe. Robert Ghost Wolf you're there right?
+Most of them recommending hot sauce. You know something very hot that would allow digestion or more likely indigestion, but at least consumption of a shoe. Robert Ghost Wolf, you're there right?
 
 [00:07:40] Robert Ghost Wolf:  
 I'm here.
@@ -191,7 +191,7 @@ You promised, yeah, you promised now.
 I know, well come on I haven't teased people for a long time, Art. I've been very good about that.
 
 [00:17:00] Art Bell:  
-I want to add one little quick thing here in a sorta of a sense that you probably won't understand Richard. I feel sorry for Michael Baumann. In other words.
+I want to add one little quick thing here in a sorta of a sense that you probably won't understand, Richard. I feel sorry for Michael Baumann. In other words.
 
 [00:17:12] Richard C. Hoagland:  
 You know, I wanted to say the same thing. Michael was in the meeting today and I want everyone to know that I had a chance to observe this man close-up and this is a man literally between a rock and a hard place.

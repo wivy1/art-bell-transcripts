@@ -1663,7 +1663,7 @@ Pretty cynical.
 Well, you have to talk to the right people that that know the inside story. What I wanted to ask you was: last week, Art was talking about a lady was on the phone saying how meat can cause Alzheimer's, can cause cancer, and what do you think about eating beef?
 
 [02:22:51] Art Bell:  
-Well, there are of course some people who believe Dr. Klatz that Alzheimer's is really BSE, you know, mad cow.
+Well, there are of course some people who believe, Dr. Klatz, that Alzheimer's is really BSE, you know, mad cow.
 
 [02:23:01] Ronald Klatz:  
 Well, there is an awful lot to be concerned about with mad cow disease, prion disease, and the prion particles suspiciously like the neurotangles that can occur, that that that do occur, and are pathognomonic of the lesions for Alzheimer's disease. And that connection has not been disproven as of yet. And so there are people who are concerned about that, and there are people who are concerned that the United States is not really testing its cattle for prion disease. The only beef that I would eat today would be beef from Japan because 100% of their cattle is tested for prion disease.

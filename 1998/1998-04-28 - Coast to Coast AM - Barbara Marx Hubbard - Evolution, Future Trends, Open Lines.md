@@ -896,7 +896,7 @@ Ah.
 That is animating everything, and that evolution is a process whereby that intelligence manifests itself.
 
 [01:17:20] Caller 3 (John):  
-But you think Barbara that we collectively can become the intelligent being, and you're not willing to submit yourself to an all and mighty powerful God. That's your problem, Barbara. You have lost hope because you're trying to. Your hope is placed in mankind, and you see how mankind is falling, Barbara.
+But you think, Barbara, that we collectively can become the intelligent being, and you're not willing to submit yourself to an all and mighty powerful God. That's your problem, Barbara. You have lost hope because you're trying to. Your hope is placed in mankind, and you see how mankind is falling, Barbara.
 
 [01:17:40] Barbara Marx Hubbard:  
 I believe we were created by a magnificent process of creation, and that in our deepest essence, that process of creation, what you call that all mighty supreme reality, is reflected in us through us. I think

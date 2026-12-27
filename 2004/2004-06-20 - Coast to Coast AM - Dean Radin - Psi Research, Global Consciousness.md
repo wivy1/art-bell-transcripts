@@ -911,7 +911,7 @@ Huh.
 And that also is a quantum process. So ultimately, the random events that we're working with are quantum physical processes, which are, as far as we can tell, completely random. So the point of using these is that you're right. It's like a feather touch. It would take close to no energy at all in order to influence the effect, and it also is convenient because these things are very easy to monitor with a computer, so you can have completely automated experiments.
 
 [01:07:51] Art Bell:  
-Dean, Dean, excuse me. Do you think Dean that the feather touch experiments that you're doing are necessary because of the nature of the power of the mind to influence such events being inherently weak at this point? And do you think that we are at its very beginning of development? In other words, do you think that that power could be increased, perhaps, and focused to produce more than a feather touch?
+Dean, Dean, excuse me. Do you think, Dean, that the feather touch experiments that you're doing are necessary because of the nature of the power of the mind to influence such events being inherently weak at this point? And do you think that we are at its very beginning of development? In other words, do you think that that power could be increased, perhaps, and focused to produce more than a feather touch?
 
 [01:08:24] Dean Radin:  
 That's an excellent question. What a good question. A complete answer would take around six hours. But the short answer, I think, is that we're dealing with something which is very similar to talent, like sports talent.

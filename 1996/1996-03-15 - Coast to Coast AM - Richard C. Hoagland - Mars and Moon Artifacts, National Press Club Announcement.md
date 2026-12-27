@@ -2025,7 +2025,7 @@ For short term gain and long term. You know, it's like if it's not on my watch, 
 It sure does. West-
 
 [02:21:55] Richard C. Hoagland:  
-It's up to the democracy function. That's what all this technology in the hands of ordinary folks has got to do. That's why Art doing your show tonight, prior to this thing, is most important.
+It's up to the democracy function. That's what all this technology in the hands of ordinary folks has got to do. That's why, Art, doing your show tonight, prior to this thing, is most important.
 
 [02:22:07] Art Bell:  
 I understand.

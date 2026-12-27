@@ -641,7 +641,7 @@ Yes, sir.
 Yeah.
 
 [02:04:03] Caller 1:  
-I was wondering, do you see John possibly in the next couple of years, from your election coming up in 2008, that there could be a third political party created in America, combining the most intelligent, reasonable Democrats with the most intelligent, reasonable Republicans?
+I was wondering, do you see, John, possibly in the next couple of years, from your election coming up in 2008, that there could be a third political party created in America, combining the most intelligent, reasonable Democrats with the most intelligent, reasonable Republicans?
 
 [02:04:19] Art Bell:  
 What a very good question. Actually,

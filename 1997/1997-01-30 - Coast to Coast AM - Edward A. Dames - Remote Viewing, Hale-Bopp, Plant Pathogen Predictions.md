@@ -826,7 +826,7 @@ Do you know about this intelligence?
 They're not they're not human. That's all. That's about as much as I can say right now.
 
 [01:16:36] Art Bell:  
-They're not human. I remember you predicting Ed a spiritual event, some massive event that would affect everybody. I guess Wormwood, if that's what it is, would qualify.
+They're not human. I remember you predicting, Ed, a spiritual event, some massive event that would affect everybody. I guess Wormwood, if that's what it is, would qualify.
 
 [01:16:55] Ed Dames:  
 No, that's not it. It's something. This pathogen appears to run its course in about three years, and essentially, it either becomes dormant or it's engineered to live out its lifespan the same way our lives are. We have a clock inside, and when the time's up, it's up. So humans are alive then, Earth seems to be replanted, and I won't go into that right now. We just we don't have a lot of indication what's happening there.
@@ -1597,7 +1597,7 @@ Hi, it's John from San Clemente.
 Hi, John.
 
 [02:14:26] Caller 7 (John):  
-And you know, I've just been reading Fred Hoyle's work on diseases from space. That talks about the some of the technical aspects of pathogens falling from the tails of comets. It's pretty fascinating. Anyway, I've also been reading Schnabel's book, and in the epilogue he talks about a prediction Ed that you had made in March 1993 about pregnant females giving birth in the New Mexican desert. And I'm wondering whatever happened to that prediction? Did it come true?
+And you know, I've just been reading Fred Hoyle's work on diseases from space. That talks about the some of the technical aspects of pathogens falling from the tails of comets. It's pretty fascinating. Anyway, I've also been reading Schnabel's book, and in the epilogue he talks about a prediction, Ed, that you had made in March 1993 about pregnant females giving birth in the New Mexican desert. And I'm wondering whatever happened to that prediction? Did it come true?
 
 [02:15:00] Ed Dames:  
 Actually, that was never anything I said. What I said was something would happen in August. It would be an event that was ET related, and I said that when the company was headquartered in New Mexico, and that particular event was the loss of the Mars Observer, and it was a it was an interesting turn of events. Reminds me of the little game of you know tell me a secret. Well, it went around through a lot of hands, and it came out pregnant Martians in the desert. But in fact, it was the loss of the Mars Observer in August.

@@ -796,7 +796,7 @@ All right.
 Purposely trying.
 
 [01:16:56] Art Bell:  
-All right, here's one for you. When I go to sleep, I like really to go to sleep. I mean, goodbye, good night, out of here, slice of death. I don't want to remember anything. As a matter of fact, there's a few times Albert, I've had dreams in which I was so busy that I was when I woke up, I was tired.
+All right, here's one for you. When I go to sleep, I like really to go to sleep. I mean, goodbye, good night, out of here, slice of death. I don't want to remember anything. As a matter of fact, there's a few times, Albert, I've had dreams in which I was so busy that I was when I woke up, I was tired.
 
 [01:17:17] Albert Taylor:  
 Yeah, you're exhausted.

@@ -191,7 +191,7 @@ I've got to agree with that. I think it's happening sooner too.
 Yeah, I wasn't prepared for it. Tell you the truth,
 
 [00:30:11] Art Bell:  
-Right? I wasn't either. I've been very shocked at behavior changes in America. I guess maybe in the world, but in America too. You know, if you look around the world, of course we got the guys dressed in black cutting off heads and that sort of thing. But right here at home, okay. So, do you think Ralph that possessions are still increasing in number? I guess that's a silly question, huh?
+Right? I wasn't either. I've been very shocked at behavior changes in America. I guess maybe in the world, but in America too. You know, if you look around the world, of course we got the guys dressed in black cutting off heads and that sort of thing. But right here at home, okay. So, do you think, Ralph, that possessions are still increasing in number? I guess that's a silly question, huh?
 
 [00:30:41] Ralph Sarchie:  
 Well, yes, I would have to say so. It at least the infestations and the oppressions are you know are on the rise, and we have an increase in the occult. People they're more interested in the occult with the technology, the internet. We have more information at our fingertips now, and I think people they seem to have more information these days, but they seem to be getting dumber. You know, that's the way I see it. People are going into areas that they shouldn't even be thinking about.
@@ -515,7 +515,7 @@ Have you ever seen an example of that?
 Pretty much, I would say that most of my cases, the vast majority of my cases, I would hear somewhere along the line, "I never believed in this stuff." I don't believe in the devil, Ralph. I don't believe in the devil, Mister Sarchie. But you know, I believe in him now. I've heard that countless times while I'm sitting in a stranger's home, listening to what they're telling me. I don't go around knocking on people's doors and saying, "Hey, you got a demon in there? Let me in. I'll help you out." These people come to me,
 
 [01:02:54] Art Bell:  
-Right? How far can how far Ralph, can you go with people? I mean, if Mom calls you and she's got a son who's, I mean, clearly possessed. What can you do? You can begin to collect evidence, I guess. You can, you have the right contacts. How do you proceed?
+Right? How far can how far, Ralph, can you go with people? I mean, if Mom calls you and she's got a son who's, I mean, clearly possessed. What can you do? You can begin to collect evidence, I guess. You can, you have the right contacts. How do you proceed?
 
 [01:03:18] Ralph Sarchie:  
 Well, the first thing I would do is I would have to speak to Junior. Right. You know, I'm always going to speak to the person that's the subject. I don't take third person cases unless it is a family member and they feel that or they suspect that a family member is having a problem. You know, I'm going to need that person. And you mentioned this word quite a bit tonight, and I'm so happy you did. Intention. I need the intention of that person, who either believes they're possessed or are genuinely possessed, I need the intention of that person to want to free themselves of that demon. If not, we have a perfect possession. And you know what Father Martin said about that?

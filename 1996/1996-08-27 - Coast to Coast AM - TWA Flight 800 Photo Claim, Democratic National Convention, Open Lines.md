@@ -2219,7 +2219,7 @@ Charlie, wouldn't the president? I mean, if it's really true that children would
 The president intends to make his bill to make this thing more compassionate toward children. Don't forget that the first two welfare pieces of legislation that came came out were even far far more cruel than this, and the Republicans they didn't care they didn't care about about about child care they didn't care about continued medical care for
 
 [02:38:08] Art Bell:  
-Charlie the two bills the two bills that the prez vetoed were not markedly different than the one he signed.
+Charlie, the two bills the two bills that the prez vetoed were not markedly different than the one he signed.
 
 [02:38:15] Caller 38 (Charlie):  
 Baloney, baloney. They did they did not have the Medicaid continued Medicaid on it, which means that when these women switched over, they immediately lost their medical coverage. And why the hell would you switch over and if you immediately lost your medical care? But the thing about it is that the Republicans don't care about that end of it. They don't care if children starve. They could give a damn about that. And American people are starting to see that. They understand.

@@ -1490,7 +1490,7 @@ Hello, Albert.
 Hello.
 
 [02:22:23] Caller 11:  
-I called in Art back when you had Preston on, and I had to thank you for getting me into this because I had heard Albert on your show.
+I called in, Art, back when you had Preston on, and I had to thank you for getting me into this because I had heard Albert on your show.
 
 [02:22:34] Art Bell:  
 Isn't it interesting that there are similarities with what they say?

@@ -191,7 +191,7 @@ Well, lawful orders are lawful orders, and I consider Michael New to have been l
 Well, then that's a matter of subjective choice. He didn't think that that was a lawful order.
 
 [00:08:42] Art Bell:  
-Anyway, I understand that, and he's paying the price. Back to ham radio, safer territory. Why Wayne, should anybody want to be a ham?
+Anyway, I understand that, and he's paying the price. Back to ham radio, safer territory. Why, Wayne, should anybody want to be a ham?
 
 [00:08:52] Wayne Green:  
 Well, there's a couple of reasons. Number one, it is enormous fun. I got hooked on it when I was in my teens, like most hams have, and it has really dominated my life for the last 60 years.

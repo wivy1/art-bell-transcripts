@@ -1619,7 +1619,7 @@ Well, I'll tell Doctor Morse about that.
 Okay. Well, wouldn't it be logical to think that that 20% is the energy leaving our body and becoming the energy of the universe, and that we are in fact going back to what some may call God. I mean.
 
 [01:57:42] Art Bell:  
-To which Doctor Morse, I guess you would say what? Well, maybe.
+To which, Doctor Morse, I guess you would say what? Well, maybe.
 
 [01:57:45] Melvin Morse:  
 Yeah. Well, gosh.

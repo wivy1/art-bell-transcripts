@@ -561,7 +561,7 @@ How do you know? How does the average person know, Evelyn, when they're beginnin
 Because their mind starts to change, their objectivity focuses more on the materialistic and the control and the power over others, the manipulation of people. So their desires and their focuses and the things that they want change.
 
 [00:53:30] Art Bell:  
-Right, but that might be something that the average person Evelyn wouldn't notice, like the you know the frog in the slowly heating water. They're changing, and they'll be the last ones to notice they're changing because it's them.
+Right, but that might be something that the average person, Evelyn, wouldn't notice, like the you know the frog in the slowly heating water. They're changing, and they'll be the last ones to notice they're changing because it's them.
 
 [00:53:43] Evelyn Paglini:  
 Yeah, and others around them will catch on much quicker than they will. They have to be. It has to be pointed out. But those persons that are in the pursuit of magic and knowledge are well aware.

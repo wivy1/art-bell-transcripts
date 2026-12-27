@@ -768,7 +768,7 @@ Well, yeah.
 One of your favorites.
 
 [01:20:37] Art Bell:  
-As you all know, I've thought for a long time. You're going to get me off on a tear here. That time travel is going to be possible. In fact, a lot of theoretical physicists agree very much that it's going to be possible. And so the age-old question: Well, then, where are the time travelers? And the answer may be: They may be here, and there may be some evidence that they have been here, and even long ago. I mean, things in places Brad where they ought not be.
+As you all know, I've thought for a long time. You're going to get me off on a tear here. That time travel is going to be possible. In fact, a lot of theoretical physicists agree very much that it's going to be possible. And so the age-old question: Well, then, where are the time travelers? And the answer may be: They may be here, and there may be some evidence that they have been here, and even long ago. I mean, things in places, Brad, where they ought not be.
 
 [01:21:10] Brad Steiger:  
 Right, right.

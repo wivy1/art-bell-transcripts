@@ -197,7 +197,7 @@ What do you mean?
 They said they've been hearing things that are going on that you know about this North American Union and the way you know they're doing things over here that they just don't approve of it either.
 
 [00:24:19] Art Bell:  
-Well, they don't approve of our freedoms. And they, Brenda they don't like the fact that we are not part of their religion. And what they have said basically is that either we convert or die.
+Well, they don't approve of our freedoms. And they, Brenda, they don't like the fact that we are not part of their religion. And what they have said basically is that either we convert or die.
 
 [00:24:37] Caller 5 (Brenda):  
 I haven't heard that from anybody.

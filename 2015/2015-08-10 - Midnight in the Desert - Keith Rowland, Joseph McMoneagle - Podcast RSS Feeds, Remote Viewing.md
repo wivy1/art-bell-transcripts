@@ -1240,7 +1240,7 @@ Intelligent life that makes us look like slugs, or intelligent life not yet up t
 No, I think it's up to our level anyway. I don't think it's up to the level of interstellar space travel, but certainly up to our level.
 
 [01:47:19] Art Bell:  
-Okay. Very quickly, here's Kurt on Skype. Hello, Kurt. Kurt going once. Kurt going twice.
+Okay. Very quickly, here's Kurt on Skype. Hello, Kurt. Kurt, going once. Kurt, going twice.
 
 [01:47:31] Caller 3 (Kurt):  
 Oh, I had my mute on again.

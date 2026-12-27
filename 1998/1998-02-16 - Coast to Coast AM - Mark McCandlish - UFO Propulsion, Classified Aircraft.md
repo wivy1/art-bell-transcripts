@@ -404,7 +404,7 @@ Yes.
 Well, imagine then that if you could stretch that same chunk of space time and you could pull it way over to another spot on the same surface and make it touch down. Essentially, the tube or the inside of this material that you have then diagrammatically pulled over and made contact with the same grid that is representative of what would be called a wormhole. Now, in this case, what you're doing is you're taking a type of energy that is being broadcast in the form of a focused beam, right? You are, and it can be focused, uni- or omnidirectional in all directions at the same time. But it is wherever the interference pattern of those two independent beams come together that it actually unleashes the full amount of the force that was pumped into the two individual broadcasters.
 
 [00:50:37] Art Bell:  
-Have you ever seen Mark the video from STS-50?
+Have you ever seen, Mark, the video from STS-50?
 
 [00:50:42] Mark McCandlish:  
 Mm-hmm.

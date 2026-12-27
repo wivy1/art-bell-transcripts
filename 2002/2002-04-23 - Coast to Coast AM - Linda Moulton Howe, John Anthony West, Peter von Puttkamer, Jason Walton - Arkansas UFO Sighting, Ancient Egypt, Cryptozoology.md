@@ -410,7 +410,7 @@ By the way, those who missed Hal Lindsey last night, not to worry, he's reschedu
 
 Right now, Linda Moulton Howe and John Anthony West are here. Do you suppose they've been watching us since we've been here? That could be. If the Egyptians knew of something, and of course you take that and mix it up with what Linda just saw and millions of others. I'm getting fast blasted about a lot of people have seen what Linda's seen, so she might want to give out her email address to communicate with the other contactees. Well, that's a little bit of a stretch, but it's a kind of contact, isn't it? All of that coming right up. Stay right there. Wanna take a ride? You've already said that. Instead, let's do this. Stay right there.
 
-It's just what the doctor ordered. Well, all right, very quickly, I'm getting inundated, Linda with a fast blast from people who have seen exactly what your group just described. You better give out an email address. There's going to be a lot of confirmations for you from the audience.
+It's just what the doctor ordered. Well, all right, very quickly, I'm getting inundated, Linda, with a fast blast from people who have seen exactly what your group just described. You better give out an email address. There's going to be a lot of confirmations for you from the audience.
 
 [00:32:37] Linda Moulton Howe:  
 Yes, thank you. That's one of the things I was hoping for, and my email address is `earthfiles@earthfiles.com`. That is the same as my website `www.earthfiles.com`, where these reports tonight are posted, and for people who would like to fax me, I'm at 215-491-9842. That's 215-491-9842.
@@ -909,7 +909,7 @@ Oh my god! Yeah, I heard that very, very, very clearly. Actually, now there was 
 Yeah I mean I think this is an incredible creature and phenomenon. I think more should be written and done, you know, to let people know about it because it's, for one thing, it's a great American legend. It's really as big a phenomenon as Bigfoot and just hasn't gotten the press
 
 [01:19:28] Art Bell:  
-Yeah but Peter if this thing really was or is demonic,
+Yeah but, Peter, if this thing really was or is demonic,
 
 [01:19:33] Peter von Puttkamer:  
 Yes,

@@ -1769,7 +1769,7 @@ All right. Look, I don't want this to degenerate in the last moments back to whe
 No, that's all I ask is that my name get removed, and or
 
 [01:13:40] Art Bell:  
-Probably Paul, your name is never going to be as you wished it removed from connection with this whole.
+Probably, Paul, your name is never going to be as you wished it removed from connection with this whole.
 
 [01:13:49] Paul Dore:  
 Granted, he's not going to remove my name, but to put such details of the fact that my wife's name's Helen into the story that the cars etc that were seen can't be in the UK. You know all these truthful things.

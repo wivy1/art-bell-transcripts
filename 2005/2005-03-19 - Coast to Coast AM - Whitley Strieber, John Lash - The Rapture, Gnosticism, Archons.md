@@ -161,7 +161,7 @@ Methane.
 Methane, and when the there's methane stored, so called frozen methane under the ocean, and is if the water gets too warm, that methane will rise, and nobody's really sure where the trigger point is there. But there are places in this world that are so extraordinarily endangered by this. If the methane should become gaseous, it's on a shelf off the coast of Norway in the North Sea. It will create a tsunami that will sweep across all of the eastern half of England, all of it.
 
 [00:19:42] Art Bell:  
-Can I stop you and ask you a question? I remember a couple of specials I saw Whitley about lakes that apparently stored methane gas, and then for some reason, I think it was volcanically related somehow or another, suddenly released the gas.
+Can I stop you and ask you a question? I remember a couple of specials I saw, Whitley, about lakes that apparently stored methane gas, and then for some reason, I think it was volcanically related somehow or another, suddenly released the gas.
 
 [00:20:00] Whitley Strieber:  
 There's a lake in Africa.

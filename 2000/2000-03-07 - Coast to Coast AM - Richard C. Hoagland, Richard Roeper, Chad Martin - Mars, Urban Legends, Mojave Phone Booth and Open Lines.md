@@ -494,7 +494,7 @@ This trailer will have 25 years of government cover up. Got it.
 And it has the colorized versions of Cydonia, very close to what we have from Carlotto, in our on our website as part of our review of Mission to Mars, I mean this is pretty interesting to say the least.
 
 [00:29:24] Art Bell:  
-Well, I can imagine Richard, the people in the studio sitting there and saying, “Look, let's get another trailer out there. Let's make this one a little different, and it's going to just drive them out of their minds. And as part of it, we'll have De Palma not say anything for a while, and the controversy will go nuts on the Art Bell show.” Because that's exactly what's happening. So what better way to get people into the theater?
+Well, I can imagine, Richard, the people in the studio sitting there and saying, “Look, let's get another trailer out there. Let's make this one a little different, and it's going to just drive them out of their minds. And as part of it, we'll have De Palma not say anything for a while, and the controversy will go nuts on the Art Bell show.” Because that's exactly what's happening. So what better way to get people into the theater?
 
 [00:29:55] Richard C. Hoagland:  
 Given that we already know some of the interesting things that are touched on in the film, the story notwithstanding the characters and their reaction and all that, we know they deal with the Martians as the progenitors of humankind.

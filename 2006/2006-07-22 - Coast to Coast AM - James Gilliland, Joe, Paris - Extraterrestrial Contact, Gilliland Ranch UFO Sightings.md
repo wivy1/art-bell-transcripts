@@ -829,7 +829,7 @@ Is there any kind of timeline attached to all of this? In other words, straighte
 There there is basically they're saying that that right now just as our friend there in Canada was talking about, the skies are so active right now with ships because they have to come in closer and they're doing a lot of work with the planet and trying to divert some of these Earth changes that, you know, we're coming into with you know we would have already had massive quakes and we would have had kill shots from the sun that would have done a lot of damage to the Earth and and you know they've done a lot on our behalf that we don't even know about they've knocked meteors out of the sky and and you know that NASA tracks these meteors and they all of a sudden they blow into a billion pieces and they just disappear and they don't know why so you know this has been ongoing for some time.
 
 [01:47:54] Art Bell:  
-All right, you mentioned James that there were some negative ETs, right?
+All right, you mentioned, James, that there were some negative ETs, right?
 
 [01:48:00] James Gilliland:  
 Mm-hmm.

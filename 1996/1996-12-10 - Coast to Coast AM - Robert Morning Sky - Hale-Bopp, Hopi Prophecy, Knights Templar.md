@@ -440,7 +440,7 @@ Hollywood Hollywood prophecy, Robert.
 Yes, I mean, but certainly everybody is now aware of warriors descending from the sky. Gee, I don't know.
 
 [01:05:28] Art Bell:  
-There was only there was only Robert one unrealistic part of that movie, ID four. You know that that we won.
+There was only there was only, Robert, one unrealistic part of that movie, ID four. You know that that we won.
 
 [01:05:39] Robert Morning Sky:  
 Yes, well, you're beginning to sound very much like a renegade. I got in a lot of trouble recently for not portraying the extraterrestrials that seem to be present amongst us. I got in a lot of trouble for not portraying them as benevolent beings. But I, I am look.

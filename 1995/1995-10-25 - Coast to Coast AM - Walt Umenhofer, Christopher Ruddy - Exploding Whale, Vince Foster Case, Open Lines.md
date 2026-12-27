@@ -625,7 +625,7 @@ Doesn't matter. Wherever it was, you were doing a show.
 Yeah, and we were wiring a finale, and I was talking to this guy, old explosives guy, and he told me about a story when they were somewhere in Europe blowing bridges up, and he said, "You know, kid, when you want to blow something up, my teacher told me you figure out how much dynamite you need, and you double it." And this guy reminds me of this guy telling me this story.
 
 [00:38:57] Art Bell:  
-Is there actually Walt any way to calculate how much dynamite it would have taken to, as they wished to do, obliterate or turn into little tiny particles?
+Is there actually, Walt, any way to calculate how much dynamite it would have taken to, as they wished to do, obliterate or turn into little tiny particles?
 
 [00:39:08] Walt Umenhofer:  
 I think what they should have done, if they were going to use explosives, you know, would put some maybe a case or two in single sticks on top of the whale and put sand on top of it. So you would kind of blow it apart in place, more or less. You'd still have to bury the pieces.

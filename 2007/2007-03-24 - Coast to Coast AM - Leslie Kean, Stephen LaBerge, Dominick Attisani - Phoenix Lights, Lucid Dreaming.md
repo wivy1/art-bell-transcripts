@@ -495,7 +495,7 @@ And then Stephen LaBerge, PhD, you should know him or heard of him. He's a world
 Good evening, Art. How are you?
 
 [00:44:15] Art Bell:  
-Ah, that's very distinctive. I should have no problem recognizing that. Ah, good evening to you, sir. And Stephen LaBerge, I understand Stephen, you have a migraine headache.
+Ah, that's very distinctive. I should have no problem recognizing that. Ah, good evening to you, sir. And Stephen LaBerge, I understand, Stephen, you have a migraine headache.
 
 [00:44:26] Stephen LaBerge:  
 No, that's the woodsy voice. It's not that bad, so far.

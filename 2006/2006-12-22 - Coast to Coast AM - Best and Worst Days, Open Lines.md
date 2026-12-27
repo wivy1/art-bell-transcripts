@@ -1295,7 +1295,7 @@ Thank you.
 A little reluctant as to where to start, quite frankly, without sounding like I'm a lunatic, but I spoke with George Noory a few months back, and to give you a quick example, we were calling about a completely different subject, and the minute he picked up the phone, he said, "Are those ghosts back there?" Now that that's in your library. But as far as good times and bad times, one of the worst times, and I've noticed that I don't recognize them immediately. In other words, when I think it's bad, it's really good, and so forth. But one of the worst times is when I asked for a little too much information, and got it, and the best times are when I didn't have enough information, and I received help. I guess what I'm saying is that it sometimes it's difficult if you're very close to a situation to recognize what's really good for you or bad for you?
 
 [02:33:46] Art Bell:  
-Okay, I'm trying to understand Chuck, but you're being kind of general here, so I'm not sure what you're talking about.
+Okay, I'm trying to understand, Chuck, but you're being kind of general here, so I'm not sure what you're talking about.
 
 [02:33:51] Caller 31 (Chuck):  
 In other words, for example, I ran across a book called Z. It's an encyclopedia of ancient and forbidden knowledge, and I've listened to you throughout the years, and I dare say that I have almost perfected reverse speech, and I was encouraged by listening to your program, and it's really it's wonderful. It's a little bit difficult to express because it's so so much, and I've also have a lot of documents that indicate some other experiences with regard to spiritual natures and other things that I run across.

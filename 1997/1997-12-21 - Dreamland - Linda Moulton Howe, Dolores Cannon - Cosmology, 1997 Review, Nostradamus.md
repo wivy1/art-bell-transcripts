@@ -578,7 +578,7 @@ And I would begin to talk to my listeners about this, and many would call in, an
 Oh yes, I do. And he even backed that up because he said the main thing we have to do is get through the decade of the 90s. He said there will be more tremendous events happening during the decade of the 90s than ever in the history of man before. But he said you chose to live in this time and you can work off more karma by living in this time in one life than you normally would take 10. So you could see that things are speeded up. They would have to be, and we have so many things coming at us. Used to be we could work on one problem at a time, but now it's all coming at us all at once.
 
 [00:51:35] Art Bell:  
-1997 for me personally has been the best and worst year of my entire life. Both, both Dolores, both, and I believe that for the world, for the nation, it is the best and worst of times.
+1997 for me personally has been the best and worst year of my entire life. Both, both, Dolores, both, and I believe that for the world, for the nation, it is the best and worst of times.
 
 [00:51:50] Dolores Cannon:  
 Yes.

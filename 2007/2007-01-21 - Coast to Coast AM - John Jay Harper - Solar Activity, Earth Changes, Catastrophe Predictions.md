@@ -990,7 +990,7 @@ Hi, John, and Art, this is Mary Michael, and I grew up with a series of earthqua
 Or I have not, but maybe Art has.
 
 [02:10:41] Caller 13 (Mary Michael):  
-I don't know if you have Art or not either, but I did read an article that we were once Lake Bonneville, you know, and I've been to Moab, Utah, and found seashells and you know all these kinds of things.
+I don't know if you have, Art, or not either, but I did read an article that we were once Lake Bonneville, you know, and I've been to Moab, Utah, and found seashells and you know all these kinds of things.
 
 [02:10:54] Art Bell:  
 It's interesting, Mary. Utah goes largely unmentioned.

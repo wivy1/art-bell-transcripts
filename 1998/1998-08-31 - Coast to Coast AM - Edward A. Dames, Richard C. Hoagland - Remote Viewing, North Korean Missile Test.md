@@ -674,7 +674,7 @@ You know, if you've got kids in the room, as I warned you earlier, and I'll warn
 Art, I'm painfully aware that I know that people are scared, and as a matter of fact, that was sort of a the doom review, and that that was that's what we have on our palate in terms of what we did to outline what's coming, so that people can be prepared, or shrug it off, up to individuals. I am hanging up the Doctor Doom hat. I mentioned that on the last show. We've you know we've got two other projects that have nothing to do with these kinds of outlooks at all, and I am not going to get involved in them anymore.
 
 [00:50:35] Art Bell:  
-But then, but how do you ignore Ed? No matter what project you may be on to now, how do you ignore your own knowledge of what's coming in terms of making any project you might have academic?
+But then, but how do you ignore, Ed? No matter what project you may be on to now, how do you ignore your own knowledge of what's coming in terms of making any project you might have academic?
 
 [00:50:53] Ed Dames:  
 It's just a matter of choice. I have only there's only two projects, big projects that we have.

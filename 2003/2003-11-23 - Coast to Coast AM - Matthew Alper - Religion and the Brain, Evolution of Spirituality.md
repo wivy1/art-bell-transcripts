@@ -1645,7 +1645,7 @@ From work.
 Feet away?
 
 [02:32:50] Art Bell:  
-From work. No, from work. From work. In other words, they conducted a study in which they just suddenly sent somebody home to work while they were filming their dog, and they did it at a totally random time, and every time Matthew the dog reacted, it knew.
+From work. No, from work. From work. In other words, they conducted a study in which they just suddenly sent somebody home to work while they were filming their dog, and they did it at a totally random time, and every time, Matthew, the dog reacted, it knew.
 
 [02:33:04] Matthew Alper:  
 Well, see, you know what? It depends. Again, I'm a skeptic. I'd have to see how this how the experiment was set up. Maybe they turn the cameras on at the point where they decide they're going to start filming the dog to see its response, and maybe the dog reacted where all of a sudden the camera went on, and it was used to the camera going on when the master comes home. So even though it wasn't at a nor ordinary time, you know, it for me, I would just explain it that some sense, smell, sight, sound, or touch was triggered in the dog. No extrasensory perception, because I have yet to see adequate evidence to suggest that such a thing is real. I'm open to the possibility,

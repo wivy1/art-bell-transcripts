@@ -908,7 +908,7 @@ You do?
 Yes.
 
 [01:15:44] Art Bell:  
-Do you see Joseph any major replacement for oil? Do you see anything on the economic horizon that will mitigate rising oil prices and even availability eventually? Anything out there that will save our butts?
+Do you see, Joseph, any major replacement for oil? Do you see anything on the economic horizon that will mitigate rising oil prices and even availability eventually? Anything out there that will save our butts?
 
 [01:16:06] Joseph Meyer:  
 Well, you know, Art, they've been talking about developing these synthetic fuels for many, many years?

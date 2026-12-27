@@ -527,7 +527,7 @@ Sure.
 There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that and I tried to break it, you know, get a sharp point, and it wouldn't break. But so I just swung it through the air as fast as I could in a threatening way, and was screaming at them, and they started towards me. I mean, they were they were they were coming around the table and coming towards me, and their hands were outstretched, and abruptly they stopped and they had their hands outstretched like that, and then all at once they turned and went out the door. And you know, at that moment, I was thinking, you know, what am I going to do? You know, this. I was looking around wildly, you know, trying to find, thinking of escaping.
 
 [00:36:46] Art Bell:  
-Were these short Travis, or were they tall, or a combination? There.
+Were these short, Travis, or were they tall, or a combination? There.
 
 [00:36:51] Travis Walton:  
 Well, they were they were small. They were very small. All of them were about the same size, around 4 foot.

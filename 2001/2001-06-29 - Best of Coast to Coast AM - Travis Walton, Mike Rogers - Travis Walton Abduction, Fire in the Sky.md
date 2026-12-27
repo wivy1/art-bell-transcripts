@@ -884,7 +884,7 @@ Oh, that was true then.
 Yeah.
 
 [00:52:17] Art Bell:  
-I'll be darned. Did you figure? Did you think Travis he was out to get you one way or the other, or pick a fight with you or something?
+I'll be darned. Did you figure? Did you think, Travis, he was out to get you one way or the other, or pick a fight with you or something?
 
 [00:52:25] Travis Walton:  
 Well, yeah, and I think that that may have contributed to his anxiety and the testing, is, you know, because the thrust of the question was, do you, do you harbor ill will towards this guy? So, you know, even though he knew he didn't kill me, he was in a situation where, you know, if he denied ill will,
@@ -2308,7 +2308,7 @@ Sure.
 There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that and I tried to break it. You know, get a sharp point, and it wouldn't break. But so I just swung it through the air as fast as I could in a threatening way, and was screaming at them, and they started towards me. I mean, they were they were they were coming around the table and coming towards me, and their hands were outstretched. And abruptly, they stopped, and they had their hands outstretched like that, and then all at once, they turned, and went out the door. And you know, at that moment, I was thinking, you know, what am I going to do? You know, I was looking around wildly, you know, trying to find, thinking, of escaping.
 
 [02:22:17] Art Bell:  
-Were these short Travis, or were they tall, or a combination? There.
+Were these short, Travis, or were they tall, or a combination? There.
 
 [02:22:21] Travis Walton:  
 Well, they were they were small. They were very small. All of them were about the same size, around four foot.

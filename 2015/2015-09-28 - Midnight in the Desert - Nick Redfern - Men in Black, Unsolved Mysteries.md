@@ -1023,7 +1023,7 @@ So close, and I agree. It's insidious. It's sneaky. It's cowardly. And I'm think
 Sharon, I also think very successful. You know, aside from the fact that we might be onto it, it's just the most successful way I can even imagine to take something over slowly but surely, and do so with minimal violence or anything else. It just works.
 
 [02:23:06] Caller 18 (Sharon):  
-Yes, and I will also say that Nick gives me hope in, and this is what made me very curious, and this is what was kind of gnawing at me when Dr. Jacobs was on your show. Was there must be a way to beat this thing? Because I know that when I'm afraid, or if I'm fearful, at times I will get angry. Now, stupidly, I may get angry, but do these people who were able to shake out of this Nick, of this mind control or whatever it is, they have and the human spirit or a human being can break it. What causes them to break this? Because obviously these entities are not infallible. They're not omnipotent. There is a weakness to them.
+Yes, and I will also say that Nick gives me hope in, and this is what made me very curious, and this is what was kind of gnawing at me when Dr. Jacobs was on your show. Was there must be a way to beat this thing? Because I know that when I'm afraid, or if I'm fearful, at times I will get angry. Now, stupidly, I may get angry, but do these people who were able to shake out of this, Nick, of this mind control or whatever it is, they have and the human spirit or a human being can break it. What causes them to break this? Because obviously these entities are not infallible. They're not omnipotent. There is a weakness to them.
 
 [02:23:47] Art Bell:  
 Yes.

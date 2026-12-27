@@ -1411,7 +1411,7 @@ Well, I guarantee you,
 And you sit there in your weighted down, contented condition, and you have a smoke after dinner, and you just feel great.
 
 [01:28:15] Bruce Friedrich:  
-You know, I guarantee Art that it doesn't feel good for the animal. And
+You know, I guarantee, Art, that it doesn't feel good for the animal. And
 
 [01:28:19] Art Bell:  
 I'm sure. Dying- We're all going to die, right?

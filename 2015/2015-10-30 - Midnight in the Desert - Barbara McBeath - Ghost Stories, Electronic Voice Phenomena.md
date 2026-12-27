@@ -1169,7 +1169,7 @@ Yeah, exactly. It was a lot of years ago before people were really doing this mu
 Well, yeah, they would not let me do it, even though it was being torn down.
 
 [01:12:36] Art Bell:  
-Do you believe Barbara that the collection that we're hearing tonight, and so many more, so so many more, are evidence, absolute evidence of people who have died?
+Do you believe, Barbara, that the collection that we're hearing tonight, and so many more, so so many more, are evidence, absolute evidence of people who have died?
 
 [01:12:52] Barbara McBeath:  
 To me, it is. I don't know how else how it could be explained any other way. I to me, I have no doubt about life continuing. Your body, you might be dead, but you continue.

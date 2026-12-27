@@ -272,7 +272,7 @@ All right. Back to the chupacabra, you have described this animal. What about th
 Ah, that's correct. No one's ever seen it using them for any purpose. Apparently, its modus operandi for attacking animals is heavily based on mesmerizing them, and then proceeding to use this proboscis that it has, which in fact gave the chupacabras the name sacalingua, or tongue stickerouter, in Central America, because that's exactly what I guess caught people's attention the most.
 
 [00:25:27] Art Bell:  
-Ah, yes. Well, that's when you begin losing your organs and your blood, so it would get your attention. Has this animal Scott attacked any humans?
+Ah, yes. Well, that's when you begin losing your organs and your blood, so it would get your attention. Has this animal, Scott, attacked any humans?
 
 [00:25:37] Scott Corrales:  
 You know, the very first reported human attack was in May of '96. The victim was a woman named Theodora Yala in Mexico. But otherwise, there have been no attacks on humans. People claim to have been pursued by the chupacabras, as in the case of two fishermen in Canóvanas, Puerto Rico. But fortunately, it's never demonstrated interest in humans. It seems to concentrate on animals, which, curiously enough, and if you can, a little bit of levity into the matter, was explained by psychic who invited himself into Chupacabras research, saying that human blood has had too many toxins in it, and Chupacabras preferred something less polluted.

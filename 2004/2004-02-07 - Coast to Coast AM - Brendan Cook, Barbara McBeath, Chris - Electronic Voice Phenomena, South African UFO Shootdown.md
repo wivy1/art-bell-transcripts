@@ -1778,7 +1778,7 @@ Yes.
 And also, because of having to modify the tapes, we're running into problems where there's tape lag and you know voices being slowed down or speeded up, and I mean, it just it's so hard to distinguish between any legitimate EVP. None about like four or five of them. Actually, we're on our fifth prototype of it right now.
 
 [01:42:10] Art Bell:  
-Okay, might I suggest Brendan that you move into the digital world with this idea with this concept. Digital delays now are fairly common. We're using one as you and I talk right now. That delays what we're saying by six seconds in case Janet runs in the room or something, you know. And so that could be done with what you're doing as well.
+Okay, might I suggest, Brendan, that you move into the digital world with this idea with this concept. Digital delays now are fairly common. We're using one as you and I talk right now. That delays what we're saying by six seconds in case Janet runs in the room or something, you know. And so that could be done with what you're doing as well.
 
 [01:42:32] Brendan Cook:  
 It could, and that would certainly be something that we would love to do. The only problem, as I'm sure you've mentioned before, and we've mentioned before, is we are we fund ourselves. So to be able to actually purchase some of this equipment takes quite a bit of time for us.

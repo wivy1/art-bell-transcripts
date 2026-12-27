@@ -3524,7 +3524,7 @@ You're kidding?
 No, I'm not.
 
 [04:27:38] Art Bell:  
-Oh Sandra you should've called earlier.
+Oh, Sandra, you should've called earlier.
 
 [04:27:40] Caller 26 (Sandra):  
 Oh sir, I've been home with four unexpected children and without a phone and without communications with the outside world for many, many years.

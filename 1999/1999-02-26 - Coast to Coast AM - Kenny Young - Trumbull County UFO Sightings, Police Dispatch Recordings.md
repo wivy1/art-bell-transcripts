@@ -452,7 +452,7 @@ And so people contacted you by email or on your website or whatever.
 Oh sure. Yeah, and in fact, I guess I can if I could just let me give that out real quickly here.
 
 [00:30:19] Art Bell:  
-Well, you can, but we do have a link. Everybody probably is up on my site, so you can just go down to Kenny's name and click on it, or Kenny go right ahead.
+Well, you can, but we do have a link. Everybody probably is up on my site, so you can just go down to Kenny's name and click on it, or, Kenny, go right ahead.
 
 [00:30:27] Kenny Young:  
 UFO Research Cincinnati website.

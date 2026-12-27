@@ -1931,7 +1931,7 @@ But I listen to Art Bell and she doesn't. Or that marriage is over.
 Well, well,
 
 [02:14:13] Caller 14 (Eric):  
-I hope not. Obviously, just kidding, sir. I'm just kidding. I you know I'll still listen to you. I'm just kidding. But my you know my first question is basically Evelyn, how does one actually reach another to see eye to eye? And I you know I know you don't have all the answers to the universe,
+I hope not. Obviously, just kidding, sir. I'm just kidding. I you know I'll still listen to you. I'm just kidding. But my you know my first question is basically, Evelyn, how does one actually reach another to see eye to eye? And I you know I know you don't have all the answers to the universe,
 
 [02:14:36] Art Bell:  
 But no, it's a really good question.
