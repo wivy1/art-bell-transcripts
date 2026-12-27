@@ -1603,7 +1603,7 @@ Oh yeah, he's my two cats.
 Your two cats. Hey, do you hear that story I read about the cat a little while ago?
 
 [02:32:19] Caller 25 (Sixma):  
-Yeah, I'm really happy that they were able to save the cat.
+Yeah, I'm really happy that they were able to save the cat's life.
 
 [02:32:22] Art Bell:  
 Now that's an amazing thing. That to me is absolutely amazing.

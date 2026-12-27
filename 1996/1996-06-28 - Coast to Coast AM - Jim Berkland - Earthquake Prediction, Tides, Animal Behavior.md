@@ -1856,10 +1856,10 @@ Okay.
 If you get some other sources of information, you know, then you have to go with that. But I just totally talk that away. Down around Tehachapi and here in Altamont Pass in the Bay Area, they have these giant wind generators. So I've always told people, don't worry. The minute we start to slide, they're going to turn on those propellers.
 
 [01:52:57] Caller 9:  
-So it's
+So it's a bunch of hype.
 
 [01:52:57] Jim Berkland:  
-About to hike. It'll pull the cross right back up into place.
+It'll pull the crust right back up into place.
 
 [01:53:00] Art Bell:  
 All right, so you're safe, but you're not safe. How is Bakersfield?
@@ -1868,10 +1868,25 @@ All right, so you're safe, but you're not safe. How is Bakersfield?
 Well,
 
 [01:53:07] Caller 9:  
-Are we under a major fault? I know San Andreas is really close. Your quote.
+Are we under a major fault? I know
+
+[01:53:08] Jim Berkland:  
+You're close.
+
+[01:53:08] Caller 9:  
+San Andreas is really close.
+
+[01:53:09] Jim Berkland:  
+You're close.
 
 [01:53:11] Jim Berkland:  
-Now, 1952, on June the 21st, you know, it was summer solstice. You had a 7.7 quake up in the White Wolf Fault at the edge of the Tehachapi, and that's the largest earthquake in the state since 1906. It occurred on the day of the new moon, and one month later we had an eclipse of the sun, and the day after that, Bakersfield had its own separate quake, essentially an aftershock, but it was on a different fault east of Bakersfield and was a 6.0. It did more damage in Bakersfield than the Tehachapi, even though the Tehachapi was 500 times stronger.
+Now, 1952,
+
+[01:53:12] Caller 9:  
+Yeah.
+
+[01:53:12] Jim Berkland:  
+on June the 21st, you know, it was summer solstice. You had a 7.7 quake up in the White Wolf Fault at the edge of the Tehachapi, and that's the largest earthquake in the state since 1906. It occurred on the day of the new moon, and one month later we had an eclipse of the sun, and the day after that, Bakersfield had its own separate quake, essentially an aftershock, but it was on a different fault east of Bakersfield and was a 6.0. It did more damage in Bakersfield than the Tehachapi, even though the Tehachapi was 500 times stronger.
 
 [01:53:46] Caller 9:  
 Yeah.
@@ -1957,13 +1972,13 @@ We have a lot of dingoes in Arizona.
 Huh.
 
 [01:55:50] Caller 10:  
-She is actually very, very restless
+She's very, very restless.
 
 [01:55:53] Jim Berkland:  
-Tonight.
+Tonight? Is it today?
 
 [01:55:54] Caller 10:  
-Today, well, actually, the last few days.
+Uh, last- well, actually, the last few days.
 
 [01:55:57] Art Bell:  
 Mm-hmm.
