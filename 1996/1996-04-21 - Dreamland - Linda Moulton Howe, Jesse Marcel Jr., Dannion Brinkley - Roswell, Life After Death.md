@@ -838,13 +838,19 @@ It changes your whole perspective. And I'm listening. See, Art, I wanted to ask 
 Yes.
 
 [01:23:02] Dannion Brinkley:  
-I don't know which of those two people you like the most, but anyone who takes the time to take a pilgrimage, who plans it, who follows it exactly to a routine, will uncover and discover spiritual sites of parts of themselves. Machu Picchu does it, and the trips to the Yucay Valley. And I have a route that I go through. Changes the person. I just left 40 people at the airport, and the things that they say because I design it around death and rebirth, and I talk about issues, and I have a whole program. Anybody, and I mean it's you know I recommend it so deeply because you take yourself out of this world and you put yourself high in the mountains in the Andes, fifteen thousand feet culture, and you hear stories and you meet people and you understand that all the stuff that we've been hearing all our lives, most of it's a lie to start with. There's one thing that, and I recommend it, and if ever I'm going, you can come and go with me. I mean, I would
+I don't know which of those two people you like the most, but anyone who takes the time to take a pilgrimage, who plans it, who follows it exactly to a routine, will uncover and discover spiritual sites of parts of themselves. Machu Picchu does it, and the trips to the Yucay Valley. And I have a route that I go through. Changes the person. I just left 40 people at the airport, and the things that they say because I design it around death and rebirth, and I talk about issues, and I have a whole program. Anybody, and I mean it's you know I recommend it so deeply because you take yourself out of this world and you put yourself high in the mountains in the Andes, fifteen thousand feet culture, and you hear stories and you meet people and you understand that all the stuff that we've been hearing all our lives, most of it's a lie to start with. There's one thing that, and I recommend it, and if ever I'm going, you can come and go with me. I mean, you're welcome to come-
 
 [01:24:03] Art Bell:  
-Love to. I would love to. I really would love to. I
+I would love to. I would love to.
+
+[01:24:05] Dannion Brinkley:  
+Yeah.
+
+[01:24:05] Art Bell:  
+I really would love to.
 
 [01:24:06] Dannion Brinkley:  
-Mean, you're welcome, and I'll see to it, and I'll talk to Abbas, and I try to go two or three times a year because it gives me the calm, tranquil inner peace that I need to get out and fight for the rights of people who are leaving this world, to defend the rights, and to give insight to people in my age group who are losing people, and to show them the true joy and the mystical side of this whole life and this adventure. Now, think of this, Art. I was doing a television show for UPN called Paranormal Borderline.
+Yeah, I mean, you're welcome, and I'll see to it, and I'll talk to Abbas, and I try to go two or three times a year because it gives me the calm, tranquil inner peace that I need to get out and fight for the rights of people who are leaving this world, to defend the rights, and to give insight to people in my age group who are losing people, and to show them the true joy and the mystical side of this whole life and this adventure. Now, think of this, Art. I was doing a television show for UPN called Paranormal Borderline.
 
 [01:24:37] Art Bell:  
 Oh, Gordon Michael did it as well.
@@ -987,16 +993,22 @@ What I just said. Anarchy. It'll be complete anarchy. I am.
 God, won't that be exciting?
 
 [01:33:14] Art Bell:  
-I'm convinced. Oh, Dannion. Listen, we've got to take a few calls. We've just got to do that. It's ringing off the hook here. So let's. You
+I'm convinced. Oh, Dannion. Listen, we've got to take a few calls. We've just got to do that. It's ringing off the hook here. So let's-
 
 [01:33:23] Dannion Brinkley:  
-Think that that means that people like us are?
+You think that that means that people like us, Art?
 
 [01:33:26] Art Bell:  
 I think that means you've blown them away. I'm sure you've blown them away. You've blown me away. I'm going to have to get a partial recording of this show for tomorrow night. East of the Rockies, you're on the air with Dannion Brinkley. Where are you calling from, please?
 
 [01:33:38] Caller 1:  
-Yes, I'm calling from Lexington, Kentucky. Yes, sir. Yes, I wanted to ask a question about something he'd mentioned earlier. I have a friend who has a serious medical condition. It's potentially life threatening, and he has mentioned some alternative healing perspectives that he had. I wonder if he could elaborate on that a little bit.
+Yes, I'm calling from Lexington, Kentucky.
+
+[01:33:40] Art Bell:  
+Yes, sir.
+
+[01:33:41] Caller 1:  
+Yes, I wanted to ask a question about something he'd mentioned earlier. I have a friend who has a serious medical condition. It's potentially life threatening, and he has mentioned some alternative healing perspectives that he had. I wonder if he could elaborate on that a little bit.
 
 [01:33:55] Art Bell:  
 All right. Do you want to tell us what kind of problem it is?
@@ -1201,22 +1213,34 @@ I agree because Neil, when you know, Edgar's been, Edgar's wonderful. He's been 
 Well, Fritz, you know, and I know what Dannion said tonight is blockbuster news.
 
 [01:50:18] Caller 3 (Fritz):  
-That's a blockbuster. It's a major event. If this is true, the whole if the world doesn't react, the world deserves what's going to come. If they don't react, but Neil Armstrong is going to say, and the next afternoon, I'm sure it's going to be Cooper. He will come out of the woodwork too. The dominoes going to fall now.
+That's a blockbuster. It's a major event. If this is true, the whole if the world doesn't react, the world deserves what's going to come. If they don't react, but Neil Armstrong is going to say, and the next afternoon, I'm sure it's going to be Cooper. He will come out of the woodwork too.
+
+[01:50:32] Art Bell:  
+All right.
+
+[01:50:32] Caller 3 (Fritz):  
+The domino's going to fall now.
 
 [01:50:33] Art Bell:  
-Yeah, this would do it. I agree with Fritz. It's
+Yeah, this would do it. I agree with Fritz.
 
 [01:50:35] Dannion Brinkley:  
-May seventh on Paranormal Borderline at 9 p.m. on UPN.
+It's May seventh on Paranormal Borderline at 9 p.m. on UPN.
 
 [01:50:41] Art Bell:  
-It's
+It's-
 
 [01:50:41] Dannion Brinkley:  
-Not you know it's not going to be an underground newspaper that you got to meet someone in a corner bar to get you a copy. It's going to go national, and it's that night. And I'm proud to be on the show myself. It's
+It's not- You know it's not going to be an underground newspaper-
+
+[01:50:45] Art Bell:  
+Mm, yeah.
+
+[01:50:45] Dannion Brinkley:  
+That you got to meet someone in a corner bar to get you a copy. It's going to go national, and it's that night. And I'm proud to be on the show myself. I-
 
 [01:50:53] Art Bell:  
-Suddenly Dannion like a snowball coming down the hill, gathering more and more weight and as she comes down, it's really coming down the hill right now.
+It's suddenly, Dannion, like a snowball coming down the hill, gathering more and more weight and velocity as she comes down, it's really coming down the hill right now.
 
 [01:51:03] Dannion Brinkley:  
 The same way with this issue, the same way with near-death experiences, the same way with alternative therapies. Here's what's going to happen: they will either let go and admit that they are wrong, and admit that they've been hiding, and they come up with a really good reason, and you know, or just a crummy reason. I don't care. Let's get on to the truth. Let's get on to the issues. Let's get on to broadening our minds as the spiritual event moves toward us. And who cares? Or they are going to try to control it more, lie to us more, and deceive us more. And it's just which way they go determines how we go.

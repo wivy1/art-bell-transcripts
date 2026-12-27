@@ -1452,10 +1452,10 @@ And I don't know if you've read it. His name is Bruce Moen.
 I know we have the book. I have not yet read it.
 
 [02:07:39] Caller 9 (Sandy):  
-Ah, well, we thought you'd be very interested in it. I know you have a fascination with, that you know, with ghosts, and he deals with those folks. He says that ghosts or or souls have gotten stuck. They've kind of not understood that they've died and are ready to make that transition.
+Ah, well, we thought you'd be very interested in it. I know you have a fascination with, that you know, with ghosts, and he deals with those folks. He says that ghosts are souls who've gotten stuck. They've kind of not understood that they've died and are ready to make that transition.
 
 [02:07:59] Art Bell:  
-I've got you. Well, ghosts are very important. Ghosts are the reason that I solicit ghost stories all the time. The reasons why I do more and more shows on ghosts is because obviously, if ghost stories are real. there are so many of them. If ghost stories are real, then there is a life that there is an existence of some sort that follows this one. It's simply another path to proof of life after this one. A very important it's a very important path to follow. So, I'm sure I'll get to the book, and that's my answer. That yes, I bore in on this subject for that exact reason. It's important. If ghosts are real, then the rest of all this stuff we talk about has a distinct possibility of being real. Doesn't like existence after this one. Probability of it. Wild card line, you're on the air, hi.
+I've got you. Well, ghosts are very important. Ghosts are the reason that I solicit ghost stories all the time. The reasons why I do more and more shows on ghosts is because obviously, if ghost stories are real. there are so many of them. If ghost stories are real, then there is a life that there is an existence of some sort that follows this one. It's simply another path to proof of life after this one. A very important it's a very important path to follow. So, I'm sure I'll get to the book, and that's my answer. That yes, I bore in on this subject for that exact reason. It's important. If ghosts are real, then the rest of all this stuff we talk about has a distinct possibility of being real, doesn't it? Like, existence after this one. Probability of it. Wild card line, you're on the air, hi.
 
 [02:09:02] Caller 10:  
 Hey, Art, how you doing?
@@ -1518,10 +1518,16 @@ Yeah, you know those police officers.
 Little sighting? You call a sighting that involved almost a half dozen police departments, eyewitness testimony from trained officers? That's not a little sighting, sir. That's a big mother of a sighting.
 
 [02:10:08] Caller 11:  
-I know, but if you would have heard the way Fox handled it, it was a joke. But the first night we're
+I know, but if you would have heard the way Fox handled it, it was a joke. But the first night-
 
 [02:10:15] Art Bell:  
-Going to have to put up with that for a while. Yeah, we're going to have to put up with that for a while. Anybody who listened to those police officers on my program knows damn well it was nothing to laugh at.
+Well, we're going to have to put up with that for a while.
+
+[02:10:16] Caller 11:  
+They gave the full story.
+
+[02:10:17] Art Bell:  
+Yeah, we're going to have to put up with that for a while. Anybody who listened to those police officers on my program knows damn well it was nothing to laugh at.
 
 [02:10:25] Caller 11:  
 Well, the thing that really got me though is that when they showed the story originally, they gave it a lot of validity. Two nights later, they had specialists on that said it was Venus. I called the station and let him have it.

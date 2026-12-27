@@ -440,19 +440,25 @@ Back when Van Allen put up the first measurement gadget on Explorer 1 back in 19
 Right.
 
 [00:18:43] Richard C. Hoagland:  
-We found that the Earth is surrounded by radiation belts. Those radiation belts are the product of the trapping and screening and deflection process of the Earth's normal magnetic field from this kind of normal solar activity, which is happening all the time. If you look at a solar eclipse,
+We found that the Earth is surrounded by radiation belts. Those radiation belts are the product of the trapping and screening and deflection process of the Earth's normal magnetic field from this kind of normal solar activity, which is happening all the time. If you look at a solar eclipse, all right?
 
 [00:19:03] Art Bell:  
-Is the ozone any part of that deflection? Well,
+Is the ozone any part of that deflection?
 
 [00:19:05] Richard C. Hoagland:  
-The ozone is for the electromagnetic, the visible radiation or the invisible radiation part. This is not electromagnetic radiation that's coming toward us. It's moving much slower than the speed of light. It's only moving at a few thousand miles per second. All right, it's protons. It's actual solid matter. It's you know, it's electrified bits of subatomic stuff. Okay. It's not. it's not it's not gamma rays, it's not X-rays, it's not light waves, it's not infrared, which would get here in 8 minutes at the speed of light.
+Well, the ozone is for the electromagnetic, the visible radiation or the invisible radiation part. This is not electromagnetic radiation that's coming toward us. It's moving much slower than the speed of light. It's only moving at a few thousand miles per second. All right, it's protons. It's actual solid matter. It's you know, it's electrified bits of subatomic stuff.
+
+[00:19:28] Art Bell:  
+Right. Okay.
+
+[00:19:30] Richard C. Hoagland:  
+It's not- it's not gamma rays, it's not X-rays, it's not light waves, it's not infrared, which would get here in 8 minutes at the speed of light.
 
 [00:19:38] Art Bell:  
-All right. What will cause the northern lights to increase? Okay. What
+All right. What will cause the northern lights to increase?
 
 [00:19:41] Richard C. Hoagland:  
-Happens is when this electrified stuff interacts with the Earth's magnetic field, a lot of this these protons and electrons will be scooped up by the field and trapped into orbit around the Earth, gyrating in the magnetic field of the Earth as it's supposed to happen. The problem is that the Earth's magnetic field is already loaded with electrified particles in the so-called Van Allen belts, donut-shaped belts that are the result of loading up the Earth's magnetic field from the normal solar activity.
+Okay. What happens is when this electrified stuff interacts with the Earth's magnetic field, a lot of this these protons and electrons will be scooped up by the field and trapped into orbit around the Earth, gyrating in the magnetic field of the Earth as it's supposed to happen. The problem is that the Earth's magnetic field is already loaded with electrified particles in the so-called Van Allen belts, donut-shaped belts that are the result of loading up the Earth's magnetic field from the normal solar activity.
 
 [00:20:15] Art Bell:  
 Right.
@@ -497,13 +503,25 @@ Right.
 Of incredible colors and shifting
 
 [00:23:08] Art Bell:  
-Shimmering I know I've seen it I lived in Alaska and we've got listeners all over Alaska so they're probably in for a pretty good treat, huh?
+Shimmering I know I've seen it I lived in Alaska and we've got listeners all over Alaska,
+
+[00:23:14] Richard C. Hoagland:  
+Yep.
+
+[00:23:14] Art Bell:  
+So they're probably in for a pretty good treat, huh?
 
 [00:23:16] Richard C. Hoagland:  
-Our harp watchers up there are going to have one heck of a treat.
+Our HAARP watchers up there are going to have one heck of a treat. Now, the shuttle!
 
 [00:23:20] Art Bell:  
-Now the question is, how about before we get to the shuttle, how about how far south might it come? That's what they were talking about.
+The question is, how about-
+
+[00:23:21] Richard C. Hoagland:  
+It's-
+
+[00:23:22] Art Bell:  
+Before we get to the shuttle, how about how far south might it come? That's what they were talking about.
 
 [00:23:25] Richard C. Hoagland:  
 Depending upon the intensity, and this goes back to are they leveling? I don't think they're leveling. Otherwise, they would be telling us exactly what the effects would be. I'm expecting we're going to see some pretty amazing things here in New York, which is as you know, 41 degrees north latitude.

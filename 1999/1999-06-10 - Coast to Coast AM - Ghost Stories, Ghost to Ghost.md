@@ -73,10 +73,16 @@ He was telling me about an instance. He would lay on his bed and he would say, "
 All the children are dead.
 
 [00:12:02] Caller 1:  
-They're they're all the children are dead. And he looked at me, and he said, "Do you believe in monsters? Do you believe in demons?" And kind of, I just thought, well, he's he's probably getting ready to pass over, and he's scared. He's questioning his own mortality. He's
+They're they're all the children are dead.
+
+[00:12:05] Art Bell:  
+Uh-huh.
+
+[00:12:06] Caller 1:  
+And he looked at me, and he said, "Do you believe in monsters? Do you believe in demons?" And kind of, I just thought, well, he's he's probably getting ready to pass over, and he's scared. He's questioning his own mortality. He's-
 
 [00:12:20] Art Bell:  
-right.
+Right.
 
 [00:12:21] Caller 1:  
 Wondering where he's going from here.

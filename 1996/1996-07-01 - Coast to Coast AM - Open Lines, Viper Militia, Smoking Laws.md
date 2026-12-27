@@ -668,10 +668,10 @@ No. What did he say?
 He said, "Of course not." He said, "I have so much talent on loan from God that I do all my thinking on my own, even with half my brain tied behind my back."
 
 [01:00:41] Art Bell:  
-Very funny, sir. That's
+Very funny, sir.
 
 [01:00:42] Caller 11:  
-The point.
+Get the point?
 
 [01:00:43] Art Bell:  
 Yeah.
@@ -680,7 +680,7 @@ Yeah.
 Okay. See ya.
 
 [01:00:45] Art Bell:  
-Of course, he didn't say that. Do I think that talk radio has contributed to the numbing of America with regard to the Clinton administration? Yes, I do. Yes, I do. And as you well know, I have not done a lot of it because I've looked at these various stories, and it has seemed to me that these are not things that are going to get a president impeached, or even are going to, for the to a large degree, affect the public one way or the other. So I have avoided the stories. We deal with them, but I have not... on them, let me put it that way, as so many talk shows have.
+Of course, he didn't say that. Do I think that talk radio has contributed to the numbing of America with regard to the Clinton administration? Yes, I do. Yes, I do. And as you well know, I have not done a lot of it because I've looked at these various stories, and it has seemed to me that these are not things that are going to get a president impeached, or even are going to, for the to a large degree, affect the public one way or the other. So I have avoided the stories. We deal with them, but I have not... focused on them, let me put it that way, as so many talk shows have.
 
 Now, the FBI file story, I think, is a big, important story, and I think the reason we haven't had the reaction that we should have to it is because of this constant drumbeat of we hate the Clintons, and here's another thing that might get them out of office. Well, these have not been things that are going to get them out of office. They have been important questions, but I don't know. Go through them. Look at them yourself.
 
@@ -1285,19 +1285,25 @@ Yes,
 But you get get yourself out in nature, do it by yourself.
 
 [01:38:20] Art Bell:  
-Ah, you're
+Ah, you're-
 
 [01:38:21] Caller 19 (Gary):  
-You're
+And-
 
 [01:38:22] Art Bell:  
-Absolutely right.
+You're absolutely right.
 
 [01:38:22] Caller 19 (Gary):  
 Seems like there's no quickening.
 
 [01:38:24] Art Bell:  
-Well, there is not for you personally, and that is exactly why I live where I live. When I go outside, I could walk out there right now, and with the air the way it is out here in the desert and the lack of humidity and the fact that we don't have pollution, I can look up and I can see things, a sky that you, most of you in the city, have forgotten even exists. Even in Las Vegas, just over the hill from me, when you are in that valley and look up, you're lucky to see two or three, on most nights, of the brightest stars, and that's it.
+Well-
+
+[01:38:25] Caller 19 (Gary):  
+Out here.
+
+[01:38:26] Art Bell:  
+There is not for you personally, and that is exactly why I live where I live. When I go outside, I could walk out there right now, and with the air the way it is out here in the desert and the lack of humidity and the fact that we don't have pollution, I can look up and I can see things, a sky that you, most of you in the city, have forgotten even exists. Even in Las Vegas, just over the hill from me, when you are in that valley and look up, you're lucky to see two or three, on most nights, of the brightest stars, and that's it.
 
 Here, where I am, you look up, and you see this great, foggy, cloudy, Milky Way, and it extends from one side of the sky to the other, and you see so many stars that it kind of gives you a different outlook on things, and that's why I'm where I am. You walk out there and you can't hear anything. It is dead quiet, and so, from a personal point of view, this is how I keep my center, and this is how depressed or angry as I may get at anything, it resets me. And you've got to be able to do that to do this job over an extended period. West of the Rockies, you're on the air. Hi.
 

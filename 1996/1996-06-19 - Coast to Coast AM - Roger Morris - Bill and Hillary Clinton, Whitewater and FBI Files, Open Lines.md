@@ -2072,19 +2072,25 @@ Yes.
 You know, and I tried telling some people, oh, they can't believe it's that high. Oh, there's got to be some wrong with that. That can't be right.
 
 [02:11:42] Art Bell:  
-Wait till the announcement of the devaluation. Thank you. You just wait for that. One day you're going to wake up and you're going to find out suddenly your dollar is worth much, much less than it was the night before. You don't think that can happen here? Mark my words. East of the Rockies, you're on the air. Whoops, would have been. Wildcard line, you're on the air. Hello,
+Wait till the announcement of the devaluation. Thank you. You just wait for that. One day you're going to wake up and you're going to find out suddenly your dollar is worth much, much less than it was the night before. You don't think that can happen here? Mark my words. East of the Rockies, you're on the air. Whoops, would have been. Wildcard line, you're on the air. Hello.
 
 [02:12:06] Caller 30 (Rittmeister Gerhard):  
-Rittmeister Gerhard, conservative in California.
+Rittmeister Gerhard,
+
+[02:12:08] Art Bell:  
+Good-
+
+[02:12:08] Caller 30 (Rittmeister Gerhard):  
+Conservative in California.
 
 [02:12:10] Art Bell:  
 Yes, Rittmeister, what's up?
 
 [02:12:11] Caller 30 (Rittmeister Gerhard):  
-Cruising through the skies, looking for liberals to shoot down. See that right
+Cruising through the skies, looking for liberals to shoot down. And I-
 
 [02:12:17] Art Bell:  
-Away? That sounds mean spirited.
+See, that right away, that sounds mean spirited, Ritt-
 
 [02:12:20] Caller 30 (Rittmeister Gerhard):  
 Oh yes, of course. Hey, I got to tell you, I'm proud to say that when Clinton loses, he when he chokes, let's say, the chicken bone in his throat is going to be called California. He went down to Mexico and he apologized on almost on his knees to that venal corrupt, two-bit government down there. Apologize for the people of California voting for 187.

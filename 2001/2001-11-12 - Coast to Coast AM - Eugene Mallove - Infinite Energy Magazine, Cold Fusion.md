@@ -2099,10 +2099,28 @@ And it's wrong. Okay, now how many scientists believe cold fusion? Well, thousan
 It certainly wasn't the reception of radio waves that was making this motor work. Then you've got to throw out the idea that there is no ether. There is an ether, and this ether is very important. If you read my testimonial of what I saw at the Correa laboratory and others, you will know that there is a motor that has some kind of connection with some of the biological effects that we've wondered about. You know about alternative healthcare, right?
 
 [03:22:19] George Noory:  
-Let's go to okay. Go ahead with this, and then I've got jammed phone lines here. Sure. Got to get to you. You
+Let's go to- Okay. Go ahead with this, and then I've got jammed phone lines here.
+
+[03:22:23] Eugene Mallove:  
+Sure.
+
+[03:22:23] George Noory:  
+Got to get to you. You ready for some?
 
 [03:22:24] Eugene Mallove:  
-Ready for something? You know, laying on of hands, acupuncture, things of the sort. They cannot be explained by normal understanding of physics, and I think the ether physics will explain them. That's my guess.
+You know, laying on of hands, acupuncture,
+
+[03:22:28] George Noory:  
+Oh, sure.
+
+[03:22:28] Eugene Mallove:  
+Things of the sort.
+
+[03:22:29] George Noory:  
+Healing hands.
+
+[03:22:29] Eugene Mallove:  
+They cannot be explained by normal understanding of physics, and I think the ether physics will explain them. That's my guess.
 
 [03:22:35] George Noory:  
 Okay, we'll pick it up. We'll go to the wildcard caller first of all, Lucas Valley, California. Rick, good morning. You are now on Coast to Coast AM. Hello, Rick.

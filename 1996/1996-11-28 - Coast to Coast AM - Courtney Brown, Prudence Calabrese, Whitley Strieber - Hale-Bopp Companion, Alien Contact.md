@@ -1479,7 +1479,7 @@ It very well could be. Like I mentioned before, I have just been receiving count
 Prudence, is there a way people can email or write to you?
 
 [02:00:35] Prudence Calabrese:  
-Absolutely. You can write to me at my email address is webmaster w e b m a s t e r farsight f a r s i g h t dot org, and if you visit the Farsight Institute website at www dot farsight dot org, then there are plenty of links in there to my email address. I am the webmaster for the site as well.
+Absolutely. You can write to me at my email address is webmaster w e b m a s t e r at farsight f a r s i g h t dot org, and if you visit the Farsight Institute website at www dot farsight dot org, then there are plenty of links in there to my email address. I am the webmaster for the site as well.
 
 [02:01:00] Art Bell:  
 All right. Now the next few days, even tomorrow, the next day, the beginning of the week, if the news conference occurs or whether or not it does, if we get information about the radio astronomy signal being received and/or information about it being decoded to the frequency or the nature of the signal, or more photographs confirming this from other astronomers, I presume you'll be in touch with me right away.
@@ -1869,13 +1869,13 @@ All right, go ahead.
 I too have had an experience. It happened to me back in March of 1987. You know, I was in bed. A beam of light came through the roof of my house. This it's unexplainable, but it took me. Whatever it was, when I came to, I was laying on the table. I couldn't move, but I could look around, and I saw flashing lights. It was a gray type of dingy room, circular. I didn't see any things of any sort, but I could feel as if I was being watched. And I mean, that experience changed my life. And you know, as far as the what Mr. Strieber has went through.
 
 [02:50:11] Whitley Strieber:  
-Yeah,
+Yeah, it's a tree shaker,
 
-[02:50:11] Caller 10 (Felix):  
-It's
+[02:50:12] Caller 10 (Felix):  
+I said-
 
 [02:50:12] Whitley Strieber:  
-A tree shaker, no question.
+No question.
 
 [02:50:13] Art Bell:  
 All right, Whitley, does that sound reasonable? What he just described in terms of an encounter.
