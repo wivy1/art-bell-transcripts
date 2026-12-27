@@ -316,7 +316,7 @@ That'd be so cool.
 You might get the actual credit. Hey, buddy, thanks a lot. Have a good one.
 
 [00:39:59] Art Bell:  
-All right, yeah, take care. Yeah, wouldn't that be something? Anyway, it was... What they did discover was discovered by the SETI at Home project, and so it was confirmed through more than one source. And again, there's, I guess, some doubt that it was alien at this point. But you, you never know. West of the Rockies, you're on the air. Hello.
+All right, yeah, take care. Yeah, wouldn't that be something? Anyway, it was... What they did discover was discovered by the SETI@home project, and so it was confirmed through more than one source. And again, there's, I guess, some doubt that it was alien at this point. But you, you never know. West of the Rockies, you're on the air. Hello.
 
 [00:40:23] Caller 8 (Richard):  
 Hi.
