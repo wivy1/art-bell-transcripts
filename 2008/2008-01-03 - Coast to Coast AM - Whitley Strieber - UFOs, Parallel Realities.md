@@ -29,10 +29,16 @@ Okay. One. Have you ever heard of the ZEVCAT Auto?
 No.
 
 [00:14:55] Caller 1:  
-It is filled by 10 minutes of electricity. The tank fills up by air compressor. Two hundred is- 231 miles on a tank of compressed air.
+It is filled by 10 minutes of electricity. The tank fills up by air compressor. Two hundred is- 231 hundred miles on a tank of compressed air.
 
 [00:15:08] Art Bell:  
-Wait, wait, wait, wait, wait. And the exhaust. Wait, wait, wait. It runs on compressed air, right?
+Wait, wait, wait, wait, wait.
+
+[00:15:08] Caller 1:  
+And the exhaust-
+
+[00:15:09] Art Bell:  
+Wait, wait, wait. It runs on compressed air, right?
 
 [00:15:12] Caller 1:  
 Yes.
@@ -44,28 +50,34 @@ Okay, and it goes how many miles?
 It's like 231 miles.
 
 [00:15:16] Art Bell:  
-231 miles on one tank, which you can put in there in 10 minutes.
+231 miles on one tank-
+
+[00:15:18] Caller 1:  
+Needs another-
+
+[00:15:18] Art Bell:  
+which you can put in there in 10 minutes.
 
 [00:15:20] Caller 1:  
 Yeah, they claim. Yes, I can give you a website for it, Art.
 
 [00:15:24] Art Bell:  
-Ah, no, not on there.
+Ah, no, not on the air.
 
 [00:15:25] Caller 1:  
-It went not on there. But here's another one. There's a thing called the Lotus ZAP Auto. They claim that's 10 minutes. At a each mile cost about a penny of electricity. Three hundred and thirty five hundred miles. Top speed 155 miles an hour, 0 to 64 in 4 seconds. Will carry five people and luggage.
+It went not on there. But here's another one. There's a thing called the Lotus ZAP Auto. They claim that's 10 minutes. At a- Each mile cost about a penny of electricity. Three hundred and thirty-five hundred miles. Top speed 155 miles an hour, 0 to 64 in 4 seconds. Will carry five people and luggage.
 
 [00:15:52] Art Bell:  
 And it runs on compressed air as well?
 
 [00:15:54] Caller 1:  
-No, no, no! It is electricity. It is. It is a new technological breakthrough on techno on electric car.
+No, no, no! It is electricity. It is a new technological breakthrough on electric car.
 
 [00:16:03] Art Bell:  
-Man, that's incredible! I mean, the numbers you're giving me are.
+Man, that's incredible! I mean, the numbers you're giving me are-
 
 [00:16:06] Caller 1:  
-I know it's incredible.
+I know it's incredible. I can give you-
 
 [00:16:07] Art Bell:  
 You know, the very fastest, biggest engines that run on the biggest high-test gasoline would be well to achieve those numbers in four seconds.
