@@ -1334,7 +1334,13 @@ Well, I'm very certain that different aircraft obviously have different characte
 Probably true.
 
 [01:40:44] Brian Walker:  
-Now the MiG, of course, the sheer power of that thing is just mind-boggling. The engine, there's two engines in this thing, and the exhausts on those engines are like four and a half feet in diameter. And I mean it's just amazingly just a powerful thing. And actually, on the way down, when we got down to Mach 1.5 at 60,000 feet, he let me take the stick, and I got the. He did. I did barrel roll left and a barrel roll right going Mach 1.5.
+Now the MiG, of course, the sheer power of that thing is just mind-boggling. The engine, there's two engines in this thing, and the exhausts on those engines are like four and a half feet in diameter. And I mean it's just amazingly just a powerful thing. And actually, on the way down, when we got down to Mach 1.5 at 60,000 feet, he let me take the stick, and I got the-
+
+[01:41:11] Art Bell:  
+He did?
+
+[01:41:12] Brian Walker:  
+I did barrel roll left and a barrel roll right going Mach 1.5.
 
 [01:41:16] Art Bell:  
 Really?

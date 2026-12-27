@@ -893,13 +893,25 @@ I can't. I don't know either. I don't know the answer to that question. It was o
 Young lady, might I ask you your overall opinion of the book?
 
 [01:38:01] Caller 4 (Gemini):  
-Well, I thought that he was kind of cagey too, like Linda Moulton Howe said. Like sometimes he was vague, sometimes he was contradictory, sometimes he laid it right on the line. He just kind of sometimes he would answer like a politician would answer, like you ask one question and his answer didn't seem to have anything to do with the question that Whitley would ask him. But it may be a higher way it did, and it also here brings me to my comment that I mean I think it's so neat that things like that happen to you that you know these wise people kind of appear in the middle of the night. But I think God also appears in kind of more mainstream ways. There are self-realized teachers out there that also know people's nicknames and that luckily more of us can meet. In my case, my teacher is Ammachi, and I'm glad that for the rest of us, you know we don't have to have somebody come into our room at three o'clock in the morning, which would really freak me out. But yeah, it disturbed me. And yet you know what, Whitley? It really made me feel like there was an urgency to my prayer life and to my spiritual discipline. I mean, everybody I met the next day, I looked into their eyes and I said to myself, "You are God." You know, I'm. I know I've done that. It's amazing. It made me really kind of scared me straight.
+Well, I thought that he was kind of cagey too, like Linda Moulton Howe said. Like sometimes he was vague, sometimes he was contradictory, sometimes he laid it right on the line. He just kind of sometimes he would answer like a politician would answer, like you ask one question and his answer didn't seem to have anything to do with the question that Whitley would ask him. But in maybe a higher way it did, and it also here brings me to my comment that I mean I think it's so neat that things like that happen to you that you know these wise people kind of appear in the middle of the night. But I think God also appears in kind of more mainstream ways. There are self-realized teachers out there that also know people's nicknames and that luckily more of us can meet. In my case, my teacher is Ammachi, and I'm glad that for the rest of us, you know we don't have to have somebody come into our room at three o'clock in the morning, which would really freak me out. But yeah, it disturbed me. And yet you know what, Whitley? It really made me feel like there was an urgency to my prayer life and to my spiritual discipline. I mean, everybody I met the next day, I looked into their eyes and I said to myself, "You are God." You know, I'm looking into God.
+
+[01:39:14] Whitley Strieber:  
+I know I've done that. It's amazing.
+
+[01:39:17] Caller 4 (Gemini):  
+It made me really kind of scared me straight in my spiritual practice.
 
 [01:39:20] Whitley Strieber:  
-And the things he says about kids make you, when you really look at children, you see them in a whole new way. At least I do. Mm-hmm. Yeah. You know, it's here's the thing. The guy was real. It's obvious, I think, from hearing your reaction to it, that this is, whatever it is, genuinely it's a voice from another world or another level of reality, and there's not too many that you can point to and say, yeah, there's probably something substantial and something real about that voice. It's not fiction, and that is what I hope is communicated.
+And the things he says about kids make you, when you really look at children, you see them in a whole new way. At least I do.
+
+[01:39:31] Caller 4 (Gemini):  
+Mm-hmm. Yeah.
+
+[01:39:32] Whitley Strieber:  
+So, you know, it's- Here's the thing. The guy was real. It's obvious, I think, from hearing your reaction to it, that this is, whatever it is, genuinely it's a voice from another world or another level of reality, and there's not too many that you can point to and say, yeah, there's probably something substantial and something real about that voice. It's not fiction, and that is what I hope is communicated.
 
 [01:40:06] Caller 4 (Gemini):  
-Well, I tried it with adult size too, and you know most adults, they were just too much in their hurt. But every once in a while, I would look at an adult and think, you are God, and something in them would recognize that, and their face would just light up. So maybe there's still some child in some of us.
+Well, I tried it with adults' eyes too, and you know most adults, they were just too much in their hurt. But every once in a while, I would look at an adult and think, you are God, and something in them would recognize that, and their face would just light up. So maybe there's still some child in some of us.
 
 [01:40:25] Art Bell:  
 Well, I sure do appreciate your comments on the book, and that's typical of people that have read the book. I've had all of these people, a lot of them very close to me, say, "Oh gosh, is that your book?" Uh, and it really provoked a lot of thinking. So that's kind of typical of, uh.

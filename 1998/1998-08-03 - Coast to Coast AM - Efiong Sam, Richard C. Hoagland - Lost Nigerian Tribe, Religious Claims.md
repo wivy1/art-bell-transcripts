@@ -1868,7 +1868,13 @@ Really?
 Yes, and it's starting to dissipate now. And they're saying some water to some suburbs is clean, but no one's trusting them. They're boiling their water and they're buying water filters. Like no, nobody's business. And there are also great discussions about fluoride, chlorine, and all sorts of things. And it appears that these people of Sydney no longer trust their water supply.
 
 [02:20:57] Art Bell:  
-Well, a funny thing happens when you get lied to. That's right. You tend to stop trusting people.
+Well, a funny thing happens when you get lied to.
+
+[02:21:01] Caller 13 (Ross):  
+That's right.
+
+[02:21:02] Art Bell:  
+You tend to stop trusting people.
 
 [02:21:04] Caller 13 (Ross):  
 Yes. Now, incidentally, last night there were huge fireball went over the water regions of Sydney. Last night, it'd be interesting to note if all the bacteria no longer is a problem.
