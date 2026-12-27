@@ -908,10 +908,10 @@ Yes,
 Of the new solar system.
 
 [01:37:47] Art Bell:  
-Yes, about eight light years or a little bit away. We've
+Yes, about eight light years or a little better away.
 
 [01:37:49] Edward A. Dames:  
-Begun to take a look at that, and that's kind of an easy target for us. So we're beginning to sketch the planets around it. There are three planets. One is a gas giant. Two other small ones have their own moons. One five, another seven moons, and we're beginning to explore the surfaces of each one of those planets. The two small ones planets we call them Planet Enoch and Planet Aaron. Planet Enoch appears have organic matter. We'll take a look at that and describe it for exobiologists, exogeologists. Planet Piona, we call the gas giant. That'll be the last one that we survey.
+Yes, we've already begun to take a look at that, and that's kind of an easy target for us. So we're beginning to sketch the planets around it. There are three planets. One is a gas giant. Two other small ones have their own moons. One five, another seven moons, and we're beginning to explore the surfaces of each one of those planets. The two small ones planets we call them Planet Enoch and Planet Aaron. Planet Enoch appears have organic matter. We'll take a look at that and describe it for exobiologists, exogeologists. Planet Piona, we call the gas giant. That'll be the last one that we survey.
 
 [01:38:27] Art Bell:  
 With all you have to say about what has occurred to Earth and the insult to Earth, shouldn't we be expanding our space program to look toward other planets possibly that could be inhabited by humans who don't really want to live underground?
