@@ -654,7 +654,7 @@ Yeah, and then people will get used to that, and then eventually we'll be introd
 Virtually everywhere, actually.
 
 [02:03:26] Linda Moulton Howe:  
-Yes, and it there are the anaerobics that can survive outside of oxygen, things that survive on sulfuric kinds of acid, high temperatures, low temperatures, frozen. That's one story I did about the fact that some of the chy viruses that have been connected with various animal diseases and deaths appear to come from the oceans, and that led one some research that led back to the fact that as the glaciers melt and run off into the oceans, that microbes that have been preserved for who knows how long can then be released into the oceans, and they come up through seals that and fish and things that get eaten by land animals, and this cycle out of preserved ice into the oceans up into the land is something that scientists have been studying and reporting about.
+Yes, and it there are the anaerobics that can survive outside of oxygen, things that survive on sulfuric kinds of acid, high temperatures, low temperatures, frozen. That one story I did about the fact that some of the caliciviruses that have been connected with various animal diseases and deaths appear to come from the oceans, and that led one some research that led back to the fact that as the glaciers melt and run off into the oceans, that microbes that have been preserved for who knows how long can then be released into the oceans, and they come up through seals that and fish and things that get eaten by land animals, and this cycle out of preserved ice into the oceans up into the land is something that scientists have been studying and reporting about.
 
 [02:04:24] Caller 5:  
 Well, one thing I've noticed is 1995. That little glacier I was talking about. Actually, the glacier usually only moved about one fourth of an inch every year. I mean, it was something that they actually measured to the point of where it was literally-if it moved a half an inch, it was a big spike. Well, in 1996, it receded 4 miles.
@@ -663,7 +663,13 @@ Well, one thing I've noticed is 1995. That little glacier I was talking about. A
 4 miles in '96 alone.
 
 [02:04:44] Caller 5:  
-Exactly in one year alone. And in fact, I filmed part of it before it disappeared. And what blew my mind was the next year when I came back to it and actually found out that it receded 4 miles. It was an amazing process. And Anchorage, Alaska-I noticed I spent about 12 years up there. We went through a very almost a cold situation to a balmy situation to where the Iditarod sled dog race was affected quite a few times. Yep. And it was a situation where we're looking at a lot of different climate changes, and our oceans are a big part of our existence, and what's going on underneath there just might tell, or might- what's going up on the glacier top might also be foreboding to what actually might happen to our earth.
+Exactly in one year alone. And in fact, I filmed part of it before it disappeared. And what blew my mind was the next year when I came back to it and actually found out that it receded 4 miles. It was an amazing process. And Anchorage, Alaska-I noticed I spent about 12 years up there. We went through a very almost a cold situation to a balmy situation to where the Iditarod sled dog race was affected quite a few times, and-
+
+[02:05:07] Art Bell:  
+Yep.
+
+[02:05:08] Caller 5:  
+And it was a situation where we're looking at a lot of different climate changes, and our oceans are a big part of our existence, and what's going on underneath there just might tell, or might- what's going up on the glacier top might also be foreboding to what actually might happen to our earth.
 
 [02:05:24] Art Bell:  
 Oh, I would think the glaciers would be first to go. I mean, if you're measuring increases in ocean temperature at 10,000 feet or 1,000 feet down, imagine what it takes to put that kind of heat that far down. Just close your eyes and imagine a half a degree at 1,000 feet. That is what they said, right?

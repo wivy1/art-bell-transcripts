@@ -2282,16 +2282,25 @@ And he, yeah, and he said, if I make these people be quiet, Father would make th
 And intelligence.
 
 [03:44:17] Caller 5 (Levi):  
-Yeah, and intelligence. And you was thinking about y'all were talking about talking to rocks earlier and having the rocks talk back. Well, a lot of us talk to you know whenever you like. Art was mad at his car, or you. Part of the half of the communication you talk to something, but the other half is listening to what it has to say.
+Yeah, and intelligence. And you was thinking about y'all were talking about talking to rocks earlier and having the rocks talk back. Well, a lot of us talk to you know whenever you like. Art was mad at his car, or you. Part of the half of the communication you talk to something, but the other half is listening to what it has to say. Now-
 
 [03:44:41] Red Elk:  
-Now, Lord, can I inject here, sir? When your wife and you head off for the trip, she thinks, "Oh my gosh, did I leave food for the dog? Did I water the plants?" And well, let's go back, you know, and you run back, and lo and behold, the dogs got no food.
+Lord, can I inject here? Sir, when-
+
+[03:44:44] Caller 5 (Levi):  
+Yes, sir.
+
+[03:44:44] Red Elk:  
+When your wife and you head off for the trip, she thinks, "Oh my gosh, did I leave food for the dog? Did I water the plants?" And well, let's go back, you know, and you run back, and lo and behold, the dog's got no food.
 
 [03:44:58] Art Bell:  
 Yep.
 
 [03:44:58] Red Elk:  
-The plants need watering, and they say, "Thank God, I remembered that." No, sir, they were called by the plants and by the dogs, and you've forgotten us.
+The plants need watering, and they say, "Thank God, I remembered that." No, sir, they were called by the plants and by the dog saying, "You've forgotten us."
+
+[03:45:08] Art Bell:  
+Hm.
 
 [03:45:09] Caller 5 (Levi):  
 Right, right. There was a something the last caller touched on, and imagination, and you touched on it earlier in the conversation. And there's the imagination is a very power. There's a very powerful law tucked away in. Oh, it's right at the Tower of Babel, over there. God said, "Now nothing that they have imagined will be restrained from them."

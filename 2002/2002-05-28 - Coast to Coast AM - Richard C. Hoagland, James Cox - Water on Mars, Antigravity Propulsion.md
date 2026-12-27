@@ -2432,7 +2432,19 @@ I haven't got sustained levitation because that takes six units. I'm working tow
 But you did say
 
 [02:00:05] James Cox:  
-People do tend to assume that I'm like a rocket producing continuous thrust. But it's a 60-degree pulse. It does levitate during the pulse. When that pulse come up, it is off the ground. Wow. But like I said, you need six of those pulses over 360 degrees to sustain the levitation.
+People do tend to assume that I'm like a rocket producing continuous thrust. But it's a 60-degree pulse. It does levitate during the pulse. When that pulse come up, it is off the ground.
+
+[02:00:18] Art Bell:  
+Wow.
+
+[02:00:18] James Cox:  
+But like I said, you need six of those pulses over 360 degrees
+
+[02:00:23] Art Bell:  
+As-
+
+[02:00:23] James Cox:  
+to sustain the levitation.
 
 [02:00:24] Art Bell:  
 As in the Dean machine.

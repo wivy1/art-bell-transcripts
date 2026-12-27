@@ -1419,10 +1419,28 @@ Yeah,
 I mean they're not happy campers. They know what's going on. They know we're going away, and they don't like it one bit.
 
 [01:53:25] Penelope Smith:  
-Yeah, well, you can make it better for them by staying in touch, communicating with them, asking them to take care of things for you, give them something to do, ask them to take care of the house sitter, tell them how long you're going to be gone. You know, communicate clearly to them, and then they calm down about it. If they think you're just you know going off and not caring about them, that's a whole different thing than if they know what's going on. And believe me, they understand what you're saying. They understand how long you're going to be gone. They track you. They keep in touch spiritually with you, emotionally with you. So if you think about them, stay in touch. They do a lot better.
+Yeah, well, you can make it better for them by staying in touch, communicating with them, asking them to take care of things for you, give them something to do, ask them to take care of the house sitter, tell them how long you're going to be gone. You know, communicate clearly to them, and then they calm down about it. If they think you're just you know going off and not caring about them, that's a whole different thing than if they know what's going on. And believe me, they understand what you're saying. They understand how long you're going to be gone. They track you. They keep in touch spiritually with you, emotionally with you. So if you think about them, stay in touch.
 
 [01:53:59] Art Bell:  
-Okay, you're aware. I bet you saw that 20/20 piece, didn't you? That was so. Oh, well, this was a good one though, Penelope. They did this experiment, and 20/20 put cameras in people's homes, you know, and the pet was home alone. Uh huh. The dog, typically.
+Okay.
+
+[01:53:59] Penelope Smith:  
+They do a lot better.
+
+[01:53:59] Art Bell:  
+Okay, you're aware. I bet you saw that 20/20 piece, didn't you? That was so-
+
+[01:54:06] Penelope Smith:  
+I don't watch TV very much.
+
+[01:54:07] Art Bell:  
+Oh, well, this was a good one though, Penelope. They did this experiment, and 20/20 put cameras in people's homes, you know, and the pet was home alone.
+
+[01:54:18] Penelope Smith:  
+Uh huh.
+
+[01:54:18] Art Bell:  
+The dog, typically.
 
 [01:54:19] Penelope Smith:  
 Mhm.
@@ -1440,7 +1458,13 @@ Early. They're coming home early, but the animal had no idea, or could have no i
 They know.
 
 [01:54:37] Art Bell:  
-They know the person is on the way home. They know the person's on the way home. They start running to the door.
+They know
+
+[01:54:38] Penelope Smith:  
+Yeah, definitely.
+
+[01:54:38] Art Bell:  
+the person is on the way home. They know the person's on the way home. They start running to the door.
 
 [01:54:42] Penelope Smith:  
 Yes.
