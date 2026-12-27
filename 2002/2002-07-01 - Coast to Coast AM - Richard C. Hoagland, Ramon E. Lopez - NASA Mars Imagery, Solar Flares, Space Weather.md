@@ -1226,22 +1226,34 @@ Oh, they do! In fact, a satellite-I can't remember which one just now-went down 
 Yeah, that was Galaxy 4.
 
 [01:39:30] Art Bell:  
-Galaxy 4, thank you.
+Galaxy 4, thank you. Yeah, that's right.
 
 [01:39:32] Ramon E. Lopez:  
-And that went down in May of 1998. It was carrying somewhere between 80 and 90% of the pager traffic in the United States, and all those pagers went down. It was also carrying a lot of live feeds for NPR and PBS and other television and radio shows. I wouldn't be surprised that your show, in part, is distributed over a satellite network.
+And that went down in May of 1998. It was carrying somewhere between 80 and 90% of the pager traffic in the United States,
+
+[01:39:37] Art Bell:  
+Mm-hmm.
+
+[01:39:38] Ramon E. Lopez:  
+And all those pagers went down. It was also carrying a lot of live feeds for NPR and PBS and other television and radio shows. I wouldn't be surprised that your show, in part, is distributed over a satellite network.
 
 [01:39:54] Art Bell:  
-Well, it's on many satellites. Fortunately, not Galaxy 4. So, listen. Now we have something called space weather, and I can go to a site. In fact, off my site, there's a link. Today's space weather. It says solar activity forecast. Let's see, solar activity expected to be low, low to moderate. Regions 17 and 19 both have potential for an isolated M-class flare. Geophysical activity forecast. The geomagnetic field expected to continue at quiet to active levels with isolated minor storm conditions at high latitudes. These disturbed conditions are likely to subside by day three. Now, that's the forecast for July 1st. We get a weather forecast every day on local TV and radio stations and so forth. Do you think the day will come when we will get a daily solar forecast?
+Well, it's on many satellites. Fortunately, not Galaxy 4. So-
+
+[01:39:59] Ramon E. Lopez:  
+Right.
+
+[01:40:01] Art Bell:  
+Listen. Now we have something called space weather, and I can go to a site. In fact, off my site, there's a link. Today's space weather. It says solar activity forecast. Let's see, solar activity expected to be low, low to moderate. Regions 17 and 19 both have potential for an isolated M-class flare. Geophysical activity forecast. The geomagnetic field expected to continue at quiet to active levels with isolated minor storm conditions at high latitudes. These disturbed conditions are likely to subside by day three. Now, that's the forecast for July 1st. We get a weather forecast every day on local TV and radio stations and so forth. Do you think the day will come when we will get a daily solar forecast?
 
 [01:40:48] Ramon E. Lopez:  
 It's possible, but it'll be more of a curiosity. I think you know, on TV, you look to see what the weather is to decide how you're going to dress. Are you going to take an umbrella with you? Those kinds of things. The space weather stuff is not something that you can do something about. So.
 
 [01:41:06] Art Bell:  
-Well, no, but either is the weather, for that matter. Well, that's true,
+Well, no, but either is the weather, for that matter, to some degree.
 
 [01:41:09] Ramon E. Lopez:  
-But that's
+Well, that's true, but-
 
 [01:41:10] Art Bell:  
 I mean, is it the kind of thing where do I want to fly over the pole today?

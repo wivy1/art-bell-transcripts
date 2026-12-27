@@ -502,18 +502,40 @@ Mm-hmm.
 And basically that metal rod sticking up in the air is going between let's say 100,000 volts plus and 100,000 volts minus, alternating every... about 30 times a second. Let's say that's the boom boom boom boom that they hear, and what it does is it flips the dipoles of the atoms of the molecules in the atmosphere, and it flips them up and down and up and down in unison because typically the dielectric in the air is due to the fact that all of these molecules are randomly oriented, and so when you go plus minus plus minus, it starts orienting all of these all the way up straight up in a vertical line above the tower, and it takes a tremendous amount of power to do this. As you being a radio operator, you would imagine this would take a lot of power to synchronize the motion of all those molecules all the way up to the ionosphere. It's about eighty to a hundred miles. I should say.
 
 [00:55:29] Art Bell:  
-I mean, this but this is some incredible allegation you're making. You're suggesting a Tesla-like experiment caused the entire Northeast power outage, and that this was going on in Canada, a joint U.S.-Canadian project. Are you really sure of what you're saying? No. Want to say that, huh?
+I mean, this but this is some incredible allegation you're making. You're suggesting a Tesla-like experiment caused the entire Northeast power outage, and that this was going on in Canada, a joint U.S.-Canadian project. Are you really sure of what you're saying?
+
+[00:55:41] James McCanney:  
+Yes.
+
+[00:55:41] Art Bell:  
+No. Want to say that, huh?
 
 [00:55:43] James McCanney:  
 Yes.
 
+[00:55:44] Art Bell:  
+Um.
+
+[00:55:45] James McCanney:  
 And when they finally drilled through electrically, that what we're talking about here, the power that came down was so much more than they ever imagined, and they had no way to control it. And about 1,000 megawatts of power came down, not through the lines, but around the lines, in about a 10-second period. In other words, enough power to power the entire Northeast grid system for a day.
 
 [00:56:12] Art Bell:  
-Good. More. Hit it all at once, and of course, at that point, things begin to trip. Breakers go, plants would go down instantly. In other words, what happened?
+Good Lord!
+
+[00:56:12] James McCanney:  
+Came down in about 10 seconds.
+
+[00:56:13] Art Bell:  
+Hit it all at once, and of course, at that point, things begin to trip. Breakers go,
+
+[00:56:19] James McCanney:  
+Right.
+
+[00:56:19] Art Bell:  
+Plants would go down instantly. In other words, what happened?
 
 [00:56:22] James McCanney:  
-A tremendous, tremendous power surge, and that's the thing that nobody is talking about in the analysis. Is where did the power come from?
+A tremendous, tremendous power surge, and that's the thing that nobody is talking about in the analysis, is where did the power come from? So-
 
 [00:56:31] Art Bell:  
 Well, you just told us, but I mean that's such an incredible allegation to make that, or you were, I mean, did somebody slip this under your door? Do you know this to be true from multiple sources? This how?

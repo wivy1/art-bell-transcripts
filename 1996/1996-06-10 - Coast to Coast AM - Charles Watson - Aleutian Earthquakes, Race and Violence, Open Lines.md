@@ -1501,22 +1501,40 @@ Very good. Yeah, I'm calling from Tallmadge, Ohio.
 Oh, Tallmadge, Ohio.
 
 [01:28:26] Caller 13:  
-Tallmadge, Ohio. Yeah, little suburb between Cleveland and somewhere else.
+Yeah, Tallmadge, Ohio. Yeah, little suburb between Cleveland and somewhere else.
 
 [01:28:31] Art Bell:  
-Oh, very good. Cleveland and the cows. All right.
+Well, very good.
+
+[01:28:31] Caller 13:  
+Cleveland and the cows.
+
+[01:28:32] Art Bell:  
+All right.
 
 [01:28:33] Caller 13:  
-Yeah. Yeah. These white supremacist dudes. I'll tell you what. I don't know what you know. God, if God is love, no one is supreme, but the man who gave us love. You know what can you say?
+Yes. Yeah. These white supremacist dudes. I'll tell you what. I don't know what you know. God, if God is love, no one is supreme, but the man who gave us love. You know what can you say?
 
 [01:28:47] Art Bell:  
-Well, I don't know. I I can't, I can't figure out this whole movement. It just the whole movement doesn't make
+Well, I don't know.
+
+[01:28:48] Caller 13:  
+No.
+
+[01:28:48] Art Bell:  
+I can't, I can't figure out this whole movement. It just- the whole movement doesn't make sense to me.
 
 [01:28:53] Caller 13:  
-Sense. This whole movement is based on a false premise. Like
+No. No, but this whole movement is based on a false premise. Like-
 
 [01:28:58] Art Bell:  
-And and you know what? It may be getting worse, sir. I mean this black church burning thing. If it's not a conspiracy, then it's even worse.
+And and you know what? It may be getting worse, sir. I mean this black church burning thing. If it's not a conspiracy,
+
+[01:29:03] Caller 13:  
+Yes.
+
+[01:29:04] Art Bell:  
+Then it's even worse.
 
 [01:29:05] Caller 13:  
 Well, you mentioned the other day. I was talking to your show. You mentioned Doctor Pierce.
@@ -2195,10 +2213,16 @@ Number eight. Oh, you mean you'd go stand there too?
 Oh, sure.
 
 [02:05:20] Art Bell:  
-You're as crazy as he is. Well,
+Well, you're as crazy as he is.
 
 [02:05:21] Caller 21:  
-I also I'm like you. I love violent weather. I was in a tornado in Indiana, but 15 years ago.
+Well, I also, I'm like you. I love violent weather.
+
+[02:05:24] Art Bell:  
+Yeah.
+
+[02:05:25] Caller 21:  
+I was in a tornado in Indiana, but 15 years ago.
 
 [02:05:28] Art Bell:  
 You know the thing about tornadoes is you can run away from tornadoes.
@@ -2213,19 +2237,19 @@ But I'll tell you, when you're standing at ground zero with regard to an earthqu
 Yeah,
 
 [02:05:43] Art Bell:  
-You wouldn't want to stand there again. I've
+You wouldn't want to stand there again.
 
 [02:05:44] Caller 21:  
-Never been in one.
+I've never been in one.
 
 [02:05:44] Art Bell:  
-Charles is.
+Charles is-
 
 [02:05:45] Caller 21:  
-Charles Was laying in bed when that one hit St. Louis in '88, but it just kind of shook things a
+Well, I was laying in bed when that one hit St. Louis in '88, but it just kind of shook things a little bit.
 
 [02:05:48] Art Bell:  
-Little bit. Charles is a very unusual person.
+Yeah. Charles is a very unusual person.
 
 [02:05:51] Caller 21:  
 Oh, He he was hysterical.
