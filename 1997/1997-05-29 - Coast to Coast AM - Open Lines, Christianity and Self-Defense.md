@@ -316,7 +316,7 @@ I just wanted to kind of talk about the weather. You know, we had these bad torn
 That was an F5. Oh my God! Yes, sir. That is the very top of the category of tornado that can be.
 
 [00:28:30] Caller 5 (Paul):  
-Yes, sir. That's correct. They characterize it as being incredible. Well, an F4 is like two hundred mile per hour winds to two sixty.
+Yes, sir. That's correct. They characterize it as being incredible. Well, an F4 is like 200 mile per hour winds to 260.
 
 [00:28:41] Art Bell:  
 Yep.

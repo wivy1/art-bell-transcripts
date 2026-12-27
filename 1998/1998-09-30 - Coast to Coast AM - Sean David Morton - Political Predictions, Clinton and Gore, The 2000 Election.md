@@ -1345,7 +1345,7 @@ We've got four more hurricanes to go.
 Wow.
 
 [01:57:15] Sean David Morton:  
-There were going to be. I talked about there being six. The first date that I called was August 25th. Would be a day that would terrorize the East Coast. That the entire East Coast would be in terror. I saw people running. I saw cars, and that was the first one, which is Barbara. Then you had the other hurricane, and I talked about there being four force five hurricanes that were coming out of the Gulf of Africa.
+There were going to be. I talked about there being six. The first date that I called was August 25th. Would be a day that would terrorize the East Coast. That the entire East Coast would be in terror. I saw people running. I saw cars, and that was the first one, which is Barbara. Then you had the other hurricane, and I talked about there being four force 5 hurricanes that were coming out of the Gulf of Africa.
 
 [01:57:39] Art Bell:  
 Right.
@@ -2153,7 +2153,7 @@ The hurricane that goes like counterclockwise that goes up to Mexico.
 Yeah, I'm concerned primarily because I have a cruise planned on November the 1st for leaving from Houston, going to Colombia, Costa Rica, Guatemala, Mexico, San you know, into San Diego, returning in San Diego on the 17th.
 
 [04:18:26] Sean David Morton:  
-Well, it's a as I said, it's a very, very active season right now. It's just a as I'd stated before on the show that the hurricane season was going to be much later than usual in September. That it was going to be a record that you were going to see more force three to force five hurricanes than you've ever seen in that particular area. As far as when that it's later in the season, it's like December, I think, but it's that weird counterclockwise one. There's something that
+Well, it's a as I said, it's a very, very active season right now. It's just a as I'd stated before on the show that the hurricane season was going to be much later than usual in September. That it was going to be a record that you were going to see more force 3 to force 5 hurricanes than you've ever seen in that particular area. As far as when that it's later in the season, it's like December, I think, but it's that weird counterclockwise one. There's something that
 
 [04:18:51] Caller 11 (Betty):  
 You have no specific date on that?
