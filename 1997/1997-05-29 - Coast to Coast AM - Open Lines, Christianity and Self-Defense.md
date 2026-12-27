@@ -166,13 +166,31 @@ You guys got it. Open lines, unscreened. Anything you want to talk about is fair
 By the way, on my website, Famous Last Words. A Talkers Magazine, an industry magazine, has rated the top ten talk show hosts in America. Actually, they put out two lists. They put out one every year that has the top one hundred talk show hosts in America, and I guess for the last couple of years, they have also now started a top ten list. And without telling you whether I'm on it or if I am where I might be on it, it's on the website. So you might want to take a look if you have a computer. It's `www.artbell.com`. If you don't have a computer but have WebTV, it's still `www.artbell.com`. It's in let's see. It is a matter of fact. It is the first item in the latest news and item section on my website right now. West of the Rockies, you are on the air. Good morning.
 
 [00:22:32] Caller 3 (Bob):  
-Good morning, Art. This is Bob in Pasco, Washington. How you doing? Pretty good, but we got a problem up here.
+Good morning, Art. This is Bob in Pasco, Washington.
+
+[00:22:36] Art Bell:  
+How you doing?
+
+[00:22:37] Caller 3 (Bob):  
+Pretty good, but we got a problem up here.
 
 [00:22:40] Art Bell:  
-Oh.
+Uh-oh.
 
 [00:22:41] Caller 3 (Bob):  
-The city of Pasco is determined to pass a mandatory inspection ordinance, which will allow them to inspect our home every two years. For one, this is for rentals. This is for code violations, like if we have exposed wires or you know leaky faucets.
+The city of Pasco is determined to pass a mandatory inspection ordinance, which will allow them to inspect our home every two years.
+
+[00:22:52] Art Bell:  
+For what?
+
+[00:22:53] Caller 3 (Bob):  
+This is for rentals. This is for code violations, like-
+
+[00:22:57] Art Bell:  
+Mm-hmm.
+
+[00:22:58] Caller 3 (Bob):  
+If we have exposed wires or you know leaky faucets.
 
 [00:23:01] Art Bell:  
 Well, look, when you rent, it's not quite the same thing. I'll tell you a little story, okay?
@@ -181,7 +199,19 @@ Well, look, when you rent, it's not quite the same thing. I'll tell you a little
 Okay.
 
 [00:23:08] Art Bell:  
-I lived in for about a year in Las Vegas in an apartment, and I found that the people who owned those apartments had the right with the master key to come in and inspect for code or safety violations virtually any time they wanted to. And you know what made me finally move out? I had never. I mean, I'm really good at paying my bills. I pay my bills always ahead of time. I'm fanatical about it, and so I never ever missed rent. I always paid my rent ahead of time, and I've been there about a year. And they began a policy, which is the most arrogant thing I've ever seen in my whole life. Not only were they doing inspections and walking in sometimes unannounced, but they began issuing eviction notices 30 days ahead of time, so that if you didn't pay your rent, you would have already been served. And I told them what they could do with their apartment, and I was out of there like a shot.
+I lived in for about a year in Las Vegas in an apartment, and I found that the people who owned those apartments had the right with the master key to come in and inspect for code or safety violations virtually any time they wanted to. And you know what made me finally move out? I had never. I mean, I'm really good at paying my bills. I pay my bills always ahead of time. I'm fanatical about it, and so I never ever missed rent. I always paid my rent ahead of time, and I've been there about a year. And they began a policy, which is the most arrogant thing I've ever seen in my whole life. Not only were they doing inspections and walking in sometimes unannounced-
+
+[00:24:01] Caller 3 (Bob):  
+Mm-hmm.
+
+[00:24:02] Art Bell:  
+But they began issuing eviction notices 30 days ahead of time-
+
+[00:24:08] Caller 3 (Bob):  
+Hmm.
+
+[00:24:09] Art Bell:  
+So that if you didn't pay your rent, you would have already been served. And I told them what they could do with their apartment, and I was out of there like a shot.
 
 [00:24:18] Caller 3 (Bob):  
 Yeah. Well, now, do you think this is a invasion of our privacy?
@@ -193,13 +223,13 @@ Yes, I certainly felt invaded. Yes.
 You know, I mean,
 
 [00:24:29] Art Bell:  
-I suppose they can make the case that because apartments are connected dwellings, anything unsafe in your apartment endangers somebody else or many other people. They can make that case.
+I suppose they can make the case that because apartments are connected dwellings, anything unsafe in your apartment endangers somebody else or many other people. They can make that case. But-
 
 [00:24:42] Caller 3 (Bob):  
-Of course. Is it an invasion?
+Well, of course-
 
-[00:24:44] Art Bell:  
-Yeah.
+[00:24:43] Art Bell:  
+Is it an invasion? Yeah.
 
 [00:24:44] Caller 3 (Bob):  
 Of course, this is going to be for houses that are as rentals too. So you know, they may not be connected, but they're not going to do this to private homes. You know, where the owner is living in the home.

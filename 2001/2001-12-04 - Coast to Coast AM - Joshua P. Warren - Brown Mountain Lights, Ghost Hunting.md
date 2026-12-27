@@ -1673,10 +1673,16 @@ To manifest, yes.
 Yeah,
 
 [02:10:29] Art Bell:  
-That's really interesting. All right, East of the Rockies, you're on the air with Joshua Warren. Hi. Hello.
+That's really interesting. All right, East of the Rockies, you're on the air with Joshua Warren. Hi.
+
+[02:10:36] Caller 9 (Clayton):  
+Hello?
+
+[02:10:36] Art Bell:  
+Hello.
 
 [02:10:37] Caller 9 (Clayton):  
-Hello. Hi.
+Hi.
 
 [02:10:38] Art Bell:  
 Yes, sir. Go ahead.
@@ -1688,7 +1694,7 @@ My name is Clayton. I'm from South Jersey. Wanted to say hi to Joshua and also M
 Fine.
 
 [02:10:46] Caller 9 (Clayton):  
-I kind of believe the guy that was just talking about the trade towers because I don't know what is a ghost and what is an affectation of my own mind, or if it's something that I'm pressing or stress or whatever. But my question is reference to shapeshifters. Back in December, I had a situation where they were very real. There was a lot of them, and I could see them. I didn't allow them into the into my room, but what happened is they were outside and they were all over the place. There was like about 20 or 30 of them, and then I was able to see them in my room with a mirror.
+I kind of believe the guy that was just talking about the trade towers because I don't know what is a ghost and what is an affectation of my own mind, or if it's something that I'm pressing or stress or whatever. But my question is reference to shapeshifters. Back in December, I had a situation where they were very real. There was a lot of them, and I could see them. I didn't allow them into my room, but what happened is they were outside and they were all over the place. There was like about 20 or 30 of them, and then I was able to see them in my room with a mirror.
 
 [02:11:26] Art Bell:  
 Why do you call them shapeshifters?
@@ -1700,13 +1706,7 @@ Because they were human form. I couldn't hear their larynx. I couldn't hear thei
 Yes.
 
 [02:12:43] Caller 9 (Clayton):  
-And then I started finding that there was pictures that I had, like of something like Carlos Santana, Joni Mitchell. They were just pictures of people and stuff like that, and they were all there too. And then I started finding it was like they came from a place called Zeland. Now the reason I named it that was because it sounded like there were car tires with chains on them, snow tires. And anyway, to make it short, I ended up in a hospital from that, a medical hospital, not a nut house. And what had happened is that they said I should be dead because I had absolutely no electrolytes, I had no magnesium, potassium, and I was eating. I mean, I wasn't doing anything out of the ordinary for me, and I was in intravenous for like six days, but then I came back out of the hospital, and they were still there.
-
-[02:13:33] Art Bell:  
-They were
-
-[02:13:35] Caller 9 (Clayton):  
-Still there. They lasted for another three days.
+And then I started finding that there was pictures that I had, like of something like Carlos Santana, Joni Mitchell. They were just pictures of people and stuff like that, and they were all there too. And then I started finding it was like they came from a place called Zeland. Now the reason I named it that was because it sounded like there were car tires with chains on them, snow tires. And anyway, to make it short, I ended up in a hospital from that, a medical hospital, not a nut house. And what had happened is that they said I should be dead because I had absolutely no electrolytes, I had no magnesium, potassium, and I was eating. I mean, I wasn't doing anything out of the ordinary for me, and I was in intravenous for like six days, but then I came back out of the hospital, and they were still there. They were still there. They lasted for another three days.
 
 [02:13:37] Art Bell:  
 Well, I was prepared to say, well, obviously you were hallucinating because of the condition you just described, but you say they were there when you came back.
