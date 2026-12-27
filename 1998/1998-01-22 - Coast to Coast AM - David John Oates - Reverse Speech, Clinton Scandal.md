@@ -790,7 +790,13 @@ Silly. And yes, Mick, I lost it. And yes, Mick, I lost it. And yes, Mick, I lost
 Very clear.
 
 [00:44:32] David John Oates:  
-I didn't know who Mick was at first, and then obviously he's talking about. Mike McCurry. Yeah, Mike McCurry. Reversal on the Vernon Jordan that I don't have transferred over to this system yet. Let me see if I can pull that one up quickly. I'm going to have to plug in my other computer here and pull that up.
+I didn't know who Mick was at first, and then obviously he's talking about- He's talking about-
+
+[00:44:41] Art Bell:  
+Mike McCurry.
+
+[00:44:42] David John Oates:  
+Yeah, Mike McCurry. Reversal on the Maxwell Jordan that I don't have transferred over to this system yet. Let me see if I can pull that one up quickly. I'm going to have to plug in my other computer here and pull that up.
 
 [00:44:55] Art Bell:  
 Everybody needs to understand this is all being done at the last moment, and I know your work has occurred right up until airtime. So
@@ -802,13 +808,34 @@ Oh yeah,
 Bear with us on this, folks.
 
 [00:45:05] David John Oates:  
-Yeah, this is literally hot off the press as it happens. It's we're that close on this one, and trying to find this file on my other system. This is on Vernon Jordan once again. I have only just started doing the reverses on this. I haven't even checked this one, except I do remember it was fairly clear. So so we're flying by the seat of our pants on this one. Hello, you there? Oh yes. Okay, I just plugged in my other system, Vernon Jordan.
+Yeah, this is literally hot off the press as it happens. It's we're that close on this one, and trying to find this file on my other system. This is on Maxwell Jordan once again. I have only just started doing the reversals on this. I haven't even checked this one, except I do remember it was fairly clear. So-
 
-[00:45:43] Art Bell:  
+[00:45:32] Art Bell:  
+All right.
+
+[00:45:33] David John Oates:  
+So we're flying by the seat of our pants on this one. Hello, you there?
+
+[00:45:38] Art Bell:  
+Oh yes.
+
+[00:45:39] David John Oates:  
+Okay, I just plugged in my other system, Maxwell Jordan.
+
+[00:45:44] Unknown Speaker 2 (recording):  
+When she was served with a subpoena, and at her request-
+
+[00:45:48] Art Bell:  
 No, we're not getting the audio.
 
 [00:45:49] David John Oates:  
-No, I can see that we're not getting it. Let me just try one more time on this. No, we're not getting it. Okay, simply the reversal says abandon him with error, and the sense I'm getting is he's trying to distance himself from this whole thing.
+No, I can see that we're not getting it. Let me just try one more time on this.
+
+[00:45:56] Unknown Speaker 2 (recording):  
+When she was served with-
+
+[00:45:57] David John Oates:  
+No, we're not getting it. Okay, simply the reversal says abandon him with error, and the sense I'm getting is he's trying to distance himself from this whole thing.
 
 [00:46:11] Art Bell:  
 Well, his forward speech yesterday seemed very supportive of the president, suggesting there was at there was no time at which he nor did he have knowledge of the president ever ask anybody to lie.

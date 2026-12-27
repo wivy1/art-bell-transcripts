@@ -2894,13 +2894,25 @@ That folks get it now. `www.V` as in Victor, A-N, P as in Paul, R, double A, G-H
 The chat room I'll be on this week and I'll be doing messages and.
 
 [02:49:22] Art Bell:  
-So you actually get on with folks and just get on.
+So you actually get on with folks and just do-
 
 [02:49:24] James Van Praagh:  
-I do readings over the. Yep, I do readings. Incredible detailed messages come through. Oh yeah, amazing stuff happens. This week I'm going to do it on Wednesday, Christmas Eve, or Tuesday and Wednesday I'll be doing it.
+I get on, I do readings over the- Yep, I do readings. Incredible detailed messages come through.
+
+[02:49:27] Art Bell:  
+Oh, you do.
+
+[02:49:29] James Van Praagh:  
+Oh yeah, amazing stuff happens. This week I'm going to do it on Wednesday, Christmas Eve, or Tuesday and Wednesday I'll be doing it. And-
 
 [02:49:34] Art Bell:  
-So even though you're not doing individual readings anymore, you're getting on in a website kind of environment.
+So even though you're not doing individual readings anymore, you're getting on in a website
+
+[02:49:39] James Van Praagh:  
+Chat room.
+
+[02:49:39] Art Bell:  
+Kind of environment.
 
 [02:49:41] James Van Praagh:  
 And I just feel who's in there. I just feel the energies that come through me, and I just give it out there, and it's incredible.

@@ -1334,10 +1334,22 @@ Okay, I'm not qualified to answer this, Gary. Is-
 Well, there's another thing. Gary made a comment about the criminal justice system and our.
 
 [01:53:00] Art Bell:  
-Okay, but one thing at a time. Okay, attack the first one, Gary. Do you know anything about that?
+Okay, but one thing at a time.
+
+[01:53:02] Caller 7:  
+Okay.
+
+[01:53:03] Art Bell:  
+Attack the first one, Gary. Do you know anything about that?
 
 [01:53:07] Gary North:  
-That's one option that they're using. Our problem, Art, is that he can't repair all systems, IBM, sir, is not compliant, is it? Neither is EDS. The companies themselves are not compliant. They're hiring outsiders to get compliant. IBM is not compliant as a company. If this is so easy to fix, how come the guys selling the services like EDS and IBM have not got their own companies compliant? This is the blind leading the blind. Those companies aren't compliant. What do you think is going to happen to IBM if you're right? Do you? I mean, the magnitude of the lawsuits. Will there be a trace of IBM in 2001 when the lawyers get through with that company? Not a chance. They'll be blamed for it all. Every company dependent upon an IBM product or someone like you working for IBM, those companies, those individuals will have a big neon sign that says "Lawyers, come and get me."
+That's one option that they're using. Our problem, Art, is that he can't repair all systems, IBM, sir, is not compliant, is it? Neither is EDS. The companies themselves are not compliant.
+
+[01:53:23] Caller 7:  
+What do you mean they're not compliant?
+
+[01:53:23] Gary North:  
+They're hiring outsiders to get compliant. IBM is not compliant as a company. If this is so easy to fix, how come the guys selling the services like EDS and IBM have not got their own companies compliant? This is the blind leading the blind. Those companies aren't compliant. What do you think is going to happen to IBM if you're right? Do you? I mean, the magnitude of the lawsuits. Will there be a trace of IBM in 2001 when the lawyers get through with that company? Not a chance. They'll be blamed for it all. Every company dependent upon an IBM product or someone like you working for IBM, those companies, those individuals will have a big neon sign that says "Lawyers, come and get me."
 
 [01:54:15] Art Bell:  
 You have any comments, caller?
