@@ -2752,16 +2752,28 @@ The Gettysburg Address. It has messages in it referring to Abraham Lincoln. Moby
 Yes.
 
 [04:33:37] Caller 19:  
-And those battle points that they talk about.
+And those vowel points that they talk about.
 
 [04:33:40] Art Bell:  
 Right.
 
 [04:33:41] Caller 19:  
-That is a toss-up. You can sort of read into that whatever you might want to. One example I heard given was where it talks about where Bean was shot. It says Bean bang bang with the vowel points. If you move them around correctly, you could say Rabino bang bang a hit man. He had two successful hits. Also, you're talking about what distinguishes the biblical literature from the letters you get: statistical probability or predictive prophecy. The birthplace of Christ, Tebe Bethlehem. It was Bethlehem of Judea, Bethlehem Ephratah. 500 years before.
+That is a toss-up. You can sort of read into that whatever you might want to. One example I heard given was where it talks about where Rabin was shot. It says "Rabin, bang bang." With the vowel points, if you move them around correctly, you could say Rabino bang bang a hit man. He had two successful hits. Also, you're talking about what distinguishes the biblical literature from the letters you get.
+
+[04:34:09] Art Bell:  
+Yeah.
+
+[04:34:09] Caller 19:  
+Statistical probability or predictive prophecy. The birthplace of Christ, two Bethlehems. It was Bethlehem of Judea, Bethlehem Ephratah. 500 years before his birth.
 
 [04:34:20] Art Bell:  
-Yeah, but here's the only problem with that whole theory, and that is that the letters that I'm getting today could be prophetic, but we wouldn't know that for four or five hundred years or a thousand years. So who's to say they're not prophetic? Nobody until it happens. So what is written today, if 1,000 years from now turns out to be prophetic, would be seen as divine, inspirational material, wouldn't it? I think. West of the Rockies, you're on the air. Turn your radio off, please.
+Yeah, but here's the only-
+
+[04:34:21] Caller 19:  
+Micah 5:2.
+
+[04:34:21] Art Bell:  
+Yeah, but all right, sir. Here's the only problem with that whole theory, and that is that the letters that I'm getting today could be prophetic, but we wouldn't know that for four or five hundred years or a thousand years. So who's to say they're not prophetic? Nobody until it happens. So what is written today, if 1,000 years from now turns out to be prophetic, would be seen as divine, inspirational material, wouldn't it? I think. West of the Rockies, you're on the air. Turn your radio off, please.
 
 [04:34:52] Caller 20:  
 Oh, okay. How you doing, Art?
@@ -2770,7 +2782,13 @@ Oh, okay. How you doing, Art?
 Better when your radio's off.
 
 [04:34:56] Caller 20:  
-Okay, it's off. Good for you. I'm sitting out here in my driveway listening to you. I had a suggestion for you. Maybe that could help, Bud.
+Okay, it's off.
+
+[04:34:57] Art Bell:  
+Good for you.
+
+[04:34:58] Caller 20:  
+I'm sitting out here on my driveway listening to you. I had a suggestion for you. Maybe that could help Bugs.
 
 [04:35:07] Art Bell:  
 Okay.

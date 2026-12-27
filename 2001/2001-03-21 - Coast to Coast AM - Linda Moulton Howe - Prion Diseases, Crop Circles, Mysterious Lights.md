@@ -95,13 +95,25 @@ I'm listening on the internet.
 Welcome to the program.
 
 [00:26:49] Caller 3 (Victor):  
-How are you? I'd like to say hi to my grandma in Oceanside. Okay. Hi, Grandma. Hello, Grandma.
+How are you? I'd like to say hi to my grandma in Oceanside.
+
+[00:26:52] Art Bell:  
+Okay.
+
+[00:26:52] Caller 3 (Victor):  
+Hi, Grandma.
 
 [00:26:53] Art Bell:  
-All right, if you wouldn't mind, tell us what's going on over there.
+Hello, Grandma. All right, if you wouldn't mind, tell us what's going on over there.
 
 [00:26:58] Caller 3 (Victor):  
-Well, the animal situation is, I think, a little overblown in the media. Yeah, I guess they've only found one animal here. One, one infected animal.
+Well, the animal situation is, I think, a little overblown in the media. Yeah, I guess they've only found one animal here.
+
+[00:27:08] Art Bell:  
+One?
+
+[00:27:09] Caller 3 (Victor):  
+One infected animal.
 
 [00:27:10] Art Bell:  
 Yeah, well, that is true. But that's all it seems to take. In other words, when they find one, I think the scientific assumption is there probably are many more.
@@ -110,22 +122,28 @@ Yeah, well, that is true. But that's all it seems to take. In other words, when 
 Yeah, it's. I have no idea what's going to happen. The price of beef is down here.
 
 [00:27:25] Art Bell:  
-I bet it is.
+I bet it is. I'm-
 
 [00:27:28] Caller 3 (Victor):  
-Price of chicken is up compared to that.
+Price of chicken is up.
 
-[00:27:30] Art Bell:  
-Oh, the price of chicken went up?
+[00:27:29] Art Bell:  
+Scared to death. Oh, the price of chicken went up?
 
 [00:27:31] Caller 3 (Victor):  
-Way double, went east.
+Way double what it used to be.
 
 [00:27:33] Art Bell:  
 Now I hadn't thought of that. Of course, it would go up, wouldn't it?
 
 [00:27:35] Caller 3 (Victor):  
-I did have one comment about last night's show with Seth. Yes. One thing I don't think you mentioned about why-
+I did have one comment about last night's show with Seth.
+
+[00:27:40] Art Bell:  
+Yes?
+
+[00:27:41] Caller 3 (Victor):  
+One thing I don't think you mentioned about why-
 
 [00:27:44] Art Bell:  
 Actually, that was the night before, unless you had prefeeds.
@@ -137,7 +155,13 @@ One thing that wasn't mentioned was the reason we can never get radio signals is
 Well, you know, actually, believe it or not, and I thank you for the call all the way from the Netherlands. Your point is well taken, very well taken. It's entirely possible that another race of beings would evolve biologically, if they're biological creatures and not machines of some sort, in a completely different way, in a different atmosphere, with different gravity, with different DNA, if they even have DNA as we understand it. So, what you just said sounds wild, but not that wild when you sit down and think about it for a minute. East of the Rockies, you're on the air. Hello.
 
 [00:28:36] Caller 4 (Dave):  
-Hi there. Hi. This is Dave in Detroit, and I'd like to speak to Art.
+Hi there.
+
+[00:28:37] Art Bell:  
+Hi.
+
+[00:28:38] Caller 4 (Dave):  
+This is Dave in Detroit, and I'd like to speak to Art.
 
 [00:28:40] Art Bell:  
 You are. Extinguish your radio, please.
