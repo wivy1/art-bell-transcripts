@@ -4131,19 +4131,49 @@ Don't say it. Don't sing it. That's it. You're under arrest. Spread ’em.
 Tell me. Do you feel like we’re at the end of an era?
 
 [02:55:55] Art Bell (recording):  
-East of the Rockies, you're on the air. Good morning. Yeah, art is
+East of the Rockies, you're on the air. Good morning.
 
 [02:55:58] Caller 55 (Bob) (recording):  
-Bob in Central Indiana. How you
+Yeah, Art, this is Bob in Central Indiana. How you doing this morning?
 
-[02:56:00] Art Bell (recording):  
-Doing this morning? Well, I'm well. I don't know. Things are going downhill. There's the smoking thing, and now they're banning guns altogether in England. I understand, and I don't know. It's just a bad day.
+[02:56:01] Art Bell (recording):  
+Well, I'm well. I don't know. Things are going downhill. There's the smoking thing, and now they're banning guns altogether in England.
+
+[02:56:09] Caller 55 (Bob) (recording):  
+Oh my.
+
+[02:56:10] Art Bell (recording):  
+I understand, and I don't know. It's just a bad day.
 
 [02:56:11] Caller 55 (Bob) (recording):  
-Well, I guess I might cheer you up here a little bit. I heard something on the radio the other day that I just got to pass it on to you. It could affect some real changes in the government. All elections will be held the Tuesday after April the fifteenth.
+Yeah. Well, I got something might cheer you up here a little bit.
 
-[02:56:27] Art Bell (recording):  
-What do you think? Think it might work? I do. I do because I I personally am in a foul mood for actually weeks following April fifteenth. Oh yeah. I I've determined that I will not pay my taxes until that final day. I hold on to it. Oh, same here. You know, for as long as I can. Why should they get interest when I can get it? That's right. And then when I have to sit down and I have to write the check, I'm really angry for a while.
+[02:56:14] Art Bell (recording):  
+Okay.
+
+[02:56:14] Caller 55 (Bob) (recording):  
+I heard something on the radio the other day that I just got to pass it on to you. It could affect some real changes in the government. All elections will be held the Tuesday after April the fifteenth. What do you think? Think it might work?
+
+[02:56:31] Art Bell (recording):  
+I do. I do because I personally am in a foul mood for actually weeks following April fifteenth.
+
+[02:56:39] Caller 55 (Bob) (recording):  
+Oh yeah.
+
+[02:56:40] Art Bell (recording):  
+I've determined that I will not pay my taxes until that final day. I hold on to it.
+
+[02:56:44] Caller 55 (Bob) (recording):  
+Oh, same here.
+
+[02:56:45] Art Bell (recording):  
+You know, for as long as I can. Why should they get interest when I can get it?
+
+[02:56:49] Caller 55 (Bob) (recording):  
+That's right.
+
+[02:56:50] Art Bell (recording):  
+And then when I have to sit down and I have to write the check, I'm really angry for a while.
 
 [02:56:52] Caller 55 (Bob) (recording):  
 Oh yeah.
@@ -4152,13 +4182,19 @@ Oh yeah.
 And then I forget.
 
 [02:56:54] Caller 55 (Bob) (recording):  
-Yeah. Yeah. It just makes too much sense. It'll never happen.
+Yeah. It just makes too much sense. It'll never happen.
 
 [02:56:57] Art Bell (recording):  
-That's correct. They're not. They're not fools. Yeah. You
+That's correct. They're not. They're not fools.
+
+[02:57:00] Caller 55 (Bob) (recording):  
+Yeah.
+
+[02:57:01] Art Bell (recording):  
+Uh-huh.
 
 [02:57:01] Caller 55 (Bob) (recording):  
-Have a good day, Art.
+You have a good day, Art.
 
 [02:57:01] Art Bell (recording):  
 All right. Well, you too, sir. Thanks for cheering me up. That's right. If they held the elections the first Tuesday after April fifteenth, it'd be, it'd be a whole different tune out there, wouldn't it? But they're not that dumb. They're not going to do that. They know that we have short memories, relatively short. Now, when I'm forced to think about it, I can recall my anger, and I'm sure you can too. But it doesn't last, does it? You forget. And if they weren't taking it from you in small parts, contract employees know this is true. At the end of the year, they get generally hit for, well, they get lots of trouble because they go and they spend their money and they forget about the tax and then it comes and bites them. You know where on April fifteenth. Wildcard line, you're on the air.

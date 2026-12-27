@@ -1751,7 +1751,13 @@ All right, Ron. Let us discuss what we can see.
 All right.
 
 [02:15:26] Art Bell:  
-We can complain that they didn't show. Yeah, whatever. But let's talk about what is here. What the hell is that in the top photograph to the left that appears to be a discontinuity, your favorite word?
+We can complain that they didn't show-
+
+[02:15:28] Ron Nicks:  
+Yeah, whatever.
+
+[02:15:29] Art Bell:  
+But let's talk about what is here. What the hell is that in the top photograph to the left that appears to be a discontinuity, your favorite word?
 
 [02:15:42] Ron Nicks:  
 Uh huh.
@@ -1795,20 +1801,77 @@ In the model-
 [02:16:09] Art Bell:  
 It looks like what would be a capstone.
 
-[02:16:10] Richard C. Hoagland:  
-Yes. Yes. In the model, gentlemen, that these are not Egyptian pyramids, by the way. No. They are what Paolo Soleri called arcologies, which has been our model for Cydonia. You have basically a mile cube domed in a pyramid shape with a whole bunch of rooms and shopping centers and malls and plazas and streets and all kinds of stuff inside a huge super super condominium. And it's got a covering, a sheathing, and it's pyramidal shape. It's designed to keep the light in and the air in and the vacuum or the lower atmosphere outside out. Okay. When the flood came past these two pyramids, if that's what they are, the exposed one, the one on the far downstream position, suffered the maximum vacuum sucking wrenching forces, tons per square foot, which apparently ripped off this fragile covering, relatively fragile, and deposited all over this valley as part of the debris flow. And the upstream side getting the brunt of the water, it was compressed onto the to the covering, so it stayed there. And you can actually see around the edges the dark rim. You can measure the thickness, and if you zoom in, Art, on the close-ups, yes, you can see that that dark rim is serrated. It goes up and down almost like Venetian blinds in correspondence to the dark squares underneath it. It's an astonishing correlation of geometry and careful, highly regular geometry.
+[02:16:10] Ron Nicks:  
+Yeah.
+
+[02:16:11] Art Bell:  
+Yes.
+
+[02:16:11] Ron Nicks:  
+Yeah.
+
+[02:16:11] Richard C. Hoagland:  
+In the model, in the model, gentlemen, that these are not Egyptian pyramids, by the way.
+
+[02:16:15] Ron Nicks:  
+No.
+
+[02:16:16] Richard C. Hoagland:  
+They are what Paolo Soleri called arcologies, which has been our model for Cydonia. You have basically a mile cube domed in a pyramid shape with a whole bunch of rooms and shopping centers and malls and plazas and streets and all kinds of stuff inside a huge super super condominium. And it's got a covering, a sheathing, and it's pyramidal shape. It's designed to keep the light in and the air in and the vacuum or the lower atmosphere outside out. Okay. When the flood came past these two pyramids, if that's what they are, the exposed one, the one on the far downstream position,
+
+[02:16:56] Art Bell:  
+Yes.
+
+[02:16:57] Richard C. Hoagland:  
+Suffered the maximum vacuum sucking wrenching forces, tons per square foot, which apparently ripped off this fragile covering, relatively fragile, and deposited all over this valley as part of the debris flow. And the upstream side getting the brunt of the water, it was compressed onto the to the covering, so it stayed there. And you can actually see around the edges the dark rim. You can measure the thickness, and if you zoom in, Art, on the close-ups,
+
+[02:17:28] Art Bell:  
+Yes.
+
+[02:17:28] Richard C. Hoagland:  
+You can see that that dark rim is serrated. It goes up and down almost like Venetian blinds in correspondence to the dark squares underneath it. It's an astonishing correlation of geometry and careful, highly regular geometry.
 
 [02:17:44] Art Bell:  
-All right, may I ask a couple of questions? Anything. Number one, we know the distances involved. Yep. Therefore, we should be able to calculate how big these hills are. Yep. And the size of this apparent capstone, what I mean, what are we talking about here? Can you tell me?
+All right, may I ask a couple of questions?
+
+[02:17:45] Richard C. Hoagland:  
+Anything.
+
+[02:17:46] Art Bell:  
+Number one, we know the distances involved.
+
+[02:17:49] Richard C. Hoagland:  
+Yep.
+
+[02:17:50] Art Bell:  
+Therefore, we should be able to calculate how big these hills are.
+
+[02:17:57] Richard C. Hoagland:  
+Yep.
+
+[02:17:57] Art Bell:  
+And the size of this apparent capstone.
+
+[02:18:01] Richard C. Hoagland:  
+Yep.
+
+[02:18:01] Art Bell:  
+What, I mean, what are we talking about here? Can you tell me?
 
 [02:18:04] Richard C. Hoagland:  
-Well, we're talking house size, room size features. We're talking well within the dimensions of human experience. All right, of buildings, except on a much bigger scale because you make a lot of them. I mean, New York City is bigger than one building. It's made up of lots and lots of little buildings, but the buildings have a certain scale.
+Well, we're talking house size, room size features. We're talking well within the dimensions of human experience. All right, of buildings, except on a much bigger scale because you make a lot of them.
+
+[02:18:15] Art Bell:  
+Mm-hmm.
+
+[02:18:15] Richard C. Hoagland:  
+I mean, New York City is bigger than one building. It's made up of lots and lots of little buildings, but the buildings have a certain scale.
 
 [02:18:22] Art Bell:  
-All right, Ron, this is quite a leap to make to suggest that we are seeing the artifacts of a city or a pyramids or capstones. All right,
+All right, Ron, this is quite a leap to make to suggest that we are seeing the artifacts of a city or a pyramids or capstones.
 
-[02:18:33] Ron Nicks:  
-I yeah, I don't claim to see a city, but what I do see, and to me, it's the whole point. I see something that is difficult for me to explain with only natural phenomena, and that doesn't mean that it can't be explained. I'm saying I can't explain it. This was something that I also explained at the press conference in Washington. If this is natural, it is important that we understand it because I don't see terrestrial equivalents of that natural phenomenon, and I need to know that. You know, that's I'm a geologist. I should understand that. Now the reason might be is that they just haven't been found, or they've been found and misinterpreted. That could be happened, or that could be the case, or it simply doesn't exist in a terrestrial environment. The other thing is if it's artificial. Well, that's fine too. We need to know that, but we need to take advantage of what we've got up there right now. That little the and the Pathfinder landed very near. If you will look again on the map, the edge of that darker area that looks to be like a debris field.
+[02:18:32] Ron Nicks:  
+Well, all right, I- yeah, I don't claim to see a city, but what I do see, and to me, it's the whole point. I see something that is difficult for me to explain with only natural phenomena, and that doesn't mean that it can't be explained. I'm saying I can't explain it. This was something that I also explained at the press conference in Washington. If this is natural, it is important that we understand it because I don't see terrestrial equivalents of that natural phenomenon, and I need to know that. You know, that's I'm a geologist. I should understand that. Now the reason might be is that they just haven't been found, or they've been found and misinterpreted. That could be happened, or that could be the case, or it simply doesn't exist in a terrestrial environment. The other thing is if it's artificial. Well, that's fine too. We need to know that, but we need to take advantage of what we've got up there right now. That little the and the Pathfinder landed very near. If you will look again on the map, the edge of that darker area that looks to be like a debris field.
 
 [02:19:38] Richard C. Hoagland:  
 Let me stop you there.
