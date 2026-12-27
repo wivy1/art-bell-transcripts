@@ -1337,10 +1337,10 @@ Yes, we did.
 Okay, it was on the first day of my window, and I had some very nice letters from people thanking me for alerting them to that period. One lady said, "I didn't let my kids go to the Kingdome last night to see the baseball game, and of course they stopped the game and evacuated the stadium." And an officer for emergency services said, "I'm sure glad I got your newsletter because you talked about the importance of maintaining equipment, not just having it." And I realized we hadn't done a thing with our generators since the floods a couple months earlier, so I went out and I greased them up and gassed them up and oiled them up, and they're all ready to go. And the power went off that night. That's what I hope to achieve: to demystify earthquakes, get people to do something about preparedness. Preparedness is far more important than prediction.
 
 [01:33:59] Caller 2 (Nick):  
-Are you forecasting anything for the in the near future for up here?
+Are you forecasting anything for the in the near future for up here, or-
 
 [01:34:05] Jim Berkland:  
-Or yes, I daily watch the missing animals in the Seattle Times on the internet, and you're up to exciting numbers of over thirty.
+Yes, I daily watch the missing animals in the Seattle Times on the internet, and you're up to exciting numbers of over thirty.
 
 [01:34:16] Art Bell:  
 What's normal?
@@ -1355,7 +1355,13 @@ And they're to thirty now?
 Yeah, thirty, thirty two, I think. Yeah.
 
 [01:34:26] Art Bell:  
-So let me ask now. You said the numbers were going berserk in L.A. Yeah. Now you're saying they're going kind of crackers up there where this caller is in Washington. What about? Is this all along the West Coast or what?
+So let me ask now. You said the numbers were going berserk in L.A.
+
+[01:34:32] Jim Berkland:  
+Yeah.
+
+[01:34:33] Art Bell:  
+Now you're saying they're going kind of crackers up there where this caller is in Washington. What about? Is this all along the West Coast or what?
 
 [01:34:41] Jim Berkland:  
 Not so in San Francisco. There's only three missing animals and ordinary numbers in San Jose. I understand that a week ago there were very high numbers over 30 again in the Oakland Tribune, but I'm not monitoring that on a daily basis.

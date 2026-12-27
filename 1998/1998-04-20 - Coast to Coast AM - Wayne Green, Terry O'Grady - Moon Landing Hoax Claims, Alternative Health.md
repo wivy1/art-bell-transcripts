@@ -866,7 +866,7 @@ No, it was a lot of scientific things going on down there. We had Van Allen on t
 Oh my!
 
 [00:43:46] Terry O'Grady:  
-It was science. As an aside, I don't know if Wayne knows this, but the Navy stood down from Antarctic operations about a month ago, and they turned it over to the New York Air National Guard.
+It was fabulous science. As an aside, I don't know if Wayne knows this, but the Navy stood down from Antarctic operations about a month ago, and they turned it over to the New York Air National Guard.
 
 [00:44:00] Wayne Green:  
 No, I didn't know that.

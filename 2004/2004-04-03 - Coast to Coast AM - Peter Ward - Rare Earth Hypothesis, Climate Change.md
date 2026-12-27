@@ -1314,10 +1314,10 @@ Hopefully not.
 The best estimate that I've seen comes from a climatologist, and this was scary in itself. Suggesting that in 100 years we will have carbon dioxide levels of 1,000 parts per million. We now have about 360 ppm. What was interesting to a geologist such as myself is we can calculate from rock nodules what past carbon dioxide levels have been. The last time we had a global forest, really a tropical forest that covered the whole planet, was the Eocene epoch. This was 60 million years ago when the first horses evolved. It was a planet-wide jungle. CO2 levels were 1,000 parts per million then. So this guy at the University of Washington, David Battisti, has suggested that within 100 years we will have a return to the same levels of CO2 that we had in the Eocene, which was an entire planet of warmth.
 
 [02:15:05] Art Bell:  
-A thousand parts.
+1,000 parts per million.
 
 [02:15:06] Peter Ward:  
-Thousand parts per million is again because of what we're doing to the atmosphere. A hundred at most, 150 years from now, we get to 1,000 ppm, and that will really signal a planet radically. Well, it will start producing climate that is hugely different than present day.
+1,000 parts per million is again because of what we're doing to the atmosphere. 100, at most 150 years from now, we get to 1,000 ppm, and that will really signal a planet radically. Well, it will start producing climate that is hugely different than present day.
 
 [02:15:23] Art Bell:  
 So then you would say back to this emailer, hogwash. Go read the numbers.
@@ -1326,13 +1326,19 @@ So then you would say back to this emailer, hogwash. Go read the numbers.
 I don't want to say hogwash. I mean, there's maybe he's looking at different aspects, but to my understanding,
 
 [02:15:38] Art Bell:  
-He was quite specific with Pinatubo. Yeah, you're saying back, hogwash. No, it's not true. Here's what man is doing, and here are the numbers.
+He was quite specific with Pinatubo.
+
+[02:15:40] Peter Ward:  
+Yeah, well-
+
+[02:15:40] Art Bell:  
+And you're saying back, hogwash. No, it's not true. Here's what man is doing, and here are the numbers.
 
 [02:15:45] Peter Ward:  
 As far as I know, that's correct.
 
 [02:15:46] Art Bell:  
-All right, here we go. First-time caller line. You're on the air with Peter Ward.
+Hmm. All right, here we go. First-time caller line. You're on the air with Peter Ward.
 
 [02:15:50] Caller 8:  
 Hi.

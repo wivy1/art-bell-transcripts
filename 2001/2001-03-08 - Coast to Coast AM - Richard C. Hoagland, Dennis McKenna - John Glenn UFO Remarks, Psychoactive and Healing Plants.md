@@ -338,7 +338,13 @@ Okay. You get a lot of suggestions for bumper music. Would you ever play like I 
 Well, people send me songs all the time. Thank you. And if you want to send me one, you're welcome to. But I only play stuff I like. So if I take a cotton to it, then I'll play it. If I go ooh, then probably it won't get on. It's about that simple, really. West of the Rockies, you're on the air. Hi.
 
 [00:34:48] Caller 3 (Quickwig):  
-Hi, Art Bell. That's true. This is Quickwig. Okay. I'm just going to use that name because I'd like to use that name. Do you mind?
+Hi, Art Bell.
+
+[00:34:49] Art Bell:  
+That's true.
+
+[00:34:50] Caller 3 (Quickwig):  
+This is Quickwig. Okay. I'm just going to use that name because I'd like to use that name. Do you mind?
 
 [00:34:59] Art Bell:  
 I don't care. You know, call yourself Tomato if you want to.
@@ -350,19 +356,37 @@ Great. So this is Quickwig from Sacratomato.
 Okay.
 
 [00:35:06] Caller 3 (Quickwig):  
-Since you said Tomato, I have a couple of comments and perhaps a suggestion about your last night's guest. The very interesting stuff on cloning. On cloning, yes. Yes. Now he did not cover this interesting possibility where you can clone a female, because the mitochondrial DNA that he talked about that gets carried over in the egg is from the female, and that's been known for a long time.
+Since you said Tomato, I have a couple of comments and perhaps a suggestion about your last night's guest. The very interesting stuff on cloning.
+
+[00:35:18] Art Bell:  
+On cloning, yes.
+
+[00:35:19] Caller 3 (Quickwig):  
+Yes. Now he did not cover this interesting possibility where you can clone a female, because the mitochondrial DNA that he talked about that gets carried over in the egg is from the female, and that's been known for a long time.
 
 [00:35:37] Art Bell:  
-Oh, you know what? My God, you're right. In other words, if they use the female's egg, which has her DNA,
+Oh, you know what? My God, you're right. In other words, if they use the female's egg,
+
+[00:35:41] Caller 3 (Quickwig):  
+Right.
+
+[00:35:41] Art Bell:  
+Which has her DNA,
 
 [00:35:43] Caller 3 (Quickwig):  
-Right,
+Right.
 
 [00:35:44] Art Bell:  
-And the female's nucleus,
+And the female's-
+
+[00:35:45] Caller 3 (Quickwig):  
+Nucleus.
+
+[00:35:46] Art Bell:  
+Nucleus,
 
 [00:35:47] Caller 3 (Quickwig):  
-You could in fact-
+You could in fact clone-
 
 [00:35:49] Art Bell:  
 Clone an exact duplicate.
@@ -371,22 +395,76 @@ Clone an exact duplicate.
 Well, presumably, I mean there are some. Let's say you could get a much higher percentage that is probably homozygous of that.
 
 [00:36:02] Art Bell:  
-Yeah, I'm with you. Okay, I should have asked about. I should have thought of that myself. Right, right. That's a good one.
+Yeah, I'm with you.
 
-[00:36:08] Caller 3 (Quickwig):  
-And then, you know, he said that you get one out of ten of tries actually goes on to mature. That you can implant of the one of the ten out of a hundred that you implant five. Now it's 50% come out and actually develop. Correct. Yes. He then did not go on to say of that 50%. That was the 5% remaining. How many of those have mistakes? I mean, he did not give you figures that were meaningful. You know, he talked in generalities, and that's the crux. How you know what kind of mistakes are they? Teratogenic mistakes? Are they developmental mistakes?
+[00:36:03] Caller 3 (Quickwig):  
+Okay.
+
+[00:36:04] Art Bell:  
+I should have asked about- I should have thought of that myself.
+
+[00:36:06] Caller 3 (Quickwig):  
+Right, right. That's a good one. And then, you know, he said that you get 1 out of 10 of tries actually goes on to mature that you can implant.
+
+[00:36:20] Art Bell:  
+Right.
+
+[00:36:20] Caller 3 (Quickwig):  
+And of the 1-
+
+[00:36:21] Art Bell:  
+Right.
+
+[00:36:21] Caller 3 (Quickwig):  
+Of the 10 out of 100 that you implant, 5, now it's 50%, come out and actually develop.
+
+[00:36:28] Art Bell:  
+Correct. Yes.
+
+[00:36:29] Caller 3 (Quickwig):  
+He then did not go on to say, of that 50%, that was the 5% remaining, how many of those have mistakes? I mean, he did not give you figures that were meaningful. You know, he talked in generalities, and that's the crux. How, you know, what kind of mistakes? Are they teratogenic mistakes? Are they developmental mistakes?
 
 [00:36:54] Art Bell:  
-No, but even he said that, given his druthers, even though he wouldn't put government regulation on it, he's very wary about going ahead, and he understands there are going to be mistakes. Right. And some of the mistakes are going to be living human-
+No, but even he said that, given his druthers, even though he wouldn't put government regulation on it, he's very wary about going ahead, and he understands there are going to be mistakes.
+
+[00:37:05] Caller 3 (Quickwig):  
+Right.
+
+[00:37:05] Art Bell:  
+And some of the mistakes are going to be living human-
 
 [00:37:09] Caller 3 (Quickwig):  
 Horrors.
 
 [00:37:10] Art Bell:  
-Mutants. Yes. Horrors. Yeah.
+Mutants. Yes.
+
+[00:37:11] Caller 3 (Quickwig):  
+Yeah.
+
+[00:37:11] Art Bell:  
+Uh-huh.
+
+[00:37:11] Caller 3 (Quickwig):  
+Horrors.
+
+[00:37:11] Art Bell:  
+Yeah.
+
+[00:37:12] Caller 3 (Quickwig):  
+Horrors.
+
+[00:37:12] Art Bell:  
+Yeah.
 
 [00:37:13] Caller 3 (Quickwig):  
-Okay. Now here's a last point. That there was this point made that in Genesis there's this reference to people remembering 700, 800 years back, and there's some different interpretations of what that really means, and let me give you one that's not usually mentioned in the mainstream, but is a good one. All right, and that is that when though when the report you know as reported in Genesis that they could remember 700, 800 years back.
+Okay. Now here's a last point. That there was this point made that in Genesis there's this reference to people remembering 700, 800 years back, and there's some different interpretations of what that really means, and let me give you one that's not usually mentioned in the mainstream, but is a good one.
+
+[00:37:37] Art Bell:  
+All right.
+
+[00:37:38] Caller 3 (Quickwig):  
+And that is that when though when the report you know as reported in Genesis that they could remember 700, 800 years back.
 
 [00:37:46] Art Bell:  
 Yes.
