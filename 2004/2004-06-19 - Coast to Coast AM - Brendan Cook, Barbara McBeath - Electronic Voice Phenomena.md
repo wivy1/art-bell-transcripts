@@ -641,11 +641,11 @@ Yeah, yeah, that's right.
 [00:58:13] Barbara McBeath:  
 And then they the people got elderly and sold this plot of land, and the house got built on it.
 
-[00:58:23] Art Bell:  
-No violence.
+[00:58:21] Art Bell:  
+Hmm. No violent deaths?
 
 [00:58:24] Barbara McBeath:  
-Several neighbors around us that believe that they have entities in their house also.
+There's several neighbors around us that believe that they have entities in their house also.
 
 [00:58:29] Art Bell:  
 Oh, oh, really? Now that's it's more and more interesting. You live in Utah, don't you?
@@ -660,7 +660,13 @@ Where in Utah?
 In Ogden.
 
 [00:58:37] Art Bell:  
-In Ogden, Utah. Mm-hmm. And so your neighbors also think there's haunting. So the haunting is in the area.
+In Ogden, Utah.
+
+[00:58:39] Barbara McBeath:  
+Mm-hmm.
+
+[00:58:40] Art Bell:  
+And so your neighbors also think there's haunting. So the haunting is in the area.
 
 [00:58:46] Barbara McBeath:  
 Yes.

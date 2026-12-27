@@ -3389,16 +3389,28 @@ Or think to.
 Yeah, actually, you think together. Huh. That's symbiotic technology.
 
 [03:12:41] Caller 21 (Joe):  
-It's unreal. It's telling. The thing that I wanted to ask too, well, not ask you, but in the early '50s, I was really into this type of situation too, and I had thought at back then about the speed of light travel using electromagnetic field propulsion, where you project it and then recapture it. Is that a feasible thing to look at, or my way out in the field somewhere?
+It's unreal. It's telling. The thing that I wanted to ask too, well, not ask you, but in the early '50s, I was really into this type of situation too, and I had thought at back then about the speed of light travel using electromagnetic field propulsion, where you project it and then recapture it. Is that a feasible thing to look at, or am I way out in left field somewhere?
 
 [03:13:14] David Adair:  
 No, nobody's out of anything. I mean, somebody's theory that sounds strange to us could be the right one. One thing about theoretical physics, nobody's right or wrong, and you really can't prove somebody wrong the more you can prove them right.
 
 [03:13:30] Art Bell:  
-Well, I remember in high school, David. They would give us a test. They had a machine, and there would be a little red light that would come on, and you had your foot on an accelerator, like you were in a car. Uh huh. And when the little red light came on, you had to, as fast as you could, slam on the brake. Okay. And that tested your reaction time.
+Well, I remember in high school, David. They would give us a test. They had a machine, and there would be a little red light that would come on, and you had your foot on an accelerator, like you were in a car.
+
+[03:13:45] David Adair:  
+Uh huh.
+
+[03:13:45] Art Bell:  
+And when the little red light came on, you had to, as fast as you could, slam on the brake.
+
+[03:13:51] David Adair:  
+Okay.
+
+[03:13:51] Art Bell:  
+And that tested your reaction time.
 
 [03:13:53] David Adair:  
-Yes.
+That's right.
 
 [03:13:54] Art Bell:  
 Now, a lot of things have to happen for your brain for that red light to come on, your brain to process the information, your foot to begin to move from the accelerator to the brake. A lot of things have to happen before that brake is hit, and there was a little meter that would show what your reaction time was. Now. If instead of that lash up, you had something that was symbiotic, and all you had to do was think stop when the red light came on, it would be very difficult to measure the time interval before you hit the brake mentally.

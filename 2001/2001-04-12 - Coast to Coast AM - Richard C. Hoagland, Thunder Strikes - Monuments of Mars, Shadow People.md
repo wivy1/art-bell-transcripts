@@ -926,10 +926,16 @@ You got to realize that almost every form of everything inside what we call the 
 Okay, slow up again. Slow up again. I need to understand this. So, I believe that you are saying that we're not really seeing these beings with our eyes. We're not seeing them.
 
 [01:12:27] Thunder Strikes:  
-Not with your normal awareness, right?
+Not with your normal awareness eyes.
 
 [01:12:30] Art Bell:  
-That we're seeing them with a lack of a better phrase, a psychic eye or an eye that is now because the metabolism is moving faster. Mm-hmm. Is just it's the mind seeing it. I it's I haven't quite put this together yet.
+Right. That we're seeing them with a lack of a better phrase, a psychic eye or an eye that is now because the metabolism is moving faster.
+
+[01:12:42] Thunder Strikes:  
+Mm-hmm.
+
+[01:12:43] Art Bell:  
+Is just it's the mind seeing it. I it's I haven't quite put this together yet.
 
 [01:12:48] Thunder Strikes:  
 I can make it simple. Is it alright if I call you Art? I don't ever transcend on somebody. I stay in proper respect and gender and say Mister Bell.

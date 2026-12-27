@@ -941,13 +941,49 @@ Yes.
 Why wouldn't it be smooth as a baby's, you know, what? Why would it have stair-step profiles? Why would it have, in the VIS image, in the unobscured, in the THEMIS image, go back to strip number one? If you now match the strip, in other words, what you need to do is reorient yourself just a little bit.
 
 [00:35:00] Art Bell:  
-But Richard, let's consider Earth for a second.
+But Richard,
+
+[00:35:02] Richard C. Hoagland:  
+Huh?
+
+[00:35:02] Art Bell:  
+Let's consider Earth for a second.
 
 [00:35:05] Richard C. Hoagland:  
 This is not Earth.
 
 [00:35:06] Art Bell:  
-I know that. But in our present climate, Mars did once have, you know, atmosphere and a lot of things it doesn't have now, like water. A long time ago. Yep. But Richard, in the if you consider the Grand Canyon, good example, right? Or maybe the Teton. Now, Grand Canyon's better. Go ahead and consider the Grand Canyon. If Earth had a catastrophic event, and the Grand Canyon were to fill up with dust blowing from wind, which is you know after some I don't know after something hits a planet or something awful catastrophic happens. Right. Why couldn't I imagine the Grand Canyon filling with dust?
+I know that.
+
+[00:35:07] Richard C. Hoagland:  
+Mars.
+
+[00:35:07] Art Bell:  
+But in our present climate, Mars did once have, you know, atmosphere and a lot of things it doesn't have now, like water on the surface.
+
+[00:35:14] Richard C. Hoagland:  
+A long, long time ago.
+
+[00:35:15] Art Bell:  
+Long time ago.
+
+[00:35:17] Richard C. Hoagland:  
+Yep.
+
+[00:35:17] Art Bell:  
+But Richard, in the if you consider the Grand Canyon, good example, right? Or maybe the Teton. Now, Grand Canyon's better. Go ahead and consider the Grand Canyon. If Earth had a catastrophic event,
+
+[00:35:30] Richard C. Hoagland:  
+Mm-hmm.
+
+[00:35:31] Art Bell:  
+And the Grand Canyon were to fill up with dust blowing from wind, which is you know after some I don't know after something hits a planet or something awful catastrophic happens.
+
+[00:35:44] Richard C. Hoagland:  
+Right.
+
+[00:35:44] Art Bell:  
+Why couldn't I imagine the Grand Canyon filling with dust?
 
 [00:35:48] Richard C. Hoagland:  
 Oh, you could.
