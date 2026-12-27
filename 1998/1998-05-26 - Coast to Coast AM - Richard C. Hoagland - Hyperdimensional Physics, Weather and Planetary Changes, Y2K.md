@@ -1778,7 +1778,7 @@ I know. Well, if something suddenly says dump the coolant when it shouldn't, you
 No. My point is, we need democratizable energy. One of the things that people are going to confront in this coming crisis is centralized power is going to go offline. If there were portable hyperdimensional sources that were cheap enough for people to buy at Kmart, which there could be in the next couple years, then a lot of those problems could be ameliorated because what you need fundamentally is energy at any level to survive nicely in a major crisis.
 
 [02:02:25] Art Bell:  
-Well, that's for sure. All right, hold on. We're at the top of the hour. When we get back, we will open the phones. I promise. So we're moving all over the map this night, the hyper dimensional physics map. But a lot of it makes sense. However, bear in mind, everybody, that like conventional wisdom, it builds upon itself, and if you find a hole in one place, the whole thing could still come tumbling down. I'm Art Bell, and this is Coast to Coast AM.
+Well, that's for sure. All right, hold on. We're at the top of the hour. When we get back, we will open the phones. I promise. So we're moving all over the map this night, the hyperdimensional physics map. But a lot of it makes sense. However, bear in mind, everybody, that like conventional wisdom, it builds upon itself, and if you find a hole in one place, the whole thing could still come tumbling down. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:03:05] Ross Mitchell (recording):  
 West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.

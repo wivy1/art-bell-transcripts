@@ -3026,7 +3026,7 @@ We did, but it is not the same thing.
 Not the same thing.
 
 [02:50:47] Art Bell:  
-Most back masking is done intentionally.
+Most backmasking is done intentionally.
 
 [02:50:50] Caller 19 (Jane):  
 Yes.

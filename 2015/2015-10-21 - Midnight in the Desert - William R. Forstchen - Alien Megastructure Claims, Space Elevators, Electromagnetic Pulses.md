@@ -347,7 +347,7 @@ Wow. All right. My next question is this: I'm trying to envision how you would g
 That's the challenge.
 
 [00:44:55] Art Bell:  
-I'm sure it is, but there has to be a way to envision that challenge before this becomes realistic. In other words, I don't know me. I take a nice fishing weight, attach it to my nano tube, and I start dropping and dropping and dropping and dropping. But that's probably not going to work, right?
+I'm sure it is, but there has to be a way to envision that challenge before this becomes realistic. In other words, I don't know me. I take a nice fishing weight, attach it to my nanotube, and I start dropping and dropping and dropping and dropping. But that's probably not going to work, right?
 
 [00:45:16] William R. Forstchen:  
 Again, it's like you and I have a synchronistic link tonight, a Vulcan mind meld, if you will, because that's how I envision it. It would be the equivalent.

@@ -2061,7 +2061,7 @@ Hi.
 Hello.
 
 [02:32:48] Caller 22:  
-Wondering how he was relating stuff to the bio feedback and all that stuff. I was wondering if there's any relation to like, well, myself personally, my body temperature is always hot.
+Wondering how he was relating stuff to the biofeedback and all that stuff. I was wondering if there's any relation to like, well, myself personally, my body temperature is always hot.
 
 [02:33:05] Art Bell:  
 Yes.

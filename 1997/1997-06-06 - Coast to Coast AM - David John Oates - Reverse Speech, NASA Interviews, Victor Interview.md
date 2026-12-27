@@ -989,7 +989,7 @@ Yes, and the reason that they would have that proprietary period of, in some cas
 And it says fly by the weapon. Badly. Oh yes, isn't it? Badly. Oh yes, the weapon. Lie by the weapon, and here's an interesting one that I really and I don't pretend to have answers for all of these. But you asked him about anti an antimatter cloud. Yes.
 
 [01:19:44] Art Bell:  
-A rumor about an antimatter cloud. Are you referring to the what some are calling an anti matter cloud?
+A rumor about an antimatter cloud. Are you referring to the what some are calling an antimatter cloud?
 
 [01:19:51] Ray Villard (recording):  
 No, that's a different that's a different thing. Now this was a burst we think from very far away,

@@ -586,7 +586,7 @@ There is life. All right.
 Yeah.
 
 [00:58:10] David John Oates:  
-Okay. And then we have another unusual reversal. And see, I have a I do have an interest in outer space, but I'm not an expert in it by any means. And the talk of anti matter clouds is science fiction to me. And here we are, and you actually asking a question about a rumored observation?
+Okay. And then we have another unusual reversal. And see, I have a I do have an interest in outer space, but I'm not an expert in it by any means. And the talk of antimatter clouds is science fiction to me. And here we are, and you actually asking a question about a rumored observation?
 
 [00:58:30] Art Bell:  
 No, actually, it's not a rumored observation. Maybe it was then, but we now know they have in fact detected an antimatter cloud. There's no question about it.

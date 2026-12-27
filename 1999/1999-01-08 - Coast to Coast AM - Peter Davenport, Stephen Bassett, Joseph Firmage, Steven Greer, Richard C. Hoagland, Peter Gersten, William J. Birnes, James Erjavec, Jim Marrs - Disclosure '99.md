@@ -739,7 +739,7 @@ I was interested in some of the comments of Mr. Firmage and the concurrence of S
 That's correct.
 
 [01:31:52] Richard C. Hoagland:  
-And I think what we're seeing in the radar signatures is something that's so amazing because we now have the ability with the civilian technology to eavesdrop on the ultra black world of the super hyper dimensional high tech defense against somebody, and I believe it's a con.
+And I think what we're seeing in the radar signatures is something that's so amazing because we now have the ability with the civilian technology to eavesdrop on the ultra black world of the super hyperdimensional high tech defense against somebody, and I believe it's a con.
 
 [01:32:12] Art Bell:  
 All right. Well, I don't want to pit anybody against anybody, but it's an obvious question for both Dr. Greer and Richard. Stephen Bassett believes that we can punch our way through politically and get to disclosure, and yet when I hear you two get to the bottom line, you're both saying, "Look, these are hidden hands. They're doing what they want to do. Only a few people know about it, and that doesn't exactly jibe with we're going to walk up and have a demonstration, and they're going to break down and tell all."

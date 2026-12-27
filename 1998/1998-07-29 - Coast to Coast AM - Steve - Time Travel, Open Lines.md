@@ -1277,7 +1277,7 @@ He did say that he lived in a controlled society where they controlled everythin
 That's correct.
 
 [01:33:40] Caller 11 (Steve):  
-So if he was living after some kind of major situation with the Y2K thing, they might not want to admit that they were weak enough to have that happen to them. So say it could have been serious, but he wouldn't have known it. Actually, what's going to happen is that a lot of computer systems will shut down. And what is most interesting is that the government has what I call Roswell technology, and they, in fact, are going to try to bring on a backup system that they're working on now, some kind of super computer at Area 51 out there. They're shaking their head no, but I'm telling anyway. And they're apparently going to try to over affect the lines to where they can tap into the web and protect it and the information structure, for example. But
+So if he was living after some kind of major situation with the Y2K thing, they might not want to admit that they were weak enough to have that happen to them. So say it could have been serious, but he wouldn't have known it. Actually, what's going to happen is that a lot of computer systems will shut down. And what is most interesting is that the government has what I call Roswell technology, and they, in fact, are going to try to bring on a backup system that they're working on now, some kind of supercomputer at Area 51 out there. They're shaking their head no, but I'm telling anyway. And they're apparently going to try to over affect the lines to where they can tap into the web and protect it and the information structure, for example. But
 
 [01:34:35] Art Bell:  
 Steve, we are at the bottom of the hour. Do you want to hold on?

@@ -857,7 +857,7 @@ And now I've been there at night on an inspection tour of their T-38, the traine
 Is ionized. Yes.
 
 [01:09:32] David Kagan:  
-Right. Now at night, in regards to the receiving antenna, the rectenna for a solar power satellite, if you are observing the rectenna area at night, you will see a considerable bluish glow as the air molecules become ionized from light of micro waves. Yeah, that
+Right. Now at night, in regards to the receiving antenna, the rectenna for a solar power satellite, if you are observing the rectenna area at night, you will see a considerable bluish glow as the air molecules become ionized from light of microwaves. Yeah, that
 
 [01:09:51] Art Bell:  
 Would make sense. But there would not in the actual beam itself.
