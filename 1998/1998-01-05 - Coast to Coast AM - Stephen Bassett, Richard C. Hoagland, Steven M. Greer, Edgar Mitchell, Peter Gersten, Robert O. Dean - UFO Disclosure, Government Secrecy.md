@@ -193,10 +193,10 @@ Well, I think you always have to be careful of the power of metaphors. Two gover
 Well, Stephen, let me stop you there. We do not know if the National Security Council and all the other apparatus of the National Security State really set in concrete, a la 1947, when President Truman signed the legislation, which among other things established the CIA. If we ever got a chance to look at those documents, but judge after judge, even on the UFO question, has deemed that certain documents cannot even be reviewed, let alone declassified. So we don't know whether it's a second government in law established under the Constitution because of with a perception of a huge national crisis, a la who's out there and what's out there. We don't know, and we need to know.
 
 [00:33:45] Stephen Bassett:  
-Well, of course we do, but the fact is we don't know. But you have to make political strategy anyway. And the only one we can work with is the one we can see, and the one we elect.
+Well, of course we do, but the fact is we don't know. But you have to make political strategy anyway. So you have-
 
-[00:33:55] Richard C. Hoagland:  
-Well, let me get to my point because I don't have a lot of time here, and I have a couple things I want to say.
+[00:33:52] Richard C. Hoagland:  
+And the only one we can work with is the one we can see, and the one we elect. Well, let me get to my point because I don't have a lot of time here, and I have a couple things I want to say.
 
 [00:33:58] Stephen Bassett:  
 Please go ahead. Go ahead.
