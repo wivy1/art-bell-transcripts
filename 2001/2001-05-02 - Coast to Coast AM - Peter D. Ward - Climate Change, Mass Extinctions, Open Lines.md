@@ -710,7 +710,7 @@ So life would continue even another catastrophic event of even that magnitude. L
 Oh yeah, and I think it would be very difficult. Even these almost, say, planet-sterilizing impact events, which there have been a handful in the last 500 million years, things survive. Things get through. There's always little refuges. But we are the meteor now, and this is more than just metaphor in the sense that we so affect ecological habitats that we're pretty pervasive. We're like a big impact.
 
 [01:13:12] Art Bell:  
-Well, you can't even rule out the rock scenario. I think we've identified one out of ten Earth-crossing asteroids.
+Well, you can't even rule out the rock scenario. I think we've identified 1 out of 10 Earth-crossing asteroids.
 
 [01:13:19] Peter D. Ward:  
 Oh, there's plenty out there, and certainly I have a lot of friends in that business. And it is enough to really be sobering. You talk to these people, and I was- I had the privilege of knowing the late Gene Shoemaker, who spent a lot of his time peering out through telescopes trying to find these things.

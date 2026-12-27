@@ -654,7 +654,7 @@ No, I'm not making a pro-marijuana.
 Well, you really are, isn't he, Chris? Because
 
 [01:12:39] Chris Conrad:  
-Actually, yes, because this is one of our points: is that that pill only contains one out of sixty medically active compounds, whereas the herb itself contains sixty. So, you know, the federal government has picked out one compound and said this is medicine, and the rest are not. But reality shows us that there's research that's been done in Czechoslovakia and the European countries showing that another compound, cannabidiol or CBD, actually is more helpful for some of these conditions such as pain.
+Actually, yes, because this is one of our points: is that that pill only contains 1 out of 60 medically active compounds, whereas the herb itself contains 60. So, you know, the federal government has picked out one compound and said this is medicine, and the rest are not. But reality shows us that there's research that's been done in Czechoslovakia and the European countries showing that another compound, cannabidiol or CBD, actually is more helpful for some of these conditions such as pain.
 
 [01:13:08] Caller 1:  
 Yeah, but Chris, you know what though? Tell me, whether or not you're smoking pot or taking the pill, it really doesn't help if you've got cancer or you have AIDS.

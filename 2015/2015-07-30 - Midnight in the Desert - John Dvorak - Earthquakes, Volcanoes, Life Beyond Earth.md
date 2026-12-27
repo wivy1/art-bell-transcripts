@@ -1476,7 +1476,7 @@ The probability of a larger one in 72 hours goes way up. And so, if there has be
 Doctor, is there a way to know if an earthquake that you just felt is a precursor and something big is coming, or if it's just a one-off thing? Don't worry about it.
 
 [01:42:43] John Dvorak:  
-No, the only thing which we can do is give a probability of something happening. For example, the probability of a World Series earthquake like the Loma Prieta happening over the next three days is like one out of 25,000 or something. If you have a Napa earthquake, the probability of a larger one in the next 72 hours is like one out of twenty. So it goes way up for those next day or two. Well, and people in my people concerned about earthquake hazards and physics of earthquakes make a very strong point to the rescuers: understand if you're going into a wrecked building, this thing could collapse on you.
+No, the only thing which we can do is give a probability of something happening. For example, the probability of a World Series earthquake like the Loma Prieta happening over the next three days is like 1 out of 25,000 or something. If you have a Napa earthquake, the probability of a larger one in the next 72 hours is like 1 out of 20. So it goes way up for those next day or two. Well, and people in my people concerned about earthquake hazards and physics of earthquakes make a very strong point to the rescuers: understand if you're going into a wrecked building, this thing could collapse on you.
 
 [01:43:33] Art Bell:  
 That's true, and it seems after earthquakes, people camp out on lawns and stuff like that for exactly that reason. They've seen so many buildings collapse, they just don't want to be inside anything.

@@ -589,7 +589,7 @@ I'm going to have an astronomer on in just a very few moments, and that's one of
 There's nothing coming at us, or nothing or other than that one big rock just went by it.
 
 [00:38:17] Art Bell:  
-Well, you see, they don't exactly know. They've only categorized one out of roughly ten of these rocks that are out there that would potentially hit us. In other words, they only know the whereabouts of, oh, say, one out of ten.
+Well, you see, they don't exactly know. They've only categorized 1 out of roughly 10 of these rocks that are out there that would potentially hit us. In other words, they only know the whereabouts of, oh, say, 1 out of 10.
 
 [00:38:31] Caller 11 (Don):  
 Mm-hmm.
@@ -699,7 +699,7 @@ This seems like a real danger.
 There's somewhat of a debate about how big a danger it is. People have estimated how many objects are floating around in the solar system that are really possible dangers, and how many we've cataloged out of this. And
 
 [00:47:36] Art Bell:  
-I heard about one out of ten that would possibly cross our orbit.
+I heard about 1 out of 10 that would possibly cross our orbit.
 
 [00:47:43] William R. Alschuler:  
 I'm not sure I want to commit myself on that, but I think the number of planetoids that have been cataloged is now getting in the range of a couple of thousand, and the total number is up maybe five times that by estimate. But no one knows for sure.

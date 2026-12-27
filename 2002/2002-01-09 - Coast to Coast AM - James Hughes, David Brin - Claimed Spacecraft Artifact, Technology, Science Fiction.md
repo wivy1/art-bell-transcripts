@@ -1204,7 +1204,7 @@ I predict this is going to happen more and more and more. In this century, the a
 Some of this is going to come at a price, and you know, you did-you just did-Kiln People. In the real world, right now, we have doctors who say they are about to clone a human being. They will clone a human being, and they will do so whether we pass a law against it or not. And if we do, then they will go to Europe and they will clone babies to order for American citizens who have the bucks and want them. So, you know, the road to the kiln people is-they've broken dirt on it already. So, I wonder how you feel about this.
 
 [01:08:08] David Brin:  
-Well, I have a tendency when we're talking about things that are going to change in the future to always ask people to be very specific about what harm they're talking about. People get the shudders when they talk about clones, and they don't realize that one out of every thousand human beings born is a clone.
+Well, I have a tendency when we're talking about things that are going to change in the future to always ask people to be very specific about what harm they're talking about. People get the shudders when they talk about clones, and they don't realize that 1 out of every 1,000 human beings born is a clone.
 
 [01:08:25] Art Bell:  
 Twin,

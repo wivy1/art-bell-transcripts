@@ -876,7 +876,7 @@ I say that that is extremely plausible, and most scientists, including Doctor Ro
 Mm-hmm. And then were spread through various means, bloodborne means, and otherwise, just the way everything else spreads.
 
 [01:07:17] Leonard G. Horowitz:  
-Right. And now we have one out of every three people dying of cancer, where it used to be one out of twenty.
+Right. And now we have 1 out of every 3 people dying of cancer, where it used to be 1 out of 20.
 
 [01:07:23] Art Bell:  
 President Clinton recently announced that all children shall be vaccinated by the year 2000, and that's a little worrisome. In you know view of what you're saying, and you agree that it is worrisome.
