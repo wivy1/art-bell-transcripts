@@ -4531,46 +4531,58 @@ Hello, Art and Ma Bell.
 Hi.
 
 [03:22:08] Caller 61 (Gloria):  
-This is this thing. You want
+This is- Just a sec. You want to turn the radio?
 
 [03:22:11] Art Bell:  
-To turn the radio? Yeah, turn it off. Actually.
+Yeah, turn it off, actually.
 
-[03:22:12] Jane Bell:  
+[03:22:12] Caller 61 (Gloria):  
 Huh?
 
 [03:22:13] Art Bell:  
 Turn it off, sir.
 
-[03:22:15] Jane Bell:  
+[03:22:15] Caller 61 (Gloria):  
 Ah.
 
 [03:22:16] Art Bell:  
-Well, we're not going to have time to wait. Oh,
+Well, we're not going to have time to wait.
 
 [03:22:18] Jane Bell:  
-I think that's a woman.
+Oh, I think that's a woman.
 
 [03:22:22] Art Bell:  
-Listen, that radio's got to go off or we're. Oh, turn it off.
+Listen, that radio's got to go off or we're-
+
+[03:22:24] Caller 61 (Gloria):  
+Oh, turn it off!
+
+[03:22:27] Art Bell:  
+Okay, well-
 
 [03:22:28] Caller 61 (Gloria):  
-Okay. Well. Down.
+Turn it down!
+
+[03:22:31] Caller 61 (Gloria):  
+Hello?
 
 [03:22:31] Art Bell:  
 Hello.
 
+[03:22:32] Jane Bell:  
+Hello.
+
 [03:22:32] Caller 61 (Gloria):  
-Hello. Hello. Yeah, there we got it.
+Yeah, there we got it.
 
 [03:22:33] Art Bell:  
 Good. Where are you?
 
 [03:22:34] Caller 61 (Gloria):  
-This is Gloria
+This is Gloria from Spokane.
 
 [03:22:36] Art Bell:  
-From Spokane. Okay.
+Okay.
 
 [03:22:37] Caller 61 (Gloria):  
 Yes, I just wanted to say it was a great pleasure of listening to Ma Bell and welcome her to come back anytime.

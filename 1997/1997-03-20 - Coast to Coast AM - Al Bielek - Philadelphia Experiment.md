@@ -109,16 +109,16 @@ Right.
 A gravity field, which is something which most people do not understand or recognize, and is not taught in the books. Gravity is a field effect. It is not a mutual attraction of matter for matter, as Sir Isaac Newton originally postulated. He had to come up with something when he was hit on the head, and he came up with the wrong answer. But at least he gave him credit for trying.
 
 [00:10:26] Art Bell:  
-Can you explain to the layman the difference between a magnetic field and a gravity field. In other words, to me, a layman, magnetism is gravity. No, no, that's not right. No, it's
+Can you explain to the layman the difference between a magnetic field and a gravity field. In other words, to me, a layman, magnetism is gravity. No, no, that's not right.
 
 [00:10:37] Al Bielek:  
-Not.
+No, it's not.
 
 [00:10:38] Art Bell:  
-No, you're right. It's not right. Suddenly it hit me. Of course, it's not right. It's
+No, you're right. It's not right. Suddenly it hit me. Of course, it's not right.
 
 [00:10:41] Al Bielek:  
-Not the same, but they are interrelated. They're interlocked in a very peculiar way. The magnetic field, if you have any standard bar magnet, whether it's steel or any other material,
+It's not the same, but they are interrelated. They're interlocked in a very peculiar way. The magnetic field, if you have any standard bar magnet, whether it's steel or any other material,
 
 [00:10:52] Art Bell:  
 Right,
