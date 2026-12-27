@@ -23,7 +23,7 @@ Well, I'm not sure myself, but it's been a very busy night in the skies above Ar
 A minute later.
 
 [00:13:53] Peter Davenport:  
-That's. It's got to be at least fifty, maybe more, like a hundred miles between Paulden and Prescott, Arizona. Two or three minutes later, they were seen all over Phoenix, Arizona, over Glendale, over Tempe, and literally the calls were coming in on top of each other.
+That's. It's got to be at least 50, maybe more, like 100 miles between Paulden and Prescott, Arizona. Two or three minutes later, they were seen all over Phoenix, Arizona, over Glendale, over Tempe, and literally the calls were coming in on top of each other.
 
 [00:14:11] Art Bell:  
 Listen, I can tell you it's true because I sat down here at the board just before the program began to answer a few calls, and the Arizona calls were frantic. Art, you should see what's going on down here. Yeah. So what are people saying? What is the best description of these objects so far?
@@ -906,7 +906,7 @@ Yes.
 So this is primarily how it works. I mean, a lot of what I'm seeing in the most recent newsletter now has a lot to do with the freak winds. A year ago, I wrote a specific. This was in this was in January of February of ninety ninety.
 
 [01:33:39] Art Bell:  
-Tell you a hundred mile an hour winds in Hawaii, the Big Island. A hundred mile an hour winds off the coast of California and Oregon this year, winds that nobody's ever seen or rarely have ever been seen in Ohio through Pennsylvania and New York, Massachusetts with hundred mile an hour winds. What the hell is going on?
+Tell you 100 mile an hour winds in Hawaii, the Big Island. 100 mile an hour winds off the coast of California and Oregon this year, winds that nobody's ever seen or rarely have ever been seen in Ohio through Pennsylvania and New York, Massachusetts with 100 mile an hour winds. What the hell is going on?
 
 [01:33:59] Sean David Morton:  
 Well, part of it, part of it was a major prediction that we had in the newsletter because we tore apart a Nostradamus quatrain that talked about the Hale-Bopp comet, and that at the time my prediction was is that when the Hale-Bopp comet came by, when we first started seeing it, which was late November, early part of December, when it was actually visible, that this would be specifically a period of massive flooding, that there would be catastrophes, you know, all across the United States, and that quite specifically that they would be massive winds. Now, some of these winds are actually being caused by the breakup of the northern ice shelf. Now, my prediction was that there would be three comets that, and this was, and this prediction was made in January of '96.

@@ -3520,10 +3520,10 @@ So I'd have to come all the way to Texas.
 Well, I can bring it to you.
 
 [02:46:55] Art Bell:  
-Hundred miles a gallon, huh?
+100 miles a gallon, huh?
 
 [02:46:56] Caller 30:  
-Hundred miles a gallon.
+100 miles a gallon.
 
 [02:46:57] Art Bell:  
 In what kind of car?

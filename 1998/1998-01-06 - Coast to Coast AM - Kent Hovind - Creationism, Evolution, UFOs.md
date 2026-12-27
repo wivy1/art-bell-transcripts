@@ -800,7 +800,7 @@ Couldn't breathe today. He couldn't, but if you had richer oxygen in the air, or
 True.
 
 [01:05:53] Kent Hovind:  
-And since reptiles never stop growing, whereas mammals do, in the pre-flood world, reptiles would be enormous. They'd be eighty, hundred feet long. You know, there's a, I think one hundred and fifty foot is the record from the one found in Alberta.
+And since reptiles never stop growing, whereas mammals do, in the pre-flood world, reptiles would be enormous. They'd be 80, 100 feet long. You know, there's a, I think 150 foot is the record from the one found in Alberta.
 
 [01:06:07] Art Bell:  
 Right.

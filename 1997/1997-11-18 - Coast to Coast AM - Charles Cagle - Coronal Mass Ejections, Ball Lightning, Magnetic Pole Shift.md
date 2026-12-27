@@ -455,7 +455,7 @@ It actually can wander as much as about 100 kilometers a day.
 Really.
 
 [00:37:00] Charles Cagle:  
-Yeah. Now that doesn't translate into very many degrees, naturally, but it actually can wander. I've read, you know, eighty to a hundred kilometers a day, so it can vary. It wobbles around. So if you went up there and decided to camp there, and you know, the day you set up your equipment, the next day it wouldn't be there. You know, it would have moved a little bit.
+Yeah. Now that doesn't translate into very many degrees, naturally, but it actually can wander. I've read, you know, 80 to 100 kilometers a day, so it can vary. It wobbles around. So if you went up there and decided to camp there, and you know, the day you set up your equipment, the next day it wouldn't be there. You know, it would have moved a little bit.
 
 [00:37:22] Art Bell:  
 Well, actually, I suppose if you were right up there, it would move a lot.

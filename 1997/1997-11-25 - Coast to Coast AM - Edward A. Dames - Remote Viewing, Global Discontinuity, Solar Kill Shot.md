@@ -1568,7 +1568,7 @@ And with what the major is talking about here, a standard shelter that we're loo
 I don't either. We're looking at survivors at least through time and the techniques that we use, which are accurate. That are pretty deep. That are pretty deep indeed.
 
 [02:21:11] Art Bell:  
-You know something I've got to ask the both of you right now. If this is really going to happen, and I don't mean to be flippant, but I might be one of the ones who'll just go outside and say, take me. Yeah, something like that. In other words, if we're left with a world where people have to be a hundred damn feet underground to live, and generally won't be able to come up for some period of time, what kind of world is that?
+You know something I've got to ask the both of you right now. If this is really going to happen, and I don't mean to be flippant, but I might be one of the ones who'll just go outside and say, take me. Yeah, something like that. In other words, if we're left with a world where people have to be 100 damn feet underground to live, and generally won't be able to come up for some period of time, what kind of world is that?
 
 [02:21:39] Caller 9 (Dan):  
 Well, Art, the biblical sense in Revelations, the first couple of chapters state basically, or at least my interpretation of them, indicates is that the Bible is telling us that we should protect ourselves. We should. He's warning us. He's actually saying, protect yourselves, and you're gonna suffer for a while. And when you come back up from whatever it is, if you make your way through it, things will be better. But he's actually saying, do something about it. Protect yourselves, dummy.
@@ -2378,7 +2378,7 @@ It's baloney, then.
 Well, the Soviets thought they had something, and it was you know, and DMSO was a part of it. But it, generally speaking, it, I won't say it's baloney, and I won't say it's completely a placebo. There may be some biochemistry behind it that that connects it with protection, but working side by side with the best DOD biochemists in the business, they said no.
 
 [03:20:11] Art Bell:  
-Hundred feet of ground above you is better. Yeah. Oh, wildcard line. You're on the air with Major Ed Dames.
+100 feet of ground above you is better. Yeah. Oh, wildcard line. You're on the air with Major Ed Dames.
 
 [03:20:19] Caller 27 (Frank):  
 Hi. Yes. Hi, Art and Ed, this is Frank in Seattle.

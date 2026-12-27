@@ -1535,7 +1535,7 @@ Yeah, that's a very important point. You've got to be protected.
 How under your conceptual space station would you create an emergency design protocol aside from the thrusters to avoid collision scenarios?
 
 [02:37:49] Gene Meyers:  
-All right, the thrusters would be the main component of any sort of evasive action that the station might have to take. It would be linked to a pretty extensive radar system that would be able to see out perhaps a hundred to hundred and fifty thousand miles. So you'd have some warning of what these you know what would be coming what would be coming. There actually is quite a bit of matter that zips past the Earth between the Earth and the Moon.
+All right, the thrusters would be the main component of any sort of evasive action that the station might have to take. It would be linked to a pretty extensive radar system that would be able to see out perhaps 100 to 150 thousand miles. So you'd have some warning of what these you know what would be coming what would be coming. There actually is quite a bit of matter that zips past the Earth between the Earth and the Moon.
 
 [02:38:21] Art Bell:  
 Hey, Gene, here's an issue that people would be concerned about. We are told constantly, even though we hear about a lot of air crashes and we've had a very bad time lately, that flying remains much, much safer than driving. Right. Now, people would ask: Suppose I take a shuttle flight to the station, spend a month up there, and come back. What are my chances?

@@ -1896,7 +1896,7 @@ Yeah. Yes. Sometimes you can't even see it. I mean, in the Yellowstone fires.
 It must be really weird up there because in Alaska at this time of year, this is what June 6th. Right. We're approaching the longest day of the year, where the sun will virtually stay in the sky until midnight.
 
 [02:21:43] Caller 28:  
-Yeah, it's got to be very strange. What are they saying now? Somewhere around forty-five thousand acres, or yeah,
+Yeah, it's got to be very strange. What are they saying now? Somewhere around 45,000 acres, or yeah,
 
 [02:21:50] Art Bell:  
 Something like

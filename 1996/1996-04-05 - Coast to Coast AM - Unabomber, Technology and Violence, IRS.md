@@ -717,7 +717,7 @@ Of that illegal alien.
 Yes.
 
 [00:57:28] Caller 12 (Brian):  
-I really don't see as much wrong with it as most other people see. You know, they only show the beating and the bad parts. They don't show what happened before with the hundred mile chase, and I mean the hundred mile per hour chase.
+I really don't see as much wrong with it as most other people see. You know, they only show the beating and the bad parts. They don't show what happened before with the 100 mile chase, and I mean the 100 mile per hour chase.
 
 [00:57:43] Art Bell:  
 Yes.

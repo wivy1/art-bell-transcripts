@@ -1617,7 +1617,7 @@ I can't answer that from definitive knowledge.
 I understand.
 
 [01:55:08] Edgar Mitchell:  
-But sooner sooner or later there's going to be. There may very well have been, but I don't know of any official experiment for that. There may be just an extension of what aviators always talked about: the mile high club. You're getting up there, hundred miles high.
+But sooner sooner or later there's going to be. There may very well have been, but I don't know of any official experiment for that. There may be just an extension of what aviators always talked about: the mile high club. You're getting up there, 100 miles high.
 
 [01:55:26] Art Bell:  
 I think it would be irresistible, wouldn't you?

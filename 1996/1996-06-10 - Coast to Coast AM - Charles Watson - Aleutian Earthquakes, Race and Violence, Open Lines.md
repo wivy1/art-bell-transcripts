@@ -813,7 +813,7 @@ For the main simple reason.
 But wouldn't you think that the militias ought to pick their fights more carefully? I mean, do they want to go out and protect bank robbers too?
 
 [01:00:06] Caller 5 (Valerie):  
-Well, well, the whole thing it is though, is basically they, in a way, I look at it, they want to be free country. You put up a giant fence all the way around them-twenty-foot chain-link fence-and if they want to come in to get food, they have to have visas, and we don't offer them visas.
+Well, well, the whole thing it is though, is basically they, in a way, I look at it, they want to be free country. You put up a giant fence all the way around them-20-foot chain-link fence-and if they want to come in to get food, they have to have visas, and we don't offer them visas.
 
 [01:00:27] Art Bell:  
 Why would we want to give weight to their argument that they are not part of the U.S. anymore?

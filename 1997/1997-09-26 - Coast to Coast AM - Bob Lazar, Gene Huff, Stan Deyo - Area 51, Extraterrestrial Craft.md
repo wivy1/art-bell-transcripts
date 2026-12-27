@@ -2027,7 +2027,7 @@ No, not that. No, oh no, no, no. You know, again, this story always gets bent ou
 Well, Bob, this is why I did mention Dr. Michael Wolf. Dr. Michael Wolf says, "Well, you tell the story about walking down the hall." All right, this is all that. Wolf says he's one of the guys that was standing in that room. That's what he said.
 
 [03:26:40] Bob Lazar:  
-All right, okay, I will tell the story. Do I think I ever I saw a live alien? No. Am I even sure that those photographs were of an actual alien? No. How could I be? What we're referring to here, Art, is at one time I was I believe I was walking away from the hangar portion of the installation, and down this hallway that connected all the other rooms. On a door to my left, there are these nine or ten-inch square windows on them that have the wires running through them. Security windows, if you know what I'm talking about.
+All right, okay, I will tell the story. Do I think I ever I saw a live alien? No. Am I even sure that those photographs were of an actual alien? No. How could I be? What we're referring to here, Art, is at one time I was I believe I was walking away from the hangar portion of the installation, and down this hallway that connected all the other rooms. On a door to my left, there are these 9 or 10-inch square windows on them that have the wires running through them. Security windows, if you know what I'm talking about.
 
 [03:27:21] Art Bell:  
 Sure.

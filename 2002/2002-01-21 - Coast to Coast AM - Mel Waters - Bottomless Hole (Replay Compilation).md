@@ -1564,7 +1564,7 @@ The line that's in the hole.
 In totality?
 
 [00:53:24] Mel Waters:  
-Yeah, the entire weight of the line. Basically, the line weighs 10 ounces for every hundred- every thousand yards.
+Yeah, the entire weight of the line. Basically, the line weighs 10 ounces for every 100- every 1,000 yards.
 
 [00:53:30] Art Bell:  
 Okay, so 17 or 18 pounds.
