@@ -2152,7 +2152,7 @@ Okay, one last point. You can accept this or not. Art and soul.
 Yeah. Have a nice night. Yeah. Goodbye. Art and soul. Art and soul. But see, that doesn't say it the way The Art of Talk does. What does The Art of Talk do?
 
 [02:23:16] Art Bell:  
-It's first of all, it's a great double, isn't it? The art of talk. The art, as in Bell, of talk. It gives my name, and it says what I do. All in, in, in one simple, easy to understand. I just like The Art of Talk. Now, the art of soul is all right, but it doesn't as directly, specifically say what it is I do. Maybe it suggests what I have, and I hope I have one, but not what I do here, and that's what the book is about.
+It's first of all, it's a great double, isn't it? The Art of Talk. The art, as in Bell, of talk. It gives my name, and it says what I do. All in, in, in one simple, easy to understand. I just like The Art of Talk. Now, the art of soul is all right, but it doesn't as directly, specifically say what it is I do. Maybe it suggests what I have, and I hope I have one, but not what I do here, and that's what the book is about.
 
 [02:24:16] Art Bell:  
 Line, you're on the air. Hi.

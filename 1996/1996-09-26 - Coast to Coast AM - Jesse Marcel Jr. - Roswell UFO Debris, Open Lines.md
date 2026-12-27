@@ -1234,13 +1234,13 @@ And I have been. I have read Graham
 Hancock's
 
 [01:14:53] Caller 8:  
-Hancock's book, which was very intriguing. The fingerprints of the gods.
+Hancock's book, which was very intriguing. The Fingerprints of the Gods.
 
 [01:14:57] Art Bell:  
 Yes.
 
 [01:14:58] Caller 8:  
-Footprints of the gods. I'm sorry.
+Footprints of the Gods. I'm sorry.
 
 [01:14:59] Art Bell:  
 Yeah, fingerprints actually.
