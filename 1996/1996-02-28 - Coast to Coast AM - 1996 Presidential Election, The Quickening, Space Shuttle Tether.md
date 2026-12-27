@@ -3487,13 +3487,13 @@ Hi, Art. This is Buck down in WODT country.
 Down in New Orleans, yes, sir.
 
 [03:08:20] Caller 49 (Buck):  
-Art.
+Yes, Art.
 
 [03:08:21] Art Bell:  
 Yes.
 
 [03:08:21] Caller 49 (Buck):  
-This guy Wiley had me kind of puzzled here. Is Illuminati's are they devil worshippers?
+This guy Wally had me kind of puzzled here. Is Illuminatis-are they devil worshippers?
 
 [03:08:28] Art Bell:  
 Sometimes.
@@ -3508,7 +3508,7 @@ Sure.
 Good night, America.
 
 [03:08:37] Art Bell:  
-Okay, well, you know, Illuminati's like everybody else-they put the pants on one leg at a time, as is the case with 99th degree Masons and CIA guys and. whole bunch-just people. West of the Rockies, you're on the air. Hello.
+Okay, well, you know, Illuminati's like everybody else-they put the pants on one leg at a time, as is the case with 99th degree Masons and CIA guys and the whole bunch. Just people. West of the Rockies, you're on the air. Hello.
 
 [03:08:58] Caller 50 (Sig):  
 Hello, Mister Bell. How are you doing?
