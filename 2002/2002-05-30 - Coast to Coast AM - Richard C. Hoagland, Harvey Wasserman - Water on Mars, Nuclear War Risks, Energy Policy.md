@@ -2275,7 +2275,7 @@ And that happened in 1963. Finally, thank God. And prior to that, Sakharov and o
 Well, nobody seems to be able to answer the question of what a war between them really would mean. But again, I suspect the answer is somewhere, perhaps in the middle. Wildcard line. Pretty and pretty. No, of course it's not. Wildcard line. You're on the air with Harvey Wasserman. Hi.
 
 [02:13:11] Caller 2:  
-Hi. Well, before I get to my point, the CDC and the National Cancer Institute-I think just this year, a few months ago-and these are establishment institutions-said that they estimate at least 15,000 people died from those fifties and sixties radiation from the fallout of those at that time, and that was just a partial number.
+Hi. Well, before I get to my point, the CDC and the National Cancer Institute-I think just this year, a few months ago-and these are establishment institutions-said that they estimate at least 15,000 people died from those '50s and '60s radiation from the fallout of those at that time, and that was just a partial number.
 
 [02:13:31] Art Bell:  
 That's right. Looking at the population in that part of Nevada and Utah,

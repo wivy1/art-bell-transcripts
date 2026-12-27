@@ -569,10 +569,10 @@ And seeing it work,
 I found the exception that didn't work.
 
 [01:01:02] Art Bell:  
-Pathfinder suddenly didn't work. For it to arrive on July 4th, didn't fit. Nothing fit. Nothing worked. For it to work, Pathfinder would have to arrive, not on the fourth, but on the twentieth. And you said last night.
+Pathfinder suddenly didn't work. For it to arrive on July 4th, didn't fit. Nothing fit. Nothing worked. For it to work, Pathfinder would have to arrive, not on the 4th, but on the 20th. And you said last night.
 
 [01:01:18] Richard C. Hoagland:  
-Well, I ran the twentieth, and this is why I ran the twentieth, because everything else about Pathfinder is tetrahedral. It is the encapsulation, the epitomization, of this whole nineteen point business.
+Well, I ran the 20th, and this is why I ran the 20th, because everything else about Pathfinder is tetrahedral. It is the encapsulation, the epitomization, of this whole nineteen point business.
 
 [01:01:30] Art Bell:  
 Yes, sir.
@@ -587,7 +587,7 @@ Okay.
 They are landing on Mars at 19.5 degrees, like Viking was supposed to do 20 years ago.
 
 [01:01:44] Art Bell:  
-If it lands on the fourth.
+If it lands on the 4th.
 
 [01:01:45] Richard C. Hoagland:  
 Yeah. Well, no matter what time it lands, it's targeted. We're told for 19.5.
@@ -614,7 +614,7 @@ Oh yes. Without this, they'd be getting away with murder like they've been doing
 Careful about your words because we have more news. I would think that myself. Yeah. Okay.
 
 [01:02:30] Richard C. Hoagland:  
-So I ran the pattern for the twentieth. I ran. I ran the program and bingo, the pattern popped out at the time on the twentieth, which they are claiming on their website that they are going to land.
+So I ran the pattern for the 20th. I ran. I ran the program and bingo, the pattern popped out at the time on the 20th, which they are claiming on their website that they are going to land.
 
 [01:02:42] Art Bell:  
 Mm-hmm.
@@ -632,7 +632,7 @@ So to get at a certain place in time on three separate worlds and have everythin
 Impossible. So,
 
 [01:03:37] Richard C. Hoagland:  
-But the computer popped out Orion 19.5 degrees over the horizon of Tranquility, next to the vacant landing site of Apollo Eleven, and because of March Thirteenth and the events over Phoenix,
+But the computer popped out Orion 19.5 degrees over the horizon of Tranquility, next to the vacant landing site of Apollo Eleven, and because of March 13th and the events over Phoenix,
 
 [01:03:53] Art Bell:  
 Yes,
@@ -671,7 +671,7 @@ All right, hold it tight right there. We'll be right back to you. Bottom of the 
 And I have a variety of guests this morning lined up for you. Richard C. Hoagland, presently, and we're going to try to get this wrapped up shortly. And there's a big shock coming toward the end of this, so prepare yourself. And then comes Whitley Strieber with yet another shock.
 
 [01:10:22] Art Bell:  
-Back now to Richard C. Hoagland. Richard, we've got to get this done quickly. Basically, you have explained the connection. Years of work, literally plotting this, computer projections, and the fact is, the Pathfinder has got to land not on the fourth, because it's all wrong, but on the twentieth. So based on that, you made several predictions. One that Pathfinder would, in the next few days, be lost, and then suddenly magically found again, but there would be a new date for the landing, which would then be the twentieth, not the fourth, and it would not be where they originally wanted to land, but instead, Cydonia.
+Back now to Richard C. Hoagland. Richard, we've got to get this done quickly. Basically, you have explained the connection. Years of work, literally plotting this, computer projections, and the fact is, the Pathfinder has got to land not on the 4th, because it's all wrong, but on the 20th. So based on that, you made several predictions. One that Pathfinder would, in the next few days, be lost, and then suddenly magically found again, but there would be a new date for the landing, which would then be the 20th, not the 4th, and it would not be where they originally wanted to land, but instead, Cydonia.
 
 [01:11:06] Richard C. Hoagland:  
 That's basically correct. See, the problem is, how do you get from here to there? And one scenario is they have to lose it and then discover it too late to correct a problem, so their backup is well. Everybody wants to go to Cydonia. Donna Shirley, who's the program manager at JPL, said at the launch that even if we just get it down there, it's a success. So politically, that appeared to be a reasonable scenario to satisfy the numbers, the pattern. What's important, Art, is this is an extraordinary plan, which is literally decades in the making. When you talk to aerospace engineers, as we have, when you have people like Marv Czarnik, who was a former NASA, you know, employee of the year, won awards from NASA, McDonnell Douglas engineer. I think he's listening tonight, in and out of Houston. You know, a blue ribbon member of the elite team that got us to the moon. When you present him with this data, which I did several months ago in St. Louis, and he literally has a draft fall on the floor. As part of the flight team that did the calculations for orbit, for rendezvous, for lunar landing, part of the program since before Mercury, and he affirms, and colleagues of his caliber, that there's no way this pattern can exist unless it was an unwritten prime directive, the most important thing on the runway, and everything else flowed from it. You know, you're onto something.

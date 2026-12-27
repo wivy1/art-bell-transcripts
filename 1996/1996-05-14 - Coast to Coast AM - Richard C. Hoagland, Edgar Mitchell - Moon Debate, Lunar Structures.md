@@ -494,7 +494,7 @@ Limit. I said it's consistent with.
 Okay, let's go on to something else because we're.
 
 [00:48:38] Richard C. Hoagland:  
-All right, let me let me raise a talk. Let me raise a third point. All right. Back in the 1960s, beginning in 66, when the lunar orbiters were put into orbit. Mueller and who was the other guy at JPL? The other, other, the Mascon guy. You remember him?
+All right, let me let me raise a talk. Let me raise a third point. All right. Back in the 1960s, beginning in '66, when the lunar orbiters were put into orbit. Mueller and who was the other guy at JPL? The other, other, the Mascon guy. You remember him?
 
 [00:48:54] Edgar Mitchell:  
 I don't remember the name, no.

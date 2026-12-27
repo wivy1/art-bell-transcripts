@@ -1029,7 +1029,7 @@ You say that the DEA has classified marijuana as a narcotic. Now, as a Schedule 
 Schedule One narcotic. Okay. In all the seminars and training sessions and everything that I've gone to in Nebraska, I realize we're somewhat isolated from the rest of the country, but I've never read or heard it classified as a narcotic. It's considered a controlled substance, and I agree with you. A narcotic is a substance that does induce narcosis, and it's never been presented to me in that manner.
 
 [01:49:44] Chris Conrad:  
-Well, that's reassuring to me. One of the reasons that they classified it as a narcotic was because there was the Federal Bureau of Narcotics that was in charge of it. When they did the reclassifications in 1970 or 71, I believe it actually happened that they proved it. They changed it to a class of hallucinogens, and that's why they put it in Schedule One.
+Well, that's reassuring to me. One of the reasons that they classified it as a narcotic was because there was the Federal Bureau of Narcotics that was in charge of it. When they did the reclassifications in 1970 or '71, I believe it actually happened that they proved it. They changed it to a class of hallucinogens, and that's why they put it in Schedule One.
 
 [01:50:05] Art Bell:  
 Officer, if you go to a domestic dispute, you go to somebody's house. You get inside. You see a joint laying on a coffee table or something. What do you do?

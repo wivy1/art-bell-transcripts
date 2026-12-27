@@ -1667,7 +1667,7 @@ Yes, but that's in a legal format right now. And my objective is to put them all
 All right, gentlemen, look, we've got to get to it. Let's tell them what's happening.
 
 [02:09:14] Richard C. Hoagland:  
-Well, well, in 1996, in the fall of 96, our you and I and our listening audience became aware that there were potential links between the NASA inquiry I have been conducting, right, relating to the Moon and Mars, and the fact that the emblem, the central emblem of the Apollo program, is the central figure, the giant of the Egyptian cosmology, I.e., Osiris, I.e. Orion, I.e. Apollo, and the Apollo patch itself. The insignia on that patch was Orion.
+Well, well, in 1996, in the fall of '96, our you and I and our listening audience became aware that there were potential links between the NASA inquiry I have been conducting, right, relating to the Moon and Mars, and the fact that the emblem, the central emblem of the Apollo program, is the central figure, the giant of the Egyptian cosmology, I.e., Osiris, I.e. Orion, I.e. Apollo, and the Apollo patch itself. The insignia on that patch was Orion.
 
 [02:09:54] Art Bell:  
 Right. Been down this road, Richard. Let's get to it.

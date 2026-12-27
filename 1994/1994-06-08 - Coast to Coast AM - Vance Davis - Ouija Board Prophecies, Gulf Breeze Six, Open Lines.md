@@ -1351,7 +1351,7 @@ No, it's actually.
 Oh well, it's it isn't it the night after midnight.
 
 [00:56:16] Art Bell:  
-No. Well, actually, yes. It is now the ninth. That's right.
+No. Well, actually, yes. It is now the 9th. That's right.
 
 [00:56:21] Vance Davis:  
 It happened before that.
@@ -2096,7 +2096,7 @@ When they, the Associated Press, listen to me now, they were talking about deep 
 
 I mean, I hear a lot of predictions. I've done a lot of talk radio for a lot of years, and these predictions have come and gone. I guess it comes from talking to a prophet for a couple of hours, hearing about it, and then the reality of it smashing you in the face.
 
-What would the local time in Bolivia have been when this earthquake occurred, wrap that into predictions of the ninth, or between the ninth and the sixteenth, and I don't mind admitting I'm a little bit unnerved.
+What would the local time in Bolivia have been when this earthquake occurred, wrap that into predictions of the 9th, or between the 9th and the 16th, and I don't mind admitting I'm a little bit unnerved.
 
 On the toll-free line, you're on the air. Hello.
 
@@ -2692,7 +2692,7 @@ Now, if you follow along with Revelation and Daniel, the plagues, the falling pl
 Now, I can understand that these prophecies that these other people are talking about might be significant, you know, for things that are going to happen here on Earth. But I really don't think that they have any biblical connection.
 
 [01:49:02] Art Bell:  
-All right, thank you very much. Maybe it's just sort of this mass feeling that something's going to happen, and I don't know if it's June 9th, which is today, or somewhere before the sixteenth, which is a few days, or years, or forever.
+All right, thank you very much. Maybe it's just sort of this mass feeling that something's going to happen, and I don't know if it's June 9th, which is today, or somewhere before the 16th, which is a few days, or years, or forever.
 
 I the only thing I've told you is, and you take it for what it's worth. I've had this feeling for some time now that something's a coming. Just feel it. It's not an easily explained feeling. Nor is because it is not specific enough to put into words for you. I don't have those kind of predictions.
 
@@ -4024,7 +4024,7 @@ I'll be looking forward to the first two hours though about that Ouija board sho
 [02:46:15] Art Bell:  
 It'll be coming up next. And that was a big national story. You'll find that fascinating. So enjoy that now in Hawaii, I guess.
 
-I want to thank you all. I hope I see you on June 9th, last hour. We'll have one hour to worry through, and then it'll be June 10th. But even then, will we be clear? Because it might occur, whatever it is, right up until the sixteenth.
+I want to thank you all. I hope I see you on June 9th, last hour. We'll have one hour to worry through, and then it'll be June 10th. But even then, will we be clear? Because it might occur, whatever it is, right up until the 16th.
 
 Either way, I know that this may seem out of place this morning, but I'll say it anyway. Everybody out there, have a nice day.
 

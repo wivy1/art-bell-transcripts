@@ -891,7 +891,7 @@ Yep. Well, in those days, I mean, Art Bell was. Who were they to reckon with Art
 That is true,
 
 [01:11:31] Richard C. Hoagland:  
-And it's all due to the smartness of the American people and their ability to let these people know that they care. Anyway, on December 4th, the spacecraft was launched. If it had been launched on the third, which was the night bracketed by the second and the fourth, Mars, if you'd been standing at the Cape like I intended to do and able to speak on live camera like I was, you know, wanting to do, I would have been able to point out across the launch pad to Mars rising over the darkened Atlantic Ocean, with a crescent moon hanging up in the sky just above it, and I would have been able to announce that as that spacecraft lifted off, Mars was at 19.5 degrees above the Cape Canaveral horizon, in the constellation of Leo. Now, why is any of that important? Well, 19.5, of course, is the key number that comes out of this tetrahedral hyperdimensional decoding that we have been conducting on the ruins for so many years now. The Leo part is equally interesting, because as you may or may not know, we have now figured out that back years ago, almost 20 years ago, when Viking landed on Mars and the Viking orbiters were sweeping over and over the Martian terrain.
+And it's all due to the smartness of the American people and their ability to let these people know that they care. Anyway, on December 4th, the spacecraft was launched. If it had been launched on the 3rd, which was the night bracketed by the 2nd and the 4th, Mars, if you'd been standing at the Cape like I intended to do and able to speak on live camera like I was, you know, wanting to do, I would have been able to point out across the launch pad to Mars rising over the darkened Atlantic Ocean, with a crescent moon hanging up in the sky just above it, and I would have been able to announce that as that spacecraft lifted off, Mars was at 19.5 degrees above the Cape Canaveral horizon, in the constellation of Leo. Now, why is any of that important? Well, 19.5, of course, is the key number that comes out of this tetrahedral hyperdimensional decoding that we have been conducting on the ruins for so many years now. The Leo part is equally interesting, because as you may or may not know, we have now figured out that back years ago, almost 20 years ago, when Viking landed on Mars and the Viking orbiters were sweeping over and over the Martian terrain.
 
 [01:12:55] Art Bell:  
 Right.
@@ -1087,7 +1087,7 @@ We had to do that one more time. That was such a production. Thank you all. Peop
 
 Now we are about to enter an area that is very sensitive indeed. We discussed Egypt and how sensitive that is, and the information that we are going to be releasing soon. And we're beginning to talk about something that is going to blow your mind. Richard is going to predict that Mars Pathfinder will be lost. He is going to predict the date it will be lost, and then the date it will be again found, and why. That's what's coming up. Stay right where you are.
 
-All right. Mars Pathfinder was launched December 4th. It is due to arrive in the vicinity of Mars July 4th of this year. July fourth, Independence Day. Interesting day, huh? Richard C. Hoagland is predicting Mars Pathfinder will mysteriously, or not so, disappear and then reappear. He's got his neck out a million miles. He has not yet given us the dates when this will occur. Everybody is always saying of prophets and other people I have on the show, "Damn it, give us something in the short term you think is going to happen." You know, pinning people down. Richard C. Hoagland is not a prophet. He is a scientist, and so he's basing this prediction not on something gleaned by Chen or some voice that came to him in the night, but by good hard science. Richard, when is Mars Pathfinder going to disappear?
+All right. Mars Pathfinder was launched December 4th. It is due to arrive in the vicinity of Mars July 4th of this year. July 4th, Independence Day. Interesting day, huh? Richard C. Hoagland is predicting Mars Pathfinder will mysteriously, or not so, disappear and then reappear. He's got his neck out a million miles. He has not yet given us the dates when this will occur. Everybody is always saying of prophets and other people I have on the show, "Damn it, give us something in the short term you think is going to happen." You know, pinning people down. Richard C. Hoagland is not a prophet. He is a scientist, and so he's basing this prediction not on something gleaned by Chen or some voice that came to him in the night, but by good hard science. Richard, when is Mars Pathfinder going to disappear?
 
 [01:34:22] Richard C. Hoagland:  
 Within the next two or three days.
@@ -1108,7 +1108,7 @@ The clock starts running on the 19th, which is two nights from now.
 Right.
 
 [01:34:35] Richard C. Hoagland:  
-And the reason it starts running is the 19th is the last announced upload for the onboard computers for the next midcourse correction that the spacecraft requires. There's a five-day interval between the time they upload the data to the time they execute the program on board the spacecraft, and that execution date is if you go to the NASA Ames website for Pathfinder, August, June 24th, and if you back time it, that means the 19th of June, a couple nights from now, is the last data that they will accumulate before they make their final course correction, uplink. Now, this is very complicated to do on radio without the pictures. So please hang with us. All right. The reason that we firmly believe that this thing has to disappear is because what we have found in our own analyses, going now back through NASA's entire database to before the first landings on the moon, is that the Pathfinder pattern, that the stellar cartography, if you will, which is the positions of key objects in the sky over the landing site on Mars. Does not conform on the fourth to the pattern that we have observed in every other NASA mission, bar just a couple, going back these 30 years. We have found, and we've laid out on our website, you know, which is `www.enterprisemission.com`, or you can reach it through `www.artbell.com`. We have found that there has been this astonishing and secret adherence to this so-called Egyptian Orion Osiris Sirius pattern.
+And the reason it starts running is the 19th is the last announced upload for the onboard computers for the next midcourse correction that the spacecraft requires. There's a five-day interval between the time they upload the data to the time they execute the program on board the spacecraft, and that execution date is if you go to the NASA Ames website for Pathfinder, August, June 24th, and if you back time it, that means the 19th of June, a couple nights from now, is the last data that they will accumulate before they make their final course correction, uplink. Now, this is very complicated to do on radio without the pictures. So please hang with us. All right. The reason that we firmly believe that this thing has to disappear is because what we have found in our own analyses, going now back through NASA's entire database to before the first landings on the moon, is that the Pathfinder pattern, that the stellar cartography, if you will, which is the positions of key objects in the sky over the landing site on Mars. Does not conform on the 4th to the pattern that we have observed in every other NASA mission, bar just a couple, going back these 30 years. We have found, and we've laid out on our website, you know, which is `www.enterprisemission.com`, or you can reach it through `www.artbell.com`. We have found that there has been this astonishing and secret adherence to this so-called Egyptian Orion Osiris Sirius pattern.
 
 [01:36:33] Art Bell:  
 Right, and because it was launched late, there is going to have to be a built-in delay. Am I correct?
@@ -1399,7 +1399,7 @@ No, no, I have to add one more data point.
 All right, go ahead.
 
 [01:49:20] Richard C. Hoagland:  
-So now I'm intrigued, and I ran the final calculation. In fact, there are two calculations. One is for Tranquility. Suppose you were able to on that afternoon. Actually, it's afternoon in Greenwich time. It's 4:55 p.m. Greenwich time on the twentieth. Suppose at that moment, with Pathfinder landing on our calculation on Mars, with things at nineteen point five Orion.
+So now I'm intrigued, and I ran the final calculation. In fact, there are two calculations. One is for Tranquility. Suppose you were able to on that afternoon. Actually, it's afternoon in Greenwich time. It's 4:55 p.m. Greenwich time on the 20th. Suppose at that moment, with Pathfinder landing on our calculation on Mars, with things at nineteen point five Orion.
 
 [01:49:49] Art Bell:  
 Mm-hmm.
@@ -1429,7 +1429,7 @@ Above the western horizon.
 Right, I recall that.
 
 [01:50:07] Richard C. Hoagland:  
-No, no, no. This is on the twentieth.
+No, no, no. This is on the 20th.
 
 [01:50:09] Art Bell:  
 I mean, you have said that before.
@@ -1527,19 +1527,19 @@ It's not retro rocket. No, no. What you want to do is they had 93 kilograms, whi
 All right. So what are you suggesting they will do to change the mechanics of this?
 
 [01:55:55] Richard C. Hoagland:  
-They have to perform what's called a lateral burn, meaning sideways, and they have to stretch out their aiming point. So instead of encountering Mars here on the fourth, they encounter it slightly farther away on the twentieth, which is a slight angle deviation. And the numbers, they have more than adequate fuel to do that. More than adequate. The problem is, it's not in the game plan.
+They have to perform what's called a lateral burn, meaning sideways, and they have to stretch out their aiming point. So instead of encountering Mars here on the 4th, they encounter it slightly farther away on the 20th, which is a slight angle deviation. And the numbers, they have more than adequate fuel to do that. More than adequate. The problem is, it's not in the game plan.
 
 [01:56:21] Art Bell:  
 Why do they need to make the Pathfinder disappear in order to accomplish that? Why can't they just do it?
 
 [01:56:29] Richard C. Hoagland:  
-Because they've already announced they're locked in politically to landing on Independence Day on the fourth.
+Because they've already announced they're locked in politically to landing on Independence Day on the 4th.
 
 [01:56:35] Art Bell:  
 I see.
 
 [01:56:35] Richard C. Hoagland:  
-If they were to suddenly announce for no reason that they had changed the fourth to the twentieth, someone would say, why? Because it requires an awful lot of additional complexity, and you know things go wrong when you add complexity. So the secret guys that are running this have to somehow come up with an excuse so the honest guys don't figure it out. And the only way that I can think of for that to happen is if after the last data for that last midcourse on the twenty fourth is uploaded, the spacecraft has to have a hiccup. Something has to happen so that it goes away and it performs this trajectory correction to extend its trajectory, to extend its flight a few more days, 16 more days in the dark, which it can do. I mean, it's designed to run autonomously from its onboard computer command. You're not doing a two-way link with these things, all right?
+If they were to suddenly announce for no reason that they had changed the 4th to the 20th, someone would say, why? Because it requires an awful lot of additional complexity, and you know things go wrong when you add complexity. So the secret guys that are running this have to somehow come up with an excuse so the honest guys don't figure it out. And the only way that I can think of for that to happen is if after the last data for that last midcourse on the 24th is uploaded, the spacecraft has to have a hiccup. Something has to happen so that it goes away and it performs this trajectory correction to extend its trajectory, to extend its flight a few more days, 16 more days in the dark, which it can do. I mean, it's designed to run autonomously from its onboard computer command. You're not doing a two-way link with these things, all right?
 
 [01:57:36] Art Bell:  
 Correct.
@@ -2356,7 +2356,7 @@ In 1874, President Ulysses Grant gave quote a patent of acceptance to the city o
 Yes.
 
 [03:04:53] Richard C. Hoagland:  
-Okay. Seven, of course, is tetrahedral. Is it? And gold, of course, is tetrahedral. We don't have time to go into why gold is tetrahedral, but we will on a future show. All right. There's a reason why gold is valuable and bright and yellow and does not decay, does not corrode. It's because of its tetrahedral hyperdimensional nature. That's for a future program. But here's something really important. If there are convoys of military guys running around Phoenix, all right, is it possible that they're getting ready to be on the site where some important trigger effect, some technological, some physical, perhaps signal, will be heard or found on that particular day on the twentieth, which will indicate to somebody in the know where to dig for something important. And wouldn't it be nice for all you Phoenicians out there tonight to be kind of prowling around town and looking for guys with equipment and bags of equipment, or trucks, or unusual things, to see if you can be there when they find it.
+Okay. Seven, of course, is tetrahedral. Is it? And gold, of course, is tetrahedral. We don't have time to go into why gold is tetrahedral, but we will on a future show. All right. There's a reason why gold is valuable and bright and yellow and does not decay, does not corrode. It's because of its tetrahedral hyperdimensional nature. That's for a future program. But here's something really important. If there are convoys of military guys running around Phoenix, all right, is it possible that they're getting ready to be on the site where some important trigger effect, some technological, some physical, perhaps signal, will be heard or found on that particular day on the 20th, which will indicate to somebody in the know where to dig for something important. And wouldn't it be nice for all you Phoenicians out there tonight to be kind of prowling around town and looking for guys with equipment and bags of equipment, or trucks, or unusual things, to see if you can be there when they find it.
 
 [03:06:07] Art Bell:  
 I will say this, for whatever it's worth, and I mentioned it earlier, and I'm going to mention it again. I'm getting messages on the internet, which I discounted, in which I normally would just trash, saying there are large military contingents headed toward Phoenix. Ma'am, have you heard this?

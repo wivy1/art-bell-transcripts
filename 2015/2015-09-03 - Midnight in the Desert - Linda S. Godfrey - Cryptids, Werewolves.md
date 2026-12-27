@@ -947,7 +947,7 @@ I was going to ask Linda, and I give her courage for speaking about this subject
 Yeah, I've read some of those, and I am fairly familiar with them. Not everyone agrees that they're entirely accurate. I've had a lot of correspondence with some Central and South American people who study these things quite a bit. But did you have a special question about him or
 
 [01:36:00] Caller 5:  
-Was just that because he talks about the being able to become a creature, and you know I somewhat tie that to that, and just talking to my family and what I've got them on camera talking in Spanish about what they see, I you know just started doing my own research. I also came upon an author known as Daniel Britton Garrison from the eighteen hundreds. I don't know if you're familiar with his works as well.
+Was just that because he talks about the being able to become a creature, and you know I somewhat tie that to that, and just talking to my family and what I've got them on camera talking in Spanish about what they see, I you know just started doing my own research. I also came upon an author known as Daniel Britton Garrison from the 1800s. I don't know if you're familiar with his works as well.
 
 [01:36:29] Linda S. Godfrey:  
 No, that one doesn't ring a bell. It's interesting.

@@ -758,7 +758,7 @@ It was a similar. It was came from the Ranger family. Let's put it this way.
 Huh.
 
 [01:44:00] Philip J. Corso:  
-I have the pamphlets. The pamphlets I have the Army sent me, non classified. I have them with me. They were all dated 1961, 62, and 63. So let's and then also there was another thing which I tell you happened. This is an interesting little story. I have a pamphlet written by General Britton, head of Army Material Command, in 1963. On the front page there is a photograph of a cart we built, three-wheel cart.
+I have the pamphlets. The pamphlets I have the Army sent me, non classified. I have them with me. They were all dated 1961, '62, and '63. So let's and then also there was another thing which I tell you happened. This is an interesting little story. I have a pamphlet written by General Britton, head of Army Material Command, in 1963. On the front page there is a photograph of a cart we built, three-wheel cart.
 
 [01:44:29] Art Bell:  
 Yes.

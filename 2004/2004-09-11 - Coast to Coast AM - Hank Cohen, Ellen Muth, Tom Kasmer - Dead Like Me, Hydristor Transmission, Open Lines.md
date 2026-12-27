@@ -1258,7 +1258,7 @@ And see what you think about them.
 All right.
 
 [01:19:50] Caller 4 (Nancy):  
-Back in the it was either the late fall of 97 or the spring of 98.
+Back in the it was either the late fall of '97 or the spring of '98.
 
 [01:19:58] Art Bell:  
 Mm-hmm.
