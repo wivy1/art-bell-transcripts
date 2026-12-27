@@ -3473,7 +3473,7 @@ Probably unrelated, or perhaps
 Not.
 
 [02:41:26] Caller 49:  
-Perhaps not. But I'm surprised that none of your callers have mentioned. I mean, I don't really study the phenomenon, but I watch CNN headline news fairly frequently. And for the past three or four days, they've had a quote expert on that has ascribed this phenomenon to the presence of a parasite. Yes, and sir,
+Perhaps not. But I'm surprised that none of your callers have mentioned. I mean, I don't really study the phenomenon, but I watch CNN Headline News fairly frequently. And for the past three or four days, they've had a quote expert on that has ascribed this phenomenon to the presence of a parasite. Yes, and sir,
 
 [02:41:54] Art Bell:  
 Sir, are you, sir, sir?

@@ -3134,7 +3134,7 @@ Right, because he mimics Christ. He mimic, you know, it. Anti is really not a we
 Well, it'll be something if this man is made pope. I don't know. All the animal rights people are going to be accused. All the, all the environmentalists, and they're all going to be accused of harboring the antichrist.
 
 [02:54:52] Caller 14 (Dave):  
-There's a great BBC news article on the glaciers melting. If you want to check your facts.
+There's a great BBC News article on the glaciers melting. If you want to check your facts.
 
 [02:54:56] Art Bell:  
 All right, I'll take a look at it. I don't need to though. I know what's happening. The climate is changing, and apparently, even NASA doesn't know why. I'm Art Bell. This is Coast to Coast AM.

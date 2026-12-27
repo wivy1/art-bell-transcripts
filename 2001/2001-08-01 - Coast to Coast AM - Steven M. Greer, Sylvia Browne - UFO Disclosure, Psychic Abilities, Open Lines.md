@@ -161,7 +161,7 @@ And shortly thereafter, one by one, each of these intercontinental ballistic mis
 That's right.
 
 [00:25:10] Steven M. Greer:  
-It was obvious that the in fact, I think it was Sam Donaldson or one of the ABC news reporters a few years ago reported the same sort of thing happening over in the Soviet Union.
+It was obvious that the in fact, I think it was Sam Donaldson or one of the ABC News reporters a few years ago reported the same sort of thing happening over in the Soviet Union.
 
 [00:25:20] Art Bell:  
 With one little difference.

@@ -116,7 +116,7 @@ There is a VERY specific report on Flight 800 now on your web page, right?
 Yes, it is. And, those terms are pretty much aviation engineering terms, so I'll explain it to.
 
 [01:29:39] Art Bell:  
-Yeah, very specific. All right. Hold on, Ed. We'll be right back to you. Ed Dames is my guest. THIS is the CBC radio network. I'm Art Bell. Don't move!
+Yeah, very specific. All right. Hold on, Ed. We'll be right back to you. Ed Dames is my guest. THIS is the CBC Radio Network. I'm Art Bell. Don't move!
 
 [01:30:00] Art Bell:  
 My guest is Psi-Tech's Major Ed Dames. The subject is remote viewing. The immediate subject is TWA Flight 800. There is a DETAILED report on exactly what failed & how it led to the explosion & crash of TWA Flight 800. If you want to see it, as well as know more about Psi-Tech, go up to my web page right now. It's www.artbell.com. There you will see an immediate link to Psi-Tech & their web page. There, you will learn.
@@ -620,4 +620,4 @@ Ok. What I want to do now, Ed, is turn it over, if you've got more time, & let t
 Ok, good, since I've really run out of information. We're going to have to go back to work, to provide your listeners with more useful information.
 
 [03:59:09] Art Bell:  
-Believe me, that will do for now. So, when we come back, we'll indeed turn it over to the audience. Sit tight. If you have questions for Ed Dames, & I imagine you do, the lines have been locked up since we began, he'll be back & we'll go to the phones, after the top of the hour. You're listening to the American CBC radio network & life DOES go on, doesn't it?
+Believe me, that will do for now. So, when we come back, we'll indeed turn it over to the audience. Sit tight. If you have questions for Ed Dames, & I imagine you do, the lines have been locked up since we began, he'll be back & we'll go to the phones, after the top of the hour. You're listening to the American CBC Radio Network & life DOES go on, doesn't it?
