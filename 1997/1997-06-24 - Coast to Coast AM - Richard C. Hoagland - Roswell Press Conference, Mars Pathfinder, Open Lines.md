@@ -500,28 +500,88 @@ I agree. All right, let's turn to Phoenix. There's a whole bunch of luminaries i
 You know, it reads almost like a who's who.
 
 [00:56:13] Art Bell:  
-Yeah,
+Yeah, who?
 
 [00:56:14] Richard C. Hoagland:  
-Who we have had in the last two weeks documented sightings of Colin Powell, five times. Five times. General Schwarzkopf, four or five times. Four or five times. George Bush, former president of the United States, head of the CIA, three or four times. Dan Quayle, at least five times. Now, when I talked with Frances Barwood this afternoon, and that's the level of our source, she said, "Well, do you know who else is in town and has been here for two days?" And I said, "No." She said, "Hillary." Hillary? Who?
+We have had in the last two weeks documented sightings of Colin Powell,
+
+[00:56:21] Art Bell:  
+Uh-huh.
+
+[00:56:21] Richard C. Hoagland:  
+Five times.
+
+[00:56:22] Art Bell:  
+Five times.
+
+[00:56:23] Richard C. Hoagland:  
+General Schwarzkopf, four or five times.
+
+[00:56:25] Art Bell:  
+Four or five times.
+
+[00:56:25] Richard C. Hoagland:  
+George Bush, former president of the United States, head of the CIA, three or four times.
+
+[00:56:29] Art Bell:  
+Mm.
+
+[00:56:30] Richard C. Hoagland:  
+Dan Quayle,
+
+[00:56:31] Art Bell:  
+Dan Quayle.
+
+[00:56:31] Richard C. Hoagland:  
+At least five times.
+
+[00:56:33] Art Bell:  
+Mm-hmm.
+
+[00:56:34] Richard C. Hoagland:  
+Now, when I talked with Frances Barwood this afternoon, and that's the level of our source, she said, "Well, do you know who else is in town and has been here for two days?" And I said, "No." She said, "Hillary." I said, "Hillary who?"
 
 [00:56:47] Art Bell:  
-Hillary
+Hillary. Hillary Clinton?
 
-[00:56:47] Richard C. Hoagland:  
-Clinton. Hillary. Oh, that Hillary. The first lady of the United States is in Phoenix tonight. What's she doing in Phoenix? This is a good question. A lot of attention is being paid to Phoenix, and as you know, I think Phoenix is very centrally involved in the NASA Sedonia et cetera story. We are in the process of deep negotiations. There is a possibility rising to the level of a well, we'll just say a possibility that we're going to bring an enterprise seminar to downtown Phoenix sometime in early or mid July to lay out research that we're conducting into the genesis, the origin of Phoenix, the founding of the city of Phoenix, and some potential reasons for why there is this apparent intense interest by a lot of very high-level people in this little town in the American Southwest.
+[00:56:48] Richard C. Hoagland:  
+She said, "Hillary, Hillary." Oh, that Hillary. The first lady of the United States is in Phoenix tonight.
+
+[00:56:54] Art Bell:  
+What's she doing in Phoenix?
+
+[00:56:56] Richard C. Hoagland:  
+This is a good question. A lot of attention is being paid to Phoenix, and as you know, I think Phoenix is very centrally involved in the
+
+[00:57:06] Art Bell:  
+I know.
+
+[00:57:07] Richard C. Hoagland:  
+NASA Cydonia et cetera story. We are in the process of deep negotiations. There is a possibility rising to the level of a well, we'll just say a possibility that we're going to bring an enterprise seminar to downtown Phoenix sometime in early or mid July to lay out research that we're conducting into the genesis, the origin of Phoenix, the founding of the city of Phoenix, and some potential reasons for why there is this apparent intense interest by a lot of very high-level people in this little town in the American Southwest.
 
 [00:57:50] Art Bell:  
-Well, I don't know about little. It's 2 million in the area. At least. Well, it's
+Well, I don't know about little. It's 2 million in the area. At least.
 
 [00:57:53] Richard C. Hoagland:  
-The seventh largest, by the way, in the United States.
+Well, it's the seventh largest, by the way, in the United States.
 
 [00:57:55] Art Bell:  
-Well, so there you go. But it's not LA. It's not New York. And
+Well, so there you are.
+
+[00:57:57] Richard C. Hoagland:  
+But it's not LA.
+
+[00:57:57] Art Bell:  
+Not little.
 
 [00:57:58] Richard C. Hoagland:  
-I'm speaking from New York.
+It's not New York.
+
+[00:57:58] Art Bell:  
+No.
+
+[00:57:58] Richard C. Hoagland:  
+And I'm, you know, speaking from New York, so-
 
 [00:57:59] Art Bell:  
 No, but it's not Pahrump either.
@@ -3219,16 +3279,22 @@ Hi, Art. How you doing today?
 Just fine.
 
 [03:13:22] Caller 48:  
-I've been Trying to get through to you for a long time.
+I've been trying to get through to you for a long time.
 
 [03:13:25] Art Bell:  
-Well, here you are. I know.
+Well, here you are.
+
+[03:13:26] Caller 48:  
+Hard to get to.
+
+[03:13:27] Art Bell:  
+I know.
 
 [03:13:27] Caller 48:  
-At any rate, I called to tell you, you know, among all the guests that you've had, I think my favorite is David John
+At any rate, I called to tell you, you know, among all the guests that you've had, I think my favorite is David John Oates.
 
 [03:13:37] Art Bell:  
-Oates. Ah, well, he'll be back, no doubt, to do the Colonel.
+Ah, well, he'll be back, no doubt, to do the Colonel.
 
 [03:13:42] Caller 48:  
 Yeah, I hope so. I got me one of those little yakback machines, and I've been reversing stuff. is very interesting. By the stuff that you know, there's quite a few stuff that he's had on the air that That is kind of well. How can I say this?

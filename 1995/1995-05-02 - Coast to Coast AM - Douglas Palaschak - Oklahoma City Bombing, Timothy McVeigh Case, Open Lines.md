@@ -1628,13 +1628,7 @@ Douglas, who fired the first shot at Waco?
 Who fired the first shots? Oh, I think it was David Koresh when they came in, wasn't it, or somebody on his side?
 
 [01:30:01] Caller 24 (Keith):  
-Yes, it was. All right, let's talk equality for a second. Want to put Timothy McVeigh and the same characteristics, David Koresh,
-
-[01:30:10] Unknown Speaker 1:  
-Okay?
-
-[01:30:11] Caller 24 (Keith):  
-They surrounded. Let me tell the difference in this: the government did not drive up to the compound in Waco in a Ryder van with a ton of explosives and set it off without warning.
+Yes, it was. All right, let's talk equality for a second. Want to put Timothy McVeigh in the same characteristics, David Koresh? Okay. They surrounded- Let me tell the difference in this: the government did not drive up to the compound in Waco in a Ryder van with a ton of explosives and set it off without warning.
 
 [01:30:22] Douglas Palaschak:  
 Oh, I've heard that comparison. I have an answer to that.
@@ -2137,10 +2131,13 @@ Yes, Art. This is John from Lexington, Kentucky.
 Yes, sir.
 
 [01:55:58] Caller 36 (John):  
-I think what's been lost by Douglas is the the 16-year-old they called brought up the 51 days that Mr. Koresh could have brought his people out and faced a trial. If the point of it all is he was right, then we have to believe in our system. If we don't, and the conservative side, which I thought I was a member of, is going to take to terrorism, that I'm not sure I'm on the right side. I'll let David respond or Douglas respond. All right. Well,
+I think what's been lost by Douglas is the the 16-year-old that called brought up the 51 days that Mr. Koresh could have brought his people out and faced a trial. If the point of it all is he was right, then we have to believe in our system. If we don't, and the conservative side, which I thought I was a member of, is going to take to terrorism, that I'm not sure I'm on the right side. I'll let David respond or Douglas respond.
+
+[01:56:31] Art Bell:  
+All right.
 
 [01:56:34] Douglas Palaschak:  
-One man, I think you're characterizing Timothy McVeigh's act as terrorism without calling Janet Reno's act terrorism. Timothy McVeigh doesn't have the luxury of size to give them 51 days. We mentioned it before. If he said you've got 51 days, or if he said you've got to come out, I'm going to arrest you or something, he simply would have been taken into custody. He struck back in one of the only ways that are limited to people who are in the weaker position.
+Well, one man's- I think you're characterizing Timothy McVeigh's act as terrorism without calling Janet Reno's act terrorism. Timothy McVeigh doesn't have the luxury of size to give them 51 days. We mentioned it before. If he said you've got 51 days, or if he said you've got to come out, I'm going to arrest you or something, he simply would have been taken into custody. He struck back in one of the only ways that are limited to people who are in the weaker position.
 
 [01:57:02] Art Bell:  
 Incredible. West of the Rockies, you're on the air with Douglas.
@@ -2814,10 +2811,16 @@ Exactly.
 And and and the war is on. If it hasn't already begun, then it's about to.
 
 [02:54:12] Caller 48 (Dave):  
-Yeah, you question their. I mean, the president's advisers and his intelligence to do something like this, or his motivation. It's simply going to add fuel to the fire, and and almost. And if if I'm thinking as as a you know quote unquote one of those patriot types, they're just going to say aha, see.
+Yeah, you question their. I mean, the president's advisers and his intelligence to do something like this, or his motivation. It's simply going to add fuel to the fire, and and almost. And if if I'm thinking as as a you know quote unquote one of those patriot types, they're just going to say, "Aha, see? Told you."
 
 [02:54:31] Art Bell:  
-Of course, of course they are. It's unbelievable. So even not debating this man's qualifications, he may be eminently qualified as a law enforcement official. The political decision to do what they have done was obviously deliberate. They had to know the message it would send out. The militias are going to be receiving that, like warning of Armageddon day after tomorrow, and so this clash is coming. And how do we stop it?
+Of course, of course they are.
+
+[02:54:34] Caller 48 (Dave):  
+It's unbelievable.
+
+[02:54:34] Art Bell:  
+So even not debating this man's qualifications, he may be eminently qualified as a law enforcement official. The political decision to do what they have done was obviously deliberate. They had to know the message it would send out. The militias are going to be receiving that, like warning of Armageddon day after tomorrow, and so this clash is coming. And how do we stop it?
 
 [02:54:58] Caller 48 (Dave):  
 As a citizen, what I'm going to do tomorrow morning is, and I don't know what else I can do except to call the White House and tell them how I feel as a voting, sane, middle of the road American, and call your show, I guess, and encourage other people to do the same.
@@ -3178,7 +3181,7 @@ Oh, hi, Art. This is Greg in Phoenix.
 Hi, Greg.
 
 [03:11:06] Caller 54 (Greg):  
-Hi. Hey. Yeah, I'm glad to when you say, you know, work within the system, but I think one of the largest contributors to all this discontent, and that eggs these people like McVeigh on, is to keep telling them that their Second Amendment rights are being infringed, when really there's no evidence of that, and it should be taken to court. To just keep saying that continually and continually, like the NRA, the guys, that's just egging these people on, and it makes them mad at the government.
+Hi. Say, yeah, I'm glad to- when you say, you know, work within the system, but I think one of the largest contributors to all this discontent, and that eggs these people like McVeigh on, is to keep telling them that their Second Amendment rights are being infringed, when really there's no evidence of that, and it should be taken to court. To just keep saying that continually and continually, like the NRA, the guys, that's just egging these people on, and it makes them mad at the government.
 
 [03:11:34] Art Bell:  
 Would you- would you not want, sir? Sir, would you not want guardians of our Second Amendment rights? Would you not want guardians of our First Amendment rights?
