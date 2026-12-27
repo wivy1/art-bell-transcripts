@@ -2037,10 +2037,16 @@ Okay.
 I sent you one last time, but I don't know if it got through.
 
 [03:12:53] Art Bell:  
-In the mean— in the meantime, as I said, I'll be on 75 here on 3830 in a while.
+In the mean—
 
 [03:12:53] Caller 11 (Stuart):  
-Give me your fre— Right.
+Give me your fre—
+
+[03:12:53] Art Bell:  
+In the meantime, as I said, I'll be on 75 here on 3830 in a while.
+
+[03:12:58] Caller 11 (Stuart):  
+Right.
 
 [03:12:58] Art Bell:  
 And then 7216. So if you can't catch me on 75, catch me on 40.

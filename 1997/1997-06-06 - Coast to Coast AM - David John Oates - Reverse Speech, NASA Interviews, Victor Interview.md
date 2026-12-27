@@ -2480,22 +2480,70 @@ Well, once again, here I am. My guest is David Oates, Dave John Oates. He is the
 Yes, I am.
 
 [02:58:48] Art Bell:  
-All right. Before we go back to the lines, and they're all buzzing for you. Right. You've got a couple of kind of interesting ones from John Wayne.
+All right. Before we go back to the lines, and they're all buzzing for you.
+
+[02:58:53] David John Oates:  
+Right.
+
+[02:58:54] Art Bell:  
+You've got a couple of kind of interesting ones from John Wayne.
 
 [02:58:59] David John Oates:  
-Yes, I do. This was emailed me today. I hope the audio quality's okay for the- but let's just play it and see if you can hear the forwards. All right.
+Yes, I do. This was emailed me today. I hope the audio quality's okay for the- but let's just play it and see if you can hear the forwards.
+
+[02:59:07] Art Bell:  
+All right.
 
 [02:59:07] John Wayne (recording):  
 Friend, there's nobody up there shooting back at you.
 
 [02:59:12] David John Oates:  
-It's a line from one of his movies. Moving back at you it's the line from one of his movies
+It's a line from one of his movies.
 
 [02:59:13] John Wayne (recording):  
-Even accurate that counts. It's being willing. I found out early that most men, regardless of cause and need, aren't willing. They blink an eye or draw a breath before they pull a trigger. I won't.
+It isn't always being fast or even accurate that counts. It's being willing. I found out early that most men, regardless of cause or need, aren't willing. They blink an eye or draw a breath before they pull a trigger. I won't.
 
 [02:59:32] David John Oates:  
-Classic John Wayne. Indeed. Two great reversals here. The first one says the end result. You still argue and insult, and it rhymes like a movie line. You know, the end result. You still argue and insult. Yes. The end result. You still argue and insult. You see that? The end result. You still argue and insult. Yes. Yeah. Okay. And then the other one he says, "What is that? Carry on the guilt, kid." Carry on the guilt, kid. Classic one. I love it. Yes. Carry on the guilt, kid. Typical Wayne, forwards and backwards.
+Classic John Wayne.
+
+[02:59:33] Art Bell:  
+Indeed.
+
+[02:59:34] David John Oates:  
+Two great reversals here. The first one says the end result. You still argue and insult, and it rhymes like a movie line. You know, the end result. You still argue and insult.
+
+[02:59:48] Art Bell:  
+Yes.
+
+[02:59:49] John Wayne (recording):  
+The end result. You still argue and insult.
+
+[02:59:53] David John Oates:  
+You hear that?
+
+[02:59:53] John Wayne (recording):  
+The end result. You still argue and insult.
+
+[02:59:57] Art Bell:  
+Yes.
+
+[02:59:57] David John Oates:  
+Yeah. Okay. And then the other one he says, What is that? "Carry on the guilt, kid."
+
+[03:00:07] John Wayne (recording):  
+Carry on the guilt, kid.
+
+[03:00:10] David John Oates:  
+Classic one. I love it.
+
+[03:00:11] Art Bell:  
+Yes.
+
+[03:00:11] John Wayne (recording):  
+Carry on the guilt, kid.
+
+[03:00:15] David John Oates:  
+Typical Wayne, forwards and backwards.
 
 [03:00:17] Art Bell:  
 It really is. I mean, his voice quality was the same in reverse. As a matter of fact, wasn't it?

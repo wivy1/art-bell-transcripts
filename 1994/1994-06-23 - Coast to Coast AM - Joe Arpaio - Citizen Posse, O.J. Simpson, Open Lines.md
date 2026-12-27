@@ -819,25 +819,58 @@ Well, wait a minute. I turned the mayor down. I turned the mayor down because he
 Now the mayor really wants my help. I'm on the 35th Avenue. I call it the 35th Parallel. One side is Phoenix, the other side is the county. If she wants my help, she asked me to come down to Van Buren to clean up the prostitutes. I'm willing to go east and clean up the gangs. So-
 
 [00:49:23] Caller 10 (Gary):  
-See, I was misinformed then because the paper didn't.
+Well, see, I was misinformed then because the paper
+
+[00:49:25] Joe Arpaio:  
+That's right.
+
+[00:49:26] Caller 10 (Gary):  
+Didn't-
 
 [00:49:27] Joe Arpaio:  
 That's right.
 
 [00:49:27] Caller 10 (Gary):  
-They didn't tell the story that you had to have a deputy with a posse, right?
+They didn't tell the story that
+
+[00:49:28] Joe Arpaio:  
+No.
+
+[00:49:28] Caller 10 (Gary):  
+You had to have a deputy with
+
+[00:49:30] Joe Arpaio:  
+Yeah.
+
+[00:49:30] Caller 10 (Gary):  
+A posse member.
+
+[00:49:31] Joe Arpaio:  
+Right.
+
+[00:49:32] Caller 10 (Gary):  
+Okay.
 
 [00:49:32] Joe Arpaio:  
-Although the papers sometimes mislead the public.
+No, the papers sometimes mislead the public.
 
 [00:49:35] Caller 10 (Gary):  
-Well, that's what they did in my case. Yes, I'm- so I'm from Scottsdale. It's nice talking to you.
+Well, that's what they did in my case.
 
 [00:49:36] Joe Arpaio:  
+And yes, I'm- so I'm from Scottsdale. It's nice talking to you.
+
+[00:49:40] Caller 10 (Gary):  
 Great.
 
 [00:49:40] Art Bell:  
-All right. Thank you. Yep. Thank you very much for the call. Wild Card line, you're on the air with Sheriff Arpaio. Hello.
+All right. All right.
+
+[00:49:41] Caller 10 (Gary):  
+Well, thank you.
+
+[00:49:41] Art Bell:  
+Yep. Thank you very much for the call. Wild Card line, you're on the air with Sheriff Arpaio. Hello.
 
 [00:49:46] Caller 11 (Bill):  
 Oh, this is Bill from Mesa.
@@ -960,11 +993,11 @@ And I wanted to compliment you on the job you're doing. I think it's excellent.
 [00:54:23] Joe Arpaio:  
 Thank you.
 
-[00:54:27] Caller 13 (Bryce):  
+[00:54:24] Caller 13 (Bryce):  
 Taking the power back to the local level, taking the, you know, and doing the job.
 
 [00:54:28] Joe Arpaio:  
-I'm sorry, my driver's got his two-way radio blasting over here. I'm trying to hear you and him, but go ahead.
+Yeah, I'm sorry, my driver's got his two-way radio blasting over here. I'm trying to hear you and him, but go ahead.
 
 [00:54:34] Caller 13 (Bryce):  
 But Wichita has one of the highest gang- for size. We've got a real high gang problem here in Wichita.

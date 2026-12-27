@@ -1371,7 +1371,19 @@ You should live by them by yourself. You should not try to force them on other p
 Well, no, no, no. Wait a minute. Anson. Let her answer one of the questions. You're answering your own questions, so Alice. If you've got an answer for that, who's it going to hurt? Answer.
 
 [01:39:55] Caller 18 (Alice):  
-The only person are the only ones that I see that it might hurt the people themselves involved, and also the and also like you were speaking about raising the family, you know, children and that. I do believe I've heard other people talk on the radio earlier about it, and I do believe that if a child grows up in that type of environment, it will change their way of thinking. Now, I heard you also argue back,
+The only person are the only ones that I see that it might hurt the people themselves involved, and also like you were speaking about raising the family, you know, children and that.
+
+[01:40:10] Caller 17 (Anson):  
+How does that hurt them, Alice?
+
+[01:40:10] Caller 18 (Alice):  
+I do believe I've heard other people talk on the radio earlier about it, and I do believe that if a child grows up in that type of environment, it will change their way of thinking. Now,
+
+[01:40:25] Caller 17 (Anson):  
+Do you think that they're going to be-
+
+[01:40:25] Caller 18 (Alice):  
+I heard you also argue back,
 
 [01:40:28] Caller 17 (Anson):  
 But do you think they're going to be gay if they grow up in a gay family?

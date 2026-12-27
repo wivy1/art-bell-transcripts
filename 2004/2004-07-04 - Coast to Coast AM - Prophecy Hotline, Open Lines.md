@@ -1951,7 +1951,13 @@ Right.
 Well, I just thought about it for a while, and I mean, I'm sure that in 1806, you know, June 6, 1806, there were people out there trying to get across the same thing I'm trying to get across right now. I think that he'll come out as a provider. I don't want to say that he's going to be our president, but he's certainly going to be a leader of a nation. And there's going to be a great false peace after all of this war on terrorism is over. Well, at least slowed down, I should say. And
 
 [01:59:09] Art Bell:  
-Yeah, because I was going to ask you how's it going to end.
+Yeah, because I was going to ask you
+
+[01:59:10] Caller 29:  
+Right.
+
+[01:59:10] Art Bell:  
+How's it going to end?
 
 [01:59:10] Caller 29:  
 Yeah, it's terrorism's not going to end. Terrorism is a frame of mind. Just like depression. I mean, if someone's depressed, if that's a personal choice. So if they're going to be a terrorist, they're going to be a terrorist. And I just think that it's something that everybody should think about if they are of a Christian sect.

@@ -214,8 +214,14 @@ I appreciate your call, sir. Memories are very short. We have very short memorie
 [00:32:59] Caller 4 (Kathy):  
 Hello, West. Hi.
 
+[00:33:00] Art Bell:  
+Yes, that's you, West.
+
+[00:33:01] Caller 4 (Kathy):  
+Hey, Art, this is Kathy over the mountain from you in Henderson.
+
 [00:33:04] Art Bell:  
-Yes, that's you, West. This is Kathy over the mountain from me in Henderson. Hi, Kathy.
+Hi, Kathy.
 
 [00:33:05] Caller 4 (Kathy):  
 Hi. This morning, I went with my husband, and he had a meeting, and I just waited in the car, and I was on Lake Mead and close to Water Street, about one block up, and I kept seeing all these jets, just, and I got out of the car and I stood there. I was there. I watched them for over an hour, and I had never seen anything like this. They were just so many jets flying, chemtrails, back and forth, like over Black Mountain, back and forth. Well, heading towards Pahrump.
