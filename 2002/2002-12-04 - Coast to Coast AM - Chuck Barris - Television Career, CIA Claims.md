@@ -125,13 +125,19 @@ Okay, so I have been afraid to talk about this because I knew he was a non-perso
 Keep going. Keep going.
 
 [00:07:11] Caller 1 (Paulette):  
-Mr. Lazar said, "I work out there." I said, "I said, well, what do you? I go, what do you do?" And he says, "I'm a rocket scientist." I said, "Yeah, and I've been visited by aliens." He says, "No, I really am." I said, "Well, no, I really have," which led us into my belief, the fact that I believed in ships in aliens and felt I had been contacted throughout my life myself.
+Mr. Lazar said, "I work out there." I said, I said, "Well, what do you-" I go, "What do you do?" And he says, "I'm a rocket scientist." I says, "Yeah, and I've been visited by aliens." He says, "No, I really am."
+
+[00:07:23] Art Bell:  
+Yes.
+
+[00:07:23] Caller 1 (Paulette):  
+I said, "Well, no, I really have," which led us into my belief, the fact that I believed in ships, in aliens, and felt I had been contacted throughout my life myself.
 
 [00:07:33] Art Bell:  
 Yes.
 
 [00:07:34] Caller 1 (Paulette):  
-Therefore, he proceeded. He said he could show me real ships and that they were working on recreating models that they had. I says, Yeah, right. He, I said, Prove it. What time you get off? Eleven. Okay. He and I then proceeded out hours out somewhere from his gate, and I really wasn't sure where I was. It was very dark. I thought I went to the left side of the road, which would have been the south, where the Nellis Air Force Base. In my mind,
+Therefore, he proceeded. He said he could show me real ships and that they were working on recreating models that they had. I says, "Yeah, right." He- I said, "Prove it. What time you get off?" "Eleven." "Okay." He and I then proceeded out hours out somewhere from his gate, and I really wasn't sure where I was. It was very dark. I thought I went to the left side of the road, which would have been the south, where the Nellis Air Force Base. In my mind,
 
 [00:08:06] Art Bell:  
 Do you normally get in cars and go to remote locations with people who say they've seen alien craft? Just a question.

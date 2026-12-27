@@ -127,7 +127,13 @@ And when they're talking about the United Flight 93 when they crashed that it's 
 Right.
 
 [00:30:20] Caller 3 (Maurice):  
-And I all of a sudden I captured a like a voice as they're doing, the two women are talking, and then the voice goes, "Well, it said something. Would you like me to play it?"
+And I, all of a sudden, I captured a, like a voice.
+
+[00:30:25] Art Bell:  
+Hmm.
+
+[00:30:26] Caller 3 (Maurice):  
+Um, as they're doing- the two women are talking, and then the voice goes- well, it said something. Would you like me to play it?
 
 [00:30:37] Art Bell:  
 Is it short?
@@ -151,7 +157,7 @@ Okay.
 Came from Dreamland, I guess.
 
 [00:30:48] Caller 3 (Maurice):  
-Yeah, sure, go ahead. Okay. Oops. Let's hear it. Oh, sorry. Okay. Oh, hey. Sorry about that.
+Mm-hmm. Oops. Oh, okay, sorry. Okay. Oh, hey. Sorry about that.
 
 [00:30:58] Unknown Speaker 1 (recording):  
 Right. And I listened to what we heard in the middle of our interview. Exact same sound. It was like.

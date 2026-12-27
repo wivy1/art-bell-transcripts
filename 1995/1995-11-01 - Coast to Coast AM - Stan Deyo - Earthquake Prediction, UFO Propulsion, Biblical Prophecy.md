@@ -2669,7 +2669,7 @@ Oh no, you're not. It is all over the wire services.
 Yeah, it is. It is. It absolutely is. And people choose not to believe these things, I guess, or don't want to hear them, and so they don't.
 
 [02:25:10] Stan Deyo:  
-Well, let me tell you something interesting about that. You and I read the press. I went over. I tied into Japan to their seismic services there and got the data as well. I called our guys in the United States Geological Service in Denver. I said, "Hey, look, guys, I'm on your instant alert system here for big earthquakes. How come I didn't get any notice of the? At this time, was 6,000 earthquakes that have occurred in Japan? I said, you know, there's nothing on my charts. Where is the data?"
+Well, let me tell you something interesting about that. You and I read the press. I went over. I tied into Japan to their seismic services there and got the data as well. I called our guys in the United States Geological Service in Denver. I said, "Hey, look, guys, I'm on your instant alert system here for big earthquakes. How come I didn't get any notice of the- at this time was 6,000 earthquakes that have occurred in Japan?" I said, "You know, there's nothing on my charts. Where is the data?"
 
 [02:25:38] Art Bell:  
 Right.

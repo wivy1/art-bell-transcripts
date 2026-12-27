@@ -1349,7 +1349,7 @@ Right. That is what blows me away too. Anyway, what she does see, and this is cr
 Mm-hmm.
 
 [01:44:07] Gary E. Schwartz:  
-So it turns out there's only one picture of a single large red flower with a stem. However, it was of a poinsettia, not of a rose. So, and that turned out that that poinsettia and rose was the red poinsettia was the picture that Susy drew for Henry. However, Linda couldn't believe that her father would pick a poinsettia. So he said, "Susy, he said, did my father ask you to draw a poinsettia?" Susy said, "No." So Linda said, "Well, what did he ask?" And Susy said, "Well, he asked me to draw a rose, which is what Laurie was seeing."
+So it turns out there's only one picture of a single large red flower with a stem. However, it was of a poinsettia, not of a rose. So, and that turned out that that poinsettia and rose was the red poinsettia was the picture that Susy drew for Henry. However, Linda couldn't believe that her father would pick a poinsettia. So he said, "Susy," she said, "did my father ask you to draw a poinsettia?" Susy said, "No." So Linda said, "Well, what did he ask?" And Susy said, "Well, he asked me to draw a rose, which is what Laurie was seeing."
 
 [01:44:44] Art Bell:  
 Huh.
