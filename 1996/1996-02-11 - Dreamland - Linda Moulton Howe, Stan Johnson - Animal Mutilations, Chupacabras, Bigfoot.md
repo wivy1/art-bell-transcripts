@@ -106,7 +106,7 @@ Y eran con curva.
 Yeah. And they were kind of curved. Yeah. The color, the color of it. Y el color de esas uñas, como.
 
 [00:05:35] Madelyne Tolentino Maldonado (recording):  
-Oh, puro. Eran gris puro.
+Oscura. Eran gris oscuro.
 
 [00:05:39] Unknown Speaker 1 (recording):  
 Gray, but very dark.
@@ -115,7 +115,79 @@ Gray, but very dark.
 Claro, también el plumaje.
 
 [00:05:42] Unknown Speaker 1 (recording):  
-When I started screaming, that's when my mother came out. Al principio. At the beginning. I thought it was a kangaroo. That the nose was kind of, the the face was kind of long, long face. Pero cuando I saw the back, I could see some feathers on the back that were laid down. And then I looked to see whether he had a tail, but he had no tail. So I thought that it was not a kangaroo. So he just went through the grass on the other side, and he hid itself on the grass.
+When I started screaming, that's when my mother came out.
+
+[00:05:45] Madelyne Tolentino Maldonado (recording):  
+Al principio.
+
+[00:05:47] Unknown Speaker 1 (recording):  
+At the beginning.
+
+[00:05:48] Madelyne Tolentino Maldonado (recording):  
+Yo pensé que era un canguro.
+
+[00:05:50] Unknown Speaker 1 (recording):  
+I thought it was a kangaroo.
+
+[00:05:52] Madelyne Tolentino Maldonado (recording):  
+Que la hocica es como larguita.
+
+[00:05:54] Unknown Speaker 1 (recording):  
+Because the nose was kind of, the face was kind of long, a long face.
+
+[00:05:59] Madelyne Tolentino Maldonado (recording):  
+Pero cuando lo chequeo por detrás,
+
+[00:06:01] Unknown Speaker 1 (recording):  
+But when I saw the back,
+
+[00:06:03] Madelyne Tolentino Maldonado (recording):  
+Le veo como un plumaje,
+
+[00:06:04] Unknown Speaker 1 (recording):  
+I could see some feather on the back
+
+[00:06:06] Madelyne Tolentino Maldonado (recording):  
+Acostadito como así.
+
+[00:06:07] Unknown Speaker 1 (recording):  
+That were laid down.
+
+[00:06:09] Madelyne Tolentino Maldonado (recording):  
+Y miré a ver si tenía rabo.
+
+[00:06:11] Unknown Speaker 1 (recording):  
+And then I looked to see whether he has a tail.
+
+[00:06:14] Madelyne Tolentino Maldonado (recording):  
+Pero no tenía na'.
+
+[00:06:14] Unknown Speaker 1 (recording):  
+But has no tail.
+
+[00:06:15] Madelyne Tolentino Maldonado (recording):  
+Entonces ahí yo pensé que no era un canguro.
+
+[00:06:17] Unknown Speaker 1 (recording):  
+Then I thought that it was not a kangaroo.
+
+[00:06:20] Madelyne Tolentino Maldonado (recording):  
+Entonces eso se metió hacia el pasto que hay en el solar yermo.
+
+[00:06:23] Unknown Speaker 1 (recording):  
+Then that thing just went through the grass on the other side,
+
+[00:06:26] Madelyne Tolentino Maldonado (recording):  
+Se escondió así, se tiró.
+
+[00:06:27] Unknown Speaker 1 (recording):  
+And he hid itself
+
+[00:06:29] Madelyne Tolentino Maldonado (recording):  
+Y lo que se veía era-
+
+[00:06:29] Unknown Speaker 1 (recording):  
+On the grass.
 
 [00:06:32] Linda Moulton Howe:  
 A month later, in September, a computer technician named Juan Murati was walking to his car at five o'clock in the afternoon when he was frightened by a different creature.
@@ -1697,16 +1769,46 @@ It is. You know, you're exactly right, and I have. We have looked long and hard 
 Yeah, I listen to your show so often, and it is. It has been rare that real solid information has been coming through. Hopefully, it's you know coming up somewhere. Someone's going to be able to articulate it. I almost started getting the feeling like that that if you wanted to, if you were a Sasquatch or someone involved with all that on the other on this side of the world dimension or whatever, if you wanted to have disinformation, maybe Stan would be a perfect way to do it because you know he would convince a lot of people that all this stuff is a bunch of hooey. Yeah, yeah. Whereas I don't really believe it at all. There's a bunch of hooey, but I mean, you'd have to really be able to articulate and communicate.
 
 [01:20:22] Art Bell:  
-No, I think there is something to this Sasquatch business, and I'm not going to give up.
+No, I think there is something to this Sasquatch business,
 
-[01:20:26] Caller 16:  
-I'm
+[01:20:24] Caller 16:  
+Yeah.
+
+[01:20:24] Art Bell:  
+And I'm not going to give up.
+
+[01:20:27] Caller 16:  
+Yeah. Watch out for the disinformation.
 
 [01:20:30] Art Bell:  
-Not going to give up.
+I'm not going to get discouraged. Somewhere out there, there really is somebody with some-
+
+[01:20:33] Caller 16:  
+Yeah.
+
+[01:20:34] Art Bell:  
+Good... You know, right now, there are scientists, believe it or not, testing what is purported to be patches of, I don't know-
+
+[01:20:43] Caller 16:  
+Fur.
+
+[01:20:43] Art Bell:  
+Fur?
+
+[01:20:44] Caller 16:  
+Yeah.
+
+[01:20:45] Art Bell:  
+Is that the right way to put it? Fur, hair, whatever.
+
+[01:20:47] Caller 16:  
+Yeah.
+
+[01:20:47] Art Bell:  
+And there have been a lot of sightings, and there are some photographs out there. I've got one right now, which is absolutely incredible. And so I think there is something to this. I just don't know where to go to find the person to-
 
 [01:21:00] Caller 16:  
-Does seem like that they do have some control over whether or not you can see them and find them. So that's part of the problem.
+So it does seem like that they do have some control over whether or not you can see them and find them. So that's part of the problem, huh?
 
 [01:21:06] Art Bell:  
 I know, and unfortunately, it gives some credence to what part of what at least Stan was trying to say-that they can come and go at will.
@@ -1868,7 +1970,7 @@ Thank you very, very much.
 Thank you. Bye.
 
 [01:29:31] Art Bell:  
-Art Bell and Stan Johnson. Art, it would seem to me that if any of it's true, then all of it's true. Many people leave their body, experience worlds that are far beyond the chicken muck that we live in. It all must be connected. If it's not connected, then none of it is true. Then we should all stop wasting time talking about it. Since I know that at least some of it is true-paranormal, E.T.s, astral projection, etc.-then I'm not so arrogant. presume I can make such sweeping determinations to try to identify what is and what is not. That's absolutely true, Dave. Wildcard line, you're on the air. Hello.
+Art Bell and Stan Johnson. Art, it would seem to me that if any of it's true, then all of it's true. Many people leave their body, experience worlds that are far beyond the chicken muck that we live in. It all must be connected. If it's not connected, then none of it is true. Then we should all stop wasting time talking about it. Since I know that at least some of it is true-paranormal, E.T.s, astral projection, etc.-then I'm not so arrogant presume I can make such sweeping determinations to try to identify what is and what is not. That's absolutely true, Dave. Wildcard line, you're on the air. Hello.
 
 [01:30:10] Caller 19:  
 Hello, Art.

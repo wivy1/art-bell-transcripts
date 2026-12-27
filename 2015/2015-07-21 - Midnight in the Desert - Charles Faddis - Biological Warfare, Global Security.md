@@ -821,10 +821,10 @@ Are. That is crazy. All right. Again, in the interest of time, we have wonderful
 No, I mean the short version is we do not have the human intelligence we need in the quantity and the quality we need. Doesn't mean we don't have great people. Doesn't mean we don't collect a lot of stuff. We don't collect enough. We don't collect the right stuff. And that's been true for a lot of years. And it's going to take a much more aggressive posture and changes in how we operate to do that. So, a lot of times, we are way too reliant on technical means for our collection.
 
 [01:39:52] Art Bell:  
-Why is human intelligence not in a better place? I mean, why
+Why is human intelligence not in a better place? I mean, why not?
 
 [01:39:59] Charles Faddis:  
-Not? Well, if you're going to go, if you know, we could talk about that for hours. But if you're going to go into an area that is radical Islamic controlled area, you're going to go up to the northwest frontier province. You're going to go an ISIS controlled area. If you're really talking about putting officers, our people, on the ground operating in those areas, then you're talking about very high risk operations. And the bottom line is, you're going to get people killed. You're going to get people captured.
+Well, if you're going to go, if you know, we could talk about that for hours. But if you're going to go into an area that is radical Islamic controlled area, you're going to go up to the northwest frontier province. You're going to go an ISIS controlled area. If you're really talking about putting officers, our people, on the ground operating in those areas, then you're talking about very high risk operations. And the bottom line is, you're going to get people killed. You're going to get people captured.
 
 [01:40:24] Art Bell:  
 Right.
@@ -1400,16 +1400,28 @@ Yes. First, I want to say welcome back, Art.
 Thank you.
 
 [02:29:47] Caller 18:  
-Charles, a question I wanted to bring up for you. I'm sort of I deal on the cyber side of things, and along with the information you were talking about with Russia, there had been a previous report. Granted, we all know how things on the internet are, but there was a previous report that had come out that prior to when Putin sent 80,000 troops into the Arctic, that the group CyberBerkut had intercepted a communication coming from the Equation Group out of Houston. That supposedly they had found out. Supposedly, the Equation Group was writing all of England's nuclear missile telemetries, and Putin had stated that those telemetries were all pointed at Russia. So his reaction to it was basically a show of force, moving troops into the Arctic. We also know that there's this back and forth between all of our cyber side, whether it's Equation Group, whether it's the Chinese and their PLA hackers, and so on. But then also Cyber Burkeut also released this past week that they had supposedly hacked one of John McCain's staffer's cell phones and posted a video showing a that the ISIS one of the ISIS executions were staged and showing it and it correlates with a arrest that had happened four months ago from a group called Final Solutions. I
+Charles, a question I wanted to bring up for you. I'm sort of I deal on the cyber side of things, and along with the information you were talking about with Russia, there had been a previous report. Granted, we all know how things on the internet are, but there was a previous report that had come out that prior to when Putin sent 80,000 troops into the Arctic, that the group CyberBerkut had intercepted a communication coming from the Equation Group out of Houston. That supposedly they had found out. Supposedly, the Equation Group was writing all of England's nuclear missile telemetries, and Putin had stated that those telemetries were all pointed at Russia. So his reaction to it was basically a show of force, moving troops into the Arctic. We also know that there's this back and forth between all of our cyber side, whether it's Equation Group, whether it's the Chinese and their PLA hackers, and so on. But then also Cyber Burkeut also released this past week that they had supposedly hacked one of John McCain's staffer's cell phones and posted a video showing a that the ISIS one of the ISIS executions were staged
+
+[02:31:14] Art Bell:  
+Mm.
+
+[02:31:14] Caller 18:  
+And showing it and it correlates with a arrest that had happened four months ago from a group called Final Solutions pr-
 
 [02:31:22] Art Bell:  
-Think. Is there any indication at all, Charles, that the videos being sent by ISIS are put up?
+I think. Is there any indication at all, Charles, that the videos being sent by ISIS are put up?
 
 [02:31:40] Charles Faddis:  
-No, not to my knowledge at all. In fact, very much to the contrary. We were talking before about news sources. There are a lot of news sources, smaller regional sites, that are producing a tremendous amount of coverage from inside ISIS-controlled territory and painting a very clear, graphic picture of what's going on. And no, not staged. I mean, what's what you see is as horrible as it really
+No, not to my knowledge at all. In fact, very much to the contrary. We were talking before about news sources. There are a lot of news sources, smaller regional sites, that are producing a tremendous amount of coverage from inside ISIS-controlled territory and painting a very clear, graphic picture of what's going on. And no, not staged.
+
+[02:32:05] Art Bell:  
+All right.
+
+[02:32:05] Charles Faddis:  
+I mean, what's- what you see is as horrible as it really is.
 
 [02:32:09] Art Bell:  
-Is. Okay, J W on Skype. Hello.
+Okay, J W on Skype. Hello.
 
 [02:32:13] Caller 19 (J W):  
 Hey, how are you doing, sir? Thank you for taking my call.

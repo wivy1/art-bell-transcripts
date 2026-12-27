@@ -2060,7 +2060,7 @@ No, not.
 Ah, no, no, no relation to the Bell Witch that you're talking about. West of the Rockies, you're on the air. Hello.
 
 [02:39:23] Caller 21 (Val):  
-Hi. All right. This is Val in Albuquerque.
+Hi, Art. This is Val in Albuquerque.
 
 [02:39:25] Art Bell:  
 Yes, sir.

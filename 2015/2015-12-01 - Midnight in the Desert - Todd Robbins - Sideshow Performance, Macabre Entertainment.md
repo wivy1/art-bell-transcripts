@@ -682,12 +682,18 @@ Okay. You can- you can hear the. There's the metal part, and here we go.
 Oh.
 
 [01:02:35] Todd Robbins:  
-Mhm. Mhm.
+Mhm.
 
-[01:02:53] Art Bell:  
+[01:02:41] Art Bell:  
+Ah.
+
+[01:02:46] Todd Robbins:  
+Mhm.
+
+[01:02:48] Art Bell:  
 Oh.
 
-[01:02:53] Todd Robbins:  
+[01:02:50] Todd Robbins:  
 Mhm. Oof! My favorite part.
 
 [01:02:57] Art Bell:  

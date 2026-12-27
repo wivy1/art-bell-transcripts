@@ -2023,9 +2023,9 @@ Okay, when I was nine years old, President Kennedy was killed. That's always a t
 Well, I don't know why I'm going to ask you this, but I'm going to ask you that you brought up politics. What do you think of the Donald?
 
 [02:10:10] Caller 18 (Scott):  
-I, oxygen is precious, and I'd rather not waste it.
+I, oxygen is precious, and I'd rather not waste any even talking about him.
 
-[02:10:13] Art Bell:  
+[02:10:16] Art Bell:  
 I guess that tells us.
 
 [02:10:28] Caller 18 (Scott):  

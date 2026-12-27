@@ -776,12 +776,36 @@ Like one second, Adam was looking at an apple with one bite in it. The next seco
 Well, first God had to make Eve, and when God made Eve, Adam said, "Whoa, man!" And that's how Eve got her name, woman.
 
 [00:52:46] Art Bell:  
-I wonder if he really said that.
+I wonder if he really said that. "Whoa, man!"
 
 [00:52:55] Mark Eastman:  
-Whoa. Well, yeah, the most beautiful naked woman standing there. I think Adam was impressed. So God had to make Eve, and then the story in the Bible is that they disobeyed God, and at that point, God may have introduced the entropy laws, which led ultimately to the decay in the DNA molecule. Now, as a physician, I treat the effects of the second law of thermodynamics all day, and if you think about the DNA molecule from an information point of view, the information scientists will tell you that information over time always degrades. The original tapes that the Beatles did in the 1960s, even though they've been stored in vaults, have developed informational errors, pop and click over time. Sure. The Dead Sea Scrolls, informationally intact in the beginning, have decayed tremendously. Records decay. CD-ROMs eventually will decay, and the DNA molecule, which is a physical, but it is an error. It carries an error correcting digital code. Over time, would it has indeed decayed, and so what we see over time is the DNA code. If you're God, and let's assume that there is a God, and that He's going to make a man and a woman. Well, we would, if God is omnipotent, we would assume that He would have made the code to be perfect, with no errors in the beginning. Over time, the entropy laws have introduced errors into.
+Well, you know, the most beautiful naked woman standing there. I think Adam was impressed. So God had to make Eve, and then the story in the Bible is that they disobeyed God, and at that point, God may have introduced the entropy laws, which led ultimately to the decay in the DNA molecule. Now, as a physician, I treat the effects of the second law of thermodynamics all day, and if you think about the DNA molecule from an information point of view, the information scientists will tell you that information over time always degrades. The original tapes that the Beatles did in the 1960s, even though they've been stored in vaults, have developed informational errors, pop and click over time.
+
+[00:53:42] Art Bell:  
+Sure.
+
+[00:53:42] Mark Eastman:  
+The Dead Sea Scrolls, informationally intact in the beginning, have decayed tremendously. Records decay. CD-ROMs eventually will decay, and the DNA molecule, which is a physical, but it is an error. It carries an error correcting digital code. Over time, would it has indeed decayed, and so what we see over time is the DNA code. If you're God, and let's assume that there is a God, and that He's going to make a man and a woman. Well, we would, if God is omnipotent, we would assume that He would have made the code to be perfect,
+
+[00:54:16] Art Bell:  
+Well, now, the-
+
+[00:54:16] Mark Eastman:  
+With no errors in the beginning.
+
+[00:54:18] Art Bell:  
+Okay, but-
+
+[00:54:18] Mark Eastman:  
+And over time, the entropy laws have introduced
 
 [00:54:20] Art Bell:  
+Yeah.
+
+[00:54:20] Mark Eastman:  
+Errors into the code.
+
+[00:54:21] Art Bell:  
 But there is another way to look at it, Doctor, and that is that the process of evolution itself causes adaptation of the genetic code to meet environmental requirements.
 
 [00:54:32] Mark Eastman:  
@@ -866,9 +890,9 @@ Listen, I understand. Hold on, we're at the bottom of the hour. Or as some wise 
 I've got Doctor Mark Eastman, and now coming up in a moment, Chuck Missler will join him. Haha. Good morning, everybody. Still cool in our desert where it should be hot. Wonder how it is where you are. The weather certainly is changing, isn't it? We'll talk to these two about that too.
 
 [01:02:38] Art Bell:  
-Now joining us, Chuck Missler. He received a congressional appointment to the United States Naval Academy at Annapolis, Maryland. Graduated with honors. Received his commission in the U.S. Air Force. By the time he completed his military obligations, he had become branch chief of the Air Force's Department of Guided Missiles. Ah, his civilian career began as a systems engineer at TRW, followed by a senior analyst position in a think tank research center for both the intelligence community and the Department of Defense. Meanwhile, he completed a master's degree in engineering at UCLA with additional postgraduate studies, including applied mathematics, advanced statistics, and informational sciences. Then was recruited by the Ford Motor Company into a senior management position. Left Ford to start his own company. Chuck, welcome to the program. I hope.
+Now joining us, Chuck Missler. He received a congressional appointment to the United States Naval Academy at Annapolis, Maryland. Graduated with honors. Received his commission in the U.S. Air Force. By the time he completed his military obligations, he had become branch chief of the Air Force's Department of Guided Missiles. Ah, his civilian career began as a systems engineer at TRW, followed by a senior analyst position in a think tank research center for both the intelligence community and the Department of Defense. Meanwhile, he completed a master's degree in engineering at UCLA with additional postgraduate studies, including applied mathematics, advanced statistics, and informational sciences. Then was recruited by the Ford Motor Company into a senior management position. Left Ford to start his own company.
 
-Served as a consultant to the board of Rockwell International for corporate acquisitions, has participated in over 100 new business ventures as a principal, strategic advisor, or turnaround specialist, during the past 30 years, he served on the board of directors of over a dozen public companies, was chairman, and chief executive officer of six of them. And here once again are my guests, Chuck Missler and Mark.
+Served as a consultant to the board of Rockwell International for corporate acquisitions, has participated in over 100 new business ventures as a principal, strategic advisor, or turnaround specialist, during the past 30 years, he served on the board of directors of over a dozen public companies, was chairman, and chief executive officer of six of them. And here once again are my guests, Chuck Missler and Mark. Chuck, welcome to the program. I hope.
 
 [01:04:07] Chuck Missler:  
 Oh, indeed, and I appreciate the opportunity, Art.
