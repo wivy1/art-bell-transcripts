@@ -2863,7 +2863,13 @@ No. As a matter of fact, they didn't. Because after that, you know, we moved, an
 All right. Well, I appreciate your stories, plural. East of the Rockies, you're on the air. Hello.
 
 [04:42:24] Caller 36 (John):  
-Yes. Hello. I'm calling from Tennessee. Tennessee. May I get my first name?
+Yes. Hello. I'm calling from Tennessee.
+
+[04:42:29] Art Bell:  
+Tennessee.
+
+[04:42:29] Caller 36 (John):  
+May I get my first name?
 
 [04:42:30] Art Bell:  
 Sure.
