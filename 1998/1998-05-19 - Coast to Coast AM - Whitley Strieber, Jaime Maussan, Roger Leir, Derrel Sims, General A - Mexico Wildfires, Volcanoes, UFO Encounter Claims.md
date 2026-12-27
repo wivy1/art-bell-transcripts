@@ -1902,7 +1902,7 @@ This is from the science fiction book club. It's about a novel that came out. I'
 Okay, go.
 
 [02:43:06] Caller 11:  
-It says, "All the bugs are dead, and we're next." Dust, a novel. When a host of plague organisms, flesh-eating mites, crop-rotting fungi, and poisonous red tides erupt all over the globe, the result is devastation and chaos. As a talk radio madman fans the flames of violence, small group of researchers to find a solution before the world crumbles to dust.
+It says, "All the bugs are dead, and we're next." Dust, a novel. When a host of plague organisms, flesh-eating mites, crop-rotting fungi, and poisonous red tides erupt all over the globe, the result is devastation and chaos. As a talk radio madman fans the flames of violence, it's up to a small group of researchers to find a solution before the world crumbles to dust.
 
 [02:43:34] Art Bell:  
 No kidding.

@@ -500,7 +500,7 @@ Probably of the order of fifty to one hundred thousand kilometers.
 And from that distance, under those conditions, from the equator, it would have been completely visible.
 
 [01:17:16] Tom Van Flandern:  
-It would have been. That's a good point. It would have been visible in binoculars, but there are two two possibilities that could enhance its view from its parent planet. Although, but binoculars would be sufficient. One is that you could have illuminated it so that when it was nighttime on Mars, something on our own moon to be visible from Earth.
+It would have been. That's a good point. It would have been visible in binoculars, but there are two two possibilities that could enhance its view from its parent planet. Although, but binoculars would be sufficient. One is that you could have illuminated it so that when it was nighttime on Mars- imagine us building something on our own moon to be visible from Earth.
 
 [01:17:41] Art Bell:  
 That's exactly what I was about to suggest. That one day we may in fact build something on the moon to be seen from Earth.

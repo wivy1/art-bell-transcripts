@@ -482,7 +482,7 @@ First of all, people who are into the we deserve it syndrome, it has nothing to 
 I listened and I heard that female officer, and I'll never forget that all my life. So I've heard that, Sergeant.
 
 [00:35:52] Ralph Sarchie:  
-Mm-hmm. I'm sure. It's just a terrible atrocity. I won't even consider this a tragedy. Attacks on innocent civilians and the loss of life is just so great that you can't really understand it. When I finally gotten down to Ground Zero, just the gravity of what I was seeing was something that I couldn't really fathom. I thought I was in a dream, basically.
+Mm-hmm. I'm sure. It's just a terrible atrocity. I won't even consider this a tragedy. It's an atrocity. The attacks on innocent civilians and the loss of life is just so great that you can't really understand it. When I finally gotten down to Ground Zero, just the gravity of what I was seeing was something that I couldn't really fathom. I thought I was in a dream, basically.
 
 [00:36:25] Art Bell:  
 Yeah.

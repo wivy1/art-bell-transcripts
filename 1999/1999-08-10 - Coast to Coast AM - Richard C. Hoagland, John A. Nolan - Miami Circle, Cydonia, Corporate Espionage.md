@@ -1325,7 +1325,13 @@ My guest is a spook, an ex-spook, an ex-military intelligence operative, John No
 Once again, John Nolan, and you were talking about a company. I think in Boston was it?
 
 [01:45:26] John A. Nolan:  
-Yeah, exactly. Art, we were talking about how a company might want to find the ways in which its adversaries are doing it dirt, and in this particular case, it was a foreign competitor that hired away its director of marketing, and he took with him the access codes to their dial-in customer service marketing lines, so they would find out who called in and said, "Hey, send one of your people over to buy an X or to sell me an X," and then he'd write that down and then send one of his guys over
+Yeah, exactly. Art, we were talking about how a company might want to find the ways in which its adversaries are doing it dirt, and in this particular case, it was a foreign competitor that hired away its director of marketing, and he took with him the access codes to their dial-in customer service marketing lines.
+
+[01:45:50] Art Bell:  
+Oh, brother.
+
+[01:45:50] John A. Nolan:  
+So they would find out who called in and said, "Hey, send one of your people over to buy an X or to sell me an X," and then he'd write that down and then send one of his guys over
 
 [01:46:02] Art Bell:  
 Ahead of him.
