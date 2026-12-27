@@ -1632,19 +1632,37 @@ There you are.
 The average American who lives in a major city is captured by about 200 video cameras a day.
 
 [02:22:15] Art Bell:  
-Yeah, I went to the Super Bowl down in Tampa. In Tampa, when I got out, it was like the next day or the next week. I can't remember now. Big news story. Everybody went to the Super Bowl. Had their face examined by a video camera, which sent the image to a computer, which looked for bad people.
+Yeah, I went to the Super Bowl-
+
+[02:22:18] Howard Rheingold:  
+Oh, yeah.
+
+[02:22:18] Art Bell:  
+Down in Tampa, in Tampa, and when I got out, it was like the next day or the next week. I can't remember now. Big news story. Everybody went to the Super Bowl had their face examined by a video camera, which sent the image to a computer, which looked for bad people.
 
 [02:22:32] Howard Rheingold:  
 Yeah.
 
 [02:22:33] Art Bell:  
-Or maybe people who were being sought for minor little felonies, or maybe people, you know, and they didn't exactly snap anybody up, but they were testing the system.
+Or maybe people who were being sought for minor little felonies,
+
+[02:22:37] Howard Rheingold:  
+Yeah.
+
+[02:22:37] Art Bell:  
+Or maybe people, you know, and they didn't exactly snap anybody up, but they were testing the system.
 
 [02:22:45] Howard Rheingold:  
-Okay, here's here is a smart mob forecast. You've got millions of people who wear these computers. Those these wearable computers, they're going to have cameras on them. You could have not only governments but private enterprises who would be able to contract with people to take a look at what they're seeing as they walk through the city. You might be able to reconstruct a conversation between two people, neither of which recorded the conversation, simply by the people who walk by. Yeah.
+Okay, here is, well, a smart mob forecast. You've got millions of people who wear these computers. Those- these wearable computers, they're going to have cameras on them.
 
-[02:23:21] Art Bell:  
-Well, I mean, what happens to the boss who's going to have an affair, you know, at 5:30 with his secretary in the back office?
+[02:22:57] Art Bell:  
+Mm-hmm.
+
+[02:22:58] Howard Rheingold:  
+You could have not only governments but private enterprises who would be able to contract with people to take a look at what they're seeing as they walk through the city. You might be able to reconstruct a conversation between two people, neither of which recorded the conversation, simply by the people who walk by.
+
+[02:23:20] Art Bell:  
+Yeah. Well, I mean, what happens to the boss who's going to have an affair, you know, at 5:30 with his secretary in the back office?
 
 [02:23:28] Howard Rheingold:  
 Well, you know, maybe they can do it in the back office, but they better not go out to a motel because the location of where their devices are is going to be tracked. Of course, we're seeing it was revealed that in England, a remarkable percentage of people had two telephones, one for their spouse and the other one for their lover, so that they don't call the wrong person at the wrong times. People will always find a way to work around these things. You may not know where the person is. You'll know where they put their device.

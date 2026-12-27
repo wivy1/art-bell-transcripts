@@ -395,13 +395,23 @@ I remember when I started doing a talk show long ago, and people used to make th
 [00:21:40] Rendlesham patrol recording:  
 150 feet or more from the initial, I should say, suspected impact point. Having a little difficulty, we can't get the Light-all to work. There seems to be some kind of mechanical problem. I'm going to send back another light. Meantime we're gonna take some readings with the Geiger counter and, uh, chase around the area a little bit. Wait for the Light-all to come back in. Six. Standing up for the security distress. That's marked one of the clients. Okay, we're now approaching the area within about 25, 30 feet. What kind of readings do we get? Anything? Just minor clicks. Minor clicks. You want me to go the left way after this? No. Reading impressions. There's one. Is that all the bigger they are? Well, there's one more well-defined. Security control. We're still getting clicks. Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three. Can we read that on the scale? Yes, sir, we're now on the .5 scale and we're reading about third, fourth increment. Over here we're still covered but it's safe here. Can you tell them to have a right-of-fall stance, ready? Getting security. Can you hear me? Sorry, just a little minor emergency. Have a right-of-fall? With care? Did he have station? Getting security. Nope. This one's dead. Let's go to the third one over here. Got it. I can hear them. Yes, now I'm getting some residual. I can read now. Yeah, the meter is definitely giving a little pulse. That's what I was going to say, let's go to the center of the area next and see what kind of reading we get out there. You're reading the clicks, I can't hear the clicks. Yes, sir. That about the center, Bruce? Yes. Okay, let's go to the center. Yes, I'm getting more. That's the best deflection of the needle I've seen yet.
 
-[00:23:57] Charles Halt (recording):  
+[00:23:42] Charles Halt (recording):  
 Okay, can you give me an estimation?
 
-We're on the .5 scale ... go farther. Okay, we'll go out toward the. Now it's picking up. This is out toward the number one indentation where we first got the strongest reading. It's similar to what we got last time. Cut it
+[00:23:43] Rendlesham patrol recording:  
+We're on the .5 scale. We're getting... At approximately 0125 hours, we're getting right at a half of a milli... this point. I haven't seen it go any higher. Let's go farther.
 
-[00:24:23] Rendlesham patrol recording:  
-Apart. This right now looks like an area here. Possibly it could be a blast. The thinner sound. Here, you got to take it. My fingers, buddy. You too. Up to what? Seven. What? Just jumped up to- It jumped up to seven tenths here. Seven tenths, right here in the center? Uh-huh. We found a small blast. What looks like a blasted or scruffed up area here. We're getting very positive reads. See, is that here in the center? Yes, it is. This is what we would assume would be the dead center.
+[00:24:14] Charles Halt (recording):  
+Okay, we'll go out toward the-
+
+[00:24:15] Rendlesham patrol recording:  
+Now it's picking up.
+
+[00:24:17] Charles Halt (recording):  
+This is out toward the number one indentation where we first got the strongest reading. Yeah, it's similar to what we got in the center.
+
+[00:24:29] Rendlesham patrol recording:  
+Cut it apart. This may be in the center. Looks like an area here. Possibly it could be a blast. The thinner sound. Here, you got to take it. My fingers, buddy. You too. Up to what? Seven. What? Just jumped up to- It jumped up to seven tenths here. Seven tenths, right here in the center? Uh-huh. We found a small blast. What looks like a blasted or scruffed up area here. We're getting very positive reads. See, is that here in the center? Yes, it is. This is what we would assume would be the dead center.
 
 [00:25:00] Monroe Nevels (recording):  
 Just picking up more as you go along the whole area here now.
@@ -460,7 +470,7 @@ This is strange. Here, tell me one look at the spots in the ground. Oops. Watch 
 Yeah. I see the first spot.
 
 [00:32:00] Rendlesham patrol recording:  
-Okay, that's what we call spot number three. Let's go to the back corner and get spot number one. Spot number one. Here's spot number one, right here. Spot number one, right here. You - let's go look at spot number two. Spot number two is right over here. Right here. See?
+Okay, that's what we call spot number three. Let's go to the back corner and get spot number one. Spot number one. Here's spot number one, right here. Spot number one, right here. You need some light? There it is, right there. Are you focused? Focused. Okay. ... spot number one through the starlight scope. Pick up a slight increase in light as I go over. Slight increase in light at spot number one. Let's go look at spot number two. Spot number two is right over here. Right here. See it?
 
 [00:32:38] Charles Halt (recording):  
 Okay, get focused on it. Tell me when. Okay.

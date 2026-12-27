@@ -1703,19 +1703,49 @@ Yes, but that's in a legal format right now. And my objective is to put them all
 All right, gentlemen, look, we've got to get to it. Let's tell them what's happening.
 
 [02:09:14] Richard C. Hoagland:  
-Well, well, in 1996, in the fall of '96, our you and I and our listening audience became aware that there were potential links between the NASA inquiry I have been conducting, right, relating to the Moon and Mars, and the fact that the emblem, the central emblem of the Apollo program, is the central figure, the giant of the Egyptian cosmology, I.e., Osiris, I.e. Orion, I.e. Apollo, and the Apollo patch itself. The insignia on that patch was Orion.
+Well, well, in 1996, in the fall of '96, our you and I and our listening audience became aware that there were potential links between the NASA inquiry I have been conducting.
+
+[02:09:30] Art Bell:  
+Right.
+
+[02:09:31] Richard C. Hoagland:  
+Relating to the Moon and Mars, and the fact that the emblem, the central emblem of the Apollo program, is the central figure, the giant of the Egyptian cosmology, I.e., Osiris, I.e. Orion, I.e. Apollo, and the Apollo patch itself. The insignia on that patch was Orion.
 
 [02:09:54] Art Bell:  
 Right. Been down this road, Richard. Let's get to it.
 
 [02:09:57] Richard C. Hoagland:  
-Furthermore, a key Egyptian, a gentleman named Farouk El Baz, turned out to not only have played a key role in the NASA Apollo program, but then went back to Egypt and served as a science advisor to then President. Anwar Sadat. Anwar Sadat.
+Furthermore, a key Egyptian, a gentleman named Farouk El Baz, turned out to not only have played a key role in the NASA Apollo program, but then went back to Egypt and served as a science advisor to then President-
 
-[02:10:16] Larry Hunter:  
+[02:10:14] Larry Hunter:  
+Anwar Sadat.
+
+[02:10:15] Richard C. Hoagland:  
+Anwar Sadat.
+
+[02:10:16] Art Bell:  
 Right.
 
 [02:10:16] Richard C. Hoagland:  
-And his brother now is some high minister. The Undersecretary for Foreign Affairs, directly to the President of Egypt. Hosni Mubarak. Right. So the El Baz family is extremely well connected, and as you know, we discovered that El Baz himself, when he came to the United States from Egypt by way of Germany, was directed to be hired by none other than the brother of Richard Milhouse Nixon by NASA to pick out the Apollo landing sites. So there's an extraordinary linkage, currently mysterious, between NASA, the Moon, Mars, and ancient Egypt. Indeed. So we used our computer. We used this extraordinary program Redshift, which you now have, Art.
+And his brother now is some high minister on the-
+
+[02:10:21] Larry Hunter:  
+He's the Undersecretary for Foreign Affairs, directly to the President of Egypt.
+
+[02:10:25] Richard C. Hoagland:  
+Hosni Mubarak.
+
+[02:10:27] Larry Hunter:  
+Right.
+
+[02:10:27] Richard C. Hoagland:  
+So the El Baz family is extremely well connected, and as you know, we discovered that El Baz himself, when he came to the United States from Egypt by way of Germany, was directed to be hired by none other than the brother of Richard Milhouse Nixon by NASA to pick out the Apollo landing sites. So there's an extraordinary linkage, currently mysterious, between NASA, the Moon, Mars, and ancient Egypt.
+
+[02:10:55] Art Bell:  
+Indeed.
+
+[02:10:56] Richard C. Hoagland:  
+So we used our computer. We used this extraordinary program Redshift, which you now have, Art.
 
 [02:11:02] Art Bell:  
 Yes.
