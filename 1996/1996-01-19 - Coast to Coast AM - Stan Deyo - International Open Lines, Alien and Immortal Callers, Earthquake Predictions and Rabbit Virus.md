@@ -2705,16 +2705,16 @@ We're right outside your area too.
 It figures. So's everything else.
 
 [02:28:53] Caller 21:  
-Your geo doesn't look very good either.
+Your Geo doesn't look very good either.
 
 [02:28:56] Art Bell:  
 Yeah. Well, you think you scare me with that? You don't scare me with that. Everybody's outside my area. I got things flying in the sky here that make you look like nothing.
 
 [02:29:04] Caller 21:  
-We could increase your efficiency on your geo.
+We could increase your efficiency on your Geo.
 
 [02:29:08] Art Bell:  
-You can increase the efficiency on my geo?
+You can increase the efficiency on my Geo?
 
 [02:29:10] Caller 21:  
 Yes.

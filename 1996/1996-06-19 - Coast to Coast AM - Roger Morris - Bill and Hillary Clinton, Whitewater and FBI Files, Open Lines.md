@@ -1931,10 +1931,10 @@ And you took it personally.
 Yeah, I remember.
 
 [02:07:55] Caller 28:  
-Yeah, I got to apologize. It wasn't meant as a cut on your geo.
+Yeah, I got to apologize. It wasn't meant as a cut on your Geo.
 
 [02:07:58] Art Bell:  
-Well, people just are relentless with me about my geos. I love geos. I don't care what anybody says.
+Well, people just are relentless with me about my Geos. I love Geos. I don't care what anybody says.
 
 [02:08:06] Caller 28:  
 Yeah, nothing wrong with saving a bunch of money on gas, is there?
