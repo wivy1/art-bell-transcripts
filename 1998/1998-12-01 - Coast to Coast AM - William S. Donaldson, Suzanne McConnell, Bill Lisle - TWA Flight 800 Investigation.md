@@ -77,7 +77,7 @@ I'm located in Lindenhurst, Long Island.
 Lindenhurst, Long Island. All right. You apparently were a mate on a commercial fishing boat of some kind?
 
 [00:02:21] Bill Lisle:  
-Yes, I was first mate on a charter boat fishing for blue fish about 6 miles off the beach.
+Yes, I was first mate on a charter boat fishing for bluefish about 6 miles off the beach.
 
 [00:02:29] Art Bell:  
 On that night?
@@ -95,7 +95,7 @@ Well, everything is correct. What I saw was after it got up into the cloud cover
 Right, let's back up. What were you able to see at ground level? What did you see from ground level, from the ocean where you were?
 
 [00:03:16] Bill Lisle:  
-Well we were heading west and I was standing right on the stern of the boat because we were trolling what they call, blue fish, and I was watching the two lines running out the back of the boat. And all of a sudden I saw this large orange and red thing just take off from the surface of the ocean south east of me.
+Well we were heading west and I was standing right on the stern of the boat because we were trolling what they call, bluefish, and I was watching the two lines running out the back of the boat. And all of a sudden I saw this large orange and red thing just take off from the surface of the ocean south east of me.
 
 [00:03:42] Art Bell:  
 Could you, is there any way, I know it's difficult to estimate distance but how far would you say this launch was from your?

@@ -1217,7 +1217,7 @@ You know, actually, we are, and that in fact, this is one of the voices where it
 Oh, isn't that interesting? All right, and what do we have?
 
 [01:25:17] Brendan Cook:  
-All right, well, this voice it was recorded by Barbara, and in it you'll hear GIS member Barry saying Little Bear, and then he says No, Big Bear, and then after you'll hear a woman's voice saying "Uh-uh, Big Barry."
+All right, well, this voice it was recorded by Barbara, and in it you'll hear GIS member Barry saying "Little Bear," and then he says, "No, Big Bear," and then after you'll hear a woman's voice saying "Uh-uh, Big Barry."
 
 [01:25:31] Art Bell:  
 Really?
