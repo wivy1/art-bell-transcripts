@@ -143,7 +143,7 @@ Yes, that's right. Well, this increase in the debt ceiling, okay?
 Yes.
 
 [00:11:27] Andrew Gause:  
-If it would have just been proposed straight and clean, an increase in the debt ceiling to five and a half trillion, I think that would have been enough to set the world on its ear. They would have just raised their eyebrow at that. So by going through these machinations, we're able to wind up in that location with a debt ceiling increase of $500 billion, and no one is any more concerned. As a matter of fact, most people are breathing a sigh of relief that we're going to come to an agreement.
+If it would have just been proposed straight and clean, an increase in the debt ceiling to 5.5 trillion, I think that would have been enough to set the world on its ear. They would have just raised their eyebrow at that. So by going through these machinations, we're able to wind up in that location with a debt ceiling increase of $500 billion, and no one is any more concerned. As a matter of fact, most people are breathing a sigh of relief that we're going to come to an agreement.
 
 [00:11:54] Art Bell:  
 Well, isn't it a pay me now or pay me later thing? In other words, yeah, sure, we're going to raise the debt ceiling, and that'll put it off a while longer, assuming people go out and buy the bonds.
@@ -1262,7 +1262,7 @@ Yeah, default. Yeah,
 We're a deadbeat nation. They can put a trade embargo on us to prevent us from exporting our products overseas, or if any products do get through, they can seize whatever moneys are due. So, the actions that the UN can take regarding sanctions, especially now that this WTO thing has gone through and the NAFTA and GATT, you know, we are just another member state. And if we fall into a rough position, don't expect the same treatment that we gave. You know, okay, well, don't worry about it, Germany. We're going to forgive your fifty billion in debt. Or don't worry about it, Israel. You know, you don't owe us any more money. We as the United States will not be treated with such kid gloves. We will be treated with the respect that a deadbeat deserves,
 
 [01:19:56] Art Bell:  
-I guess I've always known that in my heart. We forgive debt left and right, seven billion to Egypt, and the list is long indeed.
+I guess I've always known that in my heart. We forgive debt left and right, 7 billion to Egypt, and the list is long indeed.
 
 [01:20:05] Andrew Gause:  
 It is.

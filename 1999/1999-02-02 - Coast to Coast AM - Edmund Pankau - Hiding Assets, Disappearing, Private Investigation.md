@@ -952,7 +952,7 @@ Exactly.
 Assuming Social Security holds up, what's average? About $600 or $700 a month.
 
 [01:01:41] Edmund Pankau:  
-Well, even if it's a thousand, that will not pay your rent and utilities and leave you enough for food.
+Well, even if it's 1,000, that will not pay your rent and utilities and leave you enough for food.
 
 [01:01:47] Art Bell:  
 That's right.

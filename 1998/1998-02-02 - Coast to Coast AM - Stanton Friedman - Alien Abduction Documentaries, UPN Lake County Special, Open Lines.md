@@ -1454,13 +1454,13 @@ Well, yes and no. I worry. I wrote a long, a full page of criticism to Steve Bas
 Which is on hold right now because of all the other Washington news.
 
 [02:14:15] Stanton Friedman:  
-Yeah, I would hope so. Thousands of pictures of extraterrestrial stuff. Well, certainly there are thousands of pictures around, but how much of it has been vouched for, certified, evaluated? How many of the witnesses that they're talking about have been vetted, or are we dealing with wannabes, people with their 15 minutes of joy? And how much of what they say can be verified, validated? The debunkers will just eat up. You made claims that are not substantiable. What does it mean? Who does the vetting? You know, and what powers do you have? And that's where you know we need a 10 star technology. But certainly, when we look at what has he spent forty million? I've heard different numbers this week.
+Yeah, I would hope so. Thousands of pictures of extraterrestrial stuff. Well, certainly there are thousands of pictures around, but how much of it has been vouched for, certified, evaluated? How many of the witnesses that they're talking about have been vetted, or are we dealing with wannabes, people with their 15 minutes of joy? And how much of what they say can be verified, validated? The debunkers will just eat up. You made claims that are not substantiable. What does it mean? Who does the vetting? You know, and what powers do you have? And that's where you know we need a 10 star technology. But certainly, when we look at what has he spent 40 million? I've heard different numbers this week.
 
 [02:15:02] Art Bell:  
 About that, yes,
 
 [02:15:03] Stanton Friedman:  
-Some number like that. Let's say five million would do it nicely on the UFO scene. But it's a question of paying attention. Look at that CIA story that came out early last year. The Air Force says that... '60s were super secret reconnaissance aircraft. That's balderdash. Doctor Maccabee has looked at the statistics. There was no increase when they started flying U-2s, and it was not a big airplane. Even the SR-71 isn't huge. If you're flying over 60,000 feet, what's anybody going to see that's going to excite them? A little dot in the sky. I've never heard of a U-2 making right angle turns.
+Some number like that. Let's say 5 million would do it nicely on the UFO scene. But it's a question of paying attention. Look at that CIA story that came out early last year. The Air Force says that... '60s were super secret reconnaissance aircraft. That's balderdash. Doctor Maccabee has looked at the statistics. There was no increase when they started flying U-2s, and it was not a big airplane. Even the SR-71 isn't huge. If you're flying over 60,000 feet, what's anybody going to see that's going to excite them? A little dot in the sky. I've never heard of a U-2 making right angle turns.
 
 [02:15:43] Art Bell:  
 Nor have I.

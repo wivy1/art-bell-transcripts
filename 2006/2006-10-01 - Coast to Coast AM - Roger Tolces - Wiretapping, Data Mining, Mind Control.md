@@ -776,7 +776,7 @@ I don't know. I really don't know. We did in the case of the England event that 
 That's true.
 
 [01:31:43] Roger Tolces:  
-Liners. So it seems to me that if they do these days, they're so desperate for some positive showing that all these billions spent. I mean, we haven't even talked about what's really happening with the economy. I mean, not only is the war consuming about three billion a day, but just think about what the costs are to secure America as we move billions and billions more into debt. The whole war is on borrowed money, and so is this beef up. So,
+Liners. So it seems to me that if they do these days, they're so desperate for some positive showing that all these billions spent. I mean, we haven't even talked about what's really happening with the economy. I mean, not only is the war consuming about 3 billion a day, but just think about what the costs are to secure America as we move billions and billions more into debt. The whole war is on borrowed money, and so is this beef up. So,
 
 [01:32:13] Art Bell:  
 Actually, I'm glad you mentioned the thing in England, Roger. Do you know how they got onto that offhand?

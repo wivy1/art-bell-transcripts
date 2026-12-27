@@ -1850,7 +1850,7 @@ I'll do it during the next break. Is that okay?
 That's great.
 
 [02:32:44] David Livingston:  
-All right. Can I give a little bit broader perspective because now it's not just NASA. So taxpayers around the world are spending $25 billion for their government space activity. Half of that, about fourteen and a half billion, is the NASA budget, but it would take about four to six billion, you know, less than half of the NASA budget, to pay for the R&D of a fully reusable RLV, and that would start a new industry that would eventually grow to the size of the aviation industry.
+All right. Can I give a little bit broader perspective because now it's not just NASA. So taxpayers around the world are spending $25 billion for their government space activity. Half of that, about 14.5 billion, is the NASA budget, but it would take about 4 to 6 billion, you know, less than half of the NASA budget, to pay for the R&D of a fully reusable RLV, and that would start a new industry that would eventually grow to the size of the aviation industry.
 
 [02:33:15] Richard C. Hoagland:  
 Now, an RLV is a reusable launch vehicle.
@@ -1862,7 +1862,7 @@ Right.
 Now, the government space is an expendable launch vehicle.
 
 [02:33:21] David Livingston:  
-Right. And see, the government space agencies; these include NASA, the European Space Agency, and NASDA in Japan. They spend nothing, zero zilch, to bring this about. Yet the activities they spend money on don't have any economic value. So if you're looking at a private business spending the NASA budget of fourteen and a half billion or the worldwide budget of twenty five billion, they have to create a sales revenue equal to that, roughly. They have to earn a profit and to repay their investment with interest, or they go out of business.
+Right. And see, the government space agencies; these include NASA, the European Space Agency, and NASDA in Japan. They spend nothing, zero zilch, to bring this about. Yet the activities they spend money on don't have any economic value. So if you're looking at a private business spending the NASA budget of 14.5 billion or the worldwide budget of 25 billion, they have to create a sales revenue equal to that, roughly. They have to earn a profit and to repay their investment with interest, or they go out of business.
 
 [02:33:54] Art Bell:  
 Sure.

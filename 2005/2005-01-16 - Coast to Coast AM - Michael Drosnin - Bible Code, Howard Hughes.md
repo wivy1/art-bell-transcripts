@@ -1328,7 +1328,7 @@ Well, it's you have to, of course, think of it two ways in the terms of then and
 Well, in today's dollars,
 
 [02:03:14] Michael Drosnin:  
-Howard Hughes became- In 1968, Fortune magazine declared him the first American billionaire. They said he had $1.3 billion. Now, later, when a small part of his empire was sold to General Motors, it was sold for five billion. So you can see that, of course, if you think of it, and that was like 10 years ago. So if you think of it now in today's terms,
+Howard Hughes became- In 1968, Fortune magazine declared him the first American billionaire. They said he had $1.3 billion. Now, later, when a small part of his empire was sold to General Motors, it was sold for 5 billion. So you can see that, of course, if you think of it, and that was like 10 years ago. So if you think of it now in today's terms,
 
 [02:03:47] Art Bell:  
 Yes.

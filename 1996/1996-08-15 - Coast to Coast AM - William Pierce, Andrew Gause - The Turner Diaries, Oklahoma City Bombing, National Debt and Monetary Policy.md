@@ -902,7 +902,7 @@ Yes, that's right. Well, this increase in the debt ceiling, okay?
 Yes.
 
 [01:31:51] Andrew Gause:  
-If it would have just been proposed straight and clean, an increase in the debt ceiling to five and a half trillion, I think that would have been enough to set the world on its ear. They would have just raised their eyebrow at that. So by going through these machinations, we're able to wind up in that location with a debt ceiling increase of $500 billion, and no one is any more concerned. As a matter of fact, most people are breathing a sigh of relief that we're going to come to an agreement.
+If it would have just been proposed straight and clean, an increase in the debt ceiling to 5.5 trillion, I think that would have been enough to set the world on its ear. They would have just raised their eyebrow at that. So by going through these machinations, we're able to wind up in that location with a debt ceiling increase of $500 billion, and no one is any more concerned. As a matter of fact, most people are breathing a sigh of relief that we're going to come to an agreement.
 
 [01:32:19] Art Bell:  
 Well, isn't it a pay me now or pay me later thing? In other words, yeah, sure, we're going to raise the debt ceiling, and that'll put it off a while longer, assuming people go out and buy the bonds.
@@ -1745,7 +1745,7 @@ And it's not a pretty sight, you know. A default would be unprecedented. It woul
 All right. Since we're back to that, let me ask you this: It's not going to be a clean ceiling hike. Anything but. I suspect the Republicans are going to. At least it certainly looks like they're going to attach all kinds of conditions.
 
 [02:27:46] Andrew Gause:  
-Well, sure, but even if you look at the Republican plan, even the Republican plan calls for creating another eight hundred billion in debt.
+Well, sure, but even if you look at the Republican plan, even the Republican plan calls for creating another 800 billion in debt.
 
 [02:27:54] Art Bell:  
 Correct. Correct. Correct.

@@ -89,7 +89,7 @@ Well, that's how we got in trouble in '29, isn't it?
 That's right, and that's how we're going to get in trouble again. I think when the truth be known, the mutual funds that most people think are holding their stock are in fact holding their stock on margin. And when the truth comes out that this money has already been lost and there's no recouping it, I think most investors will panic and try to withdraw the rest of their money from the markets.
 
 [00:15:17] Art Bell:  
-What left the market yesterday in terms of money? About a half trillion.
+What left the market yesterday in terms of money? About 0.5 trillion.
 
 [00:15:20] Andrew Gause:  
 Yeah. If you look at the flows for the last 14 weeks, now I'm not a stock market expert. I'm an expert in currency and finance. But if you look at the last 14 weeks, you've been averaging about $7.1 billion a week in money coming into the stock market. Last week it was a negative $100 million, and I'm sure that now the flow of funds will reverse and you'll start seeing anywhere from $4 to $7 billion a week going out of the market, averaged, of course, over the next 14 or 15 weeks.
@@ -104,7 +104,7 @@ Going into M2, Art. That's why I'm so big on inflation. I think inflation is goi
 Oh, wait a minute. M2.
 
 [00:16:01] Andrew Gause:  
-M2. All checking accounts. It's interesting. The phenomenon today. People were jumping out of their stocks and going into three-month treasury bills, six-month treasury bills, money market funds, cash equivalents, and that's M2. That's the portion of the money supply that is all of the money in checking accounts and mutual funds, money market funds, things like that. Okay. It does not include bonds. And so what it means is that it's ready money, ready to purchase goods and services right now, or before yesterday, that number was at 4.7 trillion. I think we'll end the week over five trillion, and probably by the end of next week we'll be at five and a half trillion as all of this money rushes out of the stock market and into M2.
+M2. All checking accounts. It's interesting. The phenomenon today. People were jumping out of their stocks and going into three-month treasury bills, six-month treasury bills, money market funds, cash equivalents, and that's M2. That's the portion of the money supply that is all of the money in checking accounts and mutual funds, money market funds, things like that. Okay. It does not include bonds. And so what it means is that it's ready money, ready to purchase goods and services right now, or before yesterday, that number was at 4.7 trillion. I think we'll end the week over 5 trillion, and probably by the end of next week we'll be at 5.5 trillion as all of this money rushes out of the stock market and into M2.
 
 [00:16:43] Art Bell:  
 Well, before today, what was the shape of the market? I viewed it as oversold, and I thought that any little excuse, whether it was inflation, some new comment by Mr. Greenspan, whatever it would be, any little thing would trip it and start it.
@@ -380,13 +380,13 @@ $1 billion a day. I got that figure from Ernest Hollings.
 How much?
 
 [00:44:59] Andrew Gause:  
-A billion a day.
+1 billion a day.
 
 [00:45:01] Art Bell:  
 $1 billion a day.
 
 [00:45:02] Andrew Gause:  
-That's right. One of the day. It's at. Let's see. I got the figure today: five trillion three hundred and eighty-five billion. Now, for those of you counting, that means we're fifteen billion away from hitting our debt ceiling again. So it's still the same old bag that we were talking about a year ago. It's just another five hundred billion higher.
+That's right. One of the day. It's at. Let's see. I got the figure today: five trillion three hundred and eighty-five billion. Now, for those of you counting, that means we're fifteen billion away from hitting our debt ceiling again. So it's still the same old bag that we were talking about a year ago. It's just another 500 billion higher.
 
 [00:45:22] Art Bell:  
 All right. Here's a question for you, Art. I'm confused. I'd like some clarification. Mr. Gause said the specialists are tapped out of liquidity, so they could not continue picking up the stock that sellers were up unloading. I think Andrew said the Fed is basically creating money to provide liquidity to buy excess stock from the specialists. Question: Does that mean the Fed will own significant equity positions in many of our nation's companies? Who exactly will own all the stock that is being bought as the prices plummet? And is this a healthy situation? Will it place control of many of our nation's corporations in the hands of the Fed insiders? Is this a major transfer of wealth from everyday Americans to an elite few? What's going on?

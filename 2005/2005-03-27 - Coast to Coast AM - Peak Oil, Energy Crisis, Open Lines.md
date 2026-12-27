@@ -2855,7 +2855,7 @@ My name is Brian. I'm in Glasford, Illinois, which is near Peoria.
 Yes, Brian. Not a lot of time here.
 
 [02:52:16] Caller 36 (Brian):  
-Okay. My biggest point is that had we spent the three hundred billion that we spent on the war in Iraq, had we spent that on developing alternative fuels, we would have solved our problem.
+Okay. My biggest point is that had we spent the 300 billion that we spent on the war in Iraq, had we spent that on developing alternative fuels, we would have solved our problem.
 
 [02:52:29] Art Bell:  
 I wonder if that's true. I mean, I wonder if just throwing money at something, even $300 billion, whether it can make it happen. You think?

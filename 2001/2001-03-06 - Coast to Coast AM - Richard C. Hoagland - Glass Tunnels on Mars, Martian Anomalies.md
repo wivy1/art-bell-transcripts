@@ -736,7 +736,7 @@ Yes, you notice in Seattle the whole FEMA program,
 Yeah,
 
 [00:41:05] Richard C. Hoagland:  
-Which saved a lot of people's lives, are slashing a measly $25 million, but they want us to reserve a trillion for contingencies and he's been very vague about what he means by that. If you were going to... as again, this time-release aspirin drip-drip model that I keep coming back to... if there is a game plan here, à la Brookings, let's go to good old Brookings, okay?
+Which saved a lot of people's lives, are slashing a measly $25 million, but they want us to reserve 1 trillion for contingencies and he's been very vague about what he means by that. If you were going to... as again, this time-release aspirin drip-drip model that I keep coming back to... if there is a game plan here, à la Brookings, let's go to good old Brookings, okay?
 
 [00:41:30] Art Bell:  
 May I ask a question just before you go to Brookings? Because we talked about that. I want to talk about Brookings, but I have a question for you, Richard. If we made a decision, a Kennedy-esque type decision today to go to Mars,

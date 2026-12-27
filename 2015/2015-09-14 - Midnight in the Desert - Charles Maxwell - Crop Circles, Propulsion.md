@@ -497,7 +497,7 @@ We had to shut down, and so for me now, you know, I stay in touch with Nikola. W
 What do you think you spent so far, or entirely?
 
 [00:55:51] Charles Maxwell:  
-Tell you what I spent on the R and D project. We spent about a hundred and fifty thousand.
+Tell you what I spent on the R and D project. We spent about 150,000.
 
 [00:55:57] Art Bell:  
 Good Lord,
