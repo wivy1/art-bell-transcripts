@@ -1303,7 +1303,13 @@ Dig up somebody either in NASA or outside of NASA, who really knows what the hel
 Right.
 
 [02:04:34] Art Bell:  
-Have them get hold of Lisa Lyon, my producer, and have them scheduled to be on a weekend with me, one of the weekend days. I really want to understand technically how this is going to work, how safe it's going to be, and how much it's going to mean. And that's the way we can sell this, Howard. So find me somebody.
+Have them get hold of Lisa Lyon, my producer, and have them scheduled to be on a weekend with me, one of the weekend days. I really want to understand technically how this is going to work, how safe it's going to be, and how much it's going to mean. And that's the way we can sell this, Howard. So-
+
+[02:04:52] Howard Bloom:  
+Excellent.
+
+[02:04:53] Art Bell:  
+Find me somebody.
 
 [02:04:54] Howard Bloom:  
 I will.
@@ -1362,8 +1368,14 @@ So much for-
 [02:05:41] Caller 9 (Gary):  
 Well, I'm glad I'm not in Washington right now.
 
+[02:05:43] Howard Bloom:  
+Yeah.
+
 [02:05:43] Art Bell:  
-Yeah. So okay, back to you, Gary.
+Yeah.
+
+[02:05:44] Howard Bloom:  
+So okay, back to you, Gary.
 
 [02:05:47] Caller 9 (Gary):  
 You were talking about the potential of tactical nuclear strikes against American aircraft carriers.
