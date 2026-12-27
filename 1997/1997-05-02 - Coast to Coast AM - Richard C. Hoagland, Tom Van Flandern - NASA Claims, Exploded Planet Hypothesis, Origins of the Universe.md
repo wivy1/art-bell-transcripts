@@ -535,7 +535,7 @@ Right?
 Watching pictures come in live from Mathilde. This is the identical technology CCD cameras and downlinks and X band transmission and all that that is being used on Pathfinder and is being used on Galileo and is being used on Global Surveyor. In other words, it's the state of the art. If they could admit they're going to give us live pictures of Mathilde, why can't they give us live pictures of everything else? Answer: Because they don't expect anybody to be waving from Mathilde.
 
 [00:55:57] Art Bell:  
-All right, all right, gentlemen, hold on. When we come back, we are going to delve into this a little further. Since STS 48 and some of the absolutely incredible photographs that came back, that people are still arguing about, and now some latter ones. I asked them about STS 80 or 82. I can't recall which it was, and they said, "Well, we didn't know anything about that." But we got into quite a discussion about whether or not shuttle video, either inside or outside, is delayed. And so we're going to talk about that when we come back because I think we have a yet another area of disagreement. From the high desert, this is CBC.
+All right, all right, gentlemen, hold on. When we come back, we are going to delve into this a little further. Since STS-48 and some of the absolutely incredible photographs that came back, that people are still arguing about, and now some latter ones. I asked them about STS-80 or 82. I can't recall which it was, and they said, "Well, we didn't know anything about that." But we got into quite a discussion about whether or not shuttle video, either inside or outside, is delayed. And so we're going to talk about that when we come back because I think we have a yet another area of disagreement. From the high desert, this is CBC.
 
 [00:56:35] Art Bell (recording):  
 CBC, Chancellor Broadcasting Company. For the strange and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas: is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. Right here on Dreamland.
@@ -595,7 +595,7 @@ Yes, sir. Please.
 [01:02:22] Richard C. Hoagland:  
 In the STS-48 video shot in Australia in September of '91, you're looking toward the horizon, which is roughly 2,000 miles away, and there appear to be at dawn, as the spacecraft is coming up on sunrise, a series of objects in the field of view, looking out the rear window of a station wagon. The shuttle is flying backward, so you're looking behind. And on that distant horizon, which is still in darkness, a bunch of interesting dots of light appear. One of which appears above the horizon, moves to the left, and then there's a flash of light on the screen. Actually, it's a double and that object and a bunch of others go in another direction. 
 
-The NASA explanation for that STS 48 video, which was downlinked live from the shuttle via NASA Select TV that night in September of '91, is that the flash of light is thruster firing, and the reaction of the particles in the field of view is the reaction to little tiny flecks of ice and dust and crud being swept up in the gas entrainment of an expanding cloud of vapor from the thruster. On this new video, what is so striking is that there are no, until the very end, flashes of light, and the objects appearing in the field of view not only move into and then stop and hover and change attitude and motion, but they absolutely fundamentally 1,000%
+The NASA explanation for that STS-48 video, which was downlinked live from the shuttle via NASA Select TV that night in September of '91, is that the flash of light is thruster firing, and the reaction of the particles in the field of view is the reaction to little tiny flecks of ice and dust and crud being swept up in the gas entrainment of an expanding cloud of vapor from the thruster. On this new video, what is so striking is that there are no, until the very end, flashes of light, and the objects appearing in the field of view not only move into and then stop and hover and change attitude and motion, but they absolutely fundamentally 1,000%
 
 [01:03:55] Art Bell:  
 Violate.
@@ -606,19 +606,19 @@ Right. Let me stop you there and see if I understand. In STS-48, the argument is
 No, it would have been the puff of gas from the thrusters, basically.
 
 [01:04:21] Art Bell:  
-Yeah, but but Richard, objects once in motion in a certain direction in space should continue in that direction. Yes, right. And if they don't, then you have to account for it by saying, "Well, the shuttle itself moved, and so our view of that object changed." Which I think is what Tom was suggesting was occurring with STS forty eight. Correct, Tom?
+Yeah, but but Richard, objects once in motion in a certain direction in space should continue in that direction. Yes, right. And if they don't, then you have to account for it by saying, "Well, the shuttle itself moved, and so our view of that object changed." Which I think is what Tom was suggesting was occurring with STS-48. Correct, Tom?
 
 [01:04:43] Tom Van Flandern:  
 Yes, that's that is what one of the explanations put forward.
 
 [01:04:49] Art Bell:  
-Okay, then in STS eighty, Richard, you're suggesting-
+Okay, then in STS-80, Richard, you're suggesting-
 
 [01:04:51] Richard C. Hoagland:  
 Well, let me-
 
 [01:04:52] Richard C. Hoagland:  
-No, no, the conventional explanation. I think there's a confusion in terms. For NASA's claim is, see in the STS forty eight footage, the tiny particles, relatively close to the shuttle and the camera, that are in sunlight as the shuttle is coming and are very bright. They're tiny; you can't resolve them as objects, but they're brilliantly lit, so they appear as bright little points of light, diamond points of light against the background darkness. The thruster fires, the expanding wave of gases in the vacuum from the thruster firing accelerates them.
+No, no, the conventional explanation. I think there's a confusion in terms. For NASA's claim is, see in the STS-48 footage, the tiny particles, relatively close to the shuttle and the camera, that are in sunlight as the shuttle is coming and are very bright. They're tiny; you can't resolve them as objects, but they're brilliantly lit, so they appear as bright little points of light, diamond points of light against the background darkness. The thruster fires, the expanding wave of gases in the vacuum from the thruster firing accelerates them.
 
 [01:05:27] Art Bell:  
 Right.
@@ -820,7 +820,7 @@ Because I call certain people in Houston and I have them provide you the absolut
 Is that an intentional digital one-minute delay? Kind of like the delay I have here, so I can save my career if somebody says it allows them.
 
 [01:14:33] Richard C. Hoagland:  
-It and it it can be overridden. And what's interesting is apparently the night in December last year when the STS 80 footage came down, somebody made a conscious decision to show that outside sequence live.
+It and it it can be overridden. And what's interesting is apparently the night in December last year when the STS-80 footage came down, somebody made a conscious decision to show that outside sequence live.
 
 [01:14:46] Art Bell:  
 All right, hold it right there. I was going to ask about that. If it was delayed, in other words, why did we ever get to see?
@@ -1326,7 +1326,7 @@ Of this planet.
 All right, we're getting close to the top of the hour here.
 
 [01:49:00] Richard C. Hoagland:  
-Oddly enough, your question brings me back to STS 80. All right, how? Because if the objects on this shuttle video, this official NASA video now,
+Oddly enough, your question brings me back to STS-80. All right, how? Because if the objects on this shuttle video, this official NASA video now,
 
 [01:49:10] Art Bell:  
 Yes,
@@ -2153,7 +2153,7 @@ Yes, I am.
 What's your opinion of those?
 
 [02:38:47] Richard C. Hoagland:  
-Well, I think they're quite valid. And in fairness, Dr. Van Flandern has not seen Kasher's analysis. Kasher is a physicist at the University of Nebraska, I believe. And what he actually did was go to Houston to Johnson to the Center, and get the muzzle velocity, if you can use that term, of the gas coming out of the thrusters, and he has a very interesting analysis where he literally cross-correlates the speed of the objects, the force in Newtons or pounds of the expected you know wind from the thrusters, and the bottom line is these objects even on STS 48 cannot be what NASA says they are.
+Well, I think they're quite valid. And in fairness, Dr. Van Flandern has not seen Kasher's analysis. Kasher is a physicist at the University of Nebraska, I believe. And what he actually did was go to Houston to Johnson to the Center, and get the muzzle velocity, if you can use that term, of the gas coming out of the thrusters, and he has a very interesting analysis where he literally cross-correlates the speed of the objects, the force in Newtons or pounds of the expected you know wind from the thrusters, and the bottom line is these objects even on STS-48 cannot be what NASA says they are.
 
 [02:39:25] Art Bell:  
 All right, Richard, it would be very helpful if by the next time we have you on with Tom. Tom is up to speed on these videos, and I'm sure you can arrange that. Oh,

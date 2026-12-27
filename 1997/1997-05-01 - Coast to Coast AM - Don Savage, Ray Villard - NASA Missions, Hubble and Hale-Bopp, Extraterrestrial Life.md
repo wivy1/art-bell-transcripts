@@ -551,7 +551,7 @@ A probe to orbit her. That's right, and we looked down at Giza and saw these pyr
 Well, they well, it's funny because pyramids are kind of shaped like mountains, and they cast the same sort of pointed shadow. I've noted with the Mars face, it casts a pointed shadow too. Yes, frankly tells me it's a mountain. And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars. So, personally, I've never been convinced with this particular feature.
 
 [01:13:06] Art Bell:  
-All right, gentlemen, because we have such limited time, I've got to keep moving on here. The STS 48 mission. I know you both are well aware of the controversy surrounding the footage that came from the STS 48 mission. NASA characterizes what we see as ice crystals. Other people absolutely argue that ice crystals could not do the kind of gyrations that we see in that footage. Moreover, it was at about that point that NASA quit allowing live coverage and went to delayed coverage of what comes from the shuttle. Anybody have comments
+All right, gentlemen, because we have such limited time, I've got to keep moving on here. The STS-48 mission. I know you both are well aware of the controversy surrounding the footage that came from the STS-48 mission. NASA characterizes what we see as ice crystals. Other people absolutely argue that ice crystals could not do the kind of gyrations that we see in that footage. Moreover, it was at about that point that NASA quit allowing live coverage and went to delayed coverage of what comes from the shuttle. Anybody have comments
 
 [01:13:52] Don Savage:  
 On that? I don't know if any delayed coverage. No delayed coverage. It comes down as far as far as that goes. It comes down live. Of course, it goes up to the TDRS if it has to, you know, to be transferred around the world. But it comes down. You know, the exceptions would be anything having to do with the help. You know, when they have their medical conferences or personal family conferences.
@@ -563,10 +563,10 @@ Sure.
 Sure. Sure. But that's to my knowledge about the ice crystals. That's what they say they were, and the astronauts that were there say that's what they were. And I don't see any you know any hard evidence to suggest they were anything else.
 
 [01:14:42] Art Bell:  
-How is does one account for the right angle turns and the apparent interceptions and that sort of thing that one observes in that footage? And now there's an is it STS 80, I think, or 82? I'm not sure, that has provided some even more intriguing footage, very much like STS 48.
+How is does one account for the right angle turns and the apparent interceptions and that sort of thing that one observes in that footage? And now there's an is it STS-80, I think, or 82? I'm not sure, that has provided some even more intriguing footage, very much like STS-48.
 
 [01:15:06] Don Savage:  
-I'm not aware of anything from STS 80. This, I mean, I you know, hate to say I can't answer that, but I really don't know anything about that.
+I'm not aware of anything from STS-80. This, I mean, I you know, hate to say I can't answer that, but I really don't know anything about that.
 
 [01:15:17] Art Bell:  
 All right, all right, try try this one then. One of the Discovery missions. This is from a listener in Portland that were selected to study the moons of Mars by sending projectiles onto them and collecting samples in a slow flyby. What in the world is more interesting about the moons of Mars over a moon which seems to contain all the elements for life? Again, of course, Europa.

@@ -4122,7 +4122,7 @@ This is really the worst yet.
 And one time, you guys, it was even caught on a video of a space shuttle, one of our missiles.
 
 [03:14:28] Art Bell:  
-Ah, you're referring to STS 48.
+Ah, you're referring to STS-48.
 
 [03:14:31] Caller 35:  
 Yes.
