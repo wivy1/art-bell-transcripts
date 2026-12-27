@@ -1096,7 +1096,7 @@ I know, but if your Bill of Rights, it'll be the home of the dead. The you know,
 Oh gosh, John, there's going to be 2 billion people more on the planet very quickly.
 
 [01:43:58] John Hogue:  
-In fact, eleven years will be seven, and another eleven, it will be eight.
+In fact, 11 years will be seven, and another 11, it will be eight.
 
 [01:44:04] Art Bell:  
 Eight billion more. So then you're suggesting that just two billion more and the prophecies, the dire prophecies, begin to unwind.

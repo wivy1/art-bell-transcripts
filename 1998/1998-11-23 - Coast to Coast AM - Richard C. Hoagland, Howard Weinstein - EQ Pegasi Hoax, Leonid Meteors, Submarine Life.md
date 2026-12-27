@@ -3287,7 +3287,7 @@ My name is John. I'm a former submarine sailor myself.
 Yes, sir.
 
 [02:56:51] Caller 25 (John):  
-I served from '77 to 1981. And my question: Is Howard concerned because I know from personal experience, I was once suspected of passing on some confidential information that was less sensitive than things mentioned on even this show, and I spent enough time with NIS where, shucks, it's been, well, almost twenty years now, or over fifteen, and I'm afraid to say anything to even my wife, and also one thing though I also wanted to share, I did once, and I'm still shocked at it today, observe the chief of the watch, take a toke on a one-hitter, on a fast attack sub, not during serious submarine time, but on a transit back from the Med to Norfolk, Virginia. So there is some drug usage on subs, and I just -
+I served from '77 to 1981. And my question: Is Howard concerned because I know from personal experience, I was once suspected of passing on some confidential information that was less sensitive than things mentioned on even this show, and I spent enough time with NIS where, shucks, it's been, well, almost 20 years now, or over 15, and I'm afraid to say anything to even my wife, and also one thing though I also wanted to share, I did once, and I'm still shocked at it today, observe the chief of the watch, take a toke on a one-hitter, on a fast attack sub, not during serious submarine time, but on a transit back from the Med to Norfolk, Virginia. So there is some drug usage on subs, and I just -
 
 [02:57:47] Art Bell:  
 Well, I suppose you could never say never, but the modern armed services drug test, period, random drug test,

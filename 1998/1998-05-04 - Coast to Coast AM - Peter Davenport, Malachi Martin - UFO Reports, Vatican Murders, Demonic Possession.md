@@ -857,7 +857,7 @@ I don't know, a week ago I think, or two weeks ago, his name is Matthew Alper.
 Matthew Alper.
 
 [01:19:15] Art Bell:  
-Alper, A L P E R, and he wrote a book called "The God Part of the Brain," and it is his contention that mortal beings-we are here for seventy, eighty, ninety, a hundred years-not long-that in that our brain, in defense of the entire concept of death, the brain actually developed in its own defense what he calls the God part of the brain, which compels those who are very much afraid of death to believe in something, to believe in anything that that even when you go and you examine the tribes that have not been touched by humanity, if it isn't God, they do worship something, and it is his contention that that it is a natural part of evolution.
+Alper, A L P E R, and he wrote a book called "The God Part of the Brain," and it is his contention that mortal beings-we are here for 70, 80, 90, 100 years-not long-that in that our brain, in defense of the entire concept of death, the brain actually developed in its own defense what he calls the God part of the brain, which compels those who are very much afraid of death to believe in something, to believe in anything that that even when you go and you examine the tribes that have not been touched by humanity, if it isn't God, they do worship something, and it is his contention that that it is a natural part of evolution.
 
 [01:20:15] Malachi Martin:  
 Uh-huh. Uh-huh. Uh-huh.

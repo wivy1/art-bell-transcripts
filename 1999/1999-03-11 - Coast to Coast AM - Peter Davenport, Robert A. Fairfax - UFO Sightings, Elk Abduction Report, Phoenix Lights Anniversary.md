@@ -1438,7 +1438,7 @@ It is clear. It is clear from my vantage point up here in Seattle that we're dea
 The only thing that seems clear is, as you suggested, frankly earlier, that this is the biggest lie in the world.
 
 [01:37:02] Peter Davenport:  
-Yeah, you know, going back to that issue for a moment, if I may. I see we're coming up on a break here shortly, but the thing that confuses me about the government issue and UFOs is how could our government continue the lie through generations of elected officials? I mean, presidents, members of Congress, generations of people in the military. It's now been fifty years since the over fifty years, almost fifty-two years now, since the so-called modern era of ufology began with Roswell or with Ken Arnold, actually over the state of Washington,
+Yeah, you know, going back to that issue for a moment, if I may. I see we're coming up on a break here shortly, but the thing that confuses me about the government issue and UFOs is how could our government continue the lie through generations of elected officials? I mean, presidents, members of Congress, generations of people in the military. It's now been 50 years since the over 50 years, almost 52 years now, since the so-called modern era of ufology began with Roswell or with Ken Arnold, actually over the state of Washington,
 
 [01:37:40] Art Bell:  
 Right?

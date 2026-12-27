@@ -1543,7 +1543,7 @@ And now, ladies and gentlemen, get ready for the most awesome radio experience o
 So there it is, Wimp Radio going on the air. It's broadcast day. How long might that be?
 
 [01:57:33] Andrew Yoder:  
-Most pirate stations on shortwave only broadcast for about half an hour, forty-five minutes
+Most pirate stations on shortwave only broadcast for about half an hour, 45 minutes
 
 [01:57:40] Art Bell:  
 At a time.

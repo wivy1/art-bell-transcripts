@@ -514,7 +514,7 @@ Why the government's keeping them secret?
 Why?
 
 [00:40:35] Caller 5 (Charlie):  
-I have a feeling that the caller called in about four years ago and said that he had met a gray from the future, about fifty years in the future.
+I have a feeling that the caller called in about four years ago and said that he had met a gray from the future, about 50 years in the future.
 
 [00:40:47] Art Bell:  
 Yes,

@@ -1457,7 +1457,7 @@ Jill Tarter.
 Okay, everybody, you can see Jill in the photograph with Seth, and actually the movie was modeled after contact was modeled after Jill. How long has Jill been doing this?
 
 [01:42:51] Seth Shostak:  
-Jill's been doing. How long have you been doing SETI, Jill? She's embarrassed to say twenty years. I think she's being modest there, but it's twenty five. It's going up.
+Jill's been doing. How long have you been doing SETI, Jill? She's embarrassed to say 20 years. I think she's being modest there, but it's 25. It's going up.
 
 [01:43:02] Art Bell:  
 25 years.

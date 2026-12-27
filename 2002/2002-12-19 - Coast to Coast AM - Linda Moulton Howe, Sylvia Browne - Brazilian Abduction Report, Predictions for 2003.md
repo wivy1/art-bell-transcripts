@@ -746,7 +746,7 @@ Yeah, in other words, you know where California is, and then we're going to see 
 An awful lot of people, like yourself, are predicting dire occurrences for the spring to the you know the middle of 2003, and so you're joining those ranks.
 
 [01:08:19] Sylvia Browne:  
-I am, and that's the first time in the history of being in this business six I mean, sixty six years of psychic, but 50 years of predicting. I have never come out with these kind of data.
+I am, and that's the first time in the history of being in this business six I mean, 66 years of psychic, but 50 years of predicting. I have never come out with these kind of data.
 
 [01:08:32] Art Bell:  
 I understand. Did you? Did this begin? But how recent? How recent?

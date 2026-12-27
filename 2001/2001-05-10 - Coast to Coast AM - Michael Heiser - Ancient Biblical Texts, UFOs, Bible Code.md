@@ -2306,7 +2306,7 @@ Okay. And I've never heard of any reports of UFOs in the Mississippi area. Do yo
 Yes. There indeed, there are some older UFO reports, and I'm sorry I can't rattle them off for you right now. Right. But it's been a while. They've been staying away from Mississippi for some reason.
 
 [03:14:58] Caller 20:  
-Yeah, no. Twenty seven years I've lived in 24 years. I've lived in the state, and I've never seen or heard anything about it. But I had tried to send you a fax blast two or three days in a row, trying to get a response in the radio, so I could know. I have a photo of a wreck. I wanted to send you a wreck.
+Yeah, no. 27 years I've lived in 24 years. I've lived in the state, and I've never seen or heard anything about it. But I had tried to send you a fax blast two or three days in a row, trying to get a response in the radio, so I could know. I have a photo of a wreck. I wanted to send you a wreck.
 
 [03:15:17] Art Bell:  
 A wreck of what? Old Ford or Chevy? Okay, a wreck.

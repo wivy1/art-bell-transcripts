@@ -460,7 +460,7 @@ Oh, it definitely would do that.
 Side effects, or you know, something. It has to be with something.
 
 [00:42:22] Art Bell:  
-It would definitely do that. Trust me. After last night's guest saying that if you can hang for the next twenty years, ten or twenty years, they will deliver with genetics. They will deliver immortality unto us. So it may be on the way anyway. But it just may be that those of us who make it will join the others who already have it.
+It would definitely do that. Trust me. After last night's guest saying that if you can hang for the next 20 years, 10 or 20 years, they will deliver with genetics. They will deliver immortality unto us. So it may be on the way anyway. But it just may be that those of us who make it will join the others who already have it.
 
 [00:45:14] Art Bell:  
 Such a haunting song for a haunting subject: immortality, unbreakability. That's even a word. We'll get back to it all in a moment.

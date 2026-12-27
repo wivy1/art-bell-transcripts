@@ -1762,7 +1762,7 @@ Mad cow disease, yeah.
 That is a time bomb ticking away in a lot of people. There's a latency. You know how, for instance, a virus, viral infection, or bacterial infection, bacterial disease, that has a latency period before your body begins to react, before you feel sick.
 
 [02:15:28] Art Bell:  
-Oh yeah, and in AIDS, I think it's up to a dozen, thirteen years at the outside. Yeah.
+Oh yeah, and in AIDS, I think it's up to a dozen, 13 years at the outside. Yeah.
 
 [02:15:35] Edward A. Dames:  
 Yes, at the outside, usually it's much shorter than that, two to four. But prions, the mad cow disease, can be a long time, and there are you see nothing, you don't know that you have it, right? Bovine spongiform encephalopathy and its equivalents. You don't know that you have that. That your brain is turned into Swiss cheese. It's a time bomb ticking away. And a lot of people who are infected, lots of people have eaten infected meat, right?

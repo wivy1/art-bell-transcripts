@@ -1348,7 +1348,7 @@ And unfortunately they're going to be ducking their heads behind innocent people
 Yeah,
 
 [01:59:55] Caller 17 (Jean):  
-And you know I have a twelve year or twelve month old son, and I look at him and I think I'm sure there's a, you know, an Afghani with someone who may have been involved with this living right next door, who loves his son every bit as much as I do. Man. No, and that kid is every bit as innocent as my kid.
+And you know I have a 12 year or 12 month old son, and I look at him and I think I'm sure there's a, you know, an Afghani with someone who may have been involved with this living right next door, who loves his son every bit as much as I do. Man. No, and that kid is every bit as innocent as my kid.
 
 [02:00:15] Art Bell:  
 All right. Well, listen, I've got to go. Good luck with your cold.

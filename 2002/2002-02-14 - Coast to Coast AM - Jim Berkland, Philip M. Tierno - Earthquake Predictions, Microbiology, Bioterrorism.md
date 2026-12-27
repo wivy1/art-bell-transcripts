@@ -47,7 +47,7 @@ Well, he just now warns us that the signals that preceded that and Northridge an
 Oh my God!
 
 [00:06:41] Jim Berkland:  
-And he finds that the most the optimum dates are squares, like two, four, nine, sixteen, twenty-five days, and so the dates that he's picked up this time was between the 11th of February and the 15th of March, the Ides of March.
+And he finds that the most the optimum dates are squares, like 2, 4, 9, 16, 25 days, and so the dates that he's picked up this time was between the 11th of February and the 15th of March, the Ides of March.
 
 [00:07:02] Art Bell:  
 Yes.

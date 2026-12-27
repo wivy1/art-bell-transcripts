@@ -956,7 +956,7 @@ It's even deeper than that, Stephen. Guys, how much rotation was there in this f
 Yes.
 
 [01:08:56] Richard C. Hoagland:  
-Think of the last scene where the spaceship is leaving and the vortex of energy, the hallmark of hyperdimensional physics is rotation, rotation, rotation. It's kind of like that old joke about you know what's the first rule of business? Rotation, rotation, rotation. So the 19.5 was merely the affirmation numerically of the math and science underneath everything you were seeing in the film for two and two hours and forty five minutes.
+Think of the last scene where the spaceship is leaving and the vortex of energy, the hallmark of hyperdimensional physics is rotation, rotation, rotation. It's kind of like that old joke about you know what's the first rule of business? Rotation, rotation, rotation. So the 19.5 was merely the affirmation numerically of the math and science underneath everything you were seeing in the film for two and two hours and 45 minutes.
 
 [01:09:22] Stephen Bassett:  
 Well, speaking of rotation, one of the things that would have definitely been rotating would have been the eyes in Dan Goldin's head when that trailer hit the screens nationally. That is just an amazing thing. Yes, that trailer occurred, and I think in terms of the larger picture, there's interesting ironies there. First of all, everyone admits, even those who don't believe there's an extraterrestrial presence, that if there is one, there'll be huge impacts on certain aspects of our society, and that NASA would clearly be one of the major beneficiaries.
