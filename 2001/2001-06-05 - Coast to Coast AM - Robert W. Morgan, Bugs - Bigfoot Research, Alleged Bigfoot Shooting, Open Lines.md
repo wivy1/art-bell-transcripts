@@ -817,13 +817,22 @@ You know what I might suggest, Art, if you don't mind.
 Sure.
 
 [01:08:44] Robert W. Morgan:  
-Bugs, after we go off the air, if you would give Art your mailing address,
+Bugs, after we go off the air, if you would give Art your mailing address, which I have-
 
 [01:08:50] Bugs:  
-Art has my mailing address. I have it. He has my phone numbers. He has everything.
+Art has my mailing address.
+
+[01:08:52] Art Bell:  
+I have it.
+
+[01:08:53] Bugs:  
+He has my phone numbers. He has everything.
+
+[01:08:54] Art Bell:  
+I, I-
 
 [01:08:55] Robert W. Morgan:  
-Okay. What I'd like to do is
+Okay. What I'd like to do is sen-
 
 [01:08:56] Art Bell:  
 Robert. Robert, let me just interrupt. I promised him anonymity, and we'll explain why here shortly.

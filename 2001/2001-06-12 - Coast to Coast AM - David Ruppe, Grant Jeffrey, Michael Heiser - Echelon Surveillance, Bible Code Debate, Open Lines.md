@@ -1481,25 +1481,49 @@ Well, the fact of the matter is, the research that has been done is on the Masor
 May I interject?
 
 [02:44:45] Grant Jeffrey:  
-Maybe they're involved. Maybe they're in the Dead Sea Scrolls.
+Maybe they're in both. Maybe they're in the Dead Sea Scrolls.
 
 [02:44:47] Art Bell:  
-May I interject? If God is the infallible that we believe Him to be, then would He not know ahead of time what languages we would use, what changes we would make, and where exactly we would be in the year 2001.
+May I interject?
 
-[02:45:07] Michael Heiser:  
-Obviously, in terms of his intellectual capabilities, of course.
+[02:44:48] Grant Jeffrey:  
+That's the next text that-
+
+[02:44:49] Michael Heiser:  
+Go ahead, Art.
+
+[02:44:49] Art Bell:  
+If God is the infallible that we believe Him to be, then would He not know ahead of time what languages we would use, what changes we would make, and where exactly we would be in the year 2001?
+
+[02:45:07] Grant Jeffrey:  
+Obviously.
+
+[02:45:08] Michael Heiser:  
+In terms of his-
+
+[02:45:09] Art Bell:  
+In terms-
+
+[02:45:09] Michael Heiser:  
+His intellectual capabilities, of course.
 
 [02:45:11] Art Bell:  
-Well, in terms of how we would have changed things, or how the inspired word would have been changed for little words, letters here or there. Oh, God would know all this, and the code would be intact. If God,
+Well, in terms of how we would have changed things, or how the inspired word would have been changed for little words, letters here or there.
+
+[02:45:20] Michael Heiser:  
+Right.
+
+[02:45:21] Art Bell:  
+Oh, God would know all this, and the code would be intact. If God-
 
 [02:45:24] Michael Heiser:  
-I would say the answer to your question is is of course God knows. The problem is is that we are not omniscient. How do we know which manuscript to use? How do we know whether we should use a mixture of Dead Sea Scroll material with later material? How do how should we know if we should use the Septuagint?
+Well, I would say the answer to your question is is of course God knows. The problem is is that we are not omniscient. How do we know which manuscript to use? How do we know whether we should use a mixture of Dead Sea Scroll material with later material? How do how should we know if we should use the Septuagint?
 
 [02:45:42] Art Bell:  
-Now, my argument was that he would know what he
+Now, my argument was that he would know what we would use.
 
 [02:45:45] Michael Heiser:  
-Would know. He would know.
+Right. He would know. He would know.
 
 [02:45:47] Art Bell:  
 Yes.

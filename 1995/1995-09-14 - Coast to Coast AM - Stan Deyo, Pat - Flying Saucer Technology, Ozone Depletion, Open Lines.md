@@ -1299,16 +1299,16 @@ I don't hear you mention the maybe the greatest feat in baseball history. I don'
 That's because I'm bored by baseball. I think baseball is boring as hell.
 
 [02:04:45] Caller 16:  
-Oh, but but having some lunatic from Australia telling you about the Martians and stuff-that's that's real interesting.
+Oh, but but having some lunatic on from Australia telling you about the Martians and stuff-that's that's real interesting.
 
 [02:04:51] Art Bell:  
-I don't think you mentioned Martians.
+I don't think he mentioned Martians.
 
 [02:04:53] Caller 16:  
-Well, whatever. I mean, the same old thing. You know, every time with with. That
+Well, whatever. I mean, the same old thing. You know, every time with with-
 
 [02:05:03] Art Bell:  
-Was intelligent. You know, that was very intelligent. Now, I just I lay out open lines, and if you want to call up and act like that guy did, you can do it. I'll put you on the air. That's what this show is all about. When it's open lines, it's open lines. And what is fascinating to one person, Cal Ripken or whatever it is, is not another's cup of tea. And so I will accept the criticism, and I will also continue to do as I have done, and I will continue to present. I will continue to present you with things that may challenge you, may make you angry, may make you sound like that last caller. I don't know, but I will continue to try and challenge you, and I'm going to challenge you with things that you will not hear elsewhere, and if I take shots for that from this guy or anybody else, well, that's all right. That's what I'm here for. I'm like a big old pin cushion. It's okay. I'll live through it. As for the rest of it, I'm not so sure about that. All right, we're going to pause here at the bottom of the hour. You're listening to the largest live overnight talk show in America, Coast to Coast AM.
+That was intelligent. You know, that was very intelligent. Now, I just I lay out open lines, and if you want to call up and act like that guy did, you can do it. I'll put you on the air. That's what this show is all about. When it's open lines, it's open lines. And what is fascinating to one person, Cal Ripken or whatever it is, is not another's cup of tea. And so I will accept the criticism, and I will also continue to do as I have done, and I will continue to present. I will continue to present you with things that may challenge you, may make you angry, may make you sound like that last caller. I don't know, but I will continue to try and challenge you, and I'm going to challenge you with things that you will not hear elsewhere, and if I take shots for that from this guy or anybody else, well, that's all right. That's what I'm here for. I'm like a big old pin cushion. It's okay. I'll live through it. As for the rest of it, I'm not so sure about that. All right, we're going to pause here at the bottom of the hour. You're listening to the largest live overnight talk show in America, Coast to Coast AM.
 
 [02:08:00] Art Bell:  
 Good morning, everybody. I'm Art Bell. Good to be here. Great to be here. Actually, it's a beautiful night in the desert. I hope where you are as well. We know it was beautiful in Perth, Australia.

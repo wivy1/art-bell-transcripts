@@ -88,10 +88,10 @@ Yes, you do. You know you should know about these things. So tell me, what is it
 Either that, or they don't tell the right age.
 
 [00:06:06] Beverly Jaegers:  
-It isn't that. I was conditioned by the '60s. Don't talk to anybody over thirty. Yeah,
+It isn't that. I was conditioned by the '60s. Don't talk to anybody over thirty.
 
-[00:06:11] Art Bell:  
-I remember that.
+[00:06:13] Art Bell:  
+Yeah, I remember that.
 
 [00:06:14] Beverly Jaegers:  
 I'm sorry, Art. I have a sense of humor.
@@ -115,22 +115,28 @@ Heart. What I really want to know is why women are so sensitive about their age.
 I don't know. Absolutely no idea. I'm on the shady side of 60. How's that?
 
 [00:06:37] Art Bell:  
-Does that mean almost 60 or just a little over 60 or hovering around 60? Hovering
+Does that mean almost 60 or just a little over 60 or hovering around 60?
 
 [00:06:43] Beverly Jaegers:  
-Around, yeah.
+Hovering around, yeah.
 
 [00:06:44] Art Bell:  
-Hovering, hovering. That's fine. When did you realize you had this talent?
+Hovering, hovering around. All right, that's fine. When did you realize you had this talent?
 
 [00:06:50] Beverly Jaegers:  
-Oh, I didn't. I didn't have it. I was as psychic as a bag of rocks. No, being a writer, I was looking for something that no one else had written about, something that hadn't been written to death. And I fell upon the science press because I'm a science writer, and they were writing about what the Russians were doing, and they were training ordinary people to use these abilities. Well, that
+Oh, I didn't. I didn't have it. I was as psychic as a bag of rocks. No, being a writer, I was looking for something that no one else had written about, something that hadn't been written to death. And I fell upon the science press because I'm a science writer, and they were writing about what the Russians were doing.
+
+[00:07:11] Art Bell:  
+Mm-hmm.
+
+[00:07:12] Beverly Jaegers:  
+And they were training ordinary people to use these abilities. Well, that-
 
 [00:07:15] Art Bell:  
-Hadn't
+That's right.
 
 [00:07:16] Beverly Jaegers:  
-Been written much, so I set out to do some research on that, and I found out they were teaching ordinary people to use these skills that we consider paranormal.
+That hadn't been written much, so I set out to do some research on that, and I found out they were teaching ordinary people to use these skills that we consider paranormal.
 
 [00:07:27] Art Bell:  
 Yeah, let's. Yeah, okay. Let's talk about what these skills are. What are we talking about here? Are we talking about the ability to read minds? Are we talking about the ability to do remote viewing? I'm familiar with most of you know what's going on out there. What is it you're talking about?
@@ -3144,7 +3150,7 @@ Like about one inch. You know, they had these-they poured the cement, and they h
 Right.
 
 [02:35:32] Art Bell:  
-And if I had come down on one of those, it would have been Arthie impaled.
+And if I had come down on one of those, it would have been Art the Impaled.
 
 [02:35:37] Caller 22 (Marcus):  
 I don't think you want that as the title of your fourth book. No,
@@ -3159,10 +3165,13 @@ Arthie impaled.
 That particular night, I had mentioned that the way I found out about your program was through a book, which was written by Mark Missler and Chuck Eastman. The book was called Alien Encounters.
 
 [02:36:00] Art Bell:  
-Yes, and they mentioned they had
+Yes, and they mentioned me in the book.
 
 [02:36:01] Caller 22 (Marcus):  
-A chapter in there called the quickening, and I
+And they had a chapter in there called The Quickening, and-
+
+[02:36:04] Art Bell:  
+Right.
 
 [02:36:04] Caller 22 (Marcus):  
 Referred to you. Had you ever had a chance to read that?
