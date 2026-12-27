@@ -1280,7 +1280,7 @@ That's right. And let me tell you something about little Mister Rudolph. Check y
 Yeah, that's true.
 
 [01:51:55] David Adair:  
-The Mossad put him away, where he rotted and died over there. Because that man killed 100,000 Czechoslovakian Jews while they were building the V2s in Mittelwerk. He was a Gestapo officer.
+The Mossad put him away, where he rotted and died over there. Because that man killed 100,000 Czechoslovakian Jews while they were building the V-2s in Mittelwerk. He was a Gestapo officer.
 
 [01:52:05] Art Bell:  
 All right, I've got one challenge to you, Arthur Rudolph. All right. Did I hear your guest say that Dr. Arthur Rudolph, the Saturn V program manager, had wavy silver hair? That's rather interesting, since Arthur Rudolph was bald as a billiard.

@@ -404,7 +404,7 @@ Yes, I believe it was a two-stage test, and I make no sense out of the idea that
 No, but you've got to admit, it's just a ballistic missile is just something that goes up in an arc and comes back down. That is the meaning of the word ballistic.
 
 [00:28:07] Ed Dames:  
-Yeah, it's like a V two or V one.
+Yeah, it's like a V-2 or V-1.
 
 [00:28:09] Art Bell:  
 Yeah, up and down, up and down, right?

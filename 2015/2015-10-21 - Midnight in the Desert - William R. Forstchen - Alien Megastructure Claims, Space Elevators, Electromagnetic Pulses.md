@@ -887,7 +887,7 @@ We were talking about the potential end of the world, but
 Yeah, yeah, oh yeah. Okay, we were talking about Iran. We were talking about North Korea. And yes, North Korea has launched, indeed, things that have gone apparently into orbit. It's not great stuff yet, but they're close. I'll give you that. They're close.
 
 [01:21:17] William R. Forstchen:  
-The you don't even need an ICBM. You can get a container ship into the Gulf of Mexico. You have a Scud missile, which is really not much more than an upgraded V two from World War II.
+The you don't even need an ICBM. You can get a container ship into the Gulf of Mexico. You have a Scud missile, which is really not much more than an upgraded V-2 from World War II.
 
 [01:21:30] Art Bell:  
 A Scud can go high enough.
