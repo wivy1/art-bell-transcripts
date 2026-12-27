@@ -509,7 +509,7 @@ Yeah, gotcha. And well, young children, you know, they haven't been taught they 
 Yeah.
 
 [00:37:22] Art Bell:  
-What are we dealing with? Is it people from the other side? Is it people who are stuck on this side, is it something from the center of our own brains? I don't know. West of the Rockies, you're on the air. Hi.
+What are we dealing with? Is it people from the other side? Is it people who are stuck on this side? Is it something from the center of our own brains? I don't know. West of the Rockies, you're on the air. Hi.
 
 [00:37:41] Caller 10 (Jeanette):  
 Hi, Art. This is Jeanette. I'm calling from San Diego.

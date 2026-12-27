@@ -2003,7 +2003,7 @@ And about two years ago, I was diagnosed with fibromyalgia, and also in the last
 All right.
 
 [02:46:00] William Thomas:  
-I don't have anything specifically in your area. I can say generically that fibromyalgia is on a sharp increase. It has been so for several years now. And again, we're back into this masking phenomena. Is this related to the widespread suppression and breakdown of our immune systems from a wide range of toxins in the environment, and particularly stress, as I believe it to be, is it related to the contrails as well? Very, very hard to separate them, and I'm afraid that's about the best I can do. But I am noticing fibromyalgia on the increase, and in some cases, it appears to be associated with the sightings.
+I don't have anything specifically in your area. I can say generically that fibromyalgia is on a sharp increase. It has been so for several years now. And again, we're back into this masking phenomena. Is this related to the widespread suppression and breakdown of our immune systems from a wide range of toxins in the environment, and particularly stress, as I believe it to be? Is it related to the contrails as well? Very, very hard to separate them, and I'm afraid that's about the best I can do. But I am noticing fibromyalgia on the increase, and in some cases, it appears to be associated with the sightings.
 
 [02:46:48] Art Bell:  
 All right, wildcard line, you're on the air with William Thomas. Hello.

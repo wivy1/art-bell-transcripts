@@ -1609,7 +1609,7 @@ And I had two questions for Doctor Sykes. It is Sykes, right? S-I-K-E-S.
 No, S-Y-K-E-S.
 
 [02:41:38] Caller 14 (Paula):  
-S-Y. Thank you. I wanted to know, first off, in the Orient, when female babies were born, they were killed upon birth, and not so that they wanted to get rid of the females. Okay. Did that have any impact on the male babies, did they finally produce more male babies there then? And question number two, I will preface this, Art, with you having had so many guests on your program between you and George over the years about ETs or maybe us from the future coming back and doing medical I don't know genetic manipulation maybe or experiments taking eggs and sperm from males and females because the thought was their race was dying out.
+S-Y. Thank you. I wanted to know, first off, in the Orient, when female babies were born, they were killed upon birth, and not so that they wanted to get rid of the females. Okay. Did that have any impact on the male babies? Did they finally produce more male babies there then? And question number two, I will preface this, Art, with you having had so many guests on your program between you and George over the years about ETs or maybe us from the future coming back and doing medical I don't know genetic manipulation maybe or experiments taking eggs and sperm from males and females because the thought was their race was dying out.
 
 [02:42:37] Art Bell:  
 Yes.

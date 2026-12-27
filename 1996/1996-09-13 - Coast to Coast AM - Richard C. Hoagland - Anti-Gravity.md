@@ -572,7 +572,7 @@ And yet, there had to be an element of, there were elements of.
 Oh, I think Bob Lazar was shown a real functioning vehicle and lied to bizarrely about how it worked. In other words, he became a stalking horse. He became a deliberate plant, put out there, brought into the fold, broken, under psychological stress, and put out there to lead all the other guys in the wrong direction, as to how it's done. Because the key thing in science is not that something exists, it's how do you make it exist again. How do you duplicate it?
 
 [01:28:36] Art Bell:  
-Yeah. What was the deal about the floors above the building, can you tell me about that?
+Yeah. What was the deal about the floors above the building? Can you tell me about that?
 
 [01:28:42] Richard C. Hoagland:  
 Yeah. Let's see. Do I have. Oh I have in another part of the facility here this other fax which has, oh darn it, it's gone away, people have been filing things.

@@ -1020,7 +1020,7 @@ Oh no.
 That's quite the contrary. Yes, these are real phenomena, and that we've got to come to understand them.
 
 [01:01:13] Art Bell:  
-What do you think the implications are of the ability of some an entity, a consciousness, on what we call the other side, or on this long journey, somehow either still being present in some manner here or reaching back from where they are to manifest themselves here, is that consistent with the physics?
+What do you think the implications are of the ability of some an entity, a consciousness, on what we call the other side, or on this long journey, somehow either still being present in some manner here or reaching back from where they are to manifest themselves here? Is that consistent with the physics?
 
 [01:01:39] Gary E. Schwartz:  
 Absolutely, it is. Absolutely consistent with the physics. And what you have to do in order to make it consistent is to integrate the physics with what's called systems science. And what systems science is, simply put, is the analysis of what are called feedback loops. And all physical systems, whether they're atoms or molecules or cells or organs or people or planetary systems, galaxies. It doesn't matter. Whatever the scope of the system is, the components are connected with each other.

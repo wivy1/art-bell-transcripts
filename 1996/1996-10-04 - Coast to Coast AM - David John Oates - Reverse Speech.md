@@ -271,7 +271,7 @@ Absolutely incredible!
 And it's a very significant example too because Neil Armstrong actually had prepared lines. He was supposed to say that's one small step for a man, and he left out the a and said that's one small step for man instead. Now, had he said his lines correct, the speech reversal would not have occurred. And part of my theory is that just before we are speaking, the brain structures the sounds of speech in such a way that these two messages can be communicated simultaneously.
 
 [00:24:36] Art Bell:  
-Tell me something, David. Can you sometimes tell listening? Are you trained well enough that you can tell listening in forward speech when a reversal has occurred, are you getting good at that?
+Tell me something, David. Can you sometimes tell listening? Are you trained well enough that you can tell listening in forward speech when a reversal has occurred? Are you getting good at that?
 
 [00:24:48] David John Oates:  
 Yes, pretty, pretty much. There's certain key factors where reversals will occur. Pauses and stutters, a sudden change in topics, an unusual tonal shift. Someone will go up in tone or down in tone. It's fairly, you know, once you get to know this phenomenon, it's fairly easy to tell where they can occur.

@@ -377,7 +377,7 @@ Well, Jack, if what you claim to have is in fact what you have, then it represen
 Well, it's interesting, Art, because this all came about as a result not of our making claims to the public so much, as and I think you may have some information about this already because we've tried to relate it to a lot of folks. But we've been for the last, I'd say, six or seven months or so, investigating the allegations that were made to us that the transistor and other technologies that have been developed by commercial research establishments since 1947 came off of allegedly a craft of some kind that crashed in the Plains of San Agustin outside of Roswell, New Mexico, near the Max Bixler Ranch. We were very, very puzzled when, about oh, I'd say 13 or so months ago, who has asked to remain anonymous, an individual of extreme influence and power and repute, whom we've referred to euphemistically as the consultant, a person with military communications and other background, had made allegations that were very serious to me that I, from somebody whom I knew and respected for the better part of my life, found extremely skeptical. That is, I didn't believe them.
 
 [00:47:09] Art Bell:  
-Is the consultant an employee of yours, or is he truly in that position, is he a sometimes paid consultant to your company, or just an acquaintance?
+Is the consultant an employee of yours, or is he truly in that position? Is he a sometimes paid consultant to your company, or just an acquaintance?
 
 [00:47:22] Jack Shulman:  
 Well, the better way to describe it is that he and I were working on a completely unrelated to American Computer Company project, which American Computer Company was in fact partly funding.

@@ -925,7 +925,7 @@ I wonder how many of you out there have wondered about what comes next. In other
 Good news.
 
 [01:30:29] Art Bell:  
-Well, that's actually it's superb question. This life after death, or absolute zero? What comes after life? In a way, isn't it? Is it directly related to looking at EVP and finding what you find in EVP, are we answering these questions as we look at this, Ed or not?
+Well, that's actually it's superb question. This life after death, or absolute zero? What comes after life? In a way, isn't it? Is it directly related to looking at EVP and finding what you find in EVP? Are we answering these questions as we look at this, Ed or not?
 
 [01:30:52] Edward A. Dames:  
 I know there's some type of a relationship, but I don't know what type. I think the field of angelology is probably more apropos to the study of angels.

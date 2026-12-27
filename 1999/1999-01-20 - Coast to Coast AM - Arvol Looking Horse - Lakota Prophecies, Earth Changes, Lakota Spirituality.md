@@ -787,7 +787,7 @@ Getting pretty late where you are there, I guess, huh?
 Yeah.
 
 [01:21:36] Art Bell:  
-Do you have you in the past talked to people all over the nation, America, Canada, and in fact worldwide, have you had this opportunity before?
+Do you have you in the past talked to people all over the nation, America, Canada, and in fact worldwide? Have you had this opportunity before?
 
 [01:21:52] Arvol Looking Horse:  
 On the radio?

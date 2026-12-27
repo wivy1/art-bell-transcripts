@@ -1404,7 +1404,7 @@ Ricky Nelson had a very unusual life. Actually, you remember his song "Garden Pa
 Well, Tracy does add that there was a lot of drug usage in the house, and it created kind of a frenetic energy. When her parents were together, there were a lot of problems, and she didn't know whether that added to the activity in the house.
 
 [01:54:26] Art Bell:  
-What do you think about drugs generally, and the effect on spirits or humans who make the transition to spirits, does it affect the transition? I wonder. I mean, it's not a natural state, that's for sure.
+What do you think about drugs generally, and the effect on spirits or humans who make the transition to spirits? Does it affect the transition? I wonder. I mean, it's not a natural state, that's for sure.
 
 [01:54:44] Laurie Jacobson:  
 You know who believed that? Aldous Huxley, the great writer. When he knew it was his last day on earth, he had a long, lingering death from cancer, and apparently, the night before you die, you have this incredibly claustrophobic night, and you wake up and you know this is it. My spirit can't stay in this sick body any longer, and he could no longer speak, and he wrote a note to his wife that he wanted to be injected with a hundred cc's of pure LSD. Which she did,

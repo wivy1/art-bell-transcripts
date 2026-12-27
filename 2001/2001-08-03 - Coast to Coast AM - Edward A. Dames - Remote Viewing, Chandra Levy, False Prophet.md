@@ -679,7 +679,7 @@ How
 It's called psychometry.
 
 [00:48:28] Art Bell:  
-How big an event is a crime? In other words, a murder is a very dramatic, violent thing usually, and unless it's some sort of slow poison, otherwise it's quite dramatic and usually quite violent. Is it a big spike to be looked at, is it hard to find?
+How big an event is a crime? In other words, a murder is a very dramatic, violent thing usually, and unless it's some sort of slow poison, otherwise it's quite dramatic and usually quite violent. Is it a big spike to be looked at? Is it hard to find?
 
 [00:48:47] Edward A. Dames:  
 No, it's not. It's not hard to find at all. It the trick is knowing how to use your mind so that you can turn your attention. Actually, knowing how to use your brain so that you can turn your attention to that to the event that you really want. And we go into a problem as professionals with no preconceived notions about the crime. If you tell me, for instance, that a friend of yours has been murdered and you would like me to remote view that murder, I would do that for you. But I do not necessarily assume that your friend was murdered. It could have been an accident. It could have been any number of different things.

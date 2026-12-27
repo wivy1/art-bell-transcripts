@@ -880,7 +880,7 @@ You know, David Jacobs talks about the anatomy of an abduction scenario where pe
 And consequently, after the abduction is over, a lot of these people are changed. They're changed spiritual. They become more spiritual. They appear to begin to have some sorts of psychic powers and so forth. And you know more ESP and things like that, and also, it appears that they're actually changing the way our attitudes about each other and about our planet.
 
 [01:25:39] Art Bell:  
-All right, let me lead you down a road. You would you suggest? Would you agree that it is true that abductees frequently are abducted many times, or that even over a series of a period of a lifetime, or even beyond to the relatives of the abductees, is that true?
+All right, let me lead you down a road. You would you suggest? Would you agree that it is true that abductees frequently are abducted many times, or that even over a series of a period of a lifetime, or even beyond to the relatives of the abductees? Is that true?
 
 [01:25:58] Marc Davenport:  
 Yes, almost invariably, we find when someone is an abductee, if you delve deeply enough into their family history, you'll find out that in most cases they were abducted from the time they were infants or children, and in most cases you'll find someone else in the family-the mother or the son or someone else who was also abducted.

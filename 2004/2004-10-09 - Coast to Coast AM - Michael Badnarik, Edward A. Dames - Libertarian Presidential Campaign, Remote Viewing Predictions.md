@@ -1267,7 +1267,7 @@ Project.
 Yes.
 
 [01:42:36] Art Bell:  
-All right. So does this project that you're talking about have some way of lessening the impact or stopping what otherwise will happen, is it a project of that magnitude?
+All right. So does this project that you're talking about have some way of lessening the impact or stopping what otherwise will happen? Is it a project of that magnitude?
 
 [01:42:49] Ed Dames:  
 It's no, not. It's a project of great magnitude, but not along those lines. It's a project not along those lines. It deals with reconstruction, and it deals with the future rather than the now and the past. But it's very, very important. This is where I wanted to bring up the subject of John.
