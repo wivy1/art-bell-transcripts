@@ -3153,13 +3153,10 @@ Right.
 And if I had come down on one of those, it would have been Art the Impaled.
 
 [02:35:37] Caller 22 (Marcus):  
-I don't think you want that as the title of your fourth book. No,
+I don't think you want that as the title of your fourth book.
 
 [02:35:42] Art Bell:  
-No,
-
-[02:35:43] Art Bell:  
-Arthie impaled.
+No. No. Art the Impaled.
 
 [02:35:45] Caller 22 (Marcus):  
 That particular night, I had mentioned that the way I found out about your program was through a book, which was written by Mark Missler and Chuck Eastman. The book was called Alien Encounters.
