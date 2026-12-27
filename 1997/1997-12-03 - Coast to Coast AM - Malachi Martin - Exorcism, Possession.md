@@ -1006,10 +1006,16 @@ Oh, huge difference. Huge difference.
 Can a prostitute go to heaven?
 
 [01:05:46] Malachi Martin:  
-Sure. I remember I was coming home late at night with my brother. In the pelting rain, and we were both drenched already, but we had to walk. And we met a prostitute. We were both clerics, by the way, but we were muffled up with raincoats and hats and muffs, etc. Sure. And my brother, who's now gone to God, said to a woman, "Don't you not know that you're putting your eternal soul in danger?" Bill was very contentious. My brother is a good man. And she pulled up her dress and pulled out rosary beads and a prayer book out of a stocking and said, "Father, look, I say these every day. I have five little bastards which priests gave me. Pray for my soul."
+Sure. I remember I was coming home late at night with my brother. In the pelting rain, and we were both drenched already, but we had to walk. And we met a prostitute. We were both clerics, by the way, but we were muffled up with raincoats and hats and mufflers, etc.
 
-[01:06:34] Art Bell:  
-Wow. Wow is right.
+[01:06:06] Art Bell:  
+Sure.
+
+[01:06:07] Malachi Martin:  
+And my brother, who's now gone to God, said to a woman, "Don't you not know that you're putting your eternal soul in danger?" Bill was very contentious. My brother is a good man. And she pulled up her dress and pulled out rosary beads and a prayer book out of a stocking and said, "Father, look, I say these every day. I have five little bastards which a priest gave me. Pray for my soul." Wow.
+
+[01:06:35] Art Bell:  
+Wow is right.
 
 [01:06:36] Malachi Martin:  
 So wow is lost. It really.
@@ -1018,7 +1024,7 @@ So wow is lost. It really.
 Five little bastards that priests gave me.
 
 [01:06:44] Malachi Martin:  
-Yes. That's why I'm baking in the streets, Pastor.
+Yes. Yes. "That's why I'm begging in the streets." Prostitute.
 
 [01:06:48] Art Bell:  
 A real problem for the church, isn't it?

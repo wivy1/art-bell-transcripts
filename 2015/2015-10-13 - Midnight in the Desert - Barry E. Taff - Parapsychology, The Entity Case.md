@@ -1431,13 +1431,13 @@ Well, you're not going to like my response, but in my opinion, based on the evid
 Really? Oh.
 
 [02:08:33] Barry E. Taff:  
-That's what the evidence suggests, Doctor. I'm totally blanking on the name because I'm tired.
+That's what the evidence suggests. Doctor... I'm totally blanking on the name because I'm tired.
 
 [02:08:40] Art Bell:  
 Now wait a minute, Doctor. Why wouldn't it be every bit as easy to say that the reason it left with the Lutzes is because it was attached to them instead of the place? I mean, I you may have evidence I don't have. If you do, go ahead.
 
 [02:08:57] Barry E. Taff:  
-A colleague of mine - I'm blanking out on his name right now because I'm tired. There was some retroactive investigation done, and they couldn't really substantiate most of the claims made by the Lutzes. I was on a talk show with the Lutzes right after the book came out. I was CBS television here in Los Angeles, and I said I read the book. I said, "I wasn't impressed with the book." I thought it wasn't well written. It was very sensationalized, and the types the phenomenon described were very inconsistent with what I'd read about over the years and heard about. This was like this is 43 years ago, I think it was. I wasn't impressed at all. And then, am I blanking out? Passed away several years ago.
+A colleague of mine, and I'm blanking out on his name right now because I'm tired. There was some retroactive investigation done, and they couldn't really substantiate most of the claims made by the Lutzes. I was on a talk show with the Lutzes right after the book came out. I was CBS television here in Los Angeles, and I said I read the book. I said, "I wasn't impressed with the book." I thought it wasn't well written. It was very sensationalized, and the types the phenomenon described were very inconsistent with what I'd read about over the years and heard about. This was like this is 43 years ago, I think it was. I wasn't impressed at all. And then, am I blanking out? Passed away several years ago.
 
 [02:09:38] Art Bell:  
 All right. Anyway, the bottom line you don't have to remember is you think that it was a hoax. Caller, I really appreciate the question. Thank-
