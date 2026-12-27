@@ -964,7 +964,7 @@ All right. Let's go to number three.
 Okay.
 
 [01:22:31] Caller 13 (Mike):  
-I think this is how he did it. Mr. Santelli went to Hollywood and found an antique store. Found a working 1940-1950 circuit reel-to-reel that actually worked. Arthur, with film that was never used.
+I think this is how he did it. Mr. Santilli went to Hollywood and found an antique store. Found a working 1940-1950 circuit reel-to-reel that actually worked. Arthur, with film that was never used.
 
 [01:22:48] Art Bell:  
 One, just one little problem.
@@ -1071,7 +1071,7 @@ All right.
 I'm fine. You were.
 
 [01:25:58] Caller 13 (Mike):  
-I should make an apology. I guess I should, ladies and gentlemen of the jury. I do apologize. I should have said I firmly believe, personally, that I think Mr. Santelli pulled off a stunt. Well, that's everyone.
+I should make an apology. I guess I should, ladies and gentlemen of the jury. I do apologize. I should have said I firmly believe, personally, that I think Mr. Santilli pulled off a stunt. Well, that's everyone.
 
 [01:26:11] Art Bell:  
 That's entirely acceptable.

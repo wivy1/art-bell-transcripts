@@ -1216,7 +1216,7 @@ Okay,
 And so it does not in any way conflict with Mr. Sitchin, who I really admire. I believe he's an unrecognized scholar.
 
 [01:42:52] Caller 17:  
-Okay, and so do the second part of the question is the planet Sirius? How does it connect with the planet Nebiru? And I'll take that answer on the air.
+Okay, and so do the second part of the question is the planet Sirius? How does it connect with the planet Nibiru? And I'll take that answer on the air.
 
 [01:43:02] Art Bell:  
 All right.
@@ -1225,7 +1225,7 @@ All right.
 Thanks.
 
 [01:43:04] Robert Morning Sky:  
-Our research has suggested that the planet Nebiru, in fact, is not a planet as portrayed by again, with all respects to Mr. Sitchin, Nebiru is another type of heavenly body that, and I believe Mr. Sitchin has gone on record. Someone I can correct me if I've made a mistake, but I believe he's gone on record as saying that that hailbop, I believe he said, is a harbinger of Nibiru. I'm not-
+Our research has suggested that the planet Nibiru, in fact, is not a planet as portrayed by again, with all respects to Mr. Sitchin, Nibiru is another type of heavenly body that, and I believe Mr. Sitchin has gone on record. Someone I can correct me if I've made a mistake, but I believe he's gone on record as saying that that Hale-Bopp, I believe he said, is a harbinger of Nibiru. I'm not-
 
 [01:43:32] Art Bell:  
 Yes, he did. I interviewed him, and that is

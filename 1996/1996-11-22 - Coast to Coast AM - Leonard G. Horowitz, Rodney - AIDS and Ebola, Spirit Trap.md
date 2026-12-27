@@ -311,7 +311,7 @@ Re-releasing.
 That- Well, I wasn't even aware that they originally released Ebola. I've heard all kinds of things. It comes from the inside of caves, maybe crystals. Nobody really knows for sure where Ebola comes from. Do you?
 
 [00:23:38] Leonard G. Horowitz:  
-Yes, I do. It comes from most plausibly, based on the science, John Landon's Litton Bionetics research study that began in 1965, where he took 18 monkeys, he inoculated them with the mother of Ebola, which was Marburg. He actually the mother of Ebola was Marburg. The mother of Marburg was what John Landen used. So like the grandmother of Ebola, John Landen took that. He inoculated that virus into 18 monkeys. 9 of them, he reported, died. The other nine were shipped to vaccine production facilities. Now you remember the movie Outbreak?
+Yes, I do. It comes from most plausibly, based on the science, John Landon's Litton Bionetics research study that began in 1965, where he took 18 monkeys, he inoculated them with the mother of Ebola, which was Marburg. He actually the mother of Ebola was Marburg. The mother of Marburg was what John Landon used. So like the grandmother of Ebola, John Landon took that. He inoculated that virus into 18 monkeys. 9 of them, he reported, died. The other nine were shipped to vaccine production facilities. Now you remember the movie Outbreak?
 
 [00:24:17] Art Bell:  
 Of course.
