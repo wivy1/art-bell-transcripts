@@ -1220,7 +1220,19 @@ Why in the last 24 years have we had to add 20 leap seconds to the atomic clock 
 And the answer is
 
 [01:50:14] Richard C. Hoagland:  
-Something's changing, and when you try to get a serious, straight answer from the physicists and the geologists and the geophysicists, nobody involved with this will give you a straight answer. And it is mind-boggling to imagine that the Earth has slowed down by 20 seconds in the last 24 years, given that measured rates of slowdown or despinning of the Earth are usually measured in milliseconds over thousands of years. On the other hand, it is equally insane to believe that these incredibly precise atomic clocks, which now are the basis system and military aids, and the search crews looking for the A ten, and the positioning and guidance of the ICBMs, and you know boaters and hikers and skiers and I mean our entire infrastructure depends on constant atomic time to within seconds in thousands of years. It's insane to believe that those clocks are all going crazy and have to be readjusted every year. We're going to add in the leap second on June 30th of this year, a few weeks from now. So what's the answer? The answer is the physics is changing, and none of the folks in the know have the guts to simply level with all the rest of us because this changing physics in their mind presages, if I can use a Bellism, some event.
+Something's changing, and when you try to get a serious, straight answer from the physicists and the geologists and the geophysicists, nobody involved with this will give you a straight answer. And it is mind-boggling to imagine that the Earth has slowed down by 20 seconds in the last 24 years, given that measured rates of slowdown or despinning of the Earth are usually measured in milliseconds over thousands of years. On the other hand, it is equally insane to believe that these incredibly precise atomic clocks, which now are the basis of the GPS system and military aids-
+
+[01:51:02] Art Bell:  
+Right.
+
+[01:51:02] Richard C. Hoagland:  
+and the search crews looking for the A ten-
+
+[01:51:04] Art Bell:  
+Right.
+
+[01:51:04] Richard C. Hoagland:  
+and the positioning and guidance of the ICBMs, and you know boaters and hikers and skiers and I mean our entire infrastructure depends on constant atomic time to within seconds in thousands of years. It's insane to believe that those clocks are all going crazy and have to be readjusted every year. We're going to add in the leap second on June 30th of this year, a few weeks from now. So what's the answer? The answer is the physics is changing, and none of the folks in the know have the guts to simply level with all the rest of us because this changing physics in their mind presages, if I can use a Bellism, some event.
 
 [01:51:49] Richard C. Hoagland:  
 Now, actually, Art, it's not an event; it's a series of events.
@@ -1229,10 +1241,16 @@ Now, actually, Art, it's not an event; it's a series of events.
 That may well be.
 
 [01:51:53] Richard C. Hoagland:  
-It is a. If you would draw this on graph paper,
+It is a- If you would draw this on graph paper-
 
 [01:51:56] Art Bell:  
-I'm not a prophet. I don't know. I don't come to conclusions about what it's going to be. I don't know, Richard.
+I'm not a prophet. I don't know. I don't-
+
+[01:51:57] Richard C. Hoagland:  
+It is going up.
+
+[01:51:58] Art Bell:  
+come to conclusions about what it's going to be. I don't know, Richard.
 
 [01:52:01] Richard C. Hoagland:  
 The physics is changing. I keep terming it a rise in the physics. Why do I call it a rise? Because, for one thing, things are happening at a faster and faster pace.
@@ -1247,13 +1265,31 @@ That's the quickening you talk about.
 You bet.
 
 [01:52:15] Richard C. Hoagland:  
-For another thing, things are becoming more polarized. The good are getting better, and the bad are getting worse. You have huge mass, you know, conflagrations. You have inordinate examples of human inhumanity to other humans. I'm thinking of Rwanda and things like that.
+For another thing, things are becoming more polarized. The good are getting better, and the bad are getting worse.
+
+[01:52:24] Art Bell:  
+Mm-hmm.
+
+[01:52:24] Richard C. Hoagland:  
+You have huge mass, you know, conflagrations. You have inordinate examples of human inhumanity to other humans. I'm thinking of Rwanda and things like that.
 
 [01:52:38] Art Bell:  
-Well, we could go on forever. At the same time, politics has become irrelevant. You mentioned it yourself. Politics is irrelevant. Without cares, how do you care? This is fine. Completely
+Well, we could go on forever.
 
-[01:52:46] Richard C. Hoagland:  
-Irrelevant.
+[01:52:39] Richard C. Hoagland:  
+At the same time-
+
+[01:52:39] Art Bell:  
+Politics has become irrelevant. You mentioned it yourself.
+
+[01:52:42] Richard C. Hoagland:  
+Politics is irrelevant.
+
+[01:52:42] Art Bell:  
+Who the hell- who the hell cares how Newt Gingrich pays his fine?
+
+[01:52:44] Richard C. Hoagland:  
+What's going on in Washington is completely irrelevant.
 
 [01:52:47] Art Bell:  
 That's right.

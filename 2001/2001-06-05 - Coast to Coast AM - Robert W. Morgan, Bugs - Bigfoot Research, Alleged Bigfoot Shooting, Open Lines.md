@@ -772,7 +772,7 @@ It had reddish, brownish, red hair. It had hair on the face, completely covering
 He was dead.
 
 [01:02:05] Bugs:  
-Yeah. So we dragged him out. We laid him out side by side. The male was probably six to eight inches taller than a female. Estimating the male to probably be eight foot plus, female seven plus. At him. We got scared because, like in the male, he had sexual organs like a human. We looked at their teeth; they were not human-type teeth. I can't say that they were an ape. I can't say that they were a human. They looked. They had the features of a human overall, but the details were not.
+Yeah. So we drug him out. We laid 'em out side by side. The male was probably six to eight inches taller than a female. Estimating the male to probably be eight foot plus, female seven plus. So we looked at 'em. We got scared because, like in the male, he had sexual organs like a human. We looked at their teeth; they were not human-type teeth. I can't say that they were an ape. I can't say that they were a human. They looked. They had the features of a human overall, but the details were not.
 
 [01:02:56] Art Bell:  
 Okay, Bugs, I want you to hold on. We'll be back to you shortly. We're coming toward a break, and Robert W. Morgan, hold on. Okay, so what do you think Bugs had just shot? Two creatures. We'll get more of a description. We'll get more of a story in a moment. Robert W. Morgan, Bigfoot researcher, and Bugs, whose real name, by the way, I have, along with a map to the location of the bodies of whatever it is you just heard was shot. Oh my! This is Coast to Coast AM.

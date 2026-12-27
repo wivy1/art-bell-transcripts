@@ -1226,7 +1226,19 @@ Now, coincidentally or not, the atom is coded with the same information. Adam an
 David, this is really all quantum, isn't it?
 
 [01:48:19] David B. Sereda:  
-It's quantum. So Dirac's paper is, and the sea of negative energy shows the birth of matter from this singularity. Now, if you could flip your UFO, first of all, reducing it down to zero. This is where the real zero point is, because it's a singularity zero. It's not a dual electric field like we have here. You know, the alternating current that Tesla invented is positive, negative, positive, negative. Right. Well, when you enter singularity, you're so far beyond the speed of light; it's ridiculous. In fact, you can't even use it because everything is instantaneous because there's no resistance. So you could conquer any distance. You could go from here to Andromeda.
+It's quantum.
+
+[01:48:20] Art Bell:  
+Yeah.
+
+[01:48:20] David B. Sereda:  
+So Dirac's paper is, and the sea of negative energy shows the birth of matter from this singularity. Now, if you could flip your UFO, first of all, reducing it down to zero. This is where the real zero point is, because it's a singularity zero. It's not a dual electric field like we have here. You know, the alternating current that Tesla invented is positive, negative, positive, negative.
+
+[01:48:45] Art Bell:  
+Right.
+
+[01:48:45] David B. Sereda:  
+Well, when you enter singularity, you're so far beyond the speed of light; it's ridiculous. In fact, you can't even use it because everything is instantaneous because there's no resistance. So you could conquer any distance. You could go from here to Andromeda.
 
 [01:48:58] Art Bell:  
 Yeah. Well, that would explain the quantum communication that otherwise is completely inexplicable.
