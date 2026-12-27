@@ -305,7 +305,7 @@ Oh, you did?
 Yeah, one of their stores. I was with that radio. You remember them, I guess?
 
 [00:40:47] Art Bell:  
-Oh, of course I do. You must remember the story I told about my AR three, huh?
+Oh, of course I do. You must remember the story I told about my AR-3, huh?
 
 [00:40:52] Caller 6:  
 I remember you said you built one, but

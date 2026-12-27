@@ -1096,7 +1096,7 @@ No, there was no flash on its return. Just it faded back into view. My God! And 
 All right. Now let's go back to you in the control room. You start throwing the switches, and what happened to you, Al?
 
 [01:15:47] Al Bielek:  
-Well, Duncan and I were there. Everything appeared normal at first for about 30 seconds. Then we started to see some strange effects. The field coils of these two huge alternators were driven by tubes, three thousand six L sixes. If anyone knows what a six L six is in the old G version.
+Well, Duncan and I were there. Everything appeared normal at first for about 30 seconds. Then we started to see some strange effects. The field coils of these two huge alternators were driven by tubes, 3,000 6L6s. If anyone knows what a 6L6 is in the old G version.
 
 [01:16:09] Art Bell:  
 Oh, Al,
@@ -1105,13 +1105,13 @@ Oh, Al,
 I know. A lot of tubes.
 
 [01:16:10] Art Bell:  
-I'm a ham operator, Al, and the first ham transmitter I built was a six AG seven driving a six L six.
+I'm a ham operator, Al, and the first ham transmitter I built was a 6AG7 driving a 6L6.
 
 [01:16:19] Al Bielek:  
 Mm-hmm. Okay.
 
 [01:16:20] Art Bell:  
-And so I can imagine three. My God, three thousand six L sixes.
+And so I can imagine three. My God, 3,000 6L6s.
 
 [01:16:27] Al Bielek:  
 Yeah, they generated a little heat and a lot of light. The first thing we noticed is the light was no longer even. It was sort of flickering at a slow rate. It was changing illumination level. He said, "What the blazes is this?"
