@@ -528,7 +528,7 @@ Yes, and they had every right in the world to do that.
 But they didn't.
 
 [00:57:18] Patrick Combs:  
-No. You know, tellers. tell people. People are writing me from all over the world, and they're reading my website, and I'd like to give it out to your listeners later on.
+No. You know, tellers- people are writing me from all over the world, and they're reading my website, and I'd like to give it out to your listeners later on, so that they can see-
 
 [00:57:30] Art Bell:  
 Oh, you may.

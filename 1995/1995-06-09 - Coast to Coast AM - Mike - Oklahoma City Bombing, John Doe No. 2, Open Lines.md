@@ -2220,34 +2220,40 @@ Oh, I understand.
 If there are additional breaks in the story, we'll have Mike back on.
 
 [02:31:41] Caller 24 (Tim):  
-Great. I have one more question about your bulletin board, and that is on. You say there's a program on there that's like you're flying over the surface of Mars, correct?
+Great. I have one more question about your bulletin board, and that is, on- you say there's a program on there that's like you're flying over the surface of Mars, correct?
 
 [02:31:50] Art Bell:  
 That's right. It's called Mars.exe. It's a very short file.
 
 [02:31:57] Caller 24 (Tim):  
-Okay, and I had a friend download. He's very impressed on your bulletin board. board," I said. "It's one of the best he's ever seen."
+Okay, and I had a friend download. He's very impressed on your bulletin board. I said it's one of the best he's ever seen.
 
 [02:32:04] Art Bell:  
 Oh, it's very good. Yes.
 
 [02:32:05] Caller 24 (Tim):  
-And I had I, and I had said it was a. exe, and he said he only got four quick, like, pictures. Is that it, or?
+And I had said it was a D-X-E, and he said he only got four quick, like, pictures. Is that it, or-
 
 [02:32:14] Art Bell:  
-I'm I'm I'm I'm not exactly sure what you meant. It's an .exe file. That means executable file. And no, you can take your mouse and you can move around the surface of Mars, as in a
+I'm not exactly sure what you meant. It's an .exe file. That means executable file. And no, you can take your mouse-
+
+[02:32:25] Caller 24 (Tim):  
+Mm-hmm.
+
+[02:32:25] Art Bell:  
+And you can move around the surface of Mars, as in a-
 
 [02:32:32] Caller 24 (Tim):  
-like you're in a plane or something.
+Like you're in a plane or something?
 
 [02:32:33] Art Bell:  
 Well, no, more like virtual reality.
 
 [02:32:37] Caller 24 (Tim):  
-Ah,
+Ah, okay.
 
 [02:32:37] Art Bell:  
-Okay. So yeah, by all means, call our bulletin board service, and there are a million photographs up there that chronicle, I guess, almost my life at this point, and a lot of things on this program and so many things that have related to this program. You're certainly more than welcome to peruse.
+So yeah, by all means, call our bulletin board service, and there are a million photographs up there that chronicle, I guess, almost my life at this point, and a lot of things on this program and so many things that have related to this program. You're certainly more than welcome to peruse.
 
 [02:34:02] Art Bell:  
 So, as a talk show host, you make judgments. You're making judgments all the time. And as I explained carefully, I hope I went down through all the right channels, talked to the manager of KFOR Television yesterday, spoken to everybody in sight on this subject. Been driving me crazy. You make judgments as you go, and my judgment about Mike was that he was the real McCoy. Do I know this privately? I know. I'll tell you this. I know a little more information about Mike. Yes, that I have promised because, frankly, he's a source. So, I'm not going to bust him. I'm not going to let that out. So, I do know a little more that would add to the credibility of Mike if you knew it. I promise not to give this out for good, solid reasons. That's one. Then two is again, folks. You make judgments. Mike seemed to be the real McCoy to me. Those of you who are able to hear all three hours of the program, you can make your own judgments. This is an important story. Mike said it rather well, not just for Oklahoma City but for America. This bruised us deeply, and I want the truth. I don't know about you. I can't guarantee the road we just went down was the truth. It sounded like it to me. You tell me what you think. Judgments as we go. That's all I can promise. Look here, we had. I'm a little now behind commercially. Thank you very much. We had a big catalog drive for the Sea Crane Company last week. Four? No, excuse me. Six thousand people called. It was the only. It was all that the phone system could handle. Now, a fax that just came in. Art, you didn't mention Newt, Newt Gingrich. He means has agreed to debate Clinton in New Hampshire next week. Well, you're darn right. I didn't. I had no idea they did agree to debate. And I sort of don't believe it. What I had heard is that Newt Gingrich had agreed to travel a bit with President Clinton, and answer questions from the public in a town meeting kind of forum. Now, if that's what you're referring to as a debate, I think that is not a debate. If there is news of a debate between the two that I'm not aware of, then I definitely would love to become aware of it because if there's anything in the world that I would enjoy politically, enjoy, it would be a debate between those two men. I would give substantially to be a part of the audience should such a debate occur. And believe me, I do everything I could to. So, I don't know if I believe it, but that's the facts. West of the Rockies, you're on the air. Hi.

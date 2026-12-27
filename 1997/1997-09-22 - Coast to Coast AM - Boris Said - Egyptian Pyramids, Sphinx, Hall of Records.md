@@ -953,10 +953,22 @@ Uh huh. Well, okay. I got to tell you that Dr. Hawass has never given me an idea
 All right.
 
 [01:37:29] Boris Said:  
-And I next week going to be editing together a 45-minute documentary, which will not be a network documentary. We're going to make it do it with Hi8 and digital footage, and it will not be a network quality show. You know, Charlton Heston is not going to be the narrator. It'll be professional voice, and it will basically be a summary of what I've learned in Egypt in the last two years of this expedition, with a little of the stuff from the West expedition. And what I'm trying to do is I'm trying to raise the money to carry this project on. I'm trying to raise the money to go back and reshoot some of this footage professionally, and somehow get this thing on the air in spite of Doctor Schor and his minions. And what I'm hoping to be able to do is make this tape available. I'd like to make it available to your listeners. Basically, for a donation, we have a we have an expense, a cost, a shipping and handling and production cost that runs to about $9. I mean, it will cost me about 9 bucks of tape to make the tape, duplicate it, and get it shipped out. So any, and I repeat, any donation in excess of that anybody cares to make would go to a wonderful cause, and I will be sending out these tapes within 30 days.
+And I'm next week going to be editing together a 45-minute documentary, which will not be a network documentary. We're going to make it- do it with Hi8 and digital footage, and it will not be a network quality show. You know, Charlton Heston is not going to be the narrator. It'll be professional voice, and it will basically be a summary of what I've learned in Egypt in the last two years of this expedition, with a little of the stuff from the West expedition.
+
+[01:37:57] Art Bell:  
+Mm-hmm.
+
+[01:37:57] Boris Said:  
+And what I'm trying to do is I'm trying to raise the money to carry this project on. I'm trying to raise the money to go back and reshoot some of this footage professionally, and somehow get this thing on the air in spite of Doctor Schor and his minions. And what I'm hoping to be able to do is make this tape available. I'd like to make it available to your listeners. Basically, for a donation, we have an expense, a cost, a shipping and handling and production cost that runs to about $9. I mean, it will cost me about 9 bucks a tape to make the tape, duplicate it, and get it shipped out. So any, and I repeat, any donation in excess of that that anybody cares to make would go to a wonderful cause, and I will be sending out these tapes within 30 days.
 
 [01:38:46] Art Bell:  
-All right, we will tell people how to get involved with that in a moment. Stand by, it's the bottom of the hour. We'll be right back. Boris Said is my guest, telling you now what he has been unable to tell you for two years. All about the pyramids, Boris Said. Right back.
+All right, we will tell people how to get involved with that-
+
+[01:38:49] Boris Said:  
+Yep.
+
+[01:38:49] Art Bell:  
+In a moment. Stand by, it's the bottom of the hour. We'll be right back. Boris Said is my guest, telling you now what he has been unable to tell you for two years. All about the pyramids, Boris Said. Right back.
 
 [01:40:11] Ross Mitchell (recording):  
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
