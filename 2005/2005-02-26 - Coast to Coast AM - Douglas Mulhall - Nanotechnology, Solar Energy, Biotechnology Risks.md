@@ -91,7 +91,7 @@ Yes. Oh, critters all over the place, sir.
 Well, look, at least you did get more than 30 seconds.
 
 [00:16:34] Art Bell:  
-All right, that I did. Thank you very much. Yes, we have coyotes here. They run in packs. Pretty weird late at night. You'll hear them all out there. Yip yip yip yip yip yip yip. Kind of a little strange sound, and when they're in packs, it's kind of eerie to hear them. You know, there's ten, twelve, or more of them out there. East of the Rockies, you're on the air. Top of the morning.
+All right, that I did. Thank you very much. Yes, we have coyotes here. They run in packs. Pretty weird late at night. You'll hear them all out there. Yip yip yip yip yip yip yip. Kind of a little strange sound, and when they're in packs, it's kind of eerie to hear them. You know, there's 10, 12, or more of them out there. East of the Rockies, you're on the air. Top of the morning.
 
 [00:16:58] Caller 2:  
 Top of the morning, Art.

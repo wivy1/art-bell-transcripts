@@ -735,7 +735,7 @@ Sure.
 And just assuming again in a big city like Phoenix that a lot of people are going to come out and tell us on the ten o'clock news exactly what we were watching.
 
 [00:57:28] Art Bell:  
-Sure, Phoenix is two million plus now, isn't it?
+Sure, Phoenix is 2 million plus now, isn't it?
 
 [00:57:31] Sue Watson:  
 Exactly.

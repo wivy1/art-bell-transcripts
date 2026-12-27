@@ -737,10 +737,10 @@ And the universe, well, there are about a hundred billion or a few hundred billi
 Okay.
 
 [01:02:11] Guillermo Gonzalez:  
-And so from my upper limit, multiply 0.01 by 10 to the 11th, is about a billion or so civilizations in the universe as an upper limit.
+And so from my upper limit, multiply 0.01 by 10 to the 11th, is about 1 billion or so civilizations in the universe as an upper limit.
 
 [01:02:22] Art Bell:  
-You're saying an upper limit of a billion could have life?
+You're saying an upper limit of 1 billion could have life?
 
 [01:02:26] Guillermo Gonzalez:  
 Yeah, I would say habitable Earth-like planets.
@@ -1152,7 +1152,7 @@ Oh, all my assumptions, of course, and I think everybody would. So, like I said,
 What are the main objections to your thesis?
 
 [01:38:59] Guillermo Gonzalez:  
-Okay. My thesis that the best places for life in the universe offer the best overall opportunities for scientific discovery. We actually have a chapter, an entire chapter, on objections, possible objections. We list fifteen possible objections.
+Okay. My thesis that the best places for life in the universe offer the best overall opportunities for scientific discovery. We actually have a chapter, an entire chapter, on objections, possible objections. We list 15 possible objections.
 
 [01:39:16] Art Bell:  
 Okay.

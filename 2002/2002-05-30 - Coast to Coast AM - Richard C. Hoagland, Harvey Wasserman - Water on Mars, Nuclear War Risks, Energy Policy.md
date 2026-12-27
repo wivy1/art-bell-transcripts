@@ -2092,7 +2092,7 @@ No, I-
 That's the problem.
 
 [02:06:50] Art Bell:  
-See, that's what I was trying to get at at the beginning of the program. I would like to understand the scale that we're talking about here. I know they have relatively dirty bombs, and I know that they have perhaps a hundred or more between them, and so I don't fully understand the scale of truly how serious it would be for somebody say in Chicago or on the West Coast, how potentially serious it would be. Do we really know?
+See, that's what I was trying to get at at the beginning of the program. I would like to understand the scale that we're talking about here. I know they have relatively dirty bombs, and I know that they have perhaps 100 or more between them, and so I don't fully understand the scale of truly how serious it would be for somebody say in Chicago or on the West Coast, how potentially serious it would be. Do we really know?
 
 [02:07:14] Harvey Wasserman:  
 No, we don't.

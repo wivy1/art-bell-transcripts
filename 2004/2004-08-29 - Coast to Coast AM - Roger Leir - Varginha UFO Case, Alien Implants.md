@@ -554,7 +554,7 @@ Well, it was deeper than we thought it was, too. It was almost adjacent to one o
 Really? Well, by then she'd probably been not real happy anyway. If you're down that deep,
 
 [00:53:14] Roger Leir:  
-No, yeah. So we put in some more anesthetic and had a little more problem. But then when we finally got it out, it was the you know it was like I said I've done you know at that time probably a thousand or more foreign body extractions. That this is the weirdest thing I ever saw. It was a T-shaped affair about a centimeter in each direction.
+No, yeah. So we put in some more anesthetic and had a little more problem. But then when we finally got it out, it was the you know it was like I said I've done you know at that time probably 1,000 or more foreign body extractions. That this is the weirdest thing I ever saw. It was a T-shaped affair about a centimeter in each direction.
 
 [00:53:38] Art Bell:  
 A centimeter.

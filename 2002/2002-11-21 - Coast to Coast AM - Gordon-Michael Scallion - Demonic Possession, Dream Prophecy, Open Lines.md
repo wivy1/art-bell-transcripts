@@ -902,7 +902,7 @@ It's always the way that the people who are now suits.
 Yeah, they're now the suits. Right. I don't know why I'm laughing. So, is there? Do the people who are possessed now, many of them, to use Father Malachi Martin's phrase, perfectly possessed? Are many of them aware of it at some level? Are they aware that it's not fully their consciousness and not fully their bidding that they're doing?
 
 [01:54:24] Gordon-Michael Scallion:  
-No, it's a rarity that people are that are aware of it. I mean, I perhaps have been involved in maybe a hundred such cases of possession and had a chance firsthand to actually experience a possession taking place.
+No, it's a rarity that people are that are aware of it. I mean, I perhaps have been involved in maybe 100 such cases of possession and had a chance firsthand to actually experience a possession taking place.
 
 [01:54:49] Art Bell:  
 What have you seen?

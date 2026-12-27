@@ -1670,7 +1670,7 @@ I have no idea how you get them used to that. Yeah. But you believe that to be t
 Oh, I know it to be the case. I'm a great admirer of Michio Kaku, and he so much in some of his books he's pointed out.
 
 [01:35:54] Art Bell:  
-Yes. Theoretical physicists that's correct believe there'd be eleven or more dimensions.
+Yes. Theoretical physicists that's correct believe there'd be 11 or more dimensions.
 
 [01:35:59] Robert O. Dean:  
 Yeah, I've concluded that we are confronted by what Michio would call a Type II civilization, at least Type II, maybe a Type III. God knows.

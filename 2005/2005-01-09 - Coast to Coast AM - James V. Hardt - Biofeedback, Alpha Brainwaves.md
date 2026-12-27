@@ -704,7 +704,7 @@ Welcome.
 Hi, I just wanted to talk to you about that Global Consciousness Project and some of the information that they've recovered over these a couple events recently.
 
 [00:40:36] Art Bell:  
-Yes, I made sure, incidentally, a weekend ago, that the results from the sixty-some odd EGGs with regard to the tsunami event were posted. I hope you saw them.
+Yes, I made sure, incidentally, a weekend ago, that the results from the 60-some odd EGGs with regard to the tsunami event were posted. I hope you saw them.
 
 [00:40:51] Caller 14 (Pete):  
 I did, and I tried to conceive of what would have registered on that system.

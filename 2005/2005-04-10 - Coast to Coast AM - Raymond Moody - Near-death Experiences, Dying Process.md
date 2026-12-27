@@ -614,7 +614,7 @@ It is rather small. Interestingly, and there was a study reported in the British
 I'm sure there's a lot of don't ask, don't tell philosophy. here. No doubt about it. So some percentage, no doubt, just simply never reported. I can understand that it would still have a profound effect on their lives. I'm sure. Can you describe the typical? Is there a typical NDE doctor that you could describe, or do they vary so very much? I guess it would be interesting if more of them had similarities than not, wouldn't it?
 
 [01:19:57] Raymond Moody:  
-Yeah, I mean there are variations, wide variations, but they are they seem to be variations within limits, and that is that there's about fifteen or so common elements that crop up again and again in many stories, and one person may have three or four of those things, or nine or seven or eight, or nine or ten, or the whole spectrum of it. And it looks as though the longer a person is in a state of cardiac arrest, the more likely they seem to be to report more of these features. So it seems that the experience gets deeper the longer the cardiac arrest persists.
+Yeah, I mean there are variations, wide variations, but they are they seem to be variations within limits, and that is that there's about 15 or so common elements that crop up again and again in many stories, and one person may have three or four of those things, or nine or seven or eight, or nine or ten, or the whole spectrum of it. And it looks as though the longer a person is in a state of cardiac arrest, the more likely they seem to be to report more of these features. So it seems that the experience gets deeper the longer the cardiac arrest persists.
 
 [01:20:42] Art Bell:  
 And how many of these are reported as positive versus negative?

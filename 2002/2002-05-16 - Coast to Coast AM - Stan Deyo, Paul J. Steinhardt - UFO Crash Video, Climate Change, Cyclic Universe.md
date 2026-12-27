@@ -1184,7 +1184,7 @@ Well, good morning, everybody. Doctor Paul Steinhardt, Professor Paul Steinhardt
 I think it's well. I think string theory is a very promising attempt to formulate a unified theory of gravity and other forces. It's a premature to say whether it's correct or not.
 
 [01:51:22] Art Bell:  
-What about the possibility of other dimensions, perhaps as many as eleven or more?
+What about the possibility of other dimensions, perhaps as many as 11 or more?
 
 [01:51:29] Paul J. Steinhardt:  
 That is something that is part of string theory and seems quite plausible. These extra dimensions outside of the three space that we know and the one time that we know would be curled up or bounded in some way, so that there would be something that we don't experience in our everyday lives. They're at such microscopic extent that we don't notice them. That's what the theory suggests, and that seems quite plausible. It's part of the- It's all wrapped up in the powerful way that string theory explains a lot of the things that we understand about elementary particles and forces.

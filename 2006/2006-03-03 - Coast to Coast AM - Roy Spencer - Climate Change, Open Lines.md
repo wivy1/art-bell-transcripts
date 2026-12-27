@@ -455,7 +455,7 @@ Well, I mean, this is common with all scientists-people that work in their own s
 Sure.
 
 [00:44:15] Roy Spencer:  
-And he's worked on this a long time and put a lot of work into his model, so I can completely understand him believing it. And in fact, his may be the best model out of the twenty or so models that are run around the world, you know, to tackle this problem.
+And he's worked on this a long time and put a lot of work into his model, so I can completely understand him believing it. And in fact, his may be the best model out of the 20 or so models that are run around the world, you know, to tackle this problem.
 
 [00:44:30] Art Bell:  
 Well, is there any objective evidence that it is the best? I've seen it referred to as the best by some. Is that likely?

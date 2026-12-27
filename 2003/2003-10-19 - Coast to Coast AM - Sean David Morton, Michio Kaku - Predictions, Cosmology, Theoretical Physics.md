@@ -377,7 +377,7 @@ All right, listen, buddy, you do real well when grabbed by the scruff of the nec
 Thank you.
 
 [00:41:52] Art Bell:  
-Take care. That was all right. Now there's probably I don't know ten or twelve different things that you can write down that he just said, and we'll hold him to them. But in the past, Sean's been pretty good. Listen, we're going to take a break, and when we come back on the other side, prepare yourself for one of the greatest minds in the world, that of Dr. Michio Kaku. In the middle of the night, you're listening to Coast to Coast AM.
+Take care. That was all right. Now there's probably I don't know 10 or 12 different things that you can write down that he just said, and we'll hold him to them. But in the past, Sean's been pretty good. Listen, we're going to take a break, and when we come back on the other side, prepare yourself for one of the greatest minds in the world, that of Dr. Michio Kaku. In the middle of the night, you're listening to Coast to Coast AM.
 
 [00:43:51] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator, and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.

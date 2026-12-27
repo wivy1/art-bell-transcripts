@@ -2287,7 +2287,7 @@ Well, I'm really surprised you haven't felt one of the fours they've had there i
 Right, all right. Well, I think I once asked you, and it was kind of an interesting answer, as I recall. If you could be at the site of a very large earthquake, would you do it? Would you go there?
 
 [02:43:27] Jim Berkland:  
-Yes, but I wouldn't be on top of the county building, as it was for the Loma Prieta quake. That's the only quake of the eighty-plus that I have felt. The only one that ever frightened me. I didn't think the building was going to withstand it. It was moving back and forth about 5 feet. My office was a shambles. All my rocks and books that toppled over on the facing east and the open. I couldn't see the floor. Shelves dropping. It was quite an experience. And -
+Yes, but I wouldn't be on top of the county building, as it was for the Loma Prieta quake. That's the only quake of the 80-plus that I have felt. The only one that ever frightened me. I didn't think the building was going to withstand it. It was moving back and forth about 5 feet. My office was a shambles. All my rocks and books that toppled over on the facing east and the open. I couldn't see the floor. Shelves dropping. It was quite an experience. And -
 
 [02:43:56] Art Bell:  
 Well, I lived 10 years of my life on the island of Okinawa, Jim, and I went through a lot of really big earthquakes. And I would have no desire whatsoever to experience another one. And I have experienced several. We had a pretty good one here in the desert, as you know, a number of years ago.

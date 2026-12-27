@@ -723,7 +723,7 @@ Approximately 62 children were there at the time.
 Okay.
 
 [01:31:18] J. J. Hurtak:  
-John and I had the opportunity to talk upwards of as many there as possible, upwards of fifty, plus some were somewhat guarded what they said? Obviously, the head constable of the school was a bit perplexed that so many of the students would come forth so readily and openly, unashamedly, and state, for the record, that they had seen other beings.
+John and I had the opportunity to talk upwards of as many there as possible, upwards of 50, plus some were somewhat guarded what they said? Obviously, the head constable of the school was a bit perplexed that so many of the students would come forth so readily and openly, unashamedly, and state, for the record, that they had seen other beings.
 
 [01:31:49] Art Bell:  
 Well, this would be a life-altering experience. I mean, if I heard the story correctly, they saw not only saw other beings, but actually saw a ship as well, didn't they?

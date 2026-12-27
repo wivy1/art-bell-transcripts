@@ -2020,7 +2020,7 @@ Yes.
 Well, that will contribute to our downfall, collectively.
 
 [02:31:43] Art Bell:  
-You say global scale. Do you have any idea? I mean, we are now what six billion and more on the planet. How many of us?
+You say global scale. Do you have any idea? I mean, we are now what 6 billion and more on the planet. How many of us?
 
 [02:31:56] Edward A. Dames:  
 I think I would have to agree with the biblical prophets: a third of the people.
