@@ -1169,25 +1169,67 @@ Oh yeah.
 As we state there, my friend, whatever the UFO mystery is, you know, it's an integral part of who we are, and it goes back farther than we are, and coexists with us.
 
 [01:51:48] Art Bell:  
-Well, I think we had it right in The Source. I still think we had it right in The Source. I think there is somewhere some commonality that explains all of this.
+Well, I think we had it right in The Source. I still think we had it right in The Source. I think there is somewhere some commonality
+
+[01:51:59] Brad Steiger:  
+Yes.
+
+[01:51:59] Art Bell:  
+That explains all of this.
 
 [01:52:00] Brad Steiger:  
 Yes.
 
 [01:52:00] Art Bell:  
-Now, lately, scientists have been talking a great deal about this non-locality business. I don't know if you've been keeping up with that or not. Mm-hmm. But that everything, everything literally is connected at some level that we don't feel and interact with and understand for the most part, except occasionally.
+Now, lately, scientists have been talking a great deal about this non-locality business. I don't know if you've been keeping up with that or not.
+
+[01:52:07] Brad Steiger:  
+Mm-hmm. Mm-hmm.
+
+[01:52:08] Art Bell:  
+But that everything, everything literally is connected
+
+[01:52:13] Brad Steiger:  
+Yes.
+
+[01:52:13] Art Bell:  
+At some level that we don't feel and interact with and understand for the most part, except occasionally.
 
 [01:52:18] Brad Steiger:  
-Well, and again, I feel ashamed tonight, all the gratuitous plugs I'm making, but many people have written to me in regard to The Source, saying that exciting throughout, but the last chapter is worth the price alone, where we tie it all together and say exactly that. Sure. Sure. It is all connected.
+Well, and again, I feel ashamed tonight, all the gratuitous plugs I'm making, but many people have written to me in regard to The Source, saying that exciting throughout, but the last chapter is worth the price alone, where we tie it all together
+
+[01:52:36] Art Bell:  
+Sure.
+
+[01:52:36] Brad Steiger:  
+And say exactly that.
+
+[01:52:37] Art Bell:  
+Sure.
+
+[01:52:37] Brad Steiger:  
+Where it is all connected.
 
 [01:52:39] Art Bell:  
-Yeah, that's right. That it's all connected. All connected.
+Yeah, that's right. That it's all connected.
+
+[01:52:41] Brad Steiger:  
+All connected.
+
+[01:52:42] Art Bell:  
+And now-
 
 [01:52:42] Brad Steiger:  
 You can't separate it.
 
 [01:52:43] Art Bell:  
-And now, well, you know, I talk to the remote viewers. I think they probably navigate in a source of non-locality. I think that all kinds of things may exist in this non-locality, and everything exists in this non-locality. So a single source may be absolutely true in the end. Do you think? And I ask you, I've asked you this over many programs, that the veil is lifting or thinning, or that more and more of this appears to be going on, and we're headed some towards some sort of a revelation-like event.
+And now, well, you know, I talk to the remote viewers.
+
+[01:52:47] Brad Steiger:  
+Mm-hmm.
+
+[01:52:47] Art Bell:  
+I think they probably navigate in a source of non-locality. I think that all kinds of things may exist in this non-locality, and everything exists in this non-locality. So a single source may be absolutely true in the end. Do you think? And I ask you, I've asked you this over many programs, that the veil is lifting or thinning, or that more and more of this appears to be going on, and we're headed some towards some sort of a revelation-like event.
 
 [01:53:22] Brad Steiger:  
 You've asked me that many, many times, as you said, and I think my answer has been a little different each time. This time, I'm going to say, I to me, the evidence is extraordinarily firm that the veil is becoming exceedingly thin, and I think we are in a cycle where phenomena people are having such incredible experiences. People who didn't dream of having them, who even scoffed at them, are having profound spiritual, metaphysical experiences. I think the veil is becoming very, very thin. And now you're going to ask what I think that means, and I think it's the fact that the seen and unseen world, or the shadow world as I call it, with the shadow people, is becoming more and more visible, and I think it's not just happening. See, before it was happening to people of a certain sensitivity, a certain rapport.

@@ -98,16 +98,58 @@ Right.
 And that, as you know, was the first time that this issue of the paparazzi and the media's reflectiveness started. And from then on, everybody picked up on it. And to me, the media basically used it as an excuse to talk about themselves.
 
 [00:25:59] Art Bell:  
-Well, I'm not sure that would be considered something they would want to do. They did it because the early news was that the paparazzi were to blame. I just couldn't see that could possibly be, and I still, frankly, doubt that is the case. I think they just were a bunch of what they are-right vultures.
+Well, I'm not sure that would be considered something they would want to do. They did it because the early news was that the paparazzi were to blame. I just couldn't see that could possibly be, and I still, frankly, doubt that is the case. I think they just were a bunch of what they are-
+
+[00:26:23] Caller 2 (Sarah):  
+Right.
+
+[00:26:24] Art Bell:  
+Vultures.
 
 [00:26:25] Caller 2 (Sarah):  
 Well, I agree with you. But one of the things that I have noticed over the past few years is that when something like this happens, initially the media seems to be reporting the incident, and then they're sort of reporting on how well they cover the incident. And to me, this is just part of the media being enamored of itself. And I just, I to me,
 
 [00:26:50] Art Bell:  
-Well, I you know, I had very personal experience with the media after the Heaven's Gate business, and what I learned is the media, as soon as story breaks, they pick up on how they're going to cover it and what their angle is going to be. And their angle, they decided, would be the paparazzi. Uh huh. And yes, then they got. I watched CNN very carefully, and they got the National Enquirer, and they got all the rest of them on there as many as they could, and they were all pointing fingers at each other, and they were saying, "Well, we don't do that. Well, we don't bid on that kind of picture. Right. Well, we only had her on the cover forty-seven times. Well, you know, this and that, and blaming each other. And I sat there thinking there's more to it. They ought to wait. Yeah. But they didn't. And the media will decide the way it wants to tell a story. And then when something comes along to spoil their angle on a story, in this case, the fact that the driver was drunk, right? They don't know what to do, and for about oh, I would say eight to ten hours after the news broke about the driver being drunk, they were still on the paparazzi angle because they didn't know how to leave it.
+Well, I you know, I had very personal experience with the media after the Heaven's Gate business,
+
+[00:26:56] Caller 2 (Sarah):  
+Mm-hmm.
+
+[00:26:56] Art Bell:  
+And what I learned is the media, as soon as the story breaks, they pick up on how they're going to cover it and what their angle is going to be. And their angle, they decided, would be the paparazzi.
+
+[00:27:10] Caller 2 (Sarah):  
+Uh huh.
+
+[00:27:10] Art Bell:  
+And yes, then they got. I watched CNN very carefully, and they got the National Enquirer, and they got all the rest of them on there as many as they could, and they were all pointing fingers at each other, and they were saying, "Well, we don't do that. Well, we don't bid on that kind of picture."
+
+[00:27:27] Caller 2 (Sarah):  
+Right.
+
+[00:27:27] Art Bell:  
+"Well, we only had her on the cover forty-seven times." Well, you know, this and that, and blaming each other. And I sat there thinking there's more to it. They ought to wait.
+
+[00:27:38] Caller 2 (Sarah):  
+Yeah.
+
+[00:27:38] Art Bell:  
+But they didn't. And the media will decide the way it wants to tell a story. And then when something comes along to spoil their angle on a story, in this case, the fact that the driver was drunk,
+
+[00:27:50] Caller 2 (Sarah):  
+Right.
+
+[00:27:51] Art Bell:  
+They don't know what to do, and for about oh, I would say eight to ten hours after the news broke about the driver being drunk, they were still on the paparazzi angle because they didn't know how to leave it.
+
+[00:28:03] Caller 2 (Sarah):  
+Right. Right.
+
+[00:28:04] Art Bell:  
+So, well.
 
 [00:28:05] Caller 2 (Sarah):  
-Right. So, well, anyway, well, thank you,
+Anyway, well, thank you.
 
 [00:28:06] Art Bell:  
 Thank you very much for the call, and have a good morning. A wild card line, you're on the air.
@@ -770,7 +812,19 @@ I have not yet seen it.
 You haven't?
 
 [01:10:19] Art Bell:  
-Nope. You have not seen it. Nope. Is it worth seeing?
+Nope.
+
+[01:10:20] Caller 12:  
+You have not seen it.
+
+[01:10:21] Art Bell:  
+Nope.
+
+[01:10:22] Caller 12:  
+Um-
+
+[01:10:22] Art Bell:  
+Is it worth seeing?
 
 [01:10:23] Caller 12:  
 It is worth seeing. I think it is worth seeing.

@@ -119,10 +119,16 @@ Right. That's right.
 At that point, we got in the truck and let's we said let's go follow the damn thing and.
 
 [00:25:14] Art Bell:  
-No, it was moving.
+Now, it was moving.
 
 [00:25:16] Carl Lynch:  
-Well, it was moving just under like the speed of your regular air traffic. Wasn't going super slow. And but you, we realized there's no way we were going to catch up with it in the truck. So I got probably close to two minutes of video of this thing.
+Well, it was moving just under like the speed of your regular air traffic.
+
+[00:25:21] Art Bell:  
+Uh-huh.
+
+[00:25:21] Carl Lynch:  
+Wasn't going super slow. And but you know, we realized there's no way we were going to catch up with it in the truck. So I got probably close to two minutes of video of this thing.
 
 [00:25:35] Art Bell:  
 Yeah. So you finally- I mean, at what you just said, what? Given up and going to continue where we were headed, or?
@@ -134,16 +140,28 @@ We went back to my brother's house and showed him. He was the first one I got to
 Really?
 
 [00:25:51] Carl Lynch:  
-Look what we got.
+Look what we got. Mm-hmm.
 
 [00:25:52] Art Bell:  
-Mm-hmm. Mm-hmm. And when it really came into focus, what did he say?
+And- mm-hmm. And when it really came into focus, what did he say?
 
 [00:25:57] Carl Lynch:  
 He was blown away. He had seen something very similar to that years ago when he was- he's a coon hunter. He used to go coon hunting, and they were out one night and they had seen a light coming through the woods, and by the time I got to him, it was actually a silent craft that was flying right over top of him, and all he saw was the back end of it. And he said it looked similar to what I got on video.
 
 [00:26:25] Art Bell:  
-You know what? It looks similar to a lot of things. It looks similar, in fact, to the craft that in the movie about the abduction of Travis Walton. It looks similar to me to that craft as well. I think that was Fire in the Sky, wasn't it? Fire in the Sky. Yeah. And it looks like that. It looks like something out of Close Encounters of the Third Kind. I mean, what? You know, there's no way that's any kind of terrestrial craft. Period.
+You know what? It looks similar to a lot of things. It looks similar, in fact, to the craft that in the movie about the abduction of Travis Walton. It looks similar to me to that craft as well.
+
+[00:26:36] Carl Lynch:  
+Wow. Mm-hmm.
+
+[00:26:38] Art Bell:  
+I think that was Fire in the Sky, wasn't it?
+
+[00:26:41] Carl Lynch:  
+Right.
+
+[00:26:41] Art Bell:  
+Fire in the Sky. Yeah. And it looks like that. It looks like something out of Close Encounters of the Third Kind. I mean, what? You know, there's no way that's any kind of terrestrial craft. Period.
 
 [00:26:52] Carl Lynch:  
 Yeah, we're still trying to figure it out. And I mean, looking at it with Photoshop and you know adjusting the contrast and brightness and just trying to figure, trying to see some more something else there.
