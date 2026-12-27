@@ -760,13 +760,16 @@ O-U-R?
 Or O-U-R. Well, who cares? It doesn't mean anything in meaning. But if you need in a manuscript in a book in 15 verses in whatever in a letter string, if you need the letters to get hits for a code, every letter matters.
 
 [01:38:06] Grant Jeffrey:  
-Michael, can I ask a question? Do the same thing.
+Michael, can I ask a question?
+
+[01:38:07] Michael Heiser:  
+And they did the same thing in-
 
 [01:38:09] Art Bell:  
-But I think that Grant's argument was that even if there are errors, if they're
+But I think that Grant's argument was that even if there are errors, if they're-
 
 [01:38:14] Michael Heiser:  
-Not errors. They're just spelling style,
+They're not errors. They're just spelling style.
 
 [01:38:16] Art Bell:  
 Or whatever you want to call it. Inaccuracies from what originally was intended. How about if we use that phrase? That it wouldn't destroy the Bible code. It would just perhaps cripple it a little bit. But you would see enough of the code because-

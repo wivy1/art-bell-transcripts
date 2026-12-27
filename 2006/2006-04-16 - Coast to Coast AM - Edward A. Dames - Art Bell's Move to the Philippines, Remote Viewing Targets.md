@@ -842,10 +842,10 @@ Okay. The first dairy cow today, the report was today in Canada with bovine spon
 Okay.
 
 [01:04:36] Edward A. Dames:  
-So
+So that's-
 
 [01:04:37] Art Bell:  
-That. But again, one of the rough areas was not just location with remote viewing. It's always been admitted, I think, that timelines were extremely difficult. Sometimes you could only mark them by some other event, and so you'd end up saying, "Well, when you see Mount So and So erupt, then look for something else to happen soon thereafter."
+But again, one of the rough areas was not just location with remote viewing. It's always been admitted, I think, that timelines were extremely difficult. Sometimes you could only mark them by some other event, and so you'd end up saying, "Well, when you see Mount So and So erupt, then look for something else to happen soon thereafter."
 
 [01:04:57] Edward A. Dames:  
 Correct. And the nearest recognizable preceding event, a bracketing, a window to bracket it.

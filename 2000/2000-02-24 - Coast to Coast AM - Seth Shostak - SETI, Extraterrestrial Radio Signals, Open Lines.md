@@ -1751,12 +1751,8 @@ Well.
 It wouldn't be that much different than the movie. You'd have guys in there with guns.
 
 [01:59:05] Seth Shostak:  
-Yeah. Well, they don't know the difficulties of the local roads. That's
+Yeah. Well, they don't know the difficulties of the local roads. That's for sure.
 
-[01:59:09] Art Bell:  
-For sure.
-
-[01:59:11] Seth Shostak:  
 But see, the reason I don't believe that is because, to begin with, remember this is not like hiding some sort of evidence, right? It isn't that we've got.
 
 [01:59:20] Art Bell:  

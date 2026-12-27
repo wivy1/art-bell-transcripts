@@ -2648,10 +2648,10 @@ Exactly.
 You know, I mean, because I don't know. I mean, I guess it was the guest that you had on previous to the call-ins talking about that she felt she needed to come forward, even though she was kind of shunned from society.
 
 [03:22:46] Art Bell:  
-Yeah, she was
+Yeah, she was-
 
 [03:22:47] Caller 17 (Lisa):  
-kind of made like you know the jester or whatever.
+She felt kind of made like you know the jester or whatever. I don't know.
 
 [03:22:50] Art Bell:  
 Yeah, she was really something, wasn't she?

@@ -1625,7 +1625,13 @@ The Maryland National Guard was already landed at 8:30 at Davis-Monthan Air Forc
 There were actually. I think this whole thing was kind of split into two segments. One that occurred around 8:30 local time, and another that occurred around ten. Is that right, Peter?
 
 [01:48:07] Peter Davenport:  
-There were events all during that time, but there were clusters of events, and I think you have it right. Are a lot of early ones, and then later quarter of ten or so.
+There were events all during that time, but there were clusters of events, and
+
+[01:48:12] Jim Dilettoso:  
+Yes.
+
+[01:48:12] Peter Davenport:  
+I think you have it right, Art. A lot of early ones, and then later quarter of ten or so.
 
 [01:48:16] Jim Dilettoso:  
 Yes, which Michael Tanner has precisely clustered into a taxonomy that reveals that it wasn't one formation or one large ship with orbs breaking away from it. They were separate command and control objects going on.
@@ -1634,10 +1640,22 @@ Yes, which Michael Tanner has precisely clustered into a taxonomy that reveals t
 In military, we call that a cluster flight.
 
 [01:48:36] Jim Dilettoso:  
-We call it a fuster flight, which is better than
+We call it a fuster flight, which is better than a fuster cluck.
 
 [01:48:42] Art Bell:  
-A fuster. Yes. Well, yes. Anyway, so gentlemen, or gentlemen. Jim, if you had to give a capsule analysis of your findings, which by now you should be able to do, you would say what?
+Yes. Well, yes. Anyway, so gentlemen, or gentlemen. Jim, if you had to give a capsule analysis of your findings,
+
+[01:48:57] Jim Dilettoso:  
+Yes.
+
+[01:48:57] Art Bell:  
+Which by now you should be able to do,
+
+[01:49:00] Jim Dilettoso:  
+Yeah.
+
+[01:49:00] Art Bell:  
+You would say what?
 
 [01:49:01] Jim Dilettoso:  
 I would say, logistically, I can't see how and why our government or military would organize and allow something like this to happen and come up with such a weak cover-up later. That aside, there's some interesting other things.
