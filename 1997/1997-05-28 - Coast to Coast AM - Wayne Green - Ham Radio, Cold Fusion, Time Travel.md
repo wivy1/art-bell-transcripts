@@ -2111,7 +2111,7 @@ Right. Well, you see, it's because of the because of induct, because of the resi
 Right.
 
 [01:59:11] Caller 5:  
-See, when you have a super, like, like they did make a room temperature superconductor, had to do with the fullerene, a buckyball, what they call it, C sixty carbon sixty. Added on the Nova picture, and what this, what these oil company scientists found out was that by adding a certain other element to it, you created a superconductor. Therefore, no resist. Therefore, you can create. Well, let me let me tell you. Ever insulating circuits.
+See, when you have a super, like, like they did make a room temperature superconductor, had to do with the fullerene, a buckyball, what they call it, C60 carbon-60. Added on the Nova picture, and what this, what these oil company scientists found out was that by adding a certain other element to it, you created a superconductor. Therefore, no resist. Therefore, you can create. Well, let me let me tell you. Ever insulating circuits.
 
 [01:59:41] Art Bell:  
 Yeah.
