@@ -4366,7 +4366,7 @@ I use AOL because you can have five email addresses,
 Right?
 
 [02:38:28] Caller 28 (Commander Keyboard):  
-And up to two meg's of web storage space for each address.
+And up to two megs of web storage space for each address.
 
 [02:38:32] Art Bell:  
 If you say any more, it'll constitute an advertisement.

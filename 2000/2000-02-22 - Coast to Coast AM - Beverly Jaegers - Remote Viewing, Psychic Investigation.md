@@ -1132,7 +1132,7 @@ Oh, golly, no. No, no, no. That's not. That's not part of. No, we're not asked t
 The other 10%. And nevertheless, you are aware that there is something that follows this physical existence. In other words, we are-we are more than just our physical.
 
 [01:07:18] Beverly Jaegers:  
-This may sound strange to you, but the first time I ever saw a ghost, I had no idea it was a ghost. I had a friend that I was associated with in Cub Scouting, we were both grandmother's, and I was down at her house quite frequently. We were coordinating programs for the scouts, and whenever I was in her kitchen, there was always this gorgeous collie lying in the doorway. And one day, when I was down there, I mentioned to her that that was pretty one of the prettiest collies I'd ever seen. And she stopped cold and looked at me, and she said, "What collie?" And I said, "That one there."
+This may sound strange to you, but the first time I ever saw a ghost, I had no idea it was a ghost. I had a friend that I was associated with in Cub Scouting, we were both grandmothers, and I was down at her house quite frequently. We were coordinating programs for the scouts, and whenever I was in her kitchen, there was always this gorgeous collie lying in the doorway. And one day, when I was down there, I mentioned to her that that was pretty one of the prettiest collies I'd ever seen. And she stopped cold and looked at me, and she said, "What collie?" And I said, "That one there."
 
 [01:07:55] Beverly Jaegers:  
 And she said, "What do you see?" And I told her, "Sable and white, beautiful thing." And she said, "That dog died ten years ago."
