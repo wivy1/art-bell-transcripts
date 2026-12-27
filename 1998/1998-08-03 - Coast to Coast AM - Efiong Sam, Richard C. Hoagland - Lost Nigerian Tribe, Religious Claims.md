@@ -2378,13 +2378,25 @@ I know, but you are making predictions based on what? What did you say? The next
 Well, next, let's just go with the next 100 years.
 
 [02:41:58] Art Bell:  
+You-
+
+[02:41:58] Caller 19 (Bill):  
+Don't even go two thousand.
+
+[02:41:58] Art Bell:  
 You just went with the next two thousand.
 
 [02:42:02] Caller 19 (Bill):  
 Well, I'd mentioned 2,000 years. That'd been accidental. Okay, but let's just go with the next 100 years. Let's work on that. What I was talking about the 1,000 years was the language being changed.
 
 [02:42:14] Art Bell:  
-I understand. In itself, I know, but I mean, the minute you finished that criticism, which I accept,
+I understand.
+
+[02:42:15] Caller 19 (Bill):  
+In itself.
+
+[02:42:15] Art Bell:  
+I know, but I mean, the minute you finished that criticism, which I accept,
 
 [02:42:19] Caller 19 (Bill):  
 Okay,
@@ -2393,7 +2405,7 @@ Okay,
 you turned around and made your own prediction for the next 2,000 years.
 
 [02:42:23] Caller 19 (Bill):  
-Yeah, we would not be in the dark ages. What I said.
+Yeah, we would not be in the dark ages is what I said.
 
 [02:42:25] Art Bell:  
 That's what you said. Yeah,
@@ -2402,19 +2414,31 @@ That's what you said. Yeah,
 that's correct, and I do not believe it.
 
 [02:42:28] Art Bell:  
-Based on what? And
+Based on what?
 
 [02:42:29] Caller 19 (Bill):  
-what? And I was going to present.
+Even in the- and what- and I was going to present.
 
 [02:42:30] Art Bell:  
-Well, a minute. Based on based on what?
+Well, wait a minute. Based on-
+
+[02:42:31] Caller 19 (Bill):  
+I was going to-
+
+[02:42:31] Art Bell:  
+Based on what?
 
 [02:42:33] Caller 19 (Bill):  
 I was going to prefix it, that come back even to the next 1,000 years and the next 1,000 years that we're going to have, that we wouldn't be in the dark ages.
 
 [02:42:40] Art Bell:  
-All right. Thank you. Thank you. All right. Thank you. Enlightened. All right. Well, look, anything could happen, but on the one hand, you criticize those who talk about coming from the future, a couple of thousand years. Actually, not even that far. 2063 is what I recall. And you're making your own projections based on nothing that I heard for the next 2,000 years. West of the Rockies, you're on the air.
+All right.
+
+[02:42:40] Caller 19 (Bill):  
+That we are going to be enlightened.
+
+[02:42:40] Art Bell:  
+Thank you. Thank you. All right. Thank you. Enlightened. All right. Well, look, anything could happen, but on the one hand, you criticize those who talk about coming from the future, a couple of thousand years. Actually, not even that far. 2063 is what I recall. And you're making your own projections based on nothing that I heard for the next 2,000 years. West of the Rockies, you're on the air.
 
 [02:43:09] Caller 20 (Mark):  
 Hello, Art.

@@ -277,19 +277,19 @@ Well, you know, but we are intelligent people, and we are born with a weird gene
 Yeah.
 
 [00:35:42] Caller 4 (Michael):  
-But
+I don't know, but-
 
 [00:35:42] Art Bell:  
-That might be it-a musical gene. I'm
+That might be it-a musical gene. I'm sure.
 
 [00:35:44] Caller 4 (Michael):  
-Sure. Well, you know, but but what comes down to is like, I watch people almost try to destroy themselves, and it's part of the quickening. It's part of like a like where like all this comes down to like you know they don't understand what's really happening in the world right now, and I try to explain this to them because. Do
+Well, you know, but what comes down to is like, I watch people almost try to destroy themselves, and it's part of the quickening. It's part of like a like where like all this comes down to like you know they don't understand what's really happening in the world right now, and I try to explain this to them because-
 
 [00:36:05] Art Bell:  
-You understand what's happening?
+Do you understand what's happening?
 
 [00:36:07] Caller 4 (Michael):  
-Well, I don't understand it. I listen.
+Well, I don't understand it. I listen to-
 
 [00:36:10] Art Bell:  
 Well, then how can you explain it to them?

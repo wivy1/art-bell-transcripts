@@ -239,13 +239,19 @@ Yeah.
 I interviewed Dr. Deutsberg.
 
 [00:20:06] Leonard G. Horowitz:  
-Yeah. Well, see, Dr. Deutsberg, I can tell you some fascinating things about Dr. Deutsberg's early research, because he developed numerous AIDS-like viruses with Dr. Robert Gallo and under NCI contract. In fact, Dr. Duesberg was, and I show you his contract in Emerging Viruses, AIDS, and Ebola. I show you his specific contract. He was taking type C animal cancer viruses and doing the same types of studies with these viruses that Dr. Gallo was working with monkeys with written biodynamics researchers. Duesberg was doing it in chickens, and even at one point, you know, Duesberg is claiming to this day he's the doctor for most of your listeners who may not know Duesberg. He's the doctor that's been claiming that HIV does not cause AIDS. Do
+Yeah. Well, see, Dr. Deutsberg, I can tell you some fascinating things about Dr. Deutsberg's early research, because he developed numerous AIDS-like viruses with Dr. Robert Gallo and under NCI contract. In fact, Dr. Duesberg was, and I show you his contract in Emerging Viruses, AIDS, and Ebola. I show you his specific contract. He was taking type C animal cancer viruses and doing the same types of studies with these viruses that Dr. Gallo was working with monkeys with written biodynamics researchers. Duesberg was doing it in chickens, and even at one point, you know, Duesberg is claiming to this day he's the doctor for most of your listeners who may not know Duesberg. He's the doctor that's been claiming that HIV does not cause AIDS.
 
 [00:20:51] Art Bell:  
-You agree with him?
+Do you agree with him?
 
 [00:20:53] Leonard G. Horowitz:  
-I agree with that. Well, actually, I agree that HIV is a co-factor. I'm less strong about it than he is. See when I see Doctor Duesberg. Now you have to understand I'm an expert in media. I'm not an expert in virology. I'm an expert in media. I know how the media is used to twist people's minds and for what purposes. And I can tell you that what Doctor Duesberg is not saying is more important than the 80% of what he's saying. The 80% of what he's saying is that HIV does not cause AIDS. That the drugs, lifestyle risks, poppers, yep, and the AZT, ddI, 3TC, protease inhibitors, all that stuff is killing people. I agree. It is. There's probably more people dying from those drugs than the people dying from the actual virus.
+I agree with that. Well, actually, I agree that HIV is a co-factor. I'm less strong about it than he is. See when I see Doctor Duesberg. Now you have to understand I'm an expert in media. I'm not an expert in virology. I'm an expert in media. I know how the media is used to twist people's minds and for what purposes. And I can tell you that what Doctor Duesberg is not saying is more important than the 80% of what he's saying. The 80% of what he's saying is that HIV does not cause AIDS. That the drugs, lifestyle risks, poppers,
+
+[00:21:29] Art Bell:  
+Yep.
+
+[00:21:30] Leonard G. Horowitz:  
+And the AZT, ddI, 3TC, protease inhibitors, all that stuff is killing people. I agree. It is. There's probably more people dying from those drugs than the people dying from the actual virus.
 
 [00:21:42] Art Bell:  
 Well, let me tell you what-that's what he said about AZT, that it's killing people. And he said, "Look, the immune system does, when you take AZT, show a brief spike. It shows a spike, and and you get a better count for a little while, but then it quickly goes downhill from there." And he claims that AZT is actually what's killing the people.
@@ -1517,10 +1523,10 @@ Very quickly,
 Monday, Deep River Bookstore in Santa Monica, California.
 
 [01:50:47] Art Bell:  
-All right, all right, Doctor. It has been a distinct pleasure. Thank you, pleasure. I don't know if that's the right word. It's been very informative, Doctor. Well, thanks a
+All right, all right, Doctor. It has been a distinct pleasure. Thank you. Pleasure, I don't know if that's the right word. It's been very informative, Doctor.
 
 [01:50:56] Leonard G. Horowitz:  
-Lot. I appreciate your airing all this information, it's so urgent that we let people know. And God bless.
+Well, thanks a lot, Art. I appreciate your airing all this information, it's so urgent that we let people know. And God bless.
 
 [01:51:01] Art Bell:  
 Thank you, my friend, Doctor Len Horowitz. We will be back. This is CBC. I'm Art Bell. If you want to hear something a little bit

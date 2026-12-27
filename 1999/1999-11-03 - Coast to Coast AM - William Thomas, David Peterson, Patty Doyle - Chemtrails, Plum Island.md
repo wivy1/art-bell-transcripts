@@ -978,16 +978,22 @@ Yes.
 Survival of the fittest is what is going to be true, if what you're saying is accurate.
 
 [01:37:09] William Thomas:  
-Yes, I'm simply noting that many of us can be among the fittest if we take those precautions and have that awareness. All right. Yes, you're absolutely right. Yeah.
+Yes, I'm simply noting that many of us can be among the fittest if we take those precautions and have that awareness.
+
+[01:37:17] Art Bell:  
+All right. Are you-
+
+[01:37:18] William Thomas:  
+Yes, you're absolutely right.
 
 [01:37:19] Art Bell:  
-Are you good for the last hour?
+Yeah. Are you good for the last hour?
 
 [01:37:22] William Thomas:  
-Let's do
+Let's do it.
 
 [01:37:23] Art Bell:  
-It. Okay. Good. Stay right where you are, then. William Thomas is my guest. Rhythm of the falling chemtrails. Morning, everybody. I'm Art Bell, and we will be right back.
+Okay. Good. Stay right where you are, then. William Thomas is my guest. Rhythm of the falling chemtrails. Morning, everybody. I'm Art Bell, and we will be right back.
 
 [01:39:06] Art Bell:  
 This is just great, dear Mr. Bell. It says I'm sending this fax because, well, one, where else would I go with this account where it would stand chance in hell of being considered valid? Too, you keep tabs on things that others dare not broach. Yeah, it's true. I believe there is something he says acutely wrong with the air in Houston, Texas. Something in addition to ozone, pollen, and mold. What worries me about this agent, in quotes, is that beyond causing extreme allergy symptoms, it is capable of modifying behavior. I am certain it alters mine, and I would not be surprised to learn it's doing the same to others as well. Having lived here for over three decades, I've become familiar with our peak allergy seasons. My symptoms have always been standard; rarely have they become terribly annoying. This year, however, they have moved into a new dimension. Even on days when the pollen pollen mold counts have been mid to low, I've had intense attacks that send me into deep, protracted sneezing fits, accompanied by swollen, irritated, itchy eyes, and unstoppable drainage. And you know, it's interesting that he should write this because both my wife and myself have had sneezing fits. I mean, that's all I can call them. Waking up, and I've never had that in my life before. Waking up in the middle of the night. I never even thought to mention it until this fax. Waking up in the middle of the night, and just one sneeze after another, after another, after another, after another, and finally, of course, you're dripping, and you go in and you blow your nose until you think you're going to blow your brains out, and eventually it lets up, and you can go back to sleep. But I wonder if any of the rest of you have experienced what this man and now I have just told you about, and this applies to my wife and myself. I wonder, I wonder how common it is, and I wonder who's going to stop the rain too. All right. We're going to lay heavily into the telephones this hour. My guest is William Thomas, and we've laid quite a case out for you throughout the night. Again, we have no way of knowing if everything you've heard is accurate. Somebody mentioned airplanes with shamrocks on them. Well, there is a company that does have airplanes with shamrocks on them, called Shamrock Aircraft Sales Inc. And as a matter of fact, it says here, "I've got welcome to the homepage of Shamrock Aircraft Sales Inc." The internet provides us a great way to instantly show you pictures of our airplanes, and provide specs without the wait for mail or overnight services. Just select the airplanes you want to view, print the specs and pictures, and call our toll free number if you'd like to discuss airplanes in more detail. Now we have no way of knowing if these aircraft are doing anything untold, nor, of course, whether the manufacturer of these aircraft, with the sign of the shamrock, in any way would know if any of the aircraft they have sold is doing that kind of work. So I want to be very careful about that, and not in any way say anything bad about the shamrock aircraft sales people. But there is indeed to confirm for you such a company, and so there you have it, William. You were wondering about that. There is Shamrock Aircraft Sales, and they've got the little logo here of the Shamrock.

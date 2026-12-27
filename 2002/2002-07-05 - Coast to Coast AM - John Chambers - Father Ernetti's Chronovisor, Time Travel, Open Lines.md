@@ -705,16 +705,22 @@ Oh, I don't know if you can.
 Yeah, there. To answer a question also that you asked about time travelers being here, yes, there are.
 
 [01:10:59] Art Bell:  
-Well, wait a minute. You say that in an affirmative way, like yes, you know.
+Well, wait a minute. You say that in an affirmative way, like you-
+
+[01:11:02] Caller 3:  
+Yes.
+
+[01:11:02] Art Bell:  
+you know?
 
 [01:11:03] Caller 3:  
 Yes, I do.
 
 [01:11:04] Art Bell:  
-You. How do you know?
+You- how do you know?
 
 [01:11:05] Caller 3:  
-I. What I would tell you is what I could offer you is something called a Merovingian Cristalic.
+I- what I would tell you is what I could offer you is something called a Merovingian Cristalic.
 
 [01:11:13] Art Bell:  
 What's that?

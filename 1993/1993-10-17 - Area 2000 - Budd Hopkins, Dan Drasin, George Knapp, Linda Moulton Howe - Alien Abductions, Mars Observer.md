@@ -87,13 +87,13 @@ I'd be glad to show it to you.
 I would really like to see that.
 
 [00:09:21] George Knapp:  
-And some additional blowups are being processed, which allegedly, and I say that only because I haven't seen this part of it myself. They show roads which lead into the hills that are adjacent to Papoose, where Bob said the hangars were, which stored the.
+And some additional blowups are being processed, which allegedly, and I say that only because I haven't seen this part of it myself. They show roads which lead into the hills that are adjacent to Papoose, where Bob said the hangars were, which stored the-
 
 [00:09:35] Art Bell:  
 There is no question about the geography?
 
 [00:09:37] George Knapp:  
-Oh, none at all. I'm none at all.
+Oh, none at all. I'm- none at all.
 
 [00:09:39] Art Bell:  
 George, is there any chance you can get this published in the local paper or better?

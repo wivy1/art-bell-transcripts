@@ -1821,34 +1821,37 @@ Well, I'm all for looking into it, but I'll tell you this: handwriting analysis 
 Yeah, but in this case, see, they got three and three. And the other thing is, Doc, they weren't paid for it.
 
 [02:22:13] Caller 20 (Doctor Democrat):  
-Well, who cares? You guys are drawing conclusions. I mean, you guys, every time you get a chance for a conspiracy theory or something, you want to, you
+Well, who cares? You guys are drawing conclusions. I mean, you guys, every time you get a chance for a conspiracy theory or something, you want to, you know.
 
 [02:22:22] Art Bell:  
-Know. Doc, this is not a conspiracy theory.
+Doc, this is not a conspiracy theory.
 
 [02:22:25] Caller 20 (Doctor Democrat):  
-Well, it'd have to be. Clinton with the FBI. The FBI is protecting Clinton because they've looked at this handwriting, this Foster letter, and they say it's legitimate. So, I mean, like I say, until, if the FBI comes out or some other American intelligence agency comes out and says this is forgery, then I would say Clinton is finished. But otherwise, until then, it's just a you know gossip. But no, no,
+Well, it'd have to be. Clinton with the FBI. The FBI is protecting Clinton because they've looked at this handwriting, this Foster letter, and they say it's legitimate. So, I mean, like I say, until, if the FBI comes out or some other American intelligence agency comes out and says this is forgery, then I would say Clinton is finished. But otherwise, until then, it's just a you know gossip. But anyhow, I want to talk about-
 
-[02:22:53] Art Bell:  
-Doc, doc, doc. It is not gossip. Well, you know,
+[02:22:52] Art Bell:  
+No, no, Doc, Doc, Doc, Doc. It is not gossip.
 
 [02:22:55] Caller 20 (Doctor Democrat):  
-I don't trust these foreigners, anyways. I mean, they're all in it for big bucks. As far as this Rudy guy,
+Well, you know, I don't trust these foreigners, anyways. I mean, they're all in it for big bucks.
 
-[02:23:03] Art Bell:  
-As far as who?
+[02:23:00] Art Bell:  
+God.
+
+[02:23:01] Caller 20 (Doctor Democrat):  
+As far as this Rudy guy-
+
+[02:23:02] Art Bell:  
+I give up. As far as who?
 
 [02:23:05] Caller 20 (Doctor Democrat):  
 What's his name, Rudy? Chris Rudy, the guest you had.
 
 [02:23:07] Art Bell:  
-Chris Ruddy.
+Oh, Chris Ruddy.
 
 [02:23:09] Caller 20 (Doctor Democrat):  
-Ruddy, okay. He was totally discredited on 60 Minutes. So this guy has
-
-[02:23:14] Caller 20 (Doctor Democrat):  
-Has absolutely... He's just a young punk trying to make money, that's all. He thinks he's going to be another Bob Woodward. But anyhow, on this... he was
+Ruddy, okay. He was totally discredited on 60 Minutes. So this guy has absolutely... He's just a young punk trying to make money, that's all. He thinks he's going to be another Bob Woodward. But anyhow, on this... he was
 
 [02:23:24] Art Bell:  
 Wait a minute. He was totally discredited on sixty minutes. You know what I thought? I thought sixty minutes was discredited when you start pulling things out of the middle of somebody's sentence in the edit room. Don't you think there's a few ethical problems with that, Doc?

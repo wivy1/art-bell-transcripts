@@ -3105,41 +3105,47 @@ Wildcard line. You're on the air with Dr. Martin. Hi.
 [02:51:19] Caller 15:  
 Hi, Dr. Martin.
 
-[02:51:20] Art Bell:  
-Yes. My
+[02:51:20] Malachi Martin:  
+Yes.
 
 [02:51:21] Caller 15:  
-Question is, do you feel that the Ark of the Covenant is contained somewhere seven miles beneath the Vatican?
+My question is, do you feel that the Ark of the Covenant is contained somewhere seven miles beneath the Vatican?
 
 [02:51:28] Malachi Martin:  
-I'll tell you. The Ark of the Covenant did disappear when Jerusalem was captured by the Romans in 132 A.D. Now, and it appears there's an arch. The Romans had a habit when they had a big victory, they create they built an archway, you know, and the Arch of Titus is in Rome, and on the Arch of Titus there is a picture, a drawing of the Ark of the Covenant. So far, so good. There is now a story, a legend, an idea, and in fact, somebody has written a novel about it that actually the Ark survived into Christian times and is now finally in the possession of the Vatican down in the secret archives. Now I've never been through all the archives, but I know the Vatican very well, and if there was such a thing as the Ark of the Covenant there, I would know about it. I really would, because I'm a, I was one of the privileged scholars of Judaism in the Vatican itself.
+Well, I'll tell you. The Ark of the Covenant did disappear when Jerusalem was captured by the Romans in 132 A.D. Now, and it appears there's an arch. The Romans had a habit when they had a big victory, they create they built an archway, you know, and the Arch of Titus is in Rome, and on the Arch of Titus there is a picture, a drawing of the Ark of the Covenant. So far, so good. There is now a story, a legend, an idea, and in fact, somebody has written a novel about it that actually the Ark survived into Christian times and is now finally in the possession of the Vatican down in the secret archives. Now I've never been through all the archives, but I know the Vatican very well, and if there was such a thing as the Ark of the Covenant there, I would know about it. I really would, because I'm a, I was one of the privileged scholars of Judaism in the Vatican itself.
 
 [02:52:23] Caller 15:  
 Yeah.
 
 [02:52:24] Art Bell:  
-So,
+So-
 
 [02:52:24] Malachi Martin:  
-So
+And I-
 
 [02:52:24] Art Bell:  
-It is not there.
+so it is not there.
 
 [02:52:25] Malachi Martin:  
 I don't think it is, and the Ark of the Covenant was made of wood anyway, and of course it could always last that amount of time, and it may well be there. There is another legend, or not legend, but a tradition, which says that it was tied up and bound carefully, and then buried beneath the Tiber itself. We don't know. I'll tell you one thing: if God wants us to find the Ark of the Covenant, we will find it.
 
 [02:52:51] Caller 15:  
-Yes. Do
+Yes.
 
 [02:52:52] Malachi Martin:  
-You understand me?
+Do you understand me?
 
 [02:52:53] Caller 15:  
 Yes, sir.
 
 [02:52:53] Malachi Martin:  
-But it did. It probably did go to Rome, if it's on the Arch of Titus, pictured there, as amongst the spoils of war. Do you understand me?
+But it did. It probably did go to Rome, if it's on the Arch of Titus,
+
+[02:52:58] Caller 15:  
+Mm-hmm.
+
+[02:52:58] Malachi Martin:  
+pictured there, as amongst the spoils of war. Do you understand me?
 
 [02:53:01] Caller 15:  
 Yes, sir. Can I ask you one more question?

@@ -1466,13 +1466,19 @@ The real date was I was living in 1965. I was this was 6 years earlier, and the 
 So Lance traveled from 1965 to 1959 and spent four days there,
 
 [01:06:26] Caller 37 (Lance):  
-Right, to witness
+Right, to witness this murder.
 
-[01:06:28] Art Bell:  
-This murder. To witness the murder, yeah. Holy, not suicide. And
+[01:06:29] Art Bell:  
+To witness the murder.
 
-[01:06:33] Caller 37 (Lance):  
-These two guys were involved in this this time, time, time machines and stuff.
+[01:06:30] Caller 37 (Lance):  
+Yeah.
+
+[01:06:31] Art Bell:  
+Holy mackerel.
+
+[01:06:31] Caller 37 (Lance):  
+It wasn't a suicide. And these two guys were involved in this this time, time, time machines and stuff.
 
 [01:06:40] Art Bell:  
 All right, Lance. By the way, Lance, there's two important questions.
@@ -1493,13 +1499,7 @@ How about booze?
 Nothing. I don't drink.
 
 [01:06:50] Art Bell:  
-No booze.
-
-[01:06:50] Caller 37 (Lance):  
-No.
-
-[01:06:50] Art Bell:  
-All right. All right. Just how to ask, Lance? How to ask? How to ask? All right. West of the Rockies. Lance's travel through time story. Truth or trash? Hello there.
+No booze, no- All right. All right. Just had to ask, Lance. Had to ask. All right. West of the Rockies. Lance's travel through time story. Truth or trash? Hello there.
 
 [01:07:01] Caller 38:  
 Hello.
@@ -1529,13 +1529,19 @@ Absolutely trash, huh? You don't believe in time travel?
 No. I called to tell you my story, but
 
 [01:07:24] Art Bell:  
-Well, you can't call. No, you can't call on this line, sir. There's only one line to call to tell a story, and that's area code 702-727-1222. east of the Rockies. What do you think of Lance's four-day foray into 1959? I
+Well, you can't call. No, you can't call on this line, sir. There's only one line to call to tell a story, and that's area code 702-727-1222. East of the Rockies. What do you think of Lance's four-day foray into 1959?
 
 [01:07:40] Caller 40:  
-Think he's on drugs now, and it's completely trash.
+I think he's on drugs now, and it's completely trash.
 
 [01:07:44] Art Bell:  
-All right, let's find out. Just Lance, are you on drugs now? Absolutely not. All right, well, that sounds like a very convincing. Absolutely not. West of the Rockies, Lance's time travel story: truth or trash?
+All right, let's find out. Just Lance, are you on drugs now?
+
+[01:07:49] Caller 37 (Lance):  
+Absolutely not.
+
+[01:07:50] Art Bell:  
+All right, well, that sounds like a very convincing "absolutely not." West of the Rockies, Lance's time travel story: truth or trash?
 
 [01:07:56] Caller 41:  
 I'm going to have to say it's trash.
@@ -1547,10 +1553,10 @@ Trash. All right, Lance, they have uniformly trashed your story.
 Every word, the truth. I swear to God.
 
 [01:08:05] Art Bell:  
-That's a strong swear. You really, you really swears true, huh?
+That's a strong swear. You really, you really swear it's true, huh?
 
 [01:08:10] Caller 37 (Lance):  
-Aught that happened.
+Art, that happened.
 
 [01:08:14] Art Bell:  
 All right, well, Lance, we're going to have to take your word for it, and the panel goes down in flames again. Thank you, Lance, and take care, my friend. Well, I don't know if I buy that one myself, but you've got to admit that his denials of any sort of use of controlled substances or otherwise were strong and clear.

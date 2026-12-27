@@ -2373,10 +2373,10 @@ Hi, Art.
 Hello.
 
 [02:15:20] Caller 25:  
-Yeah, I had you on my mind today when I said to the president. What do you know about UFOs? And he was in San Diego today.
+Yeah, I had you on my mind today when I said into the president's ear, "What do you know about UFOs?" And he was in San Diego today.
 
 [02:15:31] Art Bell:  
-Oh, somebody asked the president that.
+Oh, who- somebody asked the president that?
 
 [02:15:33] Caller 25:  
 I did.
@@ -2391,13 +2391,19 @@ Yeah.
 You actually got close enough to ask him that?
 
 [02:15:37] Caller 25:  
-Yeah, very close quarters in Hillcrest, which is known to be the gay area of San Diego. Early morning, just a very close crowd there. And
+Yeah, very close quarters in Hillcrest, which is known to be the gay area of San Diego. Early morning, just a very close crowd there.
 
 [02:15:50] Art Bell:  
-So, what did the president say to you?
+Mm-hmm.
+
+[02:15:50] Caller 25:  
+And so-
+
+[02:15:50] Art Bell:  
+And so what did the president say to you?
 
 [02:15:53] Caller 25:  
-He said, he smiled. He said, turned to his secret service, said, "UFOs," and that's all.
+He said- he smiled. He said- turned to his Secret Ser- said, "UFOs?" And that's all.
 
 [02:16:00] Art Bell:  
 And the Secret Service guy probably made a note. And another guy at a distance focused his telescopic lens and took your photograph.
