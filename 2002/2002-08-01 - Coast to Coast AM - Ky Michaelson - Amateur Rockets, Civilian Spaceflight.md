@@ -1372,7 +1372,7 @@ Desert. Yeah, we're fully licensed to do that right now, and we were out there, 
 All right. Well, how big a rocket is this?
 
 [01:33:07] Ky Michaelson:  
-This is 20 feet tall, seven. It's about maximum 7,000 pounds of thrust for 15 seconds. It'll go in 15 seconds. It'll go Mach five, and it will go 62 miles.
+This is 20 feet tall, seven. It's about maximum 7,000 pounds of thrust for 15 seconds. It'll go in 15 seconds. It'll go Mach 5, and it will go 62 miles.
 
 [01:33:21] Art Bell:  
 62 miles up, and obviously, you'll have video recording equipment, maybe even a transmitter on board.
@@ -2617,7 +2617,7 @@ Well, what you can do is put those seeds in there and send them over to Iran and
 I see. All right. Well, thank you. You might want to explain the difference since we're talking about Iraq a little bit between a rocket like you're building and a ballistic missile.
 
 [02:40:52] Ky Michaelson:  
-Well, we we have what's I mean what you call as a sounding rocket originally, but you know it is blessed. I mean this thing what we're building is it goes Mach five. You know it. You know we're talking Mach five in 15 seconds. We're talking about a tremendous amount of speed, a tremendous amount of heat build that build up because it's still in the atmosphere when it's going that speed.
+Well, we we have what's I mean what you call as a sounding rocket originally, but you know it is blessed. I mean this thing what we're building is it goes Mach 5. You know it. You know we're talking Mach 5 in 15 seconds. We're talking about a tremendous amount of speed, a tremendous amount of heat build that build up because it's still in the atmosphere when it's going that speed.
 
 [02:41:15] Art Bell:  
 Well, no. I said ballistic missile. Now, what is the difference? A ballistic missile is something that you fire at the right angle to just like go as far as you can get it to go, right?
@@ -2716,7 +2716,7 @@ I did that, and-
 Oh.
 
 [02:44:31] Art Bell:  
-We got up to 65,000 feet and at a little better than Mach two, and it was unblinking, believable. I mean, you know, as you just pointed out, you could see the curvature of the Earth below you.
+We got up to 65,000 feet and at a little better than Mach 2, and it was unblinking, believable. I mean, you know, as you just pointed out, you could see the curvature of the Earth below you.
 
 [02:44:45] Ky Michaelson:  
 Yep.
@@ -2746,7 +2746,7 @@ And in flight, it was really odd. I got a lot of video and a lot- I got actually
 Boy, you were lucky. I'll tell you, that's a-
 
 [02:45:32] Art Bell:  
-You can't do that kind of stuff anymore. I got into the cockpit doing Mach two.
+You can't do that kind of stuff anymore. I got into the cockpit doing Mach 2.
 
 [02:45:37] Ky Michaelson:  
 What a thrill!
