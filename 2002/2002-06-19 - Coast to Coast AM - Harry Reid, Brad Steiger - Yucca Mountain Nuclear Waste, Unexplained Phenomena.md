@@ -371,10 +371,16 @@ Maybe.
 Now when they, I did not. The first night this entity appeared, I woke up in the middle of the night and here it is leaning over, waving its arms. All I see now, if someone in my field wakes up in the middle of the night and you see something in a robe moving its hands, you know you think a lot of things. So again, I should have you know metaphysical researcher or whatever, and I should have thought it was an angel. I should have thought it was a guide. But what I did was say my home is invaded.
 
 [00:35:50] Art Bell:  
-Maybe we should just back up a little bit. You awoke to actually see the creature in a ball or not? No. How did this?
+Maybe we should just back up a little bit. You awoke to actually see the creature in a ball or not in a-
+
+[00:35:57] Brad Steiger:  
+No.
+
+[00:35:57] Art Bell:  
+Or- how did this-
 
 [00:35:58] Brad Steiger:  
-Okay, I gotta see first. I had two visitations in a row, two nights, and the first night I jumped up and I arched back to just punch this entity as hard as I could, but this my blow was never delivered. I was like a balloon. I was suddenly all the energy was out of me, and at that time, you know, I'm pumping iron every day. I mean, I'm in really good shape at this time of my life.
+Okay, I gotta- See, first, I had two visitations in a row, two nights, and the first night I jumped up and I arched back to just punch this entity as hard as I could, but this my blow was never delivered. I was like a balloon. I was suddenly all the energy was out of me, and at that time, you know, I'm pumping iron every day. I mean, I'm in really good shape at this time of my life.
 
 [00:36:32] Art Bell:  
 But you took a swing at this thing.

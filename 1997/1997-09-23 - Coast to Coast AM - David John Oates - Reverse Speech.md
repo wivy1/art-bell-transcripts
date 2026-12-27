@@ -1635,7 +1635,19 @@ Well, you know, you've got to lead people into this slowly. I don't want a repea
 And by the way, yes, what did the judge say? I meant to ask you.
 
 [01:10:21] David John Oates:  
-The judge found the whole thing very bizarre, to be quite frank, and he's saying what he played the tape backwards, and that's what she got upset about, and he found the whole thing really quite incredulous, and she really lost the case because she started accusing me of using Charles Manson cult practices and mind programming, and you know she really went quite paranoid, and that's what lost the case essentially. But the other thing too was a she all my clients before I take them sign a release, it's a standard release form and absolving me of all responsibility, and that's essentially what happened.
+The judge found the whole thing very bizarre, to be quite frank, and he's saying what he played the tape backwards, and that's what she got upset about, and he found the whole thing really quite incredulous, and she really lost the case because she started accusing me of using Charles Manson cult practices and mind programming.
+
+[01:10:44] Art Bell:  
+Ha ha ha.
+
+[01:10:45] David John Oates:  
+And you know she really went quite paranoid, and that's what lost the case.
+
+[01:10:49] Art Bell:  
+I see.
+
+[01:10:49] David John Oates:  
+Essentially. But the other thing too was a- she- all my clients, before I tape them, sign a release. It's a standard release form and absolving me of all responsibility, and that's essentially what happened.
 
 [01:11:05] Art Bell:  
 I understand. All right.
@@ -2934,10 +2946,31 @@ All right.
 Yes. Here we go with NASA first.
 
 [02:23:59] Ray Villard (recording):  
-So this feature that looks like a face, I believe, is about a mile across. Okay, and it's way below Hubble's resolution. We're the resolution we have is good for sort of global monitoring of stars and sort of.
+So this feature that looks like a face, I believe, is about a mile across.
+
+[02:24:04] Art Bell (recording):  
+Okay.
+
+[02:24:04] Ray Villard (recording):  
+And it's way below Hubble's resolution. We're- The resolution we have is good for sort of global monitoring of Mars and sort of-
 
 [02:24:11] David John Oates:  
-And this is the one that says we're riding a shielded vessel. We're riding a shielded vessel. We're riding a shielded vessel. And what's more, we're riding a shielded vessel.
+And this is the one that says, "We're riding a shielded vessel."
+
+[02:24:16] Ray Villard (reversed recording):  
+We're riding a shielded vessel.
+
+[02:24:17] Art Bell:  
+Hm hm hm.
+
+[02:24:18] Ray Villard (reversed recording):  
+We're riding a shielded vessel.
+
+[02:24:20] David John Oates:  
+And once more.
+
+[02:24:21] Ray Villard (reversed recording):  
+We're riding a shielded vessel.
 
 [02:24:22] Art Bell:  
 Well, that is a classic.
@@ -3114,22 +3147,37 @@ Yeah. Okay, I've just found it. Here we go.
 Everybody, alert in Washington, D.C. You guys are going to love this. This is our president.
 
 [02:34:20] David John Oates:  
-Right. This is Bill Clinton being asked how does he avoid being unduly influenced? And actually, I'll play another one afterwards. I don't think I'm playing a program. Oops, we had a little computer glitch. Let's do that again.
+Right. This is Bill Clinton being asked how does he avoid being unduly influenced? And actually, I'll play another one afterwards I don't think I played on your program. Oops, we had a little computer glitch. Let's do that again.
 
 [02:34:35] Jim Lehrer (recording):  
 Trial lawyers and campaign-that means campaign financing. How do you personally avoid being unduly influenced by people who give you money or give you services in your campaigns?
 
-[02:34:35] Bill Clinton (recording):  
+[02:34:47] Bill Clinton (recording):  
 Well, I try to articulate my positions as clearly as possible, tell people what I stand for and let them decide whether they're going to support me or not.
 
 [02:34:55] David John Oates:  
-Now, the contextual relationship is important here. Here's a forward again. I try to articulate my positions as clearly as possible.
+Now, the contextual relationship is important here. Here's the forwards again. "I try to articulate my positions as clearly as possible."
 
 [02:35:02] Bill Clinton (recording):  
 Well, I try to articulate my positions as clearly as possible.
 
 [02:35:05] David John Oates:  
-And then backwards, she's a fun girl to kiss. She's a fun delegate. She's a fun delegate. She's a fun delegate. And here's another. Gee, I don't know if I can play this one live on the air. Wow.
+And then backwards, "She's a fun girl to kiss."
+
+[02:35:09] Bill Clinton (reversed recording):  
+She's a fun girl to kiss. She's a fun girl to kiss.
+
+[02:35:12] Art Bell:  
+Ha ha ha.
+
+[02:35:13] Bill Clinton (reversed recording):  
+She's a fun girl to kiss.
+
+[02:35:14] Art Bell:  
+Ha ha ha ha.
+
+[02:35:15] David John Oates:  
+Okay. And here's another one. Gee, I don't know whether I can play this one live on the air. Well?
 
 [02:35:22] Art Bell:  
 Ah, sure you can.
@@ -3141,13 +3189,43 @@ Okay.
 And if you can't, I'll bleep it out.
 
 [02:35:27] David John Oates:  
-Okay. Well, here we go. I'm sure I can play this on the air. This is. I love this one. You, we, I've actually got the video clip of this. This is Clinton. He's giving a speech, and he spies this nice, cute woman down the front row, and you actually see his eyes shift. Oh, and incidentally, we're also in this conference. We're bringing out a video software. Do you know when you run videos backwards, the lips mouth out the speech reversals? It's an incredible visual effect, and you get these connections with body language signals. And sure, right as Clinton gazes down the woman down front. He is a fool.
+Okay. Well, here we go. I'm sure I can play this on the air. This is. I love this one. You, we, I've actually got the video clip of this. This is Clinton. He's giving a speech, and he spies this nice, cute woman down the front row, and you actually see his eyes shift. Oh, and incidentally, we're also in this conference. We're bringing out a video software. Do you know when you run videos backwards, the lips mouth out the speech reversals? It's an incredible visual effect, and you get these connections with body language signals, and-
+
+[02:35:56] Art Bell:  
+Sure.
+
+[02:35:57] David John Oates:  
+Right as Clinton gazes down the woman down front, here's the forward.
 
 [02:36:00] Bill Clinton (recording):  
 Battling discrimination against mental illness, caring for children of veterans who suffer from a terrible disease.
 
 [02:36:08] David John Oates:  
-And backwards, he says, "See his little breast." See his little breast. See his little breast. And once more, see his little breast. I don't think I'll play that one on the air yet.
+And backwards, he says, "See his little breast."
+
+[02:36:12] Bill Clinton (reversed recording):  
+See his little breast.
+
+[02:36:13] Art Bell:  
+Ha!
+
+[02:36:14] Bill Clinton (reversed recording):  
+See his little breast.
+
+[02:36:15] Art Bell:  
+Ha ha!
+
+[02:36:16] David John Oates:  
+And once more.
+
+[02:36:17] Bill Clinton (reversed recording):  
+See his little breast.
+
+[02:36:19] Art Bell:  
+Ah ha ha ha.
+
+[02:36:20] David John Oates:  
+I don't think I played that one on the air yet.
 
 [02:36:21] Art Bell:  
 Well, we'll see how long we stay on in Washington.
