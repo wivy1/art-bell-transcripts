@@ -527,19 +527,43 @@ Yeah.
 So, you know, okay. So I just, I mean, I think we should get back to, you know, culture and the arts and, you know, not this mentality of, you know, the hero.
 
 [00:55:57] Art Bell:  
-Yeah, you're a little hard. I'm you don't have a real good connection, sir. Either that, or you're overly excited. I can't tell which.
+Yeah, you're a little hard. I'm you don't have a real good connection, sir.
+
+[00:56:02] Caller 6:  
+Oh.
+
+[00:56:03] Art Bell:  
+Either that, or you're overly excited. I can't tell which.
 
 [00:56:06] Caller 6:  
-Well, I guess it's that. I've never talked on the radio before. Okay. But the you know the superior hero mentality. Right makes right, and that everything could be solved with a gun instead of interpen. They thought that six thousand monasteries.
+Well, I guess it's that. I've never talked on the radio before.
+
+[00:56:11] Art Bell:  
+Okay.
+
+[00:56:12] Caller 6:  
+But the, you know, the superior hero warrior mentality. You know, right makes right, and that everything could be solved with a gun instead of- In Tibet, they thought that six thousand monasteries-
 
 [00:56:31] Art Bell:  
-All right, sir. Hold on for a second. I want to ask you a question because I can see where you're headed. Okay, if you were in charge, and you're going to have to make this fast because you don't have a good connection. But if you were in charge, sir, and you could be a dictator and say, "Here's what's going to happen. Yeah, we're facing these people now who are going to come in and you know kill us in crowds and that sort of thing. What do we do? You're in charge. What would you do, sir?
+All right, sir. Hold on for a second. I want to ask you a question because I can see where you're headed, okay?
+
+[00:56:38] Caller 6:  
+Yes.
+
+[00:56:38] Art Bell:  
+If you were in charge, and you're going to have to make this fast because you don't have a good connection. But if you were in charge, sir, and you could be a dictator and say, "Here's what's going to happen. Yeah, we're facing these people now who are going to come in and you know kill us in crowds and that sort of thing. What do we do? You're in charge. What would you do, sir?
 
 [00:57:00] Caller 6:  
 Well, I guarantee you, if all these hundreds of millions of guns that were in the country were banned, that this would have never happened.
 
 [00:57:10] Art Bell:  
-Okay, all right. Thank you very much for the call. And so there you go. Finally, got the other side of it. Do you really think that's true? Are we going to end up in a gun rights argument tonight? Is that how this is going to go? He's obviously in favor of having all the guns taken. Said if they were all taken, boy, this wouldn't happen. Counter argument, of course, lots of gun free zones, right? Where you can't carry a gun, can't own a gun, even. Few places where you can't even own a gun. But wait, that's where all the crime keeps happening. But we're not talking about crime right now. We're talking about mass terrorism, right? Roxanne, you're on the air. Oh, now you're something around the air. Sorry.
+Okay, all right. Thank you very much for the call. And so there you go. Finally, got the other side of it. Do you really think that's true? Are we going to end up in a gun rights argument tonight? Is that how this is going to go? He's obviously in favor of having all the guns taken. Said if they were all taken, boy, this wouldn't happen. Counter argument, of course, lots of gun free zones, right? Where you can't carry a gun, can't own a gun, even. Few places where you can't even own a gun. But wait, that's where all the crime keeps happening. But we're not talking about crime right now. We're talking about mass terrorism, right? Roxanne, you're on the air. Oh, now you're-
+
+[00:58:07] Caller 7 (Roxanne):  
+It's a sad day.
+
+[00:58:08] Art Bell:  
+Now you're on the air. Sorry.
 
 [00:58:10] Caller 7 (Roxanne):  
 Definitely a sad day, my dear. But you know, Syria is has a really big problem with refugees, and I really feel for them too, as well as terrorists that are killing the people here in America. But I'm thinking, you know, let's just get the president out of there. He's not wanted by anyone, really. He's not doing the Syrians any good. He ought to step down. They ought to get and relieve all those Syrians. Get the ones that want out of there out, and let's just surround the country and just do like you do with a game of risk. You know,

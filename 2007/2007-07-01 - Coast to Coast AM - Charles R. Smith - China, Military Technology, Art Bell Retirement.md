@@ -683,7 +683,13 @@ These companies are owned by a foreign entity that is a foreign government.
 Well, a lot of foreign, many, many, many, many countries own or entities in the countries own businesses here in the U.S.
 
 [01:14:28] Charles R. Smith:  
-Right now, there's a law on the books that states that the government is supposed to identify in the Federal Register the Chinese army-owned companies operating here in the U.S.
+Right now, there's a law on the books that states that the government is supposed to identify in the Federal Register the Chinese army-owned companies operating-
+
+[01:14:39] Art Bell:  
+Sure.
+
+[01:14:39] Charles R. Smith:  
+Here in the U.S.
 
 [01:14:40] Art Bell:  
 Okay.
@@ -703,8 +709,14 @@ Then the number that you just came up with came from. I'm sorry. Where?
 [01:14:58] Charles R. Smith:  
 That's actually a quote from the counterintelligence head at the FBI. There's also been the same quote that came out of the counterintelligence people at the CIA in Langley.
 
+[01:15:09] Art Bell:  
+Hmm.
+
+[01:15:11] Charles R. Smith:  
+So, you know-
+
 [01:15:11] Art Bell:  
-So three three thousand businesses owned by the Chinese army
+Three, three thousand businesses owned by the Chinese army-
 
 [01:15:15] Charles R. Smith:  
 In here in the United States. Their primary function is espionage, and we have the laws on the books right now to shut them down, send them home.

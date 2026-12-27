@@ -772,7 +772,13 @@ Mm-hmm.
 Consciously wishing it to be so.
 
 [01:13:25] Albert Taylor:  
-Well, the first thing you have to do, you'll be at this fork in the road where you'll want to panic or fearful thoughts.
+Well, the first thing you have to do, you'll be at this fork in the road where you'll want to panic-
+
+[01:13:29] Art Bell:  
+Yep.
+
+[01:13:30] Albert Taylor:  
+Or fearful thoughts.
 
 [01:13:30] Art Bell:  
 That's right.
@@ -787,10 +793,22 @@ That's right.
 And this takes practice and is very difficult. You just have to let go, and that's hard because when you start letting go, physical reality, physical sensations like breathing and being aware of the room begin to slip away, almost like a mini death.
 
 [01:13:48] Art Bell:  
-Oh, that is scary. It's
+Oh, that is scary.
 
 [01:13:49] Albert Taylor:  
-Yeah, scary. You know, it's more discomforting than anything. But once you transition that period, all of a sudden you're totally disconnected, and you feel free, light, and you have a whole new awareness of your being. Are you? Are you? Wonderful.
+It's- Yeah.
+
+[01:13:50] Art Bell:  
+That's scary.
+
+[01:13:51] Albert Taylor:  
+You know, it's more discomforting than anything. But once you transition that period, all of a sudden you're totally disconnected, and you feel free, light, and you have a whole new awareness of your being.
+
+[01:14:04] Art Bell:  
+Are you? Are you?
+
+[01:14:05] Albert Taylor:  
+And it feels wonderful.
 
 [01:14:05] Art Bell:  
 What are the physical sensations? For example, once you're free, once you're out, are you still breathing?
