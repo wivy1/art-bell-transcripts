@@ -776,7 +776,13 @@ Uh huh. Well, I guess you know how to get into this story. You know, we both.
 Okay, why did you go down? What made you go down there?
 
 [00:56:04] Dennis McKenna:  
-Well, we both grew up in the '60s, of course, and I guess you could say we were hippies during the you know that period of foment in the United you know, I was in Haight-Ashbury in '67, and Terence living in Berkeley, and so we were interested. We were interested in psychedelics, you know, and sort of in an experimental phase of those with our lives. But the one that stuck out in our experience at that time was one that still is fairly rare, and that is DMT, which is which stands for dimethyltryptamine. Back in the '60s, it used to be called the businessman's trip because it's so short in duration. The way that DMT is normally taken, pure synthetic DMT is well, essentially you smoke the free base as you do crack, and when you do that, it produces a very rapid but extremely intense psychedelic experience, which lasts about 10 minutes.
+Well, we both grew up in the '60s, of course, and I guess you could say we were hippies during the you know that period of foment in the United States. And, you know, I was in Haight-Ashbury in '67, and Terence-
+
+[00:56:20] Art Bell:  
+You were.
+
+[00:56:21] Dennis McKenna:  
+Living in Berkeley, and so we were interested. We were interested in psychedelics, you know, and sort of in an experimental phase of those with our lives. But the one that stuck out in our experience at that time was one that still is fairly rare, and that is DMT, which is which stands for dimethyltryptamine. Back in the '60s, it used to be called the businessman's trip because it's so short in duration. The way that DMT is normally taken, pure synthetic DMT is well, essentially you smoke the free base as you do crack, and when you do that, it produces a very rapid but extremely intense psychedelic experience, which lasts about 10 minutes.
 
 [00:57:25] Art Bell:  
 Terence had a quote about that experience that he used to say. He compared it. I'm trying to remember what he compared it to, but he had a-

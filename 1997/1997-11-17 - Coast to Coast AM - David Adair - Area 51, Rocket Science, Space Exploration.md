@@ -1280,10 +1280,10 @@ No, I never was. In the end, the only thing I was not scared about, but the only
 Yeah.
 
 [01:22:19] David Adair:  
-Because I hadn't had any way of really doing a. All other engines I could do static tests. That's where we strap the thing down in a test cell and turn on the engine until it burns all the theoretical until the
+Because I hadn't had any way of really doing a. All other engines I could do static tests. That's where we strap the thing down in a test cell and turn on the engine until it burns all the way through and, you know, you can get a lot of information that way. But this thing-
 
-[01:22:34] Art Bell:  
-First trial.
+[01:22:32] Art Bell:  
+So this one was theoretical until the first trial.
 
 [01:22:35] David Adair:  
 Right, I hadn't had so I, you know, I didn't know what was going to happen. I had some theories, but anyway, it was a little bit more than I was expecting. But we got the thing built, and like I said, we got down there, and then the colonel was real helpful. He was a nice man, and he told me that I'm probably in trouble, and I'm going. Why I hadn't done anything to anybody. He said, "Doesn't matter." He said, "If your engine works, son, you're in trouble."
@@ -2339,22 +2339,58 @@ They can be on a site so fast you can't believe it.
 That's right. That's exactly correct. So we're not that different. Democracy, yes, but military control, you betcha. East of the Rockies. You're on the air with David Adair. Hello.
 
 [02:29:01] Caller 8 (Lauren):  
-Hi. Hi. All right. This is Lauren, and I'm calling you from New Jersey.
+Hi.
+
+[02:29:02] Art Bell:  
+Hi!
+
+[02:29:03] Caller 8 (Lauren):  
+Art, this is Lauren, and I'm calling you from New Jersey.
 
 [02:29:05] Art Bell:  
 Hi, Lauren.
 
 [02:29:06] Caller 8 (Lauren):  
-And I'm so happy that you've moved over to WABC. Hi. I found you on 1450, which is New Brunswick, New Jersey, and it's a 1,000-watt station, and at night we lose you terribly. I found you again on 1100 from Cleveland, which is a 50,000 station, fought with 50,000-watt station, and it came in better, and I got the real talk, and it's going to make such a difference.
+And I'm so happy that you've moved over to WABC.
+
+[02:29:10] Art Bell:  
+I'm happy too.
+
+[02:29:10] Caller 8 (Lauren):  
+I found you on 1450, which is New Brunswick, New Jersey.
+
+[02:29:14] Art Bell:  
+Uh-huh.
+
+[02:29:14] Caller 8 (Lauren):  
+And it's a 1,000-watt station, and at night we lose you terribly. I found you again on 1100 from Cleveland, which is a 50,000 station-
+
+[02:29:21] Art Bell:  
+That's right.
+
+[02:29:22] Caller 8 (Lauren):  
+50,000-watt station, and it came in better, and I got the real talk, and it's going to make such a difference.
 
 [02:29:28] Art Bell:  
-Now, now you're going to be able to start and just tape me and solid as a rock.
+Now, now you're going to be able to start and just tape me and-
+
+[02:29:30] Caller 8 (Lauren):  
+Oh, wow!
+
+[02:29:31] Art Bell:  
+And it'll be solid as a rock.
 
 [02:29:32] Caller 8 (Lauren):  
 I'm a big fan of the C. Crane Company. In fact, they have my real talk right now, and they're trying to get me an outside antenna hookup so that I can get you better on either of those two stations. I don't even need that anymore.
 
 [02:29:41] Art Bell:  
-They can do it. Wonderful. They believe me. They can do it.
+They can do it.
+
+[02:29:42] Caller 8 (Lauren):  
+Wonderful.
+
+[02:29:43] Art Bell:  
+Believe me, they can do it.
 
 [02:29:44] Caller 8 (Lauren):  
 Yeah. Oh, they are. They're doing it. They're great people.
@@ -3527,22 +3563,22 @@ That grew. We'll see that. That would make sense. And of course, in our real wor
 I was going to say, wonder where they got the ideas, Art.
 
 [03:20:54] Art Bell:  
-Yes, exactly. I think we've got time for one last east of the Rockies. You're on the air with David Adair and Art Bell.
+Yes, exactly. I think we've got time for one last east of the Rockies. You're on the air with David Adair and Art Bell. Hi.
 
 [03:21:00] Caller 25:  
-Hi. Hello.
+Hello.
 
 [03:21:01] Art Bell:  
 Where are you?
 
 [03:21:02] Caller 25:  
-I'm in Tennessee. Tennessee.
+I'm in Tennessee.
 
 [03:21:03] Art Bell:  
-All right.
+Tennessee. All right.
 
 [03:21:04] Caller 25:  
-Yes, I'm concerned about the question of language with regard to the engine. Was there any written characters of any type on the engine, or you mentioned something about an exchange of information when you went into the craft? I know you don't want to talk about that.
+Yes, I'm concerned about the question of language with regarding the engine. Was there any written characters of any type on the engine, or you mentioned something about an exchange of information when you went into the craft? I know you don't want to talk about that.
 
 [03:21:17] David Adair:  
 All right. There, you know, Art, we did this last time, right at the very end. There is, there was some kind of writings on the hull, all over it, in different places and clusters, and they weren't alphanumeric. They were more Sanskrit. It's the best way I can describe it.
@@ -3551,10 +3587,10 @@ All right. There, you know, Art, we did this last time, right at the very end. T
 Sanskrit,
 
 [03:21:39] David Adair:  
-Like Arabic, hieroglyphic. There was just symbols, just all these symbols strung into each
+Like Arabic, hieroglyphic. There was just symbols, just all these symbols strung into each other. But-
 
 [03:21:46] Art Bell:  
-Just like Jesse Marcel talked about,
+Just like Jesse Marcel talked about.
 
 [03:21:48] David Adair:  
 Right? And but I've seen those, and the ones I saw were different.

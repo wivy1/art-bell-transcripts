@@ -482,7 +482,25 @@ And I have been looking to Washington sources. We have, as you know, been in tou
 I spoke to him earlier,
 
 [00:28:27] Richard C. Hoagland:  
-And the Secret Service guys' version of a story, which with a wink and a nod they basically told our source not to believe that there was something else going on. The ostensible reason was that Clinton was furious over a second treaty that we're attempting to have modified with the Russians, which is the anti-ballistic missile treaty, the ABM treaty. And we, in fact, have contributed a lot of money, many millions of dollars, to the development of a very high-power radar in the former Soviet Union. It turns out, in return for their acquiescence in the modification of this treaty, and it looks as if the Republicans are going to stymie that effort as well. So that was the ostensible reason, according to these three conservative sources. Except they then turned to our sources and said, "But don't put too much stock in that." So what? What do I think is going on?
+And the Secret Service guys gave a version of a story, which with a wink and a nod they basically told our source not to believe that there was something else going on.
+
+[00:28:38] Art Bell:  
+Mm-hmm.
+
+[00:28:38] Richard C. Hoagland:  
+The ostensible reason was that Clinton was furious over a second treaty that we're attempting to have modified with the Russians-
+
+[00:28:48] Art Bell:  
+Mm.
+
+[00:28:48] Richard C. Hoagland:  
+Which is the anti-ballistic missile treaty, the ABM treaty. And we, in fact, have contributed a lot of money, many millions of dollars, to the development of a very high-power radar in the former Soviet Union. It turns out, in return for their acquiescence in the modification of this treaty, and it looks as if the Republicans are going to stymie that effort as well.
+
+[00:29:10] Art Bell:  
+Mm.
+
+[00:29:10] Richard C. Hoagland:  
+So that was the ostensible reason, according to these three conservative sources. Except they then turned to our source and said, "But don't put too much stock in that." So what? What do I think is going on?
 
 [00:29:23] Art Bell:  
 Well, let me add one more thing and then tell us what you think is going on.

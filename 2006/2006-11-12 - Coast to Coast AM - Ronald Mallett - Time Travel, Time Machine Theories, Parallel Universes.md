@@ -825,7 +825,13 @@ That's right. I mean, we have lasers that are used for thermonuclear fusion. Thi
 Well, there's always pulsing. You can get tremendous power with pulsing, and if you were dealing with something as small as information, you just might have the power you need, Professor. You know, when I mentioned DARPA, that was just a shot in the dark on my part. I thought, you know, DARPA would be the kind of people that would be interested in something like that, and you're telling me they were.
 
 [02:03:15] Ronald Mallett:  
-Yes, as a matter of fact, they were. Yeah, you have to I mean realize that this is research now that's been going on you know for a few years, and I the work that I published is published in the standard you know refereed scientific journals, Physics Letters, Foundations of Physics. So the information is there, and people were aware in the physics community and the other you know the general community what my research was doing. So I had been approached by you know people. Right, and the thing is that as I said, I just realized that no, I mean, I didn't realize. I mean, I just did not want and do not want if military application comes, it doesn't. It's not going to come directly from me. And as I said, also I have gotten funding, or not funding, but people have approached me, non-government.
+Yes, as a matter of fact, they were. Yeah, you have to I mean realize that this is research now that's been going on you know for a few years, and I the work that I published is published in the standard you know refereed scientific journals, Physics Letters, Foundations of Physics. So the information is there, and people were aware in the physics community and the other you know the general community what my research was doing. So I had been approached by, you know-
+
+[02:03:48] Art Bell:  
+Got it.
+
+[02:03:49] Ronald Mallett:  
+People. Right, and the thing is that as I said, I just realized that no, I mean, I didn't realize. I mean, I just did not want and do not want if military application comes, it doesn't. It's not going to come directly from me. And as I said, also I have gotten funding, or not funding, but people have approached me, non-government agencies.
 
 [02:04:12] Art Bell:  
 Of course, well, imagine the military applications. It's better not to really. What are some practical? Let's assume that the machine is built, time travel becomes possible. What would be some of the more positive practical applications of time travel? Then we'll go to the phones. We're all lined up here with calls.
