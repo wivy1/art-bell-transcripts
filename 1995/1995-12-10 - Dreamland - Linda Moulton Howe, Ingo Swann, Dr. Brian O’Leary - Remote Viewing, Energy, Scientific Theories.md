@@ -401,20 +401,41 @@ All right. Let's skip then and jump and-
 [00:41:10] Dr. Brian O'Leary:  
 Shift the gears. Yes. Well, that's really been my love over the last three years. About three years ago, I began to investigate this concept. I couldn't ignore it anymore. There were too many people reminding me of Nikola Tesla and various concepts, T. Henry Moray, and these other people in history that came up with devices that evidently produced more electricity than went into it.
 
+[00:41:34] Art Bell:  
+Mm-hmm.
+
 [00:41:35] Dr. Brian O'Leary:  
-And and of course, my initial reaction was like would be like any mainstream scientist. That smacks of perpetual motion. It makes no sense. That's bunk. And so I said, well, okay, I'm just going to spend some time at this. And so I first visited with Thomas Bearden, very talented researcher on these questions. And I began to find that 19th century physics, going into the 20th century, went in a kind of a strange direction because a lot of physicists had forgotten what was called a scalar term or a term in Maxwell's equations of electromagnetics. To kind of bring this down to earth, basically I think what's going on here, and this is according to the most recent theories of Harold Puthoff, Bernie Hays, and other people who have published some of these ideas in the peer-reviewed mainstream physics literature. So here we're talking about mainstream physics theories, not conjecture or even metaphysics. And what Puthoff and others have come up with, and what I've already come up with myself, virtually independently of that, as well as physicist and Apollo 14 astronaut Ed Mitchell and a number of other people. A number of us have been working on this question for a number of years, and we're all coming together, speaking the same language, and it's really good news. And basically, what it is, Art, is that the vacuum of space and all of time and space is flooded with an all-pervasive electromagnetic field called the zero-point field. And it's called the zero-point field because at absolute zero temperatures, when you think that all molecular motion and therefore all energy ceases to exist, the energy does in fact exist, but it is homogeneous and isotropic. It means it's the same everywhere and the same in all directions. And what that basically means is that it's virtually undetectable and untappable unless you start to do something like accelerate a charge, an electromagnetic charge within that time-space matrix. So to make a long story reasonably short, people have been coming up with devices ever since the time of Faraday in the 19th century that have magnets that are located on wheels that are spun up at a certain threshold RPM. And lo and behold, because of the acceleration in the circular motion of the magnets, they interact with the zero point field and create anomalous amounts of electricity. And these things have been observed in the laboratory for a number of years. But now the technology for rotating magnetic wheels, cold fusion devices, which many of us believe is a form of zero point energy, solid state devices, a number of electrostatic devices, Tesla coils, and so forth. What I discovered was that not only is the theory palatable, it's absolutely necessary. In other words, one has to hypothesize that this field does exist, and that these are the conditions for which you can tap that energy. And the energy is virtually unlimited. It basically, I think, another way of saying it is that it comes from dimensions beyond time and space, and totally floods all of time and space. All right, Doctor. One cubic centimeter of it is enough to evaporate all the oceans on the Earth.
+And of course, my initial reaction was like would be like any mainstream scientist. That smacks of perpetual motion. It makes no sense. That's bunk. And so I said, well, okay, I'm just going to spend some time at this. And so I first visited with Thomas Bearden, very talented researcher on these questions. And I began to find that 19th century physics, going into the 20th century, went in a kind of a strange direction because a lot of physicists had forgotten what was called a scalar term or a term in Maxwell's equations of electromagnetics. To kind of bring this down to earth, basically I think what's going on here, and this is according to the most recent theories of Harold Puthoff, Bernie Haisch, and other people who have published some of these ideas in the peer-reviewed mainstream physics literature. So here we're talking about mainstream physics theories, not conjecture or even metaphysics. And what Puthoff and others have come up with, and what I've already come up with myself, virtually independently of that, as well as physicist and Apollo 14 astronaut Ed Mitchell and a number of other people. A number of us have been working on this question for a number of years, and we're all coming together, speaking the same language, and it's really good news. And basically, what it is, Art, is that the vacuum of space and all of time and space is flooded with an all-pervasive electromagnetic field called the zero-point field. And it's called the zero-point field because at absolute zero temperatures, when you think that all molecular motion and therefore all energy ceases to exist-
+
+[00:43:13] Art Bell:  
+Right.
+
+[00:43:14] Dr. Brian O'Leary:  
+The energy does in fact exist, but it is homogeneous and isotropic. It means it's the same everywhere and the same in all directions. And what that basically means is that it's virtually undetectable and untappable unless you start to do something like accelerate a charge, an electromagnetic charge within that time-space matrix. So to make a long story reasonably short, people have been coming up with devices ever since the time of Faraday in the 19th century that have magnets that are located on wheels that are spun up at a certain threshold RPM. And lo and behold, because of the acceleration in the circular motion of the magnets, they interact with the zero point field and create anomalous amounts of electricity. And these things have been observed in the laboratory for a number of years. But now the technology for rotating magnetic wheels, cold fusion devices, which many of us believe is a form of zero point energy, solid state devices, a number of electrostatic devices, Tesla coils, and so forth. What I discovered was that not only is the theory palatable, it's absolutely necessary. In other words, one has to hypothesize that this field does exist, and that these are the conditions for which you can tap that energy. And the energy is virtually unlimited. It basically, I think, another way of saying it is that it comes from dimensions beyond time and space, and totally floods all of time and space.
+
+[00:44:42] Art Bell:  
+All right, Doctor.
+
+[00:44:43] Dr. Brian O'Leary:  
+One cubic centimeter of it is enough to evaporate all the oceans on the Earth.
 
 [00:44:46] Art Bell:  
 Doctor, is the second law of thermodynamics invalid?
 
 [00:44:52] Dr. Brian O'Leary:  
-Well, within the context, and again, we talk about boxes. If you talk about, remember now, the laws of thermodynamics are based on systems that are in quote equilibrium,
+Well, within the context, and again, we talk about boxes. If you talk about, remember now, the laws of thermodynamics are based on systems that are in quote equilibrium.
 
 [00:45:02] Art Bell:  
-Okay,
+Mm-hmm.
 
-[00:45:02] Dr. Brian O'Leary:  
-And non-equilibrium thermodynamics becomes very, very, a very sticky wicket for those that that want the universe to be simple, and people like Ilya Prigogine, who won the Nobel Prize in Chemistry for chaos theory, his discovery of chaos theory, found that when systems are out of equilibrium, that there are conditions under which they can go through phase changes or enormous shifts in short amounts of time, and some of these ideas that Prigogine has come up with, John Archibald Wheeler, a Nobel laureate physicist, who also hypothesized the zero point energy field, because a lot of the concepts of quantum theory must depend on the existence of the field. There is now an emerging consensus among those mainstream physicists who have chosen to look at the question that this field doesn't it doesn't exist, and as therefore, the underlying principle for a number of things like anti-gravity propulsion, nonlinear, non Newtonian motions that you see in the UFO phenomenon, and a whole it just explains a whole host of different phenomena. But the good news about all of this is that it can also solve our energy crisis and stop the greenhouse effect.
+[00:45:03] Dr. Brian O'Leary:  
+Okay?
+
+[00:45:04] Art Bell:  
+Right.
+
+[00:45:04] Dr. Brian O'Leary:  
+And non-equilibrium thermodynamics becomes very, very, a very sticky wicket for those that that want the universe to be simple, and people like Ilya Prigogine, who won the Nobel Prize in Chemistry for chaos theory, his discovery of chaos theory, found that when systems are out of equilibrium, that there are conditions under which they can go through phase changes or enormous shifts in short amounts of time, and some of these ideas that Prigogine has come up with, John Archibald Wheeler, a Nobel laureate physicist, who also hypothesized the zero point energy field, because a lot of the concepts of quantum theory must depend on the existence of the field. There is now an emerging consensus among those mainstream physicists who have chosen to look at the question that this field does in- it does in fact exist, and is therefore the underlying principle for a number of things like anti-gravity propulsion, nonlinear, non Newtonian motions that you see in the UFO phenomenon, and a whole it just explains a whole host of different phenomena. But the good news about all of this is that it can also solve our energy crisis and stop the greenhouse effect.
 
 [00:46:18] Art Bell:  
 All right, stop there for just a moment. We'll be right back to you. My guest is Dr. Brian O'Leary. We're talking energy. We'll be right back to Maui, Hawaii, and Dr. O'Leary. Doctor, you're saying that some of that was pretty technical stuff, and
@@ -720,21 +741,37 @@ Yeah, this is Fritz from Phoenix.
 Hi, Fritz.
 
 [01:14:10] Caller 5 (Fritz):  
-Doctor, do you recall back in September '89 there was a tremendous UFO landing in Voronezh, in Russia, back there in September, on a playground where the children saw the UFO land, and the entities came out. Yeah,
+Doctor, do you recall back in September '89 there was a tremendous UFO landing in Voronezh, in Russia, back there in September, on a playground where the children saw the UFO land, and the entities came out?
 
 [01:14:24] Dr. Brian O'Leary:  
-I read the news reports. I haven't done any detailed investigation of that incident.
+Yeah, I read the news reports. I haven't done any detailed investigation of that incident, though.
 
 [01:14:29] Caller 5 (Fritz):  
-And of course, the whole Eastern Bloc of UFO researchers went over there to check it out. And when the media asked the researchers how they can be so certain it was a UFO landing, the answer was, "Yes, we did it with biolocation. So biolocation-that's the Russian word for remote viewing-and they were way ahead of our time.
+And of course, the whole Eastern Bloc of UFO researchers went over there to check it out. And when the media asked the researchers how they can be so certain it was a UFO landing, the answer was, "Yes, we did it with biolocation." So biolocation is the Russian word for remote viewing-and they were way ahead of our time.
 
 [01:14:50] Dr. Brian O'Leary:  
-Yeah, that's a very good point, and I noticed that in the news clipping. And indeed, yes, the Eastern Bloc countries have been doing research on these kinds of things for a lot longer. On the other hand, there's so much leapfrogging going on in research in general in the areas of consciousness, not not only remote viewing, but things like oh, the power of prayer or of being able to amplify mind over matter effects such as the Bob Jahn discovered at Princeton to be much larger. There was a group called Bendrift that came up with some results that were very great. Let me in other words, the ultimate technology from all of this is being able to create our own material reality. Now, Doctor,
+Yeah, that's a very good point, and I noticed that in the news clipping. And indeed, yes, the Eastern Bloc countries have been doing research on these kinds of things for a lot longer. On the other hand, there's so much leapfrogging going on in research in general in the areas of consciousness, not not only remote viewing, but things like oh, the power of prayer or of being able to amplify mind over matter effects such as Bob Jahn discovered at Princeton to be much larger. There was a group called Spindrift that came up with some results that were very great.
+
+[01:15:29] Art Bell:  
+Let me ask you-
+
+[01:15:30] Dr. Brian O'Leary:  
+In other words, the ultimate technology-
+
+[01:15:32] Art Bell:  
+Yes.
+
+[01:15:32] Dr. Brian O'Leary:  
+From all of this is being able to create our own material reality.
+
+[01:15:36] Art Bell:  
+Now, Doctor-
+
+[01:15:37] Dr. Brian O'Leary:  
+As Sai Baba can do, as-
 
 [01:15:37] Art Bell:  
-Right?
-
-Okay. Well, let me ask this question, Doctor. Do you think ultimately, with the Earth's problems ecologically and so forth. That our answer will come from the hard sciences, or do you think it will come from the parapsychological world? How about that?
+Right. Okay. Well, let me ask this question, Doctor. Do you think ultimately, with the Earth's problems ecologically and so forth. That our answer will come from the hard sciences, or do you think it will come from the parapsychological world? How about that?
 
 [01:15:57] Dr. Brian O'Leary:  
 Well, I think it's certainly not the hard sciences, such as we know them and have limited them. Although there are some hard scientists now that are going out on a limb, I'm one of them. It's quite a journey, it's a bridging journey, and so I think it's both of the above. I think that the UFO phenomenon is leading to the unraveling of the greatest mystery of our time. And I also I don't want to divert, but I also remind me, Art, that I want to share with you some up-to-date information about what's called the Starlight Coalition, which is a group that's attempting to get the government to release UFO information ASAP.

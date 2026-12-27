@@ -2160,7 +2160,7 @@ Time travel could be used to test this theory as I pointed out.
 There you are, west of the Rockies. You're on the air with Professor Gott. Hi.
 
 [02:34:14] Caller 17:  
-Hello, Professor. Hello. How are you guys doing?
+Hello, Professor. Hello, Art. How are you guys doing?
 
 [02:34:16] Art Bell:  
 Fine, sir.

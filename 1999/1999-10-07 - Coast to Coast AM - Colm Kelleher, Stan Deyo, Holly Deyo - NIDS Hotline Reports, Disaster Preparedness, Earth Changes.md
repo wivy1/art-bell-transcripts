@@ -44,7 +44,13 @@ Unless. Yes, that's exactly right.
 In other words, if somebody's grandfather gave them a piece from the Roswell crash, that would qualify as hard physical evidence.
 
 [00:05:47] Colm Kelleher:  
-That would, Captain. That would, if the chain of custody could be calibrated on that whole thing. Right. Definitely.
+That would, Captain. That would, if the chain of custody could be calibrated on that whole thing.
+
+[00:05:54] Art Bell:  
+Right.
+
+[00:05:54] Colm Kelleher:  
+Definitely.
 
 [00:05:55] Art Bell:  
 Sure.
