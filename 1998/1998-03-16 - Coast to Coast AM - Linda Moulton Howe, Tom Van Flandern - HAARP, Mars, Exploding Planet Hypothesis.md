@@ -65,13 +65,31 @@ You can go to Alaska any night of the year and lay on your back, look up at the 
 Correct. And could you possibly describe for the listener what actually is happening from the time that the radio transmitter in Gakona is turned on and aimed at some altitude in the ionosphere? What is happening?
 
 [00:13:34] Michael Kelley (recording):  
-Television, then that signal will go straight through the ionosphere, essentially leaving none of its energy behind. Now if you just get a perfect reflection off the ionosphere, as is usually the case, then the signal hits the ionosphere, bounces off, comes back to the ground, hits the earth, back up to the ionizer. In the case of a higher power system like Luxembourg Radio was the first one that did this. The radio at Luxembourg, AM Radio, was very powerful, and it started to modulate other radio stations because of its effect when it hit the ionizer. That's how this effect was discovered. What happens is the radio wave goes up, and what causes the signal to reflect is the fact that the electrons are put in motion, and they re-radiate the signal back to the ground. That's what happens when light waves hit your mirror at home. When you look in your mirror, the light wave from your face hits the mirror, the electrons in the metal reflect the signal, and it comes back, and you see yourself. The same happens with the ionosphere. Now, if the power is high enough, the ionosphere, the electrons will move fast enough that they start to create their own plasma-physical phenomenon that interacts with the reflection process. So at some threshold, the ionosphere no longer acts like a mirror. It acts more like an absorbing medium. And that's that boundary transition that's utilized by the physics of thermonuclear.
+Okay, just like any other radio signal beamed upward, if the radio signal is below the maximum so-called plasma frequency in the ionosphere, the signal will reflect. So when you get long-wave radio transmission around the world, like ham radio people use, so forth, they're doing the same thing that HAARP does. They have a signal such that it's low enough frequency that it slams off the ionosphere just as if it were a mirror. Now if you raise the frequency up to television-type frequencies, FM radio and television, then that signal will go straight through the ionosphere, essentially leaving none of its energy behind. Now if you just get a perfect reflection off the ionosphere, as is usually the case, then the signal hits the ionosphere, bounces off, comes back to the ground, hits the earth, back up to the ionizer. In the case of a higher power system like Luxembourg Radio was the first one that did this. The radio at Luxembourg, AM Radio, was very powerful, and it started to modulate other radio stations because of its effect when it hit the ionizer. That's how this effect was discovered. What happens is the radio wave goes up, and what causes the signal to reflect is the fact that the electrons are put in motion, and they re-radiate the signal back to the ground. That's what happens when light waves hit your mirror at home. When you look in your mirror, the light wave from your face hits the mirror, the electrons in the metal reflect the signal, and it comes back, and you see yourself. The same happens with the ionosphere. Now, if the power is high enough, the ionosphere, the electrons will move fast enough that they start to create their own plasma-physical phenomenon that interacts with the reflection process. So at some threshold, the ionosphere no longer acts like a mirror. It acts more like an absorbing medium. And that's that boundary transition that's utilized by the physics of experiments done on HAARP.
 
 [00:15:30] Linda Moulton Howe (recording):  
 Could this in any way be used as a military weapon?
 
 [00:15:35] Michael Kelley (recording):  
-No, the military interest, as far as I understand, I don't have any pretty plans, but as far as I know it's primarily for communication. The idea of this modulation of ELF, ways to create signals to submarines is a credible and probably justifiable military interest in HAARP-type science. As you may know, even today I think there's ELF radio transmitters in the Upper Peninsula of Michigan and Wisconsin. This was a big thing in the 70s and 80s. In fact, some of the movies we've seen, they talk about getting the ELF signal. I think Crimson Tide, there was a little blurb on the ELF, as they called it. That's one of the research interests of HAARP is to be able to do away with ground-based transmitters. Which, to be honest, if there was any effect, would be much more of an effect if you lived near a ground-based transmitter than if your transmitter is sitting up in the ionosphere, where it's more efficiently coupled to the Earth ionosphere waveguide, and you don't have ground-based transmitters. So the idea here is to use the existing, already existing current system in the ionosphere and just modulate that at these ELF frequencies. And then the ELF frequencies can penetrate the earth and the ocean and communicate a signal to the sub. Correct. There's also an interest in prospecting and location of underground things like the dominoes and the bunkers. Like that. So you can not only penetrate the ocean but you can penetrate the ground. So there's few physicists who use Okay, just like any other radio signal beamed upward, if the radio signal is below the maximum so-called plasma frequency in the ionosphere, the signal will reflect. So when you get long-wave radio transmission around the world, like ham radio people use, so forth, they're doing the same thing that HAARP does. If they had a signal such that it's low enough frequency that it slams off the ionosphere, or just as if it were a mirror. If you raise the frequency up to television-type frequencies, FM radio and television, modulate naturally occurring and therefore uncontrollable ELF and ELF signals to do underground processing.
+No, the military interest, as far as I understand, I don't have any pretty plans, but as far as I know it's primarily for communication. The idea of this modulation of ELF waves to create signals to submarines is a credible and probably justifiable military interest in HAARP-type science. As you may know, even today I think there's ELF radio transmitters in the Upper Peninsula of Michigan and Wisconsin. This was a big thing in the 70s and 80s. In fact, some of the movies we've seen, they talk about getting the ELF signal. I think Crimson Tide, there was a little blurb on the ELF, as they called it. That's one of the research interests of HAARP is to be able to do away with ground-based transmitters. Which, to be honest, if there was any effect, would be much more of an effect if you lived near a ground-based transmitter than if your transmitter is sitting up in the ionosphere, where it's more efficiently coupled to the Earth ionosphere waveguide, and you don't have ground-based transmitters. So the idea here is to use the existing, already existing current system in the ionosphere and just modulate that at these ELF frequencies.
+
+[00:16:56] Linda Moulton Howe (recording):  
+And then the ELF frequencies can penetrate the earth and the ocean-
+
+[00:17:03] Michael Kelley (recording):  
+Correct.
+
+[00:17:03] Linda Moulton Howe (recording):  
+And communicate a signal to the sub.
+
+[00:17:06] Michael Kelley (recording):  
+Correct.
+
+[00:17:07] Linda Moulton Howe (recording):  
+I-
+
+[00:17:07] Michael Kelley (recording):  
+There's also an interest in prospecting and location of underground things like Saddam Hussein, the bunkers and things like that. So you can not only penetrate the ocean but you can penetrate the ground. So there's few physicists who use naturally occurring and therefore uncontrollable ELF and VLF signals to do underground prospecting.
 
 [00:17:28] Linda Moulton Howe (recording):  
 So you could take HAARP and modulate in the ionosphere to extreme low frequencies to look for, as it says in the Senate authorization bill, to look for underground tunnels, shelters, and structures.
@@ -98,13 +116,13 @@ Once again, here I am, and we will continue with Linda Moulton Howe's interview 
 Thanks, Art. Professor Kelley is explaining how extreme low frequencies can be used to look for underground tunnels, structures, and shelters and metal objects as we continue now.
 
 [00:20:31] Michael Kelley (recording):  
-Totally analogous to when you walk through the metal detector at the airport, the change of the magnetic field is that because you have some metal on your body, it's changed and then detected by the instrument. So that's a perfect analogy to happen.
+Totally analogous to when you walk through the metal detector at the airport, the change of the magnetic field is sensed because you have some metal on your body, it's changed and then detected by the instrument. So that's almost a perfect analogy to HAARP.
 
 [00:20:48] Linda Moulton Howe (recording):  
-And hasn't the concern been by the political activists in Alaska that if you can't modulate the ionosphere to an extreme low frequency signal and it beams back down to submarines, that that signal might in some way affect human minds.
+And hasn't the concern been by the political activists in Alaska that if you can modulate the ionosphere to an extreme low frequency signal and it beams back down to submarines, that that signal might in some way affect human minds?
 
 [00:21:07] Michael Kelley (recording):  
-Well, you know, this is just so ridiculous. These signal levels are very small. Signals that are generated by this very complicated process are almost undetectable by great incidents, let alone affecting the human mind. A much bigger signal that you could deal with.
+Well, you know, this is just so ridiculous. These signal levels are very small. Signals that are generated by this very complicated process are almost undetectable by great instruments, let alone affecting the human mind. There just is no credibility to the notion that there's some attempt at mind control using these extremely low signals. If you were going to do that, you'd be much better off just to build a transmitter out of wires and put it in the ground somewhere. You'd have a much bigger signal that you could deal with.
 
 [00:21:44] Linda Moulton Howe (recording):  
 So just to get it really clear, the amount of extreme low frequency that is coming that from just the Schumann cavity resonance of the Earth from lightning storms, wars, and everything else adds up to a much greater signal that is overwhelming to a certain extent. Any ELF modulation that you have in HAARP and that you have to use extremely refined and sophisticated technology to even get out of the background ELF of the Earth, the signal that would come down from the ionosphere.
@@ -929,13 +947,37 @@ Hi. I would first like to make a comment and then ask that make a recommendation
 Do you have a question for my guest?
 
 [02:06:25] Caller 1 (Rob):  
-Yes. All right. Yes. Yes. Since, if my understanding of the Big Bang Theory is correct, that there was an explosion, and I something to explode in. I guess what, but his. I guess according to his theories, it's. Excuse me. I guess my question is, what was before the explosion?
+Yes.
+
+[02:06:27] Art Bell:  
+All right.
+
+[02:06:28] Caller 1 (Rob):  
+Um.
+
+[02:06:31] Art Bell:  
+Yes?
+
+[02:06:31] Caller 1 (Rob):  
+I guess since, if my understanding of the Big Bang Theory is correct, that there was an explosion, and I guess to imply there's an explosion, there has to be, like, space for something to explode in. I guess what- but his- I guess according to his theories, it's- Excuse me. I guess my question is, what was before the explosion?
 
 [02:06:59] Art Bell:  
-Well, that is the sixty-four gazillion-dollar question. We don't know, and that it begins to get philosophical at that point because there's no science to explain it, really. So I guess we're going to have to leave you with that. I that's what I got too. There's really no science to explain the instant of creation or what was there prior to it. Is that right, Doctor?
+Well, that is the sixty-four gazillion-dollar question. We don't know, and that it begins to get philosophical at that point because there's no science to explain it, really. So I guess we're going to have to leave you with that. I've- That's what I got too. There's really no science to explain the instant of creation or what was there prior to it.
+
+[02:07:23] Caller 1 (Rob):  
+Okay.
+
+[02:07:23] Art Bell:  
+Is that right, Doctor?
 
 [02:07:24] Tom Van Flandern:  
-Yes, that is correct. The explosion was an space, but not into some pre-existing space, into nothingness, placing nothingness. And there are theories that these explosions occur cyclically, expand and collapse over and over again. And other theories are that this is a one-time event. But this is all just philosophy.
+Yes, that is correct. The explosion was an explosion of space, but not into some pre-existing space, into nothingness-
+
+[02:07:35] Art Bell:  
+Mm-hmm.
+
+[02:07:35] Tom Van Flandern:  
+Replacing nothingness. And there are theories that these explosions occur cyclically, expand and collapse over and over again. And other theories are that this is a one-time event. But this is all just philosophy.
 
 [02:07:50] Art Bell:  
 That is, you can. Here's another one for you. Is it not true that not everything is redshifted? Some things are blue shifted. Is that correct?

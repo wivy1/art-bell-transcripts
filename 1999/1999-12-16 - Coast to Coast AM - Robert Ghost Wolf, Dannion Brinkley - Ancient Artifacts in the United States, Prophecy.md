@@ -118,11 +118,11 @@ Absolutely. They haven't even announced it.
 [00:08:21] Art Bell:  
 Oh, my God. What stopped it?
 
-[00:08:28] Dannion Brinkley:  
-Zahi fought to get it put on.
+[00:08:25] Dannion Brinkley:  
+You know, here's the cool part, Art. Zahi fought to get it put on. They found it, you know, the original-
 
 [00:08:33] Art Bell:  
-I know he bragged to me that he was going to put it on when I was there.
+Yeah, I know. He bragged to me that he was going to put it on when I was there.
 
 [00:08:46] Art Bell:  
 But what is the opposition?
