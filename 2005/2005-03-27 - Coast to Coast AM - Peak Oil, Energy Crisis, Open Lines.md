@@ -555,7 +555,7 @@ Mine wouldn't, but it doesn't depend on a lot of driving in the first place. I h
 Well, how do you think your brothers and sisters will behave when? You let me take you back. I you're old enough, right? You remember.
 
 [00:52:56] Caller 7 (Jim):  
-37. I remember. I was a kid. I remember the gas lines.
+I'm 37. I remember. I was a kid. I remember the gas lines.
 
 [00:52:59] Art Bell:  
 Do you and the fights and all that stuff?
@@ -958,10 +958,10 @@ Well, I hope you're right.
 Well, you have these guests on your show, Mr. Bell, so I'm sure it doesn't sound awful.
 
 [01:15:16] Art Bell:  
-I do, but none of them have proven to me that underground somewhere lies, you know, alien technology that will save us from the whole. There's
+I do, but none of them have proven to me that underground somewhere lies, you know, alien technology that will save us from the whole...
 
 [01:15:25] Caller 13 (Sla):  
-No way they're going to bring you the documented proof. The government will not allow this information.
+There's no way they're going to bring you the documented proof. The government will not allow this information.
 
 [01:15:30] Art Bell:  
 What is there? Okay, minus that proof, then why do you believe this?
@@ -2043,10 +2043,10 @@ Yes.
 Hang on to it because as long as there's plenty of fuel, this will never let.
 
 [02:07:57] Art Bell:  
-Never. You
+Never. You don't have the manual.
 
 [02:07:57] Caller 23:  
-Don't have the under the surface.
+Come to the surface.
 
 [02:07:59] Art Bell:  
 You don't have it though. So who did he tell this to? Not you.
@@ -2507,10 +2507,10 @@ Oh my God!
 It's fine. We have cars. We have cars. I understand. It must be.
 
 [02:36:29] Art Bell:  
-You've
+You've gone...
 
 [02:36:29] Caller 30:  
-Gone. Surely
+Surely. I understand.
 
 [02:36:30] Art Bell:  
 You've really gone native. You've gone native, haven't you?
