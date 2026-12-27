@@ -87,10 +87,10 @@ Well, I don't know if there's any arguing with God. A point I was trying to make
 Yeah, it's hard to say. I would imagine it's a case-to-case business.
 
 [00:27:46] Art Bell:  
-Well, and have
+Well, and-
 
 [00:27:47] Caller 2 (Larry):  
-To take it up with them.
+They'd have to take it up with them.
 
 [00:27:48] Art Bell:  
 Well, then it would be no different than the rest of us, because we're all, you know, a case-by-case basis. I think when we get there, aren't we?

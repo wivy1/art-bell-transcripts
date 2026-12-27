@@ -1363,19 +1363,19 @@ Well, that's right. I mean, if you wanted define this president as somebody who 
 Well, pragmatists have been some of our greatest presidents. Let me say lastly on the cigarette thing.
 
 [01:50:28] Art Bell:  
-Well, I mean, if that's the case, then Bob Dole should make a walloping good president. Well, there's
+Well, I mean, if that's the case, then Bob Dole should make a walloping good president.
 
 [01:50:32] Caller 19 (Charlie):  
-A difference between a pragmatist and a sissy, and Bob Dole is a sissy
+Well, there's a difference between a pragmatist and a sissy, and Bob Dole is a sissy with no backbone.
 
 [01:50:37] Art Bell:  
-With no backbone. Oh, good
+Oh, good Lord! Oh, now, now.
 
 [01:50:38] Caller 19 (Charlie):  
-Lord! Oh, now, let me say
+Let me say last- Let me say lastly on the cigarette thing.
 
 [01:50:39] Art Bell:  
-Lastly on how could you dare? How could you dare use the word sissy?
+How could you dare? How could you dare use the word sissy?
 
 [01:50:42] Caller 19 (Charlie):  
 Let me say lastly on the on the on this thing. It just goes down to this. Okay, we are against illegal drug use, and which is Bill Clinton, and unfortunately, Bob Dole is back down to the cigarette companies, which goes to show you that Bill Clinton is going to fight for young people in this country, as opposed to Bob Dole, who could care less. Of course, the conservatives are more interested in big bucks.

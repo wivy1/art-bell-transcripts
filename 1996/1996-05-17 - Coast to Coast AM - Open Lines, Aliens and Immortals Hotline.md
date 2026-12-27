@@ -46,31 +46,37 @@ Seattle. I'm in Seattle. Brian from Seattle is my name.
 Uh huh.
 
 [00:23:26] Caller 1 (Brian):  
-I just recently moved to a different part of Seattle, so I
+I just recently moved to a different part of Seattle, so I had to change-
 
 [00:23:29] Art Bell:  
-Don't see a hard name.
+That must be a hard name.
 
 [00:23:30] Caller 1 (Brian):  
-I had
+I had to change-
 
-[00:23:30] Art Bell:  
-A Brian from Seattle. Yeah,
+[00:23:31] Art Bell:  
+Brian from Seattle.
 
 [00:23:32] Caller 1 (Brian):  
-B F S.
+Yeah, B F S.
 
 [00:23:33] Art Bell:  
-Is the is the B
+Is the is the from-
 
 [00:23:34] Caller 1 (Brian):  
-F S.
+B F S.
 
 [00:23:35] Art Bell:  
 Yes, is the is the from Seattle part one word or two?
 
 [00:23:39] Caller 1 (Brian):  
-B F S. Anyway, on to the issue at hand. Yeah. There's this guy on Public Access Channel 29 in Seattle doing a show about Earth changes.
+B F S. Anyway, on to the issue at hand.
+
+[00:23:43] Art Bell:  
+Yes.
+
+[00:23:44] Caller 1 (Brian):  
+There's this guy on Public Access Channel 29 in Seattle doing a show about Earth changes.
 
 [00:23:51] Art Bell:  
 Really?
@@ -160,28 +166,52 @@ Yes, I got a question for you, Art.
 All right.
 
 [00:26:25] Caller 2:  
-What do you think about your competition, like Rush Limbaugh, Don Imus, Howard Stern, Mark and Brian, those various
+What do you think about your competition, like Rush Limbaugh, Don Imus, Howard Stern, Mark and Brian, those various people?
 
-[00:26:31] Art Bell:  
-People? For the most part, they're not competition. Why not? Well, because in order to be competitive,
+[00:26:34] Art Bell:  
+For the most part, they're not competition.
 
-[00:26:42] Caller 2:  
-They've got to
+[00:26:38] Caller 2:  
+Why not?
 
-[00:26:42] Art Bell:  
-Really be on at the same time.
+[00:26:39] Art Bell:  
+Well, because in order to be competitive, they've got to really be on at the same time.
 
 [00:26:44] Caller 2:  
-Well, in a way, they're your competition. You know, they're like your. Look, my
+Well, in a way, they're your competition. You know, they're like your-
 
-[00:26:51] Art Bell:  
-Attitude about talk radio is the more the merrier. Exactly. I really feel that way, so I don't. You you will not find with an occasional exception. I mean, there have been a couple of them that have taken after me. Yeah. Otherwise, I don't pay attention to what they're doing because I do a different kind of talk radio.
+[00:26:50] Art Bell:  
+Look, my attitude about talk radio is the more the merrier.
+
+[00:26:55] Caller 2:  
+Exactly, yeah.
+
+[00:26:56] Art Bell:  
+I really feel that way, so I don't. You you will not find with an occasional exception. I mean, there have been a couple of them that have taken after me.
+
+[00:27:06] Caller 2:  
+Yeah.
+
+[00:27:06] Art Bell:  
+Otherwise, I don't pay attention to what they're doing because I do a different kind of talk radio.
 
 [00:27:13] Caller 2:  
 Yeah, yours is more like a mellow kind of thing.
 
 [00:27:15] Art Bell:  
-Well, I don't know. Sometimes it's not so mellow. Sometimes there are big fights. But what I mean is, they spend the people you named, excepting Howard, perhaps, spend a lot of time on politics. Yeah. And I'll do politics when it's hot, but when it's not, there's other stuff you know to do. Yeah. Hey Michael. Hey Michael. I guess. Listen, I promised. Check this out. Doc Berry, liberal Doc Berry down in Phoenix, sent me a fax today that says the following. Check this out, dear Art. This morning's Arizona Republic, that's the big paper down there, had banner front page headlines in fully a one inch type that said "Chupacabra Mania Sweeps Mexico." Included in the feature story was a four color map of Mexico. So the chupacabra was the headline banner headline in the Arizona Republic. All of a sudden, now what do you think about that? It's beginning to hit the mainstream press east of the Rockies. You're on the air.
+Well, I don't know. Sometimes it's not so mellow. Sometimes there are big fights. But what I mean is, they spend the people you named, excepting Howard, perhaps, spend a lot of time on politics.
+
+[00:27:29] Caller 2:  
+Yeah.
+
+[00:27:30] Art Bell:  
+And I'll do politics when it's hot, but when it's not, there's other stuff you know to do.
+
+[00:27:37] Caller 2:  
+Yeah. Hey Michael.
+
+[00:27:40] Art Bell:  
+Hey Michael. I guess. Listen, I promised. Check this out. Doc Berry, liberal Doc Berry down in Phoenix, sent me a fax today that says the following. Check this out, dear Art. This morning's Arizona Republic, that's the big paper down there, had banner front page headlines in fully a one inch type that said "Chupacabra Mania Sweeps Mexico." Included in the feature story was a four color map of Mexico. So the chupacabra was the headline banner headline in the Arizona Republic. All of a sudden, now what do you think about that? It's beginning to hit the mainstream press east of the Rockies. You're on the air.
 
 [00:28:36] Caller 3 (John):  
 Oh, hey, Art. This is John from... John from Milwaukee. Let me turn off my radio.

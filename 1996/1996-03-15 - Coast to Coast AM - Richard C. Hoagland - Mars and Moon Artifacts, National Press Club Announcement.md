@@ -837,10 +837,10 @@ Yes.
 For the London Economist. In the last several years, Graham has become very interested in the problem of missing history-the fact that around this planet, on planet Earth, there's a whole bunch of ancient artifacts that appear to have extremely sophisticated engineering properties with no proper antecedent.
 
 [01:07:46] Art Bell:  
-Yes, of course. There's
+Yes, of course.
 
 [01:07:47] Richard C. Hoagland:  
-Nobody who we know in terms of mainstream archaeology or anthropology who could have done this stuff according to what's in the.
+There's nobody who we know in terms of mainstream archaeology or anthropology who could have done this stuff according to what's in the.
 
 [01:07:55] Art Bell:  
 Yeah, that's right. Witness the Mysterious Origins of Man broadcast.

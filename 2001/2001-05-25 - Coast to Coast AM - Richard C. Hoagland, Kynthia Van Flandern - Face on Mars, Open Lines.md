@@ -1658,16 +1658,22 @@ Well.
 Now I don't you know they get down the scientists get down to discussing the shape of a prion, you know this prion of death, I call it this prion that causes, they believe, mad cow. And they take the prion that's in Great Britain and elsewhere in Europe right now, and they compare it to the prions they see here, and they say, well, it's not the same. But a lot of medical facilities and people who are treating people, as you just mentioned, are saying, see here, this is that disease. Period. It's eating away the brain, and we've seen it time and time again. So I don't know.
 
 [01:50:09] Caller 5 (Andy):  
-My interest, Art, when speaking to her, was the source of the exposure. Do I need to keep my son away from meat, etc.? And she told me that they had done extensive research into the source of the exposure. Right. And it had been traced in both cases to health-related supplements that I don't want to. I'm not referring to one of your sponsors, but things like HGH that are produced from beef byproducts, all of which were produced in South America.
+My interest, Art, when speaking to her, was the source of the exposure. Do I need to keep my son away from meat, etc.? And she told me that they had done extensive research into the source of the exposure.
+
+[01:50:24] Art Bell:  
+Right.
+
+[01:50:25] Caller 5 (Andy):  
+And it had been traced in both cases to health-related supplements that I don't want to. I'm not referring to one of your sponsors, but things like HGH that are produced from beef byproducts, all of which were produced in South America.
 
 [01:50:48] Art Bell:  
 Yeah, that is not my product actually. Ultimate HGH is some simply causes your own body to produce more HGH. There is an injectable form of HGH. It's a different story.
 
 [01:51:01] Caller 5 (Andy):  
-All right. Well, she what she was saying is it's important when you're looking at these products to be sure that the ingredients come from this country. That
+All right. Well, she what she was saying is it's important when you're looking at these products to be sure that the ingredients come from this country. That apparently-
 
 [01:51:10] Art Bell:  
-Apparently. Well, it's a very good point, isn't it? If you've got it made from beef products, then you should automatically be suspicious. I would think if it came from a region of the world where they're having that problem.
+Well, it's a very good point, isn't it? If you've got it made from beef products, then you should automatically be suspicious. I would think if it came from a region of the world where they're having that problem.
 
 [01:51:22] Caller 5 (Andy):  
 Exactly.

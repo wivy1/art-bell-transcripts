@@ -1219,10 +1219,10 @@ Yeah, I got two quick things for you. First, as an addition to your end of the w
 Yes,
 
 [01:11:38] Caller 21 (Eric):  
-Would be Time Magazine. Would be the world comes to an end. Late night talk show host to blame. You're
+Would be Time Magazine. Would be the world comes to an end. Late night talk show host to blame.
 
 [01:11:48] Art Bell:  
-Exactly right.
+You're exactly right.
 
 [01:11:50] Caller 21 (Eric):  
 And the other one was I think that you might want to get in contact with your friends at Strange Universe.

@@ -1292,22 +1292,28 @@ Initially, it looked like the background stars, and pardon me, you could see ini
 Yeah, absolutely, a lot of triangle craft here as well.
 
 [01:59:54] Caller 11:  
-With the orange disc underneath, and later you could barely see that circular orange glow in the center. What amazed me was it got low enough. We rolled down the windows in the car we were in. We could not hear it, and it was flying well below stall speed. If an object that large,
+With the orange disc underneath, and later you could barely see that circular orange glow in the center. What amazed me was it got low enough. We rolled down the windows in the car we were in. We could not hear it, and it was flying well below stall speed. If an object that large-
 
 [02:00:14] Art Bell:  
-I'm with you. That's flying. That's
+I'm with you. That's-
+
+[02:00:15] Caller 11:  
+Was flying-
+
+[02:00:16] Art Bell:  
+That's exactly like-
 
 [02:00:16] Caller 11:  
-Exactly like right out on
+It would drop right out on the air-
 
 [02:00:17] Art Bell:  
-The right
+That's right.
 
 [02:00:18] Caller 11:  
-Out of the air onto the houses below it.
+Right, right out of the air onto the houses below it.
 
 [02:00:20] Art Bell:  
-That's right. The one, sir, that passed me and my wife as we stood on the road about a quarter mile from here was not flying. If it was doing 30 miles an hour, I would be quite surprised. And below stall speed, ha ha ha ha ha, way below. The object we saw was the only proper way to describe it was it was floating. It was not flying. There is no way the object my wife and I saw. It was not flying. I guarantee you, it was not flying. It was floating, as in defying gravity, or as in lighter-than-air aircraft. But it was a perfect triangle. It looked massive when it came by. The stars and the moon went away. It was that close, and it simply floated above our heads. We stood and watched it float out across the valley. I mean, that's all there is to it. Do I think it was a lighter-than-air aircraft? No, I don't. I certainly don't. I think it was an aircraft, and let me withdraw that term. Not an aircraft. It was a craft that was defying gravity, in my opinion. First-time caller line, you're on the air.
+That's right. That's right. The one, sir, that passed me and my wife as we stood on the road about a quarter mile from here was not flying. If it was doing 30 miles an hour, I would be quite surprised. And below stall speed, ha ha ha ha ha, way below. The object we saw was the only proper way to describe it was it was floating. It was not flying. There is no way the object my wife and I saw. It was not flying. I guarantee you, it was not flying. It was floating, as in defying gravity, or as in lighter-than-air aircraft. But it was a perfect triangle. It looked massive when it came by. The stars and the moon went away. It was that close, and it simply floated above our heads. We stood and watched it float out across the valley. I mean, that's all there is to it. Do I think it was a lighter-than-air aircraft? No, I don't. I certainly don't. I think it was an aircraft, and let me withdraw that term. Not an aircraft. It was a craft that was defying gravity, in my opinion. First-time caller line, you're on the air.
 
 [02:01:38] Caller 12:  
 Hi, Art. How you doing?
