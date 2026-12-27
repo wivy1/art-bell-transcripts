@@ -1301,7 +1301,7 @@ No, I didn't.
 Okay,
 
 [03:27:05] Art Bell:  
-Gotcha. But let's take your first one first. One second after, and the possibility of an EMP attack. What do you think about that, Charles?
+Gotcha. But let's take your first one first. One Second After, and the possibility of an EMP attack. What do you think about that, Charles?
 
 [03:27:17] Charles Faddis:  
 Well, there's a lot of people that are concerned about EMP. In fact, I know even people in Congress that are concerned about the idea of an EMP attack, which would basically fry all electronics. There's a lot of people that are concerned about it in the context of nuclear attack as part of the impact of a nuclear weapon going off. I don't know of any other realistic options, real world near term options for somebody to generate this electromagnetic pulse without a nuclear weapon. I-that's the stuff of fiction. But probably

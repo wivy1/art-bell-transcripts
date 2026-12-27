@@ -1557,7 +1557,7 @@ You're welcome. Thank you.
 Well, I guess to answer that, I think you're correct. The U.S. certainly is the biggest energy glutton. I think it's up to every one of us as we go through our lives. I know this is going to sound really trite, but it is an individual effort. The most important, single important thing one can do is vote. I'm not going to say who to vote for, but voting is one aspect that certainly is going to affect the future of the planet.
 
 [02:27:12] Art Bell:  
-You know, I'm going to have on tomorrow night. Who? Richard Heinberg, and he's written a book called "The Party's Over: Oil, War, and the Fate of Industrial Societies." The party's over. Now, what do you think that might add up to?
+You know, I'm going to have on tomorrow night. Who? Richard Heinberg, and he's written a book called "The Party's Over: Oil, War, and the Fate of Industrial Societies." The Party's Over. Now, what do you think that might add up to?
 
 [02:27:30] Peter Ward:  
 Well, it's certainly scary times. I must admit, scary times. My own sense of what to do is my wife and I are shopping for a hybrid car. I think that alone. We only have one car. We're trading in what we have for hybrid. It's not. That's not going to save the world, but if it's multiplied by lots and lots of people, it will certainly make an effect.
