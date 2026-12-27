@@ -1491,7 +1491,7 @@ Yeah.
 But go ahead.
 
 [01:45:21] Caller 14:  
-Well, was that ever declassified? Have you ever had access to the?
+Well, was that ever declassified? Have you ever had access to the information... collected?
 
 [01:45:26] Budd Hopkins:  
 Oh yeah, the material was declassified. But what's happened is that some other reports that we have found out about or got that were declassified separately, material was released about some very good sightings. We found out they were not in Project Blue Book.

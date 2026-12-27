@@ -536,7 +536,7 @@ Are they likely to reconsider the break points? In other words, these breakers w
 That's right.
 
 [00:57:50] Art Bell:  
-And five hundred and whatever it is, fifty points represents a much smaller percentage than it did then. Should that be adjusted, or are you glad they're where they are now?
+And 500 and, whatever it is, 50 points represents a much smaller percentage than it did then. Should that be adjusted, or are you glad they're where they are now?
 
 [00:58:01] Andrew Gause:  
 Well, I don't think that it's going to matter much whether it's at 750 or 550. I don't think that percentage wise. Although, if I would have been the one doing the breakers, I would have made them percentage breakers instead of fixed number breakers. You know, if the market falls 10%,
@@ -557,7 +557,13 @@ Eighties.
 Yeah, and people go into the banks and they start wanting their money, and the bank closes the front door and says no. Then it's all the worse.
 
 [00:58:51] Andrew Gause:  
-Yep, that was the Ohio banking crisis. I assume you're talking about. Yes, sir. Yes. Could have been the '30s.
+Yep, that was the Ohio banking crisis I assume you're talking about.
+
+[00:58:54] Art Bell:  
+Yes, sir.
+
+[00:58:54] Andrew Gause:  
+Of course, it could have been the '30s.
 
 [00:58:55] Art Bell:  
 Yes.

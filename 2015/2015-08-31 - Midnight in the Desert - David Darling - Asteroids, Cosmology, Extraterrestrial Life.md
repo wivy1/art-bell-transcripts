@@ -333,7 +333,7 @@ Hmm.
 So the type of things that would indicate a technological civilization. So if we find a planet where there's life, we can then look for more details to see if there's possibly intelligent life out there. And there is always that possibility that we will get a signal out of the blue or the black, as it were, and that would immediately say there is intelligence out there. But there's a huge difference between life in general and intelligent life, and how often that transition happens.
 
 [00:52:16] Art Bell:  
-Okay, let's talk for a moment about intelligent life, Doctor. Isn't it possible that intelligent life could evolve in an utterly different way than we have evolved, and they don't have radio transmitters. They don't have iPhone 6s or any of that stuff because they don't need it because they've evolved in some utterly alien way.
+Okay, let's talk for a moment about intelligent life, Doctor. Isn't it possible that intelligent life could evolve in an utterly different way than we have evolved, and they don't have radio transmitters, they don't have iPhone 6s or any of that stuff because they don't need it because they've evolved in some utterly alien way?
 
 [00:52:42] David Darling:  
 Yes, yes, that's the short answer to that. And if you think of the progress that even if you look at a species like ourselves, the human race, how far we've come in the past century or so.
