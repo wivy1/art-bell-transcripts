@@ -3033,7 +3033,7 @@ No, because technology-
 You know, by things that were sent out there without men in them.
 
 [03:20:11] Richard C. Hoagland:  
-As you have investigated thoroughly, the problem the blivet, the rover in the lunar module.
+As you have investigated thoroughly, the problem of the blivet, the rover in the lunar module.
 
 [03:20:18] James Collier:  
 Right.

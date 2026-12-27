@@ -3365,7 +3365,7 @@ I could understand a World War vintage a World War II vintage aircraft going dow
 Maybe in Alaska.
 
 [03:30:25] Art Bell:  
-I just even in Alaska, I mean, you could see a B fifty two hun from a satellite.
+I just- even in Alaska, I mean, you could see a B-52, hun, from a satellite.
 
 [03:30:33] Caller 42 (Victoria):  
 Oh yeah.

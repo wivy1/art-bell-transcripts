@@ -478,13 +478,31 @@ It's what?
 That would be spoilers. Everything in the newspaper would be things that didn't happen as of yet. When you get something from the future, it's like reading the last page of a novel before you even start the novel, and it sets everything and it spoils everything.
 
 [00:36:08] Art Bell:  
-You think? I mean, like if your article from 2036 says, "Oh, I don't know, what would BlackBerry stock ups 300% in the last year." Now, if it had something like that, besides being unbelievable, it would be a way to get rich, right?
+You think? I mean, like-
+
+[00:36:11] Caller 5:  
+Yeah.
+
+[00:36:11] Art Bell:  
+If your article from 2036 says, oh, I don't know, what would- "BlackBerry stock ups 300% in the last year." Now, if it had something like that, besides being unbelievable, it would be a way to get rich, right?
 
 [00:36:33] Caller 5:  
 Yeah.
 
 [00:36:37] Art Bell:  
-Ah, never mind. Nobody'd believe it anyway. Well, so you could bring back. Is there anything you could bring me from 2036 that would be, you know, proof like?
+Ah, never mind. Nobody'd believe it anyway.
+
+[00:36:40] Caller 5:  
+Well-
+
+[00:36:41] Art Bell:  
+So you could bring back-
+
+[00:36:42] Caller 5:  
+I was thinking about-
+
+[00:36:43] Art Bell:  
+Is there anything you could bring me from 2036 that would be, you know, proof like?
 
 [00:36:50] Caller 5:  
 If I could get my hands on them, probably. What, a hoverboard?

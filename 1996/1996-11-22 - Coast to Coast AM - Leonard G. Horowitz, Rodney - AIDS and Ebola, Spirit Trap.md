@@ -89,10 +89,10 @@ Okay. This is the type of fellow that Dr. Acker was. He believed he was infected
 Yes.
 
 [00:08:55] Leonard G. Horowitz:  
-You remember the Strecker memorandums? I
+You remember the Strecker memorandums?
 
 [00:08:57] Art Bell:  
-Interviewed him. Yes.
+I interviewed him. Yes.
 
 [00:08:58] Leonard G. Horowitz:  
 Okay. So, do you remember his brother Ted Strecker had obtained through the Freedom of Information Act an extraordinary document, a 1970 Department of Defense appropriations request for $10 million for a five-year study to develop immune system ravaging viruses germ warfare?
@@ -590,13 +590,19 @@ Well, again, it's hard to predict that. There are, you know, there's the incubat
 In other words, you vector it.
 
 [00:40:26] Leonard G. Horowitz:  
-Exactly, you mutate it. That's what they did. That's exactly what they did. And here's the disinformation: they tell you that we did not have the quote molecular genetic technologies available to us to do this. We couldn't have made it, said Doctor Gallo to me recently on a telephone interview. He says we couldn't have done it because we didn't have the technology to do this until 1975. 75.
+Exactly, you mutate it. That's what they did. That's exactly what they did. And here's the disinformation: they tell you that we did not have the quote molecular genetic technologies available to us to do this. We couldn't have made it, said Doctor Gallo to me recently on a telephone interview. He says we couldn't have done it because we didn't have the technology to do this until 1975.
 
 [00:40:48] Art Bell:  
-Well, then we do now.
+'75. Well, then we do now.
 
 [00:40:50] Leonard G. Horowitz:  
-Well, see, oh yes, we certainly do now. But he was-he's lying. The bottom line is, all of his mentors had published, and he himself published doing it. They published it was possible. They did it even in biological weapons laboratories. In fact, the definitive text on biological weapons, Oxford University Press, contributed by David Baltimore, who's the grandfather to the National Academy of Sciences National Research Council, which if you read the Stricker material, yes, that document literally says that it was the National Academy of Sciences National Research Council informed the Department of Defense that they could do this work for $2 million a year for five years. They could develop immune system ravaging viruses for germ warfare, and that document not only shows that they were doing it before '75, but also the textbook published by Oxford University Press says the same thing. They were doing it between 1965 and 1975, very crudely, and it's like you know they're saying that Alexander Graham Bell did not need fiber optics to make his first telephone call.
+Well, see, oh yes, we certainly do now. But he was-he's lying. The bottom line is, all of his mentors had published, and he himself published doing it. They published it was possible. They did it even in biological weapons laboratories. In fact, the definitive text on biological weapons, Oxford University Press, contributed by David Baltimore, who's the grandfather to the National Academy of Sciences National Research Council, which if you read the Strecker material-
+
+[00:41:17] Art Bell:  
+Yes.
+
+[00:41:18] Leonard G. Horowitz:  
+That document literally says that it was the National Academy of Sciences National Research Council informed the Department of Defense that they could do this work for $2 million a year for five years. They could develop immune system ravaging viruses for germ warfare, and that document not only shows that they were doing it before '75, but also the textbook published by Oxford University Press says the same thing. They were doing it between 1965 and 1975, very crudely, and it's like you know they're saying that Alexander Graham Bell did not need fiber optics to make his first telephone call.
 
 [00:41:53] Art Bell:  
 That's true.
