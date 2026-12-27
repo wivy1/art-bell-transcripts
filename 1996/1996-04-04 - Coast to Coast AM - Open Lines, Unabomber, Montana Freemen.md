@@ -164,19 +164,25 @@ Well, thanks a lot, Art. I appreciate your show.
 Have a, have a- You bet. Have a good day, sir. I think they've got their man now. Of course, everybody is innocent until proven guilty, but I think they've got their guy. The question is, what would drive somebody to do that? And I think the answer is, to me, fairly obvious. One, the man did live the life that he preached-we already covered that. Two would be this hatred of what I just talked about-the growing web of the internet, computers, telecommunications, modern technology. I had a man who called the show the other night. You may have heard him, and he said all technology is of the devil, Satan. All technology. Now forget the fact that he was using a phone to call me and was himself on the internet and hundreds of radio stations distributed by a geosynchronous satellite and technology that he couldn't possibly even understand. Forget all that, but he said all of this is of the devil. Maybe that's why he or one of his friends called up and said, "I was the Antichrist." West of the Rockies, you're on the air.
 
 [00:34:00] Caller 3:  
-Hello, Art. Hi. I'm in Clackamas, Oregon.
+Hello, Art.
+
+[00:34:01] Art Bell:  
+Hello. Hi.
+
+[00:34:01] Caller 3:  
+I'm in Clackamas, Oregon.
 
 [00:34:03] Art Bell:  
 Okay.
 
 [00:34:03] Caller 3:  
-You know, you know, I think.
+You know, you know, I think?
 
 [00:34:04] Art Bell:  
-No, I don't know what you think, sir. I
+No, I don't know what you think, sir.
 
-[00:34:06] Caller 3:  
-Think God should make it rain forty days and forty nights and get rid of all these evil people.
+[00:34:05] Caller 3:  
+I think God should make it rain forty days and forty nights and get rid of all these evil people.
 
 [00:34:10] Art Bell:  
 Well, what about all the good people that would drown?
@@ -185,16 +191,31 @@ Well, what about all the good people that would drown?
 Well, then they'd go to heaven.
 
 [00:34:14] Art Bell:  
-They'd go to heaven, and everybody else would sink, sink, sink down in fiery. Well, first you'd have to go through all the water, I suppose. But I'm
+They'd go to heaven? And everybody else would-
+
+[00:34:17] Caller 3:  
+Perish.
+
+[00:34:17] Art Bell:  
+Sink, sink, sink down-
+
+[00:34:19] Caller 3:  
+Yeah.
+
+[00:34:19] Art Bell:  
+In fiery- Well, first you'd have to go through all the water, I suppose. But then-
 
 [00:34:23] Caller 3:  
-Sure Leonard would agree with me.
+I'm sure Leonard would agree with me.
+
+[00:34:24] Art Bell:  
+Fiery-
 
 [00:34:25] Art Bell:  
 Maybe he would.
 
 [00:34:27] Caller 3:  
-Maybe I'll call you up tonight.
+Maybe he'll call you up tonight.
 
 [00:34:28] Art Bell:  
 Maybe he will.
@@ -203,7 +224,7 @@ Maybe he will.
 Okay, thanks.
 
 [00:34:30] Art Bell:  
-You're welcome. I wish it had rained for forty days and forty nights and ship all these sinners off to hell, so we Christians could be sucked up, go to heaven. Wishing for a flood, huh? East of the Rockies, you're on the air. Good morning. Going once, going twice, gone. First-time caller line, you're on the air. Hi.
+You're welcome. I wish it'd rain for forty days and forty nights and ship all these sinners off to hell, so we Christians could be sucked up, go to heaven. Wishing for a flood, huh? East of the Rockies, you're on the air. Good morning. Going once, going twice, gone. First-time caller line, you're on the air. Hi.
 
 [00:34:59] Caller 4:  
 Hey, I have all your phone numbers except for your fax line. Can I get that number?
@@ -230,10 +251,10 @@ Thank you.
 You're welcome. Somebody wanting to fax me, and you are, of course, welcome to do that. Wildcard line, you're on the air. Hi.
 
 [00:35:24] Caller 5 (Mike):  
-Hi, Art. Mike in San Francisco. Hi,
+Hi, Art. Mike in San Francisco.
 
 [00:35:27] Art Bell:  
-Mike.
+Hi, Mike.
 
 [00:35:28] Caller 5 (Mike):  
 Two things. One, I was going to comment on the standoff with Freemen.
@@ -374,7 +395,7 @@ Yeah, Beth in Sacramento, Citrus Heights.
 I also, you know, I was in your city about one year ago.
 
 [00:40:31] Caller 6 (Yang):  
-Oh, I heard that because my friend wrote me a letter, and she told me that you are in the last year, right?
+Oh, I heard that because my friend wrote me a letter, and she told me that you are in Shenzhen last year, right?
 
 [00:40:39] Art Bell:  
 Yes.
@@ -386,7 +407,7 @@ Oh, I just-I think you still have some very, very fresh memory of my city, and j
 Ah yes, your city was amazing. So many trucks, so much economic activity going on.
 
 [00:40:58] Caller 6 (Yang):  
-Ah ha! You know, when I was in Sacramento, and that was some years ago, I was-I was at school there, and I was at a conjunction of the streets, and I was counting the cars. There was cars going,
+Ah ha! Ah ha! You know, when I was in Sacramento, and that was some years ago, I was-I was at school there, and I was at a conjunction of the streets, and I was counting the cars. There was cars going, was, like, say-
 
 [00:41:16] Art Bell:  
 Listen, my friend. Listen to me.
@@ -407,7 +428,7 @@ About five minutes.
 Okay.
 
 [00:41:28] Art Bell:  
-Talk to you then from Communist China. We'll be right back.
+Talk to you then. From Communist China. We'll be right back.
 
 [00:43:05] Art Bell:  
 Once again, here I am. Lots of subjects on the table. The Unabomber. Lots of people talking about that. The Freemen movement standoff. Whatever you want to call it. The Ron Brown death because of the crash. Just lots and lots of things on the table to talk about. Really, whatever on your mind is fair game. Just prior to the top of the hour, some of you will not have heard it. You're just joining us now at this hour. We got a call on our international line from Shenzhen Province in China, and I asked the gentleman to call back, and we'll see if he does. That is an economic province in communist China. That marks the first call from communist China. So, I'm very pleased about that. And if he gets back to us, we'll ask him a little bit about what's going on in the province now. We do have an international line now, and if you want to call us internationally from anywhere in the world, the way you can do it is to get hold of your AT&T USA Direct access operator, or if you have the access number, use that. Then, when you get the line, the direct USA Direct Access AT&T line, you just call one. Excuse me, don't dial one. Just dial 800-893-0903, and it will be toll free from anywhere in the world. And it was good to hear from China, as you know. I spent some time in Shenzhen province. It's been about a year now since I've been in that city in that part of China. But my recollections of it now come flooding back after talking to that man a little while ago. It is a wild economic ride they're undergoing in China. If you were to see it, it would scare you. And I don't lightly use that term. You have never in your life seen that kind of economic activity. It was frightening, and we were we had something to do with some of it. But the Japanese, the Germans, and the Americans, to a lesser degree, and just country after country involved in joint projects with factories for miles and miles and miles and miles of nothing but factories and economic activity. And it was an amazing sight to behold. And talking to that man from China reminded me of that. His English quite legible, and just more of the adventure, I guess, that we're going to undergo as we sort of add an international flavor to the program with this line. It's pretty neat, and it's going to be like everything else. You know, we're not screening those calls, so wherever they come from, and however they come, they come. Absolutely fascinating. We are truly in a technological breakthrough point. I said that last hour, in reflection to some degree on what the Unabomber was saying, but there is a full revolution underway. I mean, right now. And maybe you're a little like the frog or the you know the lobster in the slowly heating water, and you don't know what's going on. But you cannot watch a TV show, you cannot watch any program out there right now. Without bumping into internet web addresses and all the rest of it, just about everything is beginning to become the internet. It is almost like a living organism. It isn't, it isn't, but it's getting closer all the time. And I don't mean some great intellect that's going to suddenly take over. But all of these interconnected large processors and data banks-it is-it is fascinating what's going on, isn't it? Telecommunications-we now have the first true international toll-free 800 line. This was done for us by AT&T, with about two weeks of research. Nobody had ever done anything like it before, and we said, "Well, we'd like it," and they said, "Well, okay, we'll see if we can do it." And they put their best minds to work, and they did it. It's amazing, absolutely amazing. So somebody can sit out there and dial a bunch of numbers and call toll-free right into here. Isn't that amazing? Just one more notch in the technology belt. Absolutely amazing. All right, back to the lines west of the Rockies. You're on the air. Hello.
@@ -566,19 +587,19 @@ Suddenly the internet. Suddenly, it's a net everywhere. Yes,
 And I've heard like people talk about viruses and stuff. I don't completely understand it. I wonder when you're hooked up to these big web things, is there someday someone you know, kind of evil with or not evil, just smart with nothing else to do, going to figure out how to get into everybody's computer and shut them down?
 
 [00:53:16] Art Bell:  
-Depend on it, sir. Depend on it. Thank you. I see on a daily basis warnings from America Online and the other services that there's some new computer virus out there. “Under no circumstances,” it will say, “download the following.” And there are people out there trying, and there are certainly evil geniuses out there, all around the world, working on ways to infect the entire net. One day somebody will do it. That's the dark side. There's a bright and a dark side. That's a part of the dark side. But it is almost in that sense like a living organism, with tentacles going everywhere, and like any living organism, it can probably be poisoned. So we could think of these people, these evil geniuses, who are out there cooking up ways to poison the organism in exactly that way. And sure, it could suddenly be killed. What's even more interesting to speculate about is where it's going. Where is it going? This incredible, growing, almost living organism of interconnection, and it's moving very quickly toward what destination? You might ask. call that we got a little while ago from Shenzhen, China, as an example. There's Communist China, very, very closed society. I wonder if it has occurred to them, and of course it probably hasn't, that somebody can pick up a telephone like that man did, on the other side of the world, in the middle of a controlled Communist country, and call a National American talk show. So I don't know, you know, where all this is is leading, and you know what what you're hearing is just I mean it's amazing. It's an amazing thing that's going on in the world, and it will roll over governments, it will roll over ideologies. It will shrink the world. It's just-it's absolutely amazing to think about. And I think it's one of the things that was very much on the Unabomber's mind. Would you say? I would.
+Depend on it, sir. Depend on it. Thank you. I see on a daily basis warnings from America Online and the other services that there's some new computer virus out there. “Under no circumstances,” it will say, “download the following.” And there are people out there trying, and there are certainly evil geniuses out there, all around the world, working on ways to infect the entire net. One day somebody will do it. That's the dark side. There's a bright and a dark side. That's a part of the dark side. But it is almost in that sense like a living organism, with tentacles going everywhere, and like any living organism, it can probably be poisoned. So we could think of these people, these evil geniuses, who are out there cooking up ways to poison the organism in exactly that way. And sure, it could suddenly be killed. What's even more interesting to speculate about is where it's going. Where is it going? This incredible, growing, almost living organism of interconnection, and it's moving very quickly toward what destination, you might ask? Take the call that we got a little while ago from Shenzhen, China, as an example. There's Communist China, very, very closed society. I wonder if it has occurred to them, and of course it probably hasn't, that somebody can pick up a telephone like that man did, on the other side of the world, in the middle of a controlled Communist country, and call a National American talk show. So I don't know, you know, where all this is is leading, and you know what what you're hearing is just I mean it's amazing. It's an amazing thing that's going on in the world, and it will roll over governments, it will roll over ideologies. It will shrink the world. It's just-it's absolutely amazing to think about. And I think it's one of the things that was very much on the Unabomber's mind. Would you say? I would.
 
 [00:56:18] Art Bell:  
 Right, back to the lines. We've not heard back from our friend in China yet. I'm not really so sure that the Chinese government would be wild about the fact that somebody from China could call a talk show, an American talk show, a nationwide network talk show. I know they. I just. I know they wouldn't be wild about that. That was an amazing call. A first-time caller line. You're on the air. Good morning.
 
 [00:56:53] Caller 9 (Eric):  
-Yeah. Or this is Eric from Missoula.
+Yeah. Art, this is Eric from Missoula.
 
 [00:56:58] Art Bell:  
-Hello, Eric. How's Missoula, Montana? Well, let
+Hello, Eric. How's Missoula, Montana this-
 
 [00:57:00] Caller 9 (Eric):  
-Me let me turn this radio.
+Well, let me, let me turn this radio-
 
 [00:57:02] Art Bell:  
 Oh, turn it off, actually,
@@ -683,7 +704,7 @@ Yes, sir. What you're talking about the technology and all that now. What do you
 There were two non-directional beacons. Listen, I've got to leave you at this point. I'm sorry, we've got a break. I'm not a pilot, so I couldn't offer an expert opinion, but we'll have a word or two to say about it here in a moment. We'll be right back.
 
 [01:04:01] Art Bell:  
-Good morning, everybody. I'm Art Bell. Good to be here. Want to remind you that we do have an international toll-free line. When I can get to it, and it does ring, but I can't always get to it. We treat it as we do the other lines, and we just let it ring until we answer. I try to give it some priority, but obviously, and you know, if we're in the middle of something else and I can't go to it, I can't. So there you have it. But no matter where you are in the world, you can call us toll as a man in Shenzhen Province, China did about a half hour ago. That's amazing, absolutely amazing. And I got a couple of faxes about it. And he just may not have been able to get back through yet. But here's one, dear. Maybe the reason call from China hasn't called back is because the communist government has realized that any of their citizens can call an American talk show. That's from San Diego. And comments on technology too. I'm getting those. I think that technology, Art, has not improved life on this planet the way it was expected to. I think it has enabled greedy and powerfully evil people to destroy whole tracts of prime land, wipe out whole species of plants and animals, and ultimately, Art, you'll see in your lifetime that technology drives us back to a mentality that we will wish we could hide from, and won't be able to anymore. That's from Mike. Interesting, huh? So there are a lot of people nervously, not exactly embracing this change in technology, this revolution taking place all around us right now. It is amazing what's going on. If you step back from it, absolutely amazing. Art, sometimes I think people get so involved in their fast-paced technological lifestyle that they don't realize what it would be like without it. The Unabomber, I feel, saw all too clearly how technology technology was destroying the human race, and may have gone over the edge in despair. Also, Art, did you know that all of the UPCs in the world have their code, six six six, the number of the Antichrist. Eventually, nobody will be able to buy or sell without the mark of the beast. So I know there are many, many of those who feel that it It is of the devil, so you see, I'm exactly right. I'm exactly right, and maybe that's why, with all my use of technology, some out there have decided to call me the Antichrist. What a terrible thing to be called! And yet, I understand their connection. I understand how they're getting there. On the wild card line, you're on the air. Hello.
+Good morning, everybody. I'm Art Bell. Good to be here. Want to remind you that we do have an international toll-free line. When I can get to it, and it does ring, but I can't always get to it. We treat it as we do the other lines, and we just let it ring until we answer. I try to give it some priority, but obviously, and you know, if we're in the middle of something else and I can't go to it, I can't. So there you have it. But no matter where you are in the world, you can call us toll-free as a man in Shenzhen Province, China did about a half hour ago. That's amazing, absolutely amazing. And I got a couple of faxes about it. And he just may not have been able to get back through yet. But here's one. Dear Art, maybe the reason call from China hasn't called back is because the communist government has realized that any of their citizens can call an American talk show. That's from San Diego. And comments on technology too. I'm getting those. I think that technology, Art, has not improved life on this planet the way it was expected to. I think it has enabled greedy and powerfully evil people to destroy whole tracts of prime land, wipe out whole species of plants and animals, and ultimately, Art, you'll see in your lifetime that technology drives us back to a mentality that we will wish we could hide from, and won't be able to anymore. That's from Mike. Interesting, huh? So there are a lot of people nervously, not exactly embracing this change in technology, this revolution taking place all around us right now. It is amazing what's going on. If you step back from it, absolutely amazing. Art, sometimes I think people get so involved in their fast-paced technological lifestyle that they don't realize what it would be like without it. The Unabomber, I feel, saw all too clearly how technology technology was destroying the human race, and may have gone over the edge in despair. Also, Art, did you know that all of the UPCs in the world have their code, six six six, the number of the Antichrist. Eventually, nobody will be able to buy or sell without the mark of the beast. So I know there are many, many of those who feel that it It is of the devil, so you see, I'm exactly right. I'm exactly right, and maybe that's why, with all my use of technology, some out there have decided to call me the Antichrist. What a terrible thing to be called! And yet, I understand their connection. I understand how they're getting there. On the wild card line, you're on the air. Hello.
 
 [01:07:13] Caller 11 (Craig):  
 Hi, Art. Hi. This is Craig from somewhere in Southern California.
@@ -866,22 +887,22 @@ I'm in East Hampton.
 East Hampton.
 
 [01:18:56] Caller 13:  
-Yeah, I'm listening to you on WJR out
+Yeah, I'm listening to you on WJR out of Detroit.
 
 [01:18:59] Art Bell:  
-Of Detroit. Out of Detroit, long reach.
+Out of Detroit, long reach.
 
 [01:19:00] Caller 13:  
-Yes, it is. Wish I could get you closer. You
+Yes, it is. Wish I could get you closer. You disappear-
 
-[01:19:04] Art Bell:  
-Disappear
+[01:19:05] Art Bell:  
+Well, uh-
 
 [01:19:05] Caller 13:  
-Around four
+Around four o'clock.
 
 [01:19:06] Art Bell:  
-O'clock. Yeah, hang in there. We're going to be on shortly in Hamden, Connecticut. Now, maybe you'll be able to hear us from there.
+Yeah, hang in there. We're going to be on shortly in Hamden, Connecticut. Now, maybe you'll be able to hear us from there.
 
 [01:19:13] Caller 13:  
 That'd be good. And by the way, yeah, about a dozen years ago, maybe a little longer than that, my wife and I were involved with Gordon-Michael Scallion in East Hartford when he was just really getting his feet wet with this stuff.
@@ -890,7 +911,7 @@ That'd be good. And by the way, yeah, about a dozen years ago, maybe a little lo
 He is quite a remarkable person, isn't he?
 
 [01:19:30] Caller 13:  
-Yeah, you know who knew you know I mean he's quite a got tremendous track record.
+Yeah, he's- You know, who knew? You know, I mean, he's quite a- He's got tremendous track record.
 
 [01:19:36] Art Bell:  
 He he does and and I thank you for the call and not only does he have a tremendous track record, but he is sincere and I think that's probably what affected me more than any other thing about Gordon-Michael Scallion is, in private conversations with him. He was just as intense, concerned, and real as he was in public. And that led me and still does to say if there is such a thing as somebody who can see the future, who has visions, he is definitely the real thing. I mean, to me, he is. That doesn't mean that I'm certain it can be done. I'm just saying if there is a real McCoy, he's the real McCoy. One of these days we'll get him back on the air again. It's been a while. He is a fascinating individual. We have a lot in common. He's a ham, and we stay in touch as events dictate. We will bring him back on the air. Fascinating. Is there somebody sitting here on video and watching me right now? That's our video telephone. And they say, what are you looking at when you're looking up? Well, the answer is when I'm looking up, I'm generally looking at the clock. I have a clock above me, and if you work on network radio, you live and die by that clock, and believe me, if you don't live by it, you die by it. You either come and go as you are supposed to, or you get chopped off like a bad dream by an alert board operator somewhere. So I watch the clock, of course, very carefully. East of the Rockies, you're on the air. Hello.

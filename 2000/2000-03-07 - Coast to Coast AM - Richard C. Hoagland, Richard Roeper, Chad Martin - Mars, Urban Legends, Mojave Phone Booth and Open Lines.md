@@ -692,25 +692,31 @@ Mm-hmm.
 And there's a note next to him saying, "Quick, call 911." and he's had a kidney removed. In other words, it was a kidney sting. And when I first read that, I went, "Oh my god!" Right over the hill in Las Vegas, they're taking kidneys now. And that one has gone around the internet like a virus.
 
 [00:43:01] Richard Roeper:  
-That's probably the single most prevalent urban legend that's out there. And this is classic example, Art, of a story that definitely has some foundations in truth. Because you know, oh, you're kidding. Well, there absolutely are some cases of gentlemen, if you will, on business conventions or vacations or whatever, who have been slipped Mickeys by women who have robbed them. Yeah,
+That's probably the single most prevalent urban legend that's out there.
 
-[00:43:23] Unknown Speaker 2:  
-I mean, that's
+[00:43:05] Art Bell:  
+Is it?
 
-[00:43:24] Art Bell:  
-Robbed them. Robbed them. Fine.
+[00:43:05] Richard Roeper:  
+And this is a classic example, Art, of a story that definitely has some foundations in truth. Because, you know-
 
-[00:43:25] Unknown Speaker 3:  
-Sure.
+[00:43:12] Art Bell:  
+Oh, you're kidding.
 
-[00:43:26] Richard Roeper:  
-Oh,
+[00:43:13] Richard Roeper:  
+Well, there absolutely are some cases of gentlemen, if you will, on business conventions or vacations or whatever, who have been slipped Mickeys by women who have robbed them. Yeah, I mean, that is definitely-
 
-[00:43:26] Art Bell:  
-Sure,
+[00:43:23] Art Bell:  
+Well, okay. Robbed them. Robbed them. Fine.
+
+[00:43:25] Richard Roeper:  
+You know.
+
+[00:43:25] Art Bell:  
+Sure. Oh, sure, sure.
 
 [00:43:27] Richard Roeper:  
-Sure. But this, this, you know, this whole horror story element about the kidney theft. Now, what I love about that story is that this gal or gals who are out there doing this harvesting of vital organs that they're nice enough to submerge the guy in a tub of ice and put him near a phone and then give him a note saying call nine one one. You think if they're going to be as heartless to heartless enough to take the kidney that they'd go ahead and let the guy die? I love that part of the story. I also like the idea that some woman who's wearing a short skirt and high heels and picks up a guy in a bar has the skills, the surgical skills to actually remove the organ and take it, and that she has the connections that she knows where to sell it in the black market.
+But this, this, you know, this whole horror story element about the kidney theft. Now, what I love about that story is that this gal or gals who are out there doing this harvesting of vital organs that they're nice enough to submerge the guy in a tub of ice and put him near a phone and then give him a note saying call nine one one. You think if they're going to be as heartless to heartless enough to take the kidney that they'd go ahead and let the guy die? I love that part of the story. I also like the idea that some woman who's wearing a short skirt and high heels and picks up a guy in a bar has the skills, the surgical skills to actually remove the organ and take it, and that she has the connections that she knows where to sell it in the black market.
 
 [00:44:08] Art Bell:  
 Oh well, now wait a minute. You got to imagine there's a skilled team of you know very dark surgeons waiting that will rush in once the Mickey takes its effect and do their job and take the kidney away in one of those little things with ice in it.
@@ -1282,20 +1288,17 @@ But you think the other ones with the subliminal sex messages and the The extra 
 [01:29:18] Richard Roeper:  
 I think in Who Framed Roger Rabbit that some of the early laserdisc versions you did see Jessica Rabbit perhaps forgetting to wear her underwear. If you're kidding, I think that actually did happen. Although in the later versions that that image is erased. The movie The Little Mermaid. There's a lot of controversy about the minister who performs a wedding between the characters of Prince Eric and Ursula. And some people say that the minister at some point actually looks as if he's becoming physically aroused himself. I say that it's actually his knees that were looking. Those are his knees sticking out from under his tunic. So, but there were a lot of religious groups that said no, no, no, Disney's trying to get away with something here. Same thing with the movie The Lion King. Some people say that you can actually see the letters S E X appearing in a cloud of dust at one point.
 
-[01:30:11] Unknown Speaker 4:  
+[01:30:11] Art Bell:  
 Oh.
 
-[01:30:11] Art Bell:  
-What
-
 [01:30:12] Richard Roeper:  
-I'm told is that it's actually the letters S F X, and that somebody that would be special
+What I'm told is that it's actually the letters S F X, and that somebody put that in-
 
-[01:30:18] Art Bell:  
-Effects,
+[01:30:17] Art Bell:  
+That would be special effects, right?
 
 [01:30:18] Richard Roeper:  
-Right? Exactly. So somebody was having a little fun just putting S F X for special effects, but ooh, a lot of religious groups got really bad about that. They said, "Look at Disney; they're trying to tell kids sex is good."
+Exactly. So somebody was having a little fun just putting S F X for special effects, but ooh, a lot of religious groups got really bad about that. They said, "Look at Disney; they're trying to tell kids sex is good."
 
 [01:30:28] Art Bell:  
 Another, another total. Just you'd like to find the people who do these things and wring their necks.
@@ -2216,7 +2219,7 @@ Okay.
 [02:12:55] Art Bell:  
 Okay, stay right there.
 
-[02:13:07] Unknown Speaker 5:  
+[02:13:07] Unknown Speaker 2:  
 Oh, you sweet thing. Anybody out there? No, Chad. What? Will I?
 
 [02:13:12] Unknown Speaker 1:  
@@ -2307,19 +2310,13 @@ Are there others like you though that are doing this now? I mean, do you have ev
 Well, see, some people come up and just spend like a few hours answering the phone and leave. Some people will come up and camp like one night with me, but then they always leave because it's a harsh environment. People can only take it a short period of time.
 
 [02:17:46] Art Bell:  
-So you've got to be prepared for an odyssey. Let's
+So you've got to be prepared for an odyssey, right?
 
 [02:17:48] Chad Martin:  
-Be
-
-[02:17:48] Art Bell:  
-Very
-
-[02:17:48] Chad Martin:  
-Prepared.
+Yes, be very prepared.
 
 [02:17:50] Art Bell:  
-Huh. If there was somebody up there, they could conceivably be in a car or a vehicle like yours, hearing the phone ring right now,
+Uh-huh. If there was somebody up there, they could conceivably be in a car or a vehicle like yours, hearing the phone ring right now,
 
 [02:17:56] Chad Martin:  
 And they would have to answer it. Once you answer the phone one time, you can't not.
@@ -2387,7 +2384,7 @@ Well, over the millennium, I was, I knew that place. You know.
 [02:19:28] Art Bell:  
 Wait, wait a minute.
 
-[02:19:29] Unknown Speaker 6 (recording):  
+[02:19:29] Unknown Speaker 3 (recording):  
 Answering. Please try your call later. We're sorry, but your call will now be disconnected. One one three T.
 
 [02:19:35] Art Bell:  
@@ -3148,11 +3145,8 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 [02:56:05] Art Bell:  
 Richard Roeper said I was an urban legend. Am I really an urban legend? I've been thinking about that, and that would mean that I'm not real. But then again, I'm sure many of you have thought that for a long time now, right?
 
-[02:56:22] Unknown Speaker 7:  
-I'm
-
 [02:56:36] Art Bell:  
-Sure of it. Anyway, more unscreened open lines coming right up. Hey, here's a couple of items that might make you scratch your head. Tens of thousands of flamingos on Central Kenya's Lake Bogoria have died since July of an unidentified illness. They, of course, suspect pollution. Thousands of flamingos. And then this item, and I don't know what you want to read into this, and I'm not sure what I read into it, but if you believe that we evolved from the simian class, you might get something out of this, or maybe not. Headline: Drought attack. A group of thirsty monkeys in drought-stricken Kenya are reported to have stoned a shepherd to death as he was watering his cattle. Ali Adam Hussein stopped in the northeastern district of Oshir to water his livestock at a pond when the monkeys attacked him by throwing stones. The East African Standard reported that Hussein was taken to a clinic in the city of Ajawa, but later died of severe head injuries, according to a nurse in that community. It was not known what type of monkeys were involved in the attack. However, baboons are notorious for throwing objects when angered. But, you know what's not said here? What if they were trying to kill him for food? Do you remember, remember the movie Two Thousand and One? Do you remember the Obelisk? Do you remember what happened right after the Obelisk? Do you remember the ancient man picking up a club and clubbing another? The use of weapons, the use of the first use of tools. What if these monkeys in Kenya are beginning to undergo some kind of change, consistent with? not creation. And I'll just leave it at that. On the international line, whoops, you would have been on the air. We missed you. Sorry about that. West of the Rockies, you're on the air. Hello.
+I'm sure of it. Anyway, more unscreened open lines coming right up. Hey, here's a couple of items that might make you scratch your head. Tens of thousands of flamingos on Central Kenya's Lake Bogoria have died since July of an unidentified illness. They, of course, suspect pollution. Thousands of flamingos. And then this item, and I don't know what you want to read into this, and I'm not sure what I read into it, but if you believe that we evolved from the simian class, you might get something out of this, or maybe not. Headline: Drought attack. A group of thirsty monkeys in drought-stricken Kenya are reported to have stoned a shepherd to death as he was watering his cattle. Ali Adam Hussein stopped in the northeastern district of Oshir to water his livestock at a pond when the monkeys attacked him by throwing stones. The East African Standard reported that Hussein was taken to a clinic in the city of Ajawa, but later died of severe head injuries, according to a nurse in that community. It was not known what type of monkeys were involved in the attack. However, baboons are notorious for throwing objects when angered. But, you know what's not said here? What if they were trying to kill him for food? Do you remember, remember the movie Two Thousand and One? Do you remember the Obelisk? Do you remember what happened right after the Obelisk? Do you remember the ancient man picking up a club and clubbing another? The use of weapons, the use of the first use of tools. What if these monkeys in Kenya are beginning to undergo some kind of change, consistent with? not creation. And I'll just leave it at that. On the international line, whoops, you would have been on the air. We missed you. Sorry about that. West of the Rockies, you're on the air. Hello.
 
 [02:59:28] Caller 15:  
 Good morning, Art. How you doing?
@@ -3625,22 +3619,61 @@ Yeah.
 All right. Thank you. I'd take look, sure. Why not? East of the Rockies, you're on the air. Hi.
 
 [03:08:17] Caller 19 (James):  
-Hey, Art. This is James from Kannar, North Carolina. On US Cellular,
+Hey, Art. This is James from Kannar, North Carolina.
 
-[03:08:22] Art Bell:  
-A digital cellular phone, right?
+[03:08:21] Art Bell:  
+On a cellu- a digital cellular phone, right?
 
 [03:08:24] Caller 19 (James):  
-If you won't call it, yeah. Yeah. Yeah. Yeah. Let's.
+If you want to call it that, yeah.
 
-[03:08:29] Art Bell:  
-West of the Rockies, call toll free 1-800-618-8255. Now don't say that. That's not nice. Don't don't say that. No, no, stop, stop. Don't say that.
+[03:08:26] Art Bell:  
+Yeah. Yep.
+
+[03:08:28] Caller 19 (James):  
+Yeah, let's-
+
+[03:08:29] Unknown Speaker 4 (recording):  
+West of the Rockies, call toll free 1-800-618-8255.
+
+[03:08:35] Art Bell:  
+Now don't say that. That's not nice. Don't, don't say that. No, no, stop, stop. Don't say that.
 
 [03:08:40] Caller 19 (James):  
-Okay. But I do listen to repeats. You know some of that stuff, but but you know. Now what about?
+Okay.
+
+[03:08:41] Art Bell:  
+I-
+
+[03:08:41] Caller 19 (James):  
+But, uh, I do listen to repeats, then, uh-
+
+[03:08:44] Art Bell:  
+Well-
+
+[03:08:44] Caller 19 (James):  
+Some of that stuff, but-
+
+[03:08:45] Art Bell:  
+Now-
+
+[03:08:45] Caller 19 (James):  
+But, you know-
+
+[03:08:45] Art Bell:  
+Oh- Now, now, now.
+
+[03:08:46] Caller 19 (James):  
+Uh, what about-
 
 [03:08:47] Art Bell:  
-Now now. Now change subjects.
+Now, now.
+
+[03:08:48] Caller 19 (James):  
+Go ahead.
+
+[03:08:48] Art Bell:  
+Now change subjects.
 
 [03:08:52] Caller 19 (James):  
 What about the urban legend of the woman apparently had the Spanish Fly, and you know the thing with the gearshift thing? I didn't hear that tonight.
