@@ -866,7 +866,7 @@ All right, let me try and pin down exactly how you predicted the quake, Sean. In
 [01:22:10] Sean David Morton:  
 I because we got on the air so quickly here, I sent a whole stack of material to you, newsletters and what have you.
 
-I published my newsletter on the 15th of October, 1993, and I had said that we were beginning to enter a phase where you would see massive fires in a ring around L.A. County, and I named the cities where they would up in Malibu and all the way around in a ring to Laguna Beach, and that at that point once the fire started, you would then get approximately a sixty-day cycle, and then within 60 days we would have a major event in Southern California, and I pinpointed the quake as being Northridge because I saw that was where the ELF testing was going on.
+I published my newsletter on the 15th of October, 1993, and I had said that we were beginning to enter a phase where you would see massive fires in a ring around L.A. County, and I named the cities where they would up in Malibu and all the way around in a ring to Laguna Beach, and that at that point once the fire started, you would then get approximately a 60-day cycle, and then within 60 days we would have a major event in Southern California, and I pinpointed the quake as being Northridge because I saw that was where the ELF testing was going on.
 
 [01:22:48] Art Bell:  
 Okay, that's in print. In other words, I can go someplace and with the materials you send me, I'll read that you're predicting a quake in the Northridge area.

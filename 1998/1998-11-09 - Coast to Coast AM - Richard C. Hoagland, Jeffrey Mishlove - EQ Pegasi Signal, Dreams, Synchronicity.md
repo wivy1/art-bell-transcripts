@@ -279,7 +279,7 @@ But before they went offline, they did, they say, detect this signal. Now,
 And that's on our website.
 
 [00:17:54] Art Bell:  
-Again, thirty. That's right. It is 30 minutes ahead of air time. We got another fax which I quickly sent to you, and we'll cover that when we get back. How's that?
+Again, 30. That's right. It is 30 minutes ahead of air time. We got another fax which I quickly sent to you, and we'll cover that when we get back. How's that?
 
 [00:18:04] Richard C. Hoagland:  
 Okay.

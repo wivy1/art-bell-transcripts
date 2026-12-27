@@ -1065,7 +1065,7 @@ And so I have reviewed the research and the material and the data again and agai
 How do you think the traditional psychology- you studied psychology at Purdue- how do you think the traditional psychology community would react to your findings?
 
 [01:33:23] Peter Novak:  
-Well, about 50 years ago, they would have been a lot more interested in them than they would be now, because for the last fifty years, thirty years anyway, the study of psychology has gone a lot more into trying to explain everything in terms of brain function, in terms of just a piece of meat.
+Well, about 50 years ago, they would have been a lot more interested in them than they would be now, because for the last 50 years, 30 years anyway, the study of psychology has gone a lot more into trying to explain everything in terms of brain function, in terms of just a piece of meat.
 
 [01:33:47] Art Bell:  
 Piece of meat.

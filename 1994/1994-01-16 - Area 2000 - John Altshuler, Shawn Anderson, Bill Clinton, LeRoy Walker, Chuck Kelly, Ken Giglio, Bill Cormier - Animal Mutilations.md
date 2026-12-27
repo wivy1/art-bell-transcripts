@@ -36,7 +36,7 @@ Correct.
 I'm curious. How did Linda even know to come to you, Doctor?
 
 [00:04:11] John Altshuler:  
-She had heard somewhat of a convoluted tale, but without going into detail, she had heard that I, in fact, had been present to examine the horse Lady in Alamosa twenty odd years before. And that was really the beginning and the first relatively well-documented case of a of an animal death that had not been clearly ascribed to a common or clearly explainable cause.
+She had heard somewhat of a convoluted tale, but without going into detail, she had heard that I, in fact, had been present to examine the horse Lady in Alamosa 20 odd years before. And that was really the beginning and the first relatively well-documented case of a of an animal death that had not been clearly ascribed to a common or clearly explainable cause.
 
 [00:04:49] Art Bell:  
 So she came to you based on not too much more than a myth.

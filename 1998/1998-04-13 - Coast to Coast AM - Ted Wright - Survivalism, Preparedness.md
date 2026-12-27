@@ -1439,7 +1439,7 @@ Now, how do we know it is?
 We don't.
 
 [01:43:35] Ted Wright:  
-Five hundred years, fifty years from now, there's a huge explosion. Magma comes up. Oh goodness me!
+500 years, 50 years from now, there's a huge explosion. Magma comes up. Oh goodness me!
 
 [01:43:43] Art Bell:  
 Considering it's going to be right next to me at Yucca Mountain, in all probability, I'm really wild about hearing all this. Wildcard line, you're on the air with Ted Wright. Hello. Hello there.

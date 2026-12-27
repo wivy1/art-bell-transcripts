@@ -1208,7 +1208,7 @@ Well, you want the long or the short answer? And for me, that's something.
 I know well. I know you well enough to ask for the short answer.
 
 [01:49:19] Richard C. Hoagland:  
-Yes, unequivocally. Look, I've been talking about a changing physics. We have proposed, based on this 15 years of trying to figure this out, we are all immersed. Reality is modulated by a background physics which is variable. I give you one very critical example. I have had a researcher in the field for the last couple of weeks trying to get to the bottom of a very interesting mystery, which is why twenty some years ago, when we established the atomic clock in Boulder at the National Bureau of Standards,
+Yes, unequivocally. Look, I've been talking about a changing physics. We have proposed, based on this 15 years of trying to figure this out, we are all immersed. Reality is modulated by a background physics which is variable. I give you one very critical example. I have had a researcher in the field for the last couple of weeks trying to get to the bottom of a very interesting mystery, which is why 20 some years ago, when we established the atomic clock in Boulder at the National Bureau of Standards,
 
 [01:49:58] Art Bell:  
 Right?

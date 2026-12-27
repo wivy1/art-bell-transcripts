@@ -1255,7 +1255,7 @@ Yes. And I often think, though, if we had the raging hormones of being 18 again,
 I do. I do. Oh, there'd be all kinds of court trouble. It is a good thing that we are adjusted to lose this hormonal overdrive, and if we didn't, boy, what a world it would be! It's unimaginable, actually. But they are talking about doing that now. The research actually is right on the edge, and in our lifetimes, I'm told by longevity experts, and I've had many on the air, that, Art, if you can last another 30 years, that may be all you need. We'll be there.
 
 [01:55:49] John Hogue:  
-Yes, you may live another 300 years after that if you could last thirty. It's definitely around the corner, and I would say it's even sooner than 30 years. There, we and of course, imagine, Art, what that would do. I mean,
+Yes, you may live another 300 years after that if you could last 30. It's definitely around the corner, and I would say it's even sooner than 30 years. There, we and of course, imagine, Art, what that would do. I mean,
 
 [01:56:03] Art Bell:  
 Oh, I well,

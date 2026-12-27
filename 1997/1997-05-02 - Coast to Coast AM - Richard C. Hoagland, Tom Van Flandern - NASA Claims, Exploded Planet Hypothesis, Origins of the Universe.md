@@ -784,7 +784,7 @@ So. The cameras outside that after September of 1991, when somebody slipped in o
 A full minute.
 
 [01:12:58] Richard C. Hoagland:  
-It's fifty some seconds.
+It's 50 some seconds.
 
 [01:12:59] Art Bell:  
 Now this is a non trivial difference with what we were told last night by Don Savage and Ray Villard.
@@ -899,7 +899,7 @@ And what he you know he made it sound like the Europa stuff came in out of someb
 To go. They didn't tell us what it was, or even that JPL proposed. Now, if you know what it is, tell us. What did JPL propose to do?
 
 [01:20:07] Richard C. Hoagland:  
-The same mission they're going to send to the moons of Mars. The idea was this proposal. I forget the name of the scientist, but he's one of the in crowd, you know. Remember, we've been doing this now for thirty some years, right? As a culture, there has developed a whole subculture. And Tom, please break in at any moment. The aerospace community, where everybody scratches everybody's back. You talk about the old boy network. I mean, this is really the old boy network. And there's only a small group of people who know how to do this, and they all talk to each other, and they all work on each other's projects. And so when NASA puts out these requests, it isn't Joe Blow down the street proposing to go off to look at life on Europa. It's members of the club.
+The same mission they're going to send to the moons of Mars. The idea was this proposal. I forget the name of the scientist, but he's one of the in crowd, you know. Remember, we've been doing this now for 30 some years, right? As a culture, there has developed a whole subculture. And Tom, please break in at any moment. The aerospace community, where everybody scratches everybody's back. You talk about the old boy network. I mean, this is really the old boy network. And there's only a small group of people who know how to do this, and they all talk to each other, and they all work on each other's projects. And so when NASA puts out these requests, it isn't Joe Blow down the street proposing to go off to look at life on Europa. It's members of the club.
 
 [01:20:52] Art Bell:  
 I understand.
@@ -1791,7 +1791,7 @@ I have very specifically-
 We human beings have it. All right?
 
 [02:19:09] Richard C. Hoagland:  
-I have said that we have a compartmentalized government that, for the last thirty plus years, has been devoted to an extraordinary effort at national security, and has developed programs and technology totally unknown to most of the community.
+I have said that we have a compartmentalized government that, for the last 30 plus years, has been devoted to an extraordinary effort at national security, and has developed programs and technology totally unknown to most of the community.
 
 [02:19:24] Art Bell:  
 Yeah, but Richard, if that existed, NASA would have to be aware of it, wouldn't they?

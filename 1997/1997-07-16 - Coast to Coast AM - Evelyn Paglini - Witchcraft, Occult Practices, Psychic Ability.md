@@ -617,7 +617,7 @@ Firmly a believer in reincarnation.
 Firmly, it is an evolutionary soul cycle on its way back to its creator. It's almost like an implosion and an explosion.
 
 [01:06:20] Art Bell:  
-Evelyn, we have many, many more people in the world today than we had 100 or 200 years ago or a thousand by literally billions. And so, an obvious question is: if there is reincarnation, then where are all the souls coming from?
+Evelyn, we have many, many more people in the world today than we had 100 or 200 years ago or 1,000 by literally billions. And so, an obvious question is: if there is reincarnation, then where are all the souls coming from?
 
 [01:06:45] Evelyn Paglini:  
 They are coming from prior existences, not only on this plane, but on other planes, other planets, and other dimensions. Also, on this plane of existence, there can be an interim or a time span before that soul will incarnate again. Some will incarnate very rapidly, sometimes within just a few years. Others will take a hiatus for maybe 100 to 500 or 1,000 years. You will choose the time, the environment, and the parents and the economic situation that will afford your soul the best opportunity to fulfill its next charge.

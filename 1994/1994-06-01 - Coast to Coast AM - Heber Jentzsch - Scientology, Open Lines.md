@@ -599,7 +599,7 @@ Hi, my name is Bill in Portland on KEX.
 Yes, hi, Bill.
 
 [01:05:48] Caller 6 (Bill):  
-Hi, I've been in Scientology about 10 years, and I've heard Heber speak up here before, and I've also been listening to your show for about ten years. I mean, about a month, excuse me. Great show.
+Hi, I've been in Scientology about 10 years, and I've heard Heber speak up here before, and I've also been listening to your show for about 10 years. I mean, about a month, excuse me. Great show.
 
 [01:06:00] Art Bell:  
 Thank you.
@@ -985,7 +985,7 @@ Hi, Art. I think Olaf Tinkowski at the last minute, before he can keep that plea
 That might be right. Yes.
 
 [01:41:00] Caller 14:  
-And I think he'll probably at the last minute switch over. I'm pretty sure he would take a six-month sentence versus a maybe a hundred and some years in jail. Well,
+And I think he'll probably at the last minute switch over. I'm pretty sure he would take a six-month sentence versus a maybe 100 and some years in jail. Well,
 
 [01:41:11] Art Bell:  
 I'm not sure, sir. I'm not sure that the offer remains open after they actually go to court. I think he could probably take the agreement up until they walk into court.

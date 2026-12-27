@@ -232,7 +232,7 @@ And the answer is yes, we did. You have to understand that I had these pictures,
 All right, a fax. “Please ask Ken, and I think you just answered it. If he knew there were artifacts and/or structures or anything anomalous in the photos he possessed before he met Richard?”
 
 [00:24:07] Ken Johnston:  
-Well, the answer I just gave is no. I really didn't have a chance to pay that much attention to it. I guess when they came over and we started looking at them and they started pointing out some of the features, I was taken aback because here I had had them in my possession for well eighteen, twenty some odd years, and really never seriously sat down and looked at them. They were just great pictures of the lunar surface as well as orbital shots and the astronauts in them. These were men that I had worked with and knew quite well when I was one of the consultant test pilots with Grumman on the lunar module, and I never considered it there might be something there that I wasn't told to see.
+Well, the answer I just gave is no. I really didn't have a chance to pay that much attention to it. I guess when they came over and we started looking at them and they started pointing out some of the features, I was taken aback because here I had had them in my possession for well 18, 20 some odd years, and really never seriously sat down and looked at them. They were just great pictures of the lunar surface as well as orbital shots and the astronauts in them. These were men that I had worked with and knew quite well when I was one of the consultant test pilots with Grumman on the lunar module, and I never considered it there might be something there that I wasn't told to see.
 
 [00:24:45] Art Bell:  
 Hiding in plain sight.

@@ -1226,7 +1226,7 @@ All right, so what you have been telling me then would apply to you and me?
 Absolutely, people just like us. That's the those are the only people who we're caring for in this academy is normal everyday human beings. Now, interestingly, the Academy of Anti-Aging Medicine got its start from Olympic physicians. It started. It came out of Olympic training technologies.
 
 [01:58:33] Art Bell:  
-Well, there is this doctor. I talked to you earlier about the state of the ecology, and one thing's for sure: when you have a lifespan of seventy-five or six years, you tend to think in that span. In other words, you don't really worry about what's going to occur eighty or a hundred or a hundred and fifty years from now. And if you live longer, you're much more likely to be very concerned about 150 years or 200 years from now.
+Well, there is this doctor. I talked to you earlier about the state of the ecology, and one thing's for sure: when you have a lifespan of seventy-five or six years, you tend to think in that span. In other words, you don't really worry about what's going to occur 80 or 100 or 150 years from now. And if you live longer, you're much more likely to be very concerned about 150 years or 200 years from now.
 
 [01:59:00] Ronald Klatz:  
 Oh, very, very true, Art. That is so true, and that's one of the great benefits of anti-aging medicine because it forces people to think in long term, in the long-term view.

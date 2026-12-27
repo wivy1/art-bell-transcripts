@@ -809,7 +809,7 @@ Yeah, well, as I say, that's certainly a possibility, and it was more of a possi
 Okay, all right, hold it right there. Other than the terrestrial broadcasting we do of radio and television, I think there was only one instance of our world transmitting a signal into outer space, and that lasted for all of about 15 seconds or so. So I wonder why we imagine that other civilizations would do it for any extended period of time. I'm Art Bell.
 
 [01:18:38] Art Bell:  
-What I mentioned just prior to the break was I think it was about a fifteen second. I don't think it was 15 minutes. I think it was about a 15-second signal that we once transmitted. Now, Arecibo is a receiving apparatus, basically, but at one point we apparently turned it into a transmitting apparatus, and I think transmitted a signal, a very strong signal, into space for about 15 seconds. When Seth gets back, we'll ask about that. Well, all right, Seth, is that true? Was it a 15-second burst transmission we made from Arecibo?
+What I mentioned just prior to the break was I think it was about a 15 second. I don't think it was 15 minutes. I think it was about a 15-second signal that we once transmitted. Now, Arecibo is a receiving apparatus, basically, but at one point we apparently turned it into a transmitting apparatus, and I think transmitted a signal, a very strong signal, into space for about 15 seconds. When Seth gets back, we'll ask about that. Well, all right, Seth, is that true? Was it a 15-second burst transmission we made from Arecibo?
 
 [01:19:10] Seth Shostak:  
 Well, it was a little bit longer. Actually, it was three minutes, Art.

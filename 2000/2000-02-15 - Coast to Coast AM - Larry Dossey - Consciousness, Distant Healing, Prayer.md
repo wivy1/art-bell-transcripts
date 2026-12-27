@@ -1414,7 +1414,7 @@ Oh, I'm sorry. I'm going to run out of the room quicker. I do suggest you check 
 Well, music is a drug.
 
 [02:07:37] Caller 11 (Bobby):  
-And one other question is, how did you know that thirty seconds, thirty minutes was a short while for an LSD trip to last?
+And one other question is, how did you know that 30 seconds, 30 minutes was a short while for an LSD trip to last?
 
 [02:07:45] Art Bell:  
 Oh, I trust me, I know.

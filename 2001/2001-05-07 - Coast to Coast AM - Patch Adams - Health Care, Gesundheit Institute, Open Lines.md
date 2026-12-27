@@ -971,7 +971,7 @@ Have a 2-year waiting list,
 Sure.
 
 [01:12:46] Patch Adams:  
-And it's not interesting to me. I'm still going to beat. It took me thirty plus years. I'm breaking ground next month, not because I have the money to build it, but because I've made enough in speaking fees for us to start building it. So I'm still having to pay for it all.
+And it's not interesting to me. I'm still going to beat. It took me 30 plus years. I'm breaking ground next month, not because I have the money to build it, but because I've made enough in speaking fees for us to start building it. So I'm still having to pay for it all.
 
 [01:13:05] Art Bell:  
 So you're that close finally to breaking ground.

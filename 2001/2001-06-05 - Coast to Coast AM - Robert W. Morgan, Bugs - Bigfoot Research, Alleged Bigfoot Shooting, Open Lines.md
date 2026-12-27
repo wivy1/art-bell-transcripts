@@ -112,7 +112,7 @@ I noticed a six hours difference.
 Well, it's more like a seven or eight hours to Europe, most of Europe, but then to the Orient, it's more like 15 hours.
 
 [00:27:51] Caller 2 (Mike):  
-Fifteen? That's a long time.
+15? That's a long time.
 
 [00:27:52] Art Bell:  
 Yeah, that's right. So, it kind of depends on what time of day it is and what where there a lot of different things. But yeah, it was a lot of fun.

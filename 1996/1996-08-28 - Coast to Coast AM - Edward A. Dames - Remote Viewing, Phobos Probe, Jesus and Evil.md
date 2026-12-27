@@ -893,7 +893,7 @@ Yes, Courtney. I made Courtney take my name off that book because he changed. He
 And yet, you don't seem to disagree with him necessarily with regard to a lot of the information on Mars.
 
 [01:17:01] Edward A. Dames:  
-I do not disagree with some of the remote viewing data in the book because I was his monitor for most of that book and had him on a tight leash, and he was a good student, but he went off. I wouldn't say on a tangent, but he dropped these protocols and and why? And and I don't know why my students think that they can teach this the moment they graduate. And they're by no means professionals. I have fifteen or more years of remote viewing experience under my belt, and still learn things each day as an instructor. But I have I I warn my students not to attempt to teach this, and yet that many of them still go out very enthusiastic manner, thinking that they can teach these and changing the protocol.
+I do not disagree with some of the remote viewing data in the book because I was his monitor for most of that book and had him on a tight leash, and he was a good student, but he went off. I wouldn't say on a tangent, but he dropped these protocols and and why? And and I don't know why my students think that they can teach this the moment they graduate. And they're by no means professionals. I have 15 or more years of remote viewing experience under my belt, and still learn things each day as an instructor. But I have I I warn my students not to attempt to teach this, and yet that many of them still go out very enthusiastic manner, thinking that they can teach these and changing the protocol.
 
 [01:17:51] Art Bell:  
 Major, how many of your students, percentage wise, have become rogue students?

@@ -500,7 +500,7 @@ Yes.
 You know, you give them something you can't get back, and you don't want it back.
 
 [00:47:20] Art Bell:  
-Well, then, Father, how have you remained so alive through seventy plus years?
+Well, then, Father, how have you remained so alive through 70 plus years?
 
 [00:47:26] Malachi Martin:  
 Well, it must be the grace of God. It must be my destiny. I think God has people He picks out and says, "Okay, you clean up the muck," and you do it, and you get the grace to do so.

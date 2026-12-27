@@ -1414,7 +1414,7 @@ Yeah, yeah, yeah. I know that, Art.
 Okay, thank you very much for the call. Sense the little tension there, Mister Templar. A lot of people, once they find out that you earn your living in some way, then of course immediately ascribe a motive. When did you decide to get this organization going and indeed be able to make your living with what you're doing?
 
 [01:18:39] James S. Templar:  
-Well, yeah, the organization has been around for a long time. I took it over approximately ten or so years ago. But the idea is that we're here to give out quality information and try and evolve the planet a little and open up some minds.
+Well, yeah, the organization has been around for a long time. I took it over approximately 10 or so years ago. But the idea is that we're here to give out quality information and try and evolve the planet a little and open up some minds.
 
 [01:18:56] Art Bell:  
 And all right, first-time caller line, you're on the air in Las Vegas with Art Bell and James Templar. Good morning. Where are you calling from, please?

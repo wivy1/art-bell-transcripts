@@ -245,7 +245,7 @@ The window's about to open. The best seismic window of the year. If you're looki
 Yes,
 
 [00:18:43] Jim Berkland:  
-Which is the second full moon in a single month, and it's only eight hours, I guess it's eighteen hours away from the closest approach of the moon for the last six months.
+Which is the second full moon in a single month, and it's only 8 hours, I guess it's 18 hours away from the closest approach of the moon for the last six months.
 
 [00:18:53] Art Bell:  
 18 hours.

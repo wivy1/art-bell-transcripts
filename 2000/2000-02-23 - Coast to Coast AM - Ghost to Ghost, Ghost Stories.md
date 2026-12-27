@@ -1502,7 +1502,7 @@ Okay. Anyway, I said I need something. I need a sign, Bruce. I need something dr
 Oh, great way to keep renters around.
 
 [01:25:10] Caller 11:  
-Well, they had already had some experience apparently with ghosts in the past, and anyway, they had a two-year-old daughter, and after living with them for thirty days, oh, about maybe no a week or two after they moved in, their little daughter. I was staying in one of the back rooms, and they were in the living room, and their little daughter, all of a sudden, looks into the empty room where the wood burning stove glass had blew out, and she started waving bye bye, and then she said bye bye, and we all looked at her and looked at the room. There was absolutely nothing there. Another. Then this was about Christmas time.
+Well, they had already had some experience apparently with ghosts in the past, and anyway, they had a two-year-old daughter, and after living with them for 30 days, oh, about maybe no a week or two after they moved in, their little daughter. I was staying in one of the back rooms, and they were in the living room, and their little daughter, all of a sudden, looks into the empty room where the wood burning stove glass had blew out, and she started waving bye bye, and then she said bye bye, and we all looked at her and looked at the room. There was absolutely nothing there. Another. Then this was about Christmas time.
 
 [01:25:51] Art Bell:  
 We're going to have to hold it right there, sir.

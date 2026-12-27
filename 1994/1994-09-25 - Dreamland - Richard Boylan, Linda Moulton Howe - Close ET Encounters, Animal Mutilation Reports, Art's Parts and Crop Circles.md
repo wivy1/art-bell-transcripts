@@ -119,7 +119,7 @@ And when he got back there, he couldn't believe his eyes that the cow that had b
 
 We have gotten tissue from the animal that was behind, and some other material that we're going to investigate. And in the weeks ahead, I will try to continue to update this story.
 
-And for me, particularly, after 15 years of trying to find out what is happening in the animal mutilation mystery, and constantly running into what appears to be at least circumstantial links to something non-human, the sound of things like turbines or helicopters, or as he's describing here, this welder's arc torch zoom sound have been reported in the past, and things have not been seen in the air. And then there are the people who have reported seeing animals going up in beams of light with no sound. Any way you cut it, this is an eyewitness report of something that happened recently that does fall into the category of these unusual animal deaths over the last thirty-some years.
+And for me, particularly, after 15 years of trying to find out what is happening in the animal mutilation mystery, and constantly running into what appears to be at least circumstantial links to something non-human, the sound of things like turbines or helicopters, or as he's describing here, this welder's arc torch zoom sound have been reported in the past, and things have not been seen in the air. And then there are the people who have reported seeing animals going up in beams of light with no sound. Any way you cut it, this is an eyewitness report of something that happened recently that does fall into the category of these unusual animal deaths over the last 30-some years.
 
 [00:11:41] Art Bell:  
 All right, you talk to the man, Linda.

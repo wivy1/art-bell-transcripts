@@ -1673,7 +1673,7 @@ Yep. Yep. Now, the fact that this guy has got six images,
 Weird,
 
 [02:01:44] Richard C. Hoagland:  
-And he's got other images in his database, and he's listed. In other words, that's the kind of thing that real science is: independent confirmation. So we need to track this down. Let me continue. So I ran where one would look at the comet from Helsinki for reasons we'll have to explain after the next break. All right. There was it was not a random choice me picking Helsinki. It had nothing to do with the anti-gravity experiments. It had nothing to do with the flying frogs. It had to do with a first person, first person witness testimony that goes back hundreds, if not a thousand or more years, relating to the significance of Helsinki and Finland to some of the questions we have raised in our various discussions over the years.
+And he's got other images in his database, and he's listed. In other words, that's the kind of thing that real science is: independent confirmation. So we need to track this down. Let me continue. So I ran where one would look at the comet from Helsinki for reasons we'll have to explain after the next break. All right. There was it was not a random choice me picking Helsinki. It had nothing to do with the anti-gravity experiments. It had nothing to do with the flying frogs. It had to do with a first person, first person witness testimony that goes back hundreds, if not 1,000 or more years, relating to the significance of Helsinki and Finland to some of the questions we have raised in our various discussions over the years.
 
 [02:02:37] Art Bell:  
 And I do find it interesting that all of this research, including this story on this frog levitating, again comes from where?

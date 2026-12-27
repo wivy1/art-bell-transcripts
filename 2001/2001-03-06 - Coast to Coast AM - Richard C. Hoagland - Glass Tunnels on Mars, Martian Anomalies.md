@@ -20,7 +20,7 @@ Probably forever. So anyway,
 It's probably 10 years.
 
 [00:04:42] Art Bell:  
-Ten, yeah, at least a decade, maybe over a decade. I don't know, long, long, long time. Anyway, did you get what I was doing there at the top of the hour with fine wine, Frankie, and all the rest of it? And you know, as you get older, it's true. How old are you now?
+10, yeah, at least a decade, maybe over a decade. I don't know, long, long, long time. Anyway, did you get what I was doing there at the top of the hour with fine wine, Frankie, and all the rest of it? And you know, as you get older, it's true. How old are you now?
 
 [00:05:00] Richard C. Hoagland:  
 55.

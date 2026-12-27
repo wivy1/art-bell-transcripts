@@ -1156,7 +1156,7 @@ Oh boy! Starts with the asteroid. And several people have figured that out. Otto
 No, but the Mayan calendar ends in 2012.
 
 [01:45:15] John Cogan:  
-That's right. What it is? That's its anniversary. Every five thousand something years, a little more, it comes around, and the three dates that make up the their computation come together. The first time they started 8,498 years ago, and then it came together about 3,113 BC, and now it's going to come together again about every 5,000 years, and so this is the second anniversary of the Mayan calendar coming up.
+That's right. What it is? That's its anniversary. Every 5,000 something years, a little more, it comes around, and the three dates that make up the their computation come together. The first time they started 8,498 years ago, and then it came together about 3,113 BC, and now it's going to come together again about every 5,000 years, and so this is the second anniversary of the Mayan calendar coming up.
 
 [01:45:46] Art Bell:  
 Okay, so you don't necessarily see anything catastrophic coming with the end of the Mayan calendar. You just see it as a place where they stopped.
