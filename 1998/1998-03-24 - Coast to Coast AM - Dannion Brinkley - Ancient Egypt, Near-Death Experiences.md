@@ -1060,33 +1060,78 @@ Good night, Dannion.
 Good night, Art. Good night, Mona, and good night, world.
 
 [01:19:57] Art Bell:  
-There you go. That, folks, is Dannion Brinkley. And when we come back, we'll move into open lines. There's an awful lot to talk about, maybe too much in a lot of ways. At any rate, don't touch that dial. I'm going to revive that saying. I'm Art Bell, and this Coast to Coast AM. AM 1500 KSTP. Paul Beasley, you're on the air.
+There you go. That, folks, is Dannion Brinkley. And when we come back, we'll move into open lines. There's an awful lot to talk about, maybe too much in a lot of ways. At any rate, don't touch that dial. I'm going to revive that saying. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:20:25] Caller 10 (Paul):  
+[01:20:21] Unknown Speaker 1 (recording):  
+AM 1500 KSTP.
+
+[01:20:23] Unknown Speaker 3:  
+Paul B-
+
+[01:20:24] Art Bell:  
+-ies, you're on the air.
+
+[01:20:25] Caller 10:  
 Art?
 
 [01:20:26] Art Bell:  
 Yes.
 
-[01:20:26] Caller 10 (Paul):  
-Well, hey, great to talk to you. Hi. That's great. First-time caller. Been a listener for about a month, and I don't think I've gotten to bed before five o'clock since then. So many things I'd like to talk to you about, but the first one, I well, actually, probably the only one tonight. You were talking to your previous guest. You were talking about near-death experiences. That's right. And not too long ago, when I was about a freshman in college, I had a pretty bad car accident. In which case, I didn't have a near-death experience, but an out-of-body. And ever since then, I've had like premonitions and insights into things that would happen, and I had this really interesting premonition one night not too long after that happened, where I had this dream that I was like floating over my bed, and I saw myself sleeping in the bed, and I saw myself get out of bed and walk down the hall, and I looked out my front window, and I noticed and I saw a UFO flying over the cornfield that was out past the pond that was out in front of our house, and it was like spraying some kind of fluid over the field, and it caught it all on fire, and it started to burn the lawn up in front of our house, and you know to make a long story short, I went to get my parents, and we went down the lawn in front of the house, and it burned all the way up to the house, and then went out. Gone. Well, now three days later, I had been staying at a friend's house over the weekend, and my parents came pick me up and take me home. And as we're getting over the hill toward our house, they looked at me and said, "Oh, by the way, while you were gone, we got home, and there were fire trucks in our front lawn spraying down the house, and that front lawn had caught on fire and burned all the way up to the house."
+[01:20:26] Caller 10:  
+Well, hey, great to talk to you.
+
+[01:20:28] Art Bell:  
+Hi.
+
+[01:20:28] Caller 10:  
+That's great. First-time caller. Been a listener for about a month, and I don't think I've gotten to bed before five o'clock since then. So many things I'd like to talk to you about, but the first one, I well, actually, probably the only one tonight. You were talking to your previous guest. You were talking about near-death experiences, and-
+
+[01:20:48] Art Bell:  
+That's right.
+
+[01:20:49] Caller 10:  
+And not too long ago, when I was about a freshman in college, I had a pretty bad car accident, in which case I didn't have a near-death experience, but an out-of-body. And ever since then, I've had like premonitions and insights into things that would happen, and I had this really interesting premonition one night not too long after that happened, where I had this dream that I was like floating over my bed.
+
+[01:21:17] Art Bell:  
+Mm-hmm.
+
+[01:21:18] Caller 10:  
+And I saw myself sleeping in the bed, and I saw myself get out of bed and walk down the hall, and I looked out my front window, and I noticed and I saw a UFO flying over the cornfield that was out past the pond that was out in front of our house.
+
+[01:21:32] Art Bell:  
+Mm-hmm.
+
+[01:21:33] Caller 10:  
+And it was like spraying some kind of fluid over the field, and it caught it all on fire, and it started to burn the lawn up in front of our house, and you know to make a long story short, I went to get my parents, and we went down the lawn in front of the house, and it burned all the way up to the house, and then went out.
+
+[01:21:51] Art Bell:  
+My God.
+
+[01:21:52] Caller 10:  
+Well, now three days later, I had been staying at a friend's house over the weekend, and my parents came pick me up and take me home. And as we're getting over the hill toward our house, they looked at me and said, "Oh, by the way, while you were gone, we got home, and there were fire trucks in our front lawn spraying down the house, and that front lawn had caught on fire and burned all the way up to the house."
 
 [01:22:12] Art Bell:  
 I bet you went into a long, silent moment of "Oh my God" kind of reflection.
 
-[01:22:18] Caller 10 (Paul):  
-Exactly. Exactly, and then it was more like an "Oh my," and then it was an out loud "Oh my God."
+[01:22:18] Caller 10:  
+Exactly.
+
+[01:22:19] Art Bell:  
+Yep.
+
+[01:22:19] Caller 10:  
+Exac- and then it was more like an "Oh my," and then it was an out loud "Oh my God."
 
 [01:22:23] Art Bell:  
-Yeah, of course. Well, of course. Look, what you experienced is not unusual. Trauma and near death seems to bring a temporary, and Dannion would tell you, it will begin to fade, but a temporary ability to see and know things that you would otherwise not see and know.
+Yep, of course. Well, of course. Look, what you experienced is not unusual. Trauma and near death seems to bring a temporary, and Dannion would tell you, it will begin to fade, but a temporary ability to see and know things that you would otherwise not see and know.
 
-[01:22:43] Caller 10 (Paul):  
-That's true,
+[01:22:43] Caller 10:  
+That's true.
 
 [01:22:44] Art Bell:  
 And it probably has something to do with trauma to the brain. Who knows?
 
-[01:22:49] Caller 10 (Paul):  
+[01:22:49] Caller 10:  
 Well, that might have to do with the mind actually reaching that higher plane. Maybe it gives you some kind of an insight.
 
 [01:22:56] Art Bell:  
