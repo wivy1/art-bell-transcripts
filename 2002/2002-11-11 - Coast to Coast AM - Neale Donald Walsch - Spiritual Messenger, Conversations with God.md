@@ -976,7 +976,7 @@ He's he's a very an extraordinary human being in that regard. Now, I happen to a
 This is a brilliant guy, and it's the shame of it is that he was not able to control his own personal life because had he been able to do so, he might have gone down as one of the most astonishingly effective leaders in history. But he sabotages himself and that's very sad.
 
 [02:18:49] George Noory:  
-Well, indeed it is. Indeed it is. What do you say to critics who say, how can a God allow some of the horrors that occur on this planet? Why doesn't He intervene? Why doesn't He fix some of these things that are just so bad?
+Well, indeed it is. Indeed it is. What do you say to critics who say, "how can a God allow some of the horrors that occur on this planet? Why doesn't He intervene? Why doesn't He fix some of these things that are just so bad?"
 
 [02:19:06] Neale Donald Walsch:  
 Well, the first thing I say is that your question, as posed, I would say to that person, I'd say, sir, the question as you posed it suggests that we are somehow different from God, that we are separate from God, and that God is doing this to us or failing to stop us from doing this or.

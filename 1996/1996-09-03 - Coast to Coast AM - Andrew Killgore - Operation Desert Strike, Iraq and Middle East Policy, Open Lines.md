@@ -1355,7 +1355,7 @@ Yeah, right. He can say weak
 President, weak president.
 
 [01:54:44] Caller 13 (George):  
-Yeah, but he dole could not afford to say, if we get involved in Iraq, we cannot. We don't have the forces to get involved in the Far East if the Chinese move. He couldn't say that, but he knows it's true, because our own forces are down. We're in terrible shape. We can't wage wars on two fronts anymore, thanks to the current administration. With the Bush administration, he could say, anybody makes a move, we're going to nail them. But this guy can't say that because he knows the whole world knows that we can't do it anymore.
+Yeah, but he dole could not afford to say, "if we get involved in Iraq, we cannot. We don't have the forces to get involved in the Far East if the Chinese move." He couldn't say that, but he knows it's true, because our own forces are down. We're in terrible shape. We can't wage wars on two fronts anymore, thanks to the current administration. With the Bush administration, he could say, "anybody makes a move, we're going to nail them." But this guy can't say that because he knows the whole world knows that we can't do it anymore.
 
 [01:55:16] Art Bell:  
 Well, this is a precursor.

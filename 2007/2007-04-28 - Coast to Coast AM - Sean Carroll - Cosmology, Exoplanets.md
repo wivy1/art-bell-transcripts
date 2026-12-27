@@ -900,7 +900,7 @@ And there's no way to project what practical application might come from an unde
 No, there's no way to project. It's possible that for the foreseeable future, you would not have had any practical application? I certainly can't think of a way to have a practical application, but no one understood the practical application of the electron when it was discovered either. So it's not the reason why we do this. The reason why an honest particle physicist will say, "Why should we spend $1 billion building your accelerator?" They're going to say, "Well, because we want to know the answer, because we're curious, because we want to discover things." That's the real reason to do it. And if that's not worth the money, then don't do it. But a lot of us think it is worth the money when you say that that's an amount of money spent over a period of many, many years, and we learn a lot of things along the way.
 
 [01:38:55] Art Bell:  
-Well, I suppose if I were heading a committee and I were to ask you, look, if we discover this, what are the possible applications? I'd be looking for some sort of concrete answer to justify the expense, right?
+Well, I suppose if I were heading a committee and I were to ask you, "look, if we discover this, what are the possible applications?" I'd be looking for some sort of concrete answer to justify the expense, right?
 
 [01:39:11] Sean Carroll:  
 You could be, or I mean, what are the possible applications of discovering new planets that look like Earth? There's not going to be anything within the next 50 years that makes us build a better television or better internet because we discovered an Earth-like planet.

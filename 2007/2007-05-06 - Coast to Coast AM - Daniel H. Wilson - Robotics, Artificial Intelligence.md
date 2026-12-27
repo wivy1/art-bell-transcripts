@@ -562,7 +562,7 @@ Yeah. So if you know, and so it's everything. Essentially, it's everything a two
 We now, of course, have very good facial recognition software.
 
 [00:57:44] Daniel H. Wilson:  
-Ah, you know, it's okay. It's not that great. They tried to. It's not general purpose, right? It's really good if you limit the domain. Again, so speech face recognition works really well if you. There's this program out there that will label all your photos. You know, so you give it all your digital photos, and it goes through there and puts the writes the name of everybody that's in the photo, so you can say, show me all the pictures of me and Grandma. You know.
+Ah, you know, it's okay. It's not that great. They tried to. It's not general purpose, right? It's really good if you limit the domain. Again, so speech face recognition works really well if you. There's this program out there that will label all your photos. You know, so you give it all your digital photos, and it goes through there and puts the writes the name of everybody that's in the photo, so you can say, "show me all the pictures of me and Grandma." You know.
 
 [00:58:09] Art Bell:  
 Okay, I've got a really dumb question. Maybe you can answer this. Okay. Newer, they're newer cameras. I bought a camera in the Philippines when I was there, and it's incredible. It if there's a human in the frame when you're about to take the picture, it puts a little square around the human's face.

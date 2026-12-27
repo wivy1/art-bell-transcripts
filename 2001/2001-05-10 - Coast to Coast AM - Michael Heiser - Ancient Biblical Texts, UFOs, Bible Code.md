@@ -1184,7 +1184,7 @@ Yeah, well, that's what I just said a few minutes ago. There are some that do, s
 Certainly is.
 
 [02:05:34] Michael Heiser:  
-Okay, and so in an instance like that, you would have to say, now where in the world is the guy who translated, you know, the Septuagint? What kind of Hebrew text was this guy looking at? Now there's an example, and of course the Christians. Now think about this: the Christian community, and this is a community that wants to defend the Bible Code. If they would go against the accepted text here, they actually have a good argument for the deity of the Messiah.
+Okay, and so in an instance like that, you would have to say, "now where in the world is the guy who translated, you know, the Septuagint? What kind of Hebrew text was this guy looking at?" Now there's an example, and of course the Christians. Now think about this: the Christian community, and this is a community that wants to defend the Bible Code. If they would go against the accepted text here, they actually have a good argument for the deity of the Messiah.
 
 [02:06:00] Art Bell:  
 All right, hold it right there, Mike. We'll be right back. We're at the top of the hour. Phones are next.

@@ -382,7 +382,7 @@ But if we can convince people that the level of research is high enough and the 
 All right. What about Hazel O'Leary, who has released all this information in the administration about past atomic experiments, plutonium injections, and all the rest of the horrible stuff? They've released that. So then, why not this?
 
 [00:33:57] Kevin Randle:  
-That's a very good question. We think that part of the problem may be they're still still concerned about a panic. And I say I don't see how that can be because if they told us tomorrow that that the flying saucers are real, they're extraterrestrial, and one crashed at Roswell, your immediate reaction might be to panic. But then you'll say, you know, this happened 47 years ago. How has it adversely affected my life? But if one lands at the Pentagon tomorrow, we're not going to have that nice cushion to fall back on.
+That's a very good question. We think that part of the problem may be they're still still concerned about a panic. And I say I don't see how that can be because if they told us tomorrow that that the flying saucers are real, they're extraterrestrial, and one crashed at Roswell, your immediate reaction might be to panic. But then you'll say, "you know, this happened 47 years ago. How has it adversely affected my life?" But if one lands at the Pentagon tomorrow, we're not going to have that nice cushion to fall back on.
 
 [00:34:23] Art Bell:  
 Well, I've done talk show now, this round of talk shows anyway, for about nine years, Kevin, and I can tell you something.

@@ -1421,7 +1421,7 @@ Well, while you were sitting in that horse and buggy on the way back with midwif
 Yes.
 
 [02:04:11] Art Bell:  
-Were you thinking, I wish to God I was in my car right now?
+Were you thinking, "I wish to God I was in my car right now"?
 
 [02:04:20] Eric Brende:  
 Yes.

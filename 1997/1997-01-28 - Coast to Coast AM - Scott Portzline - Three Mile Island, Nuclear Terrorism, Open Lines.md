@@ -1079,7 +1079,7 @@ Yeah. Another interesting thing that just happened in Florida, August 14th last 
 I take it that you are far more concerned with the possibility of internal sabotage or external terrorism than you are about an accident.
 
 [01:27:18] Scott Portzline:  
-Yes, that's my concern. I'm convinced there's going to be another accident too, but I can't think of anything more terrifying than one successful attack against a U.S. plant, because automatically you think, well, what about the plant I live near?
+Yes, that's my concern. I'm convinced there's going to be another accident too, but I can't think of anything more terrifying than one successful attack against a U.S. plant, because automatically you think, "well, what about the plant I live near?"
 
 [01:27:31] Art Bell:  
 Of course. Wildcard line, you're on the air with Scott Portzline in Harrisburg, Pennsylvania.

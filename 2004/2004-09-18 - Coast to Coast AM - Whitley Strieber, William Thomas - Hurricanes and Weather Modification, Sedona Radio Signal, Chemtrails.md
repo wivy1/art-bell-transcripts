@@ -1056,7 +1056,7 @@ And intensity.
 Yes,
 
 [02:03:41] Art Bell:  
-Yeah, that was amazing. That was amazing. As was the fact that New Orleans would have been virtually obliterated, and as it was, you could hardly see a breeze stir in New Orleans. It was amazing the way it happened. But you know, I realize you can say, well, yeah, hey, that's freaky weather. That's the way it goes, or you can let your mind wander, and there are other possibilities. East of the Rockies, you're on the air with William Thomas.
+Yeah, that was amazing. That was amazing. As was the fact that New Orleans would have been virtually obliterated, and as it was, you could hardly see a breeze stir in New Orleans. It was amazing the way it happened. But you know, I realize you can say, "well, yeah, hey, that's freaky weather. That's the way it goes," or you can let your mind wander, and there are other possibilities. East of the Rockies, you're on the air with William Thomas.
 
 [02:04:14] Caller 4:  
 Ah, yes. My question is, do you think that HAARP could possibly have anything to do with mind control? And if I could just explain why I ask that.

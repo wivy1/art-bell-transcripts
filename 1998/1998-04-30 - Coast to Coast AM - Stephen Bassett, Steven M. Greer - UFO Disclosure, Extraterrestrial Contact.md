@@ -563,7 +563,7 @@ I've heard a number of recent reports about aircraft called teardrops and that s
 Right
 
 [00:44:56] Art Bell:  
-And better these so-called fast walkers. But you know, a skeptic doctor would say, for all of this, why do we have not one single clear, unambiguous photograph?
+And better these so-called fast walkers. But you know, a skeptic doctor would say, "for all of this, why do we have not one single clear, unambiguous photograph?"
 
 [00:45:10] Steven M. Greer:  
 Well, we do. There are a number of them. In fact, the photographic evidence that we put together for the briefing we conducted for members of Congress last April a year ago have quite a number of clear daylight photographs and videotapes and old movie footage that are quite clear of objects that you can see the structure of them. And this, of course, has been something that many of the people get on. I had a debate with an astronomer once on a TV station in Denver, Colorado, and he was saying, "Well, you know, why are there none?" Of course, you know. I had some with me, and I held them up. I said, "Well, here they are," and these have been studied by the scientists that I'm working with at NASA, people at very good computer firms and agencies. And there's no question that they're legitimate. So, you know, my point is that if you haven't looked at the evidence, you might think that there is none, and you might be inclined to think that all there are anecdotal sighting reports. But that's far from the case. There are thousands of landing trace cases. There are Dr. Haines at NASA, and I have looked at over. He has now, I believe, 3,500 pilot reports, and many of them with radar encounter.

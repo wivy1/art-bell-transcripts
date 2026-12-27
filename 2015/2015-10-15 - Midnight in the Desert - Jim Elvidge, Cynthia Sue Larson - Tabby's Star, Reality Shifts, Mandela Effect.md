@@ -925,7 +925,7 @@ Excellent. That's like the best thing you could do.
 I don't know. I've always done it. I don't know why it works. Well, you tell me. You're the doctor. Why does it work?
 
 [01:38:31] Cynthia Sue Larson:  
-So what's happening is you're definitely, you know, obviously instructing your body that no matter how you were feeling before that, you're getting the benefit of the exercise itself, of course. So skeptics would say, well, you're just getting the blood flowing and so forth, and that's true.
+So what's happening is you're definitely, you know, obviously instructing your body that no matter how you were feeling before that, you're getting the benefit of the exercise itself, of course. So skeptics would say, "well, you're just getting the blood flowing and so forth," and that's true.
 
 [01:38:46] Art Bell:  
 True.

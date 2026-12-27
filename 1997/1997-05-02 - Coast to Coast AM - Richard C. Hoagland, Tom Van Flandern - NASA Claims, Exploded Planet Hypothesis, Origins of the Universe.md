@@ -182,7 +182,7 @@ What makes them blow up?
 Yes, very good question. And
 
 [00:15:25] Richard C. Hoagland:  
-The one of the main drawbacks, one of the main arguments against Van Flandern, since he's been putting this forward in the scientific literature, has been at many conferences. People will come up and they'll say, you know, Tom, you really got a nice idea, but come on, there's no energy source. We don't know of any way to blow a planet up.
+The one of the main drawbacks, one of the main arguments against Van Flandern, since he's been putting this forward in the scientific literature, has been at many conferences. People will come up and they'll say, "you know, Tom, you really got a nice idea, but come on, there's no energy source. We don't know of any way to blow a planet up."
 
 [00:15:43] Art Bell:  
 Right,

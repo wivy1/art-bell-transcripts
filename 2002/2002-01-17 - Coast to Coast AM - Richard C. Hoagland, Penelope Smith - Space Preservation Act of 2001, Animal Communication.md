@@ -1485,7 +1485,7 @@ What's happening? First of all, this is cats being very sensitive to energy and 
 I see.
 
 [01:56:02] Penelope Smith:  
-And it arouses their nervous system. It actually feels like sort of like people get a reaction to chalk on the blackboard, you know, or fingernails on the blackboard. When it squeaks, it's like that for a cat, and the cat finally goes, I can't stand it anymore, and then they bite you. But if you notice with the cat, and particularly cats who are real energetic and hypersensitive, you have to notice what's happening with them. And people don't. They go, Oh, why did the cat bite me? Well, the cat signaled you telepathically long before, and then energetically, and then they switch their tails. They always tell you before they're going to bite you. They always tell you when it's too much. It's like,
+And it arouses their nervous system. It actually feels like sort of like people get a reaction to chalk on the blackboard, you know, or fingernails on the blackboard. When it squeaks, it's like that for a cat, and the cat finally goes, "I can't stand it anymore," and then they bite you. But if you notice with the cat, and particularly cats who are real energetic and hypersensitive, you have to notice what's happening with them. And people don't. They go, "Oh, why did the cat bite me?" Well, the cat signaled you telepathically long before, and then energetically, and then they switch their tails. They always tell you before they're going to bite you. They always tell you when it's too much. It's like,
 
 [01:56:39] Art Bell:  
 Okay, bud, that's a final straw.

@@ -1709,7 +1709,7 @@ You have a list of the names of every person that worked there. Oh my God.
 Every person that had clearance for that. Now that's the only thing I've kept to myself. There were a couple other little things here and there, and they talked me into releasing them in the movie, and that's fine. But the number one thing are the names. I mean, the name, of course. There's so many times you hear people say, "Well, I've got a friend that worked there." Really? What was his name? You know, and it's never- I've never seen a name come through.
 
 [01:31:06] Art Bell:  
-Well, when you and your buddy first saw- when you first saw this propulsion stuff, how did it hit you as a physicist? What did you- you know, when you look at it, you said to yourself, I'm looking at what?
+Well, when you and your buddy first saw- when you first saw this propulsion stuff, how did it hit you as a physicist? What did you- you know, when you look at it, you said to yourself, "I'm looking at what?"
 
 [01:31:21] Bob Lazar:  
 Well, the first thing I saw that was absolutely mind-boggling, and I will never forget it, was the reactor operating. Now, this is something very small, probably on a base 12 or 15 inches square, with a about a basketball size sphere on top.
