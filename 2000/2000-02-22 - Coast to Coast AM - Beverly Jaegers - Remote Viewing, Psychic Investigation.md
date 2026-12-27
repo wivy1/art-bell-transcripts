@@ -1855,7 +1855,25 @@ It's so common, but everybody who is going through this doesn't realize that he 
 How?
 
 [01:41:03] Beverly Jaegers:  
-Well, who owns your mind? You do. You have to realize that it can be shut off. You've heard of sports figures who have sopped themselves into greater and greater expert things. Well, it can be used the same way.
+Well, who owns your mind? You do. You have to realize that it can be shut off. You've heard of sports figures who have thought themselves into greater-
+
+[01:41:16] Art Bell:  
+Yes.
+
+[01:41:16] Beverly Jaegers:  
+and greater-
+
+[01:41:17] Art Bell:  
+Yes.
+
+[01:41:17] Beverly Jaegers:  
+expert things.
+
+[01:41:18] Art Bell:  
+Yes.
+
+[01:41:19] Beverly Jaegers:  
+Well, it can be used the same way.
 
 [01:41:20] Art Bell:  
 Same way.

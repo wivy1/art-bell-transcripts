@@ -401,10 +401,10 @@ You don't do it because you're going to wind up in the lower astral plane. That'
 Now, would you qualify that as scary, but not dangerous, or do you want to back away from your earlier position and say, you go there and there could be some danger?
 
 [00:52:46] Bruce Goldberg:  
-No, there's no danger. It's just a question of it's like having bad pizza. It's just you're just going to have. You're not going to like the experience. You're going to have a nightmare. Most people have many nightmares when they sleep anyway. That's why people wake up with all due respect more nervous when they went to bed.
+No, there's no danger. It's just a question of it's like having bad pizza. It's just you're just going to have. You're not going to like the experience. You're going to have a nightmare. Most people have many nightmares when they sleep anyway. That's why people wake up with all due respect more neurotic than when they went to bed. And-
 
 [00:52:59] Art Bell:  
-And what is demonic possession then, Doctor?
+What is demonic possession then, Doctor?
 
 [00:53:02] Bruce Goldberg:  
 Well, there, demonics are interesting. There is no devil per se, but there are demonics. Demonics are entities that have been around for we think about 15 billion years, give or take, and they just hang out there. They've never had a human form. Their purpose is to take over the earth and destroy the human race, but they can't do it. And we don't know why they can't. You know, is it God? Fine. But the point is that there are demonics out there who are really nasty creatures. They really don't do anything to us if you're protected, and all the techniques that I recommend, I use. I use a white light protection, so you never have to worry about being possessed. You'll never be possessed by doing an out-of-body experience technique. In fact, the amount of possession cases that have actually been recorded in history, you could be in one hand and hold a whopper at the same time. They're very few and far between.

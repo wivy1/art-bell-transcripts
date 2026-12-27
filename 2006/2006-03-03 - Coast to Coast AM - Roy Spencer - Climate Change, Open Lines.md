@@ -1456,10 +1456,16 @@ Yeah.
 You know, are the earth changes in effect? Sure. Is man causing all of it? Tough to say, but at the very least, you'd have to think that what we're doing has got to be at least a little bit detrimental. If you really when you look at all the other environmental factors that are in place.
 
 [01:51:00] Art Bell:  
-Isn't that reasonable to conclude? Sure, I mean, man, man certainly has spread over a very great deal of the habitable planet, and man is doing what man does,
+Isn't that reasonable to conclude?
+
+[01:51:02] Caller 11:  
+Sure, absolutely.
+
+[01:51:03] Art Bell:  
+I mean, man, man certainly has spread over a very great deal of the habitable planet, and man is doing what man does, you know?
 
 [01:51:13] Caller 11:  
-You know. And when you look at all the other issues that we're concerned with in our day and age, with politics and our economies, and wouldn't it make sense to stop using fossil fuels and you know upgrade to newer, less polluting technologies?
+And when you look at all the other issues that we're concerned with in our day and age, with politics and our economies, and wouldn't it make sense to stop using fossil fuels and you know upgrade to newer, less polluting technologies?
 
 [01:51:27] Art Bell:  
 Yes, it would make sense to me. However,

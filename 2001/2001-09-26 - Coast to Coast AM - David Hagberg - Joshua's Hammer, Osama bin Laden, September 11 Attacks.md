@@ -1385,10 +1385,10 @@ Is pretty crappy. As it turns out, my wife is the director of the Red Cross for 
 You know, I thought it was a golden moment when they grounded all of the crop dusters. I thought, boy, you know, our government doesn't do this kind of thing, not in my recent memory. And if they have really grounded these, then they really think there's a problem, or maybe.
 
 [02:08:38] David Hagberg:  
-Yep. Yep. Yep. Yep. But there's an upside of this. I mean, we're looking at the glass half full rather than half empty, aren't we? Isn't it really neat, gentlemen, that we are living in a society where we actually-I mean-the biggest thing we do is lock our car door in a parking lot of the supermarket. Isn't it? Maybe it's time for a wake-up call or something. But in my way of thinking, that's pretty-that's pretty damn neat. It is.
+Yep. Yep. Yep. Yep. But there's an upside of this. I mean, we're looking at the glass half full rather than half empty, aren't we? Isn't it really neat, gentlemen, that we are living in a society where we actually-I mean-the biggest thing we do is lock our car door in a parking lot of the supermarket. Isn't it? Maybe it's time for a wake-up call or something. But in my way of thinking, that's pretty-that's pretty damn neat.
 
 [02:09:06] Art Bell:  
-Hold on. Will you good to go one more?
+It is. Hold on. Will you good to go one more?
 
 [02:09:09] David Hagberg:  
 Absolutely. If I get about five minutes, I want to go make cup of coffee.
@@ -1892,16 +1892,22 @@ Who are you asking me?
 Yes.
 
 [02:46:38] David Hagberg:  
-Yeah, I think.
+Yeah, I think. Well, are we or should we? Should we? Yes. Are we? I don't know. Again, as I was as we were talking about earlier, if we're going to do this right, we're going to get have to be willing to get our hands dirty.
 
-[02:46:38] Art Bell:  
-Well,
+[02:46:51] Art Bell:  
+That sounds like a yes.
 
-[02:46:39] David Hagberg:  
-Are we or should we? Should we? Yes. Are we? I don't know. Again, as I was as we were talking about earlier, if we're going to do this right, we're going to get have to be willing to get our hands dirty. That sounds. Are we willing as a people to get our hands dirty?
+[02:46:52] David Hagberg:  
+Are we willing as a people to get our hands dirty?
 
 [02:46:53] Art Bell:  
-Yeah, it sounds like a yes. Yeah, that is a yes. On the other hand, we seem to have a policy of keeping Saddam there, but just not too strong. In other words, keep knocking him down, but we had our reasons. We wanted to keep him there.
+Yeah, it sounds like a yes.
+
+[02:46:55] David Hagberg:  
+Yeah, that is a yes.
+
+[02:46:58] Art Bell:  
+On the other hand, we seem to have a policy of keeping Saddam there, but just not too strong. In other words, keep knocking him down, but we had our reasons. We wanted to keep him there.
 
 [02:47:11] David Hagberg:  
 I don't know what our reasons. I don't know what our reasons were, unless it was a buffer against. Originally, it was a buffer against Iran, and I don't think that's valid anymore. The whole question out there the whole business the British got into it with them and it's the whole business of oil and everything else. It's a tangled, nasty mess that I explore in my books. But my stuff is just fiction. It's going to take some Roosevelt some Churchill or Churchillian somebody of that stature to figure this all out. And some of your callers, the peaceniks, if you want to call them that, are right. If we go on and bomb the hell out of these people, yeah, it's going to create all sorts of other problems. We're going to be trading one set of problems for another. But I guess I'd rather have the other set of problems than the one we do now. We turn our cheek on this one, then we are wide open. I don't know what's going to happen next, but it will. There will be a next.

@@ -5492,7 +5492,13 @@ Yeah, I spent my New Year's at my cousin's house, and we had several things happ
 Like what?
 
 [05:08:30] Caller 44:  
-First of all, when the clock struck 12, all the cell phones, we were using one cell phone, and it went out, and none of the cell phones down here work. Really? They all stopped working. They can't call each. The home phones work, but the cell phones don't work. You can't call through them, and they can't call each other.
+First of all, when the clock struck 12, all the cell phones, we were using one cell phone, and it went out, and none of the cell phones down here work.
+
+[05:08:41] Art Bell:  
+Really?
+
+[05:08:42] Caller 44:  
+They all stopped working. They can't call each. The home phones work, but the cell phones don't work. You can't call through them, and they can't call each other.
 
 [05:08:54] Art Bell:  
 Well, sounds like the cell phone company has a little work to do. What is your prediction? Because I don't have a lot of time here.
@@ -6446,19 +6452,34 @@ How are you?
 Oh, quite well.
 
 [05:50:22] Caller 50:  
-Okay. First of all,
+Okay. First of all, I've got to tell you of some kind of freaky thing that happened here in Portland, Maine. White whales came into the harbor, and that's the first time in like-
 
-[05:50:23] Caller 50:  
-I've got to tell you of some kind of freaky thing that happened here in Portland, Maine. White whales came into the harbor, and that's the first time in like. Are you saying this occurred when? This occurred the day before the time, time changeover to the new millennium. Really? White whales came into the harbor, and just at that same time, the whole street, this is towards the waterfront in Portland, Maine, dogs were barking.
+[05:50:35] Art Bell:  
+Are you saying this occurred when?
+
+[05:50:37] Caller 50:  
+This occurred the day before the time, time changeover to the new millennium.
+
+[05:50:46] Art Bell:  
+Really?
+
+[05:50:47] Caller 50:  
+White whales came into the harbor, and just at that same time, the whole street, this is towards the waterfront in Portland, Maine, dogs were barking.
 
 [05:51:01] Art Bell:  
 Oh, that's really odd.
 
 [05:51:03] Caller 50:  
-That's yeah, that is strange. Something about your type of music that you listen to, and perhaps I'll talk to you off the air about it. You know, if we can go on hold or something. And I have a gentleman that's up here that's like the Bob Crane, only he's in music. He's been a disc jockey, and I won't mention his name or anything, but he can get you anything, either on vinyl or on. Oh,
+That's yeah, that is strange. Something about your type of music that you listen to, and perhaps I'll talk to you off the air about it. You know, if we can go on hold or something. And I have a gentleman that's up here that's like the Bob Crane, only he's in music. He's been a disc jockey, and I won't mention his name or anything, but he can get you anything, either on vinyl or on tape, CD.
 
 [05:51:36] Art Bell:  
-Listen! I have sources. You wouldn't believe that. Okay, I'm fixed up there.
+Oh, listen! I have sources. You wouldn't believe that.
+
+[05:51:39] Caller 50:  
+Oh, oh, oh. Okay.
+
+[05:51:41] Art Bell:  
+I'm fixed up there.
 
 [05:51:41] Caller 50:  
 But anyway, my prediction is that you will double your finances due to winnings?
