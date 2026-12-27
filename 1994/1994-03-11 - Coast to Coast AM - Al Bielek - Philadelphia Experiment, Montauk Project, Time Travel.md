@@ -1425,7 +1425,7 @@ Yes, that's a good tube at that time. Any case, the banks started wavering. Then
 
 So we couldn't raise no one on the radio. Seemed to be working, but there was no response. We then had a transmitter linked directly to the transmitter, as well as a receiver in the control room.
 
-And like the first test, we could raise nobody. It was we were on our own, and our instructions said, "Do whatever you feel is appropriate should something go wrong, so we went for the power switches and the main power to shut everything down. And the handles were frozen; they wouldn't budge.
+And like the first test, we could raise nobody. It was we were on our own, and our instructions said, "Do whatever you feel is appropriate should something go wrong," so we went for the power switches and the main power to shut everything down. And the handles were frozen; they wouldn't budge.
 
 [01:48:07] Art Bell:  
 Yeah.

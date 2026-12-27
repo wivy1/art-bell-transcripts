@@ -416,7 +416,7 @@ It's about since 1975, when I really started noticed exorcisms in the United Sta
 You mentioned that one psychiatrist simply gave up psychiatry.
 
 [00:47:02] Malachi Martin:  
-Psychiatry. This I gave him a code name of Hammond. That's not his real name, but he was very, very skeptical about it all. And finally, I said, "Okay, doctor, look, you insist, but you must have some protection. He wasn't a Catholic, by the way, but he was a very honest, sincere man. I didn't mean, but he he was. And once he went through it, that was it. He would never touch another another possessed person. He would never touch psychiatry ever again. He went off and did something else. He was a qualified doctor and became an only MD. Confined himself to that.
+Psychiatry. This I gave him a code name of Hammond. That's not his real name, but he was very, very skeptical about it all. And finally, I said, "Okay, doctor, look, you insist, but you must have some protection." He wasn't a Catholic, by the way, but he was a very honest, sincere man. I didn't mean, but he he was. And once he went through it, that was it. He would never touch another another possessed person. He would never touch psychiatry ever again. He went off and did something else. He was a qualified doctor and became an only MD. Confined himself to that.
 
 [00:47:37] Art Bell:  
 Doctor, how frequently do you think psychiatrists who are treating patients, or what percentage of their patients, might indeed, instead of suffering psychiatric problems, be suffering some form of...

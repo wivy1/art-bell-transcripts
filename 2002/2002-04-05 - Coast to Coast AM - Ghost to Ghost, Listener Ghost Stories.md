@@ -1405,7 +1405,7 @@ Yes, he was kind of an older, very wrinkly, white shirt, gray pants, very ugly a
 But when it happened to you, did you report it?
 
 [02:14:47] Caller 12:  
-Oh goodness, no. But I did tell a good friend of mine who lived a few miles away in another town. I just-I thought I kind of happened to mention. I said, "God, I had the weirdest experience," and she said, "you did, and I said yes, and I described, and she said that the very same night, she I believe it was the same night. I don't think it was a different. This was you know twelve, thirteen years ago. She had the same guy, commit a similar experience to her. And this was my, you know, it was one was in Redwood City, one was in oh Sunnyvale or something.
+Oh goodness, no. But I did tell a good friend of mine who lived a few miles away in another town. I just-I thought I kind of happened to mention. I said, "God, I had the weirdest experience," and she said, "you did," and I said, "yes," and I described, and she said that the very same night, she I believe it was the same night. I don't think it was a different. This was you know twelve, thirteen years ago. She had the same guy, commit a similar experience to her. And this was my, you know, it was one was in Redwood City, one was in oh Sunnyvale or something.
 
 [02:15:21] Art Bell:  
 Holy smokes!

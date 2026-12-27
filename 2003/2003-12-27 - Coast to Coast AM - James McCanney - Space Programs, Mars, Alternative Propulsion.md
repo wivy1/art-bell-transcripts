@@ -80,7 +80,7 @@ I was talking to a guy I worked with, and he had a job working downtown. And I t
 Yes.
 
 [00:19:57] Caller 2:  
-And he was like, "Well, what do you mean?" I was like, "Well, someone could come in and shoot you and kill you, man." He's like, "Well, I won't let you. I won't let them in." I was like, "Well, what are you gonna do if they get in?" He said, "I was gonna hold my arm up, and I know I can't show you how he's holding his arm up, but he held it just right out in front of him, he said, "I'll do like that. If he's got a knife, it'll just catch it right in my arm."
+And he was like, "Well, what do you mean?" I was like, "Well, someone could come in and shoot you and kill you, man." He's like, "Well, I won't let you. I won't let them in." I was like, "Well, what are you gonna do if they get in?" He said, "I was gonna hold my arm up," and I know I can't show you how he's holding his arm up, but he held it just right out in front of him, he said, "I'll do like that. If he's got a knife, it'll just catch it right in my arm."
 
 [00:20:21] Art Bell:  
 Okay, we have very little time.

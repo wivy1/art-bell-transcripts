@@ -311,7 +311,7 @@ Yeah, and his reason was is because the last time he went, he could remember get
 Oh, that was a big broadcast.
 
 [00:46:01] John Lear:  
-And then a few days later, George Knapp and Bob Stoldal, who's who headed up Channel 8, came up, and George said, "I have Bob here. We want to talk to. I have Bob Stoldal here. We want to talk to Lazar, and we want to see if he's telling the truth. And I want to go ahead with a special. He said I need to get Bob Stoldal's permission. So we sat here for an hour or two, and they grilled Bob this way and that, and finally said, "Bob," Stoldal said, "go ahead, do it." And that's when George went with the six. I think it's a six part documentary on Lazar.
+And then a few days later, George Knapp and Bob Stoldal, who's who headed up Channel 8, came up, and George said, "I have Bob here. We want to talk to. I have Bob Stoldal here. We want to talk to Lazar, and we want to see if he's telling the truth. And I want to go ahead with a special." He said, "I need to get Bob Stoldal's permission." So we sat here for an hour or two, and they grilled Bob this way and that, and finally said, "Bob," Stoldal said, "go ahead, do it." And that's when George went with the six. I think it's a six part documentary on Lazar.
 
 [00:46:43] Art Bell:  
 Yeah, very famous documentary. Channel 8 stayed really stayed heavily on that, and anyway, so that was it for you and Bob.

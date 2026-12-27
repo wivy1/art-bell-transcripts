@@ -1229,7 +1229,7 @@ Well, he could have. I doubt that it would have engendered the same sort of a re
 Yeah, I Agree.
 
 [01:14:41] Art Bell:  
-Which is, in essence, what he said, by the way, in his little or large, I guess, manifesto. It gave the motivation for it, and he said, "Look, all of these things would not be read, nor and if they were read, they would not be paid attention to, and the only way to get them noticed was to kill. He said that. To me, that would seem to rule out the probable success of any insanity plea which Gerry Spence suggested he might, if he were his lawyer, proffer. Wildcard line, you're on the air. Hello.
+Which is, in essence, what he said, by the way, in his little or large, I guess, manifesto. It gave the motivation for it, and he said, "Look, all of these things would not be read, nor and if they were read, they would not be paid attention to, and the only way to get them noticed was to kill." He said that. To me, that would seem to rule out the probable success of any insanity plea which Gerry Spence suggested he might, if he were his lawyer, proffer. Wildcard line, you're on the air. Hello.
 
 [01:15:24] Caller 17 (Leonard):  
 Good morning, Mr. Bell.
