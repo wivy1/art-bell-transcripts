@@ -335,7 +335,13 @@ And they said no longer will the precinct workers ever be able to open the back 
 Yes.
 
 [00:22:58] James Collier:  
-And it'll make an imprint, and then the paper will come out a slot in the bottom, like a gum ball.
+And it'll make an imprint, and then the paper will come out a slot in the bottom.
+
+[00:23:04] Art Bell:  
+Mm-hmm.
+
+[00:23:05] James Collier:  
+Like a gum ball.
 
 [00:23:06] Art Bell:  
 Right.
@@ -347,7 +353,19 @@ And it'll have the zeros on it, and you'll certify that.
 Right.
 
 [00:23:09] James Collier:  
-And at night it'll have the numbers, and you'll certify that. Mm-hmm. So the first time they used it in Dade County, they cranked the handle and the roller went halfway across and jammed, and they called troubleshooters because nobody had keys anymore. And the troubleshooters came, and everybody could see that where the numbers where the roller had not gone, it jammed up, punched up the paper.
+And at night it'll have the numbers, and you'll certify that.
+
+[00:23:12] Art Bell:  
+Mm-hmm.
+
+[00:23:13] James Collier:  
+So the first time they used it in Dade County, they cranked the handle and the roller went halfway across and jammed, and they called troubleshooters because nobody had keys anymore. And the troubleshooters came, and everybody could see that where the numbers where the roller had not gone, it jammed up.
+
+[00:23:31] Art Bell:  
+Right.
+
+[00:23:31] James Collier:  
+Punched up the paper.
 
 [00:23:32] Art Bell:  
 Right.

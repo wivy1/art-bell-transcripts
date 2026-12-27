@@ -982,8 +982,17 @@ And you know, I had a very strong experience when I was 12. I later found out I 
 [01:19:19] David Scott:  
 Can you repeat your question, please?
 
-[01:19:20] Caller 8 (Bob):  
-S U B U D. S-U-B-U-D. Subud. It's a Susila Budhi Dharma, a man from Indonesia. Uh huh. It's a spontaneous spiritual letting go or initiation.
+[01:19:20] Art Bell:  
+S U B U D.
+
+[01:19:21] Caller 8 (Bob):  
+S-U-B-U-D. Subud. It's a Susila Budhi Dharma, a man from Indonesia.
+
+[01:19:26] David Scott:  
+Uh huh.
+
+[01:19:27] Caller 8 (Bob):  
+It's a spontaneous spiritual letting go or initiation.
 
 [01:19:33] Art Bell:  
 I don't know. I'm sorry, Bob. I don't understand what you mean.

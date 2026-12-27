@@ -528,6 +528,9 @@ Baggage.
 [00:47:13] Chet Snow:  
 Baggage. Yep. And the self-delusions that we carry around, and start to really begin to think about what is serious for you, what is important and real for you in life, and you know that's an important process to work on. I recommend people to do to start getting into some form of meditation or prayer on a regular basis. It's been well documented now in groups around the world that meditation, in a collective sense, can reduce violence, even random violence.
 
+[00:47:48] Art Bell:  
+Mm-hmm.
+
 [00:47:48] Chet Snow:  
 And we all know that this random violence thing is increasing, just as the time pressures are increasing.
 

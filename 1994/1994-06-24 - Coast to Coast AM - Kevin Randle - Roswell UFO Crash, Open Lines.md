@@ -976,10 +976,22 @@ Oh, sure. It wouldn't be any different than some of the physicals that we go thr
 Well,
 
 [01:09:23] Caller 10:  
-And I think that the exchange of knowledge. It would seem that if they had volunteers, there would be less reports of abductions, and then you got the movies, you've got the reports that keeps the whole issue of aliens in the news. Uh huh. You'd want to keep it secret, I would think.
+And I think that the exchange of knowledge. It would seem that if they had volunteers, there would be less reports of abductions, and then you got the movies, you've got the reports that keeps the whole issue of aliens in the news.
+
+[01:09:35] Art Bell:  
+Uh huh.
+
+[01:09:35] Caller 10:  
+You'd want to keep it secret, I would think.
 
 [01:09:37] Art Bell:  
-Well, what would your what do you what? All right, all right. What do you think, Kevin?
+What do you-
+
+[01:09:38] Caller 10:  
+So what would your-
+
+[01:09:38] Art Bell:  
+What do you- what? All right, all right. What do you think, Kevin?
 
 [01:09:41] Kevin Randle:  
 I - the problem is we're forced to speculate what an alien mind would be thinking, and we just don't have a basis for that kind of a speculation.

@@ -598,10 +598,22 @@ Yeah. A few weeks ago, you had something on your program there, and I've been lo
 You mean when somebody walks by them?
 
 [00:39:45] Caller 7 (Kim):  
-Right. Uh-huh. And I was looking for an explanation.
+Right.
+
+[00:39:45] Art Bell:  
+Uh-huh.
+
+[00:39:47] Caller 7 (Kim):  
+And I was looking for an explanation.
 
 [00:39:51] Art Bell:  
-If I had one, I'd certainly give it to you. I don't know there. I mean, there are people who claim that they are, you know, they have some sort of electromagnetic influence on things near them, and that they affect the lights as they go by.
+If I had one, I'd certainly give it to you.
+
+[00:39:54] Caller 7 (Kim):  
+Oh.
+
+[00:39:54] Art Bell:  
+I don't know there. I mean, there are people who claim that they are, you know, they have some sort of electromagnetic influence on things near them, and that they affect the lights as they go by.
 
 [00:40:09] Caller 7 (Kim):  
 Oh, I didn't know, but I've searched the internet high and low for an explanation.

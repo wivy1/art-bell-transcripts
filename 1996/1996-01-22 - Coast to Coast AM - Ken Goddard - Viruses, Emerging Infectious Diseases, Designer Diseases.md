@@ -1098,25 +1098,31 @@ I see. Art, great program. Here's a fax from Scott up in Oregon, where you are a
 If they're talking about giving artificial respiration, they have mouth devices which were issued so that we can do CPR on somebody and not you know pick up virus bacteria from them. That's a real issue if you have somebody bleeding and you've got a cut. If you're in a combative situation with someone, you're taking that risk.
 
 [00:39:47] Art Bell:  
-As a general rule, Ken, is it better for a person to be isolated and not exposed to whatever's running around out there, or is it better for a person to be exposed, constantly getting colds and flu, and building in that way their immune system? Be exposed,
+As a general rule, Ken, is it better for a person to be isolated and not exposed to whatever's running around out there, or is it better for a person to be exposed, constantly getting colds and flu, and building in that way their immune system?
 
-[00:40:04] Ken Goddard:  
-No
-
-[00:40:04] Art Bell:  
-Question.
-
-[00:40:04] Ken Goddard:  
-You you want your immune system functioning fully. That is the best protection because your immune system is adaptive.
+[00:40:03] Ken Goddard:  
+Be exposed, no question. You you want your immune system functioning fully. That is the best protection because your immune system is adaptive.
 
 [00:40:12] Art Bell:  
-Because I'm out here in the desert, and I don't, you know, since I work at home now, I don't see a lot of people, and I don't get colds. I don't get flu.
+Because I'm out here in the desert, and I don't, you know, since I work at home now, I don't see a lot of people, and I don't get colds.
+
+[00:40:17] Ken Goddard:  
+Mm-hmm.
+
+[00:40:17] Art Bell:  
+I don't get flu.
 
 [00:40:18] Ken Goddard:  
 Wait to get on the airplane going to Portland.
 
 [00:40:22] Art Bell:  
-I appreciate you letting me just dropping that in there. Uh huh. You're right. I've been, but I've been on airplanes. I went to the Far East. I went to Tokyo, Bangkok, Hong Kong. Survived the trip without a cold or the flu.
+I appreciate you letting me just dropping that in there.
+
+[00:40:26] Ken Goddard:  
+Uh huh.
+
+[00:40:26] Art Bell:  
+You're right. I've been, but I've been on airplanes. I went to the Far East. I went to Tokyo, Bangkok, Hong Kong. Survived the trip without a cold or the flu.
 
 [00:40:34] Ken Goddard:  
 You may just have one heck of an immune system.
@@ -1965,25 +1971,40 @@ Rochester, New York.
 Rochester. Hi there.
 
 [01:20:38] Caller 19:  
-Hello. Hello.
+Hello.
 
-[01:20:40] Art Bell:  
+[01:20:39] Art Bell:  
+Hello!
+
+[01:20:40] Ken Goddard:  
 Hi.
 
 [01:20:40] Caller 19:  
 I'm sorry, I didn't. We lost you about an hour ago.
 
 [01:20:43] Art Bell:  
-Right. That's right. They start their morning. Go back.
+Right. That's right. They start their morning show back there.
 
 [01:20:45] Caller 19:  
-Yeah. Uh huh. But the reason I'm calling is I want to know the publisher for your book.
+Yeah.
+
+[01:20:46] Art Bell:  
+Uh huh.
+
+[01:20:46] Caller 19:  
+But the reason I'm calling is I wanted to know the publisher for your book.
 
 [01:20:51] Art Bell:  
 Oh, it's a good question, Ken. What? Who is your publisher?
 
 [01:20:54] Ken Goddard:  
-Oh, for the lat- the Tor/Forge, Tor's a science fiction publisher who has an open mind, and they decide to do the mystery thriller types. Okay. They're fun to work with.
+Oh, for the lat- the Tor/Forge, Tor's a science fiction publisher who has an open mind, and they decide to do the mystery thriller types.
+
+[01:21:06] Caller 19:  
+Okay.
+
+[01:21:06] Ken Goddard:  
+They're fun to work with.
 
 [01:21:07] Art Bell:  
 And what was the name again?
@@ -1995,16 +2016,34 @@ Prey and Wildfire are the wildlife.
 No, no, no. The publisher.
 
 [01:21:13] Ken Goddard:  
-Oh, it's Tor. Tor, T-O-R. T-O-R. Tor.
+Oh, it's Tor. Tor, T-O-R.
+
+[01:21:16] Art Bell:  
+T-O-R. Tor.
 
 [01:21:17] Caller 19:  
-All right. All right. Thank you very much.
+All right.
+
+[01:21:18] Art Bell:  
+All right?
+
+[01:21:18] Caller 19:  
+Thank you very much.
+
+[01:21:19] Ken Goddard:  
+Thank you.
 
 [01:21:19] Art Bell:  
-Thank you. Thank you. Take care. And all right, I'll give you a choice, Ken. It's really late.
+Thank you.
+
+[01:21:20] Caller 19:  
+Bye-bye.
+
+[01:21:20] Art Bell:  
+Take care. And all right, I'll give you a choice, Ken. It's really late.
 
 [01:21:25] Ken Goddard:  
-I'm starting to fade out, and I think I do owe the government four eight hours of being awake tomorrow or today.
+I'm starting to fade out, and I think I do owe the government a full eight hours of being awake tomorrow or today.
 
 [01:21:31] Art Bell:  
 I think you do too. We all want our money's worth here, so yeah. So off to work, you. Off to bed, and then off to work. And Ken, it has been a sincere pleasure having you.

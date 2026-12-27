@@ -1153,8 +1153,14 @@ Yeah, I pay enough taxes.
 [01:12:11] Art Bell:  
 Well, I don't think that's going to be the measure of it. But you work for a car company, and I think anybody works for an oil company or a car company, they'd be cool. They'd have tickets.
 
-[01:12:23] Caller 14 (Chris):  
-I hope so. Mm-hmm. A quick comment on the Kokomo hum.
+[01:12:22] Caller 14 (Chris):  
+I hope so.
+
+[01:12:23] Art Bell:  
+Mm-hmm.
+
+[01:12:24] Caller 14 (Chris):  
+A quick comment on the Kokomo hum.
 
 [01:12:26] Art Bell:  
 Yes.
@@ -1166,7 +1172,13 @@ I don't actually live in Kokomo, but I stay here frequently, and I'd heard your 
 Well, there's people moving out of Kokomo. You know, they're moving out of town because.
 
 [01:12:52] Caller 14 (Chris):  
-Oh yeah. Yeah.
+Oh yeah.
+
+[01:12:52] Art Bell:  
+So, uh-
+
+[01:12:53] Caller 14 (Chris):  
+Yeah.
 
 [01:12:53] Art Bell:  
 It's got to be something. Yeah, it's got to be something, and I presume it's it as likely as not that it's big machines digging deep. Gee, I wonder what they're digging for. Same down in New Mexico. That'd be another likely place you'd dig, right? And what do they have in Taos? They've got another big hum going on. That hum means something. Big clawing machines out there digging luxurious little golden parachute places for government people and other important people, right? West of the Rockies, you're on the air. Hello.

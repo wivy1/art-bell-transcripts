@@ -1264,13 +1264,19 @@ I know exactly what I'm going to say, and you know, I'm just going to have to ta
 Yes.
 
 [01:41:06] Caller 3 (Linda):  
-And so that validated what I was going through because I wake up and I'm on ships, and they're different ships. And-
+And so that validated what I was going through because I wake up and I'm on ships, and they're different ships. And they-
 
 [01:41:16] Albert Taylor:  
 Do you feel like you're there physically?
 
 [01:41:18] Caller 3 (Linda):  
-Oh yeah. Uh-huh. And I started that first. And for some reason, I had something telepathically come to me on how I could do that invisibly, so that I wouldn't be at risk when I was finding myself on these ships. I've only seen three UFOs, and I saw them all at once. And so, for me to continually wake up on these ships was a little, needless to say, strange and very, very scary. I'm not now, but it was. You know, I've been going through this for a very long time. Now, what has happened, and I've tried to do my own research on this, is- I'm- I'll be 52 this year. I had a hysterectomy when I was 23, and I have spent not in the last two years, but prior, almost four years giving birth to hybrids. And there are some people who have gotten some attention towards this issue, but nobody will go anywhere with it. And there's very, you know, you've got a lot of women out here. You know, there are some books that a couple I've read and I've seen one movie where they draw- drew the attention to this issue, and said how women are impregnated, and then usually they take the baby within three months.
+Oh yeah.
+
+[01:41:19] Albert Taylor:  
+Uh-huh.
+
+[01:41:19] Caller 3 (Linda):  
+And I started that first. And for some reason, I had something telepathically come to me on how I could do that invisibly, so that I wouldn't be at risk when I was finding myself on these ships. I've only seen three UFOs, and I saw them all at once. And so, for me to continually wake up on these ships was a little, needless to say, strange and very, very scary. I'm not now, but it was. You know, I've been going through this for a very long time. Now, what has happened, and I've tried to do my own research on this, is- I'm- I'll be 52 this year. I had a hysterectomy when I was 23, and I have spent not in the last two years, but prior, almost four years giving birth to hybrids. And there are some people who have gotten some attention towards this issue, but nobody will go anywhere with it. And there's very, you know, you've got a lot of women out here. You know, there are some books that a couple I've read and I've seen one movie where they draw- drew the attention to this issue, and said how women are impregnated, and then usually they take the baby within three months.
 
 [01:42:37] Art Bell:  
 If I was a psychologist, ma'am, I might suggest to you that having had a hysterectomy so early in your life, your brain may be projecting something that you need or wanted and didn't get in your life. Have you considered that?
