@@ -2110,7 +2110,7 @@ Well, NATO needs a mission.
 Well, that's true, but the treaty that we signed for NATO did not include this.
 
 [03:02:17] Art Bell:  
-Well, yeah, but either either NATO gets a mission or NATO will rot. Well, and that you know, I'm not saying I'm not justifying it. I'm simply saying that is a fact, and they know it.
+Well, yeah, but either NATO gets a mission or NATO will rot. Well, and that you know, I'm not saying I'm not justifying it. I'm simply saying that is a fact, and they know it.
 
 [03:02:29] Caller 24:  
 Well, they know it, but they're not bringing it out very well. In the when we come up with this either or position of if we don't go in, then the whole area will collapse. I keep hearing echoes of the Vietnam domino theory.

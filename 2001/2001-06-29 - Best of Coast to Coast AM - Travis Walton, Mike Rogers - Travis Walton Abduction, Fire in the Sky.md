@@ -2890,7 +2890,7 @@ Well, I actually I've tried, for instance, Stanton Friedman. I asked him specifi
 And I have to say, well, I don't know what that would be, Mike, because you know it only happened to the trees right where the exactly close to where the trees were sampled
 
 [03:02:50] Mike Rogers:  
-Back in in the in the thickets where the trees had actually been thinned. That's another thing. See, if this was natural in any way, it would either either occur because of the logging, which means that it would the growth rings would be wider for three to four years prior to 1975 when that logging actually occurred. Not in 1975.
+Back in in the in the thickets where the trees had actually been thinned. That's another thing. See, if this was natural in any way, it would either occur because of the logging, which means that it would the growth rings would be wider for three to four years prior to 1975 when that logging actually occurred. Not in 1975.
 
 You know, but they were never thinned. These trees in this opening were never thinned. There, you know, there's no there was no stumps there to show that anything had been cut from away from it. There's no way that that they could have gotten any extra water drain off from the areas that were thinned because these trees were almost exactly on top of the ridge, and there's just no explanation for it.
 

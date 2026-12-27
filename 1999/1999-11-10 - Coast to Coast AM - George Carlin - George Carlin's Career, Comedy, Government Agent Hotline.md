@@ -898,7 +898,7 @@ Well,
 We've got a really big problem.
 
 [01:13:35] Caller 8 (Larry):  
-Right, but I think that from what I got from your news report, they were talking about strictly the 911 P.S.A.P.s, the public, you know, safety answering positions. And you're right. If you hit that little button to transfer to a secondary agency, usually it goes on 911 first, which is you know radio control lines, and then if it doesn't do it, it dials a seven-digit number. Now, granted, if that fails, as you know, you use ingenuity. You simply simply pass the call, you know, through other means, relaying it yourself without having to.
+Right, but I think that from what I got from your news report, they were talking about strictly the 911 P.S.A.P.s, the public, you know, safety answering positions. And you're right. If you hit that little button to transfer to a secondary agency, usually it goes on 911 first, which is you know radio control lines, and then if it doesn't do it, it dials a seven-digit number. Now, granted, if that fails, as you know, you use ingenuity. You simply pass the call, you know, through other means, relaying it yourself without having to.
 
 [01:14:08] Art Bell:  
 Yeah, but there would be a potential gigantic logjam. Now, the only thing I was saying, the only thing I was saying is for the president to say that our savings and our safety are taken care of, and then while his own committee is saying half, 50% are not compliant.

@@ -622,7 +622,7 @@ Oh, Art, I couldn't tell. I read so many things, you know, that go through me, a
 Yeah, and I have a feeling that you cherry pick and kind of assign this twisted science to meet up with your thoughts about human perversion.
 
 [00:38:52] Caller 5:  
-Well, no, I take things and kind of hang them in a room and say, well, maybe, and I'll just kind of wait till something else comes along, and then I'll either either put it with it if it's you know kind of still iffy, but you know sooner or later something proves it out and it all fits together.
+Well, no, I take things and kind of hang them in a room and say, well, maybe, and I'll just kind of wait till something else comes along, and then I'll either put it with it if it's you know kind of still iffy, but you know sooner or later something proves it out and it all fits together.
 
 [00:39:06] Art Bell:  
 All right, sir, we'll have to hold it there. Thank you very much for your call. Absolutely unbelievable, and that goes a long way toward explaining to you. And I tell you, I appreciate your honesty. I do in coming on here and saying that I appreciate your honesty, but you sir are part of the problem, a serious serious part of the problem.

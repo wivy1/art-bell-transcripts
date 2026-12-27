@@ -1251,7 +1251,7 @@ I understand.
 I do enjoy your shows.
 
 [01:48:11] Art Bell:  
-Okay, well then maybe maybe one night we'll plan ahead and on a Friday night, Saturday morning you can go get a nap on Friday and we'll do a show.
+Okay, well then maybe one night we'll plan ahead and on a Friday night, Saturday morning you can go get a nap on Friday and we'll do a show.
 
 [01:48:20] John Rhodes:  
 I think that could be possible.

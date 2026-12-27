@@ -455,7 +455,7 @@ Back about 12 years ago, I, me and my dad and a close family friend of ours were
 Not really. I mean, I've talked about the subject a great deal and seen a couple. That's about it.
 
 [00:35:45] Caller 6 (Eric):  
-Well, maybe maybe you can shed a little light on this. We was traveling up the Bull River Valley up Highway 56, heading back up to Troy, and now you've got to understand there weren't nobody on this highway.
+Well, maybe you can shed a little light on this. We was traveling up the Bull River Valley up Highway 56, heading back up to Troy, and now you've got to understand there weren't nobody on this highway.
 
 [00:35:56] Art Bell:  
 There weren't nobody.

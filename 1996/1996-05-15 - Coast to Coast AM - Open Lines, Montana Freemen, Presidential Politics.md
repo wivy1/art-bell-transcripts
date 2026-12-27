@@ -1825,7 +1825,7 @@ But since the FBI, my second point is that since FBI are listening, I think the 
 Go on. Yeah, I really had thought of the same thing, and I recommended the same thing in Waco that you literally make it a prison, roll the barbed wire around as you suggest, and wait them out. You wouldn't need a big crew; it wouldn't cost the taxpayers a lot of money. You just wait them out. They're going to run out of food. They're going to run out of willpower. They're going to run out of, as no cable TV, no telephone, no electricity, probably no water. You need electricity to pump water, so you know there's a lot of ways this could be done. I don't know what they're doing. Probably they are doing a lot of that, but you're right. I mean, put a big fence around the place and say that's it. House arrest.
 
 [01:55:10] Caller 31:  
-No one will get injured, and we don't even even have to starve them out. You know, why put them in a federal prison? We got a that's cram full anyway, and
+No one will get injured, and we don't even have to starve them out. You know, why put them in a federal prison? We got a that's cram full anyway, and
 
 [01:55:18] Art Bell:  
 And well, now look, it may get to that. What you're trying to do is get them to come out and face the charges that they legitimately must face, and eventually, under you know the kind of circumstance you described, they would come out.

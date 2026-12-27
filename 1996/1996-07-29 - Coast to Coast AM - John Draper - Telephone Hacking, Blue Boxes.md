@@ -4921,7 +4921,7 @@ Yeah, if you read the book Takedown. `www.takedown.com`, by the way, is the webs
 So, in other words, you you can actually convince.
 
 [02:56:39] John Draper:  
-Mitnick was able to actually contact, according to the book, anyway. Mitnick was actually able to contact contact the phone company's switching office and actually actually got a tap removed from his line and actually put on the FBI line.
+Mitnick was able to actually contact, according to the book, anyway. Mitnick was actually able to contact contact the phone company's switching office and actually got a tap removed from his line and actually put on the FBI line.
 
 [02:56:55] Art Bell:  
 Ha ha ha ha ha. Does that answer your question?

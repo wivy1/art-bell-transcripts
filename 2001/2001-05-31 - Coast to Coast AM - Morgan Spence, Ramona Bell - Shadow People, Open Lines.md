@@ -2537,7 +2537,7 @@ Yes, I think it has. I think you know, we—I don't want to compare it to the Ru
 Yes.
 
 [03:14:00] Caller 16 (Marius):  
-Even you know, even even as schoolchildren, we didn't understand what we were being taught. But this is the way things happened in this country. Whether you were black or white, you just shut your mouth because things, you know, could be dangerous.
+Even you know, even as schoolchildren, we didn't understand what we were being taught. But this is the way things happened in this country. Whether you were black or white, you just shut your mouth because things, you know, could be dangerous.
 
 [03:14:13] Art Bell:  
 Yes.

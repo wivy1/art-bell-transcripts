@@ -2261,7 +2261,7 @@ Okay, first, what we always tell children to do when they're young is don't go t
 Of course.
 
 [02:39:05] Caller 8 (Clayton):  
-And then the second, children, you know, usually usually have a lot of energy. So maybe the residual energy from.
+And then the second, children, you know, usually have a lot of energy. So maybe the residual energy from.
 
 [02:39:15] Art Bell:  
 Children do have a lot of energy, but I don't understand how the first part relates.

@@ -1537,7 +1537,7 @@ Actually, I believe you probably read the book.
 The Turner Diaries.
 
 [01:29:16] Caller 13:  
-Yes. Yeah, which is, I mean, even even in a editorial sense, it's very badly written. You know, it's nothing spectacular. I mean, if you want to talk about something like the CNN expose, which was done last week on the book, are you familiar with that?
+Yes. Yeah, which is, I mean, even in a editorial sense, it's very badly written. You know, it's nothing spectacular. I mean, if you want to talk about something like the CNN expose, which was done last week on the book, are you familiar with that?
 
 [01:29:34] Art Bell:  
 Patriots and Profits.

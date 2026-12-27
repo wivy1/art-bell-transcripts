@@ -334,7 +334,7 @@ That that is what we're facing now. I'm well aware of our Bill of Rights. I'm ve
 Right?
 
 [01:08:37] Art Bell:  
-We also for a period of time during the war gave away or were stripped of however however you want to think of it those rights, and they were returned.
+We also for a period of time during the war gave away or were stripped of however you want to think of it those rights, and they were returned.
 
 [01:08:50] Nicholas J. Begich:  
 Right

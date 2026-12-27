@@ -943,7 +943,7 @@ Right. At which point they go ahead and take the egg, and there's something that
 Well, why is that unusual to contemplate? I mean, after all, normally all of this begins to take place with that thing we call sex, right? And so maybe there's some aspect of the actual act of sex that goes well in the way that a mother feeding a child goes well. I mean, some part of it that's important.
 
 [01:42:55] David Jacobs:  
-That's right. Yeah, it either either facilitates it through the normal changes that take place, or else it facilitates release of eggs.
+That's right. Yeah, it either facilitates it through the normal changes that take place, or else it facilitates release of eggs.
 
 [01:43:03] Art Bell:  
 Plus, you'd have to admit it would take the edge off an abduction.

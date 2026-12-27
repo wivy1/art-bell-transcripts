@@ -884,7 +884,7 @@ I haven't heard of that that plan itself. I mean that's a it's a monstrous proje
 Well, as you pointed out, Dale, no matter what you've got, if it's a fence or if it's a waterway or whatever, you still need boots on the ground.
 
 [02:10:31] Dale Brown:  
-Absolutely, absolutely. You can have the greatest sensors in Edge of Battle. I describe the sensors that we have right now and the sensors that we will have available in the next two to five years or so that that are just mind boggling. But you can have the greatest sensors in the world. You to when those sensors actually actually pick up somebody, you need to have somebody that will apprehend the people that the sensors have detected, and that means boots on the ground. The only to the only effective border security method that that has been proven over the years is actual physical presence on the border.
+Absolutely, absolutely. You can have the greatest sensors in Edge of Battle. I describe the sensors that we have right now and the sensors that we will have available in the next two to five years or so that that are just mind boggling. But you can have the greatest sensors in the world. You to when those sensors actually pick up somebody, you need to have somebody that will apprehend the people that the sensors have detected, and that means boots on the ground. The only to the only effective border security method that that has been proven over the years is actual physical presence on the border.
 
 [02:11:19] Art Bell:  
 All right, Bob in California, west of the Rockies. You're on with Dale Brown. Hi,

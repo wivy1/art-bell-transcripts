@@ -1019,7 +1019,7 @@ Okay, well, here's what I'm not understanding. You say we can calibrate.
 So you can calibrate that, but it only works near a near something that you know what the shape ought to be, and that's like a bright star that you know ought to be a pinpoint of light. And currently, the technology hasn't managed to make anything more than an image that's very small and just around a bright star. So there's no way to survey the whole night sky like this, at least not very effectively, because you'd have to do a very, very small patch of sky at a time.
 
 [01:42:36] Art Bell:  
-Well, once once we have calibrated for a star, then I would presume things that are equidistant from it remain calibrated, yes?
+Well, once we have calibrated for a star, then I would presume things that are equidistant from it remain calibrated, yes?
 
 [01:42:45] Richard Massey:  
 Well, unfortunately, that's the problem. That the turbulence in the atmosphere varies a lot over time. During the course of the night, there'll be different layers of air, and even you'll probably have to turn the telescope to point in slightly different directions and look through different bits of atmosphere. And so, it all varies over time, and that's the bit that is the other problem.

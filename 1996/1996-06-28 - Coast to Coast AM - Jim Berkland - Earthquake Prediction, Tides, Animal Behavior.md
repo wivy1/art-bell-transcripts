@@ -2541,7 +2541,7 @@ Go right ahead.
 Oh, great. A couple of weeks ago, there was an article in the newspaper here about a fairly sizable fault that I wasn't aware existed, but it said that it was packed with sand. I think that's about what they said. At great depth, so that it would never be a problem. Does that make sense to you?
 
 [02:28:34] Jim Berkland:  
-No, no. No, it doesn't. Faults generally generally get gouged along them, which is the clay, because of the movement. It just grinds up whatever rocks in the way, and it's usually impervious to fluids, and so it forms a groundwater barrier. And if it's on the side of a hill, there'll be a spring on the upper portion, or at least a shallower water table. But packed with sand, that's something. I'm not quite sure what they're talking about.
+No, no. No, it doesn't. Faults generally get gouged along them, which is the clay, because of the movement. It just grinds up whatever rocks in the way, and it's usually impervious to fluids, and so it forms a groundwater barrier. And if it's on the side of a hill, there'll be a spring on the upper portion, or at least a shallower water table. But packed with sand, that's something. I'm not quite sure what they're talking about.
 
 [02:29:03] Caller 15:  
 Right. But

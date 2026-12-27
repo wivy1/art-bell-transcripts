@@ -772,7 +772,7 @@ I just wanted to confess that. I promise not to do it again.
 Well, that's good. You know, eventually, I'm pretty good with voices, so I would have caught you eventually.
 
 [01:17:43] Caller 11 (Kevin):  
-Yeah, well, I have a goofy little laugh that sometimes sometimes squeezes out of me that you might recognize. But
+Yeah, well, I have a goofy little laugh that sometimes squeezes out of me that you might recognize. But
 
 [01:17:50] Art Bell:  
 Confession is good for the soul.

@@ -2036,7 +2036,7 @@ Okay.
 And could I conceivably take a field with me? And I guess what I'm asking is, is there any way you can conceive in the future that a human being could move from whatever year they're in now to several years or many years in the future and keep a stable field with them, keeping them there?
 
 [01:51:39] David Anderson:  
-Oh well, the answer is once you're there, you're there. Okay. In the case of the field, once once once you if you were inside, if you were inside theoretically, if you're inside our time warp field, and we slowed the time rate so that only two days would pass while three years passed outside.
+Oh well, the answer is once you're there, you're there. Okay. In the case of the field, once you if you were inside, if you were inside theoretically, if you're inside our time warp field, and we slowed the time rate so that only two days would pass while three years passed outside.
 
 [01:51:57] Art Bell:  
 Yes.

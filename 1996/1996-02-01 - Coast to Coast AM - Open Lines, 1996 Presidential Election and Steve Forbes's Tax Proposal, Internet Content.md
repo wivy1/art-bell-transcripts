@@ -3418,7 +3418,7 @@ No, no, you don't know, and I was calling you to tell you this because I've hear
 You think he's a graduate of the class of '70 or something?
 
 [02:41:56] Caller 34 (Ernie):  
-Well, I would bet money. He's probably probably taking this class, so and I thought of that, you know, and I it was just a few days ago. You might want to call him and get this guy's name or something. But
+Well, I would bet money. He's probably taking this class, so and I thought of that, you know, and I it was just a few days ago. You might want to call him and get this guy's name or something. But
 
 [02:42:06] Art Bell:  
 That's funny. He actually. How did Mohan treat him?

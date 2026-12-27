@@ -7010,7 +7010,7 @@ Yes, I would. And I predict that the stock market is going to take a big rise.
 How how big?
 
 [06:17:09] Caller 59 (Ron):  
-I think it's going to go through the roof. I think it's going to be fantastic this year, especially especially since the Y2K thing didn't turn out to be as bad as everybody thought.
+I think it's going to go through the roof. I think it's going to be fantastic this year, especially since the Y2K thing didn't turn out to be as bad as everybody thought.
 
 [06:17:22] Art Bell:  
 I think you're making a really, really good point.

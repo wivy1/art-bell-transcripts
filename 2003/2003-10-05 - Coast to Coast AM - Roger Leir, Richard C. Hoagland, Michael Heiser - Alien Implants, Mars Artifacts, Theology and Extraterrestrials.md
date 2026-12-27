@@ -1613,7 +1613,7 @@ Right. Well, here, here, like I've always come on the show and called myself the
 Me too.
 
 [01:34:50] Michael Heiser:  
-Okay. But I think it's because again, I said how it's packaged, and let's divide that into points A and B. Part of the problem with the need for packaging, even even bringing that up, is that people, in my estimation, have a superficial knowledge. Religious people have a superficial knowledge of theology and the Bible. I mean, they don't really read very far into it and actually think very broadly,
+Okay. But I think it's because again, I said how it's packaged, and let's divide that into points A and B. Part of the problem with the need for packaging, even bringing that up, is that people, in my estimation, have a superficial knowledge. Religious people have a superficial knowledge of theology and the Bible. I mean, they don't really read very far into it and actually think very broadly,
 
 [01:35:15] Art Bell:  
 But we're not talking about how well you wish they were educated. We have to talk about what they do know,

@@ -1963,7 +1963,7 @@ yeah, and it's splotchy right around the equator. It shifts, and it does. You kn
 Well, one of the most popular theories now is that the magnetic field essentially goes to zero, and that there is then some sort of sun flare, and I think you would agree that with no magnetic field, a flare or a ejecta could have some pretty serious consequences for us.
 
 [02:11:39] Caller 3:  
-It could, if there wasn't a great deal of atmosphere in between us, in between us, even even though a solar flare is immensely powerful, it would have a hard time doing a great deal of damage.
+It could, if there wasn't a great deal of atmosphere in between us, in between us, even though a solar flare is immensely powerful, it would have a hard time doing a great deal of damage.
 
 [02:11:53] Art Bell:  
 Sir, have you heard the recent reports of the large ejecta that we've had that have, according to scientists, been depressing our atmosphere?

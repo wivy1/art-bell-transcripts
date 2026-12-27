@@ -1260,7 +1260,7 @@ Jim, Jim from New Jersey, WABC.
 Yes, sir.
 
 [02:12:47] Caller 17 (Jim):  
-I think that possibly either either us or somebody else might have lost a nuclear sub that might have melted down somewhere under the ice cap and is possibly boiling underneath the deep sea.
+I think that possibly either us or somebody else might have lost a nuclear sub that might have melted down somewhere under the ice cap and is possibly boiling underneath the deep sea.
 
 [02:13:06] Art Bell:  
 You mean up north?

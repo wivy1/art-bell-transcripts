@@ -350,7 +350,7 @@ But once I decided to do this, I had said my prayers and I told the Lord that Su
 I understand.
 
 [00:34:45] Caller 6:  
-And I went to bed, and later later on that night, I have no idea what time it was. My door was open; it was always open. My parents' door is closed because they don't want, you know, the storm to wake us up.
+And I went to bed, and later on that night, I have no idea what time it was. My door was open; it was always open. My parents' door is closed because they don't want, you know, the storm to wake us up.
 
 [00:35:03] Art Bell:  
 Yes.

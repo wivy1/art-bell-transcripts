@@ -584,7 +584,7 @@ Something heavy. Yeah, I've had an encounter. I've been on the ships. I have don
 That's true, and
 
 [01:05:27] Robert Ghost Wolf:  
-And yet yet there was hardly any mention of it at all. Except for a few seconds here and there, and probably only on the Art Bell show.
+And yet there was hardly any mention of it at all. Except for a few seconds here and there, and probably only on the Art Bell show.
 
 [01:05:32] Art Bell:  
 Well, as a matter of fact, Robert, it's ongoing. People are still seeing these craft in Mexico City, and it goes on so frequently, it's not even reported on anymore. It just goes on and on and on. And I'm told the people in Mexico City are so used to seeing these craft now that it's just nothing special to them.

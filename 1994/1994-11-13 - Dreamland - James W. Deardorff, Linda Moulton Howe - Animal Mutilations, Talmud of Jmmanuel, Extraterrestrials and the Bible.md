@@ -227,7 +227,7 @@ How did you, Jim? How did you come upon this document? How did you get it?
 Well, it's part of the Meier case literature documents. He has all these contact notes. He has some channelings too that were given to him, and this document, like it says, like you mentioned, he discovered in 1963 with the help of a priest in Jerusalem who befriended him, whom he befriended.
 
 [00:22:29] Art Bell:  
-No, maybe maybe we better give a little bit of background on the Meyer case. Can you give the audience, not all of them certainly, are familiar with the Billy Meier case, an outline of how Billy Meier got all of this or what happened to Billy Meier?
+No, maybe we better give a little bit of background on the Meyer case. Can you give the audience, not all of them certainly, are familiar with the Billy Meier case, an outline of how Billy Meier got all of this or what happened to Billy Meier?
 
 [00:22:43] James W. Deardorff:  
 Yeah, he's a contactee way back from the age of five, which takes him back into the early '40s. And his contactors first told him, or eventually told him, they were from the Pleiades. And one of his contactors, a woman named Asket, took him all around the Middle East and encouraged him to partake and study all the various religions right at their roots as best he could. And it was in 1963 when he was doing that in Middle East, that he came across this document that's buried in this cave near Jerusalem.

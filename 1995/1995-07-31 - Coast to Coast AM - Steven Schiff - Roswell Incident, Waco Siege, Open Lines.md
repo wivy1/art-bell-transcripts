@@ -418,7 +418,7 @@ I have no way of resolving it. I mean, all I can do is put out there what the mi
 
 But you know, I'm part of the government too, and that's one reason I got into this. As we talked about earlier, I decided that people have a right to information from their government. No one, no one has the right to arbitrarily sit there and decide if the subject matter is important enough within the government. Will we bother ourselves to provide the information?
 
-And I think, to great extent, that was what the military did when they just passed me off to the National Archives when I originally originally went into this. And my view is, I'm trying to get out everything I can.
+And I think, to great extent, that was what the military did when they just passed me off to the National Archives when I originally went into this. And my view is, I'm trying to get out everything I can.
 
 [00:32:16] Art Bell:  
 And we appreciate that certainly, but you name the subject: Whitewater, the Nixon years, even now with Waco, and a million others. Things, gee whiz, blank video tapes, blank audio tapes. Rose Mary Woods wasn't old enough to have had anything to do with Roswell, but I mean, it's just three out of four Americans just don't trust and believe the government, and should they?

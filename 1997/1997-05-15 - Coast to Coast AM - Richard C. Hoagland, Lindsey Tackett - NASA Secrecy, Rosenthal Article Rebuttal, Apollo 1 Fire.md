@@ -1848,7 +1848,7 @@ Well, like with Heaven's Gate, like with the assassination of President Kennedy,
 Well, if people want to know,
 
 [02:30:20] Art Bell:  
-And even even if McVeigh is convicted, there are going to be people like yourself asking these questions for generations to come.
+And even if McVeigh is convicted, there are going to be people like yourself asking these questions for generations to come.
 
 [02:30:29] Richard C. Hoagland:  
 Well, I hope that we could short circuit that time factor. The point I'm trying to make. I

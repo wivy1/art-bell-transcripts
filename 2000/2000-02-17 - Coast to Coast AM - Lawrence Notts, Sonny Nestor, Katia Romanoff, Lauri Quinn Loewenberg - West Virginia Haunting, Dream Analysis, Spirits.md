@@ -728,7 +728,7 @@ Every night. Well, recently, I think last week it skipped one night, and and may
 Probably doesn't make much difference to you because you've got to assume it's there if it's there every other night.
 
 [00:37:27] Lawrence Notts:  
-Yeah. So even even when don't get to shake in the bed, that thing can actually read your thoughts. Now the Bible says, guard well your thoughts, because even your thoughts are heard in heaven. So I thought that was a little bit extreme, but that thing I can think of. If I'm laying in the bed and I want to know if it's around, my first lay down or something, but still there. All I have to do is just think, monkey. Don't you shake the bed, and that bed will start up and down. I don't have to say nothing. All I have to do is just think it, and that thing can hear your thoughts just like if they was just as if he was talking out loud.
+Yeah. So even when don't get to shake in the bed, that thing can actually read your thoughts. Now the Bible says, guard well your thoughts, because even your thoughts are heard in heaven. So I thought that was a little bit extreme, but that thing I can think of. If I'm laying in the bed and I want to know if it's around, my first lay down or something, but still there. All I have to do is just think, monkey. Don't you shake the bed, and that bed will start up and down. I don't have to say nothing. All I have to do is just think it, and that thing can hear your thoughts just like if they was just as if he was talking out loud.
 
 [00:38:07] Art Bell:  
 Lawrence, this is an important question. Have you given any consideration to whether this entity might just. I'm just asking this, Lawrence. Might be you.

@@ -880,7 +880,7 @@ We have to discover the frame of reference first, the bandwidth, if you will. Pe
 A di a dial wait a dilation of time.
 
 [01:37:28] Edward A. Dames:  
-That time either either speeds up or slows down, and if it does, we have we don't have in our experiential database in our thesaurus this kind of an experience, so we can't as technical remote viewers cope with the data. We're not able to put it into useful terms in terms of words and sketches. What are you seeing? Well, how do you translate Something That you've never experienced before, directly or indirectly, into words and sketches?
+That time either speeds up or slows down, and if it does, we have we don't have in our experiential database in our thesaurus this kind of an experience, so we can't as technical remote viewers cope with the data. We're not able to put it into useful terms in terms of words and sketches. What are you seeing? Well, how do you translate Something That you've never experienced before, directly or indirectly, into words and sketches?
 
 [01:37:58] Art Bell:  
 You can't,

@@ -2358,7 +2358,7 @@ Oh, you mean that civilization would be, destroyed by knowledge of a superior al
 Yeah. Well, I just want to say, first of all, things almost 40 years old. Things have changed a little bit. Not only would a flying saucer have to land, or. CNN would have to cover it in full, and you know there'd have to be a lot of covers for people to believe it as well.
 
 [02:19:39] Art Bell:  
-That's probably true. And even even then, look, sir, CNN, well, it wasn't around then. All the networks covered man's going to the moon. Remember that?
+That's probably true. And even then, look, sir, CNN, well, it wasn't around then. All the networks covered man's going to the moon. Remember that?
 
 [02:19:49] Caller 30 (John):  
 Well, I didn't show it all.
