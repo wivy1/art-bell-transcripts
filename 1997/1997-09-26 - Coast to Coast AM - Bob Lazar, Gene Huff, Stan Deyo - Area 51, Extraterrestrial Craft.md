@@ -1163,16 +1163,22 @@ No, not large at all. Odd looking thing has a bottom plate and then half of a sp
 What does that suggest or tell us about the nature of gravity?
 
 [02:05:08] Bob Lazar:  
-Well, actually, you have to look and see what we really know about gravity, and you know, we really, as it turns out, don't know anything about gravity. As people have said, we can certainly measure its forces or measure its effect on things. Right. But really, to this date, there is no, and a lot of people don't know this, that there is there's truly no conclusive evidence at the present time that gravitational waves have ever been detected in a laboratory. Now, there have been several gravitational wave detectors built, and you can assume that they're detecting gravitational waves, but they can also be detecting many other energies of or fluxes of energies from who knows where, and so it's something we can hardly measure, something we certainly know the existence of, but we know very, very little about it. It's essentially a big hole, a black hole, if you will, in physics as we know it.
+Well, actually, you have to look and see what we really know about gravity, and you know, we really, as it turns out, don't know anything about gravity. As people have said, we can certainly measure its forces or measure its effect on things.
+
+[02:05:28] Art Bell:  
+Right.
+
+[02:05:30] Bob Lazar:  
+But really, to this date, there is no, and a lot of people don't know this, that there is there's truly no conclusive evidence at the present time that gravitational waves have ever been detected in a laboratory. Now, there have been several gravitational wave detectors built, and you can assume that they're detecting gravitational waves, but they can also be detecting many other energies of or fluxes of energies from who knows where, and so it's something we can hardly measure, something we certainly know the existence of, but we know very, very little about it. It's essentially a big hole, a black hole, if you will, in physics as we know it.
 
 [02:06:22] Art Bell:  
 Actually, the physicists that I've talked to are not altogether certain whether it's a push or a pull, and the one
 
 [02:06:31] Bob Lazar:  
-I think are pretty sure it's a pull. But in physics today, it physics itself is so fluid, yet so many people, either true physicists or armchair physicists or you know, scientists, whoever you run into, really stand their ground on theories. And yet, you know, most people tend to forget that these are just theories. You know, they are not. You know, these are not facts. This is a topic we know very, very little about. And as I said some time ago, we or the prominent theory was that there were gravitons, alleged subatomic particles that actually, you know, accounted for the force of gravity. However, people that do bring that up really don't know much about that theory either, because there was never an actual particle called a graviton. The whole concept behind a graviton was that because I'm trying to think how to put this in layman's terms, they basically wanted to quantify gravity. Maybe I shouldn't get into this.
+I think are pretty sure it's a pull. But in physics today, it physics itself is so fluid, yet so many people, either true physicists or armchair physicists or you know, scientists, whoever you run into, really stand their ground on theories. And yet, you know, most people tend to forget that these are just theories. You know, they are not. You know, these are not facts. This is a topic we know very, very little about. And as I said some time ago, we or the prominent theory was that there were gravitons, alleged subatomic particles that actually, you know, accounted for the force of gravity. However, people that do bring that up really don't know much about that theory either, because there was never an actual particle called a graviton. The whole concept behind a graviton was that because I'm trying to think how to put this in layman's terms, they basically wanted to quantify gravity. Maybe I shouldn't get into this yet.
 
 [02:07:52] Art Bell:  
-Right, you're looking at this thing. When you see it, do you know what it is?
+All right, you're looking at this thing. When you see it, do you know what it is?
 
 [02:07:57] Bob Lazar:  
 What are we talking about?
@@ -1187,13 +1193,13 @@ I've already lost my
 Okay.
 
 [02:08:01] Bob Lazar:  
-We're looking at the amplifier.
+We're looking at the amplifier itself.
 
 [02:08:03] Art Bell:  
-That's right.
+That's right. That's right.
 
 [02:08:03] Bob Lazar:  
-That's right. Okay. Well, we'll save the technical discussion for later. Then. No, basically, I have no idea what I'm looking at.
+Okay. Well, we'll save the technical discussion for later. Then. No, basically, I have no idea what I'm looking at.
 
 [02:08:11] Art Bell:  
 Okay.
@@ -1322,22 +1328,34 @@ Well, or minimal amounts.
 Very so minimal,
 
 [02:13:37] Bob Lazar:  
-Aside from the fluid.
+Aside from the fluid-
 
 [02:13:38] Art Bell:  
 Sure.
 
 [02:13:39] Bob Lazar:  
-Center, Galileo.
+Center golf balls.
 
 [02:13:40] Art Bell:  
 Oh, that's right. They are fluid centers, aren't they?
 
 [02:13:42] Bob Lazar:  
-But in either case, this was a quite a impressive demonstration, just in the fact that this is producing a you know gravitational omnidirectional gravitational field around the unit. It was later connected up to the emitter and the amplifier, and where the gravitational beam out of the emitter can be focused. This again was extremely impressive. The gravitational wave or waves coming out of the emitter were focused into a small point and produced a little black dot in the air, hovering in the air. Really? Now, this is not to say it was a black hole, but what it was showing me was that it could bend light. Now, the only thing that can bend light is gravity. You know, it's that's right. The only a lot of people say, well, light can be bent on and so forth. Usually, that's diffracted or refracted, but where you can only bend light is with gravitational waves. So, to me, again, this was another impressive demonstration.
+But in either case, this was a quite a impressive demonstration, just in the fact that this is producing a you know gravitational omnidirectional gravitational field around the unit. It was later connected up to the emitter and the amplifier, and where the gravitational beam out of the emitter can be focused. This again was extremely impressive. The gravitational wave or waves coming out of the emitter were focused into a small point and produced a little black dot in the air, hovering in the air.
+
+[02:14:30] Art Bell:  
+Really?
+
+[02:14:31] Bob Lazar:  
+Now, this is not to say it was a black hole, but what it was showing me was that it could bend light. Now, the only thing that can bend light is gravity. You know, it's-
+
+[02:14:45] Art Bell:  
+That's right.
+
+[02:14:46] Bob Lazar:  
+The only- A lot of people say, well, light can be bent, so on and so forth. Usually, that's diffracted or refracted, but where you can only bend light is with gravitational waves. So, to me, again, this was another impressive demonstration.
 
 [02:15:00] Art Bell:  
-Really was a kind of a black hole.
+But it really was a kind of a black hole.
 
 [02:15:02] Bob Lazar:  
 Well,
@@ -1352,7 +1370,25 @@ Well, a black hole, you know, by definition itself would be the source of the gr
 Sure, but the theory is the same, isn't it? In other words, you saw the blackness because of the intense focus of the.
 
 [02:15:30] Bob Lazar:  
-Right, where light. Wasn't escape. Yeah. Yeah, essentially true. Still, an extremely impressive demonstration to me. Oh yes. So basically, those were the well. They were. We did get to essentially fool around with it a little more. But he was updating me with basically what had been learned in the time that they had the craft there. He wasn't really specific on how long the craft was there. It was very elusive on many of the questions. That I.
+Right, where light-
+
+[02:15:33] Art Bell:  
+Was-
+
+[02:15:33] Bob Lazar:  
+Couldn't escape.
+
+[02:15:34] Art Bell:  
+Yeah.
+
+[02:15:34] Bob Lazar:  
+Yeah, essentially true. Still, an extremely impressive demonstration to me.
+
+[02:15:40] Art Bell:  
+Oh yes.
+
+[02:15:42] Bob Lazar:  
+So basically, those were the- Well, there were- We did get to essentially fool around with it a little more. But he was updating me with basically what had been learned in the time that they had the craft there. He wasn't really specific on how long the craft was there. It was very elusive on many of the questions that I presented to him.
 
 [02:16:07] Art Bell:  
 How many did you? Yeah, that's something I want to touch on. You must have had a million questions by then.
@@ -1535,7 +1571,7 @@ Ah,
 The gravity amplifiers are all brought up to power, and they're focused on a single point. This point now becomes an area of intense gravitational distortion, many, many times more than what we were talking about before. And this is where the true warp drive comes into effect. This is where you actually then you begin to distort space and time, and instead of the craft actually flying, you're basically distorting the fabric of space around the craft and move without actually traveling. You're not moving.
 
 [02:40:35] Art Bell:  
-So if I'm visualizing this correctly, it's kind of like the other mode, except far more intense, and you're constantly moving toward this warp or with this warp. I don't know which way to think.
+So if I'm visualizing this correctly, it's kind of like the other mode, except far more intense, and you're constantly moving toward this warp or with this warp. I don't know which way to think about it.
 
 [02:40:46] Bob Lazar:  
 Well, you actually become part of the other space. It's a pretty wild concept, but something that really isn't unknown to us. As I've stated before, you know, to most people, this sounds like wild science fiction. However, we know most of these things are possible. We know, for example, as I stated in that tape, that we can see stars that are behind the sun, and the reason for that is the intense gravitational field of the sun bends not just light, but it bends space around the sun, and we can see some things behind it. We know that not just we know space, gravity, and time are all interrelated. We know this for a fact. We know that around areas of intense gravitational field, time essentially slows down. I mean, it's certainly been theorized that if one was to orbit a black hole, an area of tremendous gravitational distortion of gravity, well, for instance, that time would virtually stop.
@@ -1784,7 +1820,13 @@ Right. Well, especially in Las Vegas. So I at least wanted to get what was going
 Also, Art, at this point, when he was trying to show those around him what was going on, is when he took people like me and his wife and John Lear out to the BLM land outside of Area 51, and we actually saw one of the discs tested in the sky. Now, Bob did this after he told us the story. After he was in trouble and in fear for his life, he told those around him the story. And obviously, we were a little apprehensive when a friend said, "You know, we thought he was just working in you know some project for the government. None of us really cared what he was doing, and you know, so he wanted to prove that, not that we thought he was lying, but it's still an outrageous story to tell your wife and friends and say, oh, by the way, I'm working on flying saucers.
 
 [03:03:10] Art Bell:  
-Sure, and John has told me the story of the trip up to Area 51, and there is video to support your claim as well. Right, right. Plenty of video. Now they didn't let you go though, because in 1990, and a lot of people used this Bob to try to discredit you. You had to plead guilty to a pandering charge related to the apparent operation of an illegal brothel in Las Vegas. Now, a pandering charge-that's very serious.
+Sure, and John has told me the story of the trip up to Area 51, and there is video to support your claim as well. Right, right. Plenty of video. Now they didn't let you go though, because in 1990, and a lot of people used this Bob to try to discredit you. You had to plead guilty to a pandering charge related to the apparent operation of an illegal brothel in Las Vegas.
+
+[03:03:34] Bob Lazar:  
+Mm-hmm.
+
+[03:03:35] Art Bell:  
+Now, a pandering charge-that's very serious.
 
 [03:03:38] Bob Lazar:  
 Actually, I got to pick the charge.
@@ -1793,7 +1835,13 @@ Actually, I got to pick the charge.
 Oh, you got to pick it.
 
 [03:03:41] Bob Lazar:  
-Yeah, I got to pick the charge from three of them.
+Yeah, I got to pick-
+
+[03:03:42] Art Bell:  
+Did you now?
+
+[03:03:43] Bob Lazar:  
+The charge from three of them.
 
 [03:03:44] Art Bell:  
 Now my understanding is a little vague, but I think all you did was some computer work, isn't that right?
