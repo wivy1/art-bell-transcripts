@@ -1823,19 +1823,31 @@ Oh, no question about it. Right. Absolutely. We remember the premise of the Gong
 So every now and then they surprised you?
 
 [01:54:31] Chuck Barris:  
-Yeah but we never fixed an act I mean we took the act as it came and we said this is so bad it's got to get gonged you know and we had a rule that they could only play they could play for 45 seconds before they could get gonged. That's where the other show does 30 seconds.
+Yeah, but we never fixed an act. I mean, we took the act as it came and we said, "This is so bad, it's got to get gonged." And, you know, and we had a rule that they could only play- they could play for 45 seconds before they could get gonged. That's where the other show does 30 seconds.
 
 [01:54:48] Art Bell:  
-30 Seconds to Fame.
+30 Seconds to Fame, yeah.
 
 [01:54:49] Chuck Barris:  
-No, so, because they had to establish the act. But once the forty-second time was up, those guys hit those gongs quickly, and we thought they would.
+So, because they had to establish the act. But once the forty-second time was up, those guys hit those gongs quickly, and we thought they would.
 
 [01:54:59] Art Bell:  
-In 30 Seconds to Fame, I think they gave the contestant who wins $25,000 in the Dating Game, and some of your other games, you didn't give great giant prizes, and when your show became gigantic, when you could have afforded to give really gigantic prizes, I mean, you could have raised the bar on the prizes big time. You really didn't do that. How come?
+In 30 Seconds to Fame, I think they gave the contestant who wins $25,000. In the Dating Game and some of your other games, you didn't give great giant prizes, and when your show became gigantic, when you could have afforded to give really gigantic prizes, I mean, you could have raised the bar on the prizes big time. You really didn't do that. How come?
 
 [01:55:21] Chuck Barris:  
-Well, for instance, you take the Newlywed Game. If we'd have raised the ante above a washing machine or a refrigerator, newlyweds would have killed each other. They would have had. They would have been, you know, literally manslaughter on a stage. I mean, if we put a little yacht up there, a little sailboat or a new car, yeah, and some wife got the wrong answer, yeah, she would just be. It wouldn't be funny. The only way to keep those people funny and to keep them light and cool was give them something that they could, you know, they were newlyweds, so give them a prize. But if we got expensive, it didn't work. On the Gong Show, we didn't care about the money. Wasn't the point of the show. We gave like 120 bucks if you're a winner or something like that. I did a show called The $1.98 Beauty Show, which was a takeoff on beauty pageants. We gave them $1.98 and a bouquet of dead flowers to the winner. So prizes were to me, you know, not the reason.
+Well, for instance, you take the Newlywed Game. If we'd have raised the ante above a washing machine or a refrigerator, newlyweds would have killed each other. They would have had. They would have been, you know, literally manslaughter on a stage. I mean, if we put a little yacht up there, a little sailboat or a new car-
+
+[01:55:42] Art Bell:  
+Yeah.
+
+[01:55:42] Chuck Barris:  
+And some wife got the wrong answer-
+
+[01:55:45] Art Bell:  
+Yeah. Yep.
+
+[01:55:46] Chuck Barris:  
+She would just be- it wouldn't be funny. The only way to keep those people funny and to keep them light and cool was give them something that they could, you know, they were newlyweds, so give them a prize. But if we got expensive, it didn't work. On the Gong Show, we didn't care about the money. Wasn't the point of the show. We gave like 120 bucks if you're a winner or something like that. I did a show called The $1.98 Beauty Show, which was a takeoff on beauty pageants. We gave them $1.98 and a bouquet of dead flowers to the winner. So prizes were to me, you know, not the reason.
 
 [01:56:28] Art Bell:  
 You didn't have to do that.

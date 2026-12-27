@@ -1954,19 +1954,19 @@ So you save the controversy for the albums or the HBOs.
 Yeah, HBO is my real art, you know, and I refer to it as art, even though that's your first name, Art. I know it sounds pretentious sometimes for a comedian to use the word art. It is entertainment first, but there's an artistic process on. It's a writing job, and you are interpreting the world through your own prism. So that's an artistic process. And I go to HBO just to show pictures of what I do. It's really essentially nothing but my theater act shown in your home, the same way a baseball game is. The baseball game happens in the stadium, but they show them at home unchanged. That's what I do for HBO.
 
 [02:21:10] Art Bell:  
-Do people write stuff for you, or do you write it?
+Do people write stuff for you, or do you write all-
 
 [02:21:12] George Carlin:  
-Never
+Never. Never.
 
 [02:21:13] Art Bell:  
-Never
+Never?
 
 [02:21:13] George Carlin:  
-Forty years
+Forty years I've never had-
 
 [02:21:14] Art Bell:  
-All your own stuff?
+All your own stuff.
 
 [02:21:15] George Carlin:  
 Only time I ever had anything written was when I would be on a variety show in the '60s, and they would write a sketch that I was in. Anything I ever uttered as my own has always been written by me. That's my pride.

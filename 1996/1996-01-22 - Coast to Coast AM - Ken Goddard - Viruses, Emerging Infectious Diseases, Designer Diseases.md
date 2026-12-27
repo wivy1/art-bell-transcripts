@@ -211,7 +211,7 @@ For the fruit fly and things like that, absolutely.
 Uh-huh. Did that work? Is it working?
 
 [00:10:33] Ken Goddard:  
-Yeah. Yes, it worked. It doesn't mean that the little creatures don't get through every now and then. I mean, first of all, they'll tend to ask you, "Do you have any fruits and vegetables?" And if you say no, they let you typically go through. And if you lied to them, you could bring one with you. It's kind of unless they're going to search every car. It's really hard to stop a little fly that's what thirty-seconds of an inch long.
+Yeah. Yes, it worked. It doesn't mean that the little creatures don't get through every now and then. I mean, first of all, they'll tend to ask you, "Do you have any fruits and vegetables?" And if you say no, they let you typically go through. And if you lied to them, you could bring one with you. It's kind of- unless they're going to search every car, it's really hard to stop a little fly that's, what, thirty-seconds of an inch long?
 
 [00:10:56] Art Bell:  
 In a perfect world, I guess they would be searching every car, wouldn't they?
@@ -1226,10 +1226,16 @@ And so it got unleashed into, onto the mainland. And mind you, they had been usi
 Right.
 
 [00:45:43] Caller 10 (Mark):  
-And they were actually not hundreds of thousands. I'm talking millions and millions of rabbits. Oh yes. In proportion that we're doing severe damage. Oh,
+And they were actually not hundreds of thousands. I'm talking millions and millions of rabbits.
+
+[00:45:49] Art Bell:  
+Oh, yes.
+
+[00:45:49] Caller 10 (Mark):  
+In proportion that were doing severe damage... crops.
 
 [00:45:52] Art Bell:  
-There's no question about it. But if it can make it to 50 miles, then I speculated a mosquito can get on an airplane and make it here. Now, if all the rabbits here in the U.S. were to die, somebody might say, "Who cares?"
+Oh, there's no question about it. But if it can make it to 50 miles, then I speculated a mosquito can get on an airplane and make it here. Now, if all the rabbits here in the U.S. were to die, somebody might say, "Who cares?"
 
 [00:46:07] Ken Goddard:  
 Oh, well, it sounds like there may be a 1, 3, 5% of the population that can develop an immunity also. I haven't heard that part yet.

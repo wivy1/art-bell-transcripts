@@ -1366,19 +1366,31 @@ Well, he worked allegedly at an area called S4 here near where I live, and actua
 Yeah.
 
 [00:49:18] Art Bell:  
-And he was claiming that's what they used. So you're not far away from what.
+And he was claiming that's what they used. So you're not far away from what he-
 
 [00:49:22] Mike Marcum:  
-Oh,
+Oh-
 
 [00:49:22] Art Bell:  
-Is this really interesting, actually?
+This is really interesting, actually.
 
 [00:49:25] Mike Marcum:  
-Yeah. Well, it's like I was kind of like debating on how many. I knew it was going to be a multiple of twelve, but I didn't know whether to use twenty-four. Originally, I was going to do ninety-six, but then the ring would be a heck of five thousand watts each. Each thing then has to be pretty good size, and heck, the ring would be. She would be 150 feet wide. That'd be too dang.
+Yeah. Well, it's like I was kind of like debating on how many. I knew it was going to be a multiple of twelve, but I didn't know whether to use twenty-four. Originally, I was going to do ninety-six, but-
+
+[00:49:35] Art Bell:  
+Yeah.
+
+[00:49:35] Mike Marcum:  
+Then the ring would be- heck, at five thousand watts each, each thing then has to be pretty good size, and heck, the ring would be- geez, it'd be 150 feet wide, and that'd be too dang-
 
 [00:49:46] Art Bell:  
-Yeah, I can't believe the progress you've made. And then, and then to the main unit, you're going to be applying three million volts.
+Yeah, I can't believe the progress you've made. And then-
+
+[00:49:49] Mike Marcum:  
+Yeah.
+
+[00:49:49] Art Bell:  
+And then to the main unit, you're going to be applying three million volts.
 
 [00:49:54] Mike Marcum:  
 Yeah.
@@ -1387,10 +1399,7 @@ Yeah.
 I mean, this is much, much, much bigger than even that.
 
 [00:49:58] Mike Marcum:  
-Yeah, these things.
-
-[00:49:59] Mike Marcum:  
-I mean, they're hard to heck mentally as far as the secondary windings go.
+Yeah, these things, I mean, they're harder'n heck to insulate as far as the secondary windings go.
 
 [00:50:03] Art Bell:  
 I bet. I bet. What size wire do you have to use?
