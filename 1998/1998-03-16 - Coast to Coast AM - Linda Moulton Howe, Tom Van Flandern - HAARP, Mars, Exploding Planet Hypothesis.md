@@ -1650,7 +1650,19 @@ including the oceans, Pahrump, Woodside, Manitoba, there will be 100 meteorites 
 If only we knew how to recognize them.
 
 [02:54:13] Caller 9:  
-Yeah, out of the hundred, ten like ninety will be tiny little micrometeorites. Some of them be under the surface, of course. So out of the hundred meteorites, ten should be reasonably able to spot and identify, and for sure one out of the hundred should be quite reasonably possible to find and identify. So it's not a real long shot to go looking for a meteorite to find one.
+Yeah, out of the 100, 10- like 90 will be tiny little micrometeorites. Some of them be under the surface, of course. So out of the 100 meteorites,
+
+[02:54:24] Art Bell:  
+'Course, yes.
+
+[02:54:24] Caller 9:  
+10 should be reasonably able to spot and identify,
+
+[02:54:30] Art Bell:  
+Hmm.
+
+[02:54:30] Caller 9:  
+And for sure 1 out of the 100 should be quite reasonably possible to find and identify. So it's not a real long shot to go looking for a meteorite to find one.
 
 [02:54:41] Art Bell:  
 All right. Well, do me a favor and send me a good 35-millimeter close-up photograph of it,

@@ -416,19 +416,31 @@ There is one other somewhat negative possibility, though, Professor, and that is
 Yeah. The other flip side of this is that perhaps Type Zero civilizations are common like us, but they never make it to Type One. They self-destruct. So when we have starships and visit these planets one day, we may see atmospheres that are radioactive, atmospheres that are super hot, atmospheres with germs in them, because they had warfare and they polluted their planet, and perhaps that's a warning that we are now on the verge of becoming Type One. We're making the historic transition, the first time in civilization, from one type to another type, and we may not make it.
 
 [01:04:59] Art Bell:  
-I, you know, at best, you're giving us 50-50 to make it to Type One now, and that's pretty good compared to what you were giving.
+I, you know, at best, you're giving us 50-50 to make it to Type One now.
+
+[01:05:05] Michio Kaku:  
+Yeah.
+
+[01:05:05] Art Bell:  
+And that's pretty good compared to what you were giving.
 
 [01:05:07] Michio Kaku:  
-Oh yeah.
+Oh yeah, yeah.
 
 [01:05:08] Art Bell:  
-One in a hundred.
+It was more like 1 in 100.
 
 [01:05:09] Michio Kaku:  
 Right.
 
 [01:05:10] Art Bell:  
-One in a hundred. So we certainly made progress, but I don't know. I mean, on a good day, I'm with you, 50-50. On a bad day, no way.
+1 in 100. So-
+
+[01:05:11] Michio Kaku:  
+Right, but-
+
+[01:05:11] Art Bell:  
+We certainly made progress, but I don't know. I mean, on a good day, I'm with you, 50-50. On a bad day, no way.
 
 [01:05:19] Michio Kaku:  
 Yeah, but you know, look at the spread of democracy. I mean, you know, when I open the newspaper, I can't believe, I can't believe what's happening. People taking to the streets. I mean, people taking control over their own future. You know, I mean, this was unheard of during the Cold War. During the Cold War, the world was frozen solid. During the Cold War, right?
@@ -1016,13 +1028,19 @@ Right, and so again, people are worried about a nation's developing missile tech
 I'm worried. I wouldn't have thought that something that small would have yielded that kind of yield. So, did you have any idea how many we made, how many they made, how many are hanging around somewhere?
 
 [02:05:02] Michio Kaku:  
-Well, at the height of the Cold War, both Russia and the United States made on the order of about 30,000 nuclear weapons apiece. So total, at one point, approached about sixty thousand. That's a huge number.
+Well, at the height of the Cold War, both Russia and the United States made on the order of about 30,000 nuclear weapons apiece. So total, at one point, approached about sixty thousand.
+
+[02:05:16] Art Bell:  
+Uh-huh.
+
+[02:05:16] Michio Kaku:  
+That's a huge number.
 
 [02:05:18] Art Bell:  
-It
+It certainly is.
 
 [02:05:18] Michio Kaku:  
-Certainly is. And of course, we've dismantled a lot of them, but still, there are a lot of small tactical nuclear weapons. The Davy Crockett, for example, could be fired from an artillery shell. So even an artillery shell could contain an atomic bomb. That was the Davy Crockett.
+Since then, of course, we've dismantled a lot of them, but still, there are a lot of small tactical nuclear weapons. The Davy Crockett, for example, could be fired from an artillery shell. So even an artillery shell could contain an atomic bomb. That was the Davy Crockett.
 
 [02:05:31] Art Bell:  
 Wow. All right. We're so short on time here, you know. And I do want to get to the phones for these folks. You talk about in your book, in your new book, the future of the mind, about the possibility. And this has always fascinated me of uploading memories, sort of like in the Matrix. Now, I've heard recent news that scientists are actually prepared, professor, to test the theory that we might be in a matrix now, and they've figured out some way to test for that. Have you heard of that?
