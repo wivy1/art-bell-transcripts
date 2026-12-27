@@ -416,7 +416,7 @@ She perceives herself going to Europe on a plane and crashing and dying. So she 
 Right.
 
 [00:23:48] Bruce Goldberg:  
-So she decides, "I'm going to wait about, oh, two weeks to leave at maybe the end of July, third or fourth week in July, and then I'll avoid that." Well, she did. Her trip was fine. The flight she was going to leave on was TWA flight July 17, 1996. 230 people are on the astral plane because of that.
+So she decides, "I'm going to wait about, oh, two weeks to leave at maybe the end of July, third or fourth week in July, and then I'll avoid that." Well, she did. Her trip was fine. The flight she was going to leave on was TWA Flight 800, July 17, 1996. 230 people are on the astral plane because of that.
 
 [00:24:05] Art Bell:  
 Oh my God! You're telling me the truth here, right?
