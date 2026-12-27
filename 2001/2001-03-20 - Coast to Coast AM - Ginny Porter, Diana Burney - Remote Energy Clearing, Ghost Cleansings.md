@@ -1127,10 +1127,28 @@ Dome of the Rock?
 In Israel.
 
 [01:08:47] Art Bell:  
-Sounds like Desert of the Sea. Oh, in Israel. Uh-huh. And what did you do there?
+Sounds like Desert of the Sea. Oh, in Israel.
+
+[01:08:50] Diana Burney:  
+Uh-huh.
+
+[01:08:50] Art Bell:  
+Uh-huh. And what did you do there?
 
 [01:08:52] Diana Burney:  
-Well, we got a group through the internet. We arranged for a group of people that all would focus at the same time to relieve energies. We did that every week for five weeks before the peace talks, and the levels of energy of negativity there were probably the most profound I've ever seen. The numbers, the quantity, you know, huge quantity.
+Well, we got a group through the internet. We arranged for a group of people that all would focus at the same time to relieve energies. We did that every week for five weeks before the peace talks, and the levels of energy of negativity there were probably the most profound I've ever seen.
+
+[01:09:16] Art Bell:  
+Uh, the-
+
+[01:09:17] Diana Burney:  
+The numbers, the quantity-
+
+[01:09:19] Art Bell:  
+Uh-huh.
+
+[01:09:20] Diana Burney:  
+You know, huge quantity.
 
 [01:09:21] Ginny Porter:  
 We also found that were there were portals there, Art, and a portal for us is like, and for anybody is like, there's a hole that where negative energies can come into the earth plane.

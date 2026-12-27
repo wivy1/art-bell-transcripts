@@ -668,10 +668,22 @@ That's an interesting question, which is with our data not resolvable. Now there
 Causing them to expand.
 
 [01:19:45] Richard C. Hoagland:  
-Correct, causing them to expand, increasing air resistance and all that. The problem is there was no solar event to trigger the so-called inflation of the Martian atmosphere. It looks as if you're being very, very suspicious that this is a technical answer to a political question to give them the year's grace, where basically with no press and no one like you watching, NASA can do anything it damn well wants with this mission, and we'll never know. In other words, they can take pictures in secret, find out if in fact the ruins are as extensive as we have been positing for the last several years, and then decide politically in 1999 whether they want to bite the bullet. And what I have Dr. Van Flandern doing, because he was the head of the Celestial Mechanics Branch at the U.S. Naval Observatory for many years, is calculating when, in this reduced orbit deceleration mode, the orbit will walk its way back up north so that it reaches periapsis over the Cydonia site, thereby allowing them to take high-resolution pictures, but not necessarily sharing them with
+Correct, causing them to expand, increasing air resistance and all that. The problem is there was no solar event to trigger the so-called inflation of the Martian atmosphere. It looks as if you're being very, very suspicious that this is a technical answer to a political question to give them the year's grace, where basically with no press and no one like you watching, NASA can do anything it damn well wants with this mission, and we'll never know. In other words, they can take pictures in secret, find out if in fact the ruins are as extensive as we have been positing for the last several years, and then decide politically in 1999 whether they want to bite the bullet. And what I have Dr. Van Flandern doing, because he was the head of the Celestial Mechanics Branch at the U.S. Naval Observatory for many years, is calculating when, in this reduced orbit deceleration mode, the orbit will walk its way back up north so that it reaches periapsis over the Cydonia site, thereby allowing them to take high-resolution pictures, but not necessarily sharing them with anybody.
 
-[01:21:00] Art Bell:  
-To Pathfinder for a moment. So the audience that never has heard you, the Pathfinder is a little guy who ran around on Mars. Yep. And took pictures of things near and far. Yep. In several of the photographs that you have, you claim there is nearly undeniable evidence that there are manufactured items to be seen.
+[01:20:58] Art Bell:  
+Hmm. Let's go back to Pathfinder for a moment. So the audience that never has heard you, the Pathfinder is a little guy who ran around on Mars.
+
+[01:21:11] Richard C. Hoagland:  
+Yep.
+
+[01:21:12] Art Bell:  
+And took pictures of things near and far.
+
+[01:21:15] Richard C. Hoagland:  
+Yep.
+
+[01:21:16] Art Bell:  
+In several of the photographs that you have, you claim there is nearly undeniable evidence that there are manufactured items to be seen.
 
 [01:21:26] Richard C. Hoagland:  
 Well, as you know, when Ron comes on, not only are we claiming it, but he is now claiming it based on his experience. And we have widened our net. We are in discussion with several other geologists of significant background who are looking at these images and who are saying to us privately, "Good grief, somebody ought to do something about this." Now, publicly, we have the problem that we live in a very, very sole source atmosphere for scientific research. You basically, if you're a scientist today, if you're a professional member of the trade, there's only one place you can go to get funding. That's the federal government. You do not, at least if you're, you know, wanting to keep your kids in college, you do not bite the hand that feeds you. So what our problem is is that we've had a lot of geology experts looking at these pictures and saying, "Gosh, you know, guys, you really are onto something here. This bothers me a lot." But to get them to come public, now we're working on several. We're probably in the mode where in the next several weeks, when we do our next show, you will probably have more guests who will authenticate and verify and support our position that NASA, full well with full foreknowledge, landed Pathfinder in the middle of an ancient city, a second complex, not Cydonia, but located at specifically 19.5 degrees north of the equator,

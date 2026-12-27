@@ -2579,7 +2579,13 @@ Green River, Wyoming. Where is Green River, Wyoming, sir?
 It's in the southwest corner of Wyoming.
 
 [02:15:44] Art Bell:  
-The southwest corner of Wyoming. Yep. Okay, I'm a little mystified about our being on the air there. I wasn't even aware that KUGR is it.
+The southwest corner of Wyoming.
+
+[02:15:47] Caller 33:  
+Yep.
+
+[02:15:47] Art Bell:  
+Okay, I'm a little mystified about our being on the air there. I wasn't even aware that KUGR is it.
 
 [02:15:55] Caller 33:  
 I beg your pardon.
@@ -2633,7 +2639,13 @@ Well, yeah, that's right. So did I.
 I don't know what else they're going to want me to do. There is no actual gun registration in Wyoming. That's one of the states. Wyoming is a state where if you want to carry a gun on your hip and walk down the street, you can do it.
 
 [02:17:29] Art Bell:  
-Actually, so is Nevada for the most part. Uh huh. Yes, but well, this is anyway. As I said, it's wonderful. I'm glad you're there, and apparently it is true. And we're on in Green River, and I really do thank you for the call.
+Actually, so is Nevada for the most part.
+
+[02:17:31] Caller 33:  
+Uh-huh.
+
+[02:17:32] Art Bell:  
+Uh huh. Yes, but well, this is anyway. As I said, it's wonderful. I'm glad you're there, and apparently it is true. And we're on in Green River, and I really do thank you for the call.
 
 [02:17:43] Caller 33:  
 Well, anytime. We enjoyed it.

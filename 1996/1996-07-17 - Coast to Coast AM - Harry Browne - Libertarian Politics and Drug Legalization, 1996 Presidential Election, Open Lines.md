@@ -1839,10 +1839,34 @@ Could you tell me what day you're going to be in there? You said you'd be there 
 Maybe even a little better than that. Yeah, I think it's about an hour in St. Louis, and I read the schedule. I don't have it in front of me, but I will. I will get it and have it tomorrow night. How would that be?
 
 [03:24:21] Caller 22:  
-That'd be fine. All right. That'd be fine. That'd probably be the only chance I ever get to meet you.
+That'd be fine.
+
+[03:24:22] Art Bell:  
+All right.
+
+[03:24:22] Caller 22:  
+That'd be fine. That'd probably be the only chance I ever get to meet you.
 
 [03:24:25] Art Bell:  
-Well, I'd be glad to shake your hand. Okay. All right. Thank you. Take care. Yep. We're going to stop. The trip is going to be from Las Vegas, for me, that is, from Las Vegas to St. Louis, to Kennedy in New York, and then from Kennedy on TWA flight 866 to Copenhagen, and then the return trip again TWA, but this time back to Washington D.C. Yikes! And then to Las Vegas. So Washington D.C. is a stop on the way back, and I'll try and get the schedule together. Now I don't know. I mean, when I pull into the St. Louis airport, I don't know what situation will be. I would presume that there would be an opportunity to say hi to somebody if they were there. I don't know. I'm going to have to find out.
+Well, I'd be glad to shake your hand.
+
+[03:24:27] Caller 22:  
+Okay.
+
+[03:24:28] Art Bell:  
+All right.
+
+[03:24:28] Caller 22:  
+Thank you.
+
+[03:24:29] Art Bell:  
+Take care.
+
+[03:24:30] Caller 22:  
+Yep.
+
+[03:24:30] Art Bell:  
+We're going to stop. The trip is going to be from Las Vegas, for me, that is, from Las Vegas to St. Louis, to Kennedy in New York, and then from Kennedy on TWA flight 866 to Copenhagen, and then the return trip again TWA, but this time back to Washington D.C. Yikes! And then to Las Vegas. So Washington D.C. is a stop on the way back, and I'll try and get the schedule together. Now I don't know. I mean, when I pull into the St. Louis airport, I don't know what situation will be. I would presume that there would be an opportunity to say hi to somebody if they were there. I don't know. I'm going to have to find out.
 
 [03:25:24] Art Bell:  
 East of the Rockies, you're on the air. Hello.

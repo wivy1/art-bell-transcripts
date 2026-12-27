@@ -758,19 +758,55 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 Good morning. John Hogue, the world's expert on Nostradamus, is my guest tonight, and we're talking about 5/5/2000. Can you imagine this scenario that I read to you a little while ago? Well, Ruth Montgomery had a lot to say about that, and in a moment we'll ask John, if Ruth Montgomery's vision should come true, what kind of world we would have after a shift of the magnitude we've been talking about.
 
 [01:32:53] Art Bell:  
-All right, we are still dealing with what is prophesized may occur on May 5, 2000. Getting real close because this is the eighteenth here in my time zone, in about 20 minutes be the nineteenth. So May 5th, 2000, is not very far away at all. My guest is a world acknowledged expert on Nostradamus. He's John Hogue. John, if Ruth Montgomery, in her prophecy, should be correct, and this shift did occur, what would the world?
+All right, we are still dealing with what is prophesized may occur on May 5, 2000. Getting real close because this is the eighteenth here in my time zone, in about 20 minutes be the nineteenth. So May 5th, 2000, is not very far away at all. My guest is a world acknowledged expert on Nostradamus. He's John Hogue. John, if Ruth Montgomery, in her prophecy, should be correct, and this shift did occur, what would the world- what would it be like?
 
-[01:33:39] John Hogue:  
-What would it be like? Well, I actually and I wrote out a narrative where I would basically describe the new map of the world in my book 1000 for 2000, based on the prophetic understanding of Ruth Montgomery, who was channeling discarnate people for about half dozen books. Now, before I start, I want to caution that she has changed in a recent book her message and postponed these events till 2008, 2012. On the basis of? On the basis of what her guides have told her. Mainly, I would have to say that it's the big question a lot of Montgomery fans have had to ask, including Montgomery Walkers, Watchers like myself, that it's well, 2000 supposed to be the end. Anywhere after 1998 to this year 2000 was supposed to be the time that, in her other books, in great detail, the descriptions of what things were going to happen were going to happen. So it's not that she's specific about May 5th 2000. That's Richard Noone, who has for about a quarter century had a book out called 5/5/2000, which I think we've had him on the show. Absolutely. I would say that that date might be high noon for Richard's interpretation.
+[01:33:42] John Hogue:  
+Well, I actually and I wrote out a narrative where I would basically describe the new map of the world in my book 1000 for 2000, based on the prophetic understanding of Ruth Montgomery, who was channeling discarnate people for about half dozen books. Now, before I start, I want to caution that she has changed in a recent book her message and postponed these events till 2008, 2012.
+
+[01:34:14] Art Bell:  
+On the basis of?
+
+[01:34:16] John Hogue:  
+On the basis of what her guides have told her. Mainly, I would have to say that it's the big question a lot of Montgomery fans have had to ask, including Montgomery Walkers, Watchers like myself, that it's well, 2000 supposed to be the end. Anywhere after 1998 to this year 2000 was supposed to be the time that, in her other books, in great detail, the descriptions of what things were going to happen were going to happen. So it's not that she's specific about May 5th 2000. That's Richard Noone, who has for about a quarter century had a book out called 5/5/2000, which I think-
+
+[01:34:51] Art Bell:  
+Right.
+
+[01:34:51] John Hogue:  
+We've had him on the show.
+
+[01:34:52] Art Bell:  
+Absolutely.
+
+[01:34:53] John Hogue:  
+I would say that that date might be high noon for Richard's interpretation.
 
 [01:34:58] Art Bell:  
+I'm-
+
+[01:34:58] John Hogue:  
+Excuse the pun.
+
+[01:34:59] Art Bell:  
 I'm not hot on channelers. I need to tell you that right now, John. I just it's not, and I know there's a great deal of respect for Ruth Montgomery out there, tremendous amount, but I still don't like channelers. I don't like channeling. If there's just something, there's too much room for hocus pocus baloney.
 
 [01:35:16] John Hogue:  
-Well, it's also the problem that I can think of only two or three out of hundreds of people who use medium work, discarnate spirits, quote unquote, to divine future events, and there's very very few that actually say things that are accurate. That are the documentation shows that they're basically wrong, or they're just channeling their subconscious.
+Well, it's also the problem that I can think of only two or three out of hundreds of people who use medium work, discarnate spirits, quote unquote, to divine future events, and there's very very few that actually say things that are accurate. That are the documentation shows that they're basically wrong, or they're-
+
+[01:35:38] Art Bell:  
+Yep.
+
+[01:35:38] John Hogue:  
+Just channeling their subconscious-
 
 [01:35:39] Art Bell:  
-Yeah, repression. Yep. But Nostradamus, on the other hand, is a different matter.
+Yep.
+
+[01:35:40] John Hogue:  
+Repressions.
+
+[01:35:40] Art Bell:  
+Yep. But Nostradamus, on the other hand, is a different matter.
 
 [01:35:43] John Hogue:  
 Yes, and I have a whole slew of very interesting dated earthquake predictions later on for the show concerning some stuff that he said four centuries ago. But in lieu of what Ruth has put down in her previous books, if this shift were to happen, yes, the new South Pole would slide up to right over the Brazilian city of Porto Alegre. That's right on the Uruguay Southern Brazilian border.

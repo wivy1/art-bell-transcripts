@@ -1713,7 +1713,13 @@ Is too little engaged in by most of the world. I think probably especially those
 Well, you are so correct. In fact, actually, I maintain that if people looked up more frequently, the amount of the number of UFO sightings we have would go up exponentially.
 
 [01:58:19] William R. Alschuler:  
-Probably would go up. I agree with you. And I love the fact that you're advertising telescopes, and I hope that the people out there who are listening, if they don't have one, think seriously about getting one because it's a wonderful thing to have.
+Probably would go up. I agree with you. And I love the fact that you're advertising telescopes, and I hope that the people out there who are listening, if they don't have one, think seriously about getting one because-
+
+[01:58:32] Art Bell:  
+It is.
+
+[01:58:32] William R. Alschuler:  
+It's a wonderful thing to have.
 
 [01:58:33] Art Bell:  
 It certainly is the beginning. Yes. In here, for some reason, this sounds like a setup question in view of what I've heard already from you. But I'll ask it nevertheless. Do you believe the government has a stock of dead or live aliens hidden away anywhere?
@@ -1722,7 +1728,13 @@ It certainly is the beginning. Yes. In here, for some reason, this sounds like a
 No, I don't think so. I think if they had, they would have come to light by hook or by crook, in the time interval from between the time they most likely are thought to have arrived and now. I just don't think, as good as we are at keeping some secrets, that this one would have stayed secret and someone would have succeeded in coming out with a photograph or a small sample of whatever it was, and made it convincingly public.
 
 [01:59:24] Art Bell:  
-Mm-hmm. The government commissioned the Brookings Institute to a study some time ago that I bet you've heard of regarding what the sociological impact of contact would be. Mm-hmm. And their conclusions were very, very interesting. They suggested that the most negative impact would occur on a very unlikely group, or maybe a likely group, and that would be the scientists.
+Mm-hmm. The government commissioned the Brookings Institute to a study some time ago that I bet you've heard of regarding what the sociological impact of contact would be.
+
+[01:59:38] William R. Alschuler:  
+Mm-hmm.
+
+[01:59:39] Art Bell:  
+And their conclusions were very, very interesting. They suggested that the most negative impact would occur on a very unlikely group, or maybe a likely group, and that would be the scientists.
 
 [01:59:54] William R. Alschuler:  
 I think there's an argument to be made that the people in the sciences could be demoralized by sort of the arrival of greatly advanced science, but I think there's a counterargument to that, which is that many scientists would be delighted, and spend a lot of time, even if they didn't think they could leap from where they where we are to where the visitors were in one jump, that it would be worthwhile spending the time to try to make progress in that direction.

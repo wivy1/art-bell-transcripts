@@ -1373,7 +1373,13 @@ It's right next to the road and everything.
 So they had it, whatever it was.
 
 [01:50:08] Caller 15:  
-Yeah, whatever. I have no idea what it was. And then I was playing tetherball later that night, right before it got dark, and we had already eaten and everything. And I looked inside, and my mom and my dad were talking to a man in a black suit with a black tie, and this other guy was in an army suit. Yeah. He was in. I can't remember whether it was BDU's or whether it was dress green, but I remember he was. It reminded me something of like a '50s sci-fi movie.
+Yeah, whatever. I have no idea what it was. And then I was playing tetherball later that night, right before it got dark, and we had already eaten and everything. And I looked inside, and my mom and my dad were talking to a man in a black suit with a black tie, and this other guy was in an army suit.
+
+[01:50:25] Art Bell:  
+Yeah.
+
+[01:50:26] Caller 15:  
+He was in. I can't remember whether it was BDU's or whether it was dress green, but I remember he was. It reminded me something of like a '50s sci-fi movie.
 
 [01:50:36] Art Bell:  
 Sure.
@@ -1388,7 +1394,25 @@ So you're suggesting that was your experience, your family's experience with Men
 Yeah, because this light was not a war game. I'm sorry, I've seen war games. My dad was a military police.
 
 [01:51:26] Art Bell:  
-I understand. All right. Well, is that again? That's fairly typical, I guess, Jim. When something unusual happens, sighting something that might be related to military is clearly at White Sands. Probably was related to some secret thing or another. Mm-hmm. And they come around and visit you.
+I understand.
+
+[01:51:27] Caller 15:  
+Yeah.
+
+[01:51:27] Art Bell:  
+All right. Well, is that again? That's fairly typical, I guess, Jim. When something unusual happens, sighting something that might be related to military is clearly at White Sands. Probably was related to some secret thing or another.
+
+[01:51:41] Jim Keith:  
+Mm-hmm.
+
+[01:51:42] Art Bell:  
+And they-
+
+[01:51:42] Jim Keith:  
+Yeah.
+
+[01:51:42] Art Bell:  
+They come around and visit you.
 
 [01:51:44] Jim Keith:  
 Yeah, and you know, I do believe that I believe there is something of an ultra terrestrial nature in terms of flying saucers and in terms of aliens. I don't think there's any proof that it's extraterrestrial, but I think there is a paranormal aspect, as I keep repeating, like the Men in Black. But I also think the government has an interest in covering up the secret things that they're doing and covering up their advanced technology, and part of that is by putting out information that suggests that all UFOs are extraterrestrial and having people think of these kind of exotic craft only in terms of bug-eyed aliens.
