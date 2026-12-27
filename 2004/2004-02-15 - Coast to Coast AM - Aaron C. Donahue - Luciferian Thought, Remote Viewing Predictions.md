@@ -2324,19 +2324,37 @@ These are the peripheral manifestations of the tones. Now, these tones refer to 
 So actually, it's not per se the way we're talking tonight. The 72 names of God. It's the 72 names of Lucifer.
 
 [02:49:21] Aaron C. Donahue:  
-That's correct. Our Creator is Lucifer, or for all intents and purposes, our God. Okay. It will, for a short time, become the God of the human race. It will replace all the other gods until we understand more about it.
+That's correct. Our Creator is Lucifer, or for all intents and purposes, our God.
+
+[02:49:26] Caller 20 (Barb):  
+Okay.
+
+[02:49:26] Aaron C. Donahue:  
+It will, for a short time, become the God of the human race. It will replace all the other gods-
+
+[02:49:30] Caller 20 (Barb):  
+But-
+
+[02:49:30] Aaron C. Donahue:  
+until we understand more about it.
 
 [02:49:32] Caller 20 (Barb):  
 So you, in effect, conjured up these demons by saying these tones. Is that what I'm doing when I say these names too?
 
 [02:49:40] Aaron C. Donahue:  
-We hope so, and it can only benefit mankind. And I've released the demons, by the way. Uh huh. They're now learning our nervous systems.
+We hope so, and it can only benefit mankind. And I've released the demons, by the way.
+
+[02:49:46] Caller 20 (Barb):  
+Uh huh.
+
+[02:49:46] Aaron C. Donahue:  
+They're now learning our nervous systems.
 
 [02:49:49] Art Bell:  
 I bet you do get some email.
 
 [02:49:52] Aaron C. Donahue:  
-Yeah, do.
+Yeah, I do.
 
 [02:49:54] Art Bell:  
 All right, listen, we're almost out of time, Aaron. Do you want to go ahead and give people your website because even though the link is there, it's not eternal. So

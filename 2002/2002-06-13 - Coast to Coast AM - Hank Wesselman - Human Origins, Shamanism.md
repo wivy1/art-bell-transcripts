@@ -2173,7 +2173,13 @@ And Dr. Hank. And love your show. Art, I'm gonna argue with this guy for as long
 Okay. Well, you're on a cell phone, so you'll let's see how you do.
 
 [02:12:59] Caller 9:  
-Okay, Dr. Hank. Yep. I submit to you that isotope, radioactive isotope dating, is the same, no matter whether it's carbon or potassium or whatever. And the same assumptions and the same logic that they use for carbon dating is the same assumptions and logic that they use for potassium. And all it is with potassium is a more accurate way of misdating. That's what I submit.
+Okay, Dr. Hank.
+
+[02:13:01] Hank Wesselman:  
+Yep.
+
+[02:13:02] Caller 9:  
+I submit to you that isotope, radioactive isotope dating, is the same, no matter whether it's carbon or potassium or whatever. And the same assumptions and the same logic that they use for carbon dating is the same assumptions and logic that they use for potassium. And all it is with potassium is a more accurate way of misdating. That's what I submit.
 
 [02:13:29] Hank Wesselman:  
 We've got much deeper range of time. See, the half-life of potassium-argon goes back to about 1.5 billion years ago, whereas the half life of carbon-14 is only good for about 50,000 years.

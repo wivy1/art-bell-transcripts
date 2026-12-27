@@ -1226,10 +1226,16 @@ Yeah.
 The spiritual capital of the world.
 
 [01:18:56] Caller 13 (Cyrus):  
-So they say. Yep. I haven't heard your shows on this artificial intelligence, but I just had a few thoughts on it myself. It seems to me that if this were to take place and such a thing were real, it would deduce the larger picture, and that is, its survival ultimately depends on the survival of the planet. And I think it would develop technologies that would work in harmony with the planet, with the natural forces of nature, and I think you know if you look at the way we treat the planet and the way we treat ourselves, you sound so terrified. Yeah, but
+So they say.
+
+[01:18:57] Art Bell:  
+Yep.
+
+[01:18:59] Caller 13 (Cyrus):  
+I haven't heard your shows on this artificial intelligence, but I just had a few thoughts on it myself. It seems to me that if this were to take place and such a thing were real, it would deduce the larger picture, and that is, its survival ultimately depends on the survival of the planet. And I think it would develop technologies that would work in harmony with the planet, with the natural forces of nature, and I think you know if you look at the way we treat the planet and the way we treat ourselves, you sound so terrified-
 
 [01:19:37] Art Bell:  
-Yes, okay. Let me give you my line of reasoning. All right, let us assume that an artificial intelligence without emotion and so forth and so on develops, just pure intellect. Okay, let's say that it acquires, as it grows, power over infrastructure, over all kinds of things that are controlled electronically, which includes almost everything today. Suppose this artificial intelligence sees that we are actually in the process of, right, perhaps in the middle of, destroying our own environment through the
+Yeah, but- Yes, okay. Let me give you my line of reasoning. All right, let us assume that an artificial intelligence without emotion and so forth and so on develops, just pure intellect. Okay, let's say that it acquires, as it grows, power over infrastructure, over all kinds of things that are controlled electronically, which includes almost everything today. Suppose this artificial intelligence sees that we are actually in the process of, right, perhaps in the middle of, destroying our own environment through the
 
 [01:20:15] Caller 13 (Cyrus):  
 Wrong use of technology.

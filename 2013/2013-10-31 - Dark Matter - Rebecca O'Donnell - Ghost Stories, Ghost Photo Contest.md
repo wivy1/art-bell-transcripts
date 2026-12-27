@@ -1668,10 +1668,10 @@ Come over.
 Of course, yes.
 
 [02:09:52] Caller 20 (Darren):  
-One night we were there, and the dentist office was converted into a newsroom. And through a double pane glass, we looked through the glass and we saw a man standing there in old west garb. And we thought that was pretty strange. We walked around the corner, and nobody was there, so he was gone. And then another time when we were working there, for whatever reason, whenever we played Led Zeppelin's "Whole Lotta Love," things kind of kick up at that radio station. Crazy things would happen. We would have clocks on the wall would turn upside down. The old carts, you know, that we used to play that had the commercials on, used to you. We'd find them stacked weird or turned upside down. Just all
+One night we were there, and the dentist office was converted into a newsroom. And through a double pane glass, we looked through the glass and we saw a man standing there in old west garb. And we thought that was pretty strange. We walked around the corner, and nobody was there, so he was gone. And then another time when we were working there, for whatever reason, whenever we played Led Zeppelin's "Whole Lotta Love," things kind of kick up at that radio station. Crazy things would happen. We would have clocks on the wall would turn upside down. The old carts, you know, that we used to play that had the commercials on, used to you. We'd find them stacked weird or turned upside down. Just all kinds of weird things.
 
 [02:10:33] Art Bell:  
-I know them well.
+I know them well. Mm-hmm.
 
 [02:10:35] Caller 20 (Darren):  
 All kind.
@@ -1680,7 +1680,7 @@ All kind.
 Well, actually, we used to, you know, once for example, if you played a cart and you didn't allow it to re-cue, you would automatically turn it upside down to remind yourself to cue it.
 
 [02:10:47] Caller 20 (Darren):  
-Right. Yeah, that's true. Uh huh. So you remember how we used to stack those? Well, they would be all, you know, changed around if you walked out of the room and came back. So it was just crazy things like that used to happen when you worked overnights at that radio station. Through the corner of your eye, you'd see dark figures walking down the hall. Doorways would creak and slam by themselves. And one night, I was working late during a blizzard and about 3:30 in the morning, I heard a really loud demonic roar come from down the hallway. So I thought it was one of my friends playing a trick on me. So I went running down the hall to see what, if I could catch him. Went down the stairs, and it was a snowstorm. I looked out the door, and there were no tracks or anything. So I knew that nobody else was at the station other than me. So it kind of freaked me out the rest of the night.
+You're right. Yeah, that's true. Uh huh. So you remember how we used to stack those? Well, they would be all, you know, changed around if you walked out of the room and came back. So it was just crazy things like that used to happen when you worked overnights at that radio station. Through the corner of your eye, you'd see dark figures walking down the hall. Doorways would creak and slam by themselves. And one night, I was working late during a blizzard and about 3:30 in the morning, I heard a really loud demonic roar come from down the hallway. So I thought it was one of my friends playing a trick on me. So I went running down the hall to see what, if I could catch him. Went down the stairs, and it was a snowstorm. I looked out the door, and there were no tracks or anything. So I knew that nobody else was at the station other than me. So it kind of freaked me out the rest of the night.
 
 [02:11:39] Art Bell:  
 I'm sure. Well, there's there are so many stories. I don't know why radio stations are the target of hauntings, but they are. It's true. Now I don't know why any radio station, particularly one in Deadwood, would allow itself to be marked as 666 in their address. Let's go to Skype and Michael. Hello.

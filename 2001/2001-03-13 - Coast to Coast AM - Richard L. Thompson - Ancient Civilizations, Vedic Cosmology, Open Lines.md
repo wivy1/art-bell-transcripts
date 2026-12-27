@@ -1794,7 +1794,13 @@ The Illuminatus! Trilogy?
 No.
 
 [02:21:13] Caller 9:  
-Okay. Well. Nope. Anyhow, either of those authors, I would love to hear.
+Okay. Well.
+
+[02:21:15] Art Bell:  
+Nope.
+
+[02:21:15] Caller 9:  
+Anyhow, either of those authors, I would love to hear.
 
 [02:21:20] Art Bell:  
 All right. Well, I'll see what I can do. The best thing you can do if you want an author on, and I'll tell you and I'll tell everybody else, is to give me a way to contact them. In other words, just don't write to me and say, "Oh, please have so-and-so on." I need some kind of lead. Sometimes it can be a website. Sometimes it can be a you know a company that publishes a book. It can be many ways, but give me if you're able some kind of lead.
