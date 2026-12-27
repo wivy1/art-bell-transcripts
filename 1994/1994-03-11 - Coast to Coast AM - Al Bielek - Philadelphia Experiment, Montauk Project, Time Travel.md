@@ -1840,7 +1840,7 @@ I'm curious. What's the difference between invisibility and time travel?
 All right, that actually is a pretty good question, Al. What do you have to say?
 
 [02:21:36] Al Bielek:  
-Okay, invisibility in terms of techniques that are used now, because I did not mention the fact that in 1947 that project was resurrected at the request of the Navy, and John von Neumann eventually did solve the problems in 1953. I was not around for it, and I don't know what techniques he used. Invisibility is a standard technique today called cloaking, available for the Navy fighter aircraft, the B1 bomber, the B2 bomber, Israeli aircraft, and others, and involves techniques which are probably highly evolved from the original Philadelphia experiment and perhaps different.
+Okay, invisibility in terms of techniques that are used now, because I did not mention the fact that in 1947 that project was resurrected at the request of the Navy, and John von Neumann eventually did solve the problems in 1953. I was not around for it, and I don't know what techniques he used. Invisibility is a standard technique today called cloaking, available for the Navy fighter aircraft, the B-1 bomber, the B-2 bomber, Israeli aircraft, and others, and involves techniques which are probably highly evolved from the original Philadelphia experiment and perhaps different.
 
 The difference between invisibility is basically you are making an object invisible by cloaking it to any reflected energy. In other words, if you have no energy, light or radar or whatever reflected from an object, you can't see it. It's still there, but you can't see it.
 

@@ -1430,7 +1430,7 @@ Well, by the end of the second term, he's going to need wheels out on the end of
 Yeah, if you put in your newsletter, I mean,
 
 [02:15:03] Art Bell:  
-Like a B fifty-two, you know.
+Like a B-52, you know.
 
 [02:15:04] Caller 18 (Bob):  
 And I don't know if it's a Pinocchio theory, or maybe he's a chronic alkie because that booze is the only thing he hasn't downed since he's been in there. You know, everything else he has, maybe not booze.

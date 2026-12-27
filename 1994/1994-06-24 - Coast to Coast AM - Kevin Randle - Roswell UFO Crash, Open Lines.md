@@ -2346,7 +2346,7 @@ I'll get it. Believe me, I'll get it. I surely appreciate it. I'm sorry to hear 
 I figured I'd give you a holler and let you know.
 
 [02:33:30] Art Bell:  
-Thanks. Thank you. Take care of that Spokane, Washington. That's really too bad. Really too bad. The old faithful, the old thunder horse, B fifty two. Big, big aircraft. Eight engines. You ever seen a B fifty two sitting on the runway? A lot of times they've got to have wheels out at the end of the wingtips because they actually are that far down. They will actually drag the runway if you don't have wheels on them. Incredible aircraft, but certainly an aging fleet now. Still a fine aircraft, and what a tragedy! Another one for the Spokane area. When it rains, it really does pour, doesn't it? On the wild card line, you're on the air. Good morning,
+Thanks. Thank you. Take care of that Spokane, Washington. That's really too bad. Really too bad. The old faithful, the old thunder horse, B-52. Big, big aircraft. Eight engines. You ever seen a B-52 sitting on the runway? A lot of times they've got to have wheels out at the end of the wingtips because they actually are that far down. They will actually drag the runway if you don't have wheels on them. Incredible aircraft, but certainly an aging fleet now. Still a fine aircraft, and what a tragedy! Another one for the Spokane area. When it rains, it really does pour, doesn't it? On the wild card line, you're on the air. Good morning,
 
 [02:34:22] Caller 33 (Monarchist):  
 Art, Monarchist in Salt Lake City, Utah.
