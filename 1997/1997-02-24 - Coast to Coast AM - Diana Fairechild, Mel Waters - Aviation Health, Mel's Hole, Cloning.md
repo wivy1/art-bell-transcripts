@@ -899,16 +899,28 @@ They can call 1-800-524-8477, and they'll have- If they mention Art Bell, they c
 You're kidding! Boy, they cook that one up fast. 1-800-524-8477. If you mention my name, a recent survivor of a near-air disaster, then you get $5 off, huh?
 
 [01:02:40] Diana Fairechild:  
-Or they can go into their local bookstore, Borders and Barnes and Noble, and a lot of bookstores are stocking it.
+Or they can go into their local bookstore, Borders and Barnes and Noble, and
+
+[01:02:47] Art Bell:  
+Pay full price.
+
+[01:02:47] Diana Fairechild:  
+A lot of bookstores are stocking it.
 
 [01:02:49] Art Bell:  
-I am, and they'll pay full price.
+And they'll pay full price.
 
 [01:02:51] Diana Fairechild:  
 Yes, but they won't have to pay shipping. But then, if they get it with the 800 number, they'll get an autographed copy.
 
 [01:02:58] Art Bell:  
-Oh, they will? Well, that makes it a kind of a hard choice. Not at all, really. All right, Diana, hold on. We'll be back to you in 30 more minutes. All right?
+Oh, they will?
+
+[01:02:59] Diana Fairechild:  
+Mm-hmm.
+
+[01:03:00] Art Bell:  
+Well, that makes it a kind of a hard choice. Not at all, really. All right, Diana, hold on. We'll be back to you and do 30 more minutes. All right?
 
 [01:03:08] Diana Fairechild:  
 Okay, thank you.

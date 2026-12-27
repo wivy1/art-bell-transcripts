@@ -785,13 +785,19 @@ Nope. But I mean, I use those things, or I could make use. I'm not saying I don'
 Uh huh. And you don't think generally people should have them, right? I mean, that would be your philosophy. You don't think people ought to have computers? You don't think that'd be on the internet and moving in that direction? Isn't that a fair assessment?
 
 [01:33:13] John Zerzan:  
-Yeah, I think that's well. That's one way to put it. I'm not.
+Yeah, I think that's well. That's one way to put it. I'm not-
 
 [01:33:17] Art Bell:  
-That is one way to put it.
+That is one way to put it, right?
 
 [01:33:18] John Zerzan:  
-It's not to deprive people of things, but it is to imagine a healthier place where people wouldn't be dependent on those things or trying to derive satisfaction from those things, which are destructive.
+It's not to deprive people of things, but it is to imagine a healthier place where people wouldn't be dependent on those things or trying to derive satisfaction from those things
+
+[01:33:30] Art Bell:  
+Hmm.
+
+[01:33:31] John Zerzan:  
+Which are destructive.
 
 [01:33:32] Art Bell:  
 I have one, two, three, four, five, seven computers here in the house. I have five vehicles, including my RV. So I just I'm enwrapped, enshrouded in technology, John.

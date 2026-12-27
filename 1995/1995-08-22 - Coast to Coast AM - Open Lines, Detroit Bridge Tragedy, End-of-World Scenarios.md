@@ -1893,7 +1893,7 @@ You swear this?
 I'll fax you a copy of it.
 
 [02:15:22] Art Bell:  
-No, I've got a copy. I mean, if this this must be the picture. God, I've got it here. It shows the. I would say the closest. Let's see if I'm right. There's the $500 and the $350 in a dollars in a blank spot in between.
+No, I've got a copy. I mean, if this this must be the picture. God, I've got it here. It shows the. I would say the closest. Let's see if I'm right. There's the $500 and the $350 and a blank spot in between.
 
 [02:15:39] Caller 26 (Dusty):  
 And off to the left-hand side, you can see the bankrupt square.

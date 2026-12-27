@@ -920,7 +920,19 @@ Okay, I just wanted to compliment you on your show. Art, you have a great show, 
 I have, yes.
 
 [01:44:29] Caller 1:  
-You have? Okay. Basically, the way they described the magnetic field propulsion system, yes. How and how the doctor would describe.
+Oh, you have? Okay.
+
+[01:44:30] Art Bell:  
+Yes.
+
+[01:44:31] Caller 1:  
+Basically, the way they described the magnetic field propulsion system.
+
+[01:44:35] Art Bell:  
+Yes.
+
+[01:44:35] Caller 1:  
+What, how, and whether or not, how the doctor would describe-
 
 [01:44:38] Art Bell:  
 Actually, I already asked him that with regard to the amplification of gravity.
