@@ -680,10 +680,10 @@ Well, yeah, and my husband kept saying, "No, I wasn't asleep." I go, "Yes, you w
 Do you know how much time had passed?
 
 [00:33:43] Caller 3:  
-Probably about we guessed anywhere from like an hour to forty five minutes to an hour.
+Probably about we guessed anywhere from like an hour to 45 minutes to an hour.
 
 [00:33:50] Art Bell:  
-Forty five minutes to an hour.
+45 minutes to an hour.
 
 [00:33:51] Caller 3:  
 Right,

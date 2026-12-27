@@ -515,7 +515,7 @@ I went there to investigate. I figured this had to be some form of optical illus
 Right.
 
 [01:18:43] Dale Kaczmarek:  
-At any the same time, they're very spontaneous, very random. I got there, could not find anybody to actually show me the location. Went there myself, began looking around. This is about maybe eight o'clock in the evening, a summer evening. This almost threw off for another half hour, forty-five minutes or so. I began to see a strange mist beginning to form between a small tombstone and a tree. Oh. Wasn't ground fog. Wasn't smoke. It wasn't haze. It wasn't the humidity in the air. It began darting around rapidly between a tree and a tombstone. Some parts were more translucent. Other parts were more visually opaque. I said, "Well, I must at least get this on film. See what I can maybe analyze it later."
+At any the same time, they're very spontaneous, very random. I got there, could not find anybody to actually show me the location. Went there myself, began looking around. This is about maybe eight o'clock in the evening, a summer evening. This almost threw off for another half hour, 45 minutes or so. I began to see a strange mist beginning to form between a small tombstone and a tree. Oh. Wasn't ground fog. Wasn't smoke. It wasn't haze. It wasn't the humidity in the air. It began darting around rapidly between a tree and a tombstone. Some parts were more translucent. Other parts were more visually opaque. I said, "Well, I must at least get this on film. See what I can maybe analyze it later."
 
 [01:19:23] Art Bell:  
 Of course.

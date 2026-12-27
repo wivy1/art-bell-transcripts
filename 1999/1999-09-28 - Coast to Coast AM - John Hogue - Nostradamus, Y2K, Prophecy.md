@@ -1318,7 +1318,7 @@ Nostradamus saw how much period of trouble before something changed.
 27 to 30 years. He talks about a 27-year war of the third Antichrist.
 
 [02:01:30] Art Bell:  
-Twenty-seven years of war.
+27 years of war.
 
 [02:01:32] John Hogue:  
 War and but he uses the word. There's a link to that in that July 1999 prophecy where he implies war by using the word Mars, the god of war, or the Martian planet.

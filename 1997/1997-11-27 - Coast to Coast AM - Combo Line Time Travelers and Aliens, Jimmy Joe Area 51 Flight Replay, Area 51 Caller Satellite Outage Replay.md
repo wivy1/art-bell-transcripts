@@ -1975,13 +1975,13 @@ So we're actually speaking to somebody. Let's see, 2018, 1997.
 Yeah, I was born in '91.
 
 [01:37:41] Art Bell:  
-So Twenty-one years ago.
+So 21 years ago.
 
 [01:37:43] Caller 18:  
 Yeah, I was born
 
 [01:37:44] Art Bell:  
-Twenty-one years in the future. I'm sorry.
+21 years in the future. I'm sorry.
 
 [01:37:46] Caller 18:  
 I don't think I'm old enough to listen to radio, but maybe like my parents had it on or something like that. But what do you want to know about the future? I mean, I don't.

@@ -977,7 +977,7 @@ Well, I think he should not have been driving that speed. I don't know how it ha
 Well, I really don't want to hammer the old boy who was driving. I mean, he said too, and I know that he was probably trying to do his job and trying to get away, and we really don't know that either. I just I've known that I've been in the front seat and somebody told me step on and go a little faster. I don't want to get a ticket, and I want to do my job, and I want to get hired for the next job. And I just I you know I heard you say that and I thought well it's just really not fair to this guy either. I mean he died too, so I don't know I don't know.
 
 [01:19:59] Art Bell:  
-So well I don't think that you can say that three times the legal limit. If you know they did a breakdown on CNN, you're what at two times the legal limit. I think forty eight times more likely to die at three times. I forget what the chances are, but you are very impaired at his alcohol level, very impaired, and from there you go into the stupor level. So there's no defending that.
+So well I don't think that you can say that three times the legal limit. If you know they did a breakdown on CNN, you're what at two times the legal limit. I think 48 times more likely to die at three times. I forget what the chances are, but you are very impaired at his alcohol level, very impaired, and from there you go into the stupor level. So there's no defending that.
 
 [01:20:27] Caller 15:  
 Well, that's true, but then again, they should have known. The people in the back seat should have known not to get in the car with somebody who was skunked, as you put it.

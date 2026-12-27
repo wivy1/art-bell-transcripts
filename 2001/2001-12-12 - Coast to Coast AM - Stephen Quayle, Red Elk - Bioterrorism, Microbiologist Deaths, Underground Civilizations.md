@@ -1412,7 +1412,7 @@ Okay, the ones that were there ten generations. This world, our number six, had 
 Red Elk, how close are we to this flip?
 
 [01:50:46] Red Elk:  
-Well, like I was telling your staff, I'll be very kind. I, you know, the Creator can't reveal everything; it, he won't. But nevertheless, twenty-five years in the year 2025, and I'm sure I'm covering it very, very well.
+Well, like I was telling your staff, I'll be very kind. I, you know, the Creator can't reveal everything; it, he won't. But nevertheless, 25 years in the year 2025, and I'm sure I'm covering it very, very well.
 
 [01:51:07] Art Bell:  
 So you think you'll make it?

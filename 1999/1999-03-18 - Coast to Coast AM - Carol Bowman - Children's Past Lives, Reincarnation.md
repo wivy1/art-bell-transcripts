@@ -2465,7 +2465,7 @@ Anyway, this is Central Oregon.
 Yes, sir.
 
 [03:21:49] Caller 24:  
-And two days ago on Tuesday, I came out from shopping from a store, and I saw people out there stand by their cars, pointing up in the sky. Saw the contrails. There are several straight lines, and I saw two jets that were making the lines. And within about half hour, forty five minutes, the whole sky was overcast.
+And two days ago on Tuesday, I came out from shopping from a store, and I saw people out there stand by their cars, pointing up in the sky. Saw the contrails. There are several straight lines, and I saw two jets that were making the lines. And within about half hour, 45 minutes, the whole sky was overcast.
 
 [03:22:13] Art Bell:  
 Yep. I know. I know. That's that's. Look, I've seen all my life. I've seen contrails. God, we all have jets make contrails, but they don't linger. And I've watched contrails, and they generally dissipate quite quickly. There are weather conditions that might cause them to linger a little longer than normal, but they don't turn into a complete clouded sky. No way.
