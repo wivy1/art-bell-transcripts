@@ -2435,10 +2435,10 @@ Yeah, I think he wrote a book about his adventures
 And and published his prophecies.
 
 [03:01:46] Art Bell:  
-All right, that's a good answer. On the wild card line, you're on the air with Sean Morton.
+All right, that's a good answer. On the wild card line, you're on the air with Sean Morton. Hi.
 
 [03:01:51] Caller 24 (Brian):  
-Hi. Hi. I missed a lot of your a lot of the show tonight. Great show. This is Brian from Albuquerque, and I was wondering about the those seven cities where he said they were going to have martial law declared, gun sweeps, and all.
+Hi. I missed a lot of your a lot of the show tonight. Great show. This is Brian from Albuquerque, and I was wondering about the those seven cities where he said they were going to have martial law declared, gun sweeps, and all.
 
 [03:02:03] Sean David Morton:  
 Yes. Los Angeles, Miami, Detroit, Philadelphia, Chicago, New York, and Washington D.C.
@@ -2457,15 +2457,15 @@ Yeah.
 [03:03:04] Sean David Morton:  
 So it's not going to be as bad. Many people will be moving out of the cities into the rural areas, simply because that's where the food and the water is, and because there are going to be so many natural catastrophes, specifically along the coast. California, Florida, New York City will be pretty much evacuated by 1999.
 
-There will be an attack on New York City by this Antichrist individual by July of 1999. It's one of the only prophecies that Nostradamus gives us. He doesn't play around. He gives us an exact date. Talks about July 7th of 1999. The new city is destroyed by some sort of atomic attack, and I believe that that's the beginning of a great 27-year twenty-seven-year war, which will, for a period of time, pit the United States against the Islamic republics, which will team up with China.
+There will be an attack on New York City by this Antichrist individual by July of 1999. It's one of the only prophecies that Nostradamus gives us. He doesn't play around. He gives us an exact date. Talks about July 7th of 1999. The new city is destroyed by some sort of atomic attack, and I believe that that's the beginning of a great 27-year war, which will, for a period of time, pit the United States against the Islamic republics, which will team up with China. And at that-
 
-[03:03:54] Art Bell:  
-Sounds great.
+[03:03:54] Caller 24 (Brian):  
+Sounds great, I guess.
 
 [03:03:55] Sean David Morton:  
-I guess. I'm sorry.
+I'm sorry?
 
-[03:03:56] Art Bell:  
+[03:03:56] Caller 24 (Brian):  
 Sounds great.
 
 [03:03:57] Sean David Morton:  

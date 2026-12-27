@@ -323,16 +323,16 @@ Or no, no, no, no. You and I just now talked about it. How can I know when it's 
 Just that's all for tonight.
 
 [00:32:26] Art Bell:  
-Thanks a lot. All right, you're welcome. I'm not that fast. Yes, I'd like to. I think I've said that before too. I would like to interview the man who wrote that. Great book. Be a fun interview, no doubt about it. First-time caller line. You're on the air.
+Thanks a lot. All right, you're welcome. I'm not that fast. Yes, I'd like to. I think I've said that before too. I would like to interview the man who wrote that. Great book. Be a fun interview, no doubt about it. First-time caller line. You're on the air. Hi.
 
 [00:32:40] Caller 6 (Bill):  
-Hi. Hi. This is Bill.
+Hi. This is Bill.
 
 [00:32:42] Art Bell:  
 Hello, Bill.
 
 [00:32:43] Caller 6 (Bill):  
-Yes. This is Art?
+Yes. Is this Art?
 
 [00:32:46] Art Bell:  
 What's your best guess, Bill?
@@ -344,7 +344,7 @@ This is Art?
 Yes.
 
 [00:32:50] Caller 6 (Bill):  
-You really don't sound like. Do we see? You never sound like Art, but you really don't sound like Art.
+You really don't sound like- You always say you never sound like Art, but you really don't sound like Art.
 
 [00:32:57] Art Bell:  
 You know, I can't even get a thrill out of that line anymore.
@@ -353,30 +353,28 @@ You know, I can't even get a thrill out of that line anymore.
 Oh, really?
 
 [00:33:01] Art Bell:  
-I know I don't sound.
+I know I don't sound- You see-
 
 [00:33:04] Caller 6 (Bill):  
-You see, you sound
+You sound really young.
 
 [00:33:04] Art Bell:  
-Really young. I've got to give you. Oh, thank you. I've got to give you an explanation of how things work in radio.
+I've got to give you- Oh, thank you. I've got to give you an explanation of how things work in radio.
 
 [00:33:11] Caller 6 (Bill):  
 Okay.
 
 [00:33:14] Art Bell:  
-You're either listening on an AM station or an FM station.
+You're either listening on an AM station or an FM station, right?
 
 [00:33:18] Caller 6 (Bill):  
 I'm listening to you on AM.
 
 [00:33:20] Art Bell:  
-AM.
-
-All
+AM. All right.
 
 [00:33:20] Caller 6 (Bill):  
-Right. Yes.
+Yes.
 
 [00:33:22] Art Bell:  
 There's.
@@ -565,7 +563,19 @@ You are plagued with interesting phone problems over there.
 Well, that's life in the big city.
 
 [00:44:09] Art Bell:  
-Maybe that is life in a big city these days, was an interesting laugh, which I'll recall and possibly record and play back. John, let's first talk about Echelon, all right? You saw the sixty minutes piece done on it, sure did. He did. Okay. Did you see the lady on there that said that she'd been privy to a conversation with Senator Helms?
+Maybe that is life in a big city these days, John. That was an interesting laugh, which I'll recall and possibly record and play back. John, let's first talk about Echelon, all right?
+
+[00:44:27] John A. Nolan:  
+Fine.
+
+[00:44:27] Art Bell:  
+You saw the 60 Minutes piece done on it?
+
+[00:44:31] John A. Nolan:  
+Sure did.
+
+[00:44:32] Art Bell:  
+He did. Okay. Did you see the lady on there that said that she'd been privy to a conversation with Senator Helms?
 
 [00:44:39] John A. Nolan:  
 Actually, I think she said Strom Thurmond.

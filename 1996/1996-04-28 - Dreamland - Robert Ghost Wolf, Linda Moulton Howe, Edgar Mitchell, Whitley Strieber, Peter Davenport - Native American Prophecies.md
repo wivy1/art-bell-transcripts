@@ -325,7 +325,7 @@ Uh huh.
 So now we're talking about actual fact of this is what we're feeling as a quickening. As that's occurring, we're also feeling it consciously because consciously, what I try to impress on people is that thought literally creates, and everything that we have around us is a result of that thought. In the Native American cultures, we all have stories of how we emerged from the inner earth. It's a commonality. Also, we all have stories of this time. The Hopi prophecies, which are very accurate at deter telling us about this time, are well over 10,000 years old, and they're so accurate it's frightening. And they describe social changes that we're talking about right now. They're talking about the social unrest. They're talking about the agitation of people, and the agitation of people is basically a result of being separated from their spiritual side.
 
 [00:35:30] Art Bell:  
-All right. Here's an example. I work a lot with current events. A six-year-old is accused of murder in the Bay Area, possibly even premeditated murder in killing a thirty-day-year-old infant. Two eight-year-olds involved released now, just on burglary charges. But our children killing our children from, or in the last decade, I should say, Robert, children's crime has increased about 300% the last ten years. Robert, you can't nobody can ignore that something's happening.
+All right. Here's an example. I work a lot with current events. A six-year-old is accused of murder in the Bay Area, possibly even premeditated murder in killing a thirty-day-year-old infant. Two eight-year-olds involved released now, just on burglary charges. But our children killing our children from, or in the last decade, I should say, Robert, children's crime has increased about 300% the last ten years. Robert, you can't- nobody can ignore that something's happening.
 
 [00:36:08] Robert Ghost Wolf:  
 Something's definitely happening, and part of what's happening is we are we are losing our humanity. We are losing our our soul. We are losing our spirit. It's 10 years ago. This was a strange metaphorical thing to talk about. Today, you go to universities and people are spending hundreds, if not thousands, of dollars, trying to understand it, including the scientists. We're starting to understand that everything that is going on within a human being, between illness, cancer, all of it, is related to emotional attitude. And when you're dealing in a world where parents no longer have time for their children, and children no longer have time for their parents, when the entire family structure has been basically desecrated, you're dealing with a sense of tremendous hopelessness. And hopelessness in any any situation with any, especially with a human being, will result in an outbreak of rage. And what we're seeing is is rage, and it doesn't really matter if it's a six-year-old or a fifty-year-old, because the human soul itself does not know age.
@@ -382,7 +382,7 @@ If we eliminate the metal from the disc, or if we go over the disc with a magnet
 Yes, I do know.
 
 [00:42:52] Robert Ghost Wolf:  
-And this is when you're in a state of confusion. Anybody in the state of confusion goes through a feeling of panic. And how do we react to panic? And unfortunately, we're reacting to panic through violence. What's happened in the Pacific, which is quite well known and well established over in Europe, which is where I heard it from from Denmark, is that there is basically a 7-mile hole. It was ripped open off the coast of South America in the ocean floor, and we've got millions and millions and millions of gallons literally pouring into the inner Earth is going to do something to rectify that.
+And this is when you're in a state of confusion. Anybody in the state of confusion goes through a feeling of panic. And how do we react to panic? And unfortunately, we're reacting to panic through violence. What's happened in the Pacific, which is quite well known and well established over in Europe, which is where I heard it from from Denmark, is that there is basically a 7-mile hole. It was ripped open off the coast of South America in the ocean floor, and we've got millions and millions and millions of gallons literally pouring into the inner Earth. And the Earth is going to do something to rectify that.
 
 [00:43:34] Art Bell:  
 Yes, I've had that feeling too. Many predicted Earth changes coming. Do you know what's coming? Do you think you know what's coming?
@@ -1156,10 +1156,10 @@ So there will be more apparent.
 Yes, and that same kind of phenomenon is going to happen in Alaska.
 
 [01:41:06] Art Bell:  
-In Alaska, what will happen in Alaska? You have many listeners now in Alaska. You're
+In Alaska, what will happen in Alaska? You have many listeners now in Alaska.
 
-[01:41:13] Robert Ghost Wolf:  
-Going to have a because of the warming and because of shifting that that's occurring up there, which is it's pretty exciting if you watch it, it must be having four or five earthquakes a week. It's going to disclose some ancient cities, ancient places where civilization will it'll be undeniable about our connection to the extraterrestrials and the fact that we're a lot older than 5,000 years old.
+[01:41:11] Robert Ghost Wolf:  
+You're going to have a- because of the warming and because of shifting that that's occurring up there, which is it's pretty exciting if you watch it, it must be having four or five earthquakes a week. It's going to disclose some ancient cities, ancient places where civilization will it'll be undeniable about our connection to the extraterrestrials and the fact that we're a lot older than 5,000 years old.
 
 [01:41:38] Art Bell:  
 Many say that have have we has man been here before, been and gone?

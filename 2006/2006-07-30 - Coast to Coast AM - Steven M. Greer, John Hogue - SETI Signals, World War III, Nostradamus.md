@@ -590,10 +590,22 @@ So, so what what could be learned from this? I mean, you know, I'm sorry that I 
 All right, buddy. Well, listen. You've scared the hell out of me.
 
 [01:56:12] John Hogue:  
-They they learned it. They learned it. They didn't do it again Twenty years after that, there was no German militarism. They finally, as a nation, understood that they can go a much more positive, life affirmative way. And we may
+They they learned it.
+
+[01:56:13] Art Bell:  
+So-
+
+[01:56:13] John Hogue:  
+They learned it.
+
+[01:56:13] Art Bell:  
+But-
+
+[01:56:14] John Hogue:  
+They didn't do it again 20 years after that. There was no German militarism. They finally, as a nation, understood that they can go a much more positive, life affirmative way. And we may be in one of-
 
 [01:56:24] Art Bell:  
-Be. I'm sure you're going to get a lot of questions about all of this at the top of the hour when we begin taking calls. In the meantime, just to get away from this for a moment, I would like to do it. You've been making accurate political predictions now for decades, particularly concerning the presidential elections. We've got a midterm coming up. What do you see?
+John, look, I'm sure you're going to get a lot of questions about all of this at the top of the hour when we begin taking calls. In the meantime, just to get away from this for a moment, I would like to do it. You've been making accurate political predictions now for decades, particularly concerning the presidential elections. We've got a midterm coming up. What do you see?
 
 [01:56:41] John Hogue:  
 Well, if there's no voting fraud, the Democrats will probably win, not because they deserve to win, but will probably win the House and the Senate back. But I'm not so sure that it's going to not look very similar to the way it was before. And if it does, and that is, then there's a lot of voter fraud going on. I do think, though, that time is against the current people in power to fix this. There's a tremendous frustration in the country because it seems like neither side is really engaged in the public's needs. If the Democrats were to win those seats, I think that there would probably be impeachment proceedings in the following year against President Bush. And I think that the Democrats would make the wrong assumption that the American people are behind them, and they're not. It's sort of like what happened with Le Pen and Chirac in France in the last five-year cycle of presidency. They have a two-step system of electing people in France, and there are a whole bunch of people run, and then it's the two people with the largest number of votes that run the final phase of the election. And Chirac had only one man running against him, and that was the extreme right-wing Le Pen. And everybody in France, except poor Mister Le Pen, seemed to get it that it wasn't a mandate towards Le Pen's neo-fascist ideas, but a statement of anger from frustrated French voters to Chirac. Now Chirac, the day after that secondary election, preliminary election, got up in front of the French people and said, "I've heard you. I understand what you're saying, and I will change what I'm doing." And he won. Le Pen then didn't get scarcely a vote. I'm seeing a similar thing building up in an American version of that. People are going to vote with their anger because that's what Leo and Saturn in Leo does. If people are unconscious of these forces, they tend to be reactive and angry rather than use that energy to initiate new and better ideas. It's a time for being up in arms, but you can be up in arms and smell the coffee about your own part in this, or you can throw it all on everybody else, and that's the habit. And I think what's going to happen is, if the Democrats regain the power of the two houses, they're going to get it as an anger vote, not as a support. And the sad thing is that many moderate Republicans will be thrown out if that happens. Very sad because then only the most radical neocon type people will be left on the Republican side to deal with this. Basically, it's going to be a repeat of 1994, only the tables are turned. And yes, if you remember, that was when the Democrats lost the House and Senate during the Clinton administration because they were so frustrated with Clinton back then, and in that process, a lot of moderate Democrats, centrist Democrats, were thrown out of office. Same thing now going to happen to the Republicans in 2006. Hello,
@@ -937,13 +949,25 @@ A couple of questions for you. First of all, I have dreams that come true pertai
 Well, the obvious response to that would be that we need more people.
 
 [02:33:38] John Hogue:  
-Yeah, I mean the the if you look in Iraq right now, you see a Vatican-sized complex that's become the American Embassy in Baghdad. You see seven permanent bases being built. That's where a lot of that money is going. There is. I'll make this prediction right here that beyond what's being said about leaving and pulling out, until America has an alternative source of fuel, the power, its great energies, and including the Western world, Europe, and all the same, same in the same boat, these people are going to be pulled deeper and deeper into the turbulence of the Middle East until they get off of these things because that's where it is. And if it, I am not at all surprised to see the next president actually reinstalling the draft because you have to guard the oil fields that keep your civilization going. I'm not saying I'm agreeing with this situation, but I'm simply. I
+Yeah, I mean the the if you look in Iraq right now, you see a Vatican-sized complex that's become the American Embassy in Baghdad. You see seven permanent bases being built. That's where a lot of that money is going. There is. I'll make this prediction right here that beyond what's being said about leaving and pulling out, until America has an alternative source of fuel, the power, its great energies, and including the Western world, Europe, and all the same, same in the same boat, these people are going to be pulled deeper and deeper into the turbulence of the Middle East until they get off of these things because that's where it is. And if it, I am not at all surprised to see the next president actually reinstalling the draft because you have to guard the oil fields that keep your civilization going. I'm not saying I'm agreeing with this situation, but I'm simply saying-
 
 [02:34:42] Art Bell:  
-Understand. No, this is a prophecy, not. Yeah. Not
+I understand. No, this is a prophecy, not-
+
+[02:34:45] John Hogue:  
+Yeah.
+
+[02:34:45] Art Bell:  
+Not-
 
 [02:34:46] John Hogue:  
-That that I do see a draft coming, and I would say that the people right now that a lot of the people that are against it will actually send their sons and daughters in five years to do it because it'll be a question of if you want to have your civilization run or not. So we're being pulled into the situation. So that's why this war is going to be so long and protracted. This is a the fact that the United Nations is now being pulled is pulling European nations to put a stabilizing force in Lebanon. There are prophecies in Nostradamus about the blue-hatted ones that come fight in the Middle East.
+That that I do see a draft coming, and I would say that the people right now that a lot of the people that are against it will actually send their sons and daughters in five years to do it because it'll be a question of if you want to have your civilization run or not. So we're being pulled into the situation. So that's why this war is going to be so long and protracted. This is a the fact that the United Nations is now being pulled is pulling European nations to put a
+
+[02:35:19] Art Bell:  
+Yeah.
+
+[02:35:20] John Hogue:  
+stabilizing force in Lebanon. There are prophecies in Nostradamus about the blue-hatted ones that come fight in the Middle East.
 
 [02:35:30] Art Bell:  
 Oh, that's right. There are,

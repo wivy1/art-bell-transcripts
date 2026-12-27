@@ -29,7 +29,13 @@ I don't know. I don't know if I believe it. I probably put it in the same gray b
 So you know, I'm going to try to find somebody who can explain this, but it is pretty weird. In all my life, now coming up on 55 years in June, you know I've had the normal kind of good to bad dreams, but always they relate in some way to the life I'm living presently. Never dumping me into the middle of somebody else's life. So I thought I'd toss that out. Maybe somebody out there can explain exactly what's happening, because I sure as hell can't. Open lines east of the Rockies. You're on the air. Hi.
 
 [00:15:00] Caller 1 (Travis):  
-Hello, Art. Hello. It's good to be on the air with you.
+Hello, Art.
+
+[00:15:01] Art Bell:  
+Hello.
+
+[00:15:02] Caller 1 (Travis):  
+It's good to be on the air with you.
 
 [00:15:04] Art Bell:  
 Glad to have you.
@@ -1139,7 +1145,7 @@ It couldn't find its navigational reference point, this particular star, so it k
 What did they do then?
 
 [01:33:56] Edward A. Dames:  
-Well, they kept on trying. They kept on trying to maneuver the spacecraft and send radio signals to turn it and to rotate it. And finally, it, you know, it. They don't. They did not know why it stopped. They did not know why it started tumbling either. They understood the problem in terms of lateral acceleration and all that, but they didn't understand why it tumbled. So what I did was diagnose that. Now I need to find out where the problem lies. Is it in software in the spacecraft, or software on the ground, or what? Is it? Human error on the ground,
+Well, they kept on trying. They kept on trying to maneuver the spacecraft and send radio signals to turn it and to rotate it. And finally, it, you know, it. They don't. They did not know why it stopped. They did not know why it started tumbling either. They understood the problem in terms of lateral acceleration and all that, but they didn't understand why it tumbled. So what I did was diagnose that. Now I need to find out where the problem lies. Is it in software in the spacecraft, or software on the ground, or what? Is it human error on the ground?
 
 [01:34:31] Art Bell:  
 And you need to do that before they send any more commands.
@@ -1167,6 +1173,9 @@ Correct,
 
 [01:35:23] Art Bell:  
 And would land separately.
+
+[01:35:24] Edward A. Dames:  
+Mm-hmm.
 
 [01:35:24] Art Bell:  
 In the last week, they're saying they might be detecting an extremely weak signal, maybe from the spacecraft.
