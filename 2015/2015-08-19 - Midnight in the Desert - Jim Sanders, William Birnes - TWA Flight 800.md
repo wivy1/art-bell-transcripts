@@ -125,28 +125,58 @@ And it did.
 Okay, what do we know about that? What leveled off at a at flight level what?
 
 [00:14:35] Jim Sanders:  
-13,000, just over 13,000 feet, because there was other traffic that had to hold for.
+13,000, just over 13,000 feet, because there was other traffic that
+
+[00:14:42] Art Bell:  
+Ah, okay.
+
+[00:14:42] Jim Sanders:  
+It had to hold for.
 
 [00:14:43] Art Bell:  
-Okay, so it was ordered to do that by air
+Okay, so it was ordered to do that by air traffic?
 
 [00:14:45] Jim Sanders:  
-Traffic. It was ordered to do that right by ATC.
+Right. It was ordered to do that, correct.
+
+[00:14:47] William Birnes:  
+Right, by ATC.
 
 [00:14:47] Art Bell:  
-Okay, good.
+Gotcha. Okay, good.
 
 [00:14:49] Jim Sanders:  
 Right, and so the CIA sends me a thing back, kind of a hate letter, which that's kind of the norm for me and them, and says that they simply do not have the ability to find such paperwork in their files, and it would be too burdensome for them to try to manually find it. That's their excuse for not being able to tell the world of their genius interpretation of what she clearly said, and we have her exact statement.
 
 [00:15:21] Art Bell:  
-Okay, so they didn't actually send Bob a letter saying, "By the way, we really hate you."
+Okay, so they didn't actually, down at the bottom of the letter, saying, "By the way, we really hate you."
 
 [00:15:27] Jim Sanders:  
-Ah, well, no, but things get really pissy, and I hope that's not too much of a swear word. No, no, no, between me and the FBI and the CIA and the Justice Department, when they found out that I had, they for some reason I don't know why because I got it legally, they didn't know I apparently didn't know that I got a hold out of their files legally. This visual of what actually happened, and they have really been, let's say, not happy since then.
+Ah, well, no, but things get really pissy, and I hope that's not too much of a swear word.
 
-[00:15:58] William Birnes:  
-Oh, I bet they know. They know that the truth is out there. But the reason that Flight 800 was there, and this is important too, is that that was a military operations area. That's Whiskey 104 over Southern Long Island, and that went hot because there was a test of this program called the Cooperative Engagement Capability that night. That was scheduled. What happened was there were thunderstorms over Chicago that night, and the connecting flight to Flight 800 was held up at O'Hare, so flight 800, which was an international flight, was held up so the connecting flight could get into JFK.
+[00:15:32] Art Bell:  
+No, no, no, no.
+
+[00:15:32] Jim Sanders:  
+Between me and the FBI and the CIA and the Justice Department, when they found out that I had, they for some reason I don't know why because I got it legally, they didn't know I apparently didn't know that I got a hold out of their files legally. This visual of what actually happened, and they have really been, let's say, not happy since then.
+
+[00:15:58] Art Bell:  
+Oh, I bet.
+
+[00:15:59] William Birnes:  
+You see, they know. They know that the truth is out there. But the reason that Flight 800 was there, and this is important too, is that that was a military operations area. That's Whiskey 104 over Southern Long Island, and that went hot because there was a test of this program called the Cooperative Engagement Capability that night. That was scheduled. What happened was there were thunderstorms over Chicago that night,
+
+[00:16:27] Art Bell:  
+Yes.
+
+[00:16:27] William Birnes:  
+And the connecting flight to Flight 800 was held up at O'Hare, so flight 800, which was an international flight,
+
+[00:16:35] Art Bell:  
+Mm.
+
+[00:16:35] William Birnes:  
+Was held up so the connecting flight could get into JFK.
 
 [00:16:39] Art Bell:  
 Sure,
@@ -158,22 +188,49 @@ That's why that plane was late going through Whiskey 104, not knowing the area w
 How late was it?
 
 [00:16:47] William Birnes:  
-Not warned, and the Navy
+Not warned, and the Navy was-
 
 [00:16:48] Art Bell:  
-Was how late? How late?
+How late? How late?
 
 [00:16:50] William Birnes:  
-About an hour. Yeah, about an hour. Yeah,
+About thirty minutes.
+
+[00:16:51] Jim Sanders:  
+About an hour.
+
+[00:16:52] William Birnes:  
+Yeah. Oh, about an hour. Yeah.
 
 [00:16:53] Art Bell:  
 An hour. That's a long time.
 
 [00:16:56] Jim Sanders:  
-Yeah, my wife worked for TWA, and at that time they would hold up planes, international in particular. They would hold them up a long, long time so that I get it wouldn't miss their connection.
+Yeah, my wife worked for TWA, and at that time they would hold up planes, international in particular. They would
+
+[00:17:02] Art Bell:  
+Sure.
+
+[00:17:02] Jim Sanders:  
+Hold them up a long, long time so that
+
+[00:17:04] Art Bell:  
+I get it.
+
+[00:17:04] Jim Sanders:  
+People wouldn't miss their connection.
 
 [00:17:06] Art Bell:  
-I get it. Is it Whiskey 104 or 108? 105. 105. Come on, guys, get your numbers right here. Whiskey 105. Okay,
+Yep, yep. I get it. Is it Whiskey 104 or 108?
+
+[00:17:09] Jim Sanders:  
+105.
+
+[00:17:10] William Birnes:  
+105. I'm sorry.
+
+[00:17:11] Art Bell:  
+Come on, guys, get your numbers right here. Whiskey 105. Okay,
 
 [00:17:14] Jim Sanders:  
 Right
@@ -206,10 +263,22 @@ How much?
 Zero bucks. Yeah, so they, Congress unofficially knew this, the truth about what had gone on out there. Not everybody in Congress, but the people at the very senior levels.
 
 [00:20:27] Art Bell:  
-All right, so there were all kinds of things out there in this whiskey one and five area. How big an area was that?
+All right, so there were all kinds of things out there in this Whiskey 105 area. How big an area was that?
 
 [00:20:33] Jim Sanders:  
-I can't give you the exact dimension, but it's huge. It's huge. It's huge, and CEC goes all the way down to Virginia Beach, Virginia, so and all the way up to Long Island.
+I can't give you the exact dimension, but it's huge.
+
+[00:20:36] Art Bell:  
+Okay.
+
+[00:20:36] Jim Sanders:  
+It's-
+
+[00:20:37] Art Bell:  
+Huge.
+
+[00:20:37] Jim Sanders:  
+Yeah, it's huge, and CEC goes all the way down to Virginia Beach, Virginia, so and all the way up to Long Island.
 
 [00:20:48] Art Bell:  
 All right. Is there any indication that the U.S. military had any sort of oh, I don't know, target vehicles that it was going to fly over the area for a test? In other words, was anything like that scheduled, or could you find out?
@@ -218,10 +287,16 @@ All right. Is there any indication that the U.S. military had any sort of oh, I 
 Yes.
 
 [00:21:06] Art Bell:  
-Yes.
+Yes?
 
 [00:21:06] Jim Sanders:  
-Linda Cabot, as well, two things. One, I have documents saying that they were going to use two different types of drones, and the other is there was a lady named Linda Cabot. Was at a Republican meeting near the shore near Westhampton, and she didn't even know it that night. But she was taking photos, took a photo of a drone that was over land, and that's important because one of the things the Sea Wolf has to do, and the CEC has to do, is to be able to track in civilian airliners. You have all the clutter of land, and they're supposed to be able to track that drone. Well, here's the drone over land,
+Linda Cabot has a- well, two things. One, I have documents saying that they were going to use two different types of drones, and the other is there was a lady named Linda Cabot. Was at a Republican meeting near the shore near Westhampton, and she didn't even know it that night. But she was taking photos, took a photo of a drone that was over land,
+
+[00:21:30] Art Bell:  
+Yes.
+
+[00:21:30] Jim Sanders:  
+And that's important because one of the things the Sea Wolf has to do, and the CEC has to do, is to be able to track in civilian airliners. You have all the clutter of land, and they're supposed to be able to track that drone. Well, here's the drone over land,
 
 [00:21:44] Art Bell:  
 Right,
@@ -236,19 +311,43 @@ When was this? What time?
 This was well. It was approximately. You know, cameras in those days didn't have the little gizmos that generally show up on pictures these days. But it was about you know an eight thirty time frame, just a few minutes at best before Flight 800 went down.
 
 [00:22:11] Art Bell:  
-Oh God! The radar signature. I mean, EGS is pretty good stuff even today. The radar they've got is extremely impressive. You know, a 747 presents one hell of a radar signature, right? Yes,
+Oh God! The radar signature. I mean, Aegis is pretty good stuff even today. The radar they've got is extremely impressive. You know, a 747 presents one hell of a radar signature, right?
 
 [00:22:27] Jim Sanders:  
-It does. Yes.
+Yes, it does. Yes.
 
 [00:22:29] Art Bell:  
-So. Are we concluding here that somebody on the ground is? Is your conclusion that somebody on the ground thought that they were firing at one of these drones, these targets, and mistakenly fired at a commercial airliner? Is that the bottom line here?
+So, are we concluding here that somebody on the ground- is this your conclusion that somebody on the ground thought that they were firing at one of these drones, these targets, and mistakenly fired at a commercial airliner? Is that the bottom line here?
 
 [00:22:48] Jim Sanders:  
 The thing you have to remember is the CEC. There's no human interaction. It's all computer.
 
 [00:22:55] William Birnes:  
-That's the whole point. A robot fired the missile. An algorithm fired the missile. No human intervention, exactly. And since Flight 800 was not supposed to be there, essentially what happened was the missile was targeted. It was launched. A platform was designated by a computer. The launch platform was executed. The missile was fired, and that's when Flight 800 flew through, and then had to settle down at 13,000 feet because there was air traffic overhead. And the missile, which was semi-active radar, homed in on a plane that wasn't supposed to be there.
+That's the whole point. A robot fired the missile. An algorithm fired the missile.
+
+[00:23:00] Art Bell:  
+Really?
+
+[00:23:00] William Birnes:  
+No human intervention, exactly. And since Flight 800 was not supposed to be there, essentially what happened was
+
+[00:23:08] Art Bell:  
+Right.
+
+[00:23:09] William Birnes:  
+The missile was targeted. It was launched. A platform was designated by a computer. The launch platform was executed.
+
+[00:23:20] Art Bell:  
+Mm.
+
+[00:23:20] William Birnes:  
+The missile was fired, and that's when Flight 800 flew through, and then had to settle down at 13,000 feet because there was air traffic overhead. And the missile, which was
+
+[00:23:30] Art Bell:  
+God.
+
+[00:23:30] William Birnes:  
+Semi-active radar, homed in on a plane that wasn't supposed to be there.
 
 [00:23:34] Art Bell:  
 Do you know what kind of homing mechanism this state-of-the-art at that time missile was using?
@@ -890,13 +989,25 @@ And that's
 Hold it, guys, one at a time. Okay, go ahead.
 
 [01:21:30] William Birnes:  
-No, I was just going to say that the 747s had been in service for decades, and if the center wing tank on its own because of a spark exploded, then you would think this would not be a one-off accident. There'd be other accidents like this, and you would think, as you just said, they would have grounded the entire 747 fleet. Darn right. And replaced whatever it was that caused the crash. They didn't, and still haven't.
+No, I was just going to say that the 747s had been in service for decades, and if the center wing tank on its own because of a spark exploded, then you would think this would not be a one-off accident. There'd be other accidents like this, and you would think, as you just said, they would have grounded the entire 747 fleet.
+
+[01:21:52] Art Bell:  
+Darn right.
+
+[01:21:52] William Birnes:  
+And replaced whatever it was that caused the crash. They didn't, and still haven't.
 
 [01:21:56] Art Bell:  
 Good point.
 
 [01:21:57] Jim Sanders:  
-I know for a fact, because of people I knew at that time before we got run over by the feds, I had a pretty good working relationship with some people that had a good answer for this. And the fact is, nobody believed the NTSB on this one. There was absolutely because there was no reason to believe them. They never presented any fact.
+I know for a fact, because of people I knew at that time before we got run over by the feds,
+
+[01:22:04] Art Bell:  
+Mm-hmm.
+
+[01:22:04] Jim Sanders:  
+I had a pretty good working relationship with some people that had a good answer for this. And the fact is, nobody believed the NTSB on this one. There was absolutely- because there was no reason to believe them. They never presented any fact.
 
 [01:22:20] Art Bell:  
 So you're saying the fleet wasn't grounded because nobody there believed all this?
@@ -905,10 +1016,40 @@ So you're saying the fleet wasn't grounded because nobody there believed all thi
 Exactly.
 
 [01:22:28] William Birnes:  
-Yes.
+Yes, and-
 
 [01:22:28] Art Bell:  
-Oh my God! Don't you think Boeing would have turned itself inside out to assure the American public that you can fly a 747? This was a Boeing. Yes, they never did. All of this is really good. The video is devastating, absolutely devastating. Caller, anything else?
+Oh my God!
+
+[01:22:29] William Birnes:  
+And don't you think Boeing would have- Boeing would have turned itself inside out to assure the
+
+[01:22:35] Art Bell:  
+Yes.
+
+[01:22:35] William Birnes:  
+American public that
+
+[01:22:36] Art Bell:  
+Of course.
+
+[01:22:36] William Birnes:  
+You could fly 747?
+
+[01:22:38] Art Bell:  
+Of course.
+
+[01:22:38] William Birnes:  
+This was a Boeing.
+
+[01:22:39] Art Bell:  
+Yes, of course.
+
+[01:22:39] William Birnes:  
+They never did.
+
+[01:22:41] Art Bell:  
+All of this is really good. The video is devastating, absolutely devastating. Caller, anything else?
 
 [01:22:49] Caller 2:  
 I'm glad they addressed it. Thank you, Art. You're the best in the world.
@@ -923,13 +1064,31 @@ Hi. This is Ron, and I'm out in Colorado.
 Okay, Ron. Please extinguish whatever's playing the program.
 
 [01:23:08] Caller 3 (Ron):  
-Yes, I got to do that right
+Yes, I got to do that right now.
 
 [01:23:09] Art Bell:  
-Now. You do indeed. Okay, is that good? It's good as long as it's off. It's good. Okay, go ahead.
+Yeah, you do indeed.
+
+[01:23:12] Caller 3 (Ron):  
+Okay, is that good?
+
+[01:23:13] Art Bell:  
+It's good. As long as it's off, it's good. Okay, go ahead.
 
 [01:23:17] Caller 3 (Ron):  
-Okay, well, I want to know if you're gentlemen there. I was in Houston at the time, and I had personal friends that were working with TWA, and they came home with the rumor from K from TWA, what was it, the Scuttlebutt in TWA, that there was another TWA airplane on the runway in front of the Flight 800, and it was taking off, and it was loaded with high-ranking union officials. It pulled to the side. The other one took off and took the hit. Now I don't know what that says, but
+Okay, well, I want to know if you're gentlemen there. I was in Houston at the time, and I had personal friends that were working with TWA,
+
+[01:23:27] Art Bell:  
+Mm-hmm.
+
+[01:23:28] Caller 3 (Ron):  
+And they came home with the rumor from K from TWA, what was it, the Scuttlebutt in TWA, that there was another TWA airplane on the runway in front of the Flight 800, and it was taking off, and it was loaded
+
+[01:23:44] Art Bell:  
+Oh.
+
+[01:23:44] Caller 3 (Ron):  
+With high-ranking Jewish officials. It pulled to the side. The other one took off and took the hit. Now I don't know what that says, but
 
 [01:23:51] Art Bell:  
 I kind of remember something about that, gentlemen.
@@ -941,10 +1100,16 @@ Or Flight 800 had pulled to the side because Flight 800 was a lifeguard, I belie
 Okay.
 
 [01:24:15] Caller 3 (Ron):  
-Okay. Well, sounded like some pretty stink to me. But anyway, thanks a lot. Agree
+Okay. Well, sounded like some pretty stink to me.
+
+[01:24:19] Art Bell:  
+Yeah.
+
+[01:24:19] Caller 3 (Ron):  
+But anyway, thanks a lot. Have a good night.
 
 [01:24:21] Art Bell:  
-With that. Okay. Let's go to Skype and Ben. Ben, wherever you are,
+I agree with that. Okay. Let's go to Skype and Ben. Ben, wherever you are,
 
 [01:24:27] Caller 4 (Ben):  
 Yakima, Washington.
