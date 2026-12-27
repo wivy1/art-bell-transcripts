@@ -631,7 +631,43 @@ Oh yeah, they got involved at that time. Colonel John B. Alexander was part of t
 Oh, I am a friend of Colonel Alexander.
 
 [00:29:05] John Hutchison:  
-Oh, I'm. He sent an email tonight to me saying there's some incorrections or some things wrong in that bio, so I emailed them back saying, yeah there probably is there's so much stuff going on I lose track because I never was I never attended anything at the Pentagon. Was that was that NIDS? John's working at NIDS now. He is, but that was when he was in the military. No, I believe when he was in the military, I think he was in the Inspector General's Department. Right. Because I phoned there one time because I was trying to. What happened was I was given different names of all these people that came at that time period in 1983. So it took me a long time to get their real names. Right. And a friend of mine, Lieutenant Colonel John Bearden. Right. Tom Bearden, that is, gave me the names, proper names, which allowed me to track down. Then other people came into the scene, like Jack Houck and McDonnell Douglas Aerospace, who did a non-classified experiment for two days and released the videos to me and documentation in his report. So he knew Colonel Alexander.
+Oh, I'm- He sent an email tonight to me saying there's some incorrection or some things wrong in that bio, so I emailed him back saying, "Oh, yeah, there probably is." There's so much stuff going on I lose track because I never was- I never attended anything at the Pentagon.
+
+[00:29:23] Art Bell:  
+Was that NIDS?
+
+[00:29:26] John Hutchison:  
+Well, John's working at NIDS now.
+
+[00:29:28] Art Bell:  
+He is, but that was when he was in the military?
+
+[00:29:32] John Hutchison:  
+No, I believe when he was in the military, I think he was in the Inspector General's Department.
+
+[00:29:39] Art Bell:  
+Right.
+
+[00:29:40] John Hutchison:  
+Because I phoned there one time because I was trying to- What happened was I was given different names of all these people that came at that time period in 1983. So it took me a long time to get their real names.
+
+[00:29:51] Art Bell:  
+Right.
+
+[00:29:52] John Hutchison:  
+And a friend of mine, Lieutenant Colonel John Bearden-
+
+[00:29:55] Art Bell:  
+Right.
+
+[00:29:56] John Hutchison:  
+Tom Bearden, that is, gave me the names, proper names-
+
+[00:29:58] Art Bell:  
+Okay.
+
+[00:29:58] John Hutchison:  
+Which allowed me to track down. Then other people came into the scene, like Jack Houck and McDonnell Douglas Aerospace, who did a non-classified experiment for two days and released the videos to me and documentation in his report. So he knew Colonel Alexander.
 
 [00:30:19] Art Bell:  
 I see.
@@ -667,21 +703,27 @@ Yeah. see. Nick was hammering away for a long time on this project to find answe
 As a matter of fact, on one of the videos, it says in block letters, I think TLC. So this ran on the Learning Channel.
 
 [00:31:58] John Hutchison:  
-Yeah, some of these were on the Learning Channel and Fox TV. I
+Yeah, some of these were on the Learning Channel and Fox TV. I gave-
 
 [00:32:04] Art Bell:  
-TLC. I see it as things fly off the table. That was a glass of something that just flew off the table with a cup in it or with a spoon in it.
+Yep. TLC. I see it.
+
+[00:32:05] John Hutchison:  
+Yeah.
+
+[00:32:06] Art Bell:  
+As things fly off the table. That was a glass of something that just flew off the table with a cup in it or with a spoon in it.
 
 [00:32:14] John Hutchison:  
 Spoon in it.
 
-I'm trying to think what that one would be. I got so, so many of these things, but they would find the art. Okay, when I do a show for Fox or TLC, I'm interviewed. They use the stock footage, and then they will get a guest on, like Jack Howcan McDonald Douglas or Colonel Alexander, who appeared on my behalf on TLC.
+I'm trying to think what that one would be. I got so, so many of these things, but they would find the art. Okay, when I do a show for Fox or TLC, I'm interviewed. They use the stock footage, and then they will get a guest on, like Jack Houck, McDonnell Douglas, or Colonel Alexander, who appeared on my behalf on TLC.
 
 [00:32:36] Art Bell:  
 I see.
 
 [00:32:37] John Hutchison:  
-Or many other people, Tom Balone. And
+Or many other people, Tom Valone and many others.
 
 [00:32:40] Art Bell:  
 Out of curiosity, what did John Alexander say about the Hutchison effect on TLC?
@@ -789,21 +831,24 @@ Ah, yes. The distance was up to 300 feet away, and that was confirmed to me by a
 300 feet.
 
 [00:37:22] John Hutchison:  
-300 feet away from the lab itself. He approached me and said, "These are the measurements I got. I don't know what they mean." I said, "Well, that's very interesting. I'll take them in consideration.
+300 feet away from the lab itself. He approached me and said, "These are the measurements I got. I don't know what they mean." And I said, "Well, that's very interesting. I'll take them in consideration."
 
 [00:37:33] Art Bell:  
 All right. What about a directional aspect? In other words, I would think one of the first things they would try and do is to focus and direct the effect, the Hutchison effect.
 
 [00:37:46] John Hutchison:  
-That was the idea, brilliant idea. The very brilliant scientist Jack Hauk McDonald Douglas, who felt that we could somehow focus this field, it would be self-lifting. So you could actually lift the whole lab itself up.
+That was the idea, brilliant idea of a very brilliant scientist, Jack Houck, McDonnell Douglas, who felt that we could somehow focus this field, it would be self-lifting. So you could actually lift the whole lab itself up.
 
-Yeah. All you need is an energy scavenging system, and you've got self-power.
+Yeah. And all you need is an energy scavenging system, and you've got self-power.
 
-[00:38:09] John Hutchison:  
-Huh.
+[00:38:09] Art Bell:  
+Uh-huh. Well, I don't know about that, but I can see-
 
-[00:38:12] Art Bell:  
-Well, I don't know about that, but I can see the military, for example, would want to focus this effect because if you could do that, oh my! All right, hold on, John. John Hutchison is my guest. I suggest you use this break, and I'm very serious about this. To go to my website, if you have access to a computer, go to Program, second item down, tonight's guest info, John Hutchison's name, and click on videos and photos of experiments. It's a knockout, I'm telling you. From Canada comes John Hutchison, discoverer of the Hutchison effect, which is on display on my website right now. If you'd like to go to `artbell.com`, go to a program tonight's guest info. You really do need to see these videos. Objects not levitating might be the wrong word. They just literally take up and go. I mean they rocket off the table. A multitude of objects made of all kinds of things, not just metal, but glass, liquids, plastics, metal that ends up misshapen on one end and softer on one end than the other, and all kinds of strange things. I just had a quick conversation during the news with Colonel Alexander.
+[00:38:14] John Hutchison:  
+Yeah.
+
+[00:38:14] Art Bell:  
+The military, for example, would want to focus this effect because if you could do that, oh my! All right, hold on, John. John Hutchison is my guest. I suggest you use this break, and I'm very serious about this. To go to my website, if you have access to a computer, go to Program, second item down, tonight's guest info, John Hutchison's name, and click on videos and photos of experiments. It's a knockout, I'm telling you. From Canada comes John Hutchison, discoverer of the Hutchison effect, which is on display on my website right now. If you'd like to go to `artbell.com`, go to a program tonight's guest info. You really do need to see these videos. Objects not levitating might be the wrong word. They just literally take up and go. I mean they rocket off the table. A multitude of objects made of all kinds of things, not just metal, but glass, liquids, plastics, metal that ends up misshapen on one end and softer on one end than the other, and all kinds of strange things. I just had a quick conversation during the news with Colonel Alexander.
 
 Really, really amazing stuff, and you've got to see it for yourself. All right, playing a little catch-up there. You know, looking again at these videos, one criticism somebody might make is, well, these are videos being played in reverse, and these are objects being dropped, not not going up as in levitating, or actually not levitating so much as just rocketing up. Now, I don't Having watched critically with that in mind, I don't think that's possible because some of these objects are doing motions that are not consistent at all with being dropped. In fact, some of them take off at angles. Some of them move sideways for a moment and then take off. No, I don't think that could be. In fact, there's one hovering near the broom. It kind of moves sideways and then takes off up. No, no, no. Couldn't be a reverse video. I'm sure you've heard that, right, John?
 

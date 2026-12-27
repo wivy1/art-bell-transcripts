@@ -629,9 +629,27 @@ Well, actually, you have the right point, but the wrong term. The eternal hell t
 Put another way, this is as bad as it gets.
 
 [00:59:05] Bruce Goldberg:  
-What as bad as you allow it to be? You see, you can always improve things. I mean, I have dramatic cases that are reported in both books. I mean, Ivy. There's a woman. Let's deal with Ivy for a moment. The real Ivy was murdered by the same man 20 times in 46 lives. He tried to murder her on three different occasions in her current life, and had she not have gone through this experience, she probably would be belly up or face down in her twenty-first experience of being killed by this man that we call Johnny in this life and Jacob in 1927 Buffalo life. So here's a woman who was constantly, the hell was simply being murdered by this guy. The victimization and the karmic retribution, if you will, of not learning the lesson of finally standing up to your rights and getting on with your life and removing this obsession, obsessive compulsive disorders, will be called, and to and to rise above this, and that was really the whole point of the book.
+What as bad as you allow it to be? You see-
 
-See, the Search for Grace book, the reason why that is very different from past lives, future lives, is because the Search for Grace not only is it a documented case, it's fully documented, but it also reads as a nonfiction murder mystery. You know, the Buffalo Police Department today consider the Grace Doze case an unsolved murder. And I had a very nice conversation with a man named Sandy Constantino, who is the Tonawanda where she was actually murdered, the chief of detectives. And he at least he was in 1992. And he said to me, he says, "Well, doctor, you know, we know who the murderer was." He's a real he's a history aficionado. And I said, "Sandy, you know who it is. Go ahead. Who is it?" Knowing police mentality, since I'm a forensic consultant, I knew he would assume it would be the husband. And I said, "Well, that's very good, Sandy. The problem was that Chester Doze had a broken leg the day of the murder, which of course was reported in newspapers." And he said, "Yeah." And I said, "Plus, he also didn't drive a car. He was also illiterate. So therefore, he must have unless he rented a cab and said, 'Excuse me, cab driver, take me to this place where I can murder my wife and then bring me home and help me get through the door of my collectors,' it wasn't the husband." He said, "Well, I guess you're right. So who was it?" And I said, "Well, you can't try a man for a past life murder. So don't worry about the actual real murderer."
+[00:59:08] Art Bell:  
+I see.
+
+[00:59:08] Bruce Goldberg:  
+You can always improve things. I mean, I have dramatic cases that are reported in both books. I mean, Ivy. There's a woman. Let's just deal with Ivy for a moment. The real Ivy was murdered by the same man 20 times in 46 lives.
+
+[00:59:19] Art Bell:  
+Mm.
+
+[00:59:20] Bruce Goldberg:  
+He tried to murder her on three different occasions in her current life, and had she not have gone through this experience, she probably would be belly up or face down in her twenty-first experience of being killed by this man that we call Johnny in this life and Jacob in 1927 Buffalo life. So here's a woman who was constantly, the hell was simply being murdered by this guy. The victimization and the karmic retribution, if you will, of not learning the lesson of finally standing up to your rights and getting on with your life and removing this obsession, obsessive-compulsive disorder's what we call it, and to rise above this, and that was really the whole point of the book.
+
+See, The Search for Grace book, the reason why that is very different from Past Lives, Future Lives, is because The Search for Grace not only is it a documented case, it's fully documented, but it also reads as a nonfiction murder mystery. You know, the Buffalo Police Department today consider the Grace Doze case an unsolved murder. And I had a very nice conversation with a man named Sandy Constantino, who is the Tonawanda where she was actually murdered, the chief of detectives. And he at least he was in 1992. And he said to me, he says, "Well, doctor, you know, we know who the murderer was." He's a real he's a history aficionado. And I said, "Sandy, you know who it is. Go ahead. Who is it?" Knowing police mentality, since I'm a forensic consultant, I knew he would assume it would be the husband. And I said, "Well, that's very good, Sandy. The problem was that Chester Doze had a broken leg the day of the murder, which of course was reported in newspapers." And he said, "Yeah." And I said, "Plus, he also didn't drive a car. He was also illiterate. So therefore, he must have unless he rented a cab and said, 'Excuse me, cab driver, take me to this place where I can murder my wife and then bring me home-'"
+
+[01:00:49] Art Bell:  
+Yeah.
+
+[01:00:50] Bruce Goldberg:  
+"'And help me get through the door on my crutches,' it wasn't the husband." He said, "Well, I guess you're right. So who was it?" And I said, "Well, you can't try a man for a past life murder. So don't worry about the actual real murderer."
 
 [01:01:01] Art Bell:  
 Well, all right. Through your assistance, has Grace been murdered for the last time?

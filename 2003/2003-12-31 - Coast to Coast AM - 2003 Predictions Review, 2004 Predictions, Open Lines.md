@@ -1648,7 +1648,7 @@ Yes, you are. You need to give me the big picture of what's going to happen. Are
 No. Well, basically, what's happened is that there is a bookkeeping situation that is being imposed with five of the big banks, which is intentionally imposed in order to covertly steal money from people.
 
 [01:10:52] Art Bell:  
-Okay.
+Okay. All right.
 
 [01:10:52] Caller 25:  
 Roger Lear. Roger Lear talks.
