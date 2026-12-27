@@ -529,11 +529,8 @@ The last minute. Okay.
 [00:58:29] Charles Maxwell:  
 If you're scrubbing, yeah.
 
-[00:58:30] Unknown Speaker 1:  
-Yeah.
-
-[00:58:31] Art Bell:  
-All right, this is quite remarkable, and there is a very rendered high definition aerial photograph that I'm seeing of that crop circle. And here we go. Oh, a very good job. What a good job of rendering. And now you show the craft.
+[00:58:30] Art Bell:  
+Yeah. All right, this is quite remarkable, and there is a very rendered high definition aerial photograph that I'm seeing of that crop circle. And here we go. Oh, a very good job. What a good job of rendering. And now you show the craft.
 
 [00:58:52] Charles Maxwell:  
 Yeah, we take it to bits.
@@ -773,15 +770,21 @@ Okay,
 That's pretty amazing. I'll check that out. Thanks.
 
 [01:19:17] Art Bell:  
-It is amazing. Thank you. Thank you very much. Going to Skype for Wayne.
+It is amazing. Thank you.
 
-[01:19:22] Caller 4:  
+[01:19:18] Charles Maxwell:  
+Yeah.
+
+[01:19:19] Art Bell:  
+Thank you very much. Going to Skype for Wayne.
+
+[01:19:22] Caller 4 (Wayne):  
 Hi there.
 
 [01:19:23] Art Bell:  
 Hi.
 
-[01:19:24] Caller 4:  
+[01:19:24] Caller 4 (Wayne):  
 I earlier on you made your guest made a reference to the Chilbolton radio telescope crop circle, and I was, you know, I've always been really fascinated by that one, particularly the response where they show it looks like a bizarre radio antenna, kind of like a fractal antenna.
 
 [01:19:44] Charles Maxwell:  
@@ -790,26 +793,23 @@ Yes, I know exactly what you're talking about. Yes.
 [01:19:46] Art Bell:  
 So do I.
 
-[01:19:47] Caller 4:  
+[01:19:47] Caller 4 (Wayne):  
 Is that is that a real crop circle, or is that?
 
-[01:19:51] Unknown Speaker 2:  
-Okay,
+[01:19:51] Charles Maxwell:  
+Okay, I'm going to be brutally honest with you now. The first of all, I didn't mention Chilbolton earlier, but I should have. So, thank you. The antenna array, I have no idea, and the reason I don't is because I'm only willing to comment on circles I was in physically that I studied or that I got really, or that we got, you know, fantastically reliable data about blown nodes. And if that's the case, there has to be a lot of photographic evidence. I like to talk to people who have been in this circle. This is just kind of doing primary context research. Do you know what I mean?
 
-[01:19:52] Charles Maxwell:  
-I'm going to be brutally honest with you now. The first of all, I didn't mention Chilbolton earlier, but I should have. So, thank you. The antenna array, I have no idea, and the reason I don't is because I'm only willing to comment on circles I was in physically that I studied or that I got really, or that we got, you know, fantastically reliable data about blown nodes. And if that's the case, there has to be a lot of photographic evidence. I like to talk to people who have been in this circle. This is just kind of doing primary context research. Do you know what I mean?
-
-[01:20:29] Caller 4:  
+[01:20:29] Caller 4 (Wayne):  
 Right.
 
 [01:20:30] Charles Maxwell:  
 Going to Chilbolton, the antenna. I really don't know. I can tell you that the disc, the ASCII disc in the face, as much as people have fallen in love with that thing, is fake. It came down over three days, and I know this because Andreas Mueller went down there to Chilbolton and talked to a farm manager, and he said, clear as day, it was a three-day formation. So, the ASCII disc that everyone goes nuts about, with the alien, the typical grey, holding that disc is undoubtedly fake.
 
-[01:21:00] Caller 4:  
+[01:21:00] Caller 4 (Wayne):  
 Thank you.
 
 [01:21:01] Art Bell:  
-You're very welcome. Thank you for carrying the call. We appreciate it.
+You're very welcome. Thank you for caring to call. We appreciate it.
 
 [01:21:06] Art Bell:  
 And let's go here to the phone. You're next. Whoever you are.
@@ -967,11 +967,14 @@ Yes.
 [01:27:31] Caller 7:  
 And I'm not a total skeptic, but I kind of look at all things in a roundabout way. Now, crop circles-I've heard many people speak of them. Most everyone of them have approached them from the idea of debunking them, and then they mostly find out they can debunk about 93% of them, except the other 7% as being real. And I would kind of think, from my skepticism, that maybe there's 7% of people who can fool that person. But in this guy, in is it this guy's name is Charles? Is it?
 
-[01:28:13] Unknown Speaker 3:  
-That's
+[01:28:13] Art Bell:  
+Yeah.
 
-[01:28:14] Unknown Speaker 4:  
-Correct. Yeah. Yes.
+[01:28:13] Charles Maxwell:  
+That's correct, yep.
+
+[01:28:14] Art Bell:  
+Yes.
 
 [01:28:15] Caller 7:  
 Hi. In your case, I would say there is a good possibility that observing crop circles triggered something in your mind that answered some questions in your mind, and that you came to these worthwhile conclusions and built something, which may be the right thing, may not. But I've seen elephants in the clouds, so to speak. You know, your imagination can be stimulated, and it can confirm.

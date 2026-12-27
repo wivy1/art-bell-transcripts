@@ -457,9 +457,6 @@ Well, how would you like to deal with a company that sold you an annuity and sen
 [00:59:58] Art Bell:  
 Uh-oh, uh-oh. Something is happening to our connection, Harry. Well, there you have it, ladies and gentlemen. You heard it. Fortunately, it occurred right at a break point. We're at the bottom of the hour. I think that maybe the guys in the suits at the phone company just pulled the plug on us. Sounds pretty conspiratorial, huh? God, why did we break up the phone company? All right, well we'll get Harry Browne back on the air here in just a moment, and we'll continue. It is the half-hour mark. It never fails. This time, fortunately, you got to hear it happen. You heard the break up and then the final disconnect. Can't even hold a line from one end of the country to the other. Oh, Ma Bell!
 
-[01:01:47] Unknown Speaker 1:  
-Oh.
-
 [01:02:29] Art Bell:  
 Here I am. Well, actually, that was kind of cool. It was possible on our end to actually hear the deterioration in the phone line and hear the disconnect tones begin to plague us in the last few moments. Then finally, a crackling, distorted end as we lost Harry Browne. But we have him back, and he will be back in just a moment. Ah, the phone company. Now we are going to Bosnia. I don't want to. Harry Browne doesn't want to, most of you don't want to. Bill Clinton wants to, Bob Dole wants to. We don't, but we're going to go. It's obvious. In fact, really, there are they've already got troops on the ground, preparing the way for many more. The real news, if you're going to get it out of Bosnia, is not going to come from the American press. I guarantee that. I guarantee it. As a matter of fact, we had to wait till earlier today to finally get a poll, and the president's position, by the way, on Bosnia is deteriorating since the speech. ABC reported that last night. But the real news is going to come from Europe. It's going to come from the BBC, it's going to come from Radio Australia, it's going to come from all around the world. And if you want the real news, you've got to have short wave. Okay, Harry Browne. Hopefully you're there.
 
@@ -623,10 +620,10 @@ Well,
 We discussed part. We discussed part of this before. The question is, can it be done in four years? In my book, Why Government Doesn't Work, I lay out a six-year plan. But instead of being like the Republicans' plan, where all the goodies are supposed to come at the end of the program, they're all loaded at the front of this program. We repeal the income tax the first year. We cut government in half the first year. We balance the budget the first year. Then we continue to cut from there. We sell off federal assets, assets that the government has acquired that it has no constitutional business owning, like 52% of the western lands, like all the pipelines and the mineral rights and the oil rights and all these other things. And we use the first proceeds that we get to buy annuities for all people who are dependent on Social Security today, so that they will have fixed contracts that they can depend on for the rest of their lives. Then we continue selling assets and use those proceeds to pay down the federal debt. And if we can get it down all the way to zero, get the federal debt down to zero, then we can eliminate the interest expense from the budget, and we should be able to operate the federal government on $100 billion a year. We could accomplish that whole program in six years, but 90% of it would be done within four years.
 
 [01:19:12] Art Bell:  
-All right, Harry. Here's something to run into. You say you would sell off a lot of federal assets. I live here in Nevada, where the majority of the land, great majority, is owned or owned overwhelming
+All right, Harry. Here's something to run into. You say you would sell off a lot of federal assets. I live here in Nevada, where the majority of the land, great majority, is owned or owned-
 
 [01:19:25] Harry Browne:  
-Majority
+Overwhelming majority.
 
 [01:19:25] Art Bell:  
 Possessed by the U.S. government. If you were, I'm not a tree hugger, but if you were to take all this land away and sell it off, maybe pay off our debt, do whatever you're going to do with it. Arguably, the miners would begin their strip mining. The people would take down the old growth, all of it stripped away. What about environmental concerns? Do you have any?
@@ -1115,7 +1112,7 @@ All right. Well, look-
 I can go on and on and on.
 
 [02:03:14] Art Bell:  
-I'm sure you could if you had the time, but you don't, Harry. That would have been fun had we had more time. It has been a blast. I wish you all the luck in the world. All right, that'll have to do it, Harry Browne. What a pleasure.
+I'm sure you could if you had the time, but you don't. Harry, that would have been fun had we had more time. It has been a blast. I wish you all the luck in the world. All right, that'll have to do it, Harry Browne. What a pleasure.
 
 [02:03:27] Harry Browne:  
 Thank you very very much.
@@ -1125,9 +1122,6 @@ Take care. Good night.
 
 [02:03:29] Harry Browne:  
 Good night.
-
-[02:04:12] Unknown Speaker 2:  
-Oh.
 
 [02:05:06] Art Bell:  
 Here comes Open Line Talk Radio for the remainder of the program. Good morning, everybody. I'm Art Bell. You wanted a peek at libertarianism, and you got a really good look over the last three hours. That was mainline libertarianism, purity. Briefly, a look at the news, and you talk about anything you want to. Pacific Northwest is inundated, wet weather. Understates it. Floods have torn up a lot of the state of Washington. It's moving south now. The rivers are out of their banks up there. It's pretty awful, actually. Northern Oregon now getting hit as the whole thing begins to move south. Sandbags and levees, the order of the day. 16 counties now declared disaster areas. Great weather, huh, folks?
@@ -1333,7 +1327,7 @@ Midnight at the Oasis.
 [02:20:58] Art Bell:  
 Ah, what a voice! People either love this or hate it. I'm one of the people who love it. Probably the probably my desert that does it, and her voice.
 
-[02:21:12] Unknown Speaker 3 (recording):  
+[02:21:12] Unknown Speaker 1 (recording):  
 Now, here again, Art Bell.
 
 [02:21:14] Art Bell:  
@@ -1384,7 +1378,7 @@ Well, that certainly wouldn't have any effect.
 [02:22:40] Caller 13:  
 Well, he's had these interests. When DioGuardi did not get reelected, he became the head of the Albanian lobby here in the United States. We also have, for instance, an aide to Senator Dole. Her name is Mira Baratta. She is of Croatian heritage.
 
-[02:23:00] Unknown Speaker 4 (recording):  
+[02:23:00] Unknown Speaker 2 (recording):  
 First-time callers, area 702-727-1222.
 
 [02:23:06] Caller 13:  
@@ -2056,10 +2050,10 @@ If you stand there and you stare at it,
 Yeah,
 
 [03:00:33] Art Bell:  
-It sure as hell looks like it's moving. Yeah,
+It sure as hell looks like it's moving.
 
 [03:00:36] Caller 23:  
-Because
+Yeah, because I-
 
 [03:00:36] Art Bell:  
 Like it dips down and comes back up. But that is that is sir sir that is an optical conclusion.

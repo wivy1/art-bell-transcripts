@@ -334,10 +334,7 @@ Pardon?
 As in out loud.
 
 [00:47:19] Betty Andreasson Luca:  
-Yes.
-
-[00:47:21] Unknown Speaker 1:  
-Yes.
+Yes. Yes.
 
 [00:47:22] Art Bell:  
 Was there any specific message that they wanted you to bring back? I understand there were some experiments performed on you, medical experiments.
@@ -801,22 +798,19 @@ Excellent.
 [01:32:13] Linda Moulton Howe:  
 His story began around three o'clock in the afternoon, when he was cutting underbrush from the swampy forest behind his house, from nowhere a small being appeared, dressed in a sparkly metallic blue bodysuit. The eyewitness thought that the being looked like a four-foot-tall old man with pale skin that appears to be scarred, like burn scars. And Scott Hopkins and others have had drawings from abductees who have drawn the surface of some of the beings that they've encountered as looking like it was pocked with scars. Now what follows on tape is the eyewitness's account of what happened next.
 
-[01:32:55] Linda Moulton Howe (recording):  
-And so Hicks, you stepped to the right.
-
-[01:32:58] Unknown Speaker 2 (recording):  
-And it's like he gets all blurry, and it's like he's doing a, it's like he's vibrating.
+[01:32:55] Unknown Speaker 1 (recording):  
+And so Hicks, you stepped to the right. And it's like he gets all blurry, and it's like he's doing a, it's like he's vibrating.
 
 [01:33:06] Linda Moulton Howe (recording):  
 Okay.
 
-[01:33:07] Unknown Speaker 2 (recording):  
+[01:33:07] Unknown Speaker 1 (recording):  
 It's like his features are contorted.
 
 [01:33:09] Linda Moulton Howe (recording):  
 Okay.
 
-[01:33:10] Unknown Speaker 2 (recording):  
+[01:33:10] Unknown Speaker 1 (recording):  
 And that's when I got up, and of course this all happens in seconds, and it's like he's standing there vibrating, almost like he's doing a jitterbug or something, vibrating away. 
 
 And down through the trees comes another guy, and this other guy, while he's coming down, it sounds like a hive of bees, and he's got a metallic blue uniform on. And if you was back in that woods, you'd wonder, how did those guys get down? Because those big trees, the limbs would actually overlap each other in places. You know what I'm saying?
@@ -824,13 +818,13 @@ And down through the trees comes another guy, and this other guy, while he's com
 [01:33:59] Linda Moulton Howe (recording):  
 Right.
 
-[01:34:01] Unknown Speaker 2 (recording):  
+[01:34:01] Unknown Speaker 1 (recording):  
 It looked like this thing was inside some kind of a tunnel of air. And looking back on it, if I was to say what it was, it looked to me like kind of a technologically advanced form of an elevator. And in other words, I feel like there was something maybe maybe a mile up in the sky that has technology to make a wind tunnel, and these things go up and down inside of a wind tunnel.
 
 [01:34:33] Linda Moulton Howe (recording):  
 Okay.
 
-[01:34:34] Unknown Speaker 2 (recording):  
+[01:34:34] Unknown Speaker 1 (recording):  
 Because when the second guys come down, like you say, coming down, they sound just like a hive of bees. 
 
 And so coming from the south, headed north, there's a noise. I thought it was kind of like a, in some ways, like a real smooth-sounding helicopter. It had a kind of a high-pitched whine to it. So it gets up to practically above our heads, and motor cuts. I hear some popping sounds. And I look up, and here's a flying saucer, and it's dropping like a ton of lead. And I'm thinking that thing is crashing. And I think that before this this point, I didn't have any fear. Anyway, the thing is dropping, and it probably gets to about I don't know twenty or thirty feet above these big fir trees out there, and it lets out a noise, and it goes like that, and the wind from that thing that that when it did that, it stopped in the air there above the tree tops, and the wind from it when it did that, it was flipping these big fir trees back and forth so violently. I thought the top was going to snap on them and fall down on them. I mean, these trees are just flipping around violently. And my clothes are flopping back and forth, and my hair was flying all around. And that thing up there, you can hear air coming out of it, and you can hear kind of like a bearing on the outside. You know, to me, it kind of reminded me of a train going along a track, because I can hear clickety click, clickety click, clickety click.
@@ -838,92 +832,92 @@ And so coming from the south, headed north, there's a noise. I thought it was ki
 [01:36:22] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[01:36:23] Unknown Speaker 2 (recording):  
+[01:36:23] Unknown Speaker 1 (recording):  
 And now that flying saucer is over my head, and they're probably, well, I'd estimate maybe fifty, sixty feet away.
 
 [01:36:32] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[01:36:33] Unknown Speaker 2 (recording):  
+[01:36:33] Unknown Speaker 1 (recording):  
 It's over my head, and it's over their head.
 
 [01:36:35] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[01:36:35] Unknown Speaker 2 (recording):  
+[01:36:35] Unknown Speaker 1 (recording):  
 And it's up there hovering.
 
 [01:36:36] Linda Moulton Howe (recording):  
 How big?
 
-[01:36:40] Unknown Speaker 2 (recording):  
+[01:36:40] Unknown Speaker 1 (recording):  
 Well, in diameter, I'd say 50, 60, 70, 80 feet, something like that.
 
 [01:36:47] Linda Moulton Howe (recording):  
 Okay. And at the tree top level,
 
-[01:36:51] Unknown Speaker 2 (recording):  
+[01:36:51] Unknown Speaker 1 (recording):  
 Well, it's probably twenty, thirty feet above above the tops of the tallest tree there, but
 
 [01:36:56] Linda Moulton Howe (recording):  
 Okay.
 
-[01:36:57] Unknown Speaker 2 (recording):  
+[01:36:57] Unknown Speaker 1 (recording):  
 It's up there, and it's like they're staring over at me.
 
 [01:36:59] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[01:37:01] Unknown Speaker 2 (recording):  
+[01:37:01] Unknown Speaker 1 (recording):  
 And and it's just like I'm standing still, and it's almost like I'm scared to even swallow.
 
 [01:37:08] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[01:37:10] Unknown Speaker 2 (recording):  
+[01:37:10] Unknown Speaker 1 (recording):  
 You know, I'm thinking if I stand real still, maybe maybe they didn't even see me. You know. And and anyway, somewhere in this situation, and and this really sounds like BS, Sean. It's like over there, way these specks clustered together, and it's like they collected together in the shape of a wolf with horns and a long tail. And the specks collected together, and they move towards me real fast. But it's like I couldn't even duck. And it's like when they get to me, it's like I got an electric shock, which really makes it sound like a B.S. shot.
 
 [01:38:01] Linda Moulton Howe (recording):  
 No.
 
-[01:38:01] Unknown Speaker 2 (recording):  
+[01:38:01] Unknown Speaker 1 (recording):  
 I know it does.
 
 [01:38:03] Linda Moulton Howe (recording):  
 No. No, it doesn't. You saw the color of the fur, or the blue. Can you describe the color of what it was that suddenly formed in the air, out of which this wolf with the horns and the out in the tail came?
 
-[01:38:16] Unknown Speaker 2 (recording):  
+[01:38:16] Unknown Speaker 1 (recording):  
 Well, it's like it didn't have any color. I would, to me, it's like probably in the old days when you would watch a black and white television.
 
 [01:38:25] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[01:38:26] Unknown Speaker 2 (recording):  
+[01:38:26] Unknown Speaker 1 (recording):  
 It's, it's...
 
 [01:38:26] Linda Moulton Howe (recording):  
 You mean it had a black and or like an X ray look to it?
 
-[01:38:32] Unknown Speaker 2 (recording):  
+[01:38:32] Unknown Speaker 1 (recording):  
 Well, I don't feel like it was a real animal, but I mean.
 
 [01:38:35] Linda Moulton Howe (recording):  
 But it was like you were seeing a picture form in the air and then come at you.
 
-[01:38:39] Unknown Speaker 2 (recording):  
+[01:38:39] Unknown Speaker 1 (recording):  
 To me, it was kind of like a transparent, like like specks collected together. I can't even explain it.
 
 [01:38:45] Linda Moulton Howe (recording):  
 And so this object, or this, this we'll call it, these particles formed into this image is is coming towards you.
 
-[01:38:53] Unknown Speaker 2 (recording):  
+[01:38:53] Unknown Speaker 1 (recording):  
 Yeah, it's like it's on me. I mean, just like they collected and and on me. That's all I can say.
 
 [01:39:01] Linda Moulton Howe (recording):  
 Okay, and then what happened?
 
-[01:39:03] Unknown Speaker 2 (recording):  
-It seems to me like when this took place, it's like I felt like it was being laughed at. Like maybe there's a cackle maybe there's cackling or something.
+[01:39:03] Unknown Speaker 1 (recording):  
+It seems to me like when this took place, it's like I felt like it was being laughed at. Like maybe there's a cackle or something.
 
 [01:39:15] Linda Moulton Howe (recording):  
 Okay.
