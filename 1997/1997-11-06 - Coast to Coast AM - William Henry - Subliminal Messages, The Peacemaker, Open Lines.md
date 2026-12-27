@@ -1118,7 +1118,7 @@ Spokane,
 Spokane, Washington, KJ. Yeah. All right.
 
 [01:28:26] Caller 12 (Judd):  
-Yes. My name is Judd. Very, very important program tonight, Art and William. I just want to quote a couple of quick verses from the first chapter Genesis. I never hear anybody quote, and the 26th verse, which supports what you're saying, I think somewhat, William. It says, "And God said, 'Let us make man in our image, after our likeness.' The plural, and then it clarifies it in the 27th when it says, 'So God created man in His own image, in the image of God created He him, male and female created He them.' Why this is overlooked in theology, I do not understand, but it shows that God was dealing with some kind of a contemporary intelligence.
+Yes. My name is Judd. Very, very important program tonight, Art and William. I just want to quote a couple of quick verses from the first chapter Genesis. I never hear anybody quote, and the 26th verse, which supports what you're saying, I think somewhat, William. It says, "And God said, 'Let us make man in our image, after our likeness.'" The plural, and then it clarifies it in the 27th when it says, 'So God created man in His own image, in the image of God created He him, male and female created He them.' Why this is overlooked in theology, I do not understand, but it shows that God was dealing with some kind of a contemporary intelligence.
 
 [01:29:15] William Henry:  
 It's not overlooked. I beg to differ. It's a, it's something you trip over if you're at all astute, and then you begin to look into it, and you begin to look within at the esoteric meaning of that term and what that actually represents, and then you're first terrified, then you're enlightened.

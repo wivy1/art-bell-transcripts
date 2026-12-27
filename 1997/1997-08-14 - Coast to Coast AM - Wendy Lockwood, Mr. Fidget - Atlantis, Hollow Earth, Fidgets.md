@@ -4158,7 +4158,7 @@ Yeah, I'd like to give a plug for that too. It's maybe the only thing that'll sa
 Gotta agree with you.
 
 [03:14:52] Mr. Fidget:  
-And I, yeah, and I mean, I'm not one to, I don't like to go out on the political limb, you know, I like to kind of keep it safe. But in reality, okay, I want to, and I know you never allow biblical quotes at all, Art, but I want to say Genesis 1:30 says, "I give you every green herb to use as meat, meaning food, fuel, ingestions, and it was used throughout the centuries. And for some reason, some guys back in 1935 thought that they knew better, and I'm really amazed.
+And I, yeah, and I mean, I'm not one to, I don't like to go out on the political limb, you know, I like to kind of keep it safe. But in reality, okay, I want to, and I know you never allow biblical quotes at all, Art, but I want to say Genesis 1:30 says, "I give you every green herb to use as meat," meaning food, fuel, ingestions, and it was used throughout the centuries. And for some reason, some guys back in 1935 thought that they knew better, and I'm really amazed.
 
 [03:15:19] Art Bell:  
 So that's not like part of the DEA manual, huh?

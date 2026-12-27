@@ -1019,7 +1019,7 @@ Yes, sir.
 These entities clandestinely operate in men's mind. They seed ideas in very fertile ground, where the stakes are high. Again, the garden has to be fertile with extremism and hate.
 
 [02:01:05] Art Bell:  
-Father Malachi Martin said something that will always stick with me, like the remark passed on by John Lear. Father Martin said to me, "Art, there are many, many perfectly possessed people in the world. You can walk in the streets of Manhattan. They've made their deal long ago with Satan, and they're quite content in this life with what they are reaping, and the deal they have made. And when you pass them on the street, you can feel a chill. " Said Father Martin, 'You know you're passing them.' He called them the perfectly possessed, and he said there are more than you want to believe there are.
+Father Malachi Martin said something that will always stick with me, like the remark passed on by John Lear. Father Martin said to me, "Art, there are many, many perfectly possessed people in the world. You can walk in the streets of Manhattan. They've made their deal long ago with Satan, and they're quite content in this life with what they are reaping, and the deal they have made. And when you pass them on the street, you can feel a chill." Said Father Martin, 'You know you're passing them.' He called them the perfectly possessed, and he said there are more than you want to believe there are.
 
 [02:01:44] Edward A. Dames:  
 They're Manchurian candidates, and they can enjoy the rest of their life in any way they want to enjoy it, but they're gone forever after that, and that's a heavy price

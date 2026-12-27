@@ -1187,7 +1187,7 @@ About a mile away.
 Yes.
 
 [01:37:23] Richard C. Hoagland:  
-And I had called Ron's attention as a geologist, and I'd sent him, you know, imagery, and I said, "Look at this. Does it make sense geologically to have this degree of what we call rectilinear organization, right angle stuff? And he looked at it, and he looked at the unprocessed frames, and we did a whole five-hour show. And during that show, remember, we discussed a model which had these peaks as ancient archeologies.
+And I had called Ron's attention as a geologist, and I'd sent him, you know, imagery, and I said, "Look at this. Does it make sense geologically to have this degree of what we call rectilinear organization, right angle stuff?" And he looked at it, and he looked at the unprocessed frames, and we did a whole five-hour show. And during that show, remember, we discussed a model which had these peaks as ancient archeologies.
 
 [01:37:53] Art Bell:  
 Yes, my model, pyramids,
