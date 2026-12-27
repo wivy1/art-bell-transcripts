@@ -77,25 +77,28 @@ Yes.
 I happen to know because of my connections with the Bigelow Foundation that his monitor was Ed Dames, even though he had not said that in the book.
 
 [00:11:51] Art Bell:  
-Well, he all but says it, but doesn't say it on the show.
+Well, he all but says it, but doesn't say it on the air.
 
 [00:11:54] Barbie Taylor:  
-Right, and of course that's all come out since.
+Right, right. And of course that's all come out since then.
 
 [00:11:55] Art Bell:  
 His monitor definitely was Ed Dames.
 
 [00:11:57] Barbie Taylor:  
-Right.
-
-[00:11:58] Barbie Taylor:  
-Well, I happen to know that because of the things that I had known through the Bigelow Foundation, I also knew, and in fact I remember back when you were doing your show Area 2000. I remember you talking at the time. In fact, it was George Knapp was on your show one time, and he was talking about this is when Ed Dames was in the New Mexico area.
+Right. Well, I happen to know that because of the things that I had known through the Bigelow Foundation, I also knew, and in fact I remember back when you were doing your show Area 2000. I remember you talking at the time. In fact, it was George Knapp was on your show one time, and he was talking about this is when Ed Dames was in the New Mexico area.
 
 [00:12:17] Art Bell:  
 Right.
 
 [00:12:18] Barbie Taylor:  
-And do you remember when he was saying that there was going to be a very large ship, and it was going to be landing in New Mexico, and there would be these reptilian children? Yes. Okay. Do you remember all of that?
+And do you remember when he was saying that there was going to be a very large ship, and it was going to be landing in New Mexico, and there would be these reptilian children, and-
+
+[00:12:29] Art Bell:  
+Yes.
+
+[00:12:30] Barbie Taylor:  
+Okay. Do you remember all of that?
 
 [00:12:31] Art Bell:  
 Oh yes.

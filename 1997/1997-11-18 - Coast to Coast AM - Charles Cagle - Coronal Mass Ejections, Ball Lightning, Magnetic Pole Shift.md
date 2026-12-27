@@ -581,7 +581,7 @@ Right.
 In what way?
 
 [00:48:02] Charles Cagle:  
-Well, it became evident. I see. I happened to find a little ball lightning incident that took place in 1886, and it was recorded in Scientific American. And nine persons were affected by this, and the evidence was that if you analyze the injuries today, these people were actually received a really strong dose of fast neutrons.
+Well, it became evident. I- see, I happened to find a little ball lightning incident that took place in 1886, and it was recorded in Scientific American. And nine persons were affected by this, and the evidence was that if you analyze the injuries today, these people were- actually received a really strong dose of fast neutrons.
 
 [00:48:31] Art Bell:  
 Fast neutrons.
@@ -590,7 +590,7 @@ Fast neutrons.
 Fast neutrons.
 
 [00:48:34] Art Bell:  
-Fast neutrons from ball lightning.
+Fast neutrons from ball lightning?
 
 [00:48:35] Charles Cagle:  
 Yeah. As soon as they were exposed to it, and they said it was very bright and it was humming, which means you know it was oscillating between the two current modes.
@@ -599,16 +599,34 @@ Yeah. As soon as they were exposed to it, and they said it was very bright and i
 Right.
 
 [00:48:42] Charles Cagle:  
-And that's a very common signature of ball lightning. The hums, and as it was oscillating, it reaches, it actually begins to produce in the in its core can produce neutrons, and doesn't strip them away from pre-existing atoms, but actually generates them, makes them on the spot.
+And that's a very common signature of ball lightning. The hums, and as it was oscillating, it reaches- it actually begins to produce in the- in its core can produce neutrons, and doesn't strip them away from pre-existing atoms, but actually generates them, makes them on the spot.
 
 [00:49:02] Art Bell:  
 Generates neutrons. All right, now be careful. We're not scientists here, but I guess my question would be, does that mean some sort of fusion process is underway?
 
 [00:49:14] Charles Cagle:  
-No. In fact, fusion—we can get to that in a little bit, but that wasn't the source of the neutrons. In fact, fusion can occur in ball lightning, and of course that was probably the big interest in ball lightning, because here was a stable plasma. You know, here we build these. We spent $40 billion over 40 years building these tokamaks and whatnot at Princeton and.
+No. In fact, fusion—we can get to that in a little bit, but that wasn't the source of the neutrons. In fact, fusion can occur in ball lightning, and of course that was probably the big interest in ball lightning, because here was a stable plasma. You know, here we build these. We spent $40 billion over 40 years building these tokamaks and whatnot at Princeton and-
 
 [00:49:39] Art Bell:  
-Right. We want fusion. We want to figure out fusion. We want to understand. I'm sorry, fusion. Yeah. And we want to figure out how to create it, then how to contain it, and how to sustain it.
+Right. We want fission. We want to figure out fission.
+
+[00:49:41] Charles Cagle:  
+Fusion, yeah.
+
+[00:49:41] Art Bell:  
+We want to understand-
+
+[00:49:42] Charles Cagle:  
+We have fission. We-
+
+[00:49:43] Art Bell:  
+I'm sorry, fusion.
+
+[00:49:44] Charles Cagle:  
+Yeah.
+
+[00:49:44] Art Bell:  
+And we want to figure out how to create it, then how to contain it, and how to sustain it.
 
 [00:49:49] Charles Cagle:  
 Yes.
@@ -620,13 +638,25 @@ And ball lightning is that sometimes you say.
 Sure. Yeah. It's you know here it is. It has this big, huge energy density. You know, per unit volume, has seems to be self-confined, and if it's even a few seconds confined, it's far longer confined than anything that $40 billion and 40 years have bought us.
 
 [00:50:11] Art Bell:  
-Yeah, that's true. I mean, they have produced only, I think, a very fraction of a second haven't they? Yeah. Yeah.
+Yeah, that's true. I mean, they have produced only, I think, a very fraction of a second, haven't they?
+
+[00:50:17] Charles Cagle:  
+Yeah.
+
+[00:50:17] Art Bell:  
+Yeah.
 
 [00:50:18] Charles Cagle:  
-Well, this begin I begin to develop this model and I begin to realize that this was a pretty ubiquitous structure and I begin to see you know the sun was actually blowing magnetotoroidal bubbles. You know I say magnetotoroidal and that's a new term. I hate coined terms, but it's more descriptive than magnetosphere because it's really a toroidal structure. The sun blows them. It ejects them out into space. They stay together. They hang together. And
+Well, this begin- I begin to develop this model and I begin to realize that this was a pretty ubiquitous structure and I begin to see you know the sun was actually blowing magnetotoroidal bubbles. You know I say magnetotoroidal and that's a new term. I hate coined terms, but it's more descriptive than magnetosphere because it's really a toroidal structure. The sun blows them. It ejects them out into space. They stay together. They hang together. And
 
 [00:50:45] Art Bell:  
-Okay, the sun is beginning to get very, very active all of a sudden. We've been through now several years of a real lull. I'm a ham operator. When the sun is not active, when there are not a lot of sunspots and solar storms going on and all the rest of it, things in ham radio get very boring. The frequencies are not active, but all of a sudden, in the last oh, I don't know, several months, we've been having these great big eruptions. As a matter of fact, several months ago, CNN made a big deal out of this ejecta, more than a the normal sun flare. They said ejecta, it's a giant ejecta, and CNN said it's headed right at Earth. Yep. And actually, it sort of missed, but it was a gigantic ejecta, and if it had had to hit Earth, what would have occurred?
+Okay, the sun is beginning to get very, very active all of a sudden. We've been through now several years of a real lull. I'm a ham operator. When the sun is not active, when there are not a lot of sunspots and solar storms going on and all the rest of it, things in ham radio get very boring. The frequencies are not active, but all of a sudden, in the last oh, I don't know, several months, we've been having these great big eruptions. As a matter of fact, several months ago, CNN made a big deal out of this ejecta, more than a the normal sun flare. They said ejecta, it's a giant ejecta, and CNN said it's headed right at Earth.
+
+[00:51:30] Charles Cagle:  
+Yep.
+
+[00:51:30] Art Bell:  
+And actually, it sort of missed, but it was a gigantic ejecta, and if it had had to hit Earth, what would have occurred?
 
 [00:51:42] Charles Cagle:  
 Well, if you know, typically, what happens when a coronal mass ejection hits the Earth? The first thing it does is it boosts the Earth's magnetic field. Acts like a, I don't know, I hate to use this analogy, but it acts like a force field. It's a natural feedback mechanism that it hits the magnetotoroid or magnetosphere of the Earth, and it really boosts the ring current and the field expands. And as it expands, then it basically kind of acts like a protection against this big blast of ions. And which is typically, if it's a coronal mass ejection that's hung together, then it's magnetically confined itself, and so it's like you know it slams into the earth. The earth's field expands, and when it expands, there is a ring current associated with the earth.
