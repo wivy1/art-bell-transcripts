@@ -308,10 +308,16 @@ Well, he is essentially getting zapped, but because of it being essentially like
 Right?
 
 [00:32:59] Caller 7:  
-And it's a fantastic picture. And then, as well as on the front page, or not the front page, but the first page of the article is a picture of a fellow sitting on top of a disc, and that receiving 1.5 million volts in lighting up an incandescent bulb from a Tesla coil. Yep. And it's a fantastic picture in here. So if people are not quite clear on what they're talking about in terms of the Tesla coils and the Van de Graaff generators, they need to get a copy of this National Geographic, and they can get a little bit of an idea of what's going on in terms of this type of electrical current.
+And it's a fantastic picture. And then, as well as on the front page, or not the front page, but the first page of the article is a picture of a fellow sitting on top of a disc, and that receiving 1.5 million volts in lighting up an incandescent bulb from a Tesla coil.
+
+[00:33:20] Art Bell:  
+Yep.
+
+[00:33:21] Caller 7:  
+And it's a fantastic picture in here. So if people are not quite clear on what they're talking about in terms of the Tesla coils and the Van de Graaff generators, they need to get a copy of this National Geographic, and they can get a little bit of an idea of what's going on in terms of this type of electrical current.
 
 [00:33:40] Art Bell:  
-All right. Well, I really appreciate the tip for everybody. And if you really want see what is done with one of these, with respect to testing at high voltage, on what is considered to be anti-gravitic material, you go up there and download those two video clips, and it'll blow your mind, guaranteed. West of the Rockies, you're on the air. Hi.
+All right. Well, I really appreciate the tip for everybody. And if you really want to see what is done with one of these, with respect to testing at high voltage, on what is considered to be anti-gravitic material, you go up there and download those two video clips, and it'll blow your mind, guaranteed. West of the Rockies, you're on the air. Hi.
 
 [00:34:06] Caller 8:  
 Hi, Art.
@@ -2605,17 +2611,38 @@ Okay, that's right. You're not. West of the Rockies. You're on the air with Caro
 [02:30:52] Caller 36:  
 Good evening, Art, and your guest, Caroline.
 
-[02:30:56] Caroline Davies:  
+[02:30:56] Art Bell:  
 Yes.
 
+[02:30:56] Caroline Davies:  
+Evening.
+
 [02:30:57] Caller 36:  
-Two things. First of all, excuse me. 10,500 years, or 12,500 years ago, is the date of all the monuments according to the stars. Whether that's when they were built or that's some significance, I don't know. But that's the date of you know they all line up with the stars, including the Sphinx, is 12,500 years ago. And the second was about the today. I heard something on the news. It was very interesting. I just caught the end of it, and it was something about something being 150,000 years older than they originally thought. That's right. And the archaeologists were in an uproar.
+Two things. First of all, excuse me. 10,500 years, or 12,500 years ago, is the date of all the monuments according to the stars. Whether that's when they were built or that's some significance, I don't know. But that's the date of you know they all line up with the stars, including the Sphinx, is 12,500 years ago.
+
+[02:31:19] Caroline Davies:  
+Mm-hmm.
+
+[02:31:21] Caller 36:  
+And the second was about the- Today I heard something on the news. It was very interesting. I just caught the end of it, and it was something about something being 150,000 years older than they originally thought.
+
+[02:31:37] Art Bell:  
+That's right.
+
+[02:31:38] Caller 36:  
+And the archaeologists were in an uproar.
 
 [02:31:41] Art Bell:  
 That's right.
 
+[02:31:42] Caroline Davies:  
+Mm-hmm.
+
 [02:31:42] Caller 36:  
 What was that?
+
+[02:31:43] Art Bell:  
+Uh, I-
 
 [02:31:43] Caller 36:  
 It tells me a lot about the archaeologists.

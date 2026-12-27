@@ -757,8 +757,17 @@ All right. Well, in the interest of stopping this, the reason I asked is because
 [01:16:14] Lyn Buchanan:  
 I seriously doubt it.
 
+[01:16:16] Art Bell:  
+Hmm.
+
 [01:16:17] Paul H. Smith:  
-Actually, there was a science. This is Paul again. A science fiction novel written by Andre Norton. Oh, probably 30 years ago, maybe called *Star Gate*, that had to do with a device that you could walk through and put you on another planet. That's right. And I suspect they may have got the name from that.
+Actually, there was a science- This is Paul again. A science fiction novel written by Andre Norton. Oh, probably 30 years ago, maybe called *Star Gate*, that had to do with a device that you could walk through and it put you on another planet.
+
+[01:16:31] Art Bell:  
+That's right.
+
+[01:16:31] Paul H. Smith:  
+And I suspect they may have got the name from that.
 
 [01:16:33] Art Bell:  
 That's what I thought. All right.
@@ -1760,22 +1769,25 @@ Because I don't want people hurting people.
 Why do you claim that they are hurting people? There are so many people that believe in that and go to these people looking for positive answers.
 
 [02:36:04] Lyn Buchanan:  
-Well, I didn't say that they hurt people. What I said was that when I define occult, that's how I define it. Minus ten points for using hackneyed phrases here, but when it comes to the occult, I avoid it like the plague. When you
+Well, I didn't say that they hurt people. What I said was that when I define occult, that's how I define it. Minus ten points for using hackneyed phrases here, but when it comes to the occult, I avoid it like the plague.
 
 [02:36:23] Caller 5:  
-When when you talk about the occult, in your sense of being, would you include the theosophy societies?
+When you talk about the occult, in your sense of being, would you include the theosophy societies?
 
 [02:36:32] Art Bell:  
-We're just you know we're dealing with words here only. He defines the occult in a negative way. There are other spiritual realms that are not negative. You simply wouldn't call them a cult. I think that's about right, isn't it, Lyn? That's right. Uh-huh.
+We're just you know we're dealing with words here only. He defines the occult in a negative way. There are other spiritual realms that are not negative. You simply wouldn't call them occult. I think that's about right, isn't it, Lyn?
+
+[02:36:51] Lyn Buchanan:  
+That's right. Uh-huh.
 
 [02:36:53] Caller 5:  
 Okay, uh, question number two: In the future, or can you see in the future, maybe far distant, maybe nearer, a religion of science that may be taught in the high schools or colleges?
 
 [02:37:06] Lyn Buchanan:  
-A religion or
+A religion, uh, of sci-
 
 [02:37:07] Caller 5:  
-a religion of science, meaning to include the type of work that you're doing as being portrayed maybe in a religious sense.
+A religion of science, meaning to include the type of work that you're doing as being portrayed maybe in a religious sense.
 
 [02:37:17] Art Bell:  
 Well, let's not tag the religious thing to it. Let's just ask: Can you envision remote viewing ever being taught in colleges, universities?

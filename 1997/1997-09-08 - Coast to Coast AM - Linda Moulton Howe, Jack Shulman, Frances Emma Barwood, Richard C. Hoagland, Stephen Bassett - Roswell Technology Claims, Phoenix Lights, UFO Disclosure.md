@@ -413,7 +413,13 @@ But I've kept abreast in science. I read extensively in it.
 Well, how does somebody with that background become a Washington lobbyist, and that's where you are in Washington, right?
 
 [00:57:01] Stephen Bassett:  
-Exactly. Well, when I decided to get into this area professionally, I can tell you that I'm sure any of the researchers know this. This field is now so vast, so complex, so extensive that anybody that thinks they can just sort of come in late and become a UFO researcher, you know, Bing Bang, is really kind of fooling themselves. It's just an enormous task. I tried to find a niche that I thought I could bring most of my skills to bear, and where that was not being a researcher, but rather consulting to researchers, providing support for them. As you know, most researchers in the field are self-funded and certainly underfunded. They don't have a lot of staff. They're out there on their own, and professional help, whether it's political consulting or lobbying or fundraising, organizational work, is hard to come by. Yes. And I felt that this was something I could provide. I also had the means to live in Washington, very frugally, and knew the area very well. So I said, okay, I'll set up here, and try to make that the niche. And it's really worked out very very well.
+Exactly. Well, when I decided to get into this area professionally, I can tell you that I'm sure any of the researchers know this. This field is now so vast, so complex, so extensive that anybody that thinks they can just sort of come in late and become a UFO researcher, you know, Bing Bang, is really kind of fooling themselves. It's just an enormous task. I tried to find a niche that I thought I could bring most of my skills to bear, and where that was not being a researcher, but rather consulting to researchers, providing support for them. As you know, most researchers in the field are self-funded and certainly underfunded. They don't have a lot of staff. They're out there on their own, and professional help, whether it's political consulting or lobbying or fundraising, organizational work, is hard to come by.
+
+[00:57:54] Art Bell:  
+Yes.
+
+[00:57:55] Stephen Bassett:  
+And I felt that this was something I could provide. I also had the means to live in Washington, very frugally, and knew the area very well. So I said, okay, I'll set up here, and try to make that the niche. And it's really worked out very very well.
 
 [00:58:06] Art Bell:  
 All right. How did you connect with Councilwoman Barwood?
@@ -956,7 +962,7 @@ All lifting bodies kind of look the same, all right. But it shouldn't be lying i
 All right. Well, that's quite a full plate you've got there, and that'll all be dispensed on the 11th. And if anybody wants tickets for it, it's area code 818-952-4195. That's 818-952-4195. And Frances, anything you want to say to the people of Phoenix here in the last moment or so.
 
 [02:05:16] Frances Emma Barwood:  
-Well, it's kind of not particularly to Phoenix, but to Richard. First of all, Richard, thank you so much. And on your invitation that I got, it says four one three five.
+Well, it's kind of not particularly to Phoenix, but to Richard. First of all, Richard, thank you so much. And on your invitation that I got, it says four one three five. I hope-
 
 [02:05:26] Richard C. Hoagland:  
 No, it's four one nine five.
@@ -968,7 +974,19 @@ Okay, but it says eight one eight nine five two four one three five.
 That was an old number, I think, which they changed.
 
 [02:05:33] Frances Emma Barwood:  
-Okay, good. As long as people can still get you. And one thing my husband said was because he's in electronics, Bell. The thing with Bell Labs, they did the first installation of photovoltaic systems in 1956. Yes. And they, it was like nothing, you know, no gradual into this. It was immediately into it. And back in the early '70s, when they were teaching transistors and diodes, and he was in school, they knew what it did, but they didn't know how it did it. And if they invented it, why didn't they know how?
+Uh-oh. Okay, good. As long as people can still get you.
+
+[02:05:35] Richard C. Hoagland:  
+Yes.
+
+[02:05:36] Frances Emma Barwood:  
+And one thing my husband said was because he's in electronics, Bell. The thing with Bell Labs, they did the first installation of photovoltaic systems in 1956.
+
+[02:05:47] Art Bell:  
+Oh, yes.
+
+[02:05:48] Frances Emma Barwood:  
+And they, it was like nothing, you know, no gradual into this. It was immediately into it. And back in the early '70s, when they were teaching transistors and diodes, and he was in school, they knew what it did, but they didn't know how it did it. And if they invented it, why didn't they know how?
 
 [02:06:09] Art Bell:  
 Oh, it's all a very good. It's a very good point. Well, anyway, Frances, we all want to wish you luck in the recall election today.

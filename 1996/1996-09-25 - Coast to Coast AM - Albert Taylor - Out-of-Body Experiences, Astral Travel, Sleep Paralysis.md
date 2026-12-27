@@ -712,22 +712,64 @@ You're disconnected from the physical, but you haven't transitioned from the bod
 Now that would be scary.
 
 [01:12:32] Albert Taylor:  
-Yeah. Well, you know, this is what got me. I was listening to you, Art, and here you are conducting a tour to Jerusalem. That's right. And you're telling me this is scary.
+Yeah. Well-
+
+[01:12:33] Art Bell:  
+But-
+
+[01:12:33] Albert Taylor:  
+You know, this is what got me. I was listening to you, Art, and here you are conducting a tour to Jerusalem.
+
+[01:12:40] Art Bell:  
+That's right.
+
+[01:12:41] Albert Taylor:  
+And you're telling me this is scary?
 
 [01:12:43] Art Bell:  
 Well.
 
 [01:12:48] Albert Taylor:  
-I think that's kind of fun.
+I think that's kind of funny.
 
 [01:12:48] Art Bell:  
-I'm an adventurous person, but I've not yet tried it. OBE. Well,
+Well, I'm an adventuresome person, but I've not yet tried it, OBE.
 
 [01:12:53] Albert Taylor:  
-I would rather do this than take on real terrorists or take a risk. I feel a lot safer doing this than going to Jerusalem.
+Well, I would rather do this than take on real terrorists or take a risk.
+
+[01:12:59] Art Bell:  
+Oh, boy.
+
+[01:12:59] Albert Taylor:  
+I feel a lot safer doing this than going to Jerusalem.
 
 [01:13:02] Art Bell:  
-Well, I wouldn't say Jerusalem would be a good place to go. Not right now. This morning. Not this morning. Anyway, so you will. That's the beginning stage. You can actually just feel yourself leaving your body, and you can do this simply by when this paralysis sets in, consciously wishing it to be so.
+Well, I wouldn't say Jerusalem would be a good place to go-
+
+[01:13:06] Albert Taylor:  
+Not right now.
+
+[01:13:06] Art Bell:  
+This morning. Not this morning. Anyway, so you will. That's the beginning stage.
+
+[01:13:13] Albert Taylor:  
+Mm-hmm.
+
+[01:13:13] Art Bell:  
+You can actually just feel yourself-
+
+[01:13:16] Albert Taylor:  
+Floating upward.
+
+[01:13:16] Art Bell:  
+Leaving your body, and you can do this simply by when this paralysis sets in-
+
+[01:13:21] Albert Taylor:  
+Mm-hmm.
+
+[01:13:21] Art Bell:  
+Consciously wishing it to be so.
 
 [01:13:25] Albert Taylor:  
 Well, the first thing you have to do, you'll be at this fork in the road where you'll want to panic or fearful thoughts.

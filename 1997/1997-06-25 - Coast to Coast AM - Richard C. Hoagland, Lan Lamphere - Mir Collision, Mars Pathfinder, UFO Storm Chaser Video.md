@@ -1367,13 +1367,19 @@ Yes, sir. Turn your radio off, please.
 Oh, is that why the commercial is on?
 
 [02:16:45] Art Bell:  
-We have a tape delay, so you're on the air.
+We have a tape delay, sir. You're on the air.
 
 [02:16:46] Caller 12:  
 Oh, I see. Oh, fantastic. First of all, I want to say that bless you. It's a blessing that you have the show like this, an open forum for the people.
 
 [02:16:57] Art Bell:  
-That is true. That is a blessing.
+That is true.
+
+[02:16:58] Caller 12:  
+Okay.
+
+[02:16:58] Art Bell:  
+That is a blessing, yes.
 
 [02:16:58] Caller 12:  
 Now, I want you to tell the people what the word obscurantism means.
@@ -1394,13 +1400,25 @@ Yes, obscurantism.
 Well, I don't know.
 
 [02:17:11] Caller 12:  
-Okay. Well, obscurantism is a philosophy in which. The derivation,
+Okay. Well, obscurantism is a philosophy in which certain individuals-
 
 [02:17:15] Art Bell:  
-The derivation of the word I would be obscure. I'm sure, would it not?
+The derivation of the word would be obscure, I'm sure, would it not?
 
 [02:17:20] Caller 12:  
-Well, yes, it's stopping the spread of truth so that certain individuals have the truth and they can use that truth as power over the masses who they misinform purposely. Okay. Okay.
+Well, yes, it's stopping the spread of truth so that certain individuals have the truth and they can use that truth as power over the masses-
+
+[02:17:29] Art Bell:  
+Okay.
+
+[02:17:29] Caller 12:  
+Who they misinform purposely.
+
+[02:17:31] Art Bell:  
+Okay.
+
+[02:17:32] Caller 12:  
+Okay?
 
 [02:17:32] Art Bell:  
 Yeah. Otherwise, synonym would be disinformation.

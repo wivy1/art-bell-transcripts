@@ -131,58 +131,100 @@ I am from Austin, Texas, Art.
 Austin. All right.
 
 [00:14:00] Caller 2 (Eric):  
-This is Eric. Good evening, Peter. Good evening. As a matter of fact, let me kind of correct your geography a little bit. The southern border of Round Rock is actually about 7 miles from Austin.
+This is Eric. Good evening, Peter.
+
+[00:14:03] Peter Davenport:  
+Good evening.
+
+[00:14:04] Caller 2 (Eric):  
+As a matter of fact, let me kind of correct your geography a little bit. The southern border of Round Rock is actually about 7 miles from Austin.
 
 [00:14:12] Peter Davenport:  
 Okay. Thank you.
 
 [00:14:13] Caller 2 (Eric):  
-Round Rock is a lot bigger than probably the map you have. I did see the object. It was kind of like what I would call a five card formation. It was about a series of five green lights. The center one was, I would say, two times the magnitude the two times the magnitude the brightness of the ones that were on the edge, on the corners, basically.
+Round Rock is a lot bigger than probably the map you have.
+
+[00:14:17] Peter Davenport:  
+Mm-hmm.
+
+[00:14:19] Caller 2 (Eric):  
+I did see the object. It was kind of like what I would call a five card formation. It was about a series of five green lights. The center one was, I would say, two times in magnitude the- two times the magnitude the brightness of the ones that were on the edge, on the corners, basically.
 
 [00:14:41] Art Bell:  
 Caller, were you able to see any solid object in between the lights?
 
 [00:14:48] Caller 2 (Eric):  
-I was able to see somewhat of a black object. It was kind of a weird rectangular shape to me. There we go. Look like.
+I was able to see somewhat of a black object. It was kind of a weird rectangular shape to me.
+
+[00:14:56] Art Bell:  
+There we go.
+
+[00:14:56] Caller 2 (Eric):  
+That's kind of what it looked like.
 
 [00:14:58] Art Bell:  
-Any questions, Peter? Can you give me some idea of the color of the three lights in the middle, between you? Perhaps you said five green lights. Well, are you sure of the color?
+Any questions, Peter?
+
+[00:15:01] Peter Davenport:  
+Can you give me some idea of the color of the three lights in the middle, between- You- Perhaps you said five green lights.
+
+[00:15:08] Caller 2 (Eric):  
+Well-
+
+[00:15:08] Peter Davenport:  
+Are you sure of the color?
 
 [00:15:10] Caller 2 (Eric):  
 I am definitely sure of the color. They looked bright, almost like a white to me. It was a greenish color, but it was a greenish white.
 
+[00:15:18] Art Bell:  
+Yes.
+
 [00:15:19] Peter Davenport:  
-Yes. Yeah. It's very interesting that there was apparently a change of color in the lights between the sighting over Round Rock and the sighting up over Dallas, and so it changed its lights in the course of a minute or less, maybe seconds. I don't know.
+Yeah. It's very interesting that there was apparently a change of color in the lights between the sighting over Round Rock and the sighting up over Dallas, and so it changed its lights in the course of a minute or less, maybe seconds. I don't know.
 
 [00:15:34] Art Bell:  
 Well, it sounds like you're onto one, Peter.
 
 [00:15:37] Peter Davenport:  
-Yeah, it sure does, caller. Thank you very much. Anything else?
+Yeah, it sure does.
+
+[00:15:38] Art Bell:  
+Caller, thank you very much. Anything else?
 
 [00:15:41] Caller 2 (Eric):  
 No, that's about it, Art.
 
-[00:15:42] Peter Davenport:  
+[00:15:42] Art Bell:  
 All right, thank you. So there you go.
 
-[00:15:44] Caller 2 (Eric):  
+[00:15:44] Peter Davenport:  
 Yeah.
 
-[00:15:46] Peter Davenport:  
-It definitely sounds like something's going on now. We could sit here. Obviously, this did occur now, and take calls all night
-
-[00:15:53] Art Bell:  
-Long. But instead of that, why don't I let you give out your number, and we'll see if we can put this together.
+[00:15:46] Art Bell:  
+It definitely sounds like something's going on now. We could sit here. Obviously, this did occur now, and take calls all night long. But instead of that, why don't I let you give out your number, and we'll see if we can put this together.
 
 [00:15:59] Peter Davenport:  
-Yeah, I'd be grateful for that. Two things people can do: they can either call us tonight, and we'd be happy to take calls up until about midnight Seattle time. Right. People sometimes find it hard to believe that we actually sleep up here, but we do. Yes. But now that we are alerted to the incident, what is vastly more helpful to us is if those people who actually saw the object could briefly write down what it was they saw, where they were at the time of the sighting, the time of the sighting to the best of their estimation, and what direction they were looking, and where the object went-that is very helpful. If they could mail that to us, and I'll give out our postal address and also our email address here in a moment, that would be a great help to us. And with that information in hand, we'll have a stab. We can make a stab at trying to recreate it all together.
+Yeah, I'd be grateful for that. Two things people can do: they can either call us tonight, and we'd be happy to take calls up until about midnight Seattle time.
+
+[00:16:08] Art Bell:  
+Right.
+
+[00:16:08] Peter Davenport:  
+People sometimes find it hard to believe that we actually sleep up here, but we do.
+
+[00:16:13] Art Bell:  
+Yes.
+
+[00:16:16] Peter Davenport:  
+But now that we are alerted to the incident, what is vastly more helpful to us is if those people who actually saw the object could briefly write down what it was they saw, where they were at the time of the sighting, the time of the sighting to the best of their estimation, and what direction they were looking, and where the object went-that is very helpful. If they could mail that to us, and I'll give out our postal address and also our email address here in a moment, that would be a great help to us. And with that information in hand, we'll have a stab. We can make a stab at trying to recreate-
 
 [00:16:54] Art Bell:  
-Sure. All right.
+Put it all together. Sure. All right.
 
 [00:16:55] Peter Davenport:  
-Flight path.
+Flight path of it.
 
 [00:16:56] Art Bell:  
 That's exactly right. All right. What is the phone number up there?
@@ -3426,13 +3468,19 @@ Hi, Art.
 Hello.
 
 [02:48:42] Caller 56:  
-I'm writing a book called “The Art of Calling Art,” and it's
+I'm writing a book called “The Art of Calling Art,” and it's the-
 
 [02:48:47] Art Bell:  
-It's, it's called, uh, buy a redialer.
+It's called, uh, buy a redialer.
 
 [02:48:49] Caller 56:  
-Yeah, it's the three steps. When it starts ringing, the heart jumps, and then there's the when you answer, the heart jumps further, and then if the person starts talking gibberish, sometimes you'll have to hang up on them. Yes. And then they're really jittered, but no, that's only a joke. Anyway, are you going to have—have you ever heard of Major General Robert Dean?
+Yeah, it's the three steps. When it starts ringing, the heart jumps, and then there's the when you answer, the heart jumps further, and then if the person starts talking gibberish, sometimes you'll have to hang up on them.
+
+[02:49:04] Art Bell:  
+Yes.
+
+[02:49:04] Caller 56:  
+And then they're really jittered, but no, that's only a joke. Anyway, are you going to have—have you ever heard of Major General Robert Dean?
 
 [02:49:15] Art Bell:  
 No.

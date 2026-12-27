@@ -488,7 +488,13 @@ Were you any time between eighty and eighty six?
 No.
 
 [00:36:07] Caller 7 (Orrin):  
-No. Okay. Well, that that was one of the questions I had, and I was also wanting to let your viewers know that I have actually been up to the main gate of Dreamland when I was in the service. Area 51. Area 51.
+No. Okay. Well, that that was one of the questions I had, and I was also wanting to let your viewers know that I have actually been up to the main gate of Dreamland when I was in the service.
+
+[00:36:20] Art Bell:  
+Area 51?
+
+[00:36:21] Caller 7 (Orrin):  
+Area 51.
 
 [00:36:21] Art Bell:  
 You went right up to the main gate.
@@ -500,25 +506,43 @@ Right up to the main gate. I was an explosive ordnance disposal technician at th
 What's it like at the gate?
 
 [00:36:29] Caller 7 (Orrin):  
-Well, let's put it this way: all I wanted to do was go to the little BX, which was 75 yards inside the main gate, to get some laundry soap to do laundry, and they would not even let me pass the gate because my clearance wasn't high enough.
+Well, let's put it this way: all I wanted to do was go to the little BX, which was 75 yards inside the main gate, to get some laundry soap to do laundry, and they would not even let me pass the gate.
+
+[00:36:42] Art Bell:  
+I'm sure.
+
+[00:36:42] Caller 7 (Orrin):  
+Because my clearance wasn't high enough.
 
 [00:36:43] Art Bell:  
-I'm sure that's correct. Oh, too bad. I thought we had somebody who had been inside and was going to tell.
+I'm sure that's correct. Oh, too bad. I thought-
+
+[00:36:47] Caller 7 (Orrin):  
+Yeah, and-
+
+[00:36:47] Art Bell:  
+I thought we had somebody who had been inside and was going to tell all.
 
 [00:36:49] Caller 7 (Orrin):  
-Well, I worked around the area for about two and a half weeks
+Well, I worked around the area for about two and a half weeks-
 
 [00:36:53] Art Bell:  
-Doing
+Uh-huh.
 
 [00:36:54] Caller 7 (Orrin):  
-Range clearances out there.
+Doing range clearances out there.
 
 [00:36:55] Art Bell:  
 I see.
 
 [00:36:56] Caller 7 (Orrin):  
-And something else your listeners might want to know is that there's a compound that the EOD techs stay at, which is between area what is S-4 yes and Area 51
+And something else your listeners might want to know is that there's a compound that the EOD techs stay at, which is between Area- what is S-4?
+
+[00:37:07] Art Bell:  
+Yes.
+
+[00:37:07] Caller 7 (Orrin):  
+And Area 51.
 
 [00:37:08] Art Bell:  
 Yes.
@@ -536,10 +560,28 @@ Okay, well, have you heard of the French Corral area?
 No.
 
 [00:37:24] Caller 7 (Orrin):  
-The little crossroads that the that they used to load cattle in, right between those two areas. Well, there's a compound out there with a bunch of mobile home trailers that you'd probably be able to find on your photograph, and that's where we stay when we're out there doing range clearances. I see. All right.
+The little crossroads that they used to load cattle in, right-
 
-[00:37:41] Art Bell:  
-Well, I appreciate the information. That's an interesting story, and if you ever do manage to get in, be sure and call again.
+[00:37:28] Art Bell:  
+Yes.
+
+[00:37:28] Caller 7 (Orrin):  
+Between those two areas.
+
+[00:37:29] Art Bell:  
+Uh-huh.
+
+[00:37:30] Caller 7 (Orrin):  
+Well, there's a compound out there with a bunch of mobile home trailers-
+
+[00:37:34] Art Bell:  
+Uh-huh.
+
+[00:37:34] Caller 7 (Orrin):  
+That you'd probably be able to find on your photograph, and that's where we stay when we're out there doing range clearances.
+
+[00:37:40] Art Bell:  
+I see. All right. Well, I appreciate the information. That's an interesting story, and if you ever do manage to get in, be sure and call again.
 
 [00:37:46] Caller 7 (Orrin):  
 Okay. And one more quick question.
