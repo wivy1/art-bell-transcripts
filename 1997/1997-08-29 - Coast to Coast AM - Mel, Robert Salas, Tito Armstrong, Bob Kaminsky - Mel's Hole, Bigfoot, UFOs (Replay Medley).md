@@ -3986,7 +3986,7 @@ In this case, they said stop. No report. They said stop. Do not submit a final r
 Holy smokes!
 
 [03:29:24] Bob Kaminski:  
-And with that, we were just put on hold and put on stop. Now I cover this art in a book I just released two months ago. This particular incident, and then it's a whole bunch of things. I sent you a copy. It's called Lying Wonders.
+And with that, we were just put on hold and put on stop. Now I cover this, Art, in a book I just released two months ago. This particular incident, and then it's a whole bunch of things. I sent you a copy. It's called Lying Wonders.
 
 [03:29:37] Art Bell:  
 Lying wonders.

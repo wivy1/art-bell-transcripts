@@ -598,7 +598,7 @@ And there's some interesting arguments there, and I never laugh at these guys. I
 Same here.
 
 [00:26:24] Robert O. Dean:  
-But I try to point out to them that the whole history of the human race, plus the major history of every major theology on this planet, including Christianity, tells essentially the same story. And art that story is we're not alone, and we've never been alone.
+But I try to point out to them that the whole history of the human race, plus the major history of every major theology on this planet, including Christianity, tells essentially the same story. And, Art, that story is we're not alone, and we've never been alone.
 
 [00:26:40] Art Bell:  
 Well, last night I asked him the most pointed question I thought was, "Would your faith be shaken if you were faced with absolute evidence that there are others?" And you know, he said a lot of things, but the bottom line when he finally got to it was, "Yes, yes, it would be."

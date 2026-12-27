@@ -53,7 +53,7 @@ And yet, after all the pronouncements by Cap Weinberger of this being this great
 You actually interviewed the women. Must not have. Was that a hard duty? Well, yeah,
 
 [00:10:00] Rodney Barker:  
-I kept waiting for one of them to sort of run at me. No, it was interesting because it's certainly the the KGB people I worked with. One of the strategies that I use in my investigative research art is to look for disgruntled ex employees, and that can be true for anything. And I mean, the people living on pensions over there with the KGB are disgruntled. Oh
+I kept waiting for one of them to sort of run at me. No, it was interesting because it's certainly the the KGB people I worked with. One of the strategies that I use in my investigative research, Art, is to look for disgruntled ex employees, and that can be true for anything. And I mean, the people living on pensions over there with the KGB are disgruntled. Oh
 
 [00:10:22] Art Bell:  
 Yes.

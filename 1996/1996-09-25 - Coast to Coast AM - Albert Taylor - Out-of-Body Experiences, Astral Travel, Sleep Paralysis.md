@@ -268,7 +268,7 @@ Right.
 And I don't know if I could ever do that. I mean, that's really something. It's like putting trust somewhere, and I don't know if I could do that.
 
 [00:32:30] Albert Taylor:  
-Well, the biggest thing art that I found is fear.
+Well, the biggest thing, Art, that I found is fear.
 
 [00:32:33] Art Bell:  
 Yeah.

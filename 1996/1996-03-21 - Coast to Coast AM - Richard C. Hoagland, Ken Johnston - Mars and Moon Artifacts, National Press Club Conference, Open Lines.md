@@ -142,7 +142,7 @@ All right. Well, you're the photographic person, so I'll ask you a hard question
 I think I probably ought to defer that one to Richard since they've analyzed it, and mostly I just wind up the person that had a little foresight to think that we shouldn't throw all of the stuff away.
 
 [00:12:58] Richard C. Hoagland:  
-Okay, here is a very critical political question art because when we got Ken's data and there's a massive amount, it's voluminous, and you know we have only really intensively looked at you know a tiny portion of a large collection of prints and other material that he has you know bequeathed to us on this long-term loan arrangement.
+Okay, here is a very critical political question, Art, because when we got Ken's data and there's a massive amount, it's voluminous, and you know we have only really intensively looked at you know a tiny portion of a large collection of prints and other material that he has you know bequeathed to us on this long-term loan arrangement.
 
 [00:13:20] Art Bell:  
 Yes.
@@ -310,7 +310,7 @@ All right. Since you're the great expert in this area, Ken, how can one photogra
 Well, that that came as a surprise to me because when we would be looking for specific views of the surface, as well as where lunar rocks and things were located, even stereo pairs had sequential numbering back whenever we were getting the original data. So that was a surprise to me.
 
 [00:31:41] Richard C. Hoagland:  
-We now have 10 different versions of this one crucial frame, and they're all masquerading art under the same frame number. And for that reason alone, there should be a major inquiry. If I have an X amount of dollars in my bank account, and the IRS comes to me and they say, "Wait a minute, Mr. Hoagland, you have X dollars times ten."
+We now have 10 different versions of this one crucial frame, and they're all masquerading, Art, under the same frame number. And for that reason alone, there should be a major inquiry. If I have an X amount of dollars in my bank account, and the IRS comes to me and they say, "Wait a minute, Mr. Hoagland, you have X dollars times ten."
 
 [00:32:03] Art Bell:  
 Right.

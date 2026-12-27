@@ -1043,7 +1043,7 @@ Well, I've sold every one I've ever made, Art. I've got a few in my pocket right
 And well, have fidgets supported you?
 
 [01:21:53] Caller 12 (Mr. Fidget):  
-Absolutely, yes. And one thing, this is kind of a neat way to look at it. I think I am going to create a for-profit company art that makes and sells fidgets. Except I'm not going to have anything to do with it because I'm a creative genius type, as people say. I mean, that's not my own appraisal. That's what other people say, and I have no choice but to fall into that role. So I'm going to let the widget manufacturing go to the person who can make a reasonable way to do it. In the meantime,
+Absolutely, yes. And one thing, this is kind of a neat way to look at it. I think I am going to create a for-profit company, Art, that makes and sells fidgets. Except I'm not going to have anything to do with it because I'm a creative genius type, as people say. I mean, that's not my own appraisal. That's what other people say, and I have no choice but to fall into that role. So I'm going to let the widget manufacturing go to the person who can make a reasonable way to do it. In the meantime,
 
 [01:22:19] Art Bell:  
 You just said widget. Right. Was that Freud?

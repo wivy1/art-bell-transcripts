@@ -2449,7 +2449,7 @@ Well, all right. If it is this clear and this astonishing, then there are geolog
 I'm not sure they haven't. I mean, who's to say they haven't?
 
 [03:18:13] Richard C. Hoagland:  
-But the problem is, where is their paycheck? Look, we live in a society art where people will not rock the boat because the last and first thing is job security. What was the big discussion of during the UPS strike? All right, job security. Job security and the fact that jobs are disappearing. Good jobs are disappearing. Part-time jobs are being put in place of full-time jobs, and that you know I know an awful lot of PhDs driving cabs. You know, after the fall of Apollo and after retrenchments in the DOD, so if you've got a good high-paying job with NASA, are you going to blow the whistle out loud? Come on! What planet do you live on?
+But the problem is, where is their paycheck? Look, we live in a society, Art, where people will not rock the boat because the last and first thing is job security. What was the big discussion of during the UPS strike? All right, job security. Job security and the fact that jobs are disappearing. Good jobs are disappearing. Part-time jobs are being put in place of full-time jobs, and that you know I know an awful lot of PhDs driving cabs. You know, after the fall of Apollo and after retrenchments in the DOD, so if you've got a good high-paying job with NASA, are you going to blow the whistle out loud? Come on! What planet do you live on?
 
 [03:18:54] Art Bell:  
 What about geologists outside NASA?

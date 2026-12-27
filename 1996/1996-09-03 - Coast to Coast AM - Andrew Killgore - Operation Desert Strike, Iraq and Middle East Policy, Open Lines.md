@@ -80,7 +80,7 @@ Right.
 We did that. If that was the mission, then what is the mission now?
 
 [00:15:27] Andrew Killgore:  
-Well, that is, I think, unstated. There has been an unstated goal of trying to bring down Saddam Hussein. I think it was assumed art when the Iraqi forces racing for their lives out of Kuwait. Do you remember those fantastic television pictures of trucks and jeeps and tanks?
+Well, that is, I think, unstated. There has been an unstated goal of trying to bring down Saddam Hussein. I think it was assumed, Art, when the Iraqi forces racing for their lives out of Kuwait. Do you remember those fantastic television pictures of trucks and jeeps and tanks?
 
 [00:15:49] Art Bell:  
 Yes,

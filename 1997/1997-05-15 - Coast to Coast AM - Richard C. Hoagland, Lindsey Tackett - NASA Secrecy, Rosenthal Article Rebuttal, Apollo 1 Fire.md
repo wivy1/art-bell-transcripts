@@ -317,7 +317,7 @@ My honest answer is I don't know. My suspicion is, and this is going to be a lit
 Tend to agree with that. Do we have technology that is not publicly known? I think the answer to that is probably clearly, absolutely yes.
 
 [00:39:54] Richard C. Hoagland:  
-I think is a provisional yes, and I'm working hard on the analysis of this STS-80. My colleagues and I are really putting effort into it. We're going to provide a video that everybody can get access to. We're going to give you a preview copy art so that you can kind of describe your impressions of the analysis before anybody else. I think that's fair,
+I think is a provisional yes, and I'm working hard on the analysis of this STS-80. My colleagues and I are really putting effort into it. We're going to provide a video that everybody can get access to. We're going to give you a preview copy, Art, so that you can kind of describe your impressions of the analysis before anybody else. I think that's fair,
 
 [00:40:15] Art Bell:  
 And you're probably yet a couple of weeks away,
