@@ -323,7 +323,7 @@ Refugees from Palestine. Of course, they have been in there since '48, '49. That
 Now, now there is an interesting, interesting point. If, with what you know of the situation right now in Iraq, let's say we did it, let's say one of our satellites or whatever identified where the man himself, not one of the doubles, was, and we dropped a bunker buster or whatever we had to do, and took care of business and knocked out Saddam. What would you expect with what you know of the internal political situation in Iraq? In other words, what would be the result if we killed him?
 
 [00:40:52] Andrew Killgore:  
-Well, I think the army, with Saddam gone, would end up dominating the politics of the country. It would still be a country that would have to be ruled basically from Baghdad by the Sunni Muslim, Sunni Muslim Arabs, Sunni Arab Muslims. In other words, the the the middle, on based on Baghdad and based on Sunni Arab Islam would be the dominant force in the country.
+Well, I think the army, with Saddam gone, would end up dominating the politics of the country. It would still be a country that would have to be ruled basically from Baghdad by the Sunni Muslim, Sunni Muslim Arabs, Sunni Arab Muslims. In other words, the middle, on based on Baghdad and based on Sunni Arab Islam would be the dominant force in the country.
 
 [00:41:22] Art Bell:  
 All right, hold hold it there, Ambassador. We'll come back and do a few phone calls. You promised you would do that, so I hope you will.

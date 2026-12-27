@@ -1892,7 +1892,7 @@ Okay, I'm in Georgia, but at that time I was born and raised in North Alabama, C
 Right.
 
 [01:51:06] Caller 18:  
-And when I found out that that was one of the places of one of the largest Klan training grounds some years ago, it sort of fell together, and I realized, oh my God! And the irony of it is, my mother is part Cherokee, who was born and raised in you know this general area, which means historically, the way the Cherokees survived after the the you know March West was to mix and live with the blacks in the area.
+And when I found out that that was one of the places of one of the largest Klan training grounds some years ago, it sort of fell together, and I realized, oh my God! And the irony of it is, my mother is part Cherokee, who was born and raised in you know this general area, which means historically, the way the Cherokees survived after the you know March West was to mix and live with the blacks in the area.
 
 [01:51:34] Art Bell:  
 Of course.

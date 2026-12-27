@@ -1565,7 +1565,7 @@ I'm in Wenatchee, Washington.
 All right.
 
 [01:56:54] Caller 6:  
-I don't know if you're familiar with the game SimCity 2000, but they have one of those power plants, or one of the. They have a power plant. It's a microwave that, and it jets down. And one of the one of the the disasters that can happen is it misfires and destroys your entire city. So I just wanted to make that quick comment.
+I don't know if you're familiar with the game SimCity 2000, but they have one of those power plants, or one of the. They have a power plant. It's a microwave that, and it jets down. And one of the one of the disasters that can happen is it misfires and destroys your entire city. So I just wanted to make that quick comment.
 
 [01:57:14] Art Bell:  
 Great, thank you. Yep.

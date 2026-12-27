@@ -1819,7 +1819,7 @@ I think that we have to start asking ourselves, in a universal sense, what does 
 I have an answer for you.
 
 [02:08:39] Caller 11 (Pat):  
-And okay, and with this abstract, let me finish. the The idea of starting, okay, what is the main thing that we, as the cosmos, becoming conscious of itself, looking back at itself, what do we need to do with this technology based on where we need to go to, and then back engineer what our capabilities are on a molecular and atomic level, to give us some sort of meaning in that sense. In other words, give us guidance to go towards something.
+And okay, and with this abstract, let me finish. The idea of starting, okay, what is the main thing that we, as the cosmos, becoming conscious of itself, looking back at itself, what do we need to do with this technology based on where we need to go to, and then back engineer what our capabilities are on a molecular and atomic level, to give us some sort of meaning in that sense. In other words, give us guidance to go towards something.
 
 [02:09:08] Charles Ostman:  
 I have spent many hours pondering this very question. And so-

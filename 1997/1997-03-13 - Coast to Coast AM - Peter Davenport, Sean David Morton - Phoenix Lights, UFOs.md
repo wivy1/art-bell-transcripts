@@ -990,7 +990,7 @@ Primarily from the winds, from these hurricanes that I see just lining up. You k
 Why is this happening?
 
 [01:47:50] Sean David Morton:  
-I'm the one thing I think has something to do with it. It the the winds are getting very erratic. I think it has a lot to do with the breaking up of the North and South Poles. This massive influx of fresh water that is changing the salination actually of the ocean is what is actually causing a lot of this the freak wind and the freak damage that's going on.
+I'm the one thing I think has something to do with it. It the winds are getting very erratic. I think it has a lot to do with the breaking up of the North and South Poles. This massive influx of fresh water that is changing the salination actually of the ocean is what is actually causing a lot of this the freak wind and the freak damage that's going on.
 
 [01:48:13] Art Bell:  
 You know about the Larsen Ice Shelf in Antarctica.

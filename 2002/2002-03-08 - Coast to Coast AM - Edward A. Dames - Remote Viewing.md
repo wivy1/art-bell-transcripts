@@ -622,7 +622,7 @@ It seems to be something like that. Although we believe, of course, we're biased
 Yeah.
 
 [00:55:33] Edward A. Dames:  
-And then when I saw you in person, it the the way you physically appear, would not would not make so much of a difference to us. And we think that if, for instance, if let's say they land and they're the Ferengi.
+And then when I saw you in person, it the way you physically appear, would not would not make so much of a difference to us. And we think that if, for instance, if let's say they land and they're the Ferengi.
 
 [00:55:51] Art Bell:  
 Yeah.
@@ -670,7 +670,7 @@ I did. I have great respect for Dr. Kelleher. I think he's brilliant.
 Solid reporting. I mean, this is serious stuff, Ed. I, there's no answer to it, or at least there's no answer that that certainly we know of.
 
 [00:57:04] Edward A. Dames:  
-Oh, I'm going to give you an answer. You may not like it, but I'm going to give you an answer because this has been, this the the cattle mutilation phenomenon has stumped us, stumped us ever since I tasked my military remote viewers, the military's team against these kinds of things. In fact, we used to have scientists under the table bring me as operations.
+Oh, I'm going to give you an answer. You may not like it, but I'm going to give you an answer because this has been, this the cattle mutilation phenomenon has stumped us, stumped us ever since I tasked my military remote viewers, the military's team against these kinds of things. In fact, we used to have scientists under the table bring me as operations.
 
 [00:57:30] Art Bell:  
 Now was that was that official? Ed, was that official tasking from the military?

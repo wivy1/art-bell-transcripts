@@ -2595,7 +2595,7 @@ I look to the right, but this time I had crossed the track, and I'm headed in th
 Oh my God, coming the other way!
 
 [02:18:47] Caller 12 (Dave):  
-Just coming the other way. And I must have missed that thing by inches. I mean, I had spray mist everything all over my face. I my bike. I fell down. I cracked a couple of eggs. I mean, it was it was horrendous. The train and I'm sitting there shaking, shaking. This train passes. It must have taken forever to pass. It passes. The caboose leaves. I'm still on the ground on my knees. I get back shaking on my bike. I I I don't even. I'm walking the bike over the next the the the rail, and I'm coming down. And I get on the bike. I still I don't remember this guy, and I start going down the hill. And I wait, wait, wait. What happened? And I look back, and this guy was non-existent. Nowhere, it was rice paddies all around. This black figure.
+Just coming the other way. And I must have missed that thing by inches. I mean, I had spray mist everything all over my face. I my bike. I fell down. I cracked a couple of eggs. I mean, it was it was horrendous. The train and I'm sitting there shaking, shaking. This train passes. It must have taken forever to pass. It passes. The caboose leaves. I'm still on the ground on my knees. I get back shaking on my bike. I I I don't even. I'm walking the bike over the next the rail, and I'm coming down. And I get on the bike. I still I don't remember this guy, and I start going down the hill. And I wait, wait, wait. What happened? And I look back, and this guy was non-existent. Nowhere, it was rice paddies all around. This black figure.
 
 [02:19:38] Art Bell:  
 Yeah, I've been, I've been in the, I've gone right through that countryside actually.

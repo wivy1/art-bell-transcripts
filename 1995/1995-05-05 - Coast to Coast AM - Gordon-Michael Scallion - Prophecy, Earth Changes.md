@@ -1388,7 +1388,7 @@ When I was in the Great Pyramid and internal to it, I had all kinds of incredibl
 Can you tell us some about the pyramids? I'm fascinated. Many people are fascinated by them, and I didn't realize you'd had that experience. So tell us.
 
 [02:10:26] Gordon-Michael Scallion:  
-The one the the Great Pyramid is the is the is one of the oldest structures, and it- when I was there, I actually had a chance to watch it in a vision. Instead of vision being a few seconds like it normally is, I watched a vision that lasted for probably 15 minutes at a time, and I actually watched the construction. I watched the whole land and-
+The one the Great Pyramid is the is the is one of the oldest structures, and it- when I was there, I actually had a chance to watch it in a vision. Instead of vision being a few seconds like it normally is, I watched a vision that lasted for probably 15 minutes at a time, and I actually watched the construction. I watched the whole land and-
 
 [02:10:52] Art Bell:  
 You watched the construction?

@@ -1320,7 +1320,7 @@ Yeah, and I hadn't called you in quite a while because I didn't want to take up 
 I imagine it would be the same place.
 
 [01:15:52] Art Bell:  
-All right, ma'am. Pause for a moment. the The answer is, she said she imagines the same place.
+All right, ma'am. Pause for a moment. The answer is, she said she imagines the same place.
 
 [01:15:59] Caller 9 (Charlotte):  
 Oh my God!

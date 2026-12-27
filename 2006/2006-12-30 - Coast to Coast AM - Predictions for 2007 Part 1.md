@@ -762,7 +762,7 @@ There Might be some serious surfing going on. Yes, sir.
 Yeah. All right. How did you? If I might ask, that's a interesting prediction. How did it come to you?
 
 [01:07:00] Caller 19 (Sean):  
-Well, actually, it it was sort of, it was sort of a. well, you remember hearing the other day about the the forty seven mile, forty seven square mile piece of ice breaking off the north up in Canada there?
+Well, actually, it it was sort of, it was sort of a. well, you remember hearing the other day about the forty seven mile, forty seven square mile piece of ice breaking off the north up in Canada there?
 
 [01:07:18] Art Bell:  
 Yes.

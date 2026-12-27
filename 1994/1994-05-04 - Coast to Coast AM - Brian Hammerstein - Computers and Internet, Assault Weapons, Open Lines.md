@@ -526,7 +526,7 @@ Yes, I think that's just starting up. I think that there is at least one academi
 I don't know what those are. Sub note. I know what a laptop is, Brian. What's a sub notebook?
 
 [00:39:55] Brian Hammerstein:  
-Well, as the portable computers have decreased in size, the manufacturers have had to invent new names to differentiate the new smaller ones from the the previous the older ones. First, we had the luggable. Then we had the laptop. Then we had the notebook, and now we have the sub notebook.
+Well, as the portable computers have decreased in size, the manufacturers have had to invent new names to differentiate the new smaller ones from the previous the older ones. First, we had the luggable. Then we had the laptop. Then we had the notebook, and now we have the sub notebook.
 
 [00:40:09] Art Bell:  
 Oh, wow!
