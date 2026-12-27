@@ -839,7 +839,7 @@ Apollo
 Yes.
 
 [01:23:15] Dr. Brian O'Leary:  
-And so far, I have ten out of ten very stern no answers. Well, that's not unexpected, and it doesn't mean that. My guess, I'll give you a guess, is that some people probably saw something and some didn't, and the ones that didn't weren't debriefed and they're still probably in denial as scientists, as most scientists are, about the whole UFO phenomenon because of cultural things. That it's culturally we're so diversified. It's really amazing.
+And so far, I have 10 out of 10 very stern no answers. Well, that's not unexpected, and it doesn't mean that. My guess, I'll give you a guess, is that some people probably saw something and some didn't, and the ones that didn't weren't debriefed and they're still probably in denial as scientists, as most scientists are, about the whole UFO phenomenon because of cultural things. That it's culturally we're so diversified. It's really amazing.
 
 [01:23:45] Art Bell:  
 All right, here's one from Los Angeles and the same from San Francisco. They're both the same. Larry listening to KSFO in San Francisco and Tom from L.A. wants to know: "Art, please quit pussyfooting around. There are two obvious questions I'd like answered about this free energy thing, and I'm willing to buy the books to find out. One, where can I get the blueprints for one of these things? Two, where can I see one working?"

@@ -27,7 +27,7 @@ The Bosnian peace talks: all sides in Dayton shook hands, but I'm afraid that's 
 
 Boris Yeltsin, I told you, I told you this. A senior aide today told NBC Television, "Quote, he, Boris Yeltsin, is not looking very good, and is going to be hospitalized longer than expected." Now, how would you translate that? I'll tell you how I translate it: He's at death's door. He's hanging on by a thread, or he's already dead. I couldn't tell you which. All I know is when they begin to officially say that somebody has taken a turn for the worse, and it's somebody like Boris Yeltsin, you can almost bet the farm on the fact that it is about ten degrees more serious than they suggest. So you better keep your plutonium dry out there, everybody, because Boris's replacement is not likely to be as nice a guy as he is supposed to be. 
 
-One more little item I need to get in here: CNN reporting. You're going to love this one, or maybe you maybe you will love it, and maybe it's okay, or maybe not. The FBI wants a new national system to allow police to listen into one out of every 100 telephone calls in some high crime areas. Critics say the proposal far exceeds current needs of law enforcement. The FBI argues digital communications, meaning the kind of telephones we sell here, and the computer age make it mandatory that they be able to listen in at the telephone company level, because they can't listen in to these new digital phones. And a lot of computer fast-running computer information scrambled is beyond them. They can't keep track of it all, and so they want permission to listen in to one out of every 100 telephone conversations in some high crime areas, and I wonder how you feel about that. Is that a good idea? We do have, after all, an awful lot of crime, don't we? Or is that an awful idea? You tell me. 
+One more little item I need to get in here: CNN reporting. You're going to love this one, or maybe you maybe you will love it, and maybe it's okay, or maybe not. The FBI wants a new national system to allow police to listen into 1 out of every 100 telephone calls in some high crime areas. Critics say the proposal far exceeds current needs of law enforcement. The FBI argues digital communications, meaning the kind of telephones we sell here, and the computer age make it mandatory that they be able to listen in at the telephone company level, because they can't listen in to these new digital phones. And a lot of computer fast-running computer information scrambled is beyond them. They can't keep track of it all, and so they want permission to listen in to 1 out of every 100 telephone conversations in some high crime areas, and I wonder how you feel about that. Is that a good idea? We do have, after all, an awful lot of crime, don't we? Or is that an awful idea? You tell me. 
 
 All right, we're going to take a break here at the bottom of the hour and allow the radio stations out there to do whatever it is they enjoy doing at the bottom of the hour. I really don't know; it varies. And then we'll come back. I've got a little more. We'll get phone lines open, and we'll begin to do uncensored, unscreened, unexpected talk radio. Coming next.
 
@@ -102,7 +102,7 @@ No, no, no, no.
 I've got a friend of mine.
 
 [00:25:32] Art Bell:  
-You weren't listening, sir. The FBI wants to tap one in a hundred telephone conversations.
+You weren't listening, sir. The FBI wants to tap 1 in 100 telephone conversations.
 
 [00:25:39] Caller 1:  
 Oh, that's right.
@@ -122,13 +122,13 @@ And what they have is a passcode that only they-if you know the password-you can
 But I have a brother that works with computers for everything that the FBI wants to tap in or whatever. There'll be another gadget that will stop it.
 
 [00:26:03] Art Bell:  
-Well, I hope you're right. In the meantime, good idea or bad idea? Tap one in 100 in high crime areas. Now, these are you know these are areas where a lot of crack traffic and gang banging and all the rest of it. Of course,
+Well, I hope you're right. In the meantime, good idea or bad idea? Tap 1 in 100 in high crime areas. Now, these are you know these are areas where a lot of crack traffic and gang banging and all the rest of it. Of course,
 
 [00:26:16] Caller 1:  
 Tapping phone calls. All you have to do is walk through there. If you put a closed policeman walking down there, you got the same effect.
 
 [00:26:22] Art Bell:  
-All right. Thank you very much for the call and not answering my question. The question is a very direct question. It is the one Congress is asked to answer now, and that is should the FBI be given authorization to tap one out of every 100 phone calls in high crime areas. Now, it's not specifically said what high crime areas constitute, what they are. Oh, I guess I had to give out the phone numbers, huh? All the lines are full, but there's still people out there saying, "What the hell's phone number? I want to call." 
+All right. Thank you very much for the call and not answering my question. The question is a very direct question. It is the one Congress is asked to answer now, and that is should the FBI be given authorization to tap 1 out of every 100 phone calls in high crime areas. Now, it's not specifically said what high crime areas constitute, what they are. Oh, I guess I had to give out the phone numbers, huh? All the lines are full, but there's still people out there saying, "What the hell's phone number? I want to call." 
 
 If you're calling from west of the Rockies and you wish it to be toll-free, the number is 1-800-618-8255, 1-800-618-8255. East of the Rockies, anywhere east, anywhere within the sound of my voice, and yes, we are live right here, right now. The number is 1-800-825-5033. The people in Detroit, the people in New York, want to make notes. People in Maryland, all the new areas of affiliation, east of the Rockies. It's 1-800-825-5033. East of the Rockies, you're on the air. Good morning.
 
@@ -358,7 +358,7 @@ Well, what's on your mind here?
 Well, I'm calling because on that one question you had about them tapping the lines of every hundred people.
 
 [00:34:34] Art Bell:  
-One out of a hundred.
+1 out of 100.
 
 [00:34:35] Caller 5 (Valina):  
 Yeah. Yeah. I think that would be completely wrong myself, because I mean that that's a person's privacy, you know, and so I'm completely against that.
@@ -430,7 +430,7 @@ There was nothing specific here about Alaska, so I would say rest easily at the 
 Hello. Hi. I wanted to comment on that FBI thing with tapping every hundred phone lines.
 
 [00:36:55] Art Bell:  
-No, sir. One in a hundred.
+No, sir. 1 in 100.
 
 [00:36:58] Caller 7:  
 Okay. Yes, I'm sorry. Excuse me. But there's something to prevent that. If anybody has access to the internet, use Netscape and MIT. If you go to HTTP colon backslash backslash www. dot mit. dot edu, they have something called PGP phone, which is pretty good privacy, and it will encrypt your voice. Yeah. So it can't. Well, you can
@@ -858,7 +858,7 @@ I'm calling from Colchester, listening to you, Illinois, listening to you on WTA
 Excellent. Welcome.
 
 [00:52:40] Caller 10:  
-I spoke to you yesterday. Question: I could not resist making calling tonight on about the FBI and the monitoring of one out of a hundred calls.
+I spoke to you yesterday. Question: I could not resist making calling tonight on about the FBI and the monitoring of 1 out of 100 calls.
 
 [00:52:51] Art Bell:  
 Yes,
@@ -879,7 +879,7 @@ Well, fine, but that's- but I guess that is my point.
 I mean,
 
 [00:53:51] Art Bell:  
-In other words, in other words, is it not a fairly slippery slope or a possible slippery slope? Listening to one out of a hundred in high crime areas to listening to people that, well, you know, might be politically disagreeable to whatever administration sits at the time.
+In other words, in other words, is it not a fairly slippery slope or a possible slippery slope? Listening to 1 out of 100 in high crime areas to listening to people that, well, you know, might be politically disagreeable to whatever administration sits at the time.
 
 [00:54:10] Caller 10:  
 Well, yes, I guess you could be right there.
@@ -2792,7 +2792,7 @@ Maybe, maybe they have converted their thinking about you, Stan. Maybe they rega
 It's possible, Art. I mean, I've tried to avoid being used by anybody, and I guess living out here has been helpful in that respect because I'm so far out of the game that people don't talk to me that often. But now that I've gotten back on the internet, you know, a lot of strange things have happened on my computer. I can see when they're kind of diving in there occasionally to see what we're up to. I don't mind. There's nothing we're doing that's secret. But believe me, they do monitor what comes out of my computer.
 
 [02:35:36] Art Bell:  
-Let me tell you another story that's circulating this morning. The Federal Bureau of Investigation has just requested of Congress permission to freely monitor. They say one out of every 100 phone calls in high crime areas, no doubt using computers, Crays and so forth, to look for keywords, to look for people who are having conversations about crime, or maybe Stan Deyo-type things that they can listen to.
+Let me tell you another story that's circulating this morning. The Federal Bureau of Investigation has just requested of Congress permission to freely monitor. They say 1 out of every 100 phone calls in high crime areas, no doubt using computers, Crays and so forth, to look for keywords, to look for people who are having conversations about crime, or maybe Stan Deyo-type things that they can listen to.
 
 [02:36:07] Stan Deyo:  
 Well, they're already doing it here in this country. I've got a number of friends that work for the phone companies that talk off the record to me, and certainly they watch my phones here and a lot of other folks, and they run tapes on them and they do keyword searches. But they did tell me that they didn't just do it willy-nilly across the board with all phone calls. That they still had to target specific numbers because they didn't have the computing power to grab everyone's conversations. Not quite that big yet.

@@ -203,7 +203,7 @@ I've got a number of faxes. People knew that you were coming on, and they sent t
 Yes, from what I hear from people like Lorraine Day, that is correct. I had the privilege the other day of being on the platform with her in San Jose, California. Of course, she is a medical doctor, one of the leading physicians in one of the hospitals in Southern California. She says that Southeast Asia and many parts of Africa will be non-existent by the year 2000.
 
 [00:18:07] Art Bell:  
-Well, I think that I may believe that myself. 80%, eight out of ten. My God, that's literally going to. I know that in Bangkok, for example, the AIDS rate is frightening.
+Well, I think that I may believe that myself. 80%, 8 out of 10. My God, that's literally going to. I know that in Bangkok, for example, the AIDS rate is frightening.
 
 [00:18:19] Lindsey Williams:  
 Don McAlvany was in Bangkok recently, and when he came back, I think he's been on your program.

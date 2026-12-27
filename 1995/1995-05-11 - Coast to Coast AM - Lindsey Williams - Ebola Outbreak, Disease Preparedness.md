@@ -61,7 +61,7 @@ Yeah.
 I think we might have a panic.
 
 [00:10:33] Art Bell:  
-Yeah, Lindsey. Okay, here's something else I guess I've got to ask you about. You just chronicled all of the recent media of business between Hot Zone and Outbreak, and all the rest of the movies. And we've been inundated with the concept that a horrible killer virus could get loose and go around the world, killing nine out of ten people, something awful like that. Isn't it somewhat coincidental? At least it's worth noting that all of these have come out, and now we've got this.
+Yeah, Lindsey. Okay, here's something else I guess I've got to ask you about. You just chronicled all of the recent media of business between Hot Zone and Outbreak, and all the rest of the movies. And we've been inundated with the concept that a horrible killer virus could get loose and go around the world, killing 9 out of 10 people, something awful like that. Isn't it somewhat coincidental? At least it's worth noting that all of these have come out, and now we've got this.
 
 [00:11:05] Lindsey Williams:  
 Oh, very definitely. But you know, the media has been warning us for the past year that at some point that particular virus, a bacteria or fungus, would break out in the population that, because of weakened immune systems and modern day travel, could literally kill millions in a matter of weeks.
@@ -475,7 +475,7 @@ Yes, that was a very startling story. That you're correct, they didn't tell us a
 Fortunately, though, that particular strain - all, let's put it in the proper medical terms. That particular mutation of Ebola undoubtedly was not contractable by human beings, and no one contracted it and died from it as a result of coming in contact with those monkeys.
 
 [00:48:59] Art Bell:  
-My understanding was they actually - I don't know how we define contract - but they tested positive for it, which means it was in their system. But I remember that 48 Hours program explaining they had a scientist on at the end who said mankind got really lucky because there was this barely detectable difference in that particular strain of Ebola, which meant that it didn't make humans sick. It didn't do to human cells what it did to monkey cells, but had that been transferred, jump species - nine out of ten of us right now might not be here.
+My understanding was they actually - I don't know how we define contract - but they tested positive for it, which means it was in their system. But I remember that 48 Hours program explaining they had a scientist on at the end who said mankind got really lucky because there was this barely detectable difference in that particular strain of Ebola, which meant that it didn't make humans sick. It didn't do to human cells what it did to monkey cells, but had that been transferred, jump species - 9 out of 10 of us right now might not be here.
 
 [00:49:41] Lindsey Williams:  
 That is correct. Okay, so according to Richard Preston's book, 90% of the population could be wiped out if it breaks into the human race.
@@ -593,7 +593,7 @@ Well, if they are, then why doesn't the CDC have all of their bodies doing lots 
 Very true. And why not get one of them and start doing some experimentation on them immediately to find out why that 10% lived?
 
 [01:00:26] Art Bell:  
-I mean, I just wonder how they came up with their nine out of ten figure. I mean, how do you recover from something that explodes your cells? I don't. I'm not computing that. Maybe they're saying that nine out of ten get it. No, they're saying nine out of ten die from it, Lindsey. We're at the bottom of the hour. Hold on. We'll come back and we'll get the phone lines open here in just a moment, everybody. Lindsey Williams is my guest. We'll be right back.
+I mean, I just wonder how they came up with their 9 out of 10 figure. I mean, how do you recover from something that explodes your cells? I don't. I'm not computing that. Maybe they're saying that 9 out of 10 get it. No, they're saying 9 out of 10 die from it, Lindsey. We're at the bottom of the hour. Hold on. We'll come back and we'll get the phone lines open here in just a moment, everybody. Lindsey Williams is my guest. We'll be right back.
 
 [01:02:44] Art Bell:  
 That's Ross Mitchell, KOH. Thank you, Ross. And this bumper music is called "Africa," and I thought it was perhaps appropriate. We're speaking with Lindsey Williams. The subject, a very difficult one, Ebola, and what is going on there that we're not being told about?
@@ -1200,7 +1200,7 @@ And on that note, hold on, we'll be right back.
 [02:04:44] Art Bell:  
 Good to be here. That's good bumper music for what we're doing, isn't it? Some of you will recognize that from Medicine Man, which was an absolutely incredible movie. Get a chance to go out and rent Medicine Man this weekend. Look for it on the shelves of a video store. Medicine Man. It's about the rainforest and disease and cure, and it's fascinating.
 
-And we're talking about disease and trying to talk about cure. The subject is the Ebola virus. It's much easier to talk about the disease than it is the cure, because there isn't one. Well, at least there isn't one for nine out of ten. Maybe the occasional strong immune system, maybe the occasional who knows what factor, would save somebody exposed. In a moment, some criticism for my guest, and we'll see how he handles it. Lindsey Williams, are you there?
+And we're talking about disease and trying to talk about cure. The subject is the Ebola virus. It's much easier to talk about the disease than it is the cure, because there isn't one. Well, at least there isn't one for 9 out of 10. Maybe the occasional strong immune system, maybe the occasional who knows what factor, would save somebody exposed. In a moment, some criticism for my guest, and we'll see how he handles it. Lindsey Williams, are you there?
 
 [02:05:45] Lindsey Williams:  
 Yes, Art.

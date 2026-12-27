@@ -701,7 +701,7 @@ Here he is. Hi, welcome into the program, everybody, and the people at midnight 
 
 Now, the news of the day is really something. This is it. It is the day the House votes today on whether to ban 19 types of assault rifles. The floor of the House is a political shooting gallery. Proponents of the ban say these guns are used only to kill people. Opponents of the ban say it's ridiculous. There is no difference between the guns to be banned, the 19 terrible guns. Actually, it's many more when you consider the clones and those they say are okay. It's argued it'll make no difference in crime. With crime and violence a major concern, the single major concern of many Americans, it is a major political showdown in the House today. All the guns, the big guns, are out.
 
-NBC did a survey that I think you will find enlightening, if not maddening, if you're a gun proponent. On the assault weapon ban, NBC asked, "Is it the most effective way, or will it be an effective way to prevent crime?" 70%. That let me clarify that for you. Seven out of ten American people said yes, it will be an effective way to prevent crime. Only 28%. Only 28% of the American people said no. It will not be an effective way. Only 28%. You think about that.
+NBC did a survey that I think you will find enlightening, if not maddening, if you're a gun proponent. On the assault weapon ban, NBC asked, "Is it the most effective way, or will it be an effective way to prevent crime?" 70%. That let me clarify that for you. 7 out of 10 American people said yes, it will be an effective way to prevent crime. Only 28%. Only 28% of the American people said no. It will not be an effective way. Only 28%. You think about that.
 
 The NRA spent the day going to the range. Wayne LaPierre, after demonstrating on the range that one gun is the same as another gun, said, "Quote: Gun owners know this is a fraud. It's cosmetic nonsense. It's pretend crime control, and it won't stop one criminal." End quote.
 
@@ -1307,7 +1307,7 @@ It sure is.
 You know, you 7 out of 10 Americans are must be have their mind numbed by television or something instead of opening their mind to the radio.
 
 [01:22:48] Art Bell:  
-Well, I do. I do agree with that. I mean, seven out of ten. How else? How do you account for it?
+Well, I do. I do agree with that. I mean, 7 out of 10. How else? How do you account for it?
 
 [01:22:53] Caller 15:  
 Unbelievable. I mean, that scares me.
@@ -1319,7 +1319,7 @@ Well, it just you know it doesn't scare me. I think it saddens me. I'm beyond sc
 Just slipped into lethargy.
 
 [01:23:05] Art Bell:  
-Yeah, a little bit. I mean, that's hopeless. Seven out of ten really think crime will come down dramatically because they take these guns off the street. We're dead.
+Yeah, a little bit. I mean, that's hopeless. 7 out of 10 really think crime will come down dramatically because they take these guns off the street. We're dead.
 
 [01:23:14] Caller 15:  
 I know it.
@@ -1971,7 +1971,7 @@ That's right.
 And I don't know. You know, I'm not ready to go to D.C. in September and take up arms against the congressman, but by golly, I will protect my children. And I don't know, Art. I, you know, I appreciate you and others like you that that are helping to really get the truth out. But we've got to draw a line somewhere.
 
 [01:50:12] Art Bell:  
-Well, we don't have it out enough. Not if seven out of ten are convinced this will correct, to a great degree, the crime situation. They're crazy.
+Well, we don't have it out enough. Not if 7 out of 10 are convinced this will correct, to a great degree, the crime situation. They're crazy.
 
 [01:50:21] Caller 21 (Denise):  
 Well, absolutely, I agree with you. But the right-thinking people are staying up really late and listening to your program.
@@ -2745,7 +2745,7 @@ And the people who didn't have guns shortly after the riot, went out and bought 
 You got it. You got it. I mean, that right there just showed that the government isn't always going to be there to take care of you. You need to be able to take care of yourself. What more evidence do people need?
 
 [02:21:12] Art Bell:  
-I don't know. Seven out of ten apparently need more.
+I don't know. 7 out of 10 apparently need more.
 
 [02:21:14] Caller 34 (James):  
 I don't buy that. I don't buy that. No, I tell you what, we're very liberal up here in Oregon. You know, there's we got the hippie community around the university. I go to the University of Oregon, but we're also very conservative in most of the rural communities. And most people, even some liberals, say they don't need to take those away. It's just a joke. They're just doing it to try and make themselves look good.

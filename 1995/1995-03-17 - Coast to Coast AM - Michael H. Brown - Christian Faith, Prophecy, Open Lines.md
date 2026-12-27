@@ -1764,7 +1764,7 @@ Oh, yes, sir.
 Okay, I was going to talk about the- ask about the National Guard deal there in New Orleans. Is that true? What I hear, what you're saying.
 
 [02:39:41] Art Bell:  
-Well, it's being debated mightily, and I can tell you, I yesterday I took call after call after call from New Orleans, and seven out of ten, maybe eight out of ten, wanted the National Guard there now.
+Well, it's being debated mightily, and I can tell you, I yesterday I took call after call after call from New Orleans, and 7 out of 10, maybe 8 out of 10, wanted the National Guard there now.
 
 [02:39:55] Caller 20:  
 Yeah. Well, I'm calling a Kansas City, and it's starting to get real bad in this area too. But yeah, they're starting to have a lot of problems with drugs and stuff. But I don't know how it is compared to New Orleans though. But-

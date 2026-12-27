@@ -1195,7 +1195,7 @@ All right. When we come back from the top of the hour, I'm going to open the pho
 Can you do this anytime now that you want to?
 
 [01:47:27] Albert Taylor:  
-Eight out of ten times, eight out of ten, pretty much successful. And even sometimes in one night, I've been able to have leave the body three times in one night.
+8 out of 10 times, 8 out of 10, pretty much successful. And even sometimes in one night, I've been able to have leave the body three times in one night.
 
 [01:47:37] Art Bell:  
 Wow!
