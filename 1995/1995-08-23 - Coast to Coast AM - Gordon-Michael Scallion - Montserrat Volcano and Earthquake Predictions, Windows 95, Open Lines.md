@@ -755,7 +755,7 @@ Boy, I'll bet Doc Democrat could hit. I would like to hit it three nights in a r
 Yes.
 
 [01:23:13] Caller 14:  
-They also allege the prosecution that is allege that O.J. cut his hand. Now, if he was wearing those gloves, where's the corresponding cut on the gloves to match the cut on his hand,
+They also allege the prosecution that is allege that O.J. cut his hand. Now, if he was wearing those gloves, where's the corresponding cut on the gloves to match the cut on his hand?
 
 [01:23:26] Art Bell:  
 Not been explained yet.

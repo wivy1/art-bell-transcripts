@@ -2414,7 +2414,7 @@ Good. Good. Yourself.
 I'm doing good. Thanks. It's nice and sunny in California.
 
 [03:09:57] Caller 23 (Rick):  
-Happy New Year to you, though. How does this frequency change as it's happening, and the electronic failures that you see? How is this going to affect our nuclear facilities, such as our energy plants that are nuclear, nuclear weapons, nuclear subs, nuclear ships, airplanes,
+Happy New Year to you, though. How does this frequency change as it's happening, and the electronic failures that you see? How is this going to affect our nuclear facilities, such as our energy plants that are nuclear, nuclear weapons, nuclear subs, nuclear ships, airplanes?
 
 [03:10:18] Sean David Morton:  
 Gosh, an awfully good question, actually. The only thing that I can think that it affects is, jeez, you know, tell you the truth, not being a technical expert really in those fields, I couldn't tell you, other than the fact that they would affect the they would infect the computer systems that that directly control the flows. That's about all I can think of. Other than that, because it's a self-contained power system, any of these power systems that are generating a like a 60-cycle frequency have to be somehow grounded. That's a great question. I should...

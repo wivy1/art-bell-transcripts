@@ -1250,7 +1250,7 @@ Oh my!
 And then you could get like 6 out of 10 going in one direction. That is, out of a run of 10, he could have 6 out of those 10 at 60 or more. And that so that's and this student of course did the more extreme because it is this strange non-local effect. We set it up so that the two images were running continuously, and he went 400 miles away, and on a time unbeknownst to me, influenced the target, which we could later correlate. In fact, he did it two hours precognitively from 400 miles away.
 
 [01:52:40] Art Bell:  
-All right, here comes an obvious question. Then, if that can be done, would it be fair to say that we are dealing in the same realm as remote influencers or remote viewers are dealing in with what they do,
+All right, here comes an obvious question. Then, if that can be done, would it be fair to say that we are dealing in the same realm as remote influencers or remote viewers are dealing in with what they do?
 
 [01:52:59] John E. Haaland:  
 Absolutely, it is exactly underlying phenomena. In my opinion, is the same, and it is you know. And the question is that's sort of the billion dollar question is to let's figure out exactly how so we can make this work in a more tangible way consistently for everybody.
@@ -1802,7 +1802,7 @@ Sure.
 Macro phenomena are when you have these big effects that are truly startling, very hard to replicate, and clearly have been experienced by people.
 
 [02:31:10] Art Bell:  
-Is it possible, doctor, that there are others who have been doing the same sort of research that you are doing, perhaps in other places in the world, and who may be either who may be far ahead of you,
+Is it possible, doctor, that there are others who have been doing the same sort of research that you are doing, perhaps in other places in the world, and who may be either who may be far ahead of you?
 
 [02:31:31] John E. Haaland:  
 I would I wouldn't doubt it. I mean, I believe very much things are synchronistic, and if we're thinking about it, somebody else is thinking about it. And when I lacked way back in the '60s, when I was doing research in the space systems area, we know the Soviets then classified all psychic research about 1966, and in fact, the United States has usually been sort of a copycat. We copied Sputnik and got excited to go to the moon, and we didn't start looking at work in this area of the mind until the Soviets did. And I don't know what their programs are now, but they have done since the demise of the Soviet Union. I would suspect there's a there's been a lot of work done in the Russian area.

@@ -887,7 +887,7 @@ This is Dorothy, formerly of Liberals, now West of the Rockies.
 Yes, ma'am. Oh,
 
 [01:52:22] Caller 12 (Dorothy):  
-I've got so much news to tell you. Just came from Florida, and two weeks ago, did you hear about the earthquake they had down there,
+I've got so much news to tell you. Just came from Florida, and two weeks ago, did you hear about the earthquake they had down there?
 
 [01:52:30] Art Bell:  
 I did not. Florida.

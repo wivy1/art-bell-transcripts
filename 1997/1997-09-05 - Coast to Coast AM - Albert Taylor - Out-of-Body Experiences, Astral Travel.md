@@ -185,7 +185,7 @@ Wow, that's almost soul napping.
 Only if they ask.
 
 [00:32:53] Art Bell:  
-Now, I've got to ask Al: Could you pull somebody from their body, even if they didn't ask,
+Now, I've got to ask Al: Could you pull somebody from their body, even if they didn't ask?
 
 [00:33:01] Albert Taylor:  
 If they didn't ask,

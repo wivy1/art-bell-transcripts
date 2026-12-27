@@ -145,7 +145,7 @@ Chuck, let me ask you this: was the com? Was there enough? Is there enough comet
 I've thought of that and just done some rough figures in my head. It's it probably only moved a couple of pixels, and I don't think it would be anything definitive, but it might show up.
 
 [00:07:29] Whitley Strieber:  
-Have you tried to image it again,
+Have you tried to image it again?
 
 [00:07:31] Chuck Shramek:  
 The comet?

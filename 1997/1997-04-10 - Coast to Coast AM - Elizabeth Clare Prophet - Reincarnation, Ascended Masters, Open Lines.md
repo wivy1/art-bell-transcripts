@@ -416,7 +416,7 @@ That stuff. So in other words, you even after the interview, you don't watch to 
 No, I'm not interested. I am absolutely not interested in it. I, you know, I am in communion with God. I do my job, and I can't just follow what you know people are going to say about me.
 
 [00:44:49] Art Bell:  
-All right. Have you, when after the suicides at Rancho Santa Fe, did you review any of the material from the Heaven's Gate website or any of the material about what these people believed,
+All right. Have you, when after the suicides at Rancho Santa Fe, did you review any of the material from the Heaven's Gate website or any of the material about what these people believed?
 
 [00:45:06] Elizabeth Clare Prophet:  
 I peripherally looked at it, turned it over to my staff who deals with these kinds of matters that have to do with touchy subjects that would reflect on us and so forth. Sure. They do a really excellent job. I have a department, a PR department, devoted to it. Otherwise, you know, I could be called away every single day because of something somebody said in the newspaper.

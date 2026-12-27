@@ -367,7 +367,7 @@ One question I have: you the camera that's strapped to their chest, the Hasselbl
 Well, it's actually mounted on a metal bracket.
 
 [00:41:12] James Collier:  
-Right. Did they do that inside the LM before they come out,
+Right. Did they do that inside the LM before they come out?
 
 [00:41:15] Richard C. Hoagland:  
 Don't know. Probably not because getting through that little door, was difficult and they. I mean, it was basically a very easily removable. It kind of fit down in a mount so that gravity would hold it in.
@@ -1684,7 +1684,7 @@ NASA video. The question, James, please let me.
 The question is whether or not we were on the moon, and toward that end, please, both of you, listen to this from Brett, Austin, Texas. As much as I distrust and generally dislike NASA or whatever it's become, there can be no doubt we went to the moon. There is actual physical proof that men were there because we left something there. Well, several somethings, but one thing in particular that can be verified easily and has been verified-that something was a hexagonal-shaped mirror designed so it bounces light back exactly in the direction from which it came. The McDonald Observatory in Texas bounced a laser off the mirror on the moon, which we left there in order to measure extremely precisely the distance from here to there. I forget the details which Apollo mission left it, but it's there.
 
 [01:52:57] James Collier:  
-All right, now I've dealt with that. In guy who did the moon thing. Oh, why do I draw a blank? Anyway, they should have put a reflector on there. Yes. They should have put it where any astronomer could have seen it. Instead, what they're doing is saying that you need a laser beam to do it, and you've got to be in the government to prove it. They could have put it there. The Hubble telescope has never photographed all of that garbage we supposedly left on the moon, and I don't know why that is. Why is that,
+All right, now I've dealt with that. In guy who did the moon thing. Oh, why do I draw a blank? Anyway, they should have put a reflector on there. Yes. They should have put it where any astronomer could have seen it. Instead, what they're doing is saying that you need a laser beam to do it, and you've got to be in the government to prove it. They could have put it there. The Hubble telescope has never photographed all of that garbage we supposedly left on the moon, and I don't know why that is. Why is that?
 
 [01:53:29] Richard C. Hoagland:  
 James, the Hubble could not see it because it's very tiny. When I was with Cronkite doing the site surveys, we went out to the Lick Observatory, which at that point was the second largest telescope in the world. The largest was the 200-inch Palomar in Southern California. And I had the thrill of my young lifetime at that point because I was able to look through the 120-inch at the moon. Very few astronomers ever look through a huge telescope these days because all of the work is done electronically and by computer and CCD and chips and all that. But I actually got to look through the 120 inch, and the reason was that the 120 inch was being prepared that night in a supporting role to fire one of the laser beams at the retroreflectors that the Apollo 11 astronauts Armstrong and Aldrin were to set up during the Apollo 11 landing.

@@ -1253,7 +1253,7 @@ So it's actually only the body that dies away,
 And not the essence of the soul or the spirit doesn't die.
 
 [01:29:08] Art Bell:  
-Well, if the spirit remains sometimes near the body, as in the case of a graveyard, would the spirit remain near the ashes in the case of an urn,
+Well, if the spirit remains sometimes near the body, as in the case of a graveyard, would the spirit remain near the ashes in the case of an urn?
 
 [01:29:17] Dave Oester:  
 It could very well because perhaps it's a resting place for memories, and perhaps that's all they are for the ghost, are memories of who they once were.

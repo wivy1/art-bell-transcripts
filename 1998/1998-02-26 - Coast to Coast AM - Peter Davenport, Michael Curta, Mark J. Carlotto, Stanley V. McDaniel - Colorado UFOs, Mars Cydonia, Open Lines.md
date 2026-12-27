@@ -1352,7 +1352,7 @@ So what you did was very much like what Daniel Ellsberg did with the Pentagon Pa
 It's an interesting analogy.
 
 [02:00:56] Art Bell:  
-Yes, it is. How much thinking and consideration did you give it before you made these public,
+Yes, it is. How much thinking and consideration did you give it before you made these public?
 
 [02:01:03] Caller 7:  
 Quite a bit because first of all, reading that, what I read in there was just out of my parameter of life. You know, I had never heard of that type of thing before. Back, you know, I came from a fairly religious background. Such a thing wasn't even considered. What was being talked about?
