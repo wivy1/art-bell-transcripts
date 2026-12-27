@@ -32,19 +32,31 @@ That was within the last 10 days. And the one thing not illustrated in this cut,
 We sure would. By the way, I should point out for those who are used to listening to Linda Moulton Howe in this segment, Linda Moulton Howe is down with a serious case of the flu and has been since last Monday with a temperature of about 102. The same thing I went through, and so that accounts for Linda's absence this evening. And as a matter of fact, your presence, Peter, sure happy to have you here.
 
 [00:02:48] Peter Davenport:  
-It's delightful to be here. I'm missing Linda's report every week.
+It's delightful to be here, and I'm missing Linda's report and look forward to it every week.
 
 [00:02:55] Art Bell:  
-Well, if you haven't seen that is in itself- Never seen a flu year like what we're having this year. Hospitals are packed, emergency rooms are overloaded. It's really strange. Yep. Anyway, you have a number of audio clips for us.
+Well, if you haven't seen that is in itself- Never seen a flu year like what we're having this year. Hospitals are packed, emergency rooms are overloaded. It's really strange.
+
+[00:03:11] Peter Davenport:  
+Yep.
+
+[00:03:12] Art Bell:  
+Anyway, you have a number of audio clips for us.
 
 [00:03:16] Peter Davenport:  
 We do indeed, and I think we'll be playing them throughout the program. And one thing I'd like to preface with, too, Art, is that I would like to release some information about those sightings over Arizona on the 13th of March, that I have revealed in only very limited circles in the past. But it will be the first time that we will share some interesting information, or more accurately, certain observations as to what was going on across the United States that night,
 
 [00:03:46] Art Bell:  
-We're talking about the Phoenix sightings of
+We're talking about the Phoenix sightings of March thir-
 
 [00:03:48] Peter Davenport:  
-March. Phoenix sightings of the 13th of March, 1997, that so many people are trying to call military flares and lasers and other such, I feel, nonsense. And we've been working on this for now about nine months, and we've come up with certain observations that I think our listeners tonight will find intriguing. We're sure that we don't have all the answers as to what went on there, but it was a genuinely bizarre incident that occurred over Phoenix about nine months ago. Well, we'll be talking about that later on.
+The Phoenix sightings of the 13th of March, 1997, that so many people are trying to call military flares and lasers and other such, I feel, nonsense. And we've been working on this for now about nine months, and we've come up with certain observations that I think our listeners tonight will find intriguing. We're sure that we don't have all the answers as to what went on there, but it was a genuinely bizarre incident that occurred over Phoenix about nine months ago.
+
+[00:04:19] Art Bell:  
+Well-
+
+[00:04:20] Peter Davenport:  
+So, we'll be talking about that later on.
 
 [00:04:21] Art Bell:  
 All right.
@@ -685,55 +697,67 @@ And unless that was a really seeing it. Okay. And I can't. It disappears. It's m
 One pass it's here, the next pass it's gone?
 
 [00:38:36] Jack Bushong (recording):  
-Yeah. Well, I'm I got it on manual now. I'm just kind of I'm continuously radiating on it, and looks like it's steady right now. Let's see. It's gone up. I'm getting it now at about 12,000 feet.
-
-[00:39:20] Unknown Speaker 4 (recording):  
-Oh, that's just weird.
-
-[00:39:21] Jack Bushong (recording):  
-It's a pretty strong return.
+Yeah. Well, I'm I got it on manual now. I'm just kind of I'm continuously radiating on it, and looks like it's steady right now. Let's see. It's gone up. I'm getting it now at about 12,000 feet. Oh, this is weird. It's a pretty strong return.
 
 [00:39:24] Unknown Speaker 4 (recording):  
 Huh.
 
-[00:39:25] Jack Bushong (recording):  
-But, yeah, I've never seen, now I'm getting multiple returns.
+[00:39:29] Jack Bushong (recording):  
+But, yeah, I've never seen- Now I'm getting multiple returns.
 
-[00:39:29] Unknown Speaker 4 (recording):  
-One of the people that called, that I had happened to talk to, said it looked like a bunch of cylindrical objects. Talk, who said it looked like a bunch of cylinder-shaped objects.
+[00:39:34] Unknown Speaker 4 (recording):  
+One of the people that called, that I had happened to talk to, said it looked like a bunch of cylindrical objects.
 
 [00:39:40] Jack Bushong (recording):  
 Well, oh my God, what is this?
 
 [00:39:42] Unknown Speaker 4 (recording):  
-That were going together and coming apart.
+They were going together and coming apart.
 
 [00:39:44] Jack Bushong (recording):  
-Yeah, they're well. There's three, and they're lengthwise. Now I'm getting three of them, and I'm getting a third one now. And they're about they're separated by about looks like about 5,000 feet in height, and about maybe.
+Yeah, they're- Well, there's three, and they're lengthwise. Now I'm getting three of them, and I'm getting a third one now. And they're about- They're separated by about, looks like about 5,000 feet in height, and about maybe-
 
-[00:40:12] Unknown Speaker 4 (recording):  
-Just an officer just sent me a message here. He says.
+[00:40:16] Unknown Speaker 4 (recording):  
+Just an officer just sent me a message here. He says-
 
-[00:40:17] Jack Bushong (recording):  
-About maybe they're separated by about 50 kilometers. Yeah, and they're very strong returns. I'm getting a real. They're spiky, so there's something pretty solid.
+[00:40:18] Jack Bushong (recording):  
+About maybe they're separated by about 50 kilometers.
 
-[00:40:42] Jack Bushong (recording):  
-No precipitation or anything, especially up at that height.
+[00:40:26] Unknown Speaker 4 (recording):  
+Hmm.
+
+[00:40:27] Jack Bushong (recording):  
+Yeah, and they're very strong returns. I'm getting a real- They're spiky, so there's something pretty solid. Not precipitation or anything.
+
+[00:40:43] Unknown Speaker 4 (recording):  
+Mm-hmm.
+
+[00:40:43] Jack Bushong (recording):  
+Especially up at that height.
 
 [00:40:44] Unknown Speaker 4 (recording):  
-Yeah.
-
-[00:40:45] Unknown Speaker 4 (recording):  
-An officer in Holland City just sent me a message. He says, you know, can we identify anything further? He says, looks like three to four of them.
+Yeah. An officer in Holland City just sent me a message. He says, you know, can we identify anything further? He says, looks like three to four of them.
 
 [00:40:52] Jack Bushong (recording):  
-I'm seeing three. I'm seeing three, and they're separated by. They look like a triangle on my scope. I'm looking one around down by. Let's see. I'm seeing one down near South Haven. I'm seeing another one over Lake Michigan, about northwest of Benton Harbor, and another one over well west of or east of Benton Harbor, which would be near looks like Decatur. I'm seeing three of those. Very strong. I'm getting another one down in Marion County. These are huge returns. I've never seen anything like this. Not even when I'm doing storms. These aren't storms. They're like they're just popping up all over the place. This is strange.
+I'm seeing three. I'm seeing three, and they're separated by- They look like a triangle on my scope. I'm looking one around down by- Let's see. I'm seeing one down near South Haven. I'm seeing another one over Lake Michigan, about northwest of Benton Harbor, and another one over well west of or east of Benton Harbor, which would be near looks like Decatur.
+
+[00:41:23] Unknown Speaker 4 (recording):  
+Hmm.
+
+[00:41:23] Jack Bushong (recording):  
+I'm seeing three of those. Very strong. Now I'm getting another one down in Berrien County. These are huge returns. I've never seen anything like this. Not even when I'm doing storms. These aren't storms. They're like they're just popping up all over the place.
 
 [00:41:40] Unknown Speaker 4 (recording):  
-Yeah, because the officer says it's green and red lights. It does not look like an airplane. Okay. They come together and then they separate and they just keep doing this all the time. And you see that?
+This is strange. Yeah, because the officer says it's green and red lights and does not look like an airplane.
 
-[00:41:51] Jack Bushong (recording):  
-Yeah, I'm seeing three returns. They move positions now. South Haven. Looks like, I have more light. South Haven. South Haven. Okay, that one over by South Haven is roomed over to the northwest by about, now I'm getting, now they've changed positions. Again, one about 20 miles west of South Haven, another one just above just like the Coloma, and the other one is just off the coast of Grand Harbor. Wow, this is weird. Okay, now that one near South Haven has moved, it's moving further out in the Lake Michigan. I'm getting them up. Okay, I'm getting. It popped. The one. Now I'm getting four.
+[00:41:46] Jack Bushong (recording):  
+Okay.
+
+[00:41:46] Unknown Speaker 4 (recording):  
+They come together and then they separate and they just keep doing this all the time.
+
+[00:41:50] Jack Bushong (recording):  
+And he's seeing that? Yeah, I'm seeing three returns. They've moved position now. South Haven. Looks like, I have more light. South Haven. South Haven. Okay, that one over by South Haven is roomed over to the northwest by about, now I'm getting, now they've changed positions. Again, one about 20 miles west of South Haven, another one just above just like the Coloma, and the other one is just off the coast of Grand Harbor. Wow, this is weird. Okay, now that one near South Haven has moved, it's moving further out in the Lake Michigan. I'm getting them up. Okay, I'm getting. It popped. The one. Now I'm getting four.
 
 [00:43:06] Jack Bushong (recording):  
 No. Yeah, I got four for a while. Now I'm getting another one way down. I did for a little while. These are all up around about between 7,000 and 12,000 feet.
