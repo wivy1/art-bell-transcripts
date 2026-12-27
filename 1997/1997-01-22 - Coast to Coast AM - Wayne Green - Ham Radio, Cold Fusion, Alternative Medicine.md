@@ -1079,19 +1079,43 @@ Okay, where we stand, and I was just checking with some of the people in the fie
 Are you convinced it's real, Wayne?
 
 [01:10:17] Wayne Green:  
-Well, his cell that he's selling, which has microspheres of plastic coated with palladium and coated with nickel, and then he uses plain water. demonstrated that with 1 watt of power input, he's able to get 1,000 watts of heat out of that on a sustained basis, and be able to start and stop it at will. So, how does that sound to you, Art?
+Well, his cell that he's selling, which has microspheres of plastic coated with palladium and coated with nickel, and then he uses plain water.
+
+[01:10:29] Art Bell:  
+Mm-hmm.
+
+[01:10:30] Wayne Green:  
+He has demonstrated that with 1 watt of power input, he's able to get 1,000 watts of heat out of that on a sustained basis, and be able to start and stop it at will. So, how does that sound to you, Art?
 
 [01:10:46] Art Bell:  
 Sounds real.
 
 [01:10:47] Wayne Green:  
-Okay. Has it? And he's got patents on every aspect of it.
+Okay.
+
+[01:10:49] Art Bell:  
+Has it-
+
+[01:10:49] Wayne Green:  
+And-
+
+[01:10:50] Art Bell:  
+Has it-
+
+[01:10:50] Wayne Green:  
+And he's got patents on every aspect of it.
 
 [01:10:52] Art Bell:  
-So it's been peer-reviewed. It's real.
+Patents. So it's been peer-reviewed. It's real.
 
 [01:10:56] Wayne Green:  
-Yes. Matter of fact, the latest issue of Cold Fusion Journal, which I publish, is 92 pages, and it is packed solid with information, both on the research development and on the theory behind it. And the leading theorist in the world is Hideo Kozima in Japan, who has the TNCF theory, and that is a neutron-catalyzed fusion. And he goes through all of the equations, showing that all of these researchers are coming up with the information that fits into what's happening. And basically, it's a fairly simple process. Of course, it's what we know as alchemy or transmutation of elements. And if you take, for instance, lithium and add hydrogen to it, you get beryllium. And then, if you add hydrogen to that, you get boron, but you also have a very slight loss of mass in the process. Now, as soon as you lose mass, you multiply that according to Einstein's equation times c squared, and c is one humongous big number, and so that a little tiny bit of mass gives you an awful lot of energy or heat. So that's what's happening.
+Oh, yes.
+
+[01:10:56] Art Bell:  
+Then why-
+
+[01:10:56] Wayne Green:  
+Matter of fact, the latest issue of Cold Fusion Journal, which I publish, is 92 pages, and it is packed solid with information, both on the research development and on the theory behind it. And the leading theorist in the world is Hideo Kozima in Japan, who has the TNCF theory, and that is a neutron-catalyzed fusion. And he goes through all of the equations, showing that all of these researchers are coming up with the information that fits into what's happening. And basically, it's a fairly simple process. Of course, it's what we know as alchemy or transmutation of elements. And if you take, for instance, lithium and add hydrogen to it, you get beryllium. And then, if you add hydrogen to that, you get boron, but you also have a very slight loss of mass in the process. Now, as soon as you lose mass, you multiply that according to Einstein's equation times c squared, and c is one humongous big number, and so that a little tiny bit of mass gives you an awful lot of energy or heat. So that's what's happening.
 
 [01:12:26] Art Bell:  
 Okay, there's a lot of heat, all right, and here we've got a professor at MIT facing a tenure battle over it.
@@ -2322,16 +2346,34 @@ Yes, sir.
 Back in January of 1959, Martin Marietta Corporation had a an electric system for nuclear auxiliary power. These polonium-210 these in transit satellites, and they produce 2,900 watt hours of electricity over 280 days. The thing was only four and three quarter inches diameter and five and a half inches high. Now they also use something called strontium titanate melting point was beyond 3,000 degrees Fahrenheit. Now, serious, you mentioned Mr. Green mentioned a guy in Japan. He had something that was used 1 watt that was.
 
 [02:18:12] Wayne Green:  
-Well, that's America. That's Jim Patterson down in Sarasota, Florida. And it's known as Clean Energy Technology Incorporated, CETI. And they put on demonstration at the Power Show in Los Angeles, a unit that was required 1 watt of drive and was giving 1,000 watts of heat. Measured by a calorimeter, right there.
+Well, that's America.
+
+[02:18:14] Caller 12 (Mike):  
+I beg your pardon?
+
+[02:18:14] Wayne Green:  
+That's Jim Patterson down in Sarasota, Florida. And it's known as Clean Energy Technology Incorporated, CETI.
+
+[02:18:23] Caller 12 (Mike):  
+Uh-huh.
+
+[02:18:23] Wayne Green:  
+And they put on demonstration at the Power Show in Los Angeles, a unit that was required 1 watt of drive and was giving 1,000 watts of heat. Measured by a calorimeter, right there.
 
 [02:18:39] Caller 12 (Mike):  
 Oh, but what about the guy in Japan?
 
 [02:18:43] Caller 12 (Mike):  
-He did he use polonium?
+He- did he use polonium?
 
 [02:18:45] Wayne Green:  
-The guy in Japan is a theoretician. Oh, oh, oh. And he explained why this is working and gave all of the equations, which are in my issue 20 of Cold Fusion Journal.
+The guy in Japan is a theoretician.
+
+[02:18:49] Caller 12 (Mike):  
+Oh, oh, oh, oh.
+
+[02:18:50] Wayne Green:  
+And he explained why this is working and gave all of the equations, which are in my issue 20 of Cold Fusion Journal.
 
 [02:18:58] Caller 12 (Mike):  
 Okay.

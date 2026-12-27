@@ -2027,7 +2027,13 @@ Right.
 All right.
 
 [02:15:04] Caller 29:  
-Yeah. Okay.
+Yeah.
+
+[02:15:05] Art Bell:  
+Thanks.
+
+[02:15:05] Caller 29:  
+Okay.
 
 [02:15:05] Art Bell:  
 Thank you, dear. Take care. They're just part of the problem. They're the haters, the people wasting their energy with hate, non-productive, energy-absorbing hate. It's becoming almost mania. First time.
