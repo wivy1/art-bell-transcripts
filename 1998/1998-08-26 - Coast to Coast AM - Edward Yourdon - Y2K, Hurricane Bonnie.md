@@ -422,7 +422,7 @@ Yeah, I know. And I want to. We all have to be very careful here because I don't
 So. Well, I would argue though that if that was going to happen, it would have happened already. If you take a look, very sober articles and speeches and statements from everybody from Clinton and the British Prime Minister to Alan Greenspan to articles in Business Week and the New York Times. I mean, if people looked at all of that and were in the mood to take it seriously and panic, they would have done so already.
 
 [00:53:00] Art Bell:  
-Well, I'm going to argue with you there. Look, I can have the most important guest in the world coming on, and I can promo that tonight. You know, next week, so and so is going to be on. Should be tremendously exciting, but because it's next week, people just go okay, and you know they get very excited the day before the appearance of some magnificent guest. But a week beforehand, hell, they don't even think about it.
+Well, I'm going to argue with you there. Look, I can have the most important guest in the world coming on, and I can promo that tonight. You know, next week, so-and-so is going to be on. Should be tremendously exciting, but because it's next week, people just go okay, and you know they get very excited the day before the appearance of some magnificent guest. But a week beforehand, hell, they don't even think about it.
 
 [00:53:25] Edward Yourdon:  
 Well, I guess that's my point. That we could be saying almost anything and making predictions about bank runs today, and no one's going to pay attention because that's next year.

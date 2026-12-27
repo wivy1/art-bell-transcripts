@@ -1071,7 +1071,7 @@ Oh, apparently this stuff is no longer there. Are you fairly sure of that? That 
 You can never be 100% certain of anything, but we're pretty certain that the all the hardware and was moved out. There might be some documentation which still is kept at NASIC, which used to be FTD. But we don't know that. We can't prove those kind of things.
 
 [01:12:30] Art Bell:  
-Do you have first hand knowledge of any of the things that we've talked about so far tonight? Because most of what you've told me has been, you know, so and so told me, so and so told me.
+Do you have first hand knowledge of any of the things that we've talked about so far tonight? Because most of what you've told me has been, you know, so-and-so told me, so-and-so told me.
 
 [01:12:45] Robert Collins:  
 Oh well, yeah, I've seen UFOs a number of times.

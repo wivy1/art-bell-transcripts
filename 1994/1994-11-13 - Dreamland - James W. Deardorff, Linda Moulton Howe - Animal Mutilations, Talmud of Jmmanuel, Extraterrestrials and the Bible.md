@@ -1370,7 +1370,7 @@ I'm aware that he has probably had a different past lives and perhaps a future l
 I assume that is what he means. Yes. All right.
 
 [01:38:04] James W. Deardorff:  
-There's no way of proving any of that, and I think it's just conjecture to say that so and so has been a past life, even if he has been told that from one of his alien contacts.
+There's no way of proving any of that, and I think it's just conjecture to say that so-and-so has been a past life, even if he has been told that from one of his alien contacts.
 
 [01:38:14] Art Bell:  
 All right, Professor. On that note, stand by. We'll be back to you, Professor Emeritus Jim Deardorff is my guest. We'll be back.

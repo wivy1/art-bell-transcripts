@@ -594,7 +594,7 @@ All right, in traditional lobbying, what moves the outside group is money.
 Yeah, and that's not here. I mean, that's not a factor here.
 
 [01:12:24] Art Bell:  
-In other words, Congressman so and so's reelection committee receives a check, and of course you get into the door. You don't have that luxury.
+In other words, Congressman so-and-so's reelection committee receives a check, and of course you get into the door. You don't have that luxury.
 
 [01:12:32] Stephen Bassett:  
 No, no, the UFO community has never had money.
@@ -1756,7 +1756,7 @@ That's right.
 Okay.
 
 [03:03:26] Art Bell:  
-All right. So yeah, but you would have a choice. I mean, you could go to you could blow the whole thing out in public, risking a final end game erosion in government confidence. Or you could take your little smoking gun and you could go to Senator so and so and Congressman so and so, and you could try and say, "Look, I want to keep the present system together. It's the best in the world. I don't want to see it blown up. Here's my evidence. How are you going to handle it?"
+All right. So yeah, but you would have a choice. I mean, you could go to you could blow the whole thing out in public, risking a final end game erosion in government confidence. Or you could take your little smoking gun and you could go to Senator so-and-so and Congressman so-and-so, and you could try and say, "Look, I want to keep the present system together. It's the best in the world. I don't want to see it blown up. Here's my evidence. How are you going to handle it?"
 
 [03:03:59] Stephen Bassett:  
 Well, this raises a question and begs an issue. You know, the fact is is that in a sense, what you're saying is, if somebody had absolute power with respect to this issue, one way or the other, what would they do? And to some degree, that's the way the government operates. It operates from a position of near absolute power. The fact of the matter is that no one has absolute power on this, and no one is really in a position to really turn it one way or the other. And to the extent that it is being narrowed and kept confined, it is putrefying.

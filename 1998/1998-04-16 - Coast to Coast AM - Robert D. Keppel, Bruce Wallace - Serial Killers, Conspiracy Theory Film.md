@@ -593,13 +593,13 @@ No. I don't. I just. I mean, maybe once a year.
 I would imagine a movie house would be a dangerous place for you.
 
 [00:33:01] Bruce Wallace:  
-Well, life is dangerous in general, but basically, I mean, the reason, like, you know, Colonel, you know, so and so Williams is dead now, as of two weeks ago, is because he went on videotape three years ago. He had just given me a sodium pentothal exam, documenting all this, and that he, someone came in, an investigative reporter came in, and I'll just call him Tony, and he videotaped Colonel so and so on videotape. You know, got him on videotapes, you know, saying that he's the inventor of MK Ultra. It was taken away from him by the CIA. So I tracked down this guy and got him to get me to where I could think straight about this whole thing. Now Danto's dead because two weeks ago I met with this investigative reporter again in a studio where we were finishing another video, and Tony, quote unquote, Tony pulled out a quote of Danto and he said Bruce is the real McCoy on this and. You know, this is who I am. I mean, said who he was.
+Well, life is dangerous in general, but basically, I mean, the reason, like, you know, Colonel, you know, so and so Williams is dead now, as of two weeks ago, is because he went on videotape three years ago. He had just given me a sodium pentothal exam, documenting all this, and that he, someone came in, an investigative reporter came in, and I'll just call him Tony, and he videotaped Colonel so-and-so on videotape. You know, got him on videotapes, you know, saying that he's the inventor of MK Ultra. It was taken away from him by the CIA. So I tracked down this guy and got him to get me to where I could think straight about this whole thing. Now Danto's dead because two weeks ago I met with this investigative reporter again in a studio where we were finishing another video, and Tony, quote unquote, Tony pulled out a quote of Danto and he said Bruce is the real McCoy on this and. You know, this is who I am. I mean, said who he was.
 
 [00:34:35] Art Bell:  
 And can you understand why people would doubt your story? Why people would think you're crazy for what you're saying?
 
 [00:34:44] Bruce Wallace:  
-I can, but I mean, they can see the video if they want. They can see Colonel so and so sitting there, and they can't say he's crazy. Now his obituary says that he was a death investigator, but it does, and it says his partner is a former San Diego sheriff. But it doesn't say his partner was CIA, and it doesn't say that Colonel so and so was special forces. And so they, but it's easily documented.
+I can, but I mean, they can see the video if they want. They can see Colonel so-and-so sitting there, and they can't say he's crazy. Now his obituary says that he was a death investigator, but it does, and it says his partner is a former San Diego sheriff. But it doesn't say his partner was CIA, and it doesn't say that Colonel so-and-so was special forces. And so they, but it's easily documented.
 
 [00:35:15] Art Bell:  
 So, all right. If I've got this straight, then the grand, overall conspiracy you're suggesting, is drugs.

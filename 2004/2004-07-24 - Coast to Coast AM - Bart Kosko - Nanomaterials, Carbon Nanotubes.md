@@ -1475,7 +1475,7 @@ Go ahead.
 Considering this religion topic, let's just not look at that side. A long time ago, I got moved off of neutral by association with a warlock. Yeah, I'll tell you what. After seeing some things, I'll tell you what. I have no doubt that there is beyond this mortal coil. So I would scientifically ask you, Professor, would you have apprehension about being around a high priest or warlock of a satanic cult?
 
 [02:36:47] Art Bell:  
-All right, you've just asked. All right, fine. That's a good test question. Whether it would be Father so and so of the Catholic Church, or at the other end of the spectrum, some devilish representative of God knows what evil something or another. Would you fear such person or laugh at such person?
+All right, you've just asked. All right, fine. That's a good test question. Whether it would be Father so-and-so of the Catholic Church, or at the other end of the spectrum, some devilish representative of God knows what evil something or another. Would you fear such person or laugh at such person?
 
 [02:37:09] Bart Kosko:  
 I don't think I would fear them, Art. Most people are well behaved. You know, there's also evidence, as you know, hinted at here, if the Catholic order itself, they can misbehave when people aren't watching.
