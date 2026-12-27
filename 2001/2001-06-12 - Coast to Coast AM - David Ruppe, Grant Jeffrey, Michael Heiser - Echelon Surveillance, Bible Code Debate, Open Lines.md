@@ -979,10 +979,10 @@ Right. If you go up to the website, The Bible Code Myth.
 Right. The Bible Code Myth. All the links are there. I have some comments by a guy named Dr. Randall Ingermanson, who is a computational physicist. He's a friend that I met after the first time I was on for this topic. He has taken my Isaiah document that I'm referencing you guys to, and this is what he says. He does all the letter, the number crunching there. He says what this means, you know, the text results in practical terms is that just about any three-letter word you could name is essentially certain to be found somewhere in this passage at some skip. And Grant would admit that he talked about you know the accidental hits. For example, one expects to find the four-letter word Yeshua more than six times strictly by chance. There isn't a stretch of even 50 letters without a deletion, and that means here. This is his term. Virtually every ELS sequence in this passage, except a few short ones at small skips, are corrupt. Now, this is a computational physicist. That the numbers mean nothing once you look at the condition of the text, and this is my contention in the whole book. The entire enterprise is flawed because you are working with the wrong data set. The wrong letters.
 
 [01:50:01] Grant Jeffrey:  
-Well, how can you explain, Michael, something like the Bible code found in Isaiah fifty-three? It's got 22 letters. It's the longest one that I know of that has ever been verified.
+Well, how can you explain, Michael, something like the Bible code found in Isaiah 53? It's got 22 letters. It's the longest one that I know of that has ever been verified.
 
 [01:50:12] Michael Heiser:  
-That's the one that begins at Isaiah fifty three five.
+That's the one that begins at Isaiah 53:5.
 
 [01:50:14] Grant Jeffrey:  
 Yeah, gushing from above, Yeshua was my mighty name, and the clouds rejoiced. Wow. Now, Ed Sherman, who is a mathematician, has a
@@ -1215,7 +1215,7 @@ Could I- could I complete it before you-
 Sure.
 
 [02:11:37] Grant Jeffrey:  
-Rebut? The mathematician Ed Sherman has calculated that the chance of this 22 letter ELS appearing anywhere in the entire Old Testament is one chance out of 685 billion times one billion. That's anywhere, and they did not discover it by chance anywhere in the whole of the Tanakh, except in Isaiah 53, which specifically is a prophecy about the Messiah. Just to put that number, one hundred and- one out of 685 billion times a billion, in context, he uses the illustration that if you covered the entire continental U.S. with quarters stacked 450 feet high, and you took one of those quarters and painted it blue, and you set somebody blindfolded to go search for it, and when they think they're in the right state, the right county, they dig down as deep as they want, they'd have the same chance of finding that blue quarter as this twenty-two letter ELS would have of appearing anywhere in the Tanakh, the Old Testament, let alone even more unlikely that it would appear in Isaiah fifty-three.
+Rebut? The mathematician Ed Sherman has calculated that the chance of this 22 letter ELS appearing anywhere in the entire Old Testament is one chance out of 685 billion times one billion. That's anywhere, and they did not discover it by chance anywhere in the whole of the Tanakh, except in Isaiah 53, which specifically is a prophecy about the Messiah. Just to put that number, one hundred and- one out of 685 billion times a billion, in context, he uses the illustration that if you covered the entire continental U.S. with quarters stacked 450 feet high, and you took one of those quarters and painted it blue, and you set somebody blindfolded to go search for it, and when they think they're in the right state, the right county, they dig down as deep as they want, they'd have the same chance of finding that blue quarter as this twenty-two letter ELS would have of appearing anywhere in the Tanakh, the Old Testament, let alone even more unlikely that it would appear in Isaiah 53.
 
 [02:12:46] Art Bell:  
 All right. What about the blue quarter, Mike?
@@ -1350,7 +1350,7 @@ How about Arthur or Harry or Mike or Grant?
 We didn't look for those.
 
 [02:22:21] Grant Jeffrey:  
-Well, we did look for some of them. We didn't find those. We you know we did do some random things searching. Most this was actually discovered not by computer. I verified it with computer, but most of that particular one, Isaiah fifty-three, was discovered by Yacov Rambsel just manually looking at the thing. He doesn't even use the computer.
+Well, we did look for some of them. We didn't find those. We you know we did do some random things searching. Most this was actually discovered not by computer. I verified it with computer, but most of that particular one, Isaiah 53, was discovered by Yacov Rambsel just manually looking at the thing. He doesn't even use the computer.
 
 [02:22:41] Art Bell:  
 All right, gentlemen, listen. We're at the bottom of the hour here. We'll pick up when we get back. Mike Heiser and Grant Jeffrey are my guests, and we're talking about the Bible Code.
