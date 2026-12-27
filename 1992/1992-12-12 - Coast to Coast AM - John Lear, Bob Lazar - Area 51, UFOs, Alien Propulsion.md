@@ -34,11 +34,11 @@ John, there has been an awful lot of stuff going on, and that's mainly why I had
 
 It was, and I'll tell you why I'm mentioning this, John. It's because I said it on the air, and you wouldn't believe the derogatory mail that I've received. I didn't. I joked around, said it's seed pod or something coming down, but that was just a joke. And for having seen this and reported on it, you can't believe the mail that I've received, John.
 
-[00:12:41] Unknown Speaker 2:  
-[unclear: If]
+[00:12:42] John Lear:  
+Yes, I can.
 
-[00:12:42] Art Bell:  
-I can't. And so that set me to thinking, if that got me that kind of mail, and I said at the time, could have been a falling star. I don't know, but sure was strange. I can understand what you've gone through.
+[00:12:44] Art Bell:  
+And so that set me to thinking, if that got me that kind of mail, and I said at the time, could have been a falling star. I don't know, but sure was strange. I can understand what you've gone through.
 
 [00:12:58] John Lear:  
 Well, it's been quite an adventure since I accidentally got into this in 1985. It sure has.
@@ -320,7 +320,7 @@ Well, for instance, you know, you talked about the October surprise and you made
 [00:42:14] Art Bell:  
 John, hold on. We'll come right back to this. Hold on. I want to talk about that. Stay right there.
 
-[00:42:19] Unknown Speaker 3 (recording):  
+[00:42:19] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:42:47] Art Bell:  
@@ -558,7 +558,7 @@ Well, they might be getting ready just to clean out the petri dish themselves an
 [00:59:21] Art Bell:  
 And just why? That's a good place to hold it, John. We're at a break. Stand by. I'm going to think that one over. Good morning, everybody. You're listening to the CBC and BRN radio networks. I'm Art Bell with John Lear.
 
-[00:59:43] Unknown Speaker 3 (recording):  
+[00:59:43] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:59:49] Art Bell:  
@@ -890,7 +890,7 @@ Just an aviator, a naval aviator's question because I want to answer that.
 [01:25:33] Art Bell:  
 All right, all right. We'll get back to that one too. You're listening to the CBC and BRN radio networks in the nighttime again with John Lear. Back in a moment.
 
-[01:25:56] Unknown Speaker 3:  
+[01:25:56] Unknown Speaker 2:  
 KDWN Las Vegas.
 
 [01:29:25] Art Bell:  
@@ -1005,14 +1005,14 @@ From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 [01:35:22] Tim Sargent:  
 AP Network News. Good morning. I'm Tim Sargent. The East Coast still feeling the effects of one of the wettest and windiest storms to hit the area in decades. Sergeant John McCluskey with the New York Police Department says they have a variety of problems to deal with today.
 
-[01:35:35] John McCluskey:  
+[01:35:35] John McCluskey (recording):  
 Basically, a lot of flood damage in the ocean lying areas on the coastal part of the city. There was other flood damage to vehicles that had driven into parts of roads where flooding had occurred.
 
 [01:35:50] Tim Sargent:  
 And while the storm is moving off the coast now, officials say a high tide of three feet above normal this morning could cause more flooding. Coast Guard petty officer in Boston says it's just a normal day for his department.
 
-[01:36:02] Unknown Speaker 4:  
-We do our normal job. We're you know always on call and on the ready. You know, making sure that our stations, you know, the boats are secured and everything like that, and then help out in the local communities. This was mostly done yesterday. You know, making sure all the boats and harbors are secured and helping fishermen move their boats to secure areas and sheltered areas.
+[01:36:02] Unknown Speaker 3 (recording):  
+We do our normal job. We're you know always on call and on the ready. You know, making sure that our stations, you know, the boats are secured and everything like that, and then help out in the local communities. This was mostly done yesterday. You know, making sure all the boats in the harbors are secured and helping fishermen move their boats to secure areas and sheltered areas.
 
 [01:36:23] Tim Sargent:  
 Conditions yesterday prompted evacuations in the Virginias, Connecticut, Massachusetts, and New Jersey, where up to four inches of rain fell in the southern part of the state. Authorities say that since Thursday, at least 12 deaths have been blamed on the storms.
@@ -1260,7 +1260,7 @@ No, I didn't hear about that. Oh well, apparently when Bob was at the test site,
 [01:53:18] Art Bell:  
 All right, we've got to hold it there, caller. John, we've got to hold it there. We'll be right back. Boy, do I want to ask you about this. Stay right where you are. You're listening to the CBC and BRN radio networks.
 
-[01:53:38] Unknown Speaker 3:  
+[01:53:38] Unknown Speaker 2:  
 KDWN Las Vegas.
 
 [01:57:08] Art Bell:  
@@ -1356,11 +1356,11 @@ And good morning from the home of S-4, in Area 51, the state of Nevada. This is 
 
 I've got John Lear and Bob Lazar on the phone. We're going back to both of them right now, gentlemen. Good morning again.
 
-[02:02:17] Unknown Speaker 5:  
+[02:02:17] Bob Lazar:  
 Morning.
 
 [02:02:20] Art Bell:  
-Gee, Bob, back to the time thing for a second now, if we might, it you're saying a it would be possible.
+Gee, Bob, back to the time thing for a second now, if we might. It- you're saying, A, it would be possible.
 
 [02:02:28] Bob Lazar:  
 Well, it's not only possible; it happens quite often.
@@ -1888,7 +1888,7 @@ Well, I, to be honest with you, I don't know a whole lot about the super collide
 [02:41:31] Art Bell:  
 All right, I'm right on top of another break, and gee whiz, there's just not enough time to say goodbye. So I guess you'll have to stay there for a minute. Stand by, both of you. That's known as the one of the tricks of the trade. You're listening to the CBC and BRN network. Right back.
 
-[02:45:15] Unknown Speaker 3:  
+[02:45:15] Unknown Speaker 2:  
 KDWN Las Vegas.
 
 [02:45:27] Art Bell:  
@@ -1960,7 +1960,7 @@ Ah, may have had access to some information, but now George wasn't that ardent o
 [02:49:49] Art Bell:  
 Yes, I have that show on tape. It was really something, really something. All right, just one more very quick interruption, gentlemen. I'll be right back to you. Stay right there. My guests are John Lear and Bob Lazar. And if you've been with us and you well understand the nature of the discussion, if not, then stay tuned.
 
-[02:50:11] Unknown Speaker 6:  
+[02:50:11] Unknown Speaker 4:  
 If you own a gun or want to have the right to do so, your rights are under attack like never before. If you don't stand up for your rights today, I warn you, you won't have those rights tomorrow. That's why I urge if they need you to get a pencil, because in just a minute I'm going to give you a toll-free number to call so you can join the Citizens Committee for the Right to Keep and Bear Arms. As a member of the Citizens Committee, you receive a membership card, a monthly newsletter, plus legislative action alerts aimed at protecting your gun rights. Membership costs only $15, a small price to pay to protect your right to keep and bear arms. It's so important that you join today. If you call now, I'll make sure that you get the 168-page special edition of the Gun Rights Fact Book free. Call 1-800-452-9100. Join today. Call now and get your membership card, monthly newsletter, plus legislative action alert and free book. Membership is only $15. And remember, the call and book are free. 800-452-9100. You can use Visa or Mastercard. Call now. It's time to stand up and be counted. 1-800-452-9100.
 
 [02:51:08] Unknown Speaker 1:  
@@ -1969,11 +1969,14 @@ From Jackie Gaughan's downtown. This is KDWN Las
 [02:51:35] Art Bell:  
 Good morning again from Las Vegas. I'm Art Bell on the CBC and BRN radio networks. And John Lear and Bob Lazar, welcome back.
 
-[02:52:57] Unknown Speaker 7:  
-Hey, thanks.
+[02:52:57] John Lear:  
+Thanks.
+
+[02:52:58] Bob Lazar:  
+Thanks.
 
 [02:52:59] Art Bell:  
-I is there anything, Bob, that since you don't make public appearances and you don't go on talk shows, is there anything that you've been wanting to say to the public and haven't had a chance to for a while now?
+I- is there anything, Bob, that since you don't make public appearances and you don't go on talk shows, is there anything that you've been wanting to say to the public and haven't had a chance to for a while now?
 
 [02:53:15] Bob Lazar:  
 No, not nothing that comes to mind at the spur of the moment.
@@ -2270,7 +2273,7 @@ Oh, you had that one.
 
 Well darn. All right, think about it. Listen, folks. Bob, I'm only going to request that I have you for about seven more minutes if I can have you that long, and then we'll do the last hour with John. Bob, it's been such an honor. Both of you stand by for a second. And we'll do that, and we'll do this, and we'll get it all handled and be right back. You're listening to the CBC and BRN Radio Networks together in the nighttime from Las Vegas. I'm Art Bell with John Lear, Bob Lazar,
 
-[03:12:41] Unknown Speaker 3:  
+[03:12:41] Unknown Speaker 2:  
 KDWN Las Vegas.
 
 [03:14:01] Art Bell:  
@@ -2466,10 +2469,7 @@ From Las Vegas.
 All right.
 
 [03:24:10] Caller 25:  
-Incredibly interesting show tonight.
-
-[03:24:13] Caller 25:  
-Thank you, and, and as well as Mr. Lear and Mr. Lazar. The question I have, and this might have- I hope somebody can answer it. There's a gentleman named Joseph Newman who lived somewhere in Mississippi. About, I think this was about 15 years ago, when he invented some sort of a machine that- and now I'm not quite as scientifically oriented, but to the best of my knowledge, you could put in something like 1 volt going in and the machine would produce like 1.5 or 2 volts or 10 volts or whatever.
+Incredibly interesting show tonight. Thank you, and as well as Mr. Lear and Mr. Lazar. The question I have, and this might have- I hope somebody can answer it. There's a gentleman named Joseph Newman who lived somewhere in Mississippi. About, I think this was about 15 years ago, when he invented some sort of a machine that- and now I'm not quite as scientifically oriented, but to the best of my knowledge, you could put in something like 1 volt going in and the machine would produce like 1.5 or 2 volts or 10 volts or whatever.
 
 [03:24:54] Art Bell:  
 Hadn't he gone on Johnny Carson or something?
@@ -2744,14 +2744,14 @@ All right, John Lear is listening. What is your question?
 [03:33:29] Caller 30:  
 Well, my husband years ago met Mr. Lear's father in Reno.
 
-[03:33:35] Unknown Speaker 8:  
+[03:33:35] John Lear:  
 Yeah.
 
 [03:33:36] Caller 30:  
 And my question is, could he review again about the helicopters and the men coming in black uniforms? Kind of a review that again. I heard that before, and I didn't get all of it.
 
 [03:33:50] Art Bell:  
-I understand, John. I've seen black helicopters, no markings. We've talked about that before. What are they?
+I understand. John, I've seen black helicopters, no markings. We've talked about that before. What are they?
 
 [03:33:56] John Lear:  
 I don't know. There's plenty of them around. Apparently, there's a lot of UFO incidents in which black helicopters appear with men dressed in black jumpsuits. Whether they're ours or theirs, I don't know. There's also appearances of helicopters that are absolutely noiseless, like they were just images, like they weren't really helicopters at all.
@@ -2765,7 +2765,7 @@ I've heard of some of our helicopters that are very, very quiet.
 [03:34:36] Art Bell:  
 All right, hold on right there, John. We're going to do another quick break. You're listening to the CBC and BRN radio networks in the nighttime.
 
-[03:34:55] Unknown Speaker 3:  
+[03:34:55] Unknown Speaker 2:  
 KDWN Las Vegas.
 
 [03:35:15] Art Bell:  
