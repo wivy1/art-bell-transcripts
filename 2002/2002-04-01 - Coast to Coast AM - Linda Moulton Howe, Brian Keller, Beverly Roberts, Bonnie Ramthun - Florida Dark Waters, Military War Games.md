@@ -290,7 +290,7 @@ You are, and is your last name Ramthun? Am I doing that correctly?
 That's right, Ramthun.
 
 [00:45:09] Art Bell:  
-Okay, Ramthun. Very good. Gosh, where to begin? What's it like? I mean, most people in the audience, of course, probably saw the you know the movie War Games.
+Okay, Ramthun. Very good. Gosh, where to begin? What's it like? I mean, most people in the audience, of course, probably saw the you know the movie WarGames.
 
 [00:45:24] Bonnie Ramthun:  
 Right.
@@ -299,13 +299,13 @@ Right.
 And you have no idea how much influence, or maybe you do, a movie has on you know society and how we think of things and view things.
 
 [00:45:36] Bonnie Ramthun:  
-Well, I'll tell you something. What's so interesting is the of course the facility where I worked was built after the movie War Games, and when they finished building the main facility, in fact, the laboratory or the war gaming center. Guess what it looks like? It looks exactly like the movie.
+Well, I'll tell you something. What's so interesting is the of course the facility where I worked was built after the movie WarGames, and when they finished building the main facility, in fact, the laboratory or the war gaming center. Guess what it looks like? It looks exactly like the movie.
 
 [00:45:53] Art Bell:  
 You've got me. So this was built after the movie, and it looks like the movie.
 
 [00:46:00] Bonnie Ramthun:  
-Yes. In fact, when they did the redo of NORAD, now I'm sure almost everyone knows, but for those who might have been off the planet for the last few years, NORAD is the giant underground facility in Colorado Springs. It's built inside a mountain, Cheyenne Mountain. Well, they did a redo of Cheyenne Mountain after the movie War Games came out. Not because of the movie; it was just that time.
+Yes. In fact, when they did the redo of NORAD, now I'm sure almost everyone knows, but for those who might have been off the planet for the last few years, NORAD is the giant underground facility in Colorado Springs. It's built inside a mountain, Cheyenne Mountain. Well, they did a redo of Cheyenne Mountain after the movie WarGames came out. Not because of the movie; it was just that time.
 
 [00:46:24] Art Bell:  
 Yeah.

@@ -1876,7 +1876,7 @@ So it'd be worth a try, going up there for the weekend. Sounds good.
 Oh yeah. I mean, if you want an adventure.
 
 [01:44:23] Caller 21 (Michael):  
-And then the last thing, I'm a computer geek, and I actually used. You remember that old movie War Games?
+And then the last thing, I'm a computer geek, and I actually used. You remember that old movie WarGames?
 
 [01:44:30] Art Bell:  
 Oh yes.
