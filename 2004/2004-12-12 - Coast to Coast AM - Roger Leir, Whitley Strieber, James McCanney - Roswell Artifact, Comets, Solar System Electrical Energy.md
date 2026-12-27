@@ -1777,7 +1777,7 @@ I know, unbelievable.
 Where is Interstate 31?
 
 [02:21:14] Caller 4 (Janna):  
-We've seen 31 meteorites. We thought they were falling stars till we got to ten or twelve, and it's like, okay, these are not falling stars.
+We've seen 31 meteorites. We thought they were falling stars till we got to 10 or 12, and it's like, okay, these are not falling stars.
 
 [02:21:23] Art Bell:  
 Okay, so you're geographically where again, please?

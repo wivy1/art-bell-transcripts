@@ -833,7 +833,7 @@ Well, isn't there something like three hundred and sixty-five altogether?
 I've never heard any number named, but I know that there are thousands of them in Tibet and in the Valley of Life, where the story of Lost Horizons was designed after, which is off limits to the outer world. But there are those there are thousands in the world now who are becoming incarnate also, who are are are taking up bodies again, and immortality itself is a lesser thing. But there's a lot of them who are great prophets. But there's a lot of people all over the world who are becoming prophetic now. It's becoming more of a common quality in people.
 
 [00:55:25] Caller 4 (Mickey):  
-Now you were talking about you were saying something about the fourth level. One of my beliefs is that there are twelve levels. They're all going on at the same time: the past, present, and future.
+Now you were talking about you were saying something about the fourth level. One of my beliefs is that there are 12 levels. They're all going on at the same time: the past, present, and future.
 
 [00:55:38] Wendy Lockwood:  
 The past, present, future indeed all exist at the same time. The mystery of time. When that is solved, then all things will be solved. The mystery of times. There's no such thing as time, really.

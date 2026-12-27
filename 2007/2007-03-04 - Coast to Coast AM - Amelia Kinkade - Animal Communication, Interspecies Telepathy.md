@@ -918,7 +918,7 @@ I think there's a big difference between a lamb that was standing by the side of
 Yeah, well, once you embrace the rest of this, you would have to feel that.
 
 [01:46:53] Amelia Kinkade:  
-Yeah, I don't think we have the right to torture other animals, and so much of the research about vivisection indicates it doesn't work anyway. There are over a hundred types of cancers that can be cured in rats that can't be cured in humans. Things don't necessarily cross species lines the way that we think they do, and if we could learn how to simply tune in, they could teach us, and we could learn more about our bodies by using our intuition.
+Yeah, I don't think we have the right to torture other animals, and so much of the research about vivisection indicates it doesn't work anyway. There are over 100 types of cancers that can be cured in rats that can't be cured in humans. Things don't necessarily cross species lines the way that we think they do, and if we could learn how to simply tune in, they could teach us, and we could learn more about our bodies by using our intuition.
 
 [01:47:30] Art Bell:  
 Maybe you can answer this. Obviously, or at least you know, on the outside, some animals are clearly, from our perspective, more intelligent than other animals. Is that in fact true? And as you talk to these animals, is that apparent to you?

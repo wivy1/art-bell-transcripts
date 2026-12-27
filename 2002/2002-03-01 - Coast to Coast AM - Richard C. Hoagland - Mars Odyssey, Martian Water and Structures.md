@@ -2273,7 +2273,7 @@ Yes, sir.
 And I mean, I grew up in a, you know, traditional Christian household, and this is just proving to me what I always knew was a gut feeling that, you know, what we've always been told, there's- it only scratches the surface, and there's a lot that you know we just have no idea what's going on, and this is just the beginning.
 
 [02:22:19] Art Bell:  
-All right. Well, I don't know. That's about. Thank you. It's about ten calls or some twelve, whatever. There you go, Richard. They all agree. Listen, my friend, is there anything very quickly you want to get on? I'm going to break to open lines here pretty quickly. But that was a hell of a test.
+All right. Well, I don't know. That's about. Thank you. It's about 10 calls or some 12, whatever. There you go, Richard. They all agree. Listen, my friend, is there anything very quickly you want to get on? I'm going to break to open lines here pretty quickly. But that was a hell of a test.
 
 [02:22:34] Richard C. Hoagland:  
 I think so, and we'll do more later when we have more time to discuss the politics of this because we can't just let this stand. I mean, we've got to do something. Since 12 people out of 12 people see what's there,

@@ -1442,7 +1442,7 @@ In fact, they don't have 1,000 missiles.
 Okay.
 
 [02:23:22] Charles R. Smith:  
-At this point, they probably have something in the order of about thirty.
+At this point, they probably have something in the order of about 30.
 
 [02:23:26] Caller 18 (Robert):  
 And my comment is, I'm really down on the Chinese. The quality of their products is just terrible, and I can't understand why we allow this. Their products to come into our country, they poison. They're poisoning people, animals. Their products are just terrible, and there's no quality control. And why is that? I blame our government for that, and also the human rights situation is terrible. A powerful country like that, and they're going after the Tibetans for what?

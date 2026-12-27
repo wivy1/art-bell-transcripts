@@ -1250,7 +1250,7 @@ He called it the Old One. That is a harmony that existed at the instant of creat
 Science.
 
 [02:09:11] Michio Kaku:  
-And he wanted to crack the code. Today we think we've done it. We have to test it. People are going to laugh at us unless we can find evidence of this theory. This theory is very difficult to test because it is the theory of the instant of creation. It's a theory of parallel universes. It's a theory of hyper dimensions, up to eleven dimensions now. And we hope to find the first clues to this theory by finding sparticles. And well, we're taking bets right now as to whether or not the Large Hadron Collider is powerful enough to produce sparticles. Particles,
+And he wanted to crack the code. Today we think we've done it. We have to test it. People are going to laugh at us unless we can find evidence of this theory. This theory is very difficult to test because it is the theory of the instant of creation. It's a theory of parallel universes. It's a theory of hyper dimensions, up to 11 dimensions now. And we hope to find the first clues to this theory by finding sparticles. And well, we're taking bets right now as to whether or not the Large Hadron Collider is powerful enough to produce sparticles. Particles,
 
 [02:09:45] Art Bell:  
 And your bet would be,

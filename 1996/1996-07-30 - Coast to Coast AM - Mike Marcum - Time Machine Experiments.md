@@ -1929,7 +1929,7 @@ I'm Mark from Murfreesboro, Tennessee.
 Hi, Mark.
 
 [01:08:02] Caller 4 (Mark):  
-Hey, I wanted to ask, Madman. I've been reading a book on the current state of the art in quantum physics, and what most quantum physicists tend to think now is that in order to explore time or interdimensional travel, you have to generate energies that were only present at the initial moment of the Big Bang, when the universe existed in ten dimensions.
+Hey, I wanted to ask, Madman. I've been reading a book on the current state of the art in quantum physics, and what most quantum physicists tend to think now is that in order to explore time or interdimensional travel, you have to generate energies that were only present at the initial moment of the Big Bang, when the universe existed in 10 dimensions.
 
 [01:08:41] Art Bell:  
 All right.

@@ -1991,7 +1991,7 @@ Hi, Ryan.
 Hi. I was wondering what you guys thought of Stephen Hawking's like theory of like the other dimension. I heard he like proved it like mathematically or something.
 
 [02:22:28] William R. Alschuler:  
-I wouldn't say he proved any theory of other dimensions, but he and a number of other people certainly think that Einstein had something when he talked about four dimensions-three of space and one of time-and the work that's going on now in this area has really sort of jumped things up to the point where there are a number of people who think there's a possibility that there are ten dimensions and one of time.
+I wouldn't say he proved any theory of other dimensions, but he and a number of other people certainly think that Einstein had something when he talked about four dimensions-three of space and one of time-and the work that's going on now in this area has really sort of jumped things up to the point where there are a number of people who think there's a possibility that there are 10 dimensions and one of time.
 
 [02:22:52] Art Bell:  
 Yes, indeed.

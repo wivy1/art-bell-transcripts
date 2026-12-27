@@ -2795,7 +2795,7 @@ All right. Well, that's-
 Are we going to have to open a door? Try to learn how to open a door.
 
 [03:13:06] Art Bell:  
-Well, that's a perfectly reasonable question in a lot of ways. A lot of physicists right now are talking about the probability of at least ten dimensions. Now, I know that's out on the edge pretty far, but it's something that they're talking about. So, if there are other dimensions, then there could be conceivably other parallel worlds, even.
+Well, that's a perfectly reasonable question in a lot of ways. A lot of physicists right now are talking about the probability of at least 10 dimensions. Now, I know that's out on the edge pretty far, but it's something that they're talking about. So, if there are other dimensions, then there could be conceivably other parallel worlds, even.
 
 [03:13:34] Seth Shostak:  
 Well, that's certainly possible. I think that in the discussions with Michio Kaku, for example, he might talk about string theory. That's kind of his thing.

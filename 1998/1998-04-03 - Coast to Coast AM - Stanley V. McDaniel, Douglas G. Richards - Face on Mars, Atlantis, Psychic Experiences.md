@@ -812,7 +812,7 @@ Oh boy, that was close. That was a close call.
 I'm here.
 
 [01:47:45] Art Bell:  
-Others might suggest, you know, that if other events occur, it might bring an entirely different future. And while Edgar Cayce may have viewed one possible future, there in fact may be many possible futures, even many different dimensions. Many modern physicists are now talking about as many as ten dimensions as a possibility. So, care to comment on that?
+Others might suggest, you know, that if other events occur, it might bring an entirely different future. And while Edgar Cayce may have viewed one possible future, there in fact may be many possible futures, even many different dimensions. Many modern physicists are now talking about as many as 10 dimensions as a possibility. So, care to comment on that?
 
 [01:48:11] Douglas G. Richards:  
 Well, Edgar Cayce made it very clear that there were possible futures and that the human will could change the future. And it's interesting, even in the medical readings where he had such great success. Often people would ask for him to say, you know, will I get better and how long will it take? And he'd say it all depends on the response of the body. And so he was actually quite reluctant to do what most people think he did most of the time, which is to make predictions of the future. That he was much better at saying, here are the present circumstances. Here's what you can do to make things good. Here's some danger signs. But always emphasized that even in his major predictions, that that the human will could make changes in things, and so is definitely the case of probable futures rather than a fixed future.

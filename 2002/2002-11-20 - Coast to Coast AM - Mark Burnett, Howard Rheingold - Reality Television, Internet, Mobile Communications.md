@@ -1143,7 +1143,7 @@ You know, when we have the other element in the book is that I've put together t
 Yes, indeed.
 
 [01:45:59] Howard Rheingold:  
-They are being replaced. In fact, the Gillette manufacturing company announced today that they are buying five hundred million, half a billion of these little chips. They're called radio frequency ID tags to install on objects. They're smarter than barcodes because they can sense the environment.
+They are being replaced. In fact, the Gillette manufacturing company announced today that they are buying 500 million, half a billion of these little chips. They're called radio frequency ID tags to install on objects. They're smarter than barcodes because they can sense the environment.
 
 [01:46:20] Art Bell:  
 They can sense the environment. They're implanting people now. Oh yes. What is it with VeriChip or some company like that? They're implanting people now with discounts to the first 50,000 people who get implants.

@@ -2442,7 +2442,7 @@ Thank you very much for taking it.
 [02:41:09] Art Bell:  
 Take care.
 
-One of the photographs in the newsletter, not the one I told you about earlier, taken by the stonemason, but the second ghost photograph that's being published in the newsletter. I hope it comes out well. It is one that was taken in Louisiana. It was taken near a farm in Louisiana, and there are - it's hard to count - but perhaps as many as ten apparitions that are in various stages of visibility. Some of them you can see right through them. Some of them are almost completely solid, and they are dressed in what appears to be period costume, perhaps from the 1800s, and this has impressed me for a long time as well. So this is also published in the newsletter. You tell me what you make of it.
+One of the photographs in the newsletter, not the one I told you about earlier, taken by the stonemason, but the second ghost photograph that's being published in the newsletter. I hope it comes out well. It is one that was taken in Louisiana. It was taken near a farm in Louisiana, and there are - it's hard to count - but perhaps as many as 10 apparitions that are in various stages of visibility. Some of them you can see right through them. Some of them are almost completely solid, and they are dressed in what appears to be period costume, perhaps from the 1800s, and this has impressed me for a long time as well. So this is also published in the newsletter. You tell me what you make of it.
 
 On the toll-free line, you're on the air.
 

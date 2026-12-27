@@ -518,7 +518,7 @@ It's that well. Can you give us any idea of what they theoretically believe it i
 Yes. These are electromagnetic particles. That and the interesting thing is here is that they say that they are flashing in and out of existence. Where my question is, what I think about in the bath sometimes is, where do they go when they're not here?
 
 [01:17:11] Art Bell:  
-Yeah, in and out of existence. Now that's only from our frame of reference in this three-dimensional world. I would presume if they flash out of existence, then we're beginning to. I mean, theoretical physicists now talk about as many as eleven dimensions. So is it possible that we perceive them as flashing in and out of existence? They're simply moving into a dimension that we cannot yet perceive.
+Yeah, in and out of existence. Now that's only from our frame of reference in this three-dimensional world. I would presume if they flash out of existence, then we're beginning to. I mean, theoretical physicists now talk about as many as 11 dimensions. So is it possible that we perceive them as flashing in and out of existence? They're simply moving into a dimension that we cannot yet perceive.
 
 [01:17:38] Nick Cook:  
 Well, that is certainly what some people who are working in the field believe. And as you say, you know, there is an exciting and emerging school of physics in string theory, superstring theory, which postulates these other dimensions. And it is said by some of these people that gravity, which is a force that very in fact physics doesn't really have a handle on. I mean, I always thought it did. I was taught in school about Newton and the apple. I felt I always thought that we knew what caused gravity.

@@ -362,7 +362,7 @@ Yes, maybe not too slowly, but not necessarily in one go on day one. That's the 
 On the other hand, Emily, if there is a very strong reaction, then you're inviting another Tiananmen Square.
 
 [00:49:07] Emily Lau Wai-hing:  
-That's also true. Yes, but even if it's strong, the strongest that we've seen in Hong Kong is in '89 when we had a million people taking to the streets in a very peaceful manner. Not one single bottle was broken. So I mean, would you regard that as strong? Peaceful? I mean, people out in full force?
+That's also true. Yes, but even if it's strong, the strongest that we've seen in Hong Kong is in '89 when we had 1 million people taking to the streets in a very peaceful manner. Not one single bottle was broken. So I mean, would you regard that as strong? Peaceful? I mean, people out in full force?
 
 [00:49:31] Art Bell:  
 Well, strong, strong in numbers, Emily.
@@ -434,7 +434,7 @@ Well, I am not very sure because the Americans have been quite quiet. The Americ
 Emily, it's very hard to know which is the best course for you, to organize large and peaceful demonstrations that may be taken the wrong way by China, or to quietly wait and see what happens and only begin protest if there are big crackdowns. It's hard to know which is the right or best course.
 
 [00:53:48] Emily Lau Wai-hing:  
-I'm not going to wait. There's no way. I mean, I was in New Zealand yesterday, and then someone asked me and said, "What do you want us to do when you are arrested?" I said, "For heaven's sake, don't wait until I'm arrested before you do something, so don't wait." And I mean, we can organize demonstrations, but people will have to come out spontaneously. And I certainly think they should come out now. I wouldn't tell people, "Do not come out. We don't want to provoke China." Of course, we don't want to provoke China, but we want to show China we care. And if I can organize a demonstration of a million people tomorrow, I'll do it.
+I'm not going to wait. There's no way. I mean, I was in New Zealand yesterday, and then someone asked me and said, "What do you want us to do when you are arrested?" I said, "For heaven's sake, don't wait until I'm arrested before you do something, so don't wait." And I mean, we can organize demonstrations, but people will have to come out spontaneously. And I certainly think they should come out now. I wouldn't tell people, "Do not come out. We don't want to provoke China." Of course, we don't want to provoke China, but we want to show China we care. And if I can organize a demonstration of 1 million people tomorrow, I'll do it.
 
 [00:54:26] Art Bell:  
 How about the Hong Kong press now? Very free when I was there. It is no doubt now beginning to chill a little bit. How much change have you noticed in the press there?

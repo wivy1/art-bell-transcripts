@@ -558,7 +558,7 @@ Yes.
 I think there is a very small amount of conversation going on. I do believe a lot of these voices respond to questions that we ask or something that our group is doing when we're out, whether it's you know amongst ourselves and has you know whatever we're doing has nothing to do with the spirits themselves,
 
 [00:54:45] Art Bell:  
-You both are well aware, I'm sure, of the multidimensional theory that most theoretical physicists now subscribe to. It's almost widely believed now that there are many, eleven at least, dimensions.
+You both are well aware, I'm sure, of the multidimensional theory that most theoretical physicists now subscribe to. It's almost widely believed now that there are many, 11 at least, dimensions.
 
 [00:54:58] Brendan Cook:  
 Yes, yes.

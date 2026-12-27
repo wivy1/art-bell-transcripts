@@ -1381,7 +1381,7 @@ Well, I think see, all of this is really tiptoeing around the record that we hav
 Yes.
 
 [01:53:56] Chuck Missler:  
-The thing that they're missing in my mind is the portrayal that there is clearly a cosmic conflict going on behind the dimensionality that we're familiar with. Now, the particle physics physicists have told us that we're at least ten dimensions. We're familiar and experience four of them directly.
+The thing that they're missing in my mind is the portrayal that there is clearly a cosmic conflict going on behind the dimensionality that we're familiar with. Now, the particle physics physicists have told us that we're at least 10 dimensions. We're familiar and experience four of them directly.
 
 [01:54:14] Art Bell:  
 Right.

@@ -1379,7 +1379,7 @@ Okay,
 Dr. Boylan, she's got a good point. Many ufologists, even some well credentialed ones, believe there are many different races, and I've heard many different numbers, as I'm sure you have as well. Right. And they that they may not all have the benign intentions that you attribute to the to them.
 
 [02:15:29] Richard Boylan:  
-Well, there are a number of races in contact with Earth. My guesstimate would be perhaps a hundred.
+Well, there are a number of races in contact with Earth. My guesstimate would be perhaps 100.
 
 [02:15:37] Art Bell:  
 That's a lot.

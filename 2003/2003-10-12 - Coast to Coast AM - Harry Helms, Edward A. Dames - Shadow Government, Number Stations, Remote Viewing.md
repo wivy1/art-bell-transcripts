@@ -556,7 +556,7 @@ Yes, indeed. Which does not use call letters. Does primarily dance music, a disc
 Nationwide, how many of these illicit stations do you think are on the air, Harry?
 
 [00:33:31] Harry Helms:  
-At any given time on the AM band, for example, I would say there must be dozens. It's hard to keep track because they come and go, and there's no central registry or database for these stations on shortwave, typically maybe a dozen to eighteen pirates will be active on a given weekend.
+At any given time on the AM band, for example, I would say there must be dozens. It's hard to keep track because they come and go, and there's no central registry or database for these stations on shortwave, typically maybe a dozen to 18 pirates will be active on a given weekend.
 
 [00:33:51] Art Bell:  
 Uh huh. Have you ever? I know you can see you're a ham operator here. Earlier in your radio career, Harry, we all have some less than white blotches early in our life. Did did you ever venture into the world of? Maybe I shouldn't ask this. Should I? What? I'm not going to ask that at all.

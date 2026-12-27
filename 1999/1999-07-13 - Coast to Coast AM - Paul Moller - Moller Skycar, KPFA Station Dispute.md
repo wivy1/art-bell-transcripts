@@ -1462,7 +1462,7 @@ Well, we have - what we've done, we have a videotape of a number of very well-do
 Now, I've heard that people can lay down money. How much money to reserve on?
 
 [01:24:08] Paul Moller:  
-We have, as I said, over a hundred deposits, $5,000 deposits on aircraft at this time.
+We have, as I said, over 100 deposits, $5,000 deposits on aircraft at this time.
 
 [01:24:16] Art Bell:  
 Can you put down a $5,000 deposit to get, in other words?

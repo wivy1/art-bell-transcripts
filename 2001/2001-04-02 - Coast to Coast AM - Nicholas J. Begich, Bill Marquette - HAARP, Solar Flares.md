@@ -827,7 +827,7 @@ With shipping in the United States, it's $21.
 $21, and it covers these new technologies and sort of takes off where HAARP left off.
 
 [01:53:07] Nick Begich:  
-Absolutely. In fact, it has a chapter dedicated to the issue of mind control technologies. There's over a hundred sources referenced there. It has a section on privacy, which is extensively referenced, including biometrics, the kinds of things that we saw being a little bit of experimentation in terms of the Super Bowl, using images of all these people matched against one another.
+Absolutely. In fact, it has a chapter dedicated to the issue of mind control technologies. There's over 100 sources referenced there. It has a section on privacy, which is extensively referenced, including biometrics, the kinds of things that we saw being a little bit of experimentation in terms of the Super Bowl, using images of all these people matched against one another.
 
 [01:53:28] Art Bell:  
 Yeah, I was there.

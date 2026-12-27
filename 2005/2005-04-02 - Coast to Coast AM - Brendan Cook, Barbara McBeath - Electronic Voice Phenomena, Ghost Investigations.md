@@ -477,7 +477,7 @@ Oh, for heaven’s sakes.
 I mean, just people go so far to try and show that there's something else here.
 
 [00:53:59] Art Bell:  
-Well, in the beginning of those twenty shows or so that we have done, you were using tape recorders, right? And one of the controls that I recall is you would never use the same tape twice. You would always unwrap a brand new tape, so there could have been nothing recorded on it previously. You were that careful with tape, right?
+Well, in the beginning of those 20 shows or so that we have done, you were using tape recorders, right? And one of the controls that I recall is you would never use the same tape twice. You would always unwrap a brand new tape, so there could have been nothing recorded on it previously. You were that careful with tape, right?
 
 [00:54:20] Barbara McBeath:  
 That's correct.

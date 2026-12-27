@@ -3528,7 +3528,7 @@ Well, let's say we were nailing me. I mean, you know, I could nail me, watch, be
 Right?
 
 [03:37:28] Dannion Brinkley:  
-And I was from Aiken, South Carolina, and I had seen enough of the world, and I'd probably been in fifteen countries by then, about twelve countries by then,
+And I was from Aiken, South Carolina, and I had seen enough of the world, and I'd probably been in 15 countries by then, about 12 countries by then,
 
 [03:37:35] Caller 23:  
 Right?
