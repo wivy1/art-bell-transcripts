@@ -1891,7 +1891,13 @@ First of all, I'm gay, and second of all, I oppose gay marriage.
 Okay.
 
 [02:29:45] Caller 26:  
-For two reasons. First of all, we're not ready. The country is not ready. I believe. So why push it?
+For two reasons. First of all, we're not ready. The country is not ready.
+
+[02:29:52] Art Bell:  
+I believe that's-
+
+[02:29:52] Caller 26:  
+So why push it?
 
 [02:29:53] Art Bell:  
 I believe that's right.
@@ -1924,7 +1930,31 @@ Well, the only thing I agree with you so far on academically is your first state
 I understand.
 
 [02:31:48] Art Bell:  
-Then there are other issues: social security, insurance, right, taxes, and I can't really think of any reason why people involved in a same-sex relationship shouldn't be entitled to the same benefits as everybody else is. But, but, but you're right; the country's not ready.
+Then there are other issues: social security-
+
+[02:31:51] Caller 26:  
+Right.
+
+[02:31:51] Art Bell:  
+Insurance-
+
+[02:31:53] Caller 26:  
+Right.
+
+[02:31:53] Art Bell:  
+Taxes, and I can't really think of any reason why people involved in a same-sex relationship shouldn't be entitled to the same benefits-
+
+[02:32:06] Caller 26:  
+I understand-
+
+[02:32:06] Art Bell:  
+As everybody else is.
+
+[02:32:07] Caller 26:  
+I understand that also.
+
+[02:32:08] Art Bell:  
+But, but, but you're right; the country's not ready.
 
 [02:32:10] Caller 26:  
 Also, also, I want to make a statement about the country's acceptance, and that is, I think, gays should be thankful they live in a country such as ours. God bless this country for the opportunity they give us now, and that is basically we have places where we can go, we have things where we can do as groups, we have nonprofit organizations set up, we have churches, we have all kinds of things that would not be tolerated for a moment.
@@ -1932,121 +1962,121 @@ Also, also, I want to make a statement about the country's acceptance, and that 
 [02:32:41] Art Bell:  
 I mean, here I am in the position of arguing for your rights. Let's take the second part of what the Senate did; they rejected a measure that would have protected you from being fired for your job simply because you're gay. Now you got a job?
 
-[02:32:56] Caller 27:  
+[02:32:56] Caller 26:  
 Yeah.
 
 [02:32:57] Art Bell:  
 Yeah? If your employer found out you were gay
 
-[02:32:59] Caller 27:  
+[02:32:59] Caller 26:  
 Mm-hmm.
 
 [02:33:00] Art Bell:  
 And canned your butt,
 
-[02:33:02] Caller 27:  
+[02:33:02] Caller 26:  
 Mm-hmm.
 
 [02:33:04] Art Bell:  
 Do you think that would be fair?
 
-[02:33:05] Caller 27:  
+[02:33:05] Caller 26:  
 It wouldn't be fair. It would never happen because I'm indispensable.
 
 [02:33:09] Art Bell:  
 Well, all right. See, you're arguing back individual circumstance
 
-[02:33:12] Caller 27:  
+[02:33:12] Caller 26:  
 I understand that. I understand that.
 
 [02:33:13] Art Bell:  
 To me that is- doesn't really bear on the overall argument.
 
-[02:33:16] Caller 27:  
-But over while I'm saying overall, we have a great country. I think gay in general should stop complaining about the little stuff and be thankful for what they have. And when the time comes, when we're ready, and that time will be when a gay couple decides to get married, and everybody in the family and everybody on both sides of their family is accepting of it. All their friends are accepting of it. That's a long way off.
+[02:33:16] Caller 26:  
+But over- while I'm saying overall, we have a great country. I think-
+
+[02:33:21] Art Bell:  
+I don't argue with that.
+
+[02:33:21] Caller 26:  
+Gay in general should stop complaining about the little stuff and be thankful for what they have. And when the time comes, when we're ready, and that time will be when a gay couple decides to get married, and everybody in the family and everybody on both sides of their family is accepting of it. All their friends are accepting of it. That's a long way off.
 
 [02:33:44] Art Bell:  
-All sir. Thank you. Again, you're wrong. It will come when society recognizes, or, or probably, more accurately, when the courts get to deal with this. When the U.S. Supreme Court gets it, it's going to be in the same position as the Hawaiian Supreme Court. Period. I see no way around it. They're going to look at this constitutionally, and they're not going to find any reason to prohibit it, and they're going to strike the law down. I'll bet you. I'll bet you. If you were a Supreme Court justice, and a case came in front of you involving gay marriage, and you were required to sit there and adjudicate constitutionally on the question, not with your own personal prejudice, not with your religious view, but constitutionally-that's what the court has to do. You tell me what you'd be forced to do. You tell me.
+All right, sir. Thank you. Again, you're wrong. It will come when society recognizes, or, or probably, more accurately, when the courts get to deal with this. When the U.S. Supreme Court gets it, it's going to be in the same position as the Hawaiian Supreme Court. Period. I see no way around it. They're going to look at this constitutionally, and they're not going to find any reason to prohibit it, and they're going to strike the law down. I'll bet you. I'll bet you. If you were a Supreme Court justice, and a case came in front of you involving gay marriage, and you were required to sit there and adjudicate constitutionally on the question, not with your own personal prejudice, not with your religious view, but constitutionally-that's what the court has to do. You tell me what you'd be forced to do. You tell me. "Well, I'll tell you, I'd rule against it in a second, 'cause I don't believe in it." Well, that is not the way the justices look at an argument, is it? First-time caller line, you're on the air. Hi.
 
-[02:34:47] Caller 27:  
-Well, I'll tell you, I'd rule against it in a second, 'cause I don't believe in it.
-
-[02:34:51] Art Bell:  
-Well, that is not the way the justices look at an argument, is it? First-time caller line, you're on the air. Hi.
-
-[02:35:04] Caller 28 (Margaret):  
+[02:35:04] Caller 27 (Margaret):  
 Hi. This is Margaret from Denver.
 
 [02:35:06] Art Bell:  
 Hi, Margaret.
 
+[02:35:07] Caller 27 (Margaret):  
+Um-
+
 [02:35:08] Art Bell:  
 You're gonna have to get close to the phone and yell at us, 'cause you're not too loud, Margaret.
 
-[02:35:12] Caller 28 (Margaret):  
+[02:35:12] Caller 27 (Margaret):  
 I'm sorry. Is this any better?
 
 [02:35:14] Art Bell:  
 A little better. Yep.
 
-[02:35:14] Caller 28 (Margaret):  
-Yep.
-
-[02:35:15] Caller 28 (Margaret):  
-Okay, best I can do. I'm afraid.
+[02:35:15] Caller 27 (Margaret):  
+Okay, best I can do, I'm afraid.
 
 [02:35:17] Art Bell:  
 Okay, go ahead.
 
-[02:35:21] Caller 28 (Margaret):  
+[02:35:21] Caller 27 (Margaret):  
 You're having trouble with the emotional problem about this. I'm straight. I'm happily married. But I have several gay friends.
 
 [02:35:32] Art Bell:  
 Mm-hmm.
 
-[02:35:34] Caller 28 (Margaret):  
+[02:35:34] Caller 27 (Margaret):  
 I know of one lesbian couple who have two children.
 
 [02:35:39] Art Bell:  
 Mm.
 
-[02:35:39] Caller 28 (Margaret):  
+[02:35:39] Caller 27 (Margaret):  
 One of the partners is the biological mother of the children. The other one is the birth mother of the children. I don't have kids. These people are more married than I am in that sense. But legally, they can't get married.
 
 [02:35:56] Art Bell:  
 Right.
 
-[02:35:57] Caller 28 (Margaret):  
+[02:35:57] Caller 27 (Margaret):  
 And that's emotionally, I think that's a great pity because they belong together. They are a family, and we should be recognizing that. I was once told by the mother of a gay person that when she first, when her son first told her that he was gay, that her immediate thought was, "Oh no, he's going to be alone for all of his life."
 
 [02:36:27] Art Bell:  
 And
 
-[02:36:28] Caller 28 (Margaret):  
+[02:36:28] Caller 27 (Margaret):  
 That was that was what hurt her most was that feeling that he'd be alone. Well, since then she found out that that isn't necessarily so.
 
 [02:36:35] Art Bell:  
 Right.
 
-[02:36:36] Caller 28 (Margaret):  
+[02:36:36] Caller 27 (Margaret):  
 But the law doesn't recognize it, and emotionally, I have trouble with the notion that the law can deny life partners the right to be married.
 
 [02:36:50] Art Bell:  
 Well, I'm not sure. Ultimately, it will. For a time, obviously, there is going to be a law, and I think that one thing we've discussed tonight is true, and that is that the country is not ready.
 
-[02:37:03] Caller 28 (Margaret):  
+[02:37:03] Caller 27 (Margaret):  
 Unfortunately,
 
 [02:37:04] Art Bell:  
 And I'm afraid I'm part of that group. But I'm thoughtful on the subject, and I think that probably against my emotional reaction, the court will act, and gay marriage will eventually be legal. I'll bet you.
 
-[02:37:21] Caller 28 (Margaret):  
+[02:37:21] Caller 27 (Margaret):  
 The other thing I think, given the things you've said tonight, I suspect that your emotional reaction is going to change fairly quickly.
 
 [02:37:32] Art Bell:  
 Well, I don't think it will. My intellectual process may bring me to a different conclusion, but my gut feeling, my visceral feeling, against the idea of two people of the same sex. And if you want to really hear about some hypocrisy, I am not as opposed, as much opposed in my mind, to the concept of two women as I am to men. How about that for hypocrisy? So, you know, intellectually I may come to a different conclusion. I don't think emotionally I'll change my feeling about it.
 
-[02:38:16] Caller 28 (Margaret):  
+[02:38:16] Caller 27 (Margaret):  
 Okay, but there's a difference between finding the thought of having homosexual sex repugnant and finding the thought of people being married, no matter what their preferences are, to be repugnant.
 
 [02:38:36] Art Bell:  
@@ -2061,43 +2091,43 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. E
 [02:41:51] Art Bell:  
 It sure is, and stick a fork in me because I'm about done. I'm telling you, this is tough, really tough. I kind of liked the discussion we had this last hour with the walking in the shoes discussion. I, it's kind of like I really do think it's kind of like a woman's time of the month. You know, that I have dealt with all my life, my adult life, and I have never understood it, and I never will. And I've come to terms with that. It's like sort of temporary madness, and you just understand there's a temporary madness around for a while, and you know you deal with it. You don't understand with it. You don't understand it. You deal with it. That's all. Understanding? No. By the way, congratulations to Jim Kimball, my board op at KIDO Boise, the recipient of a six pounds six ounces, twenty-inch-long baby girl named Jamie Bryan. Well, all right. Congratulations. The result, no doubt, of a successful heterosexual coupling. Now back to the tough one. Art points to ponder, and a lot of people have sent in similar faxes. So let us deal with this. In a domestic dispute, the male is usually taken to jail. In a gay marriage, who goes? Well, in states where both partners are arrested, both would go. In states where that is not the case, the protagonist, no doubt, would go. That's easy. He goes on. Would passage of a same-sex marriage law allow, for example, me to marry my brother? I don't know about that. I, you know, no. I would hope not. But I surely follow your point here. In other words, if you allow same-sex marriage, then why not allow a brother to marry a brother? The only prohibition that makes logical sense, with regard to heterosexuals marrying family, is the genetic argument, and that is it is well known that the offspring of a incestuous relationship are many times flawed human beings, you know, with mental difficulties and many other problems that result from that kind of coupling. So there is a steep and logical reason why you don't allow incest. But if you allow same-sex marriages, and there is not going to be a reproductive function, then this person has a point. What would then prohibit the a sister marrying a sister and brother marrying a brother, that sort of thing? Good question. West of the Rockies, you're on the air. Hello.
 
-[02:45:15] Caller 29 (John):  
+[02:45:15] Caller 28 (John):  
 Hello.
 
 [02:45:16] Art Bell:  
 Yes, sir.
 
-[02:45:17] Caller 29 (John):  
+[02:45:17] Caller 28 (John):  
 Art.
 
 [02:45:17] Art Bell:  
 Yes.
 
-[02:45:18] Caller 29 (John):  
+[02:45:18] Caller 28 (John):  
 Holy moly! I can't believe it. This is John from Juneau calling.
 
 [02:45:22] Art Bell:  
 Juneau, Alaska, K.
 
-[02:45:24] Caller 29 (John):  
+[02:45:24] Caller 28 (John):  
 KJ or KINY. KINY in
 
 [02:45:26] Art Bell:  
 Juneau. Yes, sir.
 
-[02:45:28] Caller 29 (John):  
+[02:45:28] Caller 28 (John):  
 Yeah. Well, I would just like to say, the this is America, and America was founded on a Judeo-Christian ethic, and.
 
 [02:45:43] Art Bell:  
 Yeah, but if they had intended that ethic to include a prohibition against same-sex marriage, they would have written it into the constitution that was born of those people.
 
-[02:45:57] Caller 29 (John):  
+[02:45:57] Caller 28 (John):  
 Right.
 
 [02:45:58] Art Bell:  
 Yes.
 
-[02:45:58] Caller 29 (John):  
+[02:45:58] Caller 28 (John):  
 Right.
 
 [02:45:59] Art Bell:  
@@ -2106,373 +2136,373 @@ They didn't do that. Why do you think they didn't do that? You hung up. I guess 
 [02:46:14] Art Bell:  
 It is. It is too hard. I mean, it is not in the constitution. So when this thing gets to the court, I'm telling you right now, it's gonna it's gonna throw this law right out on its ear. I think. Show me in the Constitution of the Bill of Rights where it says you can't marry somebody of the same sex. It's not there. So, pass laws, sign them. President Clinton do the politically expedient thing, which he will, of course, and then the whole thing's going to get tossed out. And I'll bet you that's exactly what Clinton knows too. I'll bet you. First-time caller line, you're on the air. Hi.
 
-[02:46:55] Caller 30 (Ray):  
+[02:46:55] Caller 29 (Ray):  
 Yeah. All right.
 
 [02:46:56] Art Bell:  
 Yes, sir.
 
-[02:46:56] Caller 30 (Ray):  
+[02:46:56] Caller 29 (Ray):  
 Yeah. This is Ray in Nebraska.
 
 [02:46:59] Art Bell:  
 Yes, sir.
 
-[02:46:59] Caller 30 (Ray):  
+[02:46:59] Caller 29 (Ray):  
 One thing I thought that you or Cheryl either one would pick up on in the debate with Maxwell ago.
 
 [02:47:07] Art Bell:  
 Right.
 
-[02:47:07] Caller 30 (Ray):  
+[02:47:07] Caller 29 (Ray):  
 Was the one word that he used that he wanted a normal life. It's not normal for two people of the same sex to marry.
 
 [02:47:15] Art Bell:  
 Well, it's not normal for you and I. That's for damn sure.
 
-[02:47:18] Caller 30 (Ray):  
+[02:47:18] Caller 29 (Ray):  
 Right.
 
 [02:47:19] Art Bell:  
 But what he was trying to explain is that that for him it it was.
 
-[02:47:23] Caller 30 (Ray):  
+[02:47:23] Caller 29 (Ray):  
 Well, yeah, but it's not normal for the whole society.
 
 [02:47:26] Art Bell:  
 Well, it's not normal for me to be pleased seeing Nazis marching down the street either.
 
-[02:47:32] Caller 30 (Ray):  
+[02:47:32] Caller 29 (Ray):  
 That's true. That's true. Okay, that's all I wanted to say.
 
 [02:47:36] Art Bell:  
 I appreciate your saying it. Thank you. I appreciate you saying it. I've got a lot of good faxes here, Art. Constitutionally speaking, you're absolutely right. What froths me are policies held by some firms allowing benefits to be shared among cohabitating gay partners, but not so for heterosexuals. aha. Given this, plus the practical considerations, or lack thereof, having been there myself, maybe all marriage should be illegal. Greg in Los Angeles. Yeah, I know a number of people who would probably express that opinion. Just do away with marriage altogether. Everybody be will be equal. Society is not ready for that either. Greg, wild card line, you're on the air. Hello.
 
-[02:48:32] Caller 31 (Bruce):  
+[02:48:32] Caller 30 (Bruce):  
 Hi, Art. This is Bruce from Tempe, Arizona.
 
 [02:48:35] Art Bell:  
 Well, you've got a terrible telephone, my friend.
 
-[02:48:38] Caller 31 (Bruce):  
+[02:48:38] Caller 30 (Bruce):  
 Oh, great.
 
 [02:48:39] Art Bell:  
 Speak up. Something is no. It's not a matter of volume. It's a some sort of weird distortion.
 
-[02:48:45] Caller 31 (Bruce):  
+[02:48:45] Caller 30 (Bruce):  
 Right?
 
 [02:48:46] Art Bell:  
 CIA generated, no doubt.
 
-[02:48:47] Caller 31 (Bruce):  
+[02:48:47] Caller 30 (Bruce):  
 Right. I had an idea. I have a definition of marriage. Want to run this by you?
 
 [02:48:55] Art Bell:  
 All right, real, real, real quick, because this is terrible.
 
-[02:48:58] Caller 31 (Bruce):  
+[02:48:58] Caller 30 (Bruce):  
 Okay, marriage is a loving relationship of commitment and friendship, loyalty between two beings. And some people get married for citizenship. And I was wondering if think about if you were going to die, and you had your dogs. Like I, I feel for my dogs like a member of my family.
 
 [02:49:20] Art Bell:  
 Yeah.
 
-[02:49:21] Caller 31 (Bruce):  
+[02:49:21] Caller 30 (Bruce):  
 And if if I could give my dog citizenship, like people marry to give people citizenship.
 
 [02:49:30] Art Bell:  
 Yeah.
 
-[02:49:31] Caller 31 (Bruce):  
+[02:49:31] Caller 30 (Bruce):  
 I would marry my dog. I mean, I wouldn't. I wouldn't be intimate with my dog, but I would. I would do that for my dog.
 
 [02:49:40] Art Bell:  
 Well, you're a hell of a guy. I appreciate your call, and I wish you and Fido all the all the happiness in the world. But I'm not sure how that relates to the argument. Citizen Fido, first-time caller line. You're on the air. Good morning.
 
-[02:50:08] Caller 32 (Don):  
+[02:50:08] Caller 31 (Don):  
 Hello, Mr. Bell.
 
 [02:50:09] Art Bell:  
 Hello there.
 
-[02:50:11] Caller 32 (Don):  
+[02:50:11] Caller 31 (Don):  
 This is Don in Eagle Point, Oregon.
 
 [02:50:12] Art Bell:  
 Yes, sir.
 
-[02:50:13] Caller 32 (Don):  
+[02:50:13] Caller 31 (Don):  
 You were talking about the Constitution. Constitution,
 
 [02:50:15] Art Bell:  
 Yes.
 
-[02:50:16] Caller 32 (Don):  
+[02:50:16] Caller 31 (Don):  
 In the preamble, it says, "And secure the blessings of liberty to ourselves and our posterity." I looked up "posterity." It says, "Descendants, seed, breed, children, heirs, rising generation."
 
 [02:50:32] Art Bell:  
 Well, yeah, but the argu-
 
-[02:50:33] Caller 32 (Don):  
+[02:50:33] Caller 31 (Don):  
 Young generation, future time.
 
 [02:50:34] Art Bell:  
 I understand, but sir, but sir.
 
-[02:50:36] Caller 32 (Don):  
+[02:50:36] Caller 31 (Don):  
 It also says these family and offspring.
 
 [02:50:38] Art Bell:  
 But sir.
 
-[02:50:39] Caller 32 (Don):  
+[02:50:39] Caller 31 (Don):  
 If you're in a homosexual relationship, you
 
 [02:50:41] Art Bell:  
 But sir, sir.
 
-[02:50:42] Caller 32 (Don):  
+[02:50:42] Caller 31 (Don):  
 Can't have offspring.
 
 [02:50:43] Art Bell:  
 Yeah, I know, sir. Can you stop for a second, please?
 
-[02:50:46] Caller 32 (Don):  
+[02:50:46] Caller 31 (Don):  
 Yes, sir.
 
 [02:50:46] Art Bell:  
 Okay. In that case, then we should disallow heterosexual marriages where there is a declared intent to have no children.
 
-[02:50:53] Caller 32 (Don):  
+[02:50:53] Caller 31 (Don):  
 No, that's not true.
 
 [02:50:54] Art Bell:  
 Why not?
 
-[02:50:55] Caller 32 (Don):  
+[02:50:55] Caller 31 (Don):  
 Doesn't say that because a heterosexual.
 
 [02:50:57] Art Bell:  
 Well, yeah, but but if wait a minute, if the only reason, if the only, I'm going to turn you down if you won't stop. If the only reason to have marriage is to guarantee offspring and generations yet to come, then if that is your reasoning for disallowing same-sex marriages, then you must also disallow heterosexual marriages where there is not to be any offspring.
 
-[02:51:19] Caller 32 (Don):  
+[02:51:19] Caller 31 (Don):  
 Well, no. So we're talking about the Constitution. You're talking about the Founding Fathers, and it talks about posterity, and posterity is talking about the off-spring of a heterosexual marriage.
 
 [02:51:31] Art Bell:  
 Suppose there is none.
 
-[02:51:33] Caller 32 (Don):  
+[02:51:33] Caller 31 (Don):  
 What? What do you mean?
 
 [02:51:34] Art Bell:  
 Offspring? No, no offspring. I mean, you're making an argument. The only reason to have marriage limited to heterosexuals is because of offspring or Generations to come, right?
 
-[02:51:46] Caller 32 (Don):  
+[02:51:46] Caller 31 (Don):  
 Repropriate.
 
 [02:51:47] Art Bell:  
 Yeah.
 
-[02:51:48] Caller 32 (Don):  
+[02:51:48] Caller 31 (Don):  
 To have offspring. Yeah. That's obviously the gay lifestyle. You can't reappropriate nothing.
 
 [02:51:54] Art Bell:  
 Repropriate?
 
-[02:51:56] Caller 32 (Don):  
+[02:51:56] Caller 31 (Don):  
 Oh, you know you can't have
 
 [02:51:57] Art Bell:  
 Offspring. Procreate. Procreate.
 
-[02:51:58] Caller 32 (Don):  
+[02:51:58] Caller 31 (Don):  
 Well, thank you very much.
 
 [02:52:00] Art Bell:  
 Huh. No, your argument's full of holes. So many that I don't even want to spend a lot of time with it. Sorry. Sorry, that one just doesn't work. Because if your argument is holds any water, then it holds water when I say, well, then what about a heterosexual marriage, where there is a clear statement that there will be no offspring, or perhaps where there can't be, where one partner is impotent. What about that? Going to disallow that? See, I said that to you twice, and it's like you didn't hear it. East of the Rockies, you're on the air. Hello.
 
-[02:52:41] Caller 33:  
+[02:52:41] Caller 32:  
 Okay, I have to turn down my radio.
 
 [02:52:43] Art Bell:  
 That's good. Turn it off, actually.
 
-[02:52:44] Caller 33:  
+[02:52:44] Caller 32:  
 Okay. Okay, hang on.
 
 [02:52:47] Art Bell:  
 Mm-hmm. Yeah. See, you've got to get the radio off, or it's extremely confusing. She probably had to go about a half mile to get to it. So we'll hold on.
 
-[02:52:56] Caller 33:  
+[02:52:56] Caller 32:  
 Art?
 
 [02:52:57] Art Bell:  
 Yes.
 
-[02:52:58] Caller 33:  
+[02:52:58] Caller 32:  
 Well, I just wanted to kind of point out a point of view for you.
 
 [02:53:02] Art Bell:  
 Okay. Where are you, dear?
 
-[02:53:03] Caller 33:  
+[02:53:03] Caller 32:  
 Oh, I'm in St. Paul, Minnesota.
 
 [02:53:05] Art Bell:  
 Okay.
 
-[02:53:06] Caller 33:  
+[02:53:06] Caller 32:  
 One of the things that I look at is, as far as you know, the government being involved is the fact that, for instance, there are government officials out there that feel I'm out of breath that feel the same view you have for same-sex marriages as far as interracial, and they have maybe the same view to towards that as you would have towards a same-sex.
 
 [02:53:41] Art Bell:  
 Yeah, sure. It's an it's another prejudice. Yeah,
 
-[02:53:44] Caller 33:  
+[02:53:44] Caller 32:  
 And so I just wanted to maybe point out something to help you kind of look at
 
 [02:53:49] Art Bell:  
 Doesn't help me
 
-[02:53:50] Caller 33:  
+[02:53:50] Caller 32:  
 Government's involvement
 
 [02:53:51] Art Bell:  
 Doesn't help me. I obviously am involved in a interracial marriage, but I guarantee you, she's a woman.
 
-[02:53:59] Caller 33:  
+[02:53:59] Caller 32:  
 Oh, I understand that, but what I'm
 
 [02:54:01] Art Bell:  
 What I'm saying is so so. So to me, they you know arguing one isn't isn't doesn't make the other. I understand that in the sense they are both perhaps a prejudice on the part of some people. They may be similar in that sense, but otherwise they're completely different in my mind.
 
-[02:54:16] Caller 33:  
+[02:54:16] Caller 32:  
 Okay, and I guess what I was just thinking is that if the government rules over you know gay marriage and they can pass that, that possibly they can get involved in further and say, well, you know, maybe a interracial marriage is repugnant to them, so let's.
 
 [02:54:33] Art Bell:  
 It's a good argument.
 
-[02:54:34] Caller 33:  
+[02:54:34] Caller 32:  
 You know, let's say that that's not allowed as well.
 
 [02:54:37] Art Bell:  
 Yeah, it's a good argument, and I you know I'd go break their bones. So so I understand. Why? Because
 
-[02:54:43] Caller 33:  
+[02:54:43] Caller 32:  
 I just want to let you know that's not my views.
 
 [02:54:46] Art Bell:  
 I know.
 
-[02:54:46] Caller 33:  
+[02:54:46] Caller 32:  
 But
 
 [02:54:47] Art Bell:  
 No, I know. I know what you're doing to me. I appreciate what you're doing to me. It stinks, but I appreciate it.
 
-[02:54:52] Caller 33:  
+[02:54:52] Caller 32:  
 But don't mean to ruin your almost end of the night, right?
 
 [02:54:56] Art Bell:  
 You're not. Thank you.
 
-[02:54:57] Caller 33:  
+[02:54:57] Caller 32:  
 Well, I enjoy your show.
 
 [02:54:58] Art Bell:  
 Right. Take care. No, I understand what you're saying. Believe me. And you know, having been involved all these years in an interracial marriage, I have felt a lot of what the people who are advocates of gay marriage are talking about. So I know. I know. I still say, I'm sorry. It's my prejudice right now, and it certainly is. It's exposed for all the world to see. To me, it's not the same thing, and that's hypocrisy, huh? I suppose it's hypocrisy. But right now, there's nothing I can do about it except to try to think it over myself really hard, and you know, decide whether I'm going to come to some other conclusion based on hard thinking on the subject. It's pretty weak, but it's the best I can do. I have a natural, inborn, strong, profound revulsion for homosexuality. Sorry, that's a fact. I can't change it. However, I also have no good arguments other than that-that obvious prejudice against it. And I think the courts are going to overturn it. So there you are. Wildcard line, you're on the air. Hi.
 
-[02:56:32] Caller 34 (Sandy):  
+[02:56:32] Caller 33 (Sandy):  
 Hi, Arthur. This is Sandy in Phoenix.
 
 [02:56:34] Art Bell:  
 Yes, Sandy.
 
-[02:56:35] Caller 34 (Sandy):  
+[02:56:35] Caller 33 (Sandy):  
 You know, the Supreme Court can refuse to hear it at all. Well, and that may be the out. They do it all the time.
 
 [02:56:43] Art Bell:  
 Maybe they will once, or maybe they will twice, but I guarantee you, eventually, they will hear it.
 
-[02:56:48] Caller 34 (Sandy):  
+[02:56:48] Caller 33 (Sandy):  
 Well, what about polygamy? There's no constitutional law against that either.
 
 [02:56:58] Art Bell:  
 That's right.
 
-[02:56:59] Caller 34 (Sandy):  
+[02:56:59] Caller 33 (Sandy):  
 And I want another wife for my husband-one that makes money. Seriously, I am like totally against it.
 
 [02:57:08] Art Bell:  
 Yeah.
 
-[02:57:08] Caller 34 (Sandy):  
+[02:57:08] Caller 33 (Sandy):  
 And the encyclopedia does say that legal marriage in this country was started for the protection of children. Doesn't matter if you have them or not, but that's what it was set up for. And religious marriage is between you and God, so basically homosexuals could have a religious ceremony and be as married as anybody else.
 
 [02:57:25] Art Bell:  
 Not legally. Not legally, though.
 
-[02:57:27] Caller 34 (Sandy):  
+[02:57:27] Caller 33 (Sandy):  
 Yeah.
 
 [02:57:28] Art Bell:  
 Well, then, then if the argument is it's set up for the protection of children, then even within the heterosexual marriage, where one partner could not possibly bear children, let us say for medical reasons, the privilege, if you want to call it that, of marriage, could be denied to them.
 
-[02:57:48] Caller 34 (Sandy):  
+[02:57:48] Caller 33 (Sandy):  
 Well, it wouldn't be denied because nobody says you have to have them, and and even and there's been a lot of people that don't think they can have them and have them.
 
 [02:57:54] Art Bell:  
 Then, on what basis do you deny same-sex marriages?
 
-[02:57:57] Caller 34 (Sandy):  
+[02:57:57] Caller 33 (Sandy):  
 Because they aren't going to have any at all.
 
 [02:57:59] Art Bell:  
 Well, either is the couple that I described.
 
-[02:58:02] Caller 34 (Sandy):  
+[02:58:02] Caller 33 (Sandy):  
 Well, yeah, but nobody really knows that. Most people don't know they're going to-
 
 [02:58:05] Art Bell:  
 Well, there can be a- No, there can be an absolute medical certainty that-
 
-[02:58:08] Caller 34 (Sandy):  
+[02:58:08] Caller 33 (Sandy):  
 Of course, I guess you could be 80 years old and want to get married, huh?
 
 [02:58:11] Art Bell:  
 I say again, at even at 20, dear, there could be an
 
-[02:58:13] Caller 34 (Sandy):  
+[02:58:13] Caller 33 (Sandy):  
 Yeah.
 
 [02:58:14] Art Bell:  
 Absolute medical certainty you wouldn't have children.
 
-[02:58:16] Caller 34 (Sandy):  
+[02:58:16] Caller 33 (Sandy):  
 Yeah, I don't know. I and I still think I think it'll it'll it'll increase homosexuality.
 
 [02:58:22] Art Bell:  
 Oh, I don't-
 
-[02:58:22] Caller 34 (Sandy):  
+[02:58:22] Caller 33 (Sandy):  
 I think a lot of young people
 
 [02:58:23] Art Bell:  
 Oh, come on.
 
-[02:58:24] Caller 34 (Sandy):  
+[02:58:24] Caller 33 (Sandy):  
 Are very curious and wonder if they are not, and it's going to make it appear very normal to them that it's a very normal state.
 
 [02:58:33] Art Bell:  
 Well, I can only speak for myself.
 
-[02:58:37] Caller 34 (Sandy):  
+[02:58:37] Caller 33 (Sandy):  
 Yeah,
 
 [02:58:37] Art Bell:  
 And I guarantee you, no problem. Well, me neither. Well, see, there you are. Yeah, I appreciate your call.
 
-[02:58:43] Caller 34 (Sandy):  
+[02:58:43] Caller 33 (Sandy):  
 Okay, thanks.
 
 [02:58:43] Art Bell:  
@@ -2490,337 +2520,337 @@ However, interesting.
 [03:01:52] Art Bell:  
 Well, okay. Here's somebody trying to make it easy for me. Hey, Art, I'm a 20-year-old gay man, and sometime today, I'm planning on coming out to my parents. However, I've not accepted my sexuality yet, and in fact, don't want to be gay. My parents basically have the same set of beliefs as you do. I was wondering how you'd react if your son came out to you. would you be supportive? Also, I want to let your listeners know that gays don't choose to be gay; they just have to accept it. We are made this way, by God. A quick aside on God: if God were truly heterosexual, wouldn't He procreate as much as humans, and then wouldn't there be millions of gods by now? Well, with regard to the last, I have no idea. With regard to your question about my son, the answer is a no-brainer. I would-I think that I would sit down and tell a man, "You've got a hard road to hoe." But would I stand by him? Of course I would stand by him. Of course I would. You think love stops at the door? You think you're going to stop loving your own flesh and blood because of something like that? Not only no, but hell no. But I tell him he's got a rough life ahead. You know, I'd advise him. His lifestyle carries with it dangers right now in society, big dangers, dangers of dying, getting AIDS and dying. And I probably have a terrible mental time with it. But stand by him, of course. Hi, Art. Don't have a problem with same-sex marriages. I don't. I figure if any two people can make a marriage work, then they have got to be doing something right. As far as homosexuality goes, haven't been there, haven't done that, but I feel just because they aren't doing things the way I do doesn't mean they're wrong. Just different. Also, want to point out that love and sexuality are not synonymous. As two individuals can love each other without being sexually attracted to each other, and two individuals engaging in sexual activity don't have to be in love. Marriages are not always based in love. They're based in commitment to each other and to a shared goal. Over the years, this can be very difficult. Should two men or two women be recognized for accomplishing this? Sure. A strong argument from Kevin in Glendale. That is a strong argument, isn't it? In the best of cases, in heterosexual marriages, the best of cases, it ain't easy. As Ringo Starr once sang about, "It ain't easy." You know, it ain't easy. It isn't. Anybody married for a long time knows that. There's rough spots, real rough spots, and they're not easy to get over. And anybody who's managed to leap over them for a number of years knows it ain't easy. So Kevin makes a good point. There are many good points to be made and good arguments to be made on both sides, aren't there? On the first-time caller line, you're on the air. Hi,
 
-[03:05:17] Caller 35:  
+[03:05:17] Caller 34:  
 Hello, Art. It's good to get through.
 
 [03:05:19] Art Bell:  
 I'm glad you did. Where are you?
 
-[03:05:20] Caller 35:  
+[03:05:20] Caller 34:  
 I'm in Arizona.
 
 [03:05:22] Art Bell:  
 Okay.
 
-[03:05:23] Caller 35:  
+[03:05:23] Caller 34:  
 Listen, I think I might have a reason why the Supreme Court would back the bill. It's not religious.
 
 [03:05:30] Art Bell:  
 Okay. What is it?
 
-[03:05:32] Caller 35:  
+[03:05:32] Caller 34:  
 It has to do with sexuality. Could you define straight marriage without defining sexuality?
 
 [03:05:38] Art Bell:  
 Well, where is sexuality defined in the Constitution?
 
-[03:05:42] Caller 35:  
+[03:05:42] Caller 34:  
 Because not, but it would open up a whole can of worms as far as yeah, but but sir,
 
 [03:05:47] Art Bell:  
 Sir, sir, the only the only thing the the Supreme Court or any other court, High Court, considers is the constitutional question with regard to a law.
 
-[03:05:58] Caller 35:  
+[03:05:58] Caller 34:  
 Exactly. But you can't define a homosexuality without using a definition of sexuality. But you can with straight relationships.
 
 [03:06:13] Art Bell:  
 I don't understand how you're trying to tell me these Supreme Court will consider something other than the Constitution.
 
-[03:06:21] Caller 35:  
+[03:06:21] Caller 34:  
 I'm not talking about the Constitution. I'm talking about sexuality and how it relates to marriage.
 
 [03:06:30] Art Bell:  
 Okay, but that is not something the Supreme Court would consider or could.
 
-[03:06:35] Caller 35:  
+[03:06:35] Caller 34:  
 I I feel it would, and I think it will.
 
 [03:06:38] Art Bell:  
 How?
 
-[03:06:42] Caller 35:  
+[03:06:42] Caller 34:  
 Straight marriage is strictly functional, and when you define homosexuality, you have to take in
 
 [03:06:50] Art Bell:  
 Not not always. I mean, straight marriage many times, sir, is utterly dysfunctional. I'm sorry, your argument doesn't work. You're wishing and hoping, but you're not on any kind of solid constitutional ground at all. You're trying to come here and tell me that the Supreme Court is going to adjudicate something in a way they never have before, or are not within the Constitution chartered to do. They look at laws and determine their constitutional viability. Period. That's what they do. Sometimes to the great displeasure of the majority of the American people, and I could give you many examples: flag burning and many other things that a lot of Americans find utterly distasteful. West of the Rockies, you're on the air. Hello.
 
-[03:07:45] Caller 36:  
+[03:07:45] Caller 35:  
 Yeah. Most homosexuals, they claim that they were born gay, right?
 
 [03:07:51] Art Bell:  
 I think the majority probably
 
-[03:07:52] Caller 36:  
+[03:07:52] Caller 35:  
 Do.
 
 [03:07:53] Art Bell:  
 Yeah.
 
-[03:07:53] Caller 36:  
+[03:07:53] Caller 35:  
 Okay. Now let's say that it was proven that homosexuality it was a lack of a certain gene. They were born without a certain gene, you know, in their genetic structor structure. Now, okay. Now let's say science, a scientist discovered that gene.
 
 [03:08:08] Art Bell:  
 Okay.
 
-[03:08:08] Caller 36:  
+[03:08:08] Caller 35:  
 And it was it could be cured. Their homosexuality could be cured with one simple shot, an injection, kind of like penicillin.
 
 [03:08:17] Art Bell:  
 Right.
 
-[03:08:18] Caller 36:  
+[03:08:18] Caller 35:  
 How many of those homosexuals would take that shot? And
 
 [03:08:24] Art Bell:  
 Thus
 
-[03:08:25] Caller 36:  
+[03:08:25] Caller 35:  
 Be cured.
 
 [03:08:25] Art Bell:  
 Well, that it depends on how you define it. In other words, wait a minute, sir. In other words, is homosexuality because of the that genetic difference an illness? described is would it be defined as an illness or simply as a natural?
 
-[03:08:42] Caller 36:  
+[03:08:42] Caller 35:  
 Well,
 
 [03:08:43] Art Bell:  
 Difference.
 
-[03:08:44] Caller 36:  
+[03:08:44] Caller 35:  
 Quite frankly, I would have to say that it would be a disease.
 
 [03:08:52] Art Bell:  
 Define a disease.
 
-[03:08:55] Caller 36:  
+[03:08:55] Caller 35:  
 A disease would be, I would have to say, be something unnatural.
 
 [03:09:01] Art Bell:  
 A disease is something unnatural
 
-[03:09:03] Caller 36:  
+[03:09:03] Caller 35:  
 That could be cured.
 
 [03:09:06] Art Bell:  
 Well, look, you know, I can change you drastically by giving you a lobotomy too. You know,
 
-[03:09:13] Caller 36:  
+[03:09:13] Caller 35:  
 Yeah.
 
 [03:09:14] Art Bell:  
 But
 
-[03:09:15] Caller 36:  
+[03:09:15] Caller 35:  
 Something to ponder.
 
 [03:09:16] Art Bell:  
 Yeah, the whole thing is something to ponder. I appreciate your call, sir. Thank you. But I think you would have to first decide if it really was a disease. A disease is not something unnecessarily that is different that can be cured. You might approximate it to a cosmetic, cosmetic elective surgery, for example. Your nose is shaped differently than somebody else's, right? Is that a disease? No, but you might go to a surgeon and have your nose modified so it looks more or less like everybody else's. Maybe even that's that may not even be a good analogy. First-time caller line, you're on the air. Hello,
 
-[03:10:06] Caller 37 (Jason):  
+[03:10:06] Caller 36 (Jason):  
 Mr. Bell, this is Jason from Bakersfield.
 
 [03:10:10] Art Bell:  
 Yes, sir.
 
-[03:10:11] Caller 37 (Jason):  
+[03:10:11] Caller 36 (Jason):  
 I was wondering. Okay, say, okay, there's people that are like transvestites and stuff, and they have like their stuff cut off or whatnot, and what what and they can get their name legally changed and everything, and can they get married like that?
 
 [03:10:33] Art Bell:  
 You know what? I really don't know.
 
-[03:10:36] Caller 37 (Jason):  
+[03:10:36] Caller 36 (Jason):  
 And would that be legal marriage? I mean, it.
 
 [03:10:39] Art Bell:  
 You mean if they get the plumbing modified?
 
-[03:10:41] Caller 37 (Jason):  
+[03:10:41] Caller 36 (Jason):  
 Yes.
 
 [03:10:44] Art Bell:  
 You've asked me a question I don't have the answer to. I honestly don't know. It's a damn good question, though. Yes, it is. Somebody out there will be able to answer it. I'm. I'm. I'm. I guess if they legally are redefined as being of the other sex.
 
-[03:11:00] Caller 37 (Jason):  
+[03:11:00] Caller 36 (Jason):  
 So if okay, so in order for us, if someone I'm gay, and if someone was gay, and we had to get married, we'd have to change our plumbing, then, huh?
 
 [03:11:12] Art Bell:  
 With the with the well, I don't know. Let me ask the audience. You've asked a very good question. I would tend off the hip to say, if you've had an operation and your plumbing has been rearranged, and you're legally now legally identified as being a female where you were once a male, and you want to marry a male, I would tend to say, probably legally you could do that, but I don't know that for sure, and that's just an off the hip response. So what he's suggesting is that if that is the case, then you are forcing people into a surgical procedure to attain a legal status. West of the Rockies, you're on the air. Hello.
 
-[03:12:02] Caller 38 (George):  
+[03:12:02] Caller 37 (George):  
 Hello. I want to talk to the Art Bell.
 
 [03:12:05] Art Bell:  
 Well,
 
-[03:12:05] Caller 38 (George):  
+[03:12:05] Caller 37 (George):  
 I'm just kidding. I know you're Art.
 
 [03:12:07] Art Bell:  
 Oh, good.
 
-[03:12:08] Caller 38 (George):  
+[03:12:08] Caller 37 (George):  
 How you doing, Art?
 
 [03:12:08] Art Bell:  
 I'm doing all right.
 
-[03:12:09] Caller 38 (George):  
+[03:12:09] Caller 37 (George):  
 Art, I'm George from Reading.
 
 [03:12:11] Art Bell:  
 Yes, sir.
 
-[03:12:11] Caller 38 (George):  
+[03:12:11] Caller 37 (George):  
 Well, I want to pose a question about this point here. I want to marry my sister, who's had a hysterectomy, but we both want to get our plumbing changed.
 
 [03:12:25] Art Bell:  
 In other words, she wants to become a man. You want to become a woman?
 
-[03:12:27] Caller 38 (George):  
+[03:12:27] Caller 37 (George):  
 Well, sure. Why not?
 
 [03:12:30] Art Bell:  
 Well, the easy solution to this one is to have you both shot.
 
-[03:12:36] Caller 38 (George):  
+[03:12:36] Caller 37 (George):  
 That sounds good to me.
 
 [03:12:38] Art Bell:  
 And I'd rather do that than deal with the question.
 
-[03:12:42] Caller 38 (George):  
+[03:12:42] Caller 37 (George):  
 You-
 
 [03:12:42] Art Bell:  
 You should be punished for even calling.
 
-[03:12:44] Caller 38 (George):  
+[03:12:44] Caller 37 (George):  
 Art, I was going to say that if you keep this up, you're going to end up a good libertarian.
 
 [03:12:49] Art Bell:  
 Well, I'm a lot toward that direction anyway. Yeah, I really am. There's a lot of libertarian in me. Just I just you know I get right up to the edge of being able to embrace libertarianism, and then they go a little too far for me with drugs or whatever.
 
-[03:13:05] Caller 38 (George):  
+[03:13:05] Caller 37 (George):  
 Well, you know that's-
 
 [03:13:06] Art Bell:  
 But I'm close.
 
-[03:13:07] Caller 38 (George):  
+[03:13:07] Caller 37 (George):  
 It's part of the package, though. It's the same thing as what we're arguing or talking, discussing here. Is that you know my view generally is that the two purposes for our government are to protect the individual from society, and also society from the individual.
 
 [03:13:28] Art Bell:  
 Yeah.
 
-[03:13:28] Caller 38 (George):  
+[03:13:28] Caller 37 (George):  
 And you know, we somehow managed to get wrapped around the axle with these things, with marriage and stuff. My personal view on this whole thrust is that basically you've got people who want to get married to a large extent due to our social programs. And it's essentially a similar argument to
 
 [03:13:52] Art Bell:  
 That's true.
 
-[03:13:52] Caller 38 (George):  
+[03:13:52] Caller 37 (George):  
 Well, it's like the Mexicans coming over the border to take advantage of the social programs that we have here, and they come up with something like Prop 189 where they want to restrict, you know.
 
 [03:14:05] Art Bell:  
 Yeah, but the argument is really different for citizens and non citizens. Well, for the purpose of our discussion, let us limit it to citizens. Now, there you've got a pretty good point. I mean, the argument you say is to allow marriage for anybody who wants to be married, so they can equally take advantage of the social programs that that we have concocted. Or you're absolutely right. And if those social programs were not there, the pressure to get into a position where you can take advantage of them would be well. Let's just dispense with all that and say the institution of marriage is between two people who love each other. A lot of times, people want to get married and don't give a thought to the social programs, even though that's there. They want to bond that with some sort of official seal. Yeah. What about what would you say to them?
 
-[03:14:55] Caller 38 (George):  
+[03:14:55] Caller 37 (George):  
 Well, you know, I totally agree with that. I mean, if you got two people, I think a discussion came up about hospital visitation or that type of thing.
 
 [03:15:03] Art Bell:  
 Sure.
 
-[03:15:04] Caller 38 (George):  
+[03:15:04] Caller 37 (George):  
 And I mean, I having been through some hospitals, I know they can tend to get Gestapo like, or even
 
 [03:15:11] Art Bell:  
 Even even worse. I mean, if you're lying there, say you're married to a man,
 
-[03:15:14] Caller 38 (George):  
+[03:15:14] Caller 37 (George):  
 Yeah,
 
 [03:15:15] Art Bell:  
 And you're laying there and you're you've got machines pumping you and needles in you and they're keeping you alive and there's nobody else to make a decision about what is to be done with you. Certainly, your partner of 40 years can't come along and say pull the plug, even if that was your wish.
 
-[03:15:32] Caller 38 (George):  
+[03:15:32] Caller 37 (George):  
 Mm-hmm.
 
 [03:15:34] Art Bell:  
 Yeah. And so that's the kind of thing we're talking about.
 
-[03:15:37] Caller 38 (George):  
+[03:15:37] Caller 37 (George):  
 Yeah. Yeah. And I buy that. No, I guess the only thing I was trying to lay down was the analogy that unfortunately in our system, it strikes me that rather than rather than really try and cure the situation at the cause,
 
 [03:15:52] Art Bell:  
 Yeah, you want to do a Harry Browne to it. I hear you.
 
-[03:15:55] Caller 38 (George):  
+[03:15:55] Caller 37 (George):  
 Yeah, yeah. It's the coming over the border thing. I mean, who can blame the Mexicans for wanting to come over the border? Not me. If they're starving to death on the other side, not me. We got freebies over here.
 
 [03:16:05] Art Bell:  
 That's right. No, you're correct. Or even look, I don't even blame them. Forget the freebies. Who can blame them for wanting to come to a land of opportunity? Not me. I don't blame them for that. However, you can get too many cooks in the kitchen, then the pot gets spoiled. You know, I'm also aware of that. But that's a whole different argument. That's an immigration thing. We'll do that on another night. East of the Rockies, you're on the air. Hello.
 
-[03:16:39] Caller 39 (Bob):  
+[03:16:39] Caller 38 (Bob):  
 Oh, Art, you're doing a good job tonight. I'm Bob from Tuscaloosa.
 
 [03:16:42] Art Bell:  
 Yes, sir.
 
-[03:16:44] Caller 39 (Bob):  
+[03:16:44] Caller 38 (Bob):  
 Art, I tell you, you are on a subject that should be discussed. But I can tell you right now, you're on something complicated. You know, if a guy will read the Bible and come after me according to what he believes, the Bible says I'm satisfied. But that's me and my religion. But now you're doing good tonight on the subject, and you've done well. Well, you have. Good night, Art.
 
 [03:17:12] Art Bell:  
 Good night, sir, and thank you for the call. And that that is not what the Supreme Court justices will do when they sit down with this one. That is to say, sit down with the Bible. They will do what they are supposed to do and look at a law passed with regard to its constitutionality. And I think it's going to be blown out like a prairie dog at three hundred miles an hour. First-time caller line, you're on the air. Hi.
 
-[03:17:39] Caller 40:  
+[03:17:39] Caller 39:  
 Hi. This is the first time I've called in. A person that called a while ago did something when he dealt with the preamble. I thought he had done something substantive in that the Constitution arose out of a certain type of people that Congress envisioned, and I felt like the man that called about the bestiality issue and the thing that you acknowledged on people
 
 [03:18:03] Art Bell:  
 Brothers, brothers and sisters. Yes, that- that's a-
 
-[03:18:06] Caller 40:  
+[03:18:06] Caller 39:  
 Right. I think that shows a big problem, and if we will consider that what we have is is inordinate affection in all of this, and that that law arises out of the people. The Constitution guarantees that each state will have a republican form of government, which means that they will have representatives that represent the people in Congress. That the United States government has to reflect that.
 
 [03:18:34] Art Bell:  
 Yes, sir. But in the formation of that same Constitution, it recognized from time to time that laws may be passed which would be popular and then passed by the representatives of those people in a popular wave that are not necessarily constitutional, and that's why we have the high court.
 
-[03:18:53] Caller 40:  
+[03:18:53] Caller 39:  
 In the opinion of the high court, they're not constitutional, but the court's jurisdiction is only appellate. And if the Congress wants to override a decision, then Article Three, Section Two, the Constitution, recognizes that in such cases that they only have appellate jurisdiction, which the Congress can override.
 
 [03:19:15] Art Bell:  
 Well, I think it would require some sort of constitutional modification myself. Well, it's kind of like it's a little a good analogy is the flag burning business,
 
-[03:19:25] Caller 40:  
+[03:19:25] Caller 39:  
 Right?
 
 [03:19:25] Art Bell:  
 You know,
 
-[03:19:27] Caller 40:  
+[03:19:27] Caller 39:  
 I'm just saying that if the general will and morality of the people is such the Constitution cannot be repugnant to that, and there is a remedy, and it is for Congress to act to appeal something that the Supreme. See, we have in balance of powers, nobody is has the final word in the U.S. Constitution, and that's the reason why the Supreme Court has only appellate jurisdiction here.
 
 [03:19:51] Art Bell:  
 Well,
 
-[03:19:51] Caller 40:  
+[03:19:51] Caller 39:  
 Read your Constitution.
 
 [03:19:53] Art Bell:  
 All right, I'll do that. In the meantime, I'm going to go get a cold compress and put it on my head.
 
-[03:19:58] Caller 40:  
+[03:19:58] Caller 39:  
 Go for it.
 
 [03:19:59] Art Bell:  
 Listen, where where are you? I'm sorry. Where where are you?
 
-[03:20:02] Caller 40:  
+[03:20:02] Caller 39:  
 I'm in Columbia, Missouri.
 
 [03:20:03] Art Bell:  
 Columbia, Missouri. Well, you get the honors tonight. You know what they are.
 
-[03:20:07] Caller 40:  
+[03:20:07] Caller 39:  
 Goodbye, America.
 
 [03:20:09] Art Bell:  

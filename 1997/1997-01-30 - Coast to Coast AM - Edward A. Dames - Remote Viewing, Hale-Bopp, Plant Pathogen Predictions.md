@@ -2314,25 +2314,46 @@ In a global sense, yes.
 Yeah. Okay, west of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:50:07] Caller 20:  
-Hello, Art, Ned. Hi. Hi. I just wanted to make a little link here. You had Chris Conrad on. I caught that interview, and I thought that was a great interview. And I wanted to mention that with all that's going on globally, with all the weather or the weather pattern changes, I wanted to mention that hemp flourishes in the ultraviolet light, and it's a strong survivor. It's a survivor of a plant, and also that people are gaining experience growing it indoors already illegally right now. But that's not for the hemp plant. That's for marijuana. But you know, people are learning technology like that, and I just wanted to know your views on that.
+Hello, Art and Ed.
+
+[02:50:09] Art Bell:  
+Hi.
+
+[02:50:09] Ed Dames:  
+Hi.
+
+[02:50:10] Caller 20:  
+I just wanted to make a little link here. You had Chris Conrad on. I caught that interview, and I thought that was a great interview. And I wanted to mention that with all that's going on globally, with all the weather or the weather pattern changes, I wanted to mention that hemp flourishes in the ultraviolet light, and it's a strong survivor. It's a survivor of a plant, and also that people are gaining experience growing it indoors already illegally right now. But that's not for the hemp plant. That's for marijuana. But you know, people are learning technology like that, and I just wanted to know your views on that.
 
 [02:50:55] Art Bell:  
-Well, I would think though it might thrive in ultraviolet, and I believe that's correct.
+Well, I would think though it might thrive in ultraviolet, and-
+
+[02:50:59] Ed Dames:  
+There's a-
+
+[02:50:59] Art Bell:  
+I believe that's correct.
 
 [02:51:00] Ed Dames:  
-There's a lot of plants that thrive in high levels of UV, but most, unfortunately, most other life forms, including insect eggs, do not live on the below the surface of the leaves. They live on top. They die, and that's why I say that this pathogen that's inbound will deliver the coup de grace because it takes out the things that are going to thrive. The rest of the food that we eat, it's eliminating the food supply for the disease. Disease being us.
+There's a lot of plants that thrive in high levels of UV, but most, unfortunately, most other life forms, including insect eggs, do not live on the- below the surface of the leaves. They live on top. They die, and that's why I say that this pathogen that's inbound will deliver the coup de grace because it takes out the things that are going to thrive. The rest of the food that we eat, it's eliminating the food supply for the disease. Disease being us.
 
 [02:51:29] Art Bell:  
 Ah, the disease being us. First-time caller line. You're on the air with Ed Dames. Hi.
 
 [02:51:34] Caller 21:  
-Hi. Fantastic. It is such a privilege to be able to speak with you and with Major. And I can't believe that I got in. I wanted to call and mention a few things that I think it would of great importance to both of you. I know that they will be to me in the near future. In light of what Major Dames has said, I think that there are certain things that we should start. People will say hoarding, but there are things that we will have to have, I believe, to survive these years, these sorrowful years to come in the near present. And one of them is simply sulfur. Sulfur, being as you know, prior to World War II, that's what was used for wounds and to keep infection down or to stop it, basically. And it is not an antibiotic. Also, sealamels to be able to vacuum seal dry dry fruits and to dry your food to where it's still nutritious and edible.
+Hi. Fantastic. It is such a privilege to be able to speak with you and with Major. And I can't believe that I got in. I wanted to call and mention a few things that I think it would of great importance to both of you. I know that they will be to me in the near future. In light of what Major Dames has said, I think that there are certain things that we should start. People will say hoarding, but there are things that we will have to have, I believe, to survive these years, these sorrowful years to come in the near present. And one of them is simply sulfur. Sulfur, being as you know, prior to World War II, that's what was used for wounds and to keep infection down or to stop it, basically. And it is not an antibiotic. Also, Seal-a-Meals to be able to vacuum seal dry fruits and to dry your food to where it's still nutritious and edible.
 
 [02:52:35] Art Bell:  
 All right, all right. Listen, you've got your radio on in the background.
 
 [02:52:38] Caller 21:  
-Oh, sorry, I am so sorry. I should know better. I listen to you religiously, and I again thank you for you because you're a medium that is is we're dependent on this, I believe, for our survival. And again, I thank you. I also wanted to ask Major Dames if he was familiar with what is happening with our meat suppliers and with the as one caller had mentioned, or either it was you, about the condition of our food source and how that was part of Clinton's campaign this this past one, where he said because we are the most advanced country in the world, that it's only a right that we should have a means of inspecting our meat sources more conducive to the level that we we live at. You know, instead of technically, and this is technically speaking, the method that the government has prescribed and only method prescribed for examination of our meat is called touch and smell.
+Oh, sorry.
+
+[02:52:39] Art Bell:  
+Um-
+
+[02:52:40] Caller 21:  
+I am so sorry. I should know better. I listen to you religiously, and I again thank you for you because you're a medium that is is we're dependent on this, I believe, for our survival. And again, I thank you. I also wanted to ask Major Dames if he was familiar with what is happening with our meat suppliers and with the as one caller had mentioned, or either it was you, about the condition of our food source and how that was part of Clinton's campaign this this past one, where he said because we are the most advanced country in the world, that it's only a right that we should have a means of inspecting our meat sources more conducive to the level that we we live at. You know, instead of technically, and this is technically speaking, the method that the government has prescribed and only method prescribed for examination of our meat is called touch and smell.
 
 [02:53:41] Art Bell:  
 Yeah.
