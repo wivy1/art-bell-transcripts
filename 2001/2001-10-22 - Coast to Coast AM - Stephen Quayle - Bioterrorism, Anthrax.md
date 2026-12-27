@@ -896,7 +896,13 @@ Yeah, and it was before we were there, so it isn't something we've been doing. A
 That's right.
 
 [01:39:52] Stephen Quayle:  
-You know that was probably the most important, far-reaching bit of information, in my opinion, for the whole year because people didn't get the full weight of what that was. I remember Keith put it up on your website. Yep. That is probably something that most people still don't understand, and how that affects us right now is this: is that we now know, and there are people that are, I guess you'd call it a matter of conscience. They're scared to death, or they want to right the wrongs they've done in their life. The point is, they're talking about how many of those backpacks, which are basically tactical nuclear weapons, one kiloton or less, that are in this country prepositioned. Two years ago, Louis Freeh, when he was still director of the FBI, went on record as saying that there were prepositioned and strategically located nuclear weapons in this country, left over from the Cold War. You know what? Not one talking head or anybody asks the question: Have you guys done anything to locate them and to dismantle them?
+You know that was probably the most important, far-reaching bit of information, in my opinion, for the whole year because people didn't get the full weight of what that was. I remember Keith put it up on your website.
+
+[01:40:04] Art Bell:  
+Yep.
+
+[01:40:05] Stephen Quayle:  
+That is probably something that most people still don't understand, and how that affects us right now is this: is that we now know, and there are people that are, I guess you'd call it a matter of conscience. They're scared to death, or they want to right the wrongs they've done in their life. The point is, they're talking about how many of those backpacks, which are basically tactical nuclear weapons, one kiloton or less, that are in this country prepositioned. Two years ago, Louis Freeh, when he was still director of the FBI, went on record as saying that there were prepositioned and strategically located nuclear weapons in this country, left over from the Cold War. You know what? Not one talking head or anybody asks the question: Have you guys done anything to locate them and to dismantle them?
 
 [01:40:52] Art Bell:  
 Well, they don't emit radiation, so the people who chase these kinds of things can't find them.
@@ -1358,19 +1364,37 @@ Boy, you know the Cold War sure does. I mean, they really are the good old days 
 Hi, good morning, Art, and good morning, Steve. And, Art, you are right. You are not going to get this information anywhere, and I thank God that both of you guys are just bringing the information forward without trying to make us feel better. And I know you are going to get probably tons of email and criticism saying you two guys are you know hysterical.
 
 [02:30:35] Art Bell:  
-Oh, you know, I think that. You know what? I think that might have been the case prior to September 11th. I doubt it's the case now.
+Oh, you know, I think that. You know what?
+
+[02:30:37] Caller 15:  
+Yeah.
+
+[02:30:37] Art Bell:  
+I think that might have been the case prior to September 11th.
+
+[02:30:41] Caller 15:  
+Right.
+
+[02:30:41] Art Bell:  
+I doubt it's the case now.
 
 [02:30:42] Caller 15:  
-No, I appreciate that. I appreciate you guys are bringing us back into reality. Oh, one quick thing before I get to my question is that that Ebola story from 10/4. The reason why that thing got killed is because when they brought that story out, if you track it down, the next story that followed from the CDC and from other information, the government sources that oh no, that happens all the time this at this time of year around the border.
+No, I appreciate that. I appreciate you guys are bringing us back into reality. Oh, one quick thing before I get to my question is that that Ebola story from 10/4. The reason why that thing got killed is because when they brought that story out, if you track it down, the next story that followed from the CDC and from other information, the government sources said, "Oh no, that happens all the time this at this time of year around the border."
 
 [02:31:07] Art Bell:  
 Really?
 
 [02:31:07] Stephen Quayle:  
-That's not true.
+That's not true, by the way.
 
 [02:31:08] Caller 15:  
-By I know, no, I know, I understand that. Okay, my question being this: What's coming next? You know who Colonel David Hackworth is. Yes. And Mister and Doctor Coons, I think, was actually a guest on our fellow, if I'm not mistaken. Have you seen what Hackworth has on his site regarding Kuntz, who tracked down one of the terrorists, was a painter, and he has this series of paintings that literally takes you almost step by step all the way down to what we're going to be facing next. And it's not really anthrax. I think the next thing is what you're talking about, Steve. And thank God you brought it up. Is that we're going to be hit by something? It might be children. Might be the target next. Have you seen that? Can you comment on that at all?
+I know, no, I know, I understand that. Okay, my question being this: What's coming next? You know who Colonel David Hackworth is?
+
+[02:31:18] Stephen Quayle:  
+Yes.
+
+[02:31:19] Caller 15:  
+And Mister and Doctor Coons, I think, was actually a guest on Art Bell, if I'm not mistaken. Have you seen what Hackworth has on his site regarding Kuntz, who tracked down one of the terrorists, was a painter, and he has this series of paintings that literally takes you almost step by step all the way down to what we're going to be facing next. And it's not really anthrax. I think the next thing is what you're talking about, Steve. And thank God you brought it up. Is that we're going to be hit by something? It might be children. Might be the target next. Have you seen that? Can you comment on that at all?
 
 [02:32:01] Stephen Quayle:  
 I have- I have not seen it. I don't know what you're talking about.

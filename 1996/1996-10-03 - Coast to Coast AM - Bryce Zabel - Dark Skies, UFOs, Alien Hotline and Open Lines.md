@@ -3815,13 +3815,28 @@ Yes.
 Why are you here?
 
 [03:05:34] Caller 48:  
-Well, I'm here to write my philosophies about Earth and life.
+Well, I'm here to write my philosophies about Earth and leave.
 
 [03:05:39] Art Bell:  
-In other words, you're going to write about us. About your observations of us.
+In other words, you're going to write about us?
+
+[03:05:43] Caller 48:  
+About me and the planet.
+
+[03:05:43] Art Bell:  
+Your observations of us?
 
 [03:05:45] Caller 48:  
-Yes, I'm only half Earther. Half my spirit comes from another planet. I broke into the heavenly archives of my planet and fell asleep with a book on Earth on my chest under a tree. Really? And I ended up here in the body of this guy.
+Yes, I'm only half Earther. Half my spirit comes from another planet. I broke into the heavenly archives of my planet and fell asleep with a book on Earth on my chest under a tree.
+
+[03:05:58] Art Bell:  
+Really?
+
+[03:05:58] Caller 48:  
+And I ended up here in the body of this guy.
+
+[03:06:01] Art Bell:  
+How many-
 
 [03:06:01] Caller 48:  
 I can't get home.

@@ -320,15 +320,27 @@ Wait a minute, Jordan. Wait a minute. Why would a Criminal Conspiracies Division
 [00:32:18] Jordan Maxwell:  
 Well, then you've just answered what I said. I'm not saying that the entire world is in the hands of one group or one one group of societies, but I'm saying that the concept of a criminal conspiracy is something that we have always dealt with. There have always been brotherhoods and secret societies and fraternal orders, the assassins and the religious orders. We know that these things go on throughout the world. They always have.
 
-I'm just saying that it's logical to me that if there are many other smaller societies manipulating or causing chaos or causing disruption, why couldn't there be an organized effort on the part of very powerful people who have the money and the background and the experience to frighten people into doing things that they would not ordinarily do? All right. We know Hitler did that.
+I'm just saying that it's logical to me that if there are many other smaller societies manipulating or causing chaos or causing disruption, why couldn't there be an organized effort on the part of very powerful people who have the money and the background and the experience to frighten people into doing things that they would not ordinarily do? By creating-
+
+[00:33:12] Art Bell:  
+All right, then-
+
+[00:33:13] Jordan Maxwell:  
+We know Hitler did that.
 
 [00:33:14] Art Bell:  
 Then the next logical question is: To what end? In other words, what motivation or what motive do these people have?
 
 [00:33:22] Jordan Maxwell:  
-Well, I think that they have various motives at different times in history. We know that Adolf Hitler used chaos in the streets and bloodshed to frighten the people. I believe that that's - this is my opinion. I believe that our government has allowed, purposely allowed, according to a plan, allowed violence to go on, allowed terrorism to go on, and when people are found guilty of terrorist acts, murder, in fact, that they are eventually allowed to go back on the streets, and we know that that is true. That that we do put many criminals back on the streets because we just don't have room for them.
+Well, I think that they have various motives at different times in history. We know that Adolf Hitler used chaos in the streets and bloodshed to frighten the people. I believe that that's - this is my opinion. I believe that our government has allowed, purposely allowed, according to a plan, allowed violence to go on, allowed terrorism to go on, and when people are found guilty of terrorist acts, murder, in fact, that they are eventually allowed to go back on the streets, and we know that that is true. That that we do put many criminals back on the streets because-
 
-However, if you don't pay your income taxes, they will find why they allow murderers back on the streets is because there is a very small percentage of 1% in the population killers.
+[00:33:59] Art Bell:  
+Right.
+
+[00:33:59] Jordan Maxwell:  
+We just don't have room for them.
+
+However, if you don't pay your income taxes, they will find why they allow murderers back on the streets is because there is a very small percentage of 1% in the population killers. Only a small-
 
 [00:34:13] Art Bell:  
 Well, as a matter of fact, I think, Jordan, the statistics show that about 7% of the criminals commit some incredible percentage of the violent crime that goes on. In other words, it's a very small nucleus of very recidivistic criminals.

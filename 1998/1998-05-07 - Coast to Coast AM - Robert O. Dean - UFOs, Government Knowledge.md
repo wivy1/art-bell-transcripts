@@ -344,10 +344,16 @@ Great. How's your weather up there? Are you still in the greening?
 It's cool. It's been going down to the upper forties at night, and it should be getting real hot by now. So it's like, when is summer coming?
 
 [00:34:10] Caller 4 (Steve):  
-Well, we're already two two months early into summer. Really? Down here and or up here in Nova Scotia, usually we're not looking at the leaves coming out until sometime in probably middle of June or so. Yeah,
+Well, we're already two two months early into summer.
+
+[00:34:14] Art Bell:  
+Really?
+
+[00:34:15] Caller 4 (Steve):  
+Down here and or up here in Nova Scotia, usually we're not looking at the leaves coming out until sometime in probably middle of June or so.
 
 [00:34:22] Art Bell:  
-Actually, you're really up. There's hardly anybody upper than you.
+Yeah, actually, you're really up. There's hardly anybody upper than you.
 
 [00:34:28] Caller 4 (Steve):  
 Well, there's quite there's a whole other province above us, I guess, in the form of Newfoundland. I don't know if they pick you up there or not, but

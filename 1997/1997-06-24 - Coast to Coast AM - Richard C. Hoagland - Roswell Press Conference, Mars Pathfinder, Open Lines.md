@@ -716,7 +716,13 @@ He mentioned, actually, Egypt. Actually, he mentioned Memphis.
 Yes, he mentioned Memphis, but Cairo, Illinois-
 
 [01:03:59] Art Bell:  
-Well, I'm not sure that everything that shares a common name like Cairo is necessarily got an actual connection.
+Well, I'm not sure that everything that shares a common name-
+
+[01:04:04] Caller 8 (John):  
+Yeah.
+
+[01:04:04] Art Bell:  
+Like Cairo is necessarily got an actual connection.
 
 [01:04:06] Caller 8 (John):  
 Now-
@@ -731,7 +737,13 @@ Second question: Do the Masons run any colleges or universities?
 All of them.
 
 [01:04:16] Caller 8 (John):  
-I'm sure they don't run- No, no, all of them? No. I mean, I'm sure they don't run the Catholic universities.
+I'm sure they don't run-
+
+[01:04:20] Art Bell:  
+No, no, all of them.
+
+[01:04:21] Caller 8 (John):  
+No. I mean, I'm sure they don't run the Catholic universities.
 
 [01:04:23] Art Bell:  
 Oh, no, they run those too. Next question.
@@ -740,13 +752,19 @@ Oh, no, they run those too. Next question.
 But I was going to say, how strong is, would you say, the lodges are at West Point and Annapolis?
 
 [01:04:34] Art Bell:  
-Strong. Next question, or is that it?
+Strong. Next question?
+
+[01:04:36] Caller 8 (John):  
+Okay.
+
+[01:04:36] Art Bell:  
+Or is that it?
 
 [01:04:37] Caller 8 (John):  
-Well, that's just about it. That's it.
+Well, that's just about it.
 
 [01:04:39] Art Bell:  
-All right. Well, you know that I cannot comment on things Masonic. On things Masonic, think of me as Colonel Haynes. All right. Being asked about Area 51. Doesn't exist. Don't know anything about it. It's classified. Can't talk about it. Gotta refer you to the PR people. They'll tell you about Area 51. That was funny. When they couldn't get anything out of him on Roswell, they turned to Area 51, and he wouldn't say a word. All right. We're going to break here at the bottom of the hour. We'll be right back.
+That's it. All right. Well, you know that I cannot comment on things Masonic. On things Masonic, think of me as Colonel Haynes. All right. Being asked about Area 51. Doesn't exist. Don't know anything about it. It's classified. Can't talk about it. Gotta refer you to the PR people. They'll tell you about Area 51. That was funny. When they couldn't get anything out of him on Roswell, they turned to Area 51, and he wouldn't say a word. All right. We're going to break here at the bottom of the hour. We'll be right back.
 
 [01:07:05] Art Bell:  
 I've got kind of a big piece of information for you. If you're in the New York City area, I won't go to say anything about this, but what the hell? Last Saturday night, WABC in New York ran a five-hour program of ours, and they're going to do it again this Saturday night. Saturday night, Sunday morning, WABC New York. Remember WABC, I sure do from my younger days. No matter where you were in the Northeast, you couldn't miss WABC. Remember them? 77 WABC. I can't do that, but that was their old logo. The sister station, of course, to our affiliate in Los Angeles, KABC. Anyway, we were on WABC last Saturday night. I've been holding on to this information. We're going to be on again this Saturday night. So if you're in the New York City area, check our act out at midnight. WABC New York. We'll get back to this discussion of the Air Force news conference, which was most incredible, and whatever else you want to talk about. It's going to be open lines all night long. I did have a guest scheduled. Richard was here for about a half hour, just updating us on a few things. We'll be doing another show with him soon. So it's going to be open lines. I mean, whatever you want to talk about is fair game, and I suspect a lot of you want to comment on the news conference. Listen, there is a way for you with computers, of course, to see it. My understanding is, let's see, Charles, listening in Anchorage, says, "Art, good show." CNN has a streaming video of the conference on its website. It's 21 minutes 30 seconds long. It requires a plug-in for your browser to see. This is new stuff, you know, streaming video. Could this be a distraction from the Mars Pathfinder problems. Anyway, you can. I've got an address here where you can see the streaming video of this news conference, and I again seek the permission of CNN if you're listening out there in Atlanta to rerun in its entirety the audio portion of the news conference that CNN broadcasts. I will seek their official permission to do that tomorrow. They probably won't give it to me, but I would really. I mean, the audience, if you're listening there at CNN, my audience, the audience, really ought to have a chance to see it. Now, I am monitoring CNN right now, and there's always a chance, you know, they'll run it late or something. But it was hilarious. That's the only word for it. Hilarious. And if you weren't laughing, you'd be crying. Anyway, we'll get back to your calls here in a second.

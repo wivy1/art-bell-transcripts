@@ -878,13 +878,19 @@ Okay. Does the doctor see quote visually the HAARP project's effect to cloud and
 Not at this point. I mean, from where I'm sitting, a good distance and a couple mountain ranges between us.
 
 [02:14:22] Caller 6 (Tony):  
-Okay, so you can't see it on the weather channel, right?
+Okay.
+
+[02:14:22] Nicholas J. Begich:  
+I'm not seeing-
+
+[02:14:22] Caller 6 (Tony):  
+So you can't see it on the weather channel, right?
 
 [02:14:24] Nicholas J. Begich:  
 Not not not not observable from where I'm sitting.
 
-[02:14:29] Caller 6 (Tony):  
-And do you think Red China and Russia are countering with applications and or war, fair related, or maybe even UFO short short circuiting applications?
+[02:14:28] Caller 6 (Tony):  
+Okay. And do you think Red China and Russia are countering with applications and or warfare-related, or maybe even UFO short short circuiting applications?
 
 [02:14:38] Nicholas J. Begich:  
 Let's cover the first part. Do I think that other countries have the technology? Yes. Do I think the Soviets, former Soviet Union, has technology? Yes. The situation with this type of technology, however, is that it's very observable. It takes a large land area to put the antenna array. It's easily observable with any sophisticated country's technology today, you can spot these kinds of facilities. Not like an ICBM in a silo hidden under the ground; they have to be on the surface. So, in that sense, you know, I think people are developing it, but it's a kind of technology that you could really verifiably, in a comfortable way, know whether or not it was being deployed and used and developed. So, I think it's first of all controllable. Secondly, I think that the idea that the Soviets are advancing it-at least they are up front about it-they acknowledge these types of phased array antenna for specifically weapons applications, specifically a ground-based Star Wars application, and they're just more up front about it. But I think the technologies go back years. I mean, you can go back to the microwave beaming of the U.S. embassy, which was again purported at that time in the '60s to be responsible for behavior modification. We believe that is exactly what it was, and I think that it's a case of the technology finally getting more and more well known, but still has remained hidden from the average person for decades when it should have been debated decades ago.
