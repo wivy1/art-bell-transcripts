@@ -702,19 +702,19 @@ They want to come here. There's a family right now near Area 51 that's about to 
 Well, I think we've got a real problem with personal rights and intellectual property here. That when the government feels that they can just come in and stop you from doing anything, what kind of freedom do we have here at that point?
 
 [01:11:54] Art Bell:  
-Oh
+Oh, well.
 
 [01:11:54] David Pares:  
-Well, we're we're just you know, then what's the advantage of doing progress with the advantage of coming up with new out you know new ideas outside the box. I don't report to anybody, and if I was in a NASA component or other organizations, I'd have to go through design routines, engineering reviews. I would have managers on top of me saying, "No, this is impossible." Hey, I don't care what anybody else thinks. I'm out there as an independent, and I've put my money where my mouth is, and I fund this thing. And we do have a donate button that came up because people keep sending us emails. We want to give you money. All right, fine. So you know, and what they're talking about is like $10, $20. They just want to be a part of the development of what we're doing.
+Then we're- we're just, you know, then what's the advantage of doing progress? What's the advantage of coming up with new out- you know, new ideas outside the box? I don't report to anybody, and if I was in a NASA component or other organizations, I'd have to go through design routines, engineering reviews. I would have managers on top of me saying, "No, this is impossible." Hey, I don't care what anybody else thinks. I'm out there as an independent, and I've put my money where my mouth is, and I fund this thing. And we do have a donate button that came up because people keep sending us emails. We want to give you money. All right, fine. So you know, and what they're talking about is like $10, $20. They just want to be a part of the development of what we're doing.
 
 [01:12:42] Art Bell:  
 I get it.
 
 [01:12:43] David Pares:  
-And believe me, it really doesn't amount to any to much of anything. We're talking a few hundred dollars here, but I did that and actually cost me more money than what we're ever seen from.
+And believe me, it really doesn't amount to any- to much of anything. We're talking a few hundred dollars here, but I did that and actually cost me more money than what we're ever seeing from- from the-
 
 [01:12:55] Art Bell:  
-Lawrence, let me ask you this: When will you get to the point where you can do, or could do if you wished, a public demonstration that would leave no doubt in anybody's mind and would bring the door knockers that have thus far not not come? You know what I mean. That kind of
+All right, let me ask you this: When will you get to the point where you can do, or could do if you wished, a public demonstration that would leave no doubt in anybody's mind and would bring the door knockers that have thus far not not come? You know what I mean. That kind of
 
 [01:13:13] David Pares:  
 Yes, yes

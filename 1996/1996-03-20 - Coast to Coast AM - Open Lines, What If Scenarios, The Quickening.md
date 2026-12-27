@@ -312,25 +312,43 @@ That's a little misleading.
 Well,
 
 [00:39:56] Art Bell:  
-There's not these people
+The actual-
 
 [00:39:57] Caller 4 (Daryl):  
-Killed by police or killed by dealers.
+There might be some people killed by police or killed by dealers.
 
 [00:39:59] Art Bell:  
-No, no, no, no. The tars and the damaging substances in marijuana are actually. Graham, Graham, no, it isn't.
+No, no, no, no. The tars and the damaging substances
+
+[00:40:04] Caller 4 (Daryl):  
+Mm-hmm.
+
+[00:40:04] Art Bell:  
+In marijuana are actually-
+
+[00:40:09] Caller 4 (Daryl):  
+That is a misnomer.
+
+[00:40:09] Art Bell:  
+Gram, gram, no, it isn't.
 
 [00:40:11] Caller 4 (Daryl):  
-I talked to the top pharmacologist, top pharmacologist, the other day at the University of Washington, the head of the pain clinic.
+I've talked to the top pharmacologist, top pharmacologist, the other day of the University of Washington, the head of the pain clinic.
 
 [00:40:17] Art Bell:  
 Yes,
 
 [00:40:18] Caller 4 (Daryl):  
-And he says that that's a bunch of baloney. Anything that we knew about marijuana before 1989 is out the window.
+And he says that that's a bunch of baloney. Anything that we knew about marijuana before 1989
+
+[00:40:23] Art Bell:  
+Mm-hmm.
+
+[00:40:24] Caller 4 (Daryl):  
+Is out the window.
 
 [00:40:25] Art Bell:  
-All right, I absolutely disagree with you, and the tars and the things that would damage your lungs, compare cigarette to joint, make marijuana more damaging. Now, arguably, people smoke fewer joints than they do cigarettes. Or else the whole society would be stoned all the time. But don't mislead yourself. It may well be that hemp has a lot of good commercial uses, or that we should even decriminalize the smoking of marijuana. But do not dilute yourself into thinking it's nature's wonder drug. It isn't. Everything of that sort you do has an effect. We'll be back.
+All right, I absolutely disagree with you, and the tars and the things that would damage your lungs, compared cigarette to joint, make marijuana more damaging. Now, arguably, people smoke fewer joints than they do cigarettes. Or else the whole society would be stoned all the time. But don't mislead yourself. It may well be that hemp has a lot of good commercial uses, or that we should even decriminalize the smoking of marijuana. But do not dilute yourself into thinking it's nature's wonder drug. It isn't. Everything of that sort you do has an effect. We'll be back.
 
 [00:41:56] Art Bell:  
 Good morning, across this great globe of ours. I guess I've got to say that the great globe, and it is a great globe. I'm Art Bell, and I'm going to kind of run over what we're talking about very quickly in a moment for those of you who join us at this hour. Art, it's bad enough that I lose sleep because of your show, but now you've got my 14-year-old son hooked. Would you please tell Cameron to go to sleep? Love your show, Terry, listening to KVI in Seattle. Cameron, turn off that radio and go to bed now. I said, turn it off, Cameron. Now. 

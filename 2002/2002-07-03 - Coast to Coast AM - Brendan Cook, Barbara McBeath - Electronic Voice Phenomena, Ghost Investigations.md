@@ -581,10 +581,16 @@ Well, it's theory. You know, there's no, there's, there's no sure answer on many
 But if the answer to that question is yes, then the old you know die early and leave a pretty body thing sounds good, huh?
 
 [00:49:05] Barbara McBeath:  
-Well, there are cases that have been documented where a person who has died has been witnessed by several different people in different stages of that person's life. And I don't know if you can if a ghost can appear, you know, a way that they want you to see them. You know, I just I don't know. That may well be the case. I've thought that myself.
+Well, there are cases that have been documented where a person who has died has been witnessed by several different people in different stages of that person's life. And I don't know if you can if a ghost can appear, you know, a way that they want you to see them. You know, I just I don't know.
+
+[00:49:32] Art Bell:  
+That may well be the case.
+
+[00:49:33] Barbara McBeath:  
+I've thought that myself, you know.
 
 [00:49:33] Art Bell:  
-You know, that may be the case, Barbara. So, I mean, this is no matter how what it is you believe about these, whether you think they're ghosts of dead people, or you think they're demonic spirits trying to fool us, or time travelers, it wouldn't matter. These are hear these things is so freaky. Now, maybe you guys have been doing it for a long time and it doesn't quite freak you out the same way, or does it still?
+Yep. That may be the case, Barbara. So, I mean, this is no matter how what it is you believe about these, whether you think they're ghosts of dead people, or you think they're demonic spirits trying to fool us, or time travelers, it wouldn't matter. These are- to hear these things is so freaky. Now, maybe you guys have been doing it for a long time and it doesn't quite freak you out the same way, or does it still?
 
 [00:50:03] Brendan Cook:  
 No, it doesn't. And I think to the majority of people, it's more of a shock because the majority of people have been taught that this doesn't exist. I mean, since they were children, they've been taught that this doesn't exist. It's like the Sandman and the Boogeyman. It just it isn't out there. And then for us to come along and play these recordings on your show, it can bother people.
