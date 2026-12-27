@@ -1319,7 +1319,7 @@ What I'm asking is, can I finish where we were going?
 Yes.
 
 [01:56:09] Richard C. Hoagland:  
-Because as we were looking at this run up to 2012 and how any of this could make sense to any rational person, I tripped over a remarkable piece of astronomical information. A key factor in the whole Egyptian mythology, cosmos, cosmology, is the star Sirius, right? She stands for Isis,
+Because as we were looking at this run-up to 2012 and how any of this could make sense to any rational person, I tripped over a remarkable piece of astronomical information. A key factor in the whole Egyptian mythology, cosmos, cosmology, is the star Sirius, right? She stands for Isis,
 
 [01:56:30] Art Bell:  
 Yes.

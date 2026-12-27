@@ -141,7 +141,7 @@ It has the. Yeah, but more than that, it has the possibility of changing our liv
 Yeah.
 
 [00:13:52] Art Bell:  
-And that's worth considering. How much of a trade off you're willing to make? You know, whether you're willing to sacrifice some of your freedom, for more security, because that is what it will come down to.
+And that's worth considering. How much of a trade-off you're willing to make? You know, whether you're willing to sacrifice some of your freedom, for more security, because that is what it will come down to.
 
 [00:14:04] Caller 1:  
 I would be willing to sacrifice more of my freedom.

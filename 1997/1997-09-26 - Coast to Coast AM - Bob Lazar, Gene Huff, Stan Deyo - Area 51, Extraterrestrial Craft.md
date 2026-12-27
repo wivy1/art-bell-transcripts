@@ -272,7 +272,7 @@ No. Well, even though the X-15 was a lifting body, it was not a lifting body lik
 All right, so you landed, and they generally then you would, I guess, get off on the tarmac there and get right on a bus.
 
 [00:34:29] Bob Lazar:  
-Yeah, well, straight across from where the plane parked, head end, straight across from there, in kind of a large parking area was the security building, and that's where we picked up the bus and went south. The first time we, I did go in, and it was an extensive little get together with the security people there, and signed all kinds of strange forms.
+Yeah, well, straight across from where the plane parked, head end, straight across from there, in kind of a large parking area was the security building, and that's where we picked up the bus and went south. The first time we, I did go in, and it was an extensive little get-together with the security people there, and signed all kinds of strange forms.
 
 [00:34:52] Art Bell:  
 Were there a lot of people on the bus?

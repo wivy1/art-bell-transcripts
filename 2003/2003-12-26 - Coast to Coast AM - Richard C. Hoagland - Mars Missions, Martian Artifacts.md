@@ -1406,7 +1406,7 @@ No, that's for the next discussion we're going to have.
 Uh huh.
 
 [01:19:46] Richard C. Hoagland:  
-So the close up that that I was going to show you, we can't show you.
+So the close-up that that I was going to show you, we can't show you.
 
 [01:19:49] Art Bell:  
 There are a total of 11 photographs there.

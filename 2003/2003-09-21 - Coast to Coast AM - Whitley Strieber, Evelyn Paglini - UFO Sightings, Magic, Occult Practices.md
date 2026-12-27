@@ -1002,7 +1002,7 @@ It has been, but not on the scale that it should be. Because here in the Western
 Isn't that the truth? I mean, here as compared to elsewhere in the world.
 
 [01:21:05] Evelyn Paglini:  
-Yeah, yeah. In Europe, it's being done; has been done in the past; was done against Hitler and succeeded. Has been done in Italy and in Greece and in Egypt. It is here in the Western world that we have to play a little catch up. But we are more and more people, because of what is going on, the tremendous rise of consciousness, their own sixth sense, their own intuition has been rising to the surface. Their interest in magic, in the paranormal, in the power of the mind has increased tenfold.
+Yeah, yeah. In Europe, it's being done; has been done in the past; was done against Hitler and succeeded. Has been done in Italy and in Greece and in Egypt. It is here in the Western world that we have to play a little catch-up. But we are more and more people, because of what is going on, the tremendous rise of consciousness, their own sixth sense, their own intuition has been rising to the surface. Their interest in magic, in the paranormal, in the power of the mind has increased tenfold.
 
 [01:21:41] Art Bell:  
 Magic, of course, can be used for lighter, cheerier things as well. For example, for example, a woman can get her man, can't she?

@@ -488,7 +488,7 @@ There's much to talk about. Just to bring your audience back up to speed again, 
 It depends what the strategy is.
 
 [00:57:02] Peter Gersten:  
-But first of all, I want to thank you, Stephen, for the award you just bestowed on the CAUS website. The extra award that's great, and people can see that award by going to the CAUS website. And there's a link to Steve's website. And I want to commend you, Stephen, also on the get out the questions that you sent me a fax of, which are the UFO ET related questions with follow ups for the national candidates. I think that's an excellent strategy. I think that each of the websites devoted to the UFO phenomena should have those questions on their websites, and the people should download those questions and take them to the town meetings, to the debates, to the caucuses, wherever they go.
+But first of all, I want to thank you, Stephen, for the award you just bestowed on the CAUS website. The extra award that's great, and people can see that award by going to the CAUS website. And there's a link to Steve's website. And I want to commend you, Stephen, also on the get out the questions that you sent me a fax of, which are the UFO ET related questions with follow-ups for the national candidates. I think that's an excellent strategy. I think that each of the websites devoted to the UFO phenomena should have those questions on their websites, and the people should download those questions and take them to the town meetings, to the debates, to the caucuses, wherever they go.
 
 [00:57:44] Art Bell:  
 Okay, they're on what website now?

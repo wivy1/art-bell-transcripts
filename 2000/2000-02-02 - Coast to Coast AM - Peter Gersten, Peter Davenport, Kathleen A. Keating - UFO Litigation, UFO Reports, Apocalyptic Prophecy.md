@@ -588,7 +588,7 @@ That's true, and he was he had such I don't know a plethora of information that 
 Yeah, I know.
 
 [00:42:05] Kathleen A. Keating:  
-So heavy. It's it's. He didn't like to alarm people, and some of that those things that that he and I discussed are certainly beyond alarming. And I think it's facing humanity now, and I think that we're at the point, probably, because of Father Martin's death, we need to get this out. He was a major source for this, and I think it's time that, with the UFOs and whatever they are, and whoever is flying them, and so forth, and whatever the government is doing with the tie in there, we need to get it out. People have the right to know.
+So heavy. It's it's. He didn't like to alarm people, and some of that those things that that he and I discussed are certainly beyond alarming. And I think it's facing humanity now, and I think that we're at the point, probably, because of Father Martin's death, we need to get this out. He was a major source for this, and I think it's time that, with the UFOs and whatever they are, and whoever is flying them, and so forth, and whatever the government is doing with the tie-in there, we need to get it out. People have the right to know.
 
 [00:42:42] Art Bell:  
 I was I guess I can say this much. I was approached with some information that I took to Father Martin,

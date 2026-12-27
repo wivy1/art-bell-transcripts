@@ -1001,7 +1001,7 @@ Exactly, and it may well be that with all the information available at that time
 All right, east of the Rockies, you're on the air with Congressman Schiff. Hi.
 
 [01:18:44] Caller 4 (Kevin):  
-Hey, Art. Missed your show last night. We had a mix up at our at KTRH. This is Kevin, Houston.
+Hey, Art. Missed your show last night. We had a mix-up at our at KTRH. This is Kevin, Houston.
 
 [01:18:49] Art Bell:  
 Houston, yes, sir.

@@ -1412,7 +1412,7 @@ Investigated.
 They probably investigated. Is what happened?
 
 [01:13:41] Bob Lazar:  
-Yeah, they started doing that, and there were visits to the house. Even when I had a house full of people over, guests having a little get together, there would just be guys knocking at the door and would just show themselves in and start looking through the house. And you know, lots of people witnessed this stuff going on, and it was it began to really interfere with my life. Shortly after the investigation started, they allowed me out to the site. Now they didn't start handing over everything or showing me everything.
+Yeah, they started doing that, and there were visits to the house. Even when I had a house full of people over, guests having a little get-together, there would just be guys knocking at the door and would just show themselves in and start looking through the house. And you know, lots of people witnessed this stuff going on, and it was it began to really interfere with my life. Shortly after the investigation started, they allowed me out to the site. Now they didn't start handing over everything or showing me everything.
 
 [01:14:12] Art Bell:  
 How did you get to the site?

@@ -838,10 +838,10 @@ So you were down in the control room. I assume in radio contact with them.
 Yes, that's correct. And they
 
 [00:56:37] Art Bell:  
-They just gave you a go ahead and said, all right.
+They just gave you a go-ahead and said, all right.
 
 [00:56:40] Al Bielek:  
-They gave us a go ahead at a specified time and proceed with the test. So we had to turn the equipment on and wait to see. Of course, we didn't see what the results were, but on the observership they did. Ship became completely invisible for about 20 minutes.
+They gave us a go-ahead at a specified time and proceed with the test. So we had to turn the equipment on and wait to see. Of course, we didn't see what the results were, but on the observership they did. Ship became completely invisible for about 20 minutes.
 
 [00:56:56] Art Bell:  
 Can you describe the procedure you went through to crank this thing up?

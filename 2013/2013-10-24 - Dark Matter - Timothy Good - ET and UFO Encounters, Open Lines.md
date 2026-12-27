@@ -1795,10 +1795,10 @@ Shot up?
 Yeah.
 
 [02:35:34] Art Bell:  
-You mean like a drive by?
+You mean like a drive-by?
 
 [02:35:36] Caller 21 (Gary):  
-No, it wasn't a drive by. They had some guys that was over there, but they didn't know. But they let them in the party anyway, and they were just not good. And they shot up. They shot up the house hole, which is funny to me. Which makes me think about it is that nobody died. A couple people did get shot. Nobody died, but I always think to myself, if I was there, what would I have been the one person that have died?
+No, it wasn't a drive-by. They had some guys that was over there, but they didn't know. But they let them in the party anyway, and they were just not good. And they shot up. They shot up the house hole, which is funny to me. Which makes me think about it is that nobody died. A couple people did get shot. Nobody died, but I always think to myself, if I was there, what would I have been the one person that have died?
 
 [02:36:02] Art Bell:  
 So it's like you had a guardian energy sucker.

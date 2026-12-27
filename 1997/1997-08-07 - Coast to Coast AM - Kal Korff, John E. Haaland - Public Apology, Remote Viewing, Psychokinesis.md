@@ -1895,7 +1895,7 @@ Well, you know that gets into this. The concept is that if you that all that exi
 My second question specifically is remote viewers. A lot of them say they can't read words, letters, or numbers, and I was wondering if you've been able to find a way around this.
 
 [02:39:01] John E. Haaland:  
-No, and I would certainly tend to agree with him. I think, really, you know, the phenom or the organization of speech is pretty primitive and has maybe got a large basis and inheritance. But the actual language is very much a you know an add on to that. And I, if my theory is right, this is a deeper phenomena. It's gonna you're gonna what you're gonna pick up is senses of things that you have to interpret, and you're never going to pick up a clear set of sentences.
+No, and I would certainly tend to agree with him. I think, really, you know, the phenom or the organization of speech is pretty primitive and has maybe got a large basis and inheritance. But the actual language is very much a you know an add-on to that. And I, if my theory is right, this is a deeper phenomena. It's gonna you're gonna what you're gonna pick up is senses of things that you have to interpret, and you're never going to pick up a clear set of sentences.
 
 [02:39:33] Caller 14 (Tom):  
 Doctor, if you mind, can I refer you back to my first question? Is it possible that a lot of the modern prophets that Art Bell has on his show that are remote viewers or using meditative techniques to view the future-could they actually be creating the future for us? And that if another group got together and decided to project other visualizations into the future, they could be creating a different one for us.

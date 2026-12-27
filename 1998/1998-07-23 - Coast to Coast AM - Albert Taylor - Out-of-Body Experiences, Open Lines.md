@@ -1154,7 +1154,7 @@ Many people have used meditation. During meditation, you actually relax the body
 Yes, sir.
 
 [01:31:51] Albert Taylor:  
-So I would say that in this, even being back here, maybe you want to reexamine some of the things that cause you stress and reduce them because they're really not as important as sometimes we make them out to be. Because I know this you because you had this experience and it was wonderful. I really feel that you would want to do it as many times as possible. So that's the trade off. What is more important than this experience in my life, and I'll tell you a lot of things in my life I have just totally shrugged off because they really aren't as important as I thought they were.
+So I would say that in this, even being back here, maybe you want to reexamine some of the things that cause you stress and reduce them because they're really not as important as sometimes we make them out to be. Because I know this you because you had this experience and it was wonderful. I really feel that you would want to do it as many times as possible. So that's the trade-off. What is more important than this experience in my life, and I'll tell you a lot of things in my life I have just totally shrugged off because they really aren't as important as I thought they were.
 
 [01:32:24] Art Bell:  
 Okay, here's the only part that I'm not sure about. I'm sure about what happened to me, Al. But I'm not sure that's what happens when you die.

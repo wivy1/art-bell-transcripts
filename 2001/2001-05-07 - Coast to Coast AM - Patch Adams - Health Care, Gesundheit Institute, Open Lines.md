@@ -2864,7 +2864,7 @@ I was thinking maybe if they could see if there was some relation between the ty
 Yes,
 
 [03:01:55] Caller 27 (Luke):  
-And the Sasquatch, maybe if there's a tie in there,
+And the Sasquatch, maybe if there's a tie-in there,
 
 [03:01:58] Art Bell:  
 Yeah, I follow you. No, I follow you. Thank you very much. That is interesting. The trouble is, where would you get what anybody would say as an authentic alien sound? Huh? I don't know. The Jonathan Reed sound depends on what you believe. Think it's a true story or not? Some of the others. I don't think I've had many stories where we've actually had a sound, an alien sound, particularly a creature. That's pretty unusual. So I don't know. First-time caller line. You're on the air. Good morning.

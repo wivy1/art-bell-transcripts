@@ -1418,7 +1418,7 @@ It will.
 And now tell us where will this big floating luxury hotel take us?
 
 [01:34:46] Paul Niskanen:  
-When we leave Copenhagen, Denmark, we're bound for St. Petersburg, Russia, which has been known over the last century as Leningrad, and it's been known as Petrograd, but now it's been renamed Saint Petersburg. Along the way, and I think it's important to mention, Art, that you're going to hold a little get together for everybody.
+When we leave Copenhagen, Denmark, we're bound for St. Petersburg, Russia, which has been known over the last century as Leningrad, and it's been known as Petrograd, but now it's been renamed Saint Petersburg. Along the way, and I think it's important to mention, Art, that you're going to hold a little get-together for everybody.
 
 [01:35:08] Art Bell:  
 Oh yes.

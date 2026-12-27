@@ -708,7 +708,7 @@ But the other salient, interesting features here, and I when I get to this, Art,
 That's right.
 
 [00:54:55] Roger Leir:  
-And then if we go to the three pictures underneath here, we'll see that picture B looks again totally different from A and C. And if you look at this, I think that most of us will, once I tell you, you recognize it because it's a blow up of crystals.
+And then if we go to the three pictures underneath here, we'll see that picture B looks again totally different from A and C. And if you look at this, I think that most of us will, once I tell you, you recognize it because it's a blowup of crystals.
 
 [00:55:15] Art Bell:  
 Crystals.

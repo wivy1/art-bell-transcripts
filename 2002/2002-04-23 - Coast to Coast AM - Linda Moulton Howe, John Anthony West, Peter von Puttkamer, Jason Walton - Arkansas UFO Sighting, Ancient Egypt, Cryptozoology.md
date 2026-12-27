@@ -1768,10 +1768,10 @@ I was yes, I've had a look at it.
 What do you think of that?
 
 [02:33:18] Peter von Puttkamer:  
-Now it's pretty remarkable. It's definitely not a fuzzy image. It's very clear, even in the blow up, it holds up very well.
+Now it's pretty remarkable. It's definitely not a fuzzy image. It's very clear, even in the blowup, it holds up very well.
 
 [02:33:27] Art Bell:  
-The blow up is what, and I just we got this very recently, and the blow up just, excuse the expression, blew my mind. I know of no animal on Earth that has that shape of wing. Do you?
+The blowup is what, and I just we got this very recently, and the blowup just, excuse the expression, blew my mind. I know of no animal on Earth that has that shape of wing. Do you?
 
 [02:33:41] Peter von Puttkamer:  
 No, it's definitely odd. I mean I'd like to see it. You know. I'd like to see some kind of scrutiny of it a little bit. Like I'd like to know, you know, where it was taken and you know what the circumstances were and you know what an expert thought about it. I guess, you know, just in terms of photographically and

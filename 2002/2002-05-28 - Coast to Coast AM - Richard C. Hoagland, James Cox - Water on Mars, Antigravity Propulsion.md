@@ -500,7 +500,7 @@ That's right. Yeah. Okay. So you take a look at this incredible picture, and wha
 Yeah, I have it full screen.
 
 [00:18:38] Richard C. Hoagland:  
-Okay, so you've got the close ups.
+Okay, so you've got the close-ups.
 
 [00:18:40] Art Bell:  
 Ah, yeah. The arrows. Oh, yeah.

@@ -486,7 +486,7 @@ Exactly. Because everything is now into dividing and just keep growing and growi
 Yes, but if you produced a cancer cell somehow was given back its specific job and yet continued its nearly uncontrolled growth. Then what would you have?
 
 [01:03:59] Kevin FitzGerald:  
-Well, that would be interesting. I'm not sure. I'm trying to. This is a good question. Well, you're really pushing that. I'm trying to think of all the switches here and how this because usually it's a trade off. You know, when these cells become specialized, they stop dividing, and if you push them again to start dividing, if you trigger them somehow to start dividing, they again lose this other ability. Could you have all the switches on at once? That may be sort of what you're asking.
+Well, that would be interesting. I'm not sure. I'm trying to. This is a good question. Well, you're really pushing that. I'm trying to think of all the switches here and how this because usually it's a trade-off. You know, when these cells become specialized, they stop dividing, and if you push them again to start dividing, if you trigger them somehow to start dividing, they again lose this other ability. Could you have all the switches on at once? That may be sort of what you're asking.
 
 [01:04:29] Art Bell:  
 It is.
@@ -2145,7 +2145,7 @@ Glad to see see that you're in good health again. I never believed any of that n
 Thank you.
 
 [03:11:22] Caller 26:  
-And I'm calling about you. You had the fellow on that was kind of rabid about paramilitarists, whatnot, and the get together that's going on down in San Diego is apparently a survival convention type thing, and it's they're they're having foods, equipment, things like that, information. There's a guy that I don't know the names, but there's a fellow I believe that was from the Green Berets. It's going to be speaking there, and also a guy that was a whistleblower on the CIA or within the CIA.
+And I'm calling about you. You had the fellow on that was kind of rabid about paramilitarists, whatnot, and the get-together that's going on down in San Diego is apparently a survival convention type thing, and it's they're they're having foods, equipment, things like that, information. There's a guy that I don't know the names, but there's a fellow I believe that was from the Green Berets. It's going to be speaking there, and also a guy that was a whistleblower on the CIA or within the CIA.
 
 [03:12:01] Art Bell:  
 All right. Well, see, yeah, but what I objected to was where he was coming from with it. Right, you

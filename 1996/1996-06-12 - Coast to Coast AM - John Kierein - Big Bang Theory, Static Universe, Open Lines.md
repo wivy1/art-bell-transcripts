@@ -893,7 +893,7 @@ Hi.
 Is it all right if I call and talk to you now, even though I called when your guest was on tonight?
 
 [01:45:23] Art Bell:  
-No, I would prefer that you don't, sir. We limit it to one call per night because there are so many people out there, and I appreciate your call back, but let's do it tomorrow. We have very liberal rules here, which allow you to call once per show, and that is generally better than you will find on other national talk shows, even significantly smaller than this one. You're on the air, Coast to Coast AM with Art Bell. Good morning.
+No, I would prefer that you don't, sir. We limit it to one call per night because there are so many people out there, and I appreciate your callback, but let's do it tomorrow. We have very liberal rules here, which allow you to call once per show, and that is generally better than you will find on other national talk shows, even significantly smaller than this one. You're on the air, Coast to Coast AM with Art Bell. Good morning.
 
 [01:45:57] Caller 16 (Doctor):  
 Hi, Art.

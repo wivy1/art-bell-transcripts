@@ -1428,7 +1428,7 @@ And we are seeing fragments suspended in midair on the photographs.
 Fragments suspended in air.
 
 [01:17:41] Richard C. Hoagland:  
-Geometric fragments of glass reflecting in the sun, with shadows and 3D structure and the associated rebar, the matrix, the dark, probably titanium iron matrix that held them together. The kind of have you ever seen close up photos of the Biosphere 2 in Arizona.
+Geometric fragments of glass reflecting in the sun, with shadows and 3D structure and the associated rebar, the matrix, the dark, probably titanium iron matrix that held them together. The kind of have you ever seen close-up photos of the Biosphere 2 in Arizona.
 
 [01:18:00] Art Bell:  
 Yes, I have. But wait a minute, there is no air on the moon, so suspended, but perhaps

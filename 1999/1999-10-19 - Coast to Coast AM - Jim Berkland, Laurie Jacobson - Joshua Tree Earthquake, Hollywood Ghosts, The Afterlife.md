@@ -1224,7 +1224,7 @@ Yeah, well, it would work for me.
 Yes, it would work for me too.
 
 [01:36:59] Art Bell:  
-I mean, you can imagine damage, but you can't imagine damage when you can actually go back to when the damage occurred and watch a camera that was had a close up look of where it should be occurring, and it's not caught by camera. The exact opposite, you know. This damage is actually in real life done. Tremendous. I mean, it would have taken one person probably an hour, you know, to climb this thing and to do all this damage. And the other camera was focused right on it and never saw a thing happen. That's kind of the opposite of what we were talking about a little while ago.
+I mean, you can imagine damage, but you can't imagine damage when you can actually go back to when the damage occurred and watch a camera that was had a close-up look of where it should be occurring, and it's not caught by camera. The exact opposite, you know. This damage is actually in real life done. Tremendous. I mean, it would have taken one person probably an hour, you know, to climb this thing and to do all this damage. And the other camera was focused right on it and never saw a thing happen. That's kind of the opposite of what we were talking about a little while ago.
 
 [01:37:32] Laurie Jacobson:  
 Yes, that is just wild. Well, the first time I “saw” a ghost, and I have quotes around the “saw”. It made something move in front of me, and there was nothing there, and it was just there was it was perfectly obvious that a ghost was in my presence.

@@ -270,7 +270,7 @@ Cut, Linda. You know, if I saw something like that on the border with the Soviet
 Yes, but as he said, they all knew that what they were looking at-a thousand feet on a side, five stories high-had nothing to do with terrestrial manufacture. And if you want to refresh your memory and go back and read the SOM1-01 training manual about the title is "Extraterrestrial Craft and Entity Retrievals." This training manual is not beating around the bush about MiGs. This is talking about extraterrestrial craft, and this is reprinted in Glimpses of Other Realities, Volume Two: High Strangeness. High strangeness, and it's in the context of all these other military voices that I have in the book. And it is available in most nationwide bookstores and at `Amazon.com` and `BarnesandNoble.com` on the internet. And I think that the SOM1-01 Training Manual is extremely important to study. I know that Stanton Friedman agrees with me, and Bob Ryan and several others. And if anyone listening has other military or intelligence information about the extraordinary triangle-type craft, I would really appreciate faxes or mail. I'll give both tonight because I think this is very important. These triangles are so mysterious, so strange, and seemingly so powerful.
 
 [00:28:35] Art Bell:  
-As you know, it was my wife's and my own close up sighting.
+As you know, it was my wife's and my own close-up sighting.
 
 [00:28:41] Linda Moulton Howe:  
 Well, yes. How does this one compare? Before I give out my fax and address, how does this description compare to what you and Ramona saw?

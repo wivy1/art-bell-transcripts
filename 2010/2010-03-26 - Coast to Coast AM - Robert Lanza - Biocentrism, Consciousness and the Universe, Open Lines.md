@@ -988,7 +988,7 @@ Don't forget, you can also go to the website `coasttocoastam.com`, and there you
 Well, let's just go straight back to the line, shall we? I think this would be the international line. Let me give it a try. You're on the air.
 
 [02:17:42] Caller 13 (Philip):  
-Hi. Hi, Art. My name is Philip. I'm calling from Montreal. We spoke 3 years ago. As a matter of fact, you approved my appearance on your show to reveal I'm an independent quantum gravity researcher, and you gave a go ahead for me to appear on your show. However, I had to postpone due to a cancer in the family. But if you'll allow me, I'd like to perhaps clarify a few things your guest was trying to say.
+Hi. Hi, Art. My name is Philip. I'm calling from Montreal. We spoke 3 years ago. As a matter of fact, you approved my appearance on your show to reveal I'm an independent quantum gravity researcher, and you gave a go-ahead for me to appear on your show. However, I had to postpone due to a cancer in the family. But if you'll allow me, I'd like to perhaps clarify a few things your guest was trying to say.
 
 [02:18:09] Art Bell:  
 Well, go ahead and try.

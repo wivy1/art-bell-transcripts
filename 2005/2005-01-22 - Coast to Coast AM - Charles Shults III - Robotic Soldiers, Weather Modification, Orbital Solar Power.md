@@ -590,7 +590,7 @@ If you pull hard enough, yeah, it will. It'll make them drop it. Yeah.
 Well, I know if somebody pulled on my tail, I'd go, "Oh!"
 
 [00:41:20] Caller 9:  
-Yeah, right, right. But anyway, the reason I call, I think you might suspect what it is. Okay, I'll carry the water and I'll say the thing. I'm sure lots of other people are thinking. During the run up to the election, the 2000 election, there were all kinds of rumors, and indeed, I'm almost positive that there was an allusion in one major magazine that I subscribed to. You know, very cryptic and vague to the stories of animal cruelty perpetrated by the man who is now our president. And I heard rumors. First, I heard rumors about his lifting up garbage can lids and throwing cats in with a lit firecracker, and then I heard that it was frogs.
+Yeah, right, right. But anyway, the reason I call, I think you might suspect what it is. Okay, I'll carry the water and I'll say the thing. I'm sure lots of other people are thinking. During the run-up to the election, the 2000 election, there were all kinds of rumors, and indeed, I'm almost positive that there was an allusion in one major magazine that I subscribed to. You know, very cryptic and vague to the stories of animal cruelty perpetrated by the man who is now our president. And I heard rumors. First, I heard rumors about his lifting up garbage can lids and throwing cats in with a lit firecracker, and then I heard that it was frogs.
 
 [00:42:07] Art Bell:  
 Yeah, I don't know if I believe it. I mean, well, you know, look. First of all,

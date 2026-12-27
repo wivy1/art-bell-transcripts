@@ -551,7 +551,7 @@ Oh yes,
 You know they act and you know frustratingly nice to each other instead of calling a spade, you know, so to speak. But anyway, they politely told them, hey, that's not what it says. Here's what it says, and they essentially you know give you the middle finger by ignoring it.
 
 [01:01:22] Art Bell:  
-Yeah, I'm familiar with how attorneys are in court. They fight like dogs, and then when they recess for lunch. They buy each other drinks, or you know, lunch or whatever. I've seen that a million times. I'm Art Bell. This is from an airline pilot named Greg. So, Zard has an airline pilot myself, flying the majority of my career in the New York area. Are there any other pilot reports? In other words, other pilots in the area while flying, witnessing the shoot down?
+Yeah, I'm familiar with how attorneys are in court. They fight like dogs, and then when they recess for lunch. They buy each other drinks, or you know, lunch or whatever. I've seen that a million times. I'm Art Bell. This is from an airline pilot named Greg. So, Zard has an airline pilot myself, flying the majority of my career in the New York area. Are there any other pilot reports? In other words, other pilots in the area while flying, witnessing the shootdown?
 
 [01:01:56] Jim Sanders:  
 Yeah, two National Guard pilots, Bauer and I can't remember the guy, Myers, Fritz Myers. They were both officers in the National Guard. One saw the backstop missile, and one saw the primary missile. They saw it. You know, those missiles converge on what was Flight 800, and they were so close to it, they had to back their helicopter up. I think it was Apache attack helicopter. Anyway, whatever it was a very sophisticated helicopter. They had to back it up to get out of the way of falling bodies.
@@ -617,7 +617,7 @@ Wow. One wonders how the Mossad at that point would have had any evidence at all
 Yeah, they. Yeah, Pierre Salinger said that he had satellite imagery from Mossad, and he also said that Mossad investigated the crash because there were a number of Israeli citizens on that plane. And as a general rule, I think this is fairly well known. But if it's not, then this is a disclosure too that when there are when there's an incident in which there are Israeli citizens involved. Mossad, at least in the past, always investigated that, and it investigated this, and it was their conclusion that the Navy shot down the plane.
 
 [01:06:10] Jim Sanders:  
-You know, in the alleged internet nonsense, the FBI said that he showed, you know, and that's what they used to discredit him. I took that internet alleged internet nonsense that I actually got from Aviation Week, and I called. It wasn't internet nonsense. These were guys from the FAA, and I can't remember one other organization within the federal government, and their phone numbers and names were right on it. I called them up and got the story from them, and I asked them, any anybody, you know, major media, you know, any of the bigs, call you up. Ah, nobody's calling me. You're the first person to call me up. What Pierre was showing you was internal stuff within the federal government about the shoot down of Flight 800.
+You know, in the alleged internet nonsense, the FBI said that he showed, you know, and that's what they used to discredit him. I took that internet alleged internet nonsense that I actually got from Aviation Week, and I called. It wasn't internet nonsense. These were guys from the FAA, and I can't remember one other organization within the federal government, and their phone numbers and names were right on it. I called them up and got the story from them, and I asked them, any anybody, you know, major media, you know, any of the bigs, call you up. Ah, nobody's calling me. You're the first person to call me up. What Pierre was showing you was internal stuff within the federal government about the shootdown of Flight 800.
 
 [01:06:57] Art Bell:  
 At any point in this horrid saga that you've described, that you went through, did you consider, or did you get an offer to drop it here and things might be okay? Or did
@@ -1484,7 +1484,7 @@ Well, some of my sources on the inside lay that off on Dr. Birky, Dr. Merritt Bi
 All right, gentlemen, we are officially out of time. So if you have anything final to say that you want to get across, say it quickly.
 
 [02:16:49] William Birnes:  
-Go ahead, Jim. Well, no. Basically, this is the story. This is the proof. The proof is on the website. We will have a book coming out. Read the book, but this is the story of the shoot down of Flight 800.
+Go ahead, Jim. Well, no. Basically, this is the story. This is the proof. The proof is on the website. We will have a book coming out. Read the book, but this is the story of the shootdown of Flight 800.
 
 [02:17:05] Art Bell:  
 All right. Well, I'm glad you were here to tell it, both of you.

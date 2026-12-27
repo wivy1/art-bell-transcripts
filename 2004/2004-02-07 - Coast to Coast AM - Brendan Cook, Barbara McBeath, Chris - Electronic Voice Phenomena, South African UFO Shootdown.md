@@ -737,7 +737,7 @@ So even though you're in this country. The reach of the South African government
 Yes, in such a way. I don't live in houses or anything like that. I live in. I'm on. I don't sleep in one place one night longer than I have.
 
 [00:40:47] Art Bell:  
-God. I suppose one of your life's biggest regrets now is the shoot down of that craft.
+God. I suppose one of your life's biggest regrets now is the shootdown of that craft.
 
 [00:40:54] Chris:  
 I think so because in many ways, if Bob Lazar, if I wish I could talk to him, you know, I think that the what I saw on television is unfair. I have also reasons to. I have a lot of other speakers I can talk about, but I don't think it would be a wise thing to do. But Bob Lazar, they're saying that Bob Lazar never was in Area 51, and how can it be when he explains the same thing which I know of? It doesn't, you know.

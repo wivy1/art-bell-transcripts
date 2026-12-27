@@ -1703,7 +1703,7 @@ The close-up is the one on the upper left. That is that region.
 Looks like buildings and stuff, doesn't it?
 
 [01:49:55] Richard C. Hoagland:  
-Yeah. And now, if you scan further down, I've now got close ups of the close up. And look at the geometry, and look at the octagons and the little slanted.
+Yeah. And now, if you scan further down, I've now got close-ups of the close-up. And look at the geometry, and look at the octagons and the little slanted.
 
 [01:50:06] Art Bell:  
 Yeah.

@@ -1523,7 +1523,7 @@ Unless the bad-
 says we're going to go back now and analyze this, he's whistling up whatever because there's nothing to analyze.
 
 [01:58:26] Caller 3 (Bill):  
-What do you think of the possibility that MPO, the polar lander, flew over Cydonia, got real close-up pictures of the fort, et cetera, et cetera. Landed relatively near Cydonia, sent back the signal via Mars Climate Orbiter, and the bad guys got real super duper close ups of the fort and everything.
+What do you think of the possibility that MPO, the polar lander, flew over Cydonia, got real close-up pictures of the fort, et cetera, et cetera. Landed relatively near Cydonia, sent back the signal via Mars Climate Orbiter, and the bad guys got real super duper close-ups of the fort and everything.
 
 [01:58:42] Richard C. Hoagland:  
 Technically, it is feasible. Whether it happened, I mean, I have no way of knowing. But technically, what you are describing could have been done.

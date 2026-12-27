@@ -1604,7 +1604,7 @@ Because as if it was anybody in the Jewish part of Israel, they wouldn't have re
 Well, here's what I was looking for during the interview. I asked him, "Do you have got anything to sell?" Remember, I asked him that.
 
 [02:08:50] Caller 10:  
-Uh-huh. And I took that he was trying to wait for you to give him the go ahead.
+Uh-huh. And I took that he was trying to wait for you to give him the go-ahead.
 
 [02:08:53] Art Bell:  
 I did.
@@ -1613,7 +1613,7 @@ I did.
 Not really.
 
 [02:08:55] Art Bell:  
-Yeah, I did. I seemed more. How much more of a go ahead do you need? Then do you have anything to sell?
+Yeah, I did. I seemed more. How much more of a go-ahead do you need? Then do you have anything to sell?
 
 [02:09:03] Caller 10:  
 It sounded more like a question, but the thing is, is that you know when people say that.

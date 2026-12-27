@@ -1571,7 +1571,7 @@ It was slowly going over Lake Michigan, of which I live approximately three bloc
 A lot of sightings in that area.
 
 [01:53:46] Caller 23:  
-Yes, and what was very interesting that there was this sudden feeling that I should take consciousness of this, forget about the telescope, and I followed it with my eyes. I got this intense feeling to hop in my car, drive the three blocks to the lake. When I got and where I live, there's a bluff. There's a you know what I mean. There's a drop off, a bluff there that goes down to the lake bed down below.
+Yes, and what was very interesting that there was this sudden feeling that I should take consciousness of this, forget about the telescope, and I followed it with my eyes. I got this intense feeling to hop in my car, drive the three blocks to the lake. When I got and where I live, there's a bluff. There's a you know what I mean. There's a drop-off, a bluff there that goes down to the lake bed down below.
 
 [01:54:23] Art Bell:  
 Right.

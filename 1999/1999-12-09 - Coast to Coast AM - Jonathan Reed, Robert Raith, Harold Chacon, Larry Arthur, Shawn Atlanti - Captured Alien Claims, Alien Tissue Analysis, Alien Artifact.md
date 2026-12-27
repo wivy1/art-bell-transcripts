@@ -1351,7 +1351,7 @@ No, he hasn't. And that's the problem. A lot of people haven't seen the evidence
 I know.
 
 [01:52:05] Shawn Atlanti:  
-And everything. And now you're having a lot of this analyzed, the photos and everything. And like I said, I saw the photos of the obelisk. Also, I saw side angles and close ups to that it's not a prop or anything.
+And everything. And now you're having a lot of this analyzed, the photos and everything. And like I said, I saw the photos of the obelisk. Also, I saw side angles and close-ups to that it's not a prop or anything.
 
 [01:52:17] Art Bell:  
 No.
@@ -2247,7 +2247,7 @@ Both of it took over.
 You did that. Is that when you took the samples? By the way.
 
 [02:44:28] Jonathan Reed:  
-No, the samples were done later when Gary and I did an examination. We removed the body from the freezer. We unwrapped it in the garage on a large table, and we did the close up examination.
+No, the samples were done later when Gary and I did an examination. We removed the body from the freezer. We unwrapped it in the garage on a large table, and we did the close-up examination.
 
 [02:44:40] Art Bell:  
 Okay, and that's when the samples were taken.

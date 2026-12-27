@@ -1012,7 +1012,7 @@ Yes, yes, we have. We had several of our board members who were specifically foc
 Any conclusions?
 
 [02:14:37] Colm Kelleher:  
-Beyond the obvious in terms of that there it is be it is not just simply a hallucination that has been looked at. We don't have any conclusions about near-death experiences. In other words, we have no tie in to the UFO phenomenon, either.
+Beyond the obvious in terms of that there it is be it is not just simply a hallucination that has been looked at. We don't have any conclusions about near-death experiences. In other words, we have no tie-in to the UFO phenomenon, either.
 
 [02:15:01] Art Bell:  
 Okay.

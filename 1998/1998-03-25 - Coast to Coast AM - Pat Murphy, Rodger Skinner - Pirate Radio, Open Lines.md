@@ -845,7 +845,7 @@ I know, but try going inside a metal concrete building in San Diego, and you're 
 No, you got a point there. There has to be some kind of improvement there, but there's some.
 
 [00:39:54] Art Bell:  
-So no, it's a trade off. Look, AM is wonderful. I love it. There's nothing like a 50,000 watt clear just screaming out across the country, and beyond. But then there's also a place for FM. They're both fun.
+So no, it's a trade-off. Look, AM is wonderful. I love it. There's nothing like a 50,000 watt clear just screaming out across the country, and beyond. But then there's also a place for FM. They're both fun.
 
 [00:40:05] Caller 5 (Hurricane Frank):  
 Yeah, and one other thing, I just want to say. I remember listening to you when I used to live up in Sacramento. Talk 650 KSTE. There was a morning disc jockey show. I mean, talk show that you were on.

@@ -435,13 +435,13 @@ There's been an earthquake storm going on there since 2001, and there's been six
 Okay, doctor, we've got a worldwide audience, so I've got a couple of questions for you that just came in on the computer. I get these things as we go on with the show. Richard in Japan asks, "Art, question for your guest. I live in Yokohama, and there are some small earthquakes and volcanic activity happening right now, right here. Could Mount Fuji erupt again?"
 
 [00:35:06] John Dvorak:  
-Well, Mount Fuji will certainly erupt again, but what you're seeing now is not an indication of a run up to an eruption of Fuji.
+Well, Mount Fuji will certainly erupt again, but what you're seeing now is not an indication of a run-up to an eruption of Fuji.
 
 [00:35:17] Art Bell:  
 Comforted.
 
 [00:35:18] John Dvorak:  
-Mount Fuji was very active until 1707, and so that's now been over 300 years that it's been quiet. But it will erupt again. But what this listener is feeling and seeing is not a run up to an eruption.
+Mount Fuji was very active until 1707, and so that's now been over 300 years that it's been quiet. But it will erupt again. But what this listener is feeling and seeing is not a run-up to an eruption.
 
 [00:35:37] Art Bell:  
 Just a small flurry of quakes there in Yokohama.

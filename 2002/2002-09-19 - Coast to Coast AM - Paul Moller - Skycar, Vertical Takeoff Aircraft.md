@@ -1154,7 +1154,7 @@ The hydrogen has been used in the rotary engine by Mazda, and it has been used e
 Right.
 
 [01:57:24] Paul Moller:  
-So it's a trade off issue. I think it's something that's probably at least 10 years away, as I think the fuel cell is for automobiles.
+So it's a trade-off issue. I think it's something that's probably at least 10 years away, as I think the fuel cell is for automobiles.
 
 [01:57:33] Art Bell:  
 About 10 years.
@@ -1526,7 +1526,7 @@ They just might be away from home for a while. Now, Joshua in Fort Lauderdale as
 Yeah, that would all be programmed ahead of time. Any since it's a 900-mile trip, if you were coding in a number that was more than a the 900-mile range, it would automatically land at some point and be refueled along the line. That would not be difficult to add to the system. The system is pretty intelligent because it is a digital system with a lot of programming powers. So you could pretty much ask it to do almost anything, and it would be capable of doing it.
 
 [02:26:46] Art Bell:  
-All right, we all we've come a little ways with regard to service of automobiles. I mean, it used to be that you had to have a tune up pretty quick. I mean, a few thousand miles you had to have a tune up. Now I think you can go like a lot of cars, 100,000 miles before you even get a tune-up. What would the service, what kind of service would be mandatory with these engines, as you now know about it, as you think it will be commercially? What would service be like?
+All right, we all we've come a little ways with regard to service of automobiles. I mean, it used to be that you had to have a tune-up pretty quick. I mean, a few thousand miles you had to have a tune-up. Now I think you can go like a lot of cars, 100,000 miles before you even get a tune-up. What would the service, what kind of service would be mandatory with these engines, as you now know about it, as you think it will be commercially? What would service be like?
 
 [02:27:18] Paul Moller:  
 Well, we will do what's called monitored maintenance, in the sense that you have on board a lot of vibration sensors, oil contamination sensors, fuel contamination sensors. So you have a lot of onboard monitoring, even as we have it now. The maintenance will be. We don't know, of course, the total length of time because we haven't had enough experience. But we know it's something in excess of a couple thousand hours, it appears from our tests that the engine has the capability of running well over 10,000 hours, which, of course, at, you know, 300 miles an hour is 3 million miles.

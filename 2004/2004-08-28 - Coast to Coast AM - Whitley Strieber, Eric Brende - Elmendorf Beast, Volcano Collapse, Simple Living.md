@@ -148,7 +148,7 @@ Well, the problem is this jaw. The biologists who have looked at that jaw, looki
 Right.
 
 [00:14:49] Whitley Strieber:  
-You see a blow up of the skull itself, and you look at those canines. The thing is that this is not. It's not really well formed. It's not a deformity, because if it was a deformity, it would be a repeat of some other part of the animal.
+You see a blowup of the skull itself, and you look at those canines. The thing is that this is not. It's not really well formed. It's not a deformity, because if it was a deformity, it would be a repeat of some other part of the animal.
 
 [00:15:04] Art Bell:  
 Right,

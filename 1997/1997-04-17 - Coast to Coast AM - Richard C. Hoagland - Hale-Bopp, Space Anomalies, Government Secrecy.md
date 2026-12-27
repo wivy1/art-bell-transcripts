@@ -839,7 +839,7 @@ Exactly. No. Yeah. And now, if it's a rocket and it has its own propulsion syste
 Well, stopping is truly impossible.
 
 [01:29:59] Richard C. Hoagland:  
-Absolutely. Then it changes direction and drifts off the Earth again, back into space, as a kind of a twirling dosey do around a series of other objects that have appeared, you know, both from the Earth and from up in space. And all the while, the astronaut or whoever's controlling the camera is trying to keep these things in the field of view and zooming in and trying to get close ups and zooming back.
+Absolutely. Then it changes direction and drifts off the Earth again, back into space, as a kind of a twirling dosey do around a series of other objects that have appeared, you know, both from the Earth and from up in space. And all the while, the astronaut or whoever's controlling the camera is trying to keep these things in the field of view and zooming in and trying to get close-ups and zooming back.
 
 [01:30:22] Art Bell:  
 Richard, I've got a couple of questions. The original mission where we saw these anomalous objects was that STS-48?

@@ -2108,10 +2108,10 @@ We, we might be outnumbered.
 Might be a better idea to see if everybody prayed for the devil at the same time. That would be more interesting, I think.
 
 [04:03:32] Caller 7 (John):  
-Do you think there's any tie in with the UFOs, real quick? And I'll hang up, let you answer, with the devil.
+Do you think there's any tie-in with the UFOs, real quick? And I'll hang up, let you answer, with the devil.
 
 [04:03:37] Edward A. Dames:  
-Yes, I do. I think that some of the UFOs that we see are actually what I call and have for many years transcendental technologies, and there is a little bit of a tie in, yes.
+Yes, I do. I think that some of the UFOs that we see are actually what I call and have for many years transcendental technologies, and there is a little bit of a tie-in, yes.
 
 [04:03:53] Art Bell:  
 Demonic?

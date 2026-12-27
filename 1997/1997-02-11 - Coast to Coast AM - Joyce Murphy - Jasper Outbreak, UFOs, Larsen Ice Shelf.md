@@ -3617,7 +3617,7 @@ Yeah, but I mean, what are you basing it on?
 Just because of the news lately about how these fighter aircraft are coming out of nowhere and brushing against, you know.
 
 [03:01:43] Art Bell:  
-Yeah, but what does that have to do with the shoot down of a civilian plane?
+Yeah, but what does that have to do with the shootdown of a civilian plane?
 
 [03:01:48] Caller 42 (Italian Stallion):  
 Well, I believe there's a lot of gung-ho fighter pilots out there that just coming up, you know, against some of these passenger airlines. I really think that you know that shouldn't happen at all.

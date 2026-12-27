@@ -2439,7 +2439,7 @@ Oh, hi, Art. It's Josie from Richmond, and I can't hear you at all anymore on th
 I don't know. How do you do that? I mean, isn't there this little Constitution thing that is supposed to get in the way of that sort of thing? Well,
 
 [03:19:35] Caller 42 (Josie):  
-I think maybe that might be something worth investigating as to whether this is a bona fide statute that is something that gives somebody a go ahead to be able to do this sort of a thing. Well, it's very mind boggling.
+I think maybe that might be something worth investigating as to whether this is a bona fide statute that is something that gives somebody a go-ahead to be able to do this sort of a thing. Well, it's very mind boggling.
 
 [03:19:49] Art Bell:  
 Yeah, it's fifty USC S fifteen twenty.

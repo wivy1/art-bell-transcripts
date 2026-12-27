@@ -1621,7 +1621,7 @@ Oh, okay. And I will. You know, getting other voices to verify this is very, ver
 I agree.
 
 [02:16:16] Art Bell:  
-I really thank you for coming on. I'm sorry there was a mix up in trying to get your number, but trust me, I appreciate your coming on the air. I truly do.
+I really thank you for coming on. I'm sorry there was a mix-up in trying to get your number, but trust me, I appreciate your coming on the air. I truly do.
 
 [02:16:25] Robert Raith:  
 Oh, that's no problem.

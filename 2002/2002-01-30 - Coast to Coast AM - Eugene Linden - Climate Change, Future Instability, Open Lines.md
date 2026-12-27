@@ -1537,7 +1537,7 @@ And the animals were still. I mean, it's likely as not that AIDS originally orig
 Right. Or whatever, but transferred to humans.
 
 [02:13:20] Eugene Linden:  
-Yeah, eaten is the most likely case because chimp is a it's called bush meat in Africa and it's hunted for that. In any event, I think that you know there's always a trade off between security and risk and values. But values mean nothing unless they involve some sacrifice in humans. We can't really say we value sentient creatures except when it's important for us to use them. You either have these values or you don't. So, I do think that there's some lines. There's a lot of hazy lines, and I'm well aware of that. But there's some lines you don't cross. I have a bit of a problem with the dolphin swim programs. I don't have any problem with the wild dolphin swim programs, where it's purely voluntary on both parts.
+Yeah, eaten is the most likely case because chimp is a it's called bush meat in Africa and it's hunted for that. In any event, I think that you know there's always a trade-off between security and risk and values. But values mean nothing unless they involve some sacrifice in humans. We can't really say we value sentient creatures except when it's important for us to use them. You either have these values or you don't. So, I do think that there's some lines. There's a lot of hazy lines, and I'm well aware of that. But there's some lines you don't cross. I have a bit of a problem with the dolphin swim programs. I don't have any problem with the wild dolphin swim programs, where it's purely voluntary on both parts.
 
 [02:14:10] Art Bell:  
 Right.

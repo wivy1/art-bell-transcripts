@@ -1796,7 +1796,7 @@ Yes,
 Ken Swartz there in Denver is a scientist who's got a strong biology background who really keyed us on some really unique aspects, possibly on the evolution of rods and where they came from. So it's not to say that you know we haven't gotten some good hits and great feedback from real professional scientists. But as far as it being a subject material that's acceptable, it's not anywhere close.
 
 [01:54:10] Art Bell:  
-I don't. I don't see how that can be. I'm sitting here watching the video again of the man falling and the rod going by, and then the rod a close up of the rod going from the sunlight into a shadow. That's absolutely it's just incontrovertible.
+I don't. I don't see how that can be. I'm sitting here watching the video again of the man falling and the rod going by, and then the rod a close-up of the rod going from the sunlight into a shadow. That's absolutely it's just incontrovertible.
 
 [01:54:29] James A. Peters:  
 Yeah, I agree with you. And I even showed it to the entomologists that I was working with. You know, these are guys who have master's degrees and PhDs in studying you know insects, basically, or arthropods, which is more the correct term. But they would look at it and scratch their head at it. You know. But they're so involved in what they're doing. I mean, they-they unless they just had a personal interest in it, something they would want to do on the side, they would be able to do it. But they would never be able to officially sanction the results or their comments on it.

@@ -1175,7 +1175,7 @@ No, I. You know, I'm usually either on radio or asleep at night, so couldn't aff
 Mark, did you see the Air Force news conference trying to the latest explanation for Roswell? You know the dummies and all the stuff they draw.
 
 [02:17:52] Mark Fuhrman:  
-Oh yeah, that stand up comedy act they had. Yeah, yeah, yeah. You know, and that shows you how threatened they are by the heightened interest of this, and I'll give you my slant on this. If they were working with experimental aircraft, okay, that's 1947. We came out with a stealth fighter. We only worked on that for about eight years, and we came out with that. What could they possibly have in 1947 they were working on that they don't want to disclose after they disclose the stealth fighter?
+Oh yeah, that stand-up comedy act they had. Yeah, yeah, yeah. You know, and that shows you how threatened they are by the heightened interest of this, and I'll give you my slant on this. If they were working with experimental aircraft, okay, that's 1947. We came out with a stealth fighter. We only worked on that for about eight years, and we came out with that. What could they possibly have in 1947 they were working on that they don't want to disclose after they disclose the stealth fighter?
 
 [02:18:22] Art Bell:  
 Yeah, beats me.

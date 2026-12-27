@@ -517,7 +517,7 @@ But mostly, we have been talking. Oh, and about the card. The card, the Clinton 
 
 And the show on angels has received all kinds of comment. I saw it on NBC. I hope you did. It was called Angels, the mysterious messengers, and it documented all the way from World War One right on through today, times when people have been visited by angels. Certainly on the battlefield, in hospital rooms, at accident scenes, to the dying, all kinds of incidents in which angels have intervened. Do you believe it, or do you think it is the trick of a mind faced with a mortal situation, imminently mortal? I don't know. You tell me.
 
-All right. So that's kind of a catch up on what we've been talking about. Back to the lines on the wild card line. You're on the air. Good morning.
+All right. So that's kind of a catch-up on what we've been talking about. Back to the lines on the wild card line. You're on the air. Good morning.
 
 [00:46:13] Caller 6:  
 Good morning, Art. I'm calling from Bakersfield.

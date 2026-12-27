@@ -329,7 +329,7 @@ Well, you are now one of the majority of Americans,
 And it feels good, though.
 
 [00:36:11] Art Bell:  
-Well, listen, thank you very much, and take care. Oh, most Americans now have seen a UFO. I don't know what percentage of that majority would say that they have seen something from elsewhere. Remember, a UFO is simply an unidentified flying object. So, unless you have a close up view of it, you're unlikely to characterize it as coming from somewhere else. And yet, most of the American people, the majority, think that life is going, that does exist elsewhere. West of the Rockies, you're on the air. Hello. Now, don't on that button. West of the Rockies, now you're on the air. Hello.
+Well, listen, thank you very much, and take care. Oh, most Americans now have seen a UFO. I don't know what percentage of that majority would say that they have seen something from elsewhere. Remember, a UFO is simply an unidentified flying object. So, unless you have a close-up view of it, you're unlikely to characterize it as coming from somewhere else. And yet, most of the American people, the majority, think that life is going, that does exist elsewhere. West of the Rockies, you're on the air. Hello. Now, don't on that button. West of the Rockies, now you're on the air. Hello.
 
 [00:36:53] Caller 4 (Ruth):  
 This is Ruth from Orange, California.

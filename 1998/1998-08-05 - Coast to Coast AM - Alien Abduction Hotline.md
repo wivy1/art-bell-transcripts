@@ -1825,7 +1825,7 @@ I called the cops. A forensic unit came.
 In other words, they probably were going to treat this as a breaking and entering.
 
 [02:22:31] Caller 18:  
-That's right. Okay. They were looking for fingerprints, any physical evidence. Right. Up to that point, I still was treating it as a break in. Yes. I was under the impression that something had occurred, and then after the police had left, some memories came back into my mind that I remembered that there was somebody in the room that night. And then I, it was almost like playing back a tape or whatever. And I could remember almost everything that they had asked me. A lot of the things like who I was, what my name was, and things like that. But it was dark, you know, and I, you know, I was in the middle of sleeping. So I think anybody who's woken up at that time of the morning is going to have a problem with that.
+That's right. Okay. They were looking for fingerprints, any physical evidence. Right. Up to that point, I still was treating it as a break-in. Yes. I was under the impression that something had occurred, and then after the police had left, some memories came back into my mind that I remembered that there was somebody in the room that night. And then I, it was almost like playing back a tape or whatever. And I could remember almost everything that they had asked me. A lot of the things like who I was, what my name was, and things like that. But it was dark, you know, and I, you know, I was in the middle of sleeping. So I think anybody who's woken up at that time of the morning is going to have a problem with that.
 
 [02:23:27] Art Bell:  
 So you're pretty well convinced you were abducted.

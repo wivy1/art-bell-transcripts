@@ -2276,7 +2276,7 @@ Is that right?
 Yes.
 
 [02:07:40] Art Bell:  
-Now that that alone will generate a reason for people to come back in the next hour. You two hold on. I don't even know about this one myself. That there was more opposition from Buddhists than there was the Christians. I'm really going to have to try and understand that one. Anyway, we've got a good group together to do that. Mike Heiser and of course Richard C. Hoagland. We're talking about God, man, and ET, which is also going to be the subject of their big get together, which they'll tell you more about from the high desert in the middle of the night. This is Coast to Coast AM.
+Now that that alone will generate a reason for people to come back in the next hour. You two hold on. I don't even know about this one myself. That there was more opposition from Buddhists than there was the Christians. I'm really going to have to try and understand that one. Anyway, we've got a good group together to do that. Mike Heiser and of course Richard C. Hoagland. We're talking about God, man, and ET, which is also going to be the subject of their big get-together, which they'll tell you more about from the high desert in the middle of the night. This is Coast to Coast AM.
 
 [02:09:34] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -2746,7 +2746,7 @@ Yeah, but Earth is an ill-defined term.
 And Genesis says that God created everything in the heavenly host. I mean, you have to realize, Art. Again, this is not a road that theology has not been down. The laity doesn't realize that because the laity, quite frankly, is complacent, and the negative way of saying that is they're smug. They're theologically smug, and I, I just think that if this is reality, and again I'm not omniscient. I don't know if Richard's right. I, I look at his what he's doing as a credible attempt to try to establish this. You know, and I'm not going to compare him to people I don't think are credible that you know I've dealt with before, but this is not a road that theology has not been down. And if he's right, this is part of general revelation. It's part of the creation. It's part of what God did, and we need to understand it.
 
 [02:38:54] Richard C. Hoagland:  
-You want to hear something really freaky, gentlemen? When Mike and I planned this, you know, and discussed it, and he finally got the go ahead from the university. I had no idea that the lead story in this month's Atlantic Monthly, which is a main mainstream publication,
+You want to hear something really freaky, gentlemen? When Mike and I planned this, you know, and discussed it, and he finally got the go-ahead from the university. I had no idea that the lead story in this month's Atlantic Monthly, which is a main mainstream publication,
 
 [02:39:11] Art Bell:  
 Indeed,

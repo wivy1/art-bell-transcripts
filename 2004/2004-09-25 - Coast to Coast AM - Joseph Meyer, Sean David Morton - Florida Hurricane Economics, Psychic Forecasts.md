@@ -2032,7 +2032,7 @@ With regard to the future,
 So your prediction then for the stock market, Sean?
 
 [02:47:55] Sean David Morton:  
-The biggest thing is that the markets. I had always thought that the markets this next year that we would see a huge run up in the markets that you would see the price of oil drop. You're going to see Bush completely revamp the tax code, which I think is also going to you know send the markets way up.
+The biggest thing is that the markets. I had always thought that the markets this next year that we would see a huge run-up in the markets that you would see the price of oil drop. You're going to see Bush completely revamp the tax code, which I think is also going to you know send the markets way up.
 
 [02:48:11] Art Bell:  
 Yes.

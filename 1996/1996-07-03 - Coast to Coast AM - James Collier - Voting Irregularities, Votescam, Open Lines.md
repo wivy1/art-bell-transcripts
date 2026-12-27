@@ -158,7 +158,7 @@ Ah, well. Usually, I don't tell this part over the air because it's a cliffhange
 Well, yeah, but when you're making this serious a charge,
 
 [00:14:13] James Collier:  
-Right? But I'm going to do it on your show for the first time because of who you are. So what happened was is we started. They wouldn't give us documents, and we ended up stealing documents out of the courthouse. Mainly the canvass sheets. Now how they voted then was on lever style machines. It wasn't computer. It was a stand up machine where you go in and pull the curtain and you flip a lever.
+Right? But I'm going to do it on your show for the first time because of who you are. So what happened was is we started. They wouldn't give us documents, and we ended up stealing documents out of the courthouse. Mainly the canvass sheets. Now how they voted then was on lever style machines. It wasn't computer. It was a stand-up machine where you go in and pull the curtain and you flip a lever.
 
 [00:14:38] Art Bell:  
 Right.
