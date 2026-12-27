@@ -944,7 +944,7 @@ I'm curious. Are you really allowed to do that? I mean,
 If it's your creek and your property, you can.
 
 [01:19:27] Art Bell:  
-You can.
+You can. You can dam it up.
 
 [01:19:28] Matthew Stein:  
 You can't go out and dam a big river on your property, but if you've got a little creek, then there's no one to stop you or cause you any problems from making a small dam, a little pipeline and running the micro hydro turbine.
@@ -2312,7 +2312,7 @@ I couldn't believe that. I was astounded to hear that because all these years I 
 I am curious. You obviously sound like an aficionado. So if you can no longer eat any beef, if it were to get to that point in the U.S. where we could not eat any beef, what would you do?
 
 [02:30:41] Caller 17 (Steve):  
-I would be just as depressed as my life would be over, just as you say. I love beef. I mean, I don't know what I do. I like almost all kinds of beef, and I just like barbecuing. And it would just be devastating to me not to be able to, you know, get out there and cook a nice big porterhouse with some buttery friends.
+I would be just as depressed as my life would be over, just as you say. I love beef. I mean, I don't know what I do. I like almost all kinds of beef, and I just like barbecuing. And it would just be devastating to me not to be able to, you know, get out there and cook a nice big porterhouse with some butterfly shrimp.
 
 [02:31:01] Art Bell:  
 It would literally destroy the quality of life in America.

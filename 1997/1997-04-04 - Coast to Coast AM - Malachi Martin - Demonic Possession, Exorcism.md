@@ -1811,16 +1811,40 @@ I read it. I can't break my oath in that matter, but it is not pleasant reading 
 Does this involve a chastisement?
 
 [02:36:39] Malachi Martin:  
-Yes, several.
+Yes, several. Several.
 
 [02:36:43] Art Bell:  
-Several. All right, there. I'm not going to name the specific instance, Father. Yes. But you and I once talked of something that you said must not be spoken of. That's right. And you just now referred to another thing that must not be spoken of. Are there many things, secrets, or things that you know of the type you and I talked about and others that just simply may not be discussed?
+All right, there. I'm not going to name the specific instance, Father.
+
+[02:36:49] Malachi Martin:  
+Yes.
+
+[02:36:49] Art Bell:  
+But you and I once talked of something that you said must not be spoken of.
+
+[02:36:56] Malachi Martin:  
+That's right.
+
+[02:36:56] Art Bell:  
+And you just now referred to another thing that must not be spoken of. Are there many things, secrets, or things that you know of the type you and I talked about and others that just simply may not be discussed?
 
 [02:37:11] Malachi Martin:  
 That's right. There are not a plethora, not a multitude, but certain things. You can make a list of them.
 
 [02:37:19] Art Bell:  
-All right, we'll leave it right there, and the audience can read where they want to in that one. East of the Rockies, you're on the air with Father Malachi Martin. Hello.
+All right, we'll leave it right there, and the audience
+
+[02:37:20] Malachi Martin:  
+Yeah.
+
+[02:37:21] Art Bell:  
+Can read where they want to
+
+[02:37:22] Malachi Martin:  
+Yeah.
+
+[02:37:22] Art Bell:  
+In that one. East of the Rockies, you're on the air with Father Malachi Martin. Hello.
 
 [02:37:26] Caller 6:  
 Hello, Mr. Bell. Father Martin.
