@@ -2030,13 +2030,19 @@ Hi. First of all, I just want to say, Father Martin, I just you are very much a 
 Thank you, ma'am, very much.
 
 [02:19:01] Caller 13:  
-Oh well, you're very welcome. My God, I just have a question about Satan worship.
+Really is. Oh well, you're very welcome. My God, I just have a question about Satan worship.
 
 [02:19:07] Malachi Martin:  
 Yes.
 
 [02:19:09] Caller 13:  
-Well, this might sound kind personal for me, but I think it might apply to a lot of other people out there that might be listening. Yeah. Yeah. About six years ago, my sister and I started having memories of things that had happened to us when we were small children.
+Well, this might sound kind of personal for me, but I think it might apply to a lot of other people out there that might be listening.
+
+[02:19:18] Malachi Martin:  
+Yes. Yes.
+
+[02:19:20] Caller 13:  
+About six years ago, my sister and I started having memories of things that had happened to us when we were small children.
 
 [02:19:28] Malachi Martin:  
 Mm-hmm.
@@ -2048,16 +2054,34 @@ We remembered going out in the desert. My parents took us there.
 Yes.
 
 [02:19:33] Caller 13:  
-And it was out in the Mojave. Wow. And there was like a ceremony with this leader, and I don't remember too much because I don't let myself remember.
+And it was out in the Mojave.
+
+[02:19:35] Malachi Martin:  
+Uh-huh.
+
+[02:19:35] Caller 13:  
+And there was like a ceremony with this leader, and I don't remember too much because I don't let myself remember.
 
 [02:19:43] Malachi Martin:  
-Oh. But yes. What age were you?
+Uh-huh.
+
+[02:19:43] Caller 13:  
+But-
+
+[02:19:44] Malachi Martin:  
+Yes. What age were you?
 
 [02:19:45] Caller 13:  
 I was eight. So and she was probably six.
 
 [02:19:50] Malachi Martin:  
-Was there the use of fire?
+Was there-
+
+[02:19:51] Art Bell:  
+Mm.
+
+[02:19:51] Malachi Martin:  
+The use of fire?
 
 [02:19:53] Caller 13:  
 Yeah.
@@ -2078,7 +2102,13 @@ Now that you bring it up, yeah.
 Yes, and was there any use of bones?
 
 [02:20:04] Caller 13:  
-Oh, I don't remember that. No. Uh huh. Uh huh. But we both remember specific details exactly. You know, both of us remember the same thing: remember a baby being killed,
+Oh, I don't remember that. No.
+
+[02:20:06] Malachi Martin:  
+Uh huh. Uh huh.
+
+[02:20:07] Caller 13:  
+But we both remember specific details exactly. You know, both of us remember the same thing: remember a baby being killed,
 
 [02:20:16] Malachi Martin:  
 Yeah,

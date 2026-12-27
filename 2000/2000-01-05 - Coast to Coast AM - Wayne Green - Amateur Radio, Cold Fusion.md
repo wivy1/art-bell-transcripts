@@ -2303,7 +2303,13 @@ Oh yeah.
 What we want to do is with this experimenters group, we're going to build these experiments and test them, and we want to put together a newsletter and sell it.
 
 [02:15:37] Wayne Green:  
-Well, of course, my recommendation on that is to buy a used, and it doesn't hardly make any difference how old it is. A used Macintosh, and get PageMaker, and you're in business. Okay. And a used laser printer. My golly, I've got a laser printer here that's 10 years old and it's still going.
+Well, of course, my recommendation on that is to buy a used, and it doesn't hardly make any difference how old it is. A used Macintosh, and get PageMaker, and you're in business.
+
+[02:15:49] Caller 11 (Chris):  
+Okay.
+
+[02:15:49] Wayne Green:  
+And a used laser printer. My golly, I've got a laser printer here that's 10 years old and it's still going.
 
 [02:15:56] Caller 11 (Chris):  
 Yeah, those things are beasts.
@@ -2312,19 +2318,34 @@ Yeah, those things are beasts.
 I think you can buy these for $200 or $300 used.
 
 [02:16:01] Caller 11 (Chris):  
-And what was the third book? You have the Secret Guide to Wealth. We have
+And what was the third book? You have the Secret Guide to Wealth.
+
+[02:16:04] Wayne Green:  
+I have the Secret Guide to Health.
+
+[02:16:06] Caller 11 (Chris):  
+Yeah.
 
 [02:16:06] Wayne Green:  
-The Secret Guide to Health. Yeah. The Secret Guide to Wealth. Yep. And the Secret Guide to Wisdom.
+The Secret Guide to Wealth.
+
+[02:16:08] Caller 11 (Chris):  
+Yep.
+
+[02:16:08] Wayne Green:  
+And the Secret Guide to Wisdom.
 
 [02:16:10] Caller 11 (Chris):  
-Okay. And those are each $5.
+Okay. And those are each $5?
+
+[02:16:12] Wayne Green:  
+Yep.
 
 [02:16:12] Art Bell:  
-Yep. All right, and also there is a free. I think there's a free list that you can get, or at least there was. Or have you? Yep.
+All right, and also there is a free. I think there's a free list that you can get, or at least there was. Or have you?
 
 [02:16:18] Wayne Green:  
-There's a free. I have a- well, I have the catalog which lists everything that I have, and that's also available on my website.
+Yep. There's a free. I have a- well, I have the catalog which lists everything that I have, and that's also available on my website.
 
 [02:16:27] Art Bell:  
 All right, but not everybody has a computer yet. So, how do they get the free list, Wayne?

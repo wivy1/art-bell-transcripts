@@ -680,7 +680,7 @@ Keep flying. Thank you. Indeed. First-time caller line. You're on the air with t
 El Paso. Hi, Art Bell.
 
 [00:43:06] Art Bell:  
-Hi.
+El Paso. Hi.
 
 [00:43:07] Caller 11:  
 We love your show.
@@ -689,7 +689,7 @@ We love your show.
 Thank you.
 
 [00:43:08] Caller 11:  
-I want to ask a question from the MacGregors. This is for my husband. He had this dream when he was young, and he's up in the sky, like it's all you know white. I figure it's the sky. I don't know, but he said that he senses two presences on each side of him. And that one is pointing down, and my husband's looking through the a mirror. I mean, a window, and through the window he's looking down at water, and they're trying to explain something to him and tell him about something, but he doesn't know what it is.
+I want to ask a question from the MacGregors. This is for my husband. He had this dream when he was young, and he's up in the sky, like it's all you know white. I figure it's the sky. I don't know, but he said that he senses two presences on each side of him. And that one is pointing down, and my husband's looking through a mirror. I mean, a window, and through the window he's looking down at water, and they're trying to explain something to him and tell him about something, but he doesn't know what it is.
 
 [00:43:47] Trish MacGregor:  
 Let me just mention, there was a psychiatrist named Judith Orloff. I think I mentioned her book before, called Second Sight.
@@ -698,13 +698,28 @@ Let me just mention, there was a psychiatrist named Judith Orloff. I think I men
 Uh huh.
 
 [00:43:54] Trish MacGregor:  
-And she talks in there about a dream that she actually recovered through regression. Uh huh. And in the dream, she her she was in utero. Her mother was five months pregnant with her and was going to have surgery for fibroid tumors. Uh huh. And while the surgery was going on, she, as a fetus, saw herself going to a farmhouse, and out in front of that farmhouse was a blonde woman, her husband, and two teenage sons. And she felt very strongly that this was her actual family, and that this family, she said, was with her throughout her mother's pregnancy. And I'm wondering, there were just some elements of your, the way you described your husband's dream, if this could be something similar that these two presences might have been people who had you know entities or whatever that had accompanied him from before birth, you know, up until he was a young you know what maybe went through puberty or something.
+And she talks in there about a dream that she actually recovered through regression.
+
+[00:44:00] Caller 11:  
+Uh huh.
+
+[00:44:01] Trish MacGregor:  
+And in the dream, she was in utero. Her mother was five months pregnant with her and was going to have surgery for fibroid tumors.
+
+[00:44:09] Caller 11:  
+Uh huh.
+
+[00:44:09] Art Bell:  
+Mm.
+
+[00:44:10] Trish MacGregor:  
+And while the surgery was going on, she, as a fetus, saw herself going to a farmhouse, and out in front of that farmhouse was a blonde woman, her husband, and two teenage sons. And she felt very strongly that this was her actual family, and that this family, she said, was with her throughout her mother's pregnancy. And I'm wondering, there were just some elements of your, the way you described your husband's dream, if this could be something similar that these two presences might have been people who had you know entities or whatever that had accompanied him from before birth, you know, up until he was a young you know what maybe went through puberty or something.
 
 [00:44:51] Caller 11:  
-Uh huh. Well, his mom died when he was 10. I mean, that could be
+Uh huh. Well, his mom died when he was 10. So I-
 
-[00:44:57] Trish MacGregor:  
-Could be part of it, you know.
+[00:44:55] Trish MacGregor:  
+I mean, that could be... that could be part of it, you know.
 
 [00:44:58] Caller 11:  
 Uh huh.
@@ -728,7 +743,19 @@ Why do we have recurring dreams? Is it because we're trying to, something is try
 I think there are a lot of reasons. You know, I mean, I think it can be, you know, something that needs to be worked out. Certainly, that's on a, you know, on a basic level. But also, it could be that some type of memory, some type of cellular memory or past life memory, is trying to come through at a particular point in our life where we need that knowledge.
 
 [00:46:01] Rob MacGregor:  
-These are also reference points. These are our typical dreams, you see. Dreams of falling, flying, finding buried money, the college dream, losing money or a purse or luggage, taking a train or a bus trip, losing your teeth is another strange one, or the nude dream, finding yourself without any clothes in a public place. These are all recurring dreams that most of us have.
+These are also reference points. These are our typical dreams, you see.
+
+[00:46:04] Trish MacGregor:  
+Right.
+
+[00:46:04] Rob MacGregor:  
+Dreams of falling, flying, finding buried money, the college dream, losing money or a purse or luggage, taking a train or a bus trip, losing your teeth is another strange one, or the nude dream, finding yourself without any clothes in a public place. These are all recurring dreams that most of us have.
 
 [00:46:23] Art Bell:  
-Mm-hmm. I actually did that. I'm told when I was young. My mom. I was taking a nap one day, and my mom tells me, and I just I crawled out of my crib.
+Mm-hmm. I actually did that. I'm told when I was young.
+
+[00:46:28] Rob MacGregor:  
+Nude one?
+
+[00:46:28] Art Bell:  
+My mom. I was taking a nap one day, and my mom tells me, and I just I crawled out of my crib.
