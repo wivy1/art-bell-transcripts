@@ -1070,7 +1070,7 @@ DNA, but in general, it's difficult to argue your case with those kind of number
 Yes.
 
 [01:52:39] Bart Kosko:  
-It passes the buck to the appeals court, in which passes the buck to the Supreme Court, and on a five-four decision. And the question there was simply this: If you're in the South and if you're a black man and you kill a white cop, are you more likely to get the death penalty than, say, if you were white and killed a black cop? I think most of us would probably say, yeah. And the evidence sure looked like that. And it was a big multivariable regression with over a hundred variables, but by a five-four decision, Supreme Court said no.
+It passes the buck to the appeals court, in which passes the buck to the Supreme Court, and on a five-four decision. And the question there was simply this: If you're in the South and if you're a black man and you kill a white cop, are you more likely to get the death penalty than, say, if you were white and killed a black cop? I think most of us would probably say, yeah. And the evidence sure looked like that. And it was a big multivariable regression with over 100 variables, but by a five-four decision, Supreme Court said no.
 
 [01:53:10] Art Bell:  
 Do you think the Supreme Court made a scientifically sound decision?

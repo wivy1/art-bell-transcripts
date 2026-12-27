@@ -1177,7 +1177,7 @@ That's true. I have an MBA in marketing, and I've been a businessman for about 2
 As such, if you didn't get interest here, either in the governmental sector or even in the civilian sector, but a foreign government were to come to you, would you do business with them?
 
 [01:26:58] Ray Alden:  
-The answer to that question is no, and as a matter of fact, I couldn't legally do business with them. We have signature management. This is called signature management or signature control, and it's listed by the Department of Defense as one of the twenty critical technology areas. So, anything that the government puts in the public domain. I mean, the Patent Office printed two of my patents, and the World Patent Office printed a third. So there's three patent applications in the public domain.
+The answer to that question is no, and as a matter of fact, I couldn't legally do business with them. We have signature management. This is called signature management or signature control, and it's listed by the Department of Defense as one of the 20 critical technology areas. So, anything that the government puts in the public domain. I mean, the Patent Office printed two of my patents, and the World Patent Office printed a third. So there's three patent applications in the public domain.
 
 [01:27:26] Art Bell:  
 My goodness.
@@ -1201,7 +1201,7 @@ Well, there's a regulation called ITAR that regulates what sort of information c
 All right, and so it's right in the middle of that.
 
 [01:28:28] Ray Alden:  
-It's a twenty. It's twenty, it's one of the twenty critical technology areas. So the answer is I can't export any information about it or work with any other countries about it, and I wouldn't anyway.
+It's a twenty. It's twenty, it's one of the 20 critical technology areas. So the answer is I can't export any information about it or work with any other countries about it, and I wouldn't anyway.
 
 [01:28:39] Art Bell:  
 Ah, yes, but certainly from a pure business perspective, a gigantic disadvantage.

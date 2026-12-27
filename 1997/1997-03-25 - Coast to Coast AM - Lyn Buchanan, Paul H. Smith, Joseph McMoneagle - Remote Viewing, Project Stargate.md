@@ -1391,7 +1391,7 @@ Infiltrate.
 It's it's it's get boy, my site is getting to be such a gigantic site.
 
 [02:13:48] Lyn Buchanan:  
-It's amazing. I was noticing today you have over one million three hundred thousand hits already.
+It's amazing. I was noticing today you have over 1,300,000 hits already.
 
 [02:13:55] Art Bell:  
 Yeah, that's main page hits since the first of the year. Yeah, I know it's really awesome. All right, that's one. You said two things.

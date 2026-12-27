@@ -1193,7 +1193,7 @@ And played special music for her father. The only people who knew about that mus
 That's a jolt.
 
 [01:33:05] Gary E. Schwartz:  
-That was an absolute jolt. Let me tell you something. We have done now three years of research with Laurie Campbell. We have witnessed her do over a hundred readings. There's only one time that Laurie ever said to any sitter that we know of, "Your father is saying thank you for the music." In other words, this is not just a line that she gives everybody that she throws out.
+That was an absolute jolt. Let me tell you something. We have done now three years of research with Laurie Campbell. We have witnessed her do over 100 readings. There's only one time that Laurie ever said to any sitter that we know of, "Your father is saying thank you for the music." In other words, this is not just a line that she gives everybody that she throws out.
 
 [01:33:26] Art Bell:  
 Right, I'm with you.

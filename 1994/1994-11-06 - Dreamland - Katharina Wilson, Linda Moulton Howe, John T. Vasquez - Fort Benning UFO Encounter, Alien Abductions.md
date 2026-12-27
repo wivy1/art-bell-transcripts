@@ -537,7 +537,7 @@ Okay, what did you discover?
 Well, what what I found out- and I didn't run any statistics on this. This is frequency and percentage information. But what I found out was that during the first eight days after ovulation, I had the most, the highest number of experiences. And whether it's statistically significant or not, I don't know, and we won't know until a lot of other women start, you know, documenting this type of information.
 
 [00:50:24] Art Bell:  
-Well, I know that you've researched about a hundred cases of abduction, haven't you?
+Well, I know that you've researched about 100 cases of abduction, haven't you?
 
 [00:50:29] Katharina Wilson:  
 Actually, my- I think the- where the hundred- the number comes in is my book covers over 119 of my own abduction experiences over a 32-year time period. As far as other abductees, I would say that the number is closer to maybe 60.

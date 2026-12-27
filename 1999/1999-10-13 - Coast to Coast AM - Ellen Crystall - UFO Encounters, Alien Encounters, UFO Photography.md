@@ -1871,7 +1871,7 @@ I this is what I talk about in the book. There are these hot spots like Pine Bus
 Right.
 
 [02:14:23] Ellen Crystall:  
-You have to get into the hot spots and really work at them to see these crafts regularly. And also, I want to say I have about a hundred segments of videotape also of the crafts.
+You have to get into the hot spots and really work at them to see these crafts regularly. And also, I want to say I have about 100 segments of videotape also of the crafts.
 
 [02:14:37] Art Bell:  
 Oh, do you really?

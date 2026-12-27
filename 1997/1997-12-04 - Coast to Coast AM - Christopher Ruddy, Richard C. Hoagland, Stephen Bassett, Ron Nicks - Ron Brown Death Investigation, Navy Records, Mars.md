@@ -20,7 +20,7 @@ Well, it's I'd like to know myself. We have a death of a high government officia
 And then backs it up further by suggesting there is some kind of X-ray evidence showing fragments in the brain. I'm quoting here consistent with a bullet breaking up.
 
 [00:08:15] Christopher Ruddy:  
-Sure. Well, I mean, let's go through the layers of evidence. First of all, it's perfectly circular, and Cogswell's been in over a hundred plane crashes. You don't get holes. Things do fly through the craft as it's breaking up, but to get something perfectly circular is very unusual, and it's very typical of a bullet because a bullet's going at immense speeds. This plane was crashing at a speed of about 150 miles an hour. If a rod or a bolt had poked into the head, which is possible, it would have left jagged edges on the circle. It wouldn't have been neat. And this case, it was perfectly circular, as your picture will depict. I'm sure in the on the internet.
+Sure. Well, I mean, let's go through the layers of evidence. First of all, it's perfectly circular, and Cogswell's been in over 100 plane crashes. You don't get holes. Things do fly through the craft as it's breaking up, but to get something perfectly circular is very unusual, and it's very typical of a bullet because a bullet's going at immense speeds. This plane was crashing at a speed of about 150 miles an hour. If a rod or a bolt had poked into the head, which is possible, it would have left jagged edges on the circle. It wouldn't have been neat. And this case, it was perfectly circular, as your picture will depict. I'm sure in the on the internet.
 
 [00:08:59] Art Bell:  
 Yes.

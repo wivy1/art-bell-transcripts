@@ -796,7 +796,7 @@ Then we've got the hotspots in Utah, New Mexico, and Nevada because that's where
 You would think so, wouldn't you? Has the amount of investigative work overwhelmed NIDS? I know the resources are many, but that's a lot of investigating.
 
 [00:57:07] Colm A. Kelleher:  
-It is a lot of investigating. The majority of that is by telephone, but we, in the small number of cases that we really deem that are worthy of investigation, we put people on a plane. We go out there, we videotape the locations, and we take the testimony, you know, by tape recorder, and we try to get to the bottom of it. And what we're looking for is a you know physical evidence. In other words, evidence where an object may have landed, where it may have left traces or tracks in either vegetation, soil, or foliage. That's what we're ultimately looking for, and we figure out of close to a thousand cases, we have not had a single trace case.
+It is a lot of investigating. The majority of that is by telephone, but we, in the small number of cases that we really deem that are worthy of investigation, we put people on a plane. We go out there, we videotape the locations, and we take the testimony, you know, by tape recorder, and we try to get to the bottom of it. And what we're looking for is a you know physical evidence. In other words, evidence where an object may have landed, where it may have left traces or tracks in either vegetation, soil, or foliage. That's what we're ultimately looking for, and we figure out of close to 1,000 cases, we have not had a single trace case.
 
 [00:57:53] Art Bell:  
 Not a single. What do you mean not?

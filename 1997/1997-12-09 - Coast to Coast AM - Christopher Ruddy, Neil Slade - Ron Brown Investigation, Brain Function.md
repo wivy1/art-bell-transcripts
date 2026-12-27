@@ -128,7 +128,7 @@ Sure. Well, the forensic pathologists typically go around the country at differe
 Sure.
 
 [00:11:49] Christopher Ruddy:  
-They go back over the previous cases, and this was a lecture series that Cogswell had put together entitled "Mistakes and Failures in Forensic Pathology," and this was now Cogswell's been involved in over a hundred crashes. He's 12 years a forensic pathologist, and he figured this was one of the more prominent cases. And here you had evidence of a possible homicide where it definitely needed to be an autopsy. And what he did was he got the photographs that are available, and they had photographs of the X-rays. See, when they bring the body in, they put it under an X-ray machine and they take the X-rays. They take the X-rays, they put them up on a light box and analyze.
+They go back over the previous cases, and this was a lecture series that Cogswell had put together entitled "Mistakes and Failures in Forensic Pathology," and this was now Cogswell's been involved in over 100 crashes. He's 12 years a forensic pathologist, and he figured this was one of the more prominent cases. And here you had evidence of a possible homicide where it definitely needed to be an autopsy. And what he did was he got the photographs that are available, and they had photographs of the X-rays. See, when they bring the body in, they put it under an X-ray machine and they take the X-rays. They take the X-rays, they put them up on a light box and analyze.
 
 [00:12:33] Art Bell:  
 Right. I've seen everybody who's been in a doctor's office has seen that light box with X-rays hanging on it.

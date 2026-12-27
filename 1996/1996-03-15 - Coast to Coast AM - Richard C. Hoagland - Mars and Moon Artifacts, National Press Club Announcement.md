@@ -229,7 +229,7 @@ No, they didn't miss. They did it deliberately, because you can only get to Mars
 Yes.
 
 [00:19:58] Richard C. Hoagland:  
-And they sent it to where Mars would be, but they really vectored it past the moon, and they took rather remarkable pictures-twenty-eight pictures-as it went past the moon.
+And they sent it to where Mars would be, but they really vectored it past the moon, and they took rather remarkable pictures-28 pictures-as it went past the moon.
 
 [00:20:07] Art Bell:  
 And these are the ones you've got.
