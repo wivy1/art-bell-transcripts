@@ -472,7 +472,7 @@ Yeah, I well, I think we don't know half what's going on. So anyway, keep up the
 [00:52:58] Art Bell:  
 Thank you very much. I just hold an open mind on things until I've got proof one way or the other. That's why I allow these topics. I don't trash anything that I'm not sure of. Nor do I support anything that I'm not sure of. 
 
-The dismay of many, I had some lady who wrote me a letter. It was about a ten-page letter, and she told me that I was a traitor, a Nazi, for not supporting Pat Buchanan. And she told me that I was going to be responsible for the brown and black people taking over America. That my kind of attitude was, in her words, traitorous. I wish I had the letter. I'd read you portions of it, but that is paraphrasing it. That's about right. That I personally am going to be responsible for the browning and the blackening of America. Credible. The only way this could have been saved, she said, was my support of Pat Buchanan. But I vacillated. I didn't support him, and I didn't support anybody, actually. And I still don't, actually. You know that? I still don't. I don't support anybody. I don't. I don't support, nor do I embrace any candidate running. Not yet. Maybe not at all. Maybe not ever. I don't know. I'm rather disgusted with the whole thing. I bet there's some other people that feel that way. Don't Clinton? Shh. What difference does it make? Well, it will make some, and I'm sure I'll come around to that point of view eventually. There is a difference between Bob Dole and Bill Clinton. Not as much as I would like. Anyway, back to the phones. First-time caller line, you're on the air. Hello.
+To the dismay of many. I had some lady who wrote me a letter. It was about a ten-page letter, and she told me that I was a traitor, a Nazi, for not supporting Pat Buchanan. And she told me that I was going to be responsible for the brown and black people taking over America. That my kind of attitude was, in her words, traitorous. I wish I had the letter. I'd read you portions of it, but that is paraphrasing it. That's about right. That I personally am going to be responsible for the browning and the blackening of America. Credible. The only way this could have been saved, she said, was my support of Pat Buchanan. But I vacillated. I didn't support him, and I didn't support anybody, actually. And I still don't, actually. You know that? I still don't. I don't support anybody. I don't. I don't support, nor do I embrace any candidate running. Not yet. Maybe not at all. Maybe not ever. I don't know. I'm rather disgusted with the whole thing. I bet there's some other people that feel that way. Dole, Clinton? Shh. What difference does it make? Well, it will make some, and I'm sure I'll come around to that point of view eventually. There is a difference between Bob Dole and Bill Clinton. Not as much as I would like. Anyway, back to the phones. First-time caller line, you're on the air. Hello.
 
 [00:54:59] Caller 8:  
 How you doing, Art Bell?
@@ -484,28 +484,40 @@ Okay.
 Shannen Doherty was in a movie this year. She did star in a movie.
 
 [00:55:04] Art Bell:  
-What was she in? Oh, a team. *Mallrats*. What was it?
+What was she in? Oh, a TV-
+
+[00:55:05] Caller 8:  
+*Mallrats*.
+
+[00:55:06] Art Bell:  
+What was it?
 
 [00:55:06] Caller 8:  
 *Mallrats*.
 
 [00:55:07] Art Bell:  
-Mall
+*Mallrats*?
 
 [00:55:08] Caller 8:  
-Rats. Yep. Yeah, it was a movie. It was a off the wall comedy.
+Yep. Yeah, it was a movie. It was a off the wall comedy.
 
 [00:55:12] Art Bell:  
-Yeah. Well, I guess it didn't win any awards.
+Yeah. Well, I guess it didn't win any awards, huh?
 
 [00:55:15] Caller 8:  
 No, it wasn't that good. I saw it in the movie theater.
 
 [00:55:16] Art Bell:  
-*Mallrats*. Yep.
+*Mallrats*, huh?
+
+[00:55:17] Caller 8:  
+Yep.
+
+[00:55:18] Art Bell:  
+Okay.
 
 [00:55:18] Caller 8:  
-Okay. I like your show. It's a lot of fun to listen to, and it's kind of funny to hear people talking about all the stuff that's going on with the satellites and stuff who have no clue about it.
+I like your show. It's a lot of fun to listen to, and it's kind of funny to hear people talking about all the stuff that's going on with the satellites and stuff who have no clue about it.
 
 [00:55:29] Art Bell:  
 Well, it's different, you know. We try and do a different talk show. There's plenty of talk shows up there. If you wanna go up there and listen to talk shows that do nothing but talk about politics until your ears bleed.
@@ -1018,11 +1030,9 @@ Then why can't three people make a choice to get married? You said you were agai
 I'd like to get back to the Kraftwerk.
 
 [01:25:26] Art Bell:  
-All right. Well, we're going to end it right here. think we'll end it right there. I guess. I guess when we give up on arguments, we have various ways of hanging up. And his was to talk about a song I didn't play. I have no idea what he was talking about. East of the Rockies, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line. You're on the air.
+All right. Well, we're going to end it right here. I think we'll end it right there. I guess. I guess when we give up on arguments, we have various ways of hanging up. And his was to talk about a song I didn't play. I have no idea what he was talking about. East of the Rockies, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line. You're on the air. Hi.
 
 [01:25:54] Caller 17 (Anson):  
-Hi.
-
 Art, this is Anson from Missoula. I'm so liberal. I'm going to scare everybody tonight. Put me on with that redneck you just had on there a second ago.
 
 [01:26:03] Art Bell:  
@@ -1041,13 +1051,19 @@ Okay.
 You're obviously in favor of gay marriage.
 
 [01:26:18] Caller 17 (Anson):  
-I am in favor of privacy and gay marriage. Yes,
+I am in favor of privacy and gay marriage. Yes. You can-
 
 [01:26:22] Art Bell:  
-You can.
+Okay.
 
 [01:26:23] Caller 17 (Anson):  
-You. No one should be able to tell you who you choose to love and who you choose to stay with and recognize legally as your partner.
+You- no one should be able to tell you who you choose to love and who you choose to stay with and recognize-
+
+[01:26:29] Art Bell:  
+Okay.
+
+[01:26:29] Caller 17 (Anson):  
+Legally as your partner.
 
 [01:26:30] Art Bell:  
 All right, fine. All right, let's go from there then. What about somebody wants to marry their sister? No problem.
@@ -1620,7 +1636,13 @@ Okay. Well, I tell you what. I just want to tell you real quick. I was in Alaska
 Right.
 
 [01:47:38] Caller 19 (Lance):  
-And and there was I had generator out there for electricity. Yes. And I called my mother up and she goes, "What are you doing?" And I said, "I found this guy on the radio called Art Bell," and she goes, "I listened to him every night."
+And and there was I had generator out there for electricity.
+
+[01:47:43] Art Bell:  
+Yes.
+
+[01:47:44] Caller 19 (Lance):  
+And I called my mother up and she goes, "What are you doing?" And I said, "I found this guy on the radio called Art Bell," and she goes, "I listened to him every night."
 
 [01:47:52] Art Bell:  
 Really.
@@ -1635,10 +1657,22 @@ Well, that's excellent. Where are you now?
 Kansas City, Missouri.
 
 [01:48:00] Art Bell:  
-Kansas City, all
+Kansas City, all right.
 
 [01:48:01] Caller 19 (Lance):  
-Right. Yes, sir. And that's where my mom's at. I came back. They recently retired, and I came back to visit them. And she's probably listening upstairs right now. I'm not, and I'm not sure. Well, say hi. Okay. Well, I will. Hello, mother. Okay. Well, Mister Bell, and she got your newsletter and all that stuff, and I really think you're just a really intelligent man on all kinds of subjects.
+Yes, sir.
+
+[01:48:02] Art Bell:  
+Ex-
+
+[01:48:02] Caller 19 (Lance):  
+And that's where my mom's at. I came back. They recently retired, and I came back to visit them. And she's probably listening upstairs right now. I'm not- and I'm not sure.
+
+[01:48:10] Art Bell:  
+Well, say hi.
+
+[01:48:11] Caller 19 (Lance):  
+Okay. Well, I will. Hello, mother. Okay. Well, Mister Bell, and she got your newsletter and all that stuff, and I really think you're just a really intelligent man on all kinds of subjects.
 
 [01:48:23] Art Bell:  
 Well, I appreciate that.
@@ -1650,7 +1684,7 @@ Well, fantastic. And you, you got your newsletter, and you don't look anything l
 What did you think I would look like?
 
 [01:48:31] Caller 19 (Lance):  
-Well, you know, I don't know, Art. It just, it didn't, it didn't really. When I see the picture, I said, "That is that Art Bell." Sure enough, maybe I pictured a Rush Limbaugh. Oh, don't take that as an insult.
+Well, you know, I don't know, Art. It just, it didn't, it didn't really. When I see the picture, I said, "That- is that Art Bell?" Sure enough, maybe I pictured a Rush Limbaugh. Oh, don't take that as an insult.
 
 [01:48:45] Art Bell:  
 No, no, no, no, nowhere close to Rush Limbaugh.
@@ -1668,10 +1702,22 @@ Okay, I got a chance. They had a liquidation on trailers. I just moved back here
 Right.
 
 [01:49:03] Caller 19 (Lance):  
-And they were liquidating trailers that were condemned at a mobile home place. Yes. Okay. It was a fourteen by seventy foot. Yes. I went down there and worked my behind off and got it out of there. Now, is there any way that I can get that thing titled and make it my own, or the city condemned it?
+And they were liquidating trailers that were condemned at a mobile home place.
+
+[01:49:11] Art Bell:  
+Yes.
+
+[01:49:11] Caller 19 (Lance):  
+Okay. It was a fourteen by seventy foot.
+
+[01:49:13] Art Bell:  
+Yes.
+
+[01:49:13] Caller 19 (Lance):  
+I went down there and worked my behind off and got it out of there. Now, is there any way that I can get that thing titled and make it my own, or the city condemned it?
 
 [01:49:25] Art Bell:  
-I think I think that what you need to do. Thank you very much. Is call Bruce Williams. He gives that kind of advice. I wouldn't have the slightest idea. I'm sorry, I don't give out that kind of advice. You need to be an attorney or something or another. I don't know what it would take to get it titled. 
+I think- I think that what you need to do, thank you very much, is call Bruce Williams. He gives that kind of advice. I wouldn't have the slightest idea. I'm sorry, I don't give out that kind of advice. You need to be an attorney or something or another. I don't know what it would take to get it titled. 
 
 Dear Art, I cannot imagine why anyone would want to get married. Period. I tried it. I didn't like it. But if gay people want to marry, they should have the same right of choice as any other citizen to equate gay marriages with extreme or bizarre behaviors, is a reach. That's from liberal Sue in Illinois. A lot of liberal calls been coming from Illinois this morning. Interesting. West of the Rockies, you're on the air. Hi.
 
@@ -1920,16 +1966,16 @@ Before before you got what answer?
 Asking about the trailers.
 
 [02:02:27] Art Bell:  
-Look, listen on the air. We're still on the air. There, I gave the answer on the air, Lance. I don't have the answer for you. I don't give that kind of advice. So, hope you got it that time. West of the Rockies, you're on the air. Hello,
+Look, listen on the air. We're still on the air. There, I gave the answer on the air, Lance. I don't have the answer for you. I don't give that kind of advice. So, hope you got it that time. West of the Rockies, you're on the air. Hello.
 
 [02:02:38] Caller 23 (Mitch):  
-Arthur, my boy.
+Arthur, me boy!
 
 [02:02:39] Art Bell:  
-Yes. Good
+Yes.
 
 [02:02:40] Caller 23 (Mitch):  
-Morning to you
+Top of the morning to you.
 
 [02:02:41] Art Bell:  
 And to you.
@@ -1956,34 +2002,43 @@ Yeah. All right. So you've got the answers. Give them.
 Well, hands down. I mean, in the scriptures, what we call and we revere as the written word of God, what has come down to us today, say the King James version, which is about 350 years old now, it's clear it's clearly stated in both the Old Testaments and the New Testaments that it's an unacceptable, sinful behavior. And as for the, you know, thou shalt not judge. You know, you have to take everything in context.
 
 [02:03:43] Art Bell:  
-Okay, Mitch, the magic Christian, or whatever you are, let's think about it this way: sinful, wrong. You may believe that; I may believe that. However, marriage today is not only conducted in a church; it's conducted in front of a civilly, in front of a justice of the peace.
+Okay, Mitch, the magic Christian, or whatever you are, let's think about it this way: sinful, wrong. You may believe that; I may believe that. However, marriage today is not only conducted in a church; it's conducted in front of a-
+
+[02:04:00] Caller 23 (Mitch):  
+Civilly.
+
+[02:04:01] Art Bell:  
+Civilly, in front of a justice of the peace.
 
 [02:04:03] Caller 23 (Mitch):  
-Okay, you want you want to
+Okay, you want- you want to- you want to separate-
 
 [02:04:04] Art Bell:  
-You want to let me finish.
+And then the- let me finish,
 
 [02:04:06] Caller 23 (Mitch):  
-All right,
+All right.
 
 [02:04:06] Art Bell:  
 There, Mister Magic. And who are we to judge? In other words, America is supposed to be the land of the free.
 
 [02:04:16] Caller 23 (Mitch):  
-We the people
+We the people.
 
 [02:04:17] Art Bell:  
-Are land of free.
+Are- land of the free?
 
 [02:04:19] Caller 23 (Mitch):  
 Yes.
 
 [02:04:19] Art Bell:  
-Home of the brave.
+Home of the brave?
+
+[02:04:20] Caller 23 (Mitch):  
+Uh-huh.
 
 [02:04:21] Art Bell:  
-Huh. What exactly does freedom mean, Mitch?
+What exactly does freedom mean, Mitch?
 
 [02:04:24] Caller 23 (Mitch):  
 Not license.

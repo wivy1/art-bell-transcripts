@@ -1372,31 +1372,55 @@ Much better.
 Much better. Well, I was wondering if we could use the nanotechnology to help clean up the mess we've already made, like little critters that could munch up oil spills?
 
 [01:45:46] Charles Ostman:  
-Absolutely, thank you. That's a very good question. And in fact, I have a. I should. I've got to confess to Art because he warned me about this. I've got a whole bunch of friends out there who are listening right now. Many of them are serious web developers. For instance, I let me just throw a plug in. Long time friend of mine, a guy by the name of Bruce Damer, started a thing called the Biota Project, of which I'm a member. We're actually growing plants online. We have this entire environment. In fact, it's going to be this huge trade show called SIGGRAPH, and you'll be able to
+Absolutely, thank you. That's a very good question. And in fact, I have a. I should. I've got to confess to Art because he warned me about this. I've got a whole bunch of friends out there who are listening right now. Many of them are serious web developers. For instance, I let me just throw a plug in. Long time friend of mine, a guy by the name of Bruce Damer, started a thing called the Biota Project, of which I'm a member. We're actually growing plants online. We have this entire environment. In fact, it's going to be this huge trade show called SIGGRAPH, and you'll be able to see it there on display.
 
 [01:46:10] Art Bell:  
-See. Wait a minute. Wait a minute. You're growing plants online.
+Wait a minute. Wait a minute. You're growing plants online?
 
 [01:46:13] Charles Ostman:  
-That's right. You
+That's right. You got it.
 
 [01:46:14] Art Bell:  
-Got it. You mean what kind of plants?
+Excuse me. You mean what kind of plants?
 
 [01:46:16] Charles Ostman:  
-These are well. It uses a process called L-system fractals, and I won't bore you with a bunch of math talk. But the point is, we have Bruce actually invented this language called Nerve, which is a hybrid of Verml and it has special little hooks in it, so you can embed neural net and genetic algorithms within the verbal script, and you go in, you plant a seed, and this thing sprouts. There is a world out there. Listen to this. There is a world out there right now. I talk about the virtual terraform. I'm not kidding. There's AlphaWorld, populated with over 100,000 people. I'm one of them. You can visit me anytime you like. You can drop into your avatar, say hi, Charles. I've got a house called the Temple of Chaos. There are whole cities. There's actually a guy that did a satellite, and you can log into the website and like see from 50,000 feet up this you know 5 trillion square meter virtual terraform. There's cities and there's roads and there's rivers, and people go there. All right, wait a minute.
+These are- well, it uses a process called L-system fractals, and I won't bore you with a bunch of math talk.
+
+[01:46:20] Art Bell:  
+Oh, my gosh.
+
+[01:46:20] Charles Ostman:  
+But the point is, we have- Bruce actually invented this language called Nerve, which is a hybrid of Verml and it has special little hooks in it, so you can embed neural net and genetic algorithms within the verbal script, and you go in, you plant a seed, and this thing sprouts. There is a world out there.
+
+[01:46:35] Art Bell:  
+What?
+
+[01:46:37] Charles Ostman:  
+Listen to this. There is a world out there right now. I talk about the virtual terraform. I'm not kidding. There's AlphaWorld, populated with over 100,000 people. I'm one of them. You can visit me anytime you like. You can drop into your avatar, say hi, Charles. I've got a house called the Temple of Chaos. There are whole cities. There's actually a guy that did a satellite, and you can log into the website and like see from 50,000 feet up this you know 5 trillion square meter virtual terraform. There's cities and there's roads and there's rivers, and people go there. And you can actually-
 
 [01:47:09] Art Bell:  
-I already forgot this poor lady's question. What was it, Mamie?
+All right, wait a minute. I already forgot this poor lady's question. What- what was it, ma'am, again?
+
+[01:47:14] Caller 8 (Catherine):  
+Well-
 
 [01:47:14] Charles Ostman:  
-Well, you're talking about Nana chewing up oil and this kind of thing.
+Well, she was talking about nanites chewing up oil and this kind of thing.
+
+[01:47:17] Caller 8 (Catherine):  
+You bet.
 
 [01:47:18] Art Bell:  
-Yeah, yeah, oh, that-that's.
+Yeah, yeah. Oh, that- that's it. Thank you.
 
 [01:47:19] Charles Ostman:  
-And so one of my friends who's online right now-I've got about 10 windows going here-he's asking about can Nanta deal with nuclear waste? Yeah, just the kind of stuff that I think could be done if the desire, if the dollars and the focus were put in that direction.
+And so one of my friends who's online right now-I've got about 10 windows going here-he's asking about, "Can nanotech deal with nuclear waste?" This is
+
+[01:47:25] Caller 8 (Catherine):  
+Yeah.
+
+[01:47:26] Charles Ostman:  
+Just the kind of stuff that I think could be done if the desire, if the dollars and the focus were put in that direction.
 
 [01:47:32] Art Bell:  
 Well, you know, thank you, ma'am. A very good question. You know, right now they want to haul all this high-level nuclear waste out to near me.
@@ -1408,10 +1432,16 @@ Yeah, I know.
 Here in the desert.
 
 [01:47:42] Charles Ostman:  
-I know. I have some friends up there living area as well, and I know the whole.
+I know. I have some friends up there live near you as well, and I know the whole story.
 
 [01:47:45] Art Bell:  
-And this nuclear waste will last for tens of thousands of years.
+And this nuclear waste will last for tens of
+
+[01:47:49] Charles Ostman:  
+Of thousands of years.
+
+[01:47:49] Art Bell:  
+Thousands of years.
 
 [01:47:51] Charles Ostman:  
 That's right. I know. I helped make some of that stuff. I have to confess. I worked in the very lab where some of that stuff came from. So here's the point. We tried to solve this problem.
@@ -2503,16 +2533,28 @@ The intelligent molecular interdimensional machine.
 I couldn't really say.
 
 [02:48:44] Caller 19 (Andrew):  
-Well, I feel that in the first chapter of Ezekiel that he describes something very similar to this.
+Well, I feel that in the first chapter of Ezekiel that he describes something
+
+[02:48:50] Art Bell:  
+Ah.
+
+[02:48:50] Caller 19 (Andrew):  
+Very similar to this.
 
 [02:48:51] Art Bell:  
 Wheels within wheels, eh?
 
 [02:48:53] Caller 19 (Andrew):  
-Wheels within wheels. I read it in the Hebrew-Chaldee dictionary, and it came across.
+Wheels within wheels.
+
+[02:48:54] Art Bell:  
+Right.
+
+[02:48:54] Caller 19 (Andrew):  
+I read it in the Hebrew-Chaldee dictionary, and it came across-
 
 [02:48:58] Art Bell:  
-Well, but it's a matter, sir. Thank you. Of interpretation, which is exactly what it is-interpretation. Wheels within wheels. Maybe, maybe it refers to that. Maybe it refers to something completely different. First-time caller line. You're on the air with Charles Ostman.
+Well, but it's a matter, sir, thank you, of interpretation, which is exactly what it is-interpretation. Wheels within wheels. Maybe, maybe it refers to that. Maybe it refers to something completely different. First-time caller line. You're on the air with Charles Ostman.
 
 [02:49:14] Caller 20 (Don):  
 Hi. Hi, Art. This is Don in Austin, Texas.

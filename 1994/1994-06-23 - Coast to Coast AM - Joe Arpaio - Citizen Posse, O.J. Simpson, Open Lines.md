@@ -31,7 +31,16 @@ All right. Wonderful. Thank you.
 Just one second.
 
 [00:04:28] Art Bell:  
-Wow. Sounds like this may work. I had my doubts. Hello. Oh, well, Sheriff. How do you do?
+Wow. Sounds like this may work. I had my doubts.
+
+[00:04:30] Unknown Speaker 1:  
+Art Bell.
+
+[00:04:32] Joe Arpaio:  
+Hello.
+
+[00:04:33] Art Bell:  
+Oh, well, Sheriff. How do you do?
 
 [00:04:34] Joe Arpaio:  
 How are you?
@@ -3060,7 +3069,7 @@ No, he didn't. That- that's what-
 Oh, he's just saying, he's just saying it exists.
 
 [02:43:39] Caller 41:  
-That's right.
+That's right. I don't-
 
 [02:43:39] Art Bell:  
 I see.
@@ -3072,7 +3081,13 @@ You know, I'm just- take, you know, take-
 Well, I hope somebody presses Mr. Harder real hard to go ahead and play it.
 
 [02:43:45] Caller 41:  
-Well, you think? Well, you think? You know that this Waco deal? I mean, there's a guy now that's coming out with a deal that's saying that he was- they warned the government about putting the CS gas in there, and with some, uh, isotope and, uh, the alcohol that they were introducing with the CS gas that it would kill them. No, and cause, like, cyanide poisoning, which is what they found on, like, you know, seven, you know, sixty of the [unclear: chip of the] people in there, something like that. So this is a big deal. I mean, I think that there's a possibility that we're going to get some real action on it.
+Well, you thi- well, you think, you know, that this Waco deal- I mean, there's a guy now that's coming out with a deal that's saying that he was- they warned the government about putting the CS gas in there, and with some, uh, isotope and, uh, the alcohol that they were introducing with the CS gas that it would kill them.
+
+[02:44:07] Art Bell:  
+Yeah.
+
+[02:44:07] Caller 41:  
+And cause, like, cyanide poisoning, which is what they found on, like, you know, seven, you know, sixty of the [unclear: chip of the] people in there, something like that. So this is a big deal. I mean, I think that there's a possibility that we're going to get some real action on it.
 
 [02:44:21] Art Bell:  
 All right, thank you very much.

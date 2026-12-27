@@ -872,13 +872,19 @@ Ready to come down.
 So we have assumed that it was a child, and so we have called it the Starchild. We in looking at the shape of the head, it has all of the physical features one would imagine would go in a gray. Now, you you I'm sure are aware of all of the differing accounts that we have of greys. There are as many as four or five or six different types that seem to have come out of all of the gray stories.
 
 [01:01:05] Art Bell:  
-Yeah, but common common almost all the greys are these slotted slitted eyes.
+Yeah, but
+
+[01:01:05] Lloyd Pye:  
+There are-
+
+[01:01:06] Art Bell:  
+Common, common almost all the greys are these slotted slitted eyes.
 
 [01:01:10] Lloyd Pye:  
 Right, those are the common features. Exactly. In other words, it's like it's like hominoids. Like in your first hour, you get a wide range of tales about them. Their heights are different, their weights or sizes, but they have these consistently the same characteristics. And that's how it is with greys. Whether it's tall ones, short ones, or whatever, they seem all to have the very strange eyes the very small lower mouth and jaw area.
 
 [01:01:39] Art Bell:  
-Ken, you're telling me that this skull has that.
+Okay, and you're telling me that this skull has that?
 
 [01:01:41] Lloyd Pye:  
 It has all of these things that I'm about to tell you: the large heart shape upper head, the very flat slanting downward sharply rear head, the neck shifted down forward from where our neck is, and the neck being much smaller, much more pipe stemmy than our neck is.
@@ -2050,10 +2056,16 @@ It may be. I'm not saying that it's not. I'm not saying anything, and I'm not ca
 Yeah, but NIDS is a very legitimate upscale organization that provides scientists and scientific inquiry, and I can't understand why you would turn up your nose at that.
 
 [02:40:25] Lloyd Pye:  
-Well, I'm again I'm not turning my nose up at it. We when I decided when we were talking to owners and I about how it was a policy we were going to follow with this. This was the policy that came out, and I would certainly have to clear any connection to NIDS or anyone else with them. And if you want to try to arrange something, I'll be happy to do that. But it had they have not been, nor any organization like that, has not been at the head of our list of people we wanted to contact about this. Huh? We were hoping to make it, and we are still hoping to make it a people's project, and have it be you know funded by the people for the people. They're the ones that I think will benefit by a positive result if we get a positive result. And I think it will be the results will be a lot less questionable if they are if they're just done out of the pockets of ordinary people, that's been our philosophy philosophy from the beginning. And if the owners want to change now, certainly we've had a difficult time. I've had a difficult time keeping to that. And in as much as I'm moving off the project, maybe maybe it will be taken in a different direction. And you're
+Well, I'm again I'm not turning my nose up at it. We when I decided when we were talking, the owners and I, about how it was a policy we were going to follow with this. This was the policy that came out, and I would certainly have to clear any connection to NIDS or anyone else with them. And if you want to try to arrange something, I'll be happy to do that. But it had they have not been, nor any organization like that, has not been at the head of our list of people we wanted to contact about this.
+
+[02:40:54] Art Bell:  
+Huh. Uh-
+
+[02:40:56] Lloyd Pye:  
+We were hoping to make it, and we are still hoping to make it a people's project, and have it be you know funded by the people for the people. They're the ones that I think will benefit by a positive result if we get a positive result. And I think it will be the results will be a lot less questionable if they are if they're just done out of the pockets of ordinary people, that's been our philosophy philosophy from the beginning. And if the owners want to change now, certainly we've had a difficult time. I've had a difficult time keeping to that. And in as much as I'm moving off the project, maybe maybe it will be taken in a different direction, and maybe that'll-
 
 [02:41:34] Art Bell:  
-Moving. Wait a minute, hold it. You're moving off the project.
+You're moving- wait a minute, hold it. You're moving off the project?
 
 [02:41:37] Lloyd Pye:  
 I'm moving off the project as caretaker. Yes, Doctor Ted Robinson, who you talked to, and a fellow named Chad Deetken, who's a friend of ours in Vancouver, are going to be taking over my role as the caretaker and as the individual in charge.

@@ -292,40 +292,58 @@ I don't entirely know, but I've heard yes. But again, I'll be working on receive
 That is.
 
 [00:33:47] Neil Sanders:  
-I mean, what's interesting as well is that basically the again, if you look at the mechanisms that if you take it as read that this was an attempt to coup. That you know, first off, we try destabilising through sort of public opinion. Then we start financing the Free Syrian Army. Then we use the media to sort of put out the idea that there is a popular uprising against Assad. All of which is proven to be false. Later, what's strange about that is it's identical to the failed coup that the CIA attempted in Venezuela in 2002. Exactly the same techniques were used and were later exposed and admitted to. So it's certainly strange. So this is the thing about something like ISIS. Well, I think that's the utilization of the fear. It makes you think of it in a vacuum, and you can't think of it in a vacuum, because now here's another thing. Why would anybody join something straight as crazy as ISIS?
+I mean, what's interesting as well is that basically the again, if you look at the mechanisms that if you take it as read that this was an attempt to coup. That you know, first off, we try destabilising through sort of public opinion. Then we start financing the Free Syrian Army. Then we use the media to sort of put out the idea that there is a popular uprising against Assad. All of which is proven to be false. Later, what's strange about that is it's identical to the failed coup that the CIA attempted in Venezuela in 2002. Exactly the same techniques were used and were later exposed and admitted to. So it's certainly strange. So this is the thing about something like ISIS. Well, I think that's the utilization of the fear. It makes you think of it in a vacuum, and you can't think of it in a vacuum, because now here's another thing. Why would anybody join something straight- as crazy as ISIS?
 
 [00:34:42] Art Bell:  
-All right, well, let's move one ten miles an hour at a time. Okay, let's go back to the Assad government. Do you think the U.S. is unreasonably demonizing the Assad government? Is that?
+All right, well, let's move one- ten miles an hour at a time. You-
+
+[00:34:46] Neil Sanders:  
+Okay.
+
+[00:34:47] Art Bell:  
+Let's go back to the Assad government. Do you think the U.S. is unreasonably demonizing the Assad government? Is that what you're saying?
 
 [00:34:55] Neil Sanders:  
 I'm suspicious of the tactics that are used because they're duplicitous.
 
 [00:34:59] Art Bell:  
-Well, we look. We like every other nation on earth. We propagandize, right?
+Well, we-
+
+[00:35:00] Neil Sanders:  
+So-
+
+[00:35:00] Art Bell:  
+Look, we, like every other nation on earth, we propagandize, right?
 
 [00:35:04] Neil Sanders:  
-Of course,
+Of course.
 
 [00:35:04] Art Bell:  
-To support our actions.
+For our- to support our actions.
 
 [00:35:07] Neil Sanders:  
 Yeah.
 
 [00:35:07] Art Bell:  
-So is the Syrian government, the Assad government, not the bad guy or guys that you or that the media makes them out to be-is that what you're saying?
+So
+
+[00:35:08] Neil Sanders:  
+And you'll find that ev-
+
+[00:35:09] Art Bell:  
+Is the Syrian government, the Assad government, not the bad guy or guys that you or that the media makes them out to be-is that what you're saying?
 
 [00:35:21] Neil Sanders:  
-If you want to really break it down to as simplistic as that,
+If you want to really break it down to as simplistic as that, then
 
 [00:35:24] Art Bell:  
-I do,
+I do, yes.
 
 [00:35:25] Neil Sanders:  
 Yes, that's correct.
 
 [00:35:26] Art Bell:  
-Okay, I believe that.
+Okay. So you believe that.
 
 [00:35:26] Neil Sanders:  
 He's not as bad as is being made out to be.

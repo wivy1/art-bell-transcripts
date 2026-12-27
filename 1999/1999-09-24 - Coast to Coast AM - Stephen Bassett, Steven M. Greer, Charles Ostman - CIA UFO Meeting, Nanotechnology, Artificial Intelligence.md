@@ -1860,16 +1860,22 @@ Oh boy, is it ever! But a beautiful place, incredible wilderness, and I was ther
 Where are you now, as a matter of curiosity?
 
 [03:05:21] Caller 8:  
-I'm in even more bizarre Bel Air,
+I'm in even more bizarre Bel Air.
 
 [03:05:26] Art Bell:  
-Bel Air, California.
+Bel Air, California?
 
 [03:05:27] Caller 8:  
-Bel
+Bel Air.
 
 [03:05:29] Art Bell:  
-Air, Bel Air, California. All right, so you were in Sedona and experienced what?
+Bel Air, California. All right, so
+
+[03:05:31] Caller 8:  
+And-
+
+[03:05:31] Art Bell:  
+You were in Sedona and experienced what?
 
 [03:05:34] Caller 8:  
 Well, we had this woman to dinner, whose housemate claimed to be in contact with a group of aliens from the Pleiades, and spent the entire night unsolicited telling me all this interesting stuff about galactic history, how the Pleiadian splintered off of the Lyran constellation, and over periods of thousands of years, intermittently settled and genetically seeded the Earth, and have now been, you know, sort of watching over us as our technological level has become more advanced. And within the next 100 years, we'll be going out into our own solar system.
