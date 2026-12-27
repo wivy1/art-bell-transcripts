@@ -2671,13 +2671,13 @@ And that's what it did. And this was a really old, cool house, and I thought, we
 Yeah.
 
 [02:13:44] Caller 29 (Rosemary):  
-I said, "Move the handles on this shopping bag." And all of a sudden it moves the handles back and forth and back and forth. And I scrambled up those stairs to the top bedroom, like you've never seen anybody run before. I sat up in that room, and I looked out the window over the driveway, and I thought, I knew exactly at one o'clock my mom would come back from in town. It was- it wasn't 1 o'clock yet, and there's a bathroom upstairs, and the toilet kept going off and on and off and on, and these doors between the rooms kept opening, shutting.
+I said, "Move the handles on this shopping bag." And all of a sudden it moves the handles back and forth and back and forth. And I scrambled up those stairs to the top bedroom, like you've never seen anybody run before. I sat up in that room, and I looked out the window over the driveway, and I thought, I knew exactly at 1 o'clock my mom would come back from in town. It was- it wasn't 1 o'clock yet, and there's a bathroom upstairs, and the toilet kept going off and on and off and on, and these doors between the rooms kept opening, shutting.
 
 [02:14:16] Art Bell:  
 Oh my!
 
 [02:14:17] Caller 29 (Rosemary):  
-I thought, well, maybe I'll run back downstairs. But I went out into the hall. I looked into the stairwell, and there was something that looked like from Scooby-Doo, an orb, an orb-like- just glowing on the wall. I ran back into the bedroom, and I waited till 1 o'clock. And one o'clock on the dot, she pulled in that driveway. I ran down those stairs through that orb so fast.
+I thought, well, maybe I'll run back downstairs. But I went out into the hall. I looked into the stairwell, and there was something that looked like from Scooby-Doo, an orb, an orb-like- just glowing on the wall. I ran back into the bedroom, and I waited till 1 o'clock. And 1 o'clock on the dot, she pulled in that driveway. I ran down those stairs through that orb so fast.
 
 [02:14:39] Art Bell:  
 Through the orb?

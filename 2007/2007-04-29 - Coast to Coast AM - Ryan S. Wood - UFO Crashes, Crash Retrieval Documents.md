@@ -116,7 +116,7 @@ Well, I tell you what, you know, I've been listening to you for years, man. I'm 
 A tapping. What do you mean, just tapping?
 
 [00:25:22] Caller 3:  
-Well, yeah, it was. It was all of a sudden. It just seemed like it got really, really quiet. You just really couldn't hear the sound of night at all, you know how night sounds. There's a certain sound to the night time. It was really like really in the wee hours of the morning, about 2, 2:30, three o'clock in the morning, and then it was really, really strange. All of a sudden, it was just a tapping in the ground, and
+Well, yeah, it was. It was all of a sudden. It just seemed like it got really, really quiet. You just really couldn't hear the sound of night at all, you know how night sounds. There's a certain sound to the night time. It was really like really in the wee hours of the morning, about 2, 2:30, 3 o'clock in the morning, and then it was really, really strange. All of a sudden, it was just a tapping in the ground, and
 
 [00:25:45] Art Bell:  
 Oh, in the ground.

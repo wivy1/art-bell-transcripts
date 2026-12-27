@@ -530,7 +530,7 @@ Richard. I have checked the monitoring equipment. This is a ridiculous set of ci
 I still have all the tapes. All I have to do is give them to CBS or ABC and perform the same test. Let's see what their engineers have. A great thing to do. That's what I'm going to do. ABC has made that offer to do that. Yes.
 
 [00:53:44] Art Bell:  
-All right, Richard. Let me ask you this: while we're discussing whether or not the 10pm footage is flares or an object, a UFO of some other sort, you do believe that earlier in the evening, eight shortly after eight o'clock, there was a UFO that you cannot explain. Is that correct, Richard?
+All right, Richard. Let me ask you this: while we're discussing whether or not the 10 p.m. footage is flares or an object, a UFO of some other sort, you do believe that earlier in the evening, eight shortly after eight o'clock, there was a UFO that you cannot explain. Is that correct, Richard?
 
 [00:54:07] Caller 1 (Richard Motzer):  
 Absolutely, and it may be more than just one. Art, there's a timeline problem on how it could travel. The when these people are reporting that it's extremely slow, how it can cover and actually end up with a minus sign on our time sheet. You know, we have we average a bunch of witnesses.
