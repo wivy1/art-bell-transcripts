@@ -725,10 +725,16 @@ Well, okay, except for example, I enjoy your show a lot. And how would I know, o
 You mean when you say you enjoy the show?
 
 [01:34:50] Caller 1 (Ed):  
-Right. Because I don't really quite understand how I'm subconsciously would know. Well, subconsciously, maybe you hate my guts. No. Well, you don't know
+Right. Because I don't really quite understand how I'm subconsciously would know what he or she's saying.
+
+[01:34:59] Art Bell:  
+Well, subconsciously, maybe you hate my guts.
+
+[01:35:02] Caller 1 (Ed):  
+No. Wouldn't be listening to the show.
 
 [01:35:03] Art Bell:  
-That. I mean, maybe you do.
+Well, you don't know that. I mean, maybe you do.
 
 [01:35:05] Caller 1 (Ed):  
 I wouldn't be listening to the show. Number one.

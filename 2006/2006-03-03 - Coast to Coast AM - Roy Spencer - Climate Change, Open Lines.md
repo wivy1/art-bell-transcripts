@@ -1351,25 +1351,31 @@ Interesting documentary I'm doing right now. I'm basically focusing on some pret
 No, I'm not.
 
 [01:45:25] Caller 9 (Kalum):  
-Essentially, what it showed was, and they, it was almost like one of, you know, the sense that you get from this type of documentation is it was almost like a pharmaceutical drug being pushed through the doors because I could tell you the people, scientists, and the, I'm we're talking PhDs, some of the first, for example, in climatology and PhDs in Canada that were on panels, and we're talking global panels of climatology experts, some of which who just happen to have issues with these documents and papers and statistics and simulated models. That, of course, you know, you got to take into account. There's fudge factors. Yeah.
+Essentially, what it showed was, and they, it was almost like one of, you know, the sense that you get from this type of documentation is it was almost like a pharmaceutical drug being pushed through the doors because I could tell you the people, scientists, and the, I'm we're talking PhDs, some of the first, for example, in climatology and PhDs in Canada that were on panels, and we're talking global panels of climatology experts, some of which who just happen to have issues with these documents and papers and statistics and simulated models. That, of course, you know, you got to take into account. There's fudge factors. There's errors.
 
 [01:46:00] Art Bell:  
-What was their conclusion?
+Yeah, what was their conclusion?
 
 [01:46:02] Caller 9 (Kalum):  
 Their conclusion in the hockey stick effect. Oh, you're talking about the scientists that
 
 [01:46:06] Art Bell:  
-This
+This group.
 
 [01:46:06] Caller 9 (Kalum):  
-Group had verbatim against it. Well, coincidentally, if you want to ever smell a biased policy going into control, where you would smell it is that the scientists that had verbatim that was antithesis to the documents being pushed were not even put in the paper. So that's a little heads-up. Now, I just want to move on to what the bones thing is all about, because when I first started this documentary research, it just my mouth dropped several times. I can tell you during the research because I had to really summon up the bottom line academic of what this all means.
+Had verbatim against it? Well, coincidentally, if you want to ever smell a biased policy going into control, where you would smell it is that the scientists that had verbatim that was antithesis to the documents being pushed were not even put in the paper.
+
+[01:46:23] Art Bell:  
+Mm.
+
+[01:46:24] Caller 9 (Kalum):  
+So that's a little heads-up. Now, I just want to move on to what the bones thing is all about, because when I first started this documentary research, it just my mouth dropped several times. I can tell you during the research because I had to really summon up the bottom line academic of what this all means.
 
 [01:46:41] Art Bell:  
-Okay, we done a lot of times. So yeah,
+Okay, we don't have a lot of time, so the bone effect.
 
 [01:46:42] Caller 9 (Kalum):  
-So what it all came down to is people ask, "What does this really have to do with me?" Sure, the climate is changing, blah blah blah, but why are your bones feeling the way they are? Why are people getting the vibe? The question becomes one that interrelates into the Schumann frequency, which is now being almost covert in its analysis and real-time data feed.
+Yeah, so what this all came down to is people ask, "What does this really have to do with me?" Sure, the climate is changing, blah blah blah, but why are your bones feeling the way they are? Why are people getting the vibe? The question becomes one that interrelates into the Schumann frequency, which is now being almost covert in its analysis and real-time data feed.
 
 [01:47:01] Art Bell:  
 Okay, all right,

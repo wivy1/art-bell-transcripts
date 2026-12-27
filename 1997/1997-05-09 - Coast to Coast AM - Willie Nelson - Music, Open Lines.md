@@ -1125,13 +1125,13 @@ Well, it's one of those things that once you realize that you have been lied to 
 Yeah.
 
 [01:03:34] Willie Nelson:  
-And it really, it really upset me to think that that they would insult my intelligence like
+And it really, it really upset me to think that that they would insult my intelligence like that.
 
 [01:03:45] Art Bell:  
-Have you changed a lot over the years? I mean, how have you? If you had to describe how you've changed from like when you were in your twenties to now, you a different person. You the same
+Have you changed a lot over the years? I mean, how have you? If you had to describe how you've changed from like when you were in your twenties to now, you a different person. You the same person?
 
 [01:03:56] Willie Nelson:  
-Person? Just in my habits. I think I've dropped a few bad habits. Hopefully, along the way, but my attitude about everything I don't think has changed a degree hardly. I don't know whether that's just because I'm a stubborn Taurus or what.
+Just in my habits. I think I've dropped a few bad habits. Hopefully, along the way, but my attitude about everything I don't think has changed a degree hardly. I don't know whether that's just because I'm a stubborn Taurus or what.
 
 [01:04:13] Art Bell:  
 You spend any time in jail?

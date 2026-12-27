@@ -1799,10 +1799,13 @@ They hear you.
 And what do they say?
 
 [02:14:32] Caller 6 (Scott):  
-After
+After the weekend.
 
 [02:14:32] R. Scott Lemriel:  
-The weekend, hold on to your seats. You want the proof? You're going to get it, but you're going to be prepared for it too. It's not a. You've got to show some courage and some willingness to advance. You can't just have it handed to you.
+Hold on to your seats. You want the proof? You're going to get it, but you're going to be prepared for it too. It's not a. You've got to show some courage and some willingness to advance. You can't just have it handed to you.
+
+[02:14:46] Art Bell:  
+Well-
 
 [02:14:46] Caller 6 (Scott):  
 Well, you know, I know a guy a few years back who said a lot of the same things and then fed everybody a whole bunch of Kool-Aid.
@@ -1814,10 +1817,10 @@ I don't know anything about who you dealt with in the past. I have no knowledge 
 Well, you remember what happened down in Africa, the group down in Africa, and the Kool Aid. You do, right?
 
 [02:15:05] R. Scott Lemriel:  
-No, you're talking about some guy that Jim
+No, you're talking about some guy that killed everybody with-
 
 [02:15:07] Art Bell:  
-Jones was his name.
+Jim Jones was his name.
 
 [02:15:10] R. Scott Lemriel:  
 What's that got to do with what we're talking about?
