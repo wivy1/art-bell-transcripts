@@ -3785,7 +3785,7 @@ That was my thought.
 All the atmospheric refraction of the sun behind the earth.
 
 [03:00:58] Caller 12 (James):  
-A couple other spots. So Bill Gates would be, I think, an excellent source of funds for having six billion that he wants to give away.
+A couple other spots. So Bill Gates would be, I think, an excellent source of funds for having 6 billion that he wants to give away.
 
 [03:01:06] Richard C. Hoagland:  
 Do you know, Mr. Gates?

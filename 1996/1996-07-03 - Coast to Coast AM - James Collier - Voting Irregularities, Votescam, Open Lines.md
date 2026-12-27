@@ -697,7 +697,7 @@ Right. All your affiliates listening, because I know people are going to be call
 That's an interesting number.
 
 [00:44:06] James Collier:  
-Yes, 888-9999. The eight hundred number that's for credit cards, and you can, but you can't get the tape there. You can only get the tape. The book's 10 bucks, and the tape is twenty. If you go the eight hundred number, you got to pay shipping. But if you go, if you call Victoria House Press, that's like Queen Victoria, Victoria House Press in New York City, it's in the phone book if you don't have a pencil.
+Yes, 888-9999. The eight hundred number that's for credit cards, and you can, but you can't get the tape there. You can only get the tape. The book's 10 bucks, and the tape is 20. If you go the eight hundred number, you got to pay shipping. But if you go, if you call Victoria House Press, that's like Queen Victoria, Victoria House Press in New York City, it's in the phone book if you don't have a pencil.
 
 [00:44:29] Art Bell:  
 Right.
@@ -2163,7 +2163,7 @@ So tell them how to get it.
 [01:41:44] James Collier:  
 All right. The book is Votescam: The Stealing of America, and it's James and Kenneth Collier. You can go to your bookstore and they'll order it for you. If not, you can call it a eight hundred number with your credit card. It's 1-800-888-9999. That's really easy to remember. Or Victoria House Press in New York City. It's in the phone book if you don't have a pencil.
 
-Like Queen Victoria, Victoria House Press, and the book's 10 bucks and the tape is twenty. And you can only get the tape through Victoria House in New York City. Just send them a check. And the address is sixty seven Wall Street, sixty seven Wall Street, like where the money is, Suite two four one one, Suite twenty four eleven, and that's New York one triple zero five one zero zero zero five.
+Like Queen Victoria, Victoria House Press, and the book's 10 bucks and the tape is 20. And you can only get the tape through Victoria House in New York City. Just send them a check. And the address is sixty seven Wall Street, sixty seven Wall Street, like where the money is, Suite two four one one, Suite twenty four eleven, and that's New York one triple zero five one zero zero zero five.
 
 [01:42:37] Art Bell:  
 All right, good. All right,

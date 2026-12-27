@@ -2899,10 +2899,10 @@ I don't know, but I'll tell you how much is going out in mine.
 These government workers, they aren't living on the big house on the hill. They're living in the little house.
 
 [02:37:15] Caller 33 (Ben):  
-$1,800 every month with me. $1,800, and do you know how much that goes to taxes out of that gross? I bring home $800, maybe $900, and my gross is sixteen hundred, $700 of my wages go a month to taxes, and I'm just working. I'm a college student. I'm trying to earn my pay.
+$1,800 every month with me. $1,800, and do you know how much that goes to taxes out of that gross? I bring home $800, maybe $900, and my gross is 1,600, $700 of my wages go a month to taxes, and I'm just working. I'm a college student. I'm trying to earn my pay.
 
 [02:37:36] Caller 32 (Socialist from Kansas City):  
-Wait a minute. This isn't real. Seven hundred a month. How much money do you make?
+Wait a minute. This isn't real. 700 a month. How much money do you make?
 
 [02:37:44] Caller 33 (Ben):  
 Huh?
@@ -2911,7 +2911,7 @@ Huh?
 How much money do you make?
 
 [02:37:46] Caller 33 (Ben):  
-I make, like I said, I gross sixteen hundred every month, about, and I get to keep about nine hundred of it.
+I make, like I said, I gross 1,600 every month, about, and I get to keep about 900 of it.
 
 [02:37:54] Caller 32 (Socialist from Kansas City):  
 Are you including Social Security in that?

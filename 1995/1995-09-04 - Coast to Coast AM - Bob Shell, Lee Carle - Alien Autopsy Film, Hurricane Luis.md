@@ -2766,7 +2766,7 @@ Mm-hmm. Very familiar with those.
 I've got a an SB-220, Johnson KW Matchbox, and I've got an antenna that extends out from the tower at 65 feet, about 175 feet on each side. And if I take that and I hook it up to the 818CS, it is a testimonial to the sensitivity of that radio. It is more sensitive than my Kenwood. It's remarkable.
 
 [02:48:38] Caller 22:  
-I haven't had a chance to run it through my service monitor yet. I'm in the two-way radio business, so I happen to have a couple of those ten thousand plus dollar instruments.
+I haven't had a chance to run it through my service monitor yet. I'm in the two-way radio business, so I happen to have a couple of those $10,000-plus instruments.
 
 [02:48:47] Art Bell:  
 Sure. Sure.

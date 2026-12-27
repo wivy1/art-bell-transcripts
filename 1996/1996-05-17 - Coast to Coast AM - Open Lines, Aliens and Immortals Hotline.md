@@ -1069,7 +1069,7 @@ Right.
 His bail was set at 150 thou.
 
 [01:00:42] Caller 15 (Laurie):  
-Now, if they would have lived over in our county, it would have only been a five thousand bail.
+Now, if they would have lived over in our county, it would have only been a 5,000 bail.
 
 [01:00:47] Art Bell:  
 Wow.

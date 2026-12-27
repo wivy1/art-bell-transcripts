@@ -588,7 +588,7 @@ The second point on GATT is that one important thing that nobody's pointed out, 
 Well, that's the one I've been bitching about now for weeks.
 
 [00:51:51] Caller 9:  
-But the plan, and I'm pretty sure I'm right on this. The plan would be that a multinational company with a few million dollars - fifteen or twenty million - could bribe any number of public officials, one or two in each head of the country, and vote against us to further deplete our patent protection and our resources. And that could be done very easily.
+But the plan, and I'm pretty sure I'm right on this. The plan would be that a multinational company with a few million dollars - 15 or 20 million - could bribe any number of public officials, one or two in each head of the country, and vote against us to further deplete our patent protection and our resources. And that could be done very easily.
 
 [00:52:11] Art Bell:  
 Well, of course, I guess you could argue that the United States, along with the other industrialized nations, being the richest, would have much more bribery money. We could bribe people better. But you know, the whole idea-I understand exactly what you're saying, and I do object basically to the tenet that any third world nation would be given the same vote that we have in matters of economic world trade, that's asinine.

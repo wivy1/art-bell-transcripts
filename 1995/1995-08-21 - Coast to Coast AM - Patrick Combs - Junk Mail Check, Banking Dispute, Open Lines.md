@@ -762,7 +762,7 @@ Let me tell you this. I worry that a teller will lose their job over this becaus
 Sure. All right. Mike in Portland says the fraud occurred when he punched the numbers into the machine with his card and pin number, and then manually entered the check amount into the machine. How do you respond to that?
 
 [01:10:43] Patrick Combs:  
-Mike is wrong because fraud is based on intention. If I can punch numbers into a bank, let's say if I Mike, if I walk up to my ATM machine and I literally have a monopoly $500 bill and I punch five hundred into it, and then I slide that orange dollar bill into the ATM, I'm not attempting fraud because the opposing party would have an enormously difficult time convincing a judge that I was-I actually thought that I could get. I was actually trying to get the bank to give me money.
+Mike is wrong because fraud is based on intention. If I can punch numbers into a bank, let's say if I Mike, if I walk up to my ATM machine and I literally have a monopoly $500 bill and I punch 500 into it, and then I slide that orange dollar bill into the ATM, I'm not attempting fraud because the opposing party would have an enormously difficult time convincing a judge that I was-I actually thought that I could get. I was actually trying to get the bank to give me money.
 
 [01:11:20] Art Bell:  
 They would have a better case, wouldn't they? Had you signed the back of the check, then it would show more intent.

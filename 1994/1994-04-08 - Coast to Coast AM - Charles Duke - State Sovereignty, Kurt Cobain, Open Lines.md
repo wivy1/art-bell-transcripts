@@ -2230,7 +2230,7 @@ But we will then see the effects a few hours later. The NBC piece I saw said it 
 [02:31:02] Caller 29:  
 Okay. Now the deal on that is, and like I said, I just read this in my last month's Astronomy magazine. They said that the ripples may be observable with a large telescope, which would probably be about a 20-inch telescope, which most people wouldn't even have access to one of those because they cost $20,000 or $30,000.
 
-I can tell you, the one I have is an eight-inch Celestron, and that one there cost me about two thousand. So.
+I can tell you, the one I have is an eight-inch Celestron, and that one there cost me about 2,000. So.
 
 [02:31:29] Art Bell:  
 Well, all right. Listen, I heartily appreciate all the information. I'm sure everybody does, and I'm looking forward to the event. They say it will hit the three mile pieces will hit with the equivalent force of a quarter million hydrogen bombs each. That's a big bang.

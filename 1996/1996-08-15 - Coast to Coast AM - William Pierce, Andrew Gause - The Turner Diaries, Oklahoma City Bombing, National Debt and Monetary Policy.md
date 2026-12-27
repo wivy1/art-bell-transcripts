@@ -1472,7 +1472,7 @@ Well, it's a great strategy. I don't. I mean, the problem again, the problem, my
 How's that caller?
 
 [02:09:00] Caller 1:  
-The reverse of that. Then let's say instead of that that you take a certain amount of money, say you're willing to risk whether it's ten thousand or twenty thousand, whatever, and you go to your broker and put it in the coin. What they call it, where it's held by the banks in New York, the
+The reverse of that. Then let's say instead of that that you take a certain amount of money, say you're willing to risk whether it's 10,000 or 20,000, whatever, and you go to your broker and put it in the coin. What they call it, where it's held by the banks in New York, the
 
 [02:09:18] Andrew Gause:  
 Right.
@@ -1730,7 +1730,7 @@ Sure.
 I have a friend that we argue about this all the time, and he says that if worst came to worst, you know, the United States government would just tell all their creditors to go take a hike. And my, what I'd like to know is what would actually happen, you know, if you allowed that as a possibility, what would be the next things that would happen?
 
 [02:26:17] Andrew Gause:  
-Okay, well the first thing that would happen is the Social Security trust fund would be broke because the number one item in Social Security trust funds are treasury bonds. So if the government defaults on its debt, then Social Security collapses immediately, not five years or seven years from now, but tomorrow, the next day. And then all the trust funds besides those, so all the civil service employee pensions are gone, all of the Federal Deposit Insurance Corporation insurance is gone, all of the every trust fund. Remember, 170 different ones with $3 trillion in bonds, all of it United States debt. So three trillion would be wiped out of the money supply, and if the government defaulted on its debt, and this is a real technical point, if it defaulted on its debt, then technically that money is wiped out. And if you wipe three trillion out of the national money supply, a depression will ensue that will just rock the foundations of this nation.
+Okay, well the first thing that would happen is the Social Security trust fund would be broke because the number one item in Social Security trust funds are treasury bonds. So if the government defaults on its debt, then Social Security collapses immediately, not five years or seven years from now, but tomorrow, the next day. And then all the trust funds besides those, so all the civil service employee pensions are gone, all of the Federal Deposit Insurance Corporation insurance is gone, all of the every trust fund. Remember, 170 different ones with $3 trillion in bonds, all of it United States debt. So 3 trillion would be wiped out of the money supply, and if the government defaulted on its debt, and this is a real technical point, if it defaulted on its debt, then technically that money is wiped out. And if you wipe 3 trillion out of the national money supply, a depression will ensue that will just rock the foundations of this nation.
 
 [02:27:16] Caller 6 (Tim):  
 Wow, thanks a lot.
