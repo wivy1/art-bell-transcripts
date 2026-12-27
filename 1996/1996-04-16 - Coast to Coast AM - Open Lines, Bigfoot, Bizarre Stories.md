@@ -3102,14 +3102,15 @@ At various times.
 Well, I'll tell you. I can only tell you this: if I heard that sound, I would be gone, gone, gone. I don't have the apparent, what would be the word, guts of a lot of hunters. You know, to stand there with this high caliber gun and plug away at something, it would just scare the, you know, what out of me. Very simply, that sound is just-it's one of the most horrible sounds. Let me see if I've got that one queued up. Yeah, listen to this. My guest Sunday said yes, that that he believes is the absolute legitimate sound of a Bigfoot. For what it's worth, first-time caller line, you're on the air. Hi.
 
 [02:59:10] Caller 48 (Pam):  
+Good mor-
+
+[02:59:11] Art Bell:  
 Good morning.
 
-[02:59:11] Caller 48 (Pam):  
+[02:59:12] Caller 48 (Pam):  
 Good morning.
 
-[02:59:12] Art Bell:  
-Good morning.
-
+[02:59:13] Art Bell:  
 Hi.
 
 [02:59:13] Caller 48 (Pam):  

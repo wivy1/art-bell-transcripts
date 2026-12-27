@@ -397,13 +397,16 @@ No pain, no gain.
 Yeah, that's right. If you ever get bit or scratched again, do you have you ever tried taking increasing your dosage of vitamin C? It seems to help cut heal quicker, especially ester C, which will absorb.
 
 [00:38:33] Art Bell:  
-Well, that's a good idea. But in my case, what I needed was immediate, massive antibiotics. Thanks, Dan. I appreciate the call, and I appreciate the tip on vitamin C. My hand began to swell. It got about twice its normal size, so it became imperative, and I went down and got all the appropriate shots in inappropriate places. West of the Rockies, you're on the air.
+Well, that's a good idea. But in my case, what I needed was immediate, massive antibiotics. Thanks, Dan. I appreciate the call, and I appreciate the tip on vitamin C. My hand began to swell. It got about twice its normal size, so it became imperative, and I went down and got all the appropriate shots in inappropriate places. West of the Rockies, you're on the air. Hi.
 
-[00:39:04] Caller 8 (Dave):  
-Hi. Hi.
+[00:39:05] Caller 8 (Dave):  
+Hi. Art?
 
-[00:39:06] Caller 8 (Dave):  
-Hello. Yes. Yeah, this is Dave in Pullil Washington.
+[00:39:06] Art Bell:  
+Hello. Yes.
+
+[00:39:07] Caller 8 (Dave):  
+Yeah, this is Dave in Pullil Washington.
 
 [00:39:09] Art Bell:  
 Hi, Dave.
@@ -597,10 +600,7 @@ I do no, no. One Dreamland a week is what you get.
 Well, I appreciate. I work third shift in a factory by myself at night, and it keeps me up. I really enjoy it.
 
 [00:51:21] Art Bell:  
-I appreciate it, my friend. Take care. Of course, we touch on a lot of those topics here, but one Dreamland show is once a week is enough. That keeps me busy a total of six nights a week. That's quite a schedule. Therefore, all I have left is my Saturdays, except when we have an occasional holiday, and such is going to be the case this Sunday. Being Easter, I will not be here for Dreamland. But I'm going to tell you what we are going to do. We're going to repeat the Travis Walton interview. Now, Travis Walton is probably the most famous abduction case. It was the one that brought on a HBO movie. You may recall. Well, if you want the real story of what happened with Travis Walton, we'll have him. We'll have his boss. You recall from the movie they were out doing contract work and cutting lumber, and there's quite a story in this. And so, his boss and Travis Walton, both on Dreamland this coming Sunday. Don't miss it. West of the Rockies, you're on the air.
-
-[00:52:49] Caller 11 (Ann):  
-Hi.
+I appreciate it, my friend. Take care. Of course, we touch on a lot of those topics here, but one Dreamland show is once a week is enough. That keeps me busy a total of six nights a week. That's quite a schedule. Therefore, all I have left is my Saturdays, except when we have an occasional holiday, and such is going to be the case this Sunday. Being Easter, I will not be here for Dreamland. But I'm going to tell you what we are going to do. We're going to repeat the Travis Walton interview. Now, Travis Walton is probably the most famous abduction case. It was the one that brought on a HBO movie. You may recall. Well, if you want the real story of what happened with Travis Walton, we'll have him. We'll have his boss. You recall from the movie they were out doing contract work and cutting lumber, and there's quite a story in this. And so, his boss and Travis Walton, both on Dreamland this coming Sunday. Don't miss it. West of the Rockies, you're on the air. Hi.
 
 [00:52:50] Caller 11 (Ann):  
 Good morning, Art.
@@ -1762,10 +1762,7 @@ Oh, what a story! Yes, I've been following that for days, and mama, mama cat is 
 Yeah, it's weird. I grew up around cats all my life, and from my opinion, is most cats you would think, when faced with danger, tend to shy away. But there's that maternal instinct.
 
 [01:56:02] Art Bell:  
-That's no minor instinct. When to imagine a cat that would go into a fully engulfed, burning building five times, burning itself to the degree that all its hair, its fur, burned off, and it got very bad burns on its body. That is an amazing thing, that the maternal instinct, even in a cat, is that strong. With total disregard for its own life, and the prospect of burning up, very real. It plowed through those flames to get its kittens and brought them out of that building. I don't know what do you say about that. While some human mothers toss their babies out of tall buildings, and other human mothers strap their babies in the back seats of cars and roll the cars into the water. We are the smart ones. West of the Rockies, you're on the air.
-
-[01:57:20] Caller 30:  
-Hi.
+That's no minor instinct. When to imagine a cat that would go into a fully engulfed, burning building five times, burning itself to the degree that all its hair, its fur, burned off, and it got very bad burns on its body. That is an amazing thing, that the maternal instinct, even in a cat, is that strong. With total disregard for its own life, and the prospect of burning up, very real. It plowed through those flames to get its kittens and brought them out of that building. I don't know what do you say about that. While some human mothers toss their babies out of tall buildings, and other human mothers strap their babies in the back seats of cars and roll the cars into the water. We are the smart ones. West of the Rockies, you're on the air. Hi.
 
 [01:57:21] Caller 30:  
 Hi. Good morning, Art.

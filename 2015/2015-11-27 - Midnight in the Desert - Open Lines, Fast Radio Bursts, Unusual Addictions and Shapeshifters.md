@@ -27,7 +27,7 @@ And the numbers for everything are as follows. I call this the talk. Sorry, our 
 [00:13:24] Art Bell:  
 Somebody calling themselves Wildcard Line is going to be on the air on Skype.
 
-[00:13:29] Caller 1:  
+[00:13:29] Art Bell:  
 Hello.
 
 [00:13:30] Caller 1:  
@@ -513,7 +513,7 @@ A possible alien signal being received at the Parkes Radio Telescope in Australi
 [00:33:08] Art Bell:  
 All right, Phantom, I believe it is. You're on the air.
 
-[00:33:11] Caller 5 (Phantom):  
+[00:33:11] Art Bell:  
 Hello.
 
 [00:33:12] Caller 5 (Phantom):  
@@ -1332,7 +1332,7 @@ It'd be dreadfully cold, and you know, very low pressure. If you ever lost press
 [01:08:55] Art Bell:  
 Well, yes, what yes, what was lost, thank you, can be found again or created again. I too think that eventually Martian atmosphere can be restored. I think it can be done, and I hope it becomes within our ability to do. I really do, because we may need a place to go. The way we're treating Earth, we may need a place to go. Outside the country. You're on the air.
 
-[01:09:24] Caller 14 (Mark):  
+[01:09:24] Art Bell:  
 Hello.
 
 [01:09:25] Caller 14 (Mark):  
@@ -2330,7 +2330,7 @@ Actually, I think it was the angel. I can't take any credit for it at all.
 [01:52:57] Art Bell:  
 Well, an angel wouldn't be there to curse you, unless we really, really misunderstand angels. But according to everything I've ever seen, they're supposed to be kind, soft, loving, what have you? First-time caller line. You are on the air.
 
-[01:53:21] Caller 26 (Sunny):  
+[01:53:21] Art Bell:  
 Hello.
 
 [01:53:22] Caller 26 (Sunny):  

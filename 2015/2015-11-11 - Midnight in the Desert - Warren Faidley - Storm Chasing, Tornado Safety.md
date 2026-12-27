@@ -571,7 +571,7 @@ Yes, my name-
 [01:22:18] Art Bell:  
 Okay, something is up and it's not good with your audio. I don't know what's going on, but you're hard to hear. Hello. Going once, going twice, and gone. You'll have to work that out. Frequently, when you start out on Skype, the best thing you can do is go to the Skype Echo Server, and you can talk into it. It will then play that back to you, and you can decide whether you sound good or bad. And if you sound bad, you can fix it before you call. Anyway, let's go to the phone and Lexington, I think Tennessee.
 
-[01:22:56] Caller 2:  
+[01:22:56] Art Bell:  
 Hello.
 
 [01:22:58] Caller 2:  
@@ -658,7 +658,7 @@ It's just a very unfortunate thing. But again, it goes back to what I was saying
 [01:30:30] Art Bell:  
 Okay, real quick, we've covered most things that I wanted to cover. Wichita, Kansas, you're on the air with Warren.
 
-[01:30:37] Caller 4:  
+[01:30:37] Art Bell:  
 Hi.
 
 [01:30:38] Caller 4:  
@@ -751,7 +751,7 @@ Well, good luck to you.
 [01:39:48] Art Bell:  
 Thank you very much for the call and take care. Yes, that many towers up in the air. Everybody used to say to me, "Boy, are you going to get hit by lightning?" And virtually everything else has, in fact, actually get this, folks. I get this purple stuff that forms during a storm up toward the top of my towers. It's like plasma. Actually, it's not like plasma. I think it is plasma. And then there'll be a lightning strike, and the plasma around all the towers will boom disappear, and then it will build up again. So slowly over the years, I've come to trust that I'm not going to get hit. Knocking again, but it's a strange setup. It really is. People look at it and go, "Oh boy, are you in trouble?" Well, not necessarily. Let's go to Silverdale, Washington.
 
-[01:40:39] Caller 6:  
+[01:40:39] Art Bell:  
 Hello.
 
 [01:40:40] Caller 6:  
