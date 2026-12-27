@@ -789,7 +789,7 @@ And he turned to me and he said, "No, because of all the suffering it's going to
 Ah, and yet that's the I guess the job, right? It's a job. I you should be interested in it. It's just hard to temper it so that normal people understand. That's all.
 
 [00:56:20] John Dvorak:  
-Oh, that's right. And people who deal with hurricanes, I've talked to them, and they feel the same way. There's this elation that there's a Category Five monster out there, but they know that in 48 hours, it's going to rip across and destroy people's lives.
+Oh, that's right. And people who deal with hurricanes, I've talked to them, and they feel the same way. There's this elation that there's a Category 5 monster out there, but they know that in 48 hours, it's going to rip across and destroy people's lives.
 
 [00:56:38] Art Bell:  
 Again, my wife's home in the Philippines is just about the bullseye for more typhoons than you can imagine. It's just horrible.
@@ -813,7 +813,7 @@ Well, it's 1,800 miles away.
 Oh.
 
 [00:57:22] John Dvorak:  
-And so there's a huge uncertainty. The only thing that is certain right now is that it's going to grow from a tropical storm into a hurricane, category two, and it will pass close to the Hawaiian Islands at the middle of next week.
+And so there's a huge uncertainty. The only thing that is certain right now is that it's going to grow from a tropical storm into a hurricane, category 2, and it will pass close to the Hawaiian Islands at the middle of next week.
 
 [00:57:39] Art Bell:  
 And the cone, I'm sure, at that distance is well over you right now.
