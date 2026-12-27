@@ -1436,10 +1436,10 @@ Of invulnerability.
 Wait a minute, maybe it doesn't work that way. Now think about it a little bit. Maybe it doesn't work that way. Maybe you would go risking your neck and break it and die early. I mean, we don't know those things for sure. And besides that, suppose how old are you now?
 
 [02:13:36] Caller 2:  
-Forty five.
+45.
 
 [02:13:36] Art Bell:  
-Forty five. You're still a young guy.
+45. You're still a young guy.
 
 [02:13:40] Caller 2:  
 I don't feel it today.

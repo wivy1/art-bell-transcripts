@@ -212,10 +212,10 @@ About seven.
 Seven? How old are you now?
 
 [00:14:03] Caller 2 (Amelia):  
-Thirty-five.
+35.
 
 [00:14:04] Art Bell:  
-Thirty-five.
+35.
 
 [00:14:04] Caller 2 (Amelia):  
 Mm-hmm.

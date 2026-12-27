@@ -1984,16 +1984,16 @@ And of course I made a lot of money, which is why I'm on Lake Tahoe.
 At what age did you retire?
 
 [01:26:26] Caller 38 (Checkmate):  
-Forty-six.
+46.
 
 [01:26:27] Art Bell:  
-Forty-six. And how old would you be now?
+46. And how old would you be now?
 
 [01:26:30] Caller 38 (Checkmate):  
-I am now fifty-three.
+I am now 53.
 
 [01:26:32] Art Bell:  
-Fifty-three. And are you apparently aging?
+53. And are you apparently aging?
 
 [01:26:37] Caller 38 (Checkmate):  
 No, I'm not.

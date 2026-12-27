@@ -3173,10 +3173,10 @@ And that's kind of like been always part of this thing too. Is that I have a ver
 How old are you?
 
 [03:03:04] Brian Walker:  
-Forty-four.
+44.
 
 [03:03:04] Art Bell:  
-Forty-four. There's worse ways to go.
+44. There's worse ways to go.
 
 [03:03:07] Brian Walker:  
 Oh, there's a lot worse ways to go, and not only is there worse ways to go, but you just I feel I'm supposed to do this. I mean, think about it. I mean, this is really bizarre when you consider that I didn't go to college. I got a high school. That was enough school for me because I'm dyslexic and a certain level of ADHD, and that makes normal schooling torture. And I failed so many times before I got to the point. I think between ages of 20 and 35, I moved back to my folks five or six times because I was absolutely going to be either homeless or moving back in, because I'd go off to pursue some dream and would fail so miserably that was it. And because I hung out and didn't give up, I made it to this point where now I'm actually not only being able to realize my dream, but I'm actually creating it. And I've created this little world around me where I have this shop and this property and this. My income stream comes from toy royalties, so it gives me the freedom and the time to pursue this without having to do the day job each day.

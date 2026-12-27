@@ -1167,10 +1167,10 @@ How you doing?
 I don't. What's your age, Mister Doctor Bell?
 
 [01:04:31] Fred Bell:  
-Fifty-three.
+53.
 
 [01:04:32] Caller 1:  
-Fifty-three. I don't suppose you ran across a guy by the name of Jerry Garcia in your travels.
+53. I don't suppose you ran across a guy by the name of Jerry Garcia in your travels.
 
 [01:04:38] Fred Bell:  
 Oh no! The only one I know is from the band, you know.

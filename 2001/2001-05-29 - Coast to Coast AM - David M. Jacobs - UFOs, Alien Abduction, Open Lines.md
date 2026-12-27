@@ -1412,10 +1412,10 @@ Yeah, it is.
 From these barely remembered little, not so little events, like the one you just talked about. How old are you?
 
 [02:14:54] Caller 6 (Alicia):  
-Twenty.
+20.
 
 [02:14:55] Art Bell:  
-Twenty. Well, I guess you know. In the end, I don't know what other attitude you get about it other than the one your husband has. It happens. You can't stop it. So, anything else you want to say about it?
+20. Well, I guess you know. In the end, I don't know what other attitude you get about it other than the one your husband has. It happens. You can't stop it. So, anything else you want to say about it?
 
 [02:15:19] Caller 6 (Alicia):  
 Well, we do see lights circling around

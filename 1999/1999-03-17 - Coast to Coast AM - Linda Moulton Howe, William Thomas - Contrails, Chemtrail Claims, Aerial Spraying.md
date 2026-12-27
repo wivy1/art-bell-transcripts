@@ -1222,10 +1222,10 @@ You're absolutely right. My last eight weeks of research have made me put aside 
 Hey, William, how old are you?
 
 [02:43:23] William Thomas:  
-Fifty.
+50.
 
 [02:43:24] Art Bell:  
-Fifty. How's your heart?
+50. How's your heart?
 
 [02:43:26] William Thomas:  
 Great.

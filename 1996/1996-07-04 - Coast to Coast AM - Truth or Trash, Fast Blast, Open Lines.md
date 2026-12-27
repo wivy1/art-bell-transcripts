@@ -496,10 +496,10 @@ Our folks weren't there. We came in. We sat and we read the magazines, drank our
 How old were you?
 
 [00:33:04] Caller 12 (Beth):  
-Thirteen.
+13.
 
 [00:33:05] Art Bell:  
-Thirteen. All right.
+13. All right.
 
 [00:33:06] Caller 12 (Beth):  
 I've been raised on a cattle ranch. I knew about guns.

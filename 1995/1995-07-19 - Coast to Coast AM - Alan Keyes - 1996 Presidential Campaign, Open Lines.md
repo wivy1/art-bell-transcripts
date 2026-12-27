@@ -618,10 +618,10 @@ Sacramento.
 Sacramento. How old are you?
 
 [01:10:25] Caller 2:  
-Thirteen.
+13.
 
 [01:10:26] Art Bell:  
-Thirteen. You tell your mom I said hi, and I'll tell both of you now about Shadow. I have never... You know how I picked Shadow? I went down on this tragic day when Ghost left, and for about an hour after the decision, terrible decision, I just, I really didn't know what to think or do, and so I said, "I'm going to go adopt a cat."
+13. You tell your mom I said hi, and I'll tell both of you now about Shadow. I have never... You know how I picked Shadow? I went down on this tragic day when Ghost left, and for about an hour after the decision, terrible decision, I just, I really didn't know what to think or do, and so I said, "I'm going to go adopt a cat."
 
 I went down to the animal shelter, and we looked at, I guess, hundreds of cats. Oh man, there were cats everywhere, and I went through them all. There were many, many pitiful, beautiful, cute little cats, and we got to the final. I wanted to see every single one of them. We got to final little shelter area, packed full of cats, and here comes this little black imp of a sort of a waif of a cat, which immediately climbed up me. You know how cats do that, and nuzzled my neck and started licking my ear, and climbed right up on my shoulder.
 

@@ -2806,10 +2806,10 @@ Yes, I am, and I have just discovered it recently in the past few years.
 Really, what chronological age are you? Physiological age, I guess. Actually, I should ask about.
 
 [02:30:58] Caller 35:  
-Forty-one.
+41.
 
 [02:30:59] Art Bell:  
-Forty-one. And when did you find out you were a vampire?
+41. And when did you find out you were a vampire?
 
 [02:31:04] Caller 35:  
 I found out a few years ago when I met a vampire, and I did not know that this person was a vampire, and they started to transform me.

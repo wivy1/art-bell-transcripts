@@ -785,10 +785,10 @@ My young age, yeah, I had plenty of lust.
 So we've got a little bit of pride and a little bit of lust, or no, a little bit of pride and a lot of lust. Mhm. How old were you when you had your first positive experience?
 
 [00:45:58] Caller 8:  
-Eighteen.
+18.
 
 [00:45:59] Art Bell:  
-Eighteen. That would have been your lustful days then.
+18. That would have been your lustful days then.
 
 [00:46:02] Caller 8:  
 Could be.
