@@ -319,7 +319,7 @@ So, a couple of questions: one involving the use of explosives to seal the well 
 Once again, Larry Schweiger. Larry, welcome back. I guess people are just really hesitant to talk about this sort of thing, but I do understand that it's been done. That wells can be imploded; they can be sealed in that way with explosives, nuclear or otherwise. And do you know if there have been high-level talks about this? I mean, certainly there have been. Are you privy to what the risks are of doing something like that to stop the flow?
 
 [01:03:50] Larry Schweiger:  
-Well, you know the question of high-level discussions. The energy department made it clear that they are not at all considering the idea of a nuclear device. Steve Chu, who happens to be the head of the department, has been asked about that, and they have repeatedly said that there is no way that that would be done. In fact, they would also suggest
+Well, you know the question of high-level discussions. The Energy Department made it clear that they are not at all considering the idea of a nuclear device. Steve Chu, who happens to be the head of the department, has been asked about that, and they have repeatedly said that there is no way that that would be done. In fact, they would also suggest
 
 [01:04:21] Art Bell:  
 Larry, if you don't mind, is that a political or a scientific decision?
@@ -333,7 +333,7 @@ The other thing that I would point out is that it would be a violation of intern
 I think that's a good point.
 
 [01:05:29] Larry Schweiger:  
-would be another very very dangerous thing. So you know, it- That is an option that's clearly off the table from the energy department and from the others involved. I think the effort to intercept this well with secondary wells is the greatest hope that we have, and so we can you know expect in the next several weeks, maybe two months, to get to the point where they can do a bottom kill on this well, and you know, the chances of that working are, you know, are not great, but they're certainly a lot better than what we've seen to date.
+would be another very very dangerous thing. So you know, it- That is an option that's clearly off the table from the Energy Department and from the others involved. I think the effort to intercept this well with secondary wells is the greatest hope that we have, and so we can you know expect in the next several weeks, maybe two months, to get to the point where they can do a bottom kill on this well, and you know, the chances of that working are, you know, are not great, but they're certainly a lot better than what we've seen to date.
 
 [01:06:08] Art Bell:  
 Okay, well, that's exactly how you say not great. The chances of the relief wells not working not great, really. I thought it was almost a done deal that when they got down there with relief wells, they could stop it. And you're saying not good chances, not good.

@@ -335,13 +335,13 @@ I know it's weird when we talk to our relatives stateside. We always have to loo
 Well, listen. I lived on the island of Okinawa for a little better than 10 years, so I know what it's like to live on an island, but not an island as small as Guam. How many? How many people are on Guam?
 
 [00:34:33] Caller 6 (Annie):  
-About 150,000. That's pretty. A lot of them are military. There's both an air force base on the north point and the big navy base on the kind of mid to southern side of the island.
+About 150,000. That's pretty. A lot of them are military. There's both an Air Force base on the north point and the big Navy base on the kind of mid to southern side of the island.
 
 [00:34:46] Art Bell:  
 Well, I've got a question for you. How long have you been there now?
 
 [00:34:49] Caller 6 (Annie):  
-Two and a half years. My husband's in the navy.
+Two and a half years. My husband's in the Navy.
 
 [00:34:51] Art Bell:  
 All right. Well, here's something kind of interesting. When you hear a night like tonight, when I come on and I talk about foot and mouth disease raging across the Netherlands, mad cow disease may be back here in the states. We'll know when they test these sheep. The markets, the stock market's crashing worldwide. It seems like blackouts in California and blackouts probably in New York City. They're now talking about the weird weather we've got back here, all of this stuff going on. When you hear about all of this, what do you think back on Guam?

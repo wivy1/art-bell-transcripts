@@ -1712,7 +1712,7 @@ All right, very good. Wildcard line, you're on the air with Dan Sherman. Good, g
 Yes, good morning. Just a comment and a question. First of all, the comment is that I can lend a lot of credence to what he's saying as far as just the terminology and the way he's phrasing things. It's exactly. I'm in the military myself right now. I'm a military linguist, and what we do-
 
 [02:27:47] Dan Sherman:  
-Air force or navy?
+Air Force or Navy?
 
 [02:27:49] Caller 9:  
 Navy, as a matter of fact, and what we deal with COMINT, not ELINT, but I'm sure you're, you know, at least familiar with it.

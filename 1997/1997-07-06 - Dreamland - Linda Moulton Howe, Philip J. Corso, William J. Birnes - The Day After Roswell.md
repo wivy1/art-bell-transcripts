@@ -191,7 +191,7 @@ Yes and no. And when the time comes, I think the colonel himself is probably a m
 You betcha.
 
 [00:38:28] William J. Birnes:  
-This is a man who fought the CIA, who was blasted by people like Dulles, and who came out on top every single time. And who led Army intelligence and who completely reorganized the Army R&D inside the Pentagon. Completely reorganized it to make what this book is about possible. So this man and the colonel were friends well after both men retired. General Trudeau went on to be a consultant to industry, had his own industrial consulting firm. Worked, I think, for Gulf Oil in Pennsylvania. He was a good friend of the colonels for many, many years afterwards. The two men had an oath. The oath was very simple. We will maintain our silence while we're both alive. When the general was sick, called the colonel aside. The two men, two old soldiers. You have to imagine the scene.
+This is a man who fought the CIA, who was blasted by people like Dulles, and who came out on top every single time. And who led Army Intelligence and who completely reorganized the Army R&D inside the Pentagon. Completely reorganized it to make what this book is about possible. So this man and the colonel were friends well after both men retired. General Trudeau went on to be a consultant to industry, had his own industrial consulting firm. Worked, I think, for Gulf Oil in Pennsylvania. He was a good friend of the colonels for many, many years afterwards. The two men had an oath. The oath was very simple. We will maintain our silence while we're both alive. When the general was sick, called the colonel aside. The two men, two old soldiers. You have to imagine the scene.
 
 [00:39:27] Art Bell:  
 I can.

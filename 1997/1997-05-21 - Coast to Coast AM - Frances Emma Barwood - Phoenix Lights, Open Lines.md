@@ -3152,7 +3152,7 @@ Mm-hmm. Oh yeah, it's been on.
 Why is this so much of a supposed denial, we'll say?
 
 [03:09:20] Art Bell:  
-I'm not sure it's exactly a denial because they can't deny what's captured on film. What they're saying is, the city is saying we don't have the facilities to investigate that. We don't investigate that kind of thing. We can't do it. They're saying the air force ought to do it. The Air Force is saying we don't investigate that kind of thing. And I'm sitting here thinking, well, if the city fathers of a city that size don't care that something that big is hovering over them, that nobody knows what it is, then what good are they? And if the Air Force, who is supposed to be protecting our skies and our national security, isn't concerned about something that big hovering over major U.S. cities airspace, then what? Then what good are they?
+I'm not sure it's exactly a denial because they can't deny what's captured on film. What they're saying is, the city is saying we don't have the facilities to investigate that. We don't investigate that kind of thing. We can't do it. They're saying the Air Force ought to do it. The Air Force is saying we don't investigate that kind of thing. And I'm sitting here thinking, well, if the city fathers of a city that size don't care that something that big is hovering over them, that nobody knows what it is, then what good are they? And if the Air Force, who is supposed to be protecting our skies and our national security, isn't concerned about something that big hovering over major U.S. cities airspace, then what? Then what good are they?
 
 [03:10:06] Caller 30 (Morris):  
 Well, that depends on what you consider national. Oh, I'm sorry. By the way, I'm calling from Seattle.

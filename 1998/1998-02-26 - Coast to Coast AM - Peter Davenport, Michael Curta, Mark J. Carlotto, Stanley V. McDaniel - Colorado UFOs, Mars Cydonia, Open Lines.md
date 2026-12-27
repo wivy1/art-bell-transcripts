@@ -218,7 +218,7 @@ Thank you. If we pick up where we left off, we were talking about the sighting o
 Sulfur,
 
 [00:21:11] Michael Curta:  
-Sulfur, which is unusual. I've talked to a couple of people, and somebody has told me that JP-4 jet fuel has a very sickening sweet smell to it. Art, being in the air force, can you confirm that?
+Sulfur, which is unusual. I've talked to a couple of people, and somebody has told me that JP-4 jet fuel has a very sickening sweet smell to it. Art, being in the Air Force, can you confirm that?
 
 [00:21:27] Art Bell:  
 No, no, okay, I cannot. No, I'm sorry, I was a medic. I got close, but I don't recall the specific odor.

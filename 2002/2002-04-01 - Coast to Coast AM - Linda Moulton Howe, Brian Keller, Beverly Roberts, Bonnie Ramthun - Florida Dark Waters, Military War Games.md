@@ -623,7 +623,7 @@ And something else about space too is that think of what's up there floating aro
 Oh yeah.
 
 [00:59:50] Bonnie Ramthun:  
-You take away that satellite system, and it isn't just that the army can't talk to each other or the air force can't talk.
+You take away that satellite system, and it isn't just that the Army can't talk to each other or the Air Force can't talk.
 
 [00:59:55] Art Bell:  
 Well, well, it happened, Bonnie. One of the satellites went out. I think it was a Hughes satellite. I'm not sure about that. It was a couple years ago, and exactly that scenario played out. Doctors were not getting pages. All kinds of ATMs were shutting down.
