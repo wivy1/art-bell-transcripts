@@ -1006,22 +1006,40 @@ Executed. No, as far as I know, their trials are pending. There will be continui
 Okay. Well, thank you very much.
 
 [01:13:21] Art Bell:  
-All right. Take care. East of the Rockies, you're on the air.
+All right. Take care. East of the Rockies, you're on the air. Hi.
 
-[01:13:25] Caller 22 (Scott):  
-Hi. Hi. This is Scott from Madison. Hi, Scott. And you were talking about this thing with drugs being up and crime down and not understanding it. Well, I can understand it perfectly because I've been doing drugs since I was thirteen, and I have never committed a crime.
+[01:13:26] Caller 22 (Scott):  
+Hi. This is Scott from Madison.
+
+[01:13:28] Art Bell:  
+Hi, Scott.
+
+[01:13:29] Caller 22 (Scott):  
+And you were talking about this thing with drugs being up and crime down and not understanding it.
+
+[01:13:36] Art Bell:  
+Mm-hmm.
+
+[01:13:36] Caller 22 (Scott):  
+Well, I can understand it perfectly because I've been doing drugs since I was thirteen, and I have never committed a crime.
 
 [01:13:44] Art Bell:  
 Do you think you are the rule or the exception?
 
 [01:13:48] Caller 22 (Scott):  
-Well, I don't think I'm the rule, but I know a lot of other people that also do drugs. Well,
+Well, I don't think I'm the rule, but I know a lot of other people that also do drugs and-
 
 [01:13:53] Art Bell:  
-I had always heard figures like 60% or better, sometimes better, of the people that are in jail are in jail because of drug-related crimes. Now, the president said specifically that even youth crime is down, but youth drug use is up. So, to me, if that be true, then then the connection that everybody says is absolute between crime and drugs can't be true. I'm just confused.
+Mm-hmm.
+
+[01:13:54] Caller 22 (Scott):  
+Don't-
+
+[01:13:54] Art Bell:  
+Well, I had always heard figures like 60% or better, sometimes better, of the people that are in jail are in jail because of drug-related crimes. Now, the president said specifically that even youth crime is down, but youth drug use is up. So, to me, if that be true, then then the connection that everybody says is absolute between crime and drugs can't be true. I'm just confused.
 
 [01:14:26] Caller 22 (Scott):  
-Maybe it has something to do with the particular type of drug. Like maybe.
+Maybe it has something to do with the particular type of drug. Like maybe more addictive ones.
 
 [01:14:30] Art Bell:  
 Well, the use of crack, the use of crack in the last year is up 166%. Heroin by slightly less.
@@ -1036,7 +1054,7 @@ Juvenile, juvenile age groups.
 Wow.
 
 [01:14:47] Art Bell:  
-Whoa. Like wow, man. All right, thank you very much for the call. That's true. And so, if what the president said is true, then I am confused. First-time caller line, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
+Yeah, whoa. Like wow, man. All right, thank you very much for the call. That's true. And so, if what the president said is true, then I am confused. First-time caller line, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [01:15:09] Caller 23:  
 Hey, how you doing, Art?
