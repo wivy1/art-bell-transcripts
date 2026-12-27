@@ -2005,7 +2005,7 @@ Right, an air conditioner in an in the areas where we live, you're going to need
 Yeah.
 
 [02:43:56] Art Bell:  
-You're going to need an awful lot of power for a full, you know, like four or five ton air conditioner.
+You're going to need an awful lot of power for a full, you know, like 4 or 5 ton air conditioner.
 
 [02:44:00] Caller 7 (Jonathan):  
 Yeah, but at least you could at least help it.

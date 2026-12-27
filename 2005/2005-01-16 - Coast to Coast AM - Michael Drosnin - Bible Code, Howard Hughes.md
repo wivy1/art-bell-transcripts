@@ -100,7 +100,7 @@ Out here in the desert, we really had like 3 inches of rain in about two days' t
 Yeah, that's right. Well, actually, you know, I heard some areas got up to 10 inches or something absolutely incredible like that.
 
 [00:19:54] Caller 1 (Michael):  
-Such as the La Conchita area, they said something about eight to nine inches, and it's right on the coast.
+Such as the La Conchita area, they said something about 8 to 9 inches, and it's right on the coast.
 
 [00:20:00] Art Bell:  
 Well, you know, we can, in a way, in a lot of ways, we should thank our lucky stars that it was not worse, and it surely could have been worse. In other words, with all of that rain, with the fires having occurred the previous year, and that amount of rain, frankly, I expected bad as it is, and tragic as what happened is, I expected a lot worse. And I thought a lot of the areas that had burned, just incredibly burned, maybe we got slightly lucky. In other words, perhaps there was just enough time for a little bit of greenery to sprout out after the fires and before the rain, just enough greenery to keep a real disaster from having occurred. I don't know. Well, what happened certainly is a real disaster, but it could have been worse. We're going to take a quick break here at the bottom of the hour, and then I'm going to fulfill a promise. No, we don't want that. We want to rock like that. Anyway, from the high desert, everybody, where I'm happy to say it's now dry and the humidity is down. I'm Art Bell, and this is Coast to Coast AM. In the darkness.

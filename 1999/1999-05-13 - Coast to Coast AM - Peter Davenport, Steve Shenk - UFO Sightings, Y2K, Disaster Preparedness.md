@@ -38,7 +38,7 @@ That's right. I couldn't agree more with a statement, Art. Actually, my reaction
 Yep.
 
 [00:11:03] Peter Davenport:  
-Was at least, Art, one mile in width, and we think the evidence places it between two and three miles wide, and it was longer than it was wide. I have a videotape of that object. I am not speaking of the lights that were seen at 9:30 or 10 o'clock that night. I'm talking about the object that was seen at 8:15.
+Was at least, Art, one mile in width, and we think the evidence places it between 2 and 3 miles wide, and it was longer than it was wide. I have a videotape of that object. I am not speaking of the lights that were seen at 9:30 or 10 o'clock that night. I'm talking about the object that was seen at 8:15.
 
 [00:11:26] Art Bell:  
 Right.

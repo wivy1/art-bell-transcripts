@@ -788,7 +788,7 @@ Yes, there is.
 Brad, hold on. We're up at the top of the hour. Tails. The scientist says he can give us tails now, not only wings but tails too. That's another story.
 
 [01:26:35] Art Bell:  
-We're talking about giants. Some with horns, some with tails. Who may have been here very, very, very long ago. And when you say giants, there's something else that comes to mind, and we'll get to that in a moment. Once again, here is Brad Steiger. Brad, when you talk about giants, and you know, seven and eight feet tall giants, and I don't know about horns and tails, but giants certainly would come to mind. I mean, what are all these reports of Bigfoot? After all, if not either a relative of, a relic of, or in some way related to what we're talking about right now, what do you think?
+We're talking about giants. Some with horns, some with tails. Who may have been here very, very, very long ago. And when you say giants, there's something else that comes to mind, and we'll get to that in a moment. Once again, here is Brad Steiger. Brad, when you talk about giants, and you know, 7 and 8 feet tall giants, and I don't know about horns and tails, but giants certainly would come to mind. I mean, what are all these reports of Bigfoot? After all, if not either a relative of, a relic of, or in some way related to what we're talking about right now, what do you think?
 
 [01:27:20] Brad Steiger:  
 I think we have to think about that. That we were hoping the special would be 90 minutes long, but Discovery Learning Channel said an hour, and in the half hour you won't see. We did go into the Bigfoot giant link.
@@ -815,7 +815,7 @@ Well, there again, I'm glad you brought that up because we have to distinguish t
 Right.
 
 [01:30:41] Brad Steiger:  
-So you see, at that time, then there would have been more favorable atmospheric conditions. There would have been the greater oxygen. There would have the ozone layer wouldn't have been perforated. Would have been a lot thicker. Now he has then simulated what he thinks would be our prehistoric environment and has put species of fish and so forth in there and is creating giants. What would be normally a three or four inch fish is now 22 inches long in this particular environment.
+So you see, at that time, then there would have been more favorable atmospheric conditions. There would have been the greater oxygen. There would have the ozone layer wouldn't have been perforated. Would have been a lot thicker. Now he has then simulated what he thinks would be our prehistoric environment and has put species of fish and so forth in there and is creating giants. What would be normally a 3 or 4 inch fish is now 22 inches long in this particular environment.
 
 [01:31:13] Art Bell:  
 Oh really?

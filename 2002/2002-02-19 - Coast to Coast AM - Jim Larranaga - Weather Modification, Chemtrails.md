@@ -1648,7 +1648,7 @@ Oh yes, hello, Art. This is Keith from Hamilton, Ontario.
 Yes, sir.
 
 [02:22:38] Caller 18 (Keith):  
-This winter, Buffalo, New York, I was just bombarded with snow. Toronto even had to help out. The snow was about eight or nine feet deep. If you remember.
+This winter, Buffalo, New York, I was just bombarded with snow. Toronto even had to help out. The snow was about 8 or 9 feet deep. If you remember.
 
 [02:22:47] Art Bell:  
 I remember very well. Yes.

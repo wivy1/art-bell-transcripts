@@ -890,7 +890,7 @@ No, but either it's going to fall.
 Yeah, you do what you can. I guess that was heroic, very heroic of you. Not maybe too smart, but heroic.
 
 [00:48:18] Caller 15 (Charles):  
-No, not too smart. I have never been too smart. But this tree, I swear, I could you could see it being uprooted two or three inches each time, and I thought it was going to go completely over.
+No, not too smart. I have never been too smart. But this tree, I swear, I could you could see it being uprooted 2 or 3 inches each time, and I thought it was going to go completely over.
 
 [00:48:29] Art Bell:  
 Oh, you mean so? In other words, it was just sort of like slowly coming up out of the ground.

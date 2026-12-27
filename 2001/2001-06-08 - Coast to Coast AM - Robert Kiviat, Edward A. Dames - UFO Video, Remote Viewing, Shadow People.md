@@ -152,7 +152,7 @@ Exactly. Never that there's an object out there that- you know what, guys? We do
 Robert, real quickly, at best, how much of the screen was filled with this object at the best point?
 
 [00:19:09] Robert Kiviat:  
-Great question. When you have a- let's say you have a 19-inch television screen. At some point, right directly in the middle, it's about six or seven inches.
+Great question. When you have a- let's say you have a 19-inch television screen. At some point, right directly in the middle, it's about 6 or 7 inches.
 
 [00:19:16] Art Bell:  
 Really, really, that's pretty big.

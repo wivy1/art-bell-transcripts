@@ -655,7 +655,7 @@ No, they strap you on tables sometimes.
 No.
 
 [00:49:49] Art Bell:  
-Have you ever seen a needle about eight or nine inches long?
+Have you ever seen a needle about 8 or 9 inches long?
 
 [00:49:52] Caller 10:  
 No.

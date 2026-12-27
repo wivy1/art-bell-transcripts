@@ -185,7 +185,7 @@ But we were using their same data, and it's just that I think probably I took a 
 Right.
 
 [00:15:12] Stan Deyo:  
-And we'll get a signature change; it'll go hot and then it'll go cold, four or five degrees both ways in centigrade, within a day or two. And we've just gotten a signature like that under Japan. You know, today this is the 36- to 72-hour signal we got, and
+And we'll get a signature change; it'll go hot and then it'll go cold, 4 or 5 degrees both ways in centigrade, within a day or two. And we've just gotten a signature like that under Japan. You know, today this is the 36- to 72-hour signal we got, and
 
 [00:15:30] Art Bell:  
 So you're saying there's about to be an earthquake in Japan?
@@ -458,7 +458,7 @@ Yeah. Yeah.
 These are big changes. They are. If the North Pole melts and the South Pole's sliding away, and you're talking about any even fraction of 200 feet, that's all of the coastline, Stan.
 
 [00:37:01] Stan Deyo:  
-Well, look, even a few feet, even two or three feet, if you know run that up and then right angles, draw a line back to where it cuts off your coastline.
+Well, look, even a few feet, even 2 or 3 feet, if you know run that up and then right angles, draw a line back to where it cuts off your coastline.
 
 [00:37:08] Art Bell:  
 Right away, it's goodbye, New Orleans.

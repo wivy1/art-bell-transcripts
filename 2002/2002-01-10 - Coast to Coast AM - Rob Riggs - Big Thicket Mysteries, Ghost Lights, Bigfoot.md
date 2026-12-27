@@ -1640,7 +1640,7 @@ Yes, yes. And well, I actually grew up in the Sour Lake area, and I spent most o
 Right.
 
 [01:39:50] Caller 3 (Travis):  
-And I've been sitting in a deer blind, looking down a pipeline, and seeing a man cross the road. And we're talking about a distance two or three miles. And it's not uncommon to see something like that because there's you know it's a big common lease. Lots of people hunt on it, but there weren't that many people up at the lease that day. I came back to camp, asked who was down there because we all have to sign in before we go out and hunt, and nobody was down in that area. In addition to that, just lots of strange noises early, early in the morning and late at night.
+And I've been sitting in a deer blind, looking down a pipeline, and seeing a man cross the road. And we're talking about a distance 2 or 3 miles. And it's not uncommon to see something like that because there's you know it's a big common lease. Lots of people hunt on it, but there weren't that many people up at the lease that day. I came back to camp, asked who was down there because we all have to sign in before we go out and hunt, and nobody was down in that area. In addition to that, just lots of strange noises early, early in the morning and late at night.
 
 [01:40:25] Rob Riggs:  
 Right. Can you describe those noises?

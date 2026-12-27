@@ -407,7 +407,7 @@ And they put a whole bunch of new systems in, and obviously in that refurbishmen
 Sure.
 
 [00:44:05] Richard C. Hoagland:  
-In the shuttle, it's deafening, and the vibr- you could actually see in some of the launch footage this afternoon that they downlinked from the shuttle when they taped during ascent. You could see them sitting in their couches, and I mean these couches are massive bolted structures to the framework of the shuttle itself, and they're vibrating back and forth by as much as two or three inches. That's the amount of power and the amount of vibration that's shaking everything in that spacecraft. That's why they call them space rated systems. It's not so much what happens when you're in orbit.
+In the shuttle, it's deafening, and the vibr- you could actually see in some of the launch footage this afternoon that they downlinked from the shuttle when they taped during ascent. You could see them sitting in their couches, and I mean these couches are massive bolted structures to the framework of the shuttle itself, and they're vibrating back and forth by as much as 2 or 3 inches. That's the amount of power and the amount of vibration that's shaking everything in that spacecraft. That's why they call them space rated systems. It's not so much what happens when you're in orbit.
 
 [00:44:41] Art Bell:  
 Yes,
@@ -950,7 +950,7 @@ And it found there are two regions on Mars that bulge above the mean datum or th
 So you're telling me there's water at these two bulge points.
 
 [01:14:39] Richard C. Hoagland:  
-Exactly underground. And remember, this neutron data comes from down to three or four feet.
+Exactly underground. And remember, this neutron data comes from down to 3 or 4 feet.
 
 [01:14:44] Art Bell:  
 And where you see the red going to orange in Arabia, there,

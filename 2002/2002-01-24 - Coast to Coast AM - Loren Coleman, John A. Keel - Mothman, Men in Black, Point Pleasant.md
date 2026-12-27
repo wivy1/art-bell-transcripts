@@ -431,7 +431,7 @@ I know many of the people who have been on your show, and yeah, it's illogical t
 Loren Coleman called, got through actually just before you were to come on the air here. That wasn't a planned thing. He just got through, and I admitted to him, and I'm going to admit the same thing to you. All of these years that I've done the paranormal and things about the paranormal, I've traveled a lot of different paths, but the only thing I've known about Mothman was an occasional caller who would reference Mothman, and I'd always say, well, I don't know a lot about it, and your name would come up, and so, anyway, here we are finally. What is Mothman?
 
 [00:56:20] John A. Keel:  
-Oh, it all began about 35 years ago, so that's in terms of generations, that's like three generations, and by modern standards, you know, it's easy to forget it. Mothman appeared in West Virginia in 1966, and there were frequent appearances of this creature, which was described as being about seven or eight feet tall, which is pretty big.
+Oh, it all began about 35 years ago, so that's in terms of generations, that's like three generations, and by modern standards, you know, it's easy to forget it. Mothman appeared in West Virginia in 1966, and there were frequent appearances of this creature, which was described as being about 7 or 8 feet tall, which is pretty big.
 
 [00:56:51] Art Bell:  
 Oh, yes.

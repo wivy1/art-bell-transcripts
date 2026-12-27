@@ -1355,7 +1355,7 @@ Outside of Woodland, Washington, and they sent first the farmer had sent the jaw
 Oh, they lost it.
 
 [02:05:17] Robert W. Morgan:  
-Oh, yeah, they lost it. And University of Miami is guilty of the same thing. There was a femur down there that was huge, just absolutely long, and it was hanging in a curio shop. And one of the anthropologists took it in, and it disappeared. And outside of a little town called Ashtabula, Ohio, there had been a graveyard found up there when they first started clearing the land for the city, and they discovered these bodies that were in excess of between six and seven feet tall. And you know, our ancestors were not that tall. If you look at the, go to the museum and take a look at the riding habit of George Custer. You know, he was about five foot three.
+Oh, yeah, they lost it. And University of Miami is guilty of the same thing. There was a femur down there that was huge, just absolutely long, and it was hanging in a curio shop. And one of the anthropologists took it in, and it disappeared. And outside of a little town called Ashtabula, Ohio, there had been a graveyard found up there when they first started clearing the land for the city, and they discovered these bodies that were in excess of between 6 and 7 feet tall. And you know, our ancestors were not that tall. If you look at the, go to the museum and take a look at the riding habit of George Custer. You know, he was about five foot three.
 
 [02:05:57] Art Bell:  
 Yeah, it's true. We have grown taller and taller as time has gone on. Genetically, we're getting taller.

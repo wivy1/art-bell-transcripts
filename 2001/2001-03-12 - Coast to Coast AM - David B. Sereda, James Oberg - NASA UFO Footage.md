@@ -1699,7 +1699,7 @@ And they're 200 miles up. So do the math. How big? How wide in the sky would tha
 No, you're talking about something 300 miles away from the Earth, James. It's a long ways away.
 
 [02:18:58] James Oberg:  
-And something two or three miles wide.
+And something 2 or 3 miles wide.
 
 [02:19:00] David B. Sereda:  
 No, I don't think you would see it.
@@ -1795,7 +1795,7 @@ As a comet burns as it approaches our sun, same theory, James.
 It burns up.
 
 [02:22:48] James Oberg:  
-Yeah, very slowly, and passes the sun. Well, lots of times, not really slowly. We had ice problems on the space shuttle. Occasionally, there'd be ice build up around some of the vents, and then one of the wastewater dumps. They had this three or four foot long icicle built up there, and they couldn't get to melt. They were turning to the sun and just wouldn't melt. So I don't understand this idea about ice vaporizing in the intense sunlight.
+Yeah, very slowly, and passes the sun. Well, lots of times, not really slowly. We had ice problems on the space shuttle. Occasionally, there'd be ice build up around some of the vents, and then one of the wastewater dumps. They had this 3 or 4 foot long icicle built up there, and they couldn't get to melt. They were turning to the sun and just wouldn't melt. So I don't understand this idea about ice vaporizing in the intense sunlight.
 
 [02:23:14] David B. Sereda:  
 Well, I got Joe Nuth to agree with me with that, and that's the head of astrochemistry at NASA. I don't. I'm not going to argue with you with things that happen on ice on the shuttle itself that may have been shaded from the sun. The idea.

@@ -977,7 +977,7 @@ Yes.
 Just goes to show, you know, because of the tribal instincts we all have.
 
 [02:04:55] Art Bell:  
-Yeah, imagine three or four feet high, no particular human characteristics, slanty eyes, and maybe green in color. Now that ought to do it right there.
+Yeah, imagine 3 or 4 feet high, no particular human characteristics, slanty eyes, and maybe green in color. Now that ought to do it right there.
 
 [02:05:06] Caller 6 (Mark):  
 Right, right. But anyway, great show, and keep up the good work, and hopefully I'm right up the road here from Dr. Richard Hoagland. I'd like to meet him sometime.

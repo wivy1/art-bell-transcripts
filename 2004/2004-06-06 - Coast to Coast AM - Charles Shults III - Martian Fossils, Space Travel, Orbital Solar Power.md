@@ -1635,7 +1635,7 @@ Yes, it's an excellent question, and understand that anyone who understands RC o
 Even little tiny things.
 
 [02:22:30] Charles Shults III:  
-They wouldn't have to be large. There are remote control cars the size of a quarter these days. Now, just imagine putting that sort of technology with a battery inside an electric airplane or a small gas-powered airplane, six or seven inches long. I know I've got video cameras here, small as a dime,
+They wouldn't have to be large. There are remote control cars the size of a quarter these days. Now, just imagine putting that sort of technology with a battery inside an electric airplane or a small gas-powered airplane, 6 or 7 inches long. I know I've got video cameras here, small as a dime,
 
 [02:22:48] Art Bell:  
 And of course, with our constellation of satellites, we can control anything like that, just sort of joystick from thousands of miles away, if need be.

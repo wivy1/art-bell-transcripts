@@ -1094,7 +1094,7 @@ Red.
 Red.
 
 [01:37:08] Jonathan Reed:  
-Cherry, dark red. Like ours. Color is ours. But let me explain. The second I hit this thing, and it fell to the ground, so did I, with a crippling sickness that overtook me just like a freight train. I was so sick instantly that I had terrible nausea. I was throwing up for what seemed like an eternity. I had diarrhea. I could not stand. I could not even move for probably 30 minutes without just crawling maybe two or three feet in a circle. I could not get up.
+Cherry, dark red. Like ours. Color is ours. But let me explain. The second I hit this thing, and it fell to the ground, so did I, with a crippling sickness that overtook me just like a freight train. I was so sick instantly that I had terrible nausea. I was throwing up for what seemed like an eternity. I had diarrhea. I could not stand. I could not even move for probably 30 minutes without just crawling maybe 2 or 3 feet in a circle. I could not get up.
 
 [01:37:41] Art Bell:  
 All right, that's shock. You were in shock.

@@ -209,7 +209,7 @@ Thumper the Rubber Man. Thumper the Rubber Man. I don't know where that name cam
 Now, is this thing large, small?
 
 [00:34:49] Jeremy Meador:  
-She said that it was about the size of an average man, so about five to six feet tall. It wasn't,
+She said that it was about the size of an average man, so about 5 to 6 feet tall. It wasn't,
 
 [00:34:54] Art Bell:  
 But with pincers.

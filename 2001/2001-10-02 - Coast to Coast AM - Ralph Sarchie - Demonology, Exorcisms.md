@@ -596,7 +596,7 @@ Well, what we were seeing in one particular photograph that stands out in my min
 I would imagine there's an incredible amount of that kind of energy in that area.
 
 [00:46:48] Ralph Sarchie:  
-Well, from what I see, like I said, there was hundreds of them in this particular photograph, and the officer that took the photograph had stepped over to his left about maybe two or three feet and snapped another photograph within a minute's time.
+Well, from what I see, like I said, there was hundreds of them in this particular photograph, and the officer that took the photograph had stepped over to his left about maybe 2 or 3 feet and snapped another photograph within a minute's time.
 
 [00:47:03] Art Bell:  
 Right.

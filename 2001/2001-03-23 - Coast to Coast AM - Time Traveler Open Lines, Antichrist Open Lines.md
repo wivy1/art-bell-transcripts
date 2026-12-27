@@ -2089,7 +2089,7 @@ Now, I had decided to stash it, and I had on the side of the road. I stood for a
 Yes.
 
 [01:39:46] Caller 15:  
-However, I only coasted two or three yards. There seemed to be a force pushing me backwards, and at the same time, I felt this sensation. You know, whenever you've been on a swing, you know how you hit the high point of a swing, all of a sudden you get like a queasy little sensation in your stomach.
+However, I only coasted 2 or 3 yards. There seemed to be a force pushing me backwards, and at the same time, I felt this sensation. You know, whenever you've been on a swing, you know how you hit the high point of a swing, all of a sudden you get like a queasy little sensation in your stomach.
 
 [01:40:02] Art Bell:  
 Oh yes.

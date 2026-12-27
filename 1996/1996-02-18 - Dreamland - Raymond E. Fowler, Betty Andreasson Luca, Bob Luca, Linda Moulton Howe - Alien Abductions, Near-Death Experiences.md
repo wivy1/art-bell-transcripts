@@ -298,7 +298,7 @@ I think that God continues to speak to us. Of course, the Christian view where J
 What can you describe for us, Betty, as best you're able to, what these creatures looked like?
 
 [00:45:08] Betty Andreasson Luca:  
-Well, the tall elders are white, have white hair, very pale skin, pale blue eyes, high cheekbones, and they were in a white robe, did not have any shoes on at all. And the smaller ones, which they said were watchers, were about three to five feet tall, had very large heads, gray skin, and had very large black eyes. I was later told by the elders that these gray watchers were their remote imaging surrogates, and they were connected to them through bi-electric mind projections.
+Well, the tall elders are white, have white hair, very pale skin, pale blue eyes, high cheekbones, and they were in a white robe, did not have any shoes on at all. And the smaller ones, which they said were watchers, were about 3 to 5 feet tall, had very large heads, gray skin, and had very large black eyes. I was later told by the elders that these gray watchers were their remote imaging surrogates, and they were connected to them through bi-electric mind projections.
 
 [00:45:56] Art Bell:  
 So, in other words, these are a combination of biological, their beings and machines.

@@ -439,7 +439,7 @@ What had happened was it stepped in my door. It was.
 Tell me what it looked like.
 
 [00:49:40] Caller 3:  
-It was about six or seven feet tall. It was a figure of a dog. Believe it or not.
+It was about 6 or 7 feet tall. It was a figure of a dog. Believe it or not.
 
 [00:49:46] Art Bell:  
 Oh, brother.
@@ -1960,7 +1960,7 @@ And their car was back there on the westbound side.
 Right.
 
 [03:04:12] Caller 18:  
-So he comes back about a week later. He's telling his other driver about it. He says, just wait a minute. He says, don't finish the story. Because I can tell you exactly what happened. He says, you were going that way. You stopped to help them. The next thing you know, five minutes later, another driver on the other side of the road going the other way. These are going that way. He says, yeah, that's exactly what happened. He says, "You know what?" He says, "I saw the exact same thing about a year ago." So another driver. They told him. They did a bit of investigating, and apparently, about 20 years before that, there was a big dance like a prom, and these this couple had pulled over on the side of the road, and they broke down, pulled over on the side of the road, and apparently somebody hit them or something to kill them, and they must have been going back and forth, seen like a two or three mile stretch, walking back and forth like they were lost in time or something.
+So he comes back about a week later. He's telling his other driver about it. He says, just wait a minute. He says, don't finish the story. Because I can tell you exactly what happened. He says, you were going that way. You stopped to help them. The next thing you know, five minutes later, another driver on the other side of the road going the other way. These are going that way. He says, yeah, that's exactly what happened. He says, "You know what?" He says, "I saw the exact same thing about a year ago." So another driver. They told him. They did a bit of investigating, and apparently, about 20 years before that, there was a big dance like a prom, and these this couple had pulled over on the side of the road, and they broke down, pulled over on the side of the road, and apparently somebody hit them or something to kill them, and they must have been going back and forth, seen like a 2 or 3 mile stretch, walking back and forth like they were lost in time or something.
 
 [03:04:58] Art Bell:  
 Oh God! And you say a lot of truckers know about this?

@@ -2551,10 +2551,10 @@ Different location.
 In a different location. How how different? I mean, 10 feet from where you are, a half mile. What?
 
 [02:26:40] John Hutchison:  
-No, no, I would say maybe five, six feet.
+No, no, I would say maybe 5, 6 feet.
 
 [02:26:43] Art Bell:  
-Five or six feet away, and when they reappear, which is how long generally? How long are they actually gone to your eyes?
+5 or 6 feet away, and when they reappear, which is how long generally? How long are they actually gone to your eyes?
 
 [02:26:49] John Hutchison:  
 From our eyes, it seems like it could be. They were there and they're not there, and then well, we're too busy with the experiment. Then later on, we shut down and make sure everything shorted out. Then we find a thing.

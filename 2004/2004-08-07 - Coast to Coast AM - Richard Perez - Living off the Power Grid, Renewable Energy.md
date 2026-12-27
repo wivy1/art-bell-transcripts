@@ -975,7 +975,7 @@ Just from radiation and convection off the slab.
 Huh.
 
 [00:59:38] Richard Perez:  
-And the slab will store three to four days of heat for the house. Once we get it warm, and I mean warm, my wife Karen and I have walked around on it barefoot, and it is distinctly warm to the touch. And when there's snow on the ground outside, we used to have a wood stove, and we still have one for backup, and although we don't burn it much, we cut our wood consumption. And we're in a place where we get three and four feet of snow during a winter. We've cut our wood consumption from four to five cords a winter down to half a cord of wood per winter.
+And the slab will store three to four days of heat for the house. Once we get it warm, and I mean warm, my wife Karen and I have walked around on it barefoot, and it is distinctly warm to the touch. And when there's snow on the ground outside, we used to have a wood stove, and we still have one for backup, and although we don't burn it much, we cut our wood consumption. And we're in a place where we get 3 and 4 feet of snow during a winter. We've cut our wood consumption from 4 to 5 cords a winter down to half a cord of wood per winter.
 
 [01:00:15] Art Bell:  
 Gee, that's more for aesthetics than real heat.

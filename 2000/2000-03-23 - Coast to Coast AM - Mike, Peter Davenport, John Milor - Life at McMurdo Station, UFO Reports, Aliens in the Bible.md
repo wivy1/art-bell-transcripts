@@ -209,7 +209,7 @@ The seasonal ice right here by McMurdo. I mentioned that Ross Ice Shelf itself, 
 2 miles.
 
 [00:14:20] Mike:  
-And that's where it's 300 feet thick. And that part doesn't really melt away seasonally. But where we're at is traditionally the point where the water comes to, which is why all of the early explorers chose this spot to embark. The seasonal ice will get to be about six to eight feet thick, I'm told. And believe it or not, they this past summer landed a fully loaded C-5 on that ice.
+And that's where it's 300 feet thick. And that part doesn't really melt away seasonally. But where we're at is traditionally the point where the water comes to, which is why all of the early explorers chose this spot to embark. The seasonal ice will get to be about 6 to 8 feet thick, I'm told. And believe it or not, they this past summer landed a fully loaded C-5 on that ice.
 
 [00:14:47] Art Bell:  
 On that ice? Oh my goodness! 6 feet, 6 feet of ice. How far out does the ice freeze from the shore eventually, or in the dead of winter? How far out does it go?

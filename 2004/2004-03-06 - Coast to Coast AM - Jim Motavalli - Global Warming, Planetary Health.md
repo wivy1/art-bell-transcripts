@@ -865,7 +865,7 @@ And we're facing, I think, globally, we've seen the population increase dramatic
 Okay, there's another big argument, and you know, for the sake of being the devil here, I'll take the other side of it. People say there are vast unused areas. This whole talk of population increase being a danger is absolute bunk. This planet can support three or four times as many people as here right now, or twenty times, no problem. Don't even talk about it. Don't even worry about it.
 
 [01:17:03] Jim Motavalli:  
-Well, depends on what you mean by support. I mean, one way we could support people is if everyone switched to a vegetarian diet, since we use something like six or seven pounds of grain to create one pound of meat. Another way of looking at that is, if you just took the grain we feed to animals right now, you'd have enough food to feed about 8.3 billion people. So if we were all vegetarians, we'd be doing great.
+Well, depends on what you mean by support. I mean, one way we could support people is if everyone switched to a vegetarian diet, since we use something like 6 or 7 pounds of grain to create one pound of meat. Another way of looking at that is, if you just took the grain we feed to animals right now, you'd have enough food to feed about 8.3 billion people. So if we were all vegetarians, we'd be doing great.
 
 [01:17:31] Art Bell:  
 But we're not.
@@ -1191,7 +1191,7 @@ And one way that that manifests itself is what's called coral bleaching, which m
 As a result of what?
 
 [01:40:06] Jim Motavalli:  
-As a result of warmer warmer water. The coral is very, very sensitive to climate change and to warmer water. And a temperature of just one or two degrees Fahrenheit warmer can affect this change.
+As a result of warmer warmer water. The coral is very, very sensitive to climate change and to warmer water. And a temperature of just 1 or 2 degrees Fahrenheit warmer can affect this change.
 
 [01:40:22] Art Bell:  
 Uh huh.

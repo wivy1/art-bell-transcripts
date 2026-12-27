@@ -658,7 +658,7 @@ Yes.
 Okay. Just blurt it out. What is it?
 
 [00:54:45] Caller 7 (Jim):  
-Okay. Well, Antarctica is covered by about four or five miles of ice in thickness, and Lisa Moulton Howe will back up some of this.
+Okay. Well, Antarctica is covered by about 4 or 5 miles of ice in thickness, and Lisa Moulton Howe will back up some of this.
 
 [00:54:59] Art Bell:  
 Linda Moulton Howe.

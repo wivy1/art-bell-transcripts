@@ -2058,7 +2058,7 @@ I don't know at what point, you know, you say enough. I'm the hell out of here.
 Yeah. Well, luckily enough, actually, I guess we're probably moving for good or bad. You know, it has nothing to do with the house. I have another job opportunity somewhere else.
 
 [01:46:17] Art Bell:  
-If something seven or eight feet tall, black, and obviously not exactly human as we understand it, were to begin approaching you, and you had a gun,
+If something 7 or 8 feet tall, black, and obviously not exactly human as we understand it, were to begin approaching you, and you had a gun,
 
 [01:46:29] Caller 7 (Doug):  
 Right?

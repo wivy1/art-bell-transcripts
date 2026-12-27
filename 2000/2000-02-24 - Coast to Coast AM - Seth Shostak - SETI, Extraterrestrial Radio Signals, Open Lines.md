@@ -1523,7 +1523,7 @@ Roughly.
 Okay.
 
 [01:45:49] Seth Shostak:  
-And that's you know the distance to the nearest star is on the order of four or five light years. So within 60 light years, there on the order of several thousand stars.
+And that's you know the distance to the nearest star is on the order of 4 or 5 light years. So within 60 light years, there on the order of several thousand stars.
 
 [01:46:01] Art Bell:  
 All right, then this question, realistically, at 60 light years from Earth right now, would those transmissions be detectable, realistically?

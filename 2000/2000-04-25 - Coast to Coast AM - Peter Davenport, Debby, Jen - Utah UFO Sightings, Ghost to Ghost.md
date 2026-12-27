@@ -2936,7 +2936,7 @@ And as it started rolling in and everything, everybody kind of got quiet. And th
 Of course, yes.
 
 [02:59:13] Caller 24:  
-They said that you know during that interview, he said that a lot of times they had got stuff, but nobody retrieved that information for two or three or four days. And they talked about how a satellite traveling past us, at half the speed of light, if you looked at it two or three days later in that same spot, well, it might be four or five degrees off, so you wouldn't find it again. And they took a map and they started putting these little pins up and everything, and they started laying out paper and showing us up in the stars where they had all those little the big Wow signal and some other good signals had come from that nobody had ever figured out.
+They said that you know during that interview, he said that a lot of times they had got stuff, but nobody retrieved that information for two or three or four days. And they talked about how a satellite traveling past us, at half the speed of light, if you looked at it two or three days later in that same spot, well, it might be 4 or 5 degrees off, so you wouldn't find it again. And they took a map and they started putting these little pins up and everything, and they started laying out paper and showing us up in the stars where they had all those little the big Wow signal and some other good signals had come from that nobody had ever figured out.
 
 [02:59:50] Art Bell:  
 And they were saying it was real.

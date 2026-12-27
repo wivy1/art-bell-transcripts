@@ -554,7 +554,7 @@ Things the same way.
 Mm-hmm.
 
 [00:57:32] George Zeiler:  
-So we take and do comparative analysis of what those witnesses see and glean from it the scientific information that we can, and then we take and do all the physical processes. So. Another one that grabbed me was the young little girls that first saw it in the picnic. Now, here's this park that he pulls into. Now, Stan Romanek pulled into a park where this family was having a picnic. Now, mind you, this is a nice day. They've just finished having an all-day picnic for a 10-year-old birthday. You know, the whole family's gathered, and it's just getting toward dusk. There's still about 68 or 70 degrees. You know, there's virtually no clouds in the sky. There's some clouds coming from the southeast, and a little breeze. You know, six or seven miles an hour-
+So we take and do comparative analysis of what those witnesses see and glean from it the scientific information that we can, and then we take and do all the physical processes. So. Another one that grabbed me was the young little girls that first saw it in the picnic. Now, here's this park that he pulls into. Now, Stan Romanek pulled into a park where this family was having a picnic. Now, mind you, this is a nice day. They've just finished having an all-day picnic for a 10-year-old birthday. You know, the whole family's gathered, and it's just getting toward dusk. There's still about 68 or 70 degrees. You know, there's virtually no clouds in the sky. There's some clouds coming from the southeast, and a little breeze. You know, 6 or 7 miles an hour-
 
 [00:58:27] Art Bell:  
 Right.

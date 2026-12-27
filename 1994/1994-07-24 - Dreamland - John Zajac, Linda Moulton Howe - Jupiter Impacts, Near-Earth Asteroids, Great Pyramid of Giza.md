@@ -1558,7 +1558,7 @@ Okay. Wildcard line, wildcard line. You're on the air with John Zajac. Hi.
 Hi. While we're talking about the asteroids and so forth, how big a piece would it take to hit the Earth with such force that it would sort of like pop and let hot stuff out from the inside?
 
 [01:59:09] John Zajac:  
-Well, well, good point. I'm not sure how much the hot stuff would come out, but surely in sizes that we're talking about, somewhere between two and five miles in diameter, we would probably move the Earth off its course somewhat. We would probably shake it off its axis. We would probably create a wobble.
+Well, well, good point. I'm not sure how much the hot stuff would come out, but surely in sizes that we're talking about, somewhere between 2 and 5 miles in diameter, we would probably move the Earth off its course somewhat. We would probably shake it off its axis. We would probably create a wobble.
 
 Aside from the earthquakes and the tidal waves, which would be over 300 feet high and circumvent the globe several times. By the way, 300-foot wave would probably climb 1,000-foot mountains without any difficulty. Aside from all of that, you know, it would certainly cause eruptions worldwide and certainly a lot of hot stuff coming out from where the impact was. But it would do other things too, like, like, like, like knock it off its axis, push it off its orbit, like create dust and debris.
 

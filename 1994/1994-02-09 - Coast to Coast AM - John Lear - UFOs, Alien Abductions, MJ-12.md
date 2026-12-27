@@ -584,7 +584,7 @@ Silica, silica. And it was kind of. What did you make of that?
 [00:58:50] John Lear:  
 Well, who knows? Maybe maybe it's tracking equipment, very sophisticated tracking equipment. Maybe it's something that was infinitely more complex. But once it's taken out and viewed, it dissolves into silica. I certainly don't know.
 
-There have been implants that have been taken out, have been taken out of the brain or fallen out of the nose. Other implants that look a little bit different. They're about the size of a BB. They're between two and three millimeters in diameter, and they have little wires sticking out from them.
+There have been implants that have been taken out, have been taken out of the brain or fallen out of the nose. Other implants that look a little bit different. They're about the size of a BB. They're between 2 and 3 millimeters in diameter, and they have little wires sticking out from them.
 
 [00:59:25] Art Bell:  
 And they actually can be sneezed out of the nose, can't they?

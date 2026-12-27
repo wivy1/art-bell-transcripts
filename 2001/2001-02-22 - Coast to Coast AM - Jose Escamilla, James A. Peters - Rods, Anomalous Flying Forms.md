@@ -812,7 +812,7 @@ We're looking at rods flying or swimming at anywhere from 65, maybe to about two
 That's fast.
 
 [01:00:52] Jose Escamilla:  
-Yeah, that's very fast. We've got some tank footage, man, taken by military photographer out of Sweden, and this tank is firing these shells. It's a rapid fire tank, and before the shell casings hit the ground, two rods fly right past the tank, and they were pretty good sized rods, maybe about three or four feet long.
+Yeah, that's very fast. We've got some tank footage, man, taken by military photographer out of Sweden, and this tank is firing these shells. It's a rapid fire tank, and before the shell casings hit the ground, two rods fly right past the tank, and they were pretty good sized rods, maybe about 3 or 4 feet long.
 
 [01:01:14] Art Bell:  
 Yeah.
@@ -926,10 +926,10 @@ That thing, I think. See, you're looking at the rooftop there, and if you can co
 Right.
 
 [01:08:18] Jose Escamilla:  
-The time it takes for the birds to cross the screen. This rod does it in two frames of video, which is less than two thirtieths of a second. So that thing, I would say, it was probably about four or five feet long.
+The time it takes for the birds to cross the screen. This rod does it in two frames of video, which is less than two thirtieths of a second. So that thing, I would say, it was probably about 4 or 5 feet long.
 
 [01:08:33] Art Bell:  
-Four or five feet long. Yeah. That's a pretty damn big rod. I, you know, I thought they were small, but that's pretty big.
+4 or 5 feet long. Yeah. That's a pretty damn big rod. I, you know, I thought they were small, but that's pretty big.
 
 [01:08:43] Jose Escamilla:  
 That's a pretty good sized object to pass by. Yeah.
@@ -3827,7 +3827,7 @@ Hundreds of these device. What they are? I figured out pretty much what they are
 No, no. Go back to what your videotape shows. Tell me what it shows exactly.
 
 [03:26:27] Caller 19 (Hollywood Bob):  
-It shows these light emanate. They look like you know they say fairies, like the glowing things, white little glowing things. About maybe about four or five inches long, and they're just floating in the air and they're moving slowly and they zigzag in the air and they come straight. They look like insects almost. And but at night they're glowing white and they're just slowly moving and they're going down the hallway and they're around a bunch of people. It's really weird. They're just like flying around in circles around people, and then I went outside and here they are going out the door and they're going straight up to the sky.
+It shows these light emanate. They look like you know they say fairies, like the glowing things, white little glowing things. About maybe about 4 or 5 inches long, and they're just floating in the air and they're moving slowly and they zigzag in the air and they come straight. They look like insects almost. And but at night they're glowing white and they're just slowly moving and they're going down the hallway and they're around a bunch of people. It's really weird. They're just like flying around in circles around people, and then I went outside and here they are going out the door and they're going straight up to the sky.
 
 [03:26:58] Art Bell:  
 And you've got all that on tape.

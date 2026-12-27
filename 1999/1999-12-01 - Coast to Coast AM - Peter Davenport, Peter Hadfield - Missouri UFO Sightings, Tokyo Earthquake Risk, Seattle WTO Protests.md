@@ -842,7 +842,7 @@ Peter Art. How do you do? Tim from Cold Lake, Canada. My favorite subject: earth
 Yeah, subduction zone, that's right.
 
 [01:28:44] Caller 1 (Tim):  
-Subduction. Okay, I was born and raised in Vancouver Island, and that's another one. As a matter of fact, 300 years ago, Japan's rice crop was totally taken out one bright morning when a tsunami rolled in from the west coast United States and British Columbia that suffered a major earthquake. That snapped large trees. All the big trees on the west coast snapped them off at levels of four or five feet high. There's a documentary now that's out by the Canadian Broadcasting Corporation. The Witness Program. It's called Vancouver.
+Subduction. Okay, I was born and raised in Vancouver Island, and that's another one. As a matter of fact, 300 years ago, Japan's rice crop was totally taken out one bright morning when a tsunami rolled in from the west coast United States and British Columbia that suffered a major earthquake. That snapped large trees. All the big trees on the west coast snapped them off at levels of 4 or 5 feet high. There's a documentary now that's out by the Canadian Broadcasting Corporation. The Witness Program. It's called Vancouver.
 
 [01:29:16] Peter Hadfield:  
 I don't know it. What's it called?

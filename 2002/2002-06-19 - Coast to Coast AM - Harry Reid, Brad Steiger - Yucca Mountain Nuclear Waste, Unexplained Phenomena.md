@@ -644,7 +644,7 @@ Tails.
 Yes, there is.
 
 [00:55:20] Art Bell:  
-Brad, hold on. We're up at the top of the hour. Tails. There's a scientist who says he can give us tails now. Not only wings but tails too. That's another story. So we'd be getting our tails again. Once again, here is Brad Steiger. Brad, when you talk about giants and you know seven and eight feet tall giants, and I don't know about horns and tails, but giants certainly would call to mind. I mean, what are all these reports of Bigfoot? After all, if not either a relative of, a relic of, or in some way related to what we're talking about right now, what do you think?
+Brad, hold on. We're up at the top of the hour. Tails. There's a scientist who says he can give us tails now. Not only wings but tails too. That's another story. So we'd be getting our tails again. Once again, here is Brad Steiger. Brad, when you talk about giants and you know 7 and 8 feet tall giants, and I don't know about horns and tails, but giants certainly would call to mind. I mean, what are all these reports of Bigfoot? After all, if not either a relative of, a relic of, or in some way related to what we're talking about right now, what do you think?
 
 [00:56:18] Brad Steiger:  
 I think we have to think about that. That we were hoping the special would be 90 minutes long, but Discovery Learning Channel said an hour, and in the half hour you won't see, we did go into the Bigfoot giant link.

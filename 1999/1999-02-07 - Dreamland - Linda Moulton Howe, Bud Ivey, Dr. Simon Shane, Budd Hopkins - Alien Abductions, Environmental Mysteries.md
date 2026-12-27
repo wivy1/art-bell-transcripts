@@ -574,7 +574,7 @@ And they showed just a little piece of the hypnosis section and says and said so
 Well, I recall you-
 
 [01:07:57] Budd Hopkins:  
-In the family. I mean, it was and on top of this, one last thing, and I don't want to get going on this, but because I still am so angry, they wanted all the photographs of that I had of the marks in people's bodies that follow abduction experiences. Very often, the straight line cuts, which are often very like three and four inches long, the scoop marks, and this is very dramatic stuff. The ground traces where the soil has been altered and so on. I gave them all those photographs. They suppressed them all, did not use any of them, and announced on the program there was no physical evidence.
+In the family. I mean, it was and on top of this, one last thing, and I don't want to get going on this, but because I still am so angry, they wanted all the photographs of that I had of the marks in people's bodies that follow abduction experiences. Very often, the straight line cuts, which are often very like 3 and 4 inches long, the scoop marks, and this is very dramatic stuff. The ground traces where the soil has been altered and so on. I gave them all those photographs. They suppressed them all, did not use any of them, and announced on the program there was no physical evidence.
 
 [01:08:34] Art Bell:  
 Okay, but I remember you using words like slanderous.

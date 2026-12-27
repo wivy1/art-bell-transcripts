@@ -2273,7 +2273,7 @@ Can you give me an idea of scale? In other words, size.
 That statue is between five and a half feet and eight feet tall. And so that'll give you some sort of scale. I imagine his arms are outstretched, probably 3 feet, maybe 4 feet.
 
 [02:04:28] Art Bell:  
-Three or four feet. Well, that gives us plenty of scale. Yeah, yeah, yeah, yeah.
+3 or 4 feet. Well, that gives us plenty of scale. Yeah, yeah, yeah, yeah.
 
 [02:04:33] Glenn Kimball:  
 Is this absolutely now? You know why I'm interested.

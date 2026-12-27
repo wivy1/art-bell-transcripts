@@ -1156,7 +1156,7 @@ Right, but it seems to me that - oh, there was a reporter here in Miami, Rad Ber
 Did you learn what it's made out of?
 
 [01:35:33] Caller 6:  
-It's a very, very fine metallic. They didn't say exactly, but it's a real fine metal strands. It looks like very, very fine hair, a little short lengths, maybe two or three inches long.
+It's a very, very fine metallic. They didn't say exactly, but it's a real fine metal strands. It looks like very, very fine hair, a little short lengths, maybe 2 or 3 inches long.
 
 [01:35:45] Art Bell:  
 Not my idea of fresh air.

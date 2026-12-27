@@ -578,7 +578,7 @@ Yes.
 So it's really cooking. What are they telling you locally about the storm now?
 
 [00:25:16] Caller 1 (Jeff):  
-Well, what they've said it didn't come together as quickly as they thought. It was kind of like a broken up. There was a lot of energy there. They were a little bit worried that the energy wouldn't come together, but it really has now, and the storm is stalled off Cape Cod, so they're talking all snow all tonight, all day tomorrow, winding down as light snow probably Wednesday. So if we're seeing snow falling at the rate of about 2 inches an hour right now, and that's going to go up to they say three to four inches an hour during its heaviest times.
+Well, what they've said it didn't come together as quickly as they thought. It was kind of like a broken up. There was a lot of energy there. They were a little bit worried that the energy wouldn't come together, but it really has now, and the storm is stalled off Cape Cod, so they're talking all snow all tonight, all day tomorrow, winding down as light snow probably Wednesday. So if we're seeing snow falling at the rate of about 2 inches an hour right now, and that's going to go up to they say 3 to 4 inches an hour during its heaviest times.
 
 [00:25:52] Art Bell:  
 That's a lot of snow.
