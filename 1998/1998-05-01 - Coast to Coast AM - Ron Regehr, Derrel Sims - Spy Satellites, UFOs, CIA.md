@@ -2940,10 +2940,13 @@ Where does that information come from?
 That was in a lawsuit by Citizens Against UFO Secrecy, or CAUS, versus the NSA.
 
 [02:58:12] Art Bell:  
-Really?
+CAUS? Really?
+
+[02:58:13] Ron Regehr:  
+Mm-hmm.
 
 [02:58:14] Derrel Sims:  
-So what's the is the state secrecy concerning UFOs? If the other hundred six hundred and some are not released, if they don't exist, what's the secrecy problem?
+So what's the- What is the state secrecy concerning UFOs? If the other hundred- six hundred and some have not released, if they don't exist, what's the secrecy problem?
 
 [02:58:25] Ron Regehr:  
 What their claim is that revealing these data would show capabilities of some of our intelligence gathering or signals intelligence gathering capabilities.

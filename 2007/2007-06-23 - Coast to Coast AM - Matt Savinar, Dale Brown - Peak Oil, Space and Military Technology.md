@@ -545,10 +545,16 @@ They actually have a very a very limited capability. That there are several air 
 It sure is. Absolutely. Do you think that we would be able to hold Israel back, and we would do the military response, or do you think that Israel would would say that's it, we've had it, and just do what they're going to do?
 
 [00:55:28] Dale Brown:  
-I think Israel has a better finger on the pulse of what goes on in Iran and the Persian Gulf and the Middle East than we do. So the United States relies on Israel for the lion's share of the intelligence that we gather from that region. I think with our occupation of Iraq that finally may be changing, but we rely on Israel for the bulk of our data that that we get from the Middle East. And I think they have a firmer idea of what the threat is against them. And of course they're on guard. They to that to their nation is under day-to-day threat from nations like Syria, like Iran, and they need to keep on top of this stuff. If something were to happen, it will initiate with Israel and not with the United States.
+I think Israel has a better finger on the pulse of what goes on in Iran and the Persian Gulf and the Middle East than we do. So the United States relies on Israel for the lion's share of the intelligence that we gather from that region. I think with our occupation of Iraq that finally may be changing, but we rely on Israel for the bulk of our data that that we get from the Middle East. And I think they have a firmer idea of what the threat is against them. And of course they're on guard. They- Their nation is under day-to-day threat from nations like Syria, like Iran,
+
+[00:56:19] Art Bell:  
+That's right.
+
+[00:56:20] Dale Brown:  
+and they need to keep on top of this stuff. If something were to happen, it will initiate with Israel and not with the United States.
 
 [00:56:29] Art Bell:  
-Well, normally we try and keep Israel from doing something like that because, of course, of the fear of igniting all those other nations you mentioned in a full-fledged war against Israel.
+Uh-huh. Well, normally we try and keep Israel from doing something like that because, of course, of the fear of igniting all those other nations you mentioned in a full-fledged war against Israel.
 
 [00:56:43] Dale Brown:  
 Absolutely, we need to try to control the situation. Israel Israel's military intelligence services are all geared towards national survival. That that it's obviously not a not a factor for the United States. That the survival of the United States doesn't hinge on what happens in the Middle East.

@@ -913,19 +913,37 @@ Depending on what happens reactor wise, but the workshop is on Memorial Day week
 Typically, how many people are in a workshop like that?
 
 [01:39:57] Edward A. Dames:  
-Sixty to eighty. Sixty to eighty. Sixty to eighty. I have to cut it off at eighty because of we can't. We I and my assistant instructors that we can't manage any quality control after eighty. We just don't have the number of qualified instructors.
+Sixty to eighty. Sixty to eighty.
+
+[01:40:00] Art Bell:  
+Sixty to eighty.
+
+[01:40:00] Edward A. Dames:  
+I have to cut it off at eighty because of- we can't. We- I and my assistant instructors, that we can't manage any quality control after eighty. We just don't have the number of qualified instructors.
 
 [01:40:13] Art Bell:  
 Okay. All right, and it goes on for how many days?
 
 [01:40:16] Edward A. Dames:  
-Two days. Two days, and the second day we actually do sports betting. So a lot of people pay for their course and their trip by sports betting too. It's fun, and I invite you to drop in. It's a it is a lot of fun.
+Two days.
+
+[01:40:17] Art Bell:  
+Two days.
+
+[01:40:17] Edward A. Dames:  
+Two days, and the second day we actually do sports betting. So a lot of people pay for their course and their trip by sports betting too. It's fun, and I invite you to drop in. It's a it is a lot of fun.
 
 [01:40:29] Art Bell:  
 Well, you never know, Ed. I just might.
 
 [01:40:31] Edward A. Dames:  
-So you can sign up. There's a toll-free number to sign up for that. Okay. Or order the DVDs if you want that. I can give it to you.
+So you can sign up. There's a toll-free number to sign up for that.
+
+[01:40:37] Art Bell:  
+Okay.
+
+[01:40:37] Edward A. Dames:  
+Or to order the DVDs. If you want that, I can give it to you.
 
 [01:40:40] Art Bell:  
 Fire away.

@@ -593,7 +593,7 @@ Well, if they are, then why doesn't the CDC have all of their bodies doing lots 
 Very true. And why not get one of them and start doing some experimentation on them immediately to find out why that 10% lived?
 
 [01:00:26] Art Bell:  
-I mean, I just wonder how they came up with their 9 out of 10 figure. I mean, how do you recover from something that explodes your cells? I don't. I'm not computing that. Maybe they're saying that 9 out of 10 get it. No, they're saying 9 out of 10 die from it, Lindsey. We're at the bottom of the hour. Hold on. We'll come back and we'll get the phone lines open here in just a moment, everybody. Lindsey Williams is my guest. We'll be right back.
+I mean, I just wonder how they came up with their 9 out of 10 figure. I mean, how do you recover from something that explodes your cells? I don't- I'm not computing that. Maybe they're saying that 9 out of 10 get it? No, they're saying 9 out of 10 die from it, Lindsey. We're at the bottom of the hour. Hold on. We'll come back and we'll get the phone lines open here in just a moment, everybody. Lindsey Williams is my guest. We'll be right back.
 
 [01:02:44] Art Bell:  
 That's Ross Mitchell, KOH. Thank you, Ross. And this bumper music is called "Africa," and I thought it was perhaps appropriate. We're speaking with Lindsey Williams. The subject, a very difficult one, Ebola, and what is going on there that we're not being told about?

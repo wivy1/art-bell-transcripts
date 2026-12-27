@@ -319,7 +319,7 @@ Yes, RCP only. It was from 7:30 in the morning till about 9 o'clock at night. Me
 You don't have to name them, but I would like to know, in essence, what you told them. Okay. Can you tell me that?
 
 [00:46:04] Charles Ostman:  
-Yeah, sure. I felt very privileged. Why they would pick me out of a hat, I honestly don't know. I mean, I'm on the board of several different institutes, and I guess I get fetched up for various reasons. The one thing I spend a tremendous amount of time on is I do, as you had said in the introduction, spend a lot of effort to look at not one or if we made twenty or more different technology vectors simultaneously, and then try to compare that to constantly changing economic trends as well as social.
+Yeah, sure. I felt very privileged. Why they would pick me out of a hat, I honestly don't know. I mean, I'm on the board of several different institutes, and I guess I get fetched up for various reasons. The one thing I spend a tremendous amount of time on is I do, as you had said in the introduction, spend a lot of effort to look at not one or if we made twenty or more different technology vectors simultaneously, and then try to compare that to constantly changing economic trends as well as sociopolitical trends.
 
 [00:46:28] Art Bell:  
 Right. Right. So how does that impact Y2K?
