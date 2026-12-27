@@ -779,13 +779,43 @@ Yes, Art, I did.
 Are you proud of that?
 
 [00:42:41] Leland Gregory:  
-You notice where it is on my bookcase.
+You notice where it is on my biography.
 
 [00:42:47] Art Bell:  
-It goes on and on. It's a long article here, but I... that stopped me. I was looking up while you read it. That stopped me cold. Ernest and the Great Pizza Race. What was that guy? Did you work with him?
+And it goes on and on. It's a long biography here,
+
+[00:42:49] Leland Gregory:  
+Yes, it does.
+
+[00:42:49] Art Bell:  
+But I... that stopped me.
+
+[00:42:50] Leland Gregory:  
+I was dozing off while you read it.
+
+[00:42:52] Art Bell:  
+That stopped me cold. Ernest and the Great Pizza Race. What was that guy? Did you work with him?
 
 [00:42:58] Leland Gregory:  
-I hung Jim Varney. Yeah. The movie was written. I got paid for it, and it was never produced. I see. Simply because he well he passed away before it was made.
+Uh-huh. Jim Varney?
+
+[00:42:59] Art Bell:  
+Yeah.
+
+[00:43:00] Leland Gregory:  
+The movie was written. I got paid for it, and-
+
+[00:43:04] Art Bell:  
+And you-
+
+[00:43:04] Leland Gregory:  
+It was never produced.
+
+[00:43:06] Art Bell:  
+I see.
+
+[00:43:06] Leland Gregory:  
+Simply because he- well, he passed away before it was made.
 
 [00:43:11] Art Bell:  
 Yes.
@@ -794,7 +824,7 @@ Yes.
 So no chance for a sequel on that one.
 
 [00:43:14] Art Bell:  
-I guess not.
+Yeah, I guess not.
 
 [00:43:16] Leland Gregory:  
 So anyway, I mean, you got to do what you got to do sometimes, right?

@@ -1707,10 +1707,10 @@ Oh, yeah.
 You absolutely can feel it. I've had that happen to me, and you're never wrong.
 
 [02:00:24] Caller 10:  
-No, I know it.
+No, I know. I know it. I know it.
 
 [02:00:25] Art Bell:  
-I know it. If the hair on the back of your neck stands up,
+If the hair on the back of your neck stands up,
 
 [02:00:28] Caller 10:  
 Yeah.
@@ -1719,7 +1719,13 @@ Yeah.
 Something's happening. Big time.
 
 [02:00:29] Caller 10:  
-There's somebody there. Yep. So anyway, so she tells me what's been happening the five months. They had not told anyone this, and since they had moved in, they especially in the evening, after they'd put their young daughter to bed, they would hear somebody walking in the upstairs hall. And originally, of course, they would think that their daughter had gotten up and was walking around, and so they'd holler up the stairs like good parents. And then somebody'd go up to put her back to bed, and she'd be sound asleep.
+There's somebody there.
+
+[02:00:30] Art Bell:  
+Yep.
+
+[02:00:32] Caller 10:  
+So anyway, so she tells me what's been happening in the five months. They had not told anyone this, and since they had moved in, they especially in the evening, after they'd put their young daughter to bed, they would hear somebody walking in the upstairs hall. And originally, of course, they would think that their daughter had gotten up and was walking around, and so they'd holler up the stairs like good parents. And then somebody'd go up to put her back to bed, and she'd be sound asleep.
 
 [02:01:00] Art Bell:  
 Sure.

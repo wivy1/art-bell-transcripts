@@ -1994,28 +1994,40 @@ Oh, did I?
 Yeah. That that was one of the funniest things I ever heard. I seem to recall he was screaming something that wasn't particularly airable.
 
 [01:20:18] Leland Gregory:  
-Every now and then, but usually it was a plea to a higher power. Oh my God! Oh my God! How could I have done it? Exactly. It is. It is. It is.
+Every now and then, but usually it was a plea to a higher power.
+
+[01:20:22] Art Bell:  
+Oh my God! Oh my God! How could I have done it?
+
+[01:20:27] Leland Gregory:  
+Exactly. And then the cop-
 
 [01:20:28] Art Bell:  
 He was half crying, right?
 
 [01:20:29] Leland Gregory:  
-Yeah. Oh, he was. Oh my God! No! No!
+Yeah. Oh, and he was, "Oh my God! No! No! No!"
 
 [01:20:31] Art Bell:  
 I remember that one.
 
 [01:20:33] Leland Gregory:  
-He was trying to wake himself up from a bad dream, and then the cop comes back over and says, "Are you saying anything to me?" And he goes, "No, I'm just freaking out."
+You know, he was trying to wake himself up from a bad dream, and then the cop comes back over and says, "Are you saying anything to me?" And he goes, "No, I'm just freaking out."
 
 [01:20:41] Art Bell:  
 Yeah. Exactly. All right.
 
 [01:20:42] Leland Gregory:  
-I didn't send that. I don't. I guess it's not in with the-
+Oh, I did send that. I don't- I guess it's not in with the-
 
 [01:20:45] Art Bell:  
-Oh, you sent that maybe a year ago, Leland. But he did say a lot of things that we probably couldn't air. Leland Gregory is my guest. Stupid stuff is what we're covering this night as the pictures come sailing in from Mars.
+Oh, you sent that maybe a year ago, Leland.
+
+[01:20:47] Leland Gregory:  
+A year ago, yeah.
+
+[01:20:48] Art Bell:  
+But he did say a lot of things that we probably couldn't air. Leland Gregory is my guest. Stupid stuff is what we're covering this night as the pictures come sailing in from Mars.
 
 [01:22:50] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
