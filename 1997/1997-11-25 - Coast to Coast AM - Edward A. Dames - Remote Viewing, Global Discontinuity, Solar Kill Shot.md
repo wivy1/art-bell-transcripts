@@ -944,13 +944,25 @@ Allegedly the 100 backpack nukes were missing. We were very concerned about that
 Understood.
 
 [01:20:33] Edward A. Dames:  
-And instead, what we were trying to look at is to see if we could forestall or identify the place where a terrorist would be using a weapon, because that was our notion about how the a weapon would be used.
+And instead, what we were trying to look at is to see if we could forestall or identify the place where a terrorist would be using a weapon, because that was our notion about how a weapon would be used.
 
 [01:20:46] Art Bell:  
 Sure.
 
 [01:20:46] Edward A. Dames:  
-And instead, what we got was a very, very clear picture at the end of a week of the North Koreans using a nuclear weapon, a missile mounted weapon against the South Koreans. Now, analytically, we think analytically. Now, we think that this that that this event may occur before the end of the winter. That's analysis. Before the end of this winter. Before the end of this winter, I think the so-called peace talks will break down. U.S. U.S. As you know, still goes ahead with its winter exercises over there. Yes. We augment the already thirty thousand so odd Americans with another twenty thousand.
+And instead, what we got was a very, very clear picture at the end of a week of the North Koreans using a nuclear weapon, a missile mounted weapon against the South Koreans. Now, analytically, we think, analytically now, we think that this event may occur before the end of the winter. That's analysis.
+
+[01:21:13] Art Bell:  
+Before the end of this winter?
+
+[01:21:15] Edward A. Dames:  
+Before the end of this winter. I think the so-called peace talks will break down. U.S., as you know, still goes ahead with its winter exercises over there.
+
+[01:21:23] Art Bell:  
+Yes.
+
+[01:21:23] Edward A. Dames:  
+We augment the already 30,000-so-odd Americans with another 20,000.
 
 [01:21:32] Art Bell:  
 Right.

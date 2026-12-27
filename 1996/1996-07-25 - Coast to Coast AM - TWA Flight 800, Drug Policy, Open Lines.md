@@ -3480,10 +3480,10 @@ What?
 There was, if you remember, there was every kind of person in the whole world, there. I mean, from little babies.
 
 [02:40:22] Caller 41 (Kendra):  
-But come on, they had that art, that that art, bell up all night look.
+But come on, they had that Art, that Art Bell up-all-night look.
 
 [02:40:27] Art Bell:  
-Well, a lot of them were stood in line for five or six hours.
+Well, a lot of them stood in line for five or six hours.
 
 [02:40:31] Caller 41 (Kendra):  
 But the camaraderie was just incredible.
@@ -3813,13 +3813,19 @@ Is she a plantation girl?
 A plantation? Yeah, I guess. Well, yeah, I guess so.
 
 [02:52:11] Caller 46 (John):  
-Well, I'm retired. Yeah, that's all the kids I was brought up with. I probably met her. I don't even know.
+Well, I'll be darned.
+
+[02:52:12] Art Bell:  
+In the sense-
+
+[02:52:12] Caller 46 (John):  
+Yeah, that's all the kids I was brought up with. I probably met her. I don't even know.
 
 [02:52:17] Art Bell:  
 You might have.
 
 [02:52:17] Caller 46 (John):  
-I got to tell you, I worked a midnight shift over at the city morgue, and I listen to you every night. And I don't know what I'd do without your art.
+I got to tell you, I worked a midnight shift over at the city morgue, and I listen to you every night. And I don't know what I'd do without you, Art.
 
 [02:52:24] Art Bell:  
 I guess you wouldn't want to say we liven the place up.
