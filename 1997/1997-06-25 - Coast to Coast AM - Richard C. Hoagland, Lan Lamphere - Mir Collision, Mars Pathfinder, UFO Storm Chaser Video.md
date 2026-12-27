@@ -806,7 +806,7 @@ All right. Thank you. I'll look forward to them. I'm backed up a little bit on s
 Hi, Art. Have you heard about the experiment that our government has been doing with high aerial radio frequencies?
 
 [01:32:29] Art Bell:  
-Yes, it's called HARP in Alaska. Yes.
+Yes, it's called HAARP in Alaska. Yes.
 
 [01:32:32] Caller 2:  
 Yeah. Well, it went off for the second time on June the 17th.
@@ -818,7 +818,7 @@ Right. And ever
 Since then, we've had all this weird weather.
 
 [01:32:40] Art Bell:  
-Well, there are a lot of people who feel that HARP is contributing to the weather difficulties. I tend to doubt that they are presently. They're not at power levels that. But you never know. They intend to go to 100 billion watts.
+Well, there are a lot of people who feel that HAARP is contributing to the weather difficulties. I tend to doubt that they are presently. They're not at power levels that. But you never know. They intend to go to 100 billion watts.
 
 [01:32:56] Caller 2:  
 Wow.

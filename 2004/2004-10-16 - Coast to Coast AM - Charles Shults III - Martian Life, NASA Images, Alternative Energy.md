@@ -1894,13 +1894,13 @@ Okay. Thank you.
 You're welcome.
 
 [02:45:32] Art Bell:  
-All right. Thank you very much, caller. Sir Charles, have you done any investigation, or do you know anything about what's really going on up in Alaska with HARP?
+All right. Thank you very much, caller. Sir Charles, have you done any investigation, or do you know anything about what's really going on up in Alaska with HAARP?
 
 [02:45:44] Charles Shults III:  
 I have read a few things and I've heard a few things. I couldn't really say to a great degree. I really don't have enough information to comment on it.
 
 [02:45:53] Art Bell:  
-Let me rephrase it then. With what you know about the stated goals of HARP, do you think that perhaps there's more to HARP than we've been told?
+Let me rephrase it then. With what you know about the stated goals of HAARP, do you think that perhaps there's more to HAARP than we've been told?
 
 [02:46:08] Charles Shults III:  
 Well, there easily could be. I can imagine a lot of things you could do with equipment of that sort. And I know a lot of people have felt that it was being used to modify the upper atmosphere or to influence radio communications or change the climate or create auroras. I suppose all those things are possible with that sort of equipment.

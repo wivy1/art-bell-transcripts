@@ -1912,7 +1912,7 @@ This is Reggie in Vallejo. I have a couple of questions I've written down for pe
 Okay.
 
 [01:59:44] Caller 25 (Reggie):  
-Is the modern version of the Philadelphia experiment called HARP? And how many HARP phased array antenna installations would be necessary to establish a planetary hiker wave? Maybe one or two or four.
+Is the modern version of the Philadelphia experiment called HAARP? And how many HAARP phased array antenna installations would be necessary to establish a planetary hiker wave? Maybe one or two or four.
 
 [02:00:00] Art Bell:  
 And so, we all may just go blink out.

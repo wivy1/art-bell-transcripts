@@ -3328,7 +3328,7 @@ Harv. I listen to you every night with my Sangean radio that I bought from Eddie
 Yes.
 
 [02:50:42] Caller 41 (Harv):  
-I just wanted to suggest that the crop circles are nothing more than Harp system test patterns.
+I just wanted to suggest that the crop circles are nothing more than HAARP system test patterns.
 
 [02:50:54] Art Bell:  
 Well, it's as good a suggestion as any. Except for one thing.
@@ -3337,7 +3337,7 @@ Well, it's as good a suggestion as any. Except for one thing.
 What?
 
 [02:51:00] Art Bell:  
-Harp has not been going on for the number of years that we have been seeing crop circles. How about that?
+HAARP has not been going on for the number of years that we have been seeing crop circles. How about that?
 
 [02:51:08] Caller 41 (Harv):  
 Well, that's okay.
