@@ -420,13 +420,19 @@ I did. As a matter of fact, I did the show I did. Friday night, Saturday morning
 Okay. I have one question regarding Project HAARP. Now they're playing with the ionosphere, and if they are wrong, if they misjudge and destroy the ionosphere, that can adversely affect every human being on Earth. And my question is, what gives them or any government the right to even think of experimenting with this?
 
 [00:59:13] Art Bell:  
-I have no idea. We spent a lot of time on that exact question Saturday morning, and I have absolutely no idea. It's not just there either. We're experimenting genetically. We're experiment. For example, there was in San Francisco recently announced after the fact a young man with AIDS was given a baboon's immune system. They tried to anyway,
+I have no idea. We spent a lot of time on that exact question Saturday morning, and I have absolutely no idea. It's not just there either. We're experimenting genetically. We're experiment. For example, there was in San Francisco recently announced after the fact a young man with AIDS was given a baboon's immune system.
 
-[00:59:38] Unknown Speaker 2:  
-And
+[00:59:37] Bob Luca:  
+Right.
+
+[00:59:37] Art Bell:  
+They tried to anyway.
+
+[00:59:38] Betty Andreasson Luca:  
+Mm-hmm.
 
 [00:59:38] Art Bell:  
-I have great compassion for those with AIDS. But I would have liked, you know, it's kind of like they gave us the story and they said, "Well, here's what we've done. Yes, there may be repercussions for mankind should a disease be transferred, but we think the risk is minimal." Well, I wish somebody had asked me before they did it.
+And I have great compassion for those with AIDS. But I would have liked, you know, it's kind of like they gave us the story and they said, "Well, here's what we've done. Yes, there may be repercussions for mankind should a disease be transferred, but we think the risk is minimal." Well, I wish somebody had asked me before they did it.
 
 [00:59:57] Bob Luca:  
 Exactly. In the long run, we all pay for it one way or another.
@@ -545,8 +551,11 @@ Exactly. We need to go further south or west.
 [01:08:32] Art Bell:  
 Well, you'd have to go a ways because they had freeze well down into Florida.
 
-[01:08:37] Unknown Speaker 3:  
+[01:08:37] Betty Andreasson Luca:  
 Yeah.
+
+[01:08:37] Bob Luca:  
+Yep.
 
 [01:08:37] Art Bell:  
 And my mom lives on out at the end of Long Island, and they have never seen a winter like this.
@@ -718,11 +727,11 @@ Any chemical analysis or anything odd found there?
 [01:26:20] Linda Moulton Howe:  
 It costs money, a lot of more money, to do toxicology and chemistry, and unfortunately, no one there has any additional funds to do anything. This doctor Soto has examined the animals that people have brought to him because he's very curious. He would like to understand. When he has something, he did send some tissue to Dorado, which is a laboratory on the north side of the island. But as I understand it, no one, including Dr. Soto, has been getting reports back from Dorado. Dorado and Dorado has also sent some tissue to Roche and Ames Lab in the United States.
 
-[01:26:59] Unknown Speaker 3:  
+[01:26:59] Art Bell:  
 Really?
 
 [01:27:00] Linda Moulton Howe:  
-Lab reports have come back to someone and exist, I haven't been able to find anyone who knows the data. And what it boils down to is a veterinarian, a very conscientious man, who has seen enough animals and says there is something highly unusual, and he does not know how to match up any natural explanation with what he has been seeing.
+If those lab reports have come back to someone and exist, I haven't been able to find anyone who knows the data. And what it boils down to is a veterinarian, a very conscientious man, who has seen enough animals and says there is something highly unusual, and he does not know how to match up any natural explanation with what he has been seeing.
 
 [01:27:25] Art Bell:  
 Well, let me ask this, Linda. I know that in the past you've been involved with foundations that give grants for study in these kinds of areas domestically in this country and look at some cattle mutilations that sort of thing.
@@ -742,7 +751,7 @@ I would think that you would have bumped into some sort of governmental authorit
 [01:28:54] Linda Moulton Howe:  
 Yes, and the Department of Agriculture has put out its own request to certain people in the University of Puerto Rico Medical Center. There are political people like the mayors of some of the cities that have been affected. The civil defense is very involved on the island. But when you meet and talk with those people, and remembering that Puerto Rico is an island which essentially does not have many resources.
 
-[01:29:19] Unknown Speaker 3:  
+[01:29:19] Art Bell:  
 Right.
 
 [01:29:20] Linda Moulton Howe:  
@@ -754,7 +763,7 @@ All right, Linda. We've got to pause right there. It's a good place to hold it. 
 [01:30:04] Linda Moulton Howe:  
 I know it bothers me too. And if the story that we might be dealing with beings coming from a future timeline who have a serious survival problem, and they've come back to gather genetic material from this planet to watch over this planet, whatever the scenario, then it's possible that everything that is happening is for a good and better reason than we can imagine.
 
-[01:30:31] Unknown Speaker 3:  
+[01:30:31] Art Bell:  
 Right.
 
 [01:30:32] Linda Moulton Howe:  
@@ -777,74 +786,125 @@ His story began around three o'clock in the afternoon, when he was cutting under
 [01:32:55] Linda Moulton Howe (recording):  
 And so Hicks, you stepped to the right.
 
-[01:32:58] Unknown Speaker 4 (recording):  
-And it's like he gets all blurry, and it's like he's doing a, it's like he's vibrating, it's like his features are contorted.
+[01:32:58] Unknown Speaker 2 (recording):  
+And it's like he gets all blurry, and it's like he's doing a, it's like he's vibrating.
 
-[01:33:10] Unknown Speaker 4 (recording):  
-And then when I got up, and of course this all happens in seconds, and it's like he's standing there vibrating, almost like he's doing a jitterbug or something, vibrating away. 
+[01:33:06] Linda Moulton Howe (recording):  
+Okay.
 
-And down through the trees comes another guy, and this other guy, while he's coming down, it sounds like a hive of bees, and he's got a metallic blue uniform on. And if you was back in that woods, you'd wonder, how did those guys get down? Because those big trees, the limbs would actually overlap each other in places. You know what I'm saying? Right. It looked like this thing was inside some kind of a tunnel of air. And looking back on it, if I was to say what it was, it looked to me like kind of a technologically advanced form of an elevator. And in other words, I feel like there was something maybe maybe a mile up in the sky that has technology to make a wind tunnel, and these things go up and down like a wind tunnel. Okay. Because when the second guys come down, like you say, coming down, they sound just like a hive of bees. 
+[01:33:07] Unknown Speaker 2 (recording):  
+It's like his features are contorted.
+
+[01:33:09] Linda Moulton Howe (recording):  
+Okay.
+
+[01:33:10] Unknown Speaker 2 (recording):  
+And that's when I got up, and of course this all happens in seconds, and it's like he's standing there vibrating, almost like he's doing a jitterbug or something, vibrating away. 
+
+And down through the trees comes another guy, and this other guy, while he's coming down, it sounds like a hive of bees, and he's got a metallic blue uniform on. And if you was back in that woods, you'd wonder, how did those guys get down? Because those big trees, the limbs would actually overlap each other in places. You know what I'm saying?
+
+[01:33:59] Linda Moulton Howe (recording):  
+Right.
+
+[01:34:01] Unknown Speaker 2 (recording):  
+It looked like this thing was inside some kind of a tunnel of air. And looking back on it, if I was to say what it was, it looked to me like kind of a technologically advanced form of an elevator. And in other words, I feel like there was something maybe maybe a mile up in the sky that has technology to make a wind tunnel, and these things go up and down inside of a wind tunnel.
+
+[01:34:33] Linda Moulton Howe (recording):  
+Okay.
+
+[01:34:34] Unknown Speaker 2 (recording):  
+Because when the second guys come down, like you say, coming down, they sound just like a hive of bees. 
 
 And so coming from the south, headed north, there's a noise. I thought it was kind of like a, in some ways, like a real smooth-sounding helicopter. It had a kind of a high-pitched whine to it. So it gets up to practically above our heads, and motor cuts. I hear some popping sounds. And I look up, and here's a flying saucer, and it's dropping like a ton of lead. And I'm thinking that thing is crashing. And I think that before this this point, I didn't have any fear. Anyway, the thing is dropping, and it probably gets to about I don't know twenty or thirty feet above these big fir trees out there, and it lets out a noise, and it goes like that, and the wind from that thing that that when it did that, it stopped in the air there above the tree tops, and the wind from it when it did that, it was flipping these big fir trees back and forth so violently. I thought the top was going to snap on them and fall down on them. I mean, these trees are just flipping around violently. And my clothes are flopping back and forth, and my hair was flying all around. And that thing up there, you can hear air coming out of it, and you can hear kind of like a bearing on the outside. You know, to me, it kind of reminded me of a train going along a track, because I can hear clickety click, clickety click, clickety click.
 
-[01:36:22] Unknown Speaker 4 (recording):  
-Mm-hmm. And that that flying saucer is over my head, and they're probably, well, I'd estimate maybe fifty, sixty feet away. Mm-hmm. It's over my head, and it's over their head.
+[01:36:22] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[01:36:23] Unknown Speaker 2 (recording):  
+And now that flying saucer is over my head, and they're probably, well, I'd estimate maybe fifty, sixty feet away.
+
+[01:36:32] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[01:36:33] Unknown Speaker 2 (recording):  
+It's over my head, and it's over their head.
 
 [01:36:35] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[01:36:35] Unknown Speaker 4 (recording):  
-And the saucer hovers.
+[01:36:35] Unknown Speaker 2 (recording):  
+And it's up there hovering.
 
 [01:36:36] Linda Moulton Howe (recording):  
 How big?
 
-[01:36:40] Unknown Speaker 4 (recording):  
+[01:36:40] Unknown Speaker 2 (recording):  
 Well, in diameter, I'd say 50, 60, 70, 80 feet, something like that.
 
 [01:36:47] Linda Moulton Howe (recording):  
 Okay. And at the tree top level,
 
-[01:36:51] Unknown Speaker 4 (recording):  
-What's probably twenty, thirty feet above above the tops of the tallest tree there. Okay. And it's up there, and it's like they're staring over at me. Mm And and it's like I'm standing still, and it's almost like I'm scared to even swallow.
+[01:36:51] Unknown Speaker 2 (recording):  
+Well, it's probably twenty, thirty feet above above the tops of the tallest tree there, but
 
-[01:37:08] Unknown Speaker 4 (recording):  
-Mm hmm. You know, I'm thinking if I stand real still, maybe maybe they didn't even see me. You know. And and anyway, somewhere in this situation, and and this really sounds like BS, Sean. It's like over there, way these specks clustered together, and it's like they collected together in the shape of a wolf with horns and a long tail. And the specks collected together, and they move towards me real fast. But it's like I couldn't even duck. And it's like when they get to me, it's like I got an electric shock, which really makes it sound like a B.S. shot.
+[01:36:56] Linda Moulton Howe (recording):  
+Okay.
+
+[01:36:57] Unknown Speaker 2 (recording):  
+It's up there, and it's like they're staring over at me.
+
+[01:36:59] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[01:37:01] Unknown Speaker 2 (recording):  
+And and it's just like I'm standing still, and it's almost like I'm scared to even swallow.
+
+[01:37:08] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[01:37:10] Unknown Speaker 2 (recording):  
+You know, I'm thinking if I stand real still, maybe maybe they didn't even see me. You know. And and anyway, somewhere in this situation, and and this really sounds like BS, Sean. It's like over there, way these specks clustered together, and it's like they collected together in the shape of a wolf with horns and a long tail. And the specks collected together, and they move towards me real fast. But it's like I couldn't even duck. And it's like when they get to me, it's like I got an electric shock, which really makes it sound like a B.S. shot.
 
 [01:38:01] Linda Moulton Howe (recording):  
 No.
 
-[01:38:01] Unknown Speaker 4 (recording):  
+[01:38:01] Unknown Speaker 2 (recording):  
 I know it does.
 
 [01:38:03] Linda Moulton Howe (recording):  
-No. No. No, it doesn't. You saw the color of the fur, or the blue. Can you describe the color of what it was that suddenly formed in the air, out of which this wolf with the horns and the out in the tail came?
+No. No, it doesn't. You saw the color of the fur, or the blue. Can you describe the color of what it was that suddenly formed in the air, out of which this wolf with the horns and the out in the tail came?
 
-[01:38:16] Unknown Speaker 4 (recording):  
-Well, it's like it didn't have any color. I would, to me, it's like probably in the old days when you would watch a black and white television. Mm. It's it's.
+[01:38:16] Unknown Speaker 2 (recording):  
+Well, it's like it didn't have any color. I would, to me, it's like probably in the old days when you would watch a black and white television.
+
+[01:38:25] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[01:38:26] Unknown Speaker 2 (recording):  
+It's, it's...
 
 [01:38:26] Linda Moulton Howe (recording):  
 You mean it had a black and or like an X ray look to it?
 
-[01:38:32] Unknown Speaker 4 (recording):  
+[01:38:32] Unknown Speaker 2 (recording):  
 Well, I don't feel like it was a real animal, but I mean.
 
 [01:38:35] Linda Moulton Howe (recording):  
 But it was like you were seeing a picture form in the air and then come at you.
 
-[01:38:39] Unknown Speaker 4 (recording):  
+[01:38:39] Unknown Speaker 2 (recording):  
 To me, it was kind of like a transparent, like like specks collected together. I can't even explain it.
 
 [01:38:45] Linda Moulton Howe (recording):  
 And so this object, or this, this we'll call it, these particles formed into this image is is coming towards you.
 
-[01:38:53] Unknown Speaker 4 (recording):  
+[01:38:53] Unknown Speaker 2 (recording):  
 Yeah, it's like it's on me. I mean, just like they collected and and on me. That's all I can say.
 
 [01:39:01] Linda Moulton Howe (recording):  
 Okay, and then what happened?
 
-[01:39:03] Unknown Speaker 4 (recording):  
+[01:39:03] Unknown Speaker 2 (recording):  
 It seems to me like when this took place, it's like I felt like it was being laughed at. Like maybe there's a cackle maybe there's cackling or something.
 
 [01:39:15] Linda Moulton Howe (recording):  

@@ -79,10 +79,10 @@ Okay.
 My question involves that baby.
 
 [00:30:39] Art Bell:  
-Oh.
+Oh, yes.
 
 [00:30:40] Caller 2:  
-Yes. That miraculous child.
+That miraculous child.
 
 [00:30:41] Art Bell:  
 Yes.
@@ -91,7 +91,13 @@ Yes.
 Oh, well, I wonder what lodge it belongs to.
 
 [00:30:46] Art Bell:  
-Oh, what lodge it belongs to, and what degree mason it might have been?
+Oh, what lodge it belongs to? And what degree
+
+[00:30:48] Caller 2:  
+That's right.
+
+[00:30:49] Art Bell:  
+What degree Mason it might have been?
 
 [00:30:50] Caller 2:  
 Well, it'd be first degree probably, being so young. But it's already gone through the resurrection.

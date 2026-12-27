@@ -1124,22 +1124,18 @@ I would like to say first an answer to that that Jupiter makes its own problems 
 Noticed. However, it is possible that something could be on a trajectory that would hit Earth.
 
 [01:41:27] Tom Van Flandern:  
-Not only possible, but it happened in
+Not only possible, but it happened in 1913.
 
-[01:41:29] Art Bell:  
-1913\.
-
-[01:41:32] Art Bell:  
+[01:41:31] Art Bell:  
 Right. Tunguska?
 
-[01:41:33] Richard C. Hoagland:  
-No,
+[01:41:33] Tom Van Flandern:  
+No.
 
-That was that was in 1908,
+[01:41:34] Richard C. Hoagland:  
+That was, that was in 1908, wasn't it?
 
 [01:41:36] Tom Van Flandern:  
-Wasn't it?
-
 Yeah, I'm not speaking of Tunguska. I'm talking about our Shoemaker-Levy Nine here on Earth, which happened in 1913.
 
 [01:41:43] Richard C. Hoagland:  
@@ -1148,11 +1144,17 @@ Oh, the Cyrilids.
 [01:41:44] Tom Van Flandern:  
 The Cyrilids, yes.
 
+[01:41:45] Richard C. Hoagland:  
+Yes.
+
 [01:41:46] Art Bell:  
-I don't know.
+I don't know about that.
 
 [01:41:47] Richard C. Hoagland:  
-No one knows about them. Tell our. Yes,
+No one knows about them. Tell Art.
+
+[01:41:48] Art Bell:  
+Yes, please.
 
 [01:41:48] Tom Van Flandern:  
 It was a streak of meteorites that came one after the other over a period of 5 or 10 minutes from northwest Canada Canada down across the the Midwest, the the Northwest U.S. down the Atlantic coast, and they finally plopped into the ocean off the coast of South America. It was one right after the other, and it was a puzzle for a long time how that could be so many synchronized objects. But now that we have the Shoemaker-Levy 9 model, it's quite clear that again it was a case of something making a prior pass, breaking apart into a number of objects in a line.
@@ -2354,17 +2356,26 @@ Yeah, well, if they want to do it, they now have an opportunity. It's like a rep
 [02:51:11] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
-[02:51:45] Unknown Speaker 1:  
-The Talk Station, AM 1500 KSTP. 002233 We'll be right back.
+[02:51:54] Unknown Speaker 1:  
+The Talk Station, AM 1500 KSTP.
+
+[02:51:58] Unknown Speaker 2:  
+002233.
 
 [02:52:43] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:53:05] Art Bell:  
-Ah, it is. Good morning, everybody. From my desert to your location, wherever that is, brother. I'm here. I am advertising something that's going to on NBC while Dreamland is on Smart, huh? Well, I'll have my VCR running. You can be sure of that. All right, we're going back to Richard C. Hoagland and your questions. But I felt that you should hear this. Art Jack Horkheimer's PBS Star Hustler show of the Miami Space Museum informed viewers tonight that next Thursday night, May eighth, just after dark in the western sky, not only will Hale-Bopp and its million mile tail be visible as it travels away from the sun, but the sliver of the new moon will also appear right below. It should be quite a sight. Jack said this has not been seen by human eyes since over 4,000 years ago. Think of it, the Pharaohs were likely the last to marvel at this phenomena, interesting piece of data, Richard. Yes, very, very. Well, see, for
+Ah, it is. Good morning, everybody. From my desert to your location, wherever that is, brother. I'm here. I am advertising something that's going to on NBC while Dreamland is on Smart, huh? Well, I'll have my VCR running. You can be sure of that. All right, we're going back to Richard C. Hoagland and your questions. But I felt that you should hear this. Art Jack Horkheimer's PBS Star Hustler show of the Miami Space Museum informed viewers tonight that next Thursday night, May eighth, just after dark in the western sky, not only will Hale-Bopp and its million mile tail be visible as it travels away from the sun, but the sliver of the new moon will also appear right below. It should be quite a sight. Jack said this has not been seen by human eyes since over 4,000 years ago. Think of it, the Pharaohs were likely the last to marvel at this phenomena. Interesting piece of data, Richard.
 
-[02:54:06] Richard C. Hoagland:  
-People who live in cities, this is really the first time in a long time, maybe in many people's lifetimes, that the cosmos has kind of invaded our living room.
+[02:54:04] Richard C. Hoagland:  
+Yes, very, very. Well, see, for people who live in cities,
+
+[02:54:08] Art Bell:  
+Yeah.
+
+[02:54:08] Richard C. Hoagland:  
+This is really the first time in a long time, maybe in many people's lifetimes, that the cosmos has kind of invaded our living room.
 
 [02:54:17] Art Bell:  
 True.
@@ -2726,7 +2737,13 @@ There have been some remarkable, remarkable photographs. One of the best I've ev
 Well, look at the close-ups from François Colas at Pic du Midi on the JPL Hale-Bopp site. Okay, stunning close-ups of the nucleus and what's around it.
 
 [03:12:59] Art Bell:  
-Well, listen, we apparently. Is that music again? Is that telling us something? It's telling us we've done it again. It was really a flyby night, no question about it. Yep. All right, look, we've got to get together again one night and devote a night to just you know what we just did for the last hour because it's a lot of fun and you get a lot of information out that way too. Absolutely. So we'll do that. And
+Well, listen, we apparently. Is that music again? Is that telling us something? It's telling us we've done it again. It was really a flyby night, no question about it. Yep. All right, look, we've got to get together again one night and devote a night to just you know what we just did for the last hour because it's a lot of fun and you get a lot of information out that way too.
+
+[03:13:21] Richard C. Hoagland:  
+Absolutely.
+
+[03:13:22] Art Bell:  
+So we'll do that. And
 
 [03:13:22] Richard C. Hoagland:  
 Let me make one thing. I want to thank everybody out there who takes the time and trouble to write or fax NASA and Ted Koppel and John Holliman, and we've got lots of good reason to do it.
