@@ -2714,7 +2714,13 @@ But I was calling just to say how big a fan I've been for such a long time, and 
 I I love it. I I just ab. There's something about it that haunts me.
 
 [03:03:36] Caller 19:  
-And blown it all sky high was always one of my favorite songs ever since I was a little kid. Yep. Where'd you dig that one up at?
+And blown it all sky high was always one of my favorite songs ever since I was a little kid.
+
+[03:03:42] Art Bell:  
+Yep.
+
+[03:03:42] Caller 19:  
+Where'd you dig that one up at?
 
 [03:03:43] Art Bell:  
 I just you know I just I dig up music I like and I play music I like. That's it.

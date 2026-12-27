@@ -1922,7 +1922,13 @@ I sent my buddy in.
 You have nothing to lose.
 
 [02:52:46] Caller 10:  
-I sent my buddy into my house one night because he didn't believe me. Mm-hmm. I sent him in there, and he came out and he said he'll never go into my house alone again.
+I sent my buddy into my house one night because he didn't believe me.
+
+[02:52:50] Albert Taylor:  
+Mm-hmm.
+
+[02:52:51] Caller 10:  
+I sent him in there, and he came out and he said he'll never go into my house alone again.
 
 [02:52:55] Art Bell:  
 Yep. Well, there you are.
@@ -1937,7 +1943,13 @@ Trust me, see an exorcist. All right.
 I'll do it.
 
 [02:53:01] Art Bell:  
-All right, take good luck. That's serious.
+All right, take-
+
+[02:53:02] Albert Taylor:  
+Good luck.
+
+[02:53:03] Art Bell:  
+That's serious.
 
 [02:53:03] Albert Taylor:  
 Yeah, that is very much so.
@@ -1949,7 +1961,13 @@ Do you believe we reincarnate? You obviously do that. We have many lives.
 We definitely reincarnate. Definitely, definitely, and up to hundreds of times, not just once, twice, three times.
 
 [02:53:19] Art Bell:  
-With the aim being, why? In other words, why? Yes, why?
+With the aim being, why, in other words?
+
+[02:53:24] Albert Taylor:  
+Why?
+
+[02:53:24] Art Bell:  
+Yes, why?
 
 [02:53:24] Albert Taylor:  
 Well, well, during the life experience, during a lifetime, we learn a lot of things, and a lot the things we learn have to do with maybe love, compassion, acceptance, tolerance, and a host of other things. Sometimes we don't always we well more times than not we don't get all of it or don't evolve and accept all of it in one lifetime. Sometimes we leave lessons undone, so it takes numerous lessons in some cases or less or expressions or lifetimes to absorb this information and to actually practice it. So that's one of the reasons that we do reincarnate is because we are evolving and we are evolving toward perfection. And when I say perfection, I do mean co-creator with God. You're not going to be flawed when you're co- You can't be angry and hold resentments if you're going to have incredible power to co-create because you would misuse it. So it kind of works hand in hand. Like Sai Baba said once, an individual Sai Baba is an avatar in India, and he manifests all kinds of things: vibhuti, which is sacred ash, jewelry, rice, and a host of other things. Another guy, one of his followers, said, "I'd like to be able to manifest jewelry and money." And Sai Baba said, "When you are, when you have risen to the point or evolved to the point where you can do these things, you will no longer have a need for them." So it kind of works that way. That's what we're doing is we're evolving to the point, and reincarnation seems to be the best vehicle for us to have these earth life experiences or expressions, and which help us to evolve. I know it has helped me tremendously just in this lifetime alone.

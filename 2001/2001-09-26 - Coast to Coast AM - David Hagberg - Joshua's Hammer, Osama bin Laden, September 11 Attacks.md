@@ -1283,19 +1283,37 @@ That's because they don't checks and paper money is worthless. I mean, you know,
 But David, that's something you can understand. Americans can understand that they still want money. They want to sell their oil. That's good. That's probably not somebody who's going to use an atomic weapon. What scares the hell out of us about Osama is he's already shown us. He just wants us dead, and that's hard to deal with.
 
 [02:03:08] David Hagberg:  
-He wants us out of the Middle East. Period. If we get out of the Middle East, and he says he will end the he will end the jihad, I don't know if I believe that. But well,
+He wants us out of the Middle East. Period. If we get out of the Middle East, and he says he will end the he will end the jihad, I don't know if I believe that. But that's-
 
 [02:03:18] Art Bell:  
-I believe that almost every president for a long, long time now has said the United States would go to war to protect the oil flow from the Middle East, and I'm sure that is still true today.
+Well, I believe that almost every president for a long, long time now has said the United States would go to war to protect the oil flow from the Middle East, and I'm sure that is still true today.
 
 [02:03:29] David Hagberg:  
-Absolutely. Can I throw a clinker? Can I throw like you throw a bone into a pack of dogs? The one that yelps is the one that got hit. Yep. If every single crude oil carrier in the world, every single one in the world today, were used just to supply Japan with oil, they would have to make three trips a year just to Japan.
+Absolutely. Can I throw a clinker? Can I throw like you throw a bone into a pack of dogs? The one that yelps is the one that got hit.
+
+[02:03:37] Art Bell:  
+Yep.
+
+[02:03:38] David Hagberg:  
+If every single crude oil carrier in the world, every single one in the world today, were used just to supply Japan with oil,
+
+[02:03:49] Art Bell:  
+Mm-hmm.
+
+[02:03:50] David Hagberg:  
+they would have to make three trips a year just to Japan.
 
 [02:03:52] Art Bell:  
 Wow.
 
 [02:03:54] David Hagberg:  
-Now, well, take that where you want to take it. That's my novelist brain going off in left field. Your caller, if she's still online, she's absolutely right. The emotion that is rising up around the world is I don't know about sunspots, but it's an energy, a collective energy, if you will, that gets things done.
+Now,
+
+[02:03:55] Art Bell:  
+Well-
+
+[02:03:55] David Hagberg:  
+Take that where you want to take it. That's my novelist brain going off in left field. Your caller, if she's still online, she's absolutely right. The emotion that is rising up around the world is I don't know about sunspots, but it's an energy, a collective energy, if you will, that gets things done.
 
 [02:04:16] Art Bell:  
 So one way or the other,

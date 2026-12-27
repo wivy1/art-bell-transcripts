@@ -1126,14 +1126,41 @@ Semi-automatic weapon of any sort?
 [01:39:39] Caller 5 (Charles):  
 No, none at all.
 
+[01:39:41] Art Bell:  
+All right.
+
 [01:39:42] Katia Romanoff:  
-All right. What? Whenever we see death, and guts in a dream. It's probably talking about something in your life that's no longer needed, but still could be valuable to you. And maybe you're failing to nurture it. Instead of nurturing it, you're killing it off. Because again, the tiger is your energy. That's maybe some suppressed power you have that you're avoiding. And of course, the tiger is a cruel animal. Big cats are very cruel. They play with their prey. So it may be telling you, in the end, only kindness matters, as the song says.
+What? Whenever we see death, blood and guts in a dream. It's probably talking about something in your life that's no longer needed-
+
+[01:39:53] Art Bell:  
+Mm.
+
+[01:39:53] Caller 5 (Charles):  
+Okay.
+
+[01:39:53] Katia Romanoff:  
+But still could be valuable to you. And maybe you're failing to nurture it. Instead of nurturing it, you're killing it off. Because again, the tiger is your energy. That's maybe some suppressed power you have that you're avoiding. And of course, the tiger is a cruel animal. Big cats are very cruel. They play with their prey. So it may be telling you, in the end, only kindness matters, as the song says.
+
+[01:40:20] Art Bell:  
+Hmm.
 
 [01:40:20] Caller 5 (Charles):  
 It comes. It comes to me, and it just sort of. And I'm kind of afraid of it, and it's sort of paralyzing. And it comes up, and it bats at me, but it won't hurt me.
 
 [01:40:33] Katia Romanoff:  
-You know, another thing a tiger can mean is someone else's anger. Is there someone angry with you, and you are afraid of their anger? You're having to deal with. So that dream may come to you when you are afraid of someone being ticked at you. Uh-huh. This is a powerful force.
+You know, another thing a tiger can mean is someone else's anger. Is there someone angry with you, and you are afraid of their anger?
+
+[01:40:41] Art Bell:  
+Hmm.
+
+[01:40:42] Katia Romanoff:  
+You're having to deal with. So that dream may come to you when you are afraid of someone being ticked at you.
+
+[01:40:48] Caller 5 (Charles):  
+Uh-huh. Okay.
+
+[01:40:50] Katia Romanoff:  
+This is a powerful force, anger.
 
 [01:40:51] Lauri Quinn Loewenberg:  
 Or is there a part of you that you are somewhat afraid of?
@@ -1142,7 +1169,13 @@ Or is there a part of you that you are somewhat afraid of?
 Yeah.
 
 [01:40:55] Lauri Quinn Loewenberg:  
-Temper or some part of your personality that's wild, untamed.
+Temper or some part of your personality-
+
+[01:41:01] Caller 5 (Charles):  
+Hmm.
+
+[01:41:01] Lauri Quinn Loewenberg:  
+That's wild, untamed.
 
 [01:41:03] Caller 5 (Charles):  
 Well, I'm trying to develop my business right now. And

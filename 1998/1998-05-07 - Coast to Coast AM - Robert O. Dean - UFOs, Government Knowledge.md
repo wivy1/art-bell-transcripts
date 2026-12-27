@@ -2201,7 +2201,13 @@ He's an operations specialist, basically. Now he was staring at something in the
 Okay.
 
 [02:29:46] Caller 10 (William):  
-There was something out there, and it was a light. Now he was staring at it intently. It had been for several minutes. Me, I was preoccupied trying to get you know in touch with my supervisor so I could ask questions about what I should do next. So I asked him, "Have you seen such and such?" And he goes, "No, but you got to look at this. This is really neat." So I stood there and I looked at it, and it appeared to be maybe a container vessel or an aircraft carrier or some other type of thing with a side door open, perhaps. Okay. Basically, it was maybe about, I'd say, 30 meters long, rectangular in shape, and it was very brilliant. And it looked as if there were figures moving around inside. Uh-huh. So I looked at it and I told him, "Well, that's just a container vessel." I didn't even worry about it. All right. So I did was I went inside, looked inside the smoke break, didn't find my supervisor, came back around, and I looked at it again. And he said to me, he goes, "No, you really got to stay here and look at this." I said, "I don't really have time on this one, right?" So I turned back around and went back inside the skin of the ship. No sooner than I stepped through the darkened ship fittings, all power on the ship went out.
+There was something out there, and it was a light. Now he was staring at it intently and had been for several minutes. Me, I was preoccupied trying to get you know in touch with my supervisor so I could ask questions about what I should do next. So I asked him, "Have you seen such and such?" And he goes, "No, but you got to look at this. This is really neat." So I stood there and I looked at it, and it appeared to be maybe a container vessel or an aircraft carrier or some other type of thing with a side door open, perhaps. Okay. Basically, it was maybe about, I'd say, 30 meters long, rectangular in shape, and it was very brilliant. And it looked as if there were figures moving around inside.
+
+[02:30:28] Art Bell:  
+Uh-huh.
+
+[02:30:29] Caller 10 (William):  
+So I looked at it and I told him, "Well, that's just a container vessel." I didn't even worry about it. All right. So what I did was I went inside, looked inside the smoke break, didn't find my supervisor, came back around, and I looked at it again. And he said to me, he goes, "No, you really got to stay here and look at this." I said, "I don't really have time on this one, right?" So I turned back around and went back inside the skin of the ship. No sooner than I stepped through the darkened ship fittings, all power on the ship went out.
 
 [02:30:55] Art Bell:  
 What kind of ship was this?

@@ -614,7 +614,13 @@ If I have a photograph, it looks like somebody cut out a cardboard cutting like 
 By percentage of those photographs that you get see and those people you see casually or not so casually, how many do you see?
 
 [01:19:44] Red Elk:  
-I've only seen one in photo, and that's because I don't run around with a camera taking pictures of crowds. Mm-hmm. It just happens to be one of the half breeds that I deal with, and this guy's doing was doing pretty good, but he changed without being aware that he's changed. You know, I wasn't aware.
+I've only seen one in photo, and that's because I don't run around with a camera taking pictures of crowds.
+
+[01:19:51] Art Bell:  
+Mm-hmm.
+
+[01:19:52] Red Elk:  
+It just happens to be one of the half breeds that I deal with, and this guy's doing was doing pretty good, but he changed without being aware that he's changed. You know, I wasn't aware.
 
 [01:20:07] Art Bell:  
 What do you mean was you laid a past tense in there on me?
@@ -623,10 +629,16 @@ What do you mean was you laid a past tense in there on me?
 Well, he in his normal two-legged walk upon this earth. He's a half breed, and you take a picture of this gentleman when he's in this mode, and he looks like any other picture of any other picture, you know. And but they are so fast at shape shifting, so fast at pulling out the I don't know the essence of the being himself, the one that's half breed, and slipping in full bore that like a walk-in, what is called a walk-in, and it happens so quickly that one minute the one that you know is there, and next minute you still think you know that that's that one, but without a photograph, you don't know.
 
 [01:21:02] Art Bell:  
-Well, have you ever managed to get a photograph of anybody in the middle of this person in the middle of prison shape shifting?
+Well, have you ever managed to get a photograph of anybody in the middle of this person in the middle of person shape shifting?
 
 [01:21:12] Red Elk:  
-Well, first off, you're right; it's a person. But no, I haven't. Although I have seen them shape shift, I just haven't got a photo of it.
+Well, first off, you're right; it's a person. But no, I haven't.
+
+[01:21:16] Art Bell:  
+Loosely.
+
+[01:21:17] Red Elk:  
+Although I have seen them shape shift, I just haven't got a photo of it.
 
 [01:21:21] Art Bell:  
 In other words, somebody is sort of halfway here and halfway there. I don't know.

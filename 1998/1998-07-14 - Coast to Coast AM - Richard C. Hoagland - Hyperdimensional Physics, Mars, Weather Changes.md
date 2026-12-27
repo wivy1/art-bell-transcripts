@@ -586,13 +586,19 @@ Ah, this physics provides us with mechanisms to alter the behavior of parts of t
 That's what we've been told.
 
 [00:48:35] Richard C. Hoagland:  
-That's what we've been told. So why the other day I think you had Stan Deyo on, okay, and he was talking about earthquakes at the South Pole. Yep. There aren't any plates at the South Pole, boys and girls, but there is a hyperdimensional hotspot, like there is on the North Pole of Saturn. On our website, if you go and you look at this paper, you will see a composite image that I've created.
+That's what we've been told. So why the other day I think you had Stan Deyo on, okay, and he was talking about earthquakes at the South Pole.
+
+[00:48:43] Art Bell:  
+Yep.
+
+[00:48:44] Richard C. Hoagland:  
+There aren't any plates at the South Pole, boys and girls, but there is a hyperdimensional hotspot, like there is on the North Pole of Saturn. On our website, if you go and you look at this paper, you will see a composite image that I've created.
 
 [00:48:56] Art Bell:  
 There are no plates on the South Pole?
 
 [00:48:58] Richard C. Hoagland:  
-No.
+No. No.
 
 [00:48:59] Art Bell:  
 Then how can they have earthquakes?
@@ -1735,13 +1741,19 @@ In the real world.
 Could the spin or the rate of the spin of the planet affect that hyperdimensional physics or energy?
 
 [01:47:32] Richard C. Hoagland:  
-The other way around. The physics changing is affecting the spin. And if you look in the paper on the web, there are two specific examples called from the scientific literature that are really important evidence that we're on the right track. One is the change of dynamical time, meaning the spin of the Earth, relative to atomic time. Art advertises this atomic clock that resets itself and is accurate to one second in a million years. Yep. Well, we've added 20 seconds in the last 20 years.
+The other way around. The physics changing is affecting the spin. And if you look in the paper on the web, there are two specific examples called from the scientific literature that are really important evidence that we're on the right track. One is the change of dynamical time, meaning the spin of the Earth, relative to atomic time. Art advertises this atomic clock that resets itself and is accurate to one second in a million years.
+
+[01:47:57] Art Bell:  
+Yep.
+
+[01:47:58] Richard C. Hoagland:  
+Well, we've added 20 seconds in the last 20 years.
 
 [01:48:00] Art Bell:  
 That's true.
 
 [01:48:01] Richard C. Hoagland:  
-That kind of throws that one into the ash can. There's something going on they're not telling us.
+So that kind of throws that one into the ash can. There's something going on they're not telling us.
 
 [01:48:05] Art Bell:  
 Well, it's still accurate. It just means they have corrected for whatever.

@@ -694,7 +694,13 @@ And this is just an incidental reversal. We tried to frost that battle, or the b
 Interesting. It had a little bit of that ethereal sound to it.
 
 [00:41:07] David John Oates:  
-Yes, it did. Yes, and I'm going to play you the some other reversals now. I didn't play in the beginning. I put. I personally think they're quite clear, but they've got that classic ethereal sound to them. It's all right with me. Need to get used to. Okay.
+Yes, it did. Yes, and I'm going to play you the some other reversals now. I didn't play in the beginning. I put. I personally think they're quite clear, but they've got that classic ethereal sound to them, which
+
+[00:41:18] Art Bell:  
+It's all right with me.
+
+[00:41:19] David John Oates:  
+need to get used to. Okay.
 
 [00:41:23] Jim Lehrer (recording):  
 Sexual relationship with this young lady?
@@ -703,10 +709,34 @@ Sexual relationship with this young lady?
 There is not a sexual relationship. That is accurate. We are doing our best to cooperate here, but we don't know much yet.
 
 [00:41:31] David John Oates:  
-Okay. Now, very interesting. The reversal occurred immediately afterwards. Have you ever had a sexual relationship with this woman? The very first word you hear in the reversal is a very clear yes. And then he says, "And I'm so within." And the within gets to what I said earlier about the about his withdrawing inside of himself. Right. He's disassociating from reality here. Right. Classic ethereal sound. This one, yes, and I'm so within. Just I'm so within.
+Okay. Now, very interesting. The reversal occurred immediately afterwards. Have you ever had a sexual relationship with this woman? The very first word you hear in the reversal is a very clear yes. And then he says, "And I'm so within." And the within gets to what I said earlier about the about his withdrawing inside of himself.
+
+[00:41:52] Art Bell:  
+Right.
+
+[00:41:53] David John Oates:  
+He's disassociating from reality here.
+
+[00:41:55] Art Bell:  
+Right.
+
+[00:41:56] David John Oates:  
+Classic ethereal sound. This one, yes, and I'm so within.
+
+[00:42:00] Bill Clinton (recording):  
+Yes, and I'm so within. Yes, and I'm so within. Yes, and I'm so within.
+
+[00:42:05] David John Oates:  
+You hear-
 
 [00:42:05] Art Bell:  
-Yes, very clear.
+Yes, and I'm so within. Yes,
+
+[00:42:06] David John Oates:  
+Yeah.
+
+[00:42:06] Art Bell:  
+very clear.
 
 [00:42:07] David John Oates:  
 He's, I, I'm very concerned. I mean, I really am.
@@ -733,10 +763,34 @@ Yeah. Yeah. And I made a statement on the website, and I'll say it on the air to
 Yes, I recall.
 
 [00:43:01] David John Oates:  
-He says, "We will bring her faults," and on, and he cracks on the word "faults" as well. He's clearly setting up some sort of strat strategy to discredit her. We will bring her faults. We will bring her faults. We will bring her faults. Yep. Next one's a very quick. It mentions a name. I don't know who this name is. Someone. Oh, probably Mike McCurry. I just dawned on me. It says, and yes, Mick, I lost it. And yes, Mick, I lost it.
+He says, "We will bring her faults," and on, and he cracks on the word "faults" as well. He's clearly setting up some sort of strat strategy to discredit her. We will bring her faults.
+
+[00:43:16] Bill Clinton (recording):  
+We will bring her faults. We will bring her faults.
+
+[00:43:19] Art Bell:  
+Mm.
+
+[00:43:19] Bill Clinton (recording):  
+We will bring her faults.
+
+[00:43:21] Art Bell:  
+We will bring her faults.
+
+[00:43:22] David John Oates:  
+Yep. Next one's a very quick. It mentions a name. I don't know who this name is. Someone. Oh, probably Mike McCurry. I just dawned on me. It says, and yes, Mick, I lost it.
+
+[00:43:38] Bill Clinton (recording):  
+And yes, Mick, I lost it.
 
 [00:43:39] Art Bell:  
-Now wait a minute. Yes, Mick, I lost it. Wait a minute. I didn't hear the forward to that.
+Now wait a minute.
+
+[00:43:39] Bill Clinton (recording):  
+And yes, Mick, I lost it.
+
+[00:43:40] Art Bell:  
+Wait a minute. I didn't hear the forward to that.
 
 [00:43:42] David John Oates:  
 Oh, that was the whole section I played first.
@@ -754,10 +808,10 @@ Well, can you play that section which results in this reversal?
 Oh, yeah.
 
 [00:43:56] Art Bell:  
-Or if you play the whole thing,
+Or if you play the whole thing, then identify-
 
 [00:43:57] David John Oates:  
-Then let me just play the whole thing. There was three reversals in that whole forward section.
+Let me just play the whole thing. There was three reversals in that whole forward section.
 
 [00:44:02] Art Bell:  
 Just identify for me. This is a very clear one. Identify for me where you pick this one out.
@@ -778,13 +832,28 @@ I think if that is accurate, there is not a sexual relation that is accurate.
 That is accurate.
 
 [00:44:17] David John Oates:  
-Yep. Okay. That's where it was. And that results in. And yes, Mick, I lost it. You know, he'd lost control. You know, he did something.
+Yep. Okay. That's where it was.
+
+[00:44:18] Art Bell:  
+And that results in?
+
+[00:44:19] David John Oates:  
+And yes, Mick, I lost it. You know, he'd lost control. You know, he did something.
 
 [00:44:25] Art Bell:  
 Let me hear it.
 
 [00:44:25] David John Oates:  
-Silly. And yes, Mick, I lost it. And yes, Mick, I lost it. And yes, Mick, I lost it.
+Silly.
+
+[00:44:26] Bill Clinton (recording):  
+And yes, Mick, I lost it.
+
+[00:44:28] Art Bell:  
+Huh.
+
+[00:44:28] Bill Clinton (recording):  
+And yes, Mick, I lost it. And yes, Mick, I lost it.
 
 [00:44:32] Art Bell:  
 Very clear.
