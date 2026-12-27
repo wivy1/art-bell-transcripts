@@ -1100,7 +1100,7 @@ Before I give you something to ponder, just a quick question: the fence system t
 I believe you are correct. In fact, the Russians and Chinese are working on the very technology that we are discussing during this program. So, my answer is yes.
 
 [02:17:43] Caller 12 (Jay):  
-Well, what throws me with as many countries that would love to just say that you know the United States government consists of a bunch of liars, they lie to their own people. If these fences can detect these things, which you know, I'm not going to sit here and say the UFOs only visit the United States. Couldn't they say, you know, we have these images; they're all over the place. It's been going on for 50 years. It seems to me that someone else, as a put down to the U.S. government, would say they've known about these. It's just another lie, and we would hear about it on the internet or somewhere.
+Well, what throws me with as many countries that would love to just say that you know the United States government consists of a bunch of liars, they lie to their own people. If these fences can detect these things, which you know, I'm not going to sit here and say the UFOs only visit the United States. Couldn't they say, you know, we have these images; they're all over the place. It's been going on for 50 years. It seems to me that someone else, as a put-down to the U.S. government, would say they've known about these. It's just another lie, and we would hear about it on the internet or somewhere.
 
 [02:18:20] Art Bell:  
 Now, isn't that interesting, Peter?

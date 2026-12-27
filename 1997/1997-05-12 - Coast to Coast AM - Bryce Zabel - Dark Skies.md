@@ -44,7 +44,7 @@ There's really no show, in my opinion, that could survive the number of preempti
 Well, we had I think four big blocks of preemptions. This latest one being the fifth, and each one being two to three weeks. This latest one, by the way, is nine weeks. But I think that's because they already gave up on us. But that's certainly got to be some kind of a record. Although in fairness, you have to understand that any network has to preempt sometimes because if you if you look at it, if you're trying to put an episode a week on, well, I can't make them that fast. So obviously something has to go on. But usually what'll happen is they'll either repeat your show or they'll try very hard to let people know that you're not off the schedule and that you'll be coming back. And there are ways to reassure people. And we didn't get that kind of treatment.
 
 [00:05:37] Art Bell:  
-All right. Let's go back to the first episode. And you're quite right. NBC gave you a wonderful send off.
+All right. Let's go back to the first episode. And you're quite right. NBC gave you a wonderful send-off.
 
 [00:05:43] Bryce Zabel:  
 It was terrific.

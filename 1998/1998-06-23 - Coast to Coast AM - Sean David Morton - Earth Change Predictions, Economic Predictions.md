@@ -974,7 +974,7 @@ Okay, yeah, it talked about that it was the beginning of the inside the pyramid 
 All right, good enough. Wildcard line, you're on the air with Sean David Morton. Good morning.
 
 [01:50:05] Caller 3 (Amelia):  
-Spiritual warriors, you gentlemen, you just gave me a lead in. I want to thank you for being such wonderful spiritual warriors. This is Amelia in Salt Lake, listening on 570 AM.
+Spiritual warriors, you gentlemen, you just gave me a lead-in. I want to thank you for being such wonderful spiritual warriors. This is Amelia in Salt Lake, listening on 570 AM.
 
 [01:50:16] Art Bell:  
 Yes, ma'am.

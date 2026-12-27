@@ -1316,7 +1316,7 @@ You know, it identifies the that is oh that's the you know whatever they labeled
 Well, I notice nearly every time I log on, there's always an update to get. So this must really be a big business on both sides.
 
 [01:42:24] Kevin Mitnick:  
-Oh, it's huge! I literally about six months ago, I went to `aerosmith.com`, and I just went there to look at their tour schedule. And I don't know, like 15 minutes later, I get this pop up dialog box saying, you know, your computer is infected with spyware. If you know if you want to get this fixed, please click here. And I'm going. That's interesting. So I started, you know, taking a look around my system, and realized when I went to the `aerosmith.com` website, it exploited a vulnerability in the browser and downloaded a piece of spyware that they were using to sell me products. And then what I was kind of angry because what it did is it renamed certain things in the Windows operating system, like Notepad and WordPad.
+Oh, it's huge! I literally about six months ago, I went to `aerosmith.com`, and I just went there to look at their tour schedule. And I don't know, like 15 minutes later, I get this pop-up dialog box saying, you know, your computer is infected with spyware. If you know if you want to get this fixed, please click here. And I'm going. That's interesting. So I started, you know, taking a look around my system, and realized when I went to the `aerosmith.com` website, it exploited a vulnerability in the browser and downloaded a piece of spyware that they were using to sell me products. And then what I was kind of angry because what it did is it renamed certain things in the Windows operating system, like Notepad and WordPad.
 
 [01:43:10] Art Bell:  
 Oh my goodness!

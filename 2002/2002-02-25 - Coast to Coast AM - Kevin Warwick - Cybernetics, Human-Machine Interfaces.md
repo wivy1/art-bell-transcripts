@@ -940,7 +940,7 @@ Well, they're on amazon.co.uk. So the oh, they are the UK site. You can pick the
 All right, all right. I want to go to the phones and see what people have to say to you. I'm very curious. So here we go. East of the Rockies, you're on the air with Professor Kevin Warwick. Hi.
 
 [01:15:51] Caller 1:  
-Okay. Three quick points, and I'll take my answers off the air. Number one, would the chip have some kind of shut off? Because otherwise, you could constantly be like on the communications, receiving thoughts from people through all walks of the night, and you never get any sleep.
+Okay. Three quick points, and I'll take my answers off the air. Number one, would the chip have some kind of shutoff? Because otherwise, you could constantly be like on the communications, receiving thoughts from people through all walks of the night, and you never get any sleep.
 
 [01:16:07] Art Bell:  
 Good point.
@@ -961,7 +961,7 @@ Okay, all right, all really good question. Let's begin at the beginning. The on-
 Yeah, they are good questions. I mean, the answer to the first one, I can say the answer is yes. There's always the possibility of some unforeseen situation, but it will only work. First of all, my implant when I'm within about one or two meters of a pickup point. But even then, we need a whole- there's a little gauntlet arrangement of electronics that is required in order to communicate. So yeah, clearly there is a shutoff. So it's not a problem.
 
 [01:17:26] Art Bell:  
-All right, now imagine 20 years from now, and we've got a direct brain interface. He asked. I mean, after all, it's true. On the internet now, I mean, everything is dollars and we get these damn pop up ads when we go to sites and so forth and so on. What about the equivalent of that straight to your brain? Is that inevitable? The commercialization aspect.
+All right, now imagine 20 years from now, and we've got a direct brain interface. He asked. I mean, after all, it's true. On the internet now, I mean, everything is dollars and we get these damn pop-up ads when we go to sites and so forth and so on. What about the equivalent of that straight to your brain? Is that inevitable? The commercialization aspect.
 
 [01:17:52] Kevin Warwick:  
 Yeah, I guess it's one of the negatives. I don't know. For some people, it'll be a positive if you actually get the latest bit of technology that allows your brain to link up in a particular way, then it may well be a negative that comes with it that you get, and that will bring a whole new edge to advertising. Wonder straight to the brain. It's intriguing.
