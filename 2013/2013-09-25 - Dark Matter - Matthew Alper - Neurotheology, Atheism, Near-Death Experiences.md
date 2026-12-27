@@ -399,7 +399,7 @@ Okay, fine. Well, it's in scientific terms, the science is basically that you us
 But well, yeah, but I could use the same argument, Matthew, to say the universe, university, the universal nature of it makes the other argument as well.
 
 [00:46:30] Matthew Alper:  
-Okay, and again, we'll go there. I'm just this is all a warm up. I'm just building up the argument here, and then we can discuss sort of in detail. But yes.
+Okay, and again, we'll go there. I'm just this is all a warm-up. I'm just building up the argument here, and then we can discuss sort of in detail. But yes.
 
 [00:46:39] Art Bell:  
 Yeah. But when you, I mean, when you say proof, I want to feel cinder blocks falling on my feet.

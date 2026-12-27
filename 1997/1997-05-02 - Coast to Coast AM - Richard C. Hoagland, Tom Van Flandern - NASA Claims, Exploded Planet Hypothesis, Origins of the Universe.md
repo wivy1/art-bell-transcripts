@@ -959,7 +959,7 @@ I think you're being very charitable, Tom. You're really bending over backwards 
 I'm a lot more interested in the science than I am in who gets disappointed about their project.
 
 [01:24:56] Richard C. Hoagland:  
-Even under Tom's assumptions, it doesn't wash, and I'll tell you why. Remember the heads up I gave you about Steven Squyres and the conference last spring in England, where Steven Squyres, Carl Sagan's protégé from Cornell, was at this conference, basically claiming to have invented the Europa proposal years ago.
+Even under Tom's assumptions, it doesn't wash, and I'll tell you why. Remember the heads-up I gave you about Steven Squyres and the conference last spring in England, where Steven Squyres, Carl Sagan's protégé from Cornell, was at this conference, basically claiming to have invented the Europa proposal years ago.
 
 [01:25:17] Art Bell:  
 Remember

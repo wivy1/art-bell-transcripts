@@ -382,7 +382,7 @@ But anyway, on the prepping front, one of my oldest prepping items is your origi
 Right? Sure, I've heard it. I've got them, and you're right. That's a big item.
 
 [00:35:43] Caller 5 (Glenn):  
-Yeah, the you know the one with the fold out crank. Oh yeah, I even got the one with the light upgrade with a special socket drilled in it and a little red light, the red plastic you know housing light with a cord on it and everything. Yeah, man. So that's been there for a long time.
+Yeah, the you know the one with the fold-out crank. Oh yeah, I even got the one with the light upgrade with a special socket drilled in it and a little red light, the red plastic you know housing light with a cord on it and everything. Yeah, man. So that's been there for a long time.
 
 [00:35:58] Art Bell:  
 You know what they had to make? They should have a couple little terminals on the side of the crank radio, so that if you capture somebody and need to get information from them, you simply wire to those two terminals and then two spots on their body. Crank for about half an hour, push the button, and they tell you anything you want to hear.

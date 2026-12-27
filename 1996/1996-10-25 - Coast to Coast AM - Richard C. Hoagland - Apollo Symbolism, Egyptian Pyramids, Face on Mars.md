@@ -200,7 +200,7 @@ Good morning.
 All right. So we've got this machine to launch back to Mars, and really, I was joking, but I wasn't joking. Do you think it will make it?
 
 [00:15:00] Richard C. Hoagland:  
-Yes, yes, I think it's going to make it. I think that Alby's comments and Goldin's comments, and most important, Sagan's comments last year, gave us a heads up that up to the point where we get pictures of Cydonia, this mission is going to work. The key question, Art, and this I want everyone listening tonight to take very seriously: the key question is, are those pictures going to be real?
+Yes, yes, I think it's going to make it. I think that Alby's comments and Goldin's comments, and most important, Sagan's comments last year, gave us a heads-up that up to the point where we get pictures of Cydonia, this mission is going to work. The key question, Art, and this I want everyone listening tonight to take very seriously: the key question is, are those pictures going to be real?
 
 [00:15:28] Richard C. Hoagland:  
 Huh. Because if this is all a shaggy dog story, if we are being set up for the biggest con in history, then it doesn't matter if they're live or not. The fix is already in. Now the reason I say this is because what we're going to present, what Ken and I are going to present at Brevard Community College on the night of the third, is absolute, overwhelming, conclusive proof that NASA or some in NASA in key positions. I want to be very clear to separate the rank and file, most of the 400,000 people who worked on Apollo, and the twenty some thousand people who currently work for NASA, from those who are determining policy, which is a tiny handful of people.
@@ -386,7 +386,7 @@ The facts are that we've got data unequivocally demonstrating that NASA knew tha
 So you're not claiming to have found Mariner 9 data.
 
 [00:32:18] Richard C. Hoagland:  
-No, we have not found Mariner 9 Cydonia frames. We have not. But it is logical to presume that as part of that very exhaustive and comprehensive mission, with somewhat primitive television systems, but they were comparable to what was on Viking, because the technology really hadn't changed between the two space missions. Even though Mariner 9 was in '71 and Viking was in '76, the technology was basically the same. It is reasonable to presume that they had a heads up because of the Mariner 9 data.
+No, we have not found Mariner 9 Cydonia frames. We have not. But it is logical to presume that as part of that very exhaustive and comprehensive mission, with somewhat primitive television systems, but they were comparable to what was on Viking, because the technology really hadn't changed between the two space missions. Even though Mariner 9 was in '71 and Viking was in '76, the technology was basically the same. It is reasonable to presume that they had a heads-up because of the Mariner 9 data.
 
 [00:32:51] Art Bell:  
 Do we know that Mariner 9 overflew the area?
@@ -398,7 +398,7 @@ Yes, yes, we do.
 We do.
 
 [00:32:56] Richard C. Hoagland:  
-Mariner 9 overflew everything and photographed all of Mars down to a resolution of you know several hundred meters, and when they lower the orbit, they actually got selected regions at higher resolution. And I don't remember enough of the mission without referring to the documents and the ephemerides and all that to know what areas they looked at in close-up. But it is a reasonable presumption that if they had a heads up, it came from Mariner 9.
+Mariner 9 overflew everything and photographed all of Mars down to a resolution of you know several hundred meters, and when they lower the orbit, they actually got selected regions at higher resolution. And I don't remember enough of the mission without referring to the documents and the ephemerides and all that to know what areas they looked at in close-up. But it is a reasonable presumption that if they had a heads-up, it came from Mariner 9.
 
 [00:33:22] Art Bell:  
 Okay.

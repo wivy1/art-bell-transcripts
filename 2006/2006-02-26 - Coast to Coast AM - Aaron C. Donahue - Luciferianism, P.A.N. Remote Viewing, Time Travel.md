@@ -263,7 +263,7 @@ But this was totally different, and it happened in the Tri County area here, way
 That's because they don't know, and it happens here where I live in the desert as well. I've told this story before. A friend of mine built a porch on his house, and he sunk, you know, some great big, bigger than two by fours. I don't know what they'd be into the ground, and his house began vibrating every night so badly he could not sleep. There are things going on underground in this country, Linda, and we don't know what they are.
 
 [00:22:19] Caller 3 (Diane):  
-Okay, and that's why I want to ask you because I trust you more than anybody I know. I don't even sleep at night because I'm scared to turn the radio off. I sleep with headphones on. So I just wonder if, in your opinion, and I'm 51, a little bit younger than you, and I'm a patriotic American, and up until a few years ago, I had 100% trust in our government, keeping us aware of happenings that would endanger us. I don't expect them to take care of me, but I just want to have enough heads up to where I can take care of my own.
+Okay, and that's why I want to ask you because I trust you more than anybody I know. I don't even sleep at night because I'm scared to turn the radio off. I sleep with headphones on. So I just wonder if, in your opinion, and I'm 51, a little bit younger than you, and I'm a patriotic American, and up until a few years ago, I had 100% trust in our government, keeping us aware of happenings that would endanger us. I don't expect them to take care of me, but I just want to have enough heads-up to where I can take care of my own.
 
 [00:22:51] Art Bell:  
 All right. Well, here's what I tell you, Linda. If it comes up, it's going to come up in your closet.

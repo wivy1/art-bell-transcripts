@@ -1264,7 +1264,7 @@ We were told that that high frequency ultraviolet light was a bad light; it was 
 Right.
 
 [01:32:44] Gregg Braden:  
-NASA sent a team down in '95, and this was documented actually in the lay magazines. Time magazine did a huge write up on this. In '95, they went down they to document the die off of single celled organisms at the base of the food chain, because they believed it would have implications all the way up the food chain into the fishing industries and things like that.
+NASA sent a team down in '95, and this was documented actually in the lay magazines. Time magazine did a huge write-up on this. In '95, they went down they to document the die off of single celled organisms at the base of the food chain, because they believed it would have implications all the way up the food chain into the fishing industries and things like that.
 
 [01:33:08] Art Bell:  
 Yes, indeed.

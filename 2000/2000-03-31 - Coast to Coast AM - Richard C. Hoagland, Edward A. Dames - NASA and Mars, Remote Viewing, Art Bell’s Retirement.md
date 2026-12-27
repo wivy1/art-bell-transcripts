@@ -44,7 +44,7 @@ He's been Clinton's head of FEMA, you know, ever since Clinton was elected. He s
 Sure.
 
 [00:02:54] Richard C. Hoagland:  
-And go in and give them loans to rebuild that never get repaid. So I mean, there's a fundamental shift, both climatological and political around this issue, and at the risk of beating an old dog, a friend of mine has a book that I recommend to people because it basically is a heads up on things are not going to continue the way they have been.
+And go in and give them loans to rebuild that never get repaid. So I mean, there's a fundamental shift, both climatological and political around this issue, and at the risk of beating an old dog, a friend of mine has a book that I recommend to people because it basically is a heads-up on things are not going to continue the way they have been.
 
 [00:03:13] Art Bell:  
 Well, Richard, it's obvious the weather is changing.

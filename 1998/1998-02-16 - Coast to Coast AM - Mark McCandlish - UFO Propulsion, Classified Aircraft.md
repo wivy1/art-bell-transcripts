@@ -251,7 +251,7 @@ Altitude and speed combined. This particular aircraft has control surfaces along
 I don't know a lot about aerodynamics, but I'm picturing a flattened football and trying to figure out in my mind how something like that can fly.
 
 [00:36:16] Mark McCandlish:  
-Well, it's all fly by wire. In fact, I've even been told that this particular aircraft has the capability of flying completely unmanned, using kind of a military counterpart of the Global Positioning System that allows an operator sitting on the ground, say at Nellis Air Force Base or Area 51, to actually control this thing wearing a complete virtual reality headset, sending all the telemetry to control the aircraft via satellite.
+Well, it's all fly-by-wire. In fact, I've even been told that this particular aircraft has the capability of flying completely unmanned, using kind of a military counterpart of the Global Positioning System that allows an operator sitting on the ground, say at Nellis Air Force Base or Area 51, to actually control this thing wearing a complete virtual reality headset, sending all the telemetry to control the aircraft via satellite.
 
 [00:36:44] Art Bell:  
 Is possible that in future wars we will fight that way, with some guys sitting in a console with a virtual reality headset and nobody at all inside the airplane? Are we approaching the end of the era of piloted craft?

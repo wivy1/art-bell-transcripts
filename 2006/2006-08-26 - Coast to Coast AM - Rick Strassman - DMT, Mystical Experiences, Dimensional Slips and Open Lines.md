@@ -636,7 +636,7 @@ Hey, I lived in Tucson about 11 years ago. I wanted to ask you if you think this
 How do you know that you had 17 missing minutes?
 
 [01:10:37] Caller 10 (Mark):  
-Well, my friend, I had my watch on, and I look when I looked at the thing, I looked down at my watch, and it was like, okay, I'm late, and the car died, and it. The last thing I remember was kind of rolling up out of an arroyo, and the next thing I looked back down, it was a wind up watch. It wasn't electronic. It was a Bulova, and there it was. And -
+Well, my friend, I had my watch on, and I look when I looked at the thing, I looked down at my watch, and it was like, okay, I'm late, and the car died, and it. The last thing I remember was kind of rolling up out of an arroyo, and the next thing I looked back down, it was a wind-up watch. It wasn't electronic. It was a Bulova, and there it was. And -
 
 [01:10:59] Art Bell:  
 All right. Do you have any conscious memories of what went on during those 17 minutes?

@@ -92,7 +92,7 @@ Ancient ancestors. You would find... go to your National Geographic. You know, t
 Yeah, absolutely. Ever. Nobody's ever seen this until now.
 
 [00:08:01] Richard C. Hoagland:  
-This is one of a kind. It's. I'll remind everybody, 2001. All right, and a friend of mine made some projections about things that might happen in 2001 that, you know, people might think about. So I started off thinking, okay, let's assume for a moment this is real. What would be the point? And I think I would agree with your emailers, Art, that the point is kind of a heads up.
+This is one of a kind. It's. I'll remind everybody, 2001. All right, and a friend of mine made some projections about things that might happen in 2001 that, you know, people might think about. So I started off thinking, okay, let's assume for a moment this is real. What would be the point? And I think I would agree with your emailers, Art, that the point is kind of a heads-up.
 
 [00:08:27] Art Bell:  
 No, it was a caller's last night. I mean, everybody said the same thing. I kept asking, what's the message? If the message they all said soon.

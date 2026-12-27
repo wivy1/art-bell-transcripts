@@ -1363,7 +1363,7 @@ Their conclusion in the hockey stick effect. Oh, you're talking about the scient
 This
 
 [01:46:06] Caller 9 (Kalum):  
-Group had verbatim against it. Well, coincidentally, if you want to ever smell a biased policy going into control, where you would smell it is that the scientists that had verbatim that was antithesis to the documents being pushed were not even put in the paper. So that's a little heads up. Now, I just want to move on to what the bones thing is all about, because when I first started this documentary research, it just my mouth dropped several times. I can tell you during the research because I had to really summon up the bottom line academic of what this all means.
+Group had verbatim against it. Well, coincidentally, if you want to ever smell a biased policy going into control, where you would smell it is that the scientists that had verbatim that was antithesis to the documents being pushed were not even put in the paper. So that's a little heads-up. Now, I just want to move on to what the bones thing is all about, because when I first started this documentary research, it just my mouth dropped several times. I can tell you during the research because I had to really summon up the bottom line academic of what this all means.
 
 [01:46:41] Art Bell:  
 Okay, we done a lot of times. So yeah,

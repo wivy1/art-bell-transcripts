@@ -149,7 +149,7 @@ Yes, exactly.
 Okay.
 
 [00:16:58] Jack Ashcraft:  
-You know when you as you know when you're in the public eye, especially on the internet, it's anything goes. It's a free for all.
+You know when you as you know when you're in the public eye, especially on the internet, it's anything goes. It's a free-for-all.
 
 [00:17:08] Art Bell:  
 Oh, how well I know! How well I know! All right, let me begin by asking this really important question: Is Satan real?

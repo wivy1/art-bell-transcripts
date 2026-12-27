@@ -128,7 +128,7 @@ Where did you get the laser? I mean, at this early stage, you had no, well, mone
 Well, that's doing things on the cheap like this. It, it tend things tend not to last very long, and that's basically what happened. The laser overheated. It, I more or less salvaged. It was a diode laser out of a CD player. So,
 
 [00:15:27] Art Bell:  
-Okay. At this point, you had not yet had your run in with the law, right?
+Okay. At this point, you had not yet had your run-in with the law, right?
 
 [00:15:35] Michael Marcum:  
 Yeah. So, but yeah, long story short, basically, I ended up. It's like, well, if I gotta rebuild this thing, let's go ahead and make it bigger.

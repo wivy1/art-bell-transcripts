@@ -536,7 +536,7 @@ Saw news reports two days ago announcing, one of them was on the Discovery Chann
 Two years of no Hubble.
 
 [00:31:02] Richard C. Hoagland:  
-Now, how do you get a news report on a failure which has not yet occurred? The first thing I did was to go to the site to see if this, in fact, was true. And there's no press release. But these people, who of course had no reason to make this up, saw this news story. Is it possible that we're getting a leak, a heads up that the press release has been written, the excuse is already in place? This will be issued Tuesday morning after the debacle of Hubble being blown apart by Leonids Monday night because someone forgot to close the door and turn off the electronics and power down the high voltage so it can weather the storm.
+Now, how do you get a news report on a failure which has not yet occurred? The first thing I did was to go to the site to see if this, in fact, was true. And there's no press release. But these people, who of course had no reason to make this up, saw this news story. Is it possible that we're getting a leak, a heads-up that the press release has been written, the excuse is already in place? This will be issued Tuesday morning after the debacle of Hubble being blown apart by Leonids Monday night because someone forgot to close the door and turn off the electronics and power down the high voltage so it can weather the storm.
 
 [00:31:44] Art Bell:  
 I'm speechless and that's an unusual condition for me. I-

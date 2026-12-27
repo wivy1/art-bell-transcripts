@@ -1739,7 +1739,7 @@ Yeah.
 Unpredictable. The big.
 
 [02:23:47] Art Bell:  
-I understand it could come early with a coup or with you know a shut off of the spigot from the Middle East, whatever.
+I understand it could come early with a coup or with you know a shutoff of the spigot from the Middle East, whatever.
 
 [02:23:53] Donald Wulfinghoff:  
 But the wild card is the Third World.

@@ -146,7 +146,7 @@ Send this. Send it. Send it here. I'll give you. I'll give you his email address
 Right.
 
 [00:18:28] Caller 1:  
-We'll send it over. Give him the heads up.
+We'll send it over. Give him the heads-up.
 
 [00:18:30] Art Bell:  
 I'll do that.

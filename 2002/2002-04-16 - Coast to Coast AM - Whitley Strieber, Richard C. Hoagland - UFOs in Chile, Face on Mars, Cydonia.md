@@ -272,7 +272,7 @@ I'll tell you what I'd be working on, Whitley. And if you don't want it, work on
 Well, let's do it. I mean, I'm going to get as soon as I get a hold of Sixto. As soon as he comes down out of wherever he went, we'll find out more.
 
 [00:17:41] Art Bell:  
-So wait a minute. This is sort of a heads up. So then, your source? Are you telling me your source is one of those who?
+So wait a minute. This is sort of a heads-up. So then, your source? Are you telling me your source is one of those who?
 
 [00:17:49] Whitley Strieber:  
 I don't know who. I don't know who went and who didn't, and nobody's told me that. So we're waiting to find out and to find out if these people what they experienced

@@ -1989,7 +1989,7 @@ Okay, now, realistically speaking, for myself and probably a few other people at
 Good.
 
 [02:16:56] Caller 13 (Ian):  
-So, one thing that occurs to me is that I don't know what option is there. That's the question. I was thinking some kind of big wind up kind of thing. That is something like that available? Is there a solar option for someone like myself?
+So, one thing that occurs to me is that I don't know what option is there. That's the question. I was thinking some kind of big wind-up kind of thing. That is something like that available? Is there a solar option for someone like myself?
 
 [02:17:15] Art Bell:  
 All right. That's a - look, super question, actually. All right, Richard, he represents millions of Americans. He lives in an apartment, so what can he do? What should he do?

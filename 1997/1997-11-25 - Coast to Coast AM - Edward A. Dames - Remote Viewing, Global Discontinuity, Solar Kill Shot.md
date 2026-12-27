@@ -1184,7 +1184,7 @@ Now, in some cases, I and my colleagues penetrated them, and in other cases, we 
 Oh, brother!
 
 [01:37:41] Edward A. Dames:  
-So that's the kind of thing I'm talking about. And I had to give a heads up to this country's leaders, both our military and civilians, on Capitol Hill and other places, to let them know that other countries were thinking along those lines, and some were actually doing it. And so those were my kinds of targets-the sexy stuff.
+So that's the kind of thing I'm talking about. And I had to give a heads-up to this country's leaders, both our military and civilians, on Capitol Hill and other places, to let them know that other countries were thinking along those lines, and some were actually doing it. And so those were my kinds of targets-the sexy stuff.
 
 [01:38:01] Art Bell:  
 All right, I've got, by the way, late news tonight. I don't know if you happened to catch the first hour of the show tonight, but researchers in Duluth have now linked UV radiation to the frog deformities that you predicted long ago. And for a while, the scientists huffed and puffed and said, "Nah, it's not UV. It's some sort of spore or some sort of something or another from snakes. Something, you know, maybe pollution." But they've nailed it down, and in Duluth, they have proven, and by duplication, which is science, that exposure to UV radiation produces precisely the deformities that they're now seeing, unfortunately, all over the place.

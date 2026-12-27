@@ -998,7 +998,7 @@ Now, how?
 It's
 
 [01:37:04] Art Bell:  
-Okay. I was going to ask how you came at this suddenly from two books that were sort of a warm up that were fiction to a nonfiction book.
+Okay. I was going to ask how you came at this suddenly from two books that were sort of a warm-up that were fiction to a nonfiction book.
 
 [01:37:15] James Redfield:  
 Yeah. Well, you know, I really wanted to discuss the ideas that I wrote you know within a story within parables in the first two books in a very direct way, because I thought that so much discussion about the insights, and again, my work is really trying to chronicle the movement of consciousness. All right.

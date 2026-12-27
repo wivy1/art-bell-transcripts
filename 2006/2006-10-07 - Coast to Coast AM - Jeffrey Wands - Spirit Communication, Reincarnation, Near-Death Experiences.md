@@ -945,13 +945,13 @@ You're right.
 You know, you're going to die.
 
 [01:32:08] Jeffrey Wands:  
-Agreed. But just as that as an example, or I've had it with other people where you know I know a relationship is going to end. I will give them a heads up. There's a way of handling people, and I think with my experience in doing this, I've learned to do it in a way where you can do it soft. I mean, I've seen other people be so blunt and you know do it in such a mean spirited way that I would never do it that way.
+Agreed. But just as that as an example, or I've had it with other people where you know I know a relationship is going to end. I will give them a heads-up. There's a way of handling people, and I think with my experience in doing this, I've learned to do it in a way where you can do it soft. I mean, I've seen other people be so blunt and you know do it in such a mean spirited way that I would never do it that way.
 
 [01:32:33] Art Bell:  
 But you must, as frequently as not, see some sort. I mean, life is full of tragedy and death and all sorts of things. It's a part of life.
 
 [01:32:42] Jeffrey Wands:  
-I usually will give a person a heads up. I had a situation recently where I had a young woman come. She hadn't spoken to her dad in 12 years, and I nudged her about getting in contact with the father, and she was able to resolve with the father, and the father ended up dying four weeks later. So things like that, you know, you can do it in a way where you nudge them, or you strongly suggest that they should take care of this immediately, without scaring them and saying, "Oh my God, you know, your loved one's going to pass in two weeks."
+I usually will give a person a heads-up. I had a situation recently where I had a young woman come. She hadn't spoken to her dad in 12 years, and I nudged her about getting in contact with the father, and she was able to resolve with the father, and the father ended up dying four weeks later. So things like that, you know, you can do it in a way where you nudge them, or you strongly suggest that they should take care of this immediately, without scaring them and saying, "Oh my God, you know, your loved one's going to pass in two weeks."
 
 [01:33:13] Art Bell:  
 A nudge. I mean, for example, do you say somebody that you? I mean, if you look at somebody and you see the Grim Reaper ahead, do you say, "Listen, by the way, have you updated your will?"
@@ -1351,7 +1351,7 @@ Okay, excellent question. I'll break it down for you. Now, there's two types of 
 Well, she said metaphor. You know, how would you interpret some sort of metaphor in a dream?
 
 [02:11:56] Jeffrey Wands:  
-Well, probably a good example of that would be if you had somebody come through and that person was crying, it and it was a loved one. It doesn't necessarily mean in that dream per se that that person is upset with you. It could represent something else that's going on in the family or something that's coming up in the family that's not necessarily a nice thing per se, a sickness, a death. So that would be the part of their way of kind of giving you a heads up or a warning. But she was also mentioning like how you would improve on it. And I tell people there are different exercises that you can use in regards to which I talk about in the book is just ask for them to clarify something if you don't understand it, and usually they will come through and clarify it. And I always tell people to make sure you keep some sort of little journal by the side of the bed because I've had it with clients and also in my own situations where you will get certain patterns, maybe three or four nights that make no sense, and then when you put them all together, they make sense.
+Well, probably a good example of that would be if you had somebody come through and that person was crying, it and it was a loved one. It doesn't necessarily mean in that dream per se that that person is upset with you. It could represent something else that's going on in the family or something that's coming up in the family that's not necessarily a nice thing per se, a sickness, a death. So that would be the part of their way of kind of giving you a heads-up or a warning. But she was also mentioning like how you would improve on it. And I tell people there are different exercises that you can use in regards to which I talk about in the book is just ask for them to clarify something if you don't understand it, and usually they will come through and clarify it. And I always tell people to make sure you keep some sort of little journal by the side of the bed because I've had it with clients and also in my own situations where you will get certain patterns, maybe three or four nights that make no sense, and then when you put them all together, they make sense.
 
 [02:12:56] Art Bell:  
 That's right, Jeffrey. And then, of course, you quickly forget dreams if you don't write them down.

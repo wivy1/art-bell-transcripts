@@ -415,7 +415,7 @@ Okay, this is one of the questions that Arthur asked because you know Malin does
 Well, it was odd that I saw it due to all the emails, and then called you, and you said, "I saw it." It was weird.
 
 [00:27:05] Richard C. Hoagland:  
-Well, I got to tell you something here. I actually do watch Frasier, and I watch a few other things to keep track of what's going on in the country. You can't talk to people unless you know what people are interested in. I just wish I had had a heads up that Glenn was going to be on. Anyway, if you go to this image, we call it the Glass Tunnels of Mars revisited because we published this on the 7th of June last year.
+Well, I got to tell you something here. I actually do watch Frasier, and I watch a few other things to keep track of what's going on in the country. You can't talk to people unless you know what people are interested in. I just wish I had had a heads-up that Glenn was going to be on. Anyway, if you go to this image, we call it the Glass Tunnels of Mars revisited because we published this on the 7th of June last year.
 
 [00:27:27] Art Bell:  
 Right. Right. Revisited. All right. But again,

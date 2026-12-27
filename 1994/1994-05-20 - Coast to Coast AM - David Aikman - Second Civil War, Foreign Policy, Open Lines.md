@@ -924,7 +924,7 @@ Let me see if I can get that into a bucket of water without tripping up on the w
 Yeah.
 
 [01:08:21] David Aikman:  
-Well, first of all, I can't make any allegations of the sexual conduct of members of the administration, Clinton administration, without having any personal knowledge of it, and I don't. It's no secret that the Clinton administration has been rather openly sympathetic. Certainly, Bill Clinton was himself during the campaign to gay rights activists and the gay rights lobby, and that's part of the free for all of American politics.
+Well, first of all, I can't make any allegations of the sexual conduct of members of the administration, Clinton administration, without having any personal knowledge of it, and I don't. It's no secret that the Clinton administration has been rather openly sympathetic. Certainly, Bill Clinton was himself during the campaign to gay rights activists and the gay rights lobby, and that's part of the free-for-all of American politics.
 
 Whether you can make a case that members of the administration, that is, cabinet officers are, as a group, more sympathetic to gays and lesbians. I don't know. Of course, we've all heard in Washington allegations about the leanings of some members of the administration.
 

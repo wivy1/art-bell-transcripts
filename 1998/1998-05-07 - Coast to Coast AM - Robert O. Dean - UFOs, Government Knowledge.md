@@ -2231,7 +2231,7 @@ Did not happen. Okay, so I stood there for several minutes, right, until finally
 Right.
 
 [02:32:11] Caller 10 (William):  
-And scurried to my station. So I'm sitting up there. We're trying to bring all our systems back up. Now, when you have a catastrophic power drop off like that with the computer, there's a good chance that information is going to be fouled up when you try to bring it back up.
+And scurried to my station. So I'm sitting up there. We're trying to bring all our systems back up. Now, when you have a catastrophic power drop-off like that with the computer, there's a good chance that information is going to be fouled up when you try to bring it back up.
 
 [02:32:24] Art Bell:  
 You bet.

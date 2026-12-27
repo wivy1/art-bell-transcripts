@@ -280,7 +280,7 @@ It was a power dive with the engines full on operating normally.
 Is there no way for the pilot to take a seven six seven and disable it from the computer and fly it?
 
 [00:24:37] Richard C. Hoagland:  
-Well, remember you're dealing now with what are called fly by wire systems, meaning you don't fly them mechanically, you don't fly them with wires.
+Well, remember you're dealing now with what are called fly-by-wire systems, meaning you don't fly them mechanically, you don't fly them with wires.
 
 [00:24:45] Art Bell:  
 Yeah, but some sort of essential emergency override bypassing the.

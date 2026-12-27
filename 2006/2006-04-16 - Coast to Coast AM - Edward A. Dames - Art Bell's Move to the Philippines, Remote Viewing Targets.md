@@ -728,7 +728,7 @@ God only knows. From Ukraine, I think it's equidistant, but either way, through 
 Yes. All right, so I can look forward to your eager little. Well, actually, to get into the building I'm in, you've got to have some ID. You've got plenty of that, so I'll hear a and get a call saying there's this man down here who's got gold for you, sir? That's assuming you make it to my door alive.
 
 [00:58:34] Edward A. Dames:  
-I'll give you a heads up. If I had a, I had an international group, a group of international lawyers that I did a contract for once, and they called themselves the SHIT group, the Search for Hidden International Treasure. That was no, I'm serious about this.
+I'll give you a heads-up. If I had a, I had an international group, a group of international lawyers that I did a contract for once, and they called themselves the SHIT group, the Search for Hidden International Treasure. That was no, I'm serious about this.
 
 [00:58:50] Art Bell:  
 Great acronym. Yeah.

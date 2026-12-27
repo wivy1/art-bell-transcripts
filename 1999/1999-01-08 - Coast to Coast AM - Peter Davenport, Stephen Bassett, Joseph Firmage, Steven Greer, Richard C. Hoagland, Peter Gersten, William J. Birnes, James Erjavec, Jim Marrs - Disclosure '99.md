@@ -711,7 +711,7 @@ The weather modification and the radar signatures is a side effect of the radar 
 Yes,
 
 [01:27:54] Richard C. Hoagland:  
-is not that new. All the folks that claim, oh, this is brand new when there's bugs in the equipment, guys, come on, wake up. This NEXRAD radar is really 20, 30 years old. It's from the military. It's from the highest, best, you know, far out technology which the armed services had 20 years ago. That's now a hand me down to the civilian sector. So all the bugs were worked out decades ago. That's a misnomer. That's a misdirection.
+is not that new. All the folks that claim, oh, this is brand new when there's bugs in the equipment, guys, come on, wake up. This NEXRAD radar is really 20, 30 years old. It's from the military. It's from the highest, best, you know, far out technology which the armed services had 20 years ago. That's now a hand-me-down to the civilian sector. So all the bugs were worked out decades ago. That's a misnomer. That's a misdirection.
 
 What this radar is able to see, at a sensitivity level, are things that it wasn't ever designed to see. In other words, the weirdness is not weather. The weirdness is not calibrated jumping frogs all over Calaveras County. The weirdness is not flocks of birds all deciding to migrate outward from the airport. The weirdness is that the radar is reaching out beyond the horizon. And if you look at the geometry of the circles, it literally is the beam leaving the ionosphere of the Earth over the horizon from the radar site. The fact that the intensity of that beam is strongest at the outer boundary is a key clue in the physics that we're getting radar return from the electron density of the ionosphere, which has the longest path length at the edge of the beam.
 

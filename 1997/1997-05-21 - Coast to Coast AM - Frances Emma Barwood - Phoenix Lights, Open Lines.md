@@ -3023,7 +3023,7 @@ Super Dave. All right, I like that name, Super Dave.
 All right. I just wanted to let you know that well, JC was hilarious. I was rolling.
 
 [03:02:13] Art Bell:  
-That was. I don't know. I you know I don't even know what to make of that guy. I vacillate between thinking, you know, that he is just a put on, but you know what? I really I really don't think he is because I put him on the air one night for an hour. I said, JC, I'm going to have you. You remember that, do you?
+That was. I don't know. I you know I don't even know what to make of that guy. I vacillate between thinking, you know, that he is just a put-on, but you know what? I really I really don't think he is because I put him on the air one night for an hour. I said, JC, I'm going to have you. You remember that, do you?
 
 [03:02:33] Caller 29 (Super Dave):  
 Oh yeah, I was listening to it totally.

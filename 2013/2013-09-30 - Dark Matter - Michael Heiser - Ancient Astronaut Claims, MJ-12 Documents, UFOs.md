@@ -1214,7 +1214,7 @@ That's the scariest thing you said all night, Art. Man, it's really scary. It re
 It's not all their fault. It's not all the internet's fault. You know, authority began to go out the window with Richard Nixon.
 
 [02:56:08] Michael Heiser:  
-That's true. That's true. You know, and we are living. Unfortunately, we're living on the very bad capital of a lack of leadership, a lack, a lack of ethics, a lack of trustworthiness, and it. You marry that to access to lots of information, and I don't really care to have you help me sift it. I'm going to do it myself, and it's just a free for all. You know, it really is.
+That's true. That's true. You know, and we are living. Unfortunately, we're living on the very bad capital of a lack of leadership, a lack, a lack of ethics, a lack of trustworthiness, and it. You marry that to access to lots of information, and I don't really care to have you help me sift it. I'm going to do it myself, and it's just a free-for-all. You know, it really is.
 
 [02:56:34] Art Bell:  
 I remember when I was 13 or 14, Mike. You could go to the TV, and one day the news would come on, and a guy from the FBI would come to the podium, and he would tell you this or that, and it was like gold. I mean, everybody just flat believed it. If the FBI said it, hey baby, it was true. Today, the exact opposite is true. If some sort of government official-by the way, the government did close-by government, if some government official comes to the mic and says something, people almost automatically disbelieve it.

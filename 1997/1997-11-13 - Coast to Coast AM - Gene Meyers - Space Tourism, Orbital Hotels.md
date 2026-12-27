@@ -1898,7 +1898,7 @@ Yeah, that way. There's a group out here in Downey, California, that's trying to
 There you go.
 
 [03:11:21] Gene Meyers:  
-With a grounded version of this space station that that people could walk, the thing would cover a you know a couple acres on the ground, but it could be a full size mock up of what you know what the real station in orbit would be like. And it'd be a you know real dramatic. It could double as a movie set for movies that you know that could eventually be filmed aboard the stations in orbit.
+With a grounded version of this space station that that people could walk, the thing would cover a you know a couple acres on the ground, but it could be a full size mock-up of what you know what the real station in orbit would be like. And it'd be a you know real dramatic. It could double as a movie set for movies that you know that could eventually be filmed aboard the stations in orbit.
 
 [03:11:43] Art Bell:  
 Well, movies have a lot of power, Gene, and they love doing things. I mean, look at the science fiction genre that's out there right now.

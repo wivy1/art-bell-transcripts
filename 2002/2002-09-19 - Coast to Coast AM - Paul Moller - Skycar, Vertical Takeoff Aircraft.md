@@ -1262,7 +1262,7 @@ It's terribly exciting. I mean, I really, most days, I can't wait to get to work
 You're going to be at the Texas State Fair. It says in Dallas, Texas, September 27 through October 20th. What does that mean? Does that mean you're taking the Skycar?
 
 [02:06:48] Paul Moller:  
-We're taking a non flying mock up, but it's pretty complete in every way. It shows the vehicle, and you get a real sense for it in terms of appearance. And you can sit in it theoretically. It has all electronics on board.
+We're taking a non flying mock-up, but it's pretty complete in every way. It shows the vehicle, and you get a real sense for it in terms of appearance. And you can sit in it theoretically. It has all electronics on board.
 
 [02:07:02] Art Bell:  
 Really?

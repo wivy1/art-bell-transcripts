@@ -1279,7 +1279,7 @@ So the reaction you're getting from most Koreans is one of sympathy and concern.
 Generally, yes. I haven't. I haven't heard any of the Koreans make any of the comments like, you know, "Well, America finally gets what it deserves. That'll humble the Americans." I haven't heard one word from that, even from the usual sources of that type of criticism.
 
 [01:54:36] Art Bell:  
-Well, I really appreciate that heads up. That's very important, and that's the kind of service you can provide for us out there in the rest of the world. And you sure have done that, sir. Because a lot of people are suggesting that's exactly what's going on. A lot of well, you're getting what you deserve. That isn't true.
+Well, I really appreciate that heads-up. That's very important, and that's the kind of service you can provide for us out there in the rest of the world. And you sure have done that, sir. Because a lot of people are suggesting that's exactly what's going on. A lot of well, you're getting what you deserve. That isn't true.
 
 [01:54:53] Caller 16:  
 Well, when the bombing first when the first bombing happened in '93, I think there was a lot of that sort of. Well, this will wake you up. This will make you think. But this goes so far beyond any bounds of any decency or humanity that well, you'll notice that not even the regular terrorist groups that always claim responsibility for these things, none of them seem to want to have anything to do with this either. All right. Just so far over the top that you know how can you not feel sympathy?

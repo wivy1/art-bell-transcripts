@@ -314,7 +314,7 @@ And executing commands that it shouldn't execute. For example, killing humans an
 Sure.
 
 [00:32:02] Michio Kaku:  
-But you have to be careful that you have some kind of shut off mechanism so the mesa effect doesn't get out of control and the computer blindly carries out a command that cannot be carried out unless, of course, you kill humans who gave you the order. So there's a definite shut off mechanism that has to be put in by hand.
+But you have to be careful that you have some kind of shutoff mechanism so the mesa effect doesn't get out of control and the computer blindly carries out a command that cannot be carried out unless, of course, you kill humans who gave you the order. So there's a definite shutoff mechanism that has to be put in by hand.
 
 [00:32:20] Art Bell:  
 All right. Well, that brings me back then to what we discussed at first. Let us assume we get 240-year-olds. Let us also assume that present social trends don't change drastically. That each pope who comes along continues to suggest birth control is all wrong, and our numbers continue to multiply. What are we? Five or six billion? Somewhere around five and a half billion. Five and a half billion. All right, there you are. And then quickly, if we're not already out of control as a result of population, we would surely be then way out of control. And would it not be true that some computer, forced to deal with this problem, would certainly conclude there need to be fewer humans?
@@ -332,7 +332,7 @@ No, it's not. The reason why it's going to level off is that as more as people g
 Right.
 
 [00:33:57] Michio Kaku:  
-So as nations become developed, that's when they automatically limit their population. That's happened to every country so far. All of Europe, Japan has already seen it. The population is going backwards. In fact, China is now seeing it as peasants become more middle class, and so the population will probably rise and double and then seal off at around 11 billion or so. Okay. And of course, that's going to put a tremendous strain on resources. So we have to have genetic engineering to give us better crops and so on and so forth. And we're going to have to be very careful because you know pesticides could get out of control. So it is going to be a strain on the world. And by then, we'll hopefully have computers that we can communicate with, and hopefully have a shut off mechanism so that they don't get out of control and carry out commands that are not good for us.
+So as nations become developed, that's when they automatically limit their population. That's happened to every country so far. All of Europe, Japan has already seen it. The population is going backwards. In fact, China is now seeing it as peasants become more middle class, and so the population will probably rise and double and then seal off at around 11 billion or so. Okay. And of course, that's going to put a tremendous strain on resources. So we have to have genetic engineering to give us better crops and so on and so forth. And we're going to have to be very careful because you know pesticides could get out of control. So it is going to be a strain on the world. And by then, we'll hopefully have computers that we can communicate with, and hopefully have a shutoff mechanism so that they don't get out of control and carry out commands that are not good for us.
 
 [00:34:49] Art Bell:  
 As in fewer people now,

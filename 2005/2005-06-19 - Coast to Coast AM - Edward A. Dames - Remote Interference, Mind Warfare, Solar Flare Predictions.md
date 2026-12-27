@@ -133,7 +133,7 @@ Well, a good friend of mine who's a ham operator down in Southern California, do
 Yeah, you know, Californians are so used to earthquake, it you know they it doesn't bother them. But what's been going with the last week, they're getting spooked, and it's not just in California. It's been going on throughout the world here in the last. You know, they had a pretty good one up in Alaska this week, and
 
 [00:19:16] Art Bell:  
-Well, there's one of two things, sir. It's going to turn out to be true. Either these are a warm up for a really big event, or these are small earthquakes relieving pressure and preventing a big event. It's going to be one of the two.
+Well, there's one of two things, sir. It's going to turn out to be true. Either these are a warm-up for a really big event, or these are small earthquakes relieving pressure and preventing a big event. It's going to be one of the two.
 
 [00:19:31] Caller 2 (Wade):  
 Yeah, so I'm just throwing it out there into the wind. I believe starting this Wednesday, both natural and manmade cataclysms.

@@ -29,13 +29,13 @@ City on the Edge of Forever. Yeah. A few years ago, like four or five years ago,
 Yeah.
 
 [00:02:25] Richard C. Hoagland:  
-At some point, Brian De Palma got involved, and we need to find out exactly when and how. That's part of this mystery. And to Tom Jacobson, who is the producer of the film under Disney under Touchstone, it was De Palma who entered the idea into the script consultations and discussions. Well, let's have them, the mission to Mars, find the face on Mars. And it was De Palma whose idea was to design and put in all these extraordinary special effects. Which, by the way, I now know more about, and we'll get to some of the specifics later on without giving away the plot. And it turns out that something comes directly from the Enterprise. That's new news. Anyway, a few weeks ago, we got a heads up from some people in the industry. You know, Paul Davids is a friend of mine, and Hollace, his wife, is a senior VP now at Universal Studios.
+At some point, Brian De Palma got involved, and we need to find out exactly when and how. That's part of this mystery. And to Tom Jacobson, who is the producer of the film under Disney under Touchstone, it was De Palma who entered the idea into the script consultations and discussions. Well, let's have them, the mission to Mars, find the face on Mars. And it was De Palma whose idea was to design and put in all these extraordinary special effects. Which, by the way, I now know more about, and we'll get to some of the specifics later on without giving away the plot. And it turns out that something comes directly from the Enterprise. That's new news. Anyway, a few weeks ago, we got a heads-up from some people in the industry. You know, Paul Davids is a friend of mine, and Hollace, his wife, is a senior VP now at Universal Studios.
 
 [00:03:11] Art Bell:  
 Right.
 
 [00:03:11] Richard C. Hoagland:  
-We got a heads up that, in fact, Mission to Mars, which no one had heard anything about, was going to feature the face. So, you know, my ears prick up. Gosh, I can't imagine why. And we went digging. And one of the people that we came across-
+We got a heads-up that, in fact, Mission to Mars, which no one had heard anything about, was going to feature the face. So, you know, my ears prick up. Gosh, I can't imagine why. And we went digging. And one of the people that we came across-
 
 [00:03:25] Art Bell:  
 I bet your ears grew larger than Clinton's nose.

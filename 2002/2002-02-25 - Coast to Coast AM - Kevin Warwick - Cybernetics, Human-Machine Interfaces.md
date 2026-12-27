@@ -946,7 +946,7 @@ And number three would be like in The Matrix, the instantaneous learning with yo
 Okay, all right, all really good question. Let's begin at the beginning. The on-off switch, basic, Professor. It's a good point. You don't know what you're about to get yourself into with this new implant you're about to do. Now, what about an essential on-off switch?
 
 [01:16:54] Kevin Warwick:  
-Yeah, they are good questions. I mean, the answer to the first one, I can say the answer is yes. There's always the possibility of some unforeseen situation, but it will only work. First of all, my implant when I'm within about one or two meters of a pickup point. But even then, we need a whole- there's a little gauntlet arrangement of electronics that is required in order to communicate. So yeah, clearly there is a shut off. So it's not a problem.
+Yeah, they are good questions. I mean, the answer to the first one, I can say the answer is yes. There's always the possibility of some unforeseen situation, but it will only work. First of all, my implant when I'm within about one or two meters of a pickup point. But even then, we need a whole- there's a little gauntlet arrangement of electronics that is required in order to communicate. So yeah, clearly there is a shutoff. So it's not a problem.
 
 [01:17:26] Art Bell:  
 All right, now imagine 20 years from now, and we've got a direct brain interface. He asked. I mean, after all, it's true. On the internet now, I mean, everything is dollars and we get these damn pop up ads when we go to sites and so forth and so on. What about the equivalent of that straight to your brain? Is that inevitable? The commercialization aspect.

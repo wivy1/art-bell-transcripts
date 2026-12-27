@@ -1612,7 +1612,7 @@ How about an independent counsel for the investigation of the death of Vince Fos
 As far as well, I you know now that Associated Press has picked that story up, I would say that there is a fair chance that there will be an investigation when you've got lieutenant colonels, forensic guys in the military saying, you know, something looks like murder. Everything should come to a screeching halt. Well, it damn well should.
 
 [03:21:17] Richard C. Hoagland:  
-You know what's interesting, Art, is that earlier tonight, after you'd given me the heads up that Chris was going to be on, I carefully watched all the network evening shows, including MacNeil/Lehrer, and there wasn't obviously a trace of a whisper of this story.
+You know what's interesting, Art, is that earlier tonight, after you'd given me the heads-up that Chris was going to be on, I carefully watched all the network evening shows, including MacNeil/Lehrer, and there wasn't obviously a trace of a whisper of this story.
 
 [03:21:30] Art Bell:  
 Of course not.

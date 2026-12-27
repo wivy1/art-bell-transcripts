@@ -3375,7 +3375,7 @@ Yes.
 And I'm wondering what the guy actually said to you after he was cut off from us.
 
 [02:34:39] Art Bell:  
-Well, he went on for about a minute, very much the way he was going on when you heard him. And at the end, there was a scream and a disconnect. And since I don't record here, since normally the network records, we depend on the satellite being where it is. I don't have that on tape. Well. Fortunately, I had the guy from Penthouse Magazine here to be witness. Otherwise, everybody would have thought it was a put on. Yeah.
+Well, he went on for about a minute, very much the way he was going on when you heard him. And at the end, there was a scream and a disconnect. And since I don't record here, since normally the network records, we depend on the satellite being where it is. I don't have that on tape. Well. Fortunately, I had the guy from Penthouse Magazine here to be witness. Otherwise, everybody would have thought it was a put-on. Yeah.
 
 [02:35:11] Caller 16:  
 So what was he? What was he yelling about? I mean, I work in maintenance, and I didn't hear him when he first called.

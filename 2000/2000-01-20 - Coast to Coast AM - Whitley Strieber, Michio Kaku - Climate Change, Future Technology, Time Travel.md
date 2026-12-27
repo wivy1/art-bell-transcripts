@@ -73,7 +73,7 @@ In other words, in your glasses, you'll have like a little heads-up display wher
 That's right. That's right. Exactly. That's the way it's going to be. And so when somebody comes,
 
 [00:12:52] Art Bell:  
-I know. But the boss is going to have a pair of glasses, and it's going to have a heads up display saying, he's coming to suck up. He's coming to suck up.
+I know. But the boss is going to have a pair of glasses, and it's going to have a heads-up display saying, he's coming to suck up. He's coming to suck up.
 
 [00:12:59] Michio Kaku:  
 That's right. A little radar inside his glasses, warning him.

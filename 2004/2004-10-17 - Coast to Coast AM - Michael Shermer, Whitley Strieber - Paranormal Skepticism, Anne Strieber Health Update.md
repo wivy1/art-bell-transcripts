@@ -431,7 +431,7 @@ You hear? What it is is the vicar son of God.
 Or they'll take. What about they take away your cell phone now? Will you go for it? I got to go, sir. Thank you very much. Take your truck and your cell phone. First, whoops, would have been a Wildcard line. You're on the air. Hello.
 
 [00:38:58] Caller 11:  
-Yeah, I just wanted to give you a heads up about Doomsday D Day.
+Yeah, I just wanted to give you a heads-up about Doomsday D Day.
 
 [00:39:02] Art Bell:  
 D Day.

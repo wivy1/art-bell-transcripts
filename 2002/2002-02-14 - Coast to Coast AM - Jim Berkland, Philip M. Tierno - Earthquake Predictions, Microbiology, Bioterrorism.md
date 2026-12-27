@@ -826,7 +826,7 @@ I don't have that information in my hands, but I know that that was done.
 I see. Okay, good enough. Do you believe the public will be made aware of this at some point?
 
 [01:11:50] Philip M. Tierno:  
-Absolutely. I think it's a matter of FBI domain here. They want sort of a heads up. Why? Why should anybody reveal, you know, all of their hand if they're playing a card game? You don't just
+Absolutely. I think it's a matter of FBI domain here. They want sort of a heads-up. Why? Why should anybody reveal, you know, all of their hand if they're playing a card game? You don't just
 
 [01:12:08] Art Bell:  
 Absolutely.

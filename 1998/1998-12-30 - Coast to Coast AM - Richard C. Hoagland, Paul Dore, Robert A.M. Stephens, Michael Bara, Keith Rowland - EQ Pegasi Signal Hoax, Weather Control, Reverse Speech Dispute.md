@@ -1604,7 +1604,7 @@ Well, when I said there was more to it, I mean they obviously knew what frequenc
 That's right, and there's not that many people around who actually had that information,
 
 [01:08:16] Richard C. Hoagland:  
-Mr. Dore, you're forgetting, though, one thing. The reason that I got into this as hot and heavy as we have brought Enterprise and all our other colleagues, like Mike Bara and several others, into this, is because over previous months we have been given a heads up by an intelligence source in the United States.
+Mr. Dore, you're forgetting, though, one thing. The reason that I got into this as hot and heavy as we have brought Enterprise and all our other colleagues, like Mike Bara and several others, into this, is because over previous months we have been given a heads-up by an intelligence source in the United States.
 
 [01:08:34] Paul Dore:  
 Yeah, you have a nice source. So you could, I could say that I've got a source. Doesn't mean a thing.
@@ -1823,7 +1823,7 @@ Because I think whoever did this is a national, if not an international, hero.
 Have they not? Have they not?
 
 [01:15:24] Richard C. Hoagland:  
-They gave us a heads up.
+They gave us a heads-up.
 
 [01:15:25] Paul Dore:  
 No, they used my name. They could have done it in your name. It would've been a bit better.

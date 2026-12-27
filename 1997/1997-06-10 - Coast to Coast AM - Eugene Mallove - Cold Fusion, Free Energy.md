@@ -995,7 +995,7 @@ Good morning.
 I have two things. First of all, I find it fascinating about this water heater because I recall in the 1950s when they came out with a new device so they wouldn't explode that shut off device, and now it's the water heater once again.
 
 [01:46:31] Eugene Mallove:  
-Well, I don't know what shut off device you're talking about, and what type of energy was were you talking about?
+Well, I don't know what shutoff device you're talking about, and what type of energy was were you talking about?
 
 [01:46:36] Caller 4:  
 Well, the water heaters would build up so much heat that they could explode.
@@ -1004,7 +1004,7 @@ Well, the water heaters would build up so much heat that they could explode.
 Oh, yes.
 
 [01:46:40] Caller 4:  
-And then they developed a shut off valve when it reached a certain heat level,
+And then they developed a shutoff valve when it reached a certain heat level,
 
 [01:46:45] Eugene Mallove:  
 Certain pressure.

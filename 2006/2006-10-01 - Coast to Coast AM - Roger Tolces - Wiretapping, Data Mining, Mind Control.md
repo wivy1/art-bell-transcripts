@@ -638,7 +638,7 @@ Well, yeah, eventually the whole thing got busted. But the question is, is that 
 Well, that is corrupt. I agree with you. That's corrupt and that's illegal. Oh, what you just told me, but
 
 [01:14:48] Roger Tolces:  
-Well, yeah, but in those days you needed warrants. You needed warrants, and that's why it was illegal. If you have situations where there is no longer a need for a warrant, then who's overseeing all this, or is it just now a free for all where the government listens to whoever they want, and we are truly in the Winston Smith 1984 scenario of everybody constantly looking over their shoulder to see if they're going to be the next ones taken in for interrogation and locked up indefinitely without a habeas corpus to bring them before a judge as well?
+Well, yeah, but in those days you needed warrants. You needed warrants, and that's why it was illegal. If you have situations where there is no longer a need for a warrant, then who's overseeing all this, or is it just now a free-for-all where the government listens to whoever they want, and we are truly in the Winston Smith 1984 scenario of everybody constantly looking over their shoulder to see if they're going to be the next ones taken in for interrogation and locked up indefinitely without a habeas corpus to bring them before a judge as well?
 
 [01:15:24] Art Bell:  
 Well, you're jumping ahead there. I mean, that's not happening right now.

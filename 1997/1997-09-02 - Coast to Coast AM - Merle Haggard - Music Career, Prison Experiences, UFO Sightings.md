@@ -965,7 +965,7 @@ I interviewed Willie Nelson, as you know. You're good. I think you're pretty goo
 Willie and I are. We've been friends for 35 years. We've played a lot of five card stud and are closer than friends. We're really. We made one million seller album together, and I think he's a. I think he's the greatest artist on living right now.
 
 [01:41:40] Art Bell:  
-Well, he had a real serious run in with the IRS, as you well know. Have you had any similar problems with the federal people?
+Well, he had a real serious run-in with the IRS, as you well know. Have you had any similar problems with the federal people?
 
 [01:41:51] Merle Haggard:  
 Well, I'm in the process of, as we speak, of after working my tail off for years in this fine America of being somewhere near paying the IRS off. You know there was a lot of cattle buys that didn't really exist that were only on paper during the '70s. Willie Nelson, people like me and Tennessee Ernie, a lot of people were taken in on big scams that turned out to be scams, and they came back on us for a lot of IRS money.

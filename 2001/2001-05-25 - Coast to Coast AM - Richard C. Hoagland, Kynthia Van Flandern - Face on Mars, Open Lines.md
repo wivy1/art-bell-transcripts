@@ -110,7 +110,7 @@ On the cover, they did a slash and burn piece.
 Yes. Yes. But to come back with this retraction, Richard, what could they have known?
 
 [00:12:50] Richard C. Hoagland:  
-Well, I think they had a heads up. The Skeptical Inquirer people. I had a dinner about a year ago in Pasadena. It was with a very wealthy individual, someone who lives in one of these, you know, 35-room mansions and whatever.
+Well, I think they had a heads-up. The Skeptical Inquirer people. I had a dinner about a year ago in Pasadena. It was with a very wealthy individual, someone who lives in one of these, you know, 35-room mansions and whatever.
 
 [00:13:06] Art Bell:  
 Yes.
@@ -707,7 +707,7 @@ That they had taken this data on April 8th. That it was posted on April 19th. We
 Right.
 
 [00:58:21] Richard C. Hoagland:  
-So we then were tracking the politics, and I again come back. I'm one of the only people in this whole independent Mars business who have thought from the beginning that the politics were as important as the science or the art, and I've made a lot of enemies along the way because there are a lot of people who would prefer it to be very clean and honest and above board and not grungy with the politics of what people do when they're hiding something important, which is what's been going on for the last 20, 30 years on this issue. So we had a heads up from Weiler early in the week with the letter to Peter Gersten that they'd done this.
+So we then were tracking the politics, and I again come back. I'm one of the only people in this whole independent Mars business who have thought from the beginning that the politics were as important as the science or the art, and I've made a lot of enemies along the way because there are a lot of people who would prefer it to be very clean and honest and above board and not grungy with the politics of what people do when they're hiding something important, which is what's been going on for the last 20, 30 years on this issue. So we had a heads-up from Weiler early in the week with the letter to Peter Gersten that they'd done this.
 
 [00:58:53] Art Bell:  
 Yes.
@@ -1148,7 +1148,7 @@ Lan Fleming, when the June image, which was released, you know, last April, this
 Yes.
 
 [01:15:53] Richard C. Hoagland:  
-And he calculated that what Malin had done is to take the whole thing, slice it in half, and give us only the left half, the western half. Now that wasn't me saying that. That was Lance Fleming. If that was done a year ago, that's by the way, roughly when I had my dinner in Pasadena, it would have given them a heads up of a year. Look, all I'm saying is that if NASA had been so convinced from the get go that this thing was just a mesa, as they've gone over backwards to tell everybody now, why didn't they take an honest picture in '98? Why did they sit on this picture for three months? Or I'm sorry, two months? Why did they put in that hit piece that they wrote on the Marshall Space Flight website a MOLA piece of data? You know what MOLA is? It's the laser.
+And he calculated that what Malin had done is to take the whole thing, slice it in half, and give us only the left half, the western half. Now that wasn't me saying that. That was Lance Fleming. If that was done a year ago, that's by the way, roughly when I had my dinner in Pasadena, it would have given them a heads-up of a year. Look, all I'm saying is that if NASA had been so convinced from the get go that this thing was just a mesa, as they've gone over backwards to tell everybody now, why didn't they take an honest picture in '98? Why did they sit on this picture for three months? Or I'm sorry, two months? Why did they put in that hit piece that they wrote on the Marshall Space Flight website a MOLA piece of data? You know what MOLA is? It's the laser.
 
 [01:16:40] Art Bell:  
 I do now.

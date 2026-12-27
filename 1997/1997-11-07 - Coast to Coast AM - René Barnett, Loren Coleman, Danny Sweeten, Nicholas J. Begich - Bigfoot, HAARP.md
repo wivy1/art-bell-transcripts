@@ -810,7 +810,7 @@ And because a lot of aircraft now are what they call fly-by-wire, where instead 
 Because it interferes.
 
 [01:41:20] Nicholas J. Begich:  
-That's right. And so what they're concerned about is that these kinds of systems, if a plane moves through the beam or through an area that's getting a that has a lot of electromagnetic activity, that it can alter or interfere with the fly by wire systems or the onboard avionics.
+That's right. And so what they're concerned about is that these kinds of systems, if a plane moves through the beam or through an area that's getting a that has a lot of electromagnetic activity, that it can alter or interfere with the fly-by-wire systems or the onboard avionics.
 
 [01:41:38] Art Bell:  
 Yeah, people really should think about this. Now, remember when you get on an aircraft, they tell you turn off your cellular phone and keep it off. Now, cellular phones radiate infinitesimal amounts of energy compared to the kind of energy we're talking about with respect to the HAARP project. So, I think the answer to that question is a definite affirmative that it could.

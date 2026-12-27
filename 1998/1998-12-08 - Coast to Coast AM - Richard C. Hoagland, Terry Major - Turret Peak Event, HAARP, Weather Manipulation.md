@@ -52,7 +52,7 @@ Well, it started October 29th.
 Yeah, that's right.
 
 [00:08:09] Richard C. Hoagland:  
-Actually, for us, it started in June. We had this heads up from our intelligence sources, but we didn't tell anybody until the so-called Dore postings and the show that you and I did on the Friday the twenty ninth
+Actually, for us, it started in June. We had this heads-up from our intelligence sources, but we didn't tell anybody until the so-called Dore postings and the show that you and I did on the Friday the twenty ninth
 
 [00:08:20] Art Bell:  
 Paul Dore, yeah. That's right. All right. So time passes. The sixth and the seventh come, and there is some extremely unusual weather. I was talking to Keith Rowland, who lives in Arizona, as you well know, in Mesa. You call him Scotty.

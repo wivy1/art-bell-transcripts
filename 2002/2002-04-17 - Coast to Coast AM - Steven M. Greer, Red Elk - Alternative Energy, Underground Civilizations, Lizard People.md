@@ -596,7 +596,7 @@ I've only seen one in photo, and that's because I don't run around with a camera
 What do you mean was you laid a past tense in there on me?
 
 [01:20:11] Red Elk:  
-Well, he in his normal two-legged walk upon this earth. He's a half breed, and you take a picture of this gentleman when he's in this mode, and he looks like any other picture of any other picture, you know. And but they are so fast at shape shifting, so fast at pulling out the I don't know the essence of the being himself, the one that's half breed, and slipping in full bore that like a walk in, what is called a walk in, and it happens so quickly that one minute the one that you know is there, and next minute you still think you know that that's that one, but without a photograph, you don't know.
+Well, he in his normal two-legged walk upon this earth. He's a half breed, and you take a picture of this gentleman when he's in this mode, and he looks like any other picture of any other picture, you know. And but they are so fast at shape shifting, so fast at pulling out the I don't know the essence of the being himself, the one that's half breed, and slipping in full bore that like a walk-in, what is called a walk-in, and it happens so quickly that one minute the one that you know is there, and next minute you still think you know that that's that one, but without a photograph, you don't know.
 
 [01:21:02] Art Bell:  
 Well, have you ever managed to get a photograph of anybody in the middle of this person in the middle of prison shape shifting?
