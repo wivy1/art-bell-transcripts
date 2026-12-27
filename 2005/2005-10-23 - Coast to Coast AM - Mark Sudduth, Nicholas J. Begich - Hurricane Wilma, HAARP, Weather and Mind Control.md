@@ -68,7 +68,7 @@ It's an amazing hurricane, isn't it, Art? It was the strongest hurricane ever re
 Right.
 
 [00:12:11] Mark Sudduth:  
-With a two-mile-wide eye, and then it buried itself over the Yucatan after going through an eyewall replacement cycle, and the eye grew larger. It battered them for hours upon hours. Then it moved off the Yucatan after leaving southern Florida in a state of wait and anguish. However, giving people more time, which was good. The talk was maybe it'll just be an 80-knot hurricane, and so it won't be as bad. And then all of a sudden, six hours before landfall, here we're looking at a large, angry, well-defined Category Three hurricane with a huge wind field, a lot like Katrina had, a large wind field. So this means a large area.
+With a two-mile-wide eye, and then it buried itself over the Yucatan after going through an eyewall replacement cycle, and the eye grew larger. It battered them for hours upon hours. Then it moved off the Yucatan after leaving southern Florida in a state of wait and anguish. However, giving people more time, which was good. The talk was maybe it'll just be an 80-knot hurricane, and so it won't be as bad. And then all of a sudden, six hours before landfall, here we're looking at a large, angry, well-defined Category 3 hurricane with a huge wind field, a lot like Katrina had, a large wind field. So this means a large area.
 
 [00:12:56] Art Bell:  
 What happened?
@@ -98,7 +98,7 @@ Over a lot of people in Miami-Dade, Broward County, and then all the way up towa
 Mark, do you have any personal theories about the hurricane season thus far this year? I mean, it's been everybody, I think, would agree it's been incredible. We're already up now to a named storm, Alpha. Do you have any theories about why you think it's been this bad, and is it going to get worse?
 
 [00:15:06] Mark Sudduth:  
-I think that it is very reasonable to say that it was this bad because the sea surface temperatures were warmer than normal, and in some cases, extreme warmer than normal, and that has led to, you know, as you mentioned during Hurricane Katrina, these hurricanes are nature's air conditioners, and boy, nature really had to crank up these air conditioners this year because hurricanes are the means to get that heat out of the tropics. And in this particular situation this year, it is absolutely the most extraordinary hurricane season in modern man's history. I mean, this cannot be. I mean, 1933 had a 21-named-storm year, but it didn't have three Category Five hurricanes that we've had this year.
+I think that it is very reasonable to say that it was this bad because the sea surface temperatures were warmer than normal, and in some cases, extreme warmer than normal, and that has led to, you know, as you mentioned during Hurricane Katrina, these hurricanes are nature's air conditioners, and boy, nature really had to crank up these air conditioners this year because hurricanes are the means to get that heat out of the tropics. And in this particular situation this year, it is absolutely the most extraordinary hurricane season in modern man's history. I mean, this cannot be. I mean, 1933 had a 21-named-storm year, but it didn't have three Category 5 hurricanes that we've had this year.
 
 [00:15:58] Art Bell:  
 That's right.
