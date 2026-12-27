@@ -328,19 +328,43 @@ I know, and it's just an amazing thing to me. So many people have come to me and
 Why?
 
 [00:50:17] Charles Shults III:  
-And it's all in the nature of the agreement they have signed. They're not allowed to speak without the permission of NASA. And the point that I that comes to mind here is NASA is not a private space industry, as we've often been told. It is a division of the government. And if you just go to their website, everything ends in .gov. Right. They're very clearly a part of the government. So their reasons are inscrutable at this point, and I have no idea what they're doing or why they're holding out on this. But it's very clear there is life on Mars. There was life on Mars. There's water and there's fossils.
+And it's all in the nature of the agreement they have signed. They're not allowed to speak without the permission of NASA. And the point that I that comes to mind here is NASA is not a private space industry, as we've often been told. It is a division of the government. And if you
+
+[00:50:30] Art Bell:  
+Mm-hmm. Yeah.
+
+[00:50:30] Charles Shults III:  
+just go to their website, everything ends in .gov.
+
+[00:50:33] Art Bell:  
+All right.
+
+[00:50:33] Charles Shults III:  
+They're very clearly a part of the government.
+
+[00:50:35] Art Bell:  
+Yeah.
+
+[00:50:35] Charles Shults III:  
+So their reasons are inscrutable at this point, and I have no idea what they're doing or why they're holding out on this. But it's very clear there is life on Mars. There was life on Mars. There's water and there's fossils.
 
 [00:50:46] Art Bell:  
 Well, wait a minute. Those are two separate things. I think it is clear that there was life on Mars. Now there is life on Mars. That's a whole horse of a different color.
 
 [00:50:55] Charles Shults III:  
-That's true. And you know, one of the most interesting pieces of evidence has also apparently been silenced. There's a fellow by the name of Formisano, and I know that Richard C. Hoagland has discussed him in the past, who found traces of ammonia and methane in the Martian
+That's true. And you know, one of the most interesting pieces of evidence has also apparently been silenced. There's a fellow by the name of Formisano, and I know that Richard Hoagland has discussed him in the past,
+
+[00:51:04] Art Bell:  
+Mm-hmm.
+
+[00:51:04] Charles Shults III:  
+who found traces of ammonia and methane in the Martian atmosphere.
 
 [00:51:08] Art Bell:  
 That's right.
 
-[00:51:10] Charles Shults III:  
-He was scheduled last July to make a release about the ammonia findings, and he was essentially silenced. And then he did emerge with a paper on the methane and how it could be produced underground through volcanic methods, or how it could be the product of biological processes. And to show some interest in the methods of methane being emitted from the ground is you know one of the things that you've got to pursue. Where does the methane come from? He's got evidence of geysers that completely backs up what I found. And so at this point, there are people who are making findings that corroborate this-that there must still be biological activity-and the evidence of water has been there all along.
+[00:51:08] Charles Shults III:  
+And he was scheduled last July to make a release about the ammonia findings, and he was essentially silenced. And then he did emerge with a paper on the methane and how it could be produced underground through volcanic methods, or how it could be the product of biological processes. And to show some interest in the methods of methane being emitted from the ground is you know one of the things that you've got to pursue. Where does the methane come from? He's got evidence of geysers that completely backs up what I found. And so at this point, there are people who are making findings that corroborate this-that there must still be biological activity-and the evidence of water has been there all along.
 
 [00:51:52] Art Bell:  
 Yes,

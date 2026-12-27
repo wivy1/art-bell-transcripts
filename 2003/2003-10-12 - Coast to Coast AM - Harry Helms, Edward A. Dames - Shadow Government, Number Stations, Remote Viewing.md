@@ -2302,10 +2302,16 @@ Hi. Could you elaborate a little bit on—about—I heard you talking about diff
 Yeah, yeah.
 
 [02:43:37] Caller 9:  
-I experienced some things about there.
+I mean, I experienced some things about...
 
 [02:43:41] Edward A. Dames:  
-A lot of these abductions, for instance, the gentleman that was our guest last night, Robert Miles.
+There... A lot of these abductions, for instance, the gentleman that was Art's guest
+
+[02:43:48] Art Bell:  
+Mm.
+
+[02:43:48] Edward A. Dames:  
+last night, Robert Miles.
 
 [02:43:50] Art Bell:  
 Yes.

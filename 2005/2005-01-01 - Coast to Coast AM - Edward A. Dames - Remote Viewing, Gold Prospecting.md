@@ -1024,7 +1024,7 @@ Okay, that is right. That is an indicator for the next major catastrophe on Eart
 Right. Yes.
 
 [01:02:43] Edward A. Dames:  
-There.
+Right there.
 
 [01:02:44] Art Bell:  
 Yes, the map is quite clear.

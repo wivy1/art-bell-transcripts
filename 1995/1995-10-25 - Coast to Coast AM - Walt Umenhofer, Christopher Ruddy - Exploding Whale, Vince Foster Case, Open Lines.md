@@ -176,13 +176,13 @@ This stuff started moving in, and people started screaming and running. And smel
 Well, you know, I understand. Actually, before they began running, right after the explosion, everybody for at least a few moments rejoiced and clapped and yelled.
 
 [00:15:51] Walt Umenhofer:  
-Oh, it was fun!
+Oh, it was fun! Yeah, it looked neat.
 
-[00:15:52] Art Bell:  
-Yeah, it looked neat.
+[00:15:54] Art Bell:  
+It was like-
 
 [00:15:54] Walt Umenhofer:  
-It was like a picnic affair.
+You know, it was kind of a picnic affair.
 
 [00:15:56] Art Bell:  
 Fourth of July times ten.
