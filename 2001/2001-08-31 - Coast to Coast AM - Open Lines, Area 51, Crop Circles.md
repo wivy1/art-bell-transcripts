@@ -157,7 +157,7 @@ On the base.
 So you're talking about a glow around buildings there, right?
 
 [00:24:21] Caller 3:  
-These were the concrete structures. There's a hundred of them. It covers approximately a mile square.
+These were the concrete structures. There's 100 of them. It covers approximately a mile square.
 
 [00:24:26] Art Bell:  
 And that's where the big babies are housed.

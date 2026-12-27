@@ -248,13 +248,13 @@ This is Jeff calling from Newmarket, Ontario, and listening to you on Mojo 640.
 Yes, sir.
 
 [00:37:58] Caller 4 (Jeff):  
-I have one quick question regarding when these people were taken out. There, you said there were eleven of them.
+I have one quick question regarding when these people were taken out. There, you said there were 11 of them.
 
 [00:38:05] Art Bell:  
 You're talking about the Antarctic, right?
 
 [00:38:08] Caller 4 (Jeff):  
-Yes. Yes. Okay. Yes. When the eleven were taken out, was there any replacement personnel taken in?
+Yes. Yes. Okay. Yes. When the 11 were taken out, was there any replacement personnel taken in?
 
 [00:38:15] Art Bell:  
 I don't have the answer to that question. I didn't hear. I certainly did not hear about any replacements going in.
@@ -263,7 +263,7 @@ I don't have the answer to that question. I didn't hear. I certainly did not hea
 But taking out those people, you would think they would have had some kind of jobs they would have had to do. They would have needed them down there.
 
 [00:38:28] Art Bell:  
-I agree with you. You would think that, but there was no news of that. The whole thing involving the eleven was really pretty mysterious. Frankly, the you know the dock that was covered extensively by the news, almost at times exclusively by the news, while the eleven flew way under the radar, and still really, even though Meg laid it on us, said it's none of your damn business. So, you know, something happened.
+I agree with you. You would think that, but there was no news of that. The whole thing involving the 11 was really pretty mysterious. Frankly, the you know the dock that was covered extensively by the news, almost at times exclusively by the news, while the 11 flew way under the radar, and still really, even though Meg laid it on us, said it's none of your damn business. So, you know, something happened.
 
 [00:38:58] Caller 4 (Jeff):  
 Well, that was never in the news story. They kept putting a little bit more in every day after they started off with the one doctor.

@@ -1301,7 +1301,7 @@ Yeah.
 Well, how many companies have you helped mitigate risk for?
 
 [01:37:39] Kevin Mitnick:  
-I would say about a hundred
+I would say about 100
 
 [01:37:41] Art Bell:  
 That's a lot

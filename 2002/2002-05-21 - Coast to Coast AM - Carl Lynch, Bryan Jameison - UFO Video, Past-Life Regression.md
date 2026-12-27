@@ -2249,7 +2249,7 @@ Three years. The past three years, and your guest on your show, he does it witho
 Okay.
 
 [02:23:25] Caller 9 (Richard):  
-And I know of at least approximately eighteen and nineteen of my past lives, and I could just say that everything I know of past lives, and I've been through this extensively the last three years, that I could verify what your guest is saying.
+And I know of at least approximately 18 and 19 of my past lives, and I could just say that everything I know of past lives, and I've been through this extensively the last three years, that I could verify what your guest is saying.
 
 [02:23:40] Art Bell:  
 You know what I'm curious about, caller? Why do you want to know about your past lives?

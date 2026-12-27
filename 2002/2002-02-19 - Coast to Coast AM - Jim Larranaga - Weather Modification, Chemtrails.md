@@ -1108,7 +1108,7 @@ Yeah, they didn't see it coming. It was not on their radar blips.
 That's correct.
 
 [01:48:27] Caller 8:  
-Yeah, well I saw coming. It was manufactured right here over my house that day. All the flights there was over a hundred of them on that Saturday, and it was an opening day for the Olympics. I knew that they were in positive weather of three, four, five degrees down there. The winds were blowing that way from here, and the amount of flights over my head was nonstop. I had to run to town three different times and get more film for my camera. I kept running out of film and batteries.
+Yeah, well I saw coming. It was manufactured right here over my house that day. All the flights there was over 100 of them on that Saturday, and it was an opening day for the Olympics. I knew that they were in positive weather of three, four, five degrees down there. The winds were blowing that way from here, and the amount of flights over my head was nonstop. I had to run to town three different times and get more film for my camera. I kept running out of film and batteries.
 
 [01:48:52] Art Bell:  
 All right, well send me some of the photographs. I'd appreciate it. That is extremely interesting.

@@ -1151,7 +1151,7 @@ So everything that I'm going to tell you is has been witnessed by him. And to da
 How many people in all saw one aspect of this or another?
 
 [01:34:02] Roger Leir:  
-Well, to date, over eighty, and I think that some of the latest statistics I hear now is that there may be up to one hundred and twenty.
+Well, to date, over 80, and I think that some of the latest statistics I hear now is that there may be up to 120.
 
 [01:34:12] Art Bell:  
 Up to

@@ -404,13 +404,13 @@ Was commonly used for many years. That's true.
 With a 6AG7 driver.
 
 [00:41:09] Al Bielek:  
-Right. 6L6s were used to drive the field coils of the generators. Three thousand of them.
+Right. 6L6s were used to drive the field coils of the generators. 3,000 of them.
 
 [00:41:14] Art Bell:  
 Wow.
 
 [00:41:15] Al Bielek:  
-There was actually three hundred per field coil. There were five field coils on each generator. Don't ask me why that configuration was chosen. I couldn't answer that one.
+There was actually 300 per field coil. There were five field coils on each generator. Don't ask me why that configuration was chosen. I couldn't answer that one.
 
 [00:41:25] Art Bell:  
 I'm very impressed, Al, with your ability to describe the technical aspect of this. I'm very pleased about that. I know a lot of people in the audience won't understand it, but I'm understanding what you're saying, and you're very impressive.

@@ -1157,7 +1157,7 @@ I was black. I was basically covered. I had maybe 6 inches of debris, dust, and 
 You didn't hear anybody else moaning, crying, yelling.
 
 [01:35:37] Richard Picciotto:  
-Nothing, nothing. You know, the fourteen of us that were there actually, so you know, everyone was going through the same thing. They were all like semi buried, and stunned. And it was black. I had, you know, like I said, at first I thought I was dead, but then I realized that you know my body's still here, and relatively unscathed. I, my shoulder, like I tore my rotator cuff. I banged up my knee. I, my eyes were all scratched, but no life-threatening injuries. And even though it was dark, I felt that there were other people with me. Like you could be in a dark room and you feel a presence. You know, someone else is there.
+Nothing, nothing. You know, the 14 of us that were there actually, so you know, everyone was going through the same thing. They were all like semi buried, and stunned. And it was black. I had, you know, like I said, at first I thought I was dead, but then I realized that you know my body's still here, and relatively unscathed. I, my shoulder, like I tore my rotator cuff. I banged up my knee. I, my eyes were all scratched, but no life-threatening injuries. And even though it was dark, I felt that there were other people with me. Like you could be in a dark room and you feel a presence. You know, someone else is there.
 
 [01:36:19] Art Bell:  
 You weren't hearing it though.
@@ -1256,7 +1256,7 @@ Either way.
 Yeah, either way. You know, we had to be that one spot where we were because that's just the small group of us that were in there survived.
 
 [01:42:54] Art Bell:  
-Well, yeah, but the story's not done because here you are, the fourteen of you. Ultimate, you found out in this entombed, entombed, and so so. How in God's name did you get out of there?
+Well, yeah, but the story's not done because here you are, the 14 of you. Ultimate, you found out in this entombed, entombed, and so so. How in God's name did you get out of there?
 
 [01:43:09] Richard Picciotto:  
 Was calling for help on our radios. Like I said, I told everyone else to turn them off, except one. Let's just leave one radio on because our radios are notorious. Like when the batteries go low, it's like a cell phone. They don't just slowly die out. They just quickly go.
@@ -1283,7 +1283,7 @@ Eventually, I we made contact. I'd say approximately two hours after we were lay
 Two hours in there.
 
 [01:43:48] Richard Picciotto:  
-Yeah, we made contact with someone on the outside. Actually, another chief who I know, guy named Mark Ferrand. And I'm telling him, Mark, you know, at the time I didn't even know how many people there were of us because we were stretched out, and I didn't want to, you know, we counted, but we did some double counting. You know, counted the same person twice, sure, sort of different. So I thought there was approximately twenty of us.
+Yeah, we made contact with someone on the outside. Actually, another chief who I know, guy named Mark Ferrand. And I'm telling him, Mark, you know, at the time I didn't even know how many people there were of us because we were stretched out, and I didn't want to, you know, we counted, but we did some double counting. You know, counted the same person twice, sure, sort of different. So I thought there was approximately 20 of us.
 
 [01:44:16] Art Bell:  
 Okay.

@@ -1317,7 +1317,7 @@ It was a little disturbing because-
 No, that's not a little disturbing, hon. That's really, really disturbing. And you know, once I'm digging in my backyard and I start finding bones, that's it. I stop. I call the police. But you found once again. How many bones, please?
 
 [01:39:55] Caller 15 (Stella):  
-I'd say about fifty. There's probably near a full like set of teeth, and several large. I'm gonna assume they're like phalanges, finger bones, you know. And but they're all. It doesn't look like somebody just. My friends tell me, "Oh, well, a long time ago, people would just bury their loved ones in their yard if they couldn't afford a funeral." And I said, "Well, that sounds a little odd to me, anyways." But if they're all in like hacked up pieces, which doesn't, there's no. I try to rationalize it, like, well, I can't really actually
+I'd say about 50. There's probably near a full like set of teeth, and several large. I'm gonna assume they're like phalanges, finger bones, you know. And but they're all. It doesn't look like somebody just. My friends tell me, "Oh, well, a long time ago, people would just bury their loved ones in their yard if they couldn't afford a funeral." And I said, "Well, that sounds a little odd to me, anyways." But if they're all in like hacked up pieces, which doesn't, there's no. I try to rationalize it, like, well, I can't really actually
 
 [01:40:35] Art Bell:  
 Hack up pieces. Not good. None of this is any good. I don't know. Maybe you shouldn't call the police. Maybe you should call a priest.

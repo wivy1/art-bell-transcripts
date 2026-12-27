@@ -2009,7 +2009,7 @@ Well, I'm. I want to know that. I want you to tell you that you can find it too 
 Well, Leonard, I guess either I will or I won't, but I'm not sure that you're telling me about it will cause me to find it.
 
 [02:01:16] Caller 14 (Leonard):  
-Well, let me give you an example. Remember the ten disciples that were in a room, and Jesus had risen from the dead, and they were all talking about it and excited about it, and the next day they met again and they were, but there were eleven of them this time, and one of them said, "Well, I choose not to believe," and he didn't believe.
+Well, let me give you an example. Remember the 10 disciples that were in a room, and Jesus had risen from the dead, and they were all talking about it and excited about it, and the next day they met again and they were, but there were 11 of them this time, and one of them said, "Well, I choose not to believe," and he didn't believe.
 
 [02:01:36] Art Bell:  
 Leonard, I don't. I want you to know something. I don't choose not to believe. I just simply have not embraced as you have yet, and I know that that drives you absolutely batty. But perhaps as you're unable to understand the principle of magnetic water conditioning, and one day will ... one day, one day, one day I, one day I will understand what you, uh, have faith in, Leonard.

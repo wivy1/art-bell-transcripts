@@ -1064,7 +1064,7 @@ They're going to release these exotic gases by KC-135 tanker jets.
 Exactly.
 
 [01:20:49] David Kagan:  
-Right. They're planning on launching at least a hundred of them all at once over a test area where the ozone has been depleted. Now, Doomwatch, which is based on this project, the area that they choose release the gases is near Edwards Air Force Base, which is by Boron, California, where there is unfortunately a deterioration of the ozone layer above that region.
+Right. They're planning on launching at least 100 of them all at once over a test area where the ozone has been depleted. Now, Doomwatch, which is based on this project, the area that they choose release the gases is near Edwards Air Force Base, which is by Boron, California, where there is unfortunately a deterioration of the ozone layer above that region.
 
 [01:21:13] Art Bell:  
 Mm-hmm.

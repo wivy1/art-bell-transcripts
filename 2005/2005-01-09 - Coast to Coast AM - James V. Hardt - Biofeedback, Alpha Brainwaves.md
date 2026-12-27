@@ -1727,7 +1727,7 @@ All right. So you will attain at least 10 points of IQ, and that can be tested a
 The average is almost 12. And let me tell you a little about what it means.
 
 [01:33:43] Art Bell:  
-Twelve! Really, 12?
+12! Really, 12?
 
 [01:33:43] James V. Hardt:  
 Almost 12, and the IQ test that we use, the Kaufman Adolescent and Adult Intelligence Test, has two dimensions. One corresponding to verbal, the other to mathematical. Now, in the verbal, most of the items were vocabulary based, like word A is to word B as word C is to and then you have a choice. If you don't know any of those words, if it's not in your vocabulary, doesn't matter how smart you are, you can't fill out. You can't complete that test. But on the verbal test, there were two things of how well you can communicate. We would play tapes of like little news stories, and immediately after, then we would ask the people questions, you know, about what was said in the news story. And then three hours later, we would ask other questions which hadn't been asked, but where the answers were in those stories, and so those measure auditory recall and delayed auditory recall, and those two abilities were so profoundly enhanced by this alpha training that it brought the whole dimension of crystallized IQ into statistical significance.

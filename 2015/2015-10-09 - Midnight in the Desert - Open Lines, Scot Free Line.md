@@ -587,7 +587,7 @@ Yep, true story.
 And how many of these wafers did you pass about?
 
 [00:41:10] Caller 7 (Grids):  
-We probably had like fifteen or twenty of them.
+We probably had like 15 or 20 of them.
 
 [00:41:14] Art Bell:  
 And you gave these.

@@ -4066,7 +4066,7 @@ Yeah, supposed to be some kind of bird that was a rare one. I mean, endangered. 
 You know, now that you-
 
 [03:00:05] Caller 36 (Cliff):  
-Over a thousand of them.
+Over 1,000 of them.
 
 [03:00:06] Art Bell:  
 You know, sir. Now that you mention it, I was I walk in the desert every day. I make it practice to walk every day, and we were out. My wife and I were out in the desert the other day, and lo and behold, here's a desert tortoise, and instead of now you know they can't move real fast, but instead of running away from us, which it should have done, this desert tortoise came to us and kept coming, and we finally picked him up and directed him back out into the desert. He went off a little ways, turned around, started following us again.

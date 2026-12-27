@@ -304,7 +304,7 @@ So am I. I have one question. Something's been bothering me. Relative to your se
 Oh, NBC's Dark Skies. Yes,
 
 [00:13:49] Caller 3:  
-Right. I taped nineteen of those episodes.
+Right. I taped 19 of those episodes.
 
 [00:13:53] Art Bell:  
 Yes, sir.

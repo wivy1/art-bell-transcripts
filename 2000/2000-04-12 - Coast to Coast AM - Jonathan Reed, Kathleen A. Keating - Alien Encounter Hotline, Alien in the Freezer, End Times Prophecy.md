@@ -632,7 +632,7 @@ We did. Yeah, we had one.
 You had one, aren't you? Even with that, I don't know that I. So you saw the footprints.
 
 [00:31:33] Caller 3:  
-That's when we, the same time when we started. I go looks like a tail, and that's when we were, you know, just getting ready to get back in the truck. When these lights and each one of these vehicles had a blue, yellow, and a violet type light around it. You know, like it was hard to tell whether it was round at that point, but we did finally see it real close up. But or what it was, but they were they almost looked like bats, and there was twelve of them. We counted them, and that's when we got in. We said let's get out of here. So we took off, and we were like almost out of control because we were so scared trying to get out of there.
+That's when we, the same time when we started. I go looks like a tail, and that's when we were, you know, just getting ready to get back in the truck. When these lights and each one of these vehicles had a blue, yellow, and a violet type light around it. You know, like it was hard to tell whether it was round at that point, but we did finally see it real close up. But or what it was, but they were they almost looked like bats, and there was 12 of them. We counted them, and that's when we got in. We said let's get out of here. So we took off, and we were like almost out of control because we were so scared trying to get out of there.
 
 [00:32:10] Art Bell:  
 Yes.

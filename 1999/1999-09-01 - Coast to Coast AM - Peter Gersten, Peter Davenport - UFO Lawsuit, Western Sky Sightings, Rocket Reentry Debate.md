@@ -1112,10 +1112,10 @@ Actually, I didn't see the incident itself, but I work 300 feet from the end of 
 Really?
 
 [01:21:55] Caller 1 (Chad):  
-Yeah. I started working about 9:30 tonight, and at 9:20, I was on my way to work, and I stopped right at the end of the runway and just watched about eleven of them coming in.
+Yeah. I started working about 9:30 tonight, and at 9:20, I was on my way to work, and I stopped right at the end of the runway and just watched about 11 of them coming in.
 
 [01:22:04] Art Bell:  
-Eleven?
+11?
 
 [01:22:04] Caller 1 (Chad):  
 Yeah. And they've been launching and landing all night.

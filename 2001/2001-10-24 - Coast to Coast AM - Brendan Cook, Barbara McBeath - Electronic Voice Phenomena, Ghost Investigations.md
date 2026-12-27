@@ -1202,7 +1202,7 @@ No, not everyone has a wonderful, blissful life. There's a lot of misery in peop
 You know, and I definitely do believe that when you hear these voices tonight, especially the ones that were at the prison, you'll definitely hear the torment and the madness.
 
 [00:59:44] Art Bell:  
-And that is where we're going to begin it. What is it? The first ten or eleven of these?
+And that is where we're going to begin it. What is it? The first 10 or 11 of these?
 
 [00:59:48] Brendan Cook:  
 Yeah, the first 11 tracks are from a prison in Rawlins, Wyoming.

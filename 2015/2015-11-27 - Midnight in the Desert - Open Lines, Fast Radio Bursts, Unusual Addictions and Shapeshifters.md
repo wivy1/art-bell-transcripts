@@ -2082,7 +2082,7 @@ How many plants would you say you have?
 I don't have as much as I used to, but before I had kids, I had over 100 plants in my apartment.
 
 [01:45:12] Art Bell:  
-A hundred in an apartment.
+100 in an apartment.
 
 [01:45:15] Caller 22 (Cynthia):  
 Yes.

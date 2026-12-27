@@ -219,7 +219,7 @@ Okay. All right, and so web research and getting the books probably In Plane Sit
 Absolutely. We watched that, absolutely, a number of times.
 
 [00:57:40] Art Bell:  
-Yeah. All right, good, because another one I got said, "Oh, you know, if you haven't seen Plane Site, Art, then you're not going to be qualified to be interviewing Ben." So anyway, we've got. Let's start. Let's just go through all damn sixteen of them. This is long-form talk radio. We've got the time to do it. Let's go through each and every one of them.
+Yeah. All right, good, because another one I got said, "Oh, you know, if you haven't seen Plane Site, Art, then you're not going to be qualified to be interviewing Ben." So anyway, we've got. Let's start. Let's just go through all damn 16 of them. This is long-form talk radio. We've got the time to do it. Let's go through each and every one of them.
 
 [00:58:04] Ben Chertoff:  
 Great.

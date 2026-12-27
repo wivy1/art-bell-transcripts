@@ -848,7 +848,7 @@ But you know, there's a great deal said about this personality in the prophets. 
 Okay, what would those be?
 
 [01:06:12] Hal Lindsey:  
-Well, first of all, he has to be acceptable to Europeans as a ruler, and he will come to Rome, and he will rule out of Rome. He will put together ten of the strongest nations that are descended from the Roman culture and people, and he will put together ten of these nations as his initial political power base. So I would expect that he would be somewhere in Europe. That he would be a European, and that he would be alive. I don't think he himself knows who he is yet. I think that's something that will be kind of a you know a mystical experience that he will have when the time comes.
+Well, first of all, he has to be acceptable to Europeans as a ruler, and he will come to Rome, and he will rule out of Rome. He will put together 10 of the strongest nations that are descended from the Roman culture and people, and he will put together 10 of these nations as his initial political power base. So I would expect that he would be somewhere in Europe. That he would be a European, and that he would be alive. I don't think he himself knows who he is yet. I think that's something that will be kind of a you know a mystical experience that he will have when the time comes.
 
 [01:06:55] Art Bell:  
 Somebody I interview frequently when he's not ill. He's ill now, though recovering. Is Father, Malachi Martin. You know that name?

@@ -1688,7 +1688,7 @@ My name is Clayton. I'm from South Jersey. Wanted to say hi to Joshua and also M
 Fine.
 
 [02:10:46] Caller 9 (Clayton):  
-I kind of believe the guy that was just talking about the trade towers because I don't know what is a ghost and what is an affectation of my own mind, or if it's something that I'm pressing or stress or whatever. But my question is reference to shapeshifters. Back in December, I had a situation where they were very real. There was a lot of them, and I could see them. I didn't allow them into the into my room, but what happened is they were outside and they were all over the place. There was like about twenty or thirty of them, and then I was able to see them in my room with a mirror.
+I kind of believe the guy that was just talking about the trade towers because I don't know what is a ghost and what is an affectation of my own mind, or if it's something that I'm pressing or stress or whatever. But my question is reference to shapeshifters. Back in December, I had a situation where they were very real. There was a lot of them, and I could see them. I didn't allow them into the into my room, but what happened is they were outside and they were all over the place. There was like about 20 or 30 of them, and then I was able to see them in my room with a mirror.
 
 [02:11:26] Art Bell:  
 Why do you call them shapeshifters?

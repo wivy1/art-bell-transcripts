@@ -121,7 +121,7 @@ Who was best?
 [00:10:34] John Hogue:  
 Well, that's a difficult question because what makes a man like Nostradamus obscure in his prophecies in his culture is the intolerance of the time towards making predictions. If Nostradamus had lived as a Hopi elder, where he didn't have to worry about that and could just speak openly in simple language, he might have an easy acceptance of what Edgar Cayce or a Hopi elder has today because in those traditions of prophecy, they didn't have to hide it. So it's a difficult question to answer.
 
-I would say that, of course, Nostradamus would have to be one of them, simply because the two hundred of his over a thousand prophecies that are clear enough to indicate success are so stunning in their accuracy that they have to be included. And Edgar Cayce for this century is probably one of the most accurate. And surprisingly enough, some of the latter half of the twentieth century's more controversial mystics have actually some very accurate predictions concerning our near future. So, all-
+I would say that, of course, Nostradamus would have to be one of them, simply because the 200 of his over 1,000 prophecies that are clear enough to indicate success are so stunning in their accuracy that they have to be included. And Edgar Cayce for this century is probably one of the most accurate. And surprisingly enough, some of the latter half of the twentieth century's more controversial mystics have actually some very accurate predictions concerning our near future. So, all-
 
 [00:11:50] Art Bell:  
 All right, let me tell you, John. I've been doing this show now for about nine years. Not not in syndication that long, but altogether for about nine years in a row now. And in the last, I'm going to say, eight months, I've been getting a raft of calls, John. People saying, "Boy, do I have a feeling of impending doom, or impending occurrence, or impending something?" People just calling, saying, "Something really big is going to happen." And I wonder if you've noticed that. I wonder if it's just millennium fever. You know, as we approach the beginning of something new or the end of this, whatever. Have you noticed that also? A kind of a widespread feeling of something.
@@ -1332,7 +1332,7 @@ Memphis, Tennessee. All right.
 I had a question about a quatrain that Memphis is. Well, the term Memphis is in it. I don't know which Memphis, but it talks about the great Hercules, the great Mercury of Hercules. It - and it mentions the words of fleur-de-lis. The road will be greatly improved. I do not have the century and number. Yeah, but I wondered if you remembered it.
 
 [02:04:39] John Hogue:  
-Oh, not offhand. There's over a thousand of them, but I do remember the reference to Memphis, and so far, I think it's probably one of Nostradamus's classical allusions to modern Egypt, rather than Memphis on the Mississippi,
+Oh, not offhand. There's over 1,000 of them, but I do remember the reference to Memphis, and so far, I think it's probably one of Nostradamus's classical allusions to modern Egypt, rather than Memphis on the Mississippi,
 
 [02:04:56] Art Bell:  
 Sounds like you're safe.

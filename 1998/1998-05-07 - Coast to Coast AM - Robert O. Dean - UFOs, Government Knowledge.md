@@ -1379,7 +1379,7 @@ By what appeared to be extraterrestrial civilizations. Two, it appeared to have 
 Boy, that backs up what a lot of people say.
 
 [01:28:19] Robert O. Dean:  
-So in 1967, we were certain of, basically certain of about four. When I retired in 1976 from the army, we knew generally of about a dozen of them. God knows, Art. There could be over a hundred of them now. I mean, who knows? I've concluded over the years of my research that we're probably dealing with literally hundreds, if not thousands, of cultures and civilizations.
+So in 1967, we were certain of, basically certain of about four. When I retired in 1976 from the army, we knew generally of about a dozen of them. God knows, Art. There could be over 100 of them now. I mean, who knows? I've concluded over the years of my research that we're probably dealing with literally hundreds, if not thousands, of cultures and civilizations.
 
 [01:28:42] Art Bell:  
 Well, then here is a critical question, one I want to know, and that is: of the ones that you knew about then, was there any conclusion with reference to their motive or their relative friendliness or antagonism toward us?

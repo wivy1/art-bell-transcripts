@@ -4076,7 +4076,7 @@ Well, what else could they do? Would they buy all these guns up?
 No,
 
 [03:16:51] Art Bell:  
-They couldn't. They couldn't afford to do that. There's already a million of them in private hands.
+They couldn't. They couldn't afford to do that. There's already 1 million of them in private hands.
 
 [03:16:56] Caller 56 (Don):  
 Right. But you know, I mean, the next step is they'll be looking for those guns too.

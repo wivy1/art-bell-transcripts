@@ -695,10 +695,10 @@ There's something we're missing here.
 What's that?
 
 [01:22:10] Michael Heiser:  
-They're counting during the Middle Ages. Yes. Hey, this is the era of the Masoretes. This has nothing to do with the Dead Sea Scrolls. And Grant, just on the possibility that your Adobe might not work, I've posted what I'm going to be referring to in the next half hour. I posted it in picture images, so if you want to go up and look at that, I would use Internet Explorer. But you said seventeen would make a great difference.
+They're counting during the Middle Ages. Yes. Hey, this is the era of the Masoretes. This has nothing to do with the Dead Sea Scrolls. And Grant, just on the possibility that your Adobe might not work, I've posted what I'm going to be referring to in the next half hour. I posted it in picture images, so if you want to go up and look at that, I would use Internet Explorer. But you said 17 would make a great difference.
 
 [01:22:38] Grant Jeffrey:  
-No, I said that on the Internet, somebody had written that there were seventeen, and three of them were actually in a word light. Right. Right.
+No, I said that on the Internet, somebody had written that there were 17, and three of them were actually in a word light. Right. Right.
 
 [01:22:46] Michael Heiser:  
 In the next half hour, I'm going to show you 115 in 15 verses.

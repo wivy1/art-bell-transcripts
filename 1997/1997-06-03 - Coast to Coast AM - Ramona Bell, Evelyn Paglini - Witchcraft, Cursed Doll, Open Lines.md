@@ -275,7 +275,7 @@ Of course.
 I never wanted to say anything, but now that I'm a strange civilian again, right? You know, I still can't you know talk about some things, but I don't know that much anyway. I just took care of electricity, but anyway, now that I don't have that pressure on the Oscar Drewall. Go ahead and I'll also go ahead and tell some people about this. Maybe I'll contact Dr. Greer.
 
 [00:36:09] Art Bell:  
-Well, maybe you ought to contact Dr. Greer, and maybe there are others who, among the twenty or thirty, who no doubt are listening and who will now come forward, Jim.
+Well, maybe you ought to contact Dr. Greer, and maybe there are others who, among the 20 or 30, who no doubt are listening and who will now come forward, Jim.
 
 [00:36:20] Caller 1 (Jim):  
 Yeah.

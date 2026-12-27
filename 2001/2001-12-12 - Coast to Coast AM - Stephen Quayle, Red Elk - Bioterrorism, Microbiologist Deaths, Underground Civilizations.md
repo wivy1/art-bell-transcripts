@@ -428,10 +428,10 @@ Yes.
 Okay. I hardly know where to start. I understand that you know about a lot of things that are below ground, that are beneath our feet, in the earth, or as part of the earth. Is that correct?
 
 [00:42:09] Red Elk:  
-This is correct, my friend. It there are twelve of us all total of the Inner Heyokas, and we each have certain areas of the earth that we are in charge of knowing. It by being called keeper, it means knower or the one of knowledge.
+This is correct, my friend. It there are 12 of us all total of the Inner Heyokas, and we each have certain areas of the earth that we are in charge of knowing. It by being called keeper, it means knower or the one of knowledge.
 
 [00:42:32] Art Bell:  
-That kind of makes you like one of the twelve, the Majestic Twelve of the underground.
+That kind of makes you like one of the 12, the Majestic Twelve of the underground.
 
 [00:42:38] Red Elk:  
 At times it I get followed, and I have some problems up here, or what I know down there.

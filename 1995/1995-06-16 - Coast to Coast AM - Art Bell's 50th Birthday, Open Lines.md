@@ -2351,7 +2351,7 @@ Yes, Jim.
 Well, you know, you're talking about the missing nuclear warheads.
 
 [02:17:20] Art Bell:  
-Thirty of them, I'm told.
+30 of them, I'm told.
 
 [02:17:21] Caller 31 (Jim):  
 Yeah. Well, I just wanted to ask you, where do you think the next nuclear explosion is going to be? Or where do you think the next detonation?

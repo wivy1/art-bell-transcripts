@@ -1196,7 +1196,7 @@ Yeah. Basically, what had happened is my flashlight went out as I was walking in
 How many stairs did you fall down?
 
 [01:16:17] Brendan Cook:  
-Oh, there was a good ten. It's been this is hard marble staircase.
+Oh, there was a good 10. It's been this is hard marble staircase.
 
 [01:16:23] Art Bell:  
 All right. Here it comes.

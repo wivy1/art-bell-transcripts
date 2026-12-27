@@ -1565,7 +1565,7 @@ What we created was let's just say it's an area within space where within that a
 Good Lord. What sustains this field after you back off your power levels? In other words, you're into some sort of a creation here that I'm almost grasping, but I'm not quite there. What sustains this when you back off on the power levels?
 
 [01:14:52] David Anderson:  
-Well, it's the sustaining part of it is is not as confusing to us. Essentially, when we open up the field and it becomes stable, when we back off the power of the laser array we use, we modulate the lasers that are that are using to you know maintain that we use to maintain the field. We have an array of, as I mentioned, of twelve of them around the field today.
+Well, it's the sustaining part of it is is not as confusing to us. Essentially, when we open up the field and it becomes stable, when we back off the power of the laser array we use, we modulate the lasers that are that are using to you know maintain that we use to maintain the field. We have an array of, as I mentioned, of 12 of them around the field today.
 
 [01:15:15] Art Bell:  
 Right.

@@ -149,7 +149,7 @@ Then there would be eight dead as a result of.
 All right. What is the grand total so far of bodies?
 
 [00:24:36] Caller 2 (Rittmeister Gerhard):  
-Well, let's see: eighty-two, forty-four, four.
+Well, let's see: 82, 44, four.
 
 [00:24:39] Art Bell:  
 Thought you had this work done already.

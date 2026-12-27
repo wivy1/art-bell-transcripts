@@ -413,10 +413,10 @@ My God, I hope nicotine doesn't follow you to the other side. I've had enough tr
 Okay, all right, number 4, and again, folks, these- this particular series was recorded by all of you out there. The first, how many?
 
 [00:47:58] Brendan Cook:  
-First ten, I believe.
+First 10, I believe.
 
 [00:47:59] Art Bell:  
-The first ten. How cool is that? All right, so these came from all of you. That really is cool. All right, number 4. Tell me about it.
+The first 10. How cool is that? All right, so these came from all of you. That really is cool. All right, number 4. Tell me about it.
 
 [00:48:07] Barbara McBeath:  
 Okay, a lady was preparing a video recording for her husband that was overseas. Her and her daughter, and you're going to hear the woman. He's in the military, and you're going to hear the woman say to her daughter, "Say goodbye," and the daughter says, "Nope." And you'll hear a what sounds like a child say, "Kristen, want your mommy and daddy?" And then a creepy man's voice says, "Say goodbye."

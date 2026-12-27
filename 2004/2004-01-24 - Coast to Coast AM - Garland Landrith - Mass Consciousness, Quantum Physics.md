@@ -1078,10 +1078,10 @@ Right.
 Okay, they're computers and they're located all over the world. I understand.
 
 [01:11:27] Garland Landrith:  
-Last I read, there was about fifty-five of them.
+Last I read, there was about 55 of them.
 
 [01:11:29] Art Bell:  
-Fifty-five.
+55.
 
 [01:11:30] Garland Landrith:  
 Yeah, and they have them all over, in different parts of the country, and what they're doing is they're just monitoring the randomness of these machines in, while at the same time they're monitoring the current events that are going on.

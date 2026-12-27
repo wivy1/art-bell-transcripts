@@ -1403,7 +1403,7 @@ Oh yeah, I'll give them to you all at once, I guess.
 Well, it's up to you.
 
 [02:20:41] Caller 8:  
-Well, the other one of the other ones is Hebrew from I've just at a very beginning level, but Hebrew from the Rabbi I'm learning from says that Hebrew has at least four different interpretations and as many as ten, and you agree with that?
+Well, the other one of the other ones is Hebrew from I've just at a very beginning level, but Hebrew from the Rabbi I'm learning from says that Hebrew has at least four different interpretations and as many as 10, and you agree with that?
 
 [02:21:02] Michael Heiser:  
 I don't. I don't know what he's talking about in terms of interpretations. I mean, you're looking at

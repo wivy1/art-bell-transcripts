@@ -217,7 +217,7 @@ Hi, Mark. How you doing?
 Oh, fine. Hey, I heard the report about these M1 Garands that are supposedly being given away.
 
 [00:30:14] Art Bell:  
-One hundred and seventy-six thousand of them.
+176,000 of them.
 
 [00:30:17] Caller 5 (Mark):  
 Good heavens. Well, I think that's a good idea. I think it's been done before.

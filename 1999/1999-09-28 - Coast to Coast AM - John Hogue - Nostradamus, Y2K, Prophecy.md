@@ -1438,10 +1438,10 @@ Oh, I'm sure it'll get you in a lot of trouble.
 Yes, I'm sure it will.
 
 [02:09:20] Art Bell:  
-All right, when we get back, some more of the predictions, one thousand of them, for two thousand, and then we'll open up the phone lines and we'll let you talk with John Hogue. I'm Art Bell.
+All right, when we get back, some more of the predictions, 1,000 of them, for two thousand, and then we'll open up the phone lines and we'll let you talk with John Hogue. I'm Art Bell.
 
 [02:12:07] Art Bell:  
-I've always been a fan of sax and that thing wails. John Hogue, Nostradamus, your calls, more predictions for the coming 1,000 years. John actually has a thousand of them.
+I've always been a fan of sax and that thing wails. John Hogue, Nostradamus, your calls, more predictions for the coming 1,000 years. John actually has 1,000 of them.
 
 [02:13:50] Art Bell:  
 `Digitalchainsaw.com`. Now, let's think about that name a little bit. It makes me want to ask John, with regard to the next 1,000 years. We think we're connected now. We have a very young, as of yet, internet. Although, it's already changed the world. What happens in the next 1,000 years with regard to connectivity?

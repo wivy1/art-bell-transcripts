@@ -902,7 +902,7 @@ Completely innocent. In other words, you actually concluded they were innocent, 
 In my mind, I don't. I would not have the ability to know for sure, but on the basis of what I saw, it would be my belief that they did not actually do the crime.
 
 [01:40:47] Art Bell:  
-Two of a hundred. All right. Let's talk about the insanity defense.
+Two of 100. All right. Let's talk about the insanity defense.
 
 [01:40:53] Drew Ross:  
 Sure.
@@ -911,7 +911,7 @@ Sure.
 I take it that in your career-
 
 [01:40:58] Drew Ross:  
-I just want to say two of a hundred is a small number, but let's think of two of a hundred putting them to death, and that number starts to loom a lot larger.
+I just want to say two of 100 is a small number, but let's think of two of 100 putting them to death, and that number starts to loom a lot larger.
 
 [01:41:05] Art Bell:  
 Yes, it does. It's an argument. No doubt about it.

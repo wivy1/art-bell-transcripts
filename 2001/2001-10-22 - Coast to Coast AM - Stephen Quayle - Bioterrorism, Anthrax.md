@@ -1136,7 +1136,7 @@ I see. All right.
 Well, number one, you know, are you asking if I sell additional provisions, or
 
 [02:10:19] Caller 9 (Deborah):  
-No, no, no. I'm just asking you if you can mention some. I've written down about ten of them that you've mentioned on the air so far.
+No, no, no. I'm just asking you if you can mention some. I've written down about 10 of them that you've mentioned on the air so far.
 
 [02:10:27] Stephen Quayle:  
 Okay. Well, you know, first of all, let me just run through it by category. I believe at this point you've got to basically take care of the biological and chemical implications. And so, if you're so inclined, that means suit, mask, gloves. You know, I can't do anything about antibiotics. You got to get a hold of your doctor. But you need, you know, you need your food. You need your water filter. A water filter is really important because you may have to, you know, filter water that everyone else would normally just walk through, depending on what circumstances you find yourself in. And if you want, ma'am, by the way, in my book, Breathe No Evil, I list all of this stuff by category, so it's in a tabular or index form. So you know, it's all included in the book in an appendix. You know, I mean everything from nuts to bolts.

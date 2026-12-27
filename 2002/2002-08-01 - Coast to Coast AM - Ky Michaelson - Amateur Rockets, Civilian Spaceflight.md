@@ -2296,7 +2296,7 @@ Oh yes.
 And I understand that the physics involved in that and the math involved in it must be, you know, pretty high level.
 
 [02:29:29] Ky Michaelson:  
-Yes, we have a program to figure that out, and I mean, we even had for the government we had to do a thousand simulations of what if situations if they if something happened, a thousand of them.
+Yes, we have a program to figure that out, and I mean, we even had for the government we had to do 1,000 simulations of what if situations if they if something happened, 1,000 of them.
 
 [02:29:42] Art Bell:  
 Wow.

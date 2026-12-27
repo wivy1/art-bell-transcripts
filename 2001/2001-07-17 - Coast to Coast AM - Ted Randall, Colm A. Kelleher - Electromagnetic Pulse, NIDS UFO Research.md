@@ -1536,7 +1536,7 @@ And we're sitting out there, and I go out there and I open up the front door and
 Well, geese do that, I think.
 
 [02:25:06] Caller 4 (Chris):  
-Right, right, and these were like reddish orange lights. Yes, and they were shaped in a V, and then they had it went extended all the way back. I'm going to say maybe twelve, thirteen of them, and then on the right there was one flying, kind of like a wingman would fly.
+Right, right, and these were like reddish orange lights. Yes, and they were shaped in a V, and then they had it went extended all the way back. I'm going to say maybe 12, 13 of them, and then on the right there was one flying, kind of like a wingman would fly.
 
 [02:25:21] Art Bell:  
 Yes,

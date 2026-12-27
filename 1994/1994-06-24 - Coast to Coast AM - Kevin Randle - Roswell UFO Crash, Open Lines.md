@@ -1701,7 +1701,7 @@ That's a switch on terms.
 Probably bunk right next to Falwell.
 
 [02:01:48] Caller 22 (Otis):  
-Well, it's interesting. It's kind of scary. There are a number of people that, you know - well, I was in Chicago about three weeks ago with a bunch of people, mid-twenties. Most of them are going to law school, and what really surprised me - we got into a lot of political discussions while we were out on the town, and of the 25 people I happened to be out with at the time, twenty-two of them basically said that they were socialist and they thought that it would be okay to give up their rights. And that scares me because that's a predominant attitude amongst the twenty-something generation.
+Well, it's interesting. It's kind of scary. There are a number of people that, you know - well, I was in Chicago about three weeks ago with a bunch of people, mid-twenties. Most of them are going to law school, and what really surprised me - we got into a lot of political discussions while we were out on the town, and of the 25 people I happened to be out with at the time, 22 of them basically said that they were socialist and they thought that it would be okay to give up their rights. And that scares me because that's a predominant attitude amongst the twenty-something generation.
 
 [02:02:30] Art Bell:  
 Well, I thought a lot of what the president had to say yesterday was very chilling indeed, because it feels like a precursor to either regulation or legislation that would attempt to silence such critics.

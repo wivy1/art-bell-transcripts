@@ -380,7 +380,7 @@ Yes, if you look at the design, Art, it's very saucer-like. And again, I said, w
 How many crop circles actually went into what was the final design?
 
 [00:44:36] Charles Maxwell:  
-Yeah, initially it was eight to ten, but we had to narrow that down to three because our criteria were so strict.
+Yeah, initially it was 8 to 10, but we had to narrow that down to three because our criteria were so strict.
 
 [00:44:45] Art Bell:  
 Okay.

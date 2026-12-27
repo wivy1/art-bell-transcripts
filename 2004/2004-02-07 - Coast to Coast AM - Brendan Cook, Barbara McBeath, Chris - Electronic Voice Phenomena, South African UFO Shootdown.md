@@ -482,7 +482,7 @@ We were approximately. There was the patrols. They normally go out on what we ca
 About how many, General?
 
 [00:26:31] Chris:  
-There were only about between twelve and twenty-four.
+There were only about between 12 and 24.
 
 [00:26:34] Art Bell:  
 So somewhere in that range, we're with you next to this crashed object. One of them says the hatch is opening. Did you get a look at the hatch?

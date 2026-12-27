@@ -452,7 +452,7 @@ So he even waved at it. Thought it was kind of funny, you know. He's gonna you k
 Well, even this one was herky-jerky, and I don't mean to put it down because God knows I, you know, in that situation I don't know how many camera sensibilities I'd be able to maintain. Thank you very much, but it was kind of jerky in the beginning. You know, I thought, ah, you know, and then it showed the still, and I went, oh, that's kind of interesting when I saw the still, and then when at the end, George, when I saw all of these people gathered around like a scene out of Close Encounters of the Third Kind, that's impressive. That's really impressive. They were all in a shocked kind of condition. I mean, this is something that really happened. Period.
 
 [00:52:31] George Zeiler:  
-For us too. When I first saw the video, that was almost verbatim. My thoughts was unbelievable that all of a sudden you have this whole trove of witnesses, ranging in age from eight years old to seventy, and about fifty of them. I mean, it's
+For us too. When I first saw the video, that was almost verbatim. My thoughts was unbelievable that all of a sudden you have this whole trove of witnesses, ranging in age from eight years old to seventy, and about 50 of them. I mean, it's
 
 [00:52:51] Art Bell:  
 About 50 witnesses.

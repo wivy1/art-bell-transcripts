@@ -496,13 +496,13 @@ So I mean, for me, you know, the pact with the devil was the best thing I ever d
 I wonder how many women. I mean, I'm after only a ballpark figure here, but how many women since you made the pact do you think you've had? Just a guess.
 
 [00:29:15] Caller 5 (Lewis):  
-Probably. I know it's been over a hundred.
+Probably. I know it's been over 100.
 
 [00:29:18] Art Bell:  
 Oh my goodness!
 
 [00:29:19] Caller 5 (Lewis):  
-Yeah, it's been over a hundred, and you know the only thing that ever went wrong was just a quick bout of chlamydia, but that got taken care of.
+Yeah, it's been over 100, and you know the only thing that ever went wrong was just a quick bout of chlamydia, but that got taken care of.
 
 [00:29:31] Art Bell:  
 Well, you know, listen to me. A clip, a quick bout of chlamydia is going to be nothing compared to what you're headed for. You know.

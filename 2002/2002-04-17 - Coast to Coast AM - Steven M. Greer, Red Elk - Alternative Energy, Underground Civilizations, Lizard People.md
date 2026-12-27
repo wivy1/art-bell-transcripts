@@ -866,16 +866,16 @@ Oh Lord, yes. Huh. Yeah, but anyway, I'm doing this on orders, and I don't obey 
 I mean, you're doing this on whose orders?
 
 [01:45:30] Red Elk:  
-The Creator's. All twelve of us are doing it on the Creator's orders. There's only twelve Inner Heyoka.
+The Creator's. All 12 of us are doing it on the Creator's orders. There's only 12 Inner Heyoka.
 
 [01:45:37] Art Bell:  
-Only twelve of you?
+Only 12 of you?
 
 [01:45:38] Red Elk:  
-Yeah, there's hundreds of Heyoka, but there's only twelve on this planet that are Inner Heyoka.
+Yeah, there's hundreds of Heyoka, but there's only 12 on this planet that are Inner Heyoka.
 
 [01:45:46] Art Bell:  
-Are the other eleven?
+Are the other 11?
 
 [01:45:47] Red Elk:  
 Ah, one's Japan, one's South America, one's Africa, one's Arabia, and he isn't there yet, but he's on his way to be there in about under two years. It let's see, one's in Europe somewhere I can't remember. One's in Russia. Gee, I can't name them all, but we all have our little areas of a work.
