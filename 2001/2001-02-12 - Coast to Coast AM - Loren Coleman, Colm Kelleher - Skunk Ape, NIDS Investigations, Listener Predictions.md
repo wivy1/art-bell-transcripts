@@ -2300,7 +2300,7 @@ Hi, Art. Hello. This is Jim. I'm also in Kansas City, Missouri.
 No, all right.
 
 [03:28:33] Caller 13 (Jim):  
-Where I'm listening to you on Talk Radio 710 KCMO, and I happen to be listening to you on my CC radio, which, by the way, all of your advertisement does not do any justice at all.
+Where I'm listening to you on Talk Radio 710 KCMO, and I happen to be listening to you on my CC Radio, which, by the way, all of your advertisement does not do any justice at all.
 
 [03:28:45] Art Bell:  
 Well, it's hard. It's really hard to put to words. I know technically what that radio does, but to give it to the average person, tell them how important it would be for them to own it.

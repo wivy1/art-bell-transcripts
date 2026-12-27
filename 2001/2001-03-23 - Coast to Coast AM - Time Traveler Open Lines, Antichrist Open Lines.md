@@ -4231,7 +4231,7 @@ Yes, longtime listener, first-time caller from Big Rapids, Michigan. I am the An
 You wouldn't think the Antichrist would have a lot of friends to say hello to like that, but okay.
 
 [02:57:51] Caller 33:  
-And by the way, I'm listening on the CC radio, and I don't know what station I'm listening to. It's fading in and out, but-
+And by the way, I'm listening on the CC Radio, and I don't know what station I'm listening to. It's fading in and out, but-
 
 [02:57:58] Art Bell:  
 So even the Antichrist uses powerful radio.

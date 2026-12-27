@@ -1061,10 +1061,10 @@ Yes, this is Ann in Springfield, Missouri.
 How are you doing, Ann?
 
 [02:03:51] Caller 6 (Ann):  
-Fine, thank you. I listened to you on my CC radio at WOAI in San Antonio, WLS in Chicago, and 1100 Akron, Ohio.
+Fine, thank you. I listened to you on my CC Radio at WOAI in San Antonio, WLS in Chicago, and 1100 Akron, Ohio.
 
 [02:04:00] Art Bell:  
-All right. CC radio will do that with ease.
+All right. CC Radio will do that with ease.
 
 [02:04:02] Caller 6 (Ann):  
 This is wonderful. Yes. I have a dimensional experience story for you.
@@ -2984,7 +2984,7 @@ Well that — that might be it.
 But if you go to the archive-
 
 [03:59:55] Art Bell:  
-Was static on your radio. Why don't you get a decent radio? CCradio —
+Was static on your radio. Why don't you get a decent radio? CCRadio —
 
 [04:00:01] Caller 19 (Mark Russell Bell):  
 Oh no, I have a — it's very clear. It's KFI in L.A.

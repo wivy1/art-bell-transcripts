@@ -1264,7 +1264,7 @@ No, I'm in a mobile home.
 You're in a mobile home. Well, yeah. Move away from the heater.
 
 [01:41:10] Caller 16:  
-Well, it's kind of hard to. It's cold and it's I'm inside, cramped up. But I got me a CC radio.
+Well, it's kind of hard to. It's cold and it's I'm inside, cramped up. But I got me a CC Radio.
 
 [01:41:16] Art Bell:  
 Where are you?

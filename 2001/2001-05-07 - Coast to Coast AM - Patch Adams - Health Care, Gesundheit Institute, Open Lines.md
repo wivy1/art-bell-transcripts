@@ -1934,7 +1934,7 @@ Oh, hello. I was.
 Turn your radio off, please.
 
 [02:19:52] Caller 15:  
-I just did. Thank you. Turned my CC radio off.
+I just did. Thank you. Turned my CC Radio off.
 
 [02:19:55] Art Bell:  
 Good for you. Now, where are you?

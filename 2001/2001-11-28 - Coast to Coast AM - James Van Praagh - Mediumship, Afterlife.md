@@ -212,7 +212,7 @@ The Baylis clock with the
 Clockwork generator.
 
 [00:16:40] Caller 3 (Frank):  
-Generator radio. My son gave me one for my birthday, and I love it. And it's not as good as the CC radio for different things.
+Generator radio. My son gave me one for my birthday, and I love it. And it's not as good as the CC Radio for different things.
 
 [00:16:51] Art Bell:  
 Well, nothing, nothing is as good.
