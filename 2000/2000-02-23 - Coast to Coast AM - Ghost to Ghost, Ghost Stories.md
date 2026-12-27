@@ -2224,10 +2224,10 @@ I swear upon this as much as I can.
 Wait a minute. As much as I can.
 
 [01:55:29] Caller 18:  
-As much as I could give me a stack of Bibles, give me a stack
+As much as I could give me a stack of Bibles, give me a stack of Torah.
 
 [01:55:34] Art Bell:  
-Of Torah. That's what I was after. Stack of Bibles, something.
+That's what I was after. Stack of Bibles, something.
 
 [01:55:36] Caller 18:  
 Stack of Bibles, Torahs on every on my on my grandmother's grave.
