@@ -1562,7 +1562,7 @@ Right, that's right.
 [02:38:23] Art Bell:  
 All right, stay right where you are. We'll be right back. And in your market, if not, then from the high desert. Goodbye.
 
-[02:38:56] Ross Mitchell:  
+[02:38:56] Ross Mitchell (recording):  
 East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:39:25] Art Bell:  

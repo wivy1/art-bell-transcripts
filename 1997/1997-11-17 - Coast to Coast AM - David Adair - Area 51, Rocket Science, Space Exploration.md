@@ -2665,8 +2665,8 @@ They wish they could get some business. I work with them, and they feel buried a
 [02:43:18] Art Bell:  
 All right. Well, you've given people all over lots to chew on, David. Stand by. In some markets, we'll be back with one more hour for David. Oh my. So, this is something for you all to think about, a little, or a serious amount of brain food. Could what he has said be true? And if so, what does that tell us about our own government? Are you surprised, or are you so cynical by now that you're ready to believe just about anything? Time to set it all free, let it all out. I'm Art Bell. This is Coast to Coast AM.
 
-[02:44:28] Ross Mitchell:  
-Talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
+[02:44:28] Ross Mitchell (recording):  
+To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [02:44:46] Art Bell:  
 Once again, here I am. Good morning, David Adair is my guest, rocket scientist, guy who has testified in front of Congress. And if you have a question for him, we'll try and concentrate as hard as we can on the lines in the last hour. Now back to Georgia and David Adair, where it must be after 5 o'clock in the morning.
