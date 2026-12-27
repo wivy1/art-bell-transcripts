@@ -503,10 +503,22 @@ We were. Excuse me. We were in a control room aboard all of this equipment, whic
 Do you recall in what sequence you brought the equipment up?
 
 [00:33:26] Al Bielek:  
-At this point, not exactly. The RF portion of the system was basically brought up first. That was easiest to bring up. Then we brought up the control systems for the alternators because that was a little slower and more complex. The field coils for the alternators are driven by vacuum tubes, three thousand of them. Three thousand 6L6s. I sure old fashioned big glass variety.
+At this point, not exactly. The RF portion of the system was basically brought up first. That was easiest to bring up. Then we brought up the control systems for the alternators because that was a little slower and more complex. The field coils for the alternators are driven by vacuum tubes, 3,000 of them.
+
+[00:33:50] Art Bell:  
+3,000?
+
+[00:33:51] Al Bielek:  
+3,000 6L6s.
+
+[00:33:54] Art Bell:  
+Ah, sure.
+
+[00:33:54] Al Bielek:  
+The old-fashioned big glass variety.
 
 [00:33:56] Art Bell:  
-Oh, listen, the first transmitter I ever had when I was ham was the final. Was driven by a 6AG7, and it was a 6L6 final, and that was about 30 watts output then.
+Oh, listen, the first transmitter I ever had when I was a ham was- the final was driven by a 6AG7, and it was a 6L6 final, and that was about 30 watts output then.
 
 [00:34:08] Al Bielek:  
 Yeah, I was going to say around 30 watts. Huh? Well, when you're running three hundred per coil, you're able to drive quite a lot of power into those coils, particularly when they're pulsed.

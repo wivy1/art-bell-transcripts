@@ -767,16 +767,16 @@ Indeed. Right. And so.
 Well, again, though, if you had to reach out and give us a number, the odds of proceeding to type one.
 
 [01:17:09] Michio Kaku:  
-Okay, I'd say thinking I'd say there's maybe a 1 in 10 chance that will make it to type one.
+Okay, I'd say thinking I'd say there's maybe a 1 in 10 chance that we'll make it to type one.
 
 [01:17:15] Art Bell:  
-In 10?
+One- 1 in 10?
 
 [01:17:16] Michio Kaku:  
 1 in 10.
 
 [01:17:17] Art Bell:  
-So it could be the age of Aquarius.
+1 in 10. So it could be the age of Aquarius.
 
 [01:17:19] Michio Kaku:  
 Could be the age of Aquarius.
@@ -785,7 +785,7 @@ Could be the age of Aquarius.
 Or
 
 [01:17:21] Michio Kaku:  
-It could be self-annihilation.
+Or it could be self-annihilation.
 
 [01:17:23] Art Bell:  
 Self-annihilation. All right, hold it right there, and we'll be right back. Top of the hour, Dr. Michio Kaku is my guest, professor of theoretical physics. I'm Art Bell, and this is Coast to Coast AM. Dr. Kaku, keep listening. We'll be right back.
