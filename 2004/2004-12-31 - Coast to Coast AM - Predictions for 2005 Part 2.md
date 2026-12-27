@@ -750,7 +750,7 @@ And I've got a kind of weird predicament.
 Yeah.
 
 [00:47:01] Caller 10 (David) (recording):  
-I had a prediction I was going to make about terrorist activity this month, and I'm a remote viewer trained by Art by Ed Dames.
+I had a prediction I was going to make about terrorist activity this month, and I'm a remote viewer trained by Art- by Ed Dames.
 
 [00:47:10] Art Bell (recording):  
 Yeah. Terrorism in December, you mean, or-
@@ -774,19 +774,16 @@ And in gleaning the information, we go to a source to get information. Although 
 All right, we don't have a lot of time here, so...
 
 [00:47:29] Caller 10 (David) (recording):  
-I'll be real quick.
-
-[00:47:32] Caller 10 (David) (recording):  
-The same source that gave me the information asked me not to reveal it, so I had to swap to another prediction that other people have been experiencing that have been emailing George in regards to tsunami.
+I'll be real quick. The same source that gave me the information asked me not to reveal it, so I had to swap to another prediction that other people have been experiencing that have been emailing George in regards to tsunami.
 
 [00:47:44] Art Bell (recording):  
-It's like you're calling me up to tell me a prediction that you can't tell me about.
+I mean, it's like you're calling me up to tell me a prediction that you can't tell me about? So instead-
 
 [00:47:48] Caller 10 (David) (recording):  
-So that's the weird predicament that I'm in, and I feel very awkward about it.
+Well, that's what- that's the weird predicament that I'm in, and I feel very awkward about it.
 
 [00:47:53] Art Bell (recording):  
-Very weird. You shouldn't have even told me that you can't tell me. But I'll put down tsunami anyway. Number 93, actually. A lot of people think tsunami. Is that correct? We shall see. From the high desert, I'm Art Bell.
+Well, that is very weird. You shouldn't have even told me that you can't tell me. But I'll put down tsunami anyway. Number 93, actually. A lot of people think tsunami. Is that correct? We shall see. From the high desert, I'm Art Bell.
 
 [00:48:10] Art Bell:  
 There you go. Now that's a pretty raw way to play it back, but a lot of people think tsunami. Did you hear that? I mean, how can you listen to that? Made in 2003. How can you listen to that and not have the chills run down your back? That was recorded from a year ago. In a moment, we will continue predictions for the year ahead.
@@ -1388,7 +1385,13 @@ Really?
 And it's usually by either side of my body. I know if it's east or west, but that's about as close as I can come.
 
 [01:18:42] Art Bell:  
-Really, the side of your body. What begins to hurt, vibrate? What?
+Really?
+
+[01:18:42] Caller 20 (Diane):  
+And I-
+
+[01:18:43] Art Bell:  
+The side of your body, what, begins to hurt, vibrate? What?
 
 [01:18:46] Caller 20 (Diane):  
 It vibrates.
@@ -1400,7 +1403,7 @@ It vibrates.
 And for the last two days, I haven't been able to walk a straight line, so I know that something's imminent.
 
 [01:18:55] Art Bell:  
-Without and you've not ingested anything that otherwise would cause you not to walk a straight line?
+Without- And you've not ingested anything that otherwise would cause you not to walk a straight line?
 
 [01:19:01] Caller 20 (Diane):  
 No, absolutely, I haven't been drinking.
@@ -2000,7 +2003,7 @@ Yeah.
 And I think that's the big problem.
 
 [01:42:00] Art Bell:  
-And they're told to go where the negative news is. Why?
+And they're told to go where the negative news is. Why? Because-
 
 [01:42:03] Caller 27 (Richard):  
 Or the most controversy.
@@ -2386,7 +2389,7 @@ All right, that has to do with what's going on with our climate. If you look at 
 Hi.
 
 [02:05:05] Art Bell:  
-Where are you calling from?
+Hello. Where are you calling from?
 
 [02:05:06] Caller 35:  
 British Columbia, Canada.
@@ -2394,8 +2397,8 @@ British Columbia, Canada.
 [02:05:08] Art Bell:  
 Okay, you're on the air, and your prediction?
 
-[02:05:10] Caller 35:  
-Another prediction.
+[02:05:09] Caller 35:  
+Got a question and a prediction.
 
 [02:05:11] Art Bell:  
 Well, predictions only.
@@ -2404,19 +2407,19 @@ Well, predictions only.
 I think you guys will ban our beef again.
 
 [02:05:19] Art Bell:  
-You think you said? I think you guys what?
+You think- You said, "I think you guys" what?
 
 [02:05:22] Caller 35:  
 Will ban our beef again?
 
 [02:05:24] Art Bell:  
-Oh, buy your beef.
+Oh, buy your beef?
 
 [02:05:25] Caller 35:  
 Ban our beef.
 
 [02:05:26] Art Bell:  
-Well, you know, I just all right. We buy Canadian beef. I'll put that down. I heard a story last night that they think another Canadian cow has been isolated with mad cow disease. So I'm not sure whether that will come true, but it may well. At the same time, I think there is a deal in structure for exchanged beef once again. But there was that story. Now it didn't enter the food chain, thank goodness. But you know, that's two stories now in how long? First-time caller line, you're on the air. Hello.
+Well, you know, I just- All right. We buy Canadian beef. I'll put that down. I heard a story last night that they think another Canadian cow has been isolated with mad cow disease. So I'm not sure whether that will come true, but it may well. At the same time, I think there is a deal in structure for exchanged beef once again. But there was that story. Now it didn't enter the food chain, thank goodness. But you know, that's two stories now in how long? First-time caller line, you're on the air. Hello.
 
 [02:06:09] Caller 36:  
 Well, hello.
@@ -3294,13 +3297,25 @@ I certainly do.
 Uh huh. Anyway, I Fast Blasted you a couple of minutes ago. I don't know if you'd had a chance to read it, but you mentioned the tornadoes earlier in L.A.
 
 [02:47:27] Art Bell:  
-I saved the EAS activation for L.A. It was incredible to even see. It gave me chills. It reminded me of The Day After Tomorrow.
+I saved the EAS activation for L.A. It was incredible to even see. It-
+
+[02:47:33] Caller 51 (Cindy):  
+Ah.
+
+[02:47:34] Art Bell:  
+Gave me chills. It reminded me of The Day After Tomorrow.
 
 [02:47:36] Caller 51 (Cindy):  
 I know, right? Well, you know, I've been thinking about calling you because I listened last week and I saw your movie. It was great.
 
 [02:47:43] Art Bell:  
-By the way, Arthur C. Clarke himself referenced The Day After Tomorrow. I think there was some quote on the website, something like - of course, from Sri Lanka. That's where Arthur is and Sir Arthur, and he said, "The day after Christmas was more like The Day After Tomorrow."
+By the way, Arthur C. Clarke himself referenced The Day After Tomorrow. I think there was some quote on the website, something like - of course, from Sri Lanka. That's where Arthur is, and-
+
+[02:47:56] Caller 51 (Cindy):  
+Uh-huh.
+
+[02:47:56] Art Bell:  
+Sir Arthur, and he said, "The day after Christmas was more like The Day After Tomorrow."
 
 [02:48:03] Caller 51 (Cindy):  
 Exactly.
@@ -3381,16 +3396,22 @@ I believe our intelligence is going to, as lackadaisical as it is, we're going t
 So then you predict we will stumble over him.
 
 [02:50:36] Caller 52:  
-Yes, we're going to-
+Yes, we're going to just-
 
 [02:50:37] Art Bell:  
-Go, "Oh, Bin Laden!"
+And go, "Oh, Bin Laden!"
 
 [02:50:39] Caller 52:  
-Right. We're going to be like, oh, wait a minute, is that him? Yep, it's him. We got him.
+Right. We're going to be like, "Oh, wait a minute. Is that him?"
 
 [02:50:42] Art Bell:  
-All right. All right. Very good. As good a prediction as you could expect. That's a good one, actually. That in some city or some little border town on the border of Pakistan, somewhere, we stumble into Bin Laden. As likely as not. First-time caller line. You're on the air. Hi.
+Yeah.
+
+[02:50:42] Caller 52:  
+"Yep, it's him. We got him."
+
+[02:50:42] Art Bell:  
+Yeah. All right. All right. Very good. As good a prediction as you could expect. That's a good one, actually. That in some city or some little border town on the border of Pakistan, somewhere, we stumble into Bin Laden. As likely as not. First-time caller line. You're on the air. Hi.
 
 [02:51:01] Caller 53 (Mike):  
 Hi, Art. How are you doing?
