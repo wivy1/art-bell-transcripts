@@ -152,13 +152,19 @@ Let me make a couple of points. One of the things that I was apprehensive of con
 All right, Richard. I asked Graham and Robert about John Anthony West. Why he was given the big boot? Now let me ask you why.
 
 [00:26:17] Richard C. Hoagland:  
-Well, I have some personal knowledge here, and I don't want to tell tales out of school, so I'm going to frame my words very carefully. And Graham, please allow me to frame my own words, okay? John, I
+Well, I have some personal knowledge here, and I don't want to tell tales out of school, so I'm going to frame my words very carefully. And Graham, please allow me to frame my own words, okay? John is-
 
 [00:26:30] Graham Hancock:  
 I can't frame your words for you, Richard.
 
 [00:26:31] Richard C. Hoagland:  
-Thank you, thank you. John, John, we all know that John is.
+Thank you, thank you. John is-
+
+[00:26:33] Graham Hancock:  
+You have your own voice.
+
+[00:26:34] Richard C. Hoagland:  
+John, we all know that John is- Has anybody ever-
 
 [00:26:38] Graham Hancock:  
 No, don't frame our thoughts for us. You just frame your words, Richard.
@@ -166,35 +172,44 @@ No, don't frame our thoughts for us. You just frame your words, Richard.
 [00:26:41] Richard C. Hoagland:  
 Has anyone here heard of a hair shirt? Do you know what a hair shirt is?
 
-[00:26:47] Art Bell:  
-Just you you're going to make an opinion. Please state it.
+[00:26:47] Robert Bauval:  
+No, no, don't ask questions. Just make- You're going to make an opinion. Please state it.
 
 [00:26:50] Richard C. Hoagland:  
-Well, John tends to rub people the wrong way. Sometimes he is extremely direct, sometimes to the point of being overly direct, and at times he is extraordinarily undiplomatic. Well, I know from personal knowledge
+Well, John tends to rub people the wrong way. Sometimes he is extremely direct, sometimes to the point of being overly direct, and at times he is extraordinarily undiplomatic. And I know from personal knowledge that-
 
-[00:27:07] Graham Hancock:  
-The traits that we actually like about John. Yeah, we really admire that in John, the openness and the honesty and the fearlessness in defending principle and truth.
+[00:27:05] Robert Bauval:  
+Well, frankly, that's one of the traits that we actually like about John.
+
+[00:27:09] Graham Hancock:  
+Yeah, we really admire that in John, the openness and the honesty and the fearlessness in defending principle and truth.
 
 [00:27:16] Richard C. Hoagland:  
-Well, but in this case, what John did was not defend principle and truth. He took a very direct personal shot at Zahi Hawass when Doctor Hawass was down, and without going into great detail, Zahi Hawass because of this developed an extraordinary personal animosity. This is at the level of a food fight at you know some level between John West and Zahi Hawass
+Well, but in this case, what John did was not defend principle and truth. He took a very direct personal shot at Zahi Hawass when Doctor Hawass was down, and without going into great detail, Zahi Hawass because of this developed an extraordinary personal animosity. This is at the level, Art, of a food fight at, you know, some level between John West and Zahi Hawass.
 
 [00:27:43] Art Bell:  
-Personalities,
+Personalities.
 
 [00:27:43] Richard C. Hoagland:  
-Personality extraordinary personality problems, occasioned because of both individuals who are very strong-willed, and you know them both, right, gentlemen?
+Personality, extraordinary personality problems, occasioned because of both individuals who are very strong-willed, and you know them both, right, gentlemen?
 
-[00:27:53] Unknown Speaker 1:  
-Yeah,
+[00:27:53] Robert Bauval:  
+Yeah, but-
 
 [00:27:53] Richard C. Hoagland:  
-But the fact you are aware, I've shown you the document. The fact is that when that Rubicon was crossed, when John West, for whatever reason, and I know, Robert, you urged him not to do that. You counselled him to be far more diplomatic. When he took those steps, he basically, you know, cut himself off by his own choice and own action, because the reaction on the other side, where opinions and attitudes and emotions are very strongly held in the Middle East, was violent and flung back in his face, so to speak.
+The fact is-
+
+[00:27:54] Robert Bauval:  
+But you're aware, I've shown you the document-
+
+[00:27:57] Richard C. Hoagland:  
+The fact is that when that Rubicon was crossed, when John West, for whatever reason, and I know, Robert, you urged him not to do that. You counselled him to be far more diplomatic. When he took those steps, he basically, you know, cut himself off by his own choice and own action, because the reaction on the other side, where opinions and attitudes and emotions are very strongly held in the Middle East, was violent and flung back in his face, so to speak.
 
 [00:28:28] Robert Bauval:  
-What I urged him not to do was to take a position that would cause a confrontation with Joe Schor at the time. But
+What I urged him not to do was to take a position that would cause a confrontation with Joe Schor at the time. But John is a very outspoken man, as you know.
 
 [00:28:40] Richard C. Hoagland:  
-John he took on Joe Schor after this personal thing with Zahi Hawass. The point is that you know I cannot agree with what John did, but I can totally support his investigation, his right to history, and his right to be acknowledged as a leader in opening this whole situation. So that we can have this discussion.
+Well, he took on Joe Schor after this personal thing with Zahi Hawass. The point is that you know I cannot agree with what John did, but I can totally support his investigation, his right to history, and his right to be acknowledged as a leader in opening this whole situation. So that we can have this discussion.
 
 [00:29:01] Robert Bauval:  
 Richard, can I can I just say this? I mean, what you said about Doctor Hawass's attitude towards John West is absolutely correct. But he's not the only one who has suffered from this almost paranoid attitude that Hawass has demonstrated concerning all these affairs, we've had the same thing with the German robotic engineer Rudolf Gantenbrink, who has been very much abused by Dr. Hawass in certain statements.
