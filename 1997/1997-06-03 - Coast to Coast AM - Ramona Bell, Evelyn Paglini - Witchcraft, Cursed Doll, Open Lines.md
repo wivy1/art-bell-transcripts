@@ -422,7 +422,7 @@ Mm-hmm.
 That might be a loose definition of a witch.
 
 [01:01:44] Caller 3:  
-Yeah, it was pretty loose. And I thought, sounds like art needs help.
+Yeah, it was pretty loose. And I thought, sounds like Art needs help.
 
 [01:01:47] Art Bell:  
 Where pray tell, are you?

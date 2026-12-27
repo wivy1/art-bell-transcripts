@@ -536,10 +536,10 @@ No. I've heard the music though. I have a cat, and he has a stash of rubber band
 You are telling your story twice, sir.
 
 [00:37:01] Caller 6 (Bill):  
-Well, this isn't art, though.
+Well, this isn't Art, though.
 
 [00:37:04] Art Bell:  
-No, this is not. You have caught us. This is not art. Art appreciates your call, but such a call could never get on the air. We have hereby screened it out. So you think I ought to open the possessed line or not? How does that last caller make you lean for a yes or a no on the possessed leaning more toward no. Stay right where you are. We will be right back. I think.
+No, this is not. You have caught us. This is not Art. Art appreciates your call, but such a call could never get on the air. We have hereby screened it out. So you think I ought to open the possessed line or not? How does that last caller make you lean for a yes or a no on the possessed leaning more toward no. Stay right where you are. We will be right back. I think.
 
 [00:40:09] Art Bell:  
 Yes, it is. And this nice music, Loreena McKennitt. She is a Canadian artist, and nobody else is doing anything like it. It's really awesome stuff. Coming up is John Nolan, who is a intelligence counterintelligence type. He'll talk. We'll have him talk about get his version of Echelon, and we've had a couple of versions of Echelon now. One from a lady who worked within, and says that we're spying on Americans. That's a very, very serious charge. Then we had an NSA guy who said no, he'd be the first to report something like that, but he admitted he was a company man, and we'll see what Mr. Nolan has to say. Should be interesting. The whole Echelon thing is interesting because, of course, it involves us.
