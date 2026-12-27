@@ -224,10 +224,13 @@ I'm looking forward to that. In fact, I want to hear it again.
 All right, I will play it again.
 
 [00:28:27] Art Bell:  
-Thank you both, and good night.
+Right. Thank you both, and good night.
 
-[00:28:29] Unknown Speaker 1:  
-Thank you. Thank you, Art.
+[00:28:29] Linda Moulton Howe:  
+Thank you.
+
+[00:28:29] George Wingfield:  
+Okay, thank you, Art.
 
 [00:28:30] Art Bell:  
 All right, there you've got it. There is the update from the big MUFON conference going on up in Seattle, armed with new footage. Now listen, all you web crawlers out there, if somebody manages to get any of these photographs on the web, do one of two things, please. Either upload them to our bulletin board system, or send them to me. My email address. You can attach them to email and I'll get them to the board. My email address is Art Bell at aol dot com. That's Art Bell at aol dot com. Put no space between the art and the bell. If you're elsewhere on the network rather than on AOL.
@@ -583,10 +586,7 @@ All right, well that ought to do it. Good luck. I hope you like being on the pho
 I hope I can get some sleep.
 
 [01:09:01] Art Bell:  
-East of the Rockies, you're on the air with Greg Long.
-
-[01:09:04] Unknown Speaker 2:  
-Hi.
+East of the Rockies, you're on the air with Greg Long. Hi.
 
 [01:09:05] Caller 3:  
 Hi, I'm in Baton Rouge.
@@ -595,7 +595,7 @@ Hi, I'm in Baton Rouge.
 Baton Rouge, Louisiana. Yes, sir.
 
 [01:09:08] Caller 3:  
-I lived in North Carolina back in the '80s, and there was a, I think, fairly well-known legend or set of stories about lights that danced through the hills and hollows in some part of the Piedmont or the Appalachians. I wonder if you're familiar with that.
+Yes, sir. I lived in North Carolina back in the '80s, and there was a, I think, fairly well-known legend or set of stories about lights that danced through the hills and hollows in some part of the Piedmont or the Appalachians. I wonder if you're familiar with that.
 
 [01:09:27] Greg Long:  
 Well, I am familiar with spook lights and ghost lights. A lot of those reports, which are of small balls of light, in this case we're talking about several inches to maybe a few feet in diameter, are reported from the Appalachian or middle southern, I guess, area of the states, as well as the Midwest, parts of the Midwest. I can't pinpoint exact areas.
@@ -724,7 +724,7 @@ Next week on Dreamland, Doctor James Lewis, author of the new *Encyclopedia of A
 
 Don't forget our bulletin board number, area code 702-727-1709. 24 hours a day.
 
-[01:19:57] Unknown Speaker 3 (recording):  
+[01:19:57] Unknown Speaker 1 (recording):  
 Talk is cheap, so get your money's worth. We're Talk 102.
 
 [Bumper music]
@@ -837,26 +837,45 @@ Columbia, Missouri. All right.
 Yes. First of all, I want to say, a great show. Is there some way I can get hold of the theme music you use?
 
 [01:32:07] Art Bell:  
-Oh yeah, it's Ray Lynch. It's Ray Lynch does it. It's called “The Oh of Pleasure.” Like O old pleasure.
+Oh yeah, it's Ray Lynch. It's Ray Lynch does it. It's called “The Oh of Pleasure.” Like O-H, Oh of Pleasure. Ooh.
 
 [01:32:15] Caller 7:  
-Ooh, okay. All right.
+Okay.
 
-Question for Greg Long. Yes, or not a question. You were talking about ghost lights.
+[01:32:17] Art Bell:  
+All right.
+
+[01:32:18] Caller 7:  
+Question for Greg Long.
+
+[01:32:20] Art Bell:  
+Yes.
+
+[01:32:20] Caller 7:  
+Or not a question. You were talking about ghost lights.
 
 Back in the late '50s, down around Carthage, Joplin, Missouri, they had some ghost lights out in the hinterlands. Even had a little telescope set up. You can put a quarter in and view them. And we had a kid there in high school named Bill Underwood who made that his science project, and he studied them and used very powerful refractive optics and resolved the images of the ghost lights. And it turned out that they were made by headlights on a highway, some miles away.
 
 [01:33:04] Greg Long:  
-Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been looking at those as well, and are looking at the idea that headlights are actually being observed at some distance and being distorted through haze or simply distance and are being resolved with the human eye as balls of light. So there are some explanations for these things. That might not explain everything.
+Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been looking at those as well, and are looking at the idea that headlights are actually being observed at some distance and being distorted through haze or simply distance and are being resolved with the human eye as balls of light. So there are some explanations for these things.
 
-[01:33:26] Unknown Speaker 4:  
-Excuse me.
+[01:33:26] Art Bell:  
+Well, that might not explain everything.
 
 [01:33:28] Greg Long:  
-That might not explain everything, but
+Excuse me?
+
+[01:33:28] Art Bell:  
+That might not explain everything, but, you know-
 
 [01:33:31] Greg Long:  
-No, no, it would tend to explain some of these that that tend to hover always over the same location and don't seem to ever be seen anywhere else, and it tends to suggest that there must be something that's repeating over and over again there.
+No, it would tend to explain some of these that tend to hover always over the same location and don't seem to ever be seen anywhere else, and it tends to suggest
+
+[01:33:40] Art Bell:  
+Mm-hmm.
+
+[01:33:40] Greg Long:  
+That there must be something that's repeating over and over again there.
 
 [01:33:44] Art Bell:  
 Question. If you were to compile and look at your database, how what percentage of the reports would you classify as resolvable by natural phenomenon?
@@ -946,19 +965,22 @@ Well, you always save that for last, right? You know, you put the guy on the spo
 [01:42:46] Greg Long:  
 Well, my conclusion is after these many years of studying this is that indeed the phenomenon is real.
 
-You know, we talk about technological devices, triangles, and spacecraft, and that kind of thing. Yes. Remarkably, my research has uncovered a significant number of photographs of balls of light, not only in this country but in other countries, such as the Hessdalen sightings in Norway in the late 1980s, as an example. There really is a lot of good photographic evidence, so I have to conclude that balls of light, spheres of light, are real, definitely real. I think there's some subcategories in which some of these things are
+You know, we talk about technological devices, triangles, and spacecraft, and that kind of thing.
+
+[01:42:58] Art Bell:  
+Yes.
+
+[01:42:58] Greg Long:  
+Remarkably, my research has uncovered a significant number of photographs of balls of light, not only in this country but in other countries, such as the Hessdalen sightings in Norway in the late 1980s, as an example. There really is a lot of good photographic evidence, so I have to conclude that balls of light, spheres of light, are real, definitely real. I think there's some subcategories in which some of these things are
 
 [01:43:24] Art Bell:  
-Define real for me. Real, you mean?
+Define real for me. Real, you mean-
 
 [01:43:26] Greg Long:  
-Well, you
-
-[01:43:27] Unknown Speaker 5:  
-Mean
+Well, they're-
 
 [01:43:27] Art Bell:  
-Really?
+You mean really?
 
 [01:43:28] Greg Long:  
 They are made of matter. That is, they're a form of energy. We can see them. We can record them not only on film but with our observational, our personal observational systems or visual systems. They're there. They've been repeated all over this country and other countries independently of each other.

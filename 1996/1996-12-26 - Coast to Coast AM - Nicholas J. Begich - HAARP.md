@@ -172,7 +172,7 @@ It is. Good morning, everybody. My guest is Dr. Nick Begich. His book, Angels Do
 [00:22:29] Nicholas J. Begich:  
 Well, there were several that we found. Just kind of kind of tick through them, then we can sort of explore the ones that you want to go to.
 
-[00:22:38] Unknown Speaker 1:  
+[00:22:38] Art Bell:  
 Sure.
 
 [00:22:38] Nicholas J. Begich:  
@@ -486,12 +486,6 @@ We can look at studies on the North Sea and tidal heights, which show tidal heig
 
 [01:22:18] Art Bell:  
 All right, doctor, hold on. We'll come back and try to get to the phones after the top of the hour. Relax, you've got several moments. My guest is Doctor Nick Begich. His book is Angels Don't Play This HAARP. If you've never heard about it, stick around. You will learn. If you have, stick around. You'll get an update.
-
-[01:22:52] Unknown Speaker 2:  
-Balladine is done. Here
-
-[01:23:02] Unknown Speaker 3:  
-But now they're gone.
 
 [01:24:18] Art Bell:  
 Once again, here I am, and we're speaking with Dr. Nick Begich about a project called HAARP. H A A R P, and it is not something on the drawing boards. It's something that's already reality, and we'll get back to it in a moment. Earlier in the day, I spoke to a gentleman in Moscow on iPhone. Actually, I saw him too, and the temperature in Moscow right now is 60 degrees below zero. I just heard on a newscast this last hour that in Portland, 100,000 people, the Portland area, 100,000 people are without power. The Northwest is getting clobbered. In Northern California, they are experiencing up to, or will have up to, 10 inches of rain. We are having a hell of a winter. Now I know we're now at lower power levels, but Doctor, is there any possibility that through some sort of resonance effect, the weather could be affected already?
@@ -1016,10 +1010,7 @@ Okay, I know what it takes to power 1 million watts. I've seen the six-foot tube
 It's an excellent question. The power to achieve 100 billion watts, Doctor.
 
 [02:31:29] Nicholas J. Begich:  
-What they're talking about after factoring an antenna gain is is using a number of magnetohydrodynamic generators, which are gas fired electrical generators for creating pretty pretty large amounts of power. But when you factor that into antenna gain, is where they would eventually get that. That's what's always been spoken about from the very base patents all the way through is to utilize these kinds of power sources. What's interesting about that is across the North Slope of Alaska are the old DEW Line sites, which was their early defense warning system sites, which include base installations, small installations, as well as for many of them magnetohydrodynamic generators as their fuel source. Now whether you use one large array or perhaps even a series of smaller array across that old DEW Line infrastructure. That's probably the more likely scenario. I think what we'll see with HAARP where it sits today is to develop the technology, develop the idea, and then transfer that idea out to these remote sites where it can be
-
-[02:32:28] Unknown Speaker 4:  
-More.
+What they're talking about after factoring an antenna gain is is using a number of magnetohydrodynamic generators, which are gas fired electrical generators for creating pretty pretty large amounts of power. But when you factor that into antenna gain, is where they would eventually get that. That's what's always been spoken about from the very base patents all the way through is to utilize these kinds of power sources. What's interesting about that is across the North Slope of Alaska are the old DEW Line sites, which was their early defense warning system sites, which include base installations, small installations, as well as for many of them magnetohydrodynamic generators as their fuel source. Now whether you use one large array or perhaps even a series of smaller array across that old DEW Line infrastructure. That's probably the more likely scenario. I think what we'll see with HAARP where it sits today is to develop the technology, develop the idea, and then transfer that idea out to these remote sites where it can be more-
 
 [02:32:29] Art Bell:  
 All right. Here's one. Since it penetrates the Earth, is there any possibility HAARP might have an adverse effect on the Earth's molten core temp? That's from the internet chat room.

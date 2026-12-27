@@ -1462,19 +1462,28 @@ Well, those that are receptive to me, since I'm married, but someone who would b
 Oh, that's right. I'm sorry.
 
 [00:42:02] Morgan:  
-You know, it's not a problem if they like that and they're drawn to it.
+You know, it's not a problem if they like that
+
+[00:42:09] Art Bell:  
+Mm-hmm.
+
+[00:42:09] Morgan:  
+And they're drawn to it.
 
 [00:42:10] Art Bell:  
-Morgan, we're out of time, brother.
+Morgan, we're out of time.
+
+[00:42:12] Morgan:  
+Mm-hmm.
 
 [00:42:12] Art Bell:  
 Brother, it has been unusual, and I really appreciate you coming on the air. Thank you.
 
-[00:42:17] Art Bell:  
-Right.
+[00:42:17] Morgan:  
+Mm-hmm.
 
-[00:42:18] Art Bell:  
-Good night.
+[00:42:17] Art Bell:  
+Right. Good night.
 
 [00:42:19] Morgan:  
 Thank you, and good morning.
@@ -1489,13 +1498,7 @@ Roll up and get the lost.
 In America, we'll be back and we'll talk about out-of-body experiences from the high desert in the middle of the night. That's right, the middle of the night. This is Coast to Coast AM.
 
 [00:42:46] Ross Mitchell (recording):  
-The official website of Coast to Coast AM is `www.coasttocoastam.com`. In America. I don't know
-
-[00:42:54] Unknown Speaker 1:  
-Why. I don't know
-
-[00:42:55] Unknown Speaker 2:  
-Why.
+The official website of Coast to Coast AM is `www.coasttocoastam.com`.
 
 [00:44:06] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2814,8 +2817,8 @@ Yep, yep.
 [02:20:03] William Buhlman:  
 It's like, oh my God, what was that?
 
-[02:20:05] Unknown Speaker 2:  
-Huh.
+[02:20:05] Art Bell:  
+Uh-huh.
 
 [02:20:06] William Buhlman:  
 Many people, including myself, feel strongly that that was the rapid reintegration of the astral body with the physical body, and it's because as you fall asleep, there's a natural separation that occurs, and it's not like I'm not saying that the you were floating up at the ceiling. You may have been on out of sync, maybe two, three inches from your physical body.
@@ -3130,16 +3133,19 @@ And it helped me make a decision that I needed to make, which was take my busine
 Right, listen. You're breaking up on your cell phone, but I've got I've got the idea. I've got the idea, and let's try this question. Tom in El Paso, Texas, says straight out, "Where can you go? How can it be useful?" Really practical questions. Where can you go? How can it be useful?
 
 [02:34:53] William Buhlman:  
-Well, the bottom line is anywhere, and you can obtain the answers to whatever question you want to ask. And I'm not being facetious at all. If you want to know your purpose, then just ask your purpose during an OBE and be open to receive the answer.
+Well, the bottom line is anywhere, and you can obtain the answers to whatever question you want to ask. And I'm not being facetious at all. If you want to know your purpose, then just ask your purpose during an OBE and be open to receive the answer. If- and I mean the deep questions of life. If you want to meet your mother who has passed on,
 
-[02:35:11] Unknown Speaker 3:  
-If
+[02:35:17] Art Bell:  
+Yes.
 
-[02:35:12] Art Bell:  
-And
+[02:35:18] William Buhlman:  
+Then just call her name, and if she's open to it, you will be drawn together to meet.
 
-[02:35:12] William Buhlman:  
-I mean the deep questions of life. If you want to meet your mother who has passed on, then just call her name, and if she's open to it, you will be drawn together to meet. I know because I've done it, and hundreds and hundreds of other people have done the same.
+[02:35:24] Art Bell:  
+Okay.
+
+[02:35:24] William Buhlman:  
+I know because I've done it, and hundreds and hundreds of other people have done the same.
 
 [02:35:29] Art Bell:  
 Is there any information that you can glean by doing this that would be material in a material sense useful to you on Earth?

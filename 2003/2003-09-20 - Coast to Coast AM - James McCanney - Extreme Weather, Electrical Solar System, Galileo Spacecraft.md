@@ -864,9 +864,9 @@ Hard to believe.
 That's hard to believe.
 
 [01:24:14] James McCanney:  
-Yeah, you can't breathe at that pressure. You know, I mean, talk about having a bad air day.
+Yeah, you can't breathe at that pressure. You know, I mean, talk about having a bad hair day.
 
-[01:24:20] Unknown Speaker 1:  
+[01:24:20] Art Bell:  
 Yeah.
 
 [01:24:21] James McCanney:  
@@ -1148,9 +1148,6 @@ So it wasn't a nucleus a half a mile across made of ice causing this.
 [01:45:52] Art Bell:  
 But all right, listen, we're at a break point. So hold it right there for a second. I've got a lot of very important things I want to ask you about. We've got about another half hour to do that. Then we'll dig into the telephone lines with James McCanney, a physicist who believes that our weather is driven by something very different than most physicists, and he could well be correct.
 
-[01:46:29] Unknown Speaker 2:  
-All
-
 [01:47:26] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
@@ -1408,9 +1405,6 @@ No, mine is very much. It's very open. In fact, I've just described what it is, 
 
 [02:06:52] Art Bell:  
 All right, hold it right there. We'll break here at the top of the hour. Incredible stuff, James McCanney making some pretty incredible claims right from the very beginning of the program. Actually, what went on in Canada, yeah, yeah, yeah, yeah, yeah, in the northeast blackout, to what he can do. I'm Art Bell.
-
-[02:07:29] Unknown Speaker 2:  
-Made
 
 [02:08:46] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

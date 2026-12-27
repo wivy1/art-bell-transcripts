@@ -76,8 +76,8 @@ Yeah, and that was the experience that I had when I saw that picture, and I said
 [00:10:27] Art Bell:  
 How, before we go on, how can that happen? Let me understand that. You said man can get off the wheel of life and death.
 
-[00:10:35] Unknown Speaker 1:  
-Yeah.
+[00:10:35] Lori Toye:  
+Yes.
 
 [00:10:36] Art Bell:  
 And essentially become immortal as a spirit. You mean I assume you don't mean immortal in a physical sense, or do you?
@@ -622,7 +622,7 @@ Oops.
 [00:55:50] Lori Toye:  
 San Francisco is underwater.
 
-[00:55:52] Unknown Speaker 2:  
+[00:55:52] Art Bell:  
 Oops.
 
 [00:55:53] Lori Toye:  
@@ -1480,11 +1480,8 @@ Okay.
 [01:48:29] Caller 7 (Mike):  
 And I will be living in a place called Golden Valley.
 
-[01:48:32] Unknown Speaker 3:  
-Oh,
-
-[01:48:33] Lori Toye:  
-That's great.
+[01:48:32] Lori Toye:  
+Oh, that's great.
 
 [01:48:35] Caller 7 (Mike):  
 That it's too ironic. I couldn't believe I was hearing this from you.
