@@ -1021,13 +1021,25 @@ They feed on fear.
 That's right, and that is textual, Art. I'm not extrapolating that or making that up. That is textual.
 
 [01:41:19] Art Bell:  
-They feed on fear. I wonder human
+They feed on fear. I wonder-
 
 [01:41:22] John Lash:  
-Beings. They feed on our fear.
+In human beings.
 
 [01:41:22] Art Bell:  
-Yes, I understand. To study it or to utilize it. I wonder.
+To study it-
+
+[01:41:22] John Lash:  
+They feed on our fear.
+
+[01:41:22] Art Bell:  
+Yes, I understand.
+
+[01:41:24] John Lash:  
+Yeah.
+
+[01:41:24] Art Bell:  
+To study it or to utilize it. I wonder.
 
 [01:41:28] John Lash:  
 It's a kind of energy that gives them a kick. It's like a drug.

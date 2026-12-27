@@ -32,13 +32,13 @@ Yeah, sure. Well, my friend Marco's wife was hit by a train Halloween of 1989. T
 Now that's interesting because it's just in here, my friend's wife that committed suicide.
 
 [00:12:12] Caller 1 (Russ):  
-Yeah, she got hit by a train. She
+Yeah, she got hit by a train. She-
 
 [00:12:14] Art Bell:  
-Was it suicide or was it
+Was it suicide or was it-
 
 [00:12:16] Caller 1 (Russ):  
-Was suicide.
+Yes, it was suicide.
 
 [00:12:16] Art Bell:  
 It was suicide. All right.

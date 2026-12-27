@@ -3637,10 +3637,10 @@ No, no, that's what I don't believe. I don't think you can buy the rockets surpl
 Oh, you can buy many types of rockets surplus.
 
 [02:43:30] Art Bell:  
-Well, I've never, I've been in a lot of surplus stores, sir, and I've never seen an active ground-to-air rocket for
+Well, I've never, I've been in a lot of surplus stores, sir, and I've never seen an active ground-to-air rocket for sale in my li-
 
 [02:43:37] Caller 42 (Brent):  
-Sale. No, they will not be active when you buy them, but you can make them to be active.
+No, they will not be active when you buy them, but you can make them to be active.
 
 [02:43:43] Art Bell:  
 Well, I mean, there's a lot of things that you can virtually manufacture, and that's almost what you're doing.
@@ -3658,19 +3658,25 @@ Hi, Art.
 Hello.
 
 [02:45:04] Caller 43:  
-Hi. I'm
+Hi. Well, there's this farmer-
 
 [02:45:08] Art Bell:  
-Sorry.
+I'm sorry?
 
 [02:45:09] Caller 43:  
 There's a farmer lives in Southern Utah.
 
 [02:45:12] Art Bell:  
-A farmer in Southern Utah.
+A farmer in Southern Utah, yes.
 
 [02:45:13] Caller 43:  
-He makes a cute little thing that says Complaint Department. Pull a pin. I'll take a number. Yeah. It's got a little surplus hand grenade. I don't believe you can get like the electronics and all that in a. Oh, you know, as in a missile. Not.
+He makes a cute little thing that says Complaint Department. Pull a pin. I'll take a number.
+
+[02:45:20] Art Bell:  
+Yeah.
+
+[02:45:20] Caller 43:  
+It's got a little surplus hand grenade. I don't believe you can get like the electronics and all that in a. Oh, you know, as in a missile. Not.
 
 [02:45:31] Art Bell:  
 No, I don't. I don't think so either, sir. That's exactly right. East of the Rockies, you're on the air. Hello.

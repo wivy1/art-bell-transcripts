@@ -2216,10 +2216,10 @@ One of them is 1-800-362-1670. And by the way, is that a 24-hour number?
 That's a 24-hour number. I. It will probably fill up tonight if it's busy or.
 
 [02:32:55] Art Bell:  
-Yep. So keep
+Yep. So keep trying.
 
 [02:32:56] Neil Slade:  
-Trying. Keep trying. You'll get through.
+Try. Keep trying. You'll get through.
 
 [02:32:58] Art Bell:  
 That's 1-800-362-1670 or 1-888-682-7717.

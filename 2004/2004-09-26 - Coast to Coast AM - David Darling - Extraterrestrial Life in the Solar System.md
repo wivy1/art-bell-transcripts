@@ -1276,10 +1276,10 @@ Are going to know that they're going to know we're here or there is advanced lif
 All right. Well, if you've imagined all of this, then have you imagined there would be the equivalent of a non-intervention kind of policy?
 
 [01:19:05] David Darling:  
-Sure. Yes. I think that's most likely. I think that if you know, I would really say that's almost certain in the case where you know extraterrestrials do intervene or do are present watching, they will not want to you know affect it in any way. Just as we do on Earth, you know, if you're doing an anthropological study on a native tribe or something, you don't want
+Sure. Yes. I think that's most likely. I think that if you know, I would really say that's almost certain in the case where you know extraterrestrials do intervene or do are present watching, they will not want to you know affect it in any way. Just as we do on Earth, you know, if you're doing an anthropological study on a native tribe or something, you don't want to.
 
 [01:19:28] Art Bell:  
-To disturb the natives.
+Don't disturb the natives.
 
 [01:19:29] David Darling:  
 Yeah, yeah. You just want to. You have to, to some extent, if you're there, there's bound to be some involvement. But you want to just observe and not affect, you know. So yeah, I would say that probably is very, very much the case.

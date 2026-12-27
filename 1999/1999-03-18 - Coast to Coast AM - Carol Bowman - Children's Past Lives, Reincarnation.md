@@ -2270,16 +2270,16 @@ Can't remember. Was rain, or it was it was it was something common that destroye
 Uh huh. Some disease, I think.
 
 [03:09:46] Art Bell:  
-Maybe that was it. Germs,
+Maybe that was it. Some disease.
 
 [03:09:48] Caller 20 (Harlan):  
-What killed him? I was just thinking-you never, you always see the UFOs in the sky. You never see them landing. Maybe that's
+A germ's what killed 'em, and I was just thinking-you never, you always see the UFOs in the sky. You never see them landing. Maybe that's a-
 
 [03:09:53] Art Bell:  
-a-yeah, maybe it's a
+Yeah, maybe it's a-
 
 [03:09:54] Caller 20 (Harlan):  
-repellent.
+Government's repellent.
 
 [03:09:55] Art Bell:  
 Yeah, government spraying UFO repellent.
