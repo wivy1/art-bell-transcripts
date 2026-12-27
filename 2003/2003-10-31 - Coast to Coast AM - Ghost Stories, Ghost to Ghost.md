@@ -2581,7 +2581,7 @@ Well, Tony had a real sense of humor.
 Obviously,
 
 [02:34:54] Caller 26 (Dwayne):  
-Laugh, laugh constantly, and he was laughing just like Tony was in real life. And I said, "Tony, what happened? How you do that?" And he says, "Didn't you hear? I'm dead." And I said, "What do you mean you're dead? You're sitting right here." He said, "No," he says, "I'm dead, but I told you I was going to stick around, and he wanted me to tell his wife that everything was okay, that he was just as happy and alive as he was in real life.
+Laugh, laugh constantly, and he was laughing just like Tony was in real life. And I said, "Tony, what happened? How you do that?" And he says, "Didn't you hear? I'm dead." And I said, "What do you mean you're dead? You're sitting right here." He said, "No," he says, "I'm dead, but I told you I was going to stick around," and he wanted me to tell his wife that everything was okay, that he was just as happy and alive as he was in real life.
 
 [02:35:27] Art Bell:  
 Yeah, right. And through all this, how are you holding up? I mean,

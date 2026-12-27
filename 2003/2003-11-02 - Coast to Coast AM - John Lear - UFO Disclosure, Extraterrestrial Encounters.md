@@ -167,7 +167,7 @@ When I read it, I thought, Holy smokes, this is true. I mean, it gave me chills.
 You kind of went at this for a while as almost an obsession.
 
 [00:28:37] John Lear:  
-Oh, it was an obsession, and it almost caused a divorce because my wife, you know, turned off the phone. I mean, changed my numbers, and it was a very very turbulent time. But anyway, in the summer of 1988, a guy called up during all this turbulence, and he said, "Hey, I'd like to get a copy of your tapes." And I said, "No, I'm out of this. I'm done with it. It's a mess." And he said, "Well," he said, "If you ever need an appraisal of your house, he said, I'll trade you." He says, "I'm an appraiser, and I said, "Well, I'll tell you what. I need my house appraised. I'll trade you the tapes for the appraisal." And this was Gene Huff.
+Oh, it was an obsession, and it almost caused a divorce because my wife, you know, turned off the phone. I mean, changed my numbers, and it was a very very turbulent time. But anyway, in the summer of 1988, a guy called up during all this turbulence, and he said, "Hey, I'd like to get a copy of your tapes." And I said, "No, I'm out of this. I'm done with it. It's a mess." And he said, "Well," he said, "If you ever need an appraisal of your house, he said, I'll trade you." He says, "I'm an appraiser," and I said, "Well, I'll tell you what. I need my house appraised. I'll trade you the tapes for the appraisal." And this was Gene Huff.
 
 [00:29:22] Art Bell:  
 Yeah. Oh, yes.

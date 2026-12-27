@@ -416,7 +416,7 @@ The only thing I've been able to do that's consistent is diagnose people, which,
 All right, question for you: Is this something that just is always present when you meet somebody, or do you call it up on demand or what?
 
 [00:43:50] Barry Taff:  
-Both. It's for example, I remember one instance: I went to see a movie with some friends, sat down in the seats in the theater, and I started and there's someone to my left. I don't know, a stranger sitting there, and I suddenly developed an acute pain in my left kidney, and it was killing me. But I didn't have it before I sat down, and you know, I'm in good health, and I thought this is odd, and I turned to the person and said, "This is going to sound really weird, but do you have a like a weak or a painful left kidney, and she said, "Yeah, how did you know?"
+Both. It's for example, I remember one instance: I went to see a movie with some friends, sat down in the seats in the theater, and I started and there's someone to my left. I don't know, a stranger sitting there, and I suddenly developed an acute pain in my left kidney, and it was killing me. But I didn't have it before I sat down, and you know, I'm in good health, and I thought this is odd, and I turned to the person and said, "This is going to sound really weird, but do you have a like a weak or a painful left kidney," and she said, "Yeah, how did you know?"
 
 [00:44:18] Art Bell:  
 Oh my!

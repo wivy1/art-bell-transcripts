@@ -886,7 +886,7 @@ All right. Here's James from Cedar Falls, Iowa, who asks. You know, I had an exp
 Yeah, the physiological mechanism of crying, of course, is very human. At the same time, yes. Dogs have can have deep, deep sadness. So they moan, they cry, they oftentimes will take on a human expressions because they live with humans. But it isn't a matter of that they don't have the feelings. They can have great feelings of grief, of pain, of feeling sorry for things. Definitely.
 
 [01:08:39] Art Bell:  
-All right, here's someone taking issue with you, Carmine in Milwaukee says, "Art, Penelope makes some really interesting points, but I have sat with extreme intent on killing a white-tailed deer, then done so, and the deer doesn't react in any way unless it senses me through some normal channel.
+All right, here's someone taking issue with you, Carmine in Milwaukee says, "Art, Penelope makes some really interesting points, but I have sat with extreme intent on killing a white-tailed deer, then done so, and the deer doesn't react in any way unless it senses me through some normal channel."
 
 [01:09:02] Penelope Smith:  
 Mm-hmm. And many people hunt and hunt with intention not to hurt the animal, but to actually kill and eat them. And this has been a long history of people with animals. Animals know that they're prey. I mean, there are animals that are killed by owls and other foxes and other animals, and they don't. They aren't necessarily afraid if your intention is simply to be present with them, and you have some kind of agreement with them to take their life. Now, I don't know what this person is doing when they're being with the animal.

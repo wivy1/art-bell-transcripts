@@ -1853,7 +1853,7 @@ All right, I've got a big question myself for you, Al.
 Okay.
 
 [02:22:44] Art Bell:  
-Time travel has always fascinated me, probably more than any other subject. And here's the question: if I were to come to you, Al, and I were to say, "Look, I have nearly unlimited resources. Certainly enough to be able to try and duplicate the project you've talked about. I want to experiment with time travel. Do you have enough technical knowledge to assist in building the equipment that it would take to do it again?
+Time travel has always fascinated me, probably more than any other subject. And here's the question: if I were to come to you, Al, and I were to say, "Look, I have nearly unlimited resources. Certainly enough to be able to try and duplicate the project you've talked about. I want to experiment with time travel. Do you have enough technical knowledge to assist in building the equipment that it would take to do it again?"
 
 [02:23:12] Al Bielek:  
 I would not be able to do that fully at this time? No, because much of that technical expertise that I knew well in the '40s, as Ed Cameron has not all come back. The basic theory I understand. The more precise mathematics, the more fine details, the finesse, if you will, of how to build that equipment is largely lost.

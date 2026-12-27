@@ -518,7 +518,7 @@ You know what my experience is? I'm gonna. I'll give you an honesty. I'll tell y
 Right?
 
 [00:43:59] Art Bell:  
-Mm-hmm. And I, I thought, ah, you know, you. I got in the left-hand lane, and I just slowly, slowly, slowly started passing him. I mean, I couldn't have been doing more than sixty-one or two miles an hour, and I finally got past when I turn the right signal light, and he puts on the bubble lights. Man pulls me over, and you know he said, "How stupid is that? Passing a cop doing the speed limit?" I said, "Yeah, but I was just barely, barely, barely passing." He said, "I don't care. I'm an officer of the law, and you passed me here. He gave me a ticket.
+Mm-hmm. And I, I thought, ah, you know, you. I got in the left-hand lane, and I just slowly, slowly, slowly started passing him. I mean, I couldn't have been doing more than sixty-one or two miles an hour, and I finally got past when I turn the right signal light, and he puts on the bubble lights. Man pulls me over, and you know he said, "How stupid is that? Passing a cop doing the speed limit?" I said, "Yeah, but I was just barely, barely, barely passing." He said, "I don't care. I'm an officer of the law, and you passed me here." He gave me a ticket.
 
 [00:44:35] Caller 7 (Mary):  
 That's not fun.

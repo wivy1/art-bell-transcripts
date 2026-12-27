@@ -1795,7 +1795,7 @@ Well, I don't like to say, but
 Yes. Well, California is indeed a difficult state in which to obtain a carry permit. It almost takes an act of the California legislature or the governor.
 
 [02:20:48] Caller 26:  
-Oh yeah, I mean there was a time in a couple of the cities where the police chief was denying them, even if you have a perfect record, have never been arrested, and you say, "Well, the sheriff has the right. The sheriff is the higher authority, and then I went and talked to a sheriff once, and he said, "Oh, I'm not going to give any permits out."
+Oh yeah, I mean there was a time in a couple of the cities where the police chief was denying them, even if you have a perfect record, have never been arrested, and you say, "Well, the sheriff has the right. The sheriff is the higher authority," and then I went and talked to a sheriff once, and he said, "Oh, I'm not going to give any permits out."
 
 [02:21:05] Art Bell:  
 I know it's political. Look, the whole thing is idiotic. If you look around, indeed, in places where they restrict guns, they have a lot of gun violence. In places where a lot of people carry guns, well, not so much.

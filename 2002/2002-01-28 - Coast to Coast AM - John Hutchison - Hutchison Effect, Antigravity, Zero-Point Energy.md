@@ -1334,7 +1334,7 @@ Yep.
 For what?
 
 [01:05:45] John Hutchison:  
-For having this laboratory. Ah. I don't know why. However, when I had to come back here, I did meet the representative Richard Glue of the Environment Protection Agency, and he showed me all these documents, which he actually gave them to me, showing all the procedures and things that went on when I was away about this laboratory. And basically, he said, "Well, this is something I can tell my grandchildren," kind of thing. About and I said, "Okay, but you said you have some of it in storage for me, which he did have, and that was all the test equipment with the PCBs. Anything related to Tesla was gone, and anything related to Tesla was gone, totally gone, and which contained no PCBs.
+For having this laboratory. Ah. I don't know why. However, when I had to come back here, I did meet the representative Richard Glue of the Environment Protection Agency, and he showed me all these documents, which he actually gave them to me, showing all the procedures and things that went on when I was away about this laboratory. And basically, he said, "Well, this is something I can tell my grandchildren," kind of thing. About and I said, "Okay, but you said you have some of it in storage for me," which he did have, and that was all the test equipment with the PCBs. Anything related to Tesla was gone, and anything related to Tesla was gone, totally gone, and which contained no PCBs.
 
 [01:06:36] Art Bell:  
 And so this big whoop-de-do about PCBs they didn't give a damn about anyway, obviously, because they were going to give it back to you. Did-

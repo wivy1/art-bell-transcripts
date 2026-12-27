@@ -623,7 +623,7 @@ Yeah. In fact, we illustrate in the book where what she would do: she'd go up an
 Yes.
 
 [00:58:28] Kent Walker:  
-And so the guy'd be pretty excited and exhausted. And then she took the car and parked it in our driveway, and it was that easy. And then when the police would come, she'd be able to talk to police and say, "Hey, this is a civil case because they gave me the keys. I was going to come back tomorrow, the next day to fill out the paperwork. They said you can have the car, so the police couldn't even get the car from them. So she was getting what she did that way.
+And so the guy'd be pretty excited and exhausted. And then she took the car and parked it in our driveway, and it was that easy. And then when the police would come, she'd be able to talk to police and say, "Hey, this is a civil case because they gave me the keys. I was going to come back tomorrow, the next day to fill out the paperwork. They said you can have the car," so the police couldn't even get the car from them. So she was getting what she did that way.
 
 [00:58:51] Art Bell:  
 So she would be able to keep that car until this thing would wind its way through some sort of civil court.

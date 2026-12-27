@@ -1084,7 +1084,7 @@ It's hard to make out what those carvings are.
 It looks almost like the turrets of a castle.
 
 [01:46:17] Art Bell:  
-Yeah, they really do, don't they? Remarkable. Listen, let me give you one chief big criticism, and let you answer it. People are saying, "Look, there's no trees above 12,000 feet. Why are there trees?
+Yeah, they really do, don't they? Remarkable. Listen, let me give you one chief big criticism, and let you answer it. People are saying, "Look, there's no trees above 12,000 feet. Why are there trees?"
 
 [01:46:34] Robert Ghost Wolf:  
 Not necessarily true. No, it's not necessarily true. I could take you to places, plenty of places. You can go to Taos, New Mexico, to the ski runs, and you can go up there. There's trees 13,000, 14,000 feet high. You go up to Machu Picchu. There's trees there. Okay.
