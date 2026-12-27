@@ -3422,34 +3422,34 @@ Only here will you hear about things like this, and you might have missed it. I 
 Hi, Art. How are you?
 
 [03:16:19] Art Bell:  
-Well, you sure have done a good job. Well,
+Well, you sure have done a good job.
 
 [03:16:20] Paul Coulbeck:  
-thank you.
+Well, thank you.
 
 [03:16:21] Art Bell:  
-You really have. I mean, in explaining all of this and sort of having the story unwind in a way that, at the end of the day, really does make a whole lot of sense. You know, in the beginning, it sounds nutty, of course, but it comes together. First-time caller line. You're on the air with Paul Coulbeck. Hi. Hi.
+You really have. I mean, in explaining all of this and sort of having the story unwind in a way that, at the end of the day, really does make a whole lot of sense. You know, in the beginning, it sounds nutty, of course, but it comes together. First-time caller line. You're on the air with Paul Coulbeck. Hi.
 
 [03:16:39] Caller 18:  
-How are you?
+Hi, how are you?
 
 [03:16:40] Art Bell:  
 Okay.
 
 [03:16:41] Caller 18:  
-All right. Well, I have noticed. I get impulses. I listen to your show. This is my second time calling. Yesterday I turned into your program after receiving an impulse to do so. I would have been listening to Howard Stern or something, but listen, I'm serious. I was listening to your thing, and I wanted to call in and talk about all the supernatural phenomenon that happens with me, such as elevated.
+All right. Well, I have noticed. I get impulses. I listen to your show. This is my second time calling. Yesterday I turned into your program after receiving an impulse to do so. I would have been listening to Howard Stern or something, but listen, I'm serious. I was listening to your thing, and I wanted to call in and talk about all the supernatural phenomenon that happens with me, such as elevated-
 
 [03:17:11] Art Bell:  
-Now wait a minute. Hold on. You're into sort of general supernatural stuff here, and we've got a guest now. No,
+Now wait a minute. Hold on. You're into sort of general supernatural stuff here, and we've got a guest. Now-
 
 [03:17:16] Caller 18:  
-I know, I know. I'm just saying that with my impulses, I was able to tell last night who was lying and who wasn't.
+No, I know, I know. I'm just saying that with my impulses, I was able to tell last night who was lying and who wasn't.
 
 [03:17:24] Art Bell:  
 I see. You're like a human lie detector.
 
 [03:17:27] Caller 18:  
-I guess there's an imprint—not really like that—but this is the thing. I was listening to what.
+No, I get certain impul- not really like that, but this is the thing. I was listening to what-
 
 [03:17:33] Art Bell:  
 Well, it boils down to that, though. I mean, if you can tell who's lying, then you're like a human lie detector.
@@ -3463,11 +3463,14 @@ Yes.
 [03:17:50] Caller 18:  
 That was supposed to be a gift for him after his completion of his ship.
 
-[03:17:56] Art Bell:  
-First-time callers, area code 775-727-1222. Nah, you're out of here. You're absolutely out of here. Goodbye. Uh, Paul Howard. Wildcard line, you're on the air. Hello. Hello, Wildcard line.
+[03:17:56] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
+
+[03:18:01] Art Bell:  
+Nah, you're out of here. You're absolutely out of here. Goodbye. Uh, Paul Howard. Wildcard line, you're on the air. Hello. Hello, Wildcard line.
 
 [03:18:11] Caller 19:  
-You doing?
+Hello. Hi, how you doing this morning?
 
 [03:18:12] Art Bell:  
 There you are.

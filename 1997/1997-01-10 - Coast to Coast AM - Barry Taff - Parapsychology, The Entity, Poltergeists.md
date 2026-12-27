@@ -1113,7 +1113,13 @@ It's a- it's the most disruptive thing that could happen. And beyond that, beyon
 Having said that, though, are there ways for the totally bizarre people out there who do want this to open yourself to this sort of thing?
 
 [01:39:00] Barry Taff:  
-No, I don't think there is. I think that there are certain profiles, certain types of people that are more prone to it than others. It may have to do with the way they're physically put together or emotionally put together, which you know, who knows how complicated that is, and it may have to do with certain environments they've come from or they're currently in. But I'd suggest that I've known too many people that have been in this area, either as researchers or as experiencers, that have literally come apart of the scene, and their life has been destroyed.
+No, I don't think there is. I think that there are certain profiles, certain types of people that are more prone to it than others. It may have to do with the way they're physically put together or emotionally put together, which you know, who knows how complicated that is, and it may have to do with certain environments they've come from or they're currently in. But I'd suggest that-
+
+[01:39:21] Art Bell:  
+Not to-
+
+[01:39:21] Barry Taff:  
+I've known too many people that have been in this area, either as researchers or as experiencers, that have literally come apart at the seams, and their life has been destroyed.
 
 [01:39:31] Art Bell:  
 It is interesting you should say that. I spoke in the last interview I did with Ed Dames again, the remote viewer, and he said, you know, in the military program, one of the things we didn't talk about a lot, but that certainly occurred, was that a lot of the people who began to try and do this discipline ended up out of the program and psychologically damaged for life.

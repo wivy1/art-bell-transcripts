@@ -1334,11 +1334,11 @@ Okay, then the possibilities I wanted to express had to do with the marketplace 
 [02:34:55] Nicholas J. Begich:  
 It's possible, but look at look at it in the broader context. I mean, isn't that essentially what they do? I mean, isn't that what major conglomerates do? I mean, when you think about them as they move into the developing world, they change traditional structures into consumers, you know, basically, and completely alter the value systems, belief systems, and needs and wants of everyone in those societies and communities. And we don't see it in our own because the change isn't so quick and rapid and stark. It's like boiling the frog. If you do it slowly, they never jump out. But if you throw them in boiling water, they jump out. You know, why is American American Americans not regarded well in the third world? It's because of the abrupt changes that our policies bring, and not so much by Americans as individuals, but primarily by multinationals who are perceived as what Americans are. And you know, we're seeing that already. Would it happen on a more sophisticated level?
 
-[02:35:58] Art Bell:  
-Yes,
+[02:35:58] Caller 12:  
+Mm.
 
-[02:35:59] Nicholas J. Begich:  
-Already in Japan, for instance, and we cite this is that in department stores in seven different languages they broadcast again using the silent sounds using ultrasonics in stores to tell people not to shoplift. It will be turned into the police.
+[02:35:58] Nicholas J. Begich:  
+Yes. Already in Japan, for instance, and we cite this is that in department stores in seven different languages they broadcast again using the silent sounds using ultrasonics in stores to tell people not to shoplift or they'll be turned in to the police. And-
 
 [02:36:15] Caller 12:  
 That kind of leads me to my next possibility: advertising with this technology. A market researcher can determine what people like to use and produce products and advertise to the subconscious and sell products accordingly.
