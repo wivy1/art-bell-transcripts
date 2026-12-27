@@ -994,7 +994,7 @@ It would be interesting to have some of the control tower tapes.
 Yes.
 
 [01:04:53] Art Bell:  
-That would run simultaneously with this as well. No question about it. I mean, that man watched these objects well for how long? For about 30 or 40 minutes, we sat here and we listened to the fellow say, "Look, there they are. Oh my God, look at them. There, there. Now there's four of them, and they would go, and then they would suddenly reappear, miles and miles and miles farther on,
+That would run simultaneously with this as well. No question about it. I mean, that man watched these objects well for how long? For about 30 or 40 minutes, we sat here and we listened to the fellow say, "Look, there they are. Oh my God, look at them. There, there. Now there's four of them," and they would go, and then they would suddenly reappear, miles and miles and miles farther on,
 
 [01:05:16] Peter Davenport:  
 They could cover tens of miles apparently in a very, very short period of time. A couple brief stories. One, our center here, my predecessor Robert Gribble played a significant role in alerting people out in Michigan as to what was going on. They had taken one call, and Bob Gribble quickly called the state director of Michigan, who in turn I believe alerted the National Weather Service rather than the FAA. The FAA does not have much discretionary radar, is my understanding, but the National Weather Service does. They can turn on a radar and direct it or focus it in any direction.
