@@ -995,7 +995,13 @@ Or you have great- Or you get great failure, but at least you went out and did.
 That's right. You try. You have to try to do the best you can. I mean, that that otherwise, what are you? And on top of that, on top of that, it's fun. It's exciting.
 
 [00:56:41] Art Bell:  
-So, in other words, your first argument is a human spirit argument, right?
+So, in other words, your first argument is a human spirit argument,
+
+[00:56:45] Robert Zimmerman:  
+Yeah.
+
+[00:56:46] Art Bell:  
+right?
 
 [00:56:46] Robert Zimmerman:  
 Absolutely.
@@ -1004,13 +1010,43 @@ Absolutely.
 And it's very non-trivial, as far as I think that for a long time we've needed goal and reason, and the space program gives that to us, unlike a lot of other things. So yeah, that's high on my list too. I agree.
 
 [00:57:01] Robert Zimmerman:  
-You know, I'll give you another example. The Soviet Union ended up to be basically a disaster in the end, and it fell. It fell apart. But the one industry that came out of the Soviet Union that is respected worldwide and is the one great achievement that the Soviet Union brought to the world: they make big rockets.
+You know, I'll give you another example. The Soviet Union ended up to be basically a disaster in the end, and it fell. It fell apart. But the one industry that came out of the Soviet Union
+
+[00:57:13] Art Bell:  
+Mm-hmm.
+
+[00:57:13] Robert Zimmerman:  
+that is respected worldwide and is the one great achievement that the Soviet Union brought to the world
+
+[00:57:19] Art Bell:  
+They make big rockets.
+
+[00:57:20] Robert Zimmerman:  
+is their space program.
 
 [00:57:21] Art Bell:  
-Oh, they make big rockets,
+Oh, they make big rockets.
 
 [00:57:23] Robert Zimmerman:  
-And they make them well. Yes, people-they have taken the commercial market away from Boeing and Lockheed. They've won that market because they make good. But it happened because, in that respect, they dreamt big and they went for the glory. They went for the golden ring, and they got it. And I don't see any reason why when we did the same thing with Apollo, and you know, a lot of people complain and say, "Well, we love Apollo." That was the people that ground.
+And they make them well.
+
+[00:57:25] Art Bell:  
+Yes.
+
+[00:57:25] Robert Zimmerman:  
+People, they have taken the commercial market away from Boeing and Lockheed. They've won that market because they make good. But it happened because, in that respect, they dreamt big and they went for the glory. They went for the golden ring, and they got it. And I don't see any reason why when we did the same thing with Apollo, and you know, a lot of people complain and say, "Well, what'd we get from it?"
+
+[00:57:46] Art Bell:  
+But that was the-
+
+[00:57:47] Robert Zimmerman:  
+We love Apollo!
+
+[00:57:48] Art Bell:  
+That was the people's-
+
+[00:57:49] Robert Zimmerman:  
+We worship the ground the astronauts walk on.
 
 [00:57:50] Art Bell:  
 But Robert, that was the people's gold ring. You know, the communist gold ring, and of course, that's the one thing they did, and it's still there, sort of the remnants of it. But you know, they're not even keeping their missiles up to snuff. You know, their ICBMs and all the rest of it. They're in hard times over there.

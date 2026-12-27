@@ -529,14 +529,20 @@ To make us all feel safe.
 [00:36:39] Caller 8:  
 They treat us all like mushrooms.
 
-[00:36:41] Art Bell:  
-You know,
-
 [00:36:41] Caller 8:  
-They grow mushrooms in the dark, and you know what they feed them.
+You know, they grow mushrooms in the dark, and you know what they feed them.
 
 [00:36:44] Art Bell:  
-Yeah, that's about it. All right, sir. I appreciate the call.
+Yeah, yeah.
+
+[00:36:45] Caller 8:  
+Yeah, that's about it.
+
+[00:36:47] Art Bell:  
+All right, sir. I appreciate the call.
+
+[00:36:48] Caller 8:  
+I'll keep you posted if there's anything new.
 
 [00:36:49] Art Bell:  
 All right, thank you. And once again, it is the great experiment. Hear me, folks. Anybody with a shortwave radio out there, and I'm sure some of you have got one. This should have occurred to me a long time ago. Caller, to be honest, gave me this idea last week, and I thought, God, what a great idea! If they are out there within any reasonable distance, a transmission on 6890 would not be a problem for them, right? And a way to let us know they are there, correct? So, I want all of you listening on 6.890 megahertz, recording if possible, so that if we get something, we get some proof of it. Well, Claire Reese, thank you for sending that photograph, and it may just make it in under the publication deadline for the next issue of my book.
@@ -1007,7 +1013,7 @@ Yes, ma'am.
 And well, I remember hearing a lot about this over the years. I'm a little surprised that you know, you're not giving your audience credit for being aware of this because I remember not supporting the super collider in Texas not only because of the danger but because of the incredible expense.
 
 [01:43:14] Art Bell:  
-Well, I remember the expense issue.
+Well, I remember the expense issue. I don't-
 
 [01:43:17] Caller 9:  
 Not the danger.

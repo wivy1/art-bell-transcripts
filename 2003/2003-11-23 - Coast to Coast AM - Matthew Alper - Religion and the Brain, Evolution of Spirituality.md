@@ -1057,10 +1057,22 @@ Well, first, okay. First of all, the ethics that we live by today, if we're basi
 Yes.
 
 [01:40:18] Matthew Alper:  
-We're basing all of our conduct on a book written by a bunch of guys who got together one day who had visions of some supernatural reality and decided now they were now the moral compass for all people. They were going to decide what's wrong and right for everybody. Since that time, we've now developed a very methodical science that it can also be applied to the social sciences. We apply it to our economic policies, our political policies, our sociological policies, to education policies. Why should we not apply these same sciences, these social sciences, based on methodology, on testing, on statistics, to our moral gauge?
+We're basing all of our conduct on a book written by a bunch of guys who got together one day who had visions of some supernatural reality and decided now they were now the moral compass for all people. They were going to decide what's wrong and right for everybody. Since that time, we've now developed a very methodical science that it can also be applied to the social sciences. We apply it to our economic policies, our political policies, our sociological policies, to education policies. Why should we not apply these same sciences, these social sciences, based on methodology, on testing, on statistics,
 
 [01:41:00] Art Bell:  
-Okay, well, let's have some fun here. Okay, fine. Let's envision the world where magic change has occurred and the rules have been rewritten. My question to you is: What kind of world do you envision that we would have living under these new rules? What would be different?
+Okay, just help me along here.
+
+[01:41:01] Matthew Alper:  
+to our moral, to our moral gauge?
+
+[01:41:02] Art Bell:  
+Fine. Okay, well, let's have some fun here.
+
+[01:41:05] Matthew Alper:  
+Okay.
+
+[01:41:05] Art Bell:  
+Fine. Let's envision the world where magic change has occurred and the rules have been rewritten. My question to you is: What kind of world do you envision that we would have living under these new rules? What would be different?
 
 [01:41:22] Matthew Alper:  
 Well, the whole world would be my slave race, and I would live in a very big mansion.
@@ -1270,7 +1282,13 @@ Do you honestly believe, Matthew, that you've given your nemesis, the paranormal
 Well, it was one of the first things I did study. I would think so. It was a curiosity in me as a kid. It's like, wow, is it possible that like you know we can read each other's minds or I can levitate things? Yes. This was the most immediate fascination because it didn't even entail needing God to help me. I might have had powers built within me to do these wonderful magical things, and as I explored them, I just found that not one of them held through, and I never saw one validated case of someone who could do any of these things. Now, I wanted to point out, like before, you brought up this, you know, people who claim that there are experiments done that suggest that people have been healed from those who, you know, as an example of, let's say, a paranormal force.
 
 [01:58:07] Art Bell:  
-I'm telling you, there have been studies, blind studies, where the people prayed for.
+I'm telling you, there have been studies,
+
+[01:58:08] Matthew Alper:  
+Okay, okay.
+
+[01:58:09] Art Bell:  
+blind studies, where the people prayed for-
 
 [01:58:12] Matthew Alper:  
 Okay, and again, I don't know what your source is. I just know that they've yet to make it to mainstream media.
@@ -1278,8 +1296,23 @@ Okay, and again, I don't know what your source is. I just know that they've yet 
 [01:58:18] Matthew Alper:  
 Nevertheless,
 
+[01:58:19] Art Bell:  
+That's not true.
+
 [01:58:20] Matthew Alper:  
-let me just point out possible inconsistencies with that theory. For instance, it suggests that if a bunch of people pray for someone, then there are consequences, even if the person doesn't know. So it's not based on that he feels loved or he feels that he's part of a community. We're talking about like a paranormal force, okay? One of the problems with that is it would suggest that God's attentions are a popularity contest, and it doesn't take into account at all the person that's being prayed for. So for instance, if all of Germany during World War II were praying for the life of Hitler, then God would say, Hey, wait, what's this? I'm hearing, I'm getting a lot of buzz here down in Germany. There are actually millions of people all praying for the same guy. Yes. Let me help him out here. So basically, appeals to God for help become a popularity contest, where it's like the lone saint who lives in the desert, who's, who you know, a Lancelot, who's pure and incapable of sin because he's alone in the woods and there's no one there to pray for him. God's not going to perk up his ears and save him. So a it means that a it doesn't take into account the person that we're praying for, whether they're good and evil, which means that God is very susceptible to the voices of the masses and doesn't have any gauge of morality whatsoever because he doesn't care about the person because these studies don't say, you know, this was a good person that everyone was praying for. It's just somebody who was liked by many people, but as we know, Bin Laden's liked by many people.
+let me just point out possible inconsistencies with that theory. For instance,
+
+[01:58:24] Art Bell:  
+Go ahead.
+
+[01:58:25] Matthew Alper:  
+it suggests that if a bunch of people pray for someone, then there are consequences, even if the person doesn't know. So it's not based on that he feels loved or he feels that he's part of a community. We're talking about like a paranormal force, okay? One of the problems with that is it would suggest that God's attentions are a popularity contest, and it doesn't take into account at all the person that's being prayed for. So for instance, if all of Germany during World War II were praying for the life of Hitler, then God would say, Hey, wait, what's this? I'm hearing, I'm getting a lot of buzz here down in Germany. There are actually millions of people all praying for the same guy.
+
+[01:59:07] Art Bell:  
+Yes.
+
+[01:59:07] Matthew Alper:  
+Let me help him out here. So basically, appeals to God for help become a popularity contest, where it's like the lone saint who lives in the desert, who's, who you know, a Lancelot, who's pure and incapable of sin because he's alone in the woods and there's no one there to pray for him. God's not going to perk up his ears and save him. So a it means that a it doesn't take into account the person that we're praying for, whether they're good and evil, which means that God is very susceptible to the voices of the masses and doesn't have any gauge of morality whatsoever because he doesn't care about the person because these studies don't say, you know, this was a good person that everyone was praying for. It's just somebody who was liked by many people, but as we know, Bin Laden's liked by many people.
 
 [01:59:56] Art Bell:  
 Originally, Matthew, I thought that a very good argument for creation was, and people will say this to you: Look around you, look at the perfection of every leaf and tree, and everything down to the atoms in the air we breathe, which is all perfect in the birds and the animals, and it's just impossible this could have just happened. But then I realized one day that, you know, from our point of view today on Earth, mankind would of course look at it that way, except that it couldn't be any other way because that's how evolution delivered it to us. So of course it would seem perfect, and that sort of

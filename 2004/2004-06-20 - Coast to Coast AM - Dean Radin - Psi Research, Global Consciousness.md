@@ -1309,10 +1309,22 @@ So one run on this test will be 25 cards, 25 trials. Each time you select, you t
 Yes, but your motive is not to just let them have fun guessing about stuff. You obviously have a motive here, and how many people GotPsi?
 
 [01:30:44] Dean Radin:  
-Well, that's a slightly different question. In fact, we are looking for talent.
+Well, that's a slightly different question. In fact, we are
+
+[01:30:47] Art Bell:  
+Yes.
+
+[01:30:47] Dean Radin:  
+looking for talent.
 
 [01:30:48] Art Bell:  
-Oh, I'm sure you are. I'm sure that's the exact reason for this. So, how many people got PSI?
+Oh, I'm sure you are.
+
+[01:30:50] Dean Radin:  
+Yeah.
+
+[01:30:50] Art Bell:  
+I'm sure that's the exact reason for this, isn't it? So, how many people got PSI?
 
 [01:30:54] Dean Radin:  
 Well, we think that the previous estimates were something like a tenth of a percent of the population, and for this kind of game, it's more difficult. This is not the way that psi typically manifests in the real world.

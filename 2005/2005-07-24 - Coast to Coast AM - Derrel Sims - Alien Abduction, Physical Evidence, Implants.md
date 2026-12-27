@@ -1661,16 +1661,28 @@ And that is?
 I am not here to make anyone believe anything. That is not my purpose. If anyone thinks that's the reason I'm here, you've missed my whole point to being here tonight.
 
 [01:47:35] Art Bell:  
-Well, what is your whole point in being here tonight?
+Well, what is your whole point in being here? I mean -
 
 [01:47:38] Derrel Sims:  
-My point in being here is to show, in fact, there is, in fact, credible evidence that people can review if they choose to. If they -
+My point in being here is to -
+
+[01:47:40] Art Bell:  
+Are you alerting people?
+
+[01:47:41] Derrel Sims:  
+show, in fact, there is, in fact, credible evidence that people can review if they choose to. If they -
 
 [01:47:49] Art Bell:  
 What I mean, Derrel, is, are you - Do you feel like you're warning people, informing, just informing people? You want them to know that what? That they are here, that they are doing something, but we don't know what?
 
 [01:48:03] Derrel Sims:  
-I think that they, whoever they are, or have been here for quite a while. I think they've been it through various in various cultures. You can go back, in my opinion, and see their handiwork. You when you go back to the Irish is an example. 45% of our abductees are Native American Indian Irish, and which is a staggering number. If you look at this, even in the Irish, you find the stories of their little people, and you find fairies and gnomes, and
+I think that they, whoever they are, or have been here for quite a while. I think they've been it through various in various cultures. You can go back, in my opinion, and see their handiwork. You when you go back to the Irish is an example. 45% of our abductees are Native American Indian Irish,
+
+[01:48:23] Art Bell:  
+Mm.
+
+[01:48:24] Derrel Sims:  
+and which is a staggering number. If you look at this, even in the Irish, you find the stories of their little people, and you find fairies and gnomes, and
 
 [01:48:35] Art Bell:  
 And you said 45% are Irish.
@@ -1679,10 +1691,16 @@ And you said 45% are Irish.
 45% are Native American Irish that are abductees that we work with. We just were stunned at the number.
 
 [01:48:45] Art Bell:  
-That is amazing.
+That is amazing. I wonder -
 
 [01:48:46] Derrel Sims:  
-I'm Native American and Irish myself, so this is one of the things I started looking for, and we were just shocked to see that that number that high among the cases we worked with. 31% of these people, up to 31%, because this fluctuates based on your database.
+I'm Native American and Irish myself, so this is one of the things I started looking for, and we were just shocked to see that that number that high
+
+[01:48:55] Art Bell:  
+Hmm.
+
+[01:48:55] Derrel Sims:  
+among the cases we worked with. 31% of these people, up to 31%, because this fluctuates based on your database.
 
 [01:49:03] Art Bell:  
 Do you have any guesses about why?

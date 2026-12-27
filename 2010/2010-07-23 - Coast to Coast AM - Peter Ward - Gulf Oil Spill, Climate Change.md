@@ -516,7 +516,7 @@ So it is telling us something profound.
 Oh yeah, oh yeah. This isn't just like I mean, in our long lives, how many times have you heard stories about jellyfish, monstrous population blooms of jellyfish in many parts of the world? You know, I keep I teach marine biology. There's a this hasn't happened in my lifetime. All of a sudden, all of a sudden.
 
 [01:37:33] Art Bell:  
-No, no. I, you know, I saw the story and I went, "Hmm."
+Not mine. No, no. I, you know, I saw the story and I went, "Hmm."
 
 [01:37:36] Peter Ward:  
 Yeah.
