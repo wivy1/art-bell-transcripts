@@ -28,7 +28,7 @@ Now, so far we're at April, and in the last four months, residual 1994 monies ha
 
 Nick Begich was born and raised in Alaska as the eldest son of the late Alaska Congressman and United States Senator Nick Begich Sr., who disappeared without a trace along with Congressman Hale Boggs on October 16, 1973, in a private plane en route between Anchorage and Juneau. Since then, Nick Begich Jr. has had a great concern in the environmental issues in Alaska. Is currently employed by the Anchorage School District and has devoted several years now to studying issues in Alaska, and felt that Project HAARP was too important not to devote a lot of time and research to, and has produced this book with Jeane Manning.
 
-Today, he talked to me about the evolution of HAARP from its beginning in a company called Arco Power Technologies Inc., also known as APTI, to new ownership this month, April 1995, by the huge defense contractor named Raytheon, and this is Nick Begich.
+Today, he talked to me about the evolution of HAARP from its beginning in a company called ARCO Power Technologies Inc., also known as APTI, to new ownership this month, April 1995, by the huge defense contractor named Raytheon, and this is Nick Begich.
 
 [00:04:42] Art Bell:  
 All right, that report now from Linda Howe. Eventually, here it comes.

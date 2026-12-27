@@ -208,7 +208,7 @@ Yes, I did. Thank you.
 There you are.
 
 [00:32:03] Caller 4:  
-I wanted to find out if there's any relevance in Arco Advanced Power Technologies with their involvement, or they had been involved early on in the HAARP project, that the purpose of their being involved more than anything else was to sell oil to the HAARP project because it would involve only having to sell oil directly right there in Alaska rather than having to transport it any further away
+I wanted to find out if there's any relevance in ARCO Advanced Power Technologies with their involvement, or they had been involved early on in the HAARP project, that the purpose of their being involved more than anything else was to sell oil to the HAARP project because it would involve only having to sell oil directly right there in Alaska rather than having to transport it any further away
 
 [00:32:34] Art Bell:  
 Mm-hmm.

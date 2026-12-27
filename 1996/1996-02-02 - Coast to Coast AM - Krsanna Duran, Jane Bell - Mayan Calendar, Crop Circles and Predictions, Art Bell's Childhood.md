@@ -1507,16 +1507,16 @@ Yeah, yeah.
 So that means I couldn't go into my backyard and make my own little harp.
 
 [01:54:31] Caller 8 (Spectrum):  
-No, it was designed by Arco.
+No, it was designed by ARCO.
 
 [01:54:34] Art Bell:  
-Arco.
+ARCO.
 
 [01:54:35] Caller 8 (Spectrum):  
 Yeah.
 
 [01:54:35] Art Bell:  
-As in Arco Petroleum.
+As in ARCO Petroleum.
 
 [01:54:37] Caller 8 (Spectrum):  
 Yeah.

@@ -428,7 +428,7 @@ Absolutely, not a doubt in my mind. Over 80% of the people that contact us at th
 80%.
 
 [00:49:12] Joyce Riley:  
-Yes, 80%. Now let me give you a shocking factor, and let me talk about one other document here that's very important because I just came across this. I had no knowledge that this existed. I was not aware that it had ever been submitted to Senator Don Regal, but we got a copy of something called an interim report. This interim report is about 32 pages, and it was presented to Senator Don Riegle in 1993. The date on it is September 9th of 1993. In there, it states that Gulf War veterans at that time that they had interviewed 75% of them had reported that they had transferred the disease to at least one other person.
+Yes, 80%. Now let me give you a shocking factor, and let me talk about one other document here that's very important because I just came across this. I had no knowledge that this existed. I was not aware that it had ever been submitted to Senator Don Riegle, but we got a copy of something called an interim report. This interim report is about 32 pages, and it was presented to Senator Don Riegle in 1993. The date on it is September 9th of 1993. In there, it states that Gulf War veterans at that time that they had interviewed 75% of them had reported that they had transferred the disease to at least one other person.
 
 [00:49:54] Art Bell:  
 All right, this I would consider critical, Joyce. 75, 80%. That's a very high figure of transmission. Now, are these transmissions, do you know, to sexual partners for the most part, or entirely, or is it fathers' servicemen who have come back, and do we have cases transmitted to children, relatives other than those who would be sexual partners? What do we see?

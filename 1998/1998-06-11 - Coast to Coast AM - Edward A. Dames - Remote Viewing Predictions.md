@@ -578,7 +578,7 @@ Alright, then, when you look at the area of the year 2000, the beginning of the 
 Art, our best guess is that we don't make it to the beginning of the year, that this Solar event takes us by surprise in '99. That's what our best guess is, analytically. The Y2K problem is going to be overcome by other events.
 
 [02:25:47] Art Bell:  
-Well, they don't call you Dr. Doom for nothing. Alright, I got an interesting fax the other day. The lady that got religion taken out of American schools, all so many years ago, Madeleine Murray O'Hare, and her two adult children, are all missing and have been for some time. It was suggested to me, in the fax, which I think I passed on to you, that there was a challenge out to psychics, to anybody, to locate Madeleine Murray O'Hare and her two children. I guess, now, that I'm thinking about what you said to me, that you might not be able to, legally, say on the air what you found.
+Well, they don't call you Dr. Doom for nothing. Alright, I got an interesting fax the other day. The lady that got religion taken out of American schools, all so many years ago, Madalyn Murray O'Hair, and her two adult children, are all missing and have been for some time. It was suggested to me, in the fax, which I think I passed on to you, that there was a challenge out to psychics, to anybody, to locate Madalyn Murray O'Hair and her two children. I guess, now, that I'm thinking about what you said to me, that you might not be able to, legally, say on the air what you found.
 
 [02:27:01] Edward A. Dames:  
 Sure I can.
@@ -590,10 +590,10 @@ Well, maybe you shouldn't, Ed.
 That's up to you.
 
 [02:27:10] Art Bell:  
-Without saying who did the crime, which will keep us out of trouble. You know who did the crime but I don't want you to say that on the air because that will get us in trouble, just in case. Where is Madeleine Murray O'Hare?
+Without saying who did the crime, which will keep us out of trouble. You know who did the crime but I don't want you to say that on the air because that will get us in trouble, just in case. Where is Madalyn Murray O'Hair?
 
 [02:27:40] Edward A. Dames:  
-Mrs. O'Hare is in a graveyard, small church, in Texas.
+Mrs. O'Hair is in a graveyard, small church, in Texas.
 
 [02:27:46] Art Bell:  
 She's dead.

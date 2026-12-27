@@ -776,7 +776,7 @@ Consumption, yeah. Well, you know, it's kind of happening. Think about it this w
 Really?
 
 [00:58:23] Mark McLaughlin:  
-Yeah. And one of the things that's most important, and you know, this is the other. These are all the spins, all right. Think about it. They're going to say Shell Oil or BP or Arco. They're all going to say, "Oh, you know what? We're finding more and more stuff out in the Gulf, and yeah, we got all this oil in the Alaskan Refuge." But look what's happening. This is these are getting to be more and more hostile environments. They take tremendous more technologies. It's more expensive.
+Yeah. And one of the things that's most important, and you know, this is the other. These are all the spins, all right. Think about it. They're going to say Shell Oil or BP or ARCO. They're all going to say, "Oh, you know what? We're finding more and more stuff out in the Gulf, and yeah, we got all this oil in the Alaskan Refuge." But look what's happening. This is these are getting to be more and more hostile environments. They take tremendous more technologies. It's more expensive.
 
 [00:58:50] Art Bell:  
 Mark, they're gonna look. Even if what we all hope happens happens, and they dive into alternative energy as fast as they can, unlikely as that is,
