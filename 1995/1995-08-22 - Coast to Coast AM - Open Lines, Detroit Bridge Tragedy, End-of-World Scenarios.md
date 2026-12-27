@@ -322,7 +322,7 @@ No, I said there was an earthquake on the very day of the creation of the nation
 Do you know how long they've seen the or have known about it since you know now?
 
 [00:37:46] Art Bell:  
-No, I I really don't. Not that many years, and they are going on a dig, and we'll know soon. And can you imagine if it is Noah's Ark? Wild card line, you're on the air. Hi.
+No, I really don't. Not that many years, and they are going on a dig, and we'll know soon. And can you imagine if it is Noah's Ark? Wild card line, you're on the air. Hi.
 
 [00:38:03] Caller 6:  
 Oh, hi. Let me turn my radio down.

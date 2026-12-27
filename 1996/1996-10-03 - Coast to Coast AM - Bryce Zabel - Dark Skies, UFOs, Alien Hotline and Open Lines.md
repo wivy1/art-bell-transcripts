@@ -2780,7 +2780,7 @@ Right. Well, we it was so clear, you could almost see the Milky Way, and with yo
 So what did they do?
 
 [02:30:04] Caller 29:  
-What would happen was this: we obviously just we we jumped out of our seats, out of our sleeping bags, and we were in complete shock. We were going, oh my God, what is this?
+What would happen was this: we obviously just we jumped out of our seats, out of our sleeping bags, and we were in complete shock. We were going, oh my God, what is this?
 
 [02:30:12] Art Bell:  
 Yes,

@@ -77,7 +77,7 @@ I think it's more risky.
 More risky,
 
 [00:12:14] Harry Reid:  
-And and I believe that, especially since September 11th, we've got to be very careful. We we have a Congressman Ed Markey, who's a longtime member of Congress today, spoke out saying the nuclear facilities, they don't even check when someone goes to work there if they're a terrorist. They let them work there for 30 days while they're running the test to find out if they're qualified to work there.
+And and I believe that, especially since September 11th, we've got to be very careful. We have a Congressman Ed Markey, who's a longtime member of Congress today, spoke out saying the nuclear facilities, they don't even check when someone goes to work there if they're a terrorist. They let them work there for 30 days while they're running the test to find out if they're qualified to work there.
 
 [00:12:38] Art Bell:  
 Aye, aye, aye.
@@ -2203,7 +2203,7 @@ I think it's more risky.
 More risky,
 
 [02:15:17] Harry Reid:  
-And and I believe that, especially since September 11th, we've got to be very careful. We we have a Congressman Ed Markey, who's a long time member of Congress today, spoke out saying the nuclear facilities, they don't even check when someone goes to work there if they're a terrorist. They let them work there for 30 days while they're running the test to find out if they're qualified to work there.
+And and I believe that, especially since September 11th, we've got to be very careful. We have a Congressman Ed Markey, who's a long time member of Congress today, spoke out saying the nuclear facilities, they don't even check when someone goes to work there if they're a terrorist. They let them work there for 30 days while they're running the test to find out if they're qualified to work there.
 
 [02:15:41] Art Bell:  
 Aye, aye, aye.

@@ -578,7 +578,7 @@ All right, KVEG.
 I have no idea what station it is.
 
 [00:57:21] Art Bell:  
-It's 840 on the dial. You you better get used to it. 840 KVEG.
+It's 840 on the dial. You better get used to it. 840 KVEG.
 
 [00:57:27] Caller 10:  
 Right on. Are you familiar with the forecasted map where most of the Western United States is underwater, and Phoenix is a major seaport?

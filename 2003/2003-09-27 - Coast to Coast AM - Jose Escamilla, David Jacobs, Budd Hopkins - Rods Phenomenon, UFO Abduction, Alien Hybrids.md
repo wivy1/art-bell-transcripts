@@ -278,7 +278,7 @@ That was as clearly a rod as what they're showing here.
 At that time, yes, and you know, an insect became a rod, a bird became a rod. Okay, at the low shutter settings.
 
 [00:27:22] Art Bell:  
-He he writes on his website. There is a reason that nobody has ever found a dead rod or a captured one.
+He writes on his website. There is a reason that nobody has ever found a dead rod or a captured one.
 
 [00:27:30] Jose Escamilla:  
 And what's that reason that he says?

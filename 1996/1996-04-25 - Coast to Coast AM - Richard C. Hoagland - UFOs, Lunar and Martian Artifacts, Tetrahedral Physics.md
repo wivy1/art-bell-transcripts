@@ -781,7 +781,7 @@ Also, I was watching a video the other night of Infinity and Beyond, narrated by
 All right, let me ask you generally. Since Richard's right here, you don't have to be nice to him because it's his birthday. You know, did were the other people at the talk? Do you think they were equally impressed with the clarity once they understood what they were looking at? Because I really do get a lot of email from people who say, "Gee whiz, I can't see anything. What about Bologna?
 
 [01:01:10] Caller 2 (Charles):  
-Absolutely, the Clementine. The Clementine pictures was I mean you you saw the parallel parallel and vertical lines running cross and forth. And Mister Hoagland talked from seven to twelve thirty, and he still had a full audience, and they stayed another half an hour asking him questions. And the only way that he could get out of there was just say, "Hey, I gotta go."
+Absolutely, the Clementine. The Clementine pictures was I mean you saw the parallel parallel and vertical lines running cross and forth. And Mister Hoagland talked from seven to twelve thirty, and he still had a full audience, and they stayed another half an hour asking him questions. And the only way that he could get out of there was just say, "Hey, I gotta go."
 
 [01:01:31] Art Bell:  
 All right, my friend.

@@ -307,7 +307,7 @@ I felt a very distinct, and so did she, uncomfortable feeling of intrusion. Now,
 I'm glad you brought that up. I've heard you mention that several times, and I was going to ask, do you think that has any bearing on the lifestyle that you have? Basically, that you're you know kind of secluded out and don't have a whole gang of people around you all the time.
 
 [00:36:29] Art Bell:  
-I don't know. I don't think much loner. No, I I don't think that it makes any difference where I live. I could be in the middle of New York City or in Pahrump, Nevada, and the million had I invited them, and I did invite them. It was an experiment. I still would have felt the millions of eyes. You see what I'm saying? It doesn't matter where you are.
+I don't know. I don't think much loner. No, I don't think that it makes any difference where I live. I could be in the middle of New York City or in Pahrump, Nevada, and the million had I invited them, and I did invite them. It was an experiment. I still would have felt the millions of eyes. You see what I'm saying? It doesn't matter where you are.
 
 [00:36:46] Caller 8 (Tim):  
 That's true. That's true. Well, I was always curious about that. I thought also it was fascinating. So many things that he would not comment on, but he seemed absolutely had no qualms whatsoever about commenting on the biblical prophecies, the revelations, the Calvary. He commented on those.

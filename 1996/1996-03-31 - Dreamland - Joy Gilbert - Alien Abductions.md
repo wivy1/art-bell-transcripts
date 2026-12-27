@@ -452,7 +452,7 @@ Yes.
 [00:31:03] Joy Gilbert:  
 And joy is one of the most powerful things that someone can experience. It takes no courage to suffer in this world. There is suffering upon suffering upon suffering, and yet it takes a powerful amount of courage to experience joy and sustain it.
 
-And you know, I mean, nobody gets awards for being happy in this culture. You know, you get awards. You you know, you go out in the media, and they want to hear trauma, misery, and suffering. You know, they want to capitalize on somebody else's loss, somebody else's pain, and so it takes no courage for people to experience that. Those levels of suffering, it just doesn't. But it does take courage for people to experience joy.
+And you know, I mean, nobody gets awards for being happy in this culture. You know, you get awards. You know, you go out in the media, and they want to hear trauma, misery, and suffering. You know, they want to capitalize on somebody else's loss, somebody else's pain, and so it takes no courage for people to experience that. Those levels of suffering, it just doesn't. But it does take courage for people to experience joy.
 
 [00:31:47] Art Bell:  
 So if the West Coast begins to shift about, the media will report it certainly as a disaster.
