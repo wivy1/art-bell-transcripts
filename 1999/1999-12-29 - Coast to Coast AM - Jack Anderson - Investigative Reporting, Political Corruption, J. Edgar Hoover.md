@@ -246,13 +246,31 @@ Well, then you're going to do fine. Me, I'm doomed. I'm telling you, I've got sa
 Well, the one thing I couldn't hardly stand would be now I wouldn't be able to watch the real-time video of you doing your thing there at the station at the house. I wouldn't be able to see that. I guess without pedaling the generator a little bit or turning the crank, as you say.
 
 [00:37:27] Art Bell:  
-Well, boy, I tell you, I've got some interesting news for you. The listen to me. Okay. Listen to me. The video that you're watching, that will in fact end. I'm led to understood at midnight on December 31st. In other words, two days from now, it's all over. So we'll
+Well, boy, I tell you, I've got some interesting news for you. The- Listen to me.
+
+[00:37:34] Caller 3 (Kurt):  
+Okay.
+
+[00:37:35] Art Bell:  
+Listen to me. The video that you're watching?
+
+[00:37:38] Caller 3 (Kurt):  
+Mm-hmm.
+
+[00:37:39] Art Bell:  
+That will in fact end. I'm led to understood at midnight on December 31st. In other words, two days from now, it's all over.
 
 [00:37:51] Caller 3 (Kurt):  
-Get to see a little bit. Well, Gordon won't be live. He'll be on the phone, right?
+So we'll get to see a little bit. Well, Gordon won't be live. He'll be on the phone, right?
 
 [00:37:54] Art Bell:  
-He'll be on the phone. Yes. Uh huh.
+He'll be on the phone.
+
+[00:37:55] Caller 3 (Kurt):  
+Right.
+
+[00:37:55] Art Bell:  
+Yes. Uh huh.
 
 [00:37:56] Caller 3 (Kurt):  
 Well, my wife and I will both definitely be listening to the whole show that night.

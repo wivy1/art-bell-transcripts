@@ -208,10 +208,16 @@ So and we had 100 show up. All right. We had 100 show up this time. We had 18 ca
 All right. Well, I had to run it by you, Ken. You've looked at these photographs. Do you see the same anomalies? Do you see the same things that Richard C. Hoagland sees?
 
 [00:19:11] Ken Johnston:  
-The more and more I've been exposed to looking at the data and realizing, actually, without the aid of any kind of instrumentation, you can actually see some of the anomalies on the just the raw film and pictures itself. One of the most striking things I have found, and one of the comments that one of the analysts was making is says if you really want to see what somebody doesn't want you to see on the moon, look in the visor of the person being photographed, and it was a rather unique experience. We started started looking at that with magnifying glasses and looking at the reflections and the curvature of the face mask of the astronaut on the lunar surface, and there's some rather striking pictures that show what appears to be constructed structures, ladders, portals, very, very interesting things in the visor in a number of pictures. So the answer is yes, there are definitely things you can see with the naked eye, and then when you start getting some of the enhancement and techniques that Alex Cook had done, just a young man in his own, in a dark room, working by
+The more and more I've been exposed to looking at the data and realizing, actually, without the aid of any kind of instrumentation, you can actually see some of the anomalies on the just the raw film and pictures itself. One of the most striking things I have found, and one of the comments that one of the analysts was making is says if you really want to see what somebody doesn't want you to see on the moon, look in the visor of the person being photographed, and it was a rather unique experience. We started started looking at that with magnifying glasses and looking at the reflections and the curvature of the face mask of the astronaut on the lunar surface, and there's some rather striking pictures that show what appears to be constructed structures, ladders, portals, very, very interesting things in the visor in a number of pictures. So the answer is yes, there are definitely things you can see with the naked eye, and then when you start getting some of the enhancement and techniques that Alex Cook had done, just a young man in his own, in a dark room, working by himself.
 
 [00:20:17] Art Bell:  
-Himself. Ken, I'm going to ask you to hold it there. We're breaking here at the bottom of the hour, and we'll pick this back up out of the bottom of the hour. A contractor for NASA, actually, with all the data and photo documentation. A supervisor, Ken Johnston, and Richard C. Hoagland. Back in a moment.
+Ken. Ken, I'm going to ask you to hold it there. We're breaking here at the bottom of the hour.
+
+[00:20:21] Ken Johnston:  
+Okay.
+
+[00:20:22] Art Bell:  
+And we'll pick this back up out of the bottom of the hour. A contractor for NASA, actually, with all the data and photo documentation. A supervisor, Ken Johnston, and Richard C. Hoagland. Back in a moment.
 
 [00:21:58] Art Bell:  
 Sure is, and I have with me Richard C. Hoagland, who was a science advisor to Walter Cronkite, did some work for NASA, and for a long time has been an advocate that there's much more on the Moon and Mars than we've been told. With him tonight is Ken Johnston, who was a contractor taking care of. Actually, it was NASA's data and photo documentation supervisor by contract. And in other words, he's the guy who got all the photos, and he's with us. Back in a moment.

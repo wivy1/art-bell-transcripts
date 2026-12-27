@@ -1199,10 +1199,10 @@ No, I cannot.
 I mean, a lot of people think he's gone into Pakistan now and is being hidden by you know sympathizers in Pakistan. Some think he's still in Afghanistan. You're saying could be either way. What you do know, though, apparently, is something about the next terrorist target here.
 
 [01:38:33] Edward A. Dames:  
-Yes, we much prefer to put our our resources are very limited. It's it takes a lot of time to do what we do. That's why we can't be used against real real time targets. A moving target is outside of all. It's by
+Yes, we much prefer to put our our resources are very limited. It's it takes a lot of time to do what we do. That's why we can't be used against real real time targets. A moving target is outside of all. It's-
 
 [01:38:50] Art Bell:  
-The time you get a location, he could be long gone.
+By the time you get a location, he could be long gone.
 
 [01:38:52] Edward A. Dames:  
 That's right.

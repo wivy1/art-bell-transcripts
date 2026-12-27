@@ -1871,19 +1871,19 @@ Like a bat, a regular bat?
 Yes.
 
 [01:29:41] Caller 15 (Jim):  
-Saw a bat. Just take that bat face and enlarge it,
+You ever saw a bat? Just take that bat face and enlarge it, like-
 
-[01:29:44] Art Bell:  
-Like to a human size, even bigger?
+[01:29:45] Art Bell:  
+To a human size, even bigger?
 
 [01:29:47] Caller 15 (Jim):  
 Well, no, not bigger. Actually, smaller.
 
 [01:29:49] Art Bell:  
-Smaller than
+Smaller than normal?
 
 [01:29:50] Caller 15 (Jim):  
-Normal. Smaller than a human head, because this creature, animal, humanoid, whatever it was standing, but it wasn't flat-footed. It was like on its toes.
+Smaller than a human head, because this creature, animal, humanoid, whatever it was standing, but it wasn't flat-footed. It was like on its toes.
 
 [01:30:03] Art Bell:  
 Okay.

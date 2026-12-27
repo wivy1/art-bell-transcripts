@@ -1958,22 +1958,22 @@ who has not
 the Juice is free.
 
 [02:03:21] Caller 26 (Sam):  
-Well, the point.
+Well, the point, the point is-
 
 [02:03:22] Art Bell:  
-Look, look, look, look, look. No, the point is
+Look, look, look, look, look. No, the point is-
 
 [02:03:24] Caller 26 (Sam):  
-the point.
+The point is-
 
 [02:03:25] Art Bell:  
-The point is, sir, if you actually think he is innocent, then
+The point is, sir, if you actually think he is innocent, then-
 
 [02:03:28] Caller 26 (Sam):  
 I know he's innocent.
 
 [02:03:29] Art Bell:  
-Well, in that case, you should be here applauding the judicial system for having done its constitutional job.
+Then- Well, in that case, you should be here applauding the judicial system for having done its constitutional job.
 
 [02:03:37] Caller 26 (Sam):  
 Well, what I'm

@@ -1635,10 +1635,10 @@ Yep.
 And I mean I heard you know the locals. They knew what I was talking about the gas station because when they went out there, they had a sheriff's car go out there with a tow truck, and they towed my car into town. But they wouldn't fix the flat out there.
 
 [01:27:47] Art Bell:  
-I wouldn't be
+I wouldn't have either.
 
 [01:27:48] Caller 18 (Mark):  
-in the town.
+They towed it into town.
 
 [01:27:49] Art Bell:  
 That's right.

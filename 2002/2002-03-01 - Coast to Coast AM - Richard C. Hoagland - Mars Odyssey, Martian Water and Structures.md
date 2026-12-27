@@ -557,13 +557,13 @@ We know predictably is going to stay there for hundreds of years. And it's easy 
 So, but keeping something in a lower Earth orbit is more fuel costly.
 
 [00:49:54] Richard C. Hoagland:  
-That's right. Because well,
+That's right. Because, well, now you-
 
 [00:49:55] Art Bell:  
-Now you're closer to your more gravity applies to you. You're being
+You're closer to- you're- more gravity applies to you. You're being pulled down harder.
 
 [00:49:59] Richard C. Hoagland:  
-Pulled down. And there's air friction. Remember, there's a little atmosphere even at the altitude of the shuttle and the space station. That's why when the shuttle goes and visits the space station, part of its mission always is to do an orbit burn that boosts the altitude with the excess fuel that it carries up, so the station goes up a few miles higher.
+And there's air friction. Remember, there's a little atmosphere even at the altitude of the shuttle and the space station. That's why when the shuttle goes and visits the space station, part of its mission always is to do an orbit burn that boosts the altitude with the excess fuel that it carries up, so the station goes up a few miles higher.
 
 [00:50:18] Art Bell:  
 Okay,

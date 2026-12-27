@@ -650,13 +650,19 @@ Yes, it is. There are not many of us, you know, and I'm kind of like you. I work
 Right, and you provide what hourly or are you? What is your current schedule? Have you retired as you've aged, as we both have?
 
 [00:59:39] Lyn Whitlake:  
-No, no, I'm still doing it full-time, Art. I'm not in semi-retirement yet. Ah, I don't know how much longer I'll go like this.
+No, no, I'm still doing it full-time, Art. I'm not in semi-retirement yet.
+
+[00:59:45] Art Bell:  
+I see.
+
+[00:59:46] Lyn Whitlake:  
+Ah, I don't know how much longer I'll go like this, but-
 
 [00:59:47] Art Bell:  
-What does full time mean for you? Reporting
+What does full time mean for you? Reporting on the radio?
 
 [00:59:49] Lyn Whitlake:  
-On the reader. Well, we run a normal schedule from 7 o'clock in the morning to 5 o'clock in the afternoon, and then of course, besides this, whenever something's going on, such as the case today.
+Well, we run a normal schedule from 7 o'clock in the morning to 5 o'clock in the afternoon, and then of course, besides this, whenever something's going on, such as the case today.
 
 [00:59:59] Art Bell:  
 Yes.

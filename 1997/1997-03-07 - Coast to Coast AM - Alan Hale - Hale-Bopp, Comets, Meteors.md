@@ -1489,10 +1489,10 @@ I'll let my binoculars adjust. Mr. Hale, I have a few quick comments, or in fact
 Well, with no disrespect intended, I'm sure he is Doctor Hale.
 
 [01:43:01] Caller 3 (Mark):  
-Doctor Hale, yes, and there were many worldwide accounts of a great comet that fit the description and orbit of Hale-Bopp. I would advise everybody to, or challenge everybody to do their homework. All you got to do is go to B Dalton, in fact. And another question: Could you? Well, no, wait
+Doctor Hale, yes, and there were many worldwide accounts of a great comet that fit the description and orbit of Hale-Bopp. I would advise everybody to, or challenge everybody to do their homework. All you got to do is go to B Dalton, in fact. And another question: Could you explain-
 
 [01:43:19] Art Bell:  
-A minute, wait a minute. Let him respond to that. You're saying that it's no New Deal.
+Well, no, wait a minute, wait a minute. Let him respond to that. You're saying that it's no New Deal.
 
 [01:43:25] Caller 3 (Mark):  
 Well, it's been out there since 1950.
