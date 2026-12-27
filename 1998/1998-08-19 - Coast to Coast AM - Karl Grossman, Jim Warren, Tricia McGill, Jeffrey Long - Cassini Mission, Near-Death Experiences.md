@@ -1106,22 +1106,34 @@ But not unheard of.
 It's not unheard of. Yeah, I would agree with that. You know, getting back directly to your question, you know, I guess what we're saying with our research is, all the people that describe the being of light are talking about a being of love, a being that loves people, that cares, intense compassion. People that have near-death experiences, the great majority of them find that this is a very life-changing positive event in their life. They lose to a large degree their fear of death. They're much more interested in issues regarding God and their spiritual side. And you know, I think this if this isn't the goal of the major religions, it ought to be.
 
 [01:35:00] Art Bell:  
-But don't they mostly seem to come back? I know I seem to be dwelling on this, and where they might have been involved in a specific religion, they come back, and while they are more spiritual, they tend to drift away from religion. Yes.
+But don't they mostly seem to come back? I know I seem to be dwelling on this, and where they might have been involved in a specific religion, they come back, and while they are more spiritual, they tend to drift away from a specific religion. Yes?
 
 [01:35:20] Jeffrey Long:  
-I don't know that that's a consistent or persistent pattern. What we're seeing.
+I don't know that that's a consistent or persistent pattern of what we're seeing.
 
 [01:35:26] Art Bell:  
-I
+I revert-
 
 [01:35:26] Jeffrey Long:  
-People are certainly more concerned about their spiritual side. All the major religions are, you know, pretty much by definition concerned about the individual spirituality. Sure. I think that has a lot to do with it. Tricia certainly had a lot more experience with near-death experiences with her over two hundred near-death experiences. Exactly, and she I'd be interested in her comments.
+People are certainly more concerned about their spiritual side. All the major religions are, you know, pretty much by definition concerned about the individual spirituality.
+
+[01:35:35] Art Bell:  
+Sure.
+
+[01:35:35] Jeffrey Long:  
+I think that has a lot to do with it. Tricia certainly had a lot more experience with near-death experiences with her over two hundred near-death experiences.
+
+[01:35:43] Art Bell:  
+Exactly, and she-
+
+[01:35:44] Jeffrey Long:  
+And I'd be interested in her comments.
 
 [01:35:45] Art Bell:  
-Right, and we'll get them in a moment. But she did give us one example of the lady who I think converted. She said to a more liberal religion of some sort.
+Right, and we'll get them in a moment. But she did give us one example of the lady who I think converted, she said, to a more liberal religion of some sort.
 
 [01:35:56] Jeffrey Long:  
-Well, she actually remained in the Catholic Church. She started out in the Catholic Church and remained in the Catholic Church, but I think you know across all religions are there's going to be people that are close-minded, that are judgmental, that will hear a person describe a near-death experience and say, "Hey, this is something that is so outside of my personal life experience that this can't be real," and come up with some negative judgment about the near-death experience.
+Well, she actually remained in the Catholic Church. She started out in the Catholic Church and remained in the Catholic Church, but I think you know across all religions, Art, there's going to be people that are close-minded, that are judgmental, that will hear a person describe a near-death experience and say, "Hey, this is something that is so outside of my personal life experience that this can't be real," and come up with some negative judgment about the near-death experience.
 
 [01:36:22] Art Bell:  
 Do you reject the people who came back and said they were in hell?

@@ -764,13 +764,19 @@ Well, before we go to the mediumship, I should tell you about how you translate 
 Actually, that is true of most great discoveries.
 
 [01:22:29] Gary E. Schwartz:  
-It really is true. And so, what happened was, of course, we were praying for accidents, to put it mildly, and we were prepared for them when they happened. So let me share with you another accident, which turned into actually a publishable paper that was just published in the journal called Advances in Mind-Body Medicine. Again, it starts with an accident. Linda's mother, her name is Elayne Russek. She visited us from Florida when we were conducting some of our mediumship research, and she went home, and to her surprise, discovered that this old digital clock that she had in her bedroom had become erratic. It was no longer keeping good time. And she called Linda, and she said, "Do you think it's possible that Henry," that's her husband, "was possibly influencing the clock?" Now, what Linda immediately did, based on our more current research, she said, "Well, gee, why don't we turn this into an experiment and invite, you know, our father's cooperation, collaboration?" You have to remember, Dr. Russek was a scientist; he published more than two hundred papers in the medical literature. Right. So, if anyone was going to practice science, it was quote dead. It's going to be Dr. Russek, particularly since he loved his family.
+It really is true. And so, what happened was, of course, we were praying for accidents, to put it mildly, and we were prepared for them when they happened. So let me share with you another accident, which turned into actually a publishable paper that was just published in the journal called Advances in Mind-Body Medicine. Again, it starts with an accident. Linda's mother, her name is Elayne Russek. She visited us from Florida when we were conducting some of our mediumship research, and she went home, and to her surprise, discovered that this old digital clock that she had in her bedroom had become erratic. It was no longer keeping good time. And she called Linda, and she said, "Do you think it's possible that Henry," that's her husband, "was possibly influencing the clock?" Now, what Linda immediately did, based on our more current research, she said, "Well, gee, why don't we turn this into an experiment and invite, you know, our father's cooperation, collaboration?" You have to remember, Dr. Russek was a scientist. That is, he published more than two hundred papers
+
+[01:23:45] Art Bell:  
+Right.
+
+[01:23:46] Gary E. Schwartz:  
+In the medical literature. So, if anyone was going to practice science who was, quote, "dead," it's going to be Dr. Russek, particularly since he loved his family.
 
 [01:23:54] Art Bell:  
-One inquiry,
+May I make one inquiry?
 
 [01:23:54] Gary E. Schwartz:  
-Sure,
+Sure.
 
 [01:23:55] Art Bell:  
 And that is why would she initially think that the partial failure of a digital clock could be attributed? Why make that jump?

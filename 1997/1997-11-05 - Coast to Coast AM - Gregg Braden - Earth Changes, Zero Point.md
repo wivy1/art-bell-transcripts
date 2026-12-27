@@ -1925,7 +1925,7 @@ Right.
 Gotcha. First-time caller line. You're on the air with Gregg Braden. Good morning.
 
 [02:36:35] Caller 12 (Frank):  
-Yes, Art. This is Frank from Lima.
+Yes, Art. This is Frank from Reno.
 
 [02:36:37] Art Bell:  
 Hello, Frank.
@@ -1949,19 +1949,28 @@ And when there's new species that come into play, I mean, the case in point rece
 I know. What a shock.
 
 [02:37:06] Caller 12 (Frank):  
-Exactly. Well, I'm thinking that the Earth doesn't just revolve around the sun. There's a larger revolution that takes place. And certain Hindu religions talk about the cosmological cycles that take place on a much grander scale, 300,000 years. And I'm thinking that maybe the Earth passes through energy zones or vibratory zones where things just realign, and with what's coming up on May 5th in the year 2000, that maybe what happens is the Earth automatically finds a new equilibrium, a new status point, and that might relate to some of the things he's talking about.
+Exactly. Well, I'm thinking that the Earth doesn't just revolve around the sun. There's a larger revolution that takes place. And certain Hindu religions talk about the cosmological cycles that take place on a much grander scale, 300,000 years. And I'm thinking that maybe the Earth passes through energy zones or vibratory zones where
+
+[02:37:29] Art Bell:  
+Mm-hmm.
+
+[02:37:30] Caller 12 (Frank):  
+things just realign, and with what's coming up on May 5th in the year 2000, that maybe what happens is the Earth automatically finds a new equilibrium, a new status point, and that might relate to some of the things he's talking about.
 
 [02:37:46] Gregg Braden:  
-I believe that's precisely. We haven't talked about the scales that large. It's the that's that cycle is part of everything that we're speaking about tonight, and I believe that the genetic shifts that we're seeing in global human populations documented in the open literature, those are us witnessing what some researchers call the birth of a new species in our presence within a single lifetime to assure that extinction does not occur.
+I believe that's precisely. We haven't talked about the scales that large. That cycle is part of everything that we're speaking about tonight, and I believe that the genetic shifts that we're seeing in global human populations documented in the open literature, those are us witnessing what some researchers call the birth of a new species in our presence within a single lifetime to assure that extinction does not occur.
 
 [02:38:16] Caller 12 (Frank):  
 Well, thank you very much. That's exactly it. It's just something in all the readings that I've been doing. I just sort of felt that energy zones. It's something that we pass through. Whether it be through, I've never believed much in astrology, but they may have something there. We pass through different astrological cycles.
 
+[02:38:32] Gregg Braden:  
+Sure. Certainly.
+
 [02:38:33] Art Bell:  
-Certainly. All right. All right.
+All right.
 
 [02:38:34] Caller 12 (Frank):  
-Thank you.
+All right. Thank you.
 
 [02:38:35] Art Bell:  
 Thank you very much for your call. Gregg, before we run out of time, Awakening to Zero Point and your other book is called
