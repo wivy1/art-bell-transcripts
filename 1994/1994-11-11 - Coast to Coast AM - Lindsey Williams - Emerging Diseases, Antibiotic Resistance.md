@@ -1552,7 +1552,7 @@ Yeah, why don't you give us, caller, give us a specific that you take issue with
 Well, actually, I'm not picking a specific because if you pick up U.S. -
 
 [02:01:27] Art Bell:  
-Well, then then your, your criticism is diminished if you can't give us a specific instance.
+Well, then your, your criticism is diminished if you can't give us a specific instance.
 
 [02:01:33] Caller 16 (Craig):  
 Well, the problem is I haven't heard true specifics from your guest.

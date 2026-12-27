@@ -1934,7 +1934,7 @@ Well, but that may be your perception because you live up there all the time.
 Well, I've been in Alaska for 20 years, but I've only lived in Anchorage for the last four.
 
 [02:20:44] Art Bell:  
-Oh, okay. Well, then then then how do you know what it looked like 20 years ago?
+Oh, okay. Well, then how do you know what it looked like 20 years ago?
 
 [02:20:49] Caller 19 (Ice Man):  
 Well, because I passed through.

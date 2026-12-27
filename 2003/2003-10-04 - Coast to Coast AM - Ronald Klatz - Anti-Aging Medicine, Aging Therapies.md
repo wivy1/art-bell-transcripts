@@ -1909,7 +1909,7 @@ I don't buy that for a second.
 Why? Didn't figure you would. Okay,
 
 [02:24:13] Ronald Klatz:  
-And the reason why I don't is because if that were the case, then people who came up with vaccines for polio were screwing around with God's will, and people who come up with you know any cure for any disease. Okay, God doesn't want us to suffer. I just can't buy that, and if He did, He's you know then then then I'm a sinner, and I think I'm quite the opposite. I'm trying to accomplish God's will by improving the quality and the quantity of life for every man, woman, and child alive today.
+And the reason why I don't is because if that were the case, then people who came up with vaccines for polio were screwing around with God's will, and people who come up with you know any cure for any disease. Okay, God doesn't want us to suffer. I just can't buy that, and if He did, He's you know then I'm a sinner, and I think I'm quite the opposite. I'm trying to accomplish God's will by improving the quality and the quantity of life for every man, woman, and child alive today.
 
 [02:24:43] Art Bell:  
 And so if immortality came to be, that would still be God's will. I mean, you'd still look at it that way.

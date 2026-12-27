@@ -941,7 +941,7 @@ Oh yes, if you had another alternative method, that's what I mean. The central p
 Well, yeah, you get down to the point where, you know, that that fellow was seemed to be saying, if somebody's coming at you with a knife, use a knife. You can't use a gun. That's silly. In a knife fight, I'd much rather have a gun. And I, you know, I think that's reasonable. I mean, the old thing about
 
 [01:19:04] Alexander Jason:  
-No one requires you to go on yourself with a knife to be equal first, and then then defeat him there, and then then he picks up something else, and you have to match him with that. That's
+No one requires you to go on yourself with a knife to be equal first, and then defeat him there, and then he picks up something else, and you have to match him with that. That's
 
 [01:19:11] Art Bell:  
 Yeah. Horrible as a potential court case or civil case may be, it sure beats being under the ground.

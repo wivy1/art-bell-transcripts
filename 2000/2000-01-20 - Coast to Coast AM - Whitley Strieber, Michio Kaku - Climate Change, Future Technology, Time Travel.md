@@ -586,7 +586,7 @@ I don't think so. I think cybersex is going to revolutionize relations between m
 I see, but it would still be a physical, a real physical union. In other words, you wouldn't meet in cyberspace somewhere having a collective experience.
 
 [00:46:35] Michio Kaku:  
-That's right. Then the then your wall screen would then set up a date where you two could then then meet. Okay. So in other words, in the future we'll have magic mirrors, just like on a fairy tale, the Snow White and the Seven Dwarfs, whereby you'll talk to the wall and be able to meet people that you would never have met before, but that the computer could set up for you because your computer knows basically your tastes. 
+That's right. Then the then your wall screen would then set up a date where you two could then meet. Okay. So in other words, in the future we'll have magic mirrors, just like on a fairy tale, the Snow White and the Seven Dwarfs, whereby you'll talk to the wall and be able to meet people that you would never have met before, but that the computer could set up for you because your computer knows basically your tastes. 
 
 Now then the question is, what about real cyber sex that you know some scientists have speculated about? The
 

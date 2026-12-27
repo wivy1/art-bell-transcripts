@@ -2114,7 +2114,7 @@ Well, that's what the congressman that I just had on said.
 Yeah, evidently there's a paper trail though, if they will pursue it.
 
 [02:36:31] Art Bell:  
-Well, if they do, and if the president lied to us about this, then then you've got cover-up, and then you've got a problem.
+Well, if they do, and if the president lied to us about this, then you've got cover-up, and then you've got a problem.
 
 [02:36:42] Caller 20 (Todd):  
 Yeah, this is something I've been wanting to say. That's really damning. I mean, thanks, Republicans. You're doing us a great big favor. Thanks for nothing. If this guy needs to be gotten out, then damn it, get him out. Oh, they just want to weaken President Clinton so they can run against him. What does that say about you know, their self-image?

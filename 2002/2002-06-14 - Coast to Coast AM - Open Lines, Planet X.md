@@ -1325,7 +1325,7 @@ Really? Well, then maybe they just make a big projection in our sky as they got 
 And yeah, they could.
 
 [01:27:17] Art Bell:  
-And if they said thy butt, then then everybody would think it was a religious thing.
+And if they said thy butt, then everybody would think it was a religious thing.
 
 [01:27:21] Caller 19 (Sam):  
 Yeah, that's true. Everybody would.

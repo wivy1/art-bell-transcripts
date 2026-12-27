@@ -1871,7 +1871,7 @@ Is it that is is replacing replacing what was? Well, I think,
 As I explained in my book on The Destruction of the Christian Tradition, that if it if the tradition is destroyed, a certain vacuum is created, and into this we have all kinds of new religions, new age religions, various different groups claiming to be a source of truth,
 
 [01:59:16] Art Bell:  
-But my question wasn't so much what else has sprung up. My question was within the church itself, if it's replaced what was traditional with something else, then then what is it? What is the goal of what they're doing now?
+But my question wasn't so much what else has sprung up. My question was within the church itself, if it's replaced what was traditional with something else, then what is it? What is the goal of what they're doing now?
 
 [01:59:32] Rama P. Coomaraswamy:  
 Well, it's not the Catholic religion, and its goal is, admittedly, to create a one-world religion.

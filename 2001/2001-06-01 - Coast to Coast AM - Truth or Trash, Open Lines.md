@@ -4093,7 +4093,7 @@ Gillian Anderson from The X-Files?
 Oh, yes, of course, yes.
 
 [02:38:44] Caller 84:  
-No, no, you don't, right? And then then I break up with her, right? And then my next girlfriend, right, says the same thing. That's ridiculous. She says she says, "People say I look like Gillian." No, you don't. You don't look anything like her, right?
+No, no, you don't, right? And then I break up with her, right? And then my next girlfriend, right, says the same thing. That's ridiculous. She says she says, "People say I look like Gillian." No, you don't. You don't look anything like her, right?
 
 [02:38:56] Art Bell:  
 Yeah.
@@ -4123,7 +4123,7 @@ In general, yeah. This woman's staring at me. I go, God, what a pervert! Stop st
 You're in a mood.
 
 [02:39:33] Caller 84:  
-Yeah, I'm looking at God, stop. You know, she just she puts her arms cross her arms, just staring at me. I go, I want an ass. And then then she picks up a magazine, right? She holds it on her chest, and she's staring at me. I go, God, this lady's weird, right? So she buys her magazine and leaves, right? And I'm there by myself.
+Yeah, I'm looking at God, stop. You know, she just she puts her arms cross her arms, just staring at me. I go, I want an ass. And then she picks up a magazine, right? She holds it on her chest, and she's staring at me. I go, God, this lady's weird, right? So she buys her magazine and leaves, right? And I'm there by myself.
 
 [02:39:52] Art Bell:  
 Right.

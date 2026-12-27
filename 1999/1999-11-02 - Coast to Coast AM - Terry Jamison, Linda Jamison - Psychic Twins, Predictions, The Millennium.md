@@ -1211,7 +1211,7 @@ Have you ever wondered though whether the information that you're gleaning is no
 We've thought of that. That has occurred to us. One time we conducted an experiment, and Linda followed me all around the kitchen for maybe 20 minutes, and she gave me seven directions telepathically, and I performed every single one of them correctly. So I know I'm a good receiver.
 
 [01:26:45] Art Bell:  
-Well, okay, then then what did you conclude from that?
+Well, okay, then what did you conclude from that?
 
 [01:26:49] Terry Jamison:  
 That well, it was interesting because I couldn't you know I do the same thing when I was following her, so I was the receiver clearly, but I know I really do feel that we we both have we're getting in contact with the same guys with the same information, whatever it is. I really think we have.

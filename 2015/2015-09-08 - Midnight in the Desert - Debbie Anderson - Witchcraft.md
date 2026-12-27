@@ -974,7 +974,7 @@ Yes, yes, I have had.
 Well, let's ask Debbie. Debbie is.
 
 [01:08:04] Caller 4 (Barbara):  
-Well, my question is, let me get to this real quick, and then then you can ask that.
+Well, my question is, let me get to this real quick, and then you can ask that.
 
 [01:08:08] Art Bell:  
 All right, sure.

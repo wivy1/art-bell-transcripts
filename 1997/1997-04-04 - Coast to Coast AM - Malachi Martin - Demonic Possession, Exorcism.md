@@ -776,7 +776,7 @@ And that's fatal.
 That's the beginning of control.
 
 [01:06:42] Malachi Martin:  
-Yes, because then then he has your mind. Then he can attract you, and you haven't got an angelic mind. That's all about it. You've got a human mind with all its limitation. But the possessed person, there's the sudden relaxation, and the face-it's the face, really-changes. Whether the eyes are open or shut, it's this sudden look of total peace, total relaxation, total-it's like sleep, but it isn't. And then you know, and when they open their eyes-if their eyes have been closed-they ask where they are, and they have this extraordinary peace, extraordinary joy, extraordinary happiness, and it's lumin luminous in their eyes, and they want to eat something. They want to drink something.
+Yes, because then he has your mind. Then he can attract you, and you haven't got an angelic mind. That's all about it. You've got a human mind with all its limitation. But the possessed person, there's the sudden relaxation, and the face-it's the face, really-changes. Whether the eyes are open or shut, it's this sudden look of total peace, total relaxation, total-it's like sleep, but it isn't. And then you know, and when they open their eyes-if their eyes have been closed-they ask where they are, and they have this extraordinary peace, extraordinary joy, extraordinary happiness, and it's lumin luminous in their eyes, and they want to eat something. They want to drink something.
 
 [01:07:35] Art Bell:  
 And the symptoms-they're all gone.

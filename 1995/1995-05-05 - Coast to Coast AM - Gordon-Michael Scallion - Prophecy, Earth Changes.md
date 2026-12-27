@@ -1321,7 +1321,7 @@ Every day that goes by, I actually almost say a prayer that says, you know, "I d
 Yes,
 
 [02:05:20] Gordon-Michael Scallion:  
-I say, well, you know, what if I see another piece that could be helpful? And then I find myself continuing on. So I'm in a an inner battle with myself constantly. If it's helpful, then then I'll do it. And if it stops and I no longer see visions, then then it go away. I would I would do that. I would say yes, let it go away.
+I say, well, you know, what if I see another piece that could be helpful? And then I find myself continuing on. So I'm in a an inner battle with myself constantly. If it's helpful, then I'll do it. And if it stops and I no longer see visions, then then it go away. I would I would do that. I would say yes, let it go away.
 
 [02:05:41] Art Bell:  
 All right. West of the Rockies, you're on the air with Gordon-Michael Scallion.

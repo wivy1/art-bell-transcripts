@@ -368,7 +368,7 @@ Well, I kept getting on the conference for quite a while and started talking to 
 I see. And
 
 [00:34:17] John Draper:  
-I'd be listening to them talking all about this phone jargon, and I started picking up on it and understanding what was going on. And then then they said, "Well, we got this other guy from San Jose, John Draper. Are you there?" And said, Yeah, I'm here. And he says, Well, how come you're using your real name?
+I'd be listening to them talking all about this phone jargon, and I started picking up on it and understanding what was going on. And then they said, "Well, we got this other guy from San Jose, John Draper. Are you there?" And said, Yeah, I'm here. And he says, Well, how come you're using your real name?
 
 [00:34:33] Art Bell:  
 Good point. And

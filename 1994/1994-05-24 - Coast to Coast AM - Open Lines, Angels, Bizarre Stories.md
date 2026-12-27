@@ -1565,7 +1565,7 @@ Well, this is what our news said. Now, of course, you can get all kinds of news,
 Yes, I know.
 
 [01:39:43] Caller 19:  
-And if it is so, then then they should be treated and treated immediately.
+And if it is so, then they should be treated and treated immediately.
 
 [01:39:48] Art Bell:  
 Well, I could not agree more. Thank you, and I am going to follow this story closely. I did hear another version of it that U.S. authorities are beginning to conclude that that occurred. And it certainly wouldn't surprise me. Saddam, capable of using a chemical warfare or biological warfare, not only yes, but hell yes. So it is not a surprise to me. We'll find out.

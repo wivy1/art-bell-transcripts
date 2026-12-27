@@ -861,7 +861,7 @@ Right. No, I think you know, and it's an interesting thing in principle in embry
 Yeah, I had my, you know, I did that. I hurt people. Yeah,
 
 [01:15:38] Walter Semkiw:  
-And so then, but then after we reach a certain level of maturity where we don't have to prove ourselves and we don't have to prove to ourselves and others that we're powerful. Then we start trying to understand our place in life, and then then we mellow out and pursue more spiritual endeavors.
+And so then, but then after we reach a certain level of maturity where we don't have to prove ourselves and we don't have to prove to ourselves and others that we're powerful. Then we start trying to understand our place in life, and then we mellow out and pursue more spiritual endeavors.
 
 [01:15:57] Art Bell:  
 That's right. And
@@ -1037,7 +1037,7 @@ If you're Islamic, you'll create an Islamic kind of vision of where you go.
 Okay.
 
 [01:35:01] Walter Semkiw:  
-And then after you get used to where you're at, then then you kind of get have to do some work and learning. And I think everybody goes through a life review where they see what they did in the past lifetime, but I think what happens, and part of this is based on reading people like Rudolf Steiner, that we actually have to see what we did to other people from their point of view.
+And then after you get used to where you're at, then you kind of get have to do some work and learning. And I think everybody goes through a life review where they see what they did in the past lifetime, but I think what happens, and part of this is based on reading people like Rudolf Steiner, that we actually have to see what we did to other people from their point of view.
 
 [01:35:26] Art Bell:  
 I know a past life researcher, Dr. Goldberg. Are you familiar with that name?

@@ -1538,7 +1538,7 @@ Well, no, but you're kind of on the right track. We our surface consciousness we
 Yeah,
 
 [02:01:57] Caller 23:  
-And then then as we go into our subconscious mind, this is on a lot higher level, and we're able to think a lot faster. Therefore, we can dream an hour dream or a daydream in a few seconds or in a few minutes.
+And then as we go into our subconscious mind, this is on a lot higher level, and we're able to think a lot faster. Therefore, we can dream an hour dream or a daydream in a few seconds or in a few minutes.
 
 [02:02:10] Art Bell:  
 Now, there you can't be sure because it may be a lower state, not a higher state.

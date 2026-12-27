@@ -246,7 +246,7 @@ Now the more I hear from Sandy, the creepier. This really is creepy. I mean, can
 Yes, sir.
 
 [00:32:58] Art Bell:  
-And and as soon as you noticed that it was a frozen image, that the eyes weren't looking as your eyes were, then then it suddenly-how quickly did it catch up to you?
+And and as soon as you noticed that it was a frozen image, that the eyes weren't looking as your eyes were, then it suddenly-how quickly did it catch up to you?
 
 [00:33:07] Caller 1 (Sandy):  
 Then the eyes looked up, and
@@ -2766,7 +2766,7 @@ Can tell you, sometimes I can control it, and I can tell you what it feels like 
 We all know what that feels like,
 
 [02:44:43] Caller 30:  
-And that's what it feels like. And then then I'm sitting in front of you, and you're moving your mouth, and you're talking, and you haven't even noticed I've been somewhere else, and I can't tell you where I've been, and I have no idea what you're saying. So it's weird in that respect, but
+And that's what it feels like. And then I'm sitting in front of you, and you're moving your mouth, and you're talking, and you haven't even noticed I've been somewhere else, and I can't tell you where I've been, and I have no idea what you're saying. So it's weird in that respect, but
 
 [02:44:56] Art Bell:  
 Also okay. Well, we'll have to hold it there. But that's a very interesting way to describe it. I'm always looking to try and understand what it really feels like, and getting words that will describe it. And she described the elevator falling. You know that feeling, right? That that just a little change in gravity, and you don't like that. And that's exactly when she says it occurs. A very, very interesting. East of the Rockies, you're on the air, hi.

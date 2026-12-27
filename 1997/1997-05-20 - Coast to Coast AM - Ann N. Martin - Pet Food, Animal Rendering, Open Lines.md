@@ -113,7 +113,7 @@ Well,
 In humans.
 
 [00:09:18] Art Bell:  
-Well, Ann, if that can happen because cows are eating cows, then then what can happen if cats are eating cats, dogs are eating dogs, or even worse yet to contemplate, we are eating, eventually, the byproducts of our own pets.
+Well, Ann, if that can happen because cows are eating cows, then what can happen if cats are eating cats, dogs are eating dogs, or even worse yet to contemplate, we are eating, eventually, the byproducts of our own pets.
 
 [00:09:36] Ann N. Martin:  
 There again, the drugs I know here anyway. They use sodium pentobarbital to euthanize the dogs and cats, and they do use a compound. I believe it's called Fatal Plus to euthanize some larger animals throughout Canada and the U.S. This drug withstands the rendering process, so it is going back into the food.
@@ -3052,7 +3052,7 @@ Well, that doesn't matter. He, we have a mutual friend who came of the need for 
 Excuse me, sir. The person who introduced me to Linda Moulton Howe was Bob Bigelow.
 
 [03:07:04] Caller 35 (Scott):  
-Oh well, then then he was misinformed. He said he's talked to you a couple of times about other people for interviews, maybe. Well,
+Oh well, then he was misinformed. He said he's talked to you a couple of times about other people for interviews, maybe. Well,
 
 [03:07:13] Art Bell:  
 he may have.

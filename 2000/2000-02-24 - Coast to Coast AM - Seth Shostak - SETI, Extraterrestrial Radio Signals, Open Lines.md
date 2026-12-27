@@ -1526,7 +1526,7 @@ Okay.
 And that's you know the distance to the nearest star is on the order of four or five light years. So within 60 light years, there on the order of several thousand stars.
 
 [01:46:01] Art Bell:  
-All right, then then this question, realistically, at 60 light years from Earth right now, would those transmissions be detectable, realistically?
+All right, then this question, realistically, at 60 light years from Earth right now, would those transmissions be detectable, realistically?
 
 [01:46:16] Seth Shostak:  
 Well, you'd have to work at it. I worked this out actually once, what it would take to pick up the carrier wave from the early I Love Lucy broadcast. Right,

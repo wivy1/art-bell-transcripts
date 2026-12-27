@@ -2315,7 +2315,7 @@ Well, and the guys who had the debate earlier, I gave them. I'll bet you, I gave
 Well, yeah, yeah, some of those debates. But I mean, you get someone on that really knows what he's talking about.
 
 [02:30:35] Art Bell:  
-No, no, look, cut them off. What you mean by what you mean by that is when I get somebody who you agree with, then then it seems like I cut him off, right?
+No, no, look, cut them off. What you mean by what you mean by that is when I get somebody who you agree with, then it seems like I cut him off, right?
 
 [02:30:45] Caller 35:  
 Well, tends to be a pattern.

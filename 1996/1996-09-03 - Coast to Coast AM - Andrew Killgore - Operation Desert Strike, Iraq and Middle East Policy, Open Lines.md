@@ -2294,7 +2294,7 @@ Oh, Ed, but that's you know, that's unfair. He doesn't have force in place to ha
 Well, he knew about it three weeks ago. Why didn't he start getting force there?
 
 [02:35:50] Art Bell:  
-Well, because apparently that's not the path that he chose to follow. Moreover, if you think that he really is doing this because he cares about the Kurds, then then you're crazier than I think you are.
+Well, because apparently that's not the path that he chose to follow. Moreover, if you think that he really is doing this because he cares about the Kurds, then you're crazier than I think you are.
 
 [02:36:02] Caller 25 (Ed):  
 You're not picking up on my trail, then.

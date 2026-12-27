@@ -2327,7 +2327,7 @@ So you're saying we're idiots?
 Basically. So far. I mean,
 
 [02:24:15] Art Bell:  
-What happens? So then then I must be a real idiot, and you are too, because here you are helping to modulate more signals to the bad guys. Right now.
+What happens? So then I must be a real idiot, and you are too, because here you are helping to modulate more signals to the bad guys. Right now.
 
 [02:24:23] Caller 21:  
 Well, well, if you listen to what I'm going to say.

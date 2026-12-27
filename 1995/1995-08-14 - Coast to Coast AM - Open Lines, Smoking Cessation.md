@@ -823,7 +823,7 @@ On the comet.
 That's right. And the president would come on and say, "Ladies and gentlemen, there is nothing to worry about. This is not a bad comet. It's going to miss." I mean, it is the one instance I said last week in which you'd want to have President Clinton in the White House, a guy who would tell you anything.
 
 [00:59:00] Caller 13 (Bob):  
-Right. And then then we'd see Hillary dressed up in her leather, having fun with dynamite.
+Right. And then we'd see Hillary dressed up in her leather, having fun with dynamite.
 
 [00:59:07] Art Bell:  
 Yeah.

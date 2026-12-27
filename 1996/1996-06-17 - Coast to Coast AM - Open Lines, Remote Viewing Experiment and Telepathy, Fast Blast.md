@@ -1812,7 +1812,7 @@ Okay, so there wasn't anything. That's Okay, so therefore that would be a contra
 Well, he seemed to have no problem with that.
 
 [01:32:20] Caller 25 (Phil):  
-Yeah. With that theory. Okay, and then then then there's also something in the Bible which has been bugging me for a long time. No quotations, but just God in in the beginning. God said, "Let us form create man in our own image." If you think, who is he talking to, sir?
+Yeah. With that theory. Okay, and then there's also something in the Bible which has been bugging me for a long time. No quotations, but just God in in the beginning. God said, "Let us form create man in our own image." If you think, who is he talking to, sir?
 
 [01:32:41] Art Bell:  
 If you think really hard about it, what he really said was, "Let there be light."

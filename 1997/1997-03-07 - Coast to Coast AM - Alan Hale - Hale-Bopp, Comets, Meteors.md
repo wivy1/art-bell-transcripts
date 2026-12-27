@@ -1345,7 +1345,7 @@ Okay. It's of course I had to capitalize on this thing like anyone should, and
 Nothing wrong with that.
 
 [01:33:32] Alan Hale:  
-Yeah. The title was very deliberate. I wanted this to be a comet for everyone to enjoy, and it's I it's written in layman's language. Before this ever got to the publisher, I ran this the manuscript by my next door neighbor, by my mother, so they could say I don't understand that. I rewrite that. So I did, and it went through all that, and then then it finally went to the publishers. And there's basically five sections. The first one is about comets in general. What do we know about comets? What have we learned about them for the past few centuries? Second section is how was Hale-Bopp discovered, and what were the early signs that this was an unusual object, and so on. The second the next section is where do I look? How do I look? When do I look? And so on.
+Yeah. The title was very deliberate. I wanted this to be a comet for everyone to enjoy, and it's I it's written in layman's language. Before this ever got to the publisher, I ran this the manuscript by my next door neighbor, by my mother, so they could say I don't understand that. I rewrite that. So I did, and it went through all that, and then it finally went to the publishers. And there's basically five sections. The first one is about comets in general. What do we know about comets? What have we learned about them for the past few centuries? Second section is how was Hale-Bopp discovered, and what were the early signs that this was an unusual object, and so on. The second the next section is where do I look? How do I look? When do I look? And so on.
 
 [01:34:22] Art Bell:  
 Sure.

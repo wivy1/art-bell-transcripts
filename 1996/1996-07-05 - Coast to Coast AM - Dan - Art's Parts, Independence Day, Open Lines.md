@@ -835,7 +835,7 @@ Okay, I think the advice that you had given me was to go public, and I think the
 Yeah, so do I.
 
 [01:10:25] Dan:  
-I want to make sure that some information that I've sent out is in other people's hands, and once it is, then then I my concerns drop off considerably.
+I want to make sure that some information that I've sent out is in other people's hands, and once it is, then I my concerns drop off considerably.
 
 [01:10:35] Art Bell:  
 Well, what I did with the materials that I got is they are geographically scattered around the country in the hands of science people, and so forth and so on, in such a diverse, wide manner that it would be it's now too late for them to get control of this.

@@ -1715,7 +1715,7 @@ Oh, you're kidding! You had to make your own card. Yes, so you're a card-carryin
 All right, well. About a week ago, when NATO, or more correctly,
 
 [02:34:51] Art Bell:  
-Wait, wait, I have one other question, and then then we'll get to that.
+Wait, wait, I have one other question, and then we'll get to that.
 
 [02:34:54] Caller 23:  
 Okay.

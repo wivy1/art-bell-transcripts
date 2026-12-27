@@ -578,7 +578,7 @@ Mm-hmm. Ah, some of them are really troubling. I agree with Barbara that the voi
 Well, it's theory. You know, there's no, there's, there's no sure answer on many of the questions that we get.
 
 [00:48:58] Art Bell:  
-But if the answer to that question is yes, then then the old you know die early and leave a pretty body thing sounds good, huh?
+But if the answer to that question is yes, then the old you know die early and leave a pretty body thing sounds good, huh?
 
 [00:49:05] Barbara McBeath:  
 Well, there are cases that have been documented where a person who has died has been witnessed by several different people in different stages of that person's life. And I don't know if you can if a ghost can appear, you know, a way that they want you to see them. You know, I just I don't know. That may well be the case. I've thought that myself.

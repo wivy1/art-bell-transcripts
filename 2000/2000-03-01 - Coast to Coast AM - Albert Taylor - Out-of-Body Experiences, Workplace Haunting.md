@@ -527,7 +527,7 @@ No, I mean even when he quits, the guy. If it's a ghost, it's just going to foll
 Yeah, but ghosts have been known to not follow. In other words, to remain in the abode that they are stalking and haunting.
 
 [00:38:45] Caller 3:  
-Well, like I said, he'll find another one. Well, if he's lucky, he's you know he'll wait a while and then then find one, but it always happens.
+Well, like I said, he'll find another one. Well, if he's lucky, he's you know he'll wait a while and then find one, but it always happens.
 
 [00:38:54] Art Bell:  
 Now, if everything that happened to him had happened to you, and you were in there with those big machines, what would you do?

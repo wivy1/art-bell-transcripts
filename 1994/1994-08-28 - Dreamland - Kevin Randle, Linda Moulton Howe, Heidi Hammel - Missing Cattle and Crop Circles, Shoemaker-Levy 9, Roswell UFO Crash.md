@@ -1578,7 +1578,7 @@ I have my first question is, "Prove it that that going that those those events a
 But if one lands there tomorrow, they no longer have that cushion. Isn't it better for me to continue on with my investigation and provide that cushion rather than leaving it in the hands of somebody else that may change everything tomorrow and may cause a disaster for our civilization?
 
 [01:53:14] Art Bell:  
-Okay, so in other words, you would question the studies that would show that disruption. Let me then try it one more way, and then then I'll give up and we'll go on with calls. Okay, Mr. Randle, you have the smoking gun, but we're here to tell you that if you if you go anywhere with it, if you talk to the media, if you keep going the way you're going, you are going to end up in the desert, not to ever be heard from again.
+Okay, so in other words, you would question the studies that would show that disruption. Let me then try it one more way, and then I'll give up and we'll go on with calls. Okay, Mr. Randle, you have the smoking gun, but we're here to tell you that if you if you go anywhere with it, if you talk to the media, if you keep going the way you're going, you are going to end up in the desert, not to ever be heard from again.
 
 [01:53:43] Kevin Randle:  
 I think you've now convinced me.
