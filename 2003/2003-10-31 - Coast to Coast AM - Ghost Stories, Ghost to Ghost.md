@@ -1534,7 +1534,19 @@ Well, I was cutting my teeth on the night shift there one night on the second fl
 George?
 
 [01:29:30] Caller 14 (Bill):  
-Says George. I said, yeah, George. He used to be a resident here. He was wheelchair-bound, and he wiled away his hours going up and down the elevator all day until his bedtime, and when he died, that elevator just started doing that. Usually he does it in the wee hours of the morning. Oh yeah, right, okay. I've been- yeah, I've heard this before. Well, day after day, I just kept the mental tally. Around 1 a.m. in the morning that elevator started kicking in and I would go in there and I check the switches because I'm a geek like you, being a ham. Yep. I want to see what's going on here.
+Says George. I said, yeah, George. He used to be a resident here. He was wheelchair-bound, and he wiled away his hours going up and down the elevator all day until his bedtime, and when he died, that elevator just started doing that. Usually he does it in the wee hours of the morning. Oh yeah, right, okay. I've been- yeah, I've heard this before. Well, day after day, I just kept the mental tally. Around 1 a.m. in the morning,
+
+[01:29:57] Art Bell:  
+Uh-huh.
+
+[01:29:58] Caller 14 (Bill):  
+That elevator started kicking in and I would go in there and I check the switches because I'm a geek like you, being a ham.
+
+[01:30:03] Art Bell:  
+Yep.
+
+[01:30:03] Caller 14 (Bill):  
+I want to see what's going on here.
 
 [01:30:05] Art Bell:  
 Sure.

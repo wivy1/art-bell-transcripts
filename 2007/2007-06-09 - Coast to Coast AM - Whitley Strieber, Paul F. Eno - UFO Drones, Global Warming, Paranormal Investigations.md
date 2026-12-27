@@ -203,10 +203,10 @@ Right?
 Could have possibly we imagined. Now, here's why. There are two reasons. One is certain, and one is very weird. The certain one is this: added to the emissions that are coming from the United States and Europe, which are the developed world, and Japan, which are the largest in terms of emissions, greenhouse gas emissions, the largest emitters. Suddenly and unexpectedly to everyone 5 years ago, India and China are adding massive increases with absolutely no pollution controls whatsoever of any significance in either country. China is putting online a new coal-fired power plant every week, once a week, a new coal-fired power plant with absolutely no pollution controls at all opens in China, and this is what is causing this, it causing the tipping point to come back in time right into our faces. But there's something else going on. If you analyze Mars and the Martian polar caps, you find that they are declining too. The sun is playing some kind of a role in this that we absolutely don't understand.
 
 [00:27:31] Art Bell:  
-Well, I asked a couple of very well-credentialed climatologists about that over the last few weeks, and they say yes, it's true about Mars, but no, it's not part of what's happening here. Now, I don't know how they can come to that conclusion.
+Well, I asked a couple of very well-credentialed climatologists about that over the last few weeks, and they say yes, it's true about Mars, but no, it's not part of what's happening here. Now, I don't know how they can come to that conclusion, but-
 
 [00:27:47] Whitley Strieber:  
-They can come to that conclusion. In fact, what they what you were hearing was politics, not science. Politics says environmental fears. The politics of environment of the environmental movement fear that if people think the sun's doing it, they'll quit trying to do anything about it. So somehow the sun is doing it to Mars, but not to the Earth. Uh huh. I don't think so.
+They can't come to that conclusion. In fact, what they're- what you were hearing was politics, not science. Politics says environmental fears. The politics of environment of the environmental movement fear that if people think the sun's doing it, they'll quit trying to do anything about it. So somehow the sun is doing it to Mars, but not to the Earth. Uh huh. I don't think so.
 
 [00:28:12] Art Bell:  
 Well, that would be my reaction too, Whitley. I'm just sort of passing on what they said, and they were pro global warming folks. I mean,

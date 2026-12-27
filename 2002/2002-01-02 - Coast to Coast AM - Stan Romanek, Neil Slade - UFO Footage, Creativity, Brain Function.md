@@ -1286,16 +1286,22 @@ Yes, the hemispherectomy is a now a regularly performed operation used to contro
 Or in other words, bad part of the brain, no problem, cut it out.
 
 [01:12:13] Neil Slade:  
-Cut it out. Yep. Well, it prevents the epilepsy is kind of like a discharge of current back and forth between the hemispheres, uncontrolled, and by removing the one hemisphere, it stops this back and forth ping pong.
+Cut it out.
+
+[01:12:14] Art Bell:  
+Yep.
+
+[01:12:15] Neil Slade:  
+Well, it prevents the epilepsy is kind of like a discharge of current back and forth between the hemispheres, uncontrolled, and by removing the one hemisphere, it stops this back and forth ping pong.
 
 [01:12:27] Art Bell:  
 Right.
 
 [01:12:28] Neil Slade:  
-So it cures it. So that's one.
+So it cures it. So that's one way.
 
 [01:12:29] Art Bell:  
-We understand so damn little about our brains.
+So we understand so damn little about our brains.
 
 [01:12:32] Neil Slade:  
 Well, I mean, you know, there have been cases where people suffer from the filling of fluid inside the brain that the acidic cerebral spinal fluid actually eats away until there's nothing left of the cortex but a one-sixth of an inch layer on the inside of the skull, and if you could literally shine a flashlight through people's heads,

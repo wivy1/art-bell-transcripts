@@ -3042,7 +3042,13 @@ Not sure of the station, but I had to think about this one. This is a good one.
 That would be KOGO 600 on the dial.
 
 [02:31:02] Caller 53:  
-That's it. Mm-hmm. This one puzzled me, but I did come up with something I think that could have been provided that would give mankind a greater understanding of a whole lot.
+That's it.
+
+[02:31:03] Art Bell:  
+Mm-hmm.
+
+[02:31:04] Caller 53:  
+This one puzzled me, but I did come up with something I think that could have been provided that would give mankind a greater understanding of a whole lot.
 
 [02:31:11] Art Bell:  
 Yes, sir.

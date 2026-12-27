@@ -1534,7 +1534,19 @@ Well, yeah, but there's no, there's no. You're not cranking out crank or methamp
 Yeah, but if they had, for instance, if they found like it was a drug lab, they could seize my property.
 
 [01:38:13] Art Bell:  
-So it was their way of telling you, listen, brother, stay away. Let us do what we're doing, or you know, we might find a drug lab here, and then it wouldn't be your property anymore, and you might even be in jail.
+So it was their way of telling you,
+
+[01:38:15] Mel Waters:  
+Yeah.
+
+[01:38:16] Art Bell:  
+Listen, brother, stay away. Let us do what we're doing, or you know, we might find a drug lab here,
+
+[01:38:21] Mel Waters:  
+Exactly.
+
+[01:38:21] Art Bell:  
+And then it wouldn't be your property anymore, and you might even be in jail.
 
 [01:38:23] Mel Waters:  
 Mm-hmm. Mm-hmm. Yeah. So they're clearly letting me know, and my feeling was that they were in control.

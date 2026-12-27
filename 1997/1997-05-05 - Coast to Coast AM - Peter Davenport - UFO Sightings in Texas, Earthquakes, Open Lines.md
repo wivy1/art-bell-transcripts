@@ -116,7 +116,13 @@ Right.
 And he thinks that he saw it too.
 
 [00:13:21] Art Bell:  
-All right. Well, I appreciate the report. There's another one for you, Peter. Mm-hmm. so something happened. Something certainly happened in Texas, didn't it?
+All right. Well, I appreciate the report. There's another one for you, Peter.
+
+[00:13:26] Peter Davenport:  
+Mm-hmm.
+
+[00:13:27] Art Bell:  
+So something happened. Something certainly happened in Texas, didn't it?
 
 [00:13:31] Peter Davenport:  
 Yeah, it sure did. This is not only reminiscent of the sighting over Arizona. That was on the 13th of March, a Thursday night. I'll never forget that night, Art. It's probably the most dramatic night of calls I've taken since I've become the director of the UFO Reporting Center here in Seattle. It was just one call right after the other, nose to tail, nose to tail.
@@ -3045,10 +3051,16 @@ You mean alive? You're wanting to ask if he's—I don't know.
 Huh.
 
 [02:34:48] Art Bell:  
-I have not been able to contact Madman. I'm thinking the worst. Hoping for the best.
+I have not been able to contact Madman. I'm thinking the worst.
 
 [02:34:53] Caller 49 (Ziggy):  
-Uh-huh. Uh-huh. If you do find out, can you email me or something?
+Uh-huh.
+
+[02:34:54] Art Bell:  
+And hoping for the best.
+
+[02:34:56] Caller 49 (Ziggy):  
+Uh-huh. If you do find out, can you email me or something?
 
 [02:35:00] Art Bell:  
 Well, if I find out, I'll either have him on the air,

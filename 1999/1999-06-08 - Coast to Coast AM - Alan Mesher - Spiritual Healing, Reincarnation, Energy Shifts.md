@@ -2581,10 +2581,10 @@ It's phenomenal.
 I know.
 
 [03:30:05] Caller 22 (Anne):  
-And he said that some people got more- a little more psychic stuff when they learned to do this. I've had things happen today that I knew ahead of time.
+And he said that some people got more- a little more psychic stuff when they learned to do this. I've had things happen today that I knew ahead of time. I knew my son-
 
 [03:30:14] Art Bell:  
-Premonitions.
+Premonitions. Mm.
 
 [03:30:15] Caller 22 (Anne):  
 Mm-hmm. Mm-hmm. I knew my son was going to call. He did within five minutes. When I went outside to walk my dog at 3 o'clock this morning, I felt like something was out there, but it wasn't dangerous. And there was like six police cars up the street. I think they had caught a drunk or something, but they were walking all over the neighborhood with flashlights. So one of them must have run. But it's really weird.

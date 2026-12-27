@@ -2030,13 +2030,13 @@ Yeah. With your feelings, visions, just whatever you get, go with it, and it nev
 It is so close to what it seems like remote viewers do.
 
 [02:05:28] James Van Praagh:  
-Very similar. Well, of course, it's very, very similar.
+Very similar. Well, of course, it's very, very similar. Sure.
 
 [02:05:31] Art Bell:  
-Sure. So you all are really working in the same realm. Is that way?
+So you all are really working in the same realm. Is that-
 
 [02:05:38] James Van Praagh:  
-Yeah. Yeah. Consciousness realm. Mm-hmm. Expansion of the consciousness.
+Way. Yeah. Yeah. Consciousness realm. Mm-hmm. Expansion of the consciousness. Sure.
 
 [02:05:42] Art Bell:  
 Do people like yourselves ever get together with people like, for example, remote viewers? It would seem there would be a valuable exchange of ideas and concepts in doing so.
@@ -2693,13 +2693,25 @@ And it could be past life memory. See, the soul has a memory built into it, and 
 A soul with cache.
 
 [02:40:24] James Van Praagh:  
-A soul of memory. Yep. Cache memory. That's right.
+A soul of memory. Yep.
+
+[02:40:26] Art Bell:  
+Yeah.
+
+[02:40:27] James Van Praagh:  
+Cache memory. That's right.
 
 [02:40:28] Art Bell:  
 Wildcard line. You're on the air with James Van Praagh. Hello.
 
 [02:40:32] Caller 11:  
-Good morning. Welcome back, Art. I've been listening to you for about five years, and it's good to hear you back.
+Good morning.
+
+[02:40:33] James Van Praagh:  
+Morning.
+
+[02:40:33] Caller 11:  
+Welcome back, Art. I've been listening to you for about five years, and it's good to hear you back.
 
 [02:40:37] Art Bell:  
 Well, thank you very much. It's great to be sitting here.
