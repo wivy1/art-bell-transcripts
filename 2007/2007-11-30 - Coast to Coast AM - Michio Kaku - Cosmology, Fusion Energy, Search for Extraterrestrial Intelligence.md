@@ -737,16 +737,28 @@ Some conservatives probably almost ready to suggest it on our southern border ri
 Yeah, in fact, it could go the other way. The irony is, as reported in the report by the Global Business Network, we may be going to Canada, and the Canadians may be saying, "Oh, these illegal aliens from America, and these illegal aliens from Chicago. We should send them back to Chicago."
 
 [01:14:26] Art Bell:  
-Well, I guess if global warming continues as it is forecast to, then Canada would be the new farm belt. It would
+Well, I guess if global warming continues as it is forecast to, then Canada would be the new farm belt. It would-
 
 [01:14:35] Michio Kaku:  
-Be. It would move north. South. If you want to know what the weather is going to be like in the coming decades, look south. Okay, so the Canadians are probably looking at us and saying, "Gee, what a mild climate the Americans have for now," and thinking about the climate we're going to have in the future.
+It could be.
+
+[01:14:35] Art Bell:  
+It would move north.
+
+[01:14:35] Michio Kaku:  
+You know, they say look south. If you want to know what the weather is going to be like in the coming decades, look south. Okay, so the Canadians are probably looking at us and saying, "Gee, what a mild climate the Americans have for now," and thinking about the climate we're going to have in the future.
 
 [01:14:50] Art Bell:  
 Yes, well, that is a fairly. I mean, if we're talking about nation states using nuclear weapons to preserve their borders, and we're talking about nations that are basically right now friends. How are we ever going to make it to the next bubble?
 
 [01:15:09] Michio Kaku:  
-Yeah, it really gives you pause. I mean, when you consider that you know dikes will be have to be placed around Manhattan, where I'm standing right now, we may have to have dikes around Manhattan so that Wall Street is not inundated as sea levels start to rise.
+Yeah, it really gives you pause.
+
+[01:15:11] Art Bell:  
+Yes, it does.
+
+[01:15:11] Michio Kaku:  
+I mean, when you consider that you know dikes will be have to be placed around Manhattan, where I'm standing right now, we may have to have dikes around Manhattan so that Wall Street is not inundated as sea levels start to rise.
 
 [01:15:23] Art Bell:  
 Is there any possibility in your mind, Professor, that as in the movie The Day After Tomorrow, it wouldn't happen in the span of two hours, but a whole lot faster, much faster than we imagine? In other words, there could be a kind of a trigger effect that begins to occur as the melting continues, and it could be sudden, relatively sudden.

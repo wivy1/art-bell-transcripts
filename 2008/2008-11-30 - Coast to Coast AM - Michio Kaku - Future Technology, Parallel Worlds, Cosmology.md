@@ -836,22 +836,28 @@ I'm not sure. I guess Davy Crockett was popular in the '50s, and there's even a 
 Oh, sure,
 
 [01:58:29] Michio Kaku:  
-Much greater than the firecracker that was detonated as an atomic bomb, and that's what Ted Taylor drove Ted Taylor to quit. So you're
+Much greater than the firecracker that was detonated as an atomic bomb, and that's what Ted Taylor drove Ted Taylor to quit.
 
 [01:58:38] Art Bell:  
-Saying that a hydrogen bomb could be made that small as well?
+So you're saying that a hydrogen bomb could be made that small as well?
 
 [01:58:43] Michio Kaku:  
-Well, that's where he was headed. He said the original, the first hydrogen bomb was the size of like a railroad car. They were huge devices. They couldn't even be put in the bomb bay of a of an aircraft. They had to be put by ship. So the early hydrogen bombs were ship detonated. Now they can be almost suitcase size. That's where he saw it going, and that's why he decided to quit.
+Well, that's where he was headed. He said the original, the first hydrogen bomb was the size of like a railroad car. They were huge devices. They couldn't even be put in the bomb bay of an aircraft.
+
+[01:58:54] Art Bell:  
+Mm.
+
+[01:58:55] Michio Kaku:  
+They had to be put by ship. So the early hydrogen bombs were ship detonated. Now they can be almost suitcase size. That's where he saw it going, and that's why he decided to quit.
 
 [01:59:06] Art Bell:  
 Wow, that's just incredible to even think about. So, as far as you know, it never got to that point.
 
 [01:59:14] Michio Kaku:  
-As far as I know, it didn't get to that point. Atomic bombs can be suitcase size, but to my knowledge, hydrogen bombs are multi-stage devices. Not
+As far as I know, it didn't get to that point. Atomic bombs can be suitcase size, but to my knowledge, hydrogen bombs are multi-stage devices.
 
 [01:59:21] Art Bell:  
-Yet. All right, we'll be right back. Stay right there. Just like a big layer cake, celebrating mankind's last day. A hydrogen bomb that's virtually unlimited-you simply keep adding layers. I had no idea. I knew a few things about these bombs, but I had no idea that a hydrogen bomb was virtually unlimited. That simply adding layers would eventually reach the point where it cracked the Earth, and so knowing that, and knowing they could be made to be small, one of the scientists mentioned a little while ago quit just up and quit because, well, he could see where it would end up. We'll be right back. Once again, Doctor Michio Kaku and Doctor Kaku, we're going to go to the phones. I think I've gained control over my lobotomized cockroach software that allows me to bring callers on and off. So we'll give it a try. If you're ready,
+Not yet. All right, we'll be right back. Stay right there. Just like a big layer cake, celebrating mankind's last day. A hydrogen bomb that's virtually unlimited-you simply keep adding layers. I had no idea. I knew a few things about these bombs, but I had no idea that a hydrogen bomb was virtually unlimited. That simply adding layers would eventually reach the point where it cracked the Earth, and so knowing that, and knowing they could be made to be small, one of the scientists mentioned a little while ago quit just up and quit because, well, he could see where it would end up. We'll be right back. Once again, Doctor Michio Kaku and Doctor Kaku, we're going to go to the phones. I think I've gained control over my lobotomized cockroach software that allows me to bring callers on and off. So we'll give it a try. If you're ready,
 
 [02:00:18] Michio Kaku:  
 Mm-hmm.

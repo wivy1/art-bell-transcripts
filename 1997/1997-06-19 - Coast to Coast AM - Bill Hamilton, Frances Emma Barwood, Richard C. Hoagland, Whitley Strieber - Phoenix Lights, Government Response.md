@@ -1070,22 +1070,46 @@ Yeah, get ready to drop your teeth.
 Yeah, drop your teeth.
 
 [01:44:02] Whitley Strieber:  
-Anyway, it could- it can be read as an attempt on the part of a trapped government to squeeze what information it can out. It can also be read as an attempt on the part of a government which has mishandled something very important quite badly to keep things to keep a cap on things. The point is that there's lots of different ways of looking at every one of these issues, and it's important not to close the door because so much of this is in question. Like for example, we don't actually have any idea what a UFO is. We all assume they must be alien spacecraft, but who knows? We actually don't know at all. That's right. We don't know if what the close encounter experience is, or even if the two things are related. We're really in the dark about all of this, and it's another reason, by the way, why if this does represent some sort of misshapen official attempt to handle the whole thing, it shows that we have no idea how to handle something like this. I mean, I'm referring to the sudden explosion of interest months after the events and the ridiculous posturing by the governor, and on and on. And it seems like a display of extraordinary incompetence to suddenly have what is, after all, old news appear on the TV to the point where friends who are unconnected with this were calling me all day and saying, talking about the sightings that happened in Phoenix yesterday.
+Anyway, it could- it can be read as an attempt on the part of a trapped government to squeeze what information it can out. It can also be read as an attempt on the part of a government which has mishandled something very important quite badly to keep things to keep a cap on things. The point is that there's lots of different ways of looking at every one of these issues, and it's important not to close the door because so much of this is in question. Like for example, we don't actually have any idea what a UFO is. We all assume they must be alien spacecraft, but who knows? We actually don't know at all.
+
+[01:44:52] Art Bell:  
+That's right.
+
+[01:44:54] Whitley Strieber:  
+We don't know if what the close encounter experience is, or even if the two things are related. We're really in the dark about all of this, and it's another reason, by the way, why if this does represent some sort of misshapen official attempt to handle the whole thing, it shows that we have no idea how to handle something like this. I mean, I'm referring to the sudden explosion of interest months after the events and the ridiculous posturing by the governor, and on and on. And it seems like a display of extraordinary incompetence to suddenly have what is, after all, old news appear on the TV to the point where friends who are unconnected with this were calling me all day and saying, talking about the sightings that happened in Phoenix yesterday.
 
 [01:45:51] Art Bell:  
 I know, I know, it's impossible. I consider it to be impossible. I mean, I thought all day about it, and you could take the position that well, the USA Today ran a story and everybody else came along. Well, the USA Today is a good newspaper, but it doesn't really push network agendas the way, say, the Post does, Washington Post, or the New York Times.
 
 [01:46:12] Whitley Strieber:  
-Well, look at the way it works. I mean, if you look back in the past six months or so, at the general tenor of coverage, the networks don't generally pick up on USA Today at all. It's soft. It's a soft news kind of thing. It's
+Well, look at the way it works. I mean, if you look back in the past six months or so, at the general tenor of coverage, the networks don't generally pick up on USA Today at all. It's soft. It's a soft news-
+
+[01:46:29] Art Bell:  
+Sure.
+
+[01:46:29] Whitley Strieber:  
+Kind of thing.
 
 [01:46:30] Art Bell:  
-A good newspaper. I'm not running it down. I'm just saying it doesn't set agendas the way the Post does.
+It's a good newspaper. I'm not running it down. I'm just saying it doesn't set agendas the way the Post does.
 
 [01:46:35] Whitley Strieber:  
-But also, so a three-month-old story is not news.
+But also-
+
+[01:46:36] Art Bell:  
+So-
+
+[01:46:36] Whitley Strieber:  
+A three-month-old story is not news.
 
 [01:46:39] Art Bell:  
-It's not news, except that it is suddenly and yeah. So I am convinced, and again, when you begin sort of ruminating about the implications of this kind of managed news, ah, it's again almost enough to reduce you to tears because we're supposed to have a free, open press.
+It's not news, except that it is suddenly and-
+
+[01:46:43] Whitley Strieber:  
+Yeah.
+
+[01:46:44] Art Bell:  
+So I am convinced, and again, when you begin sort of ruminating about the implications of this kind of managed news, ah, it's again almost enough to reduce you to tears because we're supposed to have a free, open press.
 
 [01:47:03] Whitley Strieber:  
 Well, that yeah, it suggests orchestration by powers that are able to supersede that freedom quite clearly.
