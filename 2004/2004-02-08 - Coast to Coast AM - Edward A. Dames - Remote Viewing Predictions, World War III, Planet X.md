@@ -176,13 +176,25 @@ Hi. When you were talking about telepathy in the birds, it brought up your May 1
 Well, he is a father of remote viewing. Is also said to be by remote viewers the most talented natural psychic in the world.
 
 [00:26:13] Caller 4 (Blair):  
-Hey, well, listen. Then correct me if I'm wrong. He and his mentor, I think, Doctor Hal Puthoff, were disengaged from the government remote viewing projects when I guess the fear of the telepathic nature of such an operation became sort of apparent.
+Hey, well, listen. Then correct me if I'm wrong. He and his mentor, I think, Doctor Hal Puthoff, were disengaged from the government remote viewing projects when I guess the fear of the telepathic nature of such an operation became sort of apparent, you know?
 
-[00:26:26] Art Bell:  
-You know, I think it was the fear of remote influencing. That's my belief. You know what that is, right? Well, in other words, if you can remote view something, then perhaps you can take your mind and that power and use it to affect the thinking of another person. Now, imagine how much that'd scare the hell out of anybody that somebody might reach into your mind and virtually direct how you think.
+[00:26:27] Art Bell:  
+I think it was the fear of remote influencing.
+
+[00:26:32] Caller 4 (Blair):  
+Ah.
+
+[00:26:32] Art Bell:  
+That's my belief. You know what that is, right?
+
+[00:26:35] Caller 4 (Blair):  
+Well, I-
+
+[00:26:36] Art Bell:  
+In other words, if you can remote view something, then perhaps you can take your mind and that power and use it to affect the thinking of another person. Now, imagine how much that'd scare the hell out of anybody that somebody might reach into your mind and virtually direct how you think.
 
 [00:26:54] Caller 4 (Blair):  
-Ah, but that's fear versus love. And if you were in a love state, you know, I guess we are sort of like our bodies or and minds are like a life support system, and they have these software programs, you know, mental software programs, you know, either you know the radio, TV, the whatever. And I sort of looked at it as sort of a threat to the status quo that wants to have secrecy just to keep themselves in power, just as simple as that.
+Ah, but that's fear versus love. And if you were in a love state, you know, I guess we are sort of like our bodies and minds are like a life support system, and they have these software programs, you know, mental software programs, you know, either you know the radio, TV, the whatever. And I sort of looked at it as sort of a threat to the status quo that wants to have secrecy just to keep themselves in power, just as simple as that.
 
 [00:27:19] Art Bell:  
 Well, that's because that's exactly what they do. The government trades, its stock-in-trade is secrecy, my friend.
@@ -203,10 +215,16 @@ Yes.
 And so we got a situation where a lot of incoherency is sort of manifested. I mean, you just look at the local news. I mean, everything is fear, and it's about be afraid of this and be afraid of that, and so nobody's really coherently focusing on anything positive.
 
 [00:27:58] Art Bell:  
-Well, that's exactly correct, and it's a great worry of mine. I am a really firm believer in this whole mass consciousness thing, and one of my biggest concerns is whether the possibility may exist that focusing on the negative will, in fact, precipitate the negative, and that it's all a self-fulfilling prophecy. You can't rule it out.
+Well, that's exactly correct, and it's a great worry of mine. I am a really firm believer in this whole mass consciousness thing, and one of my biggest concerns is whether the possibility may exist that focusing on the negative will, in fact, precipitate the negative, and that it's all a self-fulfilling prophecy.
+
+[00:28:22] Caller 4 (Blair):  
+Ah, so-
+
+[00:28:22] Art Bell:  
+You can't rule it out, you know?
 
 [00:28:24] Caller 4 (Blair):  
-You know, that's true. I guess so. It really comes down to the individuals. I guess if we get a critical mass, as Buckminster Fuller said, "Of individuals first, you know."
+That's true. I guess so. It really comes down to the individuals. I guess if we get a critical mass, as Buckminster Fuller said, of individuals first, you know-
 
 [00:28:32] Art Bell:  
 That's right.
@@ -872,13 +890,13 @@ Right, the party will be over for most of the rest of us, but you may still be u
 Yes.
 
 [01:12:36] Edward A. Dames:  
-They're not coincident necessarily, but they're so intertwined. It makes me suspicious.
+They're not coincident necessarily, but they're so intertwined. It makes me suspicious. It's like-
 
 [01:12:43] Art Bell:  
-Well, that's interesting. That another world war would be intertwined. You would think that with a global event of that magnitude, it would. I mean, we're already on the eve of destruction in one way. If something that big were to begin, what then would precipitate the beginning of the war? Any thoughts on that?
+Well, that's interesting that another world war would be intertwined. You would think that with a global event of that magnitude, it would. I mean, we're already on the eve of destruction in one way. If something that big were to begin, what then would precipitate the beginning of the war? Any thoughts on that, or-
 
 [01:13:02] Edward A. Dames:  
-It's still the North Korean event. A North Korean the North Korean use of a nuclear weapon will be the precursor for World War III. But World War III won't be allowed to happen all the way because it will be overcome by another event. And that other event does appear to be, for all intents and purposes, I am loath to use this on the air, but I have to do it. This planet called Nibiru.
+It's still that North Korean event. The North Korean use of a nuclear weapon will be the precursor for World War III. But World War III won't be allowed to happen all the way because it will be overcome by another event. And that other event does appear to be, for all intents and purposes, I am loath to use this on the air, but I have to do it. This planet called Nibiru.
 
 [01:13:27] Art Bell:  
 Yes.
@@ -1130,10 +1148,16 @@ All over the place. That's the way it's going to be. Worse than Mad Max.
 Worse than Mad Max.
 
 [01:34:13] Edward A. Dames:  
-Yeah.
+Yeah. Mm-hmm.
 
 [01:34:17] Art Bell:  
-So that's back to the law of survival, right?
+So that's back to-
+
+[01:34:21] Edward A. Dames:  
+Back to the snarling-
+
+[01:34:21] Art Bell:  
+The law of survival, right?
 
 [01:34:23] Edward A. Dames:  
 That's right. Uh huh. Exactly that. And you know, it's like kill, and then the f word, and die. Those three things. That's what everybody sees as an expert remote viewer. Kill, f word, die.
@@ -1145,7 +1169,7 @@ Yeah.
 All the time.
 
 [01:34:42] Art Bell:  
-Wow. Well, I know that you've got what you've got yourself a cave over there somewhere, don't you?
+Wow. Well, I know that you've got what? You've got yourself a cave over there somewhere, don't you?
 
 [01:34:52] Edward A. Dames:  
 I've accessed all kinds of things if I want them, but you know, I have loved ones on the mainland, and you know who wants to be alive and watch those people check out. I think I'd rather go out in style.
@@ -1226,22 +1250,28 @@ Yeah, it can work if it's done the right way. Yes, it can work. But that's not t
 Yeah, I know the party line.
 
 [01:39:04] Edward A. Dames:  
-Yeah, yeah, and also it was scary to members of the Congressional Intelligence Committee.
+Yeah, yeah, and also it was scary to members of the Congressional Intelligence Committee-
 
 [01:39:10] Art Bell:  
-That's what I think.
+That's what I thought.
 
 [01:39:11] Edward A. Dames:  
-Who had the most to hide? Yeah, it wasn't because we would influence them. They were afraid, even though it had nothing to do with a Department of Defense license or charter. They were afraid we would delve into their own lives using our tools, and a lot of congressmen have lots to hide. That was a big fear. So, but it wasn't because of remote influencing. Man, if we could make that work, we would have been inside of Saddam Hussein's head, Abu Nidal's head. We would have been homogenizing their brains if we could, because that's what you do as a warrior.
+Who had the most to hide.
+
+[01:39:12] Art Bell:  
+Yeah.
+
+[01:39:12] Edward A. Dames:  
+And it wasn't because we would influence them. They were afraid, even though it had nothing to do with a Department of Defense license or charter. They were afraid we would delve into their own lives using our tools, and a lot of congressmen have lots to hide. That was a big fear. So, but it wasn't because of remote influencing. Man, if we could make that work, we would have been inside of Saddam Hussein's head, Abu Nidal's head. We would have been homogenizing their brains if we could, because that's what you do as a warrior.
 
 [01:39:43] Art Bell:  
 Is there continued research going on with remote influencing, either in the public or private sector, that you're aware of?
 
 [01:39:51] Edward A. Dames:  
-The big one is China.
+The big one is China. That's why-
 
 [01:39:53] Art Bell:  
-That's why China, really.
+Really? China, really?
 
 [01:39:54] Edward A. Dames:  
 Yeah, that's why I set up. I actually set up the Matrix Intelligence Agency and the Center for Mind Warfare to counter the PRC effort.
@@ -1703,16 +1733,16 @@ All right. Then on his behalf, I make that request.
 Okay. We'll do that.
 
 [02:13:52] Art Bell:  
-Are they are rocks or RVs? What?
+Are they rocks or RVs? What?
 
 [02:13:55] Edward A. Dames:  
 Well, we'll see if there's anything artificial in the photograph.
 
 [02:13:57] Art Bell:  
-All right. Good. Good. That's that. All right. That's it. Now I want to talk about ghosts a little bit, and I know you do because you hinted to me in the pre-show stuff that you had something on ghosts. What?
+All right. Good. Good. That's that. All right. That's it. Now I want to talk about ghosts a little bit, and I know you do because you hinted to me in the pre-show stuff that you had something on ghosts. What? Why?
 
 [02:14:09] Edward A. Dames:  
-It isn't just that they're interesting for because they're interesting; they're fascinating, but they really are a template for psychokinesis. Why mind is the proof of principle for people like me that psychokinesis works really well. A ghost doesn't have a brain, so it's not conscious.
+It isn't just that they're interesting because they're interesting; they're fascinating, but they really are a template for psychokinesis. Why mind is- they're proof of principle for people like me that psychokinesis works really well. A ghost doesn't have a brain, so it's not conscious.
 
 [02:14:30] Art Bell:  
 Okay.
@@ -1721,10 +1751,16 @@ Okay.
 It doesn't have a soul. Okay. It's an interference pattern. It's just a-
 
 [02:14:36] Art Bell:  
-Well, a ghost is not a soul.
+Well, a ghost is not a soul?
 
 [02:14:39] Edward A. Dames:  
-No, no, no. Souls are that your souls are being the souls are harvested from this planet. It's the only thing that leaves the planet. Your mind remains as a mind pattern. Your body, we know what happens to your body. Okay.
+No, no, no.
+
+[02:14:40] Art Bell:  
+No, no, no?
+
+[02:14:40] Edward A. Dames:  
+Souls are- your souls are being- the souls are harvested from this planet. It's the only thing that leaves the planet. Your mind remains as a mind pattern. Your body, we know what happens to your body. Okay.
 
 [02:14:54] Art Bell:  
 Then what is a ghost?
@@ -2216,7 +2252,13 @@ Would that produce, perhaps, Ed, some sort of evolutionary leap?
 No, I think it would produce a lot of headaches.
 
 [02:35:25] Art Bell:  
-A lot of headaches, huh? But nothing positive out on the other side.
+A lot of headaches, huh?
+
+[02:35:27] Edward A. Dames:  
+Ah.
+
+[02:35:27] Art Bell:  
+But nothing positive out on the other side.
 
 [02:35:30] Edward A. Dames:  
 I don't know, Art. It's just- it's a whole lot bigger than anything I know of, or it's big, and I don't know what it would do, and probably wouldn't be able to figure it out.
