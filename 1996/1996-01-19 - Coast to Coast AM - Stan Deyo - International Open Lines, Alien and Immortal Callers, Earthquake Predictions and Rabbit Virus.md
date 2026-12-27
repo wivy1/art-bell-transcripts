@@ -1709,13 +1709,13 @@ That papyrus raft that he sailed from the Mediterranean towards South America, a
 And again, I want to remind people: you can either do that sort of thing and visit museums, or you can do what the Cranes and the Bells have done, and that's go find trouble. Entertainment, anyway. Yeah. Okay. So Norway, Oslo,
 
 [01:47:19] Paul Niskanen:  
-Norway, and then we have a day at sea to relax. We've been kind of going nonstop for a number of days, so we'll be sailing down the North Sea and towards the English Channel, bound for London. But a full day at sea, and the following morning, the ship sails up the Thames River towards London to a port called Tilbury. That's about 45 to 50 minutes from downtown London, and the trip will conclude there. And some of the folks will fly right home from that point, and then others will extend their trip, which is quite possible to stay on in
+Norway, and then we have a day at sea to relax. We've been kind of going nonstop for a number of days, so we'll be sailing down the North Sea and towards the English Channel, bound for London. But a full day at sea, and the following morning, the ship sails up the Thames River towards London to a port called Tilbury. That's about 45 to 50 minutes from downtown London, and the trip will conclude there. And some of the folks will fly right home from that point, and then others will extend their trip, which is quite possible to stay on in London
 
 [01:47:57] Art Bell:  
-London
+London.
 
 [01:47:58] Paul Niskanen:  
-for a bit of time.
+For a bit of time.
 
 [01:47:59] Art Bell:  
 Well, the only thing we really missed there was the days at sea. There's a what, two or three days total at sea?
@@ -3951,16 +3951,34 @@ Yeah.
 Yes.
 
 [03:08:42] Caller 34 (Mike):  
-I just wanted to say I think the only way that mankind is going to be able to control its population is by introducing a lethal disease. I think that's the only answer for controlling this just explosion of people all over the world. I mean,
+I just wanted to say I think the only way that mankind is going to be able to control its population is by introducing a lethal disease. I think that's the only answer for controlling this just explosion of people all over the world. I mean, this planet, it's-
 
 [03:09:00] Art Bell:  
 Yeah, you know, you figure somewhere in the deep, deprived twenty floors below the UN, there's a gigantic mahogany desk, and around it there are them.
 
 [03:09:11] Caller 34 (Mike):  
-Well, probably not even UN. I mean, a private well company a little little wood
+Well, probably not even UN.
 
-[03:09:19] Art Bell:  
-Thing with a bunch of vials in it, and they're sitting around making executive decisions. And who knows? Maybe
+[03:09:12] Art Bell:  
+You know, and-
+
+[03:09:13] Caller 34 (Mike):  
+I mean, a private
+
+[03:09:15] Art Bell:  
+Well, and they've got-
+
+[03:09:15] Caller 34 (Mike):  
+Company with the ability to-
+
+[03:09:15] Art Bell:  
+They've got, got a little- Yeah, got a little,
+
+[03:09:17] Caller 34 (Mike):  
+Geneticist could, anybody could do it.
+
+[03:09:18] Art Bell:  
+Little wood thing with a bunch of vials in it, and they're sitting around making executive decisions. And who knows? Maybe
 
 [03:09:26] Caller 34 (Mike):  
 It could happen. It probably might have already happened.

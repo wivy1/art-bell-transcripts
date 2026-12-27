@@ -1642,25 +1642,37 @@ I can tell you one thing: if you were a Chinese girl, you'd be having a rough ri
 Oh, are you kidding? I wouldn't be Chinese. I just wouldn't.
 
 [02:00:31] Art Bell:  
-Well, I know
+Well, you-
 
 [02:00:31] Caller 22:  
-I would have a rough ride.
+I know, I would have a rough ride.
 
 [02:00:32] Art Bell:  
-I'd
+Your mouth.
 
 [02:00:33] Caller 22:  
-Make a terrible Chinese woman.
+I'd make a terrible Chinese woman.
 
 [02:00:34] Art Bell:  
 Oh, well, you would have been drowned like a little puppy long ago.
 
 [02:00:36] Caller 22:  
-Uh huh. Uh huh. Definitely. So, Arthur, why do you want to talk to a witch?
+Uh huh. Uh huh.
+
+[02:00:37] Art Bell:  
+Mm-hmm.
+
+[02:00:38] Caller 22:  
+Definitely. So, Arthur, why do you want to talk to a witch?
 
 [02:00:43] Art Bell:  
-I don't know. You, you know, I'll tell you the witch I want to talk to. Okay. I don't want to talk. All the witches When people call and say I'm a witch, they say I'm a white witch. They're all white witches. You know, I'm a good witch. I'm a good witch. I want to talk to a witch who practices the black arts.
+I don't know. You, you know, I'll tell you the witch I want to talk to. Okay. I don't want to talk- All the witches, when people call up and say I'm a witch,
+
+[02:00:51] Caller 22:  
+Mm-hmm.
+
+[02:00:51] Art Bell:  
+They say I'm a white witch. They're all white witches. You know, I'm a good witch. I'm a good witch. I want to talk to a witch who practices the black arts.
 
 [02:01:01] Caller 22:  
 Oh, why?

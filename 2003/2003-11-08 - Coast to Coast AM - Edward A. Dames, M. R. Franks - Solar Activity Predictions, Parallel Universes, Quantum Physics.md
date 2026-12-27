@@ -1706,10 +1706,10 @@ Mathematics and the Imagination.
 Mathematics and the Imagination.
 
 [02:25:23] M. R. Franks:  
-It's
+It's cited and quoted from-
 
 [02:25:23] Caller 4 (Jason):  
-You know that you know about Carl.
+Now you know that, you know about parallel-
 
 [02:25:24] M. R. Franks:  
 With permission of the estate of Kasner, estates of Kasner and Newman, it's cited and quoted at length in my book.

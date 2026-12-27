@@ -1061,10 +1061,10 @@ Yes, and again, I'm aware of that. So, are you suggesting then that remote viewe
 That's right. It's very hard to see something that you're not looking at. With regard to the random number generators, the strongest case is when the random number generators were all tuned up just before the O.J. Simpson case was examined and then revealed to the worldwide press. Waiting, tens of millions of people glued to their television, everybody is paying attention, and then they tore open the envelope and announced that he was judged innocent. That was the biggest statistical event on the random number generator that occurred right at the instant, and I believe that it's because everybody was cued up, and you had a tremendous release of effort and release of attention on that exact moment. It's not like an earthquake that occurs over the period of many minutes or hours, or 9/11, which was spread out over a half a day. For certain things, where there is a unique instant when it occurs, then you have a uniquely large signal from these worldwide random number generators.
 
 [02:17:44] Art Bell:  
-Oh, some have
+Osama bin Laden.
 
 [02:17:45] Russell Targ:  
-Been compared to been finding a hidden person.
+With regard to bin La- finding a hidden person.
 
 [02:17:48] Art Bell:  
 Yes,
