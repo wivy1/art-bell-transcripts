@@ -1450,7 +1450,7 @@ Yes, the second part of the question is, could you please tell me what your prop
 Thank you. That's very kind. Are our prophecies specific for places like Alaska, Robert?
 
 [02:30:08] Robert Morning Sky:  
-No, generally they're not. They generally are a pan-global phenomena. The closest I would suggest might be mentioned in the prophecy. One of the prophecies, a kind of a sub-prophesy, suggests that there are twins who guard the two poles and that they will switch positions. My interpretation of that is that it means a pole shift. But generally, a pole shift involves some electromagnetic anomalies and generally some sort of weather change in the vicinity of poles. But that's as close as we get. They are not specific to a locale.
+No, generally they're not. They generally are a pan-global phenomena. The closest I would suggest might be mentioned in the prophecy. One of the prophecies, a kind of a sub-prophecy, suggests that there are twins who guard the two poles and that they will switch positions. My interpretation of that is that it means a pole shift. But generally, a pole shift involves some electromagnetic anomalies and generally some sort of weather change in the vicinity of poles. But that's as close as we get. They are not specific to a locale.
 
 [02:30:47] Art Bell:  
 All right, let me just take one quick break to say this before we continue.

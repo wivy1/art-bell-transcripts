@@ -1688,10 +1688,10 @@ Yes, hi, Art and Major Dames. I had a question. I'm calling from the Sierra foot
 Well, I don't know about the Sumerians. I don't know about the Sumerian part of it but, again, sort of the same question, Ed. The relationship to what you see occurring and to what the Bible suggests about the end times.
 
 [04:56:08] Edward A. Dames:  
-I have not established any of those relationships but I can say that, you know, the larger any event is, geophysically, the further away we can perceive it as Technical Remote Viewers. It's lead time is great and, I think, that the biblical prophets could perceive events. These events, that are coming, are so big that 2,000 years ago they could perceive the leading edge of these things.
+I have not established any of those relationships but I can say that, you know, the larger any event is, geophysically, the further away we can perceive it as Technical Remote Viewers. Its lead time is great and, I think, that the biblical prophets could perceive events. These events, that are coming, are so big that 2,000 years ago they could perceive the leading edge of these things.
 
 [04:56:52] Art Bell:  
-That makes sense. That really makes sense. As I think about the prophets I've spoken with, as I think about what you've said about geophysical events standing out and then when you consider that the Bible is prophesy, that all makes sense. So, you really have no conflict, do you, with what the Bible predicts and what Bible prophesy says. No problem at all, huh?
+That makes sense. That really makes sense. As I think about the prophets I've spoken with, as I think about what you've said about geophysical events standing out and then when you consider that the Bible is prophecy, that all makes sense. So, you really have no conflict, do you, with what the Bible predicts and what Bible prophecy says. No problem at all, huh?
 
 [04:57:35] Edward A. Dames:  
 No. I'm not a student of the Bible. I call myself a Christian. I don't go to church. I'm very spiritual but I'm not religious. I feel that my own mind is extremely fallible, very fallible, and my idea and my ideal is the mind of, I guess I can say the JC word. Jesus Christ. That is my model, my role model as far as an infallible mind.
