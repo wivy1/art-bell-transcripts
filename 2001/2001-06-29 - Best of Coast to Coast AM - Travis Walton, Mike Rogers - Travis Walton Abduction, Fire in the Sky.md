@@ -2573,10 +2573,16 @@ Well, you must have received word that Travis is back. We're off the hook, even 
 Right. Well, even though I didn't hear for almost a day after he'd actually been returned, when I did hear about it, yes, there was great relief for many reasons.
 
 [02:41:04] Art Bell:  
-You too have been the vocal ones about this whole incident, but there were several several other guys involved. They took a lie detector test. Except for Dalis, they passed. What have they had to say publicly in all these years?
+You two have been the vocal ones about this whole incident, but there were several several other guys involved. They took a lie detector test. Except for Dalis, they passed. What have they had to say publicly in all these years?
 
 [02:41:21] Mike Rogers:  
-Well, they exactly the same thing they've always said. Yeah, it's not like they don't have anything to say whenever they're given the opportunity. They speak freely, but it's just that you know whenever they do these TV things or a radio thing, they don't they only have so much room. Travis and I still live in the same area, and the other guys are all scattered out.
+Well, they-
+
+[02:41:22] Travis Walton:  
+Exactly the same thing they've always said.
+
+[02:41:24] Mike Rogers:  
+Yeah, it's not like they don't have anything to say whenever they're given the opportunity. They speak freely, but it's just that you know whenever they do these TV things or a radio thing, they don't they only have so much room. Travis and I still live in the same area, and the other guys are all scattered out.
 
 [02:41:41] Art Bell:  
 I see.
@@ -2596,17 +2602,41 @@ Jerry Black is one of Philip Klass's associates, so to speak. At least he used t
 [02:42:58] Art Bell:  
 Well, Phil Klass is probably one of the biggest debunkers around. There's no question about it. So he was in the Klass camp.
 
-[02:43:05] Travis Walton:  
-Yeah, he certainly was, and that's the way he approached the makers of the film. But it didn't take him very long after talking to Tracy, and then finally me and Travis, and eventually Jerry Black set off about conducting his own investigation. Yeah, he found out that you know he'd been handed a bill of goods that Class had told him a bunch of things that just simply weren't true. Nevertheless, because he went back to the same people and spoke to the sheriff, he spoke to the Forest Service, the polygraph operators, and all this, and found out, hey, this stuff was baloney.
+[02:43:05] Mike Rogers:  
+Yeah, he certainly was, and that's the way he approached the makers of the film. But it didn't take him very long after talking to Tracy, and then finally me and Travis, and eventually Jerry Black set off about conducting his own investigation, and-
+
+[02:43:23] Travis Walton:  
+Yeah, he found out that you know he'd been handed a bill of goods that Klass had told him a bunch of things that just simply weren't true.
+
+[02:43:29] Art Bell:  
+Nevertheless, he-
+
+[02:43:30] Travis Walton:  
+Because he went back to the same people and spoke to the sheriff,
+
+[02:43:33] Art Bell:  
+Right.
+
+[02:43:33] Travis Walton:  
+He spoke to the Forest Service, the polygraph operators, and all this, and found out, hey, this stuff was baloney.
 
 [02:43:40] Art Bell:  
 So the well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
+[02:43:51] Travis Walton:  
+That's right.
+
 [02:43:51] Mike Rogers:  
-That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though he had failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they got that going. And then he wanted me to take one, and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't valid somehow? You know,
+Yeah, he did talk us into it. He talked. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though he hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they got that going. And then he wanted me to take one, and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't valid somehow? You know,
 
 [02:44:20] Art Bell:  
-And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
+And actually, as you put it in the book, you had everything to lose and in effect nothing to gain.
+
+[02:44:27] Mike Rogers:  
+Exactly.
+
+[02:44:27] Art Bell:  
+The movie was about to come out, and-
 
 [02:44:28] Mike Rogers:  
 Right, and that's one of the main reasons why Jerry Black wanted us to do this. Besides the fact that we were taken in the polygraph examination, sponsored by a skeptic himself, and he had picked out Cy Gilson, who had tested us 17 years earlier. And by this time, Cy Gilson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was the best in the state at the time in '75. He's best one of the best in the world three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, and still had two months or so to go before it came out.
@@ -2618,13 +2648,10 @@ Right.
 We literally had nothing to gain and everything to lose unless we were telling the truth.
 
 [02:45:27] Art Bell:  
-Do you think at that point he wanted to blow away the movie? In other words, he wanted to put you guys through a second line.
+Do you think at that point he wanted to blow away the movie? In other words, he wanted to put you guys through a second lie-
 
-[02:45:33] Art Bell:  
-No,
-
-[02:45:34] Travis Walton:  
-You know what I think he wanted at that time. He wanted answers. You know, he had learned enough about digging into this with a new investigation to know that all the things that he'd been thinking before weren't accurate, and so to just put the final degree on his investigation, he just wanted to close close out with that.
+[02:45:33] Travis Walton:  
+No, you know what I think he wanted at that time? He wanted answers. You know, he had learned enough about digging into this with a new investigation to know that all the things that he'd been thinking before weren't accurate, and so to just put the final degree on his investigation, he just wanted to close close out with that.
 
 [02:45:55] Art Bell:  
 So at this point, he was beginning to break with Phil Klass and saying, "Come on, folks, there's more to this than than you're saying."
@@ -2633,7 +2660,13 @@ So at this point, he was beginning to break with Phil Klass and saying, "Come on
 Yes, and it did create a rift between him and Phil. But you know, Jerry Black is still skeptical about Gulf Breeze and even Roswell and almost every major case there is, except this one.
 
 [02:46:12] Art Bell:  
-Except this one. Well, no. Well, yep. That's it. We'll get to that in a moment. The new modern lie detector tests. Guess what, folks? Every one of them, every one of them, passed. We'll get to some of the questions and the results next.
+Except this one.
+
+[02:46:13] Travis Walton:  
+Because we all passed our new test.
+
+[02:46:14] Art Bell:  
+Well, no. Well, yep. That's it. We'll get to that in a moment. The new modern lie detector tests. Guess what, folks? Every one of them, every one of them, passed. We'll get to some of the questions and the results next.
 
 [02:48:43] Art Bell:  
 Well, all right, here I am once again coming up, Travis Walton, Mike Rogers, Fire in the Sky, the rest of the story, and there is more to be told, and we're just getting into that area right now. I think you'll be amazed at the documentation behind this case. Back now to Travis Walton and Mike Rogers. Welcome back, you two. And by the way, for everybody out there, if you want to fax a question, that's fine. We're not going to be very caller intensive in this program because we're trying to get all this out. Now, I want to ask a little bit about the second lie detector series of tests, the more current ones. I'll be damned if I would have done it. I would have thought really hard about it because had you failed for any reason, I'm sure that ammunition would have been used to discredit the movie or even your book.
@@ -3000,13 +3033,19 @@ Well, I guess it was just time. Time, you know, we finally, you know, got togeth
 All right, you both will enjoy this, I think. From Steve in Santa Barbara, Art, you know, with all the misquotes, false representations, and outright fabrications, I think it's time Philip Klass took a lie detector test. What do you two think about that?
 
 [03:10:55] Travis Walton:  
-Well, no one's ever going to get him to agree to something like that. No way. He's got too much to hide. He'll never take a lie detector test, no matter how hard he's pushed for it. I just don't believe he ever would. Not, not from anyone that was in a skeptical, you know, serious position of trying to get to what's behind his activities.
+Well, no one's ever going to get him to agree to something like that. No way. He's got too much to hide.
+
+[03:11:02] Mike Rogers:  
+He'll never take a lie detector test, no matter how hard he's pushed for it. I just don't believe he ever would.
+
+[03:11:07] Travis Walton:  
+Not, not from anyone that was in a skeptical, you know, serious position of trying to get to what's behind his activities.
 
 [03:11:14] Art Bell:  
-Well, I mean, after the second lie detector test, even his own guy took off and left the class camp. Now, what does class say about all of this?
+Well, I mean, after the second lie detector test, even his own guy took off and left the Klass camp. Now, what does Klass say about all of this?
 
 [03:11:26] Travis Walton:  
-Well, I don't really care. You know, he spoke about me and dragged my name through the mud for years and years and years and years. And all I've come out and to do is is to speak the correct version of things and just let the chips fall where they may. I don't have any intention of even you know carrying what he has to say.
+Well, I don't really care. You know, he spoke about me and dragged my name through the mud for years and years and years and years. And all I've come out and to do is is to speak the correct version of things and just let the chips fall where they may. I don't have any intention of even you know caring what he has to say.
 
 [03:11:46] Art Bell:  
 All right, Travis. This is probably a tough one, but I'm going to try it anyway. You know, as as you told us the whole story, and then we talked about the hypnotic regression. I noticed that as we got to that part of the missing time, even now, even here, even in this conversation, your voice began to lilt. You began to not be particularly responsive. In other words, there's still something there. And Mike, I'll just ask you, Mike. Do you think Travis knows some stuff about that time, consciously or even subconsciously, that he's just not going to tell us about?
@@ -3042,10 +3081,10 @@ So you were talked to?
 Yeah, more than once by people that I feel represented, probably a government agency, certainly some organization that's intent on discrediting this case and the subject in general.
 
 [03:14:27] Art Bell:  
-All right, Travis. Somebody else wants to know what sense of these creatures, the two types, did you have? Did you have any sense that they were not wanting to harm you? In other words, trying to relax you, or did you think they were demonic, or evil? What sense did you? Well,
+All right, Travis. Somebody else wants to know what sense of these creatures, the two types, did you have? Did you have any sense that they were not wanting to harm you? In other words, trying to relax you, or did you think they were demonic, or evil? What sense did you have?
 
 [03:14:47] Travis Walton:  
-You know, I guess I would have to describe two separate impressions. One would be the one that I had right when I was encountering them, and the other one would be one that I have now after time to reflect and you know adjust better to the experience, the emotion of it. At the time, the human beings appeared to be rescuers to me, and I was very reassured, you know, by their their by their form, the similarity to myself. And the alien-looking creatures were. It was just so traumatic to me that you know I viewed them at the time as the most monstrous, hideously formidable thing that I'd ever encountered in my life. But now, you know, in looking back, you know, I have to ask this question: What what actual hard evidence do I have to regard these things as hostile?
+Well, you know, I guess I would have to describe two separate impressions. One would be the one that I had right when I was encountering them, and the other one would be one that I have now after time to reflect and you know adjust better to the experience, the emotion of it. At the time, the human beings appeared to be rescuers to me, and I was very reassured, you know, by their their by their form, the similarity to myself. And the alien-looking creatures were. It was just so traumatic to me that you know I viewed them at the time as the most monstrous, hideously formidable thing that I'd ever encountered in my life. But now, you know, in looking back, you know, I have to ask this question: What what actual hard evidence do I have to regard these things as hostile?
 
 [03:15:48] Art Bell:  
 Right.
@@ -3069,10 +3108,7 @@ Yeah, as weak as I was, you know, I was surprised at how easily they fell back. 
 So if you'd give them a good roundhouse right, you probably would have knocked them up against the wall.
 
 [03:16:54] Travis Walton:  
-Yeah, or done some serious damage.
-
-[03:16:56] Travis Walton:  
-Yeah.
+Yeah, or done some serious damage. Yeah.
 
 [03:16:56] Art Bell:  
 Were there any physical marks on your body?
@@ -3096,10 +3132,16 @@ No, that's not true.
 Oh, Phil Klass.
 
 [03:18:05] Travis Walton:  
-Well, you know, he might have got somebody that said that, or something. Someone might have said something of that nature. But you know, there was so much distortion. Things were blown so out of proportion. There was, you know, a lot of psychological factors that worked there. I'll get into that a little bit in the book.
+Well, you know, he might have got somebody that said that, or something. Someone might have said something of that nature. But you know, there was so much distortion. Things were blown so out of proportion. There was, you know, a lot of psychological factors at work there.
+
+[03:18:23] Art Bell:  
+All right.
+
+[03:18:23] Travis Walton:  
+I'll get into that a little bit in the book.
 
 [03:18:25] Art Bell:  
-Yeah, that's fine. And then the second thing, Mr. Class learned that a Mr. Jack McCarthy, a good polygraph examiner then in Phoenix, had conducted a two-hour lie detector session with Miss Walton, which he had failed. Would Miss Walton clarify the circumstances about that?
+Yeah, that's fine. And then the second thing, Mr. Klass learned that a Mr. Jack McCarthy, a good polygraph examiner then in Phoenix, had conducted a two-hour lie detector session with Mr. Walton, which he had failed. Would Mr. Walton clarify the circumstances about that?
 
 [03:18:42] Travis Walton:  
 Well, this, you know, was a test that was given immediately on the heels of my experience. I was in such terrible psychological condition that any knowledgeable examiner would know that there was no way that you could get an accurate reading on someone in that shape.
