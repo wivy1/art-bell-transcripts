@@ -1729,10 +1729,22 @@ Yes. Uh huh. The other thing I wanted to mention is the- Do you remember the lad
 No.
 
 [01:53:43] Caller 24:  
-Then some time ago, she brought the little bird in and she nursed it and.
+Then some time ago, she brought the little bird in and-
 
 [01:53:46] Art Bell:  
-Oh. Oh, I do remember that. Yes, yes, yes, yes.
+Oh.
+
+[01:53:47] Caller 24:  
+She nursed it and-
+
+[01:53:48] Art Bell:  
+Oh, I do remember that.
+
+[01:53:49] Caller 24:  
+Okay.
+
+[01:53:49] Art Bell:  
+Yes, yes, yes, yes.
 
 [01:53:50] Caller 24:  
 That got more response from the radio audience than this miracle baby. You remember?
@@ -1741,19 +1753,31 @@ That got more response from the radio audience than this miracle baby. You remem
 Yeah.
 
 [01:53:59] Caller 24:  
-I'm. I do. confounded about.
+I'm-
+
+[01:53:59] Art Bell:  
+I do.
+
+[01:53:59] Caller 24:  
+I'm confounded about that.
 
 [01:54:01] Art Bell:  
-I mean, this miracle baby. I you know what I think it is. I think people are so blown by it that they don't know what to say, and I really do believe that's it. I have no problem with it. I can sit here and speculate to death about it. I love this kind of story. I mean, reanimation after three and a half hours.
+I mean, this miracle baby. I- you know what I think it is? I think people are so blown by it that they don't know what to say, and I really do believe that's it. I have no problem with it. I can sit here and speculate to death about it. I love this kind of story. I mean, reanimation after three and a half hours.
 
 [01:54:17] Caller 24:  
-I know it's a miracle. Yep. But people were more interested and responded to the lady with the dead bird.
+I know. It's a miracle.
+
+[01:54:19] Art Bell:  
+Yep.
+
+[01:54:20] Caller 24:  
+But people were more interested and responded to the lady with the dead bird.
 
 [01:54:24] Art Bell:  
-Well, you know.
+Well, you know, people are-
 
 [01:54:25] Caller 24:  
-Then they had to this human miracle.
+Than they have to this human miracle.
 
 [01:54:28] Art Bell:  
 It is true.

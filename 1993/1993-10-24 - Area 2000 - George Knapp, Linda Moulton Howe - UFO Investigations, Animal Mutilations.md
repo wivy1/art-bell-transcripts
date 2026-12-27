@@ -1107,8 +1107,11 @@ All right.
 [01:31:30] Caller 13:  
 Oh, I'd like to talk, George. If he's aware of the disappearing, sure he's aware of the disappearing Mars Observer craft.
 
-[01:31:39] Art Bell:  
-Sure. Oh yes.
+[01:31:39] George Knapp:  
+Sure.
+
+[01:31:40] Art Bell:  
+Oh yes.
 
 [01:31:41] Caller 13:  
 Are you aware of the sudden misoperation of NASA's photography equipment when it landed on the moon?
@@ -1122,7 +1125,7 @@ All right, but your first question, sir, is a good one. And George, what do you 
 [01:32:15] George Knapp:  
 It's a mixed bag, Art. I tried to call Richard Hoagland today because he seems to be tuned into this as much or if not more than anyone, and was unable to get a hold of him to get the latest on that. He has some very high level sources within NASA, and I think I mentioned last week he is convinced that this thing is going to turn itself back on in January or February. That it's still out there. That it's sending back pictures.
 
-The other side of the coin, you've got people like Ed Dames, the guy who had predicted this big event in New Mexico that we talked about several times. Who has- I just received an issue of the New Mexico MUFON News, an extensive interview with Dames, who said that whatever happened up there to the Mars Observer was directly related to the event that he predicted was going to happen that has now been delayed that the Martians or whoever is living up there were directly involved in sabotage.
+The other side of the coin, you've got people like Ed Dames, the guy who had predicted this big event in New Mexico that we talked about several times. Who has- I just received an issue of the New Mexico MUFON News, an extensive interview with Dames, who said that whatever happened up there to the Mars Observer was directly related to the event that he predicted was going to happen that has now been delayed that the Martians or whoever is living up there were directly involved in sabotaging it.
 
 I don't know if the moonlighting people or if someplace the thing really blew up. I really don't know. I suspect from dealing personally with NASA that it is not out of the question that that sabotage could have been on purpose. That- not by NASA itself, but perhaps people within NASA who did not want the Cydonia region photographed, or if it was going to be photographed, didn't want the photographs made public.
 
@@ -1132,10 +1135,10 @@ I know it for a fact in dealing with them that they want nothing to do with anyt
 Haven't they had their funding cut?
 
 [01:34:02] George Knapp:  
-For SETI,
+For SETI?
 
 [01:34:03] Art Bell:  
-Yeah,
+Yeah.
 
 [01:34:03] George Knapp:  
 Yeah, SETI is gone. In fact, the news that that I hear is that the House and Senate conference committee that killed it has given it $1 million in essence to phase itself out, which is an absolute tragedy.

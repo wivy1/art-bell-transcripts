@@ -496,7 +496,7 @@ Initially, I wasn't real interested in the materials because aluminum, extract a
 Yep.
 
 [00:44:23] Dan:  
-But I quit sleeping at night. Well, when I heard about the bismuth parts that you were talking that you had talked about,
+But I quit sleeping at night. Well, when I heard about the bismuth parts that you were talking- that you had talked about,
 
 [00:44:31] Art Bell:  
 Right.
@@ -514,7 +514,13 @@ Oh, about two weeks ago.
 Ones that are up on the website.
 
 [00:44:44] Dan:  
-The ones that are on the website at this time. Mm-hmm. And finally, after thinking about it long and heavy, I faxed you last weekend, and since that point, we've been in contact virtually daily.
+The ones that are on the website at this time.
+
+[00:44:46] Art Bell:  
+Mm-hmm.
+
+[00:44:47] Dan:  
+And finally, after thinking about it long and heavy, I faxed you last weekend, and since that point, we've been in contact virtually daily.
 
 [00:44:57] Art Bell:  
 Right. And you have been in contact significantly with Linda Howe.
