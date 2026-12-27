@@ -1810,13 +1810,19 @@ Sure. You know, there's a lot of people have. I'm not the only one. There's thou
 No, millions. You know why I think most people don't see it? Because they go to you know, if you examine your everyday life, number one, you're inside most of the time. Number two, when you are outside, you're paying attention to the road in front of you, the car in front of you, or whatever else is in front of you, and you're not looking at the sky. So we miss most of these things because simply because we're not looking.
 
 [02:03:49] Ky Michaelson:  
-I'll buy
+I'll buy that.
 
-[02:03:50] Art Bell:  
-That. Well, because that's true, and so you really think it is possible that we have been or are being visited?
+[02:03:51] Art Bell:  
+Well,
+
+[02:03:51] Ky Michaelson:  
+Yeah.
+
+[02:03:51] Art Bell:  
+because that's true, and so you really think it is possible that we have been or are being visited?
 
 [02:04:00] Ky Michaelson:  
-Who knows what light years out there? I mean, you know, there's no reason why there can't be a planet like Earth. And
+Who knows what's light years out there? I mean, you know, there's no reason why there can't be a planet like Earth. And
 
 [02:04:06] Art Bell:  
 Now we're chasing these things, and we're shooting at them. What do you think about that? Especially the shooting.
@@ -2815,31 +2821,58 @@ Yeah, well, that's good,
 Great. Because what else is there to do with it? East of the Rockies, you're on there with Ky Michaelson. Hello.
 
 [02:49:19] Caller 18 (David):  
-Hello, Ky. Thank you for having me. You get flying liquid or solid fuel?
+Hello, Ky. I didn't catch-
+
+[02:49:21] Ky Michaelson:  
+How you doing?
+
+[02:49:21] Caller 18 (David):  
+Are you flying liquid or solid fuel?
 
 [02:49:25] Ky Michaelson:  
 No, it's a solid propellant. What we're doing, very similar to what the boosters of the shuttle are.
 
 [02:49:30] Caller 18 (David):  
-One more question: Have you ever heard of a pulse detonation engine? And if you haven't, or if you have,
+Okay, one more question: Have you ever heard of pulse detonation engines? And if you haven't, or if you have,
 
 [02:49:36] Art Bell:  
 Who? I'm sorry, I didn't hear the name. Who?
 
 [02:49:39] Caller 18 (David):  
-This is David.
+This is David-
 
 [02:49:40] Ky Michaelson:  
-Pulse jet? No, no, no. No. Is that pulse jet? Pulse detonation
+Pulse jet?
 
-[02:49:45] Art Bell:  
-Rocket engine. Oh, okay. Thank you. Yeah, pulse detonation propulsion.
+[02:49:40] Art Bell:  
+No, no.
+
+[02:49:41] Caller 18 (David):  
+South Carolina.
+
+[02:49:42] Art Bell:  
+No.
+
+[02:49:42] Ky Michaelson:  
+Yeah. Is that pulse jet?
+
+[02:49:43] Caller 18 (David):  
+Pulse detonation rocket engine.
+
+[02:49:46] Art Bell:  
+Oh, okay. Thank you. Yeah, pulse detonation propulsion.
 
 [02:49:52] Ky Michaelson:  
-Well, it's something I surely haven't messed with. That's
+Well, it's something I surely haven't messed with. That's for sure.
 
 [02:49:55] Art Bell:  
-For sure. But you know, there's these stories about contrails that are nothing but donuts. Yeah. And there's these stories about this thing called the aurora that comes in from the Pacific, and they've actually shown the sonic waves to show where this thing has come from, and they claim that part of its propulsion system involves virtual detonations, little bombs going off, boom, boom, boom, boom, boom, driving it faster and faster. And do you know anything about that kind of propulsion?
+But you know, there's these stories about contrails that are nothing but donuts.
+
+[02:50:01] Ky Michaelson:  
+Yeah.
+
+[02:50:01] Art Bell:  
+And there's these stories about this thing called the aurora that comes in from the Pacific, and they've actually shown the sonic waves to show where this thing has come from, and they claim that part of its propulsion system involves virtual detonations, little bombs going off, boom, boom, boom, boom, boom, driving it faster and faster. And do you know anything about that kind of propulsion?
 
 [02:50:25] Ky Michaelson:  
 No, no, not at all. I mean, all a rocket is is all all is a controlled explosion. That's exactly what a rocket is: is a controlled explosion.

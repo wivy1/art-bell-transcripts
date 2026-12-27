@@ -2402,13 +2402,19 @@ Hello.
 Hello.
 
 [03:12:59] Caller 32:  
-Yes, I got a lot of interference. Maybe it's cleared up a little bit now. I was a while ago an Art Bell
+Yes, I got a lot of interference. Maybe it's cleared up a little bit now. I was a while ago an Art Bell show?
 
 [03:13:09] Art Bell:  
-You were on. You were on earlier.
+You were on. You were on earlier?
 
 [03:13:11] Caller 32:  
-No, no, no, no, no, no, no. A fellow called in about fusion material. Yes, and I was wondering to see if it's possible to somehow, or would he be wanting to get release the information that he was talking about? I didn't catch too much of the program.
+No, no, no, no, no, no, no. A fellow called in about fusion material.
+
+[03:13:15] Art Bell:  
+Yes. Mm-hmm.
+
+[03:13:16] Caller 32:  
+And I was wondering to see if it's possible to somehow, or would he be wanting to get release of information that he was talking about? I didn't catch too much of the program.
 
 [03:13:28] Art Bell:  
 Oh, I see you missed. It

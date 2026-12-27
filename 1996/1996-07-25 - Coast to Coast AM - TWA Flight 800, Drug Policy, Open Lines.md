@@ -4284,10 +4284,10 @@ I've been listening to you for about six months now, and you're just terrific. I
 I do, yes.
 
 [03:10:56] Caller 53 (Russ):  
-And I'm just wondering if, if it were that the case, that maybe
+And I'm just wondering if, if it were that the case, that maybe the-
 
 [03:11:00] Art Bell:  
-The. No, I thought we'd already been paid back for that.
+No, I thought we'd already been paid back for that.
 
 [03:11:02] Caller 53 (Russ):  
 Yeah, but I just think it maybe because of that frigate situation, knocking down that Iranian airliner, they're crazy enough to do that, you know. So I just thought I'd bring that up to you.

@@ -1628,19 +1628,25 @@ Are all over Native America. There's a whole cycle called abduction,
 Not just America, though.
 
 [02:03:46] Paula Gunn Allen:  
-No, actually, they're all over the world. The Japanese emperor is the son of the sun. He's the son of heaven. And they believe that he is the son of heaven. They're not kidding. Well, you think of Moses in the boat. So was Osiris and his twin Seth. By the way, they were these strange people, and they were in a boat because they had been. Their mother was trying to hide them, and I think the idea that the gods who aren't gods-they're these other beings-were going to come take their sons, and Mom didn't want hers to lose her sons. I think that's
+No, actually, they're all over the world. The Japanese emperor is the son of the sun. He's the son of heaven. And they believe that he is the son of heaven. They're not kidding. Well, you think of Moses in the boat. So was Osiris and his twin Seth. By the way, they were these strange people, and they were in a boat because they had been. Their mother was trying to hide them, and I think the idea that the gods who aren't gods-they're these other beings-were going to come take their sons, and Mom didn't want hers to lose her sons. I think that's part of-
 
 [02:04:22] Art Bell:  
-Right. Okay, well, whether you're talking about myth of that long ago which you are studying, or modern day abductions,
+Right. Okay, well, whether you're talking about myth of that long ago-
+
+[02:04:27] Paula Gunn Allen:  
+Mm-hmm.
+
+[02:04:27] Art Bell:  
+Which you are studying, or modern day abductions,
 
 [02:04:29] Paula Gunn Allen:  
-Modern day abductions.
+Or modern day abductions.
 
 [02:04:34] Art Bell:  
-Does myth and legend tell us anything about motive, and or anything else? Does it give us? As
+Does myth and legend tell us anything about motive, and or anything else? Does it give us-
 
 [02:04:41] Paula Gunn Allen:  
-A matter of fact, the majority of our our stories, our our oral traditions,
+As a matter of fact, the majority of our our stories, our our oral traditions,
 
 [02:04:46] Art Bell:  
 Yes,

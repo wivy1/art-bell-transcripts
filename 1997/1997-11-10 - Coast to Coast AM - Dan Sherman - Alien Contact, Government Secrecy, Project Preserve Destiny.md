@@ -2600,13 +2600,31 @@ All right, good. Wildcard line, you're on the air with Dan Sherman and Art Bell.
 You know, Art, this sounds. There's a remarkable thread that sounds like remote viewing.
 
 [03:15:24] Art Bell:  
-You know what? I agree. Okay. It does seem to have
+You know what? I agree.
+
+[03:15:27] Caller 29:  
+Okay.
+
+[03:15:27] Art Bell:  
+It does seem to have some-
 
 [03:15:29] Caller 29:  
-Some. Seems to be correlation in that
+Seems to be correlation in there.
 
 [03:15:31] Art Bell:  
-Relationship to it in a way. The discipline seems very much similar. Like it.
+Relationship to it-
+
+[03:15:32] Caller 29:  
+Yeah.
+
+[03:15:33] Art Bell:  
+In a way. The discipline seems very much-
+
+[03:15:35] Caller 29:  
+Very similar.
+
+[03:15:36] Art Bell:  
+Like it. Mm-hmm.
 
 [03:15:36] Dan Sherman:  
 Yeah, a lot of people have brought that up. Actually, I'd never even heard of remote viewing until one of the remote viewers was on one of our local things TV, and I was quite fascinated by it. I didn't see that there was a direct correlation, and maybe in the peripheral somewhere, but it's interesting.

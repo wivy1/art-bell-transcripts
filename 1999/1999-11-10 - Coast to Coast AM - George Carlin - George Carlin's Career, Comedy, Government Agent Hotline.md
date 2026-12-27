@@ -3001,22 +3001,22 @@ Oh yes, yeah, that's part of the spoils system of our political process, but the
 Yeah.
 
 [03:21:08] Caller 16:  
-Talking about how Billy Beaton had been killed there in Ruby Ridge, and they told the story of how allegedly they'd been up there surveilling the area, and the young boy and the young man that he was with had observed them and supposedly sicked a dog on it, and it just didn't have the ring of truth there. I investigated a lot of different crime scenes and had the various different reports of crimes. We're
+Talking about how Billy Beaton had been killed there in Ruby Ridge, and they told the story of how allegedly they'd been up there surveilling the area, and the young boy and the young man that he was with had observed them and supposedly sicked a dog on it, and it just didn't have the ring of truth there. I investigated a lot of different crime scenes and had the various different reports of crimes.
 
 [03:21:43] Art Bell:  
-Beginning to lose you. Were you involved in the investigation into Ruby Ridge and what occurred there? It looks
+We're beginning to lose you. Were you involved in the investigation into Ruby Ridge and what occurred there?
 
 [03:21:51] Caller 16:  
-Like I'm going to be losing cell signal.
+Sorry, Art. It looks like I'm going to be losing cell signal.
 
 [03:21:54] Art Bell:  
 Yeah, we're going to lose you.
 
 [03:21:55] Caller 16:  
-Okay, maybe it's coming back. I got a little stronger signal. That's
+Okay, maybe it's coming back. I got a little stronger signal.
 
 [03:21:58] Art Bell:  
-A little better.
+That's a little better.
 
 [03:22:00] Caller 16:  
 Yeah, yeah. I'm westbound on I-84. I got a kick out of your secret agent truck driver.
@@ -3025,10 +3025,16 @@ Yeah, yeah. I'm westbound on I-84. I got a kick out of your secret agent truck d
 Well, again, my question was, were you actually involved in the investigation into Ruby Ridge? What occurred there?
 
 [03:22:12] Caller 16:  
-No, I wasn't. I was working in the witness protection program at the time. But the way it came over didn't make any sense. And well,
+No, I wasn't. I was working in the witness protection program at the time.
+
+[03:22:18] Art Bell:  
+Uh-huh.
+
+[03:22:18] Caller 16:  
+But the way it came over didn't make any sense. And-
 
 [03:22:23] Art Bell:  
-All right, then let me ask you then about something you know about the witness protection program. If somebody rats on the mob or rats on somebody that would you know kill them for giving testimony, and they enter the witness protection program, can they really feel safe? Will the witness protection program really do what it says it does, or will they get to you anyway?
+Well, all right, then let me ask you then about something you know about the witness protection program. If somebody rats on the mob or rats on somebody that would you know kill them for giving testimony, and they enter the witness protection program, can they really feel safe? Will the witness protection program really do what it says it does, or will they get to you anyway?
 
 [03:22:51] Caller 16:  
 There's a value.

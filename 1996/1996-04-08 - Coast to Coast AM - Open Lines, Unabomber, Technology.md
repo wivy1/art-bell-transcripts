@@ -650,12 +650,10 @@ Or, or, or not? Maybe not the new beginning, but the monies, the new money comin
 Yes.
 
 [01:08:30] Caller 10 (Bob):  
-Down here, I've noticed that all of a sudden that they're giving a better exchange rate for travelers' checks than they are for American cash.
-
-What is
+Down here, I've noticed that all of a sudden that they're giving a better exchange rate for travelers' checks than they are for American cash... the bank.
 
 [01:08:44] Art Bell:  
-The? If I might ask, what is the currency that you use in Belize?
+What is the- if I might ask, what is the currency that you use in Belize?
 
 [01:08:50] Caller 10 (Bob):  
 Belizean currency is their own currency. It's I think it's kind of attached to the American greenback. I'm not sure because they're like we are. They're in a deficit spending too.

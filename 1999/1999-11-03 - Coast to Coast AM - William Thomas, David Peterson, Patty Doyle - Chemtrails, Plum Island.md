@@ -1282,10 +1282,10 @@ Yeah, then it's a. Any rate, I think you can skip publishing on the pilot and sa
 Doing what?
 
 [01:57:20] Caller 9 (Dave):  
-Spraying. And the day before, the night before, we got it too. I think you had a phone from a guy and basically he was right. And then we were up Santa Fe about three weeks before that and really got it good up there on holiday. And the only thing I wonder about is the motivation side of it. In other
+Spraying. And the day before, the night before, we got it too. I think you had a phone from a guy and basically he was right. And then we were up Santa Fe about three weeks before that and really got it good up there on holiday. And the only thing I wonder about is the motivation side of it.
 
 [01:57:42] Art Bell:  
-Words, why?
+In other words, why?
 
 [01:57:43] Caller 9 (Dave):  
 Yeah, you kind of hit a point there, Art, because it violates the FTM principle. You know, follow the money.

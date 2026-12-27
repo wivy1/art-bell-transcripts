@@ -1827,16 +1827,22 @@ But then you have to make up a story for what happened in those four hours.
 I see.
 
 [03:08:42] Richard C. Hoagland:  
-Well, that's what the Russians think has gone on, and what's interesting is the weekend of the same conclusion from a totally different route. Last year, we were quietly looking at this in terms of our good old you know computer program Redshift, and we discovered that the clock, the absolute clock, had to do with the positioning of the star Sirius, critical in the Egyptian mythology, on the meridian at Eze at midnight as the century changed.
+Well, that's what the Russians think has gone on, and what's interesting is that we came to the same conclusion from a totally different route. Last year, we were quietly looking at this in terms of our good old you know computer program Redshift, and we discovered that the clock, the absolute clock, had to do with the positioning of the star Sirius,
+
+[03:09:01] Art Bell:  
+Uh-huh.
+
+[03:09:02] Richard C. Hoagland:  
+critical in the Egyptian mythology, on the meridian at Giza at midnight as the century changed.
 
 [03:09:11] Art Bell:  
 And so that I don't break into tears, your prediction is?
 
 [03:09:14] Richard C. Hoagland:  
-The next year between 2000 and 2001 when the real millennium transitions. All kinds of absolutely extraordinary revelations are going to come falling out of the closet, and they began tonight with this overtly hyperdimensional tetrahedral sphere lowered, representing the star Sirius in Times Square to kick it
+The next year between 2000 and 2001 when the real millennium transitions. All kinds of absolutely extraordinary revelations are going to come falling out of the closet, and they began tonight with this overtly hyperdimensional tetrahedral sphere lowered, representing the star Sirius in Times Square to kick it off.
 
 [03:09:40] Art Bell:  
-Off. All right, Richard. True, even down to your prediction, you're incredible. Thank you, Richard, and we'll do a show soon, of course.
+All right, Richard. True, even down to your prediction, you're incredible. Thank you, Richard, and we'll do a show soon, of course.
 
 [03:09:50] Richard C. Hoagland:  
 Happy New Year, everybody.
