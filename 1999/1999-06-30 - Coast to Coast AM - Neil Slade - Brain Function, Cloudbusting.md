@@ -532,13 +532,13 @@ It's like most people are driving around in first gear and they don't know it. T
 All right.
 
 [00:37:37] Neil Slade:  
-And this is because we are socially and culturally and evolutionarily conditioned to keep our amygdala clicked backwards. It's just something that humankind has not yet learned as a whole how the brain works and how the energy flows. And there are some of, there's a few, there's a small percentage of the population that is now learning how to do this over many decades from the scientific research and the work that Lingo did, and from your radio show. We're now learning. Oh, we can click this switch forward and do and get the energy flowing into our frontal lobes and then do things with it.
+And this is because we are socially and culturally and evolutionarily conditioned to keep our amygdala clicked backwards. It's just something that humankind has not yet learned as a whole how the brain works and how the energy flows. And there are some of, there's a few, there's a small percentage of the population that is now learning how to do this over many decades from the scientific research and the work that Lingo did, and from your radio show. We're now learning. Oh, we can click this switch forward and do and get the energy flowing into our frontal lobes and then do things with it. Okay.
 
 [00:38:18] Art Bell:  
 So then you mentally go into a-
 
 [00:38:20] Neil Slade:  
-Here's what you do, okay? We the amygdala, there it's about the size of the tip of your thumb,
+Here's what you do, okay? And we- the amygdala, there- it's about the size of the tip of your thumb,
 
 [00:38:25] Art Bell:  
 Right.

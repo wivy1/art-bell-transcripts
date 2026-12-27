@@ -1383,16 +1383,64 @@ It will slowly degrade. I suppose if they're going to.
 If something really weird happens there, like a giant snowstorm, you call me for sure.
 
 [02:44:57] Caller 4:  
-Oh, all right. It is in the realm of possibility. We're having a terrible drought here, two years in a row, here in the desert. Yes, well, we haven't had enough rain to generate to germinate annual seeds. I know the desert usually blooms in the winter, just like the winter rains you have there.
+Oh, all right. It is in the realm of possibility. We're having a terrible drought here, two years in a row, here in the desert.
+
+[02:45:04] Art Bell:  
+Yes, well, the-
+
+[02:45:04] Caller 4:  
+We haven't had enough rain to generate to germinate annual seeds.
+
+[02:45:08] Art Bell:  
+I know.
+
+[02:45:08] Caller 4:  
+The desert usually blooms in the winter, just like the winter rains you have there.
 
 [02:45:12] Art Bell:  
-I know the world's weather, sir. Without question, is in the middle of a change. I don't think anybody's arguing about that one anymore. Yeah.
+I know the world's weather, sir. Without question, is in the middle of a change. I don't think anybody's arguing about that one anymore.
 
-[02:45:22] Caller 4:  
-All right. Well, listen. Wonderful. I just wanted to tell you, I don't know many other people here in Israel that listen to you, but I was in the states in '97, driving around on a great tour I took with my daughter, and listened to you at night while we were driving great distances. You changed our lives here. You had Philip Corso on then. That's right. And light bulbs went off all over the place in my head as I heard him explaining transistors and optical fibers and mylar and all this. Of a sudden, all all of it made so much sense. All of a sudden,
+[02:45:21] Caller 4:  
+Yeah.
+
+[02:45:22] Art Bell:  
+All right. Well, listen. Wonderful hearing-
+
+[02:45:24] Caller 4:  
+I just wanted to tell you, I don't know many other people here in Israel that listen to you, but I was in the states in '97, driving around on a great tour I took with my daughter, and listened to you at night while we were driving great distances. You changed our lives here. You had Philip Corso on then.
+
+[02:45:39] Art Bell:  
+That's right.
+
+[02:45:40] Caller 4:  
+And light bulbs went off all over the place in my head as I heard him explaining transistors and optical fibers and mylar and all this. Of a sudden, all all of it made so much sense. All of a sudden,
 
 [02:45:52] Art Bell:  
-He was. The world hasn't been the same since I listened to that show in July. He was an amazing man. There's no question about it. An amazing man. And I love it. Thank you. It was a real honor to have. I had more hours of interview of Colonel Corso than anybody in the American media or the media anywhere, for that matter. Thank you so much, sir. I just want to let you know the world keeps turning and the sun will come up soon. Soon where you are too. Good night and good luck to you in Israel. Yeah, this is a really good night, by the way, for the international line. So I guess I had to plug that, huh? If you would like to reach us from any exotic spot in the world and give us your report. The way you do it is get hold of the AT&T operator and then have her call 800-893-0903. Now I realize that Canadians can call that line, but if Canadians would sort of leave that alone and come in on one of the other lines tonight, we'll try and see what parts of the world we're able to hear from. Now Israel is a pretty good start. So if you're out there in the middle of wherever, South Africa, Asia, up late listening to the program, get hold of the AT&T operator and give us a call 800-893-0903. Wester the Rockies, you're on the air. Hi.
+He was-
+
+[02:45:53] Caller 4:  
+That the world hasn't been the same since I listened to that show in July. And so-
+
+[02:45:56] Art Bell:  
+He was an amazing man. There's no question about it. An amazing man. And I-
+
+[02:46:00] Caller 4:  
+I wanted to thank you.
+
+[02:46:01] Art Bell:  
+It was a real honor to have. I had more hours of interview of Colonel Corso than anybody in the American media or the media anywhere, for that matter.
+
+[02:46:10] Caller 4:  
+Mm-hmm.
+
+[02:46:10] Art Bell:  
+Thank you so much, sir.
+
+[02:46:12] Caller 4:  
+I just want to let you know the world keeps turning and the sun will come up soon. Soon where you are too.
+
+[02:46:19] Art Bell:  
+Good night and good luck to you in Israel. Yeah, this is a really good night, by the way, for the international line. So I guess I had to plug that, huh? If you would like to reach us from any exotic spot in the world and give us your report. The way you do it is get hold of the AT&T operator and then have her call 800-893-0903. Now I realize that Canadians can call that line, but if Canadians would sort of leave that alone and come in on one of the other lines tonight, we'll try and see what parts of the world we're able to hear from. Now Israel is a pretty good start. So if you're out there in the middle of wherever, South Africa, Asia, up late listening to the program, get hold of the AT&T operator and give us a call 800-893-0903. Wester the Rockies, you're on the air. Hi.
 
 [02:47:24] Caller 5:  
 Hi, Art. Air Force veteran. Dittos to you.

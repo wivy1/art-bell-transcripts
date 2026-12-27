@@ -1601,7 +1601,7 @@ Doesn't it?
 However, as I said before, you know, anti-aging medicine is really not going to achieve total immortality. When we talk about immortality, we're talking about lifespans of 150, 200, 300 years.
 
 [02:25:30] Art Bell:  
-Add cloning, then.
+Add cloning, though.
 
 [02:25:31] Ronald Klatz:  
 Well, with cloning, you may be able to go on indefinitely. That's true. And I have another wrinkle for immortality, and that is immortality, psychic immortality in silicon.

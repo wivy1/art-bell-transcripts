@@ -224,7 +224,13 @@ Okay. I have been, as you know, pursuing a kind of a broad front investigation, 
 Right.
 
 [00:16:56] Richard C. Hoagland:  
-Some of whom actually may know Ed personally, and maybe not. Beginning in the last couple of weeks, with the incredible debacle in Washington, we have been very focused on trying to penetrate the agenda underneath what's on CNN. And as you know from a couple of faxes I sent you, we have a very interesting thread of evidence that at some point I would like to present. That would be tangential to tonight. What really has focused me on the events of the last, you know, 12 hours is that I worked, as you know, closely with David Oates since you did the first reversals with him on the NASA guys a couple of about a year ago. Yep. And David and I have kept in touch on things that I thought were relevant to our investigation, and I specifically had him tape a lot of things before the weekend, having to do with press conferences, Albright, you know, the National Security Advisor, the head of the FBI, and Muammar Qaddafi, because as you know, we're looking in part at things that seem to stem from the Middle East, from Egypt.
+Some of whom actually may know Ed personally, and maybe not. Beginning in the last couple of weeks, with the incredible debacle in Washington, we have been very focused on trying to penetrate the agenda underneath what's on CNN. And as you know from a couple of faxes I sent you, we have a very interesting thread of evidence that at some point I would like to present. That would be tangential to tonight. What really has focused me on the events of the last, you know, 12 hours is that I worked, as you know, closely with David Oates since you did the first reversals with him on the NASA guys a couple of about a year ago.
+
+[00:17:37] Art Bell:  
+Yep.
+
+[00:17:38] Richard C. Hoagland:  
+And David and I have kept in touch on things that I thought were relevant to our investigation, and I specifically had him tape a lot of things before the weekend, having to do with press conferences, Albright, you know, the National Security Advisor, the head of the FBI, and Muammar Qaddafi, because as you know, we're looking in part at things that seem to stem from the Middle East, from Egypt.
 
 [00:18:06] Art Bell:  
 Okay. No offense here, Richard, but I'm going to have to ask you to hurry.

@@ -482,19 +482,52 @@ Okay. Now let's get a little bit more complicated. Now, still on the same theme,
 There still has not been a single solitary shred of evidence of anything dishonest that I have done in my public life, not only as governor, or not as governor and as president.
 
 [00:27:28] David John Oates:  
-And backwards, you can hear his southern accent. He says, denied the habits, and I said, dang ya. You know, and he's saying, looking, I've already addressed this. Just leave me alone. Denied the habits, and I said, dang ya. And I say habits, and I say dang ya. Yep. And again. Listen, what I want to
+And backwards, you can hear his southern accent. He says, denied the habits, and I said, dang ya. You know, and he's saying, "Look, you know, I've already addressed this. Just leave me alone." Denied the habits, and I said, dang ya.
+
+[00:27:42] Bill Clinton (reversed recording):  
+And I say habits, and I say dang ya.
+
+[00:27:44] Art Bell:  
+Yep.
+
+[00:27:45] David John Oates:  
+And again.
+
+[00:27:45] Bill Clinton (reversed recording):  
+And I say habits, and I say dang ya.
+
+[00:27:48] David John Oates:  
+Listen, what I want to-
 
 [00:27:48] Art Bell:  
-Deny the habits. Very interesting.
+Denied, denied the habits. Very interesting.
 
 [00:27:51] David John Oates:  
-Yeah. Let me just run this. What I want to do with this one, I want to run the whole track backwards, and you'll actually hear the gibberish first, and then this very distinct tonal shift as reversal occurs, and then back to gibberish again. And this is literally how reverse speech works. You get this monotone gibberish, and then this exceptionally clear phrase embedded in the middle of the gibberish. Embedded. Back again. Yep. And like the you know like the I'll see you next time. You know they are the small things. You never never share thought.
+Yeah. Let me just run this. What I want to do with this one, I want to run the whole track backwards, and you'll actually hear the gibberish first, and then this very distinct tonal shift as reversal occurs, and then back to gibberish again. And this is literally how reverse speech works. You get this monotone gibberish, and then this exceptionally clear phrase embedded in the middle of the gibberish, and then-
+
+[00:28:12] Art Bell:  
+Embedded.
+
+[00:28:14] David John Oates:  
+Back again.
+
+[00:28:14] Bill Clinton (reversed recording):  
+Yep. And like the you know like the I'll see you next time. You know they are the small things. You never never share thought.
+
+[00:28:25] David John Oates:  
+Okay?
 
 [00:28:25] Art Bell:  
-Very very clearly in the center of gibberish. Right.
+Very very clearly in the center of gibberish.
 
 [00:28:28] David John Oates:  
-There it was. Yep. And literally this is how it occurs. And you know, and I constantly say on the programs I do, I'm just amazed that no one discovered this before. It's so blatant and so obvious. All one has to do is to run a tape backwards with an open mind and open your ears, and they're quite clear.
+Right.
+
+[00:28:28] Art Bell:  
+There it was.
+
+[00:28:29] David John Oates:  
+Yep. And literally this is how it occurs. And you know, and I constantly say on the programs I do, I'm just amazed that no one discovered this before. It's so blatant and so obvious. All one has to do is to run a tape backwards with an open mind and open your ears, and they're quite clear.
 
 [00:28:50] Art Bell:  
 Now, we remember the Area 51 caller.
