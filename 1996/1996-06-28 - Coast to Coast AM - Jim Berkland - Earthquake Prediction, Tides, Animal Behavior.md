@@ -1251,7 +1251,7 @@ And held the mic right in front of us, and I'll tell you, you get some big earth
 Lose some teeth.
 
 [01:16:21] Art Bell:  
-And I was oh, that's right I was on the air and I watched this microphone take off toward the wall which was about four or five feet away and head back toward me and I screamed and ducked and I would have knocked my teeth out. And-
+And I was oh, that's right I was on the air and I watched this microphone take off toward the wall which was about 4 or 5 feet away and head back toward me and I screamed and ducked and I would have knocked my teeth out. And-
 
 [01:16:34] Jim Berkland:  
 Yeah.

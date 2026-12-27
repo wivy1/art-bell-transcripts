@@ -336,7 +336,7 @@ I've had to literally train myself to be able to shut them off because after the
 
 So what happens is the visions are still running, and I kind of see through them. It's kind of like I just I fix my eyes and kind of a stare glaze, and I'm able to see right through the vision and then focus on something far, farther away.
 
-Because typically the visions that I'm seeing them, even though they're in my mind's eye, to me they appear to be three or four feet in front of me when I'm looking at them. I can even see periphery vision of these trees. But I've learned to be able to tune around it. But the vision will just keep running, and then if I don't pay attention to it, the vision will come back.
+Because typically the visions that I'm seeing them, even though they're in my mind's eye, to me they appear to be 3 or 4 feet in front of me when I'm looking at them. I can even see periphery vision of these trees. But I've learned to be able to tune around it. But the vision will just keep running, and then if I don't pay attention to it, the vision will come back.
 
 [00:30:58] Art Bell:  
 As though it's not finished. It's gonna play to you either now or later.

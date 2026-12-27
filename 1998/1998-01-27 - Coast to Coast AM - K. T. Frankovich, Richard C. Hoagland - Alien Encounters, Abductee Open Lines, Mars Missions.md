@@ -554,7 +554,7 @@ Right, and when they start dying back, they get very brittle, very skeletalty lo
 So kind of an eerie atmosphere, really.
 
 [00:23:59] K. T. Frankovich:  
-Absolutely, and it was very isolated, very secluded. The grass grew to about two or three feet high. The dogs loved it; they could run for miles and miles, and it was wonderful. It was absolutely wonderful. On this particular afternoon, I had already walked two of them. It was getting towards sunset, and I went back and got the two most aggressive ones of the pack. They were both males, both weighing approximately 100 pounds. Put them both on leashes, walked into the grove, and I walked through a clearing so that I could get to the other side of the grove, which meant that I was bordered by woods from the back property of MetroZoo, and this very thick grove, which nobody could see us in.
+Absolutely, and it was very isolated, very secluded. The grass grew to about 2 or 3 feet high. The dogs loved it; they could run for miles and miles, and it was wonderful. It was absolutely wonderful. On this particular afternoon, I had already walked two of them. It was getting towards sunset, and I went back and got the two most aggressive ones of the pack. They were both males, both weighing approximately 100 pounds. Put them both on leashes, walked into the grove, and I walked through a clearing so that I could get to the other side of the grove, which meant that I was bordered by woods from the back property of MetroZoo, and this very thick grove, which nobody could see us in.
 
 [00:24:56] Art Bell:  
 Yes, along with two hundred pounds of dog.

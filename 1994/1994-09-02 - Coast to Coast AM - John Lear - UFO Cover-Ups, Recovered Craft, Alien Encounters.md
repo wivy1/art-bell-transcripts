@@ -1968,7 +1968,7 @@ How you doing? I want to know if you could tell me anything more about the alien
 [02:16:01] Art Bell:  
 All right, I will. Thank you. Yeah, he's right, John. I have a young man who has what he believes is an alien creature, the body of an alien creature, which is now dried. It's pretty good size. It's very hard to describe, John. I've got very good 35-millimeter photographs of it, and I've got a videotape of it as well. I'm getting them scanned and put up on internet, probably by the middle of next week.
 
-The thing looks the closest I can come, John, is it almost looks bat-like, but it's not a bat. It's pretty good size. It's a couple of feet tall, two or three feet tall, and it is very, very weird. Now, without seeing it, it would be impossible for you to comment. But it supposedly came from Puerto Rico, where there's been quite a bit of UFO activity, hasn't there?
+The thing looks the closest I can come, John, is it almost looks bat-like, but it's not a bat. It's pretty good size. It's a couple of feet tall, 2 or 3 feet tall, and it is very, very weird. Now, without seeing it, it would be impossible for you to comment. But it supposedly came from Puerto Rico, where there's been quite a bit of UFO activity, hasn't there?
 
 [02:16:57] John Lear:  
 Yeah.

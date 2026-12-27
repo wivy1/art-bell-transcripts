@@ -496,7 +496,7 @@ Yeah, the largest chunk which hit Jupiter from Shoemaker-Levy 9, there's been I'
 One kilometer.
 
 [00:38:47] Alan Hale:  
-Yeah, not all that big, really. Of course, there was 20 some chunks of various sizes, and that was about the largest one. So the overall object may have been three or four kilometers or so.
+Yeah, not all that big, really. Of course, there was 20 some chunks of various sizes, and that was about the largest one. So the overall object may have been 3 or 4 kilometers or so.
 
 [00:38:58] Art Bell:  
 Okay, well check me if I'm wrong, but I believe that I read somewhere that the marks left on Jupiter that we were able to observe from these impacts were some of which were the size of Earth.

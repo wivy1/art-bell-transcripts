@@ -822,10 +822,10 @@ Someone's coming up there, and you know this something's going to happen that ma
 How far up? I mean,
 
 [01:46:24] Brad Steiger:  
-Oh, not. I shouldn't say up to the ceiling. I suppose it was you know four or five inches.
+Oh, not. I shouldn't say up to the ceiling. I suppose it was you know 4 or 5 inches.
 
 [01:46:30] Art Bell:  
-Four or five inches. Well, that'd be sufficient.
+4 or 5 inches. Well, that'd be sufficient.
 
 [01:46:33] Brad Steiger:  
 Well, it's enough when you weigh, you know, well over 200 pounds, and all of us guys in the room did.

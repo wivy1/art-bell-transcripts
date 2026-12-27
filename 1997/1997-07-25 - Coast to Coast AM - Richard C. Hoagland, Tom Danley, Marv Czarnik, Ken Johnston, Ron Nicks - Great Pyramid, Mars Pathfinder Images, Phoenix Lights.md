@@ -494,7 +494,7 @@ Okay. Well, I did, like I said before, it did take some explanation before he ap
 Now, as an acoustic expert, could you give us a feel for the acoustics of the place if you were in the King's Chamber and someone was upstairs digging? Could you hear it?
 
 [00:46:01] Tom Danley:  
-Probably not, unless they were out over the middle of the ceiling. Granite actually conducts sound pretty well, and if, in other words, if you're on the other side of the ceiling, even though those slabs are four or five feet thick, that you could-I wouldn't be surprised if you could hear. Maybe you could even hear them working in the area adjacent to that. The thing is, during the day there are so many tourists going in and out that would certainly muffle the sound.
+Probably not, unless they were out over the middle of the ceiling. Granite actually conducts sound pretty well, and if, in other words, if you're on the other side of the ceiling, even though those slabs are 4 or 5 feet thick, that you could-I wouldn't be surprised if you could hear. Maybe you could even hear them working in the area adjacent to that. The thing is, during the day there are so many tourists going in and out that would certainly muffle the sound.
 
 [00:46:37] Richard C. Hoagland:  
 So you could have crews upstairs digging with little picks and adzes in that dark, small, confined, terribly dusty, hot place, filling the bags, which was reason for those rooms, those enlargements. Then hauling them up to the next level chamber, and the tourists coming in down below, one flight down, would never even know it.

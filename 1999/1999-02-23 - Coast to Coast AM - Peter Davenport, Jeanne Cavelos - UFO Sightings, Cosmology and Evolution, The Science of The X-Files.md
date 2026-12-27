@@ -130,7 +130,7 @@ In a moment, I would like to play actually two audio cuts. First from the husban
 Oh, good.
 
 [00:15:32] Peter Davenport:  
-Port Angeles, Washington. This is two and a half days ago, Art, not 30, maybe 40 miles from where I sit. Perhaps a little bit farther. This occurred reportedly. We have one source on this report, but they sound like good sources to me. This occurred at 05:15 hours Pacific time on Sunday, the 21st of February, two and a half days ago. Let me just play the cut. It's about a two-minute cut from the husband describing what went right over their farmhouse, about six or eight miles west of Port Angeles. That's right south of Victoria, British Columbia. Here we go. About a two-minute cut.
+Port Angeles, Washington. This is two and a half days ago, Art, not 30, maybe 40 miles from where I sit. Perhaps a little bit farther. This occurred reportedly. We have one source on this report, but they sound like good sources to me. This occurred at 05:15 hours Pacific time on Sunday, the 21st of February, two and a half days ago. Let me just play the cut. It's about a two-minute cut from the husband describing what went right over their farmhouse, about 6 or 8 miles west of Port Angeles. That's right south of Victoria, British Columbia. Here we go. About a two-minute cut.
 
 [00:16:10] Art Bell:  
 Okay.

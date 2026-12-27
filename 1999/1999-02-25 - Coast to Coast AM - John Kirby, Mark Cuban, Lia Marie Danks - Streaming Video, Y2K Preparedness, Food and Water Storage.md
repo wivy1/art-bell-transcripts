@@ -901,7 +901,7 @@ Let me tell you what we're going to do, and I think this is pretty sneaky. If yo
 No, no matter where you are in the country.
 
 [00:55:42] Lia Marie Danks:  
-Well, you know, yeah, the ground maintains a reasonably cool temperature down there, and if you know sink it down four or five feet in the ground, down in there, you've got a little miniature cellar.
+Well, you know, yeah, the ground maintains a reasonably cool temperature down there, and if you know sink it down 4 or 5 feet in the ground, down in there, you've got a little miniature cellar.
 
 [00:55:55] Art Bell:  
 God, that's a great idea.

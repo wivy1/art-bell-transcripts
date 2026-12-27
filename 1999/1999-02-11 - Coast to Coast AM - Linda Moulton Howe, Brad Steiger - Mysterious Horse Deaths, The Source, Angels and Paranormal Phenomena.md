@@ -1245,7 +1245,7 @@ This is an if you look at it and you compare it to Stonehenge, for example, it's
 Right.
 
 [01:51:19] Art Bell:  
-And now they found something else, some sort of vertical shaft. Now you bear in mind that down there, the water table is at two or three feet. I mean, it's really
+And now they found something else, some sort of vertical shaft. Now you bear in mind that down there, the water table is at 2 or 3 feet. I mean, it's really
 
 [01:51:27] Brad Steiger:  
 Oh yeah,

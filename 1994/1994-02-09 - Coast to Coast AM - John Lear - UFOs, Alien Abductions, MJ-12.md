@@ -1403,7 +1403,7 @@ I've got very good 35-millimeter photographs of it, and I've got a videotape of 
 
 I'm getting them scanned and put up on the internet. Probably by the middle of next week. The thing looks.
 
-The closest I can come, John, is it almost looks bat-like, but it's not a bat. It's pretty good size. It's a couple of feet tall, two or three feet tall, and it is very, very weird.
+The closest I can come, John, is it almost looks bat-like, but it's not a bat. It's pretty good size. It's a couple of feet tall, 2 or 3 feet tall, and it is very, very weird.
 
 Now without seeing it, it would be impossible for you to comment. But it supposedly came from Puerto Rico, where there's been quite a bit of UFO activity, hasn't there?
 

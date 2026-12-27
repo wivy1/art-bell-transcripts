@@ -3469,7 +3469,7 @@ And it reappeared. Well, for me, that meant that the screw went into time, and t
 That could have been.
 
 [02:49:18] Caller 28:  
-All right. Now, he's afraid to go through this thing. Well, we were messing with some fiber optic bundles that were gee, good half inch square and three or four foot long, we had picked up at a show, but we could actually get optical pictures through this thing. Why don't you think about some kind of a fiber optic bundle to poke through there with video equipment on this end to see where it went?
+All right. Now, he's afraid to go through this thing. Well, we were messing with some fiber optic bundles that were gee, good half inch square and 3 or 4 foot long, we had picked up at a show, but we could actually get optical pictures through this thing. Why don't you think about some kind of a fiber optic bundle to poke through there with video equipment on this end to see where it went?
 
 [02:49:41] Art Bell:  
 Well, it's an idea, but this was his life. Now hold tight for a minute. It was his view that the gigantic electrical magnetic field that would be created. People said things like, "Get a long stick and put a video recorder and stick it through."

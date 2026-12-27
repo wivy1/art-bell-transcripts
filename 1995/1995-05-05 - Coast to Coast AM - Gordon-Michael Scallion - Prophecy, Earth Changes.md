@@ -259,7 +259,7 @@ Gordon-Michael Scallion, once again, Gordon. So there we are. The images. What d
 [00:20:21] Gordon-Michael Scallion:  
 It was like a switch. It, it- the mist and all the symbols that were floating immediately grew back into the sphere, and the sphere then grew to about the size of a basketball. Again, it was a purple. All kinds of golden sparks were emanating from it, and it seemed to have a slight motion to it as far as rotating.
 
-And that sphere moved from where it was several feet from the end of my bed and moved onto the bed, about two or three feet above my feet, and slowly started moving towards me.
+And that sphere moved from where it was several feet from the end of my bed and moved onto the bed, about 2 or 3 feet above my feet, and slowly started moving towards me.
 
 And then once again, I really you know I really dug in. I dug my heels in, and just drew back, and the IV bottles once more began to swing, and I can remember trying to scream, having totally forgotten why I was even in the hospital. I could just remember just trying to scream, and nothing came out.
 
