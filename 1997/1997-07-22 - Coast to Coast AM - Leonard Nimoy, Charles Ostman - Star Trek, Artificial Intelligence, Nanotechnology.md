@@ -1853,13 +1853,19 @@ This was the most pungent thing I've ever smelled in my entire life. You know, e
 Well, look. From what I've seen of the chupacabra, if it actually got that close to a person, it would be difficult to tell whose urine you were smelling.
 
 [02:13:39] Caller 14 (Brian):  
-Yeah. Yeah, especially peeing in the arm. But no. Seriously, to top this off, when we encountered this, of course we had the RTO guy radio it in to battalion headquarters or whatever you may be. We were questioned after we came back out of the jungle by people that I've never seen before, which I was told afterwards, which were people called GS-12s.
+Yeah. Yeah, especially being in the Army. But no. Seriously, to top this off, when we encountered this, of course we had the RTO guy radio it in to battalion headquarters or whatever you may be. We were questioned after we came back out of the jungle by people that I've never seen before, which I was told afterwards, which were people called GS-12s.
 
 [02:14:14] Art Bell:  
 Yeah.
 
 [02:14:15] Caller 14 (Brian):  
-And just basically these were plainclothes people.
+And-
+
+[02:14:15] Art Bell:  
+GS-12.
+
+[02:14:15] Caller 14 (Brian):  
+Basically, these were plainclothes people.
 
 [02:14:18] Art Bell:  
 Yeah,
@@ -1871,13 +1877,31 @@ They questioned us.
 They'd be like the men in black, sort of.
 
 [02:14:21] Caller 14 (Brian):  
-Well, damn close to it. Yep. But questioned us about what we saw, what we heard, how many we heard, you know, and they just you know, and we're told, ordered not to speak of it after that at all.
+Well, damn close to it.
+
+[02:14:24] Art Bell:  
+Yep.
+
+[02:14:24] Caller 14 (Brian):  
+But questioned us about what we saw, what we heard, how many we heard, you know, and they just you know, and we're told, ordered not to speak of it after that at all.
 
 [02:14:37] Art Bell:  
-Well,
+Well, yes, but-
 
 [02:14:37] Caller 14 (Brian):  
-You know, me being a private at the time, I'm like, sure, you got it. There's no answer.
+You know, me being a private at the time, I'm like-
+
+[02:14:40] Art Bell:  
+But-
+
+[02:14:40] Caller 14 (Brian):  
+Sure,
+
+[02:14:40] Art Bell:  
+But-
+
+[02:14:41] Caller 14 (Brian):  
+You got it. There's no answer.
 
 [02:14:42] Art Bell:  
 Has it occurred to you that you're in front of a national radio audience?

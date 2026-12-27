@@ -2351,13 +2351,25 @@ Where do we leave off? Oh, the idea you can't somehow bring yourself to quite be
 Symbol, symbology. In other words, grab it, be enlightened, understand slowly what's happening.
 
 [02:53:23] Richard C. Hoagland:  
-But keep in mind that there is a tremendous body of academic study, all right, in our era that says that this is what happens to human culture over and over and over again. Let me give you an example, all right. During World War II in the Pacific, the Western white guy, us, for the first time landed on all kinds of atolls and islands. My father included, all right. And in an effort to stave off the incursion of the Japanese,
+But keep in mind that there is a tremendous body of academic study, all right, in our era that says that this is what happens to human culture over and over and over again. Let me give you an example, all right. During World War II in the Pacific, the Western white guy, us, for the first time landed on all kinds of atolls and islands. My father included, all right. And in an effort to stave off the incursion of the Japanese, right?
 
 [02:53:53] Art Bell:  
-Right? Because my dad was at Guadalcanal. Yes, I know. Okay.
+Because my dad was at Guadalcanal. Yes, I know.
 
-[02:53:56] Richard C. Hoagland:  
-And what we did is we brought in ships and men and supplies and we overnight transformed these isolated, in some sense, idyllic paradises into bustling metropolises in the middle of a vast ocean. Yep. And then the war ended. Yep. And all that had come with that incredible activity suddenly went away.
+[02:53:55] Richard C. Hoagland:  
+Okay. And what we did is we brought in ships and men and supplies and we overnight transformed these isolated, in some sense, idyllic paradises into bustling metropolises in the middle of a vast ocean.
+
+[02:54:13] Art Bell:  
+Yep.
+
+[02:54:14] Richard C. Hoagland:  
+And then the war ended.
+
+[02:54:15] Art Bell:  
+Yep.
+
+[02:54:16] Richard C. Hoagland:  
+And all that had come with that incredible activity suddenly went away.
 
 [02:54:22] Art Bell:  
 Yes.

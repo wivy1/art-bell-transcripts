@@ -553,10 +553,22 @@ Well, it looks as though it has been. I'm sorry.
 Which figure are you referring to?
 
 [01:02:52] Art Bell:  
-I'm referring to an apparent physician who has his finger, a gloved finger, in the mouth.
+I'm referring to an apparent physician who has his finger, a gloved finger-
+
+[01:02:56] Victor:  
+Oh.
+
+[01:02:57] Art Bell:  
+In the mouth.
 
 [01:02:58] Victor:  
-Yes. Well, if his features are not visible, that's the effect of the mask. I did nothing, and I don't believe Rocket has done anything to distort the actual images. That's interesting. In fact, the images are a bit degraded from the VHS copy.
+Yes. Well, if his features are not visible, that's the effect of the mask. I did nothing, and I don't believe Rocket has done anything to distort the actual images.
+
+[01:03:11] Art Bell:  
+That's interesting.
+
+[01:03:11] Victor:  
+In fact, the images are a bit degraded from the VHS copy.
 
 [01:03:15] Art Bell:  
 I'm sure they are. Sure.
@@ -880,7 +892,31 @@ The saucers themselves, I don't believe, have been moved at this time.
 Uh-huh.
 
 [01:31:04] Victor:  
-I believe they will be moved, and I cannot tell you how they will be moved. I have not made a study of the of all of the UFO lore, but I believe. Well, I was told that John Lear made a claim that the that various connected by a vast series of underground tunnels. That's right. Which would allow for these objects to be moved underground. Now, I have no knowledge of that. I have never seen evidence of these tunnels. I find it not hard to believe because I have seen what the beings have allowed humans to do with their technology, and I suppose that if it were part of their plan, they might make this possible. But I believe it's beyond the scope of human engineering to, for instance, connect Edwards Air Force Base to Tonopah or to Area 51. But I certainly believe, even if this is true, and I am not aware of it. That there are no tunnels between Area 51. Well, between S-4 and between and the Utah sites, which is where the cover program is moving on the Michael Air Force Base and the Utah White Sands.
+I believe they will be moved, and I cannot tell you how they will be moved.
+
+[01:31:12] Art Bell:  
+Have they-
+
+[01:31:12] Victor:  
+I have not made a study of the- of all of the UFO lore, but I believe. Well, I was told that John Lear made a claim that the- that various government bases are connected by a vast series of underground tunnels.
+
+[01:31:33] Art Bell:  
+That's right.
+
+[01:31:34] Victor:  
+Which would allow for these saucers to be moved underground. Now, I have no knowledge of that. I have never seen evidence of these tunnels. I find it not hard to believe because I have seen what the beings have allowed humans to do with their technology, and I suppose that if it were part of their plan, they might make this possible. But I believe it's beyond the scope of human engineering to, for instance, connect Edwards Air Force Base to Tonopah or-
+
+[01:32:07] Art Bell:  
+All right.
+
+[01:32:08] Victor:  
+Or to Area 51. But I certainly believe, even if this is true, and I am not aware of it. That there are no tunnels between Area 51. Well, between S-4 and between and the Utah sites, which is where the cover program is moving. The-
+
+[01:32:32] Art Bell:  
+Cover-
+
+[01:32:32] Victor:  
+The Michael Air Force Base and the Utah White Sands.
 
 [01:32:37] Art Bell:  
 So then, the Popular Mechanics story is disinformation.

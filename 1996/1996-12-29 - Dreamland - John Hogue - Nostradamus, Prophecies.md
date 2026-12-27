@@ -456,10 +456,25 @@ He should be scared to death. He should be scared to death because if he's wanti
 No, no, no. That's the only one so far.
 
 [00:55:14] John Hogue:  
-Oh, too bad.
+Oh, too bad. Oh well. I mean, it's sticks and stones and-
 
-[00:55:15] John Hogue:  
-Oh well. I mean, it's sticks and stones and cliche bones don't disturb me much. And if it does, that's something for me to look at. All right. but I was wondering if we maybe it's not the right moment, but you know I am finally on the World Wide Web, and I was wondering if I could say where people could reach me and send their faxes direct.
+[00:55:20] Art Bell:  
+Uh-huh.
+
+[00:55:21] John Hogue:  
+Cliche bones don't disturb me much.
+
+[00:55:24] Art Bell:  
+Uh-huh.
+
+[00:55:24] John Hogue:  
+And if it does, that's something for me to look at.
+
+[00:55:30] Art Bell:  
+All right.
+
+[00:55:31] John Hogue:  
+But I was wondering if we- maybe it's not the right moment, but you know I am finally on the World Wide Web, and I was wondering if I could say where people could reach me and send their faxes direct.
 
 [00:55:43] Art Bell:  
 You may indeed.
@@ -587,19 +602,25 @@ Because we were interpreting them wrong.
 Yes, I think that must be Dolores Cannon you're talking about.
 
 [01:05:42] Caller 5 (Shirley):  
-I think that's you got right.
+I think that's- you've got right. Dolores.
 
 [01:05:44] John Hogue:  
 I have a problem with Dolores. I think she's very sincere. First off, I want to say.
 
-[01:05:48] Art Bell:  
+[01:05:48] Caller 5 (Shirley):  
 Okay.
 
 [01:05:48] John Hogue:  
-But I was on a show, Ancient Prophecies, in on NBC, where they had our interviews back to back. Mm-hmm. And I was rather surprised and shocked that neither her nor her spirit guide has obviously never set foot in Nostradamus's secret study because it was described completely wrong to the one that actually exists today, which you can go see in Salon-de-Provence, in France.
+But I was on a show, Ancient Prophecies, in- on NBC, where they had our interviews back to back.
 
-[01:06:15] Caller 5 (Shirley):  
-Okay.
+[01:05:55] Caller 5 (Shirley):  
+Mm-hmm.
+
+[01:05:56] John Hogue:  
+And I was rather surprised and shocked that neither her nor her spirit guide has obviously never set foot in Nostradamus's secret study because it was described completely wrong to the one that actually exists today, which you can go see in Salon-de-Provence, in France.
+
+[01:06:14] Caller 5 (Shirley):  
+Oh. Okay.
 
 [01:06:16] John Hogue:  
 So the problem with channeling is there are very few channelers that I that really measure up to their own press clippings.

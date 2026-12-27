@@ -1368,7 +1368,13 @@ Well, to make a long story short, he became interested in that same fact, and th
 Sure.
 
 [02:03:50] Caller 9 (Greg):  
-And in fact, when they executed someone, they didn't tell them exact date. They would just tell them kind of a roundabout date. So they would rush in, grab him off his bunk, run him outside, and slam him down and whack. Yep. And perhaps that's why the brain maybe still had some awareness because he was so surprised. But anyway, he noticed ahead. Sounds rather morbid, but ahead was the man's eyes were flickering, and he called his name, and the eyes followed him.
+And in fact, when they executed someone, they didn't tell them exact date. They would just tell them kind of a roundabout date. So they would rush in, grab him off his bunk, run him outside, and slam him down and whack.
+
+[02:04:03] Art Bell:  
+Yep.
+
+[02:04:04] Caller 9 (Greg):  
+And perhaps that's why the brain maybe still had some awareness because he was so surprised. But anyway, he noticed a head. Sounds rather morbid, but a head was- the man's eyes were flickering, and he called his name, and the eyes followed him.
 
 [02:04:21] Art Bell:  
 Well, look, I can even help you out. I've got a fax here. Let me read it to you from Ron in Birmingham, Alabama. Re guillotine, dear Art. I believe that I've heard of at least one case in which the condemned prisoner told the executioner he was going to try an experiment, and the executioner reported that after the prisoner's head was separated from his body, he winked. Whether this is true or not, I can't say. But I've heard doctors and even pathologists say they believed it. If true, it seems to confirm the brain continues to function for at least a while after being separated from the body.

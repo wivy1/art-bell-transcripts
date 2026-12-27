@@ -2543,7 +2543,13 @@ If we put together a group of people and we go over there and have an opening, w
 You're darn right. As a matter of fact, when I go over there, I'll be there in a week, and actually October 4th up on Giza, and I'll have a Hi8 with me, and I will take what I can because Dr. Hawass is going to take myself and my wife on a tour, and when I get back, we'll compare notes.
 
 [03:04:22] Boris Said:  
-Yeah, it'll be terrific, and you know, caller, the thing that the thing about this that's important is right now we're talking to maybe 15 million people, or however many people are listening. I mean, no, never in history has that been possible. Never in history has that been possible. That's true. Are you going to keep it quiet?
+Yeah, it'll be terrific, and you know, caller, the thing that the thing about this that's important is right now we're talking to maybe 15 million people, or however many people are listening. I mean, no, never in history has that been possible. Never in history has that been possible.
+
+[03:04:36] Art Bell:  
+That's true.
+
+[03:04:36] Boris Said:  
+How are you going to keep it quiet?
 
 [03:04:38] Art Bell:  
 Well, you can't.
