@@ -33,7 +33,7 @@ Yes.
 And how you know might come back and have to do it again. I perceive that, along with Christian thought and Asian thought concerning karma, it's been very easy to point to the suffering and add somebody's lot in life for their karmic debt. But in reality, I see it as more profoundly a societal karmic debt that causes such suffering for the masses, as seen in overpopulation, etc., etc. And you know, I would if it came to the conclusion about suffering than to death.
 
 [00:27:41] Art Bell:  
-I'm really unable to grasp. consideration, the greater karmic thing that you're talking about with regard to society's behavior, to me, this is reduced to what I would do myself. How about you?
+I'm really unable to grasp, for my own consideration, the greater karmic thing that you're talking about with regard to society's behavior, to me, this is reduced to what I would do myself. How about you?
 
 [00:27:59] Caller 1:  
 What I would do at the end of life?

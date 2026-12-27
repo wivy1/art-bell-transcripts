@@ -581,13 +581,22 @@ No, this is not. This is much older.
 This is-
 
 [00:29:17] Robert Ghost Wolf:  
-You know, the stories of the native people. When we understand what's been being said for 500 years, and we move into something that I and a few other people refer to as the Red Heart Path, the way for humans to learn the native tradition, nature between the elements it can mean with nature, and they're always talking about their ancestors, that the what they will come back, their ancestors coming back, the ones will come back, our ancestors will come back, and this particular time, the old ones, the old ones will come back, and in this particular time, you go to Yucatan, you go to Belize, you go to Peru, you go up Colorado. You go into places, even in Montana. You go. Well, who did these? And they always refer to them as the old ones. And it's an incredible knowledge, incredible science, incredible mathematics involved in all of these things, and they all had to do with calculations. This is something that Richard and I fought so hard for to try to explain what we could find out from that Miami Circle. Yes. Was that this is the way they built their computers back then? This is how they calculated it, and that brings us to the thing, the situation with the capstone. When you're going and you're playing with a global computer, when you're working with something that's been built deliberately on certain lay lines and certain grid lines for a specific purpose, before you get the whole picture, and if we can scenario, an opportunity, a window where we can go in and study these things with everything that we have now, and as much as we complain about the world, we're more open to being able to do this now than has ever been able to be seen in the history of humanity. Because a lot for Art Bell.
+You know, the stories of the native people. When we understand what's been being said for 500 years, and we move into something that I and a few other people refer to as the Red Heart Path, the way for humans to learn the native tradition, nature between the elements it can mean with nature, and they're always talking about their ancestors, that the what they will come back, their ancestors coming back, the ones will come back, our ancestors will come back, and this particular time, the old ones, the old ones will come back, and in this particular time, you go to Yucatan, you go to Belize, you go to Peru, you go up Colorado. You go into places, even in Montana. You go. Well, who did these? And they always refer to them as the old ones. And it's an incredible knowledge, incredible science, incredible mathematics involved in all of these things, and they all had to do with calculations. This is something that Richard and I fought so hard for to try to explain what we could find out from that Miami Circle-
+
+[00:30:20] Art Bell:  
+Yes.
+
+[00:30:21] Robert Ghost Wolf:  
+Was that this is the way they built their computers back then. This is how they calculated it, and that brings us to the thing, the situation with the capstone. When you're going and you're playing with a global computer, when you're working with something that's been built deliberately on certain lay lines and certain grid lines for a specific purpose, before you get the whole picture, and if we can create a scenario, an opportunity, a window where we can go in and study these things with everything that we have now, and as much as we complain about the world, we're more open to being able to do this now than has ever been able to be seen in the history of humanity.
+
+[00:31:02] Dannion Brinkley:  
+Because a lot for Art Bell.
 
 [00:31:06] Art Bell:  
-Well, I'm just here as a conduit to let you guys tell the story, and this is some damn story.
+Well, I'm just here as a conduit to let you guys tell the story, and this is some damn story. I-
 
-[00:31:11] Dannion Brinkley:  
-I Art, think about it from this way. Here's the capstone. What my inner nature of going through that stuff? I know the room's there, and I can feel and sense things. This is a machine, but in the capstone, especially with the gold, when would it be the most important time in it, if it was a machine.
+[00:31:13] Dannion Brinkley:  
+Art, think about it from this way. Here's the capstone. What my inner nature of going through that stuff? I know the room's there, and I can feel and sense things. This is a machine, but in the capstone, especially with the gold, when would it be the most important time in it, if it was a machine.
 
 [00:31:31] Art Bell:  
 Dan, you and I both know Zahi is one of the most stubborn individuals on the face of the globe, perhaps short of yourself.
