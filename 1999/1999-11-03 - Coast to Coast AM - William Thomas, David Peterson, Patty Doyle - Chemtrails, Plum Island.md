@@ -462,16 +462,16 @@ Well,
 I really mean that.
 
 [00:52:20] William Thomas:  
-I hear you, Art, and I can only answer by saying, for myself and anyone else interested in related stories, safety lies in publication, and in broadcasting this material. Yeah, and you have published. You have a book
+I hear you, Art, and I can only answer by saying, for myself and anyone else interested in related stories, safety lies in publication, and in broadcasting this material.
 
-[00:52:38] Art Bell:  
-Which I want to make everybody aware of. What is your book? Actually, you've got two. But
+[00:52:35] Art Bell:  
+Yeah, and you have published. You have a book which I want to make everybody aware of. What is your book? Actually, you've got two. But
 
 [00:52:43] William Thomas:  
-I have two that are very germane to our discussion tonight. Scorched Earth talks about the bio-war experiments over America. Bringing the War Home talks about Gulf War illness, a very secret American program, a White House program. Make that to supply Saddam Hussein with germ weapons. It talks about the mycoplasma, which is now rampant in the population, and most importantly, gives a chapter on treatment, not only of the mycoplasma, but in these immune-defeating biowarfare agents and Bringing the War Home is available from my publisher through a toll-free number. I urge people to pick it up and become aware. All
+I have two that are very germane to our discussion tonight. Scorched Earth talks about the bio-war experiments over America. Bringing the War Home talks about Gulf War illness, a very secret American program, a White House program. Make that to supply Saddam Hussein with germ weapons. It talks about the mycoplasma, which is now rampant in the population, and most importantly, gives a chapter on treatment, not only of the mycoplasma, but in these immune-defeating biowarfare agents and Bringing the War Home is available from my publisher through a toll-free number. I urge people to pick it up and become aware.
 
 [00:53:26] Art Bell:  
-Right, I know we've got a link, `Amazon.com`. I'm sure has got them also.
+All right. I know we've got a link. `Amazon.com`, I'm sure, has got them also.
 
 [00:53:31] William Thomas:  
 Yes,
@@ -1303,13 +1303,7 @@ No, I'm with you all the way, sir. In other words, why would a government want t
 Thank you, Art. Art, I'd like to take a minute to answer a major objection which you raised, rightly so, to this argument of killing the goose and why a government would want to do this. Yes, I am, after some 10 months of research, in possession of enough documentation to state right now that it is aging populations that threaten to kill the golden goose. This is very worrisome to governments and particularly to corporations who have discounted the wisdom incorporated in elderly folks and look at these people as not contributing dollars to society as useless eaters that must be supported and thereby threatening the corporate bottom line, and I am convinced more and more as I get into this research that we are looking at 70 years of research by the Rockefellers primarily, Merck Pharmaceutical, whose founder was the first head of the U.S. bio-war program, and other corporations and very large families to eliminate the useless eaters. And here's my hypothesis, and here is actually what I am seeing around the chemtrails.
 
 [02:01:22] Art Bell:  
-Actually, the whole thing is rather hypothetical. I understand where you're going, but it is hypothetical,
-
-[02:01:28] William Thomas:  
-Isn't
-
-[02:01:28] Art Bell:  
-It?
+Actually, the whole thing is rather hypothetical. I understand where you're going, but it is hypothetical, isn't it?
 
 [02:01:29] William Thomas:  
 I don't think the AIDS outbreak could be called hypothetical.

@@ -410,7 +410,7 @@ You're saying 15,000 have died. Is that correct?
 That's correct.
 
 [00:46:07] Art Bell:  
-15,000. That's a lot of deaths. And just as we were coming to the top, they are. I said, "Well, what does it say on all of these fifteen thousand death certificates?"
+15,000. That's a lot of deaths. And just as we were coming to the top of the hour, I said, "Well, what does it say on all of these fifteen thousand death certificates?"
 
 [00:46:17] Joyce Riley:  
 Some of them cite cardiomyopathy or enlarged heart. The title idiopathic cardiomyopathy, meaning the heart enlarged. We don't know why. And the lay term for that is now being called the exploding heart syndrome. We believe and have seen that when the Mycoplasma incognitus attacks the heart, it causes the heart to enlarge. They have a very fast pulse rate, and they end up getting a heart essentially the size of their chest cavity. Upon death, an autopsy is done, and a very large heart is found. Well, obviously, that is not a "quote unquote" Gulf War illness. That is simply cardiomyopathy. However, it really is a byproduct of the Gulf War because we're seeing these 27-year-old men that are dying of this, and also 27-year-old men that are on transplant lists to receive heart transplants. And I have received phone calls from many of them. The other thing that we are seeing is severe staph and strep infections. I have in front of me pictures of a young man who went to the Persian Gulf as a very healthy, robust paratrooper, and when he returned, he had an incredible staph infection. The family was told by the VA, "We will have to remove his entire skin." It was done. I literally have those pictures in front of me of this young man.
