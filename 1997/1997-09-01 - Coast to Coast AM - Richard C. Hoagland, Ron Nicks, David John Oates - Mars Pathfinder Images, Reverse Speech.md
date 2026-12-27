@@ -2197,7 +2197,7 @@ At one level, this is planetary security. Remember, we now have an addition to t
 Sure.
 
 [03:01:08] Richard C. Hoagland:  
-He has been getting a consistent refrain of hiding, of duplicity, of lying, of dual agendas, of black projects, of secret weapons, of strange missions, of not being forthcoming. Now that's not coming from Ron or me or the Enterprise mission. That's a completely separate take on what people saying in the Jungian subconscious compared to the objective data, which are the photographs
+He has been getting a consistent refrain of hiding, of duplicity, of lying, of dual agendas, of black projects, of secret weapons, of strange missions, of not being forthcoming. Now that's not coming from Ron or me or the Enterprise Mission. That's a completely separate take on what people saying in the Jungian subconscious compared to the objective data, which are the photographs
 
 [03:01:37] Art Bell:  
 Themselves. All right, may I ask this of you, Richard or Ron, both of you really, because it's a good question for both of you, and it is the following: If you disregard all of the information that you two have, and you simply looked at what NASA has shown us or told us they have we found anything on Mars that is an eye popper, a jaw dropper? In other words, other than what you gentlemen have, has NASA announced anything that's a jaw dropper, or have they found rocks?

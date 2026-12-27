@@ -2589,7 +2589,7 @@ The more you look, the more you see. Right.
 It's your white bird.
 
 [02:42:02] Richard C. Hoagland:  
-And there's more. Wait till you see what I'm gonna have in part two on the Enterprise mission.
+And there's more. Wait till you see what I'm gonna have in part two on the Enterprise Mission.
 
 [02:42:06] Art Bell:  
 Dark Matter. It's your turn with Richard. Hello. Oh. Going going once.

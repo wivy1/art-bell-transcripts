@@ -1308,13 +1308,13 @@ Okay. Well, let me give you one more data point, and then we can talk about wher
 Oh.
 
 [01:29:49] Richard C. Hoagland:  
-And my assistant Kerry Clark and my editor of the Martian Horizons, which by the way we got to change now because we've renamed the Mars mission the Enterprise mission.
+And my assistant Kerry Clark and my editor of the Martian Horizons, which by the way we got to change now because we've renamed the Mars mission the Enterprise Mission.
 
 [01:29:59] Art Bell:  
 Yes,
 
 [01:30:00] Richard C. Hoagland:  
-It's somewhat archaic to have a journal called Martian Horizons. So we're thinking of changing the name, maybe Planetary Horizons or something like that. Anyway, Susan and Kerry were in attendance. I was supposed to go to this dinner and sit on the front row table and listen to Maggie Thatcher talk about the 21st century. And unfortunately, I was ill, so they represented the Enterprise mission in my absence. They carried a tape recorder with them.
+It's somewhat archaic to have a journal called Martian Horizons. So we're thinking of changing the name, maybe Planetary Horizons or something like that. Anyway, Susan and Kerry were in attendance. I was supposed to go to this dinner and sit on the front row table and listen to Maggie Thatcher talk about the 21st century. And unfortunately, I was ill, so they represented the Enterprise Mission in my absence. They carried a tape recorder with them.
 
 [01:30:25] Art Bell:  
 Yes.
@@ -1559,7 +1559,7 @@ I am being a little facetious.
 Yes, I understand.
 
 [01:43:02] Richard C. Hoagland:  
-In fact, there are physicists who are in discussion with us, and we're going to be putting their papers on the website. This is what now comes from having our own enterprise mission website. We are going to begin to provide not just data on the Moon and Mars, but also on all of these collateral areas of interest. We're going to put on papers, references, commentary, Discussions with real scientists on the real cutting edge, and we're going to bring up very important questions, conundrums, mysteries alike. Why is the gravitational constant currently different than it was when you and I learned physics in high school? And why are current cutting-edge labs in New Zealand, in Germany, and here in the United States, Los Alamos, all getting different values when they're trying to measure this most fundamental of constants? By which, by the way, NASA uses every time it calculates how to send a space probe or a spacecraft anywhere off the planet, it has to use this constant of proportionality as part of its iterations of motions of the solar system.
+In fact, there are physicists who are in discussion with us, and we're going to be putting their papers on the website. This is what now comes from having our own Enterprise Mission website. We are going to begin to provide not just data on the Moon and Mars, but also on all of these collateral areas of interest. We're going to put on papers, references, commentary, Discussions with real scientists on the real cutting edge, and we're going to bring up very important questions, conundrums, mysteries alike. Why is the gravitational constant currently different than it was when you and I learned physics in high school? And why are current cutting-edge labs in New Zealand, in Germany, and here in the United States, Los Alamos, all getting different values when they're trying to measure this most fundamental of constants? By which, by the way, NASA uses every time it calculates how to send a space probe or a spacecraft anywhere off the planet, it has to use this constant of proportionality as part of its iterations of motions of the solar system.
 
 [01:44:18] Art Bell:  
 Right.
@@ -2260,7 +2260,7 @@ And there is a tyranny of inaccurate information. So while we have personal free
 Art, it's even more basic. When Ben Franklin was asked by that nameless woman after the Continental Congress, you know, in Philadelphia, what kind of a government we had, and he said to her, "Madam, a republic." If we can. He also then added, "If you can keep it,
 
 [02:26:14] Richard C. Hoagland:  
-The keep it part is you got to do your homework. You can't turn this over to experts. And what we've done is turned over our lives, our reality, to a bunch of experts. What I'm trying to do in this investigation, with the help of some very dear friends and colleagues, and more growing every day, and now democratized through this marvelous new tool called the internet, where we launch the enterprise mission this evening to boldly go where someone has gone before. We are trying to democratize a process. It's not so much that we have wisdom, sir. It's that we have a process for ultimately, if we you know live long enough, acquiring a modicum of wisdom. Everybody can do this. This is not, pardon the pun, rocket science. All you got to do is go back to basics and start asking questions of how does the world really work, and don't listen to Ted Koppel, a lot, some, but not a lot.
+The keep it part is you got to do your homework. You can't turn this over to experts. And what we've done is turned over our lives, our reality, to a bunch of experts. What I'm trying to do in this investigation, with the help of some very dear friends and colleagues, and more growing every day, and now democratized through this marvelous new tool called the internet, where we launch the Enterprise Mission this evening to boldly go where someone has gone before. We are trying to democratize a process. It's not so much that we have wisdom, sir. It's that we have a process for ultimately, if we you know live long enough, acquiring a modicum of wisdom. Everybody can do this. This is not, pardon the pun, rocket science. All you got to do is go back to basics and start asking questions of how does the world really work, and don't listen to Ted Koppel, a lot, some, but not a lot.
 
 [02:27:13] Art Bell:  
 As a reference, at least, West of the Rockies, you're on the air with Richard C. Hoagland in New York. Hello. Hello. Where are you?
@@ -3120,7 +3120,7 @@ I just want to say what a great honor it is to talk to Mr. Hoagland. I bought hi
 Yes.
 
 [03:05:09] Caller 12 (Steve):  
-I was interested in knowing if I could contact. We downloaded some photographs some photographs from Art's web on the Clementine photos, and there's an address here for the Enterprise mission. Yes, in Weehawken, New Jersey. That's right. Now I wrote them about a month ago, and I haven't received a response.
+I was interested in knowing if I could contact. We downloaded some photographs some photographs from Art's web on the Clementine photos, and there's an address here for the Enterprise Mission. Yes, in Weehawken, New Jersey. That's right. Now I wrote them about a month ago, and I haven't received a response.
 
 [03:05:27] Richard C. Hoagland:  
 That's probably because our staff was overstressed with the press conference and all the stuff that was hitting the fan afterwards. Okay. But we've had people, then literally volunteers, mailing and faxing and writing to their heart's content. So you will probably get a response this week.

@@ -927,7 +927,7 @@ Well, I think that if you, you know, as we know, there are a number of witnesses
 The CAUS initiative. It's been out for a year. Steven won't even give me one of his witnesses.
 
 [01:58:10] Art Bell:  
-All right, gentlemen. Hold on, hold on a second. Richard, we are out of time. Enterprise mission has survived. You'll be going back to New Mexico shortly, and we'll have an update from Richard C. Hoagland. So, Richard, I've got to say thank you, my friend. As usual, and have a safe trip home.
+All right, gentlemen. Hold on, hold on a second. Richard, we are out of time. Enterprise Mission has survived. You'll be going back to New Mexico shortly, and we'll have an update from Richard C. Hoagland. So, Richard, I've got to say thank you, my friend. As usual, and have a safe trip home.
 
 [01:58:29] Richard C. Hoagland:  
 And a happy New Year to you.

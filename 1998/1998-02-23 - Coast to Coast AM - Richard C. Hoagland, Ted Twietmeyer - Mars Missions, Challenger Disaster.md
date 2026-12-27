@@ -77,7 +77,7 @@ Which is a duplicate. It's the backup flight hardware from the missing Mars Obse
 The one that was lost in space.
 
 [00:08:52] Richard C. Hoagland:  
-Lost in space. Yes, under curious circumstances, to say the least. It also carries a number of other instruments, you know, imaging in the infrared, measurements of global magnetic fields, measurements of electrified particles, but primarily we in the Enterprise mission are concerned with the images because those are the data that can either confirm or deny the hypothesis that on the surface of Mars,
+Lost in space. Yes, under curious circumstances, to say the least. It also carries a number of other instruments, you know, imaging in the infrared, measurements of global magnetic fields, measurements of electrified particles, but primarily we in the Enterprise Mission are concerned with the images because those are the data that can either confirm or deny the hypothesis that on the surface of Mars,
 
 [00:09:19] Art Bell:  
 At Cydonia, at
@@ -569,13 +569,13 @@ At that time, you and I called for concerned Americans who gave a damn about thi
 Paid for by the taxpayers.
 
 [00:36:38] Richard C. Hoagland:  
-That's right. And NASA got the word. Now, what we have subsequently learned is that there was a very sophisticated, high-level targeting of the Enterprise mission, and that targeting continues as of tonight. I have received my first death threat. All right.
+That's right. And NASA got the word. Now, what we have subsequently learned is that there was a very sophisticated, high-level targeting of the Enterprise Mission, and that targeting continues as of tonight. I have received my first death threat. All right.
 
 [00:36:55] Art Bell:  
 What?
 
 [00:36:56] Richard C. Hoagland:  
-I have received a death threat in a very interesting and curious way. At the same time, there is a very despicable effort to take away the Enterprise mission headquarters north of Albuquerque as we speak tonight. This is a broad front attack on an effort to simply get this agency to live up to its commitments to the American people and follow what Goldin said last November that we would get to see pictures of Cydonia on this mission, and instead they are now turning off the camera just before the geometry is appropriate.
+I have received a death threat in a very interesting and curious way. At the same time, there is a very despicable effort to take away the Enterprise Mission headquarters north of Albuquerque as we speak tonight. This is a broad front attack on an effort to simply get this agency to live up to its commitments to the American people and follow what Goldin said last November that we would get to see pictures of Cydonia on this mission, and instead they are now turning off the camera just before the geometry is appropriate.
 
 [00:37:28] Art Bell:  
 All right, I'm going to ask again. Who do we fax? What do we say? How do we turn this?
@@ -920,7 +920,7 @@ I agree with you, Richard. Hold on, we're at the bottom of the hour. And having 
 Talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [01:03:43] Art Bell:  
-Good morning. Richard will be right photographs that probably are not going to get taken. If you doubt what we say, go to my website, scroll down to the Enterprise mission, go over there. You can actually read directly from Michael Malin's website the fact that he intends to, in all probability, turn the cameras off prior to the Cydonia photographs. If that bothers you, keep listening.                  All right. One issue that I wish to address with Richard prior to bringing on yet another guest. It will also be a NASA topic, but very different. Richard, I want to read you a fax, and this is right down your alley, and I can't resist, and you can react to it, and we'll move on.
+Good morning. Richard will be right photographs that probably are not going to get taken. If you doubt what we say, go to my website, scroll down to the Enterprise Mission, go over there. You can actually read directly from Michael Malin's website the fact that he intends to, in all probability, turn the cameras off prior to the Cydonia photographs. If that bothers you, keep listening.                  All right. One issue that I wish to address with Richard prior to bringing on yet another guest. It will also be a NASA topic, but very different. Richard, I want to read you a fax, and this is right down your alley, and I can't resist, and you can react to it, and we'll move on.
 
 [01:07:31] Richard C. Hoagland:  
 Okay.
@@ -1895,7 +1895,7 @@ You know, this is fascinating. I have moved so many times in my reasonably young
 Sure.
 
 [02:32:06] Richard C. Hoagland:  
-I mean, why would I possibly want to be in the urban mess of New York when I can walk out on my veranda and look 100 miles away and see mesas and blue sky and watch road runners from my kitchen window and sit typing on the new book, you know, while cats frolic, you know, out in front of the glass. I mean, this is a lifestyle improvement par excellence. And frankly, it's also the enterprise mission headquarters. And somebody's trying to take it away from me, and it ain't gonna work.
+I mean, why would I possibly want to be in the urban mess of New York when I can walk out on my veranda and look 100 miles away and see mesas and blue sky and watch road runners from my kitchen window and sit typing on the new book, you know, while cats frolic, you know, out in front of the glass. I mean, this is a lifestyle improvement par excellence. And frankly, it's also the Enterprise Mission headquarters. And somebody's trying to take it away from me, and it ain't gonna work.
 
 [02:32:38] Art Bell:  
 Well, I concluded the same thing years ago, and at that time there was just barely enough technology to allow somebody like me to do what I do from where I do it. But it's absolutely true, and now the cycle is absolutely complete with the internet connections fast, satellite technology available. I've got it all here. I've got as much as any major city newsroom has, and maybe more.

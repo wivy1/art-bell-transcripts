@@ -686,7 +686,7 @@ It is dawn here on the East Coast for both of us.
 Might as well stick with it.
 
 [01:14:30] Art Bell:  
-Yes. All right. Very good, gentlemen. Stand by. Richard C. Hoagland of the Enterprise mission, Apollo 14 astronaut, Doctor Edgar Mitchell. Back in a moment. We'll tell you how to get their materials. Get a pencil. When we come back, we'll go through all that. I'm Art Bell. This is CBC. Richard
+Yes. All right. Very good, gentlemen. Stand by. Richard C. Hoagland of the Enterprise Mission, Apollo 14 astronaut, Doctor Edgar Mitchell. Back in a moment. We'll tell you how to get their materials. Get a pencil. When we come back, we'll go through all that. I'm Art Bell. This is CBC. Richard
 
 [01:14:55] Richard C. Hoagland:  
 Was the guy. Yeah. Okay. Sure.
