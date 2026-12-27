@@ -302,7 +302,13 @@ I read a book called Subterranean by this guy named James Rollins that talked ab
 Yes, I've heard this
 
 [00:35:24] Caller 3:  
-In Antarctica in a cavern, and these people are going over there, and they're in their. I mean, these creatures are like mammal reptilians, and then they could feel like they could have babies as well as tear you up.
+In Antarctica in a cavern, and these people are going over there, and they're in their. I mean, these creatures are like mammal reptilians.
+
+[00:35:33] Art Bell:  
+Well, you never know.
+
+[00:35:33] Caller 3:  
+And then they could feel like they could have babies as well as tear you up.
 
 [00:35:37] Art Bell:  
 Baby reptilians?
@@ -413,16 +419,28 @@ It was in a man's voice.
 Yes, I could actually, when I pulled the cover over, I knew it was right there in front of me or side of my bed, and I could see him. He leaned over and said "boo," and I was- I thought I was going to have a heart attack. Yes. And yet, none of my bolts on my door were undone. The windows were all locked, and I sat there and I thought, My God, I can't believe this! And it was about 12:30 or 1 o'clock in the morning.
 
 [00:39:53] Art Bell:  
-That's really something. I have, you have no idea how I appreciate your call. Thank you. Okay. Take care. Bye. There's another one, and so they just flood, flood, flood in. I think the man who sent me this letter really has a good handle on what it is. It is by far the best technical explanation that you can glom onto that makes sense. I may read this email again. I may read it again. I wonder if we can get it posted. Let me see. Not yet. Oh, wait a minute. Let me do a reload here. No, not yet. It's likely that Keith may not have kept it. I did forward this to Keith, but it was a few days ago. So I'd love to get it up on the website and let you read it at your leisure. We'll see. I'll talk to Keith during the break. West of the Rockies. You're on the air. Good morning.
+That's really something. I have, you have no idea how I appreciate your call. Thank you.
+
+[00:39:58] Caller 4 (Ruth):  
+Okay. Thank-
+
+[00:39:58] Art Bell:  
+Take care. Bye. There's another one, and so they just flood, flood, flood in. I think the man who sent me this letter really has a good handle on what it is. It is by far the best technical explanation that you can glom onto that makes sense. I may read this email again. I may read it again. I wonder if we can get it posted. Let me see. Not yet. Oh, wait a minute. Let me do a reload here. No, not yet. It's likely that Keith may not have kept it. I did forward this to Keith, but it was a few days ago. So I'd love to get it up on the website and let you read it at your leisure. We'll see. I'll talk to Keith during the break. West of the Rockies. You're on the air. Good morning.
 
 [00:40:51] Caller 5 (Vicki):  
-Good morning, Art. Hello. Yes. Nice to talk to you. This is Vicki in California.
+Good morning, Art. Hello.
+
+[00:40:52] Art Bell:  
+Yes.
+
+[00:40:52] Caller 5 (Vicki):  
+Nice to talk to you. This is Vicki in California.
 
 [00:40:54] Art Bell:  
 Hi, Vicki.
 
 [00:40:56] Caller 5 (Vicki):  
-I loved that theory that you read. That was great.
+Hi. I loved that theory that you read. That was great.
 
 [00:40:59] Art Bell:  
 Not bad, huh?
@@ -431,13 +449,19 @@ Not bad, huh?
 Yeah, and it makes so much sense. It goes along with those tenets in like metaphysics where everything exists in the state of vibration. It would make perfect sense, and I thought it was really astute that you said that they were younger people and think about all the kids doing video games and that kind of thing all the time.
 
 [00:41:17] Art Bell:  
-Well, the majority of the people calling me about this have been in their at the latest thirties, mostly then twenties, and then teens. That's really intriguing, isn't it?
+Well, the majority of the people calling me about this have been in their at the latest thirties, mostly then twenties, and then teens.
+
+[00:41:25] Caller 5 (Vicki):  
+Uh-huh.
+
+[00:41:25] Art Bell:  
+That's really intriguing, isn't it?
 
 [00:41:27] Caller 5 (Vicki):  
-It makes a lot of sense. Enjoy your show a lot.
+It makes a lot of sense. Enjoy your show a lot. Thank you.
 
 [00:41:30] Art Bell:  
-Thank you. Oh, well, thank you, and take care. East of the Rockies, you're on the air. Good morning.
+Oh, well, thank you, and take care. East of the Rockies, you're on the air. Good morning.
 
 [00:41:34] Caller 6 (Iron Mike):  
 Hey, how you doing, Art?

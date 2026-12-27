@@ -1046,7 +1046,7 @@ Well, there's no nothing in the Constitution that says the president should be t
 Sure, go ahead.
 
 [01:14:37] Ed Dames:  
-Bear with me about this-just this kind of thing. It's fairly contemporary. It's about, oh, I'd say maybe four years old. This is a story-a four-year-old story. Do you remember Jennifer Harbury?
+Bear with me about this-just this kind of thing. It's fairly contemporary. It's about, oh, I'd say maybe one, two, three, four years old. This is a story-a four-year-old story. Do you remember Jennifer Harbury?
 
 [01:14:51] Art Bell:  
 No.
@@ -1474,7 +1474,19 @@ No.
 No. Okay. West of the Rockies, you're on the air with Major Ed Dames and Art Bell. Hi.
 
 [01:40:15] Caller 8:  
-Hi, Art. Hello. Hi. First of all, Art, I want to tell you that the things that you did with the mass populace, doing positive things, yes, and bringing it. No, I must be very adamant that nothing negative will ever happen on a spiritual level or physiological level when you do things from your heart to try to help others and do good things, and know that you're afraid of repercussions, negative repercussions. There will never be never negative repercussions.
+Hi, Art.
+
+[01:40:16] Art Bell:  
+Hello.
+
+[01:40:16] Caller 8:  
+Hi. First of all, Art, I want to tell you that the things that you did with the mass populace, doing positive things.
+
+[01:40:25] Art Bell:  
+Yes.
+
+[01:40:25] Caller 8:  
+And bringing it. No, I must be very adamant that nothing negative will ever happen on a spiritual level or physiological level when you do things from your heart to try to help others and do good things. I know that you're afraid of repercussions, negative repercussions. There will never be never negative repercussions.
 
 [01:40:46] Art Bell:  
 Well, I hear you saying that, but I think that it is proper to be somewhat afraid of or respectful of something that you don't understand.

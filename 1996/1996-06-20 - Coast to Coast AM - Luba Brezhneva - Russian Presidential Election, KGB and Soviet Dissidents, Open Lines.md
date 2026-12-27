@@ -1231,7 +1231,13 @@ Yeah, I know. He's saying he used Calvary as one of his targets. And the thing I
 All right. Well, if he gets back on, you can ask him that. But he's not here now, so you sure can't. First-time caller line, you're on the air. Hello.
 
 [01:56:09] Caller 18:  
-Yeah. Hi there, Art. Hi. Wow, I'm amazed I got through. I had one question for you first before I made my comment. The other night you made a, you were holding something in your hand there. Have you ever announced what that is?
+Yeah. Hi there, Art.
+
+[01:56:10] Art Bell:  
+Hi.
+
+[01:56:11] Caller 18:  
+Wow, I'm amazed I got through. I had one question for you first before I made my comment. The other night you made a, you were holding something in your hand there. Have you ever announced what that is?
 
 [01:56:21] Art Bell:  
 No, I wasn't holding in my hand. I had it sitting over here. Yeah, it was dolphins jumping.
@@ -1397,7 +1403,19 @@ Let's get Jello and Jack on the same ticket, and we're free.
 I'm serious.
 
 [02:11:08] Art Bell:  
-I know that's what's that's what's so scary about it. We're doomed. We are doomed, and you're at the head of the parade.
+I know. That's what's-
+
+[02:11:09] Caller 21:  
+I'm dead serious.
+
+[02:11:10] Art Bell:  
+That's what's so scary about it. We're doomed.
+
+[02:11:13] Caller 21:  
+We are doomed.
+
+[02:11:13] Art Bell:  
+We're doomed, and you're at the head of the parade.
 
 [02:11:16] Caller 21:  
 I am at the head and I'm waving the flag.

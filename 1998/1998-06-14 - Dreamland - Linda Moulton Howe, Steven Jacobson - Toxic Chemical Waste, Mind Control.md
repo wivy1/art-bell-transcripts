@@ -884,7 +884,19 @@ Sure, and I think we're already at that point because of the situation with mone
 Okay, let's ask the audience some questions or allow them to ask you some. First-time caller line, you're on the air with Steven Jacobson. Hello.
 
 [01:28:27] Caller 1 (Steven):  
-Hello. Good morning. Good evening, Mr. Bell, Mr. Jacobson. Hello, you both. My name is also Steven. I'm calling from Hampton, Virginia.
+Hello. Good morning. Good evening, Mr. Bell.
+
+[01:28:29] Art Bell:  
+Yes.
+
+[01:28:29] Caller 1 (Steven):  
+Mr. Jacobson. Nice-
+
+[01:28:30] Steven Jacobson:  
+Hello.
+
+[01:28:31] Caller 1 (Steven):  
+You both. My name is also Steven. I'm calling from Hampton, Virginia.
 
 [01:28:35] Art Bell:  
 Okay.
@@ -905,7 +917,13 @@ Okay. Okay. All right. All right.
 I had to take some issue with some of the points that Mr. Jacobson is bringing up tonight. I don't feel. Excuse me. I don't feel he's giving listeners and viewers credit for their intelligence by assuming that they are so easily mind controlled. Now, granted, surely the media wants to get ratings. They're in the business of attracting viewers and listeners.
 
 [01:29:13] Art Bell:  
-That's right. Yes.
+That's right.
+
+[01:29:13] Caller 1 (Steven):  
+But-
+
+[01:29:13] Art Bell:  
+Yes.
 
 [01:29:14] Caller 1 (Steven):  
 In my 25 years of broadcasting, I was never a part of any type of subliminal broadcasting or any.
@@ -917,10 +935,10 @@ All right. Well, let me stop you right there. I am in the same business you were
 Yes, sir.
 
 [01:29:27] Art Bell:  
-And I am probably the third or fourth most listened to talk show host in America.
+And I am probably the third or fourth most listened to talk show host in America, right?
 
 [01:29:31] Caller 1 (Steven):  
-Right. You are.
+That you are.
 
 [01:29:33] Art Bell:  
 Okay. That's why I asked Steven earlier. At what level of a large broadcast, of multinational corporation, even would there be awareness? And he said only at the very top. And so I didn't pursue it for the same reason. I think you can't pursue it. I mean, how do you know that there were not messages inserted at some level, way past you, before what you were had on the air was being transmitted, or that you unintentionally transmitted a material that would have affected people. The answer is you can't know. Either can I.
@@ -944,34 +962,52 @@ My answer to him would be that I felt in my years of broadcasting, and you know,
 Oh yeah.
 
 [01:30:51] Caller 1 (Steven):  
-That you get close enough to the engineers, to the owner, to your bosses, your coworkers, that you know what's going on. It's a ratings business. You're trying to attract the most amount of listeners that you can. But I never had anyone come up to me and tell me that they thought they were being affected subliminally. I can't say I was the most popular announcer in town. It wasn't that way. No.
+That you get close enough to the engineers, to the owner, to your bosses, your coworkers, that you know what's going on. It's a ratings business. You're trying to attract the most amount of listeners that you can. But I never had anyone come up to me and tell me that they thought they were being affected subliminally. I can't say I was the most popular announcer in town. It wasn't that way.
 
 [01:31:21] Art Bell:  
-What what you're doing? And is you're saying?
+No, what you're doing is you're saying, "Look, I always said what I wanted to say."
 
-[01:31:25] Caller 1 (Steven):  
-Look, I always said what I wanted to say. I was a free agent.
+[01:31:28] Caller 1 (Steven):  
+Right.
 
-[01:31:29] Art Bell:  
-Right. Blah blah blah, and I would say exactly the same thing. Believe me, I would say the same thing. But the way Mr. Jacobson put this to me, he stopped me because how do I know that at some other point something is not being inserted that I know nothing about? I can't be absolutely certain of that.
+[01:31:28] Art Bell:  
+"I was a free agent."
+
+[01:31:29] Caller 1 (Steven):  
+Right.
+
+[01:31:30] Art Bell:  
+Blah blah blah, and I would say exactly the same thing. Believe me, I would say the same thing. But the way Mr. Jacobson put this to me, he stopped me because how do I know that at some other point something is not being inserted that I know nothing about? I can't be absolutely certain of that.
 
 [01:31:49] Caller 1 (Steven):  
 Well, if there were any, if he's suggesting that possibly the FCC was involved in this, I would say absolutely not. They have so dropped all restrictions on what radio stations can do; they don't really care anymore.
 
 [01:32:04] Art Bell:  
-Well,
+Well, that was-
 
 [01:32:04] Caller 1 (Steven):  
-That was they're in the business of license.
+They're in the business of license.
 
 [01:32:06] Art Bell:  
-Look, look, that would strengthen, not weaken, his argument.
+Look, look, that would strengthen, not weaken, his argument. You're right; they've deregulated like crazy.
 
-[01:32:10] Caller 1 (Steven):  
-You're right; they've deregulated like crazy. They've barely got staff to watch over things.
+[01:32:12] Caller 1 (Steven):  
+Yeah.
 
-[01:32:14] Art Bell:  
-That would strengthen his argument. I'm sorry to say, I'm not saying it's so. I'm saying I'm willing to consider it. I appreciate your call, sir.
+[01:32:12] Art Bell:  
+They've barely got staff to watch over things. That would strengthen his argument. I'm sorry to say.
+
+[01:32:18] Caller 1 (Steven):  
+Well-
+
+[01:32:18] Art Bell:  
+I'm not saying it's so. I'm saying-
+
+[01:32:19] Caller 1 (Steven):  
+No.
+
+[01:32:19] Art Bell:  
+I'm willing to consider it. I appreciate your call, sir.
 
 [01:32:22] Caller 1 (Steven):  
 That's all right. Thank you.

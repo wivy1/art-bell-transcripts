@@ -1189,16 +1189,16 @@ There may now be a medical explanation for shadow people. Now, I'll talk to you 
 Yeah. Hi.
 
 [02:18:27] Art Bell:  
-Hello. Hello.
+Hello.
 
 [02:18:28] Caller 25 (Greg):  
-Hi. This is Greg.
+Hello. Hi. This is Greg.
 
 [02:18:30] Art Bell:  
 We've got that part out of the way. Greg in Los Angeles, right?
 
 [02:18:33] Caller 25 (Greg):  
-Yeah. Yeah. This is Greg. Hi. Hey. Thanks for taking my call. It was a couple of weeks ago on a Saturday night. I heard you talking about a like a military official that was discussing the result if we fail in our war on terror and how important it is. And I never caught the name of that general or whoever it was you were talking about.
+Yeah. Yeah. This is Greg. Hi. Hey. Thanks for taking my call. It was a couple of weeks ago on a Saturday night. I heard you talking about a like a military official that was discussing the end result if we fail in our war on terror and how important it is. And I never caught the name of that general or whoever it was you were talking about.
 
 [02:18:55] Art Bell:  
 Uh huh. Well, I'll tell you what I'll do. I'll try and dig it out for you if I can. And I'm sorry, but it was quite a long piece. It took the best part of the first segment of the show to read it. And yes, it was about the war on terror and whether or not it could be lost or what losing the war on terror would actually mean. So I'll try and dig it out for you. I don't have the name offhand. First, make that wild card line. You're on the air. Hello.

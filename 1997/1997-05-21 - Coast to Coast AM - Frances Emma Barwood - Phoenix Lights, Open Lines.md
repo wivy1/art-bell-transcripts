@@ -701,10 +701,16 @@ Hear, hear.
 And if you know he could put us here, why couldn't he put some people other places? And so, you know, while I've never seen anything and I'm totally skeptical, I do want to see something. I, I feel you know it's let's just keep an open mind and look at everything.
 
 [00:51:20] Art Bell:  
-I share that view. Wildcard line, you're on the air with Councilwoman Frances Barwood.
+I share that view. Wildcard line, you're on the air with Councilwoman Frances Barwood. Hello.
 
-[00:51:25] Caller 2:  
-Hello. Hi, Art. Hi. Come to Mesa, Frances. So I'll vote for mayor for you over there.
+[00:51:26] Caller 2:  
+Hi, Art.
+
+[00:51:27] Art Bell:  
+Hi.
+
+[00:51:27] Caller 2:  
+Frances. Come to Mesa, Frances. So I'll vote for mayor for you over there.
 
 [00:51:32] Art Bell:  
 You're in Mesa, huh?
@@ -743,7 +749,7 @@ Well, apparently, lots of people, or at least enough people, did grab video came
 Yeah, and I never saw any of the video myself to compare to what I saw. I wish I could have seen some of it.
 
 [00:54:40] Art Bell:  
-Contact Frances Barwood. She needs the support.
+Mm-hmm. Contact Frances Barwood. She needs the support.
 
 [00:54:43] Caller 2:  
 I'll do it.
@@ -1234,7 +1240,7 @@ Hi, Art. This is Phyllis calling from Bellingham, Washington.
 Hello, Phyllis.
 
 [01:19:25] Caller 9 (Phyllis):  
-Hi. I wanted to tell you, since you're talking about this light formation, that about 21 years ago, in August, I think it was of '76, over Bellingham Bay, I saw nine tiny white lights in a V formation, pointed toward Bellingham, which would be due southeast. And I went out on my balcony and looked at them, and they were silent. They were disconnected, and they were about thousand twelve hundred feet from where I am.
+Hi. I wanted to tell you, since you're talking about this light formation, that about 21 years ago, in August, I think it was of '76, over Bellingham Bay, I saw nine tiny white lights in a V formation, pointed toward Bellingham, which would be due southeast. And I went out on my balcony and looked at them, and they were silent. They were disconnected, and they were about a thousand, twelve hundred feet from where I am.
 
 [01:19:55] Art Bell:  
 Did anybody in the city of Bellingham raise any questions or ask for an investigation?

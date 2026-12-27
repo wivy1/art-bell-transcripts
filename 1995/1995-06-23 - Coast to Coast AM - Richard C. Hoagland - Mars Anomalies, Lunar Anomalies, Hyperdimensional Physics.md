@@ -394,11 +394,14 @@ Right?
 [00:26:29] Richard C. Hoagland:  
 And they were planning never to show us any live imagery, which, of course, to me was a dead giveaway.
 
-[00:26:35] Unknown Speaker 1:  
+[00:26:35] Art Bell:  
 Well,
 
 [00:26:35] Richard C. Hoagland:  
 Because if you lock the photos in a drawer or in a computer for six months with today's computer technology, I mean, you're enough of a technophile that you know that you could make the whole damn solar system disappear if I gave you, you know, six months with a paint program or-
+
+[00:26:49] Art Bell:  
+Absolutely.
 
 [00:26:49] Richard C. Hoagland:  
 Photo touch or whatever.
@@ -413,13 +416,16 @@ Which gives credence to the suspicion that maybe there's a hidden agenda. Maybe 
 Well, I'd rather have you do that. Oh. Give me your best shot.
 
 [00:27:40] Richard C. Hoagland:  
-Well, we don't have to speculate because, Art, we found a document. You know, I'm this boring guy that demands evidence. When Stan McDaniel, who was a latecomer to this investigation, who wrote a brilliant report called The McDaniel Report, which is also available to that 800 number, right? Which we can probably give out at some point this morning.
+Well, we don't have to speculate because, Art, we found a document. You know, I'm this boring guy that demands evidence. When Stan McDaniel, who was a latecomer to this investigation, who wrote a brilliant report called The McDaniel Report, which is also available to that 800 number.
+
+[00:27:56] Art Bell:  
+Right.
+
+[00:27:56] Richard C. Hoagland:  
+Which we can probably give out at some point this morning.
 
 [00:27:59] Art Bell:  
-Sure.
-
-[00:27:59] Unknown Speaker 2:  
-Sure.
+Sure. Sure.
 
 [00:27:59] Richard C. Hoagland:  
 When he kind of joined our effort, he came to this completely independent. Now, science is supposed to be, you know, scientists look at stuff, they make some bold speculations, they hypothesize, and then they're supposed to gather more data to try to prove themselves wrong or right. In that process, other scientists are supposed to kind of stand on the sidelines, like a referee, you know, at halftime at the an Oakland Raiders game, be it played in L.A. or in Oakland, and they're supposed to referee. They're supposed to decide if the field is level, if the playing field is level, if the players are playing by the rules. That's what Stan McDaniel did in terms of our independent investigation, looking at our stuff and looking at NASA's response.
@@ -1083,11 +1089,17 @@ Sure.
 [01:05:21] Richard C. Hoagland:  
 And the only thing that I can now look at in hindsight and say that the real danger was from that knowledge was not to all the rest of us; it was to those in control.
 
-[01:05:31] Unknown Speaker 3:  
+[01:05:31] Art Bell:  
 Well.
 
 [01:05:31] Richard C. Hoagland:  
-Because knowledge has a way of undermining control, indeed. Particularly if it's democratized and made available to everybody.
+Because knowledge has a way of undermining control.
+
+[01:05:34] Art Bell:  
+Indeed, but-
+
+[01:05:34] Richard C. Hoagland:  
+Particularly if it's democratized and made available to everybody.
 
 [01:05:37] Art Bell:  
 Indeed, but what you have just laid out-the scenario and reason for the cover-up-is exactly the same scenario the UFO people lay out, exactly the same for the same reasons, and it's virtually, if not the same knowledge, close enough for government work.
@@ -2903,13 +2915,13 @@ When we started looking at the moon in terms of the physics, I said to Erol and 
 Those people would be the people we would call creators.
 
 [02:30:56] Richard C. Hoagland:  
-Well, I'm thinking of them kind of like the cosmic engineers. All
+Well, I'm thinking of them kind of like the cosmic engineers. All right?
 
 [02:31:00] Art Bell:  
-Right. All right. All right.
+Mm-hmm. All right.
 
 [02:31:01] Richard C. Hoagland:  
-There's a great book by Clifford Simak, by that title. It was published in the 1950s. It's a heck of a read. I recommend it strongly. The Cosmic Engineers.
+All right. There's a great book by Clifford Simak, by that title. It was published in the 1950s. It's a heck of a read. I recommend it strongly. The Cosmic Engineers.
 
 [02:31:11] Art Bell:  
 All right. All right.
@@ -3421,13 +3433,13 @@ Oh yes. Good morning, Art. This is Karen in Houston again. How are you?
 Fine, Karen.
 
 [02:59:07] Caller 1 (Karen):  
-All right. I'm glad Mr. Hoagland's still on the line. I don't have your program here now.
+All right. I'm glad Mr. Hoagland's still on the line. I don't have your program here now, but I-
 
 [02:59:11] Art Bell:  
 I understand.
 
 [02:59:12] Caller 1 (Karen):  
-Okay. I've got a comment to make. A short comment that I have a, I think a really good question to ask, Mr. Hoagland.
+Okay. I've got a comment to make. A short comment, then I have a, I think a really good question to ask Mr. Hoagland.
 
 [02:59:17] Art Bell:  
 All right, quickly.
