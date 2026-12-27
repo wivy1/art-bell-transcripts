@@ -905,22 +905,25 @@ Are you a meat eater?
 Yeah, I am. I try and eat wild meat, though. I'm not real keen on domestic meat, and I don't like the factory farming stuff.
 
 [01:03:13] Art Bell:  
-Mm-hmm. Wild card line, you're on the air with Teresa Martino.
+Mm-hmm. Wild card line, you're on the air with T. Martino. Hi.
 
-[01:03:16] Caller 2 (Mike):  
-Hi. Hey, am I on?
+[01:03:17] Caller 2 (Mike):  
+Hey, am I on?
 
 [01:03:18] Art Bell:  
 You're on.
 
 [01:03:19] Caller 2 (Mike):  
-Oh, okay. This is Mike from St. Louis.
+Oh, okay. This is Mike from St. Louis, and-
+
+[01:03:22] Art Bell:  
+Hi, Mike.
 
 [01:03:22] Teresa Martino:  
 Hi, Mike.
 
 [01:03:22] Caller 2 (Mike):  
-Hi, Mike. First time I've ever called in on a radio program, and I'm calling because in the past I've had kind of a dangerous hobby, you might say. I've shut down crack houses, and I've caught a rapist or two. That kind of thing. I've aided the police as a citizen.
+First time I've ever called in on a radio program, and I'm calling because in the past I've had kind of a dangerous hobby, you might say. I've shut down crack houses, and I've caught a rapist or two. That kind of thing. I've aided the police as a citizen.
 
 [01:03:36] Art Bell:  
 That's a dangerous hobby, all right.
@@ -1619,16 +1622,49 @@ Under investigation,
 Investigation, for how many felony counts?
 
 [02:01:07] Larry Hunter:  
-There were about 21 different items that Muhammad Bucker had against him. This was in the spring of '93. Right, and then after those came down, then the Minister of Culture Farouk Husni started to investigate the Chairman of Antiquities Muhammad Bucker for his activities investigating Hawass, and removed from office, and then a new one came in, a doctor Abd al-Halim Nor El Dean. And Hawass was in a better America, just without the passport and the visa. And then, about the time of the August time frame, he was brought back and by the American Embassy and put back in his job as the director of the Pyramid Plateau.
+There were about 21 different items that Muhammad Bucker had against him.
+
+[02:01:12] Art Bell:  
+Uh-huh.
+
+[02:01:12] Richard C. Hoagland:  
+This was in the spring of '93.
+
+[02:01:14] Larry Hunter:  
+Right, and then after those came down, then the Minister of Culture Farouk Husni started to investigate the Chairman of Antiquities Muhammad Bucker for his activities investigating Hawass.
+
+[02:01:29] Art Bell:  
+Hmm!
+
+[02:01:29] Larry Hunter:  
+And was soon removed from office, and then a new one came in, a doctor Abd al-Halim Nor El Dean.
+
+[02:01:35] Art Bell:  
+And Hawass was in a better li-
+
+[02:01:37] Larry Hunter:  
+In America, just without the passport and the visa. And then, about the time of the August time frame, he was brought back and by the American Embassy and put back in his job as the director of the Pyramid Plateau.
 
 [02:01:54] Art Bell:  
-All right. Ah, Richard, by the U.S. Embassy.
+All right. Ah, Ri-
+
+[02:01:56] Larry Hunter:  
+By the U.S. Embassy.
+
+[02:01:57] Art Bell:  
+Richard?
 
 [02:01:57] Richard C. Hoagland:  
-Richard, this is very important. The U.S. intervened and got Hawass reinstated in that key position. This will feed into the story later in the morning in terms of Larry's interesting run-in with the U.S. Embassy. All right. This latest trip, all right.
+This is- Art, this is very important. The U.S. intervened and got Hawass reinstated in that key position. This will feed into the story later in the morning in terms of Larry's interesting run-in with the U.S. Embassy-
 
-[02:02:19] Art Bell:  
-So the U.S. intervened. Hawass was put back in place, and the practice continued of allowing organizations and people to come in and do research, and then suddenly they were booted out, and Hawass would then proceed with the investigation on his own.
+[02:02:15] Art Bell:  
+All right.
+
+[02:02:16] Richard C. Hoagland:  
+On this latest trip.
+
+[02:02:17] Art Bell:  
+All right. So the U.S. intervened. Hawass was put back in place, and the practice continued of allowing organizations and people to come in and do research, and then suddenly they were booted out, and Hawass would then proceed with the investigation on his own.
 
 [02:02:35] Larry Hunter:  
 But what you're missing is is that Hawass is known about these things for years before his attempts to get Gantenbrink in there to put ventilation for the pyramid was, in my opinion, a front because he installed a very looks like cheap fan and built a very multi-million dollar robot. And what was the objective? If it was to keep the pyramid cooler. Today, when you go in there, that fan seems to have blocked all airflow. So hot that when you're in there, it's almost like a sauna. Sweat profusely, and it gets about 100 degrees. It gets all over the video cameras, and you have to take them away from your face because the video is sensitive to water. Right. And I personally have experienced the high increase in the temperatures in that pyramid so much so that when you come out, you're soaking wet.

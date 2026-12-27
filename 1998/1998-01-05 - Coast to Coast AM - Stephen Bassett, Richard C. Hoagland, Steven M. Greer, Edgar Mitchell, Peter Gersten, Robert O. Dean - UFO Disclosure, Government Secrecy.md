@@ -821,13 +821,25 @@ Can I slip in here, Fred?
 Yeah, you absolutely may. I just wanted to clear up what an FOIA request was. Now, Robert O. Dean,
 
 [02:21:42] Robert O. Dean:  
-I have a great respect for Peter's opinion and his legal opinion. I would have to turn to, but I will not give up on the constitutional system or the American people. And one of the things that I have believed for a long time is that if the American people can become informed of what the hell's going on, then they themselves can act through their elected representatives and put this in the back in the constitutional process where it should have been in the first place. And we might save the Constitution. As it is right now, the average American is totally unaware of the seriousness of this crisis, and the government, as we know it, are not the policy makers on this damn thing. Who is? Who's behind the deceit and deception? I believe that the system can be made to work, Peter, and I believe that if the people can become informed, that they themselves can bring the pressure upon the Congress to do something. And I do believe congressional hearings are called for. We're facing probably the most serious threat we've faced probably in the last 200 years, and the American people simply don't know. And we've got to do it. I've been trying this through what I call the grassroots process, and I've been speaking out quite continually here for now a couple of years. And I find that the people are respond well to what I've had to say. They're dying to know more about this. They really are hungry for the truth. So I will not give up on the system. I think it will work if we can make it work, and we've got to get the people involved. And that's why I speak out on this thing.
+I have a great respect for Peter's opinion and his legal opinion. I would have to turn to, but I will not give up on the constitutional system or the American people. And one of the things that I have believed for a long time is that if the American people can become informed of what the hell's going on, then they themselves can act through their elected representatives and put this in the back in the constitutional process where it should have been in the first place. And we might save the Constitution. As it is right now, the average American is totally unaware of the seriousness of this crisis, and the government, as we know it, are not the policy makers on this damn thing. Who is? Who's behind the deceit and deception? I believe that the system can be made to work, Peter, and I believe that if the people can become informed, that they themselves can bring the pressure upon the Congress to do something. And I do believe congressional hearings are called for. We're facing probably the most serious threat we've faced probably in the last 200 years, and the American people simply don't know. And we've got to do it. I've been trying this through what I call the grassroots process, and I've been speaking out quite continually here for now a couple of years. And I find that the people are respond well to what I've had to say. They're dying to know more about this. They really are hungry for the truth. So I will not give up on the system. I think it will work if we can make it work, and we've got to get the people involved.
+
+[02:23:26] Peter Gersten:  
+But there's a-
+
+[02:23:26] Robert O. Dean:  
+And that's why I speak out on this thing.
 
 [02:23:28] Peter Gersten:  
-There's a much bigger picture than what we're talking about. We have to refocus on what's going on on this planet at this particular time. UFOs, the UFO phenomena, are just one piece of this puzzle that we have to solve. There's much more. Peter, are you right? You're going to have congressional hearings open at UFOs. What about the abductions?
+There's a much bigger picture than what we're talking about. We have to refocus on what's going on on this planet at this particular time. UFOs, the UFO phenomena, are just one piece of this puzzle that we have to solve. There's much more.
+
+[02:23:42] Robert O. Dean:  
+Well, Peter, you're right.
+
+[02:23:43] Peter Gersten:  
+You're going to have congressional hearings open at UFOs. What about the abductions?
 
 [02:23:46] Robert O. Dean:  
-You're.
+You're-
 
 [02:23:47] Peter Gersten:  
 What about the cattle mutilations?
