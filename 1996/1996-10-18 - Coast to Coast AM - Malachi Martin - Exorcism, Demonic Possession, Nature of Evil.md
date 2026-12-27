@@ -1825,10 +1825,7 @@ It's stronger than you. It's more intelligent than you.
 Okay.
 
 [03:12:31] Art Bell:  
-All right. Have a good morning and stay safe. East East of the Rockies, you're on the air with Dr. Malachi Martin.
-
-[03:12:37] Caller 6 (Bill):  
-Hi.
+All right. Have a, have a good morning and stay safe. East East of the Rockies, you're on the air with Dr. Malachi Martin. Hi.
 
 [03:12:38] Caller 6 (Bill):  
 Hi. Good morning to both of you. Art, like I said, I'm sorry I hadn't been listening this morning, but I am taping it for later listening.

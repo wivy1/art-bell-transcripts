@@ -710,8 +710,11 @@ It is.
 [00:52:11] Caller 10:  
 Hi.
 
+[00:52:12] Art Bell:  
+Hi.
+
 [00:52:12] Caller 10:  
-Hi. I wanted to ask you a question.
+I wanted to ask you a question.
 
 [00:52:14] Art Bell:  
 Okay.
