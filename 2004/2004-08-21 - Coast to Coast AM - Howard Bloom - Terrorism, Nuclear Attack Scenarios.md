@@ -1106,7 +1106,7 @@ Surprise means absolutely befuddling the perceptions of your enemy. If one of th
 Right.
 
 [01:56:38] Howard Bloom:  
-But more important, I mean, what it says basically is that our sonar is dependent right now on what's called passive surveillance towed array sonar systems, and passive systems, according to the Navy, is not able to detect stealth subs. And here's a specific quote from a Navy website: "The submarines prowling the world's oceans today are much quieter and more deadly than ever before. An undetected enemy submarine is an underwater terrorist threatening any surface ship or coastline within its range.
+But more important, I mean, what it says basically is that our sonar is dependent right now on what's called passive surveillance towed array sonar systems, and passive systems, according to the Navy, is not able to detect stealth subs. And here's a specific quote from a Navy website: "The submarines prowling the world's oceans today are much quieter and more deadly than ever before. An undetected enemy submarine is an underwater terrorist threatening any surface ship or coastline within its range."
 
 [01:57:10] Art Bell:  
 You bet.
