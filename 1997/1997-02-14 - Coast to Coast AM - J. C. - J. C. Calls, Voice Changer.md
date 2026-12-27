@@ -396,40 +396,40 @@ Oh, you're not. You're a one-man losing campaign. You are not personally in touc
 All right. Well, we'll hold it there. There, there, you have it, J. C. I just don't see how you can accuse over the phone. You have no way of knowing. You have no way of knowing what this man's sexual life is, and how can you accuse him of that? You, a man supposedly of God.
 
 [00:11:45] J. C.:  
-Well, there's lots of evil in the world, and the fact that he was coming off and he loves the New Age, you should have to find of
+Well, there's lots of evil in the world, and the fact that he was coming off saying he loves the New Age, usually that's a sign.
 
 [00:11:52] Art Bell:  
-What
+Of what?
 
 [00:11:53] J. C.:  
-Of evil and demons. Yeah.
+Of evil and demons!
 
-[00:11:59] Caller 3:  
-Is this J. C.?
+[00:11:57] Caller 3:  
+Yeah, is this J. C.?
 
 [00:11:59] Art Bell:  
 Turn your radio off, sir.
 
 [00:12:00] Caller 3:  
-Okay.
+Okay, just a sec.
 
 [00:12:01] Art Bell:  
-Just turn that radio off.
+Turn that radio off. We don't need-
 
-[00:12:02] Caller 3:  
+[00:12:02] J. C.:  
 No, this is Charlie Remble for the last hour. Who do you think it is?
 
-[00:12:06] Art Bell:  
+[00:12:07] Caller 3:  
 Is this J. C.?
 
 [00:12:07] J. C.:  
-No, these guys are stupid. On top of it,
+Your listeners are stupid on top of it.
 
 [00:12:10] Art Bell:  
-I called you stupid, sir. Okay.
+Now he called you stupid, sir.
 
-[00:12:13] Caller 3:  
-Yeah, I've got a question. You seem like a well-read man in the Bible. I go to church quite often, but I find myself incredibly attracted to my preacher. So, what should I do?
+[00:12:12] Caller 3:  
+Okay. Yeah, I've got a question. You seem like a well-read man in the Bible. I go to church quite often, but I find myself incredibly attracted to my preacher. So, what should I do?
 
 [00:12:23] J. C.:  
 That makes me want to go home.
@@ -447,16 +447,10 @@ Oh, you what? You're attracted to your preacher?
 Yeah.
 
 [00:12:39] J. C.:  
-Well, but the problem is, is your preacher a man or a woman?
-
-[00:12:42] Caller 3:  
-I'm a man.
+Of all the depravities! Is your preacher a man or a woman? I hope it's a woman.
 
 [00:12:43] Caller 3:  
-He's a man, and I'm a man, and I have these horrible attractions, and get sexually aroused. I'm not sure what I should do.
-
-[00:12:48] J. C.:  
-What?
+He's a man, and I'm a man, and I have these horrible attractions, and get sexually aroused. I'm not sure what I should do. What-
 
 [00:12:49] J. C.:  
 Well, what should we do? Should we have a party for you? Your big coming out party on the Art Bell show. I love my preacher. I can't help but look at my preacher and lust for his body.

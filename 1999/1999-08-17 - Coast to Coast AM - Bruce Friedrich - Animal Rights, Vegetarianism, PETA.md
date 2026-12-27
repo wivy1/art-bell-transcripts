@@ -3454,13 +3454,13 @@ What?
 Lima beans.
 
 [03:13:53] Art Bell:  
-Don't don't don't do it, Tony. Don't do it.
+Don't, don't, don't do it. I'm telling you, don't do it.
 
 [03:13:57] Caller 19:  
 Hey, can I ask you one more question?
 
 [03:13:58] Art Bell:  
-What?
+What? Yeah, sure.
 
 [03:13:58] Caller 19:  
 This is really serious now.

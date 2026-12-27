@@ -2280,10 +2280,16 @@ Oh, absolutely. We are 100% dependent on our coral reefs. They produce some some
 Oh, my God.
 
 [02:42:56] Dorian Weisel:  
-... and then harvesting the stung fish and selling them for eating in China and killing reefs by the day.
+... and then harvesting the stung fish and selling them for eating in China-
+
+[02:43:01] Art Bell:  
+Yum yum.
+
+[02:43:02] Dorian Weisel:  
+And killing reefs by the day.
 
 [02:43:04] Art Bell:  
-Oh, good. Yes, sure. Serve me up some nice cyanide fish. Yum yum. He is right up there next to the crater, quarter mile, one quarter mile from the crater. That means that you could just like walk to the crater for a little exercise.
+Oh, good. Yes, sure. Serve me up some nice cyanide fish. Yum yum. He is right up there next to the crater, quarter mile, one quarter mile from the crater. That means that you could just like walk to the crater for a little exercise, huh?
 
 [02:43:20] Dorian Weisel:  
 I do.

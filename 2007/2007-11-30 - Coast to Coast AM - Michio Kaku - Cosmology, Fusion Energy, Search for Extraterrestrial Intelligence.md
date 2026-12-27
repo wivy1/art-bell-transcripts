@@ -1136,19 +1136,19 @@ Well, that's also possible too. I mean, if we're ants in an anthill, what we hav
 Paved over,
 
 [01:56:35] Michio Kaku:  
-And we may be paved over without even knowing that we're about to be paved over. That's why I say let's try to find out their intentions before we advertise our existence and say, "Here we are. We are located in this sector of the Milky Way galaxy." I don't think we should do that yet. I think we should, you know, keep it under wraps. And if we know we do make contact with it, unfortunately, it'll come down to looking at military considerations first. Are
+And we may be paved over without even knowing that we're about to be paved over. That's why I say let's try to find out their intentions before we advertise our existence and say, "Here we are. We are located in this sector of the Milky Way galaxy." I don't think we should do that yet. I think we should, you know, keep it under wraps. And if we know we do make contact with it, unfortunately, it'll come down to looking at military considerations first. Are they-
 
 [01:57:02] Art Bell:  
-There? There would be a terrible temptation, wouldn't there, to aim a gigantic dish with lots of power at whatever it was and send an intentional transmission? I'm sure science would just love to proceed with that, wouldn't they?
+There, there would be a terrible temptation, wouldn't there, to aim a gigantic dish with lots of power at whatever it was and send an intentional transmission? I'm sure science would just love to proceed with that, wouldn't they?
 
 [01:57:18] Michio Kaku:  
 That's right, and that's why I think it would be a very bad idea. The first thing is we're going to get scientists trying to be the first to make you know send a signal to these people and say, "Hi, here we are. We picked up your transmissions." Right? I think it's a bad idea. You know, for example, the DNA and RNA of the bird flu-I mean, the Spanish flu virus-was published in a medical journal, which I think is not wise at all because any terrorist could then monkey with the greatest killer of modern times.
 
 [01:57:48] Art Bell:  
-I think that's H5N1, right? And
+I think that's H5N1, right?
 
 [01:57:50] Michio Kaku:  
-It's been published. It's part of the public domain now.
+And it's been published. It's part of the public domain now.
 
 [01:57:53] Art Bell:  
 You know, I never really considered that. You're absolutely right. All right, Professor, hold it right there. When we get back, I think we'll ask whether policy, national policy, world policy, would be better determined by science than politics. I'm Art Bell. Filling in for George Noory, I am Art Bell. Hi, everybody. If you want to email me, that's easy. I'm Art Bell, A R T B E L L at mindspring dot com. M I N D S P R I N G dot com. Art Bell at mindspring dot com or Art Bell at a o l dot com. But the mindspring account's a bit larger, and you'll probably have better luck there. So, Art Bell at `mindspring.com`. In a moment, Dr. Michio Kaku, right back. Well, all right. If you have a physics-related question for Dr. Kaku, we'll try and get to it this hour. And by the way, he's got a lot of books you might want to look into: Parallel Worlds: A Journey Through Creation, Higher Dimensions, and the Future of the Cosmos. Hyperspace. That's a big one. A Scientific Odyssey Through Parallel Universes, Time Warps, and the Tenth Dimension. And so, you know, if you were interested by what you know, teased by what you've heard tonight, then certainly further investigation in the way of going and grabbing one of those books would be in order. Doctor, do you think that policy, national or world, would be better determined by science than politicians?

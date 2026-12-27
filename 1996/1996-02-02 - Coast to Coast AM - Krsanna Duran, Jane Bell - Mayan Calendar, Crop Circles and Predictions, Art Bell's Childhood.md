@@ -2761,16 +2761,25 @@ Right, right.
 There were a few times, sir, to answer your question.
 
 [02:33:29] Caller 33 (Bob):  
-Do you think it looks like perhaps the coming of the Lord draws nigh, Ma Bell?
+Do you think it looks like perhaps the coming of the Lord draweth nigh, Ma Bell?
 
 [02:33:34] Jane Bell:  
-But I'm sorry, I didn't. Do
+What? I'm sorry, I didn't hear-
 
 [02:33:36] Caller 33 (Bob):  
-You think it's the coming of the Lord is growing near with all these things, these things going on?
+Do you think it's the coming of the Lord is growing near with all these things, these things going on?
 
-[02:33:41] Art Bell:  
-I don't know. Good question. In other words, and I can't answer it. We all feel that something is happening.
+[02:33:41] Jane Bell:  
+I don't know.
+
+[02:33:43] Art Bell:  
+Good question. In other words, and I can't answer it.
+
+[02:33:46] Jane Bell:  
+No.
+
+[02:33:46] Art Bell:  
+We all feel that something is happening. I think we all agree, right?
 
 [02:33:48] Jane Bell:  
 I agree, and I don't know what it is. It could be what you say.

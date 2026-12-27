@@ -2004,13 +2004,13 @@ And it's the same. If I give you no contest, then where's the victory? There is 
 Thank you very much.
 
 [04:45:50] Art Bell:  
-Yes, thank you. All right, take care. East of the Rockies, you're on the air with Robert Ghost Wolf.
+Yes, thank you. All right, take care. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
 [04:45:56] Caller 21:  
-Hello, hello. Good morning, Mister Ghost Wolf, and good morning, Mister Forget the Name.
+Hello. Good morning, Mister Ghost Wolf, and good morning, Mister Forgets the Name.
 
 [04:46:00] Art Bell:  
-Yeah, there you go.
+Yeah, there you go. Thank you.
 
 [04:46:01] Caller 21:  
 How are you doing? I have a question for Mister Ghost Wolf. I'm from Southwest Minnesota, the Old Prairie Country State Park. Just a few miles north of my town, still has a nice herd of American bison. And when I was a junior in high school, I had the privilege of being at a youth speakers forum at the state capital, at which Clyde Bellecourt spoke. Do you know Mister Bellecourt at all?
@@ -2052,13 +2052,37 @@ Yes. Sometimes. Sometimes I'm in Arizona.
 Yeah, the prairies of the state park just north of my hometown of Luverne, Minnesota, is really nice. There's a rare prairie orchid that still grows there, and it's something like I think 1,200 acres of pure untouched prairie. Yeah.
 
 [04:49:16] Robert Ghost Wolf:  
-Something you might be interested in looking up, because it might ring a lot of bells. There is, if you look under geological formations, you'll find out that that area, especially as you go toward the Black Hills, glacial is is literally no, it's literally the oldest land here. Like going back when all the continents were together. Mm-hmm. It's the original earth that was part of this turtle.
+Something you might be interested in looking up, because it might ring a lot of bells. There is, if you look under geological formations, you'll find out that that area, especially as you go toward the Black Hills, glacial is is literally no, it's literally the oldest land here. Like going back when all the continents were together.
+
+[04:49:35] Caller 21:  
+Mm-hmm.
+
+[04:49:36] Robert Ghost Wolf:  
+It's the original earth that was part of this turtle.
 
 [04:49:39] Art Bell:  
-Carl, we've got to scoot. We're way out of time. Bye, Ted. Bye. Thank you very much. And Robert, give out that number one more time, and everybody has to be patient. There's only one line, so
+Caller, we've got to scoot. We're way out of time. Bye, Ted. Bye. Thank you very much. And Robert, give out that number one more time, and everybody has to be patient. There's only one line, so
 
 [04:49:50] Robert Ghost Wolf:  
-509, 465-1606. And they could try that throughout the day today, right? Yeah, they'll be able to get it. There's usually always somebody there.
+509.
+
+[04:49:51] Art Bell:  
+509.
+
+[04:49:52] Robert Ghost Wolf:  
+465.
+
+[04:49:54] Art Bell:  
+465.
+
+[04:49:55] Robert Ghost Wolf:  
+1606.
+
+[04:49:56] Art Bell:  
+1606. And they could try that throughout the day today, right?
+
+[04:50:00] Robert Ghost Wolf:  
+Yeah, they'll be able to get it. There's usually always somebody there.
 
 [04:50:02] Art Bell:  
 All right, good enough. There must be a way in perhaps your Lakota native tongue to say good night to all the Americas. Robert, can you do that?
@@ -2067,7 +2091,19 @@ All right, good enough. There must be a way in perhaps your Lakota native tongue
 Yeah. The worst they'll ever, but the whole of the appreciation. Remember, you're all one.
 
 [04:50:24] Art Bell:  
-All right, my friend, it has been a pleasure as always, and we've made it through five full hours. Wow, I didn't realize that went by. Gone. You always do that to me. Well, it's always so easy, Robert. Thank you.
+All right, my friend, it has been a pleasure as always, and we've made it through five full hours.
+
+[04:50:31] Robert Ghost Wolf:  
+Wow, I didn't even realize that went by.
+
+[04:50:34] Art Bell:  
+Gone.
+
+[04:50:34] Robert Ghost Wolf:  
+You always do that to me.
+
+[04:50:36] Art Bell:  
+Well, it's always so easy, Robert. Thank you.
 
 [04:50:39] Robert Ghost Wolf:  
 Thank you very much, and good night.

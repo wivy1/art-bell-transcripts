@@ -2122,7 +2122,13 @@ Absolutely. Oh, there have been times I know in my viewing when there has been j
 Did that get really tiresome?
 
 [03:08:23] Lyn Buchanan:  
-Extremely. One of the problems here is that as you access someone's mind, the way to enhance that access is to start agreeing with them and sort of lose your own personality in it. end of a session, you really have to detoxify, or else you wind up taking edamame home with you.
+Extremely. One of the problems here is that as you access someone's mind, the way to enhance that access is to start agreeing with them and sort of lose your own personality in it.
+
+[03:08:43] Art Bell:  
+Mm.
+
+[03:08:44] Lyn Buchanan:  
+At the end of a session, you really have to detoxify, or else you wind up taking Idi Amin home with you.
 
 [03:08:49] Art Bell:  
 Yeah,
@@ -2131,22 +2137,34 @@ Yeah,
 And and now there's one evil dude.
 
 [03:08:53] Art Bell:  
-How do you learn to let it go? I was a nine one one dispatcher for Monterey County for a year, and it damn near killed me. I actually had to leave because I kept taking my job home with me.
+How do you learn to let it go? I was a nine one one dispatcher for Monterey County for a year, and it damn near killed me.
+
+[03:09:04] Lyn Buchanan:  
+Oh, yeah.
+
+[03:09:04] Art Bell:  
+I actually had to leave because I kept taking my job home with me.
 
 [03:09:07] Lyn Buchanan:  
 Yeah,
 
 [03:09:07] Art Bell:  
-How do you not take edamame home with you?
+How do you not take Idi Amin home with you?
 
 [03:09:10] Lyn Buchanan:  
-There is a process of sitting there and going over everything you found in the session and saying, you know, is that me or him? You know, is it real or is it Memorex? And just one by one, sitting there and taking every impression and working it out to get yourself back. This is one of the reasons why, even things like what could be called deep or even shallow mind probes is one thing that I do not encourage my students to do simply because you can get sucked into someone else's personality. And if you're not a good advanced viewer who's very experienced, don't do
+There is a process of sitting there and going over everything you found in the session and saying, you know, is that me or him? You know, is it real or is it Memorex? And just one by one, sitting there and taking every impression and working it out to get yourself back. This is one of the reasons why, even things like what could be called deep or even shallow mind probes is one thing that I do not encourage my students to do simply because you can get sucked into someone else's personality. And if you're not a good advanced viewer-
+
+[03:09:57] Art Bell:  
+Wow.
+
+[03:09:57] Lyn Buchanan:  
+Who's very experienced, don't do it.
 
 [03:10:00] Art Bell:  
-It. So again, there are things you will not teach people.
+So again, there are things you will not teach people.
 
 [03:10:03] Lyn Buchanan:  
-Oh, absolutely.
+Oh, absolutely. Mm-hmm.
 
 [03:10:04] Art Bell:  
 All right, west of the Rockies, you're on the air with Lyn Buchanan. Hello.
