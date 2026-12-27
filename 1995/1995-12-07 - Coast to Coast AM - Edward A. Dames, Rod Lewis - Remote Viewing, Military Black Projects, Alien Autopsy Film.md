@@ -1285,10 +1285,37 @@ Hi, Art. This is a killer show tonight.
 Glad you're enjoying it.
 
 [01:58:40] Caller 10:  
-Hey, I just wanted to ask the doctor if there's any relationship between what we're talking about here and HAARP. Is it a person to stop these changes, or to accelerate them, or what?
+Hey, I just wanted to ask the doctor if there's any relationship between what we're talking about here and HAARP. Is it a program
+
+[01:58:47] Art Bell:  
+Oh.
+
+[01:58:48] Caller 10:  
+To stop these changes, or to accelerate them, or what?
 
 [01:58:51] Art Bell:  
-It is a good question. Where are you? Well, we devoted a whole issue to our. Hold on a second, Doctor. Where are you, caller? Scottsdale, Arizona. All right, good. We did a whole show on HAARP the other night. As a matter of fact, with Doctor Nick Begich, and he wrote "Angels Don't Play This Harp." So, what do you know about HAARP, Doctor?
+It is a good question. Where are you?
+
+[01:58:54] Dr. Rod Lewis:  
+Well, we devoted a whole issue to HAARP.
+
+[01:58:54] Caller 10:  
+I'm in Scottsdale.
+
+[01:58:56] Art Bell:  
+Hold on a second, Doctor.
+
+[01:58:57] Dr. Rod Lewis:  
+Sure.
+
+[01:58:58] Art Bell:  
+Where are you, caller?
+
+[01:58:59] Caller 10:  
+Scottsdale, Arizona.
+
+[01:59:00] Art Bell:  
+All right, good. We did a whole show on HAARP the other night. As a matter of fact, with Doctor Nick Begich, and he wrote "Angels Don't Play This Harp." So, what do you know about HAARP, Doctor?
 
 [01:59:13] Dr. Rod Lewis:  
 I know quite a bit about it. In fact, I've spoken with Doctor Begich. We discussed it. He's very conversant, very well versed in HAARP. He knows considerably more than I do. He's probably the leading expert. But we did a issue on HAARP back in January. We were one of the first publications to come out with very comprehensive information about HAARP. It's a very interesting project, and we're not sure what to make out of it. We don't really know the reason that it exists, other than to say we are quite concerned. Again, they may be dealing with things that they don't know what the long-term impact. Anytime you start messing with the weather and heating the ionosphere, there may be some things unexpectedly that may happen.
@@ -1828,7 +1855,7 @@ That's right.
 Also, did you notice in one part you have the scientist that rushes over to the Department of Defense and he's talking to these people, saying, "No, don't send the don't send the F-16s after these people." What if this had been Muhammad or Buddha or Jesus? That makes one wonder. What point are they trying to make?
 
 [02:31:45] Art Bell:  
-It does. It also makes one wonder about Hale-Bopp, and a lot of interesting things have been said recently about Hale-Bopp by Richard Hoagland regarding guidance west of the Rockies. You're on the air with Dr. Rod Lewis. Hi.
+It does. It also makes one wonder about Hale-Bopp, and a lot of interesting things have been said recently about Hale-Bopp by Richard Hoagland regarding guidance. West of the Rockies, you're on the air with Dr. Rod Lewis. Hi.
 
 [02:31:58] Caller 17 (Darrell):  
 Hi. This is Darrell from Salt Lake City, Utah.
