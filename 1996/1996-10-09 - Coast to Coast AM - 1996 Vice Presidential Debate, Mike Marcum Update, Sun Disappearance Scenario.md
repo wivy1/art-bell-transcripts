@@ -1183,28 +1183,40 @@ When the Savior was crucified.
 You know what? I think that socially, humanity would not survive three days of darkness. In fact, I'm not even sure about one.
 
 [01:30:02] Caller 16 (Michael):  
-And then to make it all worse, for three hours of that time. It was total destruction and earthquakes and cities. You hear about the big earthquake
+And then to make it all worse, for three hours of that time. It was total destruction and earthquakes and cities being-
 
-[01:30:11] Art Bell:  
-Near Israel?
+[01:30:10] Art Bell:  
+Did you hear about the big earthquake near Israel?
 
 [01:30:13] Caller 16 (Michael):  
-Didn't
+Didn't.
 
 [01:30:13] Art Bell:  
-Cyprus six point eight? When is this? Was just hours ago. Actually, this morning, yesterday morning now, and it hit Israel and the entire area shook up. People, I think, even killed a couple of people. One in Egypt, one in Cyprus. So you know they might calculate they're getting a message over there. I don't know.
+Cyprus, six point eight.
+
+[01:30:16] Caller 16 (Michael):  
+When is this?
+
+[01:30:17] Art Bell:  
+Was just hours ago. Actually, this morning, yesterday morning now, and it hit Israel and the entire area. Shook up people, I think even killed a couple of people. One in Egypt, one in Cyprus. So you know they might calculate they're getting a message over there. I don't know.
 
 [01:30:39] Caller 16 (Michael):  
 Yeah. Well, another question. I was listening. I had recorded your show with the reverse speech.
 
 [01:30:46] Art Bell:  
-Oh yes, yes,
+Oh yes, yes, yes.
 
 [01:30:47] Caller 16 (Michael):  
-Yes. And I have a tape recorder. It's just the way it's set up. I'm blind, and we have four-track long-play tapes, and the way they're set up, it will play regular tapes backwards. And So I thought, why not? I'm going to sit here and see if I can figure out any reversals. And I found a few, but they were very far spaced. Sounded like when he was talking about his halfway house, I thought I might have heard Hellfire. One that I thought was fascinating with you is you said, "Yeah, right." A light bulb turned on, and I played it backwards, and "Yeah, right," you said it again backwards. Yeah,
+And I have a tape recorder. It's just the way it's set up. I'm blind, and we have four-track long-play tapes, and the way they're set up, it will play regular tapes backwards.
+
+[01:30:57] Art Bell:  
+Mm-hmm.
+
+[01:30:58] Caller 16 (Michael):  
+And so I thought, why not? I'm going to sit here and see if I can figure out any reversals. And I found a few, but they were very far spaced. Sounded like when he was talking about his halfway house, I thought I might have heard Hellfire. One that I thought was fascinating with you is you said, "Yeah, right." A light bulb turned on, and I played it backwards, and "Yeah, right," you said it again backwards.
 
 [01:31:19] Art Bell:  
-Really.
+Did I really?
 
 [01:31:20] Caller 16 (Michael):  
 But I'm not. I don't know. I guess you really have to have a trained ear because for the most part, I I wasn't.
@@ -1216,7 +1228,13 @@ I'll tell you what. I talked to David earlier.
 Mm-hmm.
 
 [01:31:29] Art Bell:  
-In the day today, and he has begun going. He's about halfway through the first debate, and he found very few reversals, and it's because all of it was prepped, all of it was committed to memory. You know, the candidates committed everything and all the answers and responses to memory, so it was all prepared, and you get very few reversals in cases like that.
+In the day today, and-
+
+[01:31:31] Caller 16 (Michael):  
+Uh-huh.
+
+[01:31:32] Art Bell:  
+He has begun going. He's about halfway through the first debate, and he found very few reversals, and it's because all of it was prepped, all of it was committed to memory. You know, the candidates committed everything and all the answers and responses to memory, so it was all prepared, and you get very few reversals in cases like that.
 
 [01:31:55] Caller 16 (Michael):  
 Yeah, I bet. Finally, last question: What is the difference between Chancellor Broadcasting Company and Talk Radio Network?

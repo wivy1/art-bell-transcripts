@@ -1256,7 +1256,13 @@ You know that was. I heard that about 15 years ago, and Linda Moulton Howe was t
 Ah, yes. In an age where you know we're beginning to wonder where our next kilowatt is coming from, when the amount of coal and oil, or at least oil available in the world, is going to be-I don't know-thirty or forty years within, or even before that, it's going to start to choke us, and we need technological advance because we need power. So do you suppose some of this? I mean, you do have to suppose almost that some of these propulsion systems, for example, John, could be used to provide the power that the world needs and may have to end up going to war over if we don't get.
 
 [02:23:07] John Lear:  
-Absolutely, but we can't make it. In other words, I mean, there's abundant power in antimatter reactors, but we don't have any way to contain it or make the fuel necessary. Now they can, you know, the aliens can give us, you know, hundred megawatt generators of the size of a not hundred megawatt generators the size of an ice chest, but you know that's just one. I don't think they'd supply them abundantly to us.
+Absolutely, but we can't make it. In other words, I mean, there's abundant power in antimatter reactors, but we don't have any way to contain it or make the fuel necessary.
+
+[02:23:20] Art Bell:  
+Mm.
+
+[02:23:20] John Lear:  
+Now they can, you know, the aliens can give us, you know, hundred megawatt generators of the size of a- not- hundred megawatt generators the size of an ice chest, but you know that's just one. I don't think they'd supply them abundantly to us.
 
 [02:23:38] Art Bell:  
 East of the Rockies, you're on the air with John Lear. Hello.

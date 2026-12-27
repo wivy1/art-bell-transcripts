@@ -1566,13 +1566,16 @@ Yeah, exact. Yeah, ninety four. Friends who were subscribers to JPL got a printo
 Ha ha ha.
 
 [01:34:48] Caller 6 (Diana):  
-The moment-to-moment 250 zip code aspects on the JPL printout showed that San Fernando actually lacked the honor. They had a 9.6 moment magnitude, and Northridge had 9.5, 9.4, 9.3. Sherman Oaks, Van Nuys had 8.3 to 8.4. Up in the hills of Sherman Oaks and Encino was 8.3. On the other side of the hill, with say LAX, Santa Monica was like 5.5 to six. Century City, Beverly Hills was 6.6. Hollywood was 6.6 to
+The moment-to-moment 250 zip code aspects on the JPL printout showed that San Fernando actually lacked the honor. They had a 9.6 moment magnitude, and Northridge had 9.5, 9.4, 9.3. Sherman Oaks, Van Nuys had 8.3 to 8.4. Up in the hills of Sherman Oaks and Encino was 8.3. On the other side of the hill, with say LAX, Santa Monica was like 5.5 to six. Century City, Beverly Hills was 6.6. Hollywood was 6.6 to six point-
+
+[01:35:29] Jim Berkland:  
+Okay.
 
 [01:35:29] Art Bell:  
-All right, all right. We have the idea. Allow him to respond to this.
+All right, all right. We get the idea. Allow him to respond to this.
 
 [01:35:33] Jim Berkland:  
-What you're giving me are the intensity numbers, usually given in Roman numerals, and they vary from place to place. But each earthquake has only one magnitude, one energy. How many sticks of dynamite was it equivalent to? But the effects are, are which side of the brick wall were you on? How far away were you from the explosion? So there is an infinite number of intensities, and it varies usually upon your local geologic setting and the type of structure you're in. But all those numbers you gave me were not, you know, we have never, the world has never experienced a nine Richter magnitude, as far as we know. The Lisbon quake of 1755 is about 8.9.
+Yeah. What you're giving me are the intensity numbers, usually given in Roman numerals, and they vary from place to place. But each earthquake has only one magnitude, one energy. How many sticks of dynamite was it equivalent to? But the effects are, are which side of the brick wall were you on? How far away were you from the explosion? So there is an infinite number of intensities, and it varies usually upon your local geologic setting and the type of structure you're in. But all those numbers you gave me were not, you know, we have never, the world has never experienced a nine Richter magnitude, as far as we know. The Lisbon quake of 1755 is about 8.9.
 
 [01:36:09] Caller 6 (Diana):  
 I'm sorry, we have sensors in 250 zip codes. That's the way it's done now.
@@ -1581,11 +1584,21 @@ I'm sorry, we have sensors in 250 zip codes. That's the way it's done now.
 Yeah.
 
 [01:36:13] Caller 6 (Diana):  
-So if you don't want to have the federal government pay over an eight point oh for people's damage, regardless of how wealthy they are, and exempt them from paying taxes in the year that an eight point zero happened. Then you're going to pick the lowest magnitude, and fortunately, this hole was six point six.
+So if you don't want to have the federal government pay over an eight point oh for people's damage, regardless of how wealthy they are, and exempt them from paying taxes in the year that an eight point oh happened, then you're going to pick the lowest magnitude, and fortunately-
+
+[01:36:32] Art Bell:  
+All right, well, that-
+
+[01:36:32] Caller 6 (Diana):  
+City Hall was six point six.
 
 [01:36:34] Art Bell:  
-All right. We get it. Well, that sounds like a conspiracy theory regarding insurance companies.
+All right. We get it. Well, that sounds like a conspiracy theory regarding-
 
+[01:36:38] Jim Berkland:  
+Mm. Insurance companies.
+
+[01:36:40] Art Bell:  
 Yeah, it really does, doesn't it? But but there have not been. What would happen, Jim, if an eight point? I mean, she was wielding numbers around there.
 
 [01:36:48] Jim Berkland:  
