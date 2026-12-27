@@ -671,7 +671,7 @@ It would hit an area, create a crater, and then of course it would come apart an
 How long? How long would it be dangerous?
 
 [01:05:41] Michio Kaku:  
-Hundreds of years. This is an isotope of plutonium which has a half-life in the hundreds of years. It's two hundred, over two hundred times more radioactive than its cousin, which is plutonium-239, which is used to make atomic bombs. Now, remember, I have, I'm familiar with these things because, unfortunately, I almost became a bomb maker myself. Many of my friends designed hydrogen warheads. My mentor when I was in high school and college was Edward Teller, who actually created the hydrogen bomb.
+Hundreds of years. This is an isotope of plutonium which has a half-life in the hundreds of years. It's 200, over 200 times more radioactive than its cousin, which is plutonium-239, which is used to make atomic bombs. Now, remember, I have, I'm familiar with these things because, unfortunately, I almost became a bomb maker myself. Many of my friends designed hydrogen warheads. My mentor when I was in high school and college was Edward Teller, who actually created the hydrogen bomb.
 
 [01:06:10] Art Bell:  
 What stopped you, by the way, from doing that?
@@ -815,7 +815,7 @@ Why would God have two hands? A God that has a right hand that talks about black
 Mm-hmm. All right, well then this should be a good follow-up. Dear Art, Michio Kaku is one of the world's greatest theoretical nuclear physicists. I have a thousand questions, but I'll limit it to two. One, the theory of parallel universes, is an intense area of research in contemporary theoretical physics. Ask the professor, in simpler terms, of course, and I don't know that I can do that, of the idea that the sum of the wave functions of these other shadow universes might be related to dark matter present not only in our universe but in other universes as well.
 
 [01:23:38] Michio Kaku:  
-Well, that's a pretty advanced question. When we were in high school, we learned that all the chemicals in the universe are made out of atoms. There are only about a hundred different types of atoms, and we were very smug about that, right? You had to recite that on your high school exams. Well, that's wrong. You can go back to your high school teacher and tell them that most of the universe, 90% of it, in fact, is made out of dark matter, matter which is invisible, but it has weight. In other words, if I were to hold dark matter in front of you, it would be invisible. You would have a handful of nothing. If I dropped it on your foot, you'd say, "Ouch!" You feel it.
+Well, that's a pretty advanced question. When we were in high school, we learned that all the chemicals in the universe are made out of atoms. There are only about 100 different types of atoms, and we were very smug about that, right? You had to recite that on your high school exams. Well, that's wrong. You can go back to your high school teacher and tell them that most of the universe, 90% of it, in fact, is made out of dark matter, matter which is invisible, but it has weight. In other words, if I were to hold dark matter in front of you, it would be invisible. You would have a handful of nothing. If I dropped it on your foot, you'd say, "Ouch!" You feel it.
 
 [01:24:15] Art Bell:  
 Yes.

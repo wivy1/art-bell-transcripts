@@ -2623,7 +2623,7 @@ Yes, sir.
 And my question is, I listened earlier when Captain Crunch, you were talking about the technology's been here for quite some time to tap phone lines instantly, like six years, he said. There's nothing. And my question is, well, I just saw something on the news the other night on CNN, where President Clinton was dating this new supercomputer that IBM commissioned to build, and they said that it's amazing speed. Now, now, don't quote me because I can't remember exactly what he said, but he said the calculation time in one second would be equivalent to someone with a hand calculator to do the same task would take like over 30,000 years.
 
 [01:49:22] Art Bell:  
-Yeah, I heard this. They were about to come out with a computer a hundred thousand times faster, something.
+Yeah, I heard this. They were about to come out with a computer 100,000 times faster, something.
 
 [01:49:27] Caller 7 (Doctor Don):  
 Go online in '97 or '98. Yeah, yeah. Well, okay. Well, this is something I was talking to my dad last night. He listens to U R a lot, and and you know, just popped in my head. I thought, well, whoa, what are we going to use that for? And what is its capabilities? They were saying it would model weather and predict hurricanes and stuff. But you know, my question for Captain Crunch is, are you aware of technology that not only would tap a call, but could it not be possible to log in every phone call and record it, crunch it, store it? Well, they're associated associated with your phone number, and then go back a year later and say, okay, I want to listen to all the. All right, all right,

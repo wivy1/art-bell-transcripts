@@ -128,7 +128,7 @@ And it didn't.
 Yes.
 
 [00:06:59] Richard C. Hoagland:  
-Well, when something as reliable as celestial mechanics, on a cometary stream that's been around for literally a hundred plus years, does not fit the calculation by almost an entire day, there is something radically and wonderfully wrong, which takes us to the second anomaly. If you go to our website, `enterprisemission.com`, you will see a posting there of an anomalous moving object.
+Well, when something as reliable as celestial mechanics, on a cometary stream that's been around for literally 100 plus years, does not fit the calculation by almost an entire day, there is something radically and wonderfully wrong, which takes us to the second anomaly. If you go to our website, `enterprisemission.com`, you will see a posting there of an anomalous moving object.
 
 [00:07:26] Art Bell:  
 It is odd.

@@ -674,7 +674,7 @@ Well, to make a dent in global warming, you would have to increase the number of
 Well, based on what you've just said, we already have enough.
 
 [01:09:07] Michio Kaku:  
-I think we have enough. I think we should go for a solar hydrogen economy. Again, a mix of energy for the next 10, 15 years. But when the two curves cross, the rising price of oil, the falling price of solar, when they cross about fifteen or so years from now, that will give enormous incentive to go to a solar hydrogen economy.
+I think we have enough. I think we should go for a solar hydrogen economy. Again, a mix of energy for the next 10, 15 years. But when the two curves cross, the rising price of oil, the falling price of solar, when they cross about 15 or so years from now, that will give enormous incentive to go to a solar hydrogen economy.
 
 [01:09:29] Art Bell:  
 I wonder if our economy can make it through all of this, make it through what you just described as basically a stopgap measure.
@@ -842,7 +842,7 @@ I would have said that the scientific community snickers and laughs at SETI beca
 Well, if I were Paul Allen, I would say, okay, that's fine and well, but make the case that you think they're there.
 
 [01:27:14] Michio Kaku:  
-Well, first, his name would be on it. His name would be in every single newspaper in the world because it was his telescope, radio telescope that found it. Sure. And second of all, most scientists, when they look at the numbers, believe they're out there. There are over 100 billion stars in the Milky Way galaxy, and we've only scanned about a thousand of them. Get this: we've only scanned in detail about a thousand stars in one hundred billion stars in our own backyard, and there are 100 billion galaxies within the range of our telescopes. So altogether, we even know how many stars there are in the visible universe: 100 billion times 100 billion. That's how many stars there are total in the visible universe, and we've only scanned a thousand of them. And of course, we're going to snicker at SETI. Of course, we're going to say this is kind of like a useless project because you know there's so many stars to scan, and we've only scanned a thousand of them, and we might even be scanning in the wrong frequency using wrong methods.
+Well, first, his name would be on it. His name would be in every single newspaper in the world because it was his telescope, radio telescope that found it. Sure. And second of all, most scientists, when they look at the numbers, believe they're out there. There are over 100 billion stars in the Milky Way galaxy, and we've only scanned about a thousand of them. Get this: we've only scanned in detail about 1,000 stars in 100 billion stars in our own backyard, and there are 100 billion galaxies within the range of our telescopes. So altogether, we even know how many stars there are in the visible universe: 100 billion times 100 billion. That's how many stars there are total in the visible universe, and we've only scanned a thousand of them. And of course, we're going to snicker at SETI. Of course, we're going to say this is kind of like a useless project because you know there's so many stars to scan, and we've only scanned a thousand of them, and we might even be scanning in the wrong frequency using wrong methods.
 
 [01:28:17] Art Bell:  
 We might.

@@ -2064,7 +2064,7 @@ So now you're jumping frequencies as well, and probably getting oh great.
 So anyway, this went on for about four years.
 
 [02:29:21] Art Bell:  
-Keep talking, sir. It'll take about thirty more seconds for this trace.
+Keep talking, sir. It'll take about 30 more seconds for this trace.
 
 [02:29:24] Caller 2:  
 Okay.

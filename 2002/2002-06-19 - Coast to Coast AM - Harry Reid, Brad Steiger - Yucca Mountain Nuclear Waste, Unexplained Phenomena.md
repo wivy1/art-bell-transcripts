@@ -509,7 +509,7 @@ All over Southwest America, and Southwest California, Texas. In Texas, they foun
 But steam just isn't going to mix. In other words, these skeletal remains and footprints and all the rest of it, you're suggesting go back as much as say 250 million years, and maybe even that's only the beginning. So, you know, Christ was here what a couple thousand plus a few years ago, and that's thousand. You're talking about 250 million years. This wasn't just before Christ and Adam and Eve.
 
 [00:50:31] Brad Steiger:  
-No, no. The footprints to and strata indicative of 250 million years. Those are the giant footprints that have been found. The skeletal remains seem to be much more recent, probably you know a hundred thousand or so years ago.
+No, no. The footprints to and strata indicative of 250 million years. Those are the giant footprints that have been found. The skeletal remains seem to be much more recent, probably you know 100,000 or so years ago.
 
 [00:50:50] Art Bell:  
 Uh huh. Even that's a lot.

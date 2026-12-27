@@ -1838,7 +1838,7 @@ Because if we're looking at water, Art, our idea was it should be around the equ
 Sure.
 
 [01:31:51] Richard C. Hoagland:  
-If it might even be seasonal, and if you looked over enough of Malin's pictures covering a couple of Martian years, you may be able to decode all that. Well, he set up a global Mercator projection, and he involved a very bright young gal named Jill England, who is a statistician. She is a whiz at mathematics, and what she has done is gone through get this all of the seventy-plus thousand images from Mars that Malin has given us, and done a statistical analysis, a first-rate statistical analysis, which they, by the way, have put into a paper that they're publishing at the Mars Society conference in, I believe it's in a few days in Denver, the annual conference of people who basically want to send man missions back to Mars.
+If it might even be seasonal, and if you looked over enough of Malin's pictures covering a couple of Martian years, you may be able to decode all that. Well, he set up a global Mercator projection, and he involved a very bright young gal named Jill England, who is a statistician. She is a whiz at mathematics, and what she has done is gone through get this all of the 70-plus thousand images from Mars that Malin has given us, and done a statistical analysis, a first-rate statistical analysis, which they, by the way, have put into a paper that they're publishing at the Mars Society conference in, I believe it's in a few days in Denver, the annual conference of people who basically want to send man missions back to Mars.
 
 [01:32:40] Art Bell:  
 Yes,

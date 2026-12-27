@@ -1328,7 +1328,7 @@ Well, the mustard seed started blipping, and it seemed like an intelligent signa
 That's right.
 
 [01:54:37] David B. Sereda:  
-And is there a connection? Is there a reason they were half living, half machine? And also, the human aura also gives off what are called living or biophoton energies, which are now measurable in quantum physics. Is there a difference between a radio wave, which is kind of a mechanical dead wave, which travels at the speed of light, and a biophoton? Now, I propose that biophotons' frequencies are so high they eventually enter singularity at the highest frequencies, and that singularity there is no resistance, and that is why they can travel beyond the speed of light. And possibly the mustard seeds are communicating in real time. There is no speed of light, or even a hundred times the speed of light. It's actual real time.
+And is there a connection? Is there a reason they were half living, half machine? And also, the human aura also gives off what are called living or biophoton energies, which are now measurable in quantum physics. Is there a difference between a radio wave, which is kind of a mechanical dead wave, which travels at the speed of light, and a biophoton? Now, I propose that biophotons' frequencies are so high they eventually enter singularity at the highest frequencies, and that singularity there is no resistance, and that is why they can travel beyond the speed of light. And possibly the mustard seeds are communicating in real time. There is no speed of light, or even 100 times the speed of light. It's actual real time.
 
 [01:55:21] Art Bell:  
 Yes.

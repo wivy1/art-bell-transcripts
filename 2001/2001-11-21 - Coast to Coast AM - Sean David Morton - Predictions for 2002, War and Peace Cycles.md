@@ -1562,7 +1562,7 @@ But the buying of the stock, for example, Nextel, Siemens, Motorola, Sprint, AT&
 Communications technology,
 
 [01:49:28] Sean David Morton:  
-Ericsson, exactly. That's going to be the and that's going to be the big link. And of course, once again, about April or so, you're going to be hearing major new advances in chip technology. I just bought a little toy the other day that I really like. It's one of these iPod things from Macintosh. This thing's the size of a pack of cigarettes, and it's got five gig in this thing. Five gig. And I'm thinking this is a thousand. This is almost a million times faster than the first computer I bought back in I don't know the early '80s. And this thing you can put 100 CDs on this thing. All 100 CDs, a thousand songs on this little box that you can now carry in your pocket.
+Ericsson, exactly. That's going to be the and that's going to be the big link. And of course, once again, about April or so, you're going to be hearing major new advances in chip technology. I just bought a little toy the other day that I really like. It's one of these iPod things from Macintosh. This thing's the size of a pack of cigarettes, and it's got five gig in this thing. Five gig. And I'm thinking this is a thousand. This is almost 1 million times faster than the first computer I bought back in I don't know the early '80s. And this thing you can put 100 CDs on this thing. All 100 CDs, a thousand songs on this little box that you can now carry in your pocket.
 
 [01:50:08] Art Bell:  
 That's something to think about, isn't it?

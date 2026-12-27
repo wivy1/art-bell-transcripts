@@ -2060,7 +2060,7 @@ We're missing, as I mentioned before, this is, we're not at a stage yet where we
 Shouldn't the Russians have accumulated most of that needed information?
 
 [02:21:16] Robert Zimmerman:  
-Some, yes, but once again, Polyakov's mission was only fourteen and a half months. If you're going to go to Mars, a realistic mission is probably a minimum of 18 months, more likely 24.
+Some, yes, but once again, Polyakov's mission was only 14.5 months. If you're going to go to Mars, a realistic mission is probably a minimum of 18 months, more likely 24.
 
 [02:21:28] Art Bell:  
 Sure.

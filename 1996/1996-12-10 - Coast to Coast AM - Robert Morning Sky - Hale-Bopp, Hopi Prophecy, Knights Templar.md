@@ -869,7 +869,7 @@ Exactly. On March the 23rd of 1997, the comet Hale-Bopp will be at its closest p
 Well, they begin to detect sunspots with the opposite polarity.
 
 [02:02:44] Robert Morning Sky:  
-That's correct, exactly. So what we have is an apparent eleven and a half year solar cycle. We have solar sunspots and storms every eleven and a half years.
+That's correct, exactly. So what we have is an apparent 11.5 year solar cycle. We have solar sunspots and storms every 11.5 years.
 
 [02:02:54] Art Bell:  
 By the way, there are reports, credible reports, saying they have just detected sunspots of the other polarity. It has just occurred.

@@ -1080,7 +1080,7 @@ Got to keep making chips, and it's doing its best. Is bringing out the Pentium 5
 Right.
 
 [01:36:45] Bart Kosko:  
-Getting right up on gate lengths of about 25 nanometers, or just about a hundred atoms across.
+Getting right up on gate lengths of about 25 nanometers, or just about 100 atoms across.
 
 [01:36:51] Art Bell:  
 Well, it does seem to me, and again, this is just a talk show host observation, but they've been hovering in the 3.4 gig range for quite a while. In other words, I it actually seems like it's slowed up. Now, am I right about that or wrong?

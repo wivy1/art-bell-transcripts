@@ -1787,7 +1787,7 @@ Leaving Earth is essentially a history of manned space exploration since the pos
 Yeah, for example, I would like to know how much I understand that Russia learned a great deal because they spent so much time in orbit compared to us. But how much of that has been legitimately shared with America?
 
 [02:20:32] Robert Zimmerman:  
-A good deal of it has been, but a lot of it has not, and for perfectly legitimate reasons. Why should they give up what they spent hard? Look, I'll give you an example. I interviewed. I spent three days interviewing Valeri Polyakov for Leaving Earth. Now, a lot of Americans don't know who this guy is. Most Americans don't, but he holds the record for the longest spaceflight. He was in orbit for fourteen and a half months. He's also a doctor who is focused on space medicine his whole life.
+A good deal of it has been, but a lot of it has not, and for perfectly legitimate reasons. Why should they give up what they spent hard? Look, I'll give you an example. I interviewed. I spent three days interviewing Valeri Polyakov for Leaving Earth. Now, a lot of Americans don't know who this guy is. Most Americans don't, but he holds the record for the longest spaceflight. He was in orbit for 14.5 months. He's also a doctor who is focused on space medicine his whole life.
 
 [02:21:00] Art Bell:  
 Right?

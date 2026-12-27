@@ -417,7 +417,7 @@ I've done some more back-of-the-envelope calculations. If this thing is coming a
 Yes.
 
 [00:49:06] Richard C. Hoagland:  
-Which is 3% the speed of light. That, by the way, is a hundred times, no, a thousand times the speed of John Glenn in orbit tonight. Okay, that's a pretty advanced technology by our current public standards, but it's primitive by interstellar standards.
+Which is 3% the speed of light. That, by the way, is 100 times, no, 1,000 times the speed of John Glenn in orbit tonight. Okay, that's a pretty advanced technology by our current public standards, but it's primitive by interstellar standards.
 
 [00:49:21] Art Bell:  
 This is near the hydrogen frequency, right?
@@ -813,7 +813,7 @@ He changed it.
 Yeah.
 
 [01:10:56] Seth Shostak:  
-And you got to say that's something interesting. The next point is what an incredible coincidence that he's claiming this is EQ Peg, EQ Pegasi, because that was the source where Jill Tarter and I found a very interesting, well, interesting for 10 minutes, source of interference. But it was only interference. We looked at EQ Peg, actually with Arecibo, which has, what, about - it's about a thousand times the sensitivity of this fellow's system, probably more than that actually. And we didn't see any signal at any of the frequencies he claimed.
+And you got to say that's something interesting. The next point is what an incredible coincidence that he's claiming this is EQ Peg, EQ Pegasi, because that was the source where Jill Tarter and I found a very interesting, well, interesting for 10 minutes, source of interference. But it was only interference. We looked at EQ Peg, actually with Arecibo, which has, what, about - it's about 1,000 times the sensitivity of this fellow's system, probably more than that actually. And we didn't see any signal at any of the frequencies he claimed.
 
 [01:11:31] Art Bell:  
 Is it not possible, though, that that signal - certainly it's possible a signal would be interrupted at the source for some period of time and then reappear?

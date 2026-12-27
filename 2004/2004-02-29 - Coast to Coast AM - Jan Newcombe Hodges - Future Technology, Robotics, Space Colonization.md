@@ -2197,7 +2197,7 @@ It was a natural progression again through the computer aspect. I need faster co
 Right.
 
 [02:02:28] Jan Newcombe Hodges:  
-Like a million hydrogen particles form and create one hydrogen electron. Okay. It's the same thing. It's the same frequency. They just found each other and bonded together because they're all the same resonance. And there's so much hydrogen out there that we'll never run out of that stuff. I mean, the energy is just it's there. We just tap into it at that frequency. So everything that we have here is like what has settled. We're the bottom feeders, basically, and there's so much that we can do higher up. We can get into the actual source of energy. We can get into the source of the universe, the way it operates. We can ride those waves. We can use that information, again, for good or bad.
+Like 1 million hydrogen particles form and create one hydrogen electron. Okay. It's the same thing. It's the same frequency. They just found each other and bonded together because they're all the same resonance. And there's so much hydrogen out there that we'll never run out of that stuff. I mean, the energy is just it's there. We just tap into it at that frequency. So everything that we have here is like what has settled. We're the bottom feeders, basically, and there's so much that we can do higher up. We can get into the actual source of energy. We can get into the source of the universe, the way it operates. We can ride those waves. We can use that information, again, for good or bad.
 
 [02:03:17] Art Bell:  
 Yes.

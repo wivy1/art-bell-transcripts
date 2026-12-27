@@ -656,7 +656,7 @@ And thermonuclear weapons. It's obviously, as my friends at Los Alamos like to s
 Yeah,
 
 [01:01:41] Lawrence M. Krauss:  
-A million times more power. So we can't control fusion right now. We have uncontrolled explosions. But let's imagine we had a fusion reactor and we used it to power a spacecraft. Well, every time you wanted to just do the following simple maneuver, start out at rest, go to say just half the speed of light, not 99% of the speed of light, but just half the speed of light.
+1 million times more power. So we can't control fusion right now. We have uncontrolled explosions. But let's imagine we had a fusion reactor and we used it to power a spacecraft. Well, every time you wanted to just do the following simple maneuver, start out at rest, go to say just half the speed of light, not 99% of the speed of light, but just half the speed of light.
 
 [01:02:04] Art Bell:  
 Okay.

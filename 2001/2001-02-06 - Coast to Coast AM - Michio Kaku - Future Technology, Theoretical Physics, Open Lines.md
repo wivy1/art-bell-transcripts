@@ -1316,7 +1316,7 @@ Yes, we don't want to advertise our existence to peoples who are much more advan
 All right. Let's move on to dark matter. You began to mention that, and nobody has explained to me- you have, I know, in the past, but I've never quite fully comprehended, and it's very difficult to comprehend, what in the world dark matter is. It's a phrase thrown around a lot now, and I don't think people really understand what it is.
 
 [01:40:12] Michio Kaku:  
-Okay. Well, when we took high school chemistry, it was so simple. The universe is made out of a hundred different kinds of atoms, starting with hydrogen, going to helium, all the way up to uranium and a few elements beyond that.
+Okay. Well, when we took high school chemistry, it was so simple. The universe is made out of 100 different kinds of atoms, starting with hydrogen, going to helium, all the way up to uranium and a few elements beyond that.
 
 [01:40:24] Art Bell:  
 Right.

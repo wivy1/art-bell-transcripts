@@ -470,7 +470,7 @@ The edge of the universe, the edge of the visible universe is about 15 billion l
 A wall of light.
 
 [00:36:32] Michio Kaku:  
-Yeah, you would see a wall of light that occurred about two hundred thousand or so years after the Big Bang. Okay. However, microwave radiation allows you to see even beyond that, and microwave radiation from the Big Bang has been observed. The COBE space satellite has given us hundreds of data points. Hundreds of data points of this background microwave radiation that permeates the universe, and that's the echo of the Big Bang. Now, the echo of the Big Bang has been confirmed by the COBE space telescope, and that has generated a tremendous amount of excitement in the physics community. And in fact, Time Magazine even called it the face of God.
+Yeah, you would see a wall of light that occurred about 200,000 or so years after the Big Bang. Okay. However, microwave radiation allows you to see even beyond that, and microwave radiation from the Big Bang has been observed. The COBE space satellite has given us hundreds of data points. Hundreds of data points of this background microwave radiation that permeates the universe, and that's the echo of the Big Bang. Now, the echo of the Big Bang has been confirmed by the COBE space telescope, and that has generated a tremendous amount of excitement in the physics community. And in fact, Time Magazine even called it the face of God.
 
 [00:37:14] Art Bell:  
 So you believe the Big Bang roughly as described?

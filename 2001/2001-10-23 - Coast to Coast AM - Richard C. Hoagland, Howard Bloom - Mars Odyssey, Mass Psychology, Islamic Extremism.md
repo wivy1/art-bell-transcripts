@@ -149,13 +149,13 @@ Well, remember the old cliche: third time's a charm.
 Yes.
 
 [00:14:22] Richard C. Hoagland:  
-Tonight at about 7:26 Pacific time, the engines fired on Mars Odyssey, which had been trundling along toward Mars since being launched on April 7th. They fired for roughly nineteen and a half minutes. Keep that number in mind, guys and girls.
+Tonight at about 7:26 Pacific time, the engines fired on Mars Odyssey, which had been trundling along toward Mars since being launched on April 7th. They fired for roughly 19.5 minutes. Keep that number in mind, guys and girls.
 
 [00:14:39] Art Bell:  
-Of course they did. Nineteen and a half minutes.
+Of course they did. 19.5 minutes.
 
 [00:14:41] Richard C. Hoagland:  
-And they went into an orbit which is roughly nineteen and a half hours long.
+And they went into an orbit which is roughly 19.5 hours long.
 
 [00:14:44] Art Bell:  
 Of course it is.

@@ -1999,7 +1999,7 @@ Mars, although it is, in the words of Elton John, not the kind of place to try t
 I'm also told in a generation or two, probably Mars, if we wanted could be terraformed.
 
 [02:40:31] Richard C. Hoagland:  
-Yes. More like four or five. I mean, it would take a hundred or so years, even with some of the best ideas that I've seen. But yes, you could produce a Mars much more Earth like with current ideas and technology.
+Yes. More like four or five. I mean, it would take 100 or so years, even with some of the best ideas that I've seen. But yes, you could produce a Mars much more Earth like with current ideas and technology.
 
 [02:40:44] Art Bell:  
 Fascinating. All right, west of the Rockies, you're on the air with Richard C. Hoagland.

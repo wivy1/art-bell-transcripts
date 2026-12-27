@@ -716,7 +716,7 @@ So if you can imagine Mars covered with spots, each 180 miles wide.
 Yes.
 
 [01:09:27] Richard C. Hoagland:  
-And it's been in orbit now for what? Since October, November, December, January, February, March. It's been in orbit for almost a thousand orbits of Mars.
+And it's been in orbit now for what? Since October, November, December, January, February, March. It's been in orbit for almost 1,000 orbits of Mars.
 
 [01:09:39] Art Bell:  
 Okay.

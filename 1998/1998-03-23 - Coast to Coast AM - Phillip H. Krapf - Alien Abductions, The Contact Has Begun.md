@@ -680,7 +680,7 @@ Yes,
 Three Earth 24-hour type days,
 
 [00:49:37] Phillip H. Krapf:  
-Seventy two Earth hours approximately, my best estimation.
+72 Earth hours approximately, my best estimation.
 
 [00:49:40] Art Bell:  
 How, by the way, how, what are you basing your estimate on?
@@ -1226,7 +1226,7 @@ Yeah,
 Okay. And I listen. I appreciate your staying up. This is such an important story. One last question: Did they provide you with food, sustenance, or anything during the time you were there?
 
 [01:26:53] Phillip H. Krapf:  
-Yes, absolutely. And actually, that's what we were talking about. Their eating habits. Yes, they eat or consume one meal every thirty six Earth hours. I haven't figured out how many hours that is for them, but they did provide me with a large variety of foods that I was familiar with, very delicious foods. And I found out that actually this was I'm not much of a meat eater, so I turned down their sausages and their ham and stuff like that, and I stuck to the other things. But then I found out that it's all made from a plant material that is hydroponically grown and processed, and that they themselves don't chew the stud like a cow chews its this stuff like a cow chews its cud. But they also make vast varieties, even more varieties than we have, to satisfy a very sophisticated palate. But they are vegetarians; they don't eat other they don't eat animals, of course. They don't kill other animals. It's beyond their capacity, I think, to kill sentient beings.
+Yes, absolutely. And actually, that's what we were talking about. Their eating habits. Yes, they eat or consume one meal every 36 Earth hours. I haven't figured out how many hours that is for them, but they did provide me with a large variety of foods that I was familiar with, very delicious foods. And I found out that actually this was I'm not much of a meat eater, so I turned down their sausages and their ham and stuff like that, and I stuck to the other things. But then I found out that it's all made from a plant material that is hydroponically grown and processed, and that they themselves don't chew the stud like a cow chews its this stuff like a cow chews its cud. But they also make vast varieties, even more varieties than we have, to satisfy a very sophisticated palate. But they are vegetarians; they don't eat other they don't eat animals, of course. They don't kill other animals. It's beyond their capacity, I think, to kill sentient beings.
 
 [01:29:16] Art Bell:  
 Boy, if this was a delusion, it was a damn detailed one.

@@ -1331,7 +1331,7 @@ I think with these understandings are now as we're watching migratory patterns o
 Yes.
 
 [01:58:47] Gregg Braden:  
-And we acknowledge that they're navigating following magnetics. We know that's why whales are beaching themselves and birds are flying the wrong direction. Now that we know we've got five million or so magnetic particles in our brains, we have to say that we are affected somehow. That we're tuned to these magnetics as well.
+And we acknowledge that they're navigating following magnetics. We know that's why whales are beaching themselves and birds are flying the wrong direction. Now that we know we've got 5 million or so magnetic particles in our brains, we have to say that we are affected somehow. That we're tuned to these magnetics as well.
 
 [01:59:07] Art Bell:  
 All right. By now, we better get to the phones or they'll lynch me. I think we've laid it out pretty well. Here come the questions. All right, wildcard line, you're on the air with Gregg Braden. Where are you calling from, please?

@@ -1298,7 +1298,7 @@ Exactly, or really four dimensions, including time. It'd be like a two-dimension
 Yes.
 
 [00:56:55] Caller 7:  
-And that would take the equivalent energy of like a million times what our the energy our sun can produce, and I mean that I just don't see where that's possible. I mean, not yet, any anyway.
+And that would take the equivalent energy of like 1 million times what our the energy our sun can produce, and I mean that I just don't see where that's possible. I mean, not yet, any anyway.
 
 [00:57:06] Art Bell:  
 Well, you're saying on the one hand that that travel would be possible given a certain amount of energy.

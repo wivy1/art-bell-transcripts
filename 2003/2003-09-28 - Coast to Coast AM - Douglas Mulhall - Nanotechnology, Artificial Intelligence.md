@@ -1004,7 +1004,7 @@ There really is no difference.
 Big problem for.
 
 [01:37:36] Douglas Mulhall:  
-Big problem. That's right. But big advantage for what you asked earlier about, and that is computing. Yes. Because diamonds can dissipate heat and also handle a huge energy transfer without generating heat a hundred times more than silicon can.
+Big problem. That's right. But big advantage for what you asked earlier about, and that is computing. Yes. Because diamonds can dissipate heat and also handle a huge energy transfer without generating heat 100 times more than silicon can.
 
 [01:37:59] Art Bell:  
 So if diamonds are plentiful and diamonds compute, away we go. Is what you're saying?
@@ -1019,13 +1019,13 @@ Do you have any idea of, for example, what they imagine a diamond type processor
 The estimates are 100 times faster than what we have today.
 
 [01:38:32] Art Bell:  
-Oh my, a hundred times faster.
+Oh my, 100 times faster.
 
 [01:38:36] Douglas Mulhall:  
 Simply because of the ability to to
 
 [01:38:39] Art Bell:  
-You know I'm getting sick of buying computers as it is, and you're telling me a hundred times faster.
+You know I'm getting sick of buying computers as it is, and you're telling me 100 times faster.
 
 [01:38:46] Douglas Mulhall:  
 But I tell you, Art, you're not going to have to worry about it because they're going to be manufacturing these computers in your home in what's known as a desktop factory.
@@ -1352,7 +1352,7 @@ Be happy, ' cause upon
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:09:15] Art Bell:  
-All right, we are about, believe it or not, to go to the telephone, but I'm going to turn this show over to you and let you ask Douglas Mulhall any question you want about nanotechnology. Obviously, this is coming. Oh, correction. Parts of it are already here, and the rest of it is coming very quickly, and it's going to change our entire lives. So, if you don't have any questions about some of what you've heard, well, then you just haven't been listening, I guess. So, those are the numbers. Get ready. I've got one little thing I'd like to pop to him before that. Then we'll go directly to the phones, and it's all yours. A question, perhaps Douglas cannot answer. I recognize that as nanotechnology comes, nano computing, genetic, virtually genetic computing arrives, and it's around the corner, folks. As quickly as we're going, it's around the corner. Well, as storage increases and we begin to get these incredible leaps, I mean, imagine a hundred times the processing power suddenly. Just like that. We have right now a hundred times, not twice, but a hundred times. Now, somewhere along the line, I've got a feeling something is going to happen. We're going to get machines that are smarter than we are. That's what we were talking about of artificial intelligence. But here's the thing, though, Douglas. At some point, at some amount of storage, or some computing speed, or somewhere along the line, maybe not too very many years away, we're going to arrive at something that becomes aware of itself.
+All right, we are about, believe it or not, to go to the telephone, but I'm going to turn this show over to you and let you ask Douglas Mulhall any question you want about nanotechnology. Obviously, this is coming. Oh, correction. Parts of it are already here, and the rest of it is coming very quickly, and it's going to change our entire lives. So, if you don't have any questions about some of what you've heard, well, then you just haven't been listening, I guess. So, those are the numbers. Get ready. I've got one little thing I'd like to pop to him before that. Then we'll go directly to the phones, and it's all yours. A question, perhaps Douglas cannot answer. I recognize that as nanotechnology comes, nano computing, genetic, virtually genetic computing arrives, and it's around the corner, folks. As quickly as we're going, it's around the corner. Well, as storage increases and we begin to get these incredible leaps, I mean, imagine 100 times the processing power suddenly. Just like that. We have right now 100 times, not twice, but 100 times. Now, somewhere along the line, I've got a feeling something is going to happen. We're going to get machines that are smarter than we are. That's what we were talking about of artificial intelligence. But here's the thing, though, Douglas. At some point, at some amount of storage, or some computing speed, or somewhere along the line, maybe not too very many years away, we're going to arrive at something that becomes aware of itself.
 
 [02:11:01] Douglas Mulhall:  
 Absolutely.

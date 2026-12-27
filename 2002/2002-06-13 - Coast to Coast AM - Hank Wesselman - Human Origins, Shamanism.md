@@ -960,7 +960,7 @@ Yes. In fact, later this year, probably maybe late 2002, early 2003, there will 
 Yes.
 
 [00:55:39] Hank Wesselman:  
-And this is one of the major major major discoveries of the century. This skeleton is about a million and a half years older than Lucy, and it really looks like something which is half ape, half human in many ways. Now I can't say too much more about it than that at this point because it hasn't been published yet.
+And this is one of the major major major discoveries of the century. This skeleton is about 1.5 million years older than Lucy, and it really looks like something which is half ape, half human in many ways. Now I can't say too much more about it than that at this point because it hasn't been published yet.
 
 [00:55:55] Art Bell:  
 Are we ever going- Yeah, I understand. I appreciate the heads-up. But are we? Do you think we'll ever be able to scientifically nail down the entire transition from ape to man? Do you? Will we ever get there? Is there enough evidence in the ground or enough anthropologists to go find it, or archaeologists to dig it out? You know, will we ever prove it?
@@ -2143,7 +2143,7 @@ Okay. Well, you're on a cell phone, so you'll let's see how you do.
 Okay, Dr. Hank. Yep. I submit to you that isotope, radioactive isotope dating, is the same, no matter whether it's carbon or potassium or whatever. And the same assumptions and the same logic that they use for carbon dating is the same assumptions and logic that they use for potassium. And all it is with potassium is a more accurate way of misdating. That's what I submit.
 
 [02:13:29] Hank Wesselman:  
-We've got much deeper range of time. See, the half-life of potassium-argon goes back to about a billion and a half years ago, whereas the half life of carbon-14 is only good for about 50,000 years.
+We've got much deeper range of time. See, the half-life of potassium-argon goes back to about 1.5 billion years ago, whereas the half life of carbon-14 is only good for about 50,000 years.
 
 [02:13:42] Caller 9:  
 But doctor, they're uncovering rocks right now known when they were created down in the land down under, down in New Guinea, Mount St. Helens, where they are already misdating them by millions of years. They've shown carbon, and all I'm saying is that potassium dating is just another package, and it's just you're trying to stay ahead, one step ahead of scientists who come out and show this to be inaccurate.

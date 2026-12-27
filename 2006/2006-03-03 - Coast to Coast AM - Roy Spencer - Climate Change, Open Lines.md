@@ -919,7 +919,7 @@ Carbon dioxide. When we take a look at the radiation and we talk about absorptio
 Well, Doctor Spencer did talk quite a bit about water vapor, actually.
 
 [01:21:08] Caller 1:  
-Well, then I must have missed that part of the conversation. However, I gathered from him that we have to do something about CO2 emissions, and I disagree with that because water vapor in the atmosphere is a hundred times more in concentration, even more than a hundred times in carbon dioxide, and the radiation physics between fourteen and six would dictate that water vapor absorbs far more than carbon dioxide, and carbon dioxide could never exceed it unless you were choking on it.
+Well, then I must have missed that part of the conversation. However, I gathered from him that we have to do something about CO2 emissions, and I disagree with that because water vapor in the atmosphere is 100 times more in concentration, even more than 100 times in carbon dioxide, and the radiation physics between fourteen and six would dictate that water vapor absorbs far more than carbon dioxide, and carbon dioxide could never exceed it unless you were choking on it.
 
 [01:21:40] Art Bell:  
 Well, no, you missed that part. I mean, he really did cover that. Well, all right, With what you believe, then try and answer my question. With all that's happening, and there is a lot happening by any measure. I mean, it's now undeniable. Where do you think this is all leading, and when?
