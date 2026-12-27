@@ -557,10 +557,10 @@ There's a reason for that. That goes back to the willingness of a certain benevo
 Okay, well, I can't verify that. I can verify that a craft definitely hovered above our facilities, nuclear facilities, as well as the Russians. I know this for sure, and I know in one case they initiated a launch sequence. In another case, they just flat shut them down. And you're telling me there were many more instances when the button essentially
 
 [00:55:55] R. Scott Lemriel:  
-Twelve
+12
 
 [00:55:56] Art Bell:  
-Twelve.
+12.
 
 [00:55:57] R. Scott Lemriel:  
 Yep,

@@ -3083,13 +3083,13 @@ listening to your show, and let me tell you, there were a few nights there where
 Well, in all of how many bodies would you say you transported in your?
 
 [02:23:26] Caller 22 (Dave):  
-Oh, probably close to transported myself alone at night. Probably around a hundred.
+Oh, probably close to transported myself alone at night. Probably around 100.
 
 [02:23:33] Art Bell:  
-A hundred
+100
 
 [02:23:34] Caller 22 (Dave):  
-with bodies that I've worked with. I think my marker is probably near five hundred by now. Oh, I really, I'm. I haven't gotten embalmer's license, but I've worked with a lot of deceased.
+with bodies that I've worked with. I think my marker is probably near 500 by now. Oh, I really, I'm. I haven't gotten embalmer's license, but I've worked with a lot of deceased.
 
 [02:23:51] Art Bell:  
 Is there anything unusual in all that time, other than listening to my show and getting freaked out, that has occurred?

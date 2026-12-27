@@ -2333,10 +2333,10 @@ And that everybody listening will be listening, and then these things will be di
 Do you know anything, Larry, about the nature of these? You said a couple, you know, hundreds of things removed.
 
 [02:54:21] Larry Hunter:  
-Two hundred and three.
+203.
 
 [02:54:22] Art Bell:  
-Two hundred and three. Do you know anything of the nature of these things?
+203. Do you know anything of the nature of these things?
 
 [02:54:27] Larry Hunter:  
 Enough that they got caught, and they were told by their Egyptian equivalent of our CIA to put them all back. And I'm not sure that all items have made it back.

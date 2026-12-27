@@ -223,10 +223,10 @@ In the tents?
 Yes.
 
 [00:14:29] Joe Arpaio:  
-Almost a thousand.
+Almost 1,000.
 
 [00:14:30] Art Bell:  
-Almost a thousand.
+Almost 1,000.
 
 [00:14:31] Joe Arpaio:  
 The largest in the history of the United States.

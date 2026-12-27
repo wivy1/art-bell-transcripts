@@ -851,16 +851,16 @@ They got something better than the weapons themselves. They got the displaced So
 Yeah, that's true.
 
 [01:27:42] Ed Dames:  
-About three hundred of them.
+About 300 of them.
 
 [01:27:43] Art Bell:  
-Three hundred.
+300.
 
 [01:27:44] Ed Dames:  
 All displaced.
 
 [01:27:45] Art Bell:  
-Three hundred. Great.
+300. Great.
 
 [01:27:47] Ed Dames:  
 Some went south. Some went east. But they guess what they do for a living now, but they don't do it at home. They're in warmer climes now.

@@ -986,10 +986,10 @@ Right.
 Spying is still going on. Submarines are still capable of launching against us.
 
 [01:47:59] Jim Marrs:  
-Well, also consider this: at the height of the Cold War, the Soviet people, the people over in Russia, they only had to really worry about one intelligence outfit, and that was the KGB. Okay. Today, in the United States of America, that claims to be free and democratic, with no war going on and not even a Cold War, there are more than twenty-two intelligence agencies. Twenty-two. Twenty-two.
+Well, also consider this: at the height of the Cold War, the Soviet people, the people over in Russia, they only had to really worry about one intelligence outfit, and that was the KGB. Okay. Today, in the United States of America, that claims to be free and democratic, with no war going on and not even a Cold War, there are more than 22 intelligence agencies. 22. 22.
 
 [01:48:32] Art Bell:  
-Twenty-two.
+22.
 
 [01:48:32] Jim Marrs:  
 And some of them so deep and dark that you know, even the guy in the desk next to him doesn't know what's going on.
