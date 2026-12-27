@@ -808,7 +808,7 @@ Yes. Yeah. It's something really, really interesting. We found some new structur
 New structures.
 
 [01:18:51] Harold Chacon:  
-New structures inside this. The only, the only part of the brain. You know that the brains got certain convolutions. When you look at a brain.
+New structures inside this. The only, the only part of the brain. You know that the brain's got certain convolutions. When you look at a brain.
 
 [01:19:00] Art Bell:  
 Sure.

@@ -1591,7 +1591,7 @@ Well, they turn into jelly, and what happens is sometimes they'll even be squeez
 And then, but in the cases where they we'll get to the explosion part in a minute. But in the cases where they don't explode, do they then reharden to become their original atomic material, even though misshapen, or do they return to the original shape when the process is stopped, or what?
 
 [01:44:43] John Hutchison:  
-No, they once the equipment is turned off or the effect stops happening, the materials just left there, and then you go in and pick it up. It's ice cold.
+No, they once the equipment is turned off or the effect stops happening, the material's just left there, and then you go in and pick it up. It's ice cold.
 
 [01:44:52] Art Bell:  
 But left there in what condition? In its last condition, or does it return to its original shape?

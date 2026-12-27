@@ -771,7 +771,7 @@ Well, yeah, they do work. Sure.
 So I mean, that's but the thing is, I'm assuming that he's going to ignore the government, and he made certain sounds. If you read between the lines, sounded like that's exactly what he's going to do. He's just going to launch.
 
 [00:57:30] Ky Michaelson:  
-Well, I wish him luck. I'll tell you. I'll tell you that because you know it would be a piece of history. It's a heck of a project. I mean, my hats off to anybody that tries it because it's a tough deal.
+Well, I wish him luck. I'll tell you. I'll tell you that because you know it would be a piece of history. It's a heck of a project. I mean, my hat's off to anybody that tries it because it's a tough deal.
 
 [00:57:40] Art Bell:  
 Well, I mean, let's face it. People have done these things, you know, in defiance of authorities, previously people have climbed buildings and done all kind of stunts, right?
@@ -825,7 +825,7 @@ Over and over and over.
 So what went wrong at Snake Canyon?
 
 [00:59:59] Ky Michaelson:  
-Well, they didn't test that particular rocket. Actually, the fellow that built the rocket motor itself is a pretty sharp guy. But the vehicle design was horrible. I mean, I saw that vehicle and I just kind of shook my head. But the fact is that Evel did jump into that and he did push the button. My hats off to him on that. And that that took a lot of guts to do that. But you know, he stuck his neck out there many, many times in your life.
+Well, they didn't test that particular rocket. Actually, the fellow that built the rocket motor itself is a pretty sharp guy. But the vehicle design was horrible. I mean, I saw that vehicle and I just kind of shook my head. But the fact is that Evel did jump into that and he did push the button. My hat's off to him on that. And that that took a lot of guts to do that. But you know, he stuck his neck out there many, many times in your life.
 
 [01:00:26] Art Bell:  
 Now, knowing as much about rockets as you do, you would not have done that. Oh, you might have.

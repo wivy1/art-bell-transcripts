@@ -320,7 +320,7 @@ Well, I think it was sabotaged either way it went. And let me explain. When you 
 I surely do. Yes.
 
 [00:23:16] Keith Rowland:  
-Okay, so if by chance you say I want a documents that contain all of these words, and you put in a couple of words, you're going to get documents that have both words in them. If you put in ten words, then the document has to have all ten words in order for you to list it. On the other hand, if you say I want to just do an or search, and you give it three words, it'll give you a list of documents that has any one of the three. If just the first words in it, you'll get it. The second words in it, you'll get it.
+Okay, so if by chance you say I want a documents that contain all of these words, and you put in a couple of words, you're going to get documents that have both words in them. If you put in ten words, then the document has to have all ten words in order for you to list it. On the other hand, if you say I want to just do an or search, and you give it three words, it'll give you a list of documents that has any one of the three. If just the first word's in it, you'll get it. The second word's in it, you'll get it.
 
 [00:23:46] Art Bell:  
 So if they wanted to, if I've got this right, if they wanted to sabotage the inquiry, they would include all of the terms Peter had, and as a matter of fact, they remember now they included yet more terms. They threw them in, sort of as an afterthought.

@@ -1469,7 +1469,7 @@ Wow. Wow. Okay. So, your initial employment was that just at the test site, or d
 They began taking me to S-4 immediately. In fact, we weren't really allowed to wander around or anything at Groom. We just sat there, waited either at the cafeteria, or right where we were for the bus if it wasn't there, and it drove us down south to S-4, which is a short drive on a dirt road.
 
 [01:16:43] Art Bell:  
-Huh. You know, of course they don't admit any of that even exists out there, but there are now zillions of photograph photographs courtesy of the Russians and other satellites and even planes that have been nearby and all. There's a lot of photographs of Area 51, so we all know it's out there and we all know the runways there, despite what they say. It's all.
+Huh. You know, of course they don't admit any of that even exists out there, but there are now zillions of photograph photographs courtesy of the Russians and other satellites and even planes that have been nearby and all. There's a lot of photographs of Area 51, so we all know it's out there and we all know the runway's there, despite what they say. It's all.
 
 [01:17:04] Bob Lazar:  
 A lot of people even disputed the road that I talked about and said no, it's impossible for it be there. And John Andrews, the guy that worked for the Testor Model Corporation, that was so into all of this, he's the one that came up, you know, that tried to buy the satellite photograph from the U.S. government and they wouldn't sell it to him because they said it's classified. And he's the one that bought it from the Russians for $1,500.

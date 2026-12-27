@@ -1184,7 +1184,7 @@ Yes, it is. Sea level has, in fact, been rising for the last few thousand years 
 For example, there are some islands, I believe, probably not too far from Indonesia. Anyway, that part of the world where there is no island anymore. I mean, the people had to leave because the water erased the island, more or less. And so, when you see that happening, you do ask yourself, gee, I wonder if this is a trend that eventually is going to end up being a problem for New Orleans and other coastal areas. Is that what you see happening?
 
 [01:58:50] Paul Mayewski:  
-Oh, there's no. As I mentioned, there's no doubt at all that sea levels rising. Question is, will it rise fast enough so that people in New Orleans will be affected? The coast of Holland, they've been building the dikes higher and higher every year because sea level does continue to rise, both naturally and perhaps partially because of human activity.
+Oh, there's no. As I mentioned, there's no doubt at all that sea level's rising. Question is, will it rise fast enough so that people in New Orleans will be affected? The coast of Holland, they've been building the dikes higher and higher every year because sea level does continue to rise, both naturally and perhaps partially because of human activity.
 
 [01:59:12] Art Bell:  
 I think 60 Minutes and others did a pretty big story on that.

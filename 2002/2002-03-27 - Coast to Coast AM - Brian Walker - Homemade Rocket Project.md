@@ -452,7 +452,7 @@ Right. The capsule that I'm in and the pictures of this or some of the pictures 
 Yes.
 
 [00:52:13] Brian Walker:  
-Is a full length door that opens up and basically the panel pops off. The rocket will go up and then there's a nose cone that comes off and a 26-foot parachute will come out and then as soon as that rocket begins, as soon as that parachutes come out, the panel pops open and I'll come out and I'll just do what would be a normal, typical skydive.
+Is a full length door that opens up and basically the panel pops off. The rocket will go up and then there's a nose cone that comes off and a 26-foot parachute will come out and then as soon as that rocket begins, as soon as that parachute's come out, the panel pops open and I'll come out and I'll just do what would be a normal, typical skydive.
 
 [00:52:32] Art Bell:  
 All right. I recommend now to all of my audience who have already not gone to the website. The best way to understand how serious this man is and how far he's gone is to look through the photographs he has provided under a program tonight's guest info. Please go to Brian Walker, click on the new projects, and go through those photographs. Then click at the bottom on previous photos. Go through the entire. You'll see the entire rocket. You will see just some absolutely. You'll see the whole rocket compound from the air. You'll see the craft, the capsule. You'll see the whole thing. Everything is laid out for you, and you will realize just how serious or crazy, depending on your point of view, the man you're listening to right now really is. But he certainly is extremely serious. All the hardware is here. I'm curious, Brian. How much have you spent so far?

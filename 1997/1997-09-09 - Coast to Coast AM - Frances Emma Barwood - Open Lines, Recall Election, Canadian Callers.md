@@ -380,7 +380,7 @@ I'll throw it out to the audience right now. Okay. If this lady is right, fax me
 Honest, Ayaka, sticking needle in my eye. I swear.
 
 [00:38:29] Art Bell:  
-Oh, that's a heavy swear. I have you ever seen those movies where they got the guy strapped down and the needles going straight for the center of his pupil?
+Oh, that's a heavy swear. I have you ever seen those movies where they got the guy strapped down and the needle's going straight for the center of his pupil?
 
 [00:38:41] Caller 6 (Debbie):  
 No,

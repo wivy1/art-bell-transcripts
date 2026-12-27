@@ -867,7 +867,7 @@ See, and you know, in the movie, they made him look like Mister Friendly, and ev
 [00:42:28] Mike Rogers:  
 He- today he sort of looks like Mister Friendly, you know, 20 years later. But back at the time, he looked pretty stern, and he acted real stern, and he was very intimidating.
 
-And there was a little conference that went on before they started early in the morning. It was a-a Monday morning, and he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for the lie detector test, some of the guys, including myself, were feeling just a little bit uncertain. We were a little bit afraid that just by the way this guy acted, the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
+And there was a little conference that went on before they started early in the morning. It was a Monday morning, and he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for the lie detector test, some of the guys, including myself, were feeling just a little bit uncertain. We were a little bit afraid that just by the way this guy acted, the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
 
 [00:43:22] Art Bell:  
 Oh!

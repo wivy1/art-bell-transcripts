@@ -1120,7 +1120,7 @@ Okay, I mean, one thing we have to remember is get behind this idea. First of al
 Okay. Wildcard line, Tonya in Ohio. You're on the air with Lynne.
 
 [02:26:46] Caller 15 (Tonya):  
-Hello, hello, Lynne and Art. I've been very much enjoying listening to you. And what I wanted to ask about was earlier in the show, Art made a. a comment about the polar bears dying left and right, and you may be familiar with what George Noory accomplished with everyone who was listening to him, healing Barbaro, the racehorse.
+Hello, hello, Lynne and Art. I've been very much enjoying listening to you. And what I wanted to ask about was earlier in the show, Art made a comment about the polar bears dying left and right, and you may be familiar with what George Noory accomplished with everyone who was listening to him, healing Barbaro, the racehorse.
 
 [02:27:18] Lynne McTaggart:  
 I didn't hear that, but that's interesting.

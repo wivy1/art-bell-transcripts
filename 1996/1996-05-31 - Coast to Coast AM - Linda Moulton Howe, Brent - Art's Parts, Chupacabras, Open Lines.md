@@ -2025,7 +2025,7 @@ I think that there is something to it. I think they may do it, and I'm sorry, I 
 All right. Thanks. Good night.
 
 [02:47:48] Art Bell:  
-Good night. The passing of Timothy Leary, and I'm sorry, we were in the process of arranging an interview. We'd done a lot of work in that direction, and sometimes you just don't have enough time. That's something you all might bear in mind in life. It came home to me very clearly in the last few days. And while we're on that subject, I had been prepared to host a-I might as well tell you-a a bit of a debate between Dr. Carl Sagan and Stanton Friedman, and that too was in the works. Carl Sagan is ill, and we wish him the best, and our prayers are with Dr. Sagan, and assuming he and hoping he will recover, we will probably get around to that pretty soon. East of the Rockies, you're on the air. Hi. Hello there.
+Good night. The passing of Timothy Leary, and I'm sorry, we were in the process of arranging an interview. We'd done a lot of work in that direction, and sometimes you just don't have enough time. That's something you all might bear in mind in life. It came home to me very clearly in the last few days. And while we're on that subject, I had been prepared to host a-I might as well tell you-a bit of a debate between Dr. Carl Sagan and Stanton Friedman, and that too was in the works. Carl Sagan is ill, and we wish him the best, and our prayers are with Dr. Sagan, and assuming he and hoping he will recover, we will probably get around to that pretty soon. East of the Rockies, you're on the air. Hi. Hello there.
 
 [02:48:57] Caller 30:  
 Hello.
