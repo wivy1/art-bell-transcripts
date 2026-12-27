@@ -1855,31 +1855,79 @@ And I know that you're in a quandary.
 I understand.
 
 [02:19:06] Caller 27:  
-I understand where you're coming from totally. I can see your side, but as with all of science and all of everything that this world has come up with to benefit to help mankind, isn't this another tool?
+I understand where you're coming from totally. I can see your side, but as with all of science and all of everything that this world has come up with to benefit to help mankind,
+
+[02:19:27] Art Bell:  
+Right, right.
+
+[02:19:28] Caller 27:  
+Isn't this another tool?
 
 [02:19:29] Art Bell:  
-Let me play J C here. The devil's after you. There you go. All right. I refer to my caller, not the other J C, of course. Look, there are some. I mean, you could certainly make the argument that atomic power has done a lot of good. It generates electricity and so forth. But suppose I were to argue that, J C here, we have all of this high level waste that we don't know what the hell to do with it, and they're talking about putting it near me in Yucca Mountain.
+All right. Let me play J C here. The devil's after you.
+
+[02:19:32] Caller 27:  
+There you go.
+
+[02:19:33] Art Bell:  
+All right. I refer to my caller, not the other J C, of course. Look, there are some. I mean, you could certainly make the argument that atomic power has done a lot of good. It generates electricity and so forth. But suppose I were to argue that, J C here, we have all of this high level waste that we don't know what the hell to do with it, and they're talking about putting it near me in Yucca Mountain.
 
 [02:20:02] Caller 27:  
 Yeah.
 
 [02:20:02] Art Bell:  
-And it has to be safe for hundreds of thousands of years. Correct. That to me is impossible. It is an intractable, horrible problem. So you can argue both ways with nuclear power.
+And it has to be safe for hundreds of thousands of years.
+
+[02:20:08] Caller 27:  
+Correct.
+
+[02:20:09] Art Bell:  
+That to me is impossible. It is an intractable, horrible problem. So you can argue both ways with nuclear power.
 
 [02:20:18] Caller 27:  
-Certainly, certainly, and I understand what you're saying there. We don't know. We're not going to be here. We don't know what's going to happen.
+Certainly, certainly, and I understand what you're saying there. We don't know. We're not going to be here. We don't know what's
+
+[02:20:25] Art Bell:  
+Right.
+
+[02:20:25] Caller 27:  
+Going to happen.
 
 [02:20:26] Art Bell:  
 That's right. And the odds of mankind being able to keep anything like that safe for hundreds of thousands of years, I would say, are often the realm of slim and none.
 
 [02:20:35] Caller 27:  
-Well, if those storage areas, wherever they might be, would and could, and if I were on the other side, on the evil side, get my point.
+Well, if those storage areas, wherever they might be,
+
+[02:20:41] Art Bell:  
+Mm.
+
+[02:20:42] Caller 27:  
+Would and could, and if I were on the other side,
+
+[02:20:47] Art Bell:  
+Mm.
+
+[02:20:47] Caller 27:  
+On the evil side,
+
+[02:20:48] Art Bell:  
+Mm-hmm.
+
+[02:20:49] Caller 27:  
+Get my point?
 
 [02:20:51] Art Bell:  
-Target graphically, sir.
+Uh-
+
+[02:20:52] Caller 27:  
+Target.
+
+[02:20:52] Art Bell:  
+Graphically, sir.
 
 [02:20:53] Caller 27:  
-Target
+A target.
 
 [02:20:54] Art Bell:  
 Graphically, sir. I appreciate your call. Thank you very much. So it is a little like the considerations that must have been rumbling around the brains of those who invented the bomb and made the bomb. Sure. East of the Rockies, you're on the air. Good morning. Hello. Going once. Going twice. Gone. West of the Rockies, you're on the air. Good morning.

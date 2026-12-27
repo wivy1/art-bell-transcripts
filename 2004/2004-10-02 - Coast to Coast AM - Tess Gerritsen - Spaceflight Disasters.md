@@ -1936,16 +1936,22 @@ Of course.
 When every American was proud of being an American, there was no sense of "oh, we're fighting about this" or "we're mad at each other for that." We were all
 
 [02:18:04] Art Bell:  
-Equally
+Equally amazed.
 
 [02:18:05] Tess Gerritsen:  
-Amazed,
+Together as a nation.
 
 [02:18:05] Art Bell:  
-Equally
+Equally amazed. Awed.
 
 [02:18:07] Tess Gerritsen:  
-Amazed, equally amazed and awed and proud of ourselves. And I just wish we had more moments like that. And I think that's what the space program does for people, first for the human race.
+Equally amazed
+
+[02:18:07] Art Bell:  
+Sure.
+
+[02:18:07] Tess Gerritsen:  
+And awed and proud of ourselves. And I just wish we had more moments like that. And I think that's what the space program does for people, first for the human race.
 
 [02:18:17] Art Bell:  
 I think you're right. A lot of people would like to speak with you, so let's see what's out there. First-time caller line, you're on the air with Dr. Tess Gerritsen. Hi.

@@ -239,43 +239,64 @@ Of course.
 Well, it has to be. All right, but we'll get to that in a minute. Something huge happened. An explosion, a titanic, gargantuan explosion occurred on the surface of the sun, and ejected at thousands of miles per second, a huge blob of electrified hydrogen gas and electrons called plasma. This stuff is so hot that it isn't normal matter. In other words, it's not the electrons or protons. The nuclei and the electrons are not coupled to each other. They are together but separate, like a huge mixer of divorced couples.
 
 [00:11:42] Art Bell:  
-Electronic
+Electronic anarchy.
 
 [00:11:43] Richard C. Hoagland:  
-Anarchy. Exactly, and that huge blob of very hot stuff is racing outward, upward from the sun.
+Exactly, and that huge blob of very hot stuff is racing outward, upward from the sun.
 
 [00:11:52] Art Bell:  
-Now, it is my understanding the sun could aim this, depending on where the sun was turning at the time, in any direction. However, in this particular case, folks, this blob, solar plasma ejection, is headed movies
+Now, it is my understanding the sun could aim this, depending on where the sun was turning at the time, in any direction. However, in this particular case, folks, this blob, solar plasma ejection, is headed-
 
 [00:12:07] Richard C. Hoagland:  
-We have known.
+Movies we have known.
 
 [00:12:09] Art Bell:  
-Is headed the blob straight at Earth.
+Is headed, yeah, blob, straight at Earth.
 
 [00:12:11] Richard C. Hoagland:  
-No, no, it's not. No, it's not. No, no. If you were above the solar system, you know, in a spaceship hovering above the north pole of the sun, which is almost the north pole of the solar system because the sun is only tilted by 7 degrees as a rotating sphere of gas. Yes. To the plane of the median orbits of all the planets, you would see the sun rotating majestically every twenty-seven plus a number of odd days, or twenty-seven point something days. That's at the equator. If the sun ejects something near the equator, 19.5 degrees, is pretty near the equator.
+No, no, it's not.
+
+[00:12:12] Art Bell:  
+Not?
+
+[00:12:12] Richard C. Hoagland:  
+No, it's not. No, no, no.
+
+[00:12:13] Art Bell:  
+Not?
+
+[00:12:14] Richard C. Hoagland:  
+If you were above the solar system, you know, in a spaceship hovering above the north pole of the sun, which is almost the north pole of the solar system because the sun is only tilted by 7 degrees as a rotating sphere of gas.
+
+[00:12:27] Art Bell:  
+Yes.
+
+[00:12:28] Richard C. Hoagland:  
+To the plane of the median orbits of all the planets, you would see the sun rotating majestically every twenty-seven plus a number of odd days, or twenty-seven point something days. That's at the equator. If the sun ejects something near the equator, 19.5 degrees, is pretty near the equator.
 
 [00:12:47] Art Bell:  
 Right.
 
 [00:12:47] Richard C. Hoagland:  
-Because it's rotating, the blob of stuff does not fly straight out. It flies in a curved arc, like the water droplets from a spinning water thingy on
+Because it's rotating, the blob of stuff does not fly straight out. It flies in a curved arc, like the water droplets from a spinning water thingy on your lawn.
 
 [00:13:02] Art Bell:  
-The on the ground. Or like when a golfer puts on a little hill, he sends it up on a little curve to the hole.
+Or like when a golfer putts on a little hill, he sends it up on a little curve to the hole.
 
 [00:13:06] Richard C. Hoagland:  
-Right.
-
-[00:13:07] Richard C. Hoagland:  
-But a water sprinkler is a better analogy.
+Right. But a water sprinkler is a better analogy.
 
 [00:13:09] Art Bell:  
 All right.
 
 [00:13:10] Richard C. Hoagland:  
-If you've ever looked at a rotating water sprinkler, right. The droplets come out and they make a beautiful Archimedean spiral.
+If you've ever looked at a rotating water sprinkler,
+
+[00:13:12] Art Bell:  
+Right.
+
+[00:13:12] Richard C. Hoagland:  
+The droplets come out and they make a beautiful Archimedean spiral.
 
 [00:13:16] Art Bell:  
 All right.

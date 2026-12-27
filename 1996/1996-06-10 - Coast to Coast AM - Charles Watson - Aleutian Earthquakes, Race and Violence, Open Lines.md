@@ -2652,10 +2652,16 @@ Who did?
 But a person that is, in my opinion, unquestionably honest
 
 [02:24:36] Art Bell:  
-Saw
+Saw what?
 
-[02:24:36] Caller 28 (Lewis):  
-What? Saw a triangular yellow shape, glowing and hovering over the sand dunes out there at Gordon's Well, and made absolutely no noise.
+[02:24:37] Caller 28 (Lewis):  
+Saw a triangular yellow shape, glowing and hovering over the sand dunes out there at Gordon's Well,
+
+[02:24:48] Art Bell:  
+Hmm.
+
+[02:24:48] Caller 28 (Lewis):  
+And made absolutely no noise.
 
 [02:24:51] Art Bell:  
 Well, I know about triangular things that make no noise, but the one I saw was black, not yellow. Yellow would be an interesting color, wouldn't it? We're going to break here at the bottom of the hour.
