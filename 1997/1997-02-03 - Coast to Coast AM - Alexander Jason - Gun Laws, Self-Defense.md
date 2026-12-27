@@ -1908,40 +1908,52 @@ Yeah, they're probably asking the poor operators about specific situations, and 
 They say, "Well, I have a gun guy. Well, I have a 22 or something." Is asking, you know, they just they just take orders. They don't they don't know anything.
 
 [02:23:27] Art Bell:  
-All right. West of the Rockies, you're on the air with Alex Jason. Good morning. Yeah, the spoke, spoke, Ron spoke in. Yes, sir.
+All right. West of the Rockies, you're on the air with Alex Jason. Good morning.
 
-[02:23:33] Caller 14:  
+[02:23:31] Caller 14 (Ron):  
+Yeah, Ron in Spokane.
+
+[02:23:33] Art Bell:  
+Yes, sir.
+
+[02:23:33] Caller 14 (Ron):  
 Yeah, actually, I was going to plug his tape. I actually saw it 10 years ago, and nobody's called. I know you're kind of pushing this tape.
 
 [02:23:41] Alexander Jason:  
 Oh, you saw the-
 
-[02:23:42] Caller 14:  
+[02:23:42] Caller 14 (Ron):  
 I've seen this tape.
 
 [02:23:43] Alexander Jason:  
 The deadly weapons tape, probably.
 
-[02:23:44] Caller 14:  
+[02:23:44] Caller 14 (Ron):  
 Right, and it was beautiful. It was excellent. I loved it. In fact, I was about 18. No, I was 20 years old when I saw it. I'm 30 now, and I have reflected back on it many times. Is this the tape, or at the end, you actually do shoot the engine block with a 60 caliber?
 
 [02:23:58] Alexander Jason:  
 Well, we shoot a car with a 50-caliber machine gun.
 
-[02:24:01] Caller 14:  
-50 caliber machine gun. It does go through the block, actually. Armored
+[02:24:01] Caller 14 (Ron):  
+50 caliber machine gun. It does go through the block, actually. It zipped right through it.
 
 [02:24:05] Alexander Jason:  
-Piercing incendiary
+50-caliber armor-piercing incendiary bullet.
 
-[02:24:07] Caller 14:  
-Bullet. Right. It shot through the seat. Okay, that was an excellent tape. You actually shot to some clay blocks through some brush and showed tumbling of bullets, right?
+[02:24:07] Caller 14 (Ron):  
+Right. It shot through the seat. Okay, that was an excellent tape. You actually shot to some clay blocks through some brush and showed tumbling of bullets, right?
 
 [02:24:15] Alexander Jason:  
 Yes, yes. Uh-huh.
 
-[02:24:16] Caller 14:  
-Excellent tape. Thank you very much. Any listeners buy this tape.
+[02:24:16] Caller 14 (Ron):  
+Excellent tape. Hey-
+
+[02:24:17] Alexander Jason:  
+Thank you very much.
+
+[02:24:18] Caller 14 (Ron):  
+Any listeners buy this tape.
 
 [02:24:19] Art Bell:  
 Yeah, I've got to say I'm getting similar messages. People saying, "Gosh, you know, I just realized who this guy is."
@@ -1952,19 +1964,19 @@ Oh.
 [02:24:27] Art Bell:  
 And and I've seen the tape, and it's it really is incredible. So I'm getting a lot of comment like that.
 
-[02:24:32] Caller 14:  
+[02:24:32] Caller 14 (Ron):  
 Yeah, it's a great tape. But I have actually a few questions.
 
 [02:24:34] Alexander Jason:  
 Okay.
 
-[02:24:34] Caller 14:  
+[02:24:34] Caller 14 (Ron):  
 I've been in a few precarious situations here recently, as of Christmas time in Seattle. I live in Spokane. I went. I had a gentleman jump in the front seat of my car at a gas station.
 
 [02:24:45] Art Bell:  
 I'll tell you what. Hold, hold that thought.
 
-[02:24:47] Caller 14:  
+[02:24:47] Caller 14 (Ron):  
 Okay.
 
 [02:24:47] Art Bell:  
@@ -1973,14 +1985,17 @@ Let us finish after the break. Stay right where you are, both of you.
 [02:26:57] Art Bell:  
 It is indeed. In a moment, we will randomly into the waiting gene pool and see what's out there. From the high desert, talk radio all the evening long. Stay right there. Well, all right, back we go to Alex Jason, my guest, and our caller. Caller, sorry to hold you over, but you know the clock and all that. So go ahead.
 
-[02:27:25] Caller 14:  
+[02:27:25] Caller 14 (Ron):  
 Are you there?
 
 [02:27:26] Art Bell:  
 Yes.
 
-[02:27:26] Caller 14:  
-Yeah, we're here. Well, what we got, what we had going on is I had this gentleman getting in the front seat of my car, uninvited, and a good lesson to be learned here. Always lock your doors, but never let. He had jumped in and he wouldn't get out, and he wanted a ride, but actually he wanted more than that. He wanted some money. After I told him to get out of the car, and he wouldn't, it came down to give him some money, and he'd leave. And you know, basically, I couldn't. I just couldn't get him out of the car. And yeah, and you know, what I did is I just drove right to a police officer, hopped out, walked up to him, and told him the situation. They arrested him, but you know they couldn't hold him. And it was a real funny thing, you know, because he didn't pull a weapon out on me or anything. But you know, he gave me three choices. He told me either give me some money, or you call somebody who can get some money. And he didn't give me the third choice. Isn't that? I'm thinking. Well, it was obviously to me bodily harm, and what I'm getting at is, is there, is there, is people's perception of their life being endangered different to different people? I mean, I'm
+[02:27:26] Alexander Jason:  
+Yeah, we're here.
+
+[02:27:27] Caller 14 (Ron):  
+Well, what we got, what we had going on is I had this gentleman getting in the front seat of my car, uninvited, and a good lesson to be learned here. Always lock your doors, but never let. He had jumped in and he wouldn't get out, and he wanted a ride, but actually he wanted more than that. He wanted some money. After I told him to get out of the car, and he wouldn't, it came down to give him some money, and he'd leave. And you know, basically, I couldn't. I just couldn't get him out of the car. And yeah, and you know, what I did is I just drove right to a police officer, hopped out, walked up to him, and told him the situation. They arrested him, but you know they couldn't hold him. And it was a real funny thing, you know, because he didn't pull a weapon out on me or anything. But you know, he gave me three choices. He told me either give me some money, or you call somebody who can get some money. And he didn't give me the third choice. Isn't that? I'm thinking. Well, it was obviously to me bodily harm, and what I'm getting at is, is there, is there, is people's perception of their life being endangered different to different people? I mean, I'm
 
 [02:28:39] Art Bell:  
 No, no, it's a very good point. Yeah, I can imagine he would perceive his life was in danger if he didn't comply in one way or the other.
