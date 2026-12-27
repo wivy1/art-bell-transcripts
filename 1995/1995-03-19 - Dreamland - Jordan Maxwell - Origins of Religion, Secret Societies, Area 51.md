@@ -1007,7 +1007,7 @@ Well,
 Think you did mention them.
 
 [01:21:10] Jordan Maxwell:  
-Let me tell you what we do know from actual factual records. We do know that the Vatican provided the passports for all of the leading Nazi officers and generals and all of the leading Nazi officials, so that they could travel once, once they saw that the regime was going down. The Vatican did supply the passports for the Nazis to go to Central and South America. That we know for sure.
+Let me tell you what we do know from actual factual records. We do know that the Vatican provided the passports for all of the leading Nazi officers and generals and all of the leading Nazi officials, so that they could travel once they saw that the regime was going down. The Vatican did supply the passports for the Nazis to go to Central and South America. That we know for sure.
 
 [01:21:35] Art Bell:  
 How do they explain that?

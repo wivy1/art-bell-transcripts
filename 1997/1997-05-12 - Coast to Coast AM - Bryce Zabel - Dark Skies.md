@@ -542,7 +542,7 @@ Yes.
 What about a motion picture based on the Dark Skies concept?
 
 [00:37:11] Bryce Zabel:  
-Well, not. I would love to. Although, and Sony is certainly a producer of motion pictures, so potentially we could do that. Another idea that has been suggested would be a series of movies in the same way that they maintained the Alien Nation franchise after the series itself was canceled. I have said repeatedly that if it comes to it, I'll have to stand on a street corner with a mimeograph machine and and tell the story. I'd rather avoid that and try to tell it in film.
+Well, not. I would love to. Although, and Sony is certainly a producer of motion pictures, so potentially we could do that. Another idea that has been suggested would be a series of movies in the same way that they maintained the Alien Nation franchise after the series itself was canceled. I have said repeatedly that if it comes to it, I'll have to stand on a street corner with a mimeograph machine and tell the story. I'd rather avoid that and try to tell it in film.
 
 [00:37:43] Art Bell:  
 Well,

@@ -404,7 +404,7 @@ And in the first autopsy, the film does not go out of focus in the close-ups.
 Oh my.
 
 [00:21:59] Bob Shell:  
-Now the reason the film that we see goes out of focus in the close-ups is because the cameraman was wearing one of those suits also, and he couldn't focus the camera. Because these old cameras required guesstimating the distance and setting it on a scale on the lens, which he was unable to do with those gloves on. So what he had to do was preset the camera for sort of an intermediate distance and let it stay set there and make the best of it he could, which meant that as—as he moved in close, it did go somewhat out of focus. As he moved back, focus came back again.
+Now the reason the film that we see goes out of focus in the close-ups is because the cameraman was wearing one of those suits also, and he couldn't focus the camera. Because these old cameras required guesstimating the distance and setting it on a scale on the lens, which he was unable to do with those gloves on. So what he had to do was preset the camera for sort of an intermediate distance and let it stay set there and make the best of it he could, which meant that as he moved in close, it did go somewhat out of focus. As he moved back, focus came back again.
 
 [00:22:34] Art Bell:  
 Sure.

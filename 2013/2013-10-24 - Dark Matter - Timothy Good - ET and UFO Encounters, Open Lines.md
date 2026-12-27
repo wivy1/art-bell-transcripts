@@ -853,7 +853,7 @@ Yes, sir. I was calling about-is this Mr. Bell?
 That would be me.
 
 [01:41:26] Caller 4 (Stu):  
-Oh, sevens and threes to you, many Roswells. I've got a question about if-if we'll ever get to hear a guest talk about like number stations on shortwave.
+Oh, sevens and threes to you, many Roswells. I've got a question about if we'll ever get to hear a guest talk about like number stations on shortwave.
 
 [01:41:42] Art Bell:  
 Have you seen the movie?
