@@ -1817,7 +1817,7 @@ Oh, it really is. It really is. But
 The trouble is, as you point out, you can't really absorb anywhere near the percentage that needs to be absorbed. And right now in America, small business is really starting to bleed.
 
 [02:09:43] Caller 18 (Don):  
-Yeah, and my well, you know, everybody else is talking the small business. My brother owns a small business, a park shop, and he called me up trying to find out if I could help him any. And well, we kind of did, you know. He ships out about twenty boxes a week, and or not a week. I'm sorry, twenty boxes a day.
+Yeah, and my well, you know, everybody else is talking the small business. My brother owns a small business, a park shop, and he called me up trying to find out if I could help him any. And well, we kind of did, you know. He ships out about 20 boxes a week, and or not a week. I'm sorry, 20 boxes a day.
 
 [02:10:04] Art Bell:  
 A day, huh?

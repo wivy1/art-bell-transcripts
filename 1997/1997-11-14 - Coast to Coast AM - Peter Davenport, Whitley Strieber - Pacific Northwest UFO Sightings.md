@@ -310,7 +310,7 @@ It's a book.
 It's a book called The Communion Letters.
 
 [00:18:04] Whitley Strieber:  
-It's called The Communion Letters, edited by Anne and Whitley Strieber. And Anne is the person who has collected these letters all of these years for 10 years, and we've got 36,000 letters on file out of a quarter of a million that we have gotten. The others are either shorter or repeats or something like that. And we have culled- she primarily did this- culled these hundred letters out as a representative sample of what we've gotten. And as I say, it is the most amazing story ever told in the world. There is nothing like it anywhere. Not in the UFO literature. Not anywhere.
+It's called The Communion Letters, edited by Anne and Whitley Strieber. And Anne is the person who has collected these letters all of these years for 10 years, and we've got 36,000 letters on file out of a quarter of a million that we have gotten. The others are either shorter or repeats or something like that. And we have culled- she primarily did this- culled these 100 letters out as a representative sample of what we've gotten. And as I say, it is the most amazing story ever told in the world. There is nothing like it anywhere. Not in the UFO literature. Not anywhere.
 
 [00:18:43] Art Bell:  
 Where can people get this, by the way?

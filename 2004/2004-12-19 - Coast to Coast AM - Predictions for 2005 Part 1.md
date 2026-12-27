@@ -2202,10 +2202,10 @@ That will cause. In order for you to get the food, you will have to be implanted
 Right.
 
 [01:55:30] Caller 39:  
-Okay. Now this is also important because when Digital Angel was unveiled in the year 2000, China bought over a million chips. Now in China, there's slave labor, so they've already been implanting their people.
+Okay. Now this is also important because when Digital Angel was unveiled in the year 2000, China bought over 1 million chips. Now in China, there's slave labor, so they've already been implanting their people.
 
 [01:55:49] Art Bell:  
-Well, they need a lot more than a million chips in China.
+Well, they need a lot more than 1 million chips in China.
 
 [01:55:52] Caller 39:  
 Well, that was just the first shipment. That was back in the year 2000.

@@ -1540,7 +1540,7 @@ What you want to be.
 Yeah, sure.
 
 [01:51:23] Dale Brown:  
-And it's a very difficult thing to do. And I think the other difficult thing is to get rejected. I sent out easily a hundred query letters to agents and to publishers before I actually had an agent you know agree to read Flight of the Old Dog.
+And it's a very difficult thing to do. And I think the other difficult thing is to get rejected. I sent out easily 100 query letters to agents and to publishers before I actually had an agent you know agree to read Flight of the Old Dog.
 
 [01:51:42] Art Bell:  
 Oh, I'm sure many of them, if they save them, drag them out every now and then, and cry on them.

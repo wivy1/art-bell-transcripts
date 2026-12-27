@@ -902,7 +902,7 @@ We could be, and if so, it's going to be just as peculiar as the other UFO flaps
 So we could be at the very beginning of yet another one. I mean, it's been since, for example, the Phoenix Lights. It's been pretty quiet, but it has the feel to it right now of the beginning of something big.
 
 [01:56:53] Whitley Strieber:  
-It does absolutely. It really, really does. And also another thing that we're getting The weirdest thing on our website gets a lot of email, and I'm I look at a good bit of it. We have a volunteer who looks at it before I do. Thank God, because you know it gets like maybe as many as a thousand emails, maybe four thousand or five thousand a month.
+It does absolutely. It really, really does. And also another thing that we're getting The weirdest thing on our website gets a lot of email, and I'm I look at a good bit of it. We have a volunteer who looks at it before I do. Thank God, because you know it gets like maybe as many as 1,000 emails, maybe 4,000 or 5,000 a month.
 
 [01:57:20] Art Bell:  
 Oh yeah.

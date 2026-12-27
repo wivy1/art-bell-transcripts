@@ -1694,7 +1694,7 @@ Yeah. Okay. 10% of that would be a bunch, right? And they could accomplish a gre
 Look, I think that's a little extreme.
 
 [01:41:13] Art Bell:  
-Well, of course it is. It's an extreme group, and I'm going by what I've received, Richard. I've had thousands, maybe hundreds of thousands, maybe a million emails since I've been doing this show.
+Well, of course it is. It's an extreme group, and I'm going by what I've received, Richard. I've had thousands, maybe hundreds of thousands, maybe 1 million emails since I've been doing this show.
 
 [01:41:25] Richard C. Hoagland:  
 Well, my take is that we need real information. That's why I want to do this college tour. I started in Wisconsin with Mike, and we're going to continue it. You know, we're looking at a couple of other possible invitations already. And when people get these tapes and they can you know look at them and digest what's on them and see how the discussion flowed, and how I mean Hugh Ross actually came from a very hard position to a very interesting collegial position.

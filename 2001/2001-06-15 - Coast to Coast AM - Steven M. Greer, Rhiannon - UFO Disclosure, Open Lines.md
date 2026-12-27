@@ -398,7 +398,7 @@ Well, petitions are pretty much worthless. Form letters are okay as long as it h
 No, it's very important.
 
 [00:54:25] Rhiannon:  
-Yeah, a lot of people sit down, they get upset, they shoot an email to their congressman, but they're deleted. The average House office gets eight thousand a month. The average Senate office gets fifty thousand a month, and you may get a generic email back, but nobody really is ever dealing with it. They're not logged in, but if you sit down and you send a letter, or you even send a form letter, the form letters on the Disclosure website are great. If you send that in and you put your return address, you'll get an answer, because what I need to tell you is that priority faxes and letters, well, not priority faxes, but letters from constituents and faxes from constituents are the highest priority mail that comes into the office, and that is simply because you elect your congressman. Congressman only will do something risky, as Dr. Greer says, when the people stand up and speak out. There's only two ways people can do that in the United States: they can riot in the streets, and they can do a massive letter-writing campaign. Well, rioting in the streets is not going to work.
+Yeah, a lot of people sit down, they get upset, they shoot an email to their congressman, but they're deleted. The average House office gets 8,000 a month. The average Senate office gets 50,000 a month, and you may get a generic email back, but nobody really is ever dealing with it. They're not logged in, but if you sit down and you send a letter, or you even send a form letter, the form letters on the Disclosure website are great. If you send that in and you put your return address, you'll get an answer, because what I need to tell you is that priority faxes and letters, well, not priority faxes, but letters from constituents and faxes from constituents are the highest priority mail that comes into the office, and that is simply because you elect your congressman. Congressman only will do something risky, as Dr. Greer says, when the people stand up and speak out. There's only two ways people can do that in the United States: they can riot in the streets, and they can do a massive letter-writing campaign. Well, rioting in the streets is not going to work.
 
 [00:55:34] Art Bell:  
 Right.
@@ -2684,7 +2684,7 @@ Well, hyperdimensional physics. Can you imagine if somebody like, and I mentione
 I don't disagree with you.
 
 [03:09:05] Caller 29 (Rick):  
-You know what I'm saying? So, you know, I think that even I mean, I would be the first one to get on there and write letters to our congressmen to our senators. But you know what? It's just like the lady said. They get eight thousand emails a day, and they delete them.
+You know what I'm saying? So, you know, I think that even I mean, I would be the first one to get on there and write letters to our congressmen to our senators. But you know what? It's just like the lady said. They get 8,000 emails a day, and they delete them.
 
 [03:09:19] Art Bell:  
 Yeah, sure.

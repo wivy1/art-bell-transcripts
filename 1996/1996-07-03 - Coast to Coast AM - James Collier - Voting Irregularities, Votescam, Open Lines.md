@@ -497,7 +497,7 @@ Will bring their their security
 For counting. Yeah,
 
 [00:32:54] James Collier:  
-Right, and then they put these things in metal boxes, the thousand cards, and they seal them with a seal like you use on a on your meter at home, your hot water, your meters. You know, it's plastic end on a wire seal. You can't break them unless you twist them or cut them.
+Right, and then they put these things in metal boxes, the 1,000 cards, and they seal them with a seal like you use on a on your meter at home, your hot water, your meters. You know, it's plastic end on a wire seal. You can't break them unless you twist them or cut them.
 
 [00:33:12] Art Bell:  
 Right

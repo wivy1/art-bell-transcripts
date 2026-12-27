@@ -625,7 +625,7 @@ We've already seen the first signs of that. And one of the things that got me to
 That's right.
 
 [00:59:51] Howard Rheingold:  
-Except it's wherever you go. We're beginning to see television advertisements for this in the U.S. and newspaper ads. It's only beginning in the U.S., but worldwide, hundred billion text messages a month.
+Except it's wherever you go. We're beginning to see television advertisements for this in the U.S. and newspaper ads. It's only beginning in the U.S., but worldwide, 100 billion text messages a month.
 
 [01:00:04] Art Bell:  
 Now, now, normally in the United States, we think of ourselves as ahead of everybody else. I mean, we don't even give really much of a thought, other than maybe when Sputnik went up and went around, and we said, "Oh my God, the Russians did it first." We don't think about anybody else being ahead of us in these sorts of areas, particularly. But the truth of the matter is, isn't it, that if a lot of Americans were to go to Japan right now, they would be shocked at what the Japanese carry around with them?

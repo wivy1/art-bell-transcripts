@@ -1945,7 +1945,7 @@ Based, and I think you both concur. I've only been in this about two months, but
 I think he's referring to the radar signature business. Is that what you're talking about, Rob?
 
 [01:30:25] Robert A.M. Stephens:  
-No, no, I'm talking about is being exposed to the online UFO culture when I was issued my first report on the Montana UFO. If I had to take just the two hundred or so mails that I've gotten, no matter how strange or no matter how lucid, and then what you've read to me or read on the air tonight from your credentialed individual.
+No, no, I'm talking about is being exposed to the online UFO culture when I was issued my first report on the Montana UFO. If I had to take just the 200 or so mails that I've gotten, no matter how strange or no matter how lucid, and then what you've read to me or read on the air tonight from your credentialed individual.
 
 [01:30:48] Art Bell:  
 Yes,
