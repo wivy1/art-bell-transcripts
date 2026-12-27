@@ -362,13 +362,13 @@ Been there.
 Yeah, you're such a good career to end in such a difficult way for you. We'll get to that, but before we do, I want to ask you about the New York thing, the plunger business, the Haitian Johnny Cochran. You know, was taking this one up fifty-three million dollars, I think, may be involved or more. I don't know. Johnny who? Jumped right on that one. I think. Anyway, big deal in New York. How do you react that?
 
 [00:42:38] Mark Fuhrman:  
-Well, first I'll say, of course Johnny Cochran did it. He knows that Johnny Cochran will make this only a racial issue. He'll make it such a racial issue that they'll never want to go to trial. He throws his hat in the ring, throws a couple press conferences, and makes himself a cool five to ten million dollars because they're going to settle out of court. They'd never want this to go to trial.
+Well, first I'll say, of course Johnnie Cochran did it. He knows that Johnnie Cochran will make this only a racial issue. He'll make it such a racial issue that they'll never want to go to trial. He throws his hat in the ring, throws a couple press conferences, and makes himself a cool five to ten million dollars because they're going to settle out of court. They'd never want this to go to trial.
 
 [00:43:01] Art Bell:  
 I wouldn't think so.
 
 [00:43:02] Mark Fuhrman:  
-So, I mean, I think that's well well placed theatrics on Johnny's part. And as far as the incident, I don't know collectively enough about it to really make a real intelligent judgment. From what I know, it is one of the most unbelievable things I've ever heard. Not unbelievable; it didn't happen. Just I'm almost in shock at the allegations.
+So, I mean, I think that's well well placed theatrics on Johnnie's part. And as far as the incident, I don't know collectively enough about it to really make a real intelligent judgment. From what I know, it is one of the most unbelievable things I've ever heard. Not unbelievable; it didn't happen. Just I'm almost in shock at the allegations.
 
 [00:43:32] Art Bell:  
 So, yeah, without information, more information, it's hard to comment. But if it did happen as described, can you imagine that?

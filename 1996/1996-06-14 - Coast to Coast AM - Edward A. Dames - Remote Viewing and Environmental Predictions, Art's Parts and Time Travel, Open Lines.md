@@ -2093,7 +2093,7 @@ Hello, Art, KABC, Los Angeles.
 Yes, sir.
 
 [02:38:16] Caller 12:  
-Did anybody tell you who replaced Tom Likus?
+Did anybody tell you who replaced Tom Leykis?
 
 [02:38:22] Art Bell:  
 I don't think I know. I was driven to make that comment. I wouldn't have made it if that caller hadn't reminded me how Tom's always coming after me. I'm so sick of it. No, who was it?

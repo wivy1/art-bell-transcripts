@@ -31,7 +31,7 @@ Right. If you — in fact, I hear it quite often on "Coast to Coast A.M." If you
 I wonder if this were Russian talk radio if it would be "NYET."
 
 [00:01:33] Caller 1 (Mark Russell Bell):  
-Who knows? I don't listen to Russian talk radio. But, of course, the famous people in the field include Thomas Edison, Konstantine Raudive, Friedrich Jurgenson, and John C. Lilly.
+Who knows? I don't listen to Russian talk radio. But, of course, the famous people in the field include Thomas Edison, Konstantin Raudive, Friedrich Jurgenson, and John C. Lilly.
 
 [00:01:45] Art Bell:  
 Oh yes. Well I'm going to continue to pursue the topic so hang in there. It should be an interesting year for you. It is a little odd, don't you all think, that all of a sudden we're getting all of these guests and interest and people calling about communication with the dead? Hmm. I mean they say it's one of those veils that's getting ready to fall and now all of a sudden all the interest. Go figure. First-time caller line, you're on the air. Hello. Hello? Going once. Going twice. Gone. Wild card line, you're on the air. Good morning.

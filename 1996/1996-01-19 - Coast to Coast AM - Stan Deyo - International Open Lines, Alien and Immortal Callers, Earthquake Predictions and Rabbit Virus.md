@@ -2318,7 +2318,7 @@ And you claim to be how old?
 Quite a bit, actually.
 
 [02:20:18] Art Bell:  
-You know what I really want to know is, and I may, I'm sure I asked you this before, but you're going to have to-I sound like Johnny Cochran-refresh my memory. What is it that made you immortal? Do you know?
+You know what I really want to know is, and I may, I'm sure I asked you this before, but you're going to have to-I sound like Johnnie Cochran-refresh my memory. What is it that made you immortal? Do you know?
 
 [02:20:33] Caller 19:  
 It was being visited. Visited. Visited, yes.

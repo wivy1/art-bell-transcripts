@@ -2263,7 +2263,7 @@ Ah, well, all right then. What about all this crazy music that's out there right
 That's the ones they're after.
 
 [01:48:31] Art Bell:  
-Yeah, I know that. Yeah, I know that. But but so kind of like Larry Flint stood and stood behind the First Amendment with flag behind all that stuff. It really applies here as well. The rap stuff is bad, but sometimes, sometimes in the name of what we call freedom, if we really mean what we say about the First Amendment, even the stuff you don't like, gotta let it go.
+Yeah, I know that. Yeah, I know that. But but so kind of like Larry Flynt stood and stood behind the First Amendment with flag behind all that stuff. It really applies here as well. The rap stuff is bad, but sometimes, sometimes in the name of what we call freedom, if we really mean what we say about the First Amendment, even the stuff you don't like, gotta let it go.
 
 [01:48:59] Willie Nelson:  
 Yeah, you can't, you can't tell people what to hear and what not to listen to. That's not what we do. Everyone should be able to listen to what they want to listen to, like what they like. That's why they put knobs on the radio so you can turn the dial.

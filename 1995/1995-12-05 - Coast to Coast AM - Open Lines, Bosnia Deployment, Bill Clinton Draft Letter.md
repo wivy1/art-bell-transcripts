@@ -1396,10 +1396,10 @@ Oh, he will.
 When he calls, we'll do the show.
 
 [01:41:12] Caller 21 (Chris):  
-Okay. Another thing I want to ask you, tell you about. Did you hear that Tom Likas is coming in Kansas City?
+Okay. Another thing I want to ask you, tell you about. Did you hear that Tom Leykis is coming in Kansas City?
 
 [01:41:18] Art Bell:  
-Yes, I heard that he's going to do a show there in Kansas City, and then Tom Likas is going to come to Las Vegas as well. I think sometime in January.
+Yes, I heard that he's going to do a show there in Kansas City, and then Tom Leykis is going to come to Las Vegas as well. I think sometime in January.
 
 [01:41:32] Caller 21 (Chris):  
 Mm. I just wanted to know if you wanted me to ask him any questions for you.

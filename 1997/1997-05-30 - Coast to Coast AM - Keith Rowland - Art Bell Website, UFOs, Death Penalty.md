@@ -245,7 +245,7 @@ That's right. Yes.
 I can't think of their names right offhand.
 
 [00:22:44] Art Bell:  
-Lee and Britt Elders.
+Lee and Brit Elders.
 
 [00:22:45] Caller 4:  
 That's it. They had an 800 number. Do you know that right offhand?
@@ -266,10 +266,10 @@ Okay. Do you have the program name?
 Well, I just gave you.
 
 [00:23:11] Caller 4:  
-Lee and Britt Elders.
+Lee and Brit Elders.
 
 [00:23:12] Art Bell:  
-Lee and Britt Elders. Yes.
+Lee and Brit Elders. Yes.
 
 [00:23:14] Caller 4:  
 Okay.

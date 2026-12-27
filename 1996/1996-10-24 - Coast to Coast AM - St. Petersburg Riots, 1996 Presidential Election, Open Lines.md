@@ -3026,10 +3026,10 @@ Okay. A is for adventure, which he gives us every night. Oh no. R is for righteo
 Yay, Mary!
 
 [02:26:57] Caller 43 (Mary):  
-I'm the one who told you that my sister met Shannon Doherty and she uses Ralph Lauren sheets about a year ago. So, just wanted to say hello and I love your show and I found you by accident and you've kept me just in high spirits. Thank you so much.
+I'm the one who told you that my sister met Shannen Doherty and she uses Ralph Lauren sheets about a year ago. So, just wanted to say hello and I love your show and I found you by accident and you've kept me just in high spirits. Thank you so much.
 
 [02:27:13] Art Bell:  
-Ah, you bet. Take care. My sister met Shannon Doherty. Wild card line, you're on the air.
+Ah, you bet. Take care. My sister met Shannen Doherty. Wild card line, you're on the air.
 
 [02:27:24] Caller 44 (Nate):  
 Hello. Hello.
