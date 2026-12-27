@@ -533,7 +533,7 @@ That's my opinion.
 Based on?
 
 [00:41:37] Frank E. Stranges:  
-If I. If I were the government or any branch of government who retained the services of an expert cameraman to focus in and take a filmed record of an autopsy of a person from another planet, I would not allow that cameraman to be photographing peoples shoulders and backs and the back of their heads and their legs and their feet, whatever, who are supposedly performing this autopsy. For me, I believe something should have been set up that would leave no question whatever. No question whatever as to its authenticity.
+If I. If I were the government or any branch of government who retained the services of an expert cameraman to focus in and take a filmed record of an autopsy of a person from another planet, I would not allow that cameraman to be photographing people's shoulders and backs and the back of their heads and their legs and their feet, whatever, who are supposedly performing this autopsy. For me, I believe something should have been set up that would leave no question whatever. No question whatever as to its authenticity.
 
 [00:42:41] Art Bell:  
 OK. Well there are certain things that we do know. Uh, we know the film was from stock of one of three 20 year segments, one of which is '47.
@@ -1601,7 +1601,7 @@ Yes.
 How do you know it's not leading to a shut down?
 
 [01:41:58] Frank E. Stranges:  
-No. I don't believe it's going to lead to a shut down because if you've taken the pulse of people all over the world they are reaching out for something better than what they had before. Even in their belief system. That they want to believe that God is a good God. That He's not up there like an angry man sitting in a chair with a huge horse whip. That He's here to help mankind. To appreciate him and to appreciate each others ability.
+No. I don't believe it's going to lead to a shut down because if you've taken the pulse of people all over the world they are reaching out for something better than what they had before. Even in their belief system. That they want to believe that God is a good God. That He's not up there like an angry man sitting in a chair with a huge horse whip. That He's here to help mankind. To appreciate him and to appreciate each other's ability.
 
 [01:42:50] Art Bell:  
 I like that. I never thought of God as having a horse whip myself.
