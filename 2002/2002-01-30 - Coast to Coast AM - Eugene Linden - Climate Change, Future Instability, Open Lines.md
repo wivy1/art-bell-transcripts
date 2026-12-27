@@ -1648,7 +1648,13 @@ I think it's a very interesting question. I noted that Fox, didn't they yank The
 Have they taken it off?
 
 [02:23:38] Eugene Linden:  
-Yeah, I think it only lasted like one show or something. Oh no! You'll get a thousand calls from Fox if I'm wrong.
+Yeah, I think it only lasted like one show or something.
+
+[02:23:41] Art Bell:  
+Oh no!
+
+[02:23:41] Eugene Linden:  
+You'll get a thousand calls from Fox if I'm wrong.
 
 [02:23:43] Art Bell:  
 No, I've seen at least three shows, and I'm not so sure it's off.

@@ -1886,19 +1886,37 @@ That's a good question. The most of our cases right now is people have come in c
 How good a chance is there once this mutation that makes human to human transmission possible? How much of a chance is there that we can stop it like that, quarantine it, whatever we have to do to stop it cold, and not let it spread?
 
 [02:34:20] Gary C. Ridenour:  
-Well, the problem is that the reservoir is so big. You know, it'll be it'll go into birds. They've in Germany they've said that dogs may even be carriers and cats, crocodiles died in Vietnam from
+Well, the problem is that the reservoir is so big. You know, it'll be it'll go into birds. They've in Germany they've said that dogs may even be carriers and cats, crocodiles died in Vietnam from it.
 
 [02:34:34] Art Bell:  
-It. Meaning, Doctor, they could carry the human to human variant.
+Meaning, Doctor, they could carry the human to human variant?
 
 [02:34:38] Gary C. Ridenour:  
-Yeah, they may be capable of carrying the variant also. So, quarantine and stopping it dead is just going to is be probably impossibility because the like I said, the mass is so huge that it'll find a way. Nature always finds a way.
+Yeah, they may be capable of carrying the variant also. So-
+
+[02:34:42] Art Bell:  
+God.
+
+[02:34:43] Gary C. Ridenour:  
+Quarantine and stopping it dead is just going to is be probably impossibility because the like I said, the mass is so huge that it'll find a way. Nature always finds a way.
 
 [02:34:53] Art Bell:  
-All right. Well, and the clock keeps ticking. We're out of time, Doctor. It has been such pleasure having you on the air, even with such a scary topic. The book is a pandemic. It's available on the web at pandemicdirect dot com. That's pandemicdirect dot com, Doctor. Thank you for being here.
+All right. Well, and the clock keeps ticking. We're out of time, Doctor. It has been such pleasure having you on the air, even with such a scary topic. The book is, uh, Pandemic. It's available on the web at `pandemicdirect.com`. That's `pandemicdirect.com`. Doctor, thank you-
+
+[02:35:11] Gary C. Ridenour:  
+Thank you very much.
+
+[02:35:11] Art Bell:  
+For being here.
 
 [02:35:13] Gary C. Ridenour:  
 I had a good time. Thank you.
 
 [02:35:14] Art Bell:  
-Good night, my friend. And a good time. Well, I guess so. Pretty rough stuff, but knowledge surely is better than walking in the dark, right? It's been a pleasure. I'm Art Bell. Good night.
+Good night, my friend.
+
+[02:35:15] Gary C. Ridenour:  
+Good night. Bye.
+
+[02:35:15] Art Bell:  
+And a good time. Well, I guess so. Pretty rough stuff, but knowledge surely is better than walking in the dark, right? It's been a pleasure. I'm Art Bell. Good night.

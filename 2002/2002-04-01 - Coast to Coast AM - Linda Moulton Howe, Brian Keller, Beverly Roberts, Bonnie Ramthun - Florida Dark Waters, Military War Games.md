@@ -623,10 +623,34 @@ Right. And the whole idea of a brilliant pebble in space is that you want to sho
 Right.
 
 [00:57:57] Bonnie Ramthun:  
-So you hit it with a big rock. No more nuclear weapon. Right. But what you do have is plutonium, which will rain down upon the country where you hit it, or if that missile has something else on it, like
+So you hit it with a big rock. No more nuclear weapon.
+
+[00:57:59] Art Bell:  
+Right.
+
+[00:57:59] Bonnie Ramthun:  
+But what you do have is plutonium.
+
+[00:58:02] Art Bell:  
+Yes.
+
+[00:58:02] Bonnie Ramthun:  
+Which will rain down upon the country where you hit it, or if that missile has something else on it, like-
 
 [00:58:10] Art Bell:  
-Well, that's pretty. Why don't you stop right there? If plutonium, high-grade plutonium, were to begin raining down, what do your war games say would have been the effect?
+Well, that's pretty-
+
+[00:58:10] Bonnie Ramthun:  
+Smallpox or chemical-
+
+[00:58:11] Art Bell:  
+Why don't you just stop right there?
+
+[00:58:12] Bonnie Ramthun:  
+Okay.
+
+[00:58:13] Art Bell:  
+If plutonium, high-grade plutonium, were to begin raining down, what do your war games say would have been the effect?
 
 [00:58:22] Bonnie Ramthun:  
 Oh, it's bad. If you had a hunk of RV, reentry vehicle, land in your backyard, that's bad. The EPA is going to have to come dig up your backyards, and you're not. It's you know it's going to kill your dog. It's not going to be very pretty. On the other hand, it's not going to kill your dog and you and one million of your nearest neighbors. It's going to be something that they're going to have to come and clean up.
