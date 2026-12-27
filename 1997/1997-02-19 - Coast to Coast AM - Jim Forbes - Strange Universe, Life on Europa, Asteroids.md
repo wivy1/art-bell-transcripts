@@ -71,7 +71,13 @@ That's right.
 328, actually, as of today, I think.
 
 [00:09:10] Jim Forbes:  
-Keep clicking up every day. Yep. And Pahrump is what population?
+Keep clicking up every day.
+
+[00:09:12] Art Bell:  
+Yep.
+
+[00:09:12] Jim Forbes:  
+And Pahrump is what population?
 
 [00:09:16] Art Bell:  
 Huh. Well, it's boomed. I believe that we're up to 20,000.

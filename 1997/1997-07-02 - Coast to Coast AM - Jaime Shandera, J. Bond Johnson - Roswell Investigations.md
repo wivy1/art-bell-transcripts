@@ -977,7 +977,25 @@ See, what happens when you have something like a real signpost in the case? And 
 All right. Again, aside from the debris photographed in General Ramey's office by Doctor Johnson, how much more debris, quantity-wise, had been collected?
 
 [01:51:25] Jaime Shandera:  
-According to Major Marcel, the belly of a B-29 was quite full of debris. They had taken apparently everything that was brought back at the point. Everything that they had in the two vehicles certainly was at that morning sent over. So he had the you know had I-beams, he had everything. So everything he could stuff into a forty two Buick and everything that could be put in a Jeep Carryall was in the belly of that plane, waiting for further transfer. And now there's another point here. One of the things that the military is very good at is you never go to higher command unless you're really sure that you're not stepping out of line. That's right. Because nobody, it's your buddies. Nobody wants to get their tail fried.
+According to Major Marcel, the belly of a B-29 was quite full of debris. They had taken apparently everything that was brought back at the point. Everything that they had in the two vehicles certainly was at that morning sent over. So he had the you know had I-beams, he had everything. So everything he could stuff into a forty two Buick and everything that could be put in a Jeep Carryall was in the belly of that plane, waiting for further transfer. And now there's another point here. One of the things that the military is very good at is you never go to higher command unless you're really sure that you're not stepping out of line.
+
+[01:52:00] Art Bell:  
+That's right.
+
+[01:52:01] Jaime Shandera:  
+Because nobody-
+
+[01:52:01] Art Bell:  
+Or it's your- it's your butt.
+
+[01:52:02] Jaime Shandera:  
+Nobody
+
+[01:52:03] Art Bell:  
+Yeah.
+
+[01:52:03] Jaime Shandera:  
+wants to get their tail fried.
 
 [01:52:04] Art Bell:  
 That's right.

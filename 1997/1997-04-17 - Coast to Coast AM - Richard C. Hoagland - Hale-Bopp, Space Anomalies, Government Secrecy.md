@@ -1385,13 +1385,31 @@ I've lost track. We have been publishing on this for the last 15 years, and it i
 Sure,
 
 [01:56:04] Richard C. Hoagland:  
-Which can be reached now through your website. If people go to the top of your website, they'll see a little blurb regarding Enterprise and myself tonight.
+Which can be reached now through your website.
+
+[01:56:06] Art Bell:  
+Mm-hmm.
+
+[01:56:07] Richard C. Hoagland:  
+If people go to the top of your website, they'll see a little blurb regarding Enterprise and myself tonight.
 
 [01:56:12] Art Bell:  
 Just click on it.
 
 [01:56:13] Richard C. Hoagland:  
-Click on that, and it takes you directly to the good stuff. Yep. From which you can go back to our homepage and start reading this interesting stuff on Hale-Bopp that we're going to talk about in the next few minutes. Right. The way we support this investigation is via this material. We are not supported by government grants. We do have some private donors who are providing us some very important assistance in doing several research projects. Computer time, for instance, to analyze leaked videos of spacecraft zipping around the shuttle.
+Click on that, and it takes you directly to the good stuff.
+
+[01:56:17] Art Bell:  
+Yep.
+
+[01:56:17] Richard C. Hoagland:  
+From which you can go back to our homepage and start reading this interesting stuff on Hale-Bopp that we're going to talk about in the next few minutes.
+
+[01:56:22] Art Bell:  
+Right.
+
+[01:56:24] Richard C. Hoagland:  
+The way we support this investigation is via this material. We are not supported by government grants. We do have some private donors who are providing us some very important assistance in doing several research projects. Computer time, for instance, to analyze leaked videos of spacecraft zipping around the shuttle.
 
 [01:56:46] Art Bell:  
 Sure.

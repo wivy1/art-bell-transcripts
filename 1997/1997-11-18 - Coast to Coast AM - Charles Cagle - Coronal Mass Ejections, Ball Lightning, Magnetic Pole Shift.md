@@ -1550,10 +1550,22 @@ Well, get a compass. You know, they cost a buck at your local dime store.
 Yeah, see, that's what worries me. I told you now about three times a year we've been getting these brief shifts of several degrees, which last anywhere from a day or two to three, and then suddenly it snaps back. Any way you can explain that?
 
 [01:50:32] Charles Cagle:  
-Well, I think it's just a variation. You know, for example, when we do get hit by a CME, and we got hit by several a few days ago. Yep. And so you do get a variation in the field, and when that happens, you very well could see some sort of a declination appear temporarily. But I wouldn't go out and commit suicide as soon as I saw my compass turn three degrees. I would.
+Well, I think it's just a variation. You know, for example, when we do get hit by a CME, and we got hit by several a few days ago.
+
+[01:50:39] Art Bell:  
+Yep.
+
+[01:50:40] Charles Cagle:  
+And so you do get a variation in the field, and when that happens, you very well could see some sort of a declination appear temporarily. But I wouldn't go out and commit suicide as soon as I saw my compass turn three degrees. I would-
 
 [01:50:54] Art Bell:  
-Oh, look, I wouldn't anyway. I'd stick around. You know, I want to see the story play out.
+Oh, look, I wouldn't anyway. I'd stick around.
+
+[01:50:57] Charles Cagle:  
+Yeah.
+
+[01:50:57] Art Bell:  
+You know, I want to see the story play out.
 
 [01:50:58] Charles Cagle:  
 It will, and it'll play out, and I think that you know it's a foregone thing. It's going to happen, and it's happened many times before, and it's a you know that what I'm saying is that you know we're told to look for the signs. The signs are here. They're here in spades.
