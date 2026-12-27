@@ -239,7 +239,7 @@ Oxford Healthcare.
 Ah, thank you.
 
 [00:31:44] Andrew Gause:  
-Yeah, Oxford Healthcare opened the day at seventy, and they had had computer glitches for a couple of months now, where they hadn't been paying their bills, hadn't been paying their agents. When they finally got everything squared away, they realized that they had been losing money that whole time, and in fact, their earnings estimates were overly optimistic. The stock went down from seventy to twenty eight in one day.
+Yeah, Oxford Healthcare opened the day at 70, and they had had computer glitches for a couple of months now, where they hadn't been paying their bills, hadn't been paying their agents. When they finally got everything squared away, they realized that they had been losing money that whole time, and in fact, their earnings estimates were overly optimistic. The stock went down from 70 to 28 in one day.
 
 [00:32:05] Art Bell:  
 My God!

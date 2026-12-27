@@ -681,7 +681,7 @@ I have, Art. I have always wanted to give the money back, and I'll tell you why,
 Mm-hmm.
 
 [01:04:10] Patrick Combs:  
-I'm sure you know this yourself, right? You would not leave the country for a hundred thousand.
+I'm sure you know this yourself, right? You would not leave the country for 100,000.
 
 [01:04:15] Art Bell:  
 No, I wouldn't. I would not. That's right.
@@ -690,7 +690,7 @@ No, I wouldn't. I would not. That's right.
 Exactly.
 
 [01:04:18] Art Bell:  
-But- but what if legally the hundred thousand could be yours?
+But- but what if legally the 100,000 could be yours?
 
 [01:04:23] Patrick Combs:  
 Well, you know, I don't think that you- that a person- you know, I don't think that- that you should do what you have the right to do. I think you should do the right thing.
