@@ -823,19 +823,19 @@ Yes, sir. You and I both know that treaties, all right. Right now, it's the pres
 That is a treaty, yes.
 
 [01:13:45] Caller 14:  
-And we have nothing in the NATO treaty which obligates us to go into something like this. And what's worse,
+And we have nothing in the NATO treaty which obligates us to go into something like this. And what Schwarzkopf-
 
 [01:13:53] Art Bell:  
-Now wait a minute. Now you're talking about Bosnia.
+Now, now wait a minute. Now you're talking about Bosnia.
 
 [01:13:55] Caller 14:  
 Yes, but essentially NATO is going in there. France is coming out. It's not NATO, all right. Okay, Great Britain and Germany and the United States are very much NATO, and
 
-[01:14:05] Unknown Speaker 1:  
+[01:14:05] Art Bell:  
 Yeah.
 
 [01:14:06] Caller 14:  
-And as you're well aware, also, I think what Schwartzkopf says is true: that the United States is rapidly becoming overextended, we we we have.
+And as you're well aware, also, I think what Schwarzkopf says is true: that the United States is rapidly becoming overextended, we we we have.
 
 [01:14:17] Art Bell:  
 That's a different... no, no, sir. All right, thank you. Look, that's a different argument. You're drifting all over the place there. It's a different argument. What I said is that Michael New had a lawful order, and he disobeyed it. And he's in the military. And if you want to change that, then change the treaties that make it a lawful order. You don't do that inside the military as a ground pounder. You understand? This is what I I just somehow I can't get through to people. When you hold up your hand, you go into the military. You say you will accept lawful orders, constitutional orders. Well, this is a constitutional order. When you disobey it, you get court-martialed. That's how it works in the military under the UCMJ. West of the Rockies, you're on the air.
@@ -1939,23 +1939,35 @@ It's really underwater volcanic action, right?
 [02:12:37] Stan Deyo:  
 Well, it's not really volcanic. It's 400 degrees Fahrenheit water that squirts out like a hypodermic through holes.
 
-[02:12:45] Stan Deyo:  
-Now,
+[02:12:45] Art Bell:  
+Mm.
 
-[02:12:46] Stan Deyo:  
-In the northeastern Pacific Ocean, off the Oregon-Washington coast, there've been reports of up to 1,100 little little vents like this being cataloged since '79. they bring up water from way deep down in the Earth's surface, maybe 15 miles or so down, where the Moho discontinuity is, and just above that, there's there seems to be a shell of water. The Russians reckon, which has superheated water and metals dissolved in it, and it gushes up through holes in the bottom of the ocean floor. Now, this wouldn't mean much except that about a week ago, a report came into Nexus Magazine, and we are going to print this story in the next issue. Here in Australia, two years ago, a competent scientific group discovered what they think is proof that the Earth is contracting rapidly by geological standards.
+[02:12:45] Stan Deyo:  
+Now, in the northeastern Pacific Ocean, off the Oregon-Washington coast, there've been reports of up to 1,100 little little vents like this being cataloged since '79. they bring up water from way deep down in the Earth's surface, maybe 15 miles or so down, where the Moho discontinuity is, and just above that, there's there seems to be a shell of water. The Russians reckon, which has superheated water and metals dissolved in it, and it gushes up through holes in the bottom of the ocean floor. Now, this wouldn't mean much except that about a week ago, a report came into Nexus Magazine, and we are going to print this story in the next issue. Here in Australia, two years ago, a competent scientific group discovered what they think is proof that the Earth is contracting rapidly by geological standards.
 
 [02:13:43] Art Bell:  
-This
+Contracting?
 
 [02:13:44] Stan Deyo:  
-Report was filed with the Prime Minister of this country and with various politicians of this country, and their responses were all recorded. And to a man, they all said, "No, not interested. Don't want to report it. Don't want to back it." Now, two years later, we're seeing evidence of crustal activity that would indicate something like this is in the go. If the Earth is contracting, then possibly these deep sea vents are becoming more active. And what I'm seeing here is an upwelling of a super vent. I don't know how to tell you except I think that that's a good guess.
+This report was filed with the Prime Minister of this country and with various politicians of this country, and their responses were all recorded. And to a man, they all said, "No, not interested. Don't want to report it. Don't want to back it."
+
+[02:13:55] Art Bell:  
+Mm.
+
+[02:13:56] Stan Deyo:  
+Now, two years later, we're seeing evidence of crustal activity that would indicate something like this is in the go. If the Earth is contracting, then possibly these deep sea vents are becoming more active. And what I'm seeing here is an upwelling of a super vent. I don't know how to tell you except I think that that's a good guess.
 
 [02:14:18] Art Bell:  
-Stan, you mentioned the Indian Ocean area. Yep. That would be the next location if I'm following Scallion's predictions accurately. That would be the next location for a likely eight-point quake. You're
+Stan, you mentioned the Indian Ocean area.
+
+[02:14:21] Stan Deyo:  
+Yep.
+
+[02:14:22] Art Bell:  
+That would be the next location if I'm following Scallion's predictions accurately. That would be the next location for a likely eight-point quake.
 
 [02:14:32] Stan Deyo:  
-Joking.
+You're joking.
 
 [02:14:34] Art Bell:  
 No, it would be the Indian Ocean, followed by South America or Mexico, and then North America.

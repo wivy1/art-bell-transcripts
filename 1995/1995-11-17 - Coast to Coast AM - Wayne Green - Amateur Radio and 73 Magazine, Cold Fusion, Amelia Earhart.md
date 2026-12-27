@@ -1369,7 +1369,7 @@ Right.
 That's a pretty good number. Seventy three, seventy three.
 
 [01:26:45] Wayne Green:  
-Isn't that an accident?
+Isn't that an accident, though?
 
 [01:26:46] Art Bell:  
 I bet you had to work to get that one. All right. The million people want to talk to you, Wayne. It's a rare opportunity for them. So east of the Rockies, you're on the air with Wayne Green. Where are you calling from, please?
@@ -1396,19 +1396,16 @@ Oh.
 And also the specification for this anti-AIDS apparatus that he mentioned.
 
 [01:27:21] Art Bell:  
-Mm-hmm. Well, I don't know if it's anti-anti-AIDS. I don't know if you'd call it that, or or maybe
+Mm-hmm. Well, I don't know if it's anti-anti-AIDS. I don't know if you'd call it that, or, or-
 
-[01:27:27] Unknown Speaker 2:  
-anti-AIDS
-
-[01:27:28] Wayne Green:  
-Or
+[01:27:27] Wayne Green:  
+Maybe Uncle AIDS.
 
 [01:27:28] Caller 3 (Sam):  
-anti-malady.
+Or anti-malady.
 
 [01:27:29] Art Bell:  
-You actually have published the technical specifications for this, right, Wayne?
+Yeah. Yeah. You actually have published the technical specifications for this, right, Wayne?
 
 [01:27:35] Wayne Green:  
 Yes, I have a little sixteen-page booklet that explains the history of it and how it works, and gives the circuit diagram and so forth. And I've been sending that out to anybody that sends in a self-addressed stamped envelope. Make it a large envelope because it's a five and a half, eight and a half booklet.
