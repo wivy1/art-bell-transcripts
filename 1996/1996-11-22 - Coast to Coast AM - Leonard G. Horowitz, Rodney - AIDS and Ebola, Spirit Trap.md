@@ -149,7 +149,7 @@ and other monkey viruses which were humanly benign, or at least considered at th
 What were they ostensibly trying to do? I mean, surely they were not trying to create something horrible, even if it ended up that way. The purpose of their research, stated at least, must have been something positive.
 
 [00:13:12] Leonard G. Horowitz:  
-Yes, indeed. I would say that 98% of the people, in fact, even Dr. Robert Galer, had an interesting story about him. But what gets him off the hook is that he published. He left a paper trail, and in his wildest nightmares or imagination, he probably wouldn't have published had he at all thought that it would have gotten out accidentally or by intent.
+Yes, indeed. I would say that 98% of the people, in fact, even Dr. Robert Gallo, had an interesting story about him. But what gets him off the hook is that he published. He left a paper trail, and in his wildest nightmares or imagination, he probably wouldn't have published had he at all thought that it would have gotten out accidentally or by intent.
 
 [00:13:33] Art Bell:  
 Mm-hmm.
