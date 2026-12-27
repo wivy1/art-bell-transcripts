@@ -970,7 +970,7 @@ Coming. That's right, and they're making preparations.
 All right, I've got you. Now, why the Nightline show the other night? Why, in the middle of all the news about Bosnia, would Ted Koppel take time out and talk about and reveal the government's involvement in this sort of thing, and then sort of wrap it up by saying, "Well, we did, but we're not all that interested in it anymore. We're turning it over to the private sector. We're getting out of the biz. That sort of thing." What motivations do you see for that program? I mean, obviously, if it is as serious as you say, they're very much they're still very much into the thick of it.
 
 [01:38:51] Dr. Rod Lewis:  
-Right. Well, they can't unload it on us all at one time and and just say, "Well, folks, we we believe that California is literally going to slide off into the ocean." Like you said, what are you going to do with 15 million people that you know would decide to evacuate California at one time, I think what's happening is, in fact, we've seen a number of shows recently. Now, I catalog all these things, and I noticed in the past two years there have been five shows about a cometary impact.
+Right. Well, they can't unload it on us all at one time and just say, "Well, folks, we we believe that California is literally going to slide off into the ocean." Like you said, what are you going to do with 15 million people that you know would decide to evacuate California at one time, I think what's happening is, in fact, we've seen a number of shows recently. Now, I catalog all these things, and I noticed in the past two years there have been five shows about a cometary impact.
 
 [01:39:20] Art Bell:  
 Yes,

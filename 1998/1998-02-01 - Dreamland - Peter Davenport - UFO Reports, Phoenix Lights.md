@@ -35,7 +35,7 @@ We sure would. By the way, I should point out for those who are used to listenin
 It's delightful to be here, and I'm missing Linda's report and look forward to it every week.
 
 [00:02:55] Art Bell:  
-Well, if you haven't seen that is in itself- Never seen a flu year like what we're having this year. Hospitals are packed, emergency rooms are overloaded. It's really strange.
+Well, if you haven't seen that is in itself, by the way, a story. I've never seen, never seen a flu year like the one we're having this year. Hospitals are packed, emergency rooms are overloaded. It's really strange.
 
 [00:03:11] Peter Davenport:  
 Yep.

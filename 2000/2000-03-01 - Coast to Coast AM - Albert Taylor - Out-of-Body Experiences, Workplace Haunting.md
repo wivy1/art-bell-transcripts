@@ -1237,7 +1237,7 @@ Well, I know they took the SR-71 out of service for a while, the Blackbird they 
 Yeah, but you know the only thing I think one of the main reasons not because it couldn't provide a service it was an economical reason because the U-2 migrated into a TR one model and it was more economically feasible to use the U the TR one to do the same mission that the SR-71 was doing. The SR-71 had a tremendous amount of support needed a tremendous amount of support just to complete one mission. We're talking not only about tankers available because it couldn't it it couldn't take off with a full load of fuel so you had to have tankers lined up to where it was going to go massive ground support equipment and that type of thing, and a U-2 or a TR one, virtually, could is one of the few spy vehicles or reconnaissance vehicles that we have that gets miles to the gallon. Gets 3 miles to the gallon,
 
 [01:14:11] Art Bell:  
-which is unheard of for a jet. So anyway, what do you think that we can actually do now? I mean, you said we can leave the atmosphere, be in essentially what low Earth orbit, with a craft, and and then return.
+which is unheard of for a jet. So anyway, what do you think that we can actually do now? I mean, you said we can leave the atmosphere, be in essentially what low Earth orbit, with a craft, and then return.
 
 [01:14:30] Albert Taylor:  
 Yes.

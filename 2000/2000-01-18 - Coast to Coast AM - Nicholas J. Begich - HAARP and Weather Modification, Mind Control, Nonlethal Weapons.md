@@ -1203,7 +1203,7 @@ Hello. Hello. Hi, Doctor. I've got a question for you about you're talking befor
 Yes.
 
 [02:23:35] Caller 10:  
-What I want to know is basically how does a regular person just like me, but but not me, how does somebody hack into that and and and use it themselves?
+What I want to know is basically how does a regular person just like me, but but not me, how does somebody hack into that and use it themselves?
 
 [02:23:47] Nicholas J. Begich:  
 Well, actually, there's a number, and this is sort of the other side of the sword. I mean,
