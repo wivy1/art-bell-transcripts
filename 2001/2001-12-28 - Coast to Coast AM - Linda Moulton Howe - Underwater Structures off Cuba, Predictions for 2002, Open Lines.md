@@ -1729,10 +1729,10 @@ Oh gosh, it's an experience. A friend of ours came from Florida, next door neigh
 So, is it a sunny forecast, or are they talking about more snow?
 
 [01:49:15] Caller 17 (Carol):  
-Another one to two feet.
+Another 1 to 2 feet.
 
 [01:49:17] Art Bell:  
-Another one to two feet?
+Another 1 to 2 feet?
 
 [01:49:19] Caller 17 (Carol):  
 That's what they say. Yeah, oscillate back up here north again, and then go back down south to the ski country and stay there.

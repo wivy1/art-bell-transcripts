@@ -229,7 +229,7 @@ I know. I can think of a witness, several witnesses. They've told one. I can thi
 Yes.
 
 [00:32:44] Caller 3 (Gary):  
-And he found out, studying tremendous depth of weather data for the last 30 years, that there was a one to two degrees centigrade change over the entire U.S. for that temperature rise for those three days.
+And he found out, studying tremendous depth of weather data for the last 30 years, that there was a 1 to 2 degrees centigrade change over the entire U.S. for that temperature rise for those three days.
 
 [00:32:56] Art Bell:  
 Isn't a temperature rise?
@@ -982,10 +982,10 @@ It would up the ocean level
 By about what?
 
 [01:57:31] Ted Bryant:  
-Well, we know if we melted the West Antarctic ice cap, and we think it would take about 500 years to do that under global warming, it would raise sea levels globally three to five meters.
+Well, we know if we melted the West Antarctic ice cap, and we think it would take about 500 years to do that under global warming, it would raise sea levels globally 3 to 5 meters.
 
 [01:57:41] Art Bell:  
-Three to five meters, maybe 15 feet. Oh, 15 feet. Well, there's some areas like New Orleans that they're below sea level now, so 15 feet. Oh, gee. All right, we'll break here at the top of the hour. I'm Art Bell. We'll be right back with open lines for my guest. That is. He's Ted Bryant.
+3 to 5 meters, maybe 15 feet. Oh, 15 feet. Well, there's some areas like New Orleans that they're below sea level now, so 15 feet. Oh, gee. All right, we'll break here at the top of the hour. I'm Art Bell. We'll be right back with open lines for my guest. That is. He's Ted Bryant.
 
 [01:58:01] Art Bell:  
 Good morning, everybody. Ted Bryant from New South Wales is my guest. Now we're going to shortly take telephone calls, and here's what I'm going to ask of you, because of course between here and the other side of the world we have what's called a latency problem, which means that when you say something, it takes a whole bunch of satellite bounces before it gets to Ted, and so people tend to interrupt each other. You've seen it, I'm sure, on CNN where they have to finish sentences and then say Ted at the end so they know to pick it up. Well, so that kind of means you've got to ask your question, get it out, and then pause and receive your answer. That's kind of how it has to work, or else everybody ends up talking on top of everybody else. It's the downside of talking to the other side of the world. So as you pick up your telephone to ask a question, Ted is an expert in tsunamis, which are incredible things-just completely incredible-and we don't think about them a lot because they don't happen a lot. And he's a climatologist, and so we've been talking about many, many things throughout the night. If you have a question about any of these areas or anything you think Ted might address, then feel free to pick up the telephone because that's where we're going to the telephone here in a few, just very few moments. Just a couple of other quick questions, and we are going to go to the phone. So, if you have a question, now would be a superb time. Well, all right. There was a great disturbance in the force two days ago here in the United States when it appeared as though the Bush administration had sent a big paper to the United Nations on global warming, and it really seemed to be a complete flip flop for the Bush administration. It was a shocking article, a New York Times article. And before we did the show with Ted tonight, we sent him down a copy of the New York Times article, and I'm curious, being a climatologist, what you thought yourself when you read that article? Were you shocked?

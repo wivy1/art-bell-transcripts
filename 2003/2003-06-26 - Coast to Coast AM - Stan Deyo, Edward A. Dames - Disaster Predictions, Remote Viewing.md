@@ -71,7 +71,7 @@ Oh, like 10 to 20 times greater than normal.
 Yes, it affects shortwave. So I watch it on a daily basis, and we have been in storm for just an unrelenting period of time. I mean, the sun is just really going berserk. Yes,
 
 [00:18:27] Stan Deyo:  
-And the planet's been heating up. I think we're at 0.2 or two tenths of a degree average Celsius across the planet, hotter than we were, oh, about three, about thirty or forty years ago.
+And the planet's been heating up. I think we're at 0.2 or two tenths of a degree average Celsius across the planet, hotter than we were, oh, about three, about 30 or 40 years ago.
 
 [00:18:40] Art Bell:  
 So one could perhaps guess or just speculate that there is a massive change underway, and perhaps somebody doesn't want somebody studying that with the aid of wind maps. Just, just a thought. That's all.

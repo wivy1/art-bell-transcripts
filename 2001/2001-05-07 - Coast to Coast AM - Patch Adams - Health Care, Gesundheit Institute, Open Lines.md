@@ -3242,7 +3242,7 @@ A giant white hawk.
 How big is giant?
 
 [03:20:08] Caller 34:  
-Giant may meaning possibly a wingspan of possibly six to eight feet. That only one person I ever.
+Giant may meaning possibly a wingspan of possibly 6 to 8 feet. That only one person I ever.
 
 [03:20:19] Art Bell:  
 That's one big mother of a hawk.

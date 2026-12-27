@@ -189,7 +189,7 @@ Hi, Kalin. Welcome back.
 I am back.
 
 [00:11:23] Jennifer LaVoie:  
-Okay. So yeah, you have to walk through the bat guano before you know. Then you got to go up the rattan ladders, which are so narrow they're only about maybe six to eight inches wide. And you know, I'm pretty small, so it was pretty easy for me. But it was still difficult. I'm thinking how these grown men getting up here. And then it was just hell from there on.
+Okay. So yeah, you have to walk through the bat guano before you know. Then you got to go up the rattan ladders, which are so narrow they're only about maybe 6 to 8 inches wide. And you know, I'm pretty small, so it was pretty easy for me. But it was still difficult. I'm thinking how these grown men getting up here. And then it was just hell from there on.
 
 [00:11:44] Art Bell:  
 Boy, you know, I don't even know how anybody finished the race. To be honest with you, anybody at all. I looked at it and said I said a lot of things that I can't repeat here. But there's no way that I would ever do that. Why did you all even consider doing this in the first place? I just can't imagine it.

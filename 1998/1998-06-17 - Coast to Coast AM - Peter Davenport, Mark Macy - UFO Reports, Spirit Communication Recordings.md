@@ -2606,7 +2606,7 @@ Yeah, basically. But when you get into the prairies, you'd be surprised at what 
 But I always thought the dinosaurs were in warmer climes.
 
 [03:57:46] Caller 22 (Jeff):  
-You got to figure what the climate might have been, you know, six, seven million years ago.
+You got to figure what the climate might have been, you know, 6, 7 million years ago.
 
 [03:57:52] Art Bell:  
 Think there might have been palm trees up there.

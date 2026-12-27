@@ -103,7 +103,7 @@ Now some of those salmon runs have dropped out for all practical purposes to zer
 How big is an orca?
 
 [00:14:11] Randall L. Eaton:  
-Well, the female up there was estimated at three to four tons.
+Well, the female up there was estimated at 3 to 4 tons.
 
 [00:14:15] Art Bell:  
 Wow.

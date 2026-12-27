@@ -2712,7 +2712,7 @@ Yeah.
 Yeah. What would we want to say to her?
 
 [02:18:51] Caller 33:  
-I have to say to her, I think she'll last between five and ten minutes before she's gang raped and killed.
+I have to say to her, I think she'll last between 5 and 10 minutes before she's gang raped and killed.
 
 [02:18:58] Art Bell:  
 No, I didn't want to say that.
@@ -2784,7 +2784,7 @@ Yes, she did.
 And I think she had a really great attitude.
 
 [02:22:04] Art Bell:  
-But the last girl said she'd last only five or ten minutes.
+But the last girl said she'd last only 5 or 10 minutes.
 
 [02:22:07] Caller 34 (Ray):  
 Yeah, but maybe she didn't hear the part about the gun.

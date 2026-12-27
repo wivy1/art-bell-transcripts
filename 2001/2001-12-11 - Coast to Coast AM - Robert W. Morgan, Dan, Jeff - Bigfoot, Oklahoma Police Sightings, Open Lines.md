@@ -668,7 +668,7 @@ As tall as eight, six or eight feet.
 I'd say seven, eight.
 
 [01:15:00] Art Bell:  
-Seven to eight feet. All right, really big.
+7 to 8 feet. All right, really big.
 
 [01:15:02] Dan:  
 Really big, and we're talking less than a distance of 20 feet.

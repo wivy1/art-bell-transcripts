@@ -974,7 +974,7 @@ Yeah, the cavities were even down to the microscopic level, and you can see phot
 Linda, stop and explain to everybody what an expulsion cavity is. What does that mean?
 
 [01:45:12] Linda Moulton Howe:  
-When think in your mind of a wheat stalk that is growing up out of the soil, and about three or four inches above the soil, there is a nodule in the stem, and about every four to five inches, there will be another nodule, and it will end up being four of these nodules. They're called growth nodes, and at the top will be the wheat, and each of those growth nodes will have the most water in the stem. They are the growth nodes, Doctor Levengood hypothesizes from every work that he has done, every test he's done in labs now for about eight years, working with microwave frequencies, that he can only reproduce what he finds in the crop formations, such as these expulsion cavities, when he exposes the plant to microwave energies.
+When think in your mind of a wheat stalk that is growing up out of the soil, and about 3 or 4 inches above the soil, there is a nodule in the stem, and about every 4 to 5 inches, there will be another nodule, and it will end up being four of these nodules. They're called growth nodes, and at the top will be the wheat, and each of those growth nodes will have the most water in the stem. They are the growth nodes, Doctor Levengood hypothesizes from every work that he has done, every test he's done in labs now for about eight years, working with microwave frequencies, that he can only reproduce what he finds in the crop formations, such as these expulsion cavities, when he exposes the plant to microwave energies.
 
 [01:46:07] Art Bell:  
 Basically, cooking them.

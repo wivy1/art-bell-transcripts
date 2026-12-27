@@ -1218,13 +1218,13 @@ You've got relativity. Sure, you can clearly see the objects are going behind th
 Many, many of them, David.
 
 [01:40:10] David B. Sereda:  
-There's many of them, and the largest, measuring the diameters of the UFOs against the 12-mile length of the tether, I estimate two to three miles in diameter minimum sizes. And if they're farther behind the tether than I think, they could be much larger than that even. These are
+There's many of them, and the largest, measuring the diameters of the UFOs against the 12-mile length of the tether, I estimate 2 to 3 miles in diameter minimum sizes. And if they're farther behind the tether than I think, they could be much larger than that even. These are
 
 [01:40:29] Art Bell:  
 But at minimum,
 
 [01:40:31] David B. Sereda:  
-Two to three miles wide.
+2 to 3 miles wide.
 
 [01:40:33] Art Bell:  
 Those are big, big objects. Now let's backtrack just a little bit. The tether broke. Now it was a fascinating experiment that, as far as I know, they have not yet repeated. Who knows why?

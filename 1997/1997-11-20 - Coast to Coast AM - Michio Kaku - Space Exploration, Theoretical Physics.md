@@ -1115,7 +1115,7 @@ Now, I don't particularly subscribe to this idea, but their idea is that as comp
 Our consciousness.
 
 [02:08:39] Michio Kaku:  
-Our consciousness, right? This is called Homo Superior or a cyborg. My personal point of view, however, is that if you want immortality of sorts, I think it can be done genetically. I think we don't have to go to silicon. Within five years, for example, five to ten years, we should be able to grow livers in the laboratory. Livers are not that complicated, actually. Kidneys may take a little bit longer. I've interviewed several Nobel Prize winners who gave me a timescale by which to figure out when we'll be able to grow parts of the body, and they say that within you know forty fifty years we'll grow every single organ of the body. So if it's immortality that you want, I think we can do it with flesh rather than with silicon.
+Our consciousness, right? This is called Homo Superior or a cyborg. My personal point of view, however, is that if you want immortality of sorts, I think it can be done genetically. I think we don't have to go to silicon. Within five years, for example, 5 to 10 years, we should be able to grow livers in the laboratory. Livers are not that complicated, actually. Kidneys may take a little bit longer. I've interviewed several Nobel Prize winners who gave me a timescale by which to figure out when we'll be able to grow parts of the body, and they say that within you know forty fifty years we'll grow every single organ of the body. So if it's immortality that you want, I think we can do it with flesh rather than with silicon.
 
 [02:09:21] Art Bell:  
 All right, try this one out for size. Do you believe that there are people who are able to heal other people? The laying on of hands.

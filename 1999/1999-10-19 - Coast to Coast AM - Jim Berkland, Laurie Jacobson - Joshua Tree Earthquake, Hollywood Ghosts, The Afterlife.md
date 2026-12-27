@@ -2316,7 +2316,7 @@ Well, that's what makes this Lovecraft story so intriguing. Because in 1931, he 
 Great!
 
 [02:58:20] Caller 11 (John):  
-In the process of doing so, they discover a cave that's been sealed for tens of millions of years, and in it, they find these large organisms that they've never seen before. They take, you know, a small group of scientists take some of these organisms back to the base camp to examine them. Blizzard moves in; they're cut off from communication. A rescue party sent out. They find the camp deserted. These organisms have disappeared. Of course, and it's later discovered that these are actually were survivors of a race of intelligent aliens, which presumably migrated to Earth twenty, thirty million years ago, when Antarctica had a warm climate. And it was it's a strange how sometimes fact and fiction seem to interrelate with each other.
+In the process of doing so, they discover a cave that's been sealed for tens of millions of years, and in it, they find these large organisms that they've never seen before. They take, you know, a small group of scientists take some of these organisms back to the base camp to examine them. Blizzard moves in; they're cut off from communication. A rescue party sent out. They find the camp deserted. These organisms have disappeared. Of course, and it's later discovered that these are actually were survivors of a race of intelligent aliens, which presumably migrated to Earth 20, 30 million years ago, when Antarctica had a warm climate. And it was it's a strange how sometimes fact and fiction seem to interrelate with each other.
 
 [02:59:05] Art Bell:  
 Synchronicity, it's called.

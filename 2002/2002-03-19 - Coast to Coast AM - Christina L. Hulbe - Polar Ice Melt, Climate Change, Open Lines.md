@@ -480,10 +480,10 @@ The breakup of you know these don't affect sea level at all, but we've got what 
 Uh huh. How much of an effect on sea level?
 
 [01:01:08] Christina L. Hulbe:  
-Well, so the total amount of ice that's contained in the West Antarctic Ice Sheet is between five and six meters of global sea level rise. If all of that were to convert to sea level,
+Well, so the total amount of ice that's contained in the West Antarctic Ice Sheet is between 5 and 6 meters of global sea level rise. If all of that were to convert to sea level,
 
 [01:01:20] Art Bell:  
-Five to six meters. Right.
+5 to 6 meters. Right.
 
 [01:01:22] Christina L. Hulbe:  
 So

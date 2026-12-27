@@ -818,7 +818,7 @@ Oh yeah, and it's done.
 How well would it work?
 
 [01:15:42] Donald Wulfinghoff:  
-You can't bury it 12 feet deep. It's not practical to do that. So the best they typically do is four to six feet. It works moderately well, and the problem is that even with an acre of heat transfer, if you're in a place like Nevada where you're cooling all the time,
+You can't bury it 12 feet deep. It's not practical to do that. So the best they typically do is 4 to 6 feet. It works moderately well, and the problem is that even with an acre of heat transfer, if you're in a place like Nevada where you're cooling all the time,
 
 [01:16:00] Art Bell:  
 Right?

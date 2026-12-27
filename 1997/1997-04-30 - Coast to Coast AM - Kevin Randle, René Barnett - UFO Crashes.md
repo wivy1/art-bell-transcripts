@@ -1135,7 +1135,7 @@ what the fossil record says. But it-
 Yes, they do.
 
 [01:35:38] Kevin Randle:  
-It seems to be that there, there is good solid evidence that we Homo sapiens have been around for four or five million years now, which is not to say that some time prior to that we couldn't have been transplanted to Earth. But it seems that that life originated on Earth through a series of events that are not ET driven.
+It seems to be that there, there is good solid evidence that we Homo sapiens have been around for 4 or 5 million years now, which is not to say that some time prior to that we couldn't have been transplanted to Earth. But it seems that that life originated on Earth through a series of events that are not ET driven.
 
 [01:36:03] Art Bell:  
 All right, all right, Kevin. Hold on. We'll do another half hour with Kevin Randle. I'm Art Bell, and this is the CBC Radio

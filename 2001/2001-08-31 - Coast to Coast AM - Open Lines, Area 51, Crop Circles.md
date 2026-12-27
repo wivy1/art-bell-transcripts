@@ -1312,13 +1312,13 @@ Okay. Well, we live in a rural area south of Spokane.
 Yes.
 
 [01:14:10] Caller 18 (Vicky):  
-And for about a year now, we've been seeing real strange lights about two to three miles from our home.
+And for about a year now, we've been seeing real strange lights about 2 to 3 miles from our home.
 
 [01:14:17] Art Bell:  
 Yes, and do they come and go into a lake?
 
 [01:14:21] Caller 18 (Vicky):  
-Well, as soon as I heard that tonight, it reminded me of one particular night we were watching it, and we decided to try to locate it, try to follow it. And it is about two to three miles from our house.
+Well, as soon as I heard that tonight, it reminded me of one particular night we were watching it, and we decided to try to locate it, try to follow it. And it is about 2 to 3 miles from our house.
 
 [01:14:33] Art Bell:  
 Right.

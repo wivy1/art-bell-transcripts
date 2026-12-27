@@ -985,7 +985,7 @@ So I'm saying let's look at that evidence. I'm not saying shut off all the radio
 Uh-huh.
 
 [00:57:01] Stanton Friedman:  
-That there are stars out there that are you know what five, seven billion years older than the sun, even in our local neighborhood.
+That there are stars out there that are you know what 5, 7 billion years older than the sun, even in our local neighborhood.
 
 [00:57:08] Art Bell:  
 Right.

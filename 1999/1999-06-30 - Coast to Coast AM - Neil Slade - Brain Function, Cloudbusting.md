@@ -2365,7 +2365,7 @@ And a couple of pages later, mentions John Heckscher. He's a HAARP program manag
 Mm-hmm.
 
 [02:05:47] Caller 9:  
-Here in an interview with the authors of this book, that the uses of HAARP were controllable, and some applications could be pulsed at one to 20 hertz range.
+Here in an interview with the authors of this book, that the uses of HAARP were controllable, and some applications could be pulsed at 1 to 20 hertz range.
 
 [02:05:56] Art Bell:  
 Mm-hmm. Yes.

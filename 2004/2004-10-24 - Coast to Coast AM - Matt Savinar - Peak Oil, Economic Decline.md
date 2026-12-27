@@ -638,7 +638,7 @@ Well, there's we can divide up for simplicity's sake, oil into conventional oil,
 Oh.
 
 [00:52:38] Matt Savinar:  
-Now a lot of people feel that the oil sands up in Canada will replace conventional oil. Unfortunately, even in the best case scenario, because it's so energy energetically and financially expensive to pull out of the ground, we're never going to be able to pull out maybe more than four or five million barrels a day from both the oil sands up in Canada and the oil sands down in Venezuela.
+Now a lot of people feel that the oil sands up in Canada will replace conventional oil. Unfortunately, even in the best case scenario, because it's so energy energetically and financially expensive to pull out of the ground, we're never going to be able to pull out maybe more than 4 or 5 million barrels a day from both the oil sands up in Canada and the oil sands down in Venezuela.
 
 [00:53:00] Art Bell:  
 Hardly anything.
@@ -944,13 +944,13 @@ Well, all of these alternatives are technologically viable. There's a big differ
 Right.
 
 [01:13:18] Matt Savinar:  
-If we had 25 to 50 years of peace and prosperity, of political will, international cooperation, massive amount of investment capital, and a couple technological miracles. I'm an optimist in saying that maybe we could get three, the energy equivalent of three or four or five billion barrels of oil per year from these alternative sources.
+If we had 25 to 50 years of peace and prosperity, of political will, international cooperation, massive amount of investment capital, and a couple technological miracles. I'm an optimist in saying that maybe we could get three, the energy equivalent of 3 or 4 or 5 billion barrels of oil per year from these alternative sources.
 
 [01:13:40] Art Bell:  
 Well, another virgin birth is more likely.
 
 [01:13:42] Matt Savinar:  
-Right now, the thing is, though, now this is an optimistic scenario. I'm painting here. If we were able to get for the energy equivalent of four or five billion barrels of oil from these energy alternatives, that would be an accomplishment that would make going to the moon look like walking across the street.
+Right now, the thing is, though, now this is an optimistic scenario. I'm painting here. If we were able to get for the energy equivalent of 4 or 5 billion barrels of oil from these energy alternatives, that would be an accomplishment that would make going to the moon look like walking across the street.
 
 [01:13:57] Art Bell:  
 All right, what of those? What looks viable to you, or you know, more likely, a better shot than other?

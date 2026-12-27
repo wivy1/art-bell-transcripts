@@ -998,7 +998,7 @@ I'm trying to keep my voice down so I don't scare them. Linda was scared out of 
 Six digits again.
 
 [01:02:44] K. T. Frankovich:  
-With her fingers spread. Now, when she did this, I said to Linda, "She's got her hand on the screen. The six digits are up there." And I said, "I don't want to scare her, so I'm going to raise my right hand slowly in the air, like I'm extending it to touch hers." And this I did, and I held it there. And she tilted her head, the one at the window, and looked at me very curiously. I knew instinctively she knew what I was doing. The little one behind her peeked around her, looked over at me. I would say we held that position for maybe twenty, thirty seconds.
+With her fingers spread. Now, when she did this, I said to Linda, "She's got her hand on the screen. The six digits are up there." And I said, "I don't want to scare her, so I'm going to raise my right hand slowly in the air, like I'm extending it to touch hers." And this I did, and I held it there. And she tilted her head, the one at the window, and looked at me very curiously. I knew instinctively she knew what I was doing. The little one behind her peeked around her, looked over at me. I would say we held that position for maybe 20, 30 seconds.
 
 [01:03:31] Art Bell:  
 Is there any question in your mind that you had an encounter?

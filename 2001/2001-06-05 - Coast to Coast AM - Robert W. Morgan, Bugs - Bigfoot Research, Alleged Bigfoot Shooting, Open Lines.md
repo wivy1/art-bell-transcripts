@@ -1054,7 +1054,7 @@ Well, if it had been really distinct, I'm sure you would have.
 Yeah, it would probably have. I tried to block a lot of this out of my memory, and it's tough trying to draw it back up because I knew what I'd done. I realized what we'd done, and I realized that you know there might be consequences. And the only reason I sent you this map and everything is because for three years I have never had one phone call. You knew who I was, you knew where I was, you knew my phone number and everything. Yet nobody ever got it. So I trust you.
 
 [01:19:13] Art Bell:  
-And you can trust me. Although I'm not sure, I'm happy I have the map. If you dug the hole four to five feet deep, shot them at four in the morning, drove around, shot more, they would have been digging and burying in the daylight, correct?
+And you can trust me. Although I'm not sure, I'm happy I have the map. If you dug the hole 4 to 5 feet deep, shot them at four in the morning, drove around, shot more, they would have been digging and burying in the daylight, correct?
 
 [01:19:28] Bugs:  
 Right. This was the sun come up probably I'd say around six o'clock, six thirty. It was day. The sun wasn't up, but it was daylight enough for us to see. And the when we found them, we're probably talking about the sun was just ready to peek over the top of the hill. We're talking probably six thirty, six forty-five, maybe seven o'clock. And after we found them and drug them out and everything, we're talking probably eight o'clock. And it don't take very long to dig when you're scared. And probably within an hour we had dug a hole and put them back in it, and we'd left.

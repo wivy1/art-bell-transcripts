@@ -1539,7 +1539,7 @@ Yep.
 And it was headed directly for Earth. How much warning of that would we have?
 
 [01:44:43] Roy A. Tucker:  
-About approximately two days. The two or three days it takes. These particles are traveling one or two million miles per hour. Distance to the sun is 93 million miles, so it's basically a couple of three days.
+About approximately two days. The two or three days it takes. These particles are traveling 1 or 2 million miles per hour. Distance to the sun is 93 million miles, so it's basically a couple of three days.
 
 [01:44:58] Art Bell:  
 That's not a lot of warning, but at least it's something.

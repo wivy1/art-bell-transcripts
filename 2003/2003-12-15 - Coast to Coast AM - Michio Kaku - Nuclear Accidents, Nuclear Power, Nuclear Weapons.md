@@ -2135,7 +2135,7 @@ Well, in the movie, an astronaut touches the obelisk and it sends a message to t
 That's right.
 
 [02:42:18] Michio Kaku:  
-I would suspect that we should first just analyze it to see what kinds of technologies are involved. For example, nanotechnology is probably not very big, in which case they've probably been able to harness nanotechnology millions of years ago, and that's why these things could be quite small, and is probably capable of self replication, and so it's probably quite sophisticated. And the moon is very stable; it's stable for you know three, four billion years. So an obelisk like this would be stable for an extended period of time, and it's probably already been sending messages. So, but you know, we don't want to activate it unnecessarily because we don't know their intentions.
+I would suspect that we should first just analyze it to see what kinds of technologies are involved. For example, nanotechnology is probably not very big, in which case they've probably been able to harness nanotechnology millions of years ago, and that's why these things could be quite small, and is probably capable of self replication, and so it's probably quite sophisticated. And the moon is very stable; it's stable for you know 3, 4 billion years. So an obelisk like this would be stable for an extended period of time, and it's probably already been sending messages. So, but you know, we don't want to activate it unnecessarily because we don't know their intentions.
 
 [02:42:56] Art Bell:  
 There you are. I was wondering if you would recommend extreme caution in that regard.
