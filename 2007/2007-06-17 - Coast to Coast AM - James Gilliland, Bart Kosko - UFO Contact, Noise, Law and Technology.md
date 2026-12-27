@@ -1456,7 +1456,7 @@ Let me tell you one, Bart. I just was in a hospital because my wife had a C-sect
 I see.
 
 [02:35:36] Art Bell:  
-Now, unbelievable. The noise was just simply unbelievable. For example, right over the patient's head. And this is a private room, high class hospital. I won't name it. But you know, nurse so and so, report to so and so. All this is going on right above your head as you're trying to sleep. I just couldn't believe it.
+Now, unbelievable. The noise was just simply unbelievable. For example, right over the patient's head. And this is a private room, high class hospital. I won't name it. But you know, nurse so-and-so, report to so-and-so. All this is going on right above your head as you're trying to sleep. I just couldn't believe it.
 
 [02:35:57] Bart Kosko:  
 And you hit the main point. Noise and noise induces stress, and stress causes everything, in part, from heart attacks to strokes to just a lack of sleep and lack of sense of well-being.

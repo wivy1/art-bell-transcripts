@@ -938,7 +938,7 @@ Do these astronauts generally understand the nature of the experiments they're d
 Yes. Well, you know, you'd be amazed by how many of them are PhDs up there. The mission specialists, a lot of them are doctors or they're physicists or they're engineers, so they are very sophisticated people. They're classic overachievers. These people. They're athletes. Plus, they probably have a couple of degrees, so they do understand what they're doing up there.
 
 [01:18:36] Art Bell:  
-And they really are burdened to that degree. Nearly every waking hour. In other words, there are these sponsored experiments, right? University of so and so sends up cultures and whatever all else
+And they really are burdened to that degree. Nearly every waking hour. In other words, there are these sponsored experiments, right? University of so-and-so sends up cultures and whatever all else
 
 [01:18:47] Tess Gerritsen:  
 Exactly and I know that there have been a couple of cases where the astronauts just said I'm overwhelmed I did not know it would take so long to do this particular experiment and they get way behind in their schedules.

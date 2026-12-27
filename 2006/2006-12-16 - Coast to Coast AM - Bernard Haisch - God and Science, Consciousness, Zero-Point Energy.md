@@ -782,7 +782,7 @@ It's a very good question, an excellent question. In fact, I tend to think that 
 Have you looked into any of the apparent evidence of, for example, hypnotic regression that does move into another life with some amazing things, sometimes including other languages spoken, that that sort of thing?
 
 [02:15:43] Bernard Haisch:  
-Well, indeed, I would point to the work of Professor Ian Stevenson, who has really done. I mean, his work stands head and shoulders above that of anybody else. Ian Stevenson is a professor at the University of Virginia, psychiatrist, and he began to investigate cases of reincarnation scientifically 60 years ago. What he did was to identify children that remember past lives, because children seem to remember these things and then forget them as they grow older. And what he tried to find was correlation between the child's story and actual families that could verify that indeed this individual that the child remembers was indeed so and so. And he he
+Well, indeed, I would point to the work of Professor Ian Stevenson, who has really done. I mean, his work stands head and shoulders above that of anybody else. Ian Stevenson is a professor at the University of Virginia, psychiatrist, and he began to investigate cases of reincarnation scientifically 60 years ago. What he did was to identify children that remember past lives, because children seem to remember these things and then forget them as they grow older. And what he tried to find was correlation between the child's story and actual families that could verify that indeed this individual that the child remembers was indeed so-and-so. And he he
 
 [02:16:20] Art Bell:  
 Found it.

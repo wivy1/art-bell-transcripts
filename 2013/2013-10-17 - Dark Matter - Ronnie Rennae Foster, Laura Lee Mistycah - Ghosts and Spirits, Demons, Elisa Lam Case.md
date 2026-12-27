@@ -1955,7 +1955,7 @@ With magic,
 Yes,
 
 [02:30:46] Laura Lee Mistycah:  
-Absolutely, absolutely, and it happens all the time. I wrote an article in one of Brad Steiger's books about black magic and how people literally get away with murder by doing dark sorcery and black magic, and never. It's like what court of law is going to say? Oh, so and so put a spell on my client, and now they're dead.
+Absolutely, absolutely, and it happens all the time. I wrote an article in one of Brad Steiger's books about black magic and how people literally get away with murder by doing dark sorcery and black magic, and never. It's like what court of law is going to say? Oh, so-and-so put a spell on my client, and now they're dead.
 
 [02:31:14] Art Bell:  
 Someday it may happen.

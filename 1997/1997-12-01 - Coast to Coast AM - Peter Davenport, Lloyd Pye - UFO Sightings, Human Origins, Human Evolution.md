@@ -674,7 +674,7 @@ Well, with creationism, it's just the fact that what...
 The hard science.
 
 [00:57:41] Lloyd Pye:  
-The hard, yeah, the hard science answers that they have to the idea of six, you know, that the whole entire universe would be formed whole and intact within six days, you know, no changes, no addendums. It's obvious that's not exactly what happened. And as far as 6,000 years ago, that is not what it says in the Bible. But Bishop James Ussher in the seventeenth century calculated the who begat who's in the Bible, and came up with a date. You know, so and so begat so and so, who lived for so many years. So if you
+The hard, yeah, the hard science answers that they have to the idea of six, you know, that the whole entire universe would be formed whole and intact within six days, you know, no changes, no addendums. It's obvious that's not exactly what happened. And as far as 6,000 years ago, that is not what it says in the Bible. But Bishop James Ussher in the seventeenth century calculated the who begat who's in the Bible, and came up with a date. You know, so-and-so begat so-and-so, who lived for so many years. So if you
 
 [00:58:14] Art Bell:  
 Add up all the begatins,

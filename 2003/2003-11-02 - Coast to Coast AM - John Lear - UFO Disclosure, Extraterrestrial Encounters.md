@@ -752,7 +752,7 @@ No, no.
 I look the environment, and maybe the picture isn't big enough. But you know, I see the North Pole melting, the Antarctic melting, all these really weird things going on right now in our environment, and that would seem to be a real troubled spot for us. But again, I may not be looking at a big enough picture. I don't know. I mean, does that give us a failing grade? Is there some greater thing that we are to attain for them? I wonder what the nature of the experiment is, John.
 
 [01:41:03] John Lear:  
-I wouldn't even know what the experiment was about, and the reason is because every time you learn something new, the first thing the guy who's going to tell it is, well, to know to understand this. First, you have to know about so and so. Do you know about so and so? No. So then they have to explain such and such. So since I don't know such and such, I can't possibly, you know, presume to know what the experiment is about. Do you understand?
+I wouldn't even know what the experiment was about, and the reason is because every time you learn something new, the first thing the guy who's going to tell it is, well, to know to understand this. First, you have to know about so-and-so. Do you know about so-and-so? No. So then they have to explain such and such. So since I don't know such and such, I can't possibly, you know, presume to know what the experiment is about. Do you understand?
 
 [01:41:31] Art Bell:  
 Yes.

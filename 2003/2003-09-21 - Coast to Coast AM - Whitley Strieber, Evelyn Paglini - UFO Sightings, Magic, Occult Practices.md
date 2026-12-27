@@ -1526,7 +1526,7 @@ Well, one night I had a Native American on Red Elk, and as an experiment, we ask
 That's right.
 
 [01:53:10] Art Bell:  
-With all the different things that people were seeing, he actually went through them one by one. Oh my God! This is so and so. This is so and so, and he was describing the various beings that the people were seeing. It was incredible. Listen, I want to open up the telephone lines. I really want to give people an opportunity to ask you questions or to interact with you. And I have no idea what we're about to face. I'm just gonna open the lines and do it.
+With all the different things that people were seeing, he actually went through them one by one. Oh my God! This is so-and-so. This is so-and-so, and he was describing the various beings that the people were seeing. It was incredible. Listen, I want to open up the telephone lines. I really want to give people an opportunity to ask you questions or to interact with you. And I have no idea what we're about to face. I'm just gonna open the lines and do it.
 
 [01:53:32] Evelyn Paglini:  
 Can I do something first?

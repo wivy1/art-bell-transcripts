@@ -215,7 +215,7 @@ All right, let me make it harder on you.
 Oh, jeez.
 
 [00:32:25] Art Bell:  
-Okay. Let's make it harder on you. Let's assume there's been a terrible murder committed, and that you were an investigator in that murder, and the guy who commits a murder claims he's innocent by virtue of possession, and you actually think that he was possessed because you do believe in possession. So let's assume that you had a chance to actually meet this guy, and you figured out that yes, he does appear to be possessed, and so now we're at trial, and you're sitting in the witness seat, and the defense attorney is asking you, Sergeant. You do believe that possession is possible, right? Has to be a yes answer. Do you believe that so and so sitting right over there is possessed? That'd be a tough moment for you, wouldn't it?
+Okay. Let's make it harder on you. Let's assume there's been a terrible murder committed, and that you were an investigator in that murder, and the guy who commits a murder claims he's innocent by virtue of possession, and you actually think that he was possessed because you do believe in possession. So let's assume that you had a chance to actually meet this guy, and you figured out that yes, he does appear to be possessed, and so now we're at trial, and you're sitting in the witness seat, and the defense attorney is asking you, Sergeant. You do believe that possession is possible, right? Has to be a yes answer. Do you believe that so-and-so sitting right over there is possessed? That'd be a tough moment for you, wouldn't it?
 
 [00:33:14] Ralph Sarchie:  
 No, I would tell him the truth. I would tell him what I felt, and I and if I felt that the man was possessed, I would tell him yes, and then I would tell him why.

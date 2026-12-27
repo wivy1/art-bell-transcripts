@@ -2662,7 +2662,7 @@ Yeah.
 Jam the line. It's a less civil society. That was evidence of it.
 
 [02:32:08] Caller 36 (Andy):  
-I think the other point I want to make with Bugs and with the two interviews you just did last week. You know, the one person that took you to task. You should have called so and so a liar.
+I think the other point I want to make with Bugs and with the two interviews you just did last week. You know, the one person that took you to task. You should have called so-and-so a liar.
 
 [02:32:19] Art Bell:  
 Yeah, you should have called him a liar, right?

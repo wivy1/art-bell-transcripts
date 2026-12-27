@@ -1046,7 +1046,7 @@ And some unfortunate circumstances in Vietnam too, when hatreds were really real
 Things have changed. Well, yes. Now we of course don't intentionally target them, and when they do occur, we call it collateral damage.
 
 [01:28:31] Edward A. Dames:  
-But that's not. That's a lot different than intentionally attempting. I used to recruit people for Delta Force. I used to recruit young troops for Delta Force, and I had to ask them, you know, Sergeant so and so, do you have any qualms about killing civilians? And the answer was, no, sir. Well, that was part of the answer that I needed, believe it or not, because you couldn't have a person put a bullet through a civilian mistakenly, and then have them try to, you know.
+But that's not. That's a lot different than intentionally attempting. I used to recruit people for Delta Force. I used to recruit young troops for Delta Force, and I had to ask them, you know, Sergeant so-and-so, do you have any qualms about killing civilians? And the answer was, no, sir. Well, that was part of the answer that I needed, believe it or not, because you couldn't have a person put a bullet through a civilian mistakenly, and then have them try to, you know.
 
 [01:28:55] Art Bell:  
 How many answered the wrong way?

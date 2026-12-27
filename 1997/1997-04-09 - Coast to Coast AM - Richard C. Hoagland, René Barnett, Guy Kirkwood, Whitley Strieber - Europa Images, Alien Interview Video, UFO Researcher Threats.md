@@ -325,7 +325,7 @@ Behind the scenes, huh? How do you- I would like to get one more impression from
 Well, I know only you know what I've been told by Rocket Pictures and what I've seen now on their particular documentary, and part of this will be shown on Strange Universe on Monday. We see the gentleman that brought this video to Rocket Films, and although we see him in shadow and his voice has been manipulated somewhat, it's almost as though you know you can kind of see the person and you can get the outline of his face and. But I think that his identity and hopefully we'll get more close to it in the future. We're certainly going to be following it up on Strange Universe at some later date. But at this time, I have not been allowed to speak personally with the gentleman. He identifies himself only as Victor, which I don't believe is his real first name.
 
 [00:23:19] Art Bell:  
-Okay, René, why does this gentleman? Why why do you think he felt compelled to not come forward with his, you know, just come on camera and say, okay, here I am, Harry so and so?
+Okay, René, why does this gentleman? Why why do you think he felt compelled to not come forward with his, you know, just come on camera and say, okay, here I am, Harry so-and-so?
 
 [00:23:32] René Barnett:  
 Well, Area 51, as we know, is a top-secret installation, and he knocked the video out of Area 51, and therefore apparently he's broken the law.
