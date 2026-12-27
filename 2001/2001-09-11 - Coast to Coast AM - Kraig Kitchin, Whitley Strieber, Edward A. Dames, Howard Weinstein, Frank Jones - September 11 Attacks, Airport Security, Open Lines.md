@@ -1650,10 +1650,22 @@ Yes, sir. This is William in Houston.
 Yes, William.
 
 [02:14:42] Caller 27 (William):  
-Well, it has been one heck of a day. I'll use that word instead of the other one. Mm-hmm. Hopefully, it is over. I hope. I'm sure everybody else hopes that too.
+Well, it has been one heck of a day. I'll use that word instead of the other one.
+
+[02:14:49] Art Bell:  
+Mm-hmm.
+
+[02:14:51] Caller 27 (William):  
+Hopefully, it is over. I hope. I'm sure everybody else hopes that too.
 
 [02:14:59] Art Bell:  
-Well, how many years now have we all been saying it's coming, knowing that it was going to happen, that there would be a major terrorist incident of some sort, something tragic and awful like this, or biological or chemical or something terrible would happen. We all knew it was coming, just a matter of when.
+Well, how many years now have we all been saying it's coming, knowing that it was going to happen, that there would be a major terrorist incident of some sort, something-
+
+[02:15:10] Caller 27 (William):  
+You mean-
+
+[02:15:10] Art Bell:  
+Tragic and awful like this, or biological or chemical or something terrible would happen. We all knew it was coming, just a matter of when.
 
 [02:15:17] Caller 27 (William):  
 You mean ever since the Halloween Day massacre of Jimmy Carter, where we don't have any intel left on the ground?

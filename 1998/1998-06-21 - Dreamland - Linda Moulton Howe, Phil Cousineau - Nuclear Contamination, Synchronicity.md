@@ -899,10 +899,16 @@ Oh my God! I do remember it. Yes, I was shown that movie. It was horrible.
 It's an hour of car wreck footage.
 
 [01:36:35] Art Bell:  
-That's right.
+That's right. That's right.
 
-[01:36:35] Phil Cousineau:  
-That's right. It's supposed to put the fear of God in you. Yep. So Jim, this friend of mine, Jim, who writes a story in my book Soul Moments, is watching this. And in the middle of one of the car wreck screeches, he hears the name Bob shouted out, and he looks around. At first, he thinks it's part of the soundtrack to the movie, but then he realizes nobody else heard it. And then he hears it again: Bob! It's a shriek. It's a horrible shriek, and this business of the hair on the back of the neck standing up took place for him.
+[01:36:36] Phil Cousineau:  
+It's supposed to put the fear of God in you.
+
+[01:36:38] Art Bell:  
+Yep.
+
+[01:36:39] Phil Cousineau:  
+So Jim, this friend of mine, Jim, who writes a story in my book Soul Moments, is watching this. And in the middle of one of the car wreck screeches, he hears the name Bob shouted out, and he looks around. At first, he thinks it's part of the soundtrack to the movie, but then he realizes nobody else heard it. And then he hears it again: Bob! It's a shriek. It's a horrible shriek, and this business of the hair on the back of the neck standing up took place for him.
 
 [01:37:07] Art Bell:  
 Yeah,

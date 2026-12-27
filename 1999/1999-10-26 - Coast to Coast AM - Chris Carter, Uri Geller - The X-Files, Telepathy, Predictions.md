@@ -778,13 +778,37 @@ Because not only that, I was never arrested, never convicted. I don't even I did
 Yes, I do because it also happened to me. It also happened to me, so I know when they finally cannot get to you in any other way than they get to you with libel and slander.
 
 [01:13:33] Uri Geller:  
-Exactly. And now it's one thing for skeptics not to believe in my power. Fine. That's your opinion. Don't buy my books. Don't watch me on television.
+Exactly. And now it's one thing for skeptics not to believe in my power. Fine.
+
+[01:13:38] Art Bell:  
+That's right.
+
+[01:13:38] Uri Geller:  
+It's your opinion. Don't buy my books.
+
+[01:13:40] Art Bell:  
+That's right.
+
+[01:13:40] Uri Geller:  
+Don't watch me on television.
 
 [01:13:42] Art Bell:  
-Like my show. Hate my show. Exactly. So I don't care.
+Like my show. Hate my show.
+
+[01:13:43] Uri Geller:  
+Exactly. So-
+
+[01:13:44] Art Bell:  
+That's fine. I don't care.
 
 [01:13:44] Uri Geller:  
-So I had to go through a major you know struggle. I had to take people to court. I had to sue. Yep. You know, at the end of the day, the lawyers made the money. You know.
+So I had to go through a major you know struggle. I had to take people to court. I had to sue.
+
+[01:13:50] Art Bell:  
+Yep.
+
+[01:13:51] Uri Geller:  
+You know, at the end of the day, the lawyers made the money. You know.
 
 [01:13:54] Art Bell:  
 I do know.

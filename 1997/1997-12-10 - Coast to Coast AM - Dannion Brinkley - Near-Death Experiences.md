@@ -1707,16 +1707,37 @@ Oh, I will. Could I ask one question of you?
 Oh, I'm sorry. Yes.
 
 [02:19:06] Caller 3 (Marcia):  
-If you had one quick piece of advice to give someone who is just being awakened or quickened, pardon me, Art, to all of the changes and all of the different dimensions around us, what would that one piece of advice be?
+If you had one quick piece of advice to give someone who is just being awakened or quickened, pardon me, Art, to all of the changes and all of the different dimensions around us, what would that one piece of advice be? As far as-
 
-[02:19:25] Dannion Brinkley:  
-As far as listening to yourself, yeah, listening to yourself as you read it and what you feel about it, and as you reinforce it by listening to a lot of different perspectives from Art's to mine to other people, stay true to you. People try to tell me I didn't have a near death experience. We let them drill holes in their head. People trying to tell you that you know, like I tell you, if you want, you make a payment. You got an opinion, and other than that, it's just an opinion. Yep. Make when you feel it and you read it. You find organizations and groups like Art's website, and I hope to soon have one. I'm learning about that stuff where you can come find me and I can talk back and forth. And what you do is stay true to you.
+[02:19:26] Dannion Brinkley:  
+Listening to yourself.
 
-[02:20:12] Caller 3 (Marcia):  
-Yep. I, that really is.
+[02:19:30] Art Bell:  
+Yeah.
 
-[02:20:14] Art Bell:  
-Thank you, ma'am. That's really good advice. Now, almost everybody-no, maybe everybody-they have a voice. They speak to themselves. A lot of times, they don't listen. They don't take their own advice. But if you stop and you-well, yeah, you are. And if you stop and listen to your own advice, you're hardly ever going to go wrong. You're just not going to go wrong.
+[02:19:30] Dannion Brinkley:  
+Listening to yourself as you read it and what you feel about it, and as you reinforce it by listening to a lot of different perspectives from Art's to mine to other people, stay true to you. People try to tell me I didn't have a near death experience. We let them drill holes in their head. People trying to tell you that you know, like I tell you, if you want, you make a payment. You got an opinion, and other than that, it's just an opinion.
+
+[02:19:56] Art Bell:  
+Yep.
+
+[02:19:57] Dannion Brinkley:  
+Make-
+
+[02:19:57] Caller 3 (Marcia):  
+Right.
+
+[02:19:58] Dannion Brinkley:  
+When you feel it and you read it. You find organizations and groups like Art's website, and I hope to soon have one. I'm learning about that stuff where you can come find me and I can talk back and forth. And what you do is stay true to you.
+
+[02:20:12] Art Bell:  
+Yep. I, that really is. Thank you, ma'am. That's really good advice. Now, almost everybody-no, maybe everybody-they have a voice. They speak to themselves. A lot of times, they don't listen. They don't take their own advice. But if you stop-
+
+[02:20:30] Dannion Brinkley:  
+Yeah, I'm good at that.
+
+[02:20:31] Art Bell:  
+And you-well, yeah, you are. And if you stop and listen to your own advice, you're hardly ever going to go wrong. You're just not going to go wrong.
 
 [02:20:40] Dannion Brinkley:  
 Connect to the spiritual side of you. You know, your advice and when you're thinking is one thing, but there's a spiritual side to you, and everybody has it. And just figuring out how we keep that and bring that into focus, because once you com you match those two sides, you're not only listening to yourself from what you've gathered as data, You're supporting yourself by the spiritual perspective on it. I mean, that's how you do it. I know that because I have found through three near-death experiences.
