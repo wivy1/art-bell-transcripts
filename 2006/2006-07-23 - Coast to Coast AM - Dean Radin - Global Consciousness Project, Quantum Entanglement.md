@@ -369,7 +369,7 @@ Okay, so we have about eight years of data so far, and 204 events to date that w
 That was a question I was going to ask. 204 measured events.
 
 [00:55:09] Dean Radin:  
-Right. So the overall odds against chance, as of about last month, was 300,000 to one. So we have pretty good odds against chance that we're not dealing with a chance effect. There really is something going on.
+Right. So the overall odds against chance, as of about last month, was 300,000 to 1. So we have pretty good odds against chance that we're not dealing with a chance effect. There really is something going on.
 
 [00:55:23] Art Bell:  
 Right.
@@ -414,7 +414,7 @@ Do you think again that you're picking up actually people, Dean, or do you think
 It's conceivable that it's coming from anything which is conscious or has consciousness, which includes animals, of course. We would like to be able to test, for example, when we looked at Y2K, we found a big effect, and then we went back and looked at all of the other New Years. Overall, there's the change of New Year in each time zone. You can see an effect. So, if we could figure out when the New Year's New Year's occurs for dolphins, say, or if we found out when whales celebrate something, we'd have a way of testing the difference between humans and animals. But so far, we haven't figured out how to do that.
 
 [00:59:49] Art Bell:  
-That's really the whole thing. Of course, is incredibly remarkable, and I'd really be interested in where you think the research goes from here. In other words, you've pretty well at three hundred thousand to one. It seems like you've nailed down the fact that hey folks, this is not just some accident. This is absolutely real. Where does the research go from here?
+That's really the whole thing. Of course, is incredibly remarkable, and I'd really be interested in where you think the research goes from here. In other words, you've pretty well at 300,000 to 1. It seems like you've nailed down the fact that hey folks, this is not just some accident. This is absolutely real. Where does the research go from here?
 
 [01:00:15] Dean Radin:  
 Well, one thing is to try to figure out the difference in response of the network for different kinds of events. Since we have events ranging from unexpected things like terrorism or earthquakes to planned things, we don't know yet why some events create this effect and others don't.

@@ -758,7 +758,7 @@ That's right.
 Odds are really starting to tip in our favor here, aren't they?
 
 [00:48:12] Dean Radin:  
-Well, the odds have fluctuated over time. At one time, they were over a million to one, and then they bounced down, and now they're bouncing back up again. So, it's we're beginning to learn now that we have so many different events that some of the events produce a measurable effect, and others don't.
+Well, the odds have fluctuated over time. At one time, they were over 1 million to 1, and then they bounced down, and now they're bouncing back up again. So, it's we're beginning to learn now that we have so many different events that some of the events produce a measurable effect, and others don't.
 
 [00:48:32] Art Bell:  
 Is there any pattern to the kind of event that produces a larger reaction?
@@ -1412,7 +1412,7 @@ Yeah. So that suggests that the whales and dolphins don't care, or they don't kn
 Huh. Right. I guess that's the way you end up proving all of this with experiments exactly like that, you begin to break it down. I had never thought of doing that, but you're saying it tracked.
 
 [01:36:54] Dean Radin:  
-It did seem to track. Yeah, it's not a wildly significant difference. The odds against chance are 80 to one, but it's something. You know, it's in the predicted direction, and it would be considered statistically significant. We'll just have to take other events like this, and of course, New Year's is a unique event in that it only has meaning in each time zone. So we haven't really found other events that are easy to test in this way.
+It did seem to track. Yeah, it's not a wildly significant difference. The odds against chance are 80 to 1, but it's something. You know, it's in the predicted direction, and it would be considered statistically significant. We'll just have to take other events like this, and of course, New Year's is a unique event in that it only has meaning in each time zone. So we haven't really found other events that are easy to test in this way.
 
 [01:37:24] Art Bell:  
 Good point, Dean. How's the support at Princeton for the continuation of this whole experiment?
@@ -1766,7 +1766,7 @@ Right, it filtered out the relevant information.
 Well, that's fascinating.
 
 [01:59:35] Dean Radin:  
-So, if you look at these two tests now-the card test and this remote viewing test-the combined odds against chance of seeing such a large drop so close to 9/11 are odds of 1.8 million to one. So, it really does suggest that people's behavior collectively really did change before that event. And there are other dips and valleys, you know, and throughout the database, but nothing as deep as these two points.
+So, if you look at these two tests now-the card test and this remote viewing test-the combined odds against chance of seeing such a large drop so close to 9/11 are odds of 1.8 million to 1. So, it really does suggest that people's behavior collectively really did change before that event. And there are other dips and valleys, you know, and throughout the database, but nothing as deep as these two points.
 
 [02:00:03] Art Bell:  
 Well, a question for you. I was going to ask you if you had run into any apparent savants in this area, and the answer is you obviously have. Now, have you ever considered attempting to contact these individuals and perhaps work with them?

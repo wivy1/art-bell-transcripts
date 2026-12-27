@@ -1298,7 +1298,7 @@ Might be the answer. The answer might be not what we do, Professor. Hold on. We'
 To reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:22:12] Art Bell:  
-Some guy sent me an email the other day that said that he went out just because of the fact that I played this on the show, and he saw a horse named Phaedra in a race, and like it came in at thirty to one, something like that. He won all kinds of money, and he wrote me this wonderful email thanking me. You're very welcome, sir. Well, all right, Doctor Wesselman, welcome back.
+Some guy sent me an email the other day that said that he went out just because of the fact that I played this on the show, and he saw a horse named Phaedra in a race, and like it came in at 30 to 1, something like that. He won all kinds of money, and he wrote me this wonderful email thanking me. You're very welcome, sir. Well, all right, Doctor Wesselman, welcome back.
 
 [01:22:41] Hank Wesselman:  
 Thank you.

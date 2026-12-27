@@ -1572,7 +1572,7 @@ You know, you can't fortune tell with it.
 Yeah.
 
 [02:22:49] Carl Edward Baugh:  
-But I asked him to check Art Bell, and amazingly, he found in the Book of Genesis in relation to some of the work we're doing, encoded your name, Art Bell, at 879 skip sequence, six letters, just all running together in the Hebrew, and the odds that that could be accidentally programmed there is 113.39 million to one. Then I had him check radio and talk and show. All of those came in, broadcaster seven letters, two point four nine billion to one odds, premier, all of those. So you are encoded in the book of Genesis.
+But I asked him to check Art Bell, and amazingly, he found in the Book of Genesis in relation to some of the work we're doing, encoded your name, Art Bell, at 879 skip sequence, six letters, just all running together in the Hebrew, and the odds that that could be accidentally programmed there is 113.39 million to 1. Then I had him check radio and talk and show. All of those came in, broadcaster seven letters, 2.49 billion to 1 odds, premier, all of those. So you are encoded in the book of Genesis.
 
 [02:23:33] Art Bell:  
 All right, I'm going to stop you right there and just ask you another question. I'm not even going to respond to that. Considering that several species are being driven to extinction every day, and assuming that we have lost perhaps millions of species in the past, why are there so many species today? And and and back then, how did Moses squeeze them all on the ark? And if he did get them all on the ark, how did he tend to them during that long period when he had to?

@@ -1181,7 +1181,7 @@ That's right, and in fact, the just to give you a sense of it, 9/11 was event nu
 Wow!
 
 [01:21:49] Dean Radin:  
-So we're downstream quite a bit. One of the things what we've done is we wanted to see well what is the overall evidence at this point that we're getting non-random behavior, and the odds as of a few days ago was somewhere between ten million to one hundred million to one. And the reason why there are two different odds there is because we did attract the attention of some outside physicists because we published an article in Foundations of Physics Letters, which is a mainstream physics journal, and we've had people then go back into the raw data and replicate, re-analyze what we have been doing independently to make sure that we hadn't made a mistake, and they end up with a slightly different result. Like they have ten million to one, whereas our result may be a hundred million to one.
+So we're downstream quite a bit. One of the things what we've done is we wanted to see well what is the overall evidence at this point that we're getting non-random behavior, and the odds as of a few days ago was somewhere between 10 million to 100 million to 1. And the reason why there are two different odds there is because we did attract the attention of some outside physicists because we published an article in Foundations of Physics Letters, which is a mainstream physics journal, and we've had people then go back into the raw data and replicate, re-analyze what we have been doing independently to make sure that we hadn't made a mistake, and they end up with a slightly different result. Like they have 10 million to 1, whereas our result may be 100 million to 1.
 
 So you know, there's a difference there, but they're still far from chance.
 
@@ -1941,7 +1941,7 @@ Well, we've run now, what we're on our fifteenth couple.
 Yes.
 
 [02:08:15] Dean Radin:  
-And the statistics are pretty strong. At this point, it's about one in a thousand odds. Odds of a thousand to one. What we're looking at is by chance.
+And the statistics are pretty strong. At this point, it's about 1 in 1,000 odds. Odds of 1,000 to 1. What we're looking at is by chance.
 
 [02:08:25] Art Bell:  
 It's pretty good. Oh, that's no, that's very good. All right, Dean, hold tight. Dean Radin is my guest. You're going to want to check out his book. I just know it. It's called The Conscious Universe. Amazon.com, of course, and through our website and his website connected to ours. Dean Radin, Ph.D., my guest, and I'm Art Bell. This is Coast to Coast AM.

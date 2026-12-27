@@ -1264,10 +1264,10 @@ After today, Nate was telling us that those when those two boys were killed, it 
 Does East Timor or the Indonesians, should they decide so, do they really have the resources and the capability to come after you?
 
 [02:00:19] Stan Deyo:  
-They've been buying weapons from the United States. We in Australia have been training them in our tactics and our aircraft. United States. We do that too. We train our enemies too. Yeah, oh, it's cleverly done. And they have 200 million people living on a chain of islands, probably the size of three Texas's or something like that. And we're here in Australia with 20 million people. If we really stretch it, maybe eighteen and a half. Yeah, I'll let you say that in a second. But sorry, getting instructions from the boss here. And the army they've got up there outnumbers what we have in manpower, ten to one. It's like remember the Alamo.
+They've been buying weapons from the United States. We in Australia have been training them in our tactics and our aircraft. United States. We do that too. We train our enemies too. Yeah, oh, it's cleverly done. And they have 200 million people living on a chain of islands, probably the size of three Texas's or something like that. And we're here in Australia with 20 million people. If we really stretch it, maybe eighteen and a half. Yeah, I'll let you say that in a second. But sorry, getting instructions from the boss here. And the army they've got up there outnumbers what we have in manpower, 10 to 1. It's like remember the Alamo.
 
 [02:01:03] Art Bell:  
-Ten to one.
+10 to 1.
 
 [02:01:04] Stan Deyo:  
 Yep.

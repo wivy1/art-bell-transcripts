@@ -527,7 +527,7 @@ No, no, no. Forget the money. They're talking technologically, because remember 
 I know we have the technology as well.
 
 [00:27:53] Richard C. Hoagland:  
-Now the other night I made a statement that some people have found issue with. I said that this cut the cost of going there by a factor of a hundred.
+Now the other night I made a statement that some people have found issue with. I said that this cut the cost of going there by a factor of 100.
 
 [00:27:59] Art Bell:  
 Yes.
@@ -539,13 +539,13 @@ People want to know where I pull that number from.
 Where'd you get that number?
 
 [00:28:03] Richard C. Hoagland:  
-Okay. If in a rocket, you know, the payload to mass of the rocket is like ten to one,
+Okay. If in a rocket, you know, the payload to mass of the rocket is like 10 to 1,
 
 [00:28:09] Art Bell:  
 Right?
 
 [00:28:10] Richard C. Hoagland:  
-Or approaching a hundred to one.
+Or approaching 100 to 1.
 
 [00:28:11] Art Bell:  
 I know it's extremely expensive to low orbit per pound. So

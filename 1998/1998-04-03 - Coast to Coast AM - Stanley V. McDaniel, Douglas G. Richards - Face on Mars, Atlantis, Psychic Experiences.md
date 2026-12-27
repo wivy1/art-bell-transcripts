@@ -77,7 +77,7 @@ Boy, it's the figures are rather impressive. We have a Dr. Horace Crater, who's 
 Sure.
 
 [00:08:04] Stanley V. McDaniel:  
-And we've had it pretty well critiqued. And he's running. Well, it's a little hard to interpret in terms of odds. He made one test that was one technique of having computer simulation of the distribution of these features called which we call mounds in the area, and that came out over 200 million to one against random distribution.
+And we've had it pretty well critiqued. And he's running. Well, it's a little hard to interpret in terms of odds. He made one test that was one technique of having computer simulation of the distribution of these features called which we call mounds in the area, and that came out over 200 million to 1 against random distribution.
 
 [00:08:31] Art Bell:  
 My God!

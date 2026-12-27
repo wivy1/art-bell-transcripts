@@ -528,7 +528,7 @@ I did.
 That phenomenon - is it real? I mean, are people able to move things or affect material things with their mind?
 
 [00:52:56] Michael H. Brown:  
-Well, they're certainly - they're certainly able. Yeah, I believe the answer. The short answer is yes, and the long answer, and I won't make it that long, is that I've been in laboratories where they did experiments with what they call random event generators and found out that that people could divert the randomness of these machines against odds of up to, I think it was 10 billion to one against chance. These atomic-type machines, or machines run on thermal noise. So there's a lot of evidence for that.
+Well, they're certainly - they're certainly able. Yeah, I believe the answer. The short answer is yes, and the long answer, and I won't make it that long, is that I've been in laboratories where they did experiments with what they call random event generators and found out that that people could divert the randomness of these machines against odds of up to, I think it was 10 billion to 1 against chance. These atomic-type machines, or machines run on thermal noise. So there's a lot of evidence for that.
 
 But once again, you got to be careful because I used to think of it as just a scientific pursuit, another power of the mind, some kind of electrical dynamic coming from the brain.
 

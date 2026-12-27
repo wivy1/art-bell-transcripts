@@ -640,7 +640,7 @@ The Bible in Hebrew, and which of course is the original language of the Bible, 
 What happened?
 
 [01:11:57] Michael Drosnin:  
-One of them was War and Peace, in fact, and what happened is that in the Bible, the information about all about people and events that happened long after the Bible was written was found together against odds of at least 10 million to one, and in the two control texts, War and Peace, and the other nonbiblical text, nothing that you would expect beyond random chance. In other words, this was exactly the experiment that was performed.
+One of them was War and Peace, in fact, and what happened is that in the Bible, the information about all about people and events that happened long after the Bible was written was found together against odds of at least 10 million to 1, and in the two control texts, War and Peace, and the other nonbiblical text, nothing that you would expect beyond random chance. In other words, this was exactly the experiment that was performed.
 
 [01:12:35] Art Bell:  
 That's incredible! I just

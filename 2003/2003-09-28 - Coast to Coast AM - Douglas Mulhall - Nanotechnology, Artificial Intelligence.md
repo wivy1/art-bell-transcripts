@@ -722,7 +722,7 @@ We're starting to talk about something that is practical now. Why is this import
 Oh, absolutely. Why is it important? My God, if you could take an elevator into geosync orbit, holy mackerel, holy mackerel! That would change everything. To even contemplate something like that is just-it seems like it's totally beyond-and it is beyond anything I understand. But again, so you would have strength, and then what about the weight of such a substance?
 
 [01:10:44] Douglas Mulhall:  
-Well, this stuff is super light to its strength. It's basically a factor of thirty to one to steel, for example.
+Well, this stuff is super light to its strength. It's basically a factor of 30 to 1 to steel, for example.
 
 [01:10:50] Art Bell:  
 Wow!

@@ -455,7 +455,7 @@ All right, I'd like to hear what that is, and I'm sure everybody would. In other
 Let me mention first one of the lines of evidence that I mentioned myself as a possible test, but others did the work on. And then I'll tell you the one where I did the work. Okay. One of the tests was bilateral symmetry. We originally saw only half of the face, one eye socket, the bridge of the nose, part of the mouth, and the headrest on one side. And with that view only, we were able to make a simple prediction: the other invisible side that was in shadow would, if this were by chance, a feature that happened to resemble half a human face, the other side would be random desert sand or piles of rubble or rock or meteor craters or whatever, but it would not be a mirror image face, right? But now we have computer enhanced enhancements of images taken at a higher sun angle, and we can see detail in that shadowed side, and even the skeptics like Mike Malin agree that it bears a passable resemblance to a symmetric human face.
 
 [01:12:49] Art Bell:  
-Nevertheless, in an interview with Linda Moulton Howe recently, he suggested the odds of it being not a natural object would be in the order of about 55 million to one.
+Nevertheless, in an interview with Linda Moulton Howe recently, he suggested the odds of it being not a natural object would be in the order of about 55 million to 1.
 
 [01:12:59] Tom Van Flandern:  
 Yes, a fallacy that I've commented on myself many times, most recently in a colloquium to NASA at Goddard Space Flight Center. There's a very big difference between long odds against something and something where the odds are unknown. In this case, we do don't have enough information to even begin to estimate odds because we don't know the probability that the galaxy is inhabited, that the that all the terrestrial planets have already been explored by other beings in the past. For all we know, all of the galaxy has already been explored, and the probability of finding artifacts on any one of them is nearly 100%.
@@ -557,7 +557,7 @@ Uh-huh. With that evidence independently gathered and the new photographic evide
 Well, the combined odds of all these tests being passed are rather overwhelming. Four of the tests, four of the eight tests I mentioned, stand on their own two feet as statistically significant all by themselves without the help of their of the others. So even just the location and orientation tests alone by themselves have enough statistical significance to say we ought to be paying attention to the likelihood that an object as interesting as the face was built right on the equator or appears right on the equator. That's unlikely to happen by chance. But when you look at something like bilateral symmetry, the chances of that happening-remember the shadowed side resembling a mere human face-yes, by rights we should be looking at desert sand rubble and not a symmetric human face. The odds against that are almost incalculably large.
 
 [01:25:53] Art Bell:  
-Fifty million to one.
+50 million to 1.
 
 [01:25:56] Tom Van Flandern:  
 Perhaps so.

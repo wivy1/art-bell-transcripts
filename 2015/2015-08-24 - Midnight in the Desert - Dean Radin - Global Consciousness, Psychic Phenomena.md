@@ -24,7 +24,7 @@ Thanks, Art. It's a pleasure to be on your show.
 Good to have you. Reading just real quickly from something up on the Consciousness Project site. It says our purpose is to examine subtle correlations that may reflect the presence and activity of consciousness in the world. We predict structure in what should be random data associated with major global events. When millions of us share intentions and emotions, the GCP or EGG network data show meaningful departures from expectation. The experimental bottom line has a billion to one odds against chance. That is a powerful finding based in solid science, and that paragraph seems to me itself very, very powerful. Do you still agree with that notion?
 
 [00:09:45] Dean Radin:  
-Sure. Yeah. The difference now is that the overall effect is actually about three trillion to one.
+Sure. Yeah. The difference now is that the overall effect is actually about 3 trillion to 1.
 
 [00:09:52] Art Bell:  
 Oh my God. Really?
@@ -87,7 +87,7 @@ Okay.
 So this is actually not different than making a measurement of almost anything.
 
 [00:15:08] Art Bell:  
-Well, you mentioned that the numbers have changed, and it's no longer a billion to one; it's way higher.
+Well, you mentioned that the numbers have changed, and it's no longer 1 billion to 1; it's way higher.
 
 [00:15:15] Dean Radin:  
 Right.
@@ -120,7 +120,7 @@ But we are actually doing an experiment now where we're changing the nature of t
 Really, really, really, really. How? How so?
 
 [00:18:09] Dean Radin:  
-So we this is about five years ago. We were thinking of at that time the odds against chance for the Global Consciousness Project was around a billion to one, and so we simply said, okay, let's just assume this is a real effect.
+So we this is about five years ago. We were thinking of at that time the odds against chance for the Global Consciousness Project was around 1 billion to 1, and so we simply said, okay, let's just assume this is a real effect.
 
 [00:18:22] Art Bell:  
 Sure.
