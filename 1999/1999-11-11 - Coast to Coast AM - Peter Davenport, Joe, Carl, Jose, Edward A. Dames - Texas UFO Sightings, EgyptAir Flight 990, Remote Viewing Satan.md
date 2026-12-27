@@ -861,16 +861,22 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Good morning. We're talking about something that happened over Texas on the 26th of October at about zero two thirty eight hours, two thirty eight in the morning, I presume local time. About 38,000 feet or so. We've got two crew members from separate major airline crews. We're not going to identify the airlines. One was a Boeing seven thirty seven eight hundred, brand new, and the other an Airbus A three twenty. And once again, along with Peter Davenport, gentlemen, you're back on the air again. So, Captain Carl, you said that it was very much like a refueling operation, but I guess without a transponder operating, without the air traffic controller being aware of it occurring in the area, it seems unlikely that's what it was. Or if it was, then it was irresponsible. Is that fair?
 
 [01:00:24] Captain Carl:  
-Well, I'm not so sure it was irresponsible. I mean, you know, the military does conduct black operations, but the inconsistency there is if they're conducting a black operation, I'm not sure if there's any obligation to report that to air traffic control, especially at that time of night, if they're at sufficiently high altitude. But. wouldn't happen
+Well, I'm not so sure it was irresponsible. I mean, you know, the military does conduct black operations, but-
+
+[01:00:30] Art Bell:  
+Right.
+
+[01:00:30] Captain Carl:  
+The inconsistency there is if they're conducting a black operation, I'm not sure if there's any obligation to report that to air traffic control, especially at that time of night, if they're at sufficiently high altitude. But-
 
 [01:00:46] Jose:  
-Over Dallas.
+It wouldn't happen over Dallas.
 
 [01:00:47] Captain Carl:  
-It wouldn't happen over Dallas, Texas, right? It would be over the Adriatic, you know, to deal with the Bosnian operation or something like that. You know, we would refuel out there and and and turn things off. But well,
+It wouldn't happen over Dallas, Texas, right? It would be over the Adriatic, you know, to deal with the Bosnian operation or something like that. You know, we would refuel out there and turn things off. But-
 
 [01:01:00] Art Bell:  
-Irresponsible, I guess, is a strong word. But in very busy airspace up at the altitude where you guys fly, it it is sort of it is sort of irresponsible, it seems to me. So as you point out, they'd probably be somewhere else. You seemed very anxious to have this reported. We talked to Joe, the air traffic controller, and he said you seemed very anxious to have this reported to somebody.
+Well, irresponsible, I guess, is a strong word. But in very busy airspace up at the altitude where you guys fly, it is sort of-it is sort of irresponsible, it seems to me. So as you point out, they'd probably be somewhere else. You seemed very anxious to have this reported. We talked to Joe, the air traffic controller, and he said you seemed very anxious to have this reported to somebody.
 
 [01:01:26] Captain Carl:  
 Well, Joe and I were talking about this while while you were on break, and I was interested in what we saw at first, and then I was I became very interested when I learned from ATC that they had nothing on radar, and the lights I saw were bright enough that if they were in fact tanker aircraft or transport category aircraft, they definitely would have been within 10 miles of us, and if that were the case, then they would have been, if not talking to the same controller I was talking to, they would have been talking to the guy in the next sector, and if my memory serves, neither the guy that we talked to or the guy in the next sector, which he checked with on the landline, had anything out there at all. And I seem to recall-I'm not sure if this is true or not-but I seem to recall that they checked the sector beyond that, even in that direction, and no one had anything on radar

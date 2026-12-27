@@ -1322,13 +1322,13 @@ But we're not.
 We're not.
 
 [01:52:47] Art Bell:  
-We're not doing any any of that really. I've heard the president give some lip service to hydrogen, wind, and solar are almost unmentionable words at the White House.
+We're not doing any, any of that really. I've heard the president give some lip service to hydrogen. Wind and solar are almost unmentionable words at the White House.
 
 [01:52:56] Jim Motavalli:  
-Exactly. President Bush has talked a lot about hydrogen and mentioned it in his State of the Union address, and he sees us switching to a hydrogen based energy economy. I think one of the problems is he's talking about using coal technology and also nuclear technology to generate hydrogen. hydrogen. That's right.
+Exactly. President Bush has talked a lot about hydrogen and mentioned it in his State of the Union address, and he sees us switching to a hydrogen based energy economy. I think one of the problems is he's talking about using coal technology and also nuclear technology to generate hydrogen.
 
-[01:53:16] Art Bell:  
-Yes.
+[01:53:15] Art Bell:  
+That's right. Yes.
 
 [01:53:17] Jim Motavalli:  
 I'm less than sanguine about that.

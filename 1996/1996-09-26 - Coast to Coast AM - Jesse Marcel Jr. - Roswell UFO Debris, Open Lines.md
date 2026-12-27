@@ -3213,28 +3213,39 @@ Good morning to you.
 A couple of things. Number one, the fellow that killed the little girl, I think he should not. I think he they shouldn't put him to death right away. I think they should make him suffer for a while.
 
 [02:45:21] Art Bell:  
-Well, if waiting 10 years constitutes suffering, that's about the period of time it'll take to do appeals process.
+Well, if waiting 10 years constitutes suffering, that's about the period of time it'll take-
+
+[02:45:26] Caller 32:  
+Yeah.
+
+[02:45:26] Art Bell:  
+For the appeals process.
 
 [02:45:27] Caller 32:  
 You're probably right. You're probably right.
 
-[02:45:28] Caller 32:  
-The other thing is, I have a big dish, and I was doing some surfing yesterday, and you know how they'll show shows early on network feeds. and wild
+The other thing is, I have a big dish, and I was doing some surfing yesterday, and you know how they'll show shows early on network feeds?
 
-[02:45:46] Art Bell:  
-Feeds are called
+[02:45:45] Art Bell:  
+Yeah.
+
+[02:45:45] Caller 32:  
+And there-
+
+[02:45:45] Art Bell:  
+Wild feeds, they're called.
 
 [02:45:46] Caller 32:  
 Right. And there was a show that I watched yesterday afternoon that was kind of interesting. And I wish I could remember the fellow's name that they were doing the show on. On English fellow that is studying, you know, like the underground, oh, caverns and or the you know all the tunnels and stuff underneath the pyramids.
 
 [02:46:12] Art Bell:  
-Yes,
+Yes.
 
 [02:46:13] Caller 32:  
-And different things like that. Of course, he goes to
+And different things like that. Of course, he goes to South America.
 
 [02:46:14] Art Bell:  
-Solve. Was not Graham Hancock, was it?
+Was not Graham Hancock, was it?
 
 [02:46:18] Caller 32:  
 No, no, it was another.
@@ -3249,7 +3260,7 @@ Another name I hadn't heard of before. But the fellow that's doing the show, do 
 I don't watch it, but I know who you're talking about.
 
 [02:46:42] Caller 32:  
-Okay, he saw this guy sounded like him, you know. So that's why I'm thinking it was it was him it was he that was the moderator of the show.
+Okay, this guy sounded like him, you know. So that's why I'm thinking it was it was him it was he that was the moderator of the show.
 
 [02:46:51] Art Bell:  
 I see.
