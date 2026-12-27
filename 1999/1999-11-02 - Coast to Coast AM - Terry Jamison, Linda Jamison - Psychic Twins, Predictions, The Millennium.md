@@ -3028,19 +3028,25 @@ Well, that's some accent you have there, Connie. Not typical Vancouver. Where ar
 From Holland.
 
 [02:39:01] Art Bell:  
-From where? The Netherlands. The Netherlands. Okay. Yeah.
+From where?
+
+[02:39:02] Caller 38 (Connie):  
+Or the Netherlands.
+
+[02:39:02] Art Bell:  
+Oh, Holland. The Netherlands. Okay.
 
 [02:39:05] Caller 38 (Connie):  
-I want to ask. Did I hear those twins right? Did they say something about October? You going off the air or something?
+Yeah. I want to ask. Did I hear those twins right? Did they say something about October? You going off the air or something?
 
 [02:39:16] Art Bell:  
-No,
+No, that was a-
 
 [02:39:16] Caller 38 (Connie):  
-That was no,
+I'm not sure.
 
 [02:39:17] Art Bell:  
-No, dear. That was a caller.
+No, no, dear. That was a caller.
 
 [02:39:20] Caller 38 (Connie):  
 Oh.

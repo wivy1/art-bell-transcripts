@@ -2457,7 +2457,13 @@ I'm here in New Orleans.
 New Orleans. All right.
 
 [03:06:09] Caller 8 (Al):  
-My name is Al. Al. How you doing, Helen?
+My name is Al.
+
+[03:06:10] Ellen Crystall:  
+Al.
+
+[03:06:11] Caller 8 (Al):  
+How you doing, Helen?
 
 [03:06:12] Ellen Crystall:  
 Okay. Ellen.
@@ -2466,7 +2472,16 @@ Okay. Ellen.
 Ellen.
 
 [03:06:14] Caller 8 (Al):  
-Ellen. I'm sorry. Excuse me. Excuse me. All right. I have a question to ask Ellen that that may relate her alien to the Starchild.
+Ellen. I'm sorry. Excuse me. Excuse me.
+
+[03:06:16] Art Bell:  
+All right.
+
+[03:06:16] Ellen Crystall:  
+Okay.
+
+[03:06:17] Caller 8 (Al):  
+I have a question to ask Ellen that that may relate her alien to the Starchild.
 
 [03:06:21] Art Bell:  
 Okay.

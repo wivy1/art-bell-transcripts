@@ -248,7 +248,25 @@ I know. I said who would you stand by?
 Well, I'd stand by the evidence that NBC has brought forward that two days prior to 9/11 at the White House, existed a war strategy to invade specifically Afghanistan, with a prerequisite strategy of blaming Bin Laden for a crime but providing no evidence.
 
 [00:33:55] Art Bell:  
-So, in addition to that, okay, sir, then who? Wait a minute, hold on. Listen, I will hang up on you. Warning one. Okay. If you don't have a conversation with me, okay. Who do you think blew up the buildings?
+So, what-
+
+[00:33:55] Caller 5:  
+In addition to that, Art-
+
+[00:33:56] Art Bell:  
+Then, okay, sir, then who? Wait a minute, hold on. Listen, I will hang up on you. Warning one.
+
+[00:34:01] Caller 5:  
+Okay.
+
+[00:34:01] Art Bell:  
+If you don't have a conversation with me-
+
+[00:34:03] Caller 5:  
+Okay.
+
+[00:34:04] Art Bell:  
+Who do you think blew up the buildings?
 
 [00:34:07] Caller 5:  
 Well, we have to go by what the FBI has provided.
@@ -257,10 +275,22 @@ Well, we have to go by what the FBI has provided.
 No, no, no. You just said we don't have to go by that. So, who do you think blew up the buildings?
 
 [00:34:16] Caller 5:  
-Well, it was caused by the planes that smashed into the mark. But I'm saying the FBI realized.
+Well, it was caused by the planes that smashed into them, Art. But I'm saying the FBI realized-
 
 [00:34:21] Art Bell:  
-Oh, come on. Well, here's the FBI. I said who is behind blowing up those buildings? In your opinion?
+Duh! Oh, come on.
+
+[00:34:22] Caller 5:  
+Well, here's what the FBI-
+
+[00:34:22] Art Bell:  
+Duh!
+
+[00:34:23] Caller 5:  
+You don't want to accept it.
+
+[00:34:23] Art Bell:  
+I said who is behind blowing up those buildings? In your opinion?
 
 [00:34:28] Caller 5:  
 Well, I follow. I follow what the FBI has informed me on.

@@ -1981,13 +1981,19 @@ All right, wildcard line. You're on the air with Dr. Levison. Hello.
 Yes, I wanted to mention to the doctor that I found a really interesting website at Penn State University by a physicist named Jerry Smith. He had several designs for an antimatter rocket to Mars that would launch in 2005, take 45 days to get there, have 30 days on the surface, and take 45 days to get back.
 
 [02:39:14] Art Bell:  
-Where are you calling from, sir?
+Mm-hmm. Where are you calling from, sir?
 
 [02:39:16] Caller 16 (Tony):  
-I'm Tony. I'm calling from Seattle. Seattle. The question I have is why do they think these small creatures that are 100 times smaller than microbes on Earth? Why do they think they're first of all? Why do they think this comet or this asteroid is from Mars? And I've heard they
+I'm Tony. I'm calling from Seattle.
+
+[02:39:18] Art Bell:  
+Seattle.
+
+[02:39:18] Caller 16 (Tony):  
+The question I have is why do they think these small creatures that are 100 times smaller than microbes on Earth? Why do they think they're first of all? Why do they think this comet or this asteroid is from Mars? And I've heard they-
 
 [02:39:41] Art Bell:  
-Meteorite
+Meteorite, and-
 
 [02:39:42] Caller 16 (Tony):  
 And why this meteorite is from Mars. I've heard they've got it down to two specific sites from Mars. Also, it's there's only a couple of places on Mars that it could have possibly come from.

@@ -982,10 +982,28 @@ Oh, you're kidding me.
 I don't kid, sir. Where are you?
 
 [01:12:43] Caller 2 (Mark):  
-Oh Lord, have mercy. Well, yes, that's okay. All right, all right, all right, all right. Where are you? Mark in Napa, your old buddy from a little while ago before you took a little
+Oh Lord, have mercy.
+
+[01:12:45] Art Bell:  
+Well, yes, that's-
+
+[01:12:47] Caller 2 (Mark):  
+Okay. All right, Art, all right, all right, all right.
+
+[01:12:50] Art Bell:  
+Where are you?
+
+[01:12:51] Caller 2 (Mark):  
+Mark in Napa, your old buddy from a little while ago before you took a little-
 
 [01:12:58] Art Bell:  
-Yes, Mark. I'm off. What's on your mind?
+Yes, Mark.
+
+[01:12:58] Caller 2 (Mark):  
+Time off.
+
+[01:12:59] Art Bell:  
+What's on your mind?
 
 [01:13:01] Caller 2 (Mark):  
 Well, I think KNYE at 11:15 a.m. ought to play Apache by you know the one, the only, and the original. You know who I'm talking about?

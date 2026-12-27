@@ -921,13 +921,31 @@ To be able to interact this way. So the way I see God and God's creations person
 Okay, well, it sounds to me as though you presented an unusual challenge to them, and I think that's why they kept bringing you back. That, and perhaps they found you uniquely qualified to carry the message they wanted carried.
 
 [02:16:27] Jim Sparks:  
-Apparently, and another reason. I seem to be comfortable with this, even though, and interestingly enough, you couldn't have picked the guy, particularly in the beginning, that could absolutely not have any interest in this and alien phenomena or expressing it through the media or anything of that nature, and whatever motivated them to go to someone like me, I'm not sure, but that's one aspect of it, which is I do know that they do track and they do trace genetic family lines from the beginning, and that was shown to me more than once, and so it could be I know they followed my family line all the way back to when we were these monkey-like creatures.
+Apparently, and another reason. I seem to be comfortable with this, even though, and interestingly enough, you couldn't have picked the guy, particularly in the beginning, that could absolutely not have any interest in this and alien phenomena or expressing it through the media or anything of that nature, and whatever motivated them to go to someone like me, I'm not sure, but that's one aspect of it, which is I do know that they do track and they do trace genetic family lines-
+
+[02:17:00] Art Bell:  
+Mm-hmm.
+
+[02:17:00] Jim Sparks:  
+From the beginning, and that was shown to me more than once, and so it could be I know they followed my family line all the way back to when we were these monkey-like creatures.
 
 [02:17:14] Art Bell:  
-Did you ever get the feeling, Jim, that they are tracking us because they created us, or conversely, was that a yes?
+Did you ever get the feeling, Jim, that they are tracking us because they created us, or-
+
+[02:17:23] Jim Sparks:  
+Yes.
+
+[02:17:24] Art Bell:  
+Or converse- Was that a yes?
 
 [02:17:27] Jim Sparks:  
-Yes, yes. I was not sure if I shared that experience with you on the last show regarding the different scenes where we kept going back in time. Did I?
+Yes, yes.
+
+[02:17:31] Art Bell:  
+Okay.
+
+[02:17:31] Jim Sparks:  
+I was not sure if I shared that experience with you on the last show regarding the different scenes where we kept going back in time. Did I?
 
 [02:17:41] Art Bell:  
 Not that I recall. No.

@@ -1696,7 +1696,13 @@ They are great. Believe me, I'm we're eating them. Thank you very much, and take
 Hi there, Art.
 
 [02:53:42] Art Bell:  
-Yes, sir. How you doing? Fine.
+Yes, sir.
+
+[02:53:43] Caller 5:  
+How you doing?
+
+[02:53:43] Art Bell:  
+Fine.
 
 [02:53:44] Caller 5:  
 I wanted to discuss. I missed part of your show today, but it had to do with DNA on getting rid of cancers and all that kind of stuff. What did he say about all that stuff?

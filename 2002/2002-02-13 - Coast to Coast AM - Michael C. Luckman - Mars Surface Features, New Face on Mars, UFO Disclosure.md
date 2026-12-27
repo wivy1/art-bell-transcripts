@@ -2009,10 +2009,16 @@ Hi.
 Hey, had a really good question for you. I think it's really good. You have you read the book Dune?
 
 [02:17:01] Art Bell:  
-Who was that? Dune. Dune. Dune.
+Who was the question-
+
+[02:17:01] Michael C. Luckman:  
+Was that Dune?
+
+[02:17:02] Art Bell:  
+Dune. D-U-N-E, Dune.
 
 [02:17:03] Michael C. Luckman:  
-Well, I haven't read it myself. Have you read what the movie was based on?
+Yeah, well, I haven't read it myself. Have you read what the movie was based on?
 
 [02:17:07] Art Bell:  
 Yeah, I've read it. Caller, what's the point?
