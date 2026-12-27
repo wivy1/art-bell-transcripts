@@ -2281,7 +2281,7 @@ I mean, you called me up, and you were just a wreck.
 Yeah, I was. Any negative, fearful emotion, I had it there. I mean, I was shaking. I was sweating. I was my body was doing things that I couldn't explain. It was I was a wreck.
 
 [01:25:23] Art Bell:  
-What do you think about the idea of you're not even going out, but sending the media out?
+What do you think about the idea of your not even going out, but sending the media out?
 
 [01:25:30] Mel Waters:  
 You know, I could do that as in terms of you know saying I think there's something interesting going on over there and you know send them out there and what I assume that'll happen is if they did go, if they thought it was a valid story they'll say look we're conducting military exercises on this land here and there's nothing for you to see you know and I think that'll be it again this guy was real clear to me he said look I asked him I said look I suppose you don't want me to talk to anybody about this and he said hey no one's going to believe anyway you know you could tell them anything you want you know, why are they going to believe you

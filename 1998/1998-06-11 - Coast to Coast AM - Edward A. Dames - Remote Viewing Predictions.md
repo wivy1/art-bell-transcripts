@@ -698,7 +698,7 @@ I knew that it did. We were placing ourselves in that position, as remote viewer
 When did you nail it down?
 
 [02:41:25] Edward A. Dames:  
-I think about 11 months ago. We finally pulled it all together by looking at the source of this event. By concentrating only on the source rather than the affects. At first we thought we were dealing with a neutron star burst somewhere in another part of the galaxy. Then, with more work, we realized that it was our own star, the Sun.
+I think about 11 months ago. We finally pulled it all together by looking at the source of this event. By concentrating only on the source rather than the effects. At first we thought we were dealing with a neutron star burst somewhere in another part of the galaxy. Then, with more work, we realized that it was our own star, the Sun.
 
 [02:42:04] Art Bell:  
 There are many, many, many people who think the dinosaurs were wiped out by something like that. The Israelis have that theory that it was not the KT Event but an event from the Sun.

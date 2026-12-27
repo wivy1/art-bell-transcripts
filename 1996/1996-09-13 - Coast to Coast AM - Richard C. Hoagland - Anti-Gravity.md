@@ -1244,7 +1244,7 @@ Well, okay, then tell me how to get in contact.
 It's like drinking from a fire hose. If you want to reach me. Use paper. Use a fax machine, or call me. The electronic mechanism is something I don't do. We do that publicly on the Web. There's a discussion going on in the conference. But private e-mail is really, really, really private. Otherwise, I would never get anything done.
 
 [02:46:34] Caller 10 (Travis Taylor):  
-Well, you know you're Web address, the physics part is constantly under construction.
+Well, you know your Web address, the physics part is constantly under construction.
 
 [02:46:39] Richard C. Hoagland:  
 Not any more.
