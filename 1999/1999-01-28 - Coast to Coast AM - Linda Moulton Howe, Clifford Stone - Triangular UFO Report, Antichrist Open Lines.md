@@ -318,7 +318,7 @@ All good questions, Linda. We're going to be doing a show together Monday, so we
 Okay.
 
 [00:35:49] Art Bell:  
-The Associated Press headline is: Dying blackbirds rain down on North Louisiana town, Mer Rouge. Thousands of blackbirds are dying in North Louisiana. Nobody seems to know why. For the past several weeks, Wanda and Daniel Hudson of Morehouse Parish enjoyed watching tens of thousands of blackbirds flying over their house toward Mer Rouge each morning. Each afternoon, they watched them fly back. Then Monday, the blackbirds began dropping from the sky into yards and ditches where they staggered, faltered. Many making their way out to Louisiana 425. The dead and dying birds have been littering their yard and a five-mile stretch of nearby homes and highways ever since.
+The Associated Press headline is: "Dying blackbirds rain down on North Louisiana town," Mer Rouge. Thousands of blackbirds are dying in North Louisiana. Nobody seems to know why. For the past several weeks, Wanda and Daniel Hudson of Morehouse Parish enjoyed watching tens of thousands of blackbirds flying over their house toward Mer Rouge each morning. Each afternoon, they watched them fly back. Then Monday, the blackbirds began dropping from the sky into yards and ditches where they staggered, faltered. Many making their way out to Louisiana 425. The dead and dying birds have been littering their yard and a five-mile stretch of nearby homes and highways ever since.
 
 [00:36:35] Linda Moulton Howe:  
 Good heavens! 5 miles of birds dropping?

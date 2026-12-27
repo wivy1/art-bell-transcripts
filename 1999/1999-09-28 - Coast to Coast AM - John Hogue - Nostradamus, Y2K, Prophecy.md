@@ -2131,7 +2131,7 @@ Morning, Art. Hi. I don't have a question for John per se. You're off the air he
 Oh, those things happen. They have morning shows there, you know. Yeah,
 
 [03:13:58] Caller 17:  
-but I got up. I got the paper, and a big headline says state keeps Y2K report secret.
+but I got up. I got the paper, and a big headline says, "State keeps Y2K report secret."
 
 [03:14:04] Art Bell:  
 Oh, really?

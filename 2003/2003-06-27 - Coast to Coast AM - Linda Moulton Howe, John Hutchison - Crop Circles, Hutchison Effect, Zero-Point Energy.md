@@ -1828,7 +1828,7 @@ I know I have an article here about the government raid.
 Yeah.
 
 [01:57:23] Art Bell:  
-Let's see, headline: John Hutchison raided at gunpoint by Canadian police. I have that whole story here. That occurred in March of 2000, right?
+Let's see, headline: "John Hutchison raided at gunpoint by Canadian police." I have that whole story here. That occurred in March of 2000, right?
 
 [01:57:31] John Hutchison:  
 2000. Okay, about that. I then had some antique weapons here.

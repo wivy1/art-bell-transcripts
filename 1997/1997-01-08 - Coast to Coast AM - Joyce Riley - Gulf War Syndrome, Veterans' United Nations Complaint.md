@@ -879,7 +879,7 @@ That was October 21st, 1994.
 Okay.
 
 [01:37:05] Caller 8 (Gary):  
-Front page. And I quote: They were exposed to a variety of potentially toxic chemicals, such as fumes and smoke from oil well fires, diesel fumes, toxic paints, pesticides, and depleted uranium used in munitions and armor.
+Front page. And I quote: "They were exposed to a variety of potentially toxic chemicals, such as fumes and smoke from oil well fires, diesel fumes, toxic paints, pesticides, and depleted uranium used in munitions and armor."
 
 [01:37:24] Art Bell:  
 Okay. I'm glad you said that. Depleted depleted uranium, indeed, in a mist form or a dust form, might be dangerous. But those are not you said nuclear shells. Well, not that that would imply a nuclear tip or a nuclear detonation. This is

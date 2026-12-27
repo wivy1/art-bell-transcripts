@@ -3458,7 +3458,7 @@ Well,
 I mean, you there, you know, they may be, they may have an 818CS up there and be recording this, and you may have to answer for that.
 
 [03:17:45] Caller 43:  
-Well, if he lives in me, which the Scripture says, Christ in you, the hope of glory. Paul said, "I live, yet not I, Christ in me."
+Well, if he lives in me, which the Scripture says, "Christ in you, the hope of glory." Paul said, "I live, yet not I, Christ in me."
 
 [03:17:56] Art Bell:  
 Yes.

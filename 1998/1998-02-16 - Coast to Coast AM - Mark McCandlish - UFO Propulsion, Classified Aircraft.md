@@ -572,7 +572,7 @@ Good Lord!
 Now the same thing is true of the Earth. I mean, you have all kinds of crystalline structures in the crust of the Earth, quartz and other kinds of crystals, which of course produce piezoelectric or piezoelectric pulses that come out during earthquakes. It's one of the reasons for the so-called earthquake lights. When you have this tremendous crushing and grinding pressure of quartz and other types of crystalline structures in the surface of the Earth grinding against under one another under extreme pressure, you actually get electricity that comes right out of the ground, and sometimes we'll even have the. In fact, there's some research now that some of the UFO sightings associated with earthquakes are actually a manifestation of this. It's almost like a ball lightning.
 
 [01:12:20] Art Bell:  
-All right, I want to move on very quickly to something that I think is very exciting. Talking about anti gravity in your bio, last line it says, last paragraph says, Mister McCandlish believes that he has assembled enough technical data regarding the construction of a working anti gravity propulsion system that he plans to build one in the near future. You're going to build one, Mark.
+All right, I want to move on very quickly to something that I think is very exciting. Talking about anti gravity in your bio, last line it says, last paragraph says, "Mister McCandlish believes that he has assembled enough technical data regarding the construction of a working anti gravity propulsion system that he plans to build one in the near future." You're going to build one, Mark.
 
 [01:12:46] Mark McCandlish:  
 That's the plan.

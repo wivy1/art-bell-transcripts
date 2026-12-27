@@ -1951,7 +1951,7 @@ And I don't know what it is WOAI does it for you know good morning somebody or a
 Yeah, I'm just I I just got a little paranoid. I like your show. I've been listening to you now for a couple years, and I'd hate to. I don't know what I'd do without you on at late night.
 
 [01:59:26] Art Bell:  
-Thank you. Well, as the bumper sticker says, stuff happens. Thanks for the call, sir.
+Thank you. Well, as the bumper sticker says, "Stuff happens." Thanks for the call, sir.
 
 [01:59:32] Caller 25 (John):  
 All right, bye bye.
