@@ -644,24 +644,78 @@ You've never been out of the country.
 None of those countries. No.
 
 [01:00:10] Caller 1:  
-Okay. Okay. So my point is this: no matter where you live or no matter where you run, you still have ideologies that influence us. You've been influenced by the Western mentality and the Western ideology to make you hold these views. And I tell
+Okay. Okay. So my point is this: no matter where you live or no matter where you run, you still have ideologies that influence us. You've been influenced by the Western mentality and the Western ideology to make you hold these views.
 
 [01:00:27] Emmanuel McLittle:  
-You, and I tell you that there is a greater and a stronger influence in me that comes from what I believe to be my individual design.
+And I tell you-
+
+[01:00:27] Caller 1:  
+And so, even though-
+
+[01:00:28] Emmanuel McLittle:  
+And I tell you that there is a greater and a stronger influence in me that comes from what I believe to be my individual design.
 
 [01:00:36] Caller 1:  
 Okay.
 
-But even though you're individual, you cannot function properly as an individual because human beings are community oriented. That's right. We need each other. If a flood were to inflict you, you would eventually have to have another human being, whether they're white, black, brown, purple. It doesn't matter. So what I'm saying is, if you believe in one Creator who created us all, you have to believe that human beings are also one. Even though the differences there, you say that you enjoy these differences and they're needed, but they're also one. They all have a heart. They all have a soul. They all need bread, water. They all use the bathroom. This is what joins human beings, the universality that I found in Islam. You go, you look at the Hajj in Mecca each year. You'll find every human being represented there with the same aspirations, the worship of one God, and they're all brothers. Yeah. This is why Islam breaks down this barrier. I know Muslims who are married to Caucasian Muslim women, I know Muslims who are across the spectrum. No matter where you go in the world, you'll find Islam there.
+But even though you're individual, you cannot function properly as an individual because human beings are community oriented.
+
+[01:00:43] Emmanuel McLittle:  
+That's right.
+
+[01:00:44] Caller 1:  
+We need each other. If a flood were to inflict you, you would eventually have to have another human being, whether they're white, black, brown, purple.
+
+[01:00:51] Emmanuel McLittle:  
+Yes.
+
+[01:00:51] Caller 1:  
+It doesn't matter. So what I'm saying is, if you believe in one Creator who created us all,
+
+[01:00:56] Emmanuel McLittle:  
+Yes.
+
+[01:00:56] Caller 1:  
+You have to believe that human beings are also one. Even though the differences there, you say that you enjoy these differences and they're needed, but they're also one. They all have a heart. They all have a soul. They all need bread, water. They all use the bathroom. This is what joins human beings, the universality that I found in Islam. You go, you look at the Hajj in Mecca each year. You'll find every human being represented there with the same aspirations, the worship of one God, and they're all brothers.
+
+[01:01:25] Emmanuel McLittle:  
+Yeah.
+
+[01:01:25] Caller 1:  
+This is why Islam breaks down this barrier. I know Muslims who are married to Caucasian Muslim women, I know Muslims who are across the spectrum. No matter where you go in the world, you'll find Islam there.
 
 [01:01:36] Art Bell:  
-Yeah, let me let me hold on. Let me jump in just one second. Doesn't spirituality, as both of you have discussed it, if it is pure, why does it not simply transcend any skin color differences?
+Yeah, let me jump-
+
+[01:01:37] Emmanuel McLittle:  
+Farrakhan is not-
+
+[01:01:37] Art Bell:  
+Let me hold on. Let me jump in just one second. Doesn't spirituality, as both of you have discussed it,
+
+[01:01:44] Emmanuel McLittle:  
+That's where we dif-
+
+[01:01:44] Art Bell:  
+If it is pure, why does it not simply transcend any skin color differences?
 
 [01:01:49] Caller 1:  
-Because of what God instructs us. He says when He created man, He said He created man in the best of molds, and that when He created this man, that the devil was present, and the devil said that I see in this human being there is very little self control. So the devil inspires us to create differences among ourselves. I am from better lineage than you. I am better than you because of my race, and this is what we, human beings don't have the ability to govern themselves. We don't. This is why God sent prophets to teach them our universal message because ultimately the final goal is to die and meet God. A wise,
+Because of what God instructs us. He says when He created man, He said He created man in the best of molds, and that when He created this man, that the devil was present, and the devil said that I see in this human being there is very little self control. So the devil inspires us to create differences among ourselves. I am from better lineage than you. I am better than you because of my race, and this is what we, human beings don't have the ability to govern themselves. We don't. This is why God sent prophets to teach them our universal message because ultimately the final goal is to die and meet God. A wise-
 
 [01:02:27] Emmanuel McLittle:  
-I don't know anything. I don't know anything about all of that. A wise man, a wise man. But I think that it is quite natural for me to identify love and want to procreate.
+I don't know anything. I don't know anything about all of that.
+
+[01:02:30] Caller 1:  
+A wise man once said-
+
+[01:02:30] Emmanuel McLittle:  
+You know, God doesn't share his thoughts with me.
+
+[01:02:31] Caller 1:  
+A wise man once said-
+
+[01:02:32] Emmanuel McLittle:  
+But I think that it is quite natural for me to identify love and want to procreate.
 
 [01:02:41] Caller 1:  
 But you're not operating on a natural ability. You're operating on what you learned, learned behavior. And if you want to go back to something natural, seek what prophets had, seek what Moses taught, and you ain't going to be able to find it unless you look at the Quran and you'll find human beings have not changed since the time of Adam, since the time of Noah, well, we

@@ -512,10 +512,10 @@ Yes, hi.
 Yes, I'm Adam, calling from River Falls, Wisconsin.
 
 [00:33:51] Art Bell:  
-Welcome
+Welcome to-
 
 [00:33:51] Caller 9 (Adam):  
-To you on KSTP.
+Listening to you on KSTP.
 
 [00:33:53] Art Bell:  
 Happy to have you.
@@ -524,10 +524,16 @@ Happy to have you.
 I have some questions regarding your ice age.
 
 [00:33:58] Art Bell:  
-My ice. Been talking about on my ice age. This, sir- not-
+My ice-
+
+[00:33:59] Caller 9 (Adam):  
+You've been talking about.
+
+[00:34:00] Art Bell:  
+Not my ice age. This, sir-
 
 [00:34:02] Caller 9 (Adam):  
-Your ice.
+Well, not your ice age.
 
 [00:34:02] Art Bell:  
 Would be our ice age.

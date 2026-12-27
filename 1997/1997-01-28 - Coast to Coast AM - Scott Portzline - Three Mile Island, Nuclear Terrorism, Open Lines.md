@@ -1490,10 +1490,16 @@ Okay, thank you. My main thing I wanted to ask was when I was between like the f
 Oh, it really is a good question. A nuclear detonation of the type that we had above ground here in Nevada, not far from where I am, compared to the possibility of a breach or a major breach at a nuclear power plant. Yes, what would be the difference?
 
 [01:50:45] Scott Portzline:  
-First of all, the main difference is there's no chance of a nuclear explosion at a commercial nuclear power plant. Understood. That could only happen at the enrichment plants, and they're very careful with that. Although they do have problems and they do have fires every now and The primary difference is the initial burst. If it were above ground, the direct shine of radiation, it would be an enormous amount. And then for the first few hours, it's quite a large amount of radiation. But at a nuclear power plant, you have more than 1,000 times the radioactive source term contained in these plants compared to one single burst. So over the long run, especially, there's just no comparison to the radioactive damage that can happen. So that's what is hard to get into a lot of people's head. So I appreciate
+First of all, the main difference is there's no chance of a nuclear explosion at a commercial nuclear power plant.
 
-[01:51:35] Art Bell:  
-That question. All right, good. I appreciate it too. First-time caller line, you're on the air with Scott Portzline. Hi.
+[01:50:50] Art Bell:  
+Understood.
+
+[01:50:52] Scott Portzline:  
+That could only happen at the enrichment plants, and they're very careful with that. Although they do have problems and they do have fires every now and then. The primary difference is the initial burst. If it were above ground, the direct shine of radiation, it would be an enormous amount. And then for the first few hours, it's quite a large amount of radiation. But at a nuclear power plant, you have more than 1,000 times the radioactive source term contained in these plants compared to one single burst. So over the long run, especially, there's just no comparison to the radioactive damage that can happen. So that's what is hard to get into a lot of people's head. So I appreciate that question.
+
+[01:51:36] Art Bell:  
+All right, good. I appreciate it too. First-time caller line, you're on the air with Scott Portzline. Hi.
 
 [01:51:42] Caller 18 (Tom):  
 Hi, Tom from Kansas.

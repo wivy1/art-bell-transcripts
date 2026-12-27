@@ -833,18 +833,30 @@ But you are saying it's real.
 I am saying that I believe, yes, that it's real. I don't think that you're going to have a magician whose will is powerful enough to imagine a train going off track and being be able to affect a train. Maybe I'm wrong.
 
 [01:00:24] Art Bell:  
-Okay, let us. You'll like this. Let us imagine for a moment a future in which much of what you write about has been, in effect, proven. Yeah. Okay. Now comes a fax from Aaron in Carson City. Speaking of ethics, he says, as our technology advances to the point where mind, spirit, intellect, time, and space are more understood, may we face some real dilemmas? In other words, what happens when we discover the point in time when a human has an actual spirit beginning intellect? What if possessions are aborted spirits trying with anger or confusion to get back to the corporeal world? Will there be class action suits on behalf of spirits that a new technology might allow us to communicate with that were deprived of a chance of life by an uncaring mother, doctor, and/or society?
+Okay, let us. You'll like this. Let us imagine for a moment a future in which much of what you write about has been, in effect, proven.
+
+[01:00:32] James R. Lewis:  
+Yeah.
+
+[01:00:32] Art Bell:  
+Okay. Now comes a fax from Aaron in Carson City. Speaking of ethics, he says, as our technology advances to the point where mind, spirit, intellect, time, and space are more understood, may we face some real dilemmas? In other words, what happens when we discover the point in time when a human has an actual spirit beginning intellect? What if possessions are aborted spirits trying with anger or confusion to get back to the corporeal world? Will there be class action suits on behalf of spirits that a new technology might allow us to communicate with that were deprived of a chance of life by an uncaring mother, doctor, and/or society?
 
 There may be cosmic rules and regulations that we have violated. We may have to send all lawyers to the other side, beyond etc., before we go much farther. That's from Aaron.
 
 [01:01:23] James R. Lewis:  
-Well, it reminds me of a joke. What do you call five hundred lawyers at the bottom of the ocean? A good start. A good
+Well, it reminds me of a joke. What do you call five hundred lawyers at the bottom of the ocean?
+
+[01:01:29] Art Bell:  
+A good start.
+
+[01:01:30] James R. Lewis:  
+A good start.
 
 [01:01:30] Art Bell:  
-Start. Yeah, that's right. But I mean, it does imagine a future in which many things that are not now recognized are.
+Yeah, that's right. But I mean, it does imagine a future in which many things that are not now recognized are.
 
 [01:01:38] James R. Lewis:  
-Yes. Well, it's funny you mention that right before I you called, I was watching. My wife had the television on. I was watching fighting, and there was a law case in which a medium's testimony in a trial helped to convict somebody of murder.
+Yes. Well, it's funny you mention that right before I you called, I was watching. My wife had the television on. I was watching Sightings, and there was a law case in which a medium's testimony in a trial helped to convict somebody of murder.
 
 [01:01:58] Art Bell:  
 Wow.

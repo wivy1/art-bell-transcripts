@@ -2601,10 +2601,16 @@ No, it's like not my soul; it's just my conscience because I know that her regis
 That is your soul.
 
 [02:42:05] Caller 39 (Bryant):  
-Well, yes, my soul
+Well.
+
+[02:42:06] Art Bell:  
+Yes, it is.
+
+[02:42:06] Caller 39 (Bryant):  
+Okay, my soul then.
 
 [02:42:07] Art Bell:  
-Is. Yeah.
+Yeah.
 
 [02:42:07] Caller 39 (Bryant):  
 But I just couldn't do it. I had it in my pocket, and then just last week I found a gentleman's wallet.

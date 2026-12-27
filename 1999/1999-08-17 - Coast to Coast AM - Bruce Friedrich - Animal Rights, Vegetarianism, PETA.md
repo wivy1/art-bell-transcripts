@@ -3508,34 +3508,40 @@ I the benefit I've derived is knowing this. This is really going to sound horrib
 That's okay. I know you're egotistical.
 
 [03:14:28] Art Bell:  
-I have. I guess I've derived what I should not be doing,
+I have. I guess I've derived what I should not be doing.
 
 [03:14:35] Caller 19:  
-and that is
+And that is?
 
 [03:14:37] Art Bell:  
-the cookie cutter kind of talk show format that's everywhere else.
+The cookie cutter kind of talk show format that's everywhere else.
 
 [03:14:42] Caller 19:  
 Well, can't by listening, can't you improve your program?
 
 [03:14:46] Art Bell:  
-Yes,
+Yes.
 
 [03:14:46] Caller 19:  
-it improve your skills as a talk show. No,
+And improve your skills as a talk show host?
 
 [03:14:48] Art Bell:  
-I believe so. Yes.
+Yeah, I believe so. Yes.
 
 [03:14:49] Caller 19:  
-Well,
+Well, I-
 
 [03:14:50] Art Bell:  
-I mean that that really is not intended to be a slam on the rest of talk radio because there is a place for what they do. I just don't. I just don't like what they do. Well,
+But I mean that that really is not intended to be a slam on the rest of talk radio because there is a place for what they do. I just don't-
+
+[03:14:58] Caller 19:  
+Exactly.
+
+[03:14:58] Art Bell:  
+I just don't like what they do.
 
 [03:15:00] Caller 19:  
-I just got slammed today for talking about what was on another talk show, and I said, "You mean you don't listen to other talk radio?" And he said, "No, it's like comparing oranges and apples." I said, "No, it's not." I argued. I got in trouble.
+Well, I just got slammed today for talking about what was on another talk show, and I said, "You mean you don't listen to other talk radio?" And he said, "No, it's like comparing oranges and apples." I said, "No, it's not." I argued. I got in trouble.
 
 [03:15:13] Art Bell:  
 Well, good for you. You should have argued. And if they are so narrow-minded that they think they have the only thing going, and they shouldn't reflect on what's being done elsewhere, then you know they're going to end up staying in some small market and starving to death.

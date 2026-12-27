@@ -1761,10 +1761,10 @@ Yes.
 Thing that I'm scared about that, this guy gets in here. If he, if they have their way, you can imagine, the sweatshops, 13-year-old girls working 12-hour shifts. A lot of safety features will go out the window. Let alone legalizing drugs, which I think is crazy.
 
 [01:14:54] Art Bell:  
-I we have
+I, uh, I-
 
 [01:14:55] Caller 24:  
-To have some government.
+We have to have some government.
 
 [01:14:56] Art Bell:  
 Yep. I do agree, sir. I, believe me, I do agree. I am very much in the middle, and I do agree. I am not able to embrace libertarian philosophy, and I really, really, really, really like Harry Browne. He is the real thing. He believes in what he says. I just happen not to agree with all of it. Two important, non-trivial points. One is legalized drugs, very bad idea in my opinion, and the other is open borders. We have every right to control our borders, and we should be doing so. That is my view. East of the Rockies, you're on the air. Hello.

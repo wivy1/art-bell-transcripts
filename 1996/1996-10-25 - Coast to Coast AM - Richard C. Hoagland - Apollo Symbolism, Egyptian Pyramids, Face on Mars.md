@@ -812,10 +812,10 @@ All right.
 Why is it Orion? Why is it Osiris? Why does the real origin and root derivation of the symbology convey itself in the patch symbology per se, and not in the name of the mission? That's the first level of chicanery here. It's like, why aren't they telling us the whole truth? Why are they hiding the real genesis of this symbol? Answer: They dared not tell us.
 
 [01:01:22] Art Bell:  
-And they've known all
+And they've known all along.
 
 [01:01:23] Richard C. Hoagland:  
-Along. And they've known all along. Now let me tell you how we know it's for real. Back when I was a not dry behind the ears curator in the Museum of Science in Springfield. I kind of moonlighted. That's a deliberate pun. I had a day job at the museum. You know, curator of astronomy, giving classes, teaching kids how to make telescopes. You know, going around to schools. You know, consulting with the mayor and how to get tourists to come to see our science museums. And in the morning and the evening, I had a radio show. Even before you.
+And they've known all along. Now let me tell you how we know it's for real. Back when I was a not dry behind the ears curator in the Museum of Science in Springfield. I kind of moonlighted. That's a deliberate pun. I had a day job at the museum. You know, curator of astronomy, giving classes, teaching kids how to make telescopes. You know, going around to schools. You know, consulting with the mayor and how to get tourists to come to see our science museums. And in the morning and the evening, I had a radio show. Even before you.
 
 [01:01:57] Art Bell:  
 Okay.
