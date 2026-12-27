@@ -1703,9 +1703,9 @@ All right. And to be fair, I'm a First Interstate customer myself. I have an acc
 I like this woman a lot, and I like what she's saying. And I also like- this is the first bad incident that I've had with First Interstate. I too have had nothing but just fine experiences for the 12 years that I've been with First Interstate Bank. I also don't think that it really is my place to teach the bank a lesson. What I'm and that's why I started off this hour, and maybe she didn't hear it by saying that this isn't for me about getting them to do anything. This is for me about retaining my own sense of honor. If I, you know, if I bow down because they told me they're going to wipe me out if I don't give this back, then I'm going to start living my life in fear.
 
 [01:59:59] Art Bell:  
-I look, I kind of agree. I would expect reasonable, decent treatment under the circumstances, not threats of jail and police and all the rest of it. This is the kind of thing that you would first, at least first, want to try to reach some kind of amicable agreement before you start calling in the federals.
+I look, I kind of agree. I would expect reasonable, decent treatment under the circumstances, not threats of jail and police and all the rest of it. This is the kind of thing that you would first, at least first, want to try to reach some kind of amicable agreement before you start calling in the federales.
 
-[02:00:20] Caller 17 (Kirk):  
+[02:00:20] Patrick Combs:  
 Yeah.
 
 [02:00:21] Art Bell:  
@@ -1724,9 +1724,27 @@ I want to talk to Patrick about a check is a check is a check, and he's entirely
 I guess the key is whether it's on a banana peel. I've heard them written on banana peels. If you write non-negotiable on it, that peel is still negotiable.
 
 [02:00:54] Caller 17 (Kirk):  
-Right. Yeah. Yeah. The caller. Everyone has just missed the point entirely, especially that the caller is about you know calling you immoral and all that kind of stuff, and I'm just that's ridiculous. You know, you have done nothing wrong.
+Right. Yeah.
+
+[02:00:57] Patrick Combs:  
+Yeah.
+
+[02:00:57] Caller 17 (Kirk):  
+So-
+
+[02:00:58] Patrick Combs:  
+He's- the caller is right.
+
+[02:00:59] Caller 17 (Kirk):  
+Everyone has just missed the point entirely, especially that the caller is about you know calling you immoral and all that kind of stuff, and I'm just that's ridiculous. You know, you have done nothing wrong.
 
 [02:01:13] Patrick Combs:  
+I appreciate it.
+
+[02:01:14] Caller 17 (Kirk):  
+Nothing entirely.
+
+[02:01:15] Patrick Combs:  
 I appreciate it. The you know the labels of immoral don't bother me because the one thing that I've done throughout this whole thing is say I have got to retain my integrity through doing this, and you know if I know I've retained my integrity, it may not match other people's integrity.
 
 [02:01:33] Art Bell:  

@@ -2789,19 +2789,25 @@ Oh well, I was calling about something else.
 All right. Well, thank you. First-time caller line. You're on the air with Mel. Hello.
 
 [03:01:16] Caller 29:  
-Mel.
+Mel?
 
 [03:01:17] Art Bell:  
 Yes, Mel.
 
 [03:01:19] Caller 29:  
-Oh, oh, Mel, Mel, Mel. I wanted to talk to Art. I'm on the wrong line.
+Oh, oh, Mel, Mel, Mel. I wanted to talk to Art.
+
+[03:01:21] Art Bell:  
+Uh, this-
+
+[03:01:21] Caller 29:  
+I'm on the wrong line.
 
 [03:01:22] Art Bell:  
 Yeah, you are.
 
 [03:01:23] Caller 29:  
-I'm sorry. That's the 222 line.
+I'm sorry. That's the 222 line?
 
 [03:01:26] Art Bell:  
 1222 is first-time caller line.
@@ -2825,7 +2831,7 @@ Hi, Art. This is Dave in Milwaukee.
 Hi, Dave.
 
 [03:01:47] Caller 30 (Dave):  
-Yeah, I was listening to this. Very interesting.
+Hey, uh, I was listening to this. Very interesting.
 
 [03:01:49] Art Bell:  
 Yeah, it is.

@@ -3197,28 +3197,43 @@ And he was in the city there once, and there was an accident where some man cut 
 Right.
 
 [02:56:55] Caller 39:  
-And so this guy was bleeding to death out of his hand, and I mean, the blood was just everywhere. This is my roommate. What told me this?
+And so this guy was bleeding to death out of his hand, and I mean, the blood was just everywhere. This is my roommate what told me this.
 
 [02:57:03] Art Bell:  
 Right.
 
 [02:57:03] Caller 39:  
-So anyway, this man came up and said, "Move away, move away." And he prayed over him and whatnot, and the guy was, and the bleeding stopped, and the guy lived. And my friend, my roommate, said, "Wow, you are really awesome. You know, can you teach me some of this or something?" And the guy says, "I can't teach. It's hereditary." But he says, "I can do this." He says, "I know you're going to America, to my roommate." And he put a spell on my roommate and said, "You will get through the border, no problem," you know, because he had no papers, no papers and stuff like that. Made it right through, and he's got a great job, and you know, it's all because this guy put a spell on him.
+So anyway, this man came up and said, "Move away, move away." And he prayed over him and whatnot, and the guy was, and the bleeding stopped, and the guy lived. And my friend, my roommate, said, "Wow, you are really awesome. You know, can you teach me some of this or something?" And the guy says, "I can't teach. It's hereditary." But he says, "I can do this." He says, "I know you're going to America," to my roommate. And he put a spell on my roommate and said, "You will get through the border, no problem," you know, because he had no papers, no papers and stuff like that. Made it right through, and he's got a great job, and you know, it's all because this guy put a spell on him.
 
 [02:57:44] Art Bell:  
 Wow!
 
 [02:57:45] Caller 39:  
-Can you believe it? He's on the line right now. If you'd like to talk to him-
+Can you believe it?
+
+[02:57:47] Art Bell:  
+Um-
+
+[02:57:47] Caller 39:  
+And he's on the line right-
+
+[02:57:48] Art Bell:  
+Yes, I-
+
+[02:57:48] Caller 39:  
+Now, if you'd like to talk to him-
 
 [02:57:48] Art Bell:  
 He is?
 
 [02:57:49] Caller 39:  
-He's on the line right now. If you'd like to talk to him, speak. Yeah, no,
+He's on the line right now. If you'd like to talk to him.
+
+[02:57:52] Art Bell:  
+Speak!
 
 [02:57:52] Caller 40:  
-Yes, listen, what he's talking about, but yeah, yeah, that's really happened. You know, the guy. Well, I don't know. I just believe the guy because what I see that he did with the other guy, he was bleeding. So he told me, "Well, you go to the United States, you go over there, and you go to get a job, you go to get all the documents and all that stuff straight, right?" So I came over, and that's what I did. I started working. I started to learn how to speak English and all that stuff. And I have a great job. I got all my documents. You know, I'm legal in the United States and all that stuff. And all that I've been doing working.
+Yeah, uh, no, I just listen what he's talking about, but yeah, yeah, that's really happened. You know, the guy. Well, I don't know. I just believe the guy because what I see that he did with the other guy, he was bleeding. So he told me, "Well, you go to the United States, you go over there, and you go to get a job, you go to get all the documents and all that stuff straight, right?" So I came over, and that's what I did. I started working. I started to learn how to speak English and all that stuff. And I have a great job. I got all my documents. You know, I'm legal in the United States and all that stuff. And all that I've been doing working.
 
 [02:58:28] Art Bell:  
 Well, I would say congratulations to you, and I believe it. I believe in a lot of things that you cannot see and cannot touch, and I believe in the possibility of their being true, and that includes the kind of thing you just heard. And I guess there's no more to say. I mean, these things happen. The world is more than we know. It is more than we can touch and feel and grab and grasp.
