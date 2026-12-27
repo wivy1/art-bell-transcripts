@@ -2120,13 +2120,25 @@ Yeah, I think you would. I think we're all fascinated by the end. By the way, I 
 All right, I want to get to a few calls now, so here we go. West of the Rockies, you're on the air with Professor Kosko. Hi.
 
 [02:11:42] Caller 2:  
-Hello, Art. Hello. And hello, Professor. Hi. This thing raises many questions. I've been thinking about it a long time, and it raises questions both for the individual and our society. One thing I really question is whether our society, any time in the near future, could even cope with this. I mean, if you had people living hundreds of times longer than they do now, and still would be in possession of their assets, and they might want a place to live physically and stuff. Where would you put all of these people?
+Hello, Art.
+
+[02:11:43] Art Bell:  
+Hello.
+
+[02:11:43] Caller 2:  
+And hello, Professor.
+
+[02:11:45] Bart Kosko:  
+Hi.
+
+[02:11:46] Caller 2:  
+This thing raises many questions. I've been thinking about it a long time, and it raises questions both for the individual and our society. One thing I really question is whether our society, any time in the near future, could even cope with this. I mean, if you had people living hundreds of times longer than they do now, and still would be in possession of their assets, and they might want a place to live physically and stuff. Where would you put all of these people?
 
 [02:12:07] Bart Kosko:  
-That's a standard concern about cryonics and in general about life extension. And there's several things to say. The first one is there's a lot more land out there than people realize. Let me give you some quick back of the napkin numbers. If you took all the people today on the planet and gave them all a city lot or a housing lot, they would all fit in the state of Texas. Give everybody a complete acre, and they fit comfortably within Australia. And you may not like that kind of density. Well,
+That's a standard concern about cryonics and in general about life extension. And there's several things to say. The first one is there's a lot more land out there than people realize. Let me give you some quick back of the napkin numbers. If you took all the people today on the planet and gave them all a city lot or a housing lot, they would all fit in the state of Texas. Give everybody a complete acre, and they fit comfortably within Australia. And you may not like that kind of density.
 
 [02:12:32] Caller 2:  
-Yeah, that might not be exactly a very acceptable lifestyle for some people.
+Well, yeah, that might not be exactly a very acceptable lifestyle for some people, though.
 
 [02:12:35] Bart Kosko:  
 May not be. The other thing that a lot of futurists I think have seen here, I think it's inevitable, is even if we were to continue these accelerated rates of growth, we ultimately spread out, and not just to the nearby planets, but between in higher Earth orbit and elsewhere, taking advantage of a lot of excess mass flying around up there in the skies and in the heavens, and convert that into big diamond shielded bubbles in which we have our own greenhouses and universes. If you look at it in that sense, you got to remember we're talking volumes.
@@ -2138,10 +2150,10 @@ Right, we would almost have to have habitats or something because-
 But my point I'm making is you can't. It would take trillions and trillions of people to crowd that space in any interesting way.
 
 [02:13:13] Caller 2:  
-Well, I said I question whether our society could make that transition. Let me ask you another.
+Well, like I said, I question whether our society could make that transition. Let me ask you another- another question in another direction.
 
 [02:13:17] Bart Kosko:  
-Oh, we survived the Springer Show. I think we couldn't survive.
+Oh, we survived the Springer Show. I think we couldn't survive that.
 
 [02:13:20] Caller 2:  
 Yeah, let me ask you another question. You know, we have normal people right now. The brain is kind of a delicately balanced mechanism. We have people now that go through wars and come back with traumatic stress, even though they're young people in their 20s and their bodies are perfectly functional, but they go through psychosis and they're never the same.

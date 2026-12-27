@@ -1418,13 +1418,19 @@ First question.
 All right.
 
 [02:39:02] Caller 4 (Steve):  
-Well, my second question is regarding the Earth changes and prospect of 1998, 1999, and the millennium. How likely are those to happen in his appraisal,
+Well, my second question is regarding the Earth changes and prospect of 1998, 1999, and the millennium. How likely are those to happen in his appraisal?
 
 [02:39:17] Art Bell:  
 Doctor?
 
 [02:39:18] Douglas G. Richards:  
-Well, those two questions actually go together pretty nicely because a lot of people have kind of misread the Cayce readings and assumed that what he said is that there would be giant Earth changes in 1998. And in fact, what's interesting is that pretty much all the readings that mention the year 1998 refer to a gradual change in consciousness and enlightenment rather than big earthquakes.
+Well, those two questions actually go together pretty nicely-
+
+[02:39:21] Art Bell:  
+Yeah.
+
+[02:39:21] Douglas G. Richards:  
+Because a lot of people have kind of misread the Cayce readings and assumed that what he said is that there would be giant Earth changes in 1998. And in fact, what's interesting is that pretty much all the readings that mention the year 1998 refer to a gradual change in consciousness and enlightenment rather than big earthquakes.
 
 [02:39:39] Art Bell:  
 You know, I believe that is occurring now.
@@ -1961,10 +1967,28 @@ It taints you, doesn't it?
 Yeah.
 
 [03:13:29] Art Bell:  
-All right. Well, I really appreciate your call, and we'll all be watching. Yep. All right. Take care. Yeah. Howard's going to do a show in competition with Saturday Night Live. That's quite a formidable task to be undertaking. Larry King made the transition from radio to TV, but he's not as much fun to watch as he was to listen to. Rush didn't make it. And I'm not going to even try. You just wouldn't believe all the television that I turned down. You wouldn't believe it. About the only thing that I could consider, and I'm not even sure about that. As you know, I've got my studio cams. Well, they could put a regular full motion camera in here, and that might work. It might not work. I don't see why anybody'd want to watch radio, frankly. That would not be as bad, but still, it'd be bad. So I don't know. I don't know. I'm not a big fan of radio people doing TV. They're two different realms, and they probably ought not meet. West of the Rockies, you're on the air. Hi.
+All right. Well, I really appreciate your call, and we'll all be watching.
+
+[03:13:33] Caller 9:  
+Yep.
+
+[03:13:33] Art Bell:  
+All right.
+
+[03:13:33] Caller 9:  
+Bye-bye.
+
+[03:13:33] Art Bell:  
+Take care. Yeah. Howard's going to do a show in competition with Saturday Night Live. That's quite a formidable task to be undertaking. Larry King made the transition from radio to TV, but he's not as much fun to watch as he was to listen to. Rush didn't make it. And I'm not going to even try. You just wouldn't believe all the television that I turned down. You wouldn't believe it. About the only thing that I could consider, and I'm not even sure about that. As you know, I've got my studio cams. Well, they could put a regular full motion camera in here, and that might work. It might not work. I don't see why anybody'd want to watch radio, frankly. That would not be as bad, but still, it'd be bad. So I don't know. I don't know. I'm not a big fan of radio people doing TV. They're two different realms, and they probably ought not meet. West of the Rockies, you're on the air. Hi.
 
 [03:14:49] Caller 10 (Rick):  
-Hi, Art. Hello. Hi. I'm. My name is Rick. I'm calling from Ogden.
+Hi, Art.
+
+[03:14:50] Art Bell:  
+Hello.
+
+[03:14:51] Caller 10 (Rick):  
+Hi. I'm- my name is Rick. I'm calling from Ogden.
 
 [03:14:53] Art Bell:  
 Yes, sir.
@@ -2048,10 +2072,16 @@ And of course, Monday, of course, is a big day.
 So Monday's a big day, or not. Now they may get it. They may not. If they do get it, and it's unambiguously not natural, then Monday's a really big day.
 
 [03:17:23] Caller 10 (Rick):  
-Well, like you say, I think if it's ambiguous or if it's not, the controversy won't end. It won't end.
+Well, like you say, I think if it's ambiguous or if it's not, the controversy won't end. It won't end. So-
 
 [03:17:32] Art Bell:  
-So. Well, maybe they'll catch it winking or something. Yeah. In the meantime, keep us updated on this cat story. All right.
+Well, maybe they'll catch it winking or something.
+
+[03:17:36] Caller 10 (Rick):  
+Yeah. Mm-hmm.
+
+[03:17:36] Art Bell:  
+In the meantime, keep us updated on this, this, this cat story, will you? All right?
 
 [03:17:44] Caller 10 (Rick):  
 I will. Now, one last thing. Did you receive that CD yet?
@@ -2117,7 +2147,19 @@ All right, listen, I gotta go.
 Okay.
 
 [03:18:50] Art Bell:  
-Stay on that. The cat. Yeah. Thank. All right. Yep.
+Stay on, stay on that-
+
+[03:18:51] Caller 10 (Rick):  
+The cat.
+
+[03:18:51] Art Bell:  
+Cat. Yeah, thank-
+
+[03:18:52] Caller 10 (Rick):  
+Cat man.
+
+[03:18:52] Art Bell:  
+All right? Yep.
 
 [03:18:53] Caller 10 (Rick):  
 Okay, I will.

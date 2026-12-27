@@ -2072,7 +2072,19 @@ I have a conscious memory, and so does he. And my parents could verify it for yo
 Look, this is where you can do that kind of thing. Go ahead.
 
 [03:03:01] Caller 12:  
-Sure, I'm a Christian, so I have no issues with that. But anyway, I have this very distinct memory of being of wanting to go fishing, and fishing. That's right. So I approached his crib, and I tried to say to him, but I couldn't talk. But I was trying to project to him, “let's go fishing.” And he stirred, and he sat up, and I and I don't want to use the term heard. I felt in my mind, “nah.” And then I really wanted to go, so I projected to him, “come on.” And then the next thing I it literally was more like a feeling than than than than something I heard. Oh okay. And anyway, I'll cut that story short because basically that was the gist of the of what I considered telepathy. It was the only time it happened. So I do believe that I believe obviously obviously in spiritual matters and that we're spiritual beings. So there's a huge universe, so to speak.
+Sure, I'm a Christian, so I have no issues with that.
+
+[03:03:04] Art Bell:  
+Oh, I see. I see.
+
+[03:03:05] Caller 12:  
+But anyway, I have this very distinct memory of being of wanting to go fishing, and-
+
+[03:03:12] Art Bell:  
+Fishing?
+
+[03:03:12] Caller 12:  
+That's right. So I approached his crib, and I tried to say to him, but I couldn't talk. But I was trying to project to him, “let's go fishing.” And he stirred, and he sat up, and I and I don't want to use the term heard. I felt in my mind, “nah.” And then I really wanted to go, so I projected to him, “come on.” And then the next thing I it literally was more like a feeling than than than than something I heard. Oh okay. And anyway, I'll cut that story short because basically that was the gist of the of what I considered telepathy. It was the only time it happened. So I do believe that I believe obviously obviously in spiritual matters and that we're spiritual beings. So there's a huge universe, so to speak.
 
 [03:04:00] Art Bell:  
 I was waiting for you to tell me that two diaper-laden little runts went tromping off to the nearest lake and went. Well,
@@ -2381,7 +2393,13 @@ All right. All done.
 All right.
 
 [03:20:31] Caller 18:  
-Yes. Hello, Art. Yes. Ah, hey, man. I got a question for you.
+Yes. Hello, Art.
+
+[03:20:33] Art Bell:  
+Yes.
+
+[03:20:34] Caller 18:  
+Ah, hey, man. I got a question for you.
 
 [03:20:36] Art Bell:  
 Okay.
@@ -2444,7 +2462,13 @@ They could look like bugs.
 Yes, but why? Why are all the stories they say they look like humans?
 
 [03:22:46] Art Bell:  
-I don't know. I mean, if there was an alien bug, you'd probably step on it, wouldn't even know about it, huh? Maybe. Maybe is right. So you recognize what your mind has a reference for, and that's a humanoid figure.
+I don't know. I mean, if there was an alien bug, you'd probably step on it, wouldn't even know about it, huh?
+
+[03:22:53] Caller 18:  
+Maybe. But-
+
+[03:22:54] Art Bell:  
+Maybe is right. So you recognize what your mind has a reference for, and that's a humanoid figure.
 
 [03:23:00] Caller 18:  
 Yes, I'm. I'm. I'm saying that's that. That that shouldn't be true, is what I'm saying.

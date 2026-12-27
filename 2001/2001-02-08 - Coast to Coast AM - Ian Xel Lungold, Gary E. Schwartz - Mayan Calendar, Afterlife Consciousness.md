@@ -2036,7 +2036,13 @@ About nine years.
 Okay, well, let me tell you what both the theory predicts and also what the little bit of evidence suggests. The theory predicts first of all that the young infant who died has the potential to continue to evolve even after he's physically died. Okay, and so therefore, it is conceivable that this infant is now nine years old.
 
 [02:39:18] Caller 5 (Gary):  
-See, that was kind of my next question. Would he be at the stage where he would have been had he been you know stolen?
+See, that was kind of my next question.
+
+[02:39:20] Gary E. Schwartz:  
+Right.
+
+[02:39:20] Caller 5 (Gary):  
+Would he be at the stage where he would have been had he been, you know, still on Earth?
 
 [02:39:24] Gary E. Schwartz:  
 The answer is that that is possible.
@@ -2060,10 +2066,13 @@ Right, thank you. Wildcard line, you're on the air with Dr. Schwartz. Hi.
 Yes. Good evening, Art. Dr. Schwartz. This is John, Scottsdale. How are you?
 
 [02:40:42] Art Bell:  
-Fine.
+I'm fine.
 
 [02:40:42] Gary E. Schwartz:  
-Oh, Scottsdale, Arizona.
+Oh, Scottsdale, Arizona?
+
+[02:40:43] Caller 6 (John):  
+Great.
 
 [02:40:44] Caller 6 (John):  
 Yes.
@@ -2072,10 +2081,16 @@ Yes.
 I'm great.
 
 [02:40:45] Caller 6 (John):  
-Yeah, I think so. It's pretty nice here, actually. First of all, my heart goes out. The previous caller is a father of four. I just detected something struck me there emotionally. I sure, of course.
+Yeah, I think so. It's pretty nice here, actually. First of all, my heart goes out to the previous caller. As a father of four, I just detected- something struck me there emotionally, and I wish that-
+
+[02:40:56] Art Bell:  
+Sure, of course.
+
+[02:40:57] Caller 6 (John):  
+-well.
 
 [02:40:57] Gary E. Schwartz:  
-Well, yeah, we sense this.
+Yeah, we sensed the same thing.
 
 [02:40:58] Caller 6 (John):  
 I believe I can add a little weight to the your idea that the deceased not only evolve, grow, and learn, or what have you, but you know that this is not an echo, or this is not just some dead information floating around like old Lucy shows or something. I have my own personal experiences involving my deceased father and what I would refer to as lucid dreaming, which is distinguished from other dreaming by knowing that you're dreaming and that there being certain rules, other than the fact that it's a very powerful dream. My father passed away almost exactly 10 years ago of a large cell rapid growth cancer that took him fairly quickly, and the man was never sick in his life, so it was a very bewildering, confusing, you know, terrible time. And in fact, as he as the illness progressed, he lost a lot of his faculties of speech, reason, motor functions, things like that, because it was in his brain, and so I don't think that he had the opportunity while he was still alive to go through the normal cycles of, you know, anger, denial, and final acceptance, and all that sort of thing.
@@ -2102,19 +2117,61 @@ No, in fact, one of the things have you continued to have a sense of connection 
 Yes, I do, absolutely.
 
 [02:43:47] Gary E. Schwartz:  
-You know, one of the things that we're doing is we are continuing to do research in this area, and we look for what we call research sitters. These are people who have had intimate connections with a loved one, one or more loved ones, after they've died. We're interested in participating research, and then what happens is that they are then read blindly by multiple mediums, so that the one can determine to what extent the mediums are accurately receiving information, when of course the medium doesn't know who the sitter is. And one of the things that's very interesting is whether it matters or not, whether or not the sitter, the person who is hoping to receive information, has been in intimate contact with their loved ones, or has not. Because as you know, there are many people who their loved ones died, they deeply cared about them, but they've had no further sense of connection. Yes. In other words, does it matter? Does the medium receive information more readily if the sitter has a deep connection?
+You know, one of the things that we're doing is we are continuing to do research in this area, and we look for what we call research sitters. These are people who have had intimate connections with a loved one, one or more loved ones, after they've died. We're interested in participating research, and then what happens is that they are then read blindly by multiple mediums, so that the one can determine to what extent the mediums are accurately receiving information, when of course the medium doesn't know who the sitter is. And one of the things that's very interesting is whether it matters or not, whether or not the sitter, the person who is hoping to receive information, has been in intimate contact with their loved ones, or has not. Because as you know, there are many people who their loved ones died, they deeply cared about them, but they've had no further sense of connection.
+
+[02:44:44] Caller 6 (John):  
+Yes.
+
+[02:44:44] Gary E. Schwartz:  
+In other words, does it matter? Does the medium receive information more readily if the sitter has a deep connection?
 
 [02:44:52] Art Bell:  
 Well, I've just never heard of anybody having dreams of this sort before. I've never had that described to me of a dead person, a dead relative, evolving-obviously evolving-in the afterlife.
 
 [02:45:03] Gary E. Schwartz:  
-Well, I've heard this many times, but not as beautifully as what you've shared. Oh, I love it! That's absolutely so. You know, if you're interested, you might even want to go to the website, and you'll find our phone number under the information about the conference, and we'd be happy to talk to you about it.
+Well, I've heard this many times-
+
+[02:45:05] Caller 6 (John):  
+That's why I brought it up.
+
+[02:45:05] Gary E. Schwartz:  
+But not as beautifully as what you've shared.
+
+[02:45:08] Caller 6 (John):  
+Oh, I love it!
+
+[02:45:09] Gary E. Schwartz:  
+That's absolutely- so, you know, if you're interested, you might even want to go to the website, and you'll find our phone number-
+
+[02:45:15] Caller 6 (John):  
+Uh-huh.
+
+[02:45:15] Gary E. Schwartz:  
+Under the information about the conference, and we'd be happy to talk to you about it.
 
 [02:45:19] Caller 6 (John):  
-Sure, sounds delighted.
+Sure. I would be delighted.
 
 [02:45:21] Art Bell:  
-Yeah, sounds like you ought to talk to him. Thank you, caller. You bet. Take care. Thank you. That-that is very interesting, and I had never even considered that before. And for somebody to be dreaming that is at least highly unusual.
+Sounds, sounds- yeah, sounds like you ought to talk to him. Thank you, caller.
+
+[02:45:23] Caller 6 (John):  
+You betcha.
+
+[02:45:24] Art Bell:  
+Take care.
+
+[02:45:24] Gary E. Schwartz:  
+Thanks.
+
+[02:45:24] Art Bell:  
+That-that is very interesting, and I-
+
+[02:45:26] Gary E. Schwartz:  
+Really is.
+
+[02:45:27] Art Bell:  
+I had never even considered that before. And for somebody to be dreaming that is at least highly unusual.
 
 [02:45:33] Gary E. Schwartz:  
 It is.

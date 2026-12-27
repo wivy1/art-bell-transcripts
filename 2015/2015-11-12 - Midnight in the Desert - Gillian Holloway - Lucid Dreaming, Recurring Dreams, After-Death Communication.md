@@ -2197,10 +2197,16 @@ Maybe you were closer to him than you think you were, and the psychological effe
 That's a really interesting one, and I'm glad you brought it up. It's called "It's All a Mistake," and that's a very common grief dream. That's not considered a visitation, but rather a process, a personal process dream. And because it's taken place over so many years, it has become a part of your psyche. And I'm sure it's emblematic for a combination of things for you. It's a real marker, and I think you sense that from the tone of your voice as you describe it,
 
 [02:22:30] Art Bell:  
-Sure. Okay, not a lot of time here. Gee, let's go to the phones. And hello, you're on the air. Hello, going once, going. Yes, hello.
+Sure. Okay, not a lot of time here. Gee, let's go to the phones. And hello, you're on the air. Hello, going once, going-
 
-[02:22:46] Caller 19 (David):  
-Hi.
+[02:22:43] Caller 19 (David):  
+Hello?
+
+[02:22:44] Art Bell:  
+Yes, hello.
+
+[02:22:48] Caller 19 (David):  
+Art?
 
 [02:22:49] Art Bell:  
 Yeah, there's something wrong with your connection, sir.
@@ -2212,10 +2218,28 @@ Okay, can you hear me? This is David.
 I hear you, David, but there's something horribly noisy.
 
 [02:22:59] Caller 19 (David):  
-Oh, no! Yeah, I'm truck driving right now.
+Oh, no!
+
+[02:23:00] Gillian Holloway:  
+Be quick, Dave.
+
+[02:23:00] Caller 19 (David):  
+Yeah, I'm truck driving right now.
 
 [02:23:02] Art Bell:  
-You're in a truck. Bad line. You're in a truck. I want to hear the horn.
+You're in a truck.
+
+[02:23:03] Caller 19 (David):  
+Is it a bad line?
+
+[02:23:04] Art Bell:  
+You're in a truck.
+
+[02:23:05] Caller 19 (David):  
+Yes, sir.
+
+[02:23:06] Art Bell:  
+I want to hear the horn.
 
 [02:23:08] Caller 19 (David):  
 Okay, hold on here.
@@ -2223,8 +2247,11 @@ Okay, hold on here.
 [02:23:11] Art Bell:  
 All right, I buy it. Proceed.
 
-[02:23:13] Caller 19 (David):  
-Okay. Okay. Yeah. Hey, all right. Hey, Art. I've been listening to you since the early '90s, man. You're my hero.
+[02:23:13] Gillian Holloway:  
+Okay.
+
+[02:23:14] Caller 19 (David):  
+Okay. Yeah. Hey, Art. I've been listening to you since the early '90s, man. You're my hero.
 
 [02:23:19] Art Bell:  
 I thank you.

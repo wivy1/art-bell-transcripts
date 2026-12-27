@@ -587,13 +587,25 @@ And I see, I first I saw one that was on the pillow, and then I saw the next one
 Yes, sir.
 
 [01:17:34] Caller 4 (John):  
-I felt someone was standing over top of me doing this. Mm-hmm. And that's my story.
+I felt someone was standing over top of me doing this.
+
+[01:17:37] Art Bell:  
+Mm-hmm.
+
+[01:17:38] Caller 4 (John):  
+And that's my story.
 
 [01:17:40] Art Bell:  
-Well, wonderful. Thank you for that, phlegmy contribution. Ay, ay, ay. You see, you ask and you receive. This is pretty unusual stuff. I mean, the thing about that story, for example, is you wouldn't make that up, would you? You really wouldn't make that up, or you have an awfully active, strange imagination. If you did, West of the Rockies, you're on the air. Hello.
+Well, wonderful. Thank you for that, phlegmy contribution. Ay, ay, ay. You see, you ask and you receive. This is pretty unusual stuff. I mean, the thing about that story, for example, is you wouldn't make that up, would you? You really wouldn't make that up, or you have an awfully active, strange imagination if you did. West of the Rockies, you're on the air. Hello.
 
 [01:18:11] Caller 5:  
-Yeah. Hello, Art. Hi. Are you going to be able to sleep tonight, hearing all these stories?
+Yeah. Hello, Art.
+
+[01:18:13] Art Bell:  
+Hi.
+
+[01:18:13] Caller 5:  
+Are you going to be able to sleep tonight, hearing all these stories?
 
 [01:18:16] Art Bell:  
 I don't know. Let's see what you contribute.
@@ -623,7 +635,19 @@ And at the night sometimes on my back, he takes them and he presses into my fles
 Are there physical marks left?
 
 [01:21:52] Caller 5:  
-I've had them on my arms sometimes, but on the back, I can't see my back, and I don't-I don't ask anybody to look at my back. But I feel I'm protected because what I feel is that they've been blunted, blunted. So I just feel a pressure, an irritating pressure of him trying really hard to hurt me and to work at it. But I feel-I feel I'm protected, and-and they don't go in. Well, that's-he does do that, and all right, been around me a long time.
+I've had them on my arms sometimes, but on the back, I can't see my back, and I don't-I don't ask anybody to look at my back. But I feel I'm protected because what I feel is that they've been blunted, blunted. So I just feel a pressure, an irritating pressure of him trying really hard to hurt me and to work at it. But I feel-I feel I'm protected, and-and they don't go in.
+
+[01:22:18] Art Bell:  
+Well, that's-
+
+[01:22:19] Caller 5:  
+But he does do that, and-
+
+[01:22:21] Art Bell:  
+All right.
+
+[01:22:21] Caller 5:  
+He's been around me a long time.
 
 [01:22:22] Art Bell:  
 Got it. I really appreciate your call. Thank you very much, and take care. You-you have to wonder. I wonder how somebody could. I don't know. Get used to that. How could you get used to that? I guess maybe you don't. But she almost sounded to that point, didn't she? As though this has been going on for so long that she was used to it in some manner. First-time caller line, you're on the air. Hello.
