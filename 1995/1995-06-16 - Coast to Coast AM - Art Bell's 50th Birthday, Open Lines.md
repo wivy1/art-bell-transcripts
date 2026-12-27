@@ -547,7 +547,7 @@ Well, thank you.
 All right.
 
 [00:42:37] Art Bell:  
-This would appear to be about it, I guess. Just a couple of more moments, and that's it. One half century old. Fifty. A half century. That sounds like so much, and yet it is so little. Even if I make it to a century, it's still nothing but just a blink of God's eye, and just you know something the Earth won't even bother shrugging about. It'll keep spinning long after all of us are gone. Centuries, eons after we're gone. Think about it. We'll be back.
+This would appear to be about it, I guess. Just a couple of more moments, and that's it. One half century old. 50. A half century. That sounds like so much, and yet it is so little. Even if I make it to a century, it's still nothing but just a blink of God's eye, and just you know something the Earth won't even bother shrugging about. It'll keep spinning long after all of us are gone. Centuries, eons after we're gone. Think about it. We'll be back.
 
 [00:44:46] Art Bell:  
 Due to circumstances beyond our control, we're not going to be able to bring you Art Bell right now. Seems he ran from the studio screaming moments ago. Just kidding. I seem to have made it. I seem to be here. This is interesting. I just was handed a note that says, "Please announce us, Art and Casey." Sign Mona now, as per Alan, who is my boss, so I guess I. Oh boy, check it out. Yeah.
@@ -574,7 +574,7 @@ And a friend of his staying overnight with him tonight. Casey is here. Casey, an
 Oh well, you're welcome. I just wanted to tell you that what you have in your hand is birthday greetings that I put together myself. It took me the better part of two days to do. I masterminded all of this, except for the card that you're going to play in the 1 o'clock hour from the CBC Radio Network. We wanted to let you know how we felt from the heart, and there's a very special birthday greeting to you that I hope you listen to and remember that it's been a long time since I've been behind a studio board, so mixing wasn't my best. No out cues, no time. Sorry about that.
 
 [00:47:42] Art Bell:  
-All right. Well, thank you all. Thank you. And here we are. So there you are. See, I seem to have made it to fifty. Well, let's see. I guess I could play one of these. Let's see what one of these sounds like. I've just been handed these. I have no idea what this is. So, no idea what's coming up whatsoever. Let's see what we've got here. Somewhere here.
+All right. Well, thank you all. Thank you. And here we are. So there you are. See, I seem to have made it to 50. Well, let's see. I guess I could play one of these. Let's see what one of these sounds like. I've just been handed these. I have no idea what this is. So, no idea what's coming up whatsoever. Let's see what we've got here. Somewhere here.
 
 [00:48:03] Jane Bell (recording):  
 Hi, honey. This is certainly a happy and auspicious occasion. Your fiftieth birthday.
@@ -608,7 +608,7 @@ We bought that house with you children in mind-a barn for Barbara's horse, a big
 Obviously, you survived the experience and have gone on to phenomenal success in your chosen field. I'd like you to know how much I treasure your frequent phone calls, the wonderful fax machine you sent us, those lovely flowers that arrive on special occasions, all the things so important and endearing to mothers. I'll close by saying how much I love you, and to express the hope that the next 50 years will be as exciting and rewarding as the first fifty. Again, happy birthday from both of us, honey.
 
 [00:50:59] Art Bell:  
-Oh, that's so sweet. That was my mom, and my mom, my mom was right on all counts. When I was two years old, I started taking stuff apart, and I guess her toaster was the very first victim. You know, at two years, you could barely drag the thing along, but I did. Then I began disassembling things and reassembling them into fashionable little electronic goodies of various sorts. And the bug bit, and it's always been there. And so my mom's dead right about all that. And yes, though it may give some weirdo gun control freaks out there some pleasure, I did potshot a few mailboxes with a BB gun. Thanks, Mom. Oh God, fifty. East of the Rockies, you're on the air. Good morning, sir.
+Oh, that's so sweet. That was my mom, and my mom, my mom was right on all counts. When I was two years old, I started taking stuff apart, and I guess her toaster was the very first victim. You know, at two years, you could barely drag the thing along, but I did. Then I began disassembling things and reassembling them into fashionable little electronic goodies of various sorts. And the bug bit, and it's always been there. And so my mom's dead right about all that. And yes, though it may give some weirdo gun control freaks out there some pleasure, I did potshot a few mailboxes with a BB gun. Thanks, Mom. Oh God, 50. East of the Rockies, you're on the air. Good morning, sir.
 
 [00:51:56] Caller 9 (Bob):  
 How are you?
@@ -1037,7 +1037,7 @@ True. But in modern times, I mean, I think haven't we lasted longer than the ave
 Well, that yes, all right. That may be so, and that may be underway right now. That was a good call. I enjoyed that. There is a change, undeniably. There is a change presently underway. All right. Well, now here's a little something. Now some of you know that I have a thing for Maria Muldaur. She is a gal who sings a song that is close to my heart because of the desert. You know how I love the desert. And a lot of times, particularly on a Friday night, Saturday morning, I will play Maria Muldaur and Midnight at the Oasis. And this is just to remind you of what it is. This is Maria Muldaur.
 
 [01:11:35] Art Bell:  
-Now somehow, look, I have just I found out about all of this moments ago. All right, when they walked in on me after the midnight Pacific Coast midnight news break, the moment at which I became fifty. See, there is the desert. So anyway, somehow my wife got hold of Maria Muldaur apparently, and the button I'm going to press now. I have no idea what's going to happen when I press these buttons has something to do with Maria Muldaur.
+Now somehow, look, I have just I found out about all of this moments ago. All right, when they walked in on me after the midnight Pacific Coast midnight news break, the moment at which I became 50. See, there is the desert. So anyway, somehow my wife got hold of Maria Muldaur apparently, and the button I'm going to press now. I have no idea what's going to happen when I press these buttons has something to do with Maria Muldaur.
 
 [01:12:13] Jane Bell (recording):  
 Hi, honey. This is-
@@ -1758,7 +1758,7 @@ And you know, sir, it just occurred to me. I've been around now as long as a qua
 Yeah, well, I'm 10 years behind you, and before you move on to your next caller, I kind of wanted to know what's going to happen to me in my 40s, based on what happened to you in your 40s. How did you change between 40 and 50?
 
 [01:47:55] Art Bell:  
-Oh, now that is a deep question, and the answer is that I'm a much better person than I was at forty, and a much better person than I was at twenty. And when I was sixteen, I was just pure hell. So I am getting a little better in a lot of ways.
+Oh, now that is a deep question, and the answer is that I'm a much better person than I was at 40, and a much better person than I was at 20. And when I was 16, I was just pure hell. So I am getting a little better in a lot of ways.
 
 [01:48:17] Caller 21 (Mike):  
 I think I was somewhat of a jerk at thirty.
@@ -1874,7 +1874,7 @@ Well, since you've mentioned it, I'm going to say this, and it's going to terror
 I think you might have just caused some people to drop their no toes. But
 
 [01:55:36] Art Bell:  
-Yeah, I know. But by the time you get to be fifty, who cares? See, I'm starting to feel like Barry Goldwater. That's one advantage of getting older. I mean, who gives a damn? At some point, if you can't say it the way you want to say it, then it's not worth doing. So I'm going to have fun with it. I'm going to say exactly what I want.
+Yeah, I know. But by the time you get to be 50, who cares? See, I'm starting to feel like Barry Goldwater. That's one advantage of getting older. I mean, who gives a damn? At some point, if you can't say it the way you want to say it, then it's not worth doing. So I'm going to have fun with it. I'm going to say exactly what I want.
 
 [01:55:52] Caller 23 (Jeff):  
 Well, if that's the kind of book you want to write, then that's definitely what I'd like to read. You know, and in response to your last caller there, the waste and fraud and abuse, you are responsible for it. You, you and others like you are the ones that keep electing people like Senator Byrd and others. So,
@@ -2278,7 +2278,7 @@ A.m. or p.m.?
 P.m., p.m.
 
 [02:14:05] Caller 30 (Jacqueline):  
-So it really isn't. You're not actually fifty till this afternoon.
+So it really isn't. You're not actually 50 till this afternoon.
 
 [02:14:09] Art Bell:  
 Well, look, I'm counting it this way. It's the seventeenth. It is the day of birth. Traditionally, we celebrate our day of birth, our day of birth, whatever time. I mean, isn't that really true?

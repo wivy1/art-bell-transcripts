@@ -1061,7 +1061,7 @@ And look out there who are ever thinking about sending us a check. You know, you
 I understand that a lot of physical, so-called physical illness, is psychosomatic. I think the evidence of that is in the placebo effect. That's pretty well documented. Do you believe that to be true?
 
 [01:18:25] Patch Adams:  
-Well, see, I don't divide things up like that. Physical, mental, spiritual. We're one organism. And for the last couple hundred years, science has tried to reduce us down to things: one cause, one thought. Maybe there are ten billion. Maybe there are that many factors on any given day. Certainly, the mind-body psychoneuroimmunology that's gotten a lot of play the last 25 years has clearly shown gigantic connections of things we already knew. Look tomorrow, go yell and bitch all day long at your spouse, and see how you feel at the end of the day. And then the next day, go and just have it be mushy and wonderful and sweet, and see how you feel at the end of the day. Duh.
+Well, see, I don't divide things up like that. Physical, mental, spiritual. We're one organism. And for the last couple hundred years, science has tried to reduce us down to things: one cause, one thought. Maybe there are 10 billion. Maybe there are that many factors on any given day. Certainly, the mind-body psychoneuroimmunology that's gotten a lot of play the last 25 years has clearly shown gigantic connections of things we already knew. Look tomorrow, go yell and bitch all day long at your spouse, and see how you feel at the end of the day. And then the next day, go and just have it be mushy and wonderful and sweet, and see how you feel at the end of the day. Duh.
 
 [01:19:20] Art Bell:  
 Well, that's right.

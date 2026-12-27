@@ -159,7 +159,7 @@ I mean it's really coming unglued. April. Let me give you some numbers real quic
 Sure.
 
 [00:10:51] Charles Watson:  
-Okay. In January, there were ten quakes measuring 6.0 or larger. Okay. In February, there were twenty. In March, there were fifteen. In April, there were seven. May there were seven, and already in the month of June there are eight in the first 10 days. So what it kind of says is that February and March were kind of a high cycle, you know. If you look at earthquake cycles, you don't want to look too closely at them. But you know, just kind of generally, you can kind of arm wave and say, "Well, gosh, February there was twenty, and March there were fifteen. That's that's pretty robust."
+Okay. In January, there were 10 quakes measuring 6.0 or larger. Okay. In February, there were 20. In March, there were 15. In April, there were 7. May there were 7, and already in the month of June there are 8 in the first 10 days. So what it kind of says is that February and March were kind of a high cycle, you know. If you look at earthquake cycles, you don't want to look too closely at them. But you know, just kind of generally, you can kind of arm wave and say, "Well, gosh, February there was twenty, and March there were fifteen. That's that's pretty robust."
 
 [00:11:27] Art Bell:  
 But when you track them this way, can you discern any pattern? Is there any pattern as far back as you can look? I don't know how far back you can look, but is there a discernible pattern?
