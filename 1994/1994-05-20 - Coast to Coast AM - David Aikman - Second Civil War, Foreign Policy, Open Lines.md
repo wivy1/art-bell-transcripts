@@ -3630,7 +3630,7 @@ Oh.
 And I was wondering if you.
 
 [03:19:53] Art Bell:  
-Well, I think probably the conversation went like this. I probably said, "Look, it's going to be depend on the nature of the conflict, and you're not fighting for a president." And I'm telling you that again right now. If we got into a war, now there'd be some marginal ones, but Korea. Let's take a possible example, Korea, and you would say, "I'm not going to go fight for this president? Well, you wouldn't be fighting for this president. You'd be fighting for your country.
+Well, I think probably the conversation went like this. I probably said, "Look, it's going to be depend on the nature of the conflict, and you're not fighting for a president." And I'm telling you that again right now. If we got into a war, now there'd be some marginal ones, but Korea. Let's take a possible example, Korea, and you would say, "I'm not going to go fight for this president"? Well, you wouldn't be fighting for this president. You'd be fighting for your country.
 
 [03:20:20] Caller 52 (Mike):  
 Would we now, though? With the way the government has taken control and decided to throw out the Constitution, are we fighting for our country anymore, or we fighting for their government? It's not our government anymore.

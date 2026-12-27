@@ -232,7 +232,7 @@ Okay, the first time I went is right after they arrested Schweitzer and Petersen
 Huh.
 
 [00:31:07] Caller 3 (Steve):  
-And I was allowed to make a phone call to my ex-wife. I spoke to her briefly for about two to three minutes, and then she cut me off. But it was basically I was trying to get her to let me talk to the children, and she he hawed around and she says, "Well, we're going to have to run up by our court system here. So call back in two days. And when I made that attempt, the FBI would not let me do it. They felt that it would be detrimental to their ongoing negotiations.
+And I was allowed to make a phone call to my ex-wife. I spoke to her briefly for about two to three minutes, and then she cut me off. But it was basically I was trying to get her to let me talk to the children, and she he hawed around and she says, "Well, we're going to have to run up by our court system here. So call back in two days." And when I made that attempt, the FBI would not let me do it. They felt that it would be detrimental to their ongoing negotiations.
 
 [00:31:47] Art Bell:  
 All right. Well, when some negotiators went in, namely Bo Gritz, he came out very discouraged, thinking it was probably going to end violently, and base and basically saying that he also had the impression that there were some, at least 10 or possibly 10, inside that compound slash farmhouse, whatever it is, who were being held against their will. Do you have anything on that?

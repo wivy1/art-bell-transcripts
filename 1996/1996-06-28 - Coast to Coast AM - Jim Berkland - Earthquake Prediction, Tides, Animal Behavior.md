@@ -608,7 +608,7 @@ Well, I might be a little more judicious on that. I see no reason to be right on
 Yeah, half a mile away.
 
 [00:33:53] Jim Berkland:  
-Okay, I was 20 miles away from the epicenter of the 7.1 World Series quake, and that's the only quake that ever frightened me. But ironically, I was just heading out the door. I was on the seventh floor of the county building here in Santa Clara County in San Jose, and most of the staff had already left to dash home and watch the game. And at 3 minutes after 5, I started out, and then I saw the phone, and I said, "Well, maybe I'll just check with the Berkeley Seismographic Station to see if my quake has happened yet. It could have been a five off the end of the county, and I might have missed it. So I dialed up the numbers, and I was within one or two digits of getting through when the quake struck.
+Okay, I was 20 miles away from the epicenter of the 7.1 World Series quake, and that's the only quake that ever frightened me. But ironically, I was just heading out the door. I was on the seventh floor of the county building here in Santa Clara County in San Jose, and most of the staff had already left to dash home and watch the game. And at 3 minutes after 5, I started out, and then I saw the phone, and I said, "Well, maybe I'll just check with the Berkeley Seismographic Station to see if my quake has happened yet. It could have been a five off the end of the county, and I might have missed it." So I dialed up the numbers, and I was within one or two digits of getting through when the quake struck.
 
 [00:34:30] Art Bell:  
 Oh, brother!

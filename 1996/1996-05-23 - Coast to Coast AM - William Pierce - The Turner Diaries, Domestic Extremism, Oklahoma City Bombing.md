@@ -343,7 +343,7 @@ And Timothy McVeigh, who I understand was a student of military science, must ha
 No question about it. But he is also known to have been, in effect, a student of yours. So combined with the chapter in your book and the fact that he regarded it almost as a bible, I mean, it makes the connection almost impossible to deny.
 
 [00:40:54] William Pierce:  
-Well, you know, I don't know what you think. Suppose a criminal goes out and hangs someone, and you say, "Well, look, we found a copy of this Western novel with him, and in this book, there is a hanging, and they used a rope. They used a rope in this hanging, this criminal also used a rope. He must have gotten the idea from reading this Western. I mean, that's that's stretching it. The fact is that if you want to hang somebody, you use a rope. If you want to blow up a building, you use a truck bomb with fertilizer.
+Well, you know, I don't know what you think. Suppose a criminal goes out and hangs someone, and you say, "Well, look, we found a copy of this Western novel with him, and in this book, there is a hanging, and they used a rope. They used a rope in this hanging, this criminal also used a rope. He must have gotten the idea from reading this Western." I mean, that's that's stretching it. The fact is that if you want to hang somebody, you use a rope. If you want to blow up a building, you use a truck bomb with fertilizer.
 
 [00:41:30] Art Bell:  
 Mm-hmm.
