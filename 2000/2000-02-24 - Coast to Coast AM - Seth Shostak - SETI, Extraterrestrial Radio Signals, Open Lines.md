@@ -2162,7 +2162,7 @@ That's not my business.
 Right.
 
 [02:26:13] Seth Shostak:  
-I'm not expert in that, and I can't afford to fly there anyway. And besides, if you tried to do that for even half the sightings that are reported every year, I don't think you'd get very far. But what has happened in the past is that you take, you know, maybe the hundred best cases, the ones that look most interesting, and you sort of scrutinize those. Now, the usual result is that 90% of them, and I think Larry may be aware of this, 90% of them,
+I'm not expert in that, and I can't afford to fly there anyway. And besides, if you tried to do that for even half the sightings that are reported every year, I don't think you'd get very far. But what has happened in the past is that you take, you know, maybe the 100 best cases, the ones that look most interesting, and you sort of scrutinize those. Now, the usual result is that 90% of them, and I think Larry may be aware of this, 90% of them,
 
 [02:26:37] Art Bell:  
 Yep,

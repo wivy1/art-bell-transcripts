@@ -23,7 +23,7 @@ Well, we've been at this what 20 some years, looking at the possibilities that t
 Yeah, you wrote the book, Mission … The Monuments of Mars.
 
 [00:02:07] Richard C. Hoagland:  
-City on the Edge of Forever. Yeah. A few years ago, like four or five years ago, a bunch of guys at Disney apparently got together and said, "Hey, let's make a Mars picture." Spurred on in part, and their deliberations went forward by the enormous success of the Pathfinder mission and the hundred plus million web hits and all that.
+City on the Edge of Forever. Yeah. A few years ago, like four or five years ago, a bunch of guys at Disney apparently got together and said, "Hey, let's make a Mars picture." Spurred on in part, and their deliberations went forward by the enormous success of the Pathfinder mission and the 100 plus million web hits and all that.
 
 [00:02:25] Art Bell:  
 Yeah.

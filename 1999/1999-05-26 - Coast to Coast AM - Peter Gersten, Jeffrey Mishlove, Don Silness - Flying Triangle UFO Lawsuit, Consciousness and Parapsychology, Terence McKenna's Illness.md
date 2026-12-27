@@ -960,7 +960,7 @@ I tend to be an optimist, but I think earlier we were talking about the focused 
 Yes.
 
 [01:08:18] Jeffrey Mishlove:  
-Of your audience, how it might be possible for a million people or so who are listening right now to focus their attention simultaneously on creating a better world and on creating for each person becoming the best person they can be. That can make a difference.
+Of your audience, how it might be possible for 1 million people or so who are listening right now to focus their attention simultaneously on creating a better world and on creating for each person becoming the best person they can be. That can make a difference.
 
 [01:08:40] Art Bell:  
 I believe that. That's the one little hope that I'm holding on to, in the middle of all these otherwise seemingly negative things. I mean, you talk about the Antarctic, you talk about ice fields that are slipping and sliding and breaking off and melting, and you talk about weather across America that's becoming more violent by the day, nearly. Things that are going wrong in the environment, otherwise just like this thing in the Great Lake. Imagine that, the plankton with a cancer. Now, maybe Americans have had so much news of this sort that they're kind of numb to it.

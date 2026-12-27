@@ -3230,7 +3230,7 @@ Yeah, you know, like hundreds of thousands-well, not maybe hundreds of smokers s
 Here are my cigarettes. Cuff me.
 
 [02:49:11] Caller 54 (John):  
-Well, you know, maybe if there were two thousand smokers lighting up in front of a jail that had one hundred and fifty, two hundred cells, and you know, we want to turn ourselves in. You know, smokers from around the country busting in.
+Well, you know, maybe if there were 2,000 smokers lighting up in front of a jail that had 150, 200 cells, and you know, we want to turn ourselves in. You know, smokers from around the country busting in.
 
 [02:49:25] Art Bell:  
 Well,

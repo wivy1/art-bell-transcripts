@@ -874,7 +874,7 @@ Well, that is a significant potential. In fact, a crop duster, if it were retrof
 In your scenario, how many people might be affected?
 
 [01:19:53] Philip M. Tierno:  
-Literally everyone that was in that New York City Times Square environment, and everyone down the path that would have gone outside, even to walk their dog, as the flow of spores came towards the city, carried by the jet stream. It would have been catastrophic. Hundreds of thousands, if not a million, individuals, at least would have been affected.
+Literally everyone that was in that New York City Times Square environment, and everyone down the path that would have gone outside, even to walk their dog, as the flow of spores came towards the city, carried by the jet stream. It would have been catastrophic. Hundreds of thousands, if not 1 million, individuals, at least would have been affected.
 
 [01:20:25] Art Bell:  
 So you weren't really surprised when the FAA grounded all crop dusters.

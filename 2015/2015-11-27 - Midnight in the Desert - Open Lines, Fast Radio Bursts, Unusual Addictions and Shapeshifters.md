@@ -1971,7 +1971,7 @@ I don't. I think we're still in this. I don't think we're paranoid against alien
 Well, okay, think about this. Think about how horrible it would be if we did get in communication with aliens, and all they wanted to do was speak to Putin.
 
 [01:41:40] Caller 21:  
-I know, or some other country. You know, I mean, and I'm not American centric that it should be us. I mean, I think there's a huge chance that aliens come here and they look at America with, you know, a military force that's the greatest size of all the first ten countries combined, and be like, whoa.
+I know, or some other country. You know, I mean, and I'm not American centric that it should be us. I mean, I think there's a huge chance that aliens come here and they look at America with, you know, a military force that's the greatest size of all the first 10 countries combined, and be like, whoa.
 
 [01:41:59] Art Bell:  
 Well, I mean, they might want to just speak to the Swiss. You could understand that,

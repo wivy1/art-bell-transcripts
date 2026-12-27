@@ -1436,7 +1436,7 @@ We had 30,000, 30,000 atomic and hydrogen bombs at the height of the Cold War, a
 And we've been reducing ours. At what sort of rate? What percentage do we have left of what we had at the height?
 
 [01:55:41] Michio Kaku:  
-Well, you know, the strategic bombs have been regulated by arms agreements, and so we're now down to the thousand, a few thousand, you know, in about five thousand range. So it's come down
+Well, you know, the strategic bombs have been regulated by arms agreements, and so we're now down to the thousand, a few thousand, you know, in about 5,000 range. So it's come down
 
 [01:55:53] Art Bell:  
 From 30,000 at the height to 5,000 now.

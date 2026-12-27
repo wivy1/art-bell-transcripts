@@ -2691,7 +2691,7 @@ Yes, it's a very strong.
 Very strong word. So I better not use that. Let's see, what would be the right word to measure what I'm trying to say, other than sentient? Autonomous, I guess, is as good a word as any. It was something that becomes autonomous because it is got such a quite or such a measure of sentience, I don't know. How do you measure these things? I really don't know.
 
 [02:01:42] Ron Fink:  
-I personally set up sixteen capabilities that I thought defined sentience.
+I personally set up 16 capabilities that I thought defined sentience.
 
 [02:01:50] Art Bell:  
 Really?
@@ -2703,7 +2703,7 @@ That work together to provide sentience. And starting in the '70s, when I first 
 Yes,
 
 [02:02:00] Ron Fink:  
-I decided to do some of those sixteen capabilities.
+I decided to do some of those 16 capabilities.
 
 [02:02:05] Art Bell:  
 Can you reel a few of them off?

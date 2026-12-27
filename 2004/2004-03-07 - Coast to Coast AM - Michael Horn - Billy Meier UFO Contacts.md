@@ -1652,7 +1652,7 @@ Yes, sir. I'm not saying I believe or disbelieve any of it. I've been listening 
 Yes.
 
 [02:17:15] Caller 2:  
-Why didn't these people go with him in the woods to see it, along with these other hundred people? Saw at the time.
+Why didn't these people go with him in the woods to see it, along with these other 100 people? Saw at the time.
 
 [02:17:21] Art Bell:  
 That's all right. Good point. It's a good question. Thank you. Yeah, why not? Why not have group sightings?

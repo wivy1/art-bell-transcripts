@@ -1322,7 +1322,7 @@ Okay. Well, when we took high school chemistry, it was so simple. The universe i
 Right.
 
 [01:40:25] Michio Kaku:  
-And everywhere we looked in the heavens with our instruments, we just picked up radiation from those hundred elements. But there was a problem, and the problem is that if you look at our Milky Way galaxy, it spins too fast for its own good. If you look at Newton's laws of motion and you have a spinning galaxy, it should fly apart. Now we've looked at hundreds of galaxies; they all spin too fast for their own good. They should fly apart. Therefore, something has to hold them together, and that's what dark matter is. And dark matter makes up, as we now know, about 95% of the mass of the universe. The universe is mainly dark.
+And everywhere we looked in the heavens with our instruments, we just picked up radiation from those 100 elements. But there was a problem, and the problem is that if you look at our Milky Way galaxy, it spins too fast for its own good. If you look at Newton's laws of motion and you have a spinning galaxy, it should fly apart. Now we've looked at hundreds of galaxies; they all spin too fast for their own good. They should fly apart. Therefore, something has to hold them together, and that's what dark matter is. And dark matter makes up, as we now know, about 95% of the mass of the universe. The universe is mainly dark.
 
 [01:41:04] Art Bell:  
 Okay, professor. Didn't people traditionally think that gravitational attraction kept things together?

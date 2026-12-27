@@ -1055,7 +1055,7 @@ Okay. Try to make it really succinct here. I had developed this pattern light th
 So a transference of a generated vision or whatever it was you saw. Okay, I get it.
 
 [01:35:37] Caller 4 (Plasmon Polariton):  
-It was a group of six who were actively seeing the vision, and the other ones started picking up on it. The other hundred and some people.
+It was a group of six who were actively seeing the vision, and the other ones started picking up on it. The other 100 and some people.
 
 [01:35:43] Art Bell:  
 Right. Okay. I think we've got it, Loyd.

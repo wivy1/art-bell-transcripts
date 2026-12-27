@@ -21,7 +21,7 @@ All right, Peter, you're here tonight from New Jersey because there's some hot s
 Well, I don't think we'll have to get to having Peter depose me. He and I have exchanged a couple of emails on this, and I actually support his work to the hilt. I think he's doing a wonderful job. I did consent in one of my emails to him to contact these individuals and request their permission to release their names and addresses to Peter so he may contact them. I think Peter is probably dissatisfied because I haven't done that yet. But on the other hand, he probably doesn't understand how busy I've been for about the last two months. It's been inhumanly busy, and I'll get in touch with him when I get back to Seattle. But I don't think it'll have to come down to his deposing me. After all, that's a very expensive process in terms of time and treasury. I think we can avoid that. I will do the best I can to put him in touch with these individuals, and he can proceed from there. I frankly think it's a good idea. I agree with Peter.
 
 [00:07:38] Art Bell:  
-And what about your counterpart, Doctor Steven Greer? As you know, he claims to have, what, a hundred names, a couple hundred names of people with very critical information. Peter Davenport is probably going to attempt to depose him as well, or at least talk-
+And what about your counterpart, Doctor Steven Greer? As you know, he claims to have, what, 100 names, a couple hundred names of people with very critical information. Peter Davenport is probably going to attempt to depose him as well, or at least talk-
 
 [00:07:54] Peter Davenport:  
 Peter Gersten will. Yeah.

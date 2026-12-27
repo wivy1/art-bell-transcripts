@@ -1119,7 +1119,7 @@ Well, NASA is certainly in the let's go find life business, but they're also in 
 Peter? Peter, if we could travel in space much better than the speed of light, and we could go visit right now many worlds with I don't know the probability of life based on water and all the things that we're familiar with, and we could zoom around and visit these planets. Would it be your view that what we would find is a bunch of perhaps signs of ancient civilizations that have self-immolated or been destroyed one way or the other?
 
 [01:57:45] Peter Ward:  
-Well, it's my guess that if we could go to the hundred nearest stars, and we now know that virtually every star has planets,
+Well, it's my guess that if we could go to the 100 nearest stars, and we now know that virtually every star has planets,
 
 [01:57:52] Art Bell:  
 Yes.
@@ -1131,7 +1131,7 @@ This is much more optimistic than in Sagan's day.
 Certainly.
 
 [01:57:55] Peter Ward:  
-So let's go to the hundred nearest stars, and go star system by star system by star system. The vast majority of them are not going to have Earth-like planets that are habitable. They may have had Earth-like planets, but we now know that the vast majority of systems we've seen have Jupiters, hot Jupiters that are present in highly elliptical orbits.
+So let's go to the 100 nearest stars, and go star system by star system by star system. The vast majority of them are not going to have Earth-like planets that are habitable. They may have had Earth-like planets, but we now know that the vast majority of systems we've seen have Jupiters, hot Jupiters that are present in highly elliptical orbits.
 
 [01:58:16] Art Bell:  
 So we're going to find a lot of dead planets.

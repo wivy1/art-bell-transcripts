@@ -500,7 +500,7 @@ There's a lot of scenarios there. Some I've read some different scenarios where 
 Good point.
 
 [01:04:52] Steven Starr:  
-You know, There's a lot of, but I you know I don't the thing that differs about when you talk about North Korea, there would be it would be a nightmare. There might be as many people killed in that as you know, there might be 10 or 20 or 50 million people killed in a nuclear war with that. But it's still I don't think you have to have the like a hundred, say the hundred detonations that we talked about in India and Pakistan, but before you create this global smoke layer, you know, so there is sort of a threshold for the whole nuclear winter process, but it hasn't really been defined as such.
+You know, There's a lot of, but I you know I don't the thing that differs about when you talk about North Korea, there would be it would be a nightmare. There might be as many people killed in that as you know, there might be 10 or 20 or 50 million people killed in a nuclear war with that. But it's still I don't think you have to have the like 100, say the 100 detonations that we talked about in India and Pakistan, but before you create this global smoke layer, you know, so there is sort of a threshold for the whole nuclear winter process, but it hasn't really been defined as such.
 
 [01:05:30] Art Bell:  
 Professor, what do we know about North Korea's bombs? We have monitored any number of, and I've heard mixed things, you know, like it was a partial dud or, in other words, what do we think we know about where they are?

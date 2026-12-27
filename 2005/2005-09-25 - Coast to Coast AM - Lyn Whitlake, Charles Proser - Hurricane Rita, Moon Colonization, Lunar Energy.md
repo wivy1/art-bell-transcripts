@@ -125,7 +125,7 @@ I'm actually in Toronto.
 You're in Toronto. All right. I had kind of, as you know, what I billed as a rumor because it was from a listener that there were a number of birds dead in your area. What have you heard?
 
 [00:20:37] Caller 1:  
-I'm actually taking a look at it right now. I heard this yesterday, and they've actually they actually found thirty dead. They say animals, so I guess it's a combination of birds, and I guess other rodents and things like that. But it was actually found on a golf course.
+I'm actually taking a look at it right now. I heard this yesterday, and they've actually they actually found 30 dead. They say animals, so I guess it's a combination of birds, and I guess other rodents and things like that. But it was actually found on a golf course.
 
 [00:20:53] Art Bell:  
 On a golf course, yeah. She mentioned that.

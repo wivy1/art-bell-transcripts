@@ -864,7 +864,7 @@ It certainly is, and I'm Art Bell. My guest is Chris Conrad. We are having a dis
 Back to it we go. Chris Conrad and my caller on line one. Caller, go ahead.
 
 [01:31:51] Caller 5 (Kelly):  
-Yeah, all right. The point that I wanted to speak to is what marijuana smoking does to the brain. All right. The norepinephrine, the serotonin, and the dopamine that we're just starting to fine tune and find out about. There's a good hundred and fifty more of those brainamines and neurotransmitters that we have no idea what they even do, but we know that they're strongly connected to mood. When you smoke marijuana, if you ever seen what that looks like through an MRI imaging machine, it looks like the Fourth of July.
+Yeah, all right. The point that I wanted to speak to is what marijuana smoking does to the brain. All right. The norepinephrine, the serotonin, and the dopamine that we're just starting to fine tune and find out about. There's a good 150 more of those brainamines and neurotransmitters that we have no idea what they even do, but we know that they're strongly connected to mood. When you smoke marijuana, if you ever seen what that looks like through an MRI imaging machine, it looks like the Fourth of July.
 
 [01:32:29] Art Bell:  
 All right, that's a fair question. The effect on the brain, Chris. How much do we know, and how much don't we know?

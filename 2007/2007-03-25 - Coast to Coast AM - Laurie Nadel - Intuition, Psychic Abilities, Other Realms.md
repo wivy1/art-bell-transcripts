@@ -621,13 +621,13 @@ We're going through a period of, I hate to throw this back at you, but we're goi
 And I would agree with you because I think that they're from a an ecological point of view or from a scientific point of view there are too many factors involved for us to be able to determine the best for the whole in every case. And I think.
 
 [01:11:50] Art Bell:  
-Do you have any sense, Doctor, whether one mind with a strong intent versus a million minds with a single strong intent, make any difference at all?
+Do you have any sense, Doctor, whether one mind with a strong intent versus 1 million minds with a single strong intent, make any difference at all?
 
 [01:12:06] Laurie Nadel:  
 Of course, of course, the mind with intent makes a difference. It's not a question. You know, it reminds me of the story of the boy who was walking along the sea, and there were thousands of starfish that had been washed ashore, and he started picking them up and throwing them back into the ocean. And I believe it was a physicist actually told the story. He came up to the boy and he said, "What are you doing?" And the boy said, "Well, I'm throwing these starfish back into the sea so they don't die." And the physicist said, "But the beach is filled with them. There are thousands here. You can't possibly hope to make a difference," and the boy picked up a starfish and said, "Well, to this one it makes a difference," and he threw it back into the sea.
 
 [01:12:53] Art Bell:  
-A nice story, but again, my question was whether you believe there is a difference between one mind with a specific intent and a million minds with specific intent. In other words, is there a collective increase in the amount of effect that there can be with the number of minds applying themselves to a single purpose?
+A nice story, but again, my question was whether you believe there is a difference between one mind with a specific intent and 1 million minds with specific intent. In other words, is there a collective increase in the amount of effect that there can be with the number of minds applying themselves to a single purpose?
 
 [01:13:19] Laurie Nadel:  
 I think with the number of minds applying themselves to a single purpose, yes, you can see very powerful effects. And unfortunately, what history has shown us very often are the negative effects. I'm thinking of, for example, the kind of empire of death that was built at Birkenau in the Nazi era, which was really the result of a kind of very cultivated and destructive intelligence that was very systematic and which, you know, millions of people participated. We very often see the results. Say, the attack of September 11th was kind of the pathological cultivation of hatred of a lot of people and the focused intent of several people, all kind of fusing together to produce that that particular event.
