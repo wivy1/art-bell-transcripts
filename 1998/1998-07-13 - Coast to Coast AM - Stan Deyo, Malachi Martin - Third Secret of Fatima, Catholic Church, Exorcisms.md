@@ -1644,13 +1644,19 @@ Yes, yes, I believe that is. And actually, this was all predicted by Nostradamus
 Yes, a lot of it was predicted, but Nostradamus can be read more than one way, you know. But to get back to the actual Yallop theory, the there are a lot of things in David Yallop that are unsubstantiated, like, for instance, he says that he spent, I think, 200 hours talking to the secretary of that Pope who died after 34 days as Pope. But I know that that secretary very well. He never saw Yallop's face or heard his voice. But anyway, as regards the, we didn't need anything to tell us that there were Vatican scandals about money as of nineteen, what 1974, '75, there's been a lot of trouble with money. That now the death of that Pope John Paul I is very suspicious.
 
 [02:25:46] Caller 10:  
-Yeah. It also said that when the housekeeper came in the morning and discovered the Pope was dead, he was still clutching those papers that he was going to read before the hierarchy of the church. And there was a bottle, a medicine bottle, on the table which was poison, and that's how he was killed through poison. And they said when he was injected with embalming fluid because they didn't want to have an autopsy that would reveal the poison in his bloodstream. Okay,
+Yeah. It also said that when the housekeeper came in the morning and discovered the Pope was dead, he was still clutching those papers that he was going to read before the hierarchy of the church. And there was a bottle, a medicine bottle, on the table which was poison, and that's how he was killed through poison. And they said when he was injected with embalming fluid because they didn't want to have an autopsy that would reveal the poison in his bloodstream. Now, is that true?
 
 [02:26:16] Art Bell:  
-I've heard all these stories when I saw Father.
+Okay, I've heard all these stories myself, Father.
 
 [02:26:18] Malachi Martin:  
-Yeah, yeah, some of them are accurate, some of them are inaccurate. The certain it is that there are some mysterious circumstances in the death of Pope. He didn't die naturally. Nobody believes he did. The details are left to the imagination of people like David Yallop. And I have nothing to share on that at all, except say that John Paul I was probably done in. Who did it? Well, if you would ask my opinion, but it takes a long time to explain it. We haven't got that time. It's a lot of men within and outside the Vatican who could not put up with the reforms that he was going to inaugurate,
+Yeah, yeah, some of them are accurate, some of them are inaccurate. Certain it is that there are some mysterious circumstances in the death of that Pope. He didn't die naturally. Nobody believes he did. The details are left to the imagination of people like David Yallop.
+
+[02:26:38] Art Bell:  
+Hmm.
+
+[02:26:39] Malachi Martin:  
+And I have nothing to share on that at all, except say that John Paul I was probably done in. Who did it? Well, if you would ask my opinion, but it takes a long time to explain it. We haven't got that time. It's a lot of men within and outside the Vatican who could not put up with the reforms that he was going to inaugurate,
 
 [02:27:06] Art Bell:  
 And you and I asked you this earlier. You don't really rule out that kind of violence in the coming days, do you?
@@ -1821,19 +1827,31 @@ Oh, I understand. But that's my experiences is very deeply involved. So I absolu
 All right. Thank you very much, and take care. First-time caller line. You're on the air with Father Malachi Martin. Hello.
 
 [02:33:06] Caller 14 (Wayne):  
-Hello, this is Wayne somewhere in Kentucky, trucking across America.
+Hello, Art. This is Wayne somewhere in Kentucky, trucking across America.
 
 [02:33:10] Art Bell:  
-In a truck in Kentucky somewhere. Okay. Yeah.
+In a truck in Kentucky somewhere. Okay?
 
 [02:33:13] Caller 14 (Wayne):  
-Question for Father. Yes. Isn't it written in the Good Book that evil has to be requested to come into your home?
+Yeah. Question for Father.
+
+[02:33:15] Malachi Martin:  
+Yes.
+
+[02:33:15] Caller 14 (Wayne):  
+Isn't it written in the Good Book that evil has to be requested to come into your home?
 
 [02:33:22] Malachi Martin:  
 Yes, it is.
 
 [02:33:23] Caller 14 (Wayne):  
-In regards to Benjamin Creme of last week, there this malevolent spirit of his. Yes. It's waiting for everybody to request it to come into their home through all these NBC, ABC, or something like that. Wouldn't you consider that a evil requesting to come into everybody's home by turning on the channel?
+In regards to Benjamin Creme of last week, there, this malevolent spirit of his-
+
+[02:33:30] Malachi Martin:  
+Yes.
+
+[02:33:30] Caller 14 (Wayne):  
+It's waiting for everybody to request it to come into their home through one of these NBC, ABC, or something like that. Wouldn't you consider that a evil requesting to come into everybody's home by turning on the channel?
 
 [02:33:46] Malachi Martin:  
 I didn't hear this particular broadcast, so I'm not able to say.
@@ -1854,10 +1872,16 @@ Yes.
 that this Maitreya will make himself known through some large broadcast media to the world.
 
 [02:34:12] Malachi Martin:  
-Oh, see, see. Well, if he said that, well, let's wait and see.
+Oh, I see. I see. Well, if he said that, well, let's wait and see.
 
 [02:34:17] Art Bell:  
-That's all. That's all we can do.
+That's all.
+
+[02:34:18] Malachi Martin:  
+That's-
+
+[02:34:18] Art Bell:  
+That's all we can do.
 
 [02:34:20] Malachi Martin:  
 That's all we can do.

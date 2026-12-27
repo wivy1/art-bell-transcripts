@@ -1568,7 +1568,13 @@ You'd be dead back there only.
 Oh, no kidding! So if you went back to 1500 and somebody ran you through with a sword, you'd be okay here, unless you were locked back there and then you'd be in trouble. Or you're not sure about that?
 
 [01:19:21] Steven Gibbs:  
-No. Well, if you died in another time period, let's see, if somebody ran a sword through you in another time period, for example, you'd die in the other time period.
+No. Well, if you died in another time period, let's see, if somebody ran a sword through you in another time period, for example.
+
+[01:19:31] Art Bell:  
+Exac-
+
+[01:19:32] Steven Gibbs:  
+You'd die in the other time period.
 
 [01:19:33] Art Bell:  
 Yep.
@@ -1583,7 +1589,13 @@ But would you come back here and be alive? Maybe with a sword.
 Not if you're dead, I mean-
 
 [01:19:43] Art Bell:  
-Okay, so in other words, dead is dead. All right, Art. How does Miss Gibbs know that an ICBM, the one you talk about, wasn't being launched to break up, say, a meteor? In other words, how do you know that it was a war that was underway that you saw?
+No. Okay, so in other words, dead is dead. All right.
+
+[01:19:46] Steven Gibbs:  
+Yeah.
+
+[01:19:46] Art Bell:  
+Art, how does Miss Gibbs know that an ICBM, the one you talk about, wasn't being launched to break up, say, a meteor? In other words, how do you know that it was a war that was underway that you saw?
 
 [01:20:00] Steven Gibbs:  
 The reason why I knew that was because I saw bodies falling from the sky.
@@ -1592,7 +1604,7 @@ The reason why I knew that was because I saw bodies falling from the sky.
 Oh God.
 
 [01:20:06] Steven Gibbs:  
-From from the how can I put it the air battle that was going on.
+From the- how can I put it? The air battle that was going on.
 
 [01:20:16] Art Bell:  
 I see.
