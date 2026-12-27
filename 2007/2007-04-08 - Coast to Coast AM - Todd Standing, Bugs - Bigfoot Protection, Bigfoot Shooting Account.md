@@ -1371,7 +1371,7 @@ You want it from the beginning?
 Yes, sir.
 
 [01:59:29] Bugs:  
-Okay. I believe this is either December '76 or January '77. Me and a couple buddies of mine, by the name of Bird Dog and Jim, were out hunting. Back and during that period of time, these varmints, coyotes, bobcats, coons, boy, they bring a lot of money. There was a lot of nights we'd go out and hunt all night, come home with $2,000. So this particular night, we was back up north and we were making our run toward the house, and it's probably 4:30, five o'clock in the morning.
+Okay. I believe this is either December '76 or January '77. Me and a couple buddies of mine, by the name of Bird Dog and Jim, were out hunting. Back and during that period of time, these varmints, coyotes, bobcats, coons, boy, they bring a lot of money. There was a lot of nights we'd go out and hunt all night, come home with $2,000. So this particular night, we was back up north and we were making our run toward the house, and it's probably 4:30, 5 o'clock in the morning.
 
 [02:00:01] Art Bell:  
 And by the way, this is in Texas.

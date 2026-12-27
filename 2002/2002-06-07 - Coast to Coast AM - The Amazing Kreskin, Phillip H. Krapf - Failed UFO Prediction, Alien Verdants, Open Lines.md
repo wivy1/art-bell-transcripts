@@ -158,7 +158,7 @@ May I finish?
 Yeah, yeah, finish.
 
 [00:11:43] The Amazing Kreskin:  
-Well, thanks to NBC, and there, and obviously, people know about the traffic jams on the Las Vegas Boulevard last night. As it turns out, at ten, at eleven o' three,
+Well, thanks to NBC, and there, and obviously, people know about the traffic jams on the Las Vegas Boulevard last night. As it turns out, at ten, at 11:03,
 
 [00:11:58] Art Bell:  
 Somebody saw some.
@@ -202,7 +202,7 @@ Yeah, but that's what you did.
 That's what you did. That's what you did. You you did terrorism. You did terrorism.
 
 [00:13:11] The Amazing Kreskin:  
-Well, but I'd like to finish. I'd like to finish what happened. As I've said since Monday, from a quarter of ten to midnight was the time spectrum of this whole phenomena. At eleven o' at eleven o' three, as the crews were packing. Now, the suggestion I planted in the minds of the 41 people was basically something of a green light type effect. Although some people were crying because they felt noise and vibrations and so forth, but that's a very subjective phenomena.
+Well, but I'd like to finish. I'd like to finish what happened. As I've said since Monday, from a quarter of ten to midnight was the time spectrum of this whole phenomena. At eleven o' at 11:03, as the crews were packing. Now, the suggestion I planted in the minds of the 41 people was basically something of a green light type effect. Although some people were crying because they felt noise and vibrations and so forth, but that's a very subjective phenomena.
 
 [00:13:43] Art Bell:  
 41 people.

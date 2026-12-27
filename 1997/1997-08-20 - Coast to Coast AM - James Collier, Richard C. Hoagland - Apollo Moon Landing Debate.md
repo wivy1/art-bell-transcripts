@@ -2724,7 +2724,7 @@ I'm suspicious of his representation of that incident.
 Okay.
 
 [03:12:25] James Collier:  
-Well, I mean the public can hear it. They couldn't fit the rover into the side of theLEM that made Apollo fifteen, sixteen, and seventeen a total fraud because it was never there.
+Well, I mean the public can hear it. They couldn't fit the rover into the side of the LEM that made Apollo fifteen, sixteen, and seventeen a total fraud because it was never there.
 
 [03:12:38] Richard C. Hoagland:  
 And Jim, you understand there were different LMs for different blocks.

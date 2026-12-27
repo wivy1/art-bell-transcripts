@@ -2237,7 +2237,7 @@ Yeah, I was trying to call in that night. Actually, I had emailed you. I know yo
 That night?
 
 [02:18:58] Caller 12 (Avery):  
-That exact night. I had listened to you on the internet most of the time, and my wife, we had taken, given her a bath, put her to bed, and I think roughly it was right around what, 12:30, one o'clock somewhere in that area. And my wife works, you know, swing shift, so we're finishing up the dishes and everything.
+That exact night. I had listened to you on the internet most of the time, and my wife, we had taken, given her a bath, put her to bed, and I think roughly it was right around what, 12:30, 1 o'clock somewhere in that area. And my wife works, you know, swing shift, so we're finishing up the dishes and everything.
 
 [02:19:12] Art Bell:  
 Yes, sir.

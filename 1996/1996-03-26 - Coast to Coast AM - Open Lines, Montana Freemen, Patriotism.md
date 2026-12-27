@@ -1700,7 +1700,7 @@ So that comet that disappeared will reappear.
 Cool. That ought to be. That ought to be. Will the moon? In what phase will the moon be?
 
 [01:59:59] Caller 21 (Jason):  
-At that point, it will be at its fullest point. It goes full at twelve o seven.
+At that point, it will be at its fullest point. It goes full at 12:07.
 
 [02:00:08] Art Bell:  
 Yes.

@@ -2864,7 +2864,7 @@ I heard a report. I've given up on listening to American news. As a matter of fa
 Right.
 
 [03:12:31] Caller 35:  
-Right. A little after three in the morning, about 3:15 a.m. through CBC.
+Right. A little after 3 in the morning, about 3:15 a.m. through CBC.
 
 [03:12:37] Art Bell:  
 Right.

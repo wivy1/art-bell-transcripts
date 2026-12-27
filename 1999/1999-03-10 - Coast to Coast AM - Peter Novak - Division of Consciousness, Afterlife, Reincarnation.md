@@ -1977,7 +1977,7 @@ Found out that he was okay.
 Are you serious, though?
 
 [02:29:35] Caller 19 (Brian):  
-Yeah, it was amazing. I mean, I was like, I totally believe it now. I mean, I was so amazed. So I just had to call and tell you that it was an amazing experience for me to just the voice just said, wake up, and I woke up, and it was exactly three o'clock. I mean, it was not 3:01, 2:59; it was exactly three o'clock. It was amazing. I was just, I mean, thunderstruck.
+Yeah, it was amazing. I mean, I was like, I totally believe it now. I mean, I was so amazed. So I just had to call and tell you that it was an amazing experience for me to just the voice just said, wake up, and I woke up, and it was exactly 3 o'clock. I mean, it was not 3:01, 2:59; it was exactly 3 o'clock. It was amazing. I was just, I mean, thunderstruck.
 
 [02:29:53] Art Bell:  
 Well, I was awake through the beginning of his operation, and when I woke up, I ran to my answering machine to get a message, and there was nothing there. So I called a cell number that I happen to have and got at least the word that he had come through the surgery alive. Now, you know, still don't give up. I mean, keep going.

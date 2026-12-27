@@ -92,7 +92,7 @@ It was quite a ride this morning, and I've just learned about all I know about e
 Well, what kind of ride? Describe it.
 
 [00:05:43] Peter Davenport:  
-Well, several things. There was an initial shock, and within a second or two, I looked at my watch. It occurred about 10:54:40, fifty-four minutes and forty seconds after ten o'clock.
+Well, several things. There was an initial shock, and within a second or two, I looked at my watch. It occurred about 10:54:40, 54 minutes and 40 seconds after 10 o'clock.
 
 [00:05:57] Art Bell:  
 Great presence of mind.

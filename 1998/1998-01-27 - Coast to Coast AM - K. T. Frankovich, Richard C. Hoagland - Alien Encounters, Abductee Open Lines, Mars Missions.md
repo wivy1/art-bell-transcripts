@@ -1636,7 +1636,7 @@ Of this ancient ritual pattern, because I ran the pattern for Washington tonight
 Yes.
 
 [01:57:05] Richard C. Hoagland:  
-The speech started at nine o'clock, about 9:05, 9:08, right?
+The speech started at 9 o'clock, about 9:05, 9:08, right?
 
 [01:57:09] Art Bell:  
 Right.
