@@ -1940,19 +1940,25 @@ Yeah, I've tried to listen before with a squelcher, but down low it is just nois
 Well, it depends on the pass. I mean, when Mir is more or less over you, or within degrees of over you, it's an extremely strong signal because there's nothing in the way. It's VHF. It's like the highest tower in the world.
 
 [02:42:33] Caller 19:  
-You know, I know that you and Bob, I think over there in San Jose, there were talking about it one time several years ago. I guess it passed overhead. Either he had his.
+You know, I know that you and Bob, I think over there in San Jose there-
+
+[02:42:38] Art Bell:  
+Mm-hmm.
+
+[02:42:38] Caller 19:  
+Were talking about it one time several years ago. I guess it passed overhead. Either he had his.
 
 [02:42:44] Art Bell:  
 Oh, I've talked to Mir several times. I talked to Mir about a month and a half ago. I had a very nice conversation with him.
 
 [02:42:52] Caller 19:  
-Huh. I see. Is there any way with Hong Kong going back to reverting back to China? Is there any way you'd be able to get some recordings off of some kind of a website where it the ceremony would be taking place, and possibly replay them back on your program? You know, for the people.
+Uh-huh. I see. Is there any way with Hong Kong going back to reverting back to China, is there any way you'd be able to get some recordings off of some kind of a website where it the ceremony would be taking place, and possibly replay them back on your program? You know, for the people that-
 
 [02:43:11] Art Bell:  
-No, if I want to know what's going on, I'll just call Emily Lau in Hong Kong, and she'll tell me.
+No, if I want to know what's going on, I'll just call Emily Lau in Hong Kong, and she'll tell me. All right?
 
-[02:43:15] Caller 19:  
-All right. Well, would you think of being able to do it on the? You see, the thirtieth here would be the first over there, so it would have to be.
+[02:43:17] Caller 19:  
+Well, would you think you'd be able to do that on the- You see, the thirtieth here would be the first over there, so it would have to be.
 
 [02:43:25] Art Bell:  
 Yeah, I'll see if I can arrange it. I've got Emily's number in Hong Kong, so we'll see.

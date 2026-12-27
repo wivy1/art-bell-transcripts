@@ -2242,10 +2242,10 @@ Absolutely.
 Oh, is I have a question? Is it true that that he says there's buildings or something or structures on the moon?
 
 [01:55:06] Art Bell:  
-Right. Go listen to the radio. On the wild card line, you're on the air with Richard C. Hoagland. Good evening. Good morning, actually.
+Right. Go listen to the radio. On the wild card line, you're on the air with Richard Hoagland. Good evening. Good morning, actually.
 
 [01:55:13] Caller 3 (Dick):  
-All right. I have a question.
+Art, I have a question.
 
 [01:55:14] Art Bell:  
 All right. Where are you?
@@ -2266,7 +2266,7 @@ I hear you. Yes.
 Art, I gotta tell you, man, it's off the subject, but you're peddling.
 
 [01:55:25] Art Bell:  
-Well, no, no, no, no. It's not off the subject. You're not on the air. On the first-time caller line, you're on the air with Richard C. Hoagland. Hello.
+Well, no, no, no, no. It's not off the subject. You're not on the air. On the first-time caller line, you're on the air with Richard Hoagland. Hello.
 
 [01:55:32] Caller 4:  
 Hi.

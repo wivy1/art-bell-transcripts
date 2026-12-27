@@ -449,10 +449,16 @@ Thank you, Art.
 Take care. Wildcard line, you're on the air. Hello.
 
 [00:31:04] Caller 11 (Brandi):  
-Oh, caller. Sure,
+Oh, hello.
 
 [00:31:06] Art Bell:  
-Turn your radio off, please. That's good, girl.
+Turn your radio off, please.
+
+[00:31:07] Caller 11 (Brandi):  
+I got it.
+
+[00:31:07] Art Bell:  
+That's good, girl.
 
 [00:31:08] Caller 11 (Brandi):  
 What is the way from the? Hi, this is Brandi from East Tennessee.
@@ -464,22 +470,40 @@ What is that name?
 Brandi.
 
 [00:31:15] Art Bell:  
-Oh, Brandi.
+Oh, Brandi. Okay.
 
 [00:31:16] Caller 11 (Brandi):  
-Okay. Yeah. Let's see. First of all, I have something to say to all these people who have called and said, "Well, I don't think we should go to war because we will start this and we will start that. Man, I said. Mhm. What the hell is wrong with you people?
+Yeah. Let's see. First of all, I have something to say to all these people who have called and said, "Well, I don't think we should go to war because we will start this and we will start that." May I say it?
+
+[00:31:35] Art Bell:  
+Mm-hmm.
+
+[00:31:37] Caller 11 (Brandi):  
+What the hell is wrong with you people? Feel better.
 
 [00:31:40] Art Bell:  
 I understand that emotion.
 
 [00:31:42] Caller 11 (Brandi):  
-What the whiners? Give me a break, it's people like you that give my generation a bad name. It's time to go somewhere and kick some bad guy booty, okay? You don't come up in here and pull that kind of crap. Uh huh. No. No. No. No. Exactly. It's like the bully on the street. It's that's exactly. It's like a five-year-old who wants chocolate ice cream for dinner and you won't give it to him.
+Bunch of whiners! Give me a break, it's people like you that give my generation a bad name. It's time to go somewhere and kick some bad guy booty, okay? You don't come up in here and pull that kind of crap. Uh-uh. No. No. No. No. Exactly. It's like the bully on the street. It's that's exactly. It's like a five-year-old who wants chocolate ice cream for dinner and you won't give it to him. You know?
 
 [00:32:04] Art Bell:  
-You know. I'm glad you got it off your chest that way. No, that's very good. What the hell is the matter with you people? I feel the same way sometimes.
+I'm glad you got it off your chest that way.
+
+[00:32:06] Caller 11 (Brandi):  
+I'm sorry. And-
+
+[00:32:07] Art Bell:  
+No, that's very good. What the hell is the matter with you people? I feel the same way sometimes.
 
 [00:32:11] Caller 11 (Brandi):  
-And also the other countries who are running around going, well, we have to be careful, and you know I understand that you need to retaliate. We need, but we got to be careful. We don't need these people telling us this. We know this. Who are you people? Sit down and shut up. Look, glad you're not on the list.
+And also the other countries who are running around going, well, we have to be careful, and you know I understand that you need to retaliate. We need, but we got to be careful. We don't need these people telling us this. We know this. Who are you people? Sit down and shut up.
+
+[00:32:25] Art Bell:  
+Look-
+
+[00:32:25] Caller 11 (Brandi):  
+Glad you're not on the list.
 
 [00:32:26] Art Bell:  
 It looks like they're doing it properly. They're taking their time. They're going to be sure of what they're doing, and then they're obviously going to do it with a great deal of force. And that's fine by me. I think we're doing just the right thing.
