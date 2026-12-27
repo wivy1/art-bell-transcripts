@@ -919,7 +919,7 @@ Oh, really? You know, see, now here it was. Somebody called and said, "Do you be
 That's true.
 
 [01:20:20] Art Bell:  
-And my answer was, "I don't know," and that remains my answer. And it's not a cop out. It's the truth. Do I believe that they're here? I have no idea.
+And my answer was, "I don't know," and that remains my answer. And it's not a cop-out. It's the truth. Do I believe that they're here? I have no idea.
 
 [01:20:31] Caller 12:  
 Did you not see a UFO yourself?

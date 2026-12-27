@@ -1235,7 +1235,7 @@ Well, explain some of those ways. How?
 Well, it'll be the first to market instead of the first to patent. It'll be the first to market who can actually get the product out there, get it sold, and make a bunch of money on it before someone else borrows from it and takes over and supersedes it. So you're going to see this very rapid super acceleration of knowledge and invention and money being made in quite different ways.
 
 [01:43:02] Art Bell:  
-Boy, is that a dog eat dog world or what?
+Boy, is that a dog-eat-dog world or what?
 
 [01:43:04] Douglas Mulhall:  
 Well, in one sense it is, but in the other sense, it is going to potentially produce enormous benefits that will allow people and inventors to spring off into other niches, and it'll be those niche industries where people can generate wealth for themselves and be secure for the rest of their lives. So I don't see this as a catastrophe. Rather, I see it as a democratization, in a lot of ways, of these huge number of inventions.

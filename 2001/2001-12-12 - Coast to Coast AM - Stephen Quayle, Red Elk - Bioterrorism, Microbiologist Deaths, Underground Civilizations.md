@@ -1712,7 +1712,7 @@ No.
 No.
 
 [02:07:33] Red Elk:  
-No. That sounds silly. It sounds like a cop out. I'll teach people to do it themselves. I'm not here for show and tell. I'm here to teach.
+No. That sounds silly. It sounds like a cop-out. I'll teach people to do it themselves. I'm not here for show and tell. I'm here to teach.
 
 [02:07:43] Art Bell:  
 Now, if you could teach Larry how to fly, I'd be a believer.

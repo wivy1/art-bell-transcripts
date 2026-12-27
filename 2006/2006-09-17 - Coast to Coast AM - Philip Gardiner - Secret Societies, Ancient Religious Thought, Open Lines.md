@@ -736,7 +736,7 @@ No, because, like I say, there Jesus is based upon so many ancient myths, includ
 No kidding. All right. It says it said in your bio the one I read that you're the author of Proof: Does God Exist? Okay, fine. Let's go into that a little bit. It sounds as though you feel as though he may not exist. Is that sort of where your book goes?
 
 [01:23:25] Philip Gardiner:  
-Well, actually, the book it's a fairly simple book, and all it does is outline all the evidence that everybody ever puts forward for these things, and a few of the other little bits. And then it's not a cop out or anything. It basically went to a jury and said, "Well, this is all the evidence that everybody gives it gives us for God, and this is the evidence people give us against." Let's let the jury decide whether there's a God or not, and they voted. You know, and I tried to pick.
+Well, actually, the book it's a fairly simple book, and all it does is outline all the evidence that everybody ever puts forward for these things, and a few of the other little bits. And then it's not a cop-out or anything. It basically went to a jury and said, "Well, this is all the evidence that everybody gives it gives us for God, and this is the evidence people give us against." Let's let the jury decide whether there's a God or not, and they voted. You know, and I tried to pick.
 
 [01:23:55] Art Bell:  
 And how did they vote, Philip?

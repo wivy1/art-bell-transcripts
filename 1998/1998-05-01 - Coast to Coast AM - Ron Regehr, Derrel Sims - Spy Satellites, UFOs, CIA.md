@@ -2907,7 +2907,7 @@ So, how would you like to have a VHF transmitter like that?
 Well, I probably wouldn't be around to talk about it right now. I'd probably be in a cancer ward somewhere.
 
 [02:56:07] Caller 20:  
-Yeah, I'll tell you. We had Russian trawlers that hung around, and legend goes that the Russian trawler got too close to the island, so they aimed this 150-foot dish at it and cranked it up. That would do it. It did an about face. The sterilized Russians aboard, of course, they had smoke coming out of it.
+Yeah, I'll tell you. We had Russian trawlers that hung around, and legend goes that the Russian trawler got too close to the island, so they aimed this 150-foot dish at it and cranked it up. That would do it. It did an about-face. The sterilized Russians aboard, of course, they had smoke coming out of it.
 
 [02:56:26] Art Bell:  
 I heard a rumor about that.

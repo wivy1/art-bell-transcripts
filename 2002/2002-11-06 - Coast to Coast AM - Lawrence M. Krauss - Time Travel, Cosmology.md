@@ -884,7 +884,7 @@ Well, they began at that instant, but we don't know. In fact, we don't even know
 Would you want to give me your best guesses?
 
 [01:21:12] Lawrence M. Krauss:  
-Well, one of my one thing that I think is quite reasonable, although it sounds like a cop out, and here I agree with my friend Stephen Hawking, that it's if you ask sort of what happened before the Big Bang.
+Well, one of my one thing that I think is quite reasonable, although it sounds like a cop-out, and here I agree with my friend Stephen Hawking, that it's if you ask sort of what happened before the Big Bang.
 
 [01:21:25] Art Bell:  
 Yes.

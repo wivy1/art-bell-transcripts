@@ -587,7 +587,7 @@ They came in with a search warrant, searching for a BB gun, and I guess I guess 
 Well, I don't know where you'd put them. I don't know where you'd put them anyway. They're too big.
 
 [00:41:03] Michael Marcum:  
-Yeah, I mean, I'm so long story short, I basically got busted red handed. So
+Yeah, I mean, I'm so long story short, I basically got busted red-handed. So
 
 [00:41:07] Art Bell:  
 Okay, all right, so in you go. They sweat you, I'm sure, for your buddies' names and all that kind of stuff, and then eventually you have a court date, right?

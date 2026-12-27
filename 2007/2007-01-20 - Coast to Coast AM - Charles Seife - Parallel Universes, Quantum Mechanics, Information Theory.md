@@ -771,7 +771,7 @@ Well, I'd say David is absolutely correct that especially complex proteins canno
 You just don't believe that.
 
 [02:01:28] Charles Seife:  
-I don't tend to. I tend to think it's a random process. But again, it's something that it's not a great answer. It's something of a cop out. Just as in some sense, saying it's God is a cop out. You always get to the edge of your knowledge, and then you have to punt somehow and take a guess.
+I don't tend to. I tend to think it's a random process. But again, it's something that it's not a great answer. It's something of a cop-out. Just as in some sense, saying it's God is a cop-out. You always get to the edge of your knowledge, and then you have to punt somehow and take a guess.
 
 [02:01:46] Art Bell:  
 Yeah. You heard the comment about death, right?
