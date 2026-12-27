@@ -2625,13 +2625,13 @@ Once again, here I am. Finally, I've connected with somebody who recorded the HA
 Yes, I am. Hi, Art.
 
 [02:38:10] Art Bell:  
-Hi. Where are Where are you?
+Hi. Where are you?
 
 [02:38:12] Caller 20:  
-List in Eugene, Oregon, listening to on the mighty blowtorch KEX 1190, 50,000 watts.
+Art, in Eugene, Oregon, listening to- on the mighty blowtorch KEX 1190, 50,000 watts.
 
 [02:38:19] Art Bell:  
-Oh boy, that's a way to do a station idea. All right. So you heard HAARP, albeit somewhat weakly. There, I take it.
+Oh boy, that's a way to do a station ID. All right. So you heard HAARP, albeit somewhat weakly there, I take it.
 
 [02:38:25] Caller 20:  
 Well, it came in about six pounds here in Eugene on sixty nine ninety, but I couldn't get it at all on thirty four hundred.
