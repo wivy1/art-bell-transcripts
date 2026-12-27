@@ -1947,8 +1947,8 @@ Mm-hmm.
 [03:05:46] Caller 4 (Gabriella):  
 And first off, first question: Do you have a regular mail address for computer-deprived people that don't have computers?
 
-[03:06:02] Michio Kaku:  
-Email? Well, you can write the City University of New York,
+[03:05:54] Michio Kaku:  
+Email? Well, you can write the City University of New York, New York, New York, 10031. There's only one City University of New York in 10031. Address it to me, Physics Department, CUNY, New York, New York, 10031.
 
 [03:06:13] Caller 4 (Gabriella):  
 Okay, thank you. Now my real question. I imagine you've read Immanuel Velikovsky.

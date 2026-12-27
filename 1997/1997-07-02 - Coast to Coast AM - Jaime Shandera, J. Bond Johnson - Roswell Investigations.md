@@ -944,7 +944,13 @@ General Clements McMullen, who was then acting director of the Strategic Air Com
 Jaime, how do you know that to be true?
 
 [01:46:44] Jaime Shandera:  
-Because that's exactly what he told me happened. Now, here's what he said happened. He said, and then General McMullen said, "You pick up every piece of stuff in that office on the floor in Ramey's office. Right. You put it in a sealed container. You lock it to the wrist of a courier you trust. He says, and I chose Colonel Al Clark, who was the base commander at Carswell there in Fort Worth. He says, and I escorted him to a B twenty six and I sent him to Washington with this material to meet General McMullen. Now, in the Fort Worth, not the Fort Worth, in the Dallas Morning Newspaper, the intelligence officer from Carswell, there in Fort Worth, was telling a reporter at around 5:30, according to the article, when asked where is this stuff now, he said, well it's locked in the general's office, and it's just a weather balloon. Well, that's patently absurd. Why would you lock the door to the office if it's a weather balloon? The point is they locked that office because they removed all that material, which confirms what you know what General DuBose was saying, and sent it off to Washington.
+Because that's exactly what he told me happened. Now, here's what he said happened. He said, and then General McMullen said, "You pick up every piece of stuff in that office on the floor in Ramey's office."
+
+[01:46:53] Art Bell:  
+Right.
+
+[01:46:54] Jaime Shandera:  
+"You put it in a sealed container. You lock it to the wrist of a courier you trust." He says, and I chose Colonel Al Clark, who was the base commander at Carswell there in Fort Worth. He says, and I escorted him to a B twenty six and I sent him to Washington with this material to meet General McMullen. Now, in the Fort Worth, not the Fort Worth, in the Dallas Morning Newspaper, the intelligence officer from Carswell, there in Fort Worth, was telling a reporter at around 5:30, according to the article, when asked where is this stuff now, he said, well it's locked in the general's office, and it's just a weather balloon. Well, that's patently absurd. Why would you lock the door to the office if it's a weather balloon? The point is they locked that office because they removed all that material, which confirms what you know what General DuBose was saying, and sent it off to Washington.
 
 [01:47:53] Art Bell:  
 So the order came down prior to it being sent to Washington. It was given to a courier, and that is the moment the cover-up began?

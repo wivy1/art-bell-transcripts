@@ -513,13 +513,19 @@ Then exactly, we saw them in a military context, and incidentally, one a couple 
 What about the woman herself?
 
 [01:11:18] Budd Hopkins:  
-Well, the woman herself, Linda Cortile, who I had worked with, I had met her and maybe eight months before. She's an Italian-American woman born in this country. Her husband has a blue-collar job. They have two sons, and it's a very quiet little family. And she had been, she had had abduction experiences, and that's why she contacted me. It's a long story, but she called me this particular morning and said she called me like nine or ten in the morning, and she said, "But I think something happened to me last night." Just as she was going to bed, she felt a presence in the room. This is, you know, very very typical. She started to get very frightened and she felt this paralysis which was beginning in her feet, creeping up her body, up her legs, and she was afraid to open her eyes. And finally, got up the courage and of course saw this small figure with huge black eyes standing at the foot of the bed. And she picked up a big pillow and threw at it, which I think was kind of funny and knocked it back. And then was terrified because she thought, oh, it's going to retaliate. And her main fear was it would hurt her children.
+Well, the woman herself, Linda Cortile, who I had worked with, I had met her and maybe eight months before. She's an Italian-American woman born in this country. Her husband has a blue-collar job. They have two sons, and it's a very quiet little family. And she had been, she had had abduction experiences, and that's why she contacted me. It's a long story, but she called me this particular morning and said- she called me like nine or ten in the morning, and she said, "Budd, I think something happened to me last night." Just as she was going to bed, she felt a presence in the room. This is, you know, very very typical. She started to get very frightened and she felt this paralysis which was beginning in her feet, creeping up her body, up her legs, and she was afraid to open her eyes. And finally, got up the courage and of course saw this small figure with huge black eyes standing at the foot of the bed. And she picked up a big pillow and threw at it, which I think was kind of funny-
+
+[01:12:23] Art Bell:  
+That was a good move.
+
+[01:12:24] Budd Hopkins:  
+And knocked it back. And then was terrified because she thought, "Uh-oh, it's going to retaliate." And her main fear was it would hurt her children. Her-
 
 [01:12:35] Art Bell:  
-With the pillow knocked it back.
+The pillow knocked it back?
 
 [01:12:37] Budd Hopkins:  
-Yes,
+Yes, it did.
 
 [01:12:37] Art Bell:  
 You know, let me just quickly touch on this or ask you about this, Budd. I have heard it repeatedly, again and again, in these abduction stories, where people have pushed or struck out or now thrown a pillow at them, they are physically affected very easily, as if to suggest they are not physically strong.

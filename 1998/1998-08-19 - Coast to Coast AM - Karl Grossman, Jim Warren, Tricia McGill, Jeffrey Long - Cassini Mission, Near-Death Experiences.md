@@ -2060,13 +2060,19 @@ Okay, good. Just because a drug may open the door to an alternative plane or dim
 Drug X,
 
 [02:27:46] Tricia McGill:  
-Drug X, which really does exist. Does that necessarily mean that God didn't sit there and have a hand in that? No, it doesn't. Possible that God is in partnership with the mind that created it.
+Drug X, which really does exist. Does that necessarily mean that God didn't sit there and have a hand in that? Didn't-
 
-[02:27:59] Art Bell:  
-Yes, of course it is.
+[02:27:54] Art Bell:  
+No, it doesn't. Uh-uh.
+
+[02:27:55] Tricia McGill:  
+Is it possible that God is in partnership with the mind that he created?
+
+[02:27:58] Art Bell:  
+Of course it is. Yes, of course it is.
 
 [02:28:00] Tricia McGill:  
-So I kind of look at this whole thing with drug X as being if somebody is going to call me later on and say, "Hey, if drug X can do this, then that means that there is no such thing as God. There's no such thing as afterlife. There's no bigger plan. There is no hand in this thing. There's no orderly progression, and that our consciousness goes into oblivion after we have this little hallucination, if you will. I don't look at it that way. I have to admit my bias in that, and in that, I do believe that it doesn't diminish the realness of the situation.
+So I kind of look at this whole thing with drug X as being if somebody is going to call me later on and say, "Hey, if drug X can do this, then that means that there is no such thing as God. There's no such thing as afterlife. There's no bigger plan. There is no hand in this thing. There's no orderly progression, and that our consciousness goes into oblivion after we have this little hallucination, if you will." I don't look at it that way. I have to admit my bias in that, and in that, I do believe that it doesn't diminish the realness of the situation.
 
 [02:28:35] Art Bell:  
 All right, but coming back to where I was, Dr. McGill, do you believe in evolution?
