@@ -359,7 +359,7 @@ Sometimes I do.
 Sometimes do you?
 
 [00:25:57] Zahi Hawass:  
-Sometimes I do, and this why I believe if the boat is shaking. I said in a lecture about two weeks ago in Japan. I then they said, "What's going to happen in this cruise?" I said, "I hope that Art Bell, the moderator, will be open to control that no one can be thrown in the water."
+Sometimes I do, and this why I believe if the boat is shaking. I said in a lecture about two weeks ago in Japan. I then they said, "What's going to happen in this cruise?" I said, "I hope that Art Bell, the moderator, will be able to control that no one can be thrown in the water."
 
 [00:26:18] Art Bell:  
 In the water, I hope that doesn't happen too.

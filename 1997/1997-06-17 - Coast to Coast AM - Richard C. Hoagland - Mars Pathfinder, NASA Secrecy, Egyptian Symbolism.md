@@ -176,13 +176,31 @@ And it's leaving Orion in your honor.
 Well, wonderful. Anyway, there is so much going on, Richard. You and I have been talking about things that I have been hinting about on the radio, and I'm not sure how much you can or you're willing to talk about, and where we should even begin. Now, one thing I have said on the radio is the STS-48 video is interesting, fascinating. It appears to show objects that are doing things that they can't do, at least not objects that we've built that we know about. But you came to visit me, and when you did, you brought with you the STS-80 video, and the only thing I've told my audience is that the STS-80 video makes 48 look like kid stuff, and that's a big tease. So I don't know how much you're willing to tell them about what's in 80, but
 
 [00:17:32] Richard C. Hoagland:  
-Well, we're going to not do 80 tonight because we're still working on the analysis. The problem with 80 is what I can say is that we went back to the original footage. We tracked back after a gentleman in California whose first name is John and whose last name completely escaped me picked this up in on a Sacramento cable station that was broadcasting NASA Select Last December 1, and it turned out that the information I had originally, which was that he had picked it up as a rebroadcast of the day's activities, was erroneous. We have now done enough work that we know, corroborating between Greenwich time, China Lapse time, and Pacific Standard Time, that John actually saw this live as it was being downlinked from the shuttle.
+Well, we're going to not do 80 tonight because we're still working on the analysis. The problem with 80 is what I can say is that we went back to the original footage. We tracked back after a gentleman in California whose first name is John and whose last name completely escaped me picked this up in on a Sacramento cable station that was broadcasting NASA Select Last December 1, and it turned out that the information I had originally, which was that he had picked it up as a rebroadcast of the day's activities, was erroneous. We have now done enough work that we know, corroborating between Greenwich Mean Time, China Lapse time, and Pacific Standard Time, that John actually saw this live as it was being downlinked from the shuttle.
 
 [00:18:25] Art Bell:  
 And everybody should know, unlike STS-48, where there was a camera pointed outside a shuttle window, the video from STS-80 is taken with cameras that were outside the shuttle.
 
 [00:18:39] Richard C. Hoagland:  
-Well, let me make one correction. The STS forty video was also with a camera in the payload bay. It was not taken through a window. These are all remote control cameras, and there are, let me see, there's two, four, minimum of five cameras that are color cameras in the bay. They're positioned at both ends of the rectangle. If you can imagine the payload bay of the shuttle, it's about the size of an eighteen wheeler trailer. When you pass an eighteen wheeler on the highway, or it passes you, as more often than not happens these days, yeah, that's the volume of the payload bay of the shuttle. It's about 15 feet wide and about 65 feet long.
+Well, let me make one correction. The STS forty video was also with a camera in the payload bay.
+
+[00:18:44] Art Bell:  
+Oh, it was?
+
+[00:18:44] Richard C. Hoagland:  
+It was not taken through a window.
+
+[00:18:45] Art Bell:  
+Oh, okay.
+
+[00:18:46] Richard C. Hoagland:  
+Yeah. These are all remote control cameras, and there are, let me see, there's two, four, minimum of five cameras that are color cameras in the bay. They're positioned at both ends of the rectangle. If you can imagine the payload bay of the shuttle, it's about the size of an eighteen wheeler trailer. When you pass an eighteen wheeler on the highway, or it passes you, as more often than not happens these days,
+
+[00:19:11] Art Bell:  
+Yeah.
+
+[00:19:12] Richard C. Hoagland:  
+That's the volume of the payload bay of the shuttle. It's about 15 feet wide and about 65 feet long.
 
 [00:19:18] Art Bell:  
 All right, hold that description. We're at the bottom of the hour. I knew this was going to be quick, and we'll come back and get into whatever trouble you deem we should get into. We're going to try and talk about Egypt. I know that one will get us in trouble. Richard C. Hoagland is my guest tonight, and there's a lot coming up. I'm Art Bell, and from the High Desert, this is the American Independent CBC Radio Network.
@@ -356,7 +374,19 @@ Universally, good God, why didn't we see this?
 I my jaw hit my chest. I could not believe my eyes. It is one of the most exciting things I have ever seen in my life. And is there any way, Richard, they're going to try and explain this away as ice crystals?
 
 [00:33:14] Richard C. Hoagland:  
-Well, what's interesting is that the vocal NASA critics, like Jim Oberg, who have tried to poo-poo the STS-48 video, despite you know my analysis and Mark Carlotto's and Matt Kasher's, many others, yes, has been quite silent about STS-80. You know, Jim's no dummy. He looks at this and he knows that he can't explain. For one thing, ice crystals. I've never seen an ice crystal in zero jet gravity that could slow down and stop, and then hang in a parking orbit off the port bow for several minutes, and then decide to warp out at a leisurely velocity opposite to the original flight path direction.
+Well, what's interesting is that the vocal NASA critics, like Jim Oberg, who have tried to poo-poo the STS-48 video, despite you know my analysis and Mark Carlotto's and-
+
+[00:33:28] Art Bell:  
+Many.
+
+[00:33:28] Richard C. Hoagland:  
+Matt Kasher's, many others,
+
+[00:33:30] Art Bell:  
+Yes.
+
+[00:33:32] Richard C. Hoagland:  
+Has been quite silent about STS-80. You know, Jim's no dummy. He looks at this and he knows that he can't explain. For one thing, ice crystals. I've never seen an ice crystal in zero jet gravity that could slow down and stop, and then hang in a parking orbit off the port bow for several minutes, and then decide to warp out at a leisurely velocity opposite to the original flight path direction.
 
 [00:33:56] Art Bell:  
 Right.
