@@ -490,7 +490,13 @@ Mm-hmm.
 How thoroughly sure are you that you're not being stung?
 
 [00:57:56] Brian L. Weiss:  
-Well, one can never be 100% sure. But in that case, and again, it helps to. I've been a psychiatrist for the past 30 years. Sure. Really observe human behavior, and I have come across all kinds of people, as you have, and I look at them clinically. She was not acting. She couldn't speak English when it ended, and I know that. And the interpreter was not acting. He nearly fainted. This was real, and these kinds of things happen rarely. Xenoglossy, that's called. But the other things, the concentration camp numbers, these kinds of validation cases - they're not so rare. Usually the critics, though, the skeptics, have never done their homework. I remember debating once Carl Sagan, the astronomer.
+Well, one can never be 100% sure. But in that case, and again, it helps to. I've been a psychiatrist for the past 30 years.
+
+[00:58:05] Art Bell:  
+Sure.
+
+[00:58:05] Brian L. Weiss:  
+Really observe human behavior, and I have come across all kinds of people, as you have, and I look at them clinically. She was not acting. She couldn't speak English when it ended, and I know that. And the interpreter was not acting. He nearly fainted. This was real, and these kinds of things happen rarely. Xenoglossy, that's called. But the other things, the concentration camp numbers, these kinds of validation cases - they're not so rare. Usually the critics, though, the skeptics, have never done their homework. I remember debating once Carl Sagan, the astronomer.
 
 [00:58:43] Art Bell:  
 Oh yes.

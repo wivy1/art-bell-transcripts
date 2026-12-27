@@ -1679,10 +1679,16 @@ Oh yeah, sure.
 All right.
 
 [02:13:46] Art Bell:  
-It's a- I should tell everybody it's a public fax machine, so don't don't you
+It's a- I should tell everybody it's a public fax machine.
+
+[02:13:48] Richard C. Hoagland:  
+Public fax number.
+
+[02:13:49] Art Bell:  
+So don't, don't feel poor-
 
 [02:13:50] Richard C. Hoagland:  
-For it. You paid for it.
+You paid for it.
 
 [02:13:51] Art Bell:  
 Right.
