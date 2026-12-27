@@ -1732,23 +1732,47 @@ Yeah, that's true.
 [01:50:28] Pamela Stonebrooke:  
 All women want that.
 
-[01:50:29] Caller 2 (Jim):  
-They all want that. That's right. And that's how he was able to connect with her mentally because they do all want that.
+[01:50:29] Art Bell:  
+Yeah.
 
-[01:50:38] Art Bell:  
+[01:50:29] Caller 2 (Jim):  
+They all want that.
+
+[01:50:31] Art Bell:  
+That's right.
+
+[01:50:31] Caller 2 (Jim):  
+And that's how he was able to connect with her mentally
+
+[01:50:36] Pamela Stonebrooke:  
+Right.
+
+[01:50:36] Caller 2 (Jim):  
+because they do all want that.
+
+[01:50:38] Pamela Stonebrooke:  
 Right.
 
 [01:50:38] Caller 2 (Jim):  
-I feel like that's why she was able to be comfortable, like she was with the situation.
+And I feel like that's why she was able to be comfortable, like she was with the situation.
 
 [01:50:44] Art Bell:  
-You know what I wonder? I wonder if this spiritual connection was not like it here is here on Earth. Many times, one-sided. In other words, Monica Lewinsky may have thought she had some great spiritual connection with Bill.
+You know what I wonder? I wonder if this spiritual connection was not like it here is here on Earth. Many times, one-sided.
+
+[01:50:55] Caller 2 (Jim):  
+Yeah.
+
+[01:50:56] Pamela Stonebrooke:  
+Well, but-
+
+[01:50:56] Art Bell:  
+In other words, Monica Lewinsky may have thought she had some great spiritual connection with Bill.
 
 [01:50:59] Pamela Stonebrooke:  
 But you know what? Really, does it matter? Does any perception matter but your own?
 
 [01:51:04] Art Bell:  
-Well, that's right. That really is true. In other words, you perceived it as a wonderful emotional experience, whether or not the green guy.
+Well, that's right. That really is true. In other words, you perceived it as a wonderful emotional experience, whether or not the green guy did.
 
 [01:51:16] Pamela Stonebrooke:  
 Absolutely. Well, the thing is, we can never experience how much someone loves us. All we can experience is how much we really love ourselves. And that's all we can project is how much we love ourselves. We can only have our own experience of love. We can have it reflect, have something reflected back to us, but it's like a big circle. It goes to them, but back to us. But it's still coming from us.
@@ -1762,8 +1786,17 @@ I'd like to know how long she thinks it'll be before a book's come out. I'd like
 [01:51:49] Art Bell:  
 You would.
 
+[01:51:50] Pamela Stonebrooke:  
+Well, I have-
+
 [01:51:50] Caller 2 (Jim):  
-I definitely believe that she has had an encounter with something. Oh, no doubt in my mind.
+I definitely believe that she has had an encounter with something.
+
+[01:51:55] Art Bell:  
+Oh.
+
+[01:51:56] Caller 2 (Jim):  
+No doubt in my mind.
 
 [01:51:57] Pamela Stonebrooke:  
 Well, thank you.

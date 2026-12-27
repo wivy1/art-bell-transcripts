@@ -64,19 +64,67 @@ Former. I was like the guy earlier with the JTF.
 The Joint Task Force.
 
 [00:04:57] Caller 2:  
-Right. That was a pretty frightening call. Now he described a craft he saw in an operation.
+Right.
 
-[00:05:05] Art Bell:  
-Right. Are you here confirming that?
+[00:04:59] Art Bell:  
+That was a pretty frightening call. Now he described a craft he saw in an operation.
+
+[00:05:05] Caller 2:  
+Right.
+
+[00:05:07] Art Bell:  
+Are you here confirming that?
 
 [00:05:08] Caller 2:  
 Yes, I am. And this was in '86 and '87.
 
 [00:05:14] Art Bell:  
-You've got to be kidding! You saw that you participated in an operation. You saw a trap just like that, or what? What is your story?
+You've got to be kidding! You saw the- you participated in an operation. You saw a craft just like that, or what? What is your story?
 
 [00:05:22] Caller 2:  
-Yes, I did. First off, I was an Army Ranger. Okay, I've been out the Army now for about six years. I was assigned to Second Ranger Battalion, Fort Lewis, Washington, and this was when Noriega. This was when Daniel Ortega was the ruler of Nicaragua. I well recall because I resemble Daniel Ortega. I do. I don't know if you've ever seen a photograph of me, but I look like that. Okay, he was the president of Nicaragua. That's right. And we were the Contras, of course, were fighting the Sandinistas. Right. And at this time, we were supposed to be supplying nothing but training, with through us and the NSA and the CIA, nothing but training, to the Contras, to the Contra rebels. Right. And along with that training, we would also go on some of the missions into Nicaragua. Active participation. And we went in. No, what was called sterile uniforms. No name tags. No dog tags. No military ID. Nothing on you. No pocket letter that would say we were U.S. any kind of way. U.S.
+Yes, I did. First off, I was an Army Ranger.
+
+[00:05:25] Art Bell:  
+Okay.
+
+[00:05:27] Caller 2:  
+I've been out the Army now for about six years. I was assigned to Second Ranger Battalion, Fort Lewis, Washington, and this was when Noriega. This was when Daniel Ortega was the ruler of Nicaragua, the president of Nicaragua.
+
+[00:05:40] Art Bell:  
+I well recall because I resemble Daniel Ortega. I do.
+
+[00:05:46] Caller 2:  
+Well-
+
+[00:05:46] Art Bell:  
+I don't know if you've ever seen a photograph of me, but I look like that.
+
+[00:05:49] Caller 2:  
+Okay, he was the president of Nicaragua.
+
+[00:05:53] Art Bell:  
+That's right.
+
+[00:05:54] Caller 2:  
+And we were- the Contras, of course, were fighting the Sandinistas.
+
+[00:05:58] Art Bell:  
+That's right.
+
+[00:05:59] Caller 2:  
+And at this time, we were supposed to be supplying nothing but training, with through us and the NSA and the CIA, nothing but training, to the Contras, to the Contra rebels.
+
+[00:06:11] Art Bell:  
+Right.
+
+[00:06:13] Caller 2:  
+And along with that training, we would also go on some of the missions into Nicaragua.
+
+[00:06:22] Art Bell:  
+Active participation?
+
+[00:06:24] Caller 2:  
+Active participation. And we went in. No, what was called sterile uniforms. No name tags. No dog tags. No military ID. Nothing on you. No pocket litter that would say we were U.S. any kind of way. U.S. military.
 
 [00:06:39] Art Bell:  
 Well, I remember when Hasenfus was caught. Remember that?
@@ -85,16 +133,22 @@ Well, I remember when Hasenfus was caught. Remember that?
 Yeah.
 
 [00:06:42] Art Bell:  
-And he was essentially in there about that way, and left to swing slowly in the breeze. Right, and so I can imagine if you're sent into a country like that, they tell you, "Look, bud, you get caught, you're on your own."
+And he was essentially in there about that way, and left to swing slowly in the breeze.
+
+[00:06:49] Caller 2:  
+Right. And-
+
+[00:06:50] Art Bell:  
+And so I can imagine if you're sent into a country like that, they tell you, "Look, bud, you get caught, you're on your own."
 
 [00:06:54] Caller 2:  
-And there was only, and we were sent in with only a small recon team, with only four of us. That usually, at the least four, at the most, there would only be six of us.
+And there was only, and we were sent in with only a small recon team, with only four of us. That usually, at the least four, at the most, there would only be six of us that went in.
 
 [00:07:04] Art Bell:  
-That would be scary, yeah.
+God, that's gotta be scary, yeah. And in the missions?
 
-[00:07:06] Caller 2:  
-And in the missions, right? Just anything from recon to actually taking out Sandinista strongholds or communication stations or supply routes, ambushing supply routes.
+[00:07:08] Caller 2:  
+Right. Just anything from recon to actually taking out Sandinista strongholds or communication stations or supply routes, ambushing supply routes.
 
 [00:07:19] Art Bell:  
 Wet work.
@@ -103,16 +157,40 @@ Wet work.
 Right. Extremely wet.
 
 [00:07:24] Art Bell:  
-Yeah. Soaking wet. Yeah, I hear you.
+Yeah.
+
+[00:07:25] Caller 2:  
+Soaking wet.
+
+[00:07:26] Art Bell:  
+Yeah, I hear you.
 
 [00:07:27] Caller 2:  
 Anyway, in fact, I'm going to tell you. Remember, in 1987, the U.S. Army went on alert because Nicaragua invaded Honduras.
 
 [00:07:41] Art Bell:  
-I think that I recall that.
+I think that I recall that, yes.
 
 [00:07:42] Caller 2:  
-Operation Golden Pheasant, the 82nd Airborne Division, remnants of it, right, were sent down to Honduras to set up a stronghold. That's because they found our patrol bases.
+Operation Golden Pheasant, the 82nd Airborne Division,
+
+[00:07:46] Art Bell:  
+Yeah.
+
+[00:07:46] Caller 2:  
+Remnants of it,
+
+[00:07:47] Art Bell:  
+Right.
+
+[00:07:47] Caller 2:  
+Were sent down to Honduras to set up a stronghold.
+
+[00:07:51] Art Bell:  
+Mm-hmm.
+
+[00:07:51] Caller 2:  
+That's because they found our patrol bases.
 
 [00:07:53] Art Bell:  
 God, I remember that. I do remember that, as a matter of fact.

@@ -2428,19 +2428,67 @@ My name is David.
 Hello, David.
 
 [03:02:47] Caller 23 (David):  
-Well, back in 1991, I was moving from Houston to San Francisco. Four, four, three. I was driving I. And somewhere between Tucson and Phoenix, I was driving along I-10, and I noticed a white with an amber ring around it light that was driving that was flying above the freeway. Mm-hmm. And it shot out in front of me, and then turned west, right across the road. And I pulled over, and I got out, and I looked up, and I was just amazed at what I saw. To talk about with your night vision all the stars. Hello.
+Well, back in 1991, I was moving from Houston to San Francisco.
+
+[03:02:59] Unknown Speaker 9:  
+Four, four, three.
+
+[03:03:01] Caller 23 (David):  
+And I was driving... night. And somewhere between Tucson and Phoenix, I was driving along I-10, and I noticed a white with an amber ring around it light that was driving that was flying above the freeway.
+
+[03:03:27] Art Bell:  
+Mm-hmm.
+
+[03:03:28] Caller 23 (David):  
+And it shot out in front of me, and then turned west, right across the road. And I pulled over, and I got out, and I looked up, and I was just amazed at what I saw. To talk about with your night vision all the stars. Hello?
 
 [03:03:51] Art Bell:  
 Yeah, I'm listening.
 
 [03:03:53] Caller 23 (David):  
-Okay. I saw this amber ring again, and it kind of like burst, and then the next thing I knew, it was about two or three hours later, and I was back on I-10, and the sun was rising, and ever since that experience, I had would have dreams, and I would have a feeling, a sense that I wasn't alone, and in these dreams, the number seven one seven kept coming up, and it would seem that having a conversation with someone, but it was in a language that I couldn't understand, and I was always referred to as the 717. Well, I later came to realize that 717 is David in Hebrew. If I looked at the numbers in the Hebrew letters, 717 is David, and that's what really blew my mind.
+Oh, okay. I saw this amber ring again, and it kind of like burst, and then the next thing I knew, it was about two or three hours later, and I was back on I-10, and the sun was rising, and ever since that experience, I had would have dreams, and I would have a feeling, a sense that I wasn't alone, and in these dreams, the number seven one seven kept coming up, and it would seem that having a conversation with someone, but it was in a language that I couldn't understand, and I was always referred to as the 717. Well, I later came to realize that 717 is David in Hebrew. If I looked at the numbers in the Hebrew letters, 717 is David, and that's what really blew my mind.
 
 [03:04:56] Art Bell:  
 So you believe you were abducted?
 
 [03:04:59] Caller 23 (David):  
-Yes, I do. I have a in the very center of my forehead, right up by the widow's peak. Yes. I have a line, and in the middle of the line, about a quarter of an inch wide, and in the middle of it is a like a hole or a dimple. Yes. And I've always had this desire to go out at night, or go out for long drives, and just be out in the woods. Like every chance I got, I'd go up Sonora Pass, up around June Lake. And I get this, like you know how your conscience tells you to do something. Yes. And it was it would be this inner voice that would say, "Look up." And every time that happened, I'd look up. There would be what looked like a meteor that would just streak across the sky. All right. And in these, what I felt were like dreams. People talk about grays, but they didn't appear to me that way. They appeared; they didn't appear to be as pointed or elongated. The eyes didn't seem to be as you know, they're almond shape, but they weren't as pointed or some of the common pictures that you see of them. Through the years, with these experiences and that, I felt this desire to go to the Middle East. And last year, I traveled to Israel, and I spent about four months there. Right. And when I got to Tel Aviv, what really you talk about synchronicity? What really scared me was, and that's where I found out that David looks like 717 when I was in Israel. When I got to Tel Aviv, there were these faces of aliens painted all over the place, and it really kind of brought back memories. All I could think about was everything that all the things that have been happening since 1991.
+Yes, I do. I have a in the very center of my forehead, right up by the widow's peak.
+
+[03:05:05] Art Bell:  
+Yes.
+
+[03:05:05] Caller 23 (David):  
+I have a line, and in the middle of the line- it's about a quarter of an inch wide, and in the middle of it is like a hole or a dimple.
+
+[03:05:15] Art Bell:  
+Yes?
+
+[03:05:16] Caller 23 (David):  
+And I've always had this desire to go out at night, or go out for long drives, and just be out in the woods. Like every chance I got, I'd go up Sonora Pass, up around June Lake. And I get this, like you know how your conscience tells you to do something?
+
+[03:05:40] Art Bell:  
+Yes.
+
+[03:05:41] Caller 23 (David):  
+And it would be this inner voice that would say, "Look up." And every time that happened, I'd look up. There would be what looked like a meteor that would just streak across the sky.
+
+[03:05:50] Art Bell:  
+All right.
+
+[03:05:51] Caller 23 (David):  
+And in these, what I felt were like dreams. People talk about grays, but they didn't appear to me that way. They appeared; they didn't appear to be as pointed or elongated. The eyes didn't seem to be as you know, they're almond shape, but they weren't as pointed or some of the common pictures that you see of them. Through the years, with these experiences and that, I felt this desire to go to the Middle East. And last year, I traveled to Israel,
+
+[03:06:29] Art Bell:  
+Right.
+
+[03:06:29] Caller 23 (David):  
+And I spent about four months there.
+
+[03:06:31] Art Bell:  
+Right.
+
+[03:06:32] Caller 23 (David):  
+And when I got to Tel Aviv, what really you talk about synchronicity? What really scared me was, and that's where I found out that David looks like 717 when I was in Israel. When I got to Tel Aviv, there were these faces of aliens painted all over the place, and it really kind of brought back memories. All I could think about was everything that all the things that have been happening since 1991.
 
 [03:07:05] Art Bell:  
 Well, it sounds like you really, really have been through it. That's all I can say. I mean, you've just really been through the wringer. I appreciate your call.

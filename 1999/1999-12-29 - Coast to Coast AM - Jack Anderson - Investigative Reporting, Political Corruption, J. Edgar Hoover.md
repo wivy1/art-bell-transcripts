@@ -1236,7 +1236,19 @@ Well, there's not a lot of, there's not a lot of difference between-
 Was—yeah, that's what I mean.
 
 [01:50:22] Jack Anderson:  
-Gore, Gore at least is not as bad as Clinton. But in either case, you're right. They're the they have government solutions and everything. Hillary Rodham Clinton says it takes a village. Let's take a good look at Hillary's village. It's not a village at all, but a granite and sandstone compound populated with government bureaucrats. By village she means government, and both Gore and Bush are usually talking about government when they talk about solutions. Yep. In the name of in the name of social equality, they seek to level and control the masses. They don't see themselves as being controlled, of course, but as doing the controlling. They've lowered standards. They've shoved back achievers. They've de-emphasized excellence. This I told you earlier that the real tyrant in Washington is the government octopus, the bureaucracy?
+Gore, Gore at least is not as bad as Clinton. But in either case, you're right. They have government solutions to everything. Hillary Rodham Clinton says it takes a village. Let's take a good look at Hillary's village. It's not a village at all, but a granite and sandstone compound populated with government bureaucrats. By village she means government.
+
+[01:50:57] Art Bell:  
+Yep.
+
+[01:50:58] Jack Anderson:  
+And both Gore and Bush are usually talking about government when they talk about solutions.
+
+[01:51:07] Art Bell:  
+Yep.
+
+[01:51:08] Jack Anderson:  
+In the name of... in the name of social equality, they seek to level and control the masses. They don't see themselves as being controlled, of course, but as doing the controlling. They've lowered standards. They've shoved back achievers. They've de-emphasized excellence. This I told you earlier that the real tyrant in Washington is the government octopus, the bureaucracy?
 
 [01:51:40] Art Bell:  
 Remember when President Bush said, "Read my lips: no new taxes." Right?
