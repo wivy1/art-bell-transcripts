@@ -136,13 +136,22 @@ Ah, not yet, but it's definitely in the works. I think.
 Well, I don't know what to say to you. I can tell you this: my cats are about to be chipped. My cats, as you know, are coming home. Well, actually, Dolly is going to immigrate. She's a Filipino cat, so she'll be immigrating. But my other two cats are coming home with Dolly, and all three of them will travel via Amsterdam. And anytime any pet gets to Europe, they have to be chipped. So today it's our pets. Tomorrow, perhaps all the rest of us. Would you take a chip if it depended on? Well, I don't know things like eating and paying your rent, paying your bills, that sort of thing. Would you accept a chip? I would think awfully hard about it, but my little kitties are going to come back chipped, which actually I think is a pretty good thing. If they get lost, they can certainly be found that way. Let's browse west of the Rockies. Nick in Montana, your turn.
 
 [00:25:31] Caller 4 (Nick):  
-Hi, Art. Hi. Welcome back, stateside.
+Hi, Art.
+
+[00:25:32] Art Bell:  
+Hi.
+
+[00:25:32] Caller 4 (Nick):  
+Welcome back, stateside.
 
 [00:25:33] Art Bell:  
 Thank you.
 
 [00:25:35] Caller 4 (Nick):  
 Yeah, I wanted to mention the wind speed in Montana until 2002 was about 125 miles an hour for a record wind.
+
+[00:25:43] Art Bell:  
+Mm-hmm.
 
 [00:25:43] Caller 4 (Nick):  
 In 2002, it hit 144 miles an hour out near Choteau.
@@ -163,16 +172,22 @@ Up at up, they had a weather station up at Glacier Park on a mountain up there. 
 Let me tell you, that's approaching tornado speeds.
 
 [00:26:10] Caller 4 (Nick):  
-Yes, sir. And also, just two or three days ago, it hit 120 miles an hour at this community called Heart Butte, Montana, on the Black.
+Yes, sir. And also, just two or three days ago, it hit 120 miles an hour at this community-
+
+[00:26:15] Art Bell:  
+Huh.
+
+[00:26:15] Caller 4 (Nick):  
+Called Heart Butte, Montana, on the Black.
 
 [00:26:17] Art Bell:  
-Oh, that's absolutely horrible! I mean, those kinds of winds-hundred and forty, sixty miles an hour-that'll take literally anything but a concrete building right down to the ground.
+Oh, that's absolutely horrible! I mean, those kinds of winds-140, 60 miles an hour-that'll take literally anything but a concrete building right down to the ground.
 
 [00:26:27] Caller 4 (Nick):  
-Yeah, and I guess the well, you know, it went from 125 miles an hour in two thousand to you know 160. It's gone up what 25, 30%. The record wind speed in just a couple years. And
+Yeah, and I guess the well, you know, it went from 125 miles an hour in 2000 to, you know, 160. It's gone up, what, 25, 30%, the record wind speed in just a couple years, four years.
 
 [00:26:41] Art Bell:  
-These are these are straight line winds, right?
+And these are these are straight line winds, right?
 
 [00:26:45] Caller 4 (Nick):  
 Yeah, it was. I guess part of the same system that caused that storm where those hikers were stranded on Mount Hood.

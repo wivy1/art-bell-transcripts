@@ -182,19 +182,25 @@ To what was called an omni antenna,
 Right,
 
 [00:12:56] Richard C. Hoagland:  
-Which broadcast a much lower power in all directions of space in a 360 degree bubble. So it didn't matter which way the spacecraft was rolling or pointing at any
+Which broadcast a much lower power in all directions of space in a 360 degree bubble. So it didn't matter which way the spacecraft was rolling or pointing at any instant.
 
 [00:13:05] Art Bell:  
-Instant. They would get a signal.
+They could get a signal, too.
 
 [00:13:06] Richard C. Hoagland:  
-They would get a signal because they have these huge hundred two hundred foot dishes on the ground that can pick up a nant's wings flapping at Alpha Centauri on a bad day during an eclipse. I mean, the sensitivity of these antennas is extraordinary because they're liquid cooled masers, hydrogen cooled down to absolute zero, and that technology has gotten a tremendous amount of information back to Earth that would not have been otherwise possible. So the first thing they did was to go through this routine, which is switch from your narrow antenna to your wide angle, and lo and behold, there it was. Then they had the leisure of they could actually tell the computer, you know, okay, now give us some engineering, give us the state of the health of the spacecraft,
+They would get a signal because they have these huge 100, 200-foot dishes on the ground that can pick up a gnat's wings flapping at Alpha Centauri on a bad day during an eclipse.
+
+[00:13:15] Art Bell:  
+Sure.
+
+[00:13:15] Richard C. Hoagland:  
+I mean, the sensitivity of these antennas is extraordinary because they're liquid cooled masers, hydrogen cooled down to absolute zero, and that technology has gotten a tremendous amount of information back to Earth that would not have been otherwise possible. So the first thing they did was to go through this routine, which is switch from your narrow antenna to your wide angle, and lo and behold, there it was. Then they had the leisure of they could actually tell the computer, you know, okay, now give us some engineering, give us the state of the health of the spacecraft,
 
 [00:13:45] Art Bell:  
 Sure,
 
 [00:13:45] Richard C. Hoagland:  
-What the voltages are, what the roll rates are, what the little gyros are telling us about pitch and roll and y'all. And within half a day, they had electronically, from a hundred and some million miles away, diagnosed what was wrong, had sent corrective commands, had reestablished lock, which is the attitude control, and then switched back to the high gain antenna. And the mission was even reprogrammed based on data they got from Mariner Seven. They'd send up a new set of picture commands to take close-ups of things they wouldn't. They did all this in less than a week. I'm watching this travesty, this fantasy, being played out on CNN with this Mars Polar Lander, and I'm saying this is this just sucks. This is this is nonsense. This is not what real people would really be doing to find a real lost spacecraft. Because Cook, who was the project manager, said two nights ago, he said, "We're going to save the best for last. We're going to use this wide-angle antenna and try on Tuesday morning to hear it." And I'm thinking, wait, wait, wait, wait, why not cut to the chase? You got a mission which is in trouble. Every moment that goes by, you don't know if other problems will be compounded.
+What the voltages are, what the roll rates are, what the little gyros are telling us about pitch and roll and yaw. And within half a day, they had electronically, from a hundred and some million miles away, diagnosed what was wrong, had sent corrective commands, had reestablished lock, which is the attitude control, and then switched back to the high gain antenna. And the mission was even reprogrammed based on data they got from Mariner Seven. They'd send up a new set of picture commands to take close-ups of things they wouldn't. They did all this in less than a week. I'm watching this travesty, this fantasy, being played out on CNN with this Mars Polar Lander, and I'm saying this is this just sucks. This is this is nonsense. This is not what real people would really be doing to find a real lost spacecraft. Because Cook, who was the project manager, said two nights ago, he said, "We're going to save the best for last. We're going to use this wide-angle antenna and try on Tuesday morning to hear it." And I'm thinking, wait, wait, wait, wait, why not cut to the chase? You got a mission which is in trouble. Every moment that goes by, you don't know if other problems will be compounded.
 
 [00:14:53] Art Bell:  
 Of course,

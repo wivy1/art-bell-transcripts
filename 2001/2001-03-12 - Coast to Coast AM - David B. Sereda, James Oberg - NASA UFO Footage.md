@@ -1927,10 +1927,28 @@ John, excuse me, Art. Do you know who John Hutchison is?
 No, I don't.
 
 [02:34:23] David B. Sereda:  
-John Hutchison is a zero-point energy physicist who has given demonstrations to major defense contractors in the United States. I personally have someone at NASA looking at his research right now. I can't name them on the air, but he is bombarding mass with high-frequency energy and causing mass to levitate. He's actually levitated a ninety seventy pound cannonball by bombarding the mass of the cannonball with high-frequency energy radiating from Tesla coils, and he's transforming the mass into a high-frequency state. He told me just a couple days ago that he has on camera mass reaching such high-frequency states that it disappears from the view of the camera, between the mass is actually going into another spectrum. And when you see, when I saw a UFO in Berkeley in 1968, it disappears, blink of an eye, into the invisible spectrum. Now that doesn't mean it doesn't exist. In theory, it's doing something. It just means you're not seeing it.
+John Hutchison is a zero-point energy physicist who has given demonstrations to major defense contractors in the United States. I personally have someone at NASA looking at his research right now. I can't name them on the air, but he is bombarding mass with high-frequency energy and causing mass to levitate. He's actually levitated a 90- 70-pound cannonball by bombarding the mass of the cannonball with high-frequency energy radiating from Tesla coils, and he's transforming the mass into a high-frequency state. He told me just a couple days ago that he has on camera mass reaching such high-frequency states that it disappears from the view of the camera.
 
-[02:35:24] Art Bell:  
-Yeah, I understand. James, you think that's all bunk, right?
+[02:35:06] Art Bell:  
+Oh, my.
+
+[02:35:07] David B. Sereda:  
+Which means the mass is actually going into another spectrum. And when you see, when I saw a UFO in Berkeley in 1968, it disappears in a blink of an eye-
+
+[02:35:15] James Oberg:  
+I'm sorry, David, I couldn't keep a straight face.
+
+[02:35:17] David B. Sereda:  
+Into the invisible spectrum. Now that doesn't mean it doesn't exist. In theory, it's doing the same thing.
+
+[02:35:23] Art Bell:  
+It just means you're not seeing it. Yeah, I understand.
+
+[02:35:24] David B. Sereda:  
+It's going into a higher energy state.
+
+[02:35:25] Art Bell:  
+James, you think that's all bunk, right?
 
 [02:35:27] James Oberg:  
 I think it's bunk. I think it's all bunk.

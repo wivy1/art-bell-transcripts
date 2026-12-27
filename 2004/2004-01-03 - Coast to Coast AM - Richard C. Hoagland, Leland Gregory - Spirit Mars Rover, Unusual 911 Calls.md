@@ -707,58 +707,88 @@ I all right. But but but bottom line is they found something.
 Actually, I think they were looking for something ahead of time.
 
 [00:33:22] Art Bell:  
-Yes, and when they found something. Right. And
+Yes, and when they found something-
 
 [00:33:24] Caller 5:  
-When they started scanning whatever they're looking for on their meters, they
+Right. And when they started scanning whatever they're looking for on their meters, they
 
 [00:33:28] Art Bell:  
 They sent you away.
 
 [00:33:30] Caller 5:  
-They eliminated everybody. They paid us for that day and up to a week in time, and they said the whole.
+They eliminated everybody. They paid us for that day and up to a week in pay, and they said the whole.
 
 [00:33:36] Art Bell:  
 Now what kind of people were these?
 
 [00:33:39] Caller 5:  
-They came to us as regular freelance foremen and construction workers and subcontractors, and
+They came to us as regular freelance foremen and construction workers and subcontractors.
 
 [00:33:47] Art Bell:  
-They told you you were digging for water pipes for placement of water pipes.
+And they told you you were digging for water pipes for placement of water pipes.
 
 [00:33:51] Caller 5:  
-Right, which was according to my experience.
+Right, which was-
+
+[00:33:52] Art Bell:  
+Yeah, okay.
+
+[00:33:52] Caller 5:  
+According to my experience, work history-
 
 [00:33:55] Art Bell:  
-How interesting! I wonder. Any idea what they were looking for? Yeah,
+How interesting! I wonder. Any idea what they were looking for?
 
 [00:33:58] Caller 5:  
-I'll get to. Anyways, where was I? Sorry.
+Yes, I'll get to- Anyways, where was I? Sorry.
 
 [00:34:05] Art Bell:  
-Well, you were about to tell me what they were looking for because we don't have a lot of time. So
+Well, you were about to tell me what they were looking for because we don't have a lot of time. So-
 
 [00:34:08] Caller 5:  
-I'm not exactly sure what they were looking for, but I mean they were really well financed and extreme high technology equipment, and then they dress really poorly and really shoddy shoes and clothes and trucks, beat up trucks. But like in a beat up truck, at least millions of dollars' worth of computer equipment behind the seats of the truck.
+Right, I'm not exactly sure what they were looking for, but I mean they were really well financed and extreme high technology equipment, and then they dress really poorly and really shoddy shoes and clothes and trucks, beat up trucks.
+
+[00:34:21] Art Bell:  
+Hmm.
+
+[00:34:21] Caller 5:  
+But like in a beat up truck, at least millions of dollars' worth of computer equipment behind the seats of the truck. You know what I'm saying?
 
 [00:34:27] Art Bell:  
 No kidding.
 
 [00:34:28] Caller 5:  
-Yeah, these guys look like they're poor. You know, I was like, "Are we going to get paid?" But they're very generous with the money and very well financed. Anyways, the best. Yeah, I'm sorry. I'm just trying to give you a little bit of information before.
+Yeah, these guys look like they're poor. You know, I was like, "Are we going to get paid?" But-
+
+[00:34:33] Art Bell:  
+Hmm.
+
+[00:34:34] Caller 5:  
+They're very generous with the money and very well financed. Anyways, the best. Yeah, I'm sorry. I'm just trying to give you a little bit of information before.
 
 [00:34:43] Art Bell:  
-Take a deep breath. Hold on, sir. Hold on. Take a deep breath. Pause.
+Take a deep breath. Hold on, sir. Hold on.
+
+[00:34:44] Caller 5:  
+Yeah.
+
+[00:34:44] Art Bell:  
+Take a deep breath. Pause.
 
 [00:34:46] Caller 5:  
 Yeah.
 
 [00:34:47] Art Bell:  
-Where were you roughly? Best as you can describe. Where were you?
+Where were you roughly?
+
+[00:34:49] Caller 5:  
+Where was I?
+
+[00:34:49] Art Bell:  
+Best as you can describe. Where were you? Mm-hmm.
 
 [00:34:51] Caller 5:  
-Yes, I'm a subcontracted out of Denver.
+Yes, I was subcontracted out of Denver.
 
 [00:34:54] Art Bell:  
 Where were you digging?
@@ -770,37 +800,55 @@ Up in the Rocky Mountains, in an area I wasn't exactly familiar with. It's about
 Four hours out of Denver.
 
 [00:35:05] Caller 5:  
-And good sixty, good 160 200 miles
+And good 60, good 160, 200 miles away.
 
 [00:35:08] Art Bell:  
-Away. And that's as close as you can identify it. Were you going north, south, east, west?
+And that's as close as you can identify it. Were you going north, south, east, west?
 
 [00:35:13] Caller 5:  
-No, the way they transported all the workers, they said that the only trucks they could rent were these huge moving buses. They were like buses, but no wind with no windows.
+No, the way they transported all the workers, they said that the only trucks they could rent were these huge moving buses. They were like buses, but no wind- with no windows.
 
 [00:35:23] Art Bell:  
 No windows, so you didn't know where you were going.
 
 [00:35:25] Caller 5:  
-Right, and they told us that that reason is because this is all they could afford, which I later to be assumed wrong when I saw equipment such as like oh just everything they had.
+Right.
+
+[00:35:26] Art Bell:  
+Oh.
+
+[00:35:26] Caller 5:  
+And they told us that that reason is because this is all they could afford.
+
+[00:35:29] Art Bell:  
+I see.
+
+[00:35:29] Caller 5:  
+Which I later to be assumed wrong-
+
+[00:35:32] Art Bell:  
+Uh-huh.
+
+[00:35:32] Caller 5:  
+When I saw equipment such as like oh just everything they had.
 
 [00:35:36] Art Bell:  
 All right, all right, and you spent how long digging totally?
 
 [00:35:41] Caller 5:  
-For about two weeks.
+For about two weeks. And then-
 
 [00:35:42] Art Bell:  
 Two weeks, two weeks of digging, and then suddenly they find something and you're gone. Anything else to this? As in what you think they might have been hunting for?
 
 [00:35:49] Caller 5:  
-Well, what I found out from there later on from listening to radio transmissions, which was how I found out that they had teams of diggers up there, is what what the guys were scanning for was apparently something they lost. I couldn't completely understand, but something they they had they had it one time and then they lost. They're really, really vague when they talk to each other about things.
+Right. Well, what I found out from there later on from listening to radio transmissions, which was how I found out that they had teams of diggers up there, is what what the guys were scanning for was apparently something they lost. I couldn't completely understand, but something they they had they had it one time and then they lost. They're really, really vague when they talk to each other about things.
 
 [00:36:12] Art Bell:  
-So you don't know, but something they had, something
+So you don't know, but something they had and lost.
 
 [00:36:15] Caller 5:  
-They did have before and they owned it and they knew something about that's gone. And now if they don't find it, it's just a really horrible to them. I mean, no amount of money is going to stop them. You know what I'm saying? Well, we later found out that they were government workers, and the way we found that,
+Something they think they did have before and they owned it and they knew something about that's gone. And now if they don't find it, it's just really horrible to them. I mean, no amount of money is going to stop them. You know what I'm saying? Well, we later found out that they were government workers, and the way we found that,
 
 [00:36:33] Art Bell:  
 Well, are you there? He just went away, or somebody made him go away. That was an interesting story, wasn't it? I wonder what they were looking for. I wonder why he was disconnected like that. Interesting. Wildcard line, you're on the air. Hi. Hello. Going once. Going twice. Gone. East of the Rockies, you're on the air. Hi.

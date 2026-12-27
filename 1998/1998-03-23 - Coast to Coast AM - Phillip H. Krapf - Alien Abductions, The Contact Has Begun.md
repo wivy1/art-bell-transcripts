@@ -404,7 +404,19 @@ I arrived standing beside the table, not on lying on the table.
 Was it literally? That's a big room, as you said. Was it literally filled with these tables?
 
 [00:32:33] Phillip H. Krapf:  
-Hundreds, hundreds, hundreds of these tables, beds, whatever they are, like almost examination tables, I guess. And stretched from wall to wall in all directions, ten maybe ten fifteen feet. I guess there were hundreds. The 10 to 15 feet between them in all directions. So it
+Hundreds.
+
+[00:32:33] Art Bell:  
+Hundreds?
+
+[00:32:34] Phillip H. Krapf:  
+Hundreds of these tables, beds, whatever they are, like almost examination tables, I guess. And stretched from wall to wall in all directions, 10, maybe 10-
+
+[00:32:51] Art Bell:  
+God.
+
+[00:32:51] Phillip H. Krapf:  
+15 feet. I guess there were hundreds. The 10 to 15 feet between them in all directions. So it
 
 [00:32:58] Art Bell:  
 Sounds like a scene out of Coma, minus the hanging part.

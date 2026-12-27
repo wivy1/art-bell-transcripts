@@ -800,7 +800,13 @@ Flying out of the east toward the west, flew over France, flew over Germany, ove
 I wonder how close NATO got to advising some sort of reaction. In other words, how close to World War III?
 
 [00:51:21] Robert O. Dean:  
-Oh hell, we went to red alert. This was a couple of years before I got there, but the guys who were there told me that we thought that was the end. Everybody went to red alert. They found out that the Warsaw Pact had done the same damn thing. That we were just probably with moments away from World War III, and then by 15 or 20 minutes, it was all over. These high flying objects in formation, metallic, obviously under intelligent control, turned north over the southern coast of England.
+Oh hell, we went to red alert. This was a couple of years before I got there, but the guys who were there told me that we thought that was the end. Everybody went to red alert. They found out that the Warsaw Pact had done the same damn thing. That we were just probably with moments away from World War III.
+
+[00:51:38] Art Bell:  
+Huh.
+
+[00:51:39] Robert O. Dean:  
+And then by 15 or 20 minutes, it was all over. These high flying objects in formation, metallic, obviously under intelligent control, turned north over the southern coast of England.
 
 [00:51:52] Art Bell:  
 Do you recall anything about the speed?
