@@ -976,18 +976,22 @@ That can pick a signal, information out of the dark, out of the, out of space, o
 That's clear.
 
 [01:11:38] Richard C. Hoagland:  
-And turn it into something that is tangible, and you can actually see shapes and images, and in the right format, you can see three dimensions. However, with
+And turn it into something that is tangible, and you can actually see shapes and images, and in the right format, you can see three dimensions. Three-dimensional.
 
 [01:11:47] Art Bell:  
-Our traditional physics, this energy may be measured. We must we understand how it is generated.
+However, with our traditional physics, this energy may be measured. We understand how it is generated.
 
-We understand
+[01:11:53] Richard C. Hoagland:  
+Ah!
+
+[01:11:54] Art Bell:  
+We understand-
 
 [01:11:54] Richard C. Hoagland:  
-By our physics.
+But that's by our physics. What about a physics-
 
 [01:11:55] Art Bell:  
-What about? We understand. Excuse me. We understand how it is propagated. We understand how it is received. You talk of a physics that measures something that we cannot see.
+We understand- Excuse me. We understand how it is propagated. We understand how it is received. You talk of a physics that measures something that we cannot see.
 
 [01:12:05] Richard C. Hoagland:  
 No, no, no, no, no, no, no, no, no,

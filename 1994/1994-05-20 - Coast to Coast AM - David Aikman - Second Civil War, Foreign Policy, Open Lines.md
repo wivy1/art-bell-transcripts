@@ -2799,9 +2799,9 @@ Are you interested in debating Doc?
 No, I.
 
 [02:53:36] Art Bell:  
-Okay. Well, thank you for the call. Then that's what we're looking for right now. Ah, geez. Now I've lost Doc. What's happened here? Now Doc's gone. I wonder what's happened to my telephones. We may have just had one of those telephone glitches. I'm sorry. I'm terribly sorry. That happens once in a while. And what happens is every single line here simply
+Okay. Well, thank you for the call. Then that's what we're looking for right now. Ah, geez. Now I've lost Doc. What's happened here? Now Doc's gone. I wonder what's happened to my telephones. We may have just had one of those telephone glitches. I'm sorry. I'm terribly sorry. That happens once in a while. And what happens is every single line here simply-
 
-first-time callers call area 702-727-1222. Let's see on the wild card line, you're on the air. Hello there. No, you're not on the air. On this wild card line, you're on the air. Hello.
+First-time callers call area 702-727-1222. Let's see on the wild card line, you're on the air. Hello there. No, you're not on the air. On this wild card line, you're on the air. Hello.
 
 [02:54:18] Caller 41 (Jason):  
 Mayor, this is Jason, Bellingham.

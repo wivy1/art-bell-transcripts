@@ -59,8 +59,12 @@ Hi, Art. Bob, Gainesville, Florida, 97.3 The Sky.
 Yes, sir.
 
 [00:27:01] Caller 2 (Bob):  
-Two quick points. One is you made the Jupiter connection with 2001. Let me just add to that, and then I have one other question. Richard C. Hoagland thinks that Arthur C. Clarke knows a lot more than he is saying.
+Two quick points. One is you made the Jupiter connection with 2001. Let me just add to that, and then I have one other question. Richard C. Hoagland thinks that Arthur C. Clarke knows a lot more-
 
+[00:27:12] Art Bell:  
+Than he is saying, yeah.
+
+[00:27:13] Caller 2 (Bob):  
 So maybe you could ask Richard next time he's on if there's something there, because there's a beacon on Jupiter in that story.
 
 [00:27:19] Art Bell:  
