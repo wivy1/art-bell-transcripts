@@ -296,7 +296,7 @@ Latitude and longitude: seventy-three point five, one eighty point zero, two eig
 All right, that's a lot of numbers. We don't have a lot of time. Where is that basically?
 
 [00:39:36] Caller 7 (Joe):  
-Twenty-seven forty. They're trying to what we're what they're trying to do is calm those people down over there.
+Twenty-seven forty. They're trying to- What we're gonna- What they're trying to do is calm those people down over there.
 
 [00:39:47] Art Bell:  
 Oh, where is this specifically? I don't have a map in front of me. So where -
@@ -305,10 +305,10 @@ Oh, where is this specifically? I don't have a map in front of me. So where -
 That is Tehran, Iran.
 
 [00:39:56] Art Bell:  
-It's Tehran, Iran. So you're telling me, Joe, that a doctor, Joe, I'll call you, that you've got orders to basically fire HAARP at Iran. Is that correct?
+It's Tehran, Iran. So you're telling me, Joe, that- Dr. Joe, I'll call you- that you've got orders to basically fire HAARP at Iran. Is that correct?
 
 [00:40:06] Caller 7 (Joe):  
-Well, I've got
+Well, something like that.
 
 [00:40:07] Art Bell:  
 I've got a break right here. We'll be right back. This is Coast to Coast AM. I am indeed Art Bell, and listen, I have no way of confirming who the final caller in that last hour was, who claimed that he had orders to fire a HAARP, the HAARP array at a certain target. I have no way of knowing. He first of all he called us. He claimed to be a former guest, and I won't give out the last name. But and not only do I not know that it was really the person who he claimed to be, I also don't know that what he had to say is true. So I'll just leave it at that. Coming up in a moment, Los Angeles native Rick Strassman. I want to, you know, I want to warn you a little bit about this program. We're going to talk about drugs, one drug in particular, and it's called the spirit molecule. Actually, the book that Rick wrote is called The Spirit Molecule, and so we're obviously going to be talking about drugs. And I know that will offend some people. So if that will offend you, please turn off your radio now. The author of this book, L.A. native Rick Strassman, holds degrees from Stanford University and Albert Einstein College of Medicine at Yeshiva University. He took his internship and general psychiatry residency at the University of California Davis Medical Center in Sacramento. He spent 10 years as a tenured professor at the University of New Mexico. Dr. Strassman also began the first U.S. government-approved and funded clinical research with psychedelic drugs in over 20 years-something nobody would touch. In addition, he has been a consultant to the U.S. Food and Drug Administration, National Institute on Drug Abuse, Veterans Administration hospitals, Social Security Administration, and other state and local agencies. Dr. Strassman's current practice is psychiatry in Taos, New Mexico, and is clinical associate professor of psychiatry in the UNM School of Medicine. So, in a moment, we're going to have a discussion about something that he calls the spirit molecule, otherwise known as DMT. When we return. Coast to Coast AM.

@@ -2970,13 +2970,43 @@ Right.
 And I mean, I was getting to the point where I was already calling, you know, the city commissioner. I was just so upset.
 
 [02:45:18] Art Bell:  
-No, I hear you. I mean, this would be never seemingly never ending stress. It's gone on and on and on and on, and now it looks like we've got another one coming up the chute. This one bigger than ever.
+No, I hear you. I mean, this would be never seemingly never ending stress. It's gone on and on and on and on, and now it looks like we've got another one coming up the chute. This one-
+
+[02:45:29] Caller 29 (Jennifer):  
+I know.
+
+[02:45:30] Art Bell:  
+Bigger than ever, and-
 
 [02:45:31] Caller 29 (Jennifer):  
-And is it? Yeah, yeah. I haven't seen it. You know, really, I'm trying to like get the hurricane mode out of my mind. Hopefully this is the last one. But they're saying it's going to hit probably the Panhandle, and I'm by Miami, so.
+Is it? Yeah, yeah. I haven't seen it. You know, really, I'm trying to like get the hurricane mode out of my mind. Hopefully this is the last one. But they're saying it's going to hit probably the Panhandle, and I'm by Miami, so.
 
 [02:45:45] Art Bell:  
-Well, the latest is it's moved a little farther west than they thought, but you know what? As it starts north, there really are no guarantees at all of what it could do, and it could come in on the coast of Florida and still cut right across it. The science is not that well, you know. We don't have it down that well. Hurricanes just do weird things.
+Well, the latest is it's moved a little farther west than-
+
+[02:45:49] Caller 29 (Jennifer):  
+Oh, good.
+
+[02:45:50] Art Bell:  
+Than they thought, but you know what? As it starts north, there really are no guarantees at all-
+
+[02:45:54] Caller 29 (Jennifer):  
+Exactly.
+
+[02:45:54] Art Bell:  
+Of what it could do, and it could come in on the coast of Florida and still cut right across it.
+
+[02:45:59] Caller 29 (Jennifer):  
+That's true.
+
+[02:46:00] Art Bell:  
+The science is not that well, you know. We don't have it down that well.
+
+[02:46:06] Caller 29 (Jennifer):  
+Right.
+
+[02:46:06] Art Bell:  
+Hurricanes just do weird things.
 
 [02:46:07] Caller 29 (Jennifer):  
 Well, it's been really nice and kind of comforting actually with the weather guys down here on all the stations. It's you know it's on like 24 hours a day and it is kind of a comfort, but.

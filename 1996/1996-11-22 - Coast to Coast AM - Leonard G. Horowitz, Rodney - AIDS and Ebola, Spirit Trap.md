@@ -302,7 +302,13 @@ And here we are, possibly about to send a whole bunch of American troops into Za
 Well, my take is on regard to the Ebola that they have been re-releasing Ebola. There's a tremendous amount of both circumstantial and scientific evidence to show that.
 
 [00:23:25] Art Bell:  
-Re-releasing? Well, I wasn't even aware that they originally released Ebola. I've heard all kinds of things. It comes from the inside of caves, maybe crystals. Nobody really knows for sure where Ebola comes from. Do you?
+Re-releasing?
+
+[00:23:26] Leonard G. Horowitz:  
+Re-releasing.
+
+[00:23:26] Art Bell:  
+That- Well, I wasn't even aware that they originally released Ebola. I've heard all kinds of things. It comes from the inside of caves, maybe crystals. Nobody really knows for sure where Ebola comes from. Do you?
 
 [00:23:38] Leonard G. Horowitz:  
 Yes, I do. It comes from most plausibly, based on the science, John Landon's Litton Bionetics research study that began in 1965, where he took 18 monkeys, he inoculated them with the mother of Ebola, which was Marburg. He actually the mother of Ebola was Marburg. The mother of Marburg was what John Landen used. So like the grandmother of Ebola, John Landen took that. He inoculated that virus into 18 monkeys. 9 of them, he reported, died. The other nine were shipped to vaccine production facilities. Now you remember the movie Outbreak?
@@ -401,10 +407,10 @@ You had Newsweek and Time cover stories: emerging viruses. The emerging viruses 
 Yes.
 
 [00:28:19] Leonard G. Horowitz:  
-Then you had the made-for-television movie called Virus, based on Robin Cook's book Outbreak. This is Monday night, and then the very next Wednesday, and of course you had a rerun of the dramata strain on TV as well. No
+Then you had the made-for-television movie called Virus, based on Robin Cook's book Outbreak. This is Monday night, and then the very next Wednesday, and of course you had reruns of Andromeda Strain on TV as well.
 
 [00:28:33] Art Bell:  
-Doubt about it.
+No doubt about it.
 
 [00:28:34] Leonard G. Horowitz:  
 Okay, then the very next Wednesday, after that made-for-television movie was largely promoted, you had the real thing happen. Ebola Kikwit broke out. Now, when the researchers two days, three days later investigated that DNA sequence of that viral strain, Lawrence Altman, MD, for the New York Times, in a tiny little sentence in one article that appeared in the middle of the New York Times, said that quote scientists were surprised to learn that the DNA sequence of Ebola Kikwit was virtually identical to Ebola Zaire. Now, how could that happen? What do you need to have happen for a virus that mutates very, very rapidly that would go over 20, would travel over 20 years, over a thousand kilometers away?
@@ -485,7 +491,7 @@ So, you know, going back to why did Ebola Kickwit break out?
 Yes.
 
 [00:34:02] Leonard G. Horowitz:  
-Because based on the evidence that I write about this in Emerging Viruses, AIDS, and Ebola, at that specific time, Gingrich et al. was threatening to take away $150 million out of the CDC's coffers, and they wanted their own airplanes. And at the same time, the World Health Organization wanted to implement the Rockefeller University plans for an additional $500 million to establish 14 fourteen disease surveillance outposts in the fringes of the tropical rainforest.
+Because based on the evidence that I write about this in Emerging Viruses, AIDS, and Ebola, at that specific time, Gingrich et al. was threatening to take away $150 million out of the CDC's coffers, and they wanted their own airplanes. And at the same time, the World Health Organization wanted to implement the Rockefeller University plans for an additional $500 million to establish 14 disease surveillance outposts in the fringes of the tropical rainforest.
 
 [00:34:30] Art Bell:  
 You're saying that this was done in order to get funding.

@@ -1618,7 +1618,7 @@ Trash. You don't believe that?
 I do not.
 
 [01:16:11] Art Bell:  
-You don't think a person could survive? Yeah, vans pretty heavy, isn't it?
+You don't think a person could survive? Yeah, van's pretty heavy, isn't it?
 
 [01:16:15] Caller 29:  
 Well, no. It's not the heaviness. It's just the. It's a good story that was

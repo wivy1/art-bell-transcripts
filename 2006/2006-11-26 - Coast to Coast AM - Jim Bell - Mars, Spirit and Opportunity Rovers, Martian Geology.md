@@ -299,13 +299,25 @@ Ah, I kind of doubt it, and you know, wisdom seems to come with age. And when yo
 Well, do you think that's also the fountain of youth, so to speak, or being able to increase lifespan also?
 
 [00:37:23] Art Bell:  
-Well, they're certainly working on that. They're working on perhaps eventually even eliminating death altogether. Yeah, I wonder. I wonder if that'd be a good thing or not.
+Well, they're certainly working on that. They're working on perhaps eventually even eliminating death altogether.
+
+[00:37:30] Caller 5 (Andrew):  
+Yeah.
+
+[00:37:30] Art Bell:  
+I wonder. I wonder if that'd be a good thing or not.
 
 [00:37:33] Caller 5 (Andrew):  
 Well, William Shatner would be happy about it.
 
 [00:37:37] Art Bell:  
-He would indeed, wouldn't he? Yeah, if you have that belief, then you'd be all on top of that technology.
+He would indeed, wouldn't he?
+
+[00:37:39] Caller 5 (Andrew):  
+And-
+
+[00:37:39] Art Bell:  
+Yeah, if you have that belief, then you'd be all on top of that technology.
 
 [00:37:43] Caller 5 (Andrew):  
 So if, and okay, say if we could do that, don't you agree that we indeed would have a superhuman on our hands?

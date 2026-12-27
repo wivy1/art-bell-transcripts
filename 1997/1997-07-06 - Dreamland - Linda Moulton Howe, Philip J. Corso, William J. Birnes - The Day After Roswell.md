@@ -767,7 +767,13 @@ Yes.
 This three-wheel cart we took the integrated circuit in it, and instead of putting electricity in it, we put water in it. The cart went out, ran on water. And when I told Senator Glenn this, he got so nervous that I had to give him the photograph and told him, Senator, it was right up there, Harry Diamond Lab in North Carolina, in Philadelphia. Maybe you can call them and get them to see if they're still there.
 
 [01:44:52] Art Bell:  
-A process was it utilizing hydrogen from the water? Yes, but the hydrogen from the water.
+A process, was it utilizing hydrogen from water?
+
+[01:44:55] Philip J. Corso:  
+No. Water.
+
+[01:44:58] Art Bell:  
+Yes, but the hydrogen from the water.
 
 [01:45:00] Philip J. Corso:  
 Well, I don't know if it broke down to that. It was still liquid. It wasn't. It didn't turn to gas.

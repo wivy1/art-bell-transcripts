@@ -4259,16 +4259,22 @@ Hello.
 Hello.
 
 [03:24:05] Caller 40:  
-You still have the best voice on radio. Wasn't there a contest a few years ago that you didn't win and should have?
+You still have the best voice on radio. Wasn't there a contest a few years ago that you didn't win and should have? When they rated them.
 
 [03:24:12] Art Bell:  
-When they rated them. Oh, there was a contest. I think it was the sexiest voice or something like that.
+Oh, there was a contest. I think it was the sexiest voice or something like that.
 
 [03:24:17] Caller 40:  
 Oh, was it the sexiest? Well, that too.
 
 [03:24:19] Art Bell:  
-Well, thank you. Thank you.
+Well, thank you.
+
+[03:24:19] Caller 40:  
+That too.
+
+[03:24:20] Art Bell:  
+Thank you.
 
 [03:24:20] Caller 40:  
 You know those commercials for old time radio, where they talk about the shadow.

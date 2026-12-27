@@ -635,10 +635,16 @@ Well, well, you know, we send protons at speeds faster than that in our particle
 For human beings, you mean?
 
 [00:45:04] J. Richard Gott III:  
-Oh, sure. It's a matter of money. It's very expensive because a person weighs, you know, forty quadrillion times as much as a proton. So, in terms of energy alone, it's that much more expensive. But there have been proposals for fast interstellar travel and using various things, which I could talk about.
+Oh, sure. It's a matter of money. It's very expensive because a person weighs, you know, forty quadrillion times as much as a proton. So, in terms of energy alone, it's that much more expensive. But there have been proposals for fast interstellar travel and using various things, which I could talk about, and-
 
 [00:45:28] Art Bell:  
-Well, how much money? Well, suppose we were to put you in charge right now, and we want a human being to be able to go to the future, and we give you unlimited funds. How much would you need?
+Well, how much money?
+
+[00:45:31] J. Richard Gott III:  
+Well-
+
+[00:45:31] Art Bell:  
+Suppose we were to put you in charge right now, and we want a human being to be able to go to the future, and we give you unlimited funds. How much would you need?
 
 [00:45:43] J. Richard Gott III:  
 Well, let's see. I think you'd need well, roughly speaking, you'd need sort of forty quadrillion times as much money as we're spending on, let's say, our particle accelerators.
