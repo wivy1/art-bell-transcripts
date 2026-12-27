@@ -1143,13 +1143,19 @@ They will shoot them on sight if a police officer were to pull you over and you 
 They shoot it.
 
 [01:59:16] Caller 11 (Tony):  
-Yeah, they shoot it. That's what I hear. I I don't know if it that's happening. That's a little
+Yeah, they shoot it. That's what I hear. I I don't know if that's happening.
 
 [01:59:20] Art Bell:  
-Hard to believe.
+That's a little hard to believe.
 
 [01:59:21] Caller 11 (Tony):  
-Yeah, it's going on though, and and England right now pit bulls are being eradicated from England. Right. Under the Dangerous Dog Act, pit bulls and Rottweilers actually.
+Yeah, it's, it's going on though, and in England right now pit bulls are being eradicated from England.
+
+[01:59:29] Art Bell:  
+They, they are.
+
+[01:59:29] Caller 11 (Tony):  
+It's under the Dangerous Dog Act, pit bulls and Rottweilers actually.
 
 [01:59:33] Art Bell:  
 Do you hold with the view, and we've discussed this over the last couple of nights? Do you hold with the view that there are no mean dogs born?
@@ -1952,10 +1958,16 @@ I can't argue because we're not there. But as I say, my main thrust was trying t
 No, I I understand I understand your argument. It's a legitimate argument, and let's see how everybody responds to it.
 
 [02:40:43] Caller 22 (Mike):  
-Perhaps we could solve one of the two problems and not the other as well, if someone could think of a way around
+Perhaps we could solve one of the two problems and not the other as well, if...
+
+[02:40:46] Art Bell:  
+Well...
+
+[02:40:46] Caller 22 (Mike):  
+Someone could think of a way around that.
 
 [02:40:47] Art Bell:  
-That. All right. Thank Thank you very much. It's an argument worth making, and the it's an argument worth having the audience respond to. To me, it's a road that once you begin going down it, and in making homosexual relationships inclusive with heterosexual, then you've opened the door to arguments, similar arguments from Literally all kinds of groups, so it's not an argument easily made from the way I think about it. West of the Rockies, you're on the air. Hello.
+All right. Thank Thank you very much. It's an argument worth making, and the it's an argument worth having the audience respond to. To me, it's a road that once you begin going down it, and in making homosexual relationships inclusive with heterosexual, then you've opened the door to arguments, similar arguments from Literally all kinds of groups, so it's not an argument easily made from the way I think about it. West of the Rockies, you're on the air. Hello.
 
 [02:41:24] Caller 23 (Cole):  
 Hi, Art. I'm Cole from California.

@@ -353,7 +353,19 @@ Okay, thank you very much.
 I love your show, and you're doing a great job.
 
 [00:16:10] Art Bell:  
-Thank you, and have a good night. You too. Quiet night, I hope.
+Thank you, and...
+
+[00:16:11] Stephanie:  
+All right.
+
+[00:16:11] Art Bell:  
+Have a good night.
+
+[00:16:12] Stephanie:  
+You too, Art.
+
+[00:16:12] Art Bell:  
+Quiet night, I hope.
 
 [00:16:14] Stephanie:  
 Oh, you're ready to go to sleep. That's why I listen to you. I'm up all night.
@@ -361,10 +373,10 @@ Oh, you're ready to go to sleep. That's why I listen to you. I'm up all night.
 You know.
 
 [00:16:18] Art Bell:  
-Okay. Take care, Steph. All right.
+Okay. Take care, Steph.
 
 [00:16:19] Stephanie:  
-Good night.
+All right. Good night.
 
 [00:16:19] Art Bell:  
 Good night. All right. That's Stephanie from New York. Yeah, you know, after hearing all of that, and obviously there was more we didn't hear. That's a case I think of. I can only consider two possibilities. But you know who the hell am I? I can only consider that she has allowed something in that is still with her and may always be with her. It echoes last night's program about the Bell Witch, or it's coming from her. You know, young teenage girls, boy, again and again and again, you hear about these stories. But here it is, still with her. Here's something that I would like to help you have you all follow up on for me. It comes from a listener in Toledo, Ohio, Maggie. Maggie, Art, I heard a news story this morning at 8:30 or 9 o'clock on Clear Channel WSPD in Toledo, Ohio. About a bottomless pothole in the middle of the street. Firefighters put a 1,000 foot line down that hole and didn't hit bottom. I only heard part of the story and think they said it was in a place called Washington or Washington Township. Anyway, think this may be another of the bottomless holes like Mel's. Let's do a real quick break. Well, I almost did it again. I get so involved in what I'm doing that I blow right through breaks. I do it all the time. Things on my mind. You. My back is, by the way, threatening to ruin my vacation. My back is really giving me fits right now, and it may steal my vacation from me. I, I hope not. So I'm doing a little back. Get better. Knocks on the wood. All right, listen. We're going to take the regular network break now, and we'll be back shortly with a couple of more items. Boy, there's an awful lot going on out there. Can you believe an earthquake on the New Madrid Fault? Gordon-Michael said, "Watch for it." I'm Art Bell, and this from the Left Coast is Coast.
@@ -388,10 +400,10 @@ It's in King County, Washington.
 Okay.
 
 [00:22:51] Caller 1:  
-Yeah, I heard about it on the radio today. But I guess like the firefighters or the street people went to go try to fix just what they thought was a hole, and that's when they dropped the rope down, and then it just never ended or never stopped, and then they pulled it. Well,
+Yeah, I heard about it on the radio today. But I guess like the firefighters or the street people went to go try to fix just what they thought was a hole, and that's when they dropped the rope down, and then it just never ended or never stopped, and then they pulled it...
 
 [00:23:03] Art Bell:  
-I'll tell you, there's something about Washington State, isn't there?
+Well, I'll tell you, there's something about Washington State, isn't there?
 
 [00:23:06] Caller 1:  
 Yeah, I know.
@@ -631,7 +643,7 @@ Right, just, just kind of an eye opener, I guess you could say.
 Yeah, a little hello there.
 
 [00:31:10] Caller 4 (Colin):  
-Yes,
+Yes, was wondering...
 
 [00:31:11] Art Bell:  
 But but there's been there's been no hello there on this line, fault line since the 1800s.
@@ -1048,13 +1060,19 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 It certainly is. My guests, nuclear physicist Stanton Friedman and Dr. Paul Shuch of the SETI League, and it's a kind of a debate. It's a discussion about how we best decide if we are either encountering or have encountered alien life, or should just keep spending money-not taxpayer money, I would like to add-or even keep the amateurs pointing their dishes into space looking for life that way. Now, there is one thing to add here, and we'll ask about that in a moment. That is that if there's a big signal, you know, a big signal, a strong signal coming in, kind of like in astronomy, you know, you ever notice that astronomers, professional astronomers, are often put into the dirt by the amateurs. The amateurs discover a whole lot more of these comets, it seems like, than the pros do. You ever wonder why that is? Well, it's because the pros are looking at real deep space. The amateurs are looking at pretty close space, and so they find these comets. Now, an amateur with a smaller dish and a larger beam width is more likely to hear a big signal than the guys at Arecibo. That's something to think about, I suppose. Actually, that's really interesting to think about. So, in other words, if we got a signal, and it wasn't from very far away-you know, 30 or 40 light years, something like that. 30 or 40 light years. I mean, it means it would take at the speed of light 30 or 40 years to get here. So it wouldn't be all that far away. It would be generated by a civilization like ours, or or at about the stage of development that ours is at. So we could imagine then the little green guys running around with cell phones, right?
 
 [01:04:01] Stanton Friedman:  
-Oh, well, I don't think of little green guys. Right? You know that.
+Oh, well, I don't think of little green guys, Art. You know that.
 
 [01:04:04] Stanton Friedman:  
 That's
 
 [01:04:05] Art Bell:  
-Great. That's great. Please just you know allow the yeah literary.
+Great. That's great. Please just you know allow the...
+
+[01:04:09] Stanton Friedman:  
+Yeah.
+
+[01:04:09] Art Bell:  
+Literary...
 
 [01:04:11] Stanton Friedman:  
 Yeah, I don't think there's a problem with that. And one of my complaints, and I put together a paper, *UFOs: Challenge to SETI Specialists*, which is on my website, incidentally. For thanks to the efforts of my guys there.
@@ -1204,19 +1222,19 @@ That science or is that technology? We must make a distinction.
 Well, I think it's a combination of the two. You can't separate the two. You couldn't build that pile safely without darn good science as to how many neutrons you're going to have running around as you keep adding material to the pile.
 
 [01:17:37] H. Paul Shuch:  
-Most of the scientific data required for that first sustained reaction was publicly known, and it was only the technology to achieve it that was kept very very
+Most of the scientific data required for that first sustained reaction was publicly known, and it was only the technology to achieve it that was kept very very secret.
 
 [01:17:45] Stanton Friedman:  
-Secret. There was an awful lot of cross section work and other stuff that was done in secret. I mean, you look at places like Los Alamos, Livermore, Oak Ridge. They've done a great deal, as well as the stealth program. That's technology, but it uses new science
+There was an awful lot of cross section work and other stuff that was done in secret. I mean, you look at places like Los Alamos, Livermore, Oak Ridge. They've done a great deal, as well as the stealth program. That's technology, but it uses new science too.
 
 [01:18:02] Art Bell:  
-Too. The Manhattan Project itself.
+The Manhattan Project itself?
 
 [01:18:04] Stanton Friedman:  
-Yes. Yeah. I
+Yes. Yeah, I mean...
 
 [01:18:06] H. Paul Shuch:  
-Mean, clearly there are good reasons for national secrecy when working with high levels of technology for military purposes. I have no problem with that. Where I draw the line is that when there is science to benefit all of humankind, let's face it. If you receive a piece of physical evidence of a visitor, that visitor didn't come to visit a particular government. He came to visit our planet. If I receive a confirmed, undeniable, conclusive signal, that wasn't a person-to-person call. That was a call to our entire planet, and for a government to try to stifle knowledge of it, of course, it probably will happen. Of course, The governments are in the business of misinformation. Maybe they cover up. Maybe they lie.
+Clearly there are good reasons for national secrecy when working with high levels of technology for military purposes. I have no problem with that. Where I draw the line is that when there is science to benefit all of humankind, let's face it. If you receive a piece of physical evidence of a visitor, that visitor didn't come to visit a particular government. He came to visit our planet. If I receive a confirmed, undeniable, conclusive signal, that wasn't a person-to-person call. That was a call to our entire planet, and for a government to try to stifle knowledge of it, of course, it probably will happen. Of course, The governments are in the business of misinformation. Maybe they cover up. Maybe they lie.
 
 [01:18:51] Art Bell:  
 Well, you really are in stark disagreement with Seth Shostak, who said, "Look, if we get a signal, there is no way in the world any kind of signal. He doesn't even differentiate any kind of signal. There's no way in the world that the government could keep it secret." You disagree with Seth?
@@ -2012,9 +2030,15 @@ Hello. Do you hear me?
 We hear you.
 
 [02:12:29] Caller 10 (Bob):  
-Great. Hey, Stan, Paul. I really appreciate you guys devoting your life to this amazing science. And I'm familiar with a little was it Stranger in the Pentagon? That's interesting. Anyway, it's Bob from L.A. here, and I was just going to ask, basically, Paul, what he thinks about that. Two superpowers. While back, the Soviet Union had an automatic arming of the nuclear weapons, and we had a they had a system where their systems all went up green, they all went down red, and they contact the United States, our president and our Pentagon, and what happened, and there was an investigation into it, and we both made we started disarming ourselves after that event. Oh no!
+Great. Hey, Stan, Paul. I really appreciate you guys devoting your life to this amazing science. And I'm familiar with a little was it Stranger in the Pentagon? That's interesting. Anyway, it's Bob from L.A. here, and I was just going to ask, basically, Paul, what he thinks about that. Two superpowers. While back, the Soviet Union had an automatic arming of the nuclear weapons, and we had a they had a system where their systems all went up green, they all went down red, and they contact the United States, our president and our Pentagon, and what happened, and there was an investigation into it, and we both made we started disarming ourselves after that event.
 
 [02:13:15] Art Bell:  
+Oh, oh, no, no.
+
+[02:13:15] Caller 10 (Bob):  
+And directly after that...
+
+[02:13:16] Art Bell:  
 Actually, actually, caller, let's add to that a little bit. There was an event here in the U.S. in which saucers were seen hovering above ICBM installations, and they shut those damn things down. Now we know that to be true. Then an event occurred in the Soviet Union, a similar event where actually they went into countdown. They ripped those panels apart trying to figure out how it happened, but there were saucers seen there as well. That's true. So yeah, guys.
 
 [02:13:44] Caller 10 (Bob):  
