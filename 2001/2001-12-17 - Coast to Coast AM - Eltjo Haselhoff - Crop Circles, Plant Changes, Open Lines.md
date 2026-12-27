@@ -365,7 +365,7 @@ Yes.
 Will you please contact me in email. Art Bell at mindspring dot com.
 
 [00:34:36] Caller 3 (Diana):  
-Mindspring.
+MindSpring.
 
 [00:34:37] Art Bell:  
 Okay.

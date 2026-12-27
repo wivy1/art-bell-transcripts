@@ -370,7 +370,7 @@ Okay, what where would I send it to?
 You would send it to me, Art Bell, A R T B E L L at `mindspring.com`.
 
 [00:38:16] Caller 6 (Morris):  
-Mindspring.
+MindSpring.
 
 [00:38:17] Art Bell:  
 Yep, mind. `M-I-N-D-S-P-R-I-N-G.com`. Art Bell at `mindspring.com`, or failing that, Art Bell at `aol.com`. Also, so one way or the other, send it to me.

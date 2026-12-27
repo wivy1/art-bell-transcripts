@@ -2318,7 +2318,7 @@ Could I get your email address? Because I would really like to be able to get in
 Sure. It's Art Bell, A R T B E L L at mindspring dot com.
 
 [02:17:36] Caller 2:  
-Mindspring.
+MindSpring.
 
 [02:17:37] Art Bell:  
 Yep. Okay. Thank you. All right. Thank you. Have a good night. Yeah. You too. West of the Rockies, you're on the air with Lauri and Dr. Katia. Hello. Hello. Hello. Oh, I didn't punch the button. Let me try it again. West of the Rockies. Still didn't go. What's the matter with that button? Listen. Now I'll do it. West of the Rockies, you're on the air now, finally, with Lauri and Dr. Katia. Hi.
