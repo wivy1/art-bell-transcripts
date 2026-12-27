@@ -779,13 +779,13 @@ Well, it was a subduction zone kind of earthquake. A subduction zone is where on
 Yeah, right.
 
 [01:25:37] Charles Watson:  
-And you could see the aftershocks just flying. There were four magnitude sixes, and then 476 total quakes in the first 48 hours.
+And you could see the aftershocks just flying. There were four magnitude 6s, and then 476 total quakes in the first 48 hours.
 
 [01:25:48] Art Bell:  
 Holy mackerel! How many?
 
 [01:25:50] Charles Watson:  
-476 magnitude four or greater. There were 26 magnitude five. The people on the ground said the ground was a constant motion. It was near chaos, chaos, or panic on this little island called Biak, which was which took the brunt of the jolt. And the surrounding island of New Guinea was just wiped out. There's tsunami heights are 10 meters tall. That's about 33 feet.
+476 magnitude 4 or greater. There were 26 magnitude 5. The people on the ground said the ground was a constant motion. It was near chaos, chaos, or panic on this little island called Biak, which was which took the brunt of the jolt. And the surrounding island of New Guinea was just wiped out. There's tsunami heights are 10 meters tall. That's about 33 feet.
 
 [01:26:20] Art Bell:  
 Oh my God!
@@ -839,7 +839,7 @@ Yeah, they had a tsunami also. It surged up on shore and it took out a little fi
 All right. When Gordon-Michael Scallion says the following, that I'm quite confident that in late April, as late as May 10th, we will see, referring to the West Coast, not earthquakes, not just earthquakes. His words, but tectonic plate movement. What does that mean?
 
 [01:29:23] Charles Watson:  
-Well, I mean all these little. I mean we track even microseisms down to the magnitude one level. Okay, but that's what we show in newspapers. And those are tectonic movements. So, but I think what Gordon means is a major proportion,
+Well, I mean all these little. I mean we track even microseisms down to the magnitude 1 level. Okay, but that's what we show in newspapers. And those are tectonic movements. So, but I think what Gordon means is a major proportion,
 
 [01:29:39] Art Bell:  
 Kind of like the jump, jump, snap.
@@ -865,7 +865,7 @@ All right.
 Well, you're a geologist, and this is quite a leap for you in a lot of ways. I'm sure that you've watched Gordon carefully now over months or years. How accurate is he? What do you know?
 
 [01:32:20] Charles Watson:  
-I haven't followed his specific predictions all that well. Okay, I've been so busy. I mean, there's- 1995, Art, 1995 was the most productive year for large magnitude earthquakes of magnitude six or greater. There were 192.
+I haven't followed his specific predictions all that well. Okay, I've been so busy. I mean, there's- 1995, Art, 1995 was the most productive year for large magnitude earthquakes of magnitude 6 or greater. There were 192.
 
 [01:32:40] Art Bell:  
 Good lord!
@@ -1476,7 +1476,7 @@ I haven't been there, so I really don't know.
 All right, one more minute to the phones because I promised everybody, and they're all ringing. Art, I thought tectonic plate movement is the technical description of an earthquake. Is Gordon referring to something else now when he says not just earthquakes but serious tectonic movement? Can you delineate in any way the difference for us, or is there a difference, or what?
 
 [02:12:13] Charles Watson:  
-Yeah, well, there isn't a difference. A tectonic movement is an earthquake. That's what I tried to say. Even even a microseismic of magnitude one is a tectonic movement.
+Yeah, well, there isn't a difference. A tectonic movement is an earthquake. That's what I tried to say. Even even a microseismic of magnitude 1 is a tectonic movement.
 
 [02:12:21] Art Bell:  
 So then, what do you think he meant?
@@ -1515,7 +1515,7 @@ Oh yeah, Alabama has a definite seismic belt that runs through it. It's kind of 
 Now let's talk about another rock and roll event, and that was in the middle part of the country. And the story goes that the Mississippi River ran backwards. True story.
 
 [02:14:34] Charles Watson:  
-Well, undoubtedly, it probably did all kinds of crazy things. When you get three magnitude eight in three months or less than I think it's 47 days, that's something really significant. And you're going to get subsidence, and so lakes were created, mountains or hills were formed instantly. Subsidence was intense.
+Well, undoubtedly, it probably did all kinds of crazy things. When you get three magnitude 8 in three months or less than I think it's 47 days, that's something really significant. And you're going to get subsidence, and so lakes were created, mountains or hills were formed instantly. Subsidence was intense.
 
 [02:14:58] Art Bell:  
 What is subsidence?
@@ -1599,7 +1599,7 @@ I mean, if you go 30 miles Northridge, the damage or 45 miles, let's say, the da
 Exactly.
 
 [02:18:52] Charles Watson:  
-Yeah. So magnitude six earthquakes, you know, you're not going to, it's going to shake the house a whole lot if you're 30 miles away, but you should be okay.
+Yeah. So magnitude 6 earthquakes, you know, you're not going to, it's going to shake the house a whole lot if you're 30 miles away, but you should be okay.
 
 [02:19:01] Art Bell:  
 All right. Back to the phone. East of the Rockies, you're on the air with Charles Watson in Reno. Hello. Hello. Hello.
@@ -1773,7 +1773,7 @@ Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-12
 Here I am. Morning, everybody. My guest is Charles Watson. He is a consulting geologist in Reno, Nevada. We're talking earthquakes, and we've got another half hour to go. If you've got a question, get it in. Get on the phone. Glad to get you on with Charles. It has been a fascinating morning, and again, I want to pass this along to you. If you want a copy of this program, and I can imagine this is one you want to archive, I'm going to give you the number for that. The first two hours, or the last three hours, or all five hours, Budd Hopkins, and now Charles Watson from Aliens to Earthquakes. The number to get a copy of the program is 1-800-917-4278. That's 1-800-917-4278. Now that's good 24 hours a day, including right now. Absolutely fresh flowers also has a 24-hour number, which is good including right now, and I'll give that to you in a moment. Birthdays, anniversaries, special events of any sort, special days. There is no better way to, I guess, memorialize them, mark them, impress somebody than send her absolutely fresh flowers. It is a gigantic shipment of miniature carnations. Comes in a gigantic triangular box. It's the world's best deal on flowers, folks. Name of that tune? It's the world's best deal on flowers. Period. You get a little card inside with your message, your name written in the bottom. They'll fill up the house for weeks if you treat them right. They last a long time because they come with a lot of buds. It's just a gigantic shipment. It's the best deal in town. If you want to think of the nation state as a town. The number to call, toll free, 24 hours a day, is 1-800-562-6438. That's 1-800-562-6438. Absolutely fresh flowers. Hard water. It's a big problem here in Vermont. It's a big problem everywhere. I don't care where you are. If you've got hard water, you've got problems. You're paying more than you have to just to heat the water, putting up with decreased water pressure, poor sudsing, and you've got that ugly white stuff everywhere about your faucets, plugging your showerhead, and that unending toilet bowl ring. Well, my wife and I don't have that problem anymore. About a year and a half ago, we had GMX water conditioning installed in our home. No salt, no filters, no electricity, no maintenance, no hidden ongoing costs. Our water no longer feels hard, and yet all the healthy minerals are still in it. Scientists call it magnetohydrodynamics-a big word for a simple process. GMX even dissolves the scaling you already have and all for just $600. Comes with a 90-day no hassle money-back guarantee, lifetime warranty. So how can you go wrong? Get ready for water that doesn't feel hard. Just call 1-800-4060-GMX and order today. You won't be sorry. That number is 1-800-4060-GMX. All right, a vacation from politics tonight, folks. Besides a lot of what we're talking about this night, this morning, transcends the near-term political fracas going on in the country. We'll get back to that in due time. “Mr. Bell, I recently downloaded your video program and it works great. By the way, I recently visited the Reno area, and on the news they were talking about Mono Lake and a possible volcanic eruption. Could you please ask Charles what he thinks?” So I'm asking Charles.
 
 [02:35:28] Charles Watson:  
-Yeah, this is the same thing with Mammoth Lake. Mammoth Lake. Mono Lake. Mono is just up the hill from Mammoth. So, and again, it's what we talked about earlier was the activity surges or earthquake swarms, micro earthquake swarms like they had at Mammoth is not uncommon. And so they received three, no, five magnitude threes, or a couple dozen magnitude twos, and about 200 magnitude ones. Yeah, it was a little robust sequence, but it petered out and it surged again. I think that's on the listing for a couple more threes that occurred. But it's usually related to hydrothermal fluids like hot water circulating because of the magma source. And but the instruments do show that there is a there are tectonic movements still going on. There's swelling of of the of the caldera.
+Yeah, this is the same thing with Mammoth Lake. Mammoth Lake. Mono Lake. Mono is just up the hill from Mammoth. So, and again, it's what we talked about earlier was the activity surges or earthquake swarms, micro earthquake swarms like they had at Mammoth is not uncommon. And so they received three, no, five magnitude 3s, or a couple dozen magnitude 2s, and about 200 magnitude 1s. Yeah, it was a little robust sequence, but it petered out and it surged again. I think that's on the listing for a couple more 3s that occurred. But it's usually related to hydrothermal fluids like hot water circulating because of the magma source. And but the instruments do show that there is a there are tectonic movements still going on. There's swelling of of the of the caldera.
 
 [02:36:31] Art Bell:  
 Swelling is bad.
