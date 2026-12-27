@@ -569,13 +569,25 @@ Well, it ended
 Like I said. It was very different. It was.
 
 [00:59:03] Art Bell:  
-It was. No, you did put it that way, Pamela. Hold on, we're at the bottom of the hour.
+Well-
 
-[01:00:26] Art Bell:  
-It is great to be here. My guest is Pamela. Pamela had a sexual relationship with a lizard guy, and that's really unfair because actually they are known as reptilians, scales and all. And we'll get back to Pamela in a moment. Well, all right, back now to Pamela, and I think we left off at the point, Pamela, where really, I mean, if you're really being honest, Pamela, you've got to admit that you did make a rather definitive statement.
+[00:59:04] Pamela Stonebrooke:  
+It was.
 
-[01:01:21] Pamela Stonebrooke:  
-That all right, you can call me on that if you want.
+[00:59:04] Art Bell:  
+No, you did put it that way, Pamela. Hold on, we're at the bottom of the hour.
+
+[00:59:08] Pamela Stonebrooke:  
+Sure.
+
+[01:00:37] Art Bell:  
+It is great to be here. My guest is Pamela. Pamela had a sexual relationship with a lizard guy, and that's really unfair because actually they are known as reptilians, scales and all. And we'll get back to Pamela in a moment.
+
+[01:01:08] Art Bell:  
+Well, all right, back now to Pamela, and I think we left off at the point, Pamela, where really, I mean, if you're really being honest, Pamela, you've got to admit that you did make a rather definitive statement. That-
+
+[01:01:23] Pamela Stonebrooke:  
+All right, you can call me on that if you want.
 
 [01:01:25] Art Bell:  
 That reptilian sex was better than human sex.
