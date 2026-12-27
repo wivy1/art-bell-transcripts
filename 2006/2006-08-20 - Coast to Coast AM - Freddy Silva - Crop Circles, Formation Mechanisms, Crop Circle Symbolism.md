@@ -796,7 +796,22 @@ No, that's just fine. All right. Well, well, are you covering yourself or did yo
 No, I prefer to be very lucid because one of the things that you'll find in the genuine circles is that your ability to think logically is greatly hampered by the frequencies inside the genuine circles, which start to shut down your left analytical brain. And many have been at the times when people have gone in trying to measure things, and even in front of TV cameras, and we can't even count straight from one to ten because the functions of the logic brain start shutting down, and it's purely an aftereffect of the frequencies in the crop circle, which are shutting down your analytical mind to get you into the intuitive side, so I tend to be more lucid when I go in there, because what's happening in there is already interesting enough by itself.
 
 [02:14:21] Art Bell:  
-Got it. East of the Rockies, you're on the air with Freddy Silva and Art Bell. Hi. Hello there, East of the Rockies. Well, I guess you're not. Let me try West of the Rockies and see if you're on there. No, apparently not. Okay, let's try our next call, such as it is, and say you're on the air with Freddy Silva and Art Bell. Hi. Hello. Hello. Hello. There you are.
+Got it. East of the Rockies, you're on the air with Freddy Silva and Art Bell. Hi. Hello there, East of the Rockies. Well, I guess you're not. Let me try West of the Rockies and see if you're on there. No, apparently not. Okay, let's try our next call, such as it is, and say you're on the air with Freddy Silva and Art Bell. Hi.
+
+[02:14:48] Caller 10:  
+Hello?
+
+[02:14:48] Art Bell:  
+Hello?
+
+[02:14:49] Caller 10:  
+Hello?
+
+[02:14:49] Art Bell:  
+Hello. There you are.
+
+[02:14:50] Freddy Silva:  
+Good morning.
 
 [02:14:51] Caller 10:  
 Hi. Hi, I'm calling from Virginia, and my first question is the music that Freddy felt compelled to listen to. Was it possibly Pink Floyd?

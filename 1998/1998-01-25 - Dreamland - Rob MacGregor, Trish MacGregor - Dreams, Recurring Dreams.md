@@ -473,37 +473,70 @@ Right. Should be. And also, if they're on the internet, they can order it throug
 Ah, yes. Yeah. `amazon.com`. All right. Here we go, folks. First-time caller line. You're on the air with the MacGregors. Hello.
 
 [00:32:10] Caller 7 (Richard):  
-Hi. Hi. This is Richard from Seneca, Missouri.
+Hi.
+
+[00:32:11] Art Bell:  
+Hi.
+
+[00:32:11] Caller 7 (Richard):  
+This is Richard from Seneca, Missouri.
 
 [00:32:13] Art Bell:  
-Hi,
+Hi.
 
 [00:32:14] Caller 7 (Richard):  
 And I had a dream. It's probably been three to five years ago that really stuck in my mind, and it was one of the few times that I ever actually got up and wrote it down because it was so vivid, and it had a name. It was the building was a very futuristic looking building. It was kind of an underground structure, and inside they were doing some kind of medical stuff. That's all I know about that. And when I came outside of this building, there was a wall, and it was like granite. And in this wall there was the square letters, and the name Lieutenant W. L. Briggs was in this stone, and it was so vivid. And I don't know anyone with that name. I've never known anyone by the name of Briggs, and I've tried to look up to see if it was someone I'd read in history or something. But I don't know why that name has really bothered me. And like I say, it's been probably three or five years ago, and it's just really stuck with me.
 
-[00:33:20] Trish MacGregor:  
+[00:33:20] Rob MacGregor:  
 Did you have any sense of the time of that dream?
 
 [00:33:24] Caller 7 (Richard):  
-It seemed as though it was in present time, but like I say, the buildings and stuff looked futuristic. And it was very it was real gray. There was no color at all in this dream. Huh.
+It seemed as though it was in present time, but like I say, the buildings and stuff looked futuristic. And it was very- it was real gray. There was no color at all in this dream.
 
-[00:33:39] Trish MacGregor:  
-Well, granite is something that I think it was Carl Jung used to mention as being a there's something definitely archetypal about your dream. Uh-huh. It could be that it pertains to something that's still in your future. Uh-huh. And which would explain why you don't know who this Briggs is.
+[00:33:37] Trish MacGregor:  
+Huh. Well, granite is something that I think it was Carl Jung used to mention as being a- there's something definitely archetypal about your dream.
+
+[00:33:50] Caller 7 (Richard):  
+Uh-huh.
+
+[00:33:52] Trish MacGregor:  
+It could be that it pertains to something that's still in your future.
+
+[00:33:56] Caller 7 (Richard):  
+Uh-huh.
+
+[00:33:57] Trish MacGregor:  
+And which would explain why you don't know who this Briggs is.
 
 [00:34:00] Caller 7 (Richard):  
 Yeah.
 
 [00:34:02] Trish MacGregor:  
-Basically, I would be aware of if you meet anybody named Briggs, uh-huh. Either ask them who they are or run in the other direction.
+Basically, I would be aware of if you meet anybody named Briggs,
+
+[00:34:06] Caller 7 (Richard):  
+Uh-huh.
+
+[00:34:07] Trish MacGregor:  
+Either ask them who they are or run in the other direction.
 
 [00:34:10] Caller 7 (Richard):  
-Yeah, I've been real aware of that name ever since. When I see it in an obituary or anything, yeah, I try to read about it.
+Yeah, I've been real aware of that name ever since. When I see it in an obituary or anything,
 
-[00:34:19] Trish MacGregor:  
+[00:34:17] Trish MacGregor:  
+Yeah.
+
+[00:34:18] Caller 7 (Richard):  
+I try to read about it.
+
+[00:34:19] Rob MacGregor:  
 Or maybe it's you in a future life.
 
-[00:34:21] Caller 7 (Richard):  
-Maybe it is. Yeah.
+[00:34:21] Trish MacGregor:  
+Maybe it is.
+
+[00:34:22] Caller 7 (Richard):  
+Yeah.
 
 [00:34:22] Art Bell:  
 How odd. All right. Thank you very much. The attorney who we had on just before the bottom of the hour brought up a very interesting subject. People in my business, and businesses like mine, I suppose, probably actors, people who work in television, people who work in radio, people who work in the media, are notoriously insecure, and that seems to produce a lot of dreams, also insecurities. Is that correct?

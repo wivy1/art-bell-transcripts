@@ -1424,15 +1424,33 @@ Okay, I am a Christian witch. Believe it or not, there are a few of us that are 
 None. They would only be your own. I don't teach morals or ethics. I just teach remote viewing. What you do with it and how you view it and how others view you and think about you is not my problem. I'm just. I teach. That's what I do best.
 
 [02:33:18] Art Bell:  
-Well, if he's a Christian witch, he's already got enough ethical dilemmas to be dealing with. On the international line, you're on the air with Major Ed Dames.
+Well, if he's a Christian witch, he's already got enough ethical dilemmas to be dealing with. On the international line, you're on the air with Major Ed Dames. Hi.
 
-[02:33:25] Caller 23 (Brad):  
-Hi. Hi. Hello. I'm Brad from Toronto, Canada. It's good to be on the air with you two. I just wanted to know what it's like when the information is gathered. Like, is it a trance, or do you visually see the information?
+[02:33:26] Caller 23 (Brad):  
+Hi.
+
+[02:33:28] Art Bell:  
+Hello.
+
+[02:33:28] Caller 23 (Brad):  
+I'm Brad from Toronto, Canada.
+
+[02:33:31] Art Bell:  
+Mm-hmm.
+
+[02:33:31] Caller 23 (Brad):  
+It's good to be on the air with you two. I just wanted to know what it's like when the information is gathered. Like, is it a trance, or do you visually see the information?
 
 [02:33:45] Edward A. Dames:  
-If you go to our website, there's video clips and you can watch us work. It is, it's more of ideas that come in in a very structured, formatted way. It's totally formatted. It's like collecting pieces of a puzzle, and then in the end, we put the pieces back together. We totally do an end run around the thinking, creative mind. Take a look at the yeah `learnrv.com`.
+If you go to our website, there's video clips and you can watch us work. It is, it's more of ideas that come in in a very structured, formatted way. It's totally formatted. It's like collecting pieces of a puzzle, and then in the end, we put the pieces back together. We totally do an end run around the thinking, creative mind. Take a look at the -
 
-[02:34:09] Caller 23 (Brad):  
+[02:34:08] Caller 23 (Brad):  
+All right, so -
+
+[02:34:09] Edward A. Dames:  
+Yeah. `learnrv.com`.
+
+[02:34:11] Caller 23 (Brad):  
 All right, so you don't actually visually see the information that you're -
 
 [02:34:16] Edward A. Dames:  
