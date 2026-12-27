@@ -2500,19 +2500,43 @@ Well, I don't know about that, but there's been a lot of people who've been behi
 Well, I don't know about those people. The way I feel about it personally is that I've always felt like that if I made enough money, I didn't mind paying taxes. I think we're being overtaxed a lot now, but as long as I'm making enough money to pay my taxes, then I didn't bitch about it too much, you know.
 
 [01:55:29] Art Bell:  
-It hurts a little bit when you look at what they take because it is a lot. I you know it's a lot. There's no question about it. If you
+It hurts a little bit when you look at what they take because it is a lot. I you know it's a lot. There's no question about it.
 
 [01:55:36] Willie Nelson:  
-Look at it like well it's a it's a you know a pretty good price you know to pay to live in America and if you look at it that way it is.
+If you look at it like well it's a it's a you know a pretty good price you know to pay
+
+[01:55:42] Art Bell:  
+Yeah.
+
+[01:55:42] Willie Nelson:  
+To live in America and if you look at it that way it is.
 
 [01:55:45] Art Bell:  
-And I I do I do look at it that way. Listen, I got one more hour.
+And I I do
+
+[01:55:46] Willie Nelson:  
+A bargain, you know.
+
+[01:55:47] Art Bell:  
+I do look at it that way.
+
+[01:55:48] Willie Nelson:  
+Yeah.
+
+[01:55:49] Art Bell:  
+Listen, I got one more hour.
 
 [01:55:50] Willie Nelson:  
 I do too.
 
 [01:55:51] Art Bell:  
-You do too. Stay right there.
+You do too?
+
+[01:55:52] Willie Nelson:  
+Sure.
+
+[01:55:52] Art Bell:  
+Stay right there.
 
 [01:55:53] Willie Nelson:  
 All right. Don't hang up.

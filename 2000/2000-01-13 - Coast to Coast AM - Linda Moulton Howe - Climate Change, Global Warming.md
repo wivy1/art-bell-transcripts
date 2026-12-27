@@ -1756,13 +1756,19 @@ You remember on New Year's Eve when you said that few people get to experience m
 Yes.
 
 [02:26:25] Caller 17:  
-I thought I'd point out to you you're incorrect in that. If you realize
+I thought I'd point out to you you're incorrect in that.
+
+[02:26:30] Art Bell:  
+Mm.
+
+[02:26:31] Caller 17:  
+If you realize
 
 [02:26:32] Art Bell:  
-That it doesn't begin until 2001. No,
+That it doesn't begin until 2001.
 
 [02:26:34] Caller 17:  
-No, no, no, no.
+No, no, no, no, no.
 
 [02:26:36] Art Bell:  
 What?

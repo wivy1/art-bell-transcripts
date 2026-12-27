@@ -2031,7 +2031,7 @@ Yeah.
 Clearly, so you know that implies then that the dead don't know if they're talking to the dead or the living.
 
 [01:38:01] Barbara McBeath:  
-That
+That's true.
 
 [01:38:02] Art Bell:  
 Is it. Is that fair?

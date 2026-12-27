@@ -817,10 +817,10 @@ That's correct.
 Behind it.
 
 [01:16:22] Ed Dames:  
-That that's correct. What
+That that's correct, Art.
 
 [01:16:23] Art Bell:  
-Do you know about this intelligence?
+What do you know about this intelligence?
 
 [01:16:27] Ed Dames:  
 They're not they're not human. That's all. That's about as much as I can say right now.

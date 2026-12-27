@@ -326,16 +326,16 @@ But isn't that like the central core tenet of terrorism itself that you can be r
 No, I didn't know that. NYPD Blue is my favorite show too.
 
 [00:26:02] Art Bell:  
-It might not have been. It might have been. I'll tell you what it was. It was Homicide: Life on the Street. Life on
+It might not have been. It might have been. I'll tell you what it was. It was Homicide: Life on the Street.
 
 [00:26:07] Candice DeLong:  
-The Street's okay.
+Oh, Life on the Street's okay.
 
 [00:26:08] Art Bell:  
 That's right. Which, by the way, a pretty good series. Do you like that?
 
 [00:26:10] Candice DeLong:  
-Oh, very much so.
+Yes. Oh, very much so.
 
 [00:26:11] Art Bell:  
 Yeah, excellent series. And Homicide, right? Life on the Street. Yeah, sorry, my wife just reminded me, and it was exactly this. It turned out, I believe, there were two snipers that were essentially having this god-forsaken contest.

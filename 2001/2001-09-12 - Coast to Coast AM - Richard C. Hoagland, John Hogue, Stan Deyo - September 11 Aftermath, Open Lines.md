@@ -684,7 +684,7 @@ In it, and as the wind changes here, it gets stinky, and then you air out the ho
 A lot of the networks, Steve, are doing these long range panoramic shots of the New York skyline. It's like a face with a couple of teeth missing. It's the damnedest thing to even look at.
 
 [01:08:19] Caller 9 (Steve):  
-The bar was just that. Has been there for a long time. There's old photos all over the place without the twin towers in it.
+The bar I was just at has been there for a long time. There's old photos all over the place without the twin towers in it.
 
 [01:08:27] Art Bell:  
 Huh?
