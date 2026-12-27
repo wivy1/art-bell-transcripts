@@ -724,7 +724,7 @@ I was abducted in '86 when I first came to college here.
 And what do you recall of that abduction, please?
 
 [01:04:26] Caller 5 (Jerry):  
-Well, I was on a climbing trip with some friends. They were taking me to the Organ Mountains, which is nearby here, near about right. Gosh, 7,800 feet, I guess. I'm not sure. Yes. And we were at the top, and we were watching the a bunch of thunderheads coming toward us. Right. A lot of lightning, and you could see the cloud bursts underneath them, and they were real pretty. And but they were getting close, so we thought we better get down out of there because one of my friend's hair was starting to stick up, you know, from the static.
+Well, I was on a climbing trip with some friends. They were taking me to the Organ Mountains, which is nearby here, near about right. Gosh, 7,800 feet, I guess. I'm not sure. Yes. And we were at the top, and we were watching the a bunch of thunderheads coming toward us. Right. A lot of lightning, and you could see the cloud bursts underneath them, and they were real pretty. And but they were getting close, so we thought we better get down out of there because one of my friends' hair was starting to stick up, you know, from the static.
 
 [01:05:00] Art Bell:  
 That's bad.

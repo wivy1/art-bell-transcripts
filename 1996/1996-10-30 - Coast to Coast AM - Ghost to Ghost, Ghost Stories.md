@@ -345,7 +345,7 @@ He was gone. He was gone. And then my son passed away in November.
 I'm sorry.
 
 [00:27:39] Caller 5 (Stan):  
-And I went back home to my parent's house, and I was asleep in bed, and I woke up, and the little boy was standing there looking over to where my son usually slept. He slept with me.
+And I went back home to my parents' house, and I was asleep in bed, and I woke up, and the little boy was standing there looking over to where my son usually slept. He slept with me.
 
 [00:27:52] Art Bell:  
 Right.
@@ -2188,7 +2188,7 @@ North of Seattle.
 Yes, sir.
 
 [01:53:42] Caller 23:  
-A long time ago, when I was about 11 years old, one of my mom's friend's son was killed on Halloween, and then a couple months go on from that, then all of a sudden my mom gets connected with this one lady that plays with Ouija boards, and she said, oh, could I ask a question?"
+A long time ago, when I was about 11 years old, one of my mom's friends' son was killed on Halloween, and then a couple months go on from that, then all of a sudden my mom gets connected with this one lady that plays with Ouija boards, and she said, oh, could I ask a question?"
 
 [01:54:02] Art Bell:  
 Huh.
