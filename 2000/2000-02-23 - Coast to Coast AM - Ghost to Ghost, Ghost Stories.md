@@ -499,13 +499,13 @@ So meanwhile, I'm trying to convince people, and I'm getting so upset and so dis
 Doesn't matter. Obviously, obviously, it happened. Did you recognize the voice on the phone?
 
 [00:48:31] Caller 4 (Letty):  
-No, I didn't.
+No, I didn't. No, I didn't.
 
 [00:48:33] Art Bell:  
-It was a it was a strange.
+It was a strange-
 
 [00:48:35] Caller 4 (Letty):  
-It was a strange. Yeah, I didn't recognize it as my father. To this day, you know, I've thought about it. I don't know who the person was. And the thing is, no one knew other than my grandmother and my, you know, that I had gone to, and then I at my aunt's house at the very last minute.
+It was a strange- yeah, it was- I didn't recognize it as my father. To this day, you know, I've thought about it. I don't know who the person was. And the thing is, no one knew other than my grandmother and my, you know, that I had gone to spend the night at my aunt's house at the very last minute.
 
 [00:48:49] Art Bell:  
 So they couldn't have even known you were there.

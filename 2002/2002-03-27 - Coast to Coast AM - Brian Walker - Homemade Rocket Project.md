@@ -1295,10 +1295,16 @@ And at the fastest, how fast will you be going?
 It could reach speeds of between Mach three and Mach four.
 
 [01:39:15] Art Bell:  
-Mach three. By time it runs out of fuel
+Mach three and-
 
-[01:39:18] Brian Walker:  
-And in a 90 second.
+[01:39:16] Brian Walker:  
+By time it-
+
+[01:39:16] Art Bell:  
+Ay yi yi.
+
+[01:39:17] Brian Walker:  
+By time it runs out of fuel, in a 90-second period.
 
 [01:39:19] Art Bell:  
 So you are going to break the sound barrier some number of times.

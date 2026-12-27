@@ -2439,7 +2439,7 @@ Could that occur concurrent with the hearings? Yes, it could, if they pushed it.
 East of the Rockies, you're on the air. Hello.
 
 [02:17:30] Caller 33:  
-Turn down the turn down the radio. Hi, Art. We have a you're gonna have we have a good question for your guest.
+Turn down the- turn down the radio. Hi, Art. We have a- you're gonna have for your- we have a good question for your guest.
 
 [02:17:35] Art Bell:  
 Yes.
@@ -2457,31 +2457,46 @@ Patau syndrome. Have you heard that? P A T A U.
 Vaguely, which does what?
 
 [02:17:55] Caller 33:  
-Okay, there's there. I have a short article. I'll fax it to you. But this guy goes through point by point and explains how this syndrome can cause the exact genetic effects on a human that are depicted in those photographs.
+Okay, I have a short article. I'll fax it to you. But this guy goes through point by point and explains how this syndrome can cause the exact genetic effects on a human that are depicted in those photographs.
 
 [02:18:13] Art Bell:  
-Oh, you mean six digits, for example, on
+Oh, you mean six digits, for example, on-
 
 [02:18:15] Caller 33:  
-Six digits
+Six digits.
 
 [02:18:16] Art Bell:  
-On both hands
+On both hands and both feet?
 
 [02:18:16] Caller 33:  
-And both feet. Right, six digits.
+Right, six digits.
 
 [02:18:18] Art Bell:  
 What I have heard, sir, is that six digits are indeed possible, but usually one hand at the most or one foot, not both hands and both feet, for starters. The eyes and the head, and I've got a report here from a pathologist who thinks the brain, and he got to see the brain in the clip, was distinctly non-human. The eyes and the ears seem disproportionate. The belly distended. There are so many things about this body that it does. Have you seen the photographs?
 
 [02:18:54] Caller 33:  
-Yeah, we've got the photographs, and this, and we have this short little article, and it goes through point by point. And yeah, you're right. But it does also explain that each one of those things, each one of those distortions of that body, can be explained at least through this extremely rare genetic disorder that can cause widened eyes that are twice the size of a normal human's eyes. It's fairly well documented, and if we don't have your fax number, we'd love to just fax to you. Maybe you could look it over.
+Yeah, we've got the photographs, and this, and we have this short little article, and it goes through point by point. And yeah, you're right. But it does also explain that each one of those things, each one of those distortions of that body, can be explained at least through this extremely rare genetic disorder that can cause widened eyes that are twice the size of a normal human's eyes. It's fairly well documented, and if- we don't have your fax number, and we'd love to just fax it to you. Maybe you could look it over bef-
+
+[02:19:23] Unknown Speaker 1:  
+Three pages.
 
 [02:19:23] Art Bell:  
 I'll give you my fax number.
 
 [02:19:25] Caller 33:  
-Three pages. Okay. I'm. You know, we're interested in this too. We're just thinking that this might. I'd like to hear the guest. I'm sure he's been confronted with some of this. Maybe he has a certain opinion about it.
+It's three pages.
+
+[02:19:26] Art Bell:  
+Area code 702.
+
+[02:19:29] Caller 33:  
+Mm-hmm.
+
+[02:19:30] Art Bell:  
+727-8499.
+
+[02:19:34] Caller 33:  
+Okay. I'm- you know, we're interested in this too. We're just thinking that this might- I'd like to hear the guest. I'm sure he's been confronted with some of this. Maybe he has a certain opinion about it.
 
 [02:19:44] Art Bell:  
 Maybe so.
