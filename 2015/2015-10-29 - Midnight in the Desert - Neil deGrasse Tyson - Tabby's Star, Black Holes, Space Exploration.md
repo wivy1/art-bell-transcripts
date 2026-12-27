@@ -470,7 +470,25 @@ Yeah, there's there. I can't even be. That's a whole other conversation.
 It is.
 
 [00:51:04] Neil deGrasse Tyson:  
-Perhaps the most underheralded aspect of the space program was the need to miniaturize electronics to save on the weight of the launch vehicles. And so every functioning piece of electronics, from the computers to the communication devices, everything, a lot of engineering brain work went into make them small. And the act of doing so then led Earth people to say, "Hey, this radio that used to be a piece of furniture in my grandparents' living room, maybe I can fit that on my hip." Clearly, no one in the 1920s was looking at the radio saying, "I want to carry that around with me, and one day I will." No one even knows how to have that thought, because that's not what's going. That's not the mindset at the time. So much of what we count as modern access to computing and electronics as being portable are traceable to the trend that was initiated by NASA simply to go into space. And that's not simply a patent. It's not a spinoff in any literal sense. It is a trend in what you needed to do to get the job done, and what impact that had on the innovation of everybody else here on Earth.
+Perhaps the most underheralded aspect of the space program was the need to miniaturize electronics-
+
+[00:51:14] Art Bell:  
+Mm-hmm.
+
+[00:51:14] Neil deGrasse Tyson:  
+To save on the weight of the launch vehicles. And so every functioning piece of electronics, from the computers to the communication devices, everything, a lot of engineering brain work went in to make them small. And the act of doing so then led Earth people to say, "Hey, this radio that used to be a piece of furniture in my grandparents' living room, maybe I can fit that on my hip." Clearly, no one in the 1920s was looking at the radio saying, "I want to carry that around with me,"
+
+[00:51:50] Art Bell:  
+Right.
+
+[00:51:50] Neil deGrasse Tyson:  
+"And one day I will." No one even knows how to have that thought, because that's not what's going. That's not the mindset at the time. So much of what we count as modern access to computing and electronics as being portable are traceable to the trend that was initiated by NASA simply to go into space. And that's not simply a patent. It's not a spinoff in any literal sense. It is a trend in what you needed to do to get the job done.
+
+[00:52:26] Art Bell:  
+Right.
+
+[00:52:27] Neil deGrasse Tyson:  
+And what impact that had on the innovation of everybody else here on Earth.
 
 [00:52:31] Art Bell:  
 So, what's happened to us? In other words, why can't this case be successfully made to those who hold the purse strings for whatever we want to do?

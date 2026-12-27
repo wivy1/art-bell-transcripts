@@ -962,7 +962,13 @@ And your oven only gets to 500 degrees. It is so hot that it would melt lead, an
 A true... a true ear-popping experience.
 
 [01:35:07] Richard Berendzen:  
-It is. Now, how did it get to that? How did it get to that dreadful state? We think that what happened was that in the early days of Venus there was volcanism, and the volcanoes blew out carbon dioxide, they blew out nitrogen, they blew out water, and many other things, and that's what volcanoes typically do. The water, however, because Venus is close to the sun, broke apart, and the little hydrogen atoms, the lightest elements of all, were moving around so fast that they simply escaped from Venus. And once a planet has lost its water, you can't get it back; it's gone. So the hydrogen is gone. You're left with the oxygen, which can combine with the carbon into make into the carbonate rocks or to make carbon dioxide atmosphere, and that's how it got this thick smoggy carbon dioxide atmosphere, which then trapped the radiation under it-the famous greenhouse effect-which heated up the surface even more, pumped out even more of the gasses, which led to even more carbon dioxide. It was a runaway greenhouse effect, and that is certainly not a direction we want our own planet to go.
+It is. Now, how did it get to that? How did it get to that dreadful state? We think that what happened was that in the early days of Venus there was volcanism, and the volcanoes blew out carbon dioxide, and they blew out nitrogen, they blew out water, and many other things, and that's what volcanoes typically do.
+
+[01:35:25] Art Bell:  
+Mm-hmm.
+
+[01:35:26] Richard Berendzen:  
+The water, however, because Venus is close to the sun, broke apart, and the little hydrogen atoms, the lightest elements of all, were moving around so fast that they simply escaped from Venus. And once a planet has lost its water, you can't get it back; it's gone. So the hydrogen is gone. You're left with the oxygen, which can combine with the carbon into make into the carbonate rocks or to make carbon dioxide atmosphere, and that's how it got this thick smoggy carbon dioxide atmosphere, which then trapped the radiation under it-the famous greenhouse effect-which heated up the surface even more, pumped out even more of the gasses, which led to even more carbon dioxide. It was a runaway greenhouse effect, and that is certainly not a direction we want our own planet to go.
 
 [01:36:14] Art Bell:  
 Is that the direction we're going in?

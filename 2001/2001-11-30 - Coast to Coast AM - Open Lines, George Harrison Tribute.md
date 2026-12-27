@@ -1483,13 +1483,49 @@ Hi, it's good to have you back, Art.
 Thank you. Good to be back. Believe me.
 
 [01:33:23] Caller 22:  
-Yeah, and also good to hear Gabriel's horn out there too. That was good. Actually, I wanted to run this by you to see what your opinion is on dreams and two people having the same dream at the same time. Ah, yeah, my mother.
+Yeah, and also good to hear Gabriel's horn out there too. That was good. Actually, I wanted to run this by you to see what your opinion is on dreams and two people having the same dream at the same time.
+
+[01:33:36] Art Bell:  
+Ah.
+
+[01:33:37] Caller 22:  
+Yeah, my mother-
 
 [01:33:38] Art Bell:  
-Do you mean by this a share the same dream, a shared dream?
+Do you mean by this a share- the same dream, a shared dream?
 
 [01:33:41] Caller 22:  
-Well, you know, I should run it by you so you can really understand the nature of it. Okay. My mother was sick with cancer. She was in the later stages, and I had a dream one morning before getting up to take care of her. And I had a dream that this was kind of weird in itself, but there was like paranormal effects in the house going on. I thought it was a wake, and furniture was floating, all this other weird stuff. And I went down to her room, and she was laying in bed, and there was like a shelf on the wall that fell as all this paranormal activity was going on. It fell down and it hit her head and it knocked her out. And I was standing over her by her bed, and I was yelling, you know, Mom, Mom. Right. I was yelling louder and louder to see if she would come to. Sure, she did come to, and see. What about then? I guess I woke up at that point, and I looked over at the clock, and it was 7:30 in the morning. I, you know, brushed my eyes away, and I got up, and I went and got her breakfast, and I brought it into her. And as I did, she said, "What are you doing?" She was all confused, and I said, "I'm bringing you breakfast." She goes, "You were just standing here a minute ago." I said, "No, I haven't been in here yet." And she went, "But you were standing there, and you were saying, 'Mom, mom, mom.'" And I got irritated, and I yelled, "What?" And she said that that woke her up when she said, "What?" And at that time, she that's when she looked at me. She said, "Oh, I must have been having a dream." And I asked her, "What time was that?" She said, "That was about 7:30. It was about around that time.
+Well, you know, I should run it by you so you can really understand the nature of it.
+
+[01:33:46] Art Bell:  
+Okay.
+
+[01:33:48] Caller 22:  
+My mother was sick with cancer. She was in the later stages, and I had a dream one morning before getting up to take care of her. And I had a dream that this was kind of weird in itself, but there was like paranormal effects in the house going on. I thought I was awake, and furniture was floating, all this other weird stuff. And I went down to her room, and she was laying in bed, and there was like a shelf on the wall that fell as all this paranormal activity was going on. It fell down and it hit her head and it knocked her out. And I was standing over her by her bed, and I was yelling, you know, "Mom!"
+
+[01:34:27] Art Bell:  
+Ri-
+
+[01:34:27] Caller 22:  
+"Mom!"
+
+[01:34:28] Art Bell:  
+Right.
+
+[01:34:28] Caller 22:  
+I was yelling louder and louder to see if she would come to, and-
+
+[01:34:31] Art Bell:  
+Sure.
+
+[01:34:31] Caller 22:  
+She did come to, and, let's see, right about then, I guess I woke up at that point, and I looked over at the clock, and it was 7:30 in the morning. I, you know, brushed my eyes away, and I got up, and I went and got her breakfast, and I brought it into her. And as I did, she said, "What are you doing?" She was all confused, and I said, "I'm bringing you breakfast." She goes, "You were just standing here a minute ago." I said, "No, I haven't been in here yet." And she went, "But you were standing there, and you were saying, 'Mom, mom, mom.' And I got irritated, and I yelled, 'What?'"
+
+[01:35:04] Art Bell:  
+Ah. Right.
+
+[01:35:04] Caller 22:  
+And she said that that woke her up when she said, "What?" And at that time, she that's when she looked at me. She said, "Oh, I must have been having a dream." And I asked her, "What time was that?" She said, "That was about 7:30. It was about around that time."
 
 [01:35:15] Art Bell:  
 Well, I'll give you my best guess.
@@ -1504,19 +1540,61 @@ I think you probably had an out-of-body experience.
 Yeah, and I wonder because with the dreams, all the other paranormal phenomena going on in the dream, it's kind of strange.
 
 [01:35:27] Art Bell:  
-Well, that's my best guess that you were out of your body because it was shared. Of course, it could have been. I suppose a shared dream, but it really sounds. The better, easier explanation is you were out of body.
+Well, that's my best guess-
+
+[01:35:29] Caller 22:  
+Yeah.
+
+[01:35:29] Art Bell:  
+That you were out of your body because it was shared. Of course, it could have been, I suppose, a shared dream, but it really sounds. The better, easier explanation is you were out of body.
 
 [01:35:42] Caller 22:  
 Does that suggest that maybe that dreams are kind of like a gateway to experiences that we don't normally have when we're conscious?
 
 [01:35:50] Art Bell:  
-Oh, of course. Yeah, of course. You're in a very different state then, right? So, but that's my best guess. Could have been a shared dream, but I think you probably were out of your body.
+Oh, of course.
+
+[01:35:52] Caller 22:  
+Hmm.
+
+[01:35:52] Art Bell:  
+Yeah, of course.
+
+[01:35:53] Caller 22:  
+Yeah.
+
+[01:35:53] Art Bell:  
+You're in a very different state then.
+
+[01:35:56] Caller 22:  
+Right.
+
+[01:35:57] Art Bell:  
+So, but that's my best guess.
+
+[01:35:59] Caller 22:  
+Okay.
+
+[01:35:59] Art Bell:  
+Could have been a shared dream, but I think you probably were out of your body.
 
 [01:36:03] Caller 22:  
-Okay, all right. Well, I appreciate it, Art.
+Okay, all right. Well, I appreciate it, Art. That's-
 
 [01:36:04] Art Bell:  
-All right, take care and travel well. East of the Rockies, you're on the air. Hello.
+All right, take-
+
+[01:36:05] Caller 22:  
+Thank you.
+
+[01:36:05] Art Bell:  
+Take care.
+
+[01:36:06] Caller 22:  
+Mm-hmm.
+
+[01:36:06] Art Bell:  
+And travel well. East of the Rockies, you're on the air. Hello.
 
 [01:36:10] Caller 23 (Scott):  
 Hi, Art. This is Scott calling from Monroe, Louisiana.
