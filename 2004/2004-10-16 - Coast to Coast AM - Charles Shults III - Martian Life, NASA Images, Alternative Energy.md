@@ -436,7 +436,7 @@ Well, and that's exactly the thing. When I was a child, I thought NASA was the g
 Well, gosh, Sir Charles, when I first interviewed you, it was a very electrifying interview indeed. You were still, I don't know, pretty trusting and very not so quick to be suggesting that something photographs might have been tampered with or NASA might have done something wrong. I mean, I recall the hesitancy in your voice, and now just a couple of interviews later, you're beginning to sound well, Sir Charles? Just a little cynical. Is that? Would you say that's accurate?
 
 [00:59:21] Charles Shults III:  
-Yes, I do. And unfortunately, it is. In fact, in the course of doing this research, I've discovered that in the past, NASA was caught tampering with images. There is an article in Mars News from November 8, 2002, that they had presented a low-res cropped image in place of a much higher resolution image that they had, and this was discovered by of all people, Richard Hoagland.
+Yes, I do. And unfortunately, it is. In fact, in the course of doing this research, I've discovered that in the past, NASA was caught tampering with images. There is an article in Mars News from November 8, 2002, that they had presented a low-res cropped image in place of a much higher resolution image that they had, and this was discovered by, of all people, Richard Hoagland.
 
 [00:59:45] Art Bell:  
 Now, why would they have done that?

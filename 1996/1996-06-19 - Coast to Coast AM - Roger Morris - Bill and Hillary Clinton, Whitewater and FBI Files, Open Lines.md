@@ -1862,7 +1862,7 @@ Well, yeah, but so what? I was a medic in the Air Force. If I had, as they were 
 Well, that's true, but I think that, that I think that you know, knowledge is not just power, but I think it's also responsibility. If he does know more than what he's letting us know, he should, you know, I think he should help us.
 
 [02:06:18] Art Bell:  
-Well, he told you what you need to know. I mean, how do you figure you're going to make out in of all places, Bradenton, Florida?
+Well, he told you what you need to know. I mean, how do you figure you're going to make out in, of all places, Bradenton, Florida?
 
 [02:06:26] Caller 27 (Dale):  
 I have not a clue.

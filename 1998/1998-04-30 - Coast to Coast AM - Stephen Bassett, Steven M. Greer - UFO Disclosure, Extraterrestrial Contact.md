@@ -35,7 +35,7 @@ CJ. Well, it used to be CJCA.
 Right.
 
 [00:09:08] Art Bell:  
-And they actually of all things turned in their license to the government.
+And they actually, of all things, turned in their license to the government.
 
 [00:09:15] Caller 1:  
 Yeah, well, that's because they had this guy on who was always trashing them, so the government took the license away. But that's how things are run up here, right?
