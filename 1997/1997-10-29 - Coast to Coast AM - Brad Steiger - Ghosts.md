@@ -1319,28 +1319,70 @@ And anyone else listening who has had similar experience, we just really love to
 The one place I did go this time was a place that kind of just went into infinity. It like cut glass, sort of in mosaics. But it gave you this sense of just going on into infinity.
 
 [02:15:04] Brad Steiger:  
-No, that that could be similar to what I was describing. Uh huh. As I said, have you ever seen fractal geometry? Yeah. Or all What's that called? There's a clothing design, or you sometimes see something on Turkey's rugs. Sometimes you see paisley prints where it kind of swirls around.
+No, that that could be similar to what I was describing.
+
+[02:15:07] Caller 4 (Jan):  
+Uh-huh.
+
+[02:15:08] Brad Steiger:  
+As I said, have you ever seen fractal geometry?
+
+[02:15:12] Caller 4 (Jan):  
+Yeah.
+
+[02:15:13] Brad Steiger:  
+Or, oh, oh, um-
+
+[02:15:15] Caller 4 (Jan):  
+Almost like-
+
+[02:15:16] Brad Steiger:  
+What's it called? There's a clothing design, or you sometimes see something on Turkey's rugs sometimes. You see paisley, paisley prints where it kind of swirls around.
 
 [02:15:29] Caller 4 (Jan):  
-Well, this is more like a clear get glass, but cut into oh crystal crystals.
+Well, this is more like a clear get glass, but cut into-
+
+[02:15:34] Brad Steiger:  
+Oh, crystal.
+
+[02:15:35] Caller 4 (Jan):  
+Crystals.
 
 [02:15:35] Brad Steiger:  
 Okay, that's often described too.
 
 [02:15:37] Caller 4 (Jan):  
-Yeah, but set into patterns that you know, like if it was a flat glass, you would think it was stained glass. Mm hmm. But it's like that, only it's not flat glass and it's not colored. It's like I said, multifaceted.
+Yeah, but set into patterns that you know, like if it was a flat glass, you would think it was stained glass.
+
+[02:15:43] Brad Steiger:  
+Mm-hmm.
+
+[02:15:43] Caller 4 (Jan):  
+But it's like that, only it's not flat glass and it's not colored. It's like I said, multifaceted.
 
 [02:15:49] Brad Steiger:  
 Well, I know it's hard to put into words, but I think the more you're talking, the more it sounds like what I saw and what others have described.
 
 [02:15:57] Caller 4 (Jan):  
-Yeah, it's really brilliant, and I was aware that there were beams of light. You could see them almost as sharp as like laser beams of this bright light coming through.
+Yeah, it's really brilliant, and I was aware that there were beams of light. You could see them almost as sharp as like laser beams
+
+[02:16:08] Brad Steiger:  
+Mm-hmm.
+
+[02:16:09] Caller 4 (Jan):  
+Of this bright light coming through.
 
 [02:16:11] Brad Steiger:  
 Mm-hmm.
 
 [02:16:13] Caller 4 (Jan):  
-And I was aware that that was communications. Mm-hmm. And then it suddenly occurred to me. Well, this is what we call prayer.
+And I was aware that that was communications.
+
+[02:16:16] Brad Steiger:  
+Mm-hmm.
+
+[02:16:16] Caller 4 (Jan):  
+And then it suddenly occurred to me. Well, this is what we call prayer.
 
 [02:16:20] Brad Steiger:  
 Okay.

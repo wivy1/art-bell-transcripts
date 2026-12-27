@@ -263,16 +263,22 @@ That that sounds like a very acceptable interpretation to me.
 Well, it was it sure was mine at first, and my wife's as well. And then another surprise came along, and here's where I'm going to pin you down a little bit. One of my favorite songs of all time, all time, is this one. It's Sundown. Let me just play a little bit of it, all right? Because I really, really want to know what some of this song means. This, and I never even knew it was Gordon. Boy, was that a surprise!
 
 [00:22:26] Art Bell:  
-About do it right there. Gordon, I listened to that song and loved it as one of my favorites for years, and somehow no one ever told me it was Gordon Lightfoot. About two weeks ago, somebody said that's Gordon Lightfoot, and I said, "What?
+About do it right there. Gordon, I listened to that song and loved it as one of my favorites for years, and somehow no one ever told me it was Gordon Lightfoot. About two weeks ago, somebody said that's Gordon Lightfoot, and I said, "What?"
 
 [00:22:40] Gordon Lightfoot:  
-Oh, no kidding!
+Oh, no kidding! No kidding! Oh-
 
-[00:22:41] Art Bell:  
-No kidding! No kidding!" So I want to know a little bit about this song. Now, sundown, you better not come creeping around. What does that mean, please?
+[00:22:43] Art Bell:  
+No kidding! So I want to know a little bit about this song. Now, sundown, you better not come creeping around. What does that mean, please?
 
 [00:22:57] Gordon Lightfoot:  
-You know, I lived through a time when infidelity was a prowel in my life, and it was just there, and it was just that period of time. The marriage had ended, and I was on my own, and I was finding out what it was like to see how the shoe fits on the other foot, and finding out that it could be reciprocal on the part of the woman,
+You know, I lived through a time when infidelity was a prowel
+
+[00:23:06] Art Bell:  
+Mm-hmm.
+
+[00:23:07] Gordon Lightfoot:  
+In my life, and it was just there, and it was just that period of time. The marriage had ended, and I was on my own, and I was finding out what it was like to see how the shoe fits on the other foot, and finding out that it could be reciprocal on the part of the woman,
 
 [00:23:34] Art Bell:  
 Yeah, well, ah, she looked like a queen in a sailor's dream,

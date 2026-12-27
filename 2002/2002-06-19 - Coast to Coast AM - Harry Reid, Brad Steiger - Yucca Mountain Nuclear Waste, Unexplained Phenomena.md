@@ -791,7 +791,7 @@ Well, but again, certainly the creationists, with their discovery of the giant t
 That's right, and here's all the evidence. It goes back.
 
 [01:09:09] Brad Steiger:  
-Right, right, right. And there again, a person has to make his choice. You know, can you see a compromise? Can you see a way of rectifying the physical evidence with your spiritual beliefs? Because that's what they would be. So you have the physical and the material. You have the spiritual and the non-material. Does it make a difference if if you if you really destroys your faith? You know, then goodness me, you know, from my perspective, it doesn't, and it never has.
+Right, right, right. And there again, a person has to make his choice. You know, can you see a compromise? Can you see a way of rectifying the physical evidence with your spiritual beliefs? Because that's what they would be. So you have the physical and the material. You have the spiritual and the non-material. Does it make a difference? If, if you- if you- really destroys your faith, you know, then goodness me. You know, from my perspective, it doesn't, and it never has.
 
 [01:09:48] Art Bell:  
 All right, Brad. There are in today's world really tall people,
