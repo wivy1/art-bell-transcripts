@@ -773,7 +773,7 @@ Good evening. How long has Home Power magazine been around?
 Since November of 1987.
 
 [00:50:29] Art Bell:  
-November of '87. Well, in November of 87, things were really different.
+November of '87. Well, in November of '87, things were really different.
 
 [00:50:35] Richard Perez:  
 Oh, they certainly were,

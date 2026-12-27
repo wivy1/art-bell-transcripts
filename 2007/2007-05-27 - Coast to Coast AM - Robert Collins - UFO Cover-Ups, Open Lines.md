@@ -2349,7 +2349,7 @@ Hi, this is Michael in Norfolk, Virginia.
 Hey, Michael.
 
 [02:25:14] Caller 37 (Michael):  
-You know, we've been talking about a lot of problems on this program that I think has a tendency to get the audience depressed, and that coupled with the traditional views on Bible prophecy has a lot of people feeling kind of helpless. Now the Bilderbergs are meeting in Istanbul, getting ready to gather there. These are people who are trying to do something about the problems that we're talking about. Art, last year on the seventh of June, Sean David Morton was on with George, and the question came up about the previous night's show in which some discussion was made about the rapture theory, and Sean David began to talk about where this theory had come from. Only in the latter centuries. Here, I think you said the 1800s or later.
+You know, we've been talking about a lot of problems on this program that I think has a tendency to get the audience depressed, and that coupled with the traditional views on Bible prophecy has a lot of people feeling kind of helpless. Now the Bilderbergs are meeting in Istanbul, getting ready to gather there. These are people who are trying to do something about the problems that we're talking about. Art, last year on the 7th of June, Sean David Morton was on with George, and the question came up about the previous night's show in which some discussion was made about the rapture theory, and Sean David began to talk about where this theory had come from. Only in the latter centuries. Here, I think you said the 1800s or later.
 
 [02:26:26] Art Bell:  
 Yeah, I think the rapture concept is relatively new.

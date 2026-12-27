@@ -513,7 +513,7 @@ Well, there have been a number of them who have died. I believe 12 healthcare wo
 Right.
 
 [00:54:17] Ronald Klatz:  
-To give you more accurate numbers, as of from the World Health Organization on April fourteenth, they report that 224 cases. That's actually a correction from a previous report of 235 cases and 207 deaths. But that's still very, very troubling numbers.
+To give you more accurate numbers, as of from the World Health Organization on April 14th, they report that 224 cases. That's actually a correction from a previous report of 235 cases and 207 deaths. But that's still very, very troubling numbers.
 
 [00:54:38] Art Bell:  
 That's horrible. And that doesn't mean that those are left will not die. It doesn't obviously break down the conditions. Maybe they

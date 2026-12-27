@@ -733,7 +733,7 @@ Bismuth is it shows some very interesting characteristics, specifically in the a
 Sure.
 
 [01:02:40] Dan:  
-Diamagnetic material will basically not do that, and it won't work like a piece of iron in the way iron works with a compass. It has a completely different effect. Almost, you could almost consider, in some tests that have been run, primarily back in the '50s, 60s, and '70s, that the magnetic characteristics of bismuth repel magnetic fields. It tends to push them away.
+Diamagnetic material will basically not do that, and it won't work like a piece of iron in the way iron works with a compass. It has a completely different effect. Almost, you could almost consider, in some tests that have been run, primarily back in the '50s, '60s, and '70s, that the magnetic characteristics of bismuth repel magnetic fields. It tends to push them away.
 
 [01:03:13] Art Bell:  
 What could you imagine the purpose of layering it with magnesium?

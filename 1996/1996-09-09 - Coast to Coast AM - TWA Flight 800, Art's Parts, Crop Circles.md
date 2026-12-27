@@ -1314,7 +1314,7 @@ They wanted to take us down back in the '70s. The people in the cartel.
 I thought you said it was the '60s.
 
 [01:16:51] Caller 15 (Antonio):  
-Well, this is late '60s, early seventies.
+Well, this is late '60s, early '70s.
 
 [01:16:54] Art Bell:  
 All right. Well, thank you. But I don't think she's a political prisoner, and I'm sorry, but you can hear stories dime a dozen like yours in the jailhouse. You know, everybody's innocent. They planted. They framed me. They framed me. Well, maybe they did, but for some nefarious reason. Mm. not saying that it doesn't happen. People do get framed, but not as frequently as you would imagine. Wildcard line, you're on the air. Hello.

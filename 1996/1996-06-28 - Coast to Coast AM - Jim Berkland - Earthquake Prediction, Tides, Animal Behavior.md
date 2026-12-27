@@ -769,7 +769,7 @@ That year.
 All right. Well, the Bay Area is online now, so let's repeat the basic window information. What the special time is we're in right now, why we're in it, and what you predict to occur within it.
 
 [00:44:55] Jim Berkland:  
-Okay, this is what I call a seismic window, and it's the clearest one of the year, with the greatest probability of earthquakes in every seismic area. Well, most seismic areas in the world. There are a few exceptional areas that have their own time periods, but for most of the world, the window is wide open now, and will stay open through the 6th of July. And the reason it's open is that it's the day before the full moon, the second full moon in a single month, and so that will make it a blue moon. And the color doesn't really matter, but the fact that the moon is very close to us at this time makes that full moon when it rises on the thirtieth it'll look huge, and the tides.
+Okay, this is what I call a seismic window, and it's the clearest one of the year, with the greatest probability of earthquakes in every seismic area. Well, most seismic areas in the world. There are a few exceptional areas that have their own time periods, but for most of the world, the window is wide open now, and will stay open through the 6th of July. And the reason it's open is that it's the day before the full moon, the second full moon in a single month, and so that will make it a blue moon. And the color doesn't really matter, but the fact that the moon is very close to us at this time makes that full moon when it rises on the 30th it'll look huge, and the tides.
 
 [00:45:38] Art Bell:  
 In other words, it's going to be a lot closer. It's going to look huge because
