@@ -1049,7 +1049,7 @@ You put that in your paper. You let me know how that comes out.
 I absolutely will. I will send you a copy, actually. And I am a time traveler, so I will be able to quote you word for word.
 
 [00:59:47] Art Bell:  
-All right, sir. Thank you very, very much for the call, and take care. And I'm going back to I'm losing my mind. Line, hello. I think I punched the right one. I'm losing my mind. Line, are you there? Going once, going twice. Go on. Let's go instead to where is this anyway? It looks like Yorkton, Saskatchewan. If I had to guess.
+All right, sir. Thank you very, very much for the call, and take care. And I'm going back to I'm losing my mind line, hello. I think I punched the right one. I'm losing my mind line, are you there? Going once, going twice. Go on. Let's go instead to where is this anyway? It looks like Yorkton, Saskatchewan. If I had to guess.
 
 [01:00:15] Caller 12:  
 You're absolutely right, Art. How are you doing today?
@@ -1163,7 +1163,7 @@ Might be fun. Yeah,
 That would be fun. So I just thought I'd call in and say, hey, you know, have Dan Aykroyd on. He's a great guest.
 
 [01:04:11] Art Bell:  
-All right, consider it registered. Dan Aykroyd selling vodka that you drink from a crystal skull. Let's go to. I just can't resist. I'm losing my mind. Line. Hello. Hello. Now, now, what's up with that? That I can't get somebody to say something. Try it now. Are you there?
+All right, consider it registered. Dan Aykroyd selling vodka that you drink from a crystal skull. Let's go to. I just can't resist. I'm losing my mind line. Hello. Hello. Now, now, what's up with that? That I can't get somebody to say something. Try it now. Are you there?
 
 [01:04:38] Caller 14:  
 Art.
@@ -1479,7 +1479,7 @@ So it's like you know, Rush did with Dittos. People just use Roswell because you
 Okay, Roswells to you. Thanks again, Art.
 
 [01:19:12] Art Bell:  
-All right, you're very welcome. And I'm very disappointed that you didn't like my explanation about ghosts and clothes. And I'm losing my mind. Line, you're on the air. Maybe you're not. Now you're on the air. Hello.
+All right, you're very welcome. And I'm very disappointed that you didn't like my explanation about ghosts and clothes. And I'm losing my mind line, you're on the air. Maybe you're not. Now you're on the air. Hello.
 
 [01:19:27] Caller 18 (Richard):  
 Hello. This is Richard.
@@ -1722,13 +1722,13 @@ I don't either.
 Ever since you told your story a few weeks ago, I've been trying to get onto.
 
 [01:30:22] Art Bell:  
-I'm glad you made it because they are so whatever they are, they're real. Thank you very much for the call. Look, whatever they are, there is something. It's not nothing. What I saw was real. To my right, to my rear, and to my left, it was absolutely a manifestation-a real manifestation, not a trick of the eye, not a floater in the eye. As a, you know, when you look these things up, they try and tell you what you probably saw. No way. I know what I saw, and it was real. Hard term, hard word to use. Real. I. It was something. I'm not sure how to put this. It was something. Let's go to. I'm losing my mind. Line. Hello. Are you actually losing?
+I'm glad you made it because they are so whatever they are, they're real. Thank you very much for the call. Look, whatever they are, there is something. It's not nothing. What I saw was real. To my right, to my rear, and to my left, it was absolutely a manifestation-a real manifestation, not a trick of the eye, not a floater in the eye. As a, you know, when you look these things up, they try and tell you what you probably saw. No way. I know what I saw, and it was real. Hard term, hard word to use. Real. I. It was something. I'm not sure how to put this. It was something. Let's go to. I'm losing my mind line. Hello. Are you actually losing-
 
 [01:31:19] Caller 20:  
-Yes.
+Hello?
 
 [01:31:19] Art Bell:  
-Are you losing your mind?
+Yes. Are you losing your mind?
 
 [01:31:23] Caller 20:  
 Yeah, like the guy that called earlier, the constant deja vu thing.
@@ -1818,10 +1818,10 @@ So, good luck with your closet.
 Oh well, thank you, and Roswells.
 
 [01:34:43] Art Bell:  
-Roswells, thank you. Yes, are you losing your mind? Hello.
+Roswells, thank you. Yes, are you losing your mind? Hello. Going once, going-
 
 [01:34:50] Caller 22:  
-Going to me?
+To me?
 
 [01:34:51] Art Bell:  
 Yes, you.
@@ -1830,13 +1830,13 @@ Yes, you.
 Me? No, I'm not losing my mind at all.
 
 [01:34:55] Art Bell:  
-Why did you call? I'm losing my mind line.
+Why did you call I'm losing my mind line?
 
 [01:34:59] Caller 22:  
 Oh, you know what? I was listening to your show, and I heard your. I wanted to give you a call, and I heard this number, and so I dialed it.
 
 [01:35:06] Art Bell:  
-But didn't you hear the other part? I'm losing my mind. Line number is.
+But didn't you hear the other part? I'm losing my mind line number is.
 
 [01:35:11] Caller 22:  
 Oh no! I didn't hear that.
