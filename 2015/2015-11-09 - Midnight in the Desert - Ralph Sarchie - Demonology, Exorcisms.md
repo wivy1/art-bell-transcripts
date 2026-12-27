@@ -1553,7 +1553,7 @@ Yeah.
 Well, let me ask you a question. In our lifetime, in this world, you know, whenever somebody has ever visited another country, they usually it was a conquest, and they were taking it from them. If we were going to be visited by any kind of alien life, if it does exist, they're coming here to take us over, not to make nicey nicey. They're not going to need it. They're more advanced than us. They're going to wipe us out.
 
 [02:20:49] Caller 18 (Bill):  
-Well, just like you said, in my opinion, they don't need to do that. And you're absolutely right. Everything has been a conquest from what we've witnessed here on our planet, but however, like the one that we think might be fifteen, fourteen hundred and eighty light years away, they obviously don't need whatever we have. If that's saying, if it is an alien structure,
+Well, just like you said, in my opinion, they don't need to do that. And you're absolutely right. Everything has been a conquest from what we've witnessed here on our planet, but however, like the one that we think might be fifteen, 1,480 light years away, they obviously don't need whatever we have. If that's saying, if it is an alien structure,
 
 [02:21:17] Art Bell:  
 We don't know, right? All right.
