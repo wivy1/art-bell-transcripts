@@ -1214,7 +1214,7 @@ Lately, I had four officers come up to me in uniform.
 In uniform,
 
 [01:29:17] Philip J. Corso:  
-Officers. And they confirmed. Two colonels confirmed to me that this was true. They knew about it. And a lieutenant colonel came, and a test pilot from B two came up to me in uniform.
+Officers. And they confirmed. Two colonels confirmed to me that this was true. They knew about it. And a lieutenant colonel came, and a test pilot from B-2 came up to me in uniform.
 
 [01:29:31] Art Bell:  
 In uniform.
@@ -1286,7 +1286,7 @@ He told me. He said, Phil. He said some of the at Roswell. He said that he said,
 That's right. That's how. That's how you know you begin to get attacked. Do you believe, Colonel, that foreign technology, the Foreign Technology Division, may still be involved in seeding this technology into industry because we didn't figure it all out back then?
 
 [01:33:42] Philip J. Corso:  
-I really, I can't say. I'm not clear anymore, and I haven't been in contact for a while. Or do people tell me, like these people in uniform just told me a week ago, is still going on. So I hope it is because it's important enough to keep on going. And I think some of these developments. I surprised my son one day because we build airplanes, these Rutan type airplanes, and a B two came over at their show, and I told him what to do, and he called me. He said, "On North Canada." Then he called me up and he said it came over and it flew like a little airplane. It held near impossible for a big airplane like that. That means some of the developments are going into that craft. It has to be.
+I really, I can't say. I'm not clear anymore, and I haven't been in contact for a while. Or do people tell me, like these people in uniform just told me a week ago, is still going on. So I hope it is because it's important enough to keep on going. And I think some of these developments. I surprised my son one day because we build airplanes, these Rutan type airplanes, and a B-2 came over at their show, and I told him what to do, and he called me. He said, "On North Canada." Then he called me up and he said it came over and it flew like a little airplane. It held near impossible for a big airplane like that. That means some of the developments are going into that craft. It has to be.
 
 [01:34:27] John B. Alexander:  
 Say, Art.

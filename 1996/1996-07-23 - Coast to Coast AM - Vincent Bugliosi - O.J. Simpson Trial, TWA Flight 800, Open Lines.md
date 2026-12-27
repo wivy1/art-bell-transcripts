@@ -3257,7 +3257,7 @@ Are you sure about the plane type?
 No, I really can't be sure because, like I said, they're not sure what it was. But it was a plane with the crew and their dog tags, just as the lady stated.
 
 [03:25:50] Art Bell:  
-Well, a plane, yes, that I could understand, but I can't imagine a B fifty two. Maybe I'm all. Maybe it was a B fifty one.
+Well, a plane, yes, that I could understand, but I can't imagine a B-52. Maybe I'm all. Maybe it was a B-51.
 
 [03:25:56] Caller 40:  
 Who knows? I mean, I'm not familiar with planes.

@@ -197,7 +197,7 @@ You know, I've thought about that ever since I heard the news this afternoon, an
 Right.
 
 [00:30:23] Peter Davenport:  
-When they were supposed to, one minute before they arrived, a B two flew over Seattle. It's the first one I've ever seen in the airspace above Seattle. I place no particular significance on it, but it's probably here to be worked on by Boeing. Boeing has a major major portion of the electronics in that bomber.
+When they were supposed to, one minute before they arrived, a B-2 flew over Seattle. It's the first one I've ever seen in the airspace above Seattle. I place no particular significance on it, but it's probably here to be worked on by Boeing. Boeing has a major major portion of the electronics in that bomber.
 
 [00:30:43] Art Bell:  
 Makes sense.
