@@ -952,7 +952,7 @@ Obviously, there was an effort to conceal, mislead, confuse police investigators
 I do recall,
 
 [00:59:39] Christopher Ruddy:  
-And he has charged in a written statement that his firing led to a quote compromised unquote investigation into Foster's death.
+And he has charged in a written statement that his firing led to a quote "compromised" unquote investigation into Foster's death.
 
 [00:59:50] Art Bell:  
 All right, Chris, hold on a second. We'll be right back to you. This is big news. With all of the other inconsistencies that Chris has listed for us in the past. This goes to me way beyond an inconsistency. This is not quite, but well, maybe it is kind of a smoking gun. Sorry, but in a case of this magnitude, where you're talking about the president's counsel, a man who would have information, definitely have information, if such existed, that would damage that president or the first lady. And when you now got a suicide note that the world's experts say is forged. You've got a very serious story. I hope you were all listening very closely this morning.

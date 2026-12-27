@@ -2073,7 +2073,7 @@ Okay.
 That's correct.
 
 [02:59:16] Caller 23 (Mario):  
-And that's found in verse 10 or chapter 10 verse 6, and then what's really interesting when you talked about the prophets, and it says in verse 7, but in the days of the voice of the seventh angel, which you talked about, when he shall begin to sound, the mystery of God should be finished, as he hath declared to his servants the prophets. Hello, Mr. Ghost Wolf. So, may the God that created the heavens and the earth, and the foundations upon which it sits, continue to bless you, born again believers. I have a message for you. Open up your Bible. Open up your ears. Open up your heart. It's that time. God bless you, Art Bell. Have a great night.
+And that's found in verse 10 or chapter 10 verse 6, and then what's really interesting when you talked about the prophets, and it says in verse 7, "But in the days of the voice of the seventh angel," which you talked about, "when he shall begin to sound, the mystery of God should be finished, as he hath declared to his servants the prophets." Hello, Mr. Ghost Wolf. So, may the God that created the heavens and the earth, and the foundations upon which it sits, continue to bless you, born again believers. I have a message for you. Open up your Bible. Open up your ears. Open up your heart. It's that time. God bless you, Art Bell. Have a great night.
 
 [03:00:00] Art Bell:  
 You too, sir. Thank you very much for the call, West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.

@@ -1808,7 +1808,7 @@ Okay. What I'm saying is, see, I'm with literal people. Let me illustrate it. Le
 Day by day, it said what he did.
 
 [01:41:24] Michael Heiser:  
-Okay, let me illustrate it with the first verse. It says in the beginning, God created. Now, in Hebrew, the very first word of the Bible is *bereshit*. Okay, that word does not have the word the in Hebrew in it. So you should translate the verse without using the word the, which is really difficult. What it means is it's indefinite. It is an indefinite time. Okay, the verse could be translated like this.
+Okay, let me illustrate it with the first verse. It says, "In the beginning, God created." Now, in Hebrew, the very first word of the Bible is *bereshit*. Okay, that word does not have the word the in Hebrew in it. So you should translate the verse without using the word the, which is really difficult. What it means is it's indefinite. It is an indefinite time. Okay, the verse could be translated like this.
 
 [01:41:54] Art Bell:  
 But Mike, Mike, Mike, Mike, Mike, Mike. I understand technically how you can go and make this case, but my point is, and we already talked about this. That isn't what people believe, Mike. What people believe is written quite clearly, and they take it quite literally.

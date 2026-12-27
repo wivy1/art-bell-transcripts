@@ -1433,7 +1433,7 @@ I really enjoyed it.
 All right, so obviously you're a comrade in arms here.
 
 [01:27:09] Caller 6 (Larry):  
-Yes, I am. I love the way he ties the Bible into it. I studied, of course, I wish I could do as good as he does. Henry Morris's book on evolution and how he debunks it. But why don't you just go back to the Bible? It says in Genesis chapter 2 and verse 7, and the Lord God formed man of the dust of the earth, the dust of the ground, and breathed into his nostrils the breath of life, and man became a living soul. Now my question for the evolution people, like Doctor Hovind, is very simply this: Why do we teach theory as a fact, and not even fact as a theory?
+Yes, I am. I love the way he ties the Bible into it. I studied, of course, I wish I could do as good as he does. Henry Morris's book on evolution and how he debunks it. But why don't you just go back to the Bible? It says in Genesis chapter 2 and verse 7, "And the Lord God formed man of the dust of the earth, the dust of the ground, and breathed into his nostrils the breath of life, and man became a living soul." Now my question for the evolution people, like Doctor Hovind, is very simply this: Why do we teach theory as a fact, and not even fact as a theory?
 
 [01:27:49] Art Bell:  
 Okay, doctor.
