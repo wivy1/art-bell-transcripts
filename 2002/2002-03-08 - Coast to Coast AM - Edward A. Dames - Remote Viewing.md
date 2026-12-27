@@ -580,7 +580,7 @@ You can think about. Actually, no. It they're flat, red and blue flashes in the 
 Well, the scientists in this story originally believed that it was some sort of incredible aurora effect discharge, but now they say no. So, if the answer to that is no, and this really is a signal, then you know it at least has a possibility, Ed, of being regular like that, of being gosh, of being some sort of beacon, Ed, some sort of beacon. The implications of that, two thousand one time.
 
 [00:50:59] Edward A. Dames:  
-Well, I'll be talking about. It's ironic, paradoxical, although nothing surprises me anymore that we will be talking about something like that tonight on your show. Something that my team has found very, very unique, wonderful thing connected with my institute's project Starman.
+Well, I'll be talking about. It's ironic, paradoxical, although nothing surprises me anymore that we will be talking about something like that tonight on your show. Something that my team has found very, very unique, wonderful thing connected with my institute's Project Starman.
 
 [00:51:20] Art Bell:  
 Really?

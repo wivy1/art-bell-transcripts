@@ -2307,7 +2307,7 @@ Right.
 And I said I copied the program. And this gentleman originally built this place, and he got mugged in his place, and he moved it 30 miles. And the interviews they did with people that truck driver, he rented a truck, and had the driver go around the corner, come back in a few minutes, and got a load of these big rocks, and they moved them 30 miles.
 
 [02:01:23] Caller 20 (Jeff):  
-And he wrote a book called Magnetic Current. Never was published. You know, never never sold. But there is a television show on that coral castle. Shows some home films of him.
+And he wrote a book called Magnetic Current. Never was published. You know, never never sold. But there is a television show on that Coral Castle. Shows some home films of him.
 
 [02:01:37] Art Bell:  
 Well, he must have known something again to take it to the grave.
@@ -2853,7 +2853,7 @@ Why not?
 Well, I mean, you know, I just think it's really incredulous.
 
 [02:25:49] Art Bell:  
-Well, let's think about this a little bit. There's a lot of incredulous stuff, sir, that goes on, but is nevertheless true, like the coral castle that we've been hearing about this morning. Now,
+Well, let's think about this a little bit. There's a lot of incredulous stuff, sir, that goes on, but is nevertheless true, like the Coral Castle that we've been hearing about this morning. Now,
 
 [02:26:01] Caller 28:  
 Well, didn't you the block and tackle or something? Though, I mean,

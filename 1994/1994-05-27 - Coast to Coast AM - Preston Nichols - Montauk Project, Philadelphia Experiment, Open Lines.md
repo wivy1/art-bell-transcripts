@@ -80,13 +80,13 @@ Uh huh. Well, when you get employment, anything that they have you sign, it woul
 That's right.
 
 [00:05:16] Preston Nichols:  
-See on the Montauk project, they used different methods of security, which we can get into a little later. Where I never signed for it.
+See on the Montauk Project, they used different methods of security, which we can get into a little later. Where I never signed for it.
 
 [00:05:24] Art Bell:  
 So there will be some of it that you can talk about.
 
 [00:05:29] Preston Nichols:  
-Yeah, the Montauk project I can talk of because that I never signed for. In fact, officially I never existed on that project.
+Yeah, the Montauk Project I can talk of because that I never signed for. In fact, officially I never existed on that project.
 
 [00:05:37] Art Bell:  
 Oh. Well, all right. Let's back up a little bit. I'm sure that you've heard Al Bielek's description of the Philadelphia experiment.
@@ -249,7 +249,7 @@ It's a very unique type of radio signal?
 The next question is, how would you make it specific to any particular biological entity, particularly at a distance?
 
 [00:14:58] Preston Nichols:  
-Okay, that is interesting itself. See, at the Montauk project, we use what we call a witness or a signature. A signature is a group of frequencies, a electromagnetic frequency transform, which represents a particular human being, like a set of fingerprints. You would perceive a holographic thought with the signature, transmit the thought, and then you know follow it with the signature. That signature would identify it as a person's particular thought.
+Okay, that is interesting itself. See, at the Montauk Project, we use what we call a witness or a signature. A signature is a group of frequencies, a electromagnetic frequency transform, which represents a particular human being, like a set of fingerprints. You would perceive a holographic thought with the signature, transmit the thought, and then you know follow it with the signature. That signature would identify it as a person's particular thought.
 
 All you would have to do is identify the person's signature, and as the signal is being generated, it would be transmitted with that signature. Montauk essentially was what we like to call a mind amplifier.
 
@@ -645,7 +645,7 @@ Well, Montauk is the place where the two sailors came to."
 Exactly.
 
 [00:34:19] Preston Nichols:  
-We're finding that there's quite a few sailors that came from the Eldridge to Montauk and did different things. And the Montauk project was the other end of the time loop between 43 and 83. They use this totally fixed time loop in between two points, actually three points, 63 as well.
+We're finding that there's quite a few sailors that came from the Eldridge to Montauk and did different things. And the Montauk Project was the other end of the time loop between 43 and 83. They use this totally fixed time loop in between two points, actually three points, 63 as well.
 
 They use this time loop as like a master loop to anchor open-ended loops. That means there's equipment only on one end. Wherever somebody like Duncan Cameron could picture the time vortex going, if the fidelity was good enough, it would go there. But you'd have to have an anchor, the whole little stable, and that's what they use 43, 63, 83 for.
 
@@ -749,7 +749,7 @@ But still, at Montauk, they used tremendous amounts of power because they were t
 Yes, but the original Philadelphia experiment was, as you said, kind of a blunderbuss compared to what could be done today.
 
 [00:39:35] Preston Nichols:  
-Well, the Montauk project was much more finesse. That's why Montauk project controlled the vortex. They didn't control it from Philadelphia. They controlled it from Philadelphia was just another power source. That's all it was. Was an open-ended power source. They hadn't opened that.
+Well, the Montauk Project was much more finesse. That's why Montauk Project controlled the vortex. They didn't control it from Philadelphia. They controlled it from Philadelphia was just another power source. That's all it was. Was an open-ended power source. They hadn't opened that.
 
 All they did was just generate tons of power, put it out in the ether, and by gosh, by God, something happened.
 
@@ -1885,15 +1885,15 @@ You know, that's that's are the senators aware of this?
 All right, all right. Hold on a second. That's a good question. All I can tell you is this: I don't know about what Preston's saying, but I can tell you darn well, Area 51 does exist. Billions do go into it, and that's a fact. And so, Preston, what about the money angle in Montauk?
 
 [01:21:13] Preston Nichols:  
-Well, we had an interest from the office of Senator Barry Goldwater, quite a few in the middle 80s, and I was told that they could not trace any congressional appropriations for the Montauk project. Now, I was handed a list of companies here on Long Island that all either reorganized or out of business today.
+Well, we had an interest from the office of Senator Barry Goldwater, quite a few in the middle 80s, and I was told that they could not trace any congressional appropriations for the Montauk Project. Now, I was handed a list of companies here on Long Island that all either reorganized or out of business today.
 
 [01:21:36] Preston Nichols:  
 The interesting thing to note is right after this happened, about six months to a year later, they started what they call core audits. They said they were looking for the $250 toilet seat. Why would they go ask the worker on the floor what are you working on? The only reason they ask the worker on the floor what are you working on is they're looking for hidden projects. Montauk was a hidden project.
 
-There's rumors that the Montauk project was financed by gold smuggled from the Nazis. We really don't know. This is something that Al Bielek has suggested.
+There's rumors that the Montauk Project was financed by gold smuggled from the Nazis. We really don't know. This is something that Al Bielek has suggested.
 
 [01:22:12] Art Bell:  
-All right, Preston, hold on a moment. We'll be right back to you. My guest is Preston Nichols. He's talking about the Montauk project. All right, back now to Preston Nichols. Preston.
+All right, Preston, hold on a moment. We'll be right back to you. My guest is Preston Nichols. He's talking about the Montauk Project. All right, back now to Preston Nichols. Preston.
 
 [01:22:30] Preston Nichols:  
 Yeah.

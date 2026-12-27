@@ -3349,7 +3349,7 @@ Yeah, and one last thing.
 Yes.
 
 [01:59:19] Caller 25 (Brian):  
-I know some people mentioned this Montauk project. I heard something about an alternative one, two, and three, and then Philadelphia experiment all tied in.
+I know some people mentioned this Montauk Project. I heard something about an alternative one, two, and three, and then Philadelphia experiment all tied in.
 
 [01:59:27] Art Bell:  
 Yep.

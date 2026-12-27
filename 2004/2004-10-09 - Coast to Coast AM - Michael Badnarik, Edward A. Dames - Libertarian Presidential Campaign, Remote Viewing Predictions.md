@@ -1510,7 +1510,7 @@ And it has gatekeepers, by the way. But the bottom line here, the bottom line po
 So then, this contact is Starman. It is the project.
 
 [02:06:33] Ed Dames:  
-It is, and what and it just to define it and to nail down what we're dealing with. That's the storyline from that particular event what projected the event to who and what they are and to how contact is achieved. That's what it is, and that's why that this project Starman is so important to me, and that's what will be. Well, I will be using most of my resources for instead of looking at the next.
+It is, and what and it just to define it and to nail down what we're dealing with. That's the storyline from that particular event what projected the event to who and what they are and to how contact is achieved. That's what it is, and that's why that this Project Starman is so important to me, and that's what will be. Well, I will be using most of my resources for instead of looking at the next.
 
 [02:07:02] Art Bell:  
 Well, Ed, would contact in some way? Are you guessing that in some way contact would mitigate of what we face?

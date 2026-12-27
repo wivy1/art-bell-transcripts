@@ -1946,7 +1946,7 @@ Well, he's a he was a Lithuanian who I think he claims to have directly discover
 After seeing it in person, is it also your view that he would have had to have possessed that kind of technology that we're talking about right now in order to have done what he did?
 
 [02:30:20] Sean David Morton:  
-Yes, the coral Castle in Florida is amazing, and there were there's a photograph that was actually taken of the man where he's got a it's sort of a there's a weird sort of energy field actually coming out from around his head.
+Yes, the Coral Castle in Florida is amazing, and there were there's a photograph that was actually taken of the man where he's got a it's sort of a there's a weird sort of energy field actually coming out from around his head.
 
 [02:30:32] Art Bell:  
 Do you have that photograph in a square?

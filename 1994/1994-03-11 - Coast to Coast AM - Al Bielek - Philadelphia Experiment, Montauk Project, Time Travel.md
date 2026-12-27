@@ -1621,7 +1621,7 @@ Yes. I was removed from the family of whom I never saw again, who is the baby so
 Huh.
 
 [02:03:28] Al Bielek:  
-I was taken by train to Washington, D.C. Expected a full court martial. There was none. Charges were canceled. They said we have a new assignment for you. We're sending you out to Fort Hero, Long Island. There is a Navy base out there, and I said, "Okay." I did not know at that point that Fort Hero, an army base containing also a navy base, was the exact location of the Montauk project, the Phoenix project, as we called it. Where in later years it became the main project, which in 1983 pulled us from the ocean.
+I was taken by train to Washington, D.C. Expected a full court martial. There was none. Charges were canceled. They said we have a new assignment for you. We're sending you out to Fort Hero, Long Island. There is a Navy base out there, and I said, "Okay." I did not know at that point that Fort Hero, an army base containing also a navy base, was the exact location of the Montauk Project, the Phoenix Project, as we called it. Where in later years it became the main project, which in 1983 pulled us from the ocean.
 
 So I was sent out there in 1947, and I was there a few hours and was told to go to a certain circle, stand there, surrounded by a large number of military personnel with drawn weapons. Said don't move. I didn't. Suddenly I was not there. I was back in the underground area of Montauk. And a very tearful von Neumann says, "I don't like what they're going to do to you, but I have nothing to say about this. I'm only a consultant here." And they're going to strip you of your memories, and they're going to send you back into the past, and you're going to start life over as somebody else.
 
@@ -1804,13 +1804,13 @@ All right, that's a good question. Thank you. That's it. What about the problem?
 [02:19:18] Al Bielek:  
 Not. Can say this much that there is no money really to be made in going on the air and doing these things or going around on public lectures. I'm living on retirement and not from the navy. It's from social security, and the amount of additional monies I get is a pittance by comparison. I'm not living high on the hog. I'm living very low on the hog, if you will.
 
-I'm making up the stories? It's your opinion, if you wish. That's your opinion, but there are plenty of people around that know these facts, including technical people, people still working in certain laboratories. I have talked with personally and verified many details of these facts of the Philadelphia Experiment and equipments that were built and what happened. There are other people that are still working in the government, whom I know. I cannot name names. Have verified all of these things, and there is no question whatever in the mind of those who have done enough research that this actually happened. Both projects. In fact, so far as Montauk project is concerned, all they have to do is go out to the Montauk Long Island Point, and you can see the abandoned base for yourself.
+I'm making up the stories? It's your opinion, if you wish. That's your opinion, but there are plenty of people around that know these facts, including technical people, people still working in certain laboratories. I have talked with personally and verified many details of these facts of the Philadelphia Experiment and equipments that were built and what happened. There are other people that are still working in the government, whom I know. I cannot name names. Have verified all of these things, and there is no question whatever in the mind of those who have done enough research that this actually happened. Both projects. In fact, so far as Montauk Project is concerned, all they have to do is go out to the Montauk Long Island Point, and you can see the abandoned base for yourself.
 
 [02:20:24] Art Bell:  
 All right. Here's a question from Las Vegas by fax, Al. Please ask Al Bielek about the nuclear bomb which was sent into the future and detonated. Does Al know what time frame it ended up in?
 
 [02:20:39] Al Bielek:  
-That is a new one on me. A nuclear bomb sent into the future. Of course, we had nuclear weapons in the that time period of the '40s onward, 45 onward, and it could have been one sent through the Montauk project. I do not know if one ever was. I have no knowledge of this, so I can't really answer the question.
+That is a new one on me. A nuclear bomb sent into the future. Of course, we had nuclear weapons in the that time period of the '40s onward, 45 onward, and it could have been one sent through the Montauk Project. I do not know if one ever was. I have no knowledge of this, so I can't really answer the question.
 
 [02:21:01] Art Bell:  
 All right, fair enough. On our toll-free line, top of the morning, you're on the air with Al Bielek. Hello there.
@@ -1979,7 +1979,7 @@ Little green guys, big green guys. There were a lot of aliens there, reptilians,
 Holy mackerel!
 
 [02:31:38] Al Bielek:  
-There was a lot of technology, the very advanced technology on how to construct a time tunnel, which means to be able to travel through space and time simultaneously was beyond our technology in terms of the theory. That was provided by the aliens. It was a joint operation known by those who were running the project, and they provided part of the technology. They knew we could build the equipment, but they knew we did not know the theory, and they gave it to us. The reason they did it was because they had their own agenda, which was used on the Montauk project.
+There was a lot of technology, the very advanced technology on how to construct a time tunnel, which means to be able to travel through space and time simultaneously was beyond our technology in terms of the theory. That was provided by the aliens. It was a joint operation known by those who were running the project, and they provided part of the technology. They knew we could build the equipment, but they knew we did not know the theory, and they gave it to us. The reason they did it was because they had their own agenda, which was used on the Montauk Project.
 
 [02:32:10] Art Bell:  
 You're getting into so many more aspects of this whole story this time, Al, that you did not get into last time, and my mouth is hanging open. We've only got a few minutes before the top of the hour. Next hour, we'll absolutely take a lot of calls. Let's go to the wild card line. You're on the air with Al Bielek. Hello.
@@ -2287,7 +2287,7 @@ Nope. I have not been for many, many years.
 Has anybody from the government approached you?
 
 [02:46:27] Al Bielek:  
-Not directly. No one has. All right. The last connection I had was with 1983 with the Montauk project.
+Not directly. No one has. All right. The last connection I had was with 1983 with the Montauk Project.
 
 [02:46:33] Art Bell:  
 All right, on the toll-free line, you're on the air with Al Bielek. Good morning.
@@ -2674,7 +2674,7 @@ All right, caller. Thank you very much, and have a good morning. And let me move
 Yes, Mr. Bielek. Please correct me if I'm confusing you with someone else. But did I hear you speak several months back about concerning two Mars expeditions that you had had something to do with?
 
 [03:04:09] Al Bielek:  
-Yes, that's true, and that was in the Montauk project.
+Yes, that's true, and that was in the Montauk Project.
 
 [03:04:12] Caller 23:  
 Okay. Could you please speak a little to that, especially as to what, if anything, was found, and also the nature of the crafts that got people to Mars?

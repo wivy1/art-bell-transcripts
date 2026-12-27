@@ -1028,7 +1028,7 @@ Can do it.
 Yeah, and in areas where there are, there's no trees, and even taking, the very, huge stones, and the only place those stones are found are many, many miles, sometimes hundreds of miles away. How could they get up to the top of the Andes?
 
 [01:22:07] Art Bell:  
-Do you believe that the man who built the coral castle down in Florida had an understanding of the perhaps ancient technology that did this?
+Do you believe that the man who built the Coral Castle down in Florida had an understanding of the perhaps ancient technology that did this?
 
 [01:22:16] Brad Steiger:  
 That is the most extraordinary. We just happened to see that again just a couple of weeks ago.

@@ -1589,7 +1589,7 @@ You're not going to believe this. Remember that fax I read a little bit earlier 
 All right, let us go now to Tempe, Arizona, where apparently there has been an occurrence. Jim Dilettoso is on the line with me. Jim, thank you for taking time out. You're in a lab in Tempe, right?
 
 [01:30:35] Jim Dilettoso:  
-I'm in the world famous village labs.
+I'm in the world famous Village Labs.
 
 [01:30:39] Art Bell:  
 Would you fill the audience in, please, on who you are, just in case you know some are not aware? This dates back to the March 13th light event over Phoenix.
