@@ -250,16 +250,16 @@ Thank you, sir.
 Sir, I'm curious, how old were you when your father passed on?
 
 [00:25:03] Edgar Evans Cayce:  
-Well, he passed away in 1947, end of World War II. I was about 27. 27.
+Well, he passed away in 1947, end of World War II. I was about 27.
 
 [00:25:10] Art Bell:  
-So by that time, you were fully aware of your father's abilities, differences, talents.
+27. So by that time, you were fully aware of your father's abilities, differences, talents.
 
 [00:25:20] Edgar Evans Cayce:  
-Oh yes, I used to listen to readings when I was growing up for other people, and I knew, you know, I knew what he did, and I guess nobody knew how he
+Oh yes, I used to listen to readings when I was growing up for other people, and I knew, you know, I knew what he did, and I guess nobody knew how he did it.
 
-[00:25:29] Art Bell:  
-Did he begin to get visions of earth changes? At what point in all these readings did that begin to happen?
+[00:25:31] Art Bell:  
+Edgar, when did he begin to get visions of earth changes? At what point in all these readings did that begin to happen?
 
 [00:25:42] Edgar Evans Cayce:  
 Actually, I think it came over a period of time. I say he didn't really make a lot of prophecies, but he made statements in readings all the way from the early '20s on up till the time he died. And so, some of these statements were years apart. Some of them are you know fairly recent in the '40s, thirty fives, and forties.

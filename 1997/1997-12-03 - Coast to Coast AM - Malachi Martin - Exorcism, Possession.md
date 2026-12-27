@@ -1954,10 +1954,16 @@ And we had to bring her home to die,
 Uh-huh.
 
 [01:49:13] Caller 6 (Ken):  
-And I knew of a well. She said she made a deal with God, and I knew what it was. It was a pact, and she didn't die in peace until I prayed over her, anointed her, and broke the pact with the devil.
+And I knew of a- Well, she said she made a deal with God, and I knew what it was. It was a pact, and she didn't die in peace until I prayed over her, anointed her, and broke the pact with the devil.
 
 [01:49:27] Malachi Martin:  
 Yep, that can be done.
+
+[01:49:29] Caller 6 (Ken):  
+I know.
+
+[01:49:30] Malachi Martin:  
+See-
 
 [01:49:30] Caller 6 (Ken):  
 I've done your type of work, and I understand the seriousness of it. So, as far as this curse goes, I've had many people pray over me, but nobody could really put the finger on why.

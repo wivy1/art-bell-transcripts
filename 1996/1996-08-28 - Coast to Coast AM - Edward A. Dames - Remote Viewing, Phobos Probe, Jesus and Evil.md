@@ -1229,13 +1229,25 @@ I think you have a great show. I've been getting a lot of people interested in i
 Thank you. Where are you?
 
 [01:41:57] Caller 13 (Ron):  
-Fairfield, California. This is Ron. Mr. Dames. In your last show on the Art Bell show, one of the last shows, you mentioned you were one of the members of the UFO Working Group.
+Fairfield, California. This is Ron.
+
+[01:41:59] Art Bell:  
+All right.
+
+[01:42:01] Caller 13 (Ron):  
+Mr. Dames, in your last show on the Art Bell show, one of the last shows, you mentioned you were one of the members of the UFO Working Group.
 
 [01:42:10] Edward A. Dames:  
-There was a group that was mentioned in Howard Blum's book Out There. Yeah, I
+There was a group that was mentioned in Howard Blum's book Out There.
 
 [01:42:15] Caller 13 (Ron):  
-Read the book.
+Yeah.
+
+[01:42:15] Edward A. Dames:  
+And that-
+
+[01:42:15] Caller 13 (Ron):  
+I read that book.
 
 [01:42:15] Edward A. Dames:  
 Yeah, okay. That particular working group, which was third or fourth hand information to Howard Blum. Yes, I was a member of that working group.
@@ -1652,7 +1664,7 @@ Question is, I was wondering if the major had done anything in- about research o
 Wonderful question. Graham Hancock and others, many others, have talked about that. They think there is a wealth of knowledge, a virtual library, possibly containing the knowledge of a previous civilization in a chamber below the Sphinx.
 
 [02:13:38] Edward A. Dames:  
-The company has not looked at the- any interiors of the pyramids, except perhaps for one on Mars that I told you that we're working on. It happens to be very similar to symmetries and geometries here on Earth of pyramids of Giza. The Sphinx is another question. It's a very interesting target. In fact, it's interesting enough that if we get any more requests to do it, we'll probably put it up. We'll probably do it as an on-demand PSI TECH on-demand project. If you look at the website again, you'll see that there-
+The company has not looked at the- any interiors of the pyramids, except perhaps for one on Mars that I told you that we're working on. It happens to be very similar to symmetries and geometries here on Earth of pyramids of Giza, for instance. The Sphinx is another question. It's a very interesting target. In fact, it's interesting enough that if we get any more requests to do it, we'll probably put it up. We'll probably do it as an on-demand PSI TECH on-demand project. If you look at the website again, you'll see that there-
 
 [02:14:12] Art Bell:  
 Really?
