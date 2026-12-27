@@ -2054,19 +2054,19 @@ So that's a sure thing, and I'm not a gambler.
 All right, west of the Rockies, you're on the air with Major Ed Dames.
 
 [02:58:13] Caller 20 (Rock Man):  
-Yeah, hi Ed Major. This is the Rock Man. I don't know if you remember me, Art. I'm calling from Denver, Colorado.
+Yeah, hi, Ed- Major. This is the Rock Man. I don't know if you remember me, Art. I'm calling from Denver, Colorado.
 
 [02:58:23] Art Bell:  
 Oh, you're gonna cook.
 
 [02:58:25] Caller 20 (Rock Man):  
-Yeah, I don't live here. I live in Green Bay, but I'm taking a load of Christmas trees to Southern California.
+Yeah, I don't live here. I live in Green Bay, but I'm taking a load of Christmas trees to Southern California. Ho ho ho.
 
-[02:58:30] Art Bell:  
-Ho ho ho. What can we do for you, sir?
+[02:58:31] Art Bell:  
+What can we do for you, sir?
 
 [02:58:33] Caller 20 (Rock Man):  
-You know, I called. I had a vision. I should say, actually, yesterday night. And I've had visions like these before, and a premonition, if you will, about an event that I believe to occur within the next oh eight days. I'm just taking a guess at it because, like remote viewing, when these visions come to me, they're really ambiguous.
+Reason I called is I had a vision, I should say, actually yesterday night. And I've had visions like these before, and a premonition, if you will, about an event that I believe to occur within the next, oh, eight days. I'm just taking a guess at it because, like remote viewing, when these visions come to me, they're real ambiguous.
 
 [02:58:58] Art Bell:  
 All right. Well, spit it out. What was your vision?

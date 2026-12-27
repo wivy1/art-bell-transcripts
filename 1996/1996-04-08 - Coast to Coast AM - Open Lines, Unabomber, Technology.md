@@ -964,16 +964,22 @@ All right. Let's go to number three.
 Okay.
 
 [01:22:31] Caller 13 (Mike):  
-I think this is how he did it. Mr. Santilli went to Hollywood and found an antique store. Found a working 1940-1950 circuit reel-to-reel that actually worked. Arthur, with film that was never used.
+I think this is how he did it. Mr. Santilli went to Hollywood and found an antique store. Found a working 1940-1950 circuit reel-to-reel-
+
+[01:22:45] Art Bell:  
+Okay.
+
+[01:22:45] Caller 13 (Mike):  
+That actually works. Also with film that was never used.
 
 [01:22:48] Art Bell:  
-One, just one little problem.
+One, one, just one little problem.
 
 [01:22:50] Caller 13 (Mike):  
 Yeah.
 
 [01:22:50] Art Bell:  
-This film that was used, according to a photographic expert that I had on the program who analyzed a frame of the film, said that it was had to have been exposed within two or three years of its being purchased.
+This film that was used, according to a photographic expert that I had on the program who analyzed a frame of the film, said that it was- had to have been exposed within two or three years of its being purchased.
 
 [01:23:06] Caller 13 (Mike):  
 Okay.
@@ -1063,24 +1069,19 @@ All right, we'll get back to you.
 And I am indeed here. Hello, everybody. Good to be here. All right, back now to my caller. You're back on the air, sir.
 
 [01:25:56] Caller 13 (Mike):  
-How are you?
+How are you, Art?
 
 [01:25:57] Art Bell:  
-All right.
-
-I'm fine. You were.
+I'm fine. You were-
 
 [01:25:58] Caller 13 (Mike):  
-I should make an apology. I guess I should, ladies and gentlemen of the jury. I do apologize. I should have said I firmly believe, personally, that I think Mr. Santilli pulled off a stunt. Well, that's everyone.
+I should make an apology. I guess I should, ladies and gentlemen of the jury. I do apologize. I should have said I firmly believe, personally, that I think Mr. Santilli pulled off a stunt on everyone.
 
 [01:26:11] Art Bell:  
-That's entirely acceptable.
+Well, that's- that's entirely acceptable.
 
 [01:26:14] Caller 13 (Mike):  
-Thank you very much.
-
-[01:26:15] Caller 13 (Mike):  
-As we would say in Tampa, we think he's full of cacatarlo.
+Thank you very much. As we would say in Tampa, we think he's full of cacatarlo.
 
 [01:26:19] Art Bell:  
 I don't want to.
@@ -1089,16 +1090,16 @@ I don't want to.
 Speaking of Mr. Ray Santilli, wasn't he involved with a particular diary in the 1970s involving Hitler?
 
 [01:26:30] Art Bell:  
-I don't know. He might have been. I know that that he has researched
+I don't know. He might have been. He- I know that- that he has researched-
 
-[01:26:35] Caller 13 (Mike):  
-Wrong or something.
+[01:26:33] Caller 13 (Mike):  
+That was kind of proven wrong or something?
 
 [01:26:36] Art Bell:  
-Now that I don't know. No, I don't. I'm not aware that was in his past.
+Now that I don't know. No, I don't. I'm not aware that was in his past, no.
 
 [01:26:40] Caller 13 (Mike):  
-Now. Oh, okay. Anyway, where were we? Getting back to the film.
+Oh, okay. Anyway, where were we? Getting back to the film.
 
 [01:26:47] Art Bell:  
 Okay.
