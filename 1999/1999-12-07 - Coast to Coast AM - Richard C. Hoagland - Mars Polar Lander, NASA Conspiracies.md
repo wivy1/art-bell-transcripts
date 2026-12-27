@@ -860,10 +860,10 @@ But you're presuming that that's the only space program in town. Remember, we're
 All right, Richard, hold it right there. We're at the top of the hour. I would like to remind people I also have a fax number. If you are a NASA person you would like to get on the air with Richard, pro or con, fax me. Send me a number. Tell me who you are, and maybe I'll call you. That number is 1, area code 775-727-8499. Let me give that to you again. Area code 775-727-8499. Or of course you can directly fax Richard C. Hoagland at area code 505-771-0820. That's 505-771-0820. We'll be right back. Good morning, Richard C. Hoagland is here, and we are talking about the latest loss, very serious loss by NASA of the Mars Polar Lander. It's gone. Even NASA is now saying it's not going to phone home. They don't expect to hear from it. They're giving up. So, unless we get a sudden SOS from space, rather unlikely right now, we've got to contemplate what all of this means, and it may be a bit darker than what you thought. Got a couple of interesting facts here. Art on Sunday's Dreamland. Whitley Strieber said to us there is a rumor, and he stressed it was only a rumor that we've received a contact signal from SETI. Whitley told us the star this was coming from. He named it. The signal was in the process of being confirmed. please ask Richard. Well, I will, but of course, I know I know Seth Shostak. Of course, is a friend, and he is pretty well convinced me that he would get me word if such a thing were occurring, right, Seth? So we'll ask Richard. But those are consistently on the internet; those rumors are constantly going around. But here's the one that I really want to lay on Richard, dear Art. It is evident that Richard believes in the super secret inside cabal at NASA. However, Richard must be aware that the European Space Agency, Japan, United Kingdom, Russia, and also China, who yesterday placed their first astronaut in space, have all announced space exploration mission to Mars within the next number of years. Please ask Richard how this insider NASA cabal could possibly control all of these governments and corresponding missions, space explorations to Mars, and hide any information from the global community. Pretty good question, Richard.
 
 [01:14:36] Richard C. Hoagland:  
-Yeah, it is unless you understand how these things work. And this takes me back where I wanted to go, which is the history of this and why we know we're dealing with factual data and a factual evidentiary trail, and not just speculation. The modern space programs of all nations trace themselves back to exactly where art.
+Yeah, it is unless you understand how these things work. And this takes me back where I wanted to go, which is the history of this and why we know we're dealing with factual data and a factual evidentiary trail, and not just speculation. The modern space programs of all nations trace themselves back to exactly where, Art? Okay?
 
-[01:14:56] Art Bell:  
-Okay. Can we do anything about that ringing in the background?
+[01:14:58] Art Bell:  
+Can we do anything about that ringing in the background? Is it-
 
 [01:15:00] Richard C. Hoagland:  
 That's the fax machine.
@@ -878,7 +878,31 @@ Not, not if well. Let me let me turn it to this. All right. Let me. That's a goo
 It is possible.
 
 [01:15:11] Richard C. Hoagland:  
-Yep. And I can do that. Okay. Okay. Good. Anyway, all the space programs of the world began relatively recently, within the last 50, 60 years, in Germany. All right. They began in the minds of people theoretically in England, the British Interplanetary Society, with people like Arthur Clarke and others, you know, at the helm. And then in Germany, they began with people like Wernher von Braun, sure, and others. And here they began with people like Robert Goddard. Yep. And of all those efforts, of the English effort and the American effort, the guys that really made it work, that created real rockets and interplanetary spacecraft, were in Germany, and they were funded by a guy named Hitler, and Heinrich Himmler, who got very interested toward the end of the war, in taking over from the German army, the actual cadre of specialists that von Braun and others have had assembled toward the end of the war. At the end of the war, we are told by history books, von Braun led a group of about 115, 120 of these brilliant Nazi engineers, rocket scientists, literally, and others, to a rendezvous with the American forces, and a an official operation called Operation Paperclip was set up to bring this talent, this engineering, this this gem of wisdom from Germany to the United States to put it to use in service to the free world, to basically give us rockets and spacecraft and ballistic missiles and all of that in competition with our arch rivals on this planet, which was the Soviet Union. We also are told that a lesser group was captured by the Russians of these same you know rocket scientists, not you know under von Braun's tutelage, and they wound up going to places in the, you know, far to the east, and they wound up building the foundations of the Russian or Soviet Union rocket program, which then led to the space race and Sputnik and all that we've lived through, and ultimately led to Apollo and the unmanned missions and the last 30 or 40 years of space history under NASA that we in the West have looked at.
+There. Yep. And I can do that.
+
+[01:15:13] Art Bell:  
+Okay.
+
+[01:15:13] Richard C. Hoagland:  
+Okay.
+
+[01:15:14] Art Bell:  
+Good.
+
+[01:15:14] Richard C. Hoagland:  
+Anyway, all the space programs of the world began relatively recently, within the last 50, 60 years, in Germany. All right. They began in the minds of people theoretically in England, the British Interplanetary Society, with people like Arthur Clarke and others, you know, at the helm. And then in Germany, they began with people like Wernher von Braun
+
+[01:15:39] Art Bell:  
+Sure.
+
+[01:15:40] Richard C. Hoagland:  
+And others. And here they began with people like Robert Goddard.
+
+[01:15:44] Art Bell:  
+Yep.
+
+[01:15:44] Richard C. Hoagland:  
+And of all those efforts, of the English effort and the American effort, the guys that really made it work, that created real rockets and interplanetary spacecraft, were in Germany, and they were funded by a guy named Hitler, and Heinrich Himmler, who got very interested toward the end of the war, in taking over from the German army, the actual cadre of specialists that von Braun and others have had assembled toward the end of the war. At the end of the war, we are told by history books, von Braun led a group of about 115, 120 of these brilliant Nazi engineers, rocket scientists, literally, and others, to a rendezvous with the American forces, and a an official operation called Operation Paperclip was set up to bring this talent, this engineering, this this gem of wisdom from Germany to the United States to put it to use in service to the free world, to basically give us rockets and spacecraft and ballistic missiles and all of that in competition with our arch rivals on this planet, which was the Soviet Union. We also are told that a lesser group was captured by the Russians of these same you know rocket scientists, not you know under von Braun's tutelage, and they wound up going to places in the, you know, far to the east, and they wound up building the foundations of the Russian or Soviet Union rocket program, which then led to the space race and Sputnik and all that we've lived through, and ultimately led to Apollo and the unmanned missions and the last 30 or 40 years of space history under NASA that we in the West have looked at.
 
 [01:17:39] Art Bell:  
 Okay,
@@ -944,16 +968,28 @@ Well, contemporaneously, when you look at where the rocket technology comes from
 And Los Alamos, no doubt.
 
 [01:21:19] Richard C. Hoagland:  
-And some of it may have come from Los Alamos. My point is that when you look at this tiny crumb of technological ability to get off planet, and we trace it all back to its roots, it doesn't take a rocket scientist (pun intended) to see that if key people who still believe what their fathers or their grandfathers believed, who were part of a cult of belief that they are better than everybody else, and they are destined to own this information, if not the world to which it is part, that they could, by putting themselves in key positions, manipulate without anybody else really knowing an enormous amount of other subsystems. Because this is so difficult and so arcane and so abstract that most people, even in the program, only know their own job, their own specific, you know, mandated part of the much bigger whole. Sure.
+And some of it may have come from Los Alamos. My point is that when you look at this tiny crumb of technological ability to get off planet, and we trace it all back to its roots, it doesn't take a rocket scientist (pun intended) to see that if key people who still believe what their fathers or their grandfathers believed, who were part of a cult of belief that they are better than everybody else, and they are destined to own this information, if not the world to which it is part, that they could, by putting themselves in key positions, manipulate without anybody else really knowing an enormous amount of other subsystems. Because this is so difficult and so arcane and so abstract that most people, even in the program, only know their own job, their own specific, you know, mandated part
+
+[01:22:16] Art Bell:  
+Sure.
+
+[01:22:16] Richard C. Hoagland:  
+Of the much bigger whole.
 
 [01:22:17] Art Bell:  
 Sure.
 
 [01:22:17] Richard C. Hoagland:  
-I mean, when you look at how many million pieces were in the Saturn V, what I have is is an absolute replicated trail. Let me tell you where some of this leads. I am sitting here looking at a document that came from the Deputy Director of Intelligence Headquarters at the Army Command, from June 1947 in Berlin, to the Director of Intelligence in the War Department General Staff in Washington D.C. And it says, one, it cannot be ascertained by this office what the reasons were which caused von Braun to become a member of the SS. Neither can it be determined whether his positions in the SS were honorary, required by the Nazi Party, or desired by von Braun. No records of his arrest have been located. Then it says, as regards subject's military and political activities, they are best summarized by the following report received from, and then it gives a whole series of Nazi Party records from the custody of the center, but it gives, among other things, here Bonbron's SS number, which was one eight five zero six eight. Now this man, who became the favorite of presidents and kings all over the world, but particularly in this culture, took his band of fellow Nazis to Fort Bliss and then to White Sands, a few miles south of me here in New Mexico tonight, some 50 years ago. We have a photograph I'm going to put up on the web of their time they spent in Fort Bliss, and there's a whole bunch of them standing around on the steps of a saloon in Fort Bliss, and there is this extraordinary sign. It's called Billy the Kid Curio Shop, and in the middle of the sign there is this big fat swastika, and what's really interesting is that the sign is in the shape of an unidentified flying saucer. It is a profile of a classic UFO. Now there have been rumors for years that von Braun and company and the Nazis were involved in a lot more interesting technology than a bunch of broken down V-2s.
+I mean, when you look at how many million pieces were in the Saturn V, what I have is is an absolute replicated trail. Let me tell you where some of this leads. I am sitting here looking at a document that came from the Deputy Director of Intelligence Headquarters at the Army Command, from June 1947 in Berlin, to the Director of Intelligence in the War Department General Staff in Washington D.C. And it says, one, it cannot be ascertained by this office what the reasons were which caused von Braun to become a member of the SS. Neither can it be determined whether his positions in the SS were honorary, required by the Nazi Party, or desired by von Braun. No records of his arrest have been located. Then it says, as regards subject's military and political activities, they are best summarized by the following report received from, and then it gives a whole series of Nazi Party records from the custody of the center, but it gives, among other things, here von Braun's SS number, which was one eight five zero six eight. Now this man, who became the favorite of presidents and kings all over the world, but particularly in this culture, took his band of fellow Nazis to Fort Bliss and then to White Sands, a few miles south of me here in New Mexico tonight, some 50 years ago. We have a photograph I'm going to put up on the web of their time they spent in Fort Bliss, and there's a whole bunch of them standing around on the steps of a saloon in Fort Bliss, and there is this extraordinary sign. It's called Billy the Kid Curio Shop, and in the middle of the sign there is this big fat swastika, and what's really interesting is that the sign is in the shape of an unidentified flying saucer. It is a profile of a classic UFO. Now there have been rumors for years that von Braun and company and the Nazis were involved in a lot more interesting technology than a bunch of broken down V-2s.
 
 [01:24:22] Art Bell:  
-Yeah, I've heard of. I've heard the rumors. Yes,
+Yeah, I've heard of-
+
+[01:24:23] Richard C. Hoagland:  
+All right?
+
+[01:24:23] Art Bell:  
+I've heard the rumors. Yes.
 
 [01:24:24] Richard C. Hoagland:  
 I have maps. We were what we will put up. I was astonished when my colleague found in the National Archives the site maps for the von Braun activities at White Sands. I don't know whether you've ever been to White Sands. Okay,
