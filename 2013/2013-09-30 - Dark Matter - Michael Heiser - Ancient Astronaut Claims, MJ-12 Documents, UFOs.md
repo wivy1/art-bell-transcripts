@@ -1246,8 +1246,17 @@ Mm-hmm.
 [02:57:26] Caller 11 (Josh):  
 This is Josh in Utah. Have you ever considered the possibility that some UFOs might be from ancient civilizations, considering the things that were built back then?
 
+[02:57:37] Michael Heiser:  
+Not on the basis-
+
 [02:57:37] Art Bell:  
-Mike thinks about that all the time. He thinks, right?
+Oh yes, Mike thinks about that all the time. He thinks-
+
+[02:57:41] Michael Heiser:  
+Yeah.
+
+[02:57:41] Art Bell:  
+Right?
 
 [02:57:42] Michael Heiser:  
 Yeah, I would say not on the basis of things that are built, a lot of people, a lot of people really don't. Again, I know it's boring. Okay, I'll admit that. But a lot of people don't really spend the time to read the high-level, dense, detailed stuff, you know, by specialists like in ancient engineering and technology that you know are put out in what we call in academia the fugitive literature that only people in the guild are going to read. But I do read a lot of that stuff, and I don't think we need aliens to explain the pyramids and Baalbek and all these sorts of things. But having said that, I thought you were going to go to time travel with the question. You know,

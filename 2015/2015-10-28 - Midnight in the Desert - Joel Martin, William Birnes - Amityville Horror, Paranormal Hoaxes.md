@@ -497,7 +497,10 @@ Yeah, that's an attitude.
 I don't have. Well, that's my attitude. I didn't. I didn't have a penny to my name anyway. I put. I had nothing in my name.
 
 [00:38:54] Art Bell:  
-All right. All right. All right.
+All right. All right. All right. So you-
+
+[00:38:55] Joel Martin:  
+Whatever I had was somebody else-
 
 [00:38:56] Art Bell:  
 So you were suing-proof?
@@ -506,7 +509,7 @@ So you were suing-proof?
 I absolutely sue proof.
 
 [00:39:03] Art Bell:  
-Okay,
+Okay. All right.
 
 [00:39:03] Joel Martin:  
 Sue proof, and my wife had whatever assets we had, and there weren't very many of those because I didn't work for the money. I was on the air.
