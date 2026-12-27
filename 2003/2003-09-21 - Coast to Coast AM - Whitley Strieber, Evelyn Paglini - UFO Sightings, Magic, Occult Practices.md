@@ -929,12 +929,10 @@ If you are going to hone and focus your attention on a particular area or group 
 In what way would you find out that some person or group is using magic? How would you endeavor to glean that knowledge?
 
 [01:17:05] Evelyn Paglini:  
-Well, first of all, once you have the target, what you're going to do is you are going to send an astral projection. like a shadow person. Hear the wording?
+Well, first of all, once you have the target, what you're going to do is you are going to send an astral projection. It's like a shadow person. Hear the wording?
 
 [01:17:19] Art Bell:  
-Yeah.
-
-Oh, yeah.
+Yeah. Oh, yeah.
 
 [01:17:20] Evelyn Paglini:  
 Okay, there to visit, like a familiar, and it's like a spy.
