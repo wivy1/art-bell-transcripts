@@ -1568,7 +1568,7 @@ And that is in addition to separating the usable material from the inert materia
 Right,
 
 [02:19:27] Charles Till:  
-And that again is the kind of reactor that we were designing. It would use the americium, the neptunium, and curium equally well to plutonium or uranium two hundred and thirty-five, produce power, and be gone.
+And that again is the kind of reactor that we were designing. It would use the americium, the neptunium, and curium equally well to plutonium or uranium-235, produce power, and be gone.
 
 [02:19:44] Art Bell:  
 Well, you see, doctor, I'm not a physicist, and I sit here and I listen to you, and you tell me about IFR, and you virtually are telling me this is the answer, you know, to our problems, and you really haven't offered me anything yet in terms of a reason why it's not being used right now, except stupidity. So, is there any?

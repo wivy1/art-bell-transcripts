@@ -2095,7 +2095,7 @@ Yes,
 Is it possible that we unknowingly or knowingly cracked and shifted the ionosphere or the Heaviside layer?
 
 [02:50:26] Sean David Morton:  
-Well, I know that for example, everybody on the planet right now has strontium ninety in their bones. You know, if you wanted to find out if somebody was really an extraterrestrial, you would test their teeth. If they had no strontium ninety in them because of those upper atmosphere tests, it had the effect of actually completely irradiating the DNA of everybody on the planet.
+Well, I know that for example, everybody on the planet right now has strontium-90 in their bones. You know, if you wanted to find out if somebody was really an extraterrestrial, you would test their teeth. If they had no strontium-90 in them because of those upper atmosphere tests, it had the effect of actually completely irradiating the DNA of everybody on the planet.
 
 [02:50:43] Art Bell:  
 All right, that horrible little piece of information aside, he did ask about whether there was any profound effect.

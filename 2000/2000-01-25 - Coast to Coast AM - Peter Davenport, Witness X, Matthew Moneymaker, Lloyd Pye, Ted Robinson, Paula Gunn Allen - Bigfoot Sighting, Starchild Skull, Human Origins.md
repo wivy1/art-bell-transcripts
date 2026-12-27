@@ -989,16 +989,16 @@ And.
 Wrecked, hold it, Lloyd. That report dated it by what means?
 
 [01:11:03] Lloyd Pye:  
-Well, the we took carbon fourteen.
+Well, the we took carbon-14.
 
 [01:11:06] Art Bell:  
 Carbon, all right, thanks.
 
 [01:11:07] Lloyd Pye:  
-Carbon fourteen.
+Carbon-14.
 
 [01:11:07] Art Bell:  
-That's what I wanted to know. Carbon fourteen. Carbon fourteen. 900 years.
+That's what I wanted to know. Carbon-14. Carbon-14. 900 years.
 
 [01:11:11] Lloyd Pye:  
 900 years. Yeah. So we nine nine hundred plus or minus forty. So what we're looking at is something a mine tunnel that would have been dug in the period of the Aztecs when they were mining gold and silver for their gods. So we were off by quite a bit in our estimate there, but nonetheless, 900 years is the result.

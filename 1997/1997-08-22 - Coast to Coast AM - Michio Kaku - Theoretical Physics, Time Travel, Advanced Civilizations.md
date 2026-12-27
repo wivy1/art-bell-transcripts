@@ -1314,7 +1314,7 @@ I think you should be concerned because geologists have looked at the stability 
 A matter of fact, here comes El Nino.
 
 [02:29:01] Michio Kaku:  
-Yeah, and you know things are water soluble. Cesium one thirty seven, strontium ninety, iodine one thirty one. They're all water soluble, and that's what could make them so dangerous. If there is flooding, if there's an earthquake, these are, of course, on geological time frames. We're not talking about tomorrow.
+Yeah, and you know things are water soluble. Cesium-137, strontium-90, iodine-131. They're all water soluble, and that's what could make them so dangerous. If there is flooding, if there's an earthquake, these are, of course, on geological time frames. We're not talking about tomorrow.
 
 [02:29:18] Art Bell:  
 Of course. How long? How long do we have to keep this stuff isolated?
