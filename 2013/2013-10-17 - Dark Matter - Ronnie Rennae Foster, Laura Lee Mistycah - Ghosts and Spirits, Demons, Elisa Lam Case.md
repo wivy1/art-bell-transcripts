@@ -716,7 +716,7 @@ All right, all right, gals, hold on. We're at another break point here from the 
 It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:08:21] Art Bell:  
-I'll tell you what, lady sings this song really wails. It's incredible to me. The human voice can do that. Just absolutely incredible. Ghostbuster gals are here tonight. They've got a book. If you want it, it's called Got Ghosts. That's a question mark. Got Ghosts: The bizarre but true tales of the Ghostbuster gals. And you can pick it up, I'm sure, at their website `www.ghostbustersstories.com`. That should be easy enough. Welcome back, ladies.
+I'll tell you what, lady sings this song really wails. It's incredible to me. The human voice can do that. Just absolutely incredible. Ghostbuster gals are here tonight. They've got a book. If you want it, it's called Got Ghosts. That's a question mark. Got Ghosts: The Bizarre But True Tales of the Ghostbuster Gals. And you can pick it up, I'm sure, at their website `www.ghostbustersstories.com`. That should be easy enough. Welcome back, ladies.
 
 [01:08:53] Ronnie Rennae Foster:  
 Thank you.

@@ -512,7 +512,7 @@ It's called The Contact Has Begun, and then there's a subtitle below that. I did
 Oh really?
 
 [00:39:01] Phillip H. Krapf:  
-Yeah, they renamed it. The contact has begun, and under that a subhead: The True Story of a Journalist's Encounter with Alien Beings.
+Yeah, they renamed it. The Contact Has Begun, and under that a subhead: The True Story of a Journalist's Encounter with Alien Beings.
 
 [00:39:10] Art Bell:  
 Well, you are a ufologist dream come true, because like a policeman, like a fireman, like other trained observers, particularly somebody with your extremely mainstream background, you're just going to be a dream for any ufologist. There are some pretty credible abduction stories as you go back through the Travis Walton story, for example. I interviewed Travis and his boss, which occurred down in Snowflake, Arizona, and I think you may have seen the movie, or maybe you haven't. It was called Fire in the Sky, and there was also a book by the same name.

@@ -4141,7 +4141,7 @@ Right.
 But once you get past wacky 911, what's your next favorite?
 
 [02:32:22] Leland Gregory:  
-Well, my next favorite is the stupid crooks caught on tape video. It's just- it's very funny. It's an hour video of actual- I mean, there's no reenactments. It's all actual dashcam and security camera footage of stupid criminals getting caught doing stupid things. It's very funny and very embarrassing.
+Well, my next favorite is the Stupid Crooks Caught on Tape video. It's just- it's very funny. It's an hour video of actual- I mean, there's no reenactments. It's all actual dashcam and security camera footage of stupid criminals getting caught doing stupid things. It's very funny and very embarrassing.
 
 [02:32:42] Art Bell:  
 Do you have- do you have fun putting them together?

@@ -1273,7 +1273,7 @@ There's been 30 or 40 really good ones,
 And not heard a lot of prophecy. Close in at that, and a lot of shockers. Dannion,
 
 [01:54:31] Dannion Brinkley:  
-Tell him to write me, and I will send him copies. Tell people to send me two checks, and I'll send them. I'll get at peace in the light and saved by the light. I'll autograph them, and I'll send them to him if it takes me the rest of my life.
+Tell him to write me, and I will send him copies. Tell people to send me two checks, and I'll send them. I'll get At Peace in the Light and Saved by the Light. I'll autograph them, and I'll send them to him if it takes me the rest of my life.
 
 [01:54:44] Art Bell:  
 All right, it's post office. It's Dannion Brinkley. Post office box one nine one nine Aiken A I K E N South Carolina, zip code two nine eight zero two right

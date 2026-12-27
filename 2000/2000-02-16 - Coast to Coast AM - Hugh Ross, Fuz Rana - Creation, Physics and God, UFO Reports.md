@@ -1115,7 +1115,7 @@ Hi, this is Mark. I'm in Raleigh, North Carolina.
 Hi, Mark.
 
 [02:04:58] Caller 6 (Mark):  
-It's really a blessing to speak to everybody tonight. It's really I have to echo this. It's been a great program. There is a question that I believe Art mentioned. Matthew Alper, he wrote the God part of the brain.
+It's really a blessing to speak to everybody tonight. It's really I have to echo this. It's been a great program. There is a question that I believe Art mentioned. Matthew Alper, he wrote The God Part of the Brain.
 
 [02:05:13] Art Bell:  
 Yes,
