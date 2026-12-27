@@ -1719,7 +1719,13 @@ Ah, this is Mark in Denver, Colorado.
 Okay, Mark.
 
 [01:28:55] Caller 35 (Mark):  
-All right. Hey, my prediction is that before the president leaves office in 2008, he's going to release kind of a gift to the American people, kind of similar to what his father did. They're going to show what our tax dollars have built with a $600 billion defense budget in eight years, and I believe that it is going to be the next generation of the stealth aircraft that they've been working on. They've already shown us the new Lancer, the new B two Lancer, and the new Aurora spy plane. And I believe these black discs that have been seen around the country and people have been getting pictures of. And
+All right. Hey, my prediction is that before the president leaves office in 2008, he's going to release kind of a gift to the American people, kind of similar to what his father did. They're going to show what our tax dollars have built with a $600 billion defense budget in eight years, and I believe that it is going to be the next generation of the stealth aircraft that they've been working on. They've already-
+
+[01:29:26] Art Bell:  
+Mm-hmm.
+
+[01:29:26] Caller 35 (Mark):  
+They've already shown us the new Lancer, the new B-2 Lancer, and the new Aurora spy plane. And I believe these black discs that have been seen around the country and people have been getting pictures of, and-
 
 [01:29:38] Art Bell:  
 Are you talking about the drones?

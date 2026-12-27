@@ -904,14 +904,20 @@ Yeah. Can you say what your specialty is, sir, or what branch of the service you
 [01:14:08] Caller 12:  
 An Air Force fighter pilot.
 
+[01:14:11] Peter Davenport:  
+Hmm.
+
+[01:14:12] Caller 12:  
+And-
+
 [01:14:12] Peter Davenport:  
 And what do you fly? Could I ask, please?
 
 [01:14:14] Caller 12:  
-F Fourteen
+F-14s.
 
 [01:14:16] Peter Davenport:  
-S. Okay.
+Mm-hmm. Okay.
 
 [01:14:18] Art Bell:  
 All right. Thank you very much for the call. West of the Rockies, you're on the air with Peter Davenport and Art Bell. Hi.
@@ -1051,23 +1057,56 @@ Yes, sir.
 [01:19:40] Caller 16 (William):  
 And I am right outside a Hickam Air Force Base.
 
+[01:19:43] Peter Davenport:  
+Mm-hmm.
+
 [01:19:43] Art Bell:  
 Right.
 
 [01:19:43] Caller 16 (William):  
-Yeah, and well, just this Morning, a lot of air activity has been going going on here.
+Yeah, and well, just this morning, a lot of air activity has been going, going on here.
 
 [01:19:50] Peter Davenport:  
 Really.
 
 [01:19:51] Caller 16 (William):  
-Lot of fueler, you know the DC3s. Yes. Yeah, a lot of fueler planes have been going out. DC3s or DC10s. DC DC10s, DC10s. Excuse me. Yeah, they were all going out this morning, and then a few Apaches were lifting off this morning.
+A lot of-
+
+[01:19:51] Art Bell:  
+Really?
+
+[01:19:52] Caller 16 (William):  
+Lot of fueler, you know, the DC-3s?
+
+[01:19:55] Art Bell:  
+Yes.
+
+[01:19:56] Caller 16 (William):  
+Yeah, a lot of fueler planes have been going out. And-
+
+[01:19:58] Peter Davenport:  
+DC-3s or DC-10s?
+
+[01:20:00] Caller 16 (William):  
+Uh, DC- DC-10s, DC-10s.
+
+[01:20:02] Peter Davenport:  
+Yes.
+
+[01:20:02] Caller 16 (William):  
+Excuse me.
+
+[01:20:03] Peter Davenport:  
+Yes.
+
+[01:20:03] Caller 16 (William):  
+Yeah, they were all going out this morning, and then a few Apaches were lifting off this morning.
 
 [01:20:09] Peter Davenport:  
-Is that unusual activity? Would you say? Are you familiar with the post there?
+Mm-hmm. Is that unusual activity, would you say? Are you familiar with the post there?
 
 [01:20:13] Caller 16 (William):  
-Yeah, a few times there's DC3 DC10s that come in and you know do rounds and things like that. But I mean, at least 10 took off this morning.
+Yeah, a few times there's DC-3- DC-10s that come in and, you know, do rounds and things like that. But I mean, at least 10 took off this morning.
 
 [01:20:23] Peter Davenport:  
 Oh, really?
@@ -1094,7 +1133,19 @@ Well, usually on the weekdays there are they do rounds, just one one or two DC-1
 What the hell is going on? All right, thank you. So I'm beginning to see a sort of pattern here, aren't you, Peter?
 
 [01:20:59] Peter Davenport:  
-Yeah. If we can believe these reports, there-I have some serious questions about some of the reports that have come in here just recently. Report of an Air Force pilot flying an F-14. At last account, an F-14 was a Navy jet. Yep. Maybe there could be some crossover there. I don't know. But again, if people can provide us with hard information. I think that's what we need at this point. Art, all right. Try to assess what's going on.
+Yeah. If we can believe these reports, there-I have some serious questions about some of the reports that have come in here just recently. Report of an Air Force pilot flying an F-14. At last account, an F-14 was a Navy jet.
+
+[01:21:13] Art Bell:  
+Yep.
+
+[01:21:14] Peter Davenport:  
+Maybe there could be some crossover there. I don't know. But again, if people can provide us with hard information, I think that's what we need at this point, Art, to-
+
+[01:21:24] Art Bell:  
+All right.
+
+[01:21:24] Peter Davenport:  
+try to assess what's going on.
 
 [01:21:25] Art Bell:  
 All right. Well, I appreciate your coming on the air with us this morning, Peter, and particularly for staying an extra hour. It's a big puzzle. I don't have the answers. You don't have them. But at least we've got a little something. And so, as the reports come in, we'll try and put the puzzle together.
