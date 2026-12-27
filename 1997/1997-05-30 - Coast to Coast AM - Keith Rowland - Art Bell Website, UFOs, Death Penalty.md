@@ -122,25 +122,55 @@ I would have to not go along with the death penalty because I know if they if th
 Yes, but wait a minute, wait a minute. Let me stop you. My counter argument to that would be that if 27 have been taken off, then it's working, and you can only conjecture that we have sent on others that we have not caught. And I do not deny that may be the case, but in fact there's a long appeal process before people are executed, and that is how we pull off as many as 27 who we find later to be innocent with DNA tests and that kind of stuff.
 
 [00:13:32] Caller 2 (Will):  
-But no, but see, the people those 27 that were taken off by people other than the state or the cities that that had them committed to the death row. They were taken off by civilians or lawyers out of the civilian part of the government and
+But no, but see, the people those 27 that were taken off by people other than the state or the cities that that had them committed to the death row. They were taken off by civilians or lawyers out of the civilian part of the government and not the government.
 
 [00:13:47] Art Bell:  
-Not the government. Well, that's how it's designed to work. If you are on death row, you will have a an attorney working your case, filing appeals, digging up new evidence, that kind of thing, right?
+Well, that's how it's designed to work. If you are on death row, you will have an attorney working your case, filing appeals, digging up new evidence, that kind of thing, right?
 
 [00:13:59] Caller 2 (Will):  
-You supposedly, but those that cannot afford to don't get that. See, if I can't afford a lawyer, I got to depend on a state lawyer. That's true. And see, and no state lawyer has come forward or have freed any of those guys. One more thing, all right. I. guys that can see what you call them, or that can see into the future, what you, what do you call them? Well,
+You supposedly, but those that cannot afford to don't get that. See, if I can't afford a lawyer, I got to depend on a state lawyer. And then the sta-
 
-[00:14:23] Art Bell:  
+[00:14:07] Art Bell:  
+That's true.
+
+[00:14:08] Caller 2 (Will):  
+And see, and no state lawyer has come forward or have freed any of those guys. One more thing,
+
+[00:14:13] Art Bell:  
+Mm-hmm.
+
+[00:14:13] Caller 2 (Will):  
+Art. I- the guys that can see, what you call them, that can see into the future, what you, what do you call them?
+
+[00:14:22] Art Bell:  
+Well, I call-
+
+[00:14:23] Caller 2 (Will):  
+No, no, no, no.
+
+[00:14:24] Art Bell:  
 I call them prophets.
 
 [00:14:25] Caller 2 (Will):  
-No, oh man, I can't.
+No, no. Ooh, man, I can't never-
 
 [00:14:28] Art Bell:  
-Oh, remote viewers.
+Re- oh, remote viewers.
 
 [00:14:29] Caller 2 (Will):  
-Remote viewers. That's remote viewers. I wonder what do remote viewers think about? You reap what you sow. I hear, I know you were talking about being a Christian and whether, and you don't turn the other cheek. I understand that. No, I don't. But there is a group of people on the face of the earth that has committed more atrocities against the human family than any other group of people on the earth, and I wonder if they believe in you reap what you sow. The Caucasian on the face of the earth has committed atrocities all over the world. There is no place where the Caucasian has gone and found people and left them as he found them.
+Remote viewers. That's-
+
+[00:14:30] Art Bell:  
+Okay.
+
+[00:14:31] Caller 2 (Will):  
+Remote viewers. I wonder what do remote viewers think about? You reap what you sow. I hear, I know you were talking about being a Christian and whether, and you don't turn the other cheek. I understand that.
+
+[00:14:43] Art Bell:  
+No, I don't.
+
+[00:14:43] Caller 2 (Will):  
+But there is a group of people on the face of the earth that has committed more atrocities against the human family than any other group of people on the earth, and I wonder if they believe in you reap what you sow. The Caucasian on the face of the earth has committed atrocities all over the world. There is no place where the Caucasian has gone and found people and left them as he found them.
 
 [00:15:01] Art Bell:  
 Oh, look! Oh, stop already! Look, you better look over to Africa real quick and look at some of the atrocities that have been going on there. People hacheted to death. The fact of the oh, Britain is not behind all of that.
@@ -386,13 +416,43 @@ Well, I wish you would. He has got a lot of credentials. He's been with the avia
 I know he's got a lot to say about Flight 800.
 
 [00:28:12] Caller 6:  
-Oh yeah, he did. He have you heard about what he said that there were some missiles that Afghanistan tried to return to the United States, and I believe the Justice Department refused them. Yes. And he thinks there was a possibility that had might have been unfriendly fire, and one of those missiles might have knocked that plane out of the sky, and I've heard him on a talk show. He had a number one eight. You call one eight hundred.
+Oh yeah, he did. He have you heard about what he said that there were some missiles that Afghanistan tried to return to the United States,
+
+[00:28:20] Art Bell:  
+Yes.
+
+[00:28:20] Caller 6:  
+And I believe the Justice Department refused them.
+
+[00:28:23] Art Bell:  
+Yes.
+
+[00:28:23] Caller 6:  
+And he thinks there was a possibility that had might have been unfriendly fire, and one of those missiles might have knocked that plane out of the sky.
+
+[00:28:31] Art Bell:  
+Uh-huh.
+
+[00:28:31] Caller 6:  
+And I've heard him on a talk show. He had a number one eight. You call one eight hundred-
 
 [00:28:37] Art Bell:  
 No, no, no, no, no, no.
 
 [00:28:39] Caller 6:  
-Well, they took it off. Right. Wrote the book Unfriendly Skies.
+Well, they-
+
+[00:28:39] Art Bell:  
+No.
+
+[00:28:39] Caller 6:  
+They took it off.
+
+[00:28:39] Art Bell:  
+No. Right.
+
+[00:28:40] Caller 6:  
+Wrote the book Unfriendly Skies.
 
 [00:28:41] Art Bell:  
 Right. Please don't give out numbers.
@@ -2021,7 +2081,7 @@ Uh huh.
 And they're canceling the 800 number and doing a bunch of different stuff that will result, if it happens to me, in my having to cancel the account and go with a provider and change my email address. It's really going to be a pain in the neck.
 
 [02:02:49] Caller 39:  
-Oh, I see. So, so it's nothing that's affecting all of us, just.
+Oh, I see. So, so it's nothing that's affecting all of us, just-
 
 [02:02:52] Art Bell:  
 Ah, no, no, it won't affect everybody.
@@ -2045,7 +2105,13 @@ Yeah. You know. I well, I was calling. I just watched this alien autopsy video.
 Oh yes.
 
 [02:03:10] Caller 39:  
-And it's a fake. I mean that's not what they look like. How do you know? Well, I've encountered so. I mean, there's some variations on. Well, I guess what like Whitley calls in the others or something, but not look like that. You know.
+And it's a fake. I mean that's not what they look like.
+
+[02:03:15] Art Bell:  
+How do you know?
+
+[02:03:16] Caller 39:  
+Well, I've encountered- so, I mean, there's some variations on- Well, I guess what like Whitley calls in the others or something, but not- not none that look like that. You know.
 
 [02:03:27] Art Bell:  
 Well, again, I say, how do you know? I mean, if there are variations, why wouldn't you imagine there are variations that you personally have not yet seen?

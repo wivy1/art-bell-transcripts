@@ -1754,10 +1754,10 @@ Well, anywhere. I know it. It seems like that'd be a safe place to pick.
 Oh, he's saying, can you find grids on water?
 
 [01:25:20] Steven Gibbs:  
-Oh, I see. Oh, I misunderstood that. Yes, I would imagine so. I- yeah, you would. You might be able to even obtain a little bit better results if you could activate it over a body of water.
+Oh, I see. Oh, I misinterpreted that. Yes, I would imagine so. I- yeah, you would. You might be able to even obtain a little bit better results if you could activate it over a body of water.
 
 [01:25:39] Caller 2 (John):  
-Okay. How do you come back? Does the machine go with you?
+Okay. Now how do you come back? Does the machine go with you?
 
 [01:25:43] Steven Gibbs:  
 Only if you program it to go with you. If you don't program it to go with you, only the electromagnet will move.
@@ -2056,13 +2056,19 @@ You know, this is just really amazing. Everything I've heard tonight. I'm- I wor
 Well, does the device described sound like you heard Steve describe his?
 
 [01:37:46] Caller 6 (Dave):  
-Yes, I've seen some of Charlie's experiments, and from what I've seen, we take a transformer and just regular transformer, and then run run the electricity to coils.
+Yes, I've seen some of Charlie's experiments, and from what I've seen, we take a transformer and just regular transformer, and then run the electricity to coils.
 
 [01:38:01] Art Bell:  
 Yeah.
 
 [01:38:01] Caller 6 (Dave):  
-These coils have reversing fields. Yep. And these reversing fields have caused some really strange phenomena that we've documented and been working with. And all along, we believe that we could build something like this, and that this is the technology of the future. There's a- the new geometry. There's a new geometry they have based on hyperspace that they've- that I've seen that has been worked on, and everything here fits together. I just wanted to call in and let you and Steve know that geez, I just think this is really it.
+And these coils have reversing fields.
+
+[01:38:03] Art Bell:  
+Yep.
+
+[01:38:03] Caller 6 (Dave):  
+And these reversing fields have caused some really strange phenomena that we've documented and been working with. And all along, we believe that we could build something like this, and that this is the technology of the future. There's a- the new geometry. There's a new geometry they have based on hyperspace that they've- that I've seen that has been worked on, and everything here fits together. I just wanted to call in and let you and Steve know that geez, I just think this is really it.
 
 [01:38:39] Art Bell:  
 Given an opportunity, caller, would you travel, and if so, where?
