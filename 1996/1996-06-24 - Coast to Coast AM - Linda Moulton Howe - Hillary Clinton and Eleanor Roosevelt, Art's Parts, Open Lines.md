@@ -1110,19 +1110,16 @@ Yeah, I just thought it was kind of weird.
 [01:13:31] Art Bell:  
 It is weird, and I don't know what to make of what I've got. What do you do with something like this? Telling you, you have no idea. The average person would think, God, great! You know, I'm getting these possibly extraterrestrial parts and pieces, and how cool! Quickly, you realize that you have quite a situation on your hands, and it's not as cool as you thought it was.
 
-Back to it we go. First-time caller line, you're on the air.
-
-[01:14:22] Caller 18:  
-Hi. Hi.
+Back to it we go. First-time caller line, you're on the air. Hi.
 
 [01:14:24] Caller 18:  
+Hi.
+
+[01:14:24] Art Bell:  
 Hello.
 
-[01:14:25] Art Bell:  
-How you doing?
-
 [01:14:25] Caller 18:  
-Is this Art Bell?
+How you doing? Is this Art Bell?
 
 [01:14:26] Art Bell:  
 Yes, it is.
