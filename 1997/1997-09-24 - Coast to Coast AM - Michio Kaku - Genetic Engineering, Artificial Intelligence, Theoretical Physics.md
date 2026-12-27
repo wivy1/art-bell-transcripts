@@ -2147,7 +2147,7 @@ Yes, and that is what all the speculation is about. In fact, I have a friend at 
 Wow!
 
 [02:55:32] Michio Kaku:  
-So I asked him, "Well, is that dangerous to create a mini universe in your basement?" And he admitted, "Well, the shock wave would be about a hydrogen bomb's worth, but other than that, it's not going to destroy our universe.
+So I asked him, "Well, is that dangerous to create a mini universe in your basement?" And he admitted, "Well, the shock wave would be about a hydrogen bomb's worth, but other than that, it's not going to destroy our universe."
 
 [02:55:45] Art Bell:  
 Other than that?

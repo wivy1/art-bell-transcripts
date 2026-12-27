@@ -2622,7 +2622,7 @@ Good morning, Mr. Bell. This is a socialist from Kansas City.
 Mmm.
 
 [02:23:48] Caller 32 (Socialist from Kansas City):  
-That's a bunch of crap about Gingrich. They don't malign him. Gingrich comes out when Susan Smith kid's drug died. Of course they, of course they, the left. Of course they, when that baby was cut out of that mother's womb, Gingrich said. "That's the that's a the ideal of the New Deal. You know, he's a master at using words for manipulation.
+That's a bunch of crap about Gingrich. They don't malign him. Gingrich comes out when Susan Smith kid's drug died. Of course they, of course they, the left. Of course they, when that baby was cut out of that mother's womb, Gingrich said. "That's the that's a the ideal of the New Deal." You know, he's a master at using words for manipulation.
 
 [02:24:08] Art Bell:  
 The Democrats have had an attack out on Gingrich since day one. Who you Gingrich

@@ -186,7 +186,7 @@ Well, I disavow it relatively speaking because my whole life has been intensive 
 [00:15:16] Art Bell:  
 Oh, I know. That will fill the bulk of our.
 
-Okay, we're going to get to that. But what I want to ask you about is that magic moment. If you can remember back, way back when, when somebody notified you that you were actually going to go to Mars. Now, obviously, then you thought, "Hey, I'm going to go to Mars. What was that like?
+Okay, we're going to get to that. But what I want to ask you about is that magic moment. If you can remember back, way back when, when somebody notified you that you were actually going to go to Mars. Now, obviously, then you thought, "Hey, I'm going to go to Mars." What was that like?
 
 [00:15:36] Dr. Brian O'Leary:  
 Oh, it was exhilarating, and it was really quite a process to be selected too. Alan Shepard was on the interview committee, and he said, "Would you submit to a hazardous two-year journey to Mars?" And I kind of hemmed and hawed a little. I said, "Well, I think I would, but I don't know whether my wife would like it." Yes. And did you go home and ask? He liked that for an answer. So then, then he said, "You'd better want to." And I said, "Yes, yes. Okay, that's fine."

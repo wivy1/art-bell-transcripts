@@ -1187,7 +1187,7 @@ Well, Arafat, I maybe I don't. Earlier this year, I said in my newsletter that a
 H A.
 
 [02:12:39] Gordon-Michael Scallion:  
-H.A. And then one of my subscribers wrote to me and said, "Are you talking about Hanan Ashrawi? I'm not even sure how to pronounce it.
+H.A. And then one of my subscribers wrote to me and said, "Are you talking about Hanan Ashrawi?" I'm not even sure how to pronounce it.
 
 [02:12:49] Art Bell:  
 Ashrawi, yeah.

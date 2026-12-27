@@ -868,7 +868,7 @@ Yeah, I'm right out in the middle of it all, and that so that brings to mind ano
 All the things the government doesn't want talked about,
 
 [00:54:15] Art Bell:  
-And therefore it leads many. As a matter of fact, a guy wrote, "Is Art Bell a black ops guy or whatever it was?" He wrote a big article. It was on the internet. It's probably going to show up in the Washington Post here shortly, and I, from time to time, frankly, have asked myself, "What am I doing? Am I am in? In other words, am I part of this?
+And therefore it leads many. As a matter of fact, a guy wrote, "Is Art Bell a black ops guy or whatever it was?" He wrote a big article. It was on the internet. It's probably going to show up in the Washington Post here shortly, and I, from time to time, frankly, have asked myself, "What am I doing? Am I am in? In other words, am I part of this?"
 
 [00:54:40] Bruce Rux:  
 Could you be duped into it?

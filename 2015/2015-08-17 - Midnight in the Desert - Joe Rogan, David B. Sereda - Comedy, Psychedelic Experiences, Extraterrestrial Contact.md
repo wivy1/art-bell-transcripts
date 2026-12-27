@@ -748,7 +748,7 @@ Yeah, my dad was getting his. You know, we're Canadians who moved to Berkeley in
 And in the following days, beings identified the Pleiades star system, not using the name Pleiades. They were very tall and kind, and they paralyzed me in the very you know famous classic case of sleep paralysis, and started showing me how their craft worked, and you know at right at that pivotal time in 1967, '68, my mom was divorcing my dad because-
 
 [00:50:29] Art Bell:  
-You know I was going to go back to you telling your parents. I mean that's really something to do, mom, dad. I'm in contact with others, and then I suppose once you were out of earshot, they were asking each other, "Did you drop them? No, honey. Did you drop them? Wondering about you. How did they take it?
+You know I was going to go back to you telling your parents. I mean that's really something to do, mom, dad. I'm in contact with others, and then I suppose once you were out of earshot, they were asking each other, "Did you drop them?" "No, honey. Did you drop them?" Wondering about you. How did they take it?
 
 [00:50:48] David B. Sereda:  
 Well, actually, my mom did drop me. She rolled me off the dining room table. She finally told me only a few years ago.

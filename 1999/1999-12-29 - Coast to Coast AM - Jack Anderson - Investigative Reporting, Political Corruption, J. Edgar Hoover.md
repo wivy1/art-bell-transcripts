@@ -2118,7 +2118,7 @@ I don't think so. I don't think that that's in the record. I think Lyndon Johnso
 Yes.
 
 [02:51:28] Jack Anderson:  
-Well, Smith was his name. He told me that he was interviewing Lyndon Johnson, and that among other things, he asked him about the Kennedy assassination. Lyndon Johnson blurted out, "Well, Kennedy tried to kill Castro, but Castro responded and got Kennedy first. Smith almost fell out of his chair.
+Well, Smith was his name. He told me that he was interviewing Lyndon Johnson, and that among other things, he asked him about the Kennedy assassination. Lyndon Johnson blurted out, "Well, Kennedy tried to kill Castro, but Castro responded and got Kennedy first." Smith almost fell out of his chair.
 
 [02:52:04] Art Bell:  
 I bet.

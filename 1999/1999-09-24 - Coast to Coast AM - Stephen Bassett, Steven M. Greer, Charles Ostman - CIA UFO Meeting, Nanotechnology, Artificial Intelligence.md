@@ -1029,7 +1029,7 @@ All right. Before we get back into the evolutionary path, here's the difference.
 Oh yeah, no, I was actually remember Jimmy Carter. You
 
 [01:51:39] Art Bell:  
-Remember? Yeah, I did. Sure. You remember when we were having all our people kidnapped in Tehran? Oh yeah. We whined and cried, and we had a useless, horrendous operation trying to get them out. Very much. In the end, Ronald Reagan had to get in offices and say, "Look, release them, or we're going to kick you and your friends into next Sunday, and they got cut loose on election night. Remember that?
+Remember? Yeah, I did. Sure. You remember when we were having all our people kidnapped in Tehran? Oh yeah. We whined and cried, and we had a useless, horrendous operation trying to get them out. Very much. In the end, Ronald Reagan had to get in offices and say, "Look, release them, or we're going to kick you and your friends into next Sunday," and they got cut loose on election night. Remember that?
 
 [01:52:00] Charles Ostman:  
 Yeah, I certainly do.

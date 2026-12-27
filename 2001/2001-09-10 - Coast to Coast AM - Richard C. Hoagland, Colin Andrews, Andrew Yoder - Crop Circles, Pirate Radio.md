@@ -2493,7 +2493,7 @@ I loved when you came back, by the way.
 What about it, sir?
 
 [02:39:32] Caller 6:  
-Before you went on vacation, you did an experiment where you took that dolphin paperweight you got from SeaWorld and put it in front of you and told people, "Okay, look, I got this in front of me. I want you to tell me what it is.
+Before you went on vacation, you did an experiment where you took that dolphin paperweight you got from SeaWorld and put it in front of you and told people, "Okay, look, I got this in front of me. I want you to tell me what it is."
 
 [02:39:45] Art Bell:  
 That's right, and then people sent me drawings, and some of them hit it dead on. Yes, I remember.

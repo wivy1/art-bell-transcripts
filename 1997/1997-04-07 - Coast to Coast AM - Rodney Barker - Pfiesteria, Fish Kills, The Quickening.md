@@ -932,7 +932,7 @@ In other words, if we don't do something,
 Mm-hmm.
 
 [01:22:25] Art Bell:  
-The ocean is literally going to be poisoned. Is " poisoned a wrong word?
+The ocean is literally going to be poisoned. Is "poisoned" a wrong word?
 
 [01:22:31] Rodney Barker:  
 Well, no, it's not. No, it's not. I mean, there is a strong possibility that this kind of thing is going on elsewhere, and the organism just has not yet been identified.

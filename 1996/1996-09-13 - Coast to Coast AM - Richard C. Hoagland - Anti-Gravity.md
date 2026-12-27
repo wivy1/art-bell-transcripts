@@ -1067,7 +1067,7 @@ Richard, we are beginning to touch some nerves. There was an article written abo
 Well it is kind of like the Washington Post when we had our press conference in Washington. The guy there made it up, called me really interesting names in a reportorial piece. No, we are obviously getting close to interesting things here, and the key thing here is this is a democratizable, testable effect. If the audience is as smart as I think they are, there are people out there who are busily thinking of how to find Edmund Scientific's phone number when it gets to be dawn, by the way it is just becoming dawn here on the East Coast. We have gone through another night, Art.
 
 [02:25:12] Art Bell:  
-I can see the article now. I can almost write it Richard, after the one I sent you, the one we've got up on the Internet now. "Crackpot says anti-gravity is real. Talk show host promotes crackpot, it would go on and on. I can almost sit down and write it myself.
+I can see the article now. I can almost write it Richard, after the one I sent you, the one we've got up on the Internet now. "Crackpot says anti-gravity is real. Talk show host promotes crackpot," it would go on and on. I can almost sit down and write it myself.
 
 [02:25:33] Richard C. Hoagland:  
 Oh I hope they do. I really hope they do.

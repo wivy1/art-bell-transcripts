@@ -446,7 +446,7 @@ Well, let me gently but firmly sort of put in a corrective there, Art, from the 
 So they are punished for their failure.
 
 [00:49:28] Malachi Martin:  
-That's right. They're punished, and that's why in the Gospels, for instance, you have this the evil spirit saying to Jesus, "No, no, don't don't send us back to hell. Send us into these pigs. Do you remember the the swine of Gerasene?
+That's right. They're punished, and that's why in the Gospels, for instance, you have this the evil spirit saying to Jesus, "No, no, don't don't send us back to hell. Send us into these pigs." Do you remember the the swine of Gerasene?
 
 [00:49:41] Art Bell:  
 Yes.

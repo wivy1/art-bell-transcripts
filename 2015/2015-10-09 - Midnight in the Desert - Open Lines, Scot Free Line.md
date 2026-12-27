@@ -2294,7 +2294,7 @@ I thought, no, no, this can't be. No, no, Art, it was a huge UFO.
 Yeah. Well, I mean, you are one of millions. So many have seen them. What did it do? Did it just hover there or take off eventually?
 
 [02:01:24] Caller 28 (Randy):  
-It was a very windy night, and it was sort of bobbling, and I thought, "Okay, no, no way! I backed out. I had a hot car. I took off straight north, and I'm chasing after this thing.
+It was a very windy night, and it was sort of bobbling, and I thought, "Okay, no, no way!" I backed out. I had a hot car. I took off straight north, and I'm chasing after this thing.
 
 [02:01:36] Art Bell:  
 You wouldn't think a UFO would bobble in the wind.

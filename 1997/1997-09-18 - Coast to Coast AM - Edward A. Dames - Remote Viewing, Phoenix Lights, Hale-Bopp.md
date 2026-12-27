@@ -929,7 +929,13 @@ Yes.
 So that separated out what we were looking at in terms of the collective unconscious and that pattern of information that we were going after. The next use will be on the Korean Peninsula. It will be a weapon that is strapped on top of one of their missiles. I can't go into the name of the missile program. It's classified. And in my former life, I that was one of my jobs to look at that. It will be a missile-delivered atomic weapon, the North against the South. That's a very bad precedent. We don't have timelines yet. It's a bad precedent because it sets into action the keep-up-with-the-Joneses momentum by all the other lesser-developed countries who want who are have unemployed former Soviet scientists, weapons designers, who have sought warmer climes and other weapons programs. So I think you're going. Once this is used, once it's used once, it's going to speed up. It's going to speed up the momentum. Peninsula, northern Spain.
 
 [01:35:38] Art Bell:  
-Well, before we leave Korea, we all know they're starving to death in North Korea. They're pushed right to the edge, and a lot of people have been expecting something awful to happen. You said there will be use of one strapped to some sort of probably ballistic type missile.
+Well, before we leave Korea-
+
+[01:35:40] Edward A. Dames:  
+Mm-hmm.
+
+[01:35:41] Art Bell:  
+We all know they're starving to death in North Korea. They're pushed right to the edge, and a lot of people have been expecting something awful to happen. You said there will be use of one strapped to some sort of probably ballistic type missile.
 
 [01:35:55] Edward A. Dames:  
 There is a ballistic missile that the North Koreans have. I can't mention its name or anything about it, but that is that has been the one that has been designated for many years to carry North Korea's nuclear weapon.

@@ -452,7 +452,7 @@ And the implantable chip, yes.
 Yeah, that I found out that the three sixes they stand for a man, and what I found out is that which is his title while he's here on the planet.
 
 [00:38:11] Art Bell:  
-All right. Well, anyway, the bottom line is, sir, when they come to you and say, "All right, it's time for your chip. What are you going to say?
+All right. Well, anyway, the bottom line is, sir, when they come to you and say, "All right, it's time for your chip." What are you going to say?
 
 [00:38:18] Caller 10:  
 Well, the Assassins' chip is actually a religion.

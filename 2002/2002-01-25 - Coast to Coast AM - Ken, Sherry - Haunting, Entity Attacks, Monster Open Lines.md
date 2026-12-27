@@ -863,7 +863,7 @@ Try and calm ourselves down. My kids were at my folks' for the weekend, and so w
 She's in the basement.
 
 [00:49:26] Ken:  
-She's in the basement in that room with a shovel and a flashlight, going, "I'm going to get you.
+She's in the basement in that room with a shovel and a flashlight, going, "I'm going to get you."
 
 [00:49:31] Art Bell:  
 Oh my God!

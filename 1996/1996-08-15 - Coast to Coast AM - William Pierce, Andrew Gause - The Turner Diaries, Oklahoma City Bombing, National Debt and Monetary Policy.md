@@ -14,7 +14,7 @@ Morning.
 Good morning. Indeed, it is morning there after two o'clock in the morning. So it was nice of you to roust yourself out at this hour. Doctor, I guess I'd first like to know since we've got more time than 60 Minutes to do a piece. I'd like to know the metamorphosis involved in somebody who was a physicist in a hard science, becoming a fictional author of the kind of book that you wrote, The Turner Diaries. How do you get from there to there?
 
 [00:01:41] William Pierce:  
-Well, I was teaching physics back in the 1960s. There were two, you say, movements going on at that time, which affected the life on the university campus where I was teaching, as well as around the country. One of these movements was the anti-war movement. The other was the so-called civil rights movement. We had people running through the streets, chanting, "Ho, Ho, Ho Chi Minh! The Viet Cong's going to win. Some of Bill Clinton's buddies were in that crew.
+Well, I was teaching physics back in the 1960s. There were two, you say, movements going on at that time, which affected the life on the university campus where I was teaching, as well as around the country. One of these movements was the anti-war movement. The other was the so-called civil rights movement. We had people running through the streets, chanting, "Ho, Ho, Ho Chi Minh! The Viet Cong's going to win." Some of Bill Clinton's buddies were in that crew.
 
 [00:02:23] Art Bell:  
 I recall.

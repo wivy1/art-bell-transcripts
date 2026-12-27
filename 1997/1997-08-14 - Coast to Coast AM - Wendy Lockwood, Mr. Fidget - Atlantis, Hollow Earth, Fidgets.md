@@ -4359,7 +4359,7 @@ Oh, I can't blame you. I would have called in too, and I'm glad you did. And you
 Nor do we know that it was.
 
 [03:21:16] Mr. Fidget:  
-The other morning I had honors, and Art asked me right before he hung up, "What would I do if he didn't show up? Did you have any idea you were going to take the following night off, Art?
+The other morning I had honors, and Art asked me right before he hung up, "What would I do if he didn't show up?" Did you have any idea you were going to take the following night off, Art?
 
 [03:21:23] Art Bell:  
 No.
