@@ -869,7 +869,19 @@ At the end, you know, in the part that I wrote, according to Time Magazine, yes.
 Yeah. By the way, Richard, where was the rest of Cydonia? In other words, they showed they said Cydonia, and they showed the face, but you didn't see any of the rest of the monuments.
 
 [01:02:58] Richard C. Hoagland:  
-You didn't see the pyramid. You didn't see the tetrahedral form. Exactly. You didn't see any of the other city structures.
+You didn't see the pyramid.
+
+[01:02:59] Art Bell:  
+Yeah.
+
+[01:02:59] Richard C. Hoagland:  
+You didn't see the tetrahedral form.
+
+[01:03:01] Art Bell:  
+Exactly.
+
+[01:03:01] Richard C. Hoagland:  
+You didn't see any of the other city structures.
 
 [01:03:03] Art Bell:  
 But they specifically named a real place on Mars without duplicating it.
@@ -887,7 +899,19 @@ Remember when they're in the space in the mission modules headed toward Mars?
 Yes.
 
 [01:03:25] Richard C. Hoagland:  
-And they redirect this Saturn probe that, like Galileo, was supposed to make a swing by of Mars.
+And they redirect this Saturn probe that, like Galileo,
+
+[01:03:29] Art Bell:  
+I recall, yes.
+
+[01:03:29] Richard C. Hoagland:  
+was supposed to make a swing by
+
+[01:03:30] Art Bell:  
+Yes, yes, yes.
+
+[01:03:30] Richard C. Hoagland:  
+of Mars.
 
 [01:03:31] Art Bell:  
 Yes.
@@ -899,7 +923,7 @@ And you get these beautiful high color, you know, God that we have that kind of 
 Right.
 
 [01:03:39] Richard C. Hoagland:  
-If you noticed on the maps where the Mars base was, it was on the southern rim of Valles Marineris, the huge canyon that stretches a quarter of the way around Mars, which is a good thousand fifteen hundred miles from Cydonia. So I got to thinking, this is information confirmation that he was pushing everybody in another direction, even at NASA, and at the last minute pulled a switcheroo. That's in fact where the money went. He shot two films, Art, two pictures, and the one we see is the one that NASA would never have wanted us to see, unless there's a contingent in NASA that secretly helped him do it. And when you go see this film, that's what I mean when I say it's a it's an amazing film, not because of what's there, but because of what's in my book compared to what's there and what's not there.
+If you noticed on the maps where the Mars base was, it was on the southern rim of Valles Marineris, the huge canyon that stretches a quarter of the way around Mars, which is a good 1,000 to 1,500 miles from Cydonia. So I got to thinking, this is information confirmation that he was pushing everybody in another direction, even at NASA, and at the last minute pulled a switcheroo. That's in fact where the money went. He shot two films, Art, two pictures, and the one we see is the one that NASA would never have wanted us to see, unless there's a contingent in NASA that secretly helped him do it. And when you go see this film, that's what I mean when I say it's an amazing film, not because of what's there, but because of what's in my book compared to what's there and what's not there, as you so eloquently described.
 
 [01:04:36] Art Bell:  
 And your book, by the way, is doing extremely well now, and you can pick it up on `amazon.com` at a really cheap rate, folks 30% off. Richard, your book is

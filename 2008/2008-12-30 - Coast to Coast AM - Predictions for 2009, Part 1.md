@@ -391,13 +391,13 @@ All right, I appreciate your prediction. I guess I would have said socialist, bu
 Hello. I predict that I in Palmdale saw some rings at a facility, and I predict maybe they are for teleportation or something.
 
 [00:33:56] Art Bell:  
-No, no, no, no, no.
+No, no, no, no, no. What?
 
 [00:33:58] Caller 9:  
-And also, I wanted to say.
+And also, I wanted to say my Filipina-
 
 [00:33:59] Art Bell:  
-No, no, no, no. Slow up! You're going to have to clear that up. You saw some rings in Palmdale.
+No, no, no, no. Whoa, whoa, whoa. Slow up! You're going to have to clear that up. You saw some rings in Palmdale.
 
 [00:34:05] Caller 9:  
 I got pictures of it too, and I can say.
@@ -406,7 +406,7 @@ I got pictures of it too, and I can say.
 What kind of ring? What kind of rings?
 
 [00:34:08] Caller 9:  
-They're roughly hundred three, three hundred feet across. I they were. I went. I got it behind this fence. They were about a half mile away, so I predict they're about 300 feet across. It could be for teleportation. It's really funny. They chased me away.
+They're roughly 100- 300 feet across. They were- I went- I got it behind this fence. They were about a half mile away, so I predict they're about 300 feet across. It could be for teleportation. It's really funny. They chased me away.
 
 [00:34:32] Art Bell:  
 The rings chased you away?
