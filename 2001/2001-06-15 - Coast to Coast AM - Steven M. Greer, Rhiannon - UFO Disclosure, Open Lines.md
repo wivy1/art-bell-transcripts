@@ -2312,7 +2312,13 @@ They said I was trying to. I couldn't pick up your show here in town. Matter of 
 Who said that? Not KGA in Spokane.
 
 [02:54:13] Caller 23 (John):  
-KXLY. KXLY. Yeah, and the guy there said he knew you.
+KXLY.
+
+[02:54:15] Art Bell:  
+KXLY.
+
+[02:54:17] Caller 23 (John):  
+Yeah, and the guy there said he knew you.
 
 [02:54:18] Art Bell:  
 What?
@@ -3125,10 +3131,22 @@ Yes, it does. But we are indeed in the air everywhere, and if you've got a radio
 Well, I've counted 22 stations on the dial where I get you.
 
 [03:29:38] Art Bell:  
-Ah ha! You are popular. You know, hey, somebody else out there do that too. We'll have a contest. See who can hear the most stations. You're all bound to an absolute honest response. How's that?
+Ah ha!
+
+[03:29:39] Caller 36 (William):  
+You are popular.
+
+[03:29:41] Art Bell:  
+You know, hey, somebody else out there do that too. We'll have a contest. See who can hear the most stations. You're all bound to an absolute honest response. How's that?
 
 [03:29:52] Caller 36 (William):  
-Well, that's my honest response so far. It sounds like a good idea. How many again? Twenty-two.
+Well, that's my honest response so far. It sounds like a good idea.
+
+[03:29:56] Art Bell:  
+How many again?
+
+[03:29:57] Caller 36 (William):  
+Twenty-two.
 
 [03:29:58] Art Bell:  
 Twenty-two. All right, you now have the record.

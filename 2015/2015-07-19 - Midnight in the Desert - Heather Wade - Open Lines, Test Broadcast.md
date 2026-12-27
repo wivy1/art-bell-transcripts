@@ -1909,7 +1909,13 @@ The last I heard, he made a couch disappear from the warehouse he was building t
 Oh, you know I hadn't heard that. Seriously?
 
 [02:05:01] Heather Wade:  
-Yes, he made an entire couch disappear, and there were other people in the room that saw that the couch was no longer there.
+Yes, he made
+
+[02:05:02] Art Bell:  
+Where-
+
+[02:05:02] Heather Wade:  
+An entire couch disappear, and there were other people in the room that saw that the couch was no longer there.
 
 [02:05:09] Art Bell:  
 Can I ask? Well, I guess I can. Redacted. Where'd this information come from?
