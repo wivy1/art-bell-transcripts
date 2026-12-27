@@ -427,19 +427,43 @@ Oh, what do you what do you presently get?
 $5.
 
 [00:24:29] Art Bell (recording):  
-So you don't want much then. You want a ten times boost in your allowance. Yeah. But what would you be willing to do for that?
+So you don't want much then. You want a ten times boost in your allowance.
+
+[00:24:33] Caller 1 (recording):  
+Yeah.
+
+[00:24:35] Art Bell (recording):  
+But what would you be willing to do for that?
 
 [00:24:36] Caller 1 (recording):  
-Do laundry. Do the dishes. Clean the living room. My brothers and sisters' bedroom.
+Do laundry. Do the dishes.
+
+[00:24:38] Art Bell (recording):  
+Uh-huh.
+
+[00:24:39] Caller 1 (recording):  
+Clean the living room. My brothers and sisters' bedroom.
 
 [00:24:42] Art Bell (recording):  
-That's pretty heavy. Yeah. Tell your parents, Art said ten times. Okay. All right.
+That's pretty heavy.
 
-[00:24:48] Caller 1 (recording):  
-Thank you.
+[00:24:43] Caller 1 (recording):  
+Yeah.
+
+[00:24:44] Art Bell (recording):  
+Tell your parents, Art said ten times.
+
+[00:24:47] Caller 1 (recording):  
+Okay.
 
 [00:24:48] Art Bell (recording):  
-Okay. See you later. I would look for lightning to strike before you get it, but you can ask.
+All right?
+
+[00:24:48] Caller 1 (recording):  
+Thank you. Bye.
+
+[00:24:49] Art Bell (recording):  
+See you later. I would look for lightning to strike before you get it, but you can ask.
 
 [00:25:00] Art Bell (recording):  
 West of the Rockies, you're on the air. Are you going to speak?
@@ -487,16 +511,13 @@ Well, of course it's for real. Why would I want to lie about something like this
 Because you're satanic.
 
 [00:25:47] Caller 2 (Deborah) (recording):  
-That's right.
+That's right. Hello!
 
-[00:25:48] Art Bell (recording):  
-Hello. The satanic feminist. You know, there's a lot of people say, "Well, they're all satanic."
+[00:25:51] Art Bell (recording):  
+The satanic feminist. You know, there's a lot of people say, "Well, they're all satanic."
 
 [00:26:00] Unknown Speaker 1 (recording):  
-Coast to Coast AM with Art Bell.
-
-[00:26:03] Unknown Speaker 1 (recording):  
-Anyone for a dentist?
+Coast to Coast AM with Art Bell. Anyone for a dentist?
 
 [00:26:04] Art Bell (recording):  
 East of the Rockies, you're on the air.
@@ -508,7 +529,7 @@ Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and
 Oh.
 
 [00:26:13] Caller 3 (recording):  
-And there are many, crowns with a little Art Bell twist on them.
+And there are many, many crowns with a little Art Bell twist on them.
 
 [00:26:19] Art Bell (recording):  
 Are you are you serious?
@@ -517,13 +538,13 @@ Are you are you serious?
 Yeah, I I weave little A's and B's into the anatomy.
 
 [00:26:26] Art Bell (recording):  
-So there are people walking around with my initials in their in their anatomy and their crown and bridge.
+So there are people walking around with my initials in their-
 
-[00:26:32] Caller 3 (recording):  
-Yeah.
+[00:26:30] Caller 3 (recording):  
+In their anatomy and their crown and bridge, yeah.
 
 [00:26:32] Art Bell (recording):  
-How many how many of these things do you?
+How many, how many of these things do you-
 
 [00:26:35] Caller 3 (recording):  
 Oh, I've done thousands.
@@ -3280,46 +3301,74 @@ Music therapy. Yeah. Sorry, Art. You're right. You got me.
 [03:23:05] Art Bell:  
 Yeah, I watched him use it himself for hours on end. It was everybody out. I'm going to go to work on myself, and he did. He went to work on himself. came out the other side somehow. All right, listen. When we get back, somebody is asking about suicide, so we'll ask.
 
-[03:25:00] Art Bell:  
-Coast to Coast AM with Art Bell asks you, How secure are you?
+[03:25:00] Unknown Speaker 4 (recording):  
+Coast to Coast AM with Art Bell asks you, "How secure are you?"
 
-[03:25:04] Caller 21:  
+[03:25:04] Caller 21 (recording):  
 I'm a security officer.
 
-[03:25:06] Art Bell:  
+[03:25:06] Art Bell (recording):  
 Yeah.
 
-[03:25:06] Caller 21:  
+[03:25:06] Caller 21 (recording):  
 And I got some really weird things going on here.
 
-[03:25:10] Art Bell:  
+[03:25:10] Art Bell (recording):  
 Like what?
 
-[03:25:11] Caller 21:  
+[03:25:11] Caller 21 (recording):  
 I'll walk by and I'll check a room and everything's in place. And I'll come back five minutes later. There'll be chairs stacked on top of tables.
 
-[03:25:19] Art Bell:  
+[03:25:19] Art Bell (recording):  
 Nah.
 
-[03:25:19] Caller 21:  
+[03:25:19] Caller 21 (recording):  
 Yeah.
 
-[03:25:20] Art Bell:  
-I'll tell you. I watch a lot of movies. And in a lot of movies, security guards, they're the first They're eaten. They're mauled. They're torn into pieces. I mean, they're disposable.
+[03:25:20] Art Bell (recording):  
+I'll tell you. I watch a lot of movies. And in a lot of movies, security guards, they're the first victims.
 
-[03:25:36] Caller 21:  
-You're supposed to be giving me some good body here.
+[03:25:30] Caller 21 (recording):  
+Oh.
 
-[03:25:39] Art Bell:  
-Well, I'm supposed to try to scare me. Well, I mean, you've seen the movies.
+[03:25:30] Art Bell (recording):  
+They're eaten. They're mauled. They're torn into pieces. I mean, they're disposable.
 
-[03:25:42] Caller 21:  
+[03:25:36] Caller 21 (recording):  
+Well, you're supposed to be giving me some good advice here.
+
+[03:25:39] Art Bell (recording):  
+Well, I'm-
+
+[03:25:39] Caller 21 (recording):  
+Not supposed to try to scare me.
+
+[03:25:40] Art Bell (recording):  
+Well, I mean, you've seen the movies.
+
+[03:25:42] Caller 21 (recording):  
 I've got a witness. I'm not just imagining this stuff.
 
-[03:25:44] Art Bell:  
-Most movies I've seen, they wouldn't be able to tell his parts from yours. In some movies, all they find is a badge.
+[03:25:44] Art Bell (recording):  
+Most movies I've seen, they wouldn't be able to tell his parts from yours.
 
-I know. I'm just messing with you, sir. I'm just messing with you.
+[03:25:47] Caller 21 (recording):  
+Hmm.
+
+[03:25:49] Art Bell (recording):  
+In some movies, all they find is a badge.
+
+[03:25:52] Caller 21 (recording):  
+I mean, um-
+
+[03:25:54] Art Bell (recording):  
+I'm just messing with you, sir.
+
+[03:25:54] Caller 21 (recording):  
+If you were me-
+
+[03:25:56] Art Bell (recording):  
+I'm just messing with you.
 
 [03:27:00] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.

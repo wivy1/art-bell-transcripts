@@ -189,8 +189,11 @@ That's right. Hello!
 [00:25:51] Art Bell (recording):  
 The satanic feminist. You know, there's a lot of people say it. Well, they're all satanic.
 
-[00:25:59] Art Bell (recording):  
-Coast to Coast AM with Art Bell. Anyone for a dentist? East of the Rockies, you're on the air.
+[00:25:59] Unknown Speaker 1 (recording):  
+Coast to Coast AM with Art Bell. Anyone for a dentist?
+
+[00:26:03] Art Bell (recording):  
+East of the Rockies, you're on the air.
 
 [00:26:04] Caller 4 (recording):  
 Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory.
@@ -460,11 +463,14 @@ And you believe that you willed it?
 [00:42:43] Caller 7 (Mary):  
 I believe I willed it because each time I would, in my mind, say I, I don't want him to see me.
 
-[00:42:51] Unknown Speaker 1:  
-God,
-
 [00:42:52] Art Bell:  
-That's weird. And it may be that and how old were you at the time? Do you recall?
+God, that's weird.
+
+[00:42:54] Caller 7 (Mary):  
+And he wouldn't see me.
+
+[00:42:55] Art Bell:  
+And it may be, it may be that- How old were you at the time? Do you recall?
 
 [00:42:58] Caller 7 (Mary):  
 Probably about three or four.
@@ -712,11 +718,11 @@ Okay. Okay. Hold tight. A voice is yet. I'm Art Bell from the High Desert. This 
 [00:51:51] Art Bell (recording):  
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
-[00:52:47] Unknown Speaker 2 (recording):  
-Coast to Coast AM with Art Bell.
+[00:52:47] Unknown Speaker 1 (recording):  
+Coast to Coast AM with Art Bell. Anyone for a dentist?
 
-[00:52:49] Art Bell (recording):  
-Anyone for a dentist? East of the Rockies, you're on the air.
+[00:52:51] Art Bell (recording):  
+East of the Rockies, you're on the air.
 
 [00:52:52] Caller 4 (recording):  
 Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory.
@@ -814,8 +820,8 @@ Ah, thank you.
 [01:06:30] Caller 8 (Kelly):  
 Okay. Well, actually, it was more like my subconscious kind of, you know, it wasn't actually a voice, like an audible voice. Just something inside of me said, "Are you sure you want to see this?"
 
-[01:06:41] Unknown Speaker 3:  
-Huh.
+[01:06:41] Art Bell:  
+Uh-huh.
 
 [01:06:42] Caller 8 (Kelly):  
 And immediately after I heard that, I thought I'm not sure, and as soon as I thought that, the candle blew out.
@@ -1255,7 +1261,7 @@ On the international line, you're on the air. Where are you, please?
 [01:24:14] Caller 15 (George) (recording):  
 Oslo, Norway.
 
-[01:24:15] Unknown Speaker 4 (recording):  
+[01:24:15] Unknown Speaker 3 (recording):  
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 
 [01:25:26] Caller 16 (Kayla) (recording):  
@@ -1332,7 +1338,7 @@ No, no anchovies.
 [01:26:46] Caller 18 (recording):  
 I can't stand anchovies.
 
-[01:26:46] Unknown Speaker 5 (recording):  
+[01:26:46] Unknown Speaker 4 (recording):  
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
 [01:26:52] Art Bell (recording):  
@@ -1614,13 +1620,10 @@ So you got to be real careful.
 [01:46:18] Art Bell:  
 Well, weren't you a little concerned headed for the door of Circuit City with a DVD?
 
-[01:46:21] Unknown Speaker 6:  
-Oh,
-
 [01:46:21] Caller 21:  
-Yeah, it gets real risky. That's why.
+Oh yeah, it gets real risky. That's why.
 
-[01:46:24] Unknown Speaker 7:  
+[01:46:24] Art Bell:  
 Ha!
 
 [01:46:25] Caller 21:  
@@ -1811,7 +1814,7 @@ All right, good. It's a good place to hang everybody up. Anyway, I remember hear
 [01:51:50] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12, the number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[01:52:50] Unknown Speaker 8 (recording):  
+[01:52:50] Unknown Speaker 5 (recording):  
 No matter what time you catch Coast to Coast AM with Art Bell, it's always midnight in the desert.
 
 [01:52:54] Art Bell (recording):  
@@ -2427,8 +2430,11 @@ That's right. Hello!
 [02:25:51] Art Bell (recording):  
 The satanic feminist. You know, there's a lot of people say, "Well, they're all satanic."
 
-[02:25:59] Art Bell (recording):  
-Coast to Coast AM with Art Bell. Anyone for a dentist? East of the Rockies, you're on the air.
+[02:25:59] Unknown Speaker 1 (recording):  
+Coast to Coast AM with Art Bell. Anyone for a dentist?
+
+[02:26:03] Art Bell (recording):  
+East of the Rockies, you're on the air.
 
 [02:26:05] Caller 4 (recording):  
 Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory.
@@ -3343,22 +3349,31 @@ Mark. Mark, what I'd like you to do as we head into the break here is hang on th
 Sure.
 
 [03:22:39] Art Bell:  
-Okay, Mark, hold tight. All right, and that's exactly what we're going to do. Well, down to 10,000 feet below the surface, but at about a mile and a half, Mark and two others found what to me sounds very much like an alien craft. And so I think the next logical step, having heard what we all just did, is to get a number and get hold of one or both of the other parties and proceed. What do you think? Coast to Coast AM with Art Bell, where the minds of millions meet.
+Okay, Mark, hold tight. All right, and that's exactly what we're going to do. Well, down to 10,000 feet below the surface, but at about a mile and a half, Mark and two others found what to me sounds very much like an alien craft. And so I think the next logical step, having heard what we all just did, is to get a number and get hold of one or both of the other parties and proceed. What do you think?
 
-[03:24:02] Unknown Speaker 9 (recording):  
+[03:23:58] Unknown Speaker 6 (recording):  
+Coast to Coast AM with Art Bell, where the minds of millions meet.
+
+[03:24:02] Unknown Speaker 7 (recording):  
 Do you ever consider taking one of your own spoons and putting it up in front of the webcam?
 
 [03:24:07] Art Bell (recording):  
 Yes.
 
-[03:24:07] Unknown Speaker 9 (recording):  
+[03:24:07] Unknown Speaker 7 (recording):  
 And then you, at a certain time, having everybody watching that moment, concentrate and try to bend it.
 
 [03:24:11] Art Bell (recording):  
 I am now holding my spoon up to the webcam, and I want millions of you out there right now to concentrate on bending the spoon.
 
 [03:24:23] Art Bell (recording):  
-I want some action. Now that's really something. You know, it's not bent in on itself, but it's straightened a little bit. What the hell happened to this spoon? I'm telling you right now. I expected. That is not what I This is, I don't know. This is kind of freaky. Coast to Coast AM with Art Bell. If it's important to you, it's important to him. You must really like enclosed spaces.
+I want some action. Now that's really something. You know, it's not bent in on itself, but it's straightened a little bit. What the hell happened to this spoon? I'm telling you right now. I expected. That is not what I This is, I don't know. This is kind of freaky.
+
+[03:24:56] Unknown Speaker 6 (recording):  
+Coast to Coast AM with Art Bell. If it's important to you, it's important to him.
+
+[03:25:01] Art Bell (recording):  
+You must really like enclosed spaces.
 
 [03:25:03] Caller 32 (recording):  
 Well, some. I was thinking if you could build your own coffin and get used to it.
@@ -3391,34 +3406,37 @@ Yeah, but see, I want sound in there.
 Coffins are generally quiet.
 
 [03:25:25] Caller 32 (recording):  
-Well, that doesn't go together, so I decided to be cremated
-
-[03:25:29] Caller 32 (recording):  
-Instead
-
-[03:25:30] Caller 32 (recording):  
-Too quiet.
+Well, but that doesn't go together, so I decided to be cremated instead, because it's too quiet.
 
 [03:25:31] Art Bell (recording):  
 Well, there's a kind of sound with cremation too.
 
 [03:25:33] Caller 32 (recording):  
-You mean like the sizzle? Like the crying?
+You mean like the sizzle? Like the frying?
 
-[03:25:34] Art Bell (recording):  
-Like listen. Yeah,
+[03:25:35] Art Bell (recording):  
+Like, listen.
 
-[03:25:36] Caller 32 (recording):  
-I don't know if I like that sound.
+[03:25:40] Caller 32 (recording):  
+Yep. I don't know if I like that sound.
 
 [03:25:43] Art Bell (recording):  
-Well, well, you'll find out. I guess it'll
+Well-
 
-[03:25:47] Caller 32 (recording):  
-It'll last. Look, you know how they cook you for several hours, and I get used to it and like it.
+[03:25:43] Caller 32 (recording):  
+Oh.
 
-[03:25:56] Art Bell (recording):  
-Coast to Coast AM with Art Bell. You never know who will drop by. And right now, I think he's in Atlantic City, New Jersey. And he's Willie Nelson. And Willie, welcome to the program.
+[03:25:44] Art Bell (recording):  
+Well, you'll find out.
+
+[03:25:46] Caller 32 (recording):  
+I guess it'll, it'll last. Well, you know how they cook you for several hours. I might get used to it and like it.
+
+[03:25:56] Unknown Speaker 6 (recording):  
+Coast to Coast AM with Art Bell. You never know who will drop by.
+
+[03:26:01] Art Bell (recording):  
+And right now, I think he's in Atlantic City, New Jersey. And he's Willie Nelson. And Willie, welcome to the program.
 
 [03:26:07] Willie Nelson (recording):  
 Thanks, Art. How you doing?
