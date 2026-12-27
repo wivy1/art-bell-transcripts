@@ -175,7 +175,7 @@ Yes.
 And they've named a highway. I've forgotten the number.
 
 [00:30:08] Art Bell:  
-The extraterrestrial highway.
+The Extraterrestrial Highway.
 
 [00:30:10] Caller 3:  
 Yes, isn't that interesting?

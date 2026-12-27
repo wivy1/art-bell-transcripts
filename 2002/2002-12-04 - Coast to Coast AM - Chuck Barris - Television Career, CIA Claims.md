@@ -167,7 +167,7 @@ We got further, sir.
 You got? Did you get near S-4?
 
 [00:08:45] Caller 1 (Paulette):  
-I don't. I saw signs with that. I saw they're going to shoot you if you go any further. I remember seeing the black mailbox that you turned at.
+I don't. I saw signs with that. I saw they're going to shoot you if you go any further. I remember seeing the Black Mailbox that you turned at.
 
 [00:08:51] Art Bell:  
 Oh yes.

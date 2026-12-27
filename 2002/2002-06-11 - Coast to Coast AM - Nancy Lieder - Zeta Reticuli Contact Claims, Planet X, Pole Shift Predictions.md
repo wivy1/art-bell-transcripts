@@ -194,7 +194,7 @@ It was covering everything. Basically, they told people with respiratory problem
 Are the prevailing winds taking the smoke over Denver or?
 
 [00:29:58] Caller 3 (Chuck):  
-They were Sunday night. Changed a bit today. It actually died down quite a bit. There's a haze that goes all the way up and down the front range right now, that is prevalent everywhere from Colorado Springs up north past Denver and probably into Boulder.
+They were Sunday night. Changed a bit today. It actually died down quite a bit. There's a haze that goes all the way up and down the Front Range right now, that is prevalent everywhere from Colorado Springs up north past Denver and probably into Boulder.
 
 [00:30:13] Art Bell:  
 Wow.

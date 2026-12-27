@@ -968,7 +968,7 @@ Oh, very, very deeply. I mean, I've spent time in Phoenix. I've seen the Phoenix
 Do you have any idea why it's a hot spot?
 
 [01:57:51] David B. Sereda:  
-I think that they pick certain areas where you know why. Here's why. I mean, go go back to I go back to my sighting in Berkeley in 1968. Lawrence Berkeley National Lab is right there on the hill, looking right. I mean, clear view of these things. Lockheed Martin is right there underneath the Phoenix lights, right there. Why you know Roswell is close enough to you know Los Alamos and also to where the Trinity site was. But
+I think that they pick certain areas where you know why. Here's why. I mean, go go back to I go back to my sighting in Berkeley in 1968. Lawrence Berkeley National Lab is right there on the hill, looking right. I mean, clear view of these things. Lockheed Martin is right there underneath the Phoenix lights, right there. Why you know Roswell is close enough to you know Los Alamos and also to where the Trinity Site was. But
 
 [01:58:24] Art Bell:  
 But all of that indicates government involvement.

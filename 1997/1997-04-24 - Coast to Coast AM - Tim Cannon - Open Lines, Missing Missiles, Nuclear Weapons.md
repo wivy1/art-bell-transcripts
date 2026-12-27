@@ -362,7 +362,7 @@ That goes north of Las Vegas, up by the test site.
 Up by the test site.
 
 [00:26:23] Art Bell:  
-The extraterrestrial highway, yes.
+The Extraterrestrial Highway, yes.
 
 [00:26:25] Caller 6 (Kelly):  
 Okay, because I've asked around and no one has ever heard of it.

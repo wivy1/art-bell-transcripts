@@ -155,7 +155,7 @@ At Nellis AFB in Nevada.
 Yes. But we went out to Groom Lake area and the two areas they had out there. They showed it to us, but only to us and not to the CIA people from the Far East or from Central America. They didn't go out there; it was only the five of us. We landed at Area 51 at the main landing strip. Then we got into a van-type of small minibus. After that, we didn't stop to get into any other buildings there. They took us down about 10 miles away, something of that nature, and stopped at the first special area. And they took us into the area there, and they had U-2s and also the SR-71 Blackbirds. I believe they were flying them at that time. We were there a short period of time, and then we got back on the bus and went about another eight miles to the third and final area where they had highly classified material. We stopped there and went into an office area first, and then a colonel there met us and took us on a tour. He took us first of all down a walkway into a hangar area that had been carved out. It might have been a natural cave to start out with, but at least it was carved out of the mountainside area. It was not extremely large.
 
 [00:14:41] Linda Moulton Howe:  
-Was this the Papoose mountain range?
+Was this the Papoose Mountain Range?
 
 [00:14:44] Kewper:  
 I wouldn't really know. I don't think I ever questioned what the mountains were.

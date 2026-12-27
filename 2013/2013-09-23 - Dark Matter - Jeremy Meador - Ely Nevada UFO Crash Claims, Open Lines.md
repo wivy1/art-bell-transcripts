@@ -398,7 +398,7 @@ All right. Well, here's I'll give you a generalization of the story, then we'll 
 Wow.
 
 [00:48:54] Jeremy Meador:  
-It was struggling to stay in the air. This was reported as an orange fireball with leaving a blue gaseous-looking cloud of smoke behind. And this object was originally reported in Idaho. I guess it flew over to Utah and then it went back towards Nevada. And Elly, Nevada is kind of in the northern part of the state, towards the top right corner.
+It was struggling to stay in the air. This was reported as an orange fireball with leaving a blue gaseous-looking cloud of smoke behind. And this object was originally reported in Idaho. I guess it flew over to Utah and then it went back towards Nevada. And Ely, Nevada is kind of in the northern part of the state, towards the top right corner.
 
 [00:49:19] Art Bell:  
 Right.
