@@ -929,7 +929,7 @@ And you believe that its passage is connected with the sun disturbances that you
 That's my best guess because they're so close together. I don't see how. I mean, I'm postulating, Art, but they're so close together that they're concomitant. They're co they're coincidental. It looks like one is triggering the other, electromagnetic.
 
 [01:32:08] Art Bell:  
-Would we not be aware of something the size of a planet on a trajectory that would bring it close to Earth, far, far ahead of time. I mean, how much warning there would we have? Do you suppose?
+Would we not be aware of something the size of a planet on a trajectory that would bring it close to Earth, far, far ahead of time? I mean, how much warning there would we have? Do you suppose?
 
 [01:32:19] Edward A. Dames:  
 Probably three months.

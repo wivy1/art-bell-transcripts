@@ -1477,7 +1477,7 @@ And you don't remember a thing that happened to you in between.
 No.
 
 [02:34:25] Art Bell:  
-Have you ever considered going to somebody like Dr. Jacobs and being regressed with hypnosis to really find out. Do you want to know what happened to you?
+Have you ever considered going to somebody like Dr. Jacobs and being regressed with hypnosis to really find out? Do you want to know what happened to you?
 
 [02:34:33] Caller 1 (Peggy):  
 Yeah, I have thought about that, but I'm not anywhere near a place where I can do that. You know, and it's you know one of the things in my mind. But I do have a memory of something that happened. I'm sure it was aboard an alien craft. In this particular instance, I woke up in a place that looked like my bedroom. Apparently, they had tried to recreate my bedroom in my apartment.

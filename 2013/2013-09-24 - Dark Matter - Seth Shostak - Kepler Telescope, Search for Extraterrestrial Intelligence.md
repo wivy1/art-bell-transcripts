@@ -110,7 +110,7 @@ Okay, let me try this one. Since we're discovering so many planets that are Eart
 That's correct.
 
 [00:26:10] Art Bell:  
-Does it at all discourage you to begin to know that these planets are out there, and they're just like, well, not just like, but Earth-like, and yet we don't have a signal yet. I mean, the one is very exciting, and the other is, but we don't have a, you know, no signal yet.
+Does it at all discourage you to begin to know that these planets are out there, and they're just like, well, not just like, but Earth-like, and yet we don't have a signal yet? I mean, the one is very exciting, and the other is, but we don't have a, you know, no signal yet.
 
 [00:26:32] Seth Shostak:  
 Yeah, well, that's true. On the other hand, how many of those planets that we found, and you know, the number is well, there's something like 900 that have been found that are for sure that they're there. But there are several thousand. Yeah, it's 900. Well, 900 is a big number. I mean, consider in 1994 there were zero. So today there are 900. But there are thousands more that have been found by the Kepler space telescope, Kepler, that are suspected of being planets. Not all of them will turn out to be planets, but probably 90% of them will. And so there are a few more thousand planets, but how many of them have we looked at carefully for a signal? And the answer to that is not too many, not too many, a few hundred. So, you know, I'm not discouraged by that. I still think the numbers are too small to allow me to get discouraged.

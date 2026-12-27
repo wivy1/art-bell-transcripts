@@ -212,7 +212,7 @@ All right, so there were all kinds of things out there in this whiskey one and f
 I can't give you the exact dimension, but it's huge. It's huge. It's huge, and CEC goes all the way down to Virginia Beach, Virginia, so and all the way up to Long Island.
 
 [00:20:48] Art Bell:  
-All right. Is there any indication that the U.S. military had any sort of oh, I don't know, target vehicles that it was going to fly over the area for a test. In other words, was anything like that scheduled, or could you find out?
+All right. Is there any indication that the U.S. military had any sort of oh, I don't know, target vehicles that it was going to fly over the area for a test? In other words, was anything like that scheduled, or could you find out?
 
 [00:21:05] Jim Sanders:  
 Yes.

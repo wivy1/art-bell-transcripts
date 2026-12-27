@@ -1954,7 +1954,7 @@ Right.
 That means it's a big ball.
 
 [01:58:23] Caller 8 (Joshua):  
-Right. Has anybody ever, you know, offered to fund a flat Earth conference, maybe in the lounge area of a 747 while it flew around the world. Let them actually see it.
+Right. Has anybody ever, you know, offered to fund a flat Earth conference, maybe in the lounge area of a 747 while it flew around the world? Let them actually see it.
 
 [01:58:36] Art Bell:  
 I don't think so, but it's not a half bad idea.

@@ -2765,7 +2765,7 @@ Hello, Art Bell.
 Yes.
 
 [02:35:46] Caller 34:  
-Hello, Ray, miss, hi. Has anybody asked you about Mr. Stan Friedman who's a very dogged investigator on this case, but doesn't seem to have any knowledge of these films.
+Hello, Ray, miss, hi. Has anybody asked you about Mr. Stan Friedman who's a very dogged investigator on this case, but doesn't seem to have any knowledge of these films?
 
 [02:36:00] Art Bell:  
 All right, it is a good question. Where are you, please?

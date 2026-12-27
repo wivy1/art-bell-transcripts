@@ -869,7 +869,7 @@ Uh-huh.
 And in fact, that's the key to a lot of the work that we do. We either acclimatize to higher elevations, we acclimatize to colder temperatures, to very dry conditions.
 
 [01:18:42] Art Bell:  
-Why would Everest, for example, be good. Why would taking an ice core from Everest be the place to do it versus anywhere else? I mean, what advantage is there to looking at these high altitudes?
+Why would Everest, for example, be good? Why would taking an ice core from Everest be the place to do it versus anywhere else? I mean, what advantage is there to looking at these high altitudes?
 
 [01:18:56] Paul Mayewski:  
 Once you get outside of the polar regions, places like Antarctica and Greenland, we have to go to higher and higher elevations to find glaciers in which the ice core records that we're trying to get are well preserved. The temperatures have to be low, so you have to go to high elevation sites.
