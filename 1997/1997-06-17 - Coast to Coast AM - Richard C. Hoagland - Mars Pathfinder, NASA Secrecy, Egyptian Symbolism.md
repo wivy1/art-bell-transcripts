@@ -386,7 +386,7 @@ And the only thing that's changed is in 45 minutes later, all hell breaks loose 
 Da da da da da.
 
 [00:35:14] Richard C. Hoagland:  
-Nineteen point five.
+19.5.
 
 [00:35:16] Art Bell:  
 Of course. What else? But Richard, there is no way that somebody viewing this tape-we've got to draw word pictures for people. There's no way anybody viewing this tape cannot come away with an understanding that the camera person, or wherever, whoever was in control, was obviously, absolutely himself fascinated with, or even directed to capture these objects on videotape. And the city was without question. I mean, the guy went down and stayed on that city until the event occurred. So we've got something significant. When might the public see this? How far away? Well,

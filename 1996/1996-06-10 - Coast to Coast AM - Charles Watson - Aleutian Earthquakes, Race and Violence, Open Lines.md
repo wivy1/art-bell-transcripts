@@ -3059,10 +3059,10 @@ Okay. About that guy that wants to be in an earthquake.
 Yes.
 
 [02:47:19] Caller 36 (Raphael):  
-I was in a seven, in an eight point six.
+I was in a seven, in an 8.6.
 
 [02:47:22] Art Bell:  
-Eight point six. Where?
+8.6. Where?
 
 [02:47:23] Caller 36 (Raphael):  
 Largest ever recorded in history of man. Concepción, Chile, 1962. And it's not fun.

@@ -741,10 +741,10 @@ Well, remember the statement that I sent you last year, and I'll say it again: t
 Now let's get this straight, all right? There will be no earthquakes larger than the Northridge earthquake.
 
 [00:48:54] Bruce Goldberg:  
-Well, we'll round it off and say seven point zero, okay?
+Well, we'll round it off and say 7.0, okay?
 
 [00:48:56] Art Bell:  
-Seven point. No earthquakes greater than seven point zero.
+Seven point. No earthquakes greater than 7.0.
 
 [00:49:00] Bruce Goldberg:  
 Right.

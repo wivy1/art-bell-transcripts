@@ -3214,7 +3214,7 @@ What is that? Well, a friend of mine, an old timer, has already perfected it, an
 Well, I think I've read that that has been achieved. What do you know about that, Wayne? Superconductivity. What is the state of the art?
 
 [02:24:58] Wayne Green:  
-Well, you know, I've tried to keep up on that, but I not to become an expert on it. But as I understand it, they have brought the temperature up of superconductivity, but certainly not room temperature. It's been brought up to you know in the minus what two hundred and fifty or something like that degrees.
+Well, you know, I've tried to keep up on that, but I not to become an expert on it. But as I understand it, they have brought the temperature up of superconductivity, but certainly not room temperature. It's been brought up to you know in the minus what 250 or something like that degrees.
 
 [02:25:19] Art Bell:  
 Yes.

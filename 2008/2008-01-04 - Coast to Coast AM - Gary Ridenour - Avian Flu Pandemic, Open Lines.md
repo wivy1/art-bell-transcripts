@@ -1739,7 +1739,7 @@ Hello, how you guys doing?
 Okay.
 
 [02:23:06] Caller 25 (Brian):  
-I just wanted to ask real quick. We're talking about viruses here, and the doc had mentioned earlier about AIDS and how it's only transmitted at high temperatures. That being like ninety eight point six, and I'm just
+I just wanted to ask real quick. We're talking about viruses here, and the doc had mentioned earlier about AIDS and how it's only transmitted at high temperatures. That being like 98.6, and I'm just
 
 [02:23:17] Art Bell:  
 No. I think that was bird. Bird.

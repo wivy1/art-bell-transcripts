@@ -1278,7 +1278,7 @@ Hemp. Yeah, hemp. I know.
 Okay,
 
 [01:26:09] Art Bell:  
-I know. This is another case of idiots. I don't want to sound like Donald Trump, but idiots running the country. I can't think of anything particularly negative about marijuana, even in the getting high part. You get high, you get no headache from being high. When it goes away, it doesn't leave you with a hangover. It just fades away. People driving on marijuana. Not that anybody would recommend that, but they're liable to be the ones doing 45 miles an hour, not a hundred and twenty.
+I know. This is another case of idiots. I don't want to sound like Donald Trump, but idiots running the country. I can't think of anything particularly negative about marijuana, even in the getting high part. You get high, you get no headache from being high. When it goes away, it doesn't leave you with a hangover. It just fades away. People driving on marijuana. Not that anybody would recommend that, but they're liable to be the ones doing 45 miles an hour, not 120.
 
 [01:26:45] Ronald Klatz:  
 Right.

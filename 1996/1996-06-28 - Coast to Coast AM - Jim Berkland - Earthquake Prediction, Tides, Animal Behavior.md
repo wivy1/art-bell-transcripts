@@ -807,7 +807,7 @@ Well, the big one in 1812 was on the day after the new moon, on December 16th of
 So then, what about these people that talk about when all the planets align? You know, that
 
 [00:51:42] Jim Berkland:  
-Means nothing. Means nothing. The Jupiter effect is ineffectual, and it was shown to be so back in what eighty four, whenever that was supposed to be. But the big Alaskan quake, yes, eight point four,
+Means nothing. Means nothing. The Jupiter effect is ineffectual, and it was shown to be so back in what eighty four, whenever that was supposed to be. But the big Alaskan quake, yes, 8.4,
 
 [00:51:54] Art Bell:  
 Yes,
@@ -2370,7 +2370,7 @@ And this extra loading. Remember, every foot of water is nearly 1 million tons p
 There was one not long ago in a very weird place like in West Texas or something.
 
 [02:19:23] Jim Berkland:  
-Oh yeah, they had a five plus, but they also had one over about six point five down there in when was that nineteen early thirties the biggest one ever in Texas and yeah about a six point five in the Big Bend area there have been West Virginia had about a four magnitude quake here a couple of months ago
+Oh yeah, they had a five plus, but they also had one over about 6.5 down there in when was that nineteen early thirties the biggest one ever in Texas and yeah about a 6.5 in the Big Bend area there have been West Virginia had about a four magnitude quake here a couple of months ago
 
 [02:19:43] Art Bell:  
 Really?
@@ -3375,7 +3375,7 @@ I'm traveling myself. I'm flying out of San Jose at this time.
 Yeah, but you know, she's concerned about it because you know she said this prediction and
 
 [03:07:22] Jim Berkland:  
-What have you. Well, yeah, are you focusing on the higher end of the prediction? It's a three and a half to six. It may well be a three point eight, which you couldn't feel for more than a oh seventy-five mile.
+What have you. Well, yeah, are you focusing on the higher end of the prediction? It's a three and a half to six. It may well be a 3.8, which you couldn't feel for more than a oh seventy-five mile.
 
 [03:07:33] Caller 21 (Ann):  
 Well, that's the thing. You know, there are earthquakes in California every day, virtually. You know, but most of them, you know, we don't feel. You know, most of them we're not aware of.
@@ -3543,7 +3543,7 @@ Well, then, then the six was a foreshock, yes. But you don't, you never can reco
 Oh, they do.
 
 [03:13:13] Jim Berkland:  
-Yeah, about half of them. And they, like, like that Long Beach quake in 1933. The day before, there was about a three point eight. Loma Prieta had two quakes of over five magnitude. One the year before, and one two months before. Interesting too. I got a call from a fellow on Santa Cruz Mountains who got was bedridden. He could hardly stand for a couple of weeks prior to that quake, he moved away to the to get closer to a hospital and he got better real fast. He went back on the mountain and he had a relapse. So, his friend was walking along the beach at Santa Cruz with a boyfriend,
+Yeah, about half of them. And they, like, like that Long Beach quake in 1933. The day before, there was about a 3.8. Loma Prieta had two quakes of over five magnitude. One the year before, and one two months before. Interesting too. I got a call from a fellow on Santa Cruz Mountains who got was bedridden. He could hardly stand for a couple of weeks prior to that quake, he moved away to the to get closer to a hospital and he got better real fast. He went back on the mountain and he had a relapse. So, his friend was walking along the beach at Santa Cruz with a boyfriend,
 
 [03:13:52] Caller 22 (Melissa):  
 Right?

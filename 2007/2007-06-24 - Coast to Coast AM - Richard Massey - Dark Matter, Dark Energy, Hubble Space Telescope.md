@@ -962,7 +962,7 @@ There are. It's enormous. It's bigger than the scale of planets, bigger than the
 That's remarkable. How far from us is this?
 
 [01:34:04] Richard Massey:  
-How far from us? It's. Let me think. In is it redshift point three for that? If that means anything, it's at several million light years away from us. So it's a very, very long way away from us. There's no worry about bits flying off and hitting us. It's a very, very long way away from us. A long way across the universe.
+How far from us? It's. Let me think. In is it redshift 0.3 for that? If that means anything, it's at several million light years away from us. So it's a very, very long way away from us. There's no worry about bits flying off and hitting us. It's a very, very long way away from us. A long way across the universe.
 
 [01:34:24] Art Bell:  
 And this is a very unusual event.

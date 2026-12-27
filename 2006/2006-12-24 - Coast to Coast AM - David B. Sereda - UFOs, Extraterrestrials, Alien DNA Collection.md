@@ -1318,7 +1318,7 @@ And well, the oh wow, thank you, but the oh wow is on my side to be honored to j
 I second that. I want to know myself, caller. Thank you very much. What is the latest update on cold fusion? Last I heard, it went to Europe and they're working on it. What's going on?
 
 [02:36:38] David B. Sereda:  
-Well, the caller is actually calling about helium three fusion. It's not cold fusion. It's helium three is far more energetic than deuterium deuterium cold fusion, it produces 18 million electron volt energy charges per fusion, whereas cold fusion is producing three point six seven.
+Well, the caller is actually calling about helium three fusion. It's not cold fusion. It's helium three is far more energetic than deuterium deuterium cold fusion, it produces 18 million electron volt energy charges per fusion, whereas cold fusion is producing 3.67.
 
 [02:36:55] Art Bell:  
 Nevertheless, do you have any update on cold fusion?

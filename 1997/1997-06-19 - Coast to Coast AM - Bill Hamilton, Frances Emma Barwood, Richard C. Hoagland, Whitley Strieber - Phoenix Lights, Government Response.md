@@ -620,7 +620,7 @@ So I ran the pattern for the twentieth. I ran. I ran the program and bingo, the 
 Mm-hmm.
 
 [01:02:44] Richard C. Hoagland:  
-Not only is Orion at nineteen point five at nineteen point five on Mars that evening, but a little bit away, several hundred miles around the planet, at Cydonia, Leo is dead set on the meridian with the face, the Martian Sphinx, looking at its counterpart in the Martian sky, and simultaneously on the moon at Tranquility, the hallmark of the first landing on July 20th, back in '69, after umpteen revolutions and precessions and nutations, because these bodies are rolling and pitching like ships in a high sea in three dimensions. Sure, this is not a static universe; it's a constantly moving set of spinning little objects.
+Not only is Orion at 19.5 at 19.5 on Mars that evening, but a little bit away, several hundred miles around the planet, at Cydonia, Leo is dead set on the meridian with the face, the Martian Sphinx, looking at its counterpart in the Martian sky, and simultaneously on the moon at Tranquility, the hallmark of the first landing on July 20th, back in '69, after umpteen revolutions and precessions and nutations, because these bodies are rolling and pitching like ships in a high sea in three dimensions. Sure, this is not a static universe; it's a constantly moving set of spinning little objects.
 
 [01:03:22] Art Bell:  
 Understood.

@@ -1502,7 +1502,7 @@ Sure.
 Well, you remember that guy that went up? I think he went up to was it ninety or a hundred and thousand? Maybe a hundred and ten, twenty thousand feet, something like that.
 
 [02:08:29] William R. Forstchen:  
-Yeah, he got up. I think it was actually around one hundred and thirty or one hundred thirty-five thousand. Was it that high? He broke this what would be defined as the sound, the speed of sound at
+Yeah, he got up. I think it was actually around 130 or 135 thousand. Was it that high? He broke this what would be defined as the sound, the speed of sound at
 
 [02:08:38] Art Bell:  
 Coming down. That's right. Yeah. That's exactly right. Just incredible stuff. All right, let's go to wherever we go when we go here. You're on the air on the phone. Hello there. You've been waiting. Do you want to speak?

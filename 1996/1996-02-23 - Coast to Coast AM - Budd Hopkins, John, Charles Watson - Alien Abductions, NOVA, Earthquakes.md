@@ -827,7 +827,7 @@ Right.
 7.5 is a major earthquake.
 
 [01:28:14] Charles Watson:  
-Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. But it was in another remote region. It was centered off the coast. And so the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was actually a mild quake as far as the damage goes. But the amount of energy release was up in the mid seven, seven point five, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their moment magnitudes, and I kind of stick with Harvard.
+Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. But it was in another remote region. It was centered off the coast. And so the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was actually a mild quake as far as the damage goes. But the amount of energy release was up in the mid seven, 7.5, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their moment magnitudes, and I kind of stick with Harvard.
 
 [01:29:03] Art Bell:  
 All right. When Gordon-Michael Scallion says the following, that I'm quite confident that in late April, as late as May 10th, we will see, referring to the West Coast, not earthquakes, not just earthquakes. His words, but tectonic plate movement. What does that mean?
@@ -859,7 +859,7 @@ All right.
 Well, you're a geologist, and this is quite a leap for you in a lot of ways. I'm sure that you've watched Gordon carefully now over months or years. How accurate is he? What do you know?
 
 [01:32:20] Charles Watson:  
-I haven't followed his specific predictions all that well. Okay, I've been so busy. I mean, there's- 1995, Art, 1995 was the most productive year for large magnitude earthquakes of magnitude six or greater. There were a hundred and ninety two.
+I haven't followed his specific predictions all that well. Okay, I've been so busy. I mean, there's- 1995, Art, 1995 was the most productive year for large magnitude earthquakes of magnitude six or greater. There were 192.
 
 [01:32:40] Art Bell:  
 Good lord!
@@ -871,7 +871,7 @@ Yeah.
 Can you put that in perspective by looking at prior years?
 
 [01:32:45] Charles Watson:  
-Yeah, the last year that had anything close was 1965, and it had a hundred and sixty four. And so this was an enormous jump in the amount of large magnitude earthquake.
+Yeah, the last year that had anything close was 1965, and it had 164. And so this was an enormous jump in the amount of large magnitude earthquake.
 
 [01:32:59] Art Bell:  
 Well, another thing, Charles. In 1995, I watched these like a march of something or another. I don't know what, and I would call it to the attention of my audience. I would use the word quickening. Something's quickening here. We are having more earthquakes, and I would inevitably get back to saying, "Oh no, we're not. These we're just paying more attention to them. They're in the media more. We're not having more earthquakes. They've been occurring since time began. There are no more earthquakes now than there ever have been. That's not true.

@@ -889,7 +889,7 @@ Right. So then we moved on to transistors, and they're the same. They're made ou
 1,000 light years, yes.
 
 [01:06:46] David B. Sereda:  
-So the Pleiades are four hundred and forty-ish. You know, there's different depths of stars, and but if you know the radius, you can calculate the frequency really easily. So I calculated the frequencies of five Pleiadian suns because NASA knows the radius of five of them, and I immediately understood that first of all that Tesla actually measured the frequency of the Earth and Schumann confirmed it, and that every planet and every star has its own frequency, and they're all different because they're all different wavelengths, they're all different sizes.
+So the Pleiades are 440-ish. You know, there's different depths of stars, and but if you know the radius, you can calculate the frequency really easily. So I calculated the frequencies of five Pleiadian suns because NASA knows the radius of five of them, and I immediately understood that first of all that Tesla actually measured the frequency of the Earth and Schumann confirmed it, and that every planet and every star has its own frequency, and they're all different because they're all different wavelengths, they're all different sizes.
 
 [01:07:24] Art Bell:  
 Yeah, that makes sense.

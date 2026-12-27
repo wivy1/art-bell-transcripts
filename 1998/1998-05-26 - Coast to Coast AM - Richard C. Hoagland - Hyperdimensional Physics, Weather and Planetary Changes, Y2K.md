@@ -2306,7 +2306,7 @@ They come up from the outer mantle, and the current geological models don't real
 Right. Does that have anything to do with the latitude that they're on?
 
 [02:36:14] Richard C. Hoagland:  
-Absolutely, of course. Nineteen point five.
+Absolutely, of course. 19.5.
 
 [02:36:18] Caller 4 (Lisa):  
 Right. Can you trace that back in the way that you know with the planets and when they started forming and see how this cycle in the cyclic manner happens?

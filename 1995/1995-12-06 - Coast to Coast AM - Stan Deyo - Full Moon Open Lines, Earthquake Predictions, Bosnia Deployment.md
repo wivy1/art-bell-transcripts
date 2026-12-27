@@ -2435,7 +2435,7 @@ Seven point yeah, somewhere in there. Seven point
 Four.
 
 [02:35:04] Art Bell:  
-Right, seven point four, I believe. And the Japanese thought they really had it down in terms of construction for earthquake-resistant buildings, and they all came down like a house of cards.
+Right, 7.4, I believe. And the Japanese thought they really had it down in terms of construction for earthquake-resistant buildings, and they all came down like a house of cards.
 
 [02:35:15] Caller 37:  
 There were looked like square patches, like maybe a mile square at a time. They were totally leveled, and they pulled it all off the ocean and dumped it.

@@ -71,7 +71,7 @@ Oh, like 10 to 20 times greater than normal.
 Yes, it affects shortwave. So I watch it on a daily basis, and we have been in storm for just an unrelenting period of time. I mean, the sun is just really going berserk. Yes,
 
 [00:18:27] Stan Deyo:  
-And the planet's been heating up. I think we're at point two or two tenths of a degree average Celsius across the planet, hotter than we were, oh, about three, about thirty or forty years ago.
+And the planet's been heating up. I think we're at 0.2 or two tenths of a degree average Celsius across the planet, hotter than we were, oh, about three, about thirty or forty years ago.
 
 [00:18:40] Art Bell:  
 So one could perhaps guess or just speculate that there is a massive change underway, and perhaps somebody doesn't want somebody studying that with the aid of wind maps. Just, just a thought. That's all.
@@ -289,7 +289,7 @@ Yep.
 A lot of strange things are going on. There was another story about the caps on Mars melting. That one got me because I thought, you know, gee, if they're melting over there on Mars, then what about us, third rock from the sun, right?
 
 [00:34:35] Stan Deyo:  
-Well, not only are the caps melting, but the sea is rising, and the reports show that we'll either get twenty feet or maybe one hundred and twenty to two hundred feet, depending on which expert you read. But our sea level is going to rise, and just a foot or two is going to make damage all along the coastal areas. And there are maps on the internet from the USGS and a few other folks showing which coastlines are at danger from subsidence or from the tsunamis from the ocean rising up and being very stormy.
+Well, not only are the caps melting, but the sea is rising, and the reports show that we'll either get 20 feet or maybe 120 to 200 feet, depending on which expert you read. But our sea level is going to rise, and just a foot or two is going to make damage all along the coastal areas. And there are maps on the internet from the USGS and a few other folks showing which coastlines are at danger from subsidence or from the tsunamis from the ocean rising up and being very stormy.
 
 [00:35:07] Art Bell:  
 And the other worrisome thing for me has always been that those who claim to see, whether it's by remote viewing or it's by psychic sense, like Gordon-Michael Scallion, and other people of that caliber. While they differ to some degree in what they say, they really kind of agree on more or less what you're saying right now as being our rather immediate future.

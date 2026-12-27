@@ -1638,7 +1638,7 @@ Well, let's make a match. All right, uh, let's find out about you. How tall are 
 I'm five-three, 110 pounds.
 
 [02:27:11] Art Bell:  
-Hundred and ten. That's about right.
+110. That's about right.
 
 [02:27:12] Caller 29 (Crystal):  
 Long red hair.
