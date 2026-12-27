@@ -190,31 +190,40 @@ Hey, how you doing?
 Hey, I'm okay.
 
 [00:39:17] Caller 6:  
-Yeah, I was calling about
+Yeah, I was calling about Clinton.
 
 [00:39:21] Art Bell:  
-Clinton. Clinton, who's he?
+Clinton, who's he?
 
-[00:39:25] Unknown Speaker 2:  
-Who's he?
-
-[00:39:26] Caller 6:  
-He's the president of the United States.
+[00:39:25] Caller 6:  
+Who's he? He's the president of the United States.
 
 [00:39:28] Art Bell:  
-Oh yes, the one raising our children.
+Oh yes,
+
+[00:39:29] Caller 6:  
+Anyway.
+
+[00:39:30] Art Bell:  
+The one raising our children.
 
 [00:39:31] Caller 6:  
-Yeah, this one guy. You know, this guy's like, like the whole saying goes, symbolism without substance. I think that if he gets reelected, he's going to turn completely liberal, turn you know completely against everything that's right. Quote what I'm
+Yeah, this one guy. You know, this guy's like, like the whole saying goes, symbolism without substance. I think that if he gets reelected, he's going to turn completely liberal, turn you know completely against everything that's right. Quote what I'm saying.
 
 [00:39:52] Art Bell:  
-Saying. Mm-hmm. Do you think the majority of the American people believe that?
+Mm-hmm. Do you think the majority of the American people believe that?
 
 [00:39:57] Caller 6:  
-I'm not sure what they
+I'm not sure what they believe.
 
 [00:39:58] Art Bell:  
-Believe. Or do you think they're going to buy into the new conservative ending welfare as we know it until I'm reelected, Bill Clinton. Yeah, I do. Yeah, I do too. Thank you. West of the Rockies, you're on the air. Hello.
+Or do you think they're going to buy into the new conservative ending welfare as we know it until I'm reelected, Bill Clinton?
+
+[00:40:09] Caller 6:  
+Yeah, I do.
+
+[00:40:10] Art Bell:  
+Yeah, I do too. Thank you. West of the Rockies, you're on the air. Hello.
 
 [00:40:13] Caller 7:  
 Good morning, Art.
@@ -346,16 +355,19 @@ Hi, Art. You know, I think that the picture has a great deal of relevance based 
 About 200. Now, have you seen the photograph?
 
 [00:55:01] Caller 11:  
-I have not seen the photograph. Okay. But, but it bears great a great deal of relevance, given the fact that there were so many credible eyewitnesses. And
+I have not seen the photograph.
 
-[00:55:11] Unknown Speaker 3:  
-Look,
+[00:55:03] Art Bell:  
+Okay.
 
-[00:55:12] Art Bell:  
-In including two military, the one that got me was the two military pilots, jocks who were in a commercial aircraft and said without equivocation that was a missile,
+[00:55:04] Caller 11:  
+But, but it bears great a great deal of relevance, given the fact that there were so many credible eyewitnesses. And I don't know-
+
+[00:55:11] Art Bell:  
+Look, in-including two military, the one that got me was the two military pilots, jocks who were in a commercial aircraft and said without equivocation that was a missile, period.
 
 [00:55:23] Caller 11:  
-Period. Yeah, and and you know the other thing was I don't know if you've heard this I don't know it got to be classified a rumor I suppose but on KSFO somebody called in who had been to Paris and said that an Israeli newspaper published in Paris, two days after the crash had stated that it was in fact shot down by accident by the U S military, and the very next day, huge noise was made about Jonathan Pollard being released, and his wife went on a hunger strike.
+Yeah, and and you know the other thing was I don't know if you've heard this I don't know it got to be classified a rumor I suppose but on KSFO somebody called in who had been to Paris and said that an Israeli newspaper published in Paris, two days after the crash had stated that it was in fact shot down by accident by the U S military, and the very next day, huge noise was made about Jonathan Pollard being released, and his wife went on a hunger strike.
 
 [00:55:55] Art Bell:  
 Well, the Israelis know a lot about military attacks by accident. I'm recalling a ship of ours that got wiped out
@@ -835,13 +847,10 @@ Period. Of course,
 It just so happens that Bill Clinton is a little bit better at it than anybody else.
 
 [01:19:55] Caller 18:  
-But just look at the economic theory. It's a complete non sequitur of this Republican renegade Congress. They're going to cut taxes and stimulate people to work harder, right? That's what they say. And yet, at the same time, they say
-
-[01:20:08] Unknown Speaker 4:  
-They'll
+But just look at the economic theory. It's a complete non sequitur of this Republican renegade Congress. They're going to cut taxes and stimulate people to work harder, right? That's what they say. And yet, at the same time, they also-
 
 [01:20:08] Art Bell:  
-They say they'll cut taxes and produce more income for the government.
+Well, they say they'll, they say they'll cut taxes and produce more income for the government.
 
 [01:20:12] Caller 18:  
 Well, they're going to cut taxes, so everybody will work harder, and then they'll get a healthier economy. Yet, at the same time, and in the same breath, they say they want people to spend more time at home with their families. Now, how can you have that? It's a complete non sequitur.
@@ -939,14 +948,32 @@ This is so politically incorrect.
 [01:25:03] Art Bell:  
 Good an occupation as that, unless you're kissing rats.
 
-[01:25:12] Unknown Speaker 5:  
+[01:25:12] Unknown Speaker 2:  
 It's good.
 
 [01:25:13] Art Bell:  
-I'll tell you about that in a moment. Well, the Democrats are having their convention. That is all of the news. The entire NBC evening newscast talked about nothing else. I was out of the country when the Republicans had their convention. I don't know if they got that kind of generous coverage or not. I do recall when I was on vacation there was a New York Times article about Ted Koppel picking up sticks, saying there was no news and leaving. Now I don't know what the networks did, and I'm going to rely on you to tell me if they got the same kind of coverage. The First Lady gave a speech Tuesday, in which she said she argued with Bob Dole all about it takes a village, you know, her book, and she said not only does it take a village, but it takes teachers, clergy, business people, and yes, it takes our president to raise children too. And Jesse Jackson and Mario Cuomo had their say. Mr. Bayh, gave his the governor of Indiana gave the keynote address, and again, a lot of coverage. So that's going on. We're talking about that, of course. Then there are some other very odd things going on. Let me first tell you, I know there are a lot of stations that join us at this hour, West Coast. That we have got a photograph on the web page. You must see. This is the photograph taken by a lady, I think a couple, Linda Kabot, her name is, on Long Island during a party that was going on there. I think it was a political fundraiser of some kind or another. And we, I spent the better part of the morning talking with my friends at Hard Copy, and they tried very hard to get that photograph released for me, but were unable to do so. And then we found it later in the day on the MSNBC website. There it was. and so Keith Rowland. I'll tell you, it was a real day of trying to get this on. Keith Rowland got it on for us, and there are links up there that will show you this photograph. Now, look. Number one, I don't think the TWA airliner is in this photograph. Number two, don't expect it to be definitive because it's not. What we've got here is somebody who was taking a picture at this fundraiser of some people. They were pointing the camera toward the right direction on that evening, that fateful evening, and in the photograph, it appears large, of course, because they have blown it up. purposely. In the photograph, way off in the sky, there was detected this object. It was the right place, the right time, on that awful night. And I'm telling you, it is something. I don't know what. Is it a missile? Kind of looks like a missile to me. It is important evidence. The FBI certainly thought so. They confiscated the photographs and the negative. Apparently, one was kept, and that is where this photograph comes from. It's important. It's undeniably important. No matter what you think of it. I mean, here is an obviously anomalous object in the sky seconds before the TWA jetliner blew up, so take a look at it. It's now on my website. Links are there. Just jump up there and take a look. How do you get there? Well, if you've got a browser, if you're on whatever, just go up to my website, `www.artbell.com`. `www.artbell.com`. Take a look for yourself. Now, another item. Oh, here's somebody commenting, Art. I just saw the photo on your website. It looks like it certainly could be a missile, but it's so big. I'm surprised. No one said they heard it. Also, well, again, that's Dale in Port Angeles, Washington. Dale, it's blown up, of course, as you will see by the represented circle with a line around it. There, it's blown up. So of course it seems unnaturally large, but I don't know what the hell else that could be. Then I just have a whole flurry. I mean, a flurry of people saying there is a magnetic deviation going on right now from Alaska to the East Coast. I'm getting fax after fax saying 10, 12, 15 degrees off true north. This happened almost a year ago, but now again we're getting flooded. So if you are fairly sure, I even had a lady went out and bought tonight a second compass. Very, very interesting. Why are we getting a magnetic shift? Anybody contributing, you're welcome to do so. Then there is this story. There's a story of a man with pet rats, rats as big as cats, in Missoula, Montana, and he's holed up in a motel. Now I could read you this story again, but he's got these pet rats, and apparently they're trying to get to him, and they can't get to him. He's shooting at him. The rats as big as cats, and he kisses them. I mean, there are witnesses in adjacent motel rooms. See him kissing his rats, and he's holding. Here's somebody, just for the record, Art. I used to have as many as 36 pet rats, and they are very cute, very intelligent pets. They're nearly as smart as dogs and easily trained. I've never had one as big as a cat, but the male ones could be pretty big. That's Derek in Greenfield, Indiana. So those guys hold up local authorities there, calling it a kind of a Freeman standoff situation. The guy with rats as big as cats is not coming out, despite tear gas and pepper spray and everything else they've tried. All right, we'll get to the phones in just a moment. Those are a few of the things. Oh, and we're talking about lies that we tell our children. There's a million of them. Boy, we tell our children a lot of lies. If you have any contribution to that category, you're welcome to make two. All right, to the phones we go. Whatever is on your mind is fair game. A program where we normally don't talk a lot about politics inevitably is going to talk about politics during a political convention and no doubt moving up toward the election itself. It is inevitable and proper that we do so. Even so, we will not concentrate on it as the central theme, but simply deal with it when its ugly head rises. West of the Rockies, you're on the air.
+I'll tell you about that in a moment. Well, the Democrats are having their convention. That is all of the news. The entire NBC evening newscast talked about nothing else. I was out of the country when the Republicans had their convention. I don't know if they got that kind of generous coverage or not. I do recall when I was on vacation there was a New York Times article about Ted Koppel picking up sticks, saying there was no news and leaving. Now I don't know what the networks did, and I'm going to rely on you to tell me if they got the same kind of coverage. The First Lady gave a speech Tuesday, in which she said she argued with Bob Dole all about it takes a village, you know, her book, and she said not only does it take a village, but it takes teachers, clergy, business people, and yes, it takes our president to raise children too. And Jesse Jackson and Mario Cuomo had their say. Mr. Bayh, gave his the governor of Indiana gave the keynote address, and again, a lot of coverage. So that's going on. We're talking about that, of course. Then there are some other very odd things going on. Let me first tell you, I know there are a lot of stations that join us at this hour, West Coast. That we have got a photograph on the web page. You must see. This is the photograph taken by a lady, I think a couple, Linda Kabot, her name is, on Long Island during a party that was going on there. I think it was a political fundraiser of some kind or another. And we, I spent the better part of the morning talking with my friends at Hard Copy, and they tried very hard to get that photograph released for me, but were unable to do so. And then we found it later in the day on the MSNBC website. There it was. and so Keith Rowland. I'll tell you, it was a real day of trying to get this on. Keith Rowland got it on for us, and there are links up there that will show you this photograph. Now, look. Number one, I don't think the TWA airliner is in this photograph. Number two, don't expect it to be definitive because it's not. What we've got here is somebody who was taking a picture at this fundraiser of some people. They were pointing the camera toward the right direction on that evening, that fateful evening, and in the photograph, it appears large, of course, because they have blown it up. Purposely. In the photograph, way off in the sky, there was detected this object. It was the right place, the right time, on that awful night. And I'm telling you, it is something. I don't know what. Is it a missile? Kind of looks like a missile to me. It is important evidence. The FBI certainly thought so. They confiscated the photographs and the negative. Apparently, one was kept, and that is where this photograph comes from. It's important. It's undeniably important. No matter what you think of it. I mean, here is an obviously anomalous object in the sky seconds before the TWA jetliner blew up, so take a look at it. It's now on my website. Links are there. Just jump up there and take a look. How do you get there? Well, if you've got a browser, if you're on whatever, just go up to my website, `www.artbell.com`. `www.artbell.com`. Take a look for yourself. Now, another item. Oh, here's somebody commenting, Art. I just saw the photo on your website. It looks like it certainly could be a missile, but it's so big. I'm surprised. No one said they heard it. Also, well, again, that's Dale in Port Angeles, Washington. Dale, it's blown up, of course, as you will see by the represented circle with a line around it. There, it's blown up. So of course it seems unnaturally large, but I don't know what the hell else that could be. Then I just have a whole flurry. I mean, a flurry of people saying there is a magnetic deviation going on right now from Alaska to the East Coast. I'm getting fax after fax saying 10, 12, 15 degrees off true north. This happened almost a year ago, but now again we're getting flooded. So if you are fairly sure, I even had a lady went out and bought tonight a second compass. Very, very interesting. Why are we getting a magnetic shift? Anybody contributing, you're welcome to do so. Then there is this story. There's a story of a man with pet rats, rats as big as cats, in Missoula, Montana, and he's holed up in a motel. Now I could read you this story again, but he's got these pet rats, and apparently they're trying to get to him, and they can't get to him. He's shooting at him. The rats as big as cats, and he kisses them. I mean, there are witnesses in adjacent motel rooms. See him kissing his rats, and he's holding. Here's somebody, just for the record, Art. I used to have as many as 36 pet rats, and they are very cute, very intelligent pets. They're nearly as smart as dogs and easily trained. I've never had one as big as a cat, but the male ones could be pretty big. That's Derek in Greenfield, Indiana. So those guys hold up local authorities there, calling it a kind of a Freeman standoff situation. The guy with rats as big as cats is not coming out, despite tear gas and pepper spray and everything else they've tried. All right, we'll get to the phones in just a moment. Those are a few of the things. Oh, and we're talking about lies that we tell our children. There's a million of them. Boy, we tell our children a lot of lies. If you have any contribution to that category, you're welcome to make two. All right, to the phones we go. Whatever is on your mind is fair game. A program where we normally don't talk a lot about politics inevitably is going to talk about politics during a political convention and no doubt moving up toward the election itself. It is inevitable and proper that we do so. Even so, we will not concentrate on it as the central theme, but simply deal with it when its ugly head rises. West of the Rockies, you're on the air.
 
 [01:32:59] Caller 19 (Marv):  
-Hello, Art. This is Marv from Bellevue, Washington. How you doing, Marv? Not too bad at all. Hey, I've got a something that is Flight 800. There's something that has been forgotten about, or I've heard nothing about since the night that it actually happened. If you recall, there was a, I believe, is Air Sea Rescue thirty that was in the air. That's correct. At the time this happened.
+Hello, Art. This is Marv from Bellevue, Washington.
+
+[01:33:02] Art Bell:  
+How you doing, Marv?
+
+[01:33:03] Caller 19 (Marv):  
+Not too bad at all. Say, I got a something that, on this Flight 800. There's something that has been forgotten about, or I've heard nothing about since the night that it actually happened.
+
+[01:33:14] Art Bell:  
+Okay.
+
+[01:33:15] Caller 19 (Marv):  
+If you recall, there was a, I believe, is Air Sea Rescue thirty that was in the air.
+
+[01:33:22] Art Bell:  
+That's correct.
+
+[01:33:23] Caller 19 (Marv):  
+At the time this happened.
 
 [01:33:23] Art Bell:  
 That's right.
@@ -1239,10 +1266,10 @@ Him? Well, because it's fashionable to do that now. That's why I thought my rain
 [01:45:53] Art Bell:  
 Top of the morning.
 
-[01:46:03] Unknown Speaker 6:  
+[01:46:03] Unknown Speaker 3:  
 Oh
 
-[01:46:04] Unknown Speaker 7:  
+[01:46:04] Unknown Speaker 4:  
 Shit!
 
 [01:46:04] Art Bell:  
@@ -1672,135 +1699,132 @@ Yes, sir. I've got a little theory about the FBI as far as the missile shooting 
 Yes, sir.
 
 [02:13:15] Caller 31 (Lyle):  
-If the FBI really wanted to catch the people that did this,
-
-[02:13:23] Caller 32:  
-They would want the press as well as the rest of America to not want as little information to go out as possible. So they throw out everything that they can, so that there be no definitive proof that yes, it was a missile, yes, it was a bomb, whatever. So that's just kind of my theory.
+If the FBI really wanted to catch the people that did this, they would want the press as well as the rest of America to not want as little information to go out as possible. So they throw out everything that they can, so that there be no definitive proof that yes, it was a missile, yes, it was a bomb, whatever. So that's just kind of my theory.
 
 [02:13:47] Art Bell:  
 Well, I appreciate your theory, and I, you know, this may end up to be one of those horrible things that ranks up there with the Kennedy assassination, and for years and years and years, we will all argue about whether it was a bomb, a missile, or a simple midair disintegration.
 
-[02:14:03] Caller 32:  
+[02:14:03] Caller 31 (Lyle):  
 Yes, sir.
 
 [02:14:03] Art Bell:  
 I appreciate the call. You know, maybe we're never going to know. They've got in excess now of 60% of that airplane up, and they don't have the slightest idea what took it down. First, they say they've got PETN traces. Then they say no troop carriers, which this plane did serve as one. That would be the reason for the traces. Then I hear about nitroglycerin. Then I hear about heart medicine, and so they have no real definitive answer yet. That makes a photograph like the one on the web page. I think very important. You cannot. You can argue about what it is, but you can't argue that something is definitely there, and you can't argue about the timing and the location. So that makes it pretty important, and I think the FBI believes that as well. East of the Rockies, you're on the air. Hi.
 
-[02:15:01] Caller 33:  
+[02:15:01] Caller 32:  
 How you doing?
 
 [02:15:01] Art Bell:  
 I'm doing.
 
-[02:15:02] Caller 33:  
+[02:15:02] Caller 32:  
 Well, that's good. I'm calling about the missile that you've been talking about for a little while.
 
 [02:15:08] Art Bell:  
 Yes, sir.
 
-[02:15:09] Caller 33:  
+[02:15:09] Caller 32:  
 I've got a little problem with this. When it first happened, and all this information started coming out, was there not something about a blip circling the aircraft?
 
 [02:15:23] Art Bell:  
 Yes.
 
-[02:15:24] Caller 33:  
+[02:15:24] Caller 32:  
 And then coming back in on it and merging with.
 
 [02:15:26] Art Bell:  
 There was a radar signature, and then there, you know, as there always is with this kind of thing, they later said no, it was just a radar anomaly or an echo or something. You know, that's what they always say.
 
-[02:15:39] Caller 33:  
+[02:15:39] Caller 32:  
 So I mean, what's happening then is, I mean, is it really possible for a handheld missile to circle an aircraft like that?
 
 [02:15:52] Art Bell:  
 Yes.
 
-[02:15:52] Caller 33:  
+[02:15:52] Caller 32:  
 Okay, because I thought it would have like the proximity detector that if it had bypassed the plane.
 
 [02:15:59] Art Bell:  
 Well, I'm not a military munitions expert, but there are some missiles that, as you point out, the second they detect they pass the target, detonate, try to get a proximity hit.
 
-[02:16:11] Caller 33:  
+[02:16:11] Caller 32:  
 Uh-huh.
 
 [02:16:11] Art Bell:  
 Then there are other missiles, heat sink seekers, and I presume radar-homing missiles as well. That if they miss the target, do have the ability to turn and go back after it.
 
-[02:16:23] Caller 33:  
+[02:16:23] Caller 32:  
 Okay, because I have some friends who are in the military, and they have some experience with, you know, electronic warfare systems and other types of systems like that.
 
 [02:16:34] Art Bell:  
 Right.
 
-[02:16:35] Caller 33:  
+[02:16:35] Caller 32:  
 And, you know, I've discussed it with them, and they don't, you know, none of them, and me included, can't see a way that a handheld missile like that would be able to even lock on to a target, you know, in that short time, because you got to look at the plane was, you know, still pretty low to the ground.
 
 [02:16:55] Art Bell:  
 Oh, I don't think there'd be any problem at all. Look, this plane was hit at 13,000 feet, and a 747 is not exactly a trivial target. It's a big heat source.
 
-[02:17:05] Caller 33:  
+[02:17:05] Caller 32:  
 Mm-hmm.
 
 [02:17:06] Art Bell:  
 I don't think a missile would have any trouble locking on at all, sir. I appreciate the call, but if anything, a 747 is a hell of a lot easier to lock onto than an F-15 or 16 with the speed it's going. No, I don't think there'd be a lock-on problem. There's some controversy about whether it could have reached the aircraft, but there are many differing types of missiles. First-time caller line, you're on the air. Hi.
 
-[02:17:37] Caller 34 (Joe):  
+[02:17:37] Caller 33 (Joe):  
 Ah, good morning, Art.
 
 [02:17:38] Art Bell:  
 Good morning to you. Where are you?
 
-[02:17:40] Caller 34 (Joe):  
+[02:17:40] Caller 33 (Joe):  
 Ah, Boise, Idaho.
 
 [02:17:42] Art Bell:  
 Another Boise, Idaho. All right.
 
-[02:17:44] Caller 34 (Joe):  
+[02:17:44] Caller 33 (Joe):  
 Yes, my name's Joe, and on those big rats that man in Montana.
 
 [02:17:50] Art Bell:  
 Yes, sir.
 
-[02:17:51] Caller 34 (Joe):  
+[02:17:51] Caller 33 (Joe):  
 I have spent my whole life working with circuses and carnival high sideshows.
 
 [02:17:58] Art Bell:  
 Yes.
 
-[02:17:58] Caller 34 (Joe):  
+[02:17:58] Caller 33 (Joe):  
 And I have seen rats that big.
 
 [02:18:02] Art Bell:  
 Well, apparently-
 
-[02:18:03] Caller 34 (Joe):  
+[02:18:03] Caller 33 (Joe):  
 eighteen, eighteen pounders.
 
 [02:18:04] Art Bell:  
 Apparently, it can happen.
 
-[02:18:06] Caller 34 (Joe):  
+[02:18:06] Caller 33 (Joe):  
 It sure can, but I can't tell anybody what to kiss the ugly, dead thing.
 
 [02:18:11] Art Bell:  
 Well, you know, I know it sounds strange, and I certainly wouldn't kiss a rat. But I, I could understand if a rat, you know, people are faxing me and they're saying, "Look, rats do make good pets, or they can make good pets, and they can be very loving." I suppose, I suppose, that you might kiss a rat, but not a mouth kiss. I mean, arrives. You've seen a rat, and it's got teeth, and they're very sharp, very needle-point teeth. And if it was offended at this gesture of affection foisted upon it, it could, it could, well, you know what it could do.
 
-[02:18:50] Caller 34 (Joe):  
+[02:18:50] Caller 33 (Joe):  
 Yeah, I have had small rats when I was a youngster, and I've had boa constrictors, and I've had chimpanzees.
 
 [02:18:59] Art Bell:  
 Well, there's something else.
 
-[02:19:00] Caller 34 (Joe):  
+[02:19:00] Caller 33 (Joe):  
 I've had skunks.
 
 [02:19:01] Art Bell:  
 I would not kiss a snake either. A boa constrictor? I've seen people do it. Have you seen people make their living doing it? Well, people are stupid.
 
-[02:19:11] Caller 34 (Joe):  
+[02:19:11] Caller 33 (Joe):  
 Yep, I'll have to agree with you there.
 
 [02:19:13] Art Bell:  
@@ -1812,31 +1836,31 @@ You ever see these women on stage? Unbelievable!
 [02:21:53] Art Bell:  
 I've got to go back into Las Vegas and see ’em. I mean, they're just like you're hearing them right now on stage. Incredible! All right, that's it from SciTech Major Dames. All right, okay, tomorrow night. I'd like to go on as early as possible. How does eleven o'clock sound? He says he would very much enjoy answering listeners' questions. Concentrating on that, I'm all for it. So, the absolutely amazing Major Dames tomorrow night here, and then this: Art, great to have you back from vacation. Sounds like you had a great time. I did. Just got a fresh look at your web page. Wow, Keith has really done a lot with it. He has. Sure, it's a lot of work. You have no idea how much work it is. It looks fantastic. I enjoyed browsing through the hundreds of interesting photos. Didn't even get to see them all, but I'll be back. Actually, jumped on the internet to grab your fax number. As you can see, I now have it. On a more serious note, I saw that photograph. You're right, Art. If that isn't some sort of projectile missile, then what the hell is it? Ah, that's right. That's why I've got it up there. I mean, under any other circumstance, you could say, you know, it's an unknown object. But here we've got a photograph taken at the time, in the place, in the direction of interest with regard to TWA 800. Now, I'm not saying it's a missile. I'm not saying it took that plane down. I'm just saying it's a pretty big coincidence. You take a look. Let me know what you think. We spent the whole day working on that. The good people at Hard Copy tried to get their version released to us, and it just was not to be. But they spent a lot of time and effort trying to get that done. Then we found it on the MSNBC side and put up links to that. So, I mean, take a look at it. I really think it's important. I think this is something that people should see, and at least try to sort of begin thinking in their own minds about whether it could have been a missile that brought this plane down. It is evidence that demands a look see, at least, not definitive, but important. East of the Rockies, you're on the air. Hello. Hello.
 
-[02:24:29] Caller 35 (Luke):  
+[02:24:29] Caller 34 (Luke):  
 Hello.
 
 [02:24:30] Art Bell:  
 Yes, sir. Turn your radio off, please.
 
-[02:24:32] Caller 35 (Luke):  
+[02:24:32] Caller 34 (Luke):  
 All right. Yeah, my name's Luke. I'm powering the airwaves here in Winnipeg, Manitoba, Canada.
 
 [02:24:38] Art Bell:  
 And you must be in a truck.
 
-[02:24:39] Caller 35 (Luke):  
+[02:24:39] Caller 34 (Luke):  
 You betcha. What I was wondering was, we were talking earlier in the show regarding the Jupiter probe.
 
 [02:24:48] Art Bell:  
 Yes, sir.
 
-[02:24:50] Caller 35 (Luke):  
+[02:24:50] Caller 34 (Luke):  
 I have a question. Don't you find it kind of coincidental that the probe should go in blank just before it reaches the moon?
 
 [02:24:59] Art Bell:  
 Yes, I do.
 
-[02:25:02] Caller 35 (Luke):  
+[02:25:02] Caller 34 (Luke):  
 And do you think it's possible that it might be a small cover up in regards to what they possibly do want to see or what they're thinking of what they're going to see?
 
 [02:25:13] Art Bell:  
@@ -1846,421 +1870,421 @@ I don't know.
 
 Anyway. It's good to be here. And again, Major Dames tomorrow night. There is a surprise for you. See, that's how I like to do things. Cool. Eleven o'clock, Major. Tomorrow night. Right here. That's as early as I can make it. I go on at eleven o'clock. So sure. This is one fascinating guy, and he is the head of PSI TECH. Remote viewer, very serious remote viewer who worked with the military. Now has a civilian operation called PSI TECH, and he's had some incredibly interesting things to say. So, if you heard-and I'm sure you did-while I was on vacation, the interview with Major Dames, then prepare yourself tomorrow night to be able to ask him what you would like, and I bet you have questions. East of the Rockies, you're on the air. Hi. Hello there.
 
-[02:27:07] Caller 36:  
+[02:27:07] Caller 35:  
 Yes.
 
 [02:27:08] Art Bell:  
 Yes, ma'am.
 
-[02:27:08] Caller 36:  
+[02:27:08] Caller 35:  
 Is this Art?
 
 [02:27:09] Art Bell:  
 It is. Where are you?
 
-[02:27:12] Caller 36:  
+[02:27:12] Caller 35:  
 I'm calling from Dubuque, Iowa.
 
 [02:27:14] Art Bell:  
 Oh, all right. Welcome to the show.
 
-[02:27:16] Caller 36:  
+[02:27:16] Caller 35:  
 I'm. I have a complaint.
 
 [02:27:18] Art Bell:  
 Well, go ahead.
 
-[02:27:20] Caller 36:  
+[02:27:20] Caller 35:  
 I can get your online number, when you're online, only when I call. But I can get Mike Reagan when I call the station. They can tell me when I when you're online, when you're live.
 
 [02:27:45] Art Bell:  
 I'm sorry, but you're confusing me. What are you talking about?
 
-[02:27:49] Caller 36:  
+[02:27:49] Caller 35:  
 Okay, when I call the radio station, they can tell me when you're when Mike Reagan is live. But they can't. They won't tell me when you're live.
 
 [02:28:02] Art Bell:  
 I'm live now.
 
-[02:28:03] Caller 36:  
+[02:28:03] Caller 35:  
 Huh?
 
 [02:28:04] Art Bell:  
 I'm live now, and you're on the air.
 
-[02:28:06] Caller 36:  
+[02:28:06] Caller 35:  
 Well, I didn't know that.
 
 [02:28:08] Art Bell:  
 Well, when I answer the phone and say hi, east of the Rockies, you're on the air. that means you're on the air.
 
-[02:28:15] Caller 36:  
+[02:28:15] Caller 35:  
 Well, I didn't know that.
 
 [02:28:17] Art Bell:  
 Well, now you do. So I mean, you're on the air. I mean, millions of people are listening to you. I mean,
 
-[02:28:23] Caller 36:  
+[02:28:23] Caller 35:  
 I've spent. I mean, I listened all night. Mm-hmm. And can't get through, and I didn't know whether you were live or not live.
 
 [02:28:36] Art Bell:  
 Well, I think I'm live.
 
-[02:28:39] Caller 36:  
+[02:28:39] Caller 35:  
 Well, I know you're live.
 
 [02:28:42] Art Bell:  
 Anyway, anyway, you've you've made it through, so.
 
-[02:28:46] Caller 36:  
+[02:28:46] Caller 35:  
 But why can't that radio station tell me the hours that you're live?
 
 [02:28:54] Art Bell:  
 Well, what radio station do you listen to?
 
-[02:28:57] Caller 36:  
+[02:28:57] Caller 35:  
 KDTH. thirteen seventy.
 
 [02:29:00] Art Bell:  
 KFH.
 
-[02:29:02] Caller 36:  
+[02:29:02] Caller 35:  
 KDTH.
 
 [02:29:03] Art Bell:  
 KDTA. In what town?
 
-[02:29:06] Caller 36:  
+[02:29:06] Caller 35:  
 Dubuque, Iowa.
 
 [02:29:07] Art Bell:  
 Dubuque, Iowa, huh? Let me look here.
 
-[02:29:09] Caller 36:  
+[02:29:09] Caller 35:  
 Thirteen seventy.
 
 [02:29:10] Art Bell:  
 Iowa, Dubuque, Dubuque, Iowa. Here it is, KDTH. That's right. Dubuque.
 
-[02:29:18] Caller 36:  
+[02:29:18] Caller 35:  
 They'll tell me when Mike Reagan is on.
 
 [02:29:22] Art Bell:  
 Well, I wonder why they would tell you when Mike's on, but not when I'm on. As far as I know, they carry me live for the hours they carry me. I don't think they carry me any other way but live.
 
-[02:29:32] Caller 36:  
+[02:29:32] Caller 35:  
 I don't know.
 
 [02:29:36] Art Bell:  
 No. Maybe they're trying to keep a little mystery in your life or something. I don't know. I was joking. I said maybe they're trying to keep a little mystery in your life. I don't know.
 
-[02:29:44] Caller 36:  
+[02:29:44] Caller 35:  
 I don't need any mystery in my life.
 
 [02:29:46] Art Bell:  
 You don't?
 
-[02:29:47] Caller 36:  
+[02:29:47] Caller 35:  
 No.
 
 [02:29:49] Art Bell:  
 Everything else is a mystery.
 
-[02:29:51] Caller 36:  
+[02:29:51] Caller 35:  
 Huh?
 
 [02:29:53] Art Bell:  
 Actually, I told you a lie. This is a tape. The entire thing is taped. What do you think about that?
 
-[02:30:11] Caller 36:  
+[02:30:11] Caller 35:  
 Huh?
 
 [02:30:12] Art Bell:  
 No, of course it's live. I've got to run. Thank you very much for the call. I don't know where we're going with that. Live, taped, live. Yeah, we're live in Dubuque, Iowa. We're live, far as I know. Now they may do, maybe they do some repeats on the weekend or something. But we're live. We're here right now. She was going to buy that. I said, "No, I lied. We're on tape." Oh. So, you know, when you can call in and when you get on the air, and I say you're on the air, then the chances are really, really good that it's live. Right. West of the Rockies, you're on the air.
 
-[02:30:55] Caller 37 (Arnie):  
+[02:30:55] Caller 36 (Arnie):  
 Yeah, Art. This is Arnie in Fairbanks, Alaska. KFAR.
 
 [02:30:59] Art Bell:  
 Way, way up north.
 
-[02:31:01] Caller 37 (Arnie):  
+[02:31:01] Caller 36 (Arnie):  
 Sure is. The story of the 17-pound rats in Montana reminded me of an article I saw in National Geographic some years ago about these huge rat-like rodents called nutria.
 
 [02:31:13] Art Bell:  
 Really?
 
-[02:31:13] Caller 37 (Arnie):  
+[02:31:13] Caller 36 (Arnie):  
 I think they're indigenous to South America. If I remember correctly, they're raised for their fur, and they're very gentle and docile, and they probably make good pets. It's possibly what this gentleman in Montana has.
 
 [02:31:25] Art Bell:  
 Might be.
 
-[02:31:26] Caller 37 (Arnie):  
+[02:31:26] Caller 36 (Arnie):  
 But they easily weigh 17 pounds, if not substantially more.
 
 [02:31:31] Art Bell:  
 It's a pretty big rodent.
 
-[02:31:33] Caller 37 (Arnie):  
+[02:31:33] Caller 36 (Arnie):  
 Yeah, they are, but they look exactly like an overstuffed rat, and they probably make a good pet. So, unless somebody had a few too many beers, that's probably what they saw.
 
 [02:31:44] Art Bell:  
 Well, I don't know if there are enough beers to cause me to kiss one.
 
-[02:31:47] Caller 37 (Arnie):  
+[02:31:47] Caller 36 (Arnie):  
 Well, that's another story.
 
 [02:31:49] Art Bell:  
 It is entirely.
 
-[02:31:50] Caller 37 (Arnie):  
+[02:31:50] Caller 36 (Arnie):  
 Thank you, Art.
 
 [02:31:50] Art Bell:  
 Thank you, sir, for the call. Way from Fairbanks, way up north, east of the Rockies. You're on the air. Hello.
 
-[02:31:58] Caller 38 (Ron):  
+[02:31:58] Caller 37 (Ron):  
 Hello, Art. This is Ron from Saskatoon, Canada.
 
 [02:32:01] Art Bell:  
 Well, hi, Ron.
 
-[02:32:03] Caller 38 (Ron):  
+[02:32:03] Caller 37 (Ron):  
 I'm calling about the missile photo.
 
 [02:32:05] Art Bell:  
 Yes, sir.
 
-[02:32:06] Caller 38 (Ron):  
+[02:32:06] Caller 37 (Ron):  
 I haven't heard it mentioned yet, although I haven't heard the whole show. But the woman who took that photo was on NBC News this morning.
 
 [02:32:13] Art Bell:  
 That's right.
 
-[02:32:13] Caller 38 (Ron):  
+[02:32:13] Caller 37 (Ron):  
 With Katie Couric.
 
 [02:32:14] Art Bell:  
 That's right, and that's how it ended up on the on MSNBC.
 
-[02:32:19] Caller 38 (Ron):  
+[02:32:19] Caller 37 (Ron):  
 Oh, that's what you mean by MS ... NBC.
 
 [02:32:21] Art Bell:  
 Microsoft, NBC.
 
-[02:32:23] Caller 38 (Ron):  
+[02:32:23] Caller 37 (Ron):  
 Oh, I see.
 
 [02:32:23] Art Bell:  
 They had this big merger a while ago, remember?
 
-[02:32:26] Caller 38 (Ron):  
+[02:32:26] Caller 37 (Ron):  
 No, I'm afraid not.
 
 [02:32:27] Art Bell:  
 Well, they did. Trust me.
 
-[02:32:28] Caller 38 (Ron):  
+[02:32:28] Caller 37 (Ron):  
 Yeah. Okay. Well, I you know I just I didn't hear anybody talk about that, but I guess you were all the time, and I didn't realize it.
 
 [02:32:34] Art Bell:  
 Well, that's how we finally managed to get it. We linked MSNBC, and that's where the photo is.
 
-[02:32:40] Caller 38 (Ron):  
+[02:32:40] Caller 37 (Ron):  
 Yeah, it was surprising. You know, I didn't pay much attention to it because I thought it would be on later on all the networks.
 
 [02:32:46] Art Bell:  
 You would think so
 
-[02:32:47] Caller 38 (Ron):  
+[02:32:47] Caller 37 (Ron):  
 because that woman was saying that everybody was after her for an interview.
 
 [02:32:49] Art Bell:  
 Of course. So. What do you think about it? I mean, do you think that no matter what else, there was some object there? I mean, you saw it, right?
 
-[02:32:59] Caller 38 (Ron):  
+[02:32:59] Caller 37 (Ron):  
 Yeah, I saw it. Now you know I thought it was a fairly clear photograph. I mean,
 
 [02:33:02] Art Bell:  
 Fairly clear, yeah, grainy, but in other words, they were not they were not intending to take a picture of a missile. So obviously, it wasn't focused at infinity where it should have been to take a picture of a missile. It was focused on some people.
 
-[02:33:15] Caller 38 (Ron):  
+[02:33:15] Caller 37 (Ron):  
 Yeah, but it was still pretty good, I thought.
 
 [02:33:16] Art Bell:  
 I thought so too. It-
 
-[02:33:17] Caller 38 (Ron):  
+[02:33:17] Caller 37 (Ron):  
 A definite long cylinder there with a light at the bottom end of it.
 
 [02:33:19] Art Bell:  
 You betcha. You betcha. And the right time, the right place, the right angle can't be ignored. FBI has the pictures.
 
-[02:33:28] Caller 38 (Ron):  
+[02:33:28] Caller 37 (Ron):  
 Yeah.
 
 [02:33:28] Art Bell:  
 I think it's fairly, fairly compelling.
 
-[02:33:32] Caller 38 (Ron):  
+[02:33:32] Caller 37 (Ron):  
 I would say so. No doubt about it.
 
 [02:33:35] Art Bell:  
 It is. Where is the rest of the press?
 
-[02:33:38] Caller 38 (Ron):  
+[02:33:38] Caller 37 (Ron):  
 Well, you know, I've been wondering this about a lot of stories that have been breaking lately. You know.
 
 [02:33:43] Art Bell:  
 Me too.
 
-[02:33:43] Caller 38 (Ron):  
+[02:33:43] Caller 37 (Ron):  
 Listening to your show, I hear all about it.
 
 [02:33:46] Art Bell:  
 That's right.
 
-[02:33:47] Caller 38 (Ron):  
+[02:33:47] Caller 37 (Ron):  
 I mean, this has been going on for years and years, and all kinds of stories that just sort of lie beneath the surface, and you sort of expect them to come out because sometimes they do, and then all of a sudden they die.
 
 [02:33:58] Art Bell:  
 That's it.
 
-[02:33:58] Caller 38 (Ron):  
+[02:33:58] Caller 37 (Ron):  
 And I'm surprised that they managed to keep it up for so long.
 
 [02:34:02] Art Bell:  
 Hear, hear. Thank you for the call.
 
-[02:34:05] Caller 38 (Ron):  
+[02:34:05] Caller 37 (Ron):  
 Thanks for your show.
 
 [02:34:06] Art Bell:  
 Take care. Yeah, I'm compelling. I mean, it's compelling. How can it not be compelling under the circumstances? On the first-time caller line, you're on the air. Hello. Hello, hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
-[02:34:26] Caller 39 (Charlie):  
+[02:34:26] Caller 38 (Charlie):  
 Ah, Charlie, liberal in California. Let me say one thing to the conservatives out there. I think what they've proven when you listen to their comments about the Democratic convention is that what we've been saying is true. Why are you guys so incredibly selfish that you can't see that what the Democrats are doing is helping the family? We're the we are the party of the family, not the Republican.
 
 [02:34:56] Art Bell:  
 We are family, right?
 
-[02:34:59] Caller 39 (Charlie):  
+[02:34:59] Caller 38 (Charlie):  
 Well, I think it's true. You guys talk. You guys talk about family values. Family values has to do with helping a family out. That's work leave. That's guarantee guaranteeing people the six-month thing of as far as medical coverage when they leave their if they get terminated from their job or whatever.
 
 [02:35:19] Art Bell:  
 That’s government, right, Char—? That’s government.
 
-[02:35:20] Caller 39 (Charlie):  
+[02:35:20] Caller 38 (Charlie):  
 That's what we're talking about.
 
 [02:35:21] Art Bell:  
 The only way that a family can be helped is with government.
 
-[02:35:23] Caller 39 (Charlie):  
+[02:35:23] Caller 38 (Charlie):  
 Let me let me tell you something. It's amazing how you guys, a big large company, how some of these companies.
 
 [02:35:29] Art Bell:  
 No, I want to object to that. That's a very sexist remark. There's plenty. There's plenty. There's plenty of conservatives that are women.
 
-[02:35:36] Caller 39 (Charlie):  
+[02:35:36] Caller 38 (Charlie):  
 Well, so well, there's selfish, bigoted women too. But it's amazing how some of these large, multi-million-dollar companies will downsize, makes just to make some extra profits, and unfortunately, guy's out of work. He loses his health insurance. You guys don't care about that.
 
 [02:35:51] Art Bell:  
 You know, you ought to thank that. You ought to thank the good Lord and the conservatives for downsizing, because without it, a lot of these companies that you probably hate so much wouldn't be in business at all.
 
-[02:36:02] Caller 39 (Charlie):  
+[02:36:02] Caller 38 (Charlie):  
 No, that's a bunch of bull. A lot of these companies downsized to make that extra bit of profit. Why? Because they don't give a damn about their employees.
 
 [02:36:11] Art Bell:  
 Why do you think the stock market has been rising the way it has? It's because business trimmed down, got lean, mean, and got going again, and it's making a profit.
 
-[02:36:21] Caller 39 (Charlie):  
+[02:36:21] Caller 38 (Charlie):  
 I think the whole thing is this: you guys are going to have to become more compassionate. I know it's a difficult thing to do, but that's what you're going to have to do because when people see you guys on in the light, they realize that you don't you guys don't care about the elderly people.
 
 [02:36:38] Art Bell:  
 Not true. I'm compassionate, Charlie.
 
-[02:36:41] Caller 39 (Charlie):  
+[02:36:41] Caller 38 (Charlie):  
 Oh, come! You know what? You know what the thing is? Is that you guys think that you're compassionate, but then your policies your policies are absolutely Scrooges. I mean, they're basically that of Scrooge.
 
 [02:36:54] Art Bell:  
 You mean you mean like the bill the president just signed?
 
-[02:36:57] Caller 39 (Charlie):  
+[02:36:57] Caller 38 (Charlie):  
 I think. Well, if you're talking about the welfare bill,
 
 [02:37:01] Art Bell:  
 Indeed I am.
 
-[02:37:02] Caller 39 (Charlie):  
+[02:37:02] Caller 38 (Charlie):  
 The difference between the welfare bill that Bill Clinton signed is that Bill Clinton is interested in actually moving people from welfare to work. You guys don't really give. Yeah, you listen to some of these Republicans. They don't give a damn about a person. Well, then, how come? What's going to happen to these children? They care less about it.
 
 [02:37:19] Art Bell:  
 Charlie, Charlie, how come so many Democrats said that the president signing that bill was a black blot on his presidency?
 
-[02:37:28] Caller 39 (Charlie):  
+[02:37:28] Caller 38 (Charlie):  
 Because they want to make sure that the children are not hurt by this. On the other hand, you listen to conservatives who talk about welfare. They could give a damn about the children.
 
 [02:37:39] Art Bell:  
 Charlie, wouldn't the president? I mean, if it's really true that children would be harmed and starving, wouldn't he have known that prior to signing the bill?
 
-[02:37:46] Caller 39 (Charlie):  
+[02:37:46] Caller 38 (Charlie):  
 The president intends to make his bill to make this thing more compassionate toward children. Don't forget that the first two welfare pieces of legislation that came came out were even far far more cruel than this, and the Republicans they didn't care they didn't care about about about child care they didn't care about continued medical care for
 
 [02:38:08] Art Bell:  
 Charlie the two bills the two bills that the prez vetoed were not markedly different than the one he signed.
 
-[02:38:15] Caller 39 (Charlie):  
+[02:38:15] Caller 38 (Charlie):  
 Baloney, baloney. They did they did not have the Medicaid continued Medicaid on it, which means that when these women switched over, they immediately lost their medical coverage. And why the hell would you switch over and if you immediately lost your medical care? But the thing about it is that the Republicans don't care about that end of it. They don't care if children starve. They could give a damn about that. And American people are starting to see that. They understand.
 
 [02:38:41] Art Bell:  
 Tell me, Charlie, is it possible that because of the bill the president signed, children will starve?
 
-[02:38:46] Caller 39 (Charlie):  
+[02:38:46] Caller 38 (Charlie):  
 I think. I think it's unfortunately. I think what will happen in the first year is that a lot of children will be put in a very difficult situation. I think Democrats are concerned about that. Republicans are not concerned about that.
 
 [02:38:57] Art Bell:  
 Well, if he's so concerned about it, how come he signed the bill?
 
-[02:39:00] Caller 39 (Charlie):  
+[02:39:00] Caller 38 (Charlie):  
 He's he signed the bill because he feels that he can make it better, and he needs it, and he needs to start it right now. But I'll tell you something: the Republicans don't want to make it better. Let's not get blinded by this. The Republicans actually think that it should be worse than what it is now. They don't want any type of child care, medical coverage. They could care less about that crap. As far as they're concerned, the only thing that they are interested in is that a woman gets off welfare in two years and she doesn't get a job. If the kids starve, they could give a damn. That's the difference between Democrats and Republicans. We care, Republicans don't. And the American people are seeing that. And you guys are just coming out into the light. And American people understand that we are the truly family value party, and you guys aren't. And I'm just glad to see that the American people are starting to understand the truth. We're also the law and order party, and the truth is coming out.
 
 [02:39:50] Art Bell:  
 When did you get to be the law and order party? Oh, you?
 
-[02:39:54] Caller 39 (Charlie):  
+[02:39:54] Caller 38 (Charlie):  
 We've always been law and order party. We believe in taking guns from criminals. You guys don't.
 
 [02:39:59] Art Bell:  
 Or you? No,
 
-[02:40:00] Caller 39 (Charlie):  
+[02:40:00] Caller 38 (Charlie):  
 wait a minute.
 
 [02:40:00] Art Bell:  
 Now you believe in taking guns from everybody.
 
-[02:40:02] Caller 39 (Charlie):  
+[02:40:02] Caller 38 (Charlie):  
 No, we believe in taking guns from criminals. The only thing that shows you guys a selfishness too. Now
 
 [02:40:07] Art Bell:  
 wait a minute. Now, now, the way I understand it, the president plans to try and take guns away from those convicted, even of misdemeanor domestic problems, isn't that correct?
 
-[02:40:17] Caller 39 (Charlie):  
+[02:40:17] Caller 38 (Charlie):  
 Let me tell you something. You turn on the TV.
 
 [02:40:19] Art Bell:  
 No, now answer the question, Charles. Answer, answer the question.
 
-[02:40:22] Caller 39 (Charlie):  
+[02:40:22] Caller 38 (Charlie):  
 Let me tell you something. You turn on the TV any day of the week, and what will you see? Husband blows away family, upset. You see that every single day of the week.
 
 [02:40:31] Art Bell:  
 Yeah, but we're talking about simple misdemeanor arrests here for domestic trouble, one way or the other.
 
-[02:40:38] Caller 39 (Charlie):  
+[02:40:38] Caller 38 (Charlie):  
 Violence and disorder is violence and disorder, and you might have said, "I wish somebody would have stopped some of these other violent guys." But that's the difference between you guys. You guys don't like if you guys don't like to be inconvenienced. You guys had to wait five days to pick up a gun. Oh, that's terrible! I don't want to wait five days, no matter how many criminals get guns in that five-day period. You don't want to wait.
 
 [02:40:57] Art Bell:  
@@ -2269,289 +2293,289 @@ All right, well, we'll have to hold it right there because time is gone merciful
 [02:42:26] Art Bell:  
 And it's a good morning to be here. Lots going on. That missile photograph on the web page, `www.artbell.com`. Is it a missile? I don't know. It's something long, cylindrical, with a flare coming out the back. Might be a missile. Timing and the place are all right. You decide for yourself. All right. Well, let's see what more trouble we can get in this morning. East of the Rockies, you're on the air. Hi.
 
-[02:42:54] Caller 40 (Debbie Conservative):  
+[02:42:54] Caller 39 (Debbie Conservative):  
 Hi, Art.
 
 [02:42:55] Art Bell:  
 How are you?
 
-[02:42:55] Caller 40 (Debbie Conservative):  
+[02:42:55] Caller 39 (Debbie Conservative):  
 It's good to have you back from Russia.
 
 [02:42:57] Art Bell:  
 Well, thank you. It's always good to get back from Russia, I guess.
 
-[02:43:01] Caller 40 (Debbie Conservative):  
+[02:43:01] Caller 39 (Debbie Conservative):  
 Yeah, this is Debbie Conservative from Missouri.
 
 [02:43:05] Art Bell:  
 See, did you hear Troy a little while ago?
 
-[02:43:08] Caller 40 (Debbie Conservative):  
+[02:43:08] Caller 39 (Debbie Conservative):  
 Yeah, I just love to hear you guys talk. He's funny.
 
 [02:43:13] Art Bell:  
 Yes, he is, and that's a good way to put it.
 
-[02:43:15] Caller 40 (Debbie Conservative):  
+[02:43:15] Caller 39 (Debbie Conservative):  
 Yes. Well, first of all, I must have missed something because I can't understand why they're hassling the man with the rats in Billings.
 
 [02:43:27] Art Bell:  
 Well, I guess you know it's in a motel.
 
-[02:43:30] Caller 40 (Debbie Conservative):  
+[02:43:30] Caller 39 (Debbie Conservative):  
 Okay.
 
 [02:43:30] Art Bell:  
 And then some of the other patrons were encountering big rats, and-
 
-[02:43:35] Caller 40 (Debbie Conservative):  
+[02:43:35] Caller 39 (Debbie Conservative):  
 You mean like wild ones or something?
 
 [02:43:39] Art Bell:  
 Well, when you're in a motel room, and something as big as a cat-that's a rat. You know, you're not probably happy about that.
 
-[02:43:51] Caller 40 (Debbie Conservative):  
+[02:43:51] Caller 39 (Debbie Conservative):  
 Right.
 
 [02:43:51] Art Bell:  
 Seeing that.
 
-[02:43:52] Caller 40 (Debbie Conservative):  
+[02:43:52] Caller 39 (Debbie Conservative):  
 But I mean, if they allow pets, you know, isn't that you know up to the individual?
 
 [02:43:59] Art Bell:  
 Well, let me put it to you this way: we've got a magic act in Las Vegas.
 
-[02:44:04] Caller 40 (Debbie Conservative):  
+[02:44:04] Caller 39 (Debbie Conservative):  
 Oh yeah, the tiger.
 
 [02:44:05] Art Bell:  
 Mm-hmm. And their pets, and I'm sure they're very friendly animals, but I wouldn't know that if I were to encounter one, you know, like in a hotel there in Las Vegas.
 
-[02:44:16] Caller 40 (Debbie Conservative):  
+[02:44:16] Caller 39 (Debbie Conservative):  
 Uh-huh.
 
 [02:44:17] Art Bell:  
 And it'd probably scare the hell out of me. And I imagine that's what happened there.
 
-[02:44:21] Caller 40 (Debbie Conservative):  
+[02:44:21] Caller 39 (Debbie Conservative):  
 Uh-huh.
 
 [02:44:22] Art Bell:  
 It scared people, I'm sure.
 
-[02:44:23] Caller 40 (Debbie Conservative):  
+[02:44:23] Caller 39 (Debbie Conservative):  
 Okay. Well, I think you gotta leave them alone. You know, I mean, but now there's gunfire and everything, and you know, it's-
 
 [02:44:29] Art Bell:  
 Well, it definitely was a wrong move to begin shooting at people.
 
-[02:44:34] Caller 40 (Debbie Conservative):  
+[02:44:34] Caller 39 (Debbie Conservative):  
 Oh yeah. Uh-huh.
 
 [02:44:34] Art Bell:  
 Wrong move there.
 
-[02:44:36] Caller 40 (Debbie Conservative):  
+[02:44:36] Caller 39 (Debbie Conservative):  
 And then just a comment through you to Charlie Liberal. I just feel like sometimes the people that follow the Democratic ideals
 
 [02:44:52] Art Bell:  
 Mm-hmm.
 
-[02:44:52] Caller 40 (Debbie Conservative):  
+[02:44:52] Caller 39 (Debbie Conservative):  
 Tend to want to shove their children off on the village
 
 [02:44:57] Art Bell:  
 Yeah.
 
-[02:44:58] Caller 40 (Debbie Conservative):  
+[02:44:58] Caller 39 (Debbie Conservative):  
 And become a little bit dependent and-
 
 [02:45:02] Art Bell:  
 I think-
 
-[02:45:02] Caller 40 (Debbie Conservative):  
+[02:45:02] Caller 39 (Debbie Conservative):  
 Want government to solve their problems
 
 [02:45:04] Art Bell:  
 Yeah.
 
-[02:45:04] Caller 40 (Debbie Conservative):  
+[02:45:04] Caller 39 (Debbie Conservative):  
 And take care of them.
 
 [02:45:05] Art Bell:  
 I think Charlie needs some loving.
 
-[02:45:07] Caller 40 (Debbie Conservative):  
+[02:45:07] Caller 39 (Debbie Conservative):  
 Yeah, he is. You know, he and I don't think you should go to that for the government. Go to his own family, and I believe.
 
 [02:45:17] Art Bell:  
 Why? I think that is where Charlie gets his loving from the government.
 
-[02:45:20] Caller 40 (Debbie Conservative):  
+[02:45:20] Caller 39 (Debbie Conservative):  
 Yeah, well, that's not right.
 
 [02:45:22] Art Bell:  
 No, no, it isn't. It's not even decent. Thank you very much for the call, West of the Rockies. You're on the air. Hello.
 
-[02:45:29] Caller 41 (Jeff):  
+[02:45:29] Caller 40 (Jeff):  
 Hello, Art Bell.
 
 [02:45:30] Art Bell:  
 Yes.
 
-[02:45:32] Caller 41 (Jeff):  
+[02:45:32] Caller 40 (Jeff):  
 My name is Jeff from California.
 
 [02:45:34] Art Bell:  
 Yes, sir.
 
-[02:45:36] Caller 41 (Jeff):  
+[02:45:36] Caller 40 (Jeff):  
 There was an AP story that went across the air on Monday, about Louis Farrakhan, and in-
 
 [02:45:42] Art Bell:  
 $1 billion, right?
 
-[02:45:43] Caller 41 (Jeff):  
+[02:45:43] Caller 40 (Jeff):  
 Yes, $1 billion from Muammar Gaddafi,
 
 [02:45:46] Art Bell:  
 And he wants to bring $1 billion in.
 
-[02:45:48] Caller 41 (Jeff):  
+[02:45:48] Caller 40 (Jeff):  
 Yes, and I would like to allege that this is a payoff for TWA 800, and the Downing.
 
 [02:45:56] Art Bell:  
 No, it couldn't be because they were talking about this. Remember back when? You remember back when Farrakhan went over there?
 
-[02:46:04] Caller 41 (Jeff):  
+[02:46:04] Caller 40 (Jeff):  
 Uh huh.
 
 [02:46:04] Art Bell:  
 It was arranged for then.
 
-[02:46:06] Caller 41 (Jeff):  
+[02:46:06] Caller 40 (Jeff):  
 Uh-huh.
 
 [02:46:07] Art Bell:  
 So.
 
-[02:46:08] Caller 41 (Jeff):  
+[02:46:08] Caller 40 (Jeff):  
 It was arranged for, but is it? It is interesting that it happens now that he asked permission from the government after the downing.
 
 [02:46:15] Art Bell:  
 Bring in the the $1 billion. Yeah.
 
-[02:46:19] Caller 41 (Jeff):  
+[02:46:19] Caller 40 (Jeff):  
 So-
 
 [02:46:20] Art Bell:  
 I don't- I don't necessarily. I don't see how you can relate them.
 
-[02:46:24] Caller 41 (Jeff):  
+[02:46:24] Caller 40 (Jeff):  
 Okay. Well, I think Farrakhan has three reasons for this, and the first one is because of the Israeli jet that was supposed to take off at a similar time as the TWA 800.
 
 [02:46:37] Art Bell:  
 That's a true statement.
 
-[02:46:39] Caller 41 (Jeff):  
+[02:46:39] Caller 40 (Jeff):  
 Also for the money, and I think eventually wants to start a race war. And I'd like to quote a New Yorker article that says Farrakhan is a man of visions. Just weeks before the march, that's the Million Man March. He told a congregation of Washington D.C. church about the Mother Wheel, a heavily armed spaceship the size of a city, which will rain destruction upon white America and save those who embrace the Nation of Islam.
 
 [02:47:06] Art Bell:  
 He did say that, yes.
 
-[02:47:07] Caller 41 (Jeff):  
+[02:47:07] Caller 40 (Jeff):  
 And I just think that the coincidence is amazing, and I think that it should be looked into further.
 
 [02:47:14] Art Bell:  
 Well, I would imagine people are looking into it.
 
-[02:47:17] Caller 41 (Jeff):  
+[02:47:17] Caller 40 (Jeff):  
 Yeah.
 
 [02:47:18] Art Bell:  
 I appreciate your call, sir. Thank you, and have a good morning. $1 billion. Now Farrakhan could go a long way with $1 billion. Wants to organize the black people in America with $1 billion. I wonder if they're going to let them bring it in. Wildcard line, you're on the air. Hi.
 
-[02:47:41] Caller 42:  
+[02:47:41] Caller 41:  
 Hey, is this Brent Denver?
 
 [02:47:43] Art Bell:  
 Yes, sir.
 
-[02:47:43] Caller 42:  
+[02:47:43] Caller 41:  
 How's it going?
 
 [02:47:44] Art Bell:  
 It goes. It goes quite well, actually.
 
-[02:47:47] Caller 42:  
+[02:47:47] Caller 41:  
 Good. I got an interesting little ditty for you.
 
 [02:47:50] Art Bell:  
 Okay.
 
-[02:47:50] Caller 42:  
+[02:47:50] Caller 41:  
 I got a question. Actually, it's kind of a statement. Have you noticed with the two power outages we've had on the West Coast?
 
 [02:47:59] Art Bell:  
 Yes.
 
-[02:48:00] Caller 42:  
+[02:48:00] Caller 41:  
 The train derailment.
 
 [02:48:02] Art Bell:  
 Right.
 
-[02:48:02] Caller 42:  
+[02:48:02] Caller 41:  
 And now the downing of the possible missile TWA.
 
 [02:48:06] Art Bell:  
 Right.
 
-[02:48:07] Caller 42:  
+[02:48:07] Caller 41:  
 We may. We may have a war, but it's not going to be in a foreign country. It may on our own soil.
 
 [02:48:14] Art Bell:  
 Oh, I hope that's not true.
 
-[02:48:16] Caller 42:  
+[02:48:16] Caller 41:  
 Look at Louis Farrakhan, like you just got done saying.
 
 [02:48:19] Art Bell:  
 Yeah.
 
-[02:48:19] Caller 42:  
+[02:48:19] Caller 41:  
 He just got all this money from Gaddafi.
 
 [02:48:22] Art Bell:  
 Well, he doesn't have it yet.
 
-[02:48:23] Caller 42:  
+[02:48:23] Caller 41:  
 Yeah.
 
 [02:48:24] Art Bell:  
 He wants to bring it in. Yeah, I. You know, that's the worst scenario of them all. A foreign enemy, that we can handle. A domestic war, whether it be a race war, whether it be a revolutionary sort of war, the nutball cases out there, terrorists internally, whatever it is, it's the worst scenario. It will rip this country up faster than anything else I can think of.
 
-[02:48:51] Caller 42:  
+[02:48:51] Caller 41:  
 All you need is is 30 terrorists.
 
 [02:48:53] Art Bell:  
 Yep.
 
-[02:48:54] Caller 42:  
+[02:48:54] Caller 41:  
 30 terrorists in the United States and the United States fall.
 
 [02:48:56] Art Bell:  
 And money.
 
-[02:48:57] Caller 42:  
+[02:48:57] Caller 41:  
 Yep. Mr. Clinton is trying to disarm the public. Our first line of defense is the public. Then comes your military.
 
 [02:49:07] Art Bell:  
 Mm-hmm. I agree.
 
-[02:49:10] Caller 42:  
+[02:49:10] Caller 41:  
 But that's something for y'all to sleep on.
 
 [02:49:11] Art Bell:  
@@ -2560,193 +2584,199 @@ All right. Thank you. We're not sleep on. No, he's right. He certainly is correc
 [02:50:00] Art Bell:  
 First-time caller line, you're on the air. Hello.
 
-[02:50:02] Caller 43 (Greg):  
+[02:50:02] Caller 42 (Greg):  
 Hi, Art. This is Greg in Oklahoma City. How you doing?
 
 [02:50:05] Art Bell:  
 I'm doing all right.
 
-[02:50:06] Caller 43 (Greg):  
+[02:50:06] Caller 42 (Greg):  
 I sent you a fax a few weeks ago. I think caught your attention about flowers on the wall in Amarillo, Texas.
 
 [02:50:11] Art Bell:  
 Oh, that's right. Yes.
 
-[02:50:12] Caller 43 (Greg):  
+[02:50:12] Caller 42 (Greg):  
 Oh, I think the most beautiful women in the world are in the Texas Panhandle. A lot of the stories I could tell you.
 
 [02:50:18] Art Bell:  
 I could tell stories too, but I won't.
 
-[02:50:20] Caller 43 (Greg):  
+[02:50:20] Caller 42 (Greg):  
 Let's not, shall we?
 
 [02:50:21] Art Bell:  
 No, that's right.
 
-[02:50:22] Caller 43 (Greg):  
+[02:50:22] Caller 42 (Greg):  
 I sent you a fax a few moments ago about the passing of Greg Morris.
 
 [02:50:25] Art Bell:  
 Before we get to that, my Air Force years were precious years in more ways than one.
 
-[02:50:29] Caller 43 (Greg):  
+[02:50:29] Caller 42 (Greg):  
 I visited the old Air Force base in Amarillo just a few months ago, and it's now a ghost town. There's basically nothing left of it.
 
 [02:50:36] Art Bell:  
 Well, they got. Do they still have the red red white towers there?
 
-[02:50:41] Caller 43 (Greg):  
+[02:50:41] Caller 42 (Greg):  
 No, sir. As I recall, it was been torn down, and they've replaced it now with a with something else. Their claim to fame now is being some sort of secondary or tertiary landing site for the space shuttle in case of something, you know, bad happening because it is such a long runway.
 
 [02:50:57] Art Bell:  
 Oh, now that's something. That's interesting.
 
-[02:50:59] Caller 43 (Greg):  
+[02:50:59] Caller 42 (Greg):  
 That's Amarillo trivia for you.
 
 [02:51:01] Art Bell:  
 Thank you.
 
-[02:51:02] Caller 43 (Greg):  
+[02:51:02] Caller 42 (Greg):  
 If I could put something positive with all the Farrakhan talk on the air,
 
 [02:51:06] Art Bell:  
 Sure.
 
-[02:51:07] Caller 43 (Greg):  
+[02:51:07] Caller 42 (Greg):  
 This morning, the passing yesterday of Greg Morris.
 
 [02:51:10] Art Bell:  
 Yes.
 
-[02:51:10] Caller 43 (Greg):  
+[02:51:10] Caller 42 (Greg):  
 I don't know about you, but you know, as a redneck Texan growing up in the 1960s and 1970s, I've always thought that Greg Morris, through his character as Barney on Mission Impossible, and also Nichelle Nichols,
 
 [02:51:23] Art Bell:  
 Right,
 
-[02:51:23] Caller 43 (Greg):  
+[02:51:23] Caller 42 (Greg):  
 As her role of Lieutenant Uhura on Star Trek,
 
 [02:51:25] Art Bell:  
 Right,
 
-[02:51:26] Caller 43 (Greg):  
+[02:51:26] Caller 42 (Greg):  
 To me, did more to improve race relations than you know anyone I can think of. Nearly, I hope that doesn't sound trite, and it's kind of silly that through the efforts of you know such people, you know who have seriously tried to improve race relations, that it's been achieved through you know something of the sort of TV programs. But if you think about it, back in those days, you know Barney and Lieutenant Uhura, being black people extremely intelligent and people of great power, I can recall some of the older folks in my family having to draw you know jaws hit the floor, you know at the thought of such a thing. But it sure adjusted my attitude.
 
 [02:52:02] Art Bell:  
 To me, the best way to improve race relations is not to dwell on them, and the people that hurt us most are the ones on the radio and elsewhere that do nothing but dwell on racism. Period. And at any turn of an argument, will accuse somebody of being a racist.
 
-[02:52:23] Caller 43 (Greg):  
+[02:52:23] Caller 42 (Greg):  
 Were you around? I'm forgiving. Were you around in the late '60s and early '70s? Were you a fan of Mission Impossible and Star Trek?
 
 [02:52:30] Art Bell:  
 Well, yes, I watched both, and I've been a Trekkie, and I still am.
 
-[02:52:35] Caller 43 (Greg):  
+[02:52:35] Caller 42 (Greg):  
 Do you recall a little bit of social shock at seeing, you know, Barney and Lieutenant Uhura being in positions of such power and being, you know, handsome and intelligent and educated and very noble beings? Sure. I think that did so much, and I'm personally going to miss, you know, Mr. Morris. I think he, I hope he's resting in peace with a smile on his face now, because I think he did well his time here on Earth.
 
 [02:52:58] Art Bell:  
 Well, that's that's a that's a very good thing to say of him, and I'm sure when if he's hearing it now, he's smiling.
 
-[02:53:04] Caller 43 (Greg):  
+[02:53:04] Caller 42 (Greg):  
 Thank you so much.
 
 [02:53:05] Art Bell:  
 Thank you. Take care. Yeah, I try not to dwell on race problems, and I think that's one answer that we dwell on it too damn much, and that ends up causing problems. You know, there's a little bit of out of sight, out of mind kind of psychology at work here. I'm not saying it shouldn't be discussed when it is a problem. Heaven knows we've done that, but not to dwell on it all the time. First-time caller line, you're on the air.
 
-[02:53:40] Caller 44 (Carl):  
-Yes. Good morning, Art. This is Carl in KOMO Province.
+[02:53:40] Caller 43 (Carl):  
+Yes. Good morning, Art. This is Carl in KOMO Province. How are you?
 
 [02:53:43] Art Bell:  
-How are you? Yes, I'm just fine.
+Yes, I'm just fine.
 
-[02:53:45] Caller 44 (Carl):  
+[02:53:45] Caller 43 (Carl):  
 Good. I'm glad to hear that, Art. I've been a long-time listener. I if I fail to catch anything in the way of a Cuba connection on this flight 800. Please check me if I'm wrong, but I'm wondering since they have downed aircraft in the past, I'm wondering if there's any possible connection between Cuba and flight 800.
 
 [02:54:07] Art Bell:  
 Well, that's one area of imagination. Sure, there could be. There could be. The Cubans have always been troublemakers, up to this kind of thing, financing it at least, training people to do it possibly, certainly with access to the kind of hardware it take to do the job. So yeah, could be.
 
-[02:54:29] Caller 44 (Carl):  
-Well, I don't know if this has been discussed or not. Have you had another caller contact you with the same thought? I'll
+[02:54:29] Caller 43 (Carl):  
+Well, I don't know if this has been discussed or not. Have you had another caller contact you with the same thought?
 
 [02:54:36] Art Bell:  
-Tell you this: if it were proven, it would be the end of Castro's regime in Cuba, forthwith.
+I'll tell you this: if it were proven, it would be the end of Castro's regime in Cuba, forthwith.
 
-[02:54:43] Caller 44 (Carl):  
-Well, I'm surprised it didn't end quite some time ago, but I can't help but think about that, particularly on that commemorative flight that Cuban refugees made. What was it back about six months ago? Yep. And I just wondered if there could possibly be a connection there.
+[02:54:43] Caller 43 (Carl):  
+Well, I'm surprised it didn't end quite some time ago, but I can't help but think about that, particularly on that commemorative flight that Cuban refugees made. What was it back about six months ago?
+
+[02:54:56] Art Bell:  
+Yep.
+
+[02:54:57] Caller 43 (Carl):  
+And I just wondered if there could possibly be a connection there.
 
 [02:55:00] Art Bell:  
 Good thinking.
 
-[02:55:01] Caller 44 (Carl):  
+[02:55:01] Caller 43 (Carl):  
 So, anyway, Art, I appreciate the time and you're allowing me to express that thought, and I hope it's food for thought on those who are no doubt wishing for a domestic part of the equation here. I feel that some of this is orchestrated to bring the U.S. population under total control, and I mean specifically a United Nations effort of some sort. I may be paranoid, and I think I've talked to you before on this same subject. And this is what I fear, and I think that the elections coming up are going to be a watershed in determining specifically what kind of country this is. Is it one-
 
 [02:55:39] Art Bell:  
 If, if, sir, you've talked to me before on the subject, then you shouldn't be on the first-time caller line.
 
-[02:55:45] Caller 44 (Carl):  
+[02:55:45] Caller 43 (Carl):  
 Oh, I must. God, I must have must have misdialed. As I say, I haven't.
 
 [02:55:49] Art Bell:  
 All right. Well, listen, I've got to run. Then thank you very much for the call, but that is for first-time callers only. Area code 702-727-1222. So you got to actually listen to what people say to West of the Rockies, you're on the air. Hello.
 
-[02:56:08] Caller 45 (Don):  
+[02:56:08] Caller 44 (Don):  
 Howdy. Here I've been sitting, being good, not calling on the first-time caller line. This gag gets through.
 
 [02:56:14] Art Bell:  
 Well, I caught him though, didn't I?
 
-[02:56:15] Caller 45 (Don):  
+[02:56:15] Caller 44 (Don):  
 Yeah, you did. I heard that when he, as soon as he said, I thought I discussed this with you before. I was like, yeah.
 
 [02:56:21] Art Bell:  
 You know, there's a lot of talk show hosts, and they sit and for whatever number of hours they're on the air, they just sort of push buttons and let people make little speeches, and they don't even sit there and really listen to what the person is saying. You actually have to listen to the people that you put on the air.
 
-[02:56:38] Caller 45 (Don):  
+[02:56:38] Caller 44 (Don):  
 Oh yeah, I get the vision of you actually sitting there paying attention, not the like the guy who sits there on the Wayne's World show where he was getting slapped around by Wayne and his buddy Garth and didn't even realize it on the air.
 
 [02:56:53] Art Bell:  
 Yeah, yep, that's me.
 
-[02:56:54] Caller 45 (Don):  
+[02:56:54] Caller 44 (Don):  
 Well, I just wanted to say a couple things about good old Charlie Liberal. I couldn't hardly stand sitting there listening to him.
 
 [02:57:02] Art Bell:  
 It's so repetitive and so predictable that I guess I'm getting. It's almost like an immunity, you know, when you get hit with something so many times, you finally start getting immune to it. It's just sort of like la da da da. You guys, you guys, you cruel guys, you child killers, blah blah blah.
 
-[02:57:21] Caller 45 (Don):  
+[02:57:21] Caller 44 (Don):  
 That was getting kind of repugnant to me. The idea that I would ever allow my grandparents or my children or anybody to suffer because of what I believed it just made me feel like he was calling me dirt other bad words.
 
 [02:57:38] Art Bell:  
 Yeah, he was. Yeah, he was.
 
-[02:57:39] Caller 45 (Don):  
+[02:57:39] Caller 44 (Don):  
 Yeah. Another thing on the TWA, there's a picture of the rocket. I haven't seen the picture or missile going up from the water. Has anybody looked at any pictures of the water to see what was down there?
 
 [02:57:55] Art Bell:  
 You mean, as in, like a submarine or a boat or yeah,
 
-[02:57:58] Caller 45 (Don):  
+[02:57:58] Caller 44 (Don):  
 Or anything?
 
 [02:58:01] Art Bell:  
 I would think. Well, the photographs they have were taken from ground level, and you've got to bear in mind that if something was shot toward that airplane, it had to be quite a number of miles out at sea. So, the line of sight would not have allowed that, and there is no such photograph that I know of, or even evidence, eyewitness evidence of somebody, you know, on the ocean. So we don't know anything about that. But a missile would have been seen because of the altitude.
 
-[02:58:30] Caller 45 (Don):  
+[02:58:30] Caller 44 (Don):  
 Yeah, it was Hoagland. He said it was at the Terminator.
 
 [02:58:33] Art Bell:  
 Ah, it was. That's correct. Of course, it was at the Terminator. The aircraft was in sunlight, but on the ground, it was already virtually dark. In other words, that gray area between dusk and full darkness.
 
-[02:58:46] Caller 45 (Don):  
+[02:58:46] Caller 44 (Don):  
 Absolutely. Well, there's one other thing I wanted to talk about since I'm a police officer and I.
 
 [02:58:51] Art Bell:  
 Oh, no kidding. Can you hold on?
 
-[02:58:53] Caller 45 (Don):  
+[02:58:53] Caller 44 (Don):  
 Sure.
 
 [02:58:53] Art Bell:  
@@ -2755,439 +2785,457 @@ All right, officers, stay right there. And we'll be right back to you.
 [02:59:41] Art Bell:  
 Somebody faxed me the other night and said, you know, women, they ought to come with a set of instructions. That's true. There's something we'll never understand, much like the Kennedy assassination, the disappearance of Judge Crater, probably the TWA thing. There's lots of things we will never know about. Women are no doubt one of those. All right, the man who just before the break identified himself as an officer of law. Back on the air again.
 
-[03:00:30] Caller 45 (Don):  
+[03:00:30] Caller 44 (Don):  
 Howdy, my name's Don, and I'm in Forks. And if you can guess what state I'm in, you win the prize.
 
 [03:00:36] Art Bell:  
 Did you say Forks?
 
-[03:00:38] Caller 45 (Don):  
+[03:00:38] Caller 44 (Don):  
 Exactly.
 
 [03:00:40] Art Bell:  
 North Dakota,
 
-[03:00:42] Caller 45 (Don):  
+[03:00:42] Caller 44 (Don):  
 Washington,
 
 [03:00:43] Art Bell:  
 Washington, Forks, Washington.
 
-[03:00:45] Caller 45 (Don):  
+[03:00:45] Caller 44 (Don):  
 Absolutely. Really? Yeah, we're out here on the corner of the peninsula, and because of the mountains and the way, I can only get you on Oregon stations. Little scratchy.
 
 [03:00:56] Art Bell:  
 If I wanted to have some of my listeners arrested, could you help?
 
-[03:00:59] Caller 45 (Don):  
+[03:00:59] Caller 44 (Don):  
 Well, we'd have to talk about that later. But all
 
 [03:01:03] Art Bell:  
 Right, that's fine. We'll have a private communication. I don't want them to serve a lot of time, you know. Just.
 
-[03:01:11] Caller 45 (Don):  
+[03:01:11] Caller 44 (Don):  
 Yeah, I can think of a few that probably deserve to be in there for a few weeks anyway.
 
 [03:01:15] Art Bell:  
 Exactly.
 
-[03:01:16] Caller 45 (Don):  
+[03:01:16] Caller 44 (Don):  
 Yeah, we'll let them see what it's like to live on the government government dole there.
 
 [03:01:20] Art Bell:  
 That's right. That's right. Really on the dole.
 
-[03:01:22] Caller 45 (Don):  
+[03:01:22] Caller 44 (Don):  
 Yeah, three hots and a cot.
 
 [03:01:23] Art Bell:  
 You got it.
 
-[03:01:25] Caller 45 (Don):  
+[03:01:25] Caller 44 (Don):  
 Well, the two things I wanted to talk about, near and dear to my heart, are both involve personal liberty: are firearms and narcotics drugs.
 
 [03:01:35] Art Bell:  
 Okay.
 
-[03:01:36] Caller 45 (Don):  
+[03:01:36] Caller 44 (Don):  
 I am not a user of narcotics. Never have. Never will. Because they are illegal, I do arrest those who use them, deal in them, transport the whole nine yards. But I'm very much like Harry Browne on this subject. I believe that because of personal liberty and government just does not work on this subject. I think that, well, I would say legalization would probably be the only real safe way to end the quote unquote war on drugs and actually kind of declare victory. We've won, but you know.
 
 [03:02:13] Art Bell:  
 Well, I guess you wouldn't have to make any more arrests.
 
-[03:02:18] Caller 45 (Don):  
+[03:02:18] Caller 44 (Don):  
 No, not on that. You know, not on that subject. I would say that, and it would, I think, believe. I believe it would bring down drug use actually because of the two most commonly used drugs. You know, well, not counting caffeine. You know, being nicotine and alcohol. Society pressure has brought down the use of those, not any laws about them.
 
 [03:02:41] Art Bell:  
 You know, I have come to the point in this argument of legalization of drugs where I would like to see a test, maybe one state in these U.S. of A. These combined states, where we would legalize drugs and watch and see what happens.
 
-[03:02:56] Caller 45 (Don):  
+[03:02:56] Caller 44 (Don):  
 Oh, I would. I would like to see it too. You know, I've seen people's you know rap sheets, of course, and I saw a man who had three counts of attempted murder, where he had tried to you know he's actually shot people in the back. He spent 18 months in jail for those total. Yeah. He had one count of possession of marijuana, spent 22 months in jail. Now,
 
 [03:03:17] Art Bell:  
 Well, let me ask you this: when you encounter a teenager or a young person, fairly young person, and they've got a joint or a small amount of marijuana, what do you do?
 
-[03:03:27] Caller 45 (Don):  
+[03:03:27] Caller 44 (Don):  
 Well, we have a zero tolerance. So I, well, I have limited authority over children who are not members of my community. So, because I work on an Indian reservation.
 
 [03:03:40] Art Bell:  
 Oh, I see.
 
-[03:03:41] Caller 45 (Don):  
-If they are, if they are non-members, non-tribal members, I will arrest them and or detain them, administratively detain them, until a sheriff will get down there, and then it's up to the sheriff whatever he's going to do. I see. Our children, I take it into evidence, give them, issue them a ticket because we have no facilities for children. We don't have enough money for it, and then I will take them to their parents' home or grandparents' or whoever can take care of them.
+[03:03:41] Caller 44 (Don):  
+If they are, if they are non-members, non-tribal members, I will arrest them and or detain them, administratively detain them, until a sheriff will get down there, and then it's up to the sheriff whatever he's going to do.
+
+[03:03:54] Art Bell:  
+I see.
+
+[03:03:55] Caller 44 (Don):  
+Our children, I take it into evidence, give them, issue them a ticket because we have no facilities for children. We don't have enough money for it, and then I will take them to their parents' home or grandparents' or whoever can take care of them.
 
 [03:04:09] Art Bell:  
 Where no doubt good things do not happen.
 
-[03:04:12] Caller 45 (Don):  
+[03:04:12] Caller 44 (Don):  
 No doubt.
 
 [03:04:13] Art Bell:  
 Ah, and on guns.
 
-[03:04:16] Caller 45 (Don):  
+[03:04:16] Caller 44 (Don):  
 Oh, I believe anybody should be able to own whatever they wish, I have no no compunctions at all about that. I think that you have not only a right but an obligation to protect yourself. You were saying that in urban areas, it's you know, cops can get there quicker. But I had a friend who she called me after she called the Seattle police with a nine one one disconnect, and I got there 30 minutes before the Seattle police.
 
 [03:04:45] Art Bell:  
 Well, well, okay, but again, you're enforcing on a reservation, right? In downtown Seattle, that might not be true.
 
-[03:04:53] Caller 45 (Don):  
+[03:04:53] Caller 44 (Don):  
 No, no, no, it's-
 
 [03:04:56] Art Bell:  
 But if you know if you live out in the country, I mean, you're living with certain realities, and there's drive time, and the density of patrol is not that great, and so if you want to, if you want protection, you better protect yourself.
 
-[03:05:09] Caller 45 (Don):  
+[03:05:09] Caller 44 (Don):  
 Oh, absolutely! You know the police were not designed as a primary protective force; they were designed to supplement, you know, people's own protection of themselves. I wouldn't want my grandmother or mother to have to wait, you know, even two minutes on somebody trying to get there to them. I expect them to be able to defend themselves instantly if some crazy guy was trying to bust through their windows or whatnot. And as far as this argument of the militia goes, the National Guard was federalized, I believe, in the '60s or '50s, which means that's no longer a local force; that's national, and therefore they're no longer the militia.
 
 [03:05:47] Art Bell:  
 I appreciate your call, sir.
 
-[03:05:49] Caller 45 (Don):  
+[03:05:49] Caller 44 (Don):  
 Thank you.
 
 [03:05:50] Art Bell:  
 Thank you, and take care. In the state of Washington. Yeah, I mean it's just common sense. If you're out in the country, it's certain drive time, response time to get to you. And if you have need to protect yourself, you've got to protect yourself. That's all there is to it. Or else, by the time they get there, it's all over. You know, and you're not going to have anything to say. Don't be any court date. You'd be dead. So it's just it's obvious. It's a no-brainer. First-time caller line, you're on the air. Hi.
 
-[03:06:20] Caller 46:  
+[03:06:20] Caller 45:  
 Hey.
 
 [03:06:21] Art Bell:  
 Hey.
 
-[03:06:22] Caller 46:  
+[03:06:22] Caller 45:  
 How you doing, bud?
 
 [03:06:24] Art Bell:  
 Well, all right.
 
-[03:06:26] Caller 46:  
+[03:06:26] Caller 45:  
 I don't believe I don't come to my original.
 
 [03:06:29] Art Bell:  
 Do the wild thing at 702-727-1295. Okay, well, you're out of here. You're out of here. You see, when you use bad language, and he used the f word, he used the f word. You're out of here, mute. I mean, there's no second chance. You come on here and use the f word, intentionally, unintentionally, or however it comes out of your mouth, and you're history, brother, you're out of here. And moreover, it doesn't do you any good because I have a wonderful memory for voices, and I don't let you back on the air. Moreover, your effort at foul language didn't make it on the air because we have a tape delay. You know, for people like you, east of the Rockies, you're on the air. Hello.
 
-[03:07:16] Caller 47 (Mike):  
-Good morning, Art. Good morning to you, Mike in Blair, Nebraska. Yes, sir. Hey, the Flight 800 thing about a week, maybe a week and a half ago, in the Omaha World-Herald, there was a story, and I think it was off the AP wire. I'm not sure where it came from, but it was an FBI official claiming that they found that mostly eyewitnesses were not credible. He said of all the eyewitnesses that they interviewed, they only found about three or four to be credible witnesses, and those happened to be the three or four that did not see a missile. And I thought that was very interesting that they would discount the
+[03:07:16] Caller 46 (Mike):  
+Good morning, Art.
+
+[03:07:18] Art Bell:  
+Good morning to you.
+
+[03:07:19] Caller 46 (Mike):  
+Mike in Blair, Nebraska.
+
+[03:07:20] Art Bell:  
+Yes, sir.
+
+[03:07:21] Caller 46 (Mike):  
+Hey, the Flight 800 thing about a week, maybe a week and a half ago, in the Omaha World-Herald, there was a story, and I think it was off the AP wire. I'm not sure where it came from, but it was an FBI official claiming that they found that mostly eyewitnesses were not credible. He said of all the eyewitnesses that they interviewed, they only found about three or four to be credible witnesses, and those happened to be the three or four that did not see a missile. And I thought that was very interesting that they would discount the hundred.
 
 [03:08:01] Art Bell:  
-Hundred. What about the military officers who were on a commercial flight and said it was a missile?
+Well, what about the military officers who were on a commercial flight and said it was a missile?
 
-[03:08:08] Caller 47 (Mike):  
+[03:08:08] Caller 46 (Mike):  
 I guess
 
 [03:08:09] Art Bell:  
 How did they discred? Not credible,
 
-[03:08:11] Caller 47 (Mike):  
+[03:08:11] Caller 46 (Mike):  
 Huh? Well, according to this FBI guy, you know, they just discounted said most of these people probably had heard things on the news or whatever. And well, I'm sure there was a lot of that. Where they were making up their stories.
 
 [03:08:24] Art Bell:  
 Yep, I'm sure there was a lot of that. There always is.
 
-[03:08:27] Caller 47 (Mike):  
+[03:08:27] Caller 46 (Mike):  
 But but why would you just go with the few and discount the many? You know, it seems very strange.
 
 [03:08:35] Art Bell:  
 Well, maybe because you're trying to get something to come out the way you want the press. I don't know.
 
-[03:08:40] Caller 47 (Mike):  
+[03:08:40] Caller 46 (Mike):  
 Well, I would. Yeah, I guess that would be it. I
 
 [03:08:44] Art Bell:  
 Find it strange that the media, in the very beginning, interviewed zillions of people who claimed they saw a missile, and then all of a sudden, all of that just disappeared.
 
-[03:08:59] Caller 47 (Mike):  
+[03:08:59] Caller 46 (Mike):  
 Just disappeared. Strange. Hopefully, we're going to get to the bottom of this eventually. I don't know that we will, but I think America wants the answers.
 
 [03:09:11] Art Bell:  
 Well, the longer it goes on, the less likely it is we will ever get an answer. It's like it's just like it's just like homicides. If they don't solve them generally in the first hours or days, they the the rate of conclusion successful conclusion to an investigation goes way down.
 
-[03:09:32] Caller 47 (Mike):  
+[03:09:32] Caller 46 (Mike):  
 Mm Mm-hmm.
 
 [03:09:33] Art Bell:  
 Mm-hmm. So,
 
-[03:09:34] Caller 47 (Mike):  
+[03:09:34] Caller 46 (Mike):  
 Speaking of credibility, I just saw on one of the tabloids this morning. I was in a store, and they had a picture on the front page of the Martian life forms, and it looked like a blown up picture of a some sort of insect, a fly or something. Really? And at the bottom of the front page, they had the face, the Mar, the Martian, the face on Mars.
 
 [03:10:03] Art Bell:  
 Yes.
 
-[03:10:04] Caller 47 (Mike):  
+[03:10:04] Caller 46 (Mike):  
 Yes. And I just bought Mark Carlotto's book last week, as a matter of fact.
 
 [03:10:08] Art Bell:  
 Oh yes.
 
-[03:10:08] Caller 47 (Mike):  
+[03:10:08] Caller 46 (Mike):  
 Which is you know very credible and goes into quite quite a bit detail about it.
 
 [03:10:14] Art Bell:  
 Or
 
-[03:10:14] Caller 47 (Mike):  
+[03:10:14] Caller 46 (Mike):  
 Is a credible scientist? They stick it in a tabloid, and that kind of, you know, takes away from the credibility of it.
 
 [03:10:21] Art Bell:  
 Yeah. Well, we're look. We're lucky we didn't see the bug you talked about crawling across the face. The way the tabloids do it. I wonder how they could get a bacteria to look like a microscopic chupacabra from Mars. Anyway, west of the Rockies, you're on the air. Hi.
 
-[03:10:45] Caller 48 (Sean):  
+[03:10:45] Caller 47 (Sean):  
 Hi, Art Bell.
 
 [03:10:46] Art Bell:  
 Hello.
 
-[03:10:47] Caller 48 (Sean):  
+[03:10:47] Caller 47 (Sean):  
 I'm in Southworth, Washington.
 
 [03:10:51] Art Bell:  
 Oh, that's where you are.
 
-[03:10:52] Caller 48 (Sean):  
+[03:10:52] Caller 47 (Sean):  
 Yes, sir.
 
 [03:10:53] Art Bell:  
 Okay.
 
-[03:10:54] Caller 48 (Sean):  
+[03:10:54] Caller 47 (Sean):  
 My name is Sean.
 
 [03:10:54] Art Bell:  
 Yes, sir.
 
-[03:10:56] Caller 48 (Sean):  
+[03:10:56] Caller 47 (Sean):  
 Just wanted to say I remember just overhearing the gentleman in Forks, Washington.
 
 [03:11:01] Art Bell:  
 Yes.
 
-[03:11:02] Caller 48 (Sean):  
+[03:11:02] Caller 47 (Sean):  
 Well, I happen to work for the Seattle Police Department.
 
 [03:11:06] Art Bell:  
 Uh-huh.
 
-[03:11:06] Caller 48 (Sean):  
+[03:11:06] Caller 47 (Sean):  
 And one of the things that I do is I take calls from individuals who want response time to their needs in a timely fashion.
 
 [03:11:19] Art Bell:  
 Right.
 
-[03:11:20] Caller 48 (Sean):  
+[03:11:20] Caller 47 (Sean):  
 What I found, and what the department wants to do, is to have everybody accountable for themselves to try to help out the police department.
 
 [03:11:33] Art Bell:  
 Well that makes sense to me in more ways than one not just as a good a policy
 
-[03:11:39] Caller 48 (Sean):  
+[03:11:39] Caller 47 (Sean):  
 In a way of community policing
 
 [03:11:40] Art Bell:  
 Sure.
 
-[03:11:41] Caller 48 (Sean):  
+[03:11:41] Caller 47 (Sean):  
 You know we have individuals that call all the time and say hey we got this Minority, if you will, living in our neighborhood, doing what this gentleman does for a living, of collecting the narcotics, putting people away, but they're wanting us to be there all the time.
 
 [03:12:01] Art Bell:  
 Well, you can't be, and that's why I tell people, look, if somebody is breaking through your window or a door, and you pick up the phone and you call nine one one, by the time you have dialed and begun to report your location, name, if you can even get it all out, how long is it going to take that person to get from the broken window or door to you? Yeah,
 
-[03:12:22] Caller 48 (Sean):  
+[03:12:22] Caller 47 (Sean):  
 We
 
 [03:12:22] Art Bell:  
 Versus versus the response time after the radio call to get the patrol car to the scene of the break-in.
 
-[03:12:29] Caller 48 (Sean):  
+[03:12:29] Caller 47 (Sean):  
 Certainly, and we will get there as fast as we can, as readily as possible. The higher the priority call. What I believe in is what we call life over property. We go over to life-threatening things over the property
 
 [03:12:41] Art Bell:  
 Issues. Of course.
 
-[03:12:42] Caller 48 (Sean):  
+[03:12:42] Caller 47 (Sean):  
 And a lot of people don't consume that. But if I can ask one more question, sir.
 
 [03:12:46] Art Bell:  
 Sure.
 
-[03:12:47] Caller 48 (Sean):  
+[03:12:47] Caller 47 (Sean):  
 Off the side, I know you're amateur radio enthusiast.
 
 [03:12:50] Art Bell:  
 I am.
 
-[03:12:51] Caller 48 (Sean):  
+[03:12:51] Caller 47 (Sean):  
 I don't know. Do you have the time when you were over on your vacation to meet any fellow hams or take take any QSL cards with you? If that's what you do in exchange, or
 
 [03:13:06] Art Bell:  
 I did. I took QSLs. I operated on certain bands that I'm not going to discuss here.
 
-[03:13:12] Caller 48 (Sean):  
+[03:13:12] Caller 47 (Sean):  
 Certainly.
 
 [03:13:13] Art Bell:  
 And I had fun, but I didn't take an HF rig with me. I took VHF UHF.
 
-[03:13:19] Caller 48 (Sean):  
+[03:13:19] Caller 47 (Sean):  
 All right. Well, I'm an enthusiast listener, and I got everybody here at work listening to you, and I enjoy enjoy your programming immensely.
 
 [03:13:27] Art Bell:  
 All right. I thank you for the calls. Matter of fact, I'll tell you what I did. Probably shouldn't, but I will. It is possible when you're on a ship, which is out at sea, you know, away from land, to discern through the auspices of a scanner the ship's operating frequencies. The officers on the ship have one set of UHF radios, and the crew, which mans the lifeboats and the- so forth and so on, has a VHF group of frequencies that they use. And it is possible to discern these frequencies with a scanner and then program them into a handheld. And an individual, not that I would ever do anything like this, of course, an individual can have a great deal of fun talking to the officers and crew of a cruise ship. Again, emphasizing that I, of course, would never do anything like this. I'm just telling you what can be done. Wildcard line, you're on the air. Hello.
 
-[03:14:58] Caller 49:  
+[03:14:58] Caller 48:  
 Hello. Corporate welfare is five times a year more than helping the poor. It costs over $150 billion a year, whereas helping the poor costs 30 billion or so.
 
 [03:15:15] Art Bell:  
 What is corporate welfare?
 
-[03:15:16] Caller 49:  
+[03:15:16] Caller 48:  
 What is corporate well? I don't. It helps to big business. To
 
 [03:15:20] Art Bell:  
 Big business.
 
-[03:15:21] Caller 49:  
+[03:15:21] Caller 48:  
 Financial help, taxpayers' dollars that go to support and prop up and pull out of hot water big businesses.
 
 [03:15:29] Art Bell:  
 Well, sometimes it just plain helps it out. If you help out big business, wouldn't you think it would be true that big business would then provide more jobs?
 
-[03:15:38] Caller 49:  
+[03:15:38] Caller 48:  
 Well, we see that jobs are going out of the country, so we know what big business when they get
 
 [03:15:43] Art Bell:  
 So big and record. Wait a minute now, Mr. Clinton is claiming that he's created 10 million jobs. Where'd they come from?
 
-[03:15:53] Caller 49:  
+[03:15:53] Caller 48:  
 I don't know. Maybe they're service jobs. I don't know where those jobs are, where they came from, or anything like that. Maybe they're part-time jobs. I live near McDonnell Douglas. They want to turn full-time jobs into part-time jobs for the workers. It's I don't know. Why do I try to appeal to a right winger to have a heart to care about the country to stop wanting to have it all. I
 
 [03:16:22] Art Bell:  
 Have a heart. I have compassion for R. J. Reynolds.
 
-[03:16:26] Caller 49:  
+[03:16:26] Caller 48:  
 Yeah.
 
 [03:16:27] Art Bell:  
 There's compassion in my heart. McDonnell Douglas, they do wonderful things for us. They give us airplanes that we can fly in. They give the military airplanes to defend our nation with. And they, they, I have compassion for them.
 
-[03:16:42] Caller 49:  
+[03:16:42] Caller 48:  
 Yes, but the nation is in bad shape because of the wealth all belongs to a few people.
 
 [03:16:48] Art Bell:  
 It does,
 
-[03:16:49] Caller 49:  
+[03:16:49] Caller 48:  
 And unlike yes.
 
 [03:16:50] Art Bell:  
 But McDonnell Douglas and R. J. Reynolds, they give a lot of jobs to people.
 
-[03:16:54] Caller 49:  
+[03:16:54] Caller 48:  
 The rainforest has trickled up for 23 years or whatever.
 
 [03:16:59] Art Bell:  
 I've never seen that happen. My little bitty plants actually dispense a moisture upward to the canopy. It is unnatural.
 
-[03:17:08] Caller 49:  
+[03:17:08] Caller 48:  
 That's why it's wrong for human beings to have to live like that.
 
 [03:17:13] Art Bell:  
 Yeah, but the canopy, dear, is the McDonnell Douglas and the R. J. Reynolds, and the little guys down at the bottom, the ones that are trickled upon.
 
-[03:17:20] Caller 49:  
+[03:17:20] Caller 48:  
 Trickled up. The wealth has gone up. There's been 60% increase in our
 
 [03:17:27] Art Bell:  
 But the wealth is...
 
-[03:17:28] Caller 49:  
+[03:17:28] Caller 48:  
 economy.
 
 [03:17:28] Art Bell:  
 Okay, but the wealth is supposed to...
 
-[03:17:29] Caller 49:  
+[03:17:29] Caller 48:  
 And that has all gone to the rich.
 
 [03:17:31] Art Bell:  
 But it's supposed to go up. That's the way it works.
 
-[03:17:33] Caller 49:  
+[03:17:33] Caller 48:  
 No, it's not. It's supposed to be democratic. It's supposed to be spread around.
 
 [03:17:37] Art Bell:  
 Well, you see, when it rains heavily on the canopy, then it drops on down, and that's how it works. That's its biological nature.
 
-[03:17:44] Caller 49:  
+[03:17:44] Caller 48:  
 People, you hear this? Do you see that this is wrong? That this is not right for a country. We're a country of all family and everyone working together. It's not right
 
 [03:17:56] Art Bell:  
 Have you seen...
 
-[03:17:56] Caller 49:  
+[03:17:56] Caller 48:  
 that people become so rich they don't even care about it.
 
 [03:17:58] Art Bell:  
 Hey, dear. Have you look? You look at socialist states around the world, and they don't look so hot.
 
-[03:18:03] Caller 49:  
+[03:18:03] Caller 48:  
 That isn't socialist.
 
 [03:18:04] Art Bell:  
 I said social. I didn't say communist. We talk about communism too. I said socialist. What you're talking about and wanting is socialism.
 
-[03:18:11] Caller 49:  
+[03:18:11] Caller 48:  
 No, wrong, wrong, ah,
 
 [03:18:13] Art Bell:  
 Wrong. Well, all right. Then explain to me what you do want.
 
-[03:18:16] Caller 49:  
+[03:18:16] Caller 48:  
 We can't. The '50s, there was a reasonable life for the middle class, except it-you know-the blacks still didn't have a fair share. I would like it like that, but for everybody, including the blacks. Not a million black people in prison. Not a million black men in prison. The drugs. When a government can distribute drugs to their own country, they don't care about the country.
 
 [03:18:42] Art Bell:  
 Now wait a minute. You're starting to jump all around here. What kind of economy do you want? I mean, what exactly do you want?
 
-[03:18:50] Caller 49:  
+[03:18:50] Caller 48:  
 I want a decent wage for the middle class, where they don't have both the husband and wife have to work, where they have less and less, where they have to run harder to stay in the same place, where the rich, where all we can see, where all the wealth is going, is going to the top few percent, 5%. That's just not right. They not only take the money, but they take the jobs out of the country too.
 
 [03:19:15] Art Bell:  
 What would you say to a company that's considering opening a plant, for example, in Mexico? Would you say no? You can't do that.
 
-[03:19:24] Caller 49:  
+[03:19:24] Caller 48:  
 I'd say that you know where did this company got to its position in this country through having the breaks benefits of being in this country. I say that they have a responsibility to give it back to keep generating wealth for this country for everyone in this country. I say that if if if it's going to well,
 
 [03:19:46] Art Bell:  
 Listen. I wish we had more time for this, but my program is ending. So you're going to get the honors this morning.
 
-[03:19:53] Caller 49:  
+[03:19:53] Caller 48:  
 You let me do this.
 
 [03:19:55] Art Bell:  
 Well, sure, I'll let you do it. Tell America, tell tell America a great big socialist good night.
 
-[03:20:01] Caller 49:  
+[03:20:01] Caller 48:  
 Good night, America.
 
 [03:20:03] Art Bell:  
