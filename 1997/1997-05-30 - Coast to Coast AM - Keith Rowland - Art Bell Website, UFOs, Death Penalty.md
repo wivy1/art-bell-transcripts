@@ -14,19 +14,25 @@ Good morning, Art.
 Hi.
 
 [00:10:10] Caller 1:  
-Have you heard about the streak that we had today in California? Would you
+Have you heard about the streak that we had today in California? Up in—
 
 [00:10:14] Art Bell:  
-Turn your radio off, please?
+Would you turn your radio off, please?
 
 [00:10:16] Caller 1:  
-Oh, I'm sorry.
+Oh, I'm sorry. That's right.
 
 [00:10:18] Art Bell:  
-It's all right. The streak you had in California. Yes. No, somebody took out. Oh, a UFO.
+It's all right. The streak you had in California?
+
+[00:10:21] Caller 1:  
+Yes, it's a UFO.
+
+[00:10:21] Art Bell:  
+No, somebody took out— Oh, a UFO.
 
 [00:10:23] Caller 1:  
-Yes. About approximately ten after seven, I was having dinner with my family out in the patio, and we all noticed this gold streak, similar to what you saw. At first, we thought it was a plane making the those white lines, but the lines, the thing was gold, similar to the sunset color.
+Yes. About approximately ten after seven, I was having dinner with my family out in the patio, and we all noticed this gold streak, similar to what you saw. At first, we thought it was a plane making those white lines, but the lines, the thing was gold, similar to the sunset color.
 
 [00:10:44] Art Bell:  
 Yep.
@@ -35,13 +41,19 @@ Yep.
 And it was straight up in the air. I mean, it was up and down. It was a line.
 
 [00:10:50] Art Bell:  
-Okay, and where are you again?
+Okay, and where are you again? I'm sorry.
 
 [00:10:51] Caller 1:  
-I'm sorry. I'm in National City, California.
+I'm in National City, California.
 
 [00:10:52] Art Bell:  
-National City, in other words, way down south.
+National City.
+
+[00:10:53] Caller 1:  
+Right outside of San Diego.
+
+[00:10:53] Art Bell:  
+In other words, way down south.
 
 [00:10:55] Caller 1:  
 Right. And we all ran and went to an open area and were looking at it. I went and got my camera, my video camera, and we took pictures of it and we watched it float up in the air.
@@ -50,10 +62,10 @@ Right. And we all ran and went to an open area and were looking at it. I went an
 How good? How close was it?
 
 [00:11:11] Caller 1:  
-It was. Well, it was pretty high. It was. How good?
+It was. Well, it was pretty high. It was not as low—
 
 [00:11:16] Art Bell:  
-How good? How good is the video?
+How good— How good? How good is the video?
 
 [00:11:19] Caller 1:  
 I don't know yet. I haven't played it yet. I'm waiting to. It's been showing here on Channel 10 News.

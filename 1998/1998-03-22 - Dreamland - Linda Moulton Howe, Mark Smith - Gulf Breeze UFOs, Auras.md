@@ -395,22 +395,28 @@ Well, in whatever form you choose to think of the beyond or the divine, whatever
 Yes.
 
 [00:32:34] Mark Smith:  
-These fleshy baggies with fins in them we call bodies. I don't think are capable in and of themselves of withholding this indwelling divine spark, if you want to call it that. And I think the soul is the encapsulation or the tabernacle, if you will, to use a religious term, for this spirit, this indwelling spirit. So it's the interface, if you will, between the three-dimensional body that we have and the indwelling divine spark. So the soul is kind of that interface that is in between. It helps us kind of maintain the spirit within the body, and I think that this soul, if you will, is visible as manifested in the aura.
+These fleshy baggies with spines in them we call bodies, I don't think are capable in and of themselves of withholding this indwelling divine spark, if you want to call it that. And I think the soul is the encapsulation or the tabernacle, if you will, to use a religious term, for this spirit, this indwelling spirit. So it's the interface, if you will, between the three-dimensional body that we have and the indwelling divine spark. So the soul is kind of that interface that is in between. It helps us kind of maintain the spirit within the body, and I think that this soul, if you will, is visible as manifested in the aura.
 
 [00:33:31] Art Bell:  
-Are you seeing when you look at the aura, Mark? Are you seeing? You're not really seeing the soul so much as you're. Are you saying, or are you seeing some sort of emanation. Emanation.
+Are you seeing, when you look at the aura, Mark, are you seeing—you're not really seeing the soul so much as you're—are you saying, or are you seeing some sort of emanation?
 
 [00:33:46] Mark Smith:  
-It's a manifestation of the soul. It's the visible manifestation. It's what you can see when you learn to look for it, and it's what you can feel when you learn to touch it, if you will. That's why everyone they talk about, you know, not to use the word vibes again. Chemistry. When people meet,
+An emanation. It's a manifestation of the soul. It's the visible manifestation. It's what you can see when you learn to look for it, and it's what you can feel when you learn to touch it, if you will. That's why everyone they talk about, you know, not to use the word vibes again. Chemistry. When people meet,
 
 [00:34:08] Art Bell:  
 Sure.
 
 [00:34:08] Mark Smith:  
-You get a positive, a neutral, or a negative feeling from everybody you come in contact with. If you think about the term charisma, for instance, I think that that is someone who consciously or even subconsciously has the ability to touch many people. You know, they talk about somebody walking into a room and lighting it up. Oh yes, I think that there and anybody who's experienced charisma knows something happens. I mean that that that one person is able to reach out and touch.
+You get a positive, a neutral, or a negative feeling from everybody you come in contact with. If you think about the term charisma, for instance, I think that that is someone who consciously or even subconsciously has the ability to touch many people. You know, they talk about somebody walking into a room and lighting it up.
+
+[00:34:33] Art Bell:  
+Oh yes.
+
+[00:34:34] Mark Smith:  
+I think that there—and anybody who's experienced charisma knows something happens. I mean that that one person is able to reach out and touch, if you will,
 
 [00:34:45] Art Bell:  
-Yes, yes,
+Yes, yes.
 
 [00:34:46] Mark Smith:  
 Large groups of people and sometimes at great distances. You know it doesn't have to be you know a handshake or a pat on the back. Some people just are able to.
