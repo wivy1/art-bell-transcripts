@@ -1390,13 +1390,13 @@ Okay. Another thing I want to ask you, tell you about. Did you hear that Tom Lik
 Yes, I heard that he's going to do a show there in Kansas City, and then Tom Likas is going to come to Las Vegas as well. I think sometime in January.
 
 [01:41:32] Caller 21 (Chris):  
-I just wanted to know if you wanted me to ask him any questions for you.
+Mm. I just wanted to know if you wanted me to ask him any questions for you.
 
-[01:41:39] Art Bell:  
-No, I'd just soon take the high road here.
+[01:41:36] Art Bell:  
+Um... No, I'd just soon take the high road here.
 
 [01:41:43] Caller 21 (Chris):  
-Just take the high road, huh?
+Soon take the high road, huh?
 
 [01:41:44] Art Bell:  
 Yeah.
@@ -1414,7 +1414,7 @@ I don't know. I just kind of ask him how his ratings are doing.
 I'll see what he says.
 
 [01:41:58] Caller 21 (Chris):  
-How many ratings? How many affiliates you got now?
+How many ra- how many affiliates you got now?
 
 [01:42:00] Art Bell:  
 200 and- 241.
@@ -1422,8 +1422,14 @@ How many ratings? How many affiliates you got now?
 [01:42:02] Caller 21 (Chris):  
 241. Okay.
 
-[01:42:03] Caller 21 (Chris):  
+[01:42:03] Art Bell:  
+Mm-hmm.
+
+[01:42:04] Caller 21 (Chris):  
 What do you think of the Chiefs?
+
+[01:42:06] Art Bell:  
+Um.
 
 [01:42:07] Caller 21 (Chris):  
 You think of the one who against Miami?
@@ -1432,7 +1438,7 @@ You think of the one who against Miami?
 I think they've got a good chance. Yes.
 
 [01:42:12] Caller 21 (Chris):  
-I think so, too. Well, it was great talking to you.
+I think so, too, Art. Well, it was great talking to you.
 
 [01:42:14] Art Bell:  
 All right. Take care. The only gripe I have with the Chiefs is that they have always screwed me up. In other words, if I go bet on them because I think they're romping stomping, they screw me up and I lose my bet every time almost. And if I bet against them, they get a they have a good week and they absolutely tromp the team. So in other words, I have not had good betting luck with the Chiefs. But they're a great football team. There's no doubt about that. It's just they have they've let me down so many times. West of the Rockies, you're on the air. Hi.

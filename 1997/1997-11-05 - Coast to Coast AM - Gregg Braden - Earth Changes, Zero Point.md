@@ -408,7 +408,19 @@ I can send you the study. There was a study. Oh yes. Study that was published re
 There are so many.
 
 [00:33:17] Gregg Braden:  
-Well, they can't really tell where one stops and another starts. There's a continuous rumble, which turns out to be the good news. The good news is there's a very gradual unleashing of these forces that are building beneath the crust. So the magnetic fields of the Earth are generated from the composite of this rotation. And what we're finding now is that 2,000 years ago, Earth's magnetic fields were at a peak, and 2,000 years ago they began to drop very quickly, and they've never looked back. They continue to decline, and again, this is a logarithmic; it's a geometric decline. And when I first began looking at this in the open literature, and I wondered just how much this decline-you know-we're talking about massive percentage points. Are we talking about a few tenths of a percent, or precisely what's happening? There's an organization in the Pacific Northwest that documents this precisely, this kind of information, and they just shared on a public broadcast earlier this year that if you were to look at a scale of 1 to 10, with 10 being the highest magnetics that we've known on Earth for the last 2,000 years, right now we're experiencing about a 1 to a 1.5 on a scale of 1 to 10. That's how much our magnetic fields have declined in the last two thousand.
+Well, they can't really tell where one stops and another starts. There's a continuous rumble, which turns out to be the good news. The good news is there's a very gradual unleashing of these forces that are building beneath the crust. So the magnetic fields of the Earth are generated from the composite of this rotation. And what we're finding now is that 2,000 years ago, Earth's magnetic fields were at a peak, and 2,000 years ago they began to drop very quickly, and they've never looked back. They continue to decline, and again, this is a logarithmic; it's a geometric decline. And when I first began looking at this in the open literature, and I wondered just how much this decline-you know-we're talking about massive percentage points. Are we talking about a few tenths of a percent, or precisely what's happening? There's an organization in the Pacific Northwest that documents this precisely, this kind of information, and they just shared on a public broadcast earlier this year that if you were to look at a scale of 1 to 10-
+
+[00:34:32] Art Bell:  
+Mm-hmm.
+
+[00:34:33] Gregg Braden:  
+With 10 being the highest magnetics that we've known on Earth for the last 2,000 years, right now we're experiencing about a 1 to a 1.5.
+
+[00:34:43] Art Bell:  
+Mm-hmm.
+
+[00:34:44] Gregg Braden:  
+On a scale of 1 to 10. That's how much our magnetic fields have declined in the last 2,000 years.
 
 [00:34:49] Art Bell:  
 So you're talking specifically about the actual strength of the magnetic field?

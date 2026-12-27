@@ -1400,7 +1400,7 @@ Because it had the same coin on there.
 Oh no no, are you fairly sure it was not the same belt buckle?
 
 [01:15:30] Mel Waters:  
-That the I had made a series of ten of them. I made one, ten a coin. I had ten of these same coins.
+That the- I had made a series of ten of them. I made one- ten a coin- I had ten of these same coins.
 
 [01:15:37] Art Bell:  
 I understand. So now, was this the same belt buckle?
