@@ -1262,7 +1262,7 @@ Oh, Doctor. I'm sorry.
 Hi, Kathy.
 
 [02:31:49] Caller 6 (Kathy):  
-I really hi. I liked that moon one of that last caller. That was a good one. Okay. Short question, and then Art, I'll listen off the air. All right. Okay. First, Mister Van Flandern, I agree with your theories in this area of discussion. As far as the missing planet, I've been following that line of logic for a long time. Okay, earlier in the conversation, you brought up what I have been looking for a long time. You mentioned when following a line of theory, you know, a theory line, and then after you've inspected it from all angles, you said that you can have it tested, your theory tested.
+I really hi. I liked that moon one of that last caller. That was a good one. Okay. Short question, and then, Art, I'll listen off the air. All right. Okay. First, Mister Van Flandern, I agree with your theories in this area of discussion. As far as the missing planet, I've been following that line of logic for a long time. Okay, earlier in the conversation, you brought up what I have been looking for a long time. You mentioned when following a line of theory, you know, a theory line, and then after you've inspected it from all angles, you said that you can have it tested, your theory tested.
 
 [02:32:34] Tom Van Flandern:  
 Yes.

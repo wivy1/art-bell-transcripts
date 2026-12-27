@@ -481,7 +481,7 @@ I believe in something that I call the awakening, and I believe that it's going 
 All right. East of the Rockies, you're on the air with Dr. Shargel. Hi.
 
 [00:27:42] Caller 3 (Carl):  
-Good morning, Art Carl in Minneapolis.
+Good morning, Art, Carl in Minneapolis.
 
 [00:27:45] Art Bell:  
 Hi, Carl.

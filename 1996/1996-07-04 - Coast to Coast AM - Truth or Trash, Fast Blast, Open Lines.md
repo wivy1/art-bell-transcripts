@@ -4815,7 +4815,7 @@ Hey, Art, this is Anson, the angel in Missoula, and I just have a little poem fo
 Don't know. First-time caller line, you're on the air. East of the Rockies, you're on the air.
 
 [03:12:01] Caller 211:  
-Yes, Art Charlie Liberal has you at a disadvantage since you argue from knowledge and that's limited, and he argues from ignorance and that's unlimited.
+Yes, Art, Charlie Liberal has you at a disadvantage since you argue from knowledge and that's limited, and he argues from ignorance and that's unlimited.
 
 [03:12:09] Art Bell:  
 Well, that's perspective. West of the Rockies, you're on the air.
@@ -4917,7 +4917,7 @@ To tax the other side.
 East of the Rockies, you're on the air.
 
 [03:14:45] Caller 224 (Robert):  
-Art Robert New Orleans. If Tarzan and Jane were Cajuns, what would that make Cheetah?
+Art, Robert New Orleans. If Tarzan and Jane were Cajuns, what would that make Cheetah?
 
 [03:14:50] Art Bell:  
 I'm not going to answer that. First-time caller line, you're on the air.

@@ -2057,7 +2057,7 @@ Yes.
 How many by percent or however you can impart to me? How many are given the opportunity to either go through the gate and go to the other side or come back to Earth. How many get a choice?
 
 [02:35:18] Jeffrey Long:  
-You know, in the fairly detailed near-death experiences, that's not unusual at all. You're getting around, you know, 40% plus are actually involved in this in a decision. Very often, they reach a point during the experience. You know, there may be a stream going across a path. They're walking along. A gate can be described as something. But once they reach this point of no return, there's a decision made. Now, essentially, always it's not a decision they make in isolation. But there's other beings or entities with them, and they dialogue about the decision to go back to Earth. What's interesting is that, and most people have a choice. Only a minority are basically go back to Earth without seeming have an interaction or discussion or dialogue about it, but most of the people and this is very striking in near-death experiences, the majority don't want to go back. Art understand these people are having their experience in heavenly realms. They are feeling and knowing love and peace and compassion. Things are perfect. There's no pain.
+You know, in the fairly detailed near-death experiences, that's not unusual at all. You're getting around, you know, 40% plus are actually involved in this in a decision. Very often, they reach a point during the experience. You know, there may be a stream going across a path. They're walking along. A gate can be described as something. But once they reach this point of no return, there's a decision made. Now, essentially, always it's not a decision they make in isolation. But there's other beings or entities with them, and they dialogue about the decision to go back to Earth. What's interesting is that, and most people have a choice. Only a minority are basically go back to Earth without seeming have an interaction or discussion or dialogue about it, but most of the people and this is very striking in near-death experiences, the majority don't want to go back. Art, understand these people are having their experience in heavenly realms. They are feeling and knowing love and peace and compassion. Things are perfect. There's no pain.
 
 [02:36:22] Art Bell:  
 Yes,
@@ -2075,7 +2075,7 @@ That's basically it. The number one reason that they give are because they have 
 Okay, lessons that really brings up exactly where I wanted to go. Thank you, and that's reincarnation. Played that song that I love by the Highwaymen, and it's clearly about reincarnation. And reincarnation is a belief system that man a lot of people have. And I wonder if there's anything in NDEs or in the research that would suggest that reincarnation is part of the cosmic scheme,
 
 [02:37:31] Jeffrey Long:  
-Well, you know that I think the answer to that is in the affirmative. Art among the general population, about 20% of people believe in reincarnation. Among people who have had a near-death experience, it's about 60%.
+Well, you know that I think the answer to that is in the affirmative. Art, among the general population, about 20% of people believe in reincarnation. Among people who have had a near-death experience, it's about 60%.
 
 [02:37:43] Art Bell:  
 Really?

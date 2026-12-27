@@ -332,7 +332,7 @@ Well, the total number of the surgeries was ten to date, and the number of objec
 Eleven.
 
 [00:28:48] Roger Leir:  
-One of these objects turned out to be a very expensive piece of glass, not expensive from the manufacturing standpoint, from the standpoint of the research to find out exactly what it was. What it was, you know. So, but the other ten have all had anomalous things, both metallurgically and biologically. The two most outstanding things are three. One is when you examine the individual prior to the time that they're removed, you found that these objects are emitting electromagnetic field of about six milligauss. Now that, as you know, Art that's a pretty strong field.
+One of these objects turned out to be a very expensive piece of glass, not expensive from the manufacturing standpoint, from the standpoint of the research to find out exactly what it was. What it was, you know. So, but the other ten have all had anomalous things, both metallurgically and biologically. The two most outstanding things are three. One is when you examine the individual prior to the time that they're removed, you found that these objects are emitting electromagnetic field of about six milligauss. Now that, as you know, Art, that's a pretty strong field.
 
 [00:29:25] Art Bell:  
 It certainly is.

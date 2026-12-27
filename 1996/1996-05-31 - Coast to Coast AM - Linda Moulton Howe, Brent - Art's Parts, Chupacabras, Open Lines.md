@@ -867,7 +867,7 @@ I'm just jumping to the, if I may, the chupacabra photo. Right. I have some info
 Yeah, but you know, I've had at least 10 or 12 people say that they saw a creature that looked like this or that, and it looked like this movie or that movie, and none of them have been the same. It's like everybody has seen their own little movie, and they say, "No, it's from that movie." Well, I don't know for sure that it's from any movie, and nobody has supplied any evidence yet that it's from any specific movie. It's easy to call up and say, "Well, it looks like the creature in such and such a movie," until we have evidence or a film clip to go by. I don't think that is proven.
 
 [01:28:19] Linda Moulton Howe:  
-I would agree, and art often meaning not you Art, but the field of art, film, and so forth.
+I would agree, and art often meaning not you, Art, but the field of art, film, and so forth.
 
 [01:28:26] Art Bell:  
 Yes,

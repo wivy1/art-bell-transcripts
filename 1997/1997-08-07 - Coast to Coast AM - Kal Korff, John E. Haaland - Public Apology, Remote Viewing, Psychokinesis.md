@@ -272,7 +272,7 @@ Ether, the chemical compound in regular ether that they used to put people to sl
 Yes,
 
 [00:27:10] Caller 4:  
-And they don't do it no more. Kills the fungus of TB, and if it does that, Art why wouldn't it do it with cancer?
+And they don't do it no more. Kills the fungus of TB, and if it does that, Art, why wouldn't it do it with cancer?
 
 [00:27:19] Art Bell:  
 Well, I don't know. I don't know either. What I would suggest to you is

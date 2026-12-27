@@ -1422,7 +1422,7 @@ Yes,
 That's one of the things. And but that you didn't send any information to the other one. All you did was determine what the other one would be if somebody looked at it, and you didn't actually send any bits of information. You couldn't send a Shakespearean sonnet that way. I, as I say, the Stanford physicist. I asked him this point blank. I said, "I'm getting all these emails from people who keep saying 'quantum entanglement, quantum entanglement. That's the way to send information faster than light.'" And he wrote me back in all caps. He was. He said, "Forget that."
 
 [02:34:28] Art Bell:  
-Okay. I don't even I don't understand Seth how the particles could be doing the same flips and flops without some form of communication, and I don't think you can tell me how that's happening, can you?
+Okay. I don't even I don't understand, Seth, how the particles could be doing the same flips and flops without some form of communication, and I don't think you can tell me how that's happening, can you?
 
 [02:34:43] Seth Shostak:  
 No, I don't think I can. I mean, this is spooky action at a distance. You know

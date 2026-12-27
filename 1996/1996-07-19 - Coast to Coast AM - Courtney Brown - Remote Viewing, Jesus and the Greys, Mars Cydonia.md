@@ -1521,7 +1521,7 @@ Well it's a very delicate situation! You're dealing with a panicky human race th
 They do. They
 
 [02:41:41] Courtney Brown:  
--- they've gotta get over that, but it's not their problem, it's our problem, we're gonna grow out of that, but the result is, we've done the remote viewing into the future. Art I have to tell you that the remote viewing in the future is absolutely, unequivocably, is absolutely certain. We do get over this hump. And we do establish relations with our neighbors.
+-- they've gotta get over that, but it's not their problem, it's our problem, we're gonna grow out of that, but the result is, we've done the remote viewing into the future. Art, I have to tell you that the remote viewing in the future is absolutely, unequivocably, is absolutely certain. We do get over this hump. And we do establish relations with our neighbors.
 
 [02:42:05] Art Bell:  
 Well -

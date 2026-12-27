@@ -1445,7 +1445,7 @@ Well, it's just in amazing to even think about this for me. I can't say that I'v
 And well, you know, there it's that's a very valid reaction. You the real test of whether it's for you or not is whether you feel a need for it. You may be perfectly contented, you know, within technological society.
 
 [02:06:44] Art Bell:  
-I am. I am Eric. Can't deny it. I am.
+I am. I am, Eric. Can't deny it. I am.
 
 [02:06:47] Eric Brende:  
 And there, but I do think that there are lots of people out there.

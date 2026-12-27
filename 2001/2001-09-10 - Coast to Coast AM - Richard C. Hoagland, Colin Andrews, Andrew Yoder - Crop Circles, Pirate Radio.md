@@ -829,7 +829,7 @@ This is by far the pinnacle of the last 20 years.
 When you saw these, as you know, a long time investigator of crop circles, what did you say? I mean, how did it hit you when you first really saw these, Colin?
 
 [00:58:28] Colin Andrews:  
-Well, well, I guess Art, even though the very first one that I saw was extremely simple. It was a Celtic cross. It was a similar feeling because I had nothing to base it upon. I had nothing to reference it to. To the same feeling that I've now got with these new designs. It's awe-inspiring. It feels so special. One just has to say it troubles you and yet it excites you. One feels a spiritual content to it. I mean, there have been times in you know in my work where I have privately cried to myself. It sounds extraordinary. I know, but it's just so special.
+Well, well, I guess, Art, even though the very first one that I saw was extremely simple. It was a Celtic cross. It was a similar feeling because I had nothing to base it upon. I had nothing to reference it to. To the same feeling that I've now got with these new designs. It's awe-inspiring. It feels so special. One just has to say it troubles you and yet it excites you. One feels a spiritual content to it. I mean, there have been times in you know in my work where I have privately cried to myself. It sounds extraordinary. I know, but it's just so special.
 
 [00:59:07] Art Bell:  
 I understand completely. Believe me, Richard. We'll have you back. No teasing here. You got to go all the way if you're coming back on the show,

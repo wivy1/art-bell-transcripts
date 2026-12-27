@@ -1825,7 +1825,7 @@ All waiting to be used.
 Yes, and that's why I know that tonight we spoke for a reason, and hopefully you and I and your listeners, with no distinction of importance, we are important on the same level. We will soon focus our mind and be able to neutralize those weapons.
 
 [02:23:31] Art Bell:  
-Do you know Uri that there was once a book written about something like this? It was called The Jesus Factor, and it simply suggested that at the moment when the buttons were pushed, the weapons didn't work-not for any technical reason that anybody could ever explain. But the book title should tell you all.
+Do you know, Uri, that there was once a book written about something like this? It was called The Jesus Factor, and it simply suggested that at the moment when the buttons were pushed, the weapons didn't work-not for any technical reason that anybody could ever explain. But the book title should tell you all.
 
 [02:23:52] Uri Geller:  
 Yes.

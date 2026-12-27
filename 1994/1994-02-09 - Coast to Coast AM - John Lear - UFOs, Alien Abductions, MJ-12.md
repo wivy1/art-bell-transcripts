@@ -85,7 +85,7 @@ One of the reasons why I say this is, is because if it had been anything strange
 Also, there wouldn't have been the white light on it, possibly the red light, but I don't know if anybody has seen a saucer with a flashing red light. No matter what. Okay,
 
 [00:11:19] Art Bell:  
-One other aspect it had, John, was it was flying too slow to be sustained in flight aerodynamically, as I understand it. I mean, it was John, it was floating.
+One other aspect it had, John, was it was flying too slow to be sustained in flight aerodynamically, as I understand it. I mean, it was, John, it was floating.
 
 [00:11:31] John Lear:  
 Yeah. Yeah. Now that's the one thing because the conventional crafts do need lift, and although the delta plan form does create quite a bit of lift, it does need a little bit of speed.
@@ -115,7 +115,7 @@ And that's their little joke that they play on the public. So I'm not saying tha
 [00:12:35] Art Bell:  
 John, my guess would have to be I said it earlier in the week. If somebody pressed me against the wall and said, We want your best guess, and out with it now, or we're punching you, I'd have had to say I thought that it might be some sort of military secret aircraft.
 
-That is my first guess, and there was nothing about it that would suggest, except that it's like it performed as nothing John I've ever seen or that I've understood on Earth could fly in the air too slow, too quiet, too close.
+That is my first guess, and there was nothing about it that would suggest, except that it's like it performed as nothing, John, I've ever seen or that I've understood on Earth could fly in the air too slow, too quiet, too close.
 
 It was so close that was the thing about it, John. I could see all the substance of it, not details, no windows, no markings, nothing like that. But I saw the black craft come over. You know, it was dark black, and the sky was lighter because it was near a full moon.
 
@@ -645,7 +645,7 @@ Okay, I've been very interested in this for many years because the performance t
 But the question I would have is, are there any actual government dealings with these aliens? And if so, why would they need to send $1 billion to Mars? And they could just maybe have our ET friends send us photographs.
 
 [01:03:40] Art Bell:  
-Well that's a legitimate question. Thank you and John what about it? In other words, if we have a close relationship with these people and some of their technology, what do we need with the $1 billion on the way to Mars?
+Well that's a legitimate question. Thank you and, John, what about it? In other words, if we have a close relationship with these people and some of their technology, what do we need with the $1 billion on the way to Mars?
 
 [01:03:51] John Lear:  
 In fact, we do have a close relationship, ongoing dealings with the extraterrestrials.

@@ -575,7 +575,7 @@ No, nothing, nothing at all specifically dangerous about it. We just feel that i
 How do the states that you help people achieve differ in any way from traditional meditation techniques?
 
 [00:52:12] Dave Mulvey:  
-I'm not sure necessarily, Art that they do. What we have attempted to do is to give them very neutral labels like Focus 10, Focus 12, Focus 15, and we pick those numbers specifically to be to have no kind of loading on them. You know, like no lucky sevens or thirteens or anything, sure, but numbers that would be as neutral as possible, so that no matter what discipline someone comes from, be it Zen meditation or some form of Hinduism or yoga or whatever, that they could work within their own system and yet use this Hemi-Sync technology to augment their inner journey.
+I'm not sure necessarily, Art, that they do. What we have attempted to do is to give them very neutral labels like Focus 10, Focus 12, Focus 15, and we pick those numbers specifically to be to have no kind of loading on them. You know, like no lucky sevens or thirteens or anything, sure, but numbers that would be as neutral as possible, so that no matter what discipline someone comes from, be it Zen meditation or some form of Hinduism or yoga or whatever, that they could work within their own system and yet use this Hemi-Sync technology to augment their inner journey.
 
 [00:52:52] Art Bell:  
 So then, David, is it the case that one might take several different roads to get to the same destination?

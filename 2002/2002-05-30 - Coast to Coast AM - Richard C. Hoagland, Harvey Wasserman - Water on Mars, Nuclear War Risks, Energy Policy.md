@@ -2611,7 +2611,7 @@ Well, but I don't think it's going to work that way, Art. I mean, that's a twent
 Yeah, that idea has merit certainly with regard to the reactors. East of the Rockies, East of the Rockies. You're on the air with Harvey Wasserman. Hello.
 
 [02:36:06] Caller 7:  
-Hi, Art Harvey.
+Hi, Art, Harvey.
 
 [02:36:07] Harvey Wasserman:  
 Hi, how are we going?

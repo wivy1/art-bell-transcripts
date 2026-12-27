@@ -698,7 +698,7 @@ No, there. I believe there's shortwave radio communications. Just about 20 secon
 Okay, well I monitor short waves here myself very carefully. I'm a ham operator, and I haven't seen any news about what you're talking about in the short wave bands. Would you be so kind as to send me something on this? Do you have anything written?
 
 [01:29:00] Caller 5 (Timothy):  
-I found newspaper articles, Art about it, and I can send it to you over Twitter over your Twitter feed.
+I found newspaper articles, Art, about it, and I can send it to you over Twitter over your Twitter feed.
 
 [01:29:08] Art Bell:  
 Well, Twitter is not long enough to explain that. Can you send it by email?

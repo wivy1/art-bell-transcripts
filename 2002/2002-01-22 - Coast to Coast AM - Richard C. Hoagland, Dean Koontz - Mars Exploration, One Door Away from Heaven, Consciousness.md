@@ -302,7 +302,7 @@ Well, it doesn't cost a lot to do that on the net, so.
 Nope. So we're obviously going to ask them questions now, and we hope everybody else will. Like, when do you take these images, and when do you publish?
 
 [00:36:17] Art Bell:  
-Well, the most interesting question of all, though Richard, is, and I'm not sure how to answer it. With all of a sudden, the face being one of the highest priorities, did we, in fact, motivate them to make it a high priority, or? I mean, they've always shown signs of never particularly wanting to listen to us in the slightest. So maybe they've decided on their own that it's a very high priority suddenly, and so
+Well, the most interesting question of all, though, Richard, is, and I'm not sure how to answer it. With all of a sudden, the face being one of the highest priorities, did we, in fact, motivate them to make it a high priority, or? I mean, they've always shown signs of never particularly wanting to listen to us in the slightest. So maybe they've decided on their own that it's a very high priority suddenly, and so
 
 [00:36:46] Richard C. Hoagland:  
 Well. Remember what my bushies are telling me. You know, my sources close to this administration. And remember what George's father tried to do. He tried to organize a manned expedition to Mars.

@@ -909,7 +909,7 @@ No, we're not, and I think that you know. 500 years ago, we had kings. 500 years
 We have bankers. That's a good answer. First-time caller line. No wild card line. You're on the air with Robert Ghost Wolf. Hi.
 
 [02:39:17] Caller 3 (Leona):  
-Hi, it's Leona from Whittier, and I called before Art when you had on. I think it was Linda Howe about the Pfiesteria bacteria.
+Hi, it's Leona from Whittier, and I called before, Art, when you had on. I think it was Linda Howe about the Pfiesteria bacteria.
 
 [02:39:27] Art Bell:  
 Oh yes, of course.

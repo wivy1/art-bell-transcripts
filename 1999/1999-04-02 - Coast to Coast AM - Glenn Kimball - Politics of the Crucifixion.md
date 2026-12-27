@@ -227,7 +227,7 @@ A little bit. I must tell you, I'm not a very talented business person, although
 I was just going to say, we must have them
 
 [00:21:39] Jon Voight:  
-Yeah. Like talking to people who are in the accounting departments, or responsible for making deals that will keep things going on a proper keel. I've met tremendous people in that arena, really great people. And I've met some people who are not so great too, I've met some thieves as well. In every area of endeavor I've met remarkable people. I think that all of us came to our potential in doing what we deeply enjoy and get the greatest reward from. For instance yourself Art, the fact that as a little boy you just loved to play with radios, and were a ham operator in the machinery of it all, and this magic of being able to listen to people across the world.
+Yeah. Like talking to people who are in the accounting departments, or responsible for making deals that will keep things going on a proper keel. I've met tremendous people in that arena, really great people. And I've met some people who are not so great too, I've met some thieves as well. In every area of endeavor I've met remarkable people. I think that all of us came to our potential in doing what we deeply enjoy and get the greatest reward from. For instance yourself, Art, the fact that as a little boy you just loved to play with radios, and were a ham operator in the machinery of it all, and this magic of being able to listen to people across the world.
 
 [00:22:29] Art Bell:  
 You know you seem to know more about me than you should!
@@ -302,7 +302,7 @@ Sure. As everything expands away from everything else, our sun.
 Eventually there'll be no warmth in the universe entirely. Of course when we're in this realm, I really don't know what I'm talking about, but that hasn't stopped me before! So, what I'm thinking really is these parallel universes, from my understanding, when we talk about the ingredients of this universe, we're talking usually about the physical something, relating everything to the physical, the atomic structure and all of that. What I'm talking about, what other dimensions could there be? Then I think of words like conscience or the aspect of love, then I say that's not measurable in our terms, but we know those things exist, so perhaps those are aspects that can be universes unto themselves. Some other kind of dimension or thought, so if there are ten parallel universes, when this one goes, if we have ways to get to those other universes, which he actually talks about. There is a possibility of moving into this other vibration or aspect. It's quite interesting. He is amazing, this fellow, because he seems to be able to look at us from a perspective in our own position in time, and he can point to where we are and say, 'We're here'.
 
 [00:28:39] Art Bell:  
-You are right. You know Jon we're out of time, that's how fast an hour goes.
+You are right. You know, Jon, we're out of time, that's how fast an hour goes.
 
 [00:28:46] Jon Voight:  
 Can you imagine? Well I tell you, it's been a pleasure.

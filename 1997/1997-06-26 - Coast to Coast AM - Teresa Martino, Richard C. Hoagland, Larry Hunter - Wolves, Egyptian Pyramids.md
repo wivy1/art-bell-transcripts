@@ -2138,7 +2138,7 @@ That was two of the new items that he put on this agenda. That I had my own rese
 Period. Okay, we will get to that. Let me ask you this: the confrontation that will occur or is occurring this morning between the general, the police, and Zahi Hawass. If it turns out that that Zahi has been doing this without legitimate authority, what will happen?
 
 [02:46:59] Larry Hunter:  
-Well, it depends on. Well, now because you Art have allowed us to move this into a really intense situation, if that policeman was didn't want to really investigate, he now would have the pressure of the Egyptian newspapers wanted to move slow because they don't really see Dr. Hawass is the only one that's masterminding all this.
+Well, it depends on. Well, now because you, Art, have allowed us to move this into a really intense situation, if that policeman was didn't want to really investigate, he now would have the pressure of the Egyptian newspapers wanted to move slow because they don't really see Dr. Hawass is the only one that's masterminding all this.
 
 [02:47:22] Richard C. Hoagland:  
 Neither do I.

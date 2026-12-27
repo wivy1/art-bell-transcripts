@@ -1229,7 +1229,7 @@ Thank you.
 Do spells and curses really work?
 
 [01:15:22] Evelyn Paglini:  
-Yes, Art they do.
+Yes, Art, they do.
 
 [01:15:24] Art Bell:  
 I have endless communication, Evelyn, from people who say they have had a curse put on them, and their life has been ruined. Their life, literally, in every category. I can't. Honest folks, when I tell you this, I really mean it. That they've had a curse put on them and their life is ruined and they're looking for any way out. Evelyn, what do these people do? I mean, what do they do?
@@ -1946,7 +1946,7 @@ The phone number is 818-985-9935 or 818-407-1951.
 Very good.
 
 [01:52:38] Evelyn Paglini:  
-Art on my website, under Magic 101, there are those who would like to learn tea leaf reading. The instructions are up there.
+Art, on my website, under Magic 101, there are those who would like to learn tea leaf reading. The instructions are up there.
 
 [01:52:51] Art Bell:  
 Really?

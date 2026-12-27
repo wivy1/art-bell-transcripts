@@ -953,7 +953,7 @@ Okay, okay.
 As I know, he's coming over.
 
 [01:15:23] Caller 11:  
-Safire's p- Safire's piece today points to the first lady. Art looks like you're right about it.
+Safire's p- Safire's piece today points to the first lady. Art, looks like you're right about it.
 
 [01:15:30] Art Bell:  
 I know.

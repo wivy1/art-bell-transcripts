@@ -1484,7 +1484,7 @@ No, but they circulated it faster, and it cost more money to circulate the air. 
 Right. All right. First-time caller line. You're on the air with Doctor Ridenour. You're Gary, I guess, in Fresno.
 
 [02:04:59] Caller 18 (Gary):  
-Another Gary. Yeah. Yeah. Good evening, Art Doctor. How are you, fellow Perumpian? Oh, in the past, I lived on Deerskin.
+Another Gary. Yeah. Yeah. Good evening, Art, Doctor. How are you, fellow Perumpian? Oh, in the past, I lived on Deerskin.
 
 [02:05:09] Art Bell:  
 Okay.

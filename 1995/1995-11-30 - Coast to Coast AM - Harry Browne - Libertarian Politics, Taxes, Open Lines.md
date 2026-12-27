@@ -548,7 +548,7 @@ I take it you would eliminate all antitrust legislation.
 Oh yes, the antitrust laws were created in the first place by large companies who were afraid of losing their markets to smaller companies. The antitrust laws do more to keep young upstart companies out of big industries that exist and protect the positions of the large companies that are there already. Government doesn't work, and whatever it is we think that it's going to do for us, we find that all it does is make it worse. And in my book, government doesn't work. The first half of it explains why it is that all of these programs that we keep thinking, oh, if only they would do this, it will take care of us. Why they all turn to ashes eventually?
 
 [01:13:52] Art Bell:  
-Are you Harry? Are you? I think that information ultimately is going to be the big power in this country. Now, are you satisfied there will be sufficient diversity that somebody, Mr. Gates or whoever else, wouldn't get enough control of the flow of information to literally, without a government that you would eliminate, be the kingmaker.
+Are you, Harry? Are you? I think that information ultimately is going to be the big power in this country. Now, are you satisfied there will be sufficient diversity that somebody, Mr. Gates or whoever else, wouldn't get enough control of the flow of information to literally, without a government that you would eliminate, be the kingmaker.
 
 [01:14:17] Harry Browne:  
 Well, you know it's funny. Everybody was afraid that Microsoft was going to control the access to networks because they added the one feature to Windows 95.

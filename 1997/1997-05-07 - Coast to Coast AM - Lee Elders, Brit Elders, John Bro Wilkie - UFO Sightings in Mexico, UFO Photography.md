@@ -815,7 +815,7 @@ That was the beginning.
 All right, John. If we can, we've in the interest of time here, we've got to get to this photograph, the one that people can see, dated June 24th, 1996, Van Nuys, California. Okay. What the hell is this?
 
 [01:18:36] John Bro Wilkie:  
-Seeing, I don't have a camera. I would go constantly over to Martha's house. She had this camera, and we would shoot together. Okay, so we had dozens and dozens of hours. I sent you this picture, Art because I've been showing people these pictures, and this one people react to. If you remember, I sent you several.
+Seeing, I don't have a camera. I would go constantly over to Martha's house. She had this camera, and we would shoot together. Okay, so we had dozens and dozens of hours. I sent you this picture, Art, because I've been showing people these pictures, and this one people react to. If you remember, I sent you several.
 
 [01:18:56] Art Bell:  
 I reacted to it. All right.

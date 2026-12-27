@@ -2279,7 +2279,7 @@ That's all I'll say about it. It's horribly clear and horribly direct.
 I would say it's probably the fifth or sixth voice that we have been told to get out.
 
 [02:29:13] Jimmy Chunga:  
-It happens, but imagine how many times Art you've left a building, and that has happened behind you, and have no idea.
+It happens, but imagine how many times, Art, you've left a building, and that has happened behind you, and have no idea.
 
 [02:29:27] Brendan Cook:  
 Yeah.
@@ -2585,7 +2585,7 @@ cathedral-like, you know.
 Yeah, but you know that implies, though, that that it was actual audio, that it was actually reverberating off the walls,
 
 [02:52:12] Caller 1 (Eddie):  
-And also, Art the recorders they record the same frequency that the human ears can hear. It's 20 hertz to 20,000 megahertz or 20 megahertz, so the human ear can hear that, and so the recorders can hear that as well. Yeah,
+And also, Art, the recorders they record the same frequency that the human ears can hear. It's 20 hertz to 20,000 megahertz or 20 megahertz, so the human ear can hear that, and so the recorders can hear that as well. Yeah,
 
 [02:52:27] Brendan Cook:  
 That's the point. It's how do you explain it?

@@ -1484,7 +1484,7 @@ N-O-E-T-I-C.
 Noetic. Noetic. Noetic Sciences.
 
 [02:49:07] Caller 14:  
-Although Art, you just mentioned about the ethics, maybe it is unethical to heal people before their time. I don't know. My other.
+Although, Art, you just mentioned about the ethics, maybe it is unethical to heal people before their time. I don't know. My other.
 
 [02:49:14] Russell Targ:  
 I think it's always ethical to pray for somebody's health.

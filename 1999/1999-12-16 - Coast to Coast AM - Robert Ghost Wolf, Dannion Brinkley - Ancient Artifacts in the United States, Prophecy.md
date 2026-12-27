@@ -1274,7 +1274,7 @@ I was curious to know if either one of you have ever heard of a visionary named 
 Oh yes, yes.
 
 [01:27:29] Caller 2:  
-Okay. Well, I was kind of blown away with what you've been on what's been on tonight because about four or five years ago, she wrote a book called The Seventh Mesa, and the premise of the book is what you have discovered, and it just it really just kind of floored me when I was. I've been listening to you know, I'm comparatively new listener. I've only been listening to you Art for about oh maybe two weeks.
+Okay. Well, I was kind of blown away with what you've been on what's been on tonight because about four or five years ago, she wrote a book called The Seventh Mesa, and the premise of the book is what you have discovered, and it just it really just kind of floored me when I was. I've been listening to you know, I'm comparatively new listener. I've only been listening to you, Art, for about oh maybe two weeks.
 
 [01:27:52] Art Bell:  
 Well, are new.

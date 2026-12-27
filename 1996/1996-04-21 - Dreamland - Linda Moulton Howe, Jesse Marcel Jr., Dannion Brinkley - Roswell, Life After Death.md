@@ -610,7 +610,7 @@ And so it is happening.
 Everybody said I even described what kind of uniforms they would wear. What I wrote this down 20 years ago, but this is kind of uniforms. And in '94 to '96, everything is being determined. The election of a president, new president in Russia, and I said that America and Russia would be friends for a short period of time, and then it would begin.
 
 [01:04:16] Art Bell:  
-All right, you know Dannion that the candidate leading a big lead right now in Russia is a communist.
+All right, you know, Dannion, that the candidate leading a big lead right now in Russia is a communist.
 
 [01:04:23] Dannion Brinkley:  
 Now see, and it was gonna. It's not. It's going to shift back. I honestly believe that everything that we've been hearing about the Russians was only to gain Western technology and to delude the United States. I mean, everything that I saw in the future predictions. I think that they're far stronger, far more powerful than we've ever let know. And when you look at the information from those last years of Gorbachev, that 2,000 tons of gold was shipped to America. Now Gorbachev has a hundred million dollar tank tank, and that I talk about Gorbachev in the predictions and who I think he is and how I think he's evolved. And now he just recently found an environmental group called Green Cross.

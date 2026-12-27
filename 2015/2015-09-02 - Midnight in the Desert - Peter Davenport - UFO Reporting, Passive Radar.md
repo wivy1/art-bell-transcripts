@@ -728,7 +728,7 @@ That is a problem.
 Oh, that's right.
 
 [01:26:40] Peter Davenport:  
-It was Channel Four in Windsor, Ontario, and here's an interesting codicil to what I've just described about this incident. Art Peter Jennings from ABC News did a special. They started it in May of 2004. I met with them that month out here in Seattle,
+It was Channel Four in Windsor, Ontario, and here's an interesting codicil to what I've just described about this incident. Art, Peter Jennings from ABC News did a special. They started it in May of 2004. I met with them that month out here in Seattle,
 
 [01:27:00] Art Bell:  
 I was in that special.

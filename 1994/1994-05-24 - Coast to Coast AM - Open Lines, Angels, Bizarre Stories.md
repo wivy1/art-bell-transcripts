@@ -1574,7 +1574,7 @@ Well, I could not agree more. Thank you, and I am going to follow this story clo
 And on the first-time caller line, lo and behold, you're on the air.
 
 [01:40:20] Caller 20 (Craig):  
-Yeah, Art Craig from Lawton, Oklahoma, listening to you from KFH. or Wichita, I guess it is.
+Yeah, Art, Craig from Lawton, Oklahoma, listening to you from KFH. or Wichita, I guess it is.
 
 [01:40:27] Art Bell:  
 All right, and where are you in Lawton, Oklahoma?

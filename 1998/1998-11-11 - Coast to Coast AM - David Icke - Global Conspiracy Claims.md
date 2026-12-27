@@ -1070,7 +1070,7 @@ Yes, I talked to several people through the university. I talked to a professor 
 Doctor Reed, at that point, hold on please. Oh, my! Doctor Jonathan Reed is the man you're listening to at the moment. Robert Raith is here and so is Whitley Strieber. I'm Art Bell.
 
 [01:31:14] Art Bell:  
-Back now to our guests, Robert Raith, Dr Jonathan Reed, and Whitley Strieber. Gentlemen, welcome back. I want to ask one quick question of you Doctor and you Robert. The 3 photographs that I now possess that I've put on the website; Not everyone has a computer and we have a newsletter that we publish. We have put your copyright, your names on these photographs. Would you give us permission to put these in the newsletter as well?
+Back now to our guests, Robert Raith, Dr Jonathan Reed, and Whitley Strieber. Gentlemen, welcome back. I want to ask one quick question of you, Doctor, and you, Robert. The 3 photographs that I now possess that I've put on the website; Not everyone has a computer and we have a newsletter that we publish. We have put your copyright, your names on these photographs. Would you give us permission to put these in the newsletter as well?
 
 [01:32:17] Robert Raith:  
 Yes.

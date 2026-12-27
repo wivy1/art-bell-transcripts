@@ -646,7 +646,7 @@ All right. So that particular unit that you were in, it just isn't true as it wo
 Correct. Correct.
 
 [00:42:07] Art Bell:  
-Although I can imagine, really, I can Ed, circumstances where even though the official program is gone, oh, I don't know, the government in a moment of desperate something or another might get hold of somebody in your field, if not from the old group.
+Although I can imagine, really, I can, Ed, circumstances where even though the official program is gone, oh, I don't know, the government in a moment of desperate something or another might get hold of somebody in your field, if not from the old group.
 
 [00:42:26] Edward A. Dames:  
 Well, I became the keeper of the keys, and I'll talk a little bit more about that tonight. When America abandoned its spy unit, and indeed that door may need to be opened again in an emergency, but then again it may not. As far as direct official or unofficial work right now, or connection with the government, there is none. Otherwise, I would not have been able to go to Eastern Europe.

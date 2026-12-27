@@ -1846,7 +1846,7 @@ Thank you. You know, speaking from-and I hate to use the term-the liberal Jeffer
 Well, I'm not for it. I've thought about it and thought about it and thought about it, and the only thing it's going to accomplish is a lot of churches are going to close, a lot of good work that's being done is not going to be done any longer, and then it's going to fall into, at best, local governments; at worst, the federal government's hands. And then it's really going to cost us a lot of money.
 
 [01:42:55] Caller 30 (Steph):  
-Art economically, it's my view they are trying to target some of the mainstream, powerful religious entities that do indeed have strong investments in equity security, and perhaps they do garner a profit from that. But our congregation is extremely small, not exactly well endowed, and it would be ridiculous unless this law, as it is written here, is severely modified. Listen, may I ask you a couple of questions about Chupacabra?
+Art, economically, it's my view they are trying to target some of the mainstream, powerful religious entities that do indeed have strong investments in equity security, and perhaps they do garner a profit from that. But our congregation is extremely small, not exactly well endowed, and it would be ridiculous unless this law, as it is written here, is severely modified. Listen, may I ask you a couple of questions about Chupacabra?
 
 [01:43:30] Art Bell:  
 Sure.

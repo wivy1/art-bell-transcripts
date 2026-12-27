@@ -1931,7 +1931,7 @@ So that's just part of it. I mean, that's you know, that's part of what went int
 Climactic event, yes, sir. It's a there's almost every religion and all of the things that the Vatican claims to know. Of wormwood. Are you aware of the?
 
 [02:47:22] Art Bell:  
-Oh, I am Merle.
+Oh, I am, Merle.
 
 [02:47:23] Merle Haggard:  
 Yeah.

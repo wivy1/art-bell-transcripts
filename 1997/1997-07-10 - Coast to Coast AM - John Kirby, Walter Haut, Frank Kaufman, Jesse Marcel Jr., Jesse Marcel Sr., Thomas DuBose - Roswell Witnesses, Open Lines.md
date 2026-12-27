@@ -2624,7 +2624,7 @@ Sent them to the Smithsonian. Nothing was ever said to me much about it, but if 
 All right. Thank you very much for the information. Of course, I am familiar with the monster in the Grand Canyon. Everybody knows about that. First-time caller line, you're on the air. Hi.
 
 [02:56:16] Caller 25 (Scott):  
-Hi, Art Scott from Bethlehem, Pennsylvania.
+Hi, Art, Scott from Bethlehem, Pennsylvania.
 
 [02:56:18] Art Bell:  
 Yes, sir.

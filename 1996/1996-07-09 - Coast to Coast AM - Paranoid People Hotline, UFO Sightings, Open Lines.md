@@ -1500,7 +1500,7 @@ All right, have a good night, Art.
 Ah, take care. Bye. West of the Rockies, you're on the air. Hello.
 
 [01:16:23] Caller 21 (Gary):  
-Good morning, Art Gary from California. How you doing?
+Good morning, Art, Gary from California. How you doing?
 
 [01:16:25] Art Bell:  
 I'm fine, Gary.

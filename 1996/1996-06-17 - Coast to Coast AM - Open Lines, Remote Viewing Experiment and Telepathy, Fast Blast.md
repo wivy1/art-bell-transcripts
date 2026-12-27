@@ -2603,7 +2603,7 @@ All right, well, yes, that was the Gordon Cooper thing. No, Dannion Brinkley tol
 I mean, what could you say to a half million lavid people? Is that is there such a word? Lovid. Wildcard line, you're on the air.
 
 [01:59:48] Caller 39 (Dan):  
-Hi, Art Dan in the Utah district.
+Hi, Art, Dan in the Utah district.
 
 [01:59:49] Art Bell:  
 Hello.
@@ -3544,7 +3544,7 @@ Is Jesus Satan the Father, the male aspect of God? God forbid, Solomon forbid. A
 You're welcome. A lot. Wildcard line, you're on the air.
 
 [02:30:45] Caller 105 (Dave):  
-Hi, Art Dave from Thousand Oaks, California.
+Hi, Art, Dave from Thousand Oaks, California.
 
 [02:30:47] Art Bell:  
 Yes.
@@ -3781,7 +3781,7 @@ Two comments. Since cigarettes are illegal to be smoked in a grocery store, why 
 All right, we've got to hold it there. There's also somebody who just said cigarettes are the only product that, if used exactly as instructed, will be sure to kill you. East of the Rockies, you're on the air.
 
 [02:38:19] Caller 124 (Outrider):  
-Yes, Art Outrider, Oklahoma City. Agent provocateurs have been not researched enough in our current social political situation. Also, I encourage everybody to buy a shortwave radio before FEMA makes them illegal.
+Yes, Art, Outrider, Oklahoma City. Agent provocateurs have been not researched enough in our current social political situation. Also, I encourage everybody to buy a shortwave radio before FEMA makes them illegal.
 
 [02:38:33] Art Bell:  
 All right, west of the Rockies, you're on the air.
@@ -4000,7 +4000,7 @@ Howdy. You know, tonight with your remote viewing thing would be a great chance 
 Well, he said he actually put up. He said it's not really remote viewing, and he's of course correct. First-time caller line, you're on the air.
 
 [02:42:26] Caller 143 (Gary):  
-Morning, Art Gary from Santa Rosa, and I just like to say, Gaia, lock and load.
+Morning, Art, Gary from Santa Rosa, and I just like to say, Gaia, lock and load.
 
 [02:42:33] Art Bell:  
 Wildcard line, your turn. You're on the air.

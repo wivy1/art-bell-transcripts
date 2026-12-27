@@ -941,7 +941,7 @@ Right.
 The moon starts attracting us. We turn it back up, slowly descend to it, slingshot around, just keep on going. If you want to land, just you know, turn it up and just do a control.
 
 [00:59:01] Art Bell:  
-How did you Jan come upon this idea or a conclusion? How did this come to you?
+How did you, Jan, come upon this idea or a conclusion? How did this come to you?
 
 [00:59:13] Jan Newcombe Hodges:  
 Man, boy, I've been working on this stuff for about 25 years.

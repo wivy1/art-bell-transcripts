@@ -503,7 +503,7 @@ See, I didn't know that.
 Yeah, well, you did.
 
 [01:34:03] Dannion Brinkley:  
-But you see, when I'm around people that are my friends, then they see the person of how quickly I can touch it or look at it and perceive it, and how I can know its history, and how I begin to live as if I am it. In the early days, Art it drove me crazy.
+But you see, when I'm around people that are my friends, then they see the person of how quickly I can touch it or look at it and perceive it, and how I can know its history, and how I begin to live as if I am it. In the early days, Art, it drove me crazy.
 
 [01:34:20] Art Bell:  
 Yeah, you know that was going to be my next question: Is it a blessing, a curse, or both?

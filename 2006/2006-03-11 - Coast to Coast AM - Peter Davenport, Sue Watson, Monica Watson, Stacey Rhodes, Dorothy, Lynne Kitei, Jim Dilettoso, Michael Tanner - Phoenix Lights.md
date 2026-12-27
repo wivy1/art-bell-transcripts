@@ -1861,7 +1861,7 @@ Well, that's why I have guests on. I invite them on to speak their own piece. Th
 Why does ufology have such a tendency to self-immolate?
 
 [02:13:29] Peter Davenport:  
-I don't know. It's part of the reason I work alone, Art because it cuts down on the personnel problems, of course. Although I find I'm arguing with myself more and more, talking to myself, even though there's just one of me here.
+I don't know. It's part of the reason I work alone, Art, because it cuts down on the personnel problems, of course. Although I find I'm arguing with myself more and more, talking to myself, even though there's just one of me here.
 
 [02:13:45] Art Bell:  
 Well, there is though. There's so much division, there's so much controversy, and just downright meanness sometimes between those who are in a small chuckle field anyway. And so they, you know, they hurt their own cause. I've wondered about this since the first year I began covering this sort of thing.

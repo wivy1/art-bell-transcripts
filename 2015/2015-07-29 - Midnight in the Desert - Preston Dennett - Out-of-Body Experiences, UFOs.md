@@ -2072,7 +2072,7 @@ Excuse me.
 Do you ever give people personal help?
 
 [02:13:08] Preston Dennett:  
-Oh yeah, oh yeah. I counsel people through doing this. I think this is such a transformational experience, Art that I think it's really important that people know about it.
+Oh yeah, oh yeah. I counsel people through doing this. I think this is such a transformational experience, Art, that I think it's really important that people know about it.
 
 [02:13:20] Art Bell:  
 I do too.

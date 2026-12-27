@@ -2066,7 +2066,7 @@ No, it doesn't.
 East of the Rockies, you're on the air with Major Ed Dames. Good morning.
 
 [02:51:54] Caller 12 (John):  
-Good morning, Art John from Pittsburgh. Yes, I'd like to ask the major, could he share with the audience? I'm sure that him and his team has remote viewed the Cydonia area.
+Good morning, Art, John from Pittsburgh. Yes, I'd like to ask the major, could he share with the audience? I'm sure that him and his team has remote viewed the Cydonia area.
 
 [02:52:04] Art Bell:  
 Ah, ah, yes, of course, Cydonia, Mars. What about it, Major?

@@ -1206,7 +1206,7 @@ Okay. What did I actually
 More than what the Bible says is going to happen? What did you see?
 
 [01:19:19] Benjamin Baruch:  
-What I actually saw was a holocaust taking place in this country. I was standing in my living room, and I was literally caught up, if you will, into the spirit. It was more than a vision, Art because I was standing in the future.
+What I actually saw was a holocaust taking place in this country. I was standing in my living room, and I was literally caught up, if you will, into the spirit. It was more than a vision, Art, because I was standing in the future.
 
 [01:19:37] Art Bell:  
 Okay, that's what I want. I want your description. You're standing in the future, seeing what?

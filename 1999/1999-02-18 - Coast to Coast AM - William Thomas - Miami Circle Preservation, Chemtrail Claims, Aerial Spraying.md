@@ -395,7 +395,7 @@ That's good.
 We're at the end of this week anyway basically so we'll do that sometime next, but by God this really is a serious victory for all of us. Especially of course for those who participated and helped and there were millions who did that. So.
 
 [00:31:51] Richard C. Hoagland:  
-And it was felt here. Art it was felt, culpably felt.
+And it was felt here. Art, it was felt, culpably felt.
 
 [00:31:55] Art Bell:  
 You know how much of a chance I would have given us to succeed in this back in the beginning?

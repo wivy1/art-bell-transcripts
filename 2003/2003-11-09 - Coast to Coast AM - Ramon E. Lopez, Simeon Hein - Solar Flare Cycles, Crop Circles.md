@@ -1854,7 +1854,7 @@ Well, baby, let's have it. I'd like to.
 We need to find a farmer, pay the farmer for the field. It all has to be set up. We would like to. We would like to.
 
 [02:26:29] Michael Glickman:  
-Yes, and we do it every year. Film companies come over and they think it proves something. Are you Simeon familiar with John Lundberg?
+Yes, and we do it every year. Film companies come over and they think it proves something. Are you, Simeon, familiar with John Lundberg?
 
 [02:26:39] Simeon Hein:  
 Of course.

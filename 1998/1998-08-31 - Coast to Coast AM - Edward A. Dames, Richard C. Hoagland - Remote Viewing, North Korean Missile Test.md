@@ -932,7 +932,7 @@ Yes.
 These events are on us, and it's time to hunker down and start taking care of ourselves.
 
 [01:05:20] Art Bell:  
-And you know, though Ed, I want to be really sure that we're not precipitating these events.
+And you know, though, Ed, I want to be really sure that we're not precipitating these events.
 
 [01:05:31] Ed Dames:  
 What do you mean by we?
