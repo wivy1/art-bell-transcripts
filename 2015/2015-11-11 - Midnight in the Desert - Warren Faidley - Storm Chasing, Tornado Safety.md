@@ -1384,7 +1384,7 @@ Well, it certainly makes oil and natural gas that's heretofore been difficult to
 Good for the economy. Yes,
 
 [02:15:08] Caller 15:  
-But it's our best evidence indicates that it's probably the wastewater well injections, which are a pretty recent technology that could be contributing to the
+But our best evidence indicates that it's probably the wastewater well injections, which are a pretty recent technology that could be contributing to the
 
 [02:15:21] Art Bell:  
 Earthquakes.

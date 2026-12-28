@@ -986,7 +986,7 @@ There is like I often wonder about it, Evelyn. In other words, what is the point
 Because the soul learns, and we still have choices. If we had the burden of our mistakes on our mind, then we wouldn't be making the choices free will. But the soul knows. The soul grows.
 
 [01:45:39] Art Bell:  
-Gotcha. Okay, if you don't mind, let's you know a lot. A lot of people have questions, so let's go to the lines and try and answer some of them. What say you?
+Gotcha. Okay, if you don't mind, let's- you know, a lot of people have questions, so let's go to the lines and try and answer some of them. What say you?
 
 [01:45:50] Evelyn Paglini:  
 Okay.
