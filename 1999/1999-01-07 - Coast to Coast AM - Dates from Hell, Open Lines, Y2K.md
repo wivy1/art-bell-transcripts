@@ -4143,6 +4143,9 @@ That's right. Well, now we have white.
 [03:08:29] Caller 43:  
 Okay.
 
+[03:08:29] Art Bell:  
+West of the Rockies, you're on the air. Hi.
+
 [03:08:30] Caller 44 (Jeff):  
 Okay. Hey, I didn't. I've been listening. I don't. Evidently, there must be a delay or something on the transmission. Are you on the air now?
 
