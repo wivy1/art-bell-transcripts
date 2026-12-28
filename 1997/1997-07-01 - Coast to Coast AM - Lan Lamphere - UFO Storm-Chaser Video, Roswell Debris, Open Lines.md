@@ -461,13 +461,19 @@ Hi. KQMS, Redding, California. Morning. I'm sorry I called you pointy headed yes
 That's okay. I've been called much worse.
 
 [00:24:59] Caller 6:  
-Well, actually,
+Well, actually, I insinuated it.
 
 [00:25:02] Art Bell:  
-I insinuated it. That's all right. I listen. I have a very thick skin.
+That's all right. I listen. I have a very thick skin.
 
 [00:25:07] Caller 6:  
-Well, it's not polite for me to take advantage of that. Sorry. I have two comments. My first comment is, like, when they invented the microscope, didn't that really change how we looked at everything? Something in the past, I know. Something. The telescope, the microscope, some kind scientific analysis tool.
+Well, it's not polite for me to take advantage of that.
+
+[00:25:10] Art Bell:  
+It's all right.
+
+[00:25:11] Caller 6:  
+I have two comments. My first comment is, like, when they invented the microscope, didn't that really change how we looked at everything? Something in the past, I know. Something. The telescope, the microscope, some kind scientific analysis tool.
 
 [00:25:33] Art Bell:  
 With regard to what?
