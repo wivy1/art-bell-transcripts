@@ -1671,7 +1671,7 @@ I wouldn't have a problem if I really knew of somebody that had that ability. Th
 Very, very interesting. So you're sort of a skeptic.
 
 [02:05:40] Barbara McBeath:  
-No, I believe that people have that ability, but I think they're very limited and very few people. And I'd really have to know for sure that, that, 100%, that there would be no doubt about that ability for a person to be with you.
+No, I believe that people have that ability, but I think they're very limited and very few people. And I'd really have to know for sure that, 100%, that there would be no doubt about that ability for a person to be with you.
 
 [02:05:57] Art Bell:  
 Well, you're a skep- Yeah, you're a skeptic.
