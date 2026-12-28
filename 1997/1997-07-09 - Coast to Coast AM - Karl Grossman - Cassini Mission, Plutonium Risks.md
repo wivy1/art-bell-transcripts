@@ -1964,10 +1964,10 @@ Somewhere.
 Yep.
 
 [02:09:26] Caller 18 (Dale):  
-I just say love your show. Thanks a lot. All right,
+I just say love your show. Thanks a lot.
 
 [02:09:28] Art Bell:  
-Take care. So there's somebody backing up what that lady said, and I imagine she's listening for the crunch of leaves and twigs outside by now. East of the Rockies, you're on the air. Hi.
+All right, take care. So there's somebody backing up what that lady said, and I imagine she's listening for the crunch of leaves and twigs outside by now. East of the Rockies, you're on the air. Hi.
 
 [02:09:39] Caller 19:  
 Yeah, I think Madman might be in Seattle tonight. As a matter of fact.

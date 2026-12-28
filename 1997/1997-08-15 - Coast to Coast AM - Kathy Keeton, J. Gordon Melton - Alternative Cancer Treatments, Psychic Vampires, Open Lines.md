@@ -4468,7 +4468,13 @@ Thank you.
 I appreciate the call, sir. Thank you from Vancouver, British Columbia. Not sure the ambiance would be just right in Canada, but I would think that there would be less of a struggle with many Canadians. You know, on my vampire line, you're on the air.
 
 [03:12:45] Caller 39:  
-Hi, how are you? Well, you're getting some calls that pretty strange. Yeah, some calls were pretty strange, and what bothers me most is some of the people are obviously just playing games with you.
+Hi, how are you?
+
+[03:12:46] Art Bell:  
+Well.
+
+[03:12:48] Caller 39:  
+You're getting some calls that pretty strange. Yeah, some calls were pretty strange, and what bothers me most is some of the people are obviously just playing games with you.
 
 [03:13:00] Art Bell:  
 Think so?

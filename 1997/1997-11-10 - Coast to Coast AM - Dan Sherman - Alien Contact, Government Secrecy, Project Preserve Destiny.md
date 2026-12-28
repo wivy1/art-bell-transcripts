@@ -2228,7 +2228,13 @@ Actually, I think one of them was Howard Stern.
 Thank you. West of the Rockies. You're on the air with Dan Sherman.
 
 [02:56:45] Caller 19:  
-Hello. I just have two quick questions, if I may. Sure. What do aliens eat? And do they go to church?
+Hello. I just have two quick questions, if I may.
+
+[02:56:47] Art Bell:  
+Sure.
+
+[02:56:48] Caller 19:  
+What do aliens eat? And do they go to church?
 
 [02:56:51] Art Bell:  
 I don't suppose you're able to answer either one of those.
