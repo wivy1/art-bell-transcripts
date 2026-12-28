@@ -3059,7 +3059,13 @@ Yes, that's right. That's right. That was a very good example.
 Yes, but I also wanted to comment that cloud busting. When you sent emails out about that, I said, "By gosh, I forgot all about that. I first started doing that 30 years ago, and darn if it doesn't work."
 
 [03:16:29] Neil Slade:  
-Dang! Isn't it? Doesn't it blow your mind? Absolutely. You think this is impossible, right? Oh yeah. Then you go out, and three minutes later, the clouds are moving in the way that that you know, that you're projecting. It is. It's. It's one of these. It's one of these weird things. We don't know why it works. You know, normally, telepathic and paranormal abilities are not really at the whim of your ego.
+Dang! Isn't it? Doesn't it blow your mind? Absolutely. You think this is impossible, right?
+
+[03:16:34] Caller 25 (Mary):  
+Oh yeah.
+
+[03:16:34] Neil Slade:  
+Then you go out, and three minutes later, the clouds are moving in the way that that you know, that you're projecting. It is. It's. It's one of these. It's one of these weird things. We don't know why it works. You know, normally, telepathic and paranormal abilities are not really at the whim of your ego.
 
 [03:16:56] Caller 25 (Mary):  
 That's right.

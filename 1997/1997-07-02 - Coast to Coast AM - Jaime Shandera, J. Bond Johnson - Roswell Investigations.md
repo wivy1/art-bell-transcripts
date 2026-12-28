@@ -1502,7 +1502,13 @@ And good morning to you, Mr. Shandera.
 Good morning.
 
 [02:28:20] Caller 2 (Katya):  
-My comment is pertains to something I heard earlier this evening on another station on another talk show, and the guest on that show was James McGaha, was an astronomer. I believe he's in Arizona. May I mention the name of the host of that show? Sure. It was Jim Bohannon.
+My comment is pertains to something I heard earlier this evening on another station on another talk show, and the guest on that show was James McGaha, was an astronomer. I believe he's in Arizona. May I mention the name of the host of that show?
+
+[02:28:40] Art Bell:  
+Sure.
+
+[02:28:41] Caller 2 (Katya):  
+It was Jim Bohannon.
 
 [02:28:43] Art Bell:  
 Jim Bohannon.

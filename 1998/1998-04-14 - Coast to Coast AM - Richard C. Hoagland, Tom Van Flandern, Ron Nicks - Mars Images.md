@@ -545,7 +545,13 @@ Right.
 I was on a talk show. I think it's Jay Marvin's show in Denver one night. This guy called me up and he said, "Do you realize there was a quarry down there?" And lo and behold, it turns out to be the second brightest non-fractal hit that Mark got on the entire landscape.
 
 [01:22:39] Art Bell:  
-Well, could I add a layman's question? Sure. That would be if they built something as large as the face and the other objects you discussed, as there is at Giza. Would there not have to be a quarry? In other words, the material had to come from someplace.
+Well, could I add a layman's question?
+
+[01:22:41] Richard C. Hoagland:  
+Sure.
+
+[01:22:41] Art Bell:  
+That would be if they built something as large as the face and the other objects you discussed, as there is at Giza. Would there not have to be a quarry? In other words, the material had to come from someplace.
 
 [01:22:56] Richard C. Hoagland:  
 It depends on the kind of material, and all I know is that he, as an expert, looked down and saw this stuff, and you know, I've had a couple of geologists, not Ron, but some other geologists, look at it and say it sure doesn't look like anything else on Mars. It looks like two excavated quarry pits, like you know, people backpacking dump trucks up and moving sand in a huge way. We will not know unless we get high res images. But the point is, if we get a strip down across the fort and that part of the city, we would get all of that in one fell swoop, and that would be my bet.
