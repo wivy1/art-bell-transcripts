@@ -3392,10 +3392,7 @@ Yeah.
 KFMB, right?
 
 [02:48:16] Caller 38 (Jose):  
-Yep,
-
-[02:48:17] Art Bell:  
-San Diego.
+Yep, San Diego.
 
 [02:48:17] Caller 38 (Jose):  
 Huh.

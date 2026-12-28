@@ -1295,7 +1295,7 @@ Is there anything you've seen in the photographs from Mars yet that would make y
 Yes, I got to tell you, I'm looking at the-
 
 [01:13:56] Art Bell:  
-What?
+Why?
 
 [01:13:57] Robert Zimmerman:  
 Looking, you know, I love. It depends on what one likes about. I love the outdoors. I do cave exploration. I don't know if you're aware, and I love out hiking and stuff like that. And the Southwest in the United States is one of the more beautiful places. Grand Canyon. Well, I've seen some pictures from Global Surveyor of some of the canyons on Mars that are probably some of the most spectacular places in the world, in the solar system, to hike.
@@ -1304,7 +1304,7 @@ Looking, you know, I love. It depends on what one likes about. I love the outdoo
 Okay.
 
 [01:14:21] Robert Zimmerman:  
-And I would love to go there. All right. I mean, obviously, it's going to take a great deal of technology to make it livable.
+And I would love to go there. I mean, obviously, it's going to take a great deal of technology to make it livable.
 
 [01:14:26] Art Bell:  
 It does look like a hiker's paradise. I'll give you that.

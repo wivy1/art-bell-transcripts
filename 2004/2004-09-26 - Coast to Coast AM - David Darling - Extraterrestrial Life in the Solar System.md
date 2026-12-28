@@ -1558,7 +1558,7 @@ That's right. Congratulations, you're dead. Yeah.
 Or here's
 
 [01:44:04] David Darling:  
-The solution to get how you get out of it.
+Or here's the solution to get how you get out of it.
 
 [01:44:06] Art Bell:  
 There you are. Or,
