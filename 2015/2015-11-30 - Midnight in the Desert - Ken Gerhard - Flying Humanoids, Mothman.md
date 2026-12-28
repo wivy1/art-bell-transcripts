@@ -324,11 +324,8 @@ Oh, they are?
 [00:54:03] Ken Gerhard:  
 At the time period when the Mothman was being sighted in and around Point Pleasant, West Virginia, there were UFO sightings, strange lights in the sky that were being reported to the local law enforcement agencies almost on a nightly basis. In fact, if you go back and look at the newspaper archives at that time, you've got literally as many reports of strange flying lights and UFO type objects as the Mothman itself around that same time period and in that same area. Additionally, many of the flying humanoids that I've investigated in Mexico, and for some strange reason, Mexico seems to be ground zero for the flying humanoid phenomenon.
 
-[00:54:44] Art Bell:  
-Really?
-
 [00:54:44] Ken Gerhard:  
-A lot of reports coming out of Mexico, and a lot of those have been logged by UFO investigators that are essentially, you know, videotaping these strange flying humanoid creatures in conjunction or in areas where they've also videotaped, you know, flying objects.
+Really a lot of reports coming out of Mexico, and a lot of those have been logged by UFO investigators that are essentially, you know, videotaping these strange flying humanoid creatures in conjunction or in areas where they've also videotaped, you know, flying objects.
 
 [00:55:05] Art Bell:  
 All right. Since we're on that subject, are there any good videos or even fair videos of what we're talking about right now? Something that it would be a flying cryptid. Has anybody caught it on camera or on video?
