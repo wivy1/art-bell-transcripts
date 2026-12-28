@@ -683,7 +683,7 @@ And that's why we can go 40 miles into the air with a weather balloon and there'
 Jon, the Greeks proved there was curvature, and they measured the diameter of the Earth.
 
 [00:44:51] Jon the Morgile:  
-We can see it with our own eyes.
+We can see it with our own eyes, sir.
 
 [00:44:53] Josh Grindlay:  
 400 BC.

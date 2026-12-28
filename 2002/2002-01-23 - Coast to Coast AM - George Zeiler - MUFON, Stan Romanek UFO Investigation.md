@@ -1097,7 +1097,7 @@ Yes, George, do you?
 I have a question. What was the station that you heard it on?
 
 [01:43:35] Art Bell:  
-He said he heard it on USA Radio Network News. So we're going to have to find out about. I can guarantee within about a half hour here we'll have a story on it from somebody out there. But birds have been involved in a number of UFO cases, haven't they?
+He said he heard it on USA Radio Network News. So we're going to have to find out about it. I can guarantee within about a half hour here we'll have a story on it from somebody out there. But birds have been involved in a number of UFO cases, haven't they?
 
 [01:43:51] George Zeiler:  
 Many, many.
