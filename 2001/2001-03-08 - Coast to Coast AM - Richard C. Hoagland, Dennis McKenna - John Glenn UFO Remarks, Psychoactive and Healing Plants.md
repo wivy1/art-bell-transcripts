@@ -473,7 +473,7 @@ Yes.
 What that really means is that they could remember multiple incarnations back.
 
 [00:37:56] Art Bell:  
-Well, it might mean that. I mean, that's a good. Right, right. That's an okay guess, but most people take it quite literally.
+Well, it might mean that. I mean, that's a good- that's an okay guess, but most people take it quite literally.
 
 [00:38:01] Caller 3 (Quickwig):  
 Right. Well, that is literal. It doesn't mean that it's in that body's lifetime, but that body can remember that far back.
