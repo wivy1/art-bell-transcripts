@@ -1114,7 +1114,13 @@ Good morning, everybody. It's good to be here. I'm Art Bell, and I'll just leave
 Well, good evening, Mr. Bell.
 
 [01:45:54] Art Bell:  
-Good evening. Good morning. Morning, it is.
+Good evening to you.
+
+[01:45:55] Caller 14 (Mike):  
+Good morning.
+
+[01:45:55] Art Bell:  
+Morning, it is.
 
 [01:45:56] Caller 14 (Mike):  
 This is your guest, Mike in Madison.

@@ -2128,10 +2128,10 @@ Yeah, but doesn't Pahrump mean big water? And
 Pahrump Means big water. Yes, but again, we are geographically located in an area that is not being affected by this climate change, they're talking about the southern plains states.
 
 [02:35:14] Caller 32:  
-Right, I understand that, but it sounds like quit
+Right, I understand that, but it sounds like-
 
 [02:35:17] Art Bell:  
-Trying to scare me.
+Quit trying to scare me.
 
 [02:35:18] Caller 32:  
 Yeah, yeah, aren't I? I would suggest that you read this book and try and get Mary Summer Rain on Dreamland. She talks about all this kind of stuff.
