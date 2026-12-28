@@ -670,7 +670,7 @@ Okay, is the other gentleman also there?
 Yes.
 
 [01:28:21] Art Bell:  
-Put them on. Put them on by all means. Put them on. This really helps. I don't know what you can say, folks. This is -
+Put him on. Put him on by all means. Put him on. This really helps. I don't know what you can say, folks. This is -
 
 [01:28:29] Paris:  
 Hi, Art.

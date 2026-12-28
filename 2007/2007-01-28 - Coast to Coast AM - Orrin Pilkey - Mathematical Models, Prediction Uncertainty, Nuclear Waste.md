@@ -143,7 +143,7 @@ Yeah. Big enough to demolish a house.
 Well, it did a lot of damage to it, and it totally totaled the vehicle today.
 
 [00:22:29] Art Bell:  
-Oh God!
+Oh my God!
 
 [00:22:31] Caller 4 (Mike):  
 Yeah.

@@ -196,7 +196,7 @@ Yes. Yes, I be having crazy dreams about it too.
 Well, maybe something happened to you. Sometimes the only way to really find out about something like that is to go back and have somebody hypnotically regress you. It wouldn't seem like the Bronx would be a place that would be UFO-infested, but on the other hand, why not? Because in the Bronx, you'd hardly ever take a moment to look up, would you? Wouldn't spend a lot of time with the sky. And in most cities, to be honest, most people they don't. They just they keep their eyes straight ahead, looking out for danger. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. First-time caller line. You are on the air. Hello. Hi.
 
 [00:25:30] Caller 6 (Tom):  
-This is this?
+Is this -
 
 [00:25:32] Art Bell:  
 Yes, it is. Turn your radio off, please.

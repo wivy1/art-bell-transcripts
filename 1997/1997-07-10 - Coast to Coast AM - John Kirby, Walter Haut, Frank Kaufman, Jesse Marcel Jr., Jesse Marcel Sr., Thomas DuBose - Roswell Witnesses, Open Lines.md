@@ -3061,7 +3061,19 @@ After start?
 Yes. Probably talking to you way beyond your knowledge.
 
 [03:12:37] Art Bell:  
-Probably. After start, what is start? The beginning of new civilization. So we're not even up to that point yet. Oh no. So actually, then you're from many thousands of years in our future.
+Probably. After start, what is start?
+
+[03:12:41] Caller 30:  
+The beginning of new civilization.
+
+[03:12:44] Art Bell:  
+So we're not even up to that point yet.
+
+[03:12:47] Caller 30:  
+Oh no.
+
+[03:12:48] Art Bell:  
+So actually, then you're from many thousands of years in our future.
 
 [03:12:53] Caller 30:  
 Yes, I am, and I just what I'm doing is actually called time. It's kind of like time surfing.
