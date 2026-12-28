@@ -340,7 +340,10 @@ But you know what? When you look at your life, because I thought I was in the So
 Have you, Dannion? Have you ever heard from your old bosses? I'm sure they've heard what you've had to say.
 
 [00:36:17] Dannion Brinkley:  
-Yeah, well, you know, I never push it to the point where I expose something that you know I change things just slightly. Would would cause them discomfort?
+Yeah, well, you know, I never push it to the point where I expose something that you know I change things just slightly.
+
+[00:36:25] Art Bell:  
+Would would cause them discomfort?
 
 [00:36:27] Dannion Brinkley:  
 Yeah, absolutely. Because first you take oaths of silence, and second, the government works in very strange and mysterious ways when they want you not to talk. My problem is this: I'm never betraying anything. You know, I don't want to live in that world. The war I fight now is for the quality of the final days of those people who are leaving this world. The war I fight now is that that no one dies alone in this country, and I've recruited thousands and thousands of hospice volunteers, and I do lectures and seminars on that. And I believe that the war that I'm fighting now, that no one dies alone in this country, and the quality of life. So we have families that are able to commit closure, because we're caught up in a situation where everybody's so afraid of death because of institutions, governments, and religions just lying, that you become so frightened that you will do anything in the world to keep that loved one alive one more day. Whereas that you're doing such an injustice, and as all these years have passed, and all the people who've done research on the near-death experience, they never seem to really commit to it really matters in the quality of life in the final days.

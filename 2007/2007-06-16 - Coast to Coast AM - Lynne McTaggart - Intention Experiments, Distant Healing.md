@@ -29,7 +29,7 @@ Uh-huh.
 And I was just going to give you an update on the bee situation down there.
 
 [00:11:49] Art Bell:  
-About the birds.
+How about the birds?
 
 [00:11:50] Caller 1 (Treetop):  
 Oh, the birds.

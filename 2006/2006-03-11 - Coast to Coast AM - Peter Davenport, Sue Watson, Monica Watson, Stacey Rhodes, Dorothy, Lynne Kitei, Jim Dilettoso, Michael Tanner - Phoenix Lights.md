@@ -815,10 +815,10 @@ All right, so you're the first one that saw it, right?
 I was, yes.
 
 [00:52:56] Art Bell:  
-Monica, were the? Was it beyond lights? In other words, could you see form in between the lights? Perhaps blinding out the stars, or in other words, could you make out form beyond lights?
+Monica, was it beyond lights? In other words, could you see form in between the lights? Perhaps blinking out the stars, or in other words, could you make out form beyond lights?
 
 [00:53:09] Monica Watson:  
-I couldn't. I couldn't see. I couldn't see stars through.
+I couldn't see stars through.
 
 [00:53:13] Art Bell:  
 Okay.
