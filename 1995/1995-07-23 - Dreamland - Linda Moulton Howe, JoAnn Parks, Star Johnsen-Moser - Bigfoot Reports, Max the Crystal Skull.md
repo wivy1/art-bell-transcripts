@@ -665,10 +665,10 @@ Is this Art Bell?
 Yes.
 
 [00:48:53] Caller 5 (Jim):  
-Oh, Linda Moulton Howe,
+Oh, let me turn the radio down.
 
 [00:48:54] Art Bell:  
-you now. All right, do it quickly. We've only got about a minute here. Do you have a quick question, sir?
+All right, do it quickly. We've only got about a minute here. Do you have a quick question, sir?
 
 [00:48:59] Caller 5 (Jim):  
 Yeah, my name is Jim. I'm calling from Reno.
