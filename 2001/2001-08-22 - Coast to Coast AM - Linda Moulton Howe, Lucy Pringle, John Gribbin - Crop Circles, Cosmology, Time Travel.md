@@ -2130,7 +2130,13 @@ Yeah, it is kind of strange. But I've always been a believer that possibly Cydon
 What do you think Richard C. Hoagland's going to do when he sees this?
 
 [02:56:38] Caller 21:  
-I think he's going to freak. I think he's going to freak too. I think he's going to freak. I think I about freaked out when I saw that.
+I think he's going to freak.
+
+[02:56:39] Art Bell:  
+I think he's going to freak too.
+
+[02:56:42] Caller 21:  
+I think he's going to freak. I think I about freaked out when I saw that.
 
 [02:56:44] Art Bell:  
 Oh, you did. It hits you right between the eyes, doesn't it?

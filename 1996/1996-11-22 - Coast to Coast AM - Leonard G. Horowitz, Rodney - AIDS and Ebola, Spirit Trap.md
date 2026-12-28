@@ -3571,7 +3571,7 @@ Okay. I told you earlier in the show that there was two more questions since the
 All right. That's one.
 
 [02:50:43] Rodney:  
-And and the other one was the, what I did tell you at the time was that we could turn off the contraption and
+And the other one was the, what I did tell you at the time was that we could turn off the contraption and
 
 [02:50:50] Art Bell:  
 Oh, that's right, that's right, that's right, and it's cool. He'd stay,

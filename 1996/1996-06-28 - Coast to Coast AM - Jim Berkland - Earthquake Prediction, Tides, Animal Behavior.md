@@ -727,7 +727,7 @@ Huh. And I don't want to scare anybody. In fact, we should issue the standard wa
 Yes.
 
 [00:40:27] Art Bell:  
-Even if it's one with a high probability, it is. And how how probable, by the way, you said that was part of the prediction. How probable are the earthquakes that you're predicting to come in this window?
+Even if it's one with a high probability, it is. And how probable, by the way, you said that was part of the prediction. How probable are the earthquakes that you're predicting to come in this window?
 
 [00:40:41] Jim Berkland:  
 Well, this window it gets the highest rating that I've ever gone. 85%. I did that with the Loma Prieta earthquake, also.
@@ -736,7 +736,7 @@ Well, this window it gets the highest rating that I've ever gone. 85%. I did tha
 Really, 85%.
 
 [00:40:49] Jim Berkland:  
-85%, because here we have the highest tides of the year. We have also the animals doing weird things. We're getting these people reports. My magnetic stress indicators are have been showing strange behavior in the last few days after being stable for several weeks.
+85%, because here we have the highest tides of the year. We have also the animals doing weird things. We're getting these people reports. My magnetic stress indicators have been showing strange behavior in the last few days after being stable for several weeks.
 
 [00:41:06] Art Bell:  
 Really.
