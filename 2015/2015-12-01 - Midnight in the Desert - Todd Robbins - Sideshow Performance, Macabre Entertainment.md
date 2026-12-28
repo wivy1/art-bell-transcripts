@@ -232,7 +232,7 @@ Exactly, and that's what you know keeps me going is wondering what tomorrow is g
 Have you seen it?
 
 [00:31:44] Todd Robbins:  
-I haven't. I- but I'm going to. I'm going to take a look at that as soon as we finish here tonight.
+I haven't, but I'm going to. I'm going to take a look at that as soon as we finish here tonight.
 
 [00:31:49] Art Bell:  
 Okay. So you don't have a computer in front of you right now?
