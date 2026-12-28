@@ -1804,7 +1804,7 @@ Redacted. Okay. Hello. Good afternoon. Good evening. Good afternoon. Whatever ti
 That's the sound of internet trouble. Is what that is.
 
 [01:56:35] Caller 15:  
-Can I hear you fine? Can you still hear me?
+I hear you fine. Can you still hear me?
 
 [01:56:39] Art Bell:  
 Yeah, I do. I do now.
