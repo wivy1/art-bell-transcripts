@@ -241,7 +241,7 @@ Okay. So you don't have a computer in front of you right now?
 No, I unfortunately I don't.
 
 [00:31:52] Art Bell:  
-Okay. Well, you're one a very rare American. Almost everybody else.
+Okay. Well, you're a very rare American. Almost everybody else.
 
 [00:31:56] Todd Robbins:  
 I do. I do have a computer. It's just not right in front of me. I'm here in the living room because I want to be nice and comfortable and enjoy this.
