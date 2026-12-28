@@ -2389,8 +2389,11 @@ There you are. There you are. That's what I wanted to know. Listen, you two. I r
 [02:05:48] Barbara McBeath:  
 We appreciate you asking.
 
-[02:05:49] Art Bell:  
-Yeah, thank you. Yeah. Oh, absolutely. We're going to do this again. I take it there'll be a whole new collection soon, right?
+[02:05:49] Brendan Cook:  
+Yeah, thank you.
+
+[02:05:50] Art Bell:  
+Yeah. Oh, absolutely. We're going to do this again. I take it there'll be a whole new collection soon, right?
 
 [02:05:55] Barbara McBeath:  
 Oh, we have many.
