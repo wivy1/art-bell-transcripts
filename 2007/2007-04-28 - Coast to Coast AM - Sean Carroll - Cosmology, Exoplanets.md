@@ -549,7 +549,7 @@ The real reason why any individual planet that we find elsewhere in the universe
 How much of a buzz has this set off in the cosmological community?
 
 [00:51:37] Sean Carroll:  
-Well, it's the you know this is the same to cosmologists as it is to every other human being. It's very, very exciting. Cosmologists, you know, think big. We think about the entire universe all at once, and a little tiny planet is beneath our notice. But still, it's a planet that is has the right characteristics to have atmospheres and water. So we all think this is fantastic.
+Well, it's the you know this is the same to cosmologists as it is to every other human being. It's very, very exciting. Cosmologists, you know, think big. We think about the entire universe all at once, and a little tiny planet is beneath our notice. But still, it's a planet that has the right characteristics to have atmospheres and water. So we all think this is fantastic.
 
 [00:51:58] Art Bell:  
 And I really did not think in my lifetime that we would make this discovery. Did you think we were that close?

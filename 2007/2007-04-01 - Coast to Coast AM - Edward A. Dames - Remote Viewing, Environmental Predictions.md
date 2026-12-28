@@ -1519,7 +1519,7 @@ All righty. I have a question with regard to negative energy or negative entitie
 I haven't run into it in my business, but I know people that deal with out of bodies have, and that's all I know. But I have not run into it, nor have any of my students.
 
 [02:27:01] Caller 25 (Burke):  
-So your organization's free of it then?
+So your organization's pretty free of it then?
 
 [02:27:04] Edward A. Dames:  
 Well, this isn't just my organization. I've trained thousands of people to do this. Yeah.
@@ -1534,7 +1534,7 @@ Yeah, because it's remember it's a mind tool and the things you're talking about
 Okay, I see. I didn't know if that kind of thing could have an influence on it or not.
 
 [02:27:28] Edward A. Dames:  
-Negative. No, we haven't experienced that. But we know it can have an influence on out of bodies. Yes.
+Negative. No, we haven't experienced that. But we do know it can have an influence on out of bodies. Yes.
 
 [02:27:34] Art Bell:  
 Okay. Have you ever remote viewed out of body experiences as a search term?

@@ -579,7 +579,7 @@ Yes.
 Has anybody measured it? Actually measured it?
 
 [01:07:38] Janna Levin:  
-Well, we can't seem to measure it directly, and it's very difficult to think of a way to measure it directly. The best way to measure it is to look at the universe because the universe responds to this vacuum energy in a way that most other things don't. So, in a way, we are measuring it by measuring the expansion of the universe. Now, it's possible that we'll find out that there's some other explanation going on, and people are also busy trying to understand if there's another explanation, if maybe there isn't any dark energy. But the best way, really, to measure it is by looking at the expansion of the universe. So it's been quite a surprise.
+Well, we can't seem to measure it directly, and it's very difficult to think of a way to measure it directly. The best way to measure it is to look at the universe because the universe responds to this vacuum energy in a way that most other things don't. So, in a way, we are measuring it by measuring the expansion of the universe. Now, it's possible that we'll find out that there's some other explanation going on, and people are also busy trying to understand if there's another explanation, if maybe there isn't any dark energy. But the best way, really, to measure it is by looking at the expansion of the universe. So it's been -
 
 [01:08:17] Art Bell:  
 What about gravity?

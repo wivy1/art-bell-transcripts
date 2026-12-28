@@ -1699,10 +1699,10 @@ Yeah.
 You swing your binoculars, and there's nothing there, and it will track it, and then go back to doing whatever it's doing.
 
 [01:39:55] Art Bell:  
-Ditto, I think, for cats, probably.
+Ditto, I think, for cats.
 
-[01:39:57] Edward A. Dames:  
-Yeah, but a bird is it has to react pretty fast. Very quickly. Cats have to react quickly because they catch birds.
+[01:39:56] Edward A. Dames:  
+Probably. Yeah, but a bird is it has to react pretty fast. Very quickly. Cats have to react quickly because they catch birds.
 
 [01:40:02] Art Bell:  
 That's right. Yes, that's right. But you'll see cats frequently, you know, chase briefly something imaginary, and there's nothing at all to have caused that motion. There's nothing that the human saw that moved quickly at all, but the cat saw it, and I've seen that a million times with cats because I've got them.

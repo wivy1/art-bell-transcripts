@@ -469,7 +469,7 @@ Right.
 Again and again and again. Now, how reliable have you determined that a good remote viewer can be?
 
 [00:49:59] Laurie Nadel:  
-A good remote viewer can be highly reliable when trained. However, I've, I, my co-author Judy Haims and I, well, we participated in a remote viewing experiment in Princeton, in as called the ganzfeld, which is a sensory deprivation chamber, and that was back in the late 1980s.
+A good remote viewer can be highly reliable when trained. However, my co-author Judy Haims and I, well, we participated in a remote viewing experiment in Princeton, in - it was called the ganzfeld, which is a sensory deprivation chamber, and that was back in the late 1980s.
 
 [00:50:26] Art Bell:  
 Did you actually go into a sensory deprivation chamber yourself?

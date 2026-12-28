@@ -1285,7 +1285,7 @@ At the tracks, yeah. I see them here.
 Get some scale.
 
 [01:38:32] Art Bell:  
-Bonnie, what could be? I mean, you've been as far underground, maybe as any human. What could be really below the earth? I mean, I have a million questions. Does when you get down 1,000 feet, has it cooled off or is it beginning to warm up? I mean, we imagine the center of the earth to be warm. If you go down 1,000 feet, what begins to happen?
+Bonnie, what could be? I mean, you've been as far underground, maybe as any human. What could be really below the earth? I mean, I have a million questions. When you get down 1,000 feet, has it cooled off or is it beginning to warm up? I mean, we imagine the center of the earth to be warm. If you go down 1,000 feet, what begins to happen?
 
 [01:38:55] Bonnie Crystal:  
 It does. It starts to get hot.

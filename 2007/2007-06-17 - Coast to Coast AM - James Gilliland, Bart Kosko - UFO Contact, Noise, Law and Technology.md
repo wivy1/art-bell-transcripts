@@ -1375,7 +1375,7 @@ Hi, my extreme pleasure to speak to both of you gentlemen.
 Thank you.
 
 [02:27:28] Caller 8 (Bart):  
-Dr. Kosko, a lot of your concepts are over my head, and this is a college graduate with which I was, and I thought I was, I had a good grasp both of new, new, new concepts, but you have had several references to interfacing with the human body. Do I understand that correctly, like with the brain?
+Dr. Kosko, a lot of your concepts are over my head, and this is a college graduate with which I was, and I thought I was, I had a good grasp of new, new, new concepts, but you have had several references to interfacing with the human body. Do I understand that correctly, like with the brain?
 
 [02:27:50] Bart Kosko:  
 In particular, the brain interface, the chip-neuron interface. A lot of work on it, especially in the hippocampus.

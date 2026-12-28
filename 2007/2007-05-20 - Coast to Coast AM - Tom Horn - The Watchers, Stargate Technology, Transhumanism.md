@@ -335,7 +335,7 @@ I wanted to ask you. A few months ago, you had a caller on that purported to be 
 Oh, yes.
 
 [00:26:28] Caller 6:  
-Claim to have somebody that could positively back that up. Did you ever talk to that person?
+Seem to have somebody that could positively back that up. Did you ever talk to that person?
 
 [00:26:33] Art Bell:  
 No, I've not talked to the person who can back it up. But I'm sure in a future interview, I believe I requested that, so we'll do it.

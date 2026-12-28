@@ -1659,7 +1659,13 @@ If we are Martians, so you now go 3,000 miles away.
 I'll be damned.
 
 [01:52:35] Richard C. Hoagland:  
-To yes, it's that interesting. It is. It is. You go 3,000 miles away to another quote work of art on Mars, and instead of seeing just one image, even though it's a frontal view,
+To yes, it's that interesting.
+
+[01:52:37] Art Bell:  
+It is. It is.
+
+[01:52:38] Richard C. Hoagland:  
+You go 3,000 miles away to another quote work of art on Mars, and instead of seeing just one image, even though it's a frontal view,
 
 [01:52:46] Art Bell:  
 Yeah,
