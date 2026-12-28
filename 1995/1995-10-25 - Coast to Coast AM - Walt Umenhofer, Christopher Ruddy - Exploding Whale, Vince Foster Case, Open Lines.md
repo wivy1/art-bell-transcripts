@@ -2196,13 +2196,46 @@ Hey man, why are you so damn rude to some of your callers?
 Well, because some people are rude to me, so I'm rude back.
 
 [02:49:24] Caller 24:  
-That ain't what I heard. I heard you yell at some of your callers and being rude. I
+That ain't what I heard. I heard you yell at some of your callers and being rude.
 
 [02:49:28] Art Bell:  
-Yell at them.
+I yell at them?
 
-[02:49:30] Art Bell:  
-You do. You know, there's callers like you that won't turn the radio off when they get on the air. Is that rude? Yeah, it is. Why is that? Well, because it's confusing and it makes the caller sound confused. So I'm not confused. Are you confused? Turn your radio off, sir. Okay, I'll reach it. Or I will cut you off. That's rude. Really? You've got about three seconds. Two, one, zero. You're cut off. So you'll have to live with that. Wildcard line, you're on the air. Hello.
+[02:49:30] Caller 24:  
+Sometimes you do.
+
+[02:49:31] Art Bell:  
+You know, there's callers like you that won't turn the radio off when they get on the air.
+
+[02:49:34] Caller 24:  
+Is that rude?
+
+[02:49:35] Art Bell:  
+Yeah, it is.
+
+[02:49:36] Caller 24:  
+Why is that?
+
+[02:49:37] Art Bell:  
+Well, because it's confusing and it makes the caller sound confused.
+
+[02:49:41] Caller 24:  
+So I'm not confused. Are you confused?
+
+[02:49:42] Art Bell:  
+Turn your radio off, sir.
+
+[02:49:44] Caller 24:  
+Okay, I'll reach it.
+
+[02:49:45] Art Bell:  
+Or I will cut you off.
+
+[02:49:47] Caller 24:  
+That's rude.
+
+[02:49:49] Art Bell:  
+Really? You've got about three seconds. Two, one, zero. You're cut off. So you'll have to live with that. Wildcard line, you're on the air. Hello.
 
 [02:49:58] Caller 25 (Bob):  
 Well, hi, Art Bell. How are you? It's Bob, Pocatello.
