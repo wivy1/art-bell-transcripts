@@ -1469,7 +1469,7 @@ A careful statement.
 For example, there are physicists who will tell you that if you could travel all the way around the universe, if you could make sort of a giant loop around the universe and come back to the point where you started, that depending on the exact shape of the universe, you might come back to a time before you left.
 
 [02:11:56] Wil McCarthy:  
-So I don't think that it's prohibited per se, by the laws of physics. But I do think that in terms of practicality, you talked about being a Type Zero civilization, or a Type One, or a Type Two, Type Three civilization. I think that the energies involved, the distances involved, you know, it's a very, very difficult engineering problem, which I don't think that we will be solving anytime soon. Maybe when we're, maybe when we're Q.
+So I don't think that it's prohibited per se, by the laws of physics. But I do think that in terms of practicality, you talked about being a Type Zero civilization, or a Type One, or a Type Two, Type Three civilization. I think that the energies involved, the distances involved, you know, it's a very, very difficult engineering problem, which I don't think that we will be solving anytime soon. Maybe when we're Q.
 
 [02:12:27] Art Bell:  
 When we get to the Q level, huh?

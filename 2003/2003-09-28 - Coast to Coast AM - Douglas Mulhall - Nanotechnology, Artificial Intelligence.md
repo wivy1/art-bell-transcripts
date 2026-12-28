@@ -500,7 +500,7 @@ Well, at this point, they're having trouble putting more than you know a few hun
 Well, that's pretty good.
 
 [00:50:09] Douglas Mulhall:  
-Yeah, and that's about you know a millionth the size of a hair. Yeah. But the big advances, and this is thing this is something that most people don't understand and haven't been told, is that it's chemistry. It's putting chemicals together and having atoms and molecules move together in chemical combinations that are really bringing the big advances in nanotechnology today. So it's not physical manipulation; it's chemical manipulation.
+Yeah, and that's about you know a millionth the size of a hair. Yeah. But the big advances, and this is something that most people don't understand and haven't been told, is that it's chemistry. It's putting chemicals together and having atoms and molecules move together in chemical combinations that are really bringing the big advances in nanotechnology today. So it's not physical manipulation; it's chemical manipulation.
 
 [00:50:38] Art Bell:  
 Chemical manipulation. I can't contemplate that. Does that mean that you add some chemical solution and then things start marching about?

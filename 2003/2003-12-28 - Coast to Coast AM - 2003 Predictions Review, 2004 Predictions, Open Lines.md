@@ -868,7 +868,7 @@ Not at all.
 Listen, the hour is almost over, so I should launch and ask about your prediction.
 
 [00:42:01] Caller 10 (Derek):  
-Yeah, my prediction, of course. I've always been intensely interested with the challenge of getting going to Mars and learning more about it. So I think that the British will get some very interesting photographs because of the high quality of their stereo cameras. And I'm just waiting with bated breath to see the these pictures come back. So I believe they will find artificial structures. Oh, on the surface of the planet.
+Yeah, my prediction, of course. I've always been intensely interested with the challenge of getting going to Mars and learning more about it. So I think that the British will get some very interesting photographs because of the high quality of their stereo cameras. And I'm just waiting with bated breath to see these pictures come back. So I believe they will find artificial structures. Oh, on the surface of the planet.
 
 [00:42:30] Art Bell:  
 All right, gotcha.
