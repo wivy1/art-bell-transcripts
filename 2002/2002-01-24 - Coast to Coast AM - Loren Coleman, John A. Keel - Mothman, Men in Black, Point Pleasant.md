@@ -1262,7 +1262,7 @@ And I liked it.
 And you liked it.
 
 [01:54:42] John A. Keel:  
-Yeah, they of course couldn't do the exactly what's in the book, but they did a lot of the things in the book, and they did they captured the mood of the book and the atmosphere and did a very good job with the production. Yes, and I think it's going to cause a sensation. For example, there was one thing I told you I had all these problems with the telephone.
+Yeah, they of course couldn't do the exactly what's in the book, but they did a lot of the things in the book, and they captured the mood of the book and the atmosphere and did a very good job with the production. Yes, and I think it's going to cause a sensation. For example, there was one thing I told you I had all these problems with the telephone.
 
 [01:55:10] Art Bell:  
 Right.

@@ -1111,7 +1111,7 @@ Yes. You're not. You're not going to get that kind of noticeable change that you
 I see.
 
 [01:41:42] Art Bell:  
-That makes does that make sense?
+Does that make sense?
 
 [01:41:43] John Cogan:  
 That's a fair answer, yeah.

@@ -1594,7 +1594,10 @@ Yeah, I actually emailed you a while ago about that. I don't know if you got it 
 Ah, well, I don't know.
 
 [01:42:53] Loren Coleman:  
-His mailbox is full. I know that. Yes, it is.
+His mailbox is full. I know that.
+
+[01:42:55] Art Bell:  
+Yes, it is.
 
 [01:42:56] Caller 15 (Graham):  
 No kidding. Actually, yeah, I actually just moved to this part of the country a couple years back from Ogopogo Land. Well, this is what I was wondering if you know anything about the suspected little critter that we have down in our lake here.
