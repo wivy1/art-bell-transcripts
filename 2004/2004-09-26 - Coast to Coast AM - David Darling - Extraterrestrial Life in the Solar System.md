@@ -1617,13 +1617,19 @@ You know, I mean, we are extraterrestrial, after all. I mean, we come from stard
 Stay close to that phone for me.
 
 [01:46:50] David Darling:  
-Okay. Ah, there you go. Okay.
+Okay.
+
+[01:46:50] Art Bell:  
+Ah, there you go.
+
+[01:46:51] David Darling:  
+Okay.
 
 [01:46:52] Art Bell:  
-Big difference, right?
+Big difference.
 
-[01:46:53] David Darling:  
-You know, we are materially extraterrestrial, and maybe also, you know, as we say, you know, part of our actual information makeup is alien as well. Entirely possible.
+[01:46:52] David Darling:  
+Right. You know, we are materially extraterrestrial, and maybe also, you know, as we say, you know, part of our actual information makeup is alien as well. Entirely possible.
 
 [01:47:07] Art Bell:  
 Yeah. Yes, indeed. All right, professor. Hold on. We've got lots more territory to cover. My guest is Professor David Darling, an astronomer and a British astronomer at that, and we're discussing the possibility of life. Life, just period, life. I guess here or there. I'm Art Bell.
