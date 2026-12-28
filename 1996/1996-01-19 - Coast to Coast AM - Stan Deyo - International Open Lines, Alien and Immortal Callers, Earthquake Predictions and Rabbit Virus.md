@@ -1133,7 +1133,13 @@ Pretty much nothing.
 There's lots of cross-country skiing here.
 
 [01:17:35] Art Bell:  
-Yeah, I'll bet there is. I'll bet there is. Piles of snow. And yeah, I'm sure. How long are you going to be there?
+Yeah, I'll bet there is. I'll bet there is.
+
+[01:17:39] Caller 9:  
+Tons of snow.
+
+[01:17:40] Art Bell:  
+And yeah, I'm sure. How long are you going to be there?
 
 [01:17:42] Caller 9:  
 Not too much longer. We're going back to America in a little bit, in a couple of months, I think.
