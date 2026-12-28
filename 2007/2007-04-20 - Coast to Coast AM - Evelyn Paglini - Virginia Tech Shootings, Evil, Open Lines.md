@@ -509,7 +509,13 @@ How are you? My very first time calling. It's kind of weird. It kind-
 Welcome.
 
 [01:04:32] Caller 7:  
-Thank you. It's it was your question you asked about what's wrong with society, and I know everybody keeps talking about that subject. But you know, everybody has a little piece of it that's right. I am a restaurant manager. It's what I've done all my life. All I've done my whole life is deal with people. And in every little aspect of our society, the human part of it, the humanity, is gone. I know. Things as simple as applying for a job. This the job I just took a year ago with this company. You know, until the day I started, I never met a person from the company. It was all online, over the phone, and-
+Thank you. It's it was your question you asked about what's wrong with society, and I know everybody keeps talking about that subject. But you know, everybody has a little piece of it that's right. I am a restaurant manager. It's what I've done all my life. All I've done my whole life is deal with people. And in every little aspect of our society, the human part of it, the humanity, is gone.
+
+[01:04:59] Art Bell:  
+I know.
+
+[01:05:00] Caller 7:  
+Things as simple as applying for a job. This the job I just took a year ago with this company. You know, until the day I started, I never met a person from the company. It was all online, over the phone, and-
 
 [01:05:19] Art Bell:  
 That's exactly that is exactly what I'm saying, sir. I really think you know if you're asking what has changed, what's happened to us, that's what's changed. We've become a technological society, but the social side effect of that is people who are disconnected. They're not meeting people anymore.
