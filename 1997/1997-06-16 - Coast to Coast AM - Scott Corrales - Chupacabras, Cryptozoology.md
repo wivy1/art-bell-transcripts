@@ -1118,10 +1118,7 @@ Exactly. There is a new virus off the coast, the east coast now, of America. As 
 It serves as a catalyst then to bring these things.
 
 [01:38:00] Art Bell:  
-A catalyst. Ah, thank you. That's the word. East of the Rockies, you're on the air with Scott Corrales. Hi. Hello there. Going once. Going twice. Go on. West of the Rockies, you're on the air.
-
-[01:38:14] Caller 7 (Chris):  
-Hi.
+A catalyst. Ah, thank you. That's the word. East of the Rockies, you're on the air with Scott Corrales. Hi. Hello there. Going once. Going twice. Go on. West of the Rockies, you're on the air. Hi.
 
 [01:38:15] Caller 7 (Chris):  
 Hello.

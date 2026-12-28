@@ -1801,15 +1801,12 @@ What are they?
 Yeah. Yeah. What the heck are we dealing with here? You know.
 
 [01:47:06] Art Bell:  
-All right. West of the Rockies, you're on the air with Jose Escamilla.
+All right. West of the Rockies, you're on the air with Jose Escamilla. Hi.
 
-[01:47:09] Caller 13 (Bud Z):  
-Hi.
-
-[01:47:10] Art Bell:  
+[01:47:10] Caller 13 (Bud Z):  
 Yes. Hello.
 
-[01:47:11] Caller 13 (Bud Z):  
+[01:47:11] Art Bell:  
 Hello.
 
 [01:47:12] Caller 13 (Bud Z):  

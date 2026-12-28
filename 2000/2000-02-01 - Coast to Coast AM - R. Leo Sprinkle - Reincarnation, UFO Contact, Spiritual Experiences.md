@@ -2076,10 +2076,7 @@ Well, I know, but at least-
 I didn't come up with the correct data because of the case-
 
 [02:33:29] Art Bell:  
-Oh, come on now, but at least give me a break here. At least when you do it a month in advance, people can say, "Man, you screwed that one up, didn't you?" Wasn't a Florida team, was it? But remote viewing one in reverse-it's already happened. Right. I could give you yesterday's Dow Jones results and the Nasdaq too. What are you going to do with that? First-time caller line, you're on the air.
-
-[02:33:58] Caller 21 (Stan):  
-Hello.
+Oh, come on now, but at least give me a break here. At least when you do it a month in advance, people can say, "Man, you screwed that one up, didn't you?" Wasn't a Florida team, was it? But remote viewing one in reverse-it's already happened. Right. I could give you yesterday's Dow Jones results and the Nasdaq too. What are you going to do with that? First-time caller line, you're on the air. Hello.
 
 [02:33:59] Caller 21 (Stan):  
 Hello. This is Stan calling from the Tri Cities.

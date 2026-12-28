@@ -1195,10 +1195,7 @@ Bye. You know, you don't want to. You don't want to get on that line tonight if 
 Greeting.
 
 [01:28:50] Art Bell:  
-My Antichrist line. You're on the air.
-
-[01:28:51] Caller 9 (Mike):  
-Hello.
+My Antichrist line. You're on the air. Hello.
 
 [01:28:52] Caller 9 (Mike):  
 Well, greeting. My name is Mike.
