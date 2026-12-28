@@ -194,10 +194,10 @@ All right.
 The 29th Supply and Service Company during REFORGER had gotten tasked to support the 11th ACR, which is the 11th Armored Cavalry Regiment up there in Bad Hersfeld, Germany, and they patrol the 1K Zone, you know, no man's land, the Fulda Gap.
 
 [00:11:39] Art Bell:  
-Right, Fulda Gap. That's where people always speculated a war between Russia and- that's where the first-
+Right, Fulda Gap. That's where people always speculated a war between Russia and the rest of the world-
 
-[00:11:47] Deek Richards:  
-Ground units would come across.
+[00:11:46] Deek Richards:  
+That's where the first ground units would come across.
 
 [00:11:48] Art Bell:  
 That's where it would all begin.

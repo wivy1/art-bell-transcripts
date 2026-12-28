@@ -437,10 +437,10 @@ What did he say?
 He said that he felt that there was a place for the Church in this because this was primarily going to be a spiritual matter. That was his thought.
 
 [00:34:58] Art Bell:  
-Would it be your Would you read between the lines here, Whitley, that the Pope does know? I mean, how can I
+Would it be your Would you read between the lines here, Whitley, that the Pope does know? I mean, how can you not-
 
 [00:35:05] Whitley Strieber:  
-Would read between the lines that the Pope is aware of it? That was my impression certainly, but nothing like that was ever said directly. It when I asked direct questions about it, I wasn't told no. In other words, when I asked the question,
+I would read between the lines that the Pope is aware of it. That was my impression certainly, but nothing like that was ever said directly. It when I asked direct questions about it, I wasn't told no. In other words, when I asked the question,
 
 [00:35:20] Art Bell:  
 Did you get a typical American no comment?
@@ -449,10 +449,10 @@ Did you get a typical American no comment?
 No, it was he was he's very Italian, and I got more wine.
 
 [00:35:29] Art Bell:  
-You got wine. You got more wine. Did you? Yes. Well,
+You got wine. You got more wine. Did you really?
 
-[00:35:35] Whitley Strieber:  
-Michael Hesemann was going to have a very early morning audience with the Pope the next morning.
+[00:35:32] Whitley Strieber:  
+Yes. Yes. Yes. Well, Michael Hesemann was going to have a very early morning audience with the Pope the next morning.
 
 [00:35:44] Art Bell:  
 Oh yes,
@@ -998,7 +998,13 @@ Well, I was suffering severe Art withdrawal until Bob came to the rescue.
 All right, good.
 
 [01:11:14] Richard C. Hoagland:  
-And the last few nights, I've heard you know I've been sitting here working on these new images, and I've been listening to you, of course, because what else would I do at three o'clock in the morning? And it's just it's like you're in the next room. All right. It's astonishing how good this technology is. Just for anybody who's wondering what to do about a good radio, tell them that you know Hoagland says get the damn seat.
+And the last few nights, I've heard you know I've been sitting here working on these new images, and I've been listening to you, of course, because what else would I do at three o'clock in the morning? And it's just it's like you're in the next room.
+
+[01:11:25] Art Bell:  
+All right.
+
+[01:11:25] Richard C. Hoagland:  
+It's astonishing how good this technology is. Just for anybody who's wondering what to do about a good radio, tell them that you know Hoagland says get the damn seat.
 
 [01:11:35] Art Bell:  
 Well, I you know I preach it so you know we're really on the same page here. I mean I know all of it's true. Now listen, we've got new images of Mars, and here's what everybody's going to have to do: go to my website, Richard C. Hoagland's name, go to the Enterprise Mission link right there, because you're going to be able to follow along with us.
@@ -2312,13 +2318,16 @@ Now, what do you think?
 What the hell does he mean by an unpleasant surprise?
 
 [02:37:44] Art Bell:  
-Unpleasant surprise?
-
-[02:37:46] Art Bell:  
-Surprise. What do you think he means?
+Unpleasant surprise, yeah. What do you think he means?
 
 [02:37:48] Richard C. Hoagland:  
-I think he means we come face to face, unattended, everybody, with the reality of what the face on Mars really means.
+I think he means we come face to face, pun intended, everybody-
+
+[02:37:52] Art Bell:  
+With-
+
+[02:37:52] Richard C. Hoagland:  
+With the reality of what the face on Mars really means.
 
 [02:37:55] Art Bell:  
 And what it mean and what it means about us?
@@ -2612,10 +2621,10 @@ It's like talcum powder. And talcum powder, even thrown at you at 300 miles an h
 Three hundred mile an hour.
 
 [02:49:15] Richard C. Hoagland:  
-Now what it would do, of course, would be you know we actually know what this looked like because Viking and Pathfinder were on the surface during dust storms, and we know that even during the most severe storms during the Viking era, that didn't get the kind of blinding clouds that you know reduce visibility...
+Now what it would do, of course, would be you know we actually know what this looked like because Viking and Pathfinder were on the surface during dust storms, and we know that even during the most severe storms during the Viking era, that didn't get the kind of blinding clouds that you know reduce visibility, as Ramona was saying the other day, to-
 
-[02:49:33] Richard C. Hoagland:  
-As Ramona was saying the other day, to zero.
+[02:49:36] Art Bell:  
+Zero.
 
 [02:49:36] Richard C. Hoagland:  
 To zero.
