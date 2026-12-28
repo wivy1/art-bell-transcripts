@@ -1332,7 +1332,7 @@ It's not really a Geiger counter.
 What is it really?
 
 [01:48:01] Dianne Arcangel:  
-It's a meter. It's oh it's a long name. I can't think of it right now. But there are these meters.
+It's a meter. It's oh it's a long name. I can't think of it right now. But there are these...
 
 [01:48:08] Art Bell:  
 Do you know what it's measuring?
