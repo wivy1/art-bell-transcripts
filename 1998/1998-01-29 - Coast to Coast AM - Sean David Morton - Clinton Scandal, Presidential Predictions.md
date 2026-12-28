@@ -396,8 +396,23 @@ Well, and again, though, on their side, they did say, "Is it a hoax? You know, w
 [00:43:44] Sean David Morton:  
 But what's what would be the psychology behind that, Art?
 
-[00:43:48] Art Bell:  
-And would the psychology behind one answer? Yes, ratings or ratings money.
+[00:43:48] Sean David Morton:  
+And would the psychology behind-
+
+[00:43:50] Art Bell:  
+One answer?
+
+[00:43:51] Sean David Morton:  
+Yes.
+
+[00:43:51] Art Bell:  
+Ratings.
+
+[00:43:53] Sean David Morton:  
+Or?
+
+[00:43:54] Art Bell:  
+Ratings, money.
 
 [00:43:55] Sean David Morton:  
 That maybe somebody out there might actually come up with some legitimate footage of an abduction, or you know, some legitimate alien footage. And now, if somebody comes up with something legitimate or something frightening, now they've been completely diffused.

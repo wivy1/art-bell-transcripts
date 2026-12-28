@@ -124,6 +124,9 @@ Since the very beginning of last fall, when we went on the air, and I'm proud to
 [00:10:51] Art Bell:  
 Well, yeah, that's where I was going. Why there is this sudden dramatic increase in this kind of subject material, and it's real. It's a very wide field, Jim. It's not just a narrow part of the paranormal, but it's a very wide. As the name of your TV show says "Strange Universe." You cover just about everything. I mean, I cover things from Chevrolets falling out of the sky to I had Pamela on. Remember Pamela?
 
+[00:11:26] Jim Forbes:  
+Mm-hmm.
+
 [00:11:27] Art Bell:  
 Never forget Pamela. And we've covered a lot of the same things. Just really no limits. Anything bizarre and interesting and strange.
 
