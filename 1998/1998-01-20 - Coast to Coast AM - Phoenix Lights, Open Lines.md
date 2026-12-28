@@ -614,7 +614,13 @@ All right. What is it?
 I was told to ask you just how much truth you could handle.
 
 [00:30:04] Art Bell:  
-Oh, I don't know. Everybody's truth is so subjective. How much truth can I handle? How much can you dish out? Quite a bit. Go for it.
+Oh, I don't know. Everybody's truth is so subjective. How much truth can I handle? How much can you dish out?
+
+[00:30:13] Caller 6:  
+Quite a bit.
+
+[00:30:14] Art Bell:  
+Go for it.
 
 [00:30:17] Caller 6:  
 Well, not me personally. I would have to talk to this person and let them know what your answer was.

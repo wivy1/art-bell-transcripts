@@ -1802,7 +1802,13 @@ Hello.
 Hello.
 
 [01:55:59] Caller 2 (Edward):  
-Yes, my name is Edward. I'm in Orange County. Yes, and it's a pleasure to speak to both of you. By the way, thank you. I was in a conversation. This was a few years back, and this sounds a little like science fiction. But I wondered if Sir Charles knew anything about it. In the conversation, it was discussed that there was experimentation being done with the disintegration and reintegration of a biological life form, and in fact, it was done successfully. But because it was, or when it was reintegrated, it literally did not have any functions.
+Yes, my name is Edward. I'm in Orange County. Yes, and it's a pleasure to speak to both of you. By the way,
+
+[01:56:06] Art Bell:  
+Thank you.
+
+[01:56:07] Caller 2 (Edward):  
+I was in a conversation. This was a few years back, and this sounds a little like science fiction. But I wondered if Sir Charles knew anything about it. In the conversation, it was discussed that there was experimentation being done with the disintegration and reintegration of a biological life form, and in fact, it was done successfully. But because it was, or when it was reintegrated, it literally did not have any functions.
 
 [01:56:41] Art Bell:  
 You're talking about a transporter.
