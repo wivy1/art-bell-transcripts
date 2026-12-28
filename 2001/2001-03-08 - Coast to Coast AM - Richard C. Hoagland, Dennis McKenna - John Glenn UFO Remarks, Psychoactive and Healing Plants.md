@@ -170,7 +170,7 @@ So let me tell you what's going to happen tomorrow. We've got two major papers, 
 Oh, I'm sure they're glad to hear that coming.
 
 [00:15:01] Richard C. Hoagland:  
-And we're not going to tell everybody who they are, but I'll tell you would recognize instantly the papers that they work for.
+And we're not going to tell everybody who they are, but I'll tell you, you would recognize instantly the papers that they work for.
 
 [00:15:07] Art Bell:  
 Really?

@@ -2549,7 +2549,7 @@ There is a far side of the moon. There's one side faces us, but the phase change
 That's right. You're right about that. I thought I said one of those. I knew you knew that.
 
 [02:04:04] Art Bell:  
-Okay. Now, as far as the vegetation and all the rest of it ought to be seen.
+Okay. Therefore, the vegetation and all the rest of it ought to be seen.
 
 [02:04:09] Caller 24:  
 I think as far as clouds go, I think there is one explanation for that, and that's things called transients, which are apparently they've been studied. They've been studied in ancient times, but they are apparently volcanic activity. You know, just a little bit of remnant volcanic activity. Now, I was really happy to hear here you are the other day, you know, questioning Hoagland about his geometry because I get the impression that Hoagland really doesn't even know the basics of spherical geometry, even though it's so simple. And if people would, there's a nice kind of an educational toy that people can get to really get the basics of it. It's called Lénárt Sphere. And if you get that, you'll get the basis of navigation, and then you will not be fooled by astrologers and Richard Hoagland, because I get the impression that Hoagland is deluded. Now, as for crop circles, I have one more thing to say. Crop circles. If you were a druid, remember that druids were agricultural folk. How would you go about? Say, if you were the head druid, how would you go about making a crop circle? Thank you very much.
