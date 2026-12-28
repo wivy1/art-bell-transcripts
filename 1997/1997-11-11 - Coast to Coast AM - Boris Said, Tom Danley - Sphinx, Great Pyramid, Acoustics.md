@@ -2183,7 +2183,7 @@ The Hall of Information or the Hall of this library. What makes y'all think it e
 Well, nobody knows for sure. Edgar Cayce said that there would be a chamber found beneath the left paw of the Sphinx, and sure enough, it has been found. So, you know, that's a pretty good wild guess, wouldn't you say?
 
 [03:24:44] Boris Said:  
-We know there's a chamber there because the radar and the ground penetrating radar and the seismic stuff shows a chamber. We don't know what's there.
+We know there's a chamber there because the radar and the ground penetrating radar and the seismic stuff shows us a chamber. We don't know what's there.
 
 [03:24:53] Caller 20:  
 Has there been a practical use for pyramids throughout the century besides tombs, and they've been just used for tombs?
