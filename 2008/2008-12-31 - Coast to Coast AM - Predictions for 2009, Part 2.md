@@ -3010,10 +3010,10 @@ Fire away.
 Thank you. I predict that there will be a new energy source in the coming year.
 
 [02:18:59] Art Bell:  
-Why?
+Well, I hope so.
 
 [02:19:00] Caller 50 (David):  
-I hope so. Electricity.
+Electricity.
 
 [02:19:02] Art Bell:  
 Okay, a new energy source. Any idea, inkling what it might be?
