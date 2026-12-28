@@ -311,7 +311,7 @@ Yes,
 I was calling to congratulate you on your new addition to the family.
 
 [00:38:14] Art Bell:  
-Oh, thank you! Isn't she? Have you seen her picture?
+Oh, thank you! Isn't she a cute- Have you seen her picture?
 
 [00:38:17] Caller 9 (Kayla):  
 Huh?

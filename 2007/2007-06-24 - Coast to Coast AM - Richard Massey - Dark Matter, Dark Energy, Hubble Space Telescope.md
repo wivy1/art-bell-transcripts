@@ -1463,10 +1463,10 @@ No, I'm talking about Edwin Hubble, the astronomer. This guy worked with him, an
 All right. Well, let's stick with the redshift for a moment. It's a very interesting question, Professor. There are challenges to redshift being a precise science for distance.
 
 [02:20:37] Richard Massey:  
-Yeah. Well, I mean, okay. So I should leap to the defense of scientists a bit here. That we, of course, we do tend to be quite conservative, just from the sort of nature that of the scientific method that we really do demand quite strict, right?
+Yeah. Well, I mean, okay. So I should leap to the defense of scientists a bit here. That we, of course, we do tend to be quite conservative, just from the sort of nature that of the scientific method that we really do demand quite strict -
 
 [02:20:53] Caller 12 (Walt):  
-Falsifiable
+Rightfully so.
 
 [02:20:54] Richard Massey:  
 Ideas. Right. Yeah. So we're naturally skeptical about ideas. You're right. It's not always fair to immediately say something's wrong and not work on it further, and we perhaps do that a bit too much. But in terms of redshift, redshift now is really quite well set up as an estimate of distance, and there have been lots of new techniques, for example, things that the Hubble Space Telescope has done to really confirm that things that are further away from us really are redshifted, and that in other words, they just appear redder to us. And those techniques include things like the supernovae that we know that are expected to be at to all have the same intrinsic brightness, and sure enough, the ones that are redshifted do appear fainter, as if they're further away from us. But then it's again, it's not just the one observational evidence or one bit of observational evidence that confirms this. There are other techniques, such as in this gravitational lensing that I work on, that galaxies which are more redshifted are also lensed, but more just because they're further away from us, and so there's more dark matter between them and us, and we can see that galaxies which are redshifted really are further away.

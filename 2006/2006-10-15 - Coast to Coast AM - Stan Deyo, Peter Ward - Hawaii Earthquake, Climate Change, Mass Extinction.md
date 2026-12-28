@@ -420,7 +420,13 @@ Hi. Is this me?
 Yeah, that's you on the Big Island. I would guess. Kelby, is that correct?
 
 [00:41:15] Caller 6 (Kelby):  
-Yes, yes. I was staying at our other house in South Kona, so just south of where the earthquake originated. And one thing that you said was it was more vertical, right? It certainly didn't feel that way. Where I was, I woke up, you know, and it felt like our little house over there was doing the hula. It was going in circles, kind of rocking back and forth. But -
+Yes, yes. I was staying at our other house in South Kona, so just south of where the earthquake originated. And one thing that you said was it was more vertical.
+
+[00:41:28] Art Bell:  
+Right.
+
+[00:41:29] Caller 6 (Kelby):  
+It certainly didn't feel that way. Where I was, I woke up, you know, and it felt like our little house over there was doing the hula. It was going in circles, kind of rocking back and forth. But -
 
 [00:41:42] Art Bell:  
 Did you have stuff falling off walls, shelves, that sort of thing?
