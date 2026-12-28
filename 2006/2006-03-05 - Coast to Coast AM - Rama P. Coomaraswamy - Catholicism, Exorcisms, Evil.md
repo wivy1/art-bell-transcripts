@@ -137,7 +137,7 @@ Hello.
 Hi. I was calling for Art Bell.
 
 [00:14:56] Art Bell:  
-You were. Why would? Why did you want to speak with him?
+You were. Why did you want to speak with him?
 
 [00:15:00] Caller 2:  
 Pardon me.

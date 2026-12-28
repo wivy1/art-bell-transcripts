@@ -14,7 +14,7 @@ I'm here.
 Okay. We have now uploaded additional information that you have given us to the website. That in addition to which you gave us a week ago, and so people can go up and reference what you're about to talk about on my website. Correct?
 
 [00:00:29] Charles Cagle:  
-Ah, yes. So I haven't seen your website today. So.
+I guess so. I haven't seen your website today. So.
 
 [00:00:32] Art Bell:  
 Oh, okay. Well, we added that.
