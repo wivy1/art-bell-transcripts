@@ -714,7 +714,7 @@ Yes.
 In the last in the 21st chapter of Revelations, and the last cycle of the Mayan calendar is symbolized by the sun. So what we're getting is a shift in solar activity, and you know that solar flares affect magnetics.
 
 [00:52:45] Art Bell:  
-Oh boy, do I look! I'm a ham radio operator. I monitor solar flares. I monitor solar storms. I monitor the the A and K index. I that that part of it I pay attention to, and I'm telling you right now it's really weird out there.
+Oh boy, do I look! I'm a ham radio operator. I monitor solar flares. I monitor solar storms. I monitor the the A and K index. That part of it I pay attention to, and I'm telling you right now it's really weird out there.
 
 [00:53:01] Krsanna Duran:  
 It's really weird, and because you see in all the prophecies, in all of these systems, the sun is indicated at the end as being the critical change factor.

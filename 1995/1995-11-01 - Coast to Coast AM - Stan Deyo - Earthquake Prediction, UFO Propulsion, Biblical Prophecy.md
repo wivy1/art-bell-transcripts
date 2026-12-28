@@ -2550,7 +2550,7 @@ It's updating me. I have to be honest, Art. I do have a com link to Scallion ove
 How do you feel about Gordon-Michael Scallion? I just, you know, just sort of an off the hip a reaction on Scallion.
 
 [02:14:59] Stan Deyo:  
-Well, let's say he does things differently than I do. Certainly, his earthquake and volcano-type stuff, his predictions there, are almost identical to what I get doing the hard slog with mathematics and computers and data from NASA. I come up with the same answers, perhaps not as quick or not as far in advance as is, but on that particular side of things, yes, I think what he is saying is is of good social value.
+Well, let's say he does things differently than I do. Certainly, his earthquake and volcano-type stuff, his predictions there, are almost identical to what I get doing the hard slog with mathematics and computers and data from NASA. I come up with the same answers, perhaps not as quick or not as far in advance as is, but on that particular side of things, yes, I think what he is saying is of good social value.
 
 [02:15:30] Art Bell:  
 All right. Well, he said, watch very carefully Mount Vesuvius in Italy and Etna in Sicily, and I just- let's see, it was Sunday night. Stan, CBS ran a big story on the geologists watching Vesuvius, and they think it's about to go.
