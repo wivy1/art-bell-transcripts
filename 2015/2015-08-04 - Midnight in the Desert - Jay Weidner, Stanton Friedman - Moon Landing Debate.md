@@ -1579,7 +1579,7 @@ Yes, this is Mike from Fort Smith.
 Right.
 
 [02:28:16] Caller 13 (Mike):  
-A couple things here. I just want to make a comment about the moon. Why is it that none of these other nations have landed any of their astronauts or cosmonauts on the moon? And then I've got a short story here of a of something I've seen in 2011.
+A couple things here. I just want to make a comment about the moon. Why is it that none of these other nations have landed any of their astronauts or cosmonauts on the moon? And then I've got a short story here of something I've seen in 2011.
 
 [02:28:39] Art Bell:  
 Okay, well I'm sorry I don't have time for the short story, but I do have time for the question, and it's a good one.
