@@ -483,7 +483,7 @@ All right. What's up?
 Oh yeah, last night I heard a lady, a friend of yours, you were talking on the radio with, going through Mojave. I never found out if you ever got an answer to that.
 
 [00:33:16] Art Bell:  
-Yes, we did. Yes, we did. The that there is some cutoff, according to people, that goes around.
+Yes, we did. Yes, we did. There is some cutoff, according to people, that goes around.
 
 [00:33:23] Caller 7 (Greg):  
 Yeah, there's a bypass.
