@@ -1880,7 +1880,7 @@ Right. While you're on that topic, Richard Hoagland is going to have a meeting w
 Yep.
 
 [02:25:30] Art Bell:  
-And I it's a very curious thing he's doing, and I
+And I it's a very curious thing he's doing, and I wonder what he's on about.
 
 [02:25:35] Sean David Morton:  
 Well, Richard's primary aspect in meeting with the Hopis, and I'm just theorizing now because I haven't really talked to him, but it's believed that the Hopis actually came from Mars originally, that they were, that when they talk about the upper or what they call the lower world, that they in fact lived on Mars, and that their legends specifically point to them living on a planet that was of a red rock, where they ran out of water, where they had to melt the polar ice caps and create large canals,

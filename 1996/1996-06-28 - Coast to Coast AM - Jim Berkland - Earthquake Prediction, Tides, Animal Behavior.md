@@ -1614,7 +1614,7 @@ Well, it depends on the type of fault, and if it's a thrust fault like the North
 Right.
 
 [01:37:20] Jim Berkland:  
-But it's very difficult to anticipate. Like the epicenter of Loma Prieta was 60 miles away from.
+But it's very difficult to anticipate. Like the epicenter of Loma Prieta was 60 miles away from San Francisco.
 
 [01:37:31] Art Bell:  
 All right, all right, all right. Let's go. Let me try it this way. You remember the earthquake, the big one in Alaska?

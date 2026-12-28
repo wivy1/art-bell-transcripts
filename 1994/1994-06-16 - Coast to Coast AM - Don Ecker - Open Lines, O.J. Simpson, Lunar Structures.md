@@ -2709,7 +2709,7 @@ Yeah, you were asking about employer mandates.
 Oh, you're saying it's dead. Well, does that mean I can talk about Nixon?
 
 [02:17:20] Art Bell:  
-Why would you want to do that? Is that the best you can do at the end of the call here, with nothing else works? You're going to talk about Nixon. I got to run, sir. Thanks for the call. Yeah, that's right. Don't speak ill of the dead, right? Employer mandates are dead, absolutely dead. You don't- you what? You don't buy that? You think not? Oh, I think they are. I think they are dead as doorknobs.
+Why would you want to do that? Is that the best you can do at the end of the call here, with nothing else works? You're going to talk about Nixon. I got to run, sir. Thanks for the call. Yeah, that's right. Don't speak ill of the dead, right? Employer mandates are dead, absolutely dead. You don't- you what? You don't buy that? You think not? Oh, I think they are. I think they are dead as doornails.
 
 Let me take one more quick call on the wild card line. You're on the air. Hello.
 
