@@ -1321,7 +1321,7 @@ So basically, it's a website and it's pretty much a library that contains everyt
 Do they actually have more there than even Siri knows?
 
 [01:20:19] Caller 21 (Mario):  
-Basically, to give you an understanding of how big this library is, yes. I did some rough calculations, and if you spent 100 years and every second were to be able to look at one page of that library,
+Basically, to give you an understanding of how big this library is, I did some rough calculations, and if you spent 100 years and every second were to be able to look at one page of that library,
 
 [01:20:36] Art Bell:  
 Really?
