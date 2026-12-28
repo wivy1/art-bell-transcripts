@@ -3338,7 +3338,7 @@ Well, I just it's just I noticed you usually say thanks for calling, and
 Well, I'm I hope people don't regard that as rude. I don't know what else to say,
 
 [03:10:06] Caller 46 (Jeff):  
-But you know, like I said, when I called, I just had something else to say, and then I got disconnected, and that was just how I felt.
+But you know, like I said, when I called, I just had something else to say, and then I got disconnected, and that was just...
 
 [03:10:16] Art Bell:  
 Well, what is it you want to say? Go ahead.
