@@ -610,10 +610,10 @@ You're saying when they were headed down to the moon, the landing radar was out.
 It was non-functional. It turned out to be it was just locked up. They got it working again before their limit. But it was out when they were going down, and there was a point in time when they were not supposed to land if it didn't come on. And of course, it came on. I was just curious if the if he had any insight on that.
 
 [00:49:16] Art Bell:  
-Would you had you been on that mission? I mean, to get that far, to be in the LM, and then to have the landing radar fail. If I mean, you're halfway down or whatever. Would you keep going? Would you say sorry, Houston? Missed that transmission. Me?
+Would you had you been on that mission? I mean, to get that far, to be in the LM, and then to have the landing radar fail. If I mean, you're halfway down or whatever. Would you keep going? Would you say sorry, Houston? Missed that transmission?
 
 [00:49:34] Caller 13 (Dale):  
-Well, I probably would have.
+Me? Well, I probably would have.
 
 [00:49:36] Art Bell:  
 Would you abort the mission? You'd keep going, huh?
@@ -627,10 +627,10 @@ And if it was up to me, I probably would have, because you went that far. I mean
 Sorry, Houston.
 
 [00:49:51] Caller 13 (Dale):  
-Yeah, right. I didn't catch that last transmission.
+Yeah, right. I didn't catch that last one.
 
 [00:49:54] Art Bell:  
-Was terrible.
+Transmission was terrible.
 
 [00:49:54] Caller 13 (Dale):  
 I was really into it as a child, and have all the tapes on that. And in fact, I got that from Moon Shot, the documentary by Slayton.

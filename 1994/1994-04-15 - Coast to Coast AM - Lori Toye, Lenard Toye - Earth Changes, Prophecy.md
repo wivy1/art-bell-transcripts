@@ -1250,7 +1250,7 @@ Well, this is true, and I don't have but two minutes, do I? So I believe this is
 Excuse me.
 
 [01:24:05] Caller 12:  
-Do you believe Lori in heaven or do you believe in hell? And by the way, can I quickly?
+Do you believe Lori in heaven or do you believe in hell? And by the way, can I quickly just interject?
 
 [01:24:10] Lori Toye:  
 I believe in creating our own reality.
