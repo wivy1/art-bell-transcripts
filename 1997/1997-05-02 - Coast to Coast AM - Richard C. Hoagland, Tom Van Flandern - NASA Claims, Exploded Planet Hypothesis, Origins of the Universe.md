@@ -527,7 +527,13 @@ Not only could it, but it is. And they gave you out of their own mouths last nig
 Yes.
 
 [00:54:44] Richard C. Hoagland:  
-Which was launched. What was it last year, Tom? That's right. And it's going to rendezvous with Eros, two forty. Is it two forty two Eros or two forty four? Two forty three Eros in 1999, and then it will sail halfway around the sun, orbiting Eros. And you and I discussed this, Art, on your one of your shows one night. All right, on its way to Eros this June, it's going to fly by another asteroid called Mathilde. And Don and Ray last night divulged that in fact there's going to be a bunch of reporters. They hope at JPL and other NASA centers looking at NASA TV screens live,
+Which was launched. What was it last year, Tom?
+
+[00:54:46] Tom Van Flandern:  
+That's right.
+
+[00:54:47] Richard C. Hoagland:  
+And it's going to rendezvous with Eros, two forty. Is it two forty two Eros or two forty four? Two forty three Eros in 1999, and then it will sail halfway around the sun, orbiting Eros. And you and I discussed this, Art, on your one of your shows one night. All right, on its way to Eros this June, it's going to fly by another asteroid called Mathilde. And Don and Ray last night divulged that in fact there's going to be a bunch of reporters. They hope at JPL and other NASA centers looking at NASA TV screens live,
 
 [00:55:22] Art Bell:  
 Right?
