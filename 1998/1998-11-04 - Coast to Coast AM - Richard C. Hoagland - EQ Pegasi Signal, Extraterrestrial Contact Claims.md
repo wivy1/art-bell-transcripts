@@ -1158,7 +1158,7 @@ Well, AltaVista has a translation program on the page, and we ran the web page f
 Oh.
 
 [01:09:51] Caller 1:  
-And the title on the page is "A Planet Around Pegasus."
+And the title on the page is "A Planet Around Pegasi."
 
 [01:09:57] Art Bell:  
 What?
