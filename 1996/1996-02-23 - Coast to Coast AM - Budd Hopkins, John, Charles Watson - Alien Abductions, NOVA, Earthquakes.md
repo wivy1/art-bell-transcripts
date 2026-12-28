@@ -1293,10 +1293,10 @@ Yeah, I spent hours, literally hours, talking Gordon about possibilities. I did 
 Is that within the realm of possibility? I mean, none of us I guess really knows.
 
 [01:58:43] Charles Watson:  
-Yeah, that's why I've mentioned the Lydian site just because it is a it's a mystery. It's a different kind of animal. The scientists don't understand quite the mechanism that made it happen. And so, can something like that happen under North America? It's entirely possible, but it may be so remote that it could not happen, or it could happen. You know, who knows? I don't try. I don't do predictions. Okay, I'm just trying to put it out there so everybody else can make up their mind on what the information tells them.
+Yeah, that's why I've mentioned the Bolivia site just because it is a it's a mystery. It's a different kind of animal. The scientists don't understand quite the mechanism that made it happen. And so, can something like that happen under North America? It's entirely possible, but it may be so remote that it could not happen, or it could happen. You know, who knows? I don't try. I don't do predictions. Okay, I'm just trying to put it out there so everybody else can make up their mind on what the information tells them.
 
 [01:59:16] Art Bell:  
-All right. Well, Gordon has predicted that you're familiar. I know with his earthquake scenario.
+All right. Well, Gordon has predicted that you're familiar. I know with his four-quake scenario.
 
 [01:59:20] Charles Watson:  
 Right.
