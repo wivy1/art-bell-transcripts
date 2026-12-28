@@ -1341,7 +1341,7 @@ Maggie Thatcher, in her opening remarks, looked right at Kerry and said, "The mo
 No kidding. Maggie Thatcher?
 
 [01:30:41] Richard C. Hoagland:  
-On tape,
+I've got it on tape.
 
 [01:30:42] Art Bell:  
 Do you?
