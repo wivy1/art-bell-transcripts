@@ -1850,7 +1850,13 @@ There are no craters under the engine bell. There is a pattern of striations on 
 James, I have a question for you.
 
 [02:00:46] Richard C. Hoagland:  
-Yes. Ah, the crater question. Right.
+Yes.
+
+[02:00:47] Art Bell:  
+Ah, the crater question.
+
+[02:00:48] Richard C. Hoagland:  
+Right.
 
 [02:00:49] Art Bell:  
 If we were going to set out to fake the whole moon landing business, right? And the operating assumption was
