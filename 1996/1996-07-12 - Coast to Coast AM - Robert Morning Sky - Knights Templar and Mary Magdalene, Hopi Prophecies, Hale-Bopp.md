@@ -1564,7 +1564,7 @@ Robert.
 You know, Robert, have you ever thought that you ought to change it to Star because they just want to call you Star?
 
 [02:05:03] Caller 25:  
-Yes. Well, you are indeed the star of the show, so that's probably where that some kind of contract comes. A quick reference to an earlier remark about Christendom and its them.
+Yes. Well, you are indeed the star of the show, so that's probably where that some kind of contract comes. A quick reference to an earlier remark about Christendom and its martyrdom.
 
 [02:05:15] Art Bell:  
 Yes.
