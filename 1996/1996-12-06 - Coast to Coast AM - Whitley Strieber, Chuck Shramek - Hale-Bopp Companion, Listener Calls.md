@@ -841,10 +841,10 @@ Oh, hello, Art.
 Hello.
 
 [00:51:08] Caller 9:  
-Yes, I've got a question for Whitley. All right.
+Yes, I've got a question for Whitley.
 
 [00:51:10] Art Bell:  
-Yeah.
+All right. Yeah.
 
 [00:51:10] Caller 9:  
 Whitley, first of all, my first question is: Are you familiar with Arthur C. Clarke's novel, like the series about Rama?
