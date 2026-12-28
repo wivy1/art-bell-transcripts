@@ -1979,7 +1979,7 @@ Now, where is that heat going to go, unless they had CO2 on board that would ven
 This is very interesting. Is there enough here, do you think, Professor, to make a case that they could not have been there?
 
 [02:29:46] James McCanney:  
-I think it warrants looking into and asking the questions. Yeah. Yes, I do. But I don't have an answer for you.
+I think it warrants looking into and asking the questions. Yeah. Yes, I do. But I don't have an answer for him.
 
 [02:29:57] Art Bell:  
 Yes. Do you understand how difficult it is for people like myself? And I watched our moon landings. I watched our first step on the moon live, and I never doubted for one second. Professor, do you understand how difficult it is for somebody like me to even begin to consider the idea that we never went, that it was all a ruse done in Hollywood or whatever?
