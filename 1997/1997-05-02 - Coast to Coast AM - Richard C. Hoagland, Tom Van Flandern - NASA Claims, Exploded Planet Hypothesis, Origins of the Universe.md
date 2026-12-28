@@ -2592,7 +2592,7 @@ This is Ken out in Ventura County.
 All right. Question.
 
 [03:05:01] Caller 11 (Ken):  
-And I have a comment for you, Art, and a question. What what date May was the sliver of the moon and the? Let me see me see here. Is it May 8th or May? I believe it was the eighth.
+And I have a comment for you, Art, and a question. What date May was the sliver of the moon and the? Let me see here. Is it May 8th or May? I believe it was the eighth.
 
 [03:05:18] Art Bell:  
 Okay.

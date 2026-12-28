@@ -1219,7 +1219,7 @@ Yeah, and we're even thinking about the name Damien at some point.
 [01:51:18] Art Bell:  
 Damien, of course.
 
-[01:51:20] Art Bell:  
+[01:51:20] Caller 17 (Josie):  
 That was a good movie too.
 
 [01:51:23] Art Bell:  
