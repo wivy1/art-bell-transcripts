@@ -2379,7 +2379,7 @@ Every time I step up to the bat, I hit a home run. Bill
 Clinton is damaged goods and just how damaged he is.
 
 [02:17:20] Art Bell:  
-Yeah, but that's in my. You see, see, that's in Meister's mind.
+Yeah, but that's in my. You see, that's in Meister's mind.
 
 [02:17:25] Caller 25 (Rittmeister Gerhard):  
 No, it's not, sir. It is in the public's mind.

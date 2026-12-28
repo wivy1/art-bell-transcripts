@@ -4069,7 +4069,7 @@ Screener.
 My heritage. They want to know about my lineage, so tell them.
 
 [03:08:42] Jane Bell:  
-Well, his his.
+Well, his.
 
 [03:08:43] Art Bell:  
 Didn't some of my relatives come over on the Mayflower?

@@ -2110,7 +2110,7 @@ Surprised, huh?
 Surprised is right. If you had told me that one day would be seventy-six, I would have laughed.
 
 [03:33:28] Art Bell:  
-Course laughed.
+Horse laughed.
 
 [03:33:29] Malachi Martin:  
 Yeah.
@@ -2137,7 +2137,7 @@ Yes, I've read about this.
 Oh,
 
 [03:34:00] Malachi Martin:  
-I'm not all current with it. I don't know how far they've got. I don't know really what's been done, but I know there's something being done of that nature.
+I'm not au courant with it. I don't know how far they've got. I don't know really what's been done, but I know there's something being done of that nature.
 
 [03:34:09] Art Bell:  
 Would you be surprised if there is something very ancient found there?
