@@ -1760,10 +1760,10 @@ Yes. How are you doing, Art?
 I'm doing okay.
 
 [02:01:15] Caller 22 (Jim):  
-Let me shut the radio off
+Let me shut the radio off right away.
 
 [02:01:16] Art Bell:  
-Right away. Fine, thank you. And tell us, if you would, where you are.
+Fine, thank you. And tell us, if you would, where you are.
 
 [02:01:19] Caller 22 (Jim):  
 Yeah, I've been trying to get a hold of you for a long, long, long time.
