@@ -1588,7 +1588,13 @@ Oh, you did?
 Yes, quite good. Quite good.
 
 [02:31:13] Art Bell:  
-Is it good? Yeah. It's. You think it's a fairly faithful remake?
+Is it good?
+
+[02:31:15] Caller 24 (David):  
+Yeah. It's-
+
+[02:31:15] Art Bell:  
+You think it's a fairly faithful remake?
 
 [02:31:18] Caller 24 (David):  
 I mean, I saw the first one, and I thought this one was equally as good, just you know, better effects, but the acting was very good.
