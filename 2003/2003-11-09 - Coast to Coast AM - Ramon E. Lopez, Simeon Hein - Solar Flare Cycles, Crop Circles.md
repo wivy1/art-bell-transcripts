@@ -271,7 +271,7 @@ Oh, it's a great idea, and in fact, what we really need is like several of them 
 Now, there's also a great controversy, Professor, about whether the Sun and its activity affect weather on Earth. Now, I guess the jury is still out on this one. Or what are your thoughts?
 
 [00:28:59] Ramon E. Lopez:  
-Well, you have to distinguish between weather and climate. I mean, weather is short-term stuff, like is it going to rain today or not. Climate is long-term. I live in El Paso; it's a very dry climate. We're never going to get a lot of rain. There might be days that we have rain, but in general, we get a small amount of rain a year. And climate, there is evidence that the that solar activity does affect climate.
+Well, you have to distinguish between weather and climate. I mean, weather is short-term stuff, like is it going to rain today or not. Climate is long-term. I live in El Paso; it's a very dry climate. We're never going to get a lot of rain. There might be days that we have rain, but in general, we get a small amount of rain a year. And climate, there is evidence that solar activity does affect climate.
 
 [00:29:22] Art Bell:  
 Aha. Weather?
