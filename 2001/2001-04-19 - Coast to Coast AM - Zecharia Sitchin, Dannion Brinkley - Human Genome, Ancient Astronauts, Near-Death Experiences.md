@@ -3149,7 +3149,7 @@ I'm in West Los Angeles.
 Oh, you're in L.A. Okay.
 
 [03:05:25] Dannion Brinkley:  
-It's a rock and roll party?
+And you were at the rock and roll party?
 
 [03:05:27] Caller 8 (Cindy):  
 Yes. Yes, and you weren't able to do the-
