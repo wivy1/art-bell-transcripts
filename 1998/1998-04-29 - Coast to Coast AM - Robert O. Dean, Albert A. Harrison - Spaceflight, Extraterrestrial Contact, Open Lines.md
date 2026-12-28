@@ -1415,7 +1415,7 @@ I'm calling from Brandon, a small city of 45,000, I believe.
 All right.
 
 [02:23:56] Caller 14:  
-You have phone eleven ten and fifteen hundred, and about four others sometimes.
+You up on eleven ten and fifteen hundred, and about four others sometimes.
 
 [02:24:00] Art Bell:  
 Well, that'd be a medium sized town actually.
