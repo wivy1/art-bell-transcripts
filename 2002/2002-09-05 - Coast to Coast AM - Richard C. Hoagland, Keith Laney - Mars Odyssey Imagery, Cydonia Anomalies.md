@@ -353,7 +353,7 @@ Well, ice. Not been released in the hydrological cycle. There's no rain clouds o
 Right. Right. But now get to it. How is there a difference? Ah.
 
 [00:17:58] Richard C. Hoagland:  
-Well, the first model we had was that the sunlight, infrared energy, heat energy from the sun, was warming stuff up underneath the poof dirt during the day, and as it warmed it up, it would warm it up differently. In other words, things that are dark will absorb more energy than things that are light.
+Well, the first model we had was that the sunlight, infrared energy, heat energy from the sun, was warming stuff up underneath the poof dirt during the day, and as it warmed it up, it would warm it up differentially. In other words, things that are dark will absorb more energy than things that are light.
 
 [00:18:13] Art Bell:  
 Makes sense, right?

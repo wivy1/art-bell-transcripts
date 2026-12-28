@@ -1678,7 +1678,13 @@ Now let me describe the experiment, and then I'll describe to you the finding th
 Okay.
 
 [01:49:18] Gary E. Schwartz:  
-Here's the experiment. The medium is Laurie Campbell. She's located in Tucson because I flew to Tucson. Right. The sitter is located in Los Angeles. The sitter is George Dalzell, and George is in Los Angeles, and George is completely silent during the early phase of the reading. Okay, so we're now doing it long distance.
+Here's the experiment. The medium is Laurie Campbell. She's located in Tucson because I flew her to Tucson.
+
+[01:49:25] Art Bell:  
+Right.
+
+[01:49:26] Gary E. Schwartz:  
+The sitter is located in Los Angeles. The sitter is George Dalzell, and George is in Los Angeles, and George is completely silent during the early phase of the reading. Okay, so we're now doing it long distance.
 
 [01:49:44] Art Bell:  
 What does the medium? How did you control this experiment, and what did the medium know about the sitter?

@@ -422,7 +422,7 @@ Three or four minutes. Three and a half is what they tell us. I usually get away
 Okay.
 
 [00:48:21] Scott Stevens:  
-So maybe annoys the producers, but they'll get over it in time.
+So maybe it really annoys the producers, but they'll get over it in time.
 
 [00:48:26] Art Bell:  
 Maybe four minutes.
