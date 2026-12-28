@@ -3044,7 +3044,13 @@ Yeah. Well, that's reassuring. I mean, lose your keys or your wallet-that's bad 
 Yeah.
 
 [03:04:24] Art Bell:  
-Lose your body, and it's very traumatic. It's extremely. It's hard to find a new one. Yeah. You can't go down there and fill out a card and get a new one. First time, reissue. First-time caller line. You're on the air with Albert Taylor.
+Lose your body, and it's very traumatic. It's extremely.
+
+[03:04:27] Albert Taylor:  
+It's hard to find a new one.
+
+[03:04:28] Art Bell:  
+Yeah. You can't go down there and fill out a card and get a new one. First time, reissue. First-time caller line. You're on the air with Albert Taylor.
 
 [03:04:37] Caller 14 (Andrew):  
 Hi, Art. This is Andrew from Boston.
