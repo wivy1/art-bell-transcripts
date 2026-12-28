@@ -1729,7 +1729,7 @@ And there's a cat that wanders around the coffee shop, and it quacks. It does. I
 It does.
 
 [02:00:50] Caller 31 (Catherine):  
-It actually does, and it does it with an M instead of a Q, though. It maybe Qs are hard too, or something. So quack, quack, just like that. And it was-I found the start of the story. It was raised around ducks when it was little, Diddy.
+It actually does, and it does it with an M instead of a Q, though. It maybe Qs are hard too, or something. So quack, quack, just like that. And it was-I found the start of the story. It was raised around ducks when it was a little bitty.
 
 [02:01:07] Art Bell:  
 Yeah,

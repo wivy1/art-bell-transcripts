@@ -336,13 +336,7 @@ Yes.
 Well, guess what? Nathan Keys does not exist, as far as they know.
 
 [00:24:27] Art Bell:  
-Well-
-
-[00:24:27] Richard C. Hoagland:  
-I'll continue.
-
-[00:24:27] Art Bell:  
-Yeah. Okay, but here's- well, let me interject one thing. You know what made this story jump out as real to an awful lot of people? The fact that the BBC, which is normally not exactly an organization that jumps on anything, did a rather extensive report on the whole Pegasus business, and the BBC just doesn't do that.
+Well- I'll continue. Yeah. Okay, but here's- well, let me interject one thing. You know what made this story jump out as real to an awful lot of people? The fact that the BBC, which is normally not exactly an organization that jumps on anything, did a rather extensive report on the whole Pegasus business, and the BBC just doesn't do that.
 
 [00:24:48] Richard C. Hoagland:  
 Doctor David Whitehouse. By the way, that's an interesting name, isn't it? Whitehouse.

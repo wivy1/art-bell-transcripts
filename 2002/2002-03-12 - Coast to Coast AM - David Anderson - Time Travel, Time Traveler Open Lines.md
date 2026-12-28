@@ -2486,7 +2486,7 @@ The only, the only, the only. First off, if if it's through relativistic physics
 Ah, so you won't disturb the timeline, the main timeline.
 
 [02:18:44] David Anderson:  
-Yeah, that fact you're affecting now a parallel timeline that is branched off in a different direction. So that's one explanation of a possible gotcha.
+Yeah, that in fact you're affecting now a parallel timeline that is branched off in a different direction. So that's one explanation of a possible gotcha.
 
 [02:18:53] Art Bell:  
 Gotcha for the paradox. Did you see the movie Frequency?
