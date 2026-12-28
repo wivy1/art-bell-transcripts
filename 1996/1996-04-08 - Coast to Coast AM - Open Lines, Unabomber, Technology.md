@@ -2784,7 +2784,13 @@ I was just sitting here. Oh, this is Dave in Phoenix.
 Yes, Dave.
 
 [02:37:06] Caller 36 (Dave):  
-I was sitting here watching the Bloomberg Television, and they were reporting a UFO over the second largest oil refinery there. They said several witnesses saw blue opal light. Where? Where? In Saudi Arabia.
+I was sitting here watching the Bloomberg Television, and they were reporting a UFO over the second largest oil refinery there. They said several witnesses saw blue opal light.
+
+[02:37:18] Art Bell:  
+Where? Where?
+
+[02:37:21] Caller 36 (Dave):  
+In Saudi Arabia.
 
 [02:37:22] Art Bell:  
 Really?
