@@ -92,7 +92,7 @@ Oh.
 Yes.
 
 [00:16:55] Caller 2:  
-Oh yeah. At first I wanted to ask you, that show "Dead Like Me" you just like real good.
+Oh yeah. At first I want to tell you, I seen that show "Dead Like Me" you just like real good.
 
 [00:17:01] Art Bell:  
 Where are you calling from? Where are you calling from, sir?

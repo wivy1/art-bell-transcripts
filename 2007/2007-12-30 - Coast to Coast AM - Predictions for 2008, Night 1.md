@@ -2143,7 +2143,7 @@ I've been driving. I've been hearing your radio. I figured I'd call in.
 Okay.
 
 [01:55:51] Caller 41 (Joe):  
-I figure one or three things are going to happen. I think the aid is the climate is going to change, and we're going to have serious problems.
+I figure one of three things are going to happen. I think the aid is the climate is going to change, and we're going to have serious problems.
 
 [01:56:01] Art Bell:  
 Ah, Joe, we can only take one prediction.

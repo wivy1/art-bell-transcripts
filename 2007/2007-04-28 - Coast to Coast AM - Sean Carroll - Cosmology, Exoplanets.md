@@ -82,7 +82,7 @@ So tell me what you can.
 Right.
 
 [00:22:41] Art Bell:  
-Titillate.
+Titillate me.
 
 [00:22:43] Caller 1 (Clark):  
 Do you remember? This would be extremely helpful for my research as well, and it's going to corroborate with what we're talking about. But do you remember interviewing an ex admiral that was associated apparently with the Philadelphia Experiment? And he was talking about time anomalies and doing experiments with mechanical clocks and cameras inside time bubbles. Do you remember that?
