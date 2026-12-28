@@ -470,7 +470,7 @@ Well, it seemed to bring things to not to a stop, but everything slowed down. Th
 This was geographically held to how small an area?
 
 [00:58:24] John A. Keel:  
-To the it's the Ohio Valley, the Ohio River, you know, is the border between Ohio and West Virginia,
+It's the Ohio Valley, the Ohio River, you know, is the border between Ohio and West Virginia,
 
 [00:58:32] Art Bell:  
 Right?
