@@ -2866,7 +2866,7 @@ Oh yes.
 Do you get a? Are you afraid inside of it at all? You know, do you get kind of what's the word? Agoraphobic?
 
 [02:14:28] Art Bell:  
-No. No, no. I loved it. I. It was a blast. I. Yeah, you know, I shouldn't say I had a big stateroom. We had a, you know, a balcony. But no, it was really cool. A lot of fun. I just.
+No. No, no. I loved it. It was a blast. Yeah, you know, I shouldn't say I had a big stateroom. We had a, you know, a balcony. But no, it was really cool. A lot of fun. I just.
 
 [02:14:41] Caller 48 (Craig Bond):  
 I'm sorry.

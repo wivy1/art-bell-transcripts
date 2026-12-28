@@ -1131,7 +1131,7 @@ But they don't have to be like giant objects. They could be very small.
 We have telescopes that would seem to indicate they're large, but go ahead.
 
 [02:01:22] Jim Elvidge:  
-There are mini black holes.
+There are many black holes.
 
 [02:01:24] Art Bell:  
 There are.
