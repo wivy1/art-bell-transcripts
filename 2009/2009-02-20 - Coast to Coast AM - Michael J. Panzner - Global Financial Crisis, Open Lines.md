@@ -669,7 +669,7 @@ History.
 Yep.
 
 [01:30:01] Art Bell:  
-So, on the one hand we say we're going to make sure that we don't relive history, but at the same time we are, of course, we were becoming protectionist. That's amazing. There may be no way out of repeating history, I suppose. So the you know the our financial system is it so broken that it's not fixable?
+So, on the one hand we say we're going to make sure that we don't relive history, but at the same time we are, of course, we were becoming protectionist. That's amazing. There may be no way out of repeating history, I suppose. So, you know, our financial system, is it so broken that it's not fixable?
 
 [01:30:27] Michael J. Panzner:  
 Well, I think the old model certainly doesn't work. I you know broken can be mean many things. I mean, frankly, one thing I do envisage, and people in America are probably not even seeing it for what it is, is that I think government around the world, governments are going to get more intimately involved in financial systems, more partly out of that they have to, but more intimately involved in economies. And you know the Chinese people sort of made fun of the way they operated with government playing a big role in how things function. And same thing in Russia. Well, you know the rest of the world is going to start to look a lot more like those places rather than the other way around. But the other side of the coin is that you know a lot of the things that made markets work were very dependent on easy money. We're very dependent on high risk taking. We're very dependent on a great deal of confidence. And in my view, those elements are have disappeared and will continue to disappear over time.

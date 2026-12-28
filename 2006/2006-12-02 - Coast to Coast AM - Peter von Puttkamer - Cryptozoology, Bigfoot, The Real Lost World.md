@@ -817,7 +817,7 @@ Well,
 Or is that just too much to guess about?
 
 [01:49:58] Peter von Puttkamer:  
-Goes back with her. You know, it takes a while to get. You mount an expedition, even like ours, like to get collection permits is a huge deal in foreign countries, right?
+When Hazel goes back with her. You know, it takes a while to get. You mount an expedition, even like ours, like to get collection permits is a huge deal in foreign countries, right?
 
 [01:50:09] Art Bell:  
 I know.

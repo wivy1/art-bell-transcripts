@@ -798,7 +798,13 @@ But there's more data.
 All right, hold the data. Let's say that what you're telling me becomes confirmed that we send either a manned or unmanned mission to the moon, and we actually confirm that this was, and what's left of it is a dome that was on the moon. What effect do you think that would have on the world?
 
 [00:48:13] Richard C. Hoagland:  
-Yeah, you want to cut to the chase. What the hell does it mean? See, scientists like building. Well, because a lot of these people in the audience, they don't they think I'm nuts.
+Yeah, you want to cut to the chase. What the hell does it mean? See, scientists like building.
+
+[00:48:17] Art Bell:  
+I know. I want to...
+
+[00:48:19] Richard C. Hoagland:  
+Well, because a lot of these people in the audience, they don't they think I'm nuts.
 
 [00:48:23] Art Bell:  
 I know, I know,

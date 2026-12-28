@@ -1786,7 +1786,7 @@ I have no idea.
 [02:02:50] Art Bell:  
 That's an interesting question. And if it is, I bet they're looking real hard at the software now.
 
-[02:02:52] Unknown Speaker 5:  
+[02:02:52] Patrick Combs:  
 Mm-hmm.
 
 [02:02:58] Art Bell:  

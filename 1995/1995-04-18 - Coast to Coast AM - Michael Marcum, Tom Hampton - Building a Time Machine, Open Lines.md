@@ -1284,7 +1284,13 @@ Wow.
 It's great to meet you. I don't know if it's great for Michael. Are you guys friends?
 
 [00:49:46] Caller 2 (Tom Hampton):  
-Well, are we friends, Mike? Yeah, yeah, sorta.
+Well, are we friends, Mike?
+
+[00:49:47] Michael Marcum:  
+Yeah.
+
+[00:49:49] Caller 2 (Tom Hampton):  
+Yeah, sorta.
 
 [00:49:50] Art Bell:  
 Well, listen, maybe, officer, you can give us all of this from your perspective. What did you find when you arrived at Michael's house?

@@ -1907,7 +1907,13 @@ Morning. Steven, Phoenix.
 Hello, Steve. How are you doing this morning?
 
 [02:50:21] Caller 19 (Steven):  
-Okay, Steve. That's good. Listen, I missed this reversal guy. You can tell me on the air after I hang up. What? What? I don't even know what it was about. And I want to ask you this: Being earthquake conscious, I haven't heard about from Gordon. What's cooking with him? Are you going to have show again?
+Okay.
+
+[02:50:21] Art Bell:  
+Steve. That's good.
+
+[02:50:22] Caller 19 (Steven):  
+Listen, I missed this reversal guy. You can tell me on the air after I hang up. What? What? I don't even know what it was about. And I want to ask you this: Being earthquake conscious, I haven't heard about from Gordon. What's cooking with him? Are you going to have show again?
 
 [02:50:39] Art Bell:  
 He's in. I'm not sure what the right word is. A sabbatical.
