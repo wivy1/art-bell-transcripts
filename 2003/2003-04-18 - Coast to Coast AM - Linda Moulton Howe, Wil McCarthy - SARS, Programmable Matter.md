@@ -1844,7 +1844,7 @@ Well, the problem with metallic hydrogen is that it exists only either at extrem
 Caller?
 
 [02:37:25] Caller 5 (Matt):  
-Yes, happy. think what do you think that has implications for in magnetism and travel levitation things like that?
+Yes. What do you think that has implications for in magnetism and travel levitation things like that?
 
 [02:37:37] Art Bell:  
 All right, direct implications, right?
