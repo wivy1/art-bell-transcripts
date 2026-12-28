@@ -963,10 +963,10 @@ I read the transcript.
 You read the transcript
 
 [01:29:28] Dannion Brinkley:  
-Because before I'll do a show, you know, I have to look at it. You know, I don't. I'm only interested in what has to do with dealing with people and how they die, and I don't do UFO stuff. I've got you.
+Because before I'll do a show, you know, I have to look at it. You know, I don't. I'm only interested in what has to do with dealing with people and how they die, and I don't do UFO stuff.
 
 [01:29:40] Art Bell:  
-I've got.
+Right, I've got you. I've got-
 
 [01:29:41] Dannion Brinkley:  
 But when I sat and I read this, I was staggered because you know I don't know about all that stuff, but I know Barbara Marciniak who wrote "Bringers of the Dawn" and she's a really wonderful person. I think a lot of her and I listen to what she says and she's channeling this stuff from somewhere, but it's so much information. But when a guy is straight, conservative, you know, conservative, who never went off on one tangent, and because of the age of it that it is, and because he sees how much the lie, he's going to say it. He's going to say, "Hey, look, I saw it. The government knows about it. I don't know why they're continues doing this because." And he's going to like say because he thinks that once they started covering up, that they couldn't stop, and they built their own little phantoms, and they have to self perpetuate their agencies and religion. The biggest thing is that religion. If there is a UFO, then what we have been taught in our religious nature becomes almost obsolete.
