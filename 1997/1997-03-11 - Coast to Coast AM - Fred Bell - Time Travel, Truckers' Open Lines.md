@@ -792,7 +792,7 @@ Yeah. So they they they and Newport News is an area where they would where they 
 So
 
 [00:45:23] Fred Bell:  
-That's where they began to they began to make these magnetic readings on the ships that were invisible. In other words, the ship that was radar visible was the one that they wanted to study. So they began to instrument the mine sweepers when they were going through the Bermuda Triangle to measure Gaussian changes, or Gauss is a unit of magnetic measurement,
+That's where they began to make these magnetic readings on the ships that were invisible. In other words, the ship that was radar visible was the one that they wanted to study. So they began to instrument the mine sweepers when they were going through the Bermuda Triangle to measure Gaussian changes, or Gauss is a unit of magnetic measurement,
 
 [00:45:43] Art Bell:  
 Right?

@@ -282,7 +282,7 @@ Hi.
 Yesterday, the president gave his long-awaited, anticipated speech on affirmative action. The bottom line seems to be that he would like to keep it. He talks about no quotas, no preferences for individuals, unqualified individuals, no reverse discrimination. But said the president, quote, "We should make a simple slogan, 'Mend it, but don't end it.'" And so there you are, Bob Dole, Phil Gramm, everybody out criticizing the president's position. Here's your chance. Do you agree or disagree?
 
 [00:23:29] Alan Keyes:  
-Well, I think the president's position is basically a lot of double talk. It represents no change in the existing situation. The thing that I've noticed about the proponents of quotas and all of that is that now that they've realized that the overwhelming majority of the American people are against those things, they are turning around and say, "Oh, quotas! We never were favoring anything like that. Far be it from us to have ever suggested anything like that." It's all double speak. And what essentially Clinton's speech was today was the same thing. How, may I ask, are you going to have a situation of preferences when you don't have reverse discrimination?
+Well, I think the president's position is basically a lot of double talk. It represents no change in the existing situation. The thing that I've noticed about the proponents of quotas and all of that is that now that they've realized that the overwhelming majority of the American people are against those things, they are turning around and say, "Oh, quotas! We never were favoring anything like that. Far be it from us to have ever suggested anything like that." It's all doublespeak. And what essentially Clinton's speech was today was the same thing. How, may I ask, are you going to have a situation of preferences when you don't have reverse discrimination?
 
 [00:24:10] Art Bell:  
 I don't know. How do you have affirmative action without quotas? Really, I don't understand that either.
@@ -1206,7 +1206,7 @@ Away people's opportunity. That's where I have a problem with it, and we have to
 Why do we have to do anything about it?
 
 [01:46:29] Caller 8 (Charles):  
-You know, this is what I love about you. This is what I love about you, right-wing knucklehead. I mean, I love this. No, no, no. Now you go. Now you're going with me. No, I love this. I love this part about when somebody else is being denied their rights, when somebody else can't get a job because of their color. All of a sudden, you guys scream, "Oh, we shouldn't do anything about that," because basically, your philosophy is this: I got- as long as I'm protected, as long as my rights are protected, I don't give a damn about the person, the the person who might be a couple notches down on the economic ladder. Somebody else. I only care about my own.
+You know, this is what I love about you. This is what I love about you, right-wing knucklehead. I mean, I love this. No, no, no. Now you go. Now you're going with me. No, I love this. I love this part about when somebody else is being denied their rights, when somebody else can't get a job because of their color. All of a sudden, you guys scream, "Oh, we shouldn't do anything about that," because basically, your philosophy is this: I got- as long as I'm protected, as long as my rights are protected, I don't give a damn about the person, the person who might be a couple notches down on the economic ladder. Somebody else. I only care about my own.
 
 [01:47:07] Caller 9 (DJ):  
 Nobody promised everything would be hunky-dory and peachy keen.
@@ -2437,7 +2437,7 @@ KDXU is coming in well. I couldn't get you on KDWN very well. It was in and out 
 Oh, KDXU. Listen, Utah is a very difficult area. We have an affiliate, of course, in Salt Lake and some others, but St. George was a big old empty spot, and boy, does it get filled by KDXU.
 
 [02:47:19] Caller 27 (Big Daddy):  
-I say on the the Waco testimony today.
+I say on the Waco testimony today.
 
 [02:47:24] Art Bell:  
 Yes.

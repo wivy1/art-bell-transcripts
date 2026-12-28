@@ -179,7 +179,7 @@ In the mid '80s, when I first heard that phrase, Earth Secret War, and what in t
 Right.
 
 [00:35:07] Linda Moulton Howe:  
-And now, I am going to go to William J. Birnes, the writer with Colonel Corso, to explain what was happening at the time that John F. Kennedy was president of the United States for a period of time before he was assassinated, and during those three crucial years, this is William Birnes' analysis of this internecean warfare in the world picture.
+And now, I am going to go to William J. Birnes, the writer with Colonel Corso, to explain what was happening at the time that John F. Kennedy was president of the United States for a period of time before he was assassinated, and during those three crucial years, this is William Birnes' analysis of this internecine warfare in the world picture.
 
 [00:35:38] Art Bell:  
 Hi, hi, Rod.

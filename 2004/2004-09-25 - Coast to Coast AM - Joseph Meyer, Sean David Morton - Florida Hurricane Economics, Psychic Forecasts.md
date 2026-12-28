@@ -1728,7 +1728,7 @@ All right,
 All right. You gave that very quickly. Give that number again. A lot of people are trying to write it down.
 
 [02:22:17] Sean David Morton:  
-Okay, it's 888-452-7999 triple eight four five two seven triple nine. That's the twenty four hour seven day week order line for this. Or as I said, just go to the website and it says, you know, email Sean.
+Okay, it's 888-452-7999, 888-452-7999. That's the twenty four hour seven day week order line for this. Or as I said, just go to the website and it says, you know, email Sean.
 
 [02:22:33] Art Bell:  
 Okay,

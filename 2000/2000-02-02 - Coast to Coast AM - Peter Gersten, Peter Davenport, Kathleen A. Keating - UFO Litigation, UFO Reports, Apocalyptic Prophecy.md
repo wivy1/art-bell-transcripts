@@ -2728,7 +2728,7 @@ The show's kind of gone off in a slightly different direction, but earlier in th
 Sure.
 
 [02:41:11] Caller 10 (Chris):  
-First of all, I'd like to say I enjoy listening to your show, Art. But I can't help but think that there's a contradiction between the three days of darkness and God will punish all. And then about fifteen twenty minutes later in the conversation, it turned into we send ourselves to our own destiny. And am I am I just calling, knowing what kind of people might be listening, and I'm corrupted with Antichrist DNA, or I've also noticed that now it's turned to more of an alien belief, and I'm just kind of curious.
+First of all, I'd like to say I enjoy listening to your show, Art. But I can't help but think that there's a contradiction between the three days of darkness and God will punish all. And then about fifteen, twenty minutes later in the conversation, it turned into we send ourselves to our own destiny. And am I am I just calling, knowing what kind of people might be listening, and I'm corrupted with Antichrist DNA, or I've also noticed that now it's turned to more of an alien belief, and I'm just kind of curious.
 
 [02:41:51] Art Bell:  
 Okay, is a contradiction.

@@ -2885,7 +2885,7 @@ Right.
 And one of the questions that's being, you know, debated is is the temperature. Can the film withstand 250 degrees Fahrenheit, and that sort of thing?
 
 [02:39:35] Art Bell:  
-Well, if I remember Richard, he said they designed a special film, and and that that film was in a camera, and that yes, indeed. But then I think when Richard was pressed, he as I'm trying to remember, I don't think he could. He said that film really doesn't exist today.
+Well, if I remember Richard, he said they designed a special film, and that that film was in a camera, and that yes, indeed. But then I think when Richard was pressed, he as I'm trying to remember, I don't think he could. He said that film really doesn't exist today.
 
 [02:39:59] Caller 32:  
 Well, I can't remember what he said about that. But my take on all this is that it's probably cold on the moon all the time. And let me give give you some examples.

@@ -2661,7 +2661,7 @@ Yeah, they would. Some of them flew. Look, I don't want to. I don't want to give
 Oh. Well, what they would do is they would you know they would launch these things and they'd Set it up so that the they put little soldiers on them, you know, little soldiers, and they blow up, you know, way up or something like this. They were always doing stuff like that, and I just thought it was so, so odd.
 
 [01:54:12] Art Bell:  
-What what I called what I called fun as a young adult, and now as an adult even, and I still enjoy it. Today we call terrorism. Really? Oh, well, I
+What I called fun as a young adult, and now as an adult even, and I still enjoy it. Today we call terrorism. Really? Oh, well, I
 
 [01:54:23] Caller 39 (Gina):  
 Had I had it wasn't actually a UFO experience, but I got the idea of what the mothership in my mind would look like, and that was New Year's Day, because I live a block north of the parade route on Colorado Boulevard,

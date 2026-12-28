@@ -2046,7 +2046,7 @@ I am in Japan, and for some reason I'm hearing my. Oh, there we go. Okay.
 Good.
 
 [02:07:41] Caller 8:  
-So I was going to say that I feel kind of like I'm traveling myself because I'm watching you on Periscope, and it's about 15 20 seconds ahead of the radio that I'm.
+So I was going to say that I feel kind of like I'm traveling myself because I'm watching you on Periscope, and it's about 15, 20 seconds ahead of the radio that I'm.
 
 [02:07:51] Art Bell:  
 It's a type of time travel.

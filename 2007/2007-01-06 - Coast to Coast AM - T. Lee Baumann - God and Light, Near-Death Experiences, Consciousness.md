@@ -1228,7 +1228,7 @@ Yes.
 Quite a range of topics tonight.
 
 [02:12:37] Caller 12 (Mark):  
-Huh. Just let me premise myself is I believe that I'm a natural scientist, and that I had some NDEs. 20 25 years ago, and led me down the same path that you gentlemen are talking about tonight. I just wanted to throw a couple concepts out of you and then ask a question. Oh, and by the way, that any matter quantum fitted physics may discover that there's a whole spectrum range of light which we know nothing about. Just as the spectrum of light we know today, the antimatter qualities may turn out that another completely different spectrum of scientific qualities of any matter In the frequency, in the
+Huh. Just let me premise myself is I believe that I'm a natural scientist, and that I had some NDEs. 20, 25 years ago, and led me down the same path that you gentlemen are talking about tonight. I just wanted to throw a couple concepts out of you and then ask a question. Oh, and by the way, that any matter quantum fitted physics may discover that there's a whole spectrum range of light which we know nothing about. Just as the spectrum of light we know today, the antimatter qualities may turn out that another completely different spectrum of scientific qualities of any matter In the frequency, in the
 
 [02:13:31] Art Bell:  
 Okay, you have a question.

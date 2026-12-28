@@ -1114,7 +1114,7 @@ Okay, William, is that -
 Hi, William.
 
 [02:27:09] William Thomas:  
-Hello, Jean. Your meningitis could be - underline "could be" - could have been caused by an infection of Pseudomonas aeruginosa. It is known for causing meningitis, and I keep seeing meningitis among developed symptoms in my investigation into these chemtrails that are woven at two altitudes, very high, in excess of 34, 35,000 feet. You can just get a sense that the aircraft is at very high altitude, hard to pick out any detail, and also at around 9,000 to 10,000 feet, where you can see the aircraft more clearly. Those two altitudes.
+Hello, Jean. Your meningitis could be - underline "could be" - could have been caused by an infection of Pseudomonas aeruginosa. It is known for causing meningitis, and I keep seeing meningitis among developed symptoms in my investigation into these chemtrails that are woven at two altitudes, very high, in excess of 34, 35 thousand feet. You can just get a sense that the aircraft is at very high altitude, hard to pick out any detail, and also at around 9,000 to 10,000 feet, where you can see the aircraft more clearly. Those two altitudes.
 
 [02:27:54] Caller 3 (Jean):  
 How long did these stay in the sky usually?
@@ -1666,7 +1666,7 @@ Listen, listening to you know broadcasts like these, and you have MK Ultra, you 
 No kidding.
 
 [03:10:41] Caller 10 (Patrick):  
-Now, my two suggestions for bumper music for some of the more gloomy broadcasts like tonight are both from the same album, the same King Crimson album, the first one, In the Court of the Crimson King. The first is “21st Century Schizoid Man,” and the second is the ballad “Epitaph,” with the chorus lyric, " Confusion will be my epitaph as I crawl a cracked and broken path. If we make it, we can all sit back and laugh. But I fear tomorrow I'll be crying." In the words of of Michael Myers from Coffee Talk, talk amongst yourselves. Thanks, guys. That's a heavy album.
+Now, my two suggestions for bumper music for some of the more gloomy broadcasts like tonight are both from the same album, the same King Crimson album, the first one, In the Court of the Crimson King. The first is “21st Century Schizoid Man,” and the second is the ballad “Epitaph,” with the chorus lyric, " Confusion will be my epitaph as I crawl a cracked and broken path. If we make it, we can all sit back and laugh. But I fear tomorrow I'll be crying." In the words of Michael Myers from Coffee Talk, talk amongst yourselves. Thanks, guys. That's a heavy album.
 
 [03:11:18] Art Bell:  
 Yeah, yeah, that sure is. Well, I specialize in music that sort of makes it. You know, it makes its dark point by seemingly doing exactly the opposite. I rarely go for the truly dark music. I kind of go for that music which makes its point in sort of a quiet, understated, and yet very dramatic way. Listen, we're going to break here, and we'll be back with William Thomas after the bottom of the hour. One more time, those of you who would like copies of this show to sicken your friends with (pun intended), the number is—please don't, please don't call the network. Please don't fax and email me. It's 1-800-917-4278. It's good 24 hours a day. Again, 1-800-917-4278.
@@ -1684,7 +1684,7 @@ Delayed Christmas traffic. That's going to go down in the annals of—it's kind 
 No, go ahead.
 
 [03:14:35] Art Bell:  
-I don't know, really. Well, she sent them email, and they passed it around. You could see the email was bounced from one scientist to another. Ah, and and you know there were comments like, "Jan, can you take this one?" And Harry, will you please answer this email? And finally, it got through all the scientists. It got to the PR guy, and he sent an answer back to this young lady. And the answer was, to quote Paul McCartney, "Tomorrow it may rain, so I'll follow the sun." Yeah, that that was the answer she got. Tomorrow it may rain, so I'll follow the sun. McCartney quote. First-time caller line. You're on the air with William Thomas.
+I don't know, really. Well, she sent them email, and they passed it around. You could see the email was bounced from one scientist to another. Ah, and you know there were comments like, "Jan, can you take this one?" And Harry, will you please answer this email? And finally, it got through all the scientists. It got to the PR guy, and he sent an answer back to this young lady. And the answer was, to quote Paul McCartney, "Tomorrow it may rain, so I'll follow the sun." Yeah, that that was the answer she got. Tomorrow it may rain, so I'll follow the sun. McCartney quote. First-time caller line. You're on the air with William Thomas.
 
 [03:15:18] Caller 11:  
 Hi, Art. Hi, William.
@@ -1954,7 +1954,7 @@ This is well,
 it would have done you a damn bit of good to know the name Project Mogul. They'd have said, "Huh." Delayed Christmas traffic.
 
 [03:29:41] Caller 16 (Larry):  
-But don't you time compression? Don't you think, Art, that if you knew the name of this and you talked to some pilots that did have a conscience, as as William spoke earlier, that they would then start to loosen up? I mean, these people are not from another planet. They live off base. Yeah,
+But don't you time compression? Don't you think, Art, that if you knew the name of this and you talked to some pilots that did have a conscience, as William spoke earlier, that they would then start to loosen up? I mean, these people are not from another planet. They live off base. Yeah,
 
 [03:29:56] Art Bell:  
 of course. Has it occurred to you though that they might not even know what they're really doing?

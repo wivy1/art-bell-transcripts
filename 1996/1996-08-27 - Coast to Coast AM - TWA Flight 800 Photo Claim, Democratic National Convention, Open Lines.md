@@ -2043,7 +2043,7 @@ But why can't that radio station tell me the hours that you're live?
 Well, what radio station do you listen to?
 
 [02:28:57] Caller 35:  
-KDTH. thirteen seventy.
+KDTH. 1370.
 
 [02:29:00] Art Bell:  
 KFH.
@@ -2565,7 +2565,7 @@ So.
 It was arranged for, but is it? It is interesting that it happens now that he asked permission from the government after the downing.
 
 [02:46:15] Art Bell:  
-Bring in the the $1 billion. Yeah.
+Bring in the $1 billion. Yeah.
 
 [02:46:19] Caller 40 (Jeff):  
 So-
@@ -3069,7 +3069,7 @@ Find it strange that the media, in the very beginning, interviewed zillions of p
 Just disappeared. Strange. Hopefully, we're going to get to the bottom of this eventually. I don't know that we will, but I think America wants the answers.
 
 [03:09:11] Art Bell:  
-Well, the longer it goes on, the less likely it is we will ever get an answer. It's like it's just like it's just like homicides. If they don't solve them generally in the first hours or days, they the the rate of conclusion successful conclusion to an investigation goes way down.
+Well, the longer it goes on, the less likely it is we will ever get an answer. It's like it's just like it's just like homicides. If they don't solve them generally in the first hours or days, they the rate of conclusion successful conclusion to an investigation goes way down.
 
 [03:09:32] Caller 46 (Mike):  
 Mm Mm-hmm.

@@ -1074,7 +1074,7 @@ Yeah, I'm curious. First of all, I appreciate your show, Art, and people of this
 Good.
 
 [01:59:46] Caller 1:  
-My question is with regards to the plutonium that will be launched on the Cassini mission. I know that the Apollo astronauts had. Launched quite a few plutonium missions, and in fact, the Apollo 13, which was a failure, that that particular plutonium canister reentered, I believe, into the Indian Ocean, where it rests today. And I'm curious: doesn't the good doctor have a confidence that NASA will protect the public from a plutonium accident of this sort? It seems to me that they have done studies ad nauseum that will produce a canister that will protect the public in the event of an on-site explosion. That that will keep the plutonium within its canister.
+My question is with regards to the plutonium that will be launched on the Cassini mission. I know that the Apollo astronauts had. Launched quite a few plutonium missions, and in fact, the Apollo 13, which was a failure, that that particular plutonium canister reentered, I believe, into the Indian Ocean, where it rests today. And I'm curious: doesn't the good doctor have a confidence that NASA will protect the public from a plutonium accident of this sort? It seems to me that they have done studies ad nauseam that will produce a canister that will protect the public in the event of an on-site explosion. That that will keep the plutonium within its canister.
 
 [02:00:41] Art Bell:  
 All right, doctor. What about that?

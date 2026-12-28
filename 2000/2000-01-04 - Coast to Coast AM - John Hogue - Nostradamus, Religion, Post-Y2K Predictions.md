@@ -145,7 +145,7 @@ No.
 Okay. When he was a pilot back in 1948.
 
 [00:26:02] Art Bell:  
-Well, let me ask a few details. Hypoxia begins to occur on I don't know 12, 13,000 feet, 13,500 above. About that, you begin to get in trouble. Why? What caused this?
+Well, let me ask a few details. Hypoxia begins to occur on I don't know 12, 13 thousand feet, 13,500 above. About that, you begin to get in trouble. Why? What caused this?
 
 [00:26:17] Caller 2:  
 Well, I've heard a story my entire life. My aunt told it to me and told it to my mother. She never believed the report, and we never did know why. She always said, she always told my mother, and she always told me up until the day she died, that she always thought her son saw something up there, and that is what made him. That is what caused him to crash his plane. But we never did. I never did get the background of the story. I never did delve into it until about 2 years ago. Back in the 1996, I got all the information I could locally. I went down to the library. When this plane crashed, it was on the front page of the local paper here in Louisville.

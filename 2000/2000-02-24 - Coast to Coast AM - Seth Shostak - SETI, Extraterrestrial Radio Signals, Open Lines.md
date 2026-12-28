@@ -578,7 +578,7 @@ And all she had to do was wait about 30 seconds, and the aliens checked in with 
 Well, let's be fair. I mean that that was a scene, right? She'd been at it for a long time, after all.
 
 [00:45:50] Seth Shostak:  
-Well, okay, you're right. We ought to give her credit for perseverance there. But in fact, of course, this system that you're looking at here is monitoring not one pair of channels, right? As Jody Jody was doing, but 28 million pairs of channels simultaneously. So, of course, we told Warner Brothers that they really ought to have put 28 million pairs of earphones on Jody, but they refused to do that, saying that it would mess up her quaffure.
+Well, okay, you're right. We ought to give her credit for perseverance there. But in fact, of course, this system that you're looking at here is monitoring not one pair of channels, right? As Jody Jody was doing, but 28 million pairs of channels simultaneously. So, of course, we told Warner Brothers that they really ought to have put 28 million pairs of earphones on Jody, but they refused to do that, saying that it would mess up her coiffure.
 
 [00:46:15] Art Bell:  
 Well, listen here now. You know, I understand how that makes it sound, but remember that people come here close to where I am in Las Vegas, and they hit megabucks and they walk away. It does happen with millions and millions and millions of dollars, maybe $50 million. Who knows? Tremendous amounts of money. It doesn't happen very often, but it does happen.

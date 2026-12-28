@@ -311,7 +311,7 @@ Well, Edward Teller suggested that we should build all nuclear plants undergroun
 Good Lord.
 
 [00:35:00] Scott Portzline:  
-You can see that barrier on my website, which is at HTTP colon slash, double slash. There's no www here. That's the odd thing about this. Pages.prodigy.com slash nuclear terrorism.
+You can see that barrier on my website, which is at HTTP colon slash, double slash. There's no www here. That's the odd thing about this. pages.prodigy.com slash nuclear terrorism.
 
 [00:35:16] Art Bell:  
 Mm-hmm.

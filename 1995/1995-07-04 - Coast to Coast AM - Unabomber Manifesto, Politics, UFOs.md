@@ -22,7 +22,7 @@ Ah, so there it is. It is either the ending of the saga, or more likely the begi
 
 I do a five-hour-a-night talk show. I do a sixth night of Dreamland. I'm in the middle of writing a book. You have no idea what this book thing entails. It's incredible. Photographs, writing, writing, writing, writing. Oh boy, it's really something to do.
 
-And I'm in the, you know, I'm in the very difficult stages of it right now. How many of you have tried to remember your your incidents and things in your early childhood? Can you? Can you remember? I can remember a couple of things from the crib. That's pretty good, huh? From the crib, I can actually remember that. I wonder if that's good or bad. Probably good.
+And I'm in the, you know, I'm in the very difficult stages of it right now. How many of you have tried to remember your incidents and things in your early childhood? Can you? Can you remember? I can remember a couple of things from the crib. That's pretty good, huh? From the crib, I can actually remember that. I wonder if that's good or bad. Probably good.
 
 So anyway, there it is, the saga of the cat. And as I say, my life has a lot going on in it, so I'm very pleased, very pleased, and I'm sure many of you are who probably don't want to hear any more about it. So we got him, or her.
 

@@ -1990,7 +1990,7 @@ Right. You know how nine eleven within hours everything was shut down.
 It's true.
 
 [01:51:09] Caller 25 (Mary):  
-Now they're saying within three months time we would know. I think that at least everyone should keep an open mind about it, do some research, and try to get out of there at least way before three months. And I believe wasn't it? Is it Nancy that was on the Internet?
+Now they're saying within three months' time we would know. I think that at least everyone should keep an open mind about it, do some research, and try to get out of there at least way before three months. And I believe wasn't it? Is it Nancy that was on the Internet?
 
 [01:51:27] Art Bell:  
 Nancy Lieder? Yes.

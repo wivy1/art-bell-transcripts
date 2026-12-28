@@ -440,7 +440,7 @@ No, I didn't. Nobody did. It was a flyover-type thing and nothing landed, so no 
 So, in summary, you went from 1957 to 1960 seeing these highly classified reports about extraterrestrial beings, technology and craft. You actually saw 16-mm black and white autopsy/dissection film of the six-fingered humanoid when you were in the CIA. You actually went to Nevada, to Nellis AFB and Area 51, where you personally saw at least seven different craft and the live being that was described as a "grey" with large black eyes and was different from the six-fingered humanoid. And yet, when you left the Army Signal Corps and CIA work in 1960, there was still no understanding about the relationship between those beings or why they were there.
 
 [00:34:17] Kewper:  
-Yes, that's right; one- hundred-per-cent right. At that time there was a question mark, a big question mark as to why they were here. In some cases - apparently some of the US sightings - they were tremendously friendly.
+Yes, that's right; one-hundred-per-cent right. At that time there was a question mark, a big question mark as to why they were here. In some cases - apparently some of the US sightings - they were tremendously friendly.
 
 [00:34:33] Linda Moulton Howe:  
 Were friendly?

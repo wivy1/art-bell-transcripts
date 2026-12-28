@@ -2373,7 +2373,7 @@ Well, actually, yeah. It was I was kind of curious. I used to get you on K Talk.
 Well, see-
 
 [02:34:32] Caller 33 (Monarchist):  
-And I wondered what had happened. So I was most I can tell you, I was overjoyed to flip over to KCNR, and there you were on thirteen twenty.
+And I wondered what had happened. So I was most I can tell you, I was overjoyed to flip over to KCNR, and there you were on 1320.
 
 [02:34:38] Art Bell:  
 Things happen.

@@ -1337,7 +1337,7 @@ Which was a fulfillment of one of your predictions, by the way.
 I know. He said that they would go and they wouldn't come home. Yeah, that wasn't hard to predict.
 
 [01:58:27] Sean David Morton:  
-So so you've got acts of violence and subversive activities. This is all around Clinton. Accidents, breakdowns, a catastrophe. Dedication to personal goals to the exclusion of the rest of the world's interests and needs. Nervous irritation, misrepresentation when speaking or writing, fraudulent activities, blackmail, desire to attack others. He's literally going to start to use secret police and military agencies once again to cover up his skulduggery and his evil doings.
+So you've got acts of violence and subversive activities. This is all around Clinton. Accidents, breakdowns, a catastrophe. Dedication to personal goals to the exclusion of the rest of the world's interests and needs. Nervous irritation, misrepresentation when speaking or writing, fraudulent activities, blackmail, desire to attack others. He's literally going to start to use secret police and military agencies once again to cover up his skulduggery and his evil doings.
 
 [01:58:58] Art Bell:  
 So, in other words, not much changes in Washington.

@@ -1177,7 +1177,7 @@ Deep quake. Yeah. Deep. Oh yeah. I want to talk about deep quakes, and we're goi
 Now to Charles Watson in Reno, Nevada. He is a consulting geologist who knows Gordon-Michael Scallion. Charles, yes, okay. Let's for a second talk deep earthquakes. I, when I talked to you the other day, I recalled a news story, and fortunately, the news organizations, or at least the radio news organizations, which are better than television, did cover the South American quake. I'm trying to remember where it was, Ecuador, possibly, where there was this incredibly deep earthquake. Now most quakes occur near the surface, or thirty three kilometers down, or not very far from the surface, compared to what occurred. What was that quake? How deep was it? What was it?
 
 [01:49:36] Charles Watson:  
-You're referring to the the Bolivia quake.
+You're referring to the Bolivia quake.
 
 [01:49:39] Art Bell:  
 Thank you, Bolivia.
@@ -1311,7 +1311,7 @@ It is possible because you know he said that it's pretty close when you look fro
 It's kind of like the hair on the back of my neck stands up when I follow Gordon and I follow you,
 
 [02:00:01] Charles Watson:  
-Well, you know, and I follow a lot of other predictors too, Jim Bertrand and Jack Peston, and other people that have these seismic windows and places and times in which earthquakes could happen. And Gordon came up with the four quake scenario one. And every time you know they start making that that box around the the quote unquote ring of fire, I I you know my eyebrows stick up and I just look for it. I don't you know I I know the possibilities are there, and I know that it could happen. And so I just watch. And so that if it happens, it happens. If it doesn't, well, when's the next cycle going to start?
+Well, you know, and I follow a lot of other predictors too, Jim Bertrand and Jack Peston, and other people that have these seismic windows and places and times in which earthquakes could happen. And Gordon came up with the four quake scenario one. And every time you know they start making that that box around the quote unquote ring of fire, I I you know my eyebrows stick up and I just look for it. I don't you know I I know the possibilities are there, and I know that it could happen. And so I just watch. And so that if it happens, it happens. If it doesn't, well, when's the next cycle going to start?
 
 [02:00:49] Art Bell:  
 Precisely.
@@ -1506,7 +1506,7 @@ If blasts are really high energy and they don't carry a lot of a lot of oomph wi
 Unless you put it in exactly the wrong place.
 
 [02:11:06] Charles Watson:  
-Yeah, for example, back in the the '60s, the '50s and '50s when they were doing nuclear detonations down in the test site in southern Nevada. Nevada. They were exploding underground, and there are there were some faults within the test site that did rupture and cause significant displacement.
+Yeah, for example, back in the '60s, the '50s and '50s when they were doing nuclear detonations down in the test site in southern Nevada. Nevada. They were exploding underground, and there are there were some faults within the test site that did rupture and cause significant displacement.
 
 [02:11:27] Art Bell:  
 Really?

@@ -53,13 +53,13 @@ Well, some somewhere I should have kept. I should have kept the exact frequency,
 Yeah, yeah, yeah. I can even pick up stations from the Philippines because, like you know, over here in Kauai, there's a lot of Filipinos, so I understand. I don't understand it, but I recognize the language. I can pick up stations from the Philippines, the Japan, Mexico. It's incredible because you know we have such a flat ocean coming out here, and it just bounces out here.
 
 [00:24:32] Art Bell:  
-I'll tell you, kind of a cute little thing. I'm sure you can. You might look for one. They're on different frequencies here, as you know, in the U.S. Our AM stations are separated by 10 kilohertz. Oh, right. Here in the Philippines, we have one AM station on. Get this, six six six.
+I'll tell you, kind of a cute little thing. I'm sure you can. You might look for one. They're on different frequencies here, as you know, in the U.S. Our AM stations are separated by 10 kilohertz. Oh, right. Here in the Philippines, we have one AM station on. Get this, 666.
 
 [00:24:57] Caller 1 (Ken):  
 Oh God!
 
 [00:24:59] Art Bell:  
-Yeah. Now, in a Catholic country, would you think there would be a radio station on six six six? No, but there is.
+Yeah. Now, in a Catholic country, would you think there would be a radio station on 666? No, but there is.
 
 [00:25:07] Caller 1 (Ken):  
 Oh, you, oh man, you think that one monster came out that you talked about? Oh, I can't remember the name of the monster.

@@ -468,13 +468,13 @@ Yes, indeed.
 They should be listening to Ghost to Ghost right here instead of doing that. But instead, they're transmitting illicit signals about where, so people can listen if they want to.
 
 [00:30:03] Harry Helms:  
-The most common frequency is six nine five five kilohertz.
+The most common frequency is 6955 kilohertz.
 
 [00:30:08] Art Bell:  
-Sixty nine fifty five, and then I would assume up and down a little bit from that. They probably about ten
+6955, and then I would assume up and down a little bit from that. They probably about ten
 
 [00:30:13] Harry Helms:  
-Kilohertz higher low with six nine two five, the second most popular frequency, and most of them are in sideband, either upper or lower sideband.
+Kilohertz higher low with 6925, the second most popular frequency, and most of them are in sideband, either upper or lower sideband.
 
 [00:30:23] Art Bell:  
 And what sort of broadcasting are they doing?
@@ -486,13 +486,13 @@ Well, one station currently active is called Shadow Radio, and its programming c
 No kidding.
 
 [00:30:43] Harry Helms:  
-Another one is Voice of the Tiki, which features nothing but Polynesian music-the kind that you hear in Polynesian restaurants and fake luau's. One is Lounge Lizard Radio, maybe the only station left in North America programming Louis Prima.
+Another one is Voice of the Tiki, which features nothing but Polynesian music-the kind that you hear in Polynesian restaurants and fake luaus. One is Lounge Lizard Radio, maybe the only station left in North America programming Louis Prima.
 
 [00:31:02] Art Bell:  
 All of these wannabe broadcasters-well, I guess I shouldn't say wannabe-they're doing it are potential targets for the Federal Communications Commission, who really doesn't like that kind of thing, right?
 
 [00:31:16] Harry Helms:  
-Yes, indeed, they are running a major risk. I mean, I think the current thing is 10 years imprisonment, possibly $10,000 fine. Although most cases, the FCC simply confiscates their gear and levels a fine of say two or three thousand dollars.
+Yes, indeed, they are running a major risk. I mean, I think the current thing is 10 years' imprisonment, possibly $10,000 fine. Although most cases, the FCC simply confiscates their gear and levels a fine of say two or three thousand dollars.
 
 The thing with the FCC is that a lot of these pirates operate sporadically, so that by the time the FCC has found a location for them,
 

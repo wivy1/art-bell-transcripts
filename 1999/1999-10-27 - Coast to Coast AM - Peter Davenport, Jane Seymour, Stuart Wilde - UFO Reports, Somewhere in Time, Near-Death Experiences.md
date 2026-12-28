@@ -59,7 +59,7 @@ Yes. Since 1981, I was a fighter pilot with the Air Force.
 Uh-huh.
 
 [00:10:52] Unknown Speaker 2 (recording):  
-And since 95, I've been flying. Never seen anything like this before, and I've been up in areas where there's a possibility of seeing something strange, especially in the military. But yeah, I've never ever seen anything like this.
+And since '95, I've been flying. Never seen anything like this before, and I've been up in areas where there's a possibility of seeing something strange, especially in the military. But yeah, I've never ever seen anything like this.
 
 [00:11:04] Peter Davenport (recording):  
 Yeah. What's your piece?

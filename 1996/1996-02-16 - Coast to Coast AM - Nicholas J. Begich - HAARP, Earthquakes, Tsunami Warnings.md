@@ -261,7 +261,7 @@ It has a very wide band of capability, but the actual assigned frequencies, what
 That's interesting because the ionosphere at levels would react very, very differently to these different frequencies.
 
 [00:56:39] Nicholas J. Begich:  
-Right, and they have a number of, as I said, they have a number of effects that are possible based upon the way they shape it, and that's the other thing: is the the shaping capability of the wave is very broad. The parameters in the contract document, in terms of frequency.
+Right, and they have a number of, as I said, they have a number of effects that are possible based upon the way they shape it, and that's the other thing: is the shaping capability of the wave is very broad. The parameters in the contract document, in terms of frequency.
 
 [00:56:57] Art Bell:  
 I don't want to get too. I don't want to get too technical. We have a slight lay, so we have to be careful here, doctor. I don't want to get too technical, but I assume they can configure the antenna array to deliver, depending on how they feed it, these differing patterns. Is that correct?
@@ -507,7 +507,7 @@ Okay, there's two ways. You can get it by mail. The book is with with freight wi
 Give the number if you would one more time slowly. People, you know, race for pencils and stuff, and
 
 [01:47:10] Nicholas J. Begich:  
-Sure, the the ordering number and that number also has the mailing address on it when you call in, and that's a 24-hour number. It's area code 907-249-9111.
+Sure, the ordering number and that number also has the mailing address on it when you call in, and that's a 24-hour number. It's area code 907-249-9111.
 
 [01:47:26] Art Bell:  
 Okay, I remember the last time we were on. Somehow, there were so many thousands of people calling that number, as there are going to be right now, that we people got even though we gave the number correctly, they got the number transposed in some horrid little way, that put phone calls massively into the 911 emergency system up there in Anchorage.
@@ -578,7 +578,7 @@ Well, I know that they've picked the signal up. The question, the only question 
 But what we do know is that these transmitters have these capabilities for the behavioral modification effects. That is a much, much lower power requirement than for weather modification, so that becomes much more possible in terms of this technology.
 
 [01:51:23] Art Bell:  
-All right. When I talked to the program manager, he said to me, "There are other ionospheric heaters in the world, as we discussed earlier in the program, and a lot of people would have missed it. But the difference between those other ionospheric heaters and HAARP is very, very significant. Their energy is wide-beamed up, while HAARP's is wide-beamed from the bottom, designed to become narrow at the top or the point that it hits the the point they wish to strike in the ionosphere, and the good parallel, the one we used earlier was walk out in the sun, sunny day, no problem. You get a little sun, you get a little tan. Take a magnifying glass and get that little dot right down there on your hand. Leave it there; it'll burn a hole right through your hand, given enough time. And that is the difference between this project, as I understand it, and other so-called ionospheric heaters, right?
+All right. When I talked to the program manager, he said to me, "There are other ionospheric heaters in the world, as we discussed earlier in the program, and a lot of people would have missed it. But the difference between those other ionospheric heaters and HAARP is very, very significant. Their energy is wide-beamed up, while HAARP's is wide-beamed from the bottom, designed to become narrow at the top or the point that it hits the point they wish to strike in the ionosphere, and the good parallel, the one we used earlier was walk out in the sun, sunny day, no problem. You get a little sun, you get a little tan. Take a magnifying glass and get that little dot right down there on your hand. Leave it there; it'll burn a hole right through your hand, given enough time. And that is the difference between this project, as I understand it, and other so-called ionospheric heaters, right?
 
 [01:52:25] Nicholas J. Begich:  
 Right, and they try and have it both ways. You know, when they're defending the funding of the project, they talk about it as being the most unique, powerful ion, most powerful ionospheric heater in the world with this unique steering, focusing, and rapid scanning capability. And then when they're defending themselves against people like me, they're saying, "Oh no, no, this is just the same as everything else." Well, they know full well it's not, and what they're looking at is the rating on the ground. And as we said earlier in the first hour, that that rating on the ground is really irrelevant. What's relevant, more relevant rather, is

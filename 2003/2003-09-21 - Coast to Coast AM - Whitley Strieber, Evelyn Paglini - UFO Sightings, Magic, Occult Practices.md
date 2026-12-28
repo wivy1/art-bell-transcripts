@@ -1904,7 +1904,7 @@ Let's just say that once you cannot infiltrate and do your job, then you must re
 All right, this may seem a silly. No, it isn't a silly question. I monitor, you know, the fast blast computer messages I get. I get hundreds of those, and the telephones, of course, I monitor. And by a large margin, Evelyn, it's more females interested in all of this than males. Why?
 
 [02:14:17] Evelyn Paglini:  
-Well, now I found that to be both. I mean, yes, the natural tendency would be for the me female because of the emotion, and because of being able to tap into the goddess. But, quite frankly, recently, the last ten fifteen years, I would have to say equal.
+Well, now I found that to be both. I mean, yes, the natural tendency would be for the me female because of the emotion, and because of being able to tap into the goddess. But, quite frankly, recently, the last ten, fifteen years, I would have to say equal.
 
 [02:14:37] Art Bell:  
 Really?

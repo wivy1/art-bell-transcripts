@@ -749,7 +749,7 @@ No,
 Much less tanned. Tanned?
 
 [00:51:30] Bill Miller:  
-Yes. It's watertight. Remember, they have all the watertight doors closed, and the engine and the engine room is separated from the other compartment.
+Yes. It's watertight. Remember, they have all the watertight doors closed, and the engine room is separated from the other compartment.
 
 [00:51:37] Art Bell:  
 Yes.
@@ -1487,7 +1487,7 @@ So maybe it takes a different book, a little something different than Dick and J
 Maybe it does. And if they want Tampa Triangle Dead Zone, they should call one eight hundred. I'm going to let you finish, Captain. One eight hundred
 
 [01:27:49] Bill Miller:  
-Nine two nine seven four four seven.
+929-7447.
 
 [01:27:53] Art Bell:  
 All right, my friend. I thank you for being here. I'm sorry we have but 3 hours on this program. Probably could have done much more, Captain. We'll have you back sometime. Thank you.

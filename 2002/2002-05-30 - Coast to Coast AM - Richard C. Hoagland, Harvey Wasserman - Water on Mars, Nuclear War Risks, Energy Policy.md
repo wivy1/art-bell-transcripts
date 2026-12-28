@@ -2691,12 +2691,12 @@ But it is attractive. I mean, it's a realistic alternative or additional source 
 Listen, Harvey, I'm going to get a lot of email fallout from this program. How would you like some?
 
 [02:38:49] Harvey Wasserman:  
-Yes, I'd love some. People can write me at Solar Business at `AOL.com`. S O L A R B U S I N E S S. At Solar Business at `AOL.com`. It's an email address. I don't have a website yet, but I will. Next time you have me on, Art, I promise I'll have a website.
+Yes, I'd love some. People can write me at Solar Business at `aol.com`. S O L A R B U S I N E S S. At Solar Business at `aol.com`. It's an email address. I don't have a website yet, but I will. Next time you have me on, Art, I promise I'll have a website.
 
 [02:39:06] Art Bell:  
 Oh, that's right.
 
-This this will do Solar Business at `AOL.com`.
+This this will do Solar Business at `aol.com`.
 
 [02:39:10] Harvey Wasserman:  
 And I will send you back my article, and I'll tell you how to get my little book, The Last Energy War, and we'll have a conversation.

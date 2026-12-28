@@ -1970,7 +1970,7 @@ Right, and he said they said something about he made a call, and I just wonderin
 No, I had the same question the other night. Answer is no, not a word.
 
 [02:53:55] Caller 15:  
-Didn't didn't Major Dames said he was going to look into it?
+Didn't Major Dames said he was going to look into it?
 
 [02:53:59] Art Bell:  
 Yes.
@@ -2501,7 +2501,7 @@ Yes, sir.
 Okay.
 
 [03:23:47] Caller 25 (Mark):  
-Been been listening with great intent the past couple of nights about the contrails and whatnot, especially last night.
+Been listening with great intent the past couple of nights about the contrails and whatnot, especially last night.
 
 [03:23:55] Art Bell:  
 Yes, sir.

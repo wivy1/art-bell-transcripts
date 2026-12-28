@@ -1285,7 +1285,7 @@ Explaining to people who don't know fast walkers.
 A fast walker was the term. For instance, if you were in the past to run a Freedom of Information Act request against UFOs, there's you wouldn't get much because that was not the word that we used inside the fence. We used fast walkers, which was a term that was generated at NORAD when they had something that oh my God, let's push the button and go up to DEFCON one. They had to be able to differentiate between these UFOs.
 
 [01:59:54] Art Bell:  
-Okay, again though, Ed, fast walkers were things that were traversing either the atmosphere or just outside it, at very fast speeds, like 25,000 miles an hour. Just throw out a figure. I've heard of these. 25 to 31,000 miles per hour.
+Okay, again though, Ed, fast walkers were things that were traversing either the atmosphere or just outside it, at very fast speeds, like 25,000 miles an hour. Just throw out a figure. I've heard of these. 25 to 31 thousand miles per hour.
 
 [02:00:12] Edward A. Dames:  
 Right, right. And you know enough, but anyway, so they were called fast walkers and a few other names too. So because people didn't know that name, then the government was not deceiving anybody. It just said, "Oh, here's what we have on UFOs."

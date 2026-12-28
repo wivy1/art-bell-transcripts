@@ -644,13 +644,13 @@ Okay. Well, thank you. Well, I have there's actually three videos. One called *D
 Right.
 
 [01:01:50] Alexander Jason:  
-And the third one is called *Deadly Force: Firearms, Self-Defense, and the Law*. And each of them they're 29.95, and they're over. They're all over an hour. I think they're average about 90 minutes, and they're available from give out the phone numbers 800.
+And the third one is called *Deadly Force: Firearms, Self-Defense, and the Law*. And each of them they're $29.95, and they're over. They're all over an hour. I think they're average about 90 minutes, and they're available from give out the phone numbers 800.
 
 [01:02:08] Art Bell:  
 Right.
 
 [01:02:09] Alexander Jason:  
-Seven six two. Seven two. three, three.
+762-7233.
 
 [01:02:16] Art Bell:  
 Is that a 24-hour number?
@@ -1528,7 +1528,7 @@ Tapes, but the number to call is eight hundred
 Right
 
 [01:59:17] Alexander Jason:  
-Seven six two seven two three three eight hundred seven six two seven two three three, and that's the *Deadly Weapons* tape I described. I made that about 10 years ago. Still being used all over the world. Then deadly effects, wound ballistics. Subtitle is what bullets do to bodies. This is a very technical, dry exposition and explanation of what bullets do. Is a lot of gory or graphic footage for people. If you're not, if you don't like that sort of thing, you shouldn't look at it. These are used in medical schools and for police training. Just done from a scientific point of view and with a lot of anatomical drawings. And there's a surgeon in there who's the world's expert on this. And then they have deadly force, firearms, self-defense, and the law, which is what you should know if you're going to have a gun for self-defense about when you can use it and when you can't.
+762-7233, 800-762-7233, and that's the *Deadly Weapons* tape I described. I made that about 10 years ago. Still being used all over the world. Then deadly effects, wound ballistics. Subtitle is what bullets do to bodies. This is a very technical, dry exposition and explanation of what bullets do. Is a lot of gory or graphic footage for people. If you're not, if you don't like that sort of thing, you shouldn't look at it. These are used in medical schools and for police training. Just done from a scientific point of view and with a lot of anatomical drawings. And there's a surgeon in there who's the world's expert on this. And then they have deadly force, firearms, self-defense, and the law, which is what you should know if you're going to have a gun for self-defense about when you can use it and when you can't.
 
 [02:00:09] Alexander Jason:  
 And there I have another tape I just mentioned because we have so many law enforcement listeners. We have another tape that we don't generally market, but it's called forensic firearms evidence, and that is for police departments. It's a whole training course. The tapes I mentioned cost $29.95. The other one, this forensic firearms evidence, costs $295. It's a training course with two tapes and a book and an exam. A lot of police departments use that for training in terms of how to utilize evidence from shooting incidents for forensic use, to what to look for, how to preserve the, how to collect the evidence, how to recognize it, how to preserve it, and how to use it in court, and that's been real popular. It's very important thing in what I do with using this type of evidence. So those tapes are available. I'll tell you again, you can call any time 800-762-7233.

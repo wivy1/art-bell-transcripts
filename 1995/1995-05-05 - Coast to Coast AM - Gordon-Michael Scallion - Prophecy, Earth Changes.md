@@ -512,7 +512,7 @@ A lot of the imagery that I saw in the hospital were little vignettes of what I 
 Yes.
 
 [00:44:55] Gordon-Michael Scallion:  
-So what I learned is what happened in the hospital in that that half-hour experience was like a time capsule of my life. It was little flashing vignettes of things that I was going to experience in my life. And as these events happen, I flash back to the hospital and I say, "There was a piece of it there." So it was it was almost like a a time stream shift that occurred for me in the hospital.
+So what I learned is what happened in the hospital in that that half-hour experience was like a time capsule of my life. It was little flashing vignettes of things that I was going to experience in my life. And as these events happen, I flash back to the hospital and I say, "There was a piece of it there." So it was almost like a time stream shift that occurred for me in the hospital.
 
 And then in '91, when the visions really began to focus exclusively on the Earth, the details became you know very specific. I began to understand why certain storms were going to hit certain areas, or why a quake would hit a particular area. I began to understand more about it by just studying it and looking at it.
 
@@ -815,7 +815,7 @@ The first thing, first thing that I see that happens is that it's a vertical thr
 
 The first impact that I can actually hear and see in the vision is that I saw a shuddering. It was almost like a shuddering, a calmness, and then I noticed that there was glitter in the streets, and I realized that it was glass that was totally covering automobiles that were parked in the city of Los Angeles. And we realized what had happened is that the glass windows had popped out of the skyscrapers and came crashing down, and it literally filled the street.
 
-I then noticed that the portions of the Imperial Valley literally were flooded. That water had come in. That the landmass had shifted so significantly and cracked. The elevations had changed and literally detoured water places around. There wasn't- I'm not sure if it was a secondary quake that happened later or after, but I observed- In fact, I observed the up in San Francisco. I observed the the Golden Gate that being damaged, and again I wasn't sure from this vision whether it was as a result of this quake or whether there was one that followed it.
+I then noticed that the portions of the Imperial Valley literally were flooded. That water had come in. That the landmass had shifted so significantly and cracked. The elevations had changed and literally detoured water places around. There wasn't- I'm not sure if it was a secondary quake that happened later or after, but I observed- In fact, I observed the up in San Francisco. I observed the Golden Gate that being damaged, and again I wasn't sure from this vision whether it was as a result of this quake or whether there was one that followed it.
 
 [01:14:11] Art Bell:  
 But you actually saw the Golden-
@@ -1206,7 +1206,7 @@ I could imagine a new respect for Mother Earth, a new understand Mother Earth af
 [01:53:24] Gordon-Michael Scallion:  
 It's different. The whole weather patterns have changed, so everything is a very temperate climate, and so the weather is totally different, and the sky is different. The colors are totally different. It would be like you. It would be like you went to another world.
 
-There's obviously the the population is clearly less, but I don't know how much less. But I do know that people are living 200 to 300 years, and I know that people at birth have high psychic spiritual abilities that are just natural. I know there's If you look in the sky, there's two suns and not one. The second one is not as large.
+There's obviously the population is clearly less, but I don't know how much less. But I do know that people are living 200 to 300 years, and I know that people at birth have high psychic spiritual abilities that are just natural. I know there's If you look in the sky, there's two suns and not one. The second one is not as large.
 
 [01:54:05] Art Bell:  
 Two suns?
@@ -1530,7 +1530,7 @@ I mean, the difference is that there's very little life force in it. So it's ama
 [02:22:19] Gordon-Michael Scallion:  
 I see all of that as having broken our systems down. And I'm here just speaking about the physical body. Now, if I look and start talking about the subtle bodies that I see, the things that I see that science doesn't accept yet, I see those bodies in much worse shape. When the physical body finally breaks down, it's happens at other levels first. Happens at the mental level and the subtle bodies first. And so it's so if you're a healer and you tend to, if you want to see where the cause is coming from and you want to see the stages of it, you look at the subtle bodies. It's going to continue, and these diseases and plagues will continue. And there's going to be seven that that I forecast in '91 that we would see in the '90s. There'll be seven seven plagues that will occur.
 
-The the positive side of this, side of this, if there can be, is that at the turn of the century in the year 2002, when I looked there, most of the diseases that we had are gone. Like AIDS is totally gone, and it goes away in a snap. And it's a result of the changing magnetic field of the Earth. Its frequency and its density changes, and it simply eradicates most of the diseases. It creates new new difficulties for us, of course, as we would imagine. But the but but AIDS in particular just simply vanishes.
+The positive side of this, side of this, if there can be, is that at the turn of the century in the year 2002, when I looked there, most of the diseases that we had are gone. Like AIDS is totally gone, and it goes away in a snap. And it's a result of the changing magnetic field of the Earth. Its frequency and its density changes, and it simply eradicates most of the diseases. It creates new new difficulties for us, of course, as we would imagine. But the but but AIDS in particular just simply vanishes.
 
 [02:23:48] Art Bell:  
 But that will be then, and that and this, of course, is is now. And right now, there is a combina. There's a large combination of things that we were we are doing, or almost everything we're doing that is our immune system.

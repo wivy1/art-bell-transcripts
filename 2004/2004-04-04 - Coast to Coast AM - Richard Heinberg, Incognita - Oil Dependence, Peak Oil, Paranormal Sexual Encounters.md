@@ -278,7 +278,7 @@ See, that's the same thing. They can look you up on QRZ, and then you have.
 Okay, I think.
 
 [00:29:59] Art Bell:  
-You have no privacy. I'm also a ham, by the way. As you know, W6OBB, if you're curious. W6. OBB. Old broken back. Yes.
+You have no privacy. I'm also a ham, by the way. As you know, W6OBB, if you're curious. W6OBB. Old broken back. Yes.
 
 [00:30:12] Caller 3 (Art):  
 Okay.

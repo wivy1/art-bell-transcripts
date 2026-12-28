@@ -2882,7 +2882,7 @@ The Truster.
 Yep.
 
 [03:13:23] Caller 38:  
-And did I understand you right that your old shows are on- on your website?
+And did I understand you right that your old shows are on your website?
 
 [03:13:29] Art Bell:  
 Absolutely.

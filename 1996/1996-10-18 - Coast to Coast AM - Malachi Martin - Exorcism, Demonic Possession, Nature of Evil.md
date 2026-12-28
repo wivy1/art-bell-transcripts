@@ -446,7 +446,7 @@ Well, let me gently but firmly sort of put in a corrective there, Art, from the 
 So they are punished for their failure.
 
 [00:49:28] Malachi Martin:  
-That's right. They're punished, and that's why in the Gospels, for instance, you have this the evil spirit saying to Jesus, "No, no, don't don't send us back to hell. Send us into these pigs." Do you remember the the swine of Gerasene?
+That's right. They're punished, and that's why in the Gospels, for instance, you have this the evil spirit saying to Jesus, "No, no, don't don't send us back to hell. Send us into these pigs." Do you remember the swine of Gerasene?
 
 [00:49:41] Art Bell:  
 Yes.
@@ -505,7 +505,7 @@ I had a call a couple of weeks ago from a woman who said that she had been in be
 And I pondered afterwards, if God hears our prayers, those silently forward, then why would God not hear a silent plea, a scream, as it were? Why must something like this be audibleized?
 
 [01:10:59] Malachi Martin:  
-There are mysteries about this entire situation, which we to which we have no answer. But there is there are laws. He has set up laws governing the existence of man and woman." and one of them is that audibilizing something does make a difference, and it can be as simple as this: that the you see the the attention that a demon requires of the possessed person or the person they're going to violate can be that that that possession can be distracted. Their will can be diverted. Their mind can be diverted from being, as it were, hypnotized, being held by some audible voice message from another normal human being. And God knows what grace of God that voice brings with them. But that it does happen that audibilization does have an influence. There's no doubt about it. There's no doubt about it.
+There are mysteries about this entire situation, which we to which we have no answer. But there is there are laws. He has set up laws governing the existence of man and woman." and one of them is that audibilizing something does make a difference, and it can be as simple as this: that the you see the attention that a demon requires of the possessed person or the person they're going to violate can be that that that possession can be distracted. Their will can be diverted. Their mind can be diverted from being, as it were, hypnotized, being held by some audible voice message from another normal human being. And God knows what grace of God that voice brings with them. But that it does happen that audibilization does have an influence. There's no doubt about it. There's no doubt about it.
 
 [01:12:03] Art Bell:  
 And there's no specific answer as to that.

@@ -647,7 +647,7 @@ You want to read the rest of this?
 No.
 
 [00:48:28] Art Bell:  
-He currently works as a scientific consultant to clients in the herbal, nutritional, and pharmaceutical industries. Together with two colleagues in the natural products industry, he incorporated the non-profit Institute for Natural Products Research, or INPR, in October of 98 to promote research and scientific education with respect to botanical medicines and other natural medicines, he is currently a senior lecturer at the Center for Spirituality and Healing. That's interesting. In the Academic Health Center at the University of Minnesota, Dr. McKenna serves on the advisory board of the American Botanical Council and on the editorial board of Dennis.
+He currently works as a scientific consultant to clients in the herbal, nutritional, and pharmaceutical industries. Together with two colleagues in the natural products industry, he incorporated the non-profit Institute for Natural Products Research, or INPR, in October of '98 to promote research and scientific education with respect to botanical medicines and other natural medicines, he is currently a senior lecturer at the Center for Spirituality and Healing. That's interesting. In the Academic Health Center at the University of Minnesota, Dr. McKenna serves on the advisory board of the American Botanical Council and on the editorial board of Dennis.
 
 [00:49:07] Dennis McKenna:  
 Phytomedicine.

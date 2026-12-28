@@ -659,7 +659,7 @@ Oh, thank you very much. This is Teresa from Cincinnati.
 Hi.
 
 [00:39:01] Caller 9 (Teresa):  
-I have a recurring dream about these babies. I keep dreaming about babies that I just love this baby and but it's hungry and I never have food for it. I never have clothes. I look in my cupboard and I don't even have any baby food and I don't have any milk and I'm thinking I better hurry up. This baby's going to die if I don't do something about this. And how come I don't have the things for this baby? And the baby looks sometimes maybe a couple of times the babies are dead. Sometimes they're just halfway alive. Other times they seem like they're just waiting for me to try to find something to help them. But it keeps going on, and I'm 70 years old for goodness sake, and I'm still dreaming about them. Wow.
+I have a recurring dream about these babies. I keep dreaming about babies that I just love this baby and but it's hungry and I never have food for it. I never have clothes. I look in my cupboard and I don't even have any baby food and I don't have any milk and I'm thinking I better hurry up. This baby's going to die if I don't do something about this. And how come I don't have the things for this baby? And the baby looks sometimes maybe a couple of times the babies are dead. Sometimes they're just halfway alive. Other times they seem like they're just waiting for me to try to find something to help them. But it keeps going on, and I'm 70 years old for goodness' sake, and I'm still dreaming about them. Wow.
 
 [00:39:46] Trish MacGregor:  
 Is there any kind of a historical sense to this? I mean, are you dressed in different clothing or?

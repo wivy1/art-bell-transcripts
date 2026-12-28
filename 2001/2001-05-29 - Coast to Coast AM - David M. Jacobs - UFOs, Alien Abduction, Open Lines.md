@@ -1100,7 +1100,7 @@ Right, but sometimes if you're seeing the same tape in the same way over and ove
 Well,
 
 [01:52:25] David M. Jacobs:  
-And there might be a gap of 10 minutes difference or so if you turn it on the previous night.
+And there might be a gap of 10 minutes' difference or so if you turn it on the previous night.
 
 [01:52:28] Caller 3:  
 This was a fresh tape.

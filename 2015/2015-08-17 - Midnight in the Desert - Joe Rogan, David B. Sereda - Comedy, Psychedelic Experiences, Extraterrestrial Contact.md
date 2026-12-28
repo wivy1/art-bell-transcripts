@@ -198,7 +198,7 @@ Yeah, yeah, very, very short. The when you're smoking it, which is the way most 
 Right.
 
 [00:13:54] Joe Rogan:  
-But it's extremely transient. Your body gets rid of it and brings you back to baseline inside of 15 20 minutes.
+But it's extremely transient. Your body gets rid of it and brings you back to baseline inside of 15, 20 minutes.
 
 [00:14:01] Art Bell:  
 Any danger?

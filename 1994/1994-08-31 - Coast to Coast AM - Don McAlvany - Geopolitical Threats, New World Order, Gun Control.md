@@ -1006,7 +1006,7 @@ It may be that this thing gets away from him. I don't know. I have friends in Wa
 Yes.
 
 [01:58:15] Don McAlvany:  
-This man communicated a story to him. They have done a tremendous, a good job of exposing Whitewater and the Vince Foster situation and so forth with a series of articles, not unlike what the Washington Post did maybe on the Watergate thing fifteen twenty years ago.
+This man communicated a story to him. They have done a tremendous, a good job of exposing Whitewater and the Vince Foster situation and so forth with a series of articles, not unlike what the Washington Post did maybe on the Watergate thing fifteen, twenty years ago.
 
 [01:58:30] Art Bell:  
 That's true.

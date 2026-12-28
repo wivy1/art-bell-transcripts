@@ -608,7 +608,7 @@ You probably did because I told you earlier. Nine months earlier, I took photos 
 Sure.
 
 [00:49:29] David Adair:  
-Well, that's exactly what happens to them O-rings. So you flip those engines on, and I don't know if you know this, but solid rocket boosters do not burn from the bottom up like a fourth stage light rocket. They burn from the top down. The fuel is stacked in there like a stack of donuts, and the center hole is where the fire comes out. So there's a star ring at the top that ignites everything. So it starts from the top down. By the time it gets to the lower sections of the SRB, you're about 74, 75 seconds into flight. The temperature now is over 6, 000 degrees Fahrenheit, hotter than a cutting torch that cuts steel. It goes right out. Oh, by the way, that O-ring.
+Well, that's exactly what happens to them O-rings. So you flip those engines on, and I don't know if you know this, but solid rocket boosters do not burn from the bottom up like a fourth stage light rocket. They burn from the top down. The fuel is stacked in there like a stack of donuts, and the center hole is where the fire comes out. So there's a star ring at the top that ignites everything. So it starts from the top down. By the time it gets to the lower sections of the SRB, you're about 74, 75 seconds into flight. The temperature now is over 6,000 degrees Fahrenheit, hotter than a cutting torch that cuts steel. It goes right out. Oh, by the way, that O-ring.
 
 [00:50:05] Art Bell:  
 Yeah.

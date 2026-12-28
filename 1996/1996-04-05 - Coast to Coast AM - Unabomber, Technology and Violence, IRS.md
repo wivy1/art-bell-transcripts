@@ -1409,7 +1409,7 @@ Okay. What if China or Red China, which is which is correct? China. Okay. What i
 Well, that would be horrible.
 
 [01:44:55] Caller 24:  
-Yes, but you noticed you just heard on the news that that was you were saying that a a person, a witness, saw lightning hit
+Yes, but you noticed you just heard on the news that that was you were saying that a person, a witness, saw lightning hit
 
 [01:45:03] Art Bell:  
 It. Yes, somebody claims that. Yes,

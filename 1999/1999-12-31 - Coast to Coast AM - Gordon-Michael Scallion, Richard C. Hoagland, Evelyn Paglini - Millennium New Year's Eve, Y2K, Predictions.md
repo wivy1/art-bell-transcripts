@@ -1198,7 +1198,7 @@ Happy New Year to you too. What is your name?
 Something has tweaked my interest in Queensland near Cooktown. I wondered if you have any impressions concerning that part of the continent.
 
 [02:22:02] Gordon-Michael Scallion:  
-One of the very in 1979, one of the first series of visions I got was from space, looking down on the Earth, was Australia. And in fact, for the first probably a month or so, all I saw was the South Pole, and Australia, and so every time my vision would come up, I would write write it down, and then I had a series of dreams that told me why I was seeing New Zealand and Australia, and it was because that in the future, New Zealand in particular, was going to be a major communications hub of the world. It was going to disseminate information of a spiritual nature, not religious nature, and that areas such as Queensland were going to be come almost like sacred spaces, places. So there's-
+One of the very in 1979, one of the first series of visions I got was from space, looking down on the Earth, was Australia. And in fact, for the first probably a month or so, all I saw was the South Pole, and Australia, and so every time my vision would come up, I would write write it down, and then I had a series of dreams that told me why I was seeing New Zealand and Australia, and it was because that in the future, New Zealand in particular, was going to be a major communications hub of the world. It was going to disseminate information of a spiritual nature, not religious nature, and that areas such as Queensland were going to become almost like sacred spaces, places. So there's-
 
 [02:23:01] Caller 3 (John):  
 Speaking of sacred spaces, that's the reason why I called you. My name is John, by the way. There is an enigmatic pile in Queenstown called Black Mountain. It's a pile of boulders, 1,000 feet high and several miles long, which has strange significance to the aborigines there. There's no way to account for a half billion ton pile of boulders, and I just wanted to know if you had heard anything about that, or if that affected you perhaps the same way as the Great Pyramid of Giza might have.
@@ -3654,7 +3654,7 @@ Yeah. No trains are not going to wreck. But anyhow, I thought you'd like to know
 Yeah, you're right. I mean, a lot of things have actually shut down. A lot of transportation. I know the airlines are operating between 20 and 35% below averages. They've shut down some communication. They've shut down some computer systems and blah blah blah. A lot of things are shut down.
 
 [04:18:47] Caller 27:  
-Usually, about every fifteen twenty minutes, we've got a mile long freight either going east or west through here, blowing their whistles with great vigor.
+Usually, about every fifteen, twenty minutes, we've got a mile long freight either going east or west through here, blowing their whistles with great vigor.
 
 [04:18:56] Art Bell:  
 They do that in the middle of the night and wake your butt up, huh?
@@ -6540,7 +6540,7 @@ And by the way, my daughter, the one that that referred you to the the like, wha
 Oh yes.
 
 [05:52:39] Caller 50:  
-As to you living in the desert, she assumed that you had like dunebuggies and stuff.
+As to you living in the desert, she assumed that you had like dune buggies and stuff.
 
 [05:52:46] Caller 50:  
 She laughed. She she quite frankly laughed a lot about the fact that you were going to send this Daryl guy from the TV station home. That's what she was telling all her friends. She says he could kick a toolbox clear across the floor, and he was going to send this guy home.

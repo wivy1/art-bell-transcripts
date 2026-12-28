@@ -56,7 +56,7 @@ Is more like a dull aluminum finish. It it wasn't really reflective, you know. I
 Okay. And when could you describe again? Were you looking or handling both pieces that appear to be torn, as well as those little tiny eye beams? And could you describe them again?
 
 [00:11:09] Jesse Marcel Jr. (recording):  
-Well, you know, again, the the metal, the foil-like ribbon was just exactly that. It looked like pieces of of a type of metal foil, very thin and very light. I did not try to bend it, stress it like other people had all I'd heard later that people had, but I did not do that myself. And there's a lot of that all, a lot of that kind of debris. And of course the the I-beam, or what I would call a I-beam, you know, that's my memory now that it was an I-beam, but it was a beam that had some writing on the inside surface of it.
+Well, you know, again, the metal, the foil-like ribbon was just exactly that. It looked like pieces of of a type of metal foil, very thin and very light. I did not try to bend it, stress it like other people had all I'd heard later that people had, but I did not do that myself. And there's a lot of that all, a lot of that kind of debris. And of course the I-beam, or what I would call a I-beam, you know, that's my memory now that it was an I-beam, but it was a beam that had some writing on the inside surface of it.
 
 [00:11:42] Linda Moulton Howe (recording):  
 And it was about how wide the beam?
@@ -835,7 +835,7 @@ And let me tell you a little story, just real quickly, and maybe you can react t
 For anybody that can get the little cash together to go.
 
 [01:22:47] Dannion Brinkley:  
-It changes your whole perspective. And I'm listening. See, Art, I wanted to ask you: Do you think that the the nature of the two different people that you knew-one that rowdy, you know, evangelist-and then this side of me that's this way?
+It changes your whole perspective. And I'm listening. See, Art, I wanted to ask you: Do you think that the nature of the two different people that you knew-one that rowdy, you know, evangelist-and then this side of me that's this way?
 
 [01:23:02] Art Bell:  
 Yes.

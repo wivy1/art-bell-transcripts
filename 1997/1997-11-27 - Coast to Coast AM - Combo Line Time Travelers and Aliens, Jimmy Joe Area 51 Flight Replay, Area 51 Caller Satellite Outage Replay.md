@@ -4120,7 +4120,7 @@ I just wonder if you had, have you ever had anybody on the air about dealing wit
 Oh yes, we've had people talk about the KT event. I'm aware that, as I said the other night, that the Israeli scientists now believe many of them that there it was there may have been a KT event, but that is not what killed the dinosaurs. What killed them, in fact, was an eruption from the sun.
 
 [02:53:45] Caller 33:  
-I see. Okay. Okay, I just it it made a little bit of sense that whenever he's talking about being underwater or underground, surviving.
+I see. Okay. Okay, I just it made a little bit of sense that whenever he's talking about being underwater or underground, surviving.
 
 [02:53:56] Art Bell:  
 Oh yes.

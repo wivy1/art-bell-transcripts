@@ -2816,7 +2816,7 @@ Well, they're not separate proposals. They're all in one proposal.
 Oh.
 
 [02:16:59] Rodger Skinner:  
-They're basically saying there there are three areas here that need to be addressed, and the primary service that I'm talking about is very important to bring the mom and pop broadcasters back into the business. These are people that may have been forced out because it's just gotten too expensive. People like myself who wanted to own their own radio station since they've been 16.
+They're basically saying there are three areas here that need to be addressed, and the primary service that I'm talking about is very important to bring the mom and pop broadcasters back into the business. These are people that may have been forced out because it's just gotten too expensive. People like myself who wanted to own their own radio station since they've been 16.
 
 I've got 35 years in the business. I don't want to have to move to Podunk, Idaho, where I might be able to afford a station. I live in South Florida. The FM stations here - if you could find one that you could buy that hasn't been bought up already - the going price is $50 million, which is a little more than I carry on me. You know, my air unit - it's just out of question. Even AM stations. Somebody said, "Why don't you buy an AM station, Rodger?" Well, even the lowest stations in the market with signal problems and so forth are going for $1.5 million, $2 million, $3 million.
 
@@ -2842,7 +2842,7 @@ I've got to tell you that the first thought that crosses my mind, and I'm sure y
 Sure.
 
 [02:18:33] Pat Murphy:  
-And and it progressively gotten bigger and bigger until the bigness has now excluded the local broadcasters. We're now going full cycle back to the 10, 15, 20 watt stations to reach the local people. I don't think that the three kilowatt. Although you know the class A, he does have a good point. If it's considered a class A commercial, it may go through. It seems that from the top down at the FCC, because the new chairman Bill Kennard is in fact interested in establishing a low power radio service so that small business, churches, and community groups can use the airways to broadcast to their communities.
+And it progressively gotten bigger and bigger until the bigness has now excluded the local broadcasters. We're now going full cycle back to the 10, 15, 20 watt stations to reach the local people. I don't think that the three kilowatt. Although you know the class A, he does have a good point. If it's considered a class A commercial, it may go through. It seems that from the top down at the FCC, because the new chairman Bill Kennard is in fact interested in establishing a low power radio service so that small business, churches, and community groups can use the airways to broadcast to their communities.
 
 [02:19:17] Art Bell:  
 Well, if it's from the top down, there's a good chance for it. Not for three kilowatts, there isn't. I'd lay a substantial amount of money.
@@ -2962,7 +2962,7 @@ Yep. What do you think will come of this stalemate? I mean, are they going to wa
 [02:24:56] Pat Murphy:  
 I think they're going to have to, since he has found a sympathetic ear with that federal judge in San Francisco, who has upheld all of the petitions that his attorneys have filed, saying that the FCC rules are unconstitutional. Either the FCC will have to modify their rules so that the judge will finally say yes, you have to shut down, or they're going to have to pass the low power FM petitions.
 
-One of them, as I said before, I think Skinner's proposal is probably the best. I do think that the three kilowatts is going to be the sticking point, but there are at least four different proposals right now for low power. I think the commission is going to have to pass something in order to deal with this and say, okay, we've we've addressed this problem of low power. Now, Mr. Dunifer, either comply or we're going to shut you down.
+One of them, as I said before, I think Skinner's proposal is probably the best. I do think that the three kilowatts is going to be the sticking point, but there are at least four different proposals right now for low power. I think the commission is going to have to pass something in order to deal with this and say, okay, we've addressed this problem of low power. Now, Mr. Dunifer, either comply or we're going to shut you down.
 
 [02:25:45] Art Bell:  
 All right. I have over the years I have sold a gazillion shortwave radios, the Sangean line of shortwave radios. You know, people have portables out there, and they can listen to shortwave. Now, you mentioned a frequency earlier, and I want to mention it again: 6.955,

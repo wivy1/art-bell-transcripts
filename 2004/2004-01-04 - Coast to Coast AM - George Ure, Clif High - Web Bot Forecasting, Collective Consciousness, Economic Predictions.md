@@ -1514,7 +1514,7 @@ At the moment, I'm. Well, I don't want to say I'm stealing bandwidth, but I'm bi
 Right.
 
 [01:32:13] Clif High:  
-And I should be dealing with T ones. at a bare minimum fractional T1s,
+And I should be dealing with T1s, at a bare minimum fractional T1s,
 
 [01:32:17] Art Bell:  
 At least.

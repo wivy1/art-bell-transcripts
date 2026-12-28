@@ -1735,7 +1735,7 @@ Yeah, I get on. Say a lot of times, Wayne. After I get off the show, maybe. In f
 Well, it goes all around the world, as I said.
 
 [01:41:42] Art Bell:  
-Yeah, it does. All right, yeah, sure, I'll do it. Thirty-eight eighty-five, thirty-eight eighty-five. Lower sideband, right after the program. How's that?
+Yeah, it does. All right, yeah, sure, I'll do it. 3885, 3885. Lower sideband, right after the program. How's that?
 
 [01:41:49] Wayne Green:  
 Even with a simple antenna, I just had a half-wave sloping dipole, and I still got into Australia five nine down there. Beautiful, strong signal. It surprised the heck out of me.

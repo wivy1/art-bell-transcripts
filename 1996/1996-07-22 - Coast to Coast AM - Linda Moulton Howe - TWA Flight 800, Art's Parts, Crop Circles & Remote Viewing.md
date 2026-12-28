@@ -1494,7 +1494,7 @@ Well, I have a suggestion too.
 Okay.
 
 [01:28:12] Caller 19:  
-Next time they have a bunch of people like the the Montana militia people like that. Yeah. Why don't they just round up all the chupacabras and take them up there, turn them loose.
+Next time they have a bunch of people like the Montana militia people like that. Yeah. Why don't they just round up all the chupacabras and take them up there, turn them loose.
 
 [01:28:22] Art Bell:  
 Turn them loose. Yeah. You mean like on the farm?
@@ -2991,7 +2991,7 @@ Call my network during the day. Ah. At area code. Are you ready?
 Yep.
 
 [02:21:08] Art Bell:  
-Five four one. Mm-hmm. Six six four, eight eight two nine.
+541. Mm-hmm. 664-8829.
 
 [02:21:13] Caller 39 (Kay):  
 Good deal.
@@ -3351,7 +3351,7 @@ Yeah, that is an interesting widening of the fact, but it just it caught me by s
 In my heart, I do not think Bob Dole is going to be our next president, sir.
 
 [02:34:15] Caller 44 (Joe):  
-Well, you know there he has such a a obstacle to surmount, and that is that is liberalism, and I don't mean to say it as a bad word, but it's just so popular.
+Well, you know there he has such a obstacle to surmount, and that is that is liberalism, and I don't mean to say it as a bad word, but it's just so popular.
 
 [02:34:26] Art Bell:  
 He has what what he has so much to surmount. He has. conservative, benign neglect. There's no excitement. He's got the age factor, and

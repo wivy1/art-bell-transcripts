@@ -46,7 +46,7 @@ And you're going to staff this thing. It says 24 hours a day.
 Eight eight eight individual lines, so people are going to be able to get through, and digital recording capability. That's right. All right.
 
 [00:09:42] Colm Kelleher:  
-And the idea, obviously, is if there's a wave of sightings that happen, then we can respond to the wave. We have, as I said, several law enforcement investigators with a lot of, probably over a hundred person years experience in law enforcement investigation.
+And the idea, obviously, is if there's a wave of sightings that happen, then we can respond to the wave. We have, as I said, several law enforcement investigators with a lot of, probably over a hundred person years' experience in law enforcement investigation.
 
 [00:10:04] Art Bell:  
 So then let me get this straight. Let's say that somebody in let's just pick a place, Columbus, Ohio.

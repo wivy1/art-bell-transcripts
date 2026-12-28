@@ -671,7 +671,7 @@ Area code two o two in Washington.
 Right.
 
 [00:39:25] Richard C. Hoagland:  
-Two two two, seven nine seven six.
+222-7976.
 
 [00:39:29] Art Bell:  
 Okay,

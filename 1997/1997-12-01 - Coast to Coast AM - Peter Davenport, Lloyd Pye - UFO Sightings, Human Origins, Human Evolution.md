@@ -146,7 +146,7 @@ All right, Peter Davenport, keeping us up on the latest. Chicago, Kansas City, a
 To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [00:22:15] Art Bell:  
-Well, once again, here I am, and again, we just heard a story about a pilot, who saw at about eighteen thirty two hours central near Chicago, Route forty three, and apparently witnessed a large red fireball descend through solid overcast, continue to descend slowly to the ground in about 20 to 30 seconds time, and that, and a similar report in Kansas City. If you know anything about those, or you can report a magnetic anomaly, then we would like you to talk to Peter Davenport. Peter, how do they best contact you?
+Well, once again, here I am, and again, we just heard a story about a pilot, who saw at about eighteen thirty two hours central near Chicago, Route forty three, and apparently witnessed a large red fireball descend through solid overcast, continue to descend slowly to the ground in about 20 to 30 seconds' time, and that, and a similar report in Kansas City. If you know anything about those, or you can report a magnetic anomaly, then we would like you to talk to Peter Davenport. Peter, how do they best contact you?
 
 [00:22:59] Peter Davenport:  
 Yeah, the best way to reach us is on the UFO hotline in Seattle. The telephone number is area code 206-722-3000. We'd be grateful if people treat it as they would a 911 number. We are members of the 911 organization. Don't be surprised if we're very busy when you call, and all we're interested in is the information, not a lot of conversation.

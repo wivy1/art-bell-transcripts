@@ -2528,7 +2528,7 @@ Well, there's going to be, like through this summer and then November of next ye
 And I, you know, I'm not real biblical, but you know, 2,000 years, everybody calls you always talks about that.
 
 [02:04:06] Art Bell:  
-Boy, I'll tell you, you're right about that. Everything points toward the year 2,000. Thank you. Sure, I'll try to remember that. For the first time ever, all planets will be aligned on one side of the sun. What does that mean, if anything? On the wild card line, you're on the air. Hello.
+Boy, I'll tell you, you're right about that. Everything points toward the year 2000. Thank you. Sure, I'll try to remember that. For the first time ever, all planets will be aligned on one side of the sun. What does that mean, if anything? On the wild card line, you're on the air. Hello.
 
 [02:04:26] Caller 28 (Marie):  
 Yeah, this is Marie in Marysville, and when he was talking to him about the reversal, he mentioned that

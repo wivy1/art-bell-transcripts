@@ -172,7 +172,7 @@ Good morning.
 Good morning.
 
 [00:24:56] Caller 3 (Greg):  
-This is Greg in St. Louis on the Big Five Fifty KTRS.
+This is Greg in St. Louis on the Big 550 KTRS.
 
 [00:25:00] Art Bell:  
 Yes, sir.

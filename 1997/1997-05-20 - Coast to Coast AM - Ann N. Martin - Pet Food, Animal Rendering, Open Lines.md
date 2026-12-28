@@ -664,7 +664,7 @@ Hi, this is Ruel from Sacramento, California.
 Yes, sir.
 
 [00:47:37] Caller 1 (Ruel):  
-I have 15 years experience in the meat and rendering industry, and while basically what she's saying is correct, it's a little bit sensationalized.
+I have 15 years' experience in the meat and rendering industry, and while basically what she's saying is correct, it's a little bit sensationalized.
 
 [00:47:48] Art Bell:  
 Well, in other words, they don't take cats and dogs, fur and all tags, and toss them in.

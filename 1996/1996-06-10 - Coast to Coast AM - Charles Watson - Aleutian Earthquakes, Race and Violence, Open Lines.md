@@ -249,7 +249,7 @@ Well, personally, I-I look at that and I-I go, well, that's different than what 
 Yes,
 
 [00:16:44] Charles Watson:  
-It kind of relieved the strain and along the the Hayward Fault, and and so that it just didn't all the creep stopped all the all the micro earthquakes slowed down, but they're saying now that perhaps that shadow has kind of gone away, and you know we can expect to start seeing increased seismicity in that direction again.
+It kind of relieved the strain and along the Hayward Fault, and and so that it just didn't all the creep stopped all the all the micro earthquakes slowed down, but they're saying now that perhaps that shadow has kind of gone away, and you know we can expect to start seeing increased seismicity in that direction again.
 
 [00:17:06] Art Bell:  
 Mm-hmm.
@@ -3335,7 +3335,7 @@ Nope.
 What do you think it's going to lead to if this continues?
 
 [02:56:19] Caller 38 (Steve):  
-The the church burning.
+The church burning.
 
 [02:56:21] Art Bell:  
 Yes.

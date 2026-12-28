@@ -1727,7 +1727,7 @@ Now, when I got to work, a good friend of mine said that it landed right here in
 Really?
 
 [02:46:05] Caller 19 (Kevin):  
-Yeah, it had sparks shooting off of it, and it it come it came down and made contact.
+Yeah, it had sparks shooting off of it, and it come it came down and made contact.
 
 [02:46:11] Art Bell:  
 May I ask you a speculative question?
@@ -2267,7 +2267,7 @@ Boy, are you right.
 Around the world.
 
 [03:17:28] Art Bell:  
-Oh, you are so correct, and “around the world” is right. Now, tell me about Australia. Are are are you noticing the same sorts of interests and things down there?
+Oh, you are so correct, and “around the world” is right. Now, tell me about Australia. Are you noticing the same sorts of interests and things down there?
 
 [03:17:40] Caller 26 (Mark):  
 Well, yes, they're not as widespread all the time because we have a smaller media. It's the media is mostly owned by just a couple of folks there, Fairfax and News Corporation with Murdoch, but even at that, you get the bits and pieces that are going on like that, and you know they come up. And with the Nexus magazine being published out of here, that's right. That's right. The publisher is a friend of mine, and the success of just like that particular publication is amazing. Not only being accepted here, but in New Zealand and in other places around the world, and that just means to us here that more and more people are really hungering for information that's not the regular pablum that gets disseminated in the main media.

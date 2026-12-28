@@ -1395,7 +1395,7 @@ Exactly. We deal with the Native American prophets in The Source who call this t
 They call it a cleansing, right?
 
 [02:07:14] Brad Steiger:  
-And and and again, they stress it's not because we're evil, mean, and nasty creatures. This is a natural process of the Earth Mother, As the late Sun Bear said it so graphically, he says, "The Earth Mother is like a gray dog, and every once in a while, just gets too many fleas on its back, and it shakes as many off as it can." Well, there's a lot of shaking going on.
+And again, they stress it's not because we're evil, mean, and nasty creatures. This is a natural process of the Earth Mother, As the late Sun Bear said it so graphically, he says, "The Earth Mother is like a gray dog, and every once in a while, just gets too many fleas on its back, and it shakes as many off as it can." Well, there's a lot of shaking going on.
 
 [02:07:43] Art Bell:  
 A lot of shaking going on. All right. Well, here's the way this is viewed. It is viewed so differently by people of different faiths. The Catholics and the Christian community look at it in one way. Some Christians think that they'll be yanked up before all of this nastiness begins.
@@ -1770,7 +1770,7 @@ And.
 Do you ever have any gut feeling if it's good or bad? Because I never know anything.
 
 [02:29:33] Brad Steiger:  
-I think it's both. I think it's both. I'm confused. I think it it has to do with the trickster concept.
+I think it's both. I think it's both. I'm confused. I think it has to do with the trickster concept.
 
 [02:29:39] Caller 2 (Dave):  
 Right.

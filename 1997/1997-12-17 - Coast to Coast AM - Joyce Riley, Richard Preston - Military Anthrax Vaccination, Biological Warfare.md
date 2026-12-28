@@ -2098,7 +2098,7 @@ what's going on here? Why would it be people who hate the president? I mean, we'
 Yeah,
 
 [03:07:13] Art Bell:  
-you know, this is just these these are straight questions.
+you know, this is just these are straight questions.
 
 [03:07:15] Caller 23 (Rittmeister Gerhard):  
 Besides, we don't use 45s anymore. We use nine millimeters
@@ -2296,7 +2296,7 @@ Hi. Where are you?
 I'd rather not say that.
 
 [03:20:31] Art Bell:  
-Really? Are you Are are you in the Western Hemisphere?
+Really? Are you in the Western Hemisphere?
 
 [03:20:35] Caller 27:  
 Yes, I am.
@@ -2332,7 +2332,7 @@ You are.
 Yes.
 
 [03:21:08] Art Bell:  
-Are are you a Satanist in the tradition of Harlot? Did you? Ah,
+Are you a Satanist in the tradition of Harlot? Did you? Ah,
 
 [03:21:11] Caller 27:  
 no. People like that are very much in the minor minority. I can't really say much with about her without knowing her.

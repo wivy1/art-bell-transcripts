@@ -617,7 +617,7 @@ It is jospeverde. J-O-S-P as in Paul. E as in Edward. Same word V as in Victor. 
 Okay, I missed the first part. You're gonna have to do it again slowly.
 
 [01:09:29] J. Timothy Green:  
-Just it's it's one word. jospeverde. J-O-S-P-E. P as in Paul. E as in Edward. V as in Victor. E as in Edward. R, Richard. D, David. E, Edward.
+Just it's one word. jospeverde. J-O-S-P-E. P as in Paul. E as in Edward. V as in Victor. E as in Edward. R, Richard. D, David. E, Edward.
 
 [01:09:47] Art Bell:  
 At aol.com. Okay, that's J-O-S-P as in Paul. E-V as in Victor. E-R-D-E at aol.com.
@@ -2621,7 +2621,7 @@ Yeah, yeah, very interesting indeed. In fact, I'm going to be very interested in
 That's a familiar name.
 
 [03:27:23] Caller 20 (Steve):  
-He wrote several books. I think what was one of them, "The Lucidity Dreaming," and what was *Exploring the World of Lucid Dreaming*. And he's the founder of something called the the Lucidity Institute, and they've got newsletters and they do all kinds of scientific research and whatnot. Anyway, if I can get a number or something to you, I heard your message there before about trying to get up guests on and whatnot. I'll try to fax that off to you a contact number or something.
+He wrote several books. I think what was one of them, "The Lucidity Dreaming," and what was *Exploring the World of Lucid Dreaming*. And he's the founder of something called the Lucidity Institute, and they've got newsletters and they do all kinds of scientific research and whatnot. Anyway, if I can get a number or something to you, I heard your message there before about trying to get up guests on and whatnot. I'll try to fax that off to you a contact number or something.
 
 [03:27:52] Art Bell:  
 By all means, and any work you can do to get a number for me would be a really big help.
@@ -2672,7 +2672,7 @@ Oh, Montreal.
 Very early here, almost 6 a.m.
 
 [03:30:21] Art Bell:  
-Uh-huh. Not not as not not as early or late as in Nova Scotia, though.
+Uh-huh. Not as early or late as in Nova Scotia, though.
 
 [03:30:27] Caller 21 (Andrew):  
 This is true, but still late, nonetheless.
@@ -2840,7 +2840,7 @@ You know, you know. Actually, they said, “We are discontinuing flights to Hawa
 That's very terrible.
 
 [03:34:47] Art Bell:  
-And and I said, “Hey, wait a minute! I booked this flight three months ago.” “I'm sorry, sir. We've—we're not flying to Hawaii anymore.” Great. So it got put off.
+And I said, “Hey, wait a minute! I booked this flight three months ago.” “I'm sorry, sir. We've—we're not flying to Hawaii anymore.” Great. So it got put off.
 
 [03:35:00] Caller 22 (Paul):  
 Oh man, I'm thinking it'd be great for you to come down during Ghost to Ghost time and do your show in Hawaii.

@@ -2119,7 +2119,7 @@ Don't let your kids grow up to be like Willie."
 Yeah, there you go.
 
 [01:42:26] Art Bell:  
-You you think that you think that you've been around long enough so that you were in the old West one day, Willie? It seems like you were there.
+You think that you've been around long enough so that you were in the old West one day, Willie? It seems like you were there.
 
 [01:42:43] Willie Nelson:  
 Oh, I I probably I probably was, because I you know I really still think that way a lot.

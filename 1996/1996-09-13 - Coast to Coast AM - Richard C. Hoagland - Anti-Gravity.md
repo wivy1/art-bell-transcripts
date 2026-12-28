@@ -1118,7 +1118,7 @@ You probably are correct.
 I was wondering if he has any indication of what forces are underneath the disc, and how it relates to the last time Richard was on the show he had the experiment where he grew grass over the top.
 
 [02:34:53] Richard C. Hoagland:  
-Let me read you from Dr. Podkletnov's original paper: "At certain speeds of rotation and at certain frequencies of the field in the rotating magnets, the weight of the sample stabilized and decreased by.3%. The readings in the stable regions were recorded several times with good reproducibility. The levitating superconducting disc was found to rise up to 7mm above the magnet when its rotation momentum increased. Test measurements without the superconducting shielding disc but with all operating solenoids connected to the power supply, had no direct effect on the weight of the sample. So the disc itself gets lighter boys and girls."
+Let me read you from Dr. Podkletnov's original paper: "At certain speeds of rotation and at certain frequencies of the field in the rotating magnets, the weight of the sample stabilized and decreased by .3%. The readings in the stable regions were recorded several times with good reproducibility. The levitating superconducting disc was found to rise up to 7mm above the magnet when its rotation momentum increased. Test measurements without the superconducting shielding disc but with all operating solenoids connected to the power supply, had no direct effect on the weight of the sample. So the disc itself gets lighter boys and girls."
 
 [02:35:34] Art Bell:  
 What about that area directly below the operational area? Would there be an effect there?

@@ -988,7 +988,7 @@ Yeah, I because if you in that state, you're capable of getting information that
 All right. Are all of OBEs in the here and now? In other words, every time you do an OBE, are you traveling to a place in the here and now, or have you found that you have traveled into the past and or into the future in some OBEs?
 
 [01:08:16] Albert Taylor:  
-First of all, there is no time in that in the out-of-body experience. You could feel like you had a three-hour experience and come back and look at the clock and find that you've only been gone for fifteen twenty minutes. There's no time. It's irrelevant. But yes, access to the past and the future is something definitely possible. I've experimented so many ways, trying new things. That's one of the things I did do. But I've also that's probably one of the only and few warnings that I give to people is I warn them against traveling in the future because it is a very real experience. And any data that you gain from the future,
+First of all, there is no time in that in the out-of-body experience. You could feel like you had a three-hour experience and come back and look at the clock and find that you've only been gone for fifteen, twenty minutes. There's no time. It's irrelevant. But yes, access to the past and the future is something definitely possible. I've experimented so many ways, trying new things. That's one of the things I did do. But I've also that's probably one of the only and few warnings that I give to people is I warn them against traveling in the future because it is a very real experience. And any data that you gain from the future,
 
 [01:08:54] Art Bell:  
 Yes.

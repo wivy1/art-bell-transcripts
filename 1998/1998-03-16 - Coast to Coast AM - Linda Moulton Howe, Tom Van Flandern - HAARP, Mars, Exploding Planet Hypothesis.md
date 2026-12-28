@@ -2340,7 +2340,7 @@ Than the Big Bang theory does.
 True. You had a guest on once that talked. I believe it was Michio Kaku, who talked about different little pockets of creation that were spread out all over, and maybe taking the theory of like a glass is empty or it's a container that was made that had theoretically nothing in it, and two parts met at that in that vessel of creation of that universal vessel that we call universe, and those two created. And it's interesting to make water. You get those two gases in a container, and use fire to make the water. And to separate the water, you use electricity in the water to separate it back into gases.
 
 [03:15:45] Art Bell:  
-Well, as he observed, no matter what you do with it, it it it remains.
+Well, as he observed, no matter what you do with it, it remains.
 
 [03:15:54] Caller 16:  
 That is true.

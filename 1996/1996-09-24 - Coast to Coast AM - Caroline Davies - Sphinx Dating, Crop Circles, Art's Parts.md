@@ -2330,7 +2330,7 @@ I've also wondered. There have obviously been excavations around the structure. 
 Yes.
 
 [02:19:31] Caller 29:  
-Concerning the, the dating as well?
+Concerning the dating as well?
 
 [02:19:34] Art Bell:  
 Well, not so much. All right, sir. Not so much the dating, but the items within the secret chambers lying below the Sphinx. What do you think may lie below the Sphinx, Caroline?

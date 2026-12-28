@@ -968,7 +968,7 @@ Well, it's kind of not particularly to Phoenix, but to Richard. First of all, Ri
 No, it's four one nine five.
 
 [02:05:28] Frances Emma Barwood:  
-Okay, but it says eight one eight nine five two four one three five.
+Okay, but it says 818-952-4135.
 
 [02:05:31] Art Bell:  
 That was an old number, I think, which they changed.

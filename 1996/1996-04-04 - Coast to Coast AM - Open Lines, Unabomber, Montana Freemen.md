@@ -692,7 +692,7 @@ And I didn't have like two forms of ID and a social security card and so on and 
 Well, then you're not a person.
 
 [01:01:08] Caller 10 (John):  
-Yeah. But that upset me today, and I just finally find it very unfriendly. Just kind of like the the Mexicans or the aliens. No, not the immigrants. The I guess they were illegal immigrants. I don't. We don't even know that for sure. Who was all illegal? Who was legal? The people in the car in Riverside,
+Yeah. But that upset me today, and I just finally find it very unfriendly. Just kind of like the Mexicans or the aliens. No, not the immigrants. The I guess they were illegal immigrants. I don't. We don't even know that for sure. Who was all illegal? Who was legal? The people in the car in Riverside,
 
 [01:01:30] Art Bell:  
 Pickup truck, yes.
@@ -725,7 +725,7 @@ Well, you'd mentioned earlier something about the brother of the Unabomber or po
 Alleged Unabomber, yes. The signs are very powerful that he may be the one, and I believe his brother is the one who found the information and ultimately talked to the FBI.
 
 [01:07:44] Caller 11 (Craig):  
-Well, I have an interesting story in my life. Years about I don't know, fifteen twenty years ago. I had a girlfriend who eventually ended up being murdered.
+Well, I have an interesting story in my life. Years about I don't know, fifteen, twenty years ago. I had a girlfriend who eventually ended up being murdered.
 
 [01:07:59] Art Bell:  
 Oh boy!

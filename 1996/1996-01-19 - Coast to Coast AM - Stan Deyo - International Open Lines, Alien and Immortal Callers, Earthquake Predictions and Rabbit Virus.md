@@ -1205,7 +1205,7 @@ Okay, the reason I'm calling you, I'm captain of a seismic survey vessel. We've 
 Oh.
 
 [01:19:16] Caller 10 (John):  
-For the the Trinidad Oil Monopoly is called Petrotrin.
+For the Trinidad Oil Monopoly is called Petrotrin.
 
 [01:19:23] Art Bell:  
 Yes, sir.

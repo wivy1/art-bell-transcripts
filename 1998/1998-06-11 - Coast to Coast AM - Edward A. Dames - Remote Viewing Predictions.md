@@ -932,7 +932,7 @@ Okay. East of the Rockies you're on the air with Major Ed Dames. Hi.
 Hi, Art. Hi, Ed. I was just calling from Lincoln, Nebraska, 1110 KFAB out of Omaha. You had a caller, earlier saying he saw a UFO over Iowa and I was just calling to confirm that. I saw that same UFO and it streaked across the sky over Lincoln, Nebraska.
 
 [03:26:33] Art Bell:  
-Alright, well, let me then turn the whole UFO questions over to Ed. Ed, it's got to be something that you've looked at closely. UFO reports everywhere. I know Project Starman lies ahead. What do you have to say about these things in our skies, traversing the atmosphere, sometimes 25 or 30,000 miles per hour?
+Alright, well, let me then turn the whole UFO questions over to Ed. Ed, it's got to be something that you've looked at closely. UFO reports everywhere. I know Project Starman lies ahead. What do you have to say about these things in our skies, traversing the atmosphere, sometimes 25 or 30 thousand miles per hour?
 
 [03:27:11] Edward A. Dames:  
 Well, we talked about Aurora, before. You know, we have our nation's Sunday punch. These are devices, man-made devices, very exotic technologies, that we have built, in order to make sure that we can preempt, if possible, not to make sure but to be able to preempt a nuclear strike by a foreign nation. So, that's why we have some of those things that travel like a bat out of h**l.
@@ -1355,7 +1355,7 @@ Yes, actually I do have some insight into that. It turns out that this idea of '
 Oh, I believe that, Ed.
 
 [04:16:57] Edward A. Dames:  
-Well, I didn't. I was absolutely dumbfounded, Art. I thought, "Well, what is going on here?" These two souls were entertwined, actually entertwined. It took me completely by surprise, completely by surprise. I thought that souls were supposed to be separate.
+Well, I didn't. I was absolutely dumbfounded, Art. I thought, "Well, what is going on here?" These two souls were intertwined, actually intertwined. It took me completely by surprise, completely by surprise. I thought that souls were supposed to be separate.
 
 [04:17:31] Art Bell:  
 No, that's something I've just know. That's one of the few things I'm sure of. Believe me I'm not sure of very much in this world but that I know.

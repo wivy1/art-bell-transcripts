@@ -2231,7 +2231,7 @@ What's going on?
 Well, I don't want to give it all away. I'll leave it up there long enough for you to go and take a look. But it would certainly underscore everything that you've written.
 
 [02:42:46] Caller 15 (Michael Hemmingson):  
-Okay. So so you're dressed in a black suit with dark glasses, right?
+Okay. So you're dressed in a black suit with dark glasses, right?
 
 [02:42:50] Art Bell:  
 Oh, it's more than that, Michael. I wear black a lot. My audience will tell you that. But I mean, this is far more serious, far more serious than that. Nevertheless, Michael, you've ruined my life.
@@ -2363,7 +2363,7 @@ Yeah, there's the guy who wrote it. Anyway, in some markets, we'll be back with 
 Ah, now you see what I go through. Now that you've heard Michael, I wanted you to hear him. The only part that really, really threw me was he listens to my show and has sex. I think it may be related to the abduction thing. Think about it a little bit. Tied down, right?
 
 [02:49:21] Art Bell:  
-Probes, long needles, punishment. I've got this on majestic twelve, and I'm I've got quite a few faxes like it. The earlier caller that we talked to, rather extensively about majestic twelve. "Hi, Art. Stanton Friedman is probably the leading expert on the MJ12 documents. You ought to contact him about your MJ12 caller and see what he says. As I understand it, Stanton was the person to whom the alleged MJ12 documents were first sent from an an anonymous source. If your caller is legit, this is a very big breakthrough in the history of ufology, since the original source of those documents has never been known." Well, I dubbed him Deep Doodoo, and that's how he's going to have to come at me if he wants to tell me more. That's what I'm calling him, Deep Doodoo, and that's what he's going to be in if he's known. So I, as you can tell, I protect my sources, and I will protect him if he wants to come on and be a guest and tell the entire story. He sounded scared to me, and that may have you know it may have been just getting on the radio that scared him, or it could have been the fact that he was telling the absolute truth. It's hard to know. Be a good subject for David Oates, eh? East of the Rockies, you're on the air. Hello.
+Probes, long needles, punishment. I've got this on majestic twelve, and I'm I've got quite a few faxes like it. The earlier caller that we talked to, rather extensively about majestic twelve. "Hi, Art. Stanton Friedman is probably the leading expert on the MJ12 documents. You ought to contact him about your MJ12 caller and see what he says. As I understand it, Stanton was the person to whom the alleged MJ12 documents were first sent from an anonymous source. If your caller is legit, this is a very big breakthrough in the history of ufology, since the original source of those documents has never been known." Well, I dubbed him Deep Doodoo, and that's how he's going to have to come at me if he wants to tell me more. That's what I'm calling him, Deep Doodoo, and that's what he's going to be in if he's known. So I, as you can tell, I protect my sources, and I will protect him if he wants to come on and be a guest and tell the entire story. He sounded scared to me, and that may have you know it may have been just getting on the radio that scared him, or it could have been the fact that he was telling the absolute truth. It's hard to know. Be a good subject for David Oates, eh? East of the Rockies, you're on the air. Hello.
 
 [02:50:55] Caller 16 (Bill):  
 Yes, Bill from Park Forest, Illinois.
@@ -2975,7 +2975,7 @@ Oh, really?
 Yeah.
 
 [03:10:53] Caller 21:  
-Well, I listen to that's I don't listen to music. I'm here at work right now. I usually get to work about five thirty. So I listen to talk radio from the time I get into the time I leave. I listen to you and some of the other nationally syndicated broadcasters because we got all the big ones here in Flint. So and our our WFNT is our affiliate here.
+Well, I listen to that's I don't listen to music. I'm here at work right now. I usually get to work about five thirty. So I listen to talk radio from the time I get into the time I leave. I listen to you and some of the other nationally syndicated broadcasters because we got all the big ones here in Flint. So and our WFNT is our affiliate here.
 
 [03:11:10] Art Bell:  
 In Flint, right.
@@ -3071,7 +3071,7 @@ Something like that.
 If you could have a tether from the moon to Earth, think about the applications. It would be handy, no question about it. Boy,
 
 [03:14:19] Caller 22 (Chris):  
-One of the things he also says is just how how the moon is a bad idea as as a landing spot, and how Mars. One of the really important things is that they can create oxygen simply on Mars, and in fact, his team, with a very small budget, created a machine that can do it. They can send this first. Create enough air for them to breathe. Land on Mars. stay there on the surface, which is a big deal because the original plan was to stay in space, and they're on the surface for the whole time. And this way, they can do all kinds of research, and they get the benefits of Mars' of Mars gravity.
+One of the things he also says is just how the moon is a bad idea as a landing spot, and how Mars. One of the really important things is that they can create oxygen simply on Mars, and in fact, his team, with a very small budget, created a machine that can do it. They can send this first. Create enough air for them to breathe. Land on Mars. stay there on the surface, which is a big deal because the original plan was to stay in space, and they're on the surface for the whole time. And this way, they can do all kinds of research, and they get the benefits of Mars' of Mars gravity.
 
 [03:14:54] Art Bell:  
 You don't remember how much all this would cost?
@@ -3257,7 +3257,7 @@ Okay. Okay.
 This is such a problem.
 
 [03:20:06] Caller 24:  
-All right, I actually got a lock of the Bigfoot's hair. I had it analyzed, and when when the results came back,
+All right, I actually got a lock of the Bigfoot's hair. I had it analyzed, and when the results came back,
 
 [03:20:13] Art Bell:  
 you have Bigfoot hair.

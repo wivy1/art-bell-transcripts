@@ -79,7 +79,7 @@ All right. So here is a man from Florida. This is current, conscious encounter.
 Yes,
 
 [00:12:16] Unknown Speaker 2 (recording):  
-75%, 70% of of the encounters that I had, that what I saw, were, that what I was allowed to see, were primarily the the little what I call drones or worker type. They're about three, three and a half feet tall, and they pretty much fit the description of generally what you'll see on television shows or or magazines, which is the the sort of big teardrop eyes, the pointed faces. I call them drones. I call them workers.
+75%, 70% of of the encounters that I had, that what I saw, were, that what I was allowed to see, were primarily the little what I call drones or worker type. They're about three, three and a half feet tall, and they pretty much fit the description of generally what you'll see on television shows or magazines, which is the sort of big teardrop eyes, the pointed faces. I call them drones. I call them workers.
 
 The aliens that I'm familiar with that seem to manage them or run them are in essence about the same size, atrophied looking, skinny looking, body wise. They almost look like someone, and I was told that I shouldn't say this, but I can't help it because this is what they look like to me. They look like an individual who's be in the latter stages of that terrible disease A. They just look that sickly, but yet I know they're not sick. I know they're strong, but they just affect their appearance when you look at them. Like, oh, this guy's in the latter stages of terrible malnutrition or A's or something like that.
 
@@ -668,7 +668,7 @@ How would you sum up the Area 51 Viewer's Guide? Kind of the way I did, as thoug
 [00:58:07] Glenn Campbell:  
 It is it is basically a base of information. This is recording basically the first year of my stay in Rachel. Basically, I collected geographical information. I collected references, all the printed references that I could find to the area, and those all went into the book.
 
-It's a bit paradoxical, in fact, because I'm not saying that you're going to find UFOs there. I say this is an interesting place to visit just for its own sake. It's an interesting desert locale and for historical reasons. But the the Viewer's Guide is a little bit more than that. It is a base of information that that may get you started in your own research into Area 51.
+It's a bit paradoxical, in fact, because I'm not saying that you're going to find UFOs there. I say this is an interesting place to visit just for its own sake. It's an interesting desert locale and for historical reasons. But the Viewer's Guide is a little bit more than that. It is a base of information that that may get you started in your own research into Area 51.
 
 [00:58:46] Art Bell:  
 That's good. All right, I'm going to ask you a question that you really don't have to answer, but I am curious, and then we'll get on to this other question. You've had all these people knock on your door during the time that you were up there a lot and in contact with you. What percentage of the people that you've connected with would you consider to be missing a couple of cards from the deck?

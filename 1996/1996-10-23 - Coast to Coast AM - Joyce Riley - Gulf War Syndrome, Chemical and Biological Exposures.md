@@ -1499,7 +1499,7 @@ Gulf War, 3506 Highway 6 South, number 117, Sugar Land, Texas, 77478-4401.
 And the voicemail, which is presently full, and it's going to be completely out of hand tomorrow, Joyce. So you better get somebody on it. We will give out the voicemail number.
 
 [01:54:11] Joyce Riley:  
-Okay, and let me give out a one eight hundred number if you want to order the video with a one eight hundred number two zero one seven eight nine two. That's 1-800-201-7892 to get the video or the document package. The document package is about 100 pages, and we ask for a $10 donation, and that's the document that I have been telling you about. The support, the information that I'm giving you. Okay,
+Okay, and let me give out a one eight hundred number if you want to order the video with a one eight hundred number 201-7892. That's 1-800-201-7892 to get the video or the document package. The document package is about 100 pages, and we ask for a $10 donation, and that's the document that I have been telling you about. The support, the information that I'm giving you. Okay,
 
 [01:54:34] Art Bell:  
 And you've got all the things you've been talking about this morning, the bill numbers, and do you also include evidence like the lot numbers of that stuff that went to Saddam?

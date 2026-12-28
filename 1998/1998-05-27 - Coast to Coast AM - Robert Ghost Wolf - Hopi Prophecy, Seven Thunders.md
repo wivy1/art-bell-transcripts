@@ -1838,7 +1838,7 @@ And it kind of struck a nerve because he mentioned the Texas and Louisiana borde
 That's right.
 
 [02:36:32] Caller 8:  
-I was going to ask if he felt that where we are actually right now in Louisiana, which is in between Baton Rouge and New Orleans, if if whatever's going to happen there, the type of volcanoes and eruptions that are going to happen there, the magnitude and how that would affect the state of Louisiana, even at the distance we are.
+I was going to ask if he felt that where we are actually right now in Louisiana, which is in between Baton Rouge and New Orleans, if whatever's going to happen there, the type of volcanoes and eruptions that are going to happen there, the magnitude and how that would affect the state of Louisiana, even at the distance we are.
 
 [02:36:52] Art Bell:  
 All right, Robert.

@@ -1184,7 +1184,7 @@ Crap, if you. It's Trash, Art, no doubt.
 All right. Well, all right. Well, don't say nobody does it. Listen, I live near Las Vegas. Things like this do happen. West of the Rockies, you're on the air. What do you think of Rogers' incredible rags to riches story?
 
 [00:55:26] Caller 27:  
-Well, I'd have to agree with the last caller. I think that's a bunch of trash. The, the thing that got me was I thought he said at first that the progressive jackpot was seven thousand, and then when he later continued with a
+Well, I'd have to agree with the last caller. I think that's a bunch of trash. The thing that got me was I thought he said at first that the progressive jackpot was seven thousand, and then when he later continued with a
 
 [00:55:38] Art Bell:  
 No, no, no, he said I believe he said $72,000. Isn't that right, Roger?
@@ -1460,7 +1460,7 @@ Yeah.
 All right.
 
 [01:05:04] Caller 37 (Lance):  
-I'll tell you in a minute because I saw this, and telepathically, one guy said to the second guy, "Do you think he saw us?" The second one said, "No, I don't think so." The first one said, "Good, it saved his life." Now you understand. I did. I couldn't hear him doing seventy miles an hour, but I heard him say it. Believe me. Well, I went back home. I was living in a on the mainland. Next morning, I got- went and bought a newspaper trying to find out what had happened. The names were kind of sketchy. One of them was named Doctor Valentine. One was named Doctor Jessup. I think, and an article said that Doctor Jessup was taking a manuscript that involved the Philadelphia Project out to out Rickenbacker Causeway to Key Biscayne Island to give him the book, but he never made it. So, and but these two guys were the the last two living doctors that had been involved in in for four days. I walked around in 1959, and it was the scariest. One of the scariest.
+I'll tell you in a minute because I saw this, and telepathically, one guy said to the second guy, "Do you think he saw us?" The second one said, "No, I don't think so." The first one said, "Good, it saved his life." Now you understand. I did. I couldn't hear him doing seventy miles an hour, but I heard him say it. Believe me. Well, I went back home. I was living in a on the mainland. Next morning, I got- went and bought a newspaper trying to find out what had happened. The names were kind of sketchy. One of them was named Doctor Valentine. One was named Doctor Jessup. I think, and an article said that Doctor Jessup was taking a manuscript that involved the Philadelphia Project out to out Rickenbacker Causeway to Key Biscayne Island to give him the book, but he never made it. So, and but these two guys were the last two living doctors that had been involved in in for four days. I walked around in 1959, and it was the scariest. One of the scariest.
 
 [01:06:03] Art Bell:  
 And what was the real date?
@@ -1699,7 +1699,7 @@ Okay. Ah, this particular mosquito attack was a kind of a prominent thing becaus
 I'm not sure how all this relates Pete Levitron mosquitoes
 
 [01:15:28] Caller 43 (Pete):  
-Well the the thing is is that I believe or I feel that somehow or the other my mind's conditioning and trying to make the Levitron work made my mind work like a mental broadcasting system to my son's mind
+Well the thing is is that I believe or I feel that somehow or the other my mind's conditioning and trying to make the Levitron work made my mind work like a mental broadcasting system to my son's mind
 
 [01:15:44] Art Bell:  
 All right I've got you Pete I appreciate the story but again it's not panel worthy there's just no way. I mean, that's a very subjective kind of thing. How is the panel to judge whether such thing is so? On our Truth or Trash line, you're on the air. Hello.
@@ -3232,7 +3232,7 @@ Oh, it's truth. It's truth. What's your phone number for calling in a story?
 Seven- seven o two seven
 
 [02:15:09] Art Bell:  
-Seven two seven one two two two.
+727-1222.
 
 [02:15:11] Caller 86:  
 Okay.
@@ -4965,7 +4965,7 @@ Okay, in answer to that guy's ID four question.
 I can't hear you.
 
 [03:15:22] Caller 228:  
-Okay, in answer to that guy's ID four question, the the recreational vehicle knew to go to Area 51 because of Will Smith's character.
+Okay, in answer to that guy's ID four question, the recreational vehicle knew to go to Area 51 because of Will Smith's character.
 
 [03:15:31] Art Bell:  
 All right. Wildcard line, you're on the air.

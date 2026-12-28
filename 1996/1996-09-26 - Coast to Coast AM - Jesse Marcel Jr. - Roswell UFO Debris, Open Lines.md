@@ -95,7 +95,7 @@ Yeah, things of this nature.
 Did you happen to look at the side of that and notice whether it was finely layered material or it was solid?
 
 [00:07:18] Jesse Marcel Jr.:  
-The the plastic.
+The plastic.
 
 [00:07:20] Art Bell:  
 Yes, sir.
@@ -2475,7 +2475,7 @@ Uh-huh.
 So that could be.
 
 [02:06:59] Caller 22 (Paul):  
-And yeah, and the the guest that you had on seems to. Well, every time that I had the episodes, there's always been a demon or something dark that was poking at me or trying to get at me. So I was very skeptical about some of the explanation that he gave.
+And yeah, and the guest that you had on seems to. Well, every time that I had the episodes, there's always been a demon or something dark that was poking at me or trying to get at me. So I was very skeptical about some of the explanation that he gave.
 
 [02:07:21] Art Bell:  
 Well, an awful lot of people, sir, came on and verified exactly what it was that he said. If you listen carefully, an awful lot of people came on and verified, and I've had I don't know a million faxes and emails, people that have experienced it, people who said thank you. You know, I thought I was the only one, that kind of thing. First-time caller line, you're on the air. Hello, hello. Turn your radio off.

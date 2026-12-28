@@ -62,7 +62,7 @@ It's off.
 That's good. What's on your mind?
 
 [00:24:31] Caller 1 (Mark):  
-I'd like to bring up the the Clinton.
+I'd like to bring up the Clinton.
 
 [00:24:36] Art Bell:  
 Bring up the Clinton?
@@ -223,7 +223,7 @@ No, I think you're right, sir. I think you're right.
 I think the American people realize too that the Republicans are just a bunch of pathetic, desperate people who who they they secure the house. Now they're desperate, so desperate they'll do anything to get the president.
 
 [00:29:40] Art Bell:  
-I think if you were to ask the American people and poll them, they would say that the the Democrats are every bit as pathetic and worthless and corrupt as the Republicans. Now, what do you think about that?
+I think if you were to ask the American people and poll them, they would say that the Democrats are every bit as pathetic and worthless and corrupt as the Republicans. Now, what do you think about that?
 
 [00:29:58] Caller 3 (American Observer):  
 I think-
@@ -2484,7 +2484,7 @@ It went after it with a 12-gauge shot- double-barrel shotgun.
 That would explode one, all right.
 
 [02:37:27] Caller 37 (Mark):  
-Well, this just according to this, the first barrel missed, but the second one hit the the chupacabra, and it blew up into a foul smelling, like mist or red gas or something.
+Well, this just according to this, the first barrel missed, but the second one hit the chupacabra, and it blew up into a foul smelling, like mist or red gas or something.
 
 [02:37:39] Art Bell:  
 Ooh, sounds like a sounds like something evil.
@@ -2523,7 +2523,7 @@ Yes.
 I practice traditional Oriental medicine in Eugene, and your comments of the another night that discussed, well, the fraudulent nature of alternative medicine.
 
 [02:38:46] Art Bell:  
-No, now that's unfair. Well, I said the the nature of alternative medicine, unregulated basically as it is, invites fraud within it, and it does.
+No, now that's unfair. Well, I said the nature of alternative medicine, unregulated basically as it is, invites fraud within it, and it does.
 
 [02:38:59] Caller 38 (Terrence):  
 It's my experience that it produces some improvement for some conditions for some finite period of time, but rarely actually really cures the condition. What we're trying to do in Eugene is establish a research project to compare naturopathy, homeopathic, Ayurvedic, allopathic, regular, straight, mainstream medicine compared to a few things that actually work each time, compared with diseases like Alzheimer's and autism, asthma, et cetera.
@@ -2592,7 +2592,7 @@ Well, I have a guilty conscience because I have done the same thing where I've g
 Yep.
 
 [02:41:35] Caller 39 (Bryant):  
-Gave the lady a twenty, and I've got 12.50 in gas. She gave me back $10. Too much.
+Gave the lady a twenty, and I've got $12.50 in gas. She gave me back $10. Too much.
 
 [02:41:42] Art Bell:  
 Really.

@@ -191,7 +191,7 @@ Yeah. Basically, I have most of my coworkers here have had to have been evacuate
 Yep, that's what I've been hearing. That it really is catastrophic. The nation right now is getting reports, but I don't think they exactly understand how dramatic and serious this really is.
 
 [00:27:18] Caller 2:  
-Well, it's difficult, you know, for them to see because they're not right in front. I had to take a I took a friend home yesterday, and I was probably ten fifteen minutes away from one of the main areas that were on fire. Old Waterman Canyon. That's one of the fires over here. It's basically off of the 18 freeway.
+Well, it's difficult, you know, for them to see because they're not right in front. I had to take a I took a friend home yesterday, and I was probably ten, fifteen minutes away from one of the main areas that were on fire. Old Waterman Canyon. That's one of the fires over here. It's basically off of the 18 freeway.
 
 [00:27:38] Art Bell:  
 Yes.

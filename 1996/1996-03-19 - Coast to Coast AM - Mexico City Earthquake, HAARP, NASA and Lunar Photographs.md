@@ -2324,7 +2324,7 @@ Right.
 Richard C. Hoagland says no, we're ready. I say no, we're not, and I do that from having talked to a lot of people like that man, and I just know I'm right.
 
 [02:14:34] Caller 36 (Scott):  
-Right. Well, I believe that too. I know a lot of people in my circles would be very confounded, and they would dismiss it as a hoax because of like you said, the the world, the paradigm shift that would take place, like when going from a flat world to a round world, or from the Earth being the center of the universe to it revolving around a sun.
+Right. Well, I believe that too. I know a lot of people in my circles would be very confounded, and they would dismiss it as a hoax because of like you said, the world, the paradigm shift that would take place, like when going from a flat world to a round world, or from the Earth being the center of the universe to it revolving around a sun.
 
 [02:14:53] Art Bell:  
 To us being more like a just one one grain of sand on the beach.

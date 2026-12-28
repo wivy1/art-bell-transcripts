@@ -1685,7 +1685,7 @@ Well, I don't want to call it that.
 I understand.
 
 [02:56:27] Caller 12 (Amadeus):  
-Okay. Okay. Because there's so many false and fraudulent people that call things channeling, but I received information that I didn't understand, and took me 10 years to understand the information that I had spread out because I remembered everything that I had that I had spoken about. Yes, and the woman whose name was Estelle Prince had recorded it as well. Now the Mitchell-Hedges Crystal Skull is the greatest archaeological find in the history of humanity. It is not made by humans or extraterrestrial. It is divinely given. It is natural quartz crystal. You're familiar with it.
+Okay. Okay. Because there's so many false and fraudulent people that call things channeling, but I received information that I didn't understand, and took me 10 years to understand the information that I had spread out because I remembered everything that I had spoken about. Yes, and the woman whose name was Estelle Prince had recorded it as well. Now the Mitchell-Hedges Crystal Skull is the greatest archaeological find in the history of humanity. It is not made by humans or extraterrestrial. It is divinely given. It is natural quartz crystal. You're familiar with it.
 
 [02:57:05] Art Bell:  
 I've heard of it. Yes.

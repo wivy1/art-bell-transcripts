@@ -1267,7 +1267,7 @@ June eighth.
 I was seduced by a female, and ever since then, I have had to survive off of feeding off of other people.
 
 [01:33:29] Art Bell:  
-All right. Without giving me the the no doubt titillating details of the seduction, would it be fair to say that she traded herself to you for your soul?
+All right. Without giving me the no doubt titillating details of the seduction, would it be fair to say that she traded herself to you for your soul?
 
 [01:33:46] Caller 16:  
 Yeah, that would be a fair estimate.

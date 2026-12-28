@@ -56,7 +56,7 @@ Well, yes, I had a very definite message in that book. The message, however, is 
 Oh, there's no question about it. Oklahoma City was proof of that, and
 
 [00:10:57] William Pierce:  
-Well, not not just Oklahoma City. The the World Trade Center bombing, the series of bombings by the Unabomber.
+Well, not not just Oklahoma City. The World Trade Center bombing, the series of bombings by the Unabomber.
 
 [00:11:04] Art Bell:  
 Yes,
@@ -152,7 +152,7 @@ Well, depends upon defensible from whom. It's a nice location. It's beautiful an
 All right. I mentioned Louis Farrakhan. I've seen him in some good interviews, in which he has suggested that, in fact, in America, the blacks, the whites, should physically, actually, go their separate ways. In his case, he would like he has suggested, some strip of appropriate land to where America's blacks might go.
 
 [00:19:36] William Pierce:  
-Yes, you know, it's a coincidence that you mention him because in prior to the the 60 Minutes interview, I asked a friend in New York to send me a video of any Wallace interview so that I could familiarize myself with his style. And my friend sent me a video of interview that Wallace had done a couple of months earlier with Louis Farrakhan. And so I viewed that interview the day before my own interview with Wallace.
+Yes, you know, it's a coincidence that you mention him because in prior to the 60 Minutes interview, I asked a friend in New York to send me a video of any Wallace interview so that I could familiarize myself with his style. And my friend sent me a video of interview that Wallace had done a couple of months earlier with Louis Farrakhan. And so I viewed that interview the day before my own interview with Wallace.
 
 [00:20:09] Art Bell:  
 Yes,
@@ -164,7 +164,7 @@ I thought Farrakhan did an admirable job of presenting himself in a way that wou
 Interesting, no doubt agreement with regard to the Jews.
 
 [00:20:38] William Pierce:  
-Well, I cannot say what Mr. Farrakhan's views are in detail. I know that he resents very much the much of the the Jewish effort to tell him what is good for his people. He believes that that is something that should be left up to the black people, and that they don't need Jewish guidance in that regard.
+Well, I cannot say what Mr. Farrakhan's views are in detail. I know that he resents very much the much of the Jewish effort to tell him what is good for his people. He believes that that is something that should be left up to the black people, and that they don't need Jewish guidance in that regard.
 
 [00:21:05] Art Bell:  
 Let's jump forward a little bit. Your book was ostensibly a novel about an imaginary foot soldier caught up in a race war in, coincidentally, the 1990s. Is that roughly correct?
@@ -399,13 +399,13 @@ So it
 Came slowly, but at some point you must have begun to see the fact that there was a connection, or that people would perceive there was a connection. One of the two.
 
 [00:44:42] William Pierce:  
-No, not not really. You know, it was quite a while later before there were reports that what's his name, McVeigh, had read the the Turner diaries that he had talked about to some of his army buddies. You know, I've watched the news reports of the World Trade Center bombing too, and it came out, I think, a little bit more clearly and a little earlier in that bombing that it was a truck bomb that was used in the World Trade Center bombing. Now, people don't ask me, say, "Well, don't you feel responsible for the World Trade Center bombing?" I mean, after all, it was a bomb similar to the one you described in the in the Turner diaries. And I say nonsense. It's clear again that the motivation for that bombing was not something that these folks who blew up the World Trade Center had read in a book. It was what our government has actually been doing over in the Middle East, and these folks wanted to send a message to the government: say, "Hey, we don't appreciate the fact that you're supporting Israel, and Israel is killing our people. And I think again, in the case of the Oklahoma City bombing, it was somebody who wanted to send a message to the government about something that the government had actually done, namely the massacre in Waco. wasn't an inspiration that came from reading a book, my book, or anybody else's book.
+No, not not really. You know, it was quite a while later before there were reports that what's his name, McVeigh, had read the Turner diaries that he had talked about to some of his army buddies. You know, I've watched the news reports of the World Trade Center bombing too, and it came out, I think, a little bit more clearly and a little earlier in that bombing that it was a truck bomb that was used in the World Trade Center bombing. Now, people don't ask me, say, "Well, don't you feel responsible for the World Trade Center bombing?" I mean, after all, it was a bomb similar to the one you described in the in the Turner diaries. And I say nonsense. It's clear again that the motivation for that bombing was not something that these folks who blew up the World Trade Center had read in a book. It was what our government has actually been doing over in the Middle East, and these folks wanted to send a message to the government: say, "Hey, we don't appreciate the fact that you're supporting Israel, and Israel is killing our people. And I think again, in the case of the Oklahoma City bombing, it was somebody who wanted to send a message to the government about something that the government had actually done, namely the massacre in Waco. wasn't an inspiration that came from reading a book, my book, or anybody else's book.
 
 [00:46:06] Art Bell:  
 All right, anti gun government sentiment is building along with other hatreds very rapidly in America right now. Is it your prophetic sense that we're going to see a lot more Oklahomas?
 
 [00:46:22] William Pierce:  
-Well, I don't know how things will go in detail, but in general, yes, I do believe that we will see more terrorism. I believe that the scale will increase. I believe that the number of incidents will increase. I believe, in other words, that these incidents that we have seen happening almost simultaneously on a historical scale-the World Trade Center bombing, the the Oklahoma City bombing, the the Unabomber and his mail bombs-I think that this is just the beginning.
+Well, I don't know how things will go in detail, but in general, yes, I do believe that we will see more terrorism. I believe that the scale will increase. I believe that the number of incidents will increase. I believe, in other words, that these incidents that we have seen happening almost simultaneously on a historical scale-the World Trade Center bombing, the Oklahoma City bombing, the Unabomber and his mail bombs-I think that this is just the beginning.
 
 [00:47:00] Art Bell:  
 I would imagine that you have read in total the Unabomber's manifesto.

@@ -1073,7 +1073,7 @@ I'm going to give you my network number. It's one eight hundred. Well, no, it is
 Five four one.
 
 [01:34:43] Art Bell:  
-Six six four. Eight eight. Two. nine.
+664-8829.
 
 [01:34:51] Caller 9:  
 Okay.

@@ -1097,7 +1097,7 @@ Tonight, yeah. Well, I guess it was because he was asking me more questions. It 
 Well, as you unwound the information to Stanton, what? How would you describe his reaction?
 
 [01:40:38] Linda Moulton Howe:  
-He's definitely impressed with the nature of the evolution of what we have discovered. As he said, if you truly have eliminated the the possibilities of error in the lab,
+He's definitely impressed with the nature of the evolution of what we have discovered. As he said, if you truly have eliminated the possibilities of error in the lab,
 
 [01:40:55] Art Bell:  
 And we have haven't.

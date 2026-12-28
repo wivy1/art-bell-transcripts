@@ -278,7 +278,7 @@ So.
 Why are they telling us to do this? I think Mr. Bennett from Utah, and I dearly love Utah and their survival plans, but I think they put him in charge just so he'd dole us out these little platitudes every week. But what are we supposed to do?
 
 [00:30:21] Art Bell:  
-Well, I don't know. There's, I could give you two lines. I could say, look, we're idiots if we bring this down on our own heads. In other words, if if we have a bank run and nothing particularly occurs, but a few little minor inconveniences with regard to Y2K.
+Well, I don't know. There's, I could give you two lines. I could say, look, we're idiots if we bring this down on our own heads. In other words, if we have a bank run and nothing particularly occurs, but a few little minor inconveniences with regard to Y2K.
 
 [00:30:39] Caller 4 (Gail):  
 Yeah.

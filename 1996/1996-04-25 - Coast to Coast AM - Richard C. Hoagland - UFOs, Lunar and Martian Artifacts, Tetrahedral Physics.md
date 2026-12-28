@@ -2656,7 +2656,7 @@ From the surface, yeah. I mean, it's like a fly in amber. It's not hanging.
 Okay, that's what I was confused about.
 
 [02:42:23] Richard C. Hoagland:  
-And if you look at the enhancements, particularly at the two versions that are on the website, you'll see this panel of material, this shattered material, all around it, structurally holding it in place. It is a fragment of something that was once much bigger and obviously a lot more splendiforous than the thing we're seeing now.
+And if you look at the enhancements, particularly at the two versions that are on the website, you'll see this panel of material, this shattered material, all around it, structurally holding it in place. It is a fragment of something that was once much bigger and obviously a lot more splendiferous than the thing we're seeing now.
 
 [02:42:42] Caller 8 (Paul):  
 Ah,

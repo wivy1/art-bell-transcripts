@@ -26,7 +26,7 @@ Sounds like business as usual to me.
 Well,
 
 [00:04:40] Richard C. Hoagland:  
-You know, over the last fifteen twenty years that I've been doing this, there have been times when people have pointed a finger at me and said, "Hoagland, you're a conspiracy theorist."
+You know, over the last fifteen, twenty years that I've been doing this, there have been times when people have pointed a finger at me and said, "Hoagland, you're a conspiracy theorist."
 
 [00:04:51] Art Bell:  
 Well, you are. You're a paranoid. You think they're out to get rid of you and your information and the research you and your colleagues have done.

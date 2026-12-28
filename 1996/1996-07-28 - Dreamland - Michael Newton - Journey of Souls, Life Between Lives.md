@@ -233,7 +233,7 @@ Absolutely.
 That-
 
 [00:22:07] Michael Newton:  
-I mean, the, the fact that it's not, it's not. It's- we are measured by our conduct.
+I mean, the fact that it's not, it's not. It's- we are measured by our conduct.
 
 [00:22:12] Art Bell:  
 All right, you have taken many, many people back into past lives, regressed them. So it is a fair question for you: What do you know about the nature of death? What does it feel like to die?
@@ -532,7 +532,7 @@ All right. You remember a movie called The Seventh Sign with Demi Moore?
 Yes, I don't. I don't think I saw that, but I heard about.
 
 [00:52:37] Art Bell:  
-Well, all right. the The idea was simple that the end times were upon us, and what was called the Guf, I think, is described as a Guf, was empty. There were no more souls, so things were beginning to come to an end. And it's always a subject when you talk about reincarnation. We continually increase our population.
+Well, all right. The idea was simple that the end times were upon us, and what was called the Guf, I think, is described as a Guf, was empty. There were no more souls, so things were beginning to come to an end. And it's always a subject when you talk about reincarnation. We continually increase our population.
 
 [00:52:57] Michael Newton:  
 Yeah.

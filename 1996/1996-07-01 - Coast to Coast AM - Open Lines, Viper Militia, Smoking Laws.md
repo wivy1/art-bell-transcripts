@@ -208,7 +208,7 @@ Well, it is incredible, but at the same time, you have to think about the Republ
 Could have fooled me. I thought the prosecutor was Starr.
 
 [00:33:57] Caller 3:  
-Ah, Starr. I mean, I'm talking the the Whitewater Commission as being led by Al D'Amato.
+Ah, Starr. I mean, I'm talking the Whitewater Commission as being led by Al D'Amato.
 
 [00:34:02] Art Bell:  
 Yes, that's
@@ -1832,7 +1832,7 @@ All right, this is Eric from Omaha, Nebraska.
 Omaha? Yeah, yes, sir. I
 
 [01:59:44] Caller 29 (Eric):  
-Need to make a correction. There's a lot of people in the audience are kind of, I guess, liars maybe. The the pronunciation is Kearney, Nebraska, not
+Need to make a correction. There's a lot of people in the audience are kind of, I guess, liars maybe. The pronunciation is Kearney, Nebraska, not
 
 [01:59:51] Art Bell:  
 Kearney. Kearney. Well, I had it wrong. Kearney,
@@ -2283,7 +2283,7 @@ Thank you. There you go. Took a leave of absence from the Red Cross. So I heard 
 West of the Rockies, you're on the air. Hello.
 
 [02:16:06] Caller 38:  
-Yes, I wanted to comment on the the Mesa.
+Yes, I wanted to comment on the Mesa.
 
 [02:16:10] Art Bell:  
 Are you in Mesa?

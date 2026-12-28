@@ -694,7 +694,7 @@ Uh huh. Shallow.
 Yeah, so they tend to be a little more. There tends to be a little more movement with those.
 
 [00:51:23] Art Bell:  
-So nothing that I guess shook you too badly. The question you always want to ask when you have an earthquake like this is whether it is a precursor to a larger quake or whether you then begin having aftershocks indicating that was the main event. You know, I like I like little I like little ones every so often. Kind of
+So nothing that I guess shook you too badly. The question you always want to ask when you have an earthquake like this is whether it is a precursor to a larger quake or whether you then begin having aftershocks indicating that was the main event. You know, I like little ones every so often. Kind of
 
 [00:51:43] Caller 11 (Dave):  
 Balances things out.

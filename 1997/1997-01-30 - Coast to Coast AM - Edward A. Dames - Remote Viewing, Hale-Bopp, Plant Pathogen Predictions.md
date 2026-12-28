@@ -1426,7 +1426,7 @@ It certainly is, and the information being presented is of a very grim nature. A
 All right, Major Ed Dames once again, and Major, here's a tough piece of email. "With all due respect, the future, Ed, is always in motion. Your guest may be correct, Art, with regard to his remote viewing of the future, but it is not a certain one. I'm a psychic. I've seen several different futures, and I don't know if anyone on this earth has the ability to claim a certain future." Your response?
 
 [02:04:46] Ed Dames:  
-If we're dealing with large-scale events, especially geophysical events like earthquakes, volcanoes, and weather changes, we're we're going to we're going to stand by our information based upon our empirical data, based upon last 13 years of working problems like this. In fact, it's one of the easiest things for a newly trained remote viewer to remote view is the next geophysical catastrophes, those types of things.
+If we're dealing with large-scale events, especially geophysical events like earthquakes, volcanoes, and weather changes, we're going to stand by our information based upon our empirical data, based upon last 13 years of working problems like this. In fact, it's one of the easiest things for a newly trained remote viewer to remote view is the next geophysical catastrophes, those types of things.
 
 [02:05:12] Art Bell:  
 Because they stand out.
@@ -2701,7 +2701,7 @@ And for Art, and then I have a question for Ed. For Art, of course, this program
 Oh, okay, that's true. To get a copy of this program or any other with a guest, number is 1-800-917-4278.
 
 [03:12:27] Caller 26:  
-Nine one seven four two seven eight.
+917-4278.
 
 [03:12:30] Art Bell:  
 Yes.

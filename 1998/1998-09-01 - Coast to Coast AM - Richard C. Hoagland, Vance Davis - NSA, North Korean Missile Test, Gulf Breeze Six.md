@@ -1639,7 +1639,7 @@ No, it's not.
 Hoagland question.
 
 [01:26:50] Richard C. Hoagland:  
-Because if- if Nostradamus is real, if Ed Dames is real, if Vance Davis is real, if Ingo Swann is real, there is a physics to this. There is a model. There is a rational mechanism to figure out how it works. I think-
+Because if Nostradamus is real, if Ed Dames is real, if Vance Davis is real, if Ingo Swann is real, there is a physics to this. There is a model. There is a rational mechanism to figure out how it works. I think-
 
 [01:27:05] Art Bell:  
 Hyperdimensional physics, right?

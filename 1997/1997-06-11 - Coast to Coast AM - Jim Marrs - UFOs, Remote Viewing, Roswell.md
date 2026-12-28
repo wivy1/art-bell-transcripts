@@ -2523,7 +2523,7 @@ C-FUN, yes.
 Yeah, used to get you from Seattle or Portland or Spokane, but it's nice to be able to get a really clear.
 
 [03:20:55] Art Bell:  
-Well, we're really happy to be on C Fun, and you know, while I have the opportunity, I'm glad you reminded me. There are certain Canadian people I will not name them, who are trying to put pressure on to get us off in Canada?
+Well, we're really happy to be on C-FUN, and you know, while I have the opportunity, I'm glad you reminded me. There are certain Canadian people I will not name them, who are trying to put pressure on to get us off in Canada?
 
 [03:21:10] Caller 21 (Juanita):  
 Oh really?

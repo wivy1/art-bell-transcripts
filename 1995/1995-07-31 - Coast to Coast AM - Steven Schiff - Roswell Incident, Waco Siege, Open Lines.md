@@ -216,7 +216,7 @@ All right. Well, the, the big, the big news seems to be that the records, or at 
 [00:16:41] Steven Schiff:  
 You got it right.
 
-Although, here's where I'd like to interject the correction to the Albuquerque Journal article. The the Journal article says that I concluded that this that I personally concluded that this was a balloon, and the balloon they're talking about it comes this way in September of 1994. This is several months after I've asked the GAO to do this investigation. The Air Force issued a new report, and the new report said that they admitted that this was not a weather balloon, which is interesting because that's what they've been saying for almost 50 years that it was a weather balloon.
+Although, here's where I'd like to interject the correction to the Albuquerque Journal article. The Journal article says that I concluded that this that I personally concluded that this was a balloon, and the balloon they're talking about it comes this way in September of 1994. This is several months after I've asked the GAO to do this investigation. The Air Force issued a new report, and the new report said that they admitted that this was not a weather balloon, which is interesting because that's what they've been saying for almost 50 years that it was a weather balloon.
 
 [00:17:20] Art Bell:  
 Correct.
@@ -668,7 +668,7 @@ I think the question there will be, what were you told on those subjects by the 
 Well, clearly there was a decision made at some point because the FBI was coming out almost on a daily basis, as you recall, in saying, "We have patience, we can wait till hell freezes over if we have to."
 
 [00:49:35] Steven Schiff:  
-Well, they said that during the hearing. A Mr. Jamar, who was in charge of the combined FBI operation, I say combined because they had negotiators and action people, if you will, on the scene, said at one point, "I would have waited a year if I had something to to hang that on." So that's been their testimony all along that they went forward when they believed that there was no alternative and they felt that they needed to take action for a number of reasons and they felt that this was the the least the the most benign way under the circumstances of approaching it.
+Well, they said that during the hearing. A Mr. Jamar, who was in charge of the combined FBI operation, I say combined because they had negotiators and action people, if you will, on the scene, said at one point, "I would have waited a year if I had something to to hang that on." So that's been their testimony all along that they went forward when they believed that there was no alternative and they felt that they needed to take action for a number of reasons and they felt that this was the least the most benign way under the circumstances of approaching it.
 
 They're going to say they believe that CS gas did not cause any permanent disabilities of any kind, and a gradual insertion would, would in their opinion, just kind of nudge people out. That was their plan. Their plan lasted four minutes, according to testimony.
 
@@ -746,7 +746,7 @@ Right.
 [00:55:02] Steven Schiff:  
 The evidence is not that the FBI started the fire. The fact that it started inside and the fact that it started in three different places would give the most logical idea that somebody on the inside deliberately set the fire. But that's not quite the only explanation.
 
-There, there was a a government expert on this said, "Well, this, this fire had to-" This is an arson expert who said, "This had to start with a match." Well, no, it didn't. It had to start with a flame. You do have the fact that these people were heating and lighting with lanterns because their electricity had been cut off.
+There, there was a government expert on this said, "Well, this, this fire had to-" This is an arson expert who said, "This had to start with a match." Well, no, it didn't. It had to start with a flame. You do have the fact that these people were heating and lighting with lanterns because their electricity had been cut off.
 
 [00:55:38] Art Bell:  
 Sure.
@@ -766,7 +766,7 @@ About the Altman memo.
 [00:56:37] Steven Schiff:  
 Right. It has to be remembered here that you're dealing with two agencies in two separate departments.
 
-The Bureau of Alcohol, Tobacco, and Firearms, which did the original raid on February 28, is under the Treasury Department. And after that raid failed, and we had in essence a siege, the FBI under the Department of Justice took over the responsibility, and but but the Treasury Department through ATF had begun it all, and Roger Altman, who was then the number two person at the Treasury Department, on April 15 wrote a memo to his boss, Secretary Bentsen, saying that the the FBI planned for a gas insertion, but explained to him, and he was worried about it. He said, I think the word he used was, "a tragedy could ensue."
+The Bureau of Alcohol, Tobacco, and Firearms, which did the original raid on February 28, is under the Treasury Department. And after that raid failed, and we had in essence a siege, the FBI under the Department of Justice took over the responsibility, and but but the Treasury Department through ATF had begun it all, and Roger Altman, who was then the number two person at the Treasury Department, on April 15 wrote a memo to his boss, Secretary Bentsen, saying that the FBI planned for a gas insertion, but explained to him, and he was worried about it. He said, I think the word he used was, "a tragedy could ensue."
 
 [00:57:22] Art Bell:  
 Yes.
@@ -1795,7 +1795,7 @@ What speck of truth can the public expect?
 Well, I'm beginning to think, as the congressman that I had on, that those who believe that it was murder will still think so. Those who think the government was right and Koresh was nuts, and all of it was justified, are still going to think so when it's all over, and I, I see this widening, sir. I see this widening gulf between the government and the people. At some point, it's going to reach a critical mass.
 
 [02:20:29] Caller 16:  
-Well, what can we expect then? The average person that sits back and you know just wants to basically do the right thing and not be involved in any of this the stuff that we see on CNN where it says that 87% of the the black population of this country is willing to let a murderer go just because he's black.
+Well, what can we expect then? The average person that sits back and you know just wants to basically do the right thing and not be involved in any of this the stuff that we see on CNN where it says that 87% of the black population of this country is willing to let a murderer go just because he's black.
 
 [02:20:50] Art Bell:  
 Yeah, yeah. I think that America's institutions, all of them, are facing a crisis of credibility, a very, very serious one. The American people, by the day and by the incident, are becoming more cynical, and I'm telling you, sir, it's really dangerous.

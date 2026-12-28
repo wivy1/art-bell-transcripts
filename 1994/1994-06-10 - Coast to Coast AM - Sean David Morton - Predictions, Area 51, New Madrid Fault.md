@@ -1602,7 +1602,7 @@ Was it was it was it Montel? Was it Montel that was going to go storming into Ar
 Well, not storming in. I mean, we were going to take him on top of the hill, maybe, and show him the base. I mean, if he wanted to go up to the gate, you know, I would, you know, I was sure going to let him.
 
 [02:06:12] Art Bell:  
-So you're saying he whimped out?
+So you're saying he wimped out?
 
 [02:06:15] Sean David Morton:  
 Yeah, yeah. I don't know why, but he just basically he swore on the show that he'd go to Fifty One, and we had a follow-up episode planned where the first part was going to be Area 51, and the second part was going to be about alien abductions and the whole thing. And, poof, they just canceled.
@@ -1791,7 +1791,7 @@ Well, please get around to it.
 You're at the Hermosa Beach address.
 
 [02:17:58] Sean David Morton:  
-Yeah. Two two zero seven Hermosa Avenue, H E R M O S A, Hermosa Beach, California, nine zero two five four. Anybody wants to write, and also you can call the two one seven, two seven five seven three seven nine number.
+Yeah. Two two zero seven Hermosa Avenue, H E R M O S A, Hermosa Beach, California, nine zero two five four. Anybody wants to write, and also you can call the 217-275-7379 number.
 
 [02:18:16] Caller 13 (Mike):  
 Couple things, quick things I wanted to ask you about. Also, it seemed like this past year I've been thinking a lot. You know how they're coming out saying, "You go ahead and get your guns now because the government's trying to take away." And

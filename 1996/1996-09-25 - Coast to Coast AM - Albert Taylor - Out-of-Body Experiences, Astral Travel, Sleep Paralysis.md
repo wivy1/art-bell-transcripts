@@ -505,7 +505,7 @@ I understand you were in the hard sciences. I mean, here's a guy who was in NASA
 Exactly, and I've had a secret clearance for the last 20 years.
 
 [00:42:39] Art Bell:  
-I know you actually. It says here performed development engineering on top secret programs like the F one seventeen stealth.
+I know you actually. It says here performed development engineering on top secret programs like the F-117 stealth.
 
 [00:42:48] Albert Taylor:  
 Exactly.

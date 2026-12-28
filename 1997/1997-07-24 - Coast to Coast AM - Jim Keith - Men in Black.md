@@ -1766,7 +1766,7 @@ So, to get a copy of Men in Black, it's fourteen dollars and cents. How many?
 $14.95.
 
 [02:11:28] Art Bell:  
-14.95.
+$14.95.
 
 [02:11:30] Jim Keith:  
 And call 1-800-680-INET. That is 1-800-680-4638. And if you buy a copy of the book, the publisher will throw in a copy of their great catalog as well.

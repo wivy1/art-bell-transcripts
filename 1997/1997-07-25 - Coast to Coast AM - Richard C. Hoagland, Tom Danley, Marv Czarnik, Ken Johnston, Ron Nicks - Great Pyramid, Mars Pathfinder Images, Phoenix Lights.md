@@ -3062,7 +3062,7 @@ And also one other thing. I still have a gut feeling that no matter how far out 
 I look. I really don't think all this tonight is that far out. I think this was a fairly straight-on presentation, demanding some questions be asked. Richard, give out fax numbers again.
 
 [03:20:23] Richard C. Hoagland:  
-Okay, Goldin and copy to Koppel and Holliman and any other newspeople that you know or can find. The internet now lets you search out all of the reporters and all of the networks. I'm just giving out my friends here because rather, well we can bring some leverage to bear behind the scenes. Dan Goldin's fax number, which is your fax number in NASA headquarters, 202-358-2810. That's 202-358-2810. Ted Koppel in Washington at ABC News, two o two two, seven nine seven six. Two two two, seven nine seven six. Area code two zero two.
+Okay, Goldin and copy to Koppel and Holliman and any other newspeople that you know or can find. The internet now lets you search out all of the reporters and all of the networks. I'm just giving out my friends here because rather, well we can bring some leverage to bear behind the scenes. Dan Goldin's fax number, which is your fax number in NASA headquarters, 202-358-2810. That's 202-358-2810. Ted Koppel in Washington at ABC News, two o two two, seven nine seven six. 222-7976. Area code 202.
 
 [03:21:07] Art Bell:  
 All right.

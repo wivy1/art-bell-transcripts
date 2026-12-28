@@ -23,7 +23,7 @@ Okay, let me handle the remote viewing aspect first.
 Sure.
 
 [00:01:10] Edward A. Dames:  
-Remote viewing was a government-sponsored project beginning in the late '70s and culminating in the about two years ago with the announcement that the the CIA announcement that it had dropped the program over that almost decade and a half period, for most of that period, I was the operations and training officer for a unit that did this at the Department of Defense level, and the protocols that we used, the techniques that we used, evolved over that time. And in that interim, there was a particular breakthrough discovery that came about as a result of government funding at Stanford Research Institute that led to what, in 1983, when this breakthrough occurred, was termed coordinate remote viewing. What this technique allowed us military intelligence officers to do was learn how natural psychics, gifted natural psychics, use their unconscious to communicate ideas, accurate information about distant targets, a target being a person, a place, a thing, or an event, to their conscious awareness. But the set of protocols, this way that the this natural syntax and grammar for the way in which that communication takes place, was really the discovery itself. It became a model that allowed those of us who are not gifted psychics, including myself, to be trained to be a gifted natural psychic. And when this training was completed, the team that we had put together became better and more consistent than the best natural psychics in history.
+Remote viewing was a government-sponsored project beginning in the late '70s and culminating in the about two years ago with the announcement that the CIA announcement that it had dropped the program over that almost decade and a half period, for most of that period, I was the operations and training officer for a unit that did this at the Department of Defense level, and the protocols that we used, the techniques that we used, evolved over that time. And in that interim, there was a particular breakthrough discovery that came about as a result of government funding at Stanford Research Institute that led to what, in 1983, when this breakthrough occurred, was termed coordinate remote viewing. What this technique allowed us military intelligence officers to do was learn how natural psychics, gifted natural psychics, use their unconscious to communicate ideas, accurate information about distant targets, a target being a person, a place, a thing, or an event, to their conscious awareness. But the set of protocols, this way that the this natural syntax and grammar for the way in which that communication takes place, was really the discovery itself. It became a model that allowed those of us who are not gifted psychics, including myself, to be trained to be a gifted natural psychic. And when this training was completed, the team that we had put together became better and more consistent than the best natural psychics in history.
 
 [00:03:05] Art Bell:  
 May I stop you for just one second, Major? Do you have two telephones there? Do you have another telephone by any chance?
@@ -497,7 +497,7 @@ That's about it.
 All right. On our environment, I know you've done a lot of work on our environment. How much trouble are we in?
 
 [00:43:58] Edward A. Dames:  
-We're in a lot of trouble. We are in a lot of trouble, particularly with regard to water. What's happening is that any the the UV index, as I mentioned before, NASA made the announcement. The ultraviolet indices worldwide are going straight up particularly in the mid latitudes. What is happening is that any cells that are in developmental stages, eggs for instance of insects, eggs of frogs or fishes that are exposed constantly to these higher levels of ultraviolet radiation are going to not only mutate they're going to flat out die. And we're looking at a lot of just dead water, sterile, sour water, particularly in England, in the United Kingdom. They're going to get hit heavy. We'll see the effect there first. They'll be most noticeable in the United Kingdom, where you have waters with that are just as sterile as, say, Crater Lake, Oregon, where there's nothing in the water.
+We're in a lot of trouble. We are in a lot of trouble, particularly with regard to water. What's happening is that any the UV index, as I mentioned before, NASA made the announcement. The ultraviolet indices worldwide are going straight up particularly in the mid latitudes. What is happening is that any cells that are in developmental stages, eggs for instance of insects, eggs of frogs or fishes that are exposed constantly to these higher levels of ultraviolet radiation are going to not only mutate they're going to flat out die. And we're looking at a lot of just dead water, sterile, sour water, particularly in England, in the United Kingdom. They're going to get hit heavy. We'll see the effect there first. They'll be most noticeable in the United Kingdom, where you have waters with that are just as sterile as, say, Crater Lake, Oregon, where there's nothing in the water.
 
 [00:45:00] Art Bell:  
 Just dead water.
@@ -1319,7 +1319,7 @@ And it's really out there. I mean, some of that stuff I have trouble believing m
 Sounds like cosmic communism.
 
 [01:45:59] Caller 13 (Ron):  
-Yeah, but it's interesting to note that the on this website, the the Zeta Reticulans have also critiqued Courtney Brown's book and have also said that the data contained therein is a mix and match of hodgepodge truth and and or mistruth, being to the fact that there are again allegedly good Grays and bad Grays, and both of these entities have attempted to report information to Courtney and have subsequently not gotten their meaning across.
+Yeah, but it's interesting to note that the on this website, the Zeta Reticulans have also critiqued Courtney Brown's book and have also said that the data contained therein is a mix and match of hodgepodge truth and and or mistruth, being to the fact that there are again allegedly good Grays and bad Grays, and both of these entities have attempted to report information to Courtney and have subsequently not gotten their meaning across.
 
 [01:46:32] Art Bell:  
 All right. Well, let's ask about that. Are there there are ETs? You already said that. Are there, from our perspective, good ones and bad ones?
@@ -1754,7 +1754,7 @@ Yes.
 No, except for dyslexia. We've had several dyslexics go through, and we can accommodate that. There's a couple of things we have to do to correct the effects, particularly in sketching. Sometimes, for instance, in cardinal directions, when we get into higher stages, and we have to locate things, the dyslexic will often cardinal directions out of phase by 90 degrees. They'll rotate north to east or something like that. We-
 
 [02:18:06] Art Bell:  
-The- the dyslexic would not see President Kennedy shooting Oswald.
+The dyslexic would not see President Kennedy shooting Oswald.
 
 [02:18:12] Edward A. Dames:  
 Is this going to be a joke?

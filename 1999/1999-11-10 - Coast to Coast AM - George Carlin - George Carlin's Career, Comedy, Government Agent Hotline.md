@@ -3160,7 +3160,7 @@ Oh, you are?
 Yes, I am.
 
 [03:25:20] Art Bell:  
-Well, I want to mention to my fellow hams again that now that conditions are getting better, and they really are. Oh man, they're getting so much better. I am going to be on twenty-nine point six during the daytime on FM on ten meters.
+Well, I want to mention to my fellow hams again that now that conditions are getting better, and they really are. Oh man, they're getting so much better. I am going to be on 29.6 during the daytime on FM on ten meters.
 
 [03:25:34] Caller 17:  
 Now the FM. Let's see, that's a band. I've worked ten meters before, but I haven't really. I'm familiar with that area of the band. I've just never worked there.

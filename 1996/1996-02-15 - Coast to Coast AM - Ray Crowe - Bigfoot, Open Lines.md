@@ -1574,7 +1574,7 @@ No, we were listening to the radio. Yeah, I got it turned down though. Anyway, a
 Uh huh.
 
 [02:23:29] Caller 18 (Dave):  
-Yeah, it's going for like about fifteen twenty minutes into your show.
+Yeah, it's going for like about fifteen, twenty minutes into your show.
 
 [02:23:32] Art Bell:  
 Well, it's probably paid programming. Radio stations, my program, two radio stations, is delivered to them on a barter basis. In other words,

@@ -853,7 +853,7 @@ Of a cassette? Oh, of your cassette. All right.
 Right. And that way, what I'd like to do is get a reaction from Bugs, when, and he can tell that to you. That's number one. Number two, can I ask you something, Bugs? What kind of soil were these two buried in? Was it sandy? Was it dirt?
 
 [01:09:48] Bugs:  
-This part of the country is sandy loam, and it was, it wasn't silt sand, but it was a sandy loam. In that particular place where we buried them, they was, is more of a gravel-type sand because it was, have some rock in it, because that creek was probably, from the point we buried them, the creek kind of went south, oh, about probably 150 200 yards, and then it turned back east. And over the period of time, when we had a lot of high rains in this part of the country, it would wash silt and such in there.
+This part of the country is sandy loam, and it was, it wasn't silt sand, but it was a sandy loam. In that particular place where we buried them, they was, is more of a gravel-type sand because it was, have some rock in it, because that creek was probably, from the point we buried them, the creek kind of went south, oh, about probably 150, 200 yards, and then it turned back east. And over the period of time, when we had a lot of high rains in this part of the country, it would wash silt and such in there.
 
 [01:10:27] Robert W. Morgan:  
 How are you saying that the creek would overflow into this specific area?
@@ -2965,7 +2965,7 @@ I'm in Colorado.
 All right.
 
 [02:59:07] Caller 15:  
-Calling from Denver, and you know I was deer hunting about four years ago with a partner in high country buck hunt, and we backpacked into a wilderness area in north central Colorado, and we were there for two days, and we spotted two nice bucks, and we're preparing for a shot when the bucks spooked and ran up a draw, and at first we thought it was a bear. There was approximately 250, 250 300 yards away, and it turned out to be a Bigfoot jumped out, grabbed this deer, broke its neck, and the second one
+Calling from Denver, and you know I was deer hunting about four years ago with a partner in high country buck hunt, and we backpacked into a wilderness area in north central Colorado, and we were there for two days, and we spotted two nice bucks, and we're preparing for a shot when the bucks spooked and ran up a draw, and at first we thought it was a bear. There was approximately 250, 250, 300 yards away, and it turned out to be a Bigfoot jumped out, grabbed this deer, broke its neck, and the second one
 
 [02:59:43] Art Bell:  
 Broke its neck.

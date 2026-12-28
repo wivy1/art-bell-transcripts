@@ -1082,7 +1082,7 @@ Part. Yes, I enjoyed listening to part of that.
 And he said that they think there may be a very, a very great deal of ice just under the Martian surface. That which used to be water that was above ground. Now we're getting dangerously close to your Starman program that you seem very disinclined to talk about. Yeah, that's what I thought. So, think Mars. I guess we'd better settle for think Mars. All right, I have asked a lot of questions.
 
 [01:48:03] Edward A. Dames:  
-You'll recall that we've both the the Russians and the Americans have lost their eyes and ears around the planet Mars, and I think you remember that in August a few years ago we lost a spacecraft.
+You'll recall that we've both the Russians and the Americans have lost their eyes and ears around the planet Mars, and I think you remember that in August a few years ago we lost a spacecraft.
 
 [01:48:19] Art Bell:  
 I recall.

@@ -1054,7 +1054,7 @@ That I thought was very good.
 And there's also.
 
 [01:45:03] Art Bell:  
-And then the the times two close-up was good. When you get too far in, you know, you get into the pixels, and I think the usefulness is reduced.
+And then the times two close-up was good. When you get too far in, you know, you get into the pixels, and I think the usefulness is reduced.
 
 [01:45:13] Caller 17 (Scott):  
 Right. Well, well, those photos are being analyzed by MUFON people right now, and that's that's what that's why the extreme close-ups are there. They're looking for wires and various other types of contraption.
@@ -1231,7 +1231,7 @@ Talk about. I mean, go find another job. Anybody else, throw them in jail for 10
 [01:57:51] Caller 19 (Bob):  
 He knows about aberrant behavior and how you know if you get away with it as governor you ought to be able to get away with it as president and so you go find another job.
 
-Other concern I have is that I'm convinced that there's a lot of rotten fish regarding Vince Foster and Whitewater and everything else. But my concern is if we find that and get rid of Clinton, per chance, then the Democrats might come up with somebody respectable to run. And I'm not sure the Republicans have anybody. I mean, I'm very Republican, but I'm not impressed with the Republican field. And I'm concerned about what's going to happen in '96.
+Other concern I have is that I'm convinced that there's a lot of rotten fish regarding Vince Foster and Whitewater and everything else. But my concern is if we find that and get rid of Clinton, perchance, then the Democrats might come up with somebody respectable to run. And I'm not sure the Republicans have anybody. I mean, I'm very Republican, but I'm not impressed with the Republican field. And I'm concerned about what's going to happen in '96.
 
 [01:58:26] Art Bell:  
 There's some good men there, but I'm not excited yet. And you're on a portable phone.

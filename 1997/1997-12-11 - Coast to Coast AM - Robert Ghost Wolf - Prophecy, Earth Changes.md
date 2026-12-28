@@ -851,7 +851,7 @@ And we're taught, and that would bring us into the third thunder. The third thun
 That's right.
 
 [01:33:43] Robert Ghost Wolf:  
-We're talking about also that there would be a crossbreeding of other species, so that you would see for the first time in nature species that you couldn't identify. They would be part one animal and part another animal. And they talk about the dieings of the frogs. We have lost millions of frogs. The honeybees are disappearing, and now we have problems with turtles on the east coast.
+We're talking about also that there would be a crossbreeding of other species, so that you would see for the first time in nature species that you couldn't identify. They would be part one animal and part another animal. And they talk about the dyings of the frogs. We have lost millions of frogs. The honeybees are disappearing, and now we have problems with turtles on the east coast.
 
 [01:34:05] Art Bell:  
 We have and in the ocean. We have cancerous tumors on turtles that they absolutely just flat can't account for.

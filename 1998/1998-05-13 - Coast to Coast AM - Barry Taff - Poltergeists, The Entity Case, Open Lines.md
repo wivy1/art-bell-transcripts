@@ -2075,7 +2075,7 @@ San Diego.
 Yes, sir.
 
 [03:06:24] Caller 20 (Steve):  
-I have a proposition for you. From a couple weeks ago, you had some guests on, and they asked the question, "How can we determine whether or not the UFOs are real?" And it occurred to me, what we need to do is to establish a a localized SETI network.
+I have a proposition for you. From a couple weeks ago, you had some guests on, and they asked the question, "How can we determine whether or not the UFOs are real?" And it occurred to me, what we need to do is to establish a localized SETI network.
 
 [03:06:53] Art Bell:  
 A localized SETI network. You mean a private SETI? Actually, is sort of private in a way. Well, no, no, but
@@ -2642,7 +2642,7 @@ It does.
 And I sat there, and I've been playing with it, and my notebook came up missing.
 
 [03:25:33] Art Bell:  
-Your your your your computer?
+Your computer?
 
 [03:25:35] Caller 28:  
 No, my notebook.
@@ -2738,7 +2738,7 @@ Well, all right. Well, I look. All I can say is, send me a photograph of this th
 Okay.
 
 [03:27:23] Art Bell:  
-All right. Thank you. I-I I have no comment to make on that beyond, if I get a picture and I'd lay that one out as about 50-50, maybe 60-40 against. But if I get a picture, believe me, we'll talk. And I certainly was not aware, but I would not be surprised. But they auction things off. The government more than once. In fact, I've seen sixty minutes pieces where the government auctions off. F-16s in pieces, you know that kind of thing. People put together. It's incredible, actually. West of the Rockies, you're on the air.
+All right. Thank you. I have no comment to make on that beyond, if I get a picture and I'd lay that one out as about 50-50, maybe 60-40 against. But if I get a picture, believe me, we'll talk. And I certainly was not aware, but I would not be surprised. But they auction things off. The government more than once. In fact, I've seen sixty minutes pieces where the government auctions off. F-16s in pieces, you know that kind of thing. People put together. It's incredible, actually. West of the Rockies, you're on the air.
 
 [03:28:11] Caller 29 (Mike):  
 Hi, Art. This is Mike in the Pacific Northwest.

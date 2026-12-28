@@ -357,7 +357,7 @@ That is a true story. I have the original documents in my hand as we speak. The 
 
 Right before the UFOs disappeared, the launch control panel at the base lit up like the Fourth of July, and someone or something entered the launch codes. In other words, these missiles were ready to go. Then, boom! The UFOs disappeared. The launch control panel went back to normal.
 
-The the folks, some of the sources that we dealt with, a Colonel Boris Sokolov, who was the head of the Russian UFO study for a 10-year period, was sent in to investigate. They took the panel apart, found that there was nothing wrong. They'd never seen anything like it. No other equipment at the base was affected by whatever this was. They concluded that the UFOs, whatever they were, wherever they were from, were sending some sort of a message - a message such as "This may be your most powerful weapon system, but it doesn't impress us all that much."
+The folks, some of the sources that we dealt with, a Colonel Boris Sokolov, who was the head of the Russian UFO study for a 10-year period, was sent in to investigate. They took the panel apart, found that there was nothing wrong. They'd never seen anything like it. No other equipment at the base was affected by whatever this was. They concluded that the UFOs, whatever they were, wherever they were from, were sending some sort of a message - a message such as "This may be your most powerful weapon system, but it doesn't impress us all that much."
 
 [00:28:11] Art Bell:  
 Well, that message came through loud and clear. And you know, I've- I don't know a lot about the Russian chain of command, but I've heard that with regard to their nuclear materials, their command structure is much less independent than ours, and it takes a hell of a lot directly from Moscow to get something in a position where it could launch. So that's an incredible story.
@@ -632,7 +632,7 @@ It sure was, and it was one hell of an address in Ohio too. Familiar with Richar
 [00:59:07] George Knapp:  
 I sure am. In fact, I was at a conference in Los Angeles yesterday at which Mr. Hoagland was speaking, and some of the stuff that he's doing right now about the Clementine mission to take photos of the moon is absolutely amazing. Someone has leaked some of those photos to Hoagland, which indicate clear artificial structures on the moon. Where it's going to go, I don't know. I think the work that he's done about Mars is very important. It's very dramatic, and although it has caused a tidal wave in UFO circles, it doesn't seem to have gone too much further out of that.
 
-It's a similar story with our Russian material. You know, documented proof from a world power, a world government, saying that UFOs are real and they're here and they're not ours and they're not the the Russians and and it doesn't seem to make much of an impact outside this little universe of ufology.
+It's a similar story with our Russian material. You know, documented proof from a world power, a world government, saying that UFOs are real and they're here and they're not ours and they're not the Russians and it doesn't seem to make much of an impact outside this little universe of ufology.
 
 [00:59:59] Art Bell:  
 It is true. Richard did a story, as you know. He thinks there are some very tall, crystalline-like structures on the moon, and he did a story about the disappearance of one of our satellites. And he believes that it collided as it was coming down with one of these structures. And his technical explanation of the way the signal disappeared almost demanded that what he suggested occurred - the way the signal disappeared. Have you heard him describe that?
@@ -813,7 +813,7 @@ And you know, the more research I've done into this, is the more sympathetic I b
 You would think this would be a matter of gigantic international contention. In other words, if there are weapons possibilities in the technology, and you have to imagine there would be a big race between the U.S. and any other power to get hold of and develop that technology.
 
 [01:07:23] George Knapp:  
-Well, I agree completely. In fact, that the Russians- the the Russian sources that we interviewed, the Colonel Sokolov, who was the head of this 10-year nationwide UFO study by the Russian military, told us specifically that they were studying UFOs not to solve some cosmic mystery, but for practical reasons. They knew that UFOs could do things that our planes could not do: maneuver, appear on radar, disappear. And if they could solve that technology by studying them, that they would basically get a jump on us in stealth technology.
+Well, I agree completely. In fact, that the Russians- the Russian sources that we interviewed, the Colonel Sokolov, who was the head of this 10-year nationwide UFO study by the Russian military, told us specifically that they were studying UFOs not to solve some cosmic mystery, but for practical reasons. They knew that UFOs could do things that our planes could not do: maneuver, appear on radar, disappear. And if they could solve that technology by studying them, that they would basically get a jump on us in stealth technology.
 
 [01:07:54] Art Bell:  
 Well, gee, maybe then our government meant by “UFOs are no threat to national security” that they are no threat to national security as long as we have the technology. Well,

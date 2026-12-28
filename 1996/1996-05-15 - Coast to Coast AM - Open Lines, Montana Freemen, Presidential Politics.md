@@ -343,7 +343,7 @@ Happens to be one of the funniest movies I've ever seen. And the Abby Abby Norma
 Yes, he picked out the wrong cadaver, I think, if I remember
 
 [00:38:13] Art Bell:  
-Right. That's right. The the fellow who was his assistant, and I'll never forget him looking at it and and screaming, "Abby, normal!"
+Right. That's right. The fellow who was his assistant, and I'll never forget him looking at it and and screaming, "Abby, normal!"
 
 [00:38:23] Caller 7:  
 Yes, I remember that. And Marty Feldman was the person who goofed, and I just thought he was-he was just really a funny actor.
@@ -3178,7 +3178,7 @@ Not too bad. I just wanted to make two comments. One was on the smoking for the 
 Well, I I wish I wish I wish I wish I could do it.
 
 [02:57:37] Caller 49 (Dave):  
-It's real easy. All you got to do is just remember the most important thing is no matter how tempted you are, don't inhale. the The most psychological thing for me was is that if I eliminated cigarettes and took myself away from everybody that smoked. Then, when I came back around that, I had to have it. And I, you know, a couple I quit for a couple years even once. And but I isolated myself from anybody that smoked. I smelled it while I was working with somebody. I had to have a cigarette two years later.
+It's real easy. All you got to do is just remember the most important thing is no matter how tempted you are, don't inhale. The most psychological thing for me was is that if I eliminated cigarettes and took myself away from everybody that smoked. Then, when I came back around that, I had to have it. And I, you know, a couple I quit for a couple years even once. And but I isolated myself from anybody that smoked. I smelled it while I was working with somebody. I had to have a cigarette two years later.
 
 [02:58:12] Art Bell:  
 Ah, yeah, it smells great. Yeah,

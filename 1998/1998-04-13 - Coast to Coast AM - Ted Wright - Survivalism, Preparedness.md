@@ -2375,7 +2375,7 @@ It's not true.
 What?
 
 [02:25:01] Art Bell:  
-I'm I'm I'm I'm helping you here. So you said it's a non-conspiracy, and I said it's not true.
+I'm helping you here. So you said it's a non-conspiracy, and I said it's not true.
 
 [02:25:07] Caller 21:  
 What's not true?
@@ -2390,7 +2390,7 @@ Oh, all right.
 I'm trying to help you here.
 
 [02:25:14] Caller 21:  
-Yeah. Trust is boron alloy, gas, and aluminum alloy gas megawatt mazers and lasers, from megatons to megawatts. Radar from kilowatts to megawatts.
+Yeah. Trust is boron alloy, gas, and aluminum alloy gas megawatt masers and lasers, from megatons to megawatts. Radar from kilowatts to megawatts.
 
 [02:25:29] Art Bell:  
 Yeah.
@@ -3935,7 +3935,7 @@ I don't know. It's unimaginable.
 [unclear] hear-
 
 [03:19:02] Art Bell:  
-I, you know, it's unimaginable. I mean, way unimaginable, and yet it's it's going on today. So I don't know what to tell you about that. It's a head. You know, I shake my head.
+I, you know, it's unimaginable. I mean, way unimaginable, and yet it's going on today. So I don't know what to tell you about that. It's a head. You know, I shake my head.
 
 [03:19:14] Caller 42 (Curtis):  
 Anyway, I thought I haven't listened to you for a long time, unfortunately, but I'm listening again. Nice to hear your wife again, and wanted to find out. I remember back when I used to listen. You would have everybody listening, going out, go outside all at once, and look up at the sky.

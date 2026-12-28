@@ -1759,7 +1759,7 @@ Well, they are, and it can actually be proven.
 Where do you think this is going? I mean, we're more and more now. We've got people hold up. We've got standoffs. We've got people with automatic weapons. God, I saw one of the weapons I collected from these people that are on the way to the standoff, and it looked like it would hold about 500 rounds. You know. Yeah. And then now we've got people with and big enough to blow up three city blocks and all this crap going on. Where's all this going in your mind?
 
 [02:48:51] Caller 17 (Kevin):  
-Well, I'll tell you where it's all where it's all going in my mind is to ultimately what what'll happen is we're going to see the federal government, the U.S. government, declare martial law and it's going to be involving a lot of foreign forces who are will be under the jurisdiction of basically the UN.
+Well, I'll tell you where it's all going in my mind is to ultimately what what'll happen is we're going to see the federal government, the U.S. government, declare martial law and it's going to be involving a lot of foreign forces who are will be under the jurisdiction of basically the UN.
 
 [02:49:11] Art Bell:  
 Well, who's really promoting this? In other words, I know that the groups believe that the government is doing this and they have this great fear that our government is going to clamp down and we'll be in a police state and all the rest of it. Well, if this kind of thing keeps happening, they're going to create that reality. In other words, yeah, you bet it's going to happen, and it's going to be a cycle that I have no idea how we're going to get stopped.

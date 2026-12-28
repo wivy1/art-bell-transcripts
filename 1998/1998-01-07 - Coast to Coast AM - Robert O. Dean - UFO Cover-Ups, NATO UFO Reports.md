@@ -2631,7 +2631,7 @@ That's true. We have found that there are people who are terribly traumatized by
 Oh, I know.
 
 [02:26:22] Robert O. Dean:  
-They call me. Cecilia put together this program, and which I have a great deal of respect for, and it's a training program that she's put together on how to assist people. All right, it's area code five two zero. Yeah. Three eight eight eight five nine one. That's the hotline number.
+They call me. Cecilia put together this program, and which I have a great deal of respect for, and it's a training program that she's put together on how to assist people. All right, it's area code 520. Yeah. 388-8591. That's the hotline number.
 
 [02:26:42] Art Bell:  
 And that when is that available?

@@ -3395,7 +3395,7 @@ Link: An Extraterrestrial Odyssey.
 All right.
 
 [03:35:51] Robert Raith:  
-And the phone number is 1-800-905-8367. And operators are standing by. The book price is 19.95 plus shipping and handling.
+And the phone number is 1-800-905-8367. And operators are standing by. The book price is $19.95 plus shipping and handling.
 
 [03:36:02] Art Bell:  
 All right, 1-800-905-8367, $19.95, and it is the story that you've heard here and a lot more.

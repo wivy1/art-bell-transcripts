@@ -1199,7 +1199,7 @@ Oh, okay.
 Turn your radio off.
 
 [01:18:39] Caller 24:  
-Okay, fine. Yeah, a couple quick comments here. The matter you mentioned about the telephone, well, the ringing, the ringing only for so long is that I called the phone company about that, and they claimed that was the, that that was a policy of the one eight hundred, the the radio station. You know that was your, or well, y'all's doing, so to speak.
+Okay, fine. Yeah, a couple quick comments here. The matter you mentioned about the telephone, well, the ringing, the ringing only for so long is that I called the phone company about that, and they claimed that was the, that that was a policy of the one eight hundred, the radio station. You know that was your, or well, y'all's doing, so to speak.
 
 [01:19:04] Art Bell:  
 No, that is inaccurate.
@@ -1432,7 +1432,7 @@ We went to the moon and went to the moon and went to the moon, and now we haven'
 The public hasn't supported it financially. That's the reason we cut off the last three flights. As the public started saying, "Ho hum. So what have you done for us today? Why go back? Why go back to the moon?" Scientifically, there is plenty of reason to go back, and eventually we will. But we have to garner the public will, public and political will, and finances to do it. It will happen sooner or later.
 
 [01:36:55] Art Bell:  
-Would it? Would it be? How much the the Saturn V? That's what you rode on top of, isn't it? That was quite an incredible booster. How much thrust did that develop?
+Would it? Would it be? How much the Saturn V? That's what you rode on top of, isn't it? That was quite an incredible booster. How much thrust did that develop?
 
 [01:37:04] Edgar Mitchell:  
 A little over 7,000,000 pounds, about 7.3 million pounds.

@@ -3375,7 +3375,7 @@ Oh I got down exactly at the point that I'd given up putting line in there and w
 80,000 feet.
 
 [02:15:02] Mel Waters:  
-Zero. And I don't know, that that translates to like, what, 15 miles worth of line?
+Zero. And I don't know, that that translates to like, what, 15 miles' worth of line?
 
 [02:15:09] Art Bell:  
 Oh my God.
@@ -3441,7 +3441,7 @@ Oh oh, when I was doing that, when I was doing well, I think a couple of people 
 Yeah, they don't care.
 
 [02:17:06] Mel Waters:  
-Yeah, I mean, buy fishing, you know, fishing line there. You know, they said, well, you know, you must have a lot of reels to fill. You know, so I think that was the thing there. So no, I didn't have any problem with that. The only thing that really differed at that point in how I dealt with the line is that instead of when I exhausted the two fishing poles worth of line, I hooked the line up to what is known in fishing as an outrigger, which is kind of like a short little fishing pole that you would have. It was like about a foot and a half long, and it went through that. And I could swivel it over to the side if I needed to, but it didn't. You know, I was going. You know, it wasn't like going down to the middle of the hole. It was kind of, you know, about a foot and a half away from the side, and let it go down from there. So I would let the line go through the outrigger is basically what I did.
+Yeah, I mean, buy fishing, you know, fishing line there. You know, they said, well, you know, you must have a lot of reels to fill. You know, so I think that was the thing there. So no, I didn't have any problem with that. The only thing that really differed at that point in how I dealt with the line is that instead of when I exhausted the two fishing poles' worth of line, I hooked the line up to what is known in fishing as an outrigger, which is kind of like a short little fishing pole that you would have. It was like about a foot and a half long, and it went through that. And I could swivel it over to the side if I needed to, but it didn't. You know, I was going. You know, it wasn't like going down to the middle of the hole. It was kind of, you know, about a foot and a half away from the side, and let it go down from there. So I would let the line go through the outrigger is basically what I did.
 
 [02:18:03] Art Bell:  
 How could there be a hole? I mean, even if you had hit bottom,

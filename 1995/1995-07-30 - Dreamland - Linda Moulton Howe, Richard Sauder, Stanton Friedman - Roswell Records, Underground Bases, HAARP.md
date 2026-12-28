@@ -177,7 +177,7 @@ Sure.
 Okay. There is a present series of quakes going on, and this relates to your work in the 7.0 range that would appear, or better, the latest being in Chile at 11 o'clock Eastern Time. Gordon-Michael Scallion predicts that such a series as is going on right now will culminate in California with a very large earthquake in the Palm Springs area. We could be on the verge of such an earthquake if all of this is correct. And I'm trying to get through to Gordon-Michael Scallion, but I thought I would ask you what you think.
 
 [00:26:49] Richard Sauder:  
-Well, I can tell you what I think. I understand, and am not a a earth scientist. I don't have any type of degree in geology or a related field. Indeed, it does seem to be true that there has been an increasing- an increasingly large number of earthquakes around the planet in recent years. And Gordon-Michael Scallion may well be right. I don't know. I guess the proof will be in the pudding, and we'll all stand by. And if it goes bang one day in a big way, we'll say, huh?
+Well, I can tell you what I think. I understand, and am not a earth scientist. I don't have any type of degree in geology or a related field. Indeed, it does seem to be true that there has been an increasing- an increasingly large number of earthquakes around the planet in recent years. And Gordon-Michael Scallion may well be right. I don't know. I guess the proof will be in the pudding, and we'll all stand by. And if it goes bang one day in a big way, we'll say, huh?
 
 [00:27:26] Art Bell:  
 Yeah, the trouble is, Scallion
@@ -1053,7 +1053,7 @@ This is Talk 102.
 Talk radio with all the rough edges gone is kind of like eating all your food without spice. It is filling, but it's awfully bland. This is Art Bell, host of Coast to Coast AM, where we don't screen calls, so it gets pretty spicy. It's live talk in the early morning hours. Actually, the middle of the night, right here on Talk 102, Central Illinois Talk Radio, every Tuesday through Saturday morning, beginning at 3 a.m.
 
 [01:40:48] Unknown Speaker 4 (recording):  
-Coast to Coast AM, here on Talk One Hundred Two.
+Coast to Coast AM, here on Talk 102.
 
 [01:42:03] Art Bell:  
 And twenty-four hours a day. Doctor Sauder, are you there?

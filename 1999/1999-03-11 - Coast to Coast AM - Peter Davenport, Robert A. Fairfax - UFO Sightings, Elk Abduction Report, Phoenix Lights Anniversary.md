@@ -1905,7 +1905,7 @@ The only thing I hear that seems to knock it loose is colloidal silver or what t
 Of- what sort? What is FEMA advertising? What kind of ads?
 
 [02:13:22] Caller 8:  
-Well, they're feely good self promotional ads. They're talking about tornadoes, having a few days worth of food, basically trying to make themselves look good. There is a publication called the Spotlight that, in 1992, produced a paper called FEMA versus Your Constitutional Rights.
+Well, they're feely good self promotional ads. They're talking about tornadoes, having a few days' worth of food, basically trying to make themselves look good. There is a publication called the Spotlight that, in 1992, produced a paper called FEMA versus Your Constitutional Rights.
 
 [02:13:41] Art Bell:  
 Yeah, I know, but they're kind of a right-wing nut type publication.

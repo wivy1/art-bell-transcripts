@@ -275,7 +275,7 @@ And shoot up to almost the tethered satellite altitude. At one time, I thought p
 Well, did it generate energy that they could not otherwise account for? Apparently, that's what I'm hearing.
 
 [00:41:01] John Kierein:  
-Yes, it it the the voltage and the currents that they saw were much higher than they had expected from cutting the Earth's magnetic field.
+Yes, it it the voltage and the currents that they saw were much higher than they had expected from cutting the Earth's magnetic field.
 
 [00:41:11] Art Bell:  
 Uh huh. And that could only be explained by what you believe to be true.

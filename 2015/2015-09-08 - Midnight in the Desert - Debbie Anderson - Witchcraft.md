@@ -2353,7 +2353,7 @@ I'm a great believer in candle magic, Marlene. I would suggest that you get a ca
 Exes
 
 [02:18:09] Debbie Anderson:  
-And burn that candle for you know fifteen twenty minutes half an hour every day at time at a time where you can be very quiet and be by yourself and focus all your intent and energies on that particular the particular goal that you have in mind.
+And burn that candle for you know fifteen, twenty minutes, half an hour every day at time at a time where you can be very quiet and be by yourself and focus all your intent and energies on that particular the particular goal that you have in mind.
 
 [02:18:33] Art Bell:  
 I'm sorry to do this. My show is ending. It's ending.

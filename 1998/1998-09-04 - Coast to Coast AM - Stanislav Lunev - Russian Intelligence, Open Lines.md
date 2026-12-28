@@ -647,7 +647,7 @@ This was a couple of years ago. Just a couple of years ago.
 Ah, couple years ago. Yes. So it means that nothing changed, and Russian security services still following every foreigner the same way it was done in former Soviet Union.
 
 [00:48:59] Art Bell:  
-Yeah, we took a cruise to Russia, and I went to Moscow. Even I got to eat lunch in the Kremlin, and one one of the people that was on our cruise was a young blind man. You know, he couldn't see, and he had a video recorder with him, a camcorder. You know, a camera, and he was using it only to record sounds that he could take home with him. And unfortunately, he recorded some sounds near a factory, and this was in Moscow, and people were showing ID, some kind of ID, when they went into the factory, and they arrested him. They arrested him, and he almost missed the ship because they were questioning him and his mother, and they were going to put them both in jail. Anyway, so you know, yeah, things have changed, but things have also not changed. Isn't that true?
+Yeah, we took a cruise to Russia, and I went to Moscow. Even I got to eat lunch in the Kremlin, and one of the people that was on our cruise was a young blind man. You know, he couldn't see, and he had a video recorder with him, a camcorder. You know, a camera, and he was using it only to record sounds that he could take home with him. And unfortunately, he recorded some sounds near a factory, and this was in Moscow, and people were showing ID, some kind of ID, when they went into the factory, and they arrested him. They arrested him, and he almost missed the ship because they were questioning him and his mother, and they were going to put them both in jail. Anyway, so you know, yeah, things have changed, but things have also not changed. Isn't that true?
 
 [00:49:58] Stanislav Lunev:  
 Actually, very little which was changed, and this example you provided with this young man. I am sorry about this once, but actually, this is hospitality Russian style,
@@ -1793,7 +1793,7 @@ Good night, and looking forward to see you once more.
 You bet.
 
 [02:55:57] Art Bell:  
-Well, that was certainly something, wasn't it? I'm, you know, I'm I'm very sensitive to what the caller who called himself Mr. X, or who I dubbed Mr. X after he was gone, said. In other words, that what we could be hearing is essentially right-wing industrial military complex propaganda. But it didn't really come across that way, and a lot of the questions that I asked Stan-if that's what, in fact, we were being fed-he gave the wrong answers all the way down the line. Well, not all the way down the line, but pretty far down the line. I would have expected a very reactionary answers to a lot of the questions regarding the control of nuclear weapons, the present political situation in Russia, and many other items. If I was being fed that kind of propaganda, you might suggest, well, it is more subtle, and maybe it is. You never know what you're hearing for sure. But if it was propaganda, it was not particularly obvious. It's open lines, straight ahead. Anything you want to talk about is fair game. If you want to reflect on what you've heard, fine. If you want to bring up another subject, fine. Open lines, no screeners. Rip and roar time. East of the Rockies, you're on the air. Hi. Rip and Rory says, and he doesn't get anybody. Are you there? Going once, going twice, gone. West of the Rockies, you're on the air. Good morning. We've got a radio. That's a beginning.
+Well, that was certainly something, wasn't it? I'm, you know, I'm very sensitive to what the caller who called himself Mr. X, or who I dubbed Mr. X after he was gone, said. In other words, that what we could be hearing is essentially right-wing industrial military complex propaganda. But it didn't really come across that way, and a lot of the questions that I asked Stan-if that's what, in fact, we were being fed-he gave the wrong answers all the way down the line. Well, not all the way down the line, but pretty far down the line. I would have expected a very reactionary answers to a lot of the questions regarding the control of nuclear weapons, the present political situation in Russia, and many other items. If I was being fed that kind of propaganda, you might suggest, well, it is more subtle, and maybe it is. You never know what you're hearing for sure. But if it was propaganda, it was not particularly obvious. It's open lines, straight ahead. Anything you want to talk about is fair game. If you want to reflect on what you've heard, fine. If you want to bring up another subject, fine. Open lines, no screeners. Rip and roar time. East of the Rockies, you're on the air. Hi. Rip and Rory says, and he doesn't get anybody. Are you there? Going once, going twice, gone. West of the Rockies, you're on the air. Good morning. We've got a radio. That's a beginning.
 
 [02:57:37] Caller 14 (Kevin):  
 Hello?
@@ -1808,7 +1808,7 @@ Hey, Art. This is Kevin from Rancho Cordova, California.
 Hi there.
 
 [02:57:42] Caller 14 (Kevin):  
-How you doing? I want to talk- talk to you about the Y2K.
+How you doing? I want to talk to you about the Y2K.
 
 [02:57:46] Art Bell:  
 Sure.
@@ -2027,7 +2027,7 @@ Well, I've had an awful lot of dream analysts on the air. I wouldn't know. I, yo
 I'm sure about that.
 
 [03:04:32] Art Bell:  
-But yeah, we have a lot of people who who come on as guests and specialize in?
+But yeah, we have a lot of people who come on as guests and specialize in?
 
 [03:04:38] Caller 15 (Brian):  
 Mr. Morton was one that I was thinking.
@@ -2405,7 +2405,7 @@ Exactly. We didn't know the name Mercury 18, but we knew about just about everyt
 You know what? I've had a feeling now for a couple of days that an earthquake is coming. I would be almost willing to wager with you that in the next six days, five days, we're going to have somewhere close by an earthquake-a pretty good one.
 
 [03:21:03] Caller 22 (Ross):  
-Do you think that that someone in Russia is putting out a call or a warning, but like the missiles going over Japan and then Korea saying we need some some donations up here?
+Do you think that that someone in Russia is putting out a call or a warning, but like the missiles going over Japan and then Korea saying we need some donations up here?
 
 [03:21:14] Art Bell:  
 I don't know.
@@ -2576,7 +2576,7 @@ Yeah, I know. I what? But here's what I'm telling you, and I want you to think a
 The obscurantism.
 
 [03:29:28] Art Bell:  
-So this it it fits right into that same category.
+So this it fits right into that same category.
 
 [03:29:32] Caller 25:  
 I called you the other night to tell you that that the experiments that you're doing, when it's done for love and for the no personal aggrandizement for the betterment of humanity. That no negative repercussions will ever come of that, ever. And I must enhance that. I tell you that most sincerely. And I also want to say that as I've watched you grow, and in your popularity and in your success, you have become more and more humble, and that is a very, very good sign. And I compliment you. And well,

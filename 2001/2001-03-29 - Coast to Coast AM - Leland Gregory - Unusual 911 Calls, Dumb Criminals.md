@@ -1277,7 +1277,7 @@ Ah, he was the policeman that did all my paperwork.
 Uh-huh.
 
 [00:48:41] Unknown Speaker 20 (recording):  
-I think I need the assistance of emergency. I'm dialing 9 plus 911. I've got an immediate fax due back to Doctor [inaudible] immediately, and the hotel is not cooperating with me. It's for two whole bucks worth of money. I took all the cash in this room somewhere, but I can't find it. I've got to get the fax off to Doctor [inaudible]. Now, I was told by your police department that when I needed them at the right time, they'd come and take care of the situation. Is that true or is that a lie?
+I think I need the assistance of emergency. I'm dialing 9 plus 911. I've got an immediate fax due back to Doctor [inaudible] immediately, and the hotel is not cooperating with me. It's for two whole bucks' worth of money. I took all the cash in this room somewhere, but I can't find it. I've got to get the fax off to Doctor [inaudible]. Now, I was told by your police department that when I needed them at the right time, they'd come and take care of the situation. Is that true or is that a lie?
 
 [00:49:14] Unknown Speaker 19 (recording):  
 Okay, let me just verify why you're calling. You're calling 911.

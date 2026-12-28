@@ -110,7 +110,7 @@ Yeah, well, pure biodiesel is very comparable to number two diesel fuel. It has 
 Would I notice the difference if I put a tank of bio in my RV diesel RV? Would I notice?
 
 [00:13:38] Joe Jobe:  
-You would most likely not notice the difference. You might notice a difference in fuel economy, perhaps up to 7% 7% difference in fuel economy.
+You would most likely not notice the difference. You might notice a difference in fuel economy, perhaps up to 7%, 7% difference in fuel economy.
 
 [00:13:49] Art Bell:  
 Meaning more or less?

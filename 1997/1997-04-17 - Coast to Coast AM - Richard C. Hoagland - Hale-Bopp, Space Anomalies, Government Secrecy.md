@@ -1148,7 +1148,7 @@ Which by the way looked remarkably like these things, and there were seven of th
 Yes.
 
 [01:43:39] Richard C. Hoagland:  
-Anyway, their motive power is yes, hyperdimensional. That's the physics of moving through space without rockets. All right, that's we're all on the same page. Now, we know from tracking the papers and the studies and whatever that that 30, 40 years ago, our guys were looking into this physics in terms of technology. It went underground. It went black. It went secret. And I would not be at all surprised. In fact, I really believe it's probably deriguer that after 30 or 40 years under wraps, this technology is now mature and some of what we're seeing cavorting around is our stuff, our guys, our hyper-dimensional spacecraft, as I said.
+Anyway, their motive power is yes, hyperdimensional. That's the physics of moving through space without rockets. All right, that's we're all on the same page. Now, we know from tracking the papers and the studies and whatever that that 30, 40 years ago, our guys were looking into this physics in terms of technology. It went underground. It went black. It went secret. And I would not be at all surprised. In fact, I really believe it's probably de rigueur that after 30 or 40 years under wraps, this technology is now mature and some of what we're seeing cavorting around is our stuff, our guys, our hyper-dimensional spacecraft, as I said.
 
 [01:44:22] Art Bell:  
 Some of, but not necessarily all of.

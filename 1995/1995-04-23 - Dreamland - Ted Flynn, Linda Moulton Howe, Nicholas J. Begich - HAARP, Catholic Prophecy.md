@@ -809,7 +809,7 @@ The name of the organization is Signs of the Times. It's 109 Executive Drive, Su
 All right. Now, is when is that telephone manned?
 
 [01:11:07] Ted Flynn:  
-Oh, pretty much from around eight in the morning till usually around seven eight at night.
+Oh, pretty much from around eight in the morning till usually around seven, eight at night.
 
 [01:11:14] Art Bell:  
 All right. There you have it. Area code 703-742-3939, or if you want fax, the last four digits would be 0808. All right, Ted, hold on just a moment. We'll come back and do the final segment. 

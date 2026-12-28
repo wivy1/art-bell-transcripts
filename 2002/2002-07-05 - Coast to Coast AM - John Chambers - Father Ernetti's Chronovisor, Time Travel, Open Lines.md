@@ -164,7 +164,7 @@ Yes, apparently that's exactly what it was. Although I don't know exactly the ap
 Hundred books. All right, but still, there must have been this moment, John, when Father Ernetti had perfected to the degree that he had the chronovisor, and then he must have gone to the Vatican. He must have started upstairs, saying, "Look, I'm a priest, and I have invented a way to look at the past. What does the Vatican want me to do?"
 
 [00:34:54] John Chambers:  
-Well, likely he did something like that. You know, for the last maybe ten fifteen years of his life, he stopped talking about the chronovisor. And François Brune, in his first book, and also in a new book that's come out, says he thinks that the Vatican told him to stop talking, and then told him not to tell people that the Vatican had told him to stop talking, and but you know the thing is that one of the reasons why I got so interested is that you begin to think about. I'm sure you've thought about this for years. The implications of time travel, of course, the power that it would bestow on the possessor and how powerful.
+Well, likely he did something like that. You know, for the last maybe ten, fifteen years of his life, he stopped talking about the chronovisor. And François Brune, in his first book, and also in a new book that's come out, says he thinks that the Vatican told him to stop talking, and then told him not to tell people that the Vatican had told him to stop talking, and but you know the thing is that one of the reasons why I got so interested is that you begin to think about. I'm sure you've thought about this for years. The implications of time travel, of course, the power that it would bestow on the possessor and how powerful.
 
 [00:35:32] Art Bell:  
 Yeah, well, this is not. Yeah, but this is not exactly.
@@ -1841,7 +1841,7 @@ And we couldn't find any source for them whatsoever. There was no gore. There wa
 Yeah.
 
 [02:07:10] Caller 16 (Debra):  
-Nothing. Just these black and white feathers for about fifteen twenty minutes.
+Nothing. Just these black and white feathers for about fifteen, twenty minutes.
 
 [02:07:15] Art Bell:  
 I mean, like hundreds of them.

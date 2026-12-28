@@ -778,7 +778,7 @@ In 1979.
 '79.
 
 [00:50:59] Dorian Weisel:  
-And actually moved here as a carpenter and became very, very fascinated by the volcanic activity and made a major jump in my life where I just weasled weasled my way into a profession other than the one that I sort of took up as a young adult and that be being specifically photographically documenting volcanic activity.
+And actually moved here as a carpenter and became very, very fascinated by the volcanic activity and made a major jump in my life where I just weaseled weaseled my way into a profession other than the one that I sort of took up as a young adult and that be being specifically photographically documenting volcanic activity.
 
 [00:51:22] Art Bell:  
 How far are you from the Big Island's volcano?
@@ -1738,7 +1738,7 @@ What is your general response? I mean-
 My general response is I appreciate the quality of my life as opposed to the quantity of my life.
 
 [02:08:51] Art Bell:  
-All right. And then this. "Hi, Art. Great show as always. I live in Medford, Oregon. Listen on the mighty Kope, of course. Short while ago, your guest mentioned something about magma being on the move in the Southern Oregon area, and that was rather unusual. A year or two ago, we had a couple of pretty good-sized earthquakes, which were centered in the Klamath Falls area, about 60 miles east of here. Needless to say, since we're not exactly a hot spot of earthquake activity, it really shook people up. No pun intended. Would you please ask your guest to go into a little more detail about the goings on in our neck of the woods?"
+All right. And then this. "Hi, Art. Great show as always. I live in Medford, Oregon. Listen on the mighty KOPE, of course. Short while ago, your guest mentioned something about magma being on the move in the Southern Oregon area, and that was rather unusual. A year or two ago, we had a couple of pretty good-sized earthquakes, which were centered in the Klamath Falls area, about 60 miles east of here. Needless to say, since we're not exactly a hot spot of earthquake activity, it really shook people up. No pun intended. Would you please ask your guest to go into a little more detail about the goings on in our neck of the woods?"
 
 [02:09:24] Dorian Weisel:  
 All I can say is, in preparation and talking to friends today, before this, it was mentioned that there continues to be in that aftershock sequence from those earthquakes evidence that could be interpreted as magmatic movement as opposed to rigid rock moving, in other words, there's unusual seismicity associated with the aftershock sequence that is baffling to scientists. And one of the theories that they're applying to to study that is that it's actually magma moving where there is there. There's no reason why you know there's no precedent showing magma. See,

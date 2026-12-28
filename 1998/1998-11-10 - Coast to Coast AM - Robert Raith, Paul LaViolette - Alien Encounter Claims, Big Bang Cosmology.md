@@ -1305,7 +1305,7 @@ Well, I don't have very high opinion of Stephen Hawking's theories, as you might
 But like, is mainstream science now beginning to move in that direction?
 
 [02:24:03] Paul LaViolette:  
-I think that they are trying to get away from the big bang theory, so they come up with these alternatives. Yeah, it's if you look at one one paper I wrote, it's in my book Beyond the Big Bang, summarized, you know, for a general audience. I've disproven the big bang theory in 1986, showing that the data fit closer the idea of light losing energy as it travels through space rather than expansion. You know, in other words, the redshift not being due to expansion-
+I think that they are trying to get away from the big bang theory, so they come up with these alternatives. Yeah, it's if you look at one paper I wrote, it's in my book Beyond the Big Bang, summarized, you know, for a general audience. I've disproven the big bang theory in 1986, showing that the data fit closer the idea of light losing energy as it travels through space rather than expansion. You know, in other words, the redshift not being due to expansion-
 
 [02:24:41] Art Bell:  
 Yes.
@@ -1572,7 +1572,7 @@ Hi, Art. Doctor. Oh. This is Dennis in Oklahoma, and see, I got a couple of comm
 All right.
 
 [02:41:10] Caller 7 (Dennis):  
-First is like myths. I believe that to tell, I mean, they really-they tell a lot of truth, even though they're not like actual. They don't-they don't spell it like spell it out like a book. I mean, there's a lot of truth in myths and and and like zodiac, just like what the doctor's saying.
+First is like myths. I believe that to tell, I mean, they really-they tell a lot of truth, even though they're not like actual. They don't-they don't spell it like spell it out like a book. I mean, there's a lot of truth in myths and like zodiac, just like what the doctor's saying.
 
 [02:41:35] Art Bell:  
 Yes.
@@ -1761,7 +1761,7 @@ You think you can make one more hour?
 If I sound awake to you, yeah,
 
 [02:48:53] Art Bell:  
-You're you're you're doing fine.
+You're doing fine.
 
 [02:48:54] Paul LaViolette:  
 Okay.

@@ -334,7 +334,7 @@ Exactly. In other words, and see, in the William Moore book, they already had a 
 Well, again, Marshall, if anybody doubts the military's interest in cloaking, what do you think the F-117 is all about?
 
 [00:31:00] Marshall Barnes:  
-Oh yeah, I mean that was the the F-117 was based on a set of equations that came from a Russian scientist.
+Oh yeah, I mean that was the F-117 was based on a set of equations that came from a Russian scientist.
 
 [00:31:08] Art Bell:  
 Oh.
@@ -1009,7 +1009,7 @@ And that a lot of the people that were involved kind of disappeared or were inst
 All right, a lot of that should be traceable in records. In other words, people rarely disappear, and if they do, usually family members and other people try to find them. And there's a big stink. Shouldn't there have been a lot of that, Marshall?
 
 [01:14:12] Marshall Barnes:  
-Yeah. the The main thing I'm going to have to try to do is see what records I can find because the problem with records like that, or particularly with top secret project, is they can be destroyed, they can be lost. I mean, look what happened with Roswell, for example. Also, it looks like the crew that might have been involved with the experiment was a skeleton crew, which means they weren't really assigned to the boat; they weren't on the boat when it was commissioned. So that's going to be really, you know, like nearly impossible to try to track down. Although I do plan on trying to do that.
+Yeah. The main thing I'm going to have to try to do is see what records I can find because the problem with records like that, or particularly with top secret project, is they can be destroyed, they can be lost. I mean, look what happened with Roswell, for example. Also, it looks like the crew that might have been involved with the experiment was a skeleton crew, which means they weren't really assigned to the boat; they weren't on the boat when it was commissioned. So that's going to be really, you know, like nearly impossible to try to track down. Although I do plan on trying to do that.
 
 [01:14:42] Art Bell:  
 Well, I think the course of investigation you've taken is a good one. It's approached it from a different angle, as you say, instead of trying to go after the government, get them to admit what they're not going to admit. Take a different tact, and I think that's a good idea. East of the Rockies, you're on the air with Marshall Barnes. Hi.
@@ -2377,7 +2377,7 @@ Good morning to you.
 I'm calling from Eureka, and I want to tell you about a project I'm working on. And after that, if you have time, I have a question I want to ask you about transmitting DNA across the galaxy. But anyhow, I'm working on this project called Career Cards, and they're for kids. They're trading cards to give them an idea of what they want to be when they grow up. And I just like some positive thoughts out there because I'm having problems doing this all by myself. I have the first eight cards, and I'm trying to get the whole about 400 cards done and circulate them somehow, so kids will have something to look at besides other trading cards. And anyhow, my question is: Do you think it's possible that if we have the to make up the molecular information instead of transporting people or whatever, we could transport the molecular information that's being done through, you know, through lights, time, you know. I'm trying to say through a the speed of light or whatever.
 
 [02:19:45] Art Bell:  
-Well, there was a recent movie, sir, that was very interesting. It the premise of the movie was that molecular or DNA rather information was transmitted as a first contact message from beings from elsewhere. In other words, they sent down some simple mathematical messages first as first contact, and they gave us a little something like, oh, I forget what it was, a cure for cancer, something fairly impressive. The The second message they sent was a DNA encoding that the scientists should immediately implant in a human being, in a human embryo.
+Well, there was a recent movie, sir, that was very interesting. It the premise of the movie was that molecular or DNA rather information was transmitted as a first contact message from beings from elsewhere. In other words, they sent down some simple mathematical messages first as first contact, and they gave us a little something like, oh, I forget what it was, a cure for cancer, something fairly impressive. The second message they sent was a DNA encoding that the scientists should immediately implant in a human being, in a human embryo.
 
 [02:20:32] Caller 32:  
 Wow!
@@ -4027,7 +4027,7 @@ Okay. Now we should not get off that. We should not let anyone bring us to doubt
 No.
 
 [03:16:35] Caller 54 (Bob):  
-Okay. Now let's take. There are other things that we can know, and we need to get our little bag of knowledge and continue to add to that, and get those wild, hairy ideas, and leave those things in the realm of belief or mabys or they say or something like that. Nice talking to you, Art. Take care, sir. You're holding the road there, man. Well, see
+Okay. Now let's take. There are other things that we can know, and we need to get our little bag of knowledge and continue to add to that, and get those wild, hairy ideas, and leave those things in the realm of belief or maybes or they say or something like that. Nice talking to you, Art. Take care, sir. You're holding the road there, man. Well, see
 
 [03:16:59] Art Bell:  
 You later. That's right. Don't turn into roadkill. West of the Rockies, you're on the air.

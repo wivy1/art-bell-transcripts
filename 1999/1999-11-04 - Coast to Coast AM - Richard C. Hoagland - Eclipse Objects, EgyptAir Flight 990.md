@@ -164,7 +164,7 @@ That it will happen sometime in the future, not on Sunday, November 7th.
 Well, that's good news. Hold on, Richard. We'll do a little more. I'm Art Bell. This is Coast to Coast AM. Yeah, yeah, yeah. It is. How many of you remember this? Can you name the artist? Alright, don't touch touch that dial.
 
 [00:17:41] Unknown Speaker 1 (recording):  
-You're listening to the Twin Cities Talk Station, AM fifteen hundred KSTP.
+You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [00:18:35] Art Bell:  
 Just wailing. All the way.

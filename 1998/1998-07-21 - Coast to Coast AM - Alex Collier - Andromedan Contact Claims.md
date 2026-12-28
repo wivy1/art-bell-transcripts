@@ -94,7 +94,7 @@ How come?
 Well, because the dark side, as such, and there's great argument about this all the time, is physically on the other side. So night vision, while it can see in darkness, can't see through solid objects.
 
 [00:15:15] Caller 1 (Dan):  
-Right, but if if like say we're in a half moon,
+Right, but if like say we're in a half moon,
 
 [00:15:20] Art Bell:  
 Well,
@@ -2824,7 +2824,7 @@ During the day,
 at area code 303-215-1923. That's 303-215-1923. And if you want to give the address, go ahead. People are not good with addresses; it takes them a long time to write them down.
 
 [03:25:00] Alex Collier:  
-Okay. Well, if if you want to just you know, send $25 to 601 16th Street, a mailbox C244, that's in Golden, Colorado, 80401.
+Okay. Well, if you want to just you know, send $25 to 601 16th Street, a mailbox C244, that's in Golden, Colorado, 80401.
 
 [03:25:19] Art Bell:  
 Okay. And again, if they want to send you email, they can do that through your publisher. That address is Robinson R O B I N S O N J D, Japan Denmark at aol.com. Right,

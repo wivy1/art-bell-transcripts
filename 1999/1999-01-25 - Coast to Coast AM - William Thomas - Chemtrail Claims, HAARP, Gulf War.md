@@ -838,7 +838,7 @@ We've seen quite a few illnesses around Savannah River, Hanford, other places. I
 All right, I guess what we better do is take a minute of time waning here. You do have one book for sale. We've got that listed on the website, but you've done such a service tonight. I really want to force you into promoting your book a little bit. What is your current book?
 
 [01:11:23] William Thomas:  
-Well, I have several books, including Scorched Earth and Bringing the War Home is my latest big book. Both are available from Earth Pulse Press. Dr. Nick Begich. He can be reached toll free at 1-888-1-888-690-1277.
+Well, I have several books, including Scorched Earth and Bringing the War Home is my latest big book. Both are available from Earth Pulse Press. Dr. Nick Begich. He can be reached toll free at 1-888, 1-888-690-1277.
 
 [01:11:43] Art Bell:  
 Say it again slowly.

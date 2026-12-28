@@ -1184,7 +1184,7 @@ Well, yeah, of course evolution says you don't get something till you need it. B
 I mean anybody that's what I'm getting at.
 
 [01:26:10] Steve Grohman:  
-Anybody that has a child or has to unload something, or is in construction, or anything. I'm sure you wish you had two or three tails, an extra couple of hands here, you know, to say that we lost that thing because we didn't need it. That's just crazy, crazy. The coxics didn't house a tail. That's not where the tail came from. Once, you know, once.
+Anybody that has a child or has to unload something, or is in construction, or anything. I'm sure you wish you had two or three tails, an extra couple of hands here, you know, to say that we lost that thing because we didn't need it. That's just crazy, crazy. The coccyx didn't house a tail. That's not where the tail came from. Once, you know, once.
 
 [01:26:29] Art Bell:  
 And if humans were in our lifetime to begin to be born without an appendix, that would mess with your theory, wouldn't it?

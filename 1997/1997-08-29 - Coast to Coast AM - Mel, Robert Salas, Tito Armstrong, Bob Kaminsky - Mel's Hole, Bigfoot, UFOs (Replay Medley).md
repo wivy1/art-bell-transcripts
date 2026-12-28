@@ -2108,7 +2108,7 @@ Well, I was already asleep. My wife was listening to you, and she woke me up.
 Woke you up, eh? All right. There's a lot of confusion. People misheard the facts. Some people thought it was 50 yards in that you crawled, it wasn't. It was about, according to the fax, 50 feet. Correct.
 
 [01:32:19] Caller 14 (Bugs):  
-Right. Now this thicket was, oh, I would say about 50 feet wide by 100 150 feet long. It was in a draw, or ravine, or whatever you want to call it, and it you could not see down into it, but you there was no leaves, so you could see what was in front of you.
+Right. Now this thicket was, oh, I would say about 50 feet wide by 100, 150 feet long. It was in a draw, or ravine, or whatever you want to call it, and it you could not see down into it, but you there was no leaves, so you could see what was in front of you.
 
 [01:32:43] Art Bell:  
 All right. Let me take you back before this, if I can. The only part, and you may have heard me, or your wife may have heard me mention this, that I had a hard time was with was that the shot, the first shots that were taken, apparently were taken at night from about 100 yards, right? And I take it what you had in your sights was a biped of some sort, up on two legs, right?
@@ -2762,7 +2762,7 @@ Why would you want to read this to us?
 Well, let the people know that they have civil rights. Right to enforce a law that will keep people from taking their civil rights.
 
 [02:01:26] Art Bell:  
-A law that will. Well, I thought that was the Bill of the Bill of Rights.
+A law that will. Well, I thought that was the Bill of Rights.
 
 [02:01:34] Caller 19 (Paul):  
 Well, it's true, but this is out of the law books, Crime and Punishment.

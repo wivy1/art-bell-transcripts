@@ -215,7 +215,7 @@ Yeah, and if anyone in Montana, North Dakota, the Great Lakes, or other areas al
 All right, one more number, then we've got to go. Do you want to give out your fax number?
 
 [00:16:29] Linda Moulton Howe:  
-Yeah, thanks. It's area code two one five, four nine one, nine eight four two. And I will look forward for information.
+Yeah, thanks. It's area code 215-491-9842. And I will look forward for information.
 
 [00:16:43] Art Bell:  
 Linda, we got interrupted there at the end.

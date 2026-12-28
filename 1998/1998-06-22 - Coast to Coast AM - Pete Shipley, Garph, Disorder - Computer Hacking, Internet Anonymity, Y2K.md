@@ -3773,7 +3773,7 @@ At dis dot org.
 Yes. Dover at dis dot org.
 
 [03:33:34] Art Bell:  
-`Dis.org`. That's an interesting address, actually.
+`dis.org`. That's an interesting address, actually.
 
 [03:33:37] Pete Shipley:  
 Well, we're very disorganized here.
@@ -4109,7 +4109,7 @@ You mean following others' footsteps?
 And then claiming to be an original.
 
 [03:44:30] Art Bell:  
-Okay, so you-you guys think of yourselves as originals?
+Okay, so you guys think of yourselves as originals?
 
 [03:44:33] Pete Shipley:  
 I have done a lot of original work. I know Disorder has done quite original work. In fact, everybody on the phone here has done a lot of original work.

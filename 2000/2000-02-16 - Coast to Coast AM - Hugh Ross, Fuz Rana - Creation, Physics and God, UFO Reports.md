@@ -1489,7 +1489,7 @@ I'm not denying that there's creation beyond the 10 spacetime dimensions. I'm si
 Aha, that would be true. Gentlemen, we are just about out of time, and I want to be able to roll over again for people who would like information. There is your website. We presently have a link, but if you would please give the website address again.
 
 [02:39:29] Hugh Ross:  
-Yeah, that's reasons dot org, and we do offer a free newsletter on the latest scientific discoveries, giving evidences for the existence of God. And there is an eight hundred number. four eight two seven eight three six.
+Yeah, that's reasons dot org, and we do offer a free newsletter on the latest scientific discoveries, giving evidences for the existence of God. And there is an eight hundred number. 482-7836.
 
 [02:39:47] Art Bell:  
 Is there a charge for people involved with that?

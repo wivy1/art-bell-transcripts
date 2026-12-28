@@ -239,7 +239,7 @@ Right
 And tell me what Whiskey 105 was-a military exercise area of some sort.
 
 [00:17:21] Jim Sanders:  
-Right. The Cooperative Engagement Capability program, which was a $1 trillion program, literally to take the United States military into the 21st century, was tested because the Navy was the primary on this, and there was all these zones that are south of Long Island for doing different sorts of tests. And I got out of NASA of all places-the paperwork proving that there was six days worth of CEC exercises going on, starting that night when TWA Flight 800 was shot down. And there's little doubt that CEC was involved in this.
+Right. The Cooperative Engagement Capability program, which was a $1 trillion program, literally to take the United States military into the 21st century, was tested because the Navy was the primary on this, and there was all these zones that are south of Long Island for doing different sorts of tests. And I got out of NASA of all places-the paperwork proving that there was six days' worth of CEC exercises going on, starting that night when TWA Flight 800 was shot down. And there's little doubt that CEC was involved in this.
 
 [00:17:57] Art Bell:  
 So, what kind of assets, if that's the right word, would we have had in this area?

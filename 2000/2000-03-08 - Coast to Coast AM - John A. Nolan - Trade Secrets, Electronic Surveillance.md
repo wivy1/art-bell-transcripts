@@ -1864,7 +1864,7 @@ Confidential.
 Confidential. Now, confidential. I take it is available in bookstores.
 
 [01:46:46] John A. Nolan:  
-Yes, indeed. It's also available through your website, right? Through that `Amazon.com` link, I think.
+Yes, indeed. It's also available through your website, right? Through that `amazon.com` link, I think.
 
 [01:46:52] Art Bell:  
 Where? What is the regular on the shelf price for your book?

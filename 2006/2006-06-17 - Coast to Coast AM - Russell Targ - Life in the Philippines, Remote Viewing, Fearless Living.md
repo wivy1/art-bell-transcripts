@@ -1083,7 +1083,7 @@ Hello, Art and Russell.
 Hi.
 
 [02:28:32] Caller 18:  
-Yeah, I'm a psychic myself, and I've been psychic all my life. It's just that in past ten fifteen years, I've been experiencing a lot more. I predict nature. I can't read minds. I basically can feel and sense earthquakes and volcanoes when they're going to happen. I predicted nine eleven and also the tsunami that happened. Well,
+Yeah, I'm a psychic myself, and I've been psychic all my life. It's just that in past ten, fifteen years, I've been experiencing a lot more. I predict nature. I can't read minds. I basically can feel and sense earthquakes and volcanoes when they're going to happen. I predicted nine eleven and also the tsunami that happened. Well,
 
 [02:28:59] Art Bell:  
 Nine eleven. Wait a minute. Nine eleven was not a natural event.

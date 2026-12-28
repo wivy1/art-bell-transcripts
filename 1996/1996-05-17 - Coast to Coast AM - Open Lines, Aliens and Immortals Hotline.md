@@ -2157,7 +2157,7 @@ There was a group of them that got caught in a cave cave in, you know, under the
 Sure.
 
 [01:52:04] Caller 30 (Wendy):  
-And they found them, and they had all the blood sucked out of them, and they could the the fangs were making marks on the on the like bones, and they thought it was vampire bats, but as you said, the vampires don't bats don't suck the blood.
+And they found them, and they had all the blood sucked out of them, and they could the fangs were making marks on the on the like bones, and they thought it was vampire bats, but as you said, the vampires don't bats don't suck the blood.
 
 [01:52:19] Art Bell:  
 No, they actually don't. And whatever this is is doing that.

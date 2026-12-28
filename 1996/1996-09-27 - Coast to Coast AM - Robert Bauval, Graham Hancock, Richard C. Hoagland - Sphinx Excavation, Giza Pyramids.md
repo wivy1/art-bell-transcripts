@@ -119,7 +119,7 @@ Well, Dr. El-Baz, I was able to demonstrate to Joe Schor is a pivotal figure con
 I would like to state immediately in response to that, Richard, that we cannot be party to anything about which the public is not fully informed. That may be naive; it may not be geopolitical, but we think that absolute honesty and openness and public accountability are essential in this matter.
 
 [00:19:26] Art Bell:  
-All right, gentlemen, let's hold it right there. It's obvious where we're going from there, at least it is to me. And so we'll pick up on that exact point when we come back. I'm Art Bell. This is the CBC Radio Network. Don't forget, we're going to Egypt next year. If you want to be part of it and come along, if you're on the East Coast, call 800-624-7779. Midwest 800-633-2732. In the West 800-848-7120 9 a.m. Sunday or 8 a.m. Monday morning. We'll be right back.
+All right, gentlemen, let's hold it right there. It's obvious where we're going from there, at least it is to me. And so we'll pick up on that exact point when we come back. I'm Art Bell. This is the CBC Radio Network. Don't forget, we're going to Egypt next year. If you want to be part of it and come along, if you're on the East Coast, call 800-624-7779. Midwest 800-633-2732. In the West 800-848-7120, 9 a.m. Sunday or 8 a.m. Monday morning. We'll be right back.
 
 [00:20:47] Ross Mitchell (recording):  
 This is the CBC Radio Network.

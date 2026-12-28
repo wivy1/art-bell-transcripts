@@ -2828,7 +2828,7 @@ Well, we're pretty ornery up here.
 I know,
 
 [02:24:40] Wayne Green:  
-And part of the state constitution says that one one of the one of the one of the sections of the constitution says that if you see things are wrong, it is your duty as a citizen to do something about it.
+And part of the state constitution says that one of the sections of the constitution says that if you see things are wrong, it is your duty as a citizen to do something about it.
 
 [02:24:54] Art Bell:  
 Mm-hmm. And so, what's happening there in New Hampshire? Got a big secession movement going on? Do you?

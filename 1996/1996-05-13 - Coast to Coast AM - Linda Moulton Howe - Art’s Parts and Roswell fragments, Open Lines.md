@@ -419,7 +419,7 @@ No, but I'm not really sure that who to vote for. I probably vote Libertarian ju
 I wish I had a good argument against that. I mean, Bob Dole is arguably different than Bill Clinton, but in the final, the true, really at the end of the road, I'm not sure there is a gigantic difference or that there would be. So I have the same feelings, and the American people just sort of seem disenchanted, as if, oh well, what can I do?
 
 [00:39:44] Caller 9 (David):  
-Yeah, you know, and when Bill Clinton he first took office, he was promising to give us a bunch of jobs, you know, sort of like a a new new deal, rebuilding our infrastructure, and I never heard anything about that after he got elected, and there were all kinds of promises made during his campaign, you know, and I was kind of excited about that whole thing, and it just fizzled out, you know.
+Yeah, you know, and when Bill Clinton he first took office, he was promising to give us a bunch of jobs, you know, sort of like a new new deal, rebuilding our infrastructure, and I never heard anything about that after he got elected, and there were all kinds of promises made during his campaign, you know, and I was kind of excited about that whole thing, and it just fizzled out, you know.
 
 [00:40:07] Art Bell:  
 Right, I know, sir.
@@ -1196,7 +1196,7 @@ Yes, I hear you.
 All right. So we were on the smaller pieces, and you said they weighed 160 grams each.
 
 [01:30:39] Linda Moulton Howe (recording):  
-Yeah, the five, and out of the ten pieces that you sent, eight of the ten had a common denominator of each being 6 millimeters wide. So there were five that were perfectly square. There were two elliptical that were 6 millimeters by 8 millimeters, and the circle was 6 millimeters in diameter. So 6 millimeter seemed to be a constant at least in some of these dimensions. Now on the we'll call it the the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual that anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawed off from something that's unknown. He thought that was strange that it should measure so exactly, and the last piece is the approximately two and three eighths inches by one and fifteen sixteenths inches, not square, almost square. We'll call it the vent. It is a this small, very very thin object with very thin slits-
+Yeah, the five, and out of the ten pieces that you sent, eight of the ten had a common denominator of each being 6 millimeters wide. So there were five that were perfectly square. There were two elliptical that were 6 millimeters by 8 millimeters, and the circle was 6 millimeters in diameter. So 6 millimeter seemed to be a constant at least in some of these dimensions. Now on the we'll call it the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual that anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawed off from something that's unknown. He thought that was strange that it should measure so exactly, and the last piece is the approximately two and three eighths inches by one and fifteen sixteenths inches, not square, almost square. We'll call it the vent. It is a this small, very very thin object with very thin slits-
 
 [01:31:53] Art Bell (recording):  
 Yes.
@@ -2122,7 +2122,7 @@ Yeah.
 Let me see here.
 
 [02:24:37] Caller 45:  
-I've got four three eight double O six zero.
+I've got 438-0060.
 
 [02:24:40] Art Bell:  
 All right. It's 438-0060, 1-800-438-0060.

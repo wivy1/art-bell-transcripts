@@ -1918,7 +1918,7 @@ Like something is just going right through them, and I'm the one that's facing i
 Oh sh-
 
 [02:04:07] Caller 18:  
-I'm going, "What in the hell was that?" He goes, "Oh, it's just the beginning. You don't know about this ship." And there was nobody else in there but us two, and we had already looked everywhere. Right? We were going through making our inventory. He goes, “Come on, I'm going to show you something else.” So we go into this other void that's completely empty, except over on one one of the bulkheads, one of the walls, there was a former hatch there, but it was all bolted down.
+I'm going, "What in the hell was that?" He goes, "Oh, it's just the beginning. You don't know about this ship." And there was nobody else in there but us two, and we had already looked everywhere. Right? We were going through making our inventory. He goes, “Come on, I'm going to show you something else.” So we go into this other void that's completely empty, except over on one of the bulkheads, one of the walls, there was a former hatch there, but it was all bolted down.
 
 [02:04:35] Art Bell:  
 Right.

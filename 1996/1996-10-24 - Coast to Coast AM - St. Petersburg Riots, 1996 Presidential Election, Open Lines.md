@@ -82,7 +82,7 @@ Do you want it? It's area code seven zero two.
 Got that part?
 
 [00:19:28] Art Bell:  
-Oh, good. Seven two seven. eight four, nine nine. Great. And what pray tell does it say?
+Oh, good. 727-8499. Great. And what pray tell does it say?
 
 [00:19:37] Caller 2 (Tim):  
 Well, I'll just send it to you, and you can read it. How's that?
@@ -3979,7 +3979,7 @@ Art, hi.
 Hi.
 
 [02:52:45] Caller 52 (Rick):  
-Rick. KPNW. Eleven twenty. Eugene, Oregon.
+Rick. KPNW. 1120. Eugene, Oregon.
 
 [02:52:48] Art Bell:  
 That was Rick, right? Not a mutated frog sound.

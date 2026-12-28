@@ -1375,7 +1375,7 @@ I think some of the other chain bookstores are as well. I know because I know I'
 All right, go ahead. Let's hear it.
 
 [01:35:22] Alan Hale:  
-One eight hundred three eight zero seven three two three. That's off the top of my head. I'm about 98% certain that that's correct.
+1-800-380-7323. That's off the top of my head. I'm about 98% certain that that's correct.
 
 [01:35:31] Art Bell:  
 Oh boy, it better be correct.
@@ -3303,7 +3303,7 @@ Who? Wait a minute. Who's telepathic?
 Aliens. Aliens? You know, I was I was you know doing stories. I was reading.
 
 [02:56:06] Art Bell:  
-How did you How did you come to that conclusion?
+How did you come to that conclusion?
 
 [02:56:09] Caller 28 (Dan):  
 Well, I had read from about accounts that people Have been abducted that they never spoke linguistically, but more like telepathy.

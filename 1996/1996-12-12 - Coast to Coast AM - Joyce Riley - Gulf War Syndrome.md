@@ -1362,7 +1362,7 @@ Take care. That's Joyce Riley, folks. All right. If you would like a copy of thi
 You're not going to believe this. You're just not going to believe it. But I'm afraid we've got the proof. Coming up in a moment, Joyce Riley was absolutely correct, and we've got the proof. We'll get to all that in a moment.
 
 [02:16:16] Art Bell:  
-Do you remember when Robert Morning Sky, a couple of mornings ago, said men and women will be confused by a fog, or a blanket that comes over them? Do you remember that? Let me read you something that I just got from Jean in Salem, Oregon. Art, I just looked it up. Fifty U.S. Code S fifteen twenty says the DOD may conduct tests involving the use of chemical or biological agents on civilian populations. All that the statute requires before these tests may be conducted is that one, the Armed Services Committees of both houses of Congress are notified, and two, that the test may not begin until 30 days after local civilian officials are notified. The statute does not define local officials, nor does it require notification to the public. Now, this is so incredible that my inclination, when Joyce said it, and even now, would be to say, "I don't believe it. That's insanity. I don't believe it." Well, if you go up to my web page right now, we already have a link in to the Cornell Law School, which I'm sorry to say will verify everything I just said. You can read it for yourself. You can read it for yourself. The link is on my web page now. God, have we lost our damn minds? Have we truly lost our minds? Why in God's name would there be a provision allowing chemical and biological testing on U.S. civilian populations-have they lost their minds? Go take a look, make a copy, show it to your friends, frame it. I swear to God, I don't know what's going on around here anymore. I really don't know what's going on anymore. I just can't believe this could be true, and yet it's true. Don't take my word for it. Thank God for the internet. I'm beginning to think it's the only defense we've got against general insanity. Somebody must have brought insanity back. Maybe that's spreading as a communicable disease. Insanity. Their minds. I just, you know, I don't know what to say about this. Except go see for yourself. Open lines, I guess. West of the Rockies, you're on the air. Hello. Hello.
+Do you remember when Robert Morning Sky, a couple of mornings ago, said men and women will be confused by a fog, or a blanket that comes over them? Do you remember that? Let me read you something that I just got from Jean in Salem, Oregon. Art, I just looked it up. 50 U.S. Code S 1520 says the DOD may conduct tests involving the use of chemical or biological agents on civilian populations. All that the statute requires before these tests may be conducted is that one, the Armed Services Committees of both houses of Congress are notified, and two, that the test may not begin until 30 days after local civilian officials are notified. The statute does not define local officials, nor does it require notification to the public. Now, this is so incredible that my inclination, when Joyce said it, and even now, would be to say, "I don't believe it. That's insanity. I don't believe it." Well, if you go up to my web page right now, we already have a link in to the Cornell Law School, which I'm sorry to say will verify everything I just said. You can read it for yourself. You can read it for yourself. The link is on my web page now. God, have we lost our damn minds? Have we truly lost our minds? Why in God's name would there be a provision allowing chemical and biological testing on U.S. civilian populations-have they lost their minds? Go take a look, make a copy, show it to your friends, frame it. I swear to God, I don't know what's going on around here anymore. I really don't know what's going on anymore. I just can't believe this could be true, and yet it's true. Don't take my word for it. Thank God for the internet. I'm beginning to think it's the only defense we've got against general insanity. Somebody must have brought insanity back. Maybe that's spreading as a communicable disease. Insanity. Their minds. I just, you know, I don't know what to say about this. Except go see for yourself. Open lines, I guess. West of the Rockies, you're on the air. Hello. Hello.
 
 [02:19:31] Caller 19:  
 I'm on the air.
@@ -2448,7 +2448,7 @@ I don't know. How do you do that? I mean, isn't there this little Constitution t
 I think maybe that might be something worth investigating as to whether this is a bona fide statute that is something that gives somebody a go-ahead to be able to do this sort of a thing. Well, it's very mind boggling.
 
 [03:19:49] Art Bell:  
-Yeah, it's fifty USC S fifteen twenty.
+Yeah, it's 50 USC S 1520.
 
 [03:19:53] Caller 42 (Josie):  
 Yeah, and I I'm going to follow up on that. But in the meantime, I would suggest that it's true about what that lady said about the FDA rating offices of anyone using holistic methods.
@@ -2490,7 +2490,7 @@ Hello, Mike.
 Yeah, God, I just heard about that DOD thing. That, was it fifty? What was the year?
 
 [03:21:21] Art Bell:  
-Fifty USC S fifteen twenty.
+50 USC S 1520.
 
 [03:21:25] Caller 44 (Mike):  
 Gosh.

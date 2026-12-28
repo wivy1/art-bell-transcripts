@@ -2302,7 +2302,7 @@ It makes you reflective, doesn't it?
 Yes, it does.
 
 [02:16:03] Art Bell:  
-Thanks, Dave. In other words, in other words, that's animation of the dead. That's coming to life from death. Three and a quarter hours, folks. That's coming to life from death. Now it's gonna. It takes a while to sink in. You know the importance of this story. It's so outlandish that I think a lot of people simply don't believe it. You know, they will attribute it to anything but a miracle. They will attribute it to doctors who did not read weak but still remaining life signs or something or another. But that's bolderdash. These were top notch physicians. There was no mistake made. This child was without life, and then life came. Now, you let that one roll around in the noggin for a while. East of the Rockies, you're on the air.
+Thanks, Dave. In other words, in other words, that's animation of the dead. That's coming to life from death. Three and a quarter hours, folks. That's coming to life from death. Now it's gonna. It takes a while to sink in. You know the importance of this story. It's so outlandish that I think a lot of people simply don't believe it. You know, they will attribute it to anything but a miracle. They will attribute it to doctors who did not read weak but still remaining life signs or something or another. But that's balderdash. These were top notch physicians. There was no mistake made. This child was without life, and then life came. Now, you let that one roll around in the noggin for a while. East of the Rockies, you're on the air.
 
 [02:17:11] Caller 31 (James):  
 Art, this is James in Oklahoma City. Have you heard about the discovery of the dwarf star?

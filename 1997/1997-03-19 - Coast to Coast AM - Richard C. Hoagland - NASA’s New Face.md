@@ -236,7 +236,7 @@ AM 1500 KSTP.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:23:58] Art Bell:  
-Well, good morning. I love the way this commercial starts. If you're over forty and want to feel like you're twenty again, listen to me because this message is for you. I mean, would we ask if you're twenty and want to feel forty, or how about fifty or sixty? This is for you. No one would. The number again: one eight hundred nine two one three thousand. Back now to Manhattan and Richard C. Hoagland. Richard. Mhm. The ozone. So we've got the ozone layer. Or yeah,
+Well, good morning. I love the way this commercial starts. If you're over forty and want to feel like you're twenty again, listen to me because this message is for you. I mean, would we ask if you're twenty and want to feel forty, or how about fifty or sixty? This is for you. No one would. The number again: 1-800-921-3000. Back now to Manhattan and Richard C. Hoagland. Richard. Mhm. The ozone. So we've got the ozone layer. Or yeah,
 
 [00:24:44] Richard C. Hoagland:  
 I mean ozone is life is not possible without ozone, and ozone is not possible without life. In fact, one of the interesting things about this new rash of planets.
@@ -953,7 +953,7 @@ All perceptive
 Comment. Yeah, I'm hoping the court is going to be 21st century minded and realize that since most of the we're getting far afield here, but most of the pornography, which is the scare tactic, is coming at us from foreign sources anyway. You could make all the laws and tie up every person in the United States tight as a drum, and you'd still have a problem with children and pornography and things that some people don't want them to see.
 
 [01:14:44] Art Bell:  
-Since we're far afield, let me stay keep you there for one second with regard to the internet. Michael Crichton's new book, I don't know if you've had a chance to read it, the follow up to Jurassic Park, has one passage in it that is devastatingly interesting. In it, Richard, his hypothesis is that the internet will actually slow evolution. He says that if you take a small desert island and you put a few animals on it, they will evolve very quickly, and they will come up with separate ideas and solutions, and they will be enterpreneurish and they will get things done because they must. But if you put many, many, many, many birds on, giving them all the same ideas, and the internet will get you know people in India and Moscow and Beijing and Washington will have and share the same top ten ideas. It will actually slow evolution.
+Since we're far afield, let me stay keep you there for one second with regard to the internet. Michael Crichton's new book, I don't know if you've had a chance to read it, the follow up to Jurassic Park, has one passage in it that is devastatingly interesting. In it, Richard, his hypothesis is that the internet will actually slow evolution. He says that if you take a small desert island and you put a few animals on it, they will evolve very quickly, and they will come up with separate ideas and solutions, and they will be entrepreneurish and they will get things done because they must. But if you put many, many, many, many birds on, giving them all the same ideas, and the internet will get you know people in India and Moscow and Beijing and Washington will have and share the same top ten ideas. It will actually slow evolution.
 
 [01:15:47] Richard C. Hoagland:  
 He's wrong. He's dead ass wrong.
@@ -1523,7 +1523,7 @@ At `www.halebopp.com`. There are a series of images taken by Michael Palermiti, 
 The Van Flandern model.
 
 [01:54:31] Richard C. Hoagland:  
-The third and fifth frames have been processed using an unsharp masking function. That's a computer algorithm to bring out the individual nuclei. Palermiti had first noted the nuclear region to be divided into nuclei on approximately February 4th, 97, then further subdivided into four nuclei on March 2nd, 97. He then noted six individual nuclei on March 8th, as indicated in the image above, but only four on March 11th. Although poor to average weather conditions prevailed at the time, the much-reported ripple wave pattern emanating from the nuclear region is also noted on some of the images. No recent reports on the comet have alluded to fragmentation of the nucleus.
+The third and fifth frames have been processed using an unsharp masking function. That's a computer algorithm to bring out the individual nuclei. Palermiti had first noted the nuclear region to be divided into nuclei on approximately February 4th, '97, then further subdivided into four nuclei on March 2nd, '97. He then noted six individual nuclei on March 8th, as indicated in the image above, but only four on March 11th. Although poor to average weather conditions prevailed at the time, the much-reported ripple wave pattern emanating from the nuclear region is also noted on some of the images. No recent reports on the comet have alluded to fragmentation of the nucleus.
 
 [01:55:16] Art Bell:  
 Okay.

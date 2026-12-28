@@ -3494,7 +3494,7 @@ There were over 50 cameras involved. But can I quote my reference here to you? I
 Well, but you're building on a base that I'm unable to verify. I don't recall Bob Shell is having said that.
 
 [03:14:28] Caller 29 (Ed):  
-Well, and maybe if you would like, I can give you the the name that, uh, was
+Well, and maybe if you would like, I can give you the name that, uh, was
 
 [03:14:34] Art Bell:  
 No, no, no, no, no, don't.

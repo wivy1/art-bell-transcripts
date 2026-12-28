@@ -1118,7 +1118,7 @@ I have heard that too. I couldn't give you any type of an official on that, but 
 If you were in charge of having to deal with this, would you take the attitude of just sort of, in effect, surrounding them, or having a standoff and just waiting till hell freezes over, if necessary, so that it can end peacefully, or how would you handle it?
 
 [01:26:53] Caller 15:  
-Well, I think that what's being done is the correct way. There's a good quote in in Billings paper that that stated that taking Leroy Schweitzer away from the Freemen was like having half of your brain removed. That's a quote out of the Billings Gazette, and I think that's a good quote. Him and Mister Peterson were both spearheading this. They're the the mouthpieces for them folks up there.
+Well, I think that what's being done is the correct way. There's a good quote in in Billings paper that that stated that taking Leroy Schweitzer away from the Freemen was like having half of your brain removed. That's a quote out of the Billings Gazette, and I think that's a good quote. Him and Mister Peterson were both spearheading this. They're the mouthpieces for them folks up there.
 
 [01:27:26] Art Bell:  
 So, in other words, it may sort of fall apart given a little bit of time without their presence.
@@ -2053,7 +2053,7 @@ You know, I mean, that people say the same thing about the-
 Excuse me.
 
 [02:13:49] Caller 25 (Jim):  
-Constitution, but I also look at that as if it's just the- the base.
+Constitution, but I also look at that as if it's just the base.
 
 [02:13:52] Caller 24 (Bob):  
 Have you researched their side? Have you opened up the books and seen what they have read?

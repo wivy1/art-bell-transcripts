@@ -409,7 +409,7 @@ The diameter.
 Yeah.
 
 [00:35:52] Art Bell:  
-Seems to me it's 24, 25. Oh, that would be the circumference. 24, 25,000 miles. So what? 12,000 miles-
+Seems to me it's 24, 25. Oh, that would be the circumference. 24, 25 thousand miles. So what? 12,000 miles-
 
 [00:36:01] Caller 5 (Jack):  
 Yeah.

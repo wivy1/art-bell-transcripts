@@ -878,7 +878,7 @@ And I knew it was unusual because that's not a flight pattern. You would never s
 Right.
 
 [00:54:26] Monica Watson:  
-So I knew that it was something odd and huge, and I you know I'm I was a skeptic for sure, and I just couldn't make out what it was. So I think I probably stood there for ten fifteen seconds before I finally decided to run inside and get the rest of my family.
+So I knew that it was something odd and huge, and I you know I'm I was a skeptic for sure, and I just couldn't make out what it was. So I think I probably stood there for ten, fifteen seconds before I finally decided to run inside and get the rest of my family.
 
 [00:54:41] Art Bell:  
 And that was how many more people?
@@ -1100,7 +1100,7 @@ Yeah, it does because it was the shape of a boomerang, so you could see where th
 All right. Well, you would have been seeing it from different angles, I presume, Stacey. Okay, so you've got a total of five lights now.
 
 [01:06:11] Stacey Rhodes:  
-Yes, we've got a total of five lights, and it's still north northwest of us. But then it came right over I ten, and we're heading north on I ten, going 80 miles an hour. And the nose of this craft finally came over the roof of my car, and we had a straight on view of it.
+Yes, we've got a total of five lights, and it's still north northwest of us. But then it came right over I-10, and we're heading north on I-10, going 80 miles an hour. And the nose of this craft finally came over the roof of my car, and we had a straight on view of it.
 
 [01:06:30] Art Bell:  
 Really?

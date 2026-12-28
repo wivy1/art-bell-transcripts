@@ -1155,7 +1155,7 @@ Well, before
 I, on the other hand, am not.
 
 [01:16:54] Art Bell:  
-Yes, before you make an allegation otherwise, do you have one centilla of proof that it was not a suicide?
+Yes, before you make an allegation otherwise, do you have one scintilla of proof that it was not a suicide?
 
 [01:17:01] Caller 20 (Patrick):  
 Right.
@@ -1812,7 +1812,7 @@ Well, do you agree that there should not be a racial mixture that the races shou
 I guess half of me should go back to Ireland, the other half should go back to Germany. No,
 
 [01:45:16] Caller 25 (Jim):  
-I believe in freedom. Also, I just think that I would like to go back to literacy tests and you know the the Pew Charitable Trust.
+I believe in freedom. Also, I just think that I would like to go back to literacy tests and you know the Pew Charitable Trust.
 
 [01:45:29] Art Bell:  
 What you said. What you said at the beginning of this conversation was you believed whites should rule. Your words.

@@ -1002,7 +1002,7 @@ Oh, I wasn't done. I was gonna get you even more.
 Okay.
 
 [01:23:06] Art Bell:  
-But but you must admit, in the spectrum, there is that thing arose by any other name. It's still in the spectrum.
+But but you must admit, in the spectrum, there is that thing, a rose by any other name. It's still in the spectrum.
 
 [01:23:12] Matthew Alper:  
 Okay. But see, no, in the spectrum, there's a wavelength.

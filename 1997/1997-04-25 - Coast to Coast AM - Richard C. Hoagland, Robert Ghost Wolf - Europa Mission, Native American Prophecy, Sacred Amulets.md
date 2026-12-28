@@ -545,7 +545,7 @@ Well, if I were Koppel, I would want to get somebody from NASA on the hot seat t
 I can't wait. Can you? And the faxes that the American people listening to you tonight deliver to Ted Koppel for Monday morning will determine, in major part, how aggressive and how fast he wants to get those answers.
 
 [00:50:28] Art Bell:  
-All right. So fax, don't email because they can ignore email too easily. Fax CNN. You can get CNN's fax number by calling area code two zero two five five five one two one two. Oh, that
+All right. So fax, don't email because they can ignore email too easily. Fax CNN. You can get CNN's fax number by calling area code 202-555-1212. Oh, that
 
 [00:50:40] Richard C. Hoagland:  
 Is that's ABC News in Washington.
@@ -557,7 +557,7 @@ Well, that's ABC News.
 Two zero two is the Washington area code.
 
 [00:50:46] Art Bell:  
-Oh, five five five one two one two, right?
+Oh, 555-1212, right?
 
 [00:50:48] Richard C. Hoagland:  
 Mm
@@ -1967,7 +1967,7 @@ There are still many questions surrounding the lost missiles that ended up in Te
 The FBI says Ohio truck driver Ronald Coy has been found, and so has the cargo of Air Force training missiles. He was hauling the missiles from Georgia to New Mexico when his truck disappeared. An employee of Ranger Building Supply just west of Fort Worth says he offloaded the missiles and agreed to hold them overnight. When the driver said he needed to make repairs to his rig, the driver never returned. The driver may also face criminal charges. Kim Taylor, USA Radio News.
 
 [03:57:59] Dave Michaels:  
-Authorities say they have recovered human remains at the crash site of a missing A-10 warplane in Colorado. Air Force spokesman said investigators plan to perform DNA tests on the remains to determine if they belong to the pilot, Captain Craig Button. Said results from identification tests should be known within 72 hours. This is USA Radio News. Have you checked the condition of your roof lately? Maybe it needs to be totally replaced. Now's a great time to call Sears Roofing, A Sears authorized expert will examine your roof and give you a free estimate. Call one eight hundred four five two sixty two hundred now. Sears Roofing is sold, furnished, and installed by Diamond Exteriors, a Sears authorized contractor. So you get expert installation guaranteed. Not available in all areas. Call Sears Roofing for more details at one eight hundred four five two sixty two hundred. eight hundred four five two sixty two hundred. Trustees for Medicare predicted again that the program's hospital trust fund would be bankrupt in the year 2001 without major reforms. Republican Congressman Dan Miller agrees.
+Authorities say they have recovered human remains at the crash site of a missing A-10 warplane in Colorado. Air Force spokesman said investigators plan to perform DNA tests on the remains to determine if they belong to the pilot, Captain Craig Button. Said results from identification tests should be known within 72 hours. This is USA Radio News. Have you checked the condition of your roof lately? Maybe it needs to be totally replaced. Now's a great time to call Sears Roofing, A Sears authorized expert will examine your roof and give you a free estimate. Call 1-800-452-6200 now. Sears Roofing is sold, furnished, and installed by Diamond Exteriors, a Sears authorized contractor. So you get expert installation guaranteed. Not available in all areas. Call Sears Roofing for more details at 1-800-452-6200. 800-452-6200. Trustees for Medicare predicted again that the program's hospital trust fund would be bankrupt in the year 2001 without major reforms. Republican Congressman Dan Miller agrees.
 
 [03:59:05] Dan Miller (recording):  
 But Medicare is something we we all agree on. I have to say that you know Democrats want to save Medicare too. Now they may have a little different form and structure to it than we want, but the idea we need to preserve it and protect it and keep it for future generations. Part A is the one that's got the trust fund. That's paid by a payroll tax. That's the one where, starting two years ago, the amount of tax revenue coming in were were less than the amount of money being paid out, and so that's the reason the reserve is going to be totally exhausted here.

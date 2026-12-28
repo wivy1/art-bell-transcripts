@@ -8,7 +8,7 @@
 It's about three minutes and 10 seconds. It comes out of Luke Air Force Base within hours of the event over Phoenix. Here we go.
 
 [00:00:08] Peter Davenport (recording):  
-Let me start the tape and I'll put a time mark on. For the record, it's 03:20 hours on Friday, the 14th of March, 97. I'm talking with a gentleman who's just calling from Phoenix. Okay, sir, go ahead.
+Let me start the tape and I'll put a time mark on. For the record, it's 03:20 hours on Friday, the 14th of March, '97. I'm talking with a gentleman who's just calling from Phoenix. Okay, sir, go ahead.
 
 [00:00:19] Unknown Speaker 1 (recording):  
 That’s correct. Luke Air Force Base is actually in [unclear: Litchfield]. I got off shift about 30 minutes ago. At 8:15, the ready alert at Luke Air Force Base, which is the two F-15s that we keep on ready alert. They're part of the Air Force One and Air Force Two protection group, protecting when they come west of the Rocky Mountains whenever the president or any dignitary is on board. 

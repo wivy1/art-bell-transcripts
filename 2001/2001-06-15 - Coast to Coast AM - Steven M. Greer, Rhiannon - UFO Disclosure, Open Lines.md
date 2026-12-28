@@ -2582,7 +2582,7 @@ Let you know, I am a military weather forecaster.
 Okay.
 
 [03:02:25] Caller 28:  
-And I've seen bits and pieces of effects like this, and what we are seeing is, first of all, we have the upper cloud deck, and that's pretty much a altostratus cloud deck, approximately about 18 to 20,000 feet.
+And I've seen bits and pieces of effects like this, and what we are seeing is, first of all, we have the upper cloud deck, and that's pretty much a altostratus cloud deck, approximately about 18 to 20 thousand feet.
 
 [03:02:44] Art Bell:  
 All right.

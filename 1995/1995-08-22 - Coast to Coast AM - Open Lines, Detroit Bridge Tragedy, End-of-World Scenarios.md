@@ -2311,7 +2311,7 @@ Well, that might be all right for a period of time.
 Yeah, I think that when it came down to it, and you knew you only had a map for certain amount of time, the things that were important in life would come out.
 
 [02:28:40] Art Bell:  
-He says, "Then Hale-Bopp." The the emphasis makes such a difference. All right, we'll be right back.
+He says, "Then Hale-Bopp." The emphasis makes such a difference. All right, we'll be right back.
 
 [02:30:48] Ross Mitchell (recording):  
 Radio Network.

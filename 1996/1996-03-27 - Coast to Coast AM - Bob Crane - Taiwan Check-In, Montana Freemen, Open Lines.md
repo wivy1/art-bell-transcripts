@@ -1134,7 +1134,7 @@ Okay. I think it's kind of amusing that you and some of these federal sheep call
 Federal sheep?
 
 [01:36:18] Caller 10:  
-Yeah, are perfectly willing to entertain a ridiculous idea like bug-eyed aliens shanghaying people out of their beds and carting them off to the mothership, but they totally dismiss the idea that the federal government is becoming ever more unconstitutional and tyrannical.
+Yeah, are perfectly willing to entertain a ridiculous idea like bug-eyed aliens shanghaiing people out of their beds and carting them off to the mothership, but they totally dismiss the idea that the federal government is becoming ever more unconstitutional and tyrannical.
 
 [01:36:35] Art Bell:  
 You think that this attention being paid to the so-called Freemen is the bug-eyed government tyrannically descending on poor innocent citizens? Is that about it?

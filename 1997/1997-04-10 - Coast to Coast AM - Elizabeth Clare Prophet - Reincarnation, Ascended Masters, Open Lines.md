@@ -1028,7 +1028,7 @@ So then you don't hold yourself out as the only conduit to what's ahead.
 Every single person on earth has a conduit directly to God. They don't need me as an intercessor.
 
 [01:34:13] Art Bell:  
-Well, I hope the audience is sitting out there and really hearing this, and I trust a lot of my audience is. First-time caller line, you're on the air with a do the wild thing. It's seven o two seven two seven one two nine five. My friend, that's the one thing I can't let you do. Please do not give your last name on the air. Okay. So let's try it again. Just give us your first name and where you are.
+Well, I hope the audience is sitting out there and really hearing this, and I trust a lot of my audience is. First-time caller line, you're on the air with a do the wild thing. It's 702-727-1295. My friend, that's the one thing I can't let you do. Please do not give your last name on the air. Okay. So let's try it again. Just give us your first name and where you are.
 
 [01:34:35] Caller 5 (Chris):  
 My name is Chris. I'm from Houston, Texas.

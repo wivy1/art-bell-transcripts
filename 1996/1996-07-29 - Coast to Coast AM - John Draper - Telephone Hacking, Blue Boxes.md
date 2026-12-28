@@ -5262,7 +5262,7 @@ Cloning,
 Yeah. Yeah, that is a problem. There's all kinds of ways that people are trying to prevent that, like having a digital signature or an analog signature of your radio.
 
 [03:09:48] Art Bell:  
-The the captain has not fooled with cloning, of course.
+The captain has not fooled with cloning, of course.
 
 [03:09:55] John Draper:  
 Um.

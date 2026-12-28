@@ -1361,7 +1361,7 @@ Yeah.
 Do you know what it is?
 
 [01:20:16] Kathleen Keating:  
-I think it's $25 for both, or 13.95 for gates or the final warning singularly.
+I think it's $25 for both, or $13.95 for gates or the final warning singularly.
 
 [01:20:24] Art Bell:  
 Yeah, ah, it says $13.95 each. So if they've done that, they really have reduced it.

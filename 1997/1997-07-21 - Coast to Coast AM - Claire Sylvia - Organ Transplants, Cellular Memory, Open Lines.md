@@ -769,7 +769,7 @@ Okay. Do you remember the town years ago, about 1985, when those killers were th
 No.
 
 [00:52:52] Caller 15 (Dorothy):  
-You don't remember that? Well, your radio show was just about starting then, probably three years into it. And these killers had up the road about 3 miles. They had a concrete bunker and had all these people killed, murdered, and they buried them up. And the police caught them one day them one day driving away, and arrested one. But one took a cyanide pill, which was Leonard Lake, and he died a horrible death in the hospital.
+You don't remember that? Well, your radio show was just about starting then, probably three years into it. And these killers had up the road about 3 miles. They had a concrete bunker and had all these people killed, murdered, and they buried them up. And the police caught them one day driving away, and arrested one. But one took a cyanide pill, which was Leonard Lake, and he died a horrible death in the hospital.
 
 [00:53:24] Art Bell:  
 Okay, what what is your point here?

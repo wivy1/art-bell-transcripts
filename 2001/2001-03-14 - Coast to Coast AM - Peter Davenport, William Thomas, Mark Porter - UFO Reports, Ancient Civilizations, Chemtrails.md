@@ -1002,7 +1002,7 @@ With 13 color photographs, real denial-breaking photographs, Probing the Chemtra
 How much is the video?
 
 [02:13:13] William Thomas:  
-The video is 24.95 and 5 bucks for air mail shipping.
+The video is $24.95 and 5 bucks for air mail shipping.
 
 [02:13:17] Art Bell:  
 Okay, and the, uh, the book?
@@ -1011,7 +1011,7 @@ Okay, and the, uh, the book?
 Same, same price.
 
 [02:13:21] Art Bell:  
-24.95.
+$24.95.
 
 [02:13:22] William Thomas:  
 Same availability.

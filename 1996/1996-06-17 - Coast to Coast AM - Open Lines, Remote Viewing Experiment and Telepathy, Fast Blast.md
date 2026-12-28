@@ -812,7 +812,7 @@ Yeah. Any of those sound familiar?
 Yeah, Greenville sounds familiar.
 
 [00:46:57] Art Bell:  
-All right. Tell them to listen to thirteen thirty WFBC. Thirty. Yep.
+All right. Tell them to listen to 1330 WFBC. Thirty. Yep.
 
 [00:47:02] Caller 9:  
 Great.

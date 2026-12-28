@@ -1196,7 +1196,7 @@ Well, we know that that was what was used to cure an awful lot of illnesses up u
 Oh, really?
 
 [01:19:17] Wayne Green:  
-Yep. the The unit, if you want to build it yourself out of the article in my magazine, probably costs you thirty forty dollars to build
+Yep. The unit, if you want to build it yourself out of the article in my magazine, probably costs you thirty forty dollars to build
 
 [01:19:26] Art Bell:  
 Mm-hmm.

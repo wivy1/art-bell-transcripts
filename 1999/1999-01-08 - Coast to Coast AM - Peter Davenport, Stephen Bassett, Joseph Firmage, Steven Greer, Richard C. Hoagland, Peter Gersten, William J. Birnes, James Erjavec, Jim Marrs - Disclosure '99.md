@@ -189,7 +189,7 @@ Good evening, Art. Welcome from the impeachment capital of the world. Here.
 I guess it all gets underway next week. The one thing I'm unclear about, and maybe you know, are we going to get to see it? I'm not clear on that.
 
 [00:22:48] Stephen Bassett:  
-Well, there's two issues there. One, will they televis it?
+Well, there's two issues there. One, will they televise it?
 
 [00:22:51] Art Bell:  
 Yeah, yeah.
@@ -332,7 +332,7 @@ This is Coast to Coast AM from the Kingdom of Nye.
 [00:39:05] Art Bell:  
 Welcome to Disclosure '99. We're going to have a series of guests that I think will answer questions for you tonight. Stephen Bassett will be with us throughout. He is the founder of Paradigm Research Group, co-author of the Paradigm Clock website.
 
-Coming now, Joseph Firmage. Joe was the founder of Serius Corporation and USWeb Corporation, an internet management firm which recently merged with CKS Group in a $300 million transaction to form USWeb/CKS. He is author of the Truth website. That's the truth. You'll find links to all of these websites tonight on my website. It's a comprehensive statement of his views on a range of issues. It incorporates the publication of what are referred to as the MJ-12 documents, pending ex- exposition of his frank views regarding extraterrestrial-related phenomena on the Truth website, created, to say the least, a stir in the computer industry financial sectors. It was reported that he agreed to step down as chairman and CEO of USWeb to the position of founder and chief strategist of the merged entity to allay those concerns. And so he'll be first up at bat with Stephen Bassett tonight, and all of that's coming right up.
+Coming now, Joseph Firmage. Joe was the founder of Serius Corporation and USWeb Corporation, an internet management firm which recently merged with CKS Group in a $300 million transaction to form USWeb/CKS. He is author of the Truth website. That's the truth. You'll find links to all of these websites tonight on my website. It's a comprehensive statement of his views on a range of issues. It incorporates the publication of what are referred to as the MJ-12 documents, pending exposition of his frank views regarding extraterrestrial-related phenomena on the Truth website, created, to say the least, a stir in the computer industry financial sectors. It was reported that he agreed to step down as chairman and CEO of USWeb to the position of founder and chief strategist of the merged entity to allay those concerns. And so he'll be first up at bat with Stephen Bassett tonight, and all of that's coming right up.
 
 Fact, this Sunday, I'm going to be doing a show with Stanton Friedman, who will be examining the MJ-12 documents that Joseph Firmage was responsible in a large part for bringing forward. And Joseph, welcome to the show.
 

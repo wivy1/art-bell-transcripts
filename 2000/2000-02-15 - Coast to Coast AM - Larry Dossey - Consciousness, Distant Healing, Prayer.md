@@ -1290,7 +1290,7 @@ Good night.
 That's Doctor Larry Dossey. One hour of open lines directly ahead. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:59:55] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial eight hundred six one eight eight two five five. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:00:32] Art Bell:  
 Oh, I've got a very very interesting New York Times story here that I thought you might enjoy. Several years ago, I wrote a book called The Quickening, which basically suggested that everything around us is speeding up. Society, economics, politics, everything, every aspect of life around us is speeding up, and that was a basic contention of the book, and it still holds true today.

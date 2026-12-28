@@ -173,7 +173,7 @@ No, I don't.
 But there is a group of people on the face of the earth that has committed more atrocities against the human family than any other group of people on the earth, and I wonder if they believe in you reap what you sow. The Caucasian on the face of the earth has committed atrocities all over the world. There is no place where the Caucasian has gone and found people and left them as he found them.
 
 [00:15:01] Art Bell:  
-Oh, look! Oh, stop already! Look, you better look over to Africa real quick and look at some of the atrocities that have been going on there. People hacheted to death. The fact of the oh, Britain is not behind all of that.
+Oh, look! Oh, stop already! Look, you better look over to Africa real quick and look at some of the atrocities that have been going on there. People hatcheted to death. The fact of the oh, Britain is not behind all of that.
 
 [00:15:17] Caller 2 (Will):  
 All of that
@@ -1022,7 +1022,7 @@ That's about right. There are plenty of other places on the internet that you ca
 Put simply, we're trying to make it a reflection of what we do on the program, pretty much.
 
 [01:10:44] Keith Rowland:  
-Sure. Now a lot of people will say, "Well, Art lets anything go on the air, and then why don't you let anything go?" And I tell them that's correct. Nobody's going to get on the radio and just start personally cutting down somebody, or start throwing around swear words, or going ad nauseum. That's right. Topic. That's right. There is some filtering that goes on, and so it's just you know it's just simply mind your manners, and you're welcome.
+Sure. Now a lot of people will say, "Well, Art lets anything go on the air, and then why don't you let anything go?" And I tell them that's correct. Nobody's going to get on the radio and just start personally cutting down somebody, or start throwing around swear words, or going ad nauseam. That's right. Topic. That's right. There is some filtering that goes on, and so it's just you know it's just simply mind your manners, and you're welcome.
 
 [01:11:05] Art Bell:  
 Yeah, that's it. Good. Wildcard line, you're on the air with Keith Rowland. Where are you calling from, please?
@@ -2621,7 +2621,7 @@ Oh, I'm turning off my radio. If I could find that button, there it is. Okay. Hi
 All right.
 
 [02:31:10] Caller 51:  
-I got some ideas that I think would work. I've had contact with some low lifes in my time, and I don't think the death penalty itself, the way it's set up, is effective. For example, if somebody wanted to commit suicide, it would only you know make it easier for them.
+I got some ideas that I think would work. I've had contact with some lowlifes in my time, and I don't think the death penalty itself, the way it's set up, is effective. For example, if somebody wanted to commit suicide, it would only you know make it easier for them.
 
 [02:31:30] Art Bell:  
 I'm not sure what you mean.
@@ -2678,7 +2678,7 @@ Jim Bohannon. I've heard that name.
 Here he comes on just before you. He's sitting there with a computer right in front of him, and someone calls up and says, "Hey, you had so and so on the show eight weeks ago. Can you give me their phone number?" And he presses a button on his computer, and oh yeah, here it is.
 
 [02:35:02] Art Bell:  
-Yeah, I could construct a file and maintain all these numbers. I could do it, and I haven't done it yet. That's all. I've just one of those things I haven't gotten around to. Well, I mean, look, if a number is given out, and when we have a guest on, we usually give it out many times ad nauseum, and it's missed. Well, it's missed, and I-if I ever get around, you're right-I've got a computer sitting right next to me, and I could conceivably construct this sort of a file, so I may do it one day. I just haven't gotten around to it.
+Yeah, I could construct a file and maintain all these numbers. I could do it, and I haven't done it yet. That's all. I've just one of those things I haven't gotten around to. Well, I mean, look, if a number is given out, and when we have a guest on, we usually give it out many times ad nauseam, and it's missed. Well, it's missed, and I-if I ever get around, you're right-I've got a computer sitting right next to me, and I could conceivably construct this sort of a file, so I may do it one day. I just haven't gotten around to it.
 
 [02:35:37] Caller 52 (Mr. Negative):  
 That's great. See you, Art.

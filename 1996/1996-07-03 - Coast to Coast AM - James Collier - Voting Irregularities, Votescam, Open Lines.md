@@ -557,7 +557,7 @@ Yes, 98% of incumbents win in America.
 That I know that. That's why I asked. It's generally in behalf then of the incumbents,
 
 [00:35:36] James Collier:  
-Right? Because that's stability. If you see the the corporate America, local, state, and federal is just one big corporation, and stability is important to the people who run the country because you can't make plans, you can't get the builders and the developers and everybody doing thing if you're going to have a maverick in there who just wants to play hardball. and I don't want to give you a variance. You know, you're building out there into the swamps, and those swamps are for animals and for water, and you want to take it away to build your building to get rich. No, I'm not going to give it to you.
+Right? Because that's stability. If you see the corporate America, local, state, and federal is just one big corporation, and stability is important to the people who run the country because you can't make plans, you can't get the builders and the developers and everybody doing thing if you're going to have a maverick in there who just wants to play hardball. and I don't want to give you a variance. You know, you're building out there into the swamps, and those swamps are for animals and for water, and you want to take it away to build your building to get rich. No, I'm not going to give it to you.
 
 Well, you don't need that kind of guy in power, or somebody who says I'm going to do an audit and find out how all you crooks ahead of us have been stealing.
 
@@ -817,7 +817,7 @@ This time they said, and now you'll know why I'm telling you about the media. Th
 Right,
 
 [00:50:44] James Collier:  
-And raise their hands or they vote on the paper ballot. So at 6:55 in the Iowa caucus, the television media came on the air, and this is all documented, and said, "We got the the total. We know who the numbers and Dole's going to win." And not a single vote had been cast. and so after the election, the numbers that they were told: don't register those votes downtown; those paper ballots, just throw them away. It's not a real, you know. Then
+And raise their hands or they vote on the paper ballot. So at 6:55 in the Iowa caucus, the television media came on the air, and this is all documented, and said, "We got the total. We know who the numbers and Dole's going to win." And not a single vote had been cast. and so after the election, the numbers that they were told: don't register those votes downtown; those paper ballots, just throw them away. It's not a real, you know. Then
 
 [00:51:16] Art Bell:  
 Why wasn't Pat Buchanan screaming bloody murder?
@@ -2083,7 +2083,7 @@ One other question.
 And by the way, the reel of tape that the vote is counted on in L.A. goes 20 miles away to Downey to be counted.
 
 [01:34:53] Caller 15:  
-Well, you can invalidate a ballot, and I'm trying to explain this to Art by just punching an extra hole if it says vote for only three of the the following.
+Well, you can invalidate a ballot, and I'm trying to explain this to Art by just punching an extra hole if it says vote for only three of the following.
 
 [01:35:00] Art Bell:  
 Oh no, I-
@@ -2185,7 +2185,7 @@ The author of Votescam, James Collier, is my guest for the remainder of the half
 Right.
 
 [01:41:30] Art Bell:  
-And I want to give you an opportunity before we go any further and run out of time or something to give the information on how to get your book and/or I think the the videotape is very important.
+And I want to give you an opportunity before we go any further and run out of time or something to give the information on how to get your book and/or I think the videotape is very important.
 
 [01:41:42] James Collier:  
 Right.
@@ -3157,7 +3157,7 @@ Yeah, there you go. I do want to say that I have seen Independence Day. I saw it
 Well, it may be one of those things where you know it was said or it was background, and you wouldn't hear it unless you were listening for it. But you know, getting a fax like this was enough to make me ask the people that are going to be going in the next few days to listen specifically for it.
 
 [02:29:03] Caller 30 (Tom):  
-Right. That's what I was going to say. the The war room chats are very, you know, lots of people are talking about lots of different things at the same time. Right. And I was going to say that it may be one of those things that you may need a good VCR and a pause button, you know.
+Right. That's what I was going to say. The war room chats are very, you know, lots of people are talking about lots of different things at the same time. Right. And I was going to say that it may be one of those things that you may need a good VCR and a pause button, you know.
 
 [02:29:17] Art Bell:  
 Well, you know, it it could be. I mean, it could be. They could have slipped it in there. You know, when they do movies like that, I mean, who knows?
@@ -3223,7 +3223,7 @@ Well, I'll tell you what happened with the recent election is just a little shor
 Mm.
 
 [02:32:22] Caller 31:  
-And I took it over to the table and showed the people who were in charge. And she checked all the other cards, and sure enough, they were pre-cut-one ex-they were already pre-cut with one ex-you know, with one notch in it. So I got home. I called the the Daily Sentinel, which is my newspaper. I called our local talk show, which we used to have at that time, and they both followed up on it, but nothing. And the lady at the voting precincts followed up and called me back and said, "Well, you know, those cards come to us that way from Texas. We have nothing to do with that."
+And I took it over to the table and showed the people who were in charge. And she checked all the other cards, and sure enough, they were pre-cut-one ex-they were already pre-cut with one ex-you know, with one notch in it. So I got home. I called the Daily Sentinel, which is my newspaper. I called our local talk show, which we used to have at that time, and they both followed up on it, but nothing. And the lady at the voting precincts followed up and called me back and said, "Well, you know, those cards come to us that way from Texas. We have nothing to do with that."
 
 [02:33:00] Art Bell:  
 I see.

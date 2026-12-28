@@ -679,7 +679,7 @@ Ah. Ah. Ah. I have nothing to do that because some Filipino are want to have a f
 Yes, hello. We're still here.
 
 [00:48:53] Caller 11:  
-Yes, that's the government rules. So I we we can follow the government because I I am the government of the the Philippines. So that's why.
+Yes, that's the government rules. So I we we can follow the government because I I am the government of the Philippines. So that's why.
 
 [00:49:08] Art Bell:  
 All right. Well, listen, listen, my friend. Thank you very much for your call all the way from the Philippines.
@@ -1453,7 +1453,7 @@ On the bodies of all the gray gray skin, large eyed aliens.
 Well, I don't believe in that actually.
 
 [01:40:09] Caller 20 (Scott):  
-Huh. But well, what I have is very believable. And I thought with all your coverage of the the Richard C. Hoagland stuff.
+Huh. But well, what I have is very believable. And I thought with all your coverage of the Richard C. Hoagland stuff.
 
 [01:40:19] Art Bell:  
 Oh no! Listen, I'm really fascinated. Is an intense magnetic field created?
@@ -2412,7 +2412,7 @@ Right, exactly. Right.
 All I'm saying is that we can control who comes and goes.
 
 [02:43:56] Caller 16 (Bowman):  
-Exactly. That the the word illegal keeps the difference between the conservatives and the liberals. I think, and we have to maintain that concept of law.
+Exactly. That the word illegal keeps the difference between the conservatives and the liberals. I think, and we have to maintain that concept of law.
 
 [02:44:06] Art Bell:  
 Yes, I quite agree. I'm going to have to leave the line, though. There's something horribly wrong with your phone, sir. Yes, I did misspeak, and I didn't even bother responding to Doc Barry, who jumped on it and said, "Double hypocrisy." Now we need people who will come from Mexico and do jobs here that others will not do, and it need not - they need not be illegal. They can be legal. We can have a program that allows them in, and we can know who comes and goes. What's the matter with that concept? West of the Rockies, you're on the air. Hello. Hello there. Goodbye. Wildcard line, you're on the air. Good morning.

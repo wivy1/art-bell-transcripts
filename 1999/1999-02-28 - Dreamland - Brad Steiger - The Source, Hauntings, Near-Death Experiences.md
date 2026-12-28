@@ -1462,7 +1462,7 @@ And I'd have a question for Mr. Steiger.
 Yes, John.
 
 [02:40:26] Caller 7 (John):  
-I was listening to your show right now, and I was clicked on your link to `Amazon.com`, was looking at your books. I just noticed one. He Walks with Me: True Encounters with Jesus.
+I was listening to your show right now, and I was clicked on your link to `amazon.com`, was looking at your books. I just noticed one. He Walks with Me: True Encounters with Jesus.
 
 [02:40:35] Brad Steiger:  
 Huh.

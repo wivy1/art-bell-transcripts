@@ -574,7 +574,7 @@ Alex Penelas. Three zero five.
 Three zero five.
 
 [00:35:25] Richard C. Hoagland:  
-Three seven five, three six one eight.
+375-3618.
 
 [00:35:29] Art Bell:  
 Okay. All right, we've got a couple of minutes left. I say so.
@@ -1854,7 +1854,7 @@ Yeah, but see, I predicted the 1989 heart failure. I wrote it in a newspaper art
 Must be- that must be an eerie feeling to be able to see into the future past your own existence and realize that your existence is halted, your physical existence at any rate. That that must be a really weird feeling.
 
 [02:14:16] Dannion Brinkley:  
-Well, you know, I've had to learn to live with it, Art. You know, I don't have a choice. I've been through this so much, and sure, there's parts about about what I've been through and what I because you know personally what I go through. I just don't. I like for people to think about me and put their love and help me. But you know, I have a lot of problems. There's a lot of problems in this. But what a person really learns to do is, if you be the best and do the best that you can, and you put as much love in this world and enough caring in this world, you know, good bad things happen to good people. But if you put enough care into this world, then you have strengthened your own resolve. You have created and made a difference. And why I'm so intense and you know I push so hard at the things I believe in because I know when my time's done. But I also know this: I can remember a many a day in my life when tomorrow wasn't coming.
+Well, you know, I've had to learn to live with it, Art. You know, I don't have a choice. I've been through this so much, and sure, there's parts about what I've been through and what I because you know personally what I go through. I just don't. I like for people to think about me and put their love and help me. But you know, I have a lot of problems. There's a lot of problems in this. But what a person really learns to do is, if you be the best and do the best that you can, and you put as much love in this world and enough caring in this world, you know, good bad things happen to good people. But if you put enough care into this world, then you have strengthened your own resolve. You have created and made a difference. And why I'm so intense and you know I push so hard at the things I believe in because I know when my time's done. But I also know this: I can remember a many a day in my life when tomorrow wasn't coming.
 
 [02:15:12] Art Bell:  
 I know.
