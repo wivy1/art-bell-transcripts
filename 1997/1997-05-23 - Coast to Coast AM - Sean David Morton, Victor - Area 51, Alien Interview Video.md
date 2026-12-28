@@ -1983,19 +1983,28 @@ I'm so excited. Have you ever heard of Bob Frissell?
 Ah, that's somehow a familiar name. Yeah.
 
 [03:13:36] Caller 7 (Patrick):  
-He has a book that's come to me. Somehow, it's called "Nothing in This Book Is True, but It's Exactly How Things-" Yeah, there you are.
+He has a book that's come to me. Somehow, it's called "Nothing in This Book Is True, but It's Exactly How Things-"
+
+[03:13:42] Art Bell:  
+Yeah, there you are.
 
 [03:13:43] Sean David Morton:  
 That's right. Drunvalo, the Flower of Life. Yeah. Okay. Right.
 
 [03:13:49] Caller 7 (Patrick):  
-Yeah. He talks about sacred geometry. Mentions Linda Moulton Howe, Richard Hoagland, and everyone. It's a little bit of everything. Everything you're saying together. I'm sorry.
+Yeah. He talks about sacred geometry. Mentions Linda Moulton Howe, Richard Hoagland, and everyone. It's a little bit of everything. Everything you're saying together.
+
+[03:13:58] Sean David Morton:  
+I'm sorry?
 
 [03:14:00] Art Bell:  
 In other words, it pulls it all together, is what you say.
 
-[03:14:02] Caller 7 (Patrick):  
-It does. I wonder if you could ever get him on as a guest.
+[03:14:02] Sean David Morton:  
+It does.
+
+[03:14:04] Caller 7 (Patrick):  
+I wonder if you could ever get him on as a guest.
 
 [03:14:05] Sean David Morton:  
 It's a good book. It's a lot of fun.
