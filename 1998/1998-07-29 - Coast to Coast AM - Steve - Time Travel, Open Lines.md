@@ -233,7 +233,13 @@ Yes.
 Yeah. That's the only thing I got.
 
 [00:29:24] Art Bell:  
-I understand. Long machine. You must. Well, that's all right. You're here. What did you call for?
+I understand.
+
+[00:29:25] Caller 4:  
+Wrong machine.
+
+[00:29:26] Art Bell:  
+You must. Well, that's all right. You're here. What did you call for?
 
 [00:29:29] Caller 4:  
 Well, concerning the Y2K problem.

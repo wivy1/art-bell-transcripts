@@ -574,10 +574,10 @@ As compared to the other sample. Which what?
 It grew twice as tall.
 
 [01:08:58] Art Bell:  
-Wow. Incredible.
+Wow.
 
 [01:08:59] Chad Deetken:  
-We have no idea why something has affected the seed. The energy that caused the crop circle has affected the seeds in such a way that it changed something in the genetic makeup of the seed.
+Inexplicable. We have no idea why something has affected the seed. The energy that caused the crop circle has affected the seeds in such a way that it changed something in the genetic makeup of the seed.
 
 [01:09:12] Art Bell:  
 Well, then he's going to surely want to follow up with the artificially produced radiation and see if he can get a similar effect. That's fascinating.
