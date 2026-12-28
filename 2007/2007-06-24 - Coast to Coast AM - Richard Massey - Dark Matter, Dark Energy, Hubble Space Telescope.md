@@ -839,7 +839,7 @@ Okay, so they definitely are planets. Just to get that out of the way,
 They're definitely planets, and they're around the stars. It's just to make six times as much mass as there is in the stars, there'd have to be a lot of, lots and lots of planets, and not just around the stars, around, you know, whizzing around through interstellar space too.
 
 [01:22:28] Art Bell:  
-Now, how are we discovering these planets? Are we using the Hubble Space Telescope? Is that does it account for the majority of the recent discoveries that have been headlined around the world, or is it Earth-based telescopes?
+Now, how are we discovering these planets? Are we using the Hubble Space Telescope? Does it account for the majority of the recent discoveries that have been headlined around the world, or is it Earth-based telescopes?
 
 [01:22:43] Richard Massey:  
 All sorts of things. I think most of them are Earth-based telescopes, actually.
@@ -848,7 +848,7 @@ All sorts of things. I think most of them are Earth-based telescopes, actually.
 Really?
 
 [01:22:48] Richard Massey:  
-Because yeah, you just need to use look at the same star stars many, many times to watch them over time and detect these wobbles. And the Hubble Telescope is just very oversubscribed; that everybody wants to use it.
+Because yeah, you just need to look at the same stars many, many times to watch them over time and detect these wobbles. And the Hubble Telescope is just very oversubscribed; that everybody wants to use it.
 
 [01:23:04] Art Bell:  
 I take it you had time on the Hubble.

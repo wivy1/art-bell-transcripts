@@ -570,7 +570,7 @@ Yeah, and others around them will catch on much quicker than they will. They hav
 So, would you advise somebody? Would you advise?
 
 [00:53:58] Evelyn Paglini:  
-As the focus begins to change, they have to realize that they are now being in touch with evil entities and forces.
+As the change, they have to realize that they are now being in touch with evil entities and forces.
 
 [00:54:03] Art Bell:  
 So, if your friends start telling you you're changing, listen.
@@ -579,7 +579,7 @@ So, if your friends start telling you you're changing, listen.
 Yeah.
 
 [00:54:11] Art Bell:  
-Okay, Evelyn. I, you know, this is scary stuff. It really is. It really is scary stuff, and I think I agree with you that the populace is more open to this than they ever have been before. I mean, people have been turning away more and more from religion in these modern days, and but yet, as you point out, they're turning toward more awareness of their consciousness, and that's exposing them to evil possibilities.
+Okay, Evelyn. You know, this is scary stuff. It really is. It really is scary stuff, and I think I agree with you that the populace is more open to this than they ever have been before. I mean, people have been turning away more and more from religion in these modern days, and but yet, as you point out, they're turning toward more awareness of their consciousness, and that's exposing them to evil possibilities.
 
 [00:54:46] Evelyn Paglini:  
 Huh?

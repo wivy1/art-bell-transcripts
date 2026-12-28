@@ -1337,7 +1337,7 @@ Yeah, it was very unusual. It was over 100 mile winds. But the thing that was in
 Well, on occasion when terrible things happen, people do gather round and help each other. I think not as much as they once did, and I'm sorry to say that Katrina and what occurred in New Orleans and some of the behavior that immediately began when that hurricane hit was pretty deplorable. East of the Rockies, you're on the air.
 
 [02:14:29] Caller 30 (Paul):  
-Hi, Paul.
+Hi, Art.
 
 [02:14:30] Art Bell:  
 Yes.

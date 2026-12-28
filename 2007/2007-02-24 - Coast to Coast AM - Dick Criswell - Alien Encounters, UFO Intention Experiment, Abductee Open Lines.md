@@ -1796,7 +1796,7 @@ I don't communicate with extraterrestrials, so.
 Well, during these circumstances, when you're given, you know, messages or whatnot,
 
 [02:07:52] Art Bell:  
-I'm not given. I'm, sir. I'm not given messages. I've never communicated with an ET.
+I'm not given, sir. I'm not given messages. I've never communicated with an ET.
 
 [02:07:58] Caller 28:  
 Really?

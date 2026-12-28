@@ -868,7 +868,7 @@ When you say how narrow?
 Yes, how narrow? How strict? How literal?
 
 [01:46:47] Michael Dimond:  
-He says few find heaven. That's those are the words in the Bible. So, and it's because most people don't care enough about God. It's you know that's the bottom line. A person has to find out what Jesus Christ wants them to do, and there's certain things that are very clear, and that's why establish a church, and there's certain teachings that have to be held, and so forth. So, it's all about what people really care about, and sadly, through the bad will of most men, they don't seem to care enough about pleasing God.
+He says few find heaven. Those are the words in the Bible. So, and it's because most people don't care enough about God. It's you know that's the bottom line. A person has to find out what Jesus Christ wants them to do, and there's certain things that are very clear, and that's why establish a church, and there's certain teachings that have to be held, and so forth. So, it's all about what people really care about, and sadly, through the bad will of most men, they don't seem to care enough about pleasing God.
 
 [01:47:26] Art Bell:  
 Okay, Sharon, in Manitoba, Canada, you're on with Brother Dimond.

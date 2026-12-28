@@ -370,7 +370,7 @@ Yeah, I can probably dig those up here. Let me try to hunt those down, and I'll 
 Yeah, all right, very good. You know, one important question that you said you can answer is why. And I'm very curious about this: why saucers or extraterrestrial craft crash at all? One would imagine, with that kind of technology, something as simple as a lightning bolt or anything that we would throw at them would not cause any harm at all.
 
 [00:56:43] Ryan S. Wood:  
-Yeah, I. You know, that's the common thinking is that you know how can they travel across the universe and screw up so badly as to crash here?
+Yeah, you know, that's the common thinking is that you know how can they travel across the universe and screw up so badly as to crash here?
 
 [00:56:53] Art Bell:  
 Right.
