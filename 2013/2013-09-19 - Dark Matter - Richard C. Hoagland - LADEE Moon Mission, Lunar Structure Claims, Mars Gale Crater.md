@@ -2397,7 +2397,7 @@ Oh darn it! Have I really done that? I mean, hundreds.
 I've got so many damn images. I've been spending months trying to write part 2 of the One White Crow series because I've got too many examples, and I'm trying to distill the best context.
 
 [02:25:41] Art Bell:  
-All right, this is undeniable in the sense that there is no way this is natural. Picture number 9. There is no way it's natural. The only thing I can do is say, Richard, are you sure this was not somehow in from our spacecraft or previous spacecrafts or whatever?
+All right, this is undeniable in the sense that there is no way this is natural. Picture number 9. There is no way it's natural. The only thing I can do is say, Richard, are you sure this was not somehow from our spacecraft or previous spacecrafts or whatever?
 
 [02:26:01] Richard C. Hoagland:  
 Well, for one thing, what are the odds that previous missions will be able to land on a planet with a surface area equivalent to all the continents on Earth within a couple hundred feet of the one that came after? Second, we've never been to Gale Crater.
