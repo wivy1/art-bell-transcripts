@@ -1799,7 +1799,7 @@ Oh, many, many, many, many.
 Many? Nothing bad has ever happened?
 
 [02:47:22] Caller 17:  
-Well, my long distance fund goes a little bit high sometimes. Other than that, nothing really. I believe what happens is when you allow yourself to feel guilt about what you've done, it kind of brings it back on you like a psychic boomerang.
+Well, my long-distance phone bill's a little bit high sometimes. Other than that, nothing really. I believe what happens is when you allow yourself to feel guilt about what you've done, it kind of brings it back on you like a psychic boomerang.
 
 [02:47:35] Art Bell:  
 Yeah, I know, but like karma, when you least expect it.
