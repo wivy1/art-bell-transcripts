@@ -1571,7 +1571,7 @@ Yes. Yes. Yes. Sir, are you still on the phone with us?
 No, he's not.
 
 [03:08:07] James Fox:  
-He's not. Okay, I was just curious. I was curious how what how detailed the sighting was, how close they got to the object.
+He's not. Okay, I was just curious. I was curious how detailed the sighting was, how close they got to the object.
 
 [03:08:16] Art Bell:  
 Yeah, I'm sorry. I'm trying to keep the noise level down when we have so many lines up. We get a lot of noise.
