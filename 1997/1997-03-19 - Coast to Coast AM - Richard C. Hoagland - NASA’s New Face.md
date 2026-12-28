@@ -1838,7 +1838,13 @@ It is, and we have two items up on the website of immense interest. One of them 
 That's fantastic.
 
 [02:12:59] Art Bell:  
-And then in parentheses, bottom it says, "Hail to the end of the age." Okay, guys, you're sharp tonight. All right. Where were we? Ah, well, we were talking about Hale-Bopp.
+And then in parentheses, bottom it says, "Hail to the end of the age."
+
+[02:13:08] Richard C. Hoagland:  
+Okay, guys, you're sharp tonight. All right. Where were we?
+
+[02:13:15] Art Bell:  
+Ah, well, we were talking about Hale-Bopp.
 
 [02:13:17] Richard C. Hoagland:  
 We were approaching the proof. First, the first level of proof.

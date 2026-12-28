@@ -635,7 +635,7 @@ Well, that means that they're probably bred to an artificial environment where y
 Okay, that's a good point. I guess.
 
 [01:14:54] William Louis McDonald:  
-And this is something that most people don't think about. Like I said, if you look at a if you look at the sperm whale out in the ocean, Art, the thing that's going to blow your mind is how tiny his eyes are in proportion to his total body mass. If you look at a horse's eye orb, it's only about a third bigger than a human eye, and yet look at the mass, the size of the horse.
+And this is something that most people don't think about. Like I said, if you look at the sperm whale out in the ocean, Art, the thing that's going to blow your mind is how tiny his eyes are in proportion to his total body mass. If you look at a horse's eye orb, it's only about a third bigger than a human eye, and yet look at the mass, the size of the horse.
 
 [01:15:13] Art Bell:  
 Do you lean toward the half alien, half or a half biological, half machine theory, or do you lean toward the

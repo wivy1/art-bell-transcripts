@@ -462,7 +462,7 @@ And that was a ship that I designed and it was constructed of wooden fiberglass 
 Now, would you declare that to have been your business? You were in the shipbuilding business or what had you done prior to that? I mean, what's your background like?
 
 [00:50:44] Robert D. Miles:  
-Well, really, it was never my business. It was always my desire and to experience the adventure and to seek out the unknown.
+Well, really, it was never my business. It was always my desire to experience the adventure and to seek out the unknown.
 
 [00:50:55] Art Bell:  
 But you spent what 30 years in motion picture writing and producing, right,
