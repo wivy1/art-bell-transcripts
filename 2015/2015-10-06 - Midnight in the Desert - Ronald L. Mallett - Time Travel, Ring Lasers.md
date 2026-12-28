@@ -1037,7 +1037,7 @@ Previous, right? Previous caller.
 That kind of ties into the previous call.
 
 [02:00:15] Ronald L. Mallett:  
-Right. That - But that's the answer. These loops would adjust to wherever you are, as long as you leave the device on continuously. So you're not going to end up in space. You're going to end up where the device was.
+Right. But that's the answer. These loops would adjust to wherever you are, as long as you leave the device on continuously. So you're not going to end up in space. You're going to end up where the device was.
 
 [02:00:29] Art Bell:  
 Right.
