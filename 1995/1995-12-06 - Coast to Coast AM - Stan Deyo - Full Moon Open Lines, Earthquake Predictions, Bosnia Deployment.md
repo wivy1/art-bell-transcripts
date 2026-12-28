@@ -2651,7 +2651,13 @@ Thank you. Been with you about a year. Listen to you every night. I really enjoy
 Great. Where are you?
 
 [02:40:25] Caller 40:  
-I'm in beautiful Kent, Washington. Kent. All right. Yes, sir. Art, I'm going to be going to work on a factory trawler up in the Bering Sea here about towards the end of January.
+I'm in beautiful Kent, Washington.
+
+[02:40:28] Art Bell:  
+Kent. All right.
+
+[02:40:29] Caller 40:  
+Yes, sir. Art, I'm going to be going to work on a factory trawler up in the Bering Sea here about towards the end of January.
 
 [02:40:36] Art Bell:  
 Yes, sir.
