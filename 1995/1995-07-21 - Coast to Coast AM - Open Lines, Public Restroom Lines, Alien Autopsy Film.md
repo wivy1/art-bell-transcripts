@@ -3079,7 +3079,7 @@ And then I ended up getting an inverted V multi-band shortwave antenna because I
 I would say it is.
 
 [03:16:46] Caller 43 (Pat):  
-And I'm- either I connected the connector to the coaxial improperly, or I find that the antenna, the whip antenna, is actually doing a better job.
+And I'm- either I connected the connector to the coaxial improperly, or I find that the internal antenna, the whip antenna, is actually doing a better job.
 
 [03:16:58] Art Bell:  
 No, no, no, no, no. That would not be true. So you have done something wrong. Now there is a switch on the side of the Satellit 700 that switches between internal and external antenna. Do you know that?
