@@ -1327,11 +1327,8 @@ I know. Anyways, Linda,
 [01:52:10] Linda Moulton Howe:  
 Who is he referring? Who are you referring to?
 
-[01:52:12] Caller 14:  
-Another talk host
-
-[01:52:13] Art Bell:  
-Named Tom Leykis.
+[01:52:12] Art Bell:  
+Another talk host named Tom Leykis.
 
 [01:52:14] Caller 14:  
 Oh, he's just a loser who makes fun of Art and all the listeners. Anyways, Linda, regarding if I can move to the chupacabra, I'm sorry to change topics. Is there any relation between the chupacabra and Howard Stern and Baba Booey?
