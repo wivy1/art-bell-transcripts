@@ -938,13 +938,13 @@ But this is a little bit like the play the Beatles albums backwards and looking 
 Uh-huh.
 
 [01:09:01] Michael Shermer:  
-You're going to get that where some where random noises occasionally sound like words, because it's like the face on Mars business. We see faces because that's what we look for because we're human.
+You're going to get that where random noises occasionally sound like words, because it's like the face on Mars business. We see faces because that's what we look for because we're human.
 
 [01:09:11] Art Bell:  
 Mm-hmm. Yep.
 
 [01:09:11] Michael Shermer:  
-We faces are important for us.
+Faces are important for us.
 
 [01:09:13] Art Bell:  
 Our brain wants to see something we relate to.

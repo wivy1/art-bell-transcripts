@@ -1628,7 +1628,7 @@ No, no, no, no, no. A lot of it is just power. You want to have the experiment c
 Instead of squeezing that tube full of whatever it is, roast beef in a tube, right?
 
 [01:43:46] Robert Zimmerman:  
-Yeah, and basically, guys eat that. That's right.
+Yeah, and basically, our guys eat that. That's right.
 
 [01:43:48] Art Bell:  
 Is that what we're still eating?
