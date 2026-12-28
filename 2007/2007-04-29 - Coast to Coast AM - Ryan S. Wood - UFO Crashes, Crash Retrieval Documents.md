@@ -913,7 +913,7 @@ Well, I don't think it's that bad. I mean, I've been to MUFON conferences and be
 Heated debates are fine, but when it degenerates into personal attacks, which inevitably it does, I've watched. I've watched it over the years, Ryan. Ufology just decimates itself; it really does.
 
 [02:01:12] Ryan S. Wood:  
-Well, I just want to do what I can do, and that is to focus on what I think is the important stuff, and that's crashes and the documents and the things that you're doing.
+Well, I just want to do what I can do, and that is to focus on what I think is the important stuff, and that's crashes and the documents and the papers.
 
 [02:01:26] Art Bell:  
 Oh, it's important work. It's important work, Ryan. There's no question about it. It's just that I hate to see ufology do this to itself. God knows, there's few enough who are investigating all of this sort of thing, as you are. Very few of us, indeed, in the world, and we seem to just eternally fight with each other. Maybe it's just the nature of man. Let's take some calls and see what we've got. Randy in Georgia, you're on the air with Ryan Wood. Hello.

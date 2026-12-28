@@ -1311,7 +1311,7 @@ The Rapture.
 You remember that movie?
 
 [02:28:54] Paul F. Eno:  
-I don't know. But I'll have to.
+Either, but I'll have to.
 
 [02:28:54] Art Bell:  
 Oh ho! You've got to pick it up. Albert, in Northern California. You're on with Paul Eno.
