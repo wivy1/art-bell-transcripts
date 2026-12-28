@@ -1379,7 +1379,7 @@ I can't rule that out. In fact, in fact, I know better than and than to rule som
 Yes.
 
 [01:50:23] Edward A. Dames:  
-Well, I can give you a demonstration of what it's like when you have a coherent wave of many, many people turn their attention onto something. Just turn their attention to it. They don't have to do anything because all they have to do is turn their conscious attention, conscious awareness.
+Well, I can give you a demonstration of what it's like when you have a coherent wave of many, many people who turn their attention onto something. Just turn their attention to it. They don't have to do anything because all they have to do is turn their conscious attention, conscious awareness.
 
 [01:50:38] Art Bell:  
 I believe that's correct.
