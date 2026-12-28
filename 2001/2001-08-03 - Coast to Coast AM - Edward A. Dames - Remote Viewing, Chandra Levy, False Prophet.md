@@ -1226,7 +1226,7 @@ Yes. And when you look at where your chest is, when you're working with this mac
 True. True.
 
 [01:43:18] Edward A. Dames:  
-And the software that controls is very, very sensitive, extremely sensitive to very, very small fluctuations in magnetic and electric fields. And I'm telling you that as a remote viewer, you can see the heart affecting that software.
+And the software that controls this is very, very sensitive, extremely sensitive to very, very small fluctuations in magnetic and electric fields. And I'm telling you that as a remote viewer, you can see the heart affecting that software.
 
 [01:43:32] Art Bell:  
 The hardware.
