@@ -734,10 +734,10 @@ Well, first off, it the Berry-Morehead tapes display virtually every characteris
 Right. I heard it in that first recording, without question.
 
 [01:03:34] Scott Nelson:  
-Absolutely.
+Absolutely. Yep.
 
 [01:03:37] Art Bell:  
-Yep. Is that
+Is that
 
 [01:03:38] Scott Nelson:  
 There's just too many characteristics of language evident in the tapes that they that it's undeniable. It's undeniable anymore.
