@@ -440,10 +440,10 @@ That's part of it, but the other part of it is the way the government interacts.
 Right.
 
 [01:10:48] Lauren Weinstein:  
-In many other countries, and especially this, especially true in Asia, where it's just remarkable what's going on. Like you say, it is. People are getting gigabyte circuits, and they're and in some cases they're not paying a lot more than what we pay for 760 kilobits or something. I know
+In many other countries, and especially this, especially true in Asia, where it's just remarkable what's going on. Like you say, it is. People are getting gigabyte circuits, and they're and in some cases they're not paying a lot more than what we pay for 760 kilobits or something.
 
 [01:11:03] Art Bell:  
-Why? Why? Why? Why?
+I know. Why? Why? Why? Why?
 
 [01:11:05] Lauren Weinstein:  
 It's because of policy. It's because of the concentration that we have allowed to occur in this country, and it ties right back. If you don't have an equal playing field for communications on the internet, there's no incentive to provide these kinds of higher speed circuits and things. So this is a situation where if Congress doesn't act, if they take the usual approach and say, "Well, we'll wait till there's a problem, and then if someone's being treated unfairly, they can file for antitrust protection." Yes. Yeah. Well, that'll take you know until the year 2100 to work its way through. And by that time, who knows how many pioneering services and things would have just never seen the light of day because people couldn't afford to pay what amounted to the access tax to pay to companies that they're not even dealing with directly. And it's not just the people at both ends. If you start creating an environment where everybody has their hands out along the way in the internet. I mean, people don't realize there's exchange points, there's all kinds of different entities involved in passing information around. If everybody wants a cut from every packet that goes by, we could end up paying a fortune for internet service that's of such a low quality compared with much of the rest of the world that we should that will be ashamed of ourselves. And you would think in a country with the kind of entrepreneurial spirit that we're supposed to have, we would want to have an equal playing field and to avoid this sort of thing. But if you let the lobbyists have control, the telecom lobbyists, we're going to be back in the same old, same old. And effectively, you could end up. You ask, will the internet be destroyed?

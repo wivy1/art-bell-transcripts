@@ -3467,7 +3467,13 @@ Hello, my Art. This Matt calling from Wasilla, Alaska.
 Hi, Matt. How are you? Wasilla has always been a hotbed of talk radio.
 
 [04:35:08] Caller 35 (Matt):  
-Yeah, it has. It's been hot up here too. It's 75 degrees today. I bet when you got it's wash. It's about 75 today.
+Yeah, it has. It's been hot up here too. It's 75 degrees today.
+
+[04:35:12] Art Bell:  
+I bet when you got it's wash.
+
+[04:35:14] Caller 35 (Matt):  
+It's about 75 today.
 
 [04:35:16] Art Bell:  
 That's a little warm, isn't it?
