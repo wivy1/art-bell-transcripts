@@ -803,7 +803,13 @@ Okay, fine. I love your show, by the way, Art.
 Thank you.
 
 [01:25:39] Caller 7 (Randy):  
-And I have a question for Mister Morning Star. Sky, Morning Sky. Morning Sky. I'm sorry. I have two questions. Do you believe in angels? And also, I believe you spoke of changing into something coming up here in the next few years. Do you believe that this may be a change into a different spiritual body?
+And I have a question for Mister Morning Star. Sky.
+
+[01:25:43] Art Bell:  
+Morning Sky.
+
+[01:25:44] Caller 7 (Randy):  
+Morning Sky. I'm sorry. I have two questions. Do you believe in angels? And also, I believe you spoke of changing into something coming up here in the next few years. Do you believe that this may be a change into a different spiritual body?
 
 [01:26:01] Robert Morning Sky:  
 Okay. In response to the first question, I do believe in angels, but I don't believe in the concept that is generally portrayed now as a glowing being with a halo and wings. I believe that there is a basis for this figure. Again, in *The Terra Papers* that we wrote, we present an explanation of what the angels really are. So, my answer: yes, I do, but not in the commonly accepted.
