@@ -74,8 +74,12 @@ Oh well, we report on that every week on Dreamland, including this last week on 
 Oh, I'm here. I'm here around Clarksville, Tennessee. So what? What time? What time? When would Dreamland be around here?
 
 [00:29:25] Art Bell:  
-Probably ten to one. Check with your local station. I'm not sure when they run it, but on Sunday.
+Probably ten to one. Check with your local station. I'm not sure when they run it.
 
+[00:29:30] Caller 1 (Ray):  
+But on Sunday?
+
+[00:29:31] Art Bell:  
 I'm going to guess ten to one. Yeah.
 
 [00:29:33] Caller 1 (Ray):  

@@ -259,7 +259,7 @@ Retrieving face. I guess I've heard save face, but
 Well, they have to retrieve it in order to save.
 
 [00:32:26] Art Bell:  
-Yeah, that's a good term.
+Yeah, that's a good term, sir.
 
 [00:32:29] Caller 4 (Victor):  
 So, hey, you know what, Art?

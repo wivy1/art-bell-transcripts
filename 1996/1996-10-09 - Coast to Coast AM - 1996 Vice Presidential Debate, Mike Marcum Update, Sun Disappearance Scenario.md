@@ -1881,7 +1881,13 @@ I don't have too much of a problem with him, but
 Rush simply is doing what Rush does, and he does it damn well. Actually, he's
 
 [01:59:27] Caller 24:  
-You know, but very good at what he does. But when you have him, like in this market, you can get him two to three times A day.
+You know, but...
+
+[01:59:28] Art Bell:  
+Very good at what he does.
+
+[01:59:29] Caller 24:  
+But when you have him, like in this market, you can get him two to three times A day.
 
 [01:59:33] Art Bell:  
 Mm-hmm.
