@@ -1020,7 +1020,7 @@ There's no doubt about that.
 How do you think that might conceivably be obtained?
 
 [01:40:17] Glenn Steckling:  
-Well, the credibility factor comes in several different levels. First of all, I believe that the type of information that you represent and the way you represent it stands for itself, and the type of people who represent it as well are a either a credible or noncredible source. Also, as we take this more seriously and are willing to embrace it a little bit more from a real and scientific standpoint, then I think that we will get a lot more cooperation in that field now too. Right now, this field is a sea of confusion. It is a menagerie. It's like the Three Stooges. Everybody pointing fingers at each other. And -
+Well, the credibility factor comes in several different levels. First of all, I believe that the type of information that you represent and the way you represent it stands for itself, and the type of people who represent it as well are either a credible or noncredible source. Also, as we take this more seriously and are willing to embrace it a little bit more from a real and scientific standpoint, then I think that we will get a lot more cooperation in that field now too. Right now, this field is a sea of confusion. It is a menagerie. It's like the Three Stooges. Everybody pointing fingers at each other. And -
 
 [01:41:04] Art Bell:  
 Well, it's not helped by some of the people that are in it, of course.
