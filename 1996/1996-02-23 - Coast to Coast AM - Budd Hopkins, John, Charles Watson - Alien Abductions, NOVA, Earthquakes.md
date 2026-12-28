@@ -818,7 +818,7 @@ This was a monster, Art. I mean, and yet it wasn't covered at all. I find there 
 Wasn't it?
 
 [01:25:04] Charles Watson:  
-Yeah, it was on the north coast of New Guinea, which is the western half of New Guinea.
+Yeah, it was on the north coast of Irian Jaya, which is the western half of New Guinea.
 
 [01:25:09] Art Bell:  
 What happened? Can you tell the folks out there? I mean, what did this quake do?
