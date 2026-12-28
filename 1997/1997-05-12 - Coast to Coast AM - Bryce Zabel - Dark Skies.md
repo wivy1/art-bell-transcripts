@@ -269,19 +269,19 @@ That's great. You know, I have to tell you, my learning curve on all this intern
 But
 
 [00:23:10] Bryce Zabel:  
-I'm still I'm working on. I have to tell you, by the way, Art, that I just got Netscape. I don't know if that's good or bad, but that's good. You were the first bookmark on my computer here.
+I'm still I'm working on. I have to tell you, by the way, Art, that I just got Netscape. I don't know if that's good or bad, but-
+
+[00:23:17] Art Bell:  
+That's good.
+
+[00:23:17] Bryce Zabel:  
+You were the first bookmark on my computer here.
 
 [00:23:20] Art Bell:  
-Kind of you.
-
-[00:23:21] Art Bell:  
-All right, there are a lot of your fans or fans of Dark Skies that would like to speak with you, so let us go and do that. On the Wildcard line, you're on the air with Bryce Zabel. Hi.
+Kind of you. All right, there are a lot of your fans or fans of Dark Skies that would like to speak with you, so let us go and do that. On the Wildcard line, you're on the air with Bryce Zabel. Hi.
 
 [00:23:31] Caller 1 (Jeff):  
-Bryce. Art.
-
-[00:23:32] Caller 1 (Jeff):  
-Hi.
+Bryce. Art. Hi.
 
 [00:23:32] Art Bell:  
 Hi.
@@ -296,10 +296,10 @@ This is Jeff from Spokane. I talked to you last time you were on, Art. I think i
 Terrific. Well, I'm still here.
 
 [00:23:40] Caller 1 (Jeff):  
-At that point in time, I'd ask you some questions, and I'm disappointed to hear that the show's been canceled. I got about give
+At that point in time, I'd ask you some questions, and I'm disappointed to hear that the show's been canceled. I got about-
 
 [00:23:45] Bryce Zabel:  
-Up though.
+Don't give up, though.
 
 [00:23:46] Caller 1 (Jeff):  
 Yeah. Well, exactly. I've got two basic questions.
@@ -329,19 +329,22 @@ Yes,
 I remember last time I asked you about taping it. You said you didn't have a problem. You wanted everybody to tape it and distribute it to everybody they know. You still don't feel that way?
 
 [00:25:31] Bryce Zabel:  
-Well, sure. I mean, the only problem I have with taping it is is just that in effect, someone who watches a tape that someone else made is part of the problem, and that NBC was not measuring them, and so they feel like those people weren't represented. One of the things that I was encouraging people to do if they taped it is to take that little black tab out of the tape, the record tab, and mail it to these people and say, hey, you know, just because I'm watching it, a lot of other people are watching it too. Great, appreciate it. Thanks, guys. Thank you.
+Well, sure. I mean, the only problem I have with taping it is is just that in effect, someone who watches a tape that someone else made is part of the problem, and that NBC was not measuring them, and so they feel like those people weren't represented. One of the things that I was encouraging people to do if they taped it is to take that little black tab out of the tape, the record tab, and mail it to these people and say, hey, you know, just because I'm watching it, a lot of other people are watching it too.
+
+[00:26:01] Caller 1 (Jeff):  
+Great, appreciate it. Thanks, guys.
+
+[00:26:02] Art Bell:  
+Great.
+
+[00:26:02] Bryce Zabel:  
+Thank you.
 
 [00:26:03] Art Bell:  
-Thank you very much for the call, and have a good morning. First-time caller line, you're on the air with Bryce Zabel.
-
-[00:26:08] Bryce Zabel:  
-Hi.
+Thank you very much for the call, and have a good morning. First-time caller line, you're on the air with Bryce Zabel. Hi.
 
 [00:26:08] Caller 2 (Mark):  
-Yeah. Hi, Art.
-
-[00:26:09] Caller 2 (Mark):  
-This is Mark from Milwaukee.
+Yeah. Hi, Art. This is Mark from Milwaukee.
 
 [00:26:11] Art Bell:  
 Hi, Mark.
@@ -359,10 +362,13 @@ Excellent. And by the way, one quick thing: I noticed that your web number is no
 Is it really?
 
 [00:26:25] Caller 2 (Mark):  
-Yes, it is. You're all over the place. Okay. You're everywhere, Art.
+Yes, it is. You're all over the place.
 
-[00:26:29] Caller 2 (Mark):  
-Anyways, from Mr. Bryce, I was wondering if you could maybe let us know if how the general course of the show, the direction, might have gone had it continued, maybe in another season.
+[00:26:27] Art Bell:  
+Okay.
+
+[00:26:28] Caller 2 (Mark):  
+You're everywhere, Art. Anyways, for Mr. Bryce, I was wondering if you could maybe let us know if how the general course of the show, the direction, might have gone had it continued, maybe in another season.
 
 [00:26:40] Bryce Zabel:  
 Well, in fact, that's a that is not a simple question because when Brent Friedman, the co-creator with myself, and I set out the whole scenario, we had basically a 5-year plan that started with basically Roswell and picked up the story in our pilot in the '60s, with the idea being that we would catch up with real time on the eve of the millennium. That we would the show would hit 1999 in 1999.
@@ -380,10 +386,7 @@ Oh, okay.
 All right.
 
 [00:28:18] Caller 2 (Mark):  
-Well, wonderful.
-
-[00:28:19] Caller 2 (Mark):  
-Thank you.
+Well, wonderful. Thank you.
 
 [00:28:19] Art Bell:  
 Thank you. I must say, Bryce, my one experience in being down there and being on one of the shows.
@@ -407,16 +410,16 @@ Yeah, it's amazing. It's amazing, Art, isn't it? I mean, you have to create a li
 And I realized that if they did not play these last two episodes, and I have been able to make that last program, I might have been on the last one on NBC.
 
 [00:29:06] Bryce Zabel:  
-You would have, in fact, Art. I have to tell you that one of the great shames of the series for me is that because of your schedule and so forth, we weren't able to continue in the Paley role for you because, in fact, Paley, as a member of the Majestic Twelve board, turned out to, I think, be in four episodes, and he certainly is in the
+You would have, in fact, Art. I have to tell you that one of the great shames of the series for me is that because of your schedule and so forth, we weren't able to continue in the Paley role for you because, in fact, Paley, as a member of the Majestic Twelve board, turned out to, I think, be in four episodes, and he certainly is in the last episode.
 
 [00:29:28] Art Bell:  
-Last episode. I will treasure my Majestic ID forever. It hangs in a very honored place here in my home, Bryce. East of the Rockies, you're on the air with Bryce Zabel.
-
-[00:29:37] Art Bell:  
-Hi.
+I will treasure my Majestic ID forever. It hangs in a very honored place here in my home, Bryce. East of the Rockies, you're on the air with Bryce Zabel. Hi.
 
 [00:29:37] Caller 3 (David):  
-Good morning, gentlemen. Hi.
+Good morning, gentlemen.
+
+[00:29:38] Bryce Zabel:  
+Hi.
 
 [00:29:38] Caller 3 (David):  
 A couple of things.
@@ -425,7 +428,13 @@ A couple of things.
 Where are you, sir?
 
 [00:29:40] Caller 3 (David):  
-Oh, I'm sorry. I'm my name is David, and I'm calling from St. Louis. Okay. First things first. The for those of us who have email but not web access, is it possible to get this document via email, or is there an address to get it with a self-addressed stamped envelope?
+Oh, I'm sorry. I'm my name is David, and I'm calling from St. Louis.
+
+[00:29:43] Art Bell:  
+Okay.
+
+[00:29:44] Caller 3 (David):  
+First things first. The for those of us who have email but not web access, is it possible to get this document via email, or is there an address to get it with a self-addressed stamped envelope?
 
 [00:29:56] Bryce Zabel:  
 Very good point. You know what, Art? Is it committing suicide if I give my email address out?
@@ -436,8 +445,11 @@ You do so at your own risk. I warn you that. Ha ha ha ha. Yes, it is, Bryce. Yea
 [00:30:14] Bryce Zabel:  
 Well, I mean, you know, people can certainly, if you can't get it any other way, you know, write to me at, and I'm bztv. At aol dot com.
 
-[00:30:27] Caller 3 (David):  
-Bztv at aol dot com, right? Got it. Okay. Secondly, well, well, in no way am I trying to be accusatory. But I did notice some similarities between the way the hive aliens control humans and that used by Robert Heinlein in the Puppet Masters. I was wondering if you had heard from his estate in that regard.
+[00:30:27] Art Bell:  
+Bztv at aol dot com, right?
+
+[00:30:30] Caller 3 (David):  
+Got it. Okay. Secondly, well, well, in no way am I trying to be accusatory. But I did notice some similarities between the way the hive aliens control humans and that used by Robert Heinlein in the Puppet Masters. I was wondering if you had heard from his estate in that regard.
 
 [00:30:47] Bryce Zabel:  
 You know, I haven't heard from Heinlein's estate, and certainly, I guess the only thing I could say is that when you get into the world of alien invasion and parasitic invaders, there are bound to be certain similarities, and it isn't so much the process of the alien taking over the human body that I think is defensible; it's what you do with it.
@@ -569,7 +581,13 @@ Hi, Art. This is Jim, Lexington, Kentucky.
 Hi, Jim.
 
 [00:37:54] Caller 5 (Jim):  
-Bryce, yes. Can you explain to me how the Beatles played into that episode of Dark Skies that our affiliate here in Lexington did not pick up?
+Bryce?
+
+[00:37:54] Bryce Zabel:  
+Yes.
+
+[00:37:55] Caller 5 (Jim):  
+Can you explain to me how the Beatles played into that episode of Dark Skies that our affiliate here in Lexington did not pick up?
 
 [00:38:01] Bryce Zabel:  
 Oh, they didn't see them. See, by the way, that I'll tell you in a second. That that demonstrates one of the things that was also irksome. Not only was NBC preempting us, but because we were the first show on Saturday night, many local affiliates would have either baseball games, basketball games, or in even cases like the Billy Graham Crusade preempting us, and we'd be in TV guide. People would think that they were going to watch the show, and they'd end up getting a religious crusade or something, and it was very frustrating to the fans. The Beatles episode you mentioned was called "Dark Days Night," and it was, I think, our fourth episode, and we basically tied the the Hive Master Plan in with the Ed Sullivan broadcast and brought in mind control.

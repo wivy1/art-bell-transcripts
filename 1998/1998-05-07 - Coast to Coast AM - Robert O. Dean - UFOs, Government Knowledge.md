@@ -1838,10 +1838,10 @@ Why do you call it Stargate?
 Well, this is going to sound silly to you, but long before the movie, and long before we found out that the Army had a top secret remote viewing program called Stargate, I had a dream one night, and in that dream I heard a voice say to me in the fullness of time, the Stargate will open, and the children of the light will return home.
 
 [02:07:39] Art Bell:  
-No kidding, and that's
+No kidding. And that's how you named it.
 
 [02:07:42] Robert O. Dean:  
-How you hit me like a ton of bricks about 4 o'clock in the morning.
+And that hit me like a ton of bricks about 4 o'clock in the morning.
 
 [02:07:45] Art Bell:  
 When was that? How long ago?
@@ -2822,7 +2822,13 @@ Well, that's a good point. Yeah, I grant you that.
 So I mean, if he made a plea on the part, you know, to your patriotism, and laid down a good case, is it something you'd have to think about?
 
 [03:07:04] Robert O. Dean:  
-Well, I might think about it for about two minutes. Robert, that's what the Brookings report said back in nineteen.
+Well, I might think about it for about two minutes. But you see-
+
+[03:07:08] Art Bell:  
+Robert.
+
+[03:07:09] Robert O. Dean:  
+That's what the Brookings report said back in nineteen-
 
 [03:07:11] Art Bell:  
 I know that's why I brought it. Listen, we're out of time, my friend. Thank you.

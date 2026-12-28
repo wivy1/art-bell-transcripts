@@ -1603,13 +1603,19 @@ Three.
 $3 billion. $3 billion. Wow.
 
 [01:09:20] Caller 25:  
-Shortly after that,
+Shortly after that information comes out,
 
 [01:09:21] Art Bell:  
-Really going to be in trouble over that. Well,
+Somebody is really going to be in trouble over that, you know.
 
 [01:09:24] Caller 25:  
-Shortly after that information comes out, it will be revealed that two other banks have also lost. One will have lost in an excess of 1.8 billion. The other one will have lost close to 5 billion.
+Well, shortly after that information comes out,
+
+[01:09:25] Art Bell:  
+Really in trouble.
+
+[01:09:26] Caller 25:  
+It will be revealed that two other banks have also lost. One will have lost in an excess of 1.8 billion. The other one will have lost close to 5 billion.
 
 [01:09:37] Art Bell:  
 Identity theft, sir?

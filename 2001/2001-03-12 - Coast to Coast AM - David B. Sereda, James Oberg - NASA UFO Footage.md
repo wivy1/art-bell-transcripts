@@ -579,13 +579,16 @@ Comets are enormous balls of ice that travel at huge elliptical orbits around th
 They refreeze. That's right.
 
 [00:55:46] David B. Sereda:  
-So the theory is, and I ran this by Dr. Nuth. I said, could these water balls be droppings from the passing of the recent comet Hale-Bopp? And he said, no, because they've been observing these things constantly since 1985, whether a comet was passing or not. And he disagreed with Lou Frank's water hypothesis based on the fact that water could not survive getting this close to the sun in such small pockets.
+So the theory is, and I ran this by Dr. Nuth. I said, could these water balls be droppings from the passing of the recent comet Hale-Bopp? And he said, no, because they've been observing these things constantly since 1985, whether a comet was passing or not. And he disagreed with Lou Frank's water hypothesis based on the fact that water could not survive getting this close to the sun in such small pockets, which, you know -
 
 [00:56:14] Art Bell:  
-Which I don't know if I believe that.
+Mm, I don't know if I believe that. I mean, it might, as a - as you - that's pretty good size.
 
-[00:56:15] Art Bell:  
-I mean, it might as a as you. That's pretty good size. You're talking.
+[00:56:18] David B. Sereda:  
+Mm-hmm.
+
+[00:56:19] Art Bell:  
+You're talking -
 
 [00:56:19] David B. Sereda:  
 Well, it sounds like a good size, but when you consider the intensity of the radiation of the sun in space, we think because space is cold. But when you consider that we protect our satellites with radiant barrier foil so that they're not damaged by intense rays, you can it gives you an idea of how intense cosmic rays are.

@@ -1682,7 +1682,7 @@ Well, I observed. Yeah, I observed the same as I would in like a South American 
 Yeah, but Matthew, I'm talking about truly happy people here. Yeah, but truly happy.
 
 [02:36:44] Matthew Alper:  
-Right, but then you'd have to make the argument that basically religiosity equals happiness, and the more-
+Right, but then you'd have to make the argument that basically religiosity equals happiness, and the more religious you are-
 
 [02:36:49] Art Bell:  
 Well, I am making that argument to some degree. I mean, look at us. Yes, we're a very rich country, but are we a happy country? Are we as happy as, for example, what you observed in the Philippines? I think not.

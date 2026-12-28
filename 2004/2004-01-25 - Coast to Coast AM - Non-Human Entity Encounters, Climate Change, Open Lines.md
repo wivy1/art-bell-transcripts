@@ -2513,7 +2513,13 @@ Well, you know, if this is, I mean, these are really good scientists announcing 
 Well, I believe that the government got a lot of suppression on the news agencies these days, and I don't think they're going to let a story like that loose. You know, they're afraid of mass hysteria. And I had a couple of questions as well. I was wondering if you might go to the Nexus concert convention over in Amsterdam.
 
 [02:20:40] Art Bell:  
-Whether I might go to Amsterdam? Yeah. Well, it sounds like a fun trip, but
+Whether I might go to Amsterdam?
+
+[02:20:42] Caller 32 (Randall):  
+Yeah.
+
+[02:20:43] Art Bell:  
+Well, it sounds like a fun trip, but -
 
 [02:20:46] Caller 32 (Randall):  
 Jon Rappoport's supposed to be there this year.

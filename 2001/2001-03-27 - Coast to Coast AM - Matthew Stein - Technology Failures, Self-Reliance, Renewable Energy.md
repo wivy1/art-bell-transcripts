@@ -737,7 +737,7 @@ Well, put it this way. No, there wasn't a signature that said this is Jesus spea
 Well, Matthew, I'll sure give you this: a lot of people have the feeling that something big is pending, something big lies around the corner, and that you know everything's speeding up and we're really headed toward an event or events that something's really coming down. Put simply,
 
 [00:53:06] Matthew Stein:  
-I do believe that we're headed for a series of events and possibly culminating in some major event. I do. I have been as I've been writing the book. I'd start my day with kind of asking for guidance and direction, and basically, I would rewrite everything I'd written the day before, and then you know write some more. And I did receive some specific instructions and information as I wrote this, and some of the information I've received has been that there's going to be a large number of people who are going to need this book. Maybe not tomorrow or the next day. Maybe not even for a few years. But that in the not very distant future, probably within 10 years, there's going to be large numbers of people who are going to need this. And in the meantime, there's going to be smaller numbers of people for isolated events that are definitely going to.
+I do believe that we're headed for a series of events and possibly culminating in some major event. I do. I have been as I've been writing the book. I'd start my day with kind of asking for guidance and direction, and basically, I would rewrite everything I'd written the day before, and then you know write some more. And I did receive some specific instructions and information as I wrote this, and some of the information I've received has been that there's going to be a large number of people who are going to need this book. Maybe not tomorrow or the next day. Maybe not even for a few years. But that in the not very distant future, probably within 10 years, there's going to be large numbers of people who are going to need this. And in the meantime, there's going to be smaller numbers of people for isolated events that are definitely going to benefit from it.
 
 [00:53:57] Art Bell:  
 All right. Let's talk about what you mean when you say when technology fails, what are you talking about? What kind of scale? We are a very, very, very, very technological nation in America. So what do you mean by that?
@@ -809,7 +809,13 @@ Yes, and it would- Star Wars, you know, that would cover the planet, and just li
 How about nuclear reactors?
 
 [01:03:35] Matthew Stein:  
-Well, I was really quite amazed last night. I was listening when you were talking to Mr. Wasserman, and he mentioned. Excuse me.
+Well, I was really quite amazed last night. I was listening when you were talking to Mr. Wasserman, and he mentioned-
+
+[01:03:41] Art Bell:  
+Oh, San Onofre.
+
+[01:03:42] Matthew Stein:  
+Excuse me?
 
 [01:03:43] Art Bell:  
 About San Onofre, and then you heard the story I read about what apparently really happened at San Onofre. It was quite serious.

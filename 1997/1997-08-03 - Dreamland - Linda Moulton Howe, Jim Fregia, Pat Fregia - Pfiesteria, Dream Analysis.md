@@ -1712,7 +1712,13 @@ I would be tempted. I probably would seriously be tempted, depending on how stro
 Sure.
 
 [02:44:20] Caller 12 (Anna):  
-But they've been kind of cutting down through puberty. I noticed, like the time I turned 13, I'd say till the time I was about 18, I had very few of these. Up to about 12, maybe early 13s, I had these, and I had them on and off, but very selectively, maybe once or twice a year.
+But they've been kind of cutting down through puberty. I noticed, like the time I turned 13, I'd say till the time I was about 18, I had very few of these.
+
+[02:44:30] Jim Fregia:  
+Do you keep a dream-
+
+[02:44:31] Caller 12 (Anna):  
+Up to about 12, maybe early 13s, I had these, and I had them on and off, but very selectively, maybe once or twice a year.
 
 [02:44:39] Jim Fregia:  
 Do you keep a dream diary?

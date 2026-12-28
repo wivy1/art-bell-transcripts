@@ -1070,8 +1070,8 @@ Levengood, isn't it?
 [01:59:46] Art Bell:  
 That might be it, or something like that. And he's extensively tested them. He's found a few fakes, but by and large, most of them have shown these strange molecular changes. So, do you have any hint, any idea how they're formed?
 
-[02:00:08] Doug Ruby:  
-You can use dowsing rods over there, and some people can't use dowsing rods. But when we first went into these formations this morning, ilyes's she's already the girls are in the circle. I'm still walking up, saying, "Aren't you going to say anything to the farmer?" And they says, "Oh, forget the farmer." They were so excited. And ilyes said, Stop before I enter the circle. Take your shoes off, and she handed me the dowsing rods. And as I walked in the circle, the rods, the minute I entered the circle, the rods closed on me. She says they will either close or they were open. What you're entering is an energy barrier.
+[02:00:06] Doug Ruby:  
+Sure. You can use dowsing rods over there, and some people can't use dowsing rods. But when we first went into these formations this morning, ilyes's she's already the girls are in the circle. I'm still walking up, saying, "Aren't you going to say anything to the farmer?" And they says, "Oh, forget the farmer." They were so excited. And ilyes said, Stop before I enter the circle. Take your shoes off, and she handed me the dowsing rods. And as I walked in the circle, the rods, the minute I entered the circle, the rods closed on me. She says they will either close or they were open. What you're entering is an energy barrier.
 
 [02:00:41] Art Bell:  
 Huh?

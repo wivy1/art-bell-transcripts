@@ -802,13 +802,13 @@ Well, I mean, if you want to be picky about it, I mean, I didn't say it was exac
 So it wouldn't necessarily be the precise same space.
 
 [01:04:53] Marshall Barnes:  
-Well, when you let's let's call it what it is. You know, we're not talking when you say like the precise same space. I mean, what we're talking about is like you know a certain spot in the water. Okay, I mean it's when you start talking about space and stuff like that, it sounds like it's something larger than what it really is. What we're talking about is going from one location to another location and back to the other location
+Well, when you let's let's call it what it is. You know, we're not talking when you say like the precise same space. I mean, what we're talking about is like you know a certain spot in the water. Okay, I mean it's when you start talking about space and stuff like that, it sounds like it's something larger than what it really is. What we're talking about is going from one location to another location and back to the other location again.
 
 [01:05:16] Art Bell:  
-Again. All
+Mm-hmm. All right.
 
 [01:05:16] Marshall Barnes:  
-Right, you know.
+You know.
 
 [01:05:18] Art Bell:  
 All right, east of the Rockies. You're on the air with Marshall Barnes. Hello.
@@ -955,10 +955,19 @@ Here's the other thing about Art. Guess what? Okay, the next phase in World War 
 All right, Marshall, hold it right there. We'll be right back.
 
 [01:12:27] Art Bell:  
-Back now to my guest Marshall Barnes. Marshall, guess who I've got on the line? I've got the fellow who sent the fax.
+Back now to my guest Marshall Barnes. Marshall,
 
-[01:12:33] Art Bell:  
-Huh. You're in Colorado, is that correct?
+[01:12:30] Marshall Barnes:  
+Yeah.
+
+[01:12:30] Art Bell:  
+Guess who I've got on the line? I've got the fellow who sent the fax.
+
+[01:12:33] Marshall Barnes:  
+Uh-huh.
+
+[01:12:34] Art Bell:  
+You're in Colorado, is that correct?
 
 [01:12:36] Caller 11:  
 That's correct.
@@ -1288,7 +1297,13 @@ That actually comes from the innards of Microsoft up there somewhere. The person
 Yeah, hold on. Turn the radio down.
 
 [01:32:03] Art Bell:  
-Turn it off, actually, all the way off. That's good general instruction for when you get on. All right. Yes, sir. Where are you?
+Turn it off, actually, all the way off. That's good general instruction for when you get on.
+
+[01:32:06] Caller 14:  
+All right. I-
+
+[01:32:08] Art Bell:  
+Yes, sir. Where are you?
 
 [01:32:10] Caller 14:  
 In Alton, Illinois.
@@ -1336,10 +1351,10 @@ Now, were you watching him when he disappeared?
 I was actually talking to him.
 
 [01:33:10] Art Bell:  
-We
+You were talking to him.
 
 [01:33:10] Caller 14:  
-Were talking. We had a number sequence we went through, and when we went when we got to twelve and a half, I looked over and he was not there.
+We had a number sequence we went through, and when we went when we got to twelve and a half, I looked over and he was not there.
 
 [01:33:20] Art Bell:  
 The number sequence, I take it, was part of
@@ -2128,7 +2143,19 @@ Mm-hmm.
 Ever notice?
 
 [02:11:31] Art Bell:  
-I did. Yes. Great show tonight, Art. See you later, sir. Thanks. Wildcard, yeah, Wildcard line, you're on the air. Hello.
+I did. Yes.
+
+[02:11:33] Caller 28:  
+Great show tonight, Art.
+
+[02:11:35] Art Bell:  
+See you later, sir.
+
+[02:11:35] Caller 28:  
+Thanks.
+
+[02:11:36] Art Bell:  
+Wildcard, yeah, Wildcard line, you're on the air. Hello.
 
 [02:11:39] Caller 29 (Andreas):  
 I don't believe it. Good evening, Art.
@@ -2545,7 +2572,7 @@ Bob, I can barely hear you. Where are you?
 In Smyrna, Tennessee.
 
 [02:27:38] Art Bell:  
-Smyrna, Tennessee. Okay, you're going to have to get into that phone and yell at his partner.
+Smyrna, Tennessee. Okay, you're going to have to get into that phone and yell at us, partner.
 
 [02:27:41] Caller 35 (Bob):  
 Okay.
@@ -2554,10 +2581,10 @@ Okay.
 That's better. Yes. I think we lost him.
 
 [02:27:48] Caller 35 (Bob):  
-Okay. Oh,
+Okay. I'm-
 
 [02:27:49] Art Bell:  
-you're there. Well, go ahead.
+Oh, you're there. Well, go ahead.
 
 [02:27:51] Caller 35 (Bob):  
 Okay.
@@ -2875,7 +2902,13 @@ I'm not. I'm not an expert in this field, but in the movies where they represent
 Uh-huh,
 
 [02:39:19] Art Bell:  
-it makes a very unique. kind kind of sound like that. That's not quite it because I can't hit notes.
+It makes a very unique "boo-woo"-
+
+[02:39:22] Caller 38 (Clay):  
+Yeah.
+
+[02:39:23] Art Bell:  
+Kind of sound like that. That's not quite it because I can't hit notes.
 
 [02:39:26] Caller 38 (Clay):  
 Oh, I understand. Well, I can't either, and I'm a singer. But I'm a movie buff like you are, and I have seen so far the movies you've mentioned, and those are not shofars. And but they do. I'm sure these guys. What they do is they know what they sound like, and you know anyway, they know what they sound like, and they imitate them because these things are so hard to get a hold of.

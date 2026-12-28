@@ -199,10 +199,10 @@ Well, that's been repeated again and again, and then you were returned. So, do y
 Can you repeat the question, sir?
 
 [00:29:01] Art Bell:  
-Yeah. Do you think the fact that you were abducted and that and those experiments they did to you is that affecting what you're telling us right now?
+Yeah. Do you think the fact that you were abducted and that and those experiments they did to you is that affecting what you're telling us right now? In other words, did some-
 
-[00:29:08] Caller 2:  
-In other words, are they mind controlling me or telling me what I -
+[00:29:09] Caller 2:  
+Are they mind controlling me or telling me what I need to say?
 
 [00:29:12] Art Bell:  
 Yeah. Do you think you're under some kind of control?

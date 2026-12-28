@@ -2134,7 +2134,13 @@ Sure.
 Yeah, supposedly my uncle wrote them, and I was just wondering if you could confirm that his name was Marvin Ford.
 
 [02:50:54] Andrew Karam:  
-Wait, can you repeat the question again? Yeah, about your uncle.
+Wait, can you repeat the question again?
+
+[02:50:56] Caller 25 (Harold):  
+Yeah.
+
+[02:50:56] Andrew Karam:  
+About your uncle?
 
 [02:50:58] Caller 25 (Harold):  
 Yeah, he supposedly wrote the nuclear protocol books for the Nimitz fleet.

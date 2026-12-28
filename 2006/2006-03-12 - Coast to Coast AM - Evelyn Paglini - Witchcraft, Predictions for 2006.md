@@ -266,10 +266,10 @@ Thank you, God, for Streamlink, and thank you, God, for Art Bell, the man, the m
 Oh please!
 
 [00:20:16] Caller 5:  
-Oh come on!
+Oh come on! 13 years-
 
 [00:20:17] Art Bell:  
-13 years. Legend crap has got to stop.
+Legend crap has got to stop.
 
 [00:20:20] Caller 5:  
 13 years I've grown up with you. 13 years of listening to you and being fascinated by your side, fighting with you by your side, laughing with you by your side, crying with you by your side. Not at all. You've done it all.

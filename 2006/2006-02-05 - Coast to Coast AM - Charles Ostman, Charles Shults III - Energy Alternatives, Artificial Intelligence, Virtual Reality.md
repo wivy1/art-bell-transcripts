@@ -23,19 +23,43 @@ Long time ago.
 Yeah, something like that.
 
 [00:01:08] Art Bell:  
-All right. A lot in your field, actually, that's a lot of time. That's a lot of time.
+All right. A lot in your field, actually, that's a lot of time, isn't it?
+
+[00:01:13] Charles Ostman:  
+That's a lot of time.
+
+[00:01:14] Art Bell:  
+Yeah.
 
 [00:01:14] Charles Ostman:  
 You're 100% correct.
 
 [00:01:15] Art Bell:  
-Your field is going berserk. I see a lot of stock market money and investment beginning to go into nanotechnology and that sort of thing. Big money. Yeah, but tonight, I guess the focus is going to be on artificial intelligence, and boy, do I have a lot of questions about that. First of all, Charles, does it exist yet?
+Your field is going berserk. I see a lot of stock market money and investment beginning to go into nanotechnology and that sort of thing.
+
+[00:01:24] Charles Ostman:  
+Big money.
+
+[00:01:24] Art Bell:  
+But -
+
+[00:01:24] Charles Ostman:  
+Big money.
+
+[00:01:25] Art Bell:  
+But yeah, but tonight, I guess the focus is going to be on artificial intelligence, and boy, do I have a lot of questions about that. First of all, Charles, does it exist yet?
 
 [00:01:37] Charles Ostman:  
 Well, not to be Clinton-esque, but define intelligence. I'm not being cute, but let me explain that. If you go backwards in time to say Marvin Minsky and that sort of thing, the early days of artificial intelligence, the plan at that time was to simply mimic what looks like intelligence. That is, he would write code and create a computer program that could sort of quasi simulate the way a conversation works. He had some random effect to it. He had some cognition effect to it, but it wasn't smart.
 
 [00:02:04] Art Bell:  
-No, not at all. Yeah, not at all.
+No, not at all.
+
+[00:02:04] Charles Ostman:  
+It was just a machine.
+
+[00:02:05] Art Bell:  
+Yeah, not at all.
 
 [00:02:06] Charles Ostman:  
 Okay, now let's fast forward to the intersection of nanotechnology and AI. And by the way, Charles, sure, Charles Shults, great, very good guy. I've actually heard him speak a number of times. I hope you ask him about his Mars stuff because that's actually his most interesting thing. But -

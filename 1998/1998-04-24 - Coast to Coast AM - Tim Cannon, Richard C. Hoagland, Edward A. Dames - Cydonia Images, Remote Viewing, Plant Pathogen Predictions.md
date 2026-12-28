@@ -122,13 +122,13 @@ Okay.
 And Van Flandern and I have been discussing this all afternoon because this incredible rectilinear pattern, which is at an angle to the scan, is very important in decoding what's going on in this whole complex. This is looking like the high-tech megalopolis that we projected 15 years ago. The archeology concept. I mean, I'm just sitting here imagining what this thing must have been like to live in when it was new. But it's if not several hundred thousand years old, it could in fact be several million because it is incredibly eroded.
 
 [00:21:42] Art Bell:  
-All right. What does Tom Van all, has he seen this?
+All right. What does Tom Van Flandern- First of all, has he seen this?
 
 [00:21:46] Richard C. Hoagland:  
-Yes, he has.
+Yes.
 
 [00:21:47] Art Bell:  
-What does he say about it?
+He has. What does he say about it?
 
 [00:21:49] Richard C. Hoagland:  
 He's blown away. He says unequivocal. And what we're doing now is making inroads to briefing certain correspondents and certain scientists.
@@ -437,7 +437,13 @@ That's how we discovered that you have to be very, very careful. Actually, I dis
 So, in a way, you've got the only known working time travel that we have right now.
 
 [00:49:29] Edward A. Dames:  
-Terms of data collection only, yes, of course, passive way. In terms of describing things about the past, present, or future, yes, we're the only game in town.
+In terms of data collection only.
+
+[00:49:34] Art Bell:  
+Yes, of course.
+
+[00:49:35] Edward A. Dames:  
+Remember, it's a passive way. In terms of describing things about the past, present, or future, yes, we're the only game in town.
 
 [00:49:43] Art Bell:  
 All right, there are many people who have sent me many faxes in anticipation of your visit tonight, and the first question, there are several that I want to ask. You made a prediction about a plant pathogen, a canister that had separated from Comet Hale-Bopp, and that was supposed to, I believe, descend or enter the atmosphere over Africa. And people say, "Well, where is it? What's happened? What's the current story on it? What can you tell us?"
@@ -566,10 +572,16 @@ Right? No, I understand
 Was used to do both. And if we're wrong about the nuclear weapon on the Korean Peninsula, then I then it's a very then we are probably wrong about the kill shot too. Now we think we believe at PSI TECH that we're not wrong.
 
 [01:04:20] Art Bell:  
-Okay, but what does that mean in terms of what will that mean to you in terms of protocols and what you're doing if it
+Okay, but what does that mean in terms of what will that mean to you in terms of protocols and what you're doing if it doesn't happen?
 
 [01:04:30] Edward A. Dames:  
-These are predictive studies. Yes. Two types of two ways of using remote viewing. One is as a predictive tool, which takes very advanced skills that generally only reside here at PSI TECH, with some exceptions that I'll get into. And then as a problem solving tool, what broke, what happened, who killed whom, where is the dead body, that type of the thing. The predictive tool, we as a predictive tool, it is we can still describe events very accurately, as well as we can solving a problem that's contemporary. But what we can't do accurately is look at the time windows. We're very loose in time, three to six months minimally. It's very difficult to establish precise times in the future. We can describe events very accurately. For instance, we're stating that a nuclear weapon will be used on the Korean Peninsula. We believe that to be true, and that was pretty easy for us to ascertain. When that will occur is very difficult for us to do. The next use will be there, but we can only look at the scenario that we describe, which says that it will occur at a time when meetings break down between the North and the South, and the North is starving.
+Well, these are predictive studies. Now-
+
+[01:04:32] Art Bell:  
+Yes.
+
+[01:04:32] Edward A. Dames:  
+Two types of- two ways of using remote viewing. One is as a predictive tool, which takes very advanced skills that generally only reside here at PSI TECH, with some exceptions that I'll get into. And then as a problem solving tool, what broke, what happened, who killed whom, where is the dead body, that type of the thing. The predictive tool, we as a predictive tool, it is we can still describe events very accurately, as well as we can solving a problem that's contemporary. But what we can't do accurately is look at the time windows. We're very loose in time, three to six months minimally. It's very difficult to establish precise times in the future. We can describe events very accurately. For instance, we're stating that a nuclear weapon will be used on the Korean Peninsula. We believe that to be true, and that was pretty easy for us to ascertain. When that will occur is very difficult for us to do. The next use will be there, but we can only look at the scenario that we describe, which says that it will occur at a time when meetings break down between the North and the South, and the North is starving.
 
 [01:05:55] Art Bell:  
 And can I stop you for a second? I've got some news about North Korea, and this really is serious stuff. This is dated April 21st from the North Korean news agency. This is actually words from North Korea. Quote: "We do not want war, but we never tolerate anyone who tries to hurt the dignity of our nation and the sovereignty of our country. If the United States persistently continues to seek war and confrontation, ignoring our efforts for peace, our people and army will answer its aggression with a thousandfold retaliation." End quote. And now I've got another article here that I read the other night, indicating that there is now not just famine, Ed, in North Korea, but the North Koreans have begun to actually resort to cannibalism. Cannibalism, according to let me read this. According to Doctors Without Borders, a 23-year-old North Korean refugee interviewed in China told of his neighbors eating their own daughter. It went on and said a an 18-year-old North Korean refugee also reportedly told of a neighbor who killed, salted and ate an uncared for orphan. And it goes on and on and on. There is cannibalism going on in North Korea.

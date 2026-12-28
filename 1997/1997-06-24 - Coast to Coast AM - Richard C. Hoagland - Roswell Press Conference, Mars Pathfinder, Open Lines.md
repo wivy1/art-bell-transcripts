@@ -365,7 +365,7 @@ Yeah.
 Yeah. I watched the whole news conference. What a joke.
 
 [00:41:54] Caller 7 (Paul):  
-Yeah, it was a joke. What did I go? Is that what you're talking about? I don't want to ruin the show of even the show.
+Yeah, it was a joke. What did I go? Is that what you're talking about? I don't want to ruin the show or the theme of the show.
 
 [00:41:59] Art Bell:  
 Ruining the show. Yeah, that's what I'm talking about.
@@ -2365,13 +2365,19 @@ But on hardline tomorrow on a hardline.
 All right. Right, good enough. All right, we'll look forward to that then. There are areas of Alaska, folks, where I would say the law is pretty much the behavior of the people involved. In other words, there's very little law enforcement in a lot of the outer areas of Alaska. Once you get away from Anchorage or Fairbanks, and you get out into the real Alaska, there's very little law, and so what he was just telling you may not be bull at all. West of the Rockies, you're on the air. Hi.
 
 [02:33:18] Caller 32:  
-Yeah. Hello. Hello. I just wanted to talk really briefly. This might even be old news for you. You know the chupacabra story.
+Yeah. Hello.
+
+[02:33:19] Art Bell:  
+Hello.
+
+[02:33:19] Caller 32:  
+I just wanted to talk really briefly. This might even be old news for you. You know the chupacabra story.
 
 [02:33:26] Art Bell:  
 Yes. Would you turn your radio off, please?
 
 [02:33:28] Caller 32:  
-Yeah. Just turn that off for me, please. Thank you. Well, there's a large rodent, you know, in South America. I think it's called the cap, capy, a name very similar to chupacabra. It's called a capybara.
+Yeah, just a sec. Turn that off for me, please. Thank you. Well, there's a large rodent, you know, in South America. I think it's called the cap, capy, a name very similar to chupacabra. It's called a capybara.
 
 [02:33:43] Art Bell:  
 Yeah.
@@ -3477,7 +3483,7 @@ Oh well, okay. Have a good morning.
 Right. You too. Thank you very much. This was the worst of all. The '94 report was at least a better lie. In other words, in '94 they said it wasn't a balloon, as we originally said. We lied about that for the cause of national security. It was a balloon train. Well, now it's a balloon train with dummies. Nearly a decade after the event, it's worsening. West of the Rockies, you're on the air. Hi. Hello.
 
 [03:19:37] Caller 51 (Jeannie):  
-Hi. Hi. I've turned on the radio.
+Hi. Hi. I've turned down the radio.
 
 [03:19:39] Art Bell:  
 Thank you.

@@ -596,13 +596,19 @@ All right, Doctor.
 Yeah, well, our publisher, the late Judy Lynn Del Rey, always wanted us to do a sequel to Footfall called Harpanet for President, in which the alien runs for president. The the captured one, the the one that had come over to the to the to the Dreamer Fifth herd, Orion would work. It was originally put together. Concept was originally put together by Freeman Dyson of the Institute of Advanced Studies and Ted Taylor, a nuclear weapons designer, and you could with an Orion put about a 4,000,000-pound package on the moon in one whack. Just do it.
 
 [00:50:03] Art Bell:  
-What is
+What is an Orion?
 
 [00:50:04] Jerry Pournelle:  
-An Orion? Orion is a basically take a manhole cover, a big one, say in the order of three four hundred feet across,
+Orion is a - basically take a manhole cover, a big one, say in the order of three, four hundred feet across.
 
-[00:50:12] Jerry Pournelle:  
+[00:50:12] Art Bell:  
+Mm-hmm.
+
+[00:50:13] Jerry Pournelle:  
 A big thick manhole cover.
+
+[00:50:14] Art Bell:  
+That'd be big -
 
 [00:50:14] Jerry Pournelle:  
 Put an atom bomb under it and blow it off. That sucker'll move. And if you keep throwing bombs underneath it,
@@ -1081,7 +1087,7 @@ Well, there you go.
 [01:13:11] Art Bell:  
 All right. Well, he wants to ask about the comet Hale-Bopp, and it's a big one out there. All right.
 
-[01:13:18] Art Bell:  
+[01:13:18] Jerry Pournelle:  
 Yes.
 
 [01:13:20] Art Bell:  
@@ -1871,19 +1877,19 @@ Oh, I'm sorry, I missed it.
 And I don't have the Sci-Fi Channel. I thought, and I know you said you'd like the film, which I love too.
 
 [01:52:11] Art Bell:  
-Oh, I yes, I thought it was.
+Oh, I - yes, I thought it was truly excellent.
 
 [01:52:13] Caller 19:  
-But don't you read that the end sort of sucked when that thing came up?
+But don't you agree that the end sort of sucked when that thing came up?
 
-[01:52:13] Art Bell:  
+[01:52:15] Art Bell:  
 No, I thought it was great.
 
-[01:52:17] Art Bell:  
-Why?
+[01:52:16] Caller 19:  
+Eh.
 
-[01:52:18] Art Bell:  
-I mean, it's, it sort of validated the whole thing when it came up into the real world.
+[01:52:17] Art Bell:  
+Why? I mean, it's, it sort of validated the whole thing when it came up into the real world.
 
 [01:52:22] Caller 19:  
 Well, anticlimactic. Like you're so sucked into that movie, it's so great, and then when that sort of happens, you go, well, wait a minute. I went through all this great stuff for this?

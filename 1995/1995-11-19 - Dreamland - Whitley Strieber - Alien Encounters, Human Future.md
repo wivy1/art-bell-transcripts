@@ -342,13 +342,10 @@ Oh, that's absolutely amazing! Yeah, of course, only one little tiny slice, but 
 But I'll tell you something. I want to tell you. I've really got a message about this from this already, and it's there's more to it than I said just now because I'll tell you, I know where we are in our history. Okay, and this is where we are. We're where the Roman Republic was, right before it ceased to be a republic, and Augustus became the first emperor. We're there. We are well on the way to ceasing to be a republic. It's definitely not a republic as we know it at that time, and that's all I know about it. I can't give you any specifics.
 
 [00:32:36] Art Bell:  
-All right.
+All right. Well-
 
 [00:32:36] Whitley Strieber:  
-Well, but that I do know. It's some kind of different thing. I don't know if it's
-
-[00:32:44] Whitley Strieber:  
-Bad or good. I wouldn't say, but it ain't this.
+But that I do know. It's some kind of different thing. I don't know if it's bad or good. I wouldn't say, but it ain't this.
 
 [00:32:44] Art Bell:  
 Boy, we could be blood brothers. I want you to listen to something. I gave an analogy and have been over the last couple of weeks, Whitley. The following: the old movie High and Mighty. Maybe you remember that one.
@@ -709,13 +706,10 @@ Very unlikely.
 Well, not that unlikely. It's possible. There's two reasons it's not that unlikely. First reason that it's an extremely secure environment because there's so many so many very secret things that have gone on there. Second, is it possible that there's some kind of a contact point with visitors there?
 
 [01:01:40] Art Bell:  
-Oh, that's
-
-[01:01:41] Art Bell:  
-Exactly
+Oh, that's exactly what Mr. Hoag-
 
 [01:01:42] Whitley Strieber:  
-What these people are being exposed to it. Because if they are being exposed to it, they're going to come out with a very very extraordinary. There's going to be some changes in Bosnia, but believe me.
+And these people are being exposed to it? Because if they are being exposed to it, they're going to come out with a very very extraordinary. There's going to be some changes in Bosnia, but believe me.
 
 [01:01:54] Art Bell:  
 Well, the hypothesis given by Mr. Hoagland was, put simply, you take them down the long elevator to the bottom and you show them some secrets that make their little squabble look like absolute baloney. And he was hoping that there could be some camera shots of them if there is an agreement and their faces as they come out, just to try and judge what it is they might have seen, it's a fascinating hypothesis.

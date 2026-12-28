@@ -1897,8 +1897,11 @@ My name is Mike.
 [02:46:29] Art Bell:  
 Okay, Mike.
 
-[02:46:29] Caller 4 (Mike):  
-Mike. Art Bell. Yes, the greatest show on a planet. I got to tell you that.
+[02:46:29] Ronald Klatz:  
+Hi, Mike.
+
+[02:46:30] Caller 4 (Mike):  
+And Art Bell, you have the greatest show on the planet. I got to tell you that.
 
 [02:46:34] Art Bell:  
 Thank you.
@@ -1913,7 +1916,7 @@ That's why we have you. Go ahead.
 Will they be used? Will cloning be used for like battle purposes?
 
 [02:46:49] Art Bell:  
-All.
+Oh.
 
 [02:46:49] Caller 4 (Mike):  
 Police officers.
@@ -2111,13 +2114,19 @@ I can't let you give your last name on the air.
 Oh, I'm sorry.
 
 [03:01:14] Art Bell:  
-That's the only rule we've got around here. No last names. Let us begin again. Your name is Tom.
+That's the only rule we've got around here. No last names.
+
+[03:01:17] Caller 7 (Tom):  
+I know.
+
+[03:01:17] Art Bell:  
+Let us begin again. Your name is Tom.
 
 [03:01:19] Caller 7 (Tom):  
-Tom. I'm sorry. Yes. First of all, I wanted to tell you the name of that movie. It was Johnny Mnemonic.
+Tom. I'm sorry. Yes. First of all, I wanted to tell you the name of that movie. It was Johnny Mnemonic with-
 
 [03:01:27] Art Bell:  
-With Johnny Mnemonic. Thank you.
+Johnny Mnemonic. Thank you.
 
 [03:01:29] Caller 7 (Tom):  
 Right. What I wanted to say was that I have always been enamored with longevity. I always keep up on the Guinness Book of, you know, World Records, and I have all kinds of articles and stuff. What I wanted to say is, is that from the very, you know, you were talking about anti-aging. I like to believe that that I know that everyone grows old and their skin gets, you know, older and all this and that. But I like to think that a lot of it can be done internally with the brain. I mean,

@@ -792,10 +792,13 @@ Skinwalkers,
 Skinwalkers-beings who, entities who get a little twisted out with medicine-and they basically move into the body of another being and they take over their soul. They take over their soul. It sounds like something out of a Castaneda novel, but I've seen the results of these things. Just like the reports you're getting about the Bajupa Cobra, they're happening.
 
 [01:22:59] Art Bell:  
-They are happening. I mean, it really is true. People sit out there probably shaking their heads, but these reports are numerous and apparently very, very real. I mean, we've got a lot of physical evidence now. There's something here that was not here before. West of the Rockies, you're on the air with Robert Ghost Wolf.
+They are happening. I mean, it really is true. People sit out there probably shaking their heads, but these reports are numerous and apparently very, very real. I mean, we've got a lot of physical evidence now. There's something here that was not here before. West of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
 [01:23:16] Caller 5:  
-Hello. Hear the radio.
+Oh, kill the radio.
+
+[01:23:17] Art Bell:  
+Yes.
 
 [01:23:17] Caller 5:  
 Bexar County’s in Texas.
@@ -939,10 +942,19 @@ Stay within the trees.
 That's what I thought.
 
 [01:30:31] Robert Ghost Wolf:  
-Stay within the trees. The danger is not just from that. The danger is also from the radiation. There's a thing called a masonic the radiation belt, and and this is descending on the Earth now because the ozone has been damaged. And this is also causing a lot of the insanity and people wanting to kill themselves. It's what's happening to human consciousness is the same thing that happens when a body gets cancer. Ah, it destroys itself. It destroys the very thing that keeps it alive.
+Stay within the trees. The danger is not just from that. The danger is also from the radiation. There's a thing called a masonic the radiation belt, and and this is descending on the Earth now because the ozone has been damaged. And this is also causing a lot of the insanity and people wanting to kill themselves. It's what's happening to human consciousness is the same thing that happens when a body gets cancer.
+
+[01:30:54] Caller 6:  
+Ah.
+
+[01:30:55] Robert Ghost Wolf:  
+It destroys itself. It destroys the very thing that keeps it alive.
+
+[01:30:58] Caller 6:  
+Okay.
 
 [01:30:59] Robert Ghost Wolf:  
-Okay. And when you go inside these places, the thing is not to watch. The thing is to go into your inner being, to go into your spirit self, to go into your heart. It's not to watch.
+And when you go inside these places, the thing is not to watch. The thing is to go into your inner being, to go into your spirit self, to go into your heart. It's not to watch.
 
 Do not watch. Closest thing that you can relate it to is in Indiana Jones when they opened up the crypt, and he said, "Don't look."
 
@@ -968,13 +980,16 @@ Arvol Looking Horse.
 Or okay, thank you. I appreciate that.
 
 [01:32:13] Art Bell:  
-Thank you. I didn't get that myself. What did you just say? Try to get close to your
+Thank you. I didn't get that myself. What did you just say? Try to get close to-
 
 [01:32:21] Robert Ghost Wolf:  
-Inner self.
+Your inner self.
+
+[01:32:23] Art Bell:  
+Oh.
 
 [01:32:24] Robert Ghost Wolf:  
-If if everything's heart, art, everything's heart. You know, in the Bible, I think there was a part where Jesus turns around and says to Judas, you know, it's not in the mind, it's in the heart. And this is what the native people were trying to crack through everywhere. It's all in the heart. It's how we hold compassion. How we hold each other. We're all one family. And with the things that are going to happen over the next three to five years, this world by 1999 is going to be a complete science fiction movie. Everything you ever saw in a Spielberg film will probably be happening.
+If everything's heart, Art, everything's heart. You know, in the Bible, I think there was a part where Jesus turns around and says to Judas, you know, it's not in the mind, it's in the heart. And this is what the native people were trying to crack through everywhere. It's all in the heart. It's how we hold compassion. How we hold each other. We're all one family. And with the things that are going to happen over the next three to five years, this world by 1999 is going to be a complete science fiction movie. Everything you ever saw in a Spielberg film will probably be happening.
 
 [01:32:59] Art Bell:  
 It's moving that way now, Robert.
@@ -1100,13 +1115,10 @@ So the clock. The clock is ticking already.
 It's ticking very fast. The quickening is really speeding up.
 
 [01:37:43] Art Bell:  
-It haunts me to hear my own words come back at me. I'm just an observer. I'm not one who understands. I observe, and I observed, and used that word, and it's been coming back to me ever since. First-time caller line.
-
-[01:37:57] Art Bell:  
-You're on the air with Robert Ghost Wolf. Hello. Hello. Going once. Going twice. Gone. East of the Rockies. You're on the air with Robert Ghost Wolf.
+It haunts me to hear my own words come back at me. I'm just an observer. I'm not one who understands. I observe, and I observed, and used that word, and it's been coming back to me ever since. First-time caller line. You're on the air with Robert Ghost Wolf. Hello. Hello. Going once. Going twice. Gone. East of the Rockies. You're on the air with Robert Ghost Wolf. Hello.
 
 [01:38:06] Caller 9:  
-Hello. Hi. I have. Well, I could ask you questions all night long, but I know. So anyway, I will give you my questions, and then I'll get off the phone.
+Hi. I have. Well, I could ask you questions all night long, but I know. So anyway, I will give you my questions, and then I'll get off the phone.
 
 [01:38:15] Art Bell:  
 All right.
@@ -1225,10 +1237,7 @@ And secondly, these other these other we'll recall dimensions, but these other l
 All right, that's a good question. Both of them, good. Yes, we talk frequently of higher levels. Are there lower levels?
 
 [01:44:20] Robert Ghost Wolf:  
-Yes, there are. That's where your what chupacabra is coming from.
-
-[01:44:25] Robert Ghost Wolf:  
-The lower levels.
+Yes, there are. That's where your what chupacabra is coming from. The lower levels.
 
 [01:44:26] Art Bell:  
 Ah, that makes sense.
@@ -1324,13 +1333,16 @@ Okay, all right. And my second question was also I've heard of the Pleiadians, w
 Well, there's been a lot of involvement with the Pleiadians. It was the Pleiadians who were basically the rulers of Atlantis, and they basically left us alone after nuclear destruction, which is when we all have the remembrance of being in the inner Earth. We were in the inner Earth for over 580 years. The Hopi talk about when we went down into the inner Earth and then we came back up into this fourth world. As far as them not having any interaction with us, except on an information level. I think if you very shortly, you're going to see some documents that are going to be forced to come open to show the extent to which our government is involved with the Pleiadians.
 
 [01:48:58] Art Bell:  
-All right. East of the Rockies, you're on the air with Robert Ghost Wolf.
-
-[01:49:01] Art Bell:  
-Hello.
+All right. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
 [01:49:02] Caller 15:  
-Hi. Hi. Yeah, I would like to talk about like what his beliefs, like what the crucifixion of Christ and like towards Christianity in the Bible.
+Hi.
+
+[01:49:03] Art Bell:  
+Hi.
+
+[01:49:04] Caller 15:  
+Yeah, I would like to talk about like what his beliefs, like what the crucifixion of Christ and like towards Christianity in the Bible.
 
 [01:49:09] Art Bell:  
 All right. How does Christianity, Robert, mix in with everything else?

@@ -881,13 +881,19 @@ And so you'd need something, a coating or something, that would keep that from h
 Well, again, the argument is you're launching so much weight and bulk so high that it's wasteful to drop it back. Now,
 
 [01:17:32] Charles Shults III:  
-I agree with that.
+I agree with that. Yes, it is.
 
 [01:17:33] Art Bell:  
-Yes, you do basically agree with the premise.
+You do basically agree with the premise.
 
 [01:17:36] Charles Shults III:  
-Absolutely with the premise, and it would take a little bit of work to get it, I think, to a workable state, and it could be done. But if we face the fact that we may not have the shuttle fleet for much longer, it becomes a moot point anyway.
+Absolutely with the premise.
+
+[01:17:37] Art Bell:  
+All right.
+
+[01:17:37] Charles Shults III:  
+And it would take a little bit of work to get it, I think, to a workable state, and it could be done. But if we face the fact that we may not have the shuttle fleet for much longer, it becomes a moot point anyway.
 
 [01:17:48] Art Bell:  
 Well, this really then is my next question. Going back to what I originally asked, you said we're about to retire the shuttle fleet, and I said, well, I don't see what's going to replace it. How can we retire the shuttle when we don't have any other ways to get into space right now? I mean, how can we even consider doing that since we have no other way right now? Or do you know more than you're saying?
@@ -1803,13 +1809,16 @@ Yes. I was wondering, have you happened to?
 Would you turn your radio off, please?
 
 [02:35:05] Caller 15:  
-All right.
+All right. Thank you.
 
-[02:35:05] Art Bell:  
-Thank you. Okay. You have to have your everybody do that. It's confusing as heck.
+[02:35:06] Art Bell:  
+Okay. I have to have your- everybody do that. It's confusing as heck.
 
 [02:35:10] Caller 15:  
-Yeah. Okay. Okay.
+Yeah. Okay.
+
+[02:35:10] Art Bell:  
+Okay.
 
 [02:35:11] Caller 15:  
 I was wondering, did you happen to think that, like, maybe life on Mars, that existed like millions of years ago, like human beings, or just like marine life?

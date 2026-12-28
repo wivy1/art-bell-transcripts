@@ -599,9 +599,21 @@ It could be a bird. It could be any animal.
 It can be any animal.
 
 [00:58:16] Art Bell:  
-Are there some animals? Are there some animals? Excuse me, Evelyn, with more power or who are more easily adaptable? Yes.
+Are there some animals-
 
-[00:58:25] Evelyn Paglini:  
+[00:58:16] Evelyn Paglini:  
+You also can place-
+
+[00:58:18] Art Bell:  
+Are there some animals, excuse me, Evelyn, with more power or who are more easily-
+
+[00:58:24] Evelyn Paglini:  
+Adaptable?
+
+[00:58:25] Art Bell:  
+Yes. Mm-hmm.
+
+[00:58:26] Evelyn Paglini:  
 Yes. There are some, but basically you can use any animal. All you have to do is tap into the vibration and the soul and the power of that animal and what it's used for. And very definitely, you can use it. Again, how do you use it?
 
 [00:58:43] Art Bell:  

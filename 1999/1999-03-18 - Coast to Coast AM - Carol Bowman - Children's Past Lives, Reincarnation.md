@@ -877,8 +877,8 @@ Yeah, so remarkable, Carol, that it begs the following question, and that is, wi
 [01:30:39] Carol Bowman:  
 Yeah. Well, the Bible's been altered, edited. I just- speaking of putting it on the shelf, quite literally, Dr. Stevenson has written volumes on this. In fact, he just published a two-volume set, 2,200 pages, called "Reincarnation and Biology," which I think is his masterpiece, in which he examines 225 cases of birthmarks and birth defects on the present child relating to past-life injuries, disease, wounds on the deceased, where he went back.
 
-[01:31:23] Art Bell:  
-Interesting.
+[01:31:22] Art Bell:  
+Oh, that's very interesting.
 
 [01:31:23] Carol Bowman:  
 In these verified cases where they could establish the identity of the previous personality, he would examine medical records, autopsy reports, and find that the current child has these marks or defects on the body in precisely the same locations, and in like kind to the past life characteristic, so he has established a biological link between previous lives and present lives.

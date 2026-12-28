@@ -1336,13 +1336,10 @@ Okay.
 And knew that I had been in the bay, you know, in the underground base before, and you know, I've been told that there is a secret underground military base there, but this was just by somebody whose brother was working there, and he, you know, couldn't even tell me the name of it.
 
 [01:39:46] Art Bell:  
-Okay, back to the telephone lines, and on the wild card line, you're on the air with Katharina Wilson.
+Okay, back to the telephone lines, and on the wild card line, you're on the air with Katharina Wilson. Hi.
 
 [01:39:52] Caller 8 (Patty):  
-Hi. Hi.
-
-[01:39:53] Caller 8 (Patty):  
-This is Patty from Aloha, Aloha, Oregon.
+Hi. This is Patty from Aloha, Aloha, Oregon.
 
 [01:39:56] Katharina Wilson:  
 Hi.

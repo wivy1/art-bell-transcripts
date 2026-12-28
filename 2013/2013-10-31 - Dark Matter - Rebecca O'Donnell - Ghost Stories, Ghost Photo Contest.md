@@ -2049,10 +2049,10 @@ All right. So you went. You went back.
 Yeah, and the thing that just you know really got me was that seeing in the daylight these footsteps that I heard, and they were as plain as can be. They were in the room below us, and they came upstairs. And to make it quick, whatever was making those footsteps, and they were as clear as my voice is. This person, or whatever it was, went through the ceiling and went through walls. Came, you know, it was just there was no way to go from the lower level where the footsteps started, except to come outside into this back courtyard and come up the flight of stairs at the top of which we were sitting at.
 
 [02:48:57] Art Bell:  
-Well, ghosts can do that. I mean, I can.
+Well, ghosts can do that. I mean, they can go through material things.
 
 [02:48:59] Caller 28 (Jeff):  
-Yeah, no kidding. I mean, but I, you know, I just couldn't figure that out. Well, I stayed there the whole day. I mean, we were hanging out. We went back that night. I had brought a really big flashlight with me. We went through the whole place again. Nothing happened. We went out the back again, and we went out into the courtyard. We went up the same flight of stairs back to the very same room. Went inside. It's like peering through there. There's a little bathroom. It's all broken up. I mean, this place is abandoned, and it's been that way for quite some time. And then, as we were peering into this bathroom with a flashlight, all of a sudden there's this loud boom noise. But it was so strange because it was like just a second before that noise, we both just sort of simultaneously jumped back a step together. And then this noise, and then these bats come flying out of this bathroom, you know, and like they're all, you know, I mean, brushing through the hair and across the face and everything. But I heard these two very distinct grunting noises, very low, guttural grunt, grunt. And it was like bats don't make that kind of noise. And in my head, now I'm not telling you, so I heard a voice say, "Get out." I did not, but in my head, those words translated to that. If that makes sense,
+Yeah, well. Yeah, no kidding. I mean, but I, you know, I just couldn't figure that out. Well, I stayed there the whole day. I mean, we were hanging out. We went back that night. I had brought a really big flashlight with me. We went through the whole place again. Nothing happened. We went out the back again, and we went out into the courtyard. We went up the same flight of stairs back to the very same room. Went inside. It's like peering through there. There's a little bathroom. It's all broken up. I mean, this place is abandoned, and it's been that way for quite some time. And then, as we were peering into this bathroom with a flashlight, all of a sudden there's this loud boom noise. But it was so strange because it was like just a second before that noise, we both just sort of simultaneously jumped back a step together. And then this noise, and then these bats come flying out of this bathroom, you know, and like they're all, you know, I mean, brushing through the hair and across the face and everything. But I heard these two very distinct grunting noises, very low, guttural grunt, grunt. And it was like bats don't make that kind of noise. And in my head, now I'm not telling you, so I heard a voice say, "Get out." I did not, but in my head, those words translated to that. If that makes sense,
 
 [02:50:28] Art Bell:  
 Well, it makes sense, and you should have gotten immediately out. That's certainly what I would have done.
@@ -2246,11 +2246,8 @@ Hi there.
 [03:14:47] Art Bell:  
 Hi there.
 
-[03:14:48] Art Bell:  
-Wow,
-
-[03:14:49] Caller 34 (Joe):  
-I went a little while. It's pretty cool to hear from you, Art Bell.
+[03:14:48] Caller 34 (Joe):  
+Well. Wow, I went a little while. It's pretty cool to hear from you, Art Bell.
 
 [03:14:55] Art Bell:  
 Oh, it's cool to hear from you, sir. Do you have a story?

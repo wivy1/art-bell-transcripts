@@ -1904,7 +1904,13 @@ And well, I just wanted to say to Sylvia, I've been listening for about two hour
 Okay, sir. We don't have a lot of time, so
 
 [02:21:26] Caller 5 (Fraser):  
-I'm sorry. I'm sorry. I just wanted to let you know I do really like your show. Thank you for about three years. Okay. I just wanted to say I really do agree with everything that you've been saying about God and everything. I've always really had an inclination to believe these things that you've said. You know about God being everywhere, omnipresent, omniscient, whatnot, and I had a question. Just about there is something in Genesis. I don't know if you've heard of the Nephilim in Genesis. There's for a few years. I had a newsletter. I got a newsletter from a man named Charles Missler who is
+I'm sorry, sir. I'm sorry, Art. I just wanted to let you know I do really like your show.
+
+[02:21:31] Art Bell:  
+Thank you.
+
+[02:21:31] Caller 5 (Fraser):  
+I've been listening for about three years. Okay. I just wanted to say I really do agree with everything that you've been saying about God and everything. I've always really had an inclination to believe these things that you've said. You know about God being everywhere, omnipresent, omniscient, whatnot, and I had a question. Just about there is something in Genesis. I don't know if you've heard of the Nephilim in Genesis. There's for a few years. I had a newsletter. I got a newsletter from a man named Charles Missler who is
 
 [02:22:05] Art Bell:  
 Fallen angels. Sir, what is the question?

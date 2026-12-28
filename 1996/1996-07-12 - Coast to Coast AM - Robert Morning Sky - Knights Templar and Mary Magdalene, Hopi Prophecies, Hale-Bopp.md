@@ -1672,13 +1672,19 @@ This is Zeb. Zeb. Living in Minnesota.
 Okay, Zeb.
 
 [02:09:56] Caller 27 (Zeb):  
-I just wanted to say that like the last year, it's great to hear someone like Robert talking because the last year, bunch of my friends and I have been talking about there's so much stuff that we have to unlearn. You know that we've been taught our whole lives, and I just wanted to say that I think all that information should be out there for the public to hear. You know, at the end of the last hour, you said that a lot of people wouldn't be able to handle it. That's right, and I think that's kind of harmful in itself too, because there's a lot of people out here.
+I just wanted to say that like the last year, it's great to hear someone like Robert talking because the last year, bunch of my friends and I have been talking about there's so much stuff that we have to unlearn. You know that we've been taught our whole lives, and I just wanted to say that I think all that information should be out there for the public to hear. You know, at the end of the last hour, you said that a lot of people wouldn't be able to handle it.
+
+[02:10:30] Art Bell:  
+That's right.
+
+[02:10:31] Caller 27 (Zeb):  
+And I think that's kind of harmful in itself too, because there's a lot of people out here.
 
 [02:10:38] Art Bell:  
-It may be, but it's true. Trust me, it's true. But I, I, you know, I, I will take to heart what you have said. In fact, turn it into sort of a question for you, Robert, and that is, if everything is a lie and everything should be challenged, and everything is roughly backwards from the way that we think we know it, then what he said is true. We have so much to unlearn. That's exactly
+It may be, but it's true. Trust me, it's true. But I, I, you know, I, I will take to heart what you have said. In fact, turn it into sort of a question for you, Robert, and that is, if everything is a lie and everything should be challenged, and everything is roughly backwards from the way that we think we know it, then what he said is true. We have so much to unlearn.
 
-[02:11:06] Robert Morning Sky:  
-Right. As a matter of fact, when we were doing the quest, the vision quest for the various individuals, you know, over the last year that I've been very fortunate to be in contact with one of the first things that what we told them was you're going to have to unlearn everything you have taught. That's just to get you back to ground zero, so that then you can turn around and take a look at what is really out there. So Zeb is remarkably insightful. You know, you do have to unlearn. That's absolutely correct. The difficulty is as you and I, because I have the feeling that Zeb is a relatively young man and he's very fortunate. Your experience and mine tends to lead us to you know the conclusion that the world probably isn't ready. On the other hand, I think we need to put the material out there, and that's what I hope. That's what my wife and I are hoping will happen is that we have an opportunity to print all of this stuff at least you know one last time and let the public take a look at it and then let them judge after that.
+[02:11:04] Robert Morning Sky:  
+That's exactly right. As a matter of fact, when we were doing the quest, the vision quest for the various individuals, you know, over the last year that I've been very fortunate to be in contact with one of the first things that what we told them was you're going to have to unlearn everything you have taught. That's just to get you back to ground zero, so that then you can turn around and take a look at what is really out there. So Zeb is remarkably insightful. You know, you do have to unlearn. That's absolutely correct. The difficulty is as you and I, because I have the feeling that Zeb is a relatively young man and he's very fortunate. Your experience and mine tends to lead us to you know the conclusion that the world probably isn't ready. On the other hand, I think we need to put the material out there, and that's what I hope. That's what my wife and I are hoping will happen is that we have an opportunity to print all of this stuff at least you know one last time and let the public take a look at it and then let them judge after that.
 
 [02:12:10] Art Bell:  
 They will do that, believe me. Yeah. Wildcard line, you're on the air with Robert Morning Sky. Hi.
@@ -1747,19 +1753,28 @@ I think that's what you've been hearing,
 But that's what we believe is that the Bible is from God, and we don't care what happened back during the time that what you're talking about about the pyramids or whatever. We still believe that Bible is from God, and whatever is found, we still believe it, and we can care less of whatever is found anywhere.
 
 [02:17:15] Art Bell:  
-All right, that's a good statement of absolute faith, and I don't think anybody's going to challenge it. Absolutely correct. I I wouldn't
+All right, that's a good statement of absolute faith, and I don't think anybody's going to challenge it.
 
-[02:17:22] Robert Morning Sky:  
-Question it at all. As I said earlier in the program, I speak for no one other than myself, and I would not dare dream about taking this gentleman's faith away from him.
+[02:17:20] Robert Morning Sky:  
+Absolutely correct. I wouldn't question it at all. As I said earlier in the program, I speak for no one other than myself, and I would not dare dream about taking this gentleman's faith away from him.
 
 [02:17:32] Art Bell:  
-First-time caller line, you're on the air with Robert Morning Sky. Hello. Hello. Hello. Turn your radio off.
+First-time caller line, you're on the air with Robert Morning Sky. Hello.
 
-[02:17:39] Caller 30:  
-Off.
+[02:17:36] Caller 30:  
+Hello.
 
-[02:17:40] Caller 30:  
-Off. Off. Yes. Hi.
+[02:17:37] Art Bell:  
+Hello. Turn your radio off.
+
+[02:17:38] Caller 30:  
+Oh, okay.
+
+[02:17:39] Art Bell:  
+Off, off, off.
+
+[02:17:41] Caller 30:  
+Yes. Hi.
 
 [02:17:42] Art Bell:  
 Hi. Where are you?

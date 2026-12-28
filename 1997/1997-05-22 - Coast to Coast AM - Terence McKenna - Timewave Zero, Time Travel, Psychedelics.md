@@ -26,10 +26,13 @@ That's right.
 Now, when I called you the other day, you were way up in an area where your only contact with the outside world was by cellular telephone. Where do you actually live on a mountain somewhere?
 
 [00:02:34] Terence McKenna:  
-I live up on the slopes of the world's largest volcano, which is Mauna Loa. And when you called me the other day, we mutually agreed my cell phone is not ready for prime time.
+I live up on the slopes of the world's largest volcano, which is Mauna Loa. And when you called me the other day, we mutually agreed my cell phone is not ready for prime time. So I came off the mountain. I do have up there a 128 k connect to the internet that's wireless, 40 miles through the air.
 
-[00:02:48] Terence McKenna:  
-So I came off the mountain. I do have up there a 128 k connect to the internet that's wireless, 40 miles through the air. Oh. But my phones are not so good, so I came down off the mountain to talk to you this evening.
+[00:02:59] Art Bell:  
+Oh.
+
+[00:03:00] Terence McKenna:  
+But my phones are not so good, so I came down off the mountain to talk to you this evening.
 
 [00:03:06] Art Bell:  
 Well, if it were not for the delay, I would say an internet phone. We could have done the interview by internet phone, but you have that little delay there that makes it hard. So I think we've done the right thing. Anyway, so you're off your mountain perch. By the way, Terence, what's it like living on the side of an active volcano?
@@ -325,10 +328,16 @@ Where there are no roads. Well, of course, you nearly do that when you go home f
 [00:37:42] Terence McKenna:  
 And you haven't even been up to see me.
 
-[00:37:44] Terence McKenna:  
-You're psychic.
+[00:37:44] Art Bell:  
+You're-
 
-[00:37:46] Terence McKenna:  
+[00:37:44] Terence McKenna:  
+You're psychic, Art.
+
+[00:37:48] Art Bell:  
+Um, so-
+
+[00:37:49] Terence McKenna:  
 We're very proud of our bad roads.
 
 [00:37:52] Art Bell:  

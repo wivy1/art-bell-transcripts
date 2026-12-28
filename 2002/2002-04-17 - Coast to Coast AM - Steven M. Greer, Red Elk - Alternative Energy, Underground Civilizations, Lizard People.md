@@ -56,7 +56,7 @@ Well, I think this is something that is going to happen when it becomes such a p
 Yes, but you haven't changed your mind about where this technology has come from, right? It has essentially come from not joking the little green men.
 
 [00:14:44] Steven M. Greer:  
-Well, I honestly think that there are technologies in these black projects that are a result of both human breakthroughs and the study of extraterrestrial vehicles, so that there is a combination. I think that there's a big misunderstanding, and that is that if people look at what Colonel Corso said very carefully, he said that the technologies that were seeded by some of the extraterrestrial materials were ideas that were already ongoing, and then some of these materials would then augment or move it down the path a little further. So I think it's not as simple as saying, well, you know, we found a an extraterrestrial vehicle and came out though with the integrated circuit or came out with lasers. That in fact that there is a sort of a I can use the word hybrid, a hybridization of ideas and concepts where humans have had breakthroughs that have then been potentiated and increased in their efficiency by studying these extraterrestrial breakthroughs that are the result of retrieving a number of these crafts.
+Well, I honestly think that there are technologies in these black projects that are a result of both human breakthroughs and the study of extraterrestrial vehicles, so that there is a combination. I think that there's a big misunderstanding, and that is that if people look at what Colonel Corso said very carefully, he said that the technologies that were seeded by some of the extraterrestrial materials were ideas that were already ongoing, and then some of these materials would then augment or move it down the path a little further. So I think it's not as simple as saying, well, you know, we found a an extraterrestrial vehicle and came out though with the integrated circuit or came out with lasers. That in fact that there is a sort of a I can use the word hybrid, a hybridization of ideas and concepts where humans have had breakthroughs that have then been potentiated and increased in their efficiency by studying these extraterrestrial breakthroughs that are the result of retrieving a number of these crafts. So I think you have both things going on.
 
 [00:15:46] Art Bell:  
 You don't think any of this information was generously given or given for any specific reason by alien intelligence, but rather the result of either a captured craft or back engineered technology, right?
@@ -1760,16 +1760,22 @@ Yeah, I know a lot of.
 By the way, out of all of those over 700, I counted them. I do have two people doing it.
 
 [03:09:14] Art Bell:  
-You have two people,
+You have two people -
 
 [03:09:15] Red Elk:  
-Yes.
+Yes, but that's about average. You're only gonna get about -
 
 [03:09:16] Art Bell:  
-Who after? Wait a minute, after your instructions, Red Elk, two people that are successfully levitating off the ground.
+Who after - wait a minute, after your instructions, Red Elk -
 
-[03:09:24] Red Elk:  
-And her young daughter. The daughter is real good at it. She get up and tell her mom, "Mom, I'm going to go fly now," and take off, levitate. You know, lift.
+[03:09:21] Red Elk:  
+Yes, sir.
+
+[03:09:21] Art Bell:  
+Two people that are successfully levitating off the ground?
+
+[03:09:23] Red Elk:  
+Yes, a mother and her young daughter. The daughter is real good at it. She get up and tell her mom, "Mom, I'm going to go fly now," and take off, levitate. You know, lift.
 
 [03:09:34] Art Bell:  
 Oh, I.
