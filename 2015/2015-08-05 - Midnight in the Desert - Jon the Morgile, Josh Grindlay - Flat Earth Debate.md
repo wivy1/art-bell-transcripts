@@ -1753,7 +1753,7 @@ I yeah, I'm not a. I wouldn't go preaching on people's doorsteps about it, but i
 Well, but again, if you want it to be true, then the sun has to be only 3,000 miles up.
 
 [01:49:02] Caller 4 (Will):  
-That may be so. Like you said. Yeah, you'd have to go up and have a look. There's just you know no real way to tell from down here.
+That may be so. Like he said. Yeah, you'd have to go up and have a look. There's just you know no real way to tell from down here.
 
 [01:49:10] Art Bell:  
 Well, do you agree with Jon that all of the NASA stuff, all of the stuff we know about, is fake?
