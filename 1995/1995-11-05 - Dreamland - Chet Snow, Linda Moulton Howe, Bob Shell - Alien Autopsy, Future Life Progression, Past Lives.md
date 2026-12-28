@@ -287,7 +287,7 @@ That's an interesting comment. There may be, I suppose, there are many universes
 [00:28:47] Chet Snow:  
 Yes, that's right. And size is very relative, isn't it?
 
-[00:28:49] Art Bell:  
+[00:28:49] Chet Snow:  
 It really is what we think.
 
 [00:28:51] Art Bell:  

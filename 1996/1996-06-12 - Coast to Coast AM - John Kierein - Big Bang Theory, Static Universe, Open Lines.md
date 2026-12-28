@@ -2221,7 +2221,13 @@ In Chupa Stupid, a stupid.
 My Chupa Stupid. It's not my Chupa.
 
 [02:42:23] Caller 34:  
-I don't know, Mister Bell. There's a lot of things you could talk about. You know, they discovered another planet the other day around a star. Right. And this one's only eight light years away.
+I don't know, Mister Bell. There's a lot of things you could talk about. You know, they discovered another planet the other day around a star.
+
+[02:42:32] Art Bell:  
+Right.
+
+[02:42:33] Caller 34:  
+And this one's only eight light years away.
 
 [02:42:35] Art Bell:  
 That's right.
