@@ -1004,7 +1004,7 @@ I can understand him. I can understand him. I do have a quick question for you, 
 Yes.
 
 [00:57:31] Caller 11 (Jack):  
-Could I quote you in a research paper for the for one of my college courses?
+Could I quote you in a research paper for one of my college courses?
 
 [00:57:38] Art Bell:  
 Well, what's it about? Quoting me on about what?
