@@ -2378,7 +2378,7 @@ It's a complete farce. Yes.
 Oh, is this that WingMakers thing?
 
 [03:05:53] Edward A. Dames:  
-No, it's a- it's another one like it though. Didn't point it out to me. I checked it out. It's a complete farce.
+No, it's a- it's another one like it though. This was pointed out to me. I checked it out. It's a complete farce.
 
 [03:05:59] Art Bell:  
 Okay. Well.
