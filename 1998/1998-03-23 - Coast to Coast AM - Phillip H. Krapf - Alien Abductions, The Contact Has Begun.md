@@ -1715,7 +1715,7 @@ No, I was sort of an uninvited guest. So that would probably explain why I got t
 Oh, that. Well, you're referring to an old program now.
 
 [01:53:30] Caller 6:  
-Remember that. Well, that guy said that there's multidimensional beings that aren't what they represent themselves to be.
+Remember that. Well, like I said, there's multidimensional beings that aren't what they represent themselves to be.
 
 [01:53:36] Art Bell:  
 Mm-hmm. Well, that's a worry for us all. In other words, that, Phillip, what they told you was a great big setup. But again, all your instincts as a newspaperman tell you that they were what they seemed to be, right?
