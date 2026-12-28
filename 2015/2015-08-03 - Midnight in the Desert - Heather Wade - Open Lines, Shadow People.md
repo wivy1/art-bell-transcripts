@@ -1589,7 +1589,7 @@ You gotta love that. Hi everybody, I'm Art Bell, and this is Midnight in the Des
 Oh yeah.
 
 [01:48:00] Art Bell:  
-Oh oh yeah, just like that, huh? Yeah. Okay. Yeah. You're definitely a time traveler?
+Oh yeah, just like that, huh? Yeah. Okay. Yeah. You're definitely a time traveler?
 
 [01:48:08] Caller 20:  
 Without a doubt, Art, I am a time traveler.
