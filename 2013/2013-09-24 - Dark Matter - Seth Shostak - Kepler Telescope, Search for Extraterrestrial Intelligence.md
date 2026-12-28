@@ -710,13 +710,19 @@ Yeah, I think if there any you know sociologists, grad students out there, they 
 Okay, I think there should be another study, a good study, and maybe the only way you could do that is to actually simulate it to a large group and see how they handled it. I don't know. All right, here's another one, and this one will go round and round with this. Ah, I know the way you feel about UFOs, or at least I think I know how you feel about UFOs. You're very skeptical that we have been visited or are being visited on a regular basis, and there's an awful lot of evidence that that would argue with your premise that it just isn't so. I mean, these things are seen all the time. Granted, I'm sure a lot of them are various sorts of aircraft and or weather balloons or swamp gas or whatever, but surely some of this it could be very well could be true. What say you?
 
 [01:26:45] Seth Shostak:  
-Yeah, well, well, I don't need to state my opinion because you've encapsulated it very well. I have to say, swamp gas. Yeah, I don't even know what swamp gas is. Must be methane. I don't know what it is. It doesn't sound like I'd want it in my house, but
+Yeah, well, well, I don't need to state my opinion because you've encapsulated it very well. I have to say...
+
+[01:26:54] Art Bell:  
+Swamp gas?
+
+[01:26:55] Seth Shostak:  
+Yeah, I don't even know what swamp gas is. Must be methane. I don't know what it is. It doesn't sound like I'd want it in my house, but
 
 [01:27:01] Art Bell:  
 No.
 
 [01:27:03] Seth Shostak:  
-If I'm a alligator, I'd have something against swamp gas. It's it is true that I get emails and phone calls every day, every day that I'm in the office anyhow, every day from people who are wanting to tell me about either something they've seen, something they've photographed, something they've experienced, whatever. And in all,
+If I'm a alligator, I'd have something against swamp gas. It is true that I get emails and phone calls every day, every day that I'm in the office anyhow, every day from people who are wanting to tell me about either something they've seen, something they've photographed, something they've experienced, whatever. And in all,
 
 [01:27:24] Art Bell:  
 Why are you? Why are you? If I were writing an email: "Why are you wasting our money looking out there for signals when these things are zooming above our heads? They're everywhere. What's the matter with you?"

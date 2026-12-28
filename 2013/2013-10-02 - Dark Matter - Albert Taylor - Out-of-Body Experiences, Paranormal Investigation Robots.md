@@ -833,10 +833,10 @@ Or does it? That's a very good question.
 It hasn't yet. It could, but it hasn't yet.
 
 [02:20:21] Caller 3:  
-So possibly there's something about the power source or the design of your robots that is not affected at the way a camera would be.
+So possibly there's something about the power source or the design of your robots that is not affected the way a camera would be.
 
 [02:20:30] Albert Taylor:  
-Well, like I said just a few minutes ago, not everything happens every time. So because I would get battery failures in one particular investigation, I could come back the next day and it wouldn't happen. So far, because I have two power sources, it has a battery and it also charges via solar panel. So far, the two of those have kept it the charge at peak. But you never know; it could happen.
+Well, like I said just a few minutes ago, not everything happens every time. So because I would get battery failures in one particular investigation, I could come back the next day and it wouldn't happen. So far, because I have two power sources, it has a battery and it also charges via solar panel. So far, the two of those have kept the charge at peak. But you never know; it could happen.
 
 [02:20:58] Art Bell:  
 All right. Thank you very much. You know, a lot of times in paranormal stories that we've seen, there are reports of very large electromagnetic fields associated with an appearance or with a happening of some kind or another. And one can imagine that it would affect batteries or things electronic. So I would think that would be a concern. Have you had any instances where it did affect your robots?

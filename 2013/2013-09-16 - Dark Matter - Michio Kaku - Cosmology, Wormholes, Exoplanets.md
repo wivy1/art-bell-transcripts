@@ -398,7 +398,7 @@ It is astounding, and it begs the question: Where the hell are they?
 Yeah, well, that's the Fermi paradox. I have my own point of view, and that is: if they can visit us from these fantastic distances, right, hundreds and hundreds of light years, they're probably Type II or more likely Type Three. And you know, our galaxy could be teeming with information being exchanged by different Type Three civilizations. Right? There could be a galactic empire. We could be in the middle of it,
 
 [01:03:37] Art Bell:  
-But we're ants. We're nothing but ants. They don't even haven't even noticed we're here yet.
+But we're ants. We're nothing but ants. They haven't even noticed we're here yet.
 
 [01:03:43] Michio Kaku:  
 That's right. We could be in the middle. We could be in the middle of this intergalactic communication network, and we're so primitive that we don't even know it.
