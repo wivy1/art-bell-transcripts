@@ -3094,10 +3094,10 @@ Yes, sir. Where are you?
 You got Ed from Norwalk, California.
 
 [02:41:46] Art Bell:  
-Norwalk. All right. That's L.A.
+Norwalk. All right. That's L.A.-ish.
 
 [02:41:48] Caller 43 (Ed):  
-Ish. And it's one of those things where we want to be sure that Ed, you're number one.
+And it's one of those things where we want to be sure that Ed, you're number one.
 
 [02:41:55] Art Bell:  
 Ed, Ed, turn your radio off, please.
