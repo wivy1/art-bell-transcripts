@@ -485,10 +485,10 @@ Are you speaking to me?
 Yes.
 
 [00:54:39] Jim Keith:  
-No,
+No, I'm not.
 
 [00:54:40] Art Bell:  
-I'm not. You're not. But you say, "Hey," just like a Canadian does. East of the Rockies, you're on the air with Jim Keith. Hi.
+You're not. But you say, "Hey," just like a Canadian does. East of the Rockies, you're on the air with Jim Keith. Hi.
 
 [00:54:50] Caller 1 (Tim):  
 Hello, Art. Is my radio causing interference?
@@ -506,7 +506,19 @@ But I would prefer you do not have it on in any form when you get on the air.
 Yes. Okay. Should I turn it off now?
 
 [00:55:02] Art Bell:  
-Yes, you should turn it off. All right, hold on. Absolutely, everybody, please do that. It's impossible to conduct a conversation. Okay. Tim in St. Louis. Yes, Tim.
+Yes, you should turn it off.
+
+[00:55:04] Caller 1 (Tim):  
+All right, hold on.
+
+[00:55:04] Art Bell:  
+Absolutely, everybody, please do that. It's impossible to conduct a conversation. Okay.
+
+[00:55:08] Caller 1 (Tim):  
+Tim in St. Louis.
+
+[00:55:09] Art Bell:  
+Yes, Tim.
 
 [00:55:11] Caller 1 (Tim):  
 I have a couple things just to bring up. One is that it seems to me that in just reading ghost stories like it you know all throughout my life.

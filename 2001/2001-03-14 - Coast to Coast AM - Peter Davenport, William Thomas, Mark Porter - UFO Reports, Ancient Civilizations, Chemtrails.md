@@ -298,7 +298,13 @@ Well, here's what catches me: if civilization has achieved some level of scienti
 And it's a question of whether or not we are having an impact on it, or if it's a normal cycle of the planet.
 
 [00:39:48] Art Bell:  
-Well, you've got to ask yourself: Do you feel lucky this century? You know, something's gonna happen. Yeah, right. Something's gonna happen. All right, sir. I really appreciate your call. Yeah, I think there were others. First-time caller line, you're on the air. Hello.
+Well, you've got to ask yourself: Do you feel lucky this century? You know, something's gonna happen.
+
+[00:39:54] Caller 4:  
+Yeah, right.
+
+[00:39:55] Art Bell:  
+Something's gonna happen. All right, sir. I really appreciate your call. Yeah, I think there were others. First-time caller line, you're on the air. Hello.
 
 [00:40:02] Caller 5:  
 Yes.
