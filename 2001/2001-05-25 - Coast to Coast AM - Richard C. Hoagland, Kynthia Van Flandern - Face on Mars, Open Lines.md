@@ -2354,7 +2354,7 @@ No, you haven't. I guess when you said that kind of thing like that earlier, Ric
 No, no, no. I haven't heard anybody suggest that there has been any hanky panky with the image. If that's what you're saying, no.
 
 [02:25:19] Caller 13 (Mars Revealer):  
-Well, well, in a way, well, that's what I've been kind of arising to the possibility, not fact. Now, just because certain individuals on the net think I meant that as total fact, but it's not the discrepancy I have is with this new image and of that hominid side and the hominid side from the April image is that there a difference in details and angles which is off. If we would have put that the image from the April, all right, onto this new image to where it should fit, it does not fit. When I match it up to the details to where it would fit and where it should, it is so far off angle and you know that it is just is bizarre.
+Well, well, in a way, well, that's what I've been kind of arising to the possibility, not fact. Now, just because certain individuals on the net think I meant that as total fact, but it's not. The discrepancy I have is with this new image and of that hominid side and the hominid side from the April image is that there a difference in details and angles which is off. If we would have put that the image from the April, all right, onto this new image to where it should fit, it does not fit. When I match it up to the details to where it would fit and where it should, it is so far off angle and you know that it is just is bizarre.
 
 [02:26:02] Art Bell:  
 Well, maybe you'll turn out to be right. You're calling from where?
