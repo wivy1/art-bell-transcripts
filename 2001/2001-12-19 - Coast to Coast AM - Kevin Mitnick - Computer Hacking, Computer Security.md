@@ -1982,7 +1982,7 @@ Yeah. So it just it was encouraged. It was okay. And then what happened is socie
 By the way, the eternal question: Would you be a Mac or an IBM type person?
 
 [02:33:11] Kevin Mitnick:  
-Probably IBM. IBM. Well, actually, to be honest with you, I'd go Unix-based, Linux, or something along those lines, and probably with the Windows, I'd probably go with Windows 2000 at this point, the XP and so on.
+Probably IBM. IBM. Well, actually, to be honest with you, I'd go Unix-based, Linux, or something along those lines, and probably with the Windows, I'd probably go with Windows 2000 at this point, since XP is so new.
 
 [02:33:27] Art Bell:  
 However, I imagine in your present condition, with the conditions, you'd take either one.
