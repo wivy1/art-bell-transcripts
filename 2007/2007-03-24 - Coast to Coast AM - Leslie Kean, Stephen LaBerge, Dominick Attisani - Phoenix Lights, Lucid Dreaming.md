@@ -1044,7 +1044,7 @@ But you know that's not the answer for Art. You know, and for the rest of the li
 Gentlemen, what about precognitive dreams? Dreams you will hear from callers who will say that they dream about things that will then occur, will then happen.
 
 [01:57:57] Stephen LaBerge:  
-Sure, sure. Well, I think they're an indication that reality is not what Newton thought. It's not space and time are simply more complicated than that. And you know, I've heard plenty of stories like this, and it's very hard to scientifically study it, right?
+Sure, sure. Well, I think they're an indication that reality is not what Newton thought. It's not. Space and time are simply more complicated than that. And you know, I've heard plenty of stories like this, and it's very hard to scientifically study it, right?
 
 [01:58:18] Art Bell:  
 Of course.

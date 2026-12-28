@@ -1273,7 +1273,7 @@ Yes.
 Go ahead.
 
 [02:17:12] Caller 21 (Ali):  
-Yes, sir. Now I want to ask him. What my question is: Did he ever look in the our Holy Quran book? How much he knows about the Holy Quran?
+Yes, sir. Now I want to ask him. What my question is: Did he ever look in our Holy Quran book? How much he knows about the Holy Quran?
 
 [02:17:29] Michael Dimond:  
 I would say that I don't know a whole lot about the Quran.

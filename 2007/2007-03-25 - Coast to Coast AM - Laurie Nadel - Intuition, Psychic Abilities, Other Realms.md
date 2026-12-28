@@ -520,7 +520,7 @@ London Daily Mirror.
 Right. Started off as a secretary in the newsroom at the London Daily Mirror, and worked as a news writer for Reuters Television, and really
 
 [00:55:55] Art Bell:  
-UPI and Newsweek. Newsweek, rather.
+UPI and Newsweek, rather.
 
 [00:55:58] Laurie Nadel:  
 That's right. I went to South America for a year, and I worked for United Press International and Newsweek, and I worked in Chile during the state of siege after President Allende was overthrown.
