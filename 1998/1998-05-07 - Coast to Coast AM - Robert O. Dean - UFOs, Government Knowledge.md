@@ -665,7 +665,7 @@ Yeah, Art.
 Yes, sir. Turn your radio off, please.
 
 [00:43:44] Caller 8:  
-Yes, sir. I made that. Finally, I've been trying to get through for months.
+Yes, sir. I made it, finally. I've been trying to get through for months.
 
 [00:43:48] Art Bell:  
 Okay. Well, here you are on a portable, on a cellular phone, a new digital cellular phone. Right.
