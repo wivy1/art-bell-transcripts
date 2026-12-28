@@ -945,7 +945,7 @@ Tell me about it. And that's why I wanted to get it out, and I wanted to be it o
 Oh hell yes, Dannion,
 
 [01:29:13] Dannion Brinkley:  
-He does a get off on, you know. I like Edgar Mitchell, but no edic science.
+He does a get off on, you know. I like Edgar Mitchell, but noetic science.
 
 [01:29:18] Art Bell:  
 No, I hear you.
