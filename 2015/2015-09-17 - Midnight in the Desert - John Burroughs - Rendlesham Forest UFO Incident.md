@@ -936,7 +936,13 @@ And I can tell you one other thing that stunned me the other day, and unfortunat
 Oh, absolutely.
 
 [01:23:48] John Burroughs:  
-Now think about this: the movie was done in 1980. They only went back 40 years in time, and look at the ramifications of technology advancements from '40 to '80, the communications problems they had, and all the stuff that went on. Then what that one ship could do, it would have changed history in 1940. One ship.
+Now think about this: the movie was done in 1980. They only went back 40 years in time, and look at the ramifications of technology advancements from '40 to '80, the communications problems they had, and all the stuff that went on.
+
+[01:24:06] Art Bell:  
+Uh-huh.
+
+[01:24:07] John Burroughs:  
+Then what that one ship could do, it would have changed history in 1940. One ship.
 
 [01:24:15] Art Bell:  
 So there definitely was something about time,
