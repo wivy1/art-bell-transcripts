@@ -2404,7 +2404,7 @@ Within the last day.
 Yep.
 
 [01:59:00] Caller 24 (Jason):  
-Oh, I didn't hear anybody. What what they had to say.
+Oh, I didn't hear anybody. What did they have to say?
 
 [01:59:03] Art Bell:  
 Well, even Preston Nichols commented on it.

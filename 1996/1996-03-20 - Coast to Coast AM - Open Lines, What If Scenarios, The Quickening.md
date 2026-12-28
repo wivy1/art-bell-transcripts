@@ -386,7 +386,7 @@ Oh, he's eating.
 Yeah.
 
 [00:50:07] Art Bell:  
-Well, he's eating. Oh, we we use science. He's eating. He's coming out, you know, in the dark of night and eating his little portion,
+Well, he's eating. Oh, we use Science Diet. He's eating. He's coming out, you know, in the dark of night and eating his little portion,
 
 [00:50:15] Caller 5 (Sean):  
 But he won't come out when you try to feed him in the day.
