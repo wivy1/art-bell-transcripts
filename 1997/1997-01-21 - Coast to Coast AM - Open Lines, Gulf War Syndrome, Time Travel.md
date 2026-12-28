@@ -3708,10 +3708,10 @@ I'm fine.
 That's good. Well, first of all, I'd like to offer congratulations to The X-Files for sweeping the Golden Globe Awards for Sci-Fi for Best Drama, which is quite an accomplishment.
 
 [02:27:20] Art Bell:  
-Yes, it is. It certainly is. Sci-Fi show.
+Yes, it is. It certainly is.
 
-[02:27:23] Caller 53 (PJ):  
-And the other thing I wanted to ask you is, when do you think you'll have Dr. Martin back on?
+[02:27:22] Caller 53 (PJ):  
+Sci-Fi show. And the other thing I wanted to ask you is, when do you think you'll have Dr. Martin back on?
 
 [02:27:32] Art Bell:  
 A Malachi Martin?
