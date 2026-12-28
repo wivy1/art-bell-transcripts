@@ -2693,7 +2693,7 @@ I'm sure. I'm sorry.
 No, no, just pause.
 
 [02:55:43] Evelyn Paglini:  
-Yes, she does believe that there is no basis in magic and that there is no cursing. And unfortunately, I would not like to show her okay that it was real. But if she pushed me, I would.
+Yes, she does believe that there is no basics in magic and that there is no cursing. And unfortunately, I would not like to show her okay that it was real. But if she pushed me, I would.
 
 [02:55:56] Caller 24:  
 Oh, you really could, huh?
