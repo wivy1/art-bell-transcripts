@@ -2546,7 +2546,10 @@ What was that? I'm sorry. I'm half asleep.
 There is a far side of the moon. There's one side faces us, but the phase changes all the time. So half the time the other side's lit.
 
 [02:03:59] Cynthia L. Turnage:  
-That's right. You're right about that. I thought I said one of those. I knew you knew that.
+That's right. You're right about that. I thought I said one of those.
+
+[02:04:02] Caller 24:  
+I knew you knew that. I knew you knew that.
 
 [02:04:04] Art Bell:  
 Okay. Therefore, the vegetation and all the rest of it ought to be seen.
