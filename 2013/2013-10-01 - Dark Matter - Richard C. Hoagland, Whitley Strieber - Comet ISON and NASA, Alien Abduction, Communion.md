@@ -1512,7 +1512,7 @@ Yeah,
 Because there's a lot coming
 
 [02:41:23] Whitley Strieber:  
-Around the office at work or because people go after you.
+Around the office or at work or because people go after you.
 
 [02:41:28] Art Bell:  
 Well, exactly. I mean, you're going to have to expect a certain amount of ridicule, is the word. Yeah. And that's what it is. You're on the air with Whitley Strieber. Good evening.

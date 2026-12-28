@@ -1061,7 +1061,7 @@ Well, to the best of my knowledge, I can't say, but I can say from what I believ
 All right. How about language?
 
 [03:08:42] Jim Sparks:  
-Well, this is language, and what? Well, if I let me finish the statement. What I know about them. What I know about them is that their minds can think 10 to 100 times faster, and they have to store a lot of knowledge, and they just see things changes, and they see species move and everything like that. And they got so much information. And so, again, if we can go on living, we can learn from a lot of mistakes. And as far as language, I couldn't. It kind of broke up on that last part of the language question.
+Well, this is language, and what? Well, if I let me finish the statement. What I know about them. What I know about them is that their minds can think 10 to 100 times faster, and they have to store a lot of knowledge, and they just see things change, and they see species move and everything like that. And they got so much information. And so, again, if we can go on living, we can learn from a lot of mistakes. And as far as language, I couldn't. It kind of broke up on that last part of the language question.
 
 [03:09:14] Art Bell:  
 Well, do they use any other languages? I would imagine with telepathy, it doesn't matter.

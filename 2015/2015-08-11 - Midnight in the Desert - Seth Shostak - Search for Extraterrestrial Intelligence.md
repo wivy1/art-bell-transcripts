@@ -568,7 +568,7 @@ Yeah, I mean, there's no force of law, and there have been protocols. They were 
 Sounds like something you'd for an outline for a sitcom or something. I'm going to sort of semi-open the phone lines, even though we've got a lot to talk about with Seth. Here is Seth Shostak once again. All right, well, so we've got to face at least the possibility, Seth, that we are all alone. Although we did recently, I saw this amazing photograph. In fact, it was too amazing to be true. They called it Earth Two. I guess you probably saw that headline somewhere. There's this planet they found, but it's really far away. I think, and they call it Earth Two. Did you see that headline?
 
 [00:46:50] Seth Shostak:  
-Well, I think you're probably referring to a planet called its other name other than Earth Two, Kepler-452 b.
+Well, I think you're probably referring to a planet called, its other name other than Earth Two. It's Kepler-452 b.
 
 [00:46:57] Art Bell:  
 That's the one.
