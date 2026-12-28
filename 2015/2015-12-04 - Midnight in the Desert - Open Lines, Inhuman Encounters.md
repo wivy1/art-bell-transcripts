@@ -535,7 +535,7 @@ I'm from Ohio. I'm a first-time caller. I love your show. I just started listeni
 Thank you. How did you? Can I ask a question? How did you find out that we were back?
 
 [00:38:32] Caller 6 (Justin):  
-So I had TuneIn Radio on my phone, and I was I just looked up paranormal shows,
+So I had TuneIn Radio on my phone, and I just looked up paranormal shows,
 
 [00:38:36] Art Bell:  
 Right?

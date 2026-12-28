@@ -3760,7 +3760,7 @@ We'll give it a try, people from San Diego.
 Yes, sir.
 
 [03:17:17] Caller 25:  
-How's the early L.A. quake going to affect us?
+How's the L.A. quake going to affect us?
 
 [03:17:21] Art Bell:  
 All right. If there were a quake in L.A., how would it affect San Diego, depending on magnitude, of course? But say a seven, seven.
