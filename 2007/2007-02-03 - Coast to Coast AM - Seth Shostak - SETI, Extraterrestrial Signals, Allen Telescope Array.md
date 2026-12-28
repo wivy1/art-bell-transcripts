@@ -1022,10 +1022,10 @@ It does. It does. So the real effect of global warming is actually worse than we
 Well, actually, the science is damn near settled. It's just the government that doesn't want to talk about it.
 
 [01:32:33] Seth Shostak:  
-Well, I think that the big problem, of course, is what are you going to do? What do you want to do? What can you do?
+Well, I think that the big problem, of course, is what are you going to do? What do you want to do? What can you -
 
 [01:32:38] Art Bell:  
-And that's that actually is a very good point. In other words, the government may have concluded that there really isn't anything that can be done about it, short of you know putting everybody back into the Stone Age. There just isn't a hell of a lot that can be done about it, either in this country or, for that matter, worldwide. I'm actually sympathetic to that opinion, but I'm not sympathetic to simply deleting these words from any paper that any scientist might write. That's kind of silly.
+And that actually is a very good point. In other words, the government may have concluded that there really isn't anything that can be done about it, short of you know putting everybody back into the Stone Age. There just isn't a hell of a lot that can be done about it, either in this country or, for that matter, worldwide. I'm actually sympathetic to that opinion, but I'm not sympathetic to simply deleting these words from any paper that any scientist might write. That's kind of silly.
 
 [01:33:08] Seth Shostak:  
 Yeah, no, I don't think you want to muzzle scientists. Indeed, that's not a good idea. Not facing the truth only works in the short term, not in the long.

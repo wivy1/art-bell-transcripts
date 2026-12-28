@@ -2353,7 +2353,7 @@ Oh, it's just gorgeous. But there's two angles. They show it, you know, kind of 
 Right,
 
 [02:36:01] Caller 26:  
-Of the TV screen. And then they have it where it's going straight up for the diamond sculptures, and it looks just like fingers.
+Of the TV screen. And then they have it where it's going straight up for the arm of sculptures, and it looks just like fingers.
 
 [02:36:08] Art Bell:  
 I know.

@@ -753,7 +753,7 @@ So they're going to have to form a hive mentality.
 That's right. They will have to form a social system patterned on the little creatures that they live upon.
 
 [00:58:54] Art Bell:  
-All right. Well, look. What's the difference between the way the organic bees are maintained and handled, and the way the big corporate manipulators do what they do? In other words, there therein has got to lie the answer.
+All right. Well, look. What's the difference between the way the organic bees are maintained and handled, and the way the big corporate manipulators do what they do? In other words, therein has got to lie the answer.
 
 [00:59:08] Richard C. Hoagland:  
 Well, the first clue I had was in an article in the Economist, which is the first paper listed or the first reference listed in our bee paper that will be posted, because the Economist made again. I knew nothing about how bee stuff went on until I started researching, and what I found is that we have this incredible migratory, corporate Henry Ford assembly line approach to where they truck millions of bees on big you know semis flatbeds

@@ -417,7 +417,7 @@ I mean, what did you do? I-
 I knew it was going to be bad, Art, but I didn't. No one could comprehend the horrendous things that we saw happen to those people.
 
 [00:39:17] Art Bell:  
-Well, when you were talking about thousands of people being having to move out of an area, I mean that's just hardly ever happened.
+Well, when you were talking about thousands of people having to move out of an area, I mean that's just hardly ever happened.
 
 [00:39:26] Evelyn Paglini:  
 Yes, and unfortunately, I feel that in the coming years, it's going to happen again.

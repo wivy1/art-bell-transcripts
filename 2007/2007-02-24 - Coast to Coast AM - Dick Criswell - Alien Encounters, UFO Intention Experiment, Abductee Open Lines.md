@@ -872,7 +872,7 @@ That's correct.
 Well, with these coming cataclysms that you describe as the main message that they carry, do they plan to intervene, or are they just warning us?
 
 [01:11:12] Dick Criswell:  
-I think there's a warning, and I think that there's also a. I think that they're there when this was when this happens to help us in some way, and they're not allowed to get involved in it until this happens.
+I think there's a warning, and I think that there's also a. I think that they're there when this happens to help us in some way, and they're not allowed to get involved in it until this happens.
 
 [01:11:30] Art Bell:  
 But at the critical moment, whenever that should happen to be, you're convinced they will intervene.

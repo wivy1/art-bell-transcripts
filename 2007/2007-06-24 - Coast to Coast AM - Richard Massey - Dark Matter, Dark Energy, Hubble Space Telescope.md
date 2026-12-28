@@ -137,7 +137,7 @@ Okay. What is the purpose of your call to me? What is it you're trying to say? O
 Yes, I understand, and I'm well. I'm confused as to where I can go to actually make a pilot plant, get the financing for it, and actually implement it into this country without going to another country, say China.
 
 [00:26:34] Art Bell:  
-It's a challenge. I don't. Well, I don't have that answer for you, of course. I don't know. Anything like this takes a lot of money, and then, of course, you know, there's the other problem. Even if you've got a good fuel, you've got to have an infrastructure set up to, you know, distribute the fuel.
+I don't. Well, I don't have that answer for you, of course. I don't know. Anything like this takes a lot of money, and then, of course, you know, there's the other problem. Even if you've got a good fuel, you've got to have an infrastructure set up to, you know, distribute the fuel.
 
 [00:26:48] Caller 1 (Greg):  
 Right. I understand. And then we've got a fourth fuel in the laboratory. It replaces gasoline with no modifications in your regular vehicle, the gasoline engine.
