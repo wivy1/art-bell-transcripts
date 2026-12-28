@@ -2405,10 +2405,10 @@ I am. I've been one for about five years.
 Really? How old are you?
 
 [01:47:47] Caller 27:  
-I'm 28. 28.
+I'm 28.
 
 [01:47:49] Art Bell:  
-All right.
+28. All right.
 
 [01:47:50] Caller 27:  
 Yeah. Well, the question I have is, I heard this guy earlier, this alien truck driver.
@@ -2584,7 +2584,7 @@ That's about as good as most Earthlings do.
 Well, yeah.
 
 [01:54:00] Art Bell:  
-What can hope for?
+Or can hope for.
 
 [01:54:02] Caller 28:  
 Can hope for anyway.
