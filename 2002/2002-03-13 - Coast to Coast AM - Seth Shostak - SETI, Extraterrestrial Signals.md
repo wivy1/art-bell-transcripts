@@ -1224,7 +1224,7 @@ Well, sure.
 But if you move it away from the star and you still pick up the signal, you can be pretty darn sure that this is just some terrestrial interference. So it's just moved off. In fact,
 
 [01:42:54] Art Bell:  
-How how often how often do you get it? We're going off cry.
+How often do you get it? We're going off cry.
 
 [01:42:58] Seth Shostak:  
 Well, if we had that second antenna going, it would only be every couple of days. But because we're working with just one antenna, I've got to tell you, it happens every couple of hours.
