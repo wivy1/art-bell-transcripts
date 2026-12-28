@@ -82,7 +82,7 @@ KSD,
 You got
 
 [00:28:33] Caller 1 (George):  
-It. You're going back to him.
+It. You're going back to them.
 
 [00:28:34] Art Bell:  
 You got it.
