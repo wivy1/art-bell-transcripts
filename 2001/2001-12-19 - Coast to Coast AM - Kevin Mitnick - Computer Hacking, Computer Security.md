@@ -1864,8 +1864,11 @@ Or you're talking about artificial intelligence?
 [02:29:37] Caller 11:  
 Yes.
 
-[02:29:38] Art Bell:  
-Well, new technology to the degree of self-awareness that might be a little more than just a basic artificial intelligence. To the point of self-awareness is what he's asking.
+[02:29:38] Kevin Mitnick:  
+Nanotechnology?
+
+[02:29:39] Art Bell:  
+To the degree of self-awareness, that might be a little more than just a basic artificial intelligence. To the point of self-awareness is what he's asking.
 
 [02:29:50] Kevin Mitnick:  
 Do I think it's possible?
