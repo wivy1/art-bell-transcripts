@@ -299,10 +299,16 @@ Any,
 And I'm sorry. What are they called again, please?
 
 [00:37:08] Jimmy Chunga:  
-It's the SB as in Bravo. S as in Sam. B as in Bravo. Number seven. SB7 Spirit Box. And it's from I think. I'm not sure the manufacturer. ITC or something doesn't matter.
+It's the SB as in Bravo. S as in Sam. B as in Bravo. Number seven. SB7 Spirit Box. And it's from, I think-
 
-[00:37:25] Art Bell:  
-They'll find it. They'll find it. We'll find it. The SB7 spirit box.
+[00:37:21] Brendan Cook:  
+I'm not sure the manufacturer.
+
+[00:37:23] Jimmy Chunga:  
+ITC or something.
+
+[00:37:24] Art Bell:  
+Doesn't matter. They'll find it. They'll find it. We'll find it. The SB7 spirit box.
 
 [00:37:31] Jimmy Chunga:  
 Exactly,

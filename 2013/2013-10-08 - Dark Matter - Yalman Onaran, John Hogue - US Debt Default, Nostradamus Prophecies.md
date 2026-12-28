@@ -835,7 +835,7 @@ They never predicted that.
 Right. So here's my question. They talked about it in a 25,000-year cycle, as if every 25,000 years, you know, some sort of big thing is going to happen.
 
 [02:15:07] John Hogue:  
-Well, actually, sorry, sorry, just interject. I'm, I just, sure, yeah, and we'll go back and forth. I definitely, but I just got to qualify that the thirteenth baktun cycle is a little over 5,000 years, and the concept of 25,000 years is often coming from what I would call the gringos from the north, who-
+Well, actually, sorry, sorry, just to interject. I'm, I just, sure, yeah, and we'll go back and forth. I definitely, but I just got to qualify that the thirteenth baktun cycle is a little over 5,000 years, and the concept of 25,000 years is often coming from what I would call the gringos from the north, who-
 
 [02:15:28] Caller 2 (Kelly):  
 Mm-hmm.
