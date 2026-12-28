@@ -260,10 +260,10 @@ Oh yes,
 And we modern Western society has developed the rational side of the brain, and our whole worldview and the whole way we look at reality, the way we look at nature, the way we look at everything, is based on that.
 
 [00:18:04] Art Bell:  
-Even time. Yes, everything.
+Even time. Yes, everything. Yes, yes.
 
-[00:18:06] Rob Riggs:  
-Yes, yes. I was hearing what you were talking about time. Well, imagine if you had a human being that developed the intuitive side of the brain to the nth degree.
+[00:18:07] Rob Riggs:  
+I was hearing what you were talking about time. Well, imagine if you had a human being that developed the intuitive side of the brain to the nth degree.
 
 [00:18:18] Art Bell:  
 Which is probably exactly what you would do if you were not caught up in the culture.
