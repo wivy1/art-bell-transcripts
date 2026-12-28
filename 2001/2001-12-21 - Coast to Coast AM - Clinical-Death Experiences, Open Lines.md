@@ -1132,7 +1132,7 @@ Yes.
 I guess that I was just sort of taking it in stride and thinking, well, if there was anything to it, maybe the dogs would react or something. But now it's like now I have tangible kind of validation.
 
 [01:52:31] Art Bell:  
-The night, the night from your perspective is yet young.
+Well, I hate to say this, but the night, the night from your perspective is yet young.
 
 [01:52:36] Caller 13:  
 Oh, let me tell you the other thing that happens, Art, and this is the real freaky one. You've got cats, and so I'm sure you've had this experience. You're laying in bed at night, and the cat jumps up, and they don't weigh a lot, but you can feel their little feet on the bed.
