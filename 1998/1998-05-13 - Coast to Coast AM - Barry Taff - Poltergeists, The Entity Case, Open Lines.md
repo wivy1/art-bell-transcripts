@@ -287,10 +287,16 @@ I'm in Sacramento Valley.
 Okay.
 
 [00:35:23] Caller 5:  
-But I wanted to commend you first about the kind of show you have. I'm glad there's somebody willing to step outside of the kind of restricted, sanitized, stereotypical, boring show that you hear all the time.
+But I wanted to commend you first about the kind of show you have. I'm glad there's somebody willing to step outside of the kind of restricted,
+
+[00:35:38] Art Bell:  
+Yeah, that's me.
+
+[00:35:39] Caller 5:  
+sanitized, stereotypical, boring show that you hear all the time.
 
 [00:35:45] Art Bell:  
-Yeah, that's me. I know, I know. They're all same. It's like they came out of some little cookie cutter thing, and somebody said, you know, here's what you got to do on talk radio. Boom! Better do that as your road to success.
+I know, I know. They're all the same. It's like they came out of some little cookie cutter thing, and somebody said, you know, here's what you got to do on talk radio. Boom! Better do that as your road to success.
 
 [00:35:56] Caller 5:  
 Yeah. Well, I think probably most of them would probably call you a kook.
