@@ -1266,7 +1266,7 @@ Oh, you know, I want to know about that.
 I wanted to tell you about-
 
 [01:44:08] Art Bell:  
-Ed. Not only all over North America, and by that I mean America and Canada, every place, but I'm getting reports from literally all over the world about these green fireballs. That said, go right ahead.
+Ed. Not only all over North America, and by that I mean America and Canada, every place, but now in Australia, New Zealand, I'm getting reports from literally all over the world about these green fireballs. That said, go right ahead.
 
 [01:44:26] Edward A. Dames:  
 Well, I faxed you four pages out of the UFO Encyclopedia about Project Twinkle, which was a very interesting project in 1952 because it was chaired by a Nobel laureate, and Edward Teller later met on the same board to investigate these green fireballs that were whizzing around New Mexico, very similar to what is happening now, and same descriptions. And what's interesting about Project Twinkle is that the phenomenon was recognized as real. And one of the conclusions was that these green fireballs appeared to be under intelligent control, which was a conclusion by a board of Nobel laureates that is unique in UFO annals. And this appears to be a resurgence of that same phenomenon. My company actually investigated. We picked up this investigation in 1992. It was a proprietary contract. I can't discuss the results of our findings, but what we found ourselves back again in New Mexico in the Chaco Canyon area, monitoring the same phenomenon, and on a minor scale.

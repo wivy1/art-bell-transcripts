@@ -932,10 +932,10 @@ Oh, oh, oh! He says again, embedded chips.
 Yes,
 
 [00:53:56] Art Bell:  
-Which are date sensitive and in some cases at
+Which are date sensitive and in some cases at least.
 
-[00:54:01] Stuart H. Rodman:  
-In some cases, that's true. In some cases, not, and that's kind of why there's a debate going on somewhere or some confusion about the information that's been coming out of NERC lately as it's been delivered to the U.S. Department of Energy because there are automated parts that do not have date sensitivity and so therefore are not Y2K vulnerable. But what I'm going to be speaking about are the parts that NERC has positively, absolutely identified with any, without any doubt, as being date sensitive.
+[00:54:00] Stuart H. Rodman:  
+Correct. In some cases, that's true. In some cases, not, and that's kind of why there's a debate going on somewhere or some confusion about the information that's been coming out of NERC lately as it's been delivered to the U.S. Department of Energy because there are automated parts that do not have date sensitivity and so therefore are not Y2K vulnerable. But what I'm going to be speaking about are the parts that NERC has positively, absolutely identified with any, without any doubt, as being date sensitive.
 
 [00:54:31] Art Bell:  
 Okay.

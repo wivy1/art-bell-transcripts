@@ -56,7 +56,7 @@ Hey, I can handle that. I sure appreciate you turning on here.
 Okay, I presume it's good and clear there near the-
 
 [00:16:05] Caller 1 (Bill):  
-Absolutely, yeah. Matter of fact, my dial's saying 95.0. See, my catch a little better than the one on it, so for some reason.
+Absolutely, yeah. Matter of fact, my dial's saying 95.0. It seems like that's a little better than the one on it, so for some reason.
 
 [00:16:13] Art Bell:  
 All right, thank you.
