@@ -3287,7 +3287,7 @@ And I think people have paid the price for this deception, and I think that more
 All right, Richard, I want to ask you a question. Do you ever have quiet moments where you wonder whether you're right? In other words, could you be…
 
 [02:54:15] Richard C. Hoagland:  
-No,
+Not anymore. No.
 
 [02:54:15] Art Bell:  
 No.
