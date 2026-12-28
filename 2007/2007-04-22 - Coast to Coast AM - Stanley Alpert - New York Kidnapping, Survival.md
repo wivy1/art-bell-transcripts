@@ -568,7 +568,7 @@ Well, the funny thing is, I know we're going to talk a little later about my hav
 Well, you representing the government while Exxon Mobil certainly has a lot of resources, legal and otherwise. The government is not exactly bereft in that category itself.
 
 [00:48:39] Stanley Alpert:  
-Yeah, you know what? It's kind of a mixed bag. I mean, in some ways, the government is quite but if you look at like investigative resources for environmental cases, there simply weren't that many EPA agents in the New York area that could do it. I mean, it needs a lot more. And then when you're talking about the courtroom battle, you know, it's it was always sort of me and maybe one or two colleagues against an entire room full of suits.
+Yeah, you know what? It's kind of a mixed bag. I mean, in some ways, the government is quite powerful, but if you look at like investigative resources for environmental cases, there simply weren't that many EPA agents in the New York area that could do it. I mean, it needs a lot more. And then when you're talking about the courtroom battle, you know, it's it was always sort of me and maybe one or two colleagues against an entire room full of suits.
 
 [00:49:07] Art Bell:  
 Yeah.
