@@ -145,7 +145,7 @@ That is the astronomers' point of view today in Boulder at this large planetary 
 How big? Do you have any idea how large these objects are?
 
 [00:14:18] Linda Moulton Howe:  
-No, the only description that I have heard is a comet-like body that is preceding a series of 17 or 19 asteroid-like, which would be rocky bodies. Each one would be directed into the gaseous planet of Jupiter. Whether anything like this has happened before, they don't know. Maybe no one knows for sure. But at least in terms of the scientists meeting here today, they're interested. They will try to monitor what happens. They are from just the conversation this afternoon, though. They're not expecting there to be any impact on the Earth, and they said that with some strength.
+No, the only description that I have heard is a comet-like body that is preceding a series of 17 or 19 asteroid-like, which would be rocky bodies. Each one would be directed into the gaseous planet of Jupiter. Whether anything like this has happened before, they don't know. Maybe no one knows for sure. But at least in terms of the scientists meeting here today, they're interested. They were trying to monitor what happens. They are from just the conversation this afternoon, though. They're not expecting there to be any impact on the Earth, and they said that with some strength.
 
 [00:15:00] Art Bell:  
 George talked about a strong sense of foreboding that seems either to be connected to that or separate from it. But he's getting it. He said from just about everybody. Are you getting that same sense, Linda?
