@@ -29,7 +29,7 @@ Well, I've had feedback from listeners who actually think that you're serious. I
 Richard, you're not loved in much of NASA. I mean, there is some truth in that, as you well know.
 
 [00:04:46] Richard C. Hoagland:  
-Well, there's a lot of people who are very confused. I think in NASA right now because it's like a lot of people in government in the country. What is really going on?
+Well, there's a lot of people who are very confused. I think in NASA right now because it's like a lot of people in government and in the country. What is really going on?
 
 [00:04:55] Art Bell:  
 Sure.

@@ -1682,7 +1682,7 @@ Yes, Rick from Oregon City.
 Yes, Rick.
 
 [02:10:28] Caller 10 (Rick):  
-I'm an artist, and I talked about a logo I designed for them.
+I'm an artist, and I want to talk to Bill about a logo I designed for him.
 
 [02:10:36] Art Bell:  
 Well, this is Art.

@@ -308,7 +308,7 @@ Not one of these beautiful big elaborate ones that you see, but just a simple on
 I'll put that down on the list of ideas. How's that?
 
 [00:34:39] Caller 6:  
-All you'd have to do is your webcam. You know, put a picture up.
+All you'd have to do is use your webcam. You know, put a picture up.
 
 [00:34:43] Art Bell:  
 I understand.
