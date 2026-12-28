@@ -485,7 +485,13 @@ That's right. Now inside our Milky Way galaxy, you cannot go faster than light. 
 But the net effect is that these galaxies appear to be speeding away, even though that's not really what's happening, is it?
 
 [00:58:14] Michio Kaku:  
-It's that the distance between them is increasing. Space is increasing between them. Let's say you are sitting on a carpet, okay, and you, of course, are stationary, and the furniture is stationary. But you can, of course, distort the carpet. You know, you can have objects move toward you, and the carpet wrinkles, right? Or we can have the carpet un-wrinkle and objects move away from you.
+It's that the distance between them is increasing. Space is increasing between them. Let's say you are sitting on a carpet, okay, and you, of course, are stationary, and the furniture is stationary. But you can, of course, distort the carpet. You know, you can have objects move toward you, and the carpet wrinkles.
+
+[00:58:30] Art Bell:  
+Right.
+
+[00:58:31] Michio Kaku:  
+Or we can have the carpet un-wrinkle and objects move away from you.
 
 [00:58:35] Art Bell:  
 Right.
