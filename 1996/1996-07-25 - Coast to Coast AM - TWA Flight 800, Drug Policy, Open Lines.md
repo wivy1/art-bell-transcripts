@@ -1504,7 +1504,7 @@ Well, it was wrong.
 Okay.
 
 [01:22:44] Art Bell:  
-You know, but I understand if you got cut off at 2 a.m. Pacific. I understand that you got the impression that I kept pulling him away from where he wanted to go.
+You know, but I understand if you got cut off at 2 a.m. Pacific. I understand that you got the impression that I kept pulling him away from where he wanted to go, and I...
 
 [01:22:54] Caller 17:  
 Until everybody was asleep.
