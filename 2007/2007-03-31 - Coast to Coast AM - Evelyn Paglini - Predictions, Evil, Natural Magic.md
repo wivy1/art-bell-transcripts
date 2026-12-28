@@ -1371,7 +1371,7 @@ Because that's on a personal level because I have to get into the vibration of w
 How could she figure it out for herself?
 
 [02:02:33] Evelyn Paglini:  
-Well, what she would have to do that she would probably know all of the information and what she can do if she wants to have a settlement. Look at the Legal and Justice, and she can design it in such a way where she can force the issue so that, therefore, she will have the result in a timely manner. It's something that I need to design because I have to have more information.
+Well, what she would have to do that she would probably know all of the information and what she can do if she wants to have a settlement. Look at the legal injustice, and she can design it in such a way where she can force the issue so that, therefore, she will have the result in a timely manner. It's something that I need to design because I have to have more information.
 
 [02:02:56] Caller 16 (Patty):  
 I see,

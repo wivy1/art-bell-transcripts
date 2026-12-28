@@ -1321,7 +1321,7 @@ It does have a relationship in your unconscious. What we call the unconscious pa
 And certainly to water. Gloria in New York, you're on with Major Ed Dames.
 
 [02:14:19] Caller 19 (Gloria):  
-Yeah, hi, good morning. Thanks for taking my call, and thanks for another wonderful sleepless night here. I was wondering, you very briefly said USA was bankrupt, and I was wondering if that was inside information from remote viewing, or just you know a haunted feeling you had. And then also regarding predestiny, I was wondering if you or anyone else had something like this happen. Now Art said that he had that thing where you felt the need to jump up and look at your car right before someone backed into it.
+Yeah, hi, good morning. Thanks for taking my call, and thanks for another wonderful sleepless night here. I was wondering, you very briefly said USA was bankrupt, and I was wondering if that was inside information from remote viewing, or just you know a comment, a feeling you had. And then also regarding predestiny, I was wondering if you or anyone else had something like this happen. Now Art said that he had that thing where you felt the need to jump up and look at your car right before someone backed into it.
 
 [02:14:53] Art Bell:  
 Right.

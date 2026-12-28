@@ -404,7 +404,7 @@ Interesting.
 Okay. So, and this is all open. I mean, you can anybody with access to Google can figure this stuff out. You know. So
 
 [00:38:59] Art Bell:  
-Yes, I incidentally was trying to figure out where you were talking about.
+Yes, I instantly was trying to figure out where you were talking about.
 
 [00:39:03] Matt Savinar:  
 Yeah,
