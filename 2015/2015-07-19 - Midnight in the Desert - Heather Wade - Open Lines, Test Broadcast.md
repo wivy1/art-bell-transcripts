@@ -415,7 +415,13 @@ In the UK. If I might inquire, what time is it there, and why in the hell are yo
 Well, I'm up at this time because I was waiting for you, and the time is 5:39.
 
 [00:40:43] Art Bell:  
-Yes. In the. Now I really am impressed, and I'm honored that you would get up at that. I wouldn't get up at that time for. Well, I would not want to see the Pope, but you get the idea, right?
+Yes.
+
+[00:40:45] Caller 4 (Mark):  
+In the-
+
+[00:40:46] Art Bell:  
+Now I really am impressed, and I'm honored that you would get up at that. I wouldn't get up at that time for. Well, I would not want to see the Pope, but you get the idea, right?
 
 [00:40:57] Caller 4 (Mark):  
 May I say, sir, it is an absolute honor for me to talk to you,
