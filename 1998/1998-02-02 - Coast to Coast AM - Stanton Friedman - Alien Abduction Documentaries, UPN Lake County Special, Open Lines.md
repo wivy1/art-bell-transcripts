@@ -2024,7 +2024,13 @@ Okay, thanks.
 Take care. This really is getting serious, Stan. There is something changing with regard to our climate. I don't think there's any question about it anymore.
 
 [02:57:30] Stanton Friedman:  
-Yeah, the jet stream is in a different place, and you know what we talk about is 100-year events, you know, or 500-year floods or whatever. Right. The ice storm back here in Quebec and in Maine and New York and so forth. The maple trees, everybody lost their maple trees. You know where they tap them for maple syrup, right? We were talking thousands of trees, and 6 inches of ice enough to knock down to over what do you call just metal strips and building a big tower, and the lines go across. Loads of them, because it was so much ice. We're talking 6 inches.
+Yeah, the jet stream is in a different place, and you know what we talk about is 100-year events, you know, or 500-year floods or whatever. Right. The ice storm back here in Quebec and in Maine and New York and so forth. The maple trees, everybody lost their maple trees. You know where they tap them for maple syrup.
+
+[02:57:52] Art Bell:  
+Right.
+
+[02:57:52] Stanton Friedman:  
+We were talking thousands of trees, and 6 inches of ice enough to knock down to over what do you call just metal strips and building a big tower, and the lines go across. Loads of them, because it was so much ice. We're talking 6 inches.
 
 [02:58:13] Art Bell:  
 Well, I had, and had is the proper way to put it. An affiliate in Quebec, their tower iced up and came down on top of itself, and we're now on a different affiliate temporarily in Quebec. So the damage was just stupendous, things are really changing. It's frightening. Wildcard line, you're on the air with Stanton Friedman.

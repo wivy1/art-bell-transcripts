@@ -1037,7 +1037,7 @@ Exactly. This is what happens on the space shuttle today.
 And so, why not?
 
 [01:16:20] Marcus Allen:  
-Well, didn't have a lead. They didn't have a lead container on Apollo.
+Well, they didn't have a lead container on Apollo.
 
 [01:16:23] Art Bell:  
 Are you quite sure?

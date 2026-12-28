@@ -714,7 +714,7 @@ Yes, exactly, exactly.
 Boy, that is traveling in time, then.
 
 [01:03:35] Brian Greene:  
-That's right; it's traveling to the future. Now, many people often get excited about, well, what about traveling to the past? And that is one that's much more difficult. Physics and science in general does not have a way of doing that. People have made proposals, but they all really brush right up against the edge of physics as we understand it. Most of us believe it's not possible.
+That's right; it's traveling to the future. Now, many people often get excited about, well, what about traveling to the past? And that is one that's much more difficult. Physics and science in general does not have a way of doing that. People have made proposals, but they all really brush right up against the edge of physics as we understand it.
 
 [01:03:55] Art Bell:  
 Professor, does the past exist to travel to?
