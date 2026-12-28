@@ -669,10 +669,16 @@ Well, you know, that's a big difference than what he was saying to Canadian Broa
 Oh really? What did he say?
 
 [02:01:45] Nicholas J. Begich:  
-And what he was saying then was he didn't know, and he really wasn't sure, and that maybe there could be a different program at a higher level. Oh, really? And so that's a big change from just a couple of weeks ago when he was on the air across the country in prime timeslot. Timeslot. Oh,
+And what he was saying then was he didn't know, and he really wasn't sure, and that maybe there could be a different program at a higher level.
+
+[02:01:55] Art Bell:  
+Oh, really?
+
+[02:01:56] Nicholas J. Begich:  
+And so that's a big change from just a couple of weeks ago when he was on the air across the country in prime timeslot. Timeslot.
 
 [02:02:04] Art Bell:  
-That's remarkable. That's a remarkable change in a short short while. All right, thank you. Wildcard line, you're on the air with Dr. Nick Begich in Alaska. Hello.
+Oh, that's remarkable. That's a remarkable change in a short short while. All right, thank you. Wildcard line, you're on the air with Dr. Nick Begich in Alaska. Hello.
 
 [02:02:13] Caller 3:  
 Oh, hi, Dr. Begich. I this is interesting show. Art, calling from California.

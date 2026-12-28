@@ -2877,7 +2877,7 @@ We're not going to worry about that now because we filled it in after the kids g
 I'm not sure you're being much comforted.
 
 [02:42:34] Art Bell:  
-Now, comfort this lady if she's coming to San Jose on Sunday, right in the middle of the window, the full moon, all the rest of it. Where would she best be? Should there be an earthquake? I mean, obviously, we used to have great big tall buildings.
+Now, comfort this lady if she's coming to San Jose on Sunday, right in the middle of the window, the full moon, all the rest of it. Where would she best be? Should there be an earthquake? I mean, obviously, you stay out of great big tall buildings.
 
 [02:42:47] Jim Berkland:  
 Well, San Jose, the Baron Hotel. Yeah, San Jose's grown up remarkably in the last 10 years. In modern buildings, I didn't hear of any of them having any problem with the Loma Prieta quake, and I don't expect anything that strong.

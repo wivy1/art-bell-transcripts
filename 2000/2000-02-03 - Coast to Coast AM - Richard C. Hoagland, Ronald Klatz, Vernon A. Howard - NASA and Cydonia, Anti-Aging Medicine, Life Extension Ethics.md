@@ -2347,7 +2347,7 @@ Right. Well. Well. Thank you for giving me the opportunity for making that diffe
 Well, I had no idea there were two of you.
 
 [03:14:18] Vernon A. Howard:  
-Or two. It just so happens I usually publish under V A Howard, not or Vernon A, as this other fellow under well the same name but without the A. Oh,
+Or two. It just so happens I usually publish under V A Howard, not or Vernon A, as this other fellow publishes under well the same name but without the A. Oh,
 
 [03:14:29] Caller 8:  
 I see. Oh, okay. Well, I wanted to ask him, ask you about one of his books, I guess.
