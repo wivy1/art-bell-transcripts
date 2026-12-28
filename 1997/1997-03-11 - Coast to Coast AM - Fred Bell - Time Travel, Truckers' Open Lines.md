@@ -3284,7 +3284,19 @@ No, you don't. Thank you. First-time caller line, you're on the air. Hi.
 Hey, Art. This Wade down here in Turnful, Florida.
 
 [02:35:46] Art Bell:  
-Yes, sir. The comet. Have you seen it tonight? Are you a trucker, sir? No, we're holding the line open for truckers. Wildcard line, you're on the air. Hi.
+Yes, sir.
+
+[02:35:48] Caller 32 (Wade):  
+The comet. Have you seen it tonight?
+
+[02:35:50] Art Bell:  
+Are you a trucker, sir?
+
+[02:35:51] Caller 32 (Wade):  
+No.
+
+[02:35:52] Art Bell:  
+We're holding the line open for truckers. Wildcard line, you're on the air. Hi.
 
 [02:35:56] Caller 33 (Joe):  
 Hi. This is Joe. And I had to turn down my radio.
