@@ -2419,10 +2419,10 @@ Right?
 But that may have been just something it said in desperation to get you to let it go.
 
 [02:18:32] Art Bell:  
-Sure, I'd say something like that, wouldn't you?
+Sure, I'd say something like that, wouldn't you, if you were trapped? Go ahead, turn it off. I'll stay.
 
-[02:18:34] Caller 12 (Dan):  
-If you were trapped, go ahead, turn it off. I'll stay. If he if you if he's trapped against its will, then it's sort of like putting somebody in prison, and you're not authorized to do it.
+[02:18:37] Caller 12 (Dan):  
+If he if you if he's trapped against its will, then it's sort of like putting somebody in prison, and you're not authorized to do it.
 
 [02:18:43] Rodney:  
 Right.
