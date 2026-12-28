@@ -1492,10 +1492,10 @@ She sounds like salt of the earth.
 But I'll tell you something. She's never come close to saying the kind of thing that she said last night about the end of time. Never.
 
 [01:23:24] Edward A. Dames:  
-And yeah, it really caught me.
+And yeah, it really caught me. Really caught me.
 
 [01:23:27] Art Bell:  
-Really caught me. So, you're saying through Starman, really the same message is there? The exact same message, perhaps in a slightly different form, but pretty damn close, if you ask me.
+So, you're saying through Starman, really the same message is there? The exact same message, perhaps in a slightly different form, but pretty damn close, if you ask me.
 
 [01:23:40] Edward A. Dames:  
 Well, our goal is to recontact that the source behind that, and when we know we've been successful there, but we want it filmed by a very respectable filmmaker, so that the film can be disseminated to people, and everybody will be aware of it. So you don't have to use me or the or someone else as a medium, so that's available to everyone, and then we can assess it corporately.

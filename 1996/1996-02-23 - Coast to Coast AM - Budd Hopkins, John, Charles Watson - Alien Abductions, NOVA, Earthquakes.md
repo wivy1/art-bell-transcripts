@@ -1195,10 +1195,10 @@ And it measured 8.3, and it occurred at a depth of 650 kilometers, which is wow,
 410 miles inside the earth.
 
 [01:49:54] Charles Watson:  
-That and that quake was felt in Toronto, Canada. That's right.
+That and that quake was felt in Toronto, Canada.
 
 [01:49:58] Art Bell:  
-That's right.
+That's right. That's right.
 
 That's what I remember about it. How can a quake occur that deep in the earth? Now, my understanding, I guess I don't understand. I thought plate tectonics and all the rest of it was fairly close to the surface of the earth. So explain to me, if you can, how quake can occur that far down where they're. Well, I don't even know what's supposed to be in the earth that far. What's down there?
 
