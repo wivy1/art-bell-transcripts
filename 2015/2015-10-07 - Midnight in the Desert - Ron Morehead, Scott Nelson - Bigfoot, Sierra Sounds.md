@@ -1877,7 +1877,7 @@ I guess I mentioned last. I'm a Christian. I believe in there is end times comin
 Right? Do you believe there are different species?
 
 [02:23:21] Ron Morehead:  
-I believe there could be different ones, and as many different aliens there are, there could be different Bigfoots. I know Scott mentioned that language is species-wide. Well, that's if they're of the same species. They got different type foot. They're in Nepal. They're different. They're different, and I think they could be from different alien intervention into changing DNA, altering, manipulating DNA of some type animal. Could have been a bear. Could have been a could have been human.
+I believe there could be different ones, and as many different aliens there are, there could be different Bigfoots. I know Scott mentioned that language is species-wide. Well, that's if they're of the same species. They got different type foot. They're in Nepal. They're different. They're different, and I think they could be from different alien intervention into changing DNA, altering, manipulating DNA of some type animal. Could have been a bear. Could have been human.
 
 [02:23:54] Art Bell:  
 Do you make the same kind of jumps, Scott, that Ron does? Do you think they?
