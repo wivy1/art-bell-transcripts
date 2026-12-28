@@ -314,7 +314,7 @@ On the Area 51 call.
 All right. Let's get a couple of things straight at the beginning here. Do you believe reverse speech is a real phenomenon?
 
 [00:20:20] Caller 1 (Ken):  
-Absolutely. Not only is it a real phenomenon, but we have used it, and I love to show you examples that even Dave himself has confirmed.
+Absolutely. Not only is it a real phenomenon, but we have used it, and I'd love to show you examples that even Dave himself has confirmed.
 
 [00:20:29] Art Bell:  
 Okay.

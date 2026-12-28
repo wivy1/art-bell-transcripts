@@ -3816,7 +3816,7 @@ Well, I hope that you don't get in a tussle with the bank people. Anyway.
 Oh well, for MBN.
 
 [03:05:30] Art Bell:  
-Yeah. Well, I mean, in other words, you're going to take something in there, NBN. Well, well, what the hell's NBN? Look, it's your problem.
+Yeah. Well, I mean, in other words, you're going to take something in there, MBN. Well, well, what the hell's MBN? Look, it's your problem.
 
 [03:05:37] Mr. Fidget:  
 No, we got a company set up. It's okay.

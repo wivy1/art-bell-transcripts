@@ -959,7 +959,7 @@ I have a I would like to have a comment of your guest, Mr. Smith.
 Yes, sir.
 
 [01:36:35] Caller 1 (John):  
-Back in my teens, I was in martial arts training, and my instructor taught us how to see colors. And I just wanted to comment that you know we were in white jeans at the time, and you know the colors were rainbow and silver colored and blue and everything else. So color of clothing had nothing to do with it,
+Back in my teens, I was in martial arts training, and my instructor taught us how to see auras. And I just wanted to comment that you know we were in white jeans at the time, and you know the colors were rainbow and silver colored and blue and everything else. So color of clothing had nothing to do with it,
 
 [01:36:50] Art Bell:  
 Right?
