@@ -1246,7 +1246,7 @@ What is the absolute despotism you're talking about?
 This is out of the Declaration.
 
 [01:00:42] Art Bell:  
-Oh, forget. You tell me. What is the absolute despotism you're talking about? No, don't laugh.
+Oh, forget it. You tell me. What is the absolute despotism you're talking about? No, don't laugh.
 
 [01:00:48] Caller 17:  
 Well, well, it's it's-

@@ -604,7 +604,7 @@ The last caller, the wind was not blowing. But the other callers, the wind began
 Well, listen...
 
 [00:56:52] Caller 12:  
-I couldn't even hardly hear it at all.
+I couldn't even hardly...
 
 [00:56:52] Art Bell:  
 Look, you don't have enough of a database here, and what you need to do is write down my topics, and you need a wind meter there.
@@ -2426,7 +2426,7 @@ That's correct.
 Well, I don't buy that.
 
 [02:46:46] Caller 39 (Kevin):  
-I know I've been in court time and again.
+I know I've been...
 
 [02:46:46] Caller 40 (Matt):  
 Maybe I'm old-fashioned. Maybe I'm even naive, but I happen to believe that innocence that justice will prevail. Whether you're innocent or you are guilty, justice will prevail. Maybe not 100% of the time, but in a large number of cases, the guilty really do go to jail, and the innocent really do get off.
