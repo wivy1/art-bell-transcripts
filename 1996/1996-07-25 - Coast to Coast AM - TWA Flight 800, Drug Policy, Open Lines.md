@@ -4000,7 +4000,7 @@ I'm very well, thank you.
 I was just wondering if you could give us an update on how your cats are doing.
 
 [02:56:04] Art Bell:  
-My cat, well, my my two cats, my big 17 pounder, he's great but grumpy. He's like a you know grumpy old man.
+My cat, well, my two cats, my big 17 pounder, he's great but grumpy. He's like a you know grumpy old man.
 
 [02:56:13] Caller 47:  
 Uh huh.

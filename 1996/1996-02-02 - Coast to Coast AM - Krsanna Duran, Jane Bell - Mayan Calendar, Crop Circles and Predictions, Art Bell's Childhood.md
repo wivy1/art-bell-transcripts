@@ -294,7 +294,7 @@ Well, in both cases, I had articles being published in magazines, and I had arti
 And you had these predictions in the articles.
 
 [00:28:49] Krsanna Duran:  
-I what I I had the articles already to be printed and I faxed the predictions to the editors.
+I what I had the articles already to be printed and I faxed the predictions to the editors.
 
 [00:28:55] Art Bell:  
 Okay.

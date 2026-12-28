@@ -3011,7 +3011,7 @@ Well,
 From your trip, that is.
 
 [02:41:53] Art Bell:  
-Well, I, I, you know what? It was really strange. I thought I was going to be, but I got back from the trip and I sat down here and it was like I never left. I mean, I really didn't, while I was gone, get rusty. It was really weird. I, I, it's happened before. I've been rusty before. And you're not supposed to be better oiled as you get older.
+Well, I, you know what? It was really strange. I thought I was going to be, but I got back from the trip and I sat down here and it was like I never left. I mean, I really didn't, while I was gone, get rusty. It was really weird. I, it's happened before. I've been rusty before. And you're not supposed to be better oiled as you get older.
 
 [02:42:13] Caller 41 (Mike):  
 Yeah, that's true. I guess it's kind of like riding a bicycle. You know, you never really forget.
