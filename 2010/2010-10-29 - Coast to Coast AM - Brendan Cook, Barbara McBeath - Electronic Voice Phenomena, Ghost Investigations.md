@@ -45,7 +45,7 @@ No, no, I'm honestly not. I mean, for example, let's say there was a spirit out 
 Yes, it is possible.
 
 [00:09:05] Art Bell:  
-A lot of things are possible. What I don't think is possible is that there is any hanky panky going on. I think what you are doing is absolutely legit, straight down the line all the way. And I've never thought for one second anything different. What I don't know is absolutely what it is that we're hearing. Why do you? Why do you think it's ghosts? Why do you think it's people who once were alive?
+A lot of things are possible. What I don't think is possible is that there is any hanky panky going on. I think what you are doing is absolutely legit, straight down the line all the way. And I've never thought for one second anything different. What I don't know is absolutely what it is that we're hearing. Why do you think it's ghosts? Why do you think it's people who once were alive?
 
 [00:09:36] Barbara McBeath:  
 Well, that is my belief, and usually the places that we go, people have been experiencing the ghost phenomena. Although I must admit that the spirits that have never had a body, the phenomena of that is also very similar to ghost activity.
