@@ -488,7 +488,7 @@ Yes, it would be the ultimate megastructure. For us, actually, to start, because
 Escaping Earth orbit, pretty much.
 
 [00:54:11] William R. Forstchen:  
-Right. Haul your material. Once you have that cable viable, you haul your equipment up via the cable, assemble your Mars-bound spaceship, and your energy cost is but a fraction. Because what you are actually using centrifugal force imparted by the Earth's atmosphere to fling your craft towards Mars with just a slight extra boost for escape velocity from Earth's gravity.
+Right. Haul your material. Once you have that cable viable, you haul your equipment up via the cable, assemble your Mars-bound spaceship, and your energy cost is but a fraction. Because what you are actually using centrifugal force imparted by the Earth's atmosphere to fling your craft towards Mars, which is a slight extra boost for escape velocity from Earth's gravity.
 
 [00:54:39] Art Bell:  
 Now, what do they say when you're in Earth orbit? You're pretty much halfway to anywhere.
