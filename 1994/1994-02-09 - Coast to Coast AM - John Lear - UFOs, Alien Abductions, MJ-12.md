@@ -1832,7 +1832,7 @@ Okay. Well, thanks a lot.
 Thank you very much for the call. And it'll have to be fast, but we'll do one more here on the wild card line. You're on the air. Hello.
 
 [01:59:07] Caller 26:  
-Oh hello. I was wondering, Mr. Lear, has ever read people such as Charles Fort and H. P. Lovecraft and people like that.
+Oh hello. I was wondering if Mr. Lear has ever read people such as Charles Fort and H. P. Lovecraft and people like that.
 
 [01:59:16] John Lear:  
 I'm sorry. What's the name?

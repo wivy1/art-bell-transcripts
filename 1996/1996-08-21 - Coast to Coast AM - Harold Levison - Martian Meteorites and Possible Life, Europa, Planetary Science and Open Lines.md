@@ -2209,7 +2209,7 @@ Is this our show?
 It is. Yes. Where are you?
 
 [02:49:17] Caller 21 (Jim):  
-I'm from Fresno, man. Jim.
+I'm from Fresno. My name is Jim.
 
 [02:49:19] Art Bell:  
 Okay, Jim.
