@@ -1288,7 +1288,7 @@ Yeah. Okay. Got a question for you about have Have you had any idea about when y
 It's a very good question, and the answer is going to be I'm going to call him soon and try to get him back on soon.
 
 [01:33:30] Caller 17 (Randy):  
-Yeah, because I'd love to hear what he's got to say about some of his late latest shake.
+Yeah, because I'd love to hear what he's got to say about some of his latest shake.
 
 [01:33:34] Art Bell:  
 Oh, it sure has been rocking and rolling,
@@ -3335,13 +3335,13 @@ Well, that's the nature of talk radio, sir. I mean, all of talk radio is like th
 Well, I just it's just I noticed you usually say thanks for calling, and
 
 [03:10:02] Art Bell:  
-Well, I'm I I hope people don't regard that as rude. I don't know what else to say,
+Well, I'm I hope people don't regard that as rude. I don't know what else to say,
 
 [03:10:06] Caller 46 (Jeff):  
 But you know, like I said, when I called, I just had something else to say, and then I got disconnected, and that was just how I felt.
 
 [03:10:16] Art Bell:  
-Well, what is what is it you want to say? Go ahead.
+Well, what is it you want to say? Go ahead.
 
 [03:10:18] Caller 46 (Jeff):  
 Well, I'd already called back and said what I wanted to say at the time.

@@ -1481,7 +1481,7 @@ It's you couldn't live without it. It's it just it you know makes me mad to hear
 Yes. Oh yes.
 
 [01:49:11] Caller 26 (Billy):  
-That's it's a great movie, and it it it I'm a little nervous. Excuse me, but it addresses this issue. And it was written by George Lucas when he was in college, called THX 1138.
+That's it's a great movie, and it I'm a little nervous. Excuse me, but it addresses this issue. And it was written by George Lucas when he was in college, called THX 1138.
 
 [01:49:24] Art Bell:  
 Oh, I've seen it,

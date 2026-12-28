@@ -1738,7 +1738,7 @@ Well, I, there sure are, and I think that the ideological purity of the Republic
 Well,
 
 [01:45:20] Art Bell:  
-And and so I think that the Republicans have an opportunity to demonstrate they really mean what they say, unlike the Democrats.
+And so I think that the Republicans have an opportunity to demonstrate they really mean what they say, unlike the Democrats.
 
 [01:45:26] Caller 29 (Bill):  
 Really, well, it'll be interesting then to see how far they push term limits.
