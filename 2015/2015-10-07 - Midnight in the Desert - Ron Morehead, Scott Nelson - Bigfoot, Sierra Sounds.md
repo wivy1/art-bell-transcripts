@@ -1423,7 +1423,7 @@ I've heard speculation like that. I've never saw that myself. But there's a lot 
 Yes, another something moving. Yes, indeed.
 
 [01:57:25] Ron Morehead:  
-I've, I don't know.
+I don't know.
 
 [01:57:27] Art Bell:  
 All right.
